@@ -294,9 +294,24 @@ p, li, dd { overflow-wrap: anywhere; }
 .step.is-current { border: 2px solid var(--accent); }
 .is-current .check::before { border-color: var(--accent); }
 /* Controller or arrow-key selection: a ring distinct from the accent "you are here" border. */
-.step[data-selected] { outline: 3px solid var(--text); outline-offset: -3px; }
+[data-selected] { outline: 3px solid var(--text); outline-offset: 2px; }
+[data-selected]:focus-visible { outline: 3px solid var(--text); }
+.step[data-selected] { outline-offset: -3px; }
 .step[data-selected] .step-title-area:focus-visible { outline: none; }
-.next-phase[data-selected] { outline: 3px solid var(--text); outline-offset: 3px; }
+.next-phase[data-selected] { outline-offset: 3px; }
+
+/* Controller button hints: shown while the controller is in use, gone at the first touch. Fixed px,
+   no pointer events. A pill bottom right; in the wide layout of a game page, a column in the rail above Next. */
+.pad-hints {
+  position: fixed; right: 12px; bottom: calc(var(--nav-h) + 12px); z-index: 65; display: flex; flex-wrap: wrap; gap: 4px 12px;
+  max-width: calc(100% - 24px); padding: 6px 12px; border-radius: 999px; background: #1a1b1e; border: 1px solid var(--border);
+  color: var(--text-muted); font-size: 12px; line-height: 18px; pointer-events: none;
+}
+.pad-hints span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.pad-hints b {
+  display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 3px; border-radius: 999px;
+  background: var(--surface-alt); color: var(--text); font-size: 11px;
+}
 /* Every other closed step is a plain row, so the open card stands out; settled ones shrink to their title. */
 .step:not(.is-current):not(.is-open):not(.is-target),
 .step.is-target:is(.is-done, .is-skipped):not(.is-open) { margin: 0; border-color: transparent transparent var(--border); border-radius: 0; background: transparent; }
@@ -590,6 +605,11 @@ label.btn { position: relative; }
     flex-direction: column; justify-content: center; gap: 2px; border-radius: var(--radius); font-size: 13px;
   }
   .toast { left: calc(var(--rail-w) + 12px); bottom: 12px; }
+  .pad-hints { bottom: 12px; }
+  body:has(.game-screen) .pad-hints {
+    left: 0; right: auto; bottom: 80px; width: var(--rail-w); flex-direction: column; gap: 3px;
+    padding: 6px 4px; border: 0; border-radius: 0; background: none; font-size: 11px;
+  }
 
   .topbar-meta { display: flex; }
   .phase-header { display: none; }

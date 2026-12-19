@@ -7,7 +7,8 @@ import { goBack, navigate, route } from '../lib/router';
 import { nextStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
 import { useEffect, useMemo } from 'preact/hooks';
-import { toast, dismissToast, celebration } from '../lib/ui';
+import { toast, dismissToast, celebration, sheet } from '../lib/ui';
+import { padActive } from '../lib/controller';
 import { enabled, status } from '../lib/sync';
 import { Icon } from './Icon';
 import { buildOf } from '../lib/route';
@@ -113,6 +114,28 @@ export function NextFab({ m, prog }: { m: GameManifest; prog: GameProgress }) {
     <button class="fab" aria-label={`Next step: ${s.title}`} onClick={() => navigate(stepPath(m, s))}>
       <Icon name="next" /> Next
     </button>
+  );
+}
+
+const PAD_HINTS: Record<'sheet' | 'phase' | 'game' | 'top', [string, string][]> = {
+  sheet: [['A', 'Select'], ['B', 'Close'], ['L1/R1', 'Page']],
+  phase: [['A', 'Tick'], ['X', 'Open'], ['Y', 'Actions'], ['B', 'Back'], ['≡', 'Next'], ['⧉', 'Search'], ['L1/R1', 'Page']],
+  game: [['A', 'Select'], ['B', 'Back'], ['≡', 'Next'], ['⧉', 'Search'], ['L1/R1', 'Page']],
+  top: [['A', 'Select'], ['B', 'Back'], ['≡', 'Continue']],
+};
+
+/** What the Deck buttons do here, while the controller is in use (lib/controller.ts). */
+export function PadHints() {
+  if (!padActive.value) return null;
+  const r = route.value;
+  const where = sheet.value ? 'sheet' : r.name === 'phase' ? 'phase' : r.params.game ? 'game' : 'top';
+  // Outside a game, B goes back only below the library and Start only continues from it.
+  const hints = where !== 'top' ? PAD_HINTS[where]
+    : PAD_HINTS.top.filter(([b]) => (b === 'B' ? r.name !== 'library' : b === '≡' ? r.name === 'library' : true));
+  return (
+    <div class="pad-hints" aria-hidden="true">
+      {hints.map(([button, label]) => <span key={button}><b>{button}</b>{label}</span>)}
+    </div>
   );
 }
 

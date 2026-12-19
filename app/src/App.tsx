@@ -15,7 +15,7 @@ import { stepPath } from './lib/actions';
 import { routeFor } from './lib/route';
 import { registrationFailed, updateReady, watchInstallation } from './lib/device';
 import { SheetHost } from './components/Sheets';
-import { ToastHost, Celebration, Loading, ErrorView } from './components/Chrome';
+import { ToastHost, Celebration, Loading, ErrorView, PadHints } from './components/Chrome';
 import { Library } from './views/Library';
 import { SettingsView, exportBackup } from './views/Settings';
 import { HelpView } from './help/Help';
@@ -63,6 +63,7 @@ export function App() {
       )}
       <SheetHost />
       <ToastHost />
+      <PadHints />
       <Celebration />
       <UpdateBar />
       {!s.seenIntro && <Intro />}
