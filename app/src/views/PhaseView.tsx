@@ -122,8 +122,10 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   };
   const idx = m.phases.indexOf(phase);
   const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.terms));
-  // A finished phase shows its own "Continue" button, so the floating Next would be redundant.
-  const showContinue = st.complete && !!nextPhase;
+  // Once every step is done, skipped or saved for later, the phase shows its own "Continue" button,
+  // so the floating Next would be redundant. Steps saved for later keep the phase from counting as complete.
+  const passed = st.total > 0 && st.done + st.skipped + st.later === st.total;
+  const showContinue = passed && !!nextPhase;
 
   // Phase status: a sticky row under the top bar, or beside the title in the wide layout (saves a row).
   const stats = (
@@ -159,7 +161,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
           ))}
           {showContinue && nextPhase && (
             <button class="btn primary block next-phase" onClick={() => { markPhaseReached(m.id, nextPhase.id); navigate(`/g/${m.id}/p/${nextPhase.id}`); }}>
-              Phase complete. Continue to {phaseOpen(m, prog, nextPhase.id) ? nextPhase.title : nextPhase.spoilerTitle} <Icon name="next" size={18} />
+              {st.complete ? 'Phase complete. ' : ''}Continue to {phaseOpen(m, prog, nextPhase.id) ? nextPhase.title : nextPhase.spoilerTitle} <Icon name="next" size={18} />
             </button>
           )}
         </>
