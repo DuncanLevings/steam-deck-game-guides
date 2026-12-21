@@ -220,6 +220,8 @@ p, li, dd { overflow-wrap: anywhere; }
 .phase-summary { font-size: 0.85rem; color: var(--text-muted); }
 .phase-meta { display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.78rem; color: var(--text-muted); }
 .phase-count { display: flex; flex-direction: column; align-items: flex-end; font-size: 0.85rem; color: var(--text-muted); }
+.phase-later { display: inline-flex; align-items: center; gap: 0.4rem; }
+.later-count { display: inline-flex; align-items: center; gap: 2px; font-size: 0.78rem; font-weight: 600; color: var(--accent); }
 
 .phase-header {
   position: sticky; top: var(--bar-h); z-index: 10; margin: -0.75rem -0.875rem 0.5rem; padding: 0.4rem 0.875rem;

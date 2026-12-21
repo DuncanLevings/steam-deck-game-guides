@@ -90,10 +90,13 @@ function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {
     );
   }
 
-  const pct = st.total ? Math.round(((st.done + st.skipped) / st.total) * 100) : 0;
+  const settled = st.done + st.skipped + (st.parked ? st.later : 0);
+  const pct = st.total ? Math.round((settled / st.total) * 100) : 0;
+  const finished = st.complete || st.parked;
+  const countLabel = st.parked ? `Done, ${st.later} saved for later` : `${st.done + st.skipped} of ${st.total} steps`;
   return (
     <li>
-      <a class={`phase-row ${st.complete ? 'complete' : ''}`} href={`#/g/${m.id}/p/${p.id}`}>
+      <a class={`phase-row ${finished ? 'complete' : ''}`} href={`#/g/${m.id}/p/${p.id}`}>
         <span class="phase-main">
           <span class="phase-title">{p.title}</span>
           {p.summary && <span class="phase-summary">{p.summary}</span>}
@@ -103,9 +106,11 @@ function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {
             {p.deathRisk && <span class={`risk-${p.deathRisk}`} aria-label={`${p.deathRisk} death risk`}><Icon name="skull" size={13} /> {p.deathRisk}</span>}
           </span>
         </span>
-        <span class="phase-count" aria-label={`${st.done + st.skipped} of ${st.total} steps`}>
-          {st.complete ? <Icon name="check" /> : `${st.done + st.skipped}/${st.total}`}
-          <ProgressBar mini pct={pct} complete={st.complete} />
+        <span class="phase-count" aria-label={countLabel}>
+          {st.complete ? <Icon name="check" /> : st.parked ? (
+            <span class="phase-later"><span class="later-count"><Icon name="clock" size={14} /> {st.later}</span><Icon name="check" /></span>
+          ) : `${st.done + st.skipped}/${st.total}`}
+          <ProgressBar mini pct={pct} complete={finished} />
         </span>
       </a>
     </li>

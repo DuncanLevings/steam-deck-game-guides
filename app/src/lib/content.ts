@@ -120,7 +120,10 @@ export function phaseStats(m: GameManifest, prog: GameProgress, p: PhaseMeta) {
       if (s.missable) openMissables++;
     }
   }
-  return { total: steps.length, done, skipped, later, openMissables, complete: steps.length > 0 && done + skipped === steps.length };
+  const complete = steps.length > 0 && done + skipped === steps.length;
+  // Every step is settled or saved for later: shown as done in the route list, with a later marker.
+  const parked = later > 0 && done + skipped + later === steps.length;
+  return { total: steps.length, done, skipped, later, openMissables, complete, parked };
 }
 
 /** A run of phase blocks: the steps under one `::area`, or the loose blocks before the first one. */
