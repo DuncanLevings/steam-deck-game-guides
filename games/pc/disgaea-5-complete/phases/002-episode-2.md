@@ -105,6 +105,16 @@ Done when: 2-2 is cleared and :spoiler[Christo joins]. He can heal if you need a
 
 ::area[2-3 Death Promenade]{ends="you clear 2-3"}
 
+:::step{#002-episode-2-christo-in at="Before deploying on 2-3" kind=info priority=recommended est=1m learn="hb:29-main-team"}
+### Swap :spoiler[Christo] into your ten
+:spoiler[Christo] is a keeper: his Evility gives adjacent allies 100% accuracy, and he's a support in the endgame team.
+
+1. Deploy :spoiler[Christo] from now on in place of **Girl Laharl**, and give him a staff.
+2. Girl Laharl goes to the bench. Don't spend anything more on her.
+
+Done when: :spoiler[Christo] is in your ten and Girl Laharl isn't.
+:::
+
 ::::step{#002-episode-2-geo-master at="First attempt, from turn 1" kind=achievement priority=required est=20m achievement="geo-master" learn="hb:03-geo-panels"}
 ### Earn Geo Master on 2-3 Death Promenade
 Goal: wipe out **every Geo Panel on the map** with one chain of **5 or more**. 2-3 is the only map where it works, and you can retry it any time.

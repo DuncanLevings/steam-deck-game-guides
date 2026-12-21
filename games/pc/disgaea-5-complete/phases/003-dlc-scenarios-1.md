@@ -106,6 +106,17 @@ Done when: the third map is cleared and Priere joins.
 
 ::area[Base after the scenarios]{ends="you start Episode 3"}
 
+:::step{#003-dlc-scenarios-1-pram-in at="Back at the base" kind=info priority=recommended est=2m learn="hb:29-main-team"}
+### Swap Pram into your ten
+**Pram** is one of your five endgame attackers, and a strong spellcaster from now on.
+
+1. Deploy **Pram** from now on in place of **Seraphina**, and give her a staff.
+2. Seraphina goes to the bench. Don't spend anything more on her.
+3. Optional: if you'd rather have a tank than Metallia long-term, **Sicily** (from The Legend Begins) is the alternative. Pick one of the two and stick with it.
+
+Done when: Pram is in your ten and Seraphina isn't.
+:::
+
 :::step{#003-dlc-scenarios-1-equip at="Back at the base" kind=prep priority=recommended est=10m}
 ### Equip the new recruits
 1. Each new guest arrives with their own customized weapon. Keep it on; it's strong for this point in the story.

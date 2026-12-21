@@ -6,7 +6,11 @@ Updated 2026-12-08. Bootstrapped from existing research notes and sources.md bec
 
 Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 25 verify flags stay open for play-time confirmation (to-confirm.md; 2026-12-17 count after the data retrofit).
 
-## Latest batch: base install decoded (2026-12-17)
+## Latest batch: team by stage (2026-12-21)
+
+Owner asked for a named main ten at every stage. Research only: team-plan.md (TP-01 to TP-07: generics as reincarnating seats, availability table, forced lineups, mods, community picks, draft table). Relay R21 answered and folded in (TP-06): revised draft swaps Magic Knight for Pram. Owner approved the Pram version (2026-12-21) and it is written: hb 29-main-team; new steps 001-episode-1-main-ten, 002-episode-2-christo-in, 003-dlc-scenarios-1-pram-in, 009-episode-5-usalia-in, 008-growth-1-seats, 015-growth-2-seats, 024-growth-3-seats; 008-growth-1-reincarnate deprecated; 028 team step, 020 Celestial Host, hb 05/24 updated. Validator clean. TP-G1 handled in step text (subclass only if listed), no verify.
+
+## Earlier batch: base install decoded (2026-12-17)
 
 Owner installed the Steam base game (data.md D03). Its database decodes with nispack.cjs; gen.cjs now reads base values from it: 129 resolved fields corrected in data/, 0 provisional left, no step text affected. data-01 and data-02 resolved (Professional = critical damage). Next: none for data; enemy/stage/item tables still have no documented layout.
 

@@ -61,11 +61,12 @@ Done when: your 10 main units are **Lv 80** or higher.
 
 :::step{#015-growth-2-classes at="Alongside all the levelling, from 2-1 on" kind=unlock priority=recommended est=15m learn="hb:05-classes#unlocking-classes" collects="class-ninja,class-professor,class-lady-samurai,class-pirate,class-wrestler,class-sage,class-dark-knight"}
 ### Unlock the second class chain
-Seven Quest Shop quests, all asking for classes at certain ranks. Field one unit of each class you need in the levelling fights above; class mastery comes from fighting, so ranks climb as they go.
+Seven Quest Shop quests, all asking for classes at certain ranks. Class mastery comes from fighting, so ranks climb as you level.
 
 Train these, aiming high where guides disagree:
 - **Maid**: Rank 3. **Gunner**: Rank 3. **Archer**: Rank 3. **Thief**: Rank 2. **Armor Knight**: Rank 2.
 - Fighter and Brawler are Rank 3 already from [Growth block 1](step:008-growth-1-classes).
+- Your [seats](hb:29-main-team) cover Maid, Gunner and Magic Knight. For **Archer**, **Thief** and **Armor Knight**, field one bench unit of each in the tower, or give the class to one of your ten with **Set a Sub Class** at the Strategy Assembly if it's listed there.
 
 Turn in each quest as soon as it's ready:
 1. **"Assassinations"** (Ninja): Thief Rank 2, Brawler Rank 3.
@@ -81,6 +82,19 @@ Sage and Dark Knight need classes this step creates, so they take longest. If th
 Cards: [Ninja](db:classes/class-1130), [Professor](db:classes/class-1180), [Lady Samurai](db:classes/class-1140), [Pirate](db:classes/class-1200), [Wrestler](db:classes/class-1190), [Sage](db:classes/class-1210), [Dark Knight](db:classes/class-1220).
 
 Done when: all seven classes can be created at the Recruiter.
+:::
+
+:::step{#015-growth-2-seats at="As soon as Professor unlocks" kind=prep priority=recommended est=10m learn="hb:09-reincarnation,hb:29-main-team"}
+### Make your Gunner seat the Professor
+Your Gunner seat becomes the team's **Professor**, the support whose Evility doubles support-spell effects. If the **Sage** has unlocked too, your Mage seat becomes the Sage now.
+
+1. Turn in **"Samples Wanted!"** first, and **"Space Pirates"** if its Gunner rank is met: once the seat changes class, Gunner mastery stops climbing.
+2. Save in your main slot.
+3. At the **Strategy Assembly**, propose the **reincarnation** bill for your Gunner seat and pick **Professor**, with **Genius** if your Mana covers it, otherwise the best quality it can afford. Spend the bonus points on INT and SP.
+4. If **"Clandestine Child"** is done, do the same for your Mage seat, picking **Sage**; spend its points on INT. Otherwise it changes in Growth block 3.
+5. Give the Professor a staff, and put the reincarnated seats in the First Trial tower (never at the bottom) until they're back to **Lv 50**.
+
+Done when: your Gunner seat is a Professor at Lv 50 or higher, and your Mage seat is either a Sage at Lv 50 or waiting on its quest.
 :::
 
 :::step{#015-growth-2-reincarnate at="Once units pass Lv 80" kind=prep priority=optional est=10m learn="hb:09-reincarnation" grants="+5% aptitude for each unique character reincarnated, kept for the rest of the game" ifSkipped="No loss now; the post-game reincarnation cycles do the same later"}

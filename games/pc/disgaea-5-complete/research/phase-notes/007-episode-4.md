@@ -36,3 +36,5 @@ Blocked / not found: the Gamer Guides Item Rank Chart is an image (404 on fetch)
 ## Audit fixes (2026-12-07) [S73]
 - Product Rank: Draken70 says passing Better Items brings next episode's rank forward and the episode start then adds none. Intro and assembly step reworded.
 - Looking For People (random, 2★): Taiyaki → 12,000 HL (Draken70 random quests); Taiyaki 1,000 HL at the Item Shop.
+
+- Owner correction (2026-12-21, while playing): "No Ordinary Bug!" (Winged Warrior) belongs right before 4-4. Split out of 007-episode-4-class-quests (now three classes; class-winged-warrior moved) into new step 007-episode-4-winged-warrior at the start of the 4-4 area.

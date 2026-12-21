@@ -49,10 +49,10 @@ Done when: **My Own Color** is recorded as completed at the Quest Shop.
 ::::step{#020-episode-12-celestial-host at="Same visit" kind=unlock priority=recommended est=8m learn="hb:05-classes#unlocking-classes,hb:05-classes#subclasses" collects="class-celestial-host"}
 ### Unlock Celestial Host
 1. At the **Quest Shop**, accept **Celestial Messenger**. It needs **Magic Knight Rank 2** and **Healer Rank 3**; these are class mastery ranks, not character levels.
-2. If the targets are already checked, turn the quest in. Otherwise, at the **Strategy Assembly → Set a Sub Class**, give one trained attacker **Magic Knight** and another trained unit **Healer**. Use them to defeat enemies during story clears or the [First Trial loop](step:015-growth-2-mt1) until the quest's two targets are checked.
+2. If the targets are already checked, turn the quest in: your Magic Knight and Healer [seats](hb:29-main-team) normally have the ranks by now. Otherwise, keep fielding whichever seat is short, or at the **Strategy Assembly → Set a Sub Class**, give one trained unit **Magic Knight** or **Healer**. Use them to defeat enemies during story clears or the [First Trial loop](step:015-growth-2-mt1) until the quest's two targets are checked.
 3. Return to the Quest Shop and complete **Celestial Messenger**. At the Recruiter, check that **Celestial Host** is available. This is separate from the DLC **Celestial Hostess**.
 
-The class's innate **Angel Song** supports adjacent allies. Unlock it now for the later support team; creating and training another unit can wait if you are still developing your current healer.
+The class's innate **Angel Song** supports adjacent allies. Unlock it now: your Healer seat [becomes the Celestial Host](step:024-growth-3-seats) in Growth block 3, so don't create a new unit for it.
 
 :::variant{when="vanilla"}
 Angel Song increases adjacent allies' attack power by **25%**.

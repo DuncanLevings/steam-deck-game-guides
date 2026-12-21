@@ -24,6 +24,23 @@ If you saved [the class chain](step:015-growth-2-classes) for later, check it no
 Done when: the Growth block 2 class step is done, or the remaining quests are saved for later with their units still training.
 :::
 
+:::step{#024-growth-3-seats at="Early, so they climb back in the tower" kind=prep priority=recommended est=15m learn="hb:09-reincarnation,hb:29-main-team"}
+### Finish your seats: Celestial Host, Chimera and Sage
+The last class changes. After this, your ten are the endgame team.
+
+1. Check the **Quest Shop**: [Celestial Messenger](step:020-episode-12-celestial-host) must be done, and **Clandestine Child** (Sage) too if your Mage seat is still a Mage. Your Magic Knight seat needs **Magic Knight Rank 4** for the Sage quest before it changes.
+2. Save in your main slot.
+3. At the **Strategy Assembly**, reincarnate each seat that's ready, with **Genius** if your Mana covers it, otherwise the best quality it can afford:
+   - Healer seat → **Celestial Host**: points on HP and RES.
+   - Magic Knight seat → **Chimera**: points on HP and DEF. Equip a magic monster weapon (a **Medal of Unworth** from the Weapon Shop works).
+   - Mage seat → **Sage**, if it isn't one yet: points on INT.
+4. Put them in the First Trial tower (never at the bottom) and rotate them through the levelling below until they're back to **Lv 80**.
+
+If you'd rather not re-level before Episode 15, do this at the start of the post-game instead: nothing is lost by waiting.
+
+Done when: your Healer seat is a Celestial Host, your Magic Knight seat a Chimera and your Mage seat a Sage, each Lv 80 or higher, or the changes are saved for the post-game.
+:::
+
 :::step{#024-growth-3-reincarnate at="Early, so they climb back in the tower" kind=prep priority=optional est=10m learn="hb:09-reincarnation" grants="+5% aptitude for each unique character reincarnated, kept for the rest of the game" ifSkipped="No loss now; the post-game reincarnation cycles do the same later"}
 ### Optional: Reincarnate bench characters
 Reincarnation sends a unit back to Lv 1, so use it only on unique characters you won't field in Episode 15.
@@ -33,7 +50,7 @@ Reincarnation sends a unit back to Lv 1, so use it only on unique characters you
 3. Spend the bonus points on its main stat.
 4. Put it in the First Trial tower, never at the bottom, until it's back to about **Lv 60**.
 
-Done when: each character you reincarnated is back to Lv 60 or higher, and your 10 main units are untouched.
+Done when: each character you reincarnated is back to Lv 60 or higher, and your 10 main units are untouched apart from the seat changes above.
 :::
 
 :::step{#024-growth-3-mt1 at="Throughout, until Lv 95; the star reset is last" kind=grind priority=optional est=75m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 15 levels for the core team, enough to play Episode 15 at the story setting" ifSkipped="Play Episode 15 at 5★"}

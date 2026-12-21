@@ -5,7 +5,7 @@ summary: "The 40M-stat build, support Evilities, Land Decimator and the final ta
 firstSeen: 028-postgame-setup
 ---
 
-The endgame team is **5 attackers and 5 supports**. Attackers get every strongest-state target; supports need enough stats and HP to survive while they buff, debuff and give extra turns.
+The endgame team is **5 attackers and 5 supports**: attackers **Sage**, **Killia**, **Usalia**, **Metallia** and **Pram**; supports below. [Main team by stage](hb:29-main-team) builds them through the story. Attackers get every strongest-state target; supports need enough stats and HP to survive while they buff, debuff and give extra turns.
 
 ## The target
 

@@ -73,6 +73,17 @@ Done when: :spoiler[Usalia] is in your army and 5-1 is selectable.
 
 ::area[5-1 Freezing Tundra]{ends="you clear 5-1"}
 
+:::step{#009-episode-5-usalia-in at="Before deploying on 5-1" kind=info priority=recommended est=2m learn="hb:29-main-team"}
+### Swap :spoiler[Usalia] into your ten
+:spoiler[Usalia] is your last keeper. From here on, every unit in your ten is in the endgame team.
+
+1. Deploy :spoiler[Usalia] from now on in place of :spoiler[Red Magnus].
+2. Equip her with a **physical (ATK) monster weapon** from the **Weapon Shop**: she tanks early and grows into a map-wide attacker.
+3. :spoiler[Red Magnus] goes to the bench. Don't spend anything more on him.
+
+Done when: :spoiler[Usalia] is in your ten and :spoiler[Red Magnus] isn't.
+:::
+
 ::::step{#009-episode-5-map-5-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 5-1 Freezing Tundra
 2 Gunners, 5 Mischiefs (Imps), 3 Good Skulls and 3 Lady Warriors, all Lv 20. Beat at least 3 Mischiefs here for **"Serious Warrior"**.

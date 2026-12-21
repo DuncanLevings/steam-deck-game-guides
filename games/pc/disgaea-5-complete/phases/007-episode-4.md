@@ -40,20 +40,19 @@ Side tip: if the random quest **"Looking For People"** is on the board, hand in 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#007-episode-4-class-quests at="Before 4-1; the Archer kill comes on 4-4" kind=unlock priority=recommended est=15m collects="class-slumber-cat,class-winged-warrior,class-flora-beast,class-nether-noble"}
-### Unlock four monster classes
-All four quests are new at the **Quest Shop**.
+:::step{#007-episode-4-class-quests at="Before 4-1" kind=unlock priority=recommended est=15m collects="class-slumber-cat,class-flora-beast,class-nether-noble"}
+### Unlock three monster classes
+All three quests are new at the **Quest Shop**. A fourth, for the Winged Warrior, waits until [just before 4-4](step:007-episode-4-winged-warrior).
 
 1. **"Opening Up"** (Flora Beast): hand in **any three healing items** from the Item Shop.
-2. **"No Ordinary Bug!"** (Winged Warrior): defeat one **Archer**-class enemy. The Hunters on **4-4** are Archers; turn the quest in afterwards.
-3. **"Rules of the Nobles"** (Nether Noble): hand in an **Angel Cake** or a **Gold Bar**. Neither is sold in shops; get the cake from a money quest:
+2. **"Rules of the Nobles"** (Nether Noble): hand in an **Angel Cake** or a **Gold Bar**. Neither is sold in shops; get the cake from a money quest:
    - Accept **"1 HL Savings"** at the Quest Shop (open since Episode 3). It only asks you to **hold 100,000 HL** at once; the DLC Gift of Hell covers it if you haven't spent it. Turn it in for a Legendary **Angel Cake**, and hand that in here.
    - Its follow-up, **"A Little Effort"** (hold 1,000,000 HL), gives a **Gold Bar**. Keep that one for bribing senators.
-4. **"Cute Animal, Meow"** (Slumber Cat): hand in a **Sardine**. Shops don't sell it. Replay **1-1** and open the **Bonus List**: a Sardine sometimes shows up there. If it does, fill the Bonus Gauge to its level and clear the map. If not, clear it and check the next run's list.
+3. **"Cute Animal, Meow"** (Slumber Cat): hand in a **Sardine**. Shops don't sell it. Replay **1-1** and open the **Bonus List**: a Sardine sometimes shows up there. If it does, fill the Bonus Gauge to its level and clear the map. If not, clear it and check the next run's list.
 
-Cards: [Slumber Cat](db:classes/class-2070), [Winged Warrior](db:classes/class-2080), [Flora Beast](db:classes/class-2110), [Nether Noble](db:classes/class-2160).
+Cards: [Slumber Cat](db:classes/class-2070), [Flora Beast](db:classes/class-2110), [Nether Noble](db:classes/class-2160).
 
-Done when: the four classes can be created at the Recruiter.
+Done when: the three classes can be created at the Recruiter.
 :::
 
 :::step{#007-episode-4-intruder at="Last, before 4-1" kind=story priority=required est=3m}
@@ -124,6 +123,17 @@ Done when: 4-3 is cleared. Its One Time Bonus is a Kung-Fu Muscle (Legendary).
 ::::
 
 ::area[4-4 Slime Hell]{ends="you clear 4-4"}
+
+:::step{#007-episode-4-winged-warrior at="Accept before deploying; turn in right after the clear" kind=unlock priority=recommended est=3m collects="class-winged-warrior"}
+### Unlock the Winged Warrior class
+1. At the **Quest Shop**, accept **"No Ordinary Bug!"**: defeat one **Archer**-class enemy.
+2. On 4-4, defeat at least one **Hunter**: they're Archers.
+3. Back at the base, turn the quest in.
+
+Cards: [Winged Warrior](db:classes/class-2080).
+
+Done when: Winged Warrior can be created at the Recruiter.
+:::
 
 ::::step{#007-episode-4-map-4-4 at="Whole map" kind=story priority=required est=10m}
 ### Clear 4-4 Slime Hell

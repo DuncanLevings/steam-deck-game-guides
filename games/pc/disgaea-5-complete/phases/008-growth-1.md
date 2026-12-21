@@ -37,7 +37,7 @@ These five quests have been at the **Quest Shop** since Episode 1. Each asks for
 
 A class's ranks open through **class mastery**: a unit of that class gains it by fighting, breaking objects and using support spells. Once any unit's mastery reaches the next rank, it moves up and that rank can be created at the Recruiter. For Fighter, Healer, Mage and Brawler, Rank 2 takes 64 mastery and Rank 3 takes 256.
 
-1. Field one unit each of Fighter, Healer, Mage and Brawler in your fights (the EXP-panel maps above work).
+1. Field your Fighter, Healer, Mage and Brawler [seats](hb:29-main-team) in your fights (the EXP-panel maps above work).
 2. Keep going until each reaches **Rank 2**, then **Rank 3** for Fighter, Mage and Brawler.
 3. Turn in each quest once its classes are ready:
    - **"Stealing Specialist"** (Thief): Brawler Rank 2.
@@ -51,9 +51,24 @@ Cards: [Thief](db:classes/class-1090), [Archer](db:classes/class-1110), [Gunner]
 Done when: all five classes can be created at the Recruiter.
 :::
 
+:::step{#008-growth-1-seats at="Once all five classes unlock, then back to levelling" kind=prep priority=recommended est=15m learn="hb:09-reincarnation,hb:29-main-team"}
+### Change your Fighter and Brawler seats' classes
+Your Fighter seat becomes a **Magic Knight** to earn the ranks the Sage and Celestial Host quests need later; your Brawler seat becomes a **Gunner** on its way to Professor. Mastery they already earned stays with them.
+
+1. Wait until all five quests in the step above are turned in: they need these two seats' Fighter and Brawler ranks first.
+2. Save in your main slot.
+3. At the **Strategy Assembly**, propose the **reincarnation** bill for your Fighter seat. On the reincarnation screen, pick **Magic Knight** and the best **quality** your Mana covers. A first reincarnation costs 100 Mana plus the quality. Pass the bill and spend the bonus points on ATK and INT.
+4. Do the same for your Brawler seat, picking **Gunner**; spend its points on HIT and ATK.
+5. Put both back in the levelling above, inside the tower (not at the bottom), until they're back to **Lv 30**. Give the Gunner a gun.
+
+If the ranks aren't there by the end of this block, save this step for later and do it at the start of Growth block 2.
+
+Done when: your Fighter seat is a Magic Knight and your Brawler seat a Gunner, both Lv 30 or higher.
+:::
+
 ::area[Base after levelling]{ends="you start Episode 5"}
 
-:::step{#008-growth-1-reincarnate at="After the levelling" kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead"}
+:::step{#008-growth-1-reincarnate at="After the levelling" kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead" deprecated="Superseded by the seat class changes; see 008-growth-1-seats"}
 ### Try reincarnation on a spare unit
 This is **only to learn how reincarnation works**. At Lv 30 a unit has banked few levels, and a spare unit doesn't fight anyway, so the stat gain is minor. The main team reincarnates later, once levelling back up is fast.
 

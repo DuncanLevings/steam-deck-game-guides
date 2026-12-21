@@ -63,7 +63,7 @@ A bill lets a unit pick a **subclass**. It then levels that class too, and learn
 
 ## Which classes to build
 
-The team plan is 5 attackers and 5 supports. The endgame builds topic ([Endgame builds](hb:24-endgame-builds)) names the classes; early on, field whatever is strongest and unlock classes as you go.
+The team plan is 5 attackers and 5 supports. [Main team by stage](hb:29-main-team) names them and says when each joins. Five are generics you create in Episode 1 and move into new classes by [reincarnation](hb:09-reincarnation) as classes unlock, so the ranks they earn on the way unlock the next classes.
 
 
 :::variant{when="mod:overlord-v3"}

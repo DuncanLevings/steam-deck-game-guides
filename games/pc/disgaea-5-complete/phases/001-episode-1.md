@@ -90,6 +90,21 @@ Cards: [Kunoichi](db:classes/class-1250), [Sorcerer](db:classes/class-1260), [Ce
 Done when: all three show as Received.
 :::
 
+:::step{#001-episode-1-main-ten at="Before leaving for 1-2" kind=prep priority=recommended est=8m learn="hb:29-main-team"}
+### Create the rest of your main ten
+Your healer and mage are two of five generic **seats** that change class later and end up in the endgame team, so nothing you train on them is wasted.
+
+1. At the **Recruiter**, create three more units, best capability you can afford:
+   - a **Warrior** or **Valkyrie** (Fighter class);
+   - a **Martial Artist** or **Fight Mistress** (Brawler class);
+   - a **Maid**.
+2. Equip each from the **Weapon Shop** with the starter set or better: a sword or spear for the Fighter, fists for the Brawler, a gun for the Maid.
+3. Your ten are now: **Killia**, **Metallia**, the five seats, and three **stand-ins**: **Seraphina**, **Girl Laharl** and **Nisa**. Nisa's slot goes to :spoiler[Red Magnus] once he joins after 1-5.
+4. Give stand-ins shop gear only: no Chara World runs, reincarnations or rare Innocents. They leave the ten by Episode 5.
+
+Done when: the five seats are on your roster with weapons equipped.
+:::
+
 ::area[1-2 Shriveled Vein]{ends="you clear 1-2"}
 
 ::::step{#001-episode-1-map-1-2 at="Whole map" kind=story priority=required est=5m}

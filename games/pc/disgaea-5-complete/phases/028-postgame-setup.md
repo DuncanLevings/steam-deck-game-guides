@@ -10,25 +10,21 @@ The story is over and the real game begins. This phase fixes who the endgame tea
 
 ::area[At the base]{ends="the post-game levelling starts"}
 
-:::step{#028-postgame-setup-team at="First" kind=info priority=required est=15m learn="hb:24-endgame-builds"}
-### Pick the endgame team: 5 attackers and 5 supports
-Every later phase builds these ten units. Attackers get every strongest-state target; supports need Lv 9999 and their role Evilities.
+:::step{#028-postgame-setup-team at="First" kind=info priority=required est=15m learn="hb:29-main-team,hb:24-endgame-builds"}
+### Confirm the endgame team: 5 attackers and 5 supports
+Every later phase builds these ten units. Attackers get every strongest-state target; supports need Lv 9999 and their role Evilities. If you followed the [team plan](hb:29-main-team), they're already your ten.
 
-1. **Supports** (create any you don't have at the **Recruiter**): a **Celestial Host** (Angel Song), a **Chimera** (Evil Eye), a **Professor**, a **Maid** and **Christo**.
-2. **Attackers**: your choice of five. A good default:
-   - a **Sage**: your Land Decimator unit for the Item World and prisoner maps;
-   - **Killia**: strong single-target skills, and a counter build later;
-   - a **Magic Knight**: the best non-DLC single-target damage;
-   - two of **Metallia**, **Sicily** (the best tank), an **Armor Knight** or **Usalia**.
-3. Pick the units you've already trained most where you can: everyone restarts the climb to Lv 9999, but stronger units clear the early post-game faster.
-4. In the app, note your ten in this step's notes so later phases can say "the team".
+1. **Supports**: a **Celestial Host** (Angel Song), a **Chimera** (Evil Eye), a **Professor**, a **Maid** and **Christo**.
+2. **Attackers**: a **Sage** (your Land Decimator unit for the Item World and prisoner maps), **Killia**, **Usalia**, **Metallia** and **Pram**. **Sicily** can take Metallia's place if that's who you trained.
+3. Any seat change from [Growth block 3](step:024-growth-3-seats) you saved for now: do it first, then level the reincarnated seats with the rest.
+4. If you're joining the plan late, use the units you've trained most in the same roles: everyone climbs to Lv 9999 from here, but stronger units clear the early post-game faster.
 
-Done when: you've chosen five attackers and five supports and all ten are on your roster.
+Done when: your five attackers and five supports are all on your roster and in their final classes.
 :::
 
 :::step{#028-postgame-setup-overlord-roster at="With the team choice" kind=info priority=recommended est=5m when="mod:overlord-v3" learn="hb:24-endgame-builds,hb:25-overlord-edition#other-imported-recruits"}
 ### Overlord roster choices
-The mod's imported units can take attacker slots. Suggested: **Majin** and **Android** as attackers 4 and 5. Keep the **Sage** (Land Decimator) and normal **Usalia** if you planned on her.
+The mod's imported units can take attacker slots. **Majin** and **Android** can replace **Metallia** and **Pram**; they start from their join level, so the swap costs the training those two already have. Keep the **Sage** (Land Decimator), **Killia** and normal **Usalia**.
 
 - **Majin**: always in Revenge Mode (+30% stats, +50% power, 25% less damage taken), but can't Overload.
 - **Android**: use **Firepower Mode** or **Nanite Shell**. **One-Woman Army** only works when she fights alone.

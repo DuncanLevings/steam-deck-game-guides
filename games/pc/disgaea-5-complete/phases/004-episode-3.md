@@ -32,7 +32,7 @@ The **Strategy Assembly** opens at the start of the episode. Bills cost Mana fro
 
 If a bill fails, choose **Give Up** and propose it again after bribing more senators. Don't force it yet; that's a later step.
 
-While you're here, accept **"Capture Enemies!"** (10 captures), **"Boost Pop"** (10 Netherworld citizens from interrogation) and **"1 HL Savings"** (hold 100,000 HL at once) at the Quest Shop. All three finish through the systems this episode opens; the Angel Cake from 1 HL Savings is needed in Episode 4, so don't let your HL drop far below 100,000 before you turn it in.
+While you're here, accept **"1 HL Savings"** (hold 100,000 HL at once) at the Quest Shop. Its Angel Cake is needed in Episode 4, so don't let your HL drop far below 100,000 before you turn it in.
 
 Done when: the Cheat Shop is open and Enemy Strength is 3★.
 :::
@@ -97,6 +97,20 @@ A Fighter and a Lady Fighter (Lv 12) by your Base Panel, 8 Catsabers and 5 Misch
 
 Done when: 3-2 is cleared and the Interrogation Room opens. Its One Time Bonus is a Bardiche (a Legendary spear; keep it).
 ::::
+
+::area[Base after 3-2]{ends="you leave for 3-3"}
+
+:::step{#004-episode-3-capture-quests at="Before leaving for 3-3" kind=unlock priority=recommended est=2m learn="hb:14-prisoners-extracts"}
+### Accept the capture and population quests
+These two quests only appear at the **Quest Shop** once 3-2 is cleared.
+
+1. Accept **"Capture Enemies!"** (capture 10 enemies).
+2. Accept **"Boost Pop"** (gain 10 Netherworld citizens from interrogation).
+
+Both finish through capturing and the Interrogation Room, which the next maps use.
+
+Done when: both quests are accepted.
+:::
 
 ::area[3-3 Hole-in-the-Wall]{ends="you clear 3-3"}
 

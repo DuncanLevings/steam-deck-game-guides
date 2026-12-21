@@ -34,3 +34,5 @@ Blocked: GameFAQs Draken70 item list and walkthrough (403 to the agent fetcher, 
 - Quests Capture Enemies! and Boost Pop open after 3-2 (RenamonFOX); 1 HL Savings from Ep 3; keep ~100,000 HL for it.
 - 3-4: Draken70/MasterVG782: the Null Enemy Boost sits under the 3 Nemophilas only. RenamonFOX geo puzzle: throw green onto blue, break it.
 - Force bill: I Need More War Funds! (10 Mana, 1% approval, "will surely be denied") is RenamonFOX's Netherworld Solutions method.
+
+- Owner correction (2026-12-21, while playing): "Capture Enemies!" and "Boost Pop" only appear at the Quest Shop after 3-2 is cleared. Moved out of 004-episode-3-assembly into new step 004-episode-3-capture-quests (area Base after 3-2).
