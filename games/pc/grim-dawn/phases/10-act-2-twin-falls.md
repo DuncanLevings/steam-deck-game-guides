@@ -12,7 +12,7 @@ Kill the outlaw leader to finish Act 2's main quest, then take his back door to 
 
 ::area[Cronley's Hideout]{ends="you reach the Twin Falls riftgate"}
 
-:::step{#10-act-2-twin-falls-hideout kind=story priority=required est=20m at="From the Cronley's Hideout riftgate to Cronley's door"}
+:::step{#10-act-2-twin-falls-hideout kind=story priority=required est=20m at="From the Cronley's Hideout riftgate to Cronley's door" learn="hb:04-devotion"}
 ### Fight through Cronley's Hideout
 Cronley's Hideout is the mine under Four Hills.
 
@@ -26,7 +26,7 @@ Cronley's Hideout is the mine under Four Hills.
 Done when: Martin is dead and you're at Cronley's door.
 :::
 
-::::step{#10-act-2-twin-falls-cronley kind=boss priority=required est=12m at="Cronley's room"}
+::::step{#10-act-2-twin-falls-cronley kind=boss priority=required est=12m at="Cronley's room" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Darius Cronley]
 **Prep:** health potions full, skill and devotion points spent. **Aether resistance** matters most, then armour. You can talk to him before the fight; asking about **Elsa** tells you what happened to her (optional).
 
@@ -110,7 +110,7 @@ Done when: Old Scars is in your log.
 1. Enter the **Swarming Hive**, the wasp cave south of Twin Falls.
 2. Open its **Exalted Stash**, which sits in one of two spots in the cave.
 3. Kill **Ulraprax, the Hive Matriarch**, the cave's boss.
-4. If **A Royal Remedy** is in your log, pick up **Royal Jelly** from the wasps and the wasp nests until you hold **3**. It's a rare drop; if you're short, the Stirring Hive off the Rocky Coast and the wasp nests in Staunton Mine also drop it.
+4. If **A Royal Remedy** is in your log, pick up **[Royal Jelly](db:items/item-craft-royaljelly)** from the wasps and the wasp nests until you hold **3**. It's a rare drop; if you're short, the Stirring Hive off the Rocky Coast and the wasp nests in Staunton Mine also drop it.
 
 Done when: the stash is open and Ulraprax is dead.
 :::
@@ -140,6 +140,8 @@ There's no riftgate inside the Undercity, so the first job is to reach the one p
 Done when: the Broken Hills riftgate is active and A Merciful End is in your log.
 :::
 
+::area[Back in the Undercity]{ends="you leave the Undercity"}
+
 :::step{#10-act-2-twin-falls-oligarchs kind=story priority=recommended est=15m at="Back inside, the first and second levels"}
 ### Kill the three spirits for Old Scars
 1. Walk back into the Undercity through the exit.
@@ -159,7 +161,7 @@ Done when: all three spirits are dead. Old Scars then sends you to Kalderos in t
 Done when: the shrine is restored.
 :::
 
-:::step{#10-act-2-twin-falls-fragments kind=story priority=optional est=5m at="Lecterns in and around the Undercity" verify="The sources don't give how many Forgotten Fragments the quest needs, or whether it completes on its own or needs a hand-in. To be confirmed while playing."}
+:::step{#10-act-2-twin-falls-fragments kind=story priority=optional est=5m at="Lecterns in and around the Undercity" verify="The sources don't give how many Forgotten Fragments the quest needs, or whether it completes on its own or needs a hand-in. To be confirmed while playing." learn="hb:06-crafting"}
 ### Finish The Depths of Old Arkovia
 1. Check the quest's fragment count in your log.
 2. If you're still short after the Undercity, an extra lectern appears above ground near the Undercity in one of three spots, one per game session. The count carries over, so pick up one each time you pass.

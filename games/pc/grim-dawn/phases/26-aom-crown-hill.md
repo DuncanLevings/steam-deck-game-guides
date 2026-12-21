@@ -34,7 +34,7 @@ Done when: The Living Factory is in your log.
 
 ::area[Crown Hill]{ends="you go down into the Infestation"}
 
-:::step{#26-aom-crown-hill-vents kind=story priority=required est=20m at="Around the edges of Crown Hill"}
+:::step{#26-aom-crown-hill-vents kind=story priority=required est=20m at="Around the edges of Crown Hill" learn="hb:04-devotion"}
 ### Destroy the three exhaust vents
 1. Find the **northern**, **eastern** and **southern exhaust vents** around the edges of Crown Hill; the quest marks them. Destroy each one.
 2. On the way, restore the **Crown Hill** shrine by killing the monsters that appear when you use it.
@@ -43,7 +43,7 @@ Done when: The Living Factory is in your log.
 Done when: all three vents are destroyed.
 :::
 
-::::step{#26-aom-crown-hill-valaxteria kind=boss priority=optional est=10m at="A house near the Crown Hill shrine"}
+::::step{#26-aom-crown-hill-valaxteria kind=boss priority=optional est=10m at="A house near the Crown Hill shrine" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Valaxteria]
 **Prep:** fire resistance first, then physical; stun resistance helps. She waits in a house near the Crown Hill shrine.
 
@@ -64,7 +64,7 @@ Done when: Valaxteria is dead or skipped.
 
 ::::step{#26-aom-crown-hill-rugia kind=story priority=optional est=5m at="The Coven's Refuge, by riftgate"}
 ### Take The Other You from Seer Rugia
-Only if you're **Honored** with the **Coven of Ugdenbog**. If you aren't, skip this and the Allostria step below; on Ultimate that costs a skill point, so come back once you're Honored.
+Only if you're **Honored** with the **[Coven of Ugdenbog](db:factions/faction-coven)**. If you aren't, skip this and the Allostria step below; on Ultimate that costs a skill point, so come back once you're Honored.
 
 1. Take the riftgate to the **Coven's Refuge** and talk to **Seer Rugia**: **The Other You** starts.
 2. Take the **Crown Hill** riftgate back.
@@ -84,18 +84,18 @@ There's no riftgate from here to the end of the campaign; open a Personal Rift b
 
 1. Enter **The Infestation** at the north-east end of Crown Hill.
 2. Open the **Fleshwarped Stash**, the area's one-shot chest.
-3. Fight on to the way down into the **Fleshworks**.
+3. Fight on through the Infestation. The way down into the **Fleshworks** is at its end; the next step comes first if you have The Other You.
 
 :::variant{when="pass:ultimate"}
 On Ultimate the Infestation has a shrine: restore it by killing the monsters that appear when you use it.
 :::
 
-Done when: you're at the entrance to the Fleshworks.
+Done when: you've opened the stash and fought through to the end of the Infestation.
 ::::
 
 ::::step{#26-aom-crown-hill-allostria kind=boss priority=optional est=15m at="Behind the living flesh door in the north of the Infestation"}
 ### Defeat :spoiler[Allostria, the Mindthief]
-**Prep:** cold resistance first, then physical; freeze resistance helps. Only with **The Other You** in your log: the **Living Flesh Door** in the north of the Infestation stays shut without it. Talk to her first; every answer ends in the fight.
+**Prep:** cold resistance first, then physical; freeze resistance helps. Only with **The Other You** in your log: the **Living Flesh Door** in the north of the Infestation stays shut without it. Talk to her first.
 
 :::threats
 - **Shadow strike:** she blinks to you for heavy cold and physical damage, taking 15% of your current health.
@@ -110,7 +110,9 @@ Done when: you're at the entrance to the Fleshworks.
 3. If she wins, come back from your Personal Rift and try again.
 :::
 
-Done when: Allostria is dead and The Other You is complete, or you didn't have the quest.
+Then go on to the way down into the **Fleshworks**.
+
+Done when: Allostria is dead and The Other You is complete, or you didn't have the quest; you're at the entrance to the Fleshworks.
 ::::
 
 ::area[The Fleshworks]{ends="you open the door to the Sanctum of Flesh"}
@@ -140,7 +142,7 @@ Done when: Krieg is dead and Burn The Womb is complete.
 
 ::::step{#26-aom-crown-hill-guardians kind=boss priority=required est=20m at="The east side and the door to the Sanctum of Flesh"}
 ### Defeat the guardians of the Sanctum of Flesh
-**Prep:** poison and acid resistance, then fire and aether; stun resistance helps. **Rodalgar, the Flesh Collector** is on the east side of the Fleshworks, and **Hagalvar, the Bone Monger** waits near the door to the Sanctum of Flesh. A hidden spoil is also on the east side.
+**Prep:** poison and acid resistance, then fire and aether; stun resistance helps. **:spoiler[Rodalgar, the Flesh Collector]** is on the east side of the Fleshworks, and **:spoiler[Hagalvar, the Bone Monger]** waits near the door to the Sanctum of Flesh. A hidden spoil is also on the east side.
 
 :::threats
 - **Both:** a bite of poison and physical that takes 18% of your current health; a charge that stuns; an aether blast around them (9 m) that stuns briefly. Below a quarter health each enrages for 40 seconds with 40% more damage.
@@ -159,11 +161,11 @@ Done when: Krieg is dead and Burn The Womb is complete.
 Done when: both guardians are dead and the Sanctum of Flesh is open.
 ::::
 
-::area[The Sanctum of Flesh]{ends="the Master of Flesh falls"}
+::area[The Sanctum of Flesh]{ends="you leave the Sanctum of Flesh"}
 
 ::::step{#26-aom-crown-hill-theodin kind=boss priority=required est=25m at="The Sanctum of Flesh"}
 ### Defeat :spoiler[the Master of Flesh, Theodin Marcell]
-**Prep:** aether resistance first, then physical, lightning and fire; stun resistance helps. Potions full, points spent, a Personal Rift open just outside. He fights in three forms and resists everything equally.
+**Prep:** aether resistance first, then physical, lightning and fire; stun resistance helps. Potions full, points spent, a Personal Rift open just outside.
 
 :::variant{when="pass:ultimate"}
 The kill on Ultimate earns this boss's second achievement.
@@ -206,7 +208,7 @@ Done when: The Living Factory is complete.
 
 ::::step{#26-aom-crown-hill-council kind=boss priority=optional est=20m at="The Chamber of the High Council, east of the Crown Hill riftgate"}
 ### Kill the High Council for Rise of the Insurgence
-Only if you've finished **The Blackiron Docks** and you're **Honored** with the Malmouth Resistance; then **Korinia** at the hideout offers **Rise of the Insurgence**. If not, set this step to Later.
+Only if you've finished **The Blackiron Docks** and you're **Honored** with the [Malmouth Resistance](db:factions/faction-malmouth); then **Korinia** at the hideout offers **Rise of the Insurgence**. If not, set this step to Later.
 
 **Prep:** aether resistance first, then lightning, cold and fire. The **Chamber of the High Council** is a tower at the south end of Crown Hill, east of the Crown Hill riftgate. The three councilmen are in its deepest room.
 

@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "keep-mythical-reagents",
-      "item": "Wendigo Spirit, Tainted Brain Matter, Ancient Heart, Blood of Ch'thon and Aetherial Missive",
+      "item": "[Wendigo Spirit](db:items/item-craft-wendigospirit), [Tainted Brain Matter](db:items/item-craft-taintedbrain), [Ancient Heart](db:items/item-craft-ancientheart), [Blood of Ch'thon](db:items/item-craft-bloodchthon) and [Aetherial Missive](db:items/item-craft-aetherialmissive)",
       "why": "The base of most Mythical blueprints (50 or more each) and of the Aetherial Mutagen conversion.",
       "where": "01-act-1-devils-crossing@normal",
       "source": "Heroes and bosses across the whole game",
@@ -10,7 +10,7 @@
     },
     {
       "id": "keep-eldritch-essence",
-      "item": "Eldritch Essence",
+      "item": "[Eldritch Essence](db:items/item-craft-eldritchessence)",
       "why": "Converts into Celestial Lotus (4 each) or Aspect of Beronath (5), both needed for every Ascended affix.",
       "where": "01-act-1-devils-crossing@normal",
       "source": "Heroes and bosses (over 160 sources)",
@@ -18,7 +18,7 @@
     },
     {
       "id": "keep-celestial-lotus",
-      "item": "Celestial Lotus",
+      "item": "[Celestial Lotus](db:items/item-craft-celestiallotus)",
       "why": "One per Ascended affix, and 51 blueprints use it.",
       "where": "01-act-1-devils-crossing@normal",
       "source": "Bosses and quest bosses (72 sources); :spoiler[Callagadra] always drops one",
@@ -26,7 +26,7 @@
     },
     {
       "id": "keep-aetherial-mutagen",
-      "item": "Aetherial Mutagen",
+      "item": "[Aetherial Mutagen](db:items/item-craft-aetherialmutagen)",
       "why": "Needed for every Ascended affix and for the Tonic of Reshaping that resets attributes.",
       "where": "01-act-1-devils-crossing@normal",
       "source": "Heroes and bosses; or 1 Wendigo Spirit and 10,000 Iron Bits at Gaius Ember in Lone Watch",
@@ -34,7 +34,7 @@
     },
     {
       "id": "keep-chthonic-seal",
-      "item": "Chthonic Seal of Binding",
+      "item": "[Chthonic Seal of Binding](db:items/item-craft-cultistseal)",
       "why": "Black Tallow and other component recipes use it.",
       "where": "03-act-1-cleanup-burrwitch-salazar@normal",
       "source": "Salazar 75%, Zaria 85%, :spoiler[Thall'Nosh] 80%, cultist heroes 57%",
@@ -42,7 +42,7 @@
     },
     {
       "id": "keep-skeleton-keys",
-      "item": "Skeleton Keys",
+      "item": "[Skeleton Keys](db:items/item-craft-skeletonkey)",
       "why": "Each run of a sealed or key dungeon costs one, and the endgame runs those dungeons over and over.",
       "where": "03-act-1-cleanup-burrwitch-smith@normal",
       "source": "Crafted at a blacksmith; also stocked by the Tomb of the Heretic's merchant",
@@ -50,7 +50,7 @@
     },
     {
       "id": "keep-warden-items",
-      "item": "Warden's Judgment and Warden's Fortress",
+      "item": "[Warden's Judgment](db:items/item-b001-bluntb) and [Warden's Fortress](db:items/item-b001-shieldb)",
       "why": "A strong levelling weapon for any skeleton or pet build, from one boss only.",
       "where": "03-act-1-warden-boss@normal",
       "source": ":spoiler[Warden Krieg]",
@@ -58,7 +58,7 @@
     },
     {
       "id": "keep-royal-jelly",
-      "item": "Royal Jelly",
+      "item": "[Royal Jelly](db:items/item-craft-royaljelly)",
       "why": "Royal Jelly potions and balms.",
       "where": "09-act-2-arkovia-rocky-coast@normal",
       "source": "Ronaprax always; giant-wasp heroes 50%; wasp nests",
@@ -74,7 +74,7 @@
     },
     {
       "id": "keep-bloodsworn-signet",
-      "item": "Bloodsworn Signet",
+      "item": "[Bloodsworn Signet](db:items/item-b005a-ring)",
       "why": "A rare that only one boss drops.",
       "where": "14-act-3-darkvale-karroz@normal",
       "source": ":spoiler[Thall'Nosh]",
@@ -82,7 +82,7 @@
     },
     {
       "id": "keep-spectral-crown",
-      "item": "Spectral Crown",
+      "item": "[Spectral Crown](db:items/item-b015a-head)",
       "why": "A pet helm (+3 Raise Skeletons, pet damage and health) that only one monster drops.",
       "where": "14-act-3-darkvale-myla@normal",
       "source": "The Wraith of Sorrows, always",
@@ -90,7 +90,7 @@
     },
     {
       "id": "keep-zaria-pendant",
-      "item": "Zaria's Pendant",
+      "item": "[Zaria's Pendant](db:items/item-b004a-necklace)",
       "why": "A Shaman and pet amulet that nothing else drops.",
       "where": "14-act-3-darkvale-village@normal",
       "source": "Zaria, the Carver, always",
@@ -98,7 +98,7 @@
     },
     {
       "id": "keep-manticore-eye",
-      "item": "Manticore Eye",
+      "item": "[Manticore Eye](db:items/item-craft-manticore)",
       "why": "19 blueprints use it.",
       "where": "15-act-3-side-areas-jagged@normal",
       "source": "Manticore heroes and two quest manticores 30%, Deathstalkers 25%",
@@ -106,7 +106,7 @@
     },
     {
       "id": "keep-hidden-path-legguards",
-      "item": "Dreeg-Sect, Solael-Sect and Bysmiel-Sect Legguards",
+      "item": "Dreeg-Sect, Solael-Sect and [Bysmiel-Sect Legguards](db:items/item-b003a-legs)",
       "why": "Rolled-affix legs, each from one Guardian only; good copies fill resistances for many builds.",
       "where": "16-hidden-path-dreeg@normal",
       "source": "The three Guardians of the Hidden Path",
@@ -122,7 +122,7 @@
     },
     {
       "id": "keep-spaulders-of-mogdrogen",
-      "item": "Spaulders of Mogdrogen",
+      "item": "[Spaulders of Mogdrogen](db:items/item-c030-shoulder)",
       "why": "Pet shoulders (+40% pet damage) from the two Mogdrogen fights only.",
       "where": "18-act-4-plains-mogdrogen@normal",
       "source": "Mogdrogen the Wolf on Normal and Elite, or the Avatar of Mogdrogen at his shrine",
@@ -138,7 +138,7 @@
     },
     {
       "id": "keep-watcher-belts",
-      "item": "Chains of Brandis, Ordas and Ygraad",
+      "item": "[Chains of Brandis](db:items/item-b009a-waist), Ordas and Ygraad",
       "why": "Belts with skill bonuses, each from one Watcher only.",
       "where": "20-port-valbury@normal",
       "source": "The three Watchers in Port Valbury",
@@ -154,7 +154,7 @@
     },
     {
       "id": "keep-ugdenbloom",
-      "item": "Ugdenbloom",
+      "item": "[Ugdenbloom](db:items/item-craft-ugdenbloom)",
       "why": "The level-75 components take 8-16 each, and it converts into Celestial Lotus and Frozen Aster.",
       "where": "23-aom-ugdenbog@normal",
       "source": "Swamp golems and living-plant heroes (70-90%)",
@@ -186,7 +186,7 @@
     },
     {
       "id": "keep-bloodbound-totem",
-      "item": "Bloodbound Totem",
+      "item": "[Bloodbound Totem](db:items/item-craft-bloodboundtotem)",
       "why": "15 blueprints use it.",
       "where": "30-foa-utak-kunar-gulder@normal",
       "source": "Vessera Gulder always; Nyarlathon 35%; the frozen north's bosses 8-20%",
@@ -194,7 +194,7 @@
     },
     {
       "id": "keep-soul-echo",
-      "item": "Soul Echo",
+      "item": "[Soul Echo](db:items/item-craft-soullesser)",
       "why": "Six Echoes and 25,000 Iron Bits make a Soul Fragment at the Kurnhold smiths or the Runed Orb; every Ascended affix takes 5 Fragments.",
       "where": "32-foa-black-citadel-swordsman@normal",
       "source": ":spoiler[The Obsidian Swordsman] and :spoiler[Beronath] 30%, the Dread always, and 42 chest tables",
@@ -258,7 +258,7 @@
     },
     {
       "id": "keep-eyes-of-mogdrogen",
-      "item": "Eyes of Mogdrogen's Chosen",
+      "item": "[Eyes of Mogdrogen's Chosen](db:items/item-d322-head)",
       "why": "A level-94 helm that only one fight drops.",
       "where": "32-foa-black-citadel-wolf@ultimate",
       "source": "Mogdrogen the Wolf, always, when you fight him on Ultimate",
@@ -266,7 +266,7 @@
     },
     {
       "id": "keep-beronath-horn",
-      "item": "Beronath's Voidlost Horn",
+      "item": "[Beronath's Voidlost Horn](db:items/item-d314-scepter)",
       "why": "Only one boss drops it.",
       "where": "32-foa-black-citadel-beronath@ultimate",
       "source": ":spoiler[Beronath]",
@@ -274,7 +274,7 @@
     },
     {
       "id": "keep-ashes-of-awakening",
-      "item": "Ashes of Awakening",
+      "item": "[Ashes of Awakening](db:items/item-craft-awakeningashes)",
       "why": "Every Awakening takes 8 and every Ascended affix 2; 165 blueprints use them.",
       "where": "41-ascendant",
       "source": "Voidmarked heroes 60%, Voidmarked containers",
@@ -282,7 +282,7 @@
     },
     {
       "id": "keep-faction-component-blueprints",
-      "item": "Silvercore Bolts, Aether Soul, Mark of Mogdrogen and Black Tallow blueprints",
+      "item": "[Silvercore Bolts](db:items/item-compb-silvercorebolts), [Aether Soul](db:items/item-compa-aethersoul), [Mark of Mogdrogen](db:items/item-compb-markofmogdrogen) and [Black Tallow](db:items/item-compa-blacktallow) blueprints",
       "why": "Components many builds socket; read each blueprint once bought.",
       "where": "42-reputation-1-plan",
       "source": "Quartermasters at Respected: Devil's Crossing (Bolts, Aether Soul), the Rovers (Mark of Mogdrogen), Kymon's Chosen or the Order (Black Tallow); buy them as soon as you reach Respected",
@@ -306,7 +306,7 @@
     },
     {
       "id": "keep-mantle-of-mogdrogen",
-      "item": "Mantle of Mogdrogen",
+      "item": "[Mantle of Mogdrogen](db:items/item-d020-shoulder)",
       "why": "Pet shoulders (+50% pet damage) from one Ultimate fight only.",
       "where": "48-superbosses-1-avatar",
       "source": "The :spoiler[Avatar of Mogdrogen] on Ultimate",
@@ -330,7 +330,7 @@
     },
     {
       "id": "keep-frozen-aster",
-      "item": "Frozen Aster",
+      "item": "[Frozen Aster](db:items/item-craft-frozenaster)",
       "why": "Ten make an Aspect of Beronath at the Runed Orb; every Ascended affix takes one.",
       "where": "49-endgame-farm-2-tomb",
       "source": "Glacial Defiler about 15%, 98 chest tables, and the Tomb of the Heretic's merchant",
@@ -346,7 +346,7 @@
     },
     {
       "id": "keep-celestial-essence",
-      "item": "Celestial Essence",
+      "item": "[Celestial Essence](db:items/item-craft-sacrifice)",
       "why": "A rare reagent with a single source.",
       "where": "49-endgame-farm-2-tomb",
       "source": ":spoiler[Grand Magus Morgoneth], about 10%",
@@ -370,7 +370,7 @@
     },
     {
       "id": "keep-mark-of-nerf",
-      "item": "Mark of Nerf",
+      "item": "[Mark of Nerf](db:items/item-b3000-medal)",
       "why": "Only one superboss drops it.",
       "where": "52-superbosses-2-uber-nerfatal",
       "source": "The stronger :spoiler[N'erfatal]",

@@ -1,5 +1,5 @@
 // A build's plan against the character's progress: current stage and bracket, goals that are due, catch-up,
-// the loot watch for where the player is, and the keep list.
+// the loot watch for where the player is, how to play the build at this stage, and the keep list.
 import type { BuildGoal, BuildMeta, GameManifest, KeepItem, StepMeta } from '../content-types';
 import type { GameProgress } from './store';
 import { isSettled, nextStep, phaseIndex, visibleSteps } from './content';
@@ -73,6 +73,23 @@ export function lootByPlace(m: GameManifest, prog: GameProgress, build: BuildMet
     else out.current = l;
   }
   return out;
+}
+
+type Play = BuildMeta['play'][number];
+
+/** How-to-play blocks in the order the Build tab shows them: the block for every stage, the current stage's (open),
+ *  then the other stages' (closed, marked Earlier or Later). The every-stage block opens only when no stage block is
+ *  current, so the bracket below stays close on a short screen. */
+export function playByStage(build: BuildMeta, prog: GameProgress): { play: Play; open: boolean; when?: 'Now' | 'Earlier' | 'Later' }[] {
+  const stageAt = (x?: string) => build.stages.findIndex((s) => s.id === x);
+  const at = stageAt(currentStage(build, prog));
+  const staged = build.play.filter((p) => p.stage).map((play) => {
+    const i = stageAt(play.stage);
+    return { play, open: i === at, when: i === at ? 'Now' as const : i < at ? 'Earlier' as const : 'Later' as const };
+  });
+  const now = staged.filter((r) => r.open);
+  const all = build.play.filter((p) => !p.stage).map((play) => ({ play, open: !now.length }));
+  return [...all, ...now, ...staged.filter((r) => !r.open)];
 }
 
 /** The phase a keep-list item can first be had in (its where= is a step or a phase). */

@@ -9,7 +9,7 @@ recommendedLevel: "100"
 
 The route ends here. Check the character sheet against the strongest state, then the proof targets the earlier blocks set; anything short points back to the step that fixes it.
 
-:::step{#58-final-state-sheet kind=info priority=required est=15m learn="hb:03-character-progression"}
+:::step{#58-final-state-sheet kind=info priority=required est=15m learn="hb:03-character-progression,hb:12-endgame-modes"}
 ### Check the character against the strongest state
 1. **Level 100**, the cap.
 2. **Skill points: 250 in all**: 237 from levels plus 13 from quests (2 each on Normal and Elite, 9 on Ultimate, including the three Shattered Realm quests and The Dread). If you're short, the character screen's total shows it; the coverage view lists the quest steps.
@@ -22,7 +22,7 @@ The route ends here. Check the character sheet against the strongest state, then
 Done when: every line above matches, or each gap is noted with the step that closes it.
 :::
 
-:::step{#58-final-state-proof kind=info priority=recommended est=15m}
+:::step{#58-final-state-proof kind=info priority=recommended est=15m learn="hb:13-superbosses,hb:12-endgame-modes"}
 ### Confirm the proof targets
 These are the fights that show the build is finished; each was a step earlier in the endgame.
 

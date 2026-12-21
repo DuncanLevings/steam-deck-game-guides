@@ -12,7 +12,7 @@ Sweep the Blood Grove for Homestead and for your faction, then go through the Vi
 
 ::area[The Blood Grove]{ends="you take the riftgate back to Sorrow's Bastion"}
 
-:::step{#14-act-3-darkvale-burn kind=story priority=recommended est=8m at="On the road north from Sorrow's Bastion"}
+:::step{#14-act-3-darkvale-burn kind=story priority=recommended est=8m at="On the road north from Sorrow's Bastion" learn="hb:09-factions"}
 ### Settle Rallia's fate
 1. Walk north from the **Sorrow's Bastion** riftgate. On the east side of the road, south-west of the grove's centre, four people stand around a stake. Talk to **Nathaniel Thorn**: **Burn the Taken** starts.
 2. Talk to **Rallia**, the young woman they mean to burn, then pick a side.
@@ -23,11 +23,11 @@ Sweep the Blood Grove for Homestead and for your faction, then go through the Vi
 Done when: Burn the Taken is complete.
 :::
 
-::::step{#14-act-3-darkvale-grove kind=story priority=required est=25m at="Across the Blood Grove"}
+::::step{#14-act-3-darkvale-grove kind=story priority=required est=25m at="Across the Blood Grove" learn="hb:06-crafting"}
 ### Rescue the farmers and sweep the grove
 1. Touch the **Blood Grove** riftgate. A hidden merchant stands near it, not shown on the map; his stock is random and can include unique items and epic blueprints, so look at what he has.
 2. In the cult camps at the **centre of the grove**, find the cages of captured farmers. Talk to **Lisandra Avery** in her cage and open a riftgate to send them to Homestead.
-3. Pick up every **Black Legion insignia** you pass for A Final Salute. They're starred on the map, and there are more than the quest needs.
+3. Pick up every **[Black Legion](db:factions/faction-blacklegion) insignia** you pass for A Final Salute. They're starred on the map, and there are more than the quest needs.
 4. Kill Ch'thonic monsters as you go until you hold enough **Chthonic Seals of Binding**: 3 for your faction plus 1 for the shrine.
 
 :::variant{when="pick:order"}
@@ -42,7 +42,7 @@ Done when: the quest log says to return to Captain Somer, the insignia count is 
 1. Find the **devotion shrine** in the Blood Grove. **Bolvar, the Bloodbinder**, the grove's boss, often waits near it.
 
 :::variant{when="pass:normal"}
-2. Restore it with a **Chthonic Seal of Binding**.
+2. Restore it with a **[Chthonic Seal of Binding](db:items/item-craft-cultistseal)**.
 :::
 
 :::variant{when="pass:elite | pass:ultimate"}
@@ -70,7 +70,7 @@ Done when: Lumber for the Legion asks you to return to Serriv.
 
 1. Go to **Morton's Claim** at the east end of the Blood Grove and on to its far north-east corner. Talk to **Myla Finegan** outside a collapsed cave: **A Stranger in Need** starts.
 2. Give her the Dynamite. She clears the entrance to **The Bone Pit**; follow her in and talk to her again.
-3. She turns out to be a spirit that preys on travellers and attacks as the **Wraith of Sorrows**. Kill it: A Stranger in Need completes.
+3. :spoiler[She turns out to be a spirit that preys on travellers and attacks as the **Wraith of Sorrows**.] Kill it: A Stranger in Need completes.
 
 Done when: A Stranger in Need is complete.
 ::::
@@ -106,6 +106,14 @@ Done when: your faction's next mission is in your log.
 
 ::area[Fort Haron and Stonerend Quarry]{ends="you report back at Sorrow's Bastion"}
 
+:::step{#14-act-3-darkvale-quarry-shrine kind=collect priority=recommended est=12m at="Stonerend Quarry, north-east of the Blood Grove" when="pick:kymon & (pass:elite | pass:ultimate)" learn="hb:04-devotion"}
+### Restore the Stonerend Quarry shrine
+1. Go north-east from the Blood Grove into **Stonerend Quarry**. Its boss, **Venarius, the Backbreaker**, is optional.
+2. Use the **devotion shrine** and kill the monsters it summons to restore it. This shrine only exists on Elite and Ultimate.
+
+Done when: the shrine is restored.
+:::
+
 :::step{#14-act-3-darkvale-ravok kind=story priority=required est=12m at="Fort Haron, north-north-east of the Blood Grove riftgate" when="pick:kymon"}
 ### Kill Master Ravok at Fort Haron
 1. From the **Blood Grove** riftgate, head north-north-east to **Fort Haron**, now held by the Order.
@@ -125,18 +133,10 @@ Done when: Enemy of My Enemy is complete and The Sacred Ashes is in your log.
 4. The quarry has a **devotion shrine** on this difficulty: use it and kill the monsters it summons to restore it.
 :::
 
-Fort Haron, north-north-east of the Blood Grove riftgate, is held by Kymon's Chosen on this side, with **Sister Bravna, the Skybreaker** as its boss. It's optional.
+Fort Haron, north-north-east of the Blood Grove riftgate, is held by [Kymon's Chosen](db:factions/faction-kymonchosen) on this side, with **Sister Bravna, the Skybreaker** as its boss. It's optional.
 
 Done when: A Catalyst is complete and The Sacred Ashes is in your log.
 ::::
-
-:::step{#14-act-3-darkvale-quarry-shrine kind=collect priority=recommended est=12m at="Stonerend Quarry, north-east of the Blood Grove" when="pick:kymon & (pass:elite | pass:ultimate)" learn="hb:04-devotion"}
-### Restore the Stonerend Quarry shrine
-1. Go north-east from the Blood Grove into **Stonerend Quarry**. Its boss, **Venarius, the Backbreaker**, is optional.
-2. Use the **devotion shrine** and kill the monsters it summons to restore it. This shrine only exists on Elite and Ultimate.
-
-Done when: the shrine is restored.
-:::
 
 ::area[Village of Darkvale]{ends="you enter Darkvale Gate"}
 
@@ -146,22 +146,22 @@ Captain Somer says the cult's leader is north of Sorrow's Bastion, but the way t
 
 1. From the **Blood Grove** riftgate, cross the river to the south-west, then head north into the **Village of Darkvale**.
 2. **Zaria, the Carver** is the village's boss. She's optional.
-3. Carry on north through the village to the entrance of **Darkvale Gate**.
 
-Done when: you're at the entrance of Darkvale Gate.
+Done when: you're in the Village of Darkvale.
 :::
 
 :::step{#14-act-3-darkvale-village-shrine kind=collect priority=recommended est=5m at="In the village" learn="hb:04-devotion"}
 ### Restore the Village of Darkvale shrine
 1. Find the **devotion shrine** in the Village of Darkvale.
 2. Use it and kill the monsters it summons to restore it.
+3. Carry on north through the village to the entrance of **Darkvale Gate**.
 
-Done when: the shrine is restored.
+Done when: the shrine is restored and you're at the entrance of Darkvale Gate.
 :::
 
 ::area[Darkvale Gate]{ends="you leave by the exit behind Karroz's room"}
 
-::::step{#14-act-3-darkvale-karroz kind=boss priority=required est=25m at="The deepest room of Darkvale Gate"}
+::::step{#14-act-3-darkvale-karroz kind=boss priority=required est=25m at="The deepest room of Darkvale Gate" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Karroz, Sigil of Ch'thon]
 **Prep:** health potions full, skill and devotion points spent. **Chaos resistance** matters most, then vitality resistance. Touch any riftgate you pass in Darkvale Gate before the last room.
 

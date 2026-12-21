@@ -44,6 +44,7 @@ A later Steam patch or Grimarillion update changes these hashes: re-extract and 
 2. Extract `Text_EN.arc` (base, gdx1-3, survivalmode) and `mods/grimarillion/resources/text_en.arc` into `text-*`; copy `mods/grimarillion/resources/text_en/grimarillion/*.txt` into `text-grimarillion-loose`.
 3. Extract `Scripts.arc` and `Quests.arc` (base, gdx1-3, grimarillion) into `scripts-*` and `quests-*`.
 4. `py -I gd.py summary`, then `py -I tables.py`. Record counts below must match, or the build changed.
+5. `py -I gen_dbs.py` regenerates the pack's `data/*.json` (skills, devotions, factions, items); `py -I audit.py` re-runs the data audit (counts in `research/audit.md`).
 
 ## 3. Tables and validation
 

@@ -208,6 +208,42 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Question**: where Etram Fald, the Elite/Ultimate-only Act 3 smith, stands (one source: Tyrant's Hold).
 - **Tried**: `areaccelestialsmith.lua` (Act 3, Elite/Ultimate only, no place), systems.md single source. To be confirmed while playing.
 
+### 04-fg-conclave-urn
+- **Question**: where the hidden side path to the Conclave's urn leaves the road before the first riftgate.
+- **Tried**: W001 Act 7 and the D001 quest files (phase-notes/04-07-fg.md); neither gives the exact turn-off. To be confirmed while playing.
+
+### 04-fg-conclave-plateau-stash
+- **Question**: where on the Korvan Plateau the Exalted Stash sits.
+- **Tried**: the sources' chest lists and W001 Act 7 (area only). To be confirmed while playing.
+
+### 04-fg-conclave-hidden-refuge
+- **Question**: how you get into the Hidden Refuge north of the Temple of Osyr riftgate (it looks unreachable on the map).
+- **Tried**: W001 Act 7, Fandom area pages (phase-notes/04-07-fg.md). To be confirmed while playing.
+
+### 05-fg-korvan-sands-titanovore
+- **Question**: where in the Korvan Sands the Korvan Titanovore is.
+- **Tried**: Fandom Korvan Sands page (lists it), W001 Act 7. To be confirmed while playing.
+
+### 05-fg-korvan-sands-dreeg-report
+- **Question**: which creature group (Guardians of Ishtal or Okaloth's Unchained) is in the Temple of Osyr and which at the Cairan Docks.
+- **Tried**: W001 Act 7 text and a reader's comment, which disagree. To be confirmed while playing.
+
+### 06-fg-cult-grimmaw
+- **Question**: where in the Basalt Crags Grimmaw is.
+- **Tried**: Fandom Basalt Crags page, W001 Act 7 (area only). To be confirmed while playing.
+
+### 07-fg-eldritch-sun-sunward
+- **Question**: where in the Sunward Spire Azaleon waits.
+- **Tried**: Fandom Sunward Spire page (arena plus a ruined three-floor tower), W001 Act 7. To be confirmed while playing.
+
+### 10-act-2-twin-falls-fragments
+- **Question**: how many Forgotten Fragments The Depths of Old Arkovia needs, and whether it completes on its own or needs a hand-in.
+- **Tried**: W001 Act 2, W002 infoboxes, Fandom pages (phase-notes/09-11-act-2.md → Open). To be confirmed while playing.
+
+### ghol-acid-ritualist-bloodsworn-fate (build)
+- **Question**: whether a character pledged to a cult other than Bysmiel can reach the Temple of Ateph's lowest floor, where the sources describe Fate of the Bloodsworn.
+- **Tried**: the walkthroughs only describe the Bysmiel branch (research/state.md, owner decision 2026-12-21). To be confirmed while playing.
+
 <!-- One entry per open question:
 ### <step-id>
 - **Question**: what exactly is uncertain

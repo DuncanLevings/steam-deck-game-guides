@@ -73,7 +73,7 @@ On Normal, Bernard's reward includes an extra **inventory bag**.
 Done when: the barricade is destroyed.
 ::::
 
-::::step{#09-act-2-arkovia-lost-elder kind=story priority=recommended est=10m at="The ruined tower north of the mine, then the camp" missable="Decided at the hand-in: lying to Greven keeps the relic but gives no Rover reputation."}
+::::step{#09-act-2-arkovia-lost-elder kind=story priority=recommended est=10m at="The ruined tower north of the mine, then the camp" missable="Decided at the hand-in: lying to Greven keeps the relic but gives no Rover reputation." learn="hb:09-factions"}
 ### Find Elder Mathias and tell Greven the truth
 1. From the barricade, go north-north-west into the ruins and find **Elder Mathias** inside a broken tower.
 2. Return to the Rover camp.
@@ -95,7 +95,7 @@ Lying instead keeps a **Sacred Talisman** relic.
 Done when: The Lost Elder and Clearing the Way are both complete.
 ::::
 
-:::step{#09-act-2-arkovia-spined-cove kind=collect priority=recommended est=12m at="North-east of the Foothills riftgate"}
+:::step{#09-act-2-arkovia-spined-cove kind=collect priority=recommended est=12m at="North-east of the Foothills riftgate" learn="hb:04-devotion"}
 ### Clear Spined Cove for its shrine and stash
 1. Enter **Spined Cove**, a cave north-east of the Arkovian Foothills riftgate. Its enemies are ghosts.
 2. Find the **devotion shrine** and kill the monsters that appear when you use it.
@@ -110,7 +110,7 @@ Done when: the shrine is restored and the stash is open.
 1. Find the **devotion shrine** on **the Rocky Coast**.
 2. Restore it with the material it asks for: a **Frozen Heart** on Normal, a **Vengeful Wraith** on Elite and Ultimate.
 3. If you don't hold one yet, leave it: the shrine stays, and the Foothills riftgate is close for a later visit.
-4. The **Stirring Hive** just off the coast is a wasp cave with the boss **Ronaprax, the Grand Queen**. It's optional; its wasps and nests drop Royal Jelly, which a Rover quest asks for later.
+4. The **Stirring Hive** just off the coast is a wasp cave with the boss **Ronaprax, the Grand Queen**. It's optional; its wasps and nests drop [Royal Jelly](db:items/item-craft-royaljelly), which a Rover quest asks for later.
 
 Done when: the shrine is restored, or you've noted it for later.
 :::

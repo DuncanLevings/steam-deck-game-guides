@@ -53,13 +53,13 @@ Grimarillion v98 removed the pet resistance bonuses from many of its own items, 
 - **Let the pets lead.** Send them into a pack first and fight from behind them. When a fight goes badly, step back so the enemies stay on your pets.
 - **Turn on pet health bars.** You'll see when a pet is about to die and can re-summon it before the next pack.
 - **Bind celestial powers to pet skills** when your pets do most of the damage.
-- **Faction gear:** the Order of Death's Vigil sells gear that backs pet damage ([Factions](hb:09-factions)).
+- **Faction gear:** the [Order of Death's Vigil](db:factions/faction-orderdeathsvigil) sells gear that backs pet damage ([Factions](hb:09-factions)).
 - **Pet Hoarder:** one achievement asks for 18 pets out at once, and temporary pets count ([Have 18 pets out at once](step:57-cleanup-pets)).
 
 ## Common mistakes
 
 - **Leaving pets out where you mustn't hit anything.** Two secret quests punish it:
-  - the lost soul you lead to a circle in [the Story of D](step:27-story-of-d-secret-ritual) must not die;
+  - the lost soul you lead to a circle in [a secret quest](step:27-story-of-d-secret-ritual) must not die;
   - the maggot field before [the box-headed boss](step:08-crate-secret-maggot) fights back when anything touches a maggot.
 
   Clear the area, then dismiss your pets and take off gear that buffs them.

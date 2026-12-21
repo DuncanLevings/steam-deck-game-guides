@@ -35,6 +35,20 @@ gear:
       - { stage: final, item: "db:items/dawn-blade", via: "step:02-the-tower-sword" }
 ---
 
+::::play{#slime-slayer-play}
+- **Skill bar:** Light Bolt first, then Ward.
+- **Watch out for:** slimes split when they die; keep moving so the small ones don't surround you.
+::::
+
+::::play{#slime-slayer-play-levelling stage=levelling}
+- **In a fight:** cast Ward before a pack reaches you, then Light Bolt the nearest slime.
+- **Bosses:** the cave warden hits hard up close; stay at range and recast Ward each time it fades.
+::::
+
+::::play{#slime-slayer-play-final stage=final}
+- **In a fight:** Dawn Strike opens every fight; Light Bolt finishes what's left.
+::::
+
 ::::bracket{#slime-slayer-l-01-06 stage=levelling levels="1–6"}
 - **Skills:** put every point into Light Bolt.
 - **Attributes:** Spirit only.

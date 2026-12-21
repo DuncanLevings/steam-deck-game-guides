@@ -69,3 +69,5 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   3. After the gate: Stage 3 route skeleton (guide-authoring.md).
 - Gate / owner checkpoint status: research gate passed 2026-12-21; route skeleton approved 2026-12-21.
 - Loot watch and keep list 2026-12-21 (from loot.md): 16 loot blocks in the Ritualist build covering the whole route in its order, gear plan sources and bracket gear checks corrected (Zaria's pieces are Act 3, levels 34-37; Pummeler needs 20; Wendigo Gaze needs 40), build step `ghol-acid-ritualist-mogdrogen-eyes` (Mogdrogen the Wolf on Ultimate, after the Avatar superboss), keep.json with 48 entries. Open: the Wolf's attacks; whether Zaria, the Guardian of Bysmiel and Lunal'Valgoth can be refought for level-94 copies.
+
+- 2026-12-21: Stage 5 review passed (research/review.md, audit.md; databases generated). Browser check accepted by the owner without a run. status: complete. Open: boss/set/blueprint databases, cooldown reduction research, to-confirm.md items for play.

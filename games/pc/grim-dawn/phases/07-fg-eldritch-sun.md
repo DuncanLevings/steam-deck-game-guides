@@ -12,7 +12,7 @@ The last desert areas and the campaign's final boss. Talk to Uroboruuk before th
 
 ::area[Road to Korvan City]{ends="the Korvan City riftgate is yours"}
 
-:::step{#07-fg-eldritch-sun-nephos kind=collect priority=recommended est=10m at="Late on the road from the Infernal Wastes"}
+:::step{#07-fg-eldritch-sun-nephos kind=collect priority=recommended est=10m at="Late on the road from the Infernal Wastes" learn="hb:04-devotion"}
 ### Restore the shrine in the Tomb of Nephos
 1. From the **Infernal Wastes** riftgate, follow the Valley of the Chosen toward Korvan City. The **Tomb of Nephos** is in the second half of the road, just south of the Korvan City riftgate.
 2. Inside, restore the **Tomb of Nephos** shrine by killing the monsters that appear when you use it.
@@ -30,9 +30,9 @@ Done when: the Korvan City riftgate is active.
 
 ::area[Remnants of Korvan City]{ends="you enter the tomb"}
 
-::::step{#07-fg-eldritch-sun-messenger kind=boss priority=recommended est=25m at="The Pit of Atonement, off the road to the tomb"}
+::::step{#07-fg-eldritch-sun-messenger kind=boss priority=recommended est=25m at="The Pit of Atonement, off the road to the tomb" learn="hb:07-damage-and-resistances"}
 ### Silence :spoiler[Okaloth, the Messenger]
-**Prep:** fire resistance first, then pierce; armour helps. On the way from the **Korvan City** riftgate toward the tomb at the far end of the **Remnants of Korvan City**, a fork leads south-west into volcanic ground. Follow it to the **Pit of Atonement** and fight to the bottom. The boss fights in two forms.
+**Prep:** fire resistance first, then pierce; armour helps. On the way from the **Korvan City** riftgate toward the tomb at the far end of the **Remnants of Korvan City**, a fork leads south-west into volcanic ground. Follow it to the **Pit of Atonement** and fight to the bottom.
 
 :::variant{when="pass:ultimate"}
 On Ultimate, The Messenger also rewards an attribute point, and the kill earns this boss's second achievement.
@@ -54,7 +54,7 @@ On Ultimate, The Messenger also rewards an attribute point, and the kill earns t
 Done when: the Messenger is dead.
 ::::
 
-::::step{#07-fg-eldritch-sun-sunward kind=boss priority=optional est=25m at="The Sunward Spire, next to the Remnants" verify="Where in the Sunward Spire Azaleon waits isn't in the sources: the area is a small arena with a ruined three-floor tower behind it."}
+::::step{#07-fg-eldritch-sun-sunward kind=boss priority=optional est=25m at="The Sunward Spire, next to the Remnants" verify="Where in the Sunward Spire Azaleon waits isn't in the sources: the area is a small arena with a ruined three-floor tower behind it. To be confirmed while playing."}
 ### Defeat :spoiler[Azaleon, Gryphon Sovereign] at the Sunward Spire
 **Prep:** armour and bleeding resistance first, then lightning. The **Sunward Spire** joins the Remnants of Korvan City: a small arena with a path behind it to a ruined tower of three floors. Restore its shrine on the way (kill the monsters that appear when you use it). To be confirmed while playing: whether Azaleon is in the arena or in the tower.
 
@@ -81,7 +81,7 @@ Done when: Azaleon is dead and the Sunward Spire shrine is restored, or you've m
 
 ::::step{#07-fg-eldritch-sun-dravis kind=boss priority=required est=20m at="The tomb entrance at the end of the Remnants"}
 ### Defeat :spoiler[Dravis, Son of Uroboruuk]
-**Prep:** vitality, pierce and fire resistance; cold too, for his summons. At the far end of the **Remnants of Korvan City**, a fallen necromancer lies before the tomb's sealed entrance and a man stands over him. Talking to the fallen man before the fight changes nothing. Talk to the standing man: the talk turns into the fight.
+**Prep:** vitality, pierce and fire resistance; cold too. At the far end of the **Remnants of Korvan City**, a fallen necromancer lies before the tomb's sealed entrance and a man stands over him. Talking to the fallen man before the fight changes nothing. Talk to the standing man: the talk turns into the fight.
 
 :::threats
 - **Bone spears:** pierce, physical and vitality, alone or in a cone of five.
@@ -114,10 +114,10 @@ On Ultimate this quest also rewards a skill point.
 Done when: the seal is open.
 ::::
 
-:::step{#07-fg-eldritch-sun-pendant kind=collect priority=recommended est=2m at="Where Uroboruuk stood"}
+:::step{#07-fg-eldritch-sun-pendant kind=collect priority=recommended est=2m at="Where Uroboruuk stood" affects="24-aom-malmouth-outskirts-daila" ifSkipped="A Mother's Gift can't be finished on this difficulty, so its Celestial Lotus is lost."}
 ### Pick up Uroboruuk's pendant and keep it
 1. Search the spot where Uroboruuk stood: his possessions hold the **Mother's Pendant**. **A Mother's Gift** starts.
-2. Keep it in your inventory. It goes to **Daila Thornsbury** once you've finished her Act 6 quest **Family Matters**: you can hand it to her straight after that quest, or later just north of the Korvan City riftgate. It rewards a **Celestial Lotus**, and she leaves for good afterwards.
+2. Keep it in your inventory. It goes to **Daila Thornsbury** once you've finished her Act 6 quest **Family Matters**: you can hand it to her straight after that quest, or later just north of the Korvan City riftgate. It rewards a **[Celestial Lotus](db:items/item-craft-celestiallotus)**, and she leaves for good afterwards.
 
 Done when: you hold the Mother's Pendant.
 :::
@@ -192,7 +192,7 @@ Done when: Father Kymon is dead.
 Done when: the way into the Astral Fields is open.
 :::
 
-::area[Astral Fields and the Throne of the Three]{ends="Korvaak falls"}
+::area[Astral Fields and the Throne of the Three]{ends="you open the chest after the last fight"}
 
 :::step{#07-fg-eldritch-sun-astral kind=story priority=required est=15m at="Through the gate"}
 ### Cross the Astral Fields
@@ -205,7 +205,7 @@ Done when: you're at the entrance to the Throne of the Three.
 
 ::::step{#07-fg-eldritch-sun-korvaak kind=boss priority=required est=25m at="The Throne of the Three"}
 ### Defeat :spoiler[Korvaak, the Eldritch Sun]
-**Prep:** fire resistance first, then cold, lightning, poison and aether; freeze and stun resistance help. He fights in three phases and resists every damage type about equally.
+**Prep:** fire resistance first, then cold, lightning, poison and aether; freeze and stun resistance help.
 
 :::variant{when="pass:ultimate"}
 The kill on Ultimate earns this boss's second achievement.
@@ -241,7 +241,7 @@ Done when: the chest is open.
 :::step{#07-fg-eldritch-sun-emissary kind=story priority=required est=5m at="The Conclave of the Three"}
 ### Report Korvaak's fall to the Emissary
 1. Return to the **Conclave of the Three** and talk to the **Emissary**. **The Forgotten God** completes: the desert campaign is finished on this difficulty.
-2. Your rewards include a **Celestial Lotus** and a random epic or legendary item.
+2. Your rewards include a **[Celestial Lotus](db:items/item-craft-celestiallotus)** and a random epic or legendary item.
 
 Done when: The Forgotten God is complete.
 :::
@@ -263,7 +263,7 @@ Done when: Deeper in Debt is complete and Paying Debts is in your log.
 Done when: Entering the Shattered Realm is in your log.
 :::
 
-:::::step{#07-fg-eldritch-sun-faction-quest kind=story priority=optional est=25m at="When your cult reputation reaches Honored" learn="hb:09-factions"}
+:::::step{#07-fg-eldritch-sun-faction-quest kind=story priority=optional est=25m at="When your cult reputation reaches Honored" learn="hb:09-factions,hb:06-crafting"}
 ### Do your cult's faction quest
 Your cult leader's lieutenant at the Conclave offers this only once you've taken the Sigil of the Three and your reputation with your cult is **Honored**. If they don't offer it yet, set this step to Later and come back when you reach Honored. It rewards a level 33 medal augment blueprint, a better one on each difficulty.
 

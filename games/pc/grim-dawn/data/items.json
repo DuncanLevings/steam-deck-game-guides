@@ -1,0 +1,767 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "item-b001-bluntb",
+   "name": "Warden's Judgment",
+   "type": "One-handed mace",
+   "rarity": "Rare",
+   "levels": "12, 28, 52, 70, 84, 94",
+   "skills": "+3 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1), +3 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 12); +4 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1), +4 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 94)",
+   "pets": "100% of physical converted to aether",
+   "obtained": "[Defeat the boss](step:03-act-1-warden-boss@normal)"
+  },
+  {
+   "id": "item-b001-shieldb",
+   "name": "Warden's Fortress",
+   "type": "Shield",
+   "rarity": "Rare",
+   "levels": "12, 32, 52, 70, 84, 94",
+   "skills": "+2 [Blitz](db:skills/skill-playerclass01-blitz1), +2 [Blindside](db:skills/skill-playerclass01-blitz2), +3 [Untamed Rage](db:skills/skill-playerclass10-passive03)",
+   "obtained": "[Defeat the boss](step:03-act-1-warden-boss@normal)"
+  },
+  {
+   "id": "item-b201a-blunt",
+   "name": "Scorpius Pummeler",
+   "type": "Scepter",
+   "rarity": "Rare",
+   "levels": "20, 40, 55, 70, 84, 94",
+   "skills": "+3 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1), +3 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1) (level 20); +4 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1), +4 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1) (level 94)",
+   "obtained": "[Free and kill the boss](step:06-fg-cult-duskreaper@normal)"
+  },
+  {
+   "id": "item-b009a-focus",
+   "name": "Bloodsworn Codex",
+   "type": "Off-hand",
+   "rarity": "Rare",
+   "levels": "20, 35, 50, 70, 84, 94",
+   "skills": "+3 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +3 [Ground Slam](db:skills/skill-playerclass06-summon-briarthorn2-petmodifier) (level 20); +4 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +4 [Ground Slam](db:skills/skill-playerclass06-summon-briarthorn2-petmodifier) (level 94)",
+   "pets": "+8% health (level 20); +10% health (level 94)",
+   "obtained": "[Cross the Village of Darkvale](step:14-act-3-darkvale-village@normal)"
+  },
+  {
+   "id": "item-b004a-necklace",
+   "name": "Zaria's Pendant",
+   "type": "Amulet",
+   "rarity": "Rare",
+   "levels": "32, 52, 70, 84, 94",
+   "skills": "+3 [Ember Claw](db:skills/skill-playerclass03-summon-hellhound2-petmodifier), +1 Shaman skills (level 32); +4 [Ember Claw](db:skills/skill-playerclass03-summon-hellhound2-petmodifier), +1 Shaman skills (level 94)",
+   "pets": "+8% health",
+   "obtained": "[Cross the Village of Darkvale](step:14-act-3-darkvale-village@normal)"
+  },
+  {
+   "id": "item-b015a-head",
+   "name": "Spectral Crown",
+   "type": "Helm",
+   "rarity": "Rare",
+   "levels": "30, 50, 70, 84, 94",
+   "skills": "+3 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +3 [Manipulation](db:skills/skill-playerclass03-bondsofbysmiel2) (level 30); +4 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +4 [Manipulation](db:skills/skill-playerclass03-bondsofbysmiel2) (level 94)",
+   "pets": "+32% all damage, +12% health (level 30); +50% all damage, +16% health (level 94)",
+   "obtained": "[Help Myla Finegan at Morton's Claim](step:14-act-3-darkvale-myla@normal)"
+  },
+  {
+   "id": "item-b002a-necklace",
+   "name": "Death-Watcher Pendant",
+   "type": "Amulet",
+   "rarity": "Rare",
+   "levels": "30, 50, 70, 84, 94",
+   "skills": "+2 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +1 Necromancer skills",
+   "obtained": "[Kill Master Ravok at Fort Haron](step:14-act-3-darkvale-ravok@normal)"
+  },
+  {
+   "id": "item-b005a-ring",
+   "name": "Bloodsworn Signet",
+   "type": "Ring",
+   "rarity": "Rare",
+   "levels": "35, 50, 70, 84, 94",
+   "skills": "+3 [Bonds of Bysmiel](db:skills/skill-playerclass03-bondsofbysmiel1), +3 [Emboldening Presence](db:skills/skill-playerclass06-summon-briarthorn3-petmodifier), +3 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1)",
+   "pets": "+32% all damage, +8% health (level 35); +50% all damage, +8% health (level 94)",
+   "obtained": "[Defeat the boss](step:14-act-3-darkvale-karroz@normal)"
+  },
+  {
+   "id": "item-b003a-legs",
+   "name": "Bysmiel-Sect Legguards",
+   "type": "Legs",
+   "rarity": "Rare",
+   "levels": "30, 60, 75, 84, 94",
+   "pets": "+6% health",
+   "obtained": "[Defeat the Guardian of Bysmiel](step:17-act-4-fort-ikon-bysmiel@normal)"
+  },
+  {
+   "id": "item-b000-llegs",
+   "name": "Dreeg-Sect Legguards",
+   "type": "Legs",
+   "rarity": "Rare",
+   "levels": "30, 60, 75, 84, 94",
+   "obtained": "[Defeat the Guardian of Dreeg](step:16-hidden-path-dreeg@normal)"
+  },
+  {
+   "id": "item-b002a-legs",
+   "name": "Solael-Sect Legguards",
+   "type": "Legs",
+   "rarity": "Rare",
+   "levels": "30, 60, 75, 84, 94",
+   "obtained": "[Defeat the Guardian of Dreeg](step:16-hidden-path-dreeg@normal)"
+  },
+  {
+   "id": "item-b009a-waist",
+   "name": "Chains of Brandis",
+   "type": "Belt",
+   "rarity": "Rare",
+   "levels": "50, 65, 75, 84, 94",
+   "skills": "+1 Shaman skills",
+   "obtained": "[Cross High Town to the throne](step:20-port-valbury-high-town@elite)"
+  },
+  {
+   "id": "item-b106a-medal",
+   "name": "Wendigo Gaze",
+   "type": "Medal",
+   "rarity": "Rare",
+   "levels": "40, 55, 70, 84, 94",
+   "skills": "+3 [Emboldening Presence](db:skills/skill-playerclass06-summon-briarthorn3-petmodifier), +3 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2) (level 40); +4 [Emboldening Presence](db:skills/skill-playerclass06-summon-briarthorn3-petmodifier), +4 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2) (level 94)",
+   "obtained": "[Bring Scorv three ancient hearts](step:23-aom-ugdenbog-feast@elite)"
+  },
+  {
+   "id": "item-b103a-focus",
+   "name": "Bound Wraith",
+   "type": "Off-hand",
+   "rarity": "Rare",
+   "levels": "40, 55, 70, 82, 94",
+   "skills": "+3 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +3 [Conjure Primal Spirit](db:skills/skill-playerclass06-summon-manticore1) (level 40); +4 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +4 [Conjure Primal Spirit](db:skills/skill-playerclass06-summon-manticore1) (level 94)",
+   "pets": "+32% all damage (level 40); +67% all damage (level 94)",
+   "obtained": "[Settle the Wraith of Ugdenbog](step:23-aom-ugdenbog-ugdall@normal)"
+  },
+  {
+   "id": "item-b104a-waist",
+   "name": "Lunal'Valgoth's Waistguard",
+   "type": "Belt",
+   "rarity": "Rare",
+   "levels": "40, 55, 70, 84, 94",
+   "skills": "+1 Necromancer skills",
+   "obtained": "[Face the boss and decide the Bloodsworn's fate](step:24-aom-malmouth-outskirts-bloodsworn@normal)",
+   "firstSeen": "24-aom-malmouth-outskirts"
+  },
+  {
+   "id": "item-b103a-waist",
+   "name": "Lunal'Valgoth's Girdle",
+   "type": "Belt",
+   "rarity": "Rare",
+   "levels": "40, 55, 70, 84, 94",
+   "skills": "+1 Occultist skills",
+   "obtained": "[Face the boss and decide the Bloodsworn's fate](step:24-aom-malmouth-outskirts-bloodsworn@normal)",
+   "firstSeen": "24-aom-malmouth-outskirts"
+  },
+  {
+   "id": "item-b102a-blunt",
+   "name": "Bargoll's Core",
+   "type": "Scepter",
+   "rarity": "Rare",
+   "levels": "40, 55, 70, 82, 94",
+   "skills": "+3 [Summon Familiar](db:skills/skill-playerclass03-summon-raven1), +3 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1) (level 40); +4 [Summon Familiar](db:skills/skill-playerclass03-summon-raven1), +4 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1) (level 94)",
+   "pets": "+25% all damage (level 40); +50% all damage (level 94)",
+   "obtained": "[Gather the two essences for Koryn Earthurn](step:31-foa-dread-wastes-ugdenbog@normal)"
+  },
+  {
+   "id": "item-c106-head",
+   "name": "Soulless Gaze",
+   "type": "Helm",
+   "rarity": "Epic",
+   "levels": "75, 94",
+   "skills": "+2 [Albrecht's Aether Ray](db:skills/skill-playerclass05-aetherray1), +1 Necromancer skills (level 75); +2 [Albrecht's Aether Ray](db:skills/skill-playerclass05-aetherray1), +2 [Wendigo Totem](db:skills/skill-playerclass06-totem1), +2 [Searing Light](db:skills/skill-playerclass02-flashbang2), +1 Necromancer skills (level 94)",
+   "grants": "Drain Soul",
+   "obtained": "[Bring Scorv three ancient hearts](step:23-aom-ugdenbog-feast@ultimate)"
+  },
+  {
+   "id": "item-c021-necklace",
+   "name": "Blightshard Amulet",
+   "type": "Amulet",
+   "rarity": "Epic",
+   "levels": "24, 65, 94",
+   "skills": "+2 [Blood of Dreeg](db:skills/skill-playerclass03-bloodofdreeg1) (level 24); +2 [Blood of Dreeg](db:skills/skill-playerclass03-bloodofdreeg1), +2 [Bonds of Bysmiel](db:skills/skill-playerclass03-bondsofbysmiel1), +2 [Rotting Fumes](db:skills/skill-playerclass08-summon-blightbeast2-petmodifier) (level 94)",
+   "pets": "+120% acid, +120% poison",
+   "grants": "Summon Blighted Rift Scourge",
+   "obtained": "[Kill the masters of the two Chthonic tears](step:30-foa-utak-kunar-tears@normal)"
+  },
+  {
+   "id": "item-d204-feet",
+   "name": "Deathwalker's Grace",
+   "type": "Feet",
+   "rarity": "Legendary",
+   "levels": "75, 94",
+   "skills": "+2 [Call of the Grave](db:skills/skill-playerclass08-callofthegrave), +2 [Manipulation](db:skills/skill-playerclass03-bondsofbysmiel2) (level 75); +2 [Call of the Grave](db:skills/skill-playerclass08-callofthegrave), +2 [Reap Spirit](db:skills/skill-playerclass08-reapspirit1), +2 [Manipulation](db:skills/skill-playerclass03-bondsofbysmiel2), +2 [Elemental Balance](db:skills/skill-playerclass05-elementalinfusion3) (level 94)",
+   "pets": "+8% health (level 75); +10% health (level 94)",
+   "grants": "Deathwalker",
+   "obtained": "[Kill the masters of the two Chthonic tears](step:30-foa-utak-kunar-tears@ultimate)"
+  },
+  {
+   "id": "item-d213-medal",
+   "name": "Ghol's Mark",
+   "type": "Medal",
+   "rarity": "Legendary",
+   "levels": "94",
+   "set": "Ghol's Malice",
+   "skills": "+3 [Soul Harvest](db:skills/skill-playerclass08-soulscythe3), +3 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1)",
+   "pets": "+120% acid, 50% of vitality converted to acid",
+   "obtained": "[Defeat the boss](step:29-foa-ulo-yurra@ultimate)"
+  },
+  {
+   "id": "item-d216-torso",
+   "name": "Ghol's Raiment",
+   "type": "Chest",
+   "rarity": "Legendary",
+   "levels": "94",
+   "set": "Ghol's Malice",
+   "skills": "+3 [Rotting Fumes](db:skills/skill-playerclass08-summon-blightbeast2-petmodifier), +2 [Ground Slam](db:skills/skill-playerclass06-summon-briarthorn2-petmodifier)",
+   "obtained": "[Defeat the boss](step:29-foa-ulo-yurra@ultimate)"
+  },
+  {
+   "id": "item-d217-shoulder",
+   "name": "Ghol's Mantle",
+   "type": "Shoulders",
+   "rarity": "Legendary",
+   "levels": "94",
+   "set": "Ghol's Malice",
+   "skills": "+2 [Blight Burst](db:skills/skill-playerclass08-summon-blightbeast3-petmodifier), +2 [Ground Slam](db:skills/skill-playerclass06-summon-briarthorn2-petmodifier)",
+   "pets": "+120% acid",
+   "obtained": "[Defeat the boss](step:29-foa-ulo-yurra@ultimate)"
+  },
+  {
+   "id": "item-d207-hands",
+   "name": "Ghol's Reach",
+   "type": "Hands",
+   "rarity": "Legendary",
+   "levels": "94",
+   "set": "Ghol's Malice",
+   "skills": "+3 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1), +3 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +3 [Soul Harvest](db:skills/skill-playerclass08-soulscythe3)",
+   "grants": "Conjure Eldritch Webweaver",
+   "obtained": "[Defeat the boss](step:29-foa-ulo-yurra@ultimate)"
+  },
+  {
+   "id": "item-d322-head",
+   "name": "Eyes of Mogdrogen's Chosen",
+   "type": "Helm",
+   "rarity": "Legendary",
+   "levels": "94",
+   "skills": "+1 to all skills",
+   "pets": "+120% all damage, +120% lightning",
+   "grants": "Summon Great White Wolf",
+   "obtained": "[Follow the white wolf's vision](step:32-foa-black-citadel-wolf@ultimate)"
+  },
+  {
+   "id": "item-c013-blunt",
+   "name": "Black Hand of Sanar'Siin",
+   "type": "One-handed mace",
+   "rarity": "Epic",
+   "levels": "60, 94",
+   "skills": "+2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +2 [Summon Hellhound](db:skills/skill-playerclass03-summon-hellhound1) (level 60); +2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +2 [Summon Hellhound](db:skills/skill-playerclass03-summon-hellhound1), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +2 [Infernal Breath](db:skills/skill-playerclass03-summon-hellhound4-petmodifier) (level 94)",
+   "pets": "+30% all damage (level 60); +55% all damage (level 94)",
+   "grants": "Conjure Devourer",
+   "obtained": "[Optional: Farm the Ascendant loop](step:46-endgame-farm-1-loop)"
+  },
+  {
+   "id": "item-d101-focus",
+   "name": "Reaper of the Accursed",
+   "type": "Off-hand",
+   "rarity": "Legendary",
+   "levels": "58, 84",
+   "skills": "+2 [Mirror of Ereoctes](db:skills/skill-playerclass05-arcaneshield), +1 Necromancer skills (level 58); +3 [Mirror of Ereoctes](db:skills/skill-playerclass05-arcaneshield), +3 [Will of the Crypt](db:skills/skill-playerclass08-summon-skeleton3-petmodifier), +4 [Conjure Primal Spirit](db:skills/skill-playerclass06-summon-manticore1), +1 Necromancer skills (level 84)",
+   "pets": "+200% all damage",
+   "grants": "Defy Death",
+   "obtained": "[Optional: Farm the Ascendant loop](step:46-endgame-farm-1-loop)"
+  },
+  {
+   "id": "item-c103-ring",
+   "name": "Rotmender's Ring",
+   "type": "Ring",
+   "rarity": "Epic",
+   "levels": "65, 94",
+   "skills": "+2 [Decay](db:skills/skill-playerclass08-ravenousearth2), +2 [Rotting Fumes](db:skills/skill-playerclass08-summon-blightbeast2-petmodifier) (level 65); +2 [Decay](db:skills/skill-playerclass08-ravenousearth2), +2 [Rotting Fumes](db:skills/skill-playerclass08-summon-blightbeast2-petmodifier), +2 [Manipulation](db:skills/skill-playerclass03-bondsofbysmiel2) (level 94)",
+   "pets": "+100% acid, +100% poison, +5% health (level 65); +180% acid, +180% poison, +5% health (level 94)",
+   "grants": "Heal",
+   "obtained": "[Optional: Run the tomb until all seven magi are dead](step:49-endgame-farm-2-magi)"
+  },
+  {
+   "id": "item-d113-relic",
+   "name": "Mogdrogen's Ardor",
+   "type": "Relic",
+   "rarity": "Legendary",
+   "levels": "90",
+   "skills": "+1 to all skills",
+   "pets": "+100% all damage",
+   "grants": "Mogdrogen's Ardor",
+   "obtained": "[Fetch Hargate's recipe for The Origin of the Slith](step:42-reputation-1-slith)"
+  },
+  {
+   "id": "item-c001-ring",
+   "name": "Marrow Band",
+   "type": "Ring",
+   "rarity": "Epic",
+   "levels": "14, 58, 94",
+   "skills": "+2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 14); +2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +2 [Summon Hellhound](db:skills/skill-playerclass03-summon-hellhound1), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 94)",
+   "pets": "+30% vitality, +8% health, 15% of physical converted to vitality (level 14); +80% vitality, +80% vitality decay, +10% health, 25% of physical converted to vitality (level 94)",
+   "grants": "Stalwart Guardian"
+  },
+  {
+   "id": "item-c007-waist",
+   "name": "Acolyte's Cord",
+   "type": "Belt",
+   "rarity": "Epic",
+   "levels": "17, 65, 82",
+   "skills": "+2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 17); +2 [Manipulation](db:skills/skill-playerclass03-bondsofbysmiel2), +2 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 82)",
+   "pets": "+15% all damage, +8% health (level 17); +70% all damage, +12% health (level 82)"
+  },
+  {
+   "id": "item-b201a-sword",
+   "name": "Korvaak's Burning-Blade",
+   "type": "Dagger",
+   "rarity": "Rare",
+   "levels": "20, 40, 55, 70, 84, 94",
+   "skills": "+3 [Flame Touched](db:skills/skill-playerclass02-blastshield1), +3 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 20); +4 [Flame Touched](db:skills/skill-playerclass02-blastshield1), +4 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 94)",
+   "pets": "+25% fire, +25% burn, 100% of physical converted to fire (level 20); +120% fire, +120% burn, 100% of physical converted to fire (level 94)"
+  },
+  {
+   "id": "item-b000-hhead",
+   "name": "Ascended Casque",
+   "type": "Helm",
+   "rarity": "Rare",
+   "levels": "18, 32, 52, 70, 84, 94",
+   "skills": "+3 [Maiven's Sphere of Protection](db:skills/skill-playerclass05-sphereofprotection1), +3 [Spectral Binding](db:skills/skill-playerclass08-spectralarmor1)"
+  },
+  {
+   "id": "item-b102a-head",
+   "name": "Ascendant Cowl",
+   "type": "Helm",
+   "rarity": "Rare",
+   "levels": "40, 55, 70, 84, 94",
+   "skills": "+3 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2), +3 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1) (level 40); +4 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2), +4 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1) (level 94)",
+   "pets": "+32% all damage, +45% aether (level 40); +50% all damage, +120% aether (level 94)",
+   "variants": {
+    "mod:grimarillion": {
+     "skills": "+3 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2), +3 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1) (level 40); +4 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2), +4 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +4 Ice Totem (level 94)"
+    }
+   }
+  },
+  {
+   "id": "item-c030-shoulder",
+   "name": "Spaulders of Mogdrogen",
+   "type": "Shoulders",
+   "rarity": "Epic",
+   "levels": "65, 94",
+   "skills": "+2 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +2 [Primal Bond](db:skills/skill-playerclass06-primalbond01) (level 65); +2 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +2 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +2 [Lightning Strike](db:skills/skill-playerclass03-summon-raven4-petmodifier) (level 94)",
+   "pets": "+40% all damage, +30% lightning (level 65); +62% all damage, +50% lightning (level 94)",
+   "obtained": "[Restore Mogdrogen's Shrine](step:18-act-4-plains-mogdrogen@normal)"
+  },
+  {
+   "id": "item-d020-shoulder",
+   "name": "Mantle of Mogdrogen",
+   "type": "Shoulders",
+   "rarity": "Legendary",
+   "levels": "75, 94",
+   "skills": "+3 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +2 [Primal Bond](db:skills/skill-playerclass06-primalbond01) (level 75); +4 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +4 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +4 [Lightning Strike](db:skills/skill-playerclass03-summon-raven4-petmodifier), +4 [Overload](db:skills/skill-playerclass05-elementalinfusion2) (level 94)",
+   "pets": "+50% all damage, +50% lightning (level 75); +70% all damage, +200% lightning, 100% of fire converted to lightning (level 94)",
+   "grants": "Lightning Bolt",
+   "obtained": "[Defeat the boss](step:48-superbosses-1-avatar)"
+  },
+  {
+   "id": "item-b3000-medal",
+   "name": "Mark of Nerf",
+   "type": "Medal",
+   "rarity": "Legendary",
+   "levels": "1",
+   "grants": "Slightly Reduced",
+   "obtained": "[Defeat the boss](step:52-superbosses-2-uber-nerfatal)"
+  },
+  {
+   "id": "item-d314-scepter",
+   "name": "Beronath's Voidlost Horn",
+   "type": "Scepter",
+   "rarity": "Legendary",
+   "levels": "94",
+   "skills": "+4 [Form of the Beast](db:skills/skill-playerclass10-passive04), +2 [Possession](db:skills/skill-playerclass03-possession1), +3 [Death Sentence](db:skills/skill-playerclass07-wordofpain3)",
+   "grants": "Tainted Claws of Beronath",
+   "obtained": "[Cleanse the boss](step:32-foa-black-citadel-beronath@ultimate)"
+  },
+  {
+   "id": "item-f005a-focus",
+   "name": "Rhowari Void Codex",
+   "type": "Off-hand",
+   "rarity": "Rare",
+   "levels": "35, 70",
+   "pets": "+18% all damage, +8% health (level 35); +36% all damage, +12% health (level 70)",
+   "soldBy": "[Rovers](db:factions/faction-rovers): Respected, Revered"
+  },
+  {
+   "id": "item-f014a-shoulder",
+   "name": "Rhowari Shoulderguard",
+   "type": "Shoulders",
+   "rarity": "Rare",
+   "levels": "35, 70",
+   "skills": "+2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +2 [Summon Hellhound](db:skills/skill-playerclass03-summon-hellhound1), +2 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1)",
+   "pets": "+18% all damage (level 35); +28% all damage (level 70)",
+   "soldBy": "[Rovers](db:factions/faction-rovers): Respected, Revered"
+  },
+  {
+   "id": "item-f021a-torso",
+   "name": "Rhowari Cuirass",
+   "type": "Chest",
+   "rarity": "Rare",
+   "levels": "35, 70",
+   "skills": "+2 [Ground Slam](db:skills/skill-playerclass06-summon-briarthorn2-petmodifier), +2 [Summon Familiar](db:skills/skill-playerclass03-summon-raven1), +2 [Undead Legion](db:skills/skill-playerclass08-summon-skeleton2)",
+   "pets": "+20% all damage (level 35); +35% all damage (level 70)",
+   "soldBy": "[Rovers](db:factions/faction-rovers): Respected, Revered"
+  },
+  {
+   "id": "item-f003a-necklace",
+   "name": "Rhowari Lifecaller",
+   "type": "Amulet",
+   "rarity": "Epic",
+   "levels": "40",
+   "skills": "+2 [Summon Familiar](db:skills/skill-playerclass03-summon-raven1), +2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1)",
+   "pets": "+18% all damage",
+   "soldBy": "[Rovers](db:factions/faction-rovers): Honored"
+  },
+  {
+   "id": "item-f004b-gun1h",
+   "name": "Legion Hand Cannon",
+   "type": "One-handed gun",
+   "rarity": "Rare",
+   "levels": "50, 70",
+   "pets": "+27% all damage, +10% health (level 50); +36% all damage, +12% health (level 70)",
+   "soldBy": "[The Black Legion](db:factions/faction-blacklegion): Respected, Revered"
+  },
+  {
+   "id": "item-f003b-dagger",
+   "name": "Legion Voidcutter",
+   "type": "Dagger",
+   "rarity": "Rare",
+   "levels": "50, 70",
+   "pets": "+27% all damage (level 50); +36% all damage (level 70)",
+   "grants": "Minion Frenzy",
+   "soldBy": "[The Black Legion](db:factions/faction-blacklegion): Respected, Revered"
+  },
+  {
+   "id": "item-f006b-ring",
+   "name": "Legion Conjuration Seal",
+   "type": "Ring",
+   "rarity": "Epic",
+   "levels": "55",
+   "skills": "+2 [Conjure Primal Spirit](db:skills/skill-playerclass06-summon-manticore1), +2 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1)",
+   "pets": "+35% all damage",
+   "soldBy": "[The Black Legion](db:factions/faction-blacklegion): Honored"
+  },
+  {
+   "id": "item-f005b-medal",
+   "name": "Legion Mark of the Void",
+   "type": "Medal",
+   "rarity": "Epic",
+   "levels": "55",
+   "skills": "+2 [Summon Hellhound](db:skills/skill-playerclass03-summon-hellhound1), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1)",
+   "pets": "+27% all damage",
+   "soldBy": "[The Black Legion](db:factions/faction-blacklegion): Honored"
+  },
+  {
+   "id": "item-f102a-shoulder",
+   "name": "Coven Lifebinder Mantle",
+   "type": "Shoulders",
+   "rarity": "Rare",
+   "levels": "65, 90",
+   "skills": "+2 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1), +2 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 65); +3 [Summon Blight Fiend](db:skills/skill-playerclass08-summon-blightbeast1), +3 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +3 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1) (level 90)",
+   "soldBy": "[Coven of Ugdenbog](db:factions/faction-coven): Respected, Revered"
+  },
+  {
+   "id": "item-f115a-shoulder",
+   "name": "Wendigo Spellweaver Spaulders",
+   "type": "Shoulders",
+   "rarity": "Rare",
+   "levels": "65, 90",
+   "skills": "+2 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1), +2 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +2 [Summon Familiar](db:skills/skill-playerclass03-summon-raven1) (level 65); +3 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1), +3 [Summon Briarthorn](db:skills/skill-playerclass06-summon-briarthorn1), +3 [Summon Familiar](db:skills/skill-playerclass03-summon-raven1) (level 90)",
+   "pets": "+60% all damage, +8% health (level 65); +80% all damage, +10% health (level 90)",
+   "soldBy": "[Barrowholm](db:factions/faction-wendigo): Respected, Revered"
+  },
+  {
+   "id": "item-f212a-head",
+   "name": "Solael Vile Headguard",
+   "type": "Helm",
+   "rarity": "Rare",
+   "levels": "65, 90",
+   "skills": "+2 [Conjure Primal Spirit](db:skills/skill-playerclass06-summon-manticore1), +2 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +2 [Master of Death](db:skills/skill-playerclass08-masterofdeath1) (level 65); +3 [Conjure Primal Spirit](db:skills/skill-playerclass06-summon-manticore1), +3 [Raise Skeletons](db:skills/skill-playerclass08-summon-skeleton1), +3 [Master of Death](db:skills/skill-playerclass08-masterofdeath1) (level 90)",
+   "pets": "+60% all damage (level 65); +80% all damage (level 90)",
+   "soldBy": "[Cult of Solael](db:factions/faction-solael): Respected, Revered"
+  },
+  {
+   "id": "item-f304a-shoulder",
+   "name": "Kurn Bloodsoaked Mantle",
+   "type": "Shoulders",
+   "rarity": "Rare",
+   "levels": "65, 90",
+   "skills": "+2 [Master of Death](db:skills/skill-playerclass08-masterofdeath1), +2 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +2 [Temper](db:skills/skill-playerclass02-blastshield2) (level 65); +3 [Master of Death](db:skills/skill-playerclass08-masterofdeath1), +3 [Mogdrogen's Pact](db:skills/skill-playerclass06-natureblessing1), +3 [Temper](db:skills/skill-playerclass02-blastshield2) (level 90)",
+   "pets": "+60% all damage (level 65); +80% all damage (level 90)",
+   "soldBy": "[Kurn](db:factions/faction-kurn): Respected, Revered"
+  },
+  {
+   "id": "item-f302a-head",
+   "name": "Kurn Void Helm",
+   "type": "Helm",
+   "rarity": "Rare",
+   "levels": "65, 90",
+   "skills": "+2 [Second Rite](db:skills/skill-playerclass03-witchfire2), +2 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +2 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1) (level 65); +3 [Second Rite](db:skills/skill-playerclass03-witchfire2), +3 [Primal Bond](db:skills/skill-playerclass06-primalbond01), +3 [Iskandra's Elemental Exchange](db:skills/skill-playerclass05-elementalinfusion1) (level 90)",
+   "pets": "+60% all damage (level 65); +80% all damage (level 90)",
+   "soldBy": "[Kurn](db:factions/faction-kurn): Respected, Revered"
+  },
+  {
+   "id": "item-compa-gallstone",
+   "name": "Vitriolic Gallstone",
+   "type": "Component",
+   "levels": "20",
+   "grants": "Envenomed Weapons"
+  },
+  {
+   "id": "item-compb-silvercorebolts",
+   "name": "Silvercore Bolts",
+   "type": "Component",
+   "rarity": "Rare",
+   "levels": "27",
+   "grants": "Silver Armament"
+  },
+  {
+   "id": "item-compa-blacktallow",
+   "name": "Black Tallow",
+   "type": "Component",
+   "levels": "24"
+  },
+  {
+   "id": "item-compb-eldritchmirror",
+   "name": "Eldritch Mirror",
+   "type": "Component",
+   "rarity": "Rare",
+   "levels": "75",
+   "grants": "Eldritch Binding"
+  },
+  {
+   "id": "item-compa-aethersoul",
+   "name": "Aether Soul",
+   "type": "Component",
+   "levels": "24"
+  },
+  {
+   "id": "item-compa-scalyhide",
+   "name": "Scaled Hide",
+   "type": "Component",
+   "levels": "7"
+  },
+  {
+   "id": "item-compb-markofmogdrogen",
+   "name": "Mark of Mogdrogen",
+   "type": "Component",
+   "rarity": "Rare",
+   "levels": "27"
+  },
+  {
+   "id": "item-compa-enchantedearth",
+   "name": "Enchanted Earth",
+   "type": "Component",
+   "levels": "75"
+  },
+  {
+   "id": "item-compa-bloodiedcrystal",
+   "name": "Bloodied Crystal",
+   "type": "Component",
+   "rarity": "Magical",
+   "levels": "75"
+  },
+  {
+   "id": "item-compb-sacredplating",
+   "name": "Sacred Plating",
+   "type": "Component",
+   "rarity": "Rare",
+   "levels": "75"
+  },
+  {
+   "id": "item-b133a-enchant",
+   "name": "Ravager's Eye",
+   "type": "Augment",
+   "rarity": "Rare",
+   "levels": "90",
+   "pets": "+25% all damage",
+   "soldBy": "[Barrowholm](db:factions/faction-wendigo): Revered"
+  },
+  {
+   "id": "item-d206-rune",
+   "name": "Rune of the Dark Progenitor",
+   "type": "Augment",
+   "rarity": "Legendary",
+   "levels": "90",
+   "grants": "Upon Rylok Wings"
+  },
+  {
+   "id": "item-c301a-enchant",
+   "name": "Kurn Roc Eye",
+   "type": "Augment",
+   "rarity": "Epic",
+   "levels": "90",
+   "soldBy": "[Kurn](db:factions/faction-kurn): Revered"
+  },
+  {
+   "id": "item-b207a-enchant",
+   "name": "Ateph's Will",
+   "type": "Augment",
+   "rarity": "Rare",
+   "levels": "90",
+   "soldBy": "[Cult of Bysmiel](db:factions/faction-bysmiel): Revered"
+  },
+  {
+   "id": "item-c205a-enchant",
+   "name": "Dreeg's Veilward",
+   "type": "Augment",
+   "rarity": "Epic",
+   "levels": "90",
+   "soldBy": "[Cult of Dreeg](db:factions/faction-dreeg): Revered"
+  },
+  {
+   "id": "item-b114a-enchant",
+   "name": "Sylvarria's Essence",
+   "type": "Augment",
+   "rarity": "Rare",
+   "levels": "90",
+   "soldBy": "[Coven of Ugdenbog](db:factions/faction-coven): Revered"
+  },
+  {
+   "id": "item-b202-rune",
+   "name": "Emblem of the Leaping Mantis",
+   "type": "Augment",
+   "rarity": "Magical",
+   "levels": "1",
+   "grants": "Leap",
+   "soldBy": "[Cult of Bysmiel](db:factions/faction-bysmiel): Friendly"
+  },
+  {
+   "id": "item-craft-wendigospirit",
+   "name": "Wendigo Spirit",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-taintedbrain",
+   "name": "Tainted Brain Matter",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-ancientheart",
+   "name": "Ancient Heart",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-bloodchthon",
+   "name": "Blood of Ch'thon",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-aetherialmissive",
+   "name": "Aetherial Missive",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-eldritchessence",
+   "name": "Eldritch Essence",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-celestiallotus",
+   "name": "Celestial Lotus",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-aetherialmutagen",
+   "name": "Aetherial Mutagen",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-cultistseal",
+   "name": "Chthonic Seal of Binding",
+   "type": "Crafting material",
+   "obtained": "[Open the sanctuary and kill Salazar](step:03-act-1-cleanup-burrwitch-salazar@normal)"
+  },
+  {
+   "id": "item-craft-skeletonkey",
+   "name": "Skeleton Key",
+   "type": "Crafting material",
+   "obtained": "[Hire a blacksmith for Devil's Crossing](step:03-act-1-cleanup-burrwitch-smith@normal)"
+  },
+  {
+   "id": "item-craft-royaljelly",
+   "name": "Royal Jelly",
+   "type": "Crafting material",
+   "obtained": "[Restore the Rocky Coast shrine](step:09-act-2-arkovia-rocky-coast@normal)"
+  },
+  {
+   "id": "item-craft-manticore",
+   "name": "Manticore Eye",
+   "type": "Crafting material",
+   "obtained": "[Hunt the manticores in the Jagged Waste](step:15-act-3-side-areas-jagged@normal)"
+  },
+  {
+   "id": "item-craft-ugdenbloom",
+   "name": "Ugdenbloom",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-bloodboundtotem",
+   "name": "Bloodbound Totem",
+   "type": "Crafting material",
+   "obtained": "[Take back the Gulder family shield](step:30-foa-utak-kunar-gulder@normal)"
+  },
+  {
+   "id": "item-craft-soullesser",
+   "name": "Soul Echo",
+   "type": "Crafting material",
+   "obtained": "[Duel the boss](step:32-foa-black-citadel-swordsman@normal)"
+  },
+  {
+   "id": "item-craft-awakeningashes",
+   "name": "Ashes of Awakening",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-frozenaster",
+   "name": "Frozen Aster",
+   "type": "Crafting material",
+   "obtained": "[Defeat the boss](step:49-endgame-farm-2-tomb)"
+  },
+  {
+   "id": "item-craft-sacrifice",
+   "name": "Celestial Essence",
+   "type": "Crafting material",
+   "obtained": "[Defeat the boss](step:49-endgame-farm-2-tomb)"
+  },
+  {
+   "id": "item-craft-beronathaspect",
+   "name": "Aspect of Beronath",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-craft-soulgreater",
+   "name": "Soul Fragment",
+   "type": "Crafting material"
+  },
+  {
+   "id": "item-c012-waist",
+   "name": "Medusa's Sash",
+   "when": "mod:grimarillion",
+   "type": "Belt",
+   "rarity": "Legendary",
+   "levels": "25, 50, 75, 94",
+   "skills": "+2 Summon Terracotta Warrior, +2 Hera's Dominion (level 25); +3 Summon Terracotta Warrior, +3 Hera's Dominion, +3 Summon Core Dweller, +4 Herbal Remedy (level 94)",
+   "pets": "+21% all damage, +350% acid (level 25); +70% all damage, +1300% acid, 100% of fire converted to acid (level 94)"
+  },
+  {
+   "id": "item-x-da-applesofidunn",
+   "name": "Apples of Idunn",
+   "when": "mod:grimarillion",
+   "type": "Relic",
+   "rarity": "Legendary",
+   "levels": "90",
+   "skills": "+1 to all skills",
+   "pets": "+100% all damage, +20% health",
+   "grants": "Immortality"
+  }
+ ]
+}

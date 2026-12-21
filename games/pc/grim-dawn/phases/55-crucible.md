@@ -9,7 +9,7 @@ recommendedLevel: "100"
 
 The Crucible is a wave arena with its own three difficulties, and its top achievement, wave 150 on Gladiator with the sixth spawn point active, is the hardest item on the list. Climb one difficulty at a time and spend Tributes along the way for the defence and blessing achievements.
 
-::area[The Crucible]{ends="you clear wave 150 on Gladiator with the sixth spawn point"}
+::area[The Crucible]{ends="you leave the Crucible"}
 
 :::step{#55-crucible-enter kind=prep priority=recommended est=5m at="The main menu, then the arena" learn="hb:12-endgame-modes"}
 ### Learn the Crucible's rules
@@ -24,7 +24,7 @@ The Crucible is a wave arena with its own three difficulties, and its top achiev
 Done when: you're in the arena on Aspirant at wave 1.
 :::
 
-:::step{#55-crucible-aspirant kind=grind priority=recommended est=50m at="Aspirant, waves 1 to 150" verify="Whether a run started from the wave 50 or 100 checkpoint counts as completing the Crucible through wave 150 isn't in the sources, so the guide starts at wave 1. The patch notes say clearing wave 150 unlocks the extra spawn option, but not whether that's on any difficulty. To be confirmed while playing." grants="Champion of the Crucible, Tributes, and the extra spawn point option" ifSkipped="Without a wave 150 clear the extra spawn point stays locked, and the Gladiator achievement needs it."}
+:::step{#55-crucible-aspirant kind=grind priority=recommended est=50m at="Aspirant, waves 1 to 150" verify="Whether a run started from the wave 50 or 100 checkpoint counts as completing the Crucible through wave 150 isn't in the sources, so the guide starts at wave 1. The patch notes say clearing wave 150 unlocks the extra spawn option, but not whether that's on any difficulty. To be confirmed while playing." grants="Champion of the Crucible, Tributes, and the extra spawn point option" ifSkipped="Without a wave 150 clear the extra spawn point stays locked, and the Gladiator achievement needs it." affects="55-crucible-gladiator"}
 ### Clear Aspirant to wave 150
 1. Start Aspirant at **wave 1**. Cash out every 10 waves only when you need Tributes or a break; otherwise carry on.
 2. Build a defence and use a blessing early in the run, so you see how they work (each is an achievement on its own).
@@ -33,7 +33,7 @@ Done when: you're in the arena on Aspirant at wave 1.
 Done when: you've cleared wave 150 on Aspirant.
 :::
 
-:::step{#55-crucible-challenger kind=grind priority=recommended est=60m at="Challenger, waves 1 to 150" grants="Conqueror of the Crucible, the 5,000,000-score achievement, Gladiator unlocked, and more Tributes" ifSkipped="Gladiator stays locked until you clear Challenger's wave 100; the top Crucible achievements wait."}
+:::step{#55-crucible-challenger kind=grind priority=recommended est=60m at="Challenger, waves 1 to 150" grants="Conqueror of the Crucible, the 5,000,000-score achievement, Gladiator unlocked, and more Tributes" ifSkipped="Gladiator stays locked until you clear Challenger's wave 100; the top Crucible achievements wait." affects="55-crucible-gladiator"}
 ### Clear Challenger to wave 150
 Clearing wave 100 (or 110 or 160) of one difficulty unlocks the next.
 
@@ -55,7 +55,7 @@ Spread these over your runs as Tributes come in; one player reports the defences
 Done when: you've built 50 defences, used 25 blessings, and used all four in one run.
 :::
 
-::::step{#55-crucible-gladiator kind=boss priority=recommended est=80m at="Gladiator, waves 1 to 150, sixth spawn point on" learn="hb:12-endgame-modes"}
+::::step{#55-crucible-gladiator kind=boss priority=recommended est=80m at="Gladiator, waves 1 to 150, sixth spawn point on" learn="hb:12-endgame-modes,hb:07-damage-and-resistances"}
 ### Clear Gladiator to wave 150 with the sixth spawn point
 **Prep:** your finished gear and devotions, Ascended affixes in place, about 50 Tributes saved for the four blessings and a few defences. Every resistance capped: the arenas mix every enemy faction.
 
@@ -77,7 +77,7 @@ Done when: you've built 50 defences, used 25 blessings, and used all four in one
 Done when: you've cleared wave 150 on Gladiator with the sixth spawn point on.
 ::::
 
-:::step{#55-crucible-score kind=achievement priority=optional est=20m at="After the Gladiator run" grants="The three score achievements (900,000, 5,000,000 and 10,000,000)" ifSkipped="Only the achievements are lost."}
+:::step{#55-crucible-score kind=achievement priority=optional est=20m at="After the Gladiator run" grants="The three score achievements (900,000, 5,000,000 and 10,000,000)" ifSkipped="Only the achievements are lost." learn="hb:12-endgame-modes"}
 ### Optional: Reach a Crucible score of 10,000,000
 A walkthrough's notes say 5,000,000 needs Challenger or harder, and 10,000,000 needs Gladiator, or Challenger with the extra spawns on.
 

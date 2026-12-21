@@ -20,12 +20,12 @@ Clear Homestead's two big threats in the west, the hive under the Rotting Cropla
 Done when: the Rotting Croplands riftgate is active.
 :::
 
-::::step{#13-act-3-factions-crypt kind=story priority=optional est=15m at="South of the riftgate"}
+::::step{#13-act-3-factions-crypt kind=story priority=optional est=15m at="South of the riftgate" learn="hb:09-factions"}
 ### Free Kalista from the Buried Crypt
 1. South of the riftgate is a small **Rover camp**. Read **Elara's Journal** there.
 2. From the camp, follow the single path north, then west, to its end. Use a **Dynamite** on the **Detonation Site** there to open the **Buried Crypt**.
-3. Inside, talk to **Kalista**, a girl trapped in the crypt. Either way, you end up fighting a Ch'thonian demon, **Ballog'Nath, the Hellfire**, and **Trapped and Alone** completes when it dies.
-   - **Doubt her story** and press her on it: she shows what she is and fights you in the crypt. You get a **Blood of Ch'thon** and **+250 reputation with the Rovers**.
+3. Inside, talk to **Kalista**, a girl trapped in the crypt. Either way, you end up fighting a Ch'thonian demon, :spoiler[**Ballog'Nath, the Hellfire**], and **Trapped and Alone** completes when it dies.
+   - **Doubt her story** and press her on it: she shows what she is and fights you in the crypt. You get a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)** and **+250 reputation with the [Rovers](db:factions/faction-rovers)**.
    - **Help her** out through a riftgate: back at the Rover camp, the Rovers are dead and the demon waits there. You get a Blood of Ch'thon and a **Riftstone** component.
 4. Doubting her is the better pick for this route, as the Rovers' reputation counts towards the faction achievements.
 
@@ -42,7 +42,7 @@ Done when: Trapped and Alone is complete.
 
 ::area[The Royal Hive]{ends="you leave the Royal Hive"}
 
-::::step{#13-act-3-factions-hive kind=story priority=required est=20m at="The north of the Rotting Croplands, then underground"}
+::::step{#13-act-3-factions-hive kind=story priority=required est=20m at="The north of the Rotting Croplands, then underground" missable="Have Culling the Swarm in your log before the queen dies, or the quest may never complete"}
 ### Take the viziers' glands in the Royal Hive
 **Prep:** have **Culling the Swarm** in your log before you go in; killing the queen without it can leave the quest unable to complete.
 
@@ -79,7 +79,7 @@ The Den's monsters start at level 70 on Ultimate.
 Done when: the shrine is restored.
 ::::
 
-::::step{#13-act-3-factions-gollus kind=boss priority=optional est=12m at="The Den of the Lost"}
+::::step{#13-act-3-factions-gollus kind=boss priority=optional est=12m at="The Den of the Lost" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Gollus, the Deepdweller]
 **Prep:** health potions full. **Poison and acid resistance** matters most, then armour. He sits on a big boss chest.
 
@@ -162,7 +162,7 @@ Done when: the Amalgamation is dead.
 The **Detonation Site** for the treasure only appears once you've read **The Last Will of Marthos Everbrook**.
 
 1. If you still haven't found the will, search the abandoned houses in the Infested Farms and the Rotting Croplands again. One player found it missing from every house in a session: if so, exit to the main menu, load the character again and look again.
-2. Go to the **upper western edge** of the Rotting Croplands, in the hills west of Homestead. A quest marker shows as you get close.
+2. Go to the **upper western edge** of the Rotting Croplands, in the hills west of [Homestead](db:factions/faction-homestead). A quest marker shows as you get close.
 3. Use a **Dynamite** on the Detonation Site and open the chest behind it: **Hidden Wealth** completes.
 
 :::variant{when="pass:normal"}
@@ -176,18 +176,18 @@ Done when: the chest is open.
 
 :::step{#13-act-3-factions-report kind=story priority=required est=8m at="Back in Homestead"}
 ### Report back and get the next orders
-1. Take the riftgate to **Homestead**.
+1. Take the riftgate to **[Homestead](db:factions/faction-homestead)**.
 2. Talk to **Douglass**: **Culling the Swarm** completes. It gives an extra **inventory bag**, and **Chef Brackham** opens a kitchen in town.
 3. Talk to **Captain Somer**: **The Aetherial Farm** completes, and she gives **Blood Harvest**.
 4. Near the north gate, talk to **Scoutmaster Lysell** (**A Final Salute**) and **Sergeant Serriv** (**Lumber for the Legion**). Both jobs are in the Blood Grove.
-5. A **Black Legion Footman** at the north gate won't let you through yet: he gives **The Way North**. Go up to **Ulgrim** on the balcony above Captain Somer's room: The Way North completes and he gives **Allies Among the Ashes**. Taking it opens the north gate.
+5. A **[Black Legion](db:factions/faction-blacklegion) Footman** at the north gate won't let you through yet: he gives **The Way North**. Go up to **Ulgrim** on the balcony above Captain Somer's room: The Way North completes and he gives **Allies Among the Ashes**. Taking it opens the north gate.
 
 Done when: Allies Among the Ashes and Blood Harvest are in your log.
 :::
 
 :::step{#13-act-3-factions-pledge kind=choice choice=witch-gods priority=required est=5m at="The two envoys in Homestead" learn="hb:09-factions" verify="Two walkthroughs say the pick is made again on each difficulty and that switching sides resets both factions' reputation, on every difficulty in one of them. An older forum comment says the first pick holds on every difficulty, and the game's own files don't settle it. To be confirmed while playing."}
 ### Side with Kymon's Chosen or the Order
-Two envoys wait in Homestead: **Brother Molltair** for Kymon's Chosen and **Haruuv** for the Order of Death's Vigil. Talking to one and agreeing completes Allies Among the Ashes.
+Two envoys wait in [Homestead](db:factions/faction-homestead): **Brother Molltair** for [Kymon's Chosen](db:factions/faction-kymonchosen) and **Haruuv** for the [Order of Death's Vigil](db:factions/faction-orderdeathsvigil). Talking to one and agreeing completes Allies Among the Ashes.
 
 - **Kymon's Chosen:** zealots who burn out corruption. Their faction gear backs physical, fire and lightning damage. Their questline hunts cult leaders in the Blood Grove and then, in Act 4, the Order's champion.
 - **Order of Death's Vigil:** keepers of the old necromancy. Their gear backs cold, vitality and pet damage. Their questline gathers what's needed to raise a fallen master, then sends you after the Archon in Act 4.
@@ -215,7 +215,7 @@ Done when: your faction's first quest is in your log.
 
 ::::step{#13-act-3-factions-bastion kind=story priority=required est=12m at="North of Homestead"}
 ### Reach Sorrow's Bastion and join your faction
-1. Leave Homestead through the **north gate** and follow the road north through the **Fallow Fields** to the ruins of **Sorrow's Bastion**. Touch its riftgate.
+1. Leave [Homestead](db:factions/faction-homestead) through the **north gate** and follow the road north through the **Fallow Fields** to the ruins of **Sorrow's Bastion**. Touch its riftgate.
 2. From now until the Act 3 boss dies, cult raiders come at Homestead from the north.
 
 :::variant{when="pick:kymon"}

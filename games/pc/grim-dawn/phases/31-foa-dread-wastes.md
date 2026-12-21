@@ -52,22 +52,22 @@ Done when: Reforged in Hellfire is complete and you hold two Magma Spheres.
 Done when: the log sends you to Tarja.
 :::
 
-::::step{#31-foa-dread-wastes-basins kind=boss priority=required est=20m at="The three Blood Basins above the Black Citadel riftgate"}
+::::step{#31-foa-dread-wastes-basins kind=boss priority=required est=20m at="The three Blood Basins above the Black Citadel riftgate" learn="hb:07-damage-and-resistances"}
 ### Offer blood at the three basins and defeat :spoiler[Chieftain Gruldir]
-**Prep:** **3 Blood of Ch'thon** (a crafting material that Chthonic monsters drop); fire, cold and lightning resistance for the chieftain, plus chaos. He's much harder than any boss the campaign has shown you so far: keep potions full.
+**Prep:** **3 [Blood of Ch'thon](db:items/item-craft-bloodchthon)** (a crafting material that Chthonic monsters drop); fire, cold and lightning resistance for the chieftain, plus chaos. He's much harder than any boss the campaign has shown you so far: keep potions full.
 
 1. For **Beating Heart of the Void**, find the three **Blood Basins** above the **Black Citadel** riftgate and offer one Blood of Ch'thon at each.
-2. **Chieftain Gruldir of the Dread Wastes** and his two wolves guard the western basin.
+2. A chieftain guards the western basin.
 
 :::threats
 - **Chaos arc:** a wave of chaos and physical damage.
 - **War cry:** for 8 seconds, a wide circle lowers your offensive ability, slows you and burns you with chaos.
 - **Leaps:** one hits with pierce, the other with chaos and leaves a ring of sparks.
-- **Wolves:** two wolves fight beside him. They die when he does.
+- **Wolves:** two wolves fight beside him.
 :::
 
 :::plan
-1. Ignore the wolves and focus Gruldir: killing him ends them too.
+1. Ignore the wolves and focus Gruldir: they die when he does.
 2. Get out of the war cry's circle at once; you hit far less often inside it.
 3. Move off the spark ring after each chaos leap.
 4. If he wins, return from the riftgate; on another failure, come back a level or two higher.
@@ -129,7 +129,7 @@ Done when: A Different Hunger is complete.
 
 ::::step{#31-foa-dread-wastes-vengeance kind=boss priority=recommended est=20m at="Elderveil, then Ravager's Redoubt" when="pick:barrowholm-hostile" verify="The quest needs the elder's trust; whether meeting him in Elderveil is enough for him to offer it isn't in the sources. To be confirmed while playing."}
 ### Destroy :spoiler[Scorv]'s spirit for Spirit of Vengeance
-**Prep:** vitality, cold and aether resistance. Scorv heals heavily from his hits, so steady damage matters more than burst.
+**Prep:** vitality, cold and aether resistance.
 
 1. Take the **Guardian's Sorrow** riftgate and walk back to **Elderveil**. Talk to **Elder Noktukari**: he starts **Spirit of Vengeance**. To be confirmed while playing: whether he offers it after just the first meeting.
 2. Go into **Ravager's Redoubt** and talk to **Chieftain Scorv**: the fight starts.
@@ -156,7 +156,7 @@ Done when: Spirit of Vengeance is complete.
 1. Take the **Ugdenbog** riftgate.
 2. Kill the swamp's golems for the **Essence of Ugdenbog**. They're common between the **Coven's Refuge** and **Barrowholm**.
 3. In a hidden area south-east of the Ugdenbog riftgate, kill **Bargoll, the Mouldering Mound**, for the **Essence of Bargoll**.
-4. While you're at the **Coven's Refuge**: **Brewer Akathon**, near its merchant, now offers **Toil and Trouble** (it needs Wondrous Elixirs from Kurnhold first). He wants **Ugdenbloom** from the swamp and **Sylvarrian Resin** from Sylvarria, deep in a hard-to-spot cavern in central Ugdenbog. The reward is **Formula: Menhirus** and a potion cauldron at the coven.
+4. While you're at the **Coven's Refuge**: **Brewer Akathon**, near its merchant, now offers **Toil and Trouble** (it needs Wondrous Elixirs from Kurnhold first). He wants **[Ugdenbloom](db:items/item-craft-ugdenbloom)** from the swamp and **Sylvarrian Resin** from Sylvarria, deep in a hard-to-spot cavern in central Ugdenbog. The reward is **Formula: Menhirus** and a potion cauldron at the coven.
 
 Done when: you hold both essences.
 :::

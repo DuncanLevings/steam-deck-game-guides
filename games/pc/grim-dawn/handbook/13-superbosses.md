@@ -28,24 +28,24 @@ They're gear checks more than skill checks. If one is out of reach, come back af
   - drops Mogdrogen's shoulders.
 - :spoiler[The Ravager] ([fight](step:48-superbosses-1-ravager)):
   - in Barrowholm;
-  - needs Barrowholm befriended and its quest Cast Off the Flesh (Honored);
+  - needs Barrowholm befriended and its quest :spoiler[Cast Off the Flesh] (Honored);
   - the villager you choose in that quest decides which of three forms appears (Flesh, Minds or Souls), once per difficulty;
-  - drops Ravager helms.
+  - drops :spoiler[Ravager helms].
 - :spoiler[Callagadra] ([fight](step:48-superbosses-1-callagadra)):
   - at the Sacrificial Altar in the Korvan Sands;
-  - needs a **Celestial Essence**, which the summoning uses up;
+  - needs a **[Celestial Essence](db:items/item-craft-sacrifice)**, which the summoning uses up;
   - sources disagree on whether it's Ultimate only;
-  - drops Celestial Lotus and a helm.
+  - drops [Celestial Lotus](db:items/item-craft-celestiallotus) and a helm.
 - :spoiler[The Crate of Entertainment] ([fight](step:08-crate-secret-boss)):
   - at the end of the desert secret quest;
   - **Ultimate only**, level 115 or more;
   - drops the Mildly Amusing Box, and sometimes Wilhelm's Wondrous Wargem.
 - :spoiler[The Clone of John Bourbon] ([fight](step:21-stormheart-secret-clone)):
-  - at the end of the Stormheart secret quest;
+  - at the end of the :spoiler[Stormheart secret quest];
   - **Ultimate only**;
   - splits into more clones each time one dies.
 - :spoiler[Lokarr] ([fight](step:27-story-of-d-secret-lokarr)):
-  - at the end of the Story of D;
+  - at the end of the :spoiler[Story of D];
   - **Ultimate only**;
   - can be fought again, and each kill drops one piece of his four-piece set.
 - :spoiler[N'erfatal, the Questing Beast] ([fight](step:33-nerf-secret-nerfatal)):
@@ -72,16 +72,16 @@ Grimarillion adds more bosses of this kind: Diablo 3 Nemesis bosses in the Shatt
 
 - **Cap the resistances the boss tests.** Each fight's step names them in order. One uncapped resistance is usually what kills you.
 - **Stack health and armour** on top of capped resistances. Their big hits take a share of your current health.
-- **Bring direct damage.** Stuns and freezes are wasted, and the Dread shakes off damage over time quickly.
+- **Bring direct damage.** Stuns and freezes are wasted, and :spoiler[the Dread] shakes off damage over time quickly.
 - **Open a Personal Rift** near the arena before you start, and keep potions full.
 - **Save defensive skills and potions for the enrage** around half health.
-- **Fight the Avatar of Mogdrogen with Ascendant mode off.** Either counts, and off is easier.
-- **Keep one Barrowholm pass friendly.** The Ravager only appears where Barrowholm is your friend.
+- **Fight the :spoiler[Avatar of Mogdrogen] with Ascendant mode off.** Either counts, and off is easier.
+- **Keep one Barrowholm pass friendly.** The :spoiler[Ravager] only appears where Barrowholm is your friend.
 
 ## Common mistakes
 
 - **Fighting too early.** A superboss with no answer to its damage type is a wall. Set the step to Later and come back.
-- **Wasting a Celestial Essence.** Dying to Callagadra means finding a new Essence before you can summon it again.
-- **Losing a secret quest's key item** before its boss. The Stormheart sword and letters, and the Chillheart, must stay in your bags until the fight ([Secrets](hb:11-secrets#common-mistakes)).
+- **Wasting a Celestial Essence.** Dying to :spoiler[Callagadra] means finding a new Essence before you can summon it again.
+- **Losing a secret quest's key item** before its boss. The :spoiler[Stormheart sword] and letters, and the :spoiler[Chillheart], must stay in your bags until the fight ([Secrets](hb:11-secrets#common-mistakes)).
 - **Standing in the boss's ground effects.** Pools, storms and wells cut your damage or defence while you stand in them; most fights are won by stepping out at once.
-- **Switching the Dread off and forgetting it.** Killing it is an achievement, so it must be switched on while you hunt it.
+- **Switching :spoiler[the Dread] off and forgetting it.** Killing it is an achievement, so it must be switched on while you hunt it.

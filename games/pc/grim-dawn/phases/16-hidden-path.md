@@ -12,7 +12,7 @@ A secret quest in four parts: a guardian for each Witch God, then their temple. 
 
 ::area[Lower Crossing]{ends="you take the riftgate to the Broken Hills"}
 
-::::step{#16-hidden-path-dreeg kind=boss priority=recommended est=25m at="From the Lower Crossing riftgate" verifyWhen="pass:ultimate" verify="Ultimate adds a devotion shrine called The Hidden Path. The shrine list groups it with Act 1, so it is probably on Dreeg's Path, but no source gives its spot. To be confirmed while playing."}
+::::step{#16-hidden-path-dreeg kind=boss priority=recommended est=25m at="From the Lower Crossing riftgate" verifyWhen="pass:ultimate" verify="Ultimate adds a devotion shrine called The Hidden Path. The shrine list groups it with Act 1, so it is probably on Dreeg's Path, but no source gives its spot. To be confirmed while playing." affects="16-hidden-path-solael,17-act-4-fort-ikon-bysmiel,18-act-4-plains-temple" ifSkipped="The other guardians' paths and the Temple of the Three stay sealed on this difficulty until you come back for Dreeg's runestone." learn="hb:04-devotion,hb:07-damage-and-resistances"}
 ### Defeat the Guardian of Dreeg
 **Prep:** you need **2 Dynamite**. Check your count in the inventory; if you have fewer than 2, take the riftgate to **Homestead** and have **Valdrick**, the Legion smith, craft them ([his recipe](step:12-act-3-homestead-town): 3 per craft, from an Aether Shard, a Searing Ember, a Scavenged Plating and 5,000 Iron). Bring all the **poison and acid resistance** you can: the whole Hidden Path leans on it.
 
@@ -43,7 +43,7 @@ Done when: you hold the Runestone of Dreeg.
 
 ::area[Broken Hills]{ends="you leave Solael's Path"}
 
-::::step{#16-hidden-path-solael kind=boss priority=recommended est=25m at="The south-west of the Broken Hills"}
+::::step{#16-hidden-path-solael kind=boss priority=recommended est=25m at="The south-west of the Broken Hills" affects="17-act-4-fort-ikon-bysmiel,18-act-4-plains-temple" ifSkipped="Bysmiel's path and the Temple of the Three stay sealed on this difficulty until you come back for Solael's runestone."}
 ### Defeat the Guardian of Solael
 **Prep:** health potions full. **Vitality** and **chaos** resistance matter most here, then fire.
 

@@ -20,7 +20,7 @@ Finish Act 1's eastern side quests. Three of them bring the cook, the blacksmith
 Done when: The Lost Caravan is complete.
 :::
 
-:::step{#03-act-1-cleanup-burrwitch-foggy-shrines kind=collect priority=recommended est=12m at="Foggy Bank's caves and the Flooded Passage"}
+:::step{#03-act-1-cleanup-burrwitch-foggy-shrines kind=collect priority=recommended est=12m at="Foggy Bank's caves and the Flooded Passage" learn="hb:04-devotion"}
 ### Restore the Foggy Bank and Flooded Passage shrines
 These two shrines are restored by killing the monsters that guard them, not with materials.
 
@@ -75,7 +75,7 @@ Done when: the shrine shows as restored.
 Done when: A Cultist in the Midst is in your log.
 :::
 
-:::step{#03-act-1-cleanup-burrwitch-inventor kind=story priority=recommended est=8m at="The Dank Cellar"}
+:::step{#03-act-1-cleanup-burrwitch-inventor kind=story priority=recommended est=8m at="The Dank Cellar" affects="34-pass-wrap-up-curiosity" ifSkipped="Dangerous Curiosity stays closed until Darlet is rescued, and with it the inventor's disassembly service." learn="hb:06-crafting"}
 ### Rescue Kasparov's apprentice
 1. If you haven't yet, take **The Inventor's Apprentice** from **Kasparov** in Devil's Crossing (it opens after his crystal quest).
 2. At the back of Burrwitch Village, go into **Burrwitch Estates** and down into the **Dank Cellar**.
@@ -106,13 +106,13 @@ Done when: you hold 3 Fabric.
 :::step{#03-act-1-cleanup-burrwitch-dilenni kind=story priority=recommended est=3m at="In town"}
 ### Confront Dilenni, and spare her
 1. Find **Dilenni** in Devil's Crossing and confront her about the orders.
-2. You choose to kill or spare her. Killing her gives **Blood of Ch'thon** (a crafting material). Sparing her gives a **Strange Key**, which opens the cult's sanctuary in Burrwitch Outskirts and its boss Salazar (an achievement); she then turns up again later as a tougher fight.
+2. You choose to kill or spare her. Killing her gives **[Blood of Ch'thon](db:items/item-craft-bloodchthon)** (a crafting material). Sparing her gives a **Strange Key**, which opens the cult's sanctuary in Burrwitch Outskirts and its boss Salazar (an achievement); she then turns up again later as a tougher fight.
 3. Spare her and take the key: **A Strange Key** starts.
 
 Done when: you hold the Strange Key.
 :::
 
-:::step{#03-act-1-cleanup-burrwitch-hand-ins kind=story priority=optional est=5m at="In town"}
+:::step{#03-act-1-cleanup-burrwitch-hand-ins kind=story priority=optional est=5m at="In town" learn="hb:06-crafting"}
 ### Hand in the Burrwitch quests
 1. Talk to **Ulgrim**: The Ironclad Chef completes, and he offers a soup that restores health and energy.
 2. Talk to **Kasparov**: The Inventor's Apprentice completes and the inventor opens.

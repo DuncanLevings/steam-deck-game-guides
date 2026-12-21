@@ -34,7 +34,7 @@ Grimarillion characters are custom-game characters: their saves sit in the `user
 
 **Sessions.** Each time you load a character, a new **session** starts. Several things only last, or only roll, once per session:
 
-- Some random spawns are chosen at load. Callagadra's Celestial Essence chest sits in one of several spots each session, and one secret quest's wandering soul starts in a random spot.
+- Some random spawns are chosen at load. :spoiler[Callagadra]'s [Celestial Essence](db:items/item-craft-sacrifice) chest sits in one of several spots each session, and one secret quest's wandering soul starts in a random spot.
 - Offerings at the Altar of Ascension last until you quit.
 - Players report that some bounty tables offer new bounties after a reload.
 

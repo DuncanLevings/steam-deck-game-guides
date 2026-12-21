@@ -38,7 +38,7 @@ Before the snow starts, the road crosses an old battlefield north-west of Fort I
 
 1. Break every crate you pass on the snow-free ground. The first **Piece of Erulian Seal** starts **Battlefield Spoils**.
 2. Keep breaking crates in the same stretch until you hold all **4** pieces.
-3. Find the **Abandoned Stash** outside Fort Ikon and open it: the quest completes and gives several rares, including a **Bloodbound Totem**.
+3. Find the **Abandoned Stash** outside Fort Ikon and open it: the quest completes and gives several rares, including a **[Bloodbound Totem](db:items/item-craft-bloodboundtotem)**.
 4. Open the stash a second time: once the quest is done it holds a second batch of loot.
 
 Done when: Battlefield Spoils is complete and you've emptied the stash twice.
@@ -80,7 +80,7 @@ Done when: A Hearth in the Blizzard is complete.
 
 :::step{#28-foa-frostveil-blade kind=story priority=recommended est=15m at="Up the river west of the Frostveil Highlands riftgate"}
 ### Find the broken blade and show it to Skald Atolka
-This starts a three-quest chain that ends in a duel with the Obsidian Swordsman and his own armour set as a possible drop.
+This starts a three-quest chain that ends in a duel with :spoiler[the Obsidian Swordsman] and his own armour set as a possible drop.
 
 1. Walk on to the **Frostveil Highlands** riftgate and touch it.
 2. West of the riftgate, follow the river north to the **River Cave** entrance: inside is a forgotten burial.
@@ -90,7 +90,7 @@ This starts a three-quest chain that ends in a duel with the Obsidian Swordsman 
 Done when: Reforged in Hellfire is in your log.
 :::
 
-:::step{#28-foa-frostveil-feathers kind=story priority=optional est=15m at="Around the Frostveil Highlands riftgate"}
+:::step{#28-foa-frostveil-feathers kind=story priority=optional est=15m at="Around the Frostveil Highlands riftgate" learn="hb:09-factions"}
 ### Collect three roc feathers for Aelin
 1. From the **Frostveil Highlands** riftgate, follow the right-hand wall east to **Aelin** and take **Feathers of a Bird**.
 2. Pick up **3 Molted Roc Feathers**: one lies at the far west edge of the highlands, straight west of the riftgate, and the rest are north of that spot, at roc nests.
@@ -99,8 +99,8 @@ Done when: Reforged in Hellfire is in your log.
 Done when: Feathers of a Bird is complete.
 :::
 
-::::step{#28-foa-frostveil-garmir kind=boss priority=required est=15m at="North-east of the Frostveil Highlands riftgate"}
-### Defeat :spoiler[Garmir the Lost] and meet Ulfgarn
+::::step{#28-foa-frostveil-garmir kind=boss priority=required est=15m at="North-east of the Frostveil Highlands riftgate" learn="hb:07-damage-and-resistances"}
+### Defeat :spoiler[Garmir the Lost] and meet :spoiler[Ulfgarn]
 **Prep:** cold resistance first, then chaos and fire. He's above your level, so touch the Frostveil Highlands riftgate first.
 
 :::threats
@@ -118,13 +118,13 @@ Done when: Feathers of a Bird is complete.
 :::
 
 After the kill:
-1. Talk to the wounded **Black Legion scouts** near the fight to send them home.
+1. Talk to the wounded **[Black Legion](db:factions/faction-blacklegion) scouts** near the fight to send them home.
 2. Talk to **Ulfgarn, Son of Garn**, close by. The Asterkarn Incident completes, you meet the Kurn, and he starts **Journey to Kurnhold** and gives you the **Mark of Passage**.
 
 Done when: Journey to Kurnhold is in your log and you hold the Mark of Passage.
 ::::
 
-:::step{#28-foa-frostveil-explore kind=collect priority=recommended est=15m at="While you cross the highlands" verify="Where the devotion shrine, the Kurn Offerings and the Exalted Stash sit in the highlands isn't in the sources, only that all three are here. To be confirmed while playing."}
+:::step{#28-foa-frostveil-explore kind=collect priority=recommended est=15m at="While you cross the highlands" verify="Where the devotion shrine, the Kurn Offerings and the Exalted Stash sit in the highlands isn't in the sources, only that all three are here. To be confirmed while playing." learn="hb:04-devotion"}
 ### Restore the highlands shrine and open its two chests
 1. Find the **Frostveil Highlands** devotion shrine. Use it and kill the monsters that appear to restore it.
 2. Open the **Kurn Offerings** and the **Exalted Stash**: both are one-shot chests in the highlands. To be confirmed while playing: where in the highlands each one is.
@@ -134,7 +134,7 @@ Done when: the shrine is restored and both chests are open.
 
 ::::step{#28-foa-frostveil-siff kind=boss priority=optional est=15m at="Somewhere in the Frostveil Highlands" verify="The achievement places Siff Icehowl in the Frostveil Highlands, but no source gives the exact spot; the Icehowl Cavern is the likely lair. To be confirmed while playing."}
 ### Kill :spoiler[Siff Icehowl]
-**Prep:** cold resistance and a way to break slows. A great wolf hunts somewhere in the highlands; look first in the **Icehowl Cavern**. To be confirmed while playing: whether that's his lair.
+**Prep:** cold resistance. A great wolf hunts somewhere in the highlands; look first in the **Icehowl Cavern**. To be confirmed while playing: whether that's his lair.
 
 :::variant{when="pass:ultimate"}
 The Ultimate kill earns this wolf's second achievement.
@@ -195,7 +195,7 @@ Done when: Bloody Sins is in your log and the Kurnhold riftgate is active.
 
 ::area[Kurnhold]{ends="you leave by the eastern gate"}
 
-:::step{#28-foa-frostveil-services kind=unlock priority=recommended est=5m at="Around the Kurnhold smith"}
+:::step{#28-foa-frostveil-services kind=unlock priority=recommended est=5m at="Around the Kurnhold smith" learn="hb:06-crafting"}
 ### Unlock Kurnhold's potion cauldron
 1. Talk to **Herb-Tender Nadala** near the smith: **Wondrous Elixirs** completes at once and the potion cauldron in Kurnhold opens. She also gives **The Last of the Elder Ones**, done in the next phase.
 2. Note **Runekeeper Jornn**, north-west of the riftgate. His quest, Altar of Ascension, appears once you're level 50; the endgame comes back for it.
@@ -203,7 +203,7 @@ Done when: Bloody Sins is in your log and the Kurnhold riftgate is active.
 Done when: Wondrous Elixirs is complete.
 :::
 
-:::step{#28-foa-frostveil-quests kind=story priority=recommended est=10m at="Around Kurnhold"}
+:::step{#28-foa-frostveil-quests kind=story priority=recommended est=10m at="Around Kurnhold" missable="One ending of Keep it in the Family is lost if you pick up the Gulder family's shield before taking the quest" learn="hb:09-factions"}
 ### Hand in the weapons and take Kurnhold's quests
 1. Decide who gets the weapons:
    - Give them to **Joonast**, now by Kurnhold's smuggler, and use the ledger to squeeze him for a bigger reward, or
@@ -211,7 +211,7 @@ Done when: Wondrous Elixirs is complete.
    Either way, Thieving Grobles? completes with Kurn reputation.
 2. Take these quests; their targets come over the next phases:
    - **A Black Heart** from **Horth of the Bloodragers**.
-   - **Cleanse the Land** from **Erfunn the Mystic** in the north-east of town. It needs one **Frozen Aster** at each of three Kurn shrines, so keep every Frozen Aster that drops.
+   - **Cleanse the Land** from **Erfunn the Mystic** in the north-east of town. It needs one **[Frozen Aster](db:items/item-craft-frozenaster)** at each of three Kurn shrines, so keep every Frozen Aster that drops.
    - **Keep it in the Family** from **Vessera Gulder**, by the eastern gate. Take it before you touch the Gulder family's shield later, or the quest loses one of its endings.
 
 Done when: Thieving Grobles? is complete and the listed quests are in your log.
@@ -221,8 +221,8 @@ Done when: Thieving Grobles? is complete and the listed quests are in your log.
 ### Lift Maldurf's curse
 1. Talk to **Lenoryth** near Kurnhold's entrance. Her side of the story sends you to her grandmother.
 2. Talk to **Kryn** on the eastern edge of Kurnhold. She offers two ways to finish:
-   - **Lift the curse:** the reward is **Frozen Aster**, which the Kurn shrines and two of the north's devotion shrines use up. The guide takes this branch.
-   - **Strengthen it:** freezes Maldurf for good; the reward is **Ashes of Awakening**. It needs **Hemlock Berries** from the **Dire Hemlock** bush near the Voldur River riftgate instead of the wood below.
+   - **Lift the curse:** the reward is **[Frozen Aster](db:items/item-craft-frozenaster)**, which the Kurn shrines and two of the north's devotion shrines use up. The guide takes this branch.
+   - **Strengthen it:** freezes Maldurf for good; the reward is **[Ashes of Awakening](db:items/item-craft-awakeningashes)**. It needs **Hemlock Berries** from the **Dire Hemlock** bush near the Voldur River riftgate instead of the wood below.
 3. Take the **Kurn Bonfire** riftgate. On the eastern edge of the highlands, south-east of the riftgate, examine the lightning-struck **Fulminated Tree** and take the **Fulminated Wood**.
 4. Take the **Freyoll Valley** riftgate to Maldurf's cabin, put the wood in his **Hearth**, then talk to him: Chillborn Curse completes.
 

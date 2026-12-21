@@ -97,8 +97,8 @@ Done when: you hold 5 Scrap and you're back in Devil's Crossing.
 Done when: Kasparov's quest is complete and Barnabas has asked for the Slith matriarch.
 :::
 
-::::step{#01-act-1-devils-crossing-viloth kind=story priority=required est=12m at="Under the prison"}
-### Kill Viloth under the prison
+::::step{#01-act-1-devils-crossing-viloth kind=story priority=required est=12m at="Under the prison" learn="hb:04-devotion"}
+### Kill :spoiler[Viloth] under the prison
 1. Go through the trapdoor in the building behind **Barnabas**, into the **Prison Dungeons**.
 2. Follow them down to the **Devil's Aquifer** and kill **Viloth, the Corruptor**, the Slith matriarch. The Aquifer's enemies are tougher than the town's (level 7 and up on Normal).
 3. Restore the **devotion shrine** in the Aquifer if you have the material it asks for (an Aether Crystal on Normal); otherwise leave it for the clean-up.

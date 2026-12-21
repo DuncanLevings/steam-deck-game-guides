@@ -43,7 +43,7 @@ Done when: A Sister's Love is in your log, or Daila isn't there because Missing 
 
 ::area[Malmouth Outskirts and the Burning Cellar]{ends="you walk back south into Mourndale"}
 
-:::step{#24-aom-malmouth-outskirts-riftgate kind=story priority=required est=8m at="North end of Mourndale"}
+:::step{#24-aom-malmouth-outskirts-riftgate kind=story priority=required est=8m at="North end of Mourndale" learn="hb:04-devotion"}
 ### Claim the Malmouth Outskirts riftgate
 1. Carry on north into the **Malmouth Outskirts** and touch its riftgate. This finishes the quest's first goal.
 2. Restore the **Malmouth Outskirts** shrine: an **Aether Shard** on Normal, **Aethersteel Bolts** on Elite and Ultimate. If you don't have it, note it for a later visit from this riftgate.
@@ -51,7 +51,7 @@ Done when: A Sister's Love is in your log, or Daila isn't there because Missing 
 Done when: the Malmouth Outskirts riftgate is active.
 :::
 
-::::step{#24-aom-malmouth-outskirts-cellar kind=boss priority=recommended est=15m at="The cellar just south of the riftgate"}
+::::step{#24-aom-malmouth-outskirts-cellar kind=boss priority=recommended est=15m at="The cellar just south of the riftgate" learn="hb:07-damage-and-resistances"}
 ### Take Dravis's letter and defeat :spoiler[Terrnox] in the Burning Cellar
 **Prep:** cold resistance first, then pierce and physical; freeze resistance helps. The **Burning Cellar** has two entrances; the nearer one is just south of the Malmouth Outskirts riftgate.
 
@@ -111,13 +111,13 @@ On Ultimate, Family Matters also rewards **Blazeheart**. You get one per charact
 Done when: you hold Dravis' Offering.
 ::::
 
-::::step{#24-aom-malmouth-outskirts-bloodsworn kind=boss priority=optional est=20m at="The Fringes of Sanity, through a rift near the middle of the Cinder Wastes"}
+::::step{#24-aom-malmouth-outskirts-bloodsworn kind=boss priority=optional est=20m at="The Fringes of Sanity, through a rift near the middle of the Cinder Wastes" learn="hb:09-factions"}
 ### Face :spoiler[Lunal'Valgoth] and decide the Bloodsworn's fate
 **Prep:** chaos resistance first, then pierce and vitality; bleeding resistance helps. The **Fringes of Sanity** are another void pocket: no Personal Rift, and the way out only opens once the boss is dead.
 
 1. Step through the Chthonic rift near the middle of the **Cinder Wastes**.
 2. Talk to **Bloodsworn Nimia**, the trapped cultist. When the talk ends, the boss comes for you.
-3. After the kill, **The Bloodsworn Damned** asks you to decide. **Leave them to die** for Black Legion reputation (+500), or **destroy the runed crystal** to free them for a **Blood of Ch'thon** and the **Bloodsworn Vestments**.
+3. After the kill, **The Bloodsworn Damned** asks you to decide. **Leave them to die** for [Black Legion](db:factions/faction-blacklegion) reputation (+500), or **destroy the runed crystal** to free them for a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)** and the **Bloodsworn Vestments**.
 4. Leave through the Chthonic rift that appears when the boss dies.
 
 :::threats
@@ -140,7 +140,7 @@ Done when: The Bloodsworn Damned is complete and you're back in Mourndale, or yo
 :::step{#24-aom-malmouth-outskirts-daila kind=story priority=recommended est=5m at="Back with Daila"}
 ### Hand Daila the offering and her mother's pendant
 1. Give **Dravis' Offering** to **Daila**: **Family Matters** completes.
-2. If you carry the **Mother's Pendant** from the desert's last tomb, give it to her now: **A Mother's Gift** completes and rewards a **Celestial Lotus**. She leaves for good afterwards.
+2. If you carry the **Mother's Pendant** from the desert's last tomb, give it to her now: **A Mother's Gift** completes and rewards a **[Celestial Lotus](db:items/item-craft-celestiallotus)**. She leaves for good afterwards.
 3. Walk north to the Malmouth Outskirts riftgate.
 
 ::skipnote[You skipped picking up the pendant in the desert, so A Mother's Gift can't be finished on this difficulty.]{of=07-fg-eldritch-sun-pendant}

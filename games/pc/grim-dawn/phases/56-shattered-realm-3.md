@@ -21,7 +21,7 @@ Done when: you're in the Realm at the 10th shard or deeper.
 
 ::area[The Shattered Realm, to the 20th shard]{ends="you claim your rewards after the 20th shard"}
 
-:::step{#56-shattered-realm-3-twenty kind=grind priority=recommended est=50m at="From the 10th shard on" grants="Mastering the Shattered Realm (its last journal pages and reward), the deeper Waystone recipes, and Realm sets and rune augments" ifSkipped="The Realm's quest line stays one quest short; no points depend on it."}
+:::step{#56-shattered-realm-3-twenty kind=grind priority=recommended est=50m at="From the 10th shard on" grants="Mastering the Shattered Realm (its last journal pages and reward), the deeper Waystone recipes, and Realm sets and rune augments" ifSkipped="The Realm's quest line stays one quest short; no points depend on it." learn="hb:12-endgame-modes"}
 ### Conquer the shards up to the 20th
 1. Delve deeper shard by shard, as before. From the 9th shard the essence buff stacks to 10.
 2. If a run fails, restart from the deepest start shard your Waystones offer.

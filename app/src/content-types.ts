@@ -178,6 +178,9 @@ export interface BuildMeta {
   /** Loot watch: what to look for and equip over a stretch of the route, phase `from` to phase `to` (inclusive),
    *  in route order without overlaps. HTML in builds/<id>.json. */
   loot: { id: string; from: string; to: string }[];
+  /** How to play the build: one block for every stage (no stage) first, then at most one per stage, in stage order.
+   *  HTML in builds/<id>.json. */
+  play: { id: string; stage?: string }[];
 }
 
 /** Something that builds up beside the route. target, unlocks and gear text are inline HTML. */
@@ -192,7 +195,7 @@ export interface BuildGoal {
   steps?: string[];
 }
 
-export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[]; loot: { id: string; html: string }[] }
+export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[]; loot: { id: string; html: string }[]; play: { id: string; html: string }[] }
 
 /** keep.json: an item worth stashing for future builds. item, why and source are inline HTML. */
 export interface KeepItem {

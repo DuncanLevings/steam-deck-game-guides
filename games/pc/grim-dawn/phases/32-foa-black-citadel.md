@@ -36,15 +36,14 @@ Done when: the Glacier's Edge riftgate is active.
 
 1. Go north-east from the **Glacier's Edge** riftgate to **Belladonna** and take **The Black Lodge**. Enter the lodge beside her.
 2. She asks three riddles, one at a time. Each time a door opens nearby when you're right.
-3. Before you answer, you can back out of a riddle and ask for a different one, as often as you like. Only answer riddles you're sure of.
-4. After the third, talk to **Leos** at the exit: the quest completes. Open the **Black Lodge Spoils**.
+3. After the third, talk to **Leos** at the exit: the quest completes. Open the **Black Lodge Spoils**.
 
 :::threats
 - After any wrong answer, the threshold guardian, a celestial monstrosity, attacks on the last map before the chest.
 :::
 
 :::plan
-1. Keep backing out until you get riddles you know.
+1. Before you answer, you can back out of a riddle and ask for a different one, as often as you like. Keep backing out until you get riddles you know.
 2. If you've already answered one wrong, prepare for a hard fight on the last map, or leave and redo the quest: it can be repeated.
 :::
 
@@ -77,7 +76,7 @@ Done when: the vault is open, or you've noted what it needs.
 Done when: the Pilgrim's Rest riftgate is active and A Chilling End is in your log.
 :::
 
-::::step{#32-foa-black-citadel-swordsman kind=boss priority=recommended est=25m at="The Ruins of Drak Kamur, by the Pilgrim's Rest riftgate"}
+::::step{#32-foa-black-citadel-swordsman kind=boss priority=recommended est=25m at="The Ruins of Drak Kamur, by the Pilgrim's Rest riftgate" learn="hb:07-damage-and-resistances"}
 ### Duel :spoiler[the Obsidian Swordsman]
 **Prep:** pierce and bleeding resistance first, then chaos; armour helps. This is a tough duel, so fill potions first. He has a chance to drop a piece of his own armour set.
 
@@ -110,7 +109,7 @@ Done when: It Takes Guts is complete.
 Done when: the Aurora Pinnacle riftgate is active.
 :::
 
-:::step{#32-foa-black-citadel-pinnacle kind=collect priority=recommended est=15m at="Around the Aurora Pinnacle riftgate" verify="The sources place a devotion shrine and an Exalted Stash at the Aurora Pinnacle but give no positions. To be confirmed while playing."}
+:::step{#32-foa-black-citadel-pinnacle kind=collect priority=recommended est=15m at="Around the Aurora Pinnacle riftgate" verify="The sources place a devotion shrine and an Exalted Stash at the Aurora Pinnacle but give no positions. To be confirmed while playing." learn="hb:04-devotion"}
 ### Restore the Aurora Pinnacle shrine and open its stash
 1. Restore the **Aurora Pinnacle** devotion shrine by killing the monsters that appear.
 2. Open the **Exalted Stash** at the Aurora Pinnacle, a one-shot chest.
@@ -128,7 +127,7 @@ Done when: The Great White Wolf is complete.
 
 ::::step{#32-foa-black-citadel-prodromus kind=boss priority=required est=20m at="The ascent to the Roof of the World"}
 ### Defeat :spoiler[Prodromus, Herald of the End]
-**Prep:** chaos resistance first, then physical. One of his debuffs lowers all your resistances, so keep a margin above the cap.
+**Prep:** chaos resistance first, then physical; keep a margin above the resistance cap.
 
 1. Take **Ascend to the Roof of the World** from the peaks.
 2. A herald of the void blocks the way up.
@@ -215,7 +214,7 @@ Done when: Heights of the Aurora is complete, or you don't have the horn.
 
 ::area[Back down the mountain]{ends="you report to Yigra in Kurnhold"}
 
-::::step{#32-foa-black-citadel-midwinter kind=story priority=recommended est=15m at="The Midwinter Shrine at Pilgrim's Rest, then Kurnhold"}
+::::step{#32-foa-black-citadel-midwinter kind=story priority=recommended est=15m at="The Midwinter Shrine at Pilgrim's Rest, then Kurnhold" learn="hb:09-factions"}
 ### Return or keep the Midwinter Necklace
 1. Take the **Pilgrim's Rest** riftgate and go to the **Midwinter Shrine** on the way toward the Aurora Peaks.
 2. The shrine offers two endings:
@@ -256,7 +255,7 @@ Needs **Friendly** with the Kurn. Check the faction list on the character screen
 Done when: Old Wounds is complete, or you've noted it for when you're Friendly.
 :::
 
-:::step{#32-foa-black-citadel-alliances kind=story priority=recommended est=25m at="North-east of the Guardian's Sorrow riftgate" verify="One walkthrough says Old Alliances needs a higher Kurn standing than Old Wounds, but the exact tier isn't confirmed. To be confirmed while playing."}
+:::step{#32-foa-black-citadel-alliances kind=story priority=recommended est=25m at="North-east of the Guardian's Sorrow riftgate" verify="One walkthrough says Old Alliances needs a higher Kurn standing than Old Wounds, but the exact tier isn't confirmed. To be confirmed while playing." learn="hb:09-factions"}
 ### Pass the Trial of Blood in the Kruu'Sul Crags
 Thane Vilgar offers **Old Alliances** after Old Wounds once your Kurn standing is high enough. To be confirmed while playing: which tier.
 
@@ -269,7 +268,7 @@ Thane Vilgar offers **Old Alliances** after Old Wounds once your Kurn standing i
 Done when: Old Alliances is complete, or you've noted it for later.
 :::
 
-::::step{#32-foa-black-citadel-legacy kind=boss priority=recommended est=30m at="The Bloodbound Bastion, north of the Ruins of Utak Kunar" verify="The quest journal sends you to Thane Vilgar outside the Bloodbound Bastion, but doesn't say who first offers the quest; two walkthroughs name High Chieftain Yigra. To be confirmed while playing."}
+::::step{#32-foa-black-citadel-legacy kind=boss priority=recommended est=30m at="The Bloodbound Bastion, north of the Ruins of Utak Kunar" verify="The quest journal sends you to Thane Vilgar outside the Bloodbound Bastion, but doesn't say who first offers the quest; two walkthroughs name High Chieftain Yigra. To be confirmed while playing." learn="hb:09-factions"}
 ### Retake the Bloodbound Bastion for Legacy of War
 Opens once every main quest here is done, Old Alliances is complete and you're **Honored** with the Kurn. If you aren't yet, come back after the reputation phases.
 

@@ -20,9 +20,9 @@ The Shattered Realm never ends, so the guide splits it into three blocks: this o
 Done when: Mazaan has opened the portal.
 :::
 
-::area[The Shattered Realm, shards 1 to 6]{ends="you claim your rewards after the 6th shard"}
+::area[The Shattered Realm, shards 1 to 6]{ends="Mazaan seals the rift after the 6th shard"}
 
-:::step{#47-shattered-realm-1-shards kind=grind priority=recommended est=1h15m at="From the 1st shard on" learn="hb:12-endgame-modes" grants="On Ultimate, a skill point each from Entering the Shattered Realm (shard 2) and Exploring the Shattered Realm (shard 6); the shard 2 and 6 achievements; Shattered Realm loot, including the Waystone recipes" ifSkipped="You lose two of the 13 quest skill points until you come back, and the later Realm blocks start without Waystones; the next block can begin at shard 1 instead."}
+:::step{#47-shattered-realm-1-shards kind=grind priority=recommended est=1h15m at="From the 1st shard on" learn="hb:12-endgame-modes" grants="On Ultimate, a skill point each from Entering the Shattered Realm (shard 2) and Exploring the Shattered Realm (shard 6); the shard 2 and 6 achievements; Shattered Realm loot, including the Waystone recipes" ifSkipped="You lose two of the 13 quest skill points until you come back, and the later Realm blocks start without Waystones; the next block can begin at shard 1 instead." affects="51-shattered-realm-2-start"}
 ### Conquer the shards up to the 6th
 **How a shard works:**
 - Every kill fills the progress bar at the top. When it's full, the rest of the chunk's monsters die and a rift to the next chunk opens nearby.
@@ -39,12 +39,12 @@ Done when: Mazaan has opened the portal.
 Done when: you've conquered the 6th shard on Ultimate and Exploring the Shattered Realm is complete.
 :::
 
-:::step{#47-shattered-realm-1-splendors kind=collect priority=recommended est=5m at="Splendors of the Shattered Realm, after you claim your rewards" learn="hb:04-devotion" verify="The game's text names a devotion shrine Splendors of the Shattered Realm, the same name as the reward area you're sent to when you claim, and the shrine list gives its cost on Ultimate as a Celestial Lotus. Exactly where it stands in that area isn't in the sources. To be confirmed while playing."}
+:::step{#47-shattered-realm-1-splendors kind=collect priority=recommended est=5m at="Splendors of the Shattered Realm, after you claim your rewards" learn="hb:04-devotion,hb:12-endgame-modes" verify="The game's text names a devotion shrine Splendors of the Shattered Realm, the same name as the reward area you're sent to when you claim, and the shrine list gives its cost on Ultimate as a Celestial Lotus. Exactly where it stands in that area isn't in the sources. To be confirmed while playing."}
 ### Restore the Realm's devotion shrine
 This shrine counts toward the 65 restored shrines the exploration achievements want.
 
 1. When you claim your rewards, you're sent to the **Splendors of the Shattered Realm** to open your reward chests. Open them all: unclaimed chests are lost.
-2. Find the devotion shrine there and restore it. On Ultimate it takes a **Celestial Lotus**.
+2. Find the devotion shrine there and restore it. On Ultimate it takes a **[Celestial Lotus](db:items/item-craft-celestiallotus)**.
 3. Talk to Mazaan back at the Conclave to seal the rift when you're done.
 
 Done when: the shrine is restored, or you've checked that you restored it on an earlier visit.
@@ -57,7 +57,7 @@ Done when: the shrine is restored, or you've checked that you restored it on an 
 The Waystone recipes are blueprints that drop from the Realm's reward chests. Each Waystone is used up when Mazaan opens a run with it, and lets you start deeper.
 
 1. Right-click any **Blueprint: Shattered Waystone** (or a deeper one) you picked up to learn it.
-2. At any blacksmith, craft a **Shattered Waystone**: an **Eldritch Essence**, a **Polished Emerald** and 25,000 Iron Bits. It opens shards 2 to 6, as far as you've reached.
+2. At any blacksmith, craft a **Shattered Waystone**: an **[Eldritch Essence](db:items/item-craft-eldritchessence)**, a **Polished Emerald** and 25,000 Iron Bits. It opens shards 2 to 6, as far as you've reached.
 3. Craft one or two spares if you have the materials; the next block uses them.
 
 The deeper Waystones, for later blocks:

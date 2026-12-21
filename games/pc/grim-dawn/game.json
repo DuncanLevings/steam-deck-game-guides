@@ -5,7 +5,7 @@
   "series": "grim-dawn",
   "platform": "pc",
   "edition": "Steam: base game with Ashes of Malmouth, Forgotten Gods, Fangs of Asterkarn and the Crucible; patch 1.3.1.2",
-  "status": "in-progress",
+  "status": "complete",
   "writtenThrough": "58-final-state",
   "goal": "full-100",
   "device": {
@@ -115,7 +115,217 @@
     "12-endgame-modes",
     "13-superbosses"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "mastery",
+        "kind"
+      ],
+      "searchFields": [
+        "name",
+        "mastery",
+        "parent"
+      ],
+      "fields": [
+        {
+          "key": "mastery",
+          "label": "Mastery",
+          "kind": "enum"
+        },
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "requires",
+          "label": "Needs mastery level",
+          "kind": "text"
+        },
+        {
+          "key": "maxLevel",
+          "label": "Max rank",
+          "kind": "number"
+        },
+        {
+          "key": "ultimateLevel",
+          "label": "Rank cap with gear bonuses",
+          "kind": "number"
+        },
+        {
+          "key": "cooldown",
+          "label": "Cooldown",
+          "kind": "text"
+        },
+        {
+          "key": "parent",
+          "label": "Modifies",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "devotions",
+      "title": "Devotion constellations",
+      "file": "data/devotions.json",
+      "summaryFields": [
+        "tier",
+        "power"
+      ],
+      "searchFields": [
+        "name",
+        "power",
+        "requires",
+        "gives"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "enum"
+        },
+        {
+          "key": "stars",
+          "label": "Stars (devotion points)",
+          "kind": "number"
+        },
+        {
+          "key": "requires",
+          "label": "Affinity needed",
+          "kind": "text"
+        },
+        {
+          "key": "gives",
+          "label": "Affinity given when complete",
+          "kind": "text"
+        },
+        {
+          "key": "power",
+          "label": "Celestial power",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "factions",
+      "title": "Factions",
+      "file": "data/factions.json",
+      "summaryFields": [
+        "vendor"
+      ],
+      "searchFields": [
+        "name",
+        "vendor",
+        "friendly",
+        "respected",
+        "honored",
+        "revered"
+      ],
+      "fields": [
+        {
+          "key": "vendor",
+          "label": "Quartermasters",
+          "kind": "text"
+        },
+        {
+          "key": "tiers",
+          "label": "Reputation needed and vendor discount",
+          "kind": "text"
+        },
+        {
+          "key": "friendly",
+          "label": "Sold at Friendly",
+          "kind": "text"
+        },
+        {
+          "key": "respected",
+          "label": "Added at Respected",
+          "kind": "text"
+        },
+        {
+          "key": "honored",
+          "label": "Added at Honored",
+          "kind": "text"
+        },
+        {
+          "key": "revered",
+          "label": "Added at Revered",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "levels"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "set",
+        "skills",
+        "soldBy"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rarity",
+          "label": "Rarity",
+          "kind": "enum"
+        },
+        {
+          "key": "levels",
+          "label": "Level requirement of each version",
+          "kind": "text"
+        },
+        {
+          "key": "set",
+          "label": "Set",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Skill bonuses",
+          "kind": "text"
+        },
+        {
+          "key": "pets",
+          "label": "Pet bonuses",
+          "kind": "text"
+        },
+        {
+          "key": "grants",
+          "label": "Grants skill",
+          "kind": "text"
+        },
+        {
+          "key": "upgrades",
+          "label": "Upgraded versions",
+          "kind": "text"
+        },
+        {
+          "key": "soldBy",
+          "label": "Sold by",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Route step",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {},
   "characters": {
     "passes": [

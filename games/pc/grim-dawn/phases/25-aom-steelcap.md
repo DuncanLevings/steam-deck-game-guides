@@ -8,7 +8,7 @@ recommendedLevel: "45-47"
 repeat: [normal, elite, ultimate]
 ---
 
-Open the city to the Black Legion, then win the resistance its base and supplies. Take Ivonda's quest early and open her hideaway before you hand her memory back, or her stash is lost on this difficulty.
+Open the city to the [Black Legion](db:factions/faction-blacklegion), then win the resistance its base and supplies. Take Ivonda's quest early and open her hideaway before you hand her memory back, or her stash is lost on this difficulty.
 
 ::area[The Candle District]{ends="you meet Creed and Korinia in the Sewer Hideout"}
 
@@ -39,7 +39,7 @@ Done when: all three wagons are destroyed.
 Done when: Savior is complete, or ready to hand in to Nicoh at the hideout.
 :::
 
-::::step{#25-aom-steelcap-bollag kind=boss priority=required est=15m at="Over the city wall in the south-west corner"}
+::::step{#25-aom-steelcap-bollag kind=boss priority=required est=15m at="Over the city wall in the south-west corner" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Bollag, Keeper of the Gates] and lower the bridge
 **Prep:** aether resistance first, then physical; stun resistance helps. From the south-west corner of the Candle District, cross over the city wall to the **Portcullis Control** that lowers the bridge. The boss waits next to it.
 
@@ -62,10 +62,10 @@ Then pull the **Portcullis Control**: the drawbridge lowers.
 Done when: Bollag is dead and the bridge is down.
 ::::
 
-:::step{#25-aom-steelcap-inside kind=story priority=required est=5m at="Across the lowered bridge"}
+:::step{#25-aom-steelcap-inside kind=story priority=required est=5m at="Across the lowered bridge" learn="hb:09-factions"}
 ### Report to Creed and meet the resistance
-1. Cross the bridge and talk to **Inquisitor Creed**, who has arrived with the Black Legion. He leaves for the Sewer Hideout.
-2. Take the **Malmouth Sewers** riftgate back and talk to **Creed** and **Korinia** in the hideout: **Someone on the Inside** completes and your reputation with the **Malmouth Resistance** starts.
+1. Cross the bridge and talk to **Inquisitor Creed**, who has arrived with the [Black Legion](db:factions/faction-blacklegion). He leaves for the Sewer Hideout.
+2. Take the **Malmouth Sewers** riftgate back and talk to **Creed** and **Korinia** in the hideout: **Someone on the Inside** completes and your reputation with the **[Malmouth Resistance](db:factions/faction-malmouth)** starts.
 3. Talk to **Captain Wilfor**: **Bring Out Your Dead** completes.
 4. Creed gives **For the People**: take it.
 
@@ -127,7 +127,7 @@ Done when: Survivors is complete and you hold the arcane supplies.
 Done when: the Swelling Depths are cleared or skipped, and the Exalted Stash is open if you found it.
 :::
 
-:::step{#25-aom-steelcap-lighthouse kind=collect priority=recommended est=15m at="The fort entrance just before Malmouth Harbor"}
+:::step{#25-aom-steelcap-lighthouse kind=collect priority=recommended est=15m at="The fort entrance just before Malmouth Harbor" learn="hb:04-devotion"}
 ### Restore the shrine in the Ransacked Lighthouse
 1. Just before the harbor, go in through the fort entrance into the **Ransacked Lighthouse**.
 2. Restore its shrine by killing the monsters that appear when you use it.
@@ -152,22 +152,27 @@ Done when: you hold Ivonda's Memory, both resistance members are rescued, and Ri
 
 ::area[Back in the Steelcap District]{ends="you leave the Resistance Hideout for the harbor"}
 
-:::step{#25-aom-steelcap-hideaway kind=collect priority=recommended est=15m at="Tomb of Herald Mathis, off the Steelcap District" missable="Hand Ivonda her memory only after you've entered her hideaway: once she has it, the hideaway can't be opened on this difficulty."}
+::::step{#25-aom-steelcap-hideaway kind=collect priority=recommended est=15m at="Tomb of Herald Mathis, off the Steelcap District" missable="Hand Ivonda her memory only after you've entered her hideaway: once she has it, the hideaway can't be opened on this difficulty."}
 ### Open Ivonda's hideaway in the Tomb of Herald Mathis
 1. Go back into the Steelcap District and enter the **Tomb of Herald Mathis**.
-2. Near the start of the tomb, use the **Loose Torch**: it's the only unlit torch in the dungeon. A secret door opens.
+2. Find the secret door near the start of the tomb.
+
+:::plan
+Use the **Loose Torch**: it's the only unlit torch in the dungeon. A secret door opens.
+:::
+
 3. Go through into **Ivonda's Hideaway** and open its treasure chests. Entering the room earns its achievement.
 
 Done when: you've entered Ivonda's Hideaway and opened its chests.
-:::
+::::
 
-:::step{#25-aom-steelcap-handins kind=story priority=recommended est=8m at="The Resistance Hideout"}
+:::step{#25-aom-steelcap-handins kind=story priority=recommended est=8m at="The Resistance Hideout" learn="hb:06-crafting"}
 ### Hand in the errands
 1. Take the **Steelcap District** riftgate to the hideout.
 2. Give **Ivonda** her memory: **Mad Ramblings** completes. Her thank-you chest doesn't appear after the hideaway, so expect nothing more from her.
 3. Talk to **Captain Wilfor**: **Arming the Resistance** and **Liberate the Liberators** complete. The smiths' improved crafting, and the spirit guide, inventor and curio dealer, open once you leave the area and come back.
 4. Talk to **Korinia**: **Stoking the Flames** completes.
-5. If you're **Respected** with the Malmouth Resistance, Korinia offers **The Blackiron Docks**: take it.
+5. If you're **Respected** with the [Malmouth Resistance](db:factions/faction-malmouth), Korinia offers **The Blackiron Docks**: take it.
 
 Done when: Arming the Resistance, Liberate the Liberators and Mad Ramblings are complete.
 :::
@@ -176,7 +181,7 @@ Done when: Arming the Resistance, Liberate the Liberators and Mad Ramblings are 
 
 :::step{#25-aom-steelcap-docks kind=story priority=optional est=15m at="The Blackiron Door, north-west of the harbor"}
 ### Secure the Blackiron Docks
-Only with **The Blackiron Docks** in your log (Respected with the Malmouth Resistance). If you aren't Respected yet, set this step to Later: the resistance's bounties and the next phase's quests raise it.
+Only with **The Blackiron Docks** in your log (Respected with the [Malmouth Resistance](db:factions/faction-malmouth)). If you aren't Respected yet, set this step to Later: the resistance's bounties and the next phase's quests raise it.
 
 1. Open the **Blackiron Door** in the north-west of Malmouth Harbor and go into the docks.
 2. At the far end, waves of Aetherials attack. Kill every wave.

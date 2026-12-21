@@ -1,0 +1,202 @@
+{
+ "id": "factions",
+ "entries": [
+  {
+   "id": "faction-devilscrossing",
+   "name": "Devil's Crossing",
+   "vendor": "Ellis, Grom",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Stoneheart Oil, Slithblood Tincture",
+   "respected": "Blueprints: Blueprint: Bladesworn Talisman, Blueprint: Gunslinger's Talisman, Blueprint: Devil's Cord, Blueprint: Aether Soul, Blueprint: Rotten Heart, Blueprint: Focusing Prism, Blueprint: Silvercore Bolts, Blueprint: Gluttony; Gear: Devil's Retribution, Devil's Musket, Devil's Crusher, Devil's Bargain, Devil's Protector, Devil's Cover, Devil's Headguard, Devil's Spaulders, Devil's Shoulderguard, Devil's Cuirass, Devil's Chestguard",
+   "honored": "Augments: Boneback Spine, Slith Venom, Gazer Eye, Corpsefiend Tentacle, Rifthound Salts; Blueprints: Blueprint: Devil's Waistguard, Blueprint: Devil's Cudgel; Writ or Mandate: Writ of Devil's Crossing; Gear: Devil's Badge of Flame, Devil's Badge of Frost, Devil's Badge of Venom, Devil's War Seal, Devil's Wrath Seal",
+   "revered": "Augments: Survivor's Ingenuity, Survivor's Resilience, Survivor's Perseverance, Cairn's Hope, Song of the Elements, Viloth's Bite, Overseer's Gaze, Survivor's Ally, Bladeward Powder, Mogdrogen's Touch; Blueprints: Blueprint: Devil's Girdle, Blueprint: Defender of Devil's Crossing; Writ or Mandate: Mandate of Devil's Crossing",
+   "variants": {
+    "mod:grimarillion": {
+     "friendly": "Other: Stoneheart Oil, Slithblood Tincture, Infernus' Furnace, Tonic of Clarity, Tonic of Reshaping, Potion of Clarity, Potion of Obscurity, Champion's Merit, Savior's Merit"
+    }
+   }
+  },
+  {
+   "id": "faction-bysmiel",
+   "name": "Cult of Bysmiel",
+   "firstSeen": "04-fg-conclave",
+   "vendor": "Falonestra, Jagarra",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Augments: Emblem of the Shadowy Assassin, [Emblem of the Leaping Mantis](db:items/item-b202-rune)",
+   "respected": "Blueprints: Blueprint: Bysmiel Lethal Waistguard, Blueprint: Endurance; Gear: Bysmiel Nightshroud Casque, Bysmiel Dread Hood, Bysmiel Stormshroud Headguard, Bysmiel Flameshroud Headguard, Bysmiel Arcane Spaulders, Bysmiel Stormshroud Mantle, Bysmiel Defender Pauldrons, Bysmiel Flameshroud Pauldrons, Bysmiel Nightshroud Chestguard, Bysmiel Vile Vestments, Bysmiel Stormshroud Cuirass, Bysmiel Flameshroud Cuirass",
+   "honored": "Augments: Korvan Sunpowder, Potent Korvan Sunpowder, Viper Venom, Potent Viper Venom, Sandclaw Fang, Potent Sandclaw Fang, Sandclaw Scale, Viper Scale, Cinderbark Powder, Rotvine Powder; Blueprints: Blueprint: Bysmiel Lethal Girdle, Blueprint: White Lotus; Writ or Mandate: Writ of Bysmiel; Gear: Bysmiel Handcannon, Bysmiel Cleaver, Bysmiel Warhammer, Bysmiel Blade, Bysmiel Stormbreaker, Bysmiel Soulbreaker, Bysmiel Defender, Bysmiel Veilfire Effigy, Bysmiel Tainted Effigy, Bysmiel Champion Pendant, Bysmiel Veiled Pendant, Bysmiel Mark of Manipulation, Bysmiel Mark of Storms, Bysmiel Vile Seal, Bysmiel Chilling Seal",
+   "revered": "Augments: Bysmiel's Control, Potent Bysmiel's Control, Bysmiel's Cunning, Potent Bysmiel's Cunning, Bysmiel's Shroud, Potent Bysmiel's Shroud, [Ateph's Will](db:items/item-b207a-enchant), Ateph's Glare, Ateph's Command, Ateph's Promise, Bysmiel's Silversand, Bysmiel's Desert Barb, Bysmiel's Veiltouch; Blueprints: Blueprint: Bloodborer, Blueprint: Bysmiel's Grasp, Blueprint: Bysmiel's Mindweaver, Blueprint: Mark of the Shadow Queen, Blueprint: Nightstalker Pendant; Writ or Mandate: Mandate of Bysmiel",
+   "variants": {
+    "mod:grimarillion": {
+     "honored": "Augments: Korvan Sunpowder, Potent Korvan Sunpowder, Viper Venom, Potent Viper Venom, Sandclaw Fang, Potent Sandclaw Fang, Sandclaw Scale, Viper Scale, Cinderbark Powder, Rotvine Powder; Blueprints: Blueprint: Bysmiel Lethal Girdle, Blueprint: White Lotus; Writ or Mandate: Writ of Bysmiel; Gear: Bysmiel Handcannon, Bysmiel Cleaver, Bysmiel Warhammer, Bysmiel Blade, Bysmiel Stormbreaker, Bysmiel Soulbreaker, Bysmiel Defender, Bysmiel Veilfire Effigy, Bysmiel Tainted Effigy, Bysmiel Champion Pendant, Bysmiel Veiled Pendant, Bysmiel Mark of Manipulation, Bysmiel Mark of Storms, Bysmiel Vile Seal, Bysmiel Chilling Seal; Other: Mysterious Card"
+    }
+   }
+  },
+  {
+   "id": "faction-dreeg",
+   "name": "Cult of Dreeg",
+   "firstSeen": "04-fg-conclave",
+   "vendor": "Reida, Vashalla",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Augments: Emblem of Focused Rage, Emblem of the Riftstalker",
+   "respected": "Blueprints: Blueprint: Dreeg Venomspine Waistguard, Blueprint: Endurance; Gear: Dreeg Dread Casque, Dreeg Combatant Casque, Dreeg Venomshroud Hood, Dreeg Defender Headguard, Dreeg Dread Spaulders, Dreeg Combatant Spaulders, Dreeg Vile Mantle, Dreeg Venomshroud Pauldrons, Dreeg Dread Chestguard, Dreeg Combatant Chestguard, Dreeg Arcane Vestments, Dreeg Defender Cuirass",
+   "honored": "Augments: Korvan Cactus Powder, Potent Korvan Cactus Powder, Eldritch Bloom Powder, Potent Eldritch Bloom Powder, Scarabshell Powder, Potent Scarabshell Powder, Gargoyle Fang, Sagethorn Powder, Veilworm Powder, Void Salt; Blueprints: Blueprint: Dreeg Venomspine Girdle, Blueprint: White Lotus; Writ or Mandate: Writ of Dreeg; Gear: Dreeg Handcannon, Dreeg Arbalest, Dreeg Cleaver, Dreeg Greatsword, Dreeg Veilweaver, Dreeg Venomweaver, Dreeg Protector, Dreeg Soulbearer Tome, Dreeg Veilweaver Tome, Dreeg Arcane Pendant, Dreeg Venomspine Pendant, Dreeg Mark of Chills, Dreeg Mark of the Black Flame, Dreeg Venom Seal, Dreeg Blade Seal",
+   "revered": "Augments: Dreeg's Foresight, Potent Dreeg's Foresight, Dreeg's Spinedust, Potent Dreeg's Spinedust, Dreeg's Terror, Potent Dreeg's Terror, Osyr's Temper, Osyr's Fortitude, Osyr's Guidance, Osyr's Wisdom, Dreeg's Omen, [Dreeg's Veilward](db:items/item-c205a-enchant), Dreeg's Fiendblood; Blueprints: Blueprint: Corruptian, Blueprint: Rancor, Blueprint: Spite, Blueprint: Occulant, Blueprint: Mark of the Farseer, Blueprint: Venomfire; Writ or Mandate: Mandate of Dreeg",
+   "variants": {
+    "mod:grimarillion": {
+     "honored": "Augments: Korvan Cactus Powder, Potent Korvan Cactus Powder, Eldritch Bloom Powder, Potent Eldritch Bloom Powder, Scarabshell Powder, Potent Scarabshell Powder, Gargoyle Fang, Sagethorn Powder, Veilworm Powder, Void Salt; Blueprints: Blueprint: Dreeg Venomspine Girdle, Blueprint: White Lotus; Writ or Mandate: Writ of Dreeg; Gear: Dreeg Handcannon, Dreeg Arbalest, Dreeg Cleaver, Dreeg Greatsword, Dreeg Veilweaver, Dreeg Venomweaver, Dreeg Protector, Dreeg Soulbearer Tome, Dreeg Veilweaver Tome, Dreeg Arcane Pendant, Dreeg Venomspine Pendant, Dreeg Mark of Chills, Dreeg Mark of the Black Flame, Dreeg Venom Seal, Dreeg Blade Seal; Other: Mysterious Card"
+    }
+   }
+  },
+  {
+   "id": "faction-solael",
+   "name": "Cult of Solael",
+   "firstSeen": "04-fg-conclave",
+   "vendor": "Jugal, Sivall",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Augments: Emblem of the Charging Bull, Emblem of the Agile Huntress",
+   "respected": "Blueprints: Blueprint: Solael Vile Waistguard, Blueprint: Endurance; Gear: Solael Combatant Casque, Solael Void Hood, Solael Black Flame Hood, [Solael Vile Headguard](db:items/item-f212a-head), Solael Combatant Spaulders, Solael Bloodshroud Mantle, Solael Black Flame Mantle, Solael Vile Pauldrons, Solael Combatant Chestguard, Solael Void Vestments, Solael Black Flame Vestments, Solael Vile Cuirass",
+   "honored": "Augments: Gargoyle Scale, Potent Gargoyle Scale, Duskbloom, Potent Duskbloom, Gryphon Talon, Potent Gryphon Talon, Desert Tongue, Scorpius Venom, Keeper's Essence, Soulwarp Powder; Blueprints: Blueprint: Solael Vile Girdle, Blueprint: White Lotus; Writ or Mandate: Writ of Solael; Gear: Solael Arbalest, Solael Warhammer, Solael Slicer, Solael Beheader, Solael Flamebearer, Solael Bloodweaver, Solael Skyweaver Tome, Solael Void Tome, Solael Stormfire Pendant, Solael Void Pendant, Solael Mark of Slaughter, Solael Mark of Blood, Solael Stormfire Seal, Solael Warped Seal",
+   "revered": "Augments: Solael's Vision, Potent Solael's Vision, Solael's Voracity, Potent Solael's Voracity, Solael's Glare, Potent Solael's Glare, Irrah's Soulfire, Irrah's Patience, Irrah's Venomtongue, Irrah's Blood, Irrah's Dominion, Solael's Bloodbinding, Solael's Voidward, Solael's Soulbinding; Blueprints: Blueprint: Bloodrender, Blueprint: Solael's Devourer, Blueprint: Word of Solael, Blueprint: Vampirris, Blueprint: Mark of Burning Shadows, Blueprint: Bloodsurge; Writ or Mandate: Mandate of Solael",
+   "variants": {
+    "mod:grimarillion": {
+     "honored": "Augments: Gargoyle Scale, Potent Gargoyle Scale, Duskbloom, Potent Duskbloom, Gryphon Talon, Potent Gryphon Talon, Desert Tongue, Scorpius Venom, Keeper's Essence, Soulwarp Powder; Blueprints: Blueprint: Solael Vile Girdle, Blueprint: White Lotus; Writ or Mandate: Writ of Solael; Gear: Solael Arbalest, Solael Warhammer, Solael Slicer, Solael Beheader, Solael Flamebearer, Solael Bloodweaver, Solael Skyweaver Tome, Solael Void Tome, Solael Stormfire Pendant, Solael Void Pendant, Solael Mark of Slaughter, Solael Mark of Blood, Solael Stormfire Seal, Solael Warped Seal; Other: Mysterious Card"
+    }
+   }
+  },
+  {
+   "id": "faction-homestead",
+   "name": "Homestead",
+   "firstSeen": "09-act-2-arkovia",
+   "vendor": "Miller, Whitfield",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Dermapteran Oil, Courageous Tincture",
+   "respected": "Blueprints: Blueprint: Solar Belt, Blueprint: Lunar Sledge, Blueprint: Bloody Whetstone, Blueprint: Leathery Hide, Blueprint: Spined Carapace, Blueprint: Sanctified Bone, Blueprint: Fervor, Blueprint: Hysteria; Gear: Solar Revolver, Harvest's Double-Barrel, Solar Edge, Solar Sledge, Harvest's Guard, Harvest's Tome, Harvest's Ledger, Solar Codex, Harvest Grips, Harvest Handguards, Harvest Footpads, Harvest Greaves, Harvest's Helm, Solar Defender",
+   "honored": "Augments: Voidvine Powder, Potent Voidvine Powder, Stonetusk Hoof, Potent Stonetusk Hoof, Dermapteran Chitin, Potent Dermapteran Chitin, Raincaller Powder, Potent Raincaller Powder, Beast Tamer's Powder, Potent Beast Tamer's Powder; Blueprints: Blueprint: Solar Waistguard, Blueprint: Harvest's Defender; Writ or Mandate: Writ of Homestead; Gear: Solar Channeling Stone, Harvester Stone, Thundering Gem, Harvest Venom Seal, Harvest Blade Seal",
+   "revered": "Augments: Nature's Harvest, Potent Nature's Harvest, Solar Radiance, Potent Solar Radiance, Menhir's Blessing, Potent Menhir's Blessing, Beastlord's Calling, Potent Beastlord's Calling, Flameweave Powder, Solarstorm Powder; Blueprints: Blueprint: Solar Girdle, Blueprint: Boltspitter; Writ or Mandate: Mandate of Homestead"
+  },
+  {
+   "id": "faction-rovers",
+   "name": "Rovers",
+   "firstSeen": "09-act-2-arkovia",
+   "vendor": "Keeper Arallo, Keeper Unkala",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Rhowari Oil, Wrath of the Beast Tincture",
+   "respected": "Blueprints: Blueprint: Rhowari Cord, Blueprint: Rhowari Spellweaver Codex, Blueprint: Mark of Mogdrogen, Blueprint: Restless Remains, Blueprint: Runestone, Blueprint: Vengeful Wraith, Blueprint: Specter; Gear: Rhowari Scorpion, Rhowari Justice, Rhowari Gavel, Rhowari Biletouch, Rhowari Chilltouch, Rhowari Deathtouch, Rhowari Winter Codex, [Rhowari Void Codex](db:items/item-f005a-focus), Rhowari Sky Codex, Rhowari Grips, Rhowari Handguards, Rhowari Footpads, Rhowari Greaves, Rhowari Mantle, [Rhowari Shoulderguard](db:items/item-f014a-shoulder), Rhowari Vestments, [Rhowari Cuirass](db:items/item-f021a-torso)",
+   "honored": "Augments: Arkovian Rose Powder, Rotbloom Powder, Slithweed Powder, Stormtail Viper Venom, Arkovian Bonemeal, Potent Arkovian Bonemeal, Troll Wart Powder, Potent Troll Wart Powder, Winterbloom Powder, Potent Winterbloom Powder, Conjurer's Powder; Blueprints: Blueprint: Rhowari Waistguard, Blueprint: Rhowari Arbalest; Writ or Mandate: Writ of the Rovers; Gear: Rhowari Guardstone, Rhowari Rancor, [Rhowari Lifecaller](db:items/item-f003a-necklace), Rhowari Wrath Seal, Rhowari Void Seal",
+   "revered": "Augments: Rhowan's Wisdom, Mogdrogen's Sanctity, Traveler's Boon, Breath of Life, Winter's Chill, Rhowan's Resolve, Nature's Wrath, Spirit of Vengeance, Mogdrogen's Blessing, Venomguard Powder, Nightshade Powder; Blueprints: Blueprint: Rhowari Girdle, Blueprint: Omen; Writ or Mandate: Mandate of the Rovers"
+  },
+  {
+   "id": "faction-blacklegion",
+   "name": "The Black Legion",
+   "firstSeen": "12-act-3-homestead",
+   "vendor": "Klines, Lydia, Thalia",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Heartseeker Oil, Blade-Ward Tincture",
+   "respected": "Blueprints: Blueprint: Legion Belt, Blueprint: Arcane Spark, Blueprint: Oleron's Blood, Blueprint: Ballistic Plating, Blueprint: Fortitude; Gear: [Legion Hand Cannon](db:items/item-f004b-gun1h), Legion Warhammer, Legion Carver, Legion Warblade, Legion Firestarter, Legion Aetherspark, [Legion Voidcutter](db:items/item-f003b-dagger), Legion Greaves, Legion Spellbearer, Legion Casque, Legion Headguard, Legion Mantle, Legion Spaulders, Legion Pauldrons, Legion Vestments, Legion Cuirass, Legion Chestguard",
+   "honored": "Augments: Manticore Venom, Potent Manticore Venom, Voidbeast Powder, Potent Voidbeast Powder, Blacksteel Powder, Potent Blacksteel Powder, Aether Dust, Potent Aether Dust, Witch's Powder, Potent Witch's Powder; Blueprints: Blueprint: Legion Waistguard, Blueprint: Legion Slicer; Writ or Mandate: Writ of the Black Legion; Gear: Legion Mark of the Spellweaver, [Legion Mark of the Void](db:items/item-f005b-medal), Legion Mark of Blades, Legion War Seal, [Legion Conjuration Seal](db:items/item-f006b-ring)",
+   "revered": "Augments: Ulgrim's Guile, Potent Ulgrim's Guile, Creed's Cunning, Potent Creed's Cunning, Oleron's Fervor, Potent Oleron's Fervor, Aetherstorm Powder, Potent Aetherstorm Powder, Essence of Ch'thon, Potent Essence of Ch'thon, Mankind's Vigil, Kingsguard Powder; Blueprints: Blueprint: Legion Girdle, Blueprint: Crest of the Black Legion; Writ or Mandate: Mandate of the Black Legion",
+   "variants": {
+    "mod:grimarillion": {
+     "honored": "Augments: Manticore Venom, Potent Manticore Venom, Voidbeast Powder, Potent Voidbeast Powder, Blacksteel Powder, Potent Blacksteel Powder, Aether Dust, Potent Aether Dust, Witch's Powder, Potent Witch's Powder; Blueprints: Blueprint: Legion Waistguard, Blueprint: Legion Slicer; Writ or Mandate: Writ of the Black Legion; Gear: Legion Mark of the Spellweaver, [Legion Mark of the Void](db:items/item-f005b-medal), Legion Mark of Blades, Legion War Seal, [Legion Conjuration Seal](db:items/item-f006b-ring); Other: Mysterious Card"
+    }
+   }
+  },
+  {
+   "id": "faction-kymonchosen",
+   "name": "Kymon's Chosen",
+   "firstSeen": "13-act-3-factions",
+   "vendor": "Brother Adrius, Brother Igor, Brother Mulven",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Kymon's Sacred Oil, Kymon's Wrath Tincture",
+   "respected": "Blueprints: Blueprint: Chosen Cord, Blueprint: Chosen Crimsonguard, Blueprint: Haunted Steel, Blueprint: Black Tallow, Blueprint: Blessed Whetstone, Blueprint: Blessed Steel; Gear: Chosen Bolter, Chosen Blade, Chosen Warmaul, Chosen Skysplitter, Chosen Flamecaller, Chosen Arcanespark, Chosen Fireguard, Chosen Cowl, Chosen Headguard, Chosen Mantle, Chosen Pauldrons, Chosen Vestments, Chosen Chestguard",
+   "honored": "Augments: Divine Flame, Blessed Ashes, Consecrated Silver, Firebloom Powder, Storm Powder; Blueprints: Blueprint: Chosen Waistguard, Blueprint: Chosen Crusher; Writ or Mandate: Writ of the Kymon's Chosen; Gear: Chosen Star of War, Chosen Star of Thunder, Defiled Chosen Star, Chosen Flame Seal, Chosen Storm Seal",
+   "revered": "Augments: Kymon's Will, Kymon's Fury, Kymon's Vision, Empyrion's Touch, Infernal Dust, Kymon's Blessing, Kymon's Conduit, Demonbane Powder; Blueprints: Blueprint: Chosen Girdle, Blueprint: Orwell's Revolver; Writ or Mandate: Mandate of the Kymon's Chosen"
+  },
+  {
+   "id": "faction-orderdeathsvigil",
+   "name": "Order of Death's Vigil",
+   "firstSeen": "13-act-3-factions",
+   "vendor": "Keeper Edovar, Keeper Malvor, Keeper Poruuk",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Ice-Blood Oil, Frostguard Tincture",
+   "respected": "Blueprints: Blueprint: Death's Cord, Blueprint: Death's Sixgun, Blueprint: Haunted Steel, Blueprint: Black Tallow, Blueprint: Blessed Whetstone, Blueprint: Blessed Steel; Gear: Death's Revolver, Death's Crescent, Death's Force, Death's Scythe, Death's Ruin, Death's Embrace, Death's Advance, Death's Visage, Death's Headguard, Death's Mantle, Death's Pauldrons, Death's Vestments, Death's Cuirass",
+   "honored": "Augments: Ritual Salts, Necrotic Flesh, Mortal Coil, Binding Dust, Chillheart Powder; Blueprints: Blueprint: Death's Waistguard, Blueprint: Death's Gaze; Writ or Mandate: Writ of the Order of Death's Vigil; Gear: Grasp of the Reaper, Pendant of Ubiquitous Wrath, Voidcaller Pendant, Death's Frost Seal, Death's Life Seal",
+   "revered": "Augments: Uroboruuk's Word, Uroboruuk's Anguish, Uroboruuk's Path, Malkadarr's Chillbane, Keeper's Binding Dust, Wraithtouch Powder, Spiritguard Powder, Spellward Powder; Blueprints: Blueprint: Death's Girdle, Blueprint: Reaper's Touch; Writ or Mandate: Mandate of the Order of Death's Vigil"
+  },
+  {
+   "id": "faction-exile",
+   "name": "The Outcast",
+   "firstSeen": "17-act-4-fort-ikon",
+   "vendor": "Anasteria's Drudge, Outcast's Puppet",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "honored": "Writ or Mandate: Writ of the Outcast; Gear: Outcast's Burning Mantle, Outcast's Chilled Mantle, Outcast's Sky Mantle, Outcast's Wrath Mantle, Outcast's Burning Pauldrons, Outcast's Chilled Pauldrons, Outcast's Sky Pauldrons, Outcast's Wrath Pauldrons, Outcast's Burning Vestments, Outcast's Chilled Vestments, Outcast's Sky Vestments, Outcast's Wrath Vestments, Outcast's Burning Cuirass, Outcast's Chilled Cuirass, Outcast's Sky Cuirass, Outcast's Wrath Cuirass",
+   "revered": "Augments: Outcast's Might, Potent Outcast's Might, Outcast's Frostbite, Potent Outcast's Frostbite, Outcast's Inferno, Potent Outcast's Inferno, Outcast's Thunder, Potent Outcast's Thunder, Outcast's Venom, Potent Outcast's Venom, Outcast's Deathtouch, Potent Outcast's Deathtouch, Outcast's Wrath, Potent Outcast's Wrath, Outcast's Riftstorm, Potent Outcast's Riftstorm, Outcast's Bastion, Potent Outcast's Bastion, Outcast's Warding Powder, Outcast's Elemental Scales, Outcast's Skyguard Powder; Writ or Mandate: Mandate of the Outcast",
+   "variants": {
+    "mod:grimarillion": {
+     "honored": "Writ or Mandate: Writ of the Outcast; Gear: Outcast's Burning Mantle, Outcast's Chilled Mantle, Outcast's Sky Mantle, Outcast's Wrath Mantle, Outcast's Burning Pauldrons, Outcast's Chilled Pauldrons, Outcast's Sky Pauldrons, Outcast's Wrath Pauldrons, Outcast's Burning Vestments, Outcast's Chilled Vestments, Outcast's Sky Vestments, Outcast's Wrath Vestments, Outcast's Burning Cuirass, Outcast's Chilled Cuirass, Outcast's Sky Cuirass, Outcast's Wrath Cuirass; Other: Infernus' Furnace"
+    }
+   }
+  },
+  {
+   "id": "faction-wendigo",
+   "name": "Barrowholm",
+   "firstSeen": "22-aom-gloomwald",
+   "vendor": "Haggar Marrows, Igrid Galstrom",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Hungerer Oil, Vile Tincture",
+   "respected": "Blueprints: Blueprint: Wendigo Tainted Waistguard, Blueprint: Wendigo Warder Waistguard; Gear: Wendigo Dread Mask, Wendigo Vile Mask, Wendigo Spellweaver Mask, Wendigo Bladed Headguard, Wendigo Vile Headguard, Wendigo Tempered Headguard, Wendigo Bladed Pauldrons, Wendigo Vile Spaulders, [Wendigo Spellweaver Spaulders](db:items/item-f115a-shoulder), Wendigo Tempered Pauldrons, Wendigo Vile Pauldrons, Wendigo Guardian Pauldrons, Wendigo Bladed Chestguard, Wendigo Vile Chestguard, Wendigo Spellweaver Chestguard, Wendigo Tempered Cuirass, Wendigo Vile Cuirass, Wendigo Guardian Cuirass",
+   "honored": "Augments: Wendigo Fur, Potent Wendigo Fur, Bloodscale Powder, Potent Bloodscale Powder, Spikeshell Powder, Potent Spikeshell Powder, Haunted Powder, Potent Haunted Powder; Blueprints: Blueprint: Wendigo Tainted Girdle, Blueprint: Wendigo Warder Girdle; Writ or Mandate: Writ of Barrowholm; Gear: Wendigo Repeater, Wendigo Stakethrower, Wendigo Cleaver, Wendigo Mace, Wendigo Jawbone, Wendigo Decapitator, Wendigo Blooddrinker, Wendigo Chaosweaver, Wendigo Aetherweaver, Wendigo Spiritguard, Wendigo Life Effigy, Wendigo Chilling Effigy, Wendigo Caustic Effigy, Wendigo Vile Pendant, Wendigo Sky Pendant, Wendigo Tainted Mark, Wendigo Defender's Mark, Wendigo Warped Seal, Wendigo Conjuring Seal",
+   "revered": "Augments: Ravager's Harvest, Potent Ravager's Harvest, [Ravager's Eye](db:items/item-b133a-enchant), Potent Ravager's Eye, Ravager's Rage, Potent Ravager's Rage, Ravager's Breath, Potent Ravager's Breath, Wendigo Bloodscent Powder, Wendigo Soulscent Powder, Wendigo Lifescent Powder; Blueprints: Blueprint: Howl of the Wendigo, Blueprint: Claw of Hagaraz, Blueprint: Mark of the Voracious One, Blueprint: Reaver's Hunger; Writ or Mandate: Mandate of Barrowholm"
+  },
+  {
+   "id": "faction-coven",
+   "name": "Coven of Ugdenbog",
+   "firstSeen": "22-aom-gloomwald",
+   "vendor": "Falonestra, Lunasta",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Hex Oil, Cursed Tincture, Invisible Helm, Invisible Shoulderguards, Invisible Medal",
+   "respected": "Blueprints: Blueprint: Coven Vile Waistguard, Blueprint: Coven Lethal Waistguard, Blueprint: Gluttony, Blueprint: Specter, Blueprint: Fervor, Blueprint: Fortitude, Blueprint: Hysteria; Gear: Coven Mindbender Hood, Coven Tamer's Hood, Coven Arcane Hood, Coven Combatant Casque, Coven Flameweaver Casque, Coven Defender Casque, Coven Wrath Mantle, [Coven Lifebinder Mantle](db:items/item-f102a-shoulder), Coven Arcane Mantle, Coven Combatant's Spaulders, Coven Warder Spaulders, Coven Arcane Spaulders, Coven Wrath Vestments, Coven Lifebinder Vestments, Coven Arcane Vestments, Coven Combatant's Chestguard, Coven Warder Chestguard, Coven Arcane Chestguard",
+   "honored": "Augments: Stardust, Potent Stardust, Whipvine Powder, Potent Whipvine Powder, Hexxer's Kiss, Potent Hexxer's Kiss, Blight Beast Pustules, Potent Blight Beast Pustules, Rotflesh Powder, Void Tongue, Magecap Powder, Hexxer's Bloom, Bloodrose Thorn, Hexxer's Delight; Blueprints: Blueprint: Coven Vile Girdle, Blueprint: Coven Lethal Girdle; Writ or Mandate: Writ of the Coven of Ugdenbog; Gear: Coven Handcannon, Coven Venomlauncher, Coven Cleaver, Coven Axe, Coven Headcrusher, Coven Aetherspark, Coven Biletouch, Coven Spellweaver, Coven Protector, Coven Vile Effigy, Coven Arcane Effigy, Coven Venom Effigy, Coven Darkener Pendant, Coven Manipulator Pendant, Coven Blade Pendant, Coven Mark of Blades, Coven Mark of the Arcane, Coven Storm Seal, Coven Sky Seal, Coven Defender Seal",
+   "revered": "Augments: Coven's Wit, Potent Coven's Wit, Coven's Guile, Potent Coven's Guile, Coven's Terror, Potent Coven's Terror, Coven's Bane, Potent Coven's Bane, Witch's Black Flame, Wraith's Scream, Skyshard Powder, Basilisk's Bite, Basilisk's Gaze, [Sylvarria's Essence](db:items/item-b114a-enchant), Heart of Ugdenbog, Coven Warding Powder, Coven Black Ash, Coven Bloodied Ash; Blueprints: Blueprint: Witch Moon, Blueprint: Hex Launcher, Blueprint: Blazerush, Blueprint: Hexflame, Blueprint: Mark of Lethal Intents, Blueprint: Aetherbolt Pendant; Writ or Mandate: Mandate of the Coven of Ugdenbog"
+  },
+  {
+   "id": "faction-malmouth",
+   "name": "Malmouth Resistance",
+   "firstSeen": "25-aom-steelcap",
+   "vendor": "Neevan, Plaudia, Ronan Karkan",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Other: Aetherward Oil, Stormflame Tincture",
+   "respected": "Blueprints: Blueprint: Malmouth Bladed Waistguard, Blueprint: Malmouth Arcane Waistguard; Gear: Malmouth Enforcer Headguard, Malmouth Destroyer Headguard, Malmouth Chilling Headguard, Malmouth Flamewarder Casque, Malmouth Dread Casque, Malmouth Defender Casque, Malmouth Chilling Mantle, Malmouth Aetherblaze Mantle, Malmouth Tainted Mantle, Malmouth Vanguard Pauldrons, Malmouth Void Pauldrons, Malmouth Defender Pauldrons, Malmouth Chilling Vestments, Malmouth Aetherblaze Vestments, Malmouth Tainted Vestments, Malmouth Vanguard Cuirass, Malmouth Void Cuirass, Malmouth Defender Cuirass",
+   "honored": "Augments: Machinist Powder, Potent Machinist Powder, Void Tar, Potent Void Tar, Imp Eye Powder, Potent Imp Eye Powder, Sparkbloom Powder, Potent Sparkbloom Powder, Blazecore Powder, Fleshwarp Powder, Void Ash, Nightsteel Polish, Mender's Powder, Colossus Spine; Blueprints: Blueprint: Malmouth Bladed Girdle, Blueprint: Malmouth Arcane Girdle, Blueprint: Mortality, Blueprint: Vendetta; Writ or Mandate: Writ of the People of Malmouth; Gear: Malmouth Carbine, Malmouth Rifle, Malmouth Warhammer, Malmouth Mace, Malmouth Slicer, Malmouth Blade, Malmouth Greatsword, Malmouth Flamecaster, Malmouth Stormcaster, Malmouth Chillbearer, Malmouth Defender, Malmouth Void Tome, Malmouth Corrupted Tome, Malmouth Infernal Tome, Malmouth Stormbinder Pendant, Malmouth Warped Pendant, Malmouth Defender Pendant, Malmouth Badge of Desecration, Malmouth Badge of the Elements, Malmouth Arcane Seal, Malmouth Blade Seal, Malmouth Aetherblaze Seal",
+   "revered": "Augments: Malmouth's Redemption, Potent Malmouth's Redemption, Malmouth's Will, Potent Malmouth's Will, Malmouth's Soul, Potent Malmouth's Soul, Malmouth's Heart, Potent Malmouth's Heart, Arcane Heart Powder, Hammerfall Powder, Steelbloom Powder, Typhoon Powder, Forgefire, Rotgut Venom, Arcanum Dust, Bloodrot Powder, Malmouth Soulguard Powder, Malmouth Woundsear Powder, Malmouth Fortifying Powder; Blueprints: Blueprint: Redeemer of Malmouth, Blueprint: The Desolator, Blueprint: Stormbringer of Malmouth, Blueprint: Wrathguard, Blueprint: The Overseer, Blueprint: Heart of Malmouth; Writ or Mandate: Mandate of the People of Malmouth; Other: Potion of Clarity",
+   "variants": {
+    "mod:grimarillion": {
+     "honored": "Augments: Machinist Powder, Potent Machinist Powder, Void Tar, Potent Void Tar, Imp Eye Powder, Potent Imp Eye Powder, Sparkbloom Powder, Potent Sparkbloom Powder, Blazecore Powder, Fleshwarp Powder, Void Ash, Nightsteel Polish, Mender's Powder, Colossus Spine; Blueprints: Blueprint: Malmouth Bladed Girdle, Blueprint: Malmouth Arcane Girdle, Blueprint: Mortality, Blueprint: Vendetta; Writ or Mandate: Writ of the People of Malmouth; Gear: Malmouth Carbine, Malmouth Rifle, Malmouth Warhammer, Malmouth Mace, Malmouth Slicer, Malmouth Blade, Malmouth Greatsword, Malmouth Flamecaster, Malmouth Stormcaster, Malmouth Chillbearer, Malmouth Defender, Malmouth Void Tome, Malmouth Corrupted Tome, Malmouth Infernal Tome, Malmouth Stormbinder Pendant, Malmouth Warped Pendant, Malmouth Defender Pendant, Malmouth Badge of Desecration, Malmouth Badge of the Elements, Malmouth Arcane Seal, Malmouth Blade Seal, Malmouth Aetherblaze Seal; Other: Mysterious Card"
+    }
+   }
+  },
+  {
+   "id": "faction-kurn",
+   "name": "Kurn",
+   "firstSeen": "28-foa-frostveil",
+   "vendor": "Atka of the Iron Clan",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Augments: Emblem of Kurn Guile, Emblem of Hranaakian Flight, Emblem of Kurn Endurance",
+   "respected": "Blueprints: Blueprint: Kurn Chilling Waistguard; Recipes: Formula: Navitochromatis, Formula: Navito, Formula: Sanso; Gear: Kurn Earthen Helm, [Kurn Void Helm](db:items/item-f302a-head), Kurn Storm Mask, Kurn Vile Mask, Kurn Rimetouched Spaulders, Kurn Vile Spaulders, Kurn Arcane Mantle, [Kurn Bloodsoaked Mantle](db:items/item-f304a-shoulder), Kurn Earthen Chestguard, Kurn Lethal Chestguard, Kurn Arcane Vestments, Kurn Void Vestments",
+   "honored": "Augments: Dranghoul's Breath, Potent Dranghoul's Breath, Bloodbound Offering, Potent Bloodbound Offering, Stormcaller's Ash, Potent Stormcaller's Ash, Woolly Bristlehorn Powder, Rimethorn Ash, Wight Skin Powder, Giant's Tusk Powder, Mange Powder, Potent Mange Powder, Beastmonger Powder, Oxwhip Powder, Glacier Dust, Glyph of Kurn Guile, Glyph of Hranaakian Flight, Glyph of Kurn Endurance; Blueprints: Blueprint: Kurn Chilling Girdle; Writ or Mandate: Writ of the Kurn; Gear: Kurn Arcane Impaler, Kurn Arbalest, Kurn Cleaver, Kurn Bludgeon, Kurn Longsword, Kurn Arcane Longblade, Kurn Skullsplitter, Kurn Ritual Runeblade, Kurn Defender, Kurn Beastbinding Rod, Kurn Vile Pendant, Kurn Vengeful Pendant, Kurn Earthen Pendant, Kurn Mark of Vengeance, Kurn Mark of Storms, Kurn Mark of Blood, Kurn Vile Band, Kurn Arcane Band, Kurn Vengeful Band",
+   "revered": "Augments: Amatok's Feast, Potent Amatok's Feast, Mogdrogen's Bite, Potent Mogdrogen's Bite, Primordial Ash, Potent Primordial Ash, Amatok's Tooth, Ulo's Lifegiving Waters, Mogdrogen's Boon, Ravager's Gift, [Kurn Roc Eye](db:items/item-c301a-enchant), Kurn Giant's Heart, Kurn Yeti Horn, Hranaak Incense, Potent Hranaak Incense, Herald's Glare, Beronath's Sacred Step, Hranaak Feather Ash, Rune of Kurn Guile, Rune of Hranaakian Flight, Rune of Kurn Endurance; Blueprints: Blueprint: Durn's Skull, Blueprint: Hrothnar's Claw, Blueprint: Umbra'dol, Legacy of Blood, Blueprint: Icetusk, Blueprint: Thundol'sil, the Stormrider, Blueprint: Anum'fol, the Cutting Wind, Blueprint: Dauntless, Blueprint: Mark of Blood's Deceit, Blueprint: Scarstone Memento; Writ or Mandate: Mandate of the Kurn"
+  },
+  {
+   "id": "faction-avian",
+   "name": "Noktukari",
+   "firstSeen": "29-foa-ulo",
+   "vendor": "Noktukari's Things",
+   "tiers": "Friendly 1,500 (5% off) · Respected 5,000 (8% off) · Honored 10,000 (12% off) · Revered 25,000 (20% off)",
+   "friendly": "Recipes: Formula: Bolstered Flask, Formula: Bolstered Tincture, Formula: Bolstered Vial",
+   "respected": "Blueprints: Blueprint: Permafrost; Recipes: Formula: Enchanted Flask, Formula: Enchanted Tincture, Formula: Enchanted Vial",
+   "honored": "Blueprints: Blueprint: Consumption, Blueprint: Icebreaker; Recipes: Formula: Infused Flask, Formula: Infused Tincture, Formula: Infused Vial; Writ or Mandate: Writ of Noktukari",
+   "revered": "Blueprints: Blueprint: Warp's Edge, Blueprint: Viletongue, Blueprint: Ember'thil, the Sun Blade, Blueprint: Soul of Asterkarn, Blueprint: Warpstone Bastion, Blueprint: Mark of the Timeless, Blueprint: Veilwhisper, Blueprint: Eon Band, Blueprint: Band of Aetherstorms, Blueprint: Sigil of the World Devourer, Blueprint: Band of the Merciless; Recipes: Formula: Chromatorrum, Formula: Primordis, Formula: Alterom, Formula: Revurrum, Formula: Occullorum, Formula: Perfected Flask, Formula: Perfected Tincture, Formula: Perfected Vial; Writ or Mandate: Mandate of Noktukari"
+  }
+ ]
+}

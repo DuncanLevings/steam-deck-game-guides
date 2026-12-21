@@ -49,16 +49,20 @@ An **Illusionist** (Ashes of Malmouth) changes an item's look to that of another
 ### Awakening
 
 - At the **Runed Orb** :spoiler[in Elderveil, reached through Elder Noktukari's cave], a supported **Epic** becomes a fixed **Legendary**. The Epic is used up.
-- It costs **Ashes of Awakening**, a component and Iron Bits; for example, the Awakened items this guide's builds use cost 8 Ashes, one component and 200,000 Iron Bits each.
+- It costs **[Ashes of Awakening](db:items/item-craft-awakeningashes)**, a component and Iron Bits; for example, the Awakened items this guide's builds use cost 8 Ashes, one component and 200,000 Iron Bits each.
 - Ashes come mostly from **Voidmarked** containers, and they rarely drop otherwise ([the farm](step:45-ashes-and-awakening-farm)).
-- The Orb also turns **Soul Echoes** into **Soul Fragments**. One source gives 8 Echoes per Fragment; another says to check each recipe.
+- The Orb also turns **Soul Echoes** into **[Soul Fragments](db:items/item-craft-soulgreater)**. One source gives 8 Echoes per Fragment; another says to check each recipe.
 
 ### Ascension
 
 - **Runekeeper Jornn** in Kurnhold adds one **Ascended affix** to an item. The item's rarity doesn't change.
 - The affix pool depends on the masteries of the character doing the Ascending, so ascend on the character who'll wear the item.
-- Ascending a legendary costs **2 Ashes of Awakening, 5 Soul Fragments, 1 Celestial Lotus, 1 Aspect of Beronath, 1 Aetherial Mutagen and 250,000 Iron Bits**. One source adds a level-50 requirement.
+- Ascending a legendary costs **2 Ashes of Awakening, 5 Soul Fragments, 1 [Celestial Lotus](db:items/item-craft-celestiallotus), 1 :spoiler[Aspect of Beronath], 1 [Aetherial Mutagen](db:items/item-craft-aetherialmutagen) and 250,000 Iron Bits**. One source adds a level-50 requirement.
 - **Awaken first, then Ascend.** Awakening replaces the item, so an Ascended affix on the Epic would be lost.
+
+### Crafted potions
+
+From Fangs of Asterkarn a **potion cauldron** brews your own potions: you pick a vial (health or energy) and add two **aspects**, each with its own effect. A brew uses up a Tonic of Mending and an Elixir of Spirit, and a vial can be upgraded for more potency, a shorter cooldown or more charges. New aspects come from formulas, for example the **True Sight** aspect that reveals hidden caches ([Secrets](hb:11-secrets)). The route opens :spoiler[Kurnhold's cauldron] in [the Frostveil step](step:28-foa-frostveil-services@normal) and brews True Sight in [the Noktukari phase](step:44-noktukari-brew).
 
 ### The Altar of Ascension
 

@@ -20,7 +20,7 @@ Fight down through the Warden's cellar and laboratory to the Act 1 boss. Killing
 Done when: you're in the Underground Transit.
 :::
 
-::::step{#03-act-1-warden-lab kind=story priority=required est=30m at="Underground Transit to the Underground Jail"}
+::::step{#03-act-1-warden-lab kind=story priority=required est=30m at="Underground Transit to the Underground Jail" learn="hb:04-devotion"}
 ### Fight through the laboratory
 The laboratory is long, with three riftgates. Touch each one: if you die, you start again from the last one.
 
@@ -36,7 +36,7 @@ The laboratory is long, with three riftgates. Touch each one: if you die, you st
 Done when: you're at the entrance of the Hidden Laboratory.
 ::::
 
-::::step{#03-act-1-warden-boss kind=boss priority=required est=15m at="The Hidden Laboratory"}
+::::step{#03-act-1-warden-boss kind=boss priority=required est=15m at="The Hidden Laboratory" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Warden Krieg]
 **Prep:** health potions full, skill and devotion points spent, the nearest riftgate touched. **Aether resistance** is the one that matters most here, then physical damage reduction (armour). On Normal you're about level 10 while he's built for level 16 and up, so expect a long fight with retreats.
 

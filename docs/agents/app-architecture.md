@@ -68,7 +68,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game/progress` | Completion dashboard: done vs handled totals, attention/task filters and grouped collection goals |
 | `#/g/:game/notes` | Personal notes |
 | `#/g/:game/characters` | Games with `characters`: character list (create, switch, rename, retire; shows build and furthest pass) |
-| `#/g/:game/build` | Games with `characters`: the Build tab (character row, current bracket, loot watch, gear plan, goals, catch-up, stages, keep list, sources) |
+| `#/g/:game/build` | Games with `characters`: the Build tab (character row, how to play, current bracket, loot watch, gear plan, goals, catch-up, stages, keep list, sources) |
 | `#/g/:game/settings` | Game settings: **active mods**, boss help override, offline media, reset progress |
 | `#/settings` | Global: font size, theme variant (normal/dim), haptics, **boss help level** (per-game override in game settings), export/import, storage status, **Device info**, preview presets |
 | `#/help` | How to use the app |
@@ -162,6 +162,7 @@ Each part is usable on its own and leaves packs without `characters` unchanged. 
 4. **Builds, part 2** (built 2026-12-18): stages, brackets, goals and gear plan in build files; build view (`#/g/:game/build`; a nav tab since part 6), current bracket row on the route (moved to the Build tab in part 6), goals chip in the top bar, catch-up list. Brackets are ticked in the character's `steps`, goals in its `goals`. `lib/build-plan.ts` holds the plan rules: the current bracket is the first unticked one of a started stage; a goal is overdue once a later step than its `by` point is settled; catch-up lists the build's unsettled steps behind the furthest settled step.
 5. **Account coverage** (built 2026-12-18): coverage `scope`; an account-scope item is done once any character's done steps (or `account.steps`) include one of its steps. Removing a character folds its done steps into `account.steps`, so earned achievements stay earned. The progress dashboard shows account-wide and this-character totals.
 6. **Build tab, loot watch and keep list** (built 2026-12-21): a **Build** nav tab for games with `characters` holds the character page (the route no longer shows the current bracket); `::::loot` blocks in build files (`BuildMeta.loot`, HTML in `builds/<id>.json`); `keep.json` compiled into the manifest's `keep`; kept ticks in the game record's `kept` (added with a default by `migrate`, so no schema bump), merged by sync, import and export like account steps. `lib/build-plan.ts` places the player at the phase of the next step: the loot block covering it is current, and the keep list shows items at or after it.
+7. **How to play** (built 2026-12-21): `::::play` blocks in build files (`BuildMeta.play`, HTML in `builds/<id>.json`), one for every stage and at most one per stage. `playByStage` in `lib/build-plan.ts` opens the current stage's block (the current bracket's stage), lists the every-stage block above it (open only when no stage block is current) and marks the rest Earlier or Later.
 
 ## Desktop preview mode
 

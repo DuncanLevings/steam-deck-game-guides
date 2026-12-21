@@ -11,19 +11,19 @@ The hardest repeatable fights, all in or around the frozen north and all after t
 
 ::area[Kurnhold]{ends="you leave Kurnhold for the frozen north"}
 
-:::step{#52-superbosses-2-prep kind=prep priority=optional est=10m at="The Altar of Ascension and the Kurn bounty table" learn="hb:13-superbosses" verify="The Dread can be switched off in the game's options since patch 1.3.0.4; the exact option name isn't in the sources. Whether the Kurn bounty table always offers the Ulderthorm bounty isn't either. To be confirmed while playing."}
+:::step{#52-superbosses-2-prep kind=prep priority=optional est=10m at="The Altar of Ascension and the Kurn bounty table" learn="hb:13-superbosses,hb:09-factions,hb:06-crafting" verify="The Dread can be switched off in the game's options since patch 1.3.0.4; the exact option name isn't in the sources. Whether the Kurn bounty table always offers the Ulderthorm bounty isn't either. To be confirmed while playing."}
 ### Call the Dread and take the giant's bounty
 1. Load on **Ultimate** with **Ascendant mode** on, and check the game options: the setting that turns the Dread off must be off.
 2. If **A Dreadful Encounter** is in your log (it starts when you enter Kurnhold in Ascendant mode), follow it to the **Remnant of the Dread** near the **Devil's Crossing** riftgate and back.
-3. At the **Altar of Ascension**, put a **Celestial Essence** in an outer circle: it raises the Dread's chance to come for you this session. (Callagadra's summoning item; see [Find a Celestial Essence](step:48-superbosses-1-essence).)
+3. At the **Altar of Ascension**, put a **[Celestial Essence](db:items/item-craft-sacrifice)** in an outer circle: it raises the Dread's chance to come for you this session. (Callagadra's summoning item; see [Find a Celestial Essence](step:48-superbosses-1-essence).)
 4. At the **Kurn bounty table**, take **Bounty: Ulderthorm Tempestborn** if it's offered; it pays rare materials for a kill you're making anyway.
 
 Done when: Ascendant mode is on and the Dread isn't switched off.
 :::
 
-::area[The frozen north]{ends="both giants and Nyarlathon are dead"}
+::area[The frozen north]{ends="both giants, Nyarlathon and the Dread are dead"}
 
-::::step{#52-superbosses-2-ulderthorm kind=boss priority=optional est=20m at="The Glacial Grotto, beyond the Dread Wastes"}
+::::step{#52-superbosses-2-ulderthorm kind=boss priority=optional est=20m at="The Glacial Grotto, beyond the Dread Wastes" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Ulderthorm Tempestborn]
 **Prep:** **lightning** resistance first, then physical.
 
@@ -47,7 +47,7 @@ Done when: Ulderthorm is dead.
 
 ::::step{#52-superbosses-2-igron kind=boss priority=optional est=25m at="Somewhere in the frozen north" verify="The game's files place Igron Worldbreaker in the Fangs of Asterkarn overworld as a single boss, but the map position isn't in any source read; only Ulderthorm's spot is given (the Glacial Grotto, in his bounty). To be confirmed while playing."}
 ### Defeat :spoiler[Igron Worldbreaker]
-**Prep:** **fire** resistance first, then physical; something that breaks or resists stuns.
+**Prep:** **fire** resistance first, then physical; stun resistance helps.
 
 1. Search the frozen north's open areas for **Igron Worldbreaker**, the second giant.
 
@@ -94,11 +94,11 @@ Nyarlathon is the **Bloodbound** Nemesis: it only comes once the Bloodbound (the
 Done when: Nyarlathon is dead.
 ::::
 
-::::step{#52-superbosses-2-dread kind=boss priority=optional est=40m at="Wherever it finds you, while you hunt" learn="hb:13-superbosses"}
+::::step{#52-superbosses-2-dread kind=boss priority=optional est=40m at="Wherever it finds you, while you hunt" learn="hb:13-superbosses,hb:12-endgame-modes"}
 ### Survive and defeat :spoiler[the Dread]
-The Dread hunts characters who kill in great numbers in Ascendant mode. Keep killing in the frozen north; the Celestial Essence on the altar raises the odds. After each appearance it needs a number of kills before it can come again.
+The Dread hunts characters who kill in great numbers in Ascendant mode. Keep killing in the frozen north; the [Celestial Essence](db:items/item-craft-sacrifice) on the altar raises the odds. After each appearance it needs a number of kills before it can come again.
 
-**Prep:** **physical**, **vitality** and **cold** resistance; a way out of petrify (stone) helps. It's always a few levels above you.
+**Prep:** **physical**, **vitality** and **cold** resistance. It's always a few levels above you.
 
 :::threats
 - **Shadow swipe:** huge critical hits that turn you to stone for over a second, and heal it by a lot.
@@ -134,7 +134,7 @@ Done when: The Dread quest is complete.
 
 ::area[Beaver's Crossing]{ends="the Uber Questing Beast dies"}
 
-::::step{#52-superbosses-2-uber-nerfatal kind=boss priority=optional est=30m at="The big stump before the waterfall bridge" learn="hb:13-superbosses" verify="Two sources say a harder Uber version unlocks in Ascendant mode after the first kill; one says it's started at a big stump before the waterfall bridge, the other at an NPC in front of the waterfall. To be confirmed while playing."}
+::::step{#52-superbosses-2-uber-nerfatal kind=boss priority=optional est=30m at="The big stump before the waterfall bridge" learn="hb:13-superbosses,hb:11-secrets,hb:12-endgame-modes" verify="Two sources say a harder Uber version unlocks in Ascendant mode after the first kill; one says it's started at a big stump before the waterfall bridge, the other at an NPC in front of the waterfall. To be confirmed while playing."}
 ### Defeat the :spoiler[Uber Questing Beast]
 **Prep:** you've beaten the Questing Beast once in its secret quest. Ascendant mode on. **Physical** and **pierce** resistance and armour first, then cold, poison and bleeding. It has about twice the normal version's health.
 

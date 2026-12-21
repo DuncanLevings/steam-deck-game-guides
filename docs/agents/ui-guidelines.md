@@ -172,15 +172,16 @@ Rolled out in parts (`app-architecture.md` → Characters and builds rollout); a
 - **Choice steps** (built) show one full-width button per option in the body; the build's pick is marked and comes first. Picking needs no confirmation; the undo toast reverts it.
 - **Build tab** (built 2026-12-21; `#/g/:game/build`): everything about the character lives here, never on the route page (owner rule, `guide-authoring.md` → Loot and build games). A **Build** tab (user icon) sits second in the game nav, after Route, in games with `characters` only, so those games have six tabs. Six fit at the floor preset: the left rail has 632 px for tabs of 48–72 px, the portrait bottom bar shares its width in equal columns, and nav labels are fixed-size, so the largest font doesn't change them. Top to bottom:
   1. **Character row**: the active character, build (or "No build: tap to pick one") and the pass of the next step; opens the character list.
-  2. **Current bracket**: one collapsed checkable row, opening in place. Its check circle ticks the bracket.
-  3. **Loot watch**: the build's loot block covering the phase of the next step, open; the other blocks as one-row "Earlier"/"Later" items that open in place. Phase names ahead of the player show their spoiler title. Not checkable. Without a block for this stretch, one muted line says so.
-  4. **Gear plan**: one card per slot with tiers stacked vertically (never a wide table), the current stage's tier marked.
-  5. **Goals** as checkable rows with their "by" point; **Catch-up** listing the build's steps behind the furthest settled step, shown only when there are any; **Stages** as sections, the current stage open, with every bracket.
-  6. **Keep for later builds** (games with a keep list, with or without a build): checkable "kept" rows (item; group and where it's from), opening in place to the why, the source and a link to the step. By default only items at or after the next step's phase; a full-width **Show all (N)** button toggles the rest. Kept ticks are per game, shared by every character.
-  7. **Sources** of the build.
+  2. **How to play**: the build's play block for every stage as a one-row item, then the current stage's block (the current bracket's stage) open, then the other stages' blocks as one-row "Earlier"/"Later" items; all open in place. The every-stage block opens by itself only when no stage block is current, so the bracket stays near the top at the floor preset. Not checkable. It sits above the bracket because it's what the player reads mid-fight; the build's summary and masteries line sit just above it.
+  3. **Current bracket**: one collapsed checkable row, opening in place. Its check circle ticks the bracket.
+  4. **Loot watch**: the build's loot block covering the phase of the next step, open; the other blocks as one-row "Earlier"/"Later" items that open in place. Phase names ahead of the player show their spoiler title. Not checkable. Without a block for this stretch, one muted line says so.
+  5. **Gear plan**: one card per slot with tiers stacked vertically (never a wide table), the current stage's tier marked.
+  6. **Goals** as checkable rows with their "by" point; **Catch-up** listing the build's steps behind the furthest settled step, shown only when there are any; **Stages** as sections, the current stage open, with every bracket.
+  7. **Keep for later builds** (games with a keep list, with or without a build): checkable "kept" rows (item; group and where it's from), opening in place to the why, the source and a link to the step. By default only items at or after the next step's phase; a full-width **Show all (N)** button toggles the rest. Kept ticks are per game, shared by every character.
+  8. **Sources** of the build.
   
   With no build the page shows the character row, one line saying how to pick a build, and the keep list.
-- The in-app help covers characters, builds, the Build tab, brackets, the loot watch, the keep list, goals, choices, account-wide goals and the Build badge (hard rule 9).
+- The in-app help covers characters, builds, the Build tab, how to play, brackets, the loot watch, the keep list, goals, choices, account-wide goals and the Build badge (hard rule 9).
 
 ## Progress dashboard
 

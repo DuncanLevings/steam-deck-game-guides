@@ -157,17 +157,18 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 
 For replayable build-driven games (action RPGs such as Grim Dawn): several characters per game, each following a **build** that adjusts one shared route. Approved by the owner 2026-12-17; evidence in [the Grim Dawn build survey](../research/grim-dawn-build-survey.md). Every part is opt-in through `game.json` `characters`; packs without it work exactly as before.
 
-> **Status: built (all 6 parts, 2026-12-21).** Characters, passes, options, choices and choice steps, complete build files (order, picks, skip, inserted steps, stages, brackets, loot blocks, goals, gear), the keep list and account-scope coverage all work (`app-architecture.md` → Characters and builds rollout).
+> **Status: built (all 6 parts, 2026-12-21).** Characters, passes, options, choices and choice steps, complete build files (order, picks, skip, inserted steps, stages, brackets, loot blocks, play blocks, goals, gear), the keep list and account-scope coverage all work (`app-architecture.md` → Characters and builds rollout).
 
 | Concept | What it is |
 |---|---|
 | **Character** | One playthrough: name, build, options and its own progress. A game without `characters` has one hidden character. |
 | **Pass** | One run of the campaign at one difficulty (e.g. Normal, Elite, Ultimate). A phase can repeat once per pass. |
-| **Build** | A file in `builds/`: masteries, sources, stages, brackets, loot watch, gear plan, goals, choices, inserted steps and a phase order. |
+| **Build** | A file in `builds/`: masteries, sources, stages, how to play, brackets, loot watch, gear plan, goals, choices, inserted steps and a phase order. |
 | **Stage** | A part of a build with its own plan (levelling, transition, budget endgame, final). Starts at a level, or once a goal is done. |
 | **Bracket** | A level band of a stage (e.g. 30–40): skill points, devotion or talents, attributes, gear check. Checkable; the player ticks it, and the app never asks for the player's level. |
 | **Goal** | Something that builds up while the route goes on: a reputation tier, a currency count, an item. Has a target and a "by" point. Checkable. |
 | **Loot block** | What to look for, equip and swap over one stretch of the build's route (phase to phase). Not checkable. |
+| **Play block** | How to play the build: skill bar and bindings, the fight loop, positioning and defences, bosses. For every stage, or for one stage. Not checkable. |
 | **Keep list** | `keep.json`: items worth stashing for future builds, with where on the route they come from. Any build; ticked once per game. |
 | **Choice** | An exclusive decision, per pass or per character. Picked by the build or by the player at the choice step. Hides the other branch's steps. |
 
@@ -234,7 +235,7 @@ The app shows one button per option. Picking one marks the step done and records
 
 ### Build files (`builds/<id>.md`)
 
-Frontmatter holds the structured parts; the body holds brackets, loot blocks and inserted steps.
+Frontmatter holds the structured parts; the body holds play blocks, brackets, loot blocks and inserted steps.
 
 ```markdown
 ---
@@ -274,6 +275,14 @@ gear:
       - { stage: final,     item: "db:items/…", via: "…" }
 ---
 
+::::play{#bleed-reaver-play-levelling stage=levelling}
+- **Skill bar:** Blade Arc, Bloodthirster, Werewolf form; Rend bound to Blade Arc.
+- **In a fight:** …
+- **Positioning and defence:** …
+- **Bosses:** …
+- **Watch out for:** …
+::::
+
 ::::bracket{#bleed-reaver-l-01-10 stage=levelling levels="1–10"}
 - **Skills:** …
 - **Devotion:** …
@@ -295,16 +304,17 @@ Done when: the Scarab Shell drops, or you switch to the fallback shield.
 ```
 
 Rules:
-- Every ID in a build (steps, brackets, loot blocks, goals) starts with `<build-id>-` and is **permanent**, like any step ID (all go into `ids.lock.json`). Build steps don't repeat per pass; give the pass in their anchors.
+- Every ID in a build (steps, brackets, loot blocks, play blocks, goals) starts with `<build-id>-` and is **permanent**, like any step ID (all go into `ids.lock.json`). Build steps don't repeat per pass; give the pass in their anchors.
 - Inserted steps MUST have `after=` and/or `before=`, each a full step or phase ID (with pass suffix where it has one). The step goes right after `after`; with only `before`, right before it. Several steps on one anchor keep file order. Build steps follow every step rule (kinds, `grants`, `Done when`, help ladder).
 - A grind for a random drop MUST accept the fallback in its `Done when`, so a bad drop never blocks the route.
 - `order` moves the listed phases as one run, in the listed order, starting where the first of them sits by default; every other phase keeps its default place. It MUST be legal: each moved phase comes after the phase holding its `opensAfter` step, or, without `opensAfter`, after the phase before it in default order.
 - `picks`: `{ <choice>: <option> }` for a per-character choice, `{ <choice>: { <pass>: <option> } }` for a per-pass one.
-- `sources` is required (at least one, with an https `url`). The body holds only `::::bracket`, `::::loot` and `:::step` blocks.
+- `sources` is required (at least one, with an https `url`). The body holds only `::::play`, `::::bracket`, `::::loot` and `:::step` blocks.
 - A build never hides a shared step. It lists ones it doesn't need under `skip` with a reason; skip propagation (`affects`, `ifSkipped`) works as usual once the player skips them.
 - Readiness checks before a new pass (resistances, gear) are ordinary inserted `prep` steps with `before=` the pass's first phase.
 - Brackets: one per level band per stage, in order (the validator checks they follow the order of `stages`). `stage=` names a stage and `levels=` is required. Write sections as list items (plain lines run together into one paragraph). Sections are optional; keep each line short.
 - **Loot blocks** (owner rule, `guide-authoring.md` → Loot and build games): one per stretch of the route, so every part of the route has one; never only a levelling and a final tier. `from=` and `to=` are phase IDs (with pass suffix where they have one) bounding the stretch, inclusive; a block can cover one phase (`from` = `to`). The validator checks they exist, that `from` isn't after `to` in this build's route (its `order` applied), and that blocks follow the route in file order **without overlapping**. Sections are optional list items, like brackets: **Look for** (stats and affixes that matter here), **Equip if found** (named items and where they drop on the route ahead, linked to databases), **Swap when**. Spoiler-only names use `:spoiler[]`. Not checkable. The app shows the block covering the phase of the player's next step.
+- **Play blocks** (owner rule, `guide-authoring.md` → Loot and build games): how to play the build, per stage where play changes. Without `stage=` a block covers every stage; there's at most one, and it comes first. With `stage=` (a stage id), at most one per stage, in the order of `stages`. The validator checks all of this. Sections are optional list items, like brackets: **Skill bar** (what goes on it, what's bound to what, toggles to switch on), **In a fight** (the loop), **Positioning and defence**, **Bosses**, **Watch out for**. Where play changes inside a stage (a respec), say so in the block ("From the respec at 50: …"). Markdown, `:spoiler[]`, `step:`/`hb:`/`db:` links and `:::variant` work as in brackets. Only what the sources or the game's data say; anything else is left out or marked "To be confirmed while playing". Not checkable. The app opens the current stage's block; the every-stage block shows as one row above it (open when no stage block is current).
 - Stage ids are short and unprefixed (`levelling`, `final`); `from` is free text or `goal:<goal-id>`. A stage that starts at a goal stays closed until the goal is ticked.
 - Goals: `kind` is `rep`, `item`, `currency` or `other`; `target` and `unlocks` are Markdown; `by` is a step or phase ID; `steps` lists this build's steps that work towards it.
 - Gear `item`, `via` and `fallback` are Markdown, or a bare `db:`, `step:` or `hb:` reference that becomes a link named after its target.
@@ -319,7 +329,7 @@ Rules:
 4. Insert the build's steps at their anchors.
 5. Mark the build's `skip` list as suggested skips.
 
-Brackets, loot blocks and goals aren't in the route list; they show on the Build tab (`ui-guidelines.md` → Characters and builds). The current bracket is the first unchecked bracket of the current stage. A goal shows a warning once the route passes its `by` point unchecked. With no build, the route is the default order with no inserts.
+Play blocks, brackets, loot blocks and goals aren't in the route list; they show on the Build tab (`ui-guidelines.md` → Characters and builds). The current bracket is the first unchecked bracket of the current stage. A goal shows a warning once the route passes its `by` point unchecked. With no build, the route is the default order with no inserts.
 
 ### Keep list (`keep.json`)
 

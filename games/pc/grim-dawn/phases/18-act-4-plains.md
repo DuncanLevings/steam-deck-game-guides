@@ -14,14 +14,14 @@ Cross the Plains of Strife to the Necropolis gates, then use the riftgates to fi
 
 :::step{#18-act-4-plains-wrath kind=story priority=optional est=3m at="Fort Ikon Prison" when="pass:normal | pass:elite"}
 ### Take Wrath of the Beast from Anasteria
-1. If **Power of our Enemies** is still open and you now hold an **Ancient Heart**, a **Blood of Ch'thon** and a **Tainted Brain Matter**, give them to **Anasteria** in the **Fort Ikon Prison**.
+1. If **Power of our Enemies** is still open and you now hold an **[Ancient Heart](db:items/item-craft-ancientheart)**, a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)** and a **[Tainted Brain Matter](db:items/item-craft-taintedbrain)**, give them to **Anasteria** in the **Fort Ikon Prison**.
 2. Take **Wrath of the Beast** from her. Its target is in the East Marsh, later in this phase.
 3. If you're still missing a material, carry on: you'll pass the prison again in this phase.
 
 Done when: Wrath of the Beast is in your log, or you're still short of a material.
 :::
 
-:::step{#18-act-4-plains-rhowari-take kind=prep priority=recommended est=5m at="The Old Arkovia Rover camp"}
+:::step{#18-act-4-plains-rhowari-take kind=prep priority=recommended est=5m at="The Old Arkovia Rover camp" learn="hb:09-factions"}
 ### Take Rhowari Legacy if you're Honored with the Rovers
 **Rhowari Legacy** leads to Mogdrogen's Shrine, one of the devotion shrines that the full count needs. Its two shrine pieces only appear while the quest is in your log, so take it before you cross the plains.
 
@@ -64,7 +64,7 @@ The **Forsaken Wastes** are a pocket of the Chthonic Void. You can't open a Pers
 Done when: the Exalted Stash is open, you hold the Spirit of Mogdrogen if the quest is active, and you're back on the plains.
 :::
 
-::::step{#18-act-4-plains-gargoth kind=boss priority=optional est=10m at="The Obsidian Throne, before you leave the wastes"}
+::::step{#18-act-4-plains-gargoth kind=boss priority=optional est=10m at="The Obsidian Throne, before you leave the wastes" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Bane'Gargoth]
 **Prep:** **fire** resistance matters most, then pierce and bleeding. Bleeding damage does little to him.
 
@@ -103,7 +103,7 @@ Done when: the Gates of Necropolis riftgate is active.
 ### Report Braving the Void to Father Kymon
 1. Take the **Sorrow's Bastion** riftgate and go to **Father Kymon** in **Kymon's Sanctuary**.
 2. If you killed Bane'Gargoth with **Braving the Void** in your log, hand it in. If you took the quest only now, the kill comes on a later visit to the wastes.
-3. If you're **Honored** with Kymon's Chosen, he offers **Kymon's Secret**: take it. Its target is in the Asterkarn Valley, later in this phase.
+3. If you're **Honored** with [Kymon's Chosen](db:factions/faction-kymonchosen), he offers **Kymon's Secret**: take it. Its target is in the Asterkarn Valley, later in this phase.
 
 Done when: Braving the Void is complete, or you've noted it for a later visit.
 :::
@@ -125,9 +125,9 @@ Done when: you hold the Runed Stone of Mogdrogen, or Rhowari Legacy isn't in you
 
 ::area[Asterkarn Valley, east end]{ends="you take a riftgate out of the valley"}
 
-:::step{#18-act-4-plains-mogdrogen kind=collect priority=recommended est=15m at="Straight east of the Asterkarn Valley riftgate"}
+:::step{#18-act-4-plains-mogdrogen kind=collect priority=recommended est=15m at="Straight east of the Asterkarn Valley riftgate" learn="hb:04-devotion,hb:13-superbosses"}
 ### Restore Mogdrogen's Shrine
-**Prep:** the **Runed Stone** and **Spirit of Mogdrogen**, plus an **Ancient Heart** (beast heroes drop them). The shrine counts towards the full devotion total, so this is the only route to it.
+**Prep:** the **Runed Stone** and **Spirit of Mogdrogen**, plus an **[Ancient Heart](db:items/item-craft-ancientheart)** (beast heroes drop them). The shrine counts towards the full devotion total, so this is the only route to it.
 
 1. Take the **Asterkarn Valley** riftgate and go straight east to the dead end: the ruined **Mogdrogen's Shrine** is there.
 2. Place the two pieces and the Ancient Heart in it. The shrine is restored, and three waves of Ch'thonic monsters attack: kill them all.
@@ -148,7 +148,7 @@ Only with **Kymon's Secret** in your log: the tomb's deepest room stays shut wit
 Done when: you hold the Eye of Korvaak, or Kymon's Secret isn't in your log yet.
 :::
 
-:::step{#18-act-4-plains-cult kind=story priority=recommended est=20m at="Tomb of Korvaak, east of the Asterkarn Valley riftgate" when="pass:ultimate" missable="Only one plain Stormheart drops per character: sell, salvage or upgrade it and the Stormheart secret quest can't be done on this character."}
+:::step{#18-act-4-plains-cult kind=story priority=recommended est=20m at="Tomb of Korvaak, east of the Asterkarn Valley riftgate" when="pass:ultimate" missable="Only one plain Stormheart drops per character: sell, salvage or upgrade it and the Stormheart secret quest can't be done on this character." learn="hb:11-secrets"}
 ### Kill the cult priests for Cult Activity
 1. From the **Asterkarn Valley** riftgate, go east into the **Tomb of Korvaak**.
 2. Kill the cult priests that **Cult Activity** marks inside. **Harvoul, the Earthshaker**, a named boss, is also in the tomb.
@@ -269,21 +269,21 @@ Done when: The Search for Uroboruuk is complete, or you didn't have it.
 
 ::area[Fort Ikon Prison, second visit]{ends="you take the riftgate to the Broken Hills"}
 
-:::step{#18-act-4-plains-fang kind=story priority=optional est=10m at="Fort Ikon Prison" when="pass:normal | pass:elite"}
+:::step{#18-act-4-plains-fang kind=story priority=optional est=10m at="Fort Ikon Prison" when="pass:normal | pass:elite" learn="hb:11-secrets"}
 ### Hand in the fang and craft Skeleton Keys
 1. Take the **Fort Ikon** riftgate and give the **Bonehunter's Fang** to **Anasteria**: **Wrath of the Beast** completes and she gives **Secrets of the Lost**.
-2. Craft **2 Skeleton Keys** at a blacksmith: one for the Steps of Torment now, one for the Bastion of Chaos in the next phase. Each takes a **Blood of Ch'thon**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits; the recipe is the one you got in the Steps of Torment.
+2. Craft **2 [Skeleton Keys](db:items/item-craft-skeletonkey)** at a blacksmith: one for the Steps of Torment now, one for the Bastion of Chaos in the next phase. Each takes a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits; the recipe is the one you got in the Steps of Torment.
 
 Done when: Secrets of the Lost is in your log and you hold 2 Skeleton Keys, or you've noted what's missing.
 :::
 
 ::area[The Steps of Torment, sealed floors]{ends="you leave the sealed floors"}
 
-:::step{#18-act-4-plains-elnadrin kind=story priority=optional est=25m at="Suffering, the fourth level" when="pass:normal | pass:elite"}
+:::step{#18-act-4-plains-elnadrin kind=story priority=optional est=25m at="Suffering, the fourth level" when="pass:normal | pass:elite" learn="hb:11-secrets"}
 ### Take the Archive of Fates Untold
 The floors behind the **Gates of Anguish** are sealed: no riftgate and no Personal Rift. The only ways out are clearing both floors or dying.
 
-1. Take the **Broken Hills** riftgate, go down the **Steps of Torment** to the **Gates of Anguish** and open them with a **Skeleton Key**.
+1. Take the **Broken Hills** riftgate, go down the **Steps of Torment** to the **Gates of Anguish** and open them with a **[Skeleton Key](db:items/item-craft-skeletonkey)**.
 2. On **Suffering**, kill the **Shade of Elnadrin** and take the **Archive of Fates Untold**.
 3. Clear on through **Anguish** to get out, or let the floor throw you out if you're beaten.
 
@@ -292,7 +292,7 @@ Done when: you hold the Archive of Fates Untold and you're out of the sealed flo
 
 ::area[Fort Ikon Prison, last visit]{ends="you leave the prison"}
 
-:::step{#18-act-4-plains-archive kind=story priority=optional est=5m at="Fort Ikon Prison" when="pass:normal | pass:elite"}
+:::step{#18-act-4-plains-archive kind=story priority=optional est=5m at="Fort Ikon Prison" when="pass:normal | pass:elite" learn="hb:06-crafting"}
 ### Hand Anasteria the archive
 1. Take the **Fort Ikon** riftgate and give the archive to **Anasteria**: **Secrets of the Lost** completes.
 2. If you're **Respected** with the Outcast, she offers **Black Heart of the Void**: take it. Its target is in the Bastion of Chaos, in the next phase. Its reward includes relic blueprints.

@@ -12,7 +12,7 @@ The base game's last dungeon. Killing its final boss opens the next difficulty a
 
 ::area[Gates of Necropolis]{ends="you go on into the Necropolis Interior"}
 
-:::step{#19-act-4-necropolis-gates kind=collect priority=recommended est=10m at="From the Gates of Necropolis riftgate"}
+:::step{#19-act-4-necropolis-gates kind=collect priority=recommended est=10m at="From the Gates of Necropolis riftgate" learn="hb:04-devotion"}
 ### Restore the Necropolis shrine
 1. Take the **Gates of Necropolis** riftgate.
 2. Find the **devotion shrine** at the gates and restore it by killing the monsters that appear when you use it.
@@ -47,9 +47,9 @@ Done when: The Bane of Cairn is in your log and the Necropolis Interior riftgate
 
 ::area[Bastion of Chaos]{ends="you leave the Bastion of Chaos"}
 
-::::step{#19-act-4-necropolis-bastion kind=collect priority=optional est=20m at="The north end of the Necropolis Interior"}
+::::step{#19-act-4-necropolis-bastion kind=collect priority=optional est=20m at="The north end of the Necropolis Interior" learn="hb:11-secrets"}
 ### Clear the Bastion of Chaos's first level
-**Prep:** fire and chaos resistance. Do the Bastion before the Blood Wagons: the cult rebuilds the wagons if you leave after breaking them. The first level is open to everyone; the three levels below are a sealed challenge dungeon that needs a **Skeleton Key**.
+**Prep:** fire and chaos resistance. Do the Bastion before the Blood Wagons: the cult rebuilds the wagons if you leave after breaking them. The first level is open to everyone; the three levels below are a sealed challenge dungeon that needs a **[Skeleton Key](db:items/item-craft-skeletonkey)**.
 
 1. From the **Necropolis Interior** riftgate, go to the far north of the Interior, past the **Necropolis Bridge Repair Site** (repair it if it asks for materials). A **Chthonic rift** there leads into the **Bastion of Chaos**.
 2. Restore the **devotion shrine** by killing the monsters that appear when you use it.
@@ -68,11 +68,11 @@ The Bastion's monsters start at level 55 on Ultimate.
 Done when: the shrine is restored and the stash is open.
 ::::
 
-::::step{#19-act-4-necropolis-fields kind=achievement priority=optional est=20m at="Discord, the second level"}
+::::step{#19-act-4-necropolis-fields kind=achievement priority=optional est=20m at="Discord, the second level" learn="hb:11-secrets"}
 ### Survive the Fields of Despair
 Past the **Bastion Gates** you're sealed in: no riftgate and no Personal Rift. The only ways out are clearing all three levels or dying. Monsters here are 3–4 levels above you.
 
-1. Fill your health potions, then open the **Bastion Gates** with a **Skeleton Key**. The key is used up.
+1. Fill your health potions, then open the **Bastion Gates** with a **[Skeleton Key](db:items/item-craft-skeletonkey)**. The key is used up.
 2. Cross **Discord** to the **Fields of Despair** at its far end. Its rooms release wave after wave of monsters; kill them all.
 3. Two guardians, **Zal'Naroth** and **Harak'Bargoth**, also wait in the Fields.
 
@@ -92,7 +92,7 @@ Only with **Black Heart of the Void** in your log.
 Done when: you hold the shard, or the quest isn't in your log.
 :::
 
-::::step{#19-act-4-necropolis-sharzul kind=boss priority=optional est=15m at="Entropy, the fourth level"}
+::::step{#19-act-4-necropolis-sharzul kind=boss priority=optional est=15m at="Entropy, the fourth level" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Shar'Zul, Harbinger of Chaos]
 **Prep:** **fire** resistance matters most, then chaos and physical. Health potions full; spend any points before the fight.
 
@@ -128,7 +128,7 @@ Done when: Shar'Zul is dead and you're out of the Bastion.
 
 ::area[Fort Ikon Prison]{ends="you take the riftgate back to the Necropolis Interior"}
 
-:::step{#19-act-4-necropolis-shard kind=story priority=optional est=5m at="Fort Ikon Prison" when="pass:normal | pass:elite"}
+:::step{#19-act-4-necropolis-shard kind=story priority=optional est=5m at="Fort Ikon Prison" when="pass:normal | pass:elite" learn="hb:06-crafting"}
 ### Give Anasteria the shard
 1. Take the **Fort Ikon** riftgate and give the **Pulsating Obsidian Shard** to **Anasteria**: **Black Heart of the Void** completes. Its reward includes relic blueprints.
 2. Her last quest, **The Outcast's Revenge**, needs Honored and leads to Port Valbury. Take it if she offers it.
@@ -153,7 +153,7 @@ Done when: all three Blood Wagons are destroyed and you're in the Tomb of the Wa
 ::area[Tomb of the Watchers]{ends="you take the riftgate to Fort Ikon"}
 
 :::step{#19-act-4-necropolis-watchers kind=story priority=required est=20m at="The Tomb of the Watchers"}
-### Fight down to the Seal of the Loghorrean
+### Fight down to the bottom of the Necropolis
 1. In the **Tomb of the Watchers**, restore the **devotion shrine** by killing the monsters that appear when you use it.
 2. **Bane'Galgalor, Guardian of the Gates**, a named boss, guards the tomb. He's optional.
 3. Go down to the bottom level, the **Seal of the Loghorrean**. **Ulgrim** waits there.
@@ -219,14 +219,14 @@ Done when: the Loghorrean is dead.
 Done when: the chest is open.
 :::
 
-::::step{#19-act-4-necropolis-creed kind=story priority=required est=10m at="Fort Ikon, in the same session"}
+::::step{#19-act-4-necropolis-creed kind=story priority=required est=10m at="Fort Ikon, in the same session" missable="The reward is lost if you quit the game before reporting the kill"}
 ### Report to Creed
 Do this before you quit the game: the reward is only given if you report in the same session as the kill. Its quality depends on your level; a low-level character can get an epic item or nothing.
 
 1. Take the riftgate to **Fort Ikon** and talk to **Inquisitor Creed**: **The Bane of Cairn** completes and he gives a random legendary weapon, belt, boots or piece of jewellery.
 2. Keep talking to him: the conversation leads into a cutscene that starts the Malmouth campaign. From then on the **Spirit Guide** (skill and devotion refunds) is unavailable on this difficulty until a later Malmouth quest brings her back.
 3. The base campaign is now finished on this difficulty, and the next difficulty is open from the main menu. The guide stays on this one first, for Port Valbury and Malmouth.
-4. If **Spellbreaker Moira** in Fort Ikon offers **Legion Retribution** (it needs Honored with the Black Legion), take it.
+4. If **Spellbreaker Moira** in Fort Ikon offers **Legion Retribution** (it needs Honored with the [Black Legion](db:factions/faction-blacklegion)), take it.
 
 :::variant{when="pass:normal"}
 Finishing the campaign gives the achievement **Defender of Cairn**.

@@ -113,7 +113,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
       masteries: Array.isArray(fm.masteries) ? fm.masteries.map(String) : undefined,
       sources, online: fm.online ? String(fm.online) : undefined,
       order, picks: readPicks(fm.picks, where, errors, chars), skip: [], steps: [],
-      stages: [], brackets: [], goals: [], gear: [], loot: [],
+      stages: [], brackets: [], goals: [], gear: [], loot: [], play: [],
     };
     for (const x of Array.isArray(fm.skip) ? fm.skip as any[] : []) {
       if (!x?.step || !steps[x.step] || steps[x.step].build) errors.push(`${where}: skip names unknown shared step "${x?.step}"`);
@@ -122,10 +122,11 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     }
     if (fm.skip !== undefined && !Array.isArray(fm.skip)) errors.push(`${where}: skip must be a list of { step, why }`);
 
-    // Body: brackets and inserted steps.
+    // Body: brackets, loot and play blocks, and inserted steps.
     const blocks: PhaseBlock[] = [];
     const brackets: CompiledBuild['brackets'] = [];
     const loot: CompiledBuild['loot'] = [];
+    const play: CompiledBuild['play'] = [];
     const ids = new Set<string>();
     const ownId = (x: unknown, what: string) => {
       const ok = typeof x === 'string' && x.startsWith(`${id}-`) && ID_RE.test(x) && !steps[x] && !ids.has(x);
@@ -152,7 +153,15 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         loot.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} loot "${a.id}"`, a.id) });
         continue;
       }
-      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket, ::::loot and :::step blocks`); continue; }
+      if (node.type === 'containerDirective' && node.name === 'play') {
+        const a: Record<string, string> = node.attributes ?? {};
+        if (!ownId(a.id, 'play')) continue;
+        if (a.stage !== undefined && !meta.stages.some((x) => x.id === a.stage)) errors.push(`${where} play "${a.id}": stage "${a.stage}" is not in stages`);
+        meta.play.push(a.stage ? { id: a.id, stage: a.stage } : { id: a.id });
+        play.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} play "${a.id}"`, a.id) });
+        continue;
+      }
+      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket, ::::loot, ::::play and :::step blocks`); continue; }
       const a: Record<string, string> = node.attributes ?? {};
       const sid = a.id;
       const sw = `${where} step "${sid ?? '?'}"`;
@@ -170,11 +179,12 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     // Stages follow their brackets' order.
     const stageAt = (x: string) => meta.stages.findIndex((st) => st.id === x);
     if (meta.brackets.some((b, i) => i > 0 && stageAt(b.stage) < stageAt(meta.brackets[i - 1].stage))) errors.push(`${where}: brackets must follow the order of stages`);
+    checkPlay(meta, where, errors, stageAt);
     readGoals(input, fm, meta, where, ownId, phaseIds);
     readGear(input, fm, meta, where);
     checkRoute(meta, phases, steps, where, errors);
     metas.push(meta);
-    compiled.push({ id, blocks, brackets, loot });
+    compiled.push({ id, blocks, brackets, loot, play });
   }
   return { metas, compiled };
 }
@@ -229,6 +239,17 @@ function checkRoute(build: BuildMeta, phases: PhaseMeta[], steps: Record<string,
     const before = steps[id].before;
     if (before && steps[id].after && flat.indexOf(before) <= flat.indexOf(id)) errors.push(`${where} step "${id}": after= puts it later than before= "${before}"`);
   }
+}
+
+/** Play blocks: at most one for every stage (no stage=), first; then at most one per stage, in stage order. */
+function checkPlay(build: BuildMeta, where: string, errors: string[], stageAt: (x: string) => number) {
+  build.play.forEach((p, i) => {
+    const prev = build.play[i - 1];
+    if (!p.stage && i > 0) errors.push(`${where} play "${p.id}": a block for every stage (no stage=) comes first, and there's only one`);
+    else if (p.stage && prev?.stage && stageAt(p.stage) <= stageAt(prev.stage)) {
+      errors.push(`${where} play "${p.id}": ${p.stage === prev.stage ? `stage "${p.stage}" already has a play block` : 'play blocks must follow the order of stages'}`);
+    }
+  });
 }
 
 type OwnId = (x: unknown, what: string) => boolean;

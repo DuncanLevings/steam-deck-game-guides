@@ -1,5 +1,5 @@
-// Build tab (games with characters): everything about the active character. Who it is and where it is, the current
-// bracket, the loot watch, the gear plan, goals, catch-up, stages, the keep list and the build's sources.
+// Build tab (games with characters): everything about the active character. Who it is and where it is, how to play
+// the build, the current bracket, the loot watch, the gear plan, goals, catch-up, stages, the keep list and the build's sources.
 import { useState } from 'preact/hooks';
 import type { BuildGoal, BuildMeta, CompiledBuild, GameManifest, KeepItem } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
@@ -10,7 +10,7 @@ import { Loading } from '../components/Chrome';
 import { activeCharacter, getSave, type GameProgress } from '../lib/store';
 import { loadBuild, phaseOpen, useAsync } from '../lib/content';
 import { buildOf } from '../lib/route';
-import { catchUp, currentBracket, currentPhaseIndex, currentStage, goalOverdue, keepItems, keepPhase, lootByPlace, stageStarted } from '../lib/build-plan';
+import { catchUp, currentBracket, currentPhaseIndex, currentStage, goalOverdue, keepItems, keepPhase, lootByPlace, playByStage, stageStarted } from '../lib/build-plan';
 import { stepPath, togglePlanItem } from '../lib/actions';
 
 const GOAL_KIND: Record<BuildGoal['kind'], string> = { rep: 'Reputation', item: 'Item', currency: 'Currency', other: 'Goal' };
@@ -67,6 +67,8 @@ function BuildPlan({ m, prog, build, compiled }: GameViewProps & { build: BuildM
     <>
       {build.summary && <p>{build.summary}</p>}
       {build.masteries?.length ? <p class="muted small">{build.masteries.join(' · ')}</p> : null}
+
+      {build.play.length > 0 && <HowToPlay m={m} prog={prog} build={build} compiled={compiled} />}
 
       {bracket && (
         <section aria-label="Current bracket">
@@ -134,7 +136,7 @@ function LootWatch({ m, prog, build, compiled }: GameViewProps & { build: BuildM
     const html = compiled?.loot.find((x) => x.id === l.id)?.html;
     const span = l.from === l.to ? phaseName(m, prog, l.from) : `${phaseName(m, prog, l.from)} – ${phaseName(m, prog, l.to)}`;
     return (
-      <details key={l.id} class="plan-row loot-row" open={open}>
+      <details key={l.id} class="plan-row info-row" open={open}>
         <summary class="plan-title"><span class="ll-title">{span}</span><span class="ll-sub">{when}</span></summary>
         <div class="plan-body">{html === undefined ? <Loading /> : <Html html={html} m={m} prog={prog} />}</div>
       </details>
@@ -146,6 +148,27 @@ function LootWatch({ m, prog, build, compiled }: GameViewProps & { build: BuildM
       {current ? row(current, 'Now', true) : <p class="muted small">Nothing to watch for on this stretch of the route.</p>}
       {earlier.map((l) => row(l, 'Earlier', false))}
       {later.map((l) => row(l, 'Later', false))}
+    </section>
+  );
+}
+
+/** How to play the build: the current stage's block open; the every-stage block and other stages' as one-row items. Not checkable. */
+function HowToPlay({ m, prog, build, compiled }: GameViewProps & { build: BuildMeta; compiled?: CompiledBuild }) {
+  return (
+    <section>
+      <h2 class="section-title">How to play</h2>
+      {playByStage(build, prog).map(({ play, open, when }) => {
+        const html = compiled?.play.find((x) => x.id === play.id)?.html;
+        return (
+          <details key={play.id} class="plan-row info-row" open={open}>
+            <summary class="plan-title">
+              <span class="ll-title">{play.stage ? build.stages.find((s) => s.id === play.stage)?.title ?? play.stage : 'Every stage'}</span>
+              {when && <span class="ll-sub">{when}</span>}
+            </summary>
+            <div class="plan-body">{html === undefined ? <Loading /> : <Html html={html} m={m} prog={prog} />}</div>
+          </details>
+        );
+      })}
     </section>
   );
 }

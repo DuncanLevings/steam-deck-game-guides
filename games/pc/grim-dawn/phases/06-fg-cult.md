@@ -15,15 +15,14 @@ Your cult's branch ends at the forward camp with one last task, and then all thr
 :::step{#06-fg-cult-chasm kind=story priority=required est=10m at="From the Sunbane Oasis riftgate"}
 ### Cross the Howling Chasm and the Basalt Crags
 1. From the **Sunbane Oasis** riftgate, follow the road through the **Howling Chasm** into the **Basalt Crags**.
-2. Carry on to the **Vanguard of the Three**, the cults' forward camp.
-3. Leave the **Howling Depths** dungeon for later: it belongs to a quest after the campaign.
+2. Leave the **Howling Depths** dungeon for later: it belongs to a quest after the campaign.
 
-Done when: you're at the Vanguard of the Three.
+Done when: you're in the Basalt Crags.
 :::
 
-::::step{#06-fg-cult-grimmaw kind=boss priority=optional est=15m at="Somewhere in the Basalt Crags" verify="The sources place Grimmaw in the Basalt Crags but don't say where in the area."}
+::::step{#06-fg-cult-grimmaw kind=boss priority=optional est=15m at="Somewhere in the Basalt Crags" verify="The sources place Grimmaw in the Basalt Crags but don't say where in the area. To be confirmed while playing." learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Grimmaw, Packhound Alpha]
-**Prep:** cold resistance first, then freeze resistance; lightning resistance helps against one attack. To be confirmed while playing: where in the Basalt Crags it roams. If you haven't met it by the time you reach the Vanguard, move on.
+**Prep:** cold resistance first, then freeze resistance, then lightning. To be confirmed while playing: where in the Basalt Crags it roams. If you haven't met it by the time you reach the Vanguard, move on.
 
 :::variant{when="pass:ultimate"}
 Killing it on Ultimate earns its second achievement.
@@ -42,7 +41,9 @@ Killing it on Ultimate earns its second achievement.
 3. If it wins, come back from the nearest riftgate and try again, or skip it and return higher.
 :::
 
-Done when: Grimmaw is dead, or you've moved on.
+Then carry on to the **Vanguard of the Three**, the cults' forward camp.
+
+Done when: Grimmaw is dead, or you've moved on, and you're at the Vanguard of the Three.
 ::::
 
 ::area[Vanguard of the Three]{ends="you head north into the Ruins of Abyd"}
@@ -71,7 +72,7 @@ Done when: your cult's last branch quest, The Messenger and Preemptive Strike ar
 
 ::::step{#06-fg-cult-mind-reaper kind=boss priority=required est=20m at="Through Draellus's rift" when="pick:dreeg"}
 ### Defeat :spoiler[Ishtal, the Mind Reaper]
-**Prep:** fire resistance first, then aether. The dungeon behind the rift ends in a two-form boss. Spend your points and fill your potions before you go in.
+**Prep:** fire resistance first, then aether. Spend your points and fill your potions before you go in.
 
 :::threats
 - **First form:** leaps at you (fire and physical, a short stun), spins and slashes with fire, burns everything within 6 m of it, slows and hurts you in a 7 m ring, and makes mirror images of itself.
@@ -170,7 +171,7 @@ Done when: The Heart of Onarix is complete.
 
 ::area[Back at the Vanguard]{ends="you head for the Infernal Wastes"}
 
-:::step{#06-fg-cult-sigil kind=story priority=required est=3m at="Your cult leader's spot"}
+:::step{#06-fg-cult-sigil kind=story priority=required est=3m at="Your cult leader's spot" learn="hb:09-factions"}
 ### Take the Sigil of the Three
 1. Talk to your cult leader at the **Vanguard of the Three** again: **Tomb of the Eldritch Sun** starts, and you receive the **Sigil of the Three**.
 2. From here, all three cults follow the same main quest.

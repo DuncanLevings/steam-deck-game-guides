@@ -28,17 +28,17 @@ Done when: A Timely Arrival and Too Late for Rescue are both in your log.
 1. Enter the **Mountain Deeps**, the cave just west of the Deadman's Gulch riftgate.
 2. Watch the minimap: a star marks **Dahlia Taverin's Corpse** once you're close. Examine it; Too Late for Rescue moves on to reporting back.
 3. **Ikrix, the Ravener**, a named boss, lives in these caves. He's optional.
-4. Follow the caves through to their far exit, which comes out on **Prospector's Trail**.
 
-Done when: you've found Dahlia and you're out on Prospector's Trail.
+Done when: you've found Dahlia.
 :::
 
 :::step{#12-act-3-homestead-deeps-shrine kind=collect priority=recommended est=5m at="Inside the Mountain Deeps" learn="hb:04-devotion"}
 ### Restore the Mountain Deeps shrine
 1. Find the **devotion shrine** in the Mountain Deeps.
 2. Use it and kill the monsters it summons; the shrine is restored when they're dead.
+3. Follow the caves through to their far exit, which comes out on **Prospector's Trail**.
 
-Done when: the shrine is restored.
+Done when: the shrine is restored and you're out on Prospector's Trail.
 :::
 
 ::area[Prospector's Trail and the Withering Fields]{ends="you activate the riftgate outside Homestead"}
@@ -55,7 +55,7 @@ Done when: the Homestead riftgate is active.
 
 ::area[Homestead]{ends="you leave through the west gate"}
 
-:::step{#12-act-3-homestead-refugees kind=story priority=required est=5m at="Through the riftgate to Deadman's Gulch and back"}
+:::step{#12-act-3-homestead-refugees kind=story priority=required est=5m at="Through the riftgate to Deadman's Gulch and back" learn="hb:09-factions"}
 ### Bring the refugees to Homestead
 1. Take the riftgate to **Deadman's Gulch** and talk to **Ulgrim**. He and the refugees use the riftgate to reach Homestead.
 2. Talk to **Collin Taverin** before he leaves: **Too Late for Rescue** completes, and **Homestead** becomes a faction you can earn reputation with, starting at 100. From now on, killing its enemies raises it.
@@ -71,7 +71,7 @@ Done when: Too Late for Rescue is complete and you're back at the Homestead rift
 3. Talk to **Douglass Sullivan Oldbarrow**: **We Need Food** completes, and he gives **Infested Fields**.
 4. **Isaiah Reddan** is here if you spared him in Act 2. Talk to him: **A Familiar Face** completes and opens his shop.
 5. **Valdrick**, the Legion smith, can craft **Dynamite** (3 per craft, from an Aether Shard, a Searing Ember, a Scavenged Plating and 5,000 Iron). Act 3's side content uses about six: one each for two caves and a buried treasure, and three for the way into the Pine Barrens. Dynamite also drops from outlaws and scrap piles.
-6. If **Weapons Master Borrov** offers **Lost Armaments**, take it. He only offers it once you're Friendly with the Black Legion; otherwise it waits for a later visit.
+6. If **Weapons Master Borrov** offers **Lost Armaments**, take it. He only offers it once you're Friendly with the [Black Legion](db:factions/faction-blacklegion); otherwise it waits for a later visit.
 
 Done when: Infested Fields and The Aetherial Farm are in your log.
 :::
@@ -104,7 +104,7 @@ Done when: the quest log says to return to Douglass.
 Done when: the shrine is restored, or you've noted it for later.
 ::::
 
-::::step{#12-act-3-homestead-diary kind=story priority=recommended est=5m at="Thornsbury Farm"}
+::::step{#12-act-3-homestead-diary kind=story priority=recommended est=5m at="Thornsbury Farm" learn="hb:11-secrets"}
 ### Pick up Daila's diary
 1. On **Thornsbury Farm**, look for the ruined farmhouse in its north-west. **Daila's Diary** lies on a glowing book stand inside.
 2. Pick it up: **Missing Diary** starts.

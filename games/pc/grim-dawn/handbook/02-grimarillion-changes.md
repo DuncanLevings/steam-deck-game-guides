@@ -24,7 +24,7 @@ Grimarillion v98 is a large compilation mod: it adds masteries, items, crafters 
 | Tonic of Reshaping or Clarity | crafted by a Celestial smith for 150,000 Iron Bits plus materials | also sold at Devil's Crossing (Friendly) for 12,000 each |
 
 - **New masteries:** 32 of them, from the Diablo 3 classes, Zenith, Grim Quest (Titan Quest masteries), Priest and Darkest Dawn.
-- **Vanilla masteries:** same skills, tiers and caps. Some records are retuned: Shaman's Savagery, Savage Strike and Storm Totem (its pet is weaker and its item bonuses are gone); Necromancer's Bone Harvest (about a third less vitality damage, some pierce added); smaller changes to Nightblade and Inquisitor.
+- **Vanilla masteries:** same skills, tiers and caps. Some records are retuned: Shaman's [Savagery](db:skills/skill-playerclass06-savagery1), Savage Strike and [Storm Totem](db:skills/skill-playerclass06-stormtotem01) (its pet is weaker and its item bonuses are gone); Necromancer's [Bone Harvest](db:skills/skill-playerclass08-soulscythe1) (about a third less vitality damage, some pierce added); smaller changes to Nightblade and Inquisitor.
 - **Devotion:** the same constellations and stars. Some celestial powers were updated, and some now work with staves and spears.
 - **Free respecs** come from the mod's data; check the price once at the Spirit Guide before relying on it. The Hideout also has its own skill reallocator.
 
@@ -54,7 +54,7 @@ Full rules: [Levels, attributes and skills](hb:03-character-progression), [Devot
 | Tendo | Darkest Dawn items |
 | The Incarnate | Zenith items and relics, paid in Zenitham |
 | Masamune | rerolls a legendary helm, gloves or boots with random Shattered affixes for a Shattering Orb and 250,000 Iron Bits. Its recipe notes give an 80% chance to destroy the item: not tested |
-| Inusat | turns augury cards into items. A **Mysterious Card** (224,000 Iron Bits, Honored with the Black Legion, the Malmouth Resistance or any Forgotten Gods cult) opens him |
+| Inusat | turns augury cards into items. A **Mysterious Card** (224,000 Iron Bits, Honored with the [Black Legion](db:factions/faction-blacklegion), the [Malmouth Resistance](db:factions/faction-malmouth) or any Forgotten Gods cult) opens him |
 | Infernus | turns a legendary's granted skill into a skill rune, destroying the legendary. An **Infernus' Furnace** note (Devil's Crossing at Friendly, the Outcast at Honored) points to him |
 | Magnusson | swaps some vanilla legendaries and monster infrequents for mod versions, keeping their affixes |
 
@@ -99,4 +99,4 @@ Full rules: [Factions](hb:09-factions).
 - **The Diablo 3 affixes** were removed in v98, and many **pet resistance bonuses** on Grim Quest gear went with the vanilla pet-resistance rework.
 - **Some vanilla monster-infrequent drop slots** are gone from their monsters (Items and crafting above).
 - **Achievements:** an old player report says Steam achievements unlock in the mod. It isn't confirmed for v98; watch for the first boss achievement on Normal.
-- **Other v98 bugs** reported by players: a Tempest skill (Dust Devil) makes enemies briefly invulnerable, Titan Slam only works when dual-wielding, Upheaval can't take a celestial power, and Nature's Kodama needs a point in its second node.
+- **Other v98 bugs** reported by players: a Tempest skill ([Dust Devil](db:skills/skill-playerclasstempest-rune-effects-dust-devil)) makes enemies briefly invulnerable, [Titan Slam](db:skills/skill-warfare-lineslam) only works when dual-wielding, [Upheaval](db:skills/skill-playerclass06-weaponpool02) can't take a celestial power, and Nature's [Kodama](db:skills/skill-nature-kodama-summons) needs a point in its second node.

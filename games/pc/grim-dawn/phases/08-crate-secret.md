@@ -11,39 +11,50 @@ A hidden chain that exists only on Ultimate and never shows in the quest log: si
 
 ::area[Conclave of the Three]{ends="you take the riftgate to the Temple of Osyr"}
 
-:::step{#08-crate-secret-first-seal kind=collect priority=optional est=5m at="Beside the Dreeg merchant's tent"}
+::::step{#08-crate-secret-first-seal kind=collect priority=optional est=5m at="Beside the Dreeg merchant's tent"}
 ### Break the first crate behind the hidden door
 The other five crates only appear once this one is broken, so start here.
 
-1. Take the riftgate to the **Conclave of the Three** and go to the **Cult of Dreeg** merchant.
-2. On the wall right next to that merchant is a door the map doesn't show; a tent hides most of it. Go through.
-3. Smash the **Unassuming Crate** inside. A **Spirit of Crate** appears and calls it the first of six seals; talk to it if you like.
+1. Take the riftgate to the **Conclave of the Three** and go to the **[Cult of Dreeg](db:factions/faction-dreeg)** merchant. The crate is in a hidden room close by.
+
+:::plan
+1. On the wall right next to that merchant is a door the map doesn't show; a tent hides most of it. Go through.
+2. Smash the **Unassuming Crate** inside. A **Spirit of Crate** appears and calls it the first of six seals; talk to it if you like.
+:::
 
 Done when: the crate is broken and the message about a broken seal has shown.
-:::
+::::
 
 ::area[Temple of Osyr and the Hidden Refuge]{ends="you take the riftgate to the Cairan Docks"}
 
-:::step{#08-crate-secret-refuge kind=collect priority=optional est=8m at="North of the Temple of Osyr riftgate"}
+::::step{#08-crate-secret-refuge kind=collect priority=optional est=8m at="North of the Temple of Osyr riftgate"}
 ### Break the crate in the Hidden Refuge
 1. Take the **Temple of Osyr** riftgate and go north into the **Hidden Refuge**, the hidden area with the devotion shrine (the same way in as in [the Hidden Refuge step](step:04-fg-conclave-hidden-refuge@ultimate)).
-2. Head to the refuge's north-west corner. The crate sits behind a tree, so rotate the camera if you can't see it.
-3. Smash the **Unassuming Crate**.
+2. Find and smash the **Unassuming Crate** in the refuge.
+
+:::plan
+It's in the refuge's north-west corner, behind a tree: rotate the camera if you can't see it.
+:::
 
 Done when: the crate in the Hidden Refuge is broken.
-:::
+::::
 
 ::area[Cairan Docks to the Sunbane Oasis]{ends="you take the riftgate to the Vanguard of the Three"}
 
-:::step{#08-crate-secret-oasis kind=collect priority=optional est=10m at="Between the Cairan Docks and Sunbane Oasis riftgates"}
+::::step{#08-crate-secret-oasis kind=collect priority=optional est=10m at="Between the Cairan Docks and Sunbane Oasis riftgates"}
 ### Break the crate by the Sunbane Oasis waterway
 1. Take the **Cairan Docks** riftgate and head toward the **Sunbane Oasis**.
-2. About halfway between the two riftgates, walk north along the waterway into a hidden area with a wreck in it.
-3. The crate is behind a tree here too: rotate the camera, then smash the **Unassuming Crate**.
-4. On your way, note the spot in the north-west of the Cairan Docks where a crate is drawn on the ground. That's the way into Bonebleach Basin later.
+2. A hidden area off the waterway between the two riftgates holds the crate.
+
+:::plan
+1. About halfway between the two riftgates, walk north along the waterway into a hidden area with a wreck in it.
+2. The crate is behind a tree here too: rotate the camera, then smash the **Unassuming Crate**.
+:::
+
+3. On your way, note the spot in the north-west of the Cairan Docks where a crate is drawn on the ground. That's the way into Bonebleach Basin later.
 
 Done when: the crate by the waterway is broken.
-:::
+::::
 
 ::area[Vanguard of the Three and the Ruins of Abyd]{ends="you take the riftgate to Korvan City"}
 
@@ -59,37 +70,49 @@ The altar in Bonebleach Basin only works while you carry this sword. Each charac
 Done when: the Chillheart is in your inventory.
 :::
 
-:::step{#08-crate-secret-abyd kind=collect priority=optional est=8m at="East, then north of the Vanguard"}
+::::step{#08-crate-secret-abyd kind=collect priority=optional est=8m at="East, then north of the Vanguard"}
 ### Break the crate in the Ruins of Abyd
-1. From the **Vanguard of the Three** riftgate, leave the camp heading east, then turn north straight away.
-2. A breakable wall leads into a hidden area of the **Ruins of Abyd**. Break it and go in.
+1. The crate is in a hidden area of the **Ruins of Abyd**, a short way from the **Vanguard of the Three** riftgate.
+
+:::plan
+1. From the riftgate, leave the camp heading east, then turn north straight away.
+2. A breakable wall leads into the hidden area. Break it and go in.
 3. Smash the **Unassuming Crate**.
+:::
 
 Done when: the crate in the Ruins of Abyd is broken.
-:::
+::::
 
 ::area[Valley of the Chosen]{ends="you take the riftgate to the Tomb of the Eldritch Sun"}
 
-:::step{#08-crate-secret-valley kind=collect priority=optional est=10m at="South of the Korvan City riftgate"}
+::::step{#08-crate-secret-valley kind=collect priority=optional est=10m at="South of the Korvan City riftgate"}
 ### Break the crate behind the ruined gate
-1. Take the **Korvan City** riftgate and go south to the **Tomb of Nephos** entrance.
-2. Search east of the entrance for a gate-like ruin. It's a breakable wall facing north-west, so it's easy to miss with the default camera: rotate it.
-3. Break the wall and smash the **Unassuming Crate** in the small space behind it.
+1. Take the **Korvan City** riftgate and go south to the **Tomb of Nephos** entrance. The crate is hidden near it.
+
+:::plan
+1. Search east of the entrance for a gate-like ruin. It's a breakable wall facing north-west, so it's easy to miss with the default camera: rotate it.
+2. Break the wall and smash the **Unassuming Crate** in the small space behind it.
+:::
 
 Done when: the crate behind the ruined gate is broken.
-:::
+::::
 
 ::area[Tomb of the Eldritch Sun]{ends="you leave the tomb"}
 
-:::step{#08-crate-secret-tomb kind=collect priority=optional est=15m at="The tomb's second level, west side"}
+::::step{#08-crate-secret-tomb kind=collect priority=optional est=15m at="The tomb's second level, west side"}
 ### Break the last crate in the Tomb of the Eldritch Sun
 1. Go to the **second level** of the **Tomb of the Eldritch Sun** (take its riftgate if you have it).
-2. Find the hidden area on the **west** side, the one that holds the journal **The Korvan Elegy - Part 4**.
-3. Inside that hidden area, break another breakable wall and go on to the **Unassuming Crate**. Smash it.
-4. With all six broken, a different message appears: the way into Bonebleach Basin is now open.
+2. The last crate is in a hidden area on the **west** side.
+
+:::plan
+1. Find the hidden area that holds the journal **The Korvan Elegy - Part 4**.
+2. Inside it, break another breakable wall and go on to the **Unassuming Crate**. Smash it.
+:::
+
+3. With all six broken, a different message appears: the way into Bonebleach Basin is now open.
 
 Done when: all six crates are broken and the new message has shown.
-:::
+::::
 
 ::area[Bonebleach Basin]{ends="you step into the rift at the altar"}
 
@@ -107,12 +130,12 @@ Done when: the rift at the altar is open.
 
 ::area[Sanctum of the Chosen and the Edge of Reality]{ends="you step into the rift in the ruin"}
 
-::::step{#08-crate-secret-levers kind=story priority=optional est=10m at="Through the altar's rift" verify="Two Sanctum of the Chosen shrines are listed (one under Act 6, one under Act 8), and the Story of D chain enters its Sanctum by a ghost's rift and a hidden door, not five levers. Whether both reach the same map and the same shrine is unconfirmed. To be confirmed while playing."}
+::::step{#08-crate-secret-levers kind=story priority=optional est=10m at="Through the altar's rift" verify="Two Sanctum of the Chosen shrines are listed (one under Act 6, one under Act 8), and the Story of D chain enters its Sanctum by a ghost's rift and a hidden door, not five levers. Whether both reach the same map and the same shrine is unconfirmed. To be confirmed while playing." learn="hb:04-devotion,hb:11-secrets"}
 ### Open the Sanctum's wall with the five levers
 The levers have to be hit in the right order, and only on your first visit; the wall stays open after that.
 
 1. Step through into the **Sanctum of the Chosen**. Your Personal Rift works again here: open one now, since the next area is easy to die in.
-2. Restore the **devotion shrine** with a **Skeleton Key** if you have one (a blacksmith crafts it from a **Blood of Ch'thon**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits). Without one, come back later. If the shrine shows as already restored from [the Story of D chain](step:27-story-of-d-secret-sanctum), skip this.
+2. Restore the **devotion shrine** with a **[Skeleton Key](db:items/item-craft-skeletonkey)** if you have one (a blacksmith crafts it from a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits). Without one, come back later. If the shrine shows as already restored from [the Story of D chain](step:27-story-of-d-secret-sanctum), skip this.
 3. Hit the five coloured levers in the right order: the wall at the back opens onto the **Edge of Reality**.
 
 :::plan
@@ -122,7 +145,7 @@ The levers have to be hit in the right order, and only on your first visit; the 
 Done when: the wall is open.
 ::::
 
-::::step{#08-crate-secret-maggot kind=story priority=optional est=15m at="The maggot field in the Edge of Reality" verify="The game data has a merchant named Yurrith selling Yugol's Ichor, but the sources don't say where Yurrith stands."}
+::::step{#08-crate-secret-maggot kind=story priority=optional est=15m at="The maggot field in the Edge of Reality" verify="The game data has a merchant named Yurrith selling Yugol's Ichor, but the sources don't say where Yurrith stands. To be confirmed while playing."}
 ### Kill the one ordinary maggot
 This has to be done again every time you load the game and come back, before you can reach the boss.
 
@@ -159,7 +182,7 @@ Done when: the rift in the ruin is open.
 Done when: you're outside the prison, ready to fight.
 :::
 
-::::step{#08-crate-secret-boss kind=boss priority=optional est=25m at="The prison"}
+::::step{#08-crate-secret-boss kind=boss priority=optional est=25m at="The prison" learn="hb:13-superbosses,hb:07-damage-and-resistances"}
 ### Defeat :spoiler[the Crate of Entertainment]
 **Prep:** this is a superboss: on Ultimate it's at least level 115 and resists every damage type heavily, so bring an endgame-ready character. If you can't win yet, set this step to Later and come back after more gear, keeping the Chillheart until then. Physical resistance and armour first, then lightning, fire and vitality, then cold, aether and pierce. Stun, freeze and petrify resistance and slow resistance all help. Potions full, and a Personal Rift open near the prison.
 

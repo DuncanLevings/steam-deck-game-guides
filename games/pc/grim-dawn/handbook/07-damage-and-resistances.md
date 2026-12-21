@@ -14,7 +14,7 @@ Every hit in the game has a **damage type**, and every type has a **resistance**
 
 | Damage | Its damage over time | Resisted by | Scaled by |
 |---|---|---|---|
-| Physical | Internal Trauma | Physical | Cunning |
+| Physical | [Internal Trauma](db:skills/skill-playerclass01-shieldhammer3) | Physical | Cunning |
 | Pierce | none | Pierce | Cunning |
 | none | Bleeding | Bleeding | Cunning |
 | Fire | Burn | Fire | Spirit |

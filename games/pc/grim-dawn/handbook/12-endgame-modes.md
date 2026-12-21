@@ -58,20 +58,20 @@ They're where the best gear drops, where the last skill and attribute points com
 
 - **Ascendant mode** needs a level 100 character on Ultimate. You switch it on at the main menu with the difficulty ([Switch on Ascendant mode](step:41-ascendant-unlock)). It adds:
   - **Tempest Totems:** upgraded monster totems with waves and a mini-boss;
-  - **Resplendent Troves** and **Marked by the Void** chests, the main source of Ashes of Awakening;
+  - **Resplendent Troves** and **Marked by the Void** chests, the main source of [Ashes of Awakening](db:items/item-craft-awakeningashes);
   - **Ascendant's Spoils** in the key dungeons;
-  - **the Dread**, a roaming horror drawn by heavy killing ([Superbosses](hb:13-superbosses)). An option can turn it off since patch 1.3.0.4.
+  - **:spoiler[the Dread]**, a roaming horror drawn by heavy killing ([Superbosses](hb:13-superbosses)). An option can turn it off since patch 1.3.0.4.
 - **The Altar of Ascension** in Kurnhold opens through Runekeeper Jornn's quest from level 50 and works on any difficulty ([Open the Altar](step:40-level-100-altar)). Offerings last until you quit:
   - the **centre slot** steers what kind of loot drops;
-  - the **outer slots** raise the odds of Ascendant features: **Frozen Aster** (3 or more) for Voidmarked chests, a **Bloodbound Totem** for Tempest Totems, a **Celestial Essence** for the Dread;
+  - the **outer slots** raise the odds of Ascendant features: **[Frozen Aster](db:items/item-craft-frozenaster)** (3 or more) for Voidmarked chests, a **[Bloodbound Totem](db:items/item-craft-bloodboundtotem)** for Tempest Totems, a **[Celestial Essence](db:items/item-craft-sacrifice)** for :spoiler[the Dread];
   - every offering also makes monsters tougher.
 
   Filling every slot at once is an achievement ([Fill every slot](step:41-ascendant-full-offering)).
-- Awakening and ascending items, which use Ashes of Awakening and Soul Fragments, are crafting ([Crafting](hb:06-crafting)).
+- Awakening and ascending items, which use Ashes of Awakening and [Soul Fragments](db:items/item-craft-soulgreater), are crafting ([Crafting](hb:06-crafting)).
 
 ### The key dungeons
 
-- The **Steps of Torment**, **Port Valbury**, the **Bastion of Chaos** and the **Ancient Grove** open with a Skeleton Key ([Secrets](hb:11-secrets#how-it-works)).
+- The **Steps of Torment**, **Port Valbury**, the **Bastion of Chaos** and the **Ancient Grove** open with a [Skeleton Key](db:items/item-craft-skeletonkey) ([Secrets](hb:11-secrets#how-it-works)).
 - The **Tomb of the Heretic** opens through Riggs' quest in the desert.
 - Each ends in its own boss. Their vault chests give legendaries only on Ultimate.
 - The Noktukari's tasks pay best for full dungeon clears ([Factions](hb:09-factions)).

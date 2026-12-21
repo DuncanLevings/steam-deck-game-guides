@@ -8,10 +8,10 @@ import { evalWhen, parseWhen, specializePass, whenToString } from '../app/src/li
 import { buildPhases, orderPhases } from '../app/src/lib/build-route.ts';
 import { accountDone, characterTerms, emptyProgress, newCharacter } from '../app/src/lib/store.ts';
 import { routeFor } from '../app/src/lib/route.ts';
-import { catchUp, currentBracket, goalOverdue, keepItems, lootByPlace } from '../app/src/lib/build-plan.ts';
+import { catchUp, currentBracket, goalOverdue, keepItems, lootByPlace, playByStage } from '../app/src/lib/build-plan.ts';
 import type { BuildMeta } from '../app/src/content-types.ts';
 
-const emptyBuild: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: [], stages: [], brackets: [], goals: [], gear: [], loot: [] };
+const emptyBuild: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: [], stages: [], brackets: [], goals: [], gear: [], loot: [], play: [] };
 const done = { status: 'done' as const, at: '' };
 
 function fixture() {
@@ -207,6 +207,24 @@ test('the loot watch shows the block covering the next step, with the rest befor
   prog.steps.next = done;
   prog.steps.future = done;
   assert.deepEqual(ids(lootByPlace(m, prog, build)), [['b-loot-1', 'b-loot-2'], undefined, []], 'every step handled: all behind');
+});
+
+test('how to play opens the current stage\'s block, or the block for every stage when no stage has one', () => {
+  const { prog } = fixture();
+  const build: BuildMeta = {
+    ...emptyBuild,
+    stages: [{ id: 'lv', title: 'Levelling', from: 'level 1' }, { id: 'fin', title: 'Final', from: 'goal:b-goal' }],
+    brackets: [{ id: 'b-l-1', stage: 'lv', levels: '1–10' }, { id: 'b-f-1', stage: 'fin', levels: '100' }],
+    goals: [{ id: 'b-goal', kind: 'item', target: 'Set' }],
+    play: [{ id: 'b-play' }, { id: 'b-play-lv', stage: 'lv' }, { id: 'b-play-fin', stage: 'fin' }],
+  };
+  const rows = () => playByStage(build, prog).map((r) => [r.play.id, r.open, r.when]);
+  assert.deepEqual(rows(), [['b-play', false, undefined], ['b-play-lv', true, 'Now'], ['b-play-fin', false, 'Later']]);
+  prog.steps['b-l-1'] = done;
+  prog.goals['b-goal'] = done;
+  assert.deepEqual(rows(), [['b-play', false, undefined], ['b-play-fin', true, 'Now'], ['b-play-lv', false, 'Earlier']], 'final stage started');
+  build.play = [{ id: 'b-play' }, { id: 'b-play-lv', stage: 'lv' }];
+  assert.deepEqual(rows(), [['b-play', true, undefined], ['b-play-lv', false, 'Earlier']], 'no block for the current stage');
 });
 
 test('the keep list shows items from the player\'s place on, for the active mods', () => {

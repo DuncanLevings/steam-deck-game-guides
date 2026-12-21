@@ -12,7 +12,7 @@ Finish Act 2's side quests in the Broken Hills, including the Steps of Torment, 
 
 ::area[Broken Hills]{ends="you go down into the Steps of Torment"}
 
-:::step{#11-act-2-broken-hills-lutra kind=story priority=recommended est=10m at="West of the Broken Hills riftgate"}
+:::step{#11-act-2-broken-hills-lutra kind=story priority=recommended est=10m at="West of the Broken Hills riftgate" learn="hb:04-devotion"}
 ### Kill Lutra for Minova
 1. From the **Broken Hills** riftgate, go west through the hills.
 2. Kill **Lutra the Abandoned**. If you reach a corrupted devotion shrine, you've gone too far: turn back south.
@@ -56,8 +56,8 @@ Done when: Descent into Torment is in your log.
 
 ::area[The Steps of Torment]{ends="you leave the Steps of Torment"}
 
-::::step{#11-act-2-broken-hills-steps kind=story priority=recommended est=25m at="The first level, Pain and Misery"}
-### Kill Grand Priest Zarthuzellan
+::::step{#11-act-2-broken-hills-steps kind=story priority=recommended est=25m at="The first level, Pain and Misery" learn="hb:06-crafting,hb:11-secrets"}
+### Kill :spoiler[Grand Priest Zarthuzellan]
 **Prep:** fire resistance first. The dungeon's undead start at level 25 on Normal.
 
 :::variant{when="pass:elite"}
@@ -87,17 +87,17 @@ On Ultimate the dungeon starts at level 65, far above the surrounding hills. If 
 4. If he kills you, walk back down from the Broken Hills riftgate and try again.
 :::
 
-5. After the fight, talk to **Kalderos**, now waiting by the **Gates of Anguish** next to Zarthuzellan's room: Descent into Torment completes. He gives a **Skeleton Key** and the **Blueprint: Skeleton Key**.
+5. After the fight, talk to **Kalderos**, now waiting by the **Gates of Anguish** next to Zarthuzellan's room: Descent into Torment completes. He gives a **[Skeleton Key](db:items/item-craft-skeletonkey)** and the **Blueprint: Skeleton Key**.
 
 Done when: Descent into Torment is complete and you hold the Skeleton Key.
 ::::
 
-:::step{#11-act-2-broken-hills-gates kind=prep priority=optional est=3m at="The Gates of Anguish"}
+:::step{#11-act-2-broken-hills-gates kind=prep priority=optional est=3m at="The Gates of Anguish" learn="hb:06-crafting,hb:11-secrets"}
 ### Prepare for the sealed floors
 The two floors behind the **Gates of Anguish**, **Suffering** and **Anguish**, are a sealed challenge dungeon: no riftgate, no Personal Rift, and the only ways out are clearing both floors or dying.
 
 1. Fill your health potions and spend any skill and devotion points.
-2. Use the **Skeleton Key** on the gates. The key is used up. The blueprint lets the blacksmith make more, and an Act 4 quest needs another key in this dungeon.
+2. Use the **[Skeleton Key](db:items/item-craft-skeletonkey)** on the gates. The key is used up. The blueprint lets the blacksmith make more, and an Act 4 quest needs another key in this dungeon.
 
 Done when: the gates are open.
 :::
@@ -115,7 +115,7 @@ This gives the achievement **The Death Room**.
 Done when: the Bone Reliquary is open.
 ::::
 
-::::step{#11-act-2-broken-hills-alkamos kind=boss priority=optional est=15m at="Anguish, in Uroboruuk's Torment"}
+::::step{#11-act-2-broken-hills-alkamos kind=boss priority=optional est=15m at="Anguish, in Uroboruuk's Torment" learn="hb:06-crafting,hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Alkamos, Lord Executioner]
 **Prep:** health potions full. **Cold resistance** matters most, then armour, then anything that shortens freezes. Bleeding damage does nothing to him.
 
@@ -146,7 +146,7 @@ Killing him gives the achievement **The End of Torment**.
 Done when: Alkamos is dead and you've left the sealed floors.
 ::::
 
-::area[Smuggler's Pass]{ends="you reach the Smuggler's Pass riftgate"}
+::area[Smuggler's Pass]{ends="you take the riftgate to Old Arkovia"}
 
 :::step{#11-act-2-broken-hills-pass kind=story priority=required est=12m at="From the Broken Hills to the Pass"}
 ### Cross into Smuggler's Pass
@@ -158,7 +158,7 @@ Done when: the Smuggler's Pass riftgate is active.
 
 ::::step{#11-act-2-broken-hills-voldrak kind=boss priority=optional est=8m at="Smuggler's Pass"}
 ### Defeat :spoiler[Voldrak, the Destroyer]
-**Prep:** health potions full. **Armour** and physical resistance matter most: he hits very hard.
+**Prep:** health potions full. **Armour** and physical resistance matter most.
 
 :::threats
 - **Ground slam:** heavy physical damage plus a third of your current health, and a stun of over a second.
@@ -179,10 +179,10 @@ Done when: Voldrak is dead.
 
 ::area[The Old Arkovia Rover camp]{ends="you travel back to Smuggler's Pass"}
 
-:::step{#11-act-2-broken-hills-royal-remedy kind=story priority=optional est=4m at="The Old Arkovia Rover camp"}
+:::step{#11-act-2-broken-hills-royal-remedy kind=story priority=optional est=4m at="The Old Arkovia Rover camp" learn="hb:09-factions"}
 ### Hand in A Royal Remedy
 1. Take the riftgate to **Old Arkovia** and go to the Rover camp.
-2. If you hold 3 **Royal Jelly** for A Royal Remedy, give them to **Eva**. It gives Rover reputation, three Royal Jelly consumables with the recipe to craft more, and opens the **Roving Dealer** in Old Arkovia.
+2. If you hold 3 **[Royal Jelly](db:items/item-craft-royaljelly)** for A Royal Remedy, give them to **Eva**. It gives Rover reputation, three Royal Jelly consumables with the recipe to craft more, and opens the **Roving Dealer** in Old Arkovia.
 3. If Eva still hasn't offered the quest, you aren't Friendly with the Rovers yet. Leave it for a later pass through Old Arkovia.
 
 Done when: A Royal Remedy is complete, or Eva doesn't offer it yet.

@@ -12,7 +12,7 @@ Get the fetish to the Coven, clear the swamp's side dens while you're here, then
 
 ::area[Barrowholm's cellars]{ends="you leave the Den of the Wendigo"}
 
-::::step{#23-aom-ugdenbog-cellar kind=boss priority=required est=25m at="The cellar door in south-east Barrowholm" when="pick:barrowholm-hostile"}
+::::step{#23-aom-ugdenbog-cellar kind=boss priority=required est=25m at="The cellar door in south-east Barrowholm" when="pick:barrowholm-hostile" learn="hb:07-damage-and-resistances"}
 ### Take the fetish from :spoiler[Namadea, the Screecher]
 **Prep:** Scorv's cellar key. Vitality resistance first, then cold, bleeding and physical. Finish the cellars now, before you leave Barrowholm: the fetish quest has been reported to jam if this branch is left half done and the choice is redone on another difficulty.
 
@@ -43,7 +43,7 @@ Done when: you hold the Ugdenbog Fetish.
 
 ::area[Barrowholm Mine]{ends="you leave the mine"}
 
-::::step{#23-aom-ugdenbog-mine kind=story priority=recommended est=15m at="East of Barrowholm" when="pick:barrowholm-friendly"}
+::::step{#23-aom-ugdenbog-mine kind=story priority=recommended est=15m at="East of Barrowholm" when="pick:barrowholm-friendly" learn="hb:04-devotion"}
 ### Clear the mine for Tyvald
 1. Talk to **Tyvald Hallows** in Barrowholm: **Mine Pests** starts. It only appears once Wendigo Wards is done on this difficulty.
 2. Go east to the **Barrowholm Mine** and kill the **Ugdenbog Pitcreepers** inside; six kills clear the objective. **Naxen Shade**, a named boss, is also in the mine.
@@ -85,7 +85,7 @@ Only with **The Coven's Walls** in your log. Collect these as you cross the swam
 
 1. **Venomgaze Bile**, from Venomgaze Basilisks.
 2. A **Leafmane Alpha Horn**, from a Leafmane Alpha.
-3. An **Ugdenbloom**, picked from plants around the bog or dropped by Ugdenbog Golems.
+3. An **[Ugdenbloom](db:items/item-craft-ugdenbloom)**, picked from plants around the bog or dropped by Ugdenbog Golems.
 
 Done when: you hold all three, or the quest isn't in your log.
 :::
@@ -100,9 +100,9 @@ Only with **Allure of the Wendigo** in your log.
 Done when: Janaxia is dead, or the quest isn't in your log.
 :::
 
-::::step{#23-aom-ugdenbog-grove-gate kind=boss priority=recommended est=25m at="The Ancient Grove, south-east corner of Ugdenbog"}
+::::step{#23-aom-ugdenbog-grove-gate kind=boss priority=recommended est=25m at="The Ancient Grove, south-east corner of Ugdenbog" learn="hb:11-secrets"}
 ### Defeat :spoiler[Ragarroth the Tormented] at the grove gate
-**Prep:** a **Skeleton Key**. Chaos resistance first, then pierce and bleeding. The Ancient Grove is far tougher than the swamp around it: on Normal its monsters start at level 50.
+**Prep:** a **[Skeleton Key](db:items/item-craft-skeletonkey)**. Chaos resistance first, then pierce and bleeding. The Ancient Grove is far tougher than the swamp around it: on Normal its monsters start at level 50.
 
 :::variant{when="pass:elite"}
 On Elite the grove's monsters start at level 70.
@@ -133,9 +133,9 @@ On Ultimate the grove's monsters start at level 95. If you're well below that, l
 Done when: Ragarroth is dead, or you've left the grove for later.
 ::::
 
-:::step{#23-aom-ugdenbog-grove-gates kind=story priority=recommended est=3m at="The sealed way past Ragarroth"}
+:::step{#23-aom-ugdenbog-grove-gates kind=story priority=recommended est=3m at="The sealed way past Ragarroth" learn="hb:11-secrets"}
 ### Open the grove's sealed gate
-Beyond this gate there's **no riftgate and no Personal Rift**: you leave by killing the last boss (a shortcut opens) or by dying. The gate takes your Skeleton Key once per session, only while Ragarroth is dead this session, and closes again soon.
+Beyond this gate there's **no riftgate and no Personal Rift**: you leave by killing the last boss (a shortcut opens) or by dying. The gate takes your [Skeleton Key](db:items/item-craft-skeletonkey) once per session, only while Ragarroth is dead this session, and closes again soon.
 
 1. Fill your health potions and spend your points.
 2. Use the gate with the Skeleton Key in your bags and go straight through into the **Feral Thicket**.
@@ -169,7 +169,7 @@ Done when: the Trial's chest is open and you're at the Heart of the Forest.
 
 ::::step{#23-aom-ugdenbog-gargabol kind=boss priority=recommended est=20m at="The Heart of the Forest"}
 ### Defeat :spoiler[Gargabol, Heart of the Wild]
-**Prep:** poison and acid resistance for the first phase, fire for the second. He resists fire (60%) and most other damage a little.
+**Prep:** poison, acid and fire resistance.
 
 :::variant{when="pass:normal"}
 Killing him gives the achievement **The Wild Tamed**.
@@ -198,7 +198,7 @@ Killing him on Ultimate gives the achievement **Taming the Untamed**.
 Done when: Gargabol is dead.
 ::::
 
-:::step{#23-aom-ugdenbog-mogdrogen kind=story priority=recommended est=5m at="After the fight, then the grove entrance"}
+:::step{#23-aom-ugdenbog-mogdrogen kind=story priority=recommended est=5m at="After the fight, then the grove entrance" learn="hb:13-superbosses"}
 ### Report to Mogdrogen's Avatar
 1. Open the boss chest; it unlocks the shortcut out of the grove. Take it.
 2. Talk to the **Avatar of Mogdrogen** at the grove's entrance: **Cleanse the Corruption** completes and gives a random weapon.
@@ -212,7 +212,7 @@ Done when: Cleanse the Corruption is complete, or you've left the grove for late
 1. Go to the **Tomb of Ugdall** in central Ugdenbog. Restore its **devotion shrine**: an **Ectoplasm** on Normal, a **Vengeful Wraith** on Elite and Ultimate.
 2. Deep inside, talk to the wraith **Ugdall**: **The Wraith of Ugdenbog** starts. You choose how to settle it; either way completes the quest.
    - **Banish him:** fight **Ugdall, Wrath of the Ugdenbog** now.
-   - **Help him pass on:** bring him a **Wendigo Spirit**, a crafting material that wendigos drop.
+   - **Help him pass on:** bring him a **[Wendigo Spirit](db:items/item-craft-wendigospirit)**, a crafting material that wendigos drop.
 3. Two **Ancient Sarcophagi** are in Ugdenbog: one west of the tomb, one about halfway between Janaxia's Den and the Ugdenbog riftgate. A **Heroic Chest** west of the tomb releases three spirits when opened; kill them for its loot.
 
 Done when: The Wraith of Ugdenbog is complete.
@@ -275,7 +275,7 @@ On Ultimate the den's monsters start at level 95. If you're well below that, com
 :::
 
 1. Find the **Detonation Site** where rubble blocks a bridge in Ugdenbog, and use the 3 Dynamite on it.
-2. Cross into the **Den of the Ancient**. On Ultimate, restore its **devotion shrine**; the list of shrines suggests it takes Ugdenbloom.
+2. Cross into the **Den of the Ancient**. On Ultimate, restore its **devotion shrine**; the list of shrines suggests it takes [Ugdenbloom](db:items/item-craft-ugdenbloom).
 3. Fight through the slith to the boss.
 
 :::variant{when="pass:normal"}
@@ -308,7 +308,7 @@ Killing him on Ultimate gives the achievement **Slayer of Myths**.
 Done when: Kra'vall is dead, or you've left him for later.
 ::::
 
-:::step{#23-aom-ugdenbog-larria kind=story priority=recommended est=15m at="Larria's Den, south of Barrowholm" when="pick:barrowholm-friendly"}
+:::step{#23-aom-ugdenbog-larria kind=story priority=recommended est=15m at="Larria's Den, south of Barrowholm" when="pick:barrowholm-friendly" learn="hb:09-factions"}
 ### Deal with Larria for Scorv
 **Meddling Witch** needs **Friendly** with Barrowholm (1,500). Doing it is also the only way Barrowholm's faction merchant appears, on each difficulty.
 
@@ -320,7 +320,7 @@ Done when: Kra'vall is dead, or you've left him for later.
 Done when: Meddling Witch is complete, or you're not Friendly yet.
 :::
 
-:::step{#23-aom-ugdenbog-feast kind=story priority=optional est=25m at="Ugdenbog and the Gloomwald" when="pick:barrowholm-friendly"}
+:::step{#23-aom-ugdenbog-feast kind=story priority=optional est=25m at="Ugdenbog and the Gloomwald" when="pick:barrowholm-friendly" learn="hb:09-factions"}
 ### Bring Scorv three ancient hearts
 **The Feast** needs **Respected** with Barrowholm (5,000). If Scorv doesn't offer it, skip this; the reputation phases bring you back.
 
@@ -331,7 +331,7 @@ Done when: Meddling Witch is complete, or you're not Friendly yet.
 Done when: The Feast is complete, or Scorv doesn't offer it yet.
 :::
 
-::::step{#23-aom-ugdenbog-ravager kind=choice choice=ravager priority=optional est=10m at="Barrowholm" when="pick:barrowholm-friendly"}
+::::step{#23-aom-ugdenbog-ravager kind=choice choice=ravager priority=optional est=10m at="Barrowholm" when="pick:barrowholm-friendly" affects="48-superbosses-1-ravager" ifSkipped="The Ravager never appears in Barrowholm on this difficulty, so on Ultimate its superboss fight stays closed." learn="hb:09-factions,hb:13-superbosses"}
 ### Choose the Ravager's chosen
 **Cast Off the Flesh** needs **Honored** with Barrowholm (10,000) and comes from **Scorv**. You'll rarely be that high on a first visit: if he doesn't offer it, leave this step for later, after Barrowholm bounties in the reputation phases.
 

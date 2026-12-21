@@ -32,7 +32,7 @@ Done when: the Pine Barrens riftgate is active.
 
 :::step{#15-act-3-side-areas-camp kind=story priority=recommended est=4m at="The Black Legion camp by the riftgate"}
 ### Take the Deathmarks' hunts
-1. In the small Black Legion camp by the riftgate, talk to **Deathmark Kadris**: **Manticore Venom** starts. Take it now: the venom gland only counts if the quest is active when you collect it.
+1. In the small [Black Legion](db:factions/faction-blacklegion) camp by the riftgate, talk to **Deathmark Kadris**: **Manticore Venom** starts. Take it now: the venom gland only counts if the quest is active when you collect it.
 2. Talk to **Deathmark Vallar**: **Pride of the Jagged Waste** starts.
 3. Each Deathmark gives one or two follow-up hunts after you report. Those targets count even if you kill them before you hold the quest, so this guide clears every target in one sweep and reports everything at the end.
 
@@ -71,7 +71,7 @@ Done when: Ol' Bloodbriar and Ungoliax are dead.
 
 ::area[Tyrant's Hold and the Arkovian Docks]{ends="you leave Tyrant's Hold through the boss room's exit"}
 
-:::step{#15-act-3-side-areas-docks kind=collect priority=optional est=15m at="Above ground, east of Tyrant's Hold"}
+:::step{#15-act-3-side-areas-docks kind=collect priority=optional est=15m at="Above ground, east of Tyrant's Hold" learn="hb:09-factions"}
 ### Visit the Arkovian Docks
 Do this before you go inside the fortress: the exit from its boss room drops you back at the Pine Barrens riftgate, a long way from here.
 
@@ -81,6 +81,16 @@ Do this before you go inside the fortress: the exit from its boss room drops you
 4. The Docks are full of Cronley's gang and Arkovian undead, so they also earn reputation with Devil's Crossing and the Rovers.
 
 Done when: Rutnick is dead.
+:::
+
+:::step{#15-act-3-side-areas-etram kind=info priority=optional est=3m at="Inside Tyrant's Hold" when="pass:elite | pass:ultimate" verify="The game's files confirm a hidden Act 3 smith who only appears on Elite and Ultimate, but not where he stands; one source places him in Tyrant's Hold. To be confirmed while playing."}
+### Find Etram Fald, the hidden smith
+On Elite and Ultimate a hidden blacksmith, **Etram Fald**, appears in Act 3. One source says he crafts random legendary items.
+
+1. As you go into Tyrant's Hold, look for him.
+2. If you find him, check what he crafts before you leave.
+
+Done when: you've found him, or searched the fortress without finding him.
 :::
 
 ::::step{#15-act-3-side-areas-tyrant kind=story priority=recommended est=20m at="Inside Tyrant's Hold" learn="hb:04-devotion"}
@@ -102,22 +112,12 @@ Done when: Rutnick is dead.
 Done when: Bloodfeast is dead and you're back near the Pine Barrens riftgate.
 ::::
 
-:::step{#15-act-3-side-areas-etram kind=info priority=optional est=3m at="Inside Tyrant's Hold" when="pass:elite | pass:ultimate" verify="The game's files confirm a hidden Act 3 smith who only appears on Elite and Ultimate, but not where he stands; one source places him in Tyrant's Hold. To be confirmed while playing."}
-### Find Etram Fald, the hidden smith
-On Elite and Ultimate a hidden blacksmith, **Etram Fald**, appears in Act 3. One source says he crafts random legendary items.
-
-1. While you're in Tyrant's Hold, look for him.
-2. If you find him, check what he crafts before you leave.
-
-Done when: you've found him, or searched the fortress without finding him.
-:::
-
 ::area[The Pine Barrens camp]{ends="you take the riftgate to Homestead"}
 
 :::step{#15-act-3-side-areas-hunts kind=story priority=recommended est=6m at="Back at the camp"}
 ### Report the hunts
 1. Talk to **Deathmark Kadris**: **Manticore Venom** completes and gives the **Manticore Longsword** and the **Manticore Venom** augment. He then gives **Ol' Bloodbriar**, which you can report at once.
-2. Talk to **Deathmark Vallar**: **Pride of the Jagged Waste** completes. He gives **The Gloomweaver** (report it at once), then **The Groble Tyrant** (report it at once too), which gives an **Ancient Heart**.
+2. Talk to **Deathmark Vallar**: **Pride of the Jagged Waste** completes. He gives **The Gloomweaver** (report it at once), then **The Groble Tyrant** (report it at once too), which gives an **[Ancient Heart](db:items/item-craft-ancientheart)**.
 
 Done when: all five hunts are complete.
 :::
@@ -127,7 +127,7 @@ Done when: all five hunts are complete.
 :::step{#15-act-3-side-areas-borrov kind=story priority=recommended est=3m at="In Homestead"}
 ### Take Lost Armaments from Borrov
 1. Take the riftgate to **Homestead** and talk to **Weapons Master Borrov**: **Lost Armaments** starts. The Legion left its cannons behind in the Conflagration.
-2. He only offers it once you're **Friendly** with the Black Legion. If he doesn't, you aren't there yet: skip the cannons for now, but the shrine, the stash and the boss below still count.
+2. He only offers it once you're **Friendly** with the [Black Legion](db:factions/faction-blacklegion). If he doesn't, you aren't there yet: skip the cannons for now, but the shrine, the stash and the boss below still count.
 
 Done when: Lost Armaments is in your log, or Borrov doesn't offer it yet.
 :::
@@ -152,7 +152,7 @@ The Conflagration's monsters start at level 65 on Ultimate.
 Done when: the shrine is restored and the stash is open.
 ::::
 
-::::step{#15-act-3-side-areas-herald-flame kind=boss priority=recommended est=15m at="The far end of the Conflagration"}
+::::step{#15-act-3-side-areas-herald-flame kind=boss priority=recommended est=15m at="The far end of the Conflagration" learn="hb:07-damage-and-resistances"}
 ### Destroy :spoiler[the Herald of the Flame]
 **Prep:** **fire and aether resistance** matter most. It resists fire and aether damage strongly, so other damage types work better on it.
 
@@ -184,7 +184,7 @@ Destroying it gives the achievement **Not Afraid of a Little Fire**.
 Done when: the Herald of the Flame is destroyed.
 ::::
 
-:::step{#15-act-3-side-areas-cannon kind=story priority=recommended est=5m at="By the broken bridge, then Homestead"}
+:::step{#15-act-3-side-areas-cannon kind=story priority=recommended est=5m at="By the broken bridge, then Homestead" missable="The cannon claim is lost if you quit the game after the Herald dies"}
 ### Reclaim the lost cannons
 Claim the cannons before you quit the game: the game only accepts the claim in the same session as the Herald's death.
 
@@ -198,7 +198,7 @@ Done when: Lost Armaments is complete, or Borrov hasn't offered it yet.
 
 ::::step{#15-act-3-side-areas-immolation kind=boss priority=optional est=20m at="North-east of the Deadman's Gulch riftgate"}
 ### Destroy :spoiler[the Herald of Destruction]
-**Prep:** the Herald's lair inside the Immolation is behind a sealed door that only opens once you're **Honored** with the Black Legion, or while you hold the Black Legion's Act 4 quest for it. If you aren't Honored yet, skip this step: that Act 4 quest sends you here anyway. **Aether resistance** matters most, then **lightning resistance**.
+**Prep:** the Herald's lair inside the Immolation is behind a sealed door that only opens once you're **Honored** with the [Black Legion](db:factions/faction-blacklegion), or while you hold the Black Legion's Act 4 quest for it. If you aren't Honored yet, skip this step: that Act 4 quest sends you here anyway. **Aether resistance** matters most, then **lightning resistance**.
 
 1. From the **Deadman's Gulch** riftgate, head north-east past the aether-filled riverbed into **The Immolation**. The ground is covered in aether fire and crystals, so keep moving.
 2. Go through the sealed door to the Herald's lair.

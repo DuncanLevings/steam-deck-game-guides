@@ -31,9 +31,9 @@ On Ultimate the river's monsters start at level 62.
 Done when: the Voldur River riftgate is active.
 ::::
 
-:::step{#29-foa-ulo-voldur-shrines kind=collect priority=recommended est=10m at="South-east of the Voldur River riftgate"}
+:::step{#29-foa-ulo-voldur-shrines kind=collect priority=recommended est=10m at="South-east of the Voldur River riftgate" learn="hb:04-devotion"}
 ### Light the Kurn shrine and restore the river's devotion shrine
-Both use a **Frozen Aster**, a crafting material that drops from monsters and chests across the north. Without one, carry on and come back by riftgate.
+Both use a **[Frozen Aster](db:items/item-craft-frozenaster)**, a crafting material that drops from monsters and chests across the north. Without one, carry on and come back by riftgate.
 
 1. South-east of the **Voldur River** riftgate, find the **devotion shrine**. Restore it with a Frozen Aster.
 2. Just north of it is a **Kurn Shrine**. Offer a Frozen Aster: the first of three for **Cleanse the Land**.
@@ -41,9 +41,9 @@ Both use a **Frozen Aster**, a crafting material that drops from monsters and ch
 Done when: both shrines are done, or you've noted them for when you have Frozen Asters.
 :::
 
-::::step{#29-foa-ulo-blackheart kind=boss priority=recommended est=15m at="Blackheart's Hideout, due west of the riftgate"}
+::::step{#29-foa-ulo-blackheart kind=boss priority=recommended est=15m at="Blackheart's Hideout, due west of the riftgate" learn="hb:07-damage-and-resistances"}
 ### Kill :spoiler[Drudd Blackheart] for A Black Heart
-**Prep:** chaos resistance first, then physical. Area damage helps against his pack of summons. Leech-based healing is risky here.
+**Prep:** chaos resistance first, then physical. Bring area damage.
 
 1. Go due west from the **Voldur River** riftgate to the **Blackheart's Hideout** entrance and fight through to him.
 
@@ -129,7 +129,7 @@ Done when: Source of Corruption is in your log and the river quests you did are 
 
 ::area[Elderveil]{ends="you leave Elderveil"}
 
-:::step{#29-foa-ulo-elderveil kind=story priority=recommended est=15m at="West of the Guardian's Sorrow riftgate, then south-west"}
+:::step{#29-foa-ulo-elderveil kind=story priority=recommended est=15m at="West of the Guardian's Sorrow riftgate, then south-west" learn="hb:09-factions"}
 ### Find Elder Noktukari in Elderveil
 The elder runs the Noktukari faction, whose rewards include the potion that reveals the north's hidden caches, and you need to have met him for one of the later quests.
 
@@ -147,7 +147,7 @@ Done when: The Last of the Elder Ones is complete.
 **Prep:** monsters here start at level 40 on Normal.
 
 1. Follow the road on from Guardian's Sorrow to **Ulo's Springs** and touch its riftgate.
-2. Near the middle of the springs, offer a **Frozen Aster** at the **Kurn Shrine**: the second of three for Cleanse the Land.
+2. Near the middle of the springs, offer a **[Frozen Aster](db:items/item-craft-frozenaster)** at the **Kurn Shrine**: the second of three for Cleanse the Land.
 3. Pick up the poem page **Dirge of the Night**: it starts **Dirge of Night**. To be confirmed while playing: whether it lies north of the springs' centre or south-east of the riftgate. The other two pages are in the Dread Wastes and at Glacier's Edge.
 4. North of the riftgate, an **ice wall** blocks a path. It needs a **Magma Sphere**, made later in the Dread Wastes.
 
@@ -164,7 +164,7 @@ Done when: the Ulo's Springs riftgate is active and the Kurn shrine is lit, or y
 
 ::::step{#29-foa-ulo-evernight kind=boss priority=recommended est=20m at="The northern reaches of Ulo's Springs"}
 ### Hunt down :spoiler[Evernight]
-**Prep:** **vitality** and cold resistance, and plenty of potions. A light-radius or offensive-ability debuff will hit you, so ranged builds should expect to miss more.
+**Prep:** **vitality** and cold resistance, and plenty of potions.
 
 1. In northern Ulo's Springs, look for **violet feathers** on the ground: a message says they lead into a valley.
 2. Follow them into the hidden **Evernight Valley**.
@@ -191,7 +191,7 @@ The Ultimate kill earns this hunt's second achievement.
 Done when: Evernight is dead and The Night Hunt is complete.
 ::::
 
-:::step{#29-foa-ulo-breach kind=story priority=recommended est=20m at="The tear south-west of Ulo's Springs"}
+:::step{#29-foa-ulo-breach kind=story priority=recommended est=20m at="The tear south-west of Ulo's Springs" learn="hb:06-crafting"}
 ### Rescue Yurgryn from Ulo's Remorse
 This unlocks a second inventor in Kurnhold, who can reroll an item's affixes.
 

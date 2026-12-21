@@ -11,7 +11,7 @@ Four of the hardest fights in the game, each set up earlier in the route: the Av
 
 ::area[Mogdrogen's Shrine]{ends="you leave the shrine"}
 
-::::step{#48-superbosses-1-avatar kind=boss priority=optional est=30m at="Straight east of the Asterkarn Valley riftgate" learn="hb:13-superbosses"}
+::::step{#48-superbosses-1-avatar kind=boss priority=optional est=30m at="Straight east of the Asterkarn Valley riftgate" learn="hb:13-superbosses,hb:04-devotion,hb:09-factions"}
 ### Defeat the :spoiler[Avatar of Mogdrogen]
 **Prep:** on Ultimate, Mogdrogen's Shrine restored and Rhowari Legacy complete ([Restore Mogdrogen's Shrine](step:18-act-4-plains-mogdrogen@ultimate), or [the reputation phase's catch-up](step:42-reputation-1-rhowari)). **Lightning resistance** over the cap matters most, then health and potions. Ascendant mode on or off both count; off is easier.
 
@@ -42,7 +42,7 @@ Done when: the Avatar of Mogdrogen is dead.
 
 ::area[Barrowholm]{ends="you leave Barrowholm"}
 
-:::::step{#48-superbosses-1-ravager kind=boss priority=optional est=30m at="In Barrowholm, where the Ravager appeared" learn="hb:13-superbosses"}
+:::::step{#48-superbosses-1-ravager kind=boss priority=optional est=30m at="In Barrowholm, where the Ravager appeared" learn="hb:13-superbosses,hb:07-damage-and-resistances"}
 ### Defeat the :spoiler[Ravager]
 **Prep:** the Ravager has appeared in Barrowholm on Ultimate ([Choose the Ravager's chosen](step:23-aom-ugdenbog-ravager@ultimate)); if not, that step comes first, and it needs Honored with Barrowholm. **Vitality resistance** is the one every form tests; the form you called adds its own (below). If you fought Barrowholm on Ultimate, there's no Ravager there: switch to a difficulty where you befriended Barrowholm and called it (any difficulty counts for the achievement).
 
@@ -92,13 +92,13 @@ Done when: the Ravager is dead.
 
 ::area[The Forgotten Gods desert]{ends="Callagadra dies"}
 
-::::step{#48-superbosses-1-kaisan kind=boss priority=optional est=45m at="Anywhere in the desert, while you search" learn="hb:09-factions" verify="The sources name two Nemeses for the Eldritch Horrors, Kaisan and Ixall, but not which one comes when. To be confirmed while playing."}
+::::step{#48-superbosses-1-kaisan kind=boss priority=optional est=45m at="Anywhere in the desert, while you search" learn="hb:09-factions,hb:13-superbosses" verify="The sources name two Nemeses for the Eldritch Horrors, Kaisan and Ixall, but not which one comes when. To be confirmed while playing."}
 ### Hunt down :spoiler[Kaisan, the Eldritch Scion]
 Kaisan is the Eldritch Horrors' **Nemesis**. It only appears once the Eldritch Horrors hate you enough (Nemesis is -20,000 on the faction screen's hostile list), and then it hunts you. Killing it counts toward the Nemesis kill achievements too.
 
 **Prep:** on Ultimate. **Lightning** and **poison** resistance first, then physical. It's always a few levels above you.
 
-1. Take any Forgotten Gods riftgate and kill every **Eldritch Horror** you meet (the desert's eldritch creatures) while you search for the Celestial Essence in the next step. Bosses and heroes raise their hatred fastest.
+1. Take any Forgotten Gods riftgate and kill every **Eldritch Horror** you meet (the desert's eldritch creatures) while you search for the [Celestial Essence](db:items/item-craft-sacrifice) in the next step. Bosses and heroes raise their hatred fastest.
 2. Check the faction screen now and then: when the Eldritch Horrors reach **Nemesis**, a Nemesis will appear near you. If it's Ixall instead, kill it too (it's another Nemesis kill) and keep going.
 
 :::threats
@@ -119,9 +119,9 @@ Kaisan is the Eldritch Horrors' **Nemesis**. It only appears once the Eldritch H
 Done when: Kaisan is dead.
 ::::
 
-:::step{#48-superbosses-1-essence kind=collect priority=optional est=30m at="Forgotten Gods areas, as you search" verify="Only one forum thread says the Essence comes from the Korvan Secrets chest and that one appears per session in one of several spots; the game's files confirm the chest holds it and that some desert urns can drop it too."}
+:::step{#48-superbosses-1-essence kind=collect priority=optional est=30m at="Forgotten Gods areas, as you search" verify="Only one forum thread says the Essence comes from the Korvan Secrets chest and that one appears per session in one of several spots; the game's files confirm the chest holds it and that some desert urns can drop it too. To be confirmed while playing." affects="48-superbosses-1-callagadra" ifSkipped="Callagadra can't be summoned." learn="hb:13-superbosses"}
 ### Find a Celestial Essence
-Callagadra is summoned with a **Celestial Essence**.
+Callagadra is summoned with a **[Celestial Essence](db:items/item-craft-sacrifice)**.
 
 1. Look in every Forgotten Gods area for an orange chest called **Korvan Secrets**. It sits in one of several spots and only one appears per session; open it.
 2. Break the desert's urns as you go: some can drop an Essence too.
@@ -132,7 +132,7 @@ Done when: you hold a Celestial Essence.
 
 ::::step{#48-superbosses-1-callagadra kind=boss priority=optional est=20m at="The Sacrificial Altar, in the Korvan Sands" learn="hb:13-superbosses"}
 ### Summon and defeat :spoiler[Callagadra]
-**Prep:** a Celestial Essence. **Physical** and **pierce** resistance and armour first, then bleeding and fire. Full potions.
+**Prep:** a [Celestial Essence](db:items/item-craft-sacrifice). **Physical** and **pierce** resistance and armour first, then bleeding and fire. Full potions.
 
 1. Take the **Korvan Sands** riftgate and go to the **Sacrificial Altar** you noted in the campaign.
 2. Place the Celestial Essence on the altar: Callagadra appears.

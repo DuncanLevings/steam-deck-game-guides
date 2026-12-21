@@ -13,7 +13,7 @@ Rerolls cost more each time, so this block only touches the affixes your build f
 
 :::step{#54-ascension-2-reroll kind=grind priority=optional est=1h at="The Inventor in Kurnhold" learn="hb:06-crafting" grants="Ascended affixes that suit your build on every item, instead of whatever rolled first" ifSkipped="You keep the first affixes rolled; most builds lose a little damage or defence, and nothing later depends on it." verify="Two guides say the Inventor's Alteration option rerolls a single Ascended affix, and the game's reroll recipe gives the rising cost. Whether that Inventor stands in Kurnhold, and whether the rising cost counts per item or for the whole character, isn't in the sources. To be confirmed while playing."}
 ### Optional: Reroll the Ascended affixes you don't want
-Each reroll costs **Soul Fragments** and Iron Bits, and the price climbs: the first three cost 1 Fragment each, the next four 2 each, and so on up to 10; the Iron Bits go 50,000, 55,000, 60,000, 65,000, 70,000, 80,000, 90,000, 100,000 and keep rising past 600,000.
+Each reroll costs **[Soul Fragments](db:items/item-craft-soulgreater)** and Iron Bits, and the price climbs: the first three cost 1 Fragment each, the next four 2 each, and so on up to 10; the Iron Bits go 50,000, 55,000, 60,000, 65,000, 70,000, 80,000, 90,000, 100,000 and keep rising past 600,000.
 
 1. Turn Soul Echoes into **Soul Fragments** at a blacksmith (6 Echoes and 25,000 Iron Bits each) as in [Craft the converted materials](step:50-ascension-1-convert).
 2. Talk to the **Inventor** and pick **Alteration**. Put in an item whose Ascended affix your build file marks as wrong.

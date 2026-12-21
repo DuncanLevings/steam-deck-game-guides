@@ -43,6 +43,7 @@ Item requirements also use these attributes, so a planned build reserves enough 
 - You choose the first at **level 2** and the second at **level 10**. Once a mastery has points in it, it's yours for good.
 - Each mastery has a **bar** you put points into. The bar raises your base stats, and filling it unlocks new skill tiers at bar levels **1, 5, 10, 15, 20, 25, 32, 40 and 50** (the cap).
 - Skills in a tier need the bar at that tier first. **Modifiers** (the smaller nodes joined to a skill) need a point in their parent skill.
+- Many active skills have a **cooldown**: once used, they can't be cast again until it runs out. The [skills database](db:skills) gives each skill's cooldown. Some modifiers and item bonuses shorten a skill's cooldown (a helm affix can halve the Blight Fiend's, for example).
 
 ### Respecs
 
@@ -55,7 +56,7 @@ Item requirements also use these attributes, so a planned build reserves enough 
 
 - **Skill refund price:** 25 Iron Bits per point for the first 20 points you refund, then rising every 20 points: 50, 100, 150, 200, 300, 400, 500, 750, 1,000 and so on, up to **15,000 per point** after 380 points refunded.
 - **Order:** refund a skill's modifiers before the skill itself.
-- **Tonics:** the hidden Celestial blacksmiths, found on :spoiler[Elite and Ultimate], craft a Tonic of Reshaping for **150,000 Iron Bits and an Aetherial Mutagen**, and a Tonic of Clarity for **150,000 and 8 Aether Shards**. The sources disagree on which two quests give a free Tonic of Reshaping.
+- **Tonics:** the hidden Celestial blacksmiths, found on :spoiler[Elite and Ultimate], craft a Tonic of Reshaping for **150,000 Iron Bits and an [Aetherial Mutagen](db:items/item-craft-aetherialmutagen)**, and a Tonic of Clarity for **150,000 and 8 Aether Shards**. The sources disagree on which two quests give a free Tonic of Reshaping.
 - **Gap in service:** after the base campaign's ending on each difficulty, the Spirit Guide is gone until a later Malmouth quest brings her back.
 
 :::variant{when="mod:grimarillion"}

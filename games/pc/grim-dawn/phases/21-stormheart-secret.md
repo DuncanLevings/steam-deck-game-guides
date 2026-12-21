@@ -11,12 +11,12 @@ A hidden chain that exists only on Ultimate and runs through the Tomb of Korvaak
 
 ::area[Before you set out]{ends="you take the riftgate to the Asterkarn Valley"}
 
-:::step{#21-stormheart-secret-prep kind=prep priority=optional est=15m at="Any town with a blacksmith and your stash"}
+:::step{#21-stormheart-secret-prep kind=prep priority=optional est=15m at="Any town with a blacksmith and your stash" learn="hb:11-secrets"}
 ### Gather two Skeleton Keys and a Salt Bag
 The chain asks for items you may not carry. It never shows in the quest log: each stage only triggers if you hold the right things.
 
 1. **Missing Diary** must be complete on Ultimate (Daila's diary in Homestead). Without it the sword never appears.
-2. Craft **2 Skeleton Keys** at a blacksmith: one opens the Gates of Anguish, one restores a hidden shrine. Each takes a **Blood of Ch'thon**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits.
+2. Craft **2 [Skeleton Keys](db:items/item-craft-skeletonkey)** at a blacksmith: one opens the Gates of Anguish, one restores a hidden shrine. Each takes a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits.
 3. Get a **Salt Bag**, the plain amulet every new character starts with. If you sold yours, create a new character, put its Salt Bag in the shared stash, and take it out on this one.
 4. Make room in your inventory: the sword and three letters ride along until the end.
 
@@ -25,7 +25,7 @@ Done when: you hold 2 Skeleton Keys and a Salt Bag, and Missing Diary is complet
 
 ::area[Tomb of Korvaak]{ends="you leave the tomb"}
 
-:::step{#21-stormheart-secret-sword kind=collect priority=optional est=20m at="Tomb of Korvaak, east of the Asterkarn Valley riftgate" missable="One per character. Sell, salvage or upgrade it and the chain can't be done on this character: the upgraded version doesn't count." verify="The sources say only that one urn in the tomb holds the sword, not which one."}
+:::step{#21-stormheart-secret-sword kind=collect priority=optional est=20m at="Tomb of Korvaak, east of the Asterkarn Valley riftgate" missable="One per character. Sell, salvage or upgrade it and the chain can't be done on this character: the upgraded version doesn't count." verify="The sources say only that one urn in the tomb holds the sword, not which one. To be confirmed while playing."}
 ### Break the urns in the Tomb of Korvaak for the Stormheart
 1. Take the **Asterkarn Valley** riftgate and go east into the **Tomb of Korvaak**.
 2. Break the urns as you go: on Ultimate, with Missing Diary done, one of them holds the **Stormheart**, a legendary one-handed sword. To be confirmed while playing: which urn, so break every one you pass.
@@ -48,11 +48,11 @@ Done when: you hold the first letter.
 
 ::area[The Steps of Torment, sealed floors]{ends="you leave the sealed floors"}
 
-:::step{#21-stormheart-secret-anguish kind=collect priority=optional est=30m at="Anguish, the last floor of the Steps of Torment"}
+:::step{#21-stormheart-secret-anguish kind=collect priority=optional est=30m at="Anguish, the last floor of the Steps of Torment" learn="hb:11-secrets"}
 ### Find the second letter on Anguish
 The floors behind the **Gates of Anguish** are sealed: no riftgate and no Personal Rift. The only ways out are clearing both floors or dying.
 
-1. Take the **Broken Hills** riftgate, go down the **Steps of Torment** to the **Gates of Anguish** and open them with a **Skeleton Key**.
+1. Take the **Broken Hills** riftgate, go down the **Steps of Torment** to the **Gates of Anguish** and open them with a **[Skeleton Key](db:items/item-craft-skeletonkey)**.
 2. Fight through **Suffering** to **Anguish**, the last floor.
 3. In the south-east of Anguish, find the secret passage and step into the hidden area beyond it: **Dravis' Letter to Daila - Second Entry** appears in your inventory.
 4. Clear the floor to get out.
@@ -74,29 +74,37 @@ Done when: you hold the third letter and you're back on the plains.
 
 ::area[Gates of Necropolis]{ends="you step into the rift the ghost opens"}
 
-:::step{#21-stormheart-secret-ghost kind=story priority=optional est=10m at="East of the Gates of Necropolis riftgate"}
-### Give the ghost a Salt Bag
+::::step{#21-stormheart-secret-ghost kind=story priority=optional est=10m at="East of the Gates of Necropolis riftgate"}
+### Find the ghost and open its rift
 **Prep:** the Stormheart, all three letters and the Salt Bag in your inventory. The ghost only appears while you carry the sword and the letters.
 
-1. Take the **Gates of Necropolis** riftgate and follow the wall east to a field of aether crystals.
+Take the **Gates of Necropolis** riftgate and look for the ghost east of it.
+
+:::plan
+1. Follow the wall east to a field of aether crystals.
 2. A gap in the east wall leads to a strange circle with a ghost beside it. Talk to the ghost and give it the **Salt Bag**.
 3. A rift opens where it stood.
+:::
 
 Done when: the rift is open.
-:::
+::::
 
 ::area[Sanctum of the Immortal]{ends="you step into the rift by the torch"}
 
-:::step{#21-stormheart-secret-sanctum kind=collect priority=optional est=10m at="Through the ghost's rift"}
-### Restore the shrine and light the pyre
+::::step{#21-stormheart-secret-sanctum kind=collect priority=optional est=10m at="Through the ghost's rift" learn="hb:04-devotion,hb:11-secrets"}
+### Restore the shrine and find the way on
 1. Step through into the **Sanctum of the Immortal**.
-2. Restore its **devotion shrine** with a **Skeleton Key**. It counts like any other shrine, though it isn't on the map.
-3. Read the last letter lying here if you like: its hint is to light the pyre. Use the **torch** on the west wall: a rift opens to the **Edge of Reality**.
+2. Restore its **devotion shrine** with a **[Skeleton Key](db:items/item-craft-skeletonkey)**. It counts like any other shrine, though it isn't on the map.
+3. Read the last letter lying here if you like: it hints at the way on.
 
-Done when: the shrine is restored and the rift is open.
+:::plan
+Light the pyre: use the **torch** on the west wall and a rift opens to the **Edge of Reality**.
 :::
 
-::area[Edge of Reality]{ends="the last Clone of John Bourbon falls"}
+Done when: the shrine is restored and the rift is open.
+::::
+
+::area[Edge of Reality]{ends="the area's last boss falls"}
 
 :::step{#21-stormheart-secret-edge kind=story priority=optional est=20m at="Through the torch rift"}
 ### Fight through the Edge of Reality
@@ -109,7 +117,7 @@ Done when: the shrine is restored and the rift is open.
 Done when: you're standing before the last clone.
 :::
 
-::::step{#21-stormheart-secret-clone kind=boss priority=optional est=25m at="The Devil's Crossing lookalike at the end"}
+::::step{#21-stormheart-secret-clone kind=boss priority=optional est=25m at="The Devil's Crossing lookalike at the end" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[the Clone of John Bourbon]
 **Prep:** vitality and poison resistance first, then aether, fire, physical and pierce; potions full, a Personal Rift open just outside the arena. Talking to the clone starts the fight. If you can't win yet, the clone waits: set this step to Later and come back stronger. Keep the sword and letters until then.
 

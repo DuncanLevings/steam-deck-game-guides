@@ -11,17 +11,17 @@ Riggs' Paying Debts, taken at the end of the desert campaign, leads to the Tomb 
 
 ::area[Conclave of the Three]{ends="you leave the Conclave"}
 
-:::step{#49-endgame-farm-2-debt kind=prep priority=recommended est=5m at="Riggs, at the Conclave of the Three"}
+:::step{#49-endgame-farm-2-debt kind=prep priority=recommended est=5m at="Riggs, at the Conclave of the Three" learn="hb:11-secrets,hb:12-endgame-modes"}
 ### Check Paying Debts and pack Skeleton Keys
 1. Load on **Ultimate** (Ascendant mode on, so the tomb boss also counts for Ascendant mode) and check your log for **Paying Debts**. If it's missing, talk to **Riggs** at the **Conclave of the Three** to take it.
-2. Craft **Skeleton Keys** at a blacksmith: each takes a **Blood of Ch'thon**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits. Every run into the tomb uses one; make at least four.
+2. Craft **[Skeleton Keys](db:items/item-craft-skeletonkey)** at a blacksmith: each takes a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits. Every run into the tomb uses one; make at least four.
 
 Done when: Paying Debts is in your log and you hold at least one Skeleton Key.
 :::
 
 ::area[The three seals]{ends="you hold all three Seals of Morgoneth"}
 
-::::step{#49-endgame-farm-2-maw kind=boss priority=recommended est=15m at="The Maw of Enaht, off the Korvan Sands"}
+::::step{#49-endgame-farm-2-maw kind=boss priority=recommended est=15m at="The Maw of Enaht, off the Korvan Sands" learn="hb:07-damage-and-resistances"}
 ### Take the First Seal from :spoiler[Gurblix the Digested]
 **Prep:** **poison** resistance first, then physical.
 
@@ -95,9 +95,9 @@ Done when: you hold the Third Seal of Morgoneth.
 Done when: you're at the entrance of the Tomb of the Heretic.
 :::
 
-::::step{#49-endgame-farm-2-tomb kind=boss priority=recommended est=40m at="The Tomb of the Heretic, to the Conduit of the Eternal Night" learn="hb:12-endgame-modes" verify="The sources list the Hungering Darkness as one of the tomb's areas and the achievement as surviving it, but don't say whether it's a separate event inside. To be confirmed while playing."}
+::::step{#49-endgame-farm-2-tomb kind=boss priority=recommended est=40m at="The Tomb of the Heretic, to the Conduit of the Eternal Night" learn="hb:12-endgame-modes,hb:11-secrets" verify="The sources list the Hungering Darkness as one of the tomb's areas and the achievement as surviving it, but don't say whether it's a separate event inside. To be confirmed while playing."}
 ### Defeat :spoiler[Grand Magus Morgoneth]
-**Prep:** a Skeleton Key, potions full. **Cold** and **vitality** resistance first, then physical. The sealed door shuts for the rest of the session once it closes, so go straight through when it opens.
+**Prep:** a [Skeleton Key](db:items/item-craft-skeletonkey), potions full. **Cold** and **vitality** resistance first, then physical. The sealed door shuts for the rest of the session once it closes, so go straight through when it opens.
 
 1. Fight into the **Tomb of the Heretic** and kill the **Keeper of the Seal**, the boss guarding the sealed door.
 2. Use the **Seal to Morgoneth's Folly** with the Skeleton Key in your bags and go straight in: it stays open only a short while.
@@ -126,7 +126,7 @@ Done when: you're at the entrance of the Tomb of the Heretic.
 Done when: Morgoneth is dead and you hold the Iris of Eternal Night.
 ::::
 
-::area[Back at the Conclave]{ends="Paying Debts is complete"}
+::area[Back at the Conclave]{ends="you leave the Conclave"}
 
 :::step{#49-endgame-farm-2-settle kind=story priority=recommended est=5m at="Riggs, at the Conclave of the Three"}
 ### Settle the debt with Riggs
@@ -145,9 +145,9 @@ Done when: you've killed five of Riggs' associates in one session.
 
 ::area[Tomb runs]{ends="all seven magi are dead"}
 
-:::step{#49-endgame-farm-2-magi kind=grind priority=optional est=40m at="The Tomb of the Heretic, repeat runs" grants="The Seven Magi achievement, the tomb's chests and Ascendant's Spoils, and more Ascendant boss kills" ifSkipped="You miss one achievement and the tomb's loot; the other farm blocks cover your build's gear."}
+:::step{#49-endgame-farm-2-magi kind=grind priority=optional est=40m at="The Tomb of the Heretic, repeat runs" grants="The Seven Magi achievement, the tomb's chests and Ascendant's Spoils, and more Ascendant boss kills" ifSkipped="You miss one achievement and the tomb's loot; the other farm blocks cover your build's gear." learn="hb:11-secrets"}
 ### Optional: Run the tomb until all seven magi are dead
-Each session places two of the seven Korvan Magi in the tomb, picked at random, so you need several runs. Each run costs a Skeleton Key.
+Each session places two of the seven Korvan Magi in the tomb, picked at random, so you need several runs. Each run costs a [Skeleton Key](db:items/item-craft-skeletonkey).
 
 1. Exit to the main menu and load again to start a fresh session.
 2. Run the tomb as in the Morgoneth step, killing both magi and Morgoneth each time.

@@ -1,0 +1,939 @@
+{
+ "id": "devotions",
+ "entries": [
+  {
+   "id": "devotion-constellation02",
+   "name": "Akeron's Scorpion",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Eldritch 1",
+   "gives": "Eldritch 5",
+   "power": "Scorpion Sting"
+  },
+  {
+   "id": "devotion-constellation05",
+   "name": "Anvil",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 5",
+   "power": "Targo's Hammer"
+  },
+  {
+   "id": "devotion-constellation08",
+   "name": "Assassin's Blade",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Order 1",
+   "gives": "Ascendant 3, Order 2",
+   "power": "Assassin's Mark"
+  },
+  {
+   "id": "devotion-constellation01",
+   "name": "Bat",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Eldritch 1",
+   "gives": "Chaos 2, Eldritch 3",
+   "power": "Twin Fangs"
+  },
+  {
+   "id": "devotion-constellation21",
+   "name": "Bull",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Primordial 1",
+   "gives": "Order 2, Primordial 3",
+   "power": "Bull Rush"
+  },
+  {
+   "id": "devotion-constellation31",
+   "name": "Crane",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Order 1",
+   "gives": "Order 5"
+  },
+  {
+   "id": "devotion-constellation83",
+   "name": "Crossroads (Ascendant)",
+   "tier": "Tier 1",
+   "stars": 1,
+   "requires": "None",
+   "gives": "Ascendant 1"
+  },
+  {
+   "id": "devotion-constellation80",
+   "name": "Crossroads (Chaos)",
+   "tier": "Tier 1",
+   "stars": 1,
+   "requires": "None",
+   "gives": "Chaos 1"
+  },
+  {
+   "id": "devotion-constellation82",
+   "name": "Crossroads (Eldritch)",
+   "tier": "Tier 1",
+   "stars": 1,
+   "requires": "None",
+   "gives": "Eldritch 1"
+  },
+  {
+   "id": "devotion-constellation81",
+   "name": "Crossroads (Order)",
+   "tier": "Tier 1",
+   "stars": 1,
+   "requires": "None",
+   "gives": "Order 1"
+  },
+  {
+   "id": "devotion-constellation15",
+   "name": "Crossroads (Primordial)",
+   "tier": "Tier 1",
+   "stars": 1,
+   "requires": "None",
+   "gives": "Primordial 1"
+  },
+  {
+   "id": "devotion-constellation26",
+   "name": "Dryad",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Order 1",
+   "gives": "Order 3",
+   "power": "Dryad's Blessing"
+  },
+  {
+   "id": "devotion-constellation11",
+   "name": "Eel",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Primordial 1",
+   "gives": "Primordial 5"
+  },
+  {
+   "id": "devotion-constellation16",
+   "name": "Empty Throne",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 5"
+  },
+  {
+   "id": "devotion-constellation09",
+   "name": "Eye of the Guardian",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Eldritch 1",
+   "gives": "Ascendant 3, Eldritch 3",
+   "power": "Guardian's Gaze"
+  },
+  {
+   "id": "devotion-constellation10",
+   "name": "Falcon",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 3, Eldritch 3",
+   "power": "Falcon Swoop"
+  },
+  {
+   "id": "devotion-constellation20",
+   "name": "Fiend",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Chaos 1",
+   "gives": "Chaos 2, Eldritch 3",
+   "power": "Flame Torrent"
+  },
+  {
+   "id": "devotion-constellation24",
+   "name": "Fox",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Eldritch 1",
+   "gives": "Eldritch 5"
+  },
+  {
+   "id": "devotion-constellation14",
+   "name": "Gallows",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Primordial 1",
+   "gives": "Primordial 5"
+  },
+  {
+   "id": "devotion-constellation25",
+   "name": "Ghoul",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Chaos 1",
+   "gives": "Chaos 3",
+   "power": "Ghoulish Hunger"
+  },
+  {
+   "id": "devotion-constellation04",
+   "name": "Hammer",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 4"
+  },
+  {
+   "id": "devotion-constellation23",
+   "name": "Harpy",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 5"
+  },
+  {
+   "id": "devotion-constellation27",
+   "name": "Hawk",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Eldritch 1",
+   "gives": "Eldritch 3"
+  },
+  {
+   "id": "devotion-constellation33",
+   "name": "Hound",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Primordial 1",
+   "gives": "Primordial 4"
+  },
+  {
+   "id": "devotion-constellation19",
+   "name": "Imp",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Primordial 1",
+   "gives": "Eldritch 3, Primordial 3",
+   "power": "Aetherfire"
+  },
+  {
+   "id": "devotion-constellation86",
+   "name": "Jackal",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Chaos 1",
+   "gives": "Chaos 3"
+  },
+  {
+   "id": "devotion-constellation85",
+   "name": "Lion",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Order 1",
+   "gives": "Order 3"
+  },
+  {
+   "id": "devotion-constellation35",
+   "name": "Lizard",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Primordial 1",
+   "gives": "Primordial 4"
+  },
+  {
+   "id": "devotion-constellation105",
+   "name": "Lotus",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Order 1",
+   "gives": "Eldritch 3, Order 2"
+  },
+  {
+   "id": "devotion-constellation103",
+   "name": "Mantis",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Chaos 1",
+   "gives": "Ascendant 3, Chaos 2"
+  },
+  {
+   "id": "devotion-constellation102",
+   "name": "Nighttalon",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 3, Chaos 2"
+  },
+  {
+   "id": "devotion-constellation12",
+   "name": "Owl",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 5"
+  },
+  {
+   "id": "devotion-constellation30",
+   "name": "Panther",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Order 1",
+   "gives": "Order 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation90",
+   "name": "Quill",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Eldritch 1",
+   "gives": "Ascendant 3, Eldritch 3"
+  },
+  {
+   "id": "devotion-constellation17",
+   "name": "Rat",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Chaos 1",
+   "gives": "Chaos 2, Eldritch 3"
+  },
+  {
+   "id": "devotion-constellation03",
+   "name": "Raven",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Eldritch 1",
+   "gives": "Eldritch 5"
+  },
+  {
+   "id": "devotion-constellation07",
+   "name": "Sailor's Guide",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Primordial 1",
+   "gives": "Primordial 5"
+  },
+  {
+   "id": "devotion-constellation104",
+   "name": "Scarab",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Primordial 1",
+   "gives": "Order 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation84",
+   "name": "Scholar's Light",
+   "tier": "Tier 1",
+   "stars": 3,
+   "requires": "Eldritch 1",
+   "gives": "Eldritch 4"
+  },
+  {
+   "id": "devotion-constellation06",
+   "name": "Shepherd's Crook",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 5",
+   "power": "Shepherd's Call"
+  },
+  {
+   "id": "devotion-constellation34",
+   "name": "Spider",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Eldritch 1",
+   "gives": "Eldritch 6"
+  },
+  {
+   "id": "devotion-constellation88",
+   "name": "Stag",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Order 1",
+   "gives": "Order 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation91",
+   "name": "Toad",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 3, Eldritch 3"
+  },
+  {
+   "id": "devotion-constellation29",
+   "name": "Tortoise",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Order 1",
+   "gives": "Order 2, Primordial 3",
+   "power": "Turtle Shell"
+  },
+  {
+   "id": "devotion-constellation18",
+   "name": "Tsunami",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Primordial 1",
+   "gives": "Primordial 5",
+   "power": "Tsunami"
+  },
+  {
+   "id": "devotion-constellation13",
+   "name": "Viper",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Chaos 1",
+   "gives": "Chaos 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation32",
+   "name": "Vulture",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Chaos 1",
+   "gives": "Chaos 5"
+  },
+  {
+   "id": "devotion-constellation28",
+   "name": "Wolverine",
+   "tier": "Tier 1",
+   "stars": 5,
+   "requires": "Ascendant 1",
+   "gives": "Ascendant 6"
+  },
+  {
+   "id": "devotion-constellation22",
+   "name": "Wraith",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Primordial 1",
+   "gives": "Ascendant 3, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation89",
+   "name": "Wretch",
+   "tier": "Tier 1",
+   "stars": 4,
+   "requires": "Chaos 1",
+   "gives": "Chaos 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation51",
+   "name": "Affliction",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Ascendant 4, Chaos 3, Eldritch 4",
+   "gives": "Ascendant 1, Eldritch 1",
+   "power": "Fetid Pool"
+  },
+  {
+   "id": "devotion-constellation94",
+   "name": "Alladrah's Phoenix",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Eldritch 6, Order 3, Primordial 6",
+   "gives": "Ascendant 2, Eldritch 2",
+   "power": "Phoenix Fire"
+  },
+  {
+   "id": "devotion-constellation50",
+   "name": "Amatok the Spirit of Winter",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Eldritch 4, Primordial 6",
+   "gives": "Eldritch 1, Primordial 1",
+   "power": "Blizzard"
+  },
+  {
+   "id": "devotion-constellation41",
+   "name": "Assassin",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Ascendant 6, Order 4",
+   "gives": "Ascendant 1, Order 1",
+   "power": "Blades of Wrath"
+  },
+  {
+   "id": "devotion-constellation43",
+   "name": "Autumn Boar",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Ascendant 4, Order 3, Primordial 4",
+   "gives": "Ascendant 3",
+   "power": "Trample"
+  },
+  {
+   "id": "devotion-constellation96",
+   "name": "Bard's Harp",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 6, Order 3, Primordial 6",
+   "gives": "Order 2, Primordial 2",
+   "power": "Inspiration"
+  },
+  {
+   "id": "devotion-constellation63",
+   "name": "Behemoth",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Chaos 3, Eldritch 4, Primordial 4",
+   "gives": "Chaos 2, Eldritch 3",
+   "power": "Giant's Blood"
+  },
+  {
+   "id": "devotion-constellation60",
+   "name": "Berserker",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 5, Eldritch 5",
+   "gives": "Chaos 2, Eldritch 3"
+  },
+  {
+   "id": "devotion-constellation58",
+   "name": "Blades of Nadaan",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 10",
+   "gives": "Ascendant 3, Order 2"
+  },
+  {
+   "id": "devotion-constellation47",
+   "name": "Bysmiel's Bonds",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Chaos 4, Eldritch 6",
+   "gives": "Eldritch 3",
+   "power": "Bysmiel's Command"
+  },
+  {
+   "id": "devotion-constellation64",
+   "name": "Chariot of the Dead",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Ascendant 5, Eldritch 5",
+   "gives": "Chaos 2, Eldritch 3",
+   "power": "Wayward Soul"
+  },
+  {
+   "id": "devotion-constellation52",
+   "name": "Crab",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Ascendant 6, Order 4",
+   "gives": "Ascendant 3",
+   "power": "Arcane Barrier"
+  },
+  {
+   "id": "devotion-constellation40",
+   "name": "Dire Bear",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 5, Primordial 5",
+   "gives": "Ascendant 1, Primordial 1",
+   "power": "Maul"
+  },
+  {
+   "id": "devotion-constellation79",
+   "name": "Harvestman's Scythe",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 3, Order 3, Primordial 5",
+   "gives": "Ascendant 3, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation39",
+   "name": "Huntress",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Ascendant 4, Chaos 3, Eldritch 4",
+   "gives": "Ascendant 1, Eldritch 1",
+   "power": "Rend"
+  },
+  {
+   "id": "devotion-constellation57",
+   "name": "Hydra",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 3, Chaos 3, Eldritch 5",
+   "gives": "Chaos 2, Eldritch 3"
+  },
+  {
+   "id": "devotion-constellation107",
+   "name": "Hyrian, Guardian of the Celestial Gates",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 6, Eldritch 8",
+   "gives": "Ascendant 2, Primordial 2",
+   "power": "Hyrian's Glare"
+  },
+  {
+   "id": "devotion-constellation56",
+   "name": "Kraken",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Eldritch 5, Primordial 5",
+   "gives": "Chaos 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation42",
+   "name": "Magi",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Eldritch 10",
+   "gives": "Eldritch 3",
+   "power": "Fissure"
+  },
+  {
+   "id": "devotion-constellation53",
+   "name": "Manticore",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Chaos 4, Eldritch 6",
+   "gives": "Ascendant 1, Eldritch 1",
+   "power": "Acid Spray"
+  },
+  {
+   "id": "devotion-constellation55",
+   "name": "Messenger of War",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 3, Primordial 7",
+   "gives": "Chaos 2, Primordial 3",
+   "power": "Messenger of War"
+  },
+  {
+   "id": "devotion-constellation92",
+   "name": "Murmur, Mistress of Rumors",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Chaos 3, Eldritch 6, Primordial 6",
+   "gives": "Chaos 2, Eldritch 2",
+   "power": "Rumor"
+  },
+  {
+   "id": "devotion-constellation61",
+   "name": "Oklaine's Lantern",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Eldritch 10",
+   "gives": "Eldritch 3, Order 2"
+  },
+  {
+   "id": "devotion-constellation45",
+   "name": "Revenant",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Chaos 8",
+   "gives": "Chaos 1, Primordial 1",
+   "power": "Raise the Dead"
+  },
+  {
+   "id": "devotion-constellation36",
+   "name": "Rhowan's Crown",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Ascendant 4, Eldritch 6",
+   "gives": "Ascendant 1, Eldritch 1",
+   "power": "Elemental Storm"
+  },
+  {
+   "id": "devotion-constellation59",
+   "name": "Rhowan's Scepter",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 6, Order 4",
+   "gives": "Ascendant 3, Order 2"
+  },
+  {
+   "id": "devotion-constellation37",
+   "name": "Scales of Ulcama",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Order 8",
+   "gives": "Order 2",
+   "power": "Tip the Scales"
+  },
+  {
+   "id": "devotion-constellation62",
+   "name": "Shieldmaiden",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Order 4, Primordial 6",
+   "gives": "Order 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation46",
+   "name": "Solael's Witchblade",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Chaos 4, Eldritch 6",
+   "gives": "Chaos 1, Eldritch 1",
+   "power": "Eldritch Fire"
+  },
+  {
+   "id": "devotion-constellation54",
+   "name": "Solemn Watcher",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Primordial 10",
+   "gives": "Order 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation93",
+   "name": "Staff of Rattosh",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Chaos 3, Order 3, Primordial 6",
+   "gives": "Chaos 2, Primordial 3"
+  },
+  {
+   "id": "devotion-constellation49",
+   "name": "Targo the Builder",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Order 4, Primordial 6",
+   "gives": "Order 1",
+   "power": "Shield Wall"
+  },
+  {
+   "id": "devotion-constellation48",
+   "name": "Tempest",
+   "tier": "Tier 2",
+   "stars": 7,
+   "requires": "Ascendant 5, Primordial 5",
+   "gives": "Eldritch 1, Primordial 1",
+   "power": "Reckless Tempest"
+  },
+  {
+   "id": "devotion-constellation95",
+   "name": "Typhos, the Jailor of Souls",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 6, Chaos 3, Order 3",
+   "gives": "Ascendant 3, Order 2"
+  },
+  {
+   "id": "devotion-constellation65",
+   "name": "Ulo the Keeper of the Waters",
+   "tier": "Tier 2",
+   "stars": 5,
+   "requires": "Order 4, Primordial 6",
+   "gives": "Order 2, Primordial 3",
+   "power": "Cleansing Waters"
+  },
+  {
+   "id": "devotion-constellation106",
+   "name": "Ulzaad, Herald of Korvaak",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Ascendant 8, Primordial 6",
+   "gives": "Ascendant 2, Eldritch 2",
+   "power": "Ulzaad's Decree"
+  },
+  {
+   "id": "devotion-constellation38",
+   "name": "Wendigo",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Chaos 4, Primordial 6",
+   "gives": "Chaos 2",
+   "power": "Wendigo's Mark"
+  },
+  {
+   "id": "devotion-constellation44",
+   "name": "Widow",
+   "tier": "Tier 2",
+   "stars": 6,
+   "requires": "Eldritch 6, Primordial 4",
+   "gives": "Primordial 3",
+   "power": "Arcane Bomb"
+  },
+  {
+   "id": "devotion-constellation67",
+   "name": "Abomination",
+   "tier": "Tier 3",
+   "stars": 8,
+   "requires": "Chaos 8, Eldritch 18",
+   "gives": "None",
+   "power": "Tainted Eruption"
+  },
+  {
+   "id": "devotion-constellation66",
+   "name": "Aeon's Hourglass",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Chaos 8, Primordial 18",
+   "gives": "None",
+   "power": "Time Dilation"
+  },
+  {
+   "id": "devotion-constellation100",
+   "name": "Attak Seru, the Mirage",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Ascendant 16, Eldritch 14",
+   "gives": "None",
+   "power": "Arcane Currents"
+  },
+  {
+   "id": "devotion-constellation109",
+   "name": "Azrakaa, the Eternal Sands",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Ascendant 12, Order 6, Primordial 8",
+   "gives": "None",
+   "power": "Shifting Sands"
+  },
+  {
+   "id": "devotion-constellation76",
+   "name": "Blind Sage",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Ascendant 10, Eldritch 18",
+   "gives": "None",
+   "power": "Elemental Seeker"
+  },
+  {
+   "id": "devotion-constellation73",
+   "name": "Dying God",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Chaos 8, Primordial 15",
+   "gives": "None",
+   "power": "Hungering Void"
+  },
+  {
+   "id": "devotion-constellation98",
+   "name": "Ishtak, the Spring Maiden",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Order 10, Primordial 15",
+   "gives": "None",
+   "power": "Nature's Guardians"
+  },
+  {
+   "id": "devotion-constellation108",
+   "name": "Korvaak, the Eldritch Sun",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Eldritch 10, Primordial 18",
+   "gives": "None",
+   "power": "Eye of Korvaak"
+  },
+  {
+   "id": "devotion-constellation77",
+   "name": "Leviathan",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Ascendant 13, Eldritch 13",
+   "gives": "None",
+   "power": "Whirlpool"
+  },
+  {
+   "id": "devotion-constellation68",
+   "name": "Light of Empyrion",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Order 8, Primordial 18",
+   "gives": "None",
+   "power": "Light of Empyrion"
+  },
+  {
+   "id": "devotion-constellation75",
+   "name": "Mogdrogen the Wolf",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Ascendant 15, Eldritch 12",
+   "gives": "None",
+   "power": "Howl of Mogdrogen"
+  },
+  {
+   "id": "devotion-constellation70",
+   "name": "Obelisk of Menhir",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Order 8, Primordial 15",
+   "gives": "None",
+   "power": "Stone Form"
+  },
+  {
+   "id": "devotion-constellation69",
+   "name": "Oleron",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Ascendant 20, Order 7",
+   "gives": "None",
+   "power": "Blind Fury"
+  },
+  {
+   "id": "devotion-constellation101",
+   "name": "Rattosh, the Veilwarden",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Chaos 6, Eldritch 10, Order 6",
+   "gives": "None",
+   "power": "Will of Rattosh"
+  },
+  {
+   "id": "devotion-constellation71",
+   "name": "Spear of the Heavens",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Chaos 7, Primordial 20",
+   "gives": "None",
+   "power": "Spear of the Heavens"
+  },
+  {
+   "id": "devotion-constellation74",
+   "name": "Tree of Life",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Order 7, Primordial 20",
+   "gives": "None",
+   "power": "Healing Rain"
+  },
+  {
+   "id": "devotion-constellation97",
+   "name": "Ultos, Shepherd of Storms",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Chaos 6, Eldritch 10, Primordial 10",
+   "gives": "None",
+   "power": "Hand of Ultos"
+  },
+  {
+   "id": "devotion-constellation72",
+   "name": "Ulzuin's Torch",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Chaos 8, Eldritch 15",
+   "gives": "None",
+   "power": "Meteor Shower"
+  },
+  {
+   "id": "devotion-constellation78",
+   "name": "Unknown Soldier",
+   "tier": "Tier 3",
+   "stars": 7,
+   "requires": "Ascendant 15, Order 8",
+   "gives": "None",
+   "power": "Living Shadow"
+  },
+  {
+   "id": "devotion-constellation99",
+   "name": "Vire, the Stone Matron",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Ascendant 12, Primordial 18",
+   "gives": "None",
+   "power": "Fist of Vire"
+  },
+  {
+   "id": "devotion-constellation110",
+   "name": "Yugol, the Insatiable Night",
+   "tier": "Tier 3",
+   "stars": 6,
+   "requires": "Chaos 7, Eldritch 20",
+   "gives": "None",
+   "power": "Black Blood of Yugol"
+  }
+ ]
+}

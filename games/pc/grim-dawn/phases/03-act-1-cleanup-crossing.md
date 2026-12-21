@@ -22,7 +22,7 @@ Done when: both quests are in your log.
 
 ::area[Burial Hill and the Aquifer]{ends="you head into Lower Crossing"}
 
-:::step{#03-act-1-cleanup-crossing-shrines kind=collect priority=recommended est=8m at="Burial Hill and under the prison"}
+:::step{#03-act-1-cleanup-crossing-shrines kind=collect priority=recommended est=8m at="Burial Hill and under the prison" learn="hb:04-devotion"}
 ### Restore the Burial Cave and Aquifer shrines
 Skip either one you already restored.
 

@@ -32,7 +32,7 @@ Done when: the Asterkarn Valley riftgate is active.
 
 ::area[Asterkarn Valley]{ends="you head north-east to Fort Ikon"}
 
-:::step{#17-act-4-fort-ikon-valley-shrine kind=collect priority=recommended est=10m at="North-west of the Asterkarn Valley riftgate"}
+:::step{#17-act-4-fort-ikon-valley-shrine kind=collect priority=recommended est=10m at="North-west of the Asterkarn Valley riftgate" learn="hb:04-devotion"}
 ### Restore the Asterkarn Valley shrine and find the note
 1. From the **Asterkarn Valley** riftgate, follow the valley wall north-west to a ring of standing stones with a **devotion shrine**.
 2. Restore it with a **Cracked Lodestone** on Normal, or an **Amber** on Elite and Ultimate. If you don't hold one, note it for a later visit.
@@ -41,7 +41,7 @@ Done when: the Asterkarn Valley riftgate is active.
 Done when: the shrine is restored (or noted for later) and you've picked up the note.
 :::
 
-::::step{#17-act-4-fort-ikon-bysmiel kind=boss priority=recommended est=25m at="Back on the Asterkarn Road" requires="16-hidden-path-solael"}
+::::step{#17-act-4-fort-ikon-bysmiel kind=boss priority=recommended est=25m at="Back on the Asterkarn Road" requires="16-hidden-path-solael" affects="18-act-4-plains-temple" ifSkipped="The Temple of the Three stays sealed on this difficulty until you come back for Bysmiel's runestone." learn="hb:07-damage-and-resistances"}
 ### Defeat the Guardian of Bysmiel
 **Prep:** you hold the Runestones of Dreeg and Solael. **Lightning** resistance matters most, then cold and chaos. Health potions full.
 
@@ -80,7 +80,7 @@ Done when: you hold the Runestone of Bysmiel.
 Done when: Betrayal at Fort Ikon, Precious Resources and The Aetherial Witch are in your log.
 :::
 
-::::step{#17-act-4-fort-ikon-witch kind=story priority=recommended est=10m at="Fort Ikon Prison, just west of the camp"}
+::::step{#17-act-4-fort-ikon-witch kind=story priority=recommended est=10m at="Fort Ikon Prison, just west of the camp" learn="hb:09-factions"}
 ### Deal with Anasteria
 Go to the **Fort Ikon Prison** just west of the main camp and talk to **Anasteria**. What you do here decides the Outcast faction for this difficulty.
 
@@ -101,7 +101,7 @@ Done when: you've sided with Anasteria and hold Power of our Enemies (Normal, El
 
 :::step{#17-act-4-fort-ikon-power kind=story priority=optional est=3m at="Fort Ikon Prison" when="pass:normal | pass:elite"}
 ### Hand Anasteria her three materials
-**Power of our Enemies** wants one **Ancient Heart**, one **Blood of Ch'thon** and one **Tainted Brain Matter**. Hearts drop mostly from beast heroes and stronger, blood from Ch'thonic monsters, brains from human ones.
+**Power of our Enemies** wants one **[Ancient Heart](db:items/item-craft-ancientheart)**, one **[Blood of Ch'thon](db:items/item-craft-bloodchthon)** and one **[Tainted Brain Matter](db:items/item-craft-taintedbrain)**. Hearts drop mostly from beast heroes and stronger, blood from Ch'thonic monsters, brains from human ones.
 
 1. If you hold all three, give them to **Anasteria** now. She gives **Wrath of the Beast**.
 2. If you don't, keep going and hand them in when you're next at the prison. Keep a second Ancient Heart too: two more things in Act 4 need one.
@@ -145,10 +145,10 @@ Done when: Commander Lucius is dead.
 
 ::area[Fort Ikon after the Armory]{ends="you take the riftgate to the Asterkarn Valley"}
 
-::::step{#17-act-4-fort-ikon-report kind=story priority=required est=5m at="Back in the fort"}
+::::step{#17-act-4-fort-ikon-report kind=story priority=required est=5m at="Back in the fort" learn="hb:09-factions"}
 ### Report to Creed and deliver the supplies
 1. Talk to **Inquisitor Creed**: **Betrayal at Fort Ikon** completes and **The Necropolis** starts.
-2. Hand the supplies to **Weapons Master Edric** for the Black Legion. The quest gives **1 inventory bag** either way, plus 500 reputation to whoever gets the supplies and minus 250 to the other.
+2. Hand the supplies to **Weapons Master Edric** for the [Black Legion](db:factions/faction-blacklegion). The quest gives **1 inventory bag** either way, plus 500 reputation to whoever gets the supplies and minus 250 to the other.
 3. The guide gives them to Edric, because the Black Legion's quest needs Honored. If you're closer to a Homestead tier, you can take them to Homestead instead.
 
 :::variant{when="pass:ultimate"}
@@ -158,7 +158,7 @@ Done when: Commander Lucius is dead.
 Done when: The Necropolis is in your log and Precious Resources is complete.
 ::::
 
-::area[Tomb of Archon Barthollem]{ends="you leave the tomb"}
+::area[The Archon's tomb]{ends="you leave the tomb"}
 
 ::::step{#17-act-4-fort-ikon-malkadarr kind=boss priority=recommended est=15m at="The tomb's last room" when="pick:kymon"}
 ### Defeat :spoiler[Malkadarr] for the Sacred Ashes
@@ -224,7 +224,7 @@ Done when: you hold the ashes.
 :::step{#17-act-4-fort-ikon-damned kind=collect priority=recommended est=15m at="Lost Tomb of the Damned, deeper in the tomb"}
 ### Restore the Tomb of the Damned shrine
 1. Go on from the Archon's tomb into the **Lost Tomb of the Damned**.
-2. Restore its **devotion shrine**: an **Ancient Heart** on Normal; an Ancient Heart and a **Blood of Ch'thon** on Elite; on Ultimate, those two plus a **Tainted Brain Matter**. If you're short, note it for a later visit.
+2. Restore its **devotion shrine**: an **[Ancient Heart](db:items/item-craft-ancientheart)** on Normal; an Ancient Heart and a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)** on Elite; on Ultimate, those two plus a **[Tainted Brain Matter](db:items/item-craft-taintedbrain)**. If you're short, note it for a later visit.
 3. **Nacrathan, the Timeless**, a named boss, guards this tomb. He's optional.
 
 Done when: the shrine is restored, or you've noted what's missing.
@@ -236,7 +236,7 @@ Done when: the shrine is restored, or you've noted what's missing.
 ### Hand the ashes to Father Kymon
 1. Take the **Sorrow's Bastion** riftgate. Cross the bridge to the east and go north to **Kymon's Sanctuary**.
 2. Give the ashes to **Father Kymon**: **The Sacred Ashes** completes.
-3. If you're **Respected** with Kymon's Chosen, he offers **Braving the Void**: take it. If not, take it on a later visit.
+3. If you're **Respected** with [Kymon's Chosen](db:factions/faction-kymonchosen), he offers **Braving the Void**: take it. If not, take it on a later visit.
 
 Done when: The Sacred Ashes is complete.
 :::

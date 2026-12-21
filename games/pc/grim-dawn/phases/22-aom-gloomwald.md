@@ -46,7 +46,7 @@ Done when: the barrier is broken and you're in the Gloomwald.
 Done when: Lost Father asks you to return to Amala, or you didn't take it.
 :::
 
-:::step{#22-aom-gloomwald-shrine kind=collect priority=recommended est=15m at="North-east of the Gloomwald riftgate"}
+:::step{#22-aom-gloomwald-shrine kind=collect priority=recommended est=15m at="North-east of the Gloomwald riftgate" learn="hb:04-devotion"}
 ### Restore the Gloomwald shrine and clear the Decrepit Cellar
 1. North-east of the **Gloomwald** riftgate are the doors of the **Decrepit Cellar**. The **devotion shrine** stands just north of them: restore it by killing the monsters it summons.
 2. Go down into the **Decrepit Cellar** and kill **Avris Marrowill**, its boss.
@@ -73,7 +73,7 @@ Done when: Nane's Stash is open.
 Done when: the Overgrown Cellar is cleared, or you've skipped it.
 :::
 
-::::step{#22-aom-gloomwald-carraxus kind=boss priority=required est=15m at="The Den of Carraxus, far north of the Gloomwald"}
+::::step{#22-aom-gloomwald-carraxus kind=boss priority=required est=15m at="The Den of Carraxus, far north of the Gloomwald" learn="hb:07-damage-and-resistances"}
 ### Kill :spoiler[Carraxus Foul] for its heart
 **Prep:** **poison and acid** resistance matters most, then physical (armour) and pierce. It shrugs off lightning (80% resistance) and resists cold and pierce.
 
@@ -104,12 +104,12 @@ Done when: you hold Carraxus's Heart.
 
 ::area[Coven's Refuge]{ends="you leave the refuge for Ugdenbog"}
 
-:::step{#22-aom-gloomwald-coven kind=story priority=required est=10m at="The Coven's Refuge, past the Gloomwald"}
+:::step{#22-aom-gloomwald-coven kind=story priority=required est=10m at="The Coven's Refuge, past the Gloomwald" learn="hb:09-factions"}
 ### Bring the heart to Garradia
 **Prep:** Carraxus's Heart and **Ulgrim's Keepsake**. If the quest log still asks for the keepsake, take the **Fort Ikon** riftgate and get it from Creed first.
 
 1. Follow the road on from the Gloomwald to the **Coven's Refuge**, on the edge of Ugdenbog, and touch its riftgate.
-2. Give the heart and the keepsake to **Garradia**: **Desperate Measures** completes. From now on you earn reputation with the **Coven of Ugdenbog**.
+2. Give the heart and the keepsake to **Garradia**: **Desperate Measures** completes. From now on you earn reputation with the **[Coven of Ugdenbog](db:factions/faction-coven)**.
 3. Garradia gives **A Witch's Bargain**: she needs the Ugdenbog Fetish, which is in Barrowholm.
 4. If you freed **Rallia** in the Blood Grove in Act 3, she's here: talk to her to finish **A Familiar Witch**.
 5. Take any Coven quests offered: **Future Sisters** from **Guardian Syndia**, and **The Coven's Walls** and **Pruning the Weeds** from Garradia. Their targets are all in Ugdenbog, done in the next phase. **Matron Malostria** offers more as your Coven standing rises.
@@ -144,7 +144,7 @@ Barrowholm and northern Ugdenbog start at level 66 on Ultimate.
 Done when: the Barrowholm riftgate is active and you're standing by **Scorv Egdenor**.
 ::::
 
-::::step{#22-aom-gloomwald-scorv kind=choice choice=barrowholm priority=required est=10m at="Scorv Egdenor, in Barrowholm"}
+::::step{#22-aom-gloomwald-scorv kind=choice choice=barrowholm priority=required est=10m at="Scorv Egdenor, in Barrowholm" learn="hb:09-factions,hb:13-superbosses"}
 ### Befriend or fight Barrowholm
 Talk to **Scorv Egdenor**; he starts **A Jewel in the Mud**. He holds the Ugdenbog Fetish, and the conversation lets you side with the village or attack it. Each side has its own achievement, so to get both, take the other side on a later difficulty.
 
@@ -162,7 +162,7 @@ If you fought Barrowholm on an earlier difficulty, Scorv first offers to put the
 :::
 
 :::variant{when="pick:barrowholm-hostile"}
-1. Pick the option that refuses him and attacks. Scorv becomes **Scorv, Servant of Ravager**: a wraith with vitality attacks, a blood tether that makes you bleed, and a strike that slows you by 40%. He dodges often and resists vitality and cold.
+1. Pick the option that refuses him and attacks: he becomes **Scorv, Servant of Ravager**. Bring vitality and bleeding resistance.
 2. Kill him and take his **cellar key**. The cellars come at the start of the next phase.
 :::
 

@@ -22,7 +22,7 @@ The game is played with the controller layout chosen in [setup](step:00-setup-co
 5. **Upgrade gear** with components, augments and crafting ([Crafting](hb:06-crafting)).
 6. **Beat the campaign** on Normal, then again on Elite and Ultimate, then the endgame modes ([Endgame modes](hb:12-endgame-modes)).
 
-The game saves on its own when you leave to the main menu; there are no save slots ([Death, saves and the stash](hb:10-death-and-saves)).
+The game saves on its own as you play and when you leave to the main menu; there are no save slots ([Death, saves and the stash](hb:10-death-and-saves)).
 
 ## Difficulty
 

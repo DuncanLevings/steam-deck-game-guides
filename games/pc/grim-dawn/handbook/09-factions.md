@@ -29,20 +29,20 @@ What each vendor sells at each tier is a fixed list, and it restocks every 15 to
 
 - **Quests** for the faction.
 - **Bounties** from its bounty table, from Respected. Killing a bounty's hero gives extra.
-- **Killing the faction's enemies.** For example, the Rovers gain from undead kills, Homestead and the Coven from beasts, and Barrowholm from Chthonians.
+- **Killing the faction's enemies.** For example, the [Rovers](db:factions/faction-rovers) gain from undead kills, [Homestead](db:factions/faction-homestead) and the Coven from beasts, and [Barrowholm](db:factions/faction-wendigo) from Chthonians.
 - A **Writ** (Honored) raises the reputation you earn, for the character who uses it.
 - A **Mandate** (Revered) raises it more and can be moved to another character through the shared stash.
 - Only one Mandate per faction can be active at a time. A **Warrant** works the same way for infamy.
 
-Two factions work differently. The **Kurn** gain reputation mostly from their story quests. The **Noktukari** gain it only from their elder's repeatable tasks: +375 for 200 kills of one faction, +1,500 for a full key-dungeon clear and +750 for 8 bosses ([Noktukari tasks](step:44-noktukari-tasks)).
+Two factions work differently. The **[Kurn](db:factions/faction-kurn)** gain reputation mostly from their story quests. The **[Noktukari](db:factions/faction-avian)** gain it only from their elder's repeatable tasks: +375 for 200 kills of one faction, +1,500 for a full key-dungeon clear and +750 for 8 bosses ([Noktukari tasks](step:44-noktukari-tasks)).
 
 **The fifteen friendly factions:**
 
-- Devil's Crossing, the Rovers, Homestead and the Black Legion;
-- the Coven of Ugdenbog and the Malmouth Resistance;
+- [Devil's Crossing](db:factions/faction-devilscrossing), the Rovers, Homestead and the [Black Legion](db:factions/faction-blacklegion);
+- the [Coven of Ugdenbog](db:factions/faction-coven) and the [Malmouth Resistance](db:factions/faction-malmouth);
 - the cults of Bysmiel, Dreeg and Solael;
 - the Kurn and the Noktukari;
-- four that depend on your choices: Kymon's Chosen, the Order of Death's Vigil, the Outcast and Barrowholm.
+- four that depend on your choices: [Kymon's Chosen](db:factions/faction-kymonchosen), the [Order of Death's Vigil](db:factions/faction-orderdeathsvigil), the [Outcast](db:factions/faction-exile) and Barrowholm.
 
 **Choices that turn a faction hostile:**
 
@@ -79,7 +79,7 @@ Several factions sell a Mysterious Card at Honored, which goes to one of the mod
 - **Buy the Writ the moment you reach Honored**, then the Mandate at Revered. Keep spare Mandates in the shared stash for later characters.
 - **Reach Revered with your first Act 3 side before switching sides** on a later difficulty, and with Barrowholm before you fight it ([Raise Barrowholm first](step:34-pass-wrap-up-barrowholm@normal)).
 - **Pick the hostile side with Nemeses in mind.** Each hostile choice adds Nemeses that count toward the kill achievements ([Hunt a Nemesis](step:34-pass-wrap-up-nemesis@elite)).
-- **Count toward the big achievements.** Nine Revered factions give one achievement, twelve another. The Noktukari make a good twelfth because their tasks also pay Ashes of Awakening ([Raise the Noktukari to Revered](step:44-noktukari-revered)).
+- **Count toward the big achievements.** Nine Revered factions give one achievement, twelve another. The Noktukari make a good twelfth because their tasks also pay [Ashes of Awakening](db:items/item-craft-awakeningashes) ([Raise the Noktukari to Revered](step:44-noktukari-revered)).
 - **Nemesis hunting:** stay in one hostile faction's areas and kill its bosses and heroes first. Check the faction list's hostile side to see how close it is to Nemesis.
 
 ## Common mistakes

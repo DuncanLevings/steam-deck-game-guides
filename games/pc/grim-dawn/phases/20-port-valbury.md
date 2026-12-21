@@ -12,7 +12,7 @@ Port Valbury is a sealed challenge dungeon off the Conflagration: once you're th
 
 ::area[Fort Ikon]{ends="you take a riftgate out of Fort Ikon"}
 
-:::step{#20-port-valbury-fort-ikon kind=story priority=required est=5m at="Before you leave the fort"}
+:::step{#20-port-valbury-fort-ikon kind=story priority=required est=5m at="Before you leave the fort" missable="Lost Father is lost once you first leave Fort Ikon without talking to Amala"}
 ### Take the Malmouth quests before you leave
 Do this before taking any riftgate: **Amala** only waits in Fort Ikon until you first leave it.
 
@@ -22,7 +22,7 @@ Do this before taking any riftgate: **Amala** only waits in Fort Ikon until you 
 Done when: Desperate Measures and Lost Father are both in your log.
 :::
 
-:::step{#20-port-valbury-revenge-take kind=story priority=optional est=3m at="Fort Ikon Prison" when="pass:normal | pass:elite"}
+:::step{#20-port-valbury-revenge-take kind=story priority=optional est=3m at="Fort Ikon Prison" when="pass:normal | pass:elite" learn="hb:09-factions"}
 ### Take The Outcast's Revenge from Anasteria
 1. Go to **Anasteria** in the **Fort Ikon Prison**, west of the main camp.
 2. If you're **Honored** with the Outcast (10,000 reputation) and finished Black Heart of the Void, she offers **The Outcast's Revenge**: take it. Its target, **Archivist Thelon**, is inside Port Valbury.
@@ -31,12 +31,12 @@ Done when: Desperate Measures and Lost Father are both in your log.
 Done when: The Outcast's Revenge is in your log, or Anasteria doesn't offer it yet.
 :::
 
-:::step{#20-port-valbury-supplies kind=prep priority=recommended est=10m at="Homestead"}
+:::step{#20-port-valbury-supplies kind=prep priority=recommended est=10m at="Homestead" learn="hb:11-secrets"}
 ### Craft the Dynamite and the Skeleton Key
-Port Valbury needs **3 Dynamite** to reach and **1 Skeleton Key** to enter. Each is used up.
+Port Valbury needs **3 Dynamite** to reach and **1 [Skeleton Key](db:items/item-craft-skeletonkey)** to enter. Each is used up.
 
 1. Take the riftgate to **Homestead**. Ask **Valdrick**, the Legion smith, for Dynamite: each craft makes 3, from an **Aether Shard**, a **Searing Ember**, a **Scavenged Plating** and 5,000 Iron Bits.
-2. Craft a **Skeleton Key** at any blacksmith with the recipe from the Steps of Torment: a **Blood of Ch'thon**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits.
+2. Craft a **Skeleton Key** at any blacksmith with the recipe from the Steps of Torment: a **[Blood of Ch'thon](db:items/item-craft-bloodchthon)**, a **Corpse Dust**, an **Ectoplasm** and 10,000 Iron Bits.
 3. Fill your health potions.
 
 Done when: you hold 3 Dynamite and a Skeleton Key.
@@ -55,7 +55,7 @@ Done when: you're in the Port Valbury Outskirts.
 
 ::area[Port Valbury Outskirts]{ends="you open the Port Valbury Gates"}
 
-::::step{#20-port-valbury-outskirts kind=collect priority=recommended est=20m at="From the rift"}
+::::step{#20-port-valbury-outskirts kind=collect priority=recommended est=20m at="From the rift" learn="hb:04-devotion"}
 ### Clear the Outskirts
 **Prep:** aether resistance first, then cold. The Outskirts hold only Aetherials and Aether corruptions.
 
@@ -73,7 +73,7 @@ Port Valbury's monsters start at level 75 on Ultimate, and each level of the cit
 Done when: the shrine is restored and you've reached the Herald of the Stars in front of the city gates.
 ::::
 
-::::step{#20-port-valbury-herald kind=boss priority=recommended est=15m at="In front of the city gates"}
+::::step{#20-port-valbury-herald kind=boss priority=recommended est=15m at="In front of the city gates" learn="hb:07-damage-and-resistances"}
 ### Destroy :spoiler[the Herald of the Stars]
 **Prep:** aether and cold resistance. It shrugs off aether and lightning damage (75% resistance), so other damage types work far better. Kill it in the same session as you open the gates: the gates only accept the key while it's dead this session.
 
@@ -97,9 +97,9 @@ Done when: the shrine is restored and you've reached the Herald of the Stars in 
 Done when: the Herald of the Stars is destroyed.
 ::::
 
-:::step{#20-port-valbury-gates kind=story priority=recommended est=3m at="The city gates"}
+:::step{#20-port-valbury-gates kind=story priority=recommended est=3m at="The city gates" learn="hb:11-secrets"}
 ### Open the Port Valbury Gates
-From here on there's **no riftgate and no Personal Rift**. The only ways out are killing the last boss (a shortcut opens) or dying. The gates take your Skeleton Key once per session and stay open only briefly.
+From here on there's **no riftgate and no Personal Rift**. The only ways out are killing the last boss (a shortcut opens) or dying. The gates take your [Skeleton Key](db:items/item-craft-skeletonkey) once per session and stay open only briefly.
 
 1. Fill your health potions and spend any skill or devotion points first.
 2. Use the **Port Valbury Gates** with the Skeleton Key in your bags, and go straight through.

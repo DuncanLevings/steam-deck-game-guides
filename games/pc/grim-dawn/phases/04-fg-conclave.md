@@ -25,7 +25,7 @@ Done when: you've arrived in the desert.
 
 ::area[Arrival in the Korvan Basin]{ends="you reach the Conclave of the Three"}
 
-:::step{#04-fg-conclave-urn kind=collect priority=optional est=5m at="Between the portal and the first riftgate" verify="The sources say a hidden side path leaves the road before the first riftgate, but not exactly where it starts."}
+:::step{#04-fg-conclave-urn kind=collect priority=optional est=5m at="Between the portal and the first riftgate" verify="The sources say a hidden side path leaves the road before the first riftgate, but not exactly where it starts. To be confirmed while playing."}
 ### Search the hidden side path for the bonus urn
 A hidden side path branches off the road between where the portal drops you and the first riftgate. An urn at its end holds a piece of bonus gear whose level requirement depends on the difficulty.
 
@@ -65,9 +65,9 @@ On Ultimate the trial enemies start around level 30, and your resistances are at
 Done when: Loyalty to the Three is in your quest log.
 ::::
 
-:::step{#04-fg-conclave-pledge kind=choice choice=cult priority=required est=5m at="The three cult leaders' tents"}
+:::step{#04-fg-conclave-pledge kind=choice choice=cult priority=required est=5m at="The three cult leaders' tents" learn="hb:09-factions"}
 ### Pledge to one of the three cults
-Talk to the leader of the cult you choose: **Byscilla, Matron of Rifts** (Cult of Bysmiel), **Draellus, Oracle of Dreeg** (Cult of Dreeg) or **Sagon, Vicar of Solael** (Cult of Solael). You only need to speak to the one you pick. The choice is permanent for this difficulty; on the next difficulty you choose again.
+Talk to the leader of the cult you choose: **Byscilla, Matron of Rifts** ([Cult of Bysmiel](db:factions/faction-bysmiel)), **Draellus, Oracle of Dreeg** ([Cult of Dreeg](db:factions/faction-dreeg)) or **Sagon, Vicar of Solael** ([Cult of Solael](db:factions/faction-solael)). You only need to speak to the one you pick. The choice is permanent for this difficulty; on the next difficulty you choose again.
 
 - **Bysmiel:** gather blood from animated watchers in the Temple of Osyr, kill a beast in the Eldritch Realm through a portal in camp, then perform a summoning in the Temple of Ateph. The shortest and easiest of the three branches.
 - **Dreeg:** hunt three groups of eldritch creatures spread over the Temple of Osyr, the Korvan Sands and the Cairan Docks, kill a rebel seer in the Sunbane Oasis, then a creature inside a vision rift at the forward camp. The slowest branch, because the targets are spread out.
@@ -120,12 +120,11 @@ Done when: Worthy of Merit is complete.
 :::step{#04-fg-conclave-plateau kind=story priority=required est=10m at="North of the Conclave"}
 ### Cross the Korvan Plateau
 1. Leave the Conclave heading north into the **Korvan Plateau** and touch its riftgate.
-2. Carry on north toward the **Temple of Osyr**.
 
 Done when: the Korvan Plateau riftgate is active.
 :::
 
-:::step{#04-fg-conclave-plateau-stash kind=collect priority=recommended est=5m at="On the plateau" verify="The sources list an Exalted Stash on the Korvan Plateau but don't say where on the plateau it is."}
+:::step{#04-fg-conclave-plateau-stash kind=collect priority=recommended est=5m at="On the plateau" verify="The sources list an Exalted Stash on the Korvan Plateau but don't say where on the plateau it is. To be confirmed while playing."}
 ### Open the Korvan Plateau's Exalted Stash
 One-shot chests like this always hold an epic item and open once per character per difficulty, and they count toward the chest achievements.
 
@@ -145,7 +144,7 @@ Done when: the stash is open, or you've moved on after a short search.
 Done when: the riftgate is active and the aspirants have gone home.
 :::
 
-::::step{#04-fg-conclave-hidden-refuge kind=collect priority=recommended est=8m at="North of the Osyr riftgate" learn="hb:04-devotion" verify="The sources say the Hidden Refuge is a hidden area north of the Osyr riftgate that looks unreachable on the map, but not how you get in."}
+::::step{#04-fg-conclave-hidden-refuge kind=collect priority=recommended est=8m at="North of the Osyr riftgate" learn="hb:04-devotion" verify="The sources say the Hidden Refuge is a hidden area north of the Osyr riftgate that looks unreachable on the map, but not how you get in. To be confirmed while playing."}
 ### Restore the shrine in the Hidden Refuge
 1. Go north from the **Temple of Osyr** riftgate and look for the way into the **Hidden Refuge**, a hidden area marked by a devotion shrine icon on the map.
 2. Restore its **devotion shrine**.
@@ -186,7 +185,7 @@ The dungeon is just past the riftgate.
 Done when: the shrine is restored and your cult's task in the dungeon is done.
 ::::
 
-::::step{#04-fg-conclave-eye-of-ekur kind=boss priority=required est=15m at="The bottom of the dungeon" when="pick:solael"}
+::::step{#04-fg-conclave-eye-of-ekur kind=boss priority=required est=15m at="The bottom of the dungeon" when="pick:solael" learn="hb:07-damage-and-resistances"}
 ### Defeat :spoiler[Ramzul, High Priest of Osyr] and take the Eye
 **Prep:** cold resistance first, then lightning; anything that resists freeze helps. Health potions full and the dungeon's shrine restored. This boss is far stronger than anything else this early and can kill some characters in a few hits, especially on higher difficulties.
 
