@@ -4,6 +4,7 @@ Status: complete (owner answers 2026-12-18). Next: Stage 2 research.
 
 - **Edition / version / DLC:** Steam, all expansions and DLC (owner, 2026-12-18). Exact patch: see research/intake/game.md
 - **Mods planned:** **Grimarillion** as the main setup, plus quality-of-life tools and other content mods compatible with it (owner, 2026-12-18). Compatibility shortlist: research/intake/mods.md. Open: whether Steam achievements unlock in Grimarillion (first in-game test).
+  - Add-ons alongside Grimarillion (owner, 2026-12-20): **GD Stash** (item-creation feature never used) and a **community Steam Input layout** for the Deck, chosen in setup research. Not chosen: Grim UI theme, GrimTex. The new ASI plugin mods (Nov–Dec 2026) are left out entirely; don't recheck them (owner, 2026-12-20). Only add-ons outside the game's data can stack with Grimarillion (Custom Game loads one mod); see research/intake/mods.md → Extended Nexus survey.
 - **Already tested on the Steam Deck?:** no (agent researches compatibility)
 - **Difficulty:** Normal with Veteran on, then Elite, then Ultimate (repeated passes), then Ascendant (level 100, Fangs of Asterkarn) as endgame phases (owner, 2026-12-18)
 - **Permadeath policy:** n/a (softcore only; Hardcore never played)
@@ -15,6 +16,7 @@ Status: complete (owner answers 2026-12-18). Next: Stage 2 research.
   - Difficulty passes in the route: normal (Veteran), elite, ultimate; Ascendant after
   - Per-character options: fast route for second characters (main quests and bosses only) (owner, 2026-12-18)
   - Account-wide coverage (counts once per game): achievements and blueprints; everything else per character (owner, 2026-12-18)
+  - Drang'Gal Fortress (Fangs roguelike) is missing in Grimarillion v98: its achievements GDX350-353 are excluded, gap accepted, no vanilla character (owner, 2026-12-20; research/data.md §4)
   - Hardcore character mode: not supported (owner never plays it)
 - **Grind types to de-prioritise:** none (owner, 2026-12-18)
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)

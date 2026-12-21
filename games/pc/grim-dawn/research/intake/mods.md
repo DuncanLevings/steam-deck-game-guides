@@ -173,3 +173,139 @@ Crate forum search "grimarillion achievements" (https://forums.crateentertainmen
 - Thread "Please make Hardcore mode more rewarding" (Jun 2019): one player guesses Grimarillion would interfere with achievements. A guess, outweighed by the direct report above.
 
 Working position: achievements generally unlock in Grimarillion; each achievement tied to content Grimarillion changes (Shattered Realm first) needs checking in its files and in play. To confirm while playing: the first boss-kill achievement unlocks in Grimarillion on 1.3.1.x.
+
+## Extended Nexus survey (built-in browser, 2026-12-20)
+
+Method: every Grim Dawn mod on Nexus updated in the last ~5 months (sorted by last update, pages 1–6, 120 mods), plus the 40 most-endorsed of all time. Counts are endorsements / downloads as shown on the listing on 2026-12-20. One page load showed a Cloudflare check; it was not interacted with and cleared on the next load. Owner bar (2026-12-20): only well-received mods, not ones with a handful of downloads; working threshold here: about 50+ endorsements or several thousand downloads, or a long track record.
+
+**Key constraint.** Custom Game loads one mod at a time. Mods that change game data (`.arz`/`.arc` in a mod folder) can't run alongside Grimarillion unless someone merges them. What can stack with Grimarillion: external tools, DLL/ASI plugins that hook the game, ReShade presets, and base-resource texture replacements (to confirm per mod).
+
+### Well-received and current (updated since Fangs of Asterkarn, 2026-07-23)
+
+| Mod | Nexus id | E / DL | Type | Stacks with Grimarillion? | Note |
+|---|---|---|---|---|---|
+| GD Stash | 2 | 6.9k / 270k | external stash tool | yes (supports mod stashes) | item-creation feature excluded by policy |
+| Dawn of Masteries | 82 | 3.2k / 171k | overhaul (alternative) | no, replaces it | 2.0 beta, Nov 2026 |
+| Grimarillion | 79 | 1.7k / 74k | overhaul (chosen) | — | v98 for 1.3.1.2 |
+| Item Assistant | 43 | 1k / 31k | external stash tool (hooks the game) | per its docs, to confirm | last regular build May 2026 |
+| GrimTex | 141 | 872 / 82k | texture remaster | likely (base textures), to confirm | 75 GB; Deck storage and performance cost |
+| Grim UI | 77 | 666 / 30k | UI theme (data) | via its Grimarillion version only | Grimarillion theme last stated for v91 |
+| Pet Patch | 120 | 343 / 11k | data: makes temporary pets permanent | no | power increase; conflicts with max-difficulty intent |
+| Lightweight levelling speed-up | 111 | 237 / 7.2k | data: faster levelling | no | lowers difficulty |
+| Path of Grim Dawn 2026 | 154 | 174 / 9.8k | overhaul (alternative) | no | PoE-style density/speed, updated for 1.3 |
+| Rebirth | 127 | 160 / 6.6k | data: pet AI fix, more sockets, rebalance | no | |
+| Loot Ascension | 280 | 110 / 7k | data: loot overhaul | no | lowers grind |
+| Grindless | 255 | 110 / 7.1k | data: casual QoL | no | lowers difficulty |
+| Full Map Reveal - All DLCs | 250 | 65 / 4.3k | map files | unknown | removes exploration; conflicts with 100% exploration achievements? to check |
+| AutoCast Mod | 214 | 60 / 3.3k | data: auto-recast buffs | no | fits the low-APM wish, but data mod |
+| PointBoost | 258 | 60 / 2.6k | data: 2x XP/points | no | lowers difficulty |
+| Sparker mastery | 101 | 75 / 1.5k | data: one new mastery | no | already in Dawn of Masteries |
+| Priest mastery | 159 | 54 / 2.2k | data: one new mastery | no | FoA support; in Dawn of Masteries |
+| DeathGrimDawn overhaul | 270/294 | 50+29 / 3.9k | overhaul (alternative) | no | |
+| Grim Dawn Save Editor | 282 | 50 / 4.1k | save editor | — | excluded: save editing |
+
+### Too new to judge (Nov–Dec 2026, few downloads)
+
+A plugin scene built on an ASI loader appeared in Nov–Dec 2026, mostly by one author (CanisDirusXL): Grim Dawn Mod Loader Plugin, Grim Loot Filter, Custom Enemy Scaling, Configurable Damage Numbers, Player Progression, Extra Rift Gates (ASI), True Heavenly Strength (DoM and Grimarillion), You Are Never Safe. Also Unlimited Autopathing (Marschie), Grim Dawn Automap (Khundiann), GrimCompare item comparison, GrimDLSS (NVIDIA only; not the Deck). Plugins like these could stack with Grimarillion, but each has 0–7 endorsements and under ~250 downloads. Revisit later; don't recommend now.
+
+### Old but highly endorsed (likely broken on 1.3 unless updated)
+
+Smash N Grab (4.8k, 2 yrs), FasterLoot (10 yrs), PXD, Cataclysm, Grim Dawn Reborn, Apocalypse, Diablo 3 Classes (7 months; inside Grimarillion), GrimCam (6 yrs), Grim Quest (inside Grimarillion), Nydiamar (standalone campaign, 2 yrs), Larger Cursors, Legendary drop sound. Most are data mods that couldn't stack with Grimarillion anyway.
+
+### Excluded by project policy
+
+Save editors and item spawners (Grim Dawn Save Editor, GDCompanion's item spawner, character save-file packs), and GD Stash's item-creation feature. Not policy exclusions but against the max-difficulty goal: "cheat Adventure" and the Aetherforge marketplace (buy any set item or blueprint).
+
+## Extended mod and tool survey, non-Nexus sources (2026-12-20)
+
+About 33 fetches/searches: Crate forum category listings (Utilities and Resources pp.1-2, Modding - Projects pp.1-3), individual threads, SteamInputDB, web searches. "Last activity" below is the forum listing's last-post date, not a release date, so a bump is not proof of a 1.3 build. Nexus was left to the main agent. Reddit and Steam Community returned no usable hits (search operator `site:reddit.com` did not filter; no Steam Community mod or Deck-layout guide found). ProtonDB's page came back empty. Mod Compat column: DATA = changes game database/files (merge or Custom Game issue); EXT = external program; HOOK = DLL injected into the game process; TEXT = drops text/settings files only.
+
+Policy key: OK = pure QoL; EXCL = creates items/progress, edits saves or binaries (out by project policy); GREY = automation or unclear.
+
+### A. Companion/QoL mods and visual resources
+
+| Name | Type | What it does | Last seen / 1.3 support | Touches | Grimarillion | Deck/Proton | Policy |
+|---|---|---|---|---|---|---|---|
+| Grim UI X-Mod 3.05 plus themes (Burrwitch 1.21, Malmouth 1.12) | UI | Reworked UI and inventory, auto-sort, optional themes. Themes are plain settings files. X-Mod needs FoA. | X-Mod 12 Oct 2026; page tagged compatible with 1.3.1.2 [M1] | Themes: TEXT (Settings folder). X-Mod: DATA, runs as its own Custom Game or replaces database.arz | Theme layer: yes via "Grimarillion UI 1.04" support pack, but built for v91 (Aug 2024), v98 unverified. X-Mod: it is a separate Custom Game, so it cannot be stacked unless merged. | X-Mod lists 1080p as the minimum, a mismatch for the 1280x800 Deck. Not checked in 1.3 scalable UI. | OK |
+| Grimarillion Item Color Coding file | UI | Community item colouring (older) | Unconfirmed for v98 | TEXT | Built for it | Unknown | OK |
+| Grim Raynbow (Rainbow Filter) | Loot/UI | Recolours item names, affixes, damage types, adds mastery names to skills. Generated on a website for a chosen game version, dropped into `settings/text_en`. Remove by deleting the file. | Thread bumped 8 Dec 2026; prebuilt files for 1.3.0.0 mentioned. Needs regenerating per patch. [M2] | TEXT, no process access | Author says it works in any game mode incl. Custom Games; text overrides may clash with Grimarillion's own text files (untested). One user ran the generator under Proton on a Deck. | Works under Proton per that report. | OK |
+| gdse | Loot/UI | Lightweight automated alternative to Raynbow | Aug 2026, 11 replies | TEXT | Unknown | Unknown | OK |
+| GrimLoot | Audio/visual | Loot beams (VFX v2.0) and drop sounds (SFX v1.2) by rarity | Aug 2026 bump; thread says SFX only works with Grim Internals or inside specific mods | DATA (needs merge) | Unknown | n/a | OK; limited use |
+| GrimFX | Visual | Reworked visual effects resource | Not dated | DATA | Unknown | n/a | OK |
+| Pale Dawn | Visual | Texture pack, optional camera (closer, locked pitch), Act 1 re-lighting. Lighting needs the whole Levels.arc replaced. Also on ModDB. | 21 Sep 2026 [M3] | DATA (arc replacement) | Probably conflicts if Grimarillion ships its own Levels/world arc (reasoned, unverified) | Heavy textures cost Deck performance (reasoned) | OK |
+| GrimTex | Visual | Full remaster of vanilla textures | Forum last 2024; Nexus page per main agent updated recently | DATA | Texture-only, likely safe (reasoned) | Memory cost on Deck | OK |
+| Aetherial ReShade, Larger Cursors, PlayStation Button Prompts | Visual / UI | From the 2025 roundup, unchecked | Unknown | ReShade is a post-process DLL; others DATA/TEXT | Unknown | ReShade under Proton is fiddly | OK |
+| GD clear fonts / London Gothic font pack | UI | Cleaner or sharper fonts | Aug 2026, 218 replies | TEXT/DATA (font files) | Unknown | May help small-screen readability (reasoned) | OK |
+| Grim Dawn Unique Tab | Collection UI | Adds a tab using the Crafting Materials stash page, one slot per unique and relic; collection stored in a JSONL file outside the saves | 1.2.1.1; says 1.3.0.8/1.3.1.0 compatible (12 Sep 2026) [M4] | HOOK: needs Ultimate ASI Loader (`dinput8.dll` in `x64/`) plus an `.asi` | Author notes support for database mods and separate journals for custom games; Grimarillion not named. Note Grimarillion's Stasher already changes the stash. Written largely with AI (author says so). | No Linux report; a Deck crash was mentioned and mitigated in v1.1. dinput8 override via launch option likely needed (reasoned). | OK (tracking only) |
+| True Heavenly Strength for DoM and Grimarillion | Content tweak | Fixes the Heavenly Strength skill behaviour | Uploaded 8 Dec 2026 (per a search snippet, Nexus) | HOOK (ASI plugin) | Built for it | Same ASI caveat | OK but niche |
+| Smash N Grab | Content | Higher epic/legendary drops, more skill points, XP boost option | Nexus page last updated for 1.2; forum last 26 Jul 2026; no 1.3 or Grimarillion statement found | DATA | Unknown; do not stack on Grimarillion (Custom Game) | n/a | Cheat-adjacent loot boost, not needed |
+| Faster Leveling ("Lightweight Mod for Speeding Up the Leveling Process") | Content / XP | Speeds levelling; Lightweight and Non Lightweight builds; Patch 6 adds an item-recycling default skill. | Opening post updated 27 Feb 2025; thread last post 9 Dec 2026. Needs a merge script for overhauls; no current Dawn of Masteries patch reported; non-lightweight merge up to 35 min. [M5] | DATA | Not stated; merge-only, high effort | n/a | OK (difficulty-neutral XP) |
+| Tris "The Wonderful GrimDawn Experience" | Pack | Bundles Faster Leveling, Grim UI/X-Mod, wings, huge stash, loot orbs, boss respawn, harder monsters; "Tris-Original" is cosmetics and UI only | Updated 28 Aug 2026, built for 1.3.0.8, needs all 3 DLC [M6] | DATA, own Custom Game | Not compatible as-is (it is a separate pack); Grimarillion unmentioned | n/a | Stat/loot boosts, not needed |
+| Expanded Stash, Super large Caravan, New Caravan and Inventory, Big Caravan v5.3 (1.3.1.1) | QoL | Bigger stash or inventory | Big Caravan 5 Sep 2026 for 1.3.1.1; Expanded Stash 27 Jul 2026 | DATA | Redundant: Grimarillion ships Stasher; vanilla 1.3 has a stash overhaul | n/a | OK; skip |
+| Bounties Unlocked, Grim Harvest (boss/crowd multiplier, boss respawn), Increased Champion Spawns, Crank It Up (+50% speed), Sunder removed, MI Removal | Gameplay tweaks | Assorted balance/pace changes | 2024 to Aug 2026 | DATA | Each changes game rules, not for 100% route parity | n/a | Skip |
+| Hairstylist, wings (Inarius), cosmetics | Cosmetic | Barber NPC, wings | 2025-2026 | DATA | Grimarillion already bundles Hairstyles | n/a | OK; optional |
+
+### B. Content and overhaul mods seen in the Modding - Projects listing (recent activity)
+- Grim Dawn Reborn 3.0 Fix 3 for GD 1.3.1.1 (last post 2 Dec 2026, 335 replies): full overhaul, own Custom Game, not stackable with Grimarillion. [M7]
+- Warhammer 40,000 Global Conversion (17 Dec 2026, 129 replies), TQ ReDawn v1.3.0 Act 4 (11 Nov), D2 Classes aka Noble Paladin (17 Oct), Darkest Dawn Reborn (13 Dec), ComboMod (10 Nov, 1,800 replies), Nydiamar (16 Jul, 767 replies), Grim Quest (14 Sep), Priest Mastery v0.6, The Sparker, Better Mutators, DeathGrimDawn overhaul, Grimmier (Aug 2026), 8-Player Support, BenoBalance. Grim Quest, Sparker, Priest, Zenith already ride inside Grimarillion or Dawn of Masteries.
+- Shattered Affixes V2.20 (1 Dec 2026): already bundled by Grimarillion. A thread titled "Modding is dying" (23 Oct 2026) shows the community's worry, but the lists above show many 2026 updates.
+
+### C. External and injected tools
+
+| Name | Type | What it does | Last seen / 1.3 support | Mechanism | Grimarillion | Deck/Proton | Policy |
+|---|---|---|---|---|---|---|---|
+| Grim Dawn Item Assistant (IA) | Storage | Item DB across characters, search, filters, backup | Forum 15 Nov 2026; needs .NET 10 and a re-parse after each GD patch. Nothing stated about 1.3.1 or mods. [M8] | HOOK (two game functions; no memory-address reading per author) | Not stated | A forum guide exists for Linux via protontricks, but the author says it did not fully work (could not run IA and GD together). Treat as not Deck-ready. | OK |
+| GD Stash 1.9.0d | Storage | External infinite stash, transfer, collection tracking | 18 Dec 2026; 1.3.0.0 save format support | EXT (Java, edits stash files) | Modded stash support exists (from earlier notes); item creation feature excluded | Java app, Desktop Mode only | OK except item creation |
+| GD MultiStash | Storage | Alternative stash tool | 8 Aug 2026, 189 replies | EXT | Unknown | Unknown | Check for dupe risk before use |
+| DPYes (stable "1.3" 18p.7z) | DPS meter and utilities | Damage dealt/taken, pet DPS, game speed, teleports, auto loot, hide items | Dec 2026 bump; built against Steam GD 1.3; no FoA statement; modded-crucible build not updated for 1.3 [M9] | HOOK (winmm.dll proxy) | Not mentioned | Reports: launch option `WINEDLLOVERRIDES="winmm=n,b" %command%`, MSVC runtime via protontricks, Proton 7.0-6 helped a memory leak. Predates the 1.3 "Compatibility Mode" launch option and 1.3.0.x launch errors. | DPS meter OK. Game speed, teleports, auto loot are cheat-like, so use the meter only |
+| Grim Dawn Combat Analyzer | DPS meter | Per-source damage attribution, fight and death recap | 16 Oct 2026; own window, drops game FPS when focused (user report) [M10] | EXT or HOOK, not stated | Unknown | Window focus issue is worse on a single-screen Deck | OK |
+| GrimDps | DPS display | Custom combat info display, damage before death | 30 Sep 2026 | Unknown | Unknown | Unknown | OK |
+| GDAutocaster | Input automation | AutoHotkey-style macro: autocast by hold or toggle, combos, auto camera, hide ground items | Thread active (4 Dec 2026, 814 replies) [M11] | EXT, injects key presses; Windows-oriented | Game-agnostic input | Not applicable on the Deck; Steam Input (turbo or hold-to-repeat) does the same job without a tool | GREY: input automation. For the owner's "not button spam" goal, prefer build choice and Steam Input. |
+| Grim Raynbow generator | see A | | | | | | |
+| Core Switcher | Performance | Forces the game onto all CPU cores (Windows affinity) | 31 Oct 2026; mixed results reported | EXT, Windows | n/a | Not applicable to Linux | Skip |
+| Jitter removal guide ("4 easy bytes") | Binary patch | Hex-patches Game.dll so every roll is identical | 14 Jan 2026 bump; author notes it changes existing items | Edits game binary | n/a | Would need a patched binary under Proton and break after each update | EXCL |
+| GD Console Unlocker | Cheat | Reset bosses, teleport out of stuck spots | 10 Jul 2026 | Unknown | n/a | n/a | EXCL for cheating; the stuck-warp use is not needed |
+| GD save file editor, GD Defiler, gd-edit, GDCnvQstEditor, Tester+ save file | Save editing | Edit characters, items, quests | Active Dec 2026 | EXT | n/a | n/a | EXCL |
+| Grim Internals | Overlay suite | Loot, filters, teleports, speed | v1.107 for 1.1.9.7; thread bumped 21 Oct 2026 but titled "v1.1.9.8 only" | HOOK | Dead for 1.3; Japanese wiki says incompatible with 1.2+ | Dead | Dead |
+| Grim Dawn Item Assistant on macOS (CrossOver) | n/a | | 21 Oct 2026 | | | Not relevant | |
+
+### D. Planning, data and tracking (browser-side, no game access)
+
+| Name | What it does | State |
+|---|---|---|
+| GrimTools Build Calculator, Item DB (2 Oct 2026), Monster DB, Checklist (19 Nov 2026), Interactive World Map | Web planners built from game data. Checklist covers shrines etc. (per forum, derived from game files). Mod support covers only RoT, D3 Classes and GD League seasons (last updates 2022); Grimarillion and Dawn of Masteries are not supported [M12] | Active; FoA content coverage not checked |
+| Grim Build Loader | Turns a grimtools link into a character file (.gdc) | 27 Oct 2026. Creates a character with chosen points, so it is a progress shortcut. EXCL |
+| Grim Pet Calc, GD Damage Calculator / Character Editor, Iron Bits Appraiser, GD Seed Finder, Resistance Optimizer, Component Calculator, Devotion Picker, DBR Compare, gddb, gd-cli, GDViewer | Calculators and viewers for builds and items | Dec 2026 to Aug 2026. The Damage Calculator also edits characters, so only the calculator half is acceptable |
+| Grim Search, Search Assistant for Grim Tools, Riftgate Companion, GD Holy Grail Tracker (html), gd-quest-compass, Map custom marker tool | Search, riftgate list, unique-collection tracker, quest pointer, map markers | Aug to Oct 2026. Several are external viewers that would help a Deck user only if run in the Deck browser; none tested on Grimarillion |
+
+### E. Steam Deck input
+- SteamInputDB lists 1,321 Grim Dawn layouts. Two are Deck-specific: "Sensible Deck Layout" (about 6 years old, about 58.5% rating, 88 votes, designed for the Deck) and "Steam Deck Fixed" (9 months, right trackpad as mouse, L4/L5 and R4/R5 cover action slots 7 to 0). Also an "Official Configuration for Grim Dawn (v1.3+ REV2)" for the Steam Controller. [M13]
+- The game switches to a simplified UI when it sees gamepad input (multiple hotbars dropped), which is why community layouts emulate keyboard and mouse. An earlier report says the official layout failed on a Deck and a community one worked. In 1.3 the controller UI was extended (more glyphs); recheck on the Deck.
+
+### F. Notes
+1. **Hard rule for Grimarillion**: any mod that ships its own database or Levels/Text arcs is a separate Custom Game and cannot be stacked. Only TEXT-type drop-ins (themes, Raynbow files, fonts), HOOK plugins and external tools can run beside it without merging. Merge tools exist (Mod Merger, GD-DPS) but reports are mixed: the Mod Merger thread has crash and class-erasure reports; GD-DPS (Data Patching System, a regex DBR patcher that can merge mods into the base game and rebuild databases, 20-60 GB working space) lists Dawn of Masteries support but nothing about Grimarillion or 1.3 [M14].
+2. **1.3 launcher change**: the 1.3.0.x hotfixes caused "Grim Dawn requires Steam" on Linux. Reported fixes: Proton 11.x, Proton-GE 11+, or the "Play Grim Dawn (x64) - Compatibility Mode (SteamOS/Linux)" launch option added in 1.3.0.3 (per a forum answer, not verified in the notes). Proton 9 and 10.32-10.34 failed for several users. Any tool that proxies `winmm.dll`/`dinput8.dll` in `x64/` (DPYes, Unique Tab) must be retested against that launch path. [M15]
+3. **Worth considering for the guide** (current, Grimarillion-safe by mechanism): Grim UI theme files, Grim Raynbow text file, a font pack, SteamInputDB layout, GrimTools web pages for the vanilla items and map. Optional with risk: Unique Tab (needs ASI loader, no Deck report), DPYes meter. Not worth it: Grim Internals (dead), Item Assistant (Deck unproven), Core Switcher, GDAutocaster on Deck, anything in the EXCL rows.
+4. **Superseded by 1.3**: stash overhaul covers Stasher/Expanded Stash style mods for vanilla; scalable UI covers some Grim UI motives and Larger Cursors; in-game roll-range tooltips reduce the need for Seed Finder style tools.
+5. **Unverified items**: v98 compatibility of every add-on above, achievements while using each, and whether text-override files collide with Grimarillion's own `text_en` content. Add to the in-game test list.
+
+### Blocked / unreachable
+- Reddit and Steam Community: no usable results (search tool did not honour the site filter). ProtonDB app page: empty fetch. Forum search pages need JavaScript. Nexus and Fandom left out by brief. "Grim Dawn Rust Rewrite" thread (19 Dec 2026, Modding - Projects) was not found by search, so its purpose is unknown. Modding - Projects page 3 and the other "Mod -" sub-categories were not listed (the /categories page returned only top-level categories).
+
+### Sources
+- M1 Grim UI: https://forums.crateentertainment.com/t/rel-grim-ui/86207
+- M2 Grim Raynbow: https://forums.crateentertainment.com/t/tool-grim-raynbow-aka-rainbow-filter/42765
+- M3 Pale Dawn: https://forums.crateentertainment.com/t/mod-pale-dawn-a-re-light-re-texture-qol-mod/159033
+- M4 Unique Tab: https://forums.crateentertainment.com/t/mod-grim-dawn-unique-tab/159847
+- M5 Faster Leveling: https://forums.crateentertainment.com/t/lightweight-mod-for-speeding-up-the-leveling-process/108690
+- M6 Tris pack: https://forums.crateentertainment.com/t/mod-the-wonderful-grimdawn-experience-many-mod-list-50-wing-cosmetics-huge-stash-faster-leveling-faction-reworks-more-loots-improve-hud-harder-content/159232
+- M7 Crate category listings: https://forums.crateentertainment.com/c/grimdawn/utilities-and-resources/29 and https://forums.crateentertainment.com/c/grimdawn/modding-projects/32 (pages 0 to 2)
+- M8 Item Assistant: https://forums.crateentertainment.com/t/tool-grim-dawn-item-assistant/30491 ; Linux guide: https://forums.crateentertainment.com/t/guide-grim-dawn-item-assistant-on-linux/150469
+- M9 DPYes: https://forums.crateentertainment.com/t/tool-dpyes-player-pet-dps-meter-misc-util/133378
+- M10 Combat Analyzer: https://forums.crateentertainment.com/t/tool-grim-dawn-combat-analyzer-dps-meter-with-per-source-damage-attribution-death-recap/158340
+- M11 GDAutocaster: https://forums.crateentertainment.com/t/tool-gdautocaster-play-builds-with-ease-autocasting-of-skills-combos-autohiding-of-items-centered-seal-and-more-for-all-games/95616
+- M12 Grim Tools mod support: https://forums.crateentertainment.com/t/grim-tools-mod-support/112107
+- M13 SteamInputDB: https://www.steaminputdb.com/app/219990
+- M14 Mod Merger and GD-DPS: https://forums.crateentertainment.com/t/tool-mod-merger/105435 ; https://forums.crateentertainment.com/t/mod-gd-dps-the-grim-dawn-data-patching-system/105227
+- M15 Linux launch fix thread: https://forums.crateentertainment.com/t/cannot-launch-the-game-after-v1-3-0-1-hotfix-on-linux/156421
+- Also: GrimLoot https://forums.crateentertainment.com/t/ressource-grimloot-collection-of-loot-vfx-and-sfx/93757 ; jitter guide https://forums.crateentertainment.com/t/guide-removing-jitter-from-grim-dawn-in-4-easy-bytes/41485 ; Core Switcher https://forums.crateentertainment.com/t/tool-core-switcher-force-gd-to-use-all-cores-equally/100875
