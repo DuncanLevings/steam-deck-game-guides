@@ -75,9 +75,9 @@ Add one entry per stable source ID:
 - Capture status: raw (body text of each page, tables as pipe rows, via urllib; the site rate-limits, so pages were fetched 10 s apart)
 - Capture path: source-notes/raw/W001-wikiwikijp-*.md
 - Capture completeness / missing material: per-quest tables (giver/turn-in, objective, location, notes), rift lists, main/side/faction/secret quests per act. Images and the comment sections aren't kept. Factions, Shattered Realm and Crucible pages not captured yet.
-- Reviewed sections: Act 7 opening (FG main quest start) spot-read for format only; full map-by-map review not started
+- Reviewed sections: all quest pages Act 1-8 and the four secret-quest pages, read in full into stages.md (2026-12-21). Journals 1-5/EX (lore notes), Achievements and MapName captured but used only for names
 - Shared origins / independence: independent community text; checks itself against the game's Japanese localisation
-- Original research files and claim IDs: none yet (stages.md to come)
+- Original research files and claim IDs: stages.md, ST-1-01 … ST-8-49, ST-S-*
 - Evidence locators: page file + heading (## per section)
 - Next action: full act-by-act review into stages.md
 
@@ -87,15 +87,41 @@ Add one entry per stable source ID:
 - Author / underlying source: Fandom community wiki, marked as the official wiki; independent of W001
 - Game edition, platform and patch: not stated per page; check each quest page's revision date when read
 - Accessed: 2026-12-21
-- Capture status: partial (the Quests index read in the built-in browser; quest pages not captured)
-- Capture path: none yet
-- Capture completeness / missing material: every individual quest page
-- Reviewed sections: Quests index table of contents (Acts 1-6 visible; expansions further down)
+- Capture status: quest index and all 185 quest pages it links (info-box fields only), saved as source-notes/raw/W002-fandom-quests-index.md and W002-fandom-quest-infoboxes.md (2026-12-21). No Fangs of Asterkarn quest pages. Read page by page in the built-in browser.
+- Capture path: source-notes/raw/W002-fandom-quests-index.md, W002-fandom-quest-infoboxes.md
+- Capture completeness / missing material: info boxes only (giver, location, type, prerequisites, unlocks, rewards); page walkthrough text and notes not kept. No FoA pages.
+- Reviewed sections: all 185 quest info boxes, compared with stages.md (2026-12-21)
 - Shared origins / independence: independent of W001
-- Original research files and claim IDs: none yet
+- Original research files and claim IDs: stages.md → Cross-checks → Against W002
 - Evidence locators: quest page title + section
 - Access note: the web reader got HTTP 402 on this site earlier; the built-in browser reads it. A direct API request was blocked by auto mode (2026-12-21), so read it only page by page in the built-in browser.
-- Next action: read the quest pages act by act in the built-in browser during the stages.md pass; save each act's notes to source-notes/raw/W002-fandom-act<N>.md
+- Next action: none for quests; reopen a single page in the browser only when a step needs its walkthrough text
+
+### W003 — Namu wiki (Korean): Fangs of Asterkarn quests
+
+- URL: https://namu.wiki/w/Grim%20Dawn/%ED%80%98%EC%8A%A4%ED%8A%B8 (section 5)
+- Type: community wiki, quest list with giver, objective, reputation and notes per quest
+- Version: page edited 2026-10-13; covers Fangs of Asterkarn
+- Capture status: section 5 digested in my own English, source-notes/raw/W003-namuwiki-foa-quests.md (2026-12-21); other sections not used
+- Reviewed sections: Fangs of Asterkarn main and side quests, Noctukari
+- Shared origins / independence: independent of W001 and W002
+- Original research files and claim IDs: stages.md → Cross-checks → FoA second walkthrough
+- Evidence locators: quest name within section 5
+- Access note: reads in the built-in browser
+- Next action: none
+
+### S004 — Steam community achievements page
+
+- URL: https://steamcommunity.com/stats/219990/achievements
+- Author / underlying source: Valve / Steam (the platform's achievement list)
+- Game edition, platform and patch: Steam, current (read 2026-12-21)
+- Accessed: 2026-12-21, built-in browser
+- Capture status: titles and descriptions matched to D001's game text; no private capture beyond the comparison in research/achievements.md
+- Capture completeness / missing material: per-set counts and hidden entries read; global unlock percentages not kept
+- Reviewed sections: all five sets
+- Shared origins / independence: platform list; independent of walkthroughs
+- Original research files and claim IDs: achievements.md, coverage.json
+- Evidence locators: set filter + title
 
 ### S001 — GrimTools checklist (game-data derived)
 
@@ -104,11 +130,11 @@ Add one entry per stable source ID:
 - Game edition, platform and patch: 1.3.1.2 (shown on the page), base game plus all three expansions; Grimarillion not covered
 - Accessed: 2026-12-21
 - Capture status: raw for shrines (all three difficulties), one-shot chests (Normal), important quests (all three difficulties); not captured: lore notes (313), blueprints (677), Elite/Ultimate chest pages
-- Capture path: source-notes/raw/S001-grimtools-*.md
-- Capture completeness / missing material: see capture status. Map positions are on GrimTools' world map, not captured.
-- Reviewed sections: shrines (all), important quests (all)
+- Capture path: source-notes/raw/S001-grimtools-*.md (map area levels: S001-grimtools-map-area-levels.md, from https://www.grimtools.com/map/ page data, 2026-12-21)
+- Capture completeness / missing material: see capture status. Map area level ranges captured (357 area labels, 13 without a region); other map positions not captured.
+- Reviewed sections: shrines (all), important quests (all), map area levels (all)
 - Shared origins / independence: derived from the same game files as D001, so it doesn't count as independent of the game data; it adds the decoded map positions D001 lacks
-- Original research files and claim IDs: data.md §7 (quest points), build-notes/ghol-acid-ritualist.md (quest points, devotion timing)
+- Original research files and claim IDs: data.md §7 (quest points), build-notes/ghol-acid-ritualist.md (quest points, devotion timing), stages.md "Enemy levels" tables
 - Evidence locators: checklist page + act heading
 - Next action: capture lore notes if an achievement or the route needs them
 
@@ -117,9 +143,9 @@ Add one entry per stable source ID:
 - URL: https://www.grimdawn.com/guide/
 - Author / underlying source: Crate Entertainment
 - Game edition, platform and patch: mixed; some pages are pre-release or outdated (registry note)
-- Accessed: not yet in this pack
-- Capture status: not captured
-- Next action: read the difficulty, faction, devotion and expansion pages in the systems.md sweep
+- Accessed: 2026-12-21 (systems sweep)
+- Capture status: not captured; pages read: factions, devotion, crafting, relics, components, hunt for loot, service NPCs, ascendant mode, shattered realm, crucible, game difficulties, character basics, exploration, about/fangs-of-asterkarn
+- Evidence: source-notes/systems/*.md (paraphrased notes with URLs); used in systems.md
 
 ### S003 — Crate forum: New Player Knowledge Compendium
 
@@ -130,10 +156,27 @@ Add one entry per stable source ID:
 - Capture status: not captured (link list checked: build compendiums, ForgottenKane's survival guides, Dalia's and AoM secret-quest threads)
 - Next action: use the two secret-quest threads as cross-checks when stages.md reaches those quests
 
+### G001 — Grimarillion release thread (Crate forum)
+
+- URL: https://forums.crateentertainment.com/t/rel-grimarillion-v98-updated-for-foa/46587
+- Author: ASYLUM101 (maintainer); thread from 2018, v98 posts 2026-11-14 to 2026-11-17, last post read 2026-12-04 (#4434)
+- Accessed: 2026-12-21, built-in browser
+- Reviewed: post #1 (description, credits, Grimmest note), #4404 (v98 changelog), #4408, #4420, #4419-4434 (known bugs)
+- Capture status: not captured (paraphrase in data.md §8)
+- Also checked: Nexus mods/79 (description and logs tabs; no changelog, points to this thread)
+
+### SYS — systems sweep sources (2026-12-21)
+
+- Private notes: source-notes/systems/factions.md (SYS-F), progression-crafting.md (SYS-P), endgame-modes.md (SYS-E); each lists every URL with its date.
+- Main dedicated sources: Crate patch notes 1.2.1.3 (2024-12-17), 1.3.0.0 (2026-07-22), 1.3.1.2 (2026-11-16), 1.3.2.0 playtest changelog (2026-12-16); Grim Misadventure 153 (cults, 2018), 196 (Kurn, 2025), 204 (Drang'Gal, 2026); Crate faction guide 90788 (2019-2021); allthings.how respec and Ashes of Awakening (2026); Whisper of the House soul echoes (2026).
+- Blocked, not worked around: exophase.com (403); Fandom and steamhunters not fetched by script.
+
 ### Rejected as core sources (2026-12-21)
 
 - ludo.guide Grim Dawn walkthrough: base-game Acts I-IV only, about 10 minutes of reading per act, pages filed under unrelated headings.
 - Gamepressure Grim Dawn guide: last updated May 2016, base game only.
-- Whisper of the House and allthings.how: Fangs of Asterkarn main quests only; possible spot cross-checks for Act 8 (W001 numbering).
+- Whisper of the House (two FoA quest walkthroughs) and allthings.how (FoA main quests only): too thin; Namu wiki (W003) used instead.
+- Miraheze Grim Dawn wiki: FoA quest names only, no quest pages yet.
+- Official guide (grimdawn.com/guide): expansion overview, no quest walkthrough.
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.

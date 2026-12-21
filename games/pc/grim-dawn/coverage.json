@@ -1,4 +1,1469 @@
 {
-  "achievements": [],
+  "achievements": [
+    {
+      "id": "base-001",
+      "name": "Monster Slayer",
+      "desc": "25 hero (star) kills",
+      "steps": []
+    },
+    {
+      "id": "base-002",
+      "name": "Heroic Slayer",
+      "desc": "100 hero (star) kills",
+      "steps": []
+    },
+    {
+      "id": "base-003",
+      "name": "Legendary Slayer",
+      "desc": "1,000 hero (star) kills",
+      "steps": []
+    },
+    {
+      "id": "base-004",
+      "name": "Nemesis",
+      "desc": "Kill a Nemesis on Elite or Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-005",
+      "name": "Unstoppable",
+      "desc": "6 Nemesis kills on Elite or Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-006",
+      "name": "Cleansing the World",
+      "desc": "25,000 total kills",
+      "steps": []
+    },
+    {
+      "id": "base-007",
+      "name": "A Wake of Carnage",
+      "desc": "50,000 total kills",
+      "steps": []
+    },
+    {
+      "id": "base-008",
+      "name": "An Ocean of Blood",
+      "desc": "100,000 total kills",
+      "steps": []
+    },
+    {
+      "id": "base-009",
+      "name": "Friends in the Apocalypse",
+      "desc": "Revered with any faction",
+      "steps": []
+    },
+    {
+      "id": "base-010",
+      "name": "Paragon of Cairn",
+      "desc": "Revered with 6 factions",
+      "steps": []
+    },
+    {
+      "id": "base-011",
+      "name": "Servant of Empyrion",
+      "desc": "Revered with Kymon's Chosen",
+      "steps": []
+    },
+    {
+      "id": "base-012",
+      "name": "Follower of Uroboruuk",
+      "desc": "Revered with Order of Death's Vigil",
+      "steps": []
+    },
+    {
+      "id": "base-013",
+      "name": "The End to Depravity",
+      "desc": "Kill Salazar (Depraved Sanctuary)",
+      "steps": []
+    },
+    {
+      "id": "base-014",
+      "name": "Shattering the Blade of Ch'thon",
+      "desc": "Kill Salazar (Depraved Sanctuary) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-015",
+      "name": "The Executioner Executed",
+      "desc": "Kill Alkamos (Steps of Torment)",
+      "steps": []
+    },
+    {
+      "id": "base-016",
+      "name": "The End of Torment",
+      "desc": "Kill Alkamos (Steps of Torment) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-017",
+      "name": "Immortal Executioner",
+      "desc": "Kill Alkamos (Steps of Torment) in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "base-018",
+      "name": "Delivering Justice",
+      "desc": "Kill Warden Krieg (Hidden Laboratory)",
+      "steps": []
+    },
+    {
+      "id": "base-019",
+      "name": "An Old Threat",
+      "desc": "Kill Darius Cronley",
+      "steps": []
+    },
+    {
+      "id": "base-020",
+      "name": "Blood for Blood",
+      "desc": "Kill Karroz",
+      "steps": []
+    },
+    {
+      "id": "base-021",
+      "name": "The Bane of Cairn",
+      "desc": "Kill the Loghorrean",
+      "steps": []
+    },
+    {
+      "id": "base-022",
+      "name": "Cleansing the Conflagration",
+      "desc": "Kill the Herald of Flame (Conflagration)",
+      "steps": []
+    },
+    {
+      "id": "base-023",
+      "name": "Not Afraid of a Little Fire",
+      "desc": "Kill the Herald of Flame (Conflagration) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-024",
+      "name": "Gutting Gutworm",
+      "desc": "Kill Gutworm (Smuggler's Basin)",
+      "steps": []
+    },
+    {
+      "id": "base-025",
+      "name": "You've Got Guts",
+      "desc": "Kill Gutworm (Smuggler's Basin) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-026",
+      "name": "Tinkering is Her Speciality",
+      "desc": "Rescue Darlet (Burrwitch)",
+      "steps": []
+    },
+    {
+      "id": "base-027",
+      "name": "By the Malleum Menhir",
+      "desc": "Recruit a blacksmith",
+      "steps": []
+    },
+    {
+      "id": "base-028",
+      "name": "No Soup for You",
+      "desc": "Rescue Ulgrim (Burrwitch Outskirts)",
+      "steps": []
+    },
+    {
+      "id": "base-029",
+      "name": "Apprentice Crafter",
+      "desc": "10 items crafted",
+      "steps": []
+    },
+    {
+      "id": "base-030",
+      "name": "Expert Crafter",
+      "desc": "100 items crafted",
+      "steps": []
+    },
+    {
+      "id": "base-031",
+      "name": "Master Crafter",
+      "desc": "1,000 items crafted",
+      "steps": []
+    },
+    {
+      "id": "base-032",
+      "name": "Relics from the Past",
+      "desc": "Craft a relic",
+      "steps": []
+    },
+    {
+      "id": "base-033",
+      "name": "Transcendent Power",
+      "desc": "Craft a Transcendent relic",
+      "steps": []
+    },
+    {
+      "id": "base-034",
+      "name": "Mythic Power",
+      "desc": "Craft a Mythical relic",
+      "steps": []
+    },
+    {
+      "id": "base-035",
+      "name": "Junior Explorer",
+      "desc": "10 one-shot chests opened",
+      "steps": []
+    },
+    {
+      "id": "base-036",
+      "name": "To the Explorer Go the Spoils",
+      "desc": "20 one-shot chests opened",
+      "steps": []
+    },
+    {
+      "id": "base-037",
+      "name": "Seeking the Stars",
+      "desc": "10 devotion shrines restored",
+      "steps": []
+    },
+    {
+      "id": "base-038",
+      "name": "True Devotion",
+      "desc": "50 devotion shrines restored",
+      "steps": []
+    },
+    {
+      "id": "base-039",
+      "name": "Survivor",
+      "desc": "Character level 10",
+      "steps": []
+    },
+    {
+      "id": "base-040",
+      "name": "Champion",
+      "desc": "Character level 35",
+      "steps": []
+    },
+    {
+      "id": "base-041",
+      "name": "Hero",
+      "desc": "Character level 50",
+      "steps": []
+    },
+    {
+      "id": "base-042",
+      "name": "Legend",
+      "desc": "Character level 85",
+      "steps": []
+    },
+    {
+      "id": "base-043",
+      "name": "Immortal Legend",
+      "desc": "Character level 85 in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "base-044",
+      "name": "Savior of Cairn",
+      "desc": "Finish the base campaign on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-045",
+      "name": "Immortal Savior",
+      "desc": "Finish the base campaign on Ultimate in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "base-046",
+      "name": "Difficult Decisions",
+      "desc": "Settle New Harbor peacefully",
+      "steps": []
+    },
+    {
+      "id": "base-047",
+      "name": "No Exceptions",
+      "desc": "Kill Anasteria",
+      "steps": []
+    },
+    {
+      "id": "base-048",
+      "name": "I Was Not Expecting You, Human",
+      "desc": "Kill Warden Krieg on Veteran before level 11",
+      "steps": []
+    },
+    {
+      "id": "base-049",
+      "name": "Securing Burrwitch",
+      "desc": "Claim the Burrwitch rift on Veteran",
+      "steps": []
+    },
+    {
+      "id": "base-050",
+      "name": "Hidden in the Flooded Passage",
+      "desc": "Find what the collapsed rocks in the Flooded Passage hide",
+      "steps": []
+    },
+    {
+      "id": "base-051",
+      "name": "Cronley's Secret",
+      "desc": "Uncover Cronley's secret",
+      "steps": []
+    },
+    {
+      "id": "base-052",
+      "name": "Hidden Wealth",
+      "desc": "Dig up the buried treasure near Homestead",
+      "steps": []
+    },
+    {
+      "id": "base-053",
+      "name": "In the Depths, He Lived Forgotten",
+      "desc": "Kill Gollus",
+      "steps": []
+    },
+    {
+      "id": "base-054",
+      "name": "The Death Room",
+      "desc": "Clear the Chamber of Souls",
+      "steps": []
+    },
+    {
+      "id": "base-055",
+      "name": "Let Me Gather My Notes",
+      "desc": "5 lore notes found",
+      "steps": []
+    },
+    {
+      "id": "base-056",
+      "name": "Note Collector",
+      "desc": "20 lore notes found",
+      "steps": []
+    },
+    {
+      "id": "base-057",
+      "name": "Lorekeeper",
+      "desc": "50 lore notes found",
+      "steps": []
+    },
+    {
+      "id": "base-058",
+      "name": "The Fields of Despair",
+      "desc": "Survive the Fields of Despair",
+      "steps": []
+    },
+    {
+      "id": "base-059",
+      "name": "Celestial Bane",
+      "desc": "Beat the Avatar of Mogdrogen",
+      "steps": []
+    },
+    {
+      "id": "base-060",
+      "name": "Shar'Zul Extinguished",
+      "desc": "Kill Shar'Zul (Bastion of Chaos)",
+      "steps": []
+    },
+    {
+      "id": "base-061",
+      "name": "The Bastion Conquered",
+      "desc": "Kill Shar'Zul (Bastion of Chaos) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-062",
+      "name": "Immortal Conqueror of Chaos",
+      "desc": "Kill Shar'Zul (Bastion of Chaos) in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "base-063",
+      "name": "The Order's Champion",
+      "desc": "Kill Archon Barthollem for the Order on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-064",
+      "name": "The Chosen of Kymon",
+      "desc": "Kill Malkadarr for Kymon's Chosen on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-065",
+      "name": "Cleansing the Immolation",
+      "desc": "Kill the Herald of Destruction (Immolation)",
+      "steps": []
+    },
+    {
+      "id": "base-066",
+      "name": "Grounding the Herald",
+      "desc": "Kill the Herald of Destruction (Immolation) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-067",
+      "name": "Defender of Cairn",
+      "desc": "Finish the base campaign",
+      "steps": []
+    },
+    {
+      "id": "base-068",
+      "name": "Champion of Cairn",
+      "desc": "Finish the base campaign on Elite",
+      "steps": []
+    },
+    {
+      "id": "base-069",
+      "name": "The Flames of Valbury",
+      "desc": "Clear the Flames of Valbury event",
+      "steps": []
+    },
+    {
+      "id": "base-070",
+      "name": "The Overlord Vanquished",
+      "desc": "Kill Overlord Van Aldritch (Port Valbury)",
+      "steps": []
+    },
+    {
+      "id": "base-071",
+      "name": "Port Valbury Avenged",
+      "desc": "Kill Overlord Van Aldritch (Port Valbury) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "base-072",
+      "name": "Immortal Vanquisher of Valbury",
+      "desc": "Kill Overlord Van Aldritch (Port Valbury) in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "aom-001",
+      "name": "The Fight Continues",
+      "desc": "Break the aetherial barrier north of Burrwitch",
+      "steps": []
+    },
+    {
+      "id": "aom-002",
+      "name": "Embrace New Friendships",
+      "desc": "Stay friendly with Barrowholm",
+      "steps": []
+    },
+    {
+      "id": "aom-003",
+      "name": "Embrace New Foes",
+      "desc": "Turn Barrowholm hostile",
+      "steps": []
+    },
+    {
+      "id": "aom-004",
+      "name": "Into the Void",
+      "desc": "Use the Altar of Rattosh",
+      "steps": []
+    },
+    {
+      "id": "aom-005",
+      "name": "It's Me, Your Friend",
+      "desc": "Talk the old friend round",
+      "steps": []
+    },
+    {
+      "id": "aom-006",
+      "name": "Friendly Brawl",
+      "desc": "Fight the old friend instead",
+      "steps": []
+    },
+    {
+      "id": "aom-007",
+      "name": "For Malmouth",
+      "desc": "Retake the Resistance base (Steelcap District)",
+      "steps": []
+    },
+    {
+      "id": "aom-008",
+      "name": "Centennial Legend",
+      "desc": "Character level 100",
+      "steps": []
+    },
+    {
+      "id": "aom-009",
+      "name": "Monomythic Centennial",
+      "desc": "Character level 100 in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "aom-010",
+      "name": "A Stab in the Dark",
+      "desc": "Kill Ekket'Zul (Void's Edge)",
+      "steps": []
+    },
+    {
+      "id": "aom-011",
+      "name": "An End to the Darkness",
+      "desc": "Kill Ekket'Zul (Void's Edge) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-012",
+      "name": "Knock Knock",
+      "desc": "Kill Bollag (Malmouth Bridge)",
+      "steps": []
+    },
+    {
+      "id": "aom-013",
+      "name": "Gate Crasher",
+      "desc": "Kill Bollag (Malmouth Bridge) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-014",
+      "name": "So Others May Grow",
+      "desc": "Kill Sylvarria (Undergrowth)",
+      "steps": []
+    },
+    {
+      "id": "aom-015",
+      "name": "Weed Killer",
+      "desc": "Kill Sylvarria (Undergrowth) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-016",
+      "name": "It's You Again!",
+      "desc": "Kill Fleshshaper Krieg (Fleshworks)",
+      "steps": []
+    },
+    {
+      "id": "aom-017",
+      "name": "Remember Me?",
+      "desc": "Kill Fleshshaper Krieg (Fleshworks) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-018",
+      "name": "No Strings on Me",
+      "desc": "Beat the Aetherial that possessed you",
+      "steps": []
+    },
+    {
+      "id": "aom-019",
+      "name": "I'm My Own Master",
+      "desc": "Beat the Aetherial that possessed you on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-020",
+      "name": "Crush the Mountain",
+      "desc": "Kill Galakros (Malmouth Sewers)",
+      "steps": []
+    },
+    {
+      "id": "aom-021",
+      "name": "Mountain Slayer",
+      "desc": "Kill Galakros (Malmouth Sewers) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-022",
+      "name": "The Scourge of Malmouth",
+      "desc": "Kill Theodin Marcell (Sanctum of Flesh)",
+      "steps": []
+    },
+    {
+      "id": "aom-023",
+      "name": "Revenge for the Fallen",
+      "desc": "Kill Theodin Marcell (Sanctum of Flesh) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-024",
+      "name": "Ravaged",
+      "desc": "Beat a manifestation of Ravager",
+      "steps": []
+    },
+    {
+      "id": "aom-025",
+      "name": "The Jewel in the Mud",
+      "desc": "Revered with Barrowholm",
+      "steps": []
+    },
+    {
+      "id": "aom-026",
+      "name": "Ugdenbog Rituals",
+      "desc": "Revered with Coven of Ugdenbog",
+      "steps": []
+    },
+    {
+      "id": "aom-027",
+      "name": "Hero of the People",
+      "desc": "Revered with Malmouth Resistance",
+      "steps": []
+    },
+    {
+      "id": "aom-028",
+      "name": "Revered Champion",
+      "desc": "Revered with 9 factions",
+      "steps": []
+    },
+    {
+      "id": "aom-029",
+      "name": "Defender of Malmouth",
+      "desc": "Finish Ashes of Malmouth",
+      "steps": []
+    },
+    {
+      "id": "aom-030",
+      "name": "Champion of Malmouth",
+      "desc": "Finish Ashes of Malmouth on Elite",
+      "steps": []
+    },
+    {
+      "id": "aom-031",
+      "name": "Savior of Malmouth",
+      "desc": "Finish Ashes of Malmouth on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-032",
+      "name": "Mass Extermination",
+      "desc": "200,000 total kills",
+      "steps": []
+    },
+    {
+      "id": "aom-033",
+      "name": "Unequaled Slayer",
+      "desc": "2,000 hero (star) kills",
+      "steps": []
+    },
+    {
+      "id": "aom-034",
+      "name": "A Mad Stash",
+      "desc": "Loot Ivonda's hidden stash",
+      "steps": []
+    },
+    {
+      "id": "aom-035",
+      "name": "Nemesis More Like MEHmesis",
+      "desc": "10 Nemesis kills on Elite or Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-036",
+      "name": "Pet Hoarder",
+      "desc": "Have 18 pets out at once",
+      "steps": []
+    },
+    {
+      "id": "aom-037",
+      "name": "Ashen Devotion",
+      "desc": "55 devotion shrines restored",
+      "steps": []
+    },
+    {
+      "id": "aom-038",
+      "name": "Exceptional Explorer",
+      "desc": "25 one-shot chests opened",
+      "steps": []
+    },
+    {
+      "id": "aom-039",
+      "name": "Loremaster",
+      "desc": "70 lore notes found",
+      "steps": []
+    },
+    {
+      "id": "aom-040",
+      "name": "Immortal Savior of Malmouth",
+      "desc": "Finish Ashes of Malmouth on Ultimate in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "aom-041",
+      "name": "Trial of Corruption",
+      "desc": "Clear the Trial of Corruption (Ancient Grove)",
+      "steps": []
+    },
+    {
+      "id": "aom-042",
+      "name": "The Wild Tamed",
+      "desc": "Kill Gargabol (Ancient Grove)",
+      "steps": []
+    },
+    {
+      "id": "aom-043",
+      "name": "Taming the Untamed",
+      "desc": "Kill Gargabol (Ancient Grove) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "aom-044",
+      "name": "Immortal Wild Tamer",
+      "desc": "Kill Gargabol (Ancient Grove) in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "aom-045",
+      "name": "The Ancient of Ugdenbog",
+      "desc": "Kill Kra'vall",
+      "steps": []
+    },
+    {
+      "id": "aom-046",
+      "name": "Slayer of Myths",
+      "desc": "Kill Kra'vall on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-201",
+      "name": "Faraway Lands",
+      "desc": "Take the Emissary's portal to Korvan",
+      "steps": []
+    },
+    {
+      "id": "fg-202",
+      "name": "Pledging Loyalty",
+      "desc": "Join one of the three Witch God cults",
+      "steps": []
+    },
+    {
+      "id": "fg-203",
+      "name": "The Master of Necromancy",
+      "desc": "Learn what became of Uroboruuk",
+      "steps": []
+    },
+    {
+      "id": "fg-204",
+      "name": "Rahn's Secrets",
+      "desc": "Uncover Rahn's secrets",
+      "steps": []
+    },
+    {
+      "id": "fg-205",
+      "name": "Byscilla's Schemes",
+      "desc": "Bind the Spawn of Ateph for Byscilla",
+      "steps": []
+    },
+    {
+      "id": "fg-206",
+      "name": "A Select Future",
+      "desc": "Resolve the Mind Reaper",
+      "steps": []
+    },
+    {
+      "id": "fg-207",
+      "name": "A Heart for Solael",
+      "desc": "Give the Heart of Onarix to Solael",
+      "steps": []
+    },
+    {
+      "id": "fg-208",
+      "name": "Juggernaut",
+      "desc": "Rush through 15 enemies in one charge",
+      "steps": []
+    },
+    {
+      "id": "fg-209",
+      "name": "The Gryphon Sovereign",
+      "desc": "Kill Azaleon (Sunward Spire)",
+      "steps": []
+    },
+    {
+      "id": "fg-210",
+      "name": "Sovereign of the Skies",
+      "desc": "Kill Azaleon (Sunward Spire) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-211",
+      "name": "Crag Hunter",
+      "desc": "Kill Grimmaw (Basalt Crags)",
+      "steps": []
+    },
+    {
+      "id": "fg-212",
+      "name": "Tracker of Hounds",
+      "desc": "Kill Grimmaw (Basalt Crags) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-213",
+      "name": "Korvan Rex",
+      "desc": "Kill the Korvan Titanovore (Korvan Sands)",
+      "steps": []
+    },
+    {
+      "id": "fg-214",
+      "name": "Jurassic Hunt",
+      "desc": "Kill the Korvan Titanovore (Korvan Sands) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-215",
+      "name": "Scion No More",
+      "desc": "Kill Kaisan",
+      "steps": []
+    },
+    {
+      "id": "fg-216",
+      "name": "Nemesis of the Scion",
+      "desc": "Kill Kaisan on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-217",
+      "name": "Killing the Messenger",
+      "desc": "Silence Okaloth",
+      "steps": []
+    },
+    {
+      "id": "fg-218",
+      "name": "End of Messages",
+      "desc": "Silence Okaloth on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-219",
+      "name": "Betrayer of Humanity",
+      "desc": "Kill Father Kymon (Tomb of the Eldritch Sun)",
+      "steps": []
+    },
+    {
+      "id": "fg-220",
+      "name": "Silencing the Prophet",
+      "desc": "Kill Father Kymon (Tomb of the Eldritch Sun) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-221",
+      "name": "Godslayer",
+      "desc": "Kill Korvaak (Throne of the Three)",
+      "steps": []
+    },
+    {
+      "id": "fg-222",
+      "name": "Forever Forgotten",
+      "desc": "Kill Korvaak (Throne of the Three) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-223",
+      "name": "Squelching the Scion",
+      "desc": "Summon and kill Callagadra",
+      "steps": []
+    },
+    {
+      "id": "fg-224",
+      "name": "Oh, the Web We Weave",
+      "desc": "Revered with Cult of Bysmiel",
+      "steps": []
+    },
+    {
+      "id": "fg-225",
+      "name": "Infinite Gaze",
+      "desc": "Revered with Cult of Dreeg",
+      "steps": []
+    },
+    {
+      "id": "fg-226",
+      "name": "Ultimate Sacrifice",
+      "desc": "Revered with Cult of Solael",
+      "steps": []
+    },
+    {
+      "id": "fg-227",
+      "name": "Exalted Champion",
+      "desc": "Revered with 12 factions",
+      "steps": []
+    },
+    {
+      "id": "fg-228",
+      "name": "Korvan Defender",
+      "desc": "Finish Forgotten Gods",
+      "steps": []
+    },
+    {
+      "id": "fg-229",
+      "name": "Korvan Champion",
+      "desc": "Finish Forgotten Gods on Elite",
+      "steps": []
+    },
+    {
+      "id": "fg-230",
+      "name": "Celestial Conqueror",
+      "desc": "Finish Forgotten Gods on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-231",
+      "name": "Immortal Celestial Conqueror",
+      "desc": "Finish Forgotten Gods on Ultimate in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "fg-232",
+      "name": "Korvan Slayer",
+      "desc": "2,500 hero (star) kills",
+      "steps": []
+    },
+    {
+      "id": "fg-233",
+      "name": "Like Sand in a Desert",
+      "desc": "250,000 total kills",
+      "steps": []
+    },
+    {
+      "id": "fg-234",
+      "name": "Korvan Devotion",
+      "desc": "60 devotion shrines restored",
+      "steps": []
+    },
+    {
+      "id": "fg-235",
+      "name": "Korvan Explorer",
+      "desc": "30 one-shot chests opened",
+      "steps": []
+    },
+    {
+      "id": "fg-236",
+      "name": "Korvan Loremaster",
+      "desc": "85 lore notes found",
+      "steps": []
+    },
+    {
+      "id": "fg-237",
+      "name": "Enter the Shattered Realm",
+      "desc": "Clear Shattered Realm shard 2",
+      "steps": []
+    },
+    {
+      "id": "fg-238",
+      "name": "Braving the Shattered Realm",
+      "desc": "Clear Shattered Realm shard 2 on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-239",
+      "name": "Shattered Explorer",
+      "desc": "Clear Shattered Realm shard 6",
+      "steps": []
+    },
+    {
+      "id": "fg-240",
+      "name": "Shattered Pathfinder",
+      "desc": "Clear Shattered Realm shard 6 on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-241",
+      "name": "Shattered Conqueror",
+      "desc": "Clear Shattered Realm shard 10",
+      "steps": []
+    },
+    {
+      "id": "fg-242",
+      "name": "Shattered Vanquisher",
+      "desc": "Clear Shattered Realm shard 10 on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-243",
+      "name": "Immortal Shattered Vanquisher",
+      "desc": "Clear Shattered Realm shard 10 on Ultimate in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "fg-244",
+      "name": "Soul Diet",
+      "desc": "50 Shattered Souls absorbed (Shattered Realm)",
+      "steps": []
+    },
+    {
+      "id": "fg-245",
+      "name": "Feast of Souls",
+      "desc": "300 Shattered Souls absorbed (Shattered Realm)",
+      "steps": []
+    },
+    {
+      "id": "fg-246",
+      "name": "Souls Supreme",
+      "desc": "8 stacks of Essence of the Shattered Realm at once",
+      "steps": []
+    },
+    {
+      "id": "fg-247",
+      "name": "Shattered Bargain",
+      "desc": "Take one Shattered Realm shrine bonus",
+      "steps": []
+    },
+    {
+      "id": "fg-248",
+      "name": "A Done Deal",
+      "desc": "Take all five Shattered Realm shrine bonuses",
+      "steps": []
+    },
+    {
+      "id": "fg-249",
+      "name": "Hungering Darkness",
+      "desc": "Survive the Hungering Darkness (Tomb of the Heretic)",
+      "steps": []
+    },
+    {
+      "id": "fg-250",
+      "name": "Banish the Night",
+      "desc": "Kill Grand Magus Morgoneth (Tomb of the Heretic)",
+      "steps": []
+    },
+    {
+      "id": "fg-251",
+      "name": "A Light in the Dark",
+      "desc": "Kill Grand Magus Morgoneth (Tomb of the Heretic) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "fg-252",
+      "name": "Immortal Light in the Dark",
+      "desc": "Kill Grand Magus Morgoneth (Tomb of the Heretic) in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "fg-253",
+      "name": "Bargain Help",
+      "desc": "Kill 5 of Riggs' associates in one run",
+      "steps": []
+    },
+    {
+      "id": "fg-254",
+      "name": "Settled Debt",
+      "desc": "Pay off your debt to Riggs",
+      "steps": []
+    },
+    {
+      "id": "fg-255",
+      "name": "The Seven Magi",
+      "desc": "Kill all seven Korvan Magi (Tomb of the Heretic)",
+      "steps": []
+    },
+    {
+      "id": "foa-301",
+      "name": "Enemies of Old",
+      "desc": "Meet the Kurn",
+      "steps": []
+    },
+    {
+      "id": "foa-302",
+      "name": "I'm on Top of the World",
+      "desc": "Reach the Roof of the World",
+      "steps": []
+    },
+    {
+      "id": "foa-303",
+      "name": "Glacial Warming",
+      "desc": "Melt a glacier barrier",
+      "steps": []
+    },
+    {
+      "id": "foa-304",
+      "name": "The Last Elder",
+      "desc": "Meet the Hranaak elder",
+      "steps": []
+    },
+    {
+      "id": "foa-305",
+      "name": "Trial by Blood",
+      "desc": "Mend Kurn ties with the dranghouls",
+      "steps": []
+    },
+    {
+      "id": "foa-306",
+      "name": "Legacy of War",
+      "desc": "Retake Bloodbound Bastion for the Kurn",
+      "steps": []
+    },
+    {
+      "id": "foa-307",
+      "name": "Final Rest",
+      "desc": "Put the fallen Kurn heroes to rest",
+      "steps": []
+    },
+    {
+      "id": "foa-308",
+      "name": "Form of the Beast",
+      "desc": "Use the Berserker's beast form",
+      "excluded": "Needs the Berserker mastery; the guide's build doesn't use it (owner decision, 2026-12-21)"
+    },
+    {
+      "id": "foa-309",
+      "name": "A Familiar Face",
+      "desc": "Resolve things with Chieftain Scorv",
+      "steps": []
+    },
+    {
+      "id": "foa-310",
+      "name": "Goodnight, Evernight",
+      "desc": "Kill Evernight",
+      "steps": []
+    },
+    {
+      "id": "foa-311",
+      "name": "Evernight, Nevermore",
+      "desc": "Kill Evernight on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-312",
+      "name": "Giantslayer",
+      "desc": "Kill both giants, Ulderthorm and Igron",
+      "steps": []
+    },
+    {
+      "id": "foa-313",
+      "name": "Toppling Giants",
+      "desc": "Kill both giants, Ulderthorm and Igron, on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-314",
+      "name": "A Great Wolf",
+      "desc": "Kill Siff Icehowl (Frostveil Highlands)",
+      "steps": []
+    },
+    {
+      "id": "foa-315",
+      "name": "Howl into the Abyss",
+      "desc": "Kill Siff Icehowl (Frostveil Highlands) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-316",
+      "name": "The Annihilator Vanquished",
+      "desc": "Banish Nyarlathon",
+      "steps": []
+    },
+    {
+      "id": "foa-317",
+      "name": "The Annihilator Annihilated",
+      "desc": "Banish Nyarlathon on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-318",
+      "name": "Blood of the Anointed",
+      "desc": "Kill Naddo the Anointed (Heart of the Void)",
+      "steps": []
+    },
+    {
+      "id": "foa-319",
+      "name": "Misguided Faith",
+      "desc": "Kill Naddo the Anointed (Heart of the Void) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-320",
+      "name": "Delaying the Inevitable",
+      "desc": "Kill Prodromus (Aurora Peaks)",
+      "steps": []
+    },
+    {
+      "id": "foa-321",
+      "name": "Forestalling the End",
+      "desc": "Kill Prodromus (Aurora Peaks) on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-322",
+      "name": "Great Beast of Legends",
+      "desc": "Cleanse Beronath (Roof of the World)",
+      "steps": []
+    },
+    {
+      "id": "foa-323",
+      "name": "Great Beast Redeemed",
+      "desc": "Cleanse Beronath on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-324",
+      "name": "Ascended Great Beast of Legends",
+      "desc": "Cleanse Beronath in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-325",
+      "name": "How Dreadful",
+      "desc": "Survive the Dread",
+      "steps": []
+    },
+    {
+      "id": "foa-326",
+      "name": "Ally of the Kurn",
+      "desc": "Revered with Kurn",
+      "steps": []
+    },
+    {
+      "id": "foa-327",
+      "name": "Scholar of the Elder Lore",
+      "desc": "Revered with Hranaak",
+      "steps": []
+    },
+    {
+      "id": "foa-328",
+      "name": "Defender of Asterkarn",
+      "desc": "Finish Fangs of Asterkarn",
+      "steps": []
+    },
+    {
+      "id": "foa-329",
+      "name": "Champion of Asterkarn",
+      "desc": "Finish Fangs of Asterkarn on Elite",
+      "steps": []
+    },
+    {
+      "id": "foa-330",
+      "name": "Savior of Asterkarn",
+      "desc": "Finish Fangs of Asterkarn on Ultimate",
+      "steps": []
+    },
+    {
+      "id": "foa-331",
+      "name": "Immortal Savior of Asterkarn",
+      "desc": "Finish Fangs of Asterkarn on Ultimate in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "foa-332",
+      "name": "Asterkarn Devotion",
+      "desc": "65 devotion shrines restored",
+      "steps": []
+    },
+    {
+      "id": "foa-333",
+      "name": "Asterkarn Explorer",
+      "desc": "40 one-shot chests opened",
+      "steps": []
+    },
+    {
+      "id": "foa-334",
+      "name": "Asterkarn Loremaster",
+      "desc": "100 lore notes found",
+      "steps": []
+    },
+    {
+      "id": "foa-335",
+      "name": "First Step to Ascension",
+      "desc": "Use the Altar of Ascension",
+      "steps": []
+    },
+    {
+      "id": "foa-336",
+      "name": "Power of Ascension",
+      "desc": "Use the Altar of Ascension with every material slot filled",
+      "steps": []
+    },
+    {
+      "id": "foa-337",
+      "name": "Test of Ascension",
+      "desc": "Kill a boss in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-338",
+      "name": "Ascendant Trials",
+      "desc": "Kill 10 bosses in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-339",
+      "name": "No Loose Ends",
+      "desc": "Kill Warden Krieg (Hidden Laboratory) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-340",
+      "name": "Ascended Savior",
+      "desc": "Kill the Loghorrean (Edge of Madness) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-341",
+      "name": "Ascended Vengeance for Malmouth",
+      "desc": "Kill Theodin Marcell (Sanctum of Flesh) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-342",
+      "name": "Ascended Godslayer",
+      "desc": "Kill Korvaak (Throne of the Three) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-343",
+      "name": "Ascended Ender of Torment",
+      "desc": "Kill Alkamos (Steps of Torment) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-344",
+      "name": "Ascended Conqueror of the Bastion",
+      "desc": "Kill Shar'Zul (Bastion of Chaos) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-345",
+      "name": "Ascended Avenger of Port Valbury",
+      "desc": "Kill Overlord Van Aldritch (Port Valbury) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-346",
+      "name": "Ascended Wild Tamer",
+      "desc": "Kill Gargabol (Ancient Grove) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-347",
+      "name": "Ascended Light in the Dark",
+      "desc": "Kill Grand Magus Morgoneth (Tomb of the Heretic) in Ascendant mode",
+      "steps": []
+    },
+    {
+      "id": "foa-348",
+      "name": "Hidden in Plain Sight",
+      "desc": "Find a hidden cache",
+      "steps": []
+    },
+    {
+      "id": "foa-349",
+      "name": "Keep it Secret, Keep it Safe",
+      "desc": "Find 10 hidden caches",
+      "steps": []
+    },
+    {
+      "id": "foa-350",
+      "name": "Slaughter Pit",
+      "desc": "Survive the Slaughter Pit (Drang'Gal Fortress)",
+      "excluded": "Drang'Gal Fortress is not released in 1.3.1.2 (1.3.2.0 playtest content) and is missing from Grimarillion v98; revisit when 1.3.2.0 ships (owner decisions, 2026-12-20 and 2026-12-21)"
+    },
+    {
+      "id": "foa-351",
+      "name": "Blood for Ch'thon",
+      "desc": "Kill Kollchok the Despoiler (Drang'Gal Fortress)",
+      "excluded": "Drang'Gal Fortress is not released in 1.3.1.2 (1.3.2.0 playtest content) and is missing from Grimarillion v98; revisit when 1.3.2.0 ships (owner decisions, 2026-12-20 and 2026-12-21)"
+    },
+    {
+      "id": "foa-352",
+      "name": "Ruiner of Worlds",
+      "desc": "Kill Kollchok the Despoiler (Drang'Gal Fortress) on Ultimate",
+      "excluded": "Drang'Gal Fortress is not released in 1.3.1.2 (1.3.2.0 playtest content) and is missing from Grimarillion v98; revisit when 1.3.2.0 ships (owner decisions, 2026-12-20 and 2026-12-21)"
+    },
+    {
+      "id": "foa-353",
+      "name": "Ascended Ruiner of Worlds",
+      "desc": "Kill Kollchok the Despoiler (Drang'Gal Fortress) in Ascendant mode",
+      "excluded": "Drang'Gal Fortress is not released in 1.3.1.2 (1.3.2.0 playtest content) and is missing from Grimarillion v98; revisit when 1.3.2.0 ships (owner decisions, 2026-12-20 and 2026-12-21)"
+    },
+    {
+      "id": "foa-354",
+      "name": "Immortal Ruiner of Worlds",
+      "desc": "Kill Kollchok the Despoiler (Drang'Gal Fortress) in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "foa-355",
+      "name": "Gauntlet of Flame",
+      "desc": "Survive the Gauntlet of Flame (Burning Depths) (in the game, not on Steam)",
+      "excluded": "Burning Depths is not released in 1.3.1.2 (in the game files, not on Steam); revisit when 1.3.2.0 ships (owner decision, 2026-12-21)"
+    },
+    {
+      "id": "foa-356",
+      "name": "Cinders of Cairn",
+      "desc": "Kill the Burning Depths boss (in the game, not on Steam)",
+      "excluded": "Burning Depths is not released in 1.3.1.2 (in the game files, not on Steam); revisit when 1.3.2.0 ships (owner decision, 2026-12-21)"
+    },
+    {
+      "id": "foa-357",
+      "name": "Blazing Fury of Cairn",
+      "desc": "Kill the Burning Depths boss on Ultimate (in the game, not on Steam)",
+      "excluded": "Burning Depths is not released in 1.3.1.2 (in the game files, not on Steam); revisit when 1.3.2.0 ships (owner decision, 2026-12-21)"
+    },
+    {
+      "id": "foa-358",
+      "name": "Blazing Fury of Cairn",
+      "desc": "Kill the Burning Depths boss in Ascendant mode (in the game, not on Steam)",
+      "excluded": "Burning Depths is not released in 1.3.1.2 (in the game files, not on Steam); revisit when 1.3.2.0 ships (owner decision, 2026-12-21)"
+    },
+    {
+      "id": "foa-359",
+      "name": "Immortal Blazing Fury of Cairn",
+      "desc": "Kill the Burning Depths boss in Hardcore",
+      "excluded": "Hardcore-only; the owner never plays Hardcore characters"
+    },
+    {
+      "id": "crucible-001",
+      "name": "Champion of the Crucible",
+      "desc": "Clear Crucible wave 150",
+      "steps": []
+    },
+    {
+      "id": "crucible-002",
+      "name": "Conqueror of the Crucible",
+      "desc": "Clear Crucible wave 150 on Challenger",
+      "steps": []
+    },
+    {
+      "id": "crucible-003",
+      "name": "Lord of the Crucible",
+      "desc": "Clear Crucible wave 150 on Gladiator",
+      "steps": []
+    },
+    {
+      "id": "crucible-004",
+      "name": "It's Over 900000!",
+      "desc": "Crucible score 900,000+",
+      "steps": []
+    },
+    {
+      "id": "crucible-005",
+      "name": "Climbing the Ladder",
+      "desc": "Crucible score 5,000,000+",
+      "steps": []
+    },
+    {
+      "id": "crucible-006",
+      "name": "Top Score",
+      "desc": "Crucible score 10,000,000+",
+      "steps": []
+    },
+    {
+      "id": "crucible-007",
+      "name": "Unstoppable Lord of the Crucible",
+      "desc": "Clear Crucible wave 150 on Gladiator with the 6th spawn point",
+      "steps": []
+    },
+    {
+      "id": "crucible-008",
+      "name": "Defensive Stance",
+      "desc": "Build a Crucible defense",
+      "steps": []
+    },
+    {
+      "id": "crucible-009",
+      "name": "Defense Overload",
+      "desc": "Build 50 Crucible defenses",
+      "steps": []
+    },
+    {
+      "id": "crucible-010",
+      "name": "Celestial Touch",
+      "desc": "Use a Celestial Blessing",
+      "steps": []
+    },
+    {
+      "id": "crucible-011",
+      "name": "Celestial Guidance",
+      "desc": "Use 25 Celestial Blessings",
+      "steps": []
+    },
+    {
+      "id": "crucible-012",
+      "name": "Celestial Intervention",
+      "desc": "Use all 4 Celestial Blessings in one Crucible run",
+      "steps": []
+    }
+  ],
   "collectibles": []
 }

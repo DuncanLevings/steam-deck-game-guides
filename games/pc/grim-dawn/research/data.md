@@ -104,9 +104,25 @@ Script: `source-notes/tools/vendors.py` → `tables/{vanilla,grim}/vendors.json`
 
 ## 7. Not decoded / not checked yet
 
-- Faction reputation thresholds and sources (stock is decoded, §6).
+- Faction reputation thresholds (**settled 2026-12-21**: `gamefactions.dbr`, systems.md §2).
 - Quest rewards of skill and attribute points (**settled 2026-12-21**, S001 GrimTools checklist "Important Quests", built from the game files): levels give 237 skill points (`playerlevels.dbr`: 3 a level to 50, 2 to 90, 1 to 100) and 99 attribute points; quests give the other 13 and 10. Normal and Elite each: Kasparov's Experiment (1 skill), A Merciful End (1 attribute), The Hidden Path (1 attribute at the third shrine, 1 skill from the Keeper). Ultimate: the same four, plus The Other You (AoM, 1 skill); The Messenger (1 attribute), Tomb of the Eldritch Sun (1 skill), and the three Shattered Realm checkpoint quests Entering (1 skill), Exploring (1 skill), Conquering (1 skill + 1 attribute) (FG); Ritual of Cleansing (1 attribute), Cleanse the Land (1 attribute), Dirge of Night (1 skill), The Dread (1 skill) (FoA). Totals: skill 2 + 2 + 9 = 13, attribute 2 + 2 + 6 = 10, matching GrimTools' 250 and 109. Whether Grimarillion changes any of these quests isn't checked; it overrides three quest scripts (above).
 - Monster resistance table validation (one plausible spot value: Ravager of Flesh 85% to everything; needs an independent check).
 - Loot-table sources of monster infrequents under Grimarillion (it moves some): run per item when writing build notes.
 - Quest files are binary (`QST2`); only strings were read. Map contents beyond the level list weren't parsed.
-- Grimarillion's own changelog: the in-game patch-notes text is a placeholder; the mod's Nexus/forum changelog is still needed for the gate.
+- Grimarillion's own changelog: **read 2026-12-21**, §8.
+
+## 8. Grimarillion v98 changelog and Grimmest (read 2026-12-21)
+
+Source G001: the Crate release thread (forums.crateentertainment.com/t/46587), read in the built-in browser: post #1 (description, edited for v98), post #4404 (v98 changelog, 2026-11-14), #4408 (database re-upload, 2026-11-14), #4420 (Nexus upload, 2026-11-17) and the last posts to #4434 (2026-12-04). The Nexus page (mods/79) has no changelog and points to the thread. The owner's Nexus copy (installed 2026-12-20) postdates the re-upload.
+
+- **Grimmest follows Veteran.** On Normal difficulty, the game's Normal setting is Grimarillion's "Grimmer" and Veteran is "Grimmest" (post #1). Grimmest's early areas before Devil's Crossing are level-capped so a new character can cope. The separate "Ungrim" download was dropped in older versions; there's no other off switch. So max difficulty (Veteran) means full Grimmest spawns, and the build author's vanilla SR/Crucible results may overstate the build here (build notes).
+- **v98 changes** (post #4404), in brief:
+  - pets' resistance bonuses were removed from many Grim Quest items, sets, affixes and pet skills, to follow vanilla's pet-resistance rework (for example, Medusa's Sash lost its pet chaos and cold resistance; our data is v98, so the build-notes comparison already uses the new values);
+  - all Diablo 3 affixes were removed to fix conflicts with Fangs of Asterkarn;
+  - several outdated devotion skills were updated;
+  - the engine file gained vanilla's pet resistance cap;
+  - Halloween content: the Lanternkin, drawn out by pumpkin soup in the Hideout (a strong "pumpkin boss" per #4422);
+  - Eternal (the Crucible-like mode): the Dread no longer breaks it, and drops fewer souls;
+  - Grim Armory scripts: fixed a quest skip from abomination enemies and a Noktukari quest that wouldn't finish.
+  - Nothing in the list touches vanilla Necromancer or Shaman skills.
+- **Known v98 bugs reported after release** (posts #4421-4434, none answered with a fix yet): the Eternal rift's Reaper of Rot can't be hit, and its "upper gods" quest can't complete; the Tempest class's Dust Devil makes enemies briefly invincible; Titan Slam works only dual-wielding; Upheaval can't be bound to devotions; Nature's Kodama needs a point in its second node. None of these affect the Ritualist.

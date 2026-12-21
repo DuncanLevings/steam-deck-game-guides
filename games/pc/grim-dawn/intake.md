@@ -17,6 +17,8 @@ Status: complete (owner answers 2026-12-18). Next: Stage 2 research.
   - Per-character options: fast route for second characters (main quests and bosses only) (owner, 2026-12-18)
   - Account-wide coverage (counts once per game): achievements and blueprints; everything else per character (owner, 2026-12-18)
   - Drang'Gal Fortress (Fangs roguelike) is missing in Grimarillion v98: its achievements GDX350-353 are excluded, gap accepted, no vanilla character (owner, 2026-12-20; research/data.md §4)
+  - Burning Depths achievements GDX355-358 are excluded: the dungeon isn't released in 1.3.1.2 (its files ship ahead of 1.3.2.0); Drang'Gal's exclusion now has the same reason too. Revisit when 1.3.2.0 ships (owner, 2026-12-21; research/systems.md §0)
+  - Form of the Beast (FoA achievement GDX308, Berserker beast form) is excluded: the guide's build doesn't use the Berserker mastery, and no extra character is added for it (owner, 2026-12-21; research/achievements.md)
   - Hardcore character mode: not supported (owner never plays it)
 - **Grind types to de-prioritise:** none (owner, 2026-12-18)
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)

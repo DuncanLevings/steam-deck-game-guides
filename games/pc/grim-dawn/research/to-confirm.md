@@ -4,6 +4,20 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
+### faction-choice-per-difficulty (systems)
+- What: narrowed 2026-12-21. W001 (spot-checked) says the Kymon/Vigil pick is per difficulty and its relation and reputation reset, and the cult pick is permanent per difficulty (stages.md ST-3, ST-7). Still open: whether reputation with the other factions carries between difficulties (the Revered-with-12 achievement depends on it); whether Barrowholm and Outcast choices are per difficulty (stages.md flags a Barrowholm lockout report); Revered with all three cults on one character.
+- Tried: official guide, Crate faction guide 90788, Steam threads (systems.md §2).
+- Remaining: in-game check on Elite. To be confirmed while playing.
+
+### crucible-wave-count (systems)
+- What: the top Crucible wave in 1.3.1.2 (sources say 150, 170, 180 or 200). The achievement only needs Gladiator wave 150.
+- To be confirmed while playing.
+
+### deck-on-device (device)
+- What: the on-device checklist in device-compat.md (Proton version after the 1.3.0.1 launch problem, Grimarillion save folder and Cloud, controller layout on stash/devotion/crafting, UI scale, guide switching and suspend/resume).
+- Tried: ProtonDB summary, Steam store API, SteamInputDB, Crate threads (source-notes/systems/device-compat.md).
+- To be confirmed while playing.
+
 ### grimarillion-achievements (coverage)
 - **Question**: Steam achievements unlock in Grimarillion on 1.3.1.2 (first boss kill).
 - **Tried**: forum reports (2019 yes); data shows the achievement content is mostly kept (data.md §4).
@@ -30,6 +44,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: constellation records (requirements only, no rule); the author's GrimTools final sheet is in the same position and GrimTools accepts it.
 - **Blocked**: in-game test at the "refund Crossroads (Ascendant)" step once Shepherd's Crook is complete.
 
+### foa-quest-conflicts (stages)
+- **Question**: who first offers Legacy of War (ST-8-48): Thane Vilgar (W001) or Chieftain Igra (W003). Both sources and the game's journal agree you then meet Vilgar outside Bloodbound Bastion.
+- **Tried**: W001, W003 and the quest's journal text (D001), which swaps an unnamed "initial NPC" and doesn't name the giver.
+- **Blocked**: the conversation records that would name the giver aren't decoded. To be confirmed while playing.
+
 <!-- One entry per open question:
 ### <step-id>
 - **Question**: what exactly is uncertain
@@ -39,8 +58,18 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Resolved
 
+### unreleased-dungeons (coverage)
+- What: Drang'Gal Fortress is announced for 1.3.2.0 (playtest since 2026-12-21, release "early 2027"); Burning Depths is in no web source. Both sets of levels/achievements (GDX350-359) sit in the 1.3.1.2 files but none are on Steam. GDX355-358 (Burning Depths) are currently kept as "in-game only".
+- Tried: Crate patch notes and Grim Misadventure 204 (source-notes/systems/endgame-modes.md); Steam achievement page (S004); game map files (data.md §4).
+- Owner question: exclude GDX355-358 as unreleased in 1.3.1.2 (and revisit when 1.3.2.0 ships)? Also: the Drang'Gal exclusion reason becomes "not released in 1.3.1.2" rather than only "missing in Grimarillion".
+- To be confirmed while playing: whether any Burning Depths entrance exists in 1.3.1.2.
+- **Owner decision (2026-12-21):** exclude GDX355-358 as unreleased; revisit when 1.3.2.0 ships.
+
 ### grimarillion-loads
 - **Answer**: Grimarillion v98 loads from Custom Game on 1.3.1.2 (owner, 2026-12-20).
+
+### foa-blood-rage-and-chillborn (stages)
+- **Answer**: Blood Rage has no giver: it starts at the ruined lodge in Freyoll Valley (boy first, or Dagmar attacks first) and ends with Rangerel in Kurnhold. Chillborn Curse's two choices give different rewards: lifting gives Frozen Aster, empowering gives Ashes of Awakening. Source: the quests' journal text in the game files (D001), 2026-12-21.
 
 <!-- Move entries here when settled: answer, source, date. -->
 
