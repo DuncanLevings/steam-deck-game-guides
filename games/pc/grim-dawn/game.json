@@ -4,32 +4,212 @@
   "title": "Grim Dawn",
   "series": "grim-dawn",
   "platform": "pc",
-  "edition": "Steam, Definitive Edition: all expansions and DLC (REPLACE exact version at intake)",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "Steam: base game with Ashes of Malmouth, Forgotten Gods, Fangs of Asterkarn and the Crucible; patch 1.3.1.2",
+  "status": "in-progress",
+  "writtenThrough": "58-final-state",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam (Proton)",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Patch 1.3.0.1 stopped the game launching on Linux for some players; Proton 11 is reported to work. Details and the on-device checklist in 00-setup.",
     "verified": false
   },
   "difficulty": {
-    "setting": "REPLACE (research: Ultimate, Veteran)",
-    "notes": ""
+    "setting": "Normal with Veteran on, then Elite, Ultimate and Ascendant",
+    "notes": "Veteran adds tougher spawns on Normal; Elite and Ultimate lower your resistances. See the Basics topic."
   },
   "theme": {
     "family": "grim-dawn"
   },
   "cover": "media/cover.webp",
-  "mods": [],
+  "mods": [
+    {
+      "id": "grimarillion",
+      "name": "Grimarillion",
+      "aliases": [],
+      "version": "v98",
+      "url": "https://forums.crateentertainment.com/t/rel-grimarillion-v98-updated-for-foa/46587",
+      "summary": "Adds masteries, items, factions, bosses and crafters from other games and mods, with tougher spawns.",
+      "changes": [
+        "new-content",
+        "rebalance",
+        "difficulty",
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Unconfirmed: test with the first boss kill"
+    }
+  ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-act-1-devils-crossing",
+    "02-act-1-burrwitch",
+    "03-act-1-warden",
+    "03-act-1-cleanup-crossing",
+    "03-act-1-cleanup-burrwitch",
+    "04-fg-conclave",
+    "05-fg-korvan-sands",
+    "06-fg-cult",
+    "07-fg-eldritch-sun",
+    "09-act-2-arkovia",
+    "10-act-2-twin-falls",
+    "11-act-2-broken-hills",
+    "12-act-3-homestead",
+    "13-act-3-factions",
+    "14-act-3-darkvale",
+    "15-act-3-side-areas",
+    "16-hidden-path",
+    "17-act-4-fort-ikon",
+    "18-act-4-plains",
+    "19-act-4-necropolis",
+    "20-port-valbury",
+    "22-aom-gloomwald",
+    "23-aom-ugdenbog",
+    "24-aom-malmouth-outskirts",
+    "25-aom-steelcap",
+    "26-aom-crown-hill",
+    "28-foa-frostveil",
+    "29-foa-ulo",
+    "30-foa-utak-kunar",
+    "31-foa-dread-wastes",
+    "32-foa-black-citadel",
+    "34-pass-wrap-up",
+    "40-level-100",
+    "41-ascendant",
+    "42-reputation-1",
+    "43-reputation-2",
+    "44-noktukari",
+    "33-nerf-secret",
+    "45-ashes-and-awakening",
+    "21-stormheart-secret",
+    "27-story-of-d-secret",
+    "46-endgame-farm-1",
+    "47-shattered-realm-1",
+    "08-crate-secret",
+    "48-superbosses-1",
+    "49-endgame-farm-2",
+    "50-ascension-1",
+    "51-shattered-realm-2",
+    "52-superbosses-2",
+    "53-endgame-farm-3",
+    "54-ascension-2",
+    "55-crucible",
+    "56-shattered-realm-3",
+    "57-cleanup",
+    "58-final-state"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-grimarillion-changes",
+    "03-character-progression",
+    "04-devotion",
+    "05-items",
+    "06-crafting",
+    "07-damage-and-resistances",
+    "08-pets",
+    "09-factions",
+    "10-death-and-saves",
+    "11-secrets",
+    "12-endgame-modes",
+    "13-superbosses"
   ],
   "databases": [],
   "glossary": {},
-  "characters": {}
+  "characters": {
+    "passes": [
+      {
+        "id": "normal",
+        "label": "Normal"
+      },
+      {
+        "id": "elite",
+        "label": "Elite"
+      },
+      {
+        "id": "ultimate",
+        "label": "Ultimate"
+      }
+    ],
+    "options": [
+      {
+        "id": "fast",
+        "label": "Fast route (main quests and bosses only)"
+      }
+    ],
+    "choices": [
+      {
+        "id": "witch-gods",
+        "label": "Kymon's Chosen or the Order of Death's Vigil",
+        "per": "pass",
+        "options": [
+          {
+            "id": "kymon",
+            "label": "Kymon's Chosen"
+          },
+          {
+            "id": "order",
+            "label": "Order of Death's Vigil"
+          }
+        ]
+      },
+      {
+        "id": "cult",
+        "label": "Which desert cult to pledge to",
+        "per": "pass",
+        "options": [
+          {
+            "id": "bysmiel",
+            "label": "Cult of Bysmiel"
+          },
+          {
+            "id": "dreeg",
+            "label": "Cult of Dreeg"
+          },
+          {
+            "id": "solael",
+            "label": "Cult of Solael"
+          }
+        ]
+      },
+      {
+        "id": "barrowholm",
+        "label": "Befriend or fight Barrowholm",
+        "per": "pass",
+        "options": [
+          {
+            "id": "barrowholm-friendly",
+            "label": "Befriend Barrowholm"
+          },
+          {
+            "id": "barrowholm-hostile",
+            "label": "Fight Barrowholm"
+          }
+        ]
+      },
+      {
+        "id": "ravager",
+        "label": "Which Ravager to call",
+        "per": "pass",
+        "options": [
+          {
+            "id": "ravager-flesh",
+            "label": "Ravager of Flesh"
+          },
+          {
+            "id": "ravager-minds",
+            "label": "Ravager of Minds"
+          },
+          {
+            "id": "ravager-souls",
+            "label": "Ravager of Souls"
+          }
+        ]
+      }
+    ],
+    "builds": [
+      "ghol-acid-ritualist"
+    ]
+  }
 }

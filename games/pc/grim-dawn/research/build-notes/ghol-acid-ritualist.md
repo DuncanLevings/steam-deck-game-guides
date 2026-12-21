@@ -154,6 +154,8 @@ Verdict: **no source yet gives a confident, staged plan for this build.** The be
 
 **Attributes.** The final sheet spends 74 points in Physique and 35 in Spirit (642 and 330). Paikis's sheets put nearly everything in Physique, with a little Spirit early to wear gear. Draft: Physique by default; Spirit only when an item you want to wear needs it; end at 74 and 35. Attributes aren't locked in: the Tonic of Reshaping resets them. In the base game, a blacksmith (Ashes of Malmouth and later) crafts it for 150,000 gold and 1 Aetherial Mutagen; Grimarillion also sells it for 12,000 at Devil's Crossing (Friendly).
 
+**Awakening and Ascension costs (D001 recipes, 2026-12-21).** Awakened Black Hand of Sanar'Siin and each Awakened Rotmender's Ring cost 8 Ashes of Awakening, one component and 200,000 gold at the Runed Orb, plus the Epic item itself. Ascending each legendary at Jornn costs 2 Ashes, 5 Soul Fragments, a Celestial Lotus, an Aspect of Beronath, an Aetherial Mutagen and 250,000 gold. Totals for the final sheet: 54 Ashes and about 4.35 million gold (rates.md).
+
 ## Open for this build
 
 - Drop sources under Grimarillion for farmed pieces: **settled 2026-12-21 (D001 loot tables, vanilla vs Grimarillion v98).** Grimarillion removes no drop source for any piece the build uses; it only adds some:

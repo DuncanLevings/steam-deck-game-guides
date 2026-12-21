@@ -171,6 +171,11 @@ Add one entry per stable source ID:
 - Main dedicated sources: Crate patch notes 1.2.1.3 (2024-12-17), 1.3.0.0 (2026-07-22), 1.3.1.2 (2026-11-16), 1.3.2.0 playtest changelog (2026-12-16); Grim Misadventure 153 (cults, 2018), 196 (Kurn, 2025), 204 (Drang'Gal, 2026); Crate faction guide 90788 (2019-2021); allthings.how respec and Ashes of Awakening (2026); Whisper of the House soul echoes (2026).
 - Blocked, not worked around: exophase.com (403); Fandom and steamhunters not fetched by script.
 
+### F001 — "Got Wood? - FoA Secret Quest Guide" (Crate forum, Ceno, 2026-07-28)
+- URL: https://forums.crateentertainment.com/t/got-wood-foa-secret-quest-guide/156793
+- Used for: N'erfatal secret quest steps (endgame.md); matches D001 script names and items
+- Capture status: extraction by a subagent via fetch summaries (source-notes/systems/nerfatal-secret.md); linked Google Drive locations not read
+
 ### Rejected as core sources (2026-12-21)
 
 - ludo.guide Grim Dawn walkthrough: base-game Acts I-IV only, about 10 minutes of reading per act, pages filed under unrelated headings.

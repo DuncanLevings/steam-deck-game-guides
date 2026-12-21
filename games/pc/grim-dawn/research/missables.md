@@ -7,10 +7,10 @@ Softcore: death loses nothing permanent. The owner never plays Hardcore. Evidenc
 ## Permanent per character
 
 - Hostile faction reputation: Vigil, Kymon, Outcast and Barrowholm cannot regain reputation once negative (D001 noRepGainIfNegativeFactions). A hostile choice cannot be undone on that character. Ach: faction Revered items (base-009..012, aom-025..028). Evidence: systems.md SYS-F.
-- Barrowholm friendly vs hostile: friendly gives Barrowholm reputation and quests; hostile fights Scorv at once. Ach: aom-002 / aom-003. Evidence: A5:47-62. Verify: hostile losing the reputation is an inference.
+- Barrowholm friendly vs hostile: friendly gives Barrowholm reputation and quests; hostile fights Scorv at once. Ach: aom-002 / aom-003. Evidence: A5:47-62. Settled from the data (D001 `_mpquestcontrol.lua`, `areaequestwendigovillage.lua`): the branch follows the sign of your Barrowholm reputation, hostile leaves it below zero (and Barrowholm can't regain reputation while negative), and on a higher difficulty a reset option sets it to 0 and offers the other branch. So both achievements fit one character across difficulties.
 - Blazeheart (ST-6-08): one per character, Ultimate only. Evidence: A6:66-69.
 - Step 2 and 4 items of the Ultimate event (SD): one per character, lost ones can be borrowed via shared stash. Evidence: SD:26-28, 39-40. Step 6 consumes your own Sadina's Token and Dark Heart: SD:58-60.
-- Stormheart must be kept; discarding it (e.g. after Act 7 clean-up) blocks restarting the chain. Evidence: SH:107 (comment). Verify: whether a Mythical or other-build Stormheart counts (SH:94-95, 110).
+- Stormheart must be kept; discarding it (e.g. after Act 7 clean-up) blocks restarting the chain. Evidence: SH:107 (comment). Settled from the data: the chain checks the base Legendary Stormheart record (`d010_sword`), so the Mythical (upgraded) version doesn't count. Keep a base one.
 - Ancestral Sword is confiscated after Restless Dead; cannot be kept. Evidence: A8:219-226.
 - Faction choice reputation lock aside, Allies Among the Ashes: wrong side leaves the other hostile. Ach: "Servant of Empyrion" / "Disciple of Uroboruuk" (one side), "Champion of the Order" / "Chosen of Kymon" (other); ids and side mapping not stated. Evidence: A3:104-111.
 
@@ -82,4 +82,4 @@ Softcore: death loses nothing permanent. The owner never plays Hardcore. Evidenc
 - Difficulty unlock item suppressing the Temple skill point (HP:108-109, single comment).
 - Cultist-orders jail effect (A1:226) and Stormheart variants (SH:94-95, 110): comments only.
 - Krieg set drop difficulty: treat as Ultimate only, unconfirmed (A6:155-163).
-- Act 5 undocumented effects: Cast Off the Flesh (A5:118-120), Heart of the Forest split (MAP:233-234).
+- Act 5 undocumented effects: Cast Off the Flesh (choice picks which Ravager superboss appears, endgame.md) (A5:118-120), Heart of the Forest split (MAP:233-234).

@@ -23,7 +23,8 @@ Where the game data and a web source disagree, the game data wins.
 ### Levels and points (D001; SYS-P agrees)
 - Level cap 100.
 - Skill points: 3 per level up to 50, then 2 per level up to 89, then 1 per level up to 100. That's 237 from levels, plus 13 from quests (S001, data.md §7).
-- One attribute point per level, +8 to Physique, Cunning or Spirit, plus 10 from quests.
+- One attribute point per level, +8 to Physique, Cunning or Spirit, plus 10 from quests. The in-game text still says +10; `playerlevels.dbr` (strengthIncrement, dexterityIncrement, intelligenceIncrement = 8) is what applies.
+- Attribute effects (D001 `combatformulas.dbr`): OA and DA each gain 0.5 per point of Cunning and Physique; physical and pierce damage +1% per 2.45 Cunning, physical damage over time per 2.15; magical damage +1% per 2.15 Spirit, its damage over time per 2.00. Minimum chance to be hit 55%.
 - Masteries:
   - you pick the first at level 2 and the second at level 10 (SYS-P);
   - you can't change a mastery, and the Spirit Guide can only lower its bar to 1 point;
@@ -88,7 +89,7 @@ Where the game data and a web source disagree, the game data wins.
 - Grimarillion adds two hidden factions without reputation (Lanternkin, Winterkin).
 
 ### Choices and exclusivity (SYS-F; D001 flags)
-- **Order of Death's Vigil or Kymon's Chosen:** you pick one, and the other turns hostile. A 2021 forum comment says the choice holds on every difficulty, but a Steam snippet says it's per difficulty. Necromancers can only join the Vigil (single source). Each hostile side unlocks two Nemeses (Kymon: Iron Maiden and Curate Ignus; Vigil: Zantarin and Shriek).
+- **Order of Death's Vigil or Kymon's Chosen:** you pick one, and the other turns hostile. A 2021 forum comment says the choice holds on every difficulty, but a Steam snippet says it's per difficulty. A forum claim that Necromancers can only join the Vigil isn't supported: the faction-selection script has no mastery check (D001). Each hostile side unlocks two Nemeses (Kymon: Iron Maiden and Curate Ignus; Vigil: Zantarin and Shriek).
 - **Barrowholm and The Outcast:** each is friendly or hostile.
   - Hostile Barrowholm adds a dungeon and the Reaper Nemeses.
   - Hostile Outcast makes Anasteria a fixed boss.
