@@ -1,7 +1,7 @@
 // game.json → characters, and build files (builds/<id>.md): parsing and validation (content-schema.md → Characters, passes and builds).
 import fs from 'node:fs';
 import path from 'node:path';
-import type { BuildGoal, BuildMeta, ChoiceDef, CompiledBuild, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
+import type { BuildGoal, BuildMeta, ChoiceDef, CompiledBuild, KeepItem, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
 import { buildPhases } from '../../app/src/lib/build-route.ts';
 import { parseMarkdown } from './markdown.ts';
 
@@ -113,7 +113,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
       masteries: Array.isArray(fm.masteries) ? fm.masteries.map(String) : undefined,
       sources, online: fm.online ? String(fm.online) : undefined,
       order, picks: readPicks(fm.picks, where, errors, chars), skip: [], steps: [],
-      stages: [], brackets: [], goals: [], gear: [],
+      stages: [], brackets: [], goals: [], gear: [], loot: [],
     };
     for (const x of Array.isArray(fm.skip) ? fm.skip as any[] : []) {
       if (!x?.step || !steps[x.step] || steps[x.step].build) errors.push(`${where}: skip names unknown shared step "${x?.step}"`);
@@ -125,6 +125,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     // Body: brackets and inserted steps.
     const blocks: PhaseBlock[] = [];
     const brackets: CompiledBuild['brackets'] = [];
+    const loot: CompiledBuild['loot'] = [];
     const ids = new Set<string>();
     const ownId = (x: unknown, what: string) => {
       const ok = typeof x === 'string' && x.startsWith(`${id}-`) && ID_RE.test(x) && !steps[x] && !ids.has(x);
@@ -143,7 +144,15 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         brackets.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} bracket "${a.id}"`, a.id) });
         continue;
       }
-      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket and :::step blocks`); continue; }
+      if (node.type === 'containerDirective' && node.name === 'loot') {
+        const a: Record<string, string> = node.attributes ?? {};
+        if (!ownId(a.id, 'loot')) continue;
+        for (const k of ['from', 'to']) if (!phaseIds.has(a[k])) errors.push(`${where} loot "${a.id}": ${k}= "${a[k] ?? ''}" is not a phase (repeated phases take a pass suffix)`);
+        meta.loot.push({ id: a.id, from: a.from ?? '', to: a.to ?? '' });
+        loot.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} loot "${a.id}"`, a.id) });
+        continue;
+      }
+      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket, ::::loot and :::step blocks`); continue; }
       const a: Record<string, string> = node.attributes ?? {};
       const sid = a.id;
       const sw = `${where} step "${sid ?? '?'}"`;
@@ -165,7 +174,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     readGear(input, fm, meta, where);
     checkRoute(meta, phases, steps, where, errors);
     metas.push(meta);
-    compiled.push({ id, blocks, brackets });
+    compiled.push({ id, blocks, brackets, loot });
   }
   return { metas, compiled };
 }
@@ -195,7 +204,7 @@ function readPicks(raw: unknown, where: string, errors: string[], chars: Charact
 }
 
 /** The build's route must be playable: each phase after the step that opens it (or after its default predecessor),
- *  and each inserted step before its before= anchor. */
+ *  and each inserted step before its before= anchor. Loot blocks follow the route. */
 function checkRoute(build: BuildMeta, phases: PhaseMeta[], steps: Record<string, StepMeta>, where: string, errors: string[]) {
   const routed = buildPhases(phases, steps, build);
   const at = new Map(routed.map((p, i) => [p.id, i]));
@@ -207,6 +216,13 @@ function checkRoute(build: BuildMeta, phases: PhaseMeta[], steps: Record<string,
     } else if (d > 0 && (at.get(phases[d - 1].id) ?? -1) > i) {
       errors.push(`${where}: order puts "${p.id}" before "${phases[d - 1].id}"; give "${p.id}" an opensAfter if it can really come earlier`);
     }
+  });
+  // Loot blocks cover stretches of this build's route: each runs forwards and starts after the one before it ends.
+  build.loot.forEach((l, i) => {
+    const from = at.get(l.from), to = at.get(l.to), prevEnd = i > 0 ? at.get(build.loot[i - 1].to) : undefined;
+    if (from === undefined || to === undefined) return;
+    if (from > to) errors.push(`${where} loot "${l.id}": from= "${l.from}" comes after to= "${l.to}" in this build's route`);
+    else if (prevEnd !== undefined && from <= prevEnd) errors.push(`${where} loot "${l.id}": overlaps or comes before "${build.loot[i - 1].id}"; loot blocks follow the route in order without overlapping`);
   });
   const flat = routed.flatMap((p) => [p.id, ...p.steps]);
   for (const id of build.steps) {
@@ -281,4 +297,49 @@ function readGear(input: BuildsInput, fm: Record<string, unknown>, meta: BuildMe
     if (!tiers.length) errors.push(`${sw}: needs at least one tier`);
     meta.gear.push({ slot: String(x.slot), tiers });
   }
+}
+
+export interface KeepInput {
+  dir: string;
+  P: (file: string) => string;
+  errors: string[];
+  hasCharacters: boolean;
+  steps: Record<string, StepMeta>;
+  phaseIds: Set<string>;
+  render: BuildsInput['render'];
+  /** Records a when= for the pack-wide condition checks; returns it, or undefined when empty. */
+  checkWhen: (when: unknown, where: string) => string | undefined;
+  /** Hard rule 15: text that names a mod must sit under that mod's when. */
+  mentions: (text: string | undefined, whens: string[], where: string) => void;
+}
+
+const KEEP_KEYS = new Set(['id', 'item', 'why', 'where', 'source', 'group', 'when']);
+
+/** keep.json (content-schema.md → Keep list): items worth stashing for future builds, in route order. */
+export function readKeep({ dir, P, errors, hasCharacters, steps, phaseIds, render, checkWhen, mentions }: KeepInput): KeepItem[] | undefined {
+  const file = path.join(dir, 'keep.json');
+  if (!fs.existsSync(file)) return undefined;
+  const where = P('keep.json');
+  if (!hasCharacters) { errors.push(`${where}: a keep list needs game.json characters`); return undefined; }
+  let raw: unknown;
+  try { raw = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { errors.push(`${where}: ${(e as Error).message}`); return undefined; }
+  const items = isObj(raw) && Array.isArray(raw.items) ? raw.items : undefined;
+  if (!items) { errors.push(`${where}: must be { "items": [ … ] }`); return undefined; }
+  const out: KeepItem[] = [];
+  for (const x of items) {
+    const kw = `${where} "${x?.id}"`;
+    if (typeof x?.id !== 'string' || !/^keep-/.test(x.id) || !ID_RE.test(x.id) || out.some((k) => k.id === x.id)) { errors.push(`${kw}: id must be "keep-<kebab-slug>" and unique`); continue; }
+    for (const k of Object.keys(x)) if (!KEEP_KEYS.has(k)) errors.push(`${kw}: unknown key "${k}"`);
+    if (!x.item || !x.why) errors.push(`${kw}: needs item and why`);
+    if (!steps[x.where] && !phaseIds.has(x.where)) errors.push(`${kw}: where "${x.where}" is not a step or phase (repeated phases take a pass suffix)`);
+    const when = checkWhen(x.when, kw);
+    const whens = when ? [when] : [];
+    for (const k of ['item', 'why', 'source', 'group']) mentions(x[k], whens, `${kw} ${k}`);
+    out.push(Object.fromEntries(Object.entries({
+      id: x.id, item: render(String(x.item ?? ''), kw, `${x.id}-item`), why: render(String(x.why ?? ''), kw, `${x.id}-why`),
+      where: String(x.where ?? ''), source: x.source ? render(String(x.source), kw, `${x.id}-source`) : undefined,
+      group: x.group ? String(x.group) : undefined, when,
+    }).filter(([, v]) => v !== undefined)) as unknown as KeepItem);
+  }
+  return out;
 }

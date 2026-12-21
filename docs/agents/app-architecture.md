@@ -68,7 +68,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game/progress` | Completion dashboard: done vs handled totals, attention/task filters and grouped collection goals |
 | `#/g/:game/notes` | Personal notes |
 | `#/g/:game/characters` | Games with `characters`: character list (create, switch, rename, retire; shows build and furthest pass) |
-| `#/g/:game/build` | Games with `characters`: the active build (stages, current bracket, gear plan, goals, catch-up list) |
+| `#/g/:game/build` | Games with `characters`: the Build tab (character row, current bracket, loot watch, gear plan, goals, catch-up, stages, keep list, sources) |
 | `#/g/:game/settings` | Game settings: **active mods**, boss help override, offline media, reset progress |
 | `#/settings` | Global: font size, theme variant (normal/dim), haptics, **boss help level** (per-game override in game settings), export/import, storage status, **Device info**, preview presets |
 | `#/help` | How to use the app |
@@ -113,6 +113,7 @@ interface GameProgress {                     // v2
   activeMods: string[];                      // per game
   revealedSpoilers: string[];                // per game
   account: { steps: Record<string, StepStatus> };   // completions behind account-scope coverage
+  kept: Record<string, StepStatus>;          // keep-list items stashed (keep.json ids); per game, merged like steps
   characters: Record<string, CharacterProgress>;
   activeCharacter: string;
   pinned: string[];
@@ -158,8 +159,9 @@ Each part is usable on its own and leaves packs without `characters` unchanged. 
 1. **Characters and progress v2** (built 2026-12-18): migration, character list (`#/g/:game/characters`), top-bar chip, per-character progress, sync, export and import. `game.json` takes `"characters": {}` only. Older app versions refuse v2 cloud saves ("Update the app") instead of overwriting them.
 2. **Passes** (built 2026-12-18): `characters.passes`, `repeat`, pass-suffixed IDs, `opensAfter`, `pass:` terms (resolved at build time, so the app never evaluates them), pass headings in the route list. The demo pack's `03-trial-caves` exercises all of it.
 3. **Builds, part 1** (built 2026-12-18): `characters.options`, `choices` and `builds`; build files with `order`, `picks`, `skip` and inserted steps (compiled to `builds/<id>.json`); choice steps; `build:`/`opt:`/`pick:` terms; Build badge, build and option pickers in the character list. `lib/route.ts` turns the shared manifest into the active character's route (the build's order and steps, the build's picks under the player's) and `App` hands that to every view, so route logic needs no build awareness. `lib/build-route.ts` holds the order and insert rules, shared with the validator. The demo pack's `slime-slayer` build exercises it.
-4. **Builds, part 2** (built 2026-12-18): stages, brackets, goals and gear plan in build files; build view (`#/g/:game/build`, also under More), current bracket row on the route, goals chip in the top bar, catch-up list. Brackets are ticked in the character's `steps`, goals in its `goals`. `lib/build-plan.ts` holds the plan rules: the current bracket is the first unticked one of a started stage; a goal is overdue once a later step than its `by` point is settled; catch-up lists the build's unsettled steps behind the furthest settled step.
+4. **Builds, part 2** (built 2026-12-18): stages, brackets, goals and gear plan in build files; build view (`#/g/:game/build`; a nav tab since part 6), current bracket row on the route (moved to the Build tab in part 6), goals chip in the top bar, catch-up list. Brackets are ticked in the character's `steps`, goals in its `goals`. `lib/build-plan.ts` holds the plan rules: the current bracket is the first unticked one of a started stage; a goal is overdue once a later step than its `by` point is settled; catch-up lists the build's unsettled steps behind the furthest settled step.
 5. **Account coverage** (built 2026-12-18): coverage `scope`; an account-scope item is done once any character's done steps (or `account.steps`) include one of its steps. Removing a character folds its done steps into `account.steps`, so earned achievements stay earned. The progress dashboard shows account-wide and this-character totals.
+6. **Build tab, loot watch and keep list** (built 2026-12-21): a **Build** nav tab for games with `characters` holds the character page (the route no longer shows the current bracket); `::::loot` blocks in build files (`BuildMeta.loot`, HTML in `builds/<id>.json`); `keep.json` compiled into the manifest's `keep`; kept ticks in the game record's `kept` (added with a default by `migrate`, so no schema bump), merged by sync, import and export like account steps. `lib/build-plan.ts` places the player at the phase of the next step: the loot block covering it is current, and the keep list shows items at or after it.
 
 ## Desktop preview mode
 

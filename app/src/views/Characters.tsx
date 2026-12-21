@@ -33,7 +33,7 @@ export function CharactersView({ m, prog }: GameViewProps) {
   });
 
   return (
-    <GamePage m={m} prog={prog} title="Characters" back={`/g/${m.id}/route`}>
+    <GamePage m={m} prog={prog} title="Characters" back={`/g/${m.id}/build`}>
       <p class="muted">Each character has its own route progress. Mods, notes, pins and revealed spoilers are shared by all of them.</p>
 
       {current && (

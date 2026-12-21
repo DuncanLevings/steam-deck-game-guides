@@ -82,22 +82,24 @@ function CharacterChip({ m }: { m: GameManifest }) {
   );
 }
 
+// Build (games with characters only): the character's page, with the character list under it.
 const TABS = [
   { key: 'route', label: 'Route', icon: 'route', match: ['route', 'phase', 'game'] },
+  { key: 'build', label: 'Build', icon: 'user', match: ['build', 'characters'] },
   { key: 'hb', label: 'Handbook', icon: 'book', match: ['hbIndex', 'hbTopic'] },
   { key: 'db', label: 'Data', icon: 'data', match: ['dbIndex', 'dbList', 'dbEntry'] },
   { key: 'progress', label: 'Progress', icon: 'chart', match: ['progress'] },
-  { key: 'more', label: 'More', icon: 'more', match: ['more', 'notes', 'gameSettings', 'search', 'characters', 'build'] },
+  { key: 'more', label: 'More', icon: 'more', match: ['more', 'notes', 'gameSettings', 'search'] },
 ];
 
-export function BottomNav({ gameId }: { gameId: string }) {
+export function BottomNav({ m }: { m: GameManifest }) {
   const current = route.value.name;
   return (
     <nav class="bottomnav" aria-label="Game sections">
-      {TABS.map((t) => {
+      {TABS.filter((t) => t.key !== 'build' || m.characters).map((t) => {
         const active = t.match.includes(current);
         return (
-          <a key={t.key} href={`#/g/${gameId}/${t.key}`} class={active ? 'active' : ''} aria-current={active ? 'page' : undefined}>
+          <a key={t.key} href={`#/g/${m.id}/${t.key}`} class={active ? 'active' : ''} aria-current={active ? 'page' : undefined}>
             <Icon name={t.icon} />
             <span>{t.label}</span>
           </a>

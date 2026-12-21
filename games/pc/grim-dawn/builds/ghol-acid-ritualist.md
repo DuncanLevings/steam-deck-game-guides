@@ -91,47 +91,48 @@ goals:
 gear:
   - slot: Main hand
     tiers:
-      - { stage: levelling, item: "Scorpius Pummeler (scepter) with a Vitriolic Gallstone", via: "step:ghol-acid-ritualist-pummeler", fallback: "Any one-handed weapon or scepter with pet damage" }
-      - { stage: final, item: "Awakened Black Hand of Sanar'Siin (mace) with a Vitriolic Gallstone", via: "step:45-ashes-and-awakening-awaken", fallback: "Keep the Scorpius Pummeler until the Black Hand drops" }
+      - { stage: levelling, item: "Warden's Judgment (mace, +3 Raise Skeletons, needs level 12)", via: ":spoiler[Warden Krieg] always drops it: [the Warden](step:03-act-1-warden-boss@normal)", fallback: "Any one-handed weapon with +Raise Skeletons or pet damage" }
+      - { stage: levelling, item: "Scorpius Pummeler (scepter, needs level 20) with a Vitriolic Gallstone", via: "Scorpions in the Korvan Sands ([the farm step](step:ghol-acid-ritualist-pummeler)); :spoiler[the Duskreaper] drops it 42% of the time ([his fight](step:06-fg-cult-duskreaper@normal)). The Gallstone is a blacksmith recipe everyone knows: 4 Mutagenic Ichor, 4 Aether Crystals and 2,000 Iron Bits", fallback: "Keep Warden's Judgment, then any scepter with pet damage" }
+      - { stage: final, item: "Awakened Black Hand of Sanar'Siin (mace) with a Vitriolic Gallstone", via: "A random Epic with no fixed source ([the loot farm](step:46-endgame-farm-1-loop)); awaken it at [the Runed Orb](step:45-ashes-and-awakening-awaken)", fallback: "Keep the Scorpius Pummeler until the Black Hand drops" }
   - slot: Off-hand
     tiers:
-      - { stage: levelling, item: "Bloodsworn Codex with a Vitriolic Gallstone", via: "Drops from female Chthonic cultists", fallback: "Any off-hand with pet damage" }
-      - { stage: final, item: "Mythical Reaper of the Accursed with Silvercore Bolts", via: "step:46-endgame-farm-1-loop", fallback: "Keep the Bloodsworn Codex" }
+      - { stage: levelling, item: "Bloodsworn Codex (+3 Briarthorn) with a Vitriolic Gallstone", via: "Zaria, the Carver drops it almost every time: [the Village of Darkvale](step:14-act-3-darkvale-village@normal), levels 34-37 on Normal", fallback: "Any off-hand with pet damage" }
+      - { stage: final, item: "Mythical Reaper of the Accursed with Silvercore Bolts", via: "A random legendary ([the loot farm](step:46-endgame-farm-1-loop)); Larria and Janaxia in Ugdenbog have the best odds, under 0.1% a kill", fallback: "Keep the Bloodsworn Codex" }
   - slot: Amulet
     tiers:
-      - { stage: levelling, item: "Zaria's Pendant", via: "Drops from one cultist captain", fallback: "Any amulet with pet damage or +Necromancer skills" }
-      - { stage: final, item: "Awakened Blightshard Amulet", via: "step:45-ashes-and-awakening-awaken", fallback: "Keep Zaria's Pendant" }
+      - { stage: levelling, item: "Zaria's Pendant (+1 Shaman, +8% pet health, needs level 32)", via: "Zaria, the Carver always drops it, and nothing else does: [the Village of Darkvale](step:14-act-3-darkvale-village@normal)", fallback: "Any amulet with pet damage or +Necromancer skills" }
+      - { stage: final, item: "Awakened Blightshard Amulet", via: "A random Epic; Grul'Thunn has the best odds ([the Chthonic tears](step:30-foa-utak-kunar-tears@ultimate)). Awaken it at [the Runed Orb](step:45-ashes-and-awakening-awaken)", fallback: "Keep Zaria's Pendant" }
   - slot: Medal
     tiers:
-      - { stage: levelling, item: "Wendigo Gaze with Emblem of the Leaping Mantis", via: "Drops from Wendigo bosses and heroes; the Emblem is a Cult of Bysmiel buy at Friendly", fallback: "Any medal with pet bonuses" }
-      - { stage: final, item: "Ghol's Mark (Ghol's Malice set)", via: "step:46-endgame-farm-1-loop", fallback: "Keep Wendigo Gaze" }
+      - { stage: levelling, item: "Wendigo Gaze (+3 Undead Legion, +6% pet speed, needs level 40) with Emblem of the Leaping Mantis", via: "Wendigo heroes around Barrowholm and Ugdenbog (10-15%); on Elite and Ultimate the three ancient wendigos of [The Feast](step:23-aom-ugdenbog-feast@elite) drop it a third of the time each. The Emblem is a Cult of Bysmiel buy at Friendly", fallback: "Any medal with pet bonuses" }
+      - { stage: final, item: "Ghol's Mark (Ghol's Malice set)", via: "A random legendary. The frozen north's bosses roll the set's table: :spoiler[Yurra Voideye] ([her fight](step:29-foa-ulo-yurra@ultimate)), :spoiler[Naddo the Anointed] and Rinn'Valgoth, under 0.25% a kill each; also [the loot farm](step:46-endgame-farm-1-loop)", fallback: "Keep Wendigo Gaze" }
   - slot: Head
     tiers:
-      - { stage: final, item: "Eyes of Mogdrogen's Chosen", via: "step:46-endgame-farm-1-loop", fallback: "Your best helm with pet bonuses or the resistances you're missing" }
+      - { stage: final, item: "Eyes of Mogdrogen's Chosen", via: "Mogdrogen the Wolf always drops it on Ultimate: [the wolf fight](step:ghol-acid-ritualist-mogdrogen-eyes)", fallback: "Your best helm with pet bonuses or the resistances you're missing" }
   - slot: Chest
     tiers:
-      - { stage: final, item: "Ghol's Raiment (Ghol's Malice set)", via: "step:46-endgame-farm-1-loop", fallback: "Your best chest with pet bonuses or the resistances you're missing" }
+      - { stage: final, item: "Ghol's Raiment (Ghol's Malice set)", via: "Same bosses as Ghol's Mark; it also has a blueprint in the legendary blueprint table (boss chests, monster totems)", fallback: "Your best chest with pet bonuses or the resistances you're missing" }
   - slot: Shoulders
     tiers:
-      - { stage: final, item: "Ghol's Mantle (Ghol's Malice set)", via: "step:46-endgame-farm-1-loop", fallback: "Your best shoulders with pet bonuses or the resistances you're missing" }
+      - { stage: final, item: "Ghol's Mantle (Ghol's Malice set)", via: "Same bosses as Ghol's Mark ([the loot farm](step:46-endgame-farm-1-loop))", fallback: "Your best shoulders with pet bonuses or the resistances you're missing" }
   - slot: Hands
     tiers:
-      - { stage: final, item: "Ghol's Reach (Ghol's Malice set)", via: "step:46-endgame-farm-1-loop", fallback: "Your best gloves with pet bonuses or the resistances you're missing" }
+      - { stage: final, item: "Ghol's Reach (Ghol's Malice set)", via: "Same bosses as Ghol's Mark ([the loot farm](step:46-endgame-farm-1-loop))", fallback: "Your best gloves with pet bonuses or the resistances you're missing" }
   - slot: Rings
     tiers:
-      - { stage: final, item: "Awakened Rotmender's Ring ×2", via: "step:45-ashes-and-awakening-awaken", fallback: "Your best rings with pet bonuses or the resistances you're missing" }
+      - { stage: final, item: "Awakened Rotmender's Ring ×2", via: "A random Epic; the seven Magi of the Tomb of the Heretic roll a ring table that holds it, about 0.4% a kill ([the Magi](step:49-endgame-farm-2-magi)). Awaken both at [the Runed Orb](step:45-ashes-and-awakening-awaken)", fallback: "Your best rings with pet bonuses or the resistances you're missing" }
   - slot: Belt
     tiers:
-      - { stage: final, item: "Lunal'Valgoth's Waistguard (rare, +1 Necromancer; keep a copy with useful rolled affixes)", via: "step:46-endgame-farm-1-loop", fallback: "Any belt with the resistances you're missing" }
+      - { stage: final, item: "Lunal'Valgoth's Waistguard (rare, +1 Necromancer; keep a copy with useful rolled affixes)", via: ":spoiler[Lunal'Valgoth] drops it half the time ([the fight](step:24-aom-malmouth-outskirts-bloodsworn@ultimate)). The level-94 version needs him killed at 94 or higher; whether he can be fought again isn't known", fallback: "Any belt with the resistances you're missing" }
   - slot: Legs
     tiers:
-      - { stage: final, item: "Bysmiel-Sect Legguards (rare; keep a copy with useful rolled affixes)", via: "step:46-endgame-farm-1-loop", fallback: "Any legs with the resistances you're missing" }
+      - { stage: final, item: "Bysmiel-Sect Legguards (rare; keep a copy with useful rolled affixes)", via: "The Guardian of Bysmiel always drops them, and nothing else does ([the Guardian](step:17-act-4-fort-ikon-bysmiel@ultimate)). The level-94 version needs him killed at 94 or higher; whether he can be fought again isn't known", fallback: "Any legs with the resistances you're missing" }
   - slot: Feet
     tiers:
-      - { stage: final, item: "Mythical Deathwalker's Grace", via: "step:46-endgame-farm-1-loop", fallback: "Your best boots with pet bonuses or the resistances you're missing" }
+      - { stage: final, item: "Mythical Deathwalker's Grace", via: "A random legendary; Grul'Thunn has the best odds, about 0.4% a kill ([the Chthonic tears](step:30-foa-utak-kunar-tears@ultimate))", fallback: "Your best boots with pet bonuses or the resistances you're missing" }
   - slot: Relic
     tiers:
-      - { stage: final, item: "Mogdrogen's Ardor (Mythical relic)", via: "Crafted at a blacksmith from its blueprint", fallback: "The best relic whose blueprint you have" }
+      - { stage: final, item: "Mogdrogen's Ardor (Mythical relic)", via: "Crafted from its blueprint, which can come from the reward of [The Origin of the Slith](step:42-reputation-1-slith) or Black Heart of the Void, or from boss chests and monster totems", fallback: "The best relic whose blueprint you have" }
 ---
 
 ::::bracket{#ghol-acid-ritualist-l-01-10 stage=levelling levels="1–10"}
@@ -146,32 +147,35 @@ gear:
 - **Skills:** Necromancer to 20, Undead Legion 11, then Summon Blight Fiend 1 and Spectral Wrath 1.
 - **Devotion:** Crossroads (Primordial), Eel 3, Toad 4.
 - **Attributes:** Physique.
-- **Gear check:** Scorpius Pummeler in the main hand once it drops in the Korvan Sands.
+- **Gear check:** Warden's Judgment in the main hand from level 12. Pick up the Scorpius Pummeler in the Korvan Sands even before you can wear it.
 ::::
 
 ::::bracket{#ghol-acid-ritualist-l-19-27 stage=levelling levels="19–27"}
 - **Skills:** Necromancer to 25, Undead Legion 12, Will of the Crypt 12, Blight Fiend to 9, Rotting Fumes 1.
 - **Devotion:** Crossroads (Chaos), Jackal 3, Bysmiel's Bonds 5.
 - **Attributes:** Physique.
-- **Gear check:** Bloodsworn Codex and Zaria's Pendant when they drop; Wendigo Gaze with Emblem of the Leaping Mantis once you have both.
+- **Gear check:** at 20, the Scorpius Pummeler in the main hand with a Vitriolic Gallstone. Buy the Emblem of the Leaping Mantis at Friendly with the Cult of Bysmiel and hold it for the medal.
 ::::
 
 ::::bracket{#ghol-acid-ritualist-l-28-33 stage=levelling levels="28–33"}
 - **Skills:** Blight Fiend to 16. Take Shaman as your second mastery: Shaman 10, Summon Briarthorn 1.
 - **Devotion:** Murmur 4, Empty Throne 4.
 - **Attributes:** Physique.
+- **Gear check:** nothing fixed drops for this build in Act 2; take any helm or off-hand with +Blight Fiend or pet damage.
 ::::
 
 ::::bracket{#ghol-acid-ritualist-l-34-40 stage=levelling levels="34–40"}
 - **Skills:** Shaman to 15, Briarthorn to 12, Mogdrogen's Pact 1, Spectral Wrath to 5.
 - **Devotion:** Manticore 6. Bind Acid Spray to Summon Blight Fiend.
 - **Attributes:** Physique.
+- **Gear check:** Bloodsworn Codex and Zaria's Pendant from Zaria, the Carver in the Village of Darkvale; Spectral Crown from the Wraith of Sorrows.
 ::::
 
 ::::bracket{#ghol-acid-ritualist-l-41-50 stage=levelling levels="41–50"}
 - **Respec at 50:** at the Spirit Guide in Devil's Crossing, refund Raise Skeletons, Undead Legion and Will of the Crypt (40 points, modifiers first).
 - **Skills after the respec:** Necromancer to 40, Blight Burst 12, Rotting Fumes to 12, Spectral Wrath to 10, Ill Omen 10, Shaman to 20, Briarthorn to 16, Heart of the Wild 7, Wendigo Totem 1.
 - **Devotion:** Behemoth 3, Mogdrogen the Wolf 6. Bind Howl of Mogdrogen to Ill Omen.
+- **Gear check:** Wendigo Gaze with the Emblem of the Leaping Mantis from level 40; :spoiler[Lunal'Valgoth's] Waistguard if it drops in the Malmouth Outskirts.
 - **Murmur's power:** no settled binding while levelling; the source binds it to a skill this plan doesn't take. To be confirmed while playing.
 - **Attributes:** Physique.
 
@@ -224,6 +228,113 @@ gear:
 - **Relic option:** Apples of Idunn (level 90) swaps Mogdrogen's Ardor's speed toggle for a cast buff: pets get +225% all damage and +15% speed for 8 s every 24 s, plus +20% pet health, +15% total speed and +40% vitality resistance. It needs one more quickbar button. Pelanis crafts it in the Personal Hideout from Hunger of Limos, Kilrian's Soul, Vicious Jawbone, 15 Electrum Coins and 400,000 Iron Bits.
 - **Silvercore Bolts:** Grimarillion turns its passive damage buff into an active throw. Your pets do the damage, so the loss is small; whether another off-hand component is better is to be confirmed while playing.
 :::
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-act-1 from=00-setup to=03-act-1-cleanup-burrwitch@normal}
+- **Look for:** +Raise Skeletons, +Undead Legion and +Necromancer skills first; then pet damage and pet health (Bonus to All Pets); then Physique and health. Resistances don't matter much yet: only fix one that's very low.
+- **Equip if found:** Warden's Judgment (mace, +3 Raise Skeletons, needs level 12): :spoiler[Warden Krieg] always drops it ([the Warden](step:03-act-1-warden-boss@normal)). Marrow Band (ring, needs 14) and Acolyte's Cord (belt, needs 17) are random Epics with +2 Raise Skeletons and pet health: wear them if they drop.
+- **Swap when:** a piece gives more +Raise Skeletons or pet damage than what you wear; skill bonuses beat armour and raw damage at this stage.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-desert from=04-fg-conclave@normal to=07-fg-eldritch-sun@normal}
+- **Look for:** +Summon Blight Fiend and the skeleton skills above; pet damage, pet acid and poison damage, pet attack speed and pet health.
+- **Equip if found:** Scorpius Pummeler (scepter, +3 Blight Fiend, +3 Briarthorn, needs level 20): scorpions all over the Korvan Sands, the Korvan Plateau and the oases ([the farm step](step:ghol-acid-ritualist-pummeler)), and :spoiler[the Duskreaper] 42% of the time ([his fight](step:06-fg-cult-duskreaper@normal)). Vitriolic Gallstone: craft it at any blacksmith at level 20 from 4 Mutagenic Ichor (insects, scorpions included), 4 Aether Crystals and 2,000 Iron Bits. Korvaak's Burning-Blade (dagger, +3 Raise Skeletons, needs 20): the desert's "Ascended" Korvaak heroes, 15%.
+- **Buy:** Emblem of the Leaping Mantis from the Cult of Bysmiel at Friendly, for the medal later.
+- **Swap when:** you reach level 20: the Pummeler replaces Warden's Judgment, with the Gallstone socketed at once.
+
+:::variant{when="mod:grimarillion"}
+- **Grimarillion:** the Darkest Dawn smith also stocks Warden's Judgment, the Scorpius Pummeler, the Bloodsworn Codex and Zaria's Pendant. Medusa's Sash (belt) is a random Epic from level 25 with big pet damage: wear any version that drops.
+:::
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-act-2 from=09-act-2-arkovia@normal to=11-act-2-broken-hills@normal}
+- **Look for:** +Summon Blight Fiend until it reaches 16, then +Shaman and +Summon Briarthorn once Shaman opens; pet damage and pet health. Start filling resistances toward the cap: Act 3 and 4 hit harder.
+- **Equip if found:** Ascended Casque (helm, +3 Spectral Binding, needs 18): the "aether-touched" outlaw heroes from the Arkovian Foothills to the Rotting Croplands, 15%.
+- **Reputation:** Rovers standing starts at [the Rover camp](step:09-act-2-arkovia-rover-camp@normal). At Respected and level 35 they sell the Rhowari Void Codex (off-hand, pets +36% damage), Rhowari Shoulderguard (+2 Briarthorn) and Rhowari Cuirass (+2 Undead Legion).
+- **Swap when:** a helm or chest with +skills turns up; take it over a plain one with more armour.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-act-3 from=12-act-3-homestead@normal to=15-act-3-side-areas@normal}
+- **Look for:** +Blight Fiend, +Briarthorn and +Shaman; pet damage, pet acid and poison damage, pet health; resistances toward the cap.
+- **Equip if found:** Zaria, the Carver, the optional boss of [the Village of Darkvale](step:14-act-3-darkvale-village@normal), always drops **Zaria's Pendant** (amulet, +1 Shaman, +8% pet health; the level-32 version here) and almost always the **Bloodsworn Codex** (off-hand, +3 Briarthorn). Kill her. **Spectral Crown** (helm, +3 Raise Skeletons, pets +40% damage, needs 30): the Wraith of Sorrows always drops it ([A Stranger in Need](step:14-act-3-darkvale-myla@normal)). **Death-Watcher Pendant** (+1 Necromancer, needs 30): Master Ravok always drops it ([Fort Haron](step:14-act-3-darkvale-ravok@normal)); keep Zaria's Pendant on unless you prefer the Necromancer point.
+- **Swap when:** the Codex takes the off-hand from anything without +Briarthorn; the Crown takes the head from the Casque.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-act-4 from=16-hidden-path@normal to=20-port-valbury@normal}
+- **Look for:** +Blight Fiend, +Briarthorn, +Shaman; pet acid, poison and total damage; pet health; resistances to the cap.
+- **Equip if found:** **Bysmiel-Sect Legguards** (rolled affixes): the Guardian of Bysmiel always drops them, and nothing else does ([the Guardian](step:17-act-4-fort-ikon-bysmiel@normal)); keep a copy whose affixes fill your resistances. **Rhowari Lifecaller** (amulet, +2 Briarthorn, pets +18% damage, needs 40): the Rovers at Honored, the same tier [Rhowari Legacy](step:18-act-4-plains-rhowari-take@normal) needs. Weigh it against Zaria's Pendant.
+- **Swap when:** legguards with resistances you lack beat any plain legs; the Lifecaller replaces Zaria's Pendant only if the pendant's Shaman point matters less to you than pet damage.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-malmouth from=22-aom-gloomwald@normal to=26-aom-crown-hill@normal}
+- **Look for:** +Blight Fiend, +Briarthorn, +Necromancer, +Shaman; pet acid, poison and total damage; pet health. From the respec at 50, +Raise Skeletons and +Undead Legion stop counting.
+- **Equip if found:** **Wendigo Gaze** (medal, +3 Undead Legion, +6% pet speed, needs 40): wendigo heroes around Barrowholm and Ugdenbog, 10-15%; socket the Emblem. **Bound Wraith** (off-hand, +3 Raise Skeletons, pets +44% damage, needs 40): Ugdall half the time, if you banish him ([the Tomb of Ugdall](step:23-aom-ugdenbog-ugdall@normal)). **Ascendant Cowl** (helm, +3 Undead Legion, +3 Briarthorn, pets +40% damage, needs 40): Malmouth's "Ascendant" heroes, about 7%. **:spoiler[Lunal'Valgoth's] Waistguard** (belt, +1 Necromancer, needs 40): half his kills ([the fight](step:24-aom-malmouth-outskirts-bloodsworn@normal)). **Bargoll's Core** (scepter, +3 Blight Fiend, pets +35% damage, needs 40): Bargoll a third of the time, in a hidden area south-east of the Ugdenbog riftgate; the route sends you there later ([the essence errand](step:31-foa-dread-wastes-ugdenbog@normal)), but he's there now.
+- **Swap when:** after the respec at 50, swap skeleton-skill pieces (Spectral Crown, Bound Wraith) for pet damage or Fiend and Briarthorn ones. Keep Wendigo Gaze for its pet speed and the Emblem.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-n-north from=28-foa-frostveil@normal to=34-pass-wrap-up@normal}
+- **Look for:** pet acid, poison and total damage, pet health, +Blight Fiend, +Briarthorn, +Necromancer, +Shaman. Before Elite: fire, cold, lightning, pierce and poison at 105% on the character sheet, so they sit at 80% after Elite's penalty ([the resistance check](step:34-pass-wrap-up-resists@normal)).
+- **Equip if found:** **Blightshard Amulet** (Epic, the level-24 version and up): Grul'Thunn has the best odds, still rare ([the Chthonic tears](step:30-foa-utak-kunar-tears@normal)). **Legion Hand Cannon** or **Legion Voidcutter** (pets +36% damage, needs 50): the Black Legion at Respected. **Legion Conjuration Seal** (ring, +2 Blight Fiend, pets +35% damage, needs 55) and **Legion Mark of the Void** (medal, +2 Raise Skeletons): the Black Legion at Honored.
+- **Swap when:** you're short of the Elite targets: resistances come before pet damage for this swap.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-e-campaign from=01-act-1-devils-crossing@elite to=20-port-valbury@elite}
+- **Look for:** pet acid, poison and total damage, pet health, +Master of Death, +Spectral Binding, +all skills; Physique-heavy gear. Keep the five Elite resistances at 80% after the penalty.
+- **Equip if found:** higher versions of the levelling pieces as you reach their level: Warden's Judgment (52, 70) from [the Warden](step:03-act-1-warden-boss@elite); Zaria's Pendant (52, 70) and the Bloodsworn Codex (50, 70) from Zaria in [the Village of Darkvale](step:14-act-3-darkvale-village@elite); Bysmiel-Sect Legguards (60) from [the Guardian of Bysmiel](step:17-act-4-fort-ikon-bysmiel@elite). **Chains of Brandis** (belt, +1 Shaman, needs 50): Watcher Brandis always drops it, in [High Town](step:20-port-valbury-high-town@elite).
+- **Swap when:** each new version is the same item with bigger numbers: swap the moment you meet its level.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-e-malmouth-desert from=22-aom-gloomwald@elite to=07-fg-eldritch-sun@elite}
+- **Look for:** the same pet stats; +Master of Death and +Spectral Binding; resistances you're short of.
+- **Equip if found:** **Wendigo Gaze** (55, 70): with Barrowholm friendly, [The Feast](step:23-aom-ugdenbog-feast@elite) brings out Handarroth, Ollivioth and Yuvolloth, a third of the time each. **:spoiler[Lunal'Valgoth's] Waistguard** (55, 70): [the fight](step:24-aom-malmouth-outskirts-bloodsworn@elite). **Scorpius Pummeler** (55, 70): :spoiler[the Duskreaper] ([his fight](step:06-fg-cult-duskreaper@elite)) and scorpion heroes. At Respected (level 65): **Coven Lifebinder Mantle** (+2 Blight Fiend, +2 Raise Skeletons) from the Coven, **Wendigo Spellweaver Spaulders** (+2 Briarthorn, pets +60% damage) from Barrowholm, and **Solael Vile Headguard** (+2 Master of Death, pets +60% damage) from the Elite cult.
+- **Swap when:** a faction piece at 65 beats a levelling rare that has no +skills.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-e-north from=28-foa-frostveil@elite to=34-pass-wrap-up@elite}
+- **Look for:** the same pet stats. Before Ultimate: fire, cold, lightning, pierce and poison at 130% on the sheet, aether, chaos, vitality and bleeding at 105%, so all nine sit at 80% after the penalty ([the resistance check](step:34-pass-wrap-up-resists@elite)).
+- **Equip if found:** **Kurn Bloodsoaked Mantle** (+2 Master of Death, pets +60% damage) or **Kurn Void Helm** (pets +60% damage), level 65: the Kurn at Respected. **Blightshard Amulet** (level 65): Grul'Thunn ([the Chthonic tears](step:30-foa-utak-kunar-tears@elite)).
+- **Swap when:** you're short of the Ultimate targets: trade pet damage for resistances until they're met.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-u-act-1-desert from=01-act-1-devils-crossing@ultimate to=07-fg-eldritch-sun@ultimate}
+- **Look for:** pet damage, pet health, +all skills, +Master of Death, +Spectral Binding; all nine resistances at 80% with Ultimate's penalty.
+- **Equip if found:** Warden's Judgment (70) from [the Warden](step:03-act-1-warden-boss@ultimate); Scorpius Pummeler (70, 84) from :spoiler[the Duskreaper] ([his fight](step:06-fg-cult-duskreaper@ultimate)) and scorpion heroes. Legendaries drop far more often on Ultimate: pick up every one, for this build or the keep list.
+- **Swap when:** a higher version reaches your level, or a legendary with pet damage beats a rare.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-u-acts-2-4 from=09-act-2-arkovia@ultimate to=20-port-valbury@ultimate}
+- **Look for:** the same; Physique-heavy pieces for health.
+- **Equip if found:** Zaria's Pendant and the Bloodsworn Codex (70, 84) from Zaria in [the Village of Darkvale](step:14-act-3-darkvale-village@ultimate). Bysmiel-Sect Legguards (75, 84) from [the Guardian of Bysmiel](step:17-act-4-fort-ikon-bysmiel@ultimate): keep the best-rolled copy. **Ignus' Shoulderguards** (+3 Briarthorn): with the Order on Ultimate, Kymon's Chosen can turn hostile; their Nemesis, Curate Ignus, always drops them if he comes for you.
+- **Swap when:** a copy rolls resistances you're missing; legs and belt are where rolled rares fill the gaps.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-u-malmouth-north from=22-aom-gloomwald@ultimate to=34-pass-wrap-up@ultimate}
+- **Look for:** pet damage, pet health, +Necromancer, +Shaman; the nine resistances at 80%.
+- **Equip if found:** Wendigo Gaze (84) and **Soulless Gaze** (helm, +1 Necromancer, needs 75): Handarroth, Ollivioth and Yuvolloth in [The Feast](step:23-aom-ugdenbog-feast@ultimate). **:spoiler[Lunal'Valgoth's] Waistguard** (84): [the fight](step:24-aom-malmouth-outskirts-bloodsworn@ultimate). **Deathwalker's Grace** (boots, level 75) and the Blightshard Amulet: Grul'Thunn has the best odds ([the Chthonic tears](step:30-foa-utak-kunar-tears@ultimate)). Mogdrogen the Wolf turns hostile on Ultimate and drops the final helm, but he's a level 90-100 fight: leave him for [the wolf fight](step:ghol-acid-ritualist-mogdrogen-eyes) in the endgame.
+- **Swap when:** a legendary from the final list drops: wear it from its level, even before the set is complete.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-end-awakening from=40-level-100 to=45-ashes-and-awakening}
+- **Look for:** the final pieces (the gear plan). On rolled rares in the legs and belt: the resistances you're missing, +Necromancer, pet damage. The final sheet holds 80-83% on nine resistances and 13% physical.
+- **Buy:** the Revered augments as each faction gets there ([reputation](step:42-reputation-1-plan), [part 2](step:43-reputation-2-coven)): Ravager's Eye (Barrowholm), Kurn Roc Eye (Kurn), Ateph's Will (Bysmiel), Dreeg's Veilward (Dreeg), Sylvarria's Essence (Coven). The Silvercore Bolts and Mark of Mogdrogen blueprints at Respected with Devil's Crossing and the Rovers.
+- **Equip if found:** the Mogdrogen's Ardor blueprint can be the reward of [The Origin of the Slith](step:42-reputation-1-slith). Awaken the Black Hand, the Blightshard Amulet and each Rotmender's Ring at [the Runed Orb](step:45-ashes-and-awakening-awaken) as soon as you hold the Epic and 8 Ashes of Awakening.
+- **Swap when:** an Awakened piece is made: it replaces its Epic at once.
+::::
+
+::::loot{#ghol-acid-ritualist-loot-end-farm from=21-stormheart-secret to=49-endgame-farm-2}
+- **Look for:** Ghol's Mark, Raiment, Mantle and Reach; Reaper of the Accursed; Deathwalker's Grace; Black Hand of Sanar'Siin; Rotmender's Rings; level-94 rolled copies of the belt and legs.
+- **Equip if found:** **Eyes of Mogdrogen's Chosen** from [the wolf fight](step:ghol-acid-ritualist-mogdrogen-eyes), every win. Ghol's set pieces: :spoiler[Yurra Voideye] (best in Ascendant), :spoiler[Naddo the Anointed] and Rinn'Valgoth roll the set's table, under 0.25% a piece a kill; the rest comes from [the loot farm](step:46-endgame-farm-1-loop). **Rotmender's Ring**: the seven Magi, about 0.4% a kill ([the Magi](step:49-endgame-farm-2-magi)).
+- **Swap when:** a set piece drops: wear it even before the set is complete, and fix resistances on the rares after.
+
+:::variant{when="mod:grimarillion"}
+- **Grimarillion:** Medusa's Sash (level 94) can replace the Waistguard (see the final bracket); it's a random legendary, so keep it from any farm.
+:::
+::::
+
+::::loot{#ghol-acid-ritualist-loot-end-ascension from=50-ascension-1 to=58-final-state}
+- **Look for:** better-rolled copies of the final pieces, and the materials for Ascended affixes: Ashes of Awakening, Soul Fragments, Celestial Lotus, Aspect of Beronath and Aetherial Mutagen.
+- **Equip if found:** nothing new: the gear plan is complete. Re-roll Ascended affixes toward the final sheet's resistances.
+- **Swap when:** a copy rolls better affixes and your nine resistances stay at 80% or more after the swap.
 ::::
 
 :::step{#ghol-acid-ritualist-pummeler kind=grind priority=optional est=30m after=05-fg-korvan-sands-arrive@normal at="The Korvan Sands" grants="Scorpius Pummeler, the levelling scepter for your pets" ifSkipped="Keep your current one-handed weapon; the Bloodsworn Codex and Wendigo Gaze still carry the pets until the respec at 50."}
@@ -279,4 +390,15 @@ On Elite you pick up the pendant after Malmouth, so it goes back the other way.
 2. Return to the desert by riftgate.
 
 Done when: A Mother's Gift is complete.
+:::
+
+:::step{#ghol-acid-ritualist-mogdrogen-eyes kind=grind priority=optional est=30m after=48-superbosses-1-avatar at="Due west of the Aurora Pinnacle riftgate, on Ultimate" grants="Eyes of Mogdrogen's Chosen, the final helm" ifSkipped="Wear your best helm with pet bonuses or the resistances you're missing; you can come back for the fight in any later session."}
+### Optional: Fight Mogdrogen the Wolf for his helm
+**Prep:** level 94 or higher, so you can wear the helm. He's level 90 to 100 and scales up from there, far beyond the campaign's bosses: go in with all nine resistances at 80% and your potions full. His attacks aren't in this guide's research.
+
+1. Take the **Aurora Pinnacle** riftgate and walk due west to **Mogdrogen the Wolf**, where you met him in [The Great White Wolf](step:32-foa-black-citadel-wolf@ultimate).
+2. Talk to him and accept his challenge. On Ultimate he always drops **Eyes of Mogdrogen's Chosen**, with Ascendant mode on or off.
+3. He stays hostile only for the session. If he wins, exit to the main menu, load in again and challenge him once more.
+
+Done when: Eyes of Mogdrogen's Chosen is in your inventory, or you keep your current helm for now and come back once your gear is stronger.
 :::

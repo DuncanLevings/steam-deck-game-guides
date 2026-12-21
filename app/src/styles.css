@@ -103,7 +103,7 @@ p, li, dd { overflow-wrap: anywhere; }
 .field-label { display: block; margin-bottom: 0.3rem; font-size: 0.85rem; color: var(--text-muted); }
 
 .bottomnav {
-  position: fixed; inset: auto 0 0 0; z-index: 20; display: grid; grid-template-columns: repeat(5, 1fr);
+  position: fixed; inset: auto 0 0 0; z-index: 20; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr;
   height: var(--nav-h); background: var(--bg); border-top: 1px solid var(--border);
 }
 .bottomnav a {
@@ -635,7 +635,7 @@ label.btn { position: relative; }
 .sync-panel details { margin-block: .6rem; }
 .sync-panel input { max-width: 100%; font: inherit; box-sizing: border-box; }
 
-/* Build plan: bracket and goal rows, stages, gear cards (ui-guidelines.md → Characters and builds). */
+/* Build tab: bracket, goal, loot and keep rows, stages, gear cards (ui-guidelines.md → Characters and builds). */
 .plan-row { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
 .plan-row + .plan-row { margin-top: 0.4rem; }
 .plan-row.is-warn { border-color: var(--warn); }
@@ -644,7 +644,11 @@ label.btn { position: relative; }
 .plan-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.1rem; min-height: var(--tap); padding: 0.5rem 0.75rem 0.5rem 0.25rem; background: none; border: 0; color: var(--text); text-align: left; cursor: pointer; }
 .plan-title:disabled { cursor: default; color: var(--text); }
 .plan-body { padding: 0 0.85rem 0.6rem; }
-.current-bracket { margin: 0 0 0.75rem; }
+/* Loot watch: not checkable, so the row opens from its full width. */
+.loot-row > summary { list-style: none; padding-left: 0.85rem; }
+.loot-row > summary::-webkit-details-marker { display: none; }
+.character-header { margin-bottom: 0.5rem; }
+.keep-toggle { margin-top: 0.5rem; }
 .stage { margin-top: 0.5rem; }
 .stage > summary { display: flex; flex-direction: column; justify-content: center; min-height: var(--tap); cursor: pointer; list-style: none; }
 .stage > summary::-webkit-details-marker { display: none; }

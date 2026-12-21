@@ -8,10 +8,10 @@ import { evalWhen, parseWhen, specializePass, whenToString } from '../app/src/li
 import { buildPhases, orderPhases } from '../app/src/lib/build-route.ts';
 import { accountDone, characterTerms, emptyProgress, newCharacter } from '../app/src/lib/store.ts';
 import { routeFor } from '../app/src/lib/route.ts';
-import { catchUp, currentBracket, goalOverdue } from '../app/src/lib/build-plan.ts';
+import { catchUp, currentBracket, goalOverdue, keepItems, lootByPlace } from '../app/src/lib/build-plan.ts';
 import type { BuildMeta } from '../app/src/content-types.ts';
 
-const emptyBuild: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: [], stages: [], brackets: [], goals: [], gear: [] };
+const emptyBuild: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: [], stages: [], brackets: [], goals: [], gear: [], loot: [] };
 const done = { status: 'done' as const, at: '' };
 
 function fixture() {
@@ -29,7 +29,7 @@ function fixture() {
     steps: Object.fromEntries(steps.map((s) => [s.id, s])),
     coverage: { achievements: [{ id: 'goal', name: 'Goal', steps: ['start', 'mod', 'old'] }], collectibles: [] },
   };
-  const prog: GameProgress = { progressSchemaVersion: 1, gameId: 'test', activeMods: [], modsChosen: true, steps: {}, revealedSpoilers: [], reachedPhases: [], pinned: [], lastRoute: '', notes: '', options: [], picks: {}, goals: {}, accountSteps: {}, terms: [] };
+  const prog: GameProgress = { progressSchemaVersion: 1, gameId: 'test', activeMods: [], modsChosen: true, steps: {}, revealedSpoilers: [], reachedPhases: [], pinned: [], lastRoute: '', notes: '', kept: {}, options: [], picks: {}, goals: {}, accountSteps: {}, terms: [] };
   return { m, prog, item: m.coverage.achievements[0] };
 }
 
@@ -195,4 +195,27 @@ test('account-scope goals count any character, including removed ones; character
   assert.equal(coverageStatus(m, prog, own), 'unfinished', 'per character');
   const stats = coverageStats(m, prog);
   assert.deepEqual([stats.account, stats.character], [{ total: 1, got: 1 }, { total: 1, got: 0 }]);
+});
+
+test('the loot watch shows the block covering the next step, with the rest before or after it', () => {
+  const { m, prog } = fixture();
+  const build = { ...emptyBuild, loot: [{ id: 'b-loot-1', from: 'p0', to: 'p0' }, { id: 'b-loot-2', from: 'p1', to: 'p2' }] };
+  const ids = (x: ReturnType<typeof lootByPlace>) => [x.earlier.map((l) => l.id), x.current?.id, x.later.map((l) => l.id)];
+  assert.deepEqual(ids(lootByPlace(m, prog, build)), [[], 'b-loot-1', ['b-loot-2']]);
+  prog.steps.start = done;
+  assert.deepEqual(ids(lootByPlace(m, prog, build)), [['b-loot-1'], 'b-loot-2', []]);
+  prog.steps.next = done;
+  prog.steps.future = done;
+  assert.deepEqual(ids(lootByPlace(m, prog, build)), [['b-loot-1', 'b-loot-2'], undefined, []], 'every step handled: all behind');
+});
+
+test('the keep list shows items from the player\'s place on, for the active mods', () => {
+  const { m, prog } = fixture();
+  const item = (id: string, where: string, when?: string) => ({ id, item: id, why: '', where, ...(when ? { when } : {}) });
+  m.keep = [item('keep-a', 'start'), item('keep-b', 'p1'), item('keep-c', 'future'), item('keep-d', 'p2', 'mod:extra')];
+  assert.deepEqual(keepItems(m, prog, true).map((k) => k.id), ['keep-a', 'keep-b', 'keep-c']);
+  prog.steps.start = done;
+  assert.deepEqual(keepItems(m, prog, true).map((k) => k.id), ['keep-b', 'keep-c'], 'items behind the next step drop out');
+  assert.deepEqual(keepItems(m, prog, false).map((k) => k.id), ['keep-a', 'keep-b', 'keep-c'], 'show all keeps them');
+  assert.ok(keepItems(m, { ...prog, terms: ['extra'] }, true).some((k) => k.id === 'keep-d'));
 });

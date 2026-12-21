@@ -50,6 +50,17 @@ gear:
 - **Skills:** respec into Dawn Strike once the Dawn Blade is equipped.
 ::::
 
+::::loot{#slime-slayer-loot-early from=00-setup to=03-trial-caves@normal}
+- **Look for:** wands and staffs with +Spirit; any ring with light damage.
+- **Equip if found:** the [Potion](db:items/potion) belt slot upgrade from the cave chests.
+- **Swap when:** a wand beats your current one on Spirit, even with a lower attack.
+::::
+
+::::loot{#slime-slayer-loot-tower from=02-the-tower to=03-trial-caves@hard}
+- **Look for:** the :spoiler[Dawn Blade] on the tower floors; light-resistance armour for the warden.
+- **Swap when:** the blade drops; switch the build to its final stage.
+::::
+
 :::step{#slime-slayer-gel kind=grind priority=recommended est=15m after=01-first-steps-slime-grind grants="Slime Gel for the light charm"}
 ### Farm Slime Gel
 Keep fighting slimes in the den's outer ring until one drops Slime Gel.

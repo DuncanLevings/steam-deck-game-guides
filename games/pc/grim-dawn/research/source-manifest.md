@@ -26,6 +26,7 @@ Add one entry per stable source ID:
 - Original research files and claim IDs: data.md
 - Evidence locators: record paths in data.md
 - Next action: decode vendor stock, devotion cap, monster resist validation
+- Loot tables (2026-12-21, loot.md): reverse reference graph over all records (item → loot tables → creatures, chests, blueprints, merchants), per-kill chances from slot chances and table weights, and creature regions from the full world map's per-level placed records (`gdx3/resources/Levels.arc`, 2,044 levels; Grimarillion's map 2,028). Tools `source-notes/tools/lootgraph.py`, `lootq.py`, `lootsrc.py`, `lootsum.py`, `lootprob.py`, `levelrefs.py`, `levelcand.py`, `bossonly.py`; output in `source-notes/loot/`. Gaps: regions are riftgate regions, not area names; script-spawned bosses unplaced; respawn rules and per-difficulty quest reward tables not decoded.
 
 ### D002 — Grimarillion v98 mod files
 

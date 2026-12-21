@@ -1,4 +1,4 @@
-// A checkable build-plan row (bracket or goal): check circle, one-line title, and details that open in place.
+// A checkable build-plan row (bracket, goal or keep-list item): check circle, one-line title, and details that open in place.
 import { useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { Icon } from './Icon';
@@ -14,14 +14,16 @@ interface Props {
   children?: ComponentChildren;
   open?: boolean;
   warn?: boolean;
+  /** What the check means, for its accessible name ("done", or "kept" on the keep list). */
+  verb?: string;
 }
 
-export function PlanRow({ done, label, title, sub, onToggle, children, open: initiallyOpen = false, warn }: Props) {
+export function PlanRow({ done, label, title, sub, onToggle, children, open: initiallyOpen = false, warn, verb = 'done' }: Props) {
   const [open, setOpen] = useState(initiallyOpen);
   return (
     <div class={`plan-row ${done ? 'is-done' : ''} ${warn ? 'is-warn' : ''}`}>
       <div class="plan-head">
-        <button class="check" aria-pressed={done} aria-label={done ? `Undo done: ${label}` : `Mark done: ${label}`} onClick={onToggle}>
+        <button class="check" aria-pressed={done} aria-label={done ? `Undo ${verb}: ${label}` : `Mark ${verb}: ${label}`} onClick={onToggle}>
           {done && <Icon name="check" />}
         </button>
         <button class="plan-title" aria-expanded={children ? open : undefined} onClick={() => setOpen(!open)} disabled={!children}>

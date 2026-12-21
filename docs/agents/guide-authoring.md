@@ -11,6 +11,10 @@ How to create (or extend) a game guide. Follow the stages in order. **Stages 1, 
 - **Permadeath games: zero-loss.** Every death means a reset to the last in-game save, because a dead unit usually locks out recruits, supports or endings.
 - **Save discipline: in-game saves only.** No emulator save states or rewind, ever. See the next section; it applies to every game.
 - **Replayable build-driven games** (action RPGs such as Grim Dawn, where each playthrough follows a build): **one shared route** written once, adjusted per character by **build files** (`content-schema.md` → Characters, passes and builds). Builds come only from build guides or planner links the owner brings; never invent one. No Hardcore character mode: the owner never plays one (2026-12-17).
+- **Loot and build games (owner, 2026-12-21).** In a loot-driven game with builds (action RPGs such as Grim Dawn), the guide must answer "what do I equip, and what do I keep?" at every point of the route:
+  - **Character content lives on its own page**, reached from the main navigation: levelling brackets, skills, devotions, attributes, gear and goals. The route page stays the shared route; it doesn't carry levelling notes.
+  - **Build loot watch:** for each stage of the route, the build says what to look for and equip: the stats and affixes that matter at that point, named items worth equipping and where they drop on the route ahead, and when to swap. Never only a levelling and a final tier.
+  - **Keep list (any build):** along the route, flag items worth stashing for future builds (set pieces, rare legendaries, blueprints, monster-only drops, crafting materials that gate endgame recipes), with where they come from on the route.
 - **Achievement sets are checklist content only (owner, 2026-12-09).** For emulated games, the RetroAchievements set (or a similar community set) is a *source* for the 100% checklist: its achievements go into `coverage.json` and map to steps the owner ticks off in the app. The owner never uses the integration: no RetroAchievements account or login, no Hardcore mode, no automatic unlocks or pop-ups, and the setup never depends on the ROM hash the set supports. Pick the ROM for the game and its mods, not for the set. Achievements whose conditions read emulator data still map to in-game actions.
 
 ## Save discipline (owner rule, every game)
@@ -194,7 +198,7 @@ Before setting `status: "complete"`:
 - [ ] Every skippable step that affects others has `ifSkipped` and `affects`
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Every phase's steps sit in `::area` bands in play order (phases with no logical in-game place, such as device setup, may omit areas), each area has `ends=`, each step inside one has `at=`, and no step ends an area while a later step in it still has work
-- [ ] Build-driven games: every build has sources with their patch, its brackets cover every stage it lists, every random-drop detour accepts a fallback, every goal with a deadline has `by`, and the build is checked in the app (route order, inserts, current bracket, goals) with the build chosen
+- [ ] Build-driven games: every build has sources with their patch, its brackets cover every stage it lists, every random-drop detour accepts a fallback, every goal with a deadline has `by`, loot blocks (`::::loot`) cover the whole route in order, the pack's `keep.json` flags items worth keeping for other builds, and the build is checked in the app's Build tab (route order, inserts, current bracket, loot watch, keep list, goals) with the build chosen
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
 - [ ] Where game data was decoded: databases are generated from it, and the data audit was re-run after the last edit with its counts in `research/audit.md`

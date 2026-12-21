@@ -36,6 +36,8 @@ interface SharedProgress {
   helpLevel?: HelpLevel;
   pinned: string[];
   notes: string;
+  /** Keep-list items (keep.json) the player has stashed: account-wide, like account-scope coverage. */
+  kept: Record<string, StepState>;
 }
 
 /** One playthrough. Games without `characters` in game.json have exactly one, shown nowhere. */
@@ -139,7 +141,7 @@ export function newCharacter(id: string, name: string, createdAt: string): Chara
 export function emptyProgress(gameId: string): GameSave {
   return {
     progressSchemaVersion: PROGRESS_SCHEMA, gameId, activeMods: [], modsChosen: false,
-    revealedSpoilers: [], pinned: [], notes: '', account: { steps: {} },
+    revealedSpoilers: [], pinned: [], notes: '', kept: {}, account: { steps: {} },
     characters: { [FIRST_CHARACTER]: newCharacter(FIRST_CHARACTER, 'Character 1', '') },
     activeCharacter: FIRST_CHARACTER, removedCharacters: [],
   };
@@ -419,6 +421,16 @@ export function setPick(gameId: string, key: string, option: string | null, step
   });
 }
 
+/** Marks (or clears) a keep-list item as kept, for every character of the game. */
+export function setKept(gameId: string, itemId: string, status: StepState['status'] | null) {
+  updateCharacters(gameId, (g) => {
+    const kept = { ...g.kept };
+    if (status) kept[itemId] = { status, at: new Date().toISOString() };
+    else delete kept[itemId];
+    return { ...g, kept };
+  });
+}
+
 /** Ticks (or clears) a build goal for the active character. */
 export function setGoal(gameId: string, goalId: string, status: StepState['status'] | null) {
   updateCharacters(gameId, (g) => {
@@ -509,6 +521,7 @@ export async function mergeBackup(b: Backup) {
       ...cur, characters, removedCharacters,
       activeCharacter: characters[cur.activeCharacter] ? cur.activeCharacter : Object.keys(characters)[0],
       account: { steps: newest(cur.account.steps, incoming.account.steps) },
+      kept: newest(cur.kept, incoming.kept),
       activeMods: cur.modsChosen ? cur.activeMods : incoming.activeMods,
       modsChosen: cur.modsChosen || incoming.modsChosen,
       revealedSpoilers: union(cur.revealedSpoilers, incoming.revealedSpoilers),

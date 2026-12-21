@@ -1,7 +1,9 @@
-// A build's plan against the character's progress: current stage and bracket, goals that are due, and catch-up.
-import type { BuildGoal, BuildMeta, GameManifest, StepMeta } from '../content-types';
+// A build's plan against the character's progress: current stage and bracket, goals that are due, catch-up,
+// the loot watch for where the player is, and the keep list.
+import type { BuildGoal, BuildMeta, GameManifest, KeepItem, StepMeta } from '../content-types';
 import type { GameProgress } from './store';
-import { isSettled, visibleSteps } from './content';
+import { isSettled, nextStep, phaseIndex, visibleSteps } from './content';
+import { evalWhen } from './when';
 
 type Bracket = BuildMeta['brackets'][number];
 
@@ -51,4 +53,33 @@ export function goalCounts(m: GameManifest, prog: GameProgress, build: BuildMeta
 export function catchUp(m: GameManifest, prog: GameProgress, build: BuildMeta): StepMeta[] {
   const { order, at } = position(m, prog);
   return order.slice(0, Math.max(at, 0)).filter((s) => s.build === build.id && !isSettled(prog, s.id));
+}
+
+/** Where the player is: the route index of the phase holding the next step; past the end once every step is handled. */
+export function currentPhaseIndex(m: GameManifest, prog: GameProgress): number {
+  const next = nextStep(m, prog);
+  return next ? phaseIndex(m, next.phase) : m.phases.length;
+}
+
+type Loot = BuildMeta['loot'][number];
+
+/** The build's loot blocks split around the player's place: blocks already behind, the one covering it, and those ahead. */
+export function lootByPlace(m: GameManifest, prog: GameProgress, build: BuildMeta): { earlier: Loot[]; current?: Loot; later: Loot[] } {
+  const at = currentPhaseIndex(m, prog);
+  const out: { earlier: Loot[]; current?: Loot; later: Loot[] } = { earlier: [], later: [] };
+  for (const l of build.loot) {
+    if (phaseIndex(m, l.to) < at) out.earlier.push(l);
+    else if (phaseIndex(m, l.from) > at) out.later.push(l);
+    else out.current = l;
+  }
+  return out;
+}
+
+/** The phase a keep-list item can first be had in (its where= is a step or a phase). */
+export const keepPhase = (m: GameManifest, k: KeepItem) => m.steps[k.where]?.phase ?? k.where;
+
+/** Keep-list items for the active mods; with ahead, only those at or after the player's place on the route. */
+export function keepItems(m: GameManifest, prog: GameProgress, ahead: boolean): KeepItem[] {
+  const at = currentPhaseIndex(m, prog);
+  return (m.keep ?? []).filter((k) => evalWhen(k.when, prog.terms) && (!ahead || phaseIndex(m, keepPhase(m, k)) >= at));
 }

@@ -10,7 +10,7 @@ import {
   type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock, type CompiledBuild,
 } from '../../app/src/content-types.ts';
 import { parseWhen, modsInWhen, passesInWhen, termsInWhen, specializePass, whenToString } from '../../app/src/lib/when.ts';
-import { readCharacters, compileBuilds } from './builds.ts';
+import { readCharacters, compileBuilds, readKeep } from './builds.ts';
 import { modMentionChecker } from './mod-mentions.ts';
 import { parseMarkdown, renderNodes, renderInline, slugify, toString, HELP_TIERS, type RenderContext } from './markdown.ts';
 
@@ -464,6 +464,14 @@ export function compilePack(dir: string): CompiledPack {
     },
   });
   for (const w of doneWhenMissing) errors.push(`${w}: grind must contain a "Done when:" line`);
+  const keep = readKeep({
+    dir, P, errors, hasCharacters: !!g.characters, steps, phaseIds: new Set(phases.map((p) => p.id)), checkWhen, mentions: modMentions.text,
+    render: (md, where, prefix) => {
+      const ctx = newCtx(gameId, where, prefix, errors);
+      allRefs.push({ ctx, file: where });
+      return renderInline(md, ctx);
+    },
+  });
 
   // ---- coverage
   const cov = readJson<{ achievements?: CoverageItem[]; collectibles?: CoverageItem[] }>(path.join(dir, 'coverage.json'), errors) ?? {};
@@ -604,13 +612,14 @@ export function compilePack(dir: string): CompiledPack {
   // ---- ID lock (permanence)
   // Every copy of a written phase file is published.
   const writtenIdx = g.writtenThrough ? phaseIds.indexOf(g.writtenThrough) : -1;
-  const publishedStepIds = [...phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps), ...builds.flatMap((b) => [...b.steps, ...b.brackets.map((x) => x.id), ...b.goals.map((x) => x.id)])];
+  // Build brackets, goals and loot blocks, and keep entries, are permanent too: progress or the ids.lock is keyed on them.
+  const planIds = [...builds.flatMap((b) => [...b.brackets, ...b.goals, ...b.loot].map((x) => x.id)), ...(keep ?? []).map((x) => x.id)];
+  const publishedStepIds = [...phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps), ...builds.flatMap((b) => b.steps), ...planIds];
   const lockFile = path.join(dir, 'ids.lock.json');
   if (fs.existsSync(lockFile)) {
     const locked: string[] = JSON.parse(fs.readFileSync(lockFile, 'utf8')).steps ?? [];
-    // Build brackets and goals are permanent too: progress is keyed on them.
-    const buildIds = new Set(builds.flatMap((b) => [...b.brackets.map((x) => x.id), ...b.goals.map((x) => x.id)]));
-    for (const id of locked) if (!steps[id] && !buildIds.has(id)) errors.push(`${P('ids.lock.json')}: published step "${id}" was removed or renamed — restore it and use deprecated= instead`);
+    const plan = new Set(planIds);
+    for (const id of locked) if (!steps[id] && !plan.has(id)) errors.push(`${P('ids.lock.json')}: published step "${id}" was removed or renamed — restore it and use deprecated= instead`);
   }
 
   // ---- search docs
@@ -657,7 +666,7 @@ export function compilePack(dir: string): CompiledPack {
     characters: g.characters ? Object.fromEntries(Object.entries({ passes, options, choices, builds }).filter(([, v]) => v.length)) : undefined,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
-    databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, phases, handbook, steps, coverage, media,
+    databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, keep: keep?.length ? keep : undefined, phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };
   // Repeated phases report the same problem once per copy.

@@ -124,6 +124,7 @@ export function reconcile(base: Save, local: Save, remote: Save, choices: Choice
     ...r, notes, ...pick(mods(b), mods(l), mods(r), 'mods'),
     characters, activeCharacter: active, removedCharacters,
     account: { steps: mergeSteps(b.account.steps, l.account.steps, r.account.steps, choose) },
+    kept: mergeSteps(b.kept, l.kept, r.kept, choose),
     revealedSpoilers: members(b.revealedSpoilers, l.revealedSpoilers, r.revealedSpoilers),
     pinned: members(b.pinned, l.pinned, r.pinned),
     helpLevel: l.helpLevel === b.helpLevel ? r.helpLevel : l.helpLevel,

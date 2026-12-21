@@ -22,7 +22,7 @@ export function GamePage({ m, prog, title, back, fab, meta, children }: Props) {
       <TopBar title={title} back={back ?? '/'} meta={meta} actions={<GameTopActions m={m} prog={prog} />} />
       <main class="page">{children}</main>
       {fab && <NextFab m={m} prog={prog} />}
-      <BottomNav gameId={m.id} />
+      <BottomNav m={m} />
     </div>
   );
 }

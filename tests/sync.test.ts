@@ -131,3 +131,13 @@ test('progressive reveal covers phases reached by any character', () => {
   char(s).reachedPhases = ['p1'];
   assert.deepEqual(viewOf(s.game).reachedPhases.sort(), ['p1', 'p3']);
 });
+
+test('kept keep-list items are per game and merge from both devices', () => {
+  const base = initial('demo');
+  const deck = structuredClone(base), pc = structuredClone(base);
+  deck.game.kept.a = { status: 'done', at: '2026-12-21' };
+  pc.game.kept.b = { status: 'done', at: '2026-12-21' };
+  assert.deepEqual(Object.keys(reconcile(base, deck, pc).save.game.kept).sort(), ['a', 'b']);
+  const { kept: _, ...older } = base.game;
+  assert.deepEqual(migrate(older as typeof base.game).kept, {}, 'records from before the keep list get an empty one');
+});

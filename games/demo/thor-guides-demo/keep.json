@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "keep-time-crystal",
+      "item": "[Time Crystal](db:items/time-crystal)",
+      "why": "Every later build uses it to rewind a lost turn; there are only three in the game.",
+      "where": "01-first-steps-shop",
+      "source": "Sold once by the village shop",
+      "group": "Consumables"
+    },
+    {
+      "id": "keep-dawn-blade",
+      "item": ":spoiler[Dawn Blade]",
+      "why": "The best light weapon for any build, and it can't be found twice.",
+      "where": "02-the-tower-sword",
+      "group": "Weapons"
+    },
+    {
+      "id": "keep-bonus-ring",
+      "item": "Rare ring from the bonus dungeon",
+      "why": "Only drops there; a later healer build wants it.",
+      "where": "01-first-steps-bonus-dungeon",
+      "when": "mod:rebalance-plus",
+      "group": "Jewellery"
+    }
+  ]
+}

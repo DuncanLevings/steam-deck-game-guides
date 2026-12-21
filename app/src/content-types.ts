@@ -175,6 +175,9 @@ export interface BuildMeta {
   brackets: { id: string; stage: string; levels: string }[];
   goals: BuildGoal[];
   gear: { slot: string; tiers: { stage: string; item: string; via?: string; fallback?: string }[] }[];
+  /** Loot watch: what to look for and equip over a stretch of the route, phase `from` to phase `to` (inclusive),
+   *  in route order without overlaps. HTML in builds/<id>.json. */
+  loot: { id: string; from: string; to: string }[];
 }
 
 /** Something that builds up beside the route. target, unlocks and gear text are inline HTML. */
@@ -189,7 +192,20 @@ export interface BuildGoal {
   steps?: string[];
 }
 
-export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[] }
+export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[]; loot: { id: string; html: string }[] }
+
+/** keep.json: an item worth stashing for future builds. item, why and source are inline HTML. */
+export interface KeepItem {
+  id: string;
+  item: string;
+  why: string;
+  /** Step or phase id: the first place on the route it can be had. */
+  where: string;
+  /** How it's had there ("Rare drop from the warden"). */
+  source?: string;
+  group?: string;
+  when?: string;
+}
 
 /** Per-character play. Account-scope coverage comes with the last rollout part. */
 export interface CharactersConfig {
@@ -225,6 +241,8 @@ export interface GameManifest {
   characters?: CharactersConfig;
   /** Interactive matchup lookups (e.g. a type chart), placed in content with ::matchup{id=…}. */
   matchups?: MatchupChart[];
+  /** Items worth keeping for future builds (keep.json); games with characters only. */
+  keep?: KeepItem[];
   phases: PhaseMeta[];
   handbook: HandbookMeta[];
   steps: Record<string, StepMeta>;
