@@ -70,3 +70,8 @@
 - https://raw.githubusercontent.com/PCSX2/pcsx2/master/bin/resources/GameIndex.yaml — compat 5, EETimingHack, halfPixelOffset 4, nativeScaling 1. Fallback runtime only. PCSX2 wiki pages blocked (403).
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
+
+### R01 — relay response (RetroAchievements comments, speedrun.com forums/guides)
+- Captured: research/relay/R01-ra-challenges.response.md (git-ignored), 2026-12-21, via owner's ChatGPT/Codex relay.
+- Coverage: RA game 3070 page (first group only) and Abridged Novalis comments; speedrun.com rac1 forums index and guides index. Findings only for Abridged Novalis (climb the right part of the rock wall, pushing diagonally left into the vine crevice; the achievement counts when the Chairman cutscene plays; freeing him without it did not count for one player).
+- Not reached: later RA achievement pages (bot check), speedrun.com resources Google Doc (needs JavaScript).

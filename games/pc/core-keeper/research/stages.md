@@ -254,3 +254,15 @@ From the decoded data [D1] unless noted.
 - Attack detail for the Atlantean Worm beyond G1 and W01.
 - Solo strategies marked "inference", and every fight on Hard: no source shows a solo Hard clear.
 - Full text of Core Codex II to IV (owner download, see relay/requests.md).
+
+## Corrections from the second walkthrough (2026-12-21)
+
+These replace anything above that disagrees. Detail and pages: codex-walkthrough.md.
+
+- **Urschleim** already roams the Passage; the Slime Cell is for repeat fights.
+- **Nimruza** is summoned on the rune in her dungeon, whose walls (1,279) need Sulfur Bombs. **S.A.H.A.B.A.R.** is summoned at the console in his hall. Both repeat.
+- **King Slime** suits the time just after the Great Wall and repeats with a new idol.
+- **Atlantean Worm** comes after the Shimmering Frontier (solarite and the Brave Merchant).
+- **Oblidra** roams all of Breaker's Reach.
+- **Herald Void Neuron** has no use yet in this version.
+- **Excluded:** the spot 14 tiles from a slime boss where it does not react. It is an AI gap, not an intended system.

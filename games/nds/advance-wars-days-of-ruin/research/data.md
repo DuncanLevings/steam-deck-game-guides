@@ -23,8 +23,8 @@ In Git Bash, set `MSYS_NO_PATHCONV=1` before `nds-extract`, or its path pattern 
 
 | Id | Table | Where | Check |
 |---|---|---|---|
-| D01 | 26 units: cost, move, ammo, vision, range, fuel | overlay 0, RAM `0x21b5c6c`, 112 bytes each | `check-units.mjs`: ammo and fuel match on 701 deployed units across 25 of 26 types (the Seaplane is never pre-deployed). Two scripted exceptions: C2's Tank has no ammo, C19's War Tank has no ammo and 10 fuel. Ten pre-deployed Trial Maps store 100/100, read as full. Cost, move, vision and range still need a written source |
-| D02 | Damage chart, primary and secondary weapons, 26 × 26 | same records, offsets 24 and 56 | Internal consistency only so far (unarmed units are all zero, air-only weapons hit only air). **Needs a check against a written chart** |
+| D01 | 26 units: cost, move, ammo, vision, range, fuel | overlay 0, RAM `0x21b5c6c`, 112 bytes each | `check-units.mjs`: ammo and fuel match on 701 deployed units across 25 of 26 types (the Seaplane is never pre-deployed). Two scripted exceptions: C2's Tank has no ammo, C19's War Tank has no ammo and 10 fuel. Ten pre-deployed Trial Maps store 100/100, read as full. 11 prices and 10 move values in S002 agree, and so do its Artillery, Rockets, Missiles, Battleship and Anti-Tank ranges |
+| D02 | Damage chart, primary and secondary weapons, 26 × 26 | same records, offsets 24 and 56 | 7 matchups quoted by LP Archive (S002) all agree, such as Bomber on War Tank 75 and Submarine on Cruiser 20. Unarmed units are all zero |
 | D03 | 26 chapters and 38 Trial Maps: name, day limit, fog, COs, links | overlay 0, RAM `0x21b30e0`, 80 bytes each | Day limits match Wars World News' published 100-point limits on 6 of 6 maps seen in search extracts (C1 to C4, T1, T22). Names match on T1, T22, T29 and T34 |
 | D04 | Starting forces, including HP, ammo and fuel | `/dispos/` | C2 matches StrategyWiki exactly, including the 80% HP Recon and the Tank with no ammo |
 | D05 | Scripted waves | `/dispos/cmpNN_MM` | C6, C24 and C25 not yet checked against a walkthrough |

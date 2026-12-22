@@ -141,3 +141,12 @@ All read 2026-12-21. "Search" = seen only as a search-result summary.
 - K21 https://steamcommunity.com/app/1621690/discussions/0/3394049806870607906/ (search)
 - K22 https://steamcommunity.com/app/1621690/discussions/0/6413763717219016860/ (search)
 - K23 Steam discussion thread on solo pausing under app 1621690 (search; exact thread not isolated)
+
+## Second pass (2026-12-21)
+
+Detail and sources: gap-research.md.
+
+- An unforced install on the Deck should be the **native Linux** build, so Proton must be chosen by hand.
+- **The game keeps running without focus** (its startup code turns on background running). Opening the guide does not pause it. Until tested, open the guide only from a walled-in, safe spot.
+- The native build's mod.io failure has a two-file fix; Proton avoids it. One player reports poor Proton speed on a Deck, so test both.
+- Still unknown: Workshop script mods on the native build, sleep and resume, solo pause, the default R4 binding.

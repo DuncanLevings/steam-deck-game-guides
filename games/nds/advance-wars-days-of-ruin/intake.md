@@ -38,6 +38,6 @@ Intake answers from the owner, 2026-12-21. Replaces the draft-skeleton notes. It
 
 - Steam Deck. Not tested by the owner as far as the pack records. The emulator recommendation comes from `research/device-compat.md`.
 
-## Outstanding
+## Cover
 
-- Cover art for the library tile (owner to supply).
+- Supplied by the owner on 2026-12-21. The library copy is `media/cover.jpg`; the original is in the private source library.

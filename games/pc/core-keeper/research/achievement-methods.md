@@ -48,12 +48,12 @@ Route order: rows 1-10 follow RD's recommendation; the rest as gear allows. On H
 | Achievement | Item and parts |
 |---|---|
 | The Rune Song | Rune Parchment (Cloaked Merchant, 2,000 coins, after the Core is activated) + Broken Handle (large maze, Ruins) + Chipped Blade (Chipped Blade Temple, Azeos) + Clear Gemstone (medium maze, Ruins) |
-| The Phantom Spark | Glyph Parchment (treasury, Sunken Sea) + Channeling Gemstone, Fractured Limbs, Energy String (Broken Core rooms at about 550-800 tiles) |
+| The Phantom Spark | Glyph Parchment (treasury, Sunken Sea) + Channeling Gemstone, Fractured Limbs, Energy String (Broken Core rooms at about 550-800 tiles) + Empty Crystal (Cloaked Merchant). The treasury needs the Admin Key chain (codex-walkthrough.md) |
 | The Soul Seeker | Cipher Parchment (Igneous) + Ancient Pickaxe (White Whistle Shrine, Desert); craft near the Ancient Forge |
 | Wielder of Legends | Stormbringer: Obliteration Ray (Pyrdra per RD; decoded loot also lists chests and turrets) + materials at a Rift Statue, The Passage |
 | The Titan Breath | Coiled Branch (Druidra) + Magma Rod (Pyrdra) + Frozen Orb (Crydra) |
 | The Credence of Ruin | Schematic Parchment (Otherworldly Merchant) + Mortar Housing (S.A.H.A.B.A.R.) + Void-Forged Barrel and Sanctified Firing Core (Breaker's Reach gauntlet and figurine puzzle) |
-| The Veil Crux | five scepters on the pedestals of the Legendary Scepter Temple (about 600 tiles) |
+| The Veil Crux | Blightbloom Scepter, Runestone Scepter, Pandoric Scepter, Abyssal Scepter, Hollowcore Scepter on the five pedestals of the temple in the Desert (about 600 tiles). The Pandoric Scepter needs the Passage |
 
 ## Gear, looks and stats (7)
 - **Rock and Stone!** Ring of Rock in one ring slot, Ring of Stone in the other, either order. Both drop from walls, chests and brutes (Stone: copper tier; Rock: iron tier). [Y02, Y03]
@@ -78,7 +78,7 @@ Easiest: look 4 or 5 (hair colour free; a fan guide calls style 3 bald).
 ## Pets (3)
 - **Your Very First** Incubate any egg and use the cracked egg (the unlock is on using it). Glurch's Oozy Egg is early. [Y02]
 - **Pet Prodigy** One equipped pet to level 10, about 99,700 XP; Beast Boosters and Rare Candy speed it. [Y02, Y07]
-- **I want 'em all!** One chest holding, with the chest open, either all 8 colours of one species, or five different slime pets (Orange, Blue, Purple, Lava, Prince), which count as one group. The slime route uses fixed boss drops except Prince Slime (source not captured), against random colours. [Y02; which five: the ids in code]
+- **I want 'em all!** One chest holding, with the chest open, either all 8 colours of one species, or five different slime pets (Orange, Blue, Purple, Lava, Prince), which count as one group. The slime route uses fixed boss drops except Prince Slime (its egg is a guaranteed King Slime drop), against random colours. [Y02; which five: the ids in code]
 
 ## Cattle, farming, cooking, fishing (6)
 - **A Good Life** Let any farm animal eat (tray in pen). [Y01, Y02]
@@ -90,7 +90,7 @@ Easiest: look 4 or 5 (hair colour free; a fan guide calls style 3 bald).
 
 ## Exploration and other (4)
 - **Beam Me Up** Activate the Core waypoint and one other (or a portal), stand at a waypoint and teleport from it. [Y02]
-- **The Heart of the Cards** All nine Oracle Cards, craft the Oracle Deck (SYS-ORACLE). [Y02, Y24]
+- **The Heart of the Cards** Use the Thread of Fate with all nine Oracle Cards to make the Oracle Deck (SYS-ORACLE). [Y02, Y24]
 - **A Strange Song** Play the Tune of Tempest: D F D' D F D' (keys X V W X V W; D' is the upper octave) on any instrument. Read from the melody table. [Y02]
 - **Racer's Garage** One open chest holding a Primitive, Renegade and Speeder Go-Kart. [Y02, Y12]
 

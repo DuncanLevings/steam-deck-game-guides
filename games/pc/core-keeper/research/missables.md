@@ -16,3 +16,6 @@ No permanently missable achievement was found. The world stays open after the st
 ## Time-limited in name only
 
 Seasonal items: use the season override. It is a game setting, changed from outside a world (systems.md, SYS-SEASON).
+- **Obliteration Ray** cannot be crafted: keep the first one for the Stormbringer.
+- **Veil Crux scepters:** keep one each of Runestone, Blightbloom, Abyssal, Hollowcore and Pandoric. Placed ones appear to stay there.
+- **Used up in a world:** battle arenas work once each; Searpents, Crystal Snails and Nilipedes do not come back.

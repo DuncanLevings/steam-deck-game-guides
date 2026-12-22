@@ -109,7 +109,7 @@ Source: Y18; Y01 Souls.
 
 ## SYS-TRAVEL — Waypoints, portals, minecarts
 Source: Y19, Y12.
-- Walk near a waypoint to activate; waypoints and built portals are one network. Portals need a charge (about 6 min). Waypoints can be drilled up and moved. Recall Idol returns to the Core. Bed sets spawn.
+- Walk near a waypoint to activate; waypoints and built portals are one network. Portals need a charge (10 min per the game text and the Codex; one fan site says 6). Waypoints can be drilled up and moved. Recall Idol returns to the Core. Bed sets spawn.
 - Rails: Railway Forge (from Copper Workbench); Minecart faster than Wonky Minecart.
 
 ## SYS-AUTO — Electricity and automation
@@ -135,8 +135,8 @@ Source: Y23; Y01 Menu OverrideSeason/TurnOffSeasons; Y02 ServerPrefsData.seasonO
 
 ## SYS-ORACLE — Oracle cards
 Source: Y24; Y03.
-- Nine: Entity (Malugaz), Aura (dig spots), Brilliance (Ancient Crates), Wisdom and Metropolis (scene-only), Inspiration (City Dungeon chest, Caveling Scholar), Radiance (Desert dig spots), Temperance (Desert fishing items), Endurance (Charred Crate). Combine with Thread of Fate (a dig-spot drop) into the Oracle Deck.
-- Wisdom: CitySewers scene (decoded). Metropolis: source not found, gap. Thread of Fate requirement in the deck recipe: decoded recipe lists only the nine cards; check in game.
+- Nine: Entity (Malugaz), Aura (dig spots), Brilliance (Ancient Crates), Wisdom (scene-only), Metropolis (Vending Machine), Inspiration (City Dungeon chest, Caveling Scholar), Radiance (Desert dig spots), Temperance (Desert fishing items), Endurance (Charred Crate). Combine with Thread of Fate (a dig-spot drop) into the Oracle Deck.
+- Wisdom: CitySewers scene (decoded). Metropolis: the working Vending Machine in the Forlorn Metropolis (decoded). The Thread of Fate is needed: it carries the deck recipe and the nine cards are its materials.
 
 ## SYS-MUSIC — Music and instruments
 Source: Y25; Y02 MelodyData.
@@ -165,7 +165,7 @@ Source: Y26 "save-data"; Y01 Menu CreatedSaveBackup.
 - In a Rush: threshold "unclear" in guide; code needs bonuses above +100%.
 - Cherry trees: guide says plant 10; code counts 10 existing trees not belonging to generated scenes.
 - Beam Me Up: "use a waypoint"; code needs a teleport started from a waypoint.
-- Portal charge: 6 min (RD/Fandom) against 10 in the game text. Seed words (Fandom) unverified.
+- Portal charge: 10 min (game text, Codex) over 6 (RD, Fandom). Seed words (Fandom) unverified.
 - 1.3.1.1-1.3.1.3 change no combat or skill rules (Y29); RD pages are 1.3.1.0.
 
 ## Gaps

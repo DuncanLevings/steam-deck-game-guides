@@ -57,7 +57,7 @@ Done when: you have the Magic Hammer.
 1. Walk back out of the dark maze through the door you came in, cross the back ledge of the bridge room and go through the door on the **right**.
 2. Four Terrorpins wait here. Hit each with the **Hammer** (or the floor next to it) to flip it over, then slash it before it rights itself. Open the chest in the middle: the **Compass**.
 3. Take either staircase at the top down to a dark, U-shaped basement. Light the torch by the stairs with the Lamp. Pick up the **blue rupees** lying on the floor, and dodge the two Bubbles (flaming skulls).
-4. At the bottom of the U, the left chest holds **arrows** and the right one a **small key**. Don't open the locked door at the south end of this basement: it wastes a key.
+4. At the bottom of the U, the left chest holds **arrows** and the right one a **small key**. Keep it for the next door: every key in this palace has a door waiting for it.
 5. Go back up to the compass room and use the key on the door at the **bottom**.
 6. The spike room below has a chest on its left side. Lift the **left skull**, walk around to the chest and open it: **5 rupees**. That's the palace's 13th chest.
 

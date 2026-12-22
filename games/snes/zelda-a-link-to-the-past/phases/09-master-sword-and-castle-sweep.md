@@ -52,7 +52,7 @@ Done when: you have the Ether Medallion and you're in the Sanctuary.
 
 :::step{#09-master-sword-and-castle-sweep-castle-chests kind=collect priority=required est=10m learn="hb:10-dungeons#coming-back-later" at="Below the Sanctuary"}
 ### Open the three chests behind the cracked sewer wall
-These are the last three of the castle's ten chests outside its tower. The tower's two finish the set in the next phase.
+These are the last castle chests outside its tower. The tower's two chests, in the next phase, complete the castle's set.
 
 1. In the Sanctuary, :spoiler[the old man lies wounded: soldiers have taken the princess back to the castle].
 2. Go back through the door you first came in by: north into the room with the two levers, then north again into the room full of rats, and take the stairs down into the big dark sewer room.

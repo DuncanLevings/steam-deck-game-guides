@@ -26,3 +26,10 @@ Status: complete (2026-12-21). Next: Stage 2 research. Builds are picked from a 
 - **Starting point:** new world and new character (owner, 2026-12-21)
 - **Cover art:** supplied by the owner (media/Core_Keeper.jpg); shipped as media/cover.jpg (200×300, 17 KB)
 - **Extra spoiler notes:** not stated
+
+## Research gate answers (owner, 2026-12-21)
+
+- **Builds:** Summoner (first character), Stormbringer drill, Magic barrier. Ranged chakram not chosen.
+- **All recipes:** the 100 dishes the achievement needs, plus the best dishes for the chosen builds.
+- **Core Codex II, III, IV:** download approved; private source library only.
+- **Gaps:** not accepted yet. The owner wants another research pass before the route skeleton.

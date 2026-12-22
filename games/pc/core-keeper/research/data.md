@@ -40,7 +40,7 @@ Decoded 2026-12-21 [D1]. Private tools and output: `source-notes/tools/` and `so
 ### Limits
 
 - Boss health shown in the data is computed from level at Normal. How rounding and player count apply is unread.
-- Untraced: Oracle Card "Metropolis" (no drop table or scene lists it).
+- Oracle Card "Metropolis": stock of the working Vending Machine (scenes CityQuarters2, CityHarbor, CityStore, CityBath). The Broken Vending Machine sells nothing.
 - 31 loot tables have no owner in the entity data. They are fishing, presents and biome tables chosen in code.
 - Mods change these numbers. MiniBalance and Smart Loot are the main ones (mod-data.md).
 
@@ -85,4 +85,6 @@ Level and Normal health from the data; multiply health by 1.5 for Hard. The haun
 | Credence of Ruin | yes | Two parts in excavation puzzle scenes, one from S.A.H.A.B.A.R. |
 | Veil Crux | yes | Placed whole in its own dungeon scene |
 
-Scene objects (tools/scenes.cjs): every object placed directly in a hand-built scene resolves. The Rift Statue stands in the PassageCraftingRuins scene. The Wisdom card is in the contents of an object in the CitySewers scene; the Metropolis card is in no scene.
+Scene objects (tools/scenes.cjs): every object placed directly in a hand-built scene resolves. The Rift Statue stands in the PassageCraftingRuins scene. The Wisdom card is in the contents of an object in the CitySewers scene.
+
+Veil Crux temple (LegendaryScepterCenterScene): five pedestals, each accepting one item: Blightbloom Scepter, Runestone Scepter, Pandoric Scepter, Abyssal Scepter, Hollowcore Scepter. Items are flagged as locked in place once set.

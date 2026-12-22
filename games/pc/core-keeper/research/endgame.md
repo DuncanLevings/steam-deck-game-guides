@@ -30,4 +30,4 @@ Core Commander, then Urschleim and Nimruza, then S.A.H.A.B.A.R. and Oblidra. All
 
 ## Legendary order (planning view)
 
-Rune Song first (its parts are all in the first two circles), Soul Seeker once drills supply bars, Phantom Spark after the Core Commander area opens, Titan Breath with the hydras, Stormbringer in the Passage, Credence of Ruin in Breaker's Reach. Veil Crux: own dungeon; when it can be reached still needs settling.
+Rune Song first (its parts are all in the first two circles), Soul Seeker once drills supply bars, Phantom Spark around Omoroth (all its parts are in the Sunken Sea, plus the Empty Crystal from the Cloaked Merchant), Titan Breath with the hydras, Stormbringer in the Passage, Credence of Ruin in Breaker's Reach. Veil Crux after the Passage: its temple is in the Desert, but the Pandoric Scepter is made at a Rift Statue.

@@ -4,18 +4,19 @@
   "title": "Advance Wars: Days of Ruin",
   "series": "advance-wars",
   "platform": "nds",
-  "edition": "North American release",
+  "edition": "Nintendo DS, North American release (YW2E, revision 0)",
   "status": "draft",
   "writtenThrough": null,
+  "cover": "media/cover.jpg",
   "goal": "full-100",
   "device": {
-    "runsVia": "DS emulator on Steam Deck",
+    "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",
     "compat": "unknown",
-    "notes": "Device setup is pending verification.",
+    "notes": "Planned from the Pokémon Platinum pack's DS research. Unconfirmed on the Deck.",
     "verified": false
   },
   "difficulty": {
-    "setting": "Standard campaign with S-rank targets",
+    "setting": "S rank on every chapter and Trial Map",
     "notes": ""
   },
   "theme": {

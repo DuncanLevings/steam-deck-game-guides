@@ -14,13 +14,17 @@ export function modMentionChecker(mods: ModDef[], errors: string[]) {
     id: m.id,
     re: new RegExp(`(?<![\\w-])(?:${[m.name, ...(m.aliases ?? [])].map(escape).join('|')})(?![\\w-])`, 'i'),
   }));
-  // Try every on/off combination of the mods the conditions name. Any other mod can be off,
-  // so leaving it out gives the same answer and keeps packs with many mods fast.
+  /** True when no mod combination without `id` satisfies every condition. */
   const inScope = (whens: string[], id: string) => {
-    const named = mods.map((m) => m.id).filter((m) => whens.some((w) => new RegExp(`mod:${escape(m)}(?![\\w-])`).test(w)));
-    for (let bits = 0; bits < 1 << named.length; bits++) {
-      const active = named.filter((_, i) => bits & (1 << i));
-      if (!active.includes(id) && whens.every((w) => evalWhen(w, active))) return false;
+    // Trying every combination of all mods is 2^n, so vary only the mods the conditions name, plus one
+    // unnamed mod: that is enough to cover `vanilla`, which depends on whether any mod is active.
+    const named = new Set(whens.flatMap((w) => [...w.matchAll(/mod:([a-z0-9-]+)/g)].map((m) => m[1])));
+    const others = mods.map((m) => m.id).filter((m) => m !== id);
+    const unnamed = others.find((m) => !named.has(m));
+    const varied = others.filter((m) => named.has(m) || m === unnamed);
+    for (let bits = 0; bits < 1 << varied.length; bits++) {
+      const active = varied.filter((_, i) => bits & (1 << i));
+      if (whens.every((w) => evalWhen(w, active))) return false;
     }
     return true;
   };
