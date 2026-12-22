@@ -12,7 +12,7 @@ Bring the lost smith home but keep the Master Sword as it is: the tempering wait
 
 :::step{#18-smiths-and-the-south-smith kind=story priority=required est=12m missable="Accepting the smiths' offer to temper the Master Sword now loses the swordless final-tower achievement for good: they take a sword only once. Answer no every time until phase 31." learn="hb:07-equipment-and-upgrades#sword-upgrades,hb:09-light-and-dark-world#the-magic-mirror" at="South of the village"}
 ### Bring the lost smith home, and keep your sword
-1. Leave the Village of Outcasts by its south side and walk west. A small **frog-like creature** hops about in a pen of dark skull rocks, where the Light World has its library.
+1. You restart on the Pyramid. Reach the **Village of Outcasts** as in phase 17 (Mirror, Flute to Kakariko, the Lost Woods warp tile). Leave the village by its south side and walk west. A small **frog-like creature** hops about in a pen of dark skull rocks, where the Light World has its library.
 2. Lift the skulls with the **Titan's Mitt** (**A**) and talk to him. He starts following you.
 3. Walk back through the village and go one screen east, to the burned-out house. Stand on open ground (not on the ruin) and use the **Magic Mirror**. In the Light World he turns back into a **smith**.
 4. Go into the **smithy** in front of you. He walks to his bench and the two smiths are reunited.
@@ -54,6 +54,8 @@ Done when: you're in the Light World with the chest following you.
 :::variant{when="mod:redux"}
 The Flute is called the **Ocarina** here. Point 7 is where it is in the original game.
 :::
+
+Item card: [Bottle](db:items/item-16).
 
 Done when: you own four bottles.
 ::::

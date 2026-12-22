@@ -12,7 +12,7 @@ The Book opens the palace door. The first flying-tile room here is the earliest 
 
 :::step{#05-desert-palace-silent-man kind=achievement priority=required est=4m achievement="a-cure-for-the-muteness" at="On the way into the desert"}
 ### Lift the sign beside the silent man
-1. From Link's house, go south into the **Great Swamp**, then west along the narrow pass that leads into the desert.
+1. From Kakariko, walk south past the library and east to Link's house. From there go south into the **Great Swamp**, then west along the narrow pass that leads into the desert.
 2. On that pass, a man sits in the upper right part of the screen beside a **sign**. Talking to him gets nothing.
 3. Stand next to the sign and lift it with **A**. Toss it aside. Now he talks.
 
@@ -51,6 +51,8 @@ The entrance hall is huge and open, spread over several screens. **Leevers** pop
 3. **Compass:** cross the hall to its east side and open the **locked door** with your key. Kill the three **Popos**; the door at the top opens. Open the chest: the **Compass**.
 4. **Big Key:** go north into the long room with **cannons** on rails along the walls. Walk between their shots to the chest: the **Big Key**.
 
+Dungeon card: [Desert Palace](db:dungeons/dungeon-06) (chests, keys, boss and reward).
+
 Done when: you hold the Map, Compass and Big Key.
 :::
 
@@ -60,6 +62,8 @@ Done when: you hold the Map, Compass and Big Key.
 2. Lift the jars from outside the Beamos's beam. The **top-left (north-west) jar** hides a floor switch. Step on it to open the door to the north. The other jars hold hearts, arrows and magic.
 3. Go up and open the **big chest**: the **Power Glove**. You can now lift light-coloured rocks (not the dark ones) with **A**.
 4. That's all four chests in this palace.
+
+Item card: [Power Glove](db:items/item-1b).
 
 Done when: you have the Power Glove.
 :::
@@ -142,6 +146,8 @@ If either condition fails, press **R3** before saving, load the file, walk back 
 5. With one left, keep well back from every patch and step out of its row or column the moment it bursts. Fire once the rocks have flown past.
 6. Any hit to you, or a sword swing that connects: press **R3**, load the file and start again.
 :::
+
+Boss card: [:spoiler[Lanmolas]](db:bosses/sprite-54).
 
 Done when: all three are gone and you weren't hurt once.
 ::::

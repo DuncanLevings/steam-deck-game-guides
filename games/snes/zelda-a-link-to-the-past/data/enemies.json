@@ -1,0 +1,934 @@
+{
+ "id": "enemies",
+ "entries": [
+  {
+   "id": "sprite-00",
+   "name": "Raven",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "4 in the Light World, 8 in the Dark World",
+   "contact": "Light World: ½ / ½ / ½ hearts (mail doesn't help). Dark World: 3 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 3: magic jars (drops on half of kills)",
+   "found": ":spoiler[Dark World overworld], Light World overworld"
+  },
+  {
+   "id": "sprite-01",
+   "name": "Vulture",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "6",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 3 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-02",
+   "name": "Stalfos head",
+   "hp": "255",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 128 / 64 / 32 / 16)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang 1 · Hookshot nothing · Sword beam 2\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": "Spawned by other enemies or room events"
+  },
+  {
+   "id": "sprite-08",
+   "name": "Octorok",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2 in the Light World, 4 in the Dark World",
+   "contact": "Light World: 1 / ½ / ¼ hearts. Dark World: 2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": ":spoiler[Dark World overworld], Light World overworld"
+  },
+  {
+   "id": "sprite-0a",
+   "name": "Octorok (four-way)",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2 in the Light World, 4 in the Dark World",
+   "contact": "Light World: 1 / ½ / ¼ hearts. Dark World: 2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-0d",
+   "name": "Buzz Blob",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "3",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a fairy\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 3: magic jars (drops on half of kills)",
+   "found": "Light World overworld",
+   "notes": "Touching it while it crackles shocks you through the sword. Magic Powder turns it into a fairy."
+  },
+  {
+   "id": "sprite-0e",
+   "name": "Snapdragon",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "12",
+   "contact": "3 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 6 / 3 / 2 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-0f",
+   "name": "Octoballoon",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 16 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-11",
+   "name": "Hinox",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "20",
+   "contact": "3 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 10 / 5 / 3 / 2)\n- Spin attack: 4 / 8 / 16 / 64\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang stuns · Hookshot nothing · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-12",
+   "name": "Moblin",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "4",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-13",
+   "name": "Helmasaur",
+   "firstSeen": "12-palace-of-darkness-items",
+   "hp": "4",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang nothing · Hookshot stuns · Sword beam 2\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "[Palace of Darkness](db:dungeons/dungeon-0c), :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "notes": "Armoured at the front: hit it from behind or the side, or throw something."
+  },
+  {
+   "id": "sprite-15",
+   "name": "Anti-Fairy (Bubble)",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder turns it into a fairy\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": ":spoiler[[Eastern Palace](db:dungeons/dungeon-04)], :spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ice Palace](db:dungeons/dungeon-12)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], Light World caves",
+   "notes": "Magic Powder turns it into a fairy that heals you.",
+   "tags": [
+    "ids 15, 77"
+   ]
+  },
+  {
+   "id": "sprite-17",
+   "name": "Hoarder (bush)",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2",
+   "contact": "None",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod 64 · Lamp flame 64 · Ice Rod 64 · Magic Powder turns it into a slime\n- Bombos 64 · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-18",
+   "name": "Mini Moldorm",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "3",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder turns it into a slime\n- Bombos burns · Ether 16 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": ":spoiler[[Tower of Hera](db:dungeons/dungeon-14)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], Light World caves"
+  },
+  {
+   "id": "sprite-19",
+   "name": "Poe",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "8",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 64 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 64 / 16 / 16\n- Hammer 64 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "Dark World overworld, Light World overworld"
+  },
+  {
+   "id": "sprite-20",
+   "name": "Sluggula",
+   "firstSeen": "20-misery-mire-items",
+   "hp": "8",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb nothing\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": "[Misery Mire](db:dungeons/dungeon-0e)"
+  },
+  {
+   "id": "sprite-22",
+   "name": "Ropa",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "8",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-23",
+   "name": "Red Bari",
+   "firstSeen": "12-palace-of-darkness-items",
+   "hp": "2",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Palace of Darkness](db:dungeons/dungeon-0c), :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Ice Palace](db:dungeons/dungeon-12)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "notes": "Splits into two small Baris when killed. Electrified at times: wait for it to stop flashing."
+  },
+  {
+   "id": "sprite-24",
+   "name": "Blue Bari",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": ":spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)], :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ice Palace](db:dungeons/dungeon-12)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], :spoiler[Dark World caves], Light World caves",
+   "notes": "Electrified at times: wait for it to stop flashing before you slash."
+  },
+  {
+   "id": "sprite-26",
+   "name": "Hardhat Beetle",
+   "firstSeen": "08-tower-of-hera",
+   "hp": "32 or 6 (two colours)",
+   "contact": "2 / 1 / ½ hearts, or 1 / ½ / ¼ hearts (by colour)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow nothing · Silver Arrow 100 · Bomb stuns\n- Boomerang nothing · Hookshot stuns · Sword beam 2\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "[Tower of Hera](db:dungeons/dungeon-14), :spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], :spoiler[Dark World caves]"
+  },
+  {
+   "id": "sprite-27",
+   "name": "Deadrock",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "Can't be killed",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder turns it into a slime\n- Bombos nothing · Ether nothing · Quake turns it into a slime\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "Light World overworld",
+   "notes": "Turns to stone when hit and can't be killed. Powder or Quake turns it into a slime."
+  },
+  {
+   "id": "sprite-3e",
+   "name": "Hoarder (rock)",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2",
+   "contact": "None",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod 64 · Magic Powder turns it into a slime\n- Bombos 64 · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-41",
+   "name": "Blue soldier",
+   "hp": "6",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 3 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02), :spoiler[[Castle tower](db:dungeons/dungeon-08)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], :spoiler[Dark World overworld], :spoiler[Light World overworld]"
+  },
+  {
+   "id": "sprite-42",
+   "name": "Green soldier",
+   "hp": "4",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02), :spoiler[Light World overworld]"
+  },
+  {
+   "id": "sprite-43",
+   "name": "Red spear soldier",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 3 / 4 / 16 (hits to kill: 4 / 3 / 2 / 1)\n- Spin attack: 3 / 4 / 16 / 16\n- Hammer 4 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": ":spoiler[[Castle tower](db:dungeons/dungeon-08)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], Light World overworld"
+  },
+  {
+   "id": "sprite-44",
+   "name": "Blue soldier (charging)",
+   "firstSeen": "10-castle-tower-wizard",
+   "hp": "6",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 3 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "[Castle tower](db:dungeons/dungeon-08)"
+  },
+  {
+   "id": "sprite-45",
+   "name": "Red soldier (charging)",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 3 / 4 / 16 (hits to kill: 4 / 3 / 2 / 1)\n- Spin attack: 3 / 4 / 16 / 16\n- Hammer 4 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Dark World overworld, Light World overworld"
+  },
+  {
+   "id": "sprite-46",
+   "name": "Blue archer soldier",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "6",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 3 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 5: arrows and hearts (drops on half of kills)",
+   "found": ":spoiler[[Castle tower](db:dungeons/dungeon-08)], Light World overworld"
+  },
+  {
+   "id": "sprite-47",
+   "name": "Green bush soldier",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "4",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 5: arrows and hearts (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-48",
+   "name": "Red javelin soldier",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 3 / 4 / 16 (hits to kill: 4 / 3 / 2 / 1)\n- Spin attack: 3 / 4 / 16 / 16\n- Hammer 4 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 3: magic jars (drops on half of kills)",
+   "found": ":spoiler[[Castle tower](db:dungeons/dungeon-08)], Light World overworld"
+  },
+  {
+   "id": "sprite-49",
+   "name": "Red bush soldier",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 3 / 4 / 16 (hits to kill: 4 / 3 / 2 / 1)\n- Spin attack: 3 / 4 / 16 / 16\n- Hammer 4 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-4a",
+   "name": "Bomb soldier",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 3 / 4 / 16 (hits to kill: 4 / 3 / 2 / 1)\n- Spin attack: 3 / 4 / 16 / 16\n- Hammer 4 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-4b",
+   "name": "Green knife soldier",
+   "hp": "4",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02), :spoiler[Light World caves], :spoiler[Light World overworld]"
+  },
+  {
+   "id": "sprite-4c",
+   "name": "Geldman",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "4",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 64 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod 64 · Lamp flame 64 · Ice Rod 8 · Magic Powder nothing\n- Bombos 64 · Ether 16 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-4d",
+   "name": "Toppo",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Light World overworld",
+   "notes": "A creature in the tall grass; one achievement wants it hit."
+  },
+  {
+   "id": "sprite-4e",
+   "name": "Popo",
+   "firstSeen": "03-eastern-palace",
+   "hp": "2",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "[Eastern Palace](db:dungeons/dungeon-04), :spoiler[[Desert Palace](db:dungeons/dungeon-06)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)]",
+   "tags": [
+    "ids 4e, 4f"
+   ]
+  },
+  {
+   "id": "sprite-51",
+   "name": "Armos",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 64 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether 16 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 5: arrows and hearts (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-55",
+   "name": "Zora",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": ":spoiler[Dark World overworld], Light World overworld"
+  },
+  {
+   "id": "sprite-56",
+   "name": "Walking Zora",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-58",
+   "name": "Sand Crab",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "2",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-5b",
+   "name": "Spark",
+   "firstSeen": "08-tower-of-hera",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether nothing · Quake stuns\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Tower of Hera](db:dungeons/dungeon-14), :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], :spoiler[Dark World caves]",
+   "tags": [
+    "ids 5b, 5c"
+   ]
+  },
+  {
+   "id": "sprite-5d",
+   "name": "Roller (spiked log)",
+   "firstSeen": "21-turtle-rock-entry",
+   "hp": "Can't be killed",
+   "contact": "3 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Turtle Rock](db:dungeons/dungeon-18)",
+   "tags": [
+    "ids 5d, 5e, 5f, 60"
+   ]
+  },
+  {
+   "id": "sprite-61",
+   "name": "Beamos",
+   "firstSeen": "05-desert-palace",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Desert Palace](db:dungeons/dungeon-06), :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-64",
+   "name": "Debirando",
+   "firstSeen": "05-desert-palace",
+   "hp": "4",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod 64 · Lamp flame 64 · Ice Rod 8 · Magic Powder nothing\n- Bombos 64 · Ether 16 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "[Desert Palace](db:dungeons/dungeon-06)"
+  },
+  {
+   "id": "sprite-66",
+   "name": "Wall cannon",
+   "firstSeen": "05-desert-palace",
+   "hp": "Can't be killed",
+   "contact": "None",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Desert Palace](db:dungeons/dungeon-06), :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "tags": [
+    "ids 66, 67, 68, 69"
+   ]
+  },
+  {
+   "id": "sprite-6a",
+   "name": "Ball and Chain Trooper",
+   "hp": "16",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 2 / 8 / 16 (hits to kill: 8 / 8 / 2 / 1)\n- Spin attack: 2 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns briefly · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02), :spoiler[[Castle tower](db:dungeons/dungeon-08)]"
+  },
+  {
+   "id": "sprite-6b",
+   "name": "Cannon soldier",
+   "hp": "3",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod 8 · Magic Powder nothing\n- Bombos 16 · Ether freezes · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Spawned by other enemies or room events"
+  },
+  {
+   "id": "sprite-6d",
+   "name": "Rat",
+   "hp": "2 in the Light World, 8 in the Dark World",
+   "contact": "Light World: ¼ / ⅛ / ⅛ hearts. Dark World: 2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02), :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[Light World caves]"
+  },
+  {
+   "id": "sprite-6e",
+   "name": "Rope",
+   "hp": "4 in the Light World, 8 in the Dark World",
+   "contact": "Light World: ½ / ½ / ½ hearts (mail doesn't help). Dark World: 2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder turns it into a slime\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02)"
+  },
+  {
+   "id": "sprite-6f",
+   "name": "Keese",
+   "hp": "1 in the Light World, 4 in the Dark World",
+   "contact": "Light World: ¼ / ⅛ / ⅛ hearts. Dark World: 2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Hyrule Castle and the sewers](db:dungeons/dungeon-02), :spoiler[[Castle tower](db:dungeons/dungeon-08)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[Light World caves]"
+  },
+  {
+   "id": "sprite-71",
+   "name": "Leever",
+   "firstSeen": "05-desert-palace",
+   "hp": "4",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Desert Palace](db:dungeons/dungeon-06)"
+  },
+  {
+   "id": "sprite-7c",
+   "name": "Green Stalfos",
+   "firstSeen": "20-misery-mire-items",
+   "hp": "24",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 12 / 6 / 3 / 2)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang nothing · Hookshot nothing · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether 16 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "[Misery Mire](db:dungeons/dungeon-0e), :spoiler[[Turtle Rock](db:dungeons/dungeon-18)]"
+  },
+  {
+   "id": "sprite-7d",
+   "name": "Blade trap",
+   "firstSeen": "20-misery-mire-items",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Misery Mire](db:dungeons/dungeon-0e), :spoiler[[Ice Palace](db:dungeons/dungeon-12)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-7e",
+   "name": "Firebar",
+   "firstSeen": "08-tower-of-hera",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Tower of Hera](db:dungeons/dungeon-14), :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ice Palace](db:dungeons/dungeon-12)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "tags": [
+    "ids 7e, 7f"
+   ]
+  },
+  {
+   "id": "sprite-80",
+   "name": "Fire snake",
+   "firstSeen": "15-swamp-palace-items",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Swamp Palace](db:dungeons/dungeon-0a), :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-81",
+   "name": "Hover",
+   "firstSeen": "15-swamp-palace-items",
+   "hp": "4",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether 16 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "[Swamp Palace](db:dungeons/dungeon-0a)"
+  },
+  {
+   "id": "sprite-82",
+   "name": "Anti-Fairy ring",
+   "firstSeen": "03-eastern-palace",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Eastern Palace](db:dungeons/dungeon-04)"
+  },
+  {
+   "id": "sprite-83",
+   "name": "Green Eyegore / Goriya",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "16",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 64 / 64 (hits to kill: 8 / 4 / 1 / 1)\n- Spin attack: 4 / 64 / 64 / 16\n- Hammer 64 · Arrow 64 · Silver Arrow 24 · Bomb 4\n- Boomerang nothing · Hookshot nothing · Sword beam 2\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 5: arrows and hearts (drops on half of kills)",
+   "found": ":spoiler[[Eastern Palace](db:dungeons/dungeon-04)], :spoiler[[Desert Palace](db:dungeons/dungeon-06)], :spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], Light World caves",
+   "notes": "Only takes damage while its eye is open."
+  },
+  {
+   "id": "sprite-84",
+   "name": "Red Eyegore / Goriya",
+   "firstSeen": "03-eastern-palace",
+   "hp": "8",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing (hits to kill: — / — / — / —)\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow 4 · Silver Arrow 100 · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Pack 5: arrows and hearts (drops on half of kills)",
+   "found": "[Eastern Palace](db:dungeons/dungeon-04), :spoiler[[Desert Palace](db:dungeons/dungeon-06)], :spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "notes": "Only arrows hurt it, while its eye is open."
+  },
+  {
+   "id": "sprite-85",
+   "name": "Yellow Stalfos",
+   "firstSeen": "03-eastern-palace",
+   "hp": "8",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder turns it into a slime\n- Bombos burns · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "[Eastern Palace](db:dungeons/dungeon-04), :spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)]"
+  },
+  {
+   "id": "sprite-86",
+   "name": "Kodongo",
+   "firstSeen": "08-tower-of-hera",
+   "hp": "0: any hit that does damage kills it",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Tower of Hera](db:dungeons/dungeon-14), :spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)]"
+  },
+  {
+   "id": "sprite-8a",
+   "name": "Spike block",
+   "firstSeen": "12-palace-of-darkness-items",
+   "hp": "Can't be killed",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Palace of Darkness](db:dungeons/dungeon-0c), :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-8b",
+   "name": "Gibdo",
+   "firstSeen": "16-skull-woods-items",
+   "hp": "32",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 16 / 8 / 4 / 2)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow nothing · Silver Arrow 100 · Bomb 4\n- Boomerang stuns · Hookshot nothing · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 3: magic jars (drops on half of kills)",
+   "found": "[Skull Woods](db:dungeons/dungeon-10), :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-8e",
+   "name": "Terrorpin",
+   "firstSeen": "12-palace-of-darkness-items",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod freezes · Magic Powder nothing\n- Bombos 64 · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "[Palace of Darkness](db:dungeons/dungeon-0c)",
+   "notes": "Flip it with the Hammer, then hit the belly."
+  },
+  {
+   "id": "sprite-8f",
+   "name": "Zol",
+   "firstSeen": "15-swamp-palace-items",
+   "hp": "4",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang stuns · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Swamp Palace](db:dungeons/dungeon-0a), :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ice Palace](db:dungeons/dungeon-12)]"
+  },
+  {
+   "id": "sprite-90",
+   "name": "Wallmaster",
+   "firstSeen": "16-skull-woods-items",
+   "hp": "8",
+   "contact": "¼ / ⅛ / ⅛ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot nothing · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 16 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "[Skull Woods](db:dungeons/dungeon-10), :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "notes": "Grabs Link and sends him back to the dungeon entrance."
+  },
+  {
+   "id": "sprite-91",
+   "name": "Stalfos Knight",
+   "firstSeen": "23-ice-palace",
+   "hp": "64",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 32 / 16 / 8 / 4)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang 1 · Hookshot nothing · Sword beam 2\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 4: bombs (drops on every kill)",
+   "found": "[Ice Palace](db:dungeons/dungeon-12)"
+  },
+  {
+   "id": "sprite-94",
+   "name": "Pirogusu / flying tile",
+   "firstSeen": "05-desert-palace",
+   "hp": "2",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "[Desert Palace](db:dungeons/dungeon-06), :spoiler[[Tower of Hera](db:dungeons/dungeon-14)], :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-95",
+   "name": "Laser eye",
+   "firstSeen": "20-misery-mire-items",
+   "hp": "Can't be killed",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Misery Mire](db:dungeons/dungeon-0e), :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]",
+   "tags": [
+    "ids 95, 96, 97, 98"
+   ]
+  },
+  {
+   "id": "sprite-99",
+   "name": "Pengator",
+   "firstSeen": "23-ice-palace",
+   "hp": "16",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 8 / 4 / 2 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 3: magic jars (drops on half of kills)",
+   "found": "[Ice Palace](db:dungeons/dungeon-12)"
+  },
+  {
+   "id": "sprite-9a",
+   "name": "Kyameron",
+   "firstSeen": "15-swamp-palace-items",
+   "hp": "4",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod 64 · Lamp flame 64 · Ice Rod freezes · Magic Powder nothing\n- Bombos 64 · Ether freezes · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Swamp Palace](db:dungeons/dungeon-0a)"
+  },
+  {
+   "id": "sprite-9b",
+   "name": "Wizzrobe",
+   "firstSeen": "20-misery-mire-items",
+   "hp": "2",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 1 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod 8 · Magic Powder nothing\n- Bombos 64 · Ether 16 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "[Misery Mire](db:dungeons/dungeon-0e), :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-9c",
+   "name": "Zoro",
+   "firstSeen": "20-misery-mire-items",
+   "hp": "4",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "[Misery Mire](db:dungeons/dungeon-0e), :spoiler[[Turtle Rock](db:dungeons/dungeon-18)]"
+  },
+  {
+   "id": "sprite-9d",
+   "name": "Babasu",
+   "firstSeen": "23-ice-palace",
+   "hp": "4",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder nothing\n- Bombos burns · Ether 64 · Quake 64\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "[Ice Palace](db:dungeons/dungeon-12)"
+  },
+  {
+   "id": "sprite-a1",
+   "name": "Freezor",
+   "firstSeen": "23-ice-palace",
+   "hp": "16",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / 16 (hits to kill: — / — / — / 1)\n- Spin attack: nothing / nothing / 16 / 16\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod burns · Lamp flame burns · Ice Rod nothing · Magic Powder nothing\n- Bombos burns · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Ice Palace](db:dungeons/dungeon-12)"
+  },
+  {
+   "id": "sprite-a5",
+   "name": "Blue Zazak",
+   "firstSeen": "17-thieves-town-items",
+   "hp": "4",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Thieves' Town](db:dungeons/dungeon-16), :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-a6",
+   "name": "Red Zazak",
+   "firstSeen": "17-thieves-town-items",
+   "hp": "8",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 64\n- Boomerang stuns · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Thieves' Town](db:dungeons/dungeon-16), :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-a7",
+   "name": "Stalfos",
+   "firstSeen": "03-eastern-palace",
+   "hp": "4",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 64 · Magic Powder turns it into a slime\n- Bombos burns · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 6: small mixed drops (drops on half of kills)",
+   "found": "[Eastern Palace](db:dungeons/dungeon-04), :spoiler[[Tower of Hera](db:dungeons/dungeon-14)], :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Skull Woods](db:dungeons/dungeon-10)], :spoiler[[Thieves' Town](db:dungeons/dungeon-16)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)]"
+  },
+  {
+   "id": "sprite-a8",
+   "name": "Green Zirro",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "4",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-a9",
+   "name": "Blue Zirro",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot 64 · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-aa",
+   "name": "Pikit",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "12",
+   "contact": "2 / 1 / ½ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 6 / 3 / 2 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-c3",
+   "name": "Gibo",
+   "firstSeen": "17-thieves-town-items",
+   "hp": "8",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 4 / 2 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 16 · Silver Arrow 100 · Bomb 4\n- Boomerang nothing · Hookshot nothing · Sword beam 2\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "[Thieves' Town](db:dungeons/dungeon-16)"
+  },
+  {
+   "id": "sprite-c4",
+   "name": "Thief",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "Can't be killed",
+   "contact": "None",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": ":spoiler[Dark World overworld], Light World overworld",
+   "notes": "Steals rupees and items you drop; can't be hurt."
+  },
+  {
+   "id": "sprite-c5",
+   "name": "Medusa (fire statue)",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "0: any hit that does damage kills it",
+   "contact": "¼ / ⅛ / ⅛ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos 16 · Ether 16 · Quake 32\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": ":spoiler[[Palace of Darkness](db:dungeons/dungeon-0c)], :spoiler[[Swamp Palace](db:dungeons/dungeon-0a)], :spoiler[[Misery Mire](db:dungeons/dungeon-0e)], :spoiler[[Turtle Rock](db:dungeons/dungeon-18)], :spoiler[[Ice Palace](db:dungeons/dungeon-12)], :spoiler[[Ganon's Tower](db:dungeons/dungeon-1a)], Light World overworld",
+   "notes": "A wall statue that spits fireballs. The table lets only medallions damage it.",
+   "tags": [
+    "ids c5, c6"
+   ]
+  },
+  {
+   "id": "sprite-c7",
+   "name": "Pokey",
+   "firstSeen": "21-turtle-rock-entry",
+   "hp": "32",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 16 / 8 / 4 / 2)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 24 · Bomb 4\n- Boomerang nothing · Hookshot nothing · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod 8 · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake stuns\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "[Turtle Rock](db:dungeons/dungeon-18)"
+  },
+  {
+   "id": "sprite-c9",
+   "name": "Tektite / Firebat",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "hp": "8 or 12 (two colours)",
+   "contact": "1 / ½ / ¼ hearts, or 2 / 1 / ½ hearts (by colour)",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 16 · Silver Arrow 100 · Bomb 64\n- Boomerang stuns briefly · Hookshot nothing · Sword beam 2\n- Fire Rod burns · Lamp flame burns · Ice Rod freezes · Magic Powder nothing\n- Bombos burns · Ether freezes · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 2: rupees (drops on half of kills)",
+   "found": "Light World overworld"
+  },
+  {
+   "id": "sprite-ca",
+   "name": "Chain Chomp",
+   "firstSeen": "21-turtle-rock-entry",
+   "hp": "Can't be killed",
+   "contact": "4 / 3 / 2 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / nothing / nothing\n- Spin attack: nothing / nothing / nothing / nothing\n- Hammer nothing · Arrow nothing · Silver Arrow nothing · Bomb nothing\n- Boomerang stuns briefly · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Nothing",
+   "found": "[Turtle Rock](db:dungeons/dungeon-18)",
+   "notes": "Chained in place and can't be killed: stay out of reach."
+  },
+  {
+   "id": "sprite-cf",
+   "name": "Swamola",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "16",
+   "contact": "4 / 3 / 2 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 8 / 4 / 2 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot 64 · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod 8 · Magic Powder nothing\n- Bombos 16 · Ether 64 · Quake 32\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Nothing",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-d0",
+   "name": "Lynel",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "24",
+   "contact": "4 / 2 / 1 hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): nothing / nothing / 8 / 16 (hits to kill: — / — / 3 / 2)\n- Spin attack: nothing / 8 / 16 / 16\n- Hammer 8 · Arrow nothing · Silver Arrow 24 · Bomb nothing\n- Boomerang nothing · Hookshot nothing · Sword beam nothing\n- Fire Rod nothing · Lamp flame nothing · Ice Rod nothing · Magic Powder nothing\n- Bombos nothing · Ether nothing · Quake nothing\n- Somaria shot nothing · Byrna spark nothing",
+   "drops": "Pack 7: large mixed drops, including the only fairy (drops on half of kills)",
+   "found": "Dark World overworld"
+  },
+  {
+   "id": "sprite-d3",
+   "name": "Stal",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "hp": "4",
+   "contact": "1 / ½ / ¼ hearts",
+   "damage": "- Sword slash (Fighter / Master / Tempered / Golden): 2 / 4 / 8 / 16 (hits to kill: 2 / 1 / 1 / 1)\n- Spin attack: 4 / 8 / 16 / 16\n- Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4\n- Boomerang 1 · Hookshot stuns · Sword beam 2\n- Fire Rod 8 · Lamp flame 8 · Ice Rod 8 · Magic Powder turns it into a slime\n- Bombos 16 · Ether 64 · Quake turns it into a slime\n- Somaria shot 2 · Byrna spark 2",
+   "drops": "Pack 1: hearts and green rupees (drops on half of kills)",
+   "found": "Dark World overworld"
+  }
+ ]
+}

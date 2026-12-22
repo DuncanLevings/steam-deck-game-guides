@@ -57,9 +57,9 @@ Contact damage, in hearts (Green / Blue / Red mail):
 
 | Group | Damage | Examples |
 |---|---|---|
-| Weakest | ¼ / ⅛ / ⅛ | Keese (Light World), rats, Hardhat Beetles |
-| Light, ignores mail | ½ / ½ / ½ | Green and blue soldiers, Octoroks, Stalfos, Ropes, Buzz Blobs, Zoras |
-| Ordinary | 1 / ½ / ¼ | Red spear soldiers, Ravens, Red Baris, Terrorpins |
+| Weakest | ¼ / ⅛ / ⅛ | Keese (Light World), rats (Light World) |
+| Light, ignores mail | ½ / ½ / ½ | Green and blue soldiers, Ravens (Light World), Stalfos, Ropes (Light World), Buzz Blobs, Zoras |
+| Ordinary | 1 / ½ / ¼ | Red spear soldiers, Octoroks (Light World), Red Baris, Terrorpins |
 | Heavy, ignores mail | 1 / 1 / 1 | Eyegores, Anti-Fairies, spike blocks, Firebars, Beamos |
 | Strong | 2 / 1 / ½ | Moblins, Gibdos, Pikits, Zazaks, Poes |
 | Very strong | 3 / 2 / 1 | Hinox, Snapdragons, rolling spike logs |
@@ -104,6 +104,8 @@ Bosses have their own rules: some ignore the Fighter's Sword entirely, and :spoi
 :::variant{when="mod:redux"}
 This patch fixes the :spoiler[Mothula] quirk: the fourth sword's slash and the third sword's spin hurt it normally.
 :::
+
+Every enemy's health, touch damage and what each weapon does to it, from the game's data: [Enemies](db:enemies).
 
 ## Shields
 

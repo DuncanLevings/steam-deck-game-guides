@@ -26,6 +26,8 @@ With the Hookshot, the Cape and the Mitt, every cave on both sides of the mounta
 The Flute is called the **Ocarina** here, and point 1 lands you higher up, just below the Tower of Hera, so the warp tile is a shorter walk.
 :::
 
+Item card: [Cane of Byrna](db:items/item-18).
+
 Done when: you have the Cane of Byrna and the file is saved.
 ::::
 
@@ -44,15 +46,18 @@ The Flute is called the **Ocarina** here. Point 1 is just below the Tower of Her
 Done when: you're on the eastern side of Death Mountain.
 ::::
 
-::::step{#19-dark-death-mountain-light-caves kind=collect priority=recommended est=10m ifSkipped="The eight chests are picked up in phase 29's Light World chest sweep instead." verify="Which door leads to which part of the caves, and where the cracked wall is: the game data gives the rooms and their chests, but neither walkthrough describes the inside and the wiki pages were blocked. To be confirmed while playing" at="The eastern cliffs"}
+::::step{#19-dark-death-mountain-light-caves kind=collect priority=recommended est=10m ifSkipped="The eight chests are picked up in phase 29's Light World chest sweep instead." at="The eastern cliffs"}
 ### Open the caves in the eastern cliffs
 The cliff faces on this side hold several cave doors at different heights. Two caves have chests now (a third, higher up, needs an item from much later):
 
-1. The **large connected cave** with doors at the foot of the cliff and higher up holds **7 chests**: five in one room (20 rupees each), and two in another (3 bombs and 10 arrows). Explore every room; bomb any cracked wall you find.
+1. The **large connected cave** has three doors stacked up the far east side of the cliffs: at the foot, partway up and near the top. It holds **7 chests**:
+   - Take the **lowest door**. You come in at the bottom of a wide room. Go through the doorway in its top wall, on the right: **five chests** (20 rupees each), guarded by small worms. If raised blue blocks are in the way, hit the crystal switch in that room.
+   - Back in the wide room, take the **stairs on the right** down to the bottom room. Its top wall, on the right, is cracked: **bomb it** for two chests, **3 bombs** and **10 arrows**. (The middle door outside also opens into this room.)
+   - The stairs on the left of the wide room only lead up to the top door.
 2. A **smaller cave higher on the cliffs** winds down to one chest: **50 rupees**.
 
 :::variant{when="mod:redux"}
-The two lower doors of the large cave are swapped compared with the original game, so each now opens into the room at its own height. The chests are the same.
+The two lower doors of the large cave are swapped, so each opens into the room at its own height: take the **middle door** to reach the wide room below the five chests. The lowest door leads into the bottom room with the cracked wall. The chests are the same.
 :::
 
 Done when: all 8 chests in these caves are open.

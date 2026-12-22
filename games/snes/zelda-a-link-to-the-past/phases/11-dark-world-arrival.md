@@ -48,6 +48,8 @@ Done when: rupees have come out of the statue.
 
 Quake costs magic and turns most enemies on screen into harmless slimes or kills them. It's also the key to a later dungeon's entrance.
 
+Item card: [Quake](db:items/item-11).
+
 Done when: Quake is in your item menu.
 :::
 

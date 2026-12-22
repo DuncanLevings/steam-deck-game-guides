@@ -6,7 +6,7 @@
   "platform": "snes",
   "edition": "SNES original",
   "status": "in-progress",
-  "writtenThrough": "01-escape-to-sanctuary",
+  "writtenThrough": "45-no-bottles-ganon",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch on Steam (Snes9x core)",
@@ -71,11 +71,18 @@
     "31-ganons-tower-lower",
     "32-ganons-tower-upper",
     "33-golden-sword-and-ganon",
-    "34-no-bottles-pendants",
-    "35-no-bottles-wizard",
-    "36-no-bottles-crystals-1",
-    "37-no-bottles-crystals-2",
-    "38-no-bottles-ganon"
+    "34-no-bottles-eastern",
+    "35-no-bottles-desert",
+    "36-no-bottles-hera",
+    "37-no-bottles-wizard",
+    "38-no-bottles-darkness",
+    "39-no-bottles-swamp",
+    "40-no-bottles-skull-woods",
+    "41-no-bottles-thieves-town",
+    "42-no-bottles-mire",
+    "43-no-bottles-ice",
+    "44-no-bottles-turtle-rock",
+    "45-no-bottles-ganon"
   ],
   "handbook": [
     "01-basics",
@@ -91,5 +98,219 @@
     "11-bosses-and-challenges",
     "12-checklist-and-missables",
     "01-links"
+  ],
+  "databases": [
+    {
+      "id": "items",
+      "title": "Items and equipment",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "use"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "use",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "use",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "magic",
+          "label": "Magic cost",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Damage",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where to get it",
+          "kind": "text"
+        },
+        {
+          "key": "upgrades",
+          "label": "Upgrades to",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "hp",
+        "contact"
+      ],
+      "searchFields": [
+        "name",
+        "found",
+        "notes"
+      ],
+      "fields": [
+        {
+          "key": "hp",
+          "label": "Health",
+          "kind": "text"
+        },
+        {
+          "key": "contact",
+          "label": "Touch damage (green / blue / red mail)",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "What each weapon does",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "Found in",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "hp",
+        "challenge"
+      ],
+      "searchFields": [
+        "name",
+        "challenge",
+        "notes"
+      ],
+      "fields": [
+        {
+          "key": "dungeon",
+          "label": "Dungeon",
+          "kind": "ref",
+          "ref": "dungeons"
+        },
+        {
+          "key": "hp",
+          "label": "Health",
+          "kind": "text"
+        },
+        {
+          "key": "hits",
+          "label": "Sword hits to kill",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "What each weapon does",
+          "kind": "text"
+        },
+        {
+          "key": "contact",
+          "label": "Touch damage (green / blue / red mail)",
+          "kind": "text"
+        },
+        {
+          "key": "challenge",
+          "label": "Achievements",
+          "kind": "text"
+        },
+        {
+          "key": "fight",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "dungeons",
+      "title": "Dungeons",
+      "file": "data/dungeons.json",
+      "summaryFields": [
+        "chests",
+        "smallKeys"
+      ],
+      "searchFields": [
+        "name",
+        "contents",
+        "reward"
+      ],
+      "fields": [
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "ref",
+          "ref": "bosses"
+        },
+        {
+          "key": "treasure",
+          "label": "Big chest",
+          "kind": "text"
+        },
+        {
+          "key": "chests",
+          "label": "Chests",
+          "kind": "number"
+        },
+        {
+          "key": "contents",
+          "label": "Chest contents",
+          "kind": "text"
+        },
+        {
+          "key": "smallKeys",
+          "label": "Small keys",
+          "kind": "number"
+        },
+        {
+          "key": "keySources",
+          "label": "Where the keys are",
+          "kind": "text"
+        },
+        {
+          "key": "bigKey",
+          "label": "Big key",
+          "kind": "text"
+        },
+        {
+          "key": "mapCompass",
+          "label": "Map and compass",
+          "kind": "text"
+        },
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

@@ -17,7 +17,7 @@ The last collection phase before the final tower. The digging game holds the fin
 - Room in the wallet: stay under about **700** when you start a play. Rupees past 999 are lost, and the achievement needs every one to fit.
 - No one following you: the man won't let you play with company.
 
-1. Mirror to the Light World, play the **Flute** to **Kakariko** and take the warp tile north of the village into the Dark World, as in phase 14. Walk south through the **Village of Outcasts** and one screen further south, to the screen west of the archery hut (where the Light World has its race).
+1. From the Light World (where the last phase ended), play the **Flute** to **Kakariko** and take the warp tile north of the village into the Dark World, as in phase 14. Walk south through the **Village of Outcasts** and one screen further south, to the screen west of the archery hut (where the Light World has its race).
 2. A man stands at the gap in a fenced **field**. Talk to him from below and pay **80**. He steps aside: walk up into the field.
 3. You have **30 seconds**, and **Y** digs with a shovel he lends you. Each hole has a 1-in-8 chance each of a red (20), blue (5) or green (1) rupee or a magic jar; most give nothing.
 4. Dig, take one step, dig again. Whatever comes up hops out beside you: step onto it to collect it, then dig again from there. Holes south of the man's gap pay nothing, so stay inside the field.
@@ -50,14 +50,12 @@ Done when: you have the digging game's Piece of Heart, 20 hearts, and the Love t
 ### Check the Dark World chests are all open
 The Dark World's chest achievement counts **15** chests outside dungeons. The route has opened them all, so the pop-up most likely came when you opened the last one.
 
-| Where | Chests | Phase |
-|---|---|---|
-| Village of Outcasts: bombed hut, C-shaped house | 1 + 1 | 14 |
-| The mire's west cave (Piece of Heart and 20 rupees) | 2 | 18 |
-| Dark Death Mountain: the spike cave (Cane of Byrna) | 1 | 19 |
-| Dark Death Mountain: the left cave below the summit | 2 | 19 |
-| Dark Death Mountain: the hookshot cave | 4 | 19 |
-| The cave south of the Bomb Shop | 4 | 24 |
+- Village of Outcasts: bombed hut, C-shaped house: 1 + 1 (phase 14)
+- The mire's west cave (Piece of Heart and 20 rupees): 2 (phase 18)
+- Dark Death Mountain: the spike cave (Cane of Byrna): 1 (phase 19)
+- Dark Death Mountain: the left cave below the summit: 2 (phase 19)
+- Dark Death Mountain: the hookshot cave: 4 (phase 19)
+- The cave south of the Bomb Shop: 4 (phase 24)
 
 1. If you didn't see the pop-up, go back to any place on the list you skipped and open its chests, using that phase's step.
 
@@ -83,7 +81,7 @@ Done when: bomb and arrow capacity both show their maximum.
 
 :::step{#30-dark-world-completion-wallet kind=grind priority=required est=20m achievement="rupee-hoarder" collects="up-wallet-999" grants="The 999-rupee achievement, and a full purse for the final tower" ifSkipped="Not skippable: the achievement needs the counter at 999." learn="hb:08-rupees-and-minigames#earning-rupees" at="The archery hut or the Pyramid"}
 ### Fill the wallet to 999
-Two good earners, both close by:
+If you left a Village of Outcasts 300-rupee chest shut in phase 14, open it first. Then two good earners, both close by:
 - **Archery:** next to the digging field. A perfect round costs 20 and pays 124, so +104 a round.
 - **Statue pull:** at the Pyramid, as in [the rupee farm](step:24-rupees-and-the-pond-farm). Kill four enemies without being hit, then pull the westmost statue: 80 a pull, about one a minute.
 

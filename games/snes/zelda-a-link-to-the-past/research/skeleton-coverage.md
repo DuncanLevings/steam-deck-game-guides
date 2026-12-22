@@ -298,3 +298,239 @@ All times are budgets for a first-time player, not measurements (`rates.md` §6)
 | `chests-light-world` | Overworld chests | 29-light-world-completion | `29-light-world-completion-chests` |
 | `chests-dark-world` | Overworld chests | 30-dark-world-completion | `30-dark-world-completion-chests` |
 | `mapcompass-all` | Maps and compasses | 32-ganons-tower-upper | `32-ganons-tower-upper-chests` |
+
+## Final coverage map (Stage 5, generated 2026-12-21 from the written phases)
+
+Supersedes the planned map above. 229 items; unmapped: none.
+
+| ID | Group | Steps |
+|---|---|---|
+| `fighter` | achievement | `01-escape-to-sanctuary-uncle` |
+| `sanctuary` | achievement | `01-escape-to-sanctuary-heart-container` |
+| `pendant-of-courage` | achievement | `03-eastern-palace-pendant` |
+| `pendant-of-power` | achievement | `05-desert-palace-pendant` |
+| `mirror-world` | achievement | `07-death-mountain-and-the-mirror-old-man` |
+| `pendant-of-wisdom` | achievement | `08-tower-of-hera-pendant` |
+| `the-sword-of-masters` | achievement | `09-master-sword-and-castle-sweep-master-sword` |
+| `coward` | achievement | `10-castle-tower-wizard-dark-world` |
+| `crystal-in-the-dark` | achievement | `26-super-bomb-and-helmasaur-king-crystal` |
+| `crystal-in-the-swamp` | achievement | `27-arrghus-and-mothula-swamp-crystal` |
+| `crystal-in-the-woods` | achievement | `27-arrghus-and-mothula-woods-crystal` |
+| `crystal-in-the-statue` | achievement | `28-blind-and-the-captive-crystal` |
+| `crystal-in-the-ice` | achievement | `23-ice-palace-crystal` |
+| `crystal-in-the-mire` | achievement | `25-misery-mire-boss-crystal` |
+| `crystal-in-the-rock` | achievement | `22-turtle-rock-trinexx-crystal` |
+| `true-culprit` | achievement | `32-ganons-tower-upper-pyramid` |
+| `the-golden-age` | achievement | `33-golden-sword-and-ganon-ending` |
+| `illuminating` | achievement | `01-escape-to-sanctuary-lamp` |
+| `bombs` | achievement | `02-kakariko-and-the-lost-woods-well` |
+| `bug-catcher` | achievement | `02-kakariko-and-the-lost-woods-net` |
+| `bottle` | achievement | `02-kakariko-and-the-lost-woods-inn-bottle` |
+| `magic-powder` | achievement | `02-kakariko-and-the-lost-woods-powder` |
+| `icy` | achievement | `04-boots-and-the-eastern-light-world-ice-rod` |
+| `all-quiet-on-the-eastern-front` | achievement | `03-eastern-palace-bow` |
+| `book-of-prayer` | achievement | `04-boots-and-the-eastern-light-world-book` |
+| `despoiled-the-desert` | achievement | `05-desert-palace-glove` |
+| `overpriced-merchandise` | achievement | `06-flippers-and-the-waterfall-flippers` |
+| `the-magic-of-the-boom` | achievement | `06-flippers-and-the-waterfall-boomerang` |
+| `magical-shield` | achievement | `06-flippers-and-the-waterfall-shield` |
+| `ready-to-blow` | achievement | `24-rupees-and-the-pond-bombs` |
+| `full-quiver` | achievement | `24-rupees-and-the-pond-arrows` |
+| `heras-treasure` | achievement | `08-tower-of-hera-moon-pearl` |
+| `thunderstruck` | achievement | `09-master-sword-and-castle-sweep-ether` |
+| `castle-caper` | achievement | `10-castle-tower-wizard-climb` |
+| `fault-line` | achievement | `11-dark-world-arrival-quake` |
+| `plundered-the-palace` | achievement | `12-palace-of-darkness-items-chests` |
+| `ring-of-fire` | achievement | `13-hammer-errands-and-the-flute-bombos` |
+| `bird-is-the-word` | achievement | `13-hammer-errands-and-the-flute-bird` |
+| `cursed-magic` | achievement | `13-hammer-errands-and-the-flute-half-magic` |
+| `drained-the-swamp` | achievement | `15-swamp-palace-items-basement` |
+| `deforestation` | achievement | `16-skull-woods-items-last-chest` |
+| `robbed-em-blind` | achievement | `17-thieves-town-items-mitt` |
+| `the-swordsmiths-brother` | achievement | `33-golden-sword-and-ganon-tempered` |
+| `all-your-bottles-belong-to-us` | achievement | `18-smiths-and-the-south-bottle-4` |
+| `you-cant-see-me` | achievement | `14-village-of-outcasts-try-cape` |
+| `sorcerers-protection` | achievement | `19-dark-death-mountain-byrna` |
+| `deiced-the-palace` | achievement | `23-ice-palace-blue-mail` |
+| `mined-the-mire` | achievement | `20-misery-mire-items-somaria` |
+| `golden-wish` | achievement | `33-golden-sword-and-ganon-golden` |
+| `tanked-the-turtle` | achievement | `22-turtle-rock-trinexx-chests` |
+| `boarglary` | achievement | `32-ganons-tower-upper-chests` |
+| `ferdinand-magellink` | achievement | `31-ganons-tower-lower-chests` |
+| `lightened-the-load` | achievement | `29-light-world-completion-chests` |
+| `shady-collection` | achievement | `30-dark-world-completion-chests` |
+| `rupee-hoarder` | achievement | `30-dark-world-completion-wallet` |
+| `love-the-past` | achievement | `30-dark-world-completion-hearts` |
+| `link-builds-a-treasure-hoard` | achievement | `33-golden-sword-and-ganon-hoard` |
+| `toying-with-the-red-knight` | achievement | `03-eastern-palace-boss` |
+| `bested-armos-knights` | achievement | `03-eastern-palace-boss` |
+| `worm-kebabs` | achievement | `05-desert-palace-pendant` |
+| `bested-lanmolas` | achievement | `05-desert-palace-boss` |
+| `gone-in-20-seconds` | achievement | `08-tower-of-hera-boss` |
+| `bested-moldorm` | achievement | `08-tower-of-hera-no-damage` |
+| `you-really-bug-me-out` | achievement | `10-castle-tower-wizard-boss` |
+| `bested-agahnim` | achievement | `10-castle-tower-wizard-no-damage` |
+| `mallet-and-skewer` | achievement | `26-super-bomb-and-helmasaur-king-boss` |
+| `bested-helmasaur-king` | achievement | `26-super-bomb-and-helmasaur-king-boss` |
+| `i-only-have-ice-for-you` | achievement | `27-arrghus-and-mothula-arrghus` |
+| `bested-arrghus` | achievement | `27-arrghus-and-mothula-arrghus-no-damage` |
+| `oprahs-dramatic-gift-reveal` | achievement | `27-arrghus-and-mothula-mothula` |
+| `bested-mothula` | achievement | `27-arrghus-and-mothula-mothula-no-damage` |
+| `cane-you-see-me-now` | achievement | `28-blind-and-the-captive-boss` |
+| `bested-blind` | achievement | `28-blind-and-the-captive-no-damage` |
+| `kholdstare-into-the-flames` | achievement | `23-ice-palace-boss` |
+| `bested-kholdstare` | achievement | `23-ice-palace-boss` |
+| `a-bomb-for-sore-eyes-an-arrow-for-the-star-pupil` | achievement | `25-misery-mire-boss-fight` |
+| `bested-vitreous` | achievement | `25-misery-mire-boss-fight` |
+| `elemental-master-ice-fire-and-hammer` | achievement | `22-turtle-rock-trinexx-boss` |
+| `bested-trinexx` | achievement | `22-turtle-rock-trinexx-boss` |
+| `bringing-a-hammer-to-a-magic-fight` | achievement | `32-ganons-tower-upper-wizard` |
+| `bested-ganon` | achievement | `33-golden-sword-and-ganon-boss` |
+| `a-cure-for-the-muteness` | achievement | `05-desert-palace-silent-man` |
+| `kamicucco` | achievement | `02-kakariko-and-the-lost-woods-cuccos` |
+| `its-a-me-hario` | achievement | `02-kakariko-and-the-lost-woods-portrait` |
+| `lost-woods-winner` | achievement | `24-rupees-and-the-pond-lost-woods-game` |
+| `a-friend-in-need-is-a-friend-indeed` | achievement | `04-boots-and-the-eastern-light-world-fish` |
+| `a-fishy-exchange` | achievement | `04-boots-and-the-eastern-light-world-fish-sale` |
+| `grannys-coming-along-for-the-ride` | achievement | `02-kakariko-and-the-lost-woods-sweeping-woman` |
+| `a-fowl-date-for-link` | achievement | `02-kakariko-and-the-lost-woods-cucco-date` |
+| `lightning-link` | achievement | `04-boots-and-the-eastern-light-world-running-man` |
+| `golden-honey-friend` | achievement | `04-boots-and-the-eastern-light-world-good-bee` |
+| `the-joy-of-entomology` | achievement | `04-boots-and-the-eastern-light-world-bee-sale` |
+| `masonry-maneuver` | achievement | `05-desert-palace-flying-tiles` |
+| `spider-bonus` | achievement | `07-death-mountain-and-the-mirror-spider` |
+| `this-ones-on-the-house` | achievement | `06-flippers-and-the-waterfall-medicine` |
+| `toppo-the-line-thief` | achievement | `04-boots-and-the-eastern-light-world-toppo` |
+| `stone-hard-cash` | achievement | `11-dark-world-arrival-statue-rupees` |
+| `monkey-magic` | achievement | `11-dark-world-arrival-monkey` |
+| `a-link-between-jobs` | achievement | `13-hammer-errands-and-the-flute-anvil` |
+| `links-longbow-training-master` | achievement | `24-rupees-and-the-pond-archery` |
+| `hes-a-golddigger` | achievement | `30-dark-world-completion-digging` |
+| `to-the-hereafter` | achievement | `13-hammer-errands-and-the-flute-play-for-boy` |
+| `a-cape-not-just-for-titans` | achievement | `14-village-of-outcasts-cape` |
+| `its-a-trap` | achievement | `28-blind-and-the-captive-trap` |
+| `shaking-hands-with-dinosaurs` | achievement | `21-turtle-rock-entry-hand` |
+| `i-shoulda-saved-the-others-too-well-excuuuuuuse-me-princess` | achievement | `22-turtle-rock-trinexx-crystal` |
+| `jack-of-all-trades` | achievement | `32-ganons-tower-upper-swordless` |
+| `links-not-old-enough-to-drink` | achievement | `45-no-bottles-ganon-finish` |
+| `now-youre-playing-with-power` | achievement | excluded: Reached only through a glitch (the set itself calls it one); exploit policy excludes it |
+| `poh-01-lost-woods-grass-cave` | Pieces of Heart | `02-kakariko-and-the-lost-woods-grove-heart` |
+| `poh-02-lumberjack-tree` | Pieces of Heart | `14-village-of-outcasts-lumberjack-heart` |
+| `poh-03-spectacle-rock` | Pieces of Heart | `07-death-mountain-and-the-mirror-spectacle-heart` |
+| `poh-04-dm-ledge-cave` | Pieces of Heart | `07-death-mountain-and-the-mirror-ledge-heart` |
+| `poh-05-dm-east-peak` | Pieces of Heart | `19-dark-death-mountain-east-peak-heart` |
+| `poh-06-dm-turtle-rock-balcony` | Pieces of Heart | `21-turtle-rock-entry-balcony-heart` |
+| `poh-07-zora-falls` | Pieces of Heart | `06-flippers-and-the-waterfall-zora-heart` |
+| `poh-08-graveyard-ledge` | Pieces of Heart | `14-village-of-outcasts-graveyard-heart` |
+| `poh-09-sanctuary-rocks` | Pieces of Heart | `04-boots-and-the-eastern-light-world-sanctuary-rocks` |
+| `poh-10-kakariko-well` | Pieces of Heart | `02-kakariko-and-the-lost-woods-well` |
+| `poh-11-thieves-hideout` | Pieces of Heart | `02-kakariko-and-the-lost-woods-hideout` |
+| `poh-12-fifteen-second-game` | Pieces of Heart | `02-kakariko-and-the-lost-woods-race` |
+| `poh-13-desert-ledge` | Pieces of Heart | `18-smiths-and-the-south-desert-ledge-heart` |
+| `poh-14-aginahs-cave` | Pieces of Heart | `05-desert-palace-aginah-heart` |
+| `poh-15-haunted-grove-ledge` | Pieces of Heart | `13-hammer-errands-and-the-flute-grove-heart` |
+| `poh-16-desert-west-entrance` | Pieces of Heart | `05-desert-palace-west-heart` |
+| `poh-17-swamp-ruins-pond` | Pieces of Heart | `04-boots-and-the-eastern-light-world-swamp-heart` |
+| `poh-18-lake-hylia-islet` | Pieces of Heart | `13-hammer-errands-and-the-flute-lake-heart` |
+| `poh-19-skull-woods-cape-cave` | Pieces of Heart | `16-skull-woods-items-bumper-heart` |
+| `poh-20-treasure-chest-game` | Pieces of Heart | `14-village-of-outcasts-chest-game` |
+| `poh-21-stake-garden` | Pieces of Heart | `18-smiths-and-the-south-stake-heart` |
+| `poh-22-digging-game` | Pieces of Heart | `30-dark-world-completion-hearts` |
+| `poh-23-mire-west-cave` | Pieces of Heart | `18-smiths-and-the-south-mire-cave-heart` |
+| `poh-24-pyramid-ledge` | Pieces of Heart | `11-dark-world-arrival-pyramid-heart` |
+| `hc-sanctuary` | Heart Containers | `01-escape-to-sanctuary-heart-container` |
+| `hc-eastern-palace` | Heart Containers | `03-eastern-palace-pendant` |
+| `hc-desert-palace` | Heart Containers | `05-desert-palace-pendant` |
+| `hc-tower-of-hera` | Heart Containers | `08-tower-of-hera-pendant` |
+| `hc-palace-of-darkness` | Heart Containers | `26-super-bomb-and-helmasaur-king-crystal` |
+| `hc-swamp-palace` | Heart Containers | `27-arrghus-and-mothula-swamp-crystal` |
+| `hc-skull-woods` | Heart Containers | `27-arrghus-and-mothula-woods-crystal` |
+| `hc-thieves-town` | Heart Containers | `28-blind-and-the-captive-crystal` |
+| `hc-ice-palace` | Heart Containers | `23-ice-palace-crystal` |
+| `hc-misery-mire` | Heart Containers | `25-misery-mire-boss-crystal` |
+| `hc-turtle-rock` | Heart Containers | `22-turtle-rock-trinexx-crystal` |
+| `bottle-1-kakariko-bottle-seller` | Bottles | `04-boots-and-the-eastern-light-world-buy-bottle` |
+| `bottle-2-kakariko-inn-chest` | Bottles | `02-kakariko-and-the-lost-woods-inn-bottle` |
+| `bottle-3-bridge-camper-by-links-h` | Bottles | `06-flippers-and-the-waterfall-bridge-bottle` |
+| `bottle-4-dark-world-smith-chest-o` | Bottles | `18-smiths-and-the-south-bottle-4` |
+| `bottle-good-bee` | Bottle contents | `04-boots-and-the-eastern-light-world-good-bee` |
+| `bottle-fairy` | Bottle contents | `02-kakariko-and-the-lost-woods-sweeping-woman` |
+| `bottle-medicine` | Bottle contents | `06-flippers-and-the-waterfall-medicine` |
+| `eq-fighters-sword` | Equipment | `01-escape-to-sanctuary-uncle` |
+| `eq-master-sword` | Equipment | `09-master-sword-and-castle-sweep-master-sword` |
+| `eq-tempered-sword` | Equipment | `33-golden-sword-and-ganon-tempered` |
+| `eq-golden-sword` | Equipment | `33-golden-sword-and-ganon-golden` |
+| `eq-fighters-shield` | Equipment | `01-escape-to-sanctuary-uncle` |
+| `eq-red-shield` | Equipment | `06-flippers-and-the-waterfall-shield` |
+| `eq-mirror-shield` | Equipment | `22-turtle-rock-trinexx-mirror-shield` |
+| `eq-blue-mail` | Equipment | `23-ice-palace-blue-mail` |
+| `eq-red-mail` | Equipment | `32-ganons-tower-upper-red-mail` |
+| `eq-power-glove` | Equipment | `05-desert-palace-glove` |
+| `eq-titans-mitt` | Equipment | `17-thieves-town-items-mitt` |
+| `eq-pegasus-boots` | Equipment | `04-boots-and-the-eastern-light-world-boots` |
+| `eq-zoras-flippers` | Equipment | `06-flippers-and-the-waterfall-flippers` |
+| `eq-moon-pearl` | Equipment | `08-tower-of-hera-moon-pearl` |
+| `item-lamp` | Items | `01-escape-to-sanctuary-lamp` |
+| `item-bombs` | Items | `02-kakariko-and-the-lost-woods-well` |
+| `item-bow` | Items | `03-eastern-palace-bow` |
+| `item-silver-arrows` | Items | `26-super-bomb-and-helmasaur-king-silver-arrows` |
+| `item-boomerang` | Items | `01-escape-to-sanctuary-castle-dungeon` |
+| `item-magical-boomerang` | Items | `06-flippers-and-the-waterfall-boomerang` |
+| `item-hookshot` | Items | `15-swamp-palace-items-hookshot` |
+| `item-fire-rod` | Items | `16-skull-woods-items-fire-rod` |
+| `item-ice-rod` | Items | `04-boots-and-the-eastern-light-world-ice-rod` |
+| `item-bombos-medallion` | Items | `13-hammer-errands-and-the-flute-bombos` |
+| `item-ether-medallion` | Items | `09-master-sword-and-castle-sweep-ether` |
+| `item-quake-medallion` | Items | `11-dark-world-arrival-quake` |
+| `item-magic-hammer` | Items | `12-palace-of-darkness-items-hammer` |
+| `item-mushroom` | Items | `02-kakariko-and-the-lost-woods-mushroom` |
+| `item-magic-powder` | Items | `02-kakariko-and-the-lost-woods-powder` |
+| `item-shovel-and-flute` | Items | `13-hammer-errands-and-the-flute-flute` |
+| `item-magic-mirror` | Items | `07-death-mountain-and-the-mirror-old-man` |
+| `item-bug-catching-net` | Items | `02-kakariko-and-the-lost-woods-net` |
+| `item-book-of-mudora` | Items | `04-boots-and-the-eastern-light-world-book` |
+| `item-magic-cape` | Items | `14-village-of-outcasts-cape` |
+| `item-cane-of-somaria` | Items | `20-misery-mire-items-somaria` |
+| `item-cane-of-byrna` | Items | `19-dark-death-mountain-byrna` |
+| `item-half-magic-upgrade` | Items | `13-hammer-errands-and-the-flute-half-magic` |
+| `up-bombs-max` | Upgrades | `24-rupees-and-the-pond-bombs` |
+| `up-arrows-max` | Upgrades | `24-rupees-and-the-pond-arrows` |
+| `up-wallet-999` | Upgrades | `30-dark-world-completion-wallet` |
+| `pend-pendant-of-courage` | Pendants | `03-eastern-palace-pendant` |
+| `pend-pendant-of-power` | Pendants | `05-desert-palace-pendant` |
+| `pend-pendant-of-wisdom` | Pendants | `08-tower-of-hera-pendant` |
+| `crystal-palace-of-darkness` | Crystals | `26-super-bomb-and-helmasaur-king-crystal` |
+| `crystal-swamp-palace` | Crystals | `27-arrghus-and-mothula-swamp-crystal` |
+| `crystal-skull-woods` | Crystals | `27-arrghus-and-mothula-woods-crystal` |
+| `crystal-thieves-town` | Crystals | `28-blind-and-the-captive-crystal` |
+| `crystal-ice-palace` | Crystals | `23-ice-palace-crystal` |
+| `crystal-misery-mire` | Crystals | `25-misery-mire-boss-crystal` |
+| `crystal-turtle-rock` | Crystals | `22-turtle-rock-trinexx-crystal` |
+| `boss-armos-knights` | Bosses | `03-eastern-palace-boss` |
+| `boss-lanmolas` | Bosses | `05-desert-palace-boss` |
+| `boss-moldorm` | Bosses | `08-tower-of-hera-boss` |
+| `boss-agahnim-castle-tower` | Bosses | `10-castle-tower-wizard-boss` |
+| `boss-helmasaur-king` | Bosses | `26-super-bomb-and-helmasaur-king-boss` |
+| `boss-arrghus` | Bosses | `27-arrghus-and-mothula-arrghus` |
+| `boss-mothula` | Bosses | `27-arrghus-and-mothula-mothula` |
+| `boss-blind` | Bosses | `28-blind-and-the-captive-boss` |
+| `boss-kholdstare` | Bosses | `23-ice-palace-boss` |
+| `boss-vitreous` | Bosses | `25-misery-mire-boss-fight` |
+| `boss-trinexx` | Bosses | `22-turtle-rock-trinexx-boss` |
+| `boss-agahnim-ganons-tower` | Bosses | `32-ganons-tower-upper-wizard` |
+| `boss-ganon` | Bosses | `33-golden-sword-and-ganon-boss` |
+| `chests-hyrule-castle-and-passages` | Dungeon chests | `10-castle-tower-wizard-climb` |
+| `chests-eastern-palace` | Dungeon chests | `03-eastern-palace-bow` |
+| `chests-desert-palace` | Dungeon chests | `05-desert-palace-glove` |
+| `chests-tower-of-hera` | Dungeon chests | `08-tower-of-hera-moon-pearl` |
+| `chests-palace-of-darkness` | Dungeon chests | `12-palace-of-darkness-items-chests` |
+| `chests-swamp-palace` | Dungeon chests | `15-swamp-palace-items-basement` |
+| `chests-skull-woods` | Dungeon chests | `16-skull-woods-items-last-chest` |
+| `chests-thieves-town` | Dungeon chests | `17-thieves-town-items-mitt` |
+| `chests-ice-palace` | Dungeon chests | `23-ice-palace-blue-mail` |
+| `chests-misery-mire` | Dungeon chests | `20-misery-mire-items-somaria` |
+| `chests-turtle-rock` | Dungeon chests | `22-turtle-rock-trinexx-chests` |
+| `chests-ganons-tower` | Dungeon chests | `32-ganons-tower-upper-chests` |
+| `chests-light-world` | Overworld chests | `29-light-world-completion-chests` |
+| `chests-dark-world` | Overworld chests | `30-dark-world-completion-chests` |
+| `mapcompass-all` | Maps and compasses | `31-ganons-tower-lower-chests` |

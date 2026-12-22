@@ -24,6 +24,8 @@ Every chest counts toward an achievement, so open all of them, the map included.
 
 Bubbles (flaming skulls) can't be hurt by the sword. Sprinkle **Magic Powder** on one to turn it into a fairy that heals you.
 
+Dungeon card: [Eastern Palace](db:dungeons/dungeon-04) (chests, keys, boss and reward).
+
 Done when: you have the 100 rupees, the Map and the Compass.
 :::
 
@@ -47,6 +49,8 @@ Done when: you hold the Big Key.
 4. Break the pots along the sides of the hall: three hold 5 arrows each.
 
 This is the palace's fifth chest, so the chest achievement unlocks now.
+
+Item card: [Bow](db:items/item-0b).
 
 Done when: you have the Bow and the chest achievement.
 :::
@@ -104,6 +108,8 @@ If you take a hit or anything but the Boomerang touches the red knight, press **
 5. Watch the red knight's shadow. Step away from where it will land, then throw the boomerang at it, catch it and throw again. Never press **B** near it.
 6. Repeat until it falls. It is slow work but safe if you keep moving.
 :::
+
+Boss card: [:spoiler[Armos Knights]](db:bosses/sprite-53).
 
 Done when: all six knights are beaten with no damage and the last by the Boomerang only.
 ::::

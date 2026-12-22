@@ -14,7 +14,7 @@ The swordless-tower achievement needs one entry with no sword, no exit and no fa
 ### Hand the Master Sword to the smiths
 Handing it over is the only way to be swordless. You'll collect it, tempered, after the tower.
 
-1. Have at least **10 rupees**. Walk to the **smiths' house** east of Kakariko, where you brought the lost smith home.
+1. Have at least **10 rupees**. You restart on the Pyramid: use the **Magic Mirror** to reach the Light World, then walk to the **smiths' house** east of Kakariko, where you brought the lost smith home.
 2. Talk to the smiths. They ask three questions about tempering your sword: answer **yes** to all three. Any "no" cancels and you keep the sword.
 3. They take the **Master Sword** and 10 rupees. The **B** button now does nothing, and the item menu shows no sword.
 4. Leave, and don't talk to them again until the final phase: speaking to them after a screen change hands the sword back.
@@ -58,6 +58,8 @@ From here to the end of the next phase, these rules hold:
 1. Step on the warp tile. In the Dark World, walk **two screens west** (left) along the summit. Lynels roam here: go around them.
 2. Walk up to the tower. The crystals break its seal. Go in.
 
+Dungeon card: [Ganon's Tower](db:dungeons/dungeon-1a) (chests, keys, boss and reward).
+
 Done when: you're inside the tower's entrance hall.
 :::
 
@@ -88,14 +90,14 @@ Done when: you have the tower's Compass and you're back in the entrance hall.
 Done when: you have the tower's Map. If every other dungeon's map and compass is already yours, the maps-and-compasses achievement unlocks now.
 :::
 
-:::step{#31-ganons-tower-lower-warp-maze kind=collect priority=required est=15m verify="The warp-tile order follows one walkthrough; the other gives a different order from a different start. To be confirmed while playing" learn="hb:10-dungeons#switches-blocks-and-puzzles" at="From the island room south"}
+:::step{#31-ganons-tower-lower-warp-maze kind=collect priority=required est=15m learn="hb:10-dungeons#switches-blocks-and-puzzles" at="From the island room south"}
 ### Cross the switch rooms and the warp maze
 1. Back in the island room, hit the **crystal switch** so the blue blocks drop. Leave a **Somaria block** beside the switch (or a bomb), walk south past the blue blocks, then press **Y** again to burst it: the switch flips behind you and the way south opens.
 2. Next room: lift the **skull pot in the bottom-right corner** for a **small key**. Two crystal switches sit side by side, and one blast that hits both changes nothing. Place a Somaria block just left of the pair, walk to the top-right or bottom-right part of the room, and burst it there: it flips only one, and the blue blocks drop. Unlock the door on the right.
 3. Hit the crystal switch as you enter, then walk along the top or bottom edge to the warp tile on the right wall.
 4. Fire chains circle the walls here. On the left, push the lone block: a chest appears across a gap. **Hookshot** to it: **small key**. Unlock the south door.
 5. The warp maze. Take the **left** warp tile; in the next room, take the only working tile back. You're now in the top-left corner: **bomb the left wall**. Walk around the floor in the room behind until one tile breaks the wall across it, and open the four chests: two **bombs**, two **arrows**. Go back through your hole.
-6. Take the warp tile below. Then use the left tile under the skulls, walk down-left to the tile in the bottom-left corner, and walk right along the bottom of the other room. Take the last warp tile, then the tile above it back, and leave through the door on the right.
+6. Take the warp tile below. Then use the left tile under the skulls, walk down-left to the tile in the bottom-left corner, and walk right along the bottom of the other room. Take the last warp tile, near its top-right corner: it puts you in a small fenced box. Take the tile just above you back, and leave through the door on the right.
 
 Done when: you're through the door into a big dark room with a pit, with the four chests behind the bombed wall opened.
 :::
@@ -126,6 +128,8 @@ Done when: you've dropped to the floor below.
 2. One silver arrow kills each knight.
 3. The last one jumps at your position: walk out from under its shadow, then shoot it as it lands.
 :::
+
+Boss card: [:spoiler[Armos Knights]](db:bosses/sprite-53).
 
 Done when: all six are beaten and the doors open.
 ::::

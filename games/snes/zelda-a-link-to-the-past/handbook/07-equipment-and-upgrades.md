@@ -18,6 +18,8 @@ Equipment is everything Link carries that works without a button press. It shows
 
 Because there's no levelling, these upgrades are the whole of Link's growth besides hearts. Most are optional for the story, and all of them are in the 100% route.
 
+Each piece of equipment, with its damage numbers and where the route gets it: [Items and equipment](db:items).
+
 ## Sword upgrades
 
 Each sword does twice the damage of the one before (numbers in [Combat](hb:03-combat#your-sword)).

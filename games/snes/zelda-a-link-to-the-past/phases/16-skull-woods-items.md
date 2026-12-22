@@ -10,7 +10,7 @@ Skull Woods is a dungeon in pieces: holes and skull-mouth doors in the forest ea
 
 ::area[Skull Woods]{ends="you leave the woods for the bumper cave"}
 
-:::step{#16-skull-woods-items-holes kind=collect priority=required est=18m learn="hb:10-dungeons#keys-and-big-keys" verify="Hole and door positions come from the game's own tables; which hole the walkthrough's route starts from is matched to them by the room it lands in. To be confirmed while playing" at="On arrival, the first hole"}
+:::step{#16-skull-woods-items-holes kind=collect priority=required est=18m learn="hb:10-dungeons#keys-and-big-keys" at="On arrival, the first hole"}
 ### Drop into the first hole for the compass, two keys and the map
 **The woods** are four screens in a square. The openings, from the game's data:
 - **Skull door D** (statue room): just inside the south-east screen, near where the four screens meet.
@@ -26,6 +26,8 @@ Skull Woods is a dungeon in pieces: holes and skull-mouth doors in the forest ea
 4. Work round the pits to the bottom of the compass room and take the door on the right. In this wide room, break the three **skulls** lined up in front of a **chest** and open it: **small key**.
 5. Unlock the door in the room's upper-right corner. In the room above, step on the **star tiles** to change which floor tiles are pits until you can reach the **chest**: the **Map**.
 6. Go through the left door. You'll see the big chest but can't reach it yet. Leave through the doorway at the bottom: you come out of **skull door A**.
+
+Dungeon card: [Skull Woods](db:dungeons/dungeon-10) (chests, keys, boss and reward).
 
 Done when: you have the Compass, the Map and two small keys, and you're back outside.
 :::
@@ -49,14 +51,16 @@ Done when: you have the Big Key and you're outside door D.
 4. Beat the two **Mini-Moldorms** and open the **big chest**: the **Fire Rod**. Press **Y** to shoot a fireball; it uses magic.
 5. To leave, hookshot one of the two **statues** at the bottom of the room, then go out the south door. You come out of door A again.
 
+Item card: [Fire Rod](db:items/item-07).
+
 Done when: you have the Fire Rod and you're outside.
 :::
 
-:::step{#16-skull-woods-items-last-chest kind=collect priority=required est=12m achievement="deforestation" collects="chests-skull-woods" verify="The path to the entrance room's lower-floor chest is described differently by the two walkthroughs (ladder by the entrance, or stairs on the left, then round through a door top right and back in by a door on the left). To be confirmed while playing" at="Door F, then the nose"}
+:::step{#16-skull-woods-items-last-chest kind=collect priority=required est=12m achievement="deforestation" collects="chests-skull-woods" at="Door F, then the nose"}
 ### Burn the skull's nose and take the last chest
 1. Go back into **skull door D**, take the **west door** and go left two rooms. Lift the **pot** in the top-left of that room: **small key**. Leave the locked door alone and go out the south door: you come out of **skull door F**.
 2. Walk up the path on the left to the **big skull** in the ground. Shoot the tip of its **nose** with the **Fire Rod**. The column burns away and opens the skull's eyes: an entrance. Go in.
-3. A **bridge** crosses this room above a lower floor. The last chest is on the lower floor: go down from the entrance (ladder or stairs on the left), work round the barriers hidden under the bridge to the door in the **top-right corner**, and in the next room climb up, run along the bridge, jump down and go through the door on the left. You're back in the first room, on the chest's side.
+3. A **bridge** crosses this room above a lower floor. The last chest is on the lower floor, low on the room's left side, but you can't reach it from here. Take the **steps just left of the entrance** down to the lower floor, work round the barriers hidden under the bridge up to the doorway at the **top of the right-hand wall**, and go through. In the next room, climb the steps up onto the bridge, run down it, jump off near the bottom and take the **doorway on the left**, low down. You're back in the first room on the lower floor, level with the chest.
 4. Open the **chest**: **small key**. That's all seven chests.
 
 Done when: all seven chests in Skull Woods are open.

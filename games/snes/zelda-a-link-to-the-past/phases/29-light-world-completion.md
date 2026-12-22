@@ -14,20 +14,18 @@ Every tool is now yours, so each Light World chest or heart still missing is one
 ### Check the Light World chest list
 The Light World's chest achievement counts **35** chests in caves and houses, not dungeons. The route has opened all but one. Tick off what you remember, and revisit anything you skipped:
 
-| Where | Chests | Phase |
-|---|---|---|
-| Link's house; the secret passage into the castle | 1 + 1 | 01 |
-| Kakariko: the well (5), the hideout north of the village (5), the inn's back room (1) | 11 | 02 |
-| Sahasrahla's hideout behind the cracked wall | 3 | 04 |
-| The watergate building's front room (bombs) | 1 | 04, optional there |
-| Rocks west of the Sanctuary (Piece of Heart) | 1 | 04 |
-| Lake Hylia thief cave (the man with 300 rupees) | 4 | 04 |
-| Ice Rod cave | 1 | 04 |
-| Aginah's cave in the desert (Piece of Heart) | 1 | 05 |
-| The king's tomb (Magic Cape) | 1 | 14 |
-| The caves on Death Mountain's east cliffs | 8 | 19 |
-| The cave below the Turtle Rock balcony (Piece of Heart) | 1 | 21 |
-| **Kakariko's cucco house shed** | 1 | this phase |
+- Link's house; the secret passage into the castle: 1 + 1 (phase 01)
+- Kakariko: the well (5), the hideout north of the village (5), the inn's back room (1): 11 (phase 02)
+- Sahasrahla's hideout behind the cracked wall: 3 (phase 04)
+- The watergate building's front room (bombs): 1 (phase 04)
+- Rocks west of the Sanctuary (Piece of Heart): 1 (phase 04)
+- Lake Hylia thief cave (the man with 300 rupees): 4 (phase 04)
+- Ice Rod cave: 1 (phase 04)
+- Aginah's cave in the desert (Piece of Heart): 1 (phase 05)
+- The king's tomb (Magic Cape): 1 (phase 14)
+- The caves on Death Mountain's east cliffs: 8 (phase 19)
+- The cave below the Turtle Rock balcony (Piece of Heart): 1 (phase 21)
+- **Kakariko's cucco house shed**: 1 (this phase)
 
 Done when: you know which chests, if any, are still closed besides the cucco shed.
 :::

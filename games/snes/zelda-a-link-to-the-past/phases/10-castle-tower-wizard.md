@@ -33,6 +33,8 @@ This tower has no map, compass or big key: just four small keys, two of them in 
 4. On the maze's far left (west) side is a **chest**: another **small key**. The door behind you locks, so take this key to the locked door at the bottom and go through.
 5. Beat or avoid the two knights in the next room and take the stairs up.
 
+Dungeon card: [Castle tower](db:dungeons/dungeon-08) (chests, keys, boss and reward).
+
 Done when: both chests are open and you're on floor 4. The Castle Caper achievement unlocks with the second chest if all eight earlier castle and sewer chests are open.
 :::
 
@@ -95,6 +97,8 @@ He wears a red robe here and has blue skin. Nothing else about him changes.
 5. **Six** returned fireballs defeat him.
 6. If you're hit, or you press B by mistake, press **R3** at once and reload.
 :::
+
+Boss card: [:spoiler[Agahnim]](db:bosses/sprite-7a).
 
 Done when: he's defeated with the net only and no hit taken, and the You Really Bug Me Out pop-up appears.
 ::::

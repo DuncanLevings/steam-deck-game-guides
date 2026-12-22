@@ -41,6 +41,8 @@ That's how many keys exist; you may not need every one.
 Your sword breaks pots as well as lifting them, which is a quicker way to check them. In :spoiler[the final tower], one small key that a spear soldier used to carry is carried instead by a new soldier that fires cannonballs.
 :::
 
+Each dungeon's chests, keys, boss and reward: [Dungeons](db:dungeons).
+
 ## Maps and compasses
 
 Every dungeon from the Eastern Palace on hides a **map** and a **compass** in chests. The castle has a map but no compass, and the castle tower has no compass.

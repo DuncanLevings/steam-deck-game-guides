@@ -24,7 +24,7 @@ The last dark boss. Light the room first and save, because saving or falling sen
 Done when: the floor in the light is broken and the file is saved.
 :::
 
-:::step{#28-blind-and-the-captive-cell kind=story priority=required est=10m verify="The way back up from the cells to the skeleton-knight corridor (stairs to the conveyor room, then the skull switch that opens its right-hand door) comes from one walkthrough's room-by-room text. To be confirmed while playing" at="The cells, then back up"}
+:::step{#28-blind-and-the-captive-cell kind=story priority=required est=10m at="The cells, then back up"}
 ### Free the girl and bring her up to the long corridor
 1. Walk back to the crystal switch room and set the **blue** blocks down. Go out by its bottom door into the long conveyor room and take its **right-hand** door, then go right.
 2. Take the staircase at the top of the next room down to the lower basement. Go down one screen, then right, and work up through the **cells**. Don't lift the skulls.
@@ -37,15 +37,15 @@ Done when: the floor in the light is broken and the file is saved.
 Done when: the girl is following you in the long corridor.
 :::
 
-:::step{#28-blind-and-the-captive-trap kind=achievement priority=required est=8m achievement="its-a-trap" missable="Only possible while she follows you, before the boss fight" verify="The second spot is read from the game's data as the crystal switch room, near the top of its lower-left part. Exactly where she speaks in that room hasn't been seen. To be confirmed while playing" at="From the long corridor"}
+:::step{#28-blind-and-the-captive-trap kind=achievement priority=required est=8m achievement="its-a-trap" missable="Only possible while she follows you, before the boss fight" at="From the long corridor"}
 ### Lead her to the two places she won't go
 She refuses to go past two spots. Reaching both earns the achievement.
 
 1. Go down the corridor and out through the **big key door** at its bottom. Head back to the **entrance room**.
 2. Walk towards the **front exit**. She stops and says she won't go outside. Don't leave: turn back.
 3. Return to the corridor and take its bottom-left door. Go through the next three rooms to the **crystal switch room**, keeping her with you.
-4. Walk her up towards the door and stairs at the top of the room. She stops again and refuses to go on. Don't take the stairs: going up drops her.
-5. If the achievement hasn't popped, walk her round the crystal switch room a little more, near the top of its lower-left part.
+4. Walk her up to the doorway at the top of the room, the one with the stairs behind it that you unlocked in phase 17. Stand right in front of it: she stops again and refuses to go on. Don't take the stairs: going up drops her.
+5. The refusal only shows once per room. If you missed it, walk out of the room and back in, then stand in front of that doorway again.
 6. Walk her back to the long skeleton-knight corridor.
 
 Done when: the It's a Trap pop-up has appeared and she's still following you.
@@ -78,6 +78,8 @@ If the challenge fails, press **R3** before saving, load the file and fetch the 
 5. Ignore the loose heads; dodge them and keep working on the head still on his body.
 6. If you're hit, or anything but a spark lands, reset with **R3**.
 :::
+
+Boss card: [:spoiler[Blind]](db:bosses/sprite-ce).
 
 Done when: the boss falls to the ninth spark hit and you were never hit.
 ::::

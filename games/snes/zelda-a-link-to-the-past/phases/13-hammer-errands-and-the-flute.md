@@ -63,6 +63,8 @@ The Flute takes the Shovel's place in the item menu, so you no longer have the S
 The game calls the Flute the **Ocarina**. It gets its own slot, and the Shovel stays.
 :::
 
+Item cards: [Shovel](db:items/item-13), [Flute](db:items/item-14).
+
 Done when: you have the Flute and you're back in the Dark World grove.
 ::::
 
@@ -94,6 +96,8 @@ You need a little magic in the meter for the Powder.
 2. Jump off the ledge into the hole.
 3. Inside, go up (north) one room. Select the **Magic Powder** and press **Y** facing the large pot there.
 4. A bat bursts out and claims to curse you. In fact, every magic item now costs **half** as much magic.
+
+Item card: [Half magic](db:items/upgrade-half-magic).
 
 Done when: your magic meter shows the ½ mark.
 :::
@@ -127,6 +131,8 @@ Needs the **Book of Mudora** and the **Master Sword**.
 6. Stand right below the tablet facing it, select the **Book of Mudora** and press **Y**. Link raises the Master Sword and receives the **Bombos Medallion**.
 
 Bombos fills the screen with fire, using magic like the other medallions.
+
+Item card: [Bombos](db:items/item-0f).
 
 Done when: Bombos is in your item menu.
 :::

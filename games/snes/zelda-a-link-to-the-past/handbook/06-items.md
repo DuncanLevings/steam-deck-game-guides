@@ -17,6 +17,8 @@ Apart from the sword, Link fights and explores with **items**: the things that a
 With this patch, **L** and **R** step through your items without opening the menu: **R** for the next one, **L** for the previous. The menu gives every item its own slot, including each of the four bottles, and the Shovel stays as a separate item after you find the flute. Names differ slightly from the original: the flute is the **Ocarina** and the Good Bee is the **Golden Bee**.
 :::
 
+What each item does, its magic cost and where the route gets it: [Items and equipment](db:items).
+
 ## Weapons: bow, boomerang, hookshot, bombs
 
 **Bow** (Eastern Palace). Fires an arrow straight ahead, using one from your arrow counter. Arrows do 4 damage to most enemies and much more to a few (see [Combat](hb:03-combat#enemies-and-what-hurts-them)). They also hit crystal switches and targets you can't reach. Shops sell 10 arrows for 30 rupees. Later, :spoiler[a fairy in the Pyramid turns the bow into the Silver Arrows bow, which the final boss needs].

@@ -24,6 +24,8 @@ The boss's speed achievement needs the first sword and no hammer, so it can only
 7. Light all four torches with the **Lamp**, quickly, one after another. A chest appears: the **Big Key**.
 8. Use the **Magic Mirror**: inside a dungeon it takes you straight back to the entrance.
 
+Dungeon card: [Tower of Hera](db:dungeons/dungeon-14) (chests, keys, boss and reward).
+
 Done when: you're back at the entrance with the Map and the Big Key.
 :::
 
@@ -38,6 +40,8 @@ Done when: you're back at the entrance with the Map and the Big Key.
 5. **Floor 5:** step on the star tile on the left side of the room. A new hole appears in the middle of the room, north of the bumper. Walk round to its north side and drop in.
 6. You land on the platform on floor 4. Open the **big chest**: the **Moon Pearl**. From now on you keep your own shape in the dark world.
 7. Walk off the platform and back to the north-west stairs, up to floor 5.
+
+Item card: [Moon Pearl](db:items/item-1f).
 
 Done when: you have the Moon Pearl and all four of the tower's chests are open.
 :::
@@ -78,6 +82,8 @@ If the challenge fails, press **R3** before saving, load the file and walk back 
 5. Use the dash for the sixth hit too, when it is at its fastest.
 6. If you get hit, or you're past about 15 seconds with hits left, press **R3** and reload. If only the clock went wrong and you weren't hit, stepping off the edge on purpose also resets it: you land on floor 5 and the clock starts again when you drop back in (see the unverified note above).
 :::
+
+Boss card: [:spoiler[Moldorm]](db:bosses/sprite-09).
 
 Done when: the boss falls within 20 seconds with no hit taken, and the Gone in 20 Seconds pop-up appears.
 ::::

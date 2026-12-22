@@ -1,0 +1,462 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "item-00",
+   "name": "Fighter's Sword",
+   "type": "Sword",
+   "use": "Slash with **B**; hold B and let go for a spin attack.",
+   "damage": "Slash 2, spin 4, poke 2",
+   "where": "From your uncle in the castle's secret passage. Route: [Find your uncle in the secret passage](step:01-escape-to-sanctuary-uncle).",
+   "upgrades": "[Master Sword](db:items/item-01)"
+  },
+  {
+   "id": "item-01",
+   "name": "Master Sword",
+   "firstSeen": "09-master-sword-and-castle-sweep",
+   "type": "Sword",
+   "use": "Slash and spin as before; at full hearts every swing also fires a sword beam. Cuts the castle tower's magic barrier.",
+   "damage": "Slash 4, spin 8, poke 2, beam 2",
+   "where": "Pedestal in the Lost Woods, once you hold all three pendants. Route: [Pull the Master Sword](step:09-master-sword-and-castle-sweep-master-sword).",
+   "upgrades": ":spoiler[[Tempered Sword](db:items/item-02), from the smiths for 10 rupees]",
+   "variants": {
+    "mod:redux": {
+     "damage": "Slash 4, spin 8, poke 2, beam 4 (the beam hits like a Master Sword slash with any sword)"
+    }
+   }
+  },
+  {
+   "id": "item-02",
+   "name": "Tempered Sword",
+   "firstSeen": "33-golden-sword-and-ganon",
+   "type": "Sword",
+   "use": "A stronger sword; beam at full hearts.",
+   "damage": "Slash 8, spin 16, poke 4, beam 2",
+   "where": "The reunited smiths temper the Master Sword for 10 rupees; leave the area and come back for it. Link has no sword meanwhile. Route: [Collect the Tempered Sword from the smiths](step:33-golden-sword-and-ganon-tempered).",
+   "upgrades": "[Golden Sword](db:items/item-03), from the Pyramid fairy",
+   "variants": {
+    "mod:redux": {
+     "damage": "Slash 8, spin 16, poke 4, beam 4"
+    }
+   }
+  },
+  {
+   "id": "item-03",
+   "name": "Golden Sword",
+   "firstSeen": "33-golden-sword-and-ganon",
+   "type": "Sword",
+   "use": "The strongest sword. The spin hits no harder than the slash.",
+   "damage": "Slash 16, spin 16, poke 8, beam 2",
+   "where": "Throw the Tempered Sword into the Pyramid fairy's pond (behind the cracked wall the Super Bomb opens). Route: [Turn the sword gold at the Pyramid fountain](step:33-golden-sword-and-ganon-golden).",
+   "variants": {
+    "mod:redux": {
+     "damage": "Slash 16, spin 16, poke 8, beam 4"
+    }
+   }
+  },
+  {
+   "id": "item-04",
+   "name": "Fighter's Shield",
+   "type": "Shield",
+   "use": "Blocks arrows and thrown rocks from the side Link faces.",
+   "where": "From your uncle with the sword. Shops sell one for 50 rupees. Route: [Find your uncle in the secret passage](step:01-escape-to-sanctuary-uncle).",
+   "upgrades": "[Red Shield](db:items/item-05)"
+  },
+  {
+   "id": "item-05",
+   "name": "Red Shield",
+   "firstSeen": "06-flippers-and-the-waterfall",
+   "type": "Shield",
+   "use": "Also blocks small fireballs.",
+   "where": "Throw the Fighter's Shield into the Waterfall of Wishing fountain. :spoiler[A Dark World shop sells one for 500 rupees]. Route: [Throw your shield for the red shield](step:06-flippers-and-the-waterfall-shield).",
+   "upgrades": ":spoiler[[Mirror Shield](db:items/item-06)]"
+  },
+  {
+   "id": "item-06",
+   "name": "Mirror Shield",
+   "firstSeen": "22-turtle-rock-trinexx",
+   "type": "Shield",
+   "use": "Also blocks the beams and fire the other shields can't.",
+   "where": "Big chest in Turtle Rock. Route: [Hookshot to the big chest for the Mirror Shield](step:22-turtle-rock-trinexx-mirror-shield)."
+  },
+  {
+   "id": "item-22",
+   "name": "Blue Mail",
+   "firstSeen": "23-ice-palace",
+   "type": "Mail",
+   "use": "Cuts most contact damage: an ordinary 1-heart hit becomes ½. Some groups ignore mail (see enemy cards).",
+   "where": "Big chest in the Ice Palace. Route: [Take the Blue Mail and finish the chests](step:23-ice-palace-blue-mail).",
+   "upgrades": ":spoiler[[Red Mail](db:items/item-23)]"
+  },
+  {
+   "id": "item-23",
+   "name": "Red Mail",
+   "firstSeen": "32-ganons-tower-upper",
+   "type": "Mail",
+   "use": "Cuts most contact damage to a quarter: an ordinary 1-heart hit becomes ¼.",
+   "where": "Big chest in Ganon's Tower. Route: [Take the Big Key and the Red Mail](step:32-ganons-tower-upper-red-mail)."
+  },
+  {
+   "id": "item-1b",
+   "name": "Power Glove",
+   "firstSeen": "05-desert-palace",
+   "type": "Gear",
+   "use": "Lift and throw light rocks with **A**.",
+   "where": "Big chest in the Desert Palace. Route: [Take the Power Glove from the big chest](step:05-desert-palace-glove).",
+   "upgrades": ":spoiler[[Titan's Mitt](db:items/item-1c)]"
+  },
+  {
+   "id": "item-1c",
+   "name": "Titan's Mitt",
+   "firstSeen": "17-thieves-town-items",
+   "type": "Gear",
+   "use": "Lifts the heavy dark rocks too.",
+   "where": "Big chest in Thieves' Town. Route: [Hammer your way to the Titan's Mitt](step:17-thieves-town-items-mitt)."
+  },
+  {
+   "id": "item-4b",
+   "name": "Pegasus Boots",
+   "firstSeen": "04-boots-and-the-eastern-light-world",
+   "type": "Gear",
+   "use": "Hold **A** to dash. A dash hits like a slash, shakes trees and breaks rock piles.",
+   "where": "From Sahasrahla once you hold the first pendant. Route: [Collect the Boots from Sahasrahla](step:04-boots-and-the-eastern-light-world-boots)."
+  },
+  {
+   "id": "item-1e",
+   "name": "Zora's Flippers",
+   "firstSeen": "06-flippers-and-the-waterfall",
+   "type": "Gear",
+   "use": "Swim in deep water.",
+   "where": "King Zora at the top of the waterfall, 500 rupees. Route: [Buy the Flippers from the river king](step:06-flippers-and-the-waterfall-flippers)."
+  },
+  {
+   "id": "item-1f",
+   "name": "Moon Pearl",
+   "firstSeen": "08-tower-of-hera",
+   "type": "Gear",
+   "use": "Keeps Link's own shape in the Dark World instead of a rabbit.",
+   "where": "Big chest in the Tower of Hera. Route: [Take the compass and the Moon Pearl](step:08-tower-of-hera-moon-pearl)."
+  },
+  {
+   "id": "item-0b",
+   "name": "Bow",
+   "firstSeen": "03-eastern-palace",
+   "type": "Y item",
+   "use": "Fires one arrow per shot. Hits crystal switches and far targets.",
+   "damage": "Arrow 4 to an ordinary enemy",
+   "cost": "10 arrows for 30 rupees in shops",
+   "where": "Big chest in the Eastern Palace. Route: [Take the Bow from the big chest](step:03-eastern-palace-bow).",
+   "upgrades": ":spoiler[[Silver Arrows](db:items/item-3b), from the Pyramid fairy]"
+  },
+  {
+   "id": "item-3b",
+   "name": "Silver Arrows",
+   "firstSeen": "26-super-bomb-and-helmasaur-king",
+   "type": "Y item",
+   "use": "Arrows that kill almost anything that isn't immune. The final boss needs them.",
+   "damage": "Silver Arrow 100",
+   "where": "Throw the bow into the Pyramid fairy's pond. Route: [Trade the Bow for the Silver Arrows](step:26-super-bomb-and-helmasaur-king-silver-arrows)."
+  },
+  {
+   "id": "item-0c",
+   "name": "Boomerang",
+   "type": "Y item",
+   "use": "Flies out and back: stuns most enemies, fetches pickups, hits crystal switches. Free to use.",
+   "where": "Chest in Hyrule Castle. Route: [Fight down to the boomerang](step:01-escape-to-sanctuary-castle-dungeon).",
+   "upgrades": "[Magical Boomerang](db:items/item-2a)"
+  },
+  {
+   "id": "item-2a",
+   "name": "Magical Boomerang",
+   "firstSeen": "06-flippers-and-the-waterfall",
+   "type": "Y item",
+   "use": "Flies to the screen edge and cuts grass on the way.",
+   "where": "Throw the Boomerang into the Waterfall of Wishing fountain. Route: [Throw the boomerang into the fairy's pool](step:06-flippers-and-the-waterfall-boomerang)."
+  },
+  {
+   "id": "item-0a",
+   "name": "Hookshot",
+   "firstSeen": "15-swamp-palace-items",
+   "type": "Y item",
+   "use": "Pulls Link across gaps to pots, chests, blocks and posts; stuns or kills small enemies; fetches pickups. Link can't be hurt while the chain is out.",
+   "where": "Big chest in the Swamp Palace. Route: [Open the big chest for the Hookshot](step:15-swamp-palace-items-hookshot)."
+  },
+  {
+   "id": "item-27",
+   "name": "Bombs",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Y item",
+   "use": "Set one with **Y**; two can be out at once. Opens cracked walls. Hurts Link too.",
+   "damage": "Bomb 4; to Link 1 / ½ / ¼ hearts (green / blue / red mail)",
+   "cost": "10 for 50 rupees in shops",
+   "where": "First found in a chest (the route's first are in the Kakariko well). Route: [Get bombs in the well, then bomb the heart wall](step:02-kakariko-and-the-lost-woods-well).",
+   "upgrades": "[Bomb capacity](db:items/upgrade-bombs)"
+  },
+  {
+   "id": "item-09",
+   "name": "Magic Hammer",
+   "firstSeen": "12-palace-of-darkness-items",
+   "type": "Y item",
+   "use": "Heavy swing: flattens pegs, flips shelled enemies, stuns some moles.",
+   "damage": "Hammer 8 (the Tempered Sword's class)",
+   "where": "Big chest in the Palace of Darkness. Route: [Cross the crumbling bridge and bomb through to the Hammer](step:12-palace-of-darkness-items-hammer)."
+  },
+  {
+   "id": "item-07",
+   "name": "Fire Rod",
+   "firstSeen": "16-skull-woods-items",
+   "type": "Y item",
+   "use": "Shoots a fireball that burns most enemies and lights torches from afar.",
+   "magic": "16 (8 with half magic) of 128",
+   "where": "Big chest in Skull Woods. Route: [Drop through the bush square for the Fire Rod](step:16-skull-woods-items-fire-rod)."
+  },
+  {
+   "id": "item-08",
+   "name": "Ice Rod",
+   "firstSeen": "04-boots-and-the-eastern-light-world",
+   "type": "Y item",
+   "use": "Freezes most enemies into blocks; smash a frozen one with the Hammer for a magic jar.",
+   "magic": "16 (8 with half magic) of 128",
+   "where": "Cave on the east shore of Lake Hylia. Route: [Bomb open the Ice Rod cave](step:04-boots-and-the-eastern-light-world-ice-rod)."
+  },
+  {
+   "id": "item-0f",
+   "name": "Bombos",
+   "firstSeen": "13-hammer-errands-and-the-flute",
+   "type": "Medallion",
+   "use": "Fire across the whole screen. Needs a sword.",
+   "magic": "32 (16 with half magic) of 128",
+   "where": "Stone tablet on a ledge west of the Great Swamp, by the desert, read with the Book of Mudora and the Master Sword. Route: [Mirror up to the Bombos tablet and read it](step:13-hammer-errands-and-the-flute-bombos)."
+  },
+  {
+   "id": "item-10",
+   "name": "Ether",
+   "firstSeen": "09-master-sword-and-castle-sweep",
+   "type": "Medallion",
+   "use": "Lightning across the whole screen; survivors freeze. Needs a sword.",
+   "magic": "32 (16 with half magic) of 128",
+   "where": "Stone tablet on top of Death Mountain, read with the Book of Mudora and the Master Sword. Route: [Read the Ether tablet with the sword](step:09-master-sword-and-castle-sweep-ether)."
+  },
+  {
+   "id": "item-11",
+   "name": "Quake",
+   "firstSeen": "11-dark-world-arrival",
+   "type": "Medallion",
+   "use": "A shockwave that hits every enemy on screen; many turn into slimes. Needs a sword.",
+   "magic": "32 (16 with half magic) of 128",
+   "where": "From the creature in the ring of stones in a Dark World lake. Route: [Throw the sign into the stone circle for Quake](step:11-dark-world-arrival-quake)."
+  },
+  {
+   "id": "item-12",
+   "name": "Lamp",
+   "type": "Y item",
+   "use": "Lights dark rooms by being carried; **Y** makes a flame that lights torches.",
+   "magic": "4 (2 with half magic) of 128",
+   "where": "Chest in Link's House at the start. Route: [Take the Lamp and leave the house](step:01-escape-to-sanctuary-lamp)."
+  },
+  {
+   "id": "item-29",
+   "name": "Mushroom",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Y item",
+   "use": "Trade it to the Witch for Magic Powder.",
+   "where": "Lost Woods. Route: [Pick up the mushroom](step:02-kakariko-and-the-lost-woods-mushroom).",
+   "upgrades": "[Magic Powder](db:items/item-0d)"
+  },
+  {
+   "id": "item-0d",
+   "name": "Magic Powder",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Y item",
+   "use": "Turns many weak enemies into slimes and Buzz Blobs and Anti-Fairies into fairies. Starts the half-magic upgrade.",
+   "magic": "8 (4 with half magic) of 128",
+   "where": "The Witch by the Magic Shop, for the Mushroom. Route: [Trade the mushroom to the witch for Magic Powder](step:02-kakariko-and-the-lost-woods-powder)."
+  },
+  {
+   "id": "item-13",
+   "name": "Shovel",
+   "firstSeen": "13-hammer-errands-and-the-flute",
+   "type": "Y item",
+   "use": "Digs up grass and buried items. Replaced by the Flute once you dig it up.",
+   "where": "The boy in the Dark World Haunted Grove. Route: [Dig up the Flute in the Light World grove](step:13-hammer-errands-and-the-flute-flute).",
+   "upgrades": "[Flute](db:items/item-14)",
+   "variants": {
+    "mod:redux": {
+     "use": "Digs up grass and buried items. Stays as its own item after you find the flute."
+    }
+   }
+  },
+  {
+   "id": "item-14",
+   "name": "Flute",
+   "firstSeen": "13-hammer-errands-and-the-flute",
+   "type": "Y item",
+   "use": "Play it at the Kakariko weathervane once; then it calls a bird that flies you to one of eight places in the Light World.",
+   "where": "Dig it up in the Light World Haunted Grove. Route: [Dig up the Flute in the Light World grove](step:13-hammer-errands-and-the-flute-flute).",
+   "variants": {
+    "mod:redux": {
+     "name": "Ocarina"
+    }
+   }
+  },
+  {
+   "id": "item-21",
+   "name": "Bug-Catching Net",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Y item",
+   "use": "Catches fairies and bees into empty bottles; bats back some of the wizard's spells.",
+   "where": "The sick boy in Kakariko (needs a bottle). Route: [Borrow the net from the sick boy](step:02-kakariko-and-the-lost-woods-net)."
+  },
+  {
+   "id": "item-1d",
+   "name": "Book of Mudora",
+   "firstSeen": "04-boots-and-the-eastern-light-world",
+   "type": "Y item",
+   "use": "Reads stone tablets. Opens the Desert Palace and two medallions.",
+   "where": "Kakariko library: dash into the shelf. Route: [Dash the library shelf for the Book](step:04-boots-and-the-eastern-light-world-book)."
+  },
+  {
+   "id": "item-1a",
+   "name": "Magic Mirror",
+   "firstSeen": "07-death-mountain-and-the-mirror",
+   "type": "Y item",
+   "use": "In the Dark World, sends Link to the same spot in the Light World and leaves a portal back. In a dungeon, returns to its entrance.",
+   "where": "The lost old man on Death Mountain. Route: [Guide the lost old man to his cave](step:07-death-mountain-and-the-mirror-old-man)."
+  },
+  {
+   "id": "item-19",
+   "name": "Magic Cape",
+   "firstSeen": "14-village-of-outcasts",
+   "type": "Y item",
+   "use": "Link turns invisible and can't be touched; passes through bumpers and spikes.",
+   "magic": "1 point every 4 frames (every 8 with half magic) while worn",
+   "where": "Grave in the Light World graveyard. Route: [Take the Magic Cape from the walled-in grave](step:14-village-of-outcasts-cape)."
+  },
+  {
+   "id": "item-15",
+   "name": "Cane of Somaria",
+   "firstSeen": "20-misery-mire-items",
+   "type": "Y item",
+   "use": "Makes a block: a weight for switches and a ride on rails. Breaking it fires four shots.",
+   "magic": "8 (4 with half magic) of 128",
+   "damage": "Shot 2",
+   "where": "Big chest in Misery Mire. Route: [Take the map, then hookshot over the bridge to the Cane](step:20-misery-mire-items-somaria)."
+  },
+  {
+   "id": "item-18",
+   "name": "Cane of Byrna",
+   "firstSeen": "19-dark-death-mountain",
+   "type": "Y item",
+   "use": "Spinning sparks keep most attacks off Link and hurt enemies they touch.",
+   "magic": "16 (8 with half magic) of 128 to start, then 4 (2) every 24 frames",
+   "damage": "Spark 2",
+   "where": "Spike cave on the Dark World's Death Mountain. Route: [Cross the spike cave for the Cane of Byrna](step:19-dark-death-mountain-byrna)."
+  },
+  {
+   "id": "item-16",
+   "name": "Bottle",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Bottle",
+   "use": "Holds a potion, a fairy or a bee.",
+   "where": "Four in the game: the Kakariko bottle seller (100 rupees), the Kakariko inn chest, the camper under the bridge, and :spoiler[a locked chest from the Dark World smithy]. Route: [Buy the bottle seller's bottle](step:04-boots-and-the-eastern-light-world-buy-bottle), [Take the free bottle behind the inn bar](step:02-kakariko-and-the-lost-woods-inn-bottle), [Get a bottle from the man under the bridge](step:06-flippers-and-the-waterfall-bridge-bottle), [Take the chest to the man by the desert](step:18-smiths-and-the-south-bottle-4)."
+  },
+  {
+   "id": "item-2e",
+   "name": "Red Potion",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Bottle contents",
+   "use": "Refills all hearts.",
+   "cost": "120 rupees at the Witch's shop, 150 in other shops",
+   "where": "Witch's Magic Shop, east of Hyrule Castle."
+  },
+  {
+   "id": "item-2f",
+   "name": "Green Potion",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Bottle contents",
+   "use": "Refills all magic.",
+   "cost": "60 rupees",
+   "where": "Witch's Magic Shop, east of Hyrule Castle."
+  },
+  {
+   "id": "item-30",
+   "name": "Blue Potion",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Bottle contents",
+   "use": "Refills hearts and magic.",
+   "cost": "160 rupees",
+   "where": "Witch's Magic Shop, east of Hyrule Castle."
+  },
+  {
+   "id": "item-3d",
+   "name": "Fairy",
+   "firstSeen": "02-kakariko-and-the-lost-woods",
+   "type": "Bottle contents",
+   "use": "Heals 7 hearts. Bottled, it revives Link when he would die.",
+   "where": "Fairy fountains (catch with the net), some trees and Magic Powder on a few enemies. Route: [Turn the sweeping woman into a fairy and bottle her](step:02-kakariko-and-the-lost-woods-sweeping-woman).",
+   "variants": {
+    "mod:redux": {
+     "use": "Heals 8 hearts. Bottled, it revives Link when he would die."
+    }
+   }
+  },
+  {
+   "id": "item-0e",
+   "name": "Bee",
+   "firstSeen": "04-boots-and-the-eastern-light-world",
+   "type": "Bottle contents",
+   "use": "Released, it attacks nearby enemies, then flies off.",
+   "cost": "10 rupees",
+   "where": "Dash into bee trees, or :spoiler[buy one in a Dark World shop]."
+  },
+  {
+   "id": "item-48",
+   "name": "Good Bee",
+   "firstSeen": "04-boots-and-the-eastern-light-world",
+   "type": "Bottle contents",
+   "use": "A stronger bee that stays with you.",
+   "where": "The cave next to the Ice Rod cave. Route: [Net the Good Bee from the ice cave statue](step:04-boots-and-the-eastern-light-world-good-bee).",
+   "variants": {
+    "mod:redux": {
+     "name": "Golden Bee"
+    }
+   }
+  },
+  {
+   "id": "upgrade-half-magic",
+   "name": "Half magic",
+   "firstSeen": "13-hammer-errands-and-the-flute",
+   "type": "Upgrade",
+   "use": "Every item's magic cost is halved for good.",
+   "where": "Hammer down the stake beside the smiths' house, drop into the hole and sprinkle Magic Powder on the pot inside. Route: [Hammer the stake and powder the pot in the well](step:13-hammer-errands-and-the-flute-half-magic)."
+  },
+  {
+   "id": "upgrade-bombs",
+   "name": "Bomb capacity",
+   "firstSeen": "24-rupees-and-the-pond",
+   "type": "Upgrade",
+   "use": "Carry more bombs: 10 → 15 → 20 → 25 → 30 → 35 → 40 → 50.",
+   "cost": "100 rupees each; throws of 5 or 20 before the first upgrade, 25 or 50 after",
+   "where": "The Pond of Happiness fairy, 100 rupees per upgrade, seven times. Route: [Raise bomb capacity to the maximum](step:24-rupees-and-the-pond-bombs).",
+   "variants": {
+    "mod:redux": {
+     "use": "Carry more bombs: 20 → 25 → 30 → 35 → 40 → 45 → 50 → 60."
+    }
+   }
+  },
+  {
+   "id": "upgrade-arrows",
+   "name": "Arrow capacity",
+   "firstSeen": "24-rupees-and-the-pond",
+   "type": "Upgrade",
+   "use": "Carry more arrows: 30 → 35 → 40 → 45 → 50 → 55 → 60 → 70.",
+   "cost": "100 rupees each; throws of 5 or 20 before the first upgrade, 25 or 50 after",
+   "where": "The Pond of Happiness fairy, 100 rupees per upgrade, seven times. Route: [Raise arrow capacity to the maximum](step:24-rupees-and-the-pond-arrows).",
+   "variants": {
+    "mod:redux": {
+     "use": "Carry more arrows: 30 → 40 → 50 → 60 → 70 → 80 → 90 → 99."
+    }
+   }
+  }
+ ]
+}

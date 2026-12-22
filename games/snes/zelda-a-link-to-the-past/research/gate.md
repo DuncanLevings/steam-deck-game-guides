@@ -74,3 +74,9 @@ Approved as recommended:
 ## Stage 3 skeleton approved (owner, 2026-12-21)
 
 Approved as presented. Defaults applied to the two open points: Ganon's Tower stays two phases played in one sitting (31, 32); the optional no-bottles file is kept and split into five optional phases (34 to 38, 6h30 total) to respect the 90-minute phase limit.
+
+## Stage 4 and 5 changes (2026-12-21)
+
+- The optional no-bottles file is now 12 phases, 34-no-bottles-eastern to 45-no-bottles-ganon (each ≤ 90m, about 14h in all); the five phases planned above were replaced. It also picks up the Magic Cape and does Misery Mire before the Ice Palace, as the main-file dungeon steps require.
+- Final coverage map: skeleton-coverage.md → "Final coverage map (Stage 5)". All 229 items mapped (one excluded).
+- Game-data checks done while writing: Turtle Rock stake order, Thieves' Town captive behaviour, Hammer against Helmasaur King's mask, swordless Ganon's Tower, small-key accounting for every dungeon visit (door lists decoded from the ROM), Quake needs no Book.

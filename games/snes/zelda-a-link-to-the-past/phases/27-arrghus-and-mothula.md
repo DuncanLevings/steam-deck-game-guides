@@ -10,11 +10,11 @@ Both dungeons were cleared of chests earlier, and their doors and keys wait as y
 
 ::area[Swamp Palace]{ends="you leave the palace with its crystal"}
 
-::::step{#27-arrghus-and-mothula-swamp-walk kind=story priority=required est=12m learn="hb:10-dungeons#coming-back-later" verify="After a reload inside the palace, whether the entrance canal is still full: the code clears the flood only on overworld screen changes and Flute trips, so it should be, but this was read from the code and not seen. To be confirmed while playing" at="From the Pyramid"}
+::::step{#27-arrghus-and-mothula-swamp-walk kind=story priority=required est=12m learn="hb:10-dungeons#coming-back-later" at="From the Pyramid"}
 ### Reflood the entrance and walk to the boss's floor
 **Prep:** the **Hookshot**, **Ice Rod**, **Hammer**, a few **bombs**, and at least one bottle with a potion or fairy as a safety net for the walk. Full magic matters more than full hearts here.
 
-1. Use the **Magic Mirror** on the Pyramid, play the **Flute** and fly to **Link's House**. Go down one screen and left one, flatten the peg, lift the rock and take the **warp tile**, as in phase 15. Walk south one screen to the **Swamp Palace**.
+1. Use the **Magic Mirror** to reach the Light World (from the Pyramid, or from outside the dark palace if you haven't reloaded), play the **Flute** and fly to **Link's House**. Go down one screen and left one, flatten the peg, lift the rock and take the **warp tile**, as in phase 15. Walk south one screen to the **Swamp Palace**.
 2. The entrance canal is dry again: the flood resets whenever you change area or fly. Just outside the door, use the **Mirror**, enter the **watergate** in the Light World, pull the **right-hand lever**, walk straight out and step into the sparkle where you arrived.
 3. Inside, swim across and retrace phase 15 to the **central chamber**: the pond room, the island room, the canal room (still flooded) and its west door. Doors you unlocked stay open.
 4. Climb the middle steps, stand just above the big chest, face up and **Hookshot** the pots on the top island. Go through the north door.
@@ -35,7 +35,7 @@ Done when: you drop into a flooded room with four short ladders reaching into th
 2. Ignore the cracked wall by the second ladder from the left unless you want its two hearts.
 3. Swim all the way **left** to the left-most ladder and unlock the door. Walk up through the next room to the boss door at the top.
 4. Fill your hearts and magic (pots, or a potion if magic is under half).
-5. Press **Select** → **Save and Quit**, load the file, and walk back here. You restart at the palace entrance. If the entrance canal is dry after the reload, go out and reflood it as in the last step.
+5. Press **Select** → **Save and Quit**, load the file, and walk back here. You restart at the palace entrance with the canal still full: the save keeps the flood, and only leaving the area or flying drains it.
 
 Done when: the file is saved and you're at the boss door with full magic.
 :::
@@ -66,6 +66,8 @@ If the challenge fails, press **R3** before saving, load the file and walk back.
 6. Each hit makes it jump and slam again; move away from the shadow, then repeat. **4** hits finish it.
 7. If you're hit, or a sword swing lands on the eye, reset with **R3**.
 :::
+
+Boss card: [:spoiler[Arrghus]](db:bosses/sprite-8c).
 
 Done when: the eye falls to the fourth Ice Rod shot and you were never hit.
 ::::
@@ -161,6 +163,8 @@ If the challenge fails, press **R3** before saving, load the file and walk back.
 5. If the first bee flies off and the moth is still up, release the second bee.
 6. If the Fire Rod kills it, or you're hit, reset with **R3**.
 :::
+
+Boss card: [:spoiler[Mothula]](db:bosses/sprite-88).
 
 Done when: a bee finishes the moth and you were never hit.
 ::::

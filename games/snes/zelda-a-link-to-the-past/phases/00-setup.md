@@ -132,7 +132,7 @@ Done when: you've reset once with R3 and quit once through Close Content.
 The file select has three slots. Give each one a job now so a slot is never overwritten by mistake.
 
 1. **Slot 1** is your 100% file. Every phase from the first to the final battle plays on it.
-2. **Slot 2** stays empty until the final phase. There you'll copy slot 1 into it before the last fight, because finishing the game rewrites the finished file.
+2. **Slot 2** holds backup copies of slot 1 and is never played. It stays empty until the Dark World completion sweep, which copies slot 1 into it before the final tower. The final phase copies over it again before the last fight, because finishing the game rewrites the finished file.
 3. **Slot 3** is for the optional second file at the end of the guide. Leave it empty until then.
 
 Done when: you know which slot holds what.

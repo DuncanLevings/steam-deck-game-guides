@@ -14,7 +14,7 @@ The mountain cave needs the Lamp and the Glove. The Mirror is the key to the tow
 ### Shake a red rupee out of a hiding spider
 Some rocks and bushes hide a small spider. Uncovered, it runs around dropping a rupee about every half second. The **seventh** one it drops is red; after twelve it's gone.
 
-1. From the Sanctuary, go one screen west, then one screen north. A **sign** near the top warns travellers off the mountain. Just right of it, a light-coloured **rock** covers a cave mouth.
+1. Walk back to the **Sanctuary**, or press **Select** → **Save and Quit** and restart there. From the Sanctuary, go one screen west, then one screen north. A **sign** near the top warns travellers off the mountain. Just right of it, a light-coloured **rock** covers a cave mouth.
 2. Lift that rock with **A**. If no spider runs out, lift the other rocks and bushes in the lower left part of this screen until one does.
 3. **Don't attack it**: it dies in one hit and stops dropping rupees. Just follow it and pick up the rupees, the red one especially.
 4. If you miss the red one, leave the screen and come back; the spider is under its cover again.
@@ -37,6 +37,8 @@ The cave is pitch dark: the Lamp lights a small circle around you. Its holes dro
 5. When you pass the next cave, he stops, gives you the **Magic Mirror** and goes inside.
 
 He heals you for free whenever you visit him again in that cave. The mountain is now also a place you can choose to restart from when you load your file.
+
+Item card: [Magic Mirror](db:items/item-1a).
 
 Done when: you have the Magic Mirror.
 :::

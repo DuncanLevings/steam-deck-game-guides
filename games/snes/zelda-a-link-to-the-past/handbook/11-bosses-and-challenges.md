@@ -40,6 +40,8 @@ Sword hits each boss takes, from the game's data. The first three are fought wit
 The sword beam hits as hard as a Master Sword slash, whichever sword you hold.
 :::
 
+Each boss's health, what hurts it and its achievements: [Bosses](db:bosses).
+
 ## Challenge achievements
 
 Every boss carries **two achievements**, and the route gets both on the same file:

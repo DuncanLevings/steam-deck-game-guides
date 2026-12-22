@@ -17,6 +17,8 @@ The Pegasus Boots open most of the Light World's side content: a heart by the Sa
 3. Dash into the **cracked wall** behind Sahasrahla. It breaks like a bomb would break it.
 4. Open the three chests behind it: **50 rupees**, bombs, and **50 rupees**.
 
+Item card: [Pegasus Boots](db:items/item-4b).
+
 Done when: you have the Boots and the three chests are open.
 :::
 
@@ -52,6 +54,8 @@ Done when: the running man has spoken to you.
 2. Talk to him and choose to buy: **100 rupees** for a **Bottle**. He only sells one.
 3. Keep this bottle empty. Your other bottle holds the fairy from the sweeping woman; leave it there.
 
+Item card: [Bottle](db:items/item-16).
+
 Done when: you have two bottles, one of them empty.
 :::
 
@@ -60,6 +64,8 @@ Done when: you have two bottles, one of them empty.
 1. Leave the village by the south exit. The building just below is the **library**. Go in.
 2. A green book sits on top of a bookshelf, out of reach. Stand below it and dash into the shelf (hold **A**).
 3. The book falls. Walk over it to pick it up: the **Book of Mudora**. It lets Link read ancient tablets.
+
+Item card: [Book of Mudora](db:items/item-1d).
 
 Done when: the Book of Mudora is in your item menu.
 :::
@@ -81,7 +87,7 @@ Done when: Toppo has crashed and dropped something.
 1. Continue down (south) one more screen and left (west) one: the stone **Swamp Ruins** stand at the swamp's south end, beside a pond.
 2. Go in. Push the **middle block** up, then push the block to its left or right aside. Go through the north door.
 3. In the back room, two levers hang on the top wall. Face the **right** lever, hold **A** and press **Down** to pull it. Water starts flowing out.
-4. Optional: a chest in the front room holds bombs. The blocks you pushed may be in its way; leaving and re-entering resets them.
+4. Open the chest in the front room too (bombs): it counts toward the Light World chest achievement much later. The blocks you pushed may be in its way; leaving and re-entering resets them.
 5. Go outside. The pond has drained. Walk into the mud to its left (west) and pick up the **Piece of Heart**.
 
 Leaving the swamp lets the pond fill again, and the lever resets with it. If you need the pond drained later, pull the lever again.
@@ -120,6 +126,8 @@ Done when: you have the thief's 300 rupees.
 2. At the top are two cave mouths side by side. The right one is open (you'll use it next). Just left of it is a pile of rocks against a cracked wall: bomb it.
 3. Go in and up into the next room. Open the chest: the **Ice Rod**. It shoots a freezing blast and uses magic.
 
+Item card: [Ice Rod](db:items/item-08).
+
 Done when: the Ice Rod is in your item menu.
 :::
 
@@ -134,6 +142,8 @@ You need your empty bottle for this. Don't net the fairies flying around the cav
 :::variant{when="mod:redux"}
 The bee is called the **Golden Bee** in the game's text.
 :::
+
+Item card: [Good Bee](db:items/item-48).
 
 Done when: one bottle holds the Good Bee and the other the fairy.
 ::::

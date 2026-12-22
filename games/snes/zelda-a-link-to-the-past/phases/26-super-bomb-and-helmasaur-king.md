@@ -32,6 +32,8 @@ Done when: the cracked wall has a doorway in it.
 4. She gives back a bow that fires **Silver Arrows**. Your arrow count stays the same; every arrow you fire is now silver.
 5. **Throw nothing else.** Above all, keep the **Master Sword**: the guide brings a stronger sword here after the final tower. The doorway stays open for that visit.
 
+Item card: [Silver Arrows](db:items/item-3b).
+
 Done when: the Bow in your menu shows Silver Arrows.
 :::
 
@@ -83,6 +85,8 @@ If either challenge fails, press **R3** before saving anything, load the file an
 4. When the mask shatters, a green jewel shows on his head. Open the menu, select the **Bow**, stand in front of him at a distance and fire **one Silver Arrow** at him. It finishes him.
 5. If he touches you or a fireball hits, reset with **R3** and try again from the save.
 :::
+
+Boss card: [:spoiler[Helmasaur King]](db:bosses/sprite-92).
 
 Done when: the boss falls to a Silver Arrow and you were never hit.
 ::::

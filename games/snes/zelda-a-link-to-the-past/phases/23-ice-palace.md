@@ -35,6 +35,8 @@ Most ice enemies only melt with fire. Keep the **Fire Rod** on **Y** unless a st
 4. **North room:** hit the **crystal switch** to lower the blue blocks. Put a **bomb** beside the switch, then hurry up past the blue blocks before it blows: the orange blocks drop. Bomb the cracked floor in the middle and drop through.
 5. **Second basement:** walk out towards the corners and two **Stalfos Knights** drop in. Hit one so it collapses into bones, then set a bomb on the bones before it stands up. Do the same to the other; the door opens.
 
+Dungeon card: [Ice Palace](db:dungeons/dungeon-12) (chests, keys, boss and reward).
+
 Done when: both knights are blown apart and the door south is open.
 :::
 
@@ -65,7 +67,7 @@ Done when: you hold the Big Key and the Map.
 
 ::::step{#23-ice-palace-blue-mail kind=collect priority=required est=10m achievement="deiced-the-palace" collects="eq-blue-mail,chests-ice-palace" learn="hb:07-equipment-and-upgrades#shield-and-mail-upgrades" at="Third basement down to the big chest" verify="The big-chest room's new block section is known from the patch notes only; the exact block moves are not decoded. To be confirmed while playing" verifyWhen="mod:redux"}
 ### Take the Blue Mail and finish the chests
-1. **Third basement**, the U-shaped room: lift the pot and step on the switch under it. A chest appears across a bed of spikes. **Hookshot** to it and open it: a **small key**. Hookshot back, then dash left into the next room and take the stairs down.
+1. **Third basement**, the U-shaped room: lift the pot and step on the switch under it. A chest appears across a bed of spikes. **Hookshot** to it and open it: a **small key**. Hookshot back, then dash left to the locked door and open it with a key. Take the stairs down in the next room.
 2. **Fourth basement:** burn the two frozen creatures with the Fire Rod. A chest appears: open it (bombs). Bomb the cracked floor to the **left** and drop through.
 3. **Fifth basement:** open the big chest: the **Blue Mail**. It halves the damage most enemies do to you.
 4. Check the count: that's 7 chests (Compass, two key chests, Map, Big Key, bombs, Blue Mail).
@@ -73,6 +75,8 @@ Done when: you hold the Big Key and the Map.
 :::variant{when="mod:redux"}
 The big-chest room is laid out differently, with a new section of three blocks you can push. The big chest still holds the first tunic upgrade, the **Blue Mail**. Push the blocks to clear a way to the door on the right.
 :::
+
+Item card: [Blue Mail](db:items/item-22).
 
 Done when: you wear the Blue Mail and the dungeon has no closed chest left.
 ::::
@@ -121,6 +125,8 @@ The boss's ice block fades a little with each hit instead of breaking all at onc
 3. When the meter runs low, open the menu, select a bottle with potion and press **Y** to drink it (the game pauses while the menu is open), then put the Fire Rod back on **Y**.
 4. If an eye or a shard touches you, the no-hit achievement is gone: reset right away with **R3** and try again from the save.
 :::
+
+Boss card: [:spoiler[Kholdstare]](db:bosses/sprite-a2).
 
 Done when: the boss falls and you were never hit.
 ::::

@@ -44,6 +44,8 @@ The dungeon has six small keys. This loop takes four and spends two.
 8. **Long spike floor:** cross with the Cape or Byrna on, dodge the spike trap in the lower half and leave by the bottom door. In the next room go **right**: you're back in the central room, on its left side.
 9. Walk down the left side, then back up along the grating. With the blue blocks down you can reach the **upper-left corner**: lift the skull there and stand on the floor switch. A chest appears: **small key**.
 
+Dungeon card: [Misery Mire](db:dungeons/dungeon-0e) (chests, keys, boss and reward).
+
 Done when: you hold 2 small keys, the blue fence blocks are down, and you're in the central room's upper-left corner.
 :::
 
@@ -79,6 +81,8 @@ Done when: you have the Big Key and the Compass.
 3. With the blue blocks down, cross to the far side of the low wall, drop to the lower level, walk under the bridge and climb the ladder on the other side. Go through the door on the **right**.
 4. Select the **Hookshot** before you go in. As soon as you arrive, the bridge starts crumbling: fire the Hookshot at the block across the gap at once, then dash **north** along the bridge to the big chest. If you fall, come back up and try again.
 5. Open the big chest: the **Cane of Somaria**. It makes a block wherever you face (4 magic with half magic). A block holds down switches, and on track marks it becomes a platform you can ride.
+
+Item card: [Cane of Somaria](db:items/item-15).
 
 Done when: you have the Cane of Somaria and all 7 Misery Mire chests are open.
 :::

@@ -70,6 +70,8 @@ Done when: rupees have come out of the turtle's foot.
 4. Ride **one stop to the left** and take the door in the **bottom** wall. Run south to the chest: the **Compass**.
 5. **Getting out:** the door turns into a laser eye whenever you face it. Face **south**, hold **B** to charge the sword (Link keeps facing south while you hold it) and walk backwards to the door. Or use the **Magic Mirror** to go back to the entrance and ride in again.
 
+Dungeon card: [Turtle Rock](db:dungeons/dungeon-18) (chests, keys, boss and reward).
+
 Done when: you have the Compass and you're back in the big track room.
 :::
 

@@ -10,13 +10,13 @@ The palace only fills with water after you open the Light World watergate, and i
 
 ::area[The swamp and the watergate]{ends="you swim into the palace"}
 
-:::step{#15-swamp-palace-items-enter kind=story priority=required est=10m learn="hb:09-light-and-dark-world#the-magic-mirror" verify="The walk from the swamp warp tile to the palace (one screen south) comes from the map's screen layout, not from a source walking it. To be confirmed while playing" at="From Link's House"}
+:::step{#15-swamp-palace-items-enter kind=story priority=required est=10m learn="hb:09-light-and-dark-world#the-magic-mirror" at="From Link's House"}
 ### Open the watergate and swim into the palace
 You need the **Flippers** from here on.
 
 1. Play the **Flute** and fly to the point at **Link's House**. Go down one screen, then left one screen, into the north-west corner of the Great Swamp.
 2. Flatten a wooden **peg** with the Hammer, lift the **rock** beside it and step onto the **warp tile** underneath.
-3. In the Dark World, go **south one screen** to the **Swamp Palace**, the stone building in the same place as the Light World's watergate. Inside, the canal is dry, so you can't cross yet. Walk back out.
+3. You land inside a small broken-walled ruin: slip out through its gap and go **south one screen** (swim wherever water is in the way) to the **Swamp Palace**, the stone building in the same place as the Light World's watergate. Its door is on the south side, up a couple of steps, with water on both sides. Inside, the canal is dry, so you can't cross yet. Walk back out.
 4. Just outside the door, use the **Magic Mirror**. In the Light World, enter the **watergate** building, push the middle block up and a side block aside, go up into the back room and pull the **right-hand lever**. Water floods out.
 5. Leave the building at once and step onto the portal where you arrived. Back in the palace, the canal is now full: swim across.
 
@@ -36,6 +36,8 @@ Done when: you've swum across the entrance canal.
 5. Go back, climb the ladder on the far side and unlock the door. Flatten the **pegs** with the Hammer, stand to the right of the big **lever** and push it **left**. Water pours into the canal.
 6. Go back to the canal room, jump in and swim to the short ladder on the west side. Leave by the west door into the big **central chamber**.
 
+Dungeon card: [Swamp Palace](db:dungeons/dungeon-0a) (chests, keys, boss and reward).
+
 Done when: you're in the central chamber with the Map.
 :::
 
@@ -49,13 +51,13 @@ Done when: you're in the central chamber with the Map.
 Done when: you have the Compass and the second lever is pulled, with the blue blocks raised.
 :::
 
-:::step{#15-swamp-palace-items-big-key kind=collect priority=required est=12m verify="Which block in the upper room covers which hole is pieced together from two walkthrough descriptions without a room map. To be confirmed while playing" at="West wing"}
+:::step{#15-swamp-palace-items-big-key kind=collect priority=required est=12m at="West wing"}
 ### Drop through the holes for a chest and the big key
 1. Take the south-west steps and the **west door** again. This room is now flooded: jump in at the ladder and swim **left** over the sunken blocks. Go through the door on the left.
 2. Here, climb down into the shallow water. Push the **bottom block left**, then the block next to it **up**. Climb out and take the **staircase** at the top of the room.
-3. Upstairs, two of the blocks sit over **holes** in the floor: one on the left side and one in the **north-east corner**. Push the left one aside and drop down: you land on a ledge with a **chest** (20 rupees).
-4. Jump off the ledge, climb back up the same way and take the staircase again. This time uncover the **north-east** hole and drop down it.
-5. You land on the other ledge. With the blue blocks up, the way right is open: go right and open the **chest**: the **Big Key**.
+3. Upstairs, a channel of water runs down the middle of the room. Near the top there are two **holes** in the floor at the same height, one on each side of the channel. The room has three pushable blocks: push aside any that's in your way. Drop into the **left** hole: you land on a ledge with a **chest** (20 rupees).
+4. Jump off the ledge, climb back up the same way and take the staircase again. This time cross to the **right** side of the channel and drop into the right-hand hole.
+5. You land on the other ledge, by two pots (a blue rupee in each). With the blue blocks up, the orange pegs on the right are down and the way right is open: go through the door and open the **chest** in the next room: the **Big Key**.
 6. Go back left, jump off the ledge and return to the central chamber.
 
 If the way right from the ledge is blocked, the blue blocks are down: go back to the second lever's room and hit the crystal switch.
@@ -69,6 +71,8 @@ Done when: you have the Big Key and you're back in the central chamber.
 2. Turn right and hookshot the **skull** on the right-hand island. Lift the pot on the far right: **small key**.
 3. Hookshot back to the chest platform. Stand just above the big chest, face north and hookshot the pots on the top island.
 4. Unlock the door there and go up.
+
+Item card: [Hookshot](db:items/item-0a).
 
 Done when: you have the Hookshot and you're through the north door.
 :::

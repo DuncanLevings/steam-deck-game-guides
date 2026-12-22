@@ -23,6 +23,8 @@ Open all 13 chests, the Magic Hammer among them, then walk out with the boss sti
 7. Bomb the cracked **left** wall and go through to a small ledge with a chest: a **small key**. (The cracked right wall leads to a fairy fountain, if you want to heal or fill bottles.)
 8. Select the **Magic Mirror** and press **Y**: inside a dungeon it takes you back to the entrance.
 
+Dungeon card: [Palace of Darkness](db:dungeons/dungeon-0c) (chests, keys, boss and reward).
+
 Done when: you have the Map and 2 small keys and you're back at the entrance.
 :::
 
@@ -48,6 +50,8 @@ Done when: you have the Big Key and 1 small key and you're back at the entrance.
 6. From the key chest, go left a little, up, and back right along the corridor until it ends at the right-hand wall. Bomb the wall there and go through to the big chest: the **Magic Hammer**.
 
 The Hammer flips Terrorpins onto their backs so the sword can finish them, and knocks down wooden stakes outside.
+
+Item card: [Magic Hammer](db:items/item-09).
 
 Done when: you have the Magic Hammer.
 :::

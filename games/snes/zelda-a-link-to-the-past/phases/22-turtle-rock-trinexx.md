@@ -15,6 +15,8 @@ Finish Turtle Rock: the Mirror Shield, the last six chests and the boss, the fir
 1. Inside the right-hand doorway, a pit lies between you and a big chest. Fire the **Hookshot** across the pit (or ride a **Cane of Somaria** platform from the **?** in it).
 2. Open the big chest: the **Mirror Shield**. It replaces your shield, blocks stronger attacks, and turns aside the lasers from the wall eyes in this dungeon.
 
+Item card: [Mirror Shield](db:items/item-06).
+
 Done when: Link carries the Mirror Shield.
 :::
 
@@ -128,11 +130,13 @@ If the challenge fails, press **R3** before saving, load the file and try again.
 6. If you take any damage, or hit it with the wrong weapon, the challenge has failed: press **R3**, load the file and walk back from the balcony doorway.
 :::
 
+Boss card: [:spoiler[Trinexx]](db:bosses/sprite-cb).
+
 Done when: the boss is defeated with only the right weapon on each part and no damage taken.
 ::::
 
 :::step{#22-turtle-rock-trinexx-crystal kind=story priority=required est=3m achievement="crystal-in-the-rock,i-shoulda-saved-the-others-too-well-excuuuuuuse-me-princess" collects="hc-turtle-rock,crystal-turtle-rock" learn="hb:04-health-and-healing#pieces-of-heart-and-heart-containers" at="After the boss"}
-### Take the Heart Container and the last crystal
+### Take the Heart Container and the crystal
 1. Pick up the **Heart Container** the boss leaves.
 2. Touch the **crystal**. The maiden inside is :spoiler[Princess Zelda], and she speaks to you.
 3. When the scene ends, you're sent out of the dungeon.

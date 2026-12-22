@@ -1,0 +1,164 @@
+{
+ "id": "bosses",
+ "entries": [
+  {
+   "id": "sprite-53",
+   "name": "Armos Knights",
+   "firstSeen": "03-eastern-palace",
+   "dungeon": "dungeon-04",
+   "hp": "48 each, six knights. The last one turns red and gets its health back",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter 12 / 24 · Master 24 / 12 · Tempered 12 / 6 · Golden 6 / 6",
+   "damage": "- Sword slash 4 / 2 / 4 / 8 and spin 2 / 4 / 8 / 8 (Fighter / Master / Tempered / Golden), beam 4. Other hits: Hammer 4 · Somaria shot 4 · Byrna spark 4 · Boomerang 1 · Arrow 16 · Silver Arrow 100 · Bomb 4 · Fire Rod 8 · Lamp flame 8 · Ice Rod 8. No effect: Hookshot, Magic Powder, Bombos, Ether, Quake.",
+   "contact": "½ / ½ / ½ hearts (mail doesn't help)",
+   "challenge": "- Toying with the Red Knight: Eastern Palace boss: last knight killed with the boomerang only.\n- Bested Armos Knights: Eastern Palace boss with no damage taken.",
+   "fight": "[Defeat the Armos Knights with both challenges met](step:03-eastern-palace-boss)",
+   "notes": "By the data the Fighter's Sword slash does 4 but its spin only 2, and the Master Sword slash 2. Three arrows kill a knight. :spoiler[Fought again in Ganon's Tower, on ice.]"
+  },
+  {
+   "id": "sprite-54",
+   "name": "Lanmolas",
+   "firstSeen": "05-desert-palace",
+   "dungeon": "dungeon-06",
+   "hp": "16 each, three worms",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter 8 / 8 · Master 8 / 4 · Tempered 4 / 2 · Golden 2 / 2",
+   "damage": "- Sword slash 2 / 2 / 4 / 8 and spin 2 / 4 / 8 / 8 (Fighter / Master / Tempered / Golden), beam 2. Other hits: Hammer 4 · Somaria shot 2 · Byrna spark 2 · Arrow 4 · Silver Arrow 100 · Bomb 4 · Fire Rod 8 · Lamp flame 8 · Ice Rod 8. No effect: Boomerang, Hookshot, Magic Powder, Bombos, Ether, Quake.",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "challenge": "- Bested Lanmolas: Desert Palace boss with no damage taken.",
+   "fight": "[Defeat the Lanmolas with arrows, untouched](step:05-desert-palace-boss)",
+   "notes": ":spoiler[Fought again in Ganon's Tower.]"
+  },
+  {
+   "id": "sprite-09",
+   "name": "Moldorm",
+   "firstSeen": "08-tower-of-hera",
+   "dungeon": "dungeon-14",
+   "hp": "12",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter 6 / 6 · Master 6 / 3 · Tempered 3 / 2 · Golden 2 / 2",
+   "damage": "- Sword slash 2 / 2 / 4 / 8 and spin 2 / 4 / 8 / 8 (Fighter / Master / Tempered / Golden), beam 2. Other hits: Hammer 4 · Somaria shot 2 · Byrna spark 2 · Arrow 4 · Silver Arrow 100 · Hookshot stuns · Bomb 4 · Fire Rod 8 · Lamp flame 8 · Ice Rod 8. No effect: Boomerang, Magic Powder, Bombos, Ether, Quake.",
+   "contact": "1 / ½ / ¼ hearts",
+   "challenge": "- Gone in 20 Seconds: Tower of Hera boss in 20 seconds with the Fighter's Sword and no hammer.",
+   "fight": "[Beat Moldorm in 20 seconds without a hit](step:08-tower-of-hera-boss)",
+   "notes": "Only the tail takes damage. :spoiler[Fought again in Ganon's Tower.]"
+  },
+  {
+   "id": "sprite-7a",
+   "name": "Agahnim",
+   "firstSeen": "10-castle-tower-wizard",
+   "dungeon": "dungeon-08",
+   "hp": "96",
+   "hits": "Not a fixed count (see notes)",
+   "damage": "- No weapon damages it directly.",
+   "contact": "1 / 1 / 1 hearts (mail doesn't help)",
+   "challenge": "- You Really Bug Me Out: Castle Tower wizard beaten using only the bug net.\n- :spoiler[Bringing a Hammer to a Magic Fight: Ganon's Tower wizard beaten using only the hammer.]",
+   "fight": "[Beat Agahnim with the net, without a hit](step:10-castle-tower-wizard-boss), :spoiler[[Defeat Agahnim with the Hammer only](step:32-ganons-tower-upper-wizard)]",
+   "notes": "No weapon hurts him directly: hit his energy balls back at him with the sword, the Hammer or the Bug-Catching Net. :spoiler[Fought again in Ganon's Tower.]"
+  },
+  {
+   "id": "sprite-92",
+   "name": "Helmasaur King",
+   "firstSeen": "26-super-bomb-and-helmasaur-king",
+   "dungeon": "dungeon-0c",
+   "hp": "48. The mask breaks once health drops below 32; until then the sword does nothing, and each Hammer blow on the mask takes 1",
+   "hits": "Not a fixed count (see notes)",
+   "damage": "- Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Arrow 4 · Silver Arrow 100 · Bomb 4. No effect: Somaria shot, Byrna spark, Boomerang, Hookshot, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.",
+   "contact": "2 / 1 / ½ hearts",
+   "challenge": "- Mallet and Skewer: Palace of Darkness boss: shield cracked by hammer only, finished with a silver arrow.\n- Bested Helmasaur King: Palace of Darkness boss with no damage and no cape or Byrna.",
+   "fight": "[Defeat the Helmasaur King with hammer and arrow](step:26-super-bomb-and-helmasaur-king-boss)",
+   "notes": "Bombs and arrows (4 each) or about 17 Hammer blows break the mask. After that one Silver Arrow finishes it."
+  },
+  {
+   "id": "sprite-8c",
+   "name": "Arrghus",
+   "firstSeen": "27-arrghus-and-mothula",
+   "dungeon": "dungeon-0a",
+   "hp": "32, plus 8 for each small puff (Arrghi)",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter — / 8 · Master 8 / 4 · Tempered 4 / 2 · Golden 2 / 2",
+   "damage": "- Main body: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Arrow 4 · Silver Arrow 100 · Fire Rod 8 · Lamp flame 8 · Ice Rod 8. No effect: Somaria shot, Byrna spark, Boomerang, Hookshot, Bomb, Magic Powder, Bombos, Ether, Quake.\n- Each small puff (Arrghi): Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Silver Arrow 100 · Bomb 4 · Fire Rod 8 · Lamp flame 8 · Ice Rod 8. No effect: Somaria shot, Byrna spark, Boomerang, Arrow, Hookshot, Magic Powder, Bombos, Ether, Quake.",
+   "contact": "2 / 1 / ½ hearts",
+   "challenge": "- I Only Have Ice For You: Swamp Palace boss: final phase damaged by the Ice Rod only.",
+   "fight": "[Defeat Arrghus with the Ice Rod, unhit](step:27-arrghus-and-mothula-arrghus)",
+   "notes": "Pull the puffs off with the Hookshot and kill them; the core can be hurt once they are gone."
+  },
+  {
+   "id": "sprite-88",
+   "name": "Mothula",
+   "firstSeen": "27-arrghus-and-mothula",
+   "dungeon": "dungeon-10",
+   "hp": "32",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter 16 / 8 · Master 8 / 4 · Tempered 4 / — · Golden — / —",
+   "damage": "- Sword slash 2 / 4 / 8 / nothing and spin 4 / 8 / nothing / nothing (Fighter / Master / Tempered / Golden), beam 2. Other hits: Hammer 8 · Somaria shot 2 · Byrna spark 2 · Fire Rod 4 · Lamp flame 4. No effect: Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Ice Rod, Bombos, Ether, Quake.",
+   "contact": "2 / 1 / ½ hearts",
+   "challenge": "- Oprah's Dramatic Gift Reveal: Skull Woods boss: finished off by a bee.",
+   "fight": "[Finish Mothula with a bee, unhit](step:27-arrghus-and-mothula-mothula)",
+   "notes": "Immune to the Golden Sword's slash and spin and to the Tempered Sword's spin. The held-sword pokes still work.",
+   "variants": {
+    "mod:redux": {
+     "notes": "Takes normal damage from every sword."
+    }
+   }
+  },
+  {
+   "id": "sprite-ce",
+   "name": "Blind",
+   "firstSeen": "28-blind-and-the-captive",
+   "dungeon": "dungeon-16",
+   "hp": "90 by the table; the fight runs in phases in its own code",
+   "hits": "Not a fixed count (see notes)",
+   "damage": "- Sword slash 2 / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam 2. Other hits: Hammer 8 · Somaria shot 2 · Byrna spark 2. No effect: Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.",
+   "contact": "2 / 1 / ½ hearts",
+   "challenge": "- Cane You See Me Now?: Thieves' Town boss killed with the Cane of Somaria only.",
+   "fight": "[Defeat Blind with the Cane of Somaria, unhit](step:28-blind-and-the-captive-boss)"
+  },
+  {
+   "id": "sprite-a2",
+   "name": "Kholdstare",
+   "firstSeen": "23-ice-palace",
+   "dungeon": "dungeon-12",
+   "hp": "64, inside a shell of 64",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter — / 16 · Master 16 / 8 · Tempered 8 / 4 · Golden 4 / 4",
+   "damage": "- Main body: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Fire Rod 16 · Lamp flame 16. No effect: Somaria shot, Byrna spark, Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Ice Rod, Bombos, Ether, Quake.\n- Shell: Sword slash nothing / nothing / nothing / nothing and spin nothing / nothing / nothing / nothing (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Fire Rod 8 · Lamp flame 8 · Bombos 64. No effect: Hammer, Somaria shot, Byrna spark, Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Ice Rod, Ether, Quake.",
+   "contact": "4 / 3 / 2 hearts",
+   "challenge": "- Kholdstare into the Flames: Ice Palace boss damaged by the Fire Rod only.\n- Bested Kholdstare: Ice Palace boss with no damage and no cape or Byrna.",
+   "fight": "[Defeat Kholdstare with fire alone, unhurt](step:23-ice-palace-boss)",
+   "notes": "Only fire melts the shell: the Fire Rod, the Lamp's flame or Bombos."
+  },
+  {
+   "id": "sprite-bd",
+   "name": "Vitreous",
+   "firstSeen": "25-misery-mire-boss",
+   "dungeon": "dungeon-0e",
+   "hp": "128 for the big eye, 48 for each small eye",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter — / 32 · Master 32 / 16 · Tempered 16 / 8 · Golden 8 / 8",
+   "damage": "- Main body: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Arrow 16 · Silver Arrow 100 · Bomb 4. No effect: Somaria shot, Byrna spark, Boomerang, Hookshot, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.\n- Each small eye: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Arrow 16 · Silver Arrow 100 · Bomb 4. No effect: Somaria shot, Byrna spark, Boomerang, Hookshot, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.",
+   "contact": "4 / 3 / 2 hearts",
+   "challenge": "- A Bomb for Sore Eyes, An Arrow for the Star Pupil: Misery Mire boss: small eyes by bombs only, big eye by arrows only.\n- Bested Vitreous: Misery Mire boss with no damage and no cape or Byrna.",
+   "fight": "[Defeat Vitreous with bombs, then arrows](step:25-misery-mire-boss-fight)",
+   "notes": "The small eyes come first; the big eye fights once they are gone."
+  },
+  {
+   "id": "sprite-cb",
+   "name": "Trinexx",
+   "firstSeen": "22-turtle-rock-trinexx",
+   "dungeon": "dungeon-18",
+   "hp": "40 for each of the three heads",
+   "hits": "Slash / spin, Fighter · Master · Tempered · Golden: Fighter — / 10 · Master 10 / 5 · Tempered 5 / 3 · Golden 3 / 3",
+   "damage": "- Main body: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8. No effect: Somaria shot, Byrna spark, Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.\n- Fire head: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Ice Rod 4. No effect: Somaria shot, Byrna spark, Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Fire Rod, Lamp flame, Bombos, Ether, Quake.\n- Ice head: Sword slash nothing / 4 / 8 / 16 and spin 4 / 8 / 16 / 16 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 8 · Fire Rod 4 · Lamp flame 4. No effect: Somaria shot, Byrna spark, Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Ice Rod, Bombos, Ether, Quake.",
+   "contact": "4 / 3 / 2 hearts",
+   "challenge": "- Elemental Master: Ice, Fire, and... Hammer?: Turtle Rock boss: fire head by Ice Rod, ice head by Fire Rod, body by hammer.\n- Bested Trinexx: Turtle Rock boss with no damage and no cape or Byrna.",
+   "fight": "[Defeat Trinexx with ice, fire and the hammer, unhurt](step:22-turtle-rock-trinexx-boss)",
+   "notes": "Of the rods, the fire head only takes the Ice Rod and the ice head only the Fire Rod. The rock head's armour is handled in the fight's own code."
+  },
+  {
+   "id": "sprite-d6",
+   "name": "Ganon",
+   "firstSeen": "33-golden-sword-and-ganon",
+   "hp": "The table holds 255, but his script resets his health at each phase (208, 160, 128, 100, 96)",
+   "hits": "Not a fixed count (see notes)",
+   "damage": "- Main body: Sword slash nothing / nothing / 4 / 8 and spin nothing / 4 / 8 / 8 (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Hammer 4. No effect: Somaria shot, Byrna spark, Boomerang, Arrow, Silver Arrow, Hookshot, Bomb, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.\n- Last phase: Sword slash nothing / nothing / nothing / nothing and spin nothing / nothing / nothing / nothing (Fighter / Master / Tempered / Golden), beam nothing. Other hits: Silver Arrow 24. No effect: Hammer, Somaria shot, Byrna spark, Boomerang, Arrow, Hookshot, Bomb, Magic Powder, Fire Rod, Lamp flame, Ice Rod, Bombos, Ether, Quake.",
+   "contact": "8 / 6 / 3 hearts",
+   "challenge": "- Bested Ganon: Final boss with no damage and no cape or Byrna.",
+   "fight": "[Defeat Ganon without taking a hit](step:33-golden-sword-and-ganon-boss)",
+   "notes": "Needs at least the Tempered Sword's slash or the Master Sword's spin. In the last phase only Silver Arrows hurt him. When the room goes dark, relight the torches to see him."
+  }
+ ]
+}

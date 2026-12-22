@@ -14,7 +14,7 @@ The palace was cleared in phase 20, so this is a supply run, the walk back and t
 ### Fill bombs and arrows
 You need about **100 rupees** for this on top of the 100 kept for the Super Bomb next phase.
 
-1. **Bombs:** fill to your new maximum. The **Bomb Shop** stands where Link's house is in the Light World and sells **30 bombs for 100** (only if you have room for them). The general shops sell **10 for 50**, including the one on the frozen lake by the Ice Palace.
+1. **Bombs:** fill to your new maximum. From the pond, play the **Flute** to **Link's House**, walk north to **Hyrule Castle** and through its front gate into the Dark World, then walk south. The **Bomb Shop** stands where Link's house is in the Light World and sells **30 bombs for 100** (only if you have room for them). The general shops sell **10 for 50**, including the one on the frozen lake by the Ice Palace.
 2. **Arrows:** have at least **20**. The shop just east of the Village of Outcasts sells **10 arrows for 30**; pots and enemies drop them too.
 3. Refill hearts if you're low.
 
@@ -75,6 +75,8 @@ Your bag holds 60 bombs here, ten more than the original game allows, so you hav
 4. When a small eye breaks off and comes at you, step aside and lay a bomb in its path, or throw one at it. Never swing the sword at it.
 5. When the great eye rises, switch to the **Bow**. Stand directly below it and keep firing upward: **8 arrows** finish it. Don't let a bomb touch it.
 :::
+
+Boss card: [:spoiler[Vitreous]](db:bosses/sprite-bd).
 
 Done when: the great eye falls and you were never hit.
 ::::

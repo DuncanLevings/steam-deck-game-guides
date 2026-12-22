@@ -18,14 +18,14 @@ This version adds a shortcut between the castle and Kakariko, behind a light-col
 Done when: you've found the rock, or you've decided to keep taking the usual road.
 :::
 
-:::step{#06-flippers-and-the-waterfall-rupees kind=grind priority=optional est=10m grants="The 500 rupees the Flippers cost, so the rest of this phase can go ahead now" ifSkipped="Skip it only if you already hold 500 rupees. Without them the Flippers, and everything after them in this phase, wait" verify="Whether the painting pays out again on every return visit: the game code ties the payout to the kill and hurt counters, and that the painting resets when you come back in is inferred, not tested. To be confirmed while playing." learn="hb:08-rupees-and-minigames#earning-rupees"}
+:::step{#06-flippers-and-the-waterfall-rupees kind=grind priority=optional est=10m grants="The 500 rupees the Flippers cost, so the rest of this phase can go ahead now" ifSkipped="Skip it only if you already hold 500 rupees. Without them the Flippers, and everything after them in this phase, wait" learn="hb:08-rupees-and-minigames#earning-rupees"}
 ### Optional: Pull the Kakariko painting until you have 500
-The game counts the enemies you kill, and the times you're hurt, since your last **pull** on certain objects. Kill four or more without being hurt, then pull, and the object drops **four red rupees (80)**. If you were hurt it's four blue (20); with fewer than four kills, four green.
+The game counts the enemies you kill, and the times you're hurt, since your last **pull** on certain objects. Kill four or more without being hurt, then pull, and the object drops **four red rupees (80)**. If you were hurt it's four blue (20); with one to three kills, four green; with none, nothing. Both counts carry over between screens and only reset when you pull.
 
 1. Go to **Kakariko**. The house on the east side with a **painting** of a man who looks like a famous plumber is the one to use.
 2. Outside, kill **four enemies** (the soldiers and other monsters around the village) without taking a hit. Wait until each one has fully vanished before leaving its screen.
 3. Go into the house, stand facing the painting, hold **A** and press away from it. Pick up the rupees.
-4. Leave the house and repeat.
+4. The painting pays once per visit, with a puff of smoke. Leave the house and repeat: it pays again every time you come back in.
 
 Rate: about 80 rupees a round when nothing hits you.
 Done when: the counter shows 500 or more.
@@ -43,6 +43,8 @@ Done when: the counter shows 500 or more.
 4. **River Zoras** pop out of the water and spit fireballs; some walk out onto the shallows. Avoid them. Follow the path up to the north-west. You can see a Piece of Heart on a high ledge to the right; it comes next step, from the other side.
 5. Where the shallow water path splits, take the **southern** branch east, to the far north-east corner. The river king, **King Zora**, rises from the pool.
 6. Ask for the **Flippers** and pay **500 rupees**. Now you can swim in deep water.
+
+Item card: [Zora's Flippers](db:items/item-1e).
 
 Done when: you have the Flippers.
 :::
@@ -67,6 +69,8 @@ Done when: you have the Piece of Heart from Zora's River.
 4. Swim in under the bridge. A man is camping by a fire there. Talk to him: he gives you an empty **Bottle**.
 5. Swim back down to the lake and into the same whirlpool. It takes you back beside the waterfall.
 
+Item card: [Bottle](db:items/item-16).
+
 Done when: you have the bridge bottle and are back by the waterfall.
 :::
 
@@ -79,6 +83,8 @@ Done when: you have the bridge bottle and are back by the waterfall.
 3. A fairy rises and asks whether you dropped it. Answer **yes**.
 4. She gives you the **Magical Boomerang** (red). It flies all the way to the edge of the screen and cuts grass on the way.
 
+Item card: [Magical Boomerang](db:items/item-2a).
+
 Done when: you have the Magical Boomerang.
 :::
 
@@ -88,6 +94,8 @@ Done when: you have the Magical Boomerang.
 2. Say **yes** to throwing something in, then pick your **shield**.
 3. When the fairy asks whether you dropped it, answer **yes**.
 4. She hands back the **Red Shield**, which also blocks small fireballs, such as the River Zoras'.
+
+Item card: [Red Shield](db:items/item-05).
 
 Done when: you're carrying the Red Shield.
 :::

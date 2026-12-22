@@ -27,6 +27,8 @@ Done when: you have the first Piece of Heart.
 2. A large **Mushroom** lies on the ground there. Walk to it and press **A**.
 3. Walk back south the way you came and out of the woods.
 
+Item card: [Mushroom](db:items/item-29).
+
 Done when: the Mushroom is in your item menu.
 :::
 
@@ -41,6 +43,8 @@ Done when: the Mushroom is in your item menu.
 5. The **Magic Powder** sits on the floor beside the shopkeeper. Walk to it and press **A**.
 
 The shop also sells potions. Don't buy any now; rupees are better spent in Kakariko.
+
+Item card: [Magic Powder](db:items/item-0d).
 
 Done when: the Magic Powder is in your item menu.
 :::
@@ -61,6 +65,8 @@ You need one bomb each for two more walls in the village. If a bomb goes to wast
 Your bomb bag holds 20 from the start, so a shop refill is worth buying.
 :::
 
+Item card: [Bombs](db:items/item-27).
+
 Done when: you have bombs and two Pieces of Heart.
 ::::
 
@@ -78,7 +84,7 @@ Done when: the cucco has turned into a woman and spoken.
 1. Go to the grey house with a grassy roof in the middle of the village's north edge: the **thieves' hideout**.
 2. Take the stairs down to the basement. In the middle of the top (north) wall is a cracked patch. Bomb it and go through.
 3. Open the chest: a **Piece of Heart**.
-4. Optional: the basement's four chests hold 20 rupees each. Push the grey blocks so you can stand in front of each chest. If the blocks get stuck, go upstairs and back down to reset them.
+4. Open the basement's other four chests too (20 rupees each): every one counts toward the Light World chest achievement much later. Push the grey blocks so you can stand in front of each chest. If the blocks get stuck, go upstairs and back down to reset them.
 5. The house just right (east) of the hideout belongs to the village elder. His wife is inside and says he has fled; talking to her is optional.
 
 Done when: you have the third Piece of Heart.
@@ -104,6 +110,8 @@ Done when: rupees fall from the portrait.
 2. Walk around to the **back (north) side** of the inn: there's a second door there.
 3. It opens into the room behind the bar. Open the chest: a **Bottle**.
 
+Item card: [Bottle](db:items/item-16).
+
 Done when: you have one empty Bottle.
 :::
 
@@ -111,6 +119,8 @@ Done when: you have one empty Bottle.
 ### Borrow the net from the sick boy
 1. From the inn's back door, walk straight up (north) into the house just above it.
 2. Talk to the boy in bed. Because you own a bottle, he lends you his **Bug-Catching Net**.
+
+Item card: [Bug-Catching Net](db:items/item-21).
 
 Done when: the Bug-Catching Net is in your item menu.
 :::
@@ -131,6 +141,8 @@ A fairy heals 7 hearts.
 :::variant{when="mod:redux"}
 A fairy heals 8 hearts.
 :::
+
+Item card: [Fairy](db:items/item-3d).
 
 Done when: the bottle holds a fairy.
 ::::

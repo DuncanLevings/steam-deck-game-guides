@@ -16,6 +16,8 @@ The opening is a fixed escape through the castle and its sewers. Nothing here ca
 2. Get out of bed and open the **chest** in the corner: the **Lamp**. It lights your way in dark rooms and lights torches, using a little magic each time.
 3. Leave through the door at the bottom of the room.
 
+Item card: [Lamp](db:items/item-12).
+
 Done when: you're outside in the rain with the Lamp.
 :::
 
@@ -25,6 +27,8 @@ Done when: you're outside in the rain with the Lamp.
 2. Walk right (east) from the gate, then north along the outside of the castle's east wall. Near the top right corner, a line of stones leads to a lone **bush**. Lift it with **A**: a hole is underneath. Drop in.
 3. Talk to your uncle at the bottom. You get the **Fighter's Sword** and the **Fighter's Shield**, and he teaches the **spin attack**: hold **B** until the blade sparkles, then let go.
 4. Go through the door on the left. Open the **chest** in the next room (5 rupees, since you already have the Lamp), break the pots for magic refills, and take the stairs up into the castle garden.
+
+Item cards: [Fighter's Sword](db:items/item-00), [Fighter's Shield](db:items/item-04).
 
 Done when: you're in the castle garden with a sword.
 :::
@@ -40,6 +44,10 @@ Soldiers drop rupees and hearts. Break pots for hearts when you're low.
 3. Use the key on the locked door and follow the walkway over the pit. Watch your footing on the narrow parts: falling into the pit costs health. You can knock soldiers into the pit with your sword.
 4. Near the far (west) end, go through the open door. The doors shut behind you until you beat the soldier. Then take the door to the right (east).
 5. Beat the soldier in there for another **small key** and open the chest: the **Boomerang**. Throw it with **Y** to stun most enemies for a moment.
+
+Item card: [Boomerang](db:items/item-0c).
+
+Dungeon card: [Hyrule Castle and the sewers](db:dungeons/dungeon-02) (chests, keys, boss and reward).
 
 Done when: you have the Boomerang and a small key.
 :::

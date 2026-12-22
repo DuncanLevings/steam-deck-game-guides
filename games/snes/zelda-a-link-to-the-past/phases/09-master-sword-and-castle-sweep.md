@@ -29,6 +29,8 @@ Done when: all three achievements have unlocked.
 4. Walk up to the sword in the pedestal from below and press **A**. The three pendants rise, and the **Master Sword** is yours. It does twice the damage of your old sword and opens the castle tower.
 5. An old ally speaks to you as you take it, and :spoiler[the princess cries for help from the Sanctuary] as you leave the clearing. Nothing has to be done about it yet.
 
+Item card: [Master Sword](db:items/item-01).
+
 Done when: you hold the Master Sword.
 :::
 
@@ -44,6 +46,8 @@ The tablet on the mountain asked you to come back with the Master Sword.
 4. Jump off its north edge. Just outside the Tower of Hera, go west across the long bridge to the island at its end.
 5. Stand in front of the stone **tablet**, select the **Book of Mudora** and press **Y**. Link raises the sword and receives the **Ether Medallion**.
 6. Press **Select** → **Save and Quit**, load the file and choose the **Sanctuary** start.
+
+Item card: [Ether](db:items/item-10).
 
 Done when: you have the Ether Medallion and you're in the Sanctuary.
 :::

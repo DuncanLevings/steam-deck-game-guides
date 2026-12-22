@@ -15,6 +15,8 @@ Nothing forces the final fight after the tower, so the sword is collected and up
 1. Walk down off the Pyramid and use the **Magic Mirror** to cross to the Light World.
 2. Walk to the **smiths' house** east of Kakariko and talk to them. You left the area long ago, so the work is done: they hand back the **Tempered Sword**.
 
+Item card: [Tempered Sword](db:items/item-02).
+
 Done when: the Tempered Sword is on **B**.
 :::
 
@@ -36,6 +38,8 @@ Done when: you hold at least one Blue Potion and you're back at the Pyramid.
 1. Go through the opening you blew in the **left (west) side** of the Pyramid with the Super Bomb, into the fountain room.
 2. Stand at the water's edge facing the pond and press **A**. Choose the **Tempered Sword** to throw in.
 3. A fairy rises and asks about it. Answer **honestly** (yes, it's yours). She gives back the **Golden Sword**.
+
+Item card: [Golden Sword](db:items/item-03).
 
 Done when: the Golden Sword is on **B**.
 :::
@@ -96,6 +100,8 @@ Done when: slot 2 shows the same name as File 1, and you're on the Pyramid in Fi
 :::variant{when="mod:redux"}
 Press **L** and **R** to switch between the Fire Rod and the Bow without opening the menu.
 :::
+
+Boss card: [:spoiler[Ganon]](db:bosses/sprite-d6).
 
 Done when: :spoiler[Ganon] is beaten without a single hit taken.
 ::::

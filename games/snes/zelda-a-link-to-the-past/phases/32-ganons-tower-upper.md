@@ -22,6 +22,8 @@ Carry straight on from the lower floors without leaving the tower or saving. The
 This chest gives whichever mail you don't own yet. You took the blue one in the Ice Palace, so this is the red.
 :::
 
+Item card: [Red Mail](db:items/item-23).
+
 Done when: you're in the entrance hall wearing the Red Mail, with the Big Key.
 ::::
 
@@ -70,14 +72,21 @@ Done when: you're at the door of the room after the beam room.
 3. Back off between shots so the rocks don't catch you.
 :::
 
+Boss card: [:spoiler[Lanmolas]](db:bosses/sprite-54).
+
 Done when: all three are gone. Restock from the room above, then climb the stairs.
 ::::
 
 ::area[Ganon's Tower, fifth floor]{ends="you climb to the sixth floor"}
 
-:::step{#32-ganons-tower-upper-floor-5 kind=story priority=required est=12m verify="Swordless, the Ether medallion can't light this floor, and neither walkthrough maps the hidden path. To be confirmed while playing: the path's shape, and where a fall off it lands" learn="hb:06-items#rods-canes-and-medallions" at="On arrival"}
+:::step{#32-ganons-tower-upper-floor-5 kind=story priority=required est=12m learn="hb:06-items#rods-canes-and-medallions" at="On arrival"}
 ### Cross the hidden floor and light the torch room
-1. You arrive on a platform above what looks like an empty room. The floor to the door at the bottom is invisible, and there's no torch to show it. Push or place **Somaria blocks** ahead of you: where a block drops, the floor ends. Walk only where a block stays put. Skull-masked wizards blink in and fire: one arrow, one Fire Rod blast or one Hammer hit kills each while it's visible.
+1. You arrive at the top of a room that looks like one big pit. A hidden path, two Link-widths wide, zig-zags down to the doorway **directly below the stairs**:
+   - Walk **straight down** from the stairs about four of Link's heights. Just below that is a gap: stop.
+   - Step **left** by the path's width (two Link-widths), then walk **down** about three heights.
+   - Step **right** by the same amount, back in line with the stairs, and walk **down** to the doorway.
+
+   Two branches lead nowhere: the top one runs a little further left past your turn, and the bottom one runs right and then up. Skull-masked wizards stand on the path and both branches, blink in and fire: one arrow, one Fire Rod blast or one Hammer hit kills each while it's visible. If unsure of the edge, place a **Somaria block** ahead and push it: where it drops, the floor ends. A fall costs one heart and puts you back at the top of the stairs.
 2. Next room: a bridge with two bull-headed guards and two eye beams. Dash past with the **Pegasus Boots** and take the door at the top.
 3. Wizards on conveyor belts: kill them all to open the top door.
 4. A long bridge with four bull-headed guards; its middle tiles fall away as you enter. Dash straight up the middle, or stay on the conveyor belt. At the top, go right.
@@ -114,6 +123,8 @@ Done when: you've opened the three chests and stand at the ledge above the worm'
 3. The Cape makes you untouchable while its magic lasts, which gives you time to line up behind the tail.
 :::
 
+Boss card: [:spoiler[Moldorm]](db:bosses/sprite-09).
+
 Done when: the worm is beaten and a chest appears on the platform to the south.
 ::::
 
@@ -146,6 +157,8 @@ Done when: you stand at the door at the end of the top-floor hallway, with all 2
 3. Walk out of the way of the clusters of small balls. Never swing at them.
 4. Keep returning big balls until he falls.
 :::
+
+Boss card: [:spoiler[Agahnim]](db:bosses/sprite-7a).
 
 Done when: :spoiler[the wizard] falls.
 ::::

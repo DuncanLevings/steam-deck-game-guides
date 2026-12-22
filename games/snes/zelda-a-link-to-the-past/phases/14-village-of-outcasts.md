@@ -28,11 +28,13 @@ Done when: you're standing in the Dark World north of the village.
 
 :::step{#14-village-of-outcasts-rupee-chests kind=collect priority=required est=8m learn="hb:08-rupees-and-minigames#earning-rupees" at="On arrival"}
 ### Open the village's two 300-rupee chests
+The wallet holds 999 and anything past it is lost. Before each chest, check the counter: if it's over **699**, leave that chest shut for now. It waits for you, and phase 30's wallet fill is a good time to open it.
+
 1. From the warp tile, walk up a little, then left, cutting through the bushes, then south into the **Village of Outcasts**.
 2. In the southern part of the village, find the small broken-down hut whose doorway is blocked by a **cracked wall**. Bomb it, go in and open the **chest**: **300 rupees**. (It would hold the Magic Boomerang if you had no boomerang at all; you already have one.)
 3. In the north-east part of the village, enter the **C-shaped house** and open its **chest**: **300 rupees**.
 
-Done when: both chests are open and you're 600 rupees richer.
+Done when: both chests are open, or any chest left shut would have pushed you past 999.
 :::
 
 :::step{#14-village-of-outcasts-chest-game kind=collect priority=required est=12m collects="poh-20-treasure-chest-game" learn="hb:08-rupees-and-minigames#minigames" at="West side of the village"}
@@ -69,6 +71,8 @@ Done when: you have the Piece of Heart and you're back on the dark ledge.
 2. Stand in the **bottom-right corner** of the patch and use the **Magic Mirror**. You arrive inside the Light World's walled grave plot, which is otherwise ringed by heavy rocks.
 3. Face the large **gravestone** and dash into it (hold **A**). It slides away and opens a stairway. Go down.
 4. Open the **chest**: the **Magic Cape**.
+
+Item card: [Magic Cape](db:items/item-19).
 
 Done when: you have the Magic Cape.
 :::

@@ -29,7 +29,7 @@ Pure luck: each play costs **100** and pays **300** six times in sixteen. The ot
 
 1. Use the **Magic Mirror** to return to the Light World, then walk north through Kakariko into the **Lost Woods**.
 2. Head for the woods' north-east exit. Close to it, a hollow log has a doorway: walk in. The thief inside runs the game.
-3. Pay 100 and open one chest. Repeat until a chest holds **300 rupees**.
+3. Pay 100 and open one chest. Repeat until a chest holds **300 rupees**. Only pay while you hold 799 or less, or part of a win is lost past 999.
 4. If your wallet drops below 100 before you win, farm with the next step's loop, then come back.
 
 Done when: a chest has paid out 300 rupees.
@@ -42,22 +42,22 @@ Done when: a chest has paid out 300 rupees.
 1. Walk out of the Lost Woods to **Hyrule Castle** and through its front gate: it takes you to the Dark World by the **Pyramid**.
 2. Walk south to the **Bomb Shop** (where Link's house is in the Light World), then one screen further south.
 3. In the north-east corner of that screen the rock wall is cracked. Set a **bomb** against it and go in.
-4. Talk to the man inside: he hands you **300 rupees**, once only.
+4. Talk to the man inside: he hands you **300 rupees**, once only. Rupees past 999 are lost, so if you hold more than 699, spend at the pond first (below) and come back for him.
 5. Bomb the north wall of the cave: a back room holds **four chests** with a red rupee (20) each.
 
 Done when: you have the 300 and the four chests are open.
 :::
 
 
-:::step{#24-rupees-and-the-pond-farm kind=grind priority=optional est=20m grants="Enough rupees to raise bombs and arrows now, so the mire boss's bomb challenge has a full bag" ifSkipped="Spend what you have on bomb upgrades first; any capacity left over is finished in the Dark World completion phase. With fewer than about 50 bombs, the mire boss's bomb challenge gets much harder to finish." affects="24-rupees-and-the-pond-bombs,24-rupees-and-the-pond-arrows" learn="hb:08-rupees-and-minigames#earning-rupees" at="Before the pond" verify="That the statue can be pulled again after leaving and re-entering the screen rests on one forum post and the code's sprite reload; not tested. To be confirmed while playing"}
+:::step{#24-rupees-and-the-pond-farm kind=grind priority=optional est=20m grants="Enough rupees to raise bombs and arrows now, so the mire boss's bomb challenge has a full bag" ifSkipped="Spend what you have on bomb upgrades first; any capacity left over is finished in the Dark World completion phase. With fewer than about 50 bombs, the mire boss's bomb challenge gets much harder to finish." affects="24-rupees-and-the-pond-bombs,24-rupees-and-the-pond-arrows" learn="hb:08-rupees-and-minigames#earning-rupees" at="Before the pond"}
 ### Optional: Farm rupees with the statue pull
 The whole pond costs **1,400** (14 upgrades at 100), the wallet holds at most **999**, and next phase's Super Bomb costs 100 more. Skip this if you already hold 999.
 
 1. Walk back north to the **Pyramid**.
 2. Kill **four enemies** around the Pyramid without taking a single hit. Let each one vanish completely before you leave the screen.
 3. Pull the **westmost statue** at the foot of the Pyramid (the one from phase 11): stand facing it, hold **A** and pull back. It drops four **red rupees** (80 in all).
-4. If you were hit since the last pull, it pays only four blue (20); with one to three kills, four green. The count starts again after every pull.
-5. Leave the screen and come back to reset the statue and the enemies, then repeat.
+4. If you were hit since the last pull, it pays only four blue (20); with one to three kills, four green; with none, nothing. The count starts again after every pull.
+5. The statue pays once, with a puff of smoke, then does nothing more. Walk out of the Pyramid's area into the next one and straight back: the payout and the enemies (spear-carrying pig soldiers, two Hinox and a snapdragon) all return. Scrolling around inside the Pyramid's area doesn't count. Repeat.
 
 Rate: about 80 rupees a pull, roughly one pull a minute.
 Done when: your wallet reads 999.
@@ -81,6 +81,8 @@ Bombs come first: the mire boss needs them.
 
 6. Never ask for an eighth bomb upgrade. A maxed choice refunds the 100, and in this game that refund can overflow the wallet and wipe Pieces of Heart.
 
+Item card: [Bomb capacity](db:items/upgrade-bombs).
+
 Done when: bomb capacity shows its maximum after 7 upgrades.
 ::::
 
@@ -94,6 +96,8 @@ Done when: bomb capacity shows its maximum after 7 upgrades.
 :::variant{when="mod:redux"}
 2. Capacity goes 30, 40, 50, 60, 70, 80, 90, then **99**, still 7 upgrades. The pond's refund bug is fixed on this setup, but there's still nothing to gain from throwing more.
 :::
+
+Item card: [Arrow capacity](db:items/upgrade-arrows).
 
 Done when: arrow capacity shows its maximum after 7 upgrades.
 ::::

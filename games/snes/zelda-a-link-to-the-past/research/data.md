@@ -145,6 +145,19 @@ Validation sources (read 2026-12-21, not captured): Wikibooks ALttP Bosses (http
 - **DA-051** The bottle seller (sprite 0x75) is in both Kakariko sprite lists, before and after the first Agahnim fight (usdasm bank_09.asm `Overworld_Sprites_Screen18_1` line 15745 and `_Screen18_2` line 16224). Buying bottle 1 and selling a fish or the Good Bee aren't missable. Cuccos (0x0B) are in both lists too.
 - **DA-052** The man who opens bottle 4's chest stands on Light World screen 0x3A, south-west by the desert, in both the phase-2 and phase-3 lists (bank_09.asm `Overworld_Sprites_Screen3A_1/2`). This matches S041's "by the desert entrance" and corrects ST-104 ("south of the Eastern Palace").
 
+## Databases
+
+2026-12-21, Stage 4 item 7. The reference databases are generated from the decoded tables by script, never typed. Tools (private, `source-notes/tools/`):
+
+- `lib.cjs`: shared paths, decoded-table readers and the phase and step parser.
+- `gen.cjs`: writes `data/items.json` (47: every Y item, medallion, sword, shield, mail and gear piece, the bottle and its contents, half magic and the two capacity upgrades), `data/enemies.json` (90), `data/bosses.json` (12) and `data/dungeons.json` (13). Deterministic. Ids are the game's own: `item-<ITEMGET hex>` (`upgrade-*` for the three upgrades that have no receipt id), `sprite-<sprite hex>` for enemies and bosses, `dungeon-<DUNGEON id hex>`. Numbers come from `sprites.json`, `chests.json`, `keys.json`, `player.json`, `prize-packs.json` and `rupee-costs.json`; where-to-get and `firstSeen` come from the step that collects each coverage item. Enemy `firstSeen` is the earliest route phase of any room or overworld list that places the sprite (D04 bank 09 lists, their game-state tables and the overlords that spawn enemies; rooms map to dungeons through the dungeon-map layouts and caves to Light or Dark World through `entrances.json`). Redux differences sit in `variants` keyed `mod:redux` (MD-020, MD-021, MD-022, MD-026, MD-060, MD-011); its sprite tables are unchanged (MD-070), so enemy cards need none.
+- `link.cjs`: adds one-line `db:` links (idempotent): every boss step to its boss card, every step a card's route field names to that item card, each dungeon's first step to its dungeon card, and one line in handbook topics 03, 06, 07, 10 and 11.
+- `audit.cjs`: pack-vs-data audit; output in `source-notes/audit-output.txt`, summary in `audit.md`.
+
+Re-run: `node gen.cjs`, `node link.cjs`, `node audit.cjs`.
+
+- **DA-053** Some enemies change health and touch damage by world or colour in their setup routine, after the table values load (zelda3 `SpriteModule_Initialize` calls `SpritePrep_LoadProperties`, then the sprite's own prep). By world (Light / Dark): Raven 4 / 8 HP, touch group 1 / 8; Octorok and the four-way Octorok 2 / 4, group 3 / 5; Rat 2 / 8, group 0 / 5; Keese 1 / 4, group 0 / 5; Rope 4 / 8, group 1 / 5. By colour (set from the spawn position): Hardhat Beetle 32 or 6 HP, group 5 or 3; Tektite 8 or 12 HP, group 3 or 5. `gen.cjs` reads these from `kSpritePrep_Main` and the prep bodies; the per-sprite table values in `sprites.json` are overridden for these sprites. The Combat topic's touch-damage table was corrected from this (`audit.md`).
+
 ## Gaps after D01
 
 - **Entrance table: closed** (DA-043). It was never ROM-only: D04 holds it as source.
