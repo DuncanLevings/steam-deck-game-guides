@@ -9,7 +9,7 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "Eden",
+    "runsVia": "To be decided in Stage 2: Switch emulator (Eden) or LAS Recomp native port",
     "compat": "unknown",
     "verified": false
   },
@@ -19,18 +19,7 @@
   "theme": {
     "family": "zelda"
   },
-  "mods": [
-    {
-      "id": "no-dof-blur",
-      "name": "No DOF Blur",
-      "summary": "Removes the tilt-shift blur.",
-      "url": "https://gamebanana.com/mods/14847",
-      "changes": [
-        "visual"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
     "00-setup"
   ],
