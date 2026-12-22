@@ -18,7 +18,7 @@ Stage 1 complete (owner, 2026-12-22).
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:** context only; handbooks assume the player has never played the game
 - **Starting point:** new game
-- **Cover art:** not yet supplied; outstanding (research/state.md)
+- **Cover art:** supplied 2026-12-22 (Dreamer Edition box art; media/cover.jpg, 243×300, 36 KB; original kept privately in research/source-notes/)
 - **Extra spoiler notes:** none
 
 [Approved Zelda slate](../../../docs/research/zelda-guide-slate.md) · [Research state](research/state.md)

@@ -38,8 +38,6 @@ Each race costs 100, and the fastest prize can take several tries.
 1. Stay at the pond. Fish only while the glowing ring shows, with the Heavyweight Lure.
 2. Each Ol' Baron pays 90–120 rupees. Between rings, Bloopers pay 45–60.
 
-::skipnote[You skipped the Blooper money in the Koholint Sword phase: add 980 for the Bow (and 200 if the shop shows a Shovel first) to the target and buy it before you leave the village.]{of=20-koholint-sword-money}
-
 Done when: you hold **700 rupees**.
 :::
 
@@ -47,13 +45,13 @@ Done when: you hold **700 rupees**.
 
 :::step{#23-rapids-race-and-ol-baron-race-40 kind=collect priority=required est=12m collects="poh-rapids-race-45" learn="hb:08-rupees-shops-and-minigames#rapids-ride" at="First prize"}
 ### Race the rapids in 36 to 40 seconds for a Piece of Heart
-Win the prizes slowest first: it isn't known whether a fast run also pays the slower prizes, so this order never wastes one.
+Each run pays only the prize for its own time band, never the slower ones too, so win them slowest first: three separate runs.
 
 1. Go back up through the cave north of the ruins to the **Raft Shop**, as in [the Rapids cave step](step:19-lens-and-boomerang-rapids-cave).
 2. Pay **100 rupees** and choose **Rapids Race**.
 3. Ride the course you learned on the Raid. Ignore the islands and floating items. Keep the raft in the fast water away from the banks and rocks; every bump costs time.
 4. Aim to cross the line between **36 and 40 seconds**. If you're well ahead, let the raft sit against the current with the Hookshot for a moment near the end.
-5. Under 40 the first time pays a **Piece of Heart**. Over 40, pay and try again. If you finish under 36 by accident, take whatever prize it pays and keep aiming for this band.
+5. Under 40 the first time pays a **Piece of Heart**. Over 40, pay and try again. If you finish under 36 by accident, you get that faster band's prize instead; take it and keep aiming for this band.
 
 Done when: the shop owner gives you the Piece of Heart.
 :::
@@ -67,7 +65,7 @@ Done when: the shop owner gives you the Piece of Heart.
 Done when: you have the race seashell.
 :::
 
-:::step{#23-rapids-race-and-ol-baron-race-30 kind=collect priority=required est=15m collects="stone-rapids-race-30" verify="Whether one fast run also pays the slower unclaimed prizes: one walkthrough lists first-time prizes per tier without saying, and a randomizer patches stacking in, which suggests the game doesn't. This route takes them slowest first, so either way works. To be confirmed while playing" at="Third prize"}
+:::step{#23-rapids-race-and-ol-baron-race-30 kind=collect priority=required est=15m collects="stone-rapids-race-30" at="Third prize"}
 ### Race in under 30 seconds for a Chamber Stone
 1. Pay 100 and choose **Rapids Race**. This run needs a clean line with no bumps.
 2. Finish in **under 30 seconds** (aim for 28 or less: the boundary at exactly 30 is unclear).

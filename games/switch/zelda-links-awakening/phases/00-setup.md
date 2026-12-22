@@ -47,13 +47,15 @@ The start screen otherwise checks online for newer builds and offers to update, 
 Done when: the launch options read as above.
 :::
 
-:::step{#00-setup-game-files kind=prep priority=required est=15m verify="LAS Recomp's documentation says first launch sets up the game files and recompiles locally, and that the start screen shows the version it found, but the exact screens and wording weren't captured. To be confirmed while playing"}
+:::step{#00-setup-game-files kind=prep priority=required est=15m}
 ### Give LAS Recomp your 1.1.0 game files
 1. Copy your dump to the Deck, for example to `/home/deck/Games/LinksAwakening-1.1.0/`, so that folder holds `exefs` and `romfs`.
 2. Go back to **Gaming Mode** (the **Return to Gaming Mode** icon on the desktop) and start the shortcut from your Library.
-3. On first launch, follow the setup on the start screen. When it asks for the game files, choose the folder from step 1.
-4. LAS Recomp now recompiles the game's code on the Deck. This takes a while; let it finish and don't press anything that cancels it.
-5. Check the version the start screen names. It must say **1.1.0**. If it says 1.0.0, your dump doesn't have the update merged: redo the dump with the update applied. Version 1.0.0 lacks a fix for a soft-lock on the beach at the start of the game.
+3. The start screen lists **PLAY**, **SETTINGS**, **SET UP GAME FILES** and **QUIT**, with a note that the game files aren't set up yet. Pick **SET UP GAME FILES**.
+4. Pick **Game files folder** (it reads **Choose...**) and choose the folder from step 1, the one with `exefs` and `romfs` directly inside it. The row then reads **Selected**.
+5. Pick **Set up game files**. LAS Recomp copies the files it needs (**Copying the game files...**), then shows **Recompiling the game** and **Preparing shaders** with a percentage. This happens once and takes a few minutes; let it finish.
+6. Back on the start screen it should say **Game files ready.** with **Nintendo Switch · v** and the version underneath. The version must be **1.1.0**. If it says 1.0.0, your dump doesn't have the update merged: redo the dump with the update applied. Version 1.0.0 lacks a fix for a soft-lock on the beach at the start of the game.
+7. Pick **PLAY**. The first time, LAS Recomp asks how you'd like to play: pick **Original 16:9** (the game's own framing; you can change it later in Settings). A note about its own menu follows; close it. The next step moves that menu to L4.
 
 Done when: the start screen shows version 1.1.0 and the game reaches its title screen.
 :::
@@ -111,7 +113,7 @@ Done when: you've saved, reset with Load, and quit once through the LAS Recomp m
 The game rewards a run with no deaths with an extra scene after the credits. A number by a grave icon on each file counts deaths. This check finds out, before the real file exists, whether a death you never save is still counted.
 
 1. Load the spare file. Note the number by the **grave icon** on the file screen first (it should be 0).
-2. Let Link die: walk south-west from the village to the beach and let the enemies there hit him until his hearts run out.
+2. Let Link die: talk to **Tarin** for your shield, then walk south-west from the village to the beach and let the enemies there hit him until his hearts run out.
 3. Write down the **Game Over** options in order. Pick the one that carries on **without** saving.
 4. Reset: **Plus** → **System** → **Load**, or **L4** → **Reset** → **Reset**.
 5. Back on the file screen, check the grave-icon number again.

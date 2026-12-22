@@ -6,11 +6,11 @@ summary: "Clear the second dungeon for the Power Bracelet, the Conch Horn and a 
 est: 55m
 ---
 
-The Power Bracelet opens a large set of pieces and seashells right after this dungeon. The Genie's fireballs hit twice as hard in Hero Mode.
+The Power Bracelet opens a large set of pieces and seashells right after this dungeon. The boss here hits hard in Hero Mode, so keep your hearts up.
 
 ::area[Bottle Grotto]{ends="you leave with the Conch Horn"}
 
-:::step{#05-bottle-grotto-first-rooms kind=collect priority=required est=15m learn="hb:12-dungeons#keys-and-locked-doors,hb:12-dungeons#owl-statues-and-hints,hb:03-combat-and-enemies#spin-attack-and-dash-attack" at="Entrance to the Hinox door"}
+::::step{#05-bottle-grotto-first-rooms kind=collect priority=required est=15m learn="hb:12-dungeons#keys-and-locked-doors,hb:12-dungeons#owl-statues-and-hints,hb:03-combat-and-enemies#spin-attack-and-dash-attack" at="Entrance to the Hinox door"}
 ### Take the keys, the Stone Beak and the compass
 The chest in the entrance room is walled in by pots you can't lift yet; it comes later in this dungeon.
 
@@ -22,10 +22,14 @@ The chest in the entrance room is walled in by pots you can't lift yet; it comes
 6. **Two Mask-Mimics:** they copy your moves and block from the front. Stand close, hold the sword button to charge a spin attack and let go. A **small key** drops on the room's far-left side. To reach it, go down, left, up, then right.
 7. From there go **left two rooms**, back to the Stalfos room, and open its **bottom** door. Beat the lone Mask-Mimic (walk so it bumps into a wall, then close in) and open the chest: the **Compass**.
 8. Go back to the Mask-Mimics' room (up, right, down, right, up), then **right**. Flip the two **Spiked Beetles** with the shield (**R**) and slash them, then open the **locked door** at the top-right.
-9. **Up:** push the two blocks toward the middle so they cover the blue floor tiles. Stairs appear top-right. Go down, cross the side-scrolling spikes with the Feather, climb the ladder on the second screen, jump to the middle platform in the dark room and go **up** through the one-way door.
+9. **Up:** a block puzzle opens the stairs top-right (answer below). Go down, cross the side-scrolling spikes with the Feather, climb the ladder on the second screen, jump to the middle platform in the dark room and go **up** through the one-way door.
+
+:::plan
+Block room: push the two blocks toward the middle so they cover the blue floor tiles.
+:::
 
 Done when: you have the Stone Beak and the compass, and you're at the mini-boss.
-:::
+::::
 
 ::::step{#05-bottle-grotto-hinox kind=boss priority=required est=6m learn="hb:12-dungeons#mini-bosses-and-warps" at="Mini-boss room"}
 ### Defeat the mini-boss, :spoiler[Hinox]
@@ -40,7 +44,7 @@ Done when: you have the Stone Beak and the compass, and you're at the mini-boss.
 1. Keep moving and stay off the cracked tiles.
 2. When he crouches to dash, jump or step sideways out of his line.
 3. As he passes or stops, slash his side two or three times, then get clear again.
-4. Repeat until he falls. If your hearts fall to one, reload the last save.
+4. Repeat until he falls. If your hearts fall to one, reload the last save (**Plus** → **System** → **Load**).
 :::
 
 A **warp** appears that links this room and the entrance, both ways. The door on the right opens.
@@ -58,17 +62,21 @@ Done when: the mini-boss is beaten and the warp is open.
 Done when: you hold the Power Bracelet.
 :::
 
-:::step{#05-bottle-grotto-nightmare-key kind=collect priority=required est=10m at="Entrance chest, then the east rooms"}
+::::step{#05-bottle-grotto-nightmare-key kind=collect priority=required est=10m at="Entrance chest, then the east rooms"}
 ### Take the entrance rupees and the Nightmare Key
 1. Walk back to the mini-boss room and step on the **warp**: it drops you at the entrance. Lift the pots round the chest and open it: **50 rupees**.
 2. Take the entrance warp back to the mini-boss room. Go **right** one room, then **up** two, to the room with the 20-rupee chest.
 3. Lift the pots along the top of the room and go **right**. Stand on the blocks, hit the **crystal**, walk right and hit it again, open the chest (a **small key**) and hit the crystal once more to carry on right.
 4. **Right again:** ignore or clear the Keese, Gel and Hardhat Beetle, and leave by the open door at the bottom.
-5. **Three enemies:** a **Pols Voice** (a rabbit-eared creature) penned in by blocks, a Keese and a shrouded Stalfos. They must die in that order: **Pols Voice, then Keese, then Stalfos**. Push the blocks aside to reach the Pols Voice, then lift a pot and throw it at it; the sword can't hurt it yet. Then slash the Keese, then the Stalfos.
+5. **Three enemies:** a **Pols Voice** (a rabbit-eared creature) penned in by blocks, a Keese and a shrouded Stalfos. They must die in a set order (below) for the chest to appear; an owl statue in this dungeon hints at it. The sword can't hurt the Pols Voice yet: lift a pot and throw it.
 6. A chest appears: the **Nightmare Key**.
 
-Done when: you hold the Nightmare Key.
+:::plan
+Kill order: push the blocks aside and hit the **Pols Voice** with a thrown pot first, then the **Keese**, then the **Stalfos**.
 :::
+
+Done when: you hold the Nightmare Key.
+::::
 
 :::step{#05-bottle-grotto-boss-save kind=info priority=required est=5m learn="hb:02-basics#saving-loading-and-the-reset,hb:04-health-and-hero-mode#what-heals-in-hero-mode" at="On the way to the boss door"}
 ### Reach the boss door and save
@@ -96,7 +104,7 @@ Done when: your hearts are full or nearly so, and the file is saved at the boss 
 1. **While it floats:** keep moving left and right, and jump with the Feather to get out of the way faster. Don't attack; it can't be hurt yet.
 2. **When it hides in the bottle:** slash the bottle once to stun it, lift it with **A** and throw it at a wall. Repeat each time it hides. After the third throw the bottle shatters.
 3. **Without the bottle:** keep moving sideways to dodge the fireballs. When it's close and not throwing, slash it once, then get away while it spins.
-4. Eight hits finish it. If your hearts fall to two or fewer, reload the save at the door: one more fireball ends the run.
+4. Eight hits finish it. If your hearts fall to two or fewer, reload the save at the door (**Plus** → **System** → **Load**): one more fireball ends the run.
 :::
 
 After the fight, pick up the **Heart Container** first, then go **left** into the next room for the **Conch Horn**, the second instrument.

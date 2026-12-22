@@ -133,7 +133,7 @@ Done when: you hold the Nightmare Key, both 50-rupee chests are open and you hav
 
 :::step{#18-catfishs-maw-boss-save kind=info priority=required est=4m learn="hb:02-basics#saving-loading-and-the-reset" at="Outside the boss door"}
 ### Reach the boss door and save
-1. Go back down to the room with the middle block and take the staircase there. Follow the underground passage and walk **right** a few rooms. Skip the stairs you pass (they lead up to the Gohma room).
+1. Go back down past the room with the middle block to the room just right of the first Master Stalfos room, and take the stairs there. Follow the underground passage and walk **right** a few rooms. Skip the stairs you pass (they lead up to the Gohma room).
 2. Open the locked block with your small key and go **left**. The big door is the boss door.
 3. If you have the Gohma warp, you can instead warp to the entrance, step on the portal, go **right** and down the stairs to the same spot.
 4. Check you still carry the Secret Medicine, then save: **Plus**, **R**, **System**, **Save**.

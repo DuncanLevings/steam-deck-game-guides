@@ -86,7 +86,7 @@ No restriction and no pre-set chambers, but the zig-zag shape needs chambers wit
 1. Save first.
 2. Dampé → **Adventure** → **Zig-Zaggy**. Lay out each bend before filling the straight runs, since corner exits are the scarce ones. Use stairs chambers to jump a bend you can't fill. Press **Y** whenever the layout won't accept.
 3. Play it through and beat the boss; same retreat rule as before.
-4. With these four, Dampé has paid **2,400 rupees** in all; next phase's two stones need 2,560.
+4. This sitting's **1,200 rupees** cover nearly half of next phase's two stones (2,560).
 
 Done when: Dampé pays the 300 rupees and eight Level 4 challenges show as cleared.
 :::

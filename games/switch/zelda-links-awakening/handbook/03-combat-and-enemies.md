@@ -33,13 +33,13 @@ Most enemies die to the sword. These don't, or are much easier with the right mo
 - **Pols Voice** (big-eared hoppers): the sword barely hurts them. Lift a pot or skull and throw it at one, or play the Ballad of the Wind Fish on the Ocarina, which kills them outright.
 - **Arm-Mimics and Masked Mimics**: they mirror your movements. Get close and use the spin attack.
 - **Three-of-a-Kinds** (card enemies): each shows a changing symbol. Hit all three when they show the same one.
-- **Sparks** (electric balls running along walls) and **Anti-Fairies** (spinning skulls): the sword can't touch them. The Boomerang turns them into fairies.
-- **Wizzrobes** (teleporting wizards): freeze one with the Hookshot or Boomerang, then bomb it; or fire four arrows.
+- **Sparks** (electric balls running along walls) and **Anti-Fairies** (spinning skulls): the sword can't touch them. The Boomerang turns them into fairies; Magic Powder does the same to an Anti-Fairy.
+- **Wizzrobes** (teleporting wizards): freeze one with the Hookshot or Boomerang, then bomb it; or hit it with four arrows.
 - **Helmasaurs**: armoured at the front. Wait for one to turn, then hit its back.
 - **Pairodds** (teleporting birds): hit them with a Boots dash before they vanish.
-- **Gibdos** (mummies) and **Goponga Flowers** (the big flowers blocking swamp paths): fire from the Magic Rod. Before you have the Rod, BowWow eats the flowers.
+- **Gibdos** (mummies) and **Goponga Flowers** (the big flowers blocking swamp paths): fire from the Magic Rod. Three Boomerang hits also kill a Gibdo, and before you have the Rod BowWow eats the flowers.
 - **Pokeys** (cactus stacks in the desert): the Hookshot finishes them quickly.
-- **Armos statues**: they wake when touched. The Boomerang is the quickest kill.
+- **Armos statues**: they wake when touched. Two Boomerang hits or one arrow kill one.
 - **Spiny Beetles**: hide under skulls and rocks. Lift the cover first, then strike.
 - **Orb Monsters**: hit one, lift it with **A**, and throw it into the hole of its own colour.
 - **Vacuum Mouths**: suck Link in. Walk away from the pull until it stops.

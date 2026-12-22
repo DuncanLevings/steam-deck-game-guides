@@ -6,7 +6,7 @@ summary: "Take the Hookshot hearts and seashells, clear Dampé's second level, b
 est: 95m
 ---
 
-Four Hookshot caves and Dampé's second level add three hearts' worth of pieces. The seashell count reaches 41, so the stronger sword arrives before the sixth dungeon.
+Four Hookshot caves and Dampé's second level add four Pieces of Heart. The seashell count reaches 41, so the stronger sword arrives before the sixth dungeon.
 
 ::area[Animal Village]{ends="you warp away from Animal Village"}
 
@@ -75,18 +75,18 @@ Done when: Passageway Central is cleared and you hold the Piece of Heart.
 
 ::area[Mabe Village]{ends="you leave Mabe Village"}
 
-:::step{#20-koholint-sword-fishing kind=collect priority=required est=10m collects="shell-fishing-100" learn="hb:08-rupees-shops-and-minigames#fishing" at="Fishing pond"}
+:::step{#20-koholint-sword-fishing kind=collect priority=required est=10m collects="shell-fishing-100,item-heavyweight-lure" learn="hb:08-rupees-shops-and-minigames#fishing" at="Fishing pond"}
 ### Catch a big Blooper for a seashell
 Bloopers joined the pond when you took the Wind Marimba. They are the only fish big enough for this prize right now.
 
-1. Pay the fisherman north-west of the village 10 rupees and pick the **Heavyweight Lure** before you cast. If the Cheep Cheep didn't bring it, use the Middleweight Lure: your first Blooper brings the Heavyweight one.
+1. Pay the fisherman north-west of the village 10 rupees and fish with the **Middleweight Lure**. Your **first Blooper** of any size also earns the **Heavyweight Lure**, which sinks deeper; switch to it once you have it.
 2. Cast near a Blooper. Once hooked, stop reeling while it pulls away and reel only while it rests.
 3. Each catch's size is shown when you land it. The first fish of **100 cm** or more (about 40 inches) earns a **Secret Seashell** (41 held). Bloopers run from 80 to 120 cm, so keep catching them until the seashell comes. Each Blooper pays 45–60 rupees as well.
 
-Done when: the fisherman hands you the seashell.
+Done when: you have the Heavyweight Lure and the fisherman has handed you the seashell.
 :::
 
-:::step{#20-koholint-sword-money kind=grind priority=optional est=25m grants="The Bow in this phase, plus spare rupees for the Rapids races" ifSkipped="Buy the Bow in the rapids phase before the races instead, from Ol' Baron money" affects="20-koholint-sword-bow" learn="hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond"}
+:::step{#20-koholint-sword-money kind=grind priority=optional est=25m grants="The Bow in this phase, plus spare rupees for the Rapids races" ifSkipped="You may be short at the Bow step; fish there until you can pay, because the next dungeon needs the Bow" affects="20-koholint-sword-bow" learn="hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond"}
 ### Optional: Fish Bloopers until you can afford the Bow
 1. Stay at the pond after the seashell. Pay 10 each session and fish only for Bloopers with the Heavyweight Lure.
 2. Each Blooper pays 45–60. Let small fish go by.
@@ -103,7 +103,7 @@ The Bow is needed in the next dungeons, for the mountain's arrow upgrade and for
 3. Leave the shop and come straight back in. The same shelf now holds the **Bow**: pick it up and pay **980**.
 4. Never walk out without paying (see [never steal](hb:08-rupees-shops-and-minigames#never-steal)).
 
-::skipnote[You skipped the Blooper money. If you can't afford the Bow now, buy it in the rapids phase before the races.]{of=20-koholint-sword-money}
+::skipnote[You skipped the Blooper money. If you have less than 1,180 rupees, fish Bloopers until you do before buying: the next dungeon needs the Bow.]{of=20-koholint-sword-money}
 
 Done when: you own the Bow and the Shovel is back on your item screen.
 :::
@@ -113,7 +113,7 @@ Done when: you own the Bow and the Shovel is back on your item screen.
 :::step{#20-koholint-sword-mansion-40 kind=collect priority=required est=4m collects="item-koholint-sword" learn="hb:06-equipment-and-upgrades#sword-and-koholint-sword,hb:09-seashells-and-the-mansion#the-seashell-mansion" at="Seashell Mansion"}
 ### Claim the Koholint Sword at 40 seashells
 1. Warp to the **Seashell Mansion** (south-east of Kanalet Castle). You hold 41 seashells.
-2. Stand on the scale. Your count passes 40 and the reward is the **Koholint Sword**: it hits twice as hard and fires a beam while your hearts are full.
+2. Stand on the scale. Your count passes 40 and the reward is the **Koholint Sword**: it hits harder than your first sword and fires a beam while your hearts are full.
 
 Done when: the Koholint Sword is yours.
 :::

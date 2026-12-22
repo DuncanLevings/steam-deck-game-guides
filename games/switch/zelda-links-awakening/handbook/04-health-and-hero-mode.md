@@ -33,9 +33,10 @@ On Normal, cut grass, pots and beaten enemies drop small hearts. **On Hero Mode 
 - **The village shop's hearts.** The Town Tool Shop in Mabe Village sells a heart refill (see [Shops](hb:08-rupees-shops-and-minigames#the-town-tool-shop)).
 - **Trendy Game hearts.** The crane game in Mabe Village sometimes has hearts as a prize, and the big heart refills you completely (see [The crane game](hb:08-rupees-shops-and-minigames#the-crane-game)).
 - **Pieces of Heart** heal you when collected.
+- **Bottled fairies** (below): the small fairies that float round a fountain's pool still appear on Hero Mode and go into a bottle.
 - **The Secret Medicine** (below), which refills everything at the moment you'd otherwise fall.
 
-Not yet confirmed for Hero Mode: whether **apples** (dash into a tree with the Pegasus Boots; a red apple heals 1 heart, a green one 3), **fairies** you release from a bottle or make with the Boomerang, and a new **Heart Container** still restore hearts. The game treats apples and fairies as separate items from the dropped hearts, so they probably do. The first time you meet each, check your hearts before and after. To be confirmed while playing.
+Not yet confirmed for Hero Mode: whether **apples** (dash into a tree with the Pegasus Boots; a red apple heals 1 heart, a green one 3), fairies made with the **Boomerang**, and a new **Heart Container** still restore hearts. The game treats apples and fairies as separate items from the dropped hearts, so they probably do. The first time you meet each, check your hearts before and after. To be confirmed while playing.
 
 **Halving the damage instead.** The **Blue tunic** from the Color Dungeon halves the damage Link takes, which cancels Hero Mode's doubling for the rest of the game. The route takes it right after the third dungeon (see [Tunics](hb:06-equipment-and-upgrades#tunics)). A **Guardian Acorn** also cuts damage for a while (see [Combat](hb:03-combat-and-enemies#pieces-of-power-and-guardian-acorns)).
 
@@ -47,13 +48,13 @@ There are **3 bottles**:
 - one from the **ghost** you help after the fourth dungeon;
 - one from **Dampé** for the Heart Shortage challenge in his Chamber Dungeon.
 
-A bottle holds a **fairy**. How a loose fairy gets into the bottle isn't settled: with a bottle empty, first try touching the fairy, and if it heals you instead, put the empty bottle on X or Y and use it next to the next fairy. To be confirmed while playing. To use a bottled fairy, put the bottle on X or Y and press that button: the fairy heals you.
+A bottle holds a **fairy**. To catch one, put the empty bottle on X or Y, face the fairy up close and press that button. To use a bottled fairy, put the bottle on X or Y and press that button: the fairy heals you.
 
 **A bottled fairy does not save you when you fall.** Unlike other Zelda games, it never comes out by itself. If your hearts reach zero, the fairy stays in the bottle and you get a Game Over. Use fairies by hand, early, when you're down a few hearts in a long room or between boss phases.
 
 Where fairies come from on Hero Mode:
 
-- **The fairy fountain** behind a bombable wall in the mountains near the seventh dungeon. The route fills all three bottles there.
+- **Fairy fountains.** Their pools always have small fairies to bottle. The route uses the one behind a bombable wall by the beehive tree in Ukuku Prairie, close to Mabe Village, and later the one in the mountains near the seventh dungeon.
 - **The Boomerang** turns Sparks and Anti-Fairies into fairies.
 - **Some dungeon rooms** give one as a puzzle reward, for example when you light every torch.
 
@@ -66,9 +67,9 @@ The **Secret Medicine** is the only thing in the game that saves you from a Game
 - **Crazy Tracy** sells it at her house north of the Witch's Hut, near Manbo's Pond. Her price depends on how many enemies you've beaten in total: **28 rupees** if the count is even, **42** if it's odd, and every **8th** purchase costs **7**. If she asks 42, go beat one enemy and come back.
 - **Chests** in the last three dungeons (:spoiler[Face Shrine, Eagle's Tower and Turtle Rock]) each hold one. If you already carry a medicine when you open one, Link puts it back, so the chest stays full for later.
 
-**On this route the medicine is mandatory.** From the third dungeon's boss on, never enter a dungeon or start a boss without one, and buy a new one straight after it's used. It's cheap, and it's the difference between a revive and a reset.
+**On this route the medicine is mandatory.** You buy the first one in phase 7. From the third dungeon's boss on, never enter a dungeon or start a boss without one, and buy a new one straight after it's used. It's cheap, and it's the difference between a revive and a reset.
 
-A medicine revive is **not a death**: no Game Over screen appears, so it doesn't count against the no-death ending.
+A medicine revive is **not a death**: no Game Over screen appears, and it doesn't count against the no-death ending.
 
 ## The no-death ending
 

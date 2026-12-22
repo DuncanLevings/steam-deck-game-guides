@@ -8,7 +8,7 @@ summary: "The Ocarina, its three songs and what each one opens (SY-018, ST-129).
 
 The **Ocarina** is an item like any other: put it on X or Y, press the button, and pick which song to play. It's useless until someone teaches you a song, and there are three to learn, each from a different character.
 
-**Where it is.** In the **Dream Shrine**, the small building in Mabe Village behind the rocks north of the Town Tool Shop. You need the Power Bracelet to lift those rocks. Inside, lie on the bed: Link dreams his way into a cave with a 100-rupee chest and the Ocarina at the end. The Arm-Mimics in the dream cave copy your moves; dash past them or use the spin attack (see [Combat](hb:03-combat-and-enemies#enemies-that-need-a-trick)). The route goes there straight after the third dungeon.
+**Where it is.** In the **Dream Shrine**, the small building in Mabe Village behind the rocks north of the Town Tool Shop. You need the Power Bracelet to lift those rocks, and the Pegasus Boots to dash through the crystals inside. Inside, lie on the bed: Link dreams his way into a cave with a 100-rupee chest and the Ocarina at the end. The Arm-Mimics in the dream cave copy your moves; dash past them or use the spin attack (see [Combat](hb:03-combat-and-enemies#enemies-that-need-a-trick)). The route goes there straight after the third dungeon.
 
 The three songs:
 
@@ -46,7 +46,7 @@ It's the fastest way around the island from the middle of the game on, and the r
 
 What it does:
 
-- **Revives the Flying Rooster**: under the bird statue in Mabe Village's square (move it with the Powerful Bracelet) lie its bones. Play the song there and the rooster comes back to life and follows you, carrying Link over gaps when you jump.
+- :spoiler[**Revives the Flying Rooster**: under the bird statue in Mabe Village's square (move it with the Powerful Bracelet) lie its bones. Play the song there and the rooster comes back to life and follows you. Lift him to fly over gaps.]
 - **Opens the way to the last dungeon**: :spoiler[play it to the giant turtle's head blocking the mountain path to Turtle Rock and it wakes up to fight].
 
 ## Common mistakes

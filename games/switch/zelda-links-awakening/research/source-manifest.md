@@ -100,3 +100,24 @@ See data.md → D02. https://github.com/leoetlino/la-re-notes (master, last push
 - S123 Nintendo gameplay page, S124 gamepressure controls, S125 Zelda Dungeon wiki LA (Switch), S126 Zelda Wiki Spin Attack / Ocarina, S127 Game8 (search summaries), S128 Zelda Wiki Diving, S129 LAS Recomp input and menu source (fe43794), S130 Zelda Wiki Like Like (built-in browser), S131 Zelda Dungeon Like Like.
 - Capture status: read once 2026-12-22, not kept (short facts only); URLs and sections in device-compat.md → Sources.
 - Claims: device-compat.md DC-084 to DC-093.
+
+### S140 to S145 — Stage 5 non-Deck items (researcher A)
+
+- S140 GameFAQs Q&A (Switch LA), "Where do I find fairies in Hero Mode?" (answers/522656) and "Do you have advice on how to beat the game in Hero Mode?" (answers/572042). Read in the built-in browser 2026-12-22, not kept. Player answers, independent of S001 to S003. Used for: SY-091.
+- S141 Zelda Central, Link's Awakening (2019) Fairy Bottle Locations, https://zeldacentral.com/games/links-awakening-remake/collectibles/fairy-bottles/. Read 2026-12-22 (WebFetch), not kept. Used for: SY-091, bottled fairy doesn't revive.
+- S142 Zelda Wiki pages Game Over (LA section), Fairy (LA section), Great Fairy's Fountain (LA list), Egg Maze, Wind Fish's Egg. Read in the built-in browser 2026-12-22, not kept. Same origin as S003. Used for: SY-082, SY-083, SY-091, SY-092.
+- S143 Zelda Universe walkthrough, Chapter 17: Wind Fish's Egg, https://zeldauniverse.net/guides/links-awakening/walkthrough/chapter-17-wind-fishs-egg/. Version not stated. Read 2026-12-22. Used for: SY-092.
+- S144 Nintendo Life guide, Wind Fish's Egg maze and final boss (Switch), https://www.nintendolife.com/guides/zelda-links-awakening-wind-fishrs-egg-maze-defeat-the-final-boss-and-the-color-dungeon. Read 2026-12-22. Used for: SY-083 (medicine revive allowed for the bonus scene), SY-092 (chime). Silent on wrong turns and the post-credits resume point.
+- S145 Game Rant, "10 Pro Tips To Surviving Hero Mode In Link's Awakening (2019)", Ben Baker, 2020-08-29, https://gamerant.com/links-awakening-hero-mode-tips/. Read 2026-12-22. Used for: SY-083. Silent on apples, Heart Containers, bottled fairies.
+- Also tried, nothing usable: gamepressure Wind Fish's Egg page; Zelda Dungeon wiki Chamber Dungeon page; Prima Games egg guide (403); Reddit (blocked in the built-in browser and to curl).
+
+### S160 to S165 — Stage 5 researcher B (non-Deck checks)
+
+- S160 Magic Game World, "Zelda: Link's Awakening – Rapids Race Prizes" (https://www.magicgameworld.com/zelda-links-awakening-rapids-race-prizes/): tiers and "no multiple prizes at once". SY-093.
+- S161 Zelda Wiki, Heavyweight Lure (https://zeldawiki.wiki/wiki/Heavyweight_Lure), built-in browser: first Blooper, with the fisherman's line. SY-095.
+- S162 Zelda Dungeon wiki, Trendy Gamester (https://www.zeldadungeon.net/wiki/Trendy_Gamester), built-in browser: all-figures Chamber Stone in his dialogue, 5-rupee plays after. SY-096. Also read: Zelda Dungeon wiki Trendy Game (crane buttons given for the Game Boy versions only).
+- S163 Zelda Dungeon wiki, Secret Goriya (https://www.zeldadungeon.net/wiki/Secret_Goriya), built-in browser: Switch accepts Rod, Shovel, Bow; 300-rupee buy-back. SY-097. Also read: Zelda Wiki Item Trader (DX wording only).
+- S164 LAS Recomp `runtime/ui/launcher.mm` and README (gh api, default branch, 2026-12-22): first-launch screens. DC-094.
+- S165 LAS Recomp v0.6.4 release notes (gh api releases): D-pad Ocarina fix. DC-095.
+- Also used: Zelda Wiki Li'l Devil (Mad Batter) page (S003 site) for SY-094.
+- Capture status: read once 2026-12-22, not kept (short facts only).

@@ -29,7 +29,7 @@ Done when: the left, top and bottom rooms are cleared and you're back at the cro
 
 ::::step{#10-key-cavern-dodongo-snakes kind=boss priority=required est=15m learn="hb:03-combat-and-enemies#mini-bosses-and-bosses,hb:05-items#bombs-and-bomb-arrows" at="The right-hand door to the mini-boss"}
 ### Reach and defeat :spoiler[the Dodongo Snakes]
-**Prep:** at least **10 bombs**, and bombs on an item button. Pots along this stretch hold more. In Hero Mode no fairy appears after this fight.
+**Prep:** at least **10 bombs**, and bombs on an item button. Pots along this stretch hold more. Save (**Plus** → **System** → **Save**) before you open the right-hand door. In Hero Mode no fairy appears after this fight.
 
 1. Open the crossroads' **right** door. Slip past the **Keese** (bats) and the Pairodd and climb the steps.
 2. **Five Zols** hide in this room's floor. Walk around until they all show, beat them, and take the **small key** that drops. Go up one room.
@@ -51,6 +51,7 @@ Done when: the left, top and bottom rooms are cleared and you're back at the cro
 4. If a bomb is about to miss, pick it up again: lifting a bomb resets its fuse, so one bomb can get several tries.
 5. Stay out of their path between bombs. When both are gone a **warp** appears in the middle of the room.
 6. Out of bombs: go back to the entrance (the warp takes you there once it appears; before that, walk), refill from the entrance pots and return.
+7. If your hearts fall to one, reload that save (**Plus** → **System** → **Load**).
 :::
 
 Done when: both snakes are beaten and the warp has appeared.

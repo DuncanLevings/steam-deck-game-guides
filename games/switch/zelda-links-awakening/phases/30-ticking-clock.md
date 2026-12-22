@@ -78,7 +78,7 @@ The last Level 3 challenge, opened by Sheathed Sword and Turtle Rock: reach the 
 
 1. Save first (**Plus** → **R** → **System** → **Save**), with a Secret Medicine in your bag.
 2. Dampé → **Adventure** → **Ticking Clock**. Arrange the panels, then play.
-3. If the clock runs out or the run is plainly lost, reload the save and rearrange before you try again. Budget three attempts.
+3. If the clock runs out or the run is plainly lost, reload the save (**Plus** → **System** → **Load**) and rearrange before you try again. Budget three attempts.
 4. The Heart Container autosaves when you get it.
 
 :::threats

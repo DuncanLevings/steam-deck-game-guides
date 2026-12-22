@@ -76,7 +76,7 @@ Done when: you hold the Nightmare Key.
 2. Run in while he's between rolls and slash him two or three times, then back off before the next roll.
 3. He always leaps along the same diagonal, so you can be waiting where he lands.
 4. Eight sword hits finish him.
-5. If your hearts fall to one, reload the last save and come back.
+5. If your hearts fall to one, reload the last save (**Plus** → **System** → **Load**) and come back.
 :::
 
 A **warp** appears in the room when he falls. It links to a warp at the dungeon entrance, both ways.
@@ -110,7 +110,7 @@ Done when: your hearts are full or nearly so, and the file is saved at the boss 
 2. Watch the worm's head and step aside as it passes; let the tail come to you.
 3. Slash the glowing tail once, then get clear: it speeds up straight away. Block with the shield (**R**) or jump it with the Feather if it heads for you.
 4. Wait for the tail to glow again and repeat. Four tail hits win.
-5. If you fall, climb back and start again. If your hearts fall to one, reload the save at the door instead.
+5. If you fall, climb back and start again. If your hearts fall to one, reload the save at the door (**Plus** → **System** → **Load**) instead.
 :::
 
 After the fight, pick up the **Heart Container** first: it adds a full heart. Only then go up into the next room and take the **Full Moon Cello**, the first of eight instruments. The game then takes you outside.

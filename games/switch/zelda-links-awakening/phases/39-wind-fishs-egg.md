@@ -21,14 +21,14 @@ Done when: the Egg is open and you've saved in front of it.
 
 ::area[Inside the Egg]{ends="the credits roll"}
 
-:::step{#39-wind-fishs-egg-maze kind=story priority=required est=6m verify="What a wrong turn does in the maze isn't described in the sources (they only say to follow the arrows). To be confirmed while playing." at="On entering"}
+:::step{#39-wind-fishs-egg-maze kind=story priority=required est=6m at="On entering"}
 ### Follow the library's arrows through the maze
 Nothing in the Egg can be collected, so there's no reason to explore.
 
 1. Walk in and keep going north: the floor gives way and you drop into a dark maze.
 2. Take out the arrows you copied in [the library](step:38-before-the-egg-library). For each arrow in turn, leave the room by that side: up is north, right is east, and so on. Count each room out loud if it helps.
 3. After the last arrow, a hole appears. Before dropping in, put the **Magic Powder** and **Roc's Feather** on your two item buttons and check your hearts are full.
-4. If you lose count or the rooms start looking the same, reload the save at the Egg (**Plus → System → Load**) and start the row again.
+4. Every room looks the same. A chime tells you a move was right. A wrong side (other than south) just drops you in another identical room and the row starts over from the first arrow: carry on from there. Going south leads back out towards the Egg's entrance.
 
 Done when: you drop through the hole at the end of the path.
 :::
@@ -40,7 +40,7 @@ Done when: you drop through the hole at the end of the path.
 - The fight runs straight through several shapes, then the last one (next step). There's no break to save.
 - When you drop below about 8 hearts, open your bottles and use a fairy. Don't wait for the Medicine.
 - **Game Over:** choose the option that does **not** save, then **Plus → System → Load** and start again from the Egg.
-- **If the Secret Medicine revives you,** it may count as a death for the extra ending scene (unconfirmed). To keep the scene safe, reload the Egg save and try again rather than finish on a used Medicine.
+- **If the Secret Medicine revives you,** keep going: a medicine revive isn't a death and doesn't cost the extra ending scene.
 
 :::threats
 - **Hero Mode:** every hit does double damage, and nothing drops hearts between shapes.
@@ -83,12 +83,12 @@ Done when: the fifth shape is gone and the last one appears.
 Done when: :spoiler[DethI] is beaten and a staircase appears.
 ::::
 
-:::step{#39-wind-fishs-egg-ending kind=story priority=required est=12m collects="story-wake-the-wind-fish,story-no-death-ending" missable="The extra scene after the credits needs a file with no deaths at all. A Game Over at any point loses it, and a Secret Medicine revive may too." verify="Whether a death that is reloaded without saving, or a Secret Medicine revive, still counts against the extra scene. 00-setup's throwaway-file check answers the first part. To be confirmed while playing." learn="hb:04-health-and-hero-mode#the-no-death-ending,hb:14-checklist-and-missables#after-the-credits" at="After the fight"}
+:::step{#39-wind-fishs-egg-ending kind=story priority=required est=12m collects="story-wake-the-wind-fish,story-no-death-ending" missable="The extra scene after the credits needs a file with no deaths at all. A Game Over at any point loses it; a Secret Medicine revive doesn't." verify="Whether a death that is reloaded without saving still counts against the extra scene. 00-setup's throwaway-file check answers it. To be confirmed while playing." learn="hb:04-health-and-hero-mode#the-no-death-ending,hb:14-checklist-and-missables#after-the-credits" at="After the fight"}
 ### Climb the stairs and wake the Wind Fish
 1. Climb the stairs. The **Owl** speaks, then the **Wind Fish**.
 2. If the game waits for you after the Wind Fish asks for the song, play the **Ballad of the Wind Fish** on the **Ocarina**.
 3. Watch the ending and the credits all the way through. Don't skip or quit.
-4. If your file had no deaths, a short extra scene with **Marin** plays after the credits. If it doesn't appear, the no-death item can't be earned on this file; leave it unticked.
+4. If your file had no deaths, a short extra scene :spoiler[with **Marin**] plays after the credits. If it doesn't appear, the no-death item can't be earned on this file; leave it unticked.
 5. When the game is back at the title or file screen, go on to phase 40. Don't save over anything yet.
 
 Done when: the credits have finished.

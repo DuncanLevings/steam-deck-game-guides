@@ -51,11 +51,11 @@ Sold at the Town Tool Shop for **200 rupees**; the route buys it as soon as it c
 - **Secret Seashells** are buried in 14 spots on the island; the Shovel is the only way to get them (see [Seashells](hb:09-seashells-and-the-mansion#where-seashells-hide)).
 - Rupees turn up in some spots, and the Slime Key and the warp point near the seventh dungeon are dug up too.
 
-This route **trades the Shovel away** for the Boomerang once the digs it can reach are done, then **buys a new one at the Town Tool Shop for 200 rupees** in the next phase, which also brings out the Bow (see [The Boomerang swap](hb:10-trading-sequence#the-boomerang-swap)).
+:spoiler[This route **trades the Shovel away** for the Boomerang in phase 19, once the digs it can reach are done, then **buys a new one at the Town Tool Shop for 200 rupees** in phase 20, which also brings out the Bow (see [The Boomerang swap](hb:10-trading-sequence#the-boomerang-swap)).]
 
 ## Bow
 
-Sold at the Town Tool Shop for **980 rupees**. It only appears after you own the Shovel: buy the Shovel, leave the shop, come back in. Arrows cost **10 for 10 rupees** once you own the Bow, and you carry **60** after the Tal Tal Mountains upgrade.
+Sold at the Town Tool Shop for **980 rupees**. The shop only shows it while you own a Shovel: buy the Shovel, leave the shop, come back in. Arrows cost **10 for 10 rupees** once you own the Bow, and you carry **60** after the Tal Tal Mountains upgrade.
 
 - Shoots straight across the screen: switches you can't reach and enemies at range.
 - **Four arrows** beat a Wizzrobe.
@@ -65,7 +65,7 @@ The route buys it in the middle of the game, once the money is there. The last d
 
 ## Hookshot
 
-The fifth dungeon's item. It fires a chain across most of the screen:
+The item from :spoiler[the fifth dungeon, Catfish's Maw]. It fires a chain across most of the screen:
 
 - **Pulls Link** to whatever it hooks: chests, wooden stumps, vines and, new in the remake, trees. That's how you cross wide gaps.
 - **Pulls small things to Link**: rupees and items out of reach.
@@ -74,7 +74,7 @@ The fifth dungeon's item. It fires a chain across most of the screen:
 
 ## Boomerang
 
-Not found in a dungeon: a **Secret Goriya** in a cave behind a bombable wall just east of the beach where you found your sword swaps it for an item on one of your buttons, once you can see him with the Magnifying Lens from the trading sequence.
+Not found in a dungeon. :spoiler[A **Secret Goriya** in a cave behind a bombable wall just east of the beach where you found your sword swaps it for an item on one of your buttons, once you can see him with the Magnifying Lens from the trading sequence.]
 
 - It's **one of the strongest weapons in the game**: many enemies die in one throw, from a distance, with no risk. On Hero Mode that makes it the best everyday weapon.
 - It **fetches items**: rupees and other pickups come back with it.
@@ -83,7 +83,7 @@ Not found in a dungeon: a **Secret Goriya** in a cave behind a bombable wall jus
 
 ## Magic Rod
 
-The last dungeon's item. It shoots a fireball:
+The item from :spoiler[the last dungeon, Turtle Rock]. It shoots a fireball:
 
 - **Lights torches** from a distance.
 - **Burns** Gibdos (mummies) and the **Goponga Flowers** that block swamp paths.
@@ -95,7 +95,7 @@ Once you have it, it's one of the best weapons in the game and a good second but
 
 The fourth dungeon's item, Angler's Tunnel. They're always on once you have them: walk into deep water and Link swims.
 
-- **Dive**: press **B** while swimming and Link goes under for a moment. Some pieces of heart (five) and seashells (four) can only be reached by diving, and a few passages run under water.
+- **Dive**: press **B** while swimming and Link goes under for a moment. Five Pieces of Heart and two seashells can only be reached by diving, and a few passages run under water.
 - Deep water no longer sends you back to the bank, so whole new parts of the island open: Martha's Bay in the south, Manbo's cave, and the way to the fifth dungeon.
 
 Manbo, who teaches the warp song, lives in a cave you can only reach by swimming (see [Songs](hb:07-songs-and-the-ocarina#manbo-s-mambo)).
@@ -105,5 +105,5 @@ Manbo, who teaches the warp song, lives in a cave you can only reach by swimming
 - **Leaving the Feather off a button.** Almost every screen has a gap or a hazard. Keep it on X or Y.
 - **Bombing yourself.** Your own bombs hurt you, and on Hero Mode the blast costs double. Place, then step well away.
 - **Looking for the Bow straight after buying the Shovel.** It only appears once you leave and come back in.
-- **Trading the Shovel before the digs are done.** The route finishes every dig it can reach first; buying the Shovel back costs 300.
+- **Trading the Shovel before the digs are done.** :spoiler[The route finishes every dig it can reach first. A new Shovel costs 200 at the shop.]
 - **Ignoring the Boomerang.** On Hero Mode it's the safest weapon in the game. Keep it on a button once you have it.

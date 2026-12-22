@@ -10,9 +10,11 @@ The third money sitting: Dampé's last 1,200 rupees are already in the wallet, s
 
 ::area[Mabe Village]{ends="you leave the village with stones 5 and 6"}
 
-:::step{#36-chamber-stones-3-money kind=grind priority=required est=55m grants="2,560 rupees: the price of shop Chamber Stones 5 and 6" ifSkipped="Stones 5 and 6 wait, and phase 37's money step then has to raise 3,870 rupees instead of 1,330." affects="36-chamber-stones-3-buy" learn="hb:08-rupees-shops-and-minigames#fishing,hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond, north-west of the village"}
+:::step{#36-chamber-stones-3-money kind=grind priority=required est=55m grants="2,560 rupees: the price of shop Chamber Stones 5 and 6" ifSkipped="Stones 5 and 6 wait, and phase 37's money step then has to reach 3,890 rupees instead of 1,330." affects="36-chamber-stones-3-buy,37-chamber-stones-4-money" learn="hb:08-rupees-shops-and-minigames#fishing,hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond, north-west of the village"}
 ### Fish for rupees until you hold 2,560
 You came out of phase 35 with Dampé's last 1,200, so about 1,300 more is the usual gap. Use the method that measured faster in [phase 32](step:32-chamber-stones-1-money): Ol' Baron fishing unless the crane game's 100-rupee prize beat it.
+
+::skipnote[You skipped the money for stones 3 and 4: fish until you hold 5,120 instead, and buy four stones.]{of=34-chamber-stones-2-money}
 
 1. Play **Manbo's Mambo** and warp to **Ukuku Prairie**, then walk west into **Mabe Village** and to the **fishing pond** in its north-west corner.
 2. Pay the **Fisherman** 10 rupees for a session and fish with the **Heavyweight Lure** (it reaches the deep fish).

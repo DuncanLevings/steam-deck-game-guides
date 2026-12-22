@@ -29,13 +29,13 @@ Done when: you're in Mabe Village on the loaded file.
 Done when: the BowWow figure stands in Madam MeowMeow's house.
 :::
 
-:::step{#40-after-the-credits-figure-stone kind=collect priority=required est=4m collects="stone-trendy-figures" verify="What makes the owner hand over the stone (talking to him once the tenth figure is placed, or the next time you walk in) isn't described; the reward is in his dialogue. To be confirmed while playing." learn="hb:11-chamber-dungeons#chamber-stones" at="Trendy Game"}
+:::step{#40-after-the-credits-figure-stone kind=collect priority=required est=4m collects="stone-trendy-figures" learn="hb:11-chamber-dungeons#chamber-stones" at="Trendy Game"}
 ### Collect the crane game owner's Chamber Stone
-All ten figures earn a prize from the man who runs the crane game.
+Once all ten figures stand in their houses, the man who runs the crane game rewards you when you talk to him.
 
 1. Walk back into the **Trendy Game** and talk to the **owner** at his counter.
-2. He hands over a **Chamber Stone**, the fourteenth and last.
-3. If he only offers a game, leave, step back in and talk to him again. If he still has nothing, check that all ten figures stand in their houses (Madam MeowMeow's, Marin's, Mamasha's and Ulrira's), then play one round and talk to him once more.
+2. He calls you a champ and hands over a **Chamber Stone**, the fourteenth and last. From now on a play costs him only **5 rupees**.
+3. If he only offers a game, a figure isn't on its stand yet: check all ten in Madam MeowMeow's, Marin's, Mamasha's and Ulrira's houses, place any you still carry, and talk to him again.
 
 Done when: you hold the owner's Chamber Stone, making 14 in all.
 :::

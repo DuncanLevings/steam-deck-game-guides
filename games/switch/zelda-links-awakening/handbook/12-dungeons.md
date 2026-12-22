@@ -27,6 +27,10 @@ Common puzzles you'll meet again and again:
 - **Side-scrolling passages**: some stairs lead to short underground sections seen from the side. Jump with the Roc's Feather and climb the ladders.
 - **One-way doors**: they let you through but not back. Check you've finished the rooms behind you first.
 
+## Dungeon keys
+
+Most dungeons are locked until you find their own key outside: the **Tail Key** in the Mysterious Forest opens Tail Cave. :spoiler[Later ones include the **Slime Key** for Key Cavern, which needs five **Golden Leaves** from Kanalet Castle first, the **Face Key** for Face Shrine and the **Bird Key** for Eagle's Tower.] Each has its own route step.
+
 ## Map, compass and Stone Beak
 
 Each of the eight dungeons has three helpers, each in a chest:

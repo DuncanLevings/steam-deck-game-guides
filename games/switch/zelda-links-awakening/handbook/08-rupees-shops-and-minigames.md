@@ -27,7 +27,7 @@ What it sells, and when each item appears (from the game's own stock table):
 | Piece of Heart | 200. On sale from the start until you buy it. One of the 32 pieces |
 | Recovery hearts | On sale once you have your shield. Price not in any source; in Hero Mode they still heal you |
 | Shovel | 200. On sale once you have your shield |
-| Bow | 980. Appears only after you buy the Shovel (leave and come back in) |
+| Bow | 980. On the shelf only while you own a Shovel (leave and come back in after buying it) |
 | Arrows | 10 for 10, once you own the Bow |
 | Bombs | 10 for 10, after the Conch Horn (second dungeon) |
 | Shield | A replacement, if you ever lose yours (a Like Like can swallow it) |
@@ -57,7 +57,7 @@ The **Trendy Game** is the building in the south-east of Mabe Village. Each play
 - **After the Conch Horn** (second dungeon): a **Chamber Stone**.
 - **After the Sea Lily's Bell** (third dungeon): a second **Piece of Heart**.
 - **After the Surf Harp** (fourth dungeon): a second **Secret Seashell**.
-- **Ten figures**, one at a time. Each needs the one before it placed on its stand in a village house, plus a newly won instrument. Take a figure to its stand and a new one appears on the belt, as long as you've earned the next instrument. :spoiler[The tenth only appears after you finish the game, and the owner gives a Chamber Stone once all ten are placed.]
+- **Ten figures**, one at a time. Each needs the one before it placed on its stand in a village house, plus a newly won instrument. Take a figure to its stand and a new one appears on the belt, as long as you've earned the next instrument. :spoiler[The tenth only appears after you finish the game. Once all ten are placed, talk to the owner: he gives you a Chamber Stone and drops his price to 5 rupees.]
 - **Ordinary prizes**: rupees worth 20, 50 and 100, a recovery heart (it heals, even in Hero Mode), 10 Magic Powder, 20 Bombs (after the Surf Harp) and a Shield.
 
 Every featured prize saves the game the moment you win it, so a won prize is never lost to a reset.
@@ -93,16 +93,16 @@ The **Fishing Pond** is in the north-west of Mabe Village, north of Madam MeowMe
 
 Bigger fish of each kind pay more. Ol' Baron is the most valuable thing in the pond and is the route's money grind (see [The money plan](#the-money-plan)).
 
-**Lures.** You start with the Lightweight Lure. Your first lunker also gives the **Middleweight Lure**, and your first Cheep Cheep or Blooper the **Heavyweight Lure**. Heavier lures sink deeper and suit bigger fish. Once you own more than one, you choose the lure before and during a session.
+**Lures.** You start with the Lightweight Lure. Your first lunker also gives the **Middleweight Lure**, and your first Blooper the **Heavyweight Lure**. Heavier lures sink deeper and suit bigger fish. Once you own more than one, you choose the lure before and during a session.
 
 **Prizes** (each once, the first time):
 
 - Your first fish of any size: **Piece of Heart**.
-- Your first fish of **30 inches** or more (a big lunker): **Piece of Heart**.
+- Your first fish of **50 cm** (about 20 inches) or more, which any lunker is: **Piece of Heart**.
 - Your first **Cheep Cheep**: **Secret Seashell**.
-- Your first fish of **45 inches** or more (a large Blooper or an Ol' Baron): **Secret Seashell**.
+- Your first fish of **100 cm** (about 40 inches) or more (a large Blooper or an Ol' Baron): **Secret Seashell**.
 - Your first **Ol' Baron**: **Chamber Stone**.
-- Your first fish of **60 inches** or more (only a large Ol' Baron gets there): **Chamber Stone**.
+- Your first fish of **150 cm** (about 60 inches) or more (only a large Ol' Baron gets there): **Chamber Stone**.
 - **A Bottle** lies in the weeds on the pond floor at the bottom left. Cast onto it and reel it up like a fish. If a fish touches your line on the way, it knocks the bottle off, so clear the fish near it first.
 
 ## Rapids Ride
@@ -112,11 +112,11 @@ The **Raft Shop** sits at the top of the river in the island's east, reached thr
 - **Rapids Raid**: no clock. Ride down at your own pace and jump with Roc's Feather to grab rupees, arrows and bombs floating above the water. Two prizes sit on islands along the way: a **Piece of Heart** on the far-left island past the first waterfall, and a **Secret Seashell** buried in the top-right corner of the middle island (Hookshot to the vines on each, and bring the Shovel for the dig).
 - **Rapids Race**: against the clock. Use the Hookshot to pull the raft along faster than the current carries it. First-time prizes: **under 40 seconds** a Piece of Heart, **under 35** a Secret Seashell, **under 30** a Chamber Stone.
 
-No source says whether one very fast race pays the slower prizes too, so the route races for the 40-second prize first, then 35, then 30. Do one Raid first: it teaches the course and collects the island prizes. For reference, the fastest races ever recorded are around 21 seconds, so 30 leaves room.
+A race pays only its own band's prize, never the slower ones as well, so the route races for the 40-second prize first, then 35, then 30. Do one Raid first: it teaches the course and collects the island prizes. For reference, the fastest races ever recorded are around 21 seconds, so 30 leaves room.
 
 ## The money plan
 
-The route has to spend about **11,000 rupees** on things in the 100% list, plus fees:
+The route has to spend about **10,800 rupees** on things in the 100% list, plus about 1,650 in fees:
 
 | Purchase | Rupees | Phase |
 |---|---|---|
@@ -124,13 +124,13 @@ The route has to spend about **11,000 rupees** on things in the 100% list, plus 
 | Piece of Heart (shop) | 200 | 6 |
 | :spoiler[Frog's Song of Soul] | 300 | 19 |
 | Bow | 980 | 20 |
-| Buying back the item given for the Boomerang | 300 | 25 |
+| :spoiler[A new Shovel, after the trade for the Boomerang] | 200 | 20 |
 | Chamber Stones, 7 × 1,280 | 8,960 | 32 to 37 |
 | Fees: crane game, fishing, rafts, Secret Medicine | about 1,650 | throughout |
 
 Secret Medicine costs 28 or 42 rupees at Crazy Tracy's (it depends on whether you've beaten an odd or even number of enemies), and every eighth one is 7. See [Secret Medicine](hb:04-health-and-hero-mode#secret-medicine).
 
-Fixed income covers only part of that: about 2,950 from chests, :spoiler[3,600 from Dampé's twelve Level 4 challenges] and 300 from the 50-seashell reward. That leaves a gap of about **5,500 rupees**, and almost all of it falls after the eighth dungeon, when four Chamber Stones and the Level 4 challenges open at the same time.
+Fixed income covers only part of that: about 2,950 from chests, :spoiler[3,600 from Dampé's twelve Level 4 challenges] and 300 from the 50-seashell reward. That leaves a gap of about **5,600 rupees**, and almost all of it falls after the eighth dungeon, when four Chamber Stones and the Level 4 challenges open at the same time.
 
 How the route closes the gap:
 
@@ -147,5 +147,5 @@ How the route closes the gap:
 - **Reeling a fish that's swimming away.** That's how lines snap. Wait for it to turn towards you.
 - **Fishing for the bottle with fish near it.** One touch knocks it off the line.
 - **Forgetting to place a figure.** The next figure only appears once the last one is on its stand.
-- **Racing for the 30-second prize first.** It may not pay the slower prizes. Race slowest first.
+- **Racing for the 30-second prize first.** It doesn't pay the slower prizes, so you'd need slower runs afterwards anyway. Race slowest first.
 - **Buying Chamber Stones early.** The route buys them last, once Dampé's 300-rupee challenges are done, so the money is never short when a dungeon needs it.

@@ -125,7 +125,7 @@ Done when: the gate is open and you're standing at the dungeon entrance.
 :::step{#09-slime-key-above-cavern kind=collect priority=required est=3m collects="shell-above-d3" at="The ledge just north of the entrance"}
 ### Dig in the grass above the dungeon entrance
 1. Just **north** of the dungeon entrance, climb the **ladder** onto the ledge.
-2. Four small patches of grass sit there. Dig in the **middle** of them.
+2. Dig the empty spot right in the **middle** of the grass.
 3. Pick up the **Secret Seashell**. That's 20.
 4. Climb back down to the entrance.
 

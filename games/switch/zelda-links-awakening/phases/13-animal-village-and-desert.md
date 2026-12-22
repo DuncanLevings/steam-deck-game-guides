@@ -2,7 +2,7 @@
 id: 13-animal-village-and-desert
 title: "Animal Village and Yarna Desert"
 spoilerTitle: "The far side of the island"
-summary: "Reach Animal Village, bring Marin to the Walrus, beat the Lanmola for the Angler Key and sweep the desert and ruins seashells."
+summary: "Reach Animal Village, bring Marin to the Walrus, beat the desert's mini-boss for the Angler Key and sweep the desert and ruins seashells."
 est: 65m
 ---
 
@@ -82,7 +82,7 @@ Done when: you have the Walrus's seashell.
 
 ::::step{#13-animal-village-and-desert-lanmola kind=boss priority=required est=8m learn="hb:03-combat-and-enemies#mini-bosses-and-bosses" at="North of the desert entrance"}
 ### Defeat :spoiler[the Lanmola] for the Angler Key
-**Prep:** Secret Medicine carried, bottled fairy ready, sword and shield. Nothing to buy.
+**Prep:** Secret Medicine carried, bottled fairy ready, sword and shield. Nothing to buy. Save (**Plus** → **System** → **Save**) before going north; if your hearts fall to one, reload it (**Plus** → **System** → **Load**).
 
 1. Go east from the Walrus's spot into **Yarna Desert**, then north. A swirling pit of **quicksand** fills the middle of the next area and the mini-boss rises out of the sand there.
 

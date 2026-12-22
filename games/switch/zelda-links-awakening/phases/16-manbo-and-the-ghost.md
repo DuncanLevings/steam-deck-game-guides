@@ -77,7 +77,7 @@ The Surf Harp put two new featured prizes on the crane belt. Each play costs 10 
 Done when: you have the seashell and the Cheep Cheep figure stands in Ulrira's house.
 :::
 
-:::step{#16-manbo-and-the-ghost-fishing kind=collect priority=required est=10m collects="shell-fishing-cheep-cheep,item-heavyweight-lure" verify="Sources disagree on what gives the Heavyweight Lure: one says a Cheep Cheep or a Blooper, another says only a Blooper (which appears after the fifth dungeon). If no lure comes with the Cheep Cheep, it comes with the first Blooper later. To be confirmed while playing" learn="hb:08-rupees-shops-and-minigames#fishing" at="Fishing Pond"}
+:::step{#16-manbo-and-the-ghost-fishing kind=collect priority=required est=10m collects="shell-fishing-cheep-cheep" learn="hb:08-rupees-shops-and-minigames#fishing" at="Fishing Pond"}
 ### Catch the first Cheep Cheep at the Fishing Pond
 The Surf Harp also brought **Cheep Cheeps** (the round red fish) into the pond. Your first one gives a **Secret Seashell**.
 
@@ -85,7 +85,6 @@ The Surf Harp also brought **Cheep Cheeps** (the round red fish) into the pond. 
 2. Use the **Middleweight Lure** you won with your first lunker; it sinks to mid-depth.
 3. Cast near a Cheep Cheep and wiggle the lure. When it bites, reel by tapping **A**; stop reeling while it pulls away, then reel again when it settles.
 4. New fish swim in over time while the pond isn't full. If no Cheep Cheep is in sight, catch a couple of other fish (they pay rupees) and wait.
-5. Note whether a **Heavyweight Lure** comes with the catch.
 
 Done when: you've caught a Cheep Cheep and have its seashell.
 :::

@@ -182,7 +182,7 @@ Original summary, Stage 2, 2026-12-22. Feeds `../coverage.json` (0 achievements,
   - First fish of size 50+: Piece of Heart. Lunkers are 50–90 (D02), so this is the first lunker (S001 #4, S002, D01 `fishing-50`). First lunker also gives the **Middleweight Lure** (S001, S003).
   - First Cheep Cheep: Secret Seashell (S001 #42, S002, D01). Cheep Cheep appears after **Surf Harp (D4)** (D02 row 2, S003); S001’s “after Catfish’s Maw” is wrong.
   - First fish of size 100+: Secret Seashell. Bloopers (after Wind Marimba, D5) are 80–120; Ol’ Baron (after Coral Triangle, D6) 130–170 (D02). S001 #43 says any fish 100–150; S002 credits the Blooper.
-  - Cheep Cheep or Blooper: **Heavyweight Lure** (S003; S001 says Blooper).
+  - First Blooper: **Heavyweight Lure** (S001, S161; S003 also names the Cheep Cheep, wrongly, SY-095).
   - First Ol’ Baron: Chamber Stone; first fish 150+: Chamber Stone (CV-020).
   - Bottle on the pond floor, hooked with the line (S001, S003, D01 `fishing-loose`).
   - Rupees per fish scale with size (D02 `mMoreRupeeTbl`): runt 9–15, lunker 17–26, Cheep Cheep 25–40, Blooper 45–60, Ol’ Baron 90–120.

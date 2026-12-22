@@ -97,7 +97,7 @@ Done when: the front gate is open and you have the fourth Golden Leaf.
 2. When he throws the ball and it misses, run straight in and slash him once or twice before he pulls it back.
 3. Back off as soon as the chain starts to retract.
 4. Repeat: he falls after about **8** hits.
-5. If you drop below two hearts, back off and keep dodging until you're sure of the next opening, or reload and try again.
+5. If you drop below two hearts, back off and keep dodging until you're sure of the next opening, or reload the save from before the door (**Plus** → **System** → **Load**) and try again.
 :::
 
 Done when: you hold all five Golden Leaves.

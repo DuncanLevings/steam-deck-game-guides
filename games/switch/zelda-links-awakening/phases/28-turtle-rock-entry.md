@@ -96,6 +96,8 @@ Done when: you have the Compass, the Map and the Stone Beak.
 ### Defeat :spoiler[Smasher]
 **Prep:** hearts topped up. Go up one screen from the Stone Beak room.
 
+After the fight, don't leave yet: go up one more screen (an owl statue there gives a hint), lift the **left pot** and step on the switch under it. Ignore the stairs, then come back down.
+
 :::threats
 - The mini-boss from the Face Shrine. It hurls a huge iron ball at you, then runs to fetch it.
 - A hit from the ball or from Smasher itself is doubled in Hero Mode.
@@ -105,10 +107,9 @@ Done when: you have the Compass, the Map and the Stone Beak.
 1. Sidestep the ball when it's thrown.
 2. Get to the ball before Smasher does, lift it and throw it at Smasher.
 3. Four hits beat it.
-4. After the fight, go up one screen if you want the owl statue's hint, then lift the **left pot** in the Smasher room and step on the switch under it. Ignore the stairs here.
 :::
 
-Done when: Smasher is beaten and the switch under the left pot is pressed. Save.
+Done when: :spoiler[Smasher] is beaten and the switch under the pot in the room above is pressed. Save.
 ::::
 
 ::::step{#28-turtle-rock-entry-gibdos kind=collect priority=required est=8m learn="hb:12-dungeons#keys-and-locked-doors" at="Second fill puzzle to the Gibdos"}

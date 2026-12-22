@@ -27,8 +27,9 @@ From here on, every hit costs Link twice as much as on Normal, and cutting grass
 1. Leave the house and follow the path west (left) through the village, past the house with a huge chained creature (**BowWow**) out front.
 2. Head south, jumping down the ledges, until you reach the beach. Then walk east (right) along the sand.
 3. Spiky **Sea Urchins** block the way. Hold up the shield (**R**) and walk into them to push them aside. Don't touch them without it.
-4. The **Owl** stops you near the sword and tells you to head north to the **Mysterious Forest**. Every conversation is kept in the map's **Memories**.
-5. Pick up the **Sword** stuck in the sand. Swing it with **B** (the Deck's **A** button); hold **B** and let go for a spin attack. The shield is **R** (the Deck's **R1**); see [Controls](hb:02-basics#controls).
+4. Pick up the **Sword** stuck in the sand.
+5. The **Owl** speaks to you by the sword and tells you to head north to the **Mysterious Forest**. Every conversation is kept in the map's **Memories**.
+6. Swing it with **B** (the Deck's **A** button); hold **B** and let go for a spin attack. The shield is **R** (the Deck's **R1**); see [Controls](hb:02-basics#controls).
 
 Done when: you have the sword.
 :::
@@ -96,7 +97,7 @@ The pond is in the north-west of the village, north of Madam MeowMeow's house. T
 **How to fish:** hold **A** to wind up and let go to cast. Tilt the stick to twitch the lure until a fish bites. Then tap **A** fast to reel in. When the fish pulls away, stop tapping for a moment, then start again; reeling while it pulls snaps the line.
 
 1. Catch **any fish**: the first one gives a **Piece of Heart**.
-2. Catch a **lunker**, one of the two bigger fish: the first one gives another **Piece of Heart** and the **Middleweight Lure**, which sinks deeper.
+2. Catch a **lunker** (the green fish): the first one gives another **Piece of Heart** and the **Middleweight Lure**, which sinks deeper.
 3. The **Bottle** lies in the weeds at the bottom-left of the pond floor. First catch the fish swimming near it: if a fish touches the line while you reel the bottle in, it falls off. Then cast over the bottle and press **A** when the lure is on it to hook it, and reel it in.
 4. If the pond runs low on fish or your session ends, pay for another one. The pond refills each visit.
 

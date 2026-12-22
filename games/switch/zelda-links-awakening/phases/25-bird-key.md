@@ -81,7 +81,7 @@ The room only pays if every chest is opened. Some hold enemies.
 2. Push the blocks so you can reach all five chests, and open them all.
 
 :::plan
-From the south entrance the blocks can be pushed so that every chest is reachable. Push each block away from a chest rather than toward another one, so every chest stays reachable; if you box one in, leave by the south door and come back in to reset the blocks.
+Starting from the south entrance, the blocks can be pushed so that every chest is reachable. If you box one in, leave by the south door and come back in to reset the blocks.
 :::
 
 Done when: all five chests are open and you have the **100 rupees**.

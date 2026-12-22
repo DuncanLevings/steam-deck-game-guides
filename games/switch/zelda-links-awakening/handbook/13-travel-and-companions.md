@@ -22,13 +22,13 @@ The map screen shows where you are and fills in as you explore. Most areas open 
 **Warp points** are glowing portals that link parts of the island. There are **ten**:
 
 - **Four stand on stone pedestals** in plain sight: in Ukuku Prairie by Mabe Village, in Tal Tal Heights, by Animal Village, and on the western mountains :spoiler[by Turtle Rock].
-- **Six are hidden**: under a rock you lift, or in a glowing patch of soft soil you dig up with the Shovel. They're at Manbo's Pond, Dampé's shack, the Seashell Mansion, Martha's Bay and two on the Tal Tal Mountains (east and west).
+- **Six are smaller points**, several of them hidden under a rock you lift or in a glowing patch of soft soil you dig up with the Shovel. They're at Manbo's Pond, Dampé's shack, the Seashell Mansion, Martha's Bay and two on the Tal Tal Mountains (east and west).
 
 A warp point only works once you've visited it (or uncovered it). Step onto one you've opened and you can choose which other opened point to travel to. The route opens each one the first time you pass it, and later steps say "warp to …" when it's the quickest way.
 
 ## Warping with Manbo's Mambo
 
-**Manbo's Mambo** is a song for the Ocarina, taught by Manbo, a fish in Manbo's Pond whom you can reach once you can swim. Play it outdoors to warp to Manbo's Pond (one source says you can pick any warp point you've opened). Play it inside a dungeon and it takes you straight back to that dungeon's entrance.
+**Manbo's Mambo** is a song for the Ocarina, taught by Manbo, a fish in Manbo's Pond whom you can reach once you can swim. Play it outdoors to warp to Manbo's Pond or to any warp point you've already opened. Play it inside a dungeon and it takes you straight back to that dungeon's entrance.
 
 That makes long errands short: finish a chest, play the song, and you're out. Details are in [Manbo's Mambo](hb:07-songs-and-the-ocarina#manbo-s-mambo).
 

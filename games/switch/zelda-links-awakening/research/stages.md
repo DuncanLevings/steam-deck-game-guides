@@ -251,7 +251,7 @@ Both walkthroughs: start > Mysterious Forest > Tail Cave > BowWow rescue > Bottl
 |---|---|---|
 | G-01 | No game data (no dump): no decoded counts, prices, HP or damage | Every count is two-source written evidence; flag `verify` where only one source |
 | G-02 | Where a post-credits save resumes and whether DethI can be refought | Missables MI-001; keep a pre-Egg save |
-| G-03 | Whether a Secret Medicine revive, a fairy revive or a soft reset after death counts as a death for the seagull ending | MI-002 |
+| G-03 | Whether a Secret Medicine revive, a fairy revive or a soft reset after death counts as a death for the seagull ending (medicine: not a death, SY-083; fairies never revive; unsaved Game Over still open) | MI-002 |
 | G-04 | Hero Mode: do floating room hearts, Goomba-stomp hearts, pot hearts and fairy fountains still heal? | difficulty.md; route recovery points |
 | G-05 | Trendy Game full prize schedule (when each figure, seashell, PoH and stone appears) | coverage.json order |
 | G-06 | Shop stock schedule (Bow after Shovel per S001 only; Chamber Stone stock steps per D01 only) | Rupee planning |

@@ -36,7 +36,7 @@ Done when: you have the full row of arrows written down where you can see it ins
 
 ::area[Supplies]{ends="every bottle holds a fairy"}
 
-:::step{#38-before-the-egg-supplies kind=prep priority=required est=8m learn="hb:04-health-and-hero-mode#secret-medicine,hb:04-health-and-hero-mode#fairies-and-bottles,hb:06-equipment-and-upgrades#the-strongest-state" at="Mabe Village, Tracy's house and a fairy fountain" verify="Whether a bottled fairy restores hearts on Hero Mode is still open (to-confirm, Hero Mode healing); fountains and the Secret Medicine are settled. To be confirmed while playing."}
+:::step{#38-before-the-egg-supplies kind=prep priority=required est=8m learn="hb:04-health-and-hero-mode#secret-medicine,hb:04-health-and-hero-mode#fairies-and-bottles,hb:06-equipment-and-upgrades#the-strongest-state" at="Mabe Village, Tracy's house and a fairy fountain"}
 ### Stock up: Secret Medicine, fairies, arrows and powder
 1. **Arrows:** if you have fewer than 30, buy more at the **Town Tool Shop** (10 for 10 rupees).
 2. **Magic Powder:** if you have fewer than 10, play the **Trendy Game** (10 a play) for the Magic Powder prize (10 doses).

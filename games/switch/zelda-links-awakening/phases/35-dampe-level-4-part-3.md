@@ -6,7 +6,7 @@ summary: "Clear the last four Level 4 challenges for 1,200 rupees."
 est: 60m
 ---
 
-The last four challenges finish the Chamber Dungeon list. The 3,600 rupees from all twelve go straight into the last stones.
+The last four challenges finish the Chamber Dungeon list. Their 1,200 rupees go towards the next two stones.
 
 ::area[Dampé's Shack]{ends="you leave Dampé's Shack"}
 
@@ -52,7 +52,7 @@ The last challenge: another fill-in shape, no restriction. Pays **300 rupees**.
 
 1. Save first.
 2. Dampé → **Adventure** → **The Supreme Shape**. Fill every tile, press **Y** for any problem, then play it through and beat the boss.
-3. That completes Dampé's list: all 24 challenges, and **3,600 rupees** from Level 4. Leave with that money for the last three stones.
+3. That completes Dampé's list: all 24 challenges. Keep this sitting's **1,200 rupees** for the next stones.
 
 Done when: Dampé pays the 300 rupees and all 24 challenges show as cleared.
 :::

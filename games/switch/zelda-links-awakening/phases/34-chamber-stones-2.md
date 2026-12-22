@@ -10,9 +10,11 @@ The second money sitting, using whichever method the first one showed is faster.
 
 ::area[Mabe Village]{ends="you leave the village"}
 
-:::step{#34-chamber-stones-2-money kind=grind priority=required est=55m grants="Chamber Stones 3 and 4 from the shop (two more chambers for Dampé's last challenges)" ifSkipped="The two stones wait for a later money sitting; phase 36's target grows by 2,560." affects="34-chamber-stones-2-buy" learn="hb:08-rupees-shops-and-minigames#fishing,hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond or Trendy Game"}
+:::step{#34-chamber-stones-2-money kind=grind priority=required est=55m grants="Chamber Stones 3 and 4 from the shop (two more chambers for Dampé's last challenges)" ifSkipped="The two stones wait for a later money sitting; phase 36's target grows by 2,560." affects="34-chamber-stones-2-buy,36-chamber-stones-3-money" learn="hb:08-rupees-shops-and-minigames#fishing,hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond or Trendy Game"}
 ### Fish Ol' Baron again until you hold 2,560 rupees
-Dampé's last four payments (1,200) cover about half of these two stones; the rest is about 55 minutes of fishing.
+The 1,200 from Dampé's last four challenges covers about half of these two stones; the rest is about 55 minutes of fishing.
+
+::skipnote[You skipped the money for the first two stones: fish until you hold 5,120 instead, and buy four stones.]{of=32-chamber-stones-1-money}
 
 1. From Dampé's Shack, take the portal north of the shack to the **Ukuku Prairie** portal and walk west into **Mabe Village**.
 2. Use the faster method from phase 32. If the crane test beat **25 rupees a minute**, play the **Trendy Game** (south-east corner) aimed at the **100-rupee** prize; otherwise fish.

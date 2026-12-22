@@ -8,6 +8,8 @@ Research pass 2026-12-22, from the library.
 - Medicine restock options: the first-half chest keeps its medicine if one was held (MI-023), or Tracy (SY-023).
 - No new or changed ids.
 
+- Stage 5: the torch key is a spare unless the optional locked door was opened (S001); step priority now recommended.
+
 ## To confirm
 
 none

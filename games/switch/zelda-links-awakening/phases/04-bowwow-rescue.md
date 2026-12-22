@@ -37,7 +37,7 @@ Done when: the Goomba figure stands on the table in Marin's house.
 1. Walk north into the **Mysterious Forest**, make your way to its north-east corner and leave east into **Koholint Prairie**: the same screen you crossed to reach the Witch's Hut.
 2. The **Piece of Heart** sits on a patch of ground ringed by holes. Jump the gap with the Feather, take it and jump back out.
 
-Done when: you have the prairie's Piece of Heart (1 of 4 towards your sixth heart).
+Done when: you have the prairie's Piece of Heart (1 of 4 towards your next heart).
 :::
 
 ::::step{#04-bowwow-rescue-king-moblin kind=boss priority=required est=10m learn="hb:03-combat-and-enemies#mini-bosses-and-bosses" at="Moblin Hideout"}
@@ -59,7 +59,7 @@ Done when: you have the prairie's Piece of Heart (1 of 4 towards your sixth hear
 2. When he lowers his head to charge, step sideways out of his path. He rams the wall and is stunned for a moment.
 3. Run up and slash him while he's dazed, then back away before he recovers.
 4. Eight sword hits finish him.
-5. If your hearts fall to one, reload the last save.
+5. If your hearts fall to one, reload the last save (**Plus** → **System** → **Load**).
 :::
 
 Go **right** into the last room and walk up to **BowWow**. He now follows you and eats enemies that come near. Leave the hideout; the Owl is waiting outside.
@@ -80,7 +80,7 @@ Done when: you have the wasteland's Piece of Heart (2 of 4).
 :::step{#04-bowwow-rescue-swamp kind=story priority=required est=10m learn="hb:13-travel-and-companions#companions,hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Back west, then the swamp"}
 ### Walk BowWow through Goponga Swamp
 1. Keep BowWow with you. Head **south** from the wasteland through the **Cemetery** and leave it by the **west** side, then cross into the **Mysterious Forest**.
-2. Go to the forest's **north-west** corner, leave **north**, then go **right**. A phone booth here holds Ulrira, who gives hints by phone; optional.
+2. Go to the forest's **north-west** corner, leave **north**, then go **right**. The phone booth here lets you call Ulrira for a hint; optional.
 3. **Like-Likes** swallow Link and eat his **shield**. Slash them before they reach you, or walk wide round them. If one does take the shield, reload the last save at once (**Plus** → **System** → **Load**), before you pick anything up: pickups save on their own and would save the loss.
 4. Walk **right** into **Goponga Swamp**. Your sword can't clear the **Goponga Flowers**; walk BowWow next to them and he eats them. Slash the fish that jump out of the water, or keep moving.
 5. On the **east** side, a big flower blocks a chest. Let BowWow eat it and open the chest: **50 rupees**.

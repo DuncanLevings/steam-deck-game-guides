@@ -19,7 +19,7 @@ On Hero Mode the beam is less reliable than usual, because full hearts are harde
 
 **The Shield** is the first thing you get back: Tarin hands it to you before you leave his house. Hold **R** to raise it; it blocks attacks from the front, flips Spiked Beetles, pushes Sea Urchins aside and staggers enemies that carry shields (see [Combat](hb:03-combat-and-enemies#sword-and-shield)).
 
-**The Mirror Shield** replaces it as the seventh dungeon's item. It also reflects beams the old one can't stop, and in that dungeon's boss fight it keeps Link from being blown off the tower by gusts.
+**The Mirror Shield** replaces it as :spoiler[the item of the seventh dungeon, Eagle's Tower. It also reflects beams the old one can't stop, and in that dungeon's boss fight it keeps Link from being blown off the tower by gusts].
 
 **Like Likes eat the first shield.** These blob-like enemies swallow Link if he walks into them, and while he struggles free they can eat the ordinary shield. Beat that same Like Like straight away to get it back. If it's gone, the village shop sells a replacement once you've owned a shield (the Trendy Game crane also has one as a prize); buy it before the next fight. The **Mirror Shield** can't be eaten, so from the seventh dungeon on this stops mattering. See [Combat](hb:03-combat-and-enemies#sword-and-shield).
 
@@ -27,7 +27,7 @@ On Hero Mode the beam is less reliable than usual, because full hearts are harde
 
 **Level 1, the Power Bracelet**, is the second dungeon's item. Press **A** next to a pot, rock or skull to lift it, then **A** again to throw it. Thrown things hit enemies, and many paths on the island are blocked by rocks you can now lift.
 
-**Level 2, the Powerful Bracelet**, comes from the sixth dungeon. It lifts heavy things the first one can't: the elephant statues in that dungeon, the stone bird statue in the village square, and the big iron ball in the seventh dungeon.
+**Level 2, the Powerful Bracelet**, comes from :spoiler[the sixth dungeon, Face Shrine. It lifts heavy things the first one can't: the elephant statues in that dungeon, the stone bird statue in the village square, and the big iron ball in the seventh dungeon].
 
 The bracelet is always on: just press **A**.
 
@@ -61,16 +61,16 @@ Bombs, arrows and Magic Powder each have a carrying limit. The **Mad Batter**, a
 - **Bombs to 60** (from 20): Martha's Bay, past the cave down the bush-ringed stairs in the south. Taken before the fifth dungeon.
 - **Arrows to 60**: western Tal Tal Mountains, on the way to the last dungeon. Taken once you own the Bow.
 
-Take them in that order and accept the one named here at each visit. If a Mad Batter offers a different upgrade, decline it: one source says he then offers another, so you can steer him to the right one. To be confirmed while playing. Never accept an upgrade you already have: there are only three visits.
+Take them in that order and accept the one named here at each visit. He names one upgrade and asks if you're ready; if it isn't the one you want, answer **no** and he switches to another. Never accept an upgrade you already have: there are only three visits.
 
 ## The strongest state
 
 Before the last fight, this route has Link at the top of everything:
 
 - **20 hearts**: all 9 Heart Containers and all 32 Pieces of Heart.
-- **Koholint Sword**, **Mirror Shield**, **Powerful Bracelet**, **Pegasus Boots**, **Blue tunic**.
+- **Koholint Sword**, :spoiler[**Mirror Shield**, **Powerful Bracelet**], **Pegasus Boots**, **Blue tunic**.
 - **60 bombs, 60 arrows, 40 Magic Powder**, all full.
-- **Every item**: Roc's Feather, Hookshot, Boomerang, Magic Rod, Bow, Shovel (bought back), Flippers, Ocarina with all three songs.
+- **Every item**: Roc's Feather, :spoiler[Hookshot, Boomerang, Magic Rod], Bow, :spoiler[a Shovel (a new one from the shop)], Flippers, Ocarina with all three songs.
 - **3 bottles with fairies** and a **Secret Medicine** in your pocket.
 
 Most of these arrive with the story. The ones you have to go out of your way for are the Koholint Sword (seashells), the tunic (Color Dungeon), the three capacity upgrades (Mad Batter), the bottles and Dampé's Heart Container (Chamber Dungeon). Each has its own step in the route.

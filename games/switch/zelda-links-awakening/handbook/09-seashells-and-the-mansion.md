@@ -64,4 +64,4 @@ Two other helpers:
 - **Thinking a visit to the Mansion spends shells.** It doesn't. Visit whenever you pass a threshold.
 - **Leaving the sword reward late.** The Koholint Sword is the biggest damage upgrade before the late dungeons. Take it as soon as you hold 40.
 - **Digging before you've cut.** A few shells sit under a bush. Cut first, then dig.
-- **Forgetting the Shovel is gone.** :spoiler[The route trades the Shovel away for the Boomerang in phase 19 and buys it back in phase 25.] Every dig before then is done first.
+- **Forgetting the Shovel is gone.** :spoiler[The route trades the Shovel away for the Boomerang in phase 19 and buys a new one at the shop for 200 rupees in phase 20.] Dig everything you can reach before the trade.

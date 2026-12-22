@@ -22,12 +22,12 @@ The crane's belt carries rupee prizes worth **20**, **50** and **100**. At 10 a 
 Done when: you've made the 10 plays and know your rupees-per-minute.
 :::
 
-:::step{#32-chamber-stones-1-money kind=grind priority=required est=35m grants="Chamber Stones 1 and 2 from the shop (two new chambers for Dampé's later challenges)" ifSkipped="The two stones wait for a later money sitting; phase 34's target grows by 2,560 and Zig-Zaggy (phase 33) has fewer chambers to work with." affects="32-chamber-stones-1-buy" learn="hb:08-rupees-shops-and-minigames#fishing,hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond, north-west corner"}
+:::step{#32-chamber-stones-1-money kind=grind priority=required est=35m grants="Chamber Stones 1 and 2 from the shop (two new chambers for Dampé's later challenges)" ifSkipped="The two stones wait for a later money sitting; phase 34's target grows by 2,560 and Zig-Zaggy (phase 33) has fewer chambers to work with." affects="32-chamber-stones-1-buy,34-chamber-stones-2-money" learn="hb:08-rupees-shops-and-minigames#fishing,hb:08-rupees-shops-and-minigames#the-money-plan" at="Fishing pond, north-west corner"}
 ### Fish Ol' Baron until you hold 2,560 rupees
-The Mansion's 300 and Dampé's 1,200 cover most of the first stone. Ol' Baron, the pond's biggest fish, covers the rest: he pays **90 to 120** rupees a catch, more the bigger he is.
+The Mansion's 300 and Dampé's 1,200 pay for the first stone and a little of the second. Ol' Baron, the pond's biggest fish, covers the rest: he pays **90 to 120** rupees a catch, more the bigger he is.
 
 1. Walk to the **fishing pond** in the north-west corner of the village and talk to the **fisherman**. Each round costs **10 rupees**.
-2. Pick the **Heavyweight Lure** (you won it with your first Cheep Cheep or Blooper). It sinks to the deep fish.
+2. Pick the **Heavyweight Lure** (you won it with your first Blooper). It sinks to the deep fish.
 3. Watch the pond for a **glowing ring** on the water: Ol' Baron only shows while it's there. Cast into the ring (hold **A**, release), and wiggle the line with the **left stick** to draw him in.
 4. Once he bites, tap **A** fast while he faces you. When he turns away or thrashes, **stop tapping** until he settles, or the line breaks. Repeat until he's landed.
 5. No ring? Catch **Bloopers** (45–60 rupees) in the meantime, or leave the pond and come back in to refresh the fish.

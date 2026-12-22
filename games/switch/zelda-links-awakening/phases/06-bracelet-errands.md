@@ -23,14 +23,14 @@ These rupees go toward the Shovel and the shop's Piece of Heart later in this ph
 Done when: both chests are open.
 :::
 
-::::step{#06-bracelet-errands-mad-batter kind=collect priority=required est=6m collects="item-powder-capacity" verify="Only one source describes the Mad Batter's question and what declining does (S001); which upgrade he offers first here is inferred from the game's item table. To be confirmed while playing" learn="hb:06-equipment-and-upgrades#capacity-upgrades,hb:05-items#magic-powder" at="North-west of the forest"}
+::::step{#06-bracelet-errands-mad-batter kind=collect priority=required est=6m collects="item-powder-capacity" learn="hb:06-equipment-and-upgrades#capacity-upgrades,hb:05-items#magic-powder" at="North-west of the forest"}
 ### Wake the Mad Batter for more Magic Powder
 You need at least one dose of **Magic Powder**. This is one of three capacity upgrades on the island; take the powder one here.
 
 1. Go to the forest's north-west corner. Just right (east) of the north-west entrance is a cave mouth blocked by boulders: ignore it for now.
 2. Go down (south) one screen. A **stone** sits in the top-right corner of this screen. Lift it: stairs lead down.
 3. Inside, walk up the steps to the hole between the two statues and sprinkle **Magic Powder** on it.
-4. A bat, the **Mad Batter**, flies out and pretends to curse you. When he asks, answer **yes**: you can now carry **40** Magic Powder.
+4. A bat, the **Mad Batter**, flies out and pretends to curse you. He names one upgrade and asks if you're ready. If he names **Magic Powder**, answer **yes**: you can now carry **40** Magic Powder. If he names bombs or arrows instead, answer **no**: he switches to another upgrade. Keep answering no until he names Magic Powder.
 5. Leave by the stairs.
 
 Done when: the Mad Batter has raised your powder capacity.

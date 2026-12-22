@@ -173,7 +173,7 @@ Done when: the file is saved at the foot of the roof stairs.
 
 ::::step{#26-eagles-tower-boss kind=boss priority=required est=9m collects="hc-d7-evil-eagle,instrument-organ-of-evening-calm" learn="hb:06-equipment-and-upgrades#shield-and-mirror-shield,hb:12-dungeons#boss-rooms-instruments-and-heart-containers" at="The roof"}
 ### Defeat :spoiler[the Evil Eagle]
-**Prep:** Mirror Shield, Koholint Sword, Roc's Feather on one button and the Bow or Boomerang on the other, three fairies, a Secret Medicine, full hearts, file saved.
+**Prep:** Mirror Shield, Koholint Sword, Roc's Feather on one button and the Bow or Boomerang on the other, your bottled fairies, a Secret Medicine, full hearts, file saved.
 
 :::threats
 - The fight is on the narrow roof. Its worst move is a wing-flap gust from the top-left or top-right that pushes Link toward the edge. If you're blown off, you have to climb back up.

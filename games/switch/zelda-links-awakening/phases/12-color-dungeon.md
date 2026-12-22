@@ -12,7 +12,7 @@ A tunic before the fourth dungeon is the biggest single help in Hero Mode, so th
 
 ::::step{#12-color-dungeon-graves kind=story priority=required est=6m learn="hb:13-travel-and-companions#companions" at="The five gravestones"}
 ### Push the five gravestones in order
-The library book you knocked down in Mabe Village gives the order. The graves can be pushed without reading it, but the last one moves only if you have the **Power Bracelet** and **nobody is following you** (no BowWow, Marin or ghost).
+The grave book in Mabe Village's library gives the order. The graves can be pushed without reading it, but the last one moves only if you have the **Power Bracelet** and **nobody is following you** (no BowWow, Marin or ghost).
 
 **Before you go:** carry a **Secret Medicine**, a bottled fairy, at least 10 **bombs** and some **Magic Powder**. The dungeon needs bombs for a hidden wall and powder for a mini-boss.
 
@@ -65,7 +65,7 @@ Done when: you hold the Compass, the Stone Beak and one small key, and the rupee
 
 ::::step{#12-color-dungeon-buzz-blob kind=boss priority=required est=6m learn="hb:03-combat-and-enemies#mini-bosses-and-bosses" at="Mini-boss room"}
 ### Defeat :spoiler[the Giant Buzz Blob]
-**Prep:** Magic Powder equipped to one item button, sword ready. Hearts near full; if not, drink the bottled fairy before the door.
+**Prep:** Magic Powder equipped to one item button, sword ready. Save (**Plus** → **System** → **Save**) first; if your hearts fall to one, reload it (**Plus** → **System** → **Load**). Hearts near full; if not, drink the bottled fairy before the door.
 
 1. From the second switch room go right. Three Camo Goblins (one is a new blue kind) roam here: beat them or walk past.
 2. Open the locked door at the top with your small key and go up.
@@ -100,7 +100,7 @@ Done when: you hold the Nightmare Key.
 
 ::::step{#12-color-dungeon-avalaunch kind=boss priority=required est=8m at="Back south to the second mini-boss"}
 ### Take the putters' key and defeat :spoiler[Avalaunch]
-**Prep:** at least 5 **bombs**, hearts near full.
+**Prep:** at least 5 **bombs**, hearts near full. Save (**Plus** → **System** → **Save**) first; if your hearts fall to one, reload it (**Plus** → **System** → **Load**).
 
 1. Walk back to the Karakoro room: right one screen, then down, left, and down two screens.
 2. Go down one more screen and beat the four Camo Goblins, then go left. Beat the two Bone Putters there: a chest appears with a **small key**.

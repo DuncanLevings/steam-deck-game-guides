@@ -67,8 +67,10 @@ Done when: Blaino is beaten and the door north is open.
 Done when: you have the Magic Rod.
 :::
 
-:::step{#29-turtle-rock-hot-head-torches kind=collect priority=required est=5m at="Above the first-half torch room"}
-### Light the two torches for a key
+:::step{#29-turtle-rock-hot-head-torches kind=collect priority=recommended est=5m at="Above the first-half torch room"}
+### Light the two torches for a spare key
+You only need this key if you spent one on the locked door you were told to skip.
+
 1. Jump off the ledge, take the stairs back down and cross the side-on lava cave again. Come out in the dark room.
 2. Jump off the ledge, go left three screens and down one. You arrive on a high ledge in a room you passed under in the first half.
 3. Burn both torches with the **Magic Rod**. A chest appears: a **small key**.

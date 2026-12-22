@@ -10,6 +10,8 @@ Research pass 2026-12-22, from the library.
 - Structure: steps split to play order. New ids: `28-turtle-rock-entry-compass-and-map`, `28-turtle-rock-entry-gibdos`, `28-turtle-rock-entry-exit-chest`. `first-rooms` now covers only the 20- and 50-rupee chests before Rolling Bones.
 - Phase est raised 55m → 65m (sum of step budgets).
 
+- Stage 5: the pot switch is in the room above Smasher (the owl's room), not the Smasher room (S001, S002); moved out of the hidden plan.
+
 ## To confirm
 
 none

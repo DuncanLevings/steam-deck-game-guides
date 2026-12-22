@@ -24,7 +24,7 @@ Done when: you have the medicine, bombs and arrows, and the file is saved.
 ### Take the Powerful Bracelet
 The dungeon splits left and right at the entrance. Most of what you need is on the left.
 
-1. Go **left** (three Wizzrobes; you can leave them), then **up** one and **left** one.
+1. Go **left** (three Wizzrobes; you can leave them), then **up** two and **left** one.
 2. Beat the Mask-Mimic. Stand near the top-right exit and throw the **Boomerang** diagonally at the crystal switch to raise the blocks, or bomb it. Go **up** along the right side.
 3. Follow the path on the floor to the right-hand wall and bomb it open. Go **right** into a dark room: light the torches and beat the four Zols. Take the stairs that appear in the top-right corner.
 4. Underground, avoid the two Giant Bubbles (they can't be beaten) and go **left**, then climb out.
@@ -48,18 +48,22 @@ Done when: you hold the Powerful Bracelet.
 Done when: you hold the Map, Stone Beak, Compass and a small key.
 :::
 
-:::step{#22-face-shrine-rapids-shell kind=collect priority=required est=10m collects="shell-rapids-south-island" at="West side, statue door"}
+::::step{#22-face-shrine-rapids-shell kind=collect priority=required est=10m collects="shell-rapids-south-island" at="West side, statue door"}
 ### Open the statue door for 100 rupees and the island seashell
 1. Go back **down** one, **left** two, **up** one and **left** one. Lift the elephant statue and throw it at the closed door. Go **up**.
 2. Climb the steps and open the chest: **100 rupees**.
 3. Take the next stairs up: they lead **outside**, to a small island in the Rapids Ride. Open its chest: a **Secret Seashell** (42 held). Go back in.
-4. Two horse-head statues stand in this room. Throw each so it lands upright on a marked square to open the way back. Stand an L-shaped knight's move away from the square (three tiles along, one across) and throw toward it.
+4. Two horse-head statues stand in this room. Throw each so it lands upright on a marked square to open the way back (see the plan).
 5. Go back **down** two rooms to the Map room. Shoot the crystal switch with an arrow, then hurry through the door on the right while the blocks are up. Climb the steps and follow the path to an owl statue (a hint about the map's eye rooms), then go back **left** two and **down** two to the Mask-Mimic room.
 6. Beat the Mask-Mimic again and hit the switch until all four blocks are up. Throw the statue at the door on the right: **100 rupees**. Throw a statue at the bottom door: **50 rupees**.
 7. Go **down** one and **right** one, back to the entrance hall.
 
-Done when: you have the island seashell and all three rupee chests (100, 100, 50) are open.
+:::plan
+**Horse heads:** stand about three tiles to one side of a marked square and one tile off its line, then throw toward it. If the head falls on its side, lift it and try again from a slightly different spot, straight or diagonal.
 :::
+
+Done when: you have the island seashell and all three rupee chests (100, 100, 50) are open.
+::::
 
 ::area[Face Shrine, east side]{ends="you leave with the Coral Triangle"}
 
