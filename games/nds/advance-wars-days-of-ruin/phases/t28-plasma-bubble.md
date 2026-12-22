@@ -80,7 +80,12 @@ You need **300**. The enemy has 10 units and you have 3.
 - **Speed:** the full **150** up to **day 9**.
 - Together that's already 300. After day 9, day 12 gives Speed 133 and day 15 gives 116, and Power has to fill the gap.
 
-**Meteors for the medals:** the fast win breaks **two**. To come back for more, play it the same way and break extra meteors that have no tank behind them. The rank doesn't matter on those runs.
+**Meteors for the medals:** the fast win breaks **two**. On a later run, take four more before the lower meteor:
+
+1. The meteor 5 north of your HQ. Only a Tank waits behind it, so let the War Tank and the Anti-Tank destroy it.
+2. Go up the left edge. One meteor is 1 east, 2 north of the first, another is right beside the top left corner.
+3. The corner meteor opens the way to your city 4 east of the corner. Refuel there. The fourth meteor is just below that city.
+4. Breaking these can also free a War Tank near the left edge. Keep the Anti-Tank in front, then go back for the two meteors of the fast win.
 
 Done when: the map shows an S rank.
 :::

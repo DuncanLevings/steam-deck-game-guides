@@ -65,7 +65,7 @@ With every force field down, a hole in the wall of the first rising-acid room is
 1. Walk back to the room with **four sinking platforms** around a **central platform** that the acid never covers.
 2. Stand on the central platform and turn left: there's a hole in the wall. Jump into it, between acid surges, and take the **gold bolt**.
 
-If you skipped the Tang attempt, you can open this hole on the way in instead: at the landing, fire a Visibomb into the vent just up and right of the three windows near the top of the building ahead, and steer it down to the generator at the bottom.
+You can also open this hole on your first way in: at the landing, fire a Visibomb into the vent just up and right of the three windows near the top of the building ahead, and steer it down to the generator at the bottom.
 
 Done when: the Gemlik Base gold bolt is collected.
 :::

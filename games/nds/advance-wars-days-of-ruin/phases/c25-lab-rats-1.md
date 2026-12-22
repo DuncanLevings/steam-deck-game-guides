@@ -59,8 +59,8 @@ On day 3 you get four Infantry, a Mech, two Anti-Air, two War Tanks, an Anti-Tan
 :::
 
 :::plan
-1. **Open the wall:** your Rockets fire at the **northern meteor** of the western wall without moving. The Bomber nearest the HQ goes 4 north, 1 east and attacks it too. The other Bomber can attack the southern one from 3 south, 1 west, 1 south.
-2. **First Factory:** the new Mech goes 1 south, 1 east into the T Copter. When the wall is gone, the T Copter goes 4 east, 2 north and drops the Mech to the north. Next day the Mech goes 1 east and captures.
+1. **Open the wall:** your Rockets fire at the **northern meteor** of the western wall without moving. The Bomber nearest the HQ goes 4 north, 1 east and attacks it too. The other Bomber can go 1 west, 4 south to the southern one, but one gap is enough.
+2. **First Factory:** the new Mech goes 1 south, 1 east into the T Copter. When the wall is gone, move your first Anti-Air out of the way. The T Copter goes 4 east, 2 north and drops the Mech to the north. Next day the Mech goes 1 east and captures.
 3. **Home:** the Infantry in the top left goes 2 south onto a **Factory**. The one in the lower left goes 2 north onto the other. The other two take Cities or an Airport.
 4. Block the **second Factory**: the Medium Tank that killed the middle Missiles goes back 2 south and parks on it.
 5. Drive the War Tanks and Anti-Tank through the gap by the shortest way. Rockets, Missiles and Rig follow.
