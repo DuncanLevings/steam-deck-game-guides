@@ -26,6 +26,11 @@ Relay R01 (Game8 = S121, GameFAQs Q&A = S122, via relay, 2026-12-22) settled fiv
 - **Tried**: S001, S002 Loose Ends (play continues), S121 Wind Fish's Egg page via R01 (silent).
 - **Blocked**: none. Keep a save from before the Egg. To be confirmed while playing.
 
+### systems: Chamber Dungeon failures and the death count
+- **Question**: If Link's hearts run out inside a Dampé challenge, is it a Game Over that counts towards the death counter (and costs the no-death ending), or only a failed challenge?
+- **Tried**: nothing yet; raised at Stage 3 (2026-12-22) because Heart Shortage and Crafting a Shield run on 3 and 5 hearts under Hero Mode's double damage.
+- **Blocked**: not researched. Until settled, steps say save before each challenge and reload rather than let the hearts run out. To be confirmed while playing.
+
 ## Resolved
 
 - **Chamber Stone shop price** — 1,280 rupees each, seven purchases (S003; S121 Town Tool Shop page via R01). Two sources. 2026-12-22.
