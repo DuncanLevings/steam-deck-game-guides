@@ -24,3 +24,7 @@ Stage 1 complete (owner, 2026-12-22).
 [Approved Zelda slate](../../../docs/research/zelda-guide-slate.md) · [Research state](research/state.md)
 
 Research gate approved 2026-12-22: runtime LAS Recomp v0.6.4 with the game pinned at update 1.1.0; public datasheet dump (D02) allowed for research; Hero Mode only, LAS Recomp's extra damage options left at Default; relay R01 folded in (research/gate.md → Owner decision).
+
+## Owner decision (2026-12-22): button names
+
+Keep the Switch button names in the guide. Setup sets LAS Recomp's Button icons to Nintendo so on-screen prompts match; handbook 02-basics keeps the Switch-to-Deck table.
