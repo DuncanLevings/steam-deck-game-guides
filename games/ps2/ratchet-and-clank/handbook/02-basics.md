@@ -99,7 +99,7 @@ Since each hit costs one unit whatever its size, going from 4 to 8 doubles how m
 
 Gadgets are bought from people in the missions instead (1,000 to 2,000 bolts each), and some planets ask a fee for an infobot (500 to 4,000). Keep enough bolts for those before you buy a weapon.
 
-The big costs of 100% are the **RYNO** (150,000) and the ten gold weapons (250,000 together). Those wait for Challenge Mode, where drops are doubled ([Bolt farms](hb:07-challenge-mode-and-bolts#bolt-farms)).
+The big costs of 100% are the **RYNO** (150,000) and the ten gold weapons (250,000 together). The gold weapons wait for Challenge Mode, where drops are doubled, and so does the RYNO unless you take the optional farm before the final planet ([Bolt farms](hb:07-challenge-mode-and-bolts#bolt-farms)).
 
 ## Infobots and planet travel
 

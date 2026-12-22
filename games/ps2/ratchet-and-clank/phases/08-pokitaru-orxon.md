@@ -35,7 +35,7 @@ Done when: you're at **Bob's** shop.
 
 :::step{#08-pokitaru-orxon-thruster-pack kind=story priority=required est=2m at="Bob's shop" collects="gadget-thruster-pack" achievement="ra-i-am-da-man" learn="hb:04-gadgets#clank-s-packs"}
 ### Buy the Thruster-Pack from Bob
-1. Talk to **Bob** and buy the **Thruster-Pack** for **2,000** bolts. Clank wears one pack at a time; this one has the Heli-Pack's jumps plus the **Power Slam** (R1 while in the air) and a hover.
+1. Talk to **Bob** and buy the **Thruster-Pack** for **2,000** bolts. Clank wears one pack at a time; this one has the Heli-Pack's moves plus the **Power Slam** (R1 while in the air).
 2. Outside, jump onto the big lock and Power Slam it.
 
 Done when: the lock gives way and the jet scene starts.

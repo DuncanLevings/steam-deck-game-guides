@@ -12,7 +12,7 @@ Buy all ten gold weapons and finish the first-ten-planet gold kill counts at Nov
 
 :::step{#21-challenge-gold-weapons-all-gold kind=grind priority=required est=30m at="On arrival on Novalis" learn="hb:03-weapons#gold-weapons,hb:07-challenge-mode-and-bolts#bolt-farms" collects="gold-weapon-bomb-glove,gold-weapon-pyrocitor,gold-weapon-blaster,gold-weapon-glove-of-doom,gold-weapon-suck-cannon,gold-weapon-mine-glove,gold-weapon-devastator,gold-weapon-decoy-glove,gold-weapon-tesla-claw,gold-weapon-morph-o-ray" achievement="ra-golden-bombs,ra-golden-flame,ra-golden-bullets,ra-golden-minions,ra-golden-suction,ra-golden-mines,ra-golden-rockets,ra-golden-decoys,ra-golden-sparks,ra-golden-chickens"}
 ### Own all ten gold weapons
-The kill counts on Batalia below and on Gemlik in the next phase need every gold weapon, so finish buying them now. All ten together cost **250,000** bolts and all **40** gold bolts.
+The kill counts on Batalia below and later on Gemlik Base need every gold weapon, so finish buying them now. All ten together cost **250,000** bolts and all **40** gold bolts.
 
 1. Add up what's left to buy (prices in [the first purchase step](step:18-challenge-aridia-eudora-first-gold)) and compare it with your bolts, keeping **10,000** spare for the replay's fees.
 2. If you're short, farm the doubled-drop hover-cars in Kerwan's underpass by hand (as in [the car farm](step:18-challenge-aridia-eudora-car-farm)) until you have enough.

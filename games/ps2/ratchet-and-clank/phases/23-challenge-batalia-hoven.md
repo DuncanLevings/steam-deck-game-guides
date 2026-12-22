@@ -41,24 +41,26 @@ Done when: you own the Metal Detector.
 Done when: you own the Hydro-Pack and the Raritanium, every weapon is full, and the ship's map shows Gemlik Base.
 :::
 
-::area[Gemlik Base]{ends="you leave Gemlik Base"}
+::area[Gemlik Base]{ends="the arena is ready for the kill counts"}
 
-:::step{#23-challenge-batalia-hoven-tang kind=achievement priority=recommended est=15m at="After the Gemlik Base run, on a return visit" achievement="ra-alright-wheres-my-damn-tang" ifSkipped="If it's still locked and you skip it, Gemlik Base can be retried on any later visit."}
-### Retry Alright Where's My Damn Tang
-::skipnote[You skipped the Tang attempt in the story: this is the replay's chance.]{of=11-gemlik-oltanis-tang}
-If you already ticked **Alright Where's My Damn Tang**, skip this step.
-
-1. Play the base normally first in [the next step](step:23-challenge-batalia-hoven-gemlik-route): its destroyed shield towers and turrets stay destroyed. Leave the TNT crates and spare crates alone.
-2. Then leave Gemlik Base, come back, and do it as in [the story attempt](step:11-gemlik-oltanis-tang): destroy a returned hangar bomber first, then use only the Taunter and Swingshot. Let the flame-throwers do the killing, and finish before the spawner arena.
-
-Done when: you've counted 30 such kills in one life. If you stop the attempt, tap **Skip** instead of ticking.
-:::
 :::step{#23-challenge-batalia-hoven-gemlik-route kind=story priority=required est=15m at="From the landing strip to the arena"}
 ### Reach the spawner arena on Gemlik Base
-1. **Explore the base**: shield towers need the Devastator or Visibomb; turret gunners only die from behind or through the small holes in the right wall.
+1. **Explore the base**: shield towers need the Devastator or Visibomb; turret gunners only die from behind or through the small holes in the right wall. If you still need the Tang retry (next step), leave the TNT crates and spare crates alone.
 2. Ride the elevator with the magnetic floor and drop into the big arena: spawner machines along the outer wall, six flame-thrower enemies, a ship hanging from the ceiling.
 3. Kill the six flamers first.
 4. Run left, under the hanging ship, to the **oval ledge**. Destroy every spawner machine **except the one nearest the ledge**: that one keeps sending enemies straight at you.
 
 Done when: the flamers are dead and one spawner is left, next to your ledge.
+:::
+
+:::step{#23-challenge-batalia-hoven-tang kind=achievement priority=recommended est=15m at="A return visit, after reaching the arena" achievement="ra-alright-wheres-my-damn-tang" ifSkipped="If it's still locked and you skip it, Gemlik Base can be retried on any later visit."}
+### Retry Alright Where's My Damn Tang
+::skipnote[You skipped the Tang attempt in the story: this is the replay's chance.]{of=11-gemlik-oltanis-tang}
+If you already ticked **Alright Where's My Damn Tang**, skip this step.
+
+1. Your run to the arena destroyed the shield towers and turrets, and they stay destroyed.
+2. Leave Gemlik Base, come back, and do it as in [the story attempt](step:11-gemlik-oltanis-tang): destroy a returned hangar bomber first, then use only the Taunter and Swingshot. Let the flame-throwers do the killing, and finish before the spawner arena.
+3. Afterwards, go on to the arena. If its flamers and spawners are back, set it up again as in [the previous step](step:23-challenge-batalia-hoven-gemlik-route): kill the six flamers and leave only the spawner by the oval ledge.
+
+Done when: you've counted 30 such kills in one life. If you stop the attempt, tap **Skip** instead of ticking.
 :::

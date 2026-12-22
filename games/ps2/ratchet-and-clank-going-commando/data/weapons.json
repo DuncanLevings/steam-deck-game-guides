@@ -1,0 +1,357 @@
+{
+  "id": "weapons",
+  "entries": [
+    {
+      "id": "item-30-lancer",
+      "name": "Lancer",
+      "firstSeen": "01-aranos-oozla",
+      "where": "You start with it (Aranos)",
+      "ammoPrice": "1",
+      "maxAmmo": "200 → 300 → 400 → 500",
+      "xpUpgrade": "Heavy Lancer at 280 XP",
+      "mega": "Mega Heavy Lancer",
+      "megaPrice": 150000,
+      "ultra": "Ultra Heavy Lancer at 8,000 XP on the Mega",
+      "mods": [
+        "Shock: 2 platinum bolts (Endako)",
+        "Lock-On: 3 platinum bolts (Tabora)"
+      ],
+      "modCost": 5
+    },
+    {
+      "id": "item-42-gravity-bomb",
+      "name": "Gravity Bomb",
+      "firstSeen": "01-aranos-oozla",
+      "where": "You start with it (Aranos)",
+      "ammoPrice": "50",
+      "maxAmmo": "8 → 8 → 20 → 30",
+      "xpUpgrade": "Mini-Nuke at 200 XP",
+      "mega": "Mega Mini-Nuke",
+      "megaPrice": 1500000,
+      "ultra": "Ultra Mini-Nuke at 12,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Endako)",
+        "Lock-On: 1 platinum bolt (Endako)"
+      ],
+      "modCost": 3
+    },
+    {
+      "id": "item-22-chopper",
+      "name": "Chopper",
+      "firstSeen": "01-aranos-oozla",
+      "where": "Megacorp vendors from Oozla on",
+      "price": 5000,
+      "ammoPrice": "4",
+      "maxAmmo": "35 → 35 → 50 → 70",
+      "xpUpgrade": "Multi-Star at 400 XP",
+      "mega": "Mega Multi-Star",
+      "megaPrice": 150000,
+      "ultra": "Ultra Multi-Star at 5,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Tabora)",
+        "Lock-On: 1 platinum bolt (Endako)"
+      ],
+      "modCost": 3
+    },
+    {
+      "id": "item-26-blitz-gun",
+      "name": "Blitz Gun",
+      "firstSeen": "01-aranos-oozla",
+      "where": "Megacorp vendors from Oozla on",
+      "price": 15000,
+      "ammoPrice": "5",
+      "maxAmmo": "40 → 40 → 50 → 60",
+      "xpUpgrade": "Blitz Cannon at 750 XP",
+      "mega": "Mega Blitz Cannon",
+      "megaPrice": 375000,
+      "ultra": "Ultra Blitz Cannon at 7,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Tabora)",
+        "Lock-On: 1 platinum bolt (Endako)"
+      ],
+      "modCost": 3
+    },
+    {
+      "id": "item-23-pulse-rifle",
+      "name": "Pulse Rifle",
+      "firstSeen": "03-endako",
+      "where": "Megacorp vendors from Endako on",
+      "price": 20000,
+      "ammoPrice": "50",
+      "maxAmmo": "8 → 8 → 12 → 20",
+      "xpUpgrade": "Vaporizer at 150 XP",
+      "mega": "Mega Vaporizer",
+      "megaPrice": 400000,
+      "ultra": "Ultra Vaporizer at 4,400 XP on the Mega",
+      "mods": [
+        "Shock: 1 platinum bolt (Tabora)"
+      ],
+      "modCost": 1
+    },
+    {
+      "id": "item-41-miniturret-glove",
+      "name": "Miniturret Glove",
+      "firstSeen": "03-endako",
+      "where": "Megacorp vendors from Endako on",
+      "price": 25000,
+      "ammoPrice": "15",
+      "maxAmmo": "20 → 20 → 30 → 50",
+      "xpUpgrade": "Megaturret Glove at 750 XP",
+      "mega": "Mega Megaturret",
+      "megaPrice": 550000,
+      "ultra": "Ultra Megaturret at 6,000 XP on the Mega",
+      "mods": [
+        "Shock: 2 platinum bolts (Tabora)"
+      ],
+      "modCost": 2
+    },
+    {
+      "id": "item-24-seeker-gun",
+      "name": "Seeker Gun",
+      "firstSeen": "04-barlow",
+      "where": "Megacorp vendors from Barlow on",
+      "price": 5000,
+      "ammoPrice": "20",
+      "maxAmmo": "25 → 20 → 40 → 50",
+      "xpUpgrade": "HK22 Gun at 1,050 XP",
+      "mega": "Mega HK22 Gun",
+      "megaPrice": 200000,
+      "ultra": "Ultra HK22 Gun at 10,600 XP on the Mega",
+      "mods": [
+        "Shock: 1 platinum bolt (Endako)",
+        "Lock-On: 1 platinum bolt (Endako)"
+      ],
+      "modCost": 2
+    },
+    {
+      "id": "item-12-bomb-glove",
+      "name": "Bomb Glove",
+      "firstSeen": "04-barlow",
+      "where": "Help Matron, Barlow (Desert Riders' area)",
+      "price": 1000,
+      "ammoPrice": "5",
+      "maxAmmo": "40 → 60",
+      "mega": "Mega Bomb Glove",
+      "megaPrice": 1000,
+      "notes": "Free if the memory card holds a first-game save that has it ([setup](step:00-setup-first-game-save)). No XP upgrade; the Mega is sold as soon as you own it in Challenge Mode."
+    },
+    {
+      "id": "item-14-visibomb-gun",
+      "name": "Visibomb Gun",
+      "firstSeen": "04-barlow",
+      "where": "Help Matron, Barlow (Desert Riders' area)",
+      "price": 15000,
+      "ammoPrice": "100",
+      "maxAmmo": "20 → 30",
+      "mega": "Mega Visibomb",
+      "megaPrice": 150000,
+      "notes": "Free if the memory card holds a first-game save that has it ([setup](step:00-setup-first-game-save)). No XP upgrade; the Mega is sold as soon as you own it in Challenge Mode."
+    },
+    {
+      "id": "item-17-decoy-glove",
+      "name": "Decoy Glove",
+      "firstSeen": "04-barlow",
+      "where": "Help Matron, Barlow (Desert Riders' area)",
+      "price": 5000,
+      "ammoPrice": "10",
+      "maxAmmo": "20 → 30",
+      "mega": "Mega Decoy",
+      "megaPrice": 50000,
+      "notes": "Free if the memory card holds a first-game save that has it ([setup](step:00-setup-first-game-save)). No XP upgrade; the Mega is sold as soon as you own it in Challenge Mode."
+    },
+    {
+      "id": "item-18-tesla-claw",
+      "name": "Tesla Claw",
+      "firstSeen": "04-barlow",
+      "where": "Help Matron, Barlow (Desert Riders' area)",
+      "price": 8000,
+      "ammoPrice": "1",
+      "maxAmmo": "300 → 400",
+      "mega": "Mega Tesla Claw",
+      "megaPrice": 80000,
+      "notes": "Free if the memory card holds a first-game save that has it ([setup](step:00-setup-first-game-save)). No XP upgrade; the Mega is sold as soon as you own it in Challenge Mode."
+    },
+    {
+      "id": "item-53-walloper",
+      "name": "Walloper",
+      "firstSeen": "04-barlow",
+      "where": "Help Matron, Barlow (Desert Riders' area)",
+      "price": 8000,
+      "mega": "Mega Walloper",
+      "megaPrice": 8000,
+      "notes": "Free if the memory card holds a first-game save that has it ([setup](step:00-setup-first-game-save)). No XP upgrade; the Mega is sold as soon as you own it in Challenge Mode."
+    },
+    {
+      "id": "item-44-ryno-ii",
+      "name": "RYNO II",
+      "firstSeen": "04-barlow",
+      "where": "Help Matron, Barlow; in Challenge Mode, any Megacorp vendor too",
+      "price": 1000000,
+      "ammoPrice": "50",
+      "maxAmmo": "100",
+      "mods": [
+        "Lock-On: 1 platinum bolt (Boldan)"
+      ],
+      "modCost": 1
+    },
+    {
+      "id": "item-31-synthenoid",
+      "name": "Synthenoid",
+      "firstSeen": "05-feltzin-notak",
+      "where": "Megacorp vendors from Notak on",
+      "price": 65000,
+      "ammoPrice": "100",
+      "maxAmmo": "12 → 12 → 20 → 40",
+      "xpUpgrade": "Kilonoid at 1,200 XP",
+      "mega": "Mega Kilonoid",
+      "megaPrice": 450000,
+      "ultra": "Ultra Kilonoid at 4,000 XP on the Mega"
+    },
+    {
+      "id": "item-29-lava-gun",
+      "name": "Lava Gun",
+      "firstSeen": "06-siberius-tabora",
+      "where": "Megacorp vendors from Tabora on",
+      "price": 25000,
+      "ammoPrice": "1",
+      "maxAmmo": "200 → 200 → 300 → 400",
+      "xpUpgrade": "Meteor Gun at 1,400 XP",
+      "mega": "Mega Meteor Gun",
+      "megaPrice": 200000,
+      "ultra": "Ultra Meteor Gun at 4,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Boldan)",
+        "Lock-On: 1 platinum bolt (Boldan)"
+      ],
+      "modCost": 3
+    },
+    {
+      "id": "item-37-bouncer",
+      "name": "Bouncer",
+      "firstSeen": "06-siberius-tabora",
+      "where": "Megacorp vendors from Tabora on",
+      "price": 100000,
+      "ammoPrice": "50",
+      "maxAmmo": "25 → 25 → 40 → 60",
+      "xpUpgrade": "Heavy Bouncer at 1,700 XP",
+      "mega": "Mega Heavy Bouncer",
+      "megaPrice": 350000,
+      "ultra": "Ultra Heavy Bouncer at 5,000 XP on the Mega",
+      "mods": [
+        "Acid: 3 platinum bolts (Boldan)",
+        "Lock-On: 1 platinum bolt (Tabora)"
+      ],
+      "modCost": 4
+    },
+    {
+      "id": "item-27-minirocket-tube",
+      "name": "Minirocket Tube",
+      "firstSeen": "07-dobbo",
+      "where": "Megacorp vendors from Dobbo on",
+      "price": 50000,
+      "ammoPrice": "50 (20 from the Megarocket Cannon)",
+      "maxAmmo": "25 → 25 → 40 → 60",
+      "xpUpgrade": "Megarocket Cannon at 4,000 XP",
+      "mega": "Mega Mega Rocket",
+      "megaPrice": 650000,
+      "ultra": "Ultra Mega Rocket at 8,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Tabora)",
+        "Lock-On: 2 platinum bolts (Boldan)"
+      ],
+      "modCost": 4
+    },
+    {
+      "id": "item-32-spiderbot-glove",
+      "name": "Spiderbot Glove",
+      "firstSeen": "08-joba",
+      "where": "Megacorp vendors from Joba on",
+      "price": 15000,
+      "ammoPrice": "50",
+      "maxAmmo": "8 → 8 → 16 → 24",
+      "xpUpgrade": "Tankbot Glove at 1,000 XP",
+      "mega": "Mega Tankbot Glove",
+      "megaPrice": 375000,
+      "ultra": "Ultra Tankbot Glove at 8,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Boldan)"
+      ],
+      "modCost": 2
+    },
+    {
+      "id": "item-28-plasma-coil",
+      "name": "Plasma Coil",
+      "firstSeen": "08-joba",
+      "where": "Megacorp vendors from Joba on",
+      "price": 150000,
+      "ammoPrice": "50",
+      "maxAmmo": "15 → 15 → 25 → 50",
+      "xpUpgrade": "Plasma Storm at 2,100 XP",
+      "mega": "Mega Plasma Storm",
+      "megaPrice": 750000,
+      "ultra": "Ultra Plasma Storm at 8,000 XP on the Mega",
+      "mods": [
+        "Acid: 2 platinum bolts (Boldan)",
+        "Lock-On: 1 platinum bolt (Boldan)"
+      ],
+      "modCost": 3
+    },
+    {
+      "id": "item-25-hoverbomb-gun",
+      "name": "Hoverbomb Gun",
+      "firstSeen": "11-hrugis-todano",
+      "where": "Megacorp vendors from Todano on",
+      "price": 120000,
+      "ammoPrice": "50",
+      "maxAmmo": "10 → 10 → 15 → 25",
+      "xpUpgrade": "Tetrabomb Gun at 3,500 XP",
+      "mega": "Mega Tetrabomb Gun",
+      "megaPrice": 1250000,
+      "ultra": "Ultra Tetrabomb Gun at 10,000 XP on the Mega",
+      "mods": [
+        "Acid: 3 platinum bolts (Boldan)",
+        "Lock-On: 1 platinum bolt (Boldan)"
+      ],
+      "modCost": 4
+    },
+    {
+      "id": "item-16-sheepinator",
+      "name": "Sheepinator",
+      "firstSeen": "11-hrugis-todano",
+      "where": "Found on Todano, past the column rooms (not sold)",
+      "xpUpgrade": "Black Sheepinator at 900 XP"
+    },
+    {
+      "id": "item-45-shield-charger",
+      "name": "Shield Charger",
+      "firstSeen": "13-aranos-todano-gorn",
+      "where": "Megacorp vendors from the Aranos prison on",
+      "price": 100000,
+      "ammoPrice": "100",
+      "maxAmmo": "5 → 8 → 10 → 15",
+      "xpUpgrade": "Tesla Barrier at 450 XP",
+      "mega": "Mega Tesla Barrier",
+      "megaPrice": 250000,
+      "ultra": "Ultra Tesla Barrier at 6,000 XP on the Mega"
+    },
+    {
+      "id": "item-43-zodiac",
+      "name": "Zodiac",
+      "firstSeen": "13-aranos-todano-gorn",
+      "where": "Megacorp vendors from the Aranos prison on",
+      "price": 1500000,
+      "ammoPrice": "10,000",
+      "maxAmmo": "4"
+    },
+    {
+      "id": "item-9-clank-zapper",
+      "name": "Clank Zapper",
+      "firstSeen": "17-cm-start",
+      "where": "Sold in Challenge Mode only",
+      "price": 1000000,
+      "ammoPrice": "100",
+      "maxAmmo": "30",
+      "xpUpgrade": "Clank Shocker at 2,500 XP"
+    }
+  ]
+}

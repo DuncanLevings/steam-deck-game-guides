@@ -16,13 +16,14 @@ summary: "Every gadget and item in the order you get it, what Challenge Mode tak
 | Electrolyzer | Maktar, first arena win | a puzzle that powers lifts, bridges and conveyors |
 | Heli-Pack, Thruster-Pack, Hydro-Pack | Endako, rescuing Clank | Clank's packs: glides and longer jumps; the Hydro-Pack speeds up swimming (**R1**) ([controls](hb:02-basics#controls-on-the-steam-deck)) |
 | Swingshot, Grind Boots | Endako, Clank's apartment | swing from green and yellow targets, pull down bridges; grind on rails |
-| Thermanator | Barlow, from a professor, 1,000 to 1,500 (sources differ) | freezes water to ice and thaws it |
+| Biker Helmet | Barlow, from the Desert Riders' man once his bike is fixed | lets you enter Megacorp's hoverbike races |
+| Thermanator | Barlow, bought from a professor for 1,000 | freezes water to ice and thaws it |
 | Glider | Tabora | take off from red arrow pads and glide; no fuel limit |
 | OmniWrench 10000 | Tabora | first wrench upgrade |
 | Levitator | Joba, bought for 20,000 | lifts you from its pads to nearby islands; uses fuel |
 | Gravity Boots | Joba, arena prize | walk on metal paths up walls and across ceilings |
 | Infiltrator | Joba, arena cage match | a timed puzzle that switches off energy barriers |
-| Charge Boots | Joba | double-tap **R1** to charge forward fast; you steer poorly for the first second or two, so mind the edges |
+| Charge Boots | Joba, first win of the Amateur hoverbike race | double-tap **R1** to charge forward fast; you steer poorly for the first second or two, so mind the edges |
 | Box Breaker | Oozla revisit, beating the second swamp boss | a wrench slam breaks everything around you; makes the breakables skill points easy |
 | Sheepinator | Todano, optional route | a weapon that turns enemies into sheep; needs no ammo |
 | OmniWrench 12000 | Aranos, second visit | second wrench upgrade |
@@ -31,7 +32,7 @@ summary: "Every gadget and item in the order you get it, what Challenge Mode tak
 | Hypnomatic | Damosel: a professor builds it from three parts (Smolg, Grelbin, Damosel) for 10,000 | takes control of Receiver Bots, which can fight and reach places you can't |
 | Mapper | Damosel, boss reward | shows secret areas on the map, and platinum bolts as green dots |
 
-Two items have achievements but no source found yet: the **Charge Boots** ("Out for a Run"; the guides only say they're found on Joba) and the **Biker Helmet** ("Jo-Bad to the Bone"; no guide mentions it). The steps that collect them say what's known.
+Two items with achievements are easy to overlook: the **Biker Helmet** ("Jo-Bad to the Bone") comes with Barlow's first race, and the **Charge Boots** ("Out for a Run") with Joba's first race win (read from the game's code).
 
 ## Gadgets in Challenge Mode
 
@@ -56,7 +57,7 @@ So in Challenge Mode you can smash crates with the Box Breaker and pull bolts in
 | Electrosteel | 250,000 |
 | Carbonox | 1,000,000 |
 
-- **Armour vendors** are yellow Megacorp vendors, apart from the weapon vendors: on Dobbo (by the first platform), Boldan (on the upper route), Snivelak (at the bridge after the jump pad) and Grelbin (behind the mystic's rock). In Challenge Mode there's also one on Oozla, up the ramp in the store, and every vendor lists all four suits from the start.
+- **Armour vendors** are yellow Megacorp vendors, apart from the weapon vendors: on Dobbo (by the first platform), Boldan (on the upper route), Snivelak (at the bridge after the jump pad) and Grelbin (behind the mystic's rock). In Challenge Mode there's also one on Oozla, up the ramp in the store (one walkthrough has it there on the story revisit too), and every vendor lists all four suits from the start.
 - Each vendor sells only the suits above the one you wear.
 - **Buy them strictly in order.** Each suit has its own achievement, and one player who bought Electrosteel before Duraplate got only Electrosteel's. Whether a skipped one can be bought afterwards isn't known, so never skip.
 - **When:** the early suits are affordable in the story. Electrosteel and Carbonox (1,250,000 together) compete with weapons for bolts, so the route buys them in Challenge Mode. Armour is kept into Challenge Mode.

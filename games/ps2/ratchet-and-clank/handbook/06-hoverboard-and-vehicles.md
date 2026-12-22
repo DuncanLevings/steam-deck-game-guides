@@ -44,9 +44,9 @@ Once you have the **Pilot's Helmet** (Gaspar), some missions put you in your shi
 - **Circle:** missiles; keep them for the big targets.
 - **Cross:** turbo.
 
-There are two story ship fights: :spoiler[a fleet of enemy ships over Pokitaru] and :spoiler[a boss fight against Captain Qwark at Gemlik Base]. Shoot down incoming missiles with the guns before they hit.
+There are three story ship fights: :spoiler[a fleet of enemy ships over Pokitaru], :spoiler[a boss fight against Captain Qwark at Gemlik Base] and :spoiler[the gun turrets on the hull of Drek's flagship]. Shoot down incoming missiles with the guns before they hit.
 
-**Turrets** are fixed guns you climb into on several planets (Batalia, Gaspar, Hoven, :spoiler[Drek's Fleet]). Some skill points need turret kills (Accuracy Counts on Batalia, Gunner on Gaspar) and one forbids them (Whirlybirds on Hoven needs the helicopters downed on foot).
+**Turrets** are fixed guns you climb into on several planets (Batalia, Gaspar, Hoven). Some skill points need turret kills (Accuracy Counts on Batalia, Gunner on Gaspar) and one forbids them (Whirlybirds on Hoven needs the helicopters downed on foot).
 
 ## Giant Clank
 

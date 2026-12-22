@@ -2,7 +2,7 @@
 id: 04-eudora-nebula-g34
 title: "Eudora and Nebula G34"
 spoilerTitle: "Planets 5 and 6"
-summary: "Get the Suck Cannon, then the Blarg station: Grind Boots, the Alien Queen, the warship and the Hydrodisplacer."
+summary: "Get the Suck Cannon, then the Blarg station: Grind Boots, the station's boss, the warship and the Hydrodisplacer."
 est: 85m
 ---
 
@@ -33,7 +33,7 @@ Done when: the "skill point" message appears after ten ship kills.
 
 ::::step{#04-eudora-nebula-g34-mills kind=achievement priority=required est=15m at="The mills, up to the Suck Cannon" collects="weapon-suck-cannon" achievement="ra-wrench-to-axe-combat,ra-succ-sess" missable="The lumberjack challenge ends when you pick up the Suck Cannon; after that only Challenge Mode replays Eudora"}
 ### Wrench the five lumberjacks and take the Suck Cannon
-The set asks you to kill all **five red axe-swinging lumberjack robots** with the wrench only and without taking damage, then pick up the Suck Cannon. They take three wrench hits each: one after the glide from a raised platform, one in the building after it, and three guarding the Suck Cannon.
+The set asks you to kill all **five red axe-swinging lumberjack robots** with the wrench only and without taking damage, then pick up the Suck Cannon. Each takes three wrench hits. One waits after the glide from a raised platform, one in the building after it, and three guard the Suck Cannon.
 
 - **Fails if:** a lumberjack or anything else hits you, or you fire any weapon at a lumberjack.
 - Other enemies on the way can die to anything.

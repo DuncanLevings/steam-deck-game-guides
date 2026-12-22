@@ -41,6 +41,7 @@ If you already ticked **Kaboomy Vacuumy**, skip this step.
 
 Done when: the counter reaches 6/6 and the doors open within the rules. If you leave it, tap **Skip** instead.
 :::
+
 :::step{#25-challenge-oltanis-to-kalebo-kalebo kind=story priority=required est=20m at="Whole visit"}
 ### Win the Hologuise in the Kalebo III race
 1. **Find new equipment** and **get past the Blarg**.

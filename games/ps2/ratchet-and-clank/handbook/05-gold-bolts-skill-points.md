@@ -51,7 +51,7 @@ Some gold bolts and skill points need a gadget or weapon from later in the game.
 | Qwarktastic (Kerwan) | Devastator, Visibomb Gun or RYNO (a blast hit) |
 | Cluck, Cluck (Rilgar) | :spoiler[Morph-o-Ray] |
 | Buried Treasure (Pokitaru) | O2 Mask and Hydro-Pack |
-| Eat Lead (Batalia) | Sonic Summoner, second Batalia visit |
+| Eat Lead (Batalia) | Sonic Summoner (from Skid's agent on Aridia) |
 
 Tricky (Rilgar) needs the Zoomerator, which you win in that same race the first time, and Speedy is easier with its trick boost.
 

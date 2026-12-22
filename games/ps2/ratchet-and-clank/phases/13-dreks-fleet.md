@@ -2,7 +2,7 @@
 id: 13-dreks-fleet
 title: "Drek's Fleet"
 spoilerTitle: "Planet 19"
-summary: "Sneak through the fleet killing every sentry, then swim the tanker for the CodeBot."
+summary: "Sneak through the fleet killing every guard robot and robot dog, then swim the tanker for the CodeBot."
 est: 55m
 ---
 
@@ -13,6 +13,8 @@ Go through the fleet's ships first, killing every guard robot and robot dog for 
 :::step{#13-dreks-fleet-sneaky kind=collect priority=required est=20m at="From the teleporter past the vendor, through three ships" collects="skill-point-sneaky" achievement="ra-sneaky" missable="Lost for this playthrough once the coordinates mission ends (the Veldin infobot): the guard robots and dogs don't come back. Challenge Mode replays the fleet." learn="hb:05-gold-bolts-skill-points#skill-points"}
 ### Kill every guard robot and robot dog for Sneaky
 **Sneaky** pays out the moment no **guard robot** or **robot dog** is left alive in the fleet. Other enemy types don't matter. Kill every one you meet, including the robots standing round the walls of the rooms with a half-built robot in the middle. Never wave past a guard and leave him alive.
+
+**Safety copy:** before you take the teleporter, save by hand to a second slot (**Start** → **Options** → **Save**), then save to your main slot again so the autosaves keep going there. If the Veldin infobot comes without the skill point, quit to the title screen, load the second slot, save to your main slot and run the fleet again ([saving](hb:02-basics#dying-checkpoints-and-autosave)).
 
 1. Refill ammo at the vendor, then take the teleporter past it to the **Missile Cruiser**.
 2. At each door, put on the **Hologuise** and wave (**Circle**) so the guard opens up, then switch back and kill him.

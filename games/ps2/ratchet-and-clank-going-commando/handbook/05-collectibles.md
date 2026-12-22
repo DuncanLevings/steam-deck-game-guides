@@ -82,15 +82,16 @@ Two planets have a mystic who buys glowing stones scattered across a big open ar
 **Tabora's crystals (pink).** 100 crystals in the desert beyond the town's fence.
 
 - The story needs 10, to repair the mystic's ship.
-- The mystic pays **1,000 bolts** each, about 100,000 for all of them. One walkthrough gives **10,000** each in Challenge Mode.
+- The mystic pays **1,000 bolts** for each crystal you hand him after the repair, and **10,000** in Challenge Mode: about 90,000, or 900,000 in Challenge Mode, for all of them. Crystals pay nothing until you hand them over (read from the game's code).
 - **Heal your chi:** the skill point comes with the last of the 100.
 - A Sand Dune Monster rises from some of the ruins out there; deal with it before you search.
 
 **Grelbin's moonstones (aqua).** On the ice fields.
 
-- The story needs 9. The mystic takes them to move a rock, opening the rest of the planet, and gives a Hypnomatic part. More moonstones lie up the frozen waterfall after that.
-- The mystic buys moonstones for **3,000 bolts** each in the story and **30,000** each in Challenge Mode (read from the game's code).
+- The story needs 9. The mystic takes them to move a rock, opening the rest of the planet. More moonstones lie up the frozen waterfall after that.
+- After the rock, he wants **16** more for his Hypnomatic part. The 25 for the rock and the part pay nothing.
+- After that he buys moonstones for **3,000 bolts** each in the story and **30,000** each in Challenge Mode (read from the game's code).
 - The guides count **101** moonstones; the achievement text says 100. **Be a Moon Child** comes when none are left to collect, so collect them all.
 - Yetis guard the fields: they're fast, come in numbers and hit hard. Bring area weapons such as the Heavy Bouncer.
 
-**Starting Challenge Mode resets every planet**, so the crystals and moonstones are there to collect and sell again. At 30,000 each, Grelbin's moonstones come to about 3,000,000 bolts, the biggest single source in the game ([Big bolt sources](hb:07-challenge-mode-and-bolts#big-bolt-sources)).
+**Starting Challenge Mode resets every planet**, so the crystals and moonstones are there to collect and sell again. At 30,000 each, the 76 moonstones left after the rock and the part come to about 2,280,000 bolts, the biggest single source in the game ([Big bolt sources](hb:07-challenge-mode-and-bolts#big-bolt-sources)).

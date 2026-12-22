@@ -8,10 +8,10 @@ summary: "The Maktar and Joba arena challenges and prizes, the hoverbike races, 
 
 Two planets have a gladiator arena: the **Galactic Gladiators** on Maktar and the **Megacorp Games** on Joba. Each challenge is a fight in a round arena: waves of enemies over a set number of rounds, a boss, or a rule such as a time limit, one weapon only, or no hits allowed. Win it and you get its prize.
 
-- **The list grows as you progress.** The first challenges pay gadgets the story needs: the Electrolyzer on Maktar, the Gravity Boots and then the Infiltrator on Joba.
-- **Prizes:** the first win pays the first prize. The wiki lists a second and third prize for each, assumed to be what later wins pay; nobody has confirmed it. The tables give the first prize.
+- **The list grows as you win.** Each challenge opens when one particular earlier challenge is won, so working down the list in order opens everything. The first challenges pay gadgets the story needs: the Electrolyzer on Maktar, the Gravity Boots and then the Infiltrator on Joba.
+- **Prizes:** the first win pays the prize in the tables. Each repeat win pays less: the prize is cut to about a third (×0.3) for every earlier win, but never below 500. A gadget battle pays its gadget the first time and bolts after that (read from the game's code).
 - **Weapon XP is lower here**, one player reports, so don't count on the arenas to level weapons.
-- **In Challenge Mode the arenas reset.** Every challenge can be won again for its prize, and two new ones appear on each planet ([Big bolt sources](hb:07-challenge-mode-and-bolts#big-bolt-sources)).
+- **In Challenge Mode the arenas reset.** Every challenge can be won again for its prize, and two new ones appear on each planet. Every prize is ten times the story's: 15,000 to 90,000 on Maktar, 50,000 to 125,000 on Joba, and 2,000,000 for the Impossible Challenge ([Big bolt sources](hb:07-challenge-mode-and-bolts#big-bolt-sources)). The two new Maktar challenges open after Battle for the Electrolyzer; the two new Joba ones after the Infiltrator cage match.
 
 **Maktar, Galactic Gladiators (14):**
 
@@ -54,14 +54,15 @@ Several challenges are skill points or achievements: Blade to Blade (Chainblade 
 
 ## Hoverbike races
 
-**Barlow** and **Joba** each have five hoverbike races against a large field of racers: Amateur, Intermediate, Expert and Assault Circuit, then **Vukovar Circuit** (Barlow) or **Joba Circuit** (Joba). Win one and the next opens. Each race is a collectible in this guide.
+**Barlow** and **Joba** each have five hoverbike races against a large field of racers, in this order: Amateur and Intermediate Circuit, then **Vukovar Circuit** (Barlow) or **Joba Circuit** (Joba), then Assault and Expert Circuit. Win one and the next opens. Each race is a collectible in this guide.
 
-- **Barlow** needs a short Electrolyzer puzzle before the first race, and winning a race moves the story on.
+- **Barlow** needs a short Electrolyzer puzzle before the first race: it fixes the Desert Riders' bike, and their man gives you the **Biker Helmet**. Winning the first race moves the story on.
+- **Joba's** first win of the Amateur Circuit gives the **Charge Boots**.
 - **Later circuits change the race:** the second adds weapon pickups, the third opens a shortcut, and from the fourth the other racers shoot at you.
 - **Boost pads** on the track speed you up; stay on the racing line and hit every one you can.
 - **Collectibles on the tracks:** one of Barlow's platinum bolts is in the water tunnel (turn hard left, against the arrows), and one of Joba's Nanotech Boosts is on a shortcut you reach with a jump.
 - **Time skill points:** **Speed demon** on Barlow (under 2:10) and **How fast was that?** on Joba (under 2:27). Sources disagree on which circuit each needs; the race steps say which to try first.
-- Race prize money isn't recorded in any source.
+- **Prizes** (first win, read from the game's code). Barlow: Amateur none, Intermediate 2,000, Vukovar 3,000, Assault 4,000, Expert 6,000. Joba: Amateur none (the Charge Boots), Intermediate 4,000, Joba Circuit 5,000, Assault 6,000, Expert 8,000. The second win pays about a third of that and the third and later wins about a tenth. Challenge Mode pays ten times as much.
 
 ## Space combat and the Ship Shack
 
@@ -72,7 +73,7 @@ Ratchet's ship, the **Star Explorer**, flies its own missions in three star syst
 
 Destroyed ships drop **raritanium**, the currency of **Slim Cognito's Ship Shack**. The Shack opens after its advert on Notak; in Challenge Mode it's open from the start, and what you bought is kept.
 
-Prizes known: Hrugis's race pays 11,000; Gorn's bandit fight 25,000 and its race 35,000. In Challenge Mode Feltzin's prizes are **ten times** the story's (read from the game's code).
+**Prizes** (first win, read from the game's code). The main mission pays nothing the first time. Feltzin: wasps 5,500, aces 6,500, race 8,000. Hrugis: saboteurs 9,000, repair drones 10,000, race 11,000. Gorn: bandits 25,000, ghost ship 30,000, race 35,000. The second win pays about a third of that, and the third and later wins about a tenth. Challenge Mode pays **ten times** every space prize.
 
 **Ship Shack price list** (raritanium, from the game's own list). In each group the next item appears once you've bought the one before:
 
@@ -98,7 +99,8 @@ Prizes known: Hrugis's race pays 11,000; Gorn's bandit fight 25,000 and its race
 ## Minigames
 
 - **Slot machines (Maktar).** Each pull costs 10 bolts and pays bolts, ammo or Nanotech, or a red ring that breaks the machine. **Three BARs** pay 300 bolts and the **Clank needs a new pair of shoes** skill point. A broken machine works again if you leave the level and come back.
+- **Sheep Blasters** and **Space-ish Wars** are started from the pause menu, not from anything in a level: **Special**, then **Random Stuff**. That page only exists in **Challenge Mode** (outside it the entries show as ????). Space-ish Wars is there from the start of Challenge Mode; Sheep Blasters appears once you own every weapon except the Clank Zapper. Each starts where you stand, and the achievements want you standing in the right place.
 - **Sheep Blasters (Endako, in Clank's apartment).** Two achievements: reach level 10, and reach level 10 without taking damage.
 - **Space-ish Wars (Oozla).** Two achievements: destroy the enemy sheep by pushing them into the sun without firing anything, and win 10 games in a row.
 
-None of the walkthroughs describes Sheep Blasters or Space-ish Wars; the steps that cover them say what's known and what to check.
+None of the walkthroughs describes how these two play; their controls aren't recorded.

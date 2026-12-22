@@ -12,7 +12,7 @@ Fight down the canyon to the shop that sells the first game's weapons, then win 
 
 :::step{#04-barlow-seeker kind=prep priority=recommended est=2m at="On arrival" achievement="ra-missile-commando" grants="The Seeker Gun: homing missiles, strong against the next planets' enemies" ifSkipped="Buy it at a later vendor" learn="hb:03-weapons#choosing-what-to-buy"}
 ### Buy the Seeker Gun for 5,000 bolts
-1. At the **Megacorp vendor** by the ship, buy the **Seeker Gun** for **5,000**. It fires missiles that turn toward the nearest enemy.
+1. At the **Megacorp vendor** by the ship, buy the [Seeker Gun](db:weapons/item-24-seeker-gun) for **5,000**. It fires missiles that turn toward the nearest enemy.
 2. Keep as many bolts as you can after it: the weapon shop down the canyon charges **37,000** for all five of its weapons.
 
 Done when: the Seeker Gun is yours.
@@ -34,11 +34,11 @@ Done when: you're inside the weapon shop.
 
 :::step{#04-barlow-first-game-weapons kind=prep priority=required est=5m at="In the weapon shop" achievement="ra-the-power-is-in-your-hand,ra-close-and-first-personal,ra-accoster-of-impostors,ra-static-shock-and-awe,ra-south-paw" learn="hb:03-weapons#first-game-weapons-on-barlow"}
 ### Buy the five first-game weapons
-The shop sells five weapons from the first game. They never level up with XP, but Dobbo's testing facility has a skill point that allows only these and the wrench.
+The **Help Matron's** shop sells five weapons from the first game. They never level up with XP, but Dobbo's testing facility has a skill point that allows only these and the wrench.
 
-1. Buy them all: **Bomb Glove 1,000**, **Decoy Glove 5,000**, **Tesla Claw 8,000**, **Walloper 8,000**, **Visibomb Gun 15,000**. That's **37,000**.
+1. Buy them all: [Bomb Glove](db:weapons/item-12-bomb-glove) **1,000**, [Decoy Glove](db:weapons/item-17-decoy-glove) **5,000**, [Tesla Claw](db:weapons/item-18-tesla-claw) **8,000**, [Walloper](db:weapons/item-53-walloper) **8,000**, [Visibomb Gun](db:weapons/item-14-visibomb-gun) **15,000**. That's **37,000**.
 2. If you found your first game's save in [setup](step:00-setup-first-game-save), the ones it holds cost **0** here.
-3. The shop also sells the **RYNO II** for **1,000,000**. Leave it: Challenge Mode buys it.
+3. The shop also sells the [RYNO II](db:weapons/item-44-ryno-ii) for **1,000,000**. Leave it: Challenge Mode buys it.
 4. If you're short, buy them cheapest first and come back for the rest before you reach Dobbo. The canyon's enemies refill your bolts.
 
 Done when: you own all five first-game weapons.
@@ -61,6 +61,16 @@ Done when: you own all five first-game weapons.
 Done when: you win and a cutscene gives you the coordinates of the Thugs' meeting place in the Feltzin System. Don't fly there yet.
 ::::
 
+:::step{#04-barlow-biker-helmet kind=collect priority=required est=1m at="After the first race" achievement="ra-jo-bad-to-the-bone"}
+### Check you have the Biker Helmet
+The **Biker Helmet** is a gadget with its own achievement. The Desert Riders' man hands it over in the cutscene after you fix his hoverbike, just before the Amateur Circuit, so you already have it.
+
+1. Press **Start** and open your gadgets list.
+2. Check the Biker Helmet is there, then tick this step.
+
+Done when: the Biker Helmet is in your gadgets list.
+:::
+
 :::step{#04-barlow-platinum-bolt-2 kind=collect priority=required est=4m at="During any race" collects="platinum-bolt-barlow-2" learn="hb:05-collectibles#platinum-bolts"}
 ### Take the wrong way in the water tunnel for platinum bolt 2
 1. In any race, ride into the **water tunnel** near the start.
@@ -72,7 +82,7 @@ Done when: platinum bolt 2 is collected.
 
 ::::step{#04-barlow-other-races kind=collect priority=required est=20m at="The race list" collects="race-barlow-intermediate-circuit,race-barlow-vukovar-circuit,race-barlow-assault-circuit,race-barlow-expert-circuit"}
 ### Win the other four circuits
-Each new circuit opens when you win the one before it. Win all four: **Intermediate**, **Vukovar**, **Assault** and **Expert**.
+Each new circuit opens when you win the one before it. Win all four: **Intermediate**, **Vukovar**, **Assault** and **Expert**. First wins pay **2,000**, **3,000**, **4,000** and **6,000** bolts; repeat wins pay much less.
 
 :::threats
 - From the second circuit on, weapon pickups lie on the track.
@@ -131,11 +141,11 @@ Done when: you surface with five Swingshot targets ahead.
 Done when: platinum bolt 1 is collected (both Barlow bolts).
 :::
 
-:::step{#04-barlow-thermanator kind=story priority=required est=8m at="Past the five targets" achievement="ra-phased-out" learn="hb:04-gadgets-and-armour#gadgets-in-story-order" verify="The Thermanator's price is 1,500 in one walkthrough and 1,000 in another, and the game's table gives none. To be confirmed while playing"}
+:::step{#04-barlow-thermanator kind=story priority=required est=8m at="Past the five targets" achievement="ra-phased-out" learn="hb:04-gadgets-and-armour#gadgets-in-story-order"}
 ### Buy the Thermanator from the professor
 1. Back at the five targets, swing across them, then jump carefully to the turning machine ahead. **Jump only when a platform is right in front of you**; while you wait, swing back and forth.
 2. Ride to the rightmost platform, pull the next one to you with the Swingshot and jump across. It carries you to about 15 hounds: Blitz them.
-3. Swing twice more into the building with the professor in an ice block. Buy the **Thermanator** (about **1,500**). It freezes water to ice and thaws ice back to water: select it and fire at the water or ice.
+3. Swing twice more into the building with the professor in an ice block. Buy the **Thermanator** for **1,000**. It freezes water to ice and thaws ice back to water: select it and fire at the water or ice.
 4. Thaw the pool on the left and swim the tunnel. Freeze the water there and jump from the ice to the high ledge.
 5. Ride the elevator down: you're back at the ship.
 

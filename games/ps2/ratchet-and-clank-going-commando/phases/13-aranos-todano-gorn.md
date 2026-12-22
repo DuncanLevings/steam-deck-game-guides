@@ -10,7 +10,7 @@ Break out of the Aranos prison, buy the Shield Charger and the Qwark figure ther
 
 ::area[Aranos: the prison]{ends="your ship is free"}
 
-:::step{#13-aranos-todano-gorn-clank kind=story priority=required est=8m at="On arrival, as Clank" learn="hb:04-gadgets-and-armour#gadgets-in-story-order"}
+:::step{#13-aranos-todano-gorn-clank kind=story priority=required est=6m at="On arrival, as Clank" learn="hb:04-gadgets-and-armour#gadgets-in-story-order"}
 ### Lead the Gadgebots out as Clank
 You start as Clank. The Chickenbots here die to one punch.
 
@@ -24,9 +24,9 @@ You start as Clank. The Chickenbots here die to one punch.
 Done when: control switches to Ratchet in his opened cell.
 :::
 
-:::step{#13-aranos-todano-gorn-shield-charger kind=prep priority=recommended est=3m at="At the prison vendor" achievement="ra-the-defense-rests" grants="The Shield Charger: a shield that soaks hits, a big help against the last bosses" ifSkipped="The final boss gets harder; buy it on any later visit or in Challenge Mode." learn="hb:03-weapons#choosing-what-to-buy"}
+:::step{#13-aranos-todano-gorn-shield-charger kind=prep priority=recommended est=3m at="At the prison vendor" achievement="ra-the-defense-rests" grants="The Shield Charger: a shield that soaks hits, a big help against the last bosses" ifSkipped="The final boss gets harder; buy it on any later visit or in Challenge Mode." affects="14-snivelak-smolg-thug-leader,16-grelbin-yeedil-final-boss" learn="hb:03-weapons#choosing-what-to-buy"}
 ### Buy the Shield Charger for 100,000
-The Megacorp vendor now sells the **Shield Charger** (**100,000**) and the **Zodiac** (**1,500,000**).
+The Megacorp vendor now sells the [Shield Charger](db:weapons/item-45-shield-charger) (**100,000**) and the [Zodiac](db:weapons/item-43-zodiac) (**1,500,000**).
 
 1. Buy the Shield Charger if you can. It makes the Snivelak and Yeedil bosses much safer.
 2. Leave the Zodiac for Challenge Mode, where bolts come many times faster.
@@ -35,7 +35,7 @@ The Megacorp vendor now sells the **Shield Charger** (**100,000**) and the **Zod
 Done when: you own the Shield Charger, or you've decided to buy it later.
 :::
 
-:::step{#13-aranos-todano-gorn-ratchet kind=story priority=required est=8m at="As Ratchet, without Clank"}
+:::step{#13-aranos-todano-gorn-ratchet kind=story priority=required est=6m at="As Ratchet, without Clank"}
 ### Fight through the lava rooms without Clank
 Without Clank you can't glide or high jump, so the jumps here are plain ones. The MSRs (some with flamethrowers) fall easily to the Bouncer or Minirocket Tube.
 
@@ -47,7 +47,7 @@ Without Clank you can't glide or high jump, so the jumps here are plain ones. Th
 Done when: control switches back to Clank.
 :::
 
-:::step{#13-aranos-todano-gorn-bridgebots kind=story priority=required est=8m at="As Clank again"}
+:::step{#13-aranos-todano-gorn-bridgebots kind=story priority=required est=6m at="As Clank again"}
 ### Build bridges to the big room as Clank
 1. Glide across the lava room using the platforms in it, then free the **BridgeBot**.
 2. Have it bridge the gap. Cross, punch the Chickenbots, and take the lift up (the BridgeBot follows).
@@ -69,7 +69,7 @@ Done when: control switches to Ratchet near a new room.
 Done when: Ratchet and Clank are together again near the ship.
 :::
 
-::::step{#13-aranos-todano-gorn-escape kind=story priority=required est=6m at="Above the ship" achievement="ra-dogfighting-gorn"}
+::::step{#13-aranos-todano-gorn-escape kind=story priority=required est=5m at="Above the ship" achievement="ra-dogfighting-gorn"}
 ### Fly the Levitator tunnels and free the ship
 A force field holds the ship.
 
@@ -99,7 +99,7 @@ A ledge sits right under the ship's landing pad; you can see it through the glas
 Done when: Aranos's platinum bolt is collected.
 :::
 
-:::step{#13-aranos-todano-gorn-qwark-figure kind=prep priority=required est=6m at="Left of the main room"}
+:::step{#13-aranos-todano-gorn-qwark-figure kind=prep priority=required est=5m at="Left of the main room"}
 ### Buy the Qwark figure for 20,000
 1. In the main room take the **left** way and climb the ladder to another **Levitator** pad.
 2. Take off when the lava is low. Halfway through it rises again: hug the ceiling and don't dip until it falls back, then land on the ledge.
@@ -126,6 +126,17 @@ If you didn't get the rocket skill point in the last phase, the tour runs again 
 Done when: you own the Armor Magnetizer and Todano's second platinum bolt.
 :::
 
+:::step{#13-aranos-todano-gorn-unsafe-travels kind=achievement priority=required est=12m at="On the tour path, after the trade" achievement="ra-unsafe-travels" verify="How often new tour groups arrive (waiting at the bus, or only after you fly away and back), and whether the count is kept when you leave Todano, aren't recorded. To be confirmed while playing"}
+### Take out 200 tourists
+The set asks for 200 tourists killed on Todano. Your tour skill point is already safe, so the tourists are fair game now. The tour robot has things to say as your count passes some milestones.
+
+1. Go back to the landing pad and wait for the next tour bus. If none comes after a group is gone, fly to any planet and straight back to start another tour.
+2. Wipe out each group with a splash weapon (Blitz Gun, Bouncer, Hoverbomb Gun) while they gather round the robot.
+3. Keep a tally in tens (long-press this step to note it). 200 is about 20 groups of 10.
+
+Done when: your tally reaches 200 tourists.
+:::
+
 ::area[Boldan: the mall again]{ends="you fly to Gorn"}
 
 :::step{#13-aranos-todano-gorn-boldan-bolt-3 kind=collect priority=required est=8m at="Fly to Boldan" collects="platinum-bolt-boldan-3" achievement="ra-boldan-s-platinum-customer" verify="How to get back to the mall fastest isn't recorded: whether the gates and lifts stay open, or the whole route has to be walked again. To be confirmed while playing"}
@@ -141,7 +152,7 @@ Done when: Boldan's third platinum bolt is collected.
 
 ::area[Gorn]{ends="you fly to Snivelak"}
 
-:::step{#13-aranos-todano-gorn-fleet kind=story priority=required est=6m at="On arrival" collects="space-gorn-defeat-the-thug-fleet" achievement="ra-global-warning" learn="hb:06-arenas-races-space#space-combat-and-the-ship-shack"}
+:::step{#13-aranos-todano-gorn-fleet kind=story priority=required est=5m at="On arrival" collects="space-gorn-defeat-the-thug-fleet" achievement="ra-global-warning" learn="hb:06-arenas-races-space#space-combat-and-the-ship-shack"}
 ### Destroy the four Thug warships
 Gorn's main fight: four big ships that take a lot of punishment.
 
@@ -161,7 +172,7 @@ Thirty-two ordinary enemy ships, worth **25,000** bolts the first time.
 Done when: the fight is won.
 :::
 
-::::step{#13-aranos-todano-gorn-ghost kind=boss priority=required est=10m at="Third fight" collects="space-gorn-defeat-the-ghost-ship"}
+::::step{#13-aranos-todano-gorn-ghost kind=boss priority=required est=8m at="Third fight" collects="space-gorn-defeat-the-ghost-ship"}
 ### Defeat the ghost ship
 The hardest space fight in the game. Expect several tries.
 

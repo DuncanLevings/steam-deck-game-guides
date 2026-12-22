@@ -9,7 +9,7 @@ import {
   settings, storageReady, getProgress, updateProgress, updateSettings, type GameProgress,
   initStore, loadFailed, saveFailed, saving, retrySave,
 } from './lib/store';
-import { loadManifest, useAsync, nextStep } from './lib/content';
+import { loadManifest, useAsync, nextStep, hasCharacterChoices } from './lib/content';
 import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
 import { routeFor } from './lib/route';
@@ -132,8 +132,8 @@ function renderGameView(shared: GameManifest, saved: GameProgress): VNode {
     case 'notes': return <NotesView {...props} />;
     case 'more': return <MoreView {...props} />;
     case 'gameSettings': return <GameSettingsView {...props} />;
-    case 'characters': return m.characters ? <CharactersView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
-    case 'build': return m.characters ? <BuildView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
+    case 'characters': return hasCharacterChoices(m) ? <CharactersView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
+    case 'build': return hasCharacterChoices(m) ? <BuildView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
     default: return <Redirect to={`/g/${m.id}/route`} />;
   }
 }

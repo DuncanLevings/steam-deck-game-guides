@@ -58,7 +58,7 @@ As **Clank** on his own: Square punches, Cross twice hovers, Triangle gives orde
 ## Vendors and ammo
 
 - **Megacorp vendors** stand at landing pads and checkpoints. They sell new weapons and ammo for the weapons you own. Weapons appear in their lists as you reach new planets.
-- Other shops: the **Gadgetron** shop on Barlow (weapons from the first game, and the RYNO II), **armour vendors**, **Mod Shops** (weapon mods for platinum bolts) and **Slim Cognito's Ship Shack** (ship upgrades for raritanium).
+- Other shops: the **Help Matron's** shop in Barlow's Desert Riders area (weapons from the first game, and the RYNO II), **armour vendors**, **Mod Shops** (weapon mods for platinum bolts) and **Slim Cognito's Ship Shack** (ship upgrades for raritanium).
 - Ammo is limited for every weapon except the wrench. Refill at every vendor you pass; the cost is small next to weapon prices.
 
 :::variant{when="mod:ammo-max"}

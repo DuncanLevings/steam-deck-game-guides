@@ -109,6 +109,7 @@ Done when: gold bolt 2 is collected.
 
 Done when: the counter reaches 6/6 and the doors open, with no damage taken, no other weapon used and 3 Suck Cannon shots at most. If you leave it, tap **Skip** instead of ticking and use [the Challenge Mode retry](step:25-challenge-oltanis-to-kalebo-kaboomy).
 :::
+
 ::::step{#12-quartu-kalebo-race kind=story priority=required est=15m at="Past the four test rooms" collects="gadget-hologuise" achievement="ra-i-robot" learn="hb:06-hoverboard-and-vehicles#hoverboard-races"}
 ### Win the hoverboard race for the Hologuise
 **Prep:** clear the remaining test rooms (Walloper testers, then Pyrocitor testers, then all three types outside). Use Visibombs on the elite guards from behind cover, and lure Clingers onto Mine Glove mines. Then enter the race.

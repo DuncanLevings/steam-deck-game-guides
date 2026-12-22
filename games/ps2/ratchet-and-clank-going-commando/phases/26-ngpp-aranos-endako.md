@@ -3,14 +3,14 @@ id: 26-ngpp-aranos-endako
 title: "NG++ run · Aranos to Endako"
 spoilerTitle: "Tougher run, part 1"
 summary: "Replay Aranos to Endako against tougher enemies, buying the next weapon tiers as bolts come."
-est: 85m
+est: 90m
 when: mod:ng-plus-plus
-repeat: [run-3, run-4, run-5, run-6]
+repeat: [run-3, run-4, run-5, run-6, run-7, run-8]
 ---
 
 Replay Aranos to Endako against tougher enemies, buying the next weapon tiers at every vendor as bolts come. Learn this run's numbers first: they set how hard every fight is.
 
-::::step{#26-ngpp-aranos-endako-run-rules kind=info priority=required est=3m learn="hb:08-ng-plus-plus#what-changes-each-run,hb:07-challenge-mode-and-bolts#the-bolt-multiplier"}
+::::step{#26-ngpp-aranos-endako-run-rules kind=info priority=required est=2m learn="hb:08-ng-plus-plus#what-changes-each-run,hb:07-challenge-mode-and-bolts#the-bolt-multiplier"}
 ### Learn what's tougher in this run
 Each new Challenge Mode makes enemies tougher and pays more. Compared with run 2:
 
@@ -42,6 +42,20 @@ Each new Challenge Mode makes enemies tougher and pays more. Compared with run 2
 - Each kill gives **4.5 times** the weapon XP.
 :::
 
+:::variant{when="pass:run-7"}
+- Enemies have **10.25 times** the health and hit **2.875 times** as hard. Bosses have 3 times that health again.
+- Enemies come with **three copies**, nearly a third of them elites. This run's modifier is **Swarm** again: one more copy of each.
+- Bolts and prizes pay **9 times** as much, as in run 6; sellers ask **3.5 times**. Tier prices never change.
+- Each kill gives **4.5 times** the weapon XP.
+:::
+
+:::variant{when="pass:run-8"}
+- Enemies have **10.5 times** the health, the most they ever get, and hit **3.25 times** as hard. Bosses have 3 times that health again.
+- Enemies come with **three copies**, over a third of them elites, and this run's modifier, **Elite guard**, doubles that.
+- Bolts and prizes pay **9 times** as much, the most they ever pay; sellers ask **3.5 times**. Tier prices never change.
+- Each kill gives **4.5 times** the weapon XP.
+:::
+
 Coins: part of every drop now comes as **platinum** coins (white, worth 5 gold bolts each) and, rarely, **obsidian** coins (black with a glow, worth 25). These are just money. They are **not** the collectible Platinum Bolts that buy weapon mods: you have all 40 of those already, and they stay collected. The longer your kill streak, the more of each drop comes as these coins, so a hit that breaks the multiplier costs real money.
 
 The RYNO II ignores the extra health on ordinary enemies: it still kills them as fast as it did in run 2. Bosses and big enemies do hold out against it.
@@ -49,17 +63,17 @@ The RYNO II ignores the extra health on ordinary enemies: it still kills them as
 Done when: you know this run's health, damage and bolt numbers.
 ::::
 
-:::step{#26-ngpp-aranos-endako-tier-plan kind=prep priority=required est=4m learn="hb:08-ng-plus-plus#weapon-armour-and-ship-tiers"}
+:::step{#26-ngpp-aranos-endako-tier-plan kind=prep priority=required est=3m learn="hb:08-ng-plus-plus#weapon-armour-and-ship-tiers"}
 ### Plan how this run buys and levels tiers
-Every weapon climbs **Alpha, Beta, Gamma, Delta, Epsilon, Zeta, Eta, Omega**: the vendor sells one tier, XP gives the next (Beta 8,000 XP, Delta 12,000, Zeta 16,000, Omega 24,000), and once that's reached the vendor sells the following one. Each tier needs the one before it.
+Every weapon climbs **Alpha, Beta, Gamma, Delta, Epsilon, Zeta, Eta, Omega**: the vendor sells one tier, XP gives the next (Beta 8,000 XP, Delta 12,000, Zeta 16,000, Omega 24,000), and after 6,000 more XP at that tier the vendor sells the following one. Each tier needs the one before it.
 
 1. **Buy at every weapon vendor.** A weapon at its last version shows its next tier in its tier's colour in the vendor's list. Buy main weapons first, then the rest, while you can afford them.
 2. **Save after every purchase** (pause → **Save Game**), or the tier and its bolts are lost on a quit.
-3. **Level the weapon that's furthest behind.** Only the weapon that lands the kill gets XP. Use weapons waiting for an XP tier on ordinary enemies; switch to your strongest tier for elites, big enemies and bosses. The bar in the quick select fills toward the next tier and shows full once that tier is for sale.
+3. **Level the weapon that's furthest behind.** Only the weapon that lands the kill gets XP. Use weapons waiting for an XP tier on ordinary enemies; switch to your strongest tier for elites, big enemies and bosses. The bar in the quick select fills toward the next tier (or the 6,000 XP before the next purchase) and shows full once that tier is for sale.
 4. **Overdrive:** 20 kills in a row with one weapon at Gamma or above makes its extra effects a stage stronger for 10 seconds. Changing weapon restarts the count.
 5. **The odd ones:** the Bomb Glove, Visibomb Gun, Tesla Claw and Walloper get Alpha from a full XP bar (6,000), not the vendor. The **Decoy Glove** never earns XP, so all 8 of its tiers are bought. The **Zodiac** and **RYNO II** have 12 steps: Heavy (XP), Mega (bought), Ultra (XP), Alpha to Omega, then **Ultima** (bought), and level five times slower.
 
-Prices, in order Alpha · Gamma · Epsilon · Eta (the bought tiers):
+Prices (also in [the handbook](hb:08-ng-plus-plus#weapon-armour-and-ship-tiers)), in order Alpha · Gamma · Epsilon · Eta (the bought tiers):
 
 | Weapon | Prices |
 |---|---|
@@ -86,7 +100,7 @@ Done when: you know the buy-then-level order and where this price list is.
 
 ::area[Aranos]{ends="you fly to Oozla"}
 
-::::step{#26-ngpp-aranos-endako-aranos kind=story priority=required est=10m at="Whole visit"}
+::::step{#26-ngpp-aranos-endako-aranos kind=story priority=required est=8m at="Whole visit"}
 ### Fight through the flying lab
 There's no vendor here, so you fight with what run 2 left you.
 
@@ -104,7 +118,7 @@ Done when: you fall off the lab and Oozla's coordinates are given.
 
 ::area[Oozla]{ends="you fly to Maktar"}
 
-::::step{#26-ngpp-aranos-endako-oozla-vendor kind=prep priority=required est=6m at="At the vendor by the ship" verify="Whether the five first-game weapons' tiers show in a Megacorp vendor's list, or only at Barlow's shop, isn't stated in NG++'s notes. To be confirmed while playing"}
+::::step{#26-ngpp-aranos-endako-oozla-vendor kind=prep priority=required est=4m at="At the vendor by the ship" verify="Whether the five first-game weapons' tiers show in a Megacorp vendor's list, or only at Barlow's shop, isn't stated in NG++'s notes. To be confirmed while playing"}
 ### Buy the first tiers at Oozla's vendor
 1. Open the **Megacorp vendor** near the landing pad. Weapons at their last version show their next tier's entry in colour (**Alpha** first). That confirms NG++ is on for this run. If there are none, quit and check the launcher's Mods tab.
 2. Buy following [the tier plan](step:26-ngpp-aranos-endako-tier-plan), then **Save Game**.
@@ -121,14 +135,14 @@ Done when: you fall off the lab and Oozla's coordinates are given.
 3. Buy every tier that's listed, Epsilon and Eta on your main weapons first. Then Zodiac and RYNO II steps if you still carry more than their price.
 :::
 
-:::variant{when="pass:run-6"}
+:::variant{when="pass:run-6 | pass:run-7 | pass:run-8"}
 3. Buy every Eta that's listed first: those are the last bought tiers for most weapons. Then the Zodiac and RYNO II steps.
 :::
 
 Done when: you've bought every tier you can afford for your main weapons and saved.
 ::::
 
-::::step{#26-ngpp-aranos-endako-oozla-path kind=story priority=required est=8m at="The north path to the island"}
+::::step{#26-ngpp-aranos-endako-oozla-path kind=story priority=required est=6m at="The north path to the island"}
 ### Cross the swamp path to the big island
 1. Take the path in front of the ship, not the ruins to the east.
 2. Wrench or shoot the snails and fireflies; they're good XP for a weapon that's behind.
@@ -141,9 +155,9 @@ The copies crowd the narrow bridges. Kill packs bunched together: Volatile's bur
 Done when: you reach the large island where the strafing hint shows.
 ::::
 
-::::step{#26-ngpp-aranos-endako-swamp-monster kind=boss priority=required est=8m at="On the island"}
+::::step{#26-ngpp-aranos-endako-swamp-monster kind=boss priority=required est=6m at="On the island"}
 ### Defeat the Swamp Monster
-**Prep:** full ammo for your two highest-tier weapons (Bouncer and Chopper or Lancer). Bring the RYNO II with full ammo as a backup. The game saved when you landed.
+**Prep:** full ammo for your two highest-tier weapons (Bouncer and Chopper or Lancer). Bring the RYNO II with full ammo as a backup. You saved at the vendor.
 
 :::threats
 - The tentacles slam down on the island; being under one costs a lot of health, and more each run.
@@ -160,7 +174,7 @@ Done when: you reach the large island where the strafing hint shows.
 Done when: the Swamp Monster sinks and the two platforms to the store rise.
 ::::
 
-:::step{#26-ngpp-aranos-endako-oozla-store kind=story priority=required est=10m at="From the store to the ruins"}
+:::step{#26-ngpp-aranos-endako-oozla-store kind=story priority=required est=8m at="From the store to the ruins"}
 ### Clear the store and the ruins
 1. Cross to the store. Take the **Dynamo** and charge the activators through the store to Fizzwidget: he gives Maktar's coordinates.
 2. Take the lift back up to the ship, then go east into the ruins.
@@ -173,7 +187,7 @@ Done when: you're back at the ship with the Dynamo and Tractor Beam.
 
 ::area[Maktar Resort]{ends="you fly to Endako"}
 
-::::step{#26-ngpp-aranos-endako-maktar kind=story priority=required est=12m at="From the landing to the Jamming Array"}
+::::step{#26-ngpp-aranos-endako-maktar kind=story priority=required est=10m at="From the landing to the Jamming Array"}
 ### Cross the resort and jam the array
 1. The space fight on the way in has the ship's guns only: dodge and shoot, or fly on.
 2. Buy any newly affordable tiers at the vendor, then **Save Game**.
@@ -187,7 +201,7 @@ The brutes now bring elites among their copies: Gravity Bomb the group, then fin
 Done when: the ship's map shows Barlow.
 ::::
 
-:::step{#26-ngpp-aranos-endako-maktar-electrolyzer kind=story priority=required est=8m at="At the arena" learn="hb:06-arenas-races-space#arena-challenges"}
+:::step{#26-ngpp-aranos-endako-maktar-electrolyzer kind=story priority=required est=5m at="At the arena" learn="hb:06-arenas-races-space#arena-challenges"}
 ### Win the Electrolyzer in the arena
 1. In the arena, choose **Battle for the Electrolyzer**.
 2. Every fourth enemy the arena sends is an elite, drawn in black, with far more health and bolts. Spend your highest tier on those.
@@ -196,7 +210,7 @@ Done when: the ship's map shows Barlow.
 Done when: you have the Electrolyzer.
 :::
 
-::::step{#26-ngpp-aranos-endako-maktar-arena kind=grind priority=recommended est=20m at="At the arena" grants="Each challenge's first-win prize at this run's rate, plus elites' extra XP and bolts" ifSkipped="Fewer bolts for this phase's tiers; every challenge comes back next run"}
+::::step{#26-ngpp-aranos-endako-maktar-arena kind=grind priority=recommended est=15m at="At the arena" grants="Each challenge's first-win prize at this run's rate, plus elites' extra XP and bolts" ifSkipped="Fewer bolts for this phase's tiers; every challenge comes back next run"}
 ### Win Maktar's best-paying arena challenges
 Arena progress starts over with each new Challenge Mode, so every first win pays in full again. Later wins pay much less.
 
@@ -212,11 +226,11 @@ First wins pay about **56,250 to 337,500** each this run.
 First wins pay about **90,000 to 540,000** each this run.
 :::
 
-:::variant{when="pass:run-6"}
+:::variant{when="pass:run-6 | pass:run-7 | pass:run-8"}
 First wins pay about **135,000 to 810,000** each this run.
 :::
 
-1. In the arena menu, check each challenge's prize. Do the highest first: **Wrench Expert** and **Timed Avoidance** (dodge Chainblade for 2 minutes) pay the most, then the **Ultimate Challenge**, **Tag Team**, and the Chainblade and B2 Brawler fights.
+1. In the arena menu, check each challenge's prize. Do the highest first: **Wrench Expert** pays the most, then the **Ultimate Challenge**, then **Timed Avoidance** (dodge Chainblade for 2 minutes) and **Tag Team**, then the B2 Brawler and Chainblade fights.
 2. Use the arena for XP: finish elites with a weapon that's waiting for its next XP tier.
 3. Skip any challenge you fail twice; take it again next run.
 
@@ -228,7 +242,7 @@ First wins pay about **135,000 to 810,000** each this run.
 Done when: every challenge paying at least a tenth of your next tier's price shows as won, or you've had two failed tries at each of the rest.
 ::::
 
-:::step{#26-ngpp-aranos-endako-maktar-bridge kind=story priority=required est=6m at="After the arena"}
+:::step{#26-ngpp-aranos-endako-maktar-bridge kind=story priority=required est=3m at="After the arena"}
 ### Power the bridge for Endako's coordinates
 1. Use the Electrolyzer on the bridge puzzle; the cutscene gives Endako's coordinates.
 2. Buy any tiers you can now afford and **Save Game** before you leave.
@@ -238,7 +252,7 @@ Done when: the ship's map shows Endako.
 
 ::area[Endako]{ends="you fly to Barlow"}
 
-:::step{#26-ngpp-aranos-endako-endako-city kind=story priority=required est=12m at="From the landing to the Clank section"}
+:::step{#26-ngpp-aranos-endako-endako-city kind=story priority=required est=10m at="From the landing to the Clank section"}
 ### Fight through Megapolis to Clank
 1. At the vendor near the start, buy any listed tiers and **Save Game**. Fill the **Miniturret Glove** and **Chopper** ammo here: the boss comes later in the level.
 2. Follow the route through the Electrolyzer doors and the crane rooms. Drop the TNT crate where the route needs it.
@@ -247,7 +261,7 @@ Done when: the ship's map shows Endako.
 Done when: the game switches you to Clank.
 :::
 
-:::step{#26-ngpp-aranos-endako-endako-clank kind=story priority=required est=10m at="The Clank section" learn="hb:08-ng-plus-plus#what-changes-each-run"}
+:::step{#26-ngpp-aranos-endako-endako-clank kind=story priority=required est=8m at="The Clank section" learn="hb:08-ng-plus-plus#what-changes-each-run"}
 ### Get Clank through with his bots
 Clank has only 4 health, and the copies hit him harder each run.
 
@@ -258,7 +272,7 @@ Clank has only 4 health, and the copies hit him harder each run.
 Done when: Clank is rescued and Ratchet has the packs back.
 :::
 
-::::step{#26-ngpp-aranos-endako-endako-boss kind=boss priority=required est=10m at="After Clank's rescue"}
+::::step{#26-ngpp-aranos-endako-endako-boss kind=boss priority=required est=8m at="After Clank's rescue"}
 ### Defeat the Thug Leader's helicopter
 **Prep:** full ammo for the **Miniturret Glove** and the **Chopper**; the **RYNO II** full as a backup.
 
@@ -273,12 +287,13 @@ Done when: Clank is rescued and Ratchet has the packs back.
 2. Fire the Chopper between turrets.
 3. When the machine guns sweep toward you, jump them (Clank's packs give a long jump and glide).
 4. If ammo runs low, finish with the RYNO II.
+5. If you die, you start again at the last checkpoint: refill ammo at the nearest vendor and go again.
 :::
 
 Done when: the helicopter goes down and a translocator appears.
 ::::
 
-:::step{#26-ngpp-aranos-endako-endako-apartment kind=story priority=required est=6m at="In Clank's apartment"}
+:::step{#26-ngpp-aranos-endako-endako-apartment kind=story priority=required est=4m at="In Clank's apartment"}
 ### Take back the Swingshot and Grind Boots
 1. Take the translocator to Clank's apartment and pick up the **Swingshot** and **Grind Boots**.
 2. Smash the bag on the table for its bolts.

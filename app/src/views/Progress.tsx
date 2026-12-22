@@ -4,7 +4,7 @@ import type { CoverageItem, StepMeta } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
-import { gameStats, coverageStats, phaseOpen, coverageSteps, coverageStatus, progressTasks, filterProgressTasks, type ProgressFilter } from '../lib/content';
+import { hasCharacterChoices, gameStats, coverageStats, phaseOpen, coverageSteps, coverageStatus, progressTasks, filterProgressTasks, type ProgressFilter } from '../lib/content';
 import { changeStepStatus, stepPath } from '../lib/actions';
 
 const PAGE_SIZE = 10;
@@ -36,13 +36,13 @@ export function ProgressView({ m, prog }: GameViewProps) {
         <ProgressBar pct={stats.pct} />
         <p class="muted small">Route handled: {stats.done + stats.skipped}/{stats.total} · {stats.skipped} skipped</p>
         <p><strong>{earned}/{goals}</strong> collection goals completed</p>
-        {m.characters && cov.account.total > 0 && (
+        {hasCharacterChoices(m) && cov.account.total > 0 && (
           <p class="muted small">Account-wide: {cov.account.got}/{cov.account.total} · This character: {cov.character.got}/{cov.character.total}</p>
         )}
         <details class="progress-explanation">
           <summary>How totals work</summary>
           <p class="muted small">Skipped and saved-for-later tasks do not earn collection goals. Totals follow your active mods.</p>
-          {m.characters && cov.account.total > 0 && <p class="muted small">Account-wide goals, such as achievements, count once for the game: any character can earn them, and they stay earned if that character is removed. The other goals count for the character you're playing as.</p>}
+          {hasCharacterChoices(m) && cov.account.total > 0 && <p class="muted small">Account-wide goals, such as achievements, count once for the game: any character can earn them, and they stay earned if that character is removed. The other goals count for the character you're playing as.</p>}
           {m.status !== 'complete' && <p class="muted small">Guide in progress: step totals will grow as more of the route is written.</p>}
         </details>
       </section>
@@ -139,7 +139,7 @@ function CoverageGroup({ title, items, m, prog }: GameViewProps & { title: strin
               <span class="cov-mark" aria-hidden="true">{item.excluded ? '–' : status === 'done' ? <Icon name="check" size={16} /> : '○'}</span>
               <span class="cov-text">
                 {locked ? <span class="muted">Hidden until later</span> : target ? <a href={`#${stepPath(m, target)}`}>{item.name}</a> : item.name}
-                <span class="ll-sub">{item.excluded ? `Excluded: ${item.excluded}` : status === 'done' ? 'Completed' : status === 'later' ? 'Saved for later' : status === 'skipped' ? 'Skipped task — goal still unfinished' : 'Unfinished'}{m.characters && item.scope === 'account' && !item.excluded ? ' · account-wide' : ''}</span>
+                <span class="ll-sub">{item.excluded ? `Excluded: ${item.excluded}` : status === 'done' ? 'Completed' : status === 'later' ? 'Saved for later' : status === 'skipped' ? 'Skipped task — goal still unfinished' : 'Unfinished'}{hasCharacterChoices(m) && item.scope === 'account' && !item.excluded ? ' · account-wide' : ''}</span>
               </span>
             </li>;
           })}

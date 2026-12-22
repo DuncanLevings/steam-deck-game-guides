@@ -173,6 +173,7 @@ Never quit while the save icon is showing: an interrupted write can damage the c
 2. **Close the game:** the title screen's **Exit** row, or **Start + Select** for OpenRAC's menu → **Quit game**.
 3. **Restart:** there is no soft-reset button combo. Go back to the title screen and load your slot.
 4. **Deaths don't need a restart.** Dying puts you back at the last checkpoint; nothing is saved by a death.
+5. **Count your deaths.** One achievement needs fewer than 50 deaths by the end of the story, and the game shows no count. Keep a tally from your first death in the note of [its step](step:16-grelbin-yeedil-cautious) (long-press it).
 
 Done when: you've gone back to the title screen once, loaded your slot, and your file continues where it last saved.
 :::

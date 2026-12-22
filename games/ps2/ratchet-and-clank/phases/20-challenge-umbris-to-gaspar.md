@@ -17,7 +17,7 @@ Skip this step if you already own the [RYNO](db:weapons/item-23).
 
 1. Go downtown to the dealer by the taxi and buy the RYNO for **150,000** (the Persuader gives no discount on it).
 2. If you're short, farm as in [the car farm](step:18-challenge-aridia-eudora-car-farm) and come back.
-3. Its first-ten-planet count (Blow'Em Up) then joins the gold weapon counts on Kerwan in the next phase.
+3. Its first-ten-planet count (Blow'Em Up) then joins the gold weapon counts on Batalia in the next phase.
 
 Done when: the RYNO is in your weapon list.
 :::

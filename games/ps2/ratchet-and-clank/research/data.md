@@ -72,8 +72,8 @@ Full table (index, planet, file:line, condition, US match status) in `source-not
 - **Tricky**: Rilgar only (Kalebo III does not count); needs the Zoomerator; four different tricks plus four turns on one axis in one jump (`shared/hero_gadget_use.c:1810`).
 - **Speedy** (Rilgar): time ≤ 95.00 s on NTSC; finishing position is not checked (`shared/hero_gadget_use.c:1550`).
 - **Magician** (Kalebo III): the race need not be finished. **Sniper**: only your position and a Screamer kill, any weapon. **Sitting Ducks** (Gemlik): the last cargo ship of the group must die; no weapon rule.
-- **Eat Lead**: the Sand Mouse must finish the wrecks; the code tests only two tanks (the route still advises all four). **Sneaky**: only Sentry-bots and robot dogs count.
-- Shattered Glass "one life" is not visible in the code: to confirm while playing.
+- **Eat Lead**: the Sand Mouse must finish the wrecks; the code tests only two tanks (identified later as the walled-city pair, phase-notes/tc-logic.md § 10-revisits-persuader-eat-lead). **Sneaky**: only Sentry-bots and robot dogs count.
+- Shattered Glass "one life": settled later from the level data (all 22 lamps return on any death or revisit; phase-notes/tc-logic.md § Shattered Glass).
 - Gold bolt disputes: the pickup checks no item, so requirements are about reaching the spot (stages.md C).
 
 ### Structures known, values not yet read

@@ -10,9 +10,9 @@ Take the left-hand route to rescue Clank, with the crane skill point and platinu
 
 ::area[Endako: the left-hand route]{ends="the thief pushes you into Clank's room"}
 
-:::step{#03-endako-vendor kind=prep priority=recommended est=2m at="On arrival" achievement="ra-mount-and-evade" grants="The Miniturret Glove: turrets that fight for you, and an easy win over this planet's helicopter boss" ifSkipped="Buy it at a later vendor; the helicopter boss takes longer with only the Chopper and Blitz Gun" learn="hb:03-weapons#choosing-what-to-buy"}
+:::step{#03-endako-vendor kind=prep priority=recommended est=2m at="On arrival" achievement="ra-mount-and-evade" grants="The Miniturret Glove: turrets that fight for you, and an easy win over this planet's helicopter boss" ifSkipped="Buy it at a later vendor; the helicopter boss takes longer with only the Chopper and Blitz Gun" affects="03-endako-thug-leader" learn="hb:03-weapons#choosing-what-to-buy"}
 ### Buy the Miniturret Glove for 25,000 bolts
-1. At the **Megacorp vendor** by the ship, buy the **Miniturret Glove** for **25,000**. It throws small turrets that shoot whatever comes near.
+1. At the **Megacorp vendor** by the ship, buy the [Miniturret Glove](db:weapons/item-41-miniturret-glove) for **25,000**. It throws small turrets that shoot whatever comes near.
 2. The **Pulse Rifle** (20,000) is also sold here. It comes after the Miniturret Glove; buy it when you can afford both (a later step reminds you).
 
 Done when: the Miniturret Glove is yours, or you're short and will buy it before the boss on the right-hand route.
@@ -162,27 +162,12 @@ Done when: the helicopter goes down.
 Done when: both gadgets are yours.
 :::
 
-:::step{#03-endako-sheep-blasters kind=achievement priority=required est=15m at="In the apartment" achievement="ra-bleating-love,ra-steel-wool-and-an-iron-will" learn="hb:06-arenas-races-space#minigames" verify="No walkthrough covers Sheep Blasters. The achievement set places it in Clank's apartment and the game's code starts it from a five-entry extras menu, but what you interact with to start it, and its controls, weren't found. To be confirmed while playing"}
-### Reach level 10 of Sheep Blasters without damage
-**Sheep Blasters** is a shooting minigame. From the game's code: a board of 24 sheep in three rows of eight that sway as a block, two Synthenoid robots, and bombs launched at you.
-
-Two achievements:
-- **Reach level 10.**
-- **Reach level 10 without taking damage.** One clean run earns both.
-
-1. Look round the apartment for a screen or console that starts it, before you take the translocator out.
-2. Play one practice game to learn the controls and how the bombs come down.
-3. Then go for a clean run to level 10. A hit means starting a new game for the no-damage achievement.
-
-Done when: both achievements are earned. If you can't find the game, skip this step for now: nothing else depends on it.
-:::
-
 :::step{#03-endako-mod-shop kind=prep priority=recommended est=6m at="Back at the Swingshot target" achievement="ra-ratchet-13" grants="The Pulse Rifle, and weapon mods bought with platinum bolts" ifSkipped="Buy the Pulse Rifle at a later vendor; mods can be bought later at other Mod Shops" learn="hb:03-weapons#weapon-mods-and-platinum-bolts"}
 ### Grind to the Mod Shop and buy the Pulse Rifle
 1. Swing from the green target you passed on the right-hand route onto the rail.
 2. Grind it (the **Grind Boots** work by just landing on a rail). Jump to the other rail when yours loops round, jump over obstacles, and where the rail ahead turns **orange**, Swingshot across to the next part.
 3. At the end, the **Mod Shop** sells weapon mods for **platinum bolts**. You have up to five. The two **Gravity Bomb** mods (3 platinum bolts together) are sold only here in the story. All 40 platinum bolts exactly pay for every mod in the game, so nothing you buy is wasted.
-4. Back at the ship's vendor, buy the **Pulse Rifle** for **20,000** when you can afford it. It's a sniper rifle: hold **L1** to zoom.
+4. Back at the ship's vendor, buy the [Pulse Rifle](db:weapons/item-23-pulse-rifle) for **20,000** when you can afford it. It's a sniper rifle: hold **L1** to zoom.
 
 Done when: you've bought the Pulse Rifle (now or before you leave), and spent the platinum bolts you want to here.
 :::

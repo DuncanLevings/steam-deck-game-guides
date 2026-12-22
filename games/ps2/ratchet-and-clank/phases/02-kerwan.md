@@ -158,6 +158,7 @@ The set asks you to swing from one green target that no route uses. Kerwan has o
 
 Done when: you have swung from the stray target. Falling afterwards is fine: dying only puts you back at a checkpoint.
 ::::
+
 :::step{#02-kerwan-gold-bolt-1 kind=collect priority=required est=4m at="Back at the landing pad" collects="gold-bolt-kerwan-1" achievement="ra-metropolis"}
 ### Glide into the traffic tunnel for gold bolt 1
 1. Stand in the middle of the platform your ship sits on.

@@ -18,7 +18,7 @@ Skip this step if you already have the **Sneaky** skill point. The fleet's guard
 1. Do it exactly as in [the story attempt](step:13-dreks-fleet-sneaky): in the Hologuise, destroy every guard robot and robot dog along the route before the coordinates mission ends.
 2. Once the Veldin infobot appears, the chance is gone for this run.
 
-Done when: the Sneaky skill point is yours, (its message appears). If the coordinates mission ends without it, tap **Skip** instead.
+Done when: the Sneaky skill point message appears. If the coordinates mission ends without it, tap **Skip** instead.
 :::
 
 :::step{#26-challenge-dreks-fleet-fleet kind=story priority=required est=30m at="Whole visit"}

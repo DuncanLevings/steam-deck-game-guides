@@ -4,6 +4,7 @@ import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import { FontSizePicker } from '../components/FontSizePicker';
 import { updateProgress, resetGame, settings } from '../lib/store';
+import { hasCharacterChoices } from '../lib/content';
 import { navigate, route } from '../lib/router';
 import { openSheet, showToast } from '../lib/ui';
 
@@ -21,7 +22,7 @@ export function NotesView({ m, prog }: GameViewProps) {
 
 export function MoreView({ m, prog }: GameViewProps) {
   const items = [
-    ...(m.characters ? [{ href: `#/g/${m.id}/characters`, icon: 'user', label: 'Characters', sub: 'Switch, add, rename or retire characters; pick a build' }] : []),
+    ...(hasCharacterChoices(m) ? [{ href: `#/g/${m.id}/characters`, icon: 'user', label: 'Characters', sub: 'Switch, add, rename or retire characters; pick a build' }] : []),
     { href: `#/g/${m.id}/notes`, icon: 'note', label: 'Notes', sub: 'Your personal notes for this game' },
     { href: `#/g/${m.id}/search`, icon: 'search', label: 'Search', sub: 'Steps, handbook and data' },
     { href: `#/g/${m.id}/settings`, icon: 'mod', label: 'Game settings', sub: m.mods.length ? 'Font size, mods, boss help, offline media, reset' : 'Font size, boss help, offline media, reset' },
@@ -56,7 +57,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
 
   const confirmReset = () => openSheet({
     kind: 'confirm', title: `Reset ${m.title}?`, danger: true, confirmLabel: 'Reset progress',
-    body: `Clears all steps, ${m.characters ? 'characters, ' : ''}notes, pins and revealed spoilers for this game on this device and all synced devices. A local recovery snapshot will be saved.`,
+    body: `Clears all steps, ${hasCharacterChoices(m) ? 'characters, ' : ''}notes, pins and revealed spoilers for this game on this device and all synced devices. A local recovery snapshot will be saved.`,
     onConfirm: async () => {
       try { await resetGame(m.id); }
       catch { showToast('Reset failed. Check storage and retry.'); return; }

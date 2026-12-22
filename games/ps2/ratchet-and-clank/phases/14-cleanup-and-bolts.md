@@ -106,5 +106,5 @@ The Persuader doesn't discount it. Bolts earned now are worth half what they wil
 1. Farm the Kerwan underpass as in [the hover-car farm](step:14-cleanup-and-bolts-farm), using your own timed rate to plan the session.
 2. With **150,000** bolts, fly to Rilgar, take the taxi **downtown**, and buy the [RYNO](db:weapons/item-23) from the dealer there.
 
-Done when: the RYNO is in your weapons, (if you leave it for Challenge Mode, tap **Skip** instead of ticking).
+Done when: the RYNO is in your weapons. If you leave it for Challenge Mode, tap **Skip** instead of ticking.
 :::

@@ -18,40 +18,40 @@ An upgraded weapon usually holds more ammo or fires something stronger; the Heav
 
 ## Choosing what to buy
 
-Two weapons come with you from the start. One is found. The rest are sold, by **Megacorp vendors** on each planet and by the **Help Matron** on Barlow. Prices are the game's own, read from your disc:
+Two weapons come with you from the start. One is found. The rest are sold, by **Megacorp vendors** on each planet and by the **Help Matron** on Barlow. Prices are the game's own, read from your disc; each weapon's card in the [weapons list](db:weapons) has its ammo, upgrades and mods:
 
 | Weapon | Where | Price | Ammo: bolts per shot, most held |
 |---|---|---|---|
-| Lancer | Start (Aranos) | given | 1, 200 |
-| Gravity Bomb | Start (Aranos) | given | 50, 8 |
-| Chopper | Oozla | 5,000 | 4, 35 |
-| Blitz Gun | Oozla | 15,000 | 5, 40 |
-| Pulse Rifle | Endako | 20,000 | 50, 8 |
-| Miniturret Glove | Endako | 25,000 | 15, 20 |
-| Seeker Gun | Barlow | 5,000 | 20, 25 |
-| Bomb Glove | Barlow, Help Matron | 1,000 | 5, 40 |
-| Visibomb Gun | Barlow, Help Matron | 15,000 | 100, 20 |
-| Decoy Glove | Barlow, Help Matron | 5,000 | 10, 20 |
-| Tesla Claw | Barlow, Help Matron | 8,000 | 1, 300 |
-| Walloper | Barlow, Help Matron | 8,000 | none needed |
-| RYNO II | Barlow, Help Matron; every vendor in Challenge Mode | 1,000,000 | 50, 100 |
-| Synthenoid | Notak | 65,000 | 100, 12 |
-| Lava Gun | Tabora | 25,000 | 1, 200 |
-| Bouncer | Tabora | 100,000 | 50, 25 |
-| Minirocket Tube | Dobbo | 50,000 | 50, 25 |
-| Spiderbot Glove | Joba | 15,000 | 50, 8 |
-| Plasma Coil | Joba | 150,000 | 50, 15 |
-| Hoverbomb Gun | Todano | 120,000 | 50, 10 |
-| Sheepinator | Found on Todano | free | none needed |
-| Shield Charger | Aranos (return) | 100,000 | 100, 5 |
-| Zodiac | Aranos (return) | 1,500,000 | 10,000, 4 |
-| Clank Zapper | Challenge Mode only | 1,000,000 | 100, 30 |
+| [Lancer](db:weapons/item-30-lancer) | Start (Aranos) | given | 1, 200 |
+| [Gravity Bomb](db:weapons/item-42-gravity-bomb) | Start (Aranos) | given | 50, 8 |
+| [Chopper](db:weapons/item-22-chopper) | Oozla | 5,000 | 4, 35 |
+| [Blitz Gun](db:weapons/item-26-blitz-gun) | Oozla | 15,000 | 5, 40 |
+| [Pulse Rifle](db:weapons/item-23-pulse-rifle) | Endako | 20,000 | 50, 8 |
+| [Miniturret Glove](db:weapons/item-41-miniturret-glove) | Endako | 25,000 | 15, 20 |
+| [Seeker Gun](db:weapons/item-24-seeker-gun) | Barlow | 5,000 | 20, 25 |
+| [Bomb Glove](db:weapons/item-12-bomb-glove) | Barlow, Help Matron | 1,000 | 5, 40 |
+| [Visibomb Gun](db:weapons/item-14-visibomb-gun) | Barlow, Help Matron | 15,000 | 100, 20 |
+| [Decoy Glove](db:weapons/item-17-decoy-glove) | Barlow, Help Matron | 5,000 | 10, 20 |
+| [Tesla Claw](db:weapons/item-18-tesla-claw) | Barlow, Help Matron | 8,000 | 1, 300 |
+| [Walloper](db:weapons/item-53-walloper) | Barlow, Help Matron | 8,000 | none needed |
+| [RYNO II](db:weapons/item-44-ryno-ii) | Barlow, Help Matron; every vendor in Challenge Mode | 1,000,000 | 50, 100 |
+| [Synthenoid](db:weapons/item-31-synthenoid) | Notak | 65,000 | 100, 12 |
+| [Lava Gun](db:weapons/item-29-lava-gun) | Tabora | 25,000 | 1, 200 |
+| [Bouncer](db:weapons/item-37-bouncer) | Tabora | 100,000 | 50, 25 |
+| [Minirocket Tube](db:weapons/item-27-minirocket-tube) | Dobbo | 50,000 | 50, 25 |
+| [Spiderbot Glove](db:weapons/item-32-spiderbot-glove) | Joba | 15,000 | 50, 8 |
+| [Plasma Coil](db:weapons/item-28-plasma-coil) | Joba | 150,000 | 50, 15 |
+| [Hoverbomb Gun](db:weapons/item-25-hoverbomb-gun) | Todano | 120,000 | 50, 10 |
+| [Sheepinator](db:weapons/item-16-sheepinator) | Found on Todano | free | none needed |
+| [Shield Charger](db:weapons/item-45-shield-charger) | Aranos (return) | 100,000 | 100, 5 |
+| [Zodiac](db:weapons/item-43-zodiac) | Aranos (return) | 1,500,000 | 10,000, 4 |
+| [Clank Zapper](db:weapons/item-9-clank-zapper) | Challenge Mode only | 1,000,000 | 100, 30 |
 
 Everything together costs 4,232,000 bolts. The RYNO II, Zodiac and Clank Zapper are 3,500,000 of that; the rest is 732,000. Buying each weapon has its own achievement, and every weapon counts towards Weapon Envy, so sooner or later you buy them all. The only question is when.
 
 What to buy first:
 
-1. **Keep bolts for the story's own costs.** Some story steps cost bolts: the Tractor Beam (1,000), the Thermanator (1,000 to 1,500; sources differ), Notak's transmission (6,000), Dobbo's computer (10,000), the Levitator (20,000), the Qwark figure (20,000), Smolg's transmission (40,000) and the Hypnomatic (10,000). The route tells you when to hold back.
+1. **Keep bolts for the story's own costs.** Some story steps cost bolts: the Tractor Beam (1,000), the Thermanator (1,000), Notak's transmission (6,000), Dobbo's computer (10,000), the Levitator (20,000), the Qwark figure (20,000), Smolg's transmission (40,000) and the Hypnomatic (10,000). The route tells you when to hold back.
 2. **Buy the cheap weapons as soon as they appear.** The Chopper and Blitz Gun on Oozla, Pulse Rifle and Miniturret Glove on Endako, the Seeker Gun and the first-game weapons on Barlow. They're your main damage early, and each one you own is another weapon levelling.
 3. **Buy the Minirocket Tube the moment you reach Dobbo.** Enemies get much tougher from Dobbo on, and the Minirocket Tube and its upgrade, the Megarocket Cannon, carry you to the end. The Bouncer (Tabora) is the other strong mid-game buy.
 4. **The rest in story order, as bolts allow:** Synthenoids, Lava Gun, Spiderbot Glove, Plasma Coil, Hoverbomb Gun, Shield Charger. The Spiderbot Glove is needed for platinum bolts on Dobbo, Todano and Boldan, so don't leave Joba without it.

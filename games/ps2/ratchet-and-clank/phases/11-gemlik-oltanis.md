@@ -78,8 +78,9 @@ Done when: the Gemlik Base gold bolt is collected.
 4. Buy nothing now. Your bolts go to Ultra Nanotech and the Tesla Claw first (phase 14). All ten gold weapons are bought in Challenge Mode, where enemies drop twice the bolts.
 5. If you're tracking the Metal Detector count, sweep the landing strip with it before leaving.
 
-Done when: you've seen the room and flown to Oltanis.
+Done when: you've seen the room.
 :::
+
 :::step{#11-gemlik-oltanis-tang kind=achievement priority=required achievement="ra-alright-wheres-my-damn-tang" est=15m at="Land on Gemlik Base again after the gold weapon room" ifSkipped="Gemlik Base can be retried on any later visit, and Challenge Mode replays it too." affects="23-challenge-batalia-hoven-tang"}
 ### Get 30 kills on Gemlik Base without weapons
 The achievement **Alright Where's My Damn Tang** wants 30 enemy kills on the base with no weapon fired, no melee hit and no death. Enemies from spawners don't count. The base has 89 that do. Your run through the base already did the prep: the shield towers and turrets you destroyed stay destroyed.

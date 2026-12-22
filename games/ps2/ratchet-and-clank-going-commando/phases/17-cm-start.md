@@ -38,7 +38,7 @@ Every Megacorp vendor now sells the **Mega** version of each weapon you own, but
 1. Buy in this order whenever you can, keeping about **50,000** for ammo and story fees: Heavy Lancer 150,000 · Multi-Star 150,000 · HK22 200,000 · Meteor Gun 200,000 · Tesla Barrier 250,000 · Heavy Bouncer 350,000 · Blitz Cannon 375,000 · Tankbot Glove 375,000 · Vaporizer 400,000 · Kilonoid 450,000 · Megaturret 550,000 · Megarocket 650,000 · Plasma Storm 750,000 · Tetrabomb 1,250,000 · Mini-Nuke 1,500,000.
 2. If a weapon isn't at its normal upgrade yet, its Mega isn't offered: use it until it upgrades.
 3. The five first-game weapons have Megas too (289,000 together), bought on Barlow in the next phase. The Sheepinator has none.
-4. Other big buys this run: **RYNO II** 1,000,000 (next phase), **Zodiac** 1,500,000, **Clank Zapper** 1,000,000, **Carbonox** armour 1,000,000, and holding 2,000,000 at once. Together with the Megas that's about 12,400,000 bolts; the bolt farms on Tabora, Joba and Grelbin cover most of it.
+4. Other big buys this run: **RYNO II** 1,000,000 (next phase), **Zodiac** 1,500,000, **Clank Zapper** 1,000,000, **Electrosteel** armour 250,000 and **Carbonox** 1,000,000, plus holding 2,000,000 at once. With the Megas that's about 14,600,000 ([the full list](hb:07-challenge-mode-and-bolts#big-bolt-sources)). Tabora's crystals, Joba's arena and Grelbin's moonstones pay about 6,000,000 of it; the multiplier and the other prizes cover the rest.
 5. Use the Mega you're levelling in every fight: Ultra comes from that weapon's own kills.
 
 Done when: you've bought any Megas from the list you can afford at the first vendor you reach.
@@ -61,9 +61,27 @@ Done when: you land on Oozla.
 1. Buy any Megas you can afford at the vendor by the landing.
 2. Cross the swamp to the store and beat the **Swamp Monster** again.
 3. Take the **Dynamo** by the store and pay the **1,000** bolts for the **Tractor Beam**.
-4. Get the Maktar coordinates from Fizzwidget in the store and fly there.
+4. Get the Maktar coordinates from Fizzwidget in the store. Stay on Oozla for [Space-ish Wars](step:17-cm-start-space-ish-wars) before you fly on.
 
-Done when: you're on your way to Maktar with the Tractor Beam and Dynamo.
+Done when: you have the Tractor Beam, the Dynamo and the Maktar coordinates.
+:::
+
+:::step{#17-cm-start-space-ish-wars kind=achievement priority=required est=25m at="On Oozla, before you leave" achievement="ra-the-devil-is-my-shepherd,ra-mr-russell-would-be-proud" learn="hb:06-arenas-races-space#minigames" verify="Where it's started is read from the game's code; its controls, and whether the achievements check anything beyond being on Oozla, aren't recorded. To be confirmed while playing"}
+### Win Space-ish Wars ten times in a row
+Space-ish Wars is started from the pause menu, and only in Challenge Mode, so it's open from now on.
+
+**Space-ish Wars** is a small two-ship duel. From the game's code: two ships on a screen that wraps at the edges, a sun in the middle that pulls ships toward it, and shots that fly until they reach the sun or time out.
+
+Two achievements:
+- **Win 10 games in a row.** A loss starts the count again.
+- **Get rid of the enemy by pushing it into the sun, firing nothing.** Any shot from you voids this one.
+
+1. Stand anywhere on **Oozla**. The game starts where you are, and the achievements want Oozla.
+2. Pause, open **Special**, then **Random Stuff**, and pick **Space-ish Wars**.
+3. Play a few warm-up games to learn the controls and how hard the sun pulls before you count wins.
+4. Do the no-shot win in a separate game from the streak, so a failed attempt doesn't break the ten.
+
+Done when: both achievements are earned.
 :::
 
 ::area[Maktar Resort]{ends="you fly to Endako"}
@@ -76,17 +94,18 @@ Done when: you're on your way to Maktar with the Tractor Beam and Dynamo.
 Done when: you own the Electrolyzer and have the Barlow coordinates.
 :::
 
-:::step{#17-cm-start-arena-list kind=grind priority=recommended est=15m at="In the arena" grants="Each Maktar challenge's first prize again, and access to the two Challenge Mode challenges" ifSkipped="Without the earlier wins the two Challenge Mode challenges may not be offered" verify="Whether the two Challenge Mode challenges are offered at once or only after the earlier ones are won again this run isn't recorded. To be confirmed while playing" learn="hb:06-arenas-races-space#arena-challenges"}
-### Win the arena list again up to the new challenges
-1. Open the arena's challenge list and look for **Timed Avoidance: Dodge Chainblade for 2 Minutes** and **Wrench Expert**. If both are there, skip to the next step.
-2. If not, win the challenges in list order, as in the story, until both appear. Each pays its first prize again this run.
+:::step{#17-cm-start-arena-list kind=grind priority=optional est=15m at="In the arena" grants="Each Maktar challenge's first prize again, at ten times the story's" ifSkipped="Fewer bolts this run. The two Challenge Mode challenges don't need these wins" learn="hb:06-arenas-races-space#arena-challenges"}
+### Optional: Win the Maktar list again for its prizes
+The two Challenge Mode challenges don't need this. **Dodge Chainblade for 2 Minutes** opens as soon as you've won Battle for the Electrolyzer this run, and **Wrench Expert** opens once you've won Dodge Chainblade.
 
-Done when: both Challenge Mode challenges are in the list.
+Each challenge opens when one particular earlier challenge is won, so work down the list in order. First wins this run pay: Hazard (Watch Your Step) **15,000**, Chainblade **40,000**, Kill 30 in 30 **15,000**, B2 Brawler **50,000**, Kill 60 in 60 **20,000**, Mega Challenge **30,000**, 300 Heavy Lancer shots **15,000**, 8 Mini-Nuke shots **20,000**, Tag Team **60,000**, Endurance **20,000**, Ultimate **70,000**. A repeat win pays less each time.
+
+Done when: every Maktar challenge you want shows as won this run.
 :::
 
 ::::step{#17-cm-start-dodge-chainblade kind=achievement priority=required est=10m at="In the arena" collects="arena-maktar-dodge-chainblade-for-two-minutes" achievement="ra-chained-together" learn="hb:06-arenas-races-space#arena-challenges"}
 ### Dodge Chainblade for two minutes
-A Challenge Mode challenge: survive two minutes against **Chainblade** without being hit. The first win pays a large prize.
+A Challenge Mode challenge: survive two minutes against **Chainblade** without being hit. It opens once you've won Battle for the Electrolyzer this run, and the first win pays **60,000**.
 
 Prep: **Charge Boots** equipped (you kept them), full health. If you're hit, the attempt fails: retry from the list.
 
@@ -107,7 +126,7 @@ Done when: the two minutes run out without a hit and the challenge shows as won.
 
 ::::step{#17-cm-start-wrench-expert kind=achievement priority=required est=15m at="In the arena" collects="arena-maktar-wrench-expert-challenge" achievement="ra-this-match-is-fixed" ifSkipped="Your wrench gets two more upgrades this run (Tabora and Aranos); you can come back to Maktar for it from phase 22." learn="hb:02-basics#movement-and-the-wrench,hb:06-arenas-races-space#arena-challenges"}
 ### Win Wrench Expert without being hit
-Nine rounds with the **wrench only**, and one hit fails it. Your wrench is already stronger than at the end of the story.
+Nine rounds with the **wrench only**, and one hit fails it. It opens once you've won Dodge Chainblade, and the first win pays **90,000**. Your wrench is already stronger than at the end of the story.
 
 Prep: wrench in hand, nothing else used. If it's too hard now, leave it: [the retry in phase 22](step:22-cm-aranos-smolg-wrench-expert-retry) comes after two more wrench upgrades.
 

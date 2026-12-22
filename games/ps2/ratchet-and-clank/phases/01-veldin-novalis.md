@@ -77,6 +77,7 @@ This achievement asks you to get the new ship without crossing the bridge and wi
 
 - **Before you start:** full health, Pyrocitor and Bomb Glove stocked from the vendor. No gadget is needed.
 - **Retry:** dying or falling returns you to the last checkpoint and costs nothing. Seeing the bombing cutscene is the only way to lose it.
+- **Safety copy:** before you take the lift down, save by hand to a second slot (**Start** → **Options** → **Save**), then save to your main slot again so the autosaves keep going there. If the bombing cutscene plays, quit to the title screen, load the second slot, save to your main slot and try again ([saving](hb:02-basics#dying-checkpoints-and-autosave)).
 - **Counts only when:** the chairman's cutscene plays after you kill his three guards. Freeing him some other way doesn't count.
 
 :::threats

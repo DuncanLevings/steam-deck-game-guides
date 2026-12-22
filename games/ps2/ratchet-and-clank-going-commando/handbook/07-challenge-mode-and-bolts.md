@@ -32,12 +32,12 @@ Everything below is read from the game's code on your disc.
 
 **Changed:**
 
-- **Mega weapons are on sale.** Every weapon you own is listed at the vendors, and the Mega upgrade appears once a weapon has its XP upgrade ([Mega and Ultra](hb:03-weapons#mega-and-ultra-upgrades)). The **Clank Zapper** is sold, and the RYNO II and the first-game weapons' Megas are at every Megacorp vendor. Some extra Megacorp vendors appear.
+- **Mega weapons are on sale.** Every weapon you own is listed at the vendors, and the Mega upgrade appears once a weapon has its XP upgrade ([Mega and Ultra](hb:03-weapons#mega-and-ultra-upgrades)). The **Clank Zapper** is sold at every Megacorp weapon vendor, and the RYNO II and the first-game weapons' Megas are at every Megacorp vendor. Some extra Megacorp vendors appear.
 - **Every Mod Shop sells every mod.**
 - **Armour vendors list every suit**, and there's an extra armour vendor on Oozla.
 - **Bolt drops are doubled**, and the **bolt multiplier** applies ([The bolt multiplier](#the-bolt-multiplier)).
 - **Ammo pickups give twice as much.** Nanotech pickups heal **4** (purple ones 16) instead of 1 (4).
-- **Feltzin's space prizes are ten times** the story's, and Grelbin's mystic pays **30,000** a moonstone instead of 3,000.
+- **Prizes are ten times** the story's for arena challenges, hoverbike races and space challenges. Tabora's mystic pays **10,000** a crystal instead of 1,000, and Grelbin's **30,000** a moonstone instead of 3,000.
 - **Four new arena challenges**, two on Maktar and two on Joba, worth 60,000 to 100,000 each.
 - **A stronger wrench:** you start above the OmniWrench 12000, and the Tabora and Aranos wrench events upgrade it twice more.
 - Cutscenes can be skipped, and every movie is unlocked in the Extras.
@@ -82,13 +82,13 @@ Challenge Mode's shopping list comes to about **14,600,000 bolts**:
 | Electrosteel and Carbonox armour | 1,250,000 |
 | **Screw the Rules, I Have Money!**: 2,000,000 carried at once | 2,000,000 |
 
-All of it uses the game's own systems; this guide uses no glitches or cheats. The sources, biggest first:
+All of it uses the game's own systems; this guide uses no glitches or cheats. The sources:
 
-1. **Grelbin's moonstones: about 3,000,000.** 101 moonstones at 30,000 each, sold to the mystic. Do this before the 2,000,000-carried achievement and the Carbonox ([Crystals and moonstones](hb:05-collectibles#crystals-and-moonstones)).
+1. **Grelbin's moonstones: about 2,280,000.** 101 moonstones; the mystic takes 25 for the rock and his Hypnomatic part and buys the other 76 at 30,000 each. Do this before the 2,000,000-carried achievement and the Carbonox ([Crystals and moonstones](hb:05-collectibles#crystals-and-moonstones)).
 2. **Multiplier play: steady income everywhere.** Doubled drops times a long streak. Strong weapons make long streaks easy, so buy the Megas you use most first.
-3. **Tabora's crystals: about 1,000,000.** 100 crystals at 10,000 each in Challenge Mode, according to a walkthrough. The game's code wasn't read for this, so check the first crystal's payout.
-4. **Arena challenges.** The four Challenge Mode challenges pay 350,000 together, and every story challenge pays again because the arenas reset. A walkthrough says the Impossible Challenge pays 2,000,000 in Challenge Mode instead of 200,000. The game's code wasn't read for that either; check the payout when you win it.
-5. **Space combat.** Feltzin's prizes are ten times the story's. Gorn paid 25,000 and 35,000 for two of its challenges in the story. The Nuclear Detonation Device makes these fights short.
+3. **Tabora's crystals: about 900,000.** 100 crystals; ten repair the ship and the mystic buys the other 90 at 10,000 each, paid when you hand them over.
+4. **Arena challenges: about 3,300,000 in all.** The four Challenge Mode challenges pay 350,000 together, and every story challenge pays again because the arenas reset, at about ten times its story prize: 15,000 to 90,000 on Maktar, 50,000 to 125,000 on Joba, and 2,000,000 for the Impossible Challenge instead of 200,000.
+5. **Space combat.** First wins pay ten times the story's: Feltzin 55,000 to 80,000, Hrugis 90,000 to 110,000, and Gorn 250,000 (bandits), 300,000 (ghost ship) and 350,000 (race). The Nuclear Detonation Device makes these fights short.
 6. **Crates with the Box Breaker.** A walkthrough says breakables give more bolts in Challenge Mode. The Box Breaker and Armor Magnetizer, both kept, make sweeping them quick.
 
-**Order of spending** (the route follows it): cheap Megas and the weapons you'll use, then the RYNO II (it makes the rest of the run much easier), then the other Megas, Zodiac and Clank Zapper as bolts allow. After the moonstones, hold 2,000,000 at once for the achievement, then buy Electrosteel and Carbonox, in that order, and the last Megas.
+**Order of spending** (the route follows it): cheap Megas and the weapons you'll use, then the RYNO II (it makes the rest of the run much easier), then the other Megas, Zodiac and Clank Zapper as bolts allow. Electrosteel comes on Dobbo, once the cheaper suits are on. After the moonstones, hold 2,000,000 at once for the achievement, then buy Carbonox and the last Megas.

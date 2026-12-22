@@ -287,3 +287,10 @@ export function filterProgressTasks(tasks: StepMeta[], prog: GameProgress, filte
     }
   });
 }
+
+/** Whether the player picks anything per character (builds, options, choices). A game that only repeats its route
+ *  as passes keeps one character, so the Build tab, character chip and character list stay hidden. */
+export function hasCharacterChoices(m: GameManifest): boolean {
+  const c = m.characters;
+  return !!c && !!(c.builds?.length || c.options?.length || c.choices?.length);
+}

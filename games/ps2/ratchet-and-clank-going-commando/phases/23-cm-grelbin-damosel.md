@@ -2,11 +2,11 @@
 id: 23-cm-grelbin-damosel
 title: "Challenge Mode · Grelbin and Damosel"
 spoilerTitle: "Challenge Mode, part 7"
-summary: "Sell all 101 moonstones at 30,000 each, buy Carbonox, and hold 2,000,000 bolts at once."
+summary: "Sell Grelbin's moonstones at 30,000 each, buy Carbonox, and hold 2,000,000 bolts at once."
 est: 90m
 ---
 
-Grelbin's moonstones sell for 30,000 each this run, about 3,000,000 in all: enough to hold 2,000,000 at once and buy the Carbonox armour.
+Grelbin's moonstones sell for 30,000 each this run, about 2,280,000 in all: with the bolts you carry in, enough to hold 2,000,000 at once and buy the Carbonox armour.
 
 ::area[Grelbin]{ends="you fly to Damosel"}
 
@@ -20,15 +20,16 @@ Grelbin's moonstones sell for 30,000 each this run, about 3,000,000 in all: enou
 Done when: the rock is gone and you've reached the armour vendor.
 :::
 
-:::step{#23-cm-grelbin-damosel-moonstones kind=grind priority=required est=30m at="On the ice plains" grants="About 3,000,000 bolts (30,000 for each moonstone sold this run)" learn="hb:05-collectibles#crystals-and-moonstones,hb:07-challenge-mode-and-bolts#big-bolt-sources" verify="Whether the 9 moonstones given for the rock also pay isn't recorded. To be confirmed while playing"}
+:::step{#23-cm-grelbin-damosel-moonstones kind=grind priority=required est=30m at="On the ice plains" grants="About 2,280,000 bolts (30,000 for each of the 76 moonstones sold this run)" learn="hb:05-collectibles#crystals-and-moonstones,hb:07-challenge-mode-and-bolts#big-bolt-sources"}
 ### Collect and sell the moonstones
 Don't buy Megas or anything else from here until you've [held 2,000,000](step:23-cm-grelbin-damosel-two-million).
 
 1. The frozen waterfall in the upper left is now solid: climb it to the second moonstone field.
 2. Sweep both fields. Open the **Mapper** (map, R3) to see the ones left.
 3. **Sea Leviathans** rise near patches of ice with at least four Yetis; a hit takes about 20 health and breaks the multiplier, so kill them from range with the RYNO II or the Heavy Bouncer. They drop moonstones too.
-4. Sell every moonstone to the mystic. He also hands you the second **Hypnomatic part**.
-5. Any moonstones you can't reach now are finished on the [second Grelbin visit](step:23-cm-grelbin-damosel-moonstones-rest).
+4. Give the mystic **16** for his **Hypnomatic part** first, as in the story; he only buys moonstones after that. The 9 for the rock and the 16 for the part pay nothing.
+5. Sell him every other moonstone.
+6. Any moonstones you can't reach now are finished on the [second Grelbin visit](step:23-cm-grelbin-damosel-moonstones-rest).
 
 Done when: the Mapper shows no moonstones left you can reach, and you carry none unsold.
 :::
@@ -65,7 +66,7 @@ Done when: you land on Damosel.
 1. Ride the midtown rail to the third **Hypnomatic part**.
 2. Beat the **Mother Ship** in Giant Clank again.
 3. Go into town to the bank (vendor and checkpoint) and on to the professor. Pay **10,000** for the **Hypnomatic**.
-4. The Protopets in town give a lot of weapon XP: finish them with Megas that still need it.
+4. The town's Protopets come in floods: finish them with Megas that still need XP.
 
 Done when: you own the Hypnomatic.
 :::

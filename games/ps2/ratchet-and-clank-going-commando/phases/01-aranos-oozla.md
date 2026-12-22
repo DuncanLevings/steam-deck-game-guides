@@ -12,7 +12,7 @@ Fight through the flying lab on Aranos, then clear Oozla's swamp path, boss and 
 
 :::step{#01-aranos-oozla-cold-opening kind=story priority=required est=10m at="The whole lab" achievement="ra-cold-opening" learn="hb:02-basics#controls-on-the-steam-deck"}
 ### Fight through the flying lab
-You start with the **Lancer** (rapid fire, Circle) and the **Gravity Bomb** (thrown grenade). The [Lancer, Gravity Bomb and every other weapon level up with kills](hb:03-weapons#how-weapons-level-up), so use both often from the start.
+You start with the [Lancer](db:weapons/item-30-lancer) (rapid fire, Circle) and the [Gravity Bomb](db:weapons/item-42-gravity-bomb) (thrown grenade). The [Lancer, Gravity Bomb and every other weapon level up with kills](hb:03-weapons#how-weapons-level-up), so use both often from the start.
 
 1. Follow the corridor and step on the floor switch: it's an elevator.
 2. Shoot the **security robots** with the Lancer, about three shots each. Shoot the red flamethrower ones from range; don't wrench them.
@@ -87,8 +87,8 @@ Done when: Maktar Resort is on the ship's map and you're back at the landing pad
 
 :::step{#01-aranos-oozla-buy-weapons kind=prep priority=required est=3m at="At the landing pad vendor" achievement="ra-cut-em-some-slack,ra-cleaning-spray" learn="hb:03-weapons#choosing-what-to-buy"}
 ### Buy the Chopper, and the Blitz Gun when you can
-1. At the vendor by the ship, buy the **Chopper** for **5,000**: a returning blade that chews through groups.
-2. If you have **15,000** more, buy the **Blitz Gun** too: a blast that hits hardest up close, the strongest gun you'll have for a while.
+1. At the vendor by the ship, buy the [Chopper](db:weapons/item-22-chopper) for **5,000**: a returning blade that chews through groups.
+2. If you have **15,000** more, buy the [Blitz Gun](db:weapons/item-26-blitz-gun) too: a blast that hits hardest up close, the strongest gun you'll have for a while.
 3. If you can't afford the Blitz Gun now, keep **1,000** for the Tractor Beam in the ruins and buy the Blitz Gun at the Maktar vendor, where it's also sold.
 
 Done when: you own the Chopper, and either own the Blitz Gun or have noted to buy it on Maktar.
@@ -124,21 +124,6 @@ The bolt sits on a high ledge across this area, in sight from where you bought t
 
 Done when: platinum bolt 1 is collected.
 :::
-
-::::step{#01-aranos-oozla-space-ish-wars kind=achievement priority=required est=25m at="Before you leave Oozla" achievement="ra-the-devil-is-my-shepherd,ra-mr-russell-would-be-proud" learn="hb:06-arenas-races-space#minigames" verify="No walkthrough covers this minigame. The achievement set places it on Oozla and the game's code starts it from a five-entry extras menu, but where on Oozla you open it, and its controls, weren't found. To be confirmed while playing"}
-### Win Space-ish Wars ten times in a row
-**Space-ish Wars** is a small two-ship duel. From the game's code: two ships on a screen that wraps at the edges, a sun in the middle that pulls ships toward it, and shots that fly until they reach the sun or time out.
-
-Two achievements:
-- **Win 10 games in a row.** A loss starts the count again.
-- **Get rid of the enemy by pushing it into the sun, firing nothing.** Any shot from you voids this one.
-
-1. Look for a screen or console that starts it: check the Megacorp store's rooms, the landing pad area and the ruins.
-2. Play a few warm-up games to learn the controls and how hard the sun pulls before you count wins.
-3. Do the no-shot win in a separate game from the streak, so a failed attempt doesn't break the ten.
-
-Done when: both achievements are earned. If you can't find the game, skip this step for now: nothing else depends on it.
-::::
 
 :::step{#01-aranos-oozla-leave kind=story priority=required est=2m at="At the ship"}
 ### Fly to the Maktar Resort

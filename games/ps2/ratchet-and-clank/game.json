@@ -5,7 +5,7 @@
   "series": "ratchet-and-clank",
   "platform": "ps2",
   "edition": "NTSC-U v1.00 (SCUS-97199), OpenRAC native port",
-  "status": "in-progress",
+  "status": "complete",
   "writtenThrough": "26-challenge-dreks-fleet",
   "goal": "full-100",
   "device": {
@@ -16,7 +16,7 @@
   "cover": "media/cover.jpg",
   "difficulty": {
     "setting": "Story run, then Challenge Mode",
-    "notes": "No difficulty menu. Max means finishing 100% through Challenge Mode, the post-game replay with tougher enemies (owner, 2026-12-21). Exact Challenge Mode changes to be researched."
+    "notes": "No difficulty menu. Max means finishing 100% through Challenge Mode, the post-game replay (owner, 2026-12-21). The game's code shows Challenge Mode doubles enemy bolt drops but doesn't make enemies tougher (research/difficulty.md C-CM-3)."
   },
   "theme": {
     "family": "ratchet-and-clank"

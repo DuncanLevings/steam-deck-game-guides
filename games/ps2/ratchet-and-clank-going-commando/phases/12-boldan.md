@@ -3,7 +3,7 @@ id: 12-boldan
 title: "Boldan"
 spoilerTitle: "Planet 14"
 summary: "Ride the power cables unhurt, collect Boldan's bolts and boost, and visit the Insomniac Museum in the 3 o'clock hour."
-est: 70m
+est: 80m
 ---
 
 Ride the power cables without a hit, then work through the city for two platinum bolts and the clock-gated Nanotech Boost. The Insomniac Museum opens only between 3:00 and 3:59 in the morning, so its step can wait for a later Boldan visit at that hour.

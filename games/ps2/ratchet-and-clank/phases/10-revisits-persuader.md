@@ -124,7 +124,7 @@ Done when: the Take Aim skill point shows.
 
 :::step{#10-revisits-persuader-novalis-gold-bolt-3 kind=collect priority=required est=8m at="The river under the broken house" collects="gold-bolt-novalis-3" achievement="ra-tobruk-crater"}
 ### Swim against the current for Novalis gold bolt 3
-1. From the landing, drop to the ground with the robots and bees and go on to the old house beside the broken bridge.
+1. From the landing, drop to the ground with the robots and bees and go on to the broken old house on the riverbank.
 2. Jump into the river and dive. Swim towards and under the house, holding **R1** to push against the current with the Hydro-Pack.
 3. Surface in the hidden cave. In the big room at the end, climb up the right-hand side to the **gold bolt** on top.
 

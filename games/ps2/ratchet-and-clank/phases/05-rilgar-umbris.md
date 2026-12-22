@@ -2,7 +2,7 @@
 id: 05-rilgar-umbris
 title: "Rilgar and Umbris"
 spoilerTitle: "Planets 7 and 8"
-summary: "Win the Rilgar race for the Zoomerator, do the race skill points while you are there, then clear Umbris and the Snagglebeast."
+summary: "Win the Rilgar race for the Zoomerator, do the race skill points while you are there, then clear Umbris and its boss."
 est: 90m
 ---
 

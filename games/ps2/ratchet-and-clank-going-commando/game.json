@@ -5,8 +5,8 @@
   "series": "ratchet-and-clank",
   "platform": "ps2",
   "edition": "NTSC-U v2.00 (Greatest Hits, SCUS-97268)",
-  "status": "in-progress",
-  "writtenThrough": "00-setup",
+  "status": "complete",
+  "writtenThrough": "32-ngpp-yeedil",
   "goal": "full-100",
   "device": {
     "runsVia": "OpenRAC (native port)",
@@ -88,6 +88,14 @@
       {
         "id": "run-6",
         "label": "Run 6"
+      },
+      {
+        "id": "run-7",
+        "label": "Run 7"
+      },
+      {
+        "id": "run-8",
+        "label": "Run 8"
       }
     ],
     "builds": []
@@ -136,5 +144,26 @@
     "06-arenas-races-space",
     "07-challenge-mode-and-bolts",
     "08-ng-plus-plus"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": ["price", "where"],
+      "searchFields": ["name", "where", "xpUpgrade", "mega", "ultra"],
+      "fields": [
+        { "key": "where", "label": "Where", "kind": "text" },
+        { "key": "price", "label": "Price (bolts)", "kind": "number" },
+        { "key": "ammoPrice", "label": "Ammo, bolts per round", "kind": "text" },
+        { "key": "maxAmmo", "label": "Most ammo held (each version in turn)", "kind": "text" },
+        { "key": "xpUpgrade", "label": "Upgrade by XP", "kind": "text" },
+        { "key": "mega", "label": "Mega version (Challenge Mode)", "kind": "text" },
+        { "key": "megaPrice", "label": "Mega price (bolts)", "kind": "number" },
+        { "key": "ultra", "label": "Ultra version", "kind": "text" },
+        { "key": "mods", "label": "Mods: platinum bolts, story Mod Shop", "kind": "list" },
+        { "key": "modCost", "label": "All mods (platinum bolts)", "kind": "number" }
+      ]
+    }
   ]
 }

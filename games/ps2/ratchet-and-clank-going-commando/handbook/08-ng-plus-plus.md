@@ -18,7 +18,7 @@ The game counts its Challenge Modes, and NG++ scales from that count. Run 1 was 
 | 5 | x9 | x2.125 | x2.5 | x6 | 3 | Volatile |
 | 6 | x9.75 | x2.5 | x2.75 | x9 | 3 | Bounty |
 | 7 | x10.25 | x2.875 | x3 | x9 | 3 | Swarm |
-| 8 on | x10.5 | +0.375 a run, up to x4 | x3 | x9 | 3 | Elite guard, then in turn |
+| 8 on | x10.5 | x3.25, then +0.375 a run up to x4 | x3 | x9 | 3 | Elite guard, then in turn |
 
 - **The final boss** has half as much health again on top of the boss figure.
 - **Modifiers**, one per run, named on screen when the first planet loads:
@@ -28,10 +28,10 @@ The game counts its Challenge Modes, and NG++ scales from that count. Run 1 was 
   - **Bounty:** enemies hit 1.2 times as hard and drop 1.25 times the bolts.
 - **Elites** appear from run 4: some of the copies, drawn in black, with 2.5 times the health, 3 times the bolts and twice the weapon XP. They start at 15% of the copies and rise 5% a run to 35% (doubled under Elite guard). In the Maktar and Joba arenas every fourth enemy is an elite from run 3.
 - **Space missions** get extra waves of ships and elite ships from run 3.
-- **Bolts:** every drop is multiplied by the run's figure, and part of it comes as shiny white **platinum coins** (worth 5 ordinary bolts) and black **obsidian coins** (worth 25). These are just money. They are not the game's collectible platinum bolts that pay for weapon mods. A longer kill streak gives more of them. Arena prizes, races, crystals and moonstones pay the run's figure too. Shops that charge bolts ask more, by half the run's rise. Weapon vendors keep their prices.
+- **Bolts:** every drop is multiplied by the run's figure, and part of it comes as shiny white **platinum coins** (worth 5 ordinary bolts) and black **obsidian coins** (worth 25). These are just money. They are not the game's collectible platinum bolts that pay for weapon mods. A longer kill streak gives more of them. Arena prizes, races, crystals and moonstones pay the run's figure too. Characters who sell for bolts (the Tractor Beam, Thermanator, Levitator and Hypnomatic sellers, the transmissions and Dobbo's computer) ask more: x1.25 in run 3, x1.75, x2.5, then x3.5 from run 6. Weapon vendors keep their prices.
 - **Weapon XP per kill rises** (x1.5 in run 3, x2.5, x3.5, then x4.5 from run 6), so a tier takes about as long to level as the first ones did.
 - **The RYNO II ignores the extra health** on ordinary enemies: whatever it killed in one shot, it still does. Tough enemies and bosses still hold out longer against it.
-- **Everything else NG++ does is on from the start.** The Tesla Claw hits ten times a second. The Zodiac hurts bosses. Decoys have 2.5 times the health. Clank's sections can be made gentler (a setting).
+- **Changes that apply in every run:** the Tesla Claw hits ten times a second, the Zodiac hurts bosses, decoys have 2.5 times the health, and Clank's sections can be made gentler (a setting).
 
 ## Weapon, armour and ship tiers
 
@@ -49,11 +49,11 @@ The game counts its Challenge Modes, and NG++ scales from that count. Run 1 was 
 | Omega | XP | 24,000 | x7 | x2 |
 
 - **Prices** start from the weapon's Mega price, at least 150,000, rounded. Lancer and Chopper: 225,000, 375,000, 600,000 and 900,000. Gravity Bomb: 2,250,000, 3,750,000, 6,000,000 and 9,000,000. The Clank Zapper and Sheepinator have no Mega and price from 1,500,000, the same as the Gravity Bomb.
-- **XP** restarts at 0 for each tier. The first time NG++ sees a weapon at its last version it also resets that weapon's XP, so old XP never gives a tier at once. Between a levelled tier and the next bought one, the weapon needs 6,000 XP before the vendor offers it; the bar in the quick select shows the progress.
+- **XP** restarts at 0 for each tier. The first time NG++ sees a weapon at its last version it also resets that weapon's XP, so old XP never gives a tier at once. From Gamma on, a bought tier goes on sale only once the weapon has earned 6,000 XP at its current tier; the bar in the quick select shows the progress.
 - **When Alpha goes on sale:** Ultra weapons, as soon as they're Ultra. The Clank Zapper once it's the Clank Shocker. The Sheepinator once it's at its last XP version.
-- **The four first-game weapons that level** (Bomb Glove, Visibomb Gun, Tesla Claw, Walloper) get Alpha by XP (6,000), Beta by XP, then alternate as above.
+- **Bomb Glove, Visibomb Gun, Tesla Claw and Walloper** have no XP upgrade of their own, so their Alpha comes by XP (6,000), then Beta by XP, then they alternate as above.
 - **The Decoy Glove** can't earn XP (the decoy kills nothing), so every tier is bought: 225,000, 300,000, 375,000, 490,000, 600,000, 750,000, 900,000, then 1,350,000 for Omega.
-- **The Zodiac and RYNO II** have twelve steps: Heavy (XP), Mega (6,000,000), Ultra (XP), Alpha (8,000,000), Beta (XP), Gamma (10,000,000), Delta (XP), Epsilon (16,000,000), Zeta (XP), Eta (25,000,000), Omega (XP), and last **Ultima** (40,000,000). Their XP steps run from 37,500 to 150,000, and the RYNO II levels five times more slowly than other weapons.
+- **The Zodiac and RYNO II** have twelve steps: Heavy (XP), Mega (6,000,000), Ultra (XP), Alpha (8,000,000), Beta (XP), Gamma (10,000,000), Delta (XP), Epsilon (16,000,000), Zeta (XP), Eta (25,000,000), Omega (XP), and last **Ultima** (40,000,000). Their XP steps run from 37,500 to 150,000, and both level five times more slowly than other weapons.
 - **Perks:** from Gamma, tiers do more than damage, and more again at Epsilon and Omega. The Lancer's shots bounce, the Plasma Coil and Tesla Claw chain further, the RYNO II's rockets split, decoys and sheep explode. The Lava Gun becomes the Ice Gun, or keeps a fire path (a setting). Twenty kills in a row with one tiered weapon give ten seconds of overdrive.
 
 **Armour tiers.** Once you wear Carbonox, the armour vendor sells eight more tiers, bought in order. Each takes a share off every hit, on top of Carbonox:
@@ -98,7 +98,7 @@ All eight cost 1,760 raritanium. From Gamma every fourth hit does double. From E
 
 Then the runs are done. Finish the run you're in or stop at any save; nothing is lost either way.
 
-**How long:** the mod's author sizes each run for a tier: Delta in run 3, Zeta in run 4, Omega from run 5. So most weapons reach Omega in runs 5 and 6. The big ladders take longer: the Zodiac and RYNO II at 105,000,000 bolts each, and about 390,000,000 bolts for everything together. Expect five or six runs, more if the Zodiac and RYNO II lag behind. The guide's NG++ phases repeat for each run, and the app keeps each run's ticks separately. Enemies stop getting tougher at run 8 apart from damage, so later runs cost no more effort than run 8.
+**How long:** the mod's author sizes each run for a tier: Delta in run 3, Zeta in run 4, Omega from run 5. So most weapons reach Omega in runs 5 and 6. The big ladders take longer: the Zodiac and RYNO II at 105,000,000 bolts each, and about 390,000,000 bolts for everything together. Expect five or six runs, more if the Zodiac and RYNO II lag behind. The guide's NG++ phases repeat for each run, and the app keeps each run's ticks separately. Enemy health stops rising at run 8; only their damage keeps creeping up, to x4.
 
 **Each run, in short:**
 

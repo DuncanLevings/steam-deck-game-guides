@@ -25,7 +25,7 @@ Done when: your quick select holds only Megas that still need XP, plus the RYNO 
 :::step{#21-cm-hrugis-boldan-hrugis kind=story priority=required est=10m at="Whole visit"}
 ### Win the Hrugis fight again
 1. Destroy the six turrets before the repair pods fix them, as in the story: Todano coordinates.
-2. The other three Hrugis challenges are optional; their first prizes and raritanium pay again if the Ship Shack still needs raritanium.
+2. The other three Hrugis challenges are optional; their first wins pay ten times the story's this run (**90,000**, **100,000** and **110,000**), plus raritanium if the Ship Shack still needs it.
 
 Done when: the main Hrugis mission is won.
 :::
@@ -51,6 +51,16 @@ Done when: you have the Boldan coordinates.
 
 Done when: you're past the Mod Shop with every mod bought.
 :::
+
+::::step{#21-cm-hrugis-boldan-catch-up kind=info priority=optional est=5m at="During the Boldan visit" grants="Anything left open from run 1's Todano and Boldan visits" requires="12-boldan-museum,11-hrugis-todano-hoverbomb"}
+### Catch up anything left from run 1
+Two run-1 items could be left open. Both can be done now.
+
+1. **Hoverbomb Gun:** if you still don't own it, buy it at any vendor (120,000). Its achievement is the same purchase as in [the run-1 step](step:11-hrugis-todano-hoverbomb). Then buy its two mods (4 platinum bolts) at the Boldan Mod Shop and tick [the Endako mods step](step:18-cm-endako-barlow-mods).
+2. **Insomniac Museum:** if no run-1 Boldan visit fell between 3:00 and 3:59 in the morning, follow [the museum step](step:12-boldan-museum) now if the hour fits, or come back to Boldan from the ship at that hour later in run 2.
+
+Done when: the Hoverbomb Gun is in your weapon list and the museum step is ticked, or you've planned a Boldan visit at that hour.
+::::
 
 :::step{#21-cm-hrugis-boldan-boldan-end kind=story priority=required est=15m at="After the Mod Shop"}
 ### Finish Boldan

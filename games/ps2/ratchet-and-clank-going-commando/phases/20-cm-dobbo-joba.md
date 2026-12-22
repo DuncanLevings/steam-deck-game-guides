@@ -10,9 +10,9 @@ Fill in the armour tiers on Dobbo, then take Joba's arena apart again: its big p
 
 ::area[Dobbo]{ends="you fly to Joba"}
 
-:::step{#20-cm-dobbo-joba-armour kind=achievement priority=required est=5m at="On arrival" achievement="ra-titan-s-training-suit,ra-down-with-the-thickness,ra-a-purpose-and-a-pulse" learn="hb:04-gadgets-and-armour#armour-tiers"}
-### Own the first three armour tiers, in order
-This run every armour vendor lists every tier. Buy them strictly in order: a player who skipped a tier never got that tier's achievement.
+:::step{#20-cm-dobbo-joba-armour kind=achievement priority=required est=5m at="On arrival" achievement="ra-down-with-the-thickness,ra-a-purpose-and-a-pulse" learn="hb:04-gadgets-and-armour#armour-tiers"}
+### Own the armour tiers up to Electrosteel, in order
+This run every armour vendor lists every tier. Buy them strictly in order: each tier has its own achievement, and a player who skipped one never got it.
 
 1. Past the first crates, jump the platform to the **yellow Megacorp vendor**: it sells armour.
 2. Buy each tier you don't have yet, in this order: **Tetrafiber**, **Duraplate**, **Electrosteel** (250,000). Don't buy Carbonox yet.
@@ -48,12 +48,14 @@ Done when: you're at the Megacorp Games with the Levitator.
 Done when: you own the Gravity Boots and the Infiltrator.
 :::
 
-:::step{#20-cm-dobbo-joba-impossible kind=grind priority=recommended est=20m at="In the arena" grants="The Joba challenges' first prizes again, about 2,000,000 bolts for the Impossible Challenge, and access to the two Challenge Mode challenges" ifSkipped="You'll need about 2,000,000 bolts more from other farms, and the two Challenge Mode challenges may stay locked" verify="The 2,000,000 Challenge Mode prize for the Impossible Challenge comes from one walkthrough, and whether the two Challenge Mode challenges need the earlier ones won again isn't recorded. To be confirmed while playing" learn="hb:06-arenas-races-space#arena-challenges"}
+:::step{#20-cm-dobbo-joba-impossible kind=grind priority=recommended est=20m at="In the arena" grants="The Joba challenges' first prizes again, 2,000,000 bolts for the Impossible Challenge" ifSkipped="You'll need about 2,000,000 bolts more from other farms. The two Challenge Mode challenges don't need these wins" learn="hb:06-arenas-races-space#arena-challenges"}
 ### Win the Joba list again, up to the Impossible Challenge
-You won all of these in the story, so this is the money run. The Impossible Challenge's prize is ten times its story value this run.
+You won all of these in the story, so this is the money run. Challenge Mode pays ten times the story's prizes for a first win.
 
-1. Win the challenges in list order, as in the story: the Arachnoid, the hazard and avoidance matches, the kill counts, the Megapede fights and the wrench and Lancer ones.
-2. Then the **Impossible Challenge**: 60 rounds, Megapede at the end. Your Megas and the RYNO II make it far easier than in the story.
+Each challenge opens when one particular earlier challenge is won this run. The **Impossible Challenge** needs the Infiltrator cage match, then **Kill 90 Enemies in 90 Seconds**, then **Use Only The Wrench**. The two Challenge Mode challenges need only the Infiltrator cage match (see their steps).
+
+1. Win the challenges in list order, as in the story. First wins pay: Arachnoid **75,000**, Don't Take A Hit **50,000**, Hazard Cage Match **50,000**, Kill 90 in 90 **50,000**, Megapede Battle **125,000**, Use Only The Wrench **50,000**, Lancer all enemies in 60 seconds **100,000**, Kill Megapede in 3 Minutes **100,000**.
+2. Then the **Impossible Challenge**: 60 rounds, Megapede at the end, **2,000,000**. Your Megas and the RYNO II make it far easier than in the story.
 
 Done when: the Impossible Challenge shows as won this run.
 :::
@@ -71,7 +73,7 @@ Done when: all eight show as Mega in your weapon list.
 
 ::::step{#20-cm-dobbo-joba-megapede kind=achievement priority=required est=10m at="In the arena" collects="arena-joba-don-t-get-hit-by-megapede" achievement="ra-the-joban-centipede" learn="hb:06-arenas-races-space#arena-challenges"}
 ### Beat Megapede without being hit
-A Challenge Mode challenge: one hit and it fails. Retry from the list.
+A Challenge Mode challenge: one hit and it fails. Retry from the list. It opens once you've won the Infiltrator cage match this run, and the first win pays **100,000**.
 
 Prep: the **RYNO II** and your strongest Megas on quick select, **Charge Boots** for distance.
 
@@ -93,7 +95,7 @@ Done when: Megapede is dead with no hit taken and the challenge shows as won.
 
 ::::step{#20-cm-dobbo-joba-hundred kind=achievement priority=required est=10m at="In the cage" collects="arena-joba-kill-100-enemies-in-100-seconds" achievement="ra-the-laws-of-averages" learn="hb:06-arenas-races-space#arena-challenges"}
 ### Kill 100 enemies in 100 seconds
-A timed cage match. You fail if the time runs out first.
+A Challenge Mode cage match; it opens once you've beaten Megapede without a hit. You fail if the time runs out first. The first win pays **100,000**.
 
 Prep: full ammo in your crowd weapons (RYNO II, Heavy Bouncer, Plasma Storm or Plasma Coil, Mini-Nuke).
 

@@ -6,7 +6,7 @@ summary: "Collect the tenfold Feltzin prizes and Tabora's crystals at 10,000 eac
 est: 90m
 ---
 
-Replay Feltzin, Notak and Siberius quickly, take Feltzin's tenfold prizes, and turn Tabora's 100 desert crystals into about a million bolts.
+Replay Feltzin, Notak and Siberius quickly, take Feltzin's tenfold prizes, and turn Tabora's 100 desert crystals into about 900,000 bolts.
 
 ::area[Feltzin System]{ends="you fly to Notak"}
 
@@ -17,12 +17,11 @@ Replay Feltzin, Notak and Siberius quickly, take Feltzin's tenfold prizes, and t
 Done when: the main Feltzin mission is won.
 :::
 
-:::step{#19-cm-feltzin-tabora-feltzin-prizes kind=grind priority=optional est=15m at="After the main fight" grants="Feltzin's three extra challenge prizes at ten times their story value" verify="The game multiplies Feltzin's challenge prizes by ten in Challenge Mode, but the prize amounts themselves haven't been read, so whether all three or only the race pay ten times isn't certain. To be confirmed while playing" learn="hb:06-arenas-races-space#space-combat-and-the-ship-shack,hb:07-challenge-mode-and-bolts#big-bolt-sources"}
+:::step{#19-cm-feltzin-tabora-feltzin-prizes kind=grind priority=optional est=15m at="After the main fight" grants="Feltzin's three extra challenge prizes at ten times their story value" ifSkipped="200,000 fewer bolts this run; the multiplier and the later prizes make it up" learn="hb:06-arenas-races-space#space-combat-and-the-ship-shack,hb:07-challenge-mode-and-bolts#big-bolt-sources"}
 ### Optional: Win Feltzin's three extra challenges
-Feltzin is the one place where Challenge Mode multiplies the prizes tenfold, and the challenges are reset, so the first prizes pay again.
+Challenge Mode pays every space challenge ten times its story prize, and the challenges are reset, so the first prizes pay again: **55,000** for the wasps, **65,000** for the aces and **80,000** for the race.
 
 1. Fly them in the story order: **30 space wasps in 2 minutes**, the **ace Thug ships**, then the **race through the asteroids** (lead by the last ring).
-2. Note what each prize pays, in the step's note (long-press the step).
 
 Done when: all three show as won this run.
 :::
@@ -37,7 +36,7 @@ Done when: all three show as won this run.
 Done when: you have the Siberius coordinates.
 :::
 
-:::step{#19-cm-feltzin-tabora-ship-shack kind=prep priority=recommended est=5m at="On the way to Siberius" grants="Every Star Explorer weapon, upgrade and shield" learn="hb:06-arenas-races-space#space-combat-and-the-ship-shack"}
+:::step{#19-cm-feltzin-tabora-ship-shack kind=prep priority=required achievement="ra-nice-ride" collects="skill-point-nice-ride" est=5m at="On the way to Siberius" grants="Every Star Explorer weapon, upgrade and shield" learn="hb:06-arenas-races-space#space-combat-and-the-ship-shack"}
 ### Buy the last Star Explorer upgrades
 Skip this step if the Ship Shack has nothing left but wings, noses and paints. Upgrades are kept between runs.
 
@@ -68,14 +67,14 @@ Done when: you're on Tabora.
 Done when: the wrench upgrade is picked up.
 :::
 
-:::step{#19-cm-feltzin-tabora-crystals kind=grind priority=recommended est=35m at="In the desert" grants="About 1,000,000 bolts (100 crystals at 10,000 each in Challenge Mode)" ifSkipped="You'll need about a million bolts more from the multiplier and the arena farms later" verify="The 10,000 per crystal comes from one walkthrough; whether a crystal pays on pickup or when handed to the mystic isn't recorded. To be confirmed while playing" learn="hb:05-collectibles#crystals-and-moonstones,hb:07-challenge-mode-and-bolts#big-bolt-sources"}
+:::step{#19-cm-feltzin-tabora-crystals kind=grind priority=recommended est=35m at="In the desert" grants="About 900,000 bolts (90 crystals sold at 10,000 each in Challenge Mode)" ifSkipped="You'll need about a million bolts more from the multiplier and the arena farms later" learn="hb:05-collectibles#crystals-and-moonstones,hb:07-challenge-mode-and-bolts#big-bolt-sources"}
 ### Collect all 100 desert crystals
-The crystals are back this run and each is worth ten times its story value.
+The crystals are back this run, and the mystic pays ten times the story's price: **10,000** for each crystal you hand him. Crystals pay nothing until you hand them over, and the ten for the ship repair pay nothing.
 
 1. Talk to the **mystic** by your wrecked ship; ten crystals repair it, as in the story.
 2. Sweep the desert for all 100. Open the **Mapper** (map, R3) to see the ones left.
 3. **Sand Dune monsters** rise from the ruins beside some crystals: kill them from range to keep the multiplier.
-4. Hand the crystals to the mystic when you're done.
+4. Hand the rest to the mystic when you're done: the dialog shows the total before you accept.
 
 Done when: the map shows no crystals left in the desert.
 :::
@@ -83,10 +82,10 @@ Done when: the map shows no crystals left in the desert.
 :::step{#19-cm-feltzin-tabora-ryno-mod kind=achievement priority=required est=5m at="At the desert Mod Shop" achievement="ra-tricking-out-the-ryno-ii" learn="hb:03-weapons#weapon-mods-and-platinum-bolts"}
 ### Buy the RYNO II's mod
 1. Buy the RYNO II first if you haven't (any vendor, 1,000,000).
-2. At the **Mod Shop** in the lower right of the desert, buy its one mod with your last platinum bolt.
+2. At the desert's **Mod Shop** (the short pole a little north of the town, on the east side), buy its one mod with your last platinum bolt.
 3. If you still can't afford the RYNO II, do this at the Boldan Mod Shop in phase 21, or any later shop.
 
-Done when: the RYNO II shows its mod bought and you have 0 platinum bolts left.
+Done when: the RYNO II shows its mod bought (0 platinum bolts left, or 4 if the Hoverbomb Gun's mods still wait).
 :::
 
 :::step{#19-cm-feltzin-tabora-glider kind=story priority=required est=10m at="After the desert"}

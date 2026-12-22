@@ -25,12 +25,13 @@ Moves (Heli-Pack and Thruster-Pack):
 - **High jump:** crouch (R1), then Cross while standing still.
 - **Stretch jump:** R1 + Cross while running, a long, flat jump.
 - **Glide:** hold Cross after a jump. Many gold bolts are a glide from a high ledge.
-- **Thruster-Pack only:** **Power Slam** (R1 in the air) hits the ground hard and presses heavy switches; **hover** (R1 twice).
+- **Hover:** R1 twice.
+- **Thruster-Pack only:** **Power Slam** (R1 in the air) hits the ground hard and presses heavy switches.
 - **Hydro-Pack:** hold R1 or R2 under water to swim fast, which opens currents and deep pools.
 
 The Heli-Pack is required to get past Kerwan, so nothing later is ever blocked by not having it.
 
-**Helmets** are worn items too: the **Pilot's Helmet** (Gaspar) lets you fly your ship in combat; the **O2 Mask** (Pokitaru) lets you breathe under water and in airless places, and opens several gold bolts on revisits; the **Sonic Summoner** (Aridia, from Skid's agent for the Rilgar race prize) calls a friendly sand mouse; two skill points need it.
+**Helmets** are worn items too: the **Pilot's Helmet** (Gaspar) lets you fly your ship in combat; the **O2 Mask** (Pokitaru) lets you breathe under water and in airless places, and opens several gold bolts on revisits; the **Sonic Summoner** (Aridia, from Skid's agent for the Rilgar race prize) calls a friendly sand mouse; the Eat Lead skill point and one achievement need it.
 
 ## Movement gadgets
 

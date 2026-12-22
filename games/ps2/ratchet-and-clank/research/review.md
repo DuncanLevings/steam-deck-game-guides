@@ -73,3 +73,53 @@ Required story spending up to phase 11 is about 74,000 (including the phase 10 P
 5. **Full `npm run validate`** runs out of memory at the default Node heap (passes with `NODE_OPTIONS=--max-old-space-size=12288`); it then reports 80 errors in other packs (advance-wars-days-of-ruin, advance-wars-dual-strike, zelda-a-link-to-the-past), none in this one.
 
 Owner decisions 2026-12-21: RetroAchievements are tracked by hand on OpenRAC; the Challenge Mode Queen fight goes to Damn Morpheus, and a missed Girl Trouble is retried only by going back after the ending (settles open issue 1). Superseded the same day by the game-code finding that she returns on every visit once you own the Grind Boots: Girl Trouble is retried in the revisit loop (phase 10), Damn Morpheus is done in phase 14, and the Challenge Mode fight stays Damn Morpheus's backup.
+
+## Final pass (2026-12-22)
+
+Fresh read of phases 00-26 and handbook 01-07 as the player would see them, plus the rule changes since 2026-12-20 (`git log --since=2026-12-20 -- docs/agents AGENTS.md`). Pack validator: 0 errors, 0 warnings before and after (222 steps, 27 phases, 7 topics). Full `npm run validate` (12 GB heap): 0 errors overall. Coverage re-synced (no change, 299/299); data audit re-run (audit.md).
+
+### Rule changes since 2026-12-20
+
+| Change | Applies here? |
+|---|---|
+| Dual-screen layout step and swap button (DS, 3DS, Wii U), 2026-12-22 | No: PS2, one screen |
+| Paste files are always created by the agent, 2026-12-22 | Nothing pending: both RetroAchievements pastes (R-A01, R-A02) and the S00x pastes are filled; no `AWAITING PASTE` file |
+| Build loot watch, play blocks, keep list, gear check, passes-only rule (2026-12-21/22) | No: not a build-driven game, no `characters` |
+
+### Found and fixed
+
+- `phases/04-eudora-nebula-g34.md`: summary named the Alien Queen before her step (now "the station's boss"); lumberjack hit count reworded (it read as one, one and three hits).
+- `phases/05-rilgar-umbris.md`: summary named the Snagglebeast before its step (now "its boss").
+- `phases/08-pokitaru-orxon.md` and `handbook/04-gadgets.md`: the hover was "Thruster-Pack only" in the handbook but a Heli-Pack move in phase 02. S002 (controls, "with flight") and S004 list R1 twice = hover for any flight pack and neither ties it to the Thruster-Pack, so the handbook now lists it as a shared move and the Thruster-Pack step names only the Power Slam as new.
+- `phases/10-revisits-persuader.md`: Novalis gold bolt 3 pointed at "the broken bridge"; after Abridged Novalis the bridge was never bombed. Now "the broken old house on the riverbank" (phase-notes/10: "bridge/broken house").
+- `phases/11-gemlik-oltanis.md`: gold weapon room's Done when said "flown to Oltanis", but the next step (Tang) lands on Gemlik Base again; now "seen the room".
+- `phases/13-dreks-fleet.md`: summary said "sentry" (body says guard robot and robot dog); Sneaky got a safety-copy retry (hand save to a second slot before the teleporter; quit to title and load it if the Veldin infobot comes without the skill point).
+- `phases/01-veldin-novalis.md`: Abridged Novalis got the same safety-copy retry (quit to title, load the second slot) for the one way it can fail, the bombing cutscene. Both follow handbook 02's saving rules (autosaves go to the slot last saved or loaded, so the step saves the main slot again).
+- `phases/14-cleanup-and-bolts.md`: RYNO Done when punctuation.
+- `phases/15-veldin-final.md`: S.M.D. described Drek's mines and forms in its visible text before the boss step (a boss-layer leak); the method is now in `:::plan` and `at=` no longer names the forms. The Giant Clank duel's Done when said to tick The Tighten Titan "too", though the step's only achievement is The Tighten Titan; now it's done only without a death since the ship, else **Later** and the end-screen retry. S.M.D.'s `ifSkipped` pointed at "the next step" (the Drek fight); now "last step of this phase".
+- `phases/20-challenge-umbris-to-gaspar.md`: the late RYNO count was said to join the gold counts "on Kerwan"; phase 21 runs them on Batalia (Kerwan's spawner is gone after the train station).
+- `phases/21-challenge-gold-weapons.md`: "Gemlik in the next phase" (Gemlik is phase 24) now "later on Gemlik Base".
+- `phases/23-challenge-batalia-hoven.md`: the Tang retry sat before the Gemlik route step it depends on ("play the base normally first in the next step"). Moved after it (play order), with a note to set the arena up again if it refilled; TNT reminder moved into the route step. The Gemlik area ended "you leave Gemlik Base", which doesn't happen in this phase (phase 24 continues there); now ends "the arena is ready for the kill counts".
+- `phases/26-challenge-dreks-fleet.md`: Sneaky Done when punctuation.
+- `phases/02-kerwan.md`, `11`, `12`, `25`: missing blank line between consecutive steps.
+- `handbook/02-basics.md`: "Those [RYNO and gold weapons] wait for Challenge Mode" contradicted the optional story RYNO farm; reworded.
+- `handbook/04-gadgets.md`: Sonic Summoner "two skill points need it"; only Eat Lead is a skill point (Protective Little Guy is an achievement; Girl Trouble doesn't need it, skill-points-decomp.md).
+- `handbook/05-gold-bolts-skill-points.md`: Eat Lead "second Batalia visit"; the route does it on the third, after the Sonic Summoner. Now names where the Summoner comes from.
+- `handbook/06-hoverboard-and-vehicles.md`: "two story ship fights" left out the Drek's Fleet flagship turrets, fought from your ship (phase 13, S002 L3108-3110); Drek's Fleet removed from the climb-in turret list.
+- `game.json` `difficulty.notes`: said Challenge Mode has "tougher enemies" and its changes were "to be researched"; C-CM-3 settled that it doesn't. `status` unchanged.
+- `research/data.md`: two stale lines (Shattered Glass "to confirm"; Eat Lead "route still advises all four").
+
+### Checked and fine
+
+- Numbers against data.md and weapons.json: every weapon price, Persuader price, gold price, ammo price, PDA price and max ammo quoted in phases and handbook; Nanotech 4,001/30,001; gold bolt per-planet table; 60,001 for Ultra Nanotech then the Tesla Claw.
+- No save-state, load-state, rewind or save-editor advice; 00-setup locks them out and every retry is a death, a fly-off-and-back, a race restart or (new) a quit to the title and load.
+- Every boss step (04 Queen, 05 Snagglebeast, 10 Queen retry, 11 Qwark, 12 Giant Clank, 15 duel, 15 Drek) has prep / threats / plan with no prep leak.
+- Every optional and recommended grind has `est`, `grants`, `ifSkipped` and `Done when`; skippable steps with downstream effects have `affects`.
+- Missables: Abridged Novalis, lumberjacks, Box Breakquist, Sneaky all carry `missable=` before their deadline.
+- Links: validator resolves every `step:`, `hb:` and `db:` link.
+- The 48 kill achievements: 24 per half, matching steps 17, 19, 21, 22 and 24 (13 plain + 10 gold + Taunter each half).
+- No wording found that tracks a source closely.
+
+### To-confirm
+
+No open item could be settled from local evidence. The six open entries need the Deck or play: four device checks (install, Steam entry, R4 switching with a native Linux game, PCSX2 black screen) and the exact Abridged Novalis climb spot (01, 16), which needs level collision that isn't decoded.

@@ -4,7 +4,7 @@ import type { ComponentChildren } from 'preact';
 import type { GameManifest } from '../content-types';
 import { activeCharacter, getSave, type GameProgress } from '../lib/store';
 import { goBack, navigate, route } from '../lib/router';
-import { nextStep } from '../lib/content';
+import { hasCharacterChoices, nextStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
 import { useEffect, useMemo } from 'preact/hooks';
 import { toast, dismissToast, celebration, sheet } from '../lib/ui';
@@ -46,8 +46,8 @@ export function TopBar({ title, back, actions, meta }: TopBarProps) {
 export function GameTopActions({ m, prog }: { m: GameManifest; prog: GameProgress }) {
   return (
     <>
-      {m.characters && <CharacterChip m={m} />}
-      {m.characters && <GoalsChip m={m} prog={prog} />}
+      {hasCharacterChoices(m) && <CharacterChip m={m} />}
+      {hasCharacterChoices(m) && <GoalsChip m={m} prog={prog} />}
       {prog.activeMods.length > 0 && (
         <button class="mods-chip" onClick={() => navigate(`/g/${m.id}/settings`)} aria-label="Active mods">
           <Icon name="mod" size={15} /> {prog.activeMods.length}
@@ -82,7 +82,7 @@ function CharacterChip({ m }: { m: GameManifest }) {
   );
 }
 
-// Build (games with characters only): the character's page, with the character list under it.
+// Build (games with builds, options or choices only): the character's page, with the character list under it.
 const TABS = [
   { key: 'route', label: 'Route', icon: 'route', match: ['route', 'phase', 'game'] },
   { key: 'build', label: 'Build', icon: 'user', match: ['build', 'characters'] },
@@ -96,7 +96,7 @@ export function BottomNav({ m }: { m: GameManifest }) {
   const current = route.value.name;
   return (
     <nav class="bottomnav" aria-label="Game sections">
-      {TABS.filter((t) => t.key !== 'build' || m.characters).map((t) => {
+      {TABS.filter((t) => t.key !== 'build' || hasCharacterChoices(m)).map((t) => {
         const active = t.match.includes(current);
         return (
           <a key={t.key} href={`#/g/${m.id}/${t.key}`} class={active ? 'active' : ''} aria-current={active ? 'page' : undefined}>

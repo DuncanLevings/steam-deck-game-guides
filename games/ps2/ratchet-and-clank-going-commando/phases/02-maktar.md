@@ -24,7 +24,7 @@ Done when: you land on the Maktar Resort.
 ### Clear the Brutes to the limo gap
 **Brutes** fire either small blue chicken robots or rapid green shots.
 
-1. If you didn't buy the **Blitz Gun** on Oozla, buy it here for **15,000** as soon as you can afford it.
+1. If you didn't buy the [Blitz Gun](db:weapons/item-26-blitz-gun) on Oozla, buy it here for **15,000** as soon as you can afford it.
 2. Follow the path. Kill each Brute with Gravity Bombs: they give the bomb plenty of XP. Lancer the chicken robots.
 3. At the fork go right to the next Brute.
 4. The resort is full of **slot machines**. Leave them for now: a later step uses them.
@@ -97,7 +97,7 @@ Done when: the array shuts down and an advert gives you Barlow's coordinates. Do
 Done when: you climb into the area with radar dishes, Brutes and a crane.
 :::
 
-:::step{#02-maktar-platinum-bolt-1 kind=collect priority=required est=2m at="On arrival in the radar area" collects="platinum-bolt-maktar-1" learn="hb:05-collectibles#platinum-bolts"}
+:::step{#02-maktar-platinum-bolt-1 kind=collect priority=required est=2m at="On arrival in the radar area" collects="platinum-bolt-maktar-1" achievement="ra-maktar-s-platinum-customer" learn="hb:05-collectibles#platinum-bolts"}
 ### Climb the crates to platinum bolt 1
 You can see the bolt glinting on a ledge to the **right**, behind the crane. The crates near that ledge are your steps up.
 
@@ -135,7 +135,7 @@ Done when: the "skill point" message appears.
 
 ::::step{#02-maktar-electrolyzer kind=story priority=required est=4m at="First fight" collects="arena-maktar-battle-for-the-electrolyzer" achievement="ra-fuse-puzzle" learn="hb:06-arenas-races-space#arena-challenges"}
 ### Win the Battle for the Electrolyzer
-Refill ammo at the vendor outside, then enter the arena and pick the first challenge. A lost challenge costs nothing but time; deaths in it may still count toward the [playthrough's death total](hb:05-collectibles#achievements-that-count-across-a-playthrough).
+Refill ammo at the vendor outside, then enter the arena and pick the first challenge. If you lose, pick the challenge again. Deaths in the arena may still count toward the [playthrough's death total](hb:05-collectibles#achievements-that-count-across-a-playthrough).
 
 :::threats
 - Six rounds of gladiators. From round 4, traps appear on the floor.
@@ -199,7 +199,7 @@ Done when: Chainblade falls to the wrench alone and the "skill point" message ap
 ### Beat the B2 Brawler without being hit
 Win **Battle the B2 Brawler** without taking a single hit: that gives the challenge, the skill point and the achievement together. A hit doesn't end the fight; win anyway for the prize, then repeat the challenge for the clean run.
 
-**Prep:** full Blitz Gun and Mini-Nuke ammo, and the Miniturret Glove if you already own it.
+**Prep:** full Blitz Gun and Mini-Nuke ammo.
 
 :::threats
 - First it walks round firing pink energy balls; it slows down as it gets hurt.
@@ -269,11 +269,11 @@ Twenty rounds with **no health or ammo** handed back between them. Start with ev
 Done when: the challenge is won.
 ::::
 
-::::step{#02-maktar-ultimate kind=boss priority=required est=6m at="Arena challenges" collects="arena-maktar-ultimate-challenge" achievement="ra-the-price-of-victory" ifSkipped="Win it on the Maktar revisit later in the story, when stronger weapons make it far easier"}
+::::step{#02-maktar-ultimate kind=boss priority=required est=6m at="Arena challenges" collects="arena-maktar-ultimate-challenge" achievement="ra-the-price-of-victory" ifSkipped="Win it on the Maktar revisit later in the story, when stronger weapons make it far easier" affects="10-revisits-box-breaker-ultimate"}
 ### Win the Ultimate Challenge
 The longest fight here: 16 rounds with both bosses, twice each. A walkthrough suggests it's easier later in the story with stronger weapons; try it now, and leave it for the revisit if it keeps beating you.
 
-**Prep:** every weapon full, and the Miniturret Glove if you own it.
+**Prep:** every weapon full.
 
 :::threats
 - Round 6: Chainblade.
@@ -287,7 +287,7 @@ The longest fight here: 16 rounds with both bosses, twice each. A walkthrough su
 2. Round 6: Blitz Gun and wrench on Chainblade, strafing his swings.
 3. Round 11: Mini-Nukes on the B2 Brawler before its spin speeds up.
 4. Reach round 15 with at least half your health. Kill the **Blade Balls first** in rounds 15 and 16, then turn on the boss.
-5. Round 16: spend everything left: Mini-Nukes, Blitz Gun, Miniturrets.
+5. Round 16: spend everything left: Mini-Nukes, Blitz Gun, Chopper.
 :::
 
 Done when: the challenge is won. After three failed tries, skip it: the revisit is the better time.

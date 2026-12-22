@@ -76,21 +76,22 @@ Done when: Veldin gold bolt 3 is collected.
 3. The duel is short: one **Triangle** press finishes it.
 :::
 
-Done when: the duel is won. If you haven't died since leaving the ship, tick The Tighten Titan too.
+Done when: the duel is won and you haven't died since leaving the ship. If you died on the way, tap **Later** and retry after the credits (Cross on the end screen, last step of this phase).
 ::::
 
-:::step{#15-veldin-final-smd kind=achievement priority=required est=5m at="During the Drek fight, forms 2 and 3" achievement="ra-s-m-d-sucking-machine-destruction" ifSkipped="Retry it after the credits: Cross on the end screen returns you to Veldin before the final battle (see the next step). The route's Challenge Mode run stops before Veldin."}
+::::step{#15-veldin-final-smd kind=achievement priority=required est=5m at="During the Drek fight" achievement="ra-s-m-d-sucking-machine-destruction" ifSkipped="Retry it after the credits: Cross on the end screen returns you to Veldin before the final battle (last step of this phase). The route's Challenge Mode run stops before Veldin."}
 ### Hit Drek 30 times in a row with the Suck Cannon
-**S.M.D.** needs 30 hits on Drek in a row from the [Suck Cannon](db:weapons/item-9) alone, with no damage taken. A hit from any other weapon, or a hit on you, breaks the streak.
+**S.M.D.** needs 30 hits on Drek in a row from the [Suck Cannon](db:weapons/item-9) alone, with no damage taken. A hit from any other weapon, or a hit on you, breaks the streak. If it breaks, finish the fight with your normal weapons.
 
-- **Ammo:** the **mines** Drek launches from form 2 on. The Suck Cannon can swallow them, and a swallowed mine fired back hurts him. A mine that reaches him without being swallowed does nothing to him, so it neither counts nor breaks the streak.
+:::plan
+- **Ammo:** the **mines** Drek launches from his second form on. The Suck Cannon can swallow them, and a swallowed mine fired back hurts him. A mine that reaches him without being swallowed does nothing to him, so it neither counts nor breaks the streak.
 
-1. When the fight reaches the mines (form 2), switch to the Suck Cannon.
+1. When the fight reaches the mines, switch to the Suck Cannon.
 2. Suck up a mine and fire it at Drek. Repeat, counting hits.
-3. If the streak breaks, finish the fight with your normal weapons.
-
-Done when: you've counted 30 straight Suck Cannon hits without taking damage, in a row. If you'll retry from the end screen, tap **Later** instead of ticking.
 :::
+
+Done when: you've counted 30 Suck Cannon hits in a row without taking damage. If you'll retry from the end screen, tap **Later** instead of ticking.
+::::
 
 ::::step{#15-veldin-final-drek kind=boss priority=required est=15m at="After the duel" achievement="ra-best-buds-forever" learn="hb:03-weapons#ammo-and-the-pda"}
 ### Defeat :spoiler[Chairman Drek]

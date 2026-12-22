@@ -3,19 +3,30 @@ id: 25-ngpp-setup
 title: "Turn on NG++"
 spoilerTitle: "After 100%"
 summary: "Install NG++, set it up, and start the first tougher run."
-est: 20m
+est: 30m
 when: mod:ng-plus-plus
 ---
 
-With the 100% finished in run 2, add NG++ and start the next Challenge Mode, the first of the tougher runs. From here the goal is every NG++ tier bought and maxed.
+With the 100% finished in run 2, step back before the last fight, add NG++, and start the next Challenge Mode, the first of the tougher runs. From here the goal is every NG++ tier bought and maxed.
 
 <!-- Launcher and menu work with no in-game place, so no ::area bands. Evidence: research/mods.md → NG++, research/phase-notes/25-ngpp-setup.md. -->
+
+::::step{#25-ngpp-setup-go-back kind=prep priority=required est=3m}
+### Go back before the final fight and save
+Mods load only when the game starts, so the run-2 file must be saved at a point you can return to with NG++ on.
+
+1. At the choice after the credits, press **Cross** to go back in time to before the last fight. You stay in run 2, with everything kept.
+2. Pause → **Save Game**.
+3. Quit the game (**Start** → **Quit Game**, then **Exit** on the title screen).
+
+Done when: your slot is saved on Yeedil before the final fight and the game is closed.
+::::
 
 :::step{#25-ngpp-setup-install kind=prep priority=required est=8m learn="hb:08-ng-plus-plus#what-changes-each-run"}
 ### Install NG++ and keep its version
 NG++ changes combat and prices the moment it loads, so it goes on only now, after run 2's 100% is ticked.
 
-1. Quit the game. In Desktop Mode, open the OpenRAC launcher → **Going Commando** → **Mods**.
+1. With the game closed, in Desktop Mode open the OpenRAC launcher → **Going Commando** → **Mods**.
 2. Choose **Add from a link** and enter `openrac.dev/mods/ng-plus-plus`. The launcher shows the mod by **Keros**, made in OpenRAC's own repository; install it.
 3. Switch NG++ on. Check that the **Mods** switch under **Play** is still on.
 4. Read the version on its row. This guide's numbers are for **0.6.23** (0.6.24 is the same balance).
@@ -49,15 +60,16 @@ Done when: the settings match the list above.
 Done when: you've exported your saves once from the launcher.
 :::
 
-:::step{#25-ngpp-setup-start-run-3 kind=story priority=required est=5m verify="Two things weren't checked: where run 2's last save leaves the file (before the final boss, or already on Aranos in the new Challenge Mode), and whether the modifier banner also shows when a save already in run 3 is loaded. To be confirmed while playing"}
+:::step{#25-ngpp-setup-start-run-3 kind=story priority=required est=12m learn="hb:08-ng-plus-plus#weapon-armour-and-ship-tiers"}
 ### Start the next Challenge Mode with NG++ on
-The game counts Challenge Mode runs; NG++ reads that count, so this run is its second Challenge Mode and the first with tougher enemies.
+The game counts Challenge Mode runs and NG++ reads that count, so the run you start here is its second Challenge Mode: the first with tougher enemies.
 
-1. Start the game from the Steam entry and load your slot.
-2. If the file is on Yeedil from before the final boss, beat the final boss again. When the game offers the choice at the end, press **Circle** for **Challenge Mode**.
-3. If you already chose Challenge Mode at the end of run 2 and you're on Aranos, carry on from there.
-4. When Aranos loads, watch the top of the screen for **Challenge: Swarm**. That's NG++'s modifier for this run, so the mod is on and the count is right.
-5. Pause → **Save Game**.
+1. Start the game from the Steam entry and load your slot: you're on Yeedil, before the final fight.
+2. At the vendor before the fight, weapons at their last version now list their **Alpha** tier in colour. That confirms NG++ is on. Enemies here are still run 2's, so buy the Alpha tiers you can afford now ([the price list](step:26-ngpp-aranos-endako-tier-plan@run-3)), then **Save Game**.
+3. Beat the final boss again, any way you like: it has run 2's health. The **RYNO II** is quickest.
+4. At the choice after the credits, press **Circle** for **Challenge Mode**.
+5. When Aranos loads, **Challenge: Swarm** shows at the top of the screen: NG++'s modifier for this run.
+6. Pause → **Save Game**.
 
-Done when: you're on Aranos in the new Challenge Mode, you've seen **Challenge: Swarm**, and the game has saved. If no banner showed, the first vendor in the next phase is the sure check.
+Done when: you're on Aranos in the new Challenge Mode, you've seen **Challenge: Swarm**, and the game has saved.
 :::

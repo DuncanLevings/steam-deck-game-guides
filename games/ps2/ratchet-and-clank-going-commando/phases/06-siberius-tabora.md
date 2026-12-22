@@ -85,8 +85,8 @@ Done when: the Thief is beaten. A cutscene follows and you're flown to Tabora wi
 
 :::step{#06-siberius-tabora-lava-gun kind=prep priority=recommended est=3m at="On arrival" achievement="ra-magma-cum-laude" grants="The Lava Gun: a short-range stream that melts the caves' Sandflies and Crawlers" ifSkipped="Buy it later at any Megacorp vendor: the lists keep every weapon once it has appeared" learn="hb:03-weapons#choosing-what-to-buy"}
 ### Buy the Lava Gun for 25,000 bolts
-1. Walk to the **Megacorp vendor** in the cave where you start and buy the **Lava Gun** for **25,000**.
-2. The **Bouncer** (100,000) is on the same list. Wait: the crystals on this planet pay for it, and you buy it on Dobbo (next phase).
+1. Walk to the **Megacorp vendor** in the cave where you start and buy the [Lava Gun](db:weapons/item-29-lava-gun) for **25,000**.
+2. The [Bouncer](db:weapons/item-37-bouncer) (100,000) is on the same list. Wait: the crystals on this planet pay for it, and you buy it on Dobbo (next phase).
 
 Done when: the Lava Gun is in your weapon list.
 :::
@@ -109,7 +109,7 @@ Done when: you're out in the open after the cutscene, with Dobbo's coordinates a
 :::step{#06-siberius-tabora-ten-crystals kind=story priority=required est=8m at="First visit to the desert" achievement="ra-temperate-tantrum"}
 ### Bring 10 crystals to the mystic to repair the ship
 1. Take the elevator up. A mystic stands by your wrecked ship and asks for **10 crystals**.
-2. Jump the fence just ahead into the desert. Crystals glow on the sand; run over them. Each pays **1,000 bolts**.
+2. Jump the fence just ahead into the desert. Crystals glow on the sand; run over them to pick them up. The ten for the repair pay nothing; every crystal after that sells to the mystic for **1,000 bolts**.
 3. Some crystals sit near **ruins**. Close to a ruin, a **Sand Dune monster** rises: it fires a pink laser for 2 damage and takes a lot of hits. Use your strongest weapons and keep moving.
 4. With 10 or more, go back to the mystic.
 
@@ -136,12 +136,13 @@ Done when: you've spent the platinum bolts you can spare here.
 
 :::step{#06-siberius-tabora-crystals kind=achievement priority=required est=30m at="Sweeping the desert" collects="skill-point-heal-your-chi" achievement="ra-heal-your-chi" learn="hb:05-collectibles#crystals-and-moonstones"}
 ### Collect all 100 crystals in the desert
-100 crystals lie across the desert, at **1,000 bolts** each (about 100,000 in all): this is also your Bouncer money. The last 15 or so are the hard ones.
+100 crystals lie across the desert. The mystic buys each one after the repair for **1,000 bolts** when you hand it over (about 90,000 in all): this is also your Bouncer money. The last 15 or so are the hard ones.
 
 1. Sweep in strips: run the length of the desert along one edge, step over a little, and run back. Don't zigzag at random.
 2. Check every **ruin**: crystals often sit beside them. Kill each Sand Dune monster as it rises.
 3. Check the edges, corners and the tops of slopes, where the strips are easy to miss.
-4. If you're stuck below 100, leave it: the desert stays open. With the [Gravity Boots](step:09-joba-arena-gravity-boots) a **hover vehicle** in the lower right of the desert covers ground much faster.
+4. Sell your crystals to the mystic by the ship whenever you pass him: they pay nothing until he has them.
+5. If you're stuck below 100, leave it: the desert stays open. With the [Gravity Boots](step:09-joba-arena-gravity-boots) a **hover vehicle** in the lower right of the desert covers ground much faster.
 
 Done when: the skill point message appears on the 100th crystal.
 :::
