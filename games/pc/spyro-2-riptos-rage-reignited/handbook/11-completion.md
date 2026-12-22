@@ -23,10 +23,11 @@ Nothing in this game can be lost for good. Levels reset each time you enter, and
 - **No crash**: the trolley in Breeze Harbor.
 - **Leave the animals alone**: the first two bosses, and the white sheep in Cloud Temples.
 - **Spit only**: Robo Bees in Robotica Farms.
-- **The right order**: pigeons first in Metro Speedway, snowmobiles first in Icy Speedway.
+- **The right order**: pigeons first in Metro Speedway, snowmobiles first in Icy Speedway, and all six rocks in Winter Tundra before the courtyard.
+- **One flight without running out**: the draclets in Crystal Glacier.
 
 If you spoil one, leave the level and enter again.
 
-## Permanent superflame
+## The last reward
 
-With all 64 orbs and 10,000 gems, a door in the park after the last boss gives you superflame for good. You keep it in every level, so any no-hit goal you skipped becomes much easier.
+With all 64 orbs and 10,000 gems, a door in the park after the last boss gives you :spoiler[superflame for good]. You keep it in every level, so any no-hit goal you skipped becomes much easier.

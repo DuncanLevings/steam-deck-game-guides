@@ -28,3 +28,8 @@ Device sources S005, S006, S013 and S014 are in the first game's manifest.
 **Walkthroughs reviewed in full:** S101, S102 and S104, on top of validated game data.
 
 **Not readable, not needed:** Steam guide 3497351107 (too many requests; it covers the first game). StrategyWiki's Spyro 2 guide is a stub.
+
+Added 2026-12-22 while preparing the phases:
+
+- **S110**: Steam Community discussion 1633040337768066562, "trolley" thread. Read as page text. Used for: gears out of reach and the 1280 × 720 fix.
+- **S111**: PowerPyx, Spyro 2 trophy videos on YouTube. Only titles and channel were checked.

@@ -1,0 +1,539 @@
+{
+  "id": "levels",
+  "entries": [
+    {
+      "id": "area-201",
+      "name": "Summer Forest",
+      "firstSeen": "01-glimmer-and-colossus",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Hunter's challenge",
+        "On a secret ledge",
+        "Atop a ladder",
+        "Behind the door"
+      ],
+      "payments": [
+        "Swim: 500",
+        "Wall to Aquaria Towers: 400"
+      ],
+      "chests": [
+        "Basket: 18",
+        "Metal vase: 11",
+        "Underwater vase: 4"
+      ]
+    },
+    {
+      "id": "area-202",
+      "name": "Glimmer",
+      "firstSeen": "01-glimmer-and-colossus",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Lizard hunt",
+        "Gem lamp flight outdoors",
+        "Gem lamp flight in cave"
+      ],
+      "talisman": "Magic Pick",
+      "powerup": "Superfly: 10 enemies, 22 seconds",
+      "payments": [
+        "Bridge: 100"
+      ],
+      "chests": [
+        "Basket: 42"
+      ]
+    },
+    {
+      "id": "area-203",
+      "name": "Idol Springs",
+      "firstSeen": "02-idol-springs-and-hurricos",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Foreman Bud's puzzles",
+        "Hula Girl rescue"
+      ],
+      "talisman": "Jade Idol",
+      "powerup": "Supercharge: 8 enemies",
+      "chests": [
+        "Basket: 20",
+        "Metal vase: 6",
+        "Underwater vase: 4",
+        "Strong: 1"
+      ],
+      "skillPoints": [
+        "Land on the idol"
+      ]
+    },
+    {
+      "id": "area-204",
+      "name": "Colossus",
+      "firstSeen": "01-glimmer-and-colossus",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Hockey vs. Goalie",
+        "Hockey one on one",
+        "Evil spirit search"
+      ],
+      "talisman": "Gold Statue",
+      "powerup": "Spring jump: 11 enemies",
+      "chests": [
+        "Basket: 22",
+        "Metal vase: 19",
+        "Strong: 1"
+      ],
+      "skillPoints": [
+        "Perfect in hockey"
+      ]
+    },
+    {
+      "id": "area-205",
+      "name": "Hurricos",
+      "firstSeen": "02-idol-springs-and-hurricos",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Stone thief chase",
+        "Factory Glide 1",
+        "Factory Glide 2"
+      ],
+      "talisman": "Gear of Power",
+      "powerup": "Supercharge",
+      "chests": [
+        "Basket: 27",
+        "Metal vase: 14",
+        "Strong: 1"
+      ],
+      "skillPoints": [
+        "All windmills"
+      ]
+    },
+    {
+      "id": "area-206",
+      "name": "Sunny Beach",
+      "firstSeen": "03-sunny-beach-and-aquaria",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Blasting boxes",
+        "Turtle soup I",
+        "Turtle soup II"
+      ],
+      "talisman": "Turtle Medallion",
+      "powerup": "Superflame: 11 enemies, 24 seconds",
+      "chests": [
+        "Basket: 16",
+        "Underwater vase: 7",
+        "Strong: 1"
+      ]
+    },
+    {
+      "id": "area-207",
+      "name": "Aquaria Towers",
+      "firstSeen": "03-sunny-beach-and-aquaria",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Seahorse rescue",
+        "Manta ride I",
+        "Manta ride II"
+      ],
+      "talisman": "Enchanted Shell",
+      "powerup": "Superflame: 14 enemies, 40 seconds",
+      "payments": [
+        "Submarine: 100"
+      ],
+      "chests": [
+        "Underwater vase: 28",
+        "Strong: 2"
+      ],
+      "skillPoints": [
+        "All seaweed"
+      ]
+    },
+    {
+      "id": "area-208",
+      "name": "Crush's Dungeon",
+      "firstSeen": "04-crush-and-climb",
+      "world": "Summer Forest",
+      "skillPoints": [
+        "Perfect"
+      ]
+    },
+    {
+      "id": "area-209",
+      "name": "Ocean Speedway",
+      "firstSeen": "03-sunny-beach-and-aquaria",
+      "world": "Summer Forest",
+      "gems": 400,
+      "orbs": [
+        "Follow Hunter"
+      ],
+      "skillPoints": [
+        "Under 1:10"
+      ]
+    },
+    {
+      "id": "area-210",
+      "name": "Autumn Plains",
+      "firstSeen": "04-crush-and-climb",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "The end of the wall",
+        "Long glide!"
+      ],
+      "payments": [
+        "Climb: 500",
+        "Zephyr: 400",
+        "Way to Shady Oasis: 400",
+        "Icy Speedway: 100"
+      ],
+      "chests": [
+        "Basket: 12",
+        "Metal vase: 16",
+        "Underwater vase: 2"
+      ]
+    },
+    {
+      "id": "area-212",
+      "name": "Skelos Badlands",
+      "firstSeen": "05-skelos-and-crystal-glacier",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Lava lizards I",
+        "Lava lizards II",
+        "Dem bones"
+      ],
+      "talisman": "Ancient Bone",
+      "powerup": "Invincibility: 16 enemies, 15 seconds",
+      "chests": [
+        "Basket: 11",
+        "Metal vase: 10",
+        "Fuse vase: 1",
+        "Question mark jar: 1",
+        "Strong: 1"
+      ],
+      "skillPoints": [
+        "Catbat quartet",
+        "All cacti"
+      ]
+    },
+    {
+      "id": "area-211",
+      "name": "Crystal Glacier",
+      "firstSeen": "05-skelos-and-crystal-glacier",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Draclet cave",
+        "George the snow leopard"
+      ],
+      "talisman": "Ice Crystal",
+      "powerup": "Superfly: 15 enemies, 40 seconds",
+      "payments": [
+        "Bridge: 200"
+      ],
+      "chests": [
+        "Basket: 12",
+        "Metal vase: 20",
+        "Fuse vase: 4"
+      ]
+    },
+    {
+      "id": "area-214",
+      "name": "Breeze Harbor",
+      "firstSeen": "06-breeze-harbor-and-zephyr",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Gear grab",
+        "Mine blast"
+      ],
+      "talisman": "Glass Anchor",
+      "powerup": "Spring jump: 14 enemies",
+      "chests": [
+        "Basket: 16",
+        "Metal vase: 13",
+        "Strong: 3"
+      ]
+    },
+    {
+      "id": "area-213",
+      "name": "Zephyr",
+      "firstSeen": "06-breeze-harbor-and-zephyr",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Cowlek corral I",
+        "Cowlek corral II",
+        "Sowing seeds I",
+        "Sowing seeds II"
+      ],
+      "talisman": "Ruby Bomb",
+      "powerup": "Superflame: 2 enemies, 30 seconds",
+      "chests": [
+        "Basket: 19",
+        "Metal vase: 15",
+        "Balloon vase: 2",
+        "Question mark jar: 1",
+        "Strong: 3"
+      ]
+    },
+    {
+      "id": "area-221",
+      "name": "Metro Speedway",
+      "firstSeen": "07-metro-speedway-and-scorch",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Grab the Loot"
+      ],
+      "skillPoints": [
+        "Under 1:15"
+      ]
+    },
+    {
+      "id": "area-215",
+      "name": "Scorch",
+      "firstSeen": "07-metro-speedway-and-scorch",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Barrel of Monkeys",
+        "Capture the flags"
+      ],
+      "talisman": "Emerald Scarab",
+      "powerup": "Superflame: 20 enemies, 30 seconds",
+      "chests": [
+        "Basket: 18",
+        "Metal vase: 12",
+        "Fuse vase: 9",
+        "Strong: 1"
+      ],
+      "skillPoints": [
+        "All trees"
+      ]
+    },
+    {
+      "id": "area-216",
+      "name": "Fracture Hills",
+      "firstSeen": "08-fracture-hills-and-magma-cone",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Free the faun",
+        "Alchemist escort",
+        "Earthshaper bash"
+      ],
+      "talisman": "Bronze Flute",
+      "powerup": "Supercharge: 14 enemies",
+      "chests": [
+        "Basket: 17",
+        "Metal vase: 13",
+        "Strong: 1"
+      ],
+      "skillPoints": [
+        "3 laps of supercharge"
+      ]
+    },
+    {
+      "id": "area-217",
+      "name": "Magma Cone",
+      "firstSeen": "08-fracture-hills-and-magma-cone",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Crystal geysers I",
+        "Crystal geysers II",
+        "Party crashers"
+      ],
+      "talisman": "Volcano Idol",
+      "powerup": "Superfly: 2 enemies, 60 seconds",
+      "payments": [
+        "Elevator: 200"
+      ],
+      "chests": [
+        "Basket: 15",
+        "Metal vase: 12",
+        "Fuse vase: 4",
+        "Balloon vase: 3"
+      ]
+    },
+    {
+      "id": "area-218",
+      "name": "Shady Oasis",
+      "firstSeen": "09-shady-oasis-icy-speedway-gulp",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Catch 3 thieves",
+        "Free Hippos"
+      ],
+      "talisman": "Mystic Lamp",
+      "powerup": "Invincibility: 18 enemies, 60 seconds",
+      "chests": [
+        "Basket: 16",
+        "Metal vase: 12",
+        "Fuse vase: 1",
+        "Question mark jar: 1",
+        "Strong: 1",
+        "Headbash chest: 1"
+      ]
+    },
+    {
+      "id": "area-220",
+      "name": "Icy Speedway",
+      "firstSeen": "09-shady-oasis-icy-speedway-gulp",
+      "world": "Autumn Plains",
+      "gems": 400,
+      "orbs": [
+        "Parasail through Rings"
+      ],
+      "skillPoints": [
+        "Under 1:15"
+      ]
+    },
+    {
+      "id": "area-219",
+      "name": "Gulp's Overlook",
+      "firstSeen": "09-shady-oasis-icy-speedway-gulp",
+      "world": "Autumn Plains",
+      "skillPoints": [
+        "Perfect",
+        "Hit Ripto"
+      ]
+    },
+    {
+      "id": "area-222",
+      "name": "Winter Tundra",
+      "firstSeen": "10-headbash-and-mystic-marsh",
+      "world": "Winter Tundra",
+      "gems": 400,
+      "orbs": [
+        "On the tall wall",
+        "Top of the waterfall",
+        "Smash the rock"
+      ],
+      "payments": [
+        "Headbash: 1000",
+        "Canyon Speedway: 200"
+      ],
+      "chests": [
+        "Basket: 11",
+        "Metal vase: 14",
+        "Headbash chest: 1",
+        "Headbash rock: 6"
+      ]
+    },
+    {
+      "id": "area-223",
+      "name": "Mystic Marsh",
+      "firstSeen": "10-headbash-and-mystic-marsh",
+      "world": "Winter Tundra",
+      "gems": 400,
+      "orbs": [
+        "Fix the fountain",
+        "Very versatile thieves!",
+        "Retrieve professor's pencil"
+      ],
+      "powerup": "Spring jump: 20 enemies",
+      "chests": [
+        "Basket: 13",
+        "Metal vase: 8",
+        "Fuse vase: 3",
+        "Underwater vase: 5",
+        "Balloon vase: 1"
+      ]
+    },
+    {
+      "id": "area-224",
+      "name": "Cloud Temples",
+      "firstSeen": "11-cloud-temples-and-canyon",
+      "world": "Winter Tundra",
+      "gems": 400,
+      "orbs": [
+        "Agent Zero's secret hideout",
+        "Ring tower bells",
+        "Break down doors"
+      ],
+      "powerup": "Freeze breath: 21 enemies, 32 seconds",
+      "chests": [
+        "Basket: 25",
+        "Metal vase: 17",
+        "Strong: 1",
+        "Headbash chest: 1"
+      ]
+    },
+    {
+      "id": "area-228",
+      "name": "Canyon Speedway",
+      "firstSeen": "11-cloud-temples-and-canyon",
+      "world": "Winter Tundra",
+      "gems": 400,
+      "orbs": [
+        "Shoot down balloons"
+      ],
+      "skillPoints": [
+        "Under 1:10"
+      ]
+    },
+    {
+      "id": "area-226",
+      "name": "Robotica Farms",
+      "firstSeen": "12-robotica-farms-and-metropolis",
+      "world": "Winter Tundra",
+      "gems": 400,
+      "orbs": [
+        "Exterminate crow bugs",
+        "Switch on bug light",
+        "Clear tractor path"
+      ],
+      "powerup": "Supercharge: 15 enemies",
+      "chests": [
+        "Basket: 22",
+        "Metal vase: 19",
+        "Question mark jar: 1",
+        "Strong: 1"
+      ]
+    },
+    {
+      "id": "area-225",
+      "name": "Metropolis",
+      "firstSeen": "12-robotica-farms-and-metropolis",
+      "world": "Winter Tundra",
+      "gems": 400,
+      "orbs": [
+        "Conquer invading cows",
+        "Shoot down sheep saucers I",
+        "Shoot down sheep saucers II",
+        "Ox bombing"
+      ],
+      "powerup": "Superfly with superflame: 1 enemy, 60 seconds",
+      "chests": [
+        "Metal vase: 19",
+        "Fuse vase: 4",
+        "Balloon vase: 5",
+        "Strong: 2",
+        "Headbash chest: 2"
+      ]
+    },
+    {
+      "id": "area-227",
+      "name": "Ripto's Arena",
+      "firstSeen": "13-ripto-and-dragon-shores",
+      "world": "Winter Tundra",
+      "skillPoints": [
+        "Perfect"
+      ]
+    },
+    {
+      "id": "area-229",
+      "name": "Dragon Shores",
+      "firstSeen": "13-ripto-and-dragon-shores",
+      "world": "Dragon Shores"
+    }
+  ]
+}

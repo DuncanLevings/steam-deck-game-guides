@@ -16,7 +16,6 @@ Press **Y** during a glide. Spyro stops gliding, flutters upward a little and th
 
 - Hover **just before** you reach the ledge, not when you're already below it.
 - Keep pushing the left stick **forward** during the hover.
-- You get one hover per jump.
 - To drop straight down onto something below you, hover above it.
 
 ## Charging and turning

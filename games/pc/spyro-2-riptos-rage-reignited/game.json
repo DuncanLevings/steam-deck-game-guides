@@ -5,13 +5,13 @@
   "series": "spyro",
   "platform": "pc",
   "edition": "Spyro Reignited Trilogy (Steam), second game",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "13-ripto-and-dragon-shores",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam (Proton)",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Valve lists it as Deck Verified. Use Windowed 1280×800, cap 30 in the game, shadows Low. Not yet checked on this Deck.",
     "verified": false
   },
   "difficulty": {
@@ -51,6 +51,63 @@
     "10-bosses",
     "11-completion"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "levels",
+      "title": "Levels",
+      "file": "data/levels.json",
+      "summaryFields": [
+        "gems",
+        "orbs"
+      ],
+      "searchFields": [
+        "name",
+        "orbs",
+        "talisman"
+      ],
+      "fields": [
+        {
+          "key": "world",
+          "label": "World",
+          "kind": "enum"
+        },
+        {
+          "key": "gems",
+          "label": "Gems",
+          "kind": "number"
+        },
+        {
+          "key": "orbs",
+          "label": "Orbs",
+          "kind": "list"
+        },
+        {
+          "key": "talisman",
+          "label": "Talisman",
+          "kind": "text"
+        },
+        {
+          "key": "powerup",
+          "label": "Powerup",
+          "kind": "text"
+        },
+        {
+          "key": "payments",
+          "label": "Moneybags",
+          "kind": "list"
+        },
+        {
+          "key": "chests",
+          "label": "Chests",
+          "kind": "list"
+        },
+        {
+          "key": "skillPoints",
+          "label": "Skill points",
+          "kind": "list"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

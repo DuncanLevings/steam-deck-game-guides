@@ -10,6 +10,8 @@
 - [S107] Push Square — https://www.pushsquare.com/guides/spyro-reignited-trilogy-all-spyro-2-riptos-rage-skill-points-and-how-to-complete-them — used for: skill points, bosses
 - [S108] SteamAH — https://steamah.com/spyro-reignited-trilogy-all-50-skill-points/ — used for: skill points
 - [S109] Tom's Guide — https://www.tomsguide.com/us/spyro-reignited-trilogy-skill-points-guide,review-5937.html — used for: skill points
+- [S110] Steam Community, trolley thread — https://steamcommunity.com/app/996580/discussions/0/1633040337768066562/ — used for: the 1280 × 720 fix
+- [S111] PowerPyx on YouTube — https://www.youtube.com/@PowerPyx — used for: linked achievement videos (not watched)
 - [D001] The game's own files, build 3849171 — used for: counts, gates, prices, powerups, timers
 
 ## Conflicts & open questions

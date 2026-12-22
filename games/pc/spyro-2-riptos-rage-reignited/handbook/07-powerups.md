@@ -14,7 +14,7 @@ Walk through as often as you like. Going through again refills the timer.
 
 ## The six powerups
 
-- **Superfly**: free flight. **A** goes up. Land and it's still running until the time is up.
+- **Superfly**: free flight. **A** goes up. It runs until the time is up.
 - **Superflame**: long, strong fireballs that break metal and strong chests.
 - **Supercharge**: a very fast charge that lasts as long as you keep charging.
 - **Spring jump**: one very high jump.
@@ -26,6 +26,7 @@ Walk through as often as you like. Going through again refills the timer.
 - **Glimmer**: superfly, 10 enemies, 22 seconds.
 - **Idol Springs**: supercharge, 8 enemies.
 - **Colossus**: spring jump, 11 enemies.
+- **Hurricos**: supercharge. The gate shows how many enemies are left.
 - **Sunny Beach**: superflame, 11 enemies, 24 seconds.
 - **Aquaria Towers**: superflame, 14 enemies, 40 seconds.
 - **Skelos Badlands**: invincibility, 16 enemies, 15 seconds.

@@ -6,7 +6,7 @@ Written in Stage 3 by source-notes/tools/make-skeleton.mjs, which refuses to run
 |---|---|---|---|
 | 00-setup | Setup | 20m | 0 |
 | 01-glimmer-and-colossus | Glimmer, Colossus and Swim | 70m | 13 |
-| 02-idol-springs-and-hurricos | Idol Springs and Hurricos | 75m | 15 |
+| 02-idol-springs-and-hurricos | Idol Springs and Hurricos | 95m | 15 |
 | 03-sunny-beach-and-aquaria | Sunny Beach, Aquaria Towers and Ocean Speedway | 85m | 13 |
 | 04-crush-and-climb | Crush, Climb and the way back | 65m | 10 |
 | 05-skelos-and-crystal-glacier | Skelos Badlands and Crystal Glacier | 80m | 14 |
@@ -18,7 +18,7 @@ Written in Stage 3 by source-notes/tools/make-skeleton.mjs, which refuses to run
 | 11-cloud-temples-and-canyon | Cloud Temples and Canyon Speedway | 60m | 9 |
 | 12-robotica-farms-and-metropolis | Robotica Farms and Metropolis | 65m | 11 |
 | 13-ripto-and-dragon-shores | Ripto and Dragon Shores | 80m | 7 |
-| **Total** | 14 phases | 16h 20m | 152 |
+| **Total** | 14 phases | 16h 40m | 152 |
 
 ## Item to phase
 

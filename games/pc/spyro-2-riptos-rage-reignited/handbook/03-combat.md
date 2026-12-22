@@ -26,7 +26,7 @@ Stand still, line up the target in the middle of the view, and aim a little abov
 - **Earthshapers**, the big stone giants: charge them backward into lava, or onto a red cross in Magma Cone. Later you can headbash them.
 - **Robo Bees** in Robotica Farms: spit something at them.
 - **Metal sharks** in Aquaria Towers: only superflame destroys them, and one touch kills you.
-- **Metal beetles** in Robotica Farms: headbash them.
+- **Metal beetles** in Robotica Farms: charge them onto their back, then headbash them.
 
 ## Common mistakes
 

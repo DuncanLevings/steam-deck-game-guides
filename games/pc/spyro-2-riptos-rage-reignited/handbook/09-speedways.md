@@ -37,4 +37,4 @@ Use the same order as your complete run and cut the turns between groups.
 ## Common mistakes
 
 - **Going back for one missed target early on.** Finish the group nearby, then return.
-- **Hitting water or a wall.** Both end the run.
+- **Hitting water.** It ends the run.

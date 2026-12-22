@@ -26,7 +26,7 @@ Done when: the game is installed, the default layout is active and R4 is unassig
 1. Start the **Game Guides** shortcut first, then the game. If Steam asks to quit an app, choose **Cancel**.
 2. Press **R4**. The guide comes up. In Gaming Mode the game is paused.
 3. Press **R4** again. The game carries on from the same moment.
-4. Switch while standing still on safe ground. Never switch during a speedway, a powerup or a boss, or while the saving icon shows.
+4. Switch while standing still on safe ground. Never switch during a speedway, a powerup, a boss or the trolley ride in Breeze Harbor, or while the saving icon shows.
 5. Desktop Mode doesn't pause the game, so press **Menu** first there.
 
 Done when: you've switched to the guide and back, and the game carried on where it was.
