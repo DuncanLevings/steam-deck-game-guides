@@ -10,4 +10,4 @@
 - Sources or private captures unavailable: none blocking. The ROM and Redux patch build live in source-notes/rom/ (git-ignored).
 - Next bounded investigation: fold in relay R07 (RetroAchievements and Redux) when the owner returns it; then set status complete. Remaining Stage 5 items: preview at the largest font with phases revealed; on-device checks in to-confirm.md.
 - Search/time budget and stopping condition: Stage 2 budget spent; only named gaps above.
-- Gate / owner checkpoint status: research gate and skeleton approved; guide written 2026-12-21; awaiting owner answers on the end-of-run questions (RetroAchievements with Redux, rupee/potion plan).
+- Gate / owner checkpoint status: research gate and skeleton approved; guide written 2026-12-21; owner keeps Redux as the intended setup (2026-12-21, gate.md); R07 open to confirm RetroAchievements behaviour with Redux.
