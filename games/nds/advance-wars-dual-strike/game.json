@@ -6,18 +6,18 @@
   "platform": "nds",
   "edition": "North American release",
   "cover": "media/cover.jpg",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "m15-final-check",
   "goal": "full-100",
   "device": {
-    "runsVia": "DS emulator on Steam Deck",
+    "runsVia": "RetroArch (Steam) with a DS core",
     "compat": "unknown",
-    "notes": "Device setup is pending verification.",
+    "notes": "Large touch screen beside a smaller top screen, with a swap button. Unconfirmed on the Deck.",
     "verified": false
   },
   "difficulty": {
-    "setting": "Hard Campaign",
-    "notes": "Plan the normal campaign clear and Hard Campaign progression."
+    "setting": "S rank on both campaigns and every War Room map",
+    "notes": "The Hard Campaign is the hardest setting. It opens once the Normal Campaign is cleared. An S rank needs 280 of 300 points."
   },
   "theme": {
     "family": "advance-wars"
@@ -453,7 +453,7 @@
         },
         {
           "key": "others",
-          "label": "Enemy units at the start",
+          "label": "Other armies at the start (your second army included)",
           "kind": "text"
         },
         {

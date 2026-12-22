@@ -2,12 +2,25 @@
 id: "p02-hard-team"
 title: "Set skills for the Hard Campaign"
 spoilerTitle: "Set skills for the Hard Campaign"
-summary: "Spend the ranks earned so far on skills for the Hard Campaign team."
+summary: "Equip skills on the commanders you will use most in the Hard Campaign."
 est: 10m
 ---
 
-Spend the ranks earned so far on skills for the Hard Campaign team. This draft phase is awaiting step details.
+The War Room maps gave your commanders their first ranks. Spend them now. The computer never has skills, so this is a free advantage.
 
-<!-- Stage 3 stub: planned steps (title · kind / priority · coverage). Steps are written in Stage 4.
-- Pick skills for the Hard Campaign team · prep / required · -
--->
+:::step{#p02-hard-team-skills kind=prep priority=required est=10m learn="hb:07-skills-and-levelling#skills-worth-using"}
+### Equip skills for the Hard Campaign
+On the commander screen before a battle, press **X** on a commander to open their skills. Ranks 1 to 4 each give a slot.
+
+| Type | Take first |
+|---|---|
+| Tank and foot commanders, such as Max, Jess, Sami | Bruiser, Slam Guard |
+| [Grit](db:cos/grit) | Sharpshooter, Snipe Guard |
+| Anyone on a map with bases | Sale Price, from rank 3 |
+| Anyone who captures the HQ | Invader, from rank 3 |
+| All-rounders, such as Andy, Jake, Kanbei | Bruiser, Sharpshooter |
+
+Check the skills again whenever someone gains a rank. Each phase of the Hard Campaign names the commanders it was planned for.
+
+Done when: every commander with a rank has a skill in each open slot.
+:::

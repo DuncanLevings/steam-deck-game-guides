@@ -6,7 +6,7 @@ Accessed 2026-12-22. "Reviewed" means read for this pack, not only saved.
 
 | Id | Source | Capture | Reviewed | Missing or blocked |
 |---|---|---|---|---|
-| D01 | The game's own data, US release | decoded in part | Units, damage, maps, deployments, scoring, EXP, COs, shop, medals: [data.md](data.md), [maps-data.md](maps-data.md) | Terrain tables, Power counter, Combat maps |
+| D01 | The game's own data, US release | decoded in part | Units, damage, maps, deployments, scoring, EXP, COs, shop, medals: [data.md](data.md), [maps-data.md](maps-data.md) | Power counter, Combat maps |
 | S001 | Nintendo, [official US manual](https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/DS_Advance_Wars_Dual_Strike) | PDF and text | Controls, saving, menus, modes, Combat, Survival |  |
 | S002 | [AWRev](https://awrev.com/awdssecrets.php): Normal Campaign, Hard Campaign, Survival, COs, units, terrain, secrets | raw, 8 pages | Secrets, COs, terrain, tips and Survival; campaign pages compared with S008 on one mission | Hard Campaign appears to cover only missions 2 to 6; Survival only Money |
 | S003 | EgalLau37, [Dual Strike w/ Sturm](https://github.com/EgalLau37/AWDS-w-Sturm) | README, update notes, patch 1.11.91 | Update notes for scope, saves, scoring, Combat and shop; patch compared with the ROM | What each new unlock needs, for the Sturm phase |

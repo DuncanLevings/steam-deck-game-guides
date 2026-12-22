@@ -37,7 +37,7 @@ Each part is 0 to 100, whole numbers, rounded down. **S is 280 or more, A 250, B
 
 - **Speed:** 100 if the day count is no higher than the map's day limit. After that it falls in a straight line and reaches 0 at four times the limit.
 - **Power:** 1,000 × the player's kill counter ÷ the number of enemy units, at most 100. A counter of a tenth of the enemy's units gives 100. The counter (player record + 30) is probably the most units destroyed in one day; the code that raises it was not found.
-- **Technique:** in the Campaign, 120 minus the percentage of units lost, at most 100. **In every other mode, including the War Room, 110 minus that percentage.** So full marks allow losses up to 20% in the Campaign and 10% elsewhere. Units of all armies on the player's side count.
+- **Technique:** in the Campaign, 120 minus the percentage of units lost, at most 100. **In every other mode, including the War Room, 110 minus that percentage.** So full marks allow losses up to 20% in the Campaign and 10% elsewhere. Units of all armies on the player's side count, on the same front. The total (`0x20ea240`) runs Speed, Power and Technique **once**, and Power and Technique read only the front selected by `0x27c0284`. So in a DS Battle only one front seems to count, probably the main one. Which index is set at that moment wasn't traced (TC-11).
 - **Bonus points:** added for destroyed map features, worth 30, 20, 10, 5 and 40 each by type. They count toward shop points, not the rank. Hard Campaign doubles the total.
 - Versus scores are halved.
 
@@ -50,6 +50,15 @@ Award code `0x20e9c24`, multiplier `0x20e9bec`, rank `0x20e5450`.
 - **Each CO gets the full award; it isn't split.** So two COs without skills earn 3.0 in total for a map, the most of the four. S005's Muck Amok clear gave every CO 982, just under that mission's 990-point maximum.
 - Campaign: 1.0 for each CO, or 2.0 for a CO without a partner, except in Normal missions 2 to 9, which always use 1.0.
 - Hard Campaign doubles the score first, so it doubles EXP too. The game's own text says Hard Combat gives double points and Brutal Combat triple.
+
+## Terrain (Stage 4)
+
+- **Tile to terrain:** table in `/bmap/003`, read by `tools/terr.mjs`. The low 5 bits are the terrain, the rest the owner.
+- **Defence stars** (`0x22f4ccc`, 24-byte records): plain 1, forest 2, properties 3, HQ 4, mountain 4, reef 1.
+- **Movement costs** (`0x22f4718`, 9 classes of 32): four tables, for normal, Prairie Dog, Pathfinder and both skills. They aren't weather tables. Lash's own table is at `0x22f4b98`.
+- **Special codes:** 17 silo (21 on Missile Plains), 18 used silo, 20 lab (only on the three lab missions), 22 Com Tower.
+- **Shop unlocks:** colours need the commander, and Rachel, Max and Colin also a story flag. Versus maps are always on sale. War Room maps need the War Room to be open.
+- **CO rows 23 and 24** are Javier and Grimm. The name list in `co.mjs` has them the other way round.
 
 ## Saves and repeats (from the code)
 
