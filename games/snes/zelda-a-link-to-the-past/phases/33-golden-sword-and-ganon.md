@@ -46,16 +46,16 @@ Done when: the Golden Sword is on **B**.
 
 ::::step{#33-golden-sword-and-ganon-hoard kind=achievement priority=required est=2m achievement="link-builds-a-treasure-hoard" learn="hb:12-checklist-and-missables#achievements-as-a-checklist" at="Right after"}
 ### Check the every-item achievement
-The Golden Sword is the last upgrade, so the achievement for owning every item, piece of equipment and upgrade unlocks with it.
+The Golden Sword is the last upgrade, so it completes the achievement for owning every item, piece of equipment and upgrade.
 
-1. If it didn't, press **Start** and look for an empty slot in the item menu, then at the equipment below it: the sword, shield (Mirror Shield), mail (Red Mail), gloves (Titan's Mitt), boots, flippers, Moon Pearl and half magic. Check the bomb and arrow capacities too: all seven upgrades of each make 50 bombs and 70 arrows.
+1. Press **Start** and look for an empty slot in the item menu, then at the equipment below it: the sword, shield (Mirror Shield), mail (Red Mail), gloves (Titan's Mitt), boots, flippers, Moon Pearl and half magic. Check the bomb and arrow capacities too: all seven upgrades of each make 50 bombs and 70 arrows.
 2. Fetch whatever is missing before going on.
 
 :::variant{when="mod:redux"}
 All upgrades make 60 bombs and 99 arrows.
 :::
 
-Done when: the every-item achievement has unlocked.
+Done when: the item menu has no empty slot, all that equipment shows and bombs and arrows are at their maximum.
 ::::
 
 :::step{#33-golden-sword-and-ganon-backup kind=info priority=required est=4m learn="hb:01-basics#saving-and-continuing" at="On top of the Pyramid"}
@@ -77,7 +77,7 @@ Done when: slot 2 shows the same name as File 1, and you're on the Pyramid in Fi
 **Prep:** the **Golden Sword**, the **Bow** with **silver arrows** (at least 4 arrows), and the **Fire Rod** (or the Lamp) with plenty of magic. Full hearts and full magic: drink a Blue Potion first if either isn't full.
 
 - **The rule:** one hit of any kind fails the achievement. Don't use the **Magic Cape** or the **Cane of Byrna**.
-- **If you're hit:** press **R3** before the fight ends, load **File 1** (top of the Pyramid), drink a potion if needed and drop in again.
+- **If you're hit** (hearts drop or Link flashes), or you use the Cape or Cane of Byrna: press **R3** before the fight ends, load **File 1** (top of the Pyramid), drink a potion if needed and drop in again.
 - Only the sword hurts him at first; arrows matter only at the very end.
 
 :::threats

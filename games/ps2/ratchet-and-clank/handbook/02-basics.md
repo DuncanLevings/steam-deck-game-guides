@@ -78,11 +78,14 @@ Since each hit costs one unit whatever its size, going from 4 to 8 doubles how m
 
 **Dying** puts you back at the last checkpoint of the planet. You keep your bolts and anything you collected; ammo you fired is gone, and enemies you killed since the checkpoint may be back. Timed challenges and counters (a race, a no-damage run) start again from their beginning.
 
-**Saving is automatic.** The game writes to the memory card on its own: when you land on a planet, at checkpoints, when a mission ends and when you pick up a gold bolt. A death never saves. This guide doesn't use any other kind of save, and never the emulator kind.
+**Saving is mostly automatic.** The game writes to the memory card on its own: when you land on a planet, at checkpoints, when a mission ends and when you pick up a gold bolt. A death never saves.
 
-- **There's no reset combo.** To go back to your last save, quit the game and start it again ([setup](step:00-setup-reset-and-exit)).
+**You can also save by hand:** pause (**Start**) → **Options** → **Save**, and pick one of the **5 slots**. **Load** on the same page loads one. Whichever slot you last started a game on, saved to or loaded from becomes the one the autosaves write to.
+
+- **One slot is enough for the route.** If you want a safety copy before a one-try challenge, save it to a second slot. If the attempt goes wrong, quit to the title screen and load that slot: it's the game's own save, so that's a normal retry. Afterwards, save to your main slot again, because autosaves now go to the slot you loaded.
+- **There's no reset combo.** To go back to a save, use **Quit Game** in the Options page and load from the title screen ([setup](step:00-setup-reset-and-exit)).
 - **Be careful after a bad result.** An autosave can fire just after something goes wrong (a failed one-try challenge, for example). Where a step depends on one attempt, it says so up front.
-- The launcher's save backups are for a damaged card only, never to undo what happened in play.
+- Only the game's own saves are used. Never use the launcher's save backups or save editor to undo what happened in play: the backups are for a damaged card only.
 
 ## Bolts and vendors
 

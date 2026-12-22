@@ -65,7 +65,7 @@ Done when: your wallet reads 999.
 
 ::area[Pond of Happiness]{ends="you leave the pond"}
 
-::::step{#24-rupees-and-the-pond-bombs kind=collect priority=required est=8m achievement="ready-to-blow" collects="up-bombs-max" learn="hb:07-equipment-and-upgrades#bomb-and-arrow-capacity" at="First, bombs" verify="This setup's bomb capacity runs 20 to 60, so the achievement's 50 is reached at the sixth upgrade; whether the achievement still fires as listed is untested here. To be confirmed while playing" verifyWhen="mod:redux"}
+::::step{#24-rupees-and-the-pond-bombs kind=collect priority=required est=8m achievement="ready-to-blow" collects="up-bombs-max" learn="hb:07-equipment-and-upgrades#bomb-and-arrow-capacity" at="First, bombs" verify="This setup's bomb capacity runs 20 to 60, so the achievement's 50 is reached at the sixth upgrade; whether the listed 50 still applies to this setup is untested here. To be confirmed while playing" verifyWhen="mod:redux"}
 ### Raise bomb capacity to the maximum
 Bombs come first: the mire boss needs them.
 

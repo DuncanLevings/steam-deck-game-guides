@@ -3,27 +3,18 @@ id: 11-gemlik-oltanis
 title: "Gemlik Base and Oltanis"
 spoilerTitle: "Planets 15 and 16"
 summary: "Shoot down Qwark, open the first gold weapon room, then Oltanis: Morph-o-Ray, PDA and four gold bolts."
-est: 90m
+est: 100m
 ---
 
 Clear the base in orbit and shoot down Qwark, then work through Oltanis in mission order so the last gold bolt and the streetlight run come together at the end.
 
 ::area[Gemlik Base]{ends="you fly to Oltanis"}
 
-:::step{#11-gemlik-oltanis-tang kind=achievement priority=required achievement="ra-alright-wheres-my-damn-tang" est=5m at="From the landing pad, before you fire anything" missable="This playthrough only: the first weapon or wrench hit on the base, a death, or the base's enemies running out ends it until Challenge Mode replays the base" ifSkipped="Challenge Mode replays the base with all its enemies, so the attempt can wait for that run." affects="23-challenge-batalia-hoven-tang" verify="No source explains how to kill enemies here without weapons or the wrench, and nobody gives a count of the base's non-respawning enemies. The candidates below are untested ideas. To be confirmed while playing"}
-### Try for 30 kills without weapons or the wrench
-The achievement **Alright Where's My Damn Tang** wants 30 enemy kills on this base with no weapon fired, no wrench swing or throw, and no death. Enemies that respawn, such as the birds from spawners, don't count.
-
-1. From landing, keep every weapon and the wrench holstered.
-2. Count kills you cause without attacking: enemies caught when a **Chemical Tube** or **TNT crate** blows up next to them, and enemies hit by other enemies' fire.
-3. Keep a running count yourself. Stop the attempt the moment you need a weapon to survive or progress, then play the base normally.
-
-Done when: you've counted 30 such kills without dying, in one life. If you stop the attempt, tap **Skip** instead of ticking and use [the Challenge Mode retry](step:23-challenge-batalia-hoven-tang).
-:::
-
 :::step{#11-gemlik-oltanis-sitting-ducks kind=collect priority=required est=20m at="Through the base, ending in the spawner arena" collects="skill-point-sitting-ducks" achievement="ra-sitting-ducks" learn="hb:05-gold-bolts-skill-points#skill-points"}
 ### Destroy every cargo shuttle on the way through
 **Sitting Ducks** pays out when the last **cargo shuttle** dies. They're parked on the base's buildings, and a destroyed one stays destroyed, so you can pick them off as you see them.
+
+Leave the **TNT crates** and any crates you don't need unbroken: the Tang attempt later in this phase needs them.
 
 1. Fight through the base. Knock out each glowing **shield tower** with the [Devastator](db:weapons/item-11) to drop the force field it powers. Kill **turret guards** from behind.
 2. Each time you come out under open sky, look across the building tops for small parked shuttles and shoot them with the Devastator or the [Visibomb Gun](db:weapons/item-13).
@@ -88,6 +79,24 @@ Done when: the Gemlik Base gold bolt is collected.
 5. If you're tracking the Metal Detector count, sweep the landing strip with it before leaving.
 
 Done when: you've seen the room and flown to Oltanis.
+:::
+:::step{#11-gemlik-oltanis-tang kind=achievement priority=required achievement="ra-alright-wheres-my-damn-tang" est=15m at="Land on Gemlik Base again after the gold weapon room" ifSkipped="Gemlik Base can be retried on any later visit, and Challenge Mode replays it too." affects="23-challenge-batalia-hoven-tang"}
+### Get 30 kills on Gemlik Base without weapons
+The achievement **Alright Where's My Damn Tang** wants 30 enemy kills on the base with no weapon fired, no melee hit and no death. Enemies from spawners don't count. The base has 89 that do. Your run through the base already did the prep: the shield towers and turrets you destroyed stay destroyed.
+
+- **Allowed:** the **Taunter** and the **Swingshot**. Players who cleared it report that neither counts as a weapon. Holding the wrench is fine; swinging or throwing it is not, and that includes breaking crates with it.
+- **What does the killing:** the **flame-throwing enemies**. Lure fliers and other enemies into their fire with the Taunter. Chemical Tubes and TNT crates also kill whatever is near them when they burst.
+- **Don't** break TNT crates or other crates you don't need. They don't come back, and you need them for kills.
+- **Health:** break health crates with the Thruster-Pack instead of the wrench, for example a Power Slam (**R1** in the air) onto the crate. Health crates come back, and players report this doesn't spoil the attempt.
+- **The big spawner arena at the end is a trap.** Its spawned enemies don't count. Aim to reach 30 before you get there. The arena's first enemies, before any respawn, still count.
+
+1. After the Qwark fight and the gold weapon room, fly off and land on Gemlik Base again, so the base fills back up.
+2. If a bomber ship is in the first hangar again, destroy it with the [Visibomb Gun](db:weapons/item-13) now, before you start counting.
+3. Then put away every weapon. Select the **Taunter** and keep it or the Swingshot in hand for the rest of the attempt.
+4. Work forward slowly. At each group, honk so fliers and commandos chase you past the flame-throwers, and step back while they burn each other. Lure enemies onto tubes and TNT where you find them.
+5. Count every kill yourself. Using a weapon or dying ends the attempt.
+
+Done when: you've counted 30 kills this way in one life. If it fails, leave the planet, come back and start again from step 2, or tap **Skip** and use [the Challenge Mode retry](step:23-challenge-batalia-hoven-tang).
 :::
 
 ::area[Oltanis]{ends="you fly to Quartu"}
@@ -171,9 +180,11 @@ Note the streetlights on the second and last platforms: they're for the next ste
 Done when: gold bolt 4 is collected and you're back at the ship.
 :::
 
-::::step{#11-gemlik-oltanis-shattered-glass kind=collect priority=required est=10m at="After gold bolt 4" collects="skill-point-shattered-glass" achievement="ra-shattered-glass" verify="Only one walkthrough says the lights must all be broken in one life. The game code shows no life check, but if the lamps come back when you die, it holds. To be confirmed while playing" learn="hb:05-gold-bolts-skill-points#skill-points"}
+::::step{#11-gemlik-oltanis-shattered-glass kind=collect priority=required est=10m at="After gold bolt 4" collects="skill-point-shattered-glass" achievement="ra-shattered-glass" learn="hb:05-gold-bolts-skill-points#skill-points"}
 ### Break all 22 streetlights in one life
-Treat it as one life: if you die partway, assume the broken lights come back and start again from the landing pad. Any weapon or the wrench works. The run ends on the swing path, so falls are the main risk.
+All 22 lights come back whenever you die or fall, and on every new landing on Oltanis, so they must all break in one life. A failed run costs nothing: start again from the landing pad. The run ends on the swing path, so falls are the main risk.
+
+- **Use a blast weapon** (Bomb Glove or Devastator): a blast anywhere near a light breaks it. Other hits, the wrench included, only count on the light's very top.
 
 :::plan
 1. **Landing pad:** 8 lights around your ship's platform.

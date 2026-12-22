@@ -22,13 +22,13 @@ The last collection phase before the final tower. The digging game holds the fin
 3. You have **30 seconds**, and **Y** digs with a shovel he lends you. Each hole has a 1-in-8 chance each of a red (20), blue (5) or green (1) rupee or a magic jar; most give nothing.
 4. Dig, take one step, dig again. Whatever comes up hops out beside you: step onto it to collect it, then dig again from there. Holes south of the man's gap pay nothing, so stay inside the field.
 5. When time runs out, gather anything left on the ground before you leave.
-6. Count what one play earned. If it's under 100, talk to him again and pay for another.
+6. Count what one play earned: note the rupee counter just after paying and compare it after you've picked everything up. If it rose by less than 100, talk to him again and pay for another.
 
 :::variant{when="mod:redux"}
 The Flute is called the **Ocarina** here.
 :::
 
-Done when: one play has earned 100 rupees or more and the He's a Golddigger pop-up has appeared.
+Done when: one play has raised the counter by 100 rupees or more.
 ::::
 
 :::step{#30-dark-world-completion-hearts kind=collect priority=required est=15m achievement="love-the-past" collects="poh-22-digging-game" learn="hb:04-health-and-healing#pieces-of-heart-and-heart-containers" at="The same field"}
@@ -41,14 +41,14 @@ The Piece of Heart can only come from the **25th hole or later** in a single pla
 4. No piece? Pay again and repeat. Top up with the archery game next door if you run short of 80.
 5. With all 24 pieces and every container, the meter shows **20** hearts.
 
-Done when: you have the digging game's Piece of Heart, 20 hearts, and the Love the Past pop-up has appeared.
+Done when: you have the digging game's Piece of Heart and the meter shows 20 hearts.
 :::
 
 ::area[Dark World loose ends]{ends="the chests and the pond are done"}
 
 :::step{#30-dark-world-completion-chests kind=collect priority=required est=5m achievement="shady-collection" collects="chests-dark-world" learn="hb:12-checklist-and-missables#achievements-as-a-checklist" at="Anywhere in the Dark World"}
 ### Check the Dark World chests are all open
-The Dark World's chest achievement counts **15** chests outside dungeons. The route has opened them all, so the pop-up most likely came when you opened the last one.
+The Dark World's chest achievement counts **15** chests outside dungeons. The route has opened them all.
 
 - Village of Outcasts: bombed hut, C-shaped house: 1 + 1 (phase 14)
 - The mire's west cave (Piece of Heart and 20 rupees): 2 (phase 18)
@@ -57,9 +57,9 @@ The Dark World's chest achievement counts **15** chests outside dungeons. The ro
 - Dark Death Mountain: the hookshot cave: 4 (phase 19)
 - The cave south of the Bomb Shop: 4 (phase 24)
 
-1. If you didn't see the pop-up, go back to any place on the list you skipped and open its chests, using that phase's step.
+1. If you skipped any place on the list, go back and open its chests, using that phase's step.
 
-Done when: all 15 Dark World chests are open and the Shady Collection pop-up has appeared.
+Done when: all 15 Dark World chests are open.
 :::
 
 ::::step{#30-dark-world-completion-pond-catch-up kind=collect priority=recommended est=10m ifSkipped="Bombs or arrows stay below their maximum for the final tower; their achievements are already earned or lost in phase 24." learn="hb:07-equipment-and-upgrades#bomb-and-arrow-capacity" at="Lake Hylia's island"}
@@ -87,9 +87,9 @@ If you left a Village of Outcasts 300-rupee chest shut in phase 14, open it firs
 
 1. Pick either method, or alternate.
 2. Stop when the counter reaches **999**. Watch the counter tick up to its final number before you check.
-3. Don't spend anything until the pop-up appears. The next phase's 10-rupee sword job comes after it.
+3. Once the counter shows 999, the achievement is complete and you can spend again. The next phase's 10-rupee sword job comes after it.
 
-Done when: the counter reads 999 and the Rupee Hoarder pop-up has appeared.
+Done when: the counter reads 999.
 :::
 
 :::step{#30-dark-world-completion-backup kind=info priority=recommended est=3m ifSkipped="A corrupted save would cost the whole file." learn="hb:01-basics#saving-and-continuing" at="The file select screen"}

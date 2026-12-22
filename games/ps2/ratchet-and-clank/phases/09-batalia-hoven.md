@@ -15,12 +15,10 @@ The Magneboots open Batalia's walled city and its turret fight for the Metal Det
 1. From the ship go down the ramp and take the **taxi** on the left. It drops you at the magnetic walkway: walk it with the **Magneboots** and kill the robots that shoot electricity.
 2. On the ground, destroy the spawner machines and the gun robot.
 3. Ignore the two tanks on the left for now: go right and turn the **bolt crank** to connect the bridge. It's your shortcut back if you die.
-4. Go back to the tanks. Blow their turrets off with the **Devastator**, then stop: leave both wrecks standing.
+4. Go back to the tanks and destroy them with the **Devastator**. They're whole again on your next landing, ready for the Eat Lead skill point.
 5. Turn the bolt crank there and go through the doorway for the scene.
 
-::callout[Leave every tank wreck on Batalia standing. Those you don't finish are whole tanks again on your next visit, for the Eat Lead skill point. A destroyed wreck is gone for this playthrough.]{type=warn}
-
-If you haven't ticked [the bolt thief challenge](step:06-batalia-bolt-thieves) yet, shoot any **bolt thief** you see in the walled city.
+If you haven't ticked [the bolt thief challenge](step:06-batalia-bolt-thieves) yet, both thieves that count are back: before you take the taxi, go to the one beside gold bolt 1 near the landing, then the one past the first tank on the straight route, and shoot each as it appears. The thief circling in the walled city carries no bolts and doesn't count.
 
 Done when: the turret scene has played.
 :::

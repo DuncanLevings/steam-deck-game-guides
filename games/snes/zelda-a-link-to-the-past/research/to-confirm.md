@@ -4,10 +4,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
-### 00-setup-achievements (only with mod:redux)
-- **Question and what was tried**: RetroArch hashes the patched Redux copy, not the plain ROM, and RetroAchievements appears to list Redux as its own entry with no achievements. retroachievements.org blocks automated reading; relay R07 asks which hashes the set accepts.
-- **Blocked**: R07 (retroachievements.org is behind a bot check)
-
 ### 00-setup-app-switching
 - **Question and what was tried**: R4 switching and pausing were checked on the Deck with Disgaea 5 Complete on 2026-12-17, not yet with RetroArch, and sleep and wake with it running has not been checked.
 - **Blocked**: nothing; needs a check in play

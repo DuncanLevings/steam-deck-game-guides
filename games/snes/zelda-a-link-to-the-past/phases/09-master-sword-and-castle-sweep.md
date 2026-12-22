@@ -16,7 +16,7 @@ Load your file and choose the **Sanctuary** start. Before pulling the sword, mak
 2. **Granny's Coming Along For the Ride** (Kakariko, [the sweeping woman](step:02-kakariko-and-the-lost-woods-sweeping-woman)): the old woman sweeping outside a house. Sprinkle **Magic Powder** on her (select it, press **Y**), then catch the fairy she becomes with the **Bug-Catching Net**. You need an empty bottle.
 3. **Toppo the Line Thief** ([Toppo](step:04-boots-and-the-eastern-light-world-toppo)): the creature that leaps out of the tall grass south of Link's house and in the Great Swamp. When he jumps up, cut the grass he jumped from. He crashes down and drops an item.
 
-Done when: all three achievements have unlocked.
+Done when: you've caught the running man, bottled the fairy from the sweeping woman and made Toppo drop an item.
 :::
 
 ::area[The Lost Woods]{ends="you leave the woods with the sword"}

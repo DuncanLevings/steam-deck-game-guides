@@ -6,7 +6,7 @@ summary: "Buy the Devastator, ride the grind rail cleanly and catch both bolt th
 est: 55m
 ---
 
-Buy the Devastator, take both of Batalia's infobots and its two gold bolts, and ride the grind rail without a scratch. Leave every tank wreck standing: a later skill point needs them.
+Buy the Devastator, take both of Batalia's infobots and its two gold bolts, and ride the grind rail without a scratch. Fight the tanks any way you like: all of them are whole again every time you land here.
 
 ::area[Batalia]{ends="you fly to Gaspar"}
 
@@ -30,17 +30,19 @@ Done when: the Devastator is in your weapon list and you still have 2,000 bolts.
 Done when: the gold bolt is yours.
 :::
 
-:::step{#06-batalia-bolt-thieves kind=achievement priority=required est=5m at="From the landing to the commando" achievement="ra-pop-ya-some-small-ones-fleeing-first" verify="The game data places three bolt thieves on Batalia: one by the gold bolt 1 building, one near the first tank bridge and one further in. Which two the achievement counts, and the exact spots, aren't in any source. To be confirmed while playing"}
+:::step{#06-batalia-bolt-thieves kind=achievement priority=required est=5m at="From the landing to the commando" achievement="ra-pop-ya-some-small-ones-fleeing-first"}
 ### Kill the bolt thieves before they get away
-**Bolt thieves** are small creatures that run out when you come near, scoop up the bolts lying along their path and then run off. The achievement wants both thieves that carry bolts dead before they escape.
+**Bolt thieves** are small creatures that run out when you come near, scoop up the bolts lying along their path and then run off. The achievement wants the two thieves that carry bolts dead before they escape.
+
+- **The two that count:** the one right beside gold bolt 1, near the landing, and the one further along the straight route, past the first tank.
+- **The third**, in the walled city you reach on a later visit, carries no bolts and never runs off: it just circles. It doesn't count.
 
 1. From now on, keep a fast weapon out (the **Blaster** locks on). One hit kills a thief.
 2. The moment one appears, shoot it. Don't chase it into a crowd of enemies; shoot from where you stand.
-3. Watch for them around the gold bolt 1 building and near the first tank bridge on the straight route.
 
-If one escapes, it's back at its start the next time you land on Batalia (the game doesn't record an escape), so you can try again on the second visit.
+If one escapes, both are back at their starts the next time you land on Batalia, killed or not, so you can try again on the second visit.
 
-Done when: both bolt-carrying thieves are dead in the same visit and neither escaped (killing all three is the safe check). If you reach the commando with one escaped, don't tick this; tap **Later** and try on the next visit.
+Done when: both thieves have died to your shots in this visit, neither escaped. If you reach the commando with one escaped, don't tick this; tap **Later** and try on the next visit.
 :::
 
 ::::step{#06-batalia-jumper kind=collect priority=required est=8m at="The grind rail, right of the ship" collects="skill-point-jumper" achievement="ra-jumper"}
@@ -84,10 +86,10 @@ Done when: Gaspar is on the ship's map.
 2. Note the **mouse house** (a little antenna in the ground) behind the building on the right: you'll come back to it with a helmet that calls a friendly mouse.
 3. Cross the crooked pipe bridge. Break the crates next to it: they hide a passage full of ammo and bolt crates.
 4. Kill the enemies that hide in the grass, turn the **bolt crank** (wrench) to set the bridge, and cross.
-5. Blow the turret off the **tank** with the Devastator, then stop shooting it.
+5. Blow the turret off the **tank** with the Devastator. Once its turret is gone the wreck can't hurt you; finish it or leave it, as you like.
 6. Go into the room past the bridge for ammo and health.
 
-::callout[Never finish off a tank wreck on Batalia. Once its turret is gone it can't hurt you, and an intact wreck is a whole tank again on your next visit. A wreck you destroy is gone for this playthrough, and the Eat Lead skill point needs those tanks.]{type=warn}
+::callout[Every tank on Batalia is whole again each time you land here, wreck or not, so nothing you do to them now costs the later Eat Lead skill point.]{type=tip}
 
 Done when: you're in the shelter room with the ammo and health.
 :::
@@ -106,7 +108,7 @@ Done when: both Batalia gold bolts are yours.
 :::step{#06-batalia-commando kind=story priority=required est=8m at="Shelter room to the commando" achievement="ra-were-screwed"}
 ### Reach the commando for the Orxon infobot
 1. From the shelter room go right and follow the stream down.
-2. At the bottom, kill the two gun robots (the wrench is enough) and the grass hiders. Blow the turret off the tank and leave the wreck.
+2. At the bottom, kill the two gun robots (the wrench is enough) and the grass hiders. Blow the turret off the tank.
 3. Turn both bolt cranks to finish the bridge, climb the ledges up to it and cross.
 4. Watch the scene: the **commando** gives you the infobot for **Orxon**. The magnetic walkway here needs gadgets you don't have yet.
 5. Follow the path to the **taxi** and ride back to the ship.

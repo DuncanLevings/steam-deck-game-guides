@@ -1,0 +1,624 @@
+{
+  "id": "levels",
+  "entries": [
+    {
+      "id": "area-101",
+      "name": "Artisans",
+      "firstSeen": "01-artisans",
+      "world": "Artisans",
+      "gems": 100,
+      "dragons": [
+        "Nestor",
+        "Delbin",
+        "Tomas",
+        "Argus"
+      ],
+      "chests": [
+        "Basket: 11"
+      ],
+      "lives": 1,
+      "skillPoint": "Reach the tricky platform"
+    },
+    {
+      "id": "area-102",
+      "name": "Stone Hill",
+      "firstSeen": "01-artisans",
+      "world": "Artisans",
+      "gems": 200,
+      "dragons": [
+        "Lindar",
+        "Astor",
+        "Gavin",
+        "Gildas"
+      ],
+      "eggs": 1,
+      "chests": [
+        "Basket: 21",
+        "Metal: 10",
+        "Locked: 1"
+      ],
+      "lives": 1,
+      "skillPoint": "Burn the hidden pink tulip"
+    },
+    {
+      "id": "area-103",
+      "name": "Dark Hollow",
+      "firstSeen": "01-artisans",
+      "world": "Artisans",
+      "gems": 100,
+      "dragons": [
+        "Alban",
+        "Oswin",
+        "Darius"
+      ],
+      "chests": [
+        "Basket: 8",
+        "Locked: 1"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-104",
+      "name": "Town Square",
+      "firstSeen": "02-artisans-finish",
+      "world": "Artisans",
+      "gems": 200,
+      "dragons": [
+        "Nils",
+        "Devlin",
+        "Alvar",
+        "Thor"
+      ],
+      "eggs": 1,
+      "chests": [
+        "Basket: 13",
+        "Metal: 13",
+        "Spring: 1",
+        "Spinning: 1"
+      ],
+      "lives": 1,
+      "skillPoint": "Get all bulls stuck"
+    },
+    {
+      "id": "area-105",
+      "name": "Sunny Flight",
+      "firstSeen": "02-artisans-finish",
+      "world": "Artisans",
+      "gems": 300
+    },
+    {
+      "id": "area-106",
+      "name": "Toasty",
+      "firstSeen": "02-artisans-finish",
+      "world": "Artisans",
+      "gems": 100,
+      "dragons": [
+        "Nevin"
+      ],
+      "chests": [
+        "Basket: 5",
+        "Metal: 2"
+      ]
+    },
+    {
+      "id": "area-107",
+      "name": "Peace Keepers",
+      "firstSeen": "03-peace-keepers",
+      "world": "Peace Keepers",
+      "gems": 200,
+      "dragons": [
+        "Titan",
+        "Magnus",
+        "Gunnar"
+      ],
+      "eggs": 1,
+      "chests": [
+        "Basket: 8",
+        "Metal: 2",
+        "Spring: 10",
+        "Strong: 2",
+        "Locked: 1"
+      ],
+      "lives": 1,
+      "skillPoint": "Scare 6 Gnorcs into tents"
+    },
+    {
+      "id": "area-108",
+      "name": "Dry Canyon",
+      "firstSeen": "03-peace-keepers",
+      "world": "Peace Keepers",
+      "gems": 400,
+      "dragons": [
+        "Conan",
+        "Boris",
+        "Maximos",
+        "Ivor"
+      ],
+      "eggs": 1,
+      "chests": [
+        "Basket: 13",
+        "Metal: 8",
+        "Spring: 8",
+        "Spinning: 4",
+        "Firework: 2",
+        "Locked: 1"
+      ],
+      "lives": 2
+    },
+    {
+      "id": "area-109",
+      "name": "Cliff Town",
+      "firstSeen": "03-peace-keepers",
+      "world": "Peace Keepers",
+      "gems": 400,
+      "dragons": [
+        "Halvor",
+        "Enzo",
+        "Marco"
+      ],
+      "eggs": 1,
+      "chests": [
+        "Basket: 18",
+        "Metal: 6",
+        "Strong: 1"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-110",
+      "name": "Ice Cavern",
+      "firstSeen": "04-peace-keepers-finish",
+      "world": "Peace Keepers",
+      "gems": 400,
+      "dragons": [
+        "Ulric",
+        "Todor",
+        "Andor",
+        "Asher",
+        "Ragnar"
+      ],
+      "chests": [
+        "Basket: 23",
+        "Metal: 12",
+        "Spring: 3",
+        "Locked: 1"
+      ],
+      "lives": 5
+    },
+    {
+      "id": "area-111",
+      "name": "Night Flight",
+      "firstSeen": "04-peace-keepers-finish",
+      "world": "Peace Keepers",
+      "gems": 300
+    },
+    {
+      "id": "area-112",
+      "name": "Doctor Shemp",
+      "firstSeen": "04-peace-keepers-finish",
+      "world": "Peace Keepers",
+      "gems": 300,
+      "dragons": [
+        "Trondo"
+      ],
+      "chests": [
+        "Basket: 4",
+        "Metal: 7",
+        "Spring: 2",
+        "Locked: 1"
+      ],
+      "skillPoint": "Perfect"
+    },
+    {
+      "id": "area-113",
+      "name": "Magic Crafters",
+      "firstSeen": "05-magic-crafters",
+      "world": "Magic Crafters",
+      "gems": 300,
+      "dragons": [
+        "Cosmos",
+        "Zantor",
+        "Boldar"
+      ],
+      "eggs": 2,
+      "chests": [
+        "Basket: 6",
+        "Metal: 5",
+        "Spring: 5",
+        "Spinning: 2",
+        "Strong: 1",
+        "Locked: 1"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-114",
+      "name": "Alpine Ridge",
+      "firstSeen": "05-magic-crafters",
+      "world": "Magic Crafters",
+      "gems": 500,
+      "dragons": [
+        "Zane",
+        "Eldrid",
+        "Zander",
+        "Kelvin"
+      ],
+      "eggs": 1,
+      "chests": [
+        "Basket: 30",
+        "Metal: 7",
+        "Spring: 3",
+        "Spinning: 2",
+        "Firework: 4"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-115",
+      "name": "High Caves",
+      "firstSeen": "05-magic-crafters",
+      "world": "Magic Crafters",
+      "gems": 500,
+      "dragons": [
+        "Cyrus",
+        "Ajax",
+        "Cedric"
+      ],
+      "eggs": 2,
+      "chests": [
+        "Basket: 16",
+        "Metal: 14",
+        "Spring: 4",
+        "Spinning: 4",
+        "Firework: 3"
+      ],
+      "skillPoint": "Burn the hidden painting"
+    },
+    {
+      "id": "area-116",
+      "name": "Wizard Peak",
+      "firstSeen": "06-magic-crafters-finish",
+      "world": "Magic Crafters",
+      "gems": 500,
+      "dragons": [
+        "Jarvis",
+        "Hexus",
+        "Lucas"
+      ],
+      "eggs": 2,
+      "chests": [
+        "Basket: 22",
+        "Metal: 11",
+        "Spring: 6",
+        "Spinning: 2",
+        "Strong: 1"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-117",
+      "name": "Crystal Flight",
+      "firstSeen": "06-magic-crafters-finish",
+      "world": "Magic Crafters",
+      "gems": 300
+    },
+    {
+      "id": "area-118",
+      "name": "Blowhard",
+      "firstSeen": "06-magic-crafters-finish",
+      "world": "Magic Crafters",
+      "gems": 400,
+      "dragons": [
+        "Altair"
+      ],
+      "chests": [
+        "Basket: 9",
+        "Metal: 7",
+        "Spring: 6",
+        "Firework: 2"
+      ],
+      "skillPoint": "Ride a Druid platform for 10 seconds"
+    },
+    {
+      "id": "area-119",
+      "name": "Beast Makers",
+      "firstSeen": "07-beast-makers",
+      "world": "Beast Makers",
+      "gems": 300,
+      "dragons": [
+        "Bruno",
+        "Cleetus"
+      ],
+      "chests": [
+        "Basket: 11",
+        "Metal: 13",
+        "Spring: 2",
+        "Spinning: 4",
+        "Firework: 3",
+        "Locked: 1"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-120",
+      "name": "Terrace Village",
+      "firstSeen": "07-beast-makers",
+      "world": "Beast Makers",
+      "gems": 400,
+      "dragons": [
+        "Claude",
+        "Cyprin"
+      ],
+      "chests": [
+        "Basket: 16",
+        "Metal: 10",
+        "Spring: 7",
+        "Spinning: 3",
+        "Strong: 3"
+      ],
+      "lives": 2,
+      "skillPoint": "No electric floor damage"
+    },
+    {
+      "id": "area-121",
+      "name": "Misty Bog",
+      "firstSeen": "07-beast-makers",
+      "world": "Beast Makers",
+      "gems": 500,
+      "dragons": [
+        "Rosco",
+        "Damon",
+        "Zeke",
+        "Bubba"
+      ],
+      "chests": [
+        "Basket: 19",
+        "Metal: 7",
+        "Spring: 5",
+        "Spinning: 5"
+      ],
+      "lives": 2
+    },
+    {
+      "id": "area-122",
+      "name": "Tree Tops",
+      "firstSeen": "08-beast-makers-finish",
+      "world": "Beast Makers",
+      "gems": 500,
+      "dragons": [
+        "Isaak",
+        "Lyle",
+        "Jed"
+      ],
+      "chests": [
+        "Basket: 13",
+        "Metal: 5",
+        "Spring: 6",
+        "Spinning: 10",
+        "Strong: 2",
+        "Locked: 1"
+      ],
+      "lives": 4
+    },
+    {
+      "id": "area-123",
+      "name": "Wild Flight",
+      "firstSeen": "08-beast-makers-finish",
+      "world": "Beast Makers",
+      "gems": 300
+    },
+    {
+      "id": "area-124",
+      "name": "Metalhead",
+      "firstSeen": "08-beast-makers-finish",
+      "world": "Beast Makers",
+      "gems": 500,
+      "dragons": [
+        "Sadiki"
+      ],
+      "chests": [
+        "Basket: 19",
+        "Metal: 6",
+        "Spring: 6",
+        "Firework: 1",
+        "Locked: 1"
+      ],
+      "lives": 2,
+      "skillPoint": "Perfect"
+    },
+    {
+      "id": "area-125",
+      "name": "Dream Weavers",
+      "firstSeen": "09-dream-weavers",
+      "world": "Dream Weavers",
+      "gems": 300,
+      "dragons": [
+        "Lateef",
+        "Zikomo",
+        "Mazi"
+      ],
+      "chests": [
+        "Basket: 10",
+        "Metal: 11",
+        "Spring: 3",
+        "Firework: 2"
+      ],
+      "lives": 2,
+      "skillPoint": "Secret room"
+    },
+    {
+      "id": "area-126",
+      "name": "Dark Passage",
+      "firstSeen": "09-dream-weavers",
+      "world": "Dream Weavers",
+      "gems": 500,
+      "dragons": [
+        "Kasiya",
+        "Azizi",
+        "Bakari",
+        "Apara",
+        "Obasi"
+      ],
+      "chests": [
+        "Basket: 13",
+        "Metal: 11",
+        "Spring: 8",
+        "Firework: 2",
+        "Strong: 1"
+      ],
+      "lives": 1
+    },
+    {
+      "id": "area-127",
+      "name": "Lofty Castle",
+      "firstSeen": "09-dream-weavers",
+      "world": "Dream Weavers",
+      "gems": 400,
+      "dragons": [
+        "Mudada",
+        "Baruti",
+        "Useni"
+      ],
+      "chests": [
+        "Basket: 10",
+        "Metal: 4",
+        "Spring: 6",
+        "Spinning: 5",
+        "Firework: 2",
+        "Locked: 1"
+      ],
+      "lives": 2,
+      "skillPoint": "Destroy the hidden stump"
+    },
+    {
+      "id": "area-128",
+      "name": "Haunted Towers",
+      "firstSeen": "10-dream-weavers-finish",
+      "world": "Dream Weavers",
+      "gems": 500,
+      "dragons": [
+        "Kosoko",
+        "Lutalo",
+        "Copano"
+      ],
+      "chests": [
+        "Basket: 16",
+        "Metal: 13",
+        "Spring: 5",
+        "Spinning: 1",
+        "Firework: 3",
+        "Strong: 3"
+      ],
+      "lives": 2,
+      "skillPoint": "Burn the blue wizard hat"
+    },
+    {
+      "id": "area-129",
+      "name": "Icy Flight",
+      "firstSeen": "10-dream-weavers-finish",
+      "world": "Dream Weavers",
+      "gems": 300
+    },
+    {
+      "id": "area-130",
+      "name": "Jacques",
+      "firstSeen": "10-dream-weavers-finish",
+      "world": "Dream Weavers",
+      "gems": 500,
+      "dragons": [
+        "Unika",
+        "Revilo"
+      ],
+      "chests": [
+        "Basket: 9",
+        "Metal: 6",
+        "Spring: 9",
+        "Locked: 1"
+      ],
+      "lives": 2,
+      "skillPoint": "Perfect"
+    },
+    {
+      "id": "area-131",
+      "name": "Gnorc Nexus",
+      "firstSeen": "11-gnastys-world",
+      "world": "Gnasty's World",
+      "gems": 200,
+      "dragons": [
+        "Delbin",
+        "Magnus"
+      ],
+      "chests": [
+        "Basket: 5",
+        "Metal: 3"
+      ]
+    },
+    {
+      "id": "area-132",
+      "name": "Gnorc Cove",
+      "firstSeen": "11-gnastys-world",
+      "world": "Gnasty's World",
+      "gems": 400,
+      "dragons": [
+        "Lateef",
+        "Tomas"
+      ],
+      "chests": [
+        "Basket: 14",
+        "Metal: 14",
+        "Spring: 4",
+        "Firework: 1",
+        "Strong: 4",
+        "Locked: 1"
+      ],
+      "lives": 2
+    },
+    {
+      "id": "area-133",
+      "name": "Twilight Harbor",
+      "firstSeen": "11-gnastys-world",
+      "world": "Gnasty's World",
+      "gems": 400,
+      "dragons": [
+        "Cosmos",
+        "Cleetus"
+      ],
+      "chests": [
+        "Basket: 10",
+        "Metal: 9",
+        "Spring: 7",
+        "Strong: 1"
+      ],
+      "lives": 3
+    },
+    {
+      "id": "area-134",
+      "name": "Gnasty Gnorc",
+      "firstSeen": "11-gnastys-world",
+      "world": "Gnasty's World",
+      "gems": 500,
+      "chests": [
+        "Basket: 15",
+        "Metal: 7",
+        "Spring: 2",
+        "Firework: 1"
+      ],
+      "skillPoint": "Perfect"
+    },
+    {
+      "id": "area-135",
+      "name": "Gnasty's Loot",
+      "firstSeen": "12-gnastys-loot",
+      "world": "Gnasty's World",
+      "gems": 2000,
+      "chests": [
+        "Basket: 7",
+        "Metal: 4",
+        "Spring: 7",
+        "Spinning: 2",
+        "Firework: 6",
+        "Strong: 4"
+      ]
+    }
+  ]
+}

@@ -50,13 +50,13 @@ Done when: the meter shows 19 hearts plus 3 quarters.
 2. Find the **sick boy's house** (north of the inn, where you borrowed the net). Go into the house just to its **left**: it's full of **cuccos**. Don't hit them.
 3. The inside **right wall** is cracked. Set a **bomb** against it and step back.
 4. Go through the hole into the narrow **shed** and open the **chest**: **10 arrows**. It would hold a boomerang if you had none.
-5. If the achievement hasn't popped, open any chest the checklist showed as still closed.
+5. Open any chest the checklist showed as still closed. The 35th completes the Light World chest achievement.
 
 :::variant{when="mod:redux"}
 The Flute is called the **Ocarina** here.
 :::
 
-Done when: all 35 Light World chests are open and the Lightened the Load pop-up has appeared.
+Done when: all 35 Light World chests are open.
 ::::
 
 ::area[Bottles]{ends="all four bottles are full"}

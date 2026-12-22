@@ -19,3 +19,9 @@ Seasonal items: use the season override. It is a game setting, changed from outs
 - **Obliteration Ray** cannot be crafted: keep the first one for the Stormbringer.
 - **Veil Crux scepters:** keep one each of Runestone, Blightbloom, Abyssal, Hollowcore and Pandoric. Placed ones appear to stay there.
 - **Used up in a world:** battle arenas work once each; Searpents, Crystal Snails and Nilipedes do not come back.
+
+## With the prehistoric pack
+
+- **Alviols** can be beaten once per world: his repeat summon is Creative-only.
+- **Whistle of Mog and Obsidian Repear** cannot be obtained in survival, so leave them out of any checklist.
+- **Console:** this mod switches the console on. Never open it on the guide's character.

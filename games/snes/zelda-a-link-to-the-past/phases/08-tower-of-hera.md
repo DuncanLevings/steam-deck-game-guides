@@ -19,7 +19,7 @@ The boss's speed achievement needs the first sword and no hammer, so it can only
 3. Back upstairs, stand just north of the lowered blue blocks by the entrance and hit the crystal switch with the Boomerang. The orange blocks drop. Walk north and open the **chest**: the **Map**.
 4. Unlock the door at the top left (north-west) with the key and take the stairs down.
 5. **Flying tiles:** the floor tiles lift and fly at you one by one. Slash them as they come, or wait in the doorway until they stop.
-   - If **Masonry Maneuver** didn't unlock in the Desert Palace, this room counts too: step fully into the room and break or dodge every tile without being hit. Hiding in the doorway doesn't count.
+   - If you didn't manage **Masonry Maneuver** in the Desert Palace, this room counts too: step fully into the room and break or dodge every tile without being hit. Hiding in the doorway doesn't count.
 6. Hit the crystal switch to drop the blue fence and go right (east). Hit the switch there to drop the orange blocks, then go down (south).
 7. Light all four torches with the **Lamp**, quickly, one after another. A chest appears: the **Big Key**.
 8. Use the **Magic Mirror**: inside a dungeon it takes you straight back to the entrance.
@@ -65,7 +65,7 @@ Two achievements in one fight. The rules:
 
 **Prep:** full hearts, the **Pegasus Boots**, and the save from the last step. Only the tail can be hurt, and it takes **6** sword hits. A slash, a spin attack and a Boots dash each count as one.
 
-If the challenge fails, press **R3** before saving, load the file and walk back up from the entrance.
+You've failed if Link is hit (hearts drop or he flashes), or the boss is still alive after 20 seconds: count "one-and-two-and" from the moment you drop in. Then press **R3** before saving, load the file and walk back up from the entrance.
 
 :::threats
 - The arena has no walls on three sides. When the boss bumps you, you're knocked back, and if you go over the edge you fall to floor 5. The boss is back at full health when you return.
@@ -85,15 +85,15 @@ If the challenge fails, press **R3** before saving, load the file and walk back 
 
 Boss card: [:spoiler[Moldorm]](db:bosses/sprite-09).
 
-Done when: the boss falls within 20 seconds with no hit taken, and the Gone in 20 Seconds pop-up appears.
+Done when: the boss falls within 20 seconds of you entering the arena and you took no hit.
 ::::
 
 :::step{#08-tower-of-hera-no-damage kind=achievement priority=required est=1m achievement="bested-moldorm" missable="Gone for good once you save after the fight" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the boss falls"}
-### Confirm the no-damage achievement unlocked
-1. When the boss falls, two pop-ups should appear: **Gone in 20 Seconds** and **Bested Moldorm**.
-2. If either is missing, press **R3** now, before you touch the Heart Container or save. Load the file and go back to [the boss save](step:08-tower-of-hera-boss-save).
+### Check that you beat the boss unhurt
+1. Think back over the fight. Tick this if your hearts never dropped, Link never flashed or got knocked back by the boss, and it died within 20 seconds (**Bested Moldorm** and **Gone in 20 Seconds**).
+2. If not, press **R3** now, before you touch the Heart Container or save. Load the file and go back to [the boss save](step:08-tower-of-hera-boss-save).
 
-Done when: both pop-ups have appeared.
+Done when: the fight met both rules.
 :::
 
 ::::step{#08-tower-of-hera-pendant kind=collect priority=required est=3m achievement="pendant-of-wisdom" collects="hc-tower-of-hera,pend-pendant-of-wisdom" learn="hb:04-health-and-healing#pieces-of-heart-and-heart-containers" at="After the fight"}

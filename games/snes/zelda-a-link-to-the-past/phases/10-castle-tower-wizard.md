@@ -35,7 +35,7 @@ This tower has no map, compass or big key: just four small keys, two of them in 
 
 Dungeon card: [Castle tower](db:dungeons/dungeon-08) (chests, keys, boss and reward).
 
-Done when: both chests are open and you're on floor 4. The Castle Caper achievement unlocks with the second chest if all eight earlier castle and sewer chests are open.
+Done when: both chests are open and you're on floor 4. If all eight earlier castle and sewer chests are open, the second chest completes the Castle Caper achievement.
 :::
 
 ::::step{#10-castle-tower-wizard-upper-floors kind=story priority=required est=15m at="Floors 4 to 7"}
@@ -76,7 +76,7 @@ Two achievements in one fight. The rules:
 
 **Prep:** the save from the last step and the Net selected. No weapon hurts him; you win by sending his own magic back at him.
 
-If the challenge fails, press **R3** before saving, load the file and climb back from the tower's entrance.
+You've failed if Link is hit (hearts drop or he flashes) or you swing the sword, even by a stray **B** press. Then press **R3** before saving, load the file and climb back from the tower's entrance.
 
 :::variant{when="mod:redux"}
 He wears a red robe here and has blue skin. Nothing else about him changes.
@@ -100,20 +100,20 @@ He wears a red robe here and has blue skin. Nothing else about him changes.
 
 Boss card: [:spoiler[Agahnim]](db:bosses/sprite-7a).
 
-Done when: he's defeated with the net only and no hit taken, and the You Really Bug Me Out pop-up appears.
+Done when: he's defeated with the net only, the sword never drawn and no hit taken.
 ::::
 
 :::step{#10-castle-tower-wizard-no-damage kind=achievement priority=required est=1m achievement="bested-agahnim" missable="Gone for good once you save after the fight" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the wizard falls"}
-### Confirm the no-damage achievement unlocked
-1. When he falls, two pop-ups should appear: **You Really Bug Me Out** and **Bested Agahnim**.
-2. If either is missing, press **R3** before you save anywhere. Load the file and climb back to [the save point](step:10-castle-tower-wizard-boss-save).
+### Check that you beat him unhurt
+1. Think back over the fight. Tick this if your hearts never dropped, Link never flashed, and you never pressed **B** (**Bested Agahnim** and **You Really Bug Me Out**).
+2. If not, press **R3** before you save anywhere. Load the file and climb back to [the save point](step:10-castle-tower-wizard-boss-save).
 
-Done when: both pop-ups have appeared.
+Done when: the fight met both rules.
 :::
 
 :::step{#10-castle-tower-wizard-dark-world kind=story priority=required est=3m achievement="coward" learn="hb:09-light-and-dark-world#two-maps-of-one-land" at="After the fight"}
 ### Let the wizard send you to the dark world
-1. With the last of his strength the wizard casts a spell on you. Watch the scene: you wake up on top of a pyramid in a dark, twisted version of Hyrule. The **Coward!** achievement unlocks.
+1. With the last of his strength the wizard casts a spell on you. Watch the scene: you wake up on top of a pyramid in a dark, twisted version of Hyrule. This completes the **Coward!** achievement.
 2. Press **Select** → **Save and Quit**, and wait about 10 seconds before closing anything. From now on, a save made in the dark world restarts you on top of this pyramid.
 
 Done when: you're on the pyramid and the file is saved.

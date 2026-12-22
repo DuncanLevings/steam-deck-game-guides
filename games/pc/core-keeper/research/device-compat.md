@@ -150,3 +150,4 @@ Detail and sources: gap-research.md.
 - **The game keeps running without focus** (its startup code turns on background running). Opening the guide does not pause it. Until tested, open the guide only from a walled-in, safe spot.
 - The native build's mod.io failure has a two-file fix; Proton avoids it. One player reports poor Proton speed on a Deck, so test both.
 - Still unknown: Workshop script mods on the native build, sleep and resume, solo pause, the default R4 binding.
+- **Proton is needed for the prehistoric pack:** it ships only a Windows bundle, and the loader skips bundles for another platform (read from the Windows build; about 90% sure for the Linux one). The mod also disables fast compiled code for about a dozen systems, so watch the frame rate. Detail: prehistoric-pack.md, section 7.

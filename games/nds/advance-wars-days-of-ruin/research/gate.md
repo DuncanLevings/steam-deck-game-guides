@@ -1,22 +1,25 @@
 # Research gate
 
-Stage 2 status, 2026-12-21. **Not passed.** Waiting on the owner's pastes.
+Stage 2 status, 2026-12-21. **Passed: approved by the owner on 2026-12-21**, with both gaps and the exclusions below accepted.
 
-- [ ] Core sources reviewed: S001 and S002 are done. **S003 and S004 (the second complete walkthrough) and S005 are blocked.**
-- [x] Game data: [data.md](data.md). Read from the owner's build, with checks recorded per table.
-- [ ] Every map from data plus one walkthrough: chapters have both. **35 of 38 Trial Maps have data only.**
-- [ ] Systems: `systems.md` not written. CO effects, terrain and veterancy need S003 or S004.
-- [ ] Every commander's unlock condition: conflicting so far (TC-03).
-- [ ] Every coverage item has a method: 64 ranks and 261 offline medal goals are listed in `coverage.json`. Trial Map unlock rules are open (TC-02).
-- [ ] Missables: none known, not checked.
-- [ ] Rates: medal grind methods not researched.
-- [ ] Post-game: Trial Map graph decoded, unlock rule open.
+- [x] Core sources reviewed: S001 to S006 and S009, see [source-manifest.md](source-manifest.md). S007 is a dead link.
+- [x] Game data: [data.md](data.md), with a check per table. Power and Technique come from S003, not from code.
+- [x] Every map is in [stages.md](stages.md), from ROM data plus at least one walkthrough. Conflicts are listed per map.
+- [ ] **Gap 1, S-rank plans.** All 26 chapters have an S shown by a source, though C6, C21, C22, C23 and C25 have only an outline behind it. T15 has no plan with a score, and T7, T14, T26, T27, T31 and T34 have partial routes.
+- [x] Systems: [systems.md](systems.md).
+- [x] All 12 COs have a sourced unlock.
+- [x] Every coverage item has a method: S ranks in stages.md, medals in [rates.md](rates.md).
+- [x] Missables: none ([missables.md](missables.md)).
+- [ ] **Gap 2, medal counters.** What they include is unconfirmed (TC-05). Rates are planning budgets.
+- [x] After the campaign: [endgame.md](endgame.md).
 - [x] Mods: none for this pack.
-- [ ] Exploit check: waits on the medal grind methods.
-- [ ] Device: shared DS setup reused; game-specific items AD-01 to AD-04 open.
-- [ ] Blocked sources: see [relay/requests.md](relay/requests.md).
+- [x] Exploit check: no bug-based method used ([rates.md](rates.md)).
+- [x] Device: [device-compat.md](device-compat.md). Nothing is tested on the Deck yet.
+- [x] Blocked sources: no open request ([relay/requests.md](relay/requests.md)).
 - [x] Source registry updated.
 
-## For the owner at the gate
+## Decisions, accepted by the owner
 
-- Multiplayer and map-trading medals (6 goals) need a second DS. Proposed: exclude them, like the 3 Wi-Fi goals.
+1. Accept Gap 1. Proposal: write those maps from the partial routes, ROM forces and scoring rules, with the uncertain parts marked `verify`.
+2. Accept Gap 2. Proposal: a five-minute in-game test as the first step of the medal phase, before any grinding.
+3. Exclude 6 medal goals (multiplayer battles, maps traded) and the large Multiplayer medal, which need a second DS.

@@ -109,7 +109,7 @@ Done when: the file is saved with full magic and two magic potions, and you're b
 - Never swing the sword at it, and don't hit the blue head at all until the red one is gone.
 - Take **no damage** at all, and don't use the **Magic Cape** or the **Cane of Byrna**.
 
-If the challenge fails, press **R3** before saving, load the file and try again.
+You've failed if Link is hit (hearts drop or he flashes), the wrong weapon or the sword touches any part of the boss, or you use the Cape or Cane of Byrna. Then press **R3** before saving, load the file and try again.
 
 1. Make a platform on the **?** in this room and ride it north. Go through the big-key door.
 
@@ -127,7 +127,7 @@ If the challenge fails, press **R3** before saving, load the file and try again.
 3. When the meter runs low, open the item menu, put a potion bottle on **Y**, drink, and switch back to the rod.
 4. **Blue head (right):** only once the red head is gone, switch to the **Fire Rod**. Same routine: **10** hits. Watch your footing on the ice patches.
 5. **Body:** switch to the **Hammer**. Circle wide round the room, keeping well away from the snake. It slows down as it gets ready to turn: that's when you step in and hammer the flashing segment, then back off. It takes **5** hits.
-6. If you take any damage, or hit it with the wrong weapon, the challenge has failed: press **R3**, load the file and walk back from the balcony doorway.
+6. If your hearts drop or the wrong weapon touches it, press **R3**, load the file and walk back from the balcony doorway.
 :::
 
 Boss card: [:spoiler[Trinexx]](db:bosses/sprite-cb).

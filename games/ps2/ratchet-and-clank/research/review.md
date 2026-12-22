@@ -66,10 +66,10 @@ Required story spending up to phase 11 is about 74,000 (including the phase 10 P
 
 ## Open issues for the owner
 
-1. **Girl Trouble has no Challenge Mode retry.** If it fails and the Queen doesn't return (verify on 04-eudora-nebula-g34-queen), the skill point, its achievement and the 30-point Epilogue wait for a CM Queen fight, where phase 19 also wants her untouched for Damn Morpheus. Decide whether to add a retry and which comes first.
+1. ~~**Girl Trouble has no Challenge Mode retry.**~~ Settled 2026-12-21 by game code (tc-logic.md): the Queen is back on every Nebula G34 load once you own the Grind Boots, so a missed Girl Trouble is retried in the story (new step 10-revisits-persuader-girl-trouble) and Damn Morpheus is done on the phase 14 revisit; phase 19 is a backup. Original note: if it fails and the Queen doesn't return (verify on 04-eudora-nebula-g34-queen), the skill point, its achievement and the 30-point Epilogue wait for a CM Queen fight, where phase 19 also wants her untouched for Damn Morpheus. Decide whether to add a retry and which comes first.
 2. **The Tighten Titan and S.M.D.** can only be retried through the end screen's Cross option before the Challenge Mode save; the route's CM run ends at Drek's Fleet.
-3. **Relay R01 is open**; many verify items depend on it.
+3. ~~**Relay R01 is open**~~: folded in 2026-12-21 (Abridged Novalis climb).
 4. **Data audit** (`research/audit.md`) and the **deck/deck-browser preview** weren't done.
 5. **Full `npm run validate`** runs out of memory at the default Node heap (passes with `NODE_OPTIONS=--max-old-space-size=12288`); it then reports 80 errors in other packs (advance-wars-days-of-ruin, advance-wars-dual-strike, zelda-a-link-to-the-past), none in this one.
 
-Owner decisions 2026-12-21: RetroAchievements are tracked by hand on OpenRAC; the Challenge Mode Queen fight goes to Damn Morpheus, and a missed Girl Trouble is retried only by going back after the ending (settles open issue 1).
+Owner decisions 2026-12-21: RetroAchievements are tracked by hand on OpenRAC; the Challenge Mode Queen fight goes to Damn Morpheus, and a missed Girl Trouble is retried only by going back after the ending (settles open issue 1). Superseded the same day by the game-code finding that she returns on every visit once you own the Grind Boots: Girl Trouble is retried in the revisit loop (phase 10), Damn Morpheus is done in phase 14, and the Challenge Mode fight stays Damn Morpheus's backup.

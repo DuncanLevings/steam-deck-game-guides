@@ -68,7 +68,7 @@ You need at least **110 rupees**: 10 to hire Kiki and 100 to open the door. If y
 
 Don't take a hit while he follows: he runs off, and you have to find him in the maze again and pay another 10.
 
-Done when: the achievement pops and Kiki is still following you.
+Done when: Kiki has refused to go, the mirror has done nothing and he is still following you.
 :::
 
 :::step{#11-dark-world-arrival-palace-door kind=story priority=required est=5m learn="hb:01-basics#saving-and-continuing" at="At the palace door"}

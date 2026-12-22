@@ -48,11 +48,11 @@ Done when: you hold the Big Key.
 3. Open the big chest: the **Bow**. Fire it with **Y**. Each shot uses one arrow.
 4. Break the pots along the sides of the hall: three hold 5 arrows each.
 
-This is the palace's fifth chest, so the chest achievement unlocks now.
+This is the palace's fifth chest, which completes its chest achievement.
 
 Item card: [Bow](db:items/item-0b).
 
-Done when: you have the Bow and the chest achievement.
+Done when: you have the Bow and all five of the palace's chests are open.
 :::
 
 :::step{#03-eastern-palace-upper kind=story priority=required est=10m learn="hb:03-combat#enemies-and-what-hurts-them" at="Great hall to the boss door"}
@@ -92,7 +92,7 @@ Done when: the file is saved and you're back at the boss door.
 Press **R** or **L** to switch items mid-fight without opening the menu.
 :::
 
-If you take a hit or anything but the Boomerang touches the red knight, press **R3** at once, before saving, load the file and walk back. See [Setup](step:00-setup-reset-button).
+You've failed if Link is hit (hearts drop or he flashes) or anything but the Boomerang touches the red knight. Then press **R3** at once, before saving, load the file and walk back. See [Setup](step:00-setup-reset-button).
 
 :::threats
 - Six knights hop around the room in a ring, then line up along the top and jump down toward the bottom together. Touching one costs half a heart.

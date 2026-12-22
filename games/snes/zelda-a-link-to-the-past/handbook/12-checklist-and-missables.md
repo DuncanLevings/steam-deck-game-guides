@@ -8,7 +8,7 @@ summary: "What 100% means here, the achievement checklist, what can be missed an
 
 This guide's 100% is two lists, and the route covers both.
 
-**Achievements: 109.** These are the game's RetroAchievements set. 108 are routed. One is left out on purpose: it needs a secret room that can only be entered through a glitch, and this guide doesn't use glitches. Of the 108, one can't share a file with the others (below), so it gets a short optional second file at the end.
+**Achievements: 109.** This is the game's community achievement list, ticked by hand as you go. 108 are routed. One is left out on purpose: it needs a secret room that can only be entered through a glitch, and this guide doesn't use glitches. Of the 108, one can't share a file with the others (below), so it gets a short optional second file at the end.
 
 **Collectibles: 120 goals**, which together make up the strongest possible Link:
 

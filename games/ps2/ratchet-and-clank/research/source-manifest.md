@@ -75,3 +75,27 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Captured: research/relay/R01-ra-challenges.response.md (git-ignored), 2026-12-21, via owner's ChatGPT/Codex relay.
 - Coverage: RA game 3070 page (first group only) and Abridged Novalis comments; speedrun.com rac1 forums index and guides index. Findings only for Abridged Novalis (climb the right part of the rock wall, pushing diagonally left into the vine crevice; the achievement counts when the Chairman cutscene plays; freeing him without it did not count for one player).
 - Not reached: later RA achievement pages (bot check), speedrun.com resources Google Doc (needs JavaScript).
+
+### S017 — OpenRAC launcher and port, deeper read (supplements D003)
+- https://github.com/OpenRAC/OpenRAC at tag `launcher-v1.2.0` (and `develop` for CONTROLS.md, SETTINGS.md), read with `gh api` 2026-12-21: launcher/README.md, core/src/{steam,shortcut,install}.rs, src-tauri/src/lib.rs, actions.json, port/game/common/{program/options.cpp, main.cpp, pause_options.h, exit_menu.*, menu_catalog.cpp, debug/menu_items.cpp}, port/platform/window.cpp, release list and 1.2.0 notes.
+- Claims: phase-notes/tc-web.md (00-setup-*). Repo issues and PRs are disabled.
+
+### S018 — Steam Deck Pack repository v0.3.1
+- https://github.com/momo1212221/steam-deck-pack (README, extras/tools/setup_deck.py, openrac-mod.json, v0.3.1 release), 2026-12-21. No issues filed. Same author as the openrac.dev mod page: not independent of it.
+
+### S019 — Web search for Deck and PCSX2 reports
+- 2026-12-21. No usable Deck report of OpenRAC or of this game in PCSX2. A cited rac1-decomp issue 249 is 404.
+
+### S020 — PCSX2 source (hotkeys and save-state settings)
+- https://github.com/PCSX2/pcsx2 master: SIO/Pad/Pad.cpp, Hotkeys.cpp, Pcsx2Config.cpp, AdvancedSettingsWidget.cpp, MainWindow.cpp, FullscreenUI*.cpp; GitHub issues search. 2026-12-21.
+
+### S021 — RetroAchievements pages, search summaries only
+- retroachievements.org achievement 273955, 272686, 253857 and forum topic 18041 (site blocks agents; not opened). Search-engine summaries only: weak. Candidate relay. ratchet-galaxy.com/en/forum/20589 opened (Kerwan target seen from the taxi).
+- tcrf.net/Ratchet_&_Clank_(PlayStation_2) opened: nothing on the Kerwan target, and the page held text addressed to AI agents (ignored).
+
+### S022 — Owner's disc data, extra decodes
+- Level 03 and 05 moby placements (mob.cjs), level 08 bolt thief pvars (gameplay header 0x54 pvar table, 0x58 pvar data; instance +0x58 pvar index). 2026-12-21.
+
+### R-A02 — RetroAchievements comment threads (owner paste)
+- Captured: source-notes/raw/R-A02-retroachievements-comments-p01.md (git-ignored), 2026-12-21, pasted by the owner.
+- Coverage: comments on Alright Where's My Damn Tang (achievement 273955), Hidden Swing and Kaboomy Vacuumy, including the set author's rulings (gold Suck Cannon counts; Glove of Doom pre-deploy not allowed). Used for steps 02-kerwan-hidden-swing, 11-gemlik-oltanis-tang, 23-challenge-batalia-hoven-tang, 12-quartu-kalebo-kaboomy-vacuumy, 25-challenge-oltanis-to-kalebo-kaboomy.

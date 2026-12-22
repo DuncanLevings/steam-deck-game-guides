@@ -2,11 +2,11 @@
 id: 45-no-bottles-ganon
 title: "Second file · Ganon's Tower and Ganon"
 spoilerTitle: "Second file · Part 12"
-summary: "Climb the final tower and beat Ganon on the second file to unlock the no-bottles achievement."
+summary: "Climb the final tower and beat Ganon on the second file to complete the no-bottles achievement."
 est: 1h20m
 ---
 
-On slot 3, climb the last tower with your sword in hand, then drop into the Pyramid for the final fight. The achievement unlocks when the final boss falls to a silver arrow and you walk on to the prize, with no bottle ever owned on this file.
+On slot 3, climb the last tower with your sword in hand, then drop into the Pyramid for the final fight. The achievement is complete when the final boss falls to a silver arrow and you walk on to the prize, with no bottle ever owned on this file.
 
 ::area[Ganon's Tower]{ends="you beat the tower's last boss"}
 
@@ -57,5 +57,5 @@ Done when: you're saved on the Pyramid with full hearts, magic and arrows.
 
 Boss card: [Ganon](db:bosses/sprite-d6).
 
-Done when: the ending starts and the achievement unlocks.
+Done when: the ending starts, after a silver arrow landed the last hit and with no bottle ever owned on this file.
 ::::

@@ -35,7 +35,7 @@ Done when: you've counted 60 Mine Glove kills and 60 Glove of Doom kills, each c
 
 :::step{#17-challenge-kerwan-kills-kerwan-rest kind=story priority=required est=20m at="After the spawner"}
 ### Ride the robot train and buy the Swingshot
-Leave the Robo-Pup machine standing as you go.
+Only once every count at the machine is done: the train station's checkpoint removes the machine from every later Kerwan visit.
 
 1. Carry on through the city: **Explore the rest of the city**, then **Ride the Robot Train**: keep moving toward the front and catch the infobot (Eudora).
 2. Do the **fitness course** and buy the **Swingshot** from the trainer for **1,000**.

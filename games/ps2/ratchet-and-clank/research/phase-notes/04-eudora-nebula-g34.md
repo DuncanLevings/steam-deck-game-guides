@@ -12,6 +12,8 @@
 - Both achievements need the Queen fight; Damn Morpheus also needs her unharmed and the Morph-o-Ray (phase 14).
 - S007 F01 alone says she respawns on return. Decomp: in the Queen's init (state 0, ~:2326) she deletes herself when `menu_item_enabled_19[4] != 0 && race_gates_base[8] == 0`; what those two flags mean was not identified. So a respawn is plausible but conditional.
 - If she does not return, Damn Morpheus is only possible in Challenge Mode (Nebula replayed). Flagged to the lead.
+- **Settled 2026-12-21** (tc-logic.md): the flags are "Queen beaten" and "Grindboots acquired". She is deleted at load only if beaten and the Grind Boots aren't owned, so after buying them (right after the fight) she is back on every load. The Morph-o-Ray has dedicated handling (counts as beaten, no Girl Trouble). Route: Girl Trouble retry step 10-revisits-persuader-girl-trouble, Damn Morpheus in phase 14, phase 19 as backup.
+- Mills (2026-12-21, tc-logic.md): a death re-places all five lumberjacks while Eudora flag 2 is open. GB-NEB-1: bolt in the frog cave a quarter turn left of the vendor from the room centre (tc-placements.md).
 
 ## Decisions
 - Taunter and Glove of Doom deferred to the Persuader.

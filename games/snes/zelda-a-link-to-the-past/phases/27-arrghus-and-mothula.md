@@ -48,7 +48,7 @@ Done when: the file is saved and you're at the boss door with full magic.
 
 **Prep:** full magic, the **Hookshot** on **Y**, the **Ice Rod** one menu press away. The last form takes **4** Ice Rod shots, each costing a sixteenth of the meter with half magic.
 
-If the challenge fails, press **R3** before saving, load the file and walk back.
+You've failed if Link is hit (hearts drop or he flashes), or anything but the Ice Rod strikes the eye in its last form. Then press **R3** before saving, load the file and walk back.
 
 :::threats
 - A big eye drifts round the room inside a ring of **13 small blobs**. Touching the eye or a blob hurts.
@@ -74,17 +74,18 @@ Done when: the eye falls to the fourth Ice Rod shot and you were never hit.
 
 :::step{#27-arrghus-and-mothula-arrghus-no-damage kind=achievement priority=required est=1m achievement="bested-arrghus" missable="Gone for good once you save after the fight" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the boss falls"}
 ### Check the swamp boss's no-hit achievement
-1. Watch for the **Bested** pop-up as the boss falls or when you free the maiden in the next step. The Ice Rod pop-up comes when you free the maiden.
-2. If either pop-up is missing once the maiden has spoken, press **R3** before saving. Load the file and go back to [the boss save](step:27-arrghus-and-mothula-swamp-save).
+1. Think back over the fight. Tick this if your hearts never dropped, Link never flashed, you used no Cape or Cane of Byrna, and only the **Ice Rod** hurt the last form.
+2. If not, press **R3** before saving. Load the file and go back to [the boss save](step:27-arrghus-and-mothula-swamp-save).
+3. Both achievements are complete once you free the maiden in the next step.
 
-Done when: both challenge pop-ups have appeared.
+Done when: the fight met both rules.
 :::
 
 :::step{#27-arrghus-and-mothula-swamp-crystal kind=collect priority=required est=3m achievement="crystal-in-the-swamp" collects="hc-swamp-palace,crystal-swamp-palace" at="After the fight"}
 ### Take the Heart Container and the crystal
 1. Pick up the **Heart Container**.
-2. Touch the **crystal** and listen to the maiden. You're set down outside the palace.
-3. With all three pop-ups seen, press **Select** → **Save and Quit**, then load the file.
+2. Touch the **crystal** and listen to the maiden. You're set down outside the palace. This completes the swamp boss's challenge and crystal achievements.
+3. Press **Select** → **Save and Quit**, then load the file.
 
 Done when: you have the Swamp Palace crystal and the file is saved.
 :::
@@ -145,7 +146,7 @@ Done when: the file is saved and you're back by the hole.
 - A bee stings for a quarter of a Fire Rod hit, so it needs about **6 stings**.
 - One shop bee gives up after about 10, so a second bee covers any misses.
 
-If the challenge fails, press **R3** before saving, load the file and walk back.
+You've failed if Link is hit (hearts drop or he flashes), or anything but a bee lands the last blow. Then press **R3** before saving, load the file and walk back.
 
 :::threats
 - A giant moth flies around the room. Touching it hurts.
@@ -171,17 +172,18 @@ Done when: a bee finishes the moth and you were never hit.
 
 :::step{#27-arrghus-and-mothula-mothula-no-damage kind=achievement priority=required est=1m achievement="bested-mothula" missable="Gone for good once you save after the fight" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the boss falls"}
 ### Check the forest boss's no-hit achievement
-1. Watch for the **Bested** pop-up as the boss falls or when you free the maiden. The bee pop-up comes when you free the maiden.
-2. If either is missing once the maiden has spoken, press **R3** before saving. Load the file, buy bees again if you need to, and go back to [the boss save](step:27-arrghus-and-mothula-woods-save).
+1. Think back over the fight. Tick this if your hearts never dropped, Link never flashed, you used no Cape or Cane of Byrna, and a **bee** landed the last blow.
+2. If not, press **R3** before saving. Load the file, buy bees again if you need to, and go back to [the boss save](step:27-arrghus-and-mothula-woods-save).
+3. Both achievements are complete once you free the maiden in the next step.
 
-Done when: both challenge pop-ups have appeared.
+Done when: the fight met both rules.
 :::
 
 :::step{#27-arrghus-and-mothula-woods-crystal kind=collect priority=required est=3m achievement="crystal-in-the-woods" collects="hc-skull-woods,crystal-skull-woods" at="After the fight"}
 ### Take the Heart Container and the crystal
 1. Pick up the **Heart Container**.
-2. Touch the **crystal** and listen to the maiden. You're set down outside.
-3. With all three pop-ups seen, press **Select** → **Save and Quit**, then load the file.
+2. Touch the **crystal** and listen to the maiden. You're set down outside. This completes the forest boss's challenge and crystal achievements.
+3. Press **Select** → **Save and Quit**, then load the file.
 
 Done when: you have the Skull Woods crystal and the file is saved.
 :::

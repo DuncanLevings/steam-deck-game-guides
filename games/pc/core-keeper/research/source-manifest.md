@@ -33,3 +33,15 @@ Core Codex 1.1 (game 1.3.0.6, CC BY-SA 4.0), from https://core-codex.com/dl.php?
 | codex-II.pdf | 98 | 2049a1ad7720a697 |
 | codex-III.pdf | 80 | 40e72edb353e8239 |
 | codex-IV.pdf | 68 | b181ef5630a23bce |
+
+## Mod files read 2026-12-21 (installed by the owner)
+
+Read from the owner's own copies; nothing from them is committed. The prehistoric pack is unpacked in source-notes/raw/cakes-pack/.
+
+| Mod | Source | Version | File hashed | SHA-256 starts |
+|---|---|---|---|---|
+| MiniBalance | Workshop 3805799145 | 1.6.1 (in code) | Scripts/ConditionChanges.cs | a87daf89ac7816b5 |
+| SmartLoot | Workshop 3805807153 | not stated | ModManifest.json | 14ea9ebd830f3d7f |
+| Pet Tree | Workshop 3852062462 | not stated | ModManifest.json | ffe7a9c1119b031e |
+| Apostles of Ambition | Workshop 3751395692 | 1.1.20 | ModManifest.json | b5cc2950abe6b7eb |
+| Cake's prehistoric mod pack | mod.io, file dated 2026-12-03 | not stated | cakesprehistoricpack-0530-wind-klfu.zip | 9b9337caed7939fb |

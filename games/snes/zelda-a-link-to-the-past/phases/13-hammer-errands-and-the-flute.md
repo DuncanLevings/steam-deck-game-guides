@@ -73,7 +73,7 @@ Done when: you have the Flute and you're back in the Dark World grove.
 1. Talk to the creature on the stump. He asks you to play the Flute for him one last time.
 2. Select the **Flute** and press **Y**. He listens, and his wish is granted.
 
-Done when: the achievement pops.
+Done when: you've played the Flute for him and his wish has been granted.
 :::
 
 ::area[Kakariko and the smithy]{ends="you fly away from Kakariko"}

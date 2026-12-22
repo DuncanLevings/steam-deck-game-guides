@@ -9,9 +9,9 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "Steam",
+    "runsVia": "Steam, Windows build through Proton",
     "compat": "unknown",
-    "notes": "Native Linux or Proton to be decided in setup research.",
+    "notes": "Chosen for mod support; not yet tested on the Deck. Details in Setup.",
     "verified": false
   },
   "difficulty": {
@@ -376,11 +376,324 @@
   ],
   "characters": {},
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-first-copper",
+    "02-glurch",
+    "03-clay-caves",
+    "04-ghorm",
+    "05-forgotten-ruins",
+    "06-labyrinths",
+    "07-malugaz",
+    "08-base-one",
+    "09-seasons-one",
+    "10-hive-mother",
+    "11-great-wall",
+    "12-wilderness",
+    "13-azeos",
+    "14-ivy",
+    "15-alviols",
+    "16-king-slime",
+    "17-frozen-prince",
+    "18-kitchen-and-workshop",
+    "19-cooking",
+    "20-sunken-sea",
+    "21-metropolis",
+    "22-omoroth",
+    "23-morpha-and-blue-hole",
+    "24-desert",
+    "25-ra-akar",
+    "26-molten-quarry",
+    "27-mamaroc",
+    "28-desert-secrets",
+    "29-base-two",
+    "30-frontier",
+    "31-atlantean-worm",
+    "32-druidra",
+    "33-crydra",
+    "34-pyrdra",
+    "35-fishing-one",
+    "36-core-commander",
+    "37-minions",
+    "38-passage",
+    "39-urschleim",
+    "40-stormbringer",
+    "41-nimruza",
+    "42-veil-crux",
+    "43-breakers-reach",
+    "44-sahabar",
+    "45-credence",
+    "46-oblidra",
+    "47-oath",
+    "48-colonel-sonora",
+    "49-oracle-deck",
+    "50-eggs-one",
+    "51-eggs-two",
+    "52-eggs-three",
+    "53-new-pets",
+    "54-seasons-two",
+    "55-cooking-two",
+    "56-fishing-two",
+    "57-explosives-and-mining",
+    "58-mining-two",
+    "59-mining-three",
+    "60-summoning-two",
+    "61-melee-one",
+    "62-melee-two",
+    "63-ranged-one",
+    "64-ranged-two",
+    "65-magic-one",
+    "66-magic-two",
+    "67-long-run-one",
+    "68-long-run-two",
+    "69-long-run-three",
+    "70-long-run-four",
+    "71-long-run-five",
+    "72-long-run-six",
+    "73-running-one",
+    "74-running-two",
+    "75-final-state"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-combat",
+    "03-food",
+    "04-mining-and-tools",
+    "05-gear-and-upgrades",
+    "06-skills-and-talents",
+    "07-base-and-merchants",
+    "08-farming-and-animals",
+    "09-fishing",
+    "10-automation",
+    "11-pets",
+    "12-magic-and-minions",
+    "13-explosives",
+    "14-boss-summons",
+    "15-seasons",
+    "16-legendaries-and-cards",
+    "17-checklist",
+    "18-balance-changes",
+    "19-loot-changes",
+    "20-railmen",
+    "21-prehistoric",
+    "22-pet-trees",
+    "23-helper-mods"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "health",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "summon"
+      ],
+      "fields": [
+        {
+          "key": "level",
+          "label": "Level",
+          "kind": "number"
+        },
+        {
+          "key": "health",
+          "label": "Health on Hard",
+          "kind": "text"
+        },
+        {
+          "key": "normal",
+          "label": "Health on Normal",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "summon",
+          "label": "Summoned with",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "gear",
+      "title": "Gear",
+      "file": "data/gear.json",
+      "summaryFields": [
+        "slot",
+        "level"
+      ],
+      "searchFields": [
+        "name",
+        "slot",
+        "stats",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "slot",
+          "label": "Slot",
+          "kind": "enum"
+        },
+        {
+          "key": "level",
+          "label": "Item level",
+          "kind": "number"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "stats20",
+          "label": "Upgraded to level 20",
+          "kind": "text"
+        },
+        {
+          "key": "craft",
+          "label": "Craft",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Found at",
+          "kind": "text"
+        },
+        {
+          "key": "set",
+          "label": "Set",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Items and stations",
+      "file": "data/items.json",
+      "summaryFields": [
+        "kind",
+        "craft"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "craft",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "craft",
+          "label": "Craft",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Found at",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Ingredients",
+      "file": "data/food.json",
+      "summaryFields": [
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "level",
+          "label": "Item level",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect when cooked",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Found at",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "title": "Fish",
+      "file": "data/fish.json",
+      "summaryFields": [
+        "water",
+        "power"
+      ],
+      "searchFields": [
+        "name",
+        "water"
+      ],
+      "fields": [
+        {
+          "key": "water",
+          "label": "Water",
+          "kind": "enum"
+        },
+        {
+          "key": "power",
+          "label": "Fishing power needed",
+          "kind": "number"
+        },
+        {
+          "key": "share",
+          "label": "How common",
+          "kind": "text"
+        },
+        {
+          "key": "cooked",
+          "label": "Cooking",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Pets",
+      "file": "data/pets.json",
+      "summaryFields": [
+        "egg"
+      ],
+      "searchFields": [
+        "name",
+        "egg",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "egg",
+          "label": "Egg",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Egg found at",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

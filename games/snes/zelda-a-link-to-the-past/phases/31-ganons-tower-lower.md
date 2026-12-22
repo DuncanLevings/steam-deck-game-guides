@@ -87,7 +87,7 @@ Done when: you have the tower's Compass and you're back in the entrance hall.
 4. Hookshot across the islands to the bottom: centre island, then south-west, then east, then the big platform at the south. Beat the skeleton there.
 5. Unlock the door on the right. Two fire bars spin around the chest, with pits around it. A **Cane of Byrna** or the **Magic Cape** protects you on the way in. Open it: the **Map**. Go back out.
 
-Done when: you have the tower's Map. If every other dungeon's map and compass is already yours, the maps-and-compasses achievement unlocks now.
+Done when: you have the tower's Map. If every other dungeon's map and compass is already yours, this completes the maps-and-compasses achievement.
 :::
 
 :::step{#31-ganons-tower-lower-warp-maze kind=collect priority=required est=15m learn="hb:10-dungeons#switches-blocks-and-puzzles" at="From the island room south"}

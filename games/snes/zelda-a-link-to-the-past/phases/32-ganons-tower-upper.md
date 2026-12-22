@@ -130,7 +130,7 @@ Done when: the worm is beaten and a chest appears on the platform to the south.
 
 :::step{#32-ganons-tower-upper-chests kind=collect priority=required est=5m achievement="boarglary" collects="chests-ganons-tower" at="After the worm"}
 ### Open the last chest and climb to the top
-1. **Hookshot** to the chest on the south platform: a **red rupee**. It's the tower's last chest, so the all-chests achievement for this tower unlocks.
+1. **Hookshot** to the chest on the south platform: a **red rupee**. It's the tower's last chest, which completes this tower's all-chests achievement.
 2. Push the blocks out of the way and take the left exit.
 3. Ice, spikes, conveyor belts, bumpers and spiked lizards fill the next room. Go slowly, take the lizards one at a time, and climb the stairs at the top. The Cape makes the run safer.
 4. On the top floor, follow the torch-lit hallway round to the locked door at its end. It is another big-key door, so no small key is needed. Don't go in yet.
@@ -142,7 +142,7 @@ Done when: you stand at the door at the end of the top-floor hallway, with all 2
 
 ::::step{#32-ganons-tower-upper-wizard kind=boss priority=required est=8m achievement="bringing-a-hammer-to-a-magic-fight" collects="boss-agahnim-ganons-tower" missable="Hammer-only wizard achievement: only during this fight; it fails if the Bug-Catching Net returns a shot" learn="hb:11-bosses-and-challenges#challenge-achievements,hb:11-bosses-and-challenges#retrying-a-challenge" at="Behind the hallway door"}
 ### Defeat :spoiler[Agahnim] with the Hammer only
-**Prep:** full hearts and magic (drink a potion if not). Select the **Hammer** and keep it selected; don't touch the **Bug-Catching Net** in this fight. If you fall, press **R3** and start the tower again from the mountain save.
+**Prep:** full hearts and magic (drink a potion if not). Select the **Hammer** and keep it selected; don't touch the **Bug-Catching Net** in this fight. You've failed if the Net or a sword hurts him or returns a shot: press **R3** before saving. If you fall, press **R3** and start the tower again from the mountain save.
 
 :::threats
 - :spoiler[The wizard] splits into three. Only the real one, the darkest of the three, can be hurt. All three throw spells.
@@ -165,15 +165,15 @@ Done when: :spoiler[the wizard] falls.
 
 :::step{#32-ganons-tower-upper-swordless kind=achievement priority=required est=1m achievement="jack-of-all-trades" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the wizard falls"}
 ### Check the swordless-tower achievement
-1. The swordless-tower achievement unlocks as the tower is cleared.
-2. If it didn't: you entered with a sword, left the tower or fell somewhere on the way. Don't save. Press **R3**, load **File 1** and clear the tower again from the mountain.
+1. Tick this if you went in without a sword, never left the tower and never fell in battle from entry until the wizard went down.
+2. If not, don't save. Press **R3**, load **File 1** and clear the tower again from the mountain.
 
-Done when: the swordless-tower achievement has unlocked.
+Done when: the whole tower was cleared in one swordless attempt.
 :::
 
 :::step{#32-ganons-tower-upper-pyramid kind=story priority=required est=3m achievement="true-culprit" learn="hb:01-basics#saving-and-continuing" at="After the fight"}
 ### Watch the escape and land on the Pyramid
-1. Watch the scene: :spoiler[Ganon rises from the beaten wizard and flies off as a bat to the Pyramid.] The achievement for discovering who was behind the maidens' capture unlocks.
+1. Watch the scene: :spoiler[Ganon rises from the beaten wizard and flies off as a bat to the Pyramid.] This completes the achievement for discovering who was behind the maidens' capture.
 2. The duck carries you to the top of the **Pyramid**, where a hole has opened. The hole stays open from now on.
 3. Don't jump in yet. Press **Select** → **Save and Quit**. When you load the file again, you start on top of the Pyramid.
 

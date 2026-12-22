@@ -1,0 +1,778 @@
+{
+ "id": "food",
+ "entries": [
+  {
+   "id": "astral-jelly",
+   "name": "Astral Jelly",
+   "level": 10,
+   "effect": "Health a second 5.2, fishing 63",
+   "source": "Wilderness fishing",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "atlantean-worm-heart",
+   "name": "Atlantean Worm Heart",
+   "level": 17,
+   "effect": "Aura apply healing over time 20%, atlantian worm heart buff 100",
+   "source": "Atlantean Worm",
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "azure-feather-fish",
+   "name": "Azure Feather Fish",
+   "level": 8,
+   "effect": "Health a second 8.1",
+   "source": "Sold by the Fishing Merchant; Wilderness fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 4.1, minion attack speed 36%"
+    }
+   },
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "beryll-angle-fish",
+   "name": "Beryll Angle Fish",
+   "level": 15,
+   "effect": "Health 136",
+   "source": "Frontier fishing; Atlantean Worm",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Ranged damage 40.7%, fishing 86"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "black-steel-urchin",
+   "name": "Black Steel Urchin",
+   "level": 11,
+   "effect": "Health a second 3.6, armour 22, thorns 15",
+   "source": "Mold fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 5.3, thorns 33"
+    }
+   },
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "bloat-oat",
+   "name": "Bloat Oat",
+   "level": 9,
+   "effect": "Health a second 9.1",
+   "source": "A hand-built scene in Azeos' Wilderness; a hand-built scene in the Sunken Sea",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "blue-cave-guppy",
+   "name": "Blue Cave Guppy",
+   "level": 2,
+   "effect": "Health a second 2.2, barrier 16",
+   "source": "Cave fishing"
+  },
+  {
+   "id": "bomb-pepper",
+   "name": "Bomb Pepper",
+   "level": 5,
+   "effect": "Move speed 21%",
+   "source": "A hand-built scene in the Sunken Sea",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Move speed 23.5%"
+    }
+   },
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "bottom-tracer",
+   "name": "Bottom Tracer",
+   "level": 10,
+   "effect": "Health a second 5.8, mana a second 2.8",
+   "source": "Sunken Sea fishing; Atlantean Worm; a hand-built scene in the Sunken Sea",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 5.8, barrier 66"
+    }
+   },
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "bright-lava-eater",
+   "name": "Bright Lava Eater",
+   "level": 14,
+   "effect": "Health a second 7.1, increased health regen effectiveness 21",
+   "source": "Lava fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 7.1, chance on hit to knockback 24"
+    }
+   },
+   "firstSeen": "24-desert"
+  },
+  {
+   "id": "brown-dune-tail",
+   "name": "Brown Dune Tail",
+   "level": 14,
+   "effect": "Health a second 8.1, ranged attack speed 13.9%",
+   "source": "Desert fishing",
+   "firstSeen": "24-desert"
+  },
+  {
+   "id": "carrock",
+   "name": "Carrock",
+   "level": 7,
+   "effect": "Armour 23",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Armour 22"
+    }
+   },
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "cosmic-form",
+   "name": "Cosmic Form",
+   "level": 17,
+   "effect": "Apply pet damage increase 30.9%",
+   "source": "Frontier fishing; Atlantean Worm",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Apply pet damage increase 33.6%"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "crown-squid",
+   "name": "Crown Squid",
+   "level": 9,
+   "effect": "Health a second 5, chance on hit to knockback 19",
+   "source": "Ruins fishing",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "dagger-fin",
+   "name": "Dagger Fin",
+   "level": 6,
+   "effect": "Health a second 3.9, minion damage 23.3%",
+   "source": "Sold by the Fishing Merchant; Ruins fishing",
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "dark-lava-eater",
+   "name": "Dark Lava Eater",
+   "level": 14,
+   "effect": "Health a second 7.8, life on hit 7",
+   "source": "Lava fishing",
+   "firstSeen": "24-desert"
+  },
+  {
+   "id": "devil-worm",
+   "name": "Devil Worm",
+   "level": 5,
+   "effect": "Health a second 3, ranged damage 22.8%",
+   "source": "Acid fishing",
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "dodo-egg",
+   "name": "Dodo Egg",
+   "level": 8,
+   "effect": "Health a second 4.3, increased health regen effectiveness 25",
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "elder-dragonfish",
+   "name": "Elder Dragonfish",
+   "level": 15,
+   "effect": "Crit chance 14%, immune to burning 14",
+   "source": "Lava fishing",
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "emerald-feather-fish",
+   "name": "Emerald Feather Fish",
+   "level": 8,
+   "effect": "Health a second 3, max mana 29, magic damage 21%",
+   "source": "Wilderness fishing; a hand-built scene in Azeos' Wilderness",
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "gem-crab",
+   "name": "Gem Crab",
+   "level": 4,
+   "effect": "Health a second 3.1, armour 14",
+   "source": "Cave fishing",
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "giant-mushroom",
+   "name": "Giant Mushroom",
+   "level": 4,
+   "effect": "Increased max health permanent 25, health 24",
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "glistening-deepstalker",
+   "name": "Glistening Deepstalker",
+   "level": 16,
+   "effect": "Dodge 13%, move speed 27.2%",
+   "source": "Frontier fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Dodge 13%, move speed 30%"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "glow-tulip",
+   "name": "Glow Tulip",
+   "level": 5,
+   "effect": "Blue glow 5, mana a second 1.4",
+   "source": "A hand-built scene in Azeos' Wilderness; a hand-built scene in the Forgotten Ruins; a hand-built scene in the Undergrounds; a hand-built scene in the Clay Caves",
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "glowing-mushroom",
+   "name": "Glowing Mushroom",
+   "level": 16,
+   "effect": "Void glow 4, increased explosives damage 34",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Void glow 4, increased explosives damage 32"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "golden-bloat-oat",
+   "name": "Golden Bloat Oat",
+   "level": 10,
+   "effect": "Health a second 12.1, drain less hunger 10",
+   "source": "A hand-built scene in Azeos' Wilderness",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "golden-bomb-pepper",
+   "name": "Golden Bomb Pepper",
+   "level": 6,
+   "effect": "Move speed 26.9%, melee attack speed 8.9%",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Increased explosives damage 14, move speed 26.1%"
+    }
+   },
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "golden-carrock",
+   "name": "Golden Carrock",
+   "level": 8,
+   "effect": "Armour 26, chance on hit to knockback 18",
+   "source": "A hand-built scene in the Forgotten Ruins",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Crit chance 6%, armour 25"
+    }
+   },
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "golden-dart",
+   "name": "Golden Dart",
+   "level": 11,
+   "effect": "Health a second 5.7, dodge 11%",
+   "source": "Sunken Sea fishing; a hand-built scene in the Sunken Sea",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "golden-glow-tulip",
+   "name": "Golden Glow Tulip",
+   "level": 6,
+   "effect": "Blue glow 6, mana a second 2.3, max mana 25",
+   "source": "A hand-built scene in Azeos' Wilderness",
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "golden-grumpkin",
+   "name": "Golden Grumpkin",
+   "level": 8,
+   "effect": "Health a second 6.2, mining damage 71, mining speed 7.2%",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 6.2, mining damage 71, mining speed 8.2%"
+    }
+   },
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "golden-heart-berry",
+   "name": "Golden Heart Berry",
+   "level": 6,
+   "effect": "Health 50, health a second 4.4, melee damage 17.1%",
+   "source": "A hand-built scene in the Undergrounds",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health 50, health a second 4.4, dodge 6%"
+    }
+   },
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "golden-lunacorn",
+   "name": "Golden Lunacorn",
+   "level": 16,
+   "effect": "Blue glow 4, minion damage 39.5%, minion attack speed 55.2%",
+   "source": "Locked solarite chests",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Blue glow 7, minion damage 39.5%, minion attack speed 55.2%"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "golden-pewpaya",
+   "name": "Golden Pewpaya",
+   "level": 12,
+   "effect": "Health a second 8.2, ranged damage 28.2%, ranged attack speed 8.4%",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "golden-pinegrapple",
+   "name": "Golden Pinegrapple",
+   "level": 12,
+   "effect": "Health a second 9, melee damage 28.2%, melee attack speed 8.4%",
+   "source": "A hand-built scene in the Desert",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "golden-puffungi",
+   "name": "Golden Puffungi",
+   "level": 11,
+   "effect": "Reduced damage from bosses 9, health a second 7.9, increased damage against bosses 14",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 7.9, increased damage against bosses 14, reduced damage from bosses 9"
+    }
+   },
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "golden-sunrice",
+   "name": "Golden Sunrice",
+   "level": 16,
+   "effect": "Orange glow 4, magic damage 43.3%, barrier 91",
+   "source": "Locked solarite chests",
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "gray-dune-tail",
+   "name": "Gray Dune Tail",
+   "level": 14,
+   "effect": "Health a second 6.7, melee attack speed 13.9%",
+   "source": "Desert fishing",
+   "firstSeen": "24-desert"
+  },
+  {
+   "id": "green-blister-head",
+   "name": "Green Blister Head",
+   "level": 4,
+   "effect": "Health a second 2.5, immune to acid 15",
+   "source": "Acid fishing",
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "greenhorn-pico",
+   "name": "Greenhorn Pico",
+   "level": 17,
+   "effect": "Health a second 6.6, minion attack speed 36.8%, minion crit chance 12%",
+   "source": "Passage fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 6.6, minion damage 52.4%, minion crit chance 14%"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "grumpkin",
+   "name": "Grumpkin",
+   "level": 7,
+   "effect": "Health a second 4.3, mining damage 45",
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "heart-berry",
+   "name": "Heart Berry",
+   "level": 4,
+   "effect": "Health 25, health a second 2.8",
+   "source": "A hand-built scene in the Sunken Sea",
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "jasper-angle-fish",
+   "name": "Jasper Angle Fish",
+   "level": 16,
+   "effect": "Health 96, armour 45",
+   "source": "Frontier fishing; Atlantean Worm; a hand-built scene in the Sunken Sea",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Armour 45, barrier 119"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "larva-meat",
+   "name": "Larva Meat",
+   "level": 4,
+   "effect": "Health a second 2.8, crit chance 6%",
+   "source": "Ghorm; Haunted Hive Mother; The Hive Mother; Big Larva; Caveling skirmisher",
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "litho-trilobite",
+   "name": "Litho Trilobite",
+   "level": 16,
+   "effect": "Health a second 5.5, max mana 69, barrier 79",
+   "source": "Passage fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 5.5, life on hit 8, melee damage 41.5%"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "lunacorn",
+   "name": "Lunacorn",
+   "level": 15,
+   "effect": "Blue glow 4, minion damage 30%",
+   "source": "Locked solarite chests",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Blue glow 5, minion damage 30%"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "marbled-meat",
+   "name": "Marbled Meat",
+   "level": 4,
+   "effect": "Health a second 2.6, all damage 13.3%",
+   "source": "Dodo Chick; Bambuck; Moolin; Moolin Calf; Dodo",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 2.6, all damage 17.3%"
+    }
+   },
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "meadow-milk",
+   "name": "Meadow Milk",
+   "level": 2,
+   "effect": "Armor percentage increase 22.9%, health a second 2"
+  },
+  {
+   "id": "mold-shark",
+   "name": "Mold Shark",
+   "level": 9,
+   "effect": "Health a second 4.8, melee damage 38.6%",
+   "source": "Mold fishing; a hand-built scene in Azeos' Wilderness",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 4.8, melee damage 34.7%"
+    }
+   },
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "mushroom",
+   "name": "Mushroom",
+   "level": 2,
+   "effect": "Health a second 4.2",
+   "source": "Shrooman brute; wingling; Shrooman; a hand-built scene in the Undergrounds"
+  },
+  {
+   "id": "oblidras-heart",
+   "name": "Oblidra's Heart",
+   "level": 19,
+   "effect": "Void glow 6, aura apply damage increase 21.8%, void hydra heart buff 70",
+   "source": "Oblidra the Void Lord",
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "orange-cave-guppy",
+   "name": "Orange Cave Guppy",
+   "level": 2,
+   "effect": "Health a second 2.1, mining damage 8",
+   "source": "Sold by the Fishing Merchant; cave fishing"
+  },
+  {
+   "id": "orex-truffle",
+   "name": "Orex Truffle",
+   "level": 7,
+   "effect": "Mining speed 12%, mining percentage increase 7",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Mining percentage increase 14"
+    }
+   },
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "pewpaya",
+   "name": "Pewpaya",
+   "level": 11,
+   "effect": "Health a second 6.3, ranged damage 22.4%",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "pinegrapple",
+   "name": "Pinegrapple",
+   "level": 11,
+   "effect": "Health a second 5.4, melee damage 22.4%",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "pink-coralotl",
+   "name": "Pink Coralotl",
+   "level": 12,
+   "effect": "Health a second 4.7, max mana 50, barrier 65",
+   "source": "Sunken Sea fishing; a hand-built scene in the Sunken Sea",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 4.7, max mana 50, mana a second 3.2"
+    }
+   },
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "pink-palace-fish",
+   "name": "Pink Palace Fish",
+   "level": 7,
+   "effect": "Health a second 3.9, melee attack speed 9.2%",
+   "source": "Ruins fishing",
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "pinkhorn-pico",
+   "name": "Pinkhorn Pico",
+   "level": 17,
+   "effect": "Health a second 9.5, minion damage 52.1%",
+   "source": "Passage fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 6.3, crit damage 44%, thorns 65"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "puffungi",
+   "name": "Puffungi",
+   "level": 10,
+   "effect": "Reduced damage from bosses 6, health a second 5.5",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 5.5, reduced damage from bosses 7"
+    }
+   },
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "riftian-lampfish",
+   "name": "Riftian Lampfish",
+   "level": 18,
+   "effect": "Health a second 7.2, max mana 58, magic damage 27.6%, blue glow 5",
+   "source": "Passage fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 7.2, max mana 69, mana a second 3.8, orange glow 5"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "rock-jaw",
+   "name": "Rock Jaw",
+   "level": 3,
+   "effect": "Health a second 2.5, melee damage 15.9%",
+   "source": "Cave fishing",
+   "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "rot-fish",
+   "name": "Rot Fish",
+   "level": 10,
+   "effect": "Immune to mold 30",
+   "source": "Mold fishing",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "sandy-spikeback",
+   "name": "Sandy Spikeback",
+   "level": 12,
+   "effect": "Health 78, mining damage 206",
+   "source": "Desert fishing; a hand-built scene in the Desert",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Mining damage 206, health 79"
+    }
+   },
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "shiny-larva-meat",
+   "name": "Shiny Larva Meat",
+   "level": 6,
+   "effect": "Crit chance 13%, life on hit 4",
+   "source": "Ghorm; Crystal Snail; hive chests; clay pots; Big Larva",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Crit chance 12%, life on hit 4"
+    }
+   },
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "silver-dart",
+   "name": "Silver Dart",
+   "level": 11,
+   "effect": "Health a second 5.5, crit damage 31%",
+   "source": "Sunken Sea fishing; Atlantean Worm; a hand-built scene in the Sunken Sea",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "solid-spikeback",
+   "name": "Solid Spikeback",
+   "level": 12,
+   "effect": "Armour 38, thorns 50",
+   "source": "Desert fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Thorns 51, armour 39"
+    }
+   },
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "spirit-veil",
+   "name": "Spirit Veil",
+   "level": 9,
+   "effect": "Move speed 36.2%",
+   "source": "Wilderness fishing",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "splendid-deepstalker",
+   "name": "Splendid Deepstalker",
+   "level": 17,
+   "effect": "Dodge 10%, move speed 21.2%, attack speed 11.3%",
+   "source": "Frontier fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Mining speed 17.4%, attack speed 11.2%"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "starlight-nautilus",
+   "name": "Starlight Nautilus",
+   "level": 17,
+   "effect": "Health a second 17.7, crit chance 7%, attack speed 8.5%, starlight nautilus buff 100",
+   "source": "Lava fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 17.7, dodge 10%, attack speed 8.5%, starlight nautilus buff 100"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "sunrice",
+   "name": "Sunrice",
+   "level": 15,
+   "effect": "Orange glow 4, magic damage 30%",
+   "source": "Locked solarite chests",
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "teal-palace-fish",
+   "name": "Teal Palace Fish",
+   "level": 7,
+   "effect": "Health a second 4, ranged attack speed 10.4%",
+   "source": "Ruins fishing",
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "terra-trilobite",
+   "name": "Terra Trilobite",
+   "level": 16,
+   "effect": "Health 103, mining damage 344",
+   "source": "Passage fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health 134, mining damage 344"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "tornis-kingfish",
+   "name": "Tornis Kingfish",
+   "level": 15,
+   "effect": "Health a second 7.8, all damage 50.4%",
+   "source": "Desert fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Health a second 7.8, all damage 40.3%"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "vampire-eel",
+   "name": "Vampire Eel",
+   "level": 6,
+   "effect": "Health a second 3.5, life on hit 3",
+   "source": "Acid fishing",
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "verdant-dragonfish",
+   "name": "Verdant Dragonfish",
+   "level": 15,
+   "effect": "Crit damage 41%, immune to burning 14",
+   "source": "Lava fishing",
+   "variants": {
+    "mod:minibalance": {
+     "effect": "Crit damage 37%, immune to burning 14"
+    }
+   },
+   "firstSeen": "30-frontier"
+  },
+  {
+   "id": "white-coralotl",
+   "name": "White Coralotl",
+   "level": 12,
+   "effect": "Health a second 5.8, mining speed 14.8%",
+   "source": "Sunken Sea fishing; Atlantean Worm; a hand-built scene in the Sunken Sea",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
+   "id": "yellow-blister-head",
+   "name": "Yellow Blister Head",
+   "level": 4,
+   "effect": "Health a second 2.6, immune to slime slow 14",
+   "source": "Acid fishing",
+   "firstSeen": "03-clay-caves"
+  }
+ ]
+}

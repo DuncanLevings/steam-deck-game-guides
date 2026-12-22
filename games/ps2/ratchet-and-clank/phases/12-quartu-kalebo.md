@@ -69,9 +69,11 @@ Three small **post switches** along the rail unlock a side rail with the gold bo
 Done when: the Map-o-Matic and gold bolt 1 are both yours.
 ::::
 
-:::step{#12-quartu-kalebo-heavy-traffic kind=collect priority=required est=7m at="The same rail, again if needed" collects="skill-point-heavy-traffic" achievement="ra-heavy-traffic" verify="No source says whether the rail can be ridden again once the Map-o-Matic is collected. To be confirmed while playing" learn="hb:05-gold-bolts-skill-points#skill-points"}
+:::step{#12-quartu-kalebo-heavy-traffic kind=collect priority=required est=7m at="The same rail, again if needed" collects="skill-point-heavy-traffic" achievement="ra-heavy-traffic" learn="hb:05-gold-bolts-skill-points#skill-points"}
 ### Ride the rail without hitting anything
-**Heavy Traffic** needs the whole rail from start to end without crashing into a car, mine or barrier. Destroying mines with a weapon or the wrench before you reach them is fine. Ignore the gold bolt's side rail this time.
+**Heavy Traffic** needs the whole rail from start to end without crashing into a car, mine or barrier. Destroying mines with a weapon or the wrench before you reach them is fine. Ignore the gold bolt's side rail this time. If the skill point already showed on your first ride, tick this and move on.
+
+The rail can be ridden as often as you like: owning the Map-o-Matic closes nothing.
 
 1. Take the elevator back up to the rail start.
 2. Ride it using the same dodges as before, clearing every mine before you get to it.
@@ -89,18 +91,24 @@ Done when: the Heavy Traffic skill point appears.
 Done when: gold bolt 2 is collected.
 :::
 
-:::step{#12-quartu-kalebo-kaboomy-vacuumy kind=achievement priority=required achievement="ra-kaboomy-vacuumy" est=5m at="The first weapon test room" verify="The rule is from the achievement list. Whether the Suck Cannon can swallow a tester and fire it at the others, and how many testers the room holds, isn't stated by any source. To be confirmed while playing"}
-### Clear the first test room with the Suck Cannon
-**Kaboomy Vacuumy** wants the first test chamber (the one with **Bomb Glove testers**) cleared with only the [Suck Cannon](db:weapons/item-9), **3 shots at most**, and no damage taken.
+:::step{#12-quartu-kalebo-kaboomy-vacuumy kind=achievement priority=required achievement="ra-kaboomy-vacuumy" est=10m at="The first weapon test room"}
+### Clear the first test room with the testers' own bombs
+**Kaboomy Vacuumy** wants the first test chamber (the one with **Bomb Glove testers**) cleared with no damage taken, using nothing but the [Suck Cannon](db:weapons/item-9) and **3 Suck Cannon shots at most**. You don't need to fire at all: the testers can blow each other up.
+
+- **How the testers move:** each walks back and forth between two fixed points. When it stops, it throws a bomb roughly at you. Stand so the bomb lands where another tester is walking, and it walks into the blast.
+- **The rightmost tester** can throw a bomb straight onto the spot it's heading for. Start with the **leftmost** testers and keep clear of that one until last.
+- **The counter** in the lower right of the screen shows the room's progress. At 6/6 the doors open.
+- **The Suck Cannon can't swallow a tester.** If you want shots in reserve, swallow up to three **Chompers** outside the door before you go in.
+- **Don't** use the Glove of Doom or any other weapon, even before you go in. The set's author rules it out, and players report it stops the achievement.
+- **Retry:** dying brings every tester back at full count, so a failed try costs nothing.
 
 1. From the lobby, cross to the opposite side. Clear the elite guards outside first with Visibombs, so nothing hits you inside.
-2. Before opening the test room door, equip the Suck Cannon. Don't use anything else inside.
-3. Suck up a tester and fire it into another one. Count your shots.
-4. If you're hit or fire a fourth shot, kill the rest normally. It counts as failed: walk out and back in, and if the testers have respawned, try again.
+2. Equip the Suck Cannon (swallow three Chompers if you want a reserve). Use nothing else from here on.
+3. Enter and keep moving. Each time a tester stops to throw, be standing so its bomb lands in another tester's path.
+4. If you're hit, or would need a fourth shot, let yourself die and start again from step 2.
 
-Done when: the room is cleared within the rules, (3 Suck Cannon shots at most, no damage, nothing else used). If you leave it, tap **Skip** instead of ticking and use [the Challenge Mode retry](step:25-challenge-oltanis-to-kalebo-kaboomy).
+Done when: the counter reaches 6/6 and the doors open, with no damage taken, no other weapon used and 3 Suck Cannon shots at most. If you leave it, tap **Skip** instead of ticking and use [the Challenge Mode retry](step:25-challenge-oltanis-to-kalebo-kaboomy).
 :::
-
 ::::step{#12-quartu-kalebo-race kind=story priority=required est=15m at="Past the four test rooms" collects="gadget-hologuise" achievement="ra-i-robot" learn="hb:06-hoverboard-and-vehicles#hoverboard-races"}
 ### Win the hoverboard race for the Hologuise
 **Prep:** clear the remaining test rooms (Walloper testers, then Pyrocitor testers, then all three types outside). Use Visibombs on the elite guards from behind cover, and lure Clingers onto Mine Glove mines. Then enter the race.

@@ -39,7 +39,7 @@ Done when: the girl is following you in the long corridor.
 
 :::step{#28-blind-and-the-captive-trap kind=achievement priority=required est=8m achievement="its-a-trap" missable="Only possible while she follows you, before the boss fight" at="From the long corridor"}
 ### Lead her to the two places she won't go
-She refuses to go past two spots. Reaching both earns the achievement.
+She refuses to go past two spots. Reaching both completes the achievement.
 
 1. Go down the corridor and out through the **big key door** at its bottom. Head back to the **entrance room**.
 2. Walk towards the **front exit**. She stops and says she won't go outside. Don't leave: turn back.
@@ -48,7 +48,7 @@ She refuses to go past two spots. Reaching both earns the achievement.
 5. The refusal only shows once per room. If you missed it, walk out of the room and back in, then stand in front of that doorway again.
 6. Walk her back to the long skeleton-knight corridor.
 
-Done when: the It's a Trap pop-up has appeared and she's still following you.
+Done when: she has refused to go on at both places and is still following you.
 :::
 
 ::::step{#28-blind-and-the-captive-boss kind=boss priority=required est=12m achievement="cane-you-see-me-now" collects="boss-blind" missable="A boss can only be beaten once: if anything but the Cane of Somaria hurts him, or you are hit, that challenge achievement is gone for good" learn="hb:11-bosses-and-challenges#challenge-achievements,hb:06-items#rods-canes-and-medallions" at="The room above the corridor"}
@@ -61,7 +61,7 @@ Done when: the It's a Trap pop-up has appeared and she's still following you.
 - Full magic, the Cane on **Y**. Each block costs a little magic (about 32 blocks to a full meter with half magic). Drink a magic potion from the menu if it runs low.
 - The boss needs **9** hits: every 3 knock a head off.
 
-If the challenge fails, press **R3** before saving, load the file and fetch the girl from her cell again. The detours to the two spots aren't needed a second time.
+You've failed if Link is hit (hearts drop or he flashes), or anything but the Cane's sparks strikes him. Then press **R3** before saving, load the file and fetch the girl from her cell again. The detours to the two spots aren't needed a second time.
 
 :::threats
 - :spoiler[The girl turns into the boss] when she reaches the light in the middle of the room.
@@ -86,17 +86,18 @@ Done when: the boss falls to the ninth spark hit and you were never hit.
 
 :::step{#28-blind-and-the-captive-no-damage kind=achievement priority=required est=1m achievement="bested-blind" missable="Gone for good once you save after the fight" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the boss falls"}
 ### Check the Thieves' Town boss's no-hit achievement
-1. Watch for the **Bested** pop-up as the boss falls or when you free the maiden. The Cane pop-up comes when you free the maiden.
-2. If either is missing once the maiden has spoken, press **R3** before saving. Load the file and fetch the girl again as in [the cell step](step:28-blind-and-the-captive-cell).
+1. Think back over the fight. Tick this if your hearts never dropped, Link never flashed, you used no Cape or Cane of Byrna, and only the **Cane of Somaria** hurt the boss.
+2. If not, press **R3** before saving. Load the file and fetch the girl again as in [the cell step](step:28-blind-and-the-captive-cell).
+3. Both achievements are complete once you free the maiden in the next step.
 
-Done when: both challenge pop-ups have appeared.
+Done when: the fight met both rules.
 :::
 
 :::step{#28-blind-and-the-captive-crystal kind=collect priority=required est=3m achievement="crystal-in-the-statue" collects="hc-thieves-town,crystal-thieves-town" at="After the fight"}
 ### Take the Heart Container and the crystal
 1. Pick up the **Heart Container**.
-2. Touch the **crystal** and listen to the maiden. You're set down outside.
-3. With all three pop-ups seen, press **Select** → **Save and Quit**, then load the file. All seven crystals are now yours.
+2. Touch the **crystal** and listen to the maiden. You're set down outside. This completes this boss's challenge and crystal achievements.
+3. Press **Select** → **Save and Quit**, then load the file. All seven crystals are now yours.
 
 Done when: you have the Thieves' Town crystal and the file is saved.
 :::

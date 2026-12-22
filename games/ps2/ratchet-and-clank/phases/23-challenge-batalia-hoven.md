@@ -10,15 +10,15 @@ Replay the Batalia return and Hoven, and reach the Gemlik spawner arena without 
 
 ::area[Batalia again]{ends="you leave Batalia"}
 
-:::step{#23-challenge-batalia-hoven-eat-lead kind=collect priority=recommended est=15m at="Mouse house to the walled city, before the story" collects="skill-point-eat-lead" achievement="ra-eat-lead" learn="hb:05-gold-bolts-skill-points#revisits" ifSkipped="If it's still missing and you skip it, the next chance is another Challenge Mode run." verify="Same open questions as the story attempt: which two of the four tanks the game checks, and how long the mouse follows. To be confirmed while playing"}
+:::step{#23-challenge-batalia-hoven-eat-lead kind=collect priority=recommended est=15m at="Mouse house to the walled city, before the story" collects="skill-point-eat-lead" achievement="ra-eat-lead" learn="hb:05-gold-bolts-skill-points#revisits" ifSkipped="If it's still missing and you skip it, the next chance is another Challenge Mode run."}
 ### Retry Eat Lead with the sand mouse
 ::skipnote[You skipped Eat Lead in the story: this is the replay's chance.]{of=10-revisits-persuader-eat-lead}
-Skip this step if you already have the **Eat Lead** skill point. Challenge Mode put Batalia's tanks back, and you have the Sonic Summoner and Magneboots again.
+Skip this step if you already have the **Eat Lead** skill point. You have the Sonic Summoner and Magneboots again, and Batalia's tanks are whole on every landing.
 
-1. Wear the **Sonic Summoner** and do it as in [the story attempt](step:10-revisits-persuader-eat-lead): clear everything but the tanks, then let the mouse finish each tank. Never hit a tank yourself.
-2. If you do hit one, leave it as a wreck and carry on: a wreck is a whole tank again on your next landing, so fly off and back to try that tank again.
+1. Wear the **Sonic Summoner** and do it as in [the story attempt](step:10-revisits-persuader-eat-lead): clear everything but the two walled-city tanks, then lead the mouse there within its 90 seconds and let it destroy both.
+2. If a tank dies to anything but the mouse, fly off and back: both are whole again on your next landing.
 
-Done when: the Eat Lead skill point appears, (if you leave it, tap **Skip** instead of ticking).
+Done when: the Eat Lead skill point appears. If you leave it, tap **Skip** instead of ticking.
 :::
 
 :::step{#23-challenge-batalia-hoven-batalia kind=story priority=required est=15m at="Whole visit"}
@@ -43,17 +43,16 @@ Done when: you own the Hydro-Pack and the Raritanium, every weapon is full, and 
 
 ::area[Gemlik Base]{ends="you leave Gemlik Base"}
 
-:::step{#23-challenge-batalia-hoven-tang kind=achievement priority=recommended est=5m at="From the landing strip, before you fire anything" achievement="ra-alright-wheres-my-damn-tang" ifSkipped="If it's still locked and you skip it, the next chance is another Challenge Mode run." verify="Same open question as the story attempt: no source explains how to kill 30 enemies here without weapons or the wrench, or how many the base holds. To be confirmed while playing"}
+:::step{#23-challenge-batalia-hoven-tang kind=achievement priority=recommended est=15m at="After the Gemlik Base run, on a return visit" achievement="ra-alright-wheres-my-damn-tang" ifSkipped="If it's still locked and you skip it, Gemlik Base can be retried on any later visit."}
 ### Retry Alright Where's My Damn Tang
 ::skipnote[You skipped the Tang attempt in the story: this is the replay's chance.]{of=11-gemlik-oltanis-tang}
-If you already ticked **Alright Where's My Damn Tang**, skip this step. Challenge Mode brings back every enemy on the base.
+If you already ticked **Alright Where's My Damn Tang**, skip this step.
 
-1. From landing, keep every weapon and the wrench holstered and try it as in [the story attempt](step:11-gemlik-oltanis-tang): only kills from exploding Chemical Tubes or TNT crates and from enemy fire count, with no death.
-2. Stop the moment you need a weapon to survive or move on, then play the base normally in the next step.
+1. Play the base normally first in [the next step](step:23-challenge-batalia-hoven-gemlik-route): its destroyed shield towers and turrets stay destroyed. Leave the TNT crates and spare crates alone.
+2. Then leave Gemlik Base, come back, and do it as in [the story attempt](step:11-gemlik-oltanis-tang): destroy a returned hangar bomber first, then use only the Taunter and Swingshot. Let the flame-throwers do the killing, and finish before the spawner arena.
 
-Done when: you've counted 30 such kills without dying, in one life. If you stop the attempt, tap **Skip** instead of ticking.
+Done when: you've counted 30 such kills in one life. If you stop the attempt, tap **Skip** instead of ticking.
 :::
-
 :::step{#23-challenge-batalia-hoven-gemlik-route kind=story priority=required est=15m at="From the landing strip to the arena"}
 ### Reach the spawner arena on Gemlik Base
 1. **Explore the base**: shield towers need the Devastator or Visibomb; turret gunners only die from behind or through the small holes in the right wall.

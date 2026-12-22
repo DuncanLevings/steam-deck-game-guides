@@ -90,7 +90,7 @@ Done when: the cucco has turned into a woman and spoken.
 Done when: you have the third Piece of Heart.
 :::
 
-:::step{#02-kakariko-and-the-lost-woods-portrait kind=achievement priority=required est=4m achievement="its-a-me-hario" learn="hb:08-rupees-and-minigames#earning-rupees" at="The north-east house" verify="The captured achievement text asks only for rupees from the portrait; an older wording says blue rupees. Checked the achievement list and the game's pull code (red with four kills and no hit, blue with four kills after a hit). If red rupees don't unlock it, defeat four more enemies, take one hit and pull again. To be confirmed while playing"}
+:::step{#02-kakariko-and-the-lost-woods-portrait kind=achievement priority=required est=4m achievement="its-a-me-hario" learn="hb:08-rupees-and-minigames#earning-rupees" at="The north-east house" verify="The captured achievement text asks only for rupees from the portrait; an older wording says blue rupees. Checked the achievement list and the game's pull code (red with four kills and no hit, blue with four kills after a hit). To cover both readings, also pull once for blue: defeat four more enemies, take one hit and pull again. To be confirmed while playing"}
 ### Pull the plumber portrait
 The portrait pays out according to how many enemies you've beaten since your last pull: four or more without being hit gives four **red rupees** (80), four or more with a hit four **blue** (20), one to three four **green**, none nothing.
 

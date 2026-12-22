@@ -5,18 +5,18 @@
   "series": "spyro",
   "platform": "pc",
   "edition": "Spyro Reignited Trilogy (Steam), first game",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "12-gnastys-loot",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam (Proton)",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Valve lists it as Deck Verified. Use Windowed 1280×800, cap 30 in the game, shadows Low. Not yet checked on this Deck.",
     "verified": false
   },
   "difficulty": {
-    "setting": "No difficulty menu known",
-    "notes": "Confirm during research."
+    "setting": "No difficulty setting",
+    "notes": "The game has one difficulty. The hardest goals are the boss fights without taking a hit."
   },
   "theme": {
     "family": "spyro"
@@ -24,11 +24,84 @@
   "cover": "media/cover.jpg",
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-artisans",
+    "02-artisans-finish",
+    "03-peace-keepers",
+    "04-peace-keepers-finish",
+    "05-magic-crafters",
+    "06-magic-crafters-finish",
+    "07-beast-makers",
+    "08-beast-makers-finish",
+    "09-dream-weavers",
+    "10-dream-weavers-finish",
+    "11-gnastys-world",
+    "12-gnastys-loot"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-movement",
+    "03-combat",
+    "04-health-and-lives",
+    "05-treasure",
+    "06-thieves",
+    "07-flight-levels",
+    "08-bosses",
+    "09-supercharge-and-superflame",
+    "10-opening-worlds",
+    "11-completion"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "levels",
+      "title": "Levels",
+      "file": "data/levels.json",
+      "summaryFields": [
+        "gems",
+        "dragons"
+      ],
+      "searchFields": [
+        "name",
+        "dragons"
+      ],
+      "fields": [
+        {
+          "key": "world",
+          "label": "World",
+          "kind": "enum"
+        },
+        {
+          "key": "gems",
+          "label": "Gems",
+          "kind": "number"
+        },
+        {
+          "key": "dragons",
+          "label": "Dragons",
+          "kind": "list"
+        },
+        {
+          "key": "eggs",
+          "label": "Eggs",
+          "kind": "number"
+        },
+        {
+          "key": "chests",
+          "label": "Chests",
+          "kind": "list"
+        },
+        {
+          "key": "lives",
+          "label": "Extra life chests",
+          "kind": "number"
+        },
+        {
+          "key": "skillPoint",
+          "label": "Skill point",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

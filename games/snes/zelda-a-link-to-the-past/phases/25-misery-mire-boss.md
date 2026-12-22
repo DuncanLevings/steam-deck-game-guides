@@ -54,7 +54,7 @@ Done when: the file is saved and you're back at the boss door with full bombs.
 
 Bombs barely scratch these eyes: each small eye takes **12 bomb hits**, and **9** of them must fall before the big eye comes out. That's 108 hits from one bag, so most bombs need to catch two or three eyes at once. If you run out of bombs before the big eye rises, the challenge can't be finished: reset.
 
-If either challenge fails, press **R3** before saving anything, load the file and walk back.
+You've failed if Link is hit (hearts drop or he flashes), an arrow touches a small eye, a bomb touches the big eye, or the sword or anything else strikes an eye. Then press **R3** before saving anything, load the file and walk back.
 
 :::variant{when="mod:redux"}
 Your bag holds 60 bombs here, ten more than the original game allows, so you have a little slack.

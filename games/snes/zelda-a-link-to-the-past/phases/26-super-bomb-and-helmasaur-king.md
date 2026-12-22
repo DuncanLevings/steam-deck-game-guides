@@ -69,7 +69,7 @@ Done when: the file is saved and you're back at the boss door.
 
 **Prep:** full hearts, the Hammer on **Y**, the Bow one press away in the menu. The mask takes about **17 hammer blows**, one point each. The sword can't hurt the mask, but keep your thumb off **B** anyway: after the mask breaks, a slash would spoil the challenge.
 
-If either challenge fails, press **R3** before saving anything, load the file and walk back.
+You've failed if Link is hit (hearts drop or he flashes), anything but the Hammer strikes the mask, or anything but the Silver Arrow hurts him after it breaks. Then press **R3** before saving anything, load the file and walk back.
 
 :::threats
 - He walks around the room and hurts you on **contact**, about one heart in the Blue Mail. He's big: his whole body counts.

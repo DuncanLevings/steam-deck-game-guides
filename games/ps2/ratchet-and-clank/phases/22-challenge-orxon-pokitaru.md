@@ -32,14 +32,15 @@ Done when: you own the Thruster-Pack and the O2 Mask.
 
 ::area[Orxon as Ratchet]{ends="you leave Orxon"}
 
-::::step{#22-challenge-orxon-pokitaru-taunter kind=achievement priority=required est=20m at="From the landing pad onward" achievement="ra-passive-aggressive-v2" learn="hb:07-challenge-mode-and-bolts#weapon-kill-achievements" verify="No source gives a method or says Orxon holds 25 such kills. The Taunter does no damage (game code), so the kills must come from enemies running into force fields. To be confirmed while playing"}
+::::step{#22-challenge-orxon-pokitaru-taunter kind=achievement priority=required est=20m at="From the landing pad onward" achievement="ra-passive-aggressive-v2" learn="hb:07-challenge-mode-and-bolts#weapon-kill-achievements"}
 ### Kill 25 enemies with the Taunter alone again
 **Passive Aggressive [V2]**: 25 kills while you use nothing but the **Taunter**. Orxon is where guides use the Taunter to lure enemies into force fields.
 
 :::plan
 1. Right after landing, die once so the session starts clean, then equip the Taunter and keep it equipped.
-2. At every swirling force field with enemies behind or near it, face them and honk: they charge and die on the field.
-3. Dodge everything else. If you have to fight with another weapon, clear that stretch, die, and start again at the next force field.
+2. At every swirling force field with enemies behind or near it, face them and honk: they charge and die on the field. Leave the spinning globes beside a field alone: hitting them switches it off.
+3. Orxon has six fields with about 45 enemies within reach, mostly Toxic Crabs. Two of them hold about 13 and 14 each; the rest between 3 and 7.
+4. Dodge everything else. If you have to fight with another weapon, clear that stretch, die, and start again at the next force field.
 :::
 
 Done when: you've counted 25 Taunter kills in one life with no other weapon used. A death or quit restarts the count. If the force fields run out first, tap **Skip** instead of ticking and keep going.

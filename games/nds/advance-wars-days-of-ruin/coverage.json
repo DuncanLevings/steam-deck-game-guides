@@ -502,37 +502,37 @@
       "id": "medal-multiplayer-1",
       "name": "Multiplayer battles: 10",
       "desc": "History goal 1 of 3.",
-      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (accepted by the owner, 2026-12-21)"
     },
     {
       "id": "medal-multiplayer-2",
       "name": "Multiplayer battles: 30",
       "desc": "History goal 2 of 3.",
-      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (accepted by the owner, 2026-12-21)"
     },
     {
       "id": "medal-multiplayer-3",
       "name": "Multiplayer battles: 50",
       "desc": "History goal 3 of 3.",
-      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (accepted by the owner, 2026-12-21)"
     },
     {
       "id": "medal-trade-1",
       "name": "Maps traded: 10",
       "desc": "History goal 1 of 3.",
-      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (accepted by the owner, 2026-12-21)"
     },
     {
       "id": "medal-trade-2",
       "name": "Maps traded: 30",
       "desc": "History goal 2 of 3.",
-      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (accepted by the owner, 2026-12-21)"
     },
     {
       "id": "medal-trade-3",
       "name": "Maps traded: 50",
       "desc": "History goal 3 of 3.",
-      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (accepted by the owner, 2026-12-21)"
     },
     {
       "id": "medal-talon-gun-1",
@@ -1364,27 +1364,42 @@
     {
       "id": "s-rank-c1",
       "name": "S rank: Days of Ruin",
-      "desc": "Chapter 1"
+      "desc": "Chapter 1",
+      "steps": [
+        "c01-days-of-ruin-s-rank"
+      ]
     },
     {
       "id": "s-rank-c2",
       "name": "S rank: A Single Life",
-      "desc": "Chapter 2"
+      "desc": "Chapter 2",
+      "steps": [
+        "c02-a-single-life-s-rank"
+      ]
     },
     {
       "id": "s-rank-c3",
       "name": "S rank: Freehaven",
-      "desc": "Chapter 3"
+      "desc": "Chapter 3",
+      "steps": [
+        "c03-freehaven-s-rank"
+      ]
     },
     {
       "id": "s-rank-c4",
       "name": "S rank: Moving On",
-      "desc": "Chapter 4"
+      "desc": "Chapter 4",
+      "steps": [
+        "c04-moving-on-s-rank"
+      ]
     },
     {
       "id": "s-rank-c5",
       "name": "S rank: New Allies",
-      "desc": "Chapter 5"
+      "desc": "Chapter 5",
+      "steps": [
+        "c05-new-allies-s-rank"
+      ]
     },
     {
       "id": "s-rank-c6",
@@ -1680,6 +1695,47 @@
       "id": "s-rank-t38",
       "name": "S rank: Whirl Peaks",
       "desc": "Trial Map 38"
+    },
+    {
+      "id": "large-medal-time",
+      "name": "Large medal: Time",
+      "desc": "Play for 50 hours."
+    },
+    {
+      "id": "large-medal-s-rank",
+      "name": "Large medal: S Rank",
+      "desc": "Earn 50 S ranks."
+    },
+    {
+      "id": "large-medal-production",
+      "name": "Large medal: Units Production",
+      "desc": "Earn 50 medals for units produced."
+    },
+    {
+      "id": "large-medal-destroyed",
+      "name": "Large medal: Units Destroyed",
+      "desc": "Earn 50 medals for units defeated."
+    },
+    {
+      "id": "large-medal-multiplayer",
+      "name": "Large medal: Multiplayer",
+      "desc": "Earn 4 medals in the multiplayer and Wi-Fi goals.",
+      "excluded": "Needs multiplayer or Wi-Fi medals, which this guide excludes"
+    },
+    {
+      "id": "large-medal-played",
+      "name": "Large medal: Maps Played",
+      "desc": "Play 150 maps."
+    },
+    {
+      "id": "large-medal-cleared",
+      "name": "Large medal: Maps Cleared",
+      "desc": "Clear 150 maps."
+    },
+    {
+      "id": "large-medal-gun",
+      "name": "Large medal: Gun",
+      "desc": "Earn 5 medals across Talon Gun, The Nest and meteor fragments."
     }
   ]
 }

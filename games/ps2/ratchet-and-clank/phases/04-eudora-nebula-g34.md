@@ -26,18 +26,18 @@ Done when: Eudora's gold bolt is collected.
 Ships carrying logs and saws fly past the edges of the level all the time.
 
 1. Find a spot with a clear view of their flight line, hold **L1** for first-person aim and fire the [Blaster](db:weapons/item-15) at them.
-2. The game counts **hits on ships**, not different ships: a ship you destroy flies back about 10 seconds later and counts again.
+2. The game counts **hits on ships**, not different ships: a ship you destroy flies back about 10 seconds later and counts again. Don't quit the game before the ten: quitting sets the count back to zero.
 
 Done when: the "skill point" message appears after ten ship kills.
 :::
 
-::::step{#04-eudora-nebula-g34-mills kind=achievement priority=required est=15m at="The mills, up to the Suck Cannon" collects="weapon-suck-cannon" achievement="ra-wrench-to-axe-combat,ra-succ-sess" missable="The lumberjack challenge ends when you pick up the Suck Cannon; after that only Challenge Mode replays Eudora" verify="If a lumberjack hits you, it is not known whether dying brings the ones you already killed back for a clean try. To be confirmed while playing"}
+::::step{#04-eudora-nebula-g34-mills kind=achievement priority=required est=15m at="The mills, up to the Suck Cannon" collects="weapon-suck-cannon" achievement="ra-wrench-to-axe-combat,ra-succ-sess" missable="The lumberjack challenge ends when you pick up the Suck Cannon; after that only Challenge Mode replays Eudora"}
 ### Wrench the five lumberjacks and take the Suck Cannon
 The set asks you to kill all **five red axe-swinging lumberjack robots** with the wrench only and without taking damage, then pick up the Suck Cannon. They take three wrench hits each: one after the glide from a raised platform, one in the building after it, and three guarding the Suck Cannon.
 
 - **Fails if:** a lumberjack or anything else hits you, or you fire any weapon at a lumberjack.
 - Other enemies on the way can die to anything.
-- **If you take a hit**, don't pick up the Suck Cannon yet: let yourself die and check whether the lumberjacks are back at the checkpoint.
+- **If you take a hit**, don't pick up the Suck Cannon yet: let yourself die. A death brings all five lumberjacks back, including the ones you already killed, so the retry is clean. Start the count again from the first one.
 
 :::threats
 - Each lumberjack swings its axe in a wide arc when you're in front of it, and follows with a second swing.
@@ -112,22 +112,24 @@ Done when: you have the Rilgar infobot.
 Done when: you reach the round vendor room ringed with small wall alcoves.
 :::
 
-:::step{#04-eudora-nebula-g34-gold-bolt-1 kind=collect priority=required est=5m at="In the vendor room" collects="gold-bolt-nebula-g34-1" verify="Sources disagree on which alcove: the second from the left on the top level (one walkthrough), the fourth from the right (another), the second-to-last high one on the right (the wiki). To be confirmed while playing"}
+:::step{#04-eudora-nebula-g34-gold-bolt-1 kind=collect priority=required est=5m at="In the vendor room" collects="gold-bolt-nebula-g34-1"}
 ### High jump into the alcove with gold bolt 1
 1. Clear the frogs and big creatures in the vendor room.
-2. The walls are lined with alcoves full of crates. High jump (**R1**, then **Cross**) into the **top-level alcoves on the right side**, starting with the second from the left.
-3. One alcove opens into a small room with frogs. Kill them and take **gold bolt 1**.
+2. Stand in the middle of the room and face the **vendor**. Turn about a **quarter turn to your left**: the gold bolt's opening is in the upper ring of alcoves on that side.
+3. High jump (**R1**, then **Cross**) into the upper alcoves there. The right one opens into a small cave with a pack of frogs and a big stack of crates.
+4. Kill the frogs, break the crates and take **gold bolt 1** at the back.
+5. The other upper alcoves only hold crates or a couple of creatures. If a quarter turn left shows no frog cave, try the upper alcoves a quarter turn right.
 
 Done when: gold bolt 1 is collected.
 :::
 
-::::step{#04-eudora-nebula-g34-queen kind=boss priority=required est=15m at="The boss room" collects="skill-point-girl-trouble" ifSkipped="The only retry is after the ending: take Cross on the end screen and come back here, if the Queen returns. Challenge Mode's Queen fight is kept for Damn Morpheus." achievement="ra-girl-trouble" verify="Whether the Queen comes back after she is beaten is single-source, so a failed attempt may not be retryable at all. To be confirmed while playing"}
+::::step{#04-eudora-nebula-g34-queen kind=boss priority=required est=15m at="The boss room" collects="skill-point-girl-trouble" ifSkipped="Retry on any later visit to Nebula G34: once you own the Grind Boots (sold right after this fight), she is back every time you land. The route's next visit is in the revisit loop, with a retry step for it." achievement="ra-girl-trouble"}
 ### Defeat :spoiler[the Alien Queen] with the wrench only
 **Prep:** go in at full health (the room before has health crates on both sides of the entrance). Make your last weapon use before the door.
 
 The skill point is spoiled the moment you press **Circle** with any weapon in hand while the boss is up, even if the shot misses and whatever you aim at. Wrench everything in the room. A wrench throw (**R1** + **Square**) is fine. If you slip, die and retry: the fight resets from the checkpoint with a clean slate.
 
-If she dies without the skill point, the only retry is [after the ending](step:15-veldin-final-save-for-challenge), if she returns. Don't plan on Challenge Mode: that fight is for Damn Morpheus.
+If she dies without the skill point, carry on. Once you own the Grind Boots she's back on every later visit to Nebula G34, and the [revisit loop](step:10-revisits-persuader-girl-trouble) has a retry.
 
 :::threats
 - She lunges and bites straight ahead; facing her head-on is where the damage comes from.

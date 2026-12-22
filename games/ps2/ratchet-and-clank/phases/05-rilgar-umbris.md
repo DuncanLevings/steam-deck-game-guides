@@ -67,7 +67,24 @@ Done when: gold bolt 1 is collected.
 Done when: five side flips are done right in front of her.
 :::
 
-::::step{#05-rilgar-umbris-race kind=story priority=required est=15m at="First race" collects="item-platinum-zoomerator" learn="hb:06-hoverboard-and-vehicles#hoverboard-races"}
+::::step{#05-rilgar-umbris-box-breakquist kind=achievement priority=required est=15m at="Your first races, before the win" achievement="ra-box-breakquist" missable="Most track crates are gone for good once you leave Rilgar: 127 of the 157 never come back on a later visit, so do this now, before you first fly away"}
+### Break 100 different crates on the race track
+The set asks for **100 different bolt crates** smashed on the track in one session, during races. The track has **157** bolt crates, most of them in lines right on the racing line. Breaking the same crate again doesn't add to the count.
+
+- **Do it now**, in your first races and before you fly away. During this visit a broken track crate reappears a moment later, but once you leave Rilgar most of them are gone for good.
+- Stay on Rilgar for the whole attempt: leaving the planet or reloading starts the count over.
+- Use the board only: no Taunter or other weapon on the track. Losing these races costs nothing.
+
+:::plan
+1. Start a race with the race woman. Ignore your place: ride for crates.
+2. Each lap, steer through a different set of crate lines: the inside of each corner on one lap, the outside on the next, the upper and lower sections on alternate laps. Leave the red TNT crates alone.
+3. Race again and repeat, picking the lines you haven't ridden yet, until every crate line on the track has been ridden through once.
+:::
+
+Done when: you've ridden through every bolt crate line on the track at least once in this visit, without leaving Rilgar.
+::::
+
+::::step{#05-rilgar-umbris-race kind=story priority=required est=15m at="After the crate races" collects="item-platinum-zoomerator" learn="hb:06-hoverboard-and-vehicles#hoverboard-races"}
 ### Win the hoverboard race for the Zoomerator
 Talk to the race woman to start. You must finish **first**. Losing costs nothing: talk to her again for another go.
 
@@ -121,22 +138,6 @@ The game checks only your time, **95.00 seconds** or less for the three laps; yo
 Done when: the "skill point" message appears after a finish.
 ::::
 
-::::step{#05-rilgar-umbris-box-breakquist kind=achievement priority=required est=15m at="Same session as the races" achievement="ra-box-breakquist" verify="The set gives no crate total for the track and the game has no counter, so you can't tell when 100 different crates are broken. The plan breaks every crate line across several races without leaving Rilgar. To be confirmed while playing"}
-### Break 100 different crates on the race track
-The set asks for **100 different crates** smashed on the track in one session, during races. Breaking the same crate again in a later race doesn't add to the count.
-
-- Stay on Rilgar for the whole attempt: leaving the planet or reloading starts the count over.
-- Use the board only: no Taunter or other weapon on the track.
-
-:::plan
-1. Race again and again with the race woman.
-2. Each race, steer through a different set of crate lines, so that over several races every crate on the track gets hit once. Leave the red TNT crates alone.
-3. Keep a rough tally per lap section; aim for every bolt crate the track has.
-:::
-
-Done when: you've smashed every bolt crate on the track at least once in this session.
-::::
-
 :::step{#05-rilgar-umbris-leave-rilgar kind=story priority=required est=2m at="After the races"}
 ### Leave Rilgar for Umbris
 1. Ride the **taxi** back to the ship.
@@ -179,11 +180,13 @@ Done when: you're at the top of the ladder with the Hydrodisplacer pools ahead.
 
 ::area[Umbris: the pools and the pit]{ends="you leave Umbris"}
 
-:::step{#05-rilgar-umbris-umbris-gold-bolt-2 kind=collect priority=required est=8m at="The first pools" collects="gold-bolt-umbris-2" achievement="ra-qwarks-headquarters" verify="Sources disagree on which pool you climb out of before the drop (first, or second). The steps follow the most detailed account. To be confirmed while playing"}
+:::step{#05-rilgar-umbris-umbris-gold-bolt-2 kind=collect priority=required est=8m at="The first pools" collects="gold-bolt-umbris-2" achievement="ra-qwarks-headquarters"}
 ### Drop into the walled yard for gold bolt 2
+The yard is right below the **first pool**, the one whose Hydrodisplacer pad stands beside the checkpoint at the top of the ladder.
+
 1. With the **Hydrodisplacer**, drain the first pool and kill the fish in it.
-2. Go through the tunnel on the right and deal with the next two fish.
-3. Climb the steps to the right and walk **all the way right** to the edge. Look over it: a walled yard below holds **gold bolt 2**.
+2. Stand at the pad and look along the pool. Walk along its long side on your **right**, about two-thirds of the way, to the outer edge.
+3. Look over that edge: a walled yard below holds **gold bolt 2**.
 4. Drop or glide down and take it. Hit the **three buttons** in the yard to open its door; it lets you out by the spiked-mine stairs.
 5. Climb the ladder again through the left door and return to where you dropped off.
 
@@ -223,10 +226,12 @@ Done when: Qwark's cutscene plays.
 Done when: it's dead and you have the new ship and the Batalia infobot.
 ::::
 
-::::step{#05-rilgar-umbris-ring-of-heroes kind=achievement priority=required est=20m at="After the boss" achievement="ra-welcome-to-the-ring-of-heroes" verify="Where the set's clock starts is not written down; landing on Umbris is the likely start, since reloading or changing planets resets it. Whether the three-button doors stay open on a return is unknown. To be confirmed while playing"}
+::::step{#05-rilgar-umbris-ring-of-heroes kind=achievement priority=required est=20m at="After the boss" achievement="ra-welcome-to-the-ring-of-heroes"}
 ### Run back to the pit entrance in 3:10
-The set's challenge: with Umbris beaten, get from the start of the level to the entrance of the Snagglebeast's pit in **3:10.00 or less**. Reloading or changing planets resets the attempt. No in-game clock shows it, so time yourself from landing.
+The set's challenge: with Umbris beaten, get from the start of the level to the entrance of the Snagglebeast's pit in **3:10.00 or less**. Reloading or changing planets resets the attempt. The game shows no clock for it, so time yourself with a phone stopwatch from the moment you have control after landing.
 
+- **The doors are open now:** every three-button door and gate on the main path stays open once you've passed its checkpoint, so you never stop at the buttons. Only the gold bolt yard's exit buttons reset, and that yard is off the route.
+- **The pools reset:** every pool is back at its starting water level, so you drain or fill again where the route needs it.
 - Skip every side trip: no crates, no gold bolt building, no fish you can pass.
 
 :::plan

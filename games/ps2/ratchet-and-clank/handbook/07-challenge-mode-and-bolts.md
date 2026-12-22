@@ -63,6 +63,7 @@ Not allowed, because they're bugs or glitches: the infinite-bolt glitch, the Gem
 - **Counting by hand:** tally each kill made by the target weapon, in tens. A death or quit restarts that weapon's count; a finished count stays finished. Note finished weapons in the step's note, and tick the step once all its weapons are done.
 - **Gold versions:** a gold weapon's kills count for both its gold and its plain challenge.
 - **Lockouts:** using the **Drone Device**, **Glove of Doom** or **Decoy Glove** in that session voids the count for the other weapons. The wrench ones, and every "[V2]" one, are also voided by the **Mine Glove**. Take those weapons off your quick select while you count.
-- **Dying resets the count**, so you can start over without restarting the game. Deliberately dying is also how you clear a lockout and start clean.
+- **Dying resets the count**, so you can start over without restarting the game. Deliberately dying is also how you clear a lockout and start clean. A fall off the level is a death to the game too.
+- **Flying to another planet** doesn't end a session: the set's rules only name dying, so this guide keeps a count going across planets of the same half. The guide's steps still finish each count on one planet where they can.
 
 How the guide handles them: the story phases pick up a few where a weapon and a busy area meet naturally; the Challenge Mode phases sweep the rest, one weapon at a time, at spawners that refill without end.

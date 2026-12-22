@@ -6,7 +6,7 @@ Owner answers 2026-12-21. Items marked *default* were not asked; they go to the 
 - **Pack structure:** three packs, one per game, sharing `series: spyro` (owner). Written in order: 1, 2, 3.
 - **Mods planned:** none (owner)
 - **Already tested on the Steam Deck?:** no (*default*; agent researches compatibility)
-- **Difficulty:** no difficulty menu known; confirm in research
+- **Difficulty:** none in play (research/difficulty.md)
 - **Permadeath policy:** n/a
 - **Save discipline:** in-game saves only (fixed owner rule)
   - Save-file restores to undo outcomes: no (*default*). Backups for data safety only.

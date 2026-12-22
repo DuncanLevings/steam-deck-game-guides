@@ -85,15 +85,18 @@ The **crabs** here sleep; hitting one up close wakes it and it hits back every t
 Done when: you're at the second vendor.
 :::
 
-:::step{#08-pokitaru-orxon-sniper kind=collect priority=required est=10m at="Left path from the second vendor" collects="skill-point-sniper" achievement="ra-sniper" verify="Sources say a Screamer that wakes flies away; whether it comes back after you leave the planet isn't known. To be confirmed while playing"}
+:::step{#08-pokitaru-orxon-sniper kind=collect priority=required est=10m at="Left path from the second vendor" collects="skill-point-sniper" achievement="ra-sniper"}
 ### Shoot the sleeping Screamer through the pipe: Sniper
-The skill point counts a Screamer killed while you stand at one sniping spot. If it wakes up it flies off, so the first shot has to kill it.
+The skill point counts a Screamer killed while you stand at one sniping spot, by the pipe. It counts only if you're standing there at the moment of the killing hit. If the Screamer wakes, it flies off along a set path, rousing other enemies, and hovers at the end of it.
+
+- **A miss isn't lost:** a death, or leaving Orxon and coming back, puts it back asleep at its start.
 
 1. Take the **left** path from the second vendor. A gunship appears: back off out of its range and shoot it down with the **Devastator** in first person (L1).
 2. Jump to the ledge on the right and clear the rooms there; enter the building at the end through its right-hand door, hit the globe for the force field and go out the far side.
 3. Cross the floating platforms. Kill the birds and the gunship that comes back, using the Devastator again.
 4. On the platform with the crabs, clear them from range. A little further along this platform, look for a **pipe** in the rock wall on your right.
 5. Stand at the pipe and aim through it in first person: a Screamer sleeps on the far side. Kill it with the **Blaster**, firing fast so it dies before it can fly off. Any weapon counts, so a Devastator rocket is fine if it fits through.
+6. If it wakes and flies out of sight, don't chase it from the pipe. Let yourself die (or fly to any planet and back), and it's asleep at its start again.
 
 Done when: the Sniper skill point shows.
 :::

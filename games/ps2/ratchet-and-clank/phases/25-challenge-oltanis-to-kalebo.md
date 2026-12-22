@@ -31,16 +31,16 @@ Done when: the ship's map shows Kalebo III.
 
 ::area[Kalebo III]{ends="you leave Kalebo III"}
 
-:::step{#25-challenge-oltanis-to-kalebo-kaboomy kind=achievement priority=recommended est=5m at="The first weapon test room" achievement="ra-kaboomy-vacuumy" ifSkipped="If it's still locked and you skip it, the next chance is another Challenge Mode run." verify="Same open questions as the story attempt (whether the Suck Cannon can swallow a tester, how many testers the room holds), plus whether the gold Suck Cannon counts as the Suck Cannon here. To be confirmed while playing"}
+:::step{#25-challenge-oltanis-to-kalebo-kaboomy kind=achievement priority=recommended est=10m at="The first weapon test room" achievement="ra-kaboomy-vacuumy" ifSkipped="If it's still locked and you skip it, the next chance is another Challenge Mode run."}
 ### Retry Kaboomy Vacuumy
 If you already ticked **Kaboomy Vacuumy**, skip this step.
 
-1. On the way through Kalebo III, do it as in [the story attempt](step:12-quartu-kalebo-kaboomy-vacuumy): the first test room (Bomb Glove testers) with only the [Suck Cannon](db:weapons/item-9), 3 shots at most and no damage.
-2. Your Suck Cannon is gold by now. The game stores gold as a flag on the same weapon, so it should count.
+1. On the way through Kalebo III, do it as in [the story attempt](step:12-quartu-kalebo-kaboomy-vacuumy): no damage, nothing but the [Suck Cannon](db:weapons/item-9), and make the Bomb Glove testers walk into each other's bombs, leftmost first.
+2. Your Suck Cannon is gold by now. The set's author says the gold one counts.
+3. Don't use the Glove of Doom, even before you go in.
 
-Done when: the room is cleared within the rules, (3 shots at most, no damage). If you leave it, tap **Skip** instead.
+Done when: the counter reaches 6/6 and the doors open within the rules. If you leave it, tap **Skip** instead.
 :::
-
 :::step{#25-challenge-oltanis-to-kalebo-kalebo kind=story priority=required est=20m at="Whole visit"}
 ### Win the Hologuise in the Kalebo III race
 1. **Find new equipment** and **get past the Blarg**.

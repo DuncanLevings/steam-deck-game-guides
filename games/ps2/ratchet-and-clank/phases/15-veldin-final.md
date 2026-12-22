@@ -79,12 +79,14 @@ Done when: Veldin gold bolt 3 is collected.
 Done when: the duel is won. If you haven't died since leaving the ship, tick The Tighten Titan too.
 ::::
 
-:::step{#15-veldin-final-smd kind=achievement priority=required est=5m at="During the Drek fight, forms 2 and 3" achievement="ra-s-m-d-sucking-machine-destruction" ifSkipped="Retry it after the credits: Cross on the end screen returns you to Veldin before the final battle (see the next step). The route's Challenge Mode run stops before Veldin." verify="No source says what the Suck Cannon can swallow in this fight. The mines of form 2 and the drones of form 3 are the only small objects described. To be confirmed while playing"}
+:::step{#15-veldin-final-smd kind=achievement priority=required est=5m at="During the Drek fight, forms 2 and 3" achievement="ra-s-m-d-sucking-machine-destruction" ifSkipped="Retry it after the credits: Cross on the end screen returns you to Veldin before the final battle (see the next step). The route's Challenge Mode run stops before Veldin."}
 ### Hit Drek 30 times in a row with the Suck Cannon
 **S.M.D.** needs 30 hits on Drek in a row from the [Suck Cannon](db:weapons/item-9) alone, with no damage taken. A hit from any other weapon, or a hit on you, breaks the streak.
 
-1. When the fight reaches the mines (form 2) or the drones (form 3), switch to the Suck Cannon.
-2. Suck up a mine or drone and fire it at Drek. Repeat, counting hits.
+- **Ammo:** the **mines** Drek launches from form 2 on. The Suck Cannon can swallow them, and a swallowed mine fired back hurts him. A mine that reaches him without being swallowed does nothing to him, so it neither counts nor breaks the streak.
+
+1. When the fight reaches the mines (form 2), switch to the Suck Cannon.
+2. Suck up a mine and fire it at Drek. Repeat, counting hits.
 3. If the streak breaks, finish the fight with your normal weapons.
 
 Done when: you've counted 30 straight Suck Cannon hits without taking damage, in a row. If you'll retry from the end screen, tap **Later** instead of ticking.
@@ -116,7 +118,7 @@ Done when: the ending plays.
 After the credits, the game offers two choices by button:
 
 - **Circle** saves and restarts the game in **Challenge Mode**, keeping bolts, weapons, gold bolts, skill points, Nanotech, the PDA, Map-o-Matic, Bolt Grabber and Persuader. Every other gadget and item is taken away and won back as you replay. Enemies drop twice the bolts. This is the route's choice.
-- **Cross** goes back to Veldin before the final battle. It keeps Veldin's gold bolts and Going Commando. Use it only to retry S.M.D., The Tighten Titan or a missed [Girl Trouble](step:04-eudora-nebula-g34-queen) (fly to Nebula G34; works only if the Queen is back) now: beat Drek again and you return to this screen.
+- **Cross** goes back to Veldin before the final battle. It keeps Veldin's gold bolts and Going Commando. Every planet you had unlocked stays on the ship's map. Use it only to retry S.M.D. or The Tighten Titan now, or a missed [Girl Trouble](step:10-revisits-persuader-girl-trouble) or [Damn Morpheus](step:14-cleanup-and-bolts-damn-morpheus): the Queen is back on every visit to Nebula G34. Beat Drek again and you return to this screen.
 
 1. Pick **Circle** and confirm the save to your usual slot.
 2. OpenRAC's launcher keeps backups of your save files. They're there to protect the file from corruption only, never to undo an outcome.

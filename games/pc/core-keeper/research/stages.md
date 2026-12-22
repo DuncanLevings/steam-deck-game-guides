@@ -266,3 +266,17 @@ These replace anything above that disagrees. Detail and pages: codex-walkthrough
 - **Oblidra** roams all of Breaker's Reach.
 - **Herald Void Neuron** has no use yet in this version.
 - **Excluded:** the spot 14 tiles from a slime boss where it does not react. It is an AI gap, not an intended system.
+
+## With the chosen mods (2026-12-21)
+
+| Point in the route | Add | Detail |
+|---|---|---|
+| After Azeos | Alviols, once per world | prehistoric-pack.md |
+| After Azeos, optional grind | Frozen Prince, needs a 0.2% crown | prehistoric-pack.md |
+| After Ra-Akar and Igneous | Mamaroc, for the Heart and the egg | prehistoric-pack.md |
+| After Core Commander | Build the Military Transceiver; do not farm her armour | apostles.md |
+| Urschleim | Keep the Chronolith Beacon | apostles.md |
+| S.A.H.A.B.A.R. | Keep the Extraction Log, then house the Colonel | apostles.md |
+| After Oblidra | Oath trades, extra beacons and logs, then the Betrayal fight last | apostles.md |
+
+The prehistoric Stone Knight and Shroom Neck can appear in the first biome and hit for 163 to 180: warn in the first phase.

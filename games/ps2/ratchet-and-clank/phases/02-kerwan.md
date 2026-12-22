@@ -6,7 +6,7 @@ summary: "Buy the Heli-Pack and Swingshot, ride the robot train, and do Kerwan's
 est: 70m
 ---
 
-Buy the Heli-Pack and the Swingshot, ride the robot train to the Eudora infobot, and pick up all three gold bolts and Strike a Pose. Break every crate as you go and do the set's Kerwan challenges in this one visit, because the all-crates challenge needs the whole level in one sitting.
+Buy the Heli-Pack and the Swingshot, ride the robot train to the Eudora infobot, and pick up all three gold bolts and Strike a Pose. Break every crate as you go and do the set's Kerwan challenges in this visit, while every soldier and crate is still in place.
 
 ::area[Kerwan: the city to Al's Roboshack]{ends="you buy the Heli-Pack"}
 
@@ -18,13 +18,14 @@ Buy the Heli-Pack and the Swingshot, ride the robot train to the Eudora infobot,
 Done when: the Blaster is in your weapon list and you still have, or can soon earn, 2,000 bolts.
 :::
 
-::::step{#02-kerwan-flippy kind=achievement priority=required est=10m at="On the way to Al's" achievement="ra-flippy-mcflyingflameface" verify="Single source (the set's own description). Which Kerwan enemies count as Blarg soldiers, and whether a second chance exists later on Kerwan, are not in any guide; the plan assumes the gun-carrying robots on the street path count. To be confirmed while playing"}
+::::step{#02-kerwan-flippy kind=achievement priority=required est=10m at="On the way to Al's" achievement="ra-flippy-mcflyingflameface"}
 ### Burn six Blarg soldiers in one R1 hold
 The set asks for 6 Blarg soldiers killed with the **Pyrocitor only**, with **R1 held the whole time** and no damage taken. Holding R1 is the crouch button, so you move by flipping.
 
 - **Needs:** the Pyrocitor with plenty of fuel (buy a refill at the vendor first).
+- **Counts:** only the **gun robots**, the Blarg soldiers that walk a beat and shoot. Robot dogs, mine layers and the helicopter don't count.
 - **Fails if:** you let go of R1, take a hit, or use anything else.
-- **Retry:** start a new hold on the next group of soldiers.
+- **Retry:** start a new hold on the next group. Six more gun robots stand around the train station where gold bolt 3 is, and some gun robots are back whenever you return to Kerwan.
 
 :::threats
 - The gun robots on the street path shoot from mid range; the Pyrocitor only reaches a few steps.
@@ -35,7 +36,8 @@ The set asks for 6 Blarg soldiers killed with the **Pyrocitor only**, with **R1 
 1. Select the Pyrocitor, then press and hold **R1** before the first gun robot sees you. Don't release it until six are dead.
 2. Move by flipping: with R1 held, push the stick **left** or **right** and press **Cross** for a side flip, or **back** and **Cross** for a back flip.
 3. Flip in close, then hold **Circle** to burn. Flip sideways out of each shot line before it fires.
-4. Count six kills of the gun-carrying soldiers; dogs and helicopters don't count toward the six.
+4. Six gun robots are placed on the way: four in the streets between the vendor and Al's, one up where the helicopter guards the long bridge, and one outside Al's door. Clear the robot dogs with the wrench before you start the hold, so nothing bites you mid-hold.
+5. If the one by the helicopter stays out of the Pyrocitor's reach, you'll end the street at five. Then do the whole six in one hold at the train station where gold bolt 3 is (four on the platform, two more on the way up to it).
 :::
 
 Done when: six soldiers die to the Pyrocitor in one unbroken R1 hold with no damage.
@@ -118,13 +120,13 @@ Done when: the Swingshot is bought and you're back at the course start.
 Done when: gold bolt 2 is collected.
 :::
 
-::::step{#02-kerwan-course-time kind=achievement priority=required est=15m at="Repeat runs of the course" achievement="ra-real-men-can-sving-vithout-silly-toys" verify="Where the set's timer starts and stops is not written anywhere; the plan assumes from the first platform of the course to the bottom of the slide by the trainer. No in-game timer shows, so time yourself. To be confirmed while playing"}
+::::step{#02-kerwan-course-time kind=achievement priority=required est=15m at="Repeat runs of the course" achievement="ra-real-men-can-sving-vithout-silly-toys"}
 ### Run the fitness course in 1:08 without the Heli-Pack
 The set's challenge: clear the obstacle course in **1:08.00 or less**, with no Heli-Pack moves and no deaths.
 
 - **Banned:** glide, high jump, stretch jump and hover. Plain jumps, double jumps, wall jumps and the slides are fine.
 - **A death or a pack move** voids the run: start again from the course start.
-- **Timing:** use a stopwatch on your phone, or the Steam overlay clock.
+- **Timing:** the game runs no clock on this course, so time yourself with a phone stopwatch, from your first jump onto the course's first platform to landing at the bottom of the slide by the trainer.
 
 :::threats
 - The sliding wall platforms on the second island cost the most time if you wait a full cycle.
@@ -142,19 +144,20 @@ The set's challenge: clear the obstacle course in **1:08.00 or less**, with no H
 Done when: a run without pack moves or deaths is 1:08 or faster.
 ::::
 
-::::step{#02-kerwan-hidden-swing kind=achievement priority=required est=5m at="After the course, with the Swingshot" achievement="ra-hidden-swing" verify="Only the set's one-line description is known: a stray green Swingshot target above a building, off the normal route. No guide in the library places it and web searches found nothing. To be confirmed while playing"}
+::::step{#02-kerwan-hidden-swing kind=achievement priority=required est=5m at="At the train station where gold bolt 3 is, with the Swingshot" achievement="ra-hidden-swing"}
 ### Find the stray Swingshot target above a building
-The set asks you to swing from one green target that no route uses, high above a building.
+The set asks you to swing from one green target that no route uses. Kerwan has only three Swingshot targets: the two the trainer shows you, and this one, alone on top of a building. You can glimpse it from the taxi ride back from gold bolt 2, but players who tried reaching it from the train kept dying. Jumping from the station is the reliable way.
 
 :::plan
-1. With the Swingshot equipped, its targets show a lock-on marker when you face them in range.
-2. Check the rooftops you can see from the landing pad, the vendor bridge, the course islands and Al's rooftop, holding **L1** to look around in first person.
-3. Swing from the one target that sits alone over a roof.
+1. Walk to the end of the train station's platform, where the gun robots with their dogs stand. **Don't board the train.**
+2. Step onto the small platform on your right with the **health crate**.
+3. Face away from where the train points, then jump off to the left into open air and glide with the Heli-Pack (hold **Cross**), straight ahead.
+4. A building with a green target on its roof comes into view, a little below the platform's height. Steer toward it.
+5. Latch on with the Swingshot while you're **above** the target. Players report it latches more reliably from above.
 :::
 
-Done when: you have swung from the stray target.
+Done when: you have swung from the stray target. Falling afterwards is fine: dying only puts you back at a checkpoint.
 ::::
-
 :::step{#02-kerwan-gold-bolt-1 kind=collect priority=required est=4m at="Back at the landing pad" collects="gold-bolt-kerwan-1" achievement="ra-metropolis"}
 ### Glide into the traffic tunnel for gold bolt 1
 1. Stand in the middle of the platform your ship sits on.
@@ -165,12 +168,20 @@ Done when: you have swung from the stray target.
 Done when: gold bolt 1 is collected (all three Kerwan bolts).
 :::
 
-:::step{#02-kerwan-every-crate kind=achievement priority=required est=5m at="Before you leave" achievement="ra-bolts-in-between-the-cushions" verify="The set gives no crate count and no list. Whether it must all happen in one visit is not stated; the step assumes yes. To be confirmed while playing"}
+:::step{#02-kerwan-every-crate kind=achievement priority=required est=5m at="Before you leave" achievement="ra-bolts-in-between-the-cushions"}
 ### Break every crate on Kerwan
-The set asks for every crate on the planet broken at least once. You've been breaking them all along; this is the final sweep before you fly off.
+The set asks for every crate on the planet broken at least once. Kerwan has 363: bolt, ammo, Nanotech and explosive crates. The game remembers every crate you break, across visits too, so one missed now can still be broken on a later visit. You've been breaking them all along; this is the final sweep.
 
-1. Check the spots that are easy to miss: under the bridge you crossed to reach the vendor (go right underneath it), the side room left of the train, the crates on top of the luggage stacks, the infobot station, the course islands, the gold bolt ledge, and the traffic tunnel.
-2. Don't leave Kerwan until you've walked the route once more without finding a crate.
+1. The big stacks are hard to miss: the two at gold bolt 2's building, the stack of about 40 at the train station where gold bolt 3 is, the stacks by gold bolt 1's tunnel and on the course's upper platforms.
+2. Check the loners, the ones people miss:
+   - an explosive crate just south-west of Al's Roboshack, and a Nanotech crate a short way west of it;
+   - two pairs of crates on the taxi street near Al's;
+   - a lone ammo crate at the edge of the streets on the way to Al's;
+   - a bolt crate on the ground under the course's upper platforms;
+   - a bolt crate between the course trainer's island and the first train;
+   - an ammo crate up at gold bolt 3's height, a short way from it.
+3. Also check under the bridge you crossed to reach the vendor (go right underneath it), the side room left of the train and the tops of the luggage stacks.
+4. Don't leave Kerwan until you've walked the route once more without finding a crate.
 
 Done when: you can't find an unbroken crate anywhere you've been on Kerwan.
 :::

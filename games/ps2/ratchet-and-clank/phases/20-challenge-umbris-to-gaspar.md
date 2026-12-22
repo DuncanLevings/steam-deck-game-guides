@@ -47,10 +47,10 @@ Done when: the ship's map shows Batalia.
 
 :::step{#20-challenge-umbris-to-gaspar-batalia kind=story priority=required est=15m at="Whole visit"}
 ### Get the Gaspar and Orxon infobots on Batalia
-1. **Scout the area** and **ride the grind rail**. If Eat Lead is still missing, blow only the turrets off the tanks and leave every wreck standing: [the retry](step:23-challenge-batalia-hoven-eat-lead) needs them.
+1. **Scout the area** and **ride the grind rail**. Fight the tanks any way you like: they're whole again on every landing, so [the Eat Lead retry](step:23-challenge-batalia-hoven-eat-lead) loses nothing.
 2. **Buy the Deserter's infobot** for **2,000**: Gaspar.
 3. **Talk to the commando**, then **meet him at the city**: Orxon.
-4. If **Pop Ya Some Small Ones Fleeing First** is still unticked, shoot every bolt thief on sight, as in [the story attempt](step:06-batalia-bolt-thieves).
+4. If **Pop Ya Some Small Ones Fleeing First** is still unticked, shoot the two that count on sight, as in [the story attempt](step:06-batalia-bolt-thieves): the one beside gold bolt 1 near the landing and the one past the first tank on the straight route.
 
 Done when: the ship's map shows Gaspar and Orxon.
 :::

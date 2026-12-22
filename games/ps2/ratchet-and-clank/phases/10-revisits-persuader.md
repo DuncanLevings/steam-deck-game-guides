@@ -73,11 +73,14 @@ Done when: both gloves are in your weapon list.
 Done when: you own all three. If you could only afford some, tap **Later** instead of ticking.
 :::
 
-:::step{#10-revisits-persuader-alien-invasion kind=collect priority=required est=8m at="Near the ship" collects="skill-point-alien-invasion" achievement="ra-alien-invasion" verify="The saucers are the Blarg ships of the jet fight; whether they still circle the resort after that fight is won isn't confirmed by any source. To be confirmed while playing"}
+:::step{#10-revisits-persuader-alien-invasion kind=collect priority=required est=8m at="Near the ship" collects="skill-point-alien-invasion" achievement="ra-alien-invasion"}
 ### Visibomb three saucers: Alien Invasion
-1. Stand near the ship and look up (L1): **Blarg saucers** fly over the resort.
+The **Blarg saucers** that escorted the oil tankers keep circling over Pokitaru on looping paths for good, even after the jet fight is won. A saucer you shoot down reappears on its loop about a second later, once it's out of your view. You don't need the jet: any Visibomb hit counts.
+
+1. Stand near the ship and look up (L1) until a group of saucers passes on its loop.
 2. Fire the **Visibomb** and steer it into the nearest saucer. A missile that flies too far is lost, so always pick the closest.
-3. Three hits that bring saucers down earn the skill point; the count adds up across tries.
+3. Three hits that bring saucers down earn the skill point. The count adds up across tries and deaths, but not if you quit the game in between ([running counts](hb:05-gold-bolts-skill-points#skill-points)).
+4. If none come within reach of the ship, walk toward the open sea where the jet fight's tankers were, and wait for a group there.
 
 Done when: the Alien Invasion skill point shows.
 :::
@@ -156,11 +159,15 @@ Done when: all four Aridia gold bolts are yours. Fly to **Batalia**.
 
 ::area[Batalia]{ends="you fly to Kerwan"}
 
-::::step{#10-revisits-persuader-eat-lead kind=collect priority=required est=15m at="Mouse house to the walled city" collects="skill-point-eat-lead" achievement="ra-eat-lead" verify="From the game code: a tank left as a wreck earlier is whole again now, and the mouse must land the last hit on each tank. Which two of the four tanks the game checks, and how long the mouse follows, aren't known. To be confirmed while playing"}
+::::step{#10-revisits-persuader-eat-lead kind=collect priority=required est=15m at="Mouse house to the walled city" collects="skill-point-eat-lead" achievement="ra-eat-lead"}
 ### Let the sand mouse destroy the tanks: Eat Lead
-The skill point needs the **sand mouse** to finish the tanks. Don't hit a tank yourself, not even once. Clear every other enemy first so nothing kills the mouse. If a tank is already gone because you destroyed its wreck earlier, this waits for [the Challenge Mode retry](step:23-challenge-batalia-hoven-eat-lead).
+The skill point checks the **two tanks in the walled city**, the pair circling the pillars. The **sand mouse** must land the hit that destroys each of them. All four of Batalia's tanks are whole again every time you land, whatever happened to them before.
 
-**Prep:** wear the **Sonic Summoner** (pause menu, gadgets). Clear the straight route of everything except the tanks first: robots, grass hiders and spawners.
+- **The other two tanks** (at the first bridge and by the stream) don't count: destroy them yourself.
+- **On the walled-city pair**, you may blow the turret off yourself with a gun (never the wrench), but the hit that destroys the wreck must be the mouse's. Leaving both tanks entirely to the mouse is the safe way.
+- **The mouse follows for about 90 seconds** after you call it, or until it has fired 100 shots. It also gives up if you die, ride anything, or take the Sonic Summoner off. Then it goes home and you call it again at its house.
+
+**Prep:** wear the **Sonic Summoner** (pause menu, gadgets). Clear the straight route and the walled city of everything except the walled-city pair first: robots, grass hiders, spawners and the other two tanks.
 
 :::threats
 - The tanks lob cannonballs at you and the mouse.
@@ -169,10 +176,10 @@ The skill point needs the **sand mouse** to finish the tanks. Don't hit a tank y
 
 :::plan
 1. Go to the **mouse house** behind the building on the right, next to the gold bolt 1 building. Stand by it until the mouse comes out and follows you.
-2. Lead it to the first tank, past the first bridge, and stand back while it shoots.
-3. Cross that bridge, drop into the water, and lead it to the next tank (or two) by the stream.
-4. Climb to the bridge above, enter the walled city and let it finish the two tanks circling the pillars.
-5. If the mouse stops following, go back to its house and call it again.
+2. Lead it straight to the walled city without stopping: along the straight route past the first bridge, down the stream and up to the bridge above.
+3. Stand near the two tanks circling the pillars and keep out of their line of fire while the mouse shoots them.
+4. If it turns back before both are destroyed, go back to its house, call it again, and lead it to whatever is left.
+5. If a tank dies to anything but the mouse, fly to any planet and back: both tanks are whole again.
 :::
 
 Done when: the Eat Lead skill point shows.
@@ -205,8 +212,31 @@ Done when: the statue is destroyed and the Qwarktastic skill point shows. Fly to
 3. Follow the narrow path on the left and go through the ship.
 4. Cross the boxes marked with an X, reach the platform on your right, then turn round and walk out to the second ship's nose for the **gold bolt**.
 
-Done when: both Nebula G34 gold bolts are yours. Fly to **Rilgar**.
+Done when: both Nebula G34 gold bolts are yours.
 :::
+
+::::step{#10-revisits-persuader-girl-trouble kind=boss priority=recommended est=15m at="The Alien Queen's arena" ifSkipped="She's back on every visit to Nebula G34 from now on, so any later visit works; the route's next one is the Damn Morpheus visit before the last planet." learn="hb:05-gold-bolts-skill-points#revisits"}
+### Retry Girl Trouble if you missed it
+If **Girl Trouble** is already ticked, skip this step. Now that you own the Grind Boots, the Queen is back in her arena every time you land on Nebula G34, at full health and with a clean slate.
+
+**Prep:** full health. Make your last weapon use before her door.
+
+Same rules as [the first attempt](step:04-eudora-nebula-g34-queen): pressing **Circle** with any weapon in hand while she's up spoils it, even on a miss. A death resets the fight from the checkpoint with a clean slate.
+
+:::threats
+- Her straight-ahead lunge and bite: stay off her front.
+- A pack of small frogs about a third of the way down.
+- Two large lizards later, each hitting hard and taking several hits.
+:::
+
+:::plan
+1. Walk the station's main route back to her arena.
+2. Fight her exactly as in [the first attempt's plan](step:04-eudora-nebula-g34-queen): side-to-side Hyper-Strikes, wrench combos on the frogs, one lizard at a time.
+3. If she dies without the skill point, try again on a later visit: fly to any planet and back.
+:::
+
+Done when: the "skill point" message appears after a wrench-only kill. Fly to **Rilgar**.
+::::
 
 ::area[Rilgar]{ends="you fly to Gemlik Base"}
 

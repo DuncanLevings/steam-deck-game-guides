@@ -88,3 +88,20 @@ Level and Normal health from the data; multiply health by 1.5 for Hard. The haun
 Scene objects (tools/scenes.cjs): every object placed directly in a hand-built scene resolves. The Rift Statue stands in the PassageCraftingRuins scene. The Wisdom card is in the contents of an object in the CitySewers scene.
 
 Veil Crux temple (LegendaryScepterCenterScene): five pedestals, each accepting one item: Blightbloom Scepter, Runestone Scepter, Pandoric Scepter, Abyssal Scepter, Hollowcore Scepter. Items are flagged as locked in place once set.
+
+## Upgrade costs
+
+From UpgradeCostsTable in resources.assets (tools/upgrade.cjs). The row is the item's current level; the step from 19 to 20 (38 Pandorium Bars, 504 coins) matches Core Codex II p.79. Level 1 to 20 costs 4,347 coins. A fan site's 4,869 is the same table summed one row late.
+
+| From level | Bar | Bars | Coins |
+|---|---|---|---|
+| 1-4 | Copper | 2, 3, 4, 5 | 18, 31, 47, 66 |
+| 5-6 | Tin | 7, 8 | 86, 108 |
+| 7-8 | Iron | 10, 12 | 132, 157 |
+| 9-10 | Scarlet | 14, 16 | 183, 211 |
+| 11-12 | Octarine | 18, 20 | 240, 269 |
+| 13-14 | Galaxite | 23, 25 | 300, 332 |
+| 15-18 | Solarite | 28, 30, 33, 35 | 365, 398, 432, 468 |
+| 19 | Pandorium | 38 | 504 |
+
+The steps from 16, 17 and 18 also need one Jungle Emerald, one Ocean Sapphire and one Desert Ruby.

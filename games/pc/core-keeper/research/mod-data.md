@@ -1,57 +1,53 @@
 # What the chosen mods change — Core Keeper
 
-Read 2026-12-21. Author descriptions, not tested in the game. Numbers can change with mod updates.
+Read 2026-12-21. The five content mods below were read from their installed files; the rest from author descriptions. Nothing was tested in the game, and numbers can change with mod updates.
 
 ## Apostles of Ambition [M1]
 
-Source: the authors' own Steam guide, version 1.1, updated 4 October 2026. https://steamcommunity.com/sharedfiles/filedetails/?id=3751865657.
+**Decoded: apostles.md** (version 1.1.20). It replaces the web guide's numbers.
 
-- **Start:** Core Commander's chest always gives a Broken Military Transceiver. Repair it (generator, 3 copper bars, 3 iron bars), place it and use it.
-- **Quest items:** Chronolith Beacon (always from Urschleim's chest; 33% Nimruza; 10% Passage chests) and Advanced Extraction Log (98% S.A.H.A.B.A.R. chest; 10% Breaker's Reach locked chests).
-- **Colonel Sonora:** using the transceiver with both items unlocks the upgraded transceiver. Place it with a bed in a room of 2x2 to 8x8 and she moves in. She trades only in Imperial Bills, earned by selling her crops, bars, meat and Caveling Ears.
-- **Gateway Portal:** build it at least 150 tiles from the base and away from boss scenes, since her troops mine out the area. Activating it uses up a Void Bomb.
-- **Oath route:** the free Enlisting Paper makes the troops friendly and opens the exclusive trades (workbench, launcher, hover bike, revolver). The status ends on death.
-- **Betrayal route:** each soldier killed adds a one-minute stack. At nine stacks the Colonel attacks and follows the player anywhere, destroying what is in her path. Hard health 990,000. One sword, Yadavar, drops only on Hard, at 10%.
-- **Order for 100%:** do the Oath trades first, then the Betrayal fight. The guide describes statuses that expire, and says a ten-minute truce follows her defeat, so neither route appears to lock the other. Not stated outright: confirm in play.
-- The authors know of an easy method for the boss fight and leave it in. Its details are not on the part read; judge it against the exploit rule before using it.
-- **Gear along the route:** sets from Iron, Scarlet, Lava, Solarite and Passage chests and from Hive Mother, Azeos, Ivy, Morpha and Igneous. These belong in the build keep lists.
+- **Core Commander:** 95% of her one guaranteed roll becomes the Broken Military Transceiver, on every kill. Her five own items fall from 20% to about 1% each.
+- **Beacon and log:** about 97% from Urschleim and S.A.H.A.B.A.R. They only need discovering; keep them for crafting. Both bosses drop fewer of their other items.
+- **Oath, then Betrayal.** Both can be finished, and repeated, in one world by one character.
+- **Betrayal:** each soldier beaten adds a stack that lasts 3 minutes; the ninth brings the Colonel. 990,000 health on Hard. Yadavar 20%, Hard only.
+- **Gateway Portal:** more than 150 tiles from the base. No timed raids.
+- **Never type the mod's chat commands.**
+- Its states are saved in the mod's own config files, so back those up with the world.
 
 ## MiniBalance [M2]
 
-https://mod.io/g/corekeeper/m/minibalance (version 1.6 notes)
+**Decoded: minibalance.md** (version 1.6.1): every changed item, set and ingredient, with a verdict for all build items.
 
-- Slow weapons gain up to 20% base damage; fast ones almost nothing.
-- Attack speed, health, mana and mining speed on accessories are raised. Many single items go up, a few go down sharply, including the Skull Necklace (minion damage), Skull Ring (attack speed), White Glass Ring and Sorcerer Hood.
-- Pickaxes and sledge hammers now rise in mining power tier by tier, so an early iron tool no longer reaches maximum mining damage.
-- Food: raw ingredients show their cooked stats, and golden vegetables lose the overlapping melee bonus.
-- **Effect on the guide:** build advice from vanilla guides needs checking item by item. Vanilla numbers must not show while this mod is on.
+- No build stops working. Summoner slightly better, drill about 6% weaker a hit, Magic trades a little barrier for health.
+- Vanilla numbers must not show while this mod is on.
 
 ## Smart Loot [M3]
 
-https://mod.io/g/corekeeper/m/smartloot (updated for 1.3.1)
+**Decoded: smartloot.md.** It replaces 43 of 180 drop tables whole.
 
-- Crystal Skull Shards from cavelings drop 5x less often (these summon Malugaz). Vicious Ring and Bandana 10x less from their enemy and destructible sources.
-- Biome-locked chests from fishing rise from 50% to 60% against keys. Nimruza also drops gems.
-- Pet candy replaces pellets in the sea and desert, more rarely. Several biome tables are swapped around.
-- **Effect on the guide:** any quoted drop rate needs a variant.
-
-Also from the Apostles guide: the Hover Bike crosses land, water and pits and allows attacking while riding. The Arbiter's Teleporter (25% from the Colonel) reaches any activated portal. Instruments gain hidden tunes while the Muse set is worn, with hints on coloured vinyls crafted at the transceiver. Unlocked chests get their contents when the map is created, so the mod must be active before the world is made.
+- Crystal Skull Shards from cavelings drop about 5 times less often, so repeat Malugaz kills are slower.
+- Big Larva gear is about 4 times likelier; Nimruza also drops the three upgrade gems.
+- No oracle card, egg or achievement part becomes meaningfully rarer.
+- Any quoted rate from a changed table needs a variant.
 
 ## Cake's prehistoric mod pack [M4]
 
 https://mod.io/g/corekeeper/m/cakes-prehistoric-mod-pack (released 6 November 2026; 6 votes, all positive; about 170 subscribers)
 
 - Three bosses: a crowned slime prince early on, Alviols (a winged lightning ram in its own arena), and an ancient fire being in the Molten Quarry. Also four enemies, ten weapons, three armour sets, a crown, a pet, a flying mount, two plants with recipes and a potion.
-- **Gap:** the author gives no locations, summons, health or drop rates. Its steps must be written from the mod's own files once installed, or stay marked to confirm.
+- **Decoded from the mod's files: prehistoric-pack.md.** Frozen Prince (Frozen crown, 0.2% per ordinary slime, on any slime boss rune), Alviols (one arena in the Forgotten Ruins, about 450 tiles out, one kill per world), Mamaroc (roams the Molten Quarry, returns after 2 hours).
+- Hard does not raise these bosses' health, and most of their attacks are not doubled.
+- Heart of Magamroc (Mamaroc, always): 125 permanent health.
 
 ## Pet Tree [M5]
 
-https://mod.io/g/corekeeper/m/pet-tree (version 1.1.1; 1 vote; about 75 subscribers; built for 1.3.1.2)
+**Decoded: pet-tree.md** (version 1.1.1), with a point order for each build's pet.
 
-- Three-branch trees for all 25 pets, 22 points at level 10. Adding points is free; moving them costs 200 Ancient Coins.
-- Six more pets, from fishing in their biome (about 1 in 25 catches) or 250 Ancient Coins each from the Seasonal Merchant: Luretail (Dirt), Orescale (Stone), Galefluff (Forest), Boltfang (Desert), Picosaucer (Crystal), Echoshade (Passage).
-- The special move is on the **P key** and needs a level 10 pet and eight bosses beaten. The Deck needs a button bound to it.
-- **Never remove the mod while owning one of its pets:** they are lost for good.
+- The game's own pet talents are unchanged; the tree is extra. 22 points at level 10; moving points costs 200 Ancient Coins.
+- Six more pets: about 1 in 25 loot catches in their water, or from the Seasonal Merchant (Luretail, Orescale, Picosaucer 250 coins; Galefluff, Boltfang, Echoshade 500).
+- The new species have only four colours each, so "I want 'em all!" may need just four (untested).
+- The special move is on the **P key**, with no controller binding.
+- **Never remove the mod while owning one of its pets.** Save its tree file before a game update.
 
 ## Complete Tools [M6]
 

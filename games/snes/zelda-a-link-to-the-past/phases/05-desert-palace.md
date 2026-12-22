@@ -105,7 +105,7 @@ The achievement needs every tile in one room to pass without hurting you, and wi
 4. Don't leave the room until the tiles stop.
 :::
 
-Done when: the achievement pops, or the room is clear and you have its key (try again in the later tile room if you were hit).
+Done when: the room is clear and you have its key. The achievement counts if your hearts never dropped, Link never flashed and you stayed out of the doorway; if not, try again in the later tile room.
 ::::
 
 :::step{#05-desert-palace-boss-save kind=info priority=required est=10m learn="hb:10-dungeons#saving-inside-a-dungeon" at="From the bridge to the boss door"}
@@ -130,7 +130,7 @@ Two achievements ride on this fight, and both need the same attempt:
 
 **Prep:** full hearts, at least 20 arrows (12 hits are needed), the save from the previous step. Select the **Bow** before you walk in.
 
-If either condition fails, press **R3** before saving, load the file, walk back and try again.
+You've failed if Link is hit (hearts drop or he flashes) or anything but an arrow strikes a Lanmola. Then press **R3** before saving, load the file, walk back and try again.
 
 :::threats
 - There are three of them. They stay under the sand, and a patch of shifting dirt shows where one will burst out a moment later.
@@ -155,7 +155,7 @@ Done when: all three are gone and you weren't hurt once.
 :::step{#05-desert-palace-pendant kind=collect priority=required est=2m achievement="worm-kebabs,pendant-of-power" collects="hc-desert-palace,pend-pendant-of-power" at="After the fight"}
 ### Take the Heart Container and the Pendant of Power
 1. Pick up the **Heart Container** that appears.
-2. Then pick up the **Pendant of Power**. The arrows-only achievement counts from this moment.
+2. Then pick up the **Pendant of Power**. This completes the arrows-only achievement, if nothing but arrows hurt the boss.
 3. The game takes you back outside the palace entrance.
 
 Done when: you have the Pendant of Power and are outside the palace.

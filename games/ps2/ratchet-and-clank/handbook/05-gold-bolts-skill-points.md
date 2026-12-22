@@ -32,6 +32,7 @@ The first visit to Veldin has none.
 - Each skill point is also an achievement, and there's one more for all 30.
 - The guide gives the exact condition for each, read from the game's own code where the walkthroughs disagree. For example, Speedy on Rilgar needs a race time of 1:35.00 or less, but you don't have to finish first.
 - Some keep count across deaths and visits (shoot down 10 ships, 5 helicopters), so you can build them up in pieces. Others must be done in one clean go (a rail ride with no crash, a swim without damage); a death or a hit starts those over.
+- Those running counts (Transported, Any Ten, Gunner, Alien Invasion, Whirlybirds, Blast 'Em! and Going Commando) live only in the running game: deaths, planet changes and loading a save keep them, but **quitting the game sets them all back to zero**. Don't quit with a count half done.
 - A few can be spoiled by the wrong button: on the Nebula G34 boss, holding Circle with any weapon at any moment, even a miss, spoils its wrench-only skill point.
 
 ## Revisits

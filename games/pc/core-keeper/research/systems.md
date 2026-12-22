@@ -92,7 +92,7 @@ Source: Y15; Y05.
 
 ## SYS-GEAR — Upgrade, reinforce, repair, salvage
 Source: Y16.
-- Upgrade Station: up to level 20, Ancient Coins plus tier material. 4,869 coins from level 1.
+- Upgrade Station: up to level 20, Ancient Coins plus tier material. 4,347 coins from level 1 (data.md).
 - Salvage and Repair Station: repair (Scrap Parts; Bearded Merchant, 5 coins), reinforce (double durability, about +15% stats while above original maximum; not Legendary), salvage (30-49% of materials plus scrap).
 - Gear at 0 durability stops working but is not destroyed. Death removes 15%+1 from worn armour. Repair in big chunks.
 
@@ -109,7 +109,7 @@ Source: Y18; Y01 Souls.
 
 ## SYS-TRAVEL — Waypoints, portals, minecarts
 Source: Y19, Y12.
-- Walk near a waypoint to activate; waypoints and built portals are one network. Portals need a charge (10 min per the game text and the Codex; one fan site says 6). Waypoints can be drilled up and moved. Recall Idol returns to the Core. Bed sets spawn.
+- Walk near a waypoint to activate; waypoints and built portals are one network. Portals need a charge (6 or 10 min in vanilla: the code constant is 360 (6 min if seconds), the game text and the Codex say 10. Moot with InstantPortalCharge). Waypoints can be drilled up and moved. Recall Idol returns to the Core. Bed sets spawn.
 - Rails: Railway Forge (from Copper Workbench); Minecart faster than Wonky Minecart.
 
 ## SYS-AUTO — Electricity and automation
@@ -165,7 +165,7 @@ Source: Y26 "save-data"; Y01 Menu CreatedSaveBackup.
 - In a Rush: threshold "unclear" in guide; code needs bonuses above +100%.
 - Cherry trees: guide says plant 10; code counts 10 existing trees not belonging to generated scenes.
 - Beam Me Up: "use a waypoint"; code needs a teleport started from a waypoint.
-- Portal charge: 10 min (game text, Codex) over 6 (RD, Fandom). Seed words (Fandom) unverified.
+- Portal charge: 6 or 10 min in vanilla: the code constant is 360 (6 min if seconds), the game text and the Codex say 10. Moot with InstantPortalCharge. Seed words (Fandom) unverified.
 - 1.3.1.1-1.3.1.3 change no combat or skill rules (Y29); RD pages are 1.3.1.0.
 
 ## Gaps

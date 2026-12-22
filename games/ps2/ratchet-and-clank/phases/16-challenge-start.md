@@ -40,7 +40,7 @@ Done when: you have all 30 skill points and the Epilogue has played.
 - **Last nine**: Orxon, Pokitaru, Hoven, Gemlik Base, Oltanis, Quartu, Kalebo III, Drek's Fleet, Veldin (final).
 
 How a session works:
-1. Dying or quitting ends the session: every unfinished count goes back to zero. Dying is also how you retry.
+1. Dying (a fall off the level included) or quitting ends the session: every unfinished count goes back to zero. Dying is also how you retry. Flying to another planet of the same half doesn't end it.
 2. Using the **Drone Device** spoils every count until you die. Never equip it in the post-game.
 3. The **Glove of Doom**, **Mine Glove** and **Decoy Glove** spoil most other counts until you die, so each phase does them last, in a set order.
 4. Nothing counts for you: tally each kill yourself, in tens (say each ten, then start again at one). Count only kills made by the weapon you're on, and note finished weapons in the step's note (long-press the step).
@@ -71,14 +71,14 @@ Don't buy any gold weapons yet: the Kerwan kill counts come first.
 Done when: the ship's map shows Aridia.
 :::
 
-:::step{#16-challenge-start-abridged kind=achievement priority=recommended est=10m at="From the lift down to the chairman" achievement="ra-abridged-novalis" ifSkipped="If it's still locked and you skip it, the next chance is another Challenge Mode run." verify="Same open question as the first attempt: no source explains the exact way round the bridge. To be confirmed while playing"}
+:::step{#16-challenge-start-abridged kind=achievement priority=recommended est=10m at="From the lift down to the chairman" achievement="ra-abridged-novalis" ifSkipped="If it's still locked and you skip it, the next chance is another Challenge Mode run." verify="Same open question as the first attempt: the exact spot on the rock wall where the climb works isn't recorded anywhere. To be confirmed while playing"}
 ### Retry Abridged Novalis
 If you already ticked **Abridged Novalis** in the story, skip this step. Challenge Mode replays Novalis from the start, so the bridge hasn't fallen yet.
 
-1. Do it exactly as in [the first attempt](step:01-veldin-novalis-abridged): reach the chairman without crossing the bridge or setting off its cutscene.
-2. If the cutscene plays, the chance is gone for this run: just carry on.
+1. Do it exactly as in [the first attempt](step:01-veldin-novalis-abridged): from the river under the raised drawbridge, climb the rock wall to the chairman's ledge, never going near the west bridge. You have no Heli-Pack yet here either; none is needed.
+2. If the bombing cutscene plays, the chance is gone for this run: just carry on.
 
-Done when: you've freed the chairman and got the new ship without crossing the bridge or seeing its cutscene. If the cutscene plays, tap **Skip** instead.
+Done when: the chairman's cutscene has played and the bombing cutscene never did. If the bombing cutscene plays, tap **Skip** instead.
 :::
 
 :::step{#16-challenge-start-chairman kind=story priority=required est=5m at="With the chairman"}
@@ -95,7 +95,8 @@ Done when: the ship's map shows Kerwan and Aridia.
 ### Buy the Heli-Pack and reach the Robo-Pup spawner
 1. Go to **Al's Roboshack** and buy the **Heli-Pack** for **1,000**.
 2. Follow the training directions through the back of Al's shop, take the elevator up, and glide the long gap down to the platform below.
-3. A machine on that platform keeps spitting out **Robo-Pups**, with a few big robots. Kill the big robots, then **leave the machine standing**: it is your farm for the next two steps and for gold weapon kills later.
+3. A machine on that platform keeps spitting out **Robo-Pups**, with a few big robots. Kill the big robots, then **leave the machine standing**: it is your farm for the next two steps. Nothing on the way on needs it destroyed.
+4. It only lasts this visit: once you reach the checkpoint at the train station where gold bolt 3 is, the machine is never placed again on later Kerwan visits. So finish every Kerwan count here before you go up to the station.
 
 Done when: you're on the platform, the big robots are dead and the machine is still producing Robo-Pups.
 :::

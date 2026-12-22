@@ -1,12 +1,22 @@
 # Missables
 
-One source [S002] says nothing is permanently missable: levels can be re-entered, which resets them, as often as needed. A second, independent source is still required before the gate.
+**Nothing is permanently missable.** Independent sources agree: S002, S010 and, by search summary, S008. Levels can be re-entered at any time and reset.
 
-Achievements that can be spoiled within one visit, so the level has to be re-entered:
+Can be spoiled within one visit, so the level has to be re-entered:
 
-- **Birds of a Feather** (Cliff Town): every vulture must be flamed; charging one spoils the attempt. [S004]
-- **Ratastic!** (Gnorc Cove): no rat may be killed. [S001], [S004]
-- **Burnt Toast** (Toasty): no hit from Toasty. [S001]
-- **I Believe it is Time for Me to Fly** (Wild Flight) and **Fly Like an Eagle** (Icy Flight): no landing. [S001]
+| Item | Level | Spoiled by |
+|---|---|---|
+| Birds of a Feather | Cliff Town | charging a vulture |
+| Ratastic! | Gnorc Cove | killing a rat |
+| Get all bulls stuck | Town Square | flaming a bull |
+| Scare 6 Gnorcs into tents | Peace Keepers | killing the red-hat groups |
+| Shoot the Moon | Peace Keepers | killing every Gnorc by the rock cannon |
+| Rocketeer | Terrace Village | lighting fireworks one at a time (they come back in this version [S010]) |
+| No electric floor damage | Terrace Village | one shock |
+| Burnt Toast and the 4 boss Perfects | boss levels | being hit |
+| Dragon and On and On | Gnasty Gnorc | hitting Gnasty before 5 laps |
+| No-landing flights | Wild Flight, Icy Flight | touching the ground |
 
-Open: Bird Brained (Dry Canyon) wants a charged vulture, while Birds of a Feather (Cliff Town) wants all of them flamed. They are different levels, so they don't conflict.
+Plan these on the first visit. Ratastic! also means no rats for health in Gnorc Cove.
+
+Not a missable, but a trap: leaving a Gnasty's World level by the menu keeps the next portal shut (systems.md, World gates).

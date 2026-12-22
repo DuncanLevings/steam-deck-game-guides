@@ -107,7 +107,7 @@ Done when: the file is saved and you're standing at the open hole with full hear
 
 **Prep:** full hearts, a full magic meter (half-magic cost: 8 per shot, 16 shots a meter) and two magic potions. The whole fight takes about 20 Fire Rod shots, so you'll need at least one potion. Put the Fire Rod on **Y** and keep your thumb off **B**: the sword hurts the boss too, and one stray slash spoils the challenge.
 
-If either challenge fails, press **R3** before saving anything, load the file and walk back.
+You've failed if Link is hit (hearts drop or he flashes), or anything but the Fire Rod touches the boss. Then press **R3** before saving anything, load the file and walk back.
 
 :::variant{when="mod:redux"}
 The boss's ice block fades a little with each hit instead of breaking all at once.

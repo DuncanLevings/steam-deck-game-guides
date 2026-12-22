@@ -34,6 +34,6 @@ Source IDs: source-notes/readers/systems-sources.md. "Budget" = our estimate, no
 | Cattle | 1 product per 10 min once fed; baby needs 8 meals; breeding needs 30 meals per parent (68+ meals per new adult) | Y11 |
 | Spawn events | each chunk every 15-22 min | Y21 |
 | Merchant restock | 25-35 min | Y22 |
-| New portal / moved waypoint | 10 min (one fan site says 6) | Y19 |
+| New portal / moved waypoint | 6 or 10 min, unsettled (systems.md) | Y19 |
 | Titan soul | vanishes after 5 min | Y18 |
 | Starlight Nautilus | 6.1% of lava fish rolls | Y03, Y04 |

@@ -71,13 +71,13 @@ Done when: the Pyrocitor is in your weapon list.
 
 ::area[Novalis: the battlefield and the chairman]{ends="you fly away from Novalis"}
 
-::::step{#01-veldin-novalis-abridged kind=achievement priority=required est=10m at="From the lift down to the chairman" achievement="ra-abridged-novalis" missable="This playthrough only: once the bridge cutscene plays or you cross the bridge, the chance is gone until Challenge Mode replays Novalis from the start" verify="No source in the library or on the open web explains the exact way round the bridge, and the speedrun pages that might were blocked. The plan is the best-evidenced attempt: game code shows the bombing cutscene starts when you walk into an invisible box at the bridge, and a speedrun search snippet describes jumping the river to a rock near a round raised platform. To be confirmed while playing"}
+::::step{#01-veldin-novalis-abridged kind=achievement priority=required est=10m at="From the lift down to the chairman" achievement="ra-abridged-novalis" missable="This playthrough only: once the bridge cutscene plays or you cross the bridge, the chance is gone until Challenge Mode replays Novalis from the start" verify="The game data places the bombing trigger and the chairman's ledge, and players describe the climb, but the exact spot on the rock wall where the jump works isn't recorded anywhere and the level's walls weren't decoded. To be confirmed while playing"}
 ### Reach the chairman without touching the bridge
-This achievement asks you to get the new ship without crossing the bridge and without seeing the bomber destroy it. The cutscene starts when you walk into the bridge's approach, so stay off the stairs that lead up to it.
+This achievement asks you to get the new ship without crossing the bridge and without seeing the bomber destroy it. The bombing cutscene starts when you walk into an invisible line across the approach to the far-off bridge to the west. Never go that way: you reach the chairman's ledge from the river below the raised drawbridge instead.
 
-- **Before you start:** full health, Pyrocitor and Bomb Glove stocked from the vendor.
-- **Retry:** dying returns you to the last checkpoint and costs nothing. Seeing the cutscene is the only way to lose it.
-- **Done when you see:** the chairman's ship lands and the three robots guarding him appear, with no bridge cutscene on the way.
+- **Before you start:** full health, Pyrocitor and Bomb Glove stocked from the vendor. No gadget is needed.
+- **Retry:** dying or falling returns you to the last checkpoint and costs nothing. Seeing the bombing cutscene is the only way to lose it.
+- **Counts only when:** the chairman's cutscene plays after you kill his three guards. Freeing him some other way doesn't count.
 
 :::threats
 - Bee-like fliers and robots on the battlefield below the lift; the cannon robots at the end hit hard for 4 health.
@@ -86,14 +86,15 @@ This achievement asks you to get the new ship without crossing the bridge and wi
 
 :::plan
 1. Take the lift in front of the landing pad down to the battlefield and clear the bee-like fliers (wrench) and the robots (Pyrocitor).
-2. Don't take the **steps on the left** that lead up to the bridge.
-3. Walk to the river bank below the bridge and look across for rocks in the water and a **round raised platform** on the far bank.
-4. Jump from rock to rock (double jump; you can't glide yet) and land on the rock beside the round platform, then climb onto the far bank.
-5. Follow the far bank down to the wide open area. The chairman's ship lands with three robots; kill them with the Pyrocitor and Bomb Glove.
-6. If no rock route exists, try the far end of the river bank away from the bridge before giving up. If you must cross the bridge, the chance is gone for this playthrough.
+2. Don't take the **steps on the left** toward the west bridge, and don't walk out along that bank. Anywhere near the start of the west bridge sets the cutscene off.
+3. Head straight on, away from the landing pad, to the river under the **raised drawbridge**: its two halves stand up out of reach. Lily pads float in the river just to the right of it.
+4. Hop across on the lily pads to the foot of the rock wall on the far side. The chairman's ledge is on top of it.
+5. Climb the **right-hand part** of the rock wall. At the wall, push the stick **diagonally left** into the crevice where the **vine** hangs and jump: pushing into the wall gives a bigger jump. Landing on one of the small rocks at its foot first also gives you a jump up.
+6. Players report grabbing the ledge and slipping off a few times before it works: keep trying along the right-hand part. A fall into the river only costs the climb.
+7. On the ledge, walk forward: the chairman's ship comes down with three flying robots. Kill them with the Pyrocitor and Bomb Glove, and the chairman's cutscene plays.
 :::
 
-Done when: the chairman is free and the bridge cutscene never played.
+Done when: the chairman's cutscene has played and the bridge cutscene never did.
 ::::
 
 :::step{#01-veldin-novalis-chairman kind=story priority=required est=3m at="With the chairman" achievement="ra-shippity-sho-da"}

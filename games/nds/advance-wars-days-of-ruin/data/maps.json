@@ -1,0 +1,927 @@
+{
+ "id": "maps",
+ "entries": [
+  {
+   "id": "map-c1",
+   "name": "Chapter 1: Days of Ruin",
+   "firstSeen": "c01-days-of-ruin",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 4",
+   "full": "Day 2",
+   "size": "16 × 11 tiles",
+   "fog": "No",
+   "yours": "1 Bike",
+   "others": "1 Infantry, 1 Bike, 1 Recon",
+   "opens": "Chapter 2"
+  },
+  {
+   "id": "map-c2",
+   "name": "Chapter 2: A Single Life",
+   "firstSeen": "c02-a-single-life",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 5",
+   "full": "Day 2",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Tank, 1 Artillery",
+   "others": "1 Infantry, 1 Bike, 2 Recon, 1 Tank",
+   "opens": "Chapter 3"
+  },
+  {
+   "id": "map-c3",
+   "name": "Chapter 3: Freehaven",
+   "firstSeen": "c03-freehaven",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 5",
+   "full": "Day 2",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Mech, 2 Tank, 1 Artillery",
+   "others": "2 Infantry, 2 Bike, 3 Recon, 1 Tank, 1 Artillery",
+   "opens": "Chapter 4"
+  },
+  {
+   "id": "map-c4",
+   "name": "Chapter 4: Moving On",
+   "firstSeen": "c04-moving-on",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 3",
+   "full": "Day 1",
+   "size": "16 × 12 tiles",
+   "fog": "Yes",
+   "yours": "2 Infantry, 2 Mech, 1 Bike, 1 Recon, 1 Flare, 1 Tank, 1 Artillery",
+   "others": "1 Mech, 2 Bike, 2 Recon",
+   "opens": "Chapter 5"
+  },
+  {
+   "id": "map-c5",
+   "name": "Chapter 5: New Allies",
+   "firstSeen": "c05-new-allies",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 12",
+   "full": "Day 6",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Bike, 1 Recon, 1 Tank, 1 Artillery",
+   "others": "1 Infantry, 1 Mech, 2 Bike, 2 Recon, 3 Tank, 2 Artillery",
+   "opens": "Chapter 6"
+  },
+  {
+   "id": "map-c6",
+   "name": "Chapter 6: Fear Experiment",
+   "firstSeen": "c06-fear-experiment",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 18",
+   "full": "Day 9",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Bike, 1 Recon, 2 Tank, 1 Artillery",
+   "others": "2 Infantry, 2 Mech, 1 Bike, 2 Recon, 2 Tank",
+   "opens": "Chapter 7, Trial Map 29: Triangle Lake"
+  },
+  {
+   "id": "map-c7",
+   "name": "Chapter 7: A Kind of Home",
+   "firstSeen": "c07-a-kind-of-home",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 8",
+   "full": "Day 4",
+   "size": "22 × 13 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Bike, 1 Recon, 2 Anti-Air, 1 Tank, 1 Artillery, 2 Missiles, 1 B Copter",
+   "others": "Army 2: 1 Fighter. Army 3: 1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 Rockets, 2 Fighter, 3 Bomber, 3 Duster",
+   "opens": "Chapter 8, Trial Map 36: Mountain Pass"
+  },
+  {
+   "id": "map-c8",
+   "name": "Chapter 8: A New Threat",
+   "firstSeen": "c08-a-new-threat",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 11",
+   "full": "Day 5",
+   "size": "22 × 13 tiles",
+   "fog": "Yes",
+   "yours": "2 Infantry, 1 Mech, 2 Bike, 1 Recon, 1 Tank, 1 B Copter, 2 T Copter",
+   "others": "3 Infantry, 1 Mech, 2 Recon, 1 Tank, 1 Artillery, 1 Missiles",
+   "opens": "Chapter 9, Trial Map 37: Fire & Water"
+  },
+  {
+   "id": "map-c9",
+   "name": "Chapter 9: The Beast",
+   "firstSeen": "c09-the-beast",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 6",
+   "full": "Day 3",
+   "size": "16 × 16 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Anti-Air, 1 Rig, 2 Fighter, 2 Bomber, 3 Duster, 1 T Copter",
+   "others": "1 Infantry, 1 Mech, 1 Anti-Air, 1 Tank, 2 Medium Tank, 2 War Tank, 2 Anti-Tank, 2 Rockets, 1 Missiles, 1 Rig, 1 Duster, 8 B Copter",
+   "opens": "Chapter 10, Trial Map 38: Whirl Peaks"
+  },
+  {
+   "id": "map-c10",
+   "name": "Chapter 10: Almost Home",
+   "firstSeen": "c10-almost-home",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 14",
+   "full": "Day 7",
+   "size": "22 × 16 tiles",
+   "fog": "No",
+   "yours": "3 Infantry, 1 Mech, 1 Bike, 1 Recon, 1 Anti-Air, 1 Tank, 1 Missiles, 1 Rig, 1 Fighter, 2 Duster, 1 B Copter, 1 T Copter",
+   "others": "1 Infantry, 1 Mech, 1 Recon, 1 Anti-Air, 1 Tank, 1 War Tank, 1 Artillery, 1 Fighter, 1 Duster, 2 B Copter",
+   "opens": "Chapter 11"
+  },
+  {
+   "id": "map-c11",
+   "name": "Chapter 11: A Storm Brews",
+   "firstSeen": "c11-a-storm-brews",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 9",
+   "full": "Day 4",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Tank, 1 Medium Tank, 1 Rockets, 1 Rig, 2 Lander, 3 Gunboat",
+   "others": "Army 2: 1 Infantry, 1 Tank, 1 Lander. Army 3: 1 Infantry, 1 Mech, 1 Recon, 1 Medium Tank, 1 Artillery, 1 Rig, 1 Cruiser, 3 Gunboat",
+   "opens": "Chapter 12, Trial Map 24: Wedding Ring"
+  },
+  {
+   "id": "map-c12",
+   "name": "Chapter 12: History of Hate",
+   "firstSeen": "c12-history-of-hate",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 6",
+   "full": "Day 3",
+   "size": "20 × 14 tiles",
+   "fog": "No",
+   "yours": "2 Rig, 1 Duster, 1 B Copter, 1 Battleship, 2 Submarine, 2 Cruiser, 1 Lander, 2 Gunboat",
+   "others": "Army 2: 1 Duster, 2 B Copter. Army 3: 1 Fighter, 1 Bomber, 1 B Copter, 3 Battleship, 1 Submarine, 2 Cruiser, 3 Gunboat",
+   "opens": "Chapter 13, Trial Map 17: Coast Assault"
+  },
+  {
+   "id": "map-c13",
+   "name": "Chapter 13: Greyfield Strikes",
+   "firstSeen": "c13-greyfield-strikes",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 14",
+   "full": "Day 7",
+   "size": "20 × 14 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Rig, 1 Battleship, 1 Carrier, 1 Submarine, 1 Cruiser, 1 Lander, 2 Gunboat",
+   "others": "Army 2: 1 Rig, 2 Gunboat. Army 3: 1 Infantry, 1 Mech, 1 Anti-Air, 1 Tank, 1 Medium Tank, 1 Artillery, 2 Missiles, 1 Battleship, 1 Carrier, 1 Cruiser, 1 Lander, 2 Gunboat",
+   "opens": "Chapter 14, Trial Map 10: Blade Isles"
+  },
+  {
+   "id": "map-c14",
+   "name": "Chapter 14: A Hero's Farewell",
+   "firstSeen": "c14-a-heros-farewell",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 21",
+   "full": "Day 10",
+   "size": "16 × 20 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Mech, 1 Bike, 2 Tank, 1 Medium Tank, 1 Artillery, 1 Rockets, 1 Missiles, 1 Rig, 2 B Copter, 1 Submarine, 1 Cruiser",
+   "others": "3 Mech, 2 Tank, 2 Medium Tank, 1 Artillery, 1 Rockets, 1 B Copter, 1 Battleship, 1 Carrier, 1 Cruiser",
+   "opens": "Chapter 15, Trial Map 5: Eerie Lake"
+  },
+  {
+   "id": "map-c15",
+   "name": "Chapter 15: Icy Retreat",
+   "firstSeen": "c15-icy-retreat",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 18",
+   "full": "Day 9",
+   "size": "24 × 10 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 2 Anti-Air, 1 Tank, 1 Medium Tank, 1 Artillery, 1 Rig",
+   "others": "Army 2: 1 Infantry, 1 Recon. Army 3: 1 Infantry, 1 Mech, 1 Bike, 2 Recon, 2 Tank, 3 War Tank, 1 Artillery, 1 Rockets, 2 B Copter",
+   "opens": "Chapter 16"
+  },
+  {
+   "id": "map-c16",
+   "name": "Chapter 16: Hope Rising",
+   "firstSeen": "c16-hope-rising",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "16 × 16 tiles",
+   "fog": "Yes",
+   "yours": "2 Infantry, 2 Mech, 1 Anti-Air, 1 Tank, 1 War Tank, 1 Artillery, 1 B Copter, 1 T Copter",
+   "others": "3 Tank, 2 Medium Tank, 1 War Tank",
+   "opens": "Chapter 17"
+  },
+  {
+   "id": "map-c17",
+   "name": "Chapter 17: The Creeper",
+   "firstSeen": "c17-the-creeper",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 12",
+   "full": "Day 6",
+   "size": "22 × 12 tiles",
+   "fog": "No",
+   "yours": "3 Infantry, 1 Mech, 1 Anti-Air, 1 Tank, 1 Rockets, 1 Rig, 1 T Copter",
+   "others": "2 Mech, 1 Tank, 1 War Tank, 2 Anti-Tank, 1 Rockets, 1 Missiles",
+   "opens": "Chapter 18, Trial Map 4: Metro Island"
+  },
+  {
+   "id": "map-c18",
+   "name": "Chapter 18: Panic in the Ranks",
+   "firstSeen": "c18-panic-in-the-ranks",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 4",
+   "full": "Day 2",
+   "size": "14 × 18 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Mech, 1 Anti-Air, 1 Tank, 1 Medium Tank, 1 War Tank, 2 Anti-Tank",
+   "others": "Army 2: 1 Infantry, 2 Mech, 2 Anti-Air, 2 Missiles, 1 Fighter, 1 Bomber. Army 3: 1 Infantry, 2 Mech, 2 Bike, 2 Recon, 3 Tank, 1 Medium Tank, 1 War Tank, 1 Artillery, 1 Fighter, 1 Bomber, 1 Duster, 3 B Copter",
+   "opens": "Chapter 19, Trial Map 3: Feline Basin"
+  },
+  {
+   "id": "map-c19",
+   "name": "Chapter 19: Salvation",
+   "firstSeen": "c19-salvation",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 5",
+   "full": "Day 2",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "3 Infantry, 2 Mech, 3 Bike, 1 Recon, 1 Tank",
+   "others": "10 Infantry, 10 Mech, 2 Tank, 1 War Tank",
+   "opens": "Chapter 20"
+  },
+  {
+   "id": "map-c20",
+   "name": "Chapter 20: Waylon Flies Again",
+   "firstSeen": "c20-waylon-flies-again",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 21",
+   "full": "Day 10",
+   "size": "22 × 13 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Bike, 1 Anti-Air",
+   "others": "Army 2: 2 Anti-Air, 2 Tank, 2 Missiles. Army 3: 3 Fighter, 1 Bomber, 2 Duster, 2 B Copter",
+   "opens": "Chapter 21"
+  },
+  {
+   "id": "map-c21",
+   "name": "Chapter 21: Lin's Gambit",
+   "firstSeen": "c21-lins-gambit-1",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 15",
+   "full": "Day 7",
+   "size": "20 × 20 tiles",
+   "fog": "Yes",
+   "yours": "3 Infantry, 1 Mech, 1 Bike, 1 Flare, 1 Tank, 1 War Tank, 1 Anti-Tank, 2 Rockets, 2 Rig, 1 Battleship, 2 Submarine, 3 Cruiser, 1 Lander, 1 Gunboat",
+   "others": "3 Mech, 1 Tank, 1 Medium Tank, 1 War Tank, 1 Anti-Tank, 4 Rockets, 4 Battleship, 2 Carrier, 2 Lander, 2 Gunboat",
+   "opens": "Chapter 22, Trial Map 1: Extreme Edge"
+  },
+  {
+   "id": "map-c22",
+   "name": "Chapter 22: The Great Owl",
+   "firstSeen": "c22-the-great-owl",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 15",
+   "full": "Day 7",
+   "size": "20 × 12 tiles",
+   "fog": "No",
+   "yours": "3 Infantry, 2 Mech, 1 Bike, 2 Anti-Air, 2 War Tank, 3 Fighter, 1 B Copter",
+   "others": "1 Anti-Air, 3 Tank, 3 War Tank, 1 Artillery, 4 Anti-Tank, 2 Rockets, 2 Missiles, 2 Fighter, 3 Bomber",
+   "opens": "Chapter 23, Trial Map 2: Shade Coast, Trial Map 7: Tatter River"
+  },
+  {
+   "id": "map-c23",
+   "name": "Chapter 23: Sacrificial Lamb",
+   "firstSeen": "c23-sacrificial-lamb",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 15",
+   "full": "Day 7",
+   "size": "22 × 18 tiles",
+   "fog": "No",
+   "yours": "4 War Tank, 3 Mech, 1 Tank, 2 Anti-Tank, 3 Infantry, 2 Battleship, 3 Cruiser, 4 Lander",
+   "others": "3 Mech, 1 Anti-Air, 2 Tank, 1 Artillery, 1 Anti-Tank, 5 Rockets, 2 Cruiser, 1 Lander, 2 Gunboat",
+   "opens": "Chapter 24"
+  },
+  {
+   "id": "map-c24",
+   "name": "Chapter 24: Crash Landing",
+   "firstSeen": "c24-crash-landing",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 13",
+   "full": "Day 6",
+   "size": "16 × 11 tiles",
+   "fog": "No",
+   "yours": "1 Mech, 1 Recon, 2 Anti-Air, 2 Tank, 2 Medium Tank, 2 War Tank, 1 Artillery, 1 Anti-Tank, 2 Rockets, 1 Rig",
+   "others": "1 Infantry, 1 Mech, 1 Bike, 2 Recon, 1 Anti-Air, 3 Tank, 1 Medium Tank, 2 War Tank, 1 Artillery, 1 Anti-Tank, 1 Rockets",
+   "opens": "Chapter 25, Trial Map 13: V for Victory!"
+  },
+  {
+   "id": "map-c25",
+   "name": "Chapter 25: Lab Rats",
+   "firstSeen": "c25-lab-rats-1",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 21",
+   "full": "Day 10",
+   "size": "30 × 9 tiles",
+   "fog": "No",
+   "yours": "1 Mech, 1 Anti-Air, 1 Tank, 2 Medium Tank, 1 Duster",
+   "others": "1 Recon, 2 Tank, 6 War Tank, 1 Rockets, 3 Missiles, 1 Fighter, 3 Bomber",
+   "opens": "Chapter 26, Trial Map 14: Fragment Isles, Trial Map 8: D-Island"
+  },
+  {
+   "id": "map-c26",
+   "name": "Chapter 26: Sunrise",
+   "firstSeen": "c26-sunrise",
+   "tags": [
+    "chapter"
+   ],
+   "limit": "Day 9",
+   "full": "Day 4",
+   "size": "25 × 20 tiles",
+   "fog": "No",
+   "yours": "6 Infantry, 1 Anti-Air, 1 Medium Tank, 2 War Tank, 1 Anti-Tank, 1 Rockets, 1 Missiles, 1 Fighter, 1 Bomber",
+   "others": "2 Tank, 2 Medium Tank, 4 War Tank",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t1",
+   "name": "Trial Map 1: Extreme Edge",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "17 × 19 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 2: Shade Coast"
+  },
+  {
+   "id": "map-t2",
+   "name": "Trial Map 2: Shade Coast",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 25",
+   "full": "Day 12",
+   "size": "16 × 17 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 1: Extreme Edge, Trial Map 6: Clear Island"
+  },
+  {
+   "id": "map-t3",
+   "name": "Trial Map 3: Feline Basin",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "18 × 18 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 4: Metro Island, Trial Map 8: D-Island"
+  },
+  {
+   "id": "map-t4",
+   "name": "Trial Map 4: Metro Island",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "16 × 15 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 3: Feline Basin, Trial Map 9: Hourglass"
+  },
+  {
+   "id": "map-t5",
+   "name": "Trial Map 5: Eerie Lake",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 25",
+   "full": "Day 12",
+   "size": "17 × 17 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 10: Blade Isles"
+  },
+  {
+   "id": "map-t6",
+   "name": "Trial Map 6: Clear Island",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "24 × 18 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 2: Shade Coast, Trial Map 7: Tatter River, Trial Map 11: Star Islands"
+  },
+  {
+   "id": "map-t7",
+   "name": "Trial Map 7: Tatter River",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 50",
+   "full": "Day 25",
+   "size": "32 × 28 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 6: Clear Island, Trial Map 12: Intricate Map"
+  },
+  {
+   "id": "map-t8",
+   "name": "Trial Map 8: D-Island",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "16 × 13 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 3: Feline Basin, Trial Map 9: Hourglass, Trial Map 15: Jay Islands"
+  },
+  {
+   "id": "map-t9",
+   "name": "Trial Map 9: Hourglass",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 11",
+   "full": "Day 5",
+   "size": "10 × 12 tiles",
+   "fog": "Yes",
+   "yours": "2 Tank, 2 Mech, 3 Infantry, 1 Artillery",
+   "others": "1 Medium Tank, 2 Bike, 4 Infantry, 3 Mech, 3 Tank, 1 Artillery",
+   "opens": "Trial Map 4: Metro Island, Trial Map 8: D-Island, Trial Map 16: Pentagram"
+  },
+  {
+   "id": "map-t10",
+   "name": "Trial Map 10: Blade Isles",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "24 × 12 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 5: Eerie Lake"
+  },
+  {
+   "id": "map-t11",
+   "name": "Trial Map 11: Star Islands",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "31 × 16 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 6: Clear Island, Trial Map 12: Intricate Map, Trial Map 18: Cat Island"
+  },
+  {
+   "id": "map-t12",
+   "name": "Trial Map 12: Intricate Map",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "17 × 15 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 7: Tatter River, Trial Map 11: Star Islands, Trial Map 13: V for Victory!, Trial Map 19: Ground Clash"
+  },
+  {
+   "id": "map-t13",
+   "name": "Trial Map 13: V for Victory!",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "10 × 10 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Artillery, 2 Medium Tank, 4 Mech, 2 Tank",
+   "others": "Army 2: 2 Infantry, 4 Mech, 1 Tank, 1 Recon. Army 3: 4 Mech, 2 Infantry, 1 Tank, 1 Recon",
+   "opens": "Trial Map 12: Intricate Map, Trial Map 14: Fragment Isles, Trial Map 20: Slime Cove"
+  },
+  {
+   "id": "map-t14",
+   "name": "Trial Map 14: Fragment Isles",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 30",
+   "full": "Day 15",
+   "size": "21 × 21 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 13: V for Victory!, Trial Map 15: Jay Islands, Trial Map 21: Duo Falls"
+  },
+  {
+   "id": "map-t15",
+   "name": "Trial Map 15: Jay Islands",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 60",
+   "full": "Day 30",
+   "size": "32 × 18 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 8: D-Island, Trial Map 14: Fragment Isles, Trial Map 16: Pentagram"
+  },
+  {
+   "id": "map-t16",
+   "name": "Trial Map 16: Pentagram",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 12",
+   "full": "Day 6",
+   "size": "11 × 11 tiles",
+   "fog": "No",
+   "yours": "1 Medium Tank, 2 Mech, 1 B Copter, 1 Artillery, 1 Tank",
+   "others": "1 Anti-Tank, 1 War Tank, 5 Infantry, 1 Medium Tank, 1 Mech, 3 Tank",
+   "opens": "Trial Map 9: Hourglass, Trial Map 15: Jay Islands"
+  },
+  {
+   "id": "map-t17",
+   "name": "Trial Map 17: Coast Assault",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 5",
+   "full": "Day 2",
+   "size": "8 × 6 tiles",
+   "fog": "No",
+   "yours": "3 Medium Tank, 2 Infantry, 2 Lander, 1 Tank, 2 Bomber, 1 Battleship, 1 Duster",
+   "others": "4 Mech, 2 Medium Tank, 3 Artillery, 2 Tank, 2 Rockets, 1 Anti-Air, 1 War Tank",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t18",
+   "name": "Trial Map 18: Cat Island",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "21 × 20 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 11: Star Islands, Trial Map 19: Ground Clash, Trial Map 25: Land's End"
+  },
+  {
+   "id": "map-t19",
+   "name": "Trial Map 19: Ground Clash",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 12",
+   "full": "Day 6",
+   "size": "14 × 17 tiles",
+   "fog": "No",
+   "yours": "5 Lander, 1 Bomber, 10 Infantry",
+   "others": "3 Rockets, 2 Artillery, 2 Missiles, 5 Mech, 14 Infantry",
+   "opens": "Trial Map 12: Intricate Map, Trial Map 18: Cat Island, Trial Map 20: Slime Cove, Trial Map 26: Bounty River"
+  },
+  {
+   "id": "map-t20",
+   "name": "Trial Map 20: Slime Cove",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "18 × 12 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 13: V for Victory!, Trial Map 19: Ground Clash, Trial Map 21: Duo Falls, Trial Map 27: Time Map"
+  },
+  {
+   "id": "map-t21",
+   "name": "Trial Map 21: Duo Falls",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 15",
+   "full": "Day 7",
+   "size": "33 × 13 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 14: Fragment Isles, Trial Map 20: Slime Cove, Trial Map 28: Plasma Bubble"
+  },
+  {
+   "id": "map-t22",
+   "name": "Trial Map 22: Peril Maze",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 50",
+   "full": "Day 25",
+   "size": "25 × 23 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 23: Metro Map"
+  },
+  {
+   "id": "map-t23",
+   "name": "Trial Map 23: Metro Map",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 30",
+   "full": "Day 15",
+   "size": "16 × 15 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 22: Peril Maze, Trial Map 24: Wedding Ring"
+  },
+  {
+   "id": "map-t24",
+   "name": "Trial Map 24: Wedding Ring",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "15 × 15 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 23: Metro Map"
+  },
+  {
+   "id": "map-t25",
+   "name": "Trial Map 25: Land's End",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "32 × 27 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 18: Cat Island, Trial Map 26: Bounty River, Trial Map 30: Destiny Ocean"
+  },
+  {
+   "id": "map-t26",
+   "name": "Trial Map 26: Bounty River",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 30",
+   "full": "Day 15",
+   "size": "28 × 22 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 19: Ground Clash, Trial Map 25: Land's End, Trial Map 27: Time Map"
+  },
+  {
+   "id": "map-t27",
+   "name": "Trial Map 27: Time Map",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "10 × 10 tiles",
+   "fog": "Yes",
+   "yours": "7 Mech",
+   "others": "Army 2: 10 War Tank. Army 3: 7 Mech. Army 4: 10 War Tank",
+   "opens": "Trial Map 20: Slime Cove, Trial Map 26: Bounty River, Trial Map 28: Plasma Bubble"
+  },
+  {
+   "id": "map-t28",
+   "name": "Trial Map 28: Plasma Bubble",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 18",
+   "full": "Day 9",
+   "size": "10 × 10 tiles",
+   "fog": "No",
+   "yours": "1 War Tank, 1 Bike, 1 Anti-Tank",
+   "others": "6 War Tank, 2 Medium Tank, 1 Tank, 1 Mech",
+   "opens": "Trial Map 21: Duo Falls, Trial Map 27: Time Map"
+  },
+  {
+   "id": "map-t29",
+   "name": "Trial Map 29: Triangle Lake",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "10 × 10 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Tank, 1 Recon",
+   "others": "2 Infantry, 2 Artillery, 1 Anti-Tank, 1 Rockets, 1 Recon, 1 Mech",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t30",
+   "name": "Trial Map 30: Destiny Ocean",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "19 × 19 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 25: Land's End, Trial Map 31: Comb Map"
+  },
+  {
+   "id": "map-t31",
+   "name": "Trial Map 31: Comb Map",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 50",
+   "full": "Day 25",
+   "size": "30 × 20 tiles",
+   "fog": "No",
+   "yours": "2 Artillery",
+   "others": "Army 2: 5 Mech, 3 Medium Tank, 1 Battleship. Army 3: 2 Medium Tank, 1 Bomber, 6 Bike. Army 4: 1 Lander, 3 Battleship, 2 Submarine, 2 Cruiser",
+   "opens": "Trial Map 32: Resistance"
+  },
+  {
+   "id": "map-t32",
+   "name": "Trial Map 32: Resistance",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "11 × 16 tiles",
+   "fog": "Yes",
+   "yours": "6 Mech, 4 Infantry",
+   "others": "3 Bike, 3 Medium Tank, 1 War Tank, 1 Flare, 5 Infantry, 2 Tank",
+   "opens": "Trial Map 33: Missile"
+  },
+  {
+   "id": "map-t33",
+   "name": "Trial Map 33: Missile",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 10",
+   "full": "Day 5",
+   "size": "10 × 10 tiles",
+   "fog": "No",
+   "yours": "4 Infantry, 1 Tank, 1 Artillery, 2 Mech",
+   "others": "1 Recon, 2 Bike, 6 Infantry, 3 Mech",
+   "opens": "Trial Map 34: Web River"
+  },
+  {
+   "id": "map-t34",
+   "name": "Trial Map 34: Web River",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 60",
+   "full": "Day 30",
+   "size": "21 × 27 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t35",
+   "name": "Trial Map 35: Center River",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 25",
+   "full": "Day 12",
+   "size": "16 × 13 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 36: Mountain Pass"
+  },
+  {
+   "id": "map-t36",
+   "name": "Trial Map 36: Mountain Pass",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 6",
+   "full": "Day 3",
+   "size": "16 × 18 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Mech, 1 Bike, 2 Anti-Air, 2 Tank, 1 Medium Tank, 1 Anti-Tank, 1 Rockets, 2 Missiles, 1 B Copter",
+   "others": "2 Infantry, 1 Anti-Air, 3 Tank, 2 Medium Tank, 2 War Tank, 3 Fighter, 2 Bomber, 2 B Copter",
+   "opens": "Trial Map 37: Fire & Water, Trial Map 35: Center River"
+  },
+  {
+   "id": "map-t37",
+   "name": "Trial Map 37: Fire & Water",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "14 × 13 tiles",
+   "fog": "Yes",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 36: Mountain Pass, Trial Map 38: Whirl Peaks"
+  },
+  {
+   "id": "map-t38",
+   "name": "Trial Map 38: Whirl Peaks",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 22",
+   "full": "Day 11",
+   "size": "15 × 15 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "None",
+   "opens": "Trial Map 37: Fire & Water"
+  }
+ ]
+}

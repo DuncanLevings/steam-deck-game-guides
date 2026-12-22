@@ -27,8 +27,22 @@ Recorded here once for the third pack. [S005]
 - Fireworks Factory: the twin dragons bunch up and are harder to hit.
 - Sparx levels: Sparx fires faster at higher frame rates.
 
-## Open
+## Saving and switching
 
-- App switching with R4: no evidence found yet for freezing and resuming this game.
-- Whether anything in the default layout uses R4. One Deck owner suggests mapping flame or charge to back buttons; the guide must keep R4 free. [S006]
-- When the game saves, and what is lost if it closes.
+- Autosave only, in 3 slots. [S014], [D001] A saving icon shows at the bottom right; don't close the game while it's visible (the game's own warning).
+- Nothing in the default controls uses a back button, because the game only knows a standard Xbox pad. [D001] R4 is free unless a Steam Input layout binds it: use the default gamepad layout, not a community one.
+- R4 switching and pausing were already checked on the Deck with another Proton game (guide-authoring.md). This game adds nothing known to break it.
+- The game has no online play or timers that run while paused. Flight levels are the one place not to switch in Desktop Mode, where the game isn't paused.
+
+## Planned 00-setup
+
+1. Install, force nothing: default Proton.
+2. Windowed or Fullscreen Windowed 1280x800, cap 30 in game, shadows Low, motion blur to taste.
+3. Default gamepad layout, *Reignited* controls, R4 unbound.
+4. Bring this guide up with R4 (`00-setup-app-switching`).
+5. New save in Spyro 1; what autosave means and how to leave safely.
+
+## Open (on the device only)
+
+- Sleep and wake with this game.
+- Frame rate at the settings above.

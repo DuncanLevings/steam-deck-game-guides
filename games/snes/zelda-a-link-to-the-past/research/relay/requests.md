@@ -6,7 +6,7 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 |---|---|---|---|---|
 | R05 | Redux optional patches and version, Deck reports | R05-device.prompt.md | device-compat.md: Redux optional-patch list, version of the repo patch, Deck reports for Snes9x/bsnes and zelda3 | done (2026-12-21): optional patch list read; no version beside the .bps; no Deck, RetroArch or zelda3 reports found (Reddit blocked) |
 | R06 | Redux on romhacking.net | R06-redux.prompt.md | mods.md: listed version, known issues, player reports of softlocks or changed items | done (2026-12-21): v10.2.3 listed, no item/price/difficulty changes stated; two player bug reports checked against the decoded patch (mods.md MD-080 to MD-083) |
-| R07 | RetroAchievements with Redux | R07-ra-redux.prompt.md | 00-setup-achievements and every achievement pop-up: whether the set unlocks on the Redux copy (retroachievements.org is behind a bot check) | open |
+| R07 | RetroAchievements with Redux | R07-ra-redux.prompt.md | 00-setup-achievements and every achievement pop-up: whether the set unlocks on the Redux copy (retroachievements.org is behind a bot check) | dropped (2026-12-21): the owner ticks achievements by hand and doesn't need RetroAchievements to recognise the Redux copy |
 
 ## Owner tasks (files ChatGPT can't open, e.g. a readme inside a download)
 

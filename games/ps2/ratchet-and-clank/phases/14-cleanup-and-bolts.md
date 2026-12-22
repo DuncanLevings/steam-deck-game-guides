@@ -8,13 +8,16 @@ est: 90m
 
 One loop of revisits before the last planet: the CodeBot vault, the Queen, then bolts for Ultra Nanotech and the Tesla Claw. Those two matter far more against the final boss than anything else you can buy.
 
-:::step{#14-cleanup-and-bolts-metal-detector kind=achievement priority=required est=15m achievement="ra-pappys-penny-pinching-professionale" verify="No source lists where the buried deposits are or how many each planet has, or says whether a dug deposit refills when you come back. To be confirmed while playing" learn="hb:04-gadgets#gadgets-that-find-things"}
+:::step{#14-cleanup-and-bolts-metal-detector kind=achievement priority=required est=15m achievement="ra-pappys-penny-pinching-professionale" learn="hb:04-gadgets#gadgets-that-find-things"}
 ### Dig up 100 deposits with the Metal Detector
-**Pappy's Penny Pinching Professionale** needs 100 buried bolt deposits dug up in one playthrough. The game shows no count, so keep your own tally from the moment you got the Metal Detector.
+**Pappy's Penny Pinching Professionale** needs 100 buried bolt deposits dug up in one playthrough. The game shows no count, so keep your own tally from the moment you got the Metal Detector; every deposit you dug since then counts.
+
+- **How many:** every planet from Novalis on has about 20 deposits, in two tight groups of about ten, 358 in all.
+- **They refill:** every deposit is back each time you land on a planet, so the same planet can be dug again and again.
 
 1. Whenever a blinking **bolt with an exclamation mark** shows in the bottom-right corner, switch to the **Metal Detector** and use it on the spot to dig the bolts up. Add one to your tally.
-2. Sweep with it on every planet in this phase, especially open ground near landing pads.
-3. If the tally is short when the phase ends, carry on counting on Veldin.
+2. If your tally is short, the quickest top-up is **Oltanis**: both of its groups of ten sit on raised ground a short run from the ship. Walk out slowly until the icon shows; the rest of that group is within a few steps.
+3. Dig all 20, fly to any planet and straight back, and dig them again. Each Oltanis landing adds 20.
 
 Done when: your tally reaches 100.
 :::
@@ -32,9 +35,11 @@ Done when: Quartu gold bolt 1 is collected.
 
 ::area[Nebula G34]{ends="you fly to Kerwan"}
 
-::::step{#14-cleanup-and-bolts-damn-morpheus kind=achievement priority=required est=12m at="The Alien Queen's arena" achievement="ra-damn-morpheus-what-you-bout-to-do" ifSkipped="Challenge Mode brings the Queen back, so the attempt can wait for that run." verify="Only one walkthrough says the Queen respawns when you come back, and no source describes using the Morph-o-Ray on her. To be confirmed while playing"}
+::::step{#14-cleanup-and-bolts-damn-morpheus kind=achievement priority=required est=12m at="The Alien Queen's arena" achievement="ra-damn-morpheus-what-you-bout-to-do" ifSkipped="She's back on every visit to Nebula G34, so any later visit works, before or after the ending. Challenge Mode's fight is a last backup."}
 ### Turn the untouched Alien Queen into a chicken
-**Damn Morpheus** wants the Queen turned into a chicken before anything has hurt her, and without Ratchet taking a hit. Do this after your Girl Trouble attempt: using any weapon in her fight spoils that skill point. A missed Girl Trouble waits until [after the ending](step:15-veldin-final-save-for-challenge).
+**Damn Morpheus** wants the Queen turned into a chicken before anything has hurt her, and without Ratchet taking a hit. She's back in her arena on every visit now that you own the Grind Boots. The game handles the Morph-o-Ray on her specially: she turns into a chicken, counts as beaten, and the exit door opens. It never gives Girl Trouble.
+
+If **Girl Trouble** is still unticked, do it first, with the wrench as in [the retry](step:10-revisits-persuader-girl-trouble). Then fly to any planet and back, and she's here again for this.
 
 **Prep:** full health. Equip the [Morph-o-Ray](db:weapons/item-21) before you enter. Don't fire or throw anything else at her or her adds.
 
@@ -45,11 +50,11 @@ Done when: Quartu gold bolt 1 is collected.
 
 :::plan
 1. Walk back to the arena where you fought her, on the space station's main route.
-2. Keep your distance and hold the Morph-o-Ray beam on her. Sidestep when she winds up, then go back to beaming.
-3. If you take a hit or anything damages her, kill her normally and come back later to try again.
+2. Keep your distance and hold the Morph-o-Ray beam on her. The beam has to drain her whole health bar, so expect a long hold. Sidestep when she winds up, then go back to beaming.
+3. If you take a hit or anything else damages her, let yourself die: the death puts her back at full health, and you retry from the checkpoint.
 :::
 
-Done when: the Queen becomes a chicken with no damage dealt or taken. If she isn't there, tap **Skip** and leave it for Challenge Mode.
+Done when: the Queen becomes a chicken with no damage dealt or taken.
 ::::
 
 ::area[Kerwan]{ends="you fly to Orxon"}

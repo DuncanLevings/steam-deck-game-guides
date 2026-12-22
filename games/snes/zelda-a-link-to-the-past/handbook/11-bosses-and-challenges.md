@@ -60,7 +60,7 @@ Later challenges use the two rods, the hammer, the Cane of Somaria, bombs, arrow
 
 **What counts as damage.** Any hit that takes hearts, including your own bombs. Drinking a potion or using a fairy doesn't break anything, but if a fairy has saved you, you've already been hit.
 
-**Win both at once.** Plan the fight so the challenge's weapon is all you use, and stay untouched while you use it. Each achievement unlocks the moment its condition is met, and a reset doesn't take it back. So if the challenge unlocks but you take a hit, reset and go again for the no-damage one.
+**Win both at once.** Plan the fight so the challenge's weapon is all you use, and stay untouched while you use it. You tick both by hand, so aim to meet both in the same kill. If you break either rule, reset and go again.
 
 :::variant{when="mod:redux"}
 :spoiler[The Skull Woods boss] takes normal damage from every sword. In the original game the Golden Sword's swings and the Tempered Sword's spin do nothing to it, which doesn't matter on this route because it's fought with the Master Sword.
@@ -73,9 +73,9 @@ The route never uses save states or rewind. A failed challenge is undone with a 
 1. **Prepare.** Full hearts and magic, bottles filled, enough arrows and bombs, and the challenge's item on **Y**. The step lists what to bring.
 2. **Save outside the boss room.** Press **Select** and choose **Save and Quit**, then load the file. You start at the dungeon's entrance (see [Dungeons](hb:10-dungeons#saving-inside-a-dungeon)); walk back to the boss. Every door you've opened is still open.
 3. **Fight.**
-4. **If you're hit or break the rule:** press **R3** (RetroArch's Reset Content, from [Setup](step:00-setup-reset-button)) straight away. Load your file and walk back. The boss is alive again and nothing from the failed try was kept.
+4. **If you're hit** (hearts drop, Link flashes) **or break the rule** (a forbidden weapon touches the boss, or the time runs out): press **R3** (RetroArch's Reset Content, from [Setup](step:00-setup-reset-button)) straight away. Load your file and walk back. The boss is alive again and nothing from the failed try was kept.
 5. **If you fall:** choose **Continue**, never a Save option, then reset with **R3**.
-6. **When both achievements have unlocked**, pick up the Heart Container and the prize, then save.
+6. **When the boss falls and the fight met both rules**, pick up the Heart Container and the prize, then save.
 
 A retry costs only the walk from the entrance, so don't hesitate to reset the moment an attempt goes wrong.
 

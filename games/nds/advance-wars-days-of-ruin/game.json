@@ -5,8 +5,8 @@
   "series": "advance-wars",
   "platform": "nds",
   "edition": "Nintendo DS, North American release (YW2E, revision 0)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "c05-new-allies",
   "cover": "media/cover.jpg",
   "goal": "full-100",
   "device": {
@@ -17,7 +17,7 @@
   },
   "difficulty": {
     "setting": "S rank on every chapter and Trial Map",
-    "notes": ""
+    "notes": "The game has no difficulty setting. An S rank needs 300 of 450 points."
   },
   "theme": {
     "family": "advance-wars"
@@ -32,20 +32,250 @@
   "mods": [],
   "phases": [
     "00-setup",
-    "01-campaign-arc-1",
-    "02-campaign-arc-2",
-    "03-campaign-arc-3",
-    "04-campaign-arc-4",
-    "05-trial-maps",
-    "06-records"
+    "c01-days-of-ruin",
+    "c02-a-single-life",
+    "c03-freehaven",
+    "c04-moving-on",
+    "c05-new-allies",
+    "c06-fear-experiment",
+    "c07-a-kind-of-home",
+    "c08-a-new-threat",
+    "c09-the-beast",
+    "c10-almost-home",
+    "c11-a-storm-brews",
+    "c12-history-of-hate",
+    "c13-greyfield-strikes",
+    "c14-a-heros-farewell",
+    "c15-icy-retreat",
+    "c16-hope-rising",
+    "c17-the-creeper",
+    "c18-panic-in-the-ranks",
+    "c19-salvation",
+    "c20-waylon-flies-again",
+    "c21-lins-gambit-1",
+    "c21-lins-gambit-2",
+    "c22-the-great-owl",
+    "c23-sacrificial-lamb",
+    "c24-crash-landing",
+    "c25-lab-rats-1",
+    "c25-lab-rats-2",
+    "c26-sunrise",
+    "t29-triangle-lake",
+    "t24-wedding-ring",
+    "t17-coast-assault",
+    "t36-mountain-pass",
+    "t37-fire-and-water",
+    "t38-whirl-peaks",
+    "t35-center-river",
+    "t04-metro-island",
+    "t03-feline-basin",
+    "t01-extreme-edge",
+    "t02-shade-coast",
+    "t10-blade-isles",
+    "t05-eerie-lake",
+    "t08-d-island",
+    "t09-hourglass",
+    "t16-pentagram",
+    "t06-clear-island",
+    "t11-star-islands",
+    "t12-intricate-map",
+    "t13-v-for-victory",
+    "t20-slime-cove",
+    "t21-duo-falls",
+    "t28-plasma-bubble",
+    "t19-ground-clash",
+    "t18-cat-island",
+    "t23-metro-map",
+    "t22-peril-maze",
+    "t27-time-map",
+    "t26-bounty-river-1",
+    "t26-bounty-river-2",
+    "t25-lands-end",
+    "t30-destiny-ocean",
+    "t31-comb-map-1",
+    "t31-comb-map-2",
+    "t31-comb-map-3",
+    "t32-resistance",
+    "t33-missile",
+    "t34-web-river-1",
+    "t34-web-river-2",
+    "t34-web-river-3",
+    "t14-fragment-isles-1",
+    "t14-fragment-isles-2",
+    "t07-tatter-river-1",
+    "t07-tatter-river-2",
+    "t07-tatter-river-3",
+    "t07-tatter-river-4",
+    "t15-jay-islands-1",
+    "t15-jay-islands-2",
+    "t15-jay-islands-3",
+    "t15-jay-islands-4",
+    "m01-farm-maps",
+    "m02-talon-gun-1",
+    "m02-talon-gun-2",
+    "m03-the-nest-1",
+    "m03-the-nest-2",
+    "m03-the-nest-3",
+    "m04-meteors",
+    "m05-rank-c-1",
+    "m05-rank-c-2",
+    "m05-rank-b-1",
+    "m05-rank-b-2",
+    "m05-rank-a-1",
+    "m05-rank-a-2",
+    "m06-hq-captures-1",
+    "m06-hq-captures-2",
+    "m07-units-01",
+    "m07-units-02",
+    "m07-units-03",
+    "m07-units-04",
+    "m07-units-05",
+    "m07-units-06",
+    "m07-units-07",
+    "m07-units-08",
+    "m07-units-09",
+    "m07-units-10",
+    "m07-units-11",
+    "m07-units-12",
+    "m08-field-actions-1",
+    "m08-field-actions-2",
+    "m09-commanders-and-attacks-1",
+    "m09-commanders-and-attacks-2",
+    "m09-commanders-and-attacks-3",
+    "m10-battle-days-1",
+    "m10-battle-days-2",
+    "m10-battle-days-3",
+    "m10-battle-days-4",
+    "m10-battle-days-5",
+    "m11-final-check"
   ],
   "handbook": [
     "01-basics",
     "02-units",
-    "03-commanders",
-    "04-trial-maps",
-    "05-records"
+    "03-terrain-and-weather",
+    "04-commanders",
+    "05-scoring",
+    "06-trial-maps",
+    "07-medals"
   ],
-  "databases": [],
-  "glossary": {}
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units and damage",
+      "file": "data/units.json",
+      "summaryFields": [
+        "role",
+        "cost"
+      ],
+      "searchFields": [
+        "name",
+        "role",
+        "kind"
+      ],
+      "fields": [
+        {
+          "key": "role",
+          "label": "Use",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Cost",
+          "kind": "number"
+        },
+        {
+          "key": "move",
+          "label": "Movement",
+          "kind": "text"
+        },
+        {
+          "key": "range",
+          "label": "Attack range",
+          "kind": "text"
+        },
+        {
+          "key": "vision",
+          "label": "Vision",
+          "kind": "number"
+        },
+        {
+          "key": "fuel",
+          "label": "Fuel",
+          "kind": "number"
+        },
+        {
+          "key": "main",
+          "label": "Main weapon damage",
+          "kind": "text"
+        },
+        {
+          "key": "second",
+          "label": "Machine gun damage",
+          "kind": "text"
+        },
+        {
+          "key": "threats",
+          "label": "Hurt most by",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps and day limits",
+      "file": "data/maps.json",
+      "summaryFields": [
+        "limit",
+        "yours"
+      ],
+      "searchFields": [
+        "name",
+        "yours",
+        "others"
+      ],
+      "fields": [
+        {
+          "key": "limit",
+          "label": "100 Speed until",
+          "kind": "text"
+        },
+        {
+          "key": "full",
+          "label": "150 Speed until",
+          "kind": "text"
+        },
+        {
+          "key": "yours",
+          "label": "Your units at the start",
+          "kind": "text"
+        },
+        {
+          "key": "others",
+          "label": "Other armies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "fog",
+          "label": "Fog of War",
+          "kind": "text"
+        },
+        {
+          "key": "size",
+          "label": "Size",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Clearing it opens",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "CO": "Commanding officer: the character who leads your army and can ride in a unit",
+    "HQ": "Headquarters: capture the enemy one to win at once",
+    "HP": "Hit points: every unit has 10 at full health",
+    "Rout": "Win by destroying every enemy unit"
+  }
 }
