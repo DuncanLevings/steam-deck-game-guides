@@ -39,7 +39,7 @@ All times are budgets for a first-time player, not measurements (`rates.md` §6)
 | 28-blind-and-the-captive | 40m | — | Captive escort (MI-008), Blind challenge + no-damage | — |
 | 29-light-world-completion | 60m | — | — | — |
 | 30-dark-world-completion | 60m | — (wallet fill is required for 100%) | — | — |
-| 31-ganons-tower-lower | 80m | — | Swordless one-entry tower (MI-011) | Cannonball-soldier key (MD-072) |
+| 31-ganons-tower-lower | 80m | — | Swordless one-entry tower (MI-011) | none (the cannonball-soldier key is in the castle tower, phase 10) |
 | 32-ganons-tower-upper | 80m | — | Swordless tower, wizard hammer-only | Tunic chest (MD-024) |
 | 33-golden-sword-and-ganon | 45m | — | Ganon no-damage; copy before the ending (MI-021) | Stronger sword beams (MD-022) |
 | 34-no-bottles-pendants to 38-no-bottles-ganon (optional) | 6h | Whole phase optional | No bottles ever on that file (MI-012) | — |

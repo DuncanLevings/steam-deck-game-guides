@@ -24,7 +24,7 @@ Stage 2, 2026-12-21 (updated the same day after the owner supplied the ROM, the 
 - [x] **Rates** (`rates.md`). 100% needs 2,220 rupees against about 1,950 from one-time chests. Farming is capped at a planning budget of 1,000 rupees (15 to 25 minutes) using the rupee pull, an intended routine. Every time is labelled a budget.
 - [x] **Post-game.** There's none beyond Ganon. The file saves at the credits and resumes on the Pyramid (EN-040).
 - [x] **Mod** (`mods.md`). Redux repo HEAD was applied to the owner's ROM and decoded against it (MD-070 to MD-079). Base CRC32 777AAC2F matches.
-  - Unchanged: enemies, damage, prices, pond, Pieces of Heart, keys (except one Ganon's Tower key, now dropped by the Cannonball Soldier), chest-game and respawn logic.
+  - Unchanged: enemies, damage, prices, pond, Pieces of Heart, keys (except one castle tower key, now carried by a Cannonball Soldier; first written as Ganon's Tower, corrected in Stage 4), chest-game and respawn logic.
   - Changed:
     - bomb and arrow caps (20–60 and 30–99)
     - fairies heal 8 hearts

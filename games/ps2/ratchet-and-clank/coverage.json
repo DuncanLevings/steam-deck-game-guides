@@ -1,4 +1,2408 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ra-did-we-just-become-best-friends",
+      "name": "Did We Just Become Best Friends?",
+      "desc": "Meet Clank and begin the adventure on Novalis",
+      "steps": [
+        "01-veldin-novalis-waterworks"
+      ]
+    },
+    {
+      "id": "ra-look-plumbers-crack",
+      "name": "Look, Plumber's Crack!",
+      "desc": "Collect the Novalis infobot",
+      "steps": [
+        "01-veldin-novalis-plumber"
+      ]
+    },
+    {
+      "id": "ra-shippity-sho-da",
+      "name": "Shippity Sho-Da",
+      "desc": "Get your new ship on Novalis",
+      "steps": [
+        "01-veldin-novalis-chairman"
+      ]
+    },
+    {
+      "id": "ra-abridged-novalis",
+      "name": "Abridged Novalis",
+      "desc": "Get the Novalis ship without crossing or seeing the bridge collapse",
+      "steps": [
+        "01-veldin-novalis-abridged",
+        "16-challenge-start-abridged"
+      ]
+    },
+    {
+      "id": "ra-cowardly-commander",
+      "name": "Cowardly Commander",
+      "desc": "Collect the Eudora infobot",
+      "steps": [
+        "04-eudora-nebula-g34-lieutenant"
+      ]
+    },
+    {
+      "id": "ra-intense-train-ing",
+      "name": "Intense Train-ing",
+      "desc": "Collect the Kerwan infobot",
+      "steps": [
+        "02-kerwan-train"
+      ]
+    },
+    {
+      "id": "ra-self-destruct-sequence-activated",
+      "name": "Self-Destruct Sequence Activated",
+      "desc": "Collect the infobot aboard Blarg Station",
+      "steps": [
+        "04-eudora-nebula-g34-warship"
+      ]
+    },
+    {
+      "id": "ra-a-pair-of-devastators",
+      "name": "A Pair of Devastators",
+      "desc": "Side-flip five times before the hoverboard race girl",
+      "steps": [
+        "05-rilgar-umbris-pair-of-devastators"
+      ]
+    },
+    {
+      "id": "ra-ratchet-he-knows",
+      "name": "Ratchet, He Knows!",
+      "desc": "Collect the Rilgar infobot",
+      "steps": [
+        "05-rilgar-umbris-bribe"
+      ]
+    },
+    {
+      "id": "ra-ten-hut",
+      "name": "TEN-HUT!",
+      "desc": "Collect the Umbris infobot",
+      "steps": [
+        "05-rilgar-umbris-snagglebeast"
+      ]
+    },
+    {
+      "id": "ra-college-dropout",
+      "name": "College Dropout",
+      "desc": "Collect the Batalia infobot",
+      "steps": [
+        "06-batalia-deserter"
+      ]
+    },
+    {
+      "id": "ra-were-screwed",
+      "name": "We're Screwed",
+      "desc": "Get Batalia's infobot leading to Orxon",
+      "steps": [
+        "06-batalia-commando"
+      ]
+    },
+    {
+      "id": "ra-secret-stash",
+      "name": "Secret Stash",
+      "desc": "Playing as Clank, find an Orxon infobot",
+      "steps": [
+        "07-gaspar-orxon-clank-orxon-maze"
+      ]
+    },
+    {
+      "id": "ra-you-do-care",
+      "name": "You DO Care!",
+      "desc": "Playing as Ratchet, find an Orxon infobot",
+      "steps": [
+        "08-pokitaru-orxon-hoven-infobot"
+      ]
+    },
+    {
+      "id": "ra-moonbase-alpha",
+      "name": "Moonbase Alpha",
+      "desc": "Collect the Hoven infobot",
+      "steps": [
+        "09-batalia-hoven-planetbuster"
+      ]
+    },
+    {
+      "id": "ra-de-qwarked",
+      "name": "De-Qwarked",
+      "desc": "Collect the Gemlik Base infobot",
+      "steps": [
+        "11-gemlik-oltanis-qwark"
+      ]
+    },
+    {
+      "id": "ra-have-i-got-a-deal-for-you",
+      "name": "HAVE I GOT A DEAL FOR YOU",
+      "desc": "Collect the Oltanis infobot",
+      "steps": [
+        "11-gemlik-oltanis-quartu-infobot"
+      ]
+    },
+    {
+      "id": "ra-sving-to-and-fro",
+      "name": "Sving to and Fro!",
+      "desc": "Purchase the Swingshot",
+      "steps": [
+        "02-kerwan-swingshot"
+      ]
+    },
+    {
+      "id": "ra-the-iron-giant",
+      "name": "The Iron Giant",
+      "desc": "Get the scientist's infobot on Quartu",
+      "steps": [
+        "12-quartu-kalebo-giant-clank"
+      ]
+    },
+    {
+      "id": "ra-ill-make-you-proud",
+      "name": "I'll Make You Proud",
+      "desc": "Get M.O.M's infobot on Quartu",
+      "steps": [
+        "12-quartu-kalebo-factory"
+      ]
+    },
+    {
+      "id": "ra-home-again-home-again",
+      "name": "Home Again, Home Again",
+      "desc": "Collect the infobot in Drek's Fleet",
+      "steps": [
+        "13-dreks-fleet-infobot"
+      ]
+    },
+    {
+      "id": "ra-its-electric",
+      "name": "It's Electric",
+      "desc": "Get the Tesla Claw",
+      "steps": [
+        "14-cleanup-and-bolts-tesla-claw"
+      ]
+    },
+    {
+      "id": "ra-best-buds-forever",
+      "name": "Best Buds Forever",
+      "desc": "Rescue your home planet",
+      "steps": [
+        "15-veldin-final-drek"
+      ]
+    },
+    {
+      "id": "ra-serving-the-pew-pew-platter",
+      "name": "Serving the Pew Pew Platter",
+      "desc": "Get the Blaster",
+      "steps": [
+        "02-kerwan-blaster"
+      ]
+    },
+    {
+      "id": "ra-my-own-clone",
+      "name": "My Own Clone",
+      "desc": "Get the Decoy Glove",
+      "steps": [
+        "10-revisits-persuader-other-weapons"
+      ]
+    },
+    {
+      "id": "ra-use-a-remote-controlled-missile",
+      "name": "Use a Remote-Controlled Missile",
+      "desc": "Get the Visibomb Gun",
+      "steps": [
+        "10-revisits-persuader-visibomb"
+      ]
+    },
+    {
+      "id": "ra-packs-a-punch",
+      "name": "Packs A Punch",
+      "desc": "Get the Walloper",
+      "steps": [
+        "10-revisits-persuader-other-weapons"
+      ]
+    },
+    {
+      "id": "ra-rawkitt-lawnchair",
+      "name": "Rawkitt Lawnchair",
+      "desc": "Get the Devastator",
+      "steps": [
+        "06-batalia-devastator"
+      ]
+    },
+    {
+      "id": "ra-neener-neener",
+      "name": "Neener-Neener!",
+      "desc": "Get the Taunter",
+      "steps": [
+        "08-pokitaru-orxon-vendor"
+      ]
+    },
+    {
+      "id": "ra-mined-over-matter",
+      "name": "Mine'd Over Matter",
+      "desc": "Get the Mine Glove",
+      "steps": [
+        "10-revisits-persuader-gloves"
+      ]
+    },
+    {
+      "id": "ra-mf-glove",
+      "name": "MF Glove",
+      "desc": "Get the Glove of Doom",
+      "steps": [
+        "10-revisits-persuader-gloves"
+      ]
+    },
+    {
+      "id": "ra-conspiracy-nut",
+      "name": "Conspiracy Nut",
+      "desc": "Get the Drone Device",
+      "steps": [
+        "10-revisits-persuader-other-weapons"
+      ]
+    },
+    {
+      "id": "ra-some-men-just-want-to-watch-the-world-burn",
+      "name": "Some Men Just Want To Watch The World Burn",
+      "desc": "Get the Pyrocitor",
+      "steps": [
+        "01-veldin-novalis-pyrocitor"
+      ]
+    },
+    {
+      "id": "ra-golden-flame",
+      "name": "Golden Flame",
+      "desc": "Get the gold Pyrocitor",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-minions",
+      "name": "Golden Minions",
+      "desc": "Get the gold Glove of Doom",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-mines",
+      "name": "Golden Mines",
+      "desc": "Get the gold Mine Glove",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-rockets",
+      "name": "Golden Rockets",
+      "desc": "Get the gold Devastator",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-decoys",
+      "name": "Golden Decoys",
+      "desc": "Get the gold Decoy Glove",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-bullets",
+      "name": "Golden Bullets",
+      "desc": "Get the gold Blaster",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-bombs",
+      "name": "Golden Bombs",
+      "desc": "Get the gold Bomb Glove",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-suction",
+      "name": "Golden Suction",
+      "desc": "Get the gold Suck Cannon",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-chickens",
+      "name": "Golden Chickens",
+      "desc": "Get the gold Morph-O-Ray",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-golden-sparks",
+      "name": "Golden Sparks",
+      "desc": "Get the gold Tesla Claw",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "ra-intergalactic-planetary-planetary-intergalactic",
+      "name": "Intergalactic, Planetary, Planetary, Intergalactic",
+      "desc": "Own all gadgets, items, weapons and gold weapons together",
+      "steps": [
+        "26-challenge-dreks-fleet-everything"
+      ]
+    },
+    {
+      "id": "ra-magnetic-personality",
+      "name": "Magnetic Personality",
+      "desc": "Get the Magneboots",
+      "steps": [
+        "07-gaspar-orxon-clank-orxon-labs"
+      ]
+    },
+    {
+      "id": "ra-upgrades",
+      "name": "Upgrades",
+      "desc": "Get the Heli-Pack upgrade",
+      "steps": [
+        "02-kerwan-heli-pack"
+      ]
+    },
+    {
+      "id": "ra-i-am-da-man",
+      "name": "I Am 'Da Man'",
+      "desc": "Get the Thruster-Pack upgrade",
+      "steps": [
+        "08-pokitaru-orxon-thruster-pack"
+      ]
+    },
+    {
+      "id": "ra-im-doing-my-part",
+      "name": "I'm Doing My Part!",
+      "desc": "Get the Pilot's Helmet",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-pilots-helmet"
+      ]
+    },
+    {
+      "id": "ra-do-a-kickflip",
+      "name": "Do A Kickflip!",
+      "desc": "Get the Grindboots",
+      "steps": [
+        "04-eudora-nebula-g34-grind-boots"
+      ]
+    },
+    {
+      "id": "ra-open-sesame",
+      "name": "Open Sesame",
+      "desc": "Get the Trespasser",
+      "steps": [
+        "03-aridia-trespasser"
+      ]
+    },
+    {
+      "id": "ra-ive-always-wanted-one-i-think",
+      "name": "I've Always Wanted One...I Think",
+      "desc": "Get the Hydrodisplacer",
+      "steps": [
+        "04-eudora-nebula-g34-hydrodisplacer"
+      ]
+    },
+    {
+      "id": "ra-flirtatious-filly",
+      "name": "Flirtatious Filly",
+      "desc": "Get the Hydro-Pack",
+      "steps": [
+        "09-batalia-hoven-hydro-pack"
+      ]
+    },
+    {
+      "id": "ra-i-robot",
+      "name": "I, Robot",
+      "desc": "Get the Hologuise",
+      "steps": [
+        "12-quartu-kalebo-race"
+      ]
+    },
+    {
+      "id": "ra-you-want-to-give-me-a-discounttttt",
+      "name": "yOu WaNt To GiVe Me A DiScOuNttttt",
+      "desc": "Get the Persuader",
+      "steps": [
+        "10-revisits-persuader-persuader"
+      ]
+    },
+    {
+      "id": "ra-nobody-calls-me-chicken",
+      "name": "Nobody Calls Me Chicken",
+      "desc": "Get the Morph-O-Ray",
+      "steps": [
+        "11-gemlik-oltanis-morph-o-ray"
+      ]
+    },
+    {
+      "id": "ra-look-the-plumbers-back",
+      "name": "Look, the Plumber's Back!",
+      "desc": "Get the Metal Detector",
+      "steps": [
+        "09-batalia-hoven-turret-fight"
+      ]
+    },
+    {
+      "id": "ra-its-qwarkta-nevermind",
+      "name": "Its Qwarkta-...nevermind",
+      "desc": "Get the Gadgetron PDA",
+      "steps": [
+        "11-gemlik-oltanis-pda"
+      ]
+    },
+    {
+      "id": "ra-ratchet-the-third",
+      "name": "Ratchet the Third",
+      "desc": "Get the Codebot",
+      "steps": [
+        "13-dreks-fleet-tanker"
+      ]
+    },
+    {
+      "id": "ra-grab-deez-nuts-and-bolts",
+      "name": "Grab Deez Nuts (and Bolts)",
+      "desc": "Get the Bolt Grabber",
+      "steps": [
+        "12-quartu-kalebo-bolt-grabber"
+      ]
+    },
+    {
+      "id": "ra-fresh-air",
+      "name": "Fresh Air",
+      "desc": "Get the O2 Mask",
+      "steps": [
+        "08-pokitaru-orxon-jet-fight"
+      ]
+    },
+    {
+      "id": "ra-succ-sess",
+      "name": "Succ-sess",
+      "desc": "Get the Suck Cannon",
+      "steps": [
+        "04-eudora-nebula-g34-mills"
+      ]
+    },
+    {
+      "id": "ra-supersonic",
+      "name": "Supersonic",
+      "desc": "Get the Sonic Summoner",
+      "steps": [
+        "10-revisits-persuader-sonic-summoner"
+      ]
+    },
+    {
+      "id": "ra-very-helpful-indeed",
+      "name": "Very Helpful Indeed",
+      "desc": "Get the Map-O-Matic",
+      "steps": [
+        "12-quartu-kalebo-rail"
+      ]
+    },
+    {
+      "id": "ra-roided-out",
+      "name": "Roided Out",
+      "desc": "Buy the Ultra Nanotech upgrade",
+      "steps": [
+        "14-cleanup-and-bolts-ultra-nanotech"
+      ]
+    },
+    {
+      "id": "ra-rip-ya-a-new-one",
+      "name": "Rip Ya A New One",
+      "desc": "Get the R.Y.N.O.",
+      "steps": [
+        "14-cleanup-and-bolts-ryno",
+        "20-challenge-umbris-to-gaspar-ryno"
+      ]
+    },
+    {
+      "id": "ra-metropolis",
+      "name": "Metropolis",
+      "desc": "Collect all three Kerwan gold bolts",
+      "steps": [
+        "02-kerwan-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "ra-gemlik-base",
+      "name": "Gemlik Base",
+      "desc": "Collect the Oltanis Orbit gold bolt",
+      "steps": [
+        "11-gemlik-oltanis-gold-bolt"
+      ]
+    },
+    {
+      "id": "ra-jowai-resort",
+      "name": "Jowai Resort",
+      "desc": "Collect one Pokitaru gold bolt",
+      "steps": [
+        "08-pokitaru-orxon-gold-bolt"
+      ]
+    },
+    {
+      "id": "ra-logging-site",
+      "name": "Logging Site",
+      "desc": "Collect one Eudora gold bolt",
+      "steps": [
+        "04-eudora-nebula-g34-eudora-gold-bolt"
+      ]
+    },
+    {
+      "id": "ra-blackwater-city",
+      "name": "Blackwater City",
+      "desc": "Collect two Rilgar gold bolts",
+      "steps": [
+        "10-revisits-persuader-rilgar-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-blarg-depot",
+      "name": "Blarg Depot",
+      "desc": "Collect two Gaspar gold bolts",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-bomb-factory",
+      "name": "Bomb Factory",
+      "desc": "Collect two Hoven gold bolts",
+      "steps": [
+        "09-batalia-hoven-water-room"
+      ]
+    },
+    {
+      "id": "ra-dreks-fleet",
+      "name": "Drek's Fleet",
+      "desc": "Collect two gold bolts in Veldin Orbit",
+      "steps": [
+        "13-dreks-fleet-tanker"
+      ]
+    },
+    {
+      "id": "ra-fort-krontos",
+      "name": "Fort Krontos",
+      "desc": "Collect two Batalia gold bolts",
+      "steps": [
+        "06-batalia-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-gadgetron-site",
+      "name": "Gadgetron Site",
+      "desc": "Collect two Kalebo III gold bolts",
+      "steps": [
+        "12-quartu-kalebo-chicken-bolt"
+      ]
+    },
+    {
+      "id": "ra-kogor-refinery",
+      "name": "Kogor Refinery",
+      "desc": "Collect two Orxon gold bolts",
+      "steps": [
+        "10-revisits-persuader-orxon-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-qwarks-headquarters",
+      "name": "Qwark's Headquarters",
+      "desc": "Collect two Umbris gold bolts",
+      "steps": [
+        "05-rilgar-umbris-umbris-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-robot-factory",
+      "name": "Robot Factory",
+      "desc": "Collect two Quartu gold bolts",
+      "steps": [
+        "14-cleanup-and-bolts-vault"
+      ]
+    },
+    {
+      "id": "ra-blarg-tactical-research-station",
+      "name": "Blarg Tactical Research Station",
+      "desc": "Collect two Nebula G34 gold bolts",
+      "steps": [
+        "10-revisits-persuader-nebula-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-kyzil-plateau",
+      "name": "Kyzil Plateau",
+      "desc": "Collect three Veldin gold bolts",
+      "steps": [
+        "15-veldin-final-bolt-3"
+      ]
+    },
+    {
+      "id": "ra-tobruk-crater",
+      "name": "Tobruk Crater",
+      "desc": "Collect three Novalis gold bolts",
+      "steps": [
+        "10-revisits-persuader-novalis-gold-bolt-3"
+      ]
+    },
+    {
+      "id": "ra-gorda-city",
+      "name": "Gorda City",
+      "desc": "Collect four Oltanis gold bolts",
+      "steps": [
+        "11-gemlik-oltanis-swing-bolt"
+      ]
+    },
+    {
+      "id": "ra-outpost-x11",
+      "name": "Outpost X11",
+      "desc": "Collect four Aridia gold bolts",
+      "steps": [
+        "10-revisits-persuader-aridia-gold-bolt-4"
+      ]
+    },
+    {
+      "id": "ra-whirlybirds",
+      "name": "Whirlybirds",
+      "desc": "Hoven: down five helicopters without using the turret",
+      "steps": [
+        "09-batalia-hoven-whirlybirds"
+      ]
+    },
+    {
+      "id": "ra-tricky",
+      "name": "Tricky",
+      "desc": "Rilgar: perform a Twisty McMarx while hoverboard racing",
+      "steps": [
+        "05-rilgar-umbris-tricky"
+      ]
+    },
+    {
+      "id": "ra-transported",
+      "name": "Transported",
+      "desc": "Aridia: destroy three flying transports",
+      "steps": [
+        "10-revisits-persuader-transported"
+      ]
+    },
+    {
+      "id": "ra-take-aim",
+      "name": "Take Aim",
+      "desc": "Novalis: shoot down a fighter or bomber",
+      "steps": [
+        "10-revisits-persuader-take-aim"
+      ]
+    },
+    {
+      "id": "ra-swing-it",
+      "name": "Swing It",
+      "desc": "Aridia: cross the factory's last six swing targets without landing",
+      "steps": [
+        "03-aridia-swing-it"
+      ]
+    },
+    {
+      "id": "ra-strike-a-pose",
+      "name": "Strike a Pose",
+      "desc": "Kerwan: stand between the legs of Al's Roboshack statue",
+      "steps": [
+        "02-kerwan-strike-a-pose"
+      ]
+    },
+    {
+      "id": "ra-speedy",
+      "name": "Speedy",
+      "desc": "Rilgar: win the hoverboard race within 1:35 for Speedy",
+      "steps": [
+        "05-rilgar-umbris-speedy"
+      ]
+    },
+    {
+      "id": "ra-sniper",
+      "name": "Sniper",
+      "desc": "Orxon: shoot a Screamer through the sniper hole",
+      "steps": [
+        "08-pokitaru-orxon-sniper"
+      ]
+    },
+    {
+      "id": "ra-sneaky",
+      "name": "Sneaky",
+      "desc": "Veldin Orbit: clear every enemy in the Hologuise section",
+      "steps": [
+        "13-dreks-fleet-sneaky",
+        "26-challenge-dreks-fleet-sneaky"
+      ]
+    },
+    {
+      "id": "ra-sitting-ducks",
+      "name": "Sitting Ducks",
+      "desc": "Oltanis Orbit: wreck every cargo ship at the base",
+      "steps": [
+        "11-gemlik-oltanis-sitting-ducks"
+      ]
+    },
+    {
+      "id": "ra-shattered-glass",
+      "name": "Shattered Glass",
+      "desc": "Oltanis: shoot out all the city streetlights",
+      "steps": [
+        "11-gemlik-oltanis-shattered-glass"
+      ]
+    },
+    {
+      "id": "ra-qwarktastic",
+      "name": "Qwarktastic",
+      "desc": "Kerwan: destroy the Qwarkbot statue",
+      "steps": [
+        "10-revisits-persuader-qwarktastic"
+      ]
+    },
+    {
+      "id": "ra-pest-control",
+      "name": "Pest Control",
+      "desc": "Hoven: wipe out the forest anklebiters",
+      "steps": [
+        "09-batalia-hoven-pest-control"
+      ]
+    },
+    {
+      "id": "ra-magician",
+      "name": "Magician",
+      "desc": "Kalebo III: score 4500+ in the hoverboard race",
+      "steps": [
+        "12-quartu-kalebo-magician"
+      ]
+    },
+    {
+      "id": "ra-jumper",
+      "name": "Jumper",
+      "desc": "Batalia: ride the grind rail without taking damage",
+      "steps": [
+        "06-batalia-jumper"
+      ]
+    },
+    {
+      "id": "ra-hey-over-here",
+      "name": "Hey, Over Here",
+      "desc": "Orxon: lure any enemy into a forcefield",
+      "steps": [
+        "08-pokitaru-orxon-hey-over-here"
+      ]
+    },
+    {
+      "id": "ra-heavy-traffic",
+      "name": "Heavy Traffic",
+      "desc": "Kalebo III: ride the long grind rail hitting no mines/cars",
+      "steps": [
+        "12-quartu-kalebo-heavy-traffic"
+      ]
+    },
+    {
+      "id": "ra-gunner",
+      "name": "Gunner",
+      "desc": "Gaspar: down five ships using a turret",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-gunner"
+      ]
+    },
+    {
+      "id": "ra-going-commando",
+      "name": "Going Commando",
+      "desc": "Veldin: wrench ten elite guards on Kyzil Plateau",
+      "steps": [
+        "15-veldin-final-going-commando"
+      ]
+    },
+    {
+      "id": "ra-girl-trouble",
+      "name": "Girl Trouble",
+      "desc": "Nebula G34: defeat the Alien Queen with only the wrench",
+      "steps": [
+        "04-eudora-nebula-g34-queen"
+      ]
+    },
+    {
+      "id": "ra-eat-lead",
+      "name": "Eat Lead",
+      "desc": "Batalia: destroy all tanks using a Sand Mouse",
+      "steps": [
+        "10-revisits-persuader-eat-lead",
+        "23-challenge-batalia-hoven-eat-lead"
+      ]
+    },
+    {
+      "id": "ra-destroyed",
+      "name": "Destroyed",
+      "desc": "Gaspar: blow up every Blarg destroyer",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-destroyers"
+      ]
+    },
+    {
+      "id": "ra-cluck-cluck",
+      "name": "Cluck, Cluck",
+      "desc": "Rilgar: morph a tank into a chicken",
+      "steps": [
+        "14-cleanup-and-bolts-cluck-cluck"
+      ]
+    },
+    {
+      "id": "ra-careful-cruise",
+      "name": "Careful Cruise",
+      "desc": "Veldin Orbit: cross the water section without damage",
+      "steps": [
+        "13-dreks-fleet-careful-cruise"
+      ]
+    },
+    {
+      "id": "ra-buried-treasure",
+      "name": "Buried Treasure",
+      "desc": "Pokitaru: smash every crate out in the ocean",
+      "steps": [
+        "10-revisits-persuader-buried-treasure"
+      ]
+    },
+    {
+      "id": "ra-blimpy",
+      "name": "Blimpy",
+      "desc": "Kerwan: destroy a blimp",
+      "steps": [
+        "10-revisits-persuader-blimpy"
+      ]
+    },
+    {
+      "id": "ra-blast-em",
+      "name": "Blast 'em!",
+      "desc": "Oltanis: shoot down three raiding Blarg ships",
+      "steps": [
+        "11-gemlik-oltanis-blast-em"
+      ]
+    },
+    {
+      "id": "ra-any-ten",
+      "name": "Any Ten",
+      "desc": "Eudora: destroy ten vehicles",
+      "steps": [
+        "04-eudora-nebula-g34-any-ten"
+      ]
+    },
+    {
+      "id": "ra-alien-invasion",
+      "name": "Alien Invasion",
+      "desc": "Pokitaru: Visibomb three Blarg saucers",
+      "steps": [
+        "10-revisits-persuader-alien-invasion"
+      ]
+    },
+    {
+      "id": "ra-accuracy-counts",
+      "name": "Accuracy Counts",
+      "desc": "Batalia: turret down a small fighter",
+      "steps": [
+        "09-batalia-hoven-accuracy-counts"
+      ]
+    },
+    {
+      "id": "ra-truly-skilled",
+      "name": "Truly Skilled",
+      "desc": "Get all 30 skill points and unlock the epilogue",
+      "steps": [
+        "16-challenge-start-goodies"
+      ]
+    },
+    {
+      "id": "ra-bolts-in-between-the-cushions",
+      "name": "Bolts In Between the Cushions",
+      "desc": "Kerwan: break every box in the level at least once",
+      "steps": [
+        "02-kerwan-every-crate"
+      ]
+    },
+    {
+      "id": "ra-flippy-mcflyingflameface",
+      "name": "Flippy McFlyingFlameFace",
+      "desc": "Kerwan: burn six Blarg soldiers in one R1 hold, undamaged",
+      "steps": [
+        "02-kerwan-flippy"
+      ]
+    },
+    {
+      "id": "ra-hidden-swing",
+      "name": "Hidden Swing",
+      "desc": "Kerwan: swing from the stray green target above a building",
+      "steps": [
+        "02-kerwan-hidden-swing"
+      ]
+    },
+    {
+      "id": "ra-wrench-to-axe-combat",
+      "name": "Wrench-To-Axe Combat",
+      "desc": "Eudora: wrench all five red lumberjack bots undamaged, then get Suck Cannon",
+      "steps": [
+        "04-eudora-nebula-g34-mills"
+      ]
+    },
+    {
+      "id": "ra-real-men-can-sving-vithout-silly-toys",
+      "name": "Real Men Can Sving Vithout Silly Toys",
+      "desc": "Kerwan obstacle course in 1:08 or less, no heli/jetpack or deaths",
+      "steps": [
+        "02-kerwan-course-time"
+      ]
+    },
+    {
+      "id": "ra-box-breakquist",
+      "name": "Box Breakquist",
+      "desc": "Rilgar: break 100 different bolt crates in one race session",
+      "steps": [
+        "05-rilgar-umbris-box-breakquist"
+      ]
+    },
+    {
+      "id": "ra-damn-morpheus-what-you-bout-to-do",
+      "name": "Damn Morpheus, What You 'Bout To Do?",
+      "desc": "Nebula G34: chicken the unharmed Alien Queen without taking damage",
+      "steps": [
+        "14-cleanup-and-bolts-damn-morpheus",
+        "19-challenge-nebula-rilgar-morpheus"
+      ]
+    },
+    {
+      "id": "ra-welcome-to-the-ring-of-heroes",
+      "name": "Welcome to the Ring of Heroes!",
+      "desc": "After Umbris, reach Snagglebeast pit entrance within 3:10",
+      "steps": [
+        "05-rilgar-umbris-ring-of-heroes"
+      ]
+    },
+    {
+      "id": "ra-kaboomy-vacuumy",
+      "name": "Kaboomy Vacuumy",
+      "desc": "Kalebo III: clear first bomb test room, three Suck shots, undamaged",
+      "steps": [
+        "12-quartu-kalebo-kaboomy-vacuumy",
+        "25-challenge-oltanis-to-kalebo-kaboomy"
+      ]
+    },
+    {
+      "id": "ra-squash-the-squish",
+      "name": "Squash the Squish",
+      "desc": "Pokitaru: one Thruster-Pack slam hurts four medium/big Amoeboids",
+      "steps": [
+        "10-revisits-persuader-squash-the-squish"
+      ]
+    },
+    {
+      "id": "ra-pop-ya-some-small-ones-fleeing-first",
+      "name": "Pop Ya Some Small Ones Fleeing First",
+      "desc": "Batalia: kill both bolt-dropping thieves before they flee",
+      "steps": [
+        "06-batalia-bolt-thieves"
+      ]
+    },
+    {
+      "id": "ra-alright-wheres-my-damn-tang",
+      "name": "Alright Where's My Damn Tang",
+      "desc": "Oltanis Orbit: kill 30 enemies without attacking or dying",
+      "steps": [
+        "11-gemlik-oltanis-tang",
+        "23-challenge-batalia-hoven-tang"
+      ]
+    },
+    {
+      "id": "ra-the-tighten-titan",
+      "name": "The Tighten Titan",
+      "desc": "Veldin: ship to Giant Clank victory without dying",
+      "steps": [
+        "15-veldin-final-giant-clank"
+      ]
+    },
+    {
+      "id": "ra-protective-little-guy",
+      "name": "Protective Little Guy",
+      "desc": "Oltanis: have the Sand Mouse follow you",
+      "steps": [
+        "11-gemlik-oltanis-mouse-bolt"
+      ]
+    },
+    {
+      "id": "ra-s-m-d-sucking-machine-destruction",
+      "name": "S.M.D. (Sucking Machine Destruction)",
+      "desc": "Hit Drek 30 straight times with Suck Cannon, taking no damage",
+      "steps": [
+        "15-veldin-final-smd"
+      ]
+    },
+    {
+      "id": "ra-pappys-penny-pinching-professionale",
+      "name": "Pappy's Penny Pinching Professionale",
+      "desc": "Unearth 100 bolt deposits with the Metal Detector in one playthrough",
+      "steps": [
+        "14-cleanup-and-bolts-metal-detector"
+      ]
+    },
+    {
+      "id": "ra-hitem-up",
+      "name": "Hit'Em Up",
+      "desc": "One session, first 10 planets: 60 wrench kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-suckem-up",
+      "name": "Suck'Em Up",
+      "desc": "One session, first 10 planets: 60 Suck Cannon kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-pyromancer",
+      "name": "Pyromancer",
+      "desc": "One session, first 10 planets: 60 Pyrocitor kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-shootem-up",
+      "name": "Shoot'Em Up",
+      "desc": "One session, first 10 planets: 60 Blaster kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-blowem-up",
+      "name": "Blow'Em Up",
+      "desc": "One session, first 10 planets: 60 R.Y.N.O. kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-bombard",
+      "name": "Bombard",
+      "desc": "One session, first 10 planets: 60 Bomb Glove kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-devastating",
+      "name": "Devastating",
+      "desc": "One session, first 10 planets: 60 Devastator kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-traps-everywhere",
+      "name": "Traps Everywhere",
+      "desc": "One session, first 10 planets: 60 Mine Glove kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-gloves"
+      ]
+    },
+    {
+      "id": "ra-minions",
+      "name": "Minions",
+      "desc": "One session, first 10 planets: 60 Glove of Doom kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-gloves"
+      ]
+    },
+    {
+      "id": "ra-shocked",
+      "name": "Shocked",
+      "desc": "One session, first 10 planets: 60 Tesla Claw kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-incoming",
+      "name": "Incoming",
+      "desc": "One session, first 10 planets: 60 Visibomb Gun kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-wallopd",
+      "name": "Wallop'd",
+      "desc": "One session, first 10 planets: 60 Walloper kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-get-chickened",
+      "name": "Get Chickened",
+      "desc": "One session, first 10 planets: 60 Morph-O-Ray kills",
+      "steps": [
+        "17-challenge-kerwan-kills-kerwan-kills"
+      ]
+    },
+    {
+      "id": "ra-get-chickened-gold",
+      "name": "Get Chickened [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Morph-O-Ray kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-master-of-disguise-gold",
+      "name": "Master of Disguise [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Decoy Glove kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-gloves"
+      ]
+    },
+    {
+      "id": "ra-shocked-gold",
+      "name": "Shocked [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Tesla Claw kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-minions-gold",
+      "name": "Minions [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Glove of Doom kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-gloves"
+      ]
+    },
+    {
+      "id": "ra-traps-everywhere-gold",
+      "name": "Traps Everywhere [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Mine Glove kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-gloves"
+      ]
+    },
+    {
+      "id": "ra-devastating-gold",
+      "name": "Devastating [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Devastator kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-bombard-gold",
+      "name": "Bombard [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Bomb Glove kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-shootem-up-gold",
+      "name": "Shoot'Em Up [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Blaster kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-pyromancer-gold",
+      "name": "Pyromancer [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Pyrocitor kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-suckem-up-gold",
+      "name": "Suck'Em Up [Gold]",
+      "desc": "One session, first 10 planets: 60 gold Suck Cannon kills",
+      "steps": [
+        "21-challenge-gold-weapons-gold-kills"
+      ]
+    },
+    {
+      "id": "ra-passive-aggressive",
+      "name": "Passive Aggressive",
+      "desc": "One session, first 10 planets: 25 kills with Taunter only",
+      "steps": [
+        "19-challenge-nebula-rilgar-taunter"
+      ]
+    },
+    {
+      "id": "ra-hitem-up-v2",
+      "name": "Hit'Em Up [V2]",
+      "desc": "One session, last 9 planets: 60 wrench kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-suckem-up-v2",
+      "name": "Suck'Em Up [V2]",
+      "desc": "One session, last 9 planets: 60 Suck Cannon kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-pyromancer-v2",
+      "name": "Pyromancer [V2]",
+      "desc": "One session, last 9 planets: 60 Pyrocitor kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-shootem-up-v2",
+      "name": "Shoot'Em Up [V2]",
+      "desc": "One session, last 9 planets: 60 Blaster kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-blowem-up-v2",
+      "name": "Blow'Em Up [V2]",
+      "desc": "One session, last 9 planets: 60 R.Y.N.O. kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-bombard-v2",
+      "name": "Bombard [V2]",
+      "desc": "One session, last 9 planets: 60 Bomb Glove kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-devastating-v2",
+      "name": "Devastating [V2]",
+      "desc": "One session, last 9 planets: 60 Devastator kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-traps-everywhere-v2",
+      "name": "Traps Everywhere [V2]",
+      "desc": "One session, last 9 planets: 60 Mine Glove kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-gloves"
+      ]
+    },
+    {
+      "id": "ra-minions-v2",
+      "name": "Minions [V2]",
+      "desc": "One session, last 9 planets: 60 Glove of Doom kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-gloves"
+      ]
+    },
+    {
+      "id": "ra-shocked-v2",
+      "name": "Shocked [V2]",
+      "desc": "One session, last 9 planets: 60 Tesla Claw kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-incoming-v2",
+      "name": "Incoming [V2]",
+      "desc": "One session, last 9 planets: 60 Visibomb Gun kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-walloped-v2",
+      "name": "Walloped [V2]",
+      "desc": "One session, last 9 planets: 60 Walloper kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-get-chickened-v2",
+      "name": "Get Chickened [V2]",
+      "desc": "One session, last 9 planets: 60 Morph-O-Ray kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-get-chickened-gold-v2",
+      "name": "Get Chickened [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Morph-O-Ray kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-master-of-disguise-gold-v2",
+      "name": "Master of Disguise [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Decoy Glove kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-gloves"
+      ]
+    },
+    {
+      "id": "ra-shocked-gold-v2",
+      "name": "Shocked [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Tesla Claw kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-minions-gold-v2",
+      "name": "Minions [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Glove of Doom kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-gloves"
+      ]
+    },
+    {
+      "id": "ra-traps-everywhere-gold-v2",
+      "name": "Traps Everywhere [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Mine Glove kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-gloves"
+      ]
+    },
+    {
+      "id": "ra-devastating-gold-v2",
+      "name": "Devastating [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Devastator kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-bombard-gold-v2",
+      "name": "Bombard [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Bomb Glove kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-shootem-up-gold-v2",
+      "name": "Shoot'Em Up [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Blaster kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-pyromancer-gold-v2",
+      "name": "Pyromancer [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Pyrocitor kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-suckem-up-gold-v2",
+      "name": "Suck'Em Up [Gold] [V2]",
+      "desc": "One session, last 9 planets: 60 gold Suck Cannon kills",
+      "steps": [
+        "24-challenge-gemlik-arena-arena-kills"
+      ]
+    },
+    {
+      "id": "ra-passive-aggressive-v2",
+      "name": "Passive Aggressive [V2]",
+      "desc": "One session, last 9 planets: 25 kills with Taunter only",
+      "steps": [
+        "22-challenge-orxon-pokitaru-taunter"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "gold-bolt-novalis-1",
+      "group": "Gold bolts",
+      "name": "Novalis gold bolt 1",
+      "steps": [
+        "01-veldin-novalis-waterworks"
+      ]
+    },
+    {
+      "id": "gold-bolt-novalis-2",
+      "group": "Gold bolts",
+      "name": "Novalis gold bolt 2",
+      "steps": [
+        "01-veldin-novalis-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-novalis-3",
+      "group": "Gold bolts",
+      "name": "Novalis gold bolt 3",
+      "steps": [
+        "10-revisits-persuader-novalis-gold-bolt-3"
+      ]
+    },
+    {
+      "id": "gold-bolt-kerwan-1",
+      "group": "Gold bolts",
+      "name": "Kerwan gold bolt 1",
+      "steps": [
+        "02-kerwan-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-kerwan-2",
+      "group": "Gold bolts",
+      "name": "Kerwan gold bolt 2",
+      "steps": [
+        "02-kerwan-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-kerwan-3",
+      "group": "Gold bolts",
+      "name": "Kerwan gold bolt 3",
+      "steps": [
+        "02-kerwan-gold-bolt-3"
+      ]
+    },
+    {
+      "id": "gold-bolt-aridia-1",
+      "group": "Gold bolts",
+      "name": "Aridia gold bolt 1",
+      "steps": [
+        "03-aridia-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-aridia-2",
+      "group": "Gold bolts",
+      "name": "Aridia gold bolt 2",
+      "steps": [
+        "03-aridia-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-aridia-3",
+      "group": "Gold bolts",
+      "name": "Aridia gold bolt 3",
+      "steps": [
+        "03-aridia-gold-bolt-3"
+      ]
+    },
+    {
+      "id": "gold-bolt-aridia-4",
+      "group": "Gold bolts",
+      "name": "Aridia gold bolt 4",
+      "steps": [
+        "10-revisits-persuader-aridia-gold-bolt-4"
+      ]
+    },
+    {
+      "id": "gold-bolt-eudora-1",
+      "group": "Gold bolts",
+      "name": "Eudora gold bolt 1",
+      "steps": [
+        "04-eudora-nebula-g34-eudora-gold-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-nebula-g34-1",
+      "group": "Gold bolts",
+      "name": "Nebula G34 gold bolt 1",
+      "steps": [
+        "04-eudora-nebula-g34-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-nebula-g34-2",
+      "group": "Gold bolts",
+      "name": "Nebula G34 gold bolt 2",
+      "steps": [
+        "10-revisits-persuader-nebula-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-rilgar-1",
+      "group": "Gold bolts",
+      "name": "Rilgar gold bolt 1",
+      "steps": [
+        "05-rilgar-umbris-rilgar-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-rilgar-2",
+      "group": "Gold bolts",
+      "name": "Rilgar gold bolt 2",
+      "steps": [
+        "10-revisits-persuader-rilgar-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-umbris-1",
+      "group": "Gold bolts",
+      "name": "Umbris gold bolt 1",
+      "steps": [
+        "05-rilgar-umbris-umbris-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-umbris-2",
+      "group": "Gold bolts",
+      "name": "Umbris gold bolt 2",
+      "steps": [
+        "05-rilgar-umbris-umbris-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-batalia-1",
+      "group": "Gold bolts",
+      "name": "Batalia gold bolt 1",
+      "steps": [
+        "06-batalia-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-batalia-2",
+      "group": "Gold bolts",
+      "name": "Batalia gold bolt 2",
+      "steps": [
+        "06-batalia-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-gaspar-1",
+      "group": "Gold bolts",
+      "name": "Gaspar gold bolt 1",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-destroyers"
+      ]
+    },
+    {
+      "id": "gold-bolt-gaspar-2",
+      "group": "Gold bolts",
+      "name": "Gaspar gold bolt 2",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-orxon-1",
+      "group": "Gold bolts",
+      "name": "Orxon gold bolt 1",
+      "steps": [
+        "08-pokitaru-orxon-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-orxon-2",
+      "group": "Gold bolts",
+      "name": "Orxon gold bolt 2",
+      "steps": [
+        "10-revisits-persuader-orxon-gold-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-pokitaru-1",
+      "group": "Gold bolts",
+      "name": "Pokitaru gold bolt 1",
+      "steps": [
+        "08-pokitaru-orxon-gold-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-hoven-1",
+      "group": "Gold bolts",
+      "name": "Hoven gold bolt 1",
+      "steps": [
+        "09-batalia-hoven-gold-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-hoven-2",
+      "group": "Gold bolts",
+      "name": "Hoven gold bolt 2",
+      "steps": [
+        "09-batalia-hoven-water-room"
+      ]
+    },
+    {
+      "id": "gold-bolt-gemlik-base-1",
+      "group": "Gold bolts",
+      "name": "Gemlik Base gold bolt 1",
+      "steps": [
+        "11-gemlik-oltanis-gold-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-oltanis-1",
+      "group": "Gold bolts",
+      "name": "Oltanis gold bolt 1",
+      "steps": [
+        "11-gemlik-oltanis-ice-bolts"
+      ]
+    },
+    {
+      "id": "gold-bolt-oltanis-2",
+      "group": "Gold bolts",
+      "name": "Oltanis gold bolt 2",
+      "steps": [
+        "11-gemlik-oltanis-ice-bolts"
+      ]
+    },
+    {
+      "id": "gold-bolt-oltanis-3",
+      "group": "Gold bolts",
+      "name": "Oltanis gold bolt 3",
+      "steps": [
+        "11-gemlik-oltanis-mouse-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-oltanis-4",
+      "group": "Gold bolts",
+      "name": "Oltanis gold bolt 4",
+      "steps": [
+        "11-gemlik-oltanis-swing-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-quartu-1",
+      "group": "Gold bolts",
+      "name": "Quartu gold bolt 1",
+      "steps": [
+        "14-cleanup-and-bolts-vault"
+      ]
+    },
+    {
+      "id": "gold-bolt-quartu-2",
+      "group": "Gold bolts",
+      "name": "Quartu gold bolt 2",
+      "steps": [
+        "12-quartu-kalebo-mom-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-kalebo-iii-1",
+      "group": "Gold bolts",
+      "name": "Kalebo III gold bolt 1",
+      "steps": [
+        "12-quartu-kalebo-rail"
+      ]
+    },
+    {
+      "id": "gold-bolt-kalebo-iii-2",
+      "group": "Gold bolts",
+      "name": "Kalebo III gold bolt 2",
+      "steps": [
+        "12-quartu-kalebo-chicken-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-drek-s-fleet-1",
+      "group": "Gold bolts",
+      "name": "Drek's fleet gold bolt 1",
+      "steps": [
+        "13-dreks-fleet-tanker"
+      ]
+    },
+    {
+      "id": "gold-bolt-drek-s-fleet-2",
+      "group": "Gold bolts",
+      "name": "Drek's fleet gold bolt 2",
+      "steps": [
+        "13-dreks-fleet-laser-bolt"
+      ]
+    },
+    {
+      "id": "gold-bolt-veldin-1",
+      "group": "Gold bolts",
+      "name": "Veldin gold bolt 1",
+      "steps": [
+        "15-veldin-final-bolt-1"
+      ]
+    },
+    {
+      "id": "gold-bolt-veldin-2",
+      "group": "Gold bolts",
+      "name": "Veldin gold bolt 2",
+      "steps": [
+        "15-veldin-final-bolt-2"
+      ]
+    },
+    {
+      "id": "gold-bolt-veldin-3",
+      "group": "Gold bolts",
+      "name": "Veldin gold bolt 3",
+      "steps": [
+        "15-veldin-final-bolt-3"
+      ]
+    },
+    {
+      "id": "skill-point-take-aim",
+      "group": "Skill points",
+      "name": "Take Aim (Novalis)",
+      "steps": [
+        "10-revisits-persuader-take-aim"
+      ]
+    },
+    {
+      "id": "skill-point-swing-it",
+      "group": "Skill points",
+      "name": "Swing It! (Aridia)",
+      "steps": [
+        "03-aridia-swing-it"
+      ]
+    },
+    {
+      "id": "skill-point-transported",
+      "group": "Skill points",
+      "name": "Transported (Aridia)",
+      "steps": [
+        "10-revisits-persuader-transported"
+      ]
+    },
+    {
+      "id": "skill-point-strike-a-pose",
+      "group": "Skill points",
+      "name": "Strike a Pose (Kerwan)",
+      "steps": [
+        "02-kerwan-strike-a-pose"
+      ]
+    },
+    {
+      "id": "skill-point-blimpy",
+      "group": "Skill points",
+      "name": "Blimpy (Kerwan)",
+      "steps": [
+        "10-revisits-persuader-blimpy"
+      ]
+    },
+    {
+      "id": "skill-point-qwarktastic",
+      "group": "Skill points",
+      "name": "Qwarktastic (Kerwan)",
+      "steps": [
+        "10-revisits-persuader-qwarktastic"
+      ]
+    },
+    {
+      "id": "skill-point-any-ten",
+      "group": "Skill points",
+      "name": "Any Ten (Eudora)",
+      "steps": [
+        "04-eudora-nebula-g34-any-ten"
+      ]
+    },
+    {
+      "id": "skill-point-tricky",
+      "group": "Skill points",
+      "name": "Tricky (Rilgar)",
+      "steps": [
+        "05-rilgar-umbris-tricky"
+      ]
+    },
+    {
+      "id": "skill-point-cluck-cluck",
+      "group": "Skill points",
+      "name": "Cluck, Cluck (Rilgar)",
+      "steps": [
+        "14-cleanup-and-bolts-cluck-cluck"
+      ]
+    },
+    {
+      "id": "skill-point-speedy",
+      "group": "Skill points",
+      "name": "Speedy (Rilgar)",
+      "steps": [
+        "05-rilgar-umbris-speedy"
+      ]
+    },
+    {
+      "id": "skill-point-girl-trouble",
+      "group": "Skill points",
+      "name": "Girl Trouble (Nebula G34)",
+      "steps": [
+        "04-eudora-nebula-g34-queen"
+      ]
+    },
+    {
+      "id": "skill-point-jumper",
+      "group": "Skill points",
+      "name": "Jumper (Batalia)",
+      "steps": [
+        "06-batalia-jumper"
+      ]
+    },
+    {
+      "id": "skill-point-accuracy-counts",
+      "group": "Skill points",
+      "name": "Accuracy Counts (Batalia)",
+      "steps": [
+        "09-batalia-hoven-accuracy-counts"
+      ]
+    },
+    {
+      "id": "skill-point-eat-lead",
+      "group": "Skill points",
+      "name": "Eat Lead (Batalia)",
+      "steps": [
+        "10-revisits-persuader-eat-lead",
+        "23-challenge-batalia-hoven-eat-lead"
+      ]
+    },
+    {
+      "id": "skill-point-destroyed",
+      "group": "Skill points",
+      "name": "Destroyed (Gaspar)",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-destroyers"
+      ]
+    },
+    {
+      "id": "skill-point-gunner",
+      "group": "Skill points",
+      "name": "Gunner (Gaspar)",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-gunner"
+      ]
+    },
+    {
+      "id": "skill-point-sniper",
+      "group": "Skill points",
+      "name": "Sniper (Orxon)",
+      "steps": [
+        "08-pokitaru-orxon-sniper"
+      ]
+    },
+    {
+      "id": "skill-point-hey-over-here",
+      "group": "Skill points",
+      "name": "Hey, Over Here! (Orxon)",
+      "steps": [
+        "08-pokitaru-orxon-hey-over-here"
+      ]
+    },
+    {
+      "id": "skill-point-alien-invasion",
+      "group": "Skill points",
+      "name": "Alien Invasion (Pokitaru)",
+      "steps": [
+        "10-revisits-persuader-alien-invasion"
+      ]
+    },
+    {
+      "id": "skill-point-buried-treasure",
+      "group": "Skill points",
+      "name": "Buried Treasure (Pokitaru)",
+      "steps": [
+        "10-revisits-persuader-buried-treasure"
+      ]
+    },
+    {
+      "id": "skill-point-pest-control",
+      "group": "Skill points",
+      "name": "Pest Control (Hoven)",
+      "steps": [
+        "09-batalia-hoven-pest-control"
+      ]
+    },
+    {
+      "id": "skill-point-whirlybirds",
+      "group": "Skill points",
+      "name": "Whirlybirds (Hoven)",
+      "steps": [
+        "09-batalia-hoven-whirlybirds"
+      ]
+    },
+    {
+      "id": "skill-point-sitting-ducks",
+      "group": "Skill points",
+      "name": "Sitting Ducks (Gemlik Base)",
+      "steps": [
+        "11-gemlik-oltanis-sitting-ducks"
+      ]
+    },
+    {
+      "id": "skill-point-shattered-glass",
+      "group": "Skill points",
+      "name": "Shattered Glass (Oltanis)",
+      "steps": [
+        "11-gemlik-oltanis-shattered-glass"
+      ]
+    },
+    {
+      "id": "skill-point-blast-em",
+      "group": "Skill points",
+      "name": "Blast 'Em! (Oltanis)",
+      "steps": [
+        "11-gemlik-oltanis-blast-em"
+      ]
+    },
+    {
+      "id": "skill-point-heavy-traffic",
+      "group": "Skill points",
+      "name": "Heavy Traffic (Kalebo III)",
+      "steps": [
+        "12-quartu-kalebo-heavy-traffic"
+      ]
+    },
+    {
+      "id": "skill-point-magician",
+      "group": "Skill points",
+      "name": "Magician (Kalebo III)",
+      "steps": [
+        "12-quartu-kalebo-magician"
+      ]
+    },
+    {
+      "id": "skill-point-sneaky",
+      "group": "Skill points",
+      "name": "Sneaky (Drek's fleet)",
+      "steps": [
+        "13-dreks-fleet-sneaky",
+        "26-challenge-dreks-fleet-sneaky"
+      ]
+    },
+    {
+      "id": "skill-point-careful-cruise",
+      "group": "Skill points",
+      "name": "Careful Cruise (Drek's fleet)",
+      "steps": [
+        "13-dreks-fleet-careful-cruise"
+      ]
+    },
+    {
+      "id": "skill-point-going-commando",
+      "group": "Skill points",
+      "name": "Going Commando (Veldin)",
+      "steps": [
+        "15-veldin-final-going-commando"
+      ]
+    },
+    {
+      "id": "weapon-bomb-glove",
+      "group": "Weapons",
+      "name": "Bomb Glove",
+      "steps": [
+        "01-veldin-novalis-crash-site"
+      ]
+    },
+    {
+      "id": "weapon-pyrocitor",
+      "group": "Weapons",
+      "name": "Pyrocitor",
+      "steps": [
+        "01-veldin-novalis-pyrocitor"
+      ]
+    },
+    {
+      "id": "weapon-blaster",
+      "group": "Weapons",
+      "name": "Blaster",
+      "steps": [
+        "02-kerwan-blaster"
+      ]
+    },
+    {
+      "id": "weapon-glove-of-doom",
+      "group": "Weapons",
+      "name": "Glove of Doom",
+      "steps": [
+        "10-revisits-persuader-gloves"
+      ]
+    },
+    {
+      "id": "weapon-suck-cannon",
+      "group": "Weapons",
+      "name": "Suck Cannon",
+      "steps": [
+        "04-eudora-nebula-g34-mills"
+      ]
+    },
+    {
+      "id": "weapon-taunter",
+      "group": "Weapons",
+      "name": "Taunter",
+      "steps": [
+        "08-pokitaru-orxon-vendor"
+      ]
+    },
+    {
+      "id": "weapon-mine-glove",
+      "group": "Weapons",
+      "name": "Mine Glove",
+      "steps": [
+        "10-revisits-persuader-gloves"
+      ]
+    },
+    {
+      "id": "weapon-ryno",
+      "group": "Weapons",
+      "name": "R.Y.N.O.",
+      "steps": [
+        "14-cleanup-and-bolts-ryno",
+        "20-challenge-umbris-to-gaspar-ryno"
+      ]
+    },
+    {
+      "id": "weapon-devastator",
+      "group": "Weapons",
+      "name": "Devastator",
+      "steps": [
+        "06-batalia-devastator"
+      ]
+    },
+    {
+      "id": "weapon-walloper",
+      "group": "Weapons",
+      "name": "Walloper",
+      "steps": [
+        "10-revisits-persuader-other-weapons"
+      ]
+    },
+    {
+      "id": "weapon-visibomb-gun",
+      "group": "Weapons",
+      "name": "Visibomb Gun",
+      "steps": [
+        "10-revisits-persuader-visibomb"
+      ]
+    },
+    {
+      "id": "weapon-decoy-glove",
+      "group": "Weapons",
+      "name": "Decoy Glove",
+      "steps": [
+        "10-revisits-persuader-other-weapons"
+      ]
+    },
+    {
+      "id": "weapon-drone-device",
+      "group": "Weapons",
+      "name": "Drone Device",
+      "steps": [
+        "10-revisits-persuader-other-weapons"
+      ]
+    },
+    {
+      "id": "weapon-tesla-claw",
+      "group": "Weapons",
+      "name": "Tesla Claw",
+      "steps": [
+        "14-cleanup-and-bolts-tesla-claw"
+      ]
+    },
+    {
+      "id": "weapon-morph-o-ray",
+      "group": "Weapons",
+      "name": "Morph-o-Ray",
+      "steps": [
+        "11-gemlik-oltanis-morph-o-ray"
+      ]
+    },
+    {
+      "id": "gold-weapon-bomb-glove",
+      "group": "Gold weapons",
+      "name": "Gold Bomb Glove",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-pyrocitor",
+      "group": "Gold weapons",
+      "name": "Gold Pyrocitor",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-blaster",
+      "group": "Gold weapons",
+      "name": "Gold Blaster",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-glove-of-doom",
+      "group": "Gold weapons",
+      "name": "Gold Glove of Doom",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-suck-cannon",
+      "group": "Gold weapons",
+      "name": "Gold Suck Cannon",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-mine-glove",
+      "group": "Gold weapons",
+      "name": "Gold Mine Glove",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-devastator",
+      "group": "Gold weapons",
+      "name": "Gold Devastator",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-decoy-glove",
+      "group": "Gold weapons",
+      "name": "Gold Decoy Glove",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-tesla-claw",
+      "group": "Gold weapons",
+      "name": "Gold Tesla Claw",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gold-weapon-morph-o-ray",
+      "group": "Gold weapons",
+      "name": "Gold Morph-o-Ray",
+      "steps": [
+        "21-challenge-gold-weapons-all-gold"
+      ]
+    },
+    {
+      "id": "gadget-swingshot",
+      "group": "Gadgets",
+      "name": "Swingshot",
+      "steps": [
+        "02-kerwan-swingshot"
+      ]
+    },
+    {
+      "id": "gadget-trespasser",
+      "group": "Gadgets",
+      "name": "Trespasser",
+      "steps": [
+        "03-aridia-trespasser"
+      ]
+    },
+    {
+      "id": "gadget-hydrodisplacer",
+      "group": "Gadgets",
+      "name": "Hydrodisplacer",
+      "steps": [
+        "04-eudora-nebula-g34-hydrodisplacer"
+      ]
+    },
+    {
+      "id": "gadget-metal-detector",
+      "group": "Gadgets",
+      "name": "Metal Detector",
+      "steps": [
+        "09-batalia-hoven-turret-fight"
+      ]
+    },
+    {
+      "id": "gadget-gadgetron-pda",
+      "group": "Gadgets",
+      "name": "Gadgetron PDA",
+      "steps": [
+        "11-gemlik-oltanis-pda"
+      ]
+    },
+    {
+      "id": "gadget-hologuise",
+      "group": "Gadgets",
+      "name": "Hologuise",
+      "steps": [
+        "12-quartu-kalebo-race"
+      ]
+    },
+    {
+      "id": "gadget-heli-pack",
+      "group": "Gadgets",
+      "name": "Heli-Pack",
+      "steps": [
+        "02-kerwan-heli-pack"
+      ]
+    },
+    {
+      "id": "gadget-thruster-pack",
+      "group": "Gadgets",
+      "name": "Thruster-Pack",
+      "steps": [
+        "08-pokitaru-orxon-thruster-pack"
+      ]
+    },
+    {
+      "id": "gadget-hydro-pack",
+      "group": "Gadgets",
+      "name": "Hydro-Pack",
+      "steps": [
+        "09-batalia-hoven-hydro-pack"
+      ]
+    },
+    {
+      "id": "gadget-sonic-summoner",
+      "group": "Gadgets",
+      "name": "Sonic Summoner",
+      "steps": [
+        "10-revisits-persuader-sonic-summoner"
+      ]
+    },
+    {
+      "id": "gadget-pilots-helmet",
+      "group": "Gadgets",
+      "name": "Pilot's Helmet",
+      "steps": [
+        "07-gaspar-orxon-clank-gaspar-pilots-helmet"
+      ]
+    },
+    {
+      "id": "gadget-o2-mask",
+      "group": "Gadgets",
+      "name": "O2 Mask",
+      "steps": [
+        "08-pokitaru-orxon-jet-fight"
+      ]
+    },
+    {
+      "id": "gadget-grind-boots",
+      "group": "Gadgets",
+      "name": "Grind Boots",
+      "steps": [
+        "04-eudora-nebula-g34-grind-boots"
+      ]
+    },
+    {
+      "id": "gadget-magneboots",
+      "group": "Gadgets",
+      "name": "Magneboots",
+      "steps": [
+        "07-gaspar-orxon-clank-orxon-labs"
+      ]
+    },
+    {
+      "id": "item-hoverboard",
+      "group": "Items",
+      "name": "Hoverboard",
+      "steps": [
+        "03-aridia-sharks-finish"
+      ]
+    },
+    {
+      "id": "item-platinum-zoomerator",
+      "group": "Items",
+      "name": "Platinum Zoomerator",
+      "steps": [
+        "05-rilgar-umbris-race"
+      ]
+    },
+    {
+      "id": "item-premium-nanotech",
+      "group": "Items",
+      "name": "Premium Nanotech",
+      "steps": [
+        "08-pokitaru-orxon-premium-nanotech"
+      ]
+    },
+    {
+      "id": "item-ultra-nanotech",
+      "group": "Items",
+      "name": "Ultra Nanotech",
+      "steps": [
+        "14-cleanup-and-bolts-ultra-nanotech"
+      ]
+    },
+    {
+      "id": "item-raritanium",
+      "group": "Items",
+      "name": "Raritanium",
+      "steps": [
+        "09-batalia-hoven-icy-wastes"
+      ]
+    },
+    {
+      "id": "item-persuader",
+      "group": "Items",
+      "name": "Persuader",
+      "steps": [
+        "10-revisits-persuader-persuader"
+      ]
+    },
+    {
+      "id": "item-bolt-grabber",
+      "group": "Items",
+      "name": "Bolt Grabber",
+      "steps": [
+        "12-quartu-kalebo-bolt-grabber"
+      ]
+    },
+    {
+      "id": "item-map-o-matic",
+      "group": "Items",
+      "name": "Map-o-Matic",
+      "steps": [
+        "12-quartu-kalebo-rail"
+      ]
+    },
+    {
+      "id": "item-codebot",
+      "group": "Items",
+      "name": "CodeBot",
+      "steps": [
+        "13-dreks-fleet-tanker"
+      ]
+    },
+    {
+      "id": "goodies-sketchbook",
+      "group": "Goodies",
+      "name": "Sketchbook (15 skill points)",
+      "steps": [
+        "16-challenge-start-goodies"
+      ]
+    },
+    {
+      "id": "goodies-epilogue",
+      "group": "Goodies",
+      "name": "Epilogue (30 skill points)",
+      "steps": [
+        "16-challenge-start-goodies"
+      ]
+    },
+    {
+      "id": "goodies-making-of-video-and-commercials",
+      "group": "Goodies",
+      "name": "Making Of video and Commercials (10 gold weapons)",
+      "steps": [
+        "21-challenge-gold-weapons-making-of"
+      ]
+    }
+  ]
 }

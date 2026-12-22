@@ -86,6 +86,23 @@ RetroArch also answers keyboard keys (F2 saves a state, F4 loads one, R rewinds)
 Done when: in RetroArch, **Settings** → **Input** → **Hotkeys** shows neither a key nor a button for Save State, Load State, the two slot entries and Rewind.
 :::
 
+::::step{#00-setup-achievements kind=prep priority=recommended est=5m verify="RetroArch hashes the patched Redux copy, not the plain ROM, and RetroAchievements appears to list Redux as its own entry with no achievements. retroachievements.org blocks automated reading; relay R07 asks which hashes the set accepts. To be confirmed while playing" verifyWhen="mod:redux"}
+### Sign in to RetroAchievements
+The achievement checklist in this guide follows the RetroAchievements set for this game. Signing in makes RetroArch show a pop-up the moment one unlocks, which is how the boss steps tell you a challenge counted before you save.
+
+1. If you don't have an account yet, create one on the RetroAchievements website first (on your PC or phone).
+2. In RetroArch: **Settings** → **User** → **Accounts** → **RetroAchievements**. Enter your **Username** and **Password** there yourself.
+3. **Settings** → **Achievements**: turn **Achievements** on. Leave **Hardcore Mode** as you like: the guide works either way, and turning it on later restarts the game.
+4. **Main Menu** → **Configuration File** → **Save Current Configuration**.
+5. Load the game. A message at the start says you're signed in and how many achievements the set has.
+
+:::variant{when="mod:redux"}
+RetroAchievements identifies a game by its file, and RetroArch reports the patched copy, not the plain ROM. The patched copy probably gets no achievements at all, so no pop-ups will appear. If loading it says the game has no achievements, play on anyway: tick each challenge step yourself when you've met its rule, and the guide's checklist still counts it.
+:::
+
+Done when: loading the game shows the RetroAchievements sign-in message.
+::::
+
 :::step{#00-setup-reset-button kind=prep priority=required est=3m}
 ### Bind Reset Content to R3
 This game has no button combo of its own for a reset, so this is your only reset: one press, straight back to the title screen.

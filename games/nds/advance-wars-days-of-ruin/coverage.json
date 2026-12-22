@@ -1,4 +1,1685 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "medal-games-1",
+      "name": "Times played: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-games-2",
+      "name": "Times played: 80",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-games-3",
+      "name": "Times played: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-time-1",
+      "name": "Hours played: 10",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-time-2",
+      "name": "Hours played: 30",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-time-3",
+      "name": "Hours played: 50",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-maps-played-1",
+      "name": "Maps played: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-maps-played-2",
+      "name": "Maps played: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-maps-played-3",
+      "name": "Maps played: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-maps-cleared-1",
+      "name": "Maps cleared: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-maps-cleared-2",
+      "name": "Maps cleared: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-maps-cleared-3",
+      "name": "Maps cleared: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-days-1",
+      "name": "Days passed in battle: 500",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-days-2",
+      "name": "Days passed in battle: 1,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-days-3",
+      "name": "Days passed in battle: 5,000",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rank-s-1",
+      "name": "S ranks earned: 10",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rank-s-2",
+      "name": "S ranks earned: 20",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rank-s-3",
+      "name": "S ranks earned: 50",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rank-a-1",
+      "name": "A ranks earned: 10",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rank-a-2",
+      "name": "A ranks earned: 20",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rank-a-3",
+      "name": "A ranks earned: 50",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rank-b-1",
+      "name": "B ranks earned: 10",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rank-b-2",
+      "name": "B ranks earned: 20",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rank-b-3",
+      "name": "B ranks earned: 50",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rank-c-1",
+      "name": "C ranks earned: 10",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rank-c-2",
+      "name": "C ranks earned: 20",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rank-c-3",
+      "name": "C ranks earned: 50",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-hq-1",
+      "name": "Wins by HQ capture: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-hq-2",
+      "name": "Wins by HQ capture: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-hq-3",
+      "name": "Wins by HQ capture: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-annihilation-1",
+      "name": "Wins by destroying every enemy: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-annihilation-2",
+      "name": "Wins by destroying every enemy: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-annihilation-3",
+      "name": "Wins by destroying every enemy: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-funds-1",
+      "name": "Funds spent: 500,000",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-funds-2",
+      "name": "Funds spent: 1,000,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-funds-3",
+      "name": "Funds spent: 5,000,000",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-damage-1",
+      "name": "Value of damage taken: 500,000",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-damage-2",
+      "name": "Value of damage taken: 1,000,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-damage-3",
+      "name": "Value of damage taken: 5,000,000",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-co-power-1",
+      "name": "CO Powers used: 20",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-co-power-2",
+      "name": "CO Powers used: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-co-power-3",
+      "name": "CO Powers used: 100",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-co-board-1",
+      "name": "CO boarded a unit: 20",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-co-board-2",
+      "name": "CO boarded a unit: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-co-board-3",
+      "name": "CO boarded a unit: 100",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-co-retreat-1",
+      "name": "CO retreated: 20",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-co-retreat-2",
+      "name": "CO retreated: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-co-retreat-3",
+      "name": "CO retreated: 100",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-direct-1",
+      "name": "Direct attacks: 1,500",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-direct-2",
+      "name": "Direct attacks: 3,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-direct-3",
+      "name": "Direct attacks: 5,000",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-indirect-1",
+      "name": "Indirect attacks: 500",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-indirect-2",
+      "name": "Indirect attacks: 1,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-indirect-3",
+      "name": "Indirect attacks: 2,500",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-silo-1",
+      "name": "Missile silo strikes: 20",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-silo-2",
+      "name": "Missile silo strikes: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-silo-3",
+      "name": "Missile silo strikes: 100",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-bases-1",
+      "name": "Bases captured: 500",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-bases-2",
+      "name": "Bases captured: 1,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-bases-3",
+      "name": "Bases captured: 2,500",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-construction-1",
+      "name": "Constructions completed: 15",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-construction-2",
+      "name": "Constructions completed: 30",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-construction-3",
+      "name": "Constructions completed: 120",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-resupply-1",
+      "name": "Units resupplied: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-resupply-2",
+      "name": "Units resupplied: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-resupply-3",
+      "name": "Units resupplied: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-join-1",
+      "name": "Units joined: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-join-2",
+      "name": "Units joined: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-join-3",
+      "name": "Units joined: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-load-1",
+      "name": "Units loaded: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-load-2",
+      "name": "Units loaded: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-load-3",
+      "name": "Units loaded: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-drop-1",
+      "name": "Units dropped: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-drop-2",
+      "name": "Units dropped: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-drop-3",
+      "name": "Units dropped: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-delete-1",
+      "name": "Units deleted: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-delete-2",
+      "name": "Units deleted: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-delete-3",
+      "name": "Units deleted: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-surprise-1",
+      "name": "Surprise encounters: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-surprise-2",
+      "name": "Surprise encounters: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-surprise-3",
+      "name": "Surprise encounters: 150",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-flares-1",
+      "name": "Flares launched: 15",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-flares-2",
+      "name": "Flares launched: 30",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-flares-3",
+      "name": "Flares launched: 120",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-dive-1",
+      "name": "Submarines dived: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-dive-2",
+      "name": "Submarines dived: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-dive-3",
+      "name": "Submarines dived: 100",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-surface-1",
+      "name": "Submarines surfaced: 30",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-surface-2",
+      "name": "Submarines surfaced: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-surface-3",
+      "name": "Submarines surfaced: 100",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-actions-1",
+      "name": "Unit actions: 5,000",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-actions-2",
+      "name": "Unit actions: 10,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-actions-3",
+      "name": "Unit actions: 20,000",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-distance-1",
+      "name": "Squares moved: 10,000",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-distance-2",
+      "name": "Squares moved: 20,000",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-distance-3",
+      "name": "Squares moved: 50,000",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-wfc-1",
+      "name": "Nintendo WFC battles: 10",
+      "desc": "History goal 1 of 3.",
+      "excluded": "Needs Nintendo Wi-Fi Connection, which is excluded from this guide (owner, 2026-12-21)"
+    },
+    {
+      "id": "medal-wfc-2",
+      "name": "Nintendo WFC battles: 30",
+      "desc": "History goal 2 of 3.",
+      "excluded": "Needs Nintendo Wi-Fi Connection, which is excluded from this guide (owner, 2026-12-21)"
+    },
+    {
+      "id": "medal-wfc-3",
+      "name": "Nintendo WFC battles: 50",
+      "desc": "History goal 3 of 3.",
+      "excluded": "Needs Nintendo Wi-Fi Connection, which is excluded from this guide (owner, 2026-12-21)"
+    },
+    {
+      "id": "medal-multiplayer-1",
+      "name": "Multiplayer battles: 10",
+      "desc": "History goal 1 of 3.",
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+    },
+    {
+      "id": "medal-multiplayer-2",
+      "name": "Multiplayer battles: 30",
+      "desc": "History goal 2 of 3.",
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+    },
+    {
+      "id": "medal-multiplayer-3",
+      "name": "Multiplayer battles: 50",
+      "desc": "History goal 3 of 3.",
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+    },
+    {
+      "id": "medal-trade-1",
+      "name": "Maps traded: 10",
+      "desc": "History goal 1 of 3.",
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+    },
+    {
+      "id": "medal-trade-2",
+      "name": "Maps traded: 30",
+      "desc": "History goal 2 of 3.",
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+    },
+    {
+      "id": "medal-trade-3",
+      "name": "Maps traded: 50",
+      "desc": "History goal 3 of 3.",
+      "excluded": "Needs a second DS and game card, which the emulator setup cannot provide (proposed at the research gate)"
+    },
+    {
+      "id": "medal-talon-gun-1",
+      "name": "Talon Gun destroyed: 1",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-talon-gun-2",
+      "name": "Talon Gun destroyed: 5",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-talon-gun-3",
+      "name": "Talon Gun destroyed: 15",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-nest-1",
+      "name": "The Nest destroyed: 1",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-nest-2",
+      "name": "The Nest destroyed: 3",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-nest-3",
+      "name": "The Nest destroyed: 10",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-meteors-1",
+      "name": "Meteor fragments destroyed: 20",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-meteors-2",
+      "name": "Meteor fragments destroyed: 50",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-meteors-3",
+      "name": "Meteor fragments destroyed: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-infantry-built-1",
+      "name": "Infantry: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-infantry-built-2",
+      "name": "Infantry: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-infantry-built-3",
+      "name": "Infantry: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-infantry-defeated-1",
+      "name": "Infantry: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-infantry-defeated-2",
+      "name": "Infantry: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-infantry-defeated-3",
+      "name": "Infantry: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-mech-built-1",
+      "name": "Mech: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-mech-built-2",
+      "name": "Mech: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-mech-built-3",
+      "name": "Mech: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-mech-defeated-1",
+      "name": "Mech: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-mech-defeated-2",
+      "name": "Mech: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-mech-defeated-3",
+      "name": "Mech: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-bike-built-1",
+      "name": "Bike: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-bike-built-2",
+      "name": "Bike: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-bike-built-3",
+      "name": "Bike: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-bike-defeated-1",
+      "name": "Bike: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-bike-defeated-2",
+      "name": "Bike: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-bike-defeated-3",
+      "name": "Bike: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-recon-built-1",
+      "name": "Recon: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-recon-built-2",
+      "name": "Recon: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-recon-built-3",
+      "name": "Recon: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-recon-defeated-1",
+      "name": "Recon: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-recon-defeated-2",
+      "name": "Recon: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-recon-defeated-3",
+      "name": "Recon: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-flare-built-1",
+      "name": "Flare: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-flare-built-2",
+      "name": "Flare: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-flare-built-3",
+      "name": "Flare: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-flare-defeated-1",
+      "name": "Flare: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-flare-defeated-2",
+      "name": "Flare: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-flare-defeated-3",
+      "name": "Flare: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-anti-air-built-1",
+      "name": "Anti-Air: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-anti-air-built-2",
+      "name": "Anti-Air: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-anti-air-built-3",
+      "name": "Anti-Air: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-anti-air-defeated-1",
+      "name": "Anti-Air: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-anti-air-defeated-2",
+      "name": "Anti-Air: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-anti-air-defeated-3",
+      "name": "Anti-Air: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-tank-built-1",
+      "name": "Tank: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-tank-built-2",
+      "name": "Tank: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-tank-built-3",
+      "name": "Tank: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-tank-defeated-1",
+      "name": "Tank: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-tank-defeated-2",
+      "name": "Tank: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-tank-defeated-3",
+      "name": "Tank: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-medium-tank-built-1",
+      "name": "Medium Tank: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-medium-tank-built-2",
+      "name": "Medium Tank: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-medium-tank-built-3",
+      "name": "Medium Tank: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-medium-tank-defeated-1",
+      "name": "Medium Tank: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-medium-tank-defeated-2",
+      "name": "Medium Tank: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-medium-tank-defeated-3",
+      "name": "Medium Tank: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-war-tank-built-1",
+      "name": "War Tank: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-war-tank-built-2",
+      "name": "War Tank: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-war-tank-built-3",
+      "name": "War Tank: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-war-tank-defeated-1",
+      "name": "War Tank: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-war-tank-defeated-2",
+      "name": "War Tank: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-war-tank-defeated-3",
+      "name": "War Tank: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-artillery-built-1",
+      "name": "Artillery: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-artillery-built-2",
+      "name": "Artillery: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-artillery-built-3",
+      "name": "Artillery: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-artillery-defeated-1",
+      "name": "Artillery: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-artillery-defeated-2",
+      "name": "Artillery: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-artillery-defeated-3",
+      "name": "Artillery: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rockets-built-1",
+      "name": "Rockets: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rockets-built-2",
+      "name": "Rockets: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rockets-built-3",
+      "name": "Rockets: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rockets-defeated-1",
+      "name": "Rockets: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rockets-defeated-2",
+      "name": "Rockets: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rockets-defeated-3",
+      "name": "Rockets: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-missiles-built-1",
+      "name": "Missiles: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-missiles-built-2",
+      "name": "Missiles: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-missiles-built-3",
+      "name": "Missiles: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-missiles-defeated-1",
+      "name": "Missiles: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-missiles-defeated-2",
+      "name": "Missiles: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-missiles-defeated-3",
+      "name": "Missiles: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rig-built-1",
+      "name": "Rig: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rig-built-2",
+      "name": "Rig: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rig-built-3",
+      "name": "Rig: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-rig-defeated-1",
+      "name": "Rig: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-rig-defeated-2",
+      "name": "Rig: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-rig-defeated-3",
+      "name": "Rig: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-fighter-built-1",
+      "name": "Fighter: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-fighter-built-2",
+      "name": "Fighter: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-fighter-built-3",
+      "name": "Fighter: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-fighter-defeated-1",
+      "name": "Fighter: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-fighter-defeated-2",
+      "name": "Fighter: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-fighter-defeated-3",
+      "name": "Fighter: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-bomber-built-1",
+      "name": "Bomber: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-bomber-built-2",
+      "name": "Bomber: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-bomber-built-3",
+      "name": "Bomber: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-bomber-defeated-1",
+      "name": "Bomber: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-bomber-defeated-2",
+      "name": "Bomber: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-bomber-defeated-3",
+      "name": "Bomber: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-duster-built-1",
+      "name": "Duster: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-duster-built-2",
+      "name": "Duster: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-duster-built-3",
+      "name": "Duster: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-duster-defeated-1",
+      "name": "Duster: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-duster-defeated-2",
+      "name": "Duster: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-duster-defeated-3",
+      "name": "Duster: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-seaplane-built-1",
+      "name": "Seaplane: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-seaplane-built-2",
+      "name": "Seaplane: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-seaplane-built-3",
+      "name": "Seaplane: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-seaplane-defeated-1",
+      "name": "Seaplane: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-seaplane-defeated-2",
+      "name": "Seaplane: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-seaplane-defeated-3",
+      "name": "Seaplane: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-b-copter-built-1",
+      "name": "B Copter: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-b-copter-built-2",
+      "name": "B Copter: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-b-copter-built-3",
+      "name": "B Copter: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-b-copter-defeated-1",
+      "name": "B Copter: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-b-copter-defeated-2",
+      "name": "B Copter: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-b-copter-defeated-3",
+      "name": "B Copter: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-t-copter-built-1",
+      "name": "T Copter: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-t-copter-built-2",
+      "name": "T Copter: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-t-copter-built-3",
+      "name": "T Copter: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-t-copter-defeated-1",
+      "name": "T Copter: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-t-copter-defeated-2",
+      "name": "T Copter: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-t-copter-defeated-3",
+      "name": "T Copter: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-battleship-built-1",
+      "name": "Battleship: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-battleship-built-2",
+      "name": "Battleship: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-battleship-built-3",
+      "name": "Battleship: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-battleship-defeated-1",
+      "name": "Battleship: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-battleship-defeated-2",
+      "name": "Battleship: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-battleship-defeated-3",
+      "name": "Battleship: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-carrier-built-1",
+      "name": "Carrier: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-carrier-built-2",
+      "name": "Carrier: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-carrier-built-3",
+      "name": "Carrier: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-carrier-defeated-1",
+      "name": "Carrier: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-carrier-defeated-2",
+      "name": "Carrier: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-carrier-defeated-3",
+      "name": "Carrier: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-submarine-built-1",
+      "name": "Submarine: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-submarine-built-2",
+      "name": "Submarine: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-submarine-built-3",
+      "name": "Submarine: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-submarine-defeated-1",
+      "name": "Submarine: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-submarine-defeated-2",
+      "name": "Submarine: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-submarine-defeated-3",
+      "name": "Submarine: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-cruiser-built-1",
+      "name": "Cruiser: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-cruiser-built-2",
+      "name": "Cruiser: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-cruiser-built-3",
+      "name": "Cruiser: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-cruiser-defeated-1",
+      "name": "Cruiser: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-cruiser-defeated-2",
+      "name": "Cruiser: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-cruiser-defeated-3",
+      "name": "Cruiser: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-lander-built-1",
+      "name": "Lander: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-lander-built-2",
+      "name": "Lander: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-lander-built-3",
+      "name": "Lander: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-lander-defeated-1",
+      "name": "Lander: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-lander-defeated-2",
+      "name": "Lander: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-lander-defeated-3",
+      "name": "Lander: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-gunboat-built-1",
+      "name": "Gunboat: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-gunboat-built-2",
+      "name": "Gunboat: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-gunboat-built-3",
+      "name": "Gunboat: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-gunboat-defeated-1",
+      "name": "Gunboat: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-gunboat-defeated-2",
+      "name": "Gunboat: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-gunboat-defeated-3",
+      "name": "Gunboat: defeated: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-anti-tank-built-1",
+      "name": "Anti-Tank: produced: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-anti-tank-built-2",
+      "name": "Anti-Tank: produced: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-anti-tank-built-3",
+      "name": "Anti-Tank: produced: 200",
+      "desc": "History goal 3 of 3."
+    },
+    {
+      "id": "medal-anti-tank-defeated-1",
+      "name": "Anti-Tank: defeated: 50",
+      "desc": "History goal 1 of 3."
+    },
+    {
+      "id": "medal-anti-tank-defeated-2",
+      "name": "Anti-Tank: defeated: 100",
+      "desc": "History goal 2 of 3."
+    },
+    {
+      "id": "medal-anti-tank-defeated-3",
+      "name": "Anti-Tank: defeated: 200",
+      "desc": "History goal 3 of 3."
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "s-rank-c1",
+      "name": "S rank: Days of Ruin",
+      "desc": "Chapter 1"
+    },
+    {
+      "id": "s-rank-c2",
+      "name": "S rank: A Single Life",
+      "desc": "Chapter 2"
+    },
+    {
+      "id": "s-rank-c3",
+      "name": "S rank: Freehaven",
+      "desc": "Chapter 3"
+    },
+    {
+      "id": "s-rank-c4",
+      "name": "S rank: Moving On",
+      "desc": "Chapter 4"
+    },
+    {
+      "id": "s-rank-c5",
+      "name": "S rank: New Allies",
+      "desc": "Chapter 5"
+    },
+    {
+      "id": "s-rank-c6",
+      "name": "S rank: Fear Experiment",
+      "desc": "Chapter 6"
+    },
+    {
+      "id": "s-rank-c7",
+      "name": "S rank: A Kind of Home",
+      "desc": "Chapter 7"
+    },
+    {
+      "id": "s-rank-c8",
+      "name": "S rank: A New Threat",
+      "desc": "Chapter 8"
+    },
+    {
+      "id": "s-rank-c9",
+      "name": "S rank: The Beast",
+      "desc": "Chapter 9"
+    },
+    {
+      "id": "s-rank-c10",
+      "name": "S rank: Almost Home",
+      "desc": "Chapter 10"
+    },
+    {
+      "id": "s-rank-c11",
+      "name": "S rank: A Storm Brews",
+      "desc": "Chapter 11"
+    },
+    {
+      "id": "s-rank-c12",
+      "name": "S rank: History of Hate",
+      "desc": "Chapter 12"
+    },
+    {
+      "id": "s-rank-c13",
+      "name": "S rank: Greyfield Strikes",
+      "desc": "Chapter 13"
+    },
+    {
+      "id": "s-rank-c14",
+      "name": "S rank: A Hero's Farewell",
+      "desc": "Chapter 14"
+    },
+    {
+      "id": "s-rank-c15",
+      "name": "S rank: Icy Retreat",
+      "desc": "Chapter 15"
+    },
+    {
+      "id": "s-rank-c16",
+      "name": "S rank: Hope Rising",
+      "desc": "Chapter 16"
+    },
+    {
+      "id": "s-rank-c17",
+      "name": "S rank: The Creeper",
+      "desc": "Chapter 17"
+    },
+    {
+      "id": "s-rank-c18",
+      "name": "S rank: Panic in the Ranks",
+      "desc": "Chapter 18"
+    },
+    {
+      "id": "s-rank-c19",
+      "name": "S rank: Salvation",
+      "desc": "Chapter 19"
+    },
+    {
+      "id": "s-rank-c20",
+      "name": "S rank: Waylon Flies Again",
+      "desc": "Chapter 20"
+    },
+    {
+      "id": "s-rank-c21",
+      "name": "S rank: Lin's Gambit",
+      "desc": "Chapter 21"
+    },
+    {
+      "id": "s-rank-c22",
+      "name": "S rank: The Great Owl",
+      "desc": "Chapter 22"
+    },
+    {
+      "id": "s-rank-c23",
+      "name": "S rank: Sacrificial Lamb",
+      "desc": "Chapter 23"
+    },
+    {
+      "id": "s-rank-c24",
+      "name": "S rank: Crash Landing",
+      "desc": "Chapter 24"
+    },
+    {
+      "id": "s-rank-c25",
+      "name": "S rank: Lab Rats",
+      "desc": "Chapter 25"
+    },
+    {
+      "id": "s-rank-c26",
+      "name": "S rank: Sunrise",
+      "desc": "Chapter 26"
+    },
+    {
+      "id": "s-rank-t1",
+      "name": "S rank: Extreme Edge",
+      "desc": "Trial Map 1"
+    },
+    {
+      "id": "s-rank-t2",
+      "name": "S rank: Shade Coast",
+      "desc": "Trial Map 2"
+    },
+    {
+      "id": "s-rank-t3",
+      "name": "S rank: Feline Basin",
+      "desc": "Trial Map 3"
+    },
+    {
+      "id": "s-rank-t4",
+      "name": "S rank: Metro Island",
+      "desc": "Trial Map 4"
+    },
+    {
+      "id": "s-rank-t5",
+      "name": "S rank: Eerie Lake",
+      "desc": "Trial Map 5"
+    },
+    {
+      "id": "s-rank-t6",
+      "name": "S rank: Clear Island",
+      "desc": "Trial Map 6"
+    },
+    {
+      "id": "s-rank-t7",
+      "name": "S rank: Tatter River",
+      "desc": "Trial Map 7"
+    },
+    {
+      "id": "s-rank-t8",
+      "name": "S rank: D-Island",
+      "desc": "Trial Map 8"
+    },
+    {
+      "id": "s-rank-t9",
+      "name": "S rank: Hourglass",
+      "desc": "Trial Map 9"
+    },
+    {
+      "id": "s-rank-t10",
+      "name": "S rank: Blade Isles",
+      "desc": "Trial Map 10"
+    },
+    {
+      "id": "s-rank-t11",
+      "name": "S rank: Star Islands",
+      "desc": "Trial Map 11"
+    },
+    {
+      "id": "s-rank-t12",
+      "name": "S rank: Intricate Map",
+      "desc": "Trial Map 12"
+    },
+    {
+      "id": "s-rank-t13",
+      "name": "S rank: V for Victory!",
+      "desc": "Trial Map 13"
+    },
+    {
+      "id": "s-rank-t14",
+      "name": "S rank: Fragment Isles",
+      "desc": "Trial Map 14"
+    },
+    {
+      "id": "s-rank-t15",
+      "name": "S rank: Jay Islands",
+      "desc": "Trial Map 15"
+    },
+    {
+      "id": "s-rank-t16",
+      "name": "S rank: Pentagram",
+      "desc": "Trial Map 16"
+    },
+    {
+      "id": "s-rank-t17",
+      "name": "S rank: Coast Assault",
+      "desc": "Trial Map 17"
+    },
+    {
+      "id": "s-rank-t18",
+      "name": "S rank: Cat Island",
+      "desc": "Trial Map 18"
+    },
+    {
+      "id": "s-rank-t19",
+      "name": "S rank: Ground Clash",
+      "desc": "Trial Map 19"
+    },
+    {
+      "id": "s-rank-t20",
+      "name": "S rank: Slime Cove",
+      "desc": "Trial Map 20"
+    },
+    {
+      "id": "s-rank-t21",
+      "name": "S rank: Duo Falls",
+      "desc": "Trial Map 21"
+    },
+    {
+      "id": "s-rank-t22",
+      "name": "S rank: Peril Maze",
+      "desc": "Trial Map 22"
+    },
+    {
+      "id": "s-rank-t23",
+      "name": "S rank: Metro Map",
+      "desc": "Trial Map 23"
+    },
+    {
+      "id": "s-rank-t24",
+      "name": "S rank: Wedding Ring",
+      "desc": "Trial Map 24"
+    },
+    {
+      "id": "s-rank-t25",
+      "name": "S rank: Land's End",
+      "desc": "Trial Map 25"
+    },
+    {
+      "id": "s-rank-t26",
+      "name": "S rank: Bounty River",
+      "desc": "Trial Map 26"
+    },
+    {
+      "id": "s-rank-t27",
+      "name": "S rank: Time Map",
+      "desc": "Trial Map 27"
+    },
+    {
+      "id": "s-rank-t28",
+      "name": "S rank: Plasma Bubble",
+      "desc": "Trial Map 28"
+    },
+    {
+      "id": "s-rank-t29",
+      "name": "S rank: Triangle Lake",
+      "desc": "Trial Map 29"
+    },
+    {
+      "id": "s-rank-t30",
+      "name": "S rank: Destiny Ocean",
+      "desc": "Trial Map 30"
+    },
+    {
+      "id": "s-rank-t31",
+      "name": "S rank: Comb Map",
+      "desc": "Trial Map 31"
+    },
+    {
+      "id": "s-rank-t32",
+      "name": "S rank: Resistance",
+      "desc": "Trial Map 32"
+    },
+    {
+      "id": "s-rank-t33",
+      "name": "S rank: Missile",
+      "desc": "Trial Map 33"
+    },
+    {
+      "id": "s-rank-t34",
+      "name": "S rank: Web River",
+      "desc": "Trial Map 34"
+    },
+    {
+      "id": "s-rank-t35",
+      "name": "S rank: Center River",
+      "desc": "Trial Map 35"
+    },
+    {
+      "id": "s-rank-t36",
+      "name": "S rank: Mountain Pass",
+      "desc": "Trial Map 36"
+    },
+    {
+      "id": "s-rank-t37",
+      "name": "S rank: Fire & Water",
+      "desc": "Trial Map 37"
+    },
+    {
+      "id": "s-rank-t38",
+      "name": "S rank: Whirl Peaks",
+      "desc": "Trial Map 38"
+    }
+  ]
 }

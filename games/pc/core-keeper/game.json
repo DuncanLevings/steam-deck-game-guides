@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "id": "core-keeper",
+  "title": "Core Keeper",
+  "series": "core-keeper",
+  "platform": "pc",
+  "edition": "Steam, patch 1.3.1.3",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam",
+    "compat": "unknown",
+    "notes": "Native Linux or Proton to be decided in setup research.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard world, Standard character",
+    "notes": "World difficulty is fixed when the world is created."
+  },
+  "theme": {
+    "family": "core-keeper"
+  },
+  "cover": "media/cover.jpg",
+  "mods": [
+    {
+      "id": "corelib",
+      "name": "CoreLib",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673516180",
+      "summary": "Library that other mods need.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "mod-options",
+      "name": "Mod Options",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3813531202",
+      "summary": "Adds a menu for changing mod settings in the game.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "corelib"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "mod-settings-menu",
+      "name": "Mod Settings Menu",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791299348",
+      "summary": "Library: settings page needed by Complete Tools.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "crafting-pool-extender",
+      "name": "Simple Crafting Pool Extender",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791300442",
+      "summary": "Library: extra workbench windows needed by Complete Tools.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "apostles-of-ambition",
+      "name": "Apostles of Ambition",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3751395692",
+      "summary": "Adds armour sets, weapons, enemies, a boss and a story after the final boss.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "scenes-plus",
+      "name": "Scenes+",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3674611810",
+      "summary": "Adds over 100 new places to find. They appear only in areas not yet generated.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "cakes-prehistoric",
+      "name": "Cake's prehistoric mod pack",
+      "url": "https://mod.io/g/corekeeper/m/cakes-prehistoric-mod-pack",
+      "summary": "Adds 3 bosses, enemies, weapons, armour sets, a pet and a flying mount.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "pet-tree",
+      "name": "Pet Tree",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852062462",
+      "summary": "Adds a skill tree for every pet, and 6 new pets.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "complete-tools",
+      "name": "Complete Tools",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817025055",
+      "summary": "Adds the tool tiers the game leaves out.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "corelib",
+        "mod-settings-menu",
+        "crafting-pool-extender"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "minibalance",
+      "name": "MiniBalance",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805799145",
+      "summary": "Strengthens slow weapons and weak accessories, and changes food effects.",
+      "changes": [
+        "rebalance"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "smartloot",
+      "name": "SmartLoot",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805807153",
+      "summary": "Changes what some enemies, chests and dig spots drop.",
+      "changes": [
+        "rebalance"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "experience-tweaks",
+      "name": "Experience Tweaks",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805795491",
+      "summary": "Slower mining tools give more Mining experience.",
+      "changes": [
+        "rebalance"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "enemy-health-bars",
+      "name": "Enemy Health Bars",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673984878",
+      "summary": "Shows health bars on creatures.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "item-browser",
+      "name": "Item Browser",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673289586",
+      "summary": "Looks up where items come from and what they make.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "item-checklist",
+      "name": "Item Checklist",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3791386188",
+      "summary": "Tracks which items and pets you have found.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "more-map-reveal",
+      "name": "More Map Reveal",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805804148",
+      "summary": "Reveals more of the map as you walk.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "more-labels",
+      "name": "More Labels",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673988006",
+      "summary": "Lets you label more kinds of storage.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "simple-tile-grid",
+      "name": "SimpleTileGrid",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3751801931",
+      "summary": "Shows tile and enemy spawn borders.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "placementplus",
+      "name": "PlacementPlus",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3673534326",
+      "summary": "Places blocks and seeds in lines and squares.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "corelib"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "door-keeper",
+      "name": "Door Keeper",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850340728",
+      "summary": "Opens and closes doors as you walk through.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "instant-portal-charge",
+      "name": "InstantPortalCharge",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805926584",
+      "summary": "Portals work as soon as you place them.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "movable-spawners",
+      "name": "MovableSpawners",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3724870429",
+      "summary": "Lets you move a boss's summoning area after beating it.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "corelib"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "storageplus",
+      "name": "StoragePlus",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3684426535",
+      "summary": "Links chests into one searchable network.",
+      "changes": [
+        "qol",
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "corelib"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "extended-chest-range",
+      "name": "Extended Chest Range & Quick Stack",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3810081865",
+      "summary": "Crafts from, and stacks into, chests much further away.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "expanded-chest-ui",
+      "name": "Expanded Chest UI",
+      "url": "https://mod.io/g/corekeeper/m/expanded-chest-ui",
+      "summary": "Adds store-all, take-all and controller shortcuts to chests.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "auto-stack",
+      "name": "Auto Stack and Pick Up",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3809383722",
+      "summary": "Merges dropped items into stacks.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "auto-farmer-npc",
+      "name": "Auto Farmer NPC",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823514944",
+      "summary": "Adds a station with a farmer that plants and harvests.",
+      "changes": [
+        "qol",
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "auto-reel",
+      "name": "Auto Reel",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849423384",
+      "summary": "Reels in fish and recasts for you.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "characters": {},
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

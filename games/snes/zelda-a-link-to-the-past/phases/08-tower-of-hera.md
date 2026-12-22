@@ -6,11 +6,99 @@ summary: "Climb the Tower of Hera for the Moon Pearl and beat its boss fast with
 est: 45m
 ---
 
-The boss's speed achievement needs the first sword and no hammer, which is only possible now. Save before the boss and reset (R3) on a failed attempt.
+The boss's speed achievement needs the first sword and no hammer, so it can only be won now. Save before the boss and reset (R3) on a failed attempt.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Crystal switches, map and the basement big key — `08-tower-of-hera-lower-floors` · collect / required · — · 1 small key (DA-040); light four torches
-- Take the Moon Pearl and the compass — `08-tower-of-hera-moon-pearl` · collect / required · eq-moon-pearl, heras-treasure, chests-tower-of-hera · all 4 chests; flying tiles are a spare chance at the tile achievement
-- Save before the boss — `08-tower-of-hera-boss-save` · info / required · —
-- Defeat Moldorm within 20 seconds, no damage — `08-tower-of-hera-boss` · boss / required · gone-in-20-seconds, bested-moldorm, boss-moldorm, hc-tower-of-hera, pendant-of-wisdom, pend-pendant-of-wisdom · missable (MI-014): Fighter's Sword only now; 12 HP, 6 slashes (DA-005, 041); boots dash; falling resets him; on fail reset R3 and reload
--->
+::area[Tower of Hera]{ends="the pendant takes you outside"}
+
+:::step{#08-tower-of-hera-lower-floors kind=collect priority=required est=12m learn="hb:10-dungeons#switches-blocks-and-puzzles,hb:10-dungeons#keys-and-big-keys" at="Entrance floor and the floor below"}
+### Take the map, the key and the Big Key
+**Crystal switches** in this tower swap which coloured blocks are raised: hit one with the sword or the Boomerang and the blue blocks drop while the orange ones rise, or the other way round.
+
+1. From Spectacle Rock, jump off its north edge, walk right (east) and enter the tower. You start on its second floor.
+2. Hit the crystal switch at the entrance to drop the blue blocks, then take the stairs down on the left. In the room below, a **small key** sits inside a ring of orange blocks. Throw the **Boomerang** over the blocks to fetch it, or hit the room's crystal switch and fight the two skeletons and the small worm it frees.
+3. Back upstairs, stand just north of the lowered blue blocks by the entrance and hit the crystal switch with the Boomerang. The orange blocks drop. Walk north and open the **chest**: the **Map**.
+4. Unlock the door at the top left (north-west) with the key and take the stairs down.
+5. **Flying tiles:** the floor tiles lift and fly at you one by one. Slash them as they come, or wait in the doorway until they stop.
+   - If **Masonry Maneuver** didn't unlock in the Desert Palace, this room counts too: step fully into the room and break or dodge every tile without being hit. Hiding in the doorway doesn't count.
+6. Hit the crystal switch to drop the blue fence and go right (east). Hit the switch there to drop the orange blocks, then go down (south).
+7. Light all four torches with the **Lamp**, quickly, one after another. A chest appears: the **Big Key**.
+8. Use the **Magic Mirror**: inside a dungeon it takes you straight back to the entrance.
+
+Done when: you're back at the entrance with the Map and the Big Key.
+:::
+
+:::step{#08-tower-of-hera-moon-pearl kind=collect priority=required est=12m achievement="heras-treasure" collects="eq-moon-pearl,chests-tower-of-hera" learn="hb:09-light-and-dark-world#the-moon-pearl" at="Floors 3 to 5"}
+### Take the compass and the Moon Pearl
+**Star tiles** on these floors move the holes when you step on them. A hole drops you to the floor below; walk back up and try again.
+
+1. Take the stairs in the south-east corner of the entrance floor. The Big Key opens any door with a big lock from here up.
+2. **Floor 3:** the rubbery beetles bounce you backwards when you hit them, so fight with a wall behind you, not a hole. Beat the three in the first room and the door on the left opens. Set the room's crystal switch to **orange** before you leave it.
+3. In the next rooms, step on star tiles until no hole sits in front of a lowered block, then walk over it. Take the stairs up on the right side.
+4. **Floor 4:** follow the right side down to the middle of the room and open the small **chest**: the **Compass**. A big chest sits on a platform you can't reach from here. Take the stairs in the north-west corner up.
+5. **Floor 5:** step on the star tile on the left side of the room. A new hole appears in the middle of the room, north of the bumper. Walk round to its north side and drop in.
+6. You land on the platform on floor 4. Open the **big chest**: the **Moon Pearl**. From now on you keep your own shape in the dark world.
+7. Walk off the platform and back to the north-west stairs, up to floor 5.
+
+Done when: you have the Moon Pearl and all four of the tower's chests are open.
+:::
+
+:::step{#08-tower-of-hera-boss-save kind=prep priority=required est=6m learn="hb:11-bosses-and-challenges#retrying-a-challenge,hb:10-dungeons#saving-inside-a-dungeon" at="Floor 5, before the stairs up"}
+### Fill up and save before the boss
+1. **Optional fairies:** the northernmost of the holes in the north-west corner drops you down several floors into a small fairy pool. Catch fairies with the **Bug-Catching Net** into any empty bottle, then take the warp tile back up to floor 5.
+2. On the east side of floor 5, a group of pots sits inside lowered orange blocks. Each holds a heart. Break them until your hearts are full.
+3. Press **Select** → **Save and Quit**, and load the file. You start at the tower's entrance.
+4. Walk back up to floor 5 the way you came (south-east stairs, then floors 3 and 4). Set crystal switches and star tiles again where they block you.
+5. The stairs to the boss are in the north-east corner of floor 5. Don't take them until you've read the next step.
+
+Done when: the file is saved and you're at the north-east stairs on floor 5 with full hearts.
+:::
+
+::::step{#08-tower-of-hera-boss kind=boss priority=required est=10m achievement="gone-in-20-seconds" collects="boss-moldorm" missable="The boss fights once per file. The 20-second achievement needs the Fighter's Sword and no Hammer, so this is its only chance" verify="Whether a fall off the arena counts as being harmed, and whether the no-damage achievement forgets a hit after you leave the room, is unchecked; the plan only relies on it as a shortcut. To be confirmed while playing" learn="hb:11-bosses-and-challenges#challenge-achievements,hb:03-combat#spin-attack-and-sword-beam" at="Floor 6"}
+### Beat :spoiler[Moldorm] in 20 seconds without a hit
+Two achievements in one fight. The rules:
+- **Gone in 20 Seconds:** the boss must die within 20 seconds of you entering the arena, with the **Fighter's Sword** (the only sword you have) and no Hammer (you don't have it yet).
+- **Bested Moldorm:** you mustn't take a single hit in the fight.
+
+**Prep:** full hearts, the **Pegasus Boots**, and the save from the last step. Only the tail can be hurt, and it takes **6** sword hits. A slash, a spin attack and a Boots dash each count as one.
+
+If the challenge fails, press **R3** before saving, load the file and walk back up from the entrance.
+
+:::threats
+- The arena has no walls on three sides. When the boss bumps you, you're knocked back, and if you go over the edge you fall to floor 5. The boss is back at full health when you return.
+- Touching its head hurts.
+- After **5** hits it speeds up a lot for the last one.
+- It turns often and rarely moves in a straight line, so its tail is hard to reach.
+:::
+
+:::plan
+1. Climb the stairs and drop off the ledge at the south end into the arena; the clock starts now. If the boss is near where you land, slash it as you come in for a free first hit.
+2. Hold **B** to charge a spin attack and keep holding it. With the charged sword held out in front, its head can't hurt you, and you keep the charge when you bump its head. Walk round to the tail and let go of **B** beside it: the spin counts as one hit. Charge again straight away.
+3. Fight with your back to the **south wall** where you can: a bump into that wall can't knock you off the platform.
+4. When it heads straight at you, that's the moment for the Boots: dash (**A** held) straight through it. You pass through without being knocked away and hit the tail on the way. Stop before the edge and turn round.
+5. Use the dash for the sixth hit too, when it is at its fastest.
+6. If you get hit, or you're past about 15 seconds with hits left, press **R3** and reload. If only the clock went wrong and you weren't hit, stepping off the edge on purpose also resets it: you land on floor 5 and the clock starts again when you drop back in (see the unverified note above).
+:::
+
+Done when: the boss falls within 20 seconds with no hit taken, and the Gone in 20 Seconds pop-up appears.
+::::
+
+:::step{#08-tower-of-hera-no-damage kind=achievement priority=required est=1m achievement="bested-moldorm" missable="Gone for good once you save after the fight" learn="hb:11-bosses-and-challenges#retrying-a-challenge" at="As the boss falls"}
+### Confirm the no-damage achievement unlocked
+1. When the boss falls, two pop-ups should appear: **Gone in 20 Seconds** and **Bested Moldorm**.
+2. If either is missing, press **R3** now, before you touch the Heart Container or save. Load the file and go back to [the boss save](step:08-tower-of-hera-boss-save).
+
+Done when: both pop-ups have appeared.
+:::
+
+::::step{#08-tower-of-hera-pendant kind=collect priority=required est=3m achievement="pendant-of-wisdom" collects="hc-tower-of-hera,pend-pendant-of-wisdom" learn="hb:04-health-and-healing#pieces-of-heart-and-heart-containers" at="After the fight"}
+### Take the Heart Container and the Pendant of Wisdom
+1. Pick up the **Heart Container**. You gain a full heart.
+2. The **Pendant of Wisdom** drops from the ceiling. Pick it up; the game then sets you down outside the tower. You now hold all three pendants.
+3. Press **Select** → **Save and Quit**, and wait about 10 seconds before closing anything.
+
+:::variant{when="mod:redux"}
+The message calls it the **Pendant of Power**: the patch swaps the names of two pendants. It's the same pendant the checklist calls the Pendant of Wisdom.
+:::
+
+Done when: you have three pendants and the file is saved.
+::::

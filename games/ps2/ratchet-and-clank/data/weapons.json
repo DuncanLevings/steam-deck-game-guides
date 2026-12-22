@@ -1,0 +1,171 @@
+{
+  "id": "weapons",
+  "entries": [
+    {
+      "id": "item-10",
+      "name": "Bomb Glove",
+      "firstSeen": "01-veldin-novalis",
+      "where": "Start of the game (Veldin)",
+      "maxAmmo": 40,
+      "ammoPrice": 5,
+      "pdaAmmoPrice": 25,
+      "goldPrice": 20000,
+      "goldWhere": "Gold weapon room, Gemlik Base (also Novalis in Challenge Mode)"
+    },
+    {
+      "id": "item-16",
+      "name": "Pyrocitor",
+      "firstSeen": "01-veldin-novalis",
+      "where": "Any Gadgetron vendor from Novalis on",
+      "price": 2500,
+      "persuaderPrice": 1250,
+      "maxAmmo": 240,
+      "ammoPrice": 1,
+      "pdaAmmoPrice": 5,
+      "goldPrice": 30000,
+      "goldWhere": "Gold weapon room, Gemlik Base (also Novalis in Challenge Mode)"
+    },
+    {
+      "id": "item-15",
+      "name": "Blaster",
+      "firstSeen": "02-kerwan",
+      "where": "Any Gadgetron vendor from Kerwan on",
+      "price": 2500,
+      "persuaderPrice": 1250,
+      "maxAmmo": 200,
+      "ammoPrice": 1,
+      "pdaAmmoPrice": 10,
+      "goldPrice": 20000,
+      "goldWhere": "Gold weapon room, Gemlik Base (also Novalis in Challenge Mode)"
+    },
+    {
+      "id": "item-9",
+      "name": "Suck Cannon",
+      "firstSeen": "04-eudora-nebula-g34",
+      "where": "Found in the Eudora mills",
+      "goldPrice": 10000,
+      "goldWhere": "Gold weapon room, Gemlik Base (also Novalis in Challenge Mode)"
+    },
+    {
+      "id": "item-20",
+      "name": "Glove of Doom",
+      "firstSeen": "04-eudora-nebula-g34",
+      "where": "Any Gadgetron vendor from Eudora on",
+      "price": 7500,
+      "persuaderPrice": 5000,
+      "maxAmmo": 10,
+      "ammoPrice": 40,
+      "pdaAmmoPrice": 100,
+      "goldPrice": 10000,
+      "goldWhere": "Gold weapon room, Gemlik Base (also Novalis in Challenge Mode)"
+    },
+    {
+      "id": "item-14",
+      "name": "Taunter",
+      "firstSeen": "04-eudora-nebula-g34",
+      "where": "Any Gadgetron vendor from Nebula G34 on",
+      "price": 2500,
+      "persuaderPrice": 1250
+    },
+    {
+      "id": "item-17",
+      "name": "Mine Glove",
+      "firstSeen": "05-rilgar-umbris",
+      "where": "Any Gadgetron vendor from Rilgar on",
+      "price": 7500,
+      "persuaderPrice": 5000,
+      "maxAmmo": 50,
+      "ammoPrice": 5,
+      "pdaAmmoPrice": 15,
+      "goldPrice": 10000,
+      "goldWhere": "Novalis teleporter room, Challenge Mode only"
+    },
+    {
+      "id": "item-23",
+      "name": "RYNO",
+      "firstSeen": "05-rilgar-umbris",
+      "where": "Salesman in Rilgar's downtown",
+      "price": 150000,
+      "maxAmmo": 50,
+      "ammoPrice": 20,
+      "pdaAmmoPrice": 50
+    },
+    {
+      "id": "item-11",
+      "name": "Devastator",
+      "firstSeen": "06-batalia",
+      "where": "Any Gadgetron vendor from Batalia on",
+      "price": 10000,
+      "persuaderPrice": 7500,
+      "maxAmmo": 20,
+      "ammoPrice": 50,
+      "pdaAmmoPrice": 100,
+      "goldPrice": 60000,
+      "goldWhere": "Novalis teleporter room, Challenge Mode only"
+    },
+    {
+      "id": "item-18",
+      "name": "Walloper",
+      "firstSeen": "07-gaspar-orxon-clank",
+      "where": "Any Gadgetron vendor from Gaspar on",
+      "price": 7500,
+      "persuaderPrice": 5000
+    },
+    {
+      "id": "item-13",
+      "name": "Visibomb Gun",
+      "firstSeen": "08-pokitaru-orxon",
+      "where": "Any Gadgetron vendor once Orxon has been visited (first chance: Pokitaru)",
+      "price": 15000,
+      "persuaderPrice": 10000,
+      "maxAmmo": 20,
+      "ammoPrice": 100,
+      "pdaAmmoPrice": 200
+    },
+    {
+      "id": "item-25",
+      "name": "Decoy Glove",
+      "firstSeen": "08-pokitaru-orxon",
+      "where": "Any Gadgetron vendor from Pokitaru on",
+      "price": 7500,
+      "persuaderPrice": 5000,
+      "maxAmmo": 20,
+      "ammoPrice": 10,
+      "pdaAmmoPrice": 50,
+      "goldPrice": 10000,
+      "goldWhere": "Novalis teleporter room, Challenge Mode only"
+    },
+    {
+      "id": "item-24",
+      "name": "Drone Device",
+      "firstSeen": "09-batalia-hoven",
+      "where": "Any Gadgetron vendor from Hoven on",
+      "price": 7500,
+      "persuaderPrice": 5000,
+      "maxAmmo": 10,
+      "ammoPrice": 40,
+      "pdaAmmoPrice": 100
+    },
+    {
+      "id": "item-19",
+      "name": "Tesla Claw",
+      "firstSeen": "11-gemlik-oltanis",
+      "where": "Any Gadgetron vendor from Oltanis on",
+      "price": 40000,
+      "persuaderPrice": 30000,
+      "maxAmmo": 240,
+      "ammoPrice": 1,
+      "pdaAmmoPrice": 10,
+      "goldPrice": 60000,
+      "goldWhere": "Novalis teleporter room, Challenge Mode only"
+    },
+    {
+      "id": "item-21",
+      "name": "Morph-o-Ray",
+      "firstSeen": "11-gemlik-oltanis",
+      "where": "Found in the destroyed city on Oltanis",
+      "goldPrice": 20000,
+      "goldWhere": "Novalis teleporter room, Challenge Mode only"
+    }
+  ]
+}

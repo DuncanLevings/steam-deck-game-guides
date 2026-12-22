@@ -4,48 +4,44 @@
   "title": "Ratchet & Clank (2002)",
   "series": "ratchet-and-clank",
   "platform": "ps2",
-  "edition": "PS2 original",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "NTSC-U v1.00 (SCUS-97199), OpenRAC native port",
+  "status": "in-progress",
+  "writtenThrough": "26-challenge-dreks-fleet",
   "goal": "full-100",
   "device": {
-    "runsVia": "PCSX2",
-    "compat": "good",
+    "runsVia": "OpenRAC native Linux port (PCSX2 fallback)",
+    "compat": "unknown",
     "verified": false
   },
+  "cover": "media/cover.jpg",
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Story run, then Challenge Mode",
+    "notes": "No difficulty menu. Max means finishing 100% through Challenge Mode, the post-game replay with tougher enemies (owner, 2026-12-21). Exact Challenge Mode changes to be researched."
   },
   "theme": {
-    "family": "default"
+    "family": "ratchet-and-clank"
   },
   "mods": [
     {
-      "id": "pcsx2-strafing",
-      "name": "PCSX2 Strafing Mod",
-      "summary": "Adds strafing to the PS2 game in PCSX2.",
-      "url": "https://github.com/usernamecipher/ratchet-1-strafing-mod",
+      "id": "lock-strafe",
+      "name": "Lock-strafe",
+      "aliases": [
+        "Lock Strafe"
+      ],
+      "version": "1.2.1",
+      "url": "https://openrac.dev/mods/lock-strafe",
+      "summary": "Adds strafing with strafe flips; the default mode keeps Ratchet facing the camera.",
       "changes": [
         "qol"
       ],
       "deviceCompat": "unknown"
     },
     {
-      "id": "openrac-enhanced-movement",
-      "name": "Enhanced Movement",
-      "summary": "Adds configurable movement and camera controls in the native OpenRAC port.",
-      "url": "https://openrac.dev/mods/rac1-enhanced-movement",
-      "changes": [
-        "qol"
-      ],
-      "deviceCompat": "unknown"
-    },
-    {
-      "id": "openrac-steam-deck-pack",
-      "name": "OpenRAC Steam Deck Pack",
-      "summary": "Adds 16:10 profiles and handheld controls in the native OpenRAC port.",
+      "id": "steam-deck-pack",
+      "name": "Steam Deck Pack",
+      "version": "0.3.1",
       "url": "https://openrac.dev/mods/steam-deck-pack",
+      "summary": "Handheld controls: gyro and trackpad aiming, Deck button prompts and 16:10 profiles.",
       "changes": [
         "qol"
       ],
@@ -53,9 +49,98 @@
     }
   ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-veldin-novalis",
+    "02-kerwan",
+    "03-aridia",
+    "04-eudora-nebula-g34",
+    "05-rilgar-umbris",
+    "06-batalia",
+    "07-gaspar-orxon-clank",
+    "08-pokitaru-orxon",
+    "09-batalia-hoven",
+    "10-revisits-persuader",
+    "11-gemlik-oltanis",
+    "12-quartu-kalebo",
+    "13-dreks-fleet",
+    "14-cleanup-and-bolts",
+    "15-veldin-final",
+    "16-challenge-start",
+    "17-challenge-kerwan-kills",
+    "18-challenge-aridia-eudora",
+    "19-challenge-nebula-rilgar",
+    "20-challenge-umbris-to-gaspar",
+    "21-challenge-gold-weapons",
+    "22-challenge-orxon-pokitaru",
+    "23-challenge-batalia-hoven",
+    "24-challenge-gemlik-arena",
+    "25-challenge-oltanis-to-kalebo",
+    "26-challenge-dreks-fleet"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-weapons",
+    "04-gadgets",
+    "05-gold-bolts-skill-points",
+    "06-hoverboard-and-vehicles",
+    "07-challenge-mode-and-bolts"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "price",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "persuaderPrice",
+          "label": "With the Persuader",
+          "kind": "number"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Max ammo",
+          "kind": "number"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Ammo, per round",
+          "kind": "number"
+        },
+        {
+          "key": "pdaAmmoPrice",
+          "label": "Ammo via the PDA, per round",
+          "kind": "number"
+        },
+        {
+          "key": "goldPrice",
+          "label": "Gold version (bolts, plus 4 gold bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "goldWhere",
+          "label": "Gold version sold at",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

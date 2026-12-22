@@ -1,0 +1,17 @@
+# Phase notes: 14-cleanup-and-bolts
+
+Research pass 2026-12-21. Sources: stages.md §20, §22-23 and the RYNO/Nanotech rows; data.md T1 (Tesla Claw 40,000 / 30,000 Persuader; RYNO 150,000, no discount), T3 (Ultra Nanotech 30,000, needs 30,001 on hand); T4 (Cluck, Cluck idx 8: Morph-o-Ray transform on an Extermitank); S002 raw L1540-1566 (Rilgar tanks, RYNO dealer downtown via taxi), L2180-2187 (Nanotech), L2801-2810 (Tesla on Quartu), L3214-3221 (CodeBot vault), L4205-4226, L4344-4353, L4518-4527 (Kerwan underpass farm); S003 raw L1130-1166 (Nanotech left fork at the second vendor, teleport back any time), L2051-2061 (vault ~15,000 bolts); S001 L1013-1017 (Cluck: touch the tank's side), S007 F01 #9 (gas: O2 Mask or crouch), #11 (Queen respawns); R-A01 L1585 (Damn Morpheus), L1702 (Pappy's), L2400s comments (a full story run roughly pays for all normal weapons; NG+ pays for gold weapons).
+
+## Decisions
+- Order: Quartu vault (big bolt haul first) → Nebula G34 (Queen) → Kerwan farm → Orxon (Ultra Nanotech, Tesla Claw) → Rilgar (Cluck, Cluck; optional RYNO). Rilgar goes last so the RYNO purchase and Cluck, Cluck share one visit.
+- **ra-robot-factory** (two Quartu bolts) goes on the vault step: bolt 2 was taken in phase 12.
+- **Kerwan farm rate**: the only figures are with a turbo controller (~3,000 per 10 min, 18,000/h at ~60% accuracy) or a motor rig (~200/min). No by-hand figure exists, so the step states no rate as fact and tells the player to time 10 minutes and plan from that. Location: the highway underpass under the ship platform, reached by gliding (the same drop as the Kerwan hover-car gold bolt) [S002 L3520-3524, L4344-4353]. Method: wrench throw (Comet-Strike) at the passing cars.
+- **Ultra Nanotech + Tesla Claw** = 60,001 bolts on hand if bought back to back (Nanotech first, needs 30,001). The farm step is `recommended` with grants/ifSkipped: Challenge Mode (doubled drops) can buy them later, but Drek is much harder on 5 health. Purchase steps are `required` (coverage items).
+- **RYNO**: `Optional:` grind and purchase in one step. Doubled drops in Challenge Mode make a story farm half as efficient; ifSkipped points to phase 16. If skipped, phase 16 must carry weapon-ryno and ra-rip-ya-a-new-one.
+- **Pappy's Penny Pinching**: the owner ticks RA items by hand (guide-authoring: achievement sets are checklist only), so the player keeps the count. No source lists deposit spots or counts. Deposits are moby class 871 in the decomp; per-level counts would need the unread moby tables (data.md §4). Spots named by S003: Gemlik landing strip after Qwark, Quartu landing area, Kalebo rail end, Drek's Fleet flagship arrival and CodeBot room. Phases 11-13 mention them. Recommendation to the lead: start the tally in phase 09 (Metal Detector) and mention it on each later planet. `verify` on the step.
+- **Damn Morpheus**: rule from R-A01 L1585. The Queen respawning on return is S007 only (Girl Trouble note) → `verify`. No source covers the Morph-o-Ray on a boss → in the same verify. Girl Trouble (phase 04) must already be done: any non-wrench item use spoils it (T4 idx 10).
+- **Cluck, Cluck**: tanks on Rilgar's right-hand path from the ship and downtown by the RYNO dealer (S002 L1549, L1563). Touch the tank's side while beaming (S001); against the gas, O2 Mask or crouch (S007).
+
+## Gaps / verify
+- 14-cleanup-and-bolts-damn-morpheus: Queen respawn and the Morph-o-Ray on her.
+- 14-cleanup-and-bolts-metal-detector: deposit counts per planet, and whether deposits refill on a revisit.

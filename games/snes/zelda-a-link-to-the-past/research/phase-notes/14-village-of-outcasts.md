@@ -1,0 +1,14 @@
+# Phase notes — 14-village-of-outcasts
+
+Research pass 2026-12-21, from the library.
+
+- Start point: phase 13 ends with Save and Quit; the reload puts Link at Link's House (coordinator note). The Flute drop point is named only as "nearest Kakariko": no library source gives that point's number.
+- Lost Woods warp: S002 ch.7.1 (go into the woods, turn right, leave south, hammer a stake, lift the rock) and S001 Skull Woods > Dark World entrance (hammer the pegs, lift a rock to uncover the tile). The Zelda Dungeon wiki's Warps page (S002 wiki) says the heavy rock on the Kakariko side needs the Mitt, so the pegs are the way in now. The hidden-items table (usdasm bank_1B, Screen_10) puts a warp at (0x170, 0x160) on screen 0x10.
+- Rupee chests: decoded chests.json and entrances.json. The bombable hut is room 0x106 (Magical Boomerang, swapped for 300 rupees because a boomerang is owned, MI-003). The C-shaped house is room 0x11C (300 rupees). Positions come from the entrance table (usdasm 1BBAFF, 1BBB17): the hut is in the south, the house in the north-east. RT-002 counts both.
+- Chest game: RT-016 and RT-030 (prizes, 30 rupees, a 1-in-8 chance per chest, about 23% per play). DA-014 says the piece turns into 100 rupees once won. To replay you leave and re-enter: zelda3 sprite_main.c ChestGameGuy, where state 2 never resets until the sprite reloads. The roof sign is from the S002 wiki heart-pieces page.
+- Graveyard ledge heart: the S002 ch.7.1 route (dash the rock pile at the top left, climb the steps, mirror, bomb the north wall), as settled by conflict C-03. The S002 wiki agrees.
+- Cape: S002 ch.7.1 (the bush patch right of the steps, mirror from its bottom-right corner, dash the gravestone). S041 confirms the Light World plot is ringed by black, Mitt-class stones. Achievement conditions are from S040. The coverage map puts both `you-cant-see-me` and `a-cape-not-just-for-titans` on the cape step. To keep one achievement per step, the missable one stays on `14-village-of-outcasts-cape`, and `you-cant-see-me` moved to a new step, `14-village-of-outcasts-try-cape`.
+- Lumberjack tree: S002 ch.7.1 (mirror route, two screens west and two north) and the S002 wiki (stairs, then the door on the right). MI-017 says the tree only opens after the wizard.
+- Redux: the Flute is renamed Ocarina (MD-060), handled in a variant. MD-056 (Kakariko shortcut rock) doesn't affect this route. MD-075 changes the sprite list on screen 0x10, which isn't decoded. No step depends on it.
+- Coverage: poh-20 → chest-game; poh-08 → graveyard-heart; a-cape-not-just-for-titans + item-magic-cape → cape; you-cant-see-me → try-cape; poh-02 → lumberjack-heart.
+- Skeleton changes: the graveyard heart now comes before the Cape (play order: the heart is on the ledge you climb first). Added `14-village-of-outcasts-try-cape`. Nothing is marked verify.

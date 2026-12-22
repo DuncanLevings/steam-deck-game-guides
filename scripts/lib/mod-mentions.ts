@@ -14,12 +14,16 @@ export function modMentionChecker(mods: ModDef[], errors: string[]) {
     id: m.id,
     re: new RegExp(`(?<![\\w-])(?:${[m.name, ...(m.aliases ?? [])].map(escape).join('|')})(?![\\w-])`, 'i'),
   }));
-  // Every on/off combination of the game's mods (packs have a handful at most).
-  const combos: string[][] = [];
-  for (let bits = 0; bits < 1 << mods.length; bits++) combos.push(mods.filter((_, i) => bits & (1 << i)).map((m) => m.id));
-
-  const inScope = (whens: string[], id: string) =>
-    combos.every((active) => !whens.every((w) => evalWhen(w, active)) || active.includes(id));
+  // Try every on/off combination of the mods the conditions name. Any other mod can be off,
+  // so leaving it out gives the same answer and keeps packs with many mods fast.
+  const inScope = (whens: string[], id: string) => {
+    const named = mods.map((m) => m.id).filter((m) => whens.some((w) => new RegExp(`mod:${escape(m)}(?![\\w-])`).test(w)));
+    for (let bits = 0; bits < 1 << named.length; bits++) {
+      const active = named.filter((_, i) => bits & (1 << i));
+      if (!active.includes(id) && whens.every((w) => evalWhen(w, active))) return false;
+    }
+    return true;
+  };
 
   const text = (value: string | undefined, whens: string[], where: string) => {
     if (!value) return;
