@@ -9,32 +9,87 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "Snes9x",
+    "runsVia": "RetroArch on Steam (Snes9x core)",
     "compat": "unknown",
+    "notes": "Researched, not yet tested on the Deck. Setup and save lockdown in 00-setup.",
     "verified": false
   },
   "difficulty": {
-    "setting": "Hardest available"
+    "setting": "As shipped (the game has no difficulty setting)",
+    "notes": "Every boss challenge and no-damage achievement is part of the route. See handbook Basics."
   },
   "theme": {
     "family": "zelda"
   },
+  "cover": "media/cover.webp",
   "mods": [
     {
       "id": "redux",
       "name": "A Link to the Past Redux",
-      "summary": "Item shortcuts and revisions to the original adventure.",
+      "summary": "L/R item switching, a rebuilt item menu, revised script and a few room changes on the same route.",
       "url": "https://github.com/ShadowOne333/A-Link-to-the-Past-Redux",
       "changes": [
-        "qol"
+        "qol",
+        "rebalance"
       ],
-      "deviceCompat": "unknown"
+      "deviceCompat": "unknown",
+      "version": "repo build 97e1eec (2026-12-17), after release 10.2.4"
     }
   ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-escape-to-sanctuary",
+    "02-kakariko-and-the-lost-woods",
+    "03-eastern-palace",
+    "04-boots-and-the-eastern-light-world",
+    "05-desert-palace",
+    "06-flippers-and-the-waterfall",
+    "07-death-mountain-and-the-mirror",
+    "08-tower-of-hera",
+    "09-master-sword-and-castle-sweep",
+    "10-castle-tower-wizard",
+    "11-dark-world-arrival",
+    "12-palace-of-darkness-items",
+    "13-hammer-errands-and-the-flute",
+    "14-village-of-outcasts",
+    "15-swamp-palace-items",
+    "16-skull-woods-items",
+    "17-thieves-town-items",
+    "18-smiths-and-the-south",
+    "19-dark-death-mountain",
+    "20-misery-mire-items",
+    "21-turtle-rock-entry",
+    "22-turtle-rock-trinexx",
+    "23-ice-palace",
+    "24-rupees-and-the-pond",
+    "25-misery-mire-boss",
+    "26-super-bomb-and-helmasaur-king",
+    "27-arrghus-and-mothula",
+    "28-blind-and-the-captive",
+    "29-light-world-completion",
+    "30-dark-world-completion",
+    "31-ganons-tower-lower",
+    "32-ganons-tower-upper",
+    "33-golden-sword-and-ganon",
+    "34-no-bottles-pendants",
+    "35-no-bottles-wizard",
+    "36-no-bottles-crystals-1",
+    "37-no-bottles-crystals-2",
+    "38-no-bottles-ganon"
   ],
   "handbook": [
+    "01-basics",
+    "02-redux-changes",
+    "03-combat",
+    "04-health-and-healing",
+    "05-magic",
+    "06-items",
+    "07-equipment-and-upgrades",
+    "08-rupees-and-minigames",
+    "09-light-and-dark-world",
+    "10-dungeons",
+    "11-bosses-and-challenges",
+    "12-checklist-and-missables",
     "01-links"
   ]
 }

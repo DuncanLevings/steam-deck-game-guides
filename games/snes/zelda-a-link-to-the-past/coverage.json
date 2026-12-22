@@ -1,4 +1,1380 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "fighter",
+      "name": "Fighter",
+      "desc": "Take the first sword and shield from your uncle.",
+      "steps": []
+    },
+    {
+      "id": "sanctuary",
+      "name": "Sanctuary",
+      "desc": "Escort Zelda out of the castle dungeon to the Sanctuary.",
+      "steps": []
+    },
+    {
+      "id": "pendant-of-courage",
+      "name": "Pendant of Courage",
+      "desc": "Win the pendant from the Eastern Palace boss.",
+      "steps": []
+    },
+    {
+      "id": "pendant-of-power",
+      "name": "Pendant of Power",
+      "desc": "Win the pendant from the Desert Palace boss.",
+      "steps": []
+    },
+    {
+      "id": "mirror-world",
+      "name": "Mirror World",
+      "desc": "Get the Magic Mirror by returning the old man to his cave.",
+      "steps": []
+    },
+    {
+      "id": "pendant-of-wisdom",
+      "name": "Pendant of Wisdom",
+      "desc": "Win the pendant from the Tower of Hera boss.",
+      "steps": []
+    },
+    {
+      "id": "the-sword-of-masters",
+      "name": "The Sword of Masters",
+      "desc": "Pull the Master Sword with all three pendants.",
+      "steps": []
+    },
+    {
+      "id": "coward",
+      "name": "Coward!",
+      "desc": "Beat the castle tower wizard and be sent to the Dark World.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-dark",
+      "name": "Crystal in the Dark",
+      "desc": "Clear the Palace of Darkness boss.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-swamp",
+      "name": "Crystal in the Swamp",
+      "desc": "Clear the Swamp Palace boss.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-woods",
+      "name": "Crystal in the Woods",
+      "desc": "Clear the Skull Woods boss.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-statue",
+      "name": "Crystal in the Statue",
+      "desc": "Clear the Thieves' Town boss.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-ice",
+      "name": "Crystal in the Ice",
+      "desc": "Clear the Ice Palace boss.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-mire",
+      "name": "Crystal in the Mire",
+      "desc": "Clear the Misery Mire boss.",
+      "steps": []
+    },
+    {
+      "id": "crystal-in-the-rock",
+      "name": "Crystal in the Rock",
+      "desc": "Clear the Turtle Rock boss.",
+      "steps": []
+    },
+    {
+      "id": "true-culprit",
+      "name": "True Culprit",
+      "desc": "Clear Ganon's Tower up to its guardian wizard.",
+      "steps": []
+    },
+    {
+      "id": "the-golden-age",
+      "name": "The Golden Age",
+      "desc": "Beat Ganon and reach the Triforce.",
+      "steps": []
+    },
+    {
+      "id": "illuminating",
+      "name": "Illuminating",
+      "desc": "Pick up the Lamp.",
+      "steps": []
+    },
+    {
+      "id": "bombs",
+      "name": "Bombs",
+      "desc": "Get your first bombs.",
+      "steps": []
+    },
+    {
+      "id": "bug-catcher",
+      "name": "Bug Catcher",
+      "desc": "Get the Bug-Catching Net.",
+      "steps": []
+    },
+    {
+      "id": "bottle",
+      "name": "Bottle",
+      "desc": "Get any bottle.",
+      "steps": []
+    },
+    {
+      "id": "magic-powder",
+      "name": "Magic Powder",
+      "desc": "Trade the mushroom for Magic Powder.",
+      "steps": []
+    },
+    {
+      "id": "icy",
+      "name": "Icy",
+      "desc": "Get the Ice Rod from its bombable cave.",
+      "steps": []
+    },
+    {
+      "id": "all-quiet-on-the-eastern-front",
+      "name": "All Quiet on the Eastern Front",
+      "desc": "Open every chest in the Eastern Palace.",
+      "steps": []
+    },
+    {
+      "id": "book-of-prayer",
+      "name": "Book of Prayer",
+      "desc": "Get the Book of Mudora.",
+      "steps": []
+    },
+    {
+      "id": "despoiled-the-desert",
+      "name": "Despoiled the Desert",
+      "desc": "Open every chest in the Desert Palace.",
+      "steps": []
+    },
+    {
+      "id": "overpriced-merchandise",
+      "name": "Overpriced Merchandise",
+      "desc": "Buy Zora's Flippers.",
+      "steps": []
+    },
+    {
+      "id": "the-magic-of-the-boom",
+      "name": "The Magic of the Boom",
+      "desc": "Upgrade the boomerang at the waterfall fairy.",
+      "steps": []
+    },
+    {
+      "id": "magical-shield",
+      "name": "Magical Shield",
+      "desc": "Upgrade the shield at the waterfall fairy instead of buying the red shield.",
+      "steps": []
+    },
+    {
+      "id": "ready-to-blow",
+      "name": "Ready to Blow!",
+      "desc": "Raise bomb capacity to 50.",
+      "steps": []
+    },
+    {
+      "id": "full-quiver",
+      "name": "Full Quiver",
+      "desc": "Raise arrow capacity to 70.",
+      "steps": []
+    },
+    {
+      "id": "heras-treasure",
+      "name": "Hera's Treasure",
+      "desc": "Open every chest in the Tower of Hera.",
+      "steps": []
+    },
+    {
+      "id": "thunderstruck",
+      "name": "Thunderstruck",
+      "desc": "Get the Ether Medallion.",
+      "steps": []
+    },
+    {
+      "id": "castle-caper",
+      "name": "Castle Caper",
+      "desc": "Open every chest in Hyrule Castle and its passages.",
+      "steps": []
+    },
+    {
+      "id": "fault-line",
+      "name": "Fault Line",
+      "desc": "Get the Quake Medallion.",
+      "steps": []
+    },
+    {
+      "id": "plundered-the-palace",
+      "name": "Plundered the Palace",
+      "desc": "Open every chest in the Palace of Darkness.",
+      "steps": []
+    },
+    {
+      "id": "ring-of-fire",
+      "name": "Ring of Fire",
+      "desc": "Get the Bombos Medallion.",
+      "steps": []
+    },
+    {
+      "id": "bird-is-the-word",
+      "name": "Bird is the Word",
+      "desc": "Free the bird statue in Kakariko with the Flute.",
+      "steps": []
+    },
+    {
+      "id": "cursed-magic",
+      "name": "Cursed Magic",
+      "desc": "Get the half magic cost upgrade.",
+      "steps": []
+    },
+    {
+      "id": "drained-the-swamp",
+      "name": "Drained the Swamp",
+      "desc": "Open every chest in the Swamp Palace.",
+      "steps": []
+    },
+    {
+      "id": "deforestation",
+      "name": "Deforestation",
+      "desc": "Open every chest in Skull Woods.",
+      "steps": []
+    },
+    {
+      "id": "robbed-em-blind",
+      "name": "Robbed 'em Blind",
+      "desc": "Open every chest in Thieves' Town.",
+      "steps": []
+    },
+    {
+      "id": "the-swordsmiths-brother",
+      "name": "The Swordsmith's Brother",
+      "desc": "Get the Tempered Sword.",
+      "steps": []
+    },
+    {
+      "id": "all-your-bottles-belong-to-us",
+      "name": "All Your Bottles Belong to Us",
+      "desc": "Own all four bottles.",
+      "steps": []
+    },
+    {
+      "id": "you-cant-see-me",
+      "name": "You Can't See Me",
+      "desc": "Get the Magic Cape.",
+      "steps": []
+    },
+    {
+      "id": "sorcerers-protection",
+      "name": "Sorcerer's Protection",
+      "desc": "Get the Cane of Byrna.",
+      "steps": []
+    },
+    {
+      "id": "deiced-the-palace",
+      "name": "Deiced the Palace",
+      "desc": "Open every chest in the Ice Palace.",
+      "steps": []
+    },
+    {
+      "id": "mined-the-mire",
+      "name": "Mined the Mire",
+      "desc": "Open every chest in Misery Mire.",
+      "steps": []
+    },
+    {
+      "id": "golden-wish",
+      "name": "Golden Wish",
+      "desc": "Get the Golden Sword.",
+      "steps": []
+    },
+    {
+      "id": "tanked-the-turtle",
+      "name": "Tanked the Turtle",
+      "desc": "Open every chest in Turtle Rock.",
+      "steps": []
+    },
+    {
+      "id": "boarglary",
+      "name": "Boarglary",
+      "desc": "Open every chest in Ganon's Tower.",
+      "steps": []
+    },
+    {
+      "id": "ferdinand-magellink",
+      "name": "Ferdinand Magellink",
+      "desc": "Own the map and compass of every dungeon.",
+      "steps": []
+    },
+    {
+      "id": "lightened-the-load",
+      "name": "Lightened the Load",
+      "desc": "Open every Light World overworld chest.",
+      "steps": []
+    },
+    {
+      "id": "shady-collection",
+      "name": "Shady Collection",
+      "desc": "Open every Dark World overworld chest.",
+      "steps": []
+    },
+    {
+      "id": "rupee-hoarder",
+      "name": "Rupee Hoarder",
+      "desc": "Hold 999 rupees.",
+      "steps": []
+    },
+    {
+      "id": "love-the-past",
+      "name": "Love the Past",
+      "desc": "Reach 20 hearts.",
+      "steps": []
+    },
+    {
+      "id": "link-builds-a-treasure-hoard",
+      "name": "Link Builds a Treasure Hoard",
+      "desc": "Own every key item, equipment piece and upgrade.",
+      "steps": []
+    },
+    {
+      "id": "toying-with-the-red-knight",
+      "name": "Toying with the Red Knight",
+      "desc": "Eastern Palace boss: last knight killed with the boomerang only.",
+      "steps": []
+    },
+    {
+      "id": "bested-armos-knights",
+      "name": "Bested Armos Knights",
+      "desc": "Eastern Palace boss with no damage taken.",
+      "steps": []
+    },
+    {
+      "id": "worm-kebabs",
+      "name": "Worm Kebabs",
+      "desc": "Desert Palace boss: all damage from arrows.",
+      "steps": []
+    },
+    {
+      "id": "bested-lanmolas",
+      "name": "Bested Lanmolas",
+      "desc": "Desert Palace boss with no damage taken.",
+      "steps": []
+    },
+    {
+      "id": "gone-in-20-seconds",
+      "name": "Gone in 20 Seconds",
+      "desc": "Tower of Hera boss in 20 seconds with the Fighter's Sword and no hammer.",
+      "steps": []
+    },
+    {
+      "id": "bested-moldorm",
+      "name": "Bested Moldorm",
+      "desc": "Tower of Hera boss with no damage taken.",
+      "steps": []
+    },
+    {
+      "id": "you-really-bug-me-out",
+      "name": "You Really Bug Me Out",
+      "desc": "Castle Tower wizard beaten using only the bug net.",
+      "steps": []
+    },
+    {
+      "id": "bested-agahnim",
+      "name": "Bested Agahnim",
+      "desc": "Castle Tower wizard with no damage taken.",
+      "steps": []
+    },
+    {
+      "id": "mallet-and-skewer",
+      "name": "Mallet and Skewer",
+      "desc": "Palace of Darkness boss: shield cracked by hammer only, finished with a silver arrow.",
+      "steps": []
+    },
+    {
+      "id": "bested-helmasaur-king",
+      "name": "Bested Helmasaur King",
+      "desc": "Palace of Darkness boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "i-only-have-ice-for-you",
+      "name": "I Only Have Ice For You",
+      "desc": "Swamp Palace boss: final phase damaged by the Ice Rod only.",
+      "steps": []
+    },
+    {
+      "id": "bested-arrghus",
+      "name": "Bested Arrghus",
+      "desc": "Swamp Palace boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "oprahs-dramatic-gift-reveal",
+      "name": "Oprah's Dramatic Gift Reveal",
+      "desc": "Skull Woods boss: finished off by a bee.",
+      "steps": []
+    },
+    {
+      "id": "bested-mothula",
+      "name": "Bested Mothula",
+      "desc": "Skull Woods boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "cane-you-see-me-now",
+      "name": "Cane You See Me Now?",
+      "desc": "Thieves' Town boss killed with the Cane of Somaria only.",
+      "steps": []
+    },
+    {
+      "id": "bested-blind",
+      "name": "Bested Blind",
+      "desc": "Thieves' Town boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "kholdstare-into-the-flames",
+      "name": "Kholdstare into the Flames",
+      "desc": "Ice Palace boss damaged by the Fire Rod only.",
+      "steps": []
+    },
+    {
+      "id": "bested-kholdstare",
+      "name": "Bested Kholdstare",
+      "desc": "Ice Palace boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "a-bomb-for-sore-eyes-an-arrow-for-the-star-pupil",
+      "name": "A Bomb for Sore Eyes, An Arrow for the Star Pupil",
+      "desc": "Misery Mire boss: small eyes by bombs only, big eye by arrows only.",
+      "steps": []
+    },
+    {
+      "id": "bested-vitreous",
+      "name": "Bested Vitreous",
+      "desc": "Misery Mire boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "elemental-master-ice-fire-and-hammer",
+      "name": "Elemental Master: Ice, Fire, and... Hammer?",
+      "desc": "Turtle Rock boss: fire head by Ice Rod, ice head by Fire Rod, body by hammer.",
+      "steps": []
+    },
+    {
+      "id": "bested-trinexx",
+      "name": "Bested Trinexx",
+      "desc": "Turtle Rock boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "bringing-a-hammer-to-a-magic-fight",
+      "name": "Bringing a Hammer to a Magic Fight",
+      "desc": "Ganon's Tower wizard beaten using only the hammer.",
+      "steps": []
+    },
+    {
+      "id": "bested-ganon",
+      "name": "Bested Ganon",
+      "desc": "Final boss with no damage and no cape or Byrna.",
+      "steps": []
+    },
+    {
+      "id": "a-cure-for-the-muteness",
+      "name": "A Cure For the Muteness",
+      "desc": "Lift the sign by the silent man at the desert entrance.",
+      "steps": []
+    },
+    {
+      "id": "kamicucco",
+      "name": "Kamicucco!",
+      "desc": "Anger the Kakariko cuccos into attacking.",
+      "steps": []
+    },
+    {
+      "id": "its-a-me-hario",
+      "name": "It's-a Me ....Hario?",
+      "desc": "Pull the plumber portrait in Kakariko for rupees.",
+      "steps": []
+    },
+    {
+      "id": "lost-woods-winner",
+      "name": "Lost Woods Winner",
+      "desc": "Win the 300-rupee prize in the Lost Woods chest game.",
+      "steps": []
+    },
+    {
+      "id": "a-friend-in-need-is-a-friend-indeed",
+      "name": "A Friend in Need is a Friend Indeed",
+      "desc": "Return a stranded fish to water for a reward.",
+      "steps": []
+    },
+    {
+      "id": "a-fishy-exchange",
+      "name": "A Fishy Exchange",
+      "desc": "Sell a fish to the bottle merchant.",
+      "steps": []
+    },
+    {
+      "id": "grannys-coming-along-for-the-ride",
+      "name": "Granny's Coming Along For the Ride",
+      "desc": "Turn the sweeping woman into a fairy and bottle her.",
+      "steps": []
+    },
+    {
+      "id": "a-fowl-date-for-link",
+      "name": "A Fowl Date For Link",
+      "desc": "Powder the cucco under the pot in the Kakariko house.",
+      "steps": []
+    },
+    {
+      "id": "lightning-link",
+      "name": "Lightning Link",
+      "desc": "Catch the running man in Kakariko.",
+      "steps": []
+    },
+    {
+      "id": "golden-honey-friend",
+      "name": "Golden Honey Friend",
+      "desc": "Net the Good Bee from the ice cave statue and bottle it.",
+      "steps": []
+    },
+    {
+      "id": "the-joy-of-entomology",
+      "name": "The Joy of Entomology",
+      "desc": "Sell the Good Bee to the bottle merchant.",
+      "steps": []
+    },
+    {
+      "id": "masonry-maneuver",
+      "name": "Masonry Maneuver",
+      "desc": "Survive a flying-tile room without damage, cape, Byrna or doorway hiding.",
+      "steps": []
+    },
+    {
+      "id": "spider-bonus",
+      "name": "Spider Bonus",
+      "desc": "Get a red rupee from a rock-hiding spider.",
+      "steps": []
+    },
+    {
+      "id": "this-ones-on-the-house",
+      "name": "This One's on the House",
+      "desc": "Give the waterfall fairy an empty bottle for a free magic refill.",
+      "steps": []
+    },
+    {
+      "id": "toppo-the-line-thief",
+      "name": "Toppo the Line Thief",
+      "desc": "Make Toppo drop an item by cutting the grass above him.",
+      "steps": []
+    },
+    {
+      "id": "stone-hard-cash",
+      "name": "Stone Hard Cash",
+      "desc": "Pull the left wizard statue in the Pyramid for rupees.",
+      "steps": []
+    },
+    {
+      "id": "monkey-magic",
+      "name": "Monkey Magic",
+      "desc": "Mirror to the Light World while Kiki is following you.",
+      "steps": []
+    },
+    {
+      "id": "a-link-between-jobs",
+      "name": "A Link Between Jobs",
+      "desc": "Hit the blacksmith's anvil with the hammer.",
+      "steps": []
+    },
+    {
+      "id": "links-longbow-training-master",
+      "name": "Link's Longbow Training Master",
+      "desc": "Perfect score at the Dark World archery game.",
+      "steps": []
+    },
+    {
+      "id": "hes-a-golddigger",
+      "name": "He's a Golddigger",
+      "desc": "Dig up 100+ rupees in one run of the digging game.",
+      "steps": []
+    },
+    {
+      "id": "to-the-hereafter",
+      "name": "To the Hereafter",
+      "desc": "Play the Flute for the Dark World flute boy.",
+      "steps": []
+    },
+    {
+      "id": "a-cape-not-just-for-titans",
+      "name": "A Cape Not Just For Titans",
+      "desc": "Get the Magic Cape before the Titan's Mitt.",
+      "steps": []
+    },
+    {
+      "id": "its-a-trap",
+      "name": "It's a Trap!",
+      "desc": "Lead the Thieves' Town maiden to both spots where she refuses to follow.",
+      "steps": []
+    },
+    {
+      "id": "shaking-hands-with-dinosaurs",
+      "name": "Shaking Hands With Dinosaurs",
+      "desc": "Pull the Turtle Rock hand for rupees.",
+      "steps": []
+    },
+    {
+      "id": "i-shoulda-saved-the-others-too-well-excuuuuuuse-me-princess",
+      "name": "I Shoulda Saved the Others Too? Well Excuuuuuuse Me, Princess!",
+      "desc": "Clear Turtle Rock before any other Dark World dungeon boss.",
+      "steps": []
+    },
+    {
+      "id": "jack-of-all-trades",
+      "name": "Jack of All Trades",
+      "desc": "Clear Ganon's Tower in one entry with no sword (sword left at the smith).",
+      "steps": []
+    },
+    {
+      "id": "links-not-old-enough-to-drink",
+      "name": "Link's Not Old Enough To Drink",
+      "desc": "Beat Ganon without ever owning a bottle.",
+      "steps": []
+    },
+    {
+      "id": "now-youre-playing-with-power",
+      "name": "Now You're Playing With Power",
+      "desc": "Enter the secret room reached by a glitch.",
+      "excluded": "Reached only through a glitch (the set itself calls it one); exploit policy excludes it"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "poh-01-lost-woods-grass-cave",
+      "group": "Pieces of Heart",
+      "name": "Lost Woods, cave under the nine-bush grove",
+      "steps": []
+    },
+    {
+      "id": "poh-02-lumberjack-tree",
+      "group": "Pieces of Heart",
+      "name": "Lumberjacks' tree cave (dash into the tree after the castle tower)",
+      "steps": []
+    },
+    {
+      "id": "poh-03-spectacle-rock",
+      "group": "Pieces of Heart",
+      "name": "Top of Spectacle Rock (mirror from the Dark World)",
+      "steps": []
+    },
+    {
+      "id": "poh-04-dm-ledge-cave",
+      "group": "Pieces of Heart",
+      "name": "Death Mountain cave below Spectacle Rock",
+      "steps": []
+    },
+    {
+      "id": "poh-05-dm-east-peak",
+      "group": "Pieces of Heart",
+      "name": "Death Mountain isolated east peak (mirror from the Dark World)",
+      "steps": []
+    },
+    {
+      "id": "poh-06-dm-turtle-rock-balcony",
+      "group": "Pieces of Heart",
+      "name": "Death Mountain balcony cave (mirror from Turtle Rock's outside ledge)",
+      "steps": []
+    },
+    {
+      "id": "poh-07-zora-falls",
+      "group": "Pieces of Heart",
+      "name": "Ledge by Zora's waterfall (drop down the falls)",
+      "steps": []
+    },
+    {
+      "id": "poh-08-graveyard-ledge",
+      "group": "Pieces of Heart",
+      "name": "Graveyard upper ledge (mirror from the Dark World ladder)",
+      "steps": []
+    },
+    {
+      "id": "poh-09-sanctuary-rocks",
+      "group": "Pieces of Heart",
+      "name": "Cave under the rocks west of the Sanctuary",
+      "steps": []
+    },
+    {
+      "id": "poh-10-kakariko-well",
+      "group": "Pieces of Heart",
+      "name": "Kakariko well, behind the bombable wall",
+      "steps": []
+    },
+    {
+      "id": "poh-11-thieves-hideout",
+      "group": "Pieces of Heart",
+      "name": "Thieves' hideout basement, bombable wall",
+      "steps": []
+    },
+    {
+      "id": "poh-12-fifteen-second-game",
+      "group": "Pieces of Heart",
+      "name": "Kakariko 15-second game prize",
+      "steps": []
+    },
+    {
+      "id": "poh-13-desert-ledge",
+      "group": "Pieces of Heart",
+      "name": "Desert ledge cave (mirror from the Swamp of Evil)",
+      "steps": []
+    },
+    {
+      "id": "poh-14-aginahs-cave",
+      "group": "Pieces of Heart",
+      "name": "Aginah's cave, bombable wall",
+      "steps": []
+    },
+    {
+      "id": "poh-15-haunted-grove-ledge",
+      "group": "Pieces of Heart",
+      "name": "Ledge cave south of the Haunted Grove (mirror)",
+      "steps": []
+    },
+    {
+      "id": "poh-16-desert-west-entrance",
+      "group": "Pieces of Heart",
+      "name": "Outside the Desert Palace west entrance",
+      "steps": []
+    },
+    {
+      "id": "poh-17-swamp-ruins-pond",
+      "group": "Pieces of Heart",
+      "name": "Great Swamp pond (drain it with the lever)",
+      "steps": []
+    },
+    {
+      "id": "poh-18-lake-hylia-islet",
+      "group": "Pieces of Heart",
+      "name": "Lake Hylia northwest islet (mirror from the Dark World ice lake)",
+      "steps": []
+    },
+    {
+      "id": "poh-19-skull-woods-cape-cave",
+      "group": "Pieces of Heart",
+      "name": "Dark World ledge beyond the bumper cave (needs Cape and Hookshot)",
+      "steps": []
+    },
+    {
+      "id": "poh-20-treasure-chest-game",
+      "group": "Pieces of Heart",
+      "name": "Village of Outcasts treasure chest game prize",
+      "steps": []
+    },
+    {
+      "id": "poh-21-stake-garden",
+      "group": "Pieces of Heart",
+      "name": "Dark World stake garden cave (hammer all stakes)",
+      "steps": []
+    },
+    {
+      "id": "poh-22-digging-game",
+      "group": "Pieces of Heart",
+      "name": "Dark World digging game prize",
+      "steps": []
+    },
+    {
+      "id": "poh-23-mire-west-cave",
+      "group": "Pieces of Heart",
+      "name": "Cave west of Misery Mire",
+      "steps": []
+    },
+    {
+      "id": "poh-24-pyramid-ledge",
+      "group": "Pieces of Heart",
+      "name": "Pyramid of Power lowest eastern ledge",
+      "steps": []
+    },
+    {
+      "id": "hc-sanctuary",
+      "group": "Heart Containers",
+      "name": "Heart Container: Sanctuary",
+      "steps": []
+    },
+    {
+      "id": "hc-eastern-palace",
+      "group": "Heart Containers",
+      "name": "Heart Container: Eastern Palace",
+      "steps": []
+    },
+    {
+      "id": "hc-desert-palace",
+      "group": "Heart Containers",
+      "name": "Heart Container: Desert Palace",
+      "steps": []
+    },
+    {
+      "id": "hc-tower-of-hera",
+      "group": "Heart Containers",
+      "name": "Heart Container: Tower of Hera",
+      "steps": []
+    },
+    {
+      "id": "hc-palace-of-darkness",
+      "group": "Heart Containers",
+      "name": "Heart Container: Palace of Darkness",
+      "steps": []
+    },
+    {
+      "id": "hc-swamp-palace",
+      "group": "Heart Containers",
+      "name": "Heart Container: Swamp Palace",
+      "steps": []
+    },
+    {
+      "id": "hc-skull-woods",
+      "group": "Heart Containers",
+      "name": "Heart Container: Skull Woods",
+      "steps": []
+    },
+    {
+      "id": "hc-thieves-town",
+      "group": "Heart Containers",
+      "name": "Heart Container: Thieves' Town",
+      "steps": []
+    },
+    {
+      "id": "hc-ice-palace",
+      "group": "Heart Containers",
+      "name": "Heart Container: Ice Palace",
+      "steps": []
+    },
+    {
+      "id": "hc-misery-mire",
+      "group": "Heart Containers",
+      "name": "Heart Container: Misery Mire",
+      "steps": []
+    },
+    {
+      "id": "hc-turtle-rock",
+      "group": "Heart Containers",
+      "name": "Heart Container: Turtle Rock",
+      "steps": []
+    },
+    {
+      "id": "bottle-1-kakariko-bottle-seller",
+      "group": "Bottles",
+      "name": "Bottle: Kakariko bottle seller",
+      "steps": []
+    },
+    {
+      "id": "bottle-2-kakariko-inn-chest",
+      "group": "Bottles",
+      "name": "Bottle: Kakariko inn chest",
+      "steps": []
+    },
+    {
+      "id": "bottle-3-bridge-camper-by-links-h",
+      "group": "Bottles",
+      "name": "Bottle: Bridge camper by Link's house",
+      "steps": []
+    },
+    {
+      "id": "bottle-4-dark-world-smith-chest-o",
+      "group": "Bottles",
+      "name": "Bottle: Dark World smith chest (opened by the desert-entrance man)",
+      "steps": []
+    },
+    {
+      "id": "bottle-good-bee",
+      "group": "Bottle contents",
+      "name": "Good Bee caught in a bottle",
+      "steps": []
+    },
+    {
+      "id": "bottle-fairy",
+      "group": "Bottle contents",
+      "name": "Fairy caught in a bottle",
+      "steps": []
+    },
+    {
+      "id": "bottle-medicine",
+      "group": "Bottle contents",
+      "name": "Magic medicine refill filled (potion shop or waterfall fairy)",
+      "steps": []
+    },
+    {
+      "id": "eq-fighters-sword",
+      "group": "Equipment",
+      "name": "Fighter's Sword",
+      "steps": []
+    },
+    {
+      "id": "eq-master-sword",
+      "group": "Equipment",
+      "name": "Master Sword",
+      "steps": []
+    },
+    {
+      "id": "eq-tempered-sword",
+      "group": "Equipment",
+      "name": "Tempered Sword",
+      "steps": []
+    },
+    {
+      "id": "eq-golden-sword",
+      "group": "Equipment",
+      "name": "Golden Sword",
+      "steps": []
+    },
+    {
+      "id": "eq-fighters-shield",
+      "group": "Equipment",
+      "name": "Fighter's Shield",
+      "steps": []
+    },
+    {
+      "id": "eq-red-shield",
+      "group": "Equipment",
+      "name": "Red Shield",
+      "steps": []
+    },
+    {
+      "id": "eq-mirror-shield",
+      "group": "Equipment",
+      "name": "Mirror Shield",
+      "steps": []
+    },
+    {
+      "id": "eq-blue-mail",
+      "group": "Equipment",
+      "name": "Blue Mail",
+      "steps": []
+    },
+    {
+      "id": "eq-red-mail",
+      "group": "Equipment",
+      "name": "Red Mail",
+      "steps": []
+    },
+    {
+      "id": "eq-power-glove",
+      "group": "Equipment",
+      "name": "Power Glove",
+      "steps": []
+    },
+    {
+      "id": "eq-titans-mitt",
+      "group": "Equipment",
+      "name": "Titan's Mitt",
+      "steps": []
+    },
+    {
+      "id": "eq-pegasus-boots",
+      "group": "Equipment",
+      "name": "Pegasus Boots",
+      "steps": []
+    },
+    {
+      "id": "eq-zoras-flippers",
+      "group": "Equipment",
+      "name": "Zora's Flippers",
+      "steps": []
+    },
+    {
+      "id": "eq-moon-pearl",
+      "group": "Equipment",
+      "name": "Moon Pearl",
+      "steps": []
+    },
+    {
+      "id": "item-lamp",
+      "group": "Items",
+      "name": "Lamp",
+      "steps": []
+    },
+    {
+      "id": "item-bombs",
+      "group": "Items",
+      "name": "Bombs",
+      "steps": []
+    },
+    {
+      "id": "item-bow",
+      "group": "Items",
+      "name": "Bow",
+      "steps": []
+    },
+    {
+      "id": "item-silver-arrows",
+      "group": "Items",
+      "name": "Silver Arrows",
+      "steps": []
+    },
+    {
+      "id": "item-boomerang",
+      "group": "Items",
+      "name": "Boomerang",
+      "steps": []
+    },
+    {
+      "id": "item-magical-boomerang",
+      "group": "Items",
+      "name": "Magical Boomerang",
+      "steps": []
+    },
+    {
+      "id": "item-hookshot",
+      "group": "Items",
+      "name": "Hookshot",
+      "steps": []
+    },
+    {
+      "id": "item-fire-rod",
+      "group": "Items",
+      "name": "Fire Rod",
+      "steps": []
+    },
+    {
+      "id": "item-ice-rod",
+      "group": "Items",
+      "name": "Ice Rod",
+      "steps": []
+    },
+    {
+      "id": "item-bombos-medallion",
+      "group": "Items",
+      "name": "Bombos Medallion",
+      "steps": []
+    },
+    {
+      "id": "item-ether-medallion",
+      "group": "Items",
+      "name": "Ether Medallion",
+      "steps": []
+    },
+    {
+      "id": "item-quake-medallion",
+      "group": "Items",
+      "name": "Quake Medallion",
+      "steps": []
+    },
+    {
+      "id": "item-magic-hammer",
+      "group": "Items",
+      "name": "Magic Hammer",
+      "steps": []
+    },
+    {
+      "id": "item-mushroom",
+      "group": "Items",
+      "name": "Mushroom",
+      "steps": []
+    },
+    {
+      "id": "item-magic-powder",
+      "group": "Items",
+      "name": "Magic Powder",
+      "steps": []
+    },
+    {
+      "id": "item-shovel-and-flute",
+      "group": "Items",
+      "name": "Shovel and Flute",
+      "steps": []
+    },
+    {
+      "id": "item-magic-mirror",
+      "group": "Items",
+      "name": "Magic Mirror",
+      "steps": []
+    },
+    {
+      "id": "item-bug-catching-net",
+      "group": "Items",
+      "name": "Bug-Catching Net",
+      "steps": []
+    },
+    {
+      "id": "item-book-of-mudora",
+      "group": "Items",
+      "name": "Book of Mudora",
+      "steps": []
+    },
+    {
+      "id": "item-magic-cape",
+      "group": "Items",
+      "name": "Magic Cape",
+      "steps": []
+    },
+    {
+      "id": "item-cane-of-somaria",
+      "group": "Items",
+      "name": "Cane of Somaria",
+      "steps": []
+    },
+    {
+      "id": "item-cane-of-byrna",
+      "group": "Items",
+      "name": "Cane of Byrna",
+      "steps": []
+    },
+    {
+      "id": "item-half-magic-upgrade",
+      "group": "Items",
+      "name": "Half magic upgrade",
+      "steps": []
+    },
+    {
+      "id": "up-bombs-max",
+      "group": "Upgrades",
+      "name": "Bomb capacity at its maximum",
+      "steps": []
+    },
+    {
+      "id": "up-arrows-max",
+      "group": "Upgrades",
+      "name": "Arrow capacity at its maximum",
+      "steps": []
+    },
+    {
+      "id": "up-wallet-999",
+      "group": "Upgrades",
+      "name": "Rupee wallet filled to 999",
+      "steps": []
+    },
+    {
+      "id": "pend-pendant-of-courage",
+      "group": "Pendants",
+      "name": "Pendant of Courage",
+      "steps": []
+    },
+    {
+      "id": "pend-pendant-of-power",
+      "group": "Pendants",
+      "name": "Pendant of Power",
+      "steps": []
+    },
+    {
+      "id": "pend-pendant-of-wisdom",
+      "group": "Pendants",
+      "name": "Pendant of Wisdom",
+      "steps": []
+    },
+    {
+      "id": "crystal-palace-of-darkness",
+      "group": "Crystals",
+      "name": "Crystal: Palace of Darkness",
+      "steps": []
+    },
+    {
+      "id": "crystal-swamp-palace",
+      "group": "Crystals",
+      "name": "Crystal: Swamp Palace",
+      "steps": []
+    },
+    {
+      "id": "crystal-skull-woods",
+      "group": "Crystals",
+      "name": "Crystal: Skull Woods",
+      "steps": []
+    },
+    {
+      "id": "crystal-thieves-town",
+      "group": "Crystals",
+      "name": "Crystal: Thieves' Town",
+      "steps": []
+    },
+    {
+      "id": "crystal-ice-palace",
+      "group": "Crystals",
+      "name": "Crystal: Ice Palace",
+      "steps": []
+    },
+    {
+      "id": "crystal-misery-mire",
+      "group": "Crystals",
+      "name": "Crystal: Misery Mire",
+      "steps": []
+    },
+    {
+      "id": "crystal-turtle-rock",
+      "group": "Crystals",
+      "name": "Crystal: Turtle Rock",
+      "steps": []
+    },
+    {
+      "id": "boss-armos-knights",
+      "group": "Bosses",
+      "name": "Armos Knights",
+      "steps": []
+    },
+    {
+      "id": "boss-lanmolas",
+      "group": "Bosses",
+      "name": "Lanmolas",
+      "steps": []
+    },
+    {
+      "id": "boss-moldorm",
+      "group": "Bosses",
+      "name": "Moldorm",
+      "steps": []
+    },
+    {
+      "id": "boss-agahnim-castle-tower",
+      "group": "Bosses",
+      "name": "Agahnim (Castle Tower)",
+      "steps": []
+    },
+    {
+      "id": "boss-helmasaur-king",
+      "group": "Bosses",
+      "name": "Helmasaur King",
+      "steps": []
+    },
+    {
+      "id": "boss-arrghus",
+      "group": "Bosses",
+      "name": "Arrghus",
+      "steps": []
+    },
+    {
+      "id": "boss-mothula",
+      "group": "Bosses",
+      "name": "Mothula",
+      "steps": []
+    },
+    {
+      "id": "boss-blind",
+      "group": "Bosses",
+      "name": "Blind",
+      "steps": []
+    },
+    {
+      "id": "boss-kholdstare",
+      "group": "Bosses",
+      "name": "Kholdstare",
+      "steps": []
+    },
+    {
+      "id": "boss-vitreous",
+      "group": "Bosses",
+      "name": "Vitreous",
+      "steps": []
+    },
+    {
+      "id": "boss-trinexx",
+      "group": "Bosses",
+      "name": "Trinexx",
+      "steps": []
+    },
+    {
+      "id": "boss-agahnim-ganons-tower",
+      "group": "Bosses",
+      "name": "Agahnim (Ganon's Tower)",
+      "steps": []
+    },
+    {
+      "id": "boss-ganon",
+      "group": "Bosses",
+      "name": "Ganon",
+      "steps": []
+    },
+    {
+      "id": "chests-hyrule-castle-and-passages",
+      "group": "Dungeon chests",
+      "name": "Hyrule Castle and passages chests (10)",
+      "steps": []
+    },
+    {
+      "id": "chests-eastern-palace",
+      "group": "Dungeon chests",
+      "name": "Eastern Palace chests (5)",
+      "steps": []
+    },
+    {
+      "id": "chests-desert-palace",
+      "group": "Dungeon chests",
+      "name": "Desert Palace chests (4)",
+      "steps": []
+    },
+    {
+      "id": "chests-tower-of-hera",
+      "group": "Dungeon chests",
+      "name": "Tower of Hera chests (4)",
+      "steps": []
+    },
+    {
+      "id": "chests-palace-of-darkness",
+      "group": "Dungeon chests",
+      "name": "Palace of Darkness chests (13)",
+      "steps": []
+    },
+    {
+      "id": "chests-swamp-palace",
+      "group": "Dungeon chests",
+      "name": "Swamp Palace chests (9)",
+      "steps": []
+    },
+    {
+      "id": "chests-skull-woods",
+      "group": "Dungeon chests",
+      "name": "Skull Woods chests (7)",
+      "steps": []
+    },
+    {
+      "id": "chests-thieves-town",
+      "group": "Dungeon chests",
+      "name": "Thieves' Town chests (7)",
+      "steps": []
+    },
+    {
+      "id": "chests-ice-palace",
+      "group": "Dungeon chests",
+      "name": "Ice Palace chests (7)",
+      "steps": []
+    },
+    {
+      "id": "chests-misery-mire",
+      "group": "Dungeon chests",
+      "name": "Misery Mire chests (7)",
+      "steps": []
+    },
+    {
+      "id": "chests-turtle-rock",
+      "group": "Dungeon chests",
+      "name": "Turtle Rock chests (11)",
+      "steps": []
+    },
+    {
+      "id": "chests-ganons-tower",
+      "group": "Dungeon chests",
+      "name": "Ganon's Tower chests (26)",
+      "steps": []
+    },
+    {
+      "id": "chests-light-world",
+      "group": "Overworld chests",
+      "name": "Light World overworld chests (35)",
+      "steps": []
+    },
+    {
+      "id": "chests-dark-world",
+      "group": "Overworld chests",
+      "name": "Dark World overworld chests (15)",
+      "steps": []
+    },
+    {
+      "id": "mapcompass-all",
+      "group": "Maps and compasses",
+      "name": "Map and compass of every dungeon",
+      "steps": []
+    }
+  ]
 }
