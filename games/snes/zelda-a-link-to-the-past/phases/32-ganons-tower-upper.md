@@ -33,7 +33,7 @@ Arrows are what kill the goblins on this floor; keep the **Bow** handy.
 
 1. Take the stairs up from the entrance hall. Spikes fill the first room between coloured blocks: hit the **crystal switch** with the **Boomerang** or **Hookshot** to open a safe path, and push the **block on the left side**. The door to the room below opens.
 2. Next room: shoot both goblins with arrows (two normal arrows or one silver arrow each). The doors open. Then the same again in the room to the right, where two eye statues fire beams; kill fast.
-3. Go up, cross the empty corridor and **unlock the door above** with a small key.
+3. Go up and cross the empty corridor. The door above is a big-key door: walk into it and the **Big Key** opens it. It takes no small key.
 4. Long room over a lower level: run to the top, then lower the orange blocks there. Two one-eyed statues wake up: shoot their eyes with arrows. Lift the pot in the middle of the row of skulls to find a **floor switch**, step on it, then climb the ladder at the bottom and run around the top level to the door.
 5. Cannon bridge: dash across with the **Pegasus Boots** and take the stairs up.
 6. Optional refill first: stand just south of the **two blocks at the right end** of the bridge, facing up, and dash into them. The bounce throws you back across the gap onto a ledge. **Bomb** the cracked wall: two **fairies** and a full magic refill inside. **Hookshot** back to the bridge.
@@ -122,7 +122,7 @@ Done when: the worm is beaten and a chest appears on the platform to the south.
 1. **Hookshot** to the chest on the south platform: a **red rupee**. It's the tower's last chest, so the all-chests achievement for this tower unlocks.
 2. Push the blocks out of the way and take the left exit.
 3. Ice, spikes, conveyor belts, bumpers and spiked lizards fill the next room. Go slowly, take the lizards one at a time, and climb the stairs at the top. The Cape makes the run safer.
-4. On the top floor, follow the torch-lit hallway round to the locked door at its end. Don't go in yet.
+4. On the top floor, follow the torch-lit hallway round to the locked door at its end. It is another big-key door, so no small key is needed. Don't go in yet.
 
 Done when: you stand at the door at the end of the top-floor hallway, with all 26 of the tower's chests opened.
 :::

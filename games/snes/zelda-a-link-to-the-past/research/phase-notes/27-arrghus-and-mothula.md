@@ -1,0 +1,14 @@
+# Phase notes — 27-arrghus-and-mothula
+
+Research pass 2026-12-21, from the library and the zelda3 code.
+
+- Swamp route: S001 Swamp Palace (rooms 1B to 2J) and S002 ch. 7 agree: statue room, lever room (already drained), six-block room, waterfall second from right, 2F stairs, 2G corridor, 2H four-ladder pool (skull key on the right-most ladder, locked door on the left-most), 2J, boss. Phase 15 notes leave the 2H key and the last door for here.
+- Watergate: zelda3 dungeon.c `RoomTag_WaterGate` sets the OW 0x3B/0x7B flags and room 0x28's water bit; overworld.c `Module09_LoadAuxGFX` and messaging.c `FluteMenu_LoadSelectedScreen` clear them. So the canal must be reflooded on every visit from outside. A reload inside the dungeon passes neither, so the canal should stay full: written with a fallback and `verify`.
+- Arrghus: 13 small blobs (S001); last form 4 Ice Rod shots (S002, SY-033); hookshot from the sides, not above or below (S001, S002). RA condition (S040): last form damaged only by the Ice Rod, then the maiden.
+- Bee shop: DA-019 room 0x110 (Fire Shield, bee, arrows), bee 10 rupees (DA-018); entrance slot 116 on DW screen 0x5A (entrances.json), one screen west of the Pyramid's north half. No walkthrough describes the doorway: `verify`. S001's bee shop in the village is the GBA-only one, not used.
+- Mothula: 8 Fire Rod hits (S002), spikes don't hurt it (ST-096). Bees: zelda3 sprite_main.c `PlayerBee_HoneInOnTarget` special-cases sprite 0x88; a sting is damage class 1 (2 HP on a 32-HP boss = a quarter of a Fire Rod hit); a shop bee stops after 10 stings, a Good Bee after 20. Plan: 5 Fire Rod hits (20), then up to 6 stings; second bee as a buffer. Bee numbers are code-only: `verify` on the boss step.
+- Skull Woods part 2 route: S002 ch. 8.2 (bridge-room door with the spare key, star order, torches with Lamp plus Fire Rod, slash the north wall, Gibdo key, skull-pot magic, hole). Redux MD-052 (room 0x49, statues in place of small blocks) written as a variant in the walk step, per the phase 16 writer.
+- Redux MD-026 (Mothula takes the strongest sword's damage) doesn't matter with the Master Sword; not written. Ocarina rename (MD-060) in variants.
+- Coverage and the one-achievement rule: `-arrghus` i-only-have-ice-for-you + boss-arrghus; new `-arrghus-no-damage` bested-arrghus; new `-swamp-crystal` crystal-in-the-swamp + hc-swamp-palace + crystal-swamp-palace. Same for the woods: `-mothula` oprahs-dramatic-gift-reveal + boss-mothula; new `-mothula-no-damage` bested-mothula; new `-woods-crystal` crystal-in-the-woods + hc-skull-woods + crystal-skull-woods.
+- Skeleton changes: added `-swamp-walk` and `-woods-walk` (walks split from the saves), the two no-damage steps and the two crystal steps.
+- Verify: `27-arrghus-and-mothula-swamp-walk` (canal after a reload); `27-arrghus-and-mothula-bees` (shop door); `27-arrghus-and-mothula-mothula` (bee damage and sting limit).
