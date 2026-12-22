@@ -1,30 +1,82 @@
-# Source manifest
+# Source manifest — The Legend of Zelda: Link’s Awakening (Switch, 2019)
+
+Stage 2, 2026-12-22. Source IDs are permanent.
 
 ## Private library
 
-- Location: source-notes/ (git-ignored)
-- Backup/restore: not configured
-- Availability: not checked
+- Location: `research/source-notes/` (git-ignored): `cap/zd/` (S001), `cap/gg/` (S002), `cap/ref/` (S003, S004), `cap/las-randomizer/` (D01 clone), `decoded-checks.json` (D01 parsed), `device-findings.md` (device batch notes), `tools/cap-gg.cjs` (S002 capture script).
+- Backup/restore: not configured. To rebuild: `node tools/cap-gg.cjs cap/gg <paths from gg-toc>` re-fetches S002 (plain HTTP works). S001, S003 and S004 return 403 to plain fetches: re-read them in the built-in browser one page at a time (main-content `innerText`). D01: `git clone --depth 1 https://github.com/Owen-Splat/LAS-Randomizer cap/las-randomizer` and re-run the parse in data.md.
+- Availability: present on this PC, 2026-12-22.
 
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
+All web captures are text extractions of the page body (headings, paragraphs, lists, table cells). Images and maps are missing.
 
-## Sources
+## Independence
 
-Add one entry per stable source ID:
+S001 (Zelda Dungeon) and S002 (Gamer Guides) are different publishers with original text: they are the two independent complete walkthroughs. S003 (Zelda Wiki) is a third, community-edited source. D01 is a community tool built from the game's files, independent of all three in origin.
 
-### S001 — <title>
+## Batches
 
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+| Batch | IDs | Research files |
+|---|---|---|
+| Walkthroughs | S001, S002 | stages.md, missables.md |
+| Reference and coverage | S001 wiki pages, S002 appendix, S003, D01 | coverage.md, systems.md, difficulty.md, endgame.md, rates.md, ../coverage.json |
+| Device | S100+ | device-compat.md |
+| Game data | D01 | data.md |
 
-A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
+### S001 — Link’s Awakening Walkthrough, Zelda Dungeon
+
+- URL: https://www.zeldadungeon.net/links-awakening-walkthrough/ (chapters tail-cave, bottle-grotto, key-cavern, anglers-tunnel, catfishs-maw, face-shrine, eagles-tower, turtle-rock, the-awakening)
+- Author / underlying source: Zelda Dungeon staff, original text. Also its LA wiki pages Heart Pieces, Secret Seashells, Trading Sequence, Items, Bosses.
+- Game edition, platform and patch: Nintendo Switch remake (index page says so); no update number named.
+- Accessed: 2026-12-22 (built-in browser; curl 403)
+- Capture status: extraction
+- Capture path: source-notes/cap/zd/S001-zd-*.txt (9 chapters, index, 5 wiki pages)
+- Capture completeness / missing material: images and the interactive map missing. Not captured: ZD wiki Characters, Enemies, Photographs pages; interactive map (https://www.zeldadungeon.net/maps/la/).
+- Reviewed sections: see stages.md and coverage.md headers.
+- Shared origins / independence: independent of S002.
+- Original research files and claim IDs: stages.md, missables.md, coverage.md
+- Evidence locators: chapter slug plus section heading
+- Next action: none.
+
+### S002 — The Legend of Zelda: Link’s Awakening guide, Gamer Guides
+
+- URL: https://www.gamerguides.com/the-legend-of-zelda-links-awakening/guide (25 pages: walkthrough by instrument chapter, including Color Dungeon and Loose Ends; appendix bosses, enemies, Pieces of Heart, Secret Seashells, Dungeon Maker overview; guide version history)
+- Author / underlying source: Shane Williams (Gamer Guides), original text.
+- Game edition, platform and patch: Nintendo Switch remake; guide version history dated December 2019.
+- Accessed: 2026-12-22 (plain HTTP via tools/cap-gg.cjs)
+- Capture status: extraction
+- Capture path: source-notes/cap/gg/S002-gg-<section>--<page>.txt
+- Capture completeness / missing material: images (captions kept as `[img: …]`). The guide has no dedicated Chamber Stone, figurine, Trendy Game or fishing pages beyond the walkthrough text.
+- Reviewed sections: see stages.md and coverage.md headers.
+- Shared origins / independence: independent of S001.
+- Original research files and claim IDs: stages.md, missables.md, coverage.md
+- Evidence locators: page slug plus section heading
+- Next action: none.
+
+### S003 — Zelda Wiki (zeldawiki.wiki) reference pages
+
+- URL: https://zeldawiki.wiki/wiki/<title>: Secret Seashell, Piece of Heart, Heart Container, Chamber Stone, Chamber Dungeon, Dampé, Figurine (disambiguation only), Trendy Game, Fishing Hole, Fishing, Trading Quest, Hero Mode, Golden Leaf, Magic Powder, Bomb, Bomb Bag, Arrow, Quiver, Secret Medicine, Rapids Ride, Seashell Mansion, Color Dungeon, Raccoon, The Legend of Zelda: Link's Awakening (Nintendo Switch), and the original game's page.
+- Author / underlying source: community wiki; cites the games and official guides.
+- Game edition, platform and patch: pages cover the 1993, DX and 2019 versions; only 2019 statements are used.
+- Accessed: 2026-12-22 (built-in browser; curl 403)
+- Capture status: extraction
+- Capture path: source-notes/cap/ref/S003-zw-*.txt
+- Capture completeness / missing material: no LA figurine list (the Figurine page is a disambiguation).
+- Reviewed sections: see coverage.md and systems.md.
+- Shared origins / independence: independent of S001 and S002 in text.
+- Next action: none.
+
+### S004 — StrategyWiki, The Legend of Zelda: Link's Awakening (Nintendo Switch)
+
+- URL: https://strategywiki.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening_(Nintendo_Switch)
+- Capture status: extraction (hub page only), source-notes/cap/ref/S004-sw-index.txt
+- Finding: a stub (completion 0) whose contents point at the original 1993/DX guide. Not used as a Switch walkthrough.
+- Accessed: 2026-12-22
+
+### D01 — LAS Randomizer logic
+
+See data.md → D01. https://github.com/Owen-Splat/LAS-Randomizer at 9ca45b8 (2025-07-31). Clone at source-notes/cap/las-randomizer/.
+
+### D02 — la-re-notes datasheets
+
+See data.md → D02. https://github.com/leoetlino/la-re-notes (master, last push 2019-10-31), `data/datasheets/`. Fetched 2026-12-22 with curl from raw.githubusercontent.com: CranePrize, CranePrizeFeaturedPrizeGroup1/2, FishingFish, ItemDrop, Items, MapPieceClearReward, ShopItem, ShopPanelItem, WarpPoint, UiMemoryHearts, UiMemoryShells, Conditions, PanelStone, GlobalFlags. Capture path: source-notes/cap/la-re-notes/ (git-ignored). Restore: re-run the same curl per sheet. Used by coverage.md, systems.md, difficulty.md, endgame.md, rates.md.
