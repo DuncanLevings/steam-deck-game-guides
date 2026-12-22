@@ -3,7 +3,7 @@
 Stage 1 complete (owner, 2026-12-22).
 
 - **Edition / version / DLC:** Nintendo 3DS remake, USA release. No DLC exists. Region/language: USA, English. The exact cartridge/eShop revision is read from the owner's dump in Stage 2 (`research/data.md`) and pinned there; Ocarina ReFramed's regional build is matched to it.
-- **Game data:** the owner supplies their own dump. Stage 2 decodes it first (`research/data.md`): hash, revision, tools and validated tables. Decoded files, the dump and in-game text are never committed.
+- **Game data:** owner dump received 2026-12-22: USA, title version v0.1.0, encrypted legit CIA (`research/data.md`). Stage 2 decodes it first (`research/data.md`): hash, revision, tools and validated tables. Decoded files, the dump and in-game text are never committed.
 - **Runtime:** agent researches and recommends at the gate (draft: Azahar). Dual-screen layout chosen per `docs/agents/research-and-sourcing.md` → Dual-screen systems.
 - **Mods planned:** **Ocarina ReFramed**, single-screen variant, as an in-app toggle (slate-approved enhancement). Vanilla and ReFramed both supported; ReFramed-only text sits behind `when="mod:ocarina-reframed"`. Stage 2 checks its USA build, item use, ocarina input and the Master Quest transition.
 - **Already tested on the Steam Deck?:** no (agent researches compatibility)
