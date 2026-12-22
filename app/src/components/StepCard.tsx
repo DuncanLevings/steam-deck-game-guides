@@ -158,11 +158,16 @@ function ChoiceButtons({ m, prog, s }: { m: GameManifest; prog: GameProgress; s:
 }
 
 function LearnChips({ m, learn }: { m: GameManifest; learn: string[] }) {
+  const topicOf = (l: string) => l.replace(/^hb:/, '').split('#')[0];
   return (
     <div class="learn-links">
       {learn.map((l) => {
         const [topic, anchor] = l.replace(/^hb:/, '').split('#');
-        const title = m.handbook.find((h) => h.id === topic)?.title ?? topic;
+        const topicTitle = m.handbook.find((h) => h.id === topic)?.title ?? topic;
+        // Two links into one topic would read the same, so name the section.
+        const repeated = anchor && learn.filter((x) => topicOf(x) === topic).length > 1;
+        const section = repeated ? anchor.replace(/-/g, ' ') : '';
+        const title = section ? `${topicTitle}: ${section[0].toUpperCase()}${section.slice(1)}` : topicTitle;
         return (
           <button key={l} class="learn-link" onClick={() => openSheet({ kind: 'hb', game: m.id, topic, anchor })}>
             <Icon name="book" size={15} /> Read first: {title}
