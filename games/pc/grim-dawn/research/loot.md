@@ -75,6 +75,8 @@ From the final sheet (VLJzWyMN), the levelling sheet and the brackets in build-n
 
 Only items whose data shows a fixed source on or near the route (≤40 creature sources, or a faction quartermaster). Stats are the ones that matter for this build. "R/E/L" = Rare/Epic/Legendary. Faction items need the reputation tier shown.
 
+Corrected 2026-12-22: pet figures are for the version at the level in the Req. column (D001 `petBonusName` records). Seven rows had quoted the level-70 version. Not re-checked: Ixall's Dominion, Zantarin's Mantle.
+
 **Levels 1-30 (skeleton phase)**
 
 | Item | Req. | Build stats | Source (per kill) | Route |
@@ -82,7 +84,7 @@ Only items whose data shows a fixed source on or near the route (≤40 creature 
 | Warden's Judgment (R mace) | 12 | +3 Raise Skeletons | Warden Krieg ~100% | 03-act-1-warden |
 | Korvaak's Burning-Blade (R dagger) | 20 | +3 Raise Skeletons | Korvaak "Ascended" heroes 15% | 05-07 (Korvan regions) |
 | Bloodsworn Codex | 20 | above | above | 14 |
-| Spectral Crown (R helm) | 30 | +3 Raise Skeletons, pets +40% damage, +14% health | Wraith of Sorrows ~100% | 14-act-3-darkvale (A Stranger in Need) |
+| Spectral Crown (R helm) | 30 | +3 Raise Skeletons, pets +32% damage, +12% health | Wraith of Sorrows ~100% | 14-act-3-darkvale (A Stranger in Need) |
 | Death-Watcher Pendant (R amulet) | 30 | +1 Necromancer | Master Ravok ~100%; Order heroes 30% | 14-act-3-darkvale-ravok (Kymon pick: Normal and Elite) |
 | Ascended Casque (R helm) | 18 | +3 Spectral Binding | outlaw "aether-touched" heroes 15% | Acts 2-3 (Arkovian Foothills to Rotting Croplands regions) |
 | Marrow Band (E ring), Acolyte's Cord (E belt) | 14, 17 | +2 Raise Skeletons, pet health (Band also +2 Briarthorn) | random Epics, no fixed source | worth equipping if they drop |
@@ -92,12 +94,13 @@ Only items whose data shows a fixed source on or near the route (≤40 creature 
 | Item | Req. | Build stats | Source | Route |
 |---|---|---|---|---|
 | Zaria's Pendant | 32 | above | Zaria | 14 |
-| Rhowari Void Codex (R off-hand) | 35 | pets +36% damage, +12% health, +9% attack speed | Rovers, Respected | Rovers reputation |
-| Rhowari Shoulderguard (R) / Rhowari Cuirass (R) | 35 | +2 Briarthorn, pets +28% / +2 Undead Legion, pets +35% | Rovers, Respected | Rovers reputation |
+| Bloodsworn Signet (R ring) | 35 | pets +32% damage, +8% health, +3 Emboldening Presence | Thall'Nosh 30% | 14-act-3-darkvale-karroz |
+| Rhowari Void Codex (R off-hand) | 35 | pets +18% damage, +8% health, +7% attack speed | Rovers, Respected | Rovers reputation |
+| Rhowari Shoulderguard (R) / Rhowari Cuirass (R) | 35 | +2 Briarthorn, pets +18% / +2 Undead Legion, pets +20% | Rovers, Respected | Rovers reputation |
 | Rhowari Lifecaller (E amulet) | 40 | +2 Briarthorn, pets +18% damage, +5% attack speed | Rovers, Honored | 18 (Rhowari Legacy needs Honored anyway) |
-| Bargoll's Core (R scepter) | 40 | +3 Blight Fiend, pets +35% | Bargoll 33% | hidden area south-east of the Ugdenbog riftgate: on the route in 31, reachable from 23 |
-| Bound Wraith (R off-hand) | 40 | +3 Raise Skeletons, pets +44% | Ugdall 50% (if banished); Vengeful Spirit; Vladris bounty 15% | 23-aom-ugdenbog-ugdall |
-| Ascendant Cowl (R helm) | 40 | +3 Undead Legion, +3 Briarthorn, pets +40% | Malmouth "Ascendant" heroes 7.4% | 24-26 |
+| Bargoll's Core (R scepter) | 40 | +3 Blight Fiend, pets +25% | Bargoll 33% | hidden area south-east of the Ugdenbog riftgate: on the route in 31, reachable from 23 |
+| Bound Wraith (R off-hand) | 40 | +3 Raise Skeletons, pets +32% | Ugdall 50% (if banished); Vengeful Spirit; Vladris bounty 15% | 23-aom-ugdenbog-ugdall |
+| Ascendant Cowl (R helm) | 40 | +3 Undead Legion, +3 Briarthorn, pets +32% | Malmouth "Ascendant" heroes 7.4% | 24-26 |
 | Wendigo Gaze | 40 | above | above | 22-23 |
 | Ixall's Dominion (R amulet) | 40 | +1 all skills, pets +40% | Ixall (nemesis) ~100% | 48-superbosses-1 (Korvan nemesis) |
 | Nyarlathon's Eye / Gaze (R helm) | 40 | +1 Necromancer / +1 Shaman | Nyarlathon ~100%; Kruul 10-20% | 52-superbosses-2 |
@@ -105,7 +108,7 @@ Only items whose data shows a fixed source on or near the route (≤40 creature 
 | Chains of Brandis (R belt) | 50 | +1 Shaman | Watcher Brandis ~100% | 20-port-valbury |
 | Zantarin's Mantle (R shoulders) | 50 | +3 Blight Fiend, pets +40% damage, +10% speed | Zantarin, the Order's nemesis ~100% | appears once the Order of Death's Vigil turns hostile (the Kymon pick on Normal/Elite); no route step |
 | Ignus' Shoulderguards (R) | 50 | +3 Briarthorn | Curate Ignus, Kymon's nemesis ~100% | Kymon hostile (the Order pick on Ultimate); no route step |
-| Legion Hand Cannon / Legion Voidcutter (R) | 50 | pets +36% (and +12% health / +9% attack speed) | Black Legion, Respected | 13-15 reputation |
+| Legion Hand Cannon / Legion Voidcutter (R) | 50 | pets +27% (and +10% health / +7% attack speed) | Black Legion, Respected | 13-15 reputation |
 
 **Levels 55-75**
 

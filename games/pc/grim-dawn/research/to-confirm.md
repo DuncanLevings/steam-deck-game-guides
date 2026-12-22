@@ -148,9 +148,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 ### murmur-levelling-binding (build)
 - Which skill Murmur is bound to while levelling (the final sheet binds it to Wind Devil, which the brackets don't take). To be confirmed while playing.
 
-### base-game-respec-price (build)
-- The base game's skill-refund price per point (rising scale) for the level-50 respec without Grimarillion. To be confirmed while playing.
-
 ### medusas-sash-resists (build)
 - Medusa's Sash's rolled resistances against the belt it replaces; rebalance resistances when equipping. To be confirmed while playing.
 

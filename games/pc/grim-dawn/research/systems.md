@@ -205,6 +205,5 @@ Where the game data and a web source disagree, the game data wins.
 ## Open items from this sweep
 - `faction-choice-per-difficulty`: does reputation and the Vigil/Kymon, Barrowholm, Outcast and cult choice reset on each difficulty?
 - `crucible-wave-count`: the top wave in 1.3.1.2.
-- The respec price ladder (base game only; free in Grimarillion).
 - The top Shattered Realm shard and Waystone tiers in 1.3.1.2.
 - The cauldron's location; the bounty limits.
