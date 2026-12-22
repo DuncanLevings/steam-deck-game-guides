@@ -21,7 +21,7 @@ On Hero Mode the beam is less reliable than usual, because full hearts are harde
 
 **The Mirror Shield** replaces it as the seventh dungeon's item. It also reflects beams the old one can't stop, and in that dungeon's boss fight it keeps Link from being blown off the tower by gusts.
 
-The village shop also sells a shield, as a replacement if yours is ever taken. The sources don't say what can take it; if it happens, buy a new one before the next fight.
+**Like Likes eat the first shield.** These blob-like enemies swallow Link if he walks into them, and while he struggles free they can eat the ordinary shield. Beat that same Like Like straight away to get it back. If it's gone, the village shop sells a replacement once you've owned a shield (the Trendy Game crane also has one as a prize); buy it before the next fight. The **Mirror Shield** can't be eaten, so from the seventh dungeon on this stops mattering. See [Combat](hb:03-combat-and-enemies#sword-and-shield).
 
 ## Power Bracelet levels
 

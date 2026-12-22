@@ -2,24 +2,11 @@
 id: 25-bird-key
 title: "Tal Tal Mountains and the Bird Key"
 spoilerTitle: "The mountain heights"
-summary: "Buy the Shovel back, sweep the mountain seashells with the rooster, find the Bird Key and fill all three bottles before the tower."
-est: 55m
+summary: "Sweep the mountain seashells with the rooster, find the Bird Key and fill all three bottles before the tower."
+est: 50m
 ---
 
 The rooster lifts you over the mountain gaps to the Bird Key and four seashells. A fairy fountain on the way fills every bottle for the seventh dungeon.
-
-::area[Toronbo Shores]{ends="you warp to the mountains"}
-
-:::step{#25-bird-key-shovel kind=prep priority=required est=5m learn="hb:10-trading-sequence#the-boomerang-swap" at="On the way out of Mabe Village"}
-### Buy the Shovel back from the Goriya
-You need the Shovel again for a warp point on this trip and a buried seashell in the next phase. You keep the Boomerang.
-
-1. Have **300 rupees**.
-2. With the rooster following, walk south out of Mabe Village to **Toronbo Shores** and go to the cave east of the spot where you found your sword: the one whose wall you bombed to meet the hidden **Goriya**.
-3. Talk to him and pay **300 rupees** for the **Shovel**.
-
-Done when: the Shovel is back on your item screen and the Boomerang is still there.
-:::
 
 ::area[Eastern Tal Tal]{ends="you climb back down the tall ladder"}
 

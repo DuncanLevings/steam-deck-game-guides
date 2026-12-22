@@ -61,7 +61,7 @@ Done when: the mini-boss is defeated and the door above is open.
 ::::step{#15-anglers-tunnel-flippers kind=collect priority=required est=4m collects="item-flippers" learn="hb:05-items#flippers" at="Lever room"}
 ### Pull the lever and take the Flippers
 1. Go up into the lever room. Fireballs fly across it.
-2. Get past the closing blocks and open the chest beyond: the **Flippers**. They're always on: deep water no longer drowns you, and you can dive.
+2. Get past the closing blocks and open the chest beyond: the **Flippers**. They're always on: deep water no longer drowns you, and **B** (the Deck's **A**) dives while you swim.
 
 :::plan
 Grab the lever with the Power Bracelet and pull it back **as far as it goes**. Let go and run straight **left** through the door before the blocks slide shut. Beat the red Zols and open the chest.

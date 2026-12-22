@@ -4,7 +4,7 @@ Original summary, Stage 2, 2026-12-22. No levels or experience: the grinds are *
 
 ## 1. What 100% costs
 
-- **RT-001 Fixed spending: 10,640 rupees.**
+- **RT-001 Fixed spending: 10,640 rupees.** (Stage 4 change: 10,540, since the Shovel comes back from the shop for 200 instead of the Goriya for 300; skeleton-coverage.md → Change during Stage 4.)
 
   | Purchase | Rupees | Source |
   |---|---|---|

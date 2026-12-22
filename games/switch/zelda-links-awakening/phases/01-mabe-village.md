@@ -3,7 +3,7 @@ id: 01-mabe-village
 title: "Mabe Village and the beach"
 spoilerTitle: "Waking up"
 summary: "Get the shield and sword, take the village's early heart pieces and seashells, start the trading sequence and catch the first fish."
-est: 50m
+est: 60m
 ---
 
 Hero Mode makes every early heart count, so the village's cheap pieces come first: the well, the crane game and the fishing pond. The first three trades and the first bottle are here too.
@@ -28,7 +28,7 @@ From here on, every hit costs Link twice as much as on Normal, and cutting grass
 2. Head south, jumping down the ledges, until you reach the beach. Then walk east (right) along the sand.
 3. Spiky **Sea Urchins** block the way. Hold up the shield (**R**) and walk into them to push them aside. Don't touch them without it.
 4. The **Owl** stops you near the sword and tells you to head north to the **Mysterious Forest**. Every conversation is kept in the map's **Memories**.
-5. Pick up the **Sword** stuck in the sand. Press **B** to swing it; hold **B** and let go for a spin attack.
+5. Pick up the **Sword** stuck in the sand. Swing it with **B** (the Deck's **A** button); hold **B** and let go for a spin attack. The shield is **R** (the Deck's **R1**); see [Controls](hb:02-basics#controls).
 
 Done when: you have the sword.
 :::

@@ -3,7 +3,7 @@ id: 14-dampe-and-the-waterfall
 title: "Dampé's challenges and the waterfall"
 spoilerTitle: "Up the mountain"
 summary: "Finish Dampé's first level for a seashell and a Piece of Heart, open the waterfall and climb to the fourth dungeon."
-est: 60m
+est: 65m
 ---
 
 Dampé's Shack sits on the way to the waterfall, so the challenges the third dungeon opened are cleared here first. The climb trades the Pineapple on.

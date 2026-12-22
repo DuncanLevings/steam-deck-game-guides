@@ -51,7 +51,7 @@ Sold at the Town Tool Shop for **200 rupees**; the route buys it as soon as it c
 - **Secret Seashells** are buried in 14 spots on the island; the Shovel is the only way to get them (see [Seashells](hb:09-seashells-and-the-mansion#where-seashells-hide)).
 - Rupees turn up in some spots, and the Slime Key and the warp point near the seventh dungeon are dug up too.
 
-This route **trades the Shovel away** for the Boomerang once the digs it can reach are done, then **buys it back for 300 rupees** for the last dig (see [The Boomerang swap](hb:10-trading-sequence#the-boomerang-swap)).
+This route **trades the Shovel away** for the Boomerang once the digs it can reach are done, then **buys a new one at the Town Tool Shop for 200 rupees** in the next phase, which also brings out the Bow (see [The Boomerang swap](hb:10-trading-sequence#the-boomerang-swap)).
 
 ## Bow
 

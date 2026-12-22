@@ -94,3 +94,9 @@ See data.md → D02. https://github.com/leoetlino/la-re-notes (master, last push
 - URL: https://gamefaqs.gamespot.com/switch/258622-the-legend-of-zelda-links-awakening/answers/628726-is-there-a-death-counter
 - Capture status: relay (R01 response). Accessed 2026-12-22.
 - Used for: the file’s grave icon is the death counter; to-confirm.md (death count).
+
+### S123 to S131 — Controls and Like Like pass (Stage 4)
+
+- S123 Nintendo gameplay page, S124 gamepressure controls, S125 Zelda Dungeon wiki LA (Switch), S126 Zelda Wiki Spin Attack / Ocarina, S127 Game8 (search summaries), S128 Zelda Wiki Diving, S129 LAS Recomp input and menu source (fe43794), S130 Zelda Wiki Like Like (built-in browser), S131 Zelda Dungeon Like Like.
+- Capture status: read once 2026-12-22, not kept (short facts only); URLs and sections in device-compat.md → Sources.
+- Claims: device-compat.md DC-084 to DC-093.

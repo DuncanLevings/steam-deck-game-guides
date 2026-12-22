@@ -3,7 +3,7 @@ id: 26-eagles-tower
 title: "Eagle's Tower"
 spoilerTitle: "The seventh dungeon"
 summary: "Bring the tower down with the iron ball, take the Mirror Shield and beat the boss on the roof for the Organ of Evening Calm."
-est: 75m
+est: 80m
 ---
 
 The tower's puzzle is carrying one iron ball to four pillars. The Mirror Shield it holds is what keeps you on the roof in the last fight.

@@ -276,3 +276,7 @@ The money phases (32, 34, 36, 37) are marked `grind / required` because the seve
 ## Owner decision (2026-12-22)
 
 Skeleton approved as recommended: Blue tunic in phase 12, Shovel traded for the Boomerang in phase 19 and bought back in phase 25, Bow in phase 20, shop Chamber Stones after Turtle Rock funded by Dampé Level 4 and Ol' Baron fishing. The single-source Rapids repeat payout (S121) is not routed.
+
+## Change during Stage 4 (2026-12-22)
+
+D02 `Conditions` (ShopShovelCondition: shield and no Shovel; ShopBowCondition: Shovel and no Bow) shows the shop restocks a Shovel for 200 once the Goriya has yours, and the Bow only appears while you own one. Phase 20 now buys a new Shovel (200) and then the Bow; the planned Goriya buy-back (`25-bird-key-shovel`, 300) was dropped before publication. Fixed spending (RT-001) falls by 100.

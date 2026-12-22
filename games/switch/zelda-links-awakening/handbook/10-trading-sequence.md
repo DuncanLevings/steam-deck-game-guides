@@ -44,7 +44,7 @@ Each line is: what you get, from whom, for what. The route's phase is in bracket
 
 :spoiler[**Why you want it.** The Boomerang flies out and back, hurts most enemies hard, grabs items from a distance and turns some sparking enemies into fairies. It's one of the strongest weapons in the game and stays useful to the end (see [Boomerang](hb:05-items#boomerang)).]
 
-:spoiler[**What to give up.** The Goriya keeps the item you hand over, so give him the one you'll miss least. In this version you can **buy it back from him for 300 rupees** whenever you like. The route gives him the **Shovel** in phase 19, after finishing every dig it can reach by then, and buys it back in phase 25 for the last dig on the mountain. Most digs are done by then, and nothing else you own can be spared as easily.]
+:spoiler[**What to give up.** The Goriya keeps the item you hand over, so give him the one you'll miss least. In this version you can **buy it back from him for 300 rupees** whenever you like. The route gives him the **Shovel** in phase 19, after finishing every dig it can reach by then, and buys a new Shovel at the Town Tool Shop (200 rupees) in phase 20, which is cheaper than the Goriya's price. Most digs are done by then, and nothing else you own can be spared as easily.]
 
 :spoiler[The Goriya takes an item from your item buttons. Before you talk to him, put the Shovel on one of them. The sources don't say how he picks between the two buttons in this version: if he names anything but the Shovel, say no, move the Shovel to the other button and talk again. To be confirmed while playing.]
 

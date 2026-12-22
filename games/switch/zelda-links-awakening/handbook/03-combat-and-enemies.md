@@ -18,7 +18,7 @@ Combat is real time and up close. The sword (**B**) is your main weapon all game
 ## Spin attack and dash attack
 
 - **Spin attack.** Hold **B** until the sword glows, then let go: Link spins and hits everything around him. A few enemies (the mirror-image Mimics) can only be beaten with it. Charge it while walking towards a group, then let go when they're in reach.
-- **Dash attack.** With the Pegasus Boots, hold the Boots button: Link runs, sword pointed forward, and anything in front takes a hit. The dash also breaks crystal blocks and knocks things out of trees. It's fast but commits you to a straight line, so use it on enemies in front of you, not on groups.
+- **Dash attack.** With the Pegasus Boots, hold **L** (the Deck's **L1**): Link runs, sword pointed forward, and anything in front takes a hit. The dash also breaks crystal blocks and knocks things out of trees. It's fast but commits you to a straight line, so use it on enemies in front of you, not on groups.
 - **Jumping.** With Roc's Feather on an item button, Link jumps over low attacks, spiked floors and gaps. A jump is also the escape from enemies that grab or suck you in.
 
 ## Enemies that need a trick
@@ -26,6 +26,7 @@ Combat is real time and up close. The sword (**B**) is your main weapon all game
 Most enemies die to the sword. These don't, or are much easier with the right move:
 
 - **Spiked Beetles**: hold the shield and let them run into it; they flip over, then hit them.
+- **Like Likes**: never walk into one. It swallows Link and can eat the ordinary shield (not the Mirror Shield). Hit it from range with the Boomerang, Magic Powder or the Magic Rod, or with sword swings from just outside its reach; if it does take the shield, kill it at once to get the shield back, or buy another at the village shop.
 - **Hardhat Beetles**: the sword only pushes them. Knock them back into a pit or off a ledge.
 - **Buzz Blobs** (electric blobs): touching them shocks you. Sprinkle Magic Powder on one and it turns into a harmless Cukeman that you can then cut down.
 - **Boos** (dungeon ghosts): light the room's torches with Magic Powder or the Magic Rod and they vanish.

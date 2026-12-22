@@ -3,7 +3,7 @@ id: 06-bracelet-errands
 title: "Bracelet errands and the Shovel"
 spoilerTitle: "Errands in the village"
 summary: "Use the Power Bracelet for nearby hearts and a capacity upgrade, take BowWow home, and buy the Shovel, bombs and the shop's Piece of Heart."
-est: 60m
+est: 65m
 ---
 
 Two pieces of heart and the shop's piece come straight after the second dungeon, which keeps Hero Mode's double damage in check. The Shovel and bombs then open most of the island's seashells.

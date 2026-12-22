@@ -3,7 +3,7 @@ id: 18-catfishs-maw
 title: "Catfish's Maw"
 spoilerTitle: "The fifth dungeon"
 summary: "Clear the fifth dungeon, win the Hookshot from Master Stalfos, and take the Wind Marimba and a Heart Container."
-est: 65m
+est: 75m
 ---
 
 Master Stalfos runs three times before he gives up the Hookshot. The Hookshot then opens most of the remaining caves.
