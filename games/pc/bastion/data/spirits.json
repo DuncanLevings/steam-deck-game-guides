@@ -1,0 +1,165 @@
+{
+  "id": "spirits",
+  "entries": [
+    {
+      "id": "squirt-cider",
+      "name": "Squirt Cider",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "effect": "+10 maximum health",
+      "where": "Already in the Distillery",
+      "rating": "Main pick"
+    },
+    {
+      "id": "dreadrum",
+      "name": "Dreadrum",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "effect": "+10% critical chance at full health",
+      "where": "Already in the Distillery",
+      "rating": "For some fights"
+    },
+    {
+      "id": "fetching-fizz",
+      "name": "Fetching Fizz",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "effect": "Pulls in stray Fragments",
+      "where": "Already in the Distillery",
+      "rating": "Low value"
+    },
+    {
+      "id": "hearty-punch",
+      "name": "Hearty Punch",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "effect": "+1 Chance to Carry On; a defeat also damages foes around you",
+      "where": "Build the Distillery",
+      "rating": "Main pick"
+    },
+    {
+      "id": "cinderbrick-stout",
+      "name": "Cinderbrick Stout",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "effect": "+33% speed while defending",
+      "where": "Build the Distillery",
+      "rating": "For some fights"
+    },
+    {
+      "id": "werewhiskey",
+      "name": "Werewhiskey",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "effect": "Every hit is critical while you are below 33% health",
+      "where": "Build the Distillery",
+      "rating": "For some fights"
+    },
+    {
+      "id": "lunkhead-liqueur",
+      "name": "Lunkhead Liqueur",
+      "firstSeen": "06-cinderbrick-fort",
+      "effect": "+100% counter damage",
+      "where": "Lost-and-Found",
+      "rating": "For some fights",
+      "cost": 200
+    },
+    {
+      "id": "bastion-bourbon",
+      "name": "Bastion Bourbon",
+      "firstSeen": "06-cinderbrick-fort",
+      "effect": "Health Tonics heal fully, and you carry 2 more",
+      "where": "Lost-and-Found",
+      "rating": "Main pick",
+      "cost": 300
+    },
+    {
+      "id": "whale-ale",
+      "name": "Whale Ale",
+      "firstSeen": "06-cinderbrick-fort",
+      "effect": "+25% Secret Skill damage",
+      "where": "Lost-and-Found",
+      "rating": "For some fights",
+      "cost": 350
+    },
+    {
+      "id": "stabsinthe",
+      "name": "Stabsinthe",
+      "firstSeen": "06-cinderbrick-fort",
+      "effect": "Needles hit nearby foes when you are hurt",
+      "where": "Lost-and-Found",
+      "rating": "Low value",
+      "cost": 400
+    },
+    {
+      "id": "mender-mead",
+      "name": "Mender Mead",
+      "firstSeen": "12-point-lemaign",
+      "effect": "Counters heal a little",
+      "where": "Upgraded Lost-and-Found",
+      "rating": "For some fights",
+      "cost": 250
+    },
+    {
+      "id": "leechade",
+      "name": "Leechade",
+      "firstSeen": "12-point-lemaign",
+      "effect": "Every hit heals a little, but Health Tonics heal 66% less",
+      "where": "Upgraded Lost-and-Found",
+      "rating": "Main pick",
+      "cost": 1000
+    },
+    {
+      "id": "graver-gimlet",
+      "name": "Graver Gimlet",
+      "firstSeen": "12-point-lemaign",
+      "effect": "5% chance on a kill of +200% damage for 3 seconds",
+      "where": "Upgraded Lost-and-Found",
+      "rating": "Low value",
+      "cost": 750
+    },
+    {
+      "id": "bull-brandy",
+      "name": "Bull Brandy",
+      "firstSeen": "12-point-lemaign",
+      "effect": "15% less damage taken",
+      "where": "Upgraded Lost-and-Found",
+      "rating": "Main pick",
+      "cost": 500
+    },
+    {
+      "id": "falling-malt",
+      "name": "Falling Malt",
+      "firstSeen": "15-mount-zand",
+      "effect": "Less fall damage; +200% damage landing on foes",
+      "where": "Upgraded Distillery",
+      "rating": "Low value"
+    },
+    {
+      "id": "black-rye",
+      "name": "Black Rye",
+      "firstSeen": "15-mount-zand",
+      "effect": "You carry 2 more Black Tonics",
+      "where": "Upgraded Distillery",
+      "rating": "Main pick"
+    },
+    {
+      "id": "lifewine",
+      "name": "Lifewine",
+      "firstSeen": "15-mount-zand",
+      "effect": "Survive one blow that would defeat you; heal to reset it",
+      "where": "Upgraded Distillery",
+      "rating": "Main pick"
+    },
+    {
+      "id": "doomshine",
+      "name": "Doomshine",
+      "firstSeen": "24-new-game-plus",
+      "effect": "+10% critical chance, but −10 maximum health",
+      "where": "New Game Plus and Score Attack, from the start",
+      "rating": "For some fights"
+    },
+    {
+      "id": "cham-pain",
+      "name": "Cham-Pain",
+      "firstSeen": "24-new-game-plus",
+      "effect": "+25% damage, but one less Chance to Carry On",
+      "where": "New Game Plus and Score Attack, from the start",
+      "rating": "For some fights"
+    }
+  ]
+}

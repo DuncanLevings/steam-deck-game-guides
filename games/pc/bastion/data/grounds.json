@@ -1,0 +1,137 @@
+{
+  "id": "grounds",
+  "entries": [
+    {
+      "id": "breaker-barracks",
+      "name": "Breaker Barracks",
+      "firstSeen": "02-workmen-ward",
+      "weapon": "Breaker's Bow",
+      "first": "5 shots or fewer → Breaker Volley",
+      "second": "10 shots or fewer → Something Fancy",
+      "third": "finish at all → Something Stringy",
+      "opens": "After the Wharf District",
+      "upgrades": "Power String and Reinforced Bow Limbs, so arrows pierce more"
+    },
+    {
+      "id": "windbag-ranch",
+      "name": "Windbag Ranch",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "weapon": "War Machete",
+      "first": "60 seconds → Ghost Blade",
+      "second": "90 seconds → Something Pointy",
+      "third": "finish at all → Something Sharp",
+      "opens": "After the Melting Pot",
+      "upgrades": "Any critical upgrades"
+    },
+    {
+      "id": "trapper-shingle",
+      "name": "Trapper Shingle",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "weapon": "Fang Repeater",
+      "first": "64 targets → Snooze Dart",
+      "second": "48 targets → Something Greasy",
+      "third": "finish at all → Something Nasty",
+      "opens": "After the Sundown Path",
+      "upgrades": "Double Clip and Hollowed Chamber; Tracking Critters helps most"
+    },
+    {
+      "id": "bullhead-court",
+      "name": "Bullhead Court",
+      "firstSeen": "05-pyth-orchard",
+      "weapon": "Bullhead Shield",
+      "first": "hit 3 times or fewer → Fragments",
+      "second": "hit 15 times or fewer → Fragments",
+      "third": "finish at all → Fragments",
+      "opens": "After Pyth Orchard",
+      "upgrades": "Lunkhead Liqueur equipped"
+    },
+    {
+      "id": "zulwood-grove",
+      "name": "Zulwood Grove",
+      "firstSeen": "06-cinderbrick-fort",
+      "weapon": "Scrap Musket",
+      "first": "15 shots or fewer → Scrap Salvo",
+      "second": "22 shots or fewer → Something Foul",
+      "third": "finish at all → Something Coarse",
+      "opens": "After Cinderbrick Fort",
+      "upgrades": "Any damage upgrades"
+    },
+    {
+      "id": "scrap-yard",
+      "name": "Scrap Yard",
+      "firstSeen": "08-langston-river",
+      "weapon": "Cael Hammer",
+      "first": "100 objects in 27 seconds → Stunning Wallop",
+      "second": "40 seconds → Something Wrong",
+      "third": "finish at all → Something Heavy",
+      "opens": "After Prosper Bluff",
+      "upgrades": "As many damage upgrades as you can"
+    },
+    {
+      "id": "slinger-range",
+      "name": "Slinger Range",
+      "firstSeen": "09-wild-outskirts",
+      "weapon": "Dueling Pistols",
+      "first": "700 points → Slinger Storm",
+      "second": "500 points → Something Stringy",
+      "third": "finish at all → Something Greasy",
+      "opens": "After the Wild Outskirts",
+      "upgrades": "Sealed Cylinders and High-Caliber Chambers"
+    },
+    {
+      "id": "camp-dauncy",
+      "name": "Camp Dauncy",
+      "firstSeen": "11-roathus-lagoon",
+      "weapon": "Brusher's Pike",
+      "first": "60 seconds → Brusher Sweep",
+      "second": "90 seconds → Something Nasty",
+      "third": "finish at all → Something Pointy",
+      "opens": "After Roathus Lagoon",
+      "upgrades": "Brusher Bindings and Heavy Counterweight"
+    },
+    {
+      "id": "trigger-hill",
+      "name": "Trigger Hill",
+      "firstSeen": "12-point-lemaign",
+      "weapon": "Army Carbine",
+      "first": "35 seconds → Trigger Blitz",
+      "second": "50 seconds → Something Coarse",
+      "third": "finish at all → Something Fancy",
+      "opens": "After Point Lemaign",
+      "upgrades": "Marksman Barrel and Reinforced Chamber"
+    },
+    {
+      "id": "grady-incinerator",
+      "name": "Grady Incinerator",
+      "firstSeen": "14-colford-cauldron",
+      "weapon": "Fire Bellows",
+      "first": "72 Peckers → Ring of Fire",
+      "second": "60 Peckers → Something Sharp",
+      "third": "finish at all → Something Foul",
+      "opens": "After Colford Cauldron",
+      "upgrades": "Napalm Reservoir"
+    },
+    {
+      "id": "boundless-bay",
+      "name": "Boundless Bay",
+      "firstSeen": "15-mount-zand",
+      "weapon": "Galleon Mortar",
+      "first": "80 Squirts with 5 shots → Bomb Barrage",
+      "second": "60 Squirts → Something Heavy",
+      "third": "finish at all → Something Burnt",
+      "opens": "After Mount Zand",
+      "upgrades": "Shrapnel Charges; the larger the blast the better"
+    },
+    {
+      "id": "mancer-observatory",
+      "name": "Mancer Observatory",
+      "firstSeen": "18-zultens-hollow",
+      "weapon": "Calamity Cannon",
+      "first": "all 7 conductors standing → Calamity Rockets",
+      "second": "4 conductors standing → Something Burnt or Something Wrong",
+      "third": "finish at all → the other of the two",
+      "opens": "After Zulten's Hollow",
+      "upgrades": "Blast Generator and Incendiary Fuel Cell"
+    }
+  ]
+}

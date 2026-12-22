@@ -1,0 +1,245 @@
+{
+  "id": "skills",
+  "entries": [
+    {
+      "id": "whirl-wind",
+      "name": "Whirl Wind",
+      "firstSeen": "01-wharf-district",
+      "weapon": "Cael Hammer",
+      "effect": "Spinning blow that hits everything around you",
+      "where": "Wharf District, in the junk where the pier turns right"
+    },
+    {
+      "id": "stunning-wallop",
+      "name": "Stunning Wallop",
+      "firstSeen": "08-langston-river",
+      "weapon": "Cael Hammer",
+      "effect": "One crushing hit that stuns",
+      "where": "First prize, [Scrap Yard](db:grounds/scrap-yard)"
+    },
+    {
+      "id": "bolt-burst",
+      "name": "Bolt Burst",
+      "firstSeen": "01-wharf-district",
+      "weapon": "Fang Repeater",
+      "effect": "Ring of bolts in every direction",
+      "where": "Arsenal, Wharf District"
+    },
+    {
+      "id": "snooze-dart",
+      "name": "Snooze Dart",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "weapon": "Fang Repeater",
+      "effect": "Puts one foe to sleep",
+      "where": "First prize, [Trapper Shingle](db:grounds/trapper-shingle)"
+    },
+    {
+      "id": "dancing-shot",
+      "name": "Dancing Shot",
+      "firstSeen": "01-wharf-district",
+      "weapon": "Breaker's Bow",
+      "effect": "Arrow that jumps from foe to foe",
+      "where": "Arsenal, Wharf District"
+    },
+    {
+      "id": "breaker-volley",
+      "name": "Breaker Volley",
+      "firstSeen": "02-workmen-ward",
+      "weapon": "Breaker's Bow",
+      "effect": "Five quick piercing arrows",
+      "where": "First prize, [Breaker Barracks](db:grounds/breaker-barracks)"
+    },
+    {
+      "id": "graver-slash",
+      "name": "Graver Slash",
+      "firstSeen": "06-cinderbrick-fort",
+      "weapon": "War Machete",
+      "effect": "Five very fast cuts",
+      "where": "Lost-and-Found, once you own the weapon",
+      "cost": 200
+    },
+    {
+      "id": "ghost-blade",
+      "name": "Ghost Blade",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "weapon": "War Machete",
+      "effect": "A ghost runs forward, cutting all in its path",
+      "where": "First prize, [Windbag Ranch](db:grounds/windbag-ranch)"
+    },
+    {
+      "id": "final-warning",
+      "name": "Final Warning",
+      "firstSeen": "06-cinderbrick-fort",
+      "weapon": "Scrap Musket",
+      "effect": "Shot rains down over a wide area",
+      "where": "Lost-and-Found, once you own the weapon",
+      "cost": 250
+    },
+    {
+      "id": "scrap-salvo",
+      "name": "Scrap Salvo",
+      "firstSeen": "06-cinderbrick-fort",
+      "weapon": "Scrap Musket",
+      "effect": "Eight quick blasts; you can steer them",
+      "where": "First prize, [Zulwood Grove](db:grounds/zulwood-grove)"
+    },
+    {
+      "id": "duel-decider",
+      "name": "Duel Decider",
+      "firstSeen": "09-wild-outskirts",
+      "weapon": "Dueling Pistols",
+      "effect": "One heavy bullet that seeks the nearest foe and ignores armor",
+      "where": "Lost-and-Found, once you own the weapon",
+      "cost": 125
+    },
+    {
+      "id": "slinger-storm",
+      "name": "Slinger Storm",
+      "firstSeen": "09-wild-outskirts",
+      "weapon": "Dueling Pistols",
+      "effect": "Thirty bullets at top speed",
+      "where": "First prize, [Slinger Range](db:grounds/slinger-range)"
+    },
+    {
+      "id": "pike-vault",
+      "name": "Pike Vault",
+      "firstSeen": "11-roathus-lagoon",
+      "weapon": "Brusher's Pike",
+      "effect": "Leap up and crash down where you steer",
+      "where": "Lost-and-Found, once you own the weapon",
+      "cost": 300
+    },
+    {
+      "id": "brusher-sweep",
+      "name": "Brusher Sweep",
+      "firstSeen": "11-roathus-lagoon",
+      "weapon": "Brusher's Pike",
+      "effect": "Sweep that shoves foes away",
+      "where": "First prize, [Camp Dauncy](db:grounds/camp-dauncy)"
+    },
+    {
+      "id": "breaching-bullet",
+      "name": "Breaching Bullet",
+      "firstSeen": "12-point-lemaign",
+      "weapon": "Army Carbine",
+      "effect": "Sticks in a foe, then explodes",
+      "where": "Upgraded Lost-and-Found, once you own the weapon",
+      "cost": 175
+    },
+    {
+      "id": "trigger-blitz",
+      "name": "Trigger Blitz",
+      "firstSeen": "12-point-lemaign",
+      "weapon": "Army Carbine",
+      "effect": "Fast, strong aimed shot",
+      "where": "First prize, [Trigger Hill](db:grounds/trigger-hill)"
+    },
+    {
+      "id": "burning-carousel",
+      "name": "Burning Carousel",
+      "firstSeen": "14-colford-cauldron",
+      "weapon": "Fire Bellows",
+      "effect": "Spin while breathing fire",
+      "where": "Upgraded Lost-and-Found, once you own the weapon",
+      "cost": 200
+    },
+    {
+      "id": "ring-of-fire",
+      "name": "Ring of Fire",
+      "firstSeen": "14-colford-cauldron",
+      "weapon": "Fire Bellows",
+      "effect": "Expanding ring of flame",
+      "where": "First prize, [Grady Incinerator](db:grounds/grady-incinerator)"
+    },
+    {
+      "id": "turret-surprise",
+      "name": "Turret Surprise",
+      "firstSeen": "15-mount-zand",
+      "weapon": "Galleon Mortar",
+      "effect": "Shell that leaves a friendly turret",
+      "where": "Upgraded Lost-and-Found, once you own the weapon",
+      "cost": 175
+    },
+    {
+      "id": "bomb-barrage",
+      "name": "Bomb Barrage",
+      "firstSeen": "15-mount-zand",
+      "weapon": "Galleon Mortar",
+      "effect": "Several shells at once",
+      "where": "First prize, [Boundless Bay](db:grounds/boundless-bay)"
+    },
+    {
+      "id": "mancer-missile",
+      "name": "Mancer Missile",
+      "firstSeen": "18-zultens-hollow",
+      "weapon": "Calamity Cannon",
+      "effect": "Shot that splits into smaller blasts",
+      "where": "Upgraded Lost-and-Found, once you own the weapon",
+      "cost": 500
+    },
+    {
+      "id": "calamity-rockets",
+      "name": "Calamity Rockets",
+      "firstSeen": "18-zultens-hollow",
+      "weapon": "Calamity Cannon",
+      "effect": "Barrage of rockets",
+      "where": "First prize, [Mancer Observatory](db:grounds/mancer-observatory)"
+    },
+    {
+      "id": "squirt-lure",
+      "name": "Squirt Lure",
+      "firstSeen": "02-workmen-ward",
+      "weapon": "Any",
+      "effect": "Calls a friendly Squirt",
+      "where": "Workmen Ward, behind the cornbin on Squirt Steps"
+    },
+    {
+      "id": "trip-mine",
+      "name": "Trip Mine",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "weapon": "Any",
+      "effect": "Mine that explodes when a foe comes near",
+      "where": "Melting Pot, left side of the plaza"
+    },
+    {
+      "id": "hand-grenade",
+      "name": "Hand Grenade",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "weapon": "Any",
+      "effect": "Thrown explosive",
+      "where": "Sundown Path, west of the large Scumbag"
+    },
+    {
+      "id": "mirror-shield",
+      "name": "Mirror Shield",
+      "firstSeen": "01-wharf-district",
+      "weapon": "Any",
+      "effect": "Reflects attacks from all sides for a moment",
+      "where": "Build the Arsenal"
+    },
+    {
+      "id": "sneaky-decoy",
+      "name": "Sneaky Decoy",
+      "firstSeen": "11-roathus-lagoon",
+      "weapon": "Any",
+      "effect": "Hides you; hits on distracted foes are critical",
+      "where": "Roathus Lagoon, north of the first junction"
+    },
+    {
+      "id": "trapper-snare",
+      "name": "Trapper Snare",
+      "firstSeen": "16-burstone-quarry",
+      "weapon": "Any",
+      "effect": "Roots nearby foes",
+      "where": "Upgraded Arsenal"
+    },
+    {
+      "id": "gel-canister",
+      "name": "Gel Canister",
+      "firstSeen": "24-new-game-plus",
+      "weapon": "Any",
+      "effect": "Places a turret that shoots in a wide cone",
+      "where": "Build the Arsenal in New Game Plus or Score Attack"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "id": "bastion",
+  "title": "Bastion",
+  "series": "bastion",
+  "platform": "pc",
+  "edition": "Steam, includes the free Stranger's Dream DLC",
+  "status": "complete",
+  "writtenThrough": "30-hard-bargain",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam, Proton 9.0-4",
+    "compat": "good",
+    "notes": "Valve rates it Playable and Deck reports are mostly good. Rare crashes when changing area; it saves on arrival. Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Normal Mode, adding Shrine idols as they unlock",
+    "notes": "No-Sweat Mode is off because it blocks achievements. All ten idols are used for the four dreams in New Game Plus."
+  },
+  "theme": {
+    "family": "bastion"
+  },
+  "cover": "media/cover.webp",
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-wharf-district",
+    "02-workmen-ward",
+    "03-melting-pot-and-sundown-path",
+    "04-hanging-gardens",
+    "05-pyth-orchard",
+    "06-cinderbrick-fort",
+    "07-first-dream",
+    "08-langston-river",
+    "09-wild-outskirts",
+    "10-jawson-bog",
+    "11-roathus-lagoon",
+    "12-point-lemaign",
+    "13-second-dream",
+    "14-colford-cauldron",
+    "15-mount-zand",
+    "16-burstone-quarry",
+    "17-urzendra-gate",
+    "18-zultens-hollow",
+    "19-third-dream",
+    "20-loose-ends",
+    "21-forge-grind-1",
+    "22-forge-grind-2",
+    "23-tazal-terminals",
+    "24-new-game-plus",
+    "25-new-game-plus-kid",
+    "26-new-game-plus-singer",
+    "27-new-game-plus-survivor",
+    "28-new-game-plus-ending",
+    "29-score-attack",
+    "30-hard-bargain"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-weapons",
+    "04-forge-and-materials",
+    "05-buildings",
+    "06-spirits",
+    "07-secret-skills",
+    "08-idols",
+    "09-vigils",
+    "10-proving-grounds",
+    "11-enemies",
+    "12-dreams",
+    "13-new-game-plus",
+    "14-score-attack"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "basics",
+        "use"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "basics",
+        "use",
+        "level1",
+        "level2",
+        "level3",
+        "level4",
+        "level5",
+        "best",
+        "material",
+        "skills",
+        "ground"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "basics",
+          "label": "How it works",
+          "kind": "text"
+        },
+        {
+          "key": "use",
+          "label": "Best for",
+          "kind": "text"
+        },
+        {
+          "key": "level1",
+          "label": "Level 1",
+          "kind": "text"
+        },
+        {
+          "key": "level2",
+          "label": "Level 2",
+          "kind": "text"
+        },
+        {
+          "key": "level3",
+          "label": "Level 3",
+          "kind": "text"
+        },
+        {
+          "key": "level4",
+          "label": "Level 4",
+          "kind": "text"
+        },
+        {
+          "key": "level5",
+          "label": "Level 5",
+          "kind": "text"
+        },
+        {
+          "key": "best",
+          "label": "Suggested set",
+          "kind": "text"
+        },
+        {
+          "key": "total",
+          "label": "All five levels (Fragments)",
+          "kind": "number"
+        },
+        {
+          "key": "material",
+          "label": "Material",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Secret Skills",
+          "kind": "text"
+        },
+        {
+          "key": "ground",
+          "label": "Proving Ground",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Upgrade materials",
+      "file": "data/materials.json",
+      "summaryFields": [
+        "weapon",
+        "shop"
+      ],
+      "searchFields": [
+        "name",
+        "weapon",
+        "levels",
+        "grounds",
+        "shop"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "For",
+          "kind": "text"
+        },
+        {
+          "key": "levels",
+          "label": "In levels",
+          "kind": "text"
+        },
+        {
+          "key": "grounds",
+          "label": "Proving Ground prizes",
+          "kind": "text"
+        },
+        {
+          "key": "shop",
+          "label": "Shop",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "spirits",
+      "title": "Spirits",
+      "file": "data/spirits.json",
+      "summaryFields": [
+        "effect",
+        "rating"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Price (Fragments)",
+          "kind": "number"
+        },
+        {
+          "key": "rating",
+          "label": "Verdict",
+          "kind": "enum"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Secret Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "weapon",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Weapon",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Price (Fragments)",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "idols",
+      "title": "Idols",
+      "file": "data/idols.json",
+      "summaryFields": [
+        "effect",
+        "bonus"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "bonus",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "bonus",
+          "label": "Bonus",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Price (Fragments)",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "vigils",
+      "title": "Vigils",
+      "file": "data/vigils.json",
+      "summaryFields": [
+        "goal",
+        "reward"
+      ],
+      "searchFields": [
+        "name",
+        "goal",
+        "opens",
+        "how"
+      ],
+      "fields": [
+        {
+          "key": "goal",
+          "label": "Goal",
+          "kind": "text"
+        },
+        {
+          "key": "reward",
+          "label": "Fragments",
+          "kind": "number"
+        },
+        {
+          "key": "opens",
+          "label": "Opens with",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "How",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "grounds",
+      "title": "Proving Grounds",
+      "file": "data/grounds.json",
+      "summaryFields": [
+        "weapon",
+        "first"
+      ],
+      "searchFields": [
+        "name",
+        "weapon",
+        "first",
+        "second",
+        "third",
+        "opens",
+        "upgrades"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Weapon",
+          "kind": "text"
+        },
+        {
+          "key": "first",
+          "label": "First prize",
+          "kind": "text"
+        },
+        {
+          "key": "second",
+          "label": "Second prize",
+          "kind": "text"
+        },
+        {
+          "key": "third",
+          "label": "Third prize",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Opens",
+          "kind": "text"
+        },
+        {
+          "key": "upgrades",
+          "label": "Helpful upgrades",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "attack",
+        "answer"
+      ],
+      "searchFields": [
+        "name",
+        "health",
+        "attack",
+        "answer"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "text"
+        },
+        {
+          "key": "attack",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "answer",
+          "label": "Answer",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

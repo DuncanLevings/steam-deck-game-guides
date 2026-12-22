@@ -1,0 +1,212 @@
+{
+  "id": "enemies",
+  "entries": [
+    {
+      "id": "squirt",
+      "name": "Squirt",
+      "firstSeen": "01-wharf-district",
+      "group": "City",
+      "health": "4 (large 45)",
+      "attack": "Rushes in groups. Green, red and yellow ones flee",
+      "answer": "Swing or spray; smash their cornbin first"
+    },
+    {
+      "id": "cornbin",
+      "name": "Cornbin",
+      "firstSeen": "01-wharf-district",
+      "group": "City",
+      "health": "61 (large 221)",
+      "attack": "Releases Squirts until destroyed",
+      "answer": "Always the first target"
+    },
+    {
+      "id": "windbag",
+      "name": "Windbag",
+      "firstSeen": "01-wharf-district",
+      "group": "City",
+      "health": "20",
+      "attack": "Slow swings; may arrive in white boxes",
+      "answer": "Smash the box before it opens"
+    },
+    {
+      "id": "gasfella",
+      "name": "Gasfella",
+      "firstSeen": "01-wharf-district",
+      "group": "City",
+      "health": "31 (large 191)",
+      "attack": "Pickaxe swings; green ones lunge; blue-green ones slam, which cannot be blocked",
+      "answer": "Counter the swing, evade the slam"
+    },
+    {
+      "id": "whirling-gasfella",
+      "name": "Whirling Gasfella",
+      "firstSeen": "02-workmen-ward",
+      "group": "City",
+      "health": "131",
+      "attack": "Red. Spins, then rests",
+      "answer": "Keep away while it spins, attack in the rest"
+    },
+    {
+      "id": "security-turret",
+      "name": "Security turret",
+      "firstSeen": "01-wharf-district",
+      "group": "City",
+      "health": "21–35 (beam 85)",
+      "attack": "Shoots orbs. Some breathe fire",
+      "answer": "Counter the orb back, or shoot from range"
+    },
+    {
+      "id": "scumbag",
+      "name": "Scumbag",
+      "firstSeen": "01-wharf-district",
+      "group": "City",
+      "health": "111–231",
+      "attack": "Slides at you, leaving acid. Shrinks and speeds up as it is hurt",
+      "answer": "Ranged weapons; stay off the trail"
+    },
+    {
+      "id": "steam-bull",
+      "name": "Steam-Bull",
+      "firstSeen": "05-pyth-orchard",
+      "group": "City",
+      "health": "101",
+      "attack": "Rolls around breathing fire, then stops",
+      "answer": "Block until it stops, then attack"
+    },
+    {
+      "id": "pecker",
+      "name": "Pecker",
+      "firstSeen": "08-langston-river",
+      "group": "Wild",
+      "health": "10–51",
+      "attack": "Flocks swoop; turquoise ones spit seeds from range",
+      "answer": "Scrap Musket, Fire Bellows"
+    },
+    {
+      "id": "stabweed",
+      "name": "Stabweed",
+      "firstSeen": "03-melting-pot-and-sundown-path",
+      "group": "Wild",
+      "health": "—",
+      "attack": "Spikes that hurt if touched",
+      "answer": "Cut from the edge"
+    },
+    {
+      "id": "swampweed",
+      "name": "Swampweed",
+      "firstSeen": "08-langston-river",
+      "group": "Wild",
+      "health": "—",
+      "attack": "Bursts into poison spores",
+      "answer": "Shoot it and wait for the cloud to clear"
+    },
+    {
+      "id": "pincushion",
+      "name": "Pincushion",
+      "firstSeen": "09-wild-outskirts",
+      "group": "Wild",
+      "health": "63",
+      "attack": "Purple ones fire a stream of thorns, green ones a ring",
+      "answer": "Block or circle, then close in"
+    },
+    {
+      "id": "wallflower",
+      "name": "Wallflower",
+      "firstSeen": "09-wild-outskirts",
+      "group": "Wild",
+      "health": "31–45",
+      "attack": "Cannot be hurt while closed",
+      "answer": "Wait until it opens. Fire Bellows and Galleon Mortar hurt it closed"
+    },
+    {
+      "id": "lunkhead",
+      "name": "Lunkhead",
+      "firstSeen": "09-wild-outskirts",
+      "group": "Wild",
+      "health": "95 (large 301)",
+      "attack": "Leaps; armored face",
+      "answer": "Hit from behind, or ignore armor"
+    },
+    {
+      "id": "stinkeye",
+      "name": "Stinkeye",
+      "firstSeen": "10-jawson-bog",
+      "group": "Wild",
+      "health": "11 (large 106, nest 300)",
+      "attack": "Floats at you and explodes. Shuts its eye when you look at it",
+      "answer": "Turn your back, then turn and strike"
+    },
+    {
+      "id": "bootlicker",
+      "name": "Bootlicker",
+      "firstSeen": "10-jawson-bog",
+      "group": "Wild",
+      "health": "60 (cage 30)",
+      "attack": "Traps you in thorns",
+      "answer": "Break the cage with a ranged weapon"
+    },
+    {
+      "id": "lungblossom",
+      "name": "Lungblossom",
+      "firstSeen": "10-jawson-bog",
+      "group": "Wild",
+      "health": "451",
+      "attack": "Stands still, shoots fireballs or thorns",
+      "answer": "Strafe; kill its helpers first"
+    },
+    {
+      "id": "anklegator",
+      "name": "Anklegator",
+      "firstSeen": "11-roathus-lagoon",
+      "group": "Wild",
+      "health": "331 or 221",
+      "attack": "Burrows in tall grass. Only its heads can be hurt",
+      "answer": "Lure it up, then use the Brusher's Pike"
+    },
+    {
+      "id": "stinkweed",
+      "name": "Stinkweed",
+      "firstSeen": "11-roathus-lagoon",
+      "group": "Wild",
+      "health": "121",
+      "attack": "Shoots from range",
+      "answer": "Ranged weapons"
+    },
+    {
+      "id": "rattle-tail",
+      "name": "Rattle-tail",
+      "firstSeen": "16-burstone-quarry",
+      "group": "Late",
+      "health": "105 (young 25)",
+      "attack": "Burrows, surfaces to throw rocks, runs when chased",
+      "answer": "Wait for it to surface"
+    },
+    {
+      "id": "ura-warrior",
+      "name": "Ura warrior",
+      "firstSeen": "16-burstone-quarry",
+      "group": "Late",
+      "health": "99–201",
+      "attack": "Blue ones teleport and swing halberds; green ones fire rifles; orange ones fire crossbows fast",
+      "answer": "Counter the halberd; keep a wall of foes on one side"
+    },
+    {
+      "id": "ura-captain",
+      "name": "Ura captain",
+      "firstSeen": "17-urzendra-gate",
+      "group": "Late",
+      "health": "401",
+      "attack": "A halberd warrior with far more health",
+      "answer": "Same as the warriors, with skills"
+    },
+    {
+      "id": "spikeye",
+      "name": "Spikeye",
+      "firstSeen": "18-zultens-hollow",
+      "group": "Late",
+      "health": "—",
+      "attack": "Like a Stinkeye; comes from nests",
+      "answer": "Destroy the nest from range"
+    }
+  ]
+}
