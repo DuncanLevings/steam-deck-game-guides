@@ -18,7 +18,7 @@ Hit four groups of **8** targets before the time is up. Unlike the first two gam
 - **Honey Speedway**: 100 seconds.
 - **Harbor Speedway**: 85 seconds.
 
-Use a run or two only to learn where the groups are. Do the rings next to the start first. Fly **against** moving targets, so they come to you.
+Use a run or two only to learn where the groups are. Each level's step has a good order. Most moving targets are easiest **head-on**, but some you follow from behind.
 
 ## The race
 
@@ -26,13 +26,13 @@ Three laps against five rivals.
 
 - Fly through **every ring**. Miss one and the race is over.
 - **Blue stars** give a burst of speed. Take them all.
-- **Red stars** give a rocket that finds the rival ahead and slows it.
+- **Red stars**, where there are any, give a rocket that finds the rival ahead and slows it.
 - Cut the corners between rings. The marked line isn't the shortest one.
 - Be third or better at the start of lap 2, and second or better at the start of lap 3.
 
 ## Hunter's challenge
 
-Start a **time attack**, ignore the targets and look for Hunter somewhere in the level. Fly up to him to start his challenge.
+Start a **time attack**, ignore the targets and look for Hunter somewhere in the level. Go up to him to start his challenge; you may have to land.
 
 ## Common mistakes
 

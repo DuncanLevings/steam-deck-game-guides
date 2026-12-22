@@ -6,13 +6,13 @@ summary: "Fly the first speedway and beat the first boss."
 est: 50m
 ---
 
-The first speedway gives the last three eggs of this world. After it, a balloon takes you to the first boss.
+The first speedway has three more eggs. After it, a balloon takes you to the first boss.
 
 <!-- Evidence: research/phase-notes/04-mushroom-speedway-and-buzz.md -->
 
 ::area[Mushroom Speedway]{ends="you leave Mushroom Speedway"}
 
-::::step{#04-mushroom-speedway-and-buzz-time-attack kind=collect priority=required est=12m collects="egg-mushroom-speedway-sabina" learn="hb:10-speedways#the-time-attack"}
+::::step{#04-mushroom-speedway-and-buzz-time-attack kind=collect priority=required est=12m at="Time Attack" collects="egg-mushroom-speedway-sabina" learn="hb:10-speedways#the-time-attack"}
 ### Win the time attack
 You have **70 seconds** for four groups of 8. Targets add no time.
 
@@ -30,17 +30,17 @@ You have **70 seconds** for four groups of 8. Targets add no time.
 Done when: you have the egg Sabina.
 ::::
 
-:::step{#04-mushroom-speedway-and-buzz-race kind=achievement priority=required est=9m collects="egg-mushroom-speedway-john" achievement="ach-star-power" learn="hb:10-speedways#the-race"}
+:::step{#04-mushroom-speedway-and-buzz-race kind=achievement priority=required est=9m at="Race" collects="egg-mushroom-speedway-john" achievement="ach-star-power" learn="hb:10-speedways#the-race"}
 ### Win the race with four stars in one lap
 1. Choose the race against the butterflies. It has 3 laps.
 2. Fly through every ring. One miss ends the race.
 3. In one lap, take at least **4** of the **5** blue stars. Do it in lap 1 or 2, so you can try again.
-4. After a red star, fire with **B** only when a butterfly is ahead of you.
+4. If you pick up a red star, fire with **B** only when a butterfly is ahead of you.
 
 Done when: you have the egg John and the achievement Star Power.
 :::
 
-:::step{#04-mushroom-speedway-and-buzz-hunter kind=collect priority=required est=9m collects="egg-mushroom-speedway-tater" learn="hb:10-speedways#hunters-challenge"}
+:::step{#04-mushroom-speedway-and-buzz-hunter kind=collect priority=required est=9m at="Big mushroom island" collects="egg-mushroom-speedway-tater" learn="hb:10-speedways#hunter-s-challenge"}
 ### Win Hunter's dogfight
 1. Start **Time Attack** again and ignore the targets.
 2. Land on the island with the big mushroom, to the right of the start. Hunter is there.
@@ -50,9 +50,9 @@ Done when: you have the egg John and the achievement Star Power.
 Done when: you have the egg Tater.
 :::
 
-:::step{#04-mushroom-speedway-and-buzz-speedway-gems kind=collect priority=required est=3m collects="gems-mushroom-speedway" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#04-mushroom-speedway-and-buzz-speedway-gems kind=collect priority=required est=3m at="Any mode" collects="gems-mushroom-speedway" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Mushroom Speedway
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. If gems are missing, start a time attack and hit the groups you haven't finished, whatever the clock says.
 Level card: [Mushroom Speedway](db:levels/area-307)
 
@@ -61,7 +61,7 @@ Done when: the Guidebook shows 400 gems and 3 eggs for Mushroom Speedway.
 
 ::area[Buzz's Dungeon]{ends="you beat this boss"}
 
-:::step{#04-mushroom-speedway-and-buzz-balloon kind=unlock priority=required est=2m achievement="ach-moving-up-in-the-world" learn="hb:06-eggs-and-gates#what-each-gate-needs"}
+:::step{#04-mushroom-speedway-and-buzz-balloon kind=unlock priority=required est=2m at="Building by the lake" achievement="ach-moving-up-in-the-world" learn="hb:06-eggs-and-gates#what-each-gate-needs"}
 ### Launch the balloon
 You've finished all five levels it needs: Sheila's Alp, Sunny Villa, Cloud Spires, Molten Crater and Seashell Shore.
 
@@ -71,7 +71,7 @@ You've finished all five levels it needs: Sheila's Alp, Sunny Villa, Cloud Spire
 Done when: the achievement Moving Up in the World unlocks.
 :::
 
-::::step{#04-mushroom-speedway-and-buzz-buzz kind=boss priority=required est=15m collects="egg-buzzs-dungeon-grayson" achievement="ach-buzz-off" learn="hb:12-bosses#how-boss-fights-work"}
+::::step{#04-mushroom-speedway-and-buzz-buzz kind=boss priority=required est=15m at="Arena" collects="egg-buzzs-dungeon-grayson" achievement="ach-buzz-off" learn="hb:12-bosses#how-boss-fights-work"}
 ### Beat :spoiler[Buzz]
 1. Enter with yellow Sparx.
 2. Your flame is useless here. You only need the charge, and Sheila helps you.

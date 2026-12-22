@@ -16,7 +16,7 @@ These are the default **Reignited** controls on the Deck.
 - **X** (hold): charge. On the water's surface: dive.
 - **B** or **RT**: breathe fire, or spit out what you're carrying.
 - **LT**: swing the camera behind Spyro.
-- **Click the left stick**: Sparx, your dragonfly, points to the nearest treasure.
+- **Press the left stick in and hold it**: Sparx, your dragonfly, points to the nearest treasure.
 - **View**: Guidebook. **Menu**: pause.
 
 The other characters have their own buttons. See [The other four characters](hb:07-characters).

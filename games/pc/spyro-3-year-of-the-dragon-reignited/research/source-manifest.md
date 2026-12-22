@@ -21,6 +21,7 @@ Counts were checked against D001.
 | S207 | Push Square: skill points and bosses | Reignited, console | Both; in S203's notes file | - |
 | S208 | SteamAH, all 50 skill points, https://steamah.com/spyro-reignited-trilogy-all-50-skill-points/ | PC | This game's part; in S203's notes file | Its pictures |
 | S209 | Tom's Guide, https://www.tomsguide.com/us/spyro-reignited-trilogy-skill-points-guide,review-5937.html | Reignited, console | This game's part; in S203's notes file | - |
+| S210 | Extra FAQs on video-games-museum.com (files 28823, 28826, 28829) and three small pages | 2000 original | The Starfish Reef, Bugbot Factory, Fireworks Factory (Agent 9) and Molten Crater (Sgt. Byrd) parts; S210-thin-spots.md | Nine sites refused automated reading and were left alone; they are listed in the notes file |
 | D001 | The game's own files, build 3849171 | Steam | See data.md | Script logic |
 
 Device sources S005, S006, S013 and S014 are in the first game's manifest.

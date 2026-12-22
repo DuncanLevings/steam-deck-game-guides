@@ -1,0 +1,747 @@
+{
+  "id": "levels",
+  "entries": [
+    {
+      "id": "area-301",
+      "name": "Sunrise Spring",
+      "firstSeen": "01-sunrise-spring-and-sheila",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Egg by the stream (Isabelle)",
+        "Learn gliding (Coltrane)",
+        "Fly through the cave (Ami)",
+        "Head bash the rock (Liam)",
+        "Bottom of the lake (Bruce)"
+      ],
+      "powerup": "Superfly: 11 seconds",
+      "payments": [
+        "Sheila: 300"
+      ],
+      "chests": [
+        "Basket: 40",
+        "Metal vase: 11",
+        "Underwater vase: 5",
+        "Butterfly jar: 2"
+      ]
+    },
+    {
+      "id": "area-302",
+      "name": "Sunny Villa",
+      "firstSeen": "02-sunny-villa-and-cloud-spires",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Rescue the mayor (Sanders)",
+        "Egg by the building (Vanessa)",
+        "Glide to the spring (Miles)",
+        "Hop to Rapunzel (Lucy)",
+        "Lizard skating I (Emily)",
+        "Lizard skating II (Daisy)"
+      ],
+      "chests": [
+        "Basket: 27",
+        "Metal vase: 4",
+        "Target chest: 2",
+        "Butterfly jar: 2"
+      ],
+      "skillPoints": [
+        "Flame all trees",
+        "Skateboard course record I"
+      ]
+    },
+    {
+      "id": "area-303",
+      "name": "Cloud Spires",
+      "firstSeen": "02-sunny-villa-and-cloud-spires",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Turn on the cloud generator (Henry)",
+        "Plant the sun seeds (LuLu)",
+        "Bell tower spirits (Jake)",
+        "Bell tower thief (Bryan)",
+        "Glide to the island (Clare)",
+        "Run along the wall (Stephanie)"
+      ],
+      "payments": [
+        "Bellows: 200"
+      ],
+      "chests": [
+        "Basket: 10",
+        "Metal vase: 15",
+        "Butterfly jar: 1"
+      ]
+    },
+    {
+      "id": "area-304",
+      "name": "Molten Crater",
+      "firstSeen": "03-molten-crater-and-seashell-shore",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Get to the tiki lodge (Curlie)",
+        "Egg by lava river (Rikki)",
+        "Replace idol heads (Ryan)",
+        "Sgt. Byrd blows up a wall (Luna)",
+        "Catch the thief (Moira)",
+        "Supercharge after the thief (Kermitt)"
+      ],
+      "gate": 10,
+      "payments": [
+        "Thieves' den: 300"
+      ],
+      "chests": [
+        "Basket: 29",
+        "Metal vase: 13",
+        "Balloon: 2",
+        "Butterfly jar: 1",
+        "Strong chest: 1"
+      ],
+      "skillPoints": [
+        "Assemble tiki heads",
+        "Charge the wall"
+      ]
+    },
+    {
+      "id": "area-305",
+      "name": "Seashell Shore",
+      "firstSeen": "03-molten-crater-and-seashell-shore",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Free the seals (Dizzy)",
+        "Under the docks (Jason)",
+        "Destroy the sand castle (Mollie)",
+        "Hop to the secret cave (Jared)",
+        "Defeat the shark sub (Jackie)",
+        "Clear out the pipe (Duke)"
+      ],
+      "gate": 14,
+      "chests": [
+        "Basket: 14",
+        "Metal vase: 5",
+        "Underwater vase: 24",
+        "Target chest: 1",
+        "Butterfly jar: 1"
+      ],
+      "skillPoints": [
+        "Catch the funky chicken"
+      ]
+    },
+    {
+      "id": "area-307",
+      "name": "Mushroom Speedway",
+      "firstSeen": "04-mushroom-speedway-and-buzz",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Time attack (Sabina)",
+        "Race the butterflies (John)",
+        "Hunter's dogfight (Tater)"
+      ],
+      "gate": 20
+    },
+    {
+      "id": "area-306",
+      "name": "Sheila's Alp",
+      "firstSeen": "01-sunrise-spring-and-sheila",
+      "world": "Sunrise Spring",
+      "gems": 400,
+      "eggs": [
+        "Help Bobby get home (Nan)",
+        "Help Pete get home (Jenny)",
+        "Help Billy get home (Ruby)"
+      ],
+      "chests": [
+        "Basket: 14",
+        "Metal vase: 4",
+        "Target chest: 6",
+        "Butterfly jar: 1"
+      ]
+    },
+    {
+      "id": "area-308",
+      "name": "Buzz's Dungeon",
+      "firstSeen": "04-mushroom-speedway-and-buzz",
+      "world": "Sunrise Spring",
+      "eggs": [
+        "Defeat Buzz (Grayson)"
+      ]
+    },
+    {
+      "id": "area-309",
+      "name": "Crawdad Farm",
+      "firstSeen": "05-midday-gardens-and-sgt-byrd",
+      "world": "Sunrise Spring",
+      "gems": 200,
+      "eggs": [
+        "Take Sparx to the farm (Nora)"
+      ]
+    },
+    {
+      "id": "area-310",
+      "name": "Midday Gardens",
+      "firstSeen": "05-midday-gardens-and-sgt-byrd",
+      "world": "Midday Gardens",
+      "gems": 400,
+      "eggs": [
+        "Underwater egg (Dave)",
+        "Secret ice cave (Mingus)",
+        "Catch the thief (Trixie)",
+        "Superflame the flowerpots (Matt)",
+        "Climb to the ledge (Modesty)"
+      ],
+      "powerup": "Superflame: 30 seconds",
+      "payments": [
+        "Sgt. Byrd: 700"
+      ],
+      "chests": [
+        "Basket: 16",
+        "Metal vase: 17",
+        "Underwater vase: 7",
+        "Target chest: 2",
+        "Strong chest: 1"
+      ]
+    },
+    {
+      "id": "area-311",
+      "name": "Icy Peak",
+      "firstSeen": "06-icy-peak-and-enchanted-towers",
+      "world": "Midday Gardens",
+      "gems": 500,
+      "eggs": [
+        "Find Doug the polar bear (Chet)",
+        "Protect Nancy the skater (Cerny)",
+        "Speedy thieves I (Betty)",
+        "Speedy thieves II (Scout)",
+        "On top of a ledge (Maynard)",
+        "Glide to the sky island (Reez)"
+      ],
+      "payments": [
+        "Skating rink: 500"
+      ],
+      "chests": [
+        "Basket: 20",
+        "Metal vase: 6",
+        "Target chest: 2",
+        "Butterfly jar: 1",
+        "Strong chest: 3"
+      ],
+      "skillPoints": [
+        "Glide to pedestal"
+      ]
+    },
+    {
+      "id": "area-312",
+      "name": "Enchanted Towers",
+      "firstSeen": "06-icy-peak-and-enchanted-towers",
+      "world": "Midday Gardens",
+      "gems": 500,
+      "eggs": [
+        "Destroy the sorceress statue (Peanut)",
+        "Rescue the lost wolf (Lys)",
+        "Collect the bones (Ralph)",
+        "Trick skater I (Caroline)",
+        "Trick skater II (Alex)",
+        "Glide to the small island (Gladys)"
+      ],
+      "chests": [
+        "Basket: 18",
+        "Metal vase: 8",
+        "Balloon: 6",
+        "Target chest: 2",
+        "Butterfly jar: 1"
+      ],
+      "skillPoints": [
+        "Skateboard course record II"
+      ]
+    },
+    {
+      "id": "area-313",
+      "name": "Spooky Swamp",
+      "firstSeen": "07-spooky-swamp-and-bamboo-terrace",
+      "world": "Midday Gardens",
+      "gems": 500,
+      "eggs": [
+        "Find Shiny the firefly (Thelonious)",
+        "Jump to the island (Michael)",
+        "Across the treetops (Frank)",
+        "Escort the twins I (Peggy)",
+        "Escort the twins II (Michele)",
+        "Defeat sleepy head (Herbi)"
+      ],
+      "gate": 25,
+      "payments": [
+        "Door: 500"
+      ],
+      "chests": [
+        "Basket: 25",
+        "Metal vase: 12",
+        "Target chest: 6"
+      ],
+      "skillPoints": [
+        "Destroy all piranha signs"
+      ]
+    },
+    {
+      "id": "area-314",
+      "name": "Bamboo Terrace",
+      "firstSeen": "07-spooky-swamp-and-bamboo-terrace",
+      "world": "Midday Gardens",
+      "gems": 500,
+      "eggs": [
+        "Clear the pandas' path (Tom)",
+        "Catch the thief (Pee-wee)",
+        "Shoot from the boat (Rusty)",
+        "Smash to the mountain top (Brubeck)",
+        "Glide to the hidden cave (Madison)",
+        "Glide to the small island (Dwight)"
+      ],
+      "gate": 30,
+      "chests": [
+        "Basket: 17",
+        "Underwater vase: 4",
+        "Question mark vase: 1",
+        "Butterfly jar: 5",
+        "Strong chest: 3"
+      ]
+    },
+    {
+      "id": "area-316",
+      "name": "Country Speedway",
+      "firstSeen": "08-country-speedway-and-spike",
+      "world": "Midday Gardens",
+      "gems": 400,
+      "eggs": [
+        "Time attack (Gavin)",
+        "Race the pigs (Shemp)",
+        "Hunter's rescue mission (Roberto)"
+      ],
+      "gate": 36
+    },
+    {
+      "id": "area-315",
+      "name": "Sgt. Byrd's Base",
+      "firstSeen": "05-midday-gardens-and-sgt-byrd",
+      "world": "Midday Gardens",
+      "gems": 500,
+      "eggs": [
+        "Clear the building (RyanLee)",
+        "Clear the caves (Sigfried)",
+        "Rescue 5 hummingbirds (Roy)"
+      ],
+      "chests": [
+        "Basket: 11",
+        "Balloon: 8",
+        "Butterfly jar: 1",
+        "Strong chest: 3"
+      ],
+      "skillPoints": [
+        "Bomb the gophers"
+      ]
+    },
+    {
+      "id": "area-317",
+      "name": "Spike's Arena",
+      "firstSeen": "08-country-speedway-and-spike",
+      "world": "Midday Gardens",
+      "eggs": [
+        "Defeat Spike (Monique)"
+      ]
+    },
+    {
+      "id": "area-318",
+      "name": "Spider Town",
+      "firstSeen": "08-country-speedway-and-spike",
+      "world": "Midday Gardens",
+      "gems": 200,
+      "eggs": [
+        "Go to town (Tootie)"
+      ]
+    },
+    {
+      "id": "area-319",
+      "name": "Evening Lake",
+      "firstSeen": "09-evening-lake-and-honey-speedway",
+      "world": "Evening Lake",
+      "gems": 400,
+      "eggs": [
+        "Glide to the tower (Hannah)",
+        "I'm invincible! (Stuart)",
+        "On the bridge (Ted)",
+        "Break the tower wall (Stooby)",
+        "Belly of the whale (Jonah)"
+      ],
+      "powerup": "Invincibility: 8.5 seconds",
+      "payments": [
+        "Bentley: 1000"
+      ],
+      "chests": [
+        "Metal vase: 15",
+        "Underwater vase: 21",
+        "Target chest: 1",
+        "Butterfly jar: 1"
+      ]
+    },
+    {
+      "id": "area-321",
+      "name": "Frozen Altars",
+      "firstSeen": "11-frozen-altars-and-fireworks-factory",
+      "world": "Evening Lake",
+      "gems": 600,
+      "eggs": [
+        "Melt the snowmen (Jana)",
+        "Box the yeti (Aly)",
+        "Box the yeti again! (Ricco)",
+        "Catch the ice cats (Ba'ah)",
+        "Glide from the temple roof (Cecil)",
+        "Across the rooftops (Jasper)"
+      ],
+      "payments": [
+        "Cat hockey: 800"
+      ],
+      "chests": [
+        "Basket: 26",
+        "Metal vase: 8",
+        "Target chest: 1"
+      ],
+      "skillPoints": [
+        "Beat yeti in two rounds"
+      ]
+    },
+    {
+      "id": "area-320",
+      "name": "Lost Fleet",
+      "firstSeen": "10-lost-fleet-and-bentley",
+      "world": "Evening Lake",
+      "gems": 600,
+      "eggs": [
+        "Find Crazy Ed's treasure (Craig)",
+        "Swim through acid (Chad)",
+        "Sink the subs I (Ethel)",
+        "Sink the subs II (Dolores)",
+        "Skate race the rhynocs (Oliver)",
+        "Skate race Hunter (Aiden)"
+      ],
+      "powerup": "Invincibility: 25 seconds",
+      "chests": [
+        "Basket: 13",
+        "Underwater vase: 3",
+        "Butterfly jar: 2",
+        "Strong chest: 4"
+      ],
+      "skillPoints": [
+        "Skateboard record time"
+      ]
+    },
+    {
+      "id": "area-322",
+      "name": "Fireworks Factory",
+      "firstSeen": "11-frozen-altars-and-fireworks-factory",
+      "world": "Evening Lake",
+      "gems": 600,
+      "eggs": [
+        "Destroy the rocket (Grady)",
+        "Hidden in an alcove (Noodles)",
+        "Ninja HQ (Sam)",
+        "Bad dragon! (Evan)",
+        "You're doomed! (Patty)",
+        "You're still doomed! (Donovan)"
+      ],
+      "gate": 50,
+      "chests": [
+        "Basket: 39",
+        "Metal vase: 34",
+        "Butterfly jar: 2",
+        "Strong chest: 2"
+      ],
+      "skillPoints": [
+        "Find Agent 9's powerup"
+      ]
+    },
+    {
+      "id": "area-323",
+      "name": "Charmed Ridge",
+      "firstSeen": "12-charmed-ridge-and-scorch",
+      "world": "Evening Lake",
+      "gems": 600,
+      "eggs": [
+        "Rescue the Fairy Princess (Sakura)",
+        "Egg in the cave (Benjamin)",
+        "Glide to the tower (Moe)",
+        "Jack and the beanstalk I (Shelley)",
+        "Jack and the beanstalk II (Chuck)",
+        "Cat witch chaos (Abby)"
+      ],
+      "gate": 58,
+      "payments": [
+        "Stairs: 600"
+      ],
+      "chests": [
+        "Basket: 10",
+        "Metal vase: 8",
+        "Fuse vase: 7",
+        "Question mark vase: 1",
+        "Target chest: 1",
+        "Butterfly jar: 2",
+        "Strong chest: 1"
+      ],
+      "skillPoints": [
+        "The Impossible Tower",
+        "Shoot the temple windows"
+      ]
+    },
+    {
+      "id": "area-325",
+      "name": "Honey Speedway",
+      "firstSeen": "09-evening-lake-and-honey-speedway",
+      "world": "Evening Lake",
+      "gems": 400,
+      "eggs": [
+        "Time attack (Chris)",
+        "Race the bees (Henri)",
+        "Hunter's narrow escape (Nori)"
+      ],
+      "gate": 65
+    },
+    {
+      "id": "area-324",
+      "name": "Bentley's Outpost",
+      "firstSeen": "10-lost-fleet-and-bentley",
+      "world": "Evening Lake",
+      "gems": 600,
+      "eggs": [
+        "The gong show (Brian)",
+        "Snowball's chance (Charlie)",
+        "Help Bartholomew home (Eric)"
+      ],
+      "chests": [
+        "Basket: 6",
+        "Metal vase: 5",
+        "Strong chest: 10"
+      ],
+      "skillPoints": [
+        "Push box off the cliff"
+      ]
+    },
+    {
+      "id": "area-326",
+      "name": "Scorch's Pit",
+      "firstSeen": "12-charmed-ridge-and-scorch",
+      "world": "Evening Lake",
+      "eggs": [
+        "Defeat Scorch (James)"
+      ]
+    },
+    {
+      "id": "area-327",
+      "name": "Starfish Reef",
+      "firstSeen": "12-charmed-ridge-and-scorch",
+      "world": "Evening Lake",
+      "gems": 200,
+      "eggs": [
+        "Beach party! (Ahnashawn)"
+      ]
+    },
+    {
+      "id": "area-328",
+      "name": "Midnight Mountain",
+      "firstSeen": "13-midnight-mountain-and-agent-9",
+      "world": "Midnight Mountain",
+      "gems": 400,
+      "eggs": [
+        "Shh, it's a secret (Billy)",
+        "At the top of the waterfall (Evie)",
+        "Catch the thief (Maiken)",
+        "Glide to the island (Saki)",
+        "Stomp the floor (Buddy)",
+        "Egg for sale (Al)"
+      ],
+      "payments": [
+        "Agent 9: 1300"
+      ],
+      "chests": [
+        "Basket: 25",
+        "Metal vase: 20",
+        "Target chest: 2",
+        "Butterfly jar: 4"
+      ]
+    },
+    {
+      "id": "area-329",
+      "name": "Crystal Islands",
+      "firstSeen": "14-crystal-islands-and-desert-ruins",
+      "world": "Midnight Mountain",
+      "gems": 700,
+      "eggs": [
+        "Reach the crystal tower (Lloyd)",
+        "Glide to the island (Manie)",
+        "Catch the flying thief (Max)",
+        "Fly to the hidden egg (Grace)",
+        "Ride the slide (Elloise)",
+        "Whack a mole (Hank)"
+      ],
+      "powerup": "Superfly: 50 seconds",
+      "payments": [
+        "Bridge: 1000"
+      ],
+      "chests": [
+        "Basket: 21",
+        "Metal vase: 10",
+        "Fuse vase: 5",
+        "Underwater vase: 13",
+        "Target chest: 1",
+        "Strong chest: 4"
+      ]
+    },
+    {
+      "id": "area-330",
+      "name": "Desert Ruins",
+      "firstSeen": "14-crystal-islands-and-desert-ruins",
+      "world": "Midnight Mountain",
+      "gems": 700,
+      "eggs": [
+        "Raid the tomb (Marty)",
+        "Shark shootin' (Sadie)",
+        "Krash Kangaroo I (Lester)",
+        "Krash Kangaroo II (Pete)",
+        "Sink or singe (Nelly)",
+        "Give me a hand (Andy)"
+      ],
+      "payments": [
+        "Tomb: 800"
+      ],
+      "chests": [
+        "Basket: 6",
+        "Metal vase: 6",
+        "Underwater vase: 2",
+        "Target chest: 2",
+        "Butterfly jar: 2",
+        "Strong chest: 2"
+      ],
+      "skillPoints": [
+        "Destroy all seaweed"
+      ]
+    },
+    {
+      "id": "area-331",
+      "name": "Haunted Tomb",
+      "firstSeen": "15-haunted-tomb-and-dino-mines",
+      "world": "Midnight Mountain",
+      "gems": 700,
+      "eggs": [
+        "Release the temple dweller (Will)",
+        "Climb the wall (Christine)",
+        "Snake slide (Malcolm)",
+        "Tank blast I (MJ)",
+        "Tank blast II (TJ)",
+        "Clear the caves (Roxy)"
+      ],
+      "gate": 70,
+      "chests": [
+        "Basket: 30",
+        "Metal vase: 13",
+        "Butterfly jar: 1"
+      ],
+      "skillPoints": [
+        "Swim into the dark hole"
+      ]
+    },
+    {
+      "id": "area-332",
+      "name": "Dino Mines",
+      "firstSeen": "15-haunted-tomb-and-dino-mines",
+      "world": "Midnight Mountain",
+      "gems": 700,
+      "eggs": [
+        "Jail break! (Kiki)",
+        "Swim through the wall (Romey)",
+        "Shafted! (Elliot)",
+        "Leap of faith (Dan)",
+        "Gunfight at the Jurassic Corral (Sharon)",
+        "Take it to the bank (Sergio)"
+      ],
+      "gate": 80,
+      "chests": [
+        "Basket: 19",
+        "Metal vase: 7",
+        "Underwater vase: 13",
+        "Target chest: 2",
+        "Butterfly jar: 1"
+      ],
+      "skillPoints": [
+        "Hit all the seahorses",
+        "Hit the secret dino"
+      ]
+    },
+    {
+      "id": "area-334",
+      "name": "Harbor Speedway",
+      "firstSeen": "16-harbor-speedway-and-the-sorceress",
+      "world": "Midnight Mountain",
+      "gems": 400,
+      "eggs": [
+        "Time attack (Kobe)",
+        "Race the blue footed boobies (Jessie)",
+        "Hunter's pursuit (Sara)"
+      ],
+      "gate": 90
+    },
+    {
+      "id": "area-333",
+      "name": "Agent 9's Lab",
+      "firstSeen": "13-midnight-mountain-and-agent-9",
+      "world": "Midnight Mountain",
+      "gems": 700,
+      "eggs": [
+        "This place has gone to the birds (Beulah)",
+        "Snipe the boats (Tony)",
+        "Blast and bomb the rhynocs (Rowan)"
+      ],
+      "chests": [
+        "Basket: 27",
+        "Balloon: 6",
+        "Strong chest: 4"
+      ],
+      "skillPoints": [
+        "Blow up all palm trees"
+      ]
+    },
+    {
+      "id": "area-335",
+      "name": "Sorceress's Lair",
+      "firstSeen": "16-harbor-speedway-and-the-sorceress",
+      "world": "Midnight Mountain",
+      "eggs": [
+        "Defeat the Sorceress? (George)"
+      ],
+      "gate": 100
+    },
+    {
+      "id": "area-336",
+      "name": "Bugbot Factory",
+      "firstSeen": "16-harbor-speedway-and-the-sorceress",
+      "world": "Midnight Mountain",
+      "gems": 200,
+      "eggs": [
+        "Shut down the factory (Annabelle)"
+      ]
+    },
+    {
+      "id": "area-337",
+      "name": "Super Bonus Round",
+      "firstSeen": "17-super-bonus-round",
+      "world": "Midnight Mountain",
+      "gems": 5000,
+      "eggs": [
+        "Woo, a secret egg (Yin Yang)"
+      ],
+      "gate": 149,
+      "powerup": "Superfly with superflame: 300 seconds",
+      "chests": [
+        "Target chest: 2"
+      ]
+    }
+  ]
+}

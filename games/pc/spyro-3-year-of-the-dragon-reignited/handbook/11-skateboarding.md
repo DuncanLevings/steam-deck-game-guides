@@ -5,7 +5,7 @@ summary: "Tricks, points, turbo and landing safely."
 firstSeen: 02-sunny-villa-and-cloud-spires
 ---
 
-Hunter lends you his skateboard in three levels. Sunny Villa and Enchanted Towers are about tricks. Lost Fleet has races.
+You skate in three levels and once more at the very end. Sunny Villa and Enchanted Towers are about tricks. Lost Fleet and the Super Bonus Round have races.
 
 ## Controls
 

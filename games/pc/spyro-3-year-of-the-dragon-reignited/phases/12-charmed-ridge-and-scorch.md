@@ -12,16 +12,18 @@ Charmed Ridge is the last level before the rocket. The boss after it sets Hunter
 
 ::area[Charmed Ridge]{ends="you leave Charmed Ridge"}
 
-:::step{#12-charmed-ridge-and-scorch-enlarged kind=achievement priority=required est=2m achievement="ach-the-harder-they-fall" learn="hb:03-combat#enemies-that-need-something-else"}
+:::step{#12-charmed-ridge-and-scorch-enlarged kind=achievement priority=required est=2m at="Start" achievement="ach-the-harder-they-fall" learn="hb:03-combat#enemies-that-need-something-else"}
 ### Burn an enlarged Rhynoc
 1. The portal is under the whale's tower in the lake. Glide down from the start and climb the ladder.
 2. A cat wizard makes Rhynocs huge. Leave the wizard alone for now.
 3. Find a huge Rhynoc with a **crossbow** and flame it. The huge ones with spears can't be hurt.
 
+If you don't see one here, there's one on the bridge after the stairs in the next step.
+
 Done when: the achievement The Harder They Fall unlocks.
 :::
 
-:::step{#12-charmed-ridge-and-scorch-cave kind=collect priority=required est=5m collects="egg-charmed-ridge-benjamin" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
+:::step{#12-charmed-ridge-and-scorch-cave kind=collect priority=required est=5m at="Moneybags' stairs" collects="egg-charmed-ridge-benjamin" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
 ### Pay for the stairs and glide to the cave
 1. Walk toward the moving tower, wait until it slams down, then run past.
 2. Pay **Moneybags 600** gems for the stairs. Step on while they're flat and run up as they form.
@@ -30,7 +32,7 @@ Done when: the achievement The Harder They Fall unlocks.
 Done when: you have the egg Benjamin.
 :::
 
-:::step{#12-charmed-ridge-and-scorch-tower kind=collect priority=required est=3m collects="egg-charmed-ridge-moe" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#12-charmed-ridge-and-scorch-tower kind=collect priority=required est=3m at="Dark cave" collects="egg-charmed-ridge-moe" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide to the tower
 1. Take **superflame** in the cave and climb the ladder. Burn the strong chest and the cat wizards above.
 2. Go to the other end of the cave. Flame the wizard on the tower to the left, then glide and hover over there.
@@ -39,7 +41,7 @@ Done when: you have the egg Benjamin.
 Done when: you have the egg Moe.
 :::
 
-:::step{#12-charmed-ridge-and-scorch-impossible kind=collect priority=required est=5m collects="sp-charmed-ridge-the-impossible-tower" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#12-charmed-ridge-and-scorch-impossible kind=collect priority=required est=5m at="Moe's tower" collects="sp-charmed-ridge-the-impossible-tower" learn="hb:02-movement#jump-glide-and-hover"}
 ### Land on the impossible tower
 1. Stay on the tower where you found Moe. Go to its **highest** edge.
 2. Look for the tall tower to its **left**.
@@ -51,7 +53,7 @@ You fall short the first few times. Climb up again and start the charge from fur
 Done when: the skill point for the impossible tower appears.
 :::
 
-::::step{#12-charmed-ridge-and-scorch-beanstalk kind=collect priority=required est=10m collects="egg-charmed-ridge-shelley,egg-charmed-ridge-chuck" learn="hb:03-combat#spitting-objects"}
+::::step{#12-charmed-ridge-and-scorch-beanstalk kind=collect priority=required est=10m at="Side portal below" collects="egg-charmed-ridge-shelley,egg-charmed-ridge-chuck" learn="hb:03-combat#spitting-objects"}
 ### Grow both beanstalks
 1. Go back up the steps and glide to the platform with the wizard that moves blocks. Glide down to the cave on the right and take the side portal. Talk to **Jack**.
 2. Pick up seeds and spit them into the soil. **Yellow** and **red** plants throw you to different heights. Flame a plant to get its seed back.
@@ -74,7 +76,7 @@ Done when: the skill point for the impossible tower appears.
 Done when: you have the eggs Shelley and Chuck.
 ::::
 
-:::step{#12-charmed-ridge-and-scorch-princess kind=story priority=required est=6m collects="egg-charmed-ridge-sakura"}
+:::step{#12-charmed-ridge-and-scorch-princess kind=story priority=required est=6m at="Courtyard" collects="egg-charmed-ridge-sakura"}
 ### Rescue the princess
 1. Leave the side portal, drop down on the right and climb the ladder.
 2. A cat throws rocks: let one pass, then run. Flame the cat that holds the door shut and charge through.
@@ -84,7 +86,7 @@ Done when: you have the eggs Shelley and Chuck.
 Done when: you have the egg Sakura.
 :::
 
-:::step{#12-charmed-ridge-and-scorch-witches kind=collect priority=required est=8m collects="sp-charmed-ridge-shoot-the-temple-windows,egg-charmed-ridge-abby" learn="hb:07-characters#sgt-byrd"}
+:::step{#12-charmed-ridge-and-scorch-witches kind=collect priority=required est=8m at="Sgt. Byrd's portal" collects="sp-charmed-ridge-shoot-the-temple-windows,egg-charmed-ridge-abby" learn="hb:07-characters#sgt-byrd"}
 ### Break four windows, then beat the cat witches
 One written source reports that this part can hang on a blue screen while it loads. If it does, close the game and start it again.
 
@@ -97,9 +99,9 @@ One written source reports that this part can hang on a blue screen while it loa
 Done when: the skill point for the windows appears and you have the egg Abby.
 :::
 
-:::step{#12-charmed-ridge-and-scorch-ridge-gems kind=collect priority=required est=3m collects="gems-charmed-ridge" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#12-charmed-ridge-and-scorch-ridge-gems kind=collect priority=required est=3m at="Whole level" collects="gems-charmed-ridge" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Charmed Ridge
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. A **question mark** vase stands near the princess. Follow it from place to place to the start of the level.
 Level card: [Charmed Ridge](db:levels/area-323)
 
@@ -108,7 +110,7 @@ Done when: the Guidebook shows 600 gems and 6 eggs for Charmed Ridge.
 
 ::area[Scorch's Pit]{ends="you beat this boss"}
 
-:::step{#12-charmed-ridge-and-scorch-rocket kind=unlock priority=required est=2m achievement="ach-one-giant-lead-for-dragonkind" learn="hb:06-eggs-and-gates#what-each-gate-needs"}
+:::step{#12-charmed-ridge-and-scorch-rocket kind=unlock priority=required est=2m at="Rocket room" achievement="ach-one-giant-lead-for-dragonkind" learn="hb:06-eggs-and-gates#what-each-gate-needs"}
 ### Launch the rocket
 You've finished the five levels it needs: Lost Fleet, Bentley's Outpost, Frozen Altars, Fireworks Factory and Charmed Ridge.
 
@@ -118,7 +120,7 @@ You've finished the five levels it needs: Lost Fleet, Bentley's Outpost, Frozen 
 Done when: the achievement ...One Giant Lead for Dragonkind unlocks.
 :::
 
-::::step{#12-charmed-ridge-and-scorch-scorch kind=boss priority=required est=12m collects="egg-scorchs-pit-james" achievement="ach-scorched" learn="hb:12-bosses#how-boss-fights-work"}
+::::step{#12-charmed-ridge-and-scorch-scorch kind=boss priority=required est=12m at="Arena" collects="egg-scorchs-pit-james" achievement="ach-scorched" learn="hb:12-bosses#how-boss-fights-work"}
 ### Beat :spoiler[Scorch]
 1. Enter with yellow Sparx.
 2. Bentley throws you ammunition. Fire with **B**.
@@ -140,7 +142,7 @@ Done when: you have the egg James and the achievement Scorched!
 
 ::area[Starfish Reef]{ends="you leave Starfish Reef"}
 
-::::step{#12-charmed-ridge-and-scorch-manta kind=boss priority=required est=14m collects="egg-starfish-reef-ahnashawn,gems-starfish-reef" achievement="ach-manta-erayser" learn="hb:08-sparx-levels#keys-doors-and-spawners"}
+::::step{#12-charmed-ridge-and-scorch-manta kind=boss priority=required est=14m at="Evening Lake, top of the tower" collects="egg-starfish-reef-ahnashawn,gems-starfish-reef" achievement="ach-manta-erayser" learn="hb:08-sparx-levels#keys-doors-and-spawners"}
 ### Beat the :spoiler[manta]
 1. Go back to Evening Lake. If Hunter wasn't in **Honey Speedway** or **Lost Fleet** before, he's there now. Finish those goals first.
 2. Climb the tower in the first lake area to the very top. **Zoe** and the sign with Sparx are there.
@@ -148,6 +150,9 @@ Done when: you have the egg James and the achievement Scorched!
 4. Eels are the main danger. Keep your distance, sidestep and use the rocks as cover.
 5. Doors open when a room is clear. If one stays shut, come back to it later.
 
+:::threats
+It circles the room fast and drops mines. At half health there are two, and they send out small copies.
+:::
 :::plan
 Directions are as you see them on the screen, with north at the top.
 
@@ -158,9 +163,6 @@ Directions are as you see them on the screen, with north at the top.
 5. The west doorway leads past a row of eels to the last door.
 
 In the last fight, fly **behind** the manta and keep shooting. It can't drop mines on you there. At half health it splits in two: beat one of them first, and shoot the small ones only when they're close.
-:::
-:::threats
-It circles the room fast and drops mines. At half health there are two, and they send out small copies.
 :::
 
 Done when: you have the egg Ahnashawn, the achievement Manta Erayser and 200 gems.

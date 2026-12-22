@@ -31,7 +31,7 @@ If you spoil one, leave the level and enter again.
 - **Sgt. Byrd**: two eggs and a skill point in Molten Crater.
 - **Bentley**: one egg in Bamboo Terrace.
 - **Agent 9**: two eggs and a skill point in Fireworks Factory.
-- **Hunter** gets caught partway through Evening Lake. Honey Speedway and Lost Fleet need him, so this route does them first. If he's gone, they wait until that world's boss is beaten.
+- **Hunter** gets caught partway through Evening Lake. One egg in Honey Speedway needs him, and so do the two skate races and the record time in Lost Fleet. This route tries them first. If he's gone, those four wait until that world's boss is beaten.
 
 ## The Super Bonus Round
 

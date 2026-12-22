@@ -19,6 +19,7 @@ A powerup hangs in the air between two posts or over a small platform. Run throu
 - **Evening Lake**: invincibility, 8.5 seconds.
 - **Lost Fleet**: invincibility, 25 seconds, for swimming in acid.
 - **Crystal Islands**: superfly, 50 seconds.
+- **Super Bonus Round**: superfly with superflame, 300 seconds.
 - **Bamboo Terrace** boat and **Fireworks Factory** dragons: these last for the whole challenge.
 - **Frozen Altars**: ice breath replaces your flame in the whole level.
 

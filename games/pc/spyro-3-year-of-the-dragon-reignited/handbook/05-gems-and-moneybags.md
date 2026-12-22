@@ -17,7 +17,7 @@ There are 15,000 gems before the last door, and 5000 more behind it. The amount 
 - **Fuse vases** (they explode): flame, then step back.
 - **Headbash chests**, with a red and white target: headbash.
 - **Question mark vases**: break the vase, and it moves to another place in the level. Follow it and break it again.
-- **Strong chests**: superflame, supercharge, a cannon, a rocket, a bomb or Bentley's club, whichever the level has.
+- **Strong chests**: superflame, supercharge, a cannon, a rocket, a bomb, Bentley's club or your submarine, whichever the level has.
 - **Locked chests**: need the key hidden in the same level.
 
 ## What Moneybags charges
@@ -33,7 +33,7 @@ You get **every gem back** after the last boss, so spending never costs you 100%
 
 ## Finding the last gem
 
-1. Click the **left stick**. Sparx points to the nearest treasure.
+1. Press the **left stick** in and hold it. Sparx points to the nearest treasure.
 2. Follow him, and click again when you've taken it.
 3. If he points at a wall, look for another room, a ledge above or water below.
 4. If he points at something you can't open, check which powerup or character the level has.

@@ -12,7 +12,7 @@ Bentley's part of Frozen Altars is already open, so you finish that level in one
 
 ::area[Frozen Altars]{ends="you leave Frozen Altars"}
 
-:::step{#11-frozen-altars-and-fireworks-factory-freeze kind=achievement priority=required est=3m achievement="ach-a-dozen-cold-ones" learn="hb:03-combat#flame-or-charge"}
+:::step{#11-frozen-altars-and-fireworks-factory-freeze kind=achievement priority=required est=3m at="Whole level" achievement="ach-a-dozen-cold-ones" learn="hb:03-combat#flame-or-charge"}
 ### Freeze 12 enemies
 Your flame is an **ice breath** in this level. It freezes enemies, and then you charge them.
 
@@ -23,7 +23,7 @@ Your flame is an **ice breath** in this level. It freezes enemies, and then you 
 Done when: the achievement A Dozen Cold Ones unlocks. It may come later in the level.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-temple-roof kind=collect priority=required est=6m collects="egg-frozen-altars-cecil" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#11-frozen-altars-and-fireworks-factory-temple-roof kind=collect priority=required est=6m at="First two towers" collects="egg-frozen-altars-cecil" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide from the temple roof
 1. Go into the first tower. Aim the laser with the left stick, and leave with **Y**. Melt the ice wall.
 2. Follow the path to the next tower. Hold the laser on the **snowman** until it bursts.
@@ -33,7 +33,7 @@ Done when: the achievement A Dozen Cold Ones unlocks. It may come later in the l
 Done when: you have the egg Cecil.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-yeti kind=collect priority=required est=4m collects="egg-frozen-altars-aly" learn="hb:07-characters#bentley"}
+:::step{#11-frozen-altars-and-fireworks-factory-yeti kind=collect priority=required est=4m at="Bentley's portal" collects="egg-frozen-altars-aly" learn="hb:07-characters#bentley"}
 ### Win the first boxing match
 1. Go through the cave. Freeze the penguin **Eustace** to reach the treasure above.
 2. At the next tower, melt the mammoths and then the second snowman.
@@ -43,7 +43,7 @@ Done when: you have the egg Cecil.
 Done when: you have the egg Aly.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-yeti-rematch kind=collect priority=required est=7m collects="egg-frozen-altars-ricco,sp-frozen-altars-beat-yeti-in-two-rounds" learn="hb:07-characters#bentley"}
+:::step{#11-frozen-altars-and-fireworks-factory-yeti-rematch kind=collect priority=required est=7m at="Bentley's portal" collects="egg-frozen-altars-ricco,sp-frozen-altars-beat-yeti-in-two-rounds" learn="hb:07-characters#bentley"}
 ### Win the rematch in two rounds
 A match has 3 rounds, but the skill point needs a win **before round 3**.
 
@@ -55,7 +55,7 @@ A match has 3 rounds, but the skill point needs a win **before round 3**.
 Done when: you have the egg Ricco and the skill point for two rounds.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-rooftops kind=collect priority=required est=5m collects="egg-frozen-altars-jasper" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#11-frozen-altars-and-fireworks-factory-rooftops kind=collect priority=required est=5m at="Third tower" collects="egg-frozen-altars-jasper" learn="hb:02-movement#jump-glide-and-hover"}
 ### Cross the rooftops
 1. Go through the gap in the walls. Use the tower there to melt the ice wall on the left and the mammoths.
 2. Follow the slope up and round to its end. Glide right to the gems, then **left** to the roof of the earlier tower.
@@ -64,7 +64,7 @@ Done when: you have the egg Ricco and the skill point for two rounds.
 Done when: you have the egg Jasper.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-snowmen kind=story priority=required est=4m collects="egg-frozen-altars-jana"}
+:::step{#11-frozen-altars-and-fireworks-factory-snowmen kind=story priority=required est=4m at="Blue room" collects="egg-frozen-altars-jana"}
 ### Melt the snowmen
 1. Drop back down near the mammoths. Hug the wall on the right to find the steps up to the blue room.
 2. Talk to **Eugene**. If he complains about a snowman, one is left: go back to its tower.
@@ -72,7 +72,7 @@ Done when: you have the egg Jasper.
 Done when: you have the egg Jana.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-cat-hockey kind=collect priority=required est=6m collects="egg-frozen-altars-baah" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
+:::step{#11-frozen-altars-and-fireworks-factory-cat-hockey kind=collect priority=required est=6m at="Beside the blue room" collects="egg-frozen-altars-baah" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
 ### Pay for the rink and win at cat hockey
 1. Next to Eugene, pay **Moneybags 800** gems and talk to **Errol**.
 2. Freeze a cat and push it into the **blue** goal. The first to **5** cats wins.
@@ -82,9 +82,9 @@ Done when: you have the egg Jana.
 Done when: you have the egg Ba'ah.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-altars-gems kind=collect priority=required est=4m collects="gems-frozen-altars" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#11-frozen-altars-and-fireworks-factory-altars-gems kind=collect priority=required est=4m at="Whole level" collects="gems-frozen-altars" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Frozen Altars
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. Shoot the chests and vases near the third tower with its laser.
 Level card: [Frozen Altars](db:levels/area-321)
 
@@ -93,7 +93,7 @@ Done when: the Guidebook shows 600 gems and 6 eggs for Frozen Altars.
 
 ::area[Fireworks Factory]{ends="you leave Fireworks Factory"}
 
-:::step{#11-frozen-altars-and-fireworks-factory-alcove kind=collect priority=required est=5m collects="egg-fireworks-factory-noodles" learn="hb:03-combat#enemies-that-need-something-else"}
+:::step{#11-frozen-altars-and-fireworks-factory-alcove kind=collect priority=required est=5m at="First bridge" collects="egg-fireworks-factory-noodles" learn="hb:03-combat#enemies-that-need-something-else"}
 ### Take the egg in the alcove
 1. The portal is in the red tunnel under the lake, beside Lost Fleet's.
 2. Ninjas dodge when you're slow. Charge them, or flame from close by. Most of them come back.
@@ -103,10 +103,10 @@ Done when: the Guidebook shows 600 gems and 6 eggs for Frozen Altars.
 Done when: you have the egg Noodles.
 :::
 
-:::step{#11-frozen-altars-and-fireworks-factory-ninja-hq kind=collect priority=required est=10m collects="egg-fireworks-factory-sam" learn="hb:03-combat#enemies-that-need-something-else"}
+:::step{#11-frozen-altars-and-fireworks-factory-ninja-hq kind=collect priority=required est=10m at="Garden portal" collects="egg-fireworks-factory-sam" learn="hb:03-combat#enemies-that-need-something-else"}
 ### Clear Ninja HQ
 1. Go over the bridges and up the ladder. Run round the big Rhynoc, flame the explosives on his **back** and get away.
-2. Take the cannon across. Spit rockets at the two big Rhynocs on the next bridge.
+2. Take the cannon across. Pick up a **rocket** through the arch on the left, carry it in your mouth and spit it at the big Rhynocs on the next bridge. Fetch another one if you need it.
 3. Leave the bridge on the **left** to the garden and the side portal. Talk to **Handel**.
 4. Inside, flame every big Rhynoc in the back or use a rocket. Where ninjas come at you together, light the explosives when they stand beside him.
 5. If you see two ways, clear the short side room first and then take the other one.
@@ -114,7 +114,7 @@ Done when: you have the egg Noodles.
 Done when: you have the egg Sam.
 :::
 
-::::step{#11-frozen-altars-and-fireworks-factory-dragons kind=boss priority=required est=10m collects="egg-fireworks-factory-evan" achievement="ach-twin-dragon-destruction"}
+::::step{#11-frozen-altars-and-fireworks-factory-dragons kind=boss priority=required est=10m at="Second bell tower" collects="egg-fireworks-factory-evan" achievement="ach-twin-dragon-destruction"}
 ### Beat the :spoiler[twin dragons]
 1. Go back over the bridge and glide from the other side of the building to the bell tower, then to the next tower with the side portal.
 2. You fly and have superflame without a time limit. Learn to turn before you attack.
@@ -131,7 +131,7 @@ If no egg appears after the win, fight again.
 Done when: you have the egg Evan and the achievement Twin Dragon Destruction.
 ::::
 
-:::step{#11-frozen-altars-and-fireworks-factory-rocket kind=story priority=required est=11m collects="egg-fireworks-factory-grady"}
+:::step{#11-frozen-altars-and-fireworks-factory-rocket kind=story priority=required est=11m at="Big building" collects="egg-fireworks-factory-grady"}
 ### Destroy the rocket
 1. Go into the big building straight ahead of the bridge and clear out the ninjas. Smash the boxes they come from.
 2. **Greta** clears the next room. Follow her and watch the rocket start.

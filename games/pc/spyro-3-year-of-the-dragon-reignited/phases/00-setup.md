@@ -6,7 +6,7 @@ summary: "Set the controls and display, learn the guide switch and start a new s
 est: 20m
 ---
 
-If you've already set up either of the first two games with this app, only the last two steps are new: all three games share one install and one set of options.
+If you've already set up either of the first two games with this app, only the last two steps are new: all three games share one install and the same settings.
 
 <!-- Device setup has no in-game place, so no ::area bands. Evidence: research/device-compat.md. -->
 

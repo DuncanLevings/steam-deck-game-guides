@@ -16,7 +16,7 @@ Each world ends with a boss. One of your friends helps in every fight: they fini
 
 ## Staying healthy
 
-Animals appear in the arena when you're hurt. Eat one before you attack again. Beating a boss without a hit gives nothing extra in this game, so heal whenever you can.
+When Sparx is hurt, look for an animal in the arena and eat it before you attack again. Beating a boss without a hit gives nothing extra in this game, so heal whenever you can.
 
 ## Retrying quickly
 

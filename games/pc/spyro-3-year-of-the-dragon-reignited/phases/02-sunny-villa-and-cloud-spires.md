@@ -12,7 +12,7 @@ Neither level needs eggs, and with Sheila free you finish both in one visit. In 
 
 ::area[Sunny Villa]{ends="you leave Sunny Villa"}
 
-:::step{#02-sunny-villa-and-cloud-spires-building kind=collect priority=required est=4m collects="egg-sunny-villa-vanessa" learn="hb:03-combat#flame-or-charge"}
+:::step{#02-sunny-villa-and-cloud-spires-building kind=collect priority=required est=4m at="Start and open area" collects="egg-sunny-villa-vanessa" learn="hb:03-combat#flame-or-charge"}
 ### Take the egg by the building
 1. Flame the potted tree next to the start and talk to the lion **George**. That's tree **1 of 8**.
 2. In the open area, flame the tree on the right and the one in the far right corner. That's **3 of 8**.
@@ -23,7 +23,7 @@ Neither level needs eggs, and with Sheila free you finish both in one visit. In 
 Done when: you have the egg Vanessa and three trees are burnt.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-spring kind=collect priority=required est=6m collects="egg-sunny-villa-miles" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#02-sunny-villa-and-cloud-spires-spring kind=collect priority=required est=6m at="Roofs and central tower" collects="egg-sunny-villa-miles" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide to the spring
 1. Go up the last steps onto the roofs. Glide from roof to roof, and flame the tree on one of them. That's **4 of 8**.
 2. Glide into the central tower and take the whirlwind to the top.
@@ -35,7 +35,7 @@ Don't glide left from the tower yet. That way leads to a side portal.
 Done when: you have the egg Miles and five trees are burnt.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-mayor kind=story priority=required est=6m collects="egg-sunny-villa-sanders" learn="hb:03-combat#flame-or-charge"}
+:::step{#02-sunny-villa-and-cloud-spires-mayor kind=story priority=required est=6m at="Main path" collects="egg-sunny-villa-sanders" learn="hb:03-combat#flame-or-charge"}
 ### Rescue the mayor
 1. Take the main path past the big Rhynoc to the fairy. The tree is on the right: **6 of 8**.
 2. Go left round the buildings, down and up the steps, and help the lion **Horace**.
@@ -46,7 +46,7 @@ Done when: you have the egg Miles and five trees are burnt.
 Done when: you have the egg Sanders and seven trees are burnt.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-trees kind=collect priority=required est=4m collects="sp-sunny-villa-flame-all-trees" learn="hb:13-completion#goals-you-can-spoil-in-one-visit"}
+:::step{#02-sunny-villa-and-cloud-spires-trees kind=collect priority=required est=4m at="Main path, by the exit" collects="sp-sunny-villa-flame-all-trees" learn="hb:13-completion#goals-you-can-spoil-in-one-visit"}
 ### Burn the eighth tree
 1. From the area of the big Rhynoc, go up the steps and round the corner. The last tree is there.
 2. If nothing happens, check the others: at the start, in the open area, in its far right corner, on a roof, at the spring, by the fairy and near Horace.
@@ -55,7 +55,7 @@ Done when: you have the egg Sanders and seven trees are burnt.
 Done when: the skill point for burning all the trees appears.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-cowards kind=achievement priority=required est=3m achievement="ach-the-villa-bully"}
+:::step{#02-sunny-villa-and-cloud-spires-cowards kind=achievement priority=required est=3m at="Main level" achievement="ach-the-villa-bully"}
 ### Defeat all 11 cowards
 These small Rhynocs only run and hide. All 11 are in the main level, not behind side portals.
 
@@ -65,7 +65,7 @@ These small Rhynocs only run and hide. All 11 are in the main level, not behind 
 Done when: the achievement The Villa Bully unlocks.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-rapunzel kind=collect priority=required est=7m collects="egg-sunny-villa-lucy" learn="hb:07-characters#sheila"}
+:::step{#02-sunny-villa-and-cloud-spires-rapunzel kind=collect priority=required est=7m at="Sheila's portal" collects="egg-sunny-villa-lucy" learn="hb:07-characters#sheila"}
 ### Climb to Rapunzel with Sheila
 1. Take the whirlwind in the central tower again. This time glide **left** to the portal with Sheila's sign.
 2. Talk to **Marco**, drop down and kick the Rhynocs with spears before you come close.
@@ -76,7 +76,7 @@ Done when: the achievement The Villa Bully unlocks.
 Done when: you have the egg Lucy.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-lizards kind=collect priority=required est=9m collects="egg-sunny-villa-emily,egg-sunny-villa-daisy" learn="hb:11-skateboarding#controls"}
+:::step{#02-sunny-villa-and-cloud-spires-lizards kind=collect priority=required est=9m at="Skate park" collects="egg-sunny-villa-emily,egg-sunny-villa-daisy" learn="hb:11-skateboarding#controls"}
 ### Skate down the lizards twice
 The skate park portal is at the end of the path past the mayor.
 
@@ -88,7 +88,7 @@ The skate park portal is at the end of the path past the mayor.
 Done when: you have the eggs Emily and Daisy.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-skate-record kind=collect priority=required est=5m collects="sp-sunny-villa-skateboard-course-record-i" learn="hb:11-skateboarding#beating-the-score-records"}
+:::step{#02-sunny-villa-and-cloud-spires-skate-record kind=collect priority=required est=5m at="Skate park" collects="sp-sunny-villa-skateboard-course-record-i" learn="hb:11-skateboarding#beating-the-score-records"}
 ### Beat the first skate record
 1. Talk to Hunter for a run on points. The record to beat is **3200**.
 2. On the blue ramps, hold left or right for a triple spin.
@@ -99,9 +99,9 @@ Done when: you have the eggs Emily and Daisy.
 Done when: the skill point for the first course record appears.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-villa-gems kind=collect priority=required est=4m collects="gems-sunny-villa" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#02-sunny-villa-and-cloud-spires-villa-gems kind=collect priority=required est=4m at="Whole level" collects="gems-sunny-villa" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Sunny Villa
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. The tower and the skate park have gems of their own.
 Level card: [Sunny Villa](db:levels/area-302)
 
@@ -110,7 +110,7 @@ Done when: the Guidebook shows 400 gems and 6 eggs for Sunny Villa.
 
 ::area[Cloud Spires]{ends="you leave Cloud Spires"}
 
-:::step{#02-sunny-villa-and-cloud-spires-wall kind=collect priority=required est=4m collects="egg-cloud-spires-stephanie" learn="hb:03-combat#flame-or-charge"}
+:::step{#02-sunny-villa-and-cloud-spires-wall kind=collect priority=required est=4m at="First buildings" collects="egg-cloud-spires-stephanie" learn="hb:03-combat#flame-or-charge"}
 ### Take the egg along the wall
 1. Go down the ramp and charge the Rhynoc with the shield. Come at the winged Rhynoc from the **side**, because its gust pushes you back.
 2. Flame the red button by **Nimbus** and ride the lift up to **Cirrus**. Glide across.
@@ -120,7 +120,7 @@ Done when: the Guidebook shows 400 gems and 6 eggs for Sunny Villa.
 Done when: you have the egg Stephanie.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-bellows kind=story priority=required est=6m collects="egg-cloud-spires-henry" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
+:::step{#02-sunny-villa-and-cloud-spires-bellows kind=story priority=required est=6m at="Area with the lifts" collects="egg-cloud-spires-henry" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
 ### Pay for the bellows and start the cloud generator
 1. In the middle of the same area, flame the second red button and ride the lift to **Moneybags**.
 2. Pay **200** gems to start the bellows.
@@ -131,19 +131,19 @@ Done when: you have the egg Stephanie.
 Done when: you have the egg Henry.
 :::
 
-::::step{#02-sunny-villa-and-cloud-spires-seeds kind=collect priority=required est=7m collects="egg-cloud-spires-lulu"}
+::::step{#02-sunny-villa-and-cloud-spires-seeds kind=collect priority=required est=7m at="Island behind the exit portal" collects="egg-cloud-spires-lulu"}
 ### Plant three sun seeds
 1. Glide behind the exit portal to the island with a side portal. Talk to **Cumulus**.
 2. Stand on the button to get a seed. Flame it to make it hop, and keep flaming until it's in the pot. Without flame it shrinks and burns out.
 
 :::plan
-Seed 1 goes straight along the floor. Seed 2 goes up the **left** steps and enters the pot area in the middle. Seed 3 goes up the **right** steps and enters at the far end, so it needs the most speed. Walk each way once before you wake the seed.
+Seed 1 goes straight along the floor. Seeds 2 and 3 go up the steps, one to each side. Guides disagree on which side comes first, so walk both ways before you wake seed 2. Seed 3 has the longest way and needs the most speed.
 :::
 
 Done when: you have the egg LuLu.
 ::::
 
-:::step{#02-sunny-villa-and-cloud-spires-belltowers kind=collect priority=required est=5m collects="egg-cloud-spires-jake,egg-cloud-spires-bryan" learn="hb:06-eggs-and-gates#egg-thieves"}
+:::step{#02-sunny-villa-and-cloud-spires-belltowers kind=collect priority=required est=5m at="Second side portal" collects="egg-cloud-spires-jake,egg-cloud-spires-bryan" learn="hb:06-eggs-and-gates#egg-thieves"}
 ### Clear the bell towers and catch the thief
 1. From Fluffy's platform, take the whirlwind to the other side portal. Talk to **Stratus**.
 2. Take the **superfly** powerup and flame the dark spirit in each of the **6** bell towers. Those you've beaten stay gone.
@@ -152,7 +152,7 @@ Done when: you have the egg LuLu.
 Done when: you have the eggs Jake and Bryan.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-long-glide kind=achievement priority=required est=2m achievement="ach-head-in-the-clouds" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#02-sunny-villa-and-cloud-spires-long-glide kind=achievement priority=required est=2m at="Any whirlwind" achievement="ach-head-in-the-clouds" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide for five seconds
 1. Go back to a whirlwind and ride it to the top.
 2. Glide in a wide **curve** over the platform below, so the glide lasts at least 5 seconds.
@@ -161,7 +161,7 @@ Done when: you have the eggs Jake and Bryan.
 Done when: the achievement Head in the Clouds unlocks.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-far-island kind=collect priority=required est=4m collects="egg-cloud-spires-clare" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#02-sunny-villa-and-cloud-spires-far-island kind=collect priority=required est=4m at="Near the first whirlwind" collects="egg-cloud-spires-clare" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide to the far island
 1. Go back to the part near the first whirlwind. On the right ledge a new **whirlwind** now works, because the clouds are back.
 2. Ride it up and take the steps. Beat the 2 Rhynocs on the roof.
@@ -171,9 +171,9 @@ Done when: the achievement Head in the Clouds unlocks.
 Done when: you have the egg Clare.
 :::
 
-:::step{#02-sunny-villa-and-cloud-spires-cloud-gems kind=collect priority=required est=4m collects="gems-cloud-spires" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#02-sunny-villa-and-cloud-spires-cloud-gems kind=collect priority=required est=4m at="Whole level" collects="gems-cloud-spires" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Cloud Spires
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. Gems are often tucked behind buildings here. Both side portals have some too.
 Level card: [Cloud Spires](db:levels/area-303)
 

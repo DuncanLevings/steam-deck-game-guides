@@ -1,6 +1,6 @@
 # To confirm — Spyro: Year of the Dragon (Reignited)
 
-Facts research couldn't settle. Each becomes a `verify` on its step if it is still open when the step is written.
+Facts research couldn't settle. Each is a `verify` on its step, except where the step's instructions are right either way.
 
 ## Open
 
@@ -25,6 +25,19 @@ Facts research couldn't settle. Each becomes a `verify` on its step if it is sti
 ### Deck settings and guide switching
 - **Question**: do the display settings and the R4 switch work with this game on the owner's Deck?
 - **Tried**: the reports listed in device-compat.md. Only a test on the Deck settles it.
+
+### Tiki heads in Molten Crater
+- **Question**: must the 5 heads lie in a certain shape?
+- **Tried**: S201, S203, S207 to S210. Descriptions differ; one gives the shape of the five on a die.
+- **Safe method**: the step gathers them close together first, then gives that shape.
+
+### Hidden gun in Fireworks Factory
+- **Question**: after which room can the red box be shot?
+- **Tried**: S201, S203, S207, S208, S210. The step gives the early try and the later one.
+
+### Sun seeds in Cloud Spires
+- **Question**: which steps does seed 2 take, left or right? S201 and S204 disagree.
+- **Safe method**: walk both ways first.
 
 ## Resolved
 

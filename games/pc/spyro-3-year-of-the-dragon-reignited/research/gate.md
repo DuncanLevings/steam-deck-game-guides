@@ -21,7 +21,7 @@ Status: **approved by the owner** (2026-12-22), with the gaps and defaults below
 ## Gaps to accept
 
 1. **Directions**: both complete walkthroughs mostly describe the 2000 game. A third one describes this version (S202), but is thin in places and skips the Sparx levels. Each phase's own research pass checks places against the decoded positions before its steps are written.
-2. **Thin spots**: Sgt. Byrd's part of Molten Crater, Agent 9's part of Fireworks Factory, Starfish Reef and Bugbot Factory have the least written detail. They get extra research in their phases.
+2. **Thin spots**: Sgt. Byrd's part of Molten Crater, Agent 9's part of Fireworks Factory, Starfish Reef and Bugbot Factory had the least written detail. Extra research was done on 2026-12-22 (S210).
 3. **One unreliable achievement**: Man the Cannons, Man fails for some players, and nobody knows why. The guide uses the safest known way.
 4. **Hunter's capture**: whether both his Evening Lake parts can be done early isn't proven (to-confirm.md). Trying costs nothing.
 5. **A possible hang**: S202 warns that Sgt. Byrd's part of Charmed Ridge can freeze on a blue screen while loading, and the game must then be closed. The step will warn about it.

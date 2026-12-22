@@ -26,7 +26,7 @@ For the highest ledges, double jump first and add the air jump at the top.
 
 - Hold **A**: fly. He can stay in the air as long as you like.
 - **B**: rockets, which home in a little. **Y**: aim.
-- Fly over a bomb, weight or other object to pick it up. **X**: drop it.
+- Land on a bomb, weight or other object to pick it up. **X**: drop it.
 
 Shoot from a distance. Rockets open normal chests, but strong chests need a **bomb**.
 

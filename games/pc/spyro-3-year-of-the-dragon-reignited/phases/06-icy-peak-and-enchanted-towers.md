@@ -12,7 +12,7 @@ Neither level needs eggs, and Sgt. Byrd is free, so you finish both in one visit
 
 ::area[Icy Peak]{ends="you leave Icy Peak"}
 
-:::step{#06-icy-peak-and-enchanted-towers-cannons kind=achievement priority=required est=5m achievement="ach-cannon-fodder" learn="hb:13-completion#goals-you-can-spoil-in-one-visit"}
+:::step{#06-icy-peak-and-enchanted-towers-cannons kind=achievement priority=required est=5m at="First two cannons" achievement="ach-cannon-fodder" learn="hb:13-completion#goals-you-can-spoil-in-one-visit"}
 ### Destroy six icy things with cannons
 Do this before you use a side portal, and don't die: dying sets the count back.
 
@@ -26,7 +26,7 @@ If it doesn't unlock, leave the level, enter again and shoot six without dying.
 Done when: the achievement Cannon Fodder unlocks.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-ledge kind=collect priority=required est=3m collects="egg-icy-peak-maynard" learn="hb:03-combat#flame-or-charge"}
+:::step{#06-icy-peak-and-enchanted-towers-ledge kind=collect priority=required est=3m at="Tunnel after the second cannon" collects="egg-icy-peak-maynard" learn="hb:03-combat#flame-or-charge"}
 ### Take the egg on the ledge
 1. Go through the tunnel you opened with the second cannon. Flame the explosive boxes from a distance.
 2. By Zoe, go right to the steps beside the cliff and up the ramp.
@@ -35,7 +35,7 @@ Done when: the achievement Cannon Fodder unlocks.
 Done when: you have the egg Maynard.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-nancy kind=collect priority=required est=5m collects="egg-icy-peak-cerny" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
+:::step{#06-icy-peak-and-enchanted-towers-nancy kind=collect priority=required est=5m at="Ice rink" collects="egg-icy-peak-cerny" learn="hb:05-gems-and-moneybags#what-moneybags-charges"}
 ### Pay for the rink and protect Nancy
 1. Go up the steps on the right to the next cannon and to **Moneybags**. Pay **500** gems and go in.
 2. Talk to **Nancy**. Flame each hockey Rhynoc as it comes out, before it reaches her.
@@ -44,7 +44,7 @@ Done when: you have the egg Maynard.
 Done when: you have the egg Cerny.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-doug kind=story priority=required est=3m collects="egg-icy-peak-chet"}
+:::step{#06-icy-peak-and-enchanted-towers-doug kind=story priority=required est=3m at="End building" collects="egg-icy-peak-chet"}
 ### Find Doug
 1. Use the cannon near Moneybags to break the last ice block in the way, then glide in.
 2. Beat the 2 Rhynocs and go straight on to the gondola.
@@ -53,7 +53,7 @@ Done when: you have the egg Cerny.
 Done when: you have the egg Chet.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-sky-island kind=collect priority=required est=5m collects="egg-icy-peak-reez" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#06-icy-peak-and-enchanted-towers-sky-island kind=collect priority=required est=5m at="Behind the end building" collects="egg-icy-peak-reez" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide to the sky island
 1. From Doug, look left for the last cannon. Shoot the ice crystals off the platform with the whirlwind.
 2. Glide there, take the whirlwind and follow the path along the edge.
@@ -63,7 +63,7 @@ Done when: you have the egg Chet.
 Done when: you have the egg Reez.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-thieves kind=collect priority=required est=9m collects="egg-icy-peak-betty,egg-icy-peak-scout" learn="hb:06-eggs-and-gates#egg-thieves"}
+:::step{#06-icy-peak-and-enchanted-towers-thieves kind=collect priority=required est=9m at="Thieves' track" collects="egg-icy-peak-betty,egg-icy-peak-scout" learn="hb:06-eggs-and-gates#egg-thieves"}
 ### Catch both speedy thieves
 Falling off this track costs no life.
 
@@ -75,7 +75,7 @@ Falling off this track costs no life.
 Done when: you have the eggs Betty and Scout.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-pedestal kind=collect priority=required est=4m collects="sp-icy-peak-glide-to-pedestal" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#06-icy-peak-and-enchanted-towers-pedestal kind=collect priority=required est=4m at="Thieves' track" collects="sp-icy-peak-glide-to-pedestal" learn="hb:02-movement#jump-glide-and-hover"}
 ### Land on the pedestal
 The red thief stood on a stone pedestal beside the track. You must land on it, even when it's empty.
 
@@ -86,9 +86,9 @@ The red thief stood on a stone pedestal beside the track. You must land on it, e
 Done when: the skill point for the pedestal appears.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-icy-gems kind=collect priority=required est=6m collects="gems-icy-peak" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#06-icy-peak-and-enchanted-towers-icy-gems kind=collect priority=required est=6m at="Whole level" collects="gems-icy-peak" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Icy Peak
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. In the ice room, glide to the crack in the middle and headbash it. There are gems in the water below.
 3. On the thieves' track, supercharge along the right path, jump at the end and charge through the ice in the tunnel. A strong chest is behind it.
 Level card: [Icy Peak](db:levels/area-311)
@@ -98,7 +98,7 @@ Done when: the Guidebook shows 500 gems and 6 eggs for Icy Peak.
 
 ::area[Enchanted Towers]{ends="you leave Enchanted Towers"}
 
-:::step{#06-icy-peak-and-enchanted-towers-target kind=unlock priority=required est=2m learn="hb:03-combat#spitting-objects"}
+:::step{#06-icy-peak-and-enchanted-towers-target kind=unlock priority=required est=2m at="Midday Gardens, by Hunter" learn="hb:03-combat#spitting-objects"}
 ### Open the portal with a rock
 1. In Midday Gardens, cross the bridge and go up to **Hunter**.
 2. Pick up the rock Hunter throws. Hold **Y**, aim at the red and white target above the blocked portal and press **B**.
@@ -106,7 +106,7 @@ Done when: the Guidebook shows 500 gems and 6 eggs for Icy Peak.
 Done when: the Enchanted Towers portal is open.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-small-island kind=collect priority=required est=3m collects="egg-enchanted-towers-gladys" learn="hb:02-movement#jump-glide-and-hover"}
+:::step{#06-icy-peak-and-enchanted-towers-small-island kind=collect priority=required est=3m at="Second bridge" collects="egg-enchanted-towers-gladys" learn="hb:02-movement#jump-glide-and-hover"}
 ### Glide to the small island
 1. Talk to **Pablo**. Go left over the bridge, through the first tower and over the next bridge.
 2. Flame the Rhynocs with hammers.
@@ -115,7 +115,7 @@ Done when: the Enchanted Towers portal is open.
 Done when: you have the egg Gladys.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-statue kind=story priority=required est=4m collects="egg-enchanted-towers-peanut"}
+:::step{#06-icy-peak-and-enchanted-towers-statue kind=story priority=required est=4m at="Sorceress statue" collects="egg-enchanted-towers-peanut"}
 ### Destroy the statue
 1. Go on through the towers and take the whirlwind. Glide to the green area with the Sorceress statue.
 2. Flame the **3** rockets round it: one ahead, one further round to the left and one up the steps on the left.
@@ -123,18 +123,19 @@ Done when: you have the egg Gladys.
 Done when: you have the egg Peanut.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-skate-park kind=collect priority=required est=8m collects="egg-enchanted-towers-caroline,egg-enchanted-towers-alex" learn="hb:11-skateboarding#tricks-and-points"}
+:::step{#06-icy-peak-and-enchanted-towers-skate-park kind=collect priority=required est=8m at="Skate park" collects="egg-enchanted-towers-caroline,egg-enchanted-towers-alex" learn="hb:11-skateboarding#tricks-and-points"}
 ### Copy Hunter's tricks, then outscore him
 1. Drop into the hole where the statue stood and use the side portal.
 2. Do each trick Hunter shows you: jump, roll, flip, spin, a triple spin and then 500 points on the big blue ramp.
 3. Then the contest starts. You have **2 minutes**, and Hunter usually ends near 4000 points.
 4. Jump across the three towers near the start, and along the half-pipe over the orange ramp. Each gives **1000** the first time.
 5. Fill the rest with triple rolls and flips. Change the direction each time.
+6. Before you leave the park, flame the **2 balloons** over the ramps from a jump. You need them for an achievement.
 
 Done when: you have the eggs Caroline and Alex.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-skate-record kind=collect priority=required est=5m collects="sp-enchanted-towers-skateboard-course-record-ii" learn="hb:11-skateboarding#beating-the-score-records"}
+:::step{#06-icy-peak-and-enchanted-towers-skate-record kind=collect priority=required est=5m at="Skate park" collects="sp-enchanted-towers-skateboard-course-record-ii" learn="hb:11-skateboarding#beating-the-score-records"}
 ### Beat the second skate record
 1. Talk to Hunter for another run. The goal is **10,000** points.
 2. Take the two jumps worth **1000** first.
@@ -145,7 +146,7 @@ Done when: you have the eggs Caroline and Alex.
 Done when: the skill point for the second course record appears.
 :::
 
-::::step{#06-icy-peak-and-enchanted-towers-wolf kind=collect priority=required est=6m collects="egg-enchanted-towers-lys" learn="hb:03-combat#spitting-objects"}
+::::step{#06-icy-peak-and-enchanted-towers-wolf kind=collect priority=required est=6m at="Far island" collects="egg-enchanted-towers-lys" learn="hb:03-combat#spitting-objects"}
 ### Lead the lost wolf home
 1. Go back up by the whirlwind, past the exit portal and into the whirlwind at the end. Glide to the cliff, then right to the last island with the side portal.
 2. Talk to **Mowat** and drop down the hole. The wolf **Farley** follows his ball. Pick it up and spit it where you want him to stand.
@@ -154,33 +155,33 @@ Done when: the skill point for the second course record appears.
 1. Spit the ball onto the button in the next room. When Farley stands on it, the platforms rise. Go up and flame the wall button.
 2. At the moving platform, spit the ball on it so Farley hops on, then up to the left so he hops off. Raise the platform for yourself and follow.
 3. At the last pair, stand on the grass button first and spit the ball onto the other button. When Farley stands there, step onto the free platform. He lifts you up.
-4. Flame the wall button and go back to Mowat.
+4. Flame the wall button. If a cracked purple wall is in the way, charge it, beat the Rhynoc behind it and flame the next button. Then go back to Mowat.
 :::
 
 Done when: you have the egg Lys.
 ::::
 
-:::step{#06-icy-peak-and-enchanted-towers-bones kind=collect priority=required est=6m collects="egg-enchanted-towers-ralph" learn="hb:07-characters#sgt-byrd"}
+:::step{#06-icy-peak-and-enchanted-towers-bones kind=collect priority=required est=6m at="Whole level, as Sgt. Byrd" collects="egg-enchanted-towers-ralph" learn="hb:07-characters#sgt-byrd"}
 ### Collect eight bones with Sgt. Byrd
 1. On the same island, go right and up the path to the post with Sgt. Byrd's sign. You now fly as him through the whole level.
 2. Look for the **8** lava toads. Most sit on tower roofs. Shoot each one and pick up the bone.
 3. Shoot the flying green lizards on the way. They're easy now.
-4. Bring the bones to **Ooga** on the cliff left of where you started.
+4. Bring the bones to **Ooga**, on the cliff to the left of where you became Sgt. Byrd.
 
 Done when: you have the egg Ralph.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-balloons kind=achievement priority=required est=2m achievement="ach-balloon-buster" learn="hb:07-characters#sgt-byrd"}
+:::step{#06-icy-peak-and-enchanted-towers-balloons kind=achievement priority=required est=2m at="Whole level and skate park" achievement="ach-balloon-buster" learn="hb:07-characters#sgt-byrd"}
 ### Pop all six balloons
-1. Still as Sgt. Byrd, shoot the balloons that float over the level. There are **6**.
-2. One floats by the skate park's half-pipe and one over its high ramp. If the count is short, go in there as Spyro and flame them from a jump.
+1. Still as Sgt. Byrd, shoot the **4** balloons that float over the level.
+2. The other **2** hang over the ramps in Hunter's skate park. If you missed them there, leave the level, come back as Spyro and flame them from a jump.
 
 Done when: the achievement Balloon Buster unlocks.
 :::
 
-:::step{#06-icy-peak-and-enchanted-towers-towers-gems kind=collect priority=required est=4m collects="gems-enchanted-towers" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
+:::step{#06-icy-peak-and-enchanted-towers-towers-gems kind=collect priority=required est=4m at="Whole level" collects="gems-enchanted-towers" learn="hb:05-gems-and-moneybags#finding-the-last-gem"}
 ### Clear the last gems in Enchanted Towers
-1. Click the **left stick** and let Sparx lead you to the gems that are left.
+1. Press the **left stick** in, hold it and let Sparx lead you to the gems that are left.
 2. Sgt. Byrd reaches the ones inside and on top of the towers.
 Level card: [Enchanted Towers](db:levels/area-312)
 
