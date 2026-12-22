@@ -2,9 +2,9 @@
 
 Stage 1 complete (owner, 2026-12-22).
 
-- **Edition / version / DLC:** Nintendo Switch 2019 remake, base game with the latest update (expected 1.0.1; Stage 2 confirms the number). No DLC exists. Region/language: English.
+- **Edition / version / DLC:** Nintendo Switch 2019 remake, base game with the latest update (1.1.0, research/device-compat.md DC-001). No DLC exists. Region/language: English.
 - **Game data:** no owner dump. The guide is built from written sources; `research/data.md` records that no game data was read and why.
-- **Runtime:** agent researches and recommends at the research gate: a Switch emulator (Eden) vs the LAS Recomp native port. Compare performance, in-game saves, save-state lockdown, guide switching and whether the port needs game files from a particular update.
+- **Runtime:** agent researched and recommended at the gate; chosen: LAS Recomp v0.6.4 native port (research/device-compat.md).
 - **Mods planned:** none. Vanilla visuals: the slate's No DOF Blur toggle was declined (2026-12-22), so the pack has no mods.
 - **Already tested on the Steam Deck?:** no (agent researches compatibility)
 - **Difficulty:** Hero Mode (the game's hardest setting: double damage taken, no recovery hearts from grass or enemies), chosen at new-file creation.
@@ -22,3 +22,5 @@ Stage 1 complete (owner, 2026-12-22).
 - **Extra spoiler notes:** none
 
 [Approved Zelda slate](../../../docs/research/zelda-guide-slate.md) · [Research state](research/state.md)
+
+Research gate approved 2026-12-22: runtime LAS Recomp v0.6.4 with the game pinned at update 1.1.0; public datasheet dump (D02) allowed for research; Hero Mode only, LAS Recomp's extra damage options left at Default; relay R01 folded in (research/gate.md → Owner decision).

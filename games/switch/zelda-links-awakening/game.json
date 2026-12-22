@@ -9,8 +9,9 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "To be decided in Stage 2: Switch emulator (Eden) or LAS Recomp native port",
-    "compat": "unknown",
+    "runsVia": "LAS Recomp v0.6.4 (native Linux port, AppImage), game update 1.1.0",
+    "compat": "good",
+    "notes": "Deck report of a steady 60 fps on v0.6.x; beta software. Details in 00-setup and research/device-compat.md",
     "verified": false
   },
   "difficulty": {

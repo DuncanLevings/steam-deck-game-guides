@@ -51,7 +51,7 @@ Stage 2, 2026-12-22. Waiting for owner approval before Stage 3. Each line is tic
     - the R4 guide-toggle step.
   - On-device checks are listed in DC section 5.
   - **Owner decisions 1, 3 and 4.**
-- [ ] **Relay requests.** R01 is open. It covers saving and Game Over, Hero Mode healing, Secret Medicine and Chamber Stone prices, Rapids tiers, figure stands, fishing prizes, tunics and post-credits. It settles the 8 items in `to-confirm.md` and stages C-01, G-02 to G-04. If it isn't run, those stay `verify` items to confirm while playing. None of them blocks the route order.
+- [x] **Relay requests.** R01 answered 2026-12-22 and folded in (to-confirm.md); originally: It covers saving and Game Over, Hero Mode healing, Secret Medicine and Chamber Stone prices, Rapids tiers, figure stands, fishing prizes, tunics and post-credits. It settles the 8 items in `to-confirm.md` and stages C-01, G-02 to G-04. If it isn't run, those stay `verify` items to confirm while playing. None of them blocks the route order.
 - [x] **Source registry** updated (`docs/research/source-registry.md`).
 
 ## Owner decisions
@@ -60,3 +60,11 @@ Stage 2, 2026-12-22. Waiting for owner approval before Stage 3. Each line is tic
 2. **Game data.** May the guide use D02 (public `la-re-notes` datasheet dump; private, never committed)? It's comparable to the disassembly used for A Link to the Past. Separately: since you'll have a dump for the runtime, may the agent read its datasheets? That would confirm D02 against your exact build. It's optional.
 3. **Difficulty.** Hero Mode is the game's hardest setting. LAS Recomp also offers its own Damage taken multiplier (up to 8x) and One-hit KO. The recommendation is Hero Mode only, with those left at Default, since they aren't part of the game.
 4. **Relay R01.** Run it now (prompt `research/relay/R01-saving-hero-mode-prizes.prompt.md`), or accept the 8 items as to-confirm-while-playing.
+
+## Owner decision (2026-12-22)
+
+Research gate approved as recommended:
+1. Runtime: **LAS Recomp v0.6.4** (Eden v0.2.1 stays the documented fallback only).
+2. D02 (public `la-re-notes` datasheets) may be used; kept private, never committed. The owner's own dump was not offered for reading.
+3. Difficulty: **Hero Mode only**; LAS Recomp's Damage taken and One-hit KO stay at Default.
+4. Relay R01 was run (response attached 2026-12-22) and folded in: five to-confirm items resolved, four narrowed and left open (to-confirm.md).

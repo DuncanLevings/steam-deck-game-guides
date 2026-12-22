@@ -80,3 +80,17 @@ See data.md → D01. https://github.com/Owen-Splat/LAS-Randomizer at 9ca45b8 (20
 ### D02 — la-re-notes datasheets
 
 See data.md → D02. https://github.com/leoetlino/la-re-notes (master, last push 2019-10-31), `data/datasheets/`. Fetched 2026-12-22 with curl from raw.githubusercontent.com: CranePrize, CranePrizeFeaturedPrizeGroup1/2, FishingFish, ItemDrop, Items, MapPieceClearReward, ShopItem, ShopPanelItem, WarpPoint, UiMemoryHearts, UiMemoryShells, Conditions, PanelStone, GlobalFlags. Capture path: source-notes/cap/la-re-notes/ (git-ignored). Restore: re-run the same curl per sheet. Used by coverage.md, systems.md, difficulty.md, endgame.md, rates.md.
+
+### S121 — Game8, The Legend of Zelda: Link’s Awakening (Switch) guide, via relay R01
+
+- URL: https://game8.co/games/LoZ_Links_Awakening (Hero Mode, Rapids Ride, Trendy Game, Fishing Pond, Shops and Mini-Game Locations, Town Tool Shop, List of Figures, Color Dungeon, Wind Fish’s Egg pages)
+- Capture status: relay (R01 response, git-ignored); the agent gets 403.
+- Accessed: 2026-12-22 by the owner’s relay assistant (Codex)
+- Shared origins / independence: independent of S001 to S003.
+- Original research files and claim IDs: to-confirm.md Resolved; stages.md C-01, C-08
+
+### S122 — GameFAQs Q&A "Is there a death counter?" (Switch), via relay R01
+
+- URL: https://gamefaqs.gamespot.com/switch/258622-the-legend-of-zelda-links-awakening/answers/628726-is-there-a-death-counter
+- Capture status: relay (R01 response). Accessed 2026-12-22.
+- Used for: the file’s grave icon is the death counter; to-confirm.md (death count).
