@@ -5,8 +5,8 @@
   "series": "core-keeper",
   "platform": "pc",
   "edition": "Steam, patch 1.3.1.3",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "75-final-state",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam, Windows build through Proton",
@@ -374,7 +374,13 @@
       "deviceCompat": "unknown"
     }
   ],
-  "characters": {},
+  "characters": {
+    "builds": [
+      "minion-summoner",
+      "stormbringer-drill",
+      "magic-barrier"
+    ]
+  },
   "phases": [
     "00-setup",
     "01-first-copper",

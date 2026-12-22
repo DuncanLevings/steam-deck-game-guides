@@ -76,7 +76,7 @@ Done when: the Bearded Merchant stands in his room.
 :::step{#02-glurch-curious-egg kind=collect priority=required est=5m at="The Bearded Merchant's room" collects="pet-embertail" learn="hb:11-pets"}
 ### Buy the Curious Egg
 1. Buy the **Curious Egg** from the Bearded Merchant. It always hatches into an [Embertail](db:pets/embertail). If you're short of coins, sell spare ore and gear first.
-2. Keep it in a chest with the **Oozy Egg** the boss dropped. You'll build an incubator in the next phase.
+2. Keep it in a chest with the **Oozy Egg**, if the boss dropped one. You'll build an incubator in the next phase.
 3. When the incubator stands, hatch the Curious Egg after your first pet. It takes 30 minutes and runs while you play.
 
 Done when: an Embertail has hatched.

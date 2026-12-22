@@ -7,8 +7,8 @@ Generated in Stage 3 by `source-notes/tools/make-skeleton.mjs`. Every coverage i
 | Setup | 1 | 0.5 h |
 | Chapters | 28 | 24.9 h |
 | Trial Maps | 50 | 53.0 h |
-| Medal grinds (optional) | 37 | 48.3 h |
-| Total | 116 | 126.8 h |
+| Medal grinds (optional) | 38 | 49.8 h |
+| Total | 117 | 128.5 h |
 
 | Phase | Title | Budget | Coverage items |
 |---|---|---|---|
@@ -122,6 +122,7 @@ Generated in Stage 3 by `source-notes/tools/make-skeleton.mjs`. Every coverage i
 | m08-field-actions-2 | Field action medals: fog, silos and submarines | 80m | 15 |
 | m09-commanders-and-attacks-1 | Commander medals | 85m | 9 |
 | m09-commanders-and-attacks-2 | Attack and capture medals | 85m | 9 |
+| m09-commanders-and-attacks-3 | Attack and capture medals (added while writing: 2,500 captures need more time) | 90m | 1 |
 | m10-battle-days-1 | Battle day medals (part 1 of 5) | 90m | 2 |
 | m10-battle-days-2 | Battle day medals (part 2 of 5) | 90m | 0 |
 | m10-battle-days-3 | Battle day medals (part 3 of 5) | 90m | 0 |

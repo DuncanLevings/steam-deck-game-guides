@@ -83,9 +83,9 @@ Done when: you wear three copper pieces and a shield.
 Done when: Beam Me Up is unlocked.
 :::
 
-::::step{#01-first-copper-dirt-fish kind=collect priority=required est=15m at="Any still water in the first ring" collects="fish-blue-cave-guppy,fish-orange-cave-guppy,fish-gem-crab,fish-rock-jaw" learn="hb:09-fishing"}
+::::step{#01-first-copper-dirt-fish kind=collect priority=required est=15m at="Any still water in the Undergrounds" collects="fish-blue-cave-guppy,fish-orange-cave-guppy,fish-gem-crab,fish-rock-jaw" learn="hb:09-fishing"}
 ### Catch the four cave fish
-1. Craft a **Wood Fishing Rod** at the Copper Workbench (5 Wood).
+1. Craft a **Wood Fishing Rod** at the Copper Workbench (5 Wood). Fish in the brown dirt caves: the orange Clay Caves hold other fish.
 2. Stand at the edge of a pool, hold the button to aim, release to cast, and press it again when the float sinks.
 3. Cast into a **school** (moving shadows in the water) when you see one. It always gives a fish, and bites faster.
 4. Fish until you have a [Blue Cave Guppy](db:fish/blue-cave-guppy), an [Orange Cave Guppy](db:fish/orange-cave-guppy), a [Gem Crab](db:fish/gem-crab) and a [Rock Jaw](db:fish/rock-jaw). Keep one of each in a chest.

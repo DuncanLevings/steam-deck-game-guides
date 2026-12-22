@@ -29,7 +29,7 @@ Done when: Records shows 50 A ranks.
 ### Optional: Check maps played, cleared and won
 1. Open **Records** → **History**.
 2. Look at **maps played**, **maps cleared** and **wins by destroying every enemy**. Each needs 150.
-3. Whatever is still short fills up in the B and C rank phases. If those don't work for you, win the quick-capture map by destroying its one Infantry instead.
+3. Something still short? Play the quick-capture map and win it by destroying its one Infantry. Each win fills all three counters.
 
 Done when: all three counters show 150 and you have both large map medals.
 :::

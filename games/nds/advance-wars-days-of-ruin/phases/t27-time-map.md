@@ -47,9 +47,9 @@ Follow the order exactly, because each Mech steps onto a tile the one before has
    - The westernmost Mech: 1 east, launch.
    - The southernmost Mech: 1 north, 1 west, launch.
    - Board Waylon on the Mech on your HQ. Then 1 east, 1 south, launch.
-4. Day 2: Waylon 2 east, and launch at Will's HQ.
-5. The easternmost Mech 2 east onto the next silo if it's free, and launch at Will's HQ. If a tank stands there, attack it.
-6. The Mech just south-west of your HQ: 2 east, to follow them.
+4. Day 2: the easternmost Mech 2 east onto the next silo if it's free, and launch at Will's HQ. If a tank stands there, attack it.
+5. Waylon 2 east, and launch at Will's HQ.
+6. The Mech directly south of your HQ: 2 east, to follow them.
 7. The northernmost Mech: 1 north, if that tile is free. It's now 2 moves from Will's HQ.
 8. Everyone else destroys War Tanks at 1 or 2 HP, those beside an HQ first.
 :::

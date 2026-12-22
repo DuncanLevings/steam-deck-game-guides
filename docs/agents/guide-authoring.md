@@ -50,6 +50,8 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 
 **`00-setup` for every emulated game** includes a lockdown step: unbind every save-state, load-state, slot and rewind hotkey; turn rewind and auto save/load state off; hide those entries from the emulator's menus where it allows (e.g. menu-visibility settings). It also includes a step to learn the game's reset method and the clean-exit routine. Research the exact settings for that emulator; don't guess menu paths.
 
+**`00-setup` for every DS, 3DS or Wii U game has a screen layout step and a screen-swap button** (owner, 2026-12-22), chosen for that game. See `research-and-sourcing.md` → Dual-screen systems.
+
 **`00-setup` for every game has a "Bring this guide up with R4" step** (owner, 2026-12-17). Keep the pack's existing step ID if it has one (`00-setup-app-switching`, `000-setup-switching`, `00-setup-guide-switch`); new packs use `00-setup-app-switching`. The step says, in this order:
 
 1. Start the **Game Guides** shortcut first, then the game or emulator. If Steam asks to quit an app, choose **Cancel**. Point to the app's **Help → Using it alongside a game** for the one-time Deck setup (shortcut, KWin script, Game Guides Switcher plugin).

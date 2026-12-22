@@ -54,6 +54,7 @@ docs/agents/               ← rules for agents (read the one matching your task
   code-standards.md        ← code quality rules for app/ and scripts/
 docs/research/
   source-registry.md       ← useful research sites; read before researching, add to it after
+  dual-screen-play.md      ← DS, 3DS and Wii U on one screen: layouts, emulator options, helpful hacks
 templates/game-pack/       ← copy this to start a new game
 app/                       ← the shared Preact app (src/lib = logic and state, src/components, src/views, src/help)
 scripts/                   ← content compiler + validator (lib/pack.ts is the single compile path), raw-map for research
@@ -70,6 +71,7 @@ Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-c
 |---|---|
 | Create a new game guide | `guide-authoring.md` → `content-schema.md` → `writing-style.md` → `research-and-sourcing.md` |
 | Add/fix content in an existing guide | `content-schema.md`, `writing-style.md` |
+| Any DS, 3DS or Wii U game | also `research-and-sourcing.md` → Dual-screen systems, and `docs/research/dual-screen-play.md` |
 | Add a theme family | `ui-guidelines.md` → Themes |
 | Build or change the app or scripts | `code-standards.md`, `app-architecture.md`, `ui-guidelines.md`, `content-schema.md` |
 

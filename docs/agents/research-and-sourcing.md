@@ -158,9 +158,23 @@ For every game (and every mod the owner chose):
 - Good sources: ProtonDB, Steam's Deck Verified details, EmuDeck documentation, Reddit (r/SteamDeck, r/EmuDeck, r/SBCGaming), YouTube performance tests, emulator compatibility lists.
 - Record: runtime and version, key settings, expected performance, known issues and workarounds.
 - **App switching**: the owner brings the guide up over the game with **R4** (the Game Guides Switcher plugin in Gaming Mode, which also freezes the game while the guide is up; the KWin toggle in Desktop Mode, which doesn't). Record whether the runtime survives being frozen and resumed, and losing focus in Desktop Mode (doesn't crash, lose audio, drop the controller or reload), any setting that helps (e.g. a "keep running in background" option), and anything in the game or emulator bound to R4 (it must be unbound). If switching is unsafe, `00-setup` says so and tells the player to pause or save first. The step's wording is in `guide-authoring.md` → "Bring this guide up with R4".
-- **Dual-screen systems** (DS/3DS, Wii U): research the single-screen layout to use (side by side, stacked, swap hotkey), since both screens share the one display.
+- **Dual-screen systems** (DS, 3DS, Wii U): both screens share the one display, so the layout is part of the guide. See Dual-screen systems below.
 - For emulated games, also research the **save lockdown** (`guide-authoring.md` → Save discipline): the exact settings to unbind, disable and hide save states, load states, slots and rewind in that emulator version; a menu/hotkey combo that doesn't collide with the soft-reset combos; the emulator's core Restart path; the game's own soft-reset combo; and whether the emulator loses SRAM writes if killed rather than quit.
 - It's always `verify` until the owner confirms it on device.
+
+### Dual-screen systems (DS, 3DS, Wii U)
+
+Owner rule, 2026-12-22, for every dual-screen game. Start from `docs/research/dual-screen-play.md`, which has the layout sizes, emulator options and known hacks. Add what you learn to it.
+
+1. **Learn what each screen does** from the manual or the game: where the action is, what the other screen holds and how often it's read, and which actions need touch, drawing or the microphone. Record it in `device-compat.md`.
+2. **Choose one layout for this game** with the table in `dual-screen-play.md`. Don't reuse another game's layout by habit. State the size of both screens on 1280×800 and check that the smaller one's text stays readable.
+3. **Check the emulator's options at their source**, not only its docs page. Scaling and touch defaults can make a layout useless (DS-01, DS-03).
+4. **Give the screen swap one free button.** Never R4 (the guide), the reset button, or anything in the game's reset combo. Emulator presets such as EmuDeck's often use R4 and add save-state shortcuts: unbind both.
+5. **Save layout and buttons per game**, so one game's setup doesn't change another's.
+6. **Search for hacks that help on one screen**: single-screen, button-control, HUD or minimap patches. Record what was searched, even when nothing turns up. A hack is a mod: present it at the research gate with its base version, what still needs touch and any effect on progress. Never add one without the owner's choice.
+7. **In `00-setup`**, include a layout step (every setting, why it matters, a fallback layout, a readability check) and the swap button. Put the swap button in the handbook's controls section too.
+8. **In the route**, name the screen when it matters ("on the lower screen") and give the button for an action whenever one exists. Say so before a step that needs touch, drawing or the microphone.
+9. An external second screen is optional hardware. Never depend on it.
 
 ## Verification
 

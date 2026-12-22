@@ -15,18 +15,41 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "No difficulty menu known",
-    "notes": "Confirm during research."
+    "setting": "None",
+    "notes": "The game has no difficulty setting. The no-hit skill points and achievements are the hard goals."
   },
   "theme": {
     "family": "spyro"
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-glimmer-and-colossus",
+    "02-idol-springs-and-hurricos",
+    "03-sunny-beach-and-aquaria",
+    "04-crush-and-climb",
+    "05-skelos-and-crystal-glacier",
+    "06-breeze-harbor-and-zephyr",
+    "07-metro-speedway-and-scorch",
+    "08-fracture-hills-and-magma-cone",
+    "09-shady-oasis-icy-speedway-gulp",
+    "10-headbash-and-mystic-marsh",
+    "11-cloud-temples-and-canyon",
+    "12-robotica-farms-and-metropolis",
+    "13-ripto-and-dragon-shores"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-movement",
+    "03-combat",
+    "04-health-and-lives",
+    "05-gems-and-moneybags",
+    "06-orbs-and-talismans",
+    "07-powerups",
+    "08-abilities",
+    "09-speedways",
+    "10-bosses",
+    "11-completion"
   ],
   "databases": [],
   "glossary": {}

@@ -16,6 +16,7 @@ Days of Ruin is a turn-based war game on a square grid. You give each of your un
 - **R**: zoom.
 - **Start**: the map menu, with **Save**, **Load** and **End Turn**.
 - **Select**: a small map of the whole battlefield.
+- **L2** on the Deck: swap the large and small screens, if you set it up that way in Setup. Use it to read the details screen, then swap back.
 
 **The habit that wins maps:** before you end a move, press **B** on every enemy that could reach that tile. Count how many can hit you there, and only stop where you can take it.
 

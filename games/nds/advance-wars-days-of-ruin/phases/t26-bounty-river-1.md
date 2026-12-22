@@ -65,7 +65,7 @@ Quick Save at the start of days 7, 8 and 9. Go back if the Gunboat is lost.
 4. Three Infantry go for the eastern cities. The one at the road city: 2 east. The one on the Factory: 1 east, 2 south.
 5. The one on the city beside the Port boards Rig 1. Rig 1: 1 north, 4 east, drop **south**.
 6. Day 8: Gunboat 6 west, 1 north. Carrier 3 north, 2 east.
-7. The road Infantry and the dropped one go 2 east, the Factory one 1 east. Each is now on a city. Capture all three.
+7. The road Infantry and the Factory one go 2 east, the dropped one 3 east. Each is now on a city. Capture all three.
 8. Day 9: finish the cities. Gunboat 5 north, 2 east, into the top sea. Build a Seaplane **in the Carrier**.
 
 If an enemy blocks one of the eastern cities, leave it. The Gunboat decides the map.

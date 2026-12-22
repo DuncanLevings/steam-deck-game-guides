@@ -16,16 +16,16 @@
    "name": "Abyssal Scepter",
    "slot": "Ranged or magic weapon",
    "level": 13,
-   "stats": "94 damage, apply take more damage from minions 40, apply explode cursed enemy 264",
-   "stats20": "141 damage, apply take more damage from minions 40, apply explode cursed enemy 407",
+   "stats": "94 damage, curse: minions hit the target 40% harder, cursed enemies explode for 264",
+   "stats20": "141 damage, curse: minions hit the target 40% harder, cursed enemies explode for 407",
    "source": "Sunken Sea fishing; Searpent; Metropolis chests; large city crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "101 damage, apply take more damage from minions 40, apply explode cursed enemy 291",
-     "stats20": "151 damage, apply take more damage from minions 40, apply explode cursed enemy 447"
+     "stats": "101 damage, curse: minions hit the target 40% harder, cursed enemies explode for 291",
+     "stats20": "151 damage, curse: minions hit the target 40% harder, cursed enemies explode for 447"
     }
    },
-   "firstSeen": "24-desert"
+   "firstSeen": "20-sunken-sea"
   },
   {
    "id": "adventurers-hat",
@@ -48,13 +48,13 @@
    "name": "Aether Ring",
    "slot": "Ring",
    "level": 18,
-   "stats": "Health 26, explosion reduce mana cost by percentage 9, mana a second 2.6",
-   "stats20": "Health 29, explosion reduce mana cost by percentage 10, mana a second 2.9",
+   "stats": "Health 26, explosions cut mana cost by 9%, mana a second 2.6",
+   "stats20": "Health 29, explosions cut mana cost by 10%, mana a second 2.9",
    "source": "Breaker's Reach locked chests; excavation crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Max mana 34, explosion reduce mana cost by percentage 10, mana a second 2.9",
-     "stats20": "Max mana 38, explosion reduce mana cost by percentage 12, mana a second 3.2"
+     "stats": "Max mana 34, explosions cut mana cost by 10%, mana a second 2.9",
+     "stats20": "Max mana 38, explosions cut mana cost by 12%, mana a second 3.2"
     }
    },
    "firstSeen": "38-passage"
@@ -66,7 +66,7 @@
    "level": 15,
    "stats": "22 health, 4% crit, 6% health from the pet",
    "source": "Alviols, always",
-   "firstSeen": "30-frontier",
+   "firstSeen": "15-alviols",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -76,7 +76,7 @@
    "level": 15,
    "stats": "69-125 melee, 3.5/s. 18% crit, 36% poison, longer reach",
    "source": "Alviols",
-   "firstSeen": "30-frontier",
+   "firstSeen": "15-alviols",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -94,13 +94,13 @@
    "name": "Anchor Axe",
    "slot": "Melee weapon",
    "level": 13,
-   "stats": "322 damage, crit damage 31%, chance on hit to knockback 42",
-   "stats20": "483 damage, crit damage 43%, chance on hit to knockback 55",
+   "stats": "322 damage, crit damage 31%, chance on hit to knockback 42%",
+   "stats20": "483 damage, crit damage 43%, chance on hit to knockback 55%",
    "source": "Omoroth; a hand-built scene in the Sunken Sea; Metropolis chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "342 damage, crit damage 31%, chance on hit to knockback 42",
-     "stats20": "512 damage, crit damage 43%, chance on hit to knockback 55"
+     "stats": "342 damage, crit damage 31%, chance on hit to knockback 42%",
+     "stats20": "512 damage, crit damage 43%, chance on hit to knockback 55%"
     }
    },
    "firstSeen": "24-desert"
@@ -144,13 +144,13 @@
    "name": "Ancient Guardian Ring",
    "slot": "Ring",
    "level": 12,
-   "stats": "Health 18, reduced damage from bosses 7",
-   "stats20": "Health 30, reduced damage from bosses 10",
+   "stats": "Health 18, reduced damage from bosses 7%",
+   "stats20": "Health 30, reduced damage from bosses 10%",
    "source": "Core Sentry",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 22, reduced damage from bosses 7",
-     "stats20": "Health 37, reduced damage from bosses 10"
+     "stats": "Health 22, reduced damage from bosses 7%",
+     "stats20": "Health 37, reduced damage from bosses 10%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -169,7 +169,7 @@
      "stats20": "195 damage, mining damage 1217, mining speed 19.5%"
     }
    },
-   "firstSeen": "20-sunken-sea"
+   "firstSeen": "13-azeos"
   },
   {
    "id": "ancient-stone-garbs",
@@ -269,7 +269,7 @@
    "level": 17,
    "stats": "Health 57, dodge 5%, max mana 56, magic damage 11.1%, crit damage 13%",
    "stats20": "Health 67, dodge 6%, max mana 66, magic damage 12.9%, crit damage 15%",
-   "source": "Locked Passage chests; locked solarite chests; Druidra; Crydra; Pyrdra",
+   "source": "Passage chests; locked solarite chests; Druidra; Crydra; Pyrdra",
    "set": "Arcane Monk Blindfold, Arcane Monk Cloak, Arcane Monk Leggings",
    "variants": {
     "mod:minibalance": {
@@ -286,7 +286,7 @@
    "level": 17,
    "stats": "Health 55, dodge 6%, max mana 54, magic damage 13.3%, crit damage 16%",
    "stats20": "Health 65, dodge 6%, max mana 64, magic damage 15.5%, crit damage 19%",
-   "source": "Locked Passage chests; locked solarite chests; Druidra; Crydra; Pyrdra",
+   "source": "Passage chests; locked solarite chests; Druidra; Crydra; Pyrdra",
    "set": "Arcane Monk Blindfold, Arcane Monk Cloak, Arcane Monk Leggings",
    "variants": {
     "mod:minibalance": {
@@ -303,7 +303,7 @@
    "level": 17,
    "stats": "Health 53, dodge 5%, mana a second 7, magic damage 11.2%, crit chance 5%",
    "stats20": "Health 63, dodge 6%, mana a second 8.2, magic damage 13%, crit chance 6%",
-   "source": "Locked Passage chests; locked solarite chests; Druidra; Crydra; Pyrdra",
+   "source": "Passage chests; locked solarite chests; Druidra; Crydra; Pyrdra",
    "set": "Arcane Monk Blindfold, Arcane Monk Cloak, Arcane Monk Leggings",
    "variants": {
     "mod:minibalance": {
@@ -395,13 +395,13 @@
    "name": "Atlantean Worm Necklace",
    "slot": "Necklace",
    "level": 17,
-   "stats": "Health a second 1.4, increased damage against bosses 17",
-   "stats20": "Health a second 1.7, increased damage against bosses 20",
+   "stats": "Health a second 1.4, increased damage against bosses 17%",
+   "stats20": "Health a second 1.7, increased damage against bosses 20%",
    "source": "Atlantean Worm",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health a second 1.4, increased damage against bosses 17, gain damage increase at max health 15%",
-     "stats20": "Health a second 1.7, increased damage against bosses 20, gain damage increase at max health 17.7%"
+     "stats": "Health a second 1.4, increased damage against bosses 17%, damage at full health 15%",
+     "stats20": "Health a second 1.7, increased damage against bosses 20%, damage at full health 17.7%"
     }
    },
    "firstSeen": "38-passage"
@@ -416,8 +416,8 @@
    "source": "Atlantean Worm",
    "variants": {
     "mod:minibalance": {
-     "stats": "Life on hit 5, melee damage 17.2%, chance to deal triple damage 3",
-     "stats20": "Life on hit 7, melee damage 20%, chance to deal triple damage 4"
+     "stats": "Life on hit 5, melee damage 17.2%, triple damage chance 3%",
+     "stats20": "Life on hit 7, melee damage 20%, triple damage chance 4%"
     }
    },
    "firstSeen": "38-passage"
@@ -427,13 +427,13 @@
    "name": "Atlantean Worm Sword",
    "slot": "Melee weapon",
    "level": 17,
-   "stats": "300 damage, increased damage against bosses 17, life on hit 4",
-   "stats20": "350 damage, increased damage against bosses 21, life on hit 5",
+   "stats": "300 damage, increased damage against bosses 17%, life on hit 4",
+   "stats20": "350 damage, increased damage against bosses 21%, life on hit 5",
    "source": "Atlantean Worm",
    "variants": {
     "mod:minibalance": {
-     "stats": "310 damage, melee damage 15.8%, increased damage against bosses 17, life on hit 5",
-     "stats20": "361 damage, melee damage 18.4%, increased damage against bosses 20, life on hit 6"
+     "stats": "310 damage, melee damage 15.8%, increased damage against bosses 17%, life on hit 5",
+     "stats20": "361 damage, melee damage 18.4%, increased damage against bosses 20%, life on hit 6"
     }
    },
    "firstSeen": "38-passage"
@@ -523,13 +523,13 @@
    "name": "Bancho's Pants",
    "slot": "Legs",
    "level": 11,
-   "stats": "Health 30, immune to slippery movement 13",
-   "stats20": "Health 54, immune to slippery movement 13",
+   "stats": "Health 30, doesn't slip",
+   "stats20": "Health 54, doesn't slip",
    "set": "Bancho's Bandana, Bancho's Robe, Bancho's Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 36, immune to slippery movement 13",
-     "stats20": "Health 68, immune to slippery movement 13"
+     "stats": "Health 36, doesn't slip",
+     "stats20": "Health 68, doesn't slip"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -591,8 +591,8 @@
    "name": "Black Charm Necklace",
    "slot": "Necklace",
    "level": 19,
-   "stats": "Armour 32, immune to oil 1",
-   "stats20": "Armour 34, immune to oil 1",
+   "stats": "Armour 32, immune to oil",
+   "stats20": "Armour 34, immune to oil",
    "source": "Void Caveling brute; void Caveling miner; void Caveling shaman; void larva",
    "firstSeen": "38-passage"
   },
@@ -646,14 +646,14 @@
    "name": "Blast Helmet",
    "slot": "Helm",
    "level": 7,
-   "stats": "Health 16, armour 9, reduced damage from explosions 7, increased explosives damage 5",
-   "stats20": "Health 46, armour 23, reduced damage from explosions 11, increased explosives damage 14",
+   "stats": "Health 16, armour 9, reduced damage from explosions 7%, explosive damage 5%",
+   "stats20": "Health 46, armour 23, reduced damage from explosions 11%, explosive damage 14%",
    "source": "Clay pots; Ruins crates; large Ruins crates; locked copper chests; locked iron chests",
    "set": "Blast Helmet, Blast Plackart, Blast Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 19, armour 9, reduced damage from explosions 7, increased explosives damage 5",
-     "stats20": "Health 57, armour 23, reduced damage from explosions 11, increased explosives damage 14"
+     "stats": "Health 19, armour 9, reduced damage from explosions 7%, explosive damage 5%",
+     "stats20": "Health 57, armour 23, reduced damage from explosions 11%, explosive damage 14%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -663,14 +663,14 @@
    "name": "Blast Pants",
    "slot": "Legs",
    "level": 7,
-   "stats": "Health 22, armour 13, reduced damage from explosions 8, increased explosives damage 4",
-   "stats20": "Health 63, armour 34, reduced damage from explosions 12, increased explosives damage 12",
+   "stats": "Health 22, armour 13, reduced damage from explosions 8%, explosive damage 4%",
+   "stats20": "Health 63, armour 34, reduced damage from explosions 12%, explosive damage 12%",
    "source": "Clay pots; Ruins crates; large Ruins crates; locked copper chests; locked iron chests",
    "set": "Blast Helmet, Blast Plackart, Blast Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 26, armour 13, reduced damage from explosions 8, increased explosives damage 4",
-     "stats20": "Health 79, armour 34, reduced damage from explosions 12, increased explosives damage 12"
+     "stats": "Health 26, armour 13, reduced damage from explosions 8%, explosive damage 4%",
+     "stats20": "Health 79, armour 34, reduced damage from explosions 12%, explosive damage 12%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -680,14 +680,14 @@
    "name": "Blast Plackart",
    "slot": "Chest",
    "level": 7,
-   "stats": "Health 24, armour 14, reduced damage from explosions 8, chance to drop explosives components 5",
-   "stats20": "Health 68, armour 36, reduced damage from explosions 12, chance to drop explosives components 9",
+   "stats": "Health 24, armour 14, reduced damage from explosions 8%, chance to drop explosive parts 5%",
+   "stats20": "Health 68, armour 36, reduced damage from explosions 12%, chance to drop explosive parts 9%",
    "source": "Clay pots; Ruins crates; large Ruins crates; locked copper chests; locked iron chests",
    "set": "Blast Helmet, Blast Plackart, Blast Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 28, armour 14, reduced damage from explosions 8, chance to drop explosives components 5",
-     "stats20": "Health 85, armour 36, reduced damage from explosions 12, chance to drop explosives components 9"
+     "stats": "Health 28, armour 14, reduced damage from explosions 8%, chance to drop explosive parts 5%",
+     "stats20": "Health 85, armour 36, reduced damage from explosions 12%, chance to drop explosive parts 9%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -697,13 +697,13 @@
    "name": "Blightbloom Scepter",
    "slot": "Ranged or magic weapon",
    "level": 10,
-   "stats": "73 damage, apply take more damage from minions 40",
-   "stats20": "139 damage, apply take more damage from minions 40",
+   "stats": "73 damage, curse: minions hit the target 40% harder",
+   "stats20": "139 damage, curse: minions hit the target 40% harder",
    "source": "Floracada; Azeos; mold chests; chests in the Wilderness; large wooden nature crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "78 damage, apply take more damage from minions 40",
-     "stats20": "148 damage, apply take more damage from minions 40"
+     "stats": "78 damage, curse: minions hit the target 40% harder",
+     "stats20": "148 damage, curse: minions hit the target 40% harder"
     }
    },
    "firstSeen": "12-wilderness"
@@ -740,13 +740,13 @@
    "name": "Blowpipe",
    "slot": "Ranged or magic weapon",
    "level": 10,
-   "stats": "131 damage, chance to apply poisoned 16",
-   "stats20": "250 damage, chance to apply poisoned 27",
+   "stats": "131 damage, chance to apply poisoned 16%",
+   "stats20": "250 damage, chance to apply poisoned 27%",
    "source": "Mold chests; large mold crates and pots; chests in the Wilderness; mold tentacle; infected Caveling",
    "variants": {
     "mod:minibalance": {
-     "stats": "139 damage, chance to apply poisoned 16",
-     "stats20": "265 damage, chance to apply poisoned 27"
+     "stats": "139 damage, chance to apply poisoned 16%",
+     "stats20": "265 damage, chance to apply poisoned 27%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -815,13 +815,13 @@
    "name": "Bomb Necklace",
    "slot": "Necklace",
    "level": 9,
-   "stats": "Increased explosives radius percentage 13, chance to not consume explosives 9",
-   "stats20": "Increased explosives radius percentage 23, chance to not consume explosives 20",
+   "stats": "Explosion size 13%, chance to keep the explosive 9%",
+   "stats20": "Explosion size 23%, chance to keep the explosive 20%",
    "source": "Malugaz; locked iron chests; Ruins crates",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives radius percentage 14, chance to not consume explosives 10",
-     "stats20": "Increased explosives radius percentage 25, chance to not consume explosives 22"
+     "stats": "Explosion size 14%, chance to keep the explosive 10%",
+     "stats20": "Explosion size 25%, chance to keep the explosive 22%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -831,13 +831,13 @@
    "name": "Bomb Ring",
    "slot": "Ring",
    "level": 15,
-   "stats": "Health 45, increased explosives damage 27",
-   "stats20": "Health 60, increased explosives damage 36",
+   "stats": "Health 45, explosive damage 27%",
+   "stats20": "Health 60, explosive damage 36%",
    "source": "Locked galaxite chests; golden Bomb Scarab; bomb scarab",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 55, increased explosives damage 27",
-     "stats20": "Health 75, increased explosives damage 36"
+     "stats": "Health 55, explosive damage 27%",
+     "stats20": "Health 75, explosive damage 36%"
     }
    },
    "firstSeen": "30-frontier"
@@ -847,14 +847,14 @@
    "name": "Bomb Scarab Harness",
    "slot": "Chest",
    "level": 13,
-   "stats": "Health 46, armour 21, increased explosives radius percentage 14, increased explosives damage 10",
-   "stats20": "Health 71, armour 33, increased explosives radius percentage 19, increased explosives damage 16",
+   "stats": "Health 46, armour 21, explosion size 14%, explosive damage 10%",
+   "stats20": "Health 71, armour 33, explosion size 19%, explosive damage 16%",
    "source": "Golden Bomb Scarab; bomb scarab",
    "set": "Bomb Scarab Visor, Bomb Scarab Harness, Bomb Scarab Legs",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 57, armour 21, increased explosives radius percentage 14, increased explosives damage 10",
-     "stats20": "Health 89, armour 33, increased explosives radius percentage 19, increased explosives damage 16"
+     "stats": "Health 57, armour 21, explosion size 14%, explosive damage 10%",
+     "stats20": "Health 89, armour 33, explosion size 19%, explosive damage 16%"
     }
    },
    "firstSeen": "24-desert"
@@ -864,14 +864,14 @@
    "name": "Bomb Scarab Legs",
    "slot": "Legs",
    "level": 13,
-   "stats": "Health 41, armour 19, increased explosives radius percentage 13, increased explosives damage 9",
-   "stats20": "Health 64, armour 29, increased explosives radius percentage 18, increased explosives damage 14",
+   "stats": "Health 41, armour 19, explosion size 13%, explosive damage 9%",
+   "stats20": "Health 64, armour 29, explosion size 18%, explosive damage 14%",
    "source": "Golden Bomb Scarab; bomb scarab",
    "set": "Bomb Scarab Visor, Bomb Scarab Harness, Bomb Scarab Legs",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 51, armour 19, increased explosives radius percentage 13, increased explosives damage 9",
-     "stats20": "Health 80, armour 29, increased explosives radius percentage 18, increased explosives damage 14"
+     "stats": "Health 51, armour 19, explosion size 13%, explosive damage 9%",
+     "stats20": "Health 80, armour 29, explosion size 18%, explosive damage 14%"
     }
    },
    "firstSeen": "24-desert"
@@ -881,14 +881,14 @@
    "name": "Bomb Scarab Visor",
    "slot": "Helm",
    "level": 13,
-   "stats": "Health 34, armour 16, increased explosives radius percentage 10, increased explosives damage 7",
-   "stats20": "Health 52, armour 25, increased explosives radius percentage 14, increased explosives damage 11",
+   "stats": "Health 34, armour 16, explosion size 10%, explosive damage 7%",
+   "stats20": "Health 52, armour 25, explosion size 14%, explosive damage 11%",
    "source": "Golden Bomb Scarab; bomb scarab",
    "set": "Bomb Scarab Visor, Bomb Scarab Harness, Bomb Scarab Legs",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 41, armour 16, increased explosives radius percentage 10, increased explosives damage 7",
-     "stats20": "Health 65, armour 25, increased explosives radius percentage 14, increased explosives damage 11"
+     "stats": "Health 41, armour 16, explosion size 10%, explosive damage 7%",
+     "stats20": "Health 65, armour 25, explosion size 14%, explosive damage 11%"
     }
    },
    "firstSeen": "24-desert"
@@ -898,13 +898,13 @@
    "name": "Bombshell Necklace",
    "slot": "Necklace",
    "level": 17,
-   "stats": "Increased explosives damage 16, barrier 35",
-   "stats20": "Increased explosives damage 18, barrier 41",
+   "stats": "Explosive damage 16%, barrier 35",
+   "stats20": "Explosive damage 18%, barrier 41",
    "source": "Breaker's Reach locked chests; excavation crates and pots; large excavation crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 17, barrier 39",
-     "stats20": "Increased explosives damage 20, barrier 45"
+     "stats": "Explosive damage 17%, barrier 39",
+     "stats20": "Explosive damage 20%, barrier 45"
     }
    },
    "firstSeen": "38-passage"
@@ -956,13 +956,13 @@
    "name": "Brimstone Ring",
    "slot": "Ring",
    "level": 16,
-   "stats": "Increased explosives damage 15, increased explosives radius percentage 22",
-   "stats20": "Increased explosives damage 19, increased explosives radius percentage 27",
+   "stats": "Explosive damage 15%, explosion size 22%",
+   "stats20": "Explosive damage 19%, explosion size 27%",
    "source": "Locked solarite chests; crystal crates and pots; large crystal crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 16, increased explosives radius percentage 25",
-     "stats20": "Increased explosives damage 20, increased explosives radius percentage 29"
+     "stats": "Explosive damage 16%, explosion size 25%",
+     "stats20": "Explosive damage 20%, explosion size 29%"
     }
    },
    "firstSeen": "30-frontier"
@@ -972,13 +972,13 @@
    "name": "Brimstone Shard Ring",
    "slot": "Ring",
    "level": 12,
-   "stats": "Increased explosives damage 12, barrier 25",
-   "stats20": "Increased explosives damage 20, barrier 42",
+   "stats": "Explosive damage 12%, barrier 25",
+   "stats20": "Explosive damage 20%, barrier 42",
    "source": "Large city crates and pots; city crates and pots; Metropolis chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 13, barrier 27",
-     "stats20": "Increased explosives damage 22, barrier 46"
+     "stats": "Explosive damage 13%, barrier 27",
+     "stats20": "Explosive damage 22%, barrier 46"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -997,7 +997,7 @@
      "stats20": "254 damage, health 78"
     }
    },
-   "firstSeen": "12-wilderness"
+   "firstSeen": "06-labyrinths"
   },
   {
    "id": "bronze-breastplate",
@@ -1013,23 +1013,23 @@
      "stats20": "Health 90, armour 35, melee damage 24.4%"
     }
    },
-   "firstSeen": "05-forgotten-ruins"
+   "firstSeen": "03-clay-caves"
   },
   {
    "id": "bronze-helm",
    "name": "Bronze Helm",
    "slot": "Helm",
    "level": 5,
-   "stats": "Health 12, armour 6, mining percentage increase 5",
-   "stats20": "Health 50, armour 23, mining percentage increase 17",
+   "stats": "Health 12, armour 6, mining damage +5%",
+   "stats20": "Health 50, armour 23, mining damage +17%",
    "craft": "Tin Anvil: 4 Tin Bar, 4 Copper Bar, 3 Fiber",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 14, armour 6, mining percentage increase 5",
-     "stats20": "Health 62, armour 23, mining percentage increase 17"
+     "stats": "Health 14, armour 6, mining damage +5%",
+     "stats20": "Health 62, armour 23, mining damage +17%"
     }
    },
-   "firstSeen": "05-forgotten-ruins"
+   "firstSeen": "03-clay-caves"
   },
   {
    "id": "bronze-pants",
@@ -1045,20 +1045,20 @@
      "stats20": "Health 72, armour 31, ranged damage 19.8%"
     }
    },
-   "firstSeen": "05-forgotten-ruins"
+   "firstSeen": "03-clay-caves"
   },
   {
    "id": "bubble-gun",
    "name": "Bubble Gun",
    "slot": "Ranged or magic weapon",
    "level": 12,
-   "stats": "103 damage, chance on hit to apply slippery movement 35",
-   "stats20": "166 damage, chance on hit to apply slippery movement 52",
+   "stats": "103 damage, chance on hit to apply slippery movement 35%",
+   "stats20": "166 damage, chance on hit to apply slippery movement 52%",
    "source": "Locked octarine chests; Bubble Crab",
    "variants": {
     "mod:minibalance": {
-     "stats": "106 damage, chance on hit to apply slippery movement 35",
-     "stats20": "171 damage, chance on hit to apply slippery movement 52"
+     "stats": "106 damage, chance on hit to apply slippery movement 35%",
+     "stats20": "171 damage, chance on hit to apply slippery movement 52%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -1127,14 +1127,14 @@
    "name": "Carapace Breastplate",
    "slot": "Chest",
    "level": 8,
-   "stats": "Health 27, armour 15, increased explosives damage 9",
-   "stats20": "Health 68, armour 36, increased explosives damage 21",
+   "stats": "Health 27, armour 15, explosive damage 9%",
+   "stats20": "Health 68, armour 36, explosive damage 21%",
    "source": "The Hive Mother; hive growths; hive chests",
    "set": "Carapace Helm, Carapace Breastplate",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 33, armour 15, increased explosives damage 9",
-     "stats20": "Health 86, armour 36, increased explosives damage 21"
+     "stats": "Health 33, armour 15, explosive damage 9%",
+     "stats20": "Health 86, armour 36, explosive damage 21%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -1144,14 +1144,14 @@
    "name": "Carapace Helm",
    "slot": "Helm",
    "level": 8,
-   "stats": "Health 17, armour 10, increased explosives damage 6",
-   "stats20": "Health 44, armour 25, increased explosives damage 15",
+   "stats": "Health 17, armour 10, explosive damage 6%",
+   "stats20": "Health 44, armour 25, explosive damage 15%",
    "source": "The Hive Mother; hive growths; hive chests",
    "set": "Carapace Helm, Carapace Breastplate",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 21, armour 13, increased explosives damage 6",
-     "stats20": "Health 55, armour 30, increased explosives damage 15"
+     "stats": "Health 21, armour 13, explosive damage 6%",
+     "stats20": "Health 55, armour 30, explosive damage 15%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -1229,13 +1229,13 @@
    "name": "Caveling Pants",
    "slot": "Legs",
    "level": 7,
-   "stats": "Health 20, dodge 4%, mining percentage increase 8",
-   "stats20": "Health 56, dodge 9%, mining percentage increase 21",
+   "stats": "Health 20, dodge 4%, mining damage +8%",
+   "stats20": "Health 56, dodge 9%, mining damage +21%",
    "source": "Caveling brute; Caveling; Caveling shaman",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 23, dodge 4%, mining percentage increase 8",
-     "stats20": "Health 70, dodge 9%, mining percentage increase 21"
+     "stats": "Health 23, dodge 4%, mining damage +8%",
+     "stats20": "Health 70, dodge 9%, mining damage +21%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -1271,14 +1271,14 @@
    "name": "Chieftain Headdress",
    "slot": "Helm",
    "level": 5,
-   "stats": "Health 13, barrier 20, minion damage 6.1%, less mana reserved 10%",
-   "stats20": "Health 50, barrier 78, minion damage 20.4%, less mana reserved 26%",
+   "stats": "Health 13, barrier 20, minion damage 6.1%, mana reserved per minion -10%",
+   "stats20": "Health 50, barrier 78, minion damage 20.4%, mana reserved per minion -26%",
    "source": "Ghorm; hive chests; Caveling skirmisher; Caveling spearman; Big Larva",
    "set": "Chieftain Headdress, Chieftain Tunic, Chieftain Shorts",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 15, barrier 20, minion damage 6.1%, less mana reserved 10%",
-     "stats20": "Health 63, barrier 78, minion damage 20.4%, less mana reserved 26%"
+     "stats": "Health 15, barrier 20, minion damage 6.1%, mana reserved per minion -10%",
+     "stats20": "Health 63, barrier 78, minion damage 20.4%, mana reserved per minion -26%"
     }
    },
    "firstSeen": "05-forgotten-ruins"
@@ -1322,13 +1322,13 @@
    "name": "Chime Necklace",
    "slot": "Necklace",
    "level": 13,
-   "stats": "Ranged damage 15.7%, gain range damage increase from standing still 12%",
-   "stats20": "Ranged damage 23.2%, gain range damage increase from standing still 17.5%",
+   "stats": "Ranged damage 15.7%, ranged damage while standing still 12%",
+   "stats20": "Ranged damage 23.2%, ranged damage while standing still 17.5%",
    "source": "Large city crates and pots; city crates and pots; Metropolis chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "Ranged damage 19.6%, gain range damage increase from standing still 15%",
-     "stats20": "Ranged damage 29%, gain range damage increase from standing still 21.8%"
+     "stats": "Ranged damage 19.6%, ranged damage while standing still 15%",
+     "stats20": "Ranged damage 29%, ranged damage while standing still 21.8%"
     }
    },
    "firstSeen": "24-desert"
@@ -1356,7 +1356,7 @@
    "level": 15,
    "stats": "85 health, 27 armour, 1 minion, 8% melee damage, 14% melee speed, 30 thorns",
    "source": "Alviols, always",
-   "firstSeen": "30-frontier",
+   "firstSeen": "15-alviols",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -1380,8 +1380,8 @@
    "name": "Codex Necklace",
    "slot": "Necklace",
    "level": 12,
-   "stats": "Minion attack speed 50%, less mana reserved 15%",
-   "stats20": "Minion attack speed 83.4%, less mana reserved 22%",
+   "stats": "Minion attack speed 50%, mana reserved per minion -15%",
+   "stats20": "Minion attack speed 83.4%, mana reserved per minion -22%",
    "source": "Large jellyfish crates and pots; jellyfish crates and pots; locked octarine chests",
    "firstSeen": "20-sunken-sea"
   },
@@ -1400,8 +1400,8 @@
    "name": "Cooking Pot Lid",
    "slot": "Helm",
    "level": 6,
-   "stats": "Armour 16, crit chance 3%, drain less hunger 2",
-   "stats20": "Armour 48, crit chance 7%, drain less hunger 7",
+   "stats": "Armour 16, crit chance 3%, hunger drains slower 2%",
+   "stats20": "Armour 48, crit chance 7%, hunger drains slower 7%",
    "source": "Ghorm",
    "set": "Cooking Pot Lid, Cooking Pot Tub",
    "firstSeen": "05-forgotten-ruins"
@@ -1411,8 +1411,8 @@
    "name": "Cooking Pot Tub",
    "slot": "Chest",
    "level": 6,
-   "stats": "Armour 15, crit chance 3%, drain less hunger 2",
-   "stats20": "Armour 45, crit chance 6%, drain less hunger 8",
+   "stats": "Armour 15, crit chance 3%, hunger drains slower 2%",
+   "stats20": "Armour 45, crit chance 6%, hunger drains slower 8%",
    "source": "Ghorm",
    "set": "Cooking Pot Lid, Cooking Pot Tub",
    "firstSeen": "05-forgotten-ruins"
@@ -1564,8 +1564,8 @@
    "name": "Coral Amulet",
    "slot": "Necklace",
    "level": 11,
-   "stats": "Increased boat speed 11",
-   "stats20": "Increased boat speed 20",
+   "stats": "Increased boat speed 11%",
+   "stats20": "Increased boat speed 20%",
    "craft": "Proficient Jewelry Workbench: 80 Coral Wood",
    "source": "A hand-built scene in the Sunken Sea",
    "firstSeen": "20-sunken-sea"
@@ -1575,13 +1575,13 @@
    "name": "Coral Ring",
    "slot": "Ring",
    "level": 13,
-   "stats": "Health 45, increased boat speed 6",
-   "stats20": "Health 69, increased boat speed 9",
+   "stats": "Health 45, increased boat speed 6%",
+   "stats20": "Health 69, increased boat speed 9%",
    "source": "Morpha; locked octarine chests; a hand-built scene in the Sunken Sea",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 41, health a second 1, increased boat speed 6",
-     "stats20": "Health 64, health a second 1.7, increased boat speed 9"
+     "stats": "Health 41, health a second 1, increased boat speed 6%",
+     "stats20": "Health 64, health a second 1.7, increased boat speed 9%"
     }
    },
    "firstSeen": "24-desert"
@@ -1642,8 +1642,8 @@
    "name": "Core Iris",
    "slot": "Off-hand",
    "level": 16,
-   "stats": "Mining damage 62, visible ore distance increase 10, chance for additional ore 10",
-   "stats20": "Mining damage 92, visible ore distance increase 12, chance for additional ore 12",
+   "stats": "Mining damage 62, sees ore from further away 10, chance for additional ore 10%",
+   "stats20": "Mining damage 92, sees ore from further away 12, chance for additional ore 12%",
    "source": "Lava fishing",
    "firstSeen": "30-frontier"
   },
@@ -1662,14 +1662,14 @@
    "name": "Corrupt Warden Mask",
    "slot": "Helm",
    "level": 10,
-   "stats": "Health 38, mana a second 3.2, minions 1, less mana reserved 25%",
-   "stats20": "Health 76, mana a second 6.4, minions 1, less mana reserved 43%",
+   "stats": "Health 38, mana a second 3.2, minions 1, mana reserved per minion -25%",
+   "stats20": "Health 76, mana a second 6.4, minions 1, mana reserved per minion -43%",
    "source": "Ivy; locked scarlet chests; Azeos; large nature crates and pots; chests in the Wilderness",
    "set": "Corrupt Warden Mask, Corrupt Warden Tunic, Corrupt Warden Shorts",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 46, mana a second 3.2, minions 1, less mana reserved 25%",
-     "stats20": "Health 96, mana a second 6.4, minions 1, less mana reserved 43%"
+     "stats": "Health 46, mana a second 3.2, minions 1, mana reserved per minion -25%",
+     "stats20": "Health 96, mana a second 6.4, minions 1, mana reserved per minion -43%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -1776,6 +1776,20 @@
    "firstSeen": "30-frontier"
   },
   {
+   "id": "credence-of-ruin",
+   "name": "Credence of Ruin",
+   "slot": "Ranged or magic weapon",
+   "level": 20,
+   "stats": "30 damage, shells explode several times",
+   "craft": "Assembled from 1 S.A.H.A.B.A.R.'s Mortar Housing, 1 Void-Forged Barrel, 1 Sanctified Firing Core",
+   "variants": {
+    "mod:minibalance": {
+     "stats": "32 damage, shells explode several times"
+    }
+   },
+   "firstSeen": "45-credence"
+  },
+  {
    "id": "crescent-necklace",
    "name": "Crescent Necklace",
    "slot": "Necklace",
@@ -1822,14 +1836,14 @@
    "name": "Crydra's Ring",
    "slot": "Ring",
    "level": 16,
-   "stats": "Crit damage 13%, reduced impact of slowed by slime 10, chance on hit to apply slippery movement 15",
-   "stats20": "Crit damage 15%, reduced impact of slowed by slime 10, chance on hit to apply slippery movement 17",
+   "stats": "Crit damage 13%, slime slows you 10% less, chance on hit to apply slippery movement 15%",
+   "stats20": "Crit damage 15%, slime slows you 10% less, chance on hit to apply slippery movement 17%",
    "source": "Crydra",
    "set": "Druidra's Ring, Crydra's Ring, Pyrdra's Necklace",
    "variants": {
     "mod:minibalance": {
-     "stats": "Crit damage 28%, reduced impact of slowed by slime 21, chance on hit to apply slippery movement 16",
-     "stats20": "Crit damage 34%, reduced impact of slowed by slime 23, chance on hit to apply slippery movement 19"
+     "stats": "Crit damage 28%, slime slows you 21% less, chance on hit to apply slippery movement 16%",
+     "stats20": "Crit damage 34%, slime slows you 23% less, chance on hit to apply slippery movement 19%"
     }
    },
    "firstSeen": "30-frontier"
@@ -1839,13 +1853,13 @@
    "name": "Crystal Shard Club",
    "slot": "Melee weapon",
    "level": 16,
-   "stats": "349 damage, chance on hit to knockback 50",
-   "stats20": "431 damage, chance on hit to knockback 58",
+   "stats": "349 damage, chance on hit to knockback 50%",
+   "stats20": "431 damage, chance on hit to knockback 58%",
    "source": "Locked solarite chests; Crydra; mimite",
    "variants": {
     "mod:minibalance": {
-     "stats": "365 damage, chance on hit to knockback 50",
-     "stats20": "451 damage, chance on hit to knockback 58"
+     "stats": "365 damage, chance on hit to knockback 50%",
+     "stats20": "451 damage, chance on hit to knockback 58%"
     }
    },
    "firstSeen": "30-frontier"
@@ -1855,13 +1869,13 @@
    "name": "Cupid Bow",
    "slot": "Ranged or magic weapon",
    "level": 5,
-   "stats": "12 damage, chance to apply charmed 100",
-   "stats20": "42 damage, chance to apply charmed 100",
+   "stats": "12 damage, chance to apply charmed 100%",
+   "stats20": "42 damage, chance to apply charmed 100%",
    "source": "Valentine's gifts",
    "variants": {
     "mod:minibalance": {
-     "stats": "14 damage, chance to apply charmed 100",
-     "stats20": "50 damage, chance to apply charmed 100"
+     "stats": "14 damage, chance to apply charmed 100%",
+     "stats20": "50 damage, chance to apply charmed 100%"
     }
    },
    "firstSeen": "05-forgotten-ruins"
@@ -1888,14 +1902,14 @@
    "name": "Desert Guardian Mask",
    "slot": "Helm",
    "level": 18,
-   "stats": "Health 43, armour 22, minions 1, minion attack speed 23.1%, less mana reserved 18%",
-   "stats20": "Health 48, armour 24, minions 1, minion attack speed 25.6%, less mana reserved 19%",
+   "stats": "Health 43, armour 22, minions 1, minion attack speed 23.1%, mana reserved per minion -18%",
+   "stats20": "Health 48, armour 24, minions 1, minion attack speed 25.6%, mana reserved per minion -19%",
    "source": "Nimruza; Nimruza's dungeon chests; Desert fishing",
    "set": "Desert Guardian Mask, Desert Guardian Tunic, Desert Guardian Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 53, armour 22, minions 1, minion attack speed 23.1%, less mana reserved 18%",
-     "stats20": "Health 60, armour 24, minions 1, minion attack speed 25.6%, less mana reserved 19%"
+     "stats": "Health 53, armour 22, minions 1, minion attack speed 23.1%, mana reserved per minion -18%",
+     "stats20": "Health 60, armour 24, minions 1, minion attack speed 25.6%, mana reserved per minion -19%"
     }
    },
    "firstSeen": "38-passage"
@@ -1950,14 +1964,14 @@
    "name": "Diving Helm",
    "slot": "Helm",
    "level": 13,
-   "stats": "Health 30, armour 17, increased chance for higher rarity fish 7, fishing 40",
-   "stats20": "Health 46, armour 26, increased chance for higher rarity fish 10, fishing 62",
+   "stats": "Health 30, armour 17, increased chance for higher rarity fish 7%, fishing 40",
+   "stats20": "Health 46, armour 26, increased chance for higher rarity fish 10%, fishing 62",
    "source": "Sunken Sea fishing",
    "set": "Diving Helm, Kelp Mantle, Scuba Fins, Neptune Necklace, Goldfish Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 37, armour 17, increased chance for higher rarity fish 7, fishing 40",
-     "stats20": "Health 58, armour 26, increased chance for higher rarity fish 10, fishing 62"
+     "stats": "Health 37, armour 17, increased chance for higher rarity fish 7%, fishing 40",
+     "stats20": "Health 58, armour 26, increased chance for higher rarity fish 10%, fishing 62"
     }
    },
    "firstSeen": "24-desert"
@@ -2048,14 +2062,14 @@
    "name": "Dreamer Shalvar",
    "slot": "Legs",
    "level": 12,
-   "stats": "Health 37, armour 19, critical hit chance from shot 5",
-   "stats20": "Health 61, armour 31, critical hit chance from shot 8",
+   "stats": "Health 37, armour 19, crit chance on shots 5%",
+   "stats20": "Health 61, armour 31, crit chance on shots 8%",
    "source": "Morpha; Sunken Sea chests; Metropolis chests; large city crates and pots",
    "set": "Dreamer Headband, Dreamer Vest, Dreamer Shalvar",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 45, armour 13, critical hit chance from shot 7",
-     "stats20": "Health 77, armour 22, critical hit chance from shot 11"
+     "stats": "Health 45, armour 13, crit chance on shots 7%",
+     "stats20": "Health 77, armour 22, crit chance on shots 11%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -2082,8 +2096,8 @@
    "name": "Druidra's Ring",
    "slot": "Ring",
    "level": 16,
-   "stats": "Crit damage 12%, chance to apply poisoned 6, damage increase against poisoned 15",
-   "stats20": "Crit damage 15%, chance to apply poisoned 8, damage increase against poisoned 18",
+   "stats": "Crit damage 12%, chance to apply poisoned 6%, damage against poisoned enemies +15%",
+   "stats20": "Crit damage 15%, chance to apply poisoned 8%, damage against poisoned enemies +18%",
    "source": "Druidra",
    "set": "Druidra's Ring, Crydra's Ring, Pyrdra's Necklace",
    "firstSeen": "30-frontier"
@@ -2125,13 +2139,13 @@
    "name": "Eruptive Necklace",
    "slot": "Necklace",
    "level": 14,
-   "stats": "Increased explosives damage 14, chance to spawn napalm from explosives 8",
-   "stats20": "Increased explosives damage 19, chance to spawn napalm from explosives 11",
+   "stats": "Explosive damage 14%, explosives can leave fire 8%",
+   "stats20": "Explosive damage 19%, explosives can leave fire 11%",
    "source": "Molten Quarry chests; lava wooden crates and pots; large lava wooden crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 18, chance to spawn napalm from explosives 8",
-     "stats20": "Increased explosives damage 26, chance to spawn napalm from explosives 12"
+     "stats": "Explosive damage 18%, explosives can leave fire 8%",
+     "stats20": "Explosive damage 26%, explosives can leave fire 12%"
     }
    },
    "firstSeen": "24-desert"
@@ -2173,13 +2187,13 @@
    "name": "Farmer's Hat",
    "slot": "Helm",
    "level": 9,
-   "stats": "Health 20, increased health regen effectiveness 7, extra harvest chance 10.1%",
-   "stats20": "Health 45, increased health regen effectiveness 14, extra harvest chance 21.8%",
+   "stats": "Health 20, health regeneration +7%, extra harvest chance 10.1%",
+   "stats20": "Health 45, health regeneration +14%, extra harvest chance 21.8%",
    "source": "Locked scarlet chests; a hand-built scene in Azeos' Wilderness; a hand-built scene in the Desert; Caveling gardener",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 24, increased health regen effectiveness 7, extra harvest chance 10.1%",
-     "stats20": "Health 56, increased health regen effectiveness 14, extra harvest chance 21.8%"
+     "stats": "Health 24, health regeneration +7%, extra harvest chance 10.1%",
+     "stats20": "Health 56, health regeneration +14%, extra harvest chance 21.8%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -2216,13 +2230,13 @@
    "name": "Fireball Staff",
    "slot": "Ranged or magic weapon",
    "level": 8,
-   "stats": "207 damage, apply burning 35",
-   "stats20": "484 damage, apply burning 73",
+   "stats": "207 damage, burns for 35",
+   "stats20": "484 damage, burns for 73",
    "source": "Locked iron chests; Malugaz; Caveling shaman",
    "variants": {
     "mod:minibalance": {
-     "stats": "232 damage, apply burning 35",
-     "stats20": "541 damage, apply burning 73"
+     "stats": "232 damage, burns for 35",
+     "stats20": "541 damage, burns for 73"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -2232,14 +2246,14 @@
    "name": "Flame Necklace",
    "slot": "Necklace",
    "level": 15,
-   "stats": "Apply burning 59",
-   "stats20": "Apply burning 75",
+   "stats": "Burns for 59",
+   "stats20": "Burns for 75",
    "source": "Molten Quarry chests; lava butterfly",
    "set": "Flame Necklace, Flame Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Apply burning 71",
-     "stats20": "Apply burning 90"
+     "stats": "Burns for 71",
+     "stats20": "Burns for 90"
     }
    },
    "firstSeen": "30-frontier"
@@ -2249,14 +2263,14 @@
    "name": "Flame Ring",
    "slot": "Ring",
    "level": 14,
-   "stats": "Dodge 5%, apply burning 27",
-   "stats20": "Dodge 7%, apply burning 37",
+   "stats": "Dodge 5%, burns for 27",
+   "stats20": "Dodge 7%, burns for 37",
    "source": "Molten Quarry dig spots; lava slimes; lava wooden crates and pots; large lava wooden crates and pots",
    "set": "Flame Necklace, Flame Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Crit chance 6%, apply burning 30",
-     "stats20": "Crit chance 8%, apply burning 41"
+     "stats": "Crit chance 6%, burns for 30",
+     "stats20": "Crit chance 8%, burns for 41"
     }
    },
    "firstSeen": "24-desert"
@@ -2266,8 +2280,8 @@
    "name": "Flamethrower",
    "slot": "Beam weapon",
    "level": 18,
-   "stats": "69 damage, apply burning 58, chance to spawn fire on attack 100",
-   "stats20": "76 damage, apply burning 64, chance to spawn fire on attack 100",
+   "stats": "69 damage, burns for 58, attacks leave fire 100%",
+   "stats20": "76 damage, burns for 64, attacks leave fire 100%",
    "craft": "Relucite Smithing Table: 20 Relucite Bar, 15 Corrupted Alloy",
    "source": "Breaker's Reach locked chests; Geobot Patroller; large excavation crates and pots",
    "firstSeen": "38-passage"
@@ -2293,13 +2307,13 @@
    "name": "Frankenbrute Head",
    "slot": "Helm",
    "level": 8,
-   "stats": "Health 24, armour 14, chance on hit to knockback 9",
-   "stats20": "Health 61, armour 33, chance on hit to knockback 14",
+   "stats": "Health 24, armour 14, chance on hit to knockback 9%",
+   "stats20": "Health 61, armour 33, chance on hit to knockback 14%",
    "source": "Halloween season drops; Samhain goodie bags",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 29, armour 14, chance on hit to knockback 9",
-     "stats20": "Health 76, armour 33, chance on hit to knockback 14"
+     "stats": "Health 29, armour 14, chance on hit to knockback 9%",
+     "stats20": "Health 76, armour 33, chance on hit to knockback 14%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -2523,7 +2537,7 @@
      "stats20": "Health 94"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "04-ghorm"
   },
   {
    "id": "gilded-hookshot",
@@ -2562,13 +2576,13 @@
    "name": "Gingerbread Pants",
    "slot": "Legs",
    "level": 8,
-   "stats": "Health 22, armour 13, drain less hunger 4",
-   "stats20": "Health 54, armour 30, drain less hunger 10",
+   "stats": "Health 22, armour 13, hunger drains slower 4%",
+   "stats20": "Health 54, armour 30, hunger drains slower 10%",
    "source": "Luxury winter presents; Christmas season drops",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 26, armour 13, drain less hunger 4",
-     "stats20": "Health 68, armour 30, drain less hunger 10"
+     "stats": "Health 26, armour 13, hunger drains slower 4%",
+     "stats20": "Health 68, armour 30, hunger drains slower 10%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -2578,13 +2592,13 @@
    "name": "Gingerbread Top",
    "slot": "Chest",
    "level": 8,
-   "stats": "Health 26, armour 13, drain less hunger 4",
-   "stats20": "Health 66, armour 31, drain less hunger 10",
+   "stats": "Health 26, armour 13, hunger drains slower 4%",
+   "stats20": "Health 66, armour 31, hunger drains slower 10%",
    "source": "Luxury winter presents; Christmas season drops",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 31, armour 13, drain less hunger 4",
-     "stats20": "Health 82, armour 31, drain less hunger 10"
+     "stats": "Health 31, armour 13, hunger drains slower 4%",
+     "stats20": "Health 82, armour 31, hunger drains slower 10%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -2594,13 +2608,13 @@
    "name": "Gingerbreadman Head",
    "slot": "Helm",
    "level": 8,
-   "stats": "Health 21, armour 10, drain less hunger 4",
-   "stats20": "Health 53, armour 23, drain less hunger 9",
+   "stats": "Health 21, armour 10, hunger drains slower 4%",
+   "stats20": "Health 53, armour 23, hunger drains slower 9%",
    "source": "Luxury winter presents; Christmas season drops",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 25, armour 10, drain less hunger 4",
-     "stats20": "Health 66, armour 23, drain less hunger 9"
+     "stats": "Health 25, armour 10, hunger drains slower 4%",
+     "stats20": "Health 66, armour 23, hunger drains slower 9%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -2610,13 +2624,13 @@
    "name": "Glass Bead Necklace",
    "slot": "Necklace",
    "level": 17,
-   "stats": "Crit damage 75%, increased damage taken percentage 30%",
-   "stats20": "Crit damage 85%, increased damage taken percentage 33.5%",
+   "stats": "Crit damage 75%, you take more damage: 30%",
+   "stats20": "Crit damage 85%, you take more damage: 33.5%",
    "source": "Frontier battle arenas; large alien tech crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Crit damage 75%, increased damage taken percentage 30%",
-     "stats20": "Crit damage 85%, increased damage taken percentage 30%"
+     "stats": "Crit damage 75%, you take more damage: 30%",
+     "stats20": "Crit damage 85%, you take more damage: 30%"
     }
    },
    "firstSeen": "38-passage"
@@ -2626,13 +2640,13 @@
    "name": "Glass Bead Ring",
    "slot": "Ring",
    "level": 16,
-   "stats": "All damage 30%, increased damage taken percentage 30%",
-   "stats20": "All damage 36.9%, increased damage taken percentage 35.6%",
+   "stats": "All damage 30%, you take more damage: 30%",
+   "stats20": "All damage 36.9%, you take more damage: 35.6%",
    "source": "Frontier battle arenas; alien tech crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "All damage 50%, increased damage taken percentage 30%",
-     "stats20": "All damage 61.6%, increased damage taken percentage 30%"
+     "stats": "All damage 50%, you take more damage: 30%",
+     "stats20": "All damage 61.6%, you take more damage: 30%"
     }
    },
    "firstSeen": "30-frontier"
@@ -2672,8 +2686,8 @@
    "name": "Glow Tulip Ring",
    "slot": "Ring",
    "level": 5,
-   "stats": "Blue glow 3, mana a second 0.9",
-   "stats20": "Blue glow 8, mana a second 3.7",
+   "stats": "Blue light, mana a second 0.9",
+   "stats20": "Blue light, mana a second 3.7",
    "craft": "Jewelry Workbench: 10 Glow Tulip, 10 Iron Bar",
    "firstSeen": "05-forgotten-ruins"
   },
@@ -2702,8 +2716,8 @@
    "name": "Glowing Lure",
    "slot": "Off-hand",
    "level": 4,
-   "stats": "Increased chance to get fish loot 10",
-   "stats20": "Increased chance to get fish loot 27",
+   "stats": "Increased chance to get fish loot 10%",
+   "stats20": "Increased chance to get fish loot 27%",
    "craft": "Fishing Workbench: 1 Glow Tulip",
    "source": "A hand-built scene in the Sunken Sea",
    "firstSeen": "03-clay-caves"
@@ -2767,14 +2781,14 @@
    "name": "Goldfish Ring",
    "slot": "Ring",
    "level": 8,
-   "stats": "Fish bites faster 13",
-   "stats20": "Fish bites faster 25",
+   "stats": "Fish bites faster 13%",
+   "stats20": "Fish bites faster 25%",
    "source": "Ruins fishing",
    "set": "Diving Helm, Kelp Mantle, Scuba Fins, Neptune Necklace, Goldfish Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Fish bites faster 13, ranged attack speed 5.2%",
-     "stats20": "Fish bites faster 25, ranged attack speed 9.9%"
+     "stats": "Fish bites faster 13%, ranged attack speed 5.2%",
+     "stats20": "Fish bites faster 25%, ranged attack speed 9.9%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -2842,13 +2856,13 @@
    "name": "Green Lure",
    "slot": "Off-hand",
    "level": 9,
-   "stats": "Fish bites faster 7, increased chance to get fish 7",
-   "stats20": "Fish bites faster 12, increased chance to get fish 13",
+   "stats": "Fish bites faster 7%, increased chance to get fish 7%",
+   "stats20": "Fish bites faster 12%, increased chance to get fish 13%",
    "source": "Sold by the Fishing Merchant; a hand-built scene in the Sunken Sea",
    "variants": {
     "mod:minibalance": {
-     "stats": "Fish bites faster 7, increased chance to get fish 8",
-     "stats20": "Fish bites faster 13, increased chance to get fish 14"
+     "stats": "Fish bites faster 7%, increased chance to get fish 8%",
+     "stats20": "Fish bites faster 13%, increased chance to get fish 14%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -2858,14 +2872,14 @@
    "name": "Grim Breastplate",
    "slot": "Chest",
    "level": 16,
-   "stats": "Health 54, barrier 41, max mana 50, minions 1, less mana reserved 21%",
-   "stats20": "Health 68, barrier 51, max mana 62, minions 1, less mana reserved 25%",
-   "source": "Locked Passage chests; Igneous; lava slimes; Molten Quarry chests; lava wooden crates and pots",
+   "stats": "Health 54, barrier 41, max mana 50, minions 1, mana reserved per minion -21%",
+   "stats20": "Health 68, barrier 51, max mana 62, minions 1, mana reserved per minion -25%",
+   "source": "Passage chests; Igneous; lava slimes; Molten Quarry chests; lava wooden crates and pots",
    "set": "Grim Hood, Grim Breastplate, Grim Legwear",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 67, barrier 41, max mana 50, minions 1, less mana reserved 21%",
-     "stats20": "Health 85, barrier 51, max mana 62, minions 1, less mana reserved 25%"
+     "stats": "Health 67, barrier 41, max mana 50, minions 1, mana reserved per minion -21%",
+     "stats20": "Health 85, barrier 51, max mana 62, minions 1, mana reserved per minion -25%"
     }
    },
    "firstSeen": "30-frontier"
@@ -2877,7 +2891,7 @@
    "level": 16,
    "stats": "Health 42, barrier 27, magic damage 6.8%, minions 2, minion damage 6%",
    "stats20": "Health 53, barrier 33, magic damage 8.4%, minions 2, minion damage 7.3%",
-   "source": "Locked Passage chests; Igneous; lava slimes; Molten Quarry chests; lava wooden crates and pots",
+   "source": "Passage chests; Igneous; lava slimes; Molten Quarry chests; lava wooden crates and pots",
    "set": "Grim Hood, Grim Breastplate, Grim Legwear",
    "variants": {
     "mod:minibalance": {
@@ -2894,7 +2908,7 @@
    "level": 16,
    "stats": "Health 47, barrier 35, mana a second 6.1, minions 1, minion damage 11.4%",
    "stats20": "Health 58, barrier 44, mana a second 7.6, minions 1, minion damage 14%",
-   "source": "Locked Passage chests; Igneous; lava slimes; Molten Quarry chests; lava wooden crates and pots",
+   "source": "Passage chests; Igneous; lava slimes; Molten Quarry chests; lava wooden crates and pots",
    "set": "Grim Hood, Grim Breastplate, Grim Legwear",
    "variants": {
     "mod:minibalance": {
@@ -2946,12 +2960,12 @@
    "name": "Harpoon Gun",
    "slot": "Ranged or magic weapon",
    "level": 12,
-   "stats": "350 damage, chance on hit to stun 10, chance to apply poisoned 10",
-   "stats20": "565 damage, chance on hit to stun 10, chance to apply poisoned 14",
+   "stats": "350 damage, chance on hit to stun 10%, chance to apply poisoned 10%",
+   "stats20": "565 damage, chance on hit to stun 10%, chance to apply poisoned 14%",
    "variants": {
     "mod:minibalance": {
-     "stats": "415 damage, chance on hit to stun 10, chance to apply poisoned 10",
-     "stats20": "671 damage, chance on hit to stun 10, chance to apply poisoned 14"
+     "stats": "415 damage, chance on hit to stun 10%, chance to apply poisoned 10%",
+     "stats20": "671 damage, chance on hit to stun 10%, chance to apply poisoned 14%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -2984,8 +2998,8 @@
    "set": "Hazmat Helm, Hazmat Suit Jacket, Hazmat Suit Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 69, armour 25, all damage 18.7%, increased max health percentage 7",
-     "stats20": "Health 87, armour 32, all damage 23.1%, increased max health percentage 7"
+     "stats": "Health 69, armour 25, all damage 18.7%, max health +7%",
+     "stats20": "Health 87, armour 32, all damage 23.1%, max health +7%"
     }
    },
    "firstSeen": "30-frontier"
@@ -3028,13 +3042,13 @@
    "name": "Helical Ring",
    "slot": "Ring",
    "level": 18,
-   "stats": "Health 27, critical damage percentage increase from range 23, damage increase against burning 12",
-   "stats20": "Health 31, critical damage percentage increase from range 25, damage increase against burning 13",
+   "stats": "Health 27, ranged crit damage 23%, damage against burning enemies +12%",
+   "stats20": "Health 31, ranged crit damage 25%, damage against burning enemies +13%",
    "source": "Breaker's Reach locked chests; large excavation crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 34, critical damage percentage increase from range 23, damage increase against burning 12",
-     "stats20": "Health 38, critical damage percentage increase from range 25, damage increase against burning 13"
+     "stats": "Health 34, ranged crit damage 23%, damage against burning enemies +12%",
+     "stats20": "Health 38, ranged crit damage 25%, damage against burning enemies +13%"
     }
    },
    "firstSeen": "38-passage"
@@ -3062,7 +3076,7 @@
    "level": 15,
    "stats": "55 health, 18 armour, 12% melee damage, 6% melee speed",
    "source": "Alviols, always",
-   "firstSeen": "30-frontier",
+   "firstSeen": "15-alviols",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -3121,16 +3135,16 @@
    "name": "Hollowcore Scepter",
    "slot": "Ranged or magic weapon",
    "level": 17,
-   "stats": "116 damage, apply take more damage from minions 40",
-   "stats20": "135 damage, apply take more damage from minions 40",
+   "stats": "116 damage, curse: minions hit the target 40% harder",
+   "stats20": "135 damage, curse: minions hit the target 40% harder",
    "source": "Frontier battle arenas; Nimruza's dungeon chests; oasis crates and pots; locked solarite chests; large crystal crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "125 damage, apply take more damage from minions 40",
-     "stats20": "145 damage, apply take more damage from minions 40"
+     "stats": "125 damage, curse: minions hit the target 40% harder",
+     "stats20": "145 damage, curse: minions hit the target 40% harder"
     }
    },
-   "firstSeen": "38-passage"
+   "firstSeen": "30-frontier"
   },
   {
    "id": "hookshot",
@@ -3147,8 +3161,8 @@
    "name": "Hourglass Ring",
    "slot": "Ring",
    "level": 7,
-   "stats": "Less mana reserved 18%",
-   "stats20": "Less mana reserved 40%",
+   "stats": "Mana reserved per minion -18%",
+   "stats20": "Mana reserved per minion -40%",
    "source": "The Hive Mother; Malugaz; Caveling; large Ruins crates",
    "firstSeen": "06-labyrinths"
   },
@@ -3207,14 +3221,14 @@
    "name": "Hydra Bone Breastplate",
    "slot": "Chest",
    "level": 17,
-   "stats": "Health 59, armour 26, chance on melee hit to stun 4, melee damage 12.2%",
-   "stats20": "Health 69, armour 31, chance on melee hit to stun 4, melee damage 14.1%",
+   "stats": "Health 59, armour 26, chance on melee hit to stun 4%, melee damage 12.2%",
+   "stats20": "Health 69, armour 31, chance on melee hit to stun 4%, melee damage 14.1%",
    "source": "Crydra",
    "set": "Hydra Bone Helm, Hydra Bone Breastplate, Hydra Bone Shins",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 73, armour 26, chance on melee hit to stun 4, all damage 10.8%",
-     "stats20": "Health 87, armour 31, chance on melee hit to stun 4, all damage 12.6%"
+     "stats": "Health 73, armour 26, chance on melee hit to stun 4%, all damage 10.8%",
+     "stats20": "Health 87, armour 31, chance on melee hit to stun 4%, all damage 12.6%"
     }
    },
    "firstSeen": "38-passage"
@@ -3224,14 +3238,14 @@
    "name": "Hydra Bone Helm",
    "slot": "Helm",
    "level": 17,
-   "stats": "Health 38, armour 20, chance on melee hit to stun 4, crit chance 5%",
-   "stats20": "Health 44, armour 24, chance on melee hit to stun 4, crit chance 6%",
+   "stats": "Health 38, armour 20, chance on melee hit to stun 4%, crit chance 5%",
+   "stats20": "Health 44, armour 24, chance on melee hit to stun 4%, crit chance 6%",
    "source": "Pyrdra",
    "set": "Hydra Bone Helm, Hydra Bone Breastplate, Hydra Bone Shins",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 47, armour 20, chance on melee hit to stun 4, crit chance 5%",
-     "stats20": "Health 56, armour 24, chance on melee hit to stun 4, crit chance 6%"
+     "stats": "Health 47, armour 20, chance on melee hit to stun 4%, crit chance 5%",
+     "stats20": "Health 56, armour 24, chance on melee hit to stun 4%, crit chance 6%"
     }
    },
    "firstSeen": "38-passage"
@@ -3241,13 +3255,13 @@
    "name": "Hydra Bone Shield",
    "slot": "Off-hand",
    "level": 16,
-   "stats": "Health 23, armour 26, gain health regen while below half health 5%",
-   "stats20": "Health 29, armour 32, gain health regen while below half health 6.2%",
+   "stats": "Health 23, armour 26, health regeneration below half health 5%",
+   "stats20": "Health 29, armour 32, health regeneration below half health 6.2%",
    "source": "Crydra",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 29, armour 26, gain health regen while below half health 5%",
-     "stats20": "Health 37, armour 32, gain health regen while below half health 6.2%"
+     "stats": "Health 29, armour 26, health regeneration below half health 5%",
+     "stats20": "Health 37, armour 32, health regeneration below half health 6.2%"
     }
    },
    "firstSeen": "30-frontier"
@@ -3257,14 +3271,14 @@
    "name": "Hydra Bone Shins",
    "slot": "Legs",
    "level": 17,
-   "stats": "Health 56, armour 25, chance on melee hit to stun 4, attack speed 7.2%",
-   "stats20": "Health 66, armour 30, chance on melee hit to stun 4, attack speed 8.3%",
+   "stats": "Health 56, armour 25, chance on melee hit to stun 4%, attack speed 7.2%",
+   "stats20": "Health 66, armour 30, chance on melee hit to stun 4%, attack speed 8.3%",
    "source": "Druidra",
    "set": "Hydra Bone Helm, Hydra Bone Breastplate, Hydra Bone Shins",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 70, armour 25, chance on melee hit to stun 4, attack speed 7.2%",
-     "stats20": "Health 83, armour 30, chance on melee hit to stun 4, attack speed 8.3%"
+     "stats": "Health 70, armour 25, chance on melee hit to stun 4%, attack speed 7.2%",
+     "stats20": "Health 83, armour 30, chance on melee hit to stun 4%, attack speed 8.3%"
     }
    },
    "firstSeen": "38-passage"
@@ -3274,13 +3288,13 @@
    "name": "Hydra Bone Sword",
    "slot": "Melee weapon",
    "level": 16,
-   "stats": "276 damage, increased damage against bosses 15, damage increase against stunned 44",
-   "stats20": "341 damage, increased damage against bosses 18, damage increase against stunned 53",
+   "stats": "276 damage, increased damage against bosses 15%, damage against stunned enemies +44%",
+   "stats20": "341 damage, increased damage against bosses 18%, damage against stunned enemies +53%",
    "source": "Pyrdra",
    "variants": {
     "mod:minibalance": {
-     "stats": "284 damage, increased damage against bosses 15, chance on melee hit to stun 4, damage increase against stunned 41",
-     "stats20": "351 damage, increased damage against bosses 18, chance on melee hit to stun 4, damage increase against stunned 49"
+     "stats": "284 damage, increased damage against bosses 15%, chance on melee hit to stun 4%, damage against stunned enemies +41%",
+     "stats20": "351 damage, increased damage against bosses 18%, chance on melee hit to stun 4%, damage against stunned enemies +49%"
     }
    },
    "firstSeen": "30-frontier"
@@ -3290,13 +3304,13 @@
    "name": "Hydra Tooth",
    "slot": "Off-hand",
    "level": 16,
-   "stats": "Chance to deal triple damage 4, ranged damage 24.6%",
-   "stats20": "Chance to deal triple damage 5, ranged damage 30.2%",
+   "stats": "Triple damage chance 4%, ranged damage 24.6%",
+   "stats20": "Triple damage chance 5%, ranged damage 30.2%",
    "source": "Druidra",
    "variants": {
     "mod:minibalance": {
-     "stats": "Chance to deal triple damage 5, ranged damage 27%",
-     "stats20": "Chance to deal triple damage 6, ranged damage 33.2%"
+     "stats": "Triple damage chance 5%, ranged damage 27%",
+     "stats20": "Triple damage chance 6%, ranged damage 33.2%"
     }
    },
    "firstSeen": "30-frontier"
@@ -3316,13 +3330,13 @@
    "name": "Infested Ring",
    "slot": "Ring",
    "level": 10,
-   "stats": "Increased explosives damage 10, dodge 5%",
-   "stats20": "Increased explosives damage 21, dodge 8%",
+   "stats": "Explosive damage 10%, dodge 5%",
+   "stats20": "Explosive damage 21%, dodge 8%",
    "source": "Mold chests; large mold crates and pots; mold crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 11, dodge 5%",
-     "stats20": "Increased explosives damage 23, dodge 9%"
+     "stats": "Explosive damage 11%, dodge 5%",
+     "stats20": "Explosive damage 23%, dodge 9%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -3332,14 +3346,14 @@
    "name": "Inventor Apron",
    "slot": "Chest",
    "level": 17,
-   "stats": "Health 56, armour 27, increased explosives damage 19",
-   "stats20": "Health 65, armour 32, increased explosives damage 23",
+   "stats": "Health 56, armour 27, explosive damage 19%",
+   "stats20": "Health 65, armour 32, explosive damage 23%",
    "source": "Breaker's Reach locked chests; Breaker's Reach dig spots; Geobot Miner; large excavation crates and pots; Geobot Patroller",
    "set": "Inventor Goggles, Inventor Apron, Inventor Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 69, armour 27, increased explosives damage 19",
-     "stats20": "Health 82, armour 32, increased explosives damage 23"
+     "stats": "Health 69, armour 27, explosive damage 19%",
+     "stats20": "Health 82, armour 32, explosive damage 23%"
     }
    },
    "firstSeen": "38-passage"
@@ -3349,14 +3363,14 @@
    "name": "Inventor Goggles",
    "slot": "Helm",
    "level": 17,
-   "stats": "Health 43, armour 20, chance to not consume explosives 15",
-   "stats20": "Health 50, armour 24, chance to not consume explosives 18",
+   "stats": "Health 43, armour 20, chance to keep the explosive 15%",
+   "stats20": "Health 50, armour 24, chance to keep the explosive 18%",
    "source": "Breaker's Reach locked chests; Breaker's Reach dig spots; Geobot Miner; large excavation crates and pots; Geobot Patroller",
    "set": "Inventor Goggles, Inventor Apron, Inventor Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 53, armour 20, chance to not consume explosives 15",
-     "stats20": "Health 63, armour 24, chance to not consume explosives 18"
+     "stats": "Health 53, armour 20, chance to keep the explosive 15%",
+     "stats20": "Health 63, armour 24, chance to keep the explosive 18%"
     }
    },
    "firstSeen": "38-passage"
@@ -3410,7 +3424,7 @@
      "stats20": "Health 90, armour 31, all damage 18.4%"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "05-forgotten-ruins"
   },
   {
    "id": "iron-chunk-necklace",
@@ -3464,7 +3478,7 @@
      "stats20": "Health 55, armour 26, all damage 12.4%"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "05-forgotten-ruins"
   },
   {
    "id": "iron-hoe",
@@ -3497,7 +3511,7 @@
      "stats20": "Health 70, armour 32, all damage 14.9%"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "05-forgotten-ruins"
   },
   {
    "id": "iron-pickaxe",
@@ -3529,7 +3543,7 @@
      "stats20": "Health 48, armour 31"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "05-forgotten-ruins"
   },
   {
    "id": "iron-shovel",
@@ -3578,7 +3592,7 @@
      "stats20": "358 damage, melee attack speed 16.3%"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "05-forgotten-ruins"
   },
   {
    "id": "ivys-pants",
@@ -3636,13 +3650,13 @@
    "name": "Jailor's Ring",
    "slot": "Ring",
    "level": 18,
-   "stats": "Minions 1, less mana reserved 20%",
-   "stats20": "Minions 1, less mana reserved 21%",
+   "stats": "Minions 1, mana reserved per minion -20%",
+   "stats20": "Minions 1, mana reserved per minion -21%",
    "source": "Breaker's Reach locked chests; excavation crates and pots; large excavation crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Minions 1, less mana reserved 18%, minion crit damage 18%",
-     "stats20": "Minions 1, less mana reserved 20%, minion crit damage 20%"
+     "stats": "Minions 1, mana reserved per minion -18%, minion crit damage 18%",
+     "stats20": "Minions 1, mana reserved per minion -20%, minion crit damage 20%"
     }
    },
    "firstSeen": "38-passage"
@@ -3663,14 +3677,14 @@
    "name": "Kelp Mantle",
    "slot": "Chest",
    "level": 10,
-   "stats": "Health 32, armour 16, chance to preserve bait 11",
-   "stats20": "Health 64, armour 31, chance to preserve bait 21",
+   "stats": "Health 32, armour 16, chance to keep bait 11%",
+   "stats20": "Health 64, armour 31, chance to keep bait 21%",
    "source": "Mold fishing",
    "set": "Diving Helm, Kelp Mantle, Scuba Fins, Neptune Necklace, Goldfish Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 38, armour 16, chance to preserve bait 11",
-     "stats20": "Health 80, armour 31, chance to preserve bait 21"
+     "stats": "Health 38, armour 16, chance to keep bait 11%",
+     "stats20": "Health 80, armour 31, chance to keep bait 21%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -3680,14 +3694,14 @@
    "name": "King Slime Crown",
    "slot": "Helm",
    "level": 9,
-   "stats": "Health 23, armour 11, orange glow 3, crit chance 2%",
-   "stats20": "Health 52, armour 24, orange glow 5, crit chance 4%",
+   "stats": "Health 23, armour 11, orange light, crit chance 2%",
+   "stats20": "Health 52, armour 24, orange light, crit chance 4%",
    "source": "King Slime",
    "set": "King Slime Crown, Royal Gel",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 28, armour 11, orange glow 3, crit chance 2%",
-     "stats20": "Health 65, armour 24, orange glow 5, crit chance 4%"
+     "stats": "Health 28, armour 11, orange light, crit chance 2%",
+     "stats20": "Health 65, armour 24, orange light, crit chance 4%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -3702,8 +3716,8 @@
    "source": "Large city crates and pots; city crates and pots; Metropolis chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "Armor percentage increase 10.6%, melee attack speed 6.5%, move speed 5.3%",
-     "stats20": "Armor percentage increase 13.4%, melee attack speed 9%, move speed 7.1%"
+     "stats": "Armour 10.6%, melee attack speed 6.5%, move speed 5.3%",
+     "stats20": "Armour 13.4%, melee attack speed 9%, move speed 7.1%"
     }
    },
    "firstSeen": "24-desert"
@@ -3713,13 +3727,13 @@
    "name": "Lantern",
    "slot": "Lantern",
    "level": 6,
-   "stats": "Orange glow 4, health 9",
-   "stats20": "Orange glow 8, health 29",
+   "stats": "Orange light, health 9",
+   "stats20": "Orange light, health 29",
    "source": "A hand-built scene in the Sunken Sea; a hand-built scene in Azeos' Wilderness; ordinary chests; hive growths; hive chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "Orange glow 4, health 10",
-     "stats20": "Orange glow 8, health 37"
+     "stats": "Orange light, health 10",
+     "stats20": "Orange light, health 37"
     }
    },
    "firstSeen": "05-forgotten-ruins"
@@ -3739,7 +3753,7 @@
      "stats20": "Health 86, armour 33, mining damage 135, move speed -5.4%"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "03-clay-caves"
   },
   {
    "id": "larva-helm",
@@ -3756,7 +3770,7 @@
      "stats20": "Health 62, armour 25, mining damage 129, move speed -5.2%"
     }
    },
-   "firstSeen": "06-labyrinths"
+   "firstSeen": "03-clay-caves"
   },
   {
    "id": "larva-ring",
@@ -3780,13 +3794,13 @@
    "name": "Larva Spike Club",
    "slot": "Melee weapon",
    "level": 8,
-   "stats": "147 damage, chance on hit to knockback 34",
-   "stats20": "342 damage, chance on hit to knockback 56",
+   "stats": "147 damage, chance on hit to knockback 34%",
+   "stats20": "342 damage, chance on hit to knockback 56%",
    "craft": "Ghorm's statue: 10 Tin Bar, 7 Larva Meat, 10 Wood",
    "variants": {
     "mod:minibalance": {
-     "stats": "151 damage, chance on hit to knockback 34",
-     "stats20": "353 damage, chance on hit to knockback 56"
+     "stats": "151 damage, chance on hit to knockback 34%",
+     "stats20": "353 damage, chance on hit to knockback 56%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -3796,13 +3810,13 @@
    "name": "Lava Battle Axe",
    "slot": "Melee weapon",
    "level": 15,
-   "stats": "372 damage, apply burning 52",
-   "stats20": "488 damage, apply burning 66",
+   "stats": "372 damage, burns for 52",
+   "stats20": "488 damage, burns for 66",
    "source": "Molten Quarry chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "394 damage, apply burning 39, chance to consume burning 15",
-     "stats20": "518 damage, apply burning 49, chance to consume burning 20"
+     "stats": "394 damage, burns for 39, chance to consume burning 15%",
+     "stats20": "518 damage, burns for 49, chance to consume burning 20%"
     }
    },
    "firstSeen": "30-frontier"
@@ -3839,14 +3853,14 @@
    "name": "Lily Pad Hat",
    "slot": "Helm",
    "level": 10,
-   "stats": "Health 25, chance to apply poisoned 7, barrier 29, mana a second 3.7",
-   "stats20": "Health 51, chance to apply poisoned 11, barrier 58, mana a second 7.4",
+   "stats": "Health 25, chance to apply poisoned 7%, barrier 29, mana a second 3.7",
+   "stats20": "Health 51, chance to apply poisoned 11%, barrier 58, mana a second 7.4",
    "source": "Floracada; Wilderness fishing",
    "set": "Lily Pad Hat, Lily Pad Tunic, Lily Pad Shorts",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 31, chance to apply poisoned 7, barrier 33, mana a second 3.7",
-     "stats20": "Health 63, chance to apply poisoned 11, barrier 66, mana a second 7.4"
+     "stats": "Health 31, chance to apply poisoned 7%, barrier 33, mana a second 3.7",
+     "stats20": "Health 63, chance to apply poisoned 11%, barrier 66, mana a second 7.4"
     }
    },
    "firstSeen": "12-wilderness"
@@ -3856,14 +3870,14 @@
    "name": "Lily Pad Shorts",
    "slot": "Legs",
    "level": 10,
-   "stats": "Health 29, chance to apply poisoned 5, barrier 42, percentage of magic barrier as magic damage 3",
-   "stats20": "Health 58, chance to apply poisoned 9, barrier 83, percentage of magic barrier as magic damage 6",
+   "stats": "Health 29, chance to apply poisoned 5%, barrier 42, 3% of barrier as magic damage",
+   "stats20": "Health 58, chance to apply poisoned 9%, barrier 83, 6% of barrier as magic damage",
    "source": "Floracada; Wilderness fishing",
    "set": "Lily Pad Hat, Lily Pad Tunic, Lily Pad Shorts",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 35, chance to apply poisoned 5, barrier 48, percentage of magic barrier as magic damage 3",
-     "stats20": "Health 72, chance to apply poisoned 9, barrier 96, percentage of magic barrier as magic damage 6"
+     "stats": "Health 35, chance to apply poisoned 5%, barrier 48, 3% of barrier as magic damage",
+     "stats20": "Health 72, chance to apply poisoned 9%, barrier 96, 6% of barrier as magic damage"
     }
    },
    "firstSeen": "12-wilderness"
@@ -3873,14 +3887,14 @@
    "name": "Lily Pad Tunic",
    "slot": "Chest",
    "level": 10,
-   "stats": "Health 32, chance to apply poisoned 8, barrier 42, max mana 32",
-   "stats20": "Health 65, chance to apply poisoned 13, barrier 84, max mana 63",
+   "stats": "Health 32, chance to apply poisoned 8%, barrier 42, max mana 32",
+   "stats20": "Health 65, chance to apply poisoned 13%, barrier 84, max mana 63",
    "source": "Floracada; Wilderness fishing",
    "set": "Lily Pad Hat, Lily Pad Tunic, Lily Pad Shorts",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 39, chance to apply poisoned 8, barrier 48, max mana 32",
-     "stats20": "Health 81, chance to apply poisoned 13, barrier 97, max mana 63"
+     "stats": "Health 39, chance to apply poisoned 8%, barrier 48, max mana 32",
+     "stats20": "Health 81, chance to apply poisoned 13%, barrier 97, max mana 63"
     }
    },
    "firstSeen": "12-wilderness"
@@ -3892,7 +3906,7 @@
    "level": 11,
    "stats": "38 health, 18 armour, 8% melee and ranged speed, 6% speed, orange glow",
    "source": "Frozen Prince, always",
-   "firstSeen": "20-sunken-sea",
+   "firstSeen": "17-frozen-prince",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -3910,14 +3924,14 @@
    "name": "Magma Horn Armor",
    "slot": "Helm",
    "level": 16,
-   "stats": "Health 36, armour 25, apply burning 25",
-   "stats20": "Health 46, armour 31, apply burning 30",
+   "stats": "Health 36, armour 25, burns for 25",
+   "stats20": "Health 46, armour 31, burns for 30",
    "source": "Igneous",
    "set": "Magma Horn Armor, Magma Torso Armor, Magma Shin Armor, Scorching Aegis",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 45, armour 25, apply burning 25",
-     "stats20": "Health 57, armour 31, apply burning 30"
+     "stats": "Health 45, armour 25, burns for 25",
+     "stats20": "Health 57, armour 31, burns for 30"
     }
    },
    "firstSeen": "30-frontier"
@@ -3927,14 +3941,14 @@
    "name": "Magma Shin Armor",
    "slot": "Legs",
    "level": 16,
-   "stats": "Health 47, armour 33, apply burning 32",
-   "stats20": "Health 59, armour 41, apply burning 38",
+   "stats": "Health 47, armour 33, burns for 32",
+   "stats20": "Health 59, armour 41, burns for 38",
    "source": "Igneous",
    "set": "Magma Horn Armor, Magma Torso Armor, Magma Shin Armor, Scorching Aegis",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 58, armour 33, apply burning 32",
-     "stats20": "Health 74, armour 41, apply burning 38"
+     "stats": "Health 58, armour 33, burns for 32",
+     "stats20": "Health 74, armour 41, burns for 38"
     }
    },
    "firstSeen": "30-frontier"
@@ -3944,14 +3958,14 @@
    "name": "Magma Torso Armor",
    "slot": "Chest",
    "level": 16,
-   "stats": "Health 52, armour 36, apply burning 33",
-   "stats20": "Health 65, armour 44, apply burning 40",
+   "stats": "Health 52, armour 36, burns for 33",
+   "stats20": "Health 65, armour 44, burns for 40",
    "source": "Igneous",
    "set": "Magma Horn Armor, Magma Torso Armor, Magma Shin Armor, Scorching Aegis",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 65, armour 36, apply burning 33",
-     "stats20": "Health 82, armour 44, apply burning 40"
+     "stats": "Health 65, armour 36, burns for 33",
+     "stats20": "Health 82, armour 44, burns for 40"
     }
    },
    "firstSeen": "30-frontier"
@@ -3961,8 +3975,8 @@
    "name": "Magnet",
    "slot": "Off-hand",
    "level": 12,
-   "stats": "Increased pick up radius 73",
-   "stats20": "Increased pick up radius 109",
+   "stats": "Increased pick up radius 73%",
+   "stats20": "Increased pick up radius 109%",
    "source": "Core Sentry; large city crates and pots; Metropolis chests",
    "firstSeen": "20-sunken-sea"
   },
@@ -3971,8 +3985,8 @@
    "name": "Magnetic Ring",
    "slot": "Ring",
    "level": 11,
-   "stats": "Increased pick up radius 100",
-   "stats20": "Increased pick up radius 159",
+   "stats": "Increased pick up radius 100%",
+   "stats20": "Increased pick up radius 159%",
    "craft": "Proficient Jewelry Workbench: 30 Iron Bar",
    "source": "A hand-built scene in the Forgotten Ruins",
    "firstSeen": "20-sunken-sea"
@@ -3993,13 +4007,13 @@
    "name": "Makeshift Goggles",
    "slot": "Helm",
    "level": 7,
-   "stats": "Health 18, green glow 4",
-   "stats20": "Health 50, green glow 8",
+   "stats": "Health 18, green light",
+   "stats20": "Health 50, green light",
    "source": "Laboratory crates; large laboratory crates; Electro-Pest",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 21, green glow 4",
-     "stats20": "Health 63, green glow 8"
+     "stats": "Health 21, green light",
+     "stats20": "Health 63, green light"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -4068,13 +4082,13 @@
    "name": "Mercenary Tank Top",
    "slot": "Chest",
    "level": 10,
-   "stats": "Health 34, movement speed boost after dodge 15.9%, all damage 9.2%",
-   "stats20": "Health 68, movement speed boost after dodge 31.8%, all damage 17.4%",
+   "stats": "Health 34, speed boost after dodge 15.9%, all damage 9.2%",
+   "stats20": "Health 68, speed boost after dodge 31.8%, all damage 17.4%",
    "source": "Wilderness dig spots; Wilderness fishing; nature crates and pots; nature wall",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 41, movement speed boost after dodge 15.9%, all damage 9.2%",
-     "stats20": "Health 85, movement speed boost after dodge 31.8%, all damage 17.4%"
+     "stats": "Health 41, speed boost after dodge 15.9%, all damage 9.2%",
+     "stats20": "Health 85, speed boost after dodge 31.8%, all damage 17.4%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -4111,14 +4125,14 @@
    "name": "Miner's Labor Suit",
    "slot": "Chest",
    "level": 15,
-   "stats": "Health 46, mining percentage increase 18, mining speed 7.9%",
-   "stats20": "Health 62, mining percentage increase 24, mining speed 9.9%",
+   "stats": "Health 46, mining damage +18%, mining speed 7.9%",
+   "stats20": "Health 62, mining damage +24%, mining speed 9.9%",
    "source": "Locked galaxite chests; Molten Quarry dig spots; lava fishing; Molten Quarry chests",
    "set": "Miner's Protective Helm, Miner's Labor Suit, Miner's Worker Pants, Black Necklace, Black Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 57, mining percentage increase 18, mining speed 7.9%",
-     "stats20": "Health 78, mining percentage increase 24, mining speed 9.9%"
+     "stats": "Health 57, mining damage +18%, mining speed 7.9%",
+     "stats20": "Health 78, mining damage +24%, mining speed 9.9%"
     }
    },
    "firstSeen": "30-frontier"
@@ -4128,14 +4142,14 @@
    "name": "Miner's Protective Helm",
    "slot": "Helm",
    "level": 16,
-   "stats": "Health 40, armour 20, mining percentage increase 14, orange glow 4",
-   "stats20": "Health 50, armour 25, mining percentage increase 18, orange glow 4",
+   "stats": "Health 40, armour 20, mining damage +14%, orange light",
+   "stats20": "Health 50, armour 25, mining damage +18%, orange light",
    "source": "Locked galaxite chests; Molten Quarry dig spots; lava fishing; Molten Quarry chests",
    "set": "Miner's Protective Helm, Miner's Labor Suit, Miner's Worker Pants, Black Necklace, Black Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 49, armour 20, mining percentage increase 14, orange glow 4",
-     "stats20": "Health 62, armour 25, mining percentage increase 18, orange glow 4"
+     "stats": "Health 49, armour 20, mining damage +14%, orange light",
+     "stats20": "Health 62, armour 25, mining damage +18%, orange light"
     }
    },
    "firstSeen": "30-frontier"
@@ -4200,14 +4214,14 @@
    "name": "Moldweb Breastplate",
    "slot": "Chest",
    "level": 10,
-   "stats": "Health 32, armour 16, increased damage against bosses 8, melee damage 7.8%",
-   "stats20": "Health 65, armour 32, increased damage against bosses 16, melee damage 14.6%",
+   "stats": "Health 32, armour 16, increased damage against bosses 8%, melee damage 7.8%",
+   "stats20": "Health 65, armour 32, increased damage against bosses 16%, melee damage 14.6%",
    "source": "Large mold crates and pots; mold crates and pots; mold chests",
    "set": "Moldweb Helm, Moldweb Breastplate, Moldweb Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 39, armour 16, increased damage against bosses 8, melee damage 7.8%",
-     "stats20": "Health 81, armour 32, increased damage against bosses 16, melee damage 14.6%"
+     "stats": "Health 39, armour 16, increased damage against bosses 8%, melee damage 7.8%",
+     "stats20": "Health 81, armour 32, increased damage against bosses 16%, melee damage 14.6%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -4311,13 +4325,13 @@
    "name": "Morpha's Bubble Backpack",
    "slot": "Backpack",
    "level": 12,
-   "stats": "Move speed 4.7%, mining percentage increase 12",
-   "stats20": "Move speed 6.5%, mining percentage increase 20",
+   "stats": "Move speed 4.7%, mining damage +12%",
+   "stats20": "Move speed 6.5%, mining damage +20%",
    "source": "Morpha",
    "variants": {
     "mod:minibalance": {
-     "stats": "Move speed 5.1%, mining percentage increase 14",
-     "stats20": "Move speed 7.2%, mining percentage increase 22"
+     "stats": "Move speed 5.1%, mining damage +14%",
+     "stats20": "Move speed 7.2%, mining damage +22%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -4338,14 +4352,14 @@
    "name": "Moss Chestpiece",
    "slot": "Chest",
    "level": 7,
-   "stats": "Health 20, armour 12, gain health regen while below half health 0.5%",
-   "stats20": "Health 57, armour 30, gain health regen while below half health 1.5%",
+   "stats": "Health 20, armour 12, health regeneration below half health 0.5%",
+   "stats20": "Health 57, armour 30, health regeneration below half health 1.5%",
    "source": "Moss crates and pots big; Ruins fishing; moss crates and pots",
    "set": "Moss Mask, Moss Chestpiece, Moss Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 23, armour 10, gain health regen while below half health 0.5%",
-     "stats20": "Health 71, armour 27, gain health regen while below half health 1.5%"
+     "stats": "Health 23, armour 10, health regeneration below half health 0.5%",
+     "stats20": "Health 71, armour 27, health regeneration below half health 1.5%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -4355,8 +4369,8 @@
    "name": "Moss Leggings",
    "slot": "Legs",
    "level": 7,
-   "stats": "Health 18, armour 12, gain health regen while below half health 0.3%",
-   "stats20": "Health 52, armour 30, gain health regen while below half health 0.9%",
+   "stats": "Health 18, armour 12, health regeneration below half health 0.3%",
+   "stats20": "Health 52, armour 30, health regeneration below half health 0.9%",
    "source": "Moss crates and pots big; Ruins fishing; moss crates and pots",
    "set": "Moss Mask, Moss Chestpiece, Moss Leggings",
    "variants": {
@@ -4372,14 +4386,14 @@
    "name": "Moss Mask",
    "slot": "Helm",
    "level": 7,
-   "stats": "Health 15, armour 9, gain health regen while below half health 0.5%",
-   "stats20": "Health 43, armour 23, gain health regen while below half health 1.5%",
+   "stats": "Health 15, armour 9, health regeneration below half health 0.5%",
+   "stats20": "Health 43, armour 23, health regeneration below half health 1.5%",
    "source": "Moss crates and pots big; Ruins fishing; moss crates and pots",
    "set": "Moss Mask, Moss Chestpiece, Moss Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 18, armour 7, increased health regen effectiveness 5",
-     "stats20": "Health 54, armour 18, increased health regen effectiveness 14"
+     "stats": "Health 18, armour 7, health regeneration +5%",
+     "stats20": "Health 54, armour 18, health regeneration +14%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -4469,13 +4483,13 @@
    "name": "Noble Ring",
    "slot": "Ring",
    "level": 13,
-   "stats": "Health 37, increased health regen effectiveness 20",
-   "stats20": "Health 57, increased health regen effectiveness 31",
+   "stats": "Health 37, health regeneration +20%",
+   "stats20": "Health 57, health regeneration +31%",
    "source": "Desert fishing",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 45, increased health regen effectiveness 20",
-     "stats20": "Health 71, increased health regen effectiveness 31"
+     "stats": "Health 45, health regeneration +20%",
+     "stats20": "Health 71, health regeneration +31%"
     }
    },
    "firstSeen": "24-desert"
@@ -4519,13 +4533,13 @@
    "name": "Noxious Meteor Staff",
    "slot": "Ranged or magic weapon",
    "level": 11,
-   "stats": "608 damage, chance to apply poisoned 16",
-   "stats20": "1064 damage, chance to apply poisoned 25",
+   "stats": "608 damage, chance to apply poisoned 16%",
+   "stats20": "1064 damage, chance to apply poisoned 25%",
    "source": "Ivy; locked scarlet chests; purple slimes",
    "variants": {
     "mod:minibalance": {
-     "stats": "730 damage, chance to apply poisoned 16",
-     "stats20": "1277 damage, chance to apply poisoned 25"
+     "stats": "730 damage, chance to apply poisoned 16%",
+     "stats20": "1277 damage, chance to apply poisoned 25%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -4538,7 +4552,7 @@
    "stats": "76 damage, mining damage 800",
    "stats20": "89 damage, mining damage 1073",
    "source": "Frontier battle arenas; Pyrdra; locked solarite chests; large alien tech crates and pots; orbital turret",
-   "firstSeen": "38-passage"
+   "firstSeen": "30-frontier"
   },
   {
    "id": "obsidian-greatsword",
@@ -4555,13 +4569,13 @@
    "name": "Oceanheart Necklace",
    "slot": "Necklace",
    "level": 13,
-   "stats": "Health 42, increased health regen effectiveness 21",
-   "stats20": "Health 64, increased health regen effectiveness 31",
+   "stats": "Health 42, health regeneration +21%",
+   "stats20": "Health 64, health regeneration +31%",
    "source": "A hand-built scene in the Sunken Sea",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health a second 1.2, increased health regen effectiveness 21",
-     "stats20": "Health a second 1.9, increased health regen effectiveness 31"
+     "stats": "Health a second 1.2, health regeneration +21%",
+     "stats20": "Health a second 1.9, health regeneration +31%"
     }
    },
    "firstSeen": "24-desert"
@@ -4588,13 +4602,13 @@
    "name": "Octarine Backpack",
    "slot": "Backpack",
    "level": 12,
-   "stats": "Barrier 22, blue glow 3",
-   "stats20": "Barrier 37, blue glow 5",
+   "stats": "Barrier 22, blue light",
+   "stats20": "Barrier 37, blue light",
    "craft": "Octarine Workbench: 15 Fiber, 5 Wool, 20 Octarine Bar",
    "variants": {
     "mod:minibalance": {
-     "stats": "Barrier 24, blue glow 4",
-     "stats20": "Barrier 41, blue glow 5"
+     "stats": "Barrier 24, blue light",
+     "stats20": "Barrier 41, blue light"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -4866,13 +4880,13 @@
    "name": "Omoroth's Necklace",
    "slot": "Necklace",
    "level": 13,
-   "stats": "Armour 7, dodge 4%, all damage 7.1%, mining percentage increase 10, move speed 3.5%, blue glow 4",
-   "stats20": "Armour 11, dodge 5%, all damage 10.5%, mining percentage increase 15, move speed 4.6%, blue glow 4",
+   "stats": "Armour 7, dodge 4%, all damage 7.1%, mining damage +10%, move speed 3.5%, blue light",
+   "stats20": "Armour 11, dodge 5%, all damage 10.5%, mining damage +15%, move speed 4.6%, blue light",
    "source": "Omoroth",
    "variants": {
     "mod:minibalance": {
-     "stats": "Armour 7, dodge 4%, all damage 8.5%, mining percentage increase 10, move speed 3.5%, blue glow 4",
-     "stats20": "Armour 11, dodge 5%, all damage 12.6%, mining percentage increase 15, move speed 4.6%, blue glow 4"
+     "stats": "Armour 7, dodge 4%, all damage 8.5%, mining damage +10%, move speed 3.5%, blue light",
+     "stats20": "Armour 11, dodge 5%, all damage 12.6%, mining damage +15%, move speed 4.6%, blue light"
     }
    },
    "firstSeen": "24-desert"
@@ -4882,24 +4896,40 @@
    "name": "Omoroth's Ring",
    "slot": "Ring",
    "level": 13,
-   "stats": "Increased damage against bosses 13, life on hit 3",
-   "stats20": "Increased damage against bosses 20, life on hit 5",
+   "stats": "Increased damage against bosses 13%, life on hit 3",
+   "stats20": "Increased damage against bosses 20%, life on hit 5",
    "source": "Omoroth",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased damage against bosses 13, life on hit 4, gain melee damage increase from hitting same target 10%",
-     "stats20": "Increased damage against bosses 20, life on hit 7, gain melee damage increase from hitting same target 10%"
+     "stats": "Increased damage against bosses 13%, life on hit 4, melee damage against the same target 10%",
+     "stats20": "Increased damage against bosses 20%, life on hit 7, melee damage against the same target 10%"
     }
    },
    "firstSeen": "24-desert"
+  },
+  {
+   "id": "oracle-deck",
+   "name": "Oracle Deck",
+   "slot": "Off-hand",
+   "level": 15,
+   "stats": "Health 48, heals you and allies 4.2%",
+   "stats20": "Health 63, heals you and allies 5.8%",
+   "craft": "Assembled from 1 Oracle Card \"Aura\", 1 Oracle Card \"Brilliance\", 1 Oracle Card \"Entity\", 1 Oracle Card \"Inspiration\", 1 Oracle Card \"Metropolis\", 1 Oracle Card \"Wisdom\", 1 Oracle Card \"Radiance\", 1 Oracle Card \"Temperance\", 1 Oracle Card \"Endurance\"",
+   "variants": {
+    "mod:minibalance": {
+     "stats": "Health 29, heals you and allies 4.2%, damage for you and allies 8.8%",
+     "stats20": "Health 40, heals you and allies 5.8%, damage for you and allies 11.4%"
+    }
+   },
+   "firstSeen": "49-oracle-deck"
   },
   {
    "id": "orb-lantern",
    "name": "Orb Lantern",
    "slot": "Lantern",
    "level": 9,
-   "stats": "Orange glow 5, mining percentage increase 9",
-   "stats20": "Orange glow 8, mining percentage increase 20",
+   "stats": "Orange light, mining damage +9%",
+   "stats20": "Orange light, mining damage +20%",
    "craft": "Scarlet Workbench: 8 Scarlet Bar, 8 Slime",
    "firstSeen": "12-wilderness"
   },
@@ -4908,13 +4938,13 @@
    "name": "Orb Necklace",
    "slot": "Necklace",
    "level": 3,
-   "stats": "Minion attack speed 6.9%, less mana reserved 6%",
-   "stats20": "Minion attack speed 45.9%, less mana reserved 20%",
+   "stats": "Minion attack speed 6.9%, mana reserved per minion -6%",
+   "stats20": "Minion attack speed 45.9%, mana reserved per minion -20%",
    "source": "Large wooden crates; wooden crates; ordinary chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "Minion crit chance 3%, less mana reserved 7%",
-     "stats20": "Minion crit chance 10%, less mana reserved 22%"
+     "stats": "Minion crit chance 3%, mana reserved per minion -7%",
+     "stats20": "Minion crit chance 10%, mana reserved per minion -22%"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -4940,14 +4970,14 @@
    "name": "Pajama Cap",
    "slot": "Helm",
    "level": 14,
-   "stats": "Health 37, max mana 34, extra heal from sleep percentage 69",
-   "stats20": "Health 52, max mana 49, extra heal from sleep percentage 93",
+   "stats": "Health 37, max mana 34, sleep heals 69% more",
+   "stats20": "Health 52, max mana 49, sleep heals 93% more",
    "source": "Oasis chests; Caveling mummy; desert dungeon chests; desert temple crates and pots; locked galaxite chests",
    "set": "Pajama Cap, Pajama Shirt, Pajama Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 45, max mana 34, extra heal from sleep percentage 69",
-     "stats20": "Health 66, max mana 49, extra heal from sleep percentage 93"
+     "stats": "Health 45, max mana 34, sleep heals 69% more",
+     "stats20": "Health 66, max mana 49, sleep heals 93% more"
     }
    },
    "firstSeen": "24-desert"
@@ -5021,13 +5051,13 @@
    "name": "Pandoric Scepter",
    "slot": "Ranged or magic weapon",
    "level": 17,
-   "stats": "130 damage, apply take more damage from minions 40, chance on hit to stun 20",
-   "stats20": "152 damage, apply take more damage from minions 40, chance on hit to stun 20",
+   "stats": "130 damage, curse: minions hit the target 40% harder, chance on hit to stun 20%",
+   "stats20": "152 damage, curse: minions hit the target 40% harder, chance on hit to stun 20%",
    "craft": "Rift Statue: 30 Pandorium Bar, 15 Cytoplasm",
    "variants": {
     "mod:minibalance": {
-     "stats": "140 damage, apply take more damage from minions 40, chance on hit to stun 20",
-     "stats20": "163 damage, apply take more damage from minions 40, chance on hit to stun 20"
+     "stats": "140 damage, curse: minions hit the target 40% harder, chance on hit to stun 20%",
+     "stats20": "163 damage, curse: minions hit the target 40% harder, chance on hit to stun 20%"
     }
    },
    "firstSeen": "38-passage"
@@ -5037,13 +5067,13 @@
    "name": "Pandorium Axe",
    "slot": "Melee weapon",
    "level": 17,
-   "stats": "413 damage, chance to add random condition on hit 149",
-   "stats20": "482 damage, chance to add random condition on hit 176",
+   "stats": "413 damage, random effect on hit 100%",
+   "stats20": "482 damage, random effect on hit 100%",
    "craft": "Rift Statue: 25 Pandorium Bar, 20 Cytoplasm",
    "variants": {
     "mod:minibalance": {
-     "stats": "438 damage, chance to add random condition on hit 149",
-     "stats20": "511 damage, chance to add random condition on hit 176"
+     "stats": "438 damage, random effect on hit 100%",
+     "stats20": "511 damage, random effect on hit 100%"
     }
    },
    "firstSeen": "38-passage"
@@ -5104,8 +5134,8 @@
    "name": "Pearl Lantern",
    "slot": "Lantern",
    "level": 12,
-   "stats": "Blue glow 5, move speed 7%, mana a second 1.6",
-   "stats20": "Blue glow 8, move speed 9.8%, mana a second 2.6",
+   "stats": "Blue light, move speed 7%, mana a second 1.6",
+   "stats20": "Blue light, move speed 9.8%, mana a second 2.6",
    "craft": "Octarine Workbench: 8 Octarine Bar, 8 Slippery Slime",
    "source": "A hand-built scene in the Sunken Sea; Sunken Sea fishing",
    "firstSeen": "20-sunken-sea"
@@ -5141,8 +5171,8 @@
    "name": "Pet Rock",
    "slot": "Off-hand",
    "level": 16,
-   "stats": "Apply pet buffs increase 14",
-   "stats20": "Apply pet buffs increase 18",
+   "stats": "Pet bonuses +14%",
+   "stats20": "Pet bonuses +18%",
    "source": "Desert dig spots; locked solarite chests; large crystal crates and pots",
    "firstSeen": "30-frontier"
   },
@@ -5163,17 +5193,33 @@
    "firstSeen": "12-wilderness"
   },
   {
+   "id": "phantom-spark",
+   "name": "Phantom Spark",
+   "slot": "Ranged or magic weapon",
+   "level": 15,
+   "stats": "220 damage, crit chance 10%, crit damage 27%, 20% chance on a kill to summon a ghost",
+   "stats20": "289 damage, crit chance 12%, crit damage 34%, 20% chance on a kill to summon a ghost",
+   "craft": "Assembled from 1 Channeling Gemstone, 1 Fractured Limbs, 1 Energy String, 100 Octarine Bar, 20 Ancient Gemstone",
+   "variants": {
+    "mod:minibalance": {
+     "stats": "260 damage, crit chance 10%, crit damage 27%, 20% chance on a kill to summon a ghost",
+     "stats20": "341 damage, crit chance 12%, crit damage 34%, 20% chance on a kill to summon a ghost"
+    }
+   },
+   "firstSeen": "21-metropolis"
+  },
+  {
    "id": "pipe-club",
    "name": "Pipe Club",
    "slot": "Melee weapon",
    "level": 8,
-   "stats": "298 damage, chance on hit to knockback 36",
-   "stats20": "695 damage, chance on hit to knockback 60",
+   "stats": "298 damage, chance on hit to knockback 36%",
+   "stats20": "695 damage, chance on hit to knockback 60%",
    "source": "Laboratory crates; large laboratory crates",
    "variants": {
     "mod:minibalance": {
-     "stats": "324 damage, chance on hit to knockback 36",
-     "stats20": "757 damage, chance on hit to knockback 60"
+     "stats": "324 damage, chance on hit to knockback 36%",
+     "stats20": "757 damage, chance on hit to knockback 60%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -5188,8 +5234,8 @@
    "source": "Mold fishing; infected Caveling",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 32, armour 16, all damage 6.6%, chance to apply poisoned 12",
-     "stats20": "Health 55, armour 26, all damage 10.5%, chance to apply poisoned 17"
+     "stats": "Health 32, armour 16, all damage 6.6%, chance to apply poisoned 12%",
+     "stats20": "Health 55, armour 26, all damage 10.5%, chance to apply poisoned 17%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -5199,13 +5245,13 @@
    "name": "Poisonous Sickle",
    "slot": "Melee weapon",
    "level": 12,
-   "stats": "221 damage, crit damage 18%, chance to apply poisoned 28",
-   "stats20": "356 damage, crit damage 26%, chance to apply poisoned 41",
+   "stats": "221 damage, crit damage 18%, chance to apply poisoned 28%",
+   "stats20": "356 damage, crit damage 26%, chance to apply poisoned 41%",
    "source": "Ivy; mold chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "228 damage, crit damage 18%, chance to apply poisoned 28",
-     "stats20": "368 damage, crit damage 26%, chance to apply poisoned 41"
+     "stats": "228 damage, crit damage 18%, chance to apply poisoned 28%",
+     "stats20": "368 damage, crit damage 26%, chance to apply poisoned 41%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -5269,13 +5315,13 @@
    "name": "Pumpkin Head",
    "slot": "Helm",
    "level": 8,
-   "stats": "Health 24, armour 13, orange glow 2",
-   "stats20": "Health 60, armour 31, orange glow 5",
+   "stats": "Health 24, armour 13, orange light",
+   "stats20": "Health 60, armour 31, orange light",
    "source": "Halloween season drops; Samhain goodie bags",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 29, armour 13, orange glow 2",
-     "stats20": "Health 75, armour 31, orange glow 5"
+     "stats": "Health 29, armour 13, orange light",
+     "stats20": "Health 75, armour 31, orange light"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -5285,8 +5331,8 @@
    "name": "Pumpkin Lantern",
    "slot": "Lantern",
    "level": 7,
-   "stats": "Orange glow 4, health a second 0.5",
-   "stats20": "Orange glow 8, health a second 1.8",
+   "stats": "Orange light, health a second 0.5",
+   "stats20": "Orange light, health a second 1.8",
    "source": "Samhain goodie bags",
    "firstSeen": "06-labyrinths"
   },
@@ -5305,8 +5351,8 @@
    "name": "Purple Lure",
    "slot": "Off-hand",
    "level": 10,
-   "stats": "Increased chance for higher rarity fish 21",
-   "stats20": "Increased chance for higher rarity fish 32",
+   "stats": "Increased chance for higher rarity fish 21%",
+   "stats20": "Increased chance for higher rarity fish 32%",
    "source": "Sold by the Fishing Merchant; a hand-built scene in the Sunken Sea",
    "firstSeen": "12-wilderness"
   },
@@ -5315,14 +5361,14 @@
    "name": "Pyrdra's Necklace",
    "slot": "Necklace",
    "level": 16,
-   "stats": "Health 18, armour 11, apply burning 18, damage increase against burning 15",
-   "stats20": "Health 23, armour 14, apply burning 22, damage increase against burning 18",
+   "stats": "Health 18, armour 11, burns for 18, damage against burning enemies +15%",
+   "stats20": "Health 23, armour 14, burns for 22, damage against burning enemies +18%",
    "source": "Pyrdra",
    "set": "Druidra's Ring, Crydra's Ring, Pyrdra's Necklace",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 23, armour 11, apply burning 18, damage increase against burning 15",
-     "stats20": "Health 29, armour 14, apply burning 22, damage increase against burning 18"
+     "stats": "Health 23, armour 11, burns for 18, damage against burning enemies +15%",
+     "stats20": "Health 29, armour 14, burns for 22, damage against burning enemies +18%"
     }
    },
    "firstSeen": "30-frontier"
@@ -5427,13 +5473,13 @@
    "name": "Rain Coat",
    "slot": "Chest",
    "level": 3,
-   "stats": "Health 10, armour 4, reduced impact of slowed by slime 25",
-   "stats20": "Health 69, armour 20, reduced impact of slowed by slime 36",
+   "stats": "Health 10, armour 4, slime slows you 25% less",
+   "stats20": "Health 69, armour 20, slime slows you 36% less",
    "craft": "Copper Anvil: 12 Slime, 5 Copper Bar",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 12, armour 4, reduced impact of slowed by slime 25",
-     "stats20": "Health 87, armour 20, reduced impact of slowed by slime 36"
+     "stats": "Health 12, armour 4, slime slows you 25% less",
+     "stats20": "Health 87, armour 20, slime slows you 36% less"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -5460,14 +5506,14 @@
    "name": "Ranger Pants",
    "slot": "Legs",
    "level": 3,
-   "stats": "Health 9, armour 6, critical damage percentage increase from range 7",
-   "stats20": "Health 59, armour 29, critical damage percentage increase from range 23",
+   "stats": "Health 9, armour 6, ranged crit damage 7%",
+   "stats20": "Health 59, armour 29, ranged crit damage 23%",
    "source": "Glurch; large wooden crates; wooden crates",
    "set": "Ranger Hood, Ranger Tunic, Ranger Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 10, armour 6, critical damage percentage increase from range 7",
-     "stats20": "Health 73, armour 29, critical damage percentage increase from range 23"
+     "stats": "Health 10, armour 6, ranged crit damage 7%",
+     "stats20": "Health 73, armour 29, ranged crit damage 23%"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -5542,13 +5588,13 @@
    "name": "Red Lure",
    "slot": "Off-hand",
    "level": 9,
-   "stats": "Fish bites faster 8, chance to get double fish 8",
-   "stats20": "Fish bites faster 13, chance to get double fish 15",
+   "stats": "Fish bites faster 8%, double fish chance 8%",
+   "stats20": "Fish bites faster 13%, double fish chance 15%",
    "source": "Sold by the Fishing Merchant; a hand-built scene in the Sunken Sea",
    "variants": {
     "mod:minibalance": {
-     "stats": "Fish bites faster 8, chance to get double fish 9",
-     "stats20": "Fish bites faster 15, chance to get double fish 16"
+     "stats": "Fish bites faster 8%, double fish chance 9%",
+     "stats20": "Fish bites faster 15%, double fish chance 16%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -5558,10 +5604,10 @@
    "name": "Remedaisy Necklace",
    "slot": "Necklace",
    "level": 11,
-   "stats": "Immune to poison 15",
-   "stats20": "Immune to poison 15",
+   "stats": "Immune to poison",
+   "stats20": "Immune to poison",
    "source": "Ivy; locked scarlet chests; purple slimes",
-   "firstSeen": "20-sunken-sea"
+   "firstSeen": "14-ivy"
   },
   {
    "id": "remote-boom-clicker",
@@ -5569,12 +5615,11 @@
    "slot": "Off-hand",
    "level": 18,
    "stats": "No stats",
-   "stats20": "",
    "source": "Breaker's Reach locked chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 24",
-     "stats20": "Increased explosives damage 26"
+     "stats": "Explosive damage 24%",
+     "stats20": "Explosive damage 26%"
     }
    },
    "firstSeen": "38-passage"
@@ -5584,13 +5629,13 @@
    "name": "Researcher's Coat",
    "slot": "Chest",
    "level": 7,
-   "stats": "Health 24, equipment durability lasts longer 7",
-   "stats20": "Health 70, equipment durability lasts longer 21",
+   "stats": "Health 24, gear wears out 7% slower",
+   "stats20": "Health 70, gear wears out 21% slower",
    "source": "Laboratory crates; large laboratory crates",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 29, equipment durability lasts longer 7",
-     "stats20": "Health 87, equipment durability lasts longer 21"
+     "stats": "Health 29, gear wears out 7% slower",
+     "stats20": "Health 87, gear wears out 21% slower"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -5653,13 +5698,13 @@
    "name": "Ring of Sand",
    "slot": "Ring",
    "level": 15,
-   "stats": "Aura apply movement speed decrease -13.4%",
-   "stats20": "Aura apply movement speed decrease -17.5%",
+   "stats": "Slows nearby enemies 13.4%",
+   "stats20": "Slows nearby enemies 17.5%",
    "source": "Desert dig spots; Ra-Akar; green large desert crates and pots; large desert crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Aura apply movement speed decrease -13.4%, melee attack speed 5.4%, move speed 5.6%",
-     "stats20": "Aura apply movement speed decrease -17.5%, melee attack speed 6.7%, move speed 6.8%"
+     "stats": "Slows nearby enemies 13.4%, melee attack speed 5.4%, move speed 5.6%",
+     "stats20": "Slows nearby enemies 17.5%, melee attack speed 6.7%, move speed 6.8%"
     }
    },
    "firstSeen": "30-frontier"
@@ -5692,7 +5737,7 @@
    "level": 15,
    "stats": "48 health, 20% stronger health regeneration, 18 burn, 17% damage to burning targets, 15% explosives, 10% ranged speed, 35% slower walking",
    "source": "Frozen Prince, always",
-   "firstSeen": "30-frontier",
+   "firstSeen": "17-frozen-prince",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -5702,7 +5747,7 @@
    "level": 15,
    "stats": "12% stronger pet bonuses, 6% pet attack speed",
    "source": "Alviols, always",
-   "firstSeen": "30-frontier",
+   "firstSeen": "15-alviols",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -5710,14 +5755,14 @@
    "name": "Ritual Dagger",
    "slot": "Melee weapon",
    "level": 9,
-   "stats": "137 damage, blue glow 2, crit chance 5%, crit damage 13%",
-   "stats20": "287 damage, blue glow 3, crit chance 9%, crit damage 25%",
+   "stats": "137 damage, blue light, crit chance 5%, crit damage 13%",
+   "stats20": "287 damage, blue light, crit chance 9%, crit damage 25%",
    "craft": "Malugaz's statue: 15 Iron Bar, 3 Ancient Gemstone",
    "source": "A hand-built scene in the Forgotten Ruins",
    "variants": {
     "mod:minibalance": {
-     "stats": "139 damage, blue glow 2, crit chance 5%, crit damage 13%",
-     "stats20": "292 damage, blue glow 3, crit chance 9%, crit damage 25%"
+     "stats": "139 damage, blue light, crit chance 5%, crit damage 13%",
+     "stats20": "292 damage, blue light, crit chance 9%, crit damage 25%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -5727,8 +5772,8 @@
    "name": "Royal Gel",
    "slot": "Off-hand",
    "level": 9,
-   "stats": "Aura apply movement speed decrease -15.3%",
-   "stats20": "Aura apply movement speed decrease -31.5%",
+   "stats": "Slows nearby enemies 15.3%",
+   "stats20": "Slows nearby enemies 31.5%",
    "source": "King Slime",
    "set": "King Slime Crown, Royal Gel",
    "firstSeen": "12-wilderness"
@@ -5738,29 +5783,45 @@
    "name": "Rubber Boots",
    "slot": "Legs",
    "level": 3,
-   "stats": "Health 9, armour 4, reduced impact of slowed by slime 25",
-   "stats20": "Health 58, armour 22, reduced impact of slowed by slime 36",
+   "stats": "Health 9, armour 4, slime slows you 25% less",
+   "stats20": "Health 58, armour 22, slime slows you 36% less",
    "craft": "Copper Anvil: 10 Slime, 4 Copper Bar",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 10, armour 4, reduced impact of slowed by slime 25",
-     "stats20": "Health 73, armour 22, reduced impact of slowed by slime 36"
+     "stats": "Health 10, armour 4, slime slows you 25% less",
+     "stats20": "Health 73, armour 22, slime slows you 36% less"
     }
    },
    "firstSeen": "03-clay-caves"
+  },
+  {
+   "id": "rune-song",
+   "name": "Rune Song",
+   "slot": "Melee weapon",
+   "level": 13,
+   "stats": "259 damage, life on hit 10, chance on hit to gain melee attack speed 5",
+   "stats20": "388 damage, life on hit 17, chance on hit to gain melee attack speed 8",
+   "craft": "Assembled from 1 Broken Handle, 1 Chipped Blade, 1 Clear Gemstone, 50 Iron Bar, 10 Ancient Gemstone",
+   "variants": {
+    "mod:minibalance": {
+     "stats": "267 damage, life on hit 12, chance on hit to gain melee attack speed 5",
+     "stats20": "400 damage, life on hit 21, chance on hit to gain melee attack speed 8"
+    }
+   },
+   "firstSeen": "14-ivy"
   },
   {
    "id": "runestone-scepter",
    "name": "Runestone Scepter",
    "slot": "Ranged or magic weapon",
    "level": 7,
-   "stats": "46 damage, apply take more damage from minions 40",
-   "stats20": "120 damage, apply take more damage from minions 40",
+   "stats": "46 damage, curse: minions hit the target 40% harder",
+   "stats20": "120 damage, curse: minions hit the target 40% harder",
    "source": "Malugaz; moss crates and pots big; large Ruins crates; Caveling shaman; locked iron chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "50 damage, apply take more damage from minions 40",
-     "stats20": "130 damage, apply take more damage from minions 40"
+     "stats": "50 damage, curse: minions hit the target 40% harder",
+     "stats20": "130 damage, curse: minions hit the target 40% harder"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -5770,8 +5831,8 @@
    "name": "Rusted Necklace",
    "slot": "Necklace",
    "level": 10,
-   "stats": "Mining percentage increase 19",
-   "stats20": "Mining percentage increase 37",
+   "stats": "Mining damage +19%",
+   "stats20": "Mining damage +37%",
    "source": "Locked octarine chests; large jellyfish crates and pots; Sunken Sea chests",
    "firstSeen": "12-wilderness"
   },
@@ -5822,14 +5883,14 @@
    "name": "Samhain Curse Ring",
    "slot": "Ring",
    "level": 8,
-   "stats": "Chance to apply poisoned 6, all damage decrease -3.8%",
-   "stats20": "Chance to apply poisoned 12, all damage decrease -8.8%",
+   "stats": "Chance to apply poisoned 6%, your damage -3.8%",
+   "stats20": "Chance to apply poisoned 12%, your damage -8.8%",
    "source": "Haunted Hive Mother",
    "set": "Samhain Offering Necklace, Samhain Curse Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Chance to apply poisoned 7, melee attack speed 4.4%, all damage decrease -4.5%",
-     "stats20": "Chance to apply poisoned 14, melee attack speed 8.4%, all damage decrease -10.2%"
+     "stats": "Chance to apply poisoned 7%, melee attack speed 4.4%, your damage -4.5%",
+     "stats20": "Chance to apply poisoned 14%, melee attack speed 8.4%, your damage -10.2%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -5839,14 +5900,14 @@
    "name": "Samhain Offering Necklace",
    "slot": "Necklace",
    "level": 8,
-   "stats": "Life on hit 4, all damage decrease -4.5%",
-   "stats20": "Life on hit 11, all damage decrease -10.3%",
+   "stats": "Life on hit 4, your damage -4.5%",
+   "stats20": "Life on hit 11, your damage -10.3%",
    "source": "Haunted Hive Mother",
    "set": "Samhain Offering Necklace, Samhain Curse Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Life on hit 4, melee attack speed 5.1%, all damage decrease -4.5%",
-     "stats20": "Life on hit 11, melee attack speed 9.8%, all damage decrease -10.2%"
+     "stats": "Life on hit 4, melee attack speed 5.1%, your damage -4.5%",
+     "stats20": "Life on hit 11, melee attack speed 9.8%, your damage -10.2%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -6203,14 +6264,14 @@
    "name": "Scorching Aegis",
    "slot": "Off-hand",
    "level": 16,
-   "stats": "Health 23, armour 25, deal aoe fire damage on block 48",
-   "stats20": "Health 29, armour 31, deal aoe fire damage on block 59",
+   "stats": "Health 23, armour 25, blocking deals 48 fire damage around you",
+   "stats20": "Health 29, armour 31, blocking deals 59 fire damage around you",
    "source": "Igneous; a hand-built scene in the Desert",
    "set": "Magma Horn Armor, Magma Torso Armor, Magma Shin Armor, Scorching Aegis",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 29, armour 25, deal aoe fire damage on block 48",
-     "stats20": "Health 37, armour 31, deal aoe fire damage on block 59"
+     "stats": "Health 29, armour 25, blocking deals 48 fire damage around you",
+     "stats20": "Health 37, armour 31, blocking deals 59 fire damage around you"
     }
    },
    "firstSeen": "30-frontier"
@@ -6280,14 +6341,14 @@
    "name": "Scuba Fins",
    "slot": "Legs",
    "level": 4,
-   "stats": "Health 12, armour 7, increased chance to get fish 8",
-   "stats20": "Health 58, armour 30, increased chance to get fish 23",
+   "stats": "Health 12, armour 7, increased chance to get fish 8%",
+   "stats20": "Health 58, armour 30, increased chance to get fish 23%",
    "source": "Cave fishing",
    "set": "Diving Helm, Kelp Mantle, Scuba Fins, Neptune Necklace, Goldfish Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 13, armour 7, increased chance to get fish 8",
-     "stats20": "Health 72, armour 30, increased chance to get fish 23"
+     "stats": "Health 13, armour 7, increased chance to get fish 8%",
+     "stats20": "Health 72, armour 30, increased chance to get fish 23%"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -6317,14 +6378,14 @@
    "name": "Sentry Helm",
    "slot": "Helm",
    "level": 14,
-   "stats": "Health 36, armour 19, reduced damage from bosses 7",
-   "stats20": "Health 51, armour 27, reduced damage from bosses 9",
+   "stats": "Health 36, armour 19, reduced damage from bosses 7%",
+   "stats20": "Health 51, armour 27, reduced damage from bosses 9%",
    "source": "Metropolis chests; Core Sentry",
    "set": "Sentry Helm, Stone Chestplate, Stone Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 44, armour 19, reduced damage from bosses 7, all damage 10.5%",
-     "stats20": "Health 64, armour 27, reduced damage from bosses 9, all damage 14.7%"
+     "stats": "Health 44, armour 19, reduced damage from bosses 7%, all damage 10.5%",
+     "stats20": "Health 64, armour 27, reduced damage from bosses 9%, all damage 14.7%"
     }
    },
    "firstSeen": "24-desert"
@@ -6334,13 +6395,13 @@
    "name": "Sentry Shield",
    "slot": "Off-hand",
    "level": 13,
-   "stats": "Health 19, armour 22, chance to shoot shock wave on block 30",
-   "stats20": "Health 29, armour 34, chance to shoot shock wave on block 44",
+   "stats": "Health 19, armour 22, 30% chance of a shock wave on a block",
+   "stats20": "Health 29, armour 34, 44% chance of a shock wave on a block",
    "source": "A hand-built scene in the Sunken Sea; Metropolis chests; Core Sentry",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 23, armour 22, chance to shoot shock wave on block 30",
-     "stats20": "Health 36, armour 34, chance to shoot shock wave on block 44"
+     "stats": "Health 23, armour 22, 30% chance of a shock wave on a block",
+     "stats20": "Health 36, armour 34, 44% chance of a shock wave on a block"
     }
    },
    "firstSeen": "24-desert"
@@ -6438,13 +6499,13 @@
    "name": "Shaman Skull",
    "slot": "Helm",
    "level": 9,
-   "stats": "Health 23, armour 10, apply burning 11, chance to consume burning 6",
-   "stats20": "Health 52, armour 23, apply burning 21, chance to consume burning 13",
+   "stats": "Health 23, armour 10, burns for 11, chance to consume burning 6%",
+   "stats20": "Health 52, armour 23, burns for 21, chance to consume burning 13%",
    "source": "Malugaz; Caveling shaman",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 28, armour 10, apply burning 11, chance to consume burning 6",
-     "stats20": "Health 65, armour 23, apply burning 21, chance to consume burning 13"
+     "stats": "Health 28, armour 10, burns for 11, chance to consume burning 6%",
+     "stats20": "Health 65, armour 23, burns for 21, chance to consume burning 13%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -6472,7 +6533,7 @@
    "level": 15,
    "stats": "59 health, 22 armour, 13% speed, 8% dodge, 5% physical melee damage",
    "source": "Alviols, always",
-   "firstSeen": "30-frontier",
+   "firstSeen": "15-alviols",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -6480,13 +6541,13 @@
    "name": "Shrooman Cap",
    "slot": "Helm",
    "level": 3,
-   "stats": "Health 7, armour 5, health a second 0.1, gain more food from plants 2",
-   "stats20": "Health 45, armour 27, health a second 0.9, gain more food from plants 14",
+   "stats": "Health 7, armour 5, health a second 0.1, plants fill you more",
+   "stats20": "Health 45, armour 27, health a second 0.9, plants fill you more",
    "source": "Shrooman brute; Shrooman",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 8, armour 5, health a second 0.1, gain more food from plants 2",
-     "stats20": "Health 57, armour 27, health a second 0.9, gain more food from plants 14"
+     "stats": "Health 8, armour 5, health a second 0.1, plants fill you more",
+     "stats20": "Health 57, armour 27, health a second 0.9, plants fill you more"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -6512,14 +6573,14 @@
    "name": "Singed Necklace",
    "slot": "Necklace",
    "level": 5,
-   "stats": "Increased explosives damage 5, armor percentage increase 12.5%",
-   "stats20": "Increased explosives damage 18, armor percentage increase 48.7%",
+   "stats": "Explosive damage 5%, armour 12.5%",
+   "stats20": "Explosive damage 18%, armour 48.7%",
    "source": "Clay pots; hive chests; locked copper chests",
    "set": "Singed Ring, Singed Necklace",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 5, armor percentage increase 11.7%",
-     "stats20": "Increased explosives damage 20, armor percentage increase 21.2%"
+     "stats": "Explosive damage 5%, armour 11.7%",
+     "stats20": "Explosive damage 20%, armour 21.2%"
     }
    },
    "firstSeen": "05-forgotten-ruins"
@@ -6529,14 +6590,14 @@
    "name": "Singed Ring",
    "slot": "Ring",
    "level": 5,
-   "stats": "Increased explosives damage 5, armor percentage increase 12%",
-   "stats20": "Increased explosives damage 19, armor percentage increase 46.5%",
+   "stats": "Explosive damage 5%, armour 12%",
+   "stats20": "Explosive damage 19%, armour 46.5%",
    "source": "Clay pots; hive chests; locked copper chests",
    "set": "Singed Ring, Singed Necklace",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased explosives damage 5, armor percentage increase 11.1%",
-     "stats20": "Increased explosives damage 20, armor percentage increase 20.2%"
+     "stats": "Explosive damage 5%, armour 11.1%",
+     "stats20": "Explosive damage 20%, armour 20.2%"
     }
    },
    "firstSeen": "05-forgotten-ruins"
@@ -6664,13 +6725,13 @@
    "name": "Slime Sword",
    "slot": "Melee weapon",
    "level": 6,
-   "stats": "99 damage, apply movement speed reduction -41.1%",
-   "stats20": "298 damage, apply movement speed reduction -92.4%",
+   "stats": "99 damage, slows enemies 41.1%",
+   "stats20": "298 damage, slows enemies 92.4%",
    "craft": "Glurch's statue: 10 Copper Bar, 15 Slime",
    "variants": {
     "mod:minibalance": {
-     "stats": "102 damage, apply movement speed reduction -41.1%",
-     "stats20": "307 damage, apply movement speed reduction -75%"
+     "stats": "102 damage, slows enemies 41.1%",
+     "stats20": "307 damage, slows enemies 75%"
     }
    },
    "firstSeen": "05-forgotten-ruins"
@@ -6690,20 +6751,20 @@
      "stats20": "214 damage"
     }
    },
-   "firstSeen": "05-forgotten-ruins"
+   "firstSeen": "03-clay-caves"
   },
   {
    "id": "slippery-slime-sword",
    "name": "Slippery Slime Sword",
    "slot": "Melee weapon",
    "level": 13,
-   "stats": "230 damage, crit chance 6%, chance on hit to apply slippery movement 37",
-   "stats20": "345 damage, crit chance 8%, chance on hit to apply slippery movement 52",
+   "stats": "230 damage, crit chance 6%, chance on hit to apply slippery movement 37%",
+   "stats20": "345 damage, crit chance 8%, chance on hit to apply slippery movement 52%",
    "source": "Morpha",
    "variants": {
     "mod:minibalance": {
-     "stats": "237 damage, crit chance 7%, chance on hit to apply slippery movement 37",
-     "stats20": "356 damage, crit chance 10%, chance on hit to apply slippery movement 52"
+     "stats": "237 damage, crit chance 7%, chance on hit to apply slippery movement 37%",
+     "stats20": "356 damage, crit chance 10%, chance on hit to apply slippery movement 52%"
     }
    },
    "firstSeen": "24-desert"
@@ -6729,8 +6790,8 @@
    "name": "Small Lantern",
    "slot": "Lantern",
    "level": 2,
-   "stats": "Orange glow 3",
-   "stats20": "Orange glow 8",
+   "stats": "Orange light",
+   "stats20": "Orange light",
    "craft": "Copper Workbench: 3 Copper Bar, 3 Slime",
    "source": "A hand-built scene in the Undergrounds; a hand-built scene in Breaker's Reach; a hand-built scene in the Sunken Sea",
    "firstSeen": "01-first-copper"
@@ -6740,8 +6801,8 @@
    "name": "Smithing Glove",
    "slot": "Off-hand",
    "level": 15,
-   "stats": "Armour 11, damage increase against burning 19",
-   "stats20": "Armour 14, damage increase against burning 24",
+   "stats": "Armour 11, damage against burning enemies +19%",
+   "stats20": "Armour 14, damage against burning enemies +24%",
    "source": "Molten Quarry chests",
    "firstSeen": "30-frontier"
   },
@@ -6750,8 +6811,8 @@
    "name": "Smoke Pearl Necklace",
    "slot": "Necklace",
    "level": 11,
-   "stats": "Increased explosives damage 20",
-   "stats20": "Increased explosives damage 36",
+   "stats": "Explosive damage 20%",
+   "stats20": "Explosive damage 36%",
    "source": "Large jellyfish crates and pots; jellyfish crates and pots; locked octarine chests",
    "firstSeen": "20-sunken-sea"
   },
@@ -6776,13 +6837,13 @@
    "name": "Snowball",
    "slot": "Ranged or magic weapon",
    "level": 4,
-   "stats": "49 damage, chance on range shot to stun 25",
-   "stats20": "205 damage, chance on range shot to stun 25",
+   "stats": "49 damage, 25% stun chance on shots",
+   "stats20": "205 damage, 25% stun chance on shots",
    "source": "Christmas season drops",
    "variants": {
     "mod:minibalance": {
-     "stats": "51 damage, chance on range shot to stun 25",
-     "stats20": "214 damage, chance on range shot to stun 25"
+     "stats": "51 damage, 25% stun chance on shots",
+     "stats20": "214 damage, 25% stun chance on shots"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -7021,13 +7082,13 @@
    "name": "Soul Lantern",
    "slot": "Lantern",
    "level": 12,
-   "stats": "Blue glow 6, minion attack speed 32.1%",
-   "stats20": "Blue glow 8, minion attack speed 53.5%",
+   "stats": "Blue light, minion attack speed 32.1%",
+   "stats20": "Blue light, minion attack speed 53.5%",
    "source": "Ra-Akar",
    "variants": {
     "mod:minibalance": {
-     "stats": "Blue glow 6, minion damage 8.6%, minion attack speed 19.8%",
-     "stats20": "Blue glow 8, minion damage 13.7%, minion attack speed 32.9%"
+     "stats": "Blue light, minion damage 8.6%, minion attack speed 19.8%",
+     "stats20": "Blue light, minion damage 13.7%, minion attack speed 32.9%"
     }
    },
    "firstSeen": "20-sunken-sea"
@@ -7046,15 +7107,31 @@
      "stats20": "Minions 1, minion crit chance 12%"
     }
    },
-   "firstSeen": "38-passage"
+   "firstSeen": "37-minions"
+  },
+  {
+   "id": "soul-seeker",
+   "name": "Soul Seeker",
+   "slot": "Pickaxe",
+   "level": 16,
+   "stats": "153 damage, mining damage 769, mining speed 9.7%, blue light, mines an area",
+   "stats20": "189 damage, mining damage 1150, mining speed 11.6%, blue light, mines an area",
+   "craft": "Assembled from 1 Ancient Pickaxe, 400 Gold Bar, 600 Scarlet Bar, 600 Octarine Bar, 600 Galaxite Bar, 100 Ancient Gemstone",
+   "variants": {
+    "mod:minibalance": {
+     "stats": "158 damage, mining damage 846, mining speed 13.4%, blue light, mines an area",
+     "stats20": "195 damage, mining damage 1265, mining speed 16%, blue light, mines an area"
+    }
+   },
+   "firstSeen": "28-desert-secrets"
   },
   {
    "id": "spicy-lure",
    "name": "Spicy Lure",
    "slot": "Off-hand",
    "level": 4,
-   "stats": "Fish bites faster 9",
-   "stats20": "Fish bites faster 26",
+   "stats": "Fish bites faster 9%",
+   "stats20": "Fish bites faster 26%",
    "craft": "Fishing Workbench: 1 Bomb Pepper, 1 Blackbug",
    "source": "A hand-built scene in the Sunken Sea",
    "firstSeen": "03-clay-caves"
@@ -7064,8 +7141,8 @@
    "name": "Spine Ring",
    "slot": "Ring",
    "level": 13,
-   "stats": "Increased damage against bosses 28",
-   "stats20": "Increased damage against bosses 43",
+   "stats": "Increased damage against bosses 28%",
+   "stats20": "Increased damage against bosses 43%",
    "source": "A hand-built scene in the Sunken Sea",
    "firstSeen": "24-desert"
   },
@@ -7122,8 +7199,8 @@
    "name": "Sticky Lure",
    "slot": "Off-hand",
    "level": 4,
-   "stats": "Chance to get double fish 11",
-   "stats20": "Chance to get double fish 30",
+   "stats": "Double fish chance 11%",
+   "stats20": "Double fish chance 30%",
    "craft": "Fishing Workbench: 1 Mushroom, 1 Larvlet",
    "source": "A hand-built scene in the Sunken Sea",
    "firstSeen": "03-clay-caves"
@@ -7133,13 +7210,13 @@
    "name": "Sticky Stick",
    "slot": "Ranged or magic weapon",
    "level": 4,
-   "stats": "103 damage, apply slowed by slime -32.1%",
-   "stats20": "434 damage, apply slowed by slime -64.3%",
+   "stats": "103 damage, slows enemies 32.1%",
+   "stats20": "434 damage, slows enemies 64.3%",
    "source": "Glurch; a hand-built scene in the Undergrounds; large slime crates and pots",
    "variants": {
     "mod:minibalance": {
-     "stats": "115 damage, apply slowed by slime -32.1%",
-     "stats20": "484 damage, apply slowed by slime -64.3%"
+     "stats": "115 damage, slows enemies 32.1%",
+     "stats20": "484 damage, slows enemies 64.3%"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -7149,14 +7226,14 @@
    "name": "Stone Chestplate",
    "slot": "Chest",
    "level": 7,
-   "stats": "Health 25, armour 12, reduced damage from bosses 5",
-   "stats20": "Health 72, armour 31, reduced damage from bosses 10",
+   "stats": "Health 25, armour 12, reduced damage from bosses 5%",
+   "stats20": "Health 72, armour 31, reduced damage from bosses 10%",
    "source": "Locked iron chests; Caveling brute",
    "set": "Sentry Helm, Stone Chestplate, Stone Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 30, armour 12, reduced damage from bosses 5",
-     "stats20": "Health 90, armour 31, reduced damage from bosses 10"
+     "stats": "Health 30, armour 12, reduced damage from bosses 5%",
+     "stats20": "Health 90, armour 31, reduced damage from bosses 10%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -7192,14 +7269,14 @@
    "name": "Stone Pants",
    "slot": "Legs",
    "level": 7,
-   "stats": "Health 21, armour 16, reduced damage from bosses 5",
-   "stats20": "Health 61, armour 40, reduced damage from bosses 9",
+   "stats": "Health 21, armour 16, reduced damage from bosses 5%",
+   "stats20": "Health 61, armour 40, reduced damage from bosses 9%",
    "source": "Locked iron chests; Caveling brute",
    "set": "Sentry Helm, Stone Chestplate, Stone Pants",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 25, armour 16, reduced damage from bosses 5",
-     "stats20": "Health 76, armour 40, reduced damage from bosses 9"
+     "stats": "Health 25, armour 16, reduced damage from bosses 5%",
+     "stats20": "Health 76, armour 40, reduced damage from bosses 9%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -7209,8 +7286,8 @@
    "name": "Stormbringer",
    "slot": "Beam weapon",
    "level": 19,
-   "stats": "93 damage, mining damage 1000, movement speed boost after mining 15, lightning gun chain lightning 1",
-   "stats20": "97 damage, mining damage 1097, movement speed boost after mining 15, lightning gun chain lightning 1",
+   "stats": "93 damage, mining damage 1000, speed boost after mining 15%, lightning jumps between enemies",
+   "stats20": "97 damage, mining damage 1097, speed boost after mining 15%, lightning jumps between enemies",
    "craft": "Rift Statue: 100 Pandorium Bar, 100 Solarite Bar, 50 Cytoplasm, 1 Obliteration Ray",
    "firstSeen": "38-passage"
   },
@@ -7219,14 +7296,14 @@
    "name": "Sulfossil Boots",
    "slot": "Legs",
    "level": 18,
-   "stats": "Health 54, armour 31, increased explosives radius percentage 25",
-   "stats20": "Health 60, armour 34, increased explosives radius percentage 27",
+   "stats": "Health 54, armour 31, explosion size 25%",
+   "stats20": "Health 60, armour 34, explosion size 27%",
    "source": "Urschleim",
    "set": "Sulfossil Helmet, Sulfossil Cuirass, Sulfossil Boots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 67, armour 31, increased explosives radius percentage 25",
-     "stats20": "Health 75, armour 34, increased explosives radius percentage 27"
+     "stats": "Health 67, armour 31, explosion size 25%",
+     "stats20": "Health 75, armour 34, explosion size 27%"
     }
    },
    "firstSeen": "38-passage"
@@ -7236,14 +7313,14 @@
    "name": "Sulfossil Cuirass",
    "slot": "Chest",
    "level": 18,
-   "stats": "Health 57, armour 31, increased explosives damage 18",
-   "stats20": "Health 63, armour 34, increased explosives damage 20",
+   "stats": "Health 57, armour 31, explosive damage 18%",
+   "stats20": "Health 63, armour 34, explosive damage 20%",
    "source": "Urschleim",
    "set": "Sulfossil Helmet, Sulfossil Cuirass, Sulfossil Boots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 71, armour 31, increased explosives damage 18",
-     "stats20": "Health 79, armour 34, increased explosives damage 20"
+     "stats": "Health 71, armour 31, explosive damage 18%",
+     "stats20": "Health 79, armour 34, explosive damage 20%"
     }
    },
    "firstSeen": "38-passage"
@@ -7253,14 +7330,14 @@
    "name": "Sulfossil Helmet",
    "slot": "Helm",
    "level": 18,
-   "stats": "Health 42, armour 22, increased explosives damage 13",
-   "stats20": "Health 46, armour 25, increased explosives damage 14",
+   "stats": "Health 42, armour 22, explosive damage 13%",
+   "stats20": "Health 46, armour 25, explosive damage 14%",
    "source": "Urschleim",
    "set": "Sulfossil Helmet, Sulfossil Cuirass, Sulfossil Boots",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 52, armour 22, increased explosives damage 13",
-     "stats20": "Health 58, armour 25, increased explosives damage 14"
+     "stats": "Health 52, armour 22, explosive damage 13%",
+     "stats20": "Health 58, armour 25, explosive damage 14%"
     }
    },
    "firstSeen": "38-passage"
@@ -7296,8 +7373,8 @@
    "name": "Sweet Lure",
    "slot": "Off-hand",
    "level": 4,
-   "stats": "Increased chance to get fish 10",
-   "stats20": "Increased chance to get fish 27",
+   "stats": "Increased chance to get fish 10%",
+   "stats20": "Increased chance to get fish 27%",
    "craft": "Fishing Workbench: 1 Heart Berry, 1 Earthworm",
    "source": "A hand-built scene in the Sunken Sea",
    "firstSeen": "03-clay-caves"
@@ -7580,6 +7657,79 @@
    "firstSeen": "05-forgotten-ruins"
   },
   {
+   "id": "titan-breath",
+   "name": "Titan Breath",
+   "slot": "Beam weapon",
+   "level": 18,
+   "stats": "48 damage, mining damage 421, crit chance 11%, damage and mana cost rise 10% a second while you hit",
+   "stats20": "53 damage, mining damage 510, crit chance 12%, damage and mana cost rise 10% a second while you hit",
+   "craft": "Assembled from 1 Coiled Branch, 1 Magma Rod, 1 Frozen Orb",
+   "firstSeen": "34-pyrdra"
+  },
+  {
+   "id": "tome-of-ashes",
+   "name": "Tome of Ashes",
+   "slot": "Summoning tome",
+   "level": 7,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Malugaz; locked iron chests; Caveling shaman; large Ruins crates; caveling pots",
+   "firstSeen": "06-labyrinths"
+  },
+  {
+   "id": "tome-of-breach",
+   "name": "Tome of Breach",
+   "slot": "Summoning tome",
+   "level": 5,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Ghorm; a hand-built scene in the Clay Caves; hive growths; Big Larva",
+   "firstSeen": "05-forgotten-ruins"
+  },
+  {
+   "id": "tome-of-decay",
+   "name": "Tome of Decay",
+   "slot": "Summoning tome",
+   "level": 17,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Locked solarite chests; a hand-built scene in the Shimmering Frontier; Druidra; Crydra; Pyrdra",
+   "firstSeen": "38-passage"
+  },
+  {
+   "id": "tome-of-sprouts",
+   "name": "Tome of Sprouts",
+   "slot": "Summoning tome",
+   "level": 10,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Locked scarlet chests; Azeos; chests in the Wilderness; large wooden nature crates and pots; snare plant",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "tome-of-the-dark",
+   "name": "Tome of the Dark",
+   "slot": "Summoning tome",
+   "level": 2,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Wingling; locked copper chests; wooden crates; large wooden crates; ordinary chests",
+   "firstSeen": "01-first-copper"
+  },
+  {
+   "id": "tome-of-the-dead",
+   "name": "Tome of the Dead",
+   "slot": "Summoning tome",
+   "level": 10,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Mold chests; large mold crates and pots; chests in the Wilderness; mold tentacle; infected Caveling",
+   "firstSeen": "12-wilderness"
+  },
+  {
+   "id": "tome-of-the-deep",
+   "name": "Tome of the Deep",
+   "slot": "Summoning tome",
+   "level": 12,
+   "stats": "Calls minions. Upgrading it lowers the mana each minion reserves",
+   "source": "Sunken Sea dig spots; large jellyfish crates and pots; Sunken Sea chests; locked octarine chests",
+   "firstSeen": "20-sunken-sea"
+  },
+  {
    "id": "toothed-ring",
    "name": "Toothed Ring",
    "slot": "Ring",
@@ -7600,8 +7750,8 @@
    "name": "Topaz Ring",
    "slot": "Ring",
    "level": 11,
-   "stats": "Mining percentage increase 23",
-   "stats20": "Mining percentage increase 41",
+   "stats": "Mining damage +23%",
+   "stats20": "Mining damage +41%",
    "source": "Locked octarine chests; Sunken Sea chests; Bubble Crab",
    "firstSeen": "20-sunken-sea"
   },
@@ -7638,12 +7788,28 @@
    "firstSeen": "12-wilderness"
   },
   {
+   "id": "tower-shell-necklace",
+   "name": "Tower Shell Necklace",
+   "slot": "Necklace",
+   "level": 17,
+   "stats": "Mining damage 188",
+   "stats20": "Mining damage 253",
+   "source": "The giant shell in the Shimmering Frontier",
+   "variants": {
+    "mod:minibalance": {
+     "stats": "Mining damage 226",
+     "stats20": "Mining damage 303"
+    }
+   },
+   "firstSeen": "38-passage"
+  },
+  {
    "id": "toxic-defender",
    "name": "Toxic Defender",
    "slot": "Off-hand",
    "level": 10,
-   "stats": "Armour 17, chance to apply poison on block 24",
-   "stats20": "Armour 33, chance to apply poison on block 43",
+   "stats": "Armour 17, 24% chance to poison on a block",
+   "stats20": "Armour 33, 43% chance to poison on a block",
    "source": "Ivy; mold chests",
    "firstSeen": "12-wilderness"
   },
@@ -7652,13 +7818,13 @@
    "name": "Trenchcoat",
    "slot": "Chest",
    "level": 7,
-   "stats": "Health 24, dodge 4%, increased pick up radius 40",
-   "stats20": "Health 69, dodge 8%, increased pick up radius 87",
+   "stats": "Health 24, dodge 4%, increased pick up radius 40%",
+   "stats20": "Health 69, dodge 8%, increased pick up radius 87%",
    "source": "Ruins fishing; Wilderness fishing",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 29, dodge 4%, increased pick up radius 40",
-     "stats20": "Health 86, dodge 8%, increased pick up radius 87"
+     "stats": "Health 29, dodge 4%, increased pick up radius 40%",
+     "stats20": "Health 86, dodge 8%, increased pick up radius 87%"
     }
    },
    "firstSeen": "06-labyrinths"
@@ -7668,13 +7834,13 @@
    "name": "Trinity Heart",
    "slot": "Off-hand",
    "level": 17,
-   "stats": "Increased max health percentage 6, armour 20, heal over time percentage 2%, armour at low health 20%",
-   "stats20": "Increased max health percentage 6, armour 24, heal over time percentage 2.3%, armour at low health 23.6%",
+   "stats": "Max health +6%, armour 20, heal over time percentage 2%, armour at low health 20%",
+   "stats20": "Max health +6%, armour 24, heal over time percentage 2.3%, armour at low health 23.6%",
    "source": "Core Commander",
    "variants": {
     "mod:minibalance": {
-     "stats": "Increased max health percentage 6, armour 20, heal over time percentage 1.5%, armour at low health 20%",
-     "stats20": "Increased max health percentage 6, armour 24, heal over time percentage 1.7%, armour at low health 23.6%"
+     "stats": "Max health +6%, armour 20, heal over time percentage 1.5%, armour at low health 20%",
+     "stats20": "Max health +6%, armour 24, heal over time percentage 1.7%, armour at low health 23.6%"
     }
    },
    "firstSeen": "38-passage"
@@ -7684,8 +7850,8 @@
    "name": "Turtle Shell",
    "slot": "Off-hand",
    "level": 13,
-   "stats": "Armour 32, reduced damage from bosses 7",
-   "stats20": "Armour 50, reduced damage from bosses 9",
+   "stats": "Armour 32, reduced damage from bosses 7%",
+   "stats20": "Armour 50, reduced damage from bosses 9%",
    "source": "Sunken Sea dig spots",
    "firstSeen": "24-desert"
   },
@@ -7694,8 +7860,8 @@
    "name": "Valentine Necklace",
    "slot": "Necklace",
    "level": 5,
-   "stats": "Increased health regen effectiveness 7",
-   "stats20": "Increased health regen effectiveness 27",
+   "stats": "Health regeneration +7%",
+   "stats20": "Health regeneration +27%",
    "source": "Valentine's gifts",
    "set": "Cupid Tunic, Valentine Ring, Valentine Necklace",
    "firstSeen": "05-forgotten-ruins"
@@ -7716,12 +7882,12 @@
    "name": "Veil Crux",
    "slot": "Ranged or magic weapon",
    "level": 19,
-   "stats": "156 damage, increase count curse legendary explosion on hit 1, apply take more damage from minions 40",
-   "stats20": "164 damage, increase count curse legendary explosion on hit 1, apply take more damage from minions 40",
+   "stats": "156 damage, cursed target explodes after enough hits, curse: minions hit the target 40% harder",
+   "stats20": "164 damage, cursed target explodes after enough hits, curse: minions hit the target 40% harder",
    "variants": {
     "mod:minibalance": {
-     "stats": "168 damage, increase count curse legendary explosion on hit 1, apply take more damage from minions 40",
-     "stats20": "176 damage, increase count curse legendary explosion on hit 1, apply take more damage from minions 40"
+     "stats": "168 damage, cursed target explodes after enough hits, curse: minions hit the target 40% harder",
+     "stats20": "176 damage, cursed target explodes after enough hits, curse: minions hit the target 40% harder"
     }
    },
    "firstSeen": "38-passage"
@@ -7731,8 +7897,8 @@
    "name": "Vicious Ring",
    "slot": "Ring",
    "level": 11,
-   "stats": "Minion damage 16.7%, explosion reduce mana cost by percentage 15",
-   "stats20": "Minion damage 28.9%, explosion reduce mana cost by percentage 26",
+   "stats": "Minion damage 16.7%, explosions cut mana cost by 15%",
+   "stats20": "Minion damage 28.9%, explosions cut mana cost by 26%",
    "source": "Infected Caveling; large mold crates and pots; mold tentacle; mold crates and pots",
    "firstSeen": "20-sunken-sea"
   },
@@ -7779,8 +7945,8 @@
    "set": "Void-Fused Helmet, Void-Fused Chestpiece, Void-Fused Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 75, armour 33, melee damage 23.3%, void glow 4",
-     "stats20": "Health 84, armour 37, melee damage 25.7%, void glow 4"
+     "stats": "Health 75, armour 33, melee damage 23.3%, void light",
+     "stats20": "Health 84, armour 37, melee damage 25.7%, void light"
     }
    },
    "firstSeen": "38-passage"
@@ -7824,13 +7990,13 @@
    "name": "Volcano Mortar",
    "slot": "Ranged or magic weapon",
    "level": 16,
-   "stats": "24 damage, apply burning 56",
-   "stats20": "29 damage, apply burning 68",
+   "stats": "24 damage, burns for 56",
+   "stats20": "29 damage, burns for 68",
    "source": "A hand-built scene in the Desert",
    "variants": {
     "mod:minibalance": {
-     "stats": "25 damage, apply burning 56",
-     "stats20": "31 damage, apply burning 68"
+     "stats": "25 damage, burns for 56",
+     "stats20": "31 damage, burns for 68"
     }
    },
    "firstSeen": "30-frontier"
@@ -7842,7 +8008,7 @@
    "level": 11,
    "stats": "1-600 magic, 14 mana, 2.1/s. Crits return 10 mana; 15% chance to slow; kills drop snowballs",
    "source": "Frozen Prince",
-   "firstSeen": "20-sunken-sea",
+   "firstSeen": "17-frozen-prince",
    "when": "mod:cakes-prehistoric"
   },
   {
@@ -7955,14 +8121,14 @@
    "name": "Welder Chestplate",
    "slot": "Chest",
    "level": 19,
-   "stats": "Health 58, armour 36, damage increase against burning 9, crit chance 6%",
-   "stats20": "Health 62, armour 37, damage increase against burning 10, crit chance 6%",
+   "stats": "Health 58, armour 36, damage against burning enemies +9%, crit chance 6%",
+   "stats20": "Health 62, armour 37, damage against burning enemies +10%, crit chance 6%",
    "source": "S.A.H.A.B.A.R.",
    "set": "Welder Helmet, Welder Chestplate, Welder Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 73, armour 36, damage increase against burning 9, crit chance 6%",
-     "stats20": "Health 77, armour 37, damage increase against burning 10, crit chance 6%"
+     "stats": "Health 73, armour 36, damage against burning enemies +9%, crit chance 6%",
+     "stats20": "Health 77, armour 37, damage against burning enemies +10%, crit chance 6%"
     }
    },
    "firstSeen": "38-passage"
@@ -7972,14 +8138,14 @@
    "name": "Welder Helmet",
    "slot": "Helm",
    "level": 19,
-   "stats": "Health 48, armour 26, damage increase against burning 6, attack speed 6.2%",
-   "stats20": "Health 51, armour 27, damage increase against burning 7, attack speed 6.5%",
+   "stats": "Health 48, armour 26, damage against burning enemies +6%, attack speed 6.2%",
+   "stats20": "Health 51, armour 27, damage against burning enemies +7%, attack speed 6.5%",
    "source": "S.A.H.A.B.A.R.",
    "set": "Welder Helmet, Welder Chestplate, Welder Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 60, armour 26, damage increase against burning 6, attack speed 6.2%",
-     "stats20": "Health 63, armour 27, damage increase against burning 7, attack speed 6.5%"
+     "stats": "Health 60, armour 26, damage against burning enemies +6%, attack speed 6.2%",
+     "stats20": "Health 63, armour 27, damage against burning enemies +7%, attack speed 6.5%"
     }
    },
    "firstSeen": "38-passage"
@@ -7989,14 +8155,14 @@
    "name": "Welder Leggings",
    "slot": "Legs",
    "level": 19,
-   "stats": "Health 60, armour 31, damage increase against burning 8, crit damage increase against burning 12",
-   "stats20": "Health 64, armour 32, damage increase against burning 8, crit damage increase against burning 13",
+   "stats": "Health 60, armour 31, damage against burning enemies +8%, crit damage against burning enemies +12%",
+   "stats20": "Health 64, armour 32, damage against burning enemies +8%, crit damage against burning enemies +13%",
    "source": "S.A.H.A.B.A.R.",
    "set": "Welder Helmet, Welder Chestplate, Welder Leggings",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 75, armour 31, damage increase against burning 8, crit damage increase against burning 12",
-     "stats20": "Health 80, armour 32, damage increase against burning 8, crit damage increase against burning 13"
+     "stats": "Health 75, armour 31, damage against burning enemies +8%, crit damage against burning enemies +12%",
+     "stats20": "Health 80, armour 32, damage against burning enemies +8%, crit damage against burning enemies +13%"
     }
    },
    "firstSeen": "38-passage"
@@ -8033,14 +8199,14 @@
    "name": "Wildwarden Mask",
    "slot": "Helm",
    "level": 10,
-   "stats": "Health 25, armour 14, apply pet attack speed increase 19.3%",
-   "stats20": "Health 49, armour 27, apply pet attack speed increase 38.7%",
+   "stats": "Health 25, armour 14, pet attack speed 19.3%",
+   "stats20": "Health 49, armour 27, pet attack speed 38.7%",
    "source": "Locked scarlet chests; a hand-built scene in the Sunken Sea; chests in the Wilderness; thorn wood root",
    "set": "Wildwarden Mask, Wildwarden Pauldrons, Wildwarden Pants, Wildwarden Necklace, Wildwarden Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 30, armour 14, apply pet attack speed increase 17.2%, attack speed 2.3%",
-     "stats20": "Health 62, armour 27, apply pet attack speed increase 34.4%, attack speed 4.2%"
+     "stats": "Health 30, armour 14, pet attack speed 17.2%, attack speed 2.3%",
+     "stats20": "Health 62, armour 27, pet attack speed 34.4%, attack speed 4.2%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -8050,14 +8216,14 @@
    "name": "Wildwarden Necklace",
    "slot": "Necklace",
    "level": 10,
-   "stats": "Armour 5, crit chance 3%, apply pet crit chance increase 4",
-   "stats20": "Armour 10, crit chance 5%, apply pet crit chance increase 6",
+   "stats": "Armour 5, crit chance 3%, pet crit chance 4%",
+   "stats20": "Armour 10, crit chance 5%, pet crit chance 6%",
    "source": "Clay pots; hive chests; acid fishing",
    "set": "Wildwarden Mask, Wildwarden Pauldrons, Wildwarden Pants, Wildwarden Necklace, Wildwarden Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Armour 6, crit chance 5%, apply pet crit chance increase 6",
-     "stats20": "Armour 13, crit chance 8%, apply pet crit chance increase 10"
+     "stats": "Armour 6, crit chance 5%, pet crit chance 6%",
+     "stats20": "Armour 13, crit chance 8%, pet crit chance 10%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -8067,14 +8233,14 @@
    "name": "Wildwarden Pants",
    "slot": "Legs",
    "level": 10,
-   "stats": "Health 31, armour 15, apply pet crit damage increase 19",
-   "stats20": "Health 62, armour 30, apply pet crit damage increase 33",
+   "stats": "Health 31, armour 15, pet crit damage 19%",
+   "stats20": "Health 62, armour 30, pet crit damage 33%",
    "source": "Sunken Sea dig spots; a hand-built scene in the Sunken Sea; Sunken Sea fishing; coral wood root",
    "set": "Wildwarden Mask, Wildwarden Pauldrons, Wildwarden Pants, Wildwarden Necklace, Wildwarden Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 38, armour 15, apply pet crit damage increase 19, crit damage 6%",
-     "stats20": "Health 78, armour 30, apply pet crit damage increase 33, crit damage 10%"
+     "stats": "Health 38, armour 15, pet crit damage 19%, crit damage 6%",
+     "stats20": "Health 78, armour 30, pet crit damage 33%, crit damage 10%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -8084,14 +8250,14 @@
    "name": "Wildwarden Pauldrons",
    "slot": "Chest",
    "level": 10,
-   "stats": "Health 33, armour 18, apply pet damage increase 5.1%",
-   "stats20": "Health 65, armour 34, apply pet damage increase 10.2%",
+   "stats": "Health 33, armour 18, pet damage 5.1%",
+   "stats20": "Health 65, armour 34, pet damage 10.2%",
    "source": "A hand-built scene in the Sunken Sea; Azeos; ordinary chests; wood root",
    "set": "Wildwarden Mask, Wildwarden Pauldrons, Wildwarden Pants, Wildwarden Necklace, Wildwarden Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 39, armour 18, apply pet damage increase 5.6%, all damage 3.2%",
-     "stats20": "Health 82, armour 34, apply pet damage increase 11.3%, all damage 6%"
+     "stats": "Health 39, armour 18, pet damage 5.6%, all damage 3.2%",
+     "stats20": "Health 82, armour 34, pet damage 11.3%, all damage 6%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -8101,14 +8267,14 @@
    "name": "Wildwarden Ring",
    "slot": "Ring",
    "level": 10,
-   "stats": "All damage 8.4%, apply pet damage increase 5.3%",
-   "stats20": "All damage 15.8%, apply pet damage increase 10.7%",
+   "stats": "All damage 8.4%, pet damage 5.3%",
+   "stats20": "All damage 15.8%, pet damage 10.7%",
    "source": "Locked iron chests",
    "set": "Wildwarden Mask, Wildwarden Pauldrons, Wildwarden Pants, Wildwarden Necklace, Wildwarden Ring",
    "variants": {
     "mod:minibalance": {
-     "stats": "All damage 11.1%, apply pet damage increase 5.9%",
-     "stats20": "All damage 20.8%, apply pet damage increase 11.8%"
+     "stats": "All damage 11.1%, pet damage 5.9%",
+     "stats20": "All damage 20.8%, pet damage 11.8%"
     }
    },
    "firstSeen": "12-wilderness"
@@ -8118,14 +8284,14 @@
    "name": "Witch Doctor Hat",
    "slot": "Helm",
    "level": 3,
-   "stats": "Health 7, armour 2, minions 1, less mana reserved 8%",
-   "stats20": "Health 50, armour 11, minions 1, less mana reserved 25%",
+   "stats": "Health 7, armour 2, minions 1, mana reserved per minion -8%",
+   "stats20": "Health 50, armour 11, minions 1, mana reserved per minion -25%",
    "source": "Locked copper chests; clay pots; shrooman brute; Shrooman; large wooden crates",
    "set": "Witch Doctor Hat, Witch Doctor Vest, Witch Doctor Jeans",
    "variants": {
     "mod:minibalance": {
-     "stats": "Health 8, armour 2, minions 1, less mana reserved 8%",
-     "stats20": "Health 62, armour 11, minions 1, less mana reserved 25%"
+     "stats": "Health 8, armour 2, minions 1, mana reserved per minion -8%",
+     "stats20": "Health 62, armour 11, minions 1, mana reserved per minion -25%"
     }
    },
    "firstSeen": "03-clay-caves"
@@ -8169,13 +8335,13 @@
    "name": "Withered Scepter",
    "slot": "Ranged or magic weapon",
    "level": 2,
-   "stats": "30 damage, apply take more damage from minions 40",
-   "stats20": "211 damage, apply take more damage from minions 40",
+   "stats": "30 damage, curse: minions hit the target 40% harder",
+   "stats20": "211 damage, curse: minions hit the target 40% harder",
    "source": "Locked copper chests; large wooden crates; ordinary chests",
    "variants": {
     "mod:minibalance": {
-     "stats": "34 damage, apply take more damage from minions 40",
-     "stats20": "236 damage, apply take more damage from minions 40"
+     "stats": "34 damage, curse: minions hit the target 40% harder",
+     "stats20": "236 damage, curse: minions hit the target 40% harder"
     }
    },
    "firstSeen": "01-first-copper"

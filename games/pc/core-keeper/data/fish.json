@@ -40,7 +40,7 @@
   {
    "id": "blue-cave-guppy",
    "name": "Blue Cave Guppy",
-   "water": "Undergrounds and Clay Caves water",
+   "water": "Undergrounds water",
    "power": 20,
    "share": "29% of fish there",
    "cooked": "[Cooked effect](db:food/blue-cave-guppy)"
@@ -111,11 +111,11 @@
   {
    "id": "devil-worm",
    "name": "Devil Worm",
-   "water": "Acid pools in the hive",
-   "power": 60,
+   "water": "Clay Caves water (acid pools in the hive need 60)",
+   "power": 20,
    "share": "21% of fish there",
    "cooked": "[Cooked effect](db:food/devil-worm)",
-   "firstSeen": "10-hive-mother"
+   "firstSeen": "04-ghorm"
   },
   {
    "id": "elder-dragonfish",
@@ -138,7 +138,7 @@
   {
    "id": "gem-crab",
    "name": "Gem Crab",
-   "water": "Undergrounds and Clay Caves water",
+   "water": "Undergrounds water",
    "power": 20,
    "share": "13% of fish there",
    "cooked": "[Cooked effect](db:food/gem-crab)"
@@ -173,11 +173,11 @@
   {
    "id": "green-blister-head",
    "name": "Green Blister Head",
-   "water": "Acid pools in the hive",
-   "power": 60,
+   "water": "Clay Caves water (acid pools in the hive need 60)",
+   "power": 20,
    "share": "29% of fish there",
    "cooked": "[Cooked effect](db:food/green-blister-head)",
-   "firstSeen": "10-hive-mother"
+   "firstSeen": "04-ghorm"
   },
   {
    "id": "greenhorn-pico",
@@ -218,7 +218,7 @@
   {
    "id": "orange-cave-guppy",
    "name": "Orange Cave Guppy",
-   "water": "Undergrounds and Clay Caves water",
+   "water": "Undergrounds water",
    "power": 20,
    "share": "37% of fish there",
    "cooked": "[Cooked effect](db:food/orange-cave-guppy)"
@@ -262,7 +262,7 @@
   {
    "id": "rock-jaw",
    "name": "Rock Jaw",
-   "water": "Undergrounds and Clay Caves water",
+   "water": "Undergrounds water",
    "power": 20,
    "share": "21% of fish there",
    "cooked": "[Cooked effect](db:food/rock-jaw)"
@@ -360,11 +360,11 @@
   {
    "id": "vampire-eel",
    "name": "Vampire Eel",
-   "water": "Acid pools in the hive",
-   "power": 60,
+   "water": "Clay Caves water (acid pools in the hive need 60)",
+   "power": 20,
    "share": "13% of fish there",
    "cooked": "[Cooked effect](db:food/vampire-eel)",
-   "firstSeen": "10-hive-mother"
+   "firstSeen": "04-ghorm"
   },
   {
    "id": "verdant-dragonfish",
@@ -387,11 +387,11 @@
   {
    "id": "yellow-blister-head",
    "name": "Yellow Blister Head",
-   "water": "Acid pools in the hive",
-   "power": 60,
+   "water": "Clay Caves water (acid pools in the hive need 60)",
+   "power": 20,
    "share": "37% of fish there",
    "cooked": "[Cooked effect](db:food/yellow-blister-head)",
-   "firstSeen": "10-hive-mother"
+   "firstSeen": "04-ghorm"
   }
  ]
 }

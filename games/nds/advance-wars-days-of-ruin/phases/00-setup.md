@@ -22,30 +22,41 @@ Done when: the Days of Ruin title screen shows, and L3 opens RetroArch's **Quick
 :::
 
 :::step{#00-setup-screens kind=prep priority=required est=6m}
-### Make the touch screen the big one
-Battles are drawn on the **lower** DS screen, the touch screen. The upper one shows unit and terrain details. So the lower screen gets most of the space.
+### Make the map screen the big one
+Battles are drawn on the **lower** DS screen. The upper one shows details of the unit and terrain under your cursor. So the lower screen gets most of the space, with the upper one beside it, big enough to read.
 
-1. With the game loaded, press **L3** → **Quick Menu** → **Core Options**. Left and right on the D-pad change a value.
-2. Set **Screen Layout** to **hybrid/bottom** and **Screen Gap** to **0**.
-3. Set **Pointer Type** to **touch**, **Mouse/Pointer** to **enabled** and **Firmware Language** to **English**.
-4. Leave these alone: **Use External BIOS/Firmware** on **disabled**, **Internal Resolution** on **256x192**, **Frameskip** on **0**.
-5. Close the menu and look at the title screen. If the large picture is the upper screen, choose **hybrid/top** instead. If the small screen is too small to read, use **left/right**, which shows both at the same size.
+1. With the game loaded, press **L3** → **Quick Menu** → **Core Options** → **Manage Core Options** → **Save Game Options**. From now on your changes apply to this game only, so another DS game keeps its own layout.
+2. Back in **Core Options**, open **Screen**. Left and right on the D-pad change a value. Set:
+   - **Screen Layout**: **Hybrid/Bottom**
+   - **Screen Gap**: **0**
+   - **Hybrid Layout: Ratio**: **2:1**
+   - **Hybrid Layout: Scale So Small Screen is 1:1px**: **enabled**. Without it, the small screen loses most of its dots and its text can't be read.
+   - **Hybrid Layout: Show Both Screens**: **disabled**
+   - **Hybrid Layout: Cursor Always on Small Screen**: **disabled**, so taps land on the big screen.
+3. In the other core options, set **Pointer Type** to **Touchscreen**, **Mouse/Pointer** to **enabled** and **Firmware Language** to **English**. Leave **Use External BIOS/Firmware** on **disabled**, **Internal Resolution** on **256x192** and **Frameskip** on **0**.
+4. **Quick Menu** → **Close Content**, then load the game again.
+5. Look at the title screen, then tap it. The large picture should be the lower screen.
 
-Every battle action works with buttons, so touch is a bonus here.
+If the small screen is still hard to read, set **Screen Layout** to **Left/Right**. Both screens are then the same size, but the map is a quarter smaller. If the game won't load after point 4, turn off any RetroArch video filter: one old report blames that pairing.
 
-Done when: the lower screen is the larger one, or both show side by side.
+You can play every battle with buttons, so touch is a bonus here.
+
+Done when: the lower screen is the large one, and you can read the text on the small one at your normal playing distance.
 :::
 
 :::step{#00-setup-buttons kind=prep priority=required est=6m learn="hb:01-basics#controls-and-the-two-screens"}
-### Put the menu on L3 and a restart on R3
-1. With the game loaded: **L3** → **Quick Menu** → **Controls** → **Port 1 Controls**. Set **L3** and **R3** to blank (**---**), so the game no longer reads them.
-2. Back in **Controls**: **Manage Remap Files** → **Save Core Remap File**.
-3. **Main Menu** → **Settings** → **Input** → **Hotkeys** → **Reset Content**, then click the right stick (**R3**) when asked.
-4. In the same list, check that **Menu Toggle** shows L3 and **Hotkey Enable** is empty. **Menu Toggle (Controller Combo)** and **Quit (Controller Combo)** must be **None**: the game's own reset is **L + R + Start + Select**, and a combo there would steal it.
-5. **Main Menu** → **Configuration File** → **Save Current Configuration**.
-6. Learn the face buttons. The game's **A** is the Deck's right face button (labelled B), **B** is the bottom one (labelled A), **X** is the top one and **Y** the left one. This guide always uses the game's names.
+### Set L2 to swap screens, L3 to menu and R3 to restart
+1. With the game loaded: **L3** → **Quick Menu** → **Controls** → **Port 1 Controls**. Set **L3**, **R3** and **R2** to blank (**---**), so the game no longer reads them.
+2. In the same list, set **L2** to **Quick Screen Switch**. Left alone, L2 closes the pretend DS lid and puts the game to sleep.
+3. Back in **Controls**: **Manage Remap Files** → **Save Game Remap File**.
+4. **Main Menu** → **Settings** → **Input** → **Hotkeys** → **Reset Content**, then click the right stick (**R3**) when asked.
+5. In the same list, check that **Menu Toggle** shows L3 and **Hotkey Enable** is empty. **Menu Toggle (Controller Combo)** and **Quit (Controller Combo)** must be **None**: the game's own reset is **L + R + Start + Select**, and a combo there would steal it.
+6. **Main Menu** → **Configuration File** → **Save Current Configuration**.
+7. Learn the face buttons. The game's **A** is the Deck's right face button (labelled B), **B** is the bottom one (labelled A), **X** is the top one and **Y** the left one. This guide always uses the game's names.
 
-Done when: in the game, R3 restarts it from the boot screens.
+In battle, press **L2** to blow up the details screen, and **L2** again to get the map back.
+
+Done when: L2 swaps the large and small screens and swaps them back, and R3 restarts the game from the boot screens.
 :::
 
 :::step{#00-setup-save-lockdown kind=prep priority=required est=10m}

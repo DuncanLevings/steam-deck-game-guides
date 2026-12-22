@@ -60,7 +60,7 @@ Quick Save at the start of days 5, 6 and 7. The Bike must reach the HQ at **10 H
 :::plan
 1. Day 5: Lander 5 east, 1 north.
 2. Day 6: Lander 6 north, onto the beach. Drop the Anti-Air **north** and the Bike **south**, so the Anti-Air shields the Bike.
-3. Day 7: Anti-Air 1 north, 1 east. Attack the enemy Bike below it. Greyfield's unit destroys foot soldiers and Bikes in one hit.
+3. Day 7: Anti-Air 1 north, 1 east. Attack the enemy Bike below it. Greyfield's unit usually destroys foot soldiers and Bikes in one hit.
 4. Your Bike 2 east, 3 north, onto the **HQ**, and capture.
 5. Day 8: finish the capture. If another foot soldier is next to the Anti-Air, destroy it first for extra Power.
 
