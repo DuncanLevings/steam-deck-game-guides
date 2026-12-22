@@ -4,7 +4,7 @@
   "title": "Ratchet & Clank: Up Your Arsenal",
   "series": "ratchet-and-clank",
   "platform": "ps2",
-  "edition": "PS2 original (Ratchet & Clank 3 in PAL regions)",
+  "edition": "NTSC-U v1.00 (SCUS-97353)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -14,24 +14,13 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Story, then Challenge Mode",
+    "notes": "No difficulty menu. Challenge Mode makes enemies tougher and adds the top weapon levels; the 100% finishes there."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "pcsx2-cosmetic-patches",
-      "name": "PCSX2 cosmetic patches",
-      "summary": "Fixes armor boot appearance and adds cosmetic options.",
-      "url": "https://github.com/Made-in-Slovakia/rac/blob/main/PCSX2/README.md#ratchet--clank-3-up-your-arsenal",
-      "changes": [
-        "visual"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
     "00-setup"
   ],

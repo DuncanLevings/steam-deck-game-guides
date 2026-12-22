@@ -21,7 +21,7 @@ Stage 1 complete (owner, 2026-12-22).
 - **Prior experience:** context only; handbooks assume the player has never played the game
 - **100% scope:** every in-game collectible and unlock (platinum bolts, skill points, Nanotech boosts, weapons and Mega upgrades, arenas, races, ship upgrades) plus the RetroAchievements set (game 3072, 199 achievements), tracked by hand. The 35 HD trophies are out of scope.
 - **Starting point:** new game (assumed; confirm at the gate)
-- **Cover art:** outstanding: owner to supply the NTSC-U cover.
+- **Cover art:** supplied by the owner 2026-12-22 (media/cover.jpg, 200×300).
 - **Extra spoiler notes:** none
 
 [Research handoff](sources.md) · [Research state](research/state.md)
