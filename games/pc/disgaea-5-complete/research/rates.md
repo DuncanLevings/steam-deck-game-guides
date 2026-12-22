@@ -8,7 +8,7 @@ All forum times are **player reports**: setups differ, and prep time is usually 
 
 | Grind | Setup | Sourced rate / data | Time to done | Status |
 |---|---|---|---|---|
-| Story to Lv 90–95 before Ep 15 | EXP-panel maps (2-1, 2-5, 6-4) and Martial Training 1–3 on their EXP +50/+100% panels, **without** the Lv 99 star setting (excluded) | No timed report without the Lv 99 setting | — | **gap**: owner timing. Slower than the reports that used Lv 99 |
+| Story to Lv 90–95 before Ep 15 | EXP-panel maps (2-1, 2-5, 6-4) and Martial Training 1–3 on their EXP +50/+100% panels, using the Lv 99 star settings (allowed 2026-12-22): 4-2 at 16★, 6-4 at 9★, First Trial at 1★ | No timed report; [S19][S20] give the setups only | — | **gap**: owner timing. Route targets: Lv 80 / 120 / 150 / 200 |
 | First character, story end → about Lv 1,000 | MT1–MT4 (MT Fourth Trial after the bill "Train Beyond…", 50,000 Mana) [S19] | 1,000→9,600 in about an hour with about 400 Statisticians and a Triple EXP bill [S23:A1] | About 1–3 h | **weak** (one report; it contradicts itself) |
 | Lv 9999, first character | MT5 Lucky Boards on Carnage at 1★, with Statisticians | Normal MT5: 10–15 min of clears to cap [S23:A7]. MT5 at 1★ with 1000% EXP and 900 Statisticians: Lv 9,200 in one clear [S23:A7] | Under 1 h once Carnage and Statisticians are in place | **sourced** (2 reports) |
 | Back to 9999 after reincarnation | Carnage MT Final Trial 1★, Elite Four | 3 clears, about 2 min [S23:A2]. 2 runs on Carnage 1★ [S23:C2] | About 2–5 min | **sourced** (2 reports) |

@@ -42,7 +42,7 @@ Phase IDs move to three digits (`000-setup`) because the route passes 100 phases
 | 005 | Item World intro | 60m | Gate Key, weapons to 10, Hunter Squad |
 | 006 | DLC scenarios II | 60m | Lover's Quarrel, C. Tournament → 5 recruits |
 | 007 | Episode 4 | 75m | Nether Research. **Ending 2** + "A Minor Set Back" at 4-5 (Usalia defeated), then redo it |
-| 008 | Growth block 1 | 75m | **Replaces the Lv 99 trick**: EXP-panel maps 2-1/2-5 at 3–5★, first reincarnation, first class chain. Optional |
+| 008 | Growth block 1 | 75m | EXP-panel maps 2-1/2-5, then Lv 99 Shrooms on 4-2 at 16★ (since 2026-12-22); Rank 2 class unlocks. Optional |
 | 009 | Episode 5 | 75m | Curry Shop; Erynder Z's map (4-6) |
 | 010 | DLC scenarios III | 90m | The two hardest scenarios (×6 boss boosts): The Prinny Coach, I, Girl Theater → 6 recruits plus Sardine and Sweets Curry |
 | 011 | Episode 6 | 75m | Chara World opens |
@@ -177,13 +177,13 @@ No direct Thor reports exist. Setup:
 All stays `verified: false` until it's run on the device.
 
 ## Exclusions
-- **Methods**: the Lv 99 trick (owner rule). Rerolling by reload, and reloading around Mystery Rooms (save discipline).
+- **Methods**: rerolling by reload, and reloading around Mystery Rooms (save discipline).
 - **Coverage under CD5E**: "Aren't You Tired Of It…?", "Switching to Overload!" and the Caregiver Innocent (owner chose a).
 - **Out of scope**: repeatable random quests (not tracked by achievements or records).
 - No other coverage item is excluded.
 
 ## Still owner-timed (marked `verify` in the phases)
-- Story levelling without the Lv 99 trick (growth blocks 1–3).
+- Story levelling (growth blocks 1–3, with the Lv 99 trick since 2026-12-22).
 - Challenge stages, the Carnage line and Mana/HL farms: no sourced rates.
 - Overlord per-cycle stat gain.
 - Records rate.

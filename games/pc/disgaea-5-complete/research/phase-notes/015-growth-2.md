@@ -36,3 +36,8 @@ Sources read today [S51]: Gamer Guides Martial Training page (whole page, two re
 
 ## Audit fixes (2026-12-07) [S73]
 - First Trial One Time Bonus: Pravda Pendant (Draken70).
+
+## Revision 2026-12-22: Lv 99 trick and class ranks
+- Owner ruling 2026-12-22: the Lv 99 trick is **allowed and routed** (supersedes the 2026-12-06 exclusion). First clear stays at 0★; repeats at 1★ to Lv 120. 6-4 at 9★ (repeat enemies: 11 at Lv 29, EXP +50% on aqua [S19 p01]; tower on the left ladder [S11b]) is the alternative to 4-2.
+- Between 2★ and 13★ the First Trial's enemies are above Lv 99 but below about Lv 320, so they pay less than at 1★ (formula in difficulty.md: 14★ = Lv 335).
+- New steps: 015-growth-2-knights (Rank 3 pair), 015-growth-2-first-seats. Pirate, Dark Knight and Sage moved to 024-growth-3-classes.

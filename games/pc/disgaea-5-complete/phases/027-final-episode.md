@@ -18,7 +18,7 @@ Enemies start at about **Lv 100–110** before stars, and the final boss is **Lv
 3. At the **Strategy Assembly**, pass **Better Items at the Store!** (30 Mana). Compare the new shop gear with what the team wears.
 4. Heal at the **Hospital** and save in your main slot.
 
-::skipnote[You skipped the Lv 120 levelling, so play this episode at 5★.]{of=026-final-prep-level}
+::skipnote[You skipped the levelling before the Final Episode, so play this episode at 5★.]{of=026-final-prep-level}
 
 Done when: the stars are set, the bill has passed and the game is saved.
 :::

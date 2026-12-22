@@ -65,15 +65,15 @@ Done when: "Bonus Master" unlocks (50 One Time Bonuses).
 
 ::area[Martial Training First Trial]{ends="you stop levelling"}
 
-:::step{#026-final-prep-level at="Until Lv 120" kind=grind priority=optional est=60m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 20 levels for the team, ready for the final boss at the story setting" ifSkipped="Play the Final Episode at 5★"}
-### Optional: Level in the First Trial to Lv 120
+:::step{#026-final-prep-level at="Until Lv 200" kind=grind priority=optional est=60m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#the-lv-99-trick" grants="About 50 levels for the team, ready for the final boss at the story setting" ifSkipped="Play the Final Episode at 5★"}
+### Optional: Level in the First Trial at 1★ to Lv 200
 The final boss is about **Lv 120** before stars.
 
-1. Run the [First Trial loop](step:024-growth-3-mt1) as before, at **2★ or higher**, never **1★**. Raise the stars while one turn of tower attacks still clears the map.
+1. Run the [First Trial loop](step:024-growth-3-mt1) as before, at exactly **1★** for Lv 99 enemies. Gains slow down from about Lv 200, so stop there.
 2. Rotate the units furthest behind into the tower.
 3. Set Enemy Strength back to your story setting when done.
 
-Done when: your 10 main units are **Lv 120** or higher.
+Done when: your 10 main units are **Lv 200** or higher.
 :::
 
 ::area[Back at the base]{ends="the Final Episode starts"}

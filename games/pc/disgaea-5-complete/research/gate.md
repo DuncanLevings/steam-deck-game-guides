@@ -35,7 +35,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
 - [x] **Every fastest method is classified against the exploit policy.**
   - Prinny Instructor stacking: intended (Evility design).
   - Land Decimator and undying stacks: intended.
-  - **The Lv 99 trick: excluded** (posters call it an exploit [S25]; owner rule).
+  - **The Lv 99 trick: allowed** (owner, 2026-12-22; first excluded 2026-12-06).
 - [x] **Thor compatibility research is done** (no direct Thor reports; same-chip and Windows-layer data in `thor-compat.md`), and `00-setup` is planned.
 - [x] **Every relay request is answered and folded in, or the owner has accepted the gap.** R01–R06 done; T1 done.
 - [x] **New useful sites are in `docs/research/source-registry.md`**, including the ones that block agents (updated 2026-12-06).
@@ -56,7 +56,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
    - → new relays **R08** (Reddit: Statisticians, bill cost, Lv 99, records) and **R07** (DLC maps; Japanese wikis allowed).
 
 ## Settled after R07 and R08 (2026-12-06)
-- **Lv 99 trick: excluded.** Reddit and Steam posters call it an exploit [S25:A6][S25:B7], and one says it wasn't originally intended [S25:A7]. Under the owner's rule that excludes it. The draft phases 07 (4-2 at 16★) and 13 (MT1 at 1★) must change in Stage 3: level on EXP panels and in MT1–3 at other star settings instead.
+- **Lv 99 trick: excluded at the time; reversed by the owner 2026-12-22, now allowed and routed.** Original reasoning: Reddit and Steam posters call it an exploit [S25:A6][S25:B7], and one says it wasn't originally intended [S25:A7]. Under the owner's rule that excludes it. The draft phases 07 (4-2 at 16★) and 13 (MT1 at 1★) must change in Stage 3: level on EXP panels and in MT1–3 at other star settings instead.
 - **DLC scenarios**: all 24 maps, rosters, hazards and the scaling rule are in stages.md. Levels match the current story chapter, so they're cheapest early.
 - **Statisticians**: two methods (breeding; duplication by doubling) and one timed report ("a few hours") → rates.md.
 - **Records**: methods for all three lists → records.md. No source confirms a finished 100% of any list, so the records phases stay `verify` until the in-game counters show they can reach 100%.

@@ -107,7 +107,7 @@ Each costs **10 Mana** and passes easily.
 
 1. At the **Strategy Assembly**, pass **Recruit Majin (Repeatable)** (joins at Lv 100) and **Recruit Android (Repeatable)** (Lv 100). Both open with the story clear. "Repeatable" means you can buy more copies; one each is enough.
 2. Pass **Recruit Stella** and **Recruit Rutile** (both Lv 10) if you haven't already: both opened after **Episode 3**.
-3. Pass **Recruit Battle Suit (Repeatable)** (Lv 50). If it isn't listed, finish **Black Knight** at the Quest Shop to unlock Dark Knight rank 1: Wrestler, Lady Samurai and Ninja each need **Rank 2**. Follow the [class chain](step:015-growth-2-classes) if those prerequisites are unfinished, then return to the Assembly. No Carnage or Baal clear is needed.
+3. Pass **Recruit Battle Suit (Repeatable)** (Lv 50). If it isn't listed, finish **Black Knight** at the Quest Shop to unlock Dark Knight rank 1: Wrestler, Lady Samurai and Ninja each need **Rank 2**. Follow the [class chain](step:024-growth-3-classes) if those prerequisites are unfinished, then return to the Assembly. No Carnage or Baal clear is needed.
 
 Cards: [Majin](db:classes/class-20500), [Battle Suit](db:classes/class-20000), [Android](db:classes/class-20010), [Stella](db:characters/char-20300), [Rutile](db:characters/char-20310).
 

@@ -339,3 +339,9 @@ The inventory records presence only. See file preambles for historical reviewed 
 - `source-notes/S80-steam-carnage-baal.md`
 - `source-notes/S81-S82-records-follow-up.md`
 - `source-notes/S9-gg-steam-achievements-roadmap.md`
+
+## Lv 99 levelling and class mastery (2026-12-22)
+
+- [S95] Five Steam threads (see sources.md). Status: summary-level reads, not captured verbatim. The First Trial's EXP panel is +50% in one thread and +100% in others; steps say "EXP bonus panel".
+- [S11b] re-fetch blocked (HTTP 402); the 2026-12-07 note stands. GameFAQs threads 72622789 and 72630318 blocked (HTTP 403): answered via relay R23.
+- [S96] Relay R23 response, all three threads read in full by the relay assistant. Folded into 008 and handbook 13.

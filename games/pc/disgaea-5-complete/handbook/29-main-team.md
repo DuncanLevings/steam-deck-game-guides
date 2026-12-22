@@ -27,9 +27,9 @@ The five generic **seats**, all created in Episode 1:
 | Seat | Starts as | Changes into | Final class |
 |---|---|---|---|
 | Healer | Cleric or Clergy | — | **Celestial Host** (Growth block 3) |
-| Mage | Magician or Witch | — | **Sage** (Growth block 2 or 3, once unlocked) |
-| Fighter | Warrior or Valkyrie | **Magic Knight** (Growth block 1) | **Chimera** (Growth block 3) |
-| Brawler | Martial Artist or Fight Mistress | **Gunner** (Growth block 1) | **Professor** (Growth block 2) |
+| Mage | Magician or Witch | — | **Sage** (Growth block 3 or the post-game, once unlocked) |
+| Fighter | Warrior or Valkyrie | **Magic Knight** (Growth block 2) | **Chimera** (Growth block 3 or the post-game) |
+| Brawler | Martial Artist or Fight Mistress | **Gunner** (Growth block 2) | **Professor** (Growth block 2 or 3) |
 | Maid | Maid | — | **Maid** |
 
 Each seat earns the class ranks its unlock quests need. The Fighter seat is a Magic Knight only to reach **Magic Knight Rank 4** (for the Sage) and Rank 2 (for the Celestial Host); then it becomes the Chimera.
@@ -41,10 +41,9 @@ Who's in the ten at each point:
 | Episode 1 | Killia, Metallia, the five seats, plus three stand-ins: Seraphina, :spoiler[Red Magnus] and Girl Laharl | 3 |
 | 2-2 | :spoiler[Christo] replaces Girl Laharl | 2 |
 | DLC scenarios batch 1 | Pram replaces Seraphina | 1 |
-| Growth block 1 | Fighter seat → Magic Knight, Brawler seat → Gunner | 1 |
 | Episode 5 | :spoiler[Usalia] replaces :spoiler[Red Magnus] | none |
-| Growth block 2 | Brawler seat → Professor; Mage seat → Sage if unlocked | none |
-| Growth block 3 | Healer seat → Celestial Host, Fighter seat → Chimera, Mage seat → Sage if not done yet | none: this is the endgame ten |
+| Growth block 2 | Fighter seat → Magic Knight; Brawler seat → Gunner, then Professor once unlocked | none |
+| Growth block 3 | Healer seat → Celestial Host; once the Sage unlocks, Fighter seat → Chimera and Mage seat → Sage (post-game at the latest) | none: this is the endgame ten |
 
 Each change has its own step in the route. Seats change class only in growth blocks, where the levelling brings them straight back up.
 

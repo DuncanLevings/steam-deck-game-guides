@@ -78,7 +78,7 @@ Also in this episode:
 | # | Map | Enemies | Boss / NPC | Unlocks / reward (B) |
 |---|---|---|---|---|
 | 4-1 | Baptism of Spores | Curry Thief (Prinny) Lv15 ×12, one a boss | — | Reward: Paralysis Vaccine scroll. |
-| 4-2 | Rustling Bacteria | Orc Captain Lv16 ×7, Nemophila Lv16 ×2, Mischief Lv16 ×3, Fight Artist Lv16 ×2 | — | Later visits: Eryngi Lv16 ×14. Lv 99 levelling spot in the sources (16★); the **Lv 99 trick is excluded**, so the route doesn't use it. Reward: Binoculars (Legendary). |
+| 4-2 | Rustling Bacteria | Orc Captain Lv16 ×7, Nemophila Lv16 ×2, Mischief Lv16 ×3, Fight Artist Lv16 ×2 | — | Later visits: Eryngi Lv16 ×14. Lv 99 levelling spot in the sources (16★); allowed since 2026-12-22 and used in Growth block 1. Reward: Binoculars (Legendary). |
 | 4-3 | Mischievous Hyphae | Pixie Lv18 ×2, Red Blob Lv16 ×4 | — | Reward: Kung-Fu Muscle (Legendary). |
 | 4-4 | Slime Hell | Hunter Lv18 ×5, Orc Captain Lv18 ×3, Fairy Lv18 ×2 | — | Reward: Fairy Arch (Legendary). |
 | 4-5 | Dreaming Mushroom | Minotaur Lv20 ×2, Mischief Lv19 ×6, Orc Captain Lv19 ×10; Cursed Berserker / Usalia Lv20 neutral | She must survive | Curry Connoisseurs squad. Reward: Cool Body scroll. **Alternate ending 2**: Usalia dies; afterwards you redo the map. Also the easy **A Minor Set Back** (Game Over) achievement. |

@@ -22,3 +22,7 @@ Sources read today [S70]: Gamer Guides Martial Training page (two fetches; every
 ## Mods
 - CD5E: no Martial Training change found; Geo-symbol EXP removal doesn't affect the panel EXP (as in 015).
 - Overlord V3: no Martial Training change found.
+
+## Revision 2026-12-22
+- Owner ruling 2026-12-22: the Lv 99 trick is **allowed and routed** (supersedes the 2026-12-06 exclusion). Target Lv 150; 026 goes to Lv 200, where levelling slows [S10].
+- 024-growth-3-classes now collects Pirate, Dark Knight and Sage. Magic Knight Rank 4 (2,024 mastery) is no longer expected before Episode 15; the Sage and Chimera seat changes may slip to the post-game.

@@ -45,7 +45,7 @@ Done when: this episode's shop bill has passed.
 2. Bribe opposing senators before voting; the initial approval is only **14%**. If it fails, choose **Give Up** and return after another map. Leave this step for later if Mana is short.
 3. At the Dimension Guide, check **Martial Training → Second Trial**. Opening it does not require clearing it now.
 
-The Second Trial is another training map; skipping this unlock does not block the story. **Don't enter it yet:** its first visit has 8 monsters at **Lv 150** (before stars) on an **Enemy Boost +50%** panel, far beyond the team now. Its One Time Bonus is a Royal Ring; the post-game route clears it. For more levels now, use the [First Trial loop](step:015-growth-2-mt1), keeping its Enemy Strength rule.
+The Second Trial is another training map; skipping this unlock does not block the story. **Don't enter it yet:** its first visit has 8 monsters at **Lv 150** (before stars) on an **Enemy Boost +50%** panel, far beyond the team now. Its One Time Bonus is a Royal Ring; the post-game route clears it. For more levels now, use the [First Trial loop](step:015-growth-2-mt1) at 1★.
 
 Done when: **Second Trial** is listed at the Dimension Guide.
 :::

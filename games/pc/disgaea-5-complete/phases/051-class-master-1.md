@@ -17,7 +17,7 @@ This phase comes **before Extracts to 10M**; work through it in saved sessions. 
 3. Give the first attacker **Geo Blast**. If it lacks the skill, take the rotating **My Technique** quest at the Quest Shop, hand in one spare gun (buy the cheapest at **Weapon Shop → Guns** if needed), then use the rewarded **Geo Blast Secret Scroll** on that attacker. Do not hand in your Megaphone. If the quest is not offered, complete a normal battle and check the rotated list again.
 4. To teach the other attackers without waiting for repeated quest offers, enter the first learner's **Demon Chara World**, reach Goal and choose **Skill Secret Scroll → Geo Blast**. Use each resulting scroll on the next trainee; repeat for those missing it. Budget the displayed entry Mana.
 5. Set a subclass needing mastery at the **Strategy Assembly → Change Subclass**.
-6. Equip combat gear, carry at least one **Mr. Gency Exit**, heal and save. Set **Enemy Strength 20 stars** for the Eclair symbol method; this targets high-level objects, not the excluded level 99 enemy trick.
+6. Equip combat gear, carry at least one **Mr. Gency Exit**, heal and save. Set **Enemy Strength 20 stars** for the Eclair symbol method; this targets high-level objects.
 
 :::variant{when="!mod:classic-enhanced"}
 Buy and equip **Workshop Intern** at the **Skill Shop** (**300 Mana**, **1 slot**, **+10% class proficiency**) on each trainee, unless a stronger class-proficiency Evility is already owned.

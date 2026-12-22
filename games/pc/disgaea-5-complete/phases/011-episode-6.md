@@ -133,7 +133,7 @@ Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
 4. Break the **red** Geo symbol: it maxes the Bonus Gauge.
 :::
 
-Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. On later visits its aqua panels give **EXP +50%** and **HL +50%**: a good levelling map.
+Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. On later visits its aqua panels give **EXP +50%** and **HL +50%**, and at **9★** its enemies are [Lv 99](hb:13-cheat-shop#the-lv-99-trick): a strong levelling map.
 ::::
 
 ::area[Chara World]{ends="you leave Chara World"}

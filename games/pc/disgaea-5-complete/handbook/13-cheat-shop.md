@@ -32,6 +32,35 @@ Settings apply to every battle until you change them.
 - **This guide's settings**: 3–5★ for Episodes 3–7, 5–10★ for Episodes 8–15, 10★ for the Final Episode, 20★ in the post-game. Each phase says what to use.
 - If a fight is a wall, drop one or two stars rather than grinding blind.
 
+Enemy levels on a map follow the star count closely. Per star, an enemy gains about **a fifth of its base level, plus 2**:
+
+| Base level | 5★ | 10★ | 20★ |
+|---|---|---|---|
+| 20 | 50 | 80 | 140 |
+| 40 | 90 | 140 | 240 |
+| 60 | 130 | 200 | 340 |
+
+Use it to pick a setting: if levelling has put you well above the story, raise the stars until enemies are near your level again.
+
+## The Lv 99 trick
+
+EXP climbs steeply up to Lv 99, then the curve flattens. An enemy at **exactly Lv 99** gives about as much EXP as a **Lv 320** one, roughly twice a Lv 98 one, and Lv 100 drops well below it. So on the right map, one exact star setting beats every setting around it.
+
+| Map | Stars | What's there on repeat visits | From |
+|---|---|---|---|
+| **4-3** Mischievous Hyphae | **3★** | Merge three Lv 33 Shrooms into one Lv 99 | Growth block 1, from Lv 20–30 |
+| **4-2** Rustling Bacteria | **16★** | 14 Shrooms: no counters, weak to Fire, no EXP panels | Growth block 1, about Lv 60 |
+| **6-4** Sharp Fang Shrine | **9★** | 11 Nine-Tails, Ninjas and Lady Samurai, with EXP +50% panels | After Episode 6 |
+| **Martial Training, First Trial** | **1★** | 3 Humbabas side by side on an EXP panel: the best of them | Growth block 2 |
+| **2-5** Coffin of Spirits | **6★** | Merge two Lv 34 and one Lv 31 Zombie into one Lv 99 | Episode 3 on, risky |
+
+- Throwing enemies onto each other **adds their levels**, which is how the merge maps reach 99.
+- Always check that an enemy reads **Lv 99** before you fight.
+- **Class mastery** also rises with enemy level, so these maps are the quickest way to raise early [class ranks](hb:05-classes#tiers-and-class-ranks).
+- **10-4** Cooperation Plaza can't hit 99 (its Corpses reach Lv 98 at 4★), so it pays about half per kill.
+- It stops being worth it around **Lv 200–300**. By then the post-game's Fourth Trial takes over.
+- Set Enemy Strength back before the next story map.
+
 ## Other toggles
 
 More options appear over the game, including:

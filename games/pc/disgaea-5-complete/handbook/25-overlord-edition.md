@@ -37,7 +37,7 @@ These additions are **separate recruits**. Their names do not mean that your exi
 
 Their detailed recruitment and build steps belong at their unlock points. These role summaries come from the previously decoded official mod data, not the characters' abilities in their original games.
 
-**Earliest bills:** Stella and Rutile open after **Episode 3**, at the start of Episode 4. Battle Suit opens with the Dark Knight unlock: Wrestler, Lady Samurai and Ninja each at **Rank 2**, then turn in **Black Knight** at the Quest Shop. The [class chain](step:015-growth-2-classes) covers those prerequisites. Each imported recruit bill costs **10 Mana**. Majin and Android still require the main-story clear. The [post-game collection step](step:028-postgame-setup-overlord-recruits) catches any recruits you left for later.
+**Earliest bills:** Stella and Rutile open after **Episode 3**, at the start of Episode 4. Battle Suit opens with the Dark Knight unlock: Wrestler, Lady Samurai and Ninja each at **Rank 2**, then turn in **Black Knight** at the Quest Shop. The [class chain](step:024-growth-3-classes) covers those prerequisites. Each imported recruit bill costs **10 Mana**. Majin and Android still require the main-story clear. The [post-game collection step](step:028-postgame-setup-overlord-recruits) catches any recruits you left for later.
 
 
 ## Quality-of-life

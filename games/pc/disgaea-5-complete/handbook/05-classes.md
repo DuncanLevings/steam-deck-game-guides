@@ -28,7 +28,16 @@ Mastery needed for Rank 2 / Rank 3:
 - **128 / 512**: Ninja, Lady Samurai, Armor Knight, Magic Knight, Professor, Wrestler, Celestial Host, Asagi, Kunoichi, Sorcerer, Dragon King, Nine-Tails, Twin Dragon, Horseman.
 - **256 / 1,024**: Pirate, Sage, Dark Knight.
 
-Higher ranks need much more; the later growth phases give those targets.
+Each rank after that takes about **four times** the one before: Rank 4 is 1,024 for the first group and 2,024 for Magic Knight.
+
+**Higher-level enemies give more mastery**, and in a tower or team attack every unit that takes part earns it. So ranks crawl on early story maps and speed up on [Lv 99 enemies](hb:13-cheat-shop#the-lv-99-trick). What to expect:
+
+| When | Aim for | Unlocks |
+|---|---|---|
+| Growth block 1 | Rank 2: Fighter, Healer, Mage, Brawler | Thief, Archer, Gunner |
+| Growth block 2 | Rank 3: Fighter, Mage, Brawler. Rank 2: Thief, Archer, Gunner, Maid, Armor Knight | Armor Knight, Magic Knight, Ninja, Lady Samurai, Professor, Wrestler |
+| Episode 12 | Rank 3: Healer. Rank 2: Magic Knight | Celestial Host |
+| Growth block 3 or the post-game | Rank 3: Maid. Rank 4: Magic Knight | Pirate, Dark Knight, Sage |
 
 ## Unlocking classes
 
@@ -59,7 +68,7 @@ Where guides disagree, aim for the higher rank: it satisfies both. Monster class
 
 ## Subclasses
 
-A bill lets a unit pick a **subclass**. It then levels that class too, and learns its skills. Subclass ranks count toward class unlocks. The later growth phases use this.
+A bill lets a unit pick a **subclass**. It then levels that class too, and learns its skills. Subclass ranks count toward class unlocks. Story and DLC characters have no class of their own, so give each one a subclass or their mastery goes to waste. The growth phases use this.
 
 ## Which classes to build
 
