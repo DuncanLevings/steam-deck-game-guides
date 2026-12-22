@@ -1,7 +1,7 @@
 # Research state
 
 - Scope / edition / patch / active mods: 3DS remake, USA, title 0004000000033500 v0.1.0 (owner dump, data.md). Normal-quest main-path clear, then full 100% in Master Quest. Ocarina ReFramed (single-screen) as an in-app toggle. Runtime recommended at the gate (draft Azahar). New game, no grinds de-prioritised. See ../intake.md.
-- Current stage: Stage 1 complete (2026-12-22); Stage 2 starts when the owner says so.
+- Current stage: Stage 1 complete (2026-12-22). **On hold (owner, 2026-12-22):** Stage 2 waits for the owner to resume, and for their choice on decrypting the dump.
 - Last updated: 2026-12-22
 - Completed: intake interview; research/ created from the template; owner dump identified and hashed (data.md, 2026-12-22).
 - Current task: none.
