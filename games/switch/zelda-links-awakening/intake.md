@@ -28,3 +28,7 @@ Research gate approved 2026-12-22: runtime LAS Recomp v0.6.4 with the game pinne
 ## Owner decision (2026-12-22): button names
 
 Keep the Switch button names in the guide. Setup sets LAS Recomp's Button icons to Nintendo so on-screen prompts match; handbook 02-basics keeps the Switch-to-Deck table.
+
+## Owner decision (2026-12-22): aspect ratio
+
+Keep LAS Recomp's Original 16:9 aspect ratio, as step `00-setup-game-files` recommends.
