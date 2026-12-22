@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-quest-vii-reimagined",
+  "title": "Dragon Quest VII Reimagined",
+  "series": "dragon-quest",
+  "platform": "pc",
+  "edition": "Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "great",
+    "notes": "Rated Steam Deck Verified (2026-12-22).",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Tough Going preset",
+    "notes": "Custom settings also exist. Confirm the hardest combination during research."
+  },
+  "theme": {
+    "family": "dragon-quest"
+  },
+  "cover": "media/cover.jpg",
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

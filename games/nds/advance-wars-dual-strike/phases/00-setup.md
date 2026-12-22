@@ -2,18 +2,18 @@
 id: "00-setup"
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Confirm the game build and prepare the DS screen layout and in-game save controls."
+summary: "Set up the emulator, the two DS screens, the controls and in-game saves before the first mission."
+est: 45m
 ---
 
-Confirm the game build and prepare the DS screen layout and in-game save controls. This draft phase is awaiting step details.
+Set up the emulator, the two DS screens, the controls and in-game saves before the first mission. This draft phase is awaiting step details.
 
-:::variant{when="mod:sturm"}
-Planned setup check for Dual Strike w/ Sturm: confirm the patch revision and test the separate patched save.
-:::
-
-<!-- Planned steps
-- Confirm the ROM region and revision
-- Set the main and secondary screen layout
-- Configure in-game saves, reset, and clean exit
-- Disable emulator state and rewind shortcuts
+<!-- Stage 3 stub: planned steps (title · kind / priority · coverage). Steps are written in Stage 4.
+- Install RetroArch and the DS core · prep / required · -
+- Check the game file is the US version · prep / required · -
+- Lay out the two screens, with the touch screen larger · prep / required · -
+- Map the buttons, keep L + R + Start + Select free for the reset, add a swap button · prep / required · -
+- Lock out save states and rewind · prep / required · -
+- Test a save, a reset and a clean exit; never use Clear All Saved Data · prep / required · -
+- Patch check (mod step) · prep / required · -
 -->

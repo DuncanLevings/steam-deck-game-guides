@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-quest-vi-realms-of-revelation",
+  "title": "Dragon Quest VI: Realms of Revelation",
+  "series": "dragon-quest",
+  "platform": "nds",
+  "edition": "Nintendo DS (US)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Steam Deck",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty setting expected",
+    "notes": "Confirm, and agree what maximum difficulty means at intake."
+  },
+  "theme": {
+    "family": "dragon-quest"
+  },
+  "cover": "media/cover.jpg",
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

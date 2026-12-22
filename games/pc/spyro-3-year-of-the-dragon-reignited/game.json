@@ -11,22 +11,51 @@
   "device": {
     "runsVia": "Steam (Proton)",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Valve lists it as Deck Verified. Use Windowed 1280×800, cap 30 in the game, shadows Low. Not yet checked on this Deck.",
     "verified": false
   },
   "difficulty": {
-    "setting": "No difficulty menu known",
-    "notes": "Confirm during research."
+    "setting": "None",
+    "notes": "The game has no difficulty setting. The 20 skill points are the hard goals."
   },
   "theme": {
     "family": "spyro"
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-sunrise-spring-and-sheila",
+    "02-sunny-villa-and-cloud-spires",
+    "03-molten-crater-and-seashell-shore",
+    "04-mushroom-speedway-and-buzz",
+    "05-midday-gardens-and-sgt-byrd",
+    "06-icy-peak-and-enchanted-towers",
+    "07-spooky-swamp-and-bamboo-terrace",
+    "08-country-speedway-and-spike",
+    "09-evening-lake-and-honey-speedway",
+    "10-lost-fleet-and-bentley",
+    "11-frozen-altars-and-fireworks-factory",
+    "12-charmed-ridge-and-scorch",
+    "13-midnight-mountain-and-agent-9",
+    "14-crystal-islands-and-desert-ruins",
+    "15-haunted-tomb-and-dino-mines",
+    "16-harbor-speedway-and-the-sorceress",
+    "17-super-bonus-round"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-movement",
+    "03-combat",
+    "04-health-and-lives",
+    "05-gems-and-moneybags",
+    "06-eggs-and-gates",
+    "07-characters",
+    "08-sparx-levels",
+    "09-powerups",
+    "10-speedways",
+    "11-skateboarding",
+    "12-bosses",
+    "13-completion"
   ],
   "databases": [],
   "glossary": {}

@@ -5,8 +5,8 @@
   "series": "ratchet-and-clank",
   "platform": "ps2",
   "edition": "NTSC-U v2.00 (Greatest Hits, SCUS-97268)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "00-setup",
   "goal": "full-100",
   "device": {
     "runsVia": "OpenRAC (native port)",
@@ -14,16 +14,127 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Story, then Challenge Mode, then NG++ Challenge Mode runs",
-    "notes": "Vanilla Challenge Mode keeps enemies as they are; NG++ makes them tougher from the third run."
+    "setting": "Story, then Challenge Mode",
+    "notes": "Challenge Mode keeps enemies as they are; it is a bolt and upgrade pass."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
+  "mods": [
+    {
+      "id": "ng-plus-plus",
+      "name": "NG++",
+      "aliases": [
+        "NG Plus Plus"
+      ],
+      "version": "0.6.23",
+      "url": "https://openrac.dev/mods/ng-plus-plus",
+      "summary": "Weapon, armour and ship tiers past Mega and Ultra, and tougher enemies from the second Challenge Mode run.",
+      "changes": [
+        "difficulty",
+        "new-content",
+        "rebalance"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "steam-deck-pack",
+      "name": "Steam Deck Pack",
+      "version": "0.3.1",
+      "url": "https://openrac.dev/mods/steam-deck-pack",
+      "summary": "Handheld controls: gyro and trackpad aiming, Deck button prompts and an options page.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "boldan-nanotech",
+      "name": "Boldan Nanotech at any hour",
+      "version": "1.0.0",
+      "url": "https://openrac.dev/mods/boldan-nanotech",
+      "summary": "The Boldan Nanotech Boost is there at any hour, not only even hours.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "ammo-max",
+      "name": "Ammo at the most",
+      "version": "1.2.0",
+      "url": "https://openrac.dev/mods/ammo-max",
+      "summary": "Square at a vendor refills ammo for every owned weapon in one purchase.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "characters": {
+    "passes": [
+      {
+        "id": "run-3",
+        "label": "Run 3"
+      },
+      {
+        "id": "run-4",
+        "label": "Run 4"
+      },
+      {
+        "id": "run-5",
+        "label": "Run 5"
+      },
+      {
+        "id": "run-6",
+        "label": "Run 6"
+      }
+    ],
+    "builds": []
+  },
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-aranos-oozla",
+    "02-maktar",
+    "03-endako",
+    "04-barlow",
+    "05-feltzin-notak",
+    "06-siberius-tabora",
+    "07-dobbo",
+    "08-joba",
+    "09-joba-arena",
+    "10-revisits-box-breaker",
+    "11-hrugis-todano",
+    "12-boldan",
+    "13-aranos-todano-gorn",
+    "14-snivelak-smolg",
+    "15-grelbin-damosel",
+    "16-grelbin-yeedil",
+    "17-cm-start",
+    "18-cm-endako-barlow",
+    "19-cm-feltzin-tabora",
+    "20-cm-dobbo-joba",
+    "21-cm-hrugis-boldan",
+    "22-cm-aranos-smolg",
+    "23-cm-grelbin-damosel",
+    "24-cm-final",
+    "25-ngpp-setup",
+    "26-ngpp-aranos-endako",
+    "27-ngpp-barlow-tabora",
+    "28-ngpp-dobbo-joba",
+    "29-ngpp-hrugis-boldan",
+    "30-ngpp-aranos-smolg",
+    "31-ngpp-grelbin-damosel",
+    "32-ngpp-yeedil"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-weapons",
+    "04-gadgets-and-armour",
+    "05-collectibles",
+    "06-arenas-races-space",
+    "07-challenge-mode-and-bolts",
+    "08-ng-plus-plus"
   ]
 }

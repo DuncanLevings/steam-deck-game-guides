@@ -1,17 +1,13 @@
 ---
 id: "01-basics"
 title: "Battle basics"
-summary: "Planned reference for battle basics."
+summary: "Planned reference: controls and the two screens, saving, slots and resets, a day in battle, ways to win and lose."
 ---
 
-## Controls and map view
+## Controls and the two screens
 
-Draft section awaiting research.
+## Saving, slots and resets
 
-## Objectives and turn order
+## A day in battle
 
-Draft section awaiting research.
-
-## Campaign difficulty and retries
-
-Draft section awaiting research.
+## Ways to win and lose

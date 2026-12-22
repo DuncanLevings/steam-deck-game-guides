@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-quest-i-ii-hd-2d-remake",
+  "title": "Dragon Quest I & II HD-2D Remake",
+  "series": "dragon-quest",
+  "platform": "pc",
+  "edition": "Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Playable (2026-12-22): some interface text may be small.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Draconian Quest",
+    "notes": "Confirm what the setting changes and whether it can be changed mid-game during research."
+  },
+  "theme": {
+    "family": "dragon-quest"
+  },
+  "cover": "media/cover.jpg",
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

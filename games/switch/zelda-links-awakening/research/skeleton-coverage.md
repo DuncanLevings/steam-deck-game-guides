@@ -272,3 +272,7 @@ The money phases (32, 34, 36, 37) are marked `grind / required` because the seve
 | `story-wake-the-wind-fish` | Story | 39-wind-fishs-egg | `39-wind-fishs-egg-ending` |
 | `story-no-death-ending` | Story | 39-wind-fishs-egg | `39-wind-fishs-egg-ending` |
 | `amiibo-chambers` | Chamber Dungeon challenges | — | excluded: Needs physical amiibo figures; not part of the game’s own progression (owner may opt in) |
+
+## Owner decision (2026-12-22)
+
+Skeleton approved as recommended: Blue tunic in phase 12, Shovel traded for the Boomerang in phase 19 and bought back in phase 25, Bow in phase 20, shop Chamber Stones after Turtle Rock funded by Dampé Level 4 and Ol' Baron fishing. The single-source Rapids repeat payout (S121) is not routed.

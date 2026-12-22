@@ -11,14 +11,21 @@
 - `coverage.json`: 129 collectibles (40 platinum bolts, 30 skill points, 10 Nanotech Boosts, 27 arena challenges, 10 races, 12 space challenges); achievements wait for the RA paste. Weapons/Mega/ship upgrades to add from data.md.
 - Owner paste list: `relay/requests.md` (P01-P02 RA, P03-P05 GameFAQs walkthroughs).
 
-## In progress / next
-- `data.md` (subagent): weapon table, Challenge Mode rules from code, collectibles, Boldan clock.
-- After pastes: `stages.md` (two walkthroughs), `systems.md`, `difficulty.md`, `missables.md`, `endgame.md`, `rates.md`, `gate.md`.
+- `data.md` pass 1: weapon table (18/23 prices agree with Fandom; 5 conflicts on Lancer Mega and first-game weapons, see data.md), XP→health (4+66+10 = 80), mod shops, Boldan clock (even hours, local time), Challenge Mode rules from code (bolt multiplier to x20, ammo pickups x2, bolt drops x2, nanotech orbs x4, Feltzin prizes x10, moonstones 30,000; enemies not tougher).
 
-## Owner questions for the gate
+## In progress / next
+- **Research gate passed 2026-12-22** (gate.md, owner decisions recorded there).
+- **Stage 3 skeleton approved by the owner 2026-12-22:** 33 phase stubs (run 1 story 00–16, run 2 Challenge Mode 17–24, NG++ setup 25, NG++ run 26–32 repeated as passes run-3…run-6 under `mod:ng-plus-plus`), 8 handbook stubs, 4 mods and `characters.passes` in game.json. Estimates: run 1 ≈ 19 h, run 2 ≈ 10.7 h, each NG++ run ≈ 9.5 h.
+- **Stage 4 started 2026-12-22:** `00-setup` written (phase-notes/00-setup.md; autosave and Save Game settled from the decomp), handbook `02-basics` written. game.json status in-progress, writtenThrough 00-setup. Next: handbook 03–07 basics needed early, then phase 01 (phase research pass first).
+- Data pass 3 with the phase passes: arena, race and space prize values; Feltzin bolt challenge; remaining 21 skill-point award conditions (incl. Nice Ride, Weapon Envy, Nano to the max); death and wrench-swing counter addresses.
+- 2026-12-22: pastes received (RA 199, Gbness walkthrough, comments p1). Written: stages.md, missables.md, systems.md, difficulty.md, endgame.md, rates.md, gate.md. coverage.json achievements filled (199).
+
+## Owner questions for the gate (answered 2026-12-22, see gate.md)
 1. **NG++ timing** (correction to what intake said): NG++ changes things from the first playthrough when on (Tesla Claw, Zodiac, decoys, off-screen targeting, Clank damage; ship tiers sold for raritanium). Recommendation: keep it off until the vanilla 100% is done, then turn it on; enemies scale from the third run either way.
 2. NG++ settings (Gentler Clank, Ice vs Meteor Gun path, defaults) and how many NG++ runs (weapon tiers top out around runs 5-6; enemy health stops rising at run 8).
 3. Keep the Steam Deck Pack? Experimental, untested on a Deck; with its camera off it adds button prompts and an options page.
 4. First-game save on the card (free Help Matron weapons): keep it visible (default, saves ~30,000 bolts) — the guide covers both cases.
 5. Bolt farms: fresh decision for this game.
 6. Cover image (outstanding) and starting point (new game assumed).
+- 2026-12-22: `data.md` written (Stage 2 data pass 1). Weapon table, XP→health table, mod-shop table, Boldan clock and Challenge Mode rules decoded from the v2.00 dumps. Correction: Challenge Mode nanotech orbs heal ×4 (not ×2); enemies confirmed not tougher. Gaps (platinum bolts, boosts, skill points, ship upgrades, arena prizes) listed in data.md §4.
+- 2026-12-22: `data.md` §5 (data pass 2). Gameplay files decoded (`wad.py`, `mobys.py`). Settled: vendor prices (all vendors charge the weapon table; the 5 Fandom conflicts resolve to the game's values; first-game save makes owned first-game weapons free at the Help Matron); mod costs are platinum bolts, 40 in all; platinum bolts 37 placed + 3 space = 40 and Nanotech Boosts 10, both matching Fandom per planet; the game's 30-row skill list; Ship Shack prices (all upgrades 290 raritanium; parts 5 each, gated by skill-point count); what a new Challenge Mode game keeps and resets (arena progress resets). Open: arena/race/space prizes.

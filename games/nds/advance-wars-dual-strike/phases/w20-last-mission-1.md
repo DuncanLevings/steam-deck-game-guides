@@ -1,0 +1,14 @@
+---
+id: "w20-last-mission-1"
+title: "Last Mission (part 1 of 2)"
+spoilerTitle: "War Room map 20 (part 1 of 2)"
+summary: "War Room, full Speed up to day 30: win with an S rank."
+est: 60m
+---
+
+War Room, full Speed up to day 30: win with an S rank. This draft phase is awaiting step details.
+
+<!-- Stage 3 stub: planned steps (title · kind / priority · coverage). Steps are written in Stage 4.
+- Know the map: forces, targets and score plan · prep / required · -
+- Opening days · story / required · -
+-->

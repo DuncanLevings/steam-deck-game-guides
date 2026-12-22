@@ -4,27 +4,25 @@
 
 - Location: source-notes/ (git-ignored)
 - Backup/restore: not configured
-- Availability: not checked
+- Availability: extraction notes in own words, no page captures, plus decoded data and tools. All web sources read 2026-12-22, S201, S203 and S205 to S209 in the built-in browser.
 
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
+Counts were checked against D001.
 
 ## Sources
 
-Add one entry per stable source ID:
+| ID | Source | Version | Reviewed | Not covered |
+|---|---|---|---|---|
+| S201 | darkSpyro: achievements https://www.darkspyro.net/reignited/yearachievements/ , walkthrough https://www.darkspyro.net/year/sunrise/ and its midday, evening and midnight pages, skill points /year/skill/ , skateboarding /year/skateboard/ | Achievements: Reignited. Skateboarding: both. Rest: 2000 original | All of those; S201-darkspyro.md | - |
+| S202 | Gamepressure, https://www.gamepressure.com/spyro-reignited-trilogy/ | Reignited, console | All 44 pages for this game; S202-gamepressure.md. Pictures not viewed. The site limits quick requests, so read it slowly | No egg names or skill points. The Sparx levels only have an overview. Speedway pages leave out eggs and gems |
+| S203 | PowerPyx, https://www.powerpyx.com/spyro-3-year-of-the-dragon-trophy-guide-roadmap/ and its all skill points page | Reignited, console | Whole guide and comments; S203-achievements-skillpoints.md | - |
+| S204 | SpyroCrashJak's FAQ, https://www.video-games-museum.com/en/faqs/Playstation/28824-Spyro-Year-of-the-Dragon.pdf . Gaps filled from dark52's FAQ, file 28823 there | 2000 original, UK | First: whole walkthrough. Second: in part; S204-original-walkthrough.md | Thin on Sgt. Byrd's part of Molten Crater, Starfish Reef and the glides in Frozen Altars |
+| S205 | Spyro Wiki (independent), https://spyrowiki.com | Both versions | Game, level, boss, Sparx and Moneybags pages; S205-spyrowiki.md | - |
+| S206 | GamesHedge: trophies https://www.gameshedge.com/spyro-3-year-dragon-trophy-achievements-guide/ and skill points | Reignited, console | Both; in S203's notes file. Follows S203, so not counted as independent | - |
+| S207 | Push Square: skill points and bosses | Reignited, console | Both; in S203's notes file | - |
+| S208 | SteamAH, all 50 skill points, https://steamah.com/spyro-reignited-trilogy-all-50-skill-points/ | PC | This game's part; in S203's notes file | Its pictures |
+| S209 | Tom's Guide, https://www.tomsguide.com/us/spyro-reignited-trilogy-skill-points-guide,review-5937.html | Reignited, console | This game's part; in S203's notes file | - |
+| D001 | The game's own files, build 3849171 | Steam | See data.md | Script logic |
 
-### S001 — <title>
+Device sources S005, S006, S013 and S014 are in the first game's manifest.
 
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
-
-A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
+**Complete walkthroughs reviewed:** S201, S202 (this version, without the Sparx levels) and S204, on top of validated game data. S205 gives a second description of every egg.

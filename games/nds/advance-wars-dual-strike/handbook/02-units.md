@@ -1,17 +1,15 @@
 ---
 id: "02-units"
-title: "Units and economy"
-summary: "Planned reference for units and economy."
+title: "Units and damage"
+summary: "Planned reference: reading the damage chart, land units, sea units, air units, building, joining and repairs."
 ---
 
-## Unit roles and damage
+## Reading the damage chart
 
-Draft section awaiting research.
+## Land units
 
-## Movement, terrain, and Fog of War
+## Sea units
 
-Draft section awaiting research.
+## Air units
 
-## Captures, income, production, and supply
-
-Draft section awaiting research.
+## Building, joining and repairs

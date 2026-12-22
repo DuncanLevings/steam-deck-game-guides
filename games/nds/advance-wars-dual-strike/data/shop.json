@@ -1,0 +1,909 @@
+{
+ "id": "shop",
+ "entries": [
+  {
+   "id": "co-sasha",
+   "name": "Sasha",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 600,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "co-grimm",
+   "name": "Grimm",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 600,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "co-javier",
+   "name": "Javier",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 600,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "co-nell",
+   "name": "Nell",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-hachi",
+   "name": "Hachi",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-flak",
+   "name": "Flak",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-lash",
+   "name": "Lash",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-adder",
+   "name": "Adder",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-hawke",
+   "name": "Hawke",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-jugger",
+   "name": "Jugger",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 3000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-koal",
+   "name": "Koal",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 3500,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-kindle",
+   "name": "Kindle",
+   "firstSeen": "n10-black-boats-ahoy",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 4000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-von-bolt",
+   "name": "Von Bolt",
+   "firstSeen": "n20-muck-amok",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 5000,
+   "needs": "Clear the Hard Campaign"
+  },
+  {
+   "id": "combat-co-flak",
+   "name": "Flak",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 1000,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "combat-co-lash",
+   "name": "Lash",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 1500,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "combat-co-adder",
+   "name": "Adder",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 2000,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "combat-co-hawke",
+   "name": "Hawke",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 2500,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "colour-andy",
+   "name": "Andy",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-max",
+   "name": "Max",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sami",
+   "name": "Sami",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-rachel",
+   "name": "Rachel",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-nell",
+   "name": "Nell",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-hachi",
+   "name": "Hachi",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-olaf",
+   "name": "Olaf",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-grit",
+   "name": "Grit",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-colin",
+   "name": "Colin",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sasha",
+   "name": "Sasha",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-kanbei",
+   "name": "Kanbei",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sonja",
+   "name": "Sonja",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sensei",
+   "name": "Sensei",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-grimm",
+   "name": "Grimm",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-eagle",
+   "name": "Eagle",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-drake",
+   "name": "Drake",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-jess",
+   "name": "Jess",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-javier",
+   "name": "Javier",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-flak",
+   "name": "Flak",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-lash",
+   "name": "Lash",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-adder",
+   "name": "Adder",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-hawke",
+   "name": "Hawke",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-jugger",
+   "name": "Jugger",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-koal",
+   "name": "Koal",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-kindle",
+   "name": "Kindle",
+   "firstSeen": "n10-black-boats-ahoy",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-von-bolt",
+   "name": "Von Bolt",
+   "firstSeen": "n20-muck-amok",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "oozium",
+   "name": "Oozium",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 1000,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "hard-campaign",
+   "name": "Hard Campaign",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "sound-room",
+   "name": "Sound Room",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "gallery",
+   "name": "Gallery",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "money-champion",
+   "name": "Money Champion Course",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 1000,
+   "needs": "Clear the Money Survival Basic Course"
+  },
+  {
+   "id": "turn-champion",
+   "name": "Turn Champion Course",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 1000,
+   "needs": "Clear the Turn Survival Basic Course"
+  },
+  {
+   "id": "time-champion",
+   "name": "Time Champion Course",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 1000,
+   "needs": "Clear the Time Survival Basic Course"
+  },
+  {
+   "id": "hard-combat",
+   "name": "Hard Combat",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "modes and extras",
+   "price": 1500,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "map-little-lion",
+   "name": "Little Lion",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-megalopolis",
+   "name": "Megalopolis",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-pipeline",
+   "name": "Pipeline",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-rabbit-island",
+   "name": "Rabbit Island",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-watery-downs",
+   "name": "Watery Downs",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-fortress-isle",
+   "name": "Fortress Isle",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-treble-ridge",
+   "name": "Treble Ridge",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-four-acres",
+   "name": "Four Acres",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-final-battle",
+   "name": "Final Battle",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-silo-nation",
+   "name": "Silo Nation",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 1000,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-risky-duo",
+   "name": "Risky Duo",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 1000,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-helix-peninsula",
+   "name": "Helix Peninsula",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 1000,
+   "needs": "War Room map"
+  },
+  {
+   "id": "map-trifecta-isles",
+   "name": "Trifecta Isles",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-ocean-prison",
+   "name": "Ocean Prison",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-narrow-ridge",
+   "name": "Narrow Ridge",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-deadlakes",
+   "name": "Deadlakes",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-no-exit-isles",
+   "name": "No-Exit Isles",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-arrow-point",
+   "name": "Arrow Point",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-crater-reef",
+   "name": "Crater Reef",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-lost-road",
+   "name": "Lost Road",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-capital-clash",
+   "name": "Capital Clash",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-islands-agogo",
+   "name": "Islands Agogo",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-grand-battle",
+   "name": "Grand Battle",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-pipes-aplenty",
+   "name": "Pipes Aplenty",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-frigid-finale",
+   "name": "Frigid Finale",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-fan-isle",
+   "name": "Fan Isle",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-gridlock-glen",
+   "name": "Gridlock Glen",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-kidney-island",
+   "name": "Kidney Island",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-marine-cross",
+   "name": "Marine Cross",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-axle-roads",
+   "name": "Axle Roads",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-worm-canal",
+   "name": "Worm Canal",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-broken-land",
+   "name": "Broken Land",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-rough-terrain",
+   "name": "Rough Terrain",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-deep-forest",
+   "name": "Deep Forest",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-scramble-isle",
+   "name": "Scramble Isle",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-danger-pool",
+   "name": "Danger Pool",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-dark-city",
+   "name": "Dark City",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-clover-pond",
+   "name": "Clover Pond",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  },
+  {
+   "id": "map-cross-cape",
+   "name": "Cross Cape",
+   "tags": [
+    "maps"
+   ],
+   "kind": "maps",
+   "price": 500,
+   "needs": "Versus map"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+---
+id: "s05-turn-champion-3"
+title: "Turn Survival: Champion Course (part 3 of 3)"
+spoilerTitle: "Turn Survival: Champion Course (part 3 of 3)"
+summary: "Turn Survival: Champion Course: clear it with an S rank."
+est: 80m
+---
+
+Turn Survival: Champion Course: clear it with an S rank. This draft phase is awaiting step details.
+
+<!-- Stage 3 stub: planned steps (title · kind / priority · coverage). Steps are written in Stage 4.
+- Carry on from the save · prep / required · -
+- Clear Turn Survival: Champion Course · side / recommended · survival-turn-champion
+-->

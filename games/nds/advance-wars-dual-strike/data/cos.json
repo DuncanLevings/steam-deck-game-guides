@@ -1,0 +1,388 @@
+{
+ "id": "cos",
+ "entries": [
+  {
+   "id": "jake",
+   "name": "Jake",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "110 attack from Plains.",
+   "power": "Beat Down: 130 attack from Plains in total, and vehicles that fire from range reach 1 tile further.",
+   "superPower": "Block Rock: 150 attack from Plains in total, vehicles move 2 further, and ranged ones reach 1 further.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Rachel](db:cos/rachel) 120%, [Jess](db:cos/jess) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "Properties repair 1 HP more, if you can pay for it.",
+   "power": "Lucky Lass: random bonus damage up to 40.",
+   "superPower": "Covering Fire: three missiles, 3 HP each to everything within 2 tiles.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Nell](db:cos/nell) 130%, [Jake](db:cos/jake) 120%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "andy",
+   "name": "Andy",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "No strength and no weakness.",
+   "power": "Hyper Repair: all units recover 2 HP.",
+   "superPower": "Hyper Upgrade: all units recover 5 HP, move 1 further and attack at 130.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Eagle](db:cos/eagle) 115%, [Max](db:cos/max) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "max",
+   "name": "Max",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "Direct attacks other than foot soldiers have 120 attack. Ranged units reach 1 tile less.",
+   "power": "Max Force: those direct units attack at 160.",
+   "superPower": "Max Blast: those direct units attack at 190.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Andy](db:cos/andy) 110%, [Grit](db:cos/grit) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "sami",
+   "name": "Sami",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "Foot soldiers have 120 attack and capture half as fast again. Other direct units have 90.",
+   "power": "Double Time: foot soldiers move 1 further and attack at 160.",
+   "superPower": "Victory March: foot soldiers move 2 further, attack at 190 and capture anything in one turn, whatever their HP.",
+   "stars": "3 for the Power, 8 for the Super Power",
+   "partners": "[Eagle](db:cos/eagle) 120%, [Sonja](db:cos/sonja) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "nell",
+   "name": "Nell",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "Random bonus damage up to 20 instead of 10.",
+   "power": "Lucky Star: up to 60.",
+   "superPower": "Lady Luck: up to 100.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Rachel](db:cos/rachel) 130%",
+   "unlock": "Clear the Normal Campaign, then buy for 2,000 points"
+  },
+  {
+   "id": "hachi",
+   "name": "Hachi",
+   "tags": [
+    "orange-star"
+   ],
+   "army": "Orange Star",
+   "day": "Units cost 10% less.",
+   "power": "Barter: units cost half.",
+   "superPower": "Merchant Union: units cost half, and your cities can build ground units.",
+   "stars": "3 for the Power, 5 for the Super Power",
+   "partners": "None at 110% or more",
+   "unlock": "Clear the Normal Campaign, then buy for 2,000 points"
+  },
+  {
+   "id": "olaf",
+   "name": "Olaf",
+   "tags": [
+    "blue-moon"
+   ],
+   "army": "Blue Moon",
+   "day": "Snow does not slow Olaf, and gives 120 attack.",
+   "power": "Blizzard: snow for 2 days.",
+   "superPower": "Winter Fury: snow for 2 days, and 2 HP of damage to every enemy.",
+   "stars": "3 for the Power, 7 for the Super Power",
+   "partners": "[Grit](db:cos/grit) 115%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "grit",
+   "name": "Grit",
+   "tags": [
+    "blue-moon"
+   ],
+   "army": "Blue Moon",
+   "day": "Ranged units have 120 attack and reach 1 tile further. Direct units other than foot soldiers have 80.",
+   "power": "Snipe Attack: ranged units attack at 160 and reach 2 further in total.",
+   "superPower": "Super Snipe: ranged units attack at 160 and reach 3 further in total.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Olaf](db:cos/olaf) 115%, [Max](db:cos/max) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "colin",
+   "name": "Colin",
+   "tags": [
+    "blue-moon"
+   ],
+   "army": "Blue Moon",
+   "day": "Units cost 20% less and have 90 attack.",
+   "power": "Gold Rush: your funds grow by half.",
+   "superPower": "Power of Money: 1% more attack for every 300 G you hold.",
+   "stars": "2 for the Power, 6 for the Super Power",
+   "partners": "[Sasha](db:cos/sasha) 130%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "sasha",
+   "name": "Sasha",
+   "tags": [
+    "blue-moon"
+   ],
+   "army": "Blue Moon",
+   "day": "100 G more from every property that earns income.",
+   "power": "Market Crash: drains the enemy gauges. The more funds you hold, the more they lose.",
+   "superPower": "War Bonds: half the value of the damage you deal comes back as funds.",
+   "stars": "2 for the Power, 6 for the Super Power",
+   "partners": "[Colin](db:cos/colin) 130%",
+   "unlock": "Clear Normal mission 22, then buy for 600 points"
+  },
+  {
+   "id": "kanbei",
+   "name": "Kanbei",
+   "tags": [
+    "yellow-comet"
+   ],
+   "army": "Yellow Comet",
+   "day": "120 attack and defence. Units cost 20% more.",
+   "power": "Morale Boost: 160 attack, 130 defence.",
+   "superPower": "Samurai Spirit: 160 attack and defence, and counterattacks hit twice as hard.",
+   "stars": "4 for the Power, 7 for the Super Power",
+   "partners": "[Sonja](db:cos/sonja) 130%, [Javier](db:cos/javier) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "sonja",
+   "name": "Sonja",
+   "tags": [
+    "yellow-comet"
+   ],
+   "army": "Yellow Comet",
+   "day": "1 more vision, enemies cannot see your HP, and enemy terrain cover counts 1 star less. Your damage can roll slightly low.",
+   "power": "Enhanced Vision: 2 more vision, sees into forests and reefs, and enemy cover counts 2 stars less.",
+   "superPower": "Counter Break: the same with 3 stars less, and your units strike first when attacked.",
+   "stars": "3 for the Power, 5 for the Super Power",
+   "partners": "[Kanbei](db:cos/kanbei) 130%, [Sami](db:cos/sami) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "sensei",
+   "name": "Sensei",
+   "tags": [
+    "yellow-comet"
+   ],
+   "army": "Yellow Comet",
+   "day": "Copters have 150 attack, foot soldiers 110, ships 90. Transports move 1 further.",
+   "power": "Copter Command: copters attack at 180, and every free city you own gets a ready Infantry with 9 HP.",
+   "superPower": "Airborne Assault: the same, with Mechs instead of Infantry.",
+   "stars": "2 for the Power, 6 for the Super Power",
+   "partners": "[Grimm](db:cos/grimm) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "grimm",
+   "name": "Grimm",
+   "tags": [
+    "yellow-comet"
+   ],
+   "army": "Yellow Comet",
+   "day": "130 attack, 80 defence.",
+   "power": "Knuckleduster: 160 attack, 90 defence.",
+   "superPower": "Haymaker: 190 attack, 90 defence.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Sensei](db:cos/sensei) 110%",
+   "unlock": "Clear Normal mission 22, then buy for 600 points"
+  },
+  {
+   "id": "eagle",
+   "name": "Eagle",
+   "tags": [
+    "green-earth"
+   ],
+   "army": "Green Earth",
+   "day": "Aircraft have 120 attack and use less fuel. Ships have 90.",
+   "power": "Lightning Drive: every unit except foot soldiers acts again, but attacks weakly.",
+   "superPower": "Lightning Strike: every unit except foot soldiers acts again at full strength.",
+   "stars": "3 for the Power, 9 for the Super Power",
+   "partners": "[Sami](db:cos/sami) 120%, [Andy](db:cos/andy) 115%, [Drake](db:cos/drake) 115%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "drake",
+   "name": "Drake",
+   "tags": [
+    "green-earth"
+   ],
+   "army": "Green Earth",
+   "day": "Ships have 120 attack. Aircraft have 90.",
+   "power": "Tsunami: 1 HP of damage to every enemy, and their fuel is halved.",
+   "superPower": "Typhoon: 2 HP of damage, fuel halved, and it starts to rain.",
+   "stars": "4 for the Power, 7 for the Super Power",
+   "partners": "[Eagle](db:cos/eagle) 115%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "jess",
+   "name": "Jess",
+   "tags": [
+    "green-earth"
+   ],
+   "army": "Green Earth",
+   "day": "Vehicles have 120 attack. Ships and aircraft have 90.",
+   "power": "Turbo Charge: vehicles attack at 150 and move 1 further. Everything is resupplied.",
+   "superPower": "Overdrive: vehicles attack at 170 and move 2 further. Everything is resupplied.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Jake](db:cos/jake) 110%, [Javier](db:cos/javier) 110%",
+   "unlock": "From the start"
+  },
+  {
+   "id": "javier",
+   "name": "Javier",
+   "tags": [
+    "green-earth"
+   ],
+   "army": "Green Earth",
+   "day": "120 defence against ranged attacks. Com Towers also raise defence.",
+   "power": "Tower Shield: 150 defence against ranged attacks, and towers count for more.",
+   "superPower": "Tower of Power: 170 defence against ranged attacks, and towers count for more still.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Jess](db:cos/jess) 110%, [Kanbei](db:cos/kanbei) 110%",
+   "unlock": "Clear Normal mission 22, then buy for 600 points"
+  },
+  {
+   "id": "flak",
+   "name": "Flak",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "Damage swings by up to 25 above or 10 below.",
+   "power": "Brute Force: up to 50 above or 20 below.",
+   "superPower": "Barbaric Blow: up to 90 above or 40 below.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "[Lash](db:cos/lash) 110%",
+   "unlock": "Clear the Normal Campaign, then buy for 1,000 points"
+  },
+  {
+   "id": "lash",
+   "name": "Lash",
+   "firstSeen": "n03-max-attacks",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "5 more attack for every star of cover the unit stands on.",
+   "power": "Terrain Tactics: all terrain costs 1 movement.",
+   "superPower": "Prime Tactics: the same, and cover stars count double.",
+   "stars": "4 for the Power, 7 for the Super Power",
+   "partners": "[Flak](db:cos/flak) 110%, [Hawke](db:cos/hawke) 110%",
+   "unlock": "Clear the Normal Campaign, then buy for 1,000 points"
+  },
+  {
+   "id": "adder",
+   "name": "Adder",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "No strength and no weakness.",
+   "power": "Sideslip: all units move 1 further.",
+   "superPower": "Sidewinder: all units move 2 further.",
+   "stars": "2 for the Power, 5 for the Super Power",
+   "partners": "[Koal](db:cos/koal) 110%",
+   "unlock": "Clear the Normal Campaign, then buy for 1,000 points"
+  },
+  {
+   "id": "hawke",
+   "name": "Hawke",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "110 attack.",
+   "power": "Black Wave: 1 HP of damage to every enemy, and your units recover 1 HP.",
+   "superPower": "Black Storm: 2 HP of damage to every enemy, and your units recover 2 HP.",
+   "stars": "5 for the Power, 9 for the Super Power",
+   "partners": "[Lash](db:cos/lash) 110%",
+   "unlock": "Clear the Normal Campaign, then buy for 1,000 points"
+  },
+  {
+   "id": "jugger",
+   "name": "Jugger",
+   "firstSeen": "n02-the-new-black",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "Damage swings by up to 30 above or 15 below.",
+   "power": "Overclock: up to 55 above or 25 below.",
+   "superPower": "System Crash: up to 95 above or 45 below.",
+   "stars": "3 for the Power, 7 for the Super Power",
+   "partners": "[Koal](db:cos/koal) 110%",
+   "unlock": "Clear the Normal Campaign, then buy for 3,000 points"
+  },
+  {
+   "id": "koal",
+   "name": "Koal",
+   "firstSeen": "n05-neverending-war",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "110 attack from Roads.",
+   "power": "Forced March: all units move 1 further. 130 attack from Roads in total.",
+   "superPower": "Trail of Woe: all units move 2 further. 140 attack from Roads in total.",
+   "stars": "3 for the Power, 5 for the Super Power",
+   "partners": "[Adder](db:cos/adder) 110%, [Jugger](db:cos/jugger) 110%",
+   "unlock": "Clear the Normal Campaign, then buy for 3,500 points"
+  },
+  {
+   "id": "kindle",
+   "name": "Kindle",
+   "firstSeen": "n10-black-boats-ahoy",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "140 attack from any property.",
+   "power": "Urban Blight: 3 HP of damage to enemies on properties. 190 attack from properties in total.",
+   "superPower": "High Society: 230 attack from properties in total, and 3% more attack everywhere for each property you own.",
+   "stars": "3 for the Power, 6 for the Super Power",
+   "partners": "None at 110% or more",
+   "unlock": "Clear the Normal Campaign, then buy for 4,000 points"
+  },
+  {
+   "id": "von-bolt",
+   "name": "Von Bolt",
+   "firstSeen": "n20-muck-amok",
+   "tags": [
+    "black-hole"
+   ],
+   "army": "Black Hole",
+   "day": "110 attack and defence.",
+   "power": "None.",
+   "superPower": "Ex Machina: 3 HP of damage to everything within 2 tiles of one spot, and those units miss their next turn.",
+   "stars": "10 for the Super Power",
+   "partners": "None at 110% or more",
+   "unlock": "Clear the Hard Campaign, then buy for 5,000 points"
+  }
+ ]
+}

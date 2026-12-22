@@ -1,4 +1,3298 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "medal-total-play-time-1",
+      "name": "Total play time: 10 hours",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-play-time-2",
+      "name": "Total play time: 20 hours",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-play-time-3",
+      "name": "Total play time: 50 hours",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-number-of-turns-1",
+      "name": "Total number of turns: 500",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-number-of-turns-2",
+      "name": "Total number of turns: 1,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-number-of-turns-3",
+      "name": "Total number of turns: 3,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-points-earned-1",
+      "name": "Total points earned: 10,000",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-points-earned-2",
+      "name": "Total points earned: 20,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-points-earned-3",
+      "name": "Total points earned: 50,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-campaign-cleared-1",
+      "name": "Campaign cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-campaign-cleared-2",
+      "name": "Campaign cleared: 2",
+      "desc": "History goal 2 of 3.",
+      "excluded": "Needs two more full playthroughs of the Campaign; a reloaded save does not count as another clear (owner, 2026-12-22)"
+    },
+    {
+      "id": "medal-campaign-cleared-3",
+      "name": "Campaign cleared: 3",
+      "desc": "History goal 3 of 3.",
+      "excluded": "Needs two more full playthroughs of the Campaign; a reloaded save does not count as another clear (owner, 2026-12-22)"
+    },
+    {
+      "id": "medal-hard-campaign-cleared-1",
+      "name": "Hard Campaign cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-hard-campaign-cleared-2",
+      "name": "Hard Campaign cleared: 2",
+      "desc": "History goal 2 of 3.",
+      "excluded": "Needs two more full playthroughs of the Campaign; a reloaded save does not count as another clear (owner, 2026-12-22)"
+    },
+    {
+      "id": "medal-hard-campaign-cleared-3",
+      "name": "Hard Campaign cleared: 3",
+      "desc": "History goal 3 of 3.",
+      "excluded": "Needs two more full playthroughs of the Campaign; a reloaded save does not count as another clear (owner, 2026-12-22)"
+    },
+    {
+      "id": "medal-money-survival-cleared-1",
+      "name": "Money Survival cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-money-survival-cleared-2",
+      "name": "Money Survival cleared: 3",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-money-survival-cleared-3",
+      "name": "Money Survival cleared: 6",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-turn-survival-cleared-1",
+      "name": "Turn Survival cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-turn-survival-cleared-2",
+      "name": "Turn Survival cleared: 3",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-turn-survival-cleared-3",
+      "name": "Turn Survival cleared: 6",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-time-survival-cleared-1",
+      "name": "Time Survival cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-time-survival-cleared-2",
+      "name": "Time Survival cleared: 3",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-time-survival-cleared-3",
+      "name": "Time Survival cleared: 6",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-money-maps-cleared-1",
+      "name": "Money maps cleared: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-money-maps-cleared-2",
+      "name": "Money maps cleared: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-money-maps-cleared-3",
+      "name": "Money maps cleared: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-turn-maps-cleared-1",
+      "name": "Turn maps cleared: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-turn-maps-cleared-2",
+      "name": "Turn maps cleared: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-turn-maps-cleared-3",
+      "name": "Turn maps cleared: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-time-maps-cleared-1",
+      "name": "Time maps cleared: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-time-maps-cleared-2",
+      "name": "Time maps cleared: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-time-maps-cleared-3",
+      "name": "Time maps cleared: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-s-rankings-1",
+      "name": "S rankings: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-s-rankings-2",
+      "name": "S rankings: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-s-rankings-3",
+      "name": "S rankings: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-a-rankings-1",
+      "name": "A rankings: 40",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-a-rankings-2",
+      "name": "A rankings: 80",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-a-rankings-3",
+      "name": "A rankings: 200",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-b-rankings-1",
+      "name": "B rankings: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-b-rankings-2",
+      "name": "B rankings: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-b-rankings-3",
+      "name": "B rankings: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-c-rankings-1",
+      "name": "C rankings: 5",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-c-rankings-2",
+      "name": "C rankings: 10",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-c-rankings-3",
+      "name": "C rankings: 30",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-won-by-hq-capture-1",
+      "name": "Won by HQ Capture: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-won-by-hq-capture-2",
+      "name": "Won by HQ Capture: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-won-by-hq-capture-3",
+      "name": "Won by HQ Capture: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-won-by-rout-1",
+      "name": "Won by Rout: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-won-by-rout-2",
+      "name": "Won by Rout: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-won-by-rout-3",
+      "name": "Won by Rout: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-defeats-1",
+      "name": "Defeats: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-defeats-2",
+      "name": "Defeats: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-defeats-3",
+      "name": "Defeats: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-ranking-of-all-cos-1",
+      "name": "Total ranking of all COs: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-ranking-of-all-cos-2",
+      "name": "Total ranking of all COs: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-total-ranking-of-all-cos-3",
+      "name": "Total ranking of all COs: 500",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-funds-spent-1",
+      "name": "Funds spent: 500,000",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-funds-spent-2",
+      "name": "Funds spent: 1,000,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-funds-spent-3",
+      "name": "Funds spent: 5,000,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-damage-inflicted-1",
+      "name": "Damage inflicted: 500,000",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-damage-inflicted-2",
+      "name": "Damage inflicted: 1,000,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-damage-inflicted-3",
+      "name": "Damage inflicted: 5,000,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-co-powers-used-1",
+      "name": "CO Powers used: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-co-powers-used-2",
+      "name": "CO Powers used: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-co-powers-used-3",
+      "name": "CO Powers used: 250",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-super-co-powers-used-1",
+      "name": "Super CO Powers used: 40",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-super-co-powers-used-2",
+      "name": "Super CO Powers used: 80",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-super-co-powers-used-3",
+      "name": "Super CO Powers used: 200",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-tag-powers-used-1",
+      "name": "Tag Powers used: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-tag-powers-used-2",
+      "name": "Tag Powers used: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-tag-powers-used-3",
+      "name": "Tag Powers used: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-cos-tagged-in-1",
+      "name": "COs tagged in: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-cos-tagged-in-2",
+      "name": "COs tagged in: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-cos-tagged-in-3",
+      "name": "COs tagged in: 200",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-direct-attacks-1",
+      "name": "Direct attacks: 1,500",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-direct-attacks-2",
+      "name": "Direct attacks: 3,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-direct-attacks-3",
+      "name": "Direct attacks: 7,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-indirect-attacks-1",
+      "name": "Indirect attacks: 500",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-indirect-attacks-2",
+      "name": "Indirect attacks: 1,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-indirect-attacks-3",
+      "name": "Indirect attacks: 2,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-silos-used-1",
+      "name": "Silos used: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-silos-used-2",
+      "name": "Silos used: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-silos-used-3",
+      "name": "Silos used: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-bases-captured-1",
+      "name": "Bases captured: 500",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-bases-captured-2",
+      "name": "Bases captured: 1,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-bases-captured-3",
+      "name": "Bases captured: 3,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-sent-to-top-screen-1",
+      "name": "Units sent to top screen: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-sent-to-top-screen-2",
+      "name": "Units sent to top screen: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-sent-to-top-screen-3",
+      "name": "Units sent to top screen: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-supplied-repaired-1",
+      "name": "Supplied/repaired: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-supplied-repaired-2",
+      "name": "Supplied/repaired: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-supplied-repaired-3",
+      "name": "Supplied/repaired: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-joined-1",
+      "name": "Units joined: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-joined-2",
+      "name": "Units joined: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-joined-3",
+      "name": "Units joined: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-loaded-1",
+      "name": "Units loaded: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-loaded-2",
+      "name": "Units loaded: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-loaded-3",
+      "name": "Units loaded: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-dropped-off-1",
+      "name": "Units dropped off: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-dropped-off-2",
+      "name": "Units dropped off: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-dropped-off-3",
+      "name": "Units dropped off: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-deleted-1",
+      "name": "Units deleted: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-deleted-2",
+      "name": "Units deleted: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-deleted-3",
+      "name": "Units deleted: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-ambushes-encountered-1",
+      "name": "Ambushes encountered: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-ambushes-encountered-2",
+      "name": "Ambushes encountered: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-ambushes-encountered-3",
+      "name": "Ambushes encountered: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-number-of-steps-taken-1",
+      "name": "Number of steps taken: 5,000",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-number-of-steps-taken-2",
+      "name": "Number of steps taken: 10,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-number-of-steps-taken-3",
+      "name": "Number of steps taken: 25,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-moved-1",
+      "name": "Units moved: 10,000",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-moved-2",
+      "name": "Units moved: 20,000",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-units-moved-3",
+      "name": "Units moved: 50,000",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-normal-combat-cleared-1",
+      "name": "Normal Combat cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-normal-combat-cleared-2",
+      "name": "Normal Combat cleared: 3",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-normal-combat-cleared-3",
+      "name": "Normal Combat cleared: 6",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-hard-combat-cleared-1",
+      "name": "Hard Combat cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-hard-combat-cleared-2",
+      "name": "Hard Combat cleared: 2",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-hard-combat-cleared-3",
+      "name": "Hard Combat cleared: 3",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-brutal-combat-cleared-1",
+      "name": "Brutal Combat cleared: 1",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-brutal-combat-cleared-2",
+      "name": "Brutal Combat cleared: 2",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-brutal-combat-cleared-3",
+      "name": "Brutal Combat cleared: 3",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-foes-defeated-in-combat-1",
+      "name": "Foes defeated in Combat: 300",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-foes-defeated-in-combat-2",
+      "name": "Foes defeated in Combat: 600",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-foes-defeated-in-combat-3",
+      "name": "Foes defeated in Combat: 1,200",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-times-youve-lost-combat-1",
+      "name": "Times you've lost Combat: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-times-youve-lost-combat-2",
+      "name": "Times you've lost Combat: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-times-youve-lost-combat-3",
+      "name": "Times you've lost Combat: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-infantry-1",
+      "name": "Built infantry: 150",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-infantry-2",
+      "name": "Built infantry: 300",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-infantry-3",
+      "name": "Built infantry: 700",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-mechs-1",
+      "name": "Built mechs: 100",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-mechs-2",
+      "name": "Built mechs: 200",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-mechs-3",
+      "name": "Built mechs: 500",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-recon-1",
+      "name": "Built recon: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-recon-2",
+      "name": "Built recon: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-recon-3",
+      "name": "Built recon: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-anti-air-1",
+      "name": "Built anti-air: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-anti-air-2",
+      "name": "Built anti-air: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-anti-air-3",
+      "name": "Built anti-air: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-tanks-1",
+      "name": "Built tanks: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-tanks-2",
+      "name": "Built tanks: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-tanks-3",
+      "name": "Built tanks: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-md-tanks-1",
+      "name": "Built Md tanks: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-md-tanks-2",
+      "name": "Built Md tanks: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-md-tanks-3",
+      "name": "Built Md tanks: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-neotanks-1",
+      "name": "Built neotanks: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-neotanks-2",
+      "name": "Built neotanks: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-neotanks-3",
+      "name": "Built neotanks: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-megatanks-1",
+      "name": "Built megatanks: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-megatanks-2",
+      "name": "Built megatanks: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-megatanks-3",
+      "name": "Built megatanks: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-artillery-1",
+      "name": "Built artillery: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-artillery-2",
+      "name": "Built artillery: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-artillery-3",
+      "name": "Built artillery: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-rockets-1",
+      "name": "Built rockets: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-rockets-2",
+      "name": "Built rockets: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-rockets-3",
+      "name": "Built rockets: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-missile-1",
+      "name": "Built missile: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-missile-2",
+      "name": "Built missile: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-missile-3",
+      "name": "Built missile: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-piperunners-1",
+      "name": "Built piperunners: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-piperunners-2",
+      "name": "Built piperunners: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-piperunners-3",
+      "name": "Built piperunners: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-apcs-1",
+      "name": "Built APCs: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-apcs-2",
+      "name": "Built APCs: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-apcs-3",
+      "name": "Built APCs: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-fighters-1",
+      "name": "Built fighters: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-fighters-2",
+      "name": "Built fighters: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-fighters-3",
+      "name": "Built fighters: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-bombers-1",
+      "name": "Built bombers: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-bombers-2",
+      "name": "Built bombers: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-bombers-3",
+      "name": "Built bombers: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-stealth-1",
+      "name": "Built stealth: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-stealth-2",
+      "name": "Built stealth: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-stealth-3",
+      "name": "Built stealth: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-black-bombs-1",
+      "name": "Built black bombs: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-black-bombs-2",
+      "name": "Built black bombs: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-black-bombs-3",
+      "name": "Built black bombs: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-b-copters-1",
+      "name": "Built B copters: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-b-copters-2",
+      "name": "Built B copters: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-b-copters-3",
+      "name": "Built B copters: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-t-copters-1",
+      "name": "Built T copters: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-t-copters-2",
+      "name": "Built T copters: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-t-copters-3",
+      "name": "Built T copters: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-battleships-1",
+      "name": "Built battleships: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-battleships-2",
+      "name": "Built battleships: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-battleships-3",
+      "name": "Built battleships: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-carriers-1",
+      "name": "Built carriers: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-carriers-2",
+      "name": "Built carriers: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-carriers-3",
+      "name": "Built carriers: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-cruisers-1",
+      "name": "Built cruisers: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-cruisers-2",
+      "name": "Built cruisers: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-cruisers-3",
+      "name": "Built cruisers: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-subs-1",
+      "name": "Built subs: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-subs-2",
+      "name": "Built subs: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-subs-3",
+      "name": "Built subs: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-landers-1",
+      "name": "Built landers: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-landers-2",
+      "name": "Built landers: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-landers-3",
+      "name": "Built landers: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-black-boats-1",
+      "name": "Built black boats: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-black-boats-2",
+      "name": "Built black boats: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-built-black-boats-3",
+      "name": "Built black boats: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-infantry-1",
+      "name": "Destroyed infantry: 150",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-infantry-2",
+      "name": "Destroyed infantry: 300",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-infantry-3",
+      "name": "Destroyed infantry: 700",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-mechs-1",
+      "name": "Destroyed mechs: 100",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-mechs-2",
+      "name": "Destroyed mechs: 200",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-mechs-3",
+      "name": "Destroyed mechs: 500",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-recon-1",
+      "name": "Destroyed recon: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-recon-2",
+      "name": "Destroyed recon: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-recon-3",
+      "name": "Destroyed recon: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-anti-air-1",
+      "name": "Destroyed anti-air: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-anti-air-2",
+      "name": "Destroyed anti-air: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-anti-air-3",
+      "name": "Destroyed anti-air: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-tanks-1",
+      "name": "Destroyed tanks: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-tanks-2",
+      "name": "Destroyed tanks: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-tanks-3",
+      "name": "Destroyed tanks: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-md-tanks-1",
+      "name": "Destroyed Md tanks: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-md-tanks-2",
+      "name": "Destroyed Md tanks: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-md-tanks-3",
+      "name": "Destroyed Md tanks: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-neotanks-1",
+      "name": "Destroyed neotanks: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-neotanks-2",
+      "name": "Destroyed neotanks: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-neotanks-3",
+      "name": "Destroyed neotanks: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-megatanks-1",
+      "name": "Destroyed megatanks: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-megatanks-2",
+      "name": "Destroyed megatanks: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-megatanks-3",
+      "name": "Destroyed megatanks: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-artillery-1",
+      "name": "Destroyed artillery: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-artillery-2",
+      "name": "Destroyed artillery: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-artillery-3",
+      "name": "Destroyed artillery: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-rockets-1",
+      "name": "Destroyed rockets: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-rockets-2",
+      "name": "Destroyed rockets: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-rockets-3",
+      "name": "Destroyed rockets: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-missile-1",
+      "name": "Destroyed missile: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-missile-2",
+      "name": "Destroyed missile: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-missile-3",
+      "name": "Destroyed missile: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-piperunners-1",
+      "name": "Destroyed piperunners: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-piperunners-2",
+      "name": "Destroyed piperunners: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-piperunners-3",
+      "name": "Destroyed piperunners: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-apcs-1",
+      "name": "Destroyed APCs: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-apcs-2",
+      "name": "Destroyed APCs: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-apcs-3",
+      "name": "Destroyed APCs: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-fighters-1",
+      "name": "Destroyed fighters: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-fighters-2",
+      "name": "Destroyed fighters: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-fighters-3",
+      "name": "Destroyed fighters: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-bombers-1",
+      "name": "Destroyed bombers: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-bombers-2",
+      "name": "Destroyed bombers: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-bombers-3",
+      "name": "Destroyed bombers: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-stealth-1",
+      "name": "Destroyed stealth: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-stealth-2",
+      "name": "Destroyed stealth: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-stealth-3",
+      "name": "Destroyed stealth: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-bombs-1",
+      "name": "Destroyed black bombs: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-bombs-2",
+      "name": "Destroyed black bombs: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-bombs-3",
+      "name": "Destroyed black bombs: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-b-copters-1",
+      "name": "Destroyed B copters: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-b-copters-2",
+      "name": "Destroyed B copters: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-b-copters-3",
+      "name": "Destroyed B copters: 300",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-t-copters-1",
+      "name": "Destroyed T copters: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-t-copters-2",
+      "name": "Destroyed T copters: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-t-copters-3",
+      "name": "Destroyed T copters: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-battleships-1",
+      "name": "Destroyed battleships: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-battleships-2",
+      "name": "Destroyed battleships: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-battleships-3",
+      "name": "Destroyed battleships: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-carriers-1",
+      "name": "Destroyed carriers: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-carriers-2",
+      "name": "Destroyed carriers: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-carriers-3",
+      "name": "Destroyed carriers: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-cruisers-1",
+      "name": "Destroyed cruisers: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-cruisers-2",
+      "name": "Destroyed cruisers: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-cruisers-3",
+      "name": "Destroyed cruisers: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-subs-1",
+      "name": "Destroyed subs: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-subs-2",
+      "name": "Destroyed subs: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-subs-3",
+      "name": "Destroyed subs: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-landers-1",
+      "name": "Destroyed landers: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-landers-2",
+      "name": "Destroyed landers: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-landers-3",
+      "name": "Destroyed landers: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-boats-1",
+      "name": "Destroyed black boats: 30",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-boats-2",
+      "name": "Destroyed black boats: 60",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-boats-3",
+      "name": "Destroyed black boats: 150",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-cannons-1",
+      "name": "Destroyed black cannons: 5",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-cannons-2",
+      "name": "Destroyed black cannons: 10",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-cannons-3",
+      "name": "Destroyed black cannons: 30",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-obelisks-1",
+      "name": "Destroyed black obelisks: 2",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-obelisks-2",
+      "name": "Destroyed black obelisks: 5",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-obelisks-3",
+      "name": "Destroyed black obelisks: 10",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-minicannons-1",
+      "name": "Destroyed minicannons: 20",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-minicannons-2",
+      "name": "Destroyed minicannons: 40",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-minicannons-3",
+      "name": "Destroyed minicannons: 100",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-crystals-1",
+      "name": "Destroyed black crystals: 10",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-crystals-2",
+      "name": "Destroyed black crystals: 20",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-black-crystals-3",
+      "name": "Destroyed black crystals: 50",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-pipelines-1",
+      "name": "Destroyed pipelines: 20",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-pipelines-2",
+      "name": "Destroyed pipelines: 40",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-pipelines-3",
+      "name": "Destroyed pipelines: 100",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-oozium-238-1",
+      "name": "Destroyed oozium 238: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-oozium-238-2",
+      "name": "Destroyed oozium 238: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-destroyed-oozium-238-3",
+      "name": "Destroyed oozium 238: 200",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-enemy-cannon-strikes-1",
+      "name": "Enemy cannon strikes: 50",
+      "desc": "History goal 1 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-enemy-cannon-strikes-2",
+      "name": "Enemy cannon strikes: 100",
+      "desc": "History goal 2 of 3.",
+      "steps": []
+    },
+    {
+      "id": "medal-enemy-cannon-strikes-3",
+      "name": "Enemy cannon strikes: 200",
+      "desc": "History goal 3 of 3.",
+      "steps": []
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "s-n01",
+      "group": "S ranks: Normal Campaign",
+      "name": "Jake's Trial",
+      "desc": "Mission 1",
+      "steps": []
+    },
+    {
+      "id": "s-n02",
+      "group": "S ranks: Normal Campaign",
+      "name": "The New Black",
+      "desc": "Mission 2",
+      "steps": []
+    },
+    {
+      "id": "s-n03",
+      "group": "S ranks: Normal Campaign",
+      "name": "Max Attacks",
+      "desc": "Mission 3",
+      "steps": []
+    },
+    {
+      "id": "s-n04",
+      "group": "S ranks: Normal Campaign",
+      "name": "Reclaim the Skies",
+      "desc": "Mission 4",
+      "steps": []
+    },
+    {
+      "id": "s-n05",
+      "group": "S ranks: Normal Campaign",
+      "name": "Neverending War",
+      "desc": "Mission 5",
+      "steps": []
+    },
+    {
+      "id": "s-n06",
+      "group": "S ranks: Normal Campaign",
+      "name": "The Ocean Blue",
+      "desc": "Mission 6",
+      "steps": []
+    },
+    {
+      "id": "s-n07",
+      "group": "S ranks: Normal Campaign",
+      "name": "Fog Rolls In",
+      "desc": "Mission 7",
+      "steps": []
+    },
+    {
+      "id": "s-n08",
+      "group": "S ranks: Normal Campaign",
+      "name": "Tag Battle",
+      "desc": "Mission 8",
+      "steps": []
+    },
+    {
+      "id": "s-n09",
+      "group": "S ranks: Normal Campaign",
+      "name": "Victory or Death!",
+      "desc": "Mission 9",
+      "steps": []
+    },
+    {
+      "id": "s-n10",
+      "group": "S ranks: Normal Campaign",
+      "name": "Black Boats Ahoy!",
+      "desc": "Mission 10",
+      "steps": []
+    },
+    {
+      "id": "s-n11",
+      "group": "S ranks: Normal Campaign",
+      "name": "The Long March",
+      "desc": "Mission 11",
+      "steps": []
+    },
+    {
+      "id": "s-n12",
+      "group": "S ranks: Normal Campaign",
+      "name": "Lightning Strikes",
+      "desc": "Mission 12",
+      "steps": []
+    },
+    {
+      "id": "s-n13",
+      "group": "S ranks: Normal Campaign",
+      "name": "Frozen Fortress",
+      "desc": "Mission 13",
+      "steps": []
+    },
+    {
+      "id": "s-n14",
+      "group": "S ranks: Normal Campaign",
+      "name": "Lash's Test",
+      "desc": "Mission 14",
+      "steps": []
+    },
+    {
+      "id": "s-n15",
+      "group": "S ranks: Normal Campaign",
+      "name": "Verdant Hills",
+      "desc": "Mission 15",
+      "steps": []
+    },
+    {
+      "id": "s-n16",
+      "group": "S ranks: Normal Campaign",
+      "name": "Snow Hunters",
+      "desc": "Mission 16",
+      "steps": []
+    },
+    {
+      "id": "s-n17",
+      "group": "S ranks: Normal Campaign",
+      "name": "Spiral Garden",
+      "desc": "Mission 17",
+      "steps": []
+    },
+    {
+      "id": "s-n18",
+      "group": "S ranks: Normal Campaign",
+      "name": "Omens and Signs",
+      "desc": "Mission 18",
+      "steps": []
+    },
+    {
+      "id": "s-n19",
+      "group": "S ranks: Normal Campaign",
+      "name": "Into the Woods",
+      "desc": "Mission 19",
+      "steps": []
+    },
+    {
+      "id": "s-n20",
+      "group": "S ranks: Normal Campaign",
+      "name": "Muck Amok!",
+      "desc": "Mission 20",
+      "steps": []
+    },
+    {
+      "id": "s-n21",
+      "group": "S ranks: Normal Campaign",
+      "name": "Healing Touch",
+      "desc": "Mission 21",
+      "steps": []
+    },
+    {
+      "id": "s-n22",
+      "group": "S ranks: Normal Campaign",
+      "name": "Crystal Calamity",
+      "desc": "Mission 22",
+      "steps": []
+    },
+    {
+      "id": "s-n23",
+      "group": "S ranks: Normal Campaign",
+      "name": "Dark Ambition",
+      "desc": "Mission 23",
+      "steps": []
+    },
+    {
+      "id": "s-n24",
+      "group": "S ranks: Normal Campaign",
+      "name": "Pincer Strike",
+      "desc": "Mission 24",
+      "steps": []
+    },
+    {
+      "id": "s-n25",
+      "group": "S ranks: Normal Campaign",
+      "name": "Ring of Fire",
+      "desc": "Mission 25",
+      "steps": []
+    },
+    {
+      "id": "s-n26",
+      "group": "S ranks: Normal Campaign",
+      "name": "Surrounded!",
+      "desc": "Mission 26",
+      "steps": []
+    },
+    {
+      "id": "s-n27",
+      "group": "S ranks: Normal Campaign",
+      "name": "For the Future!",
+      "desc": "Mission 27",
+      "steps": []
+    },
+    {
+      "id": "s-n28",
+      "group": "S ranks: Normal Campaign",
+      "name": "Means to an End",
+      "desc": "Mission 28",
+      "steps": []
+    },
+    {
+      "id": "s-h01",
+      "group": "S ranks: Hard Campaign",
+      "name": "Jake's Trial",
+      "desc": "Mission 1",
+      "steps": []
+    },
+    {
+      "id": "s-h02",
+      "group": "S ranks: Hard Campaign",
+      "name": "The New Black",
+      "desc": "Mission 2",
+      "steps": []
+    },
+    {
+      "id": "s-h03",
+      "group": "S ranks: Hard Campaign",
+      "name": "Max Attacks",
+      "desc": "Mission 3",
+      "steps": []
+    },
+    {
+      "id": "s-h04",
+      "group": "S ranks: Hard Campaign",
+      "name": "Reclaim the Skies",
+      "desc": "Mission 4",
+      "steps": []
+    },
+    {
+      "id": "s-h05",
+      "group": "S ranks: Hard Campaign",
+      "name": "Neverending War",
+      "desc": "Mission 5",
+      "steps": []
+    },
+    {
+      "id": "s-h06",
+      "group": "S ranks: Hard Campaign",
+      "name": "The Ocean Blue",
+      "desc": "Mission 6",
+      "steps": []
+    },
+    {
+      "id": "s-h07",
+      "group": "S ranks: Hard Campaign",
+      "name": "Fog Rolls In",
+      "desc": "Mission 7",
+      "steps": []
+    },
+    {
+      "id": "s-h08",
+      "group": "S ranks: Hard Campaign",
+      "name": "Tag Battle",
+      "desc": "Mission 8",
+      "steps": []
+    },
+    {
+      "id": "s-h09",
+      "group": "S ranks: Hard Campaign",
+      "name": "Victory or Death!",
+      "desc": "Mission 9",
+      "steps": []
+    },
+    {
+      "id": "s-h10",
+      "group": "S ranks: Hard Campaign",
+      "name": "Black Boats Ahoy!",
+      "desc": "Mission 10",
+      "steps": []
+    },
+    {
+      "id": "s-h11",
+      "group": "S ranks: Hard Campaign",
+      "name": "The Long March",
+      "desc": "Mission 11",
+      "steps": []
+    },
+    {
+      "id": "s-h12",
+      "group": "S ranks: Hard Campaign",
+      "name": "Lightning Strikes",
+      "desc": "Mission 12",
+      "steps": []
+    },
+    {
+      "id": "s-h13",
+      "group": "S ranks: Hard Campaign",
+      "name": "Frozen Fortress",
+      "desc": "Mission 13",
+      "steps": []
+    },
+    {
+      "id": "s-h14",
+      "group": "S ranks: Hard Campaign",
+      "name": "Lash's Test",
+      "desc": "Mission 14",
+      "steps": []
+    },
+    {
+      "id": "s-h15",
+      "group": "S ranks: Hard Campaign",
+      "name": "Verdant Hills",
+      "desc": "Mission 15",
+      "steps": []
+    },
+    {
+      "id": "s-h16",
+      "group": "S ranks: Hard Campaign",
+      "name": "Snow Hunters",
+      "desc": "Mission 16",
+      "steps": []
+    },
+    {
+      "id": "s-h17",
+      "group": "S ranks: Hard Campaign",
+      "name": "Spiral Garden",
+      "desc": "Mission 17",
+      "steps": []
+    },
+    {
+      "id": "s-h18",
+      "group": "S ranks: Hard Campaign",
+      "name": "Omens and Signs",
+      "desc": "Mission 18",
+      "steps": []
+    },
+    {
+      "id": "s-h19",
+      "group": "S ranks: Hard Campaign",
+      "name": "Into the Woods",
+      "desc": "Mission 19",
+      "steps": []
+    },
+    {
+      "id": "s-h20",
+      "group": "S ranks: Hard Campaign",
+      "name": "Muck Amok!",
+      "desc": "Mission 20",
+      "steps": []
+    },
+    {
+      "id": "s-h21",
+      "group": "S ranks: Hard Campaign",
+      "name": "Healing Touch",
+      "desc": "Mission 21",
+      "steps": []
+    },
+    {
+      "id": "s-h22",
+      "group": "S ranks: Hard Campaign",
+      "name": "Crystal Calamity",
+      "desc": "Mission 22",
+      "steps": []
+    },
+    {
+      "id": "s-h23",
+      "group": "S ranks: Hard Campaign",
+      "name": "Dark Ambition",
+      "desc": "Mission 23",
+      "steps": []
+    },
+    {
+      "id": "s-h24",
+      "group": "S ranks: Hard Campaign",
+      "name": "Pincer Strike",
+      "desc": "Mission 24",
+      "steps": []
+    },
+    {
+      "id": "s-h25",
+      "group": "S ranks: Hard Campaign",
+      "name": "Ring of Fire",
+      "desc": "Mission 25",
+      "steps": []
+    },
+    {
+      "id": "s-h26",
+      "group": "S ranks: Hard Campaign",
+      "name": "Surrounded!",
+      "desc": "Mission 26",
+      "steps": []
+    },
+    {
+      "id": "s-h27",
+      "group": "S ranks: Hard Campaign",
+      "name": "For the Future!",
+      "desc": "Mission 27",
+      "steps": []
+    },
+    {
+      "id": "s-h28",
+      "group": "S ranks: Hard Campaign",
+      "name": "Means to an End",
+      "desc": "Mission 28",
+      "steps": []
+    },
+    {
+      "id": "s-wr01",
+      "group": "S ranks: War Room",
+      "name": "Spann Island",
+      "desc": "War Room map 1",
+      "steps": []
+    },
+    {
+      "id": "s-wr02",
+      "group": "S ranks: War Room",
+      "name": "Moji Island",
+      "desc": "War Room map 2",
+      "steps": []
+    },
+    {
+      "id": "s-wr03",
+      "group": "S ranks: War Room",
+      "name": "Duo Falls",
+      "desc": "War Room map 3",
+      "steps": []
+    },
+    {
+      "id": "s-wr04",
+      "group": "S ranks: War Room",
+      "name": "Sole Harbor",
+      "desc": "War Room map 4",
+      "steps": []
+    },
+    {
+      "id": "s-wr05",
+      "group": "S ranks: War Room",
+      "name": "Pivot Isle",
+      "desc": "War Room map 5",
+      "steps": []
+    },
+    {
+      "id": "s-wr06",
+      "group": "S ranks: War Room",
+      "name": "Land's End",
+      "desc": "War Room map 6",
+      "steps": []
+    },
+    {
+      "id": "s-wr07",
+      "group": "S ranks: War Room",
+      "name": "Kita Straight",
+      "desc": "War Room map 7",
+      "steps": []
+    },
+    {
+      "id": "s-wr08",
+      "group": "S ranks: War Room",
+      "name": "Point Stormy",
+      "desc": "War Room map 8",
+      "steps": []
+    },
+    {
+      "id": "s-wr09",
+      "group": "S ranks: War Room",
+      "name": "Ridge Island",
+      "desc": "War Room map 9",
+      "steps": []
+    },
+    {
+      "id": "s-wr10",
+      "group": "S ranks: War Room",
+      "name": "Mial's Hope",
+      "desc": "War Room map 10",
+      "steps": []
+    },
+    {
+      "id": "s-wr11",
+      "group": "S ranks: War Room",
+      "name": "Bounty River",
+      "desc": "War Room map 11",
+      "steps": []
+    },
+    {
+      "id": "s-wr12",
+      "group": "S ranks: War Room",
+      "name": "Toil Ferry",
+      "desc": "War Room map 12",
+      "steps": []
+    },
+    {
+      "id": "s-wr13",
+      "group": "S ranks: War Room",
+      "name": "Twin Isle",
+      "desc": "War Room map 13",
+      "steps": []
+    },
+    {
+      "id": "s-wr14",
+      "group": "S ranks: War Room",
+      "name": "Dire Range",
+      "desc": "War Room map 14",
+      "steps": []
+    },
+    {
+      "id": "s-wr15",
+      "group": "S ranks: War Room",
+      "name": "Egg Islands",
+      "desc": "War Room map 15",
+      "steps": []
+    },
+    {
+      "id": "s-wr16",
+      "group": "S ranks: War Room",
+      "name": "Terra Maw",
+      "desc": "War Room map 16",
+      "steps": []
+    },
+    {
+      "id": "s-wr17",
+      "group": "S ranks: War Room",
+      "name": "Lost Basin",
+      "desc": "War Room map 17",
+      "steps": []
+    },
+    {
+      "id": "s-wr18",
+      "group": "S ranks: War Room",
+      "name": "Rivers Four",
+      "desc": "War Room map 18",
+      "steps": []
+    },
+    {
+      "id": "s-wr19",
+      "group": "S ranks: War Room",
+      "name": "Ring Islands",
+      "desc": "War Room map 19",
+      "steps": []
+    },
+    {
+      "id": "s-wr20",
+      "group": "S ranks: War Room",
+      "name": "Last Mission",
+      "desc": "War Room map 20",
+      "steps": []
+    },
+    {
+      "id": "s-wr21",
+      "group": "S ranks: War Room",
+      "name": "Pay Dirt",
+      "desc": "War Room map 21",
+      "steps": []
+    },
+    {
+      "id": "s-wr22",
+      "group": "S ranks: War Room",
+      "name": "Long Road",
+      "desc": "War Room map 22",
+      "steps": []
+    },
+    {
+      "id": "s-wr23",
+      "group": "S ranks: War Room",
+      "name": "Nest Egg",
+      "desc": "War Room map 23",
+      "steps": []
+    },
+    {
+      "id": "s-wr24",
+      "group": "S ranks: War Room",
+      "name": "The Trident",
+      "desc": "War Room map 24",
+      "steps": []
+    },
+    {
+      "id": "s-wr25",
+      "group": "S ranks: War Room",
+      "name": "Banker Hills",
+      "desc": "War Room map 25",
+      "steps": []
+    },
+    {
+      "id": "s-wr26",
+      "group": "S ranks: War Room",
+      "name": "Missile Plains",
+      "desc": "War Room map 26",
+      "steps": []
+    },
+    {
+      "id": "s-wr27",
+      "group": "S ranks: War Room",
+      "name": "Stamp Islands",
+      "desc": "War Room map 27",
+      "steps": []
+    },
+    {
+      "id": "s-wr28",
+      "group": "S ranks: War Room",
+      "name": "Risky Vale",
+      "desc": "War Room map 28",
+      "steps": []
+    },
+    {
+      "id": "s-wr29",
+      "group": "S ranks: War Room",
+      "name": "The Ring",
+      "desc": "War Room map 29",
+      "steps": []
+    },
+    {
+      "id": "s-wr30",
+      "group": "S ranks: War Room",
+      "name": "Strong Land",
+      "desc": "War Room map 30",
+      "steps": []
+    },
+    {
+      "id": "s-wr31",
+      "group": "S ranks: War Room",
+      "name": "Little Lion",
+      "desc": "War Room map 31",
+      "steps": []
+    },
+    {
+      "id": "s-wr32",
+      "group": "S ranks: War Room",
+      "name": "Megalopolis",
+      "desc": "War Room map 32",
+      "steps": []
+    },
+    {
+      "id": "s-wr33",
+      "group": "S ranks: War Room",
+      "name": "Pipeline",
+      "desc": "War Room map 33",
+      "steps": []
+    },
+    {
+      "id": "s-wr34",
+      "group": "S ranks: War Room",
+      "name": "Rabbit Island",
+      "desc": "War Room map 34",
+      "steps": []
+    },
+    {
+      "id": "s-wr35",
+      "group": "S ranks: War Room",
+      "name": "Watery Downs",
+      "desc": "War Room map 35",
+      "steps": []
+    },
+    {
+      "id": "s-wr36",
+      "group": "S ranks: War Room",
+      "name": "Fortress Isle",
+      "desc": "War Room map 36",
+      "steps": []
+    },
+    {
+      "id": "s-wr37",
+      "group": "S ranks: War Room",
+      "name": "Treble Ridge",
+      "desc": "War Room map 37",
+      "steps": []
+    },
+    {
+      "id": "s-wr38",
+      "group": "S ranks: War Room",
+      "name": "Four Acres",
+      "desc": "War Room map 38",
+      "steps": []
+    },
+    {
+      "id": "s-wr39",
+      "group": "S ranks: War Room",
+      "name": "Final Battle",
+      "desc": "War Room map 39",
+      "steps": []
+    },
+    {
+      "id": "s-wr40",
+      "group": "S ranks: War Room",
+      "name": "Jelly Island",
+      "desc": "War Room map 40",
+      "steps": []
+    },
+    {
+      "id": "s-wr41",
+      "group": "S ranks: War Room",
+      "name": "Whiplash",
+      "desc": "War Room map 41",
+      "steps": []
+    },
+    {
+      "id": "s-wr42",
+      "group": "S ranks: War Room",
+      "name": "Silo Nation",
+      "desc": "War Room map 42",
+      "steps": []
+    },
+    {
+      "id": "s-wr43",
+      "group": "S ranks: War Room",
+      "name": "Risky Duo",
+      "desc": "War Room map 43",
+      "steps": []
+    },
+    {
+      "id": "s-wr44",
+      "group": "S ranks: War Room",
+      "name": "Helix Peninsula",
+      "desc": "War Room map 44",
+      "steps": []
+    },
+    {
+      "id": "survival-money-basic",
+      "group": "Survival",
+      "name": "Money: Basic Course",
+      "steps": []
+    },
+    {
+      "id": "survival-money-champion",
+      "group": "Survival",
+      "name": "Money: Champion Course",
+      "steps": []
+    },
+    {
+      "id": "survival-turn-basic",
+      "group": "Survival",
+      "name": "Turn: Basic Course",
+      "steps": []
+    },
+    {
+      "id": "survival-turn-champion",
+      "group": "Survival",
+      "name": "Turn: Champion Course",
+      "steps": []
+    },
+    {
+      "id": "survival-time-basic",
+      "group": "Survival",
+      "name": "Time: Basic Course",
+      "steps": []
+    },
+    {
+      "id": "survival-time-champion",
+      "group": "Survival",
+      "name": "Time: Champion Course",
+      "steps": []
+    },
+    {
+      "id": "combat-normal",
+      "group": "Combat",
+      "name": "Normal Combat",
+      "steps": []
+    },
+    {
+      "id": "combat-hard",
+      "group": "Combat",
+      "name": "Hard Combat",
+      "steps": []
+    },
+    {
+      "id": "combat-brutal",
+      "group": "Combat",
+      "name": "Brutal Combat",
+      "steps": []
+    },
+    {
+      "id": "shop-co-sasha",
+      "group": "Hachi's shop: COs",
+      "name": "Sasha",
+      "steps": []
+    },
+    {
+      "id": "shop-co-grimm",
+      "group": "Hachi's shop: COs",
+      "name": "Grimm",
+      "steps": []
+    },
+    {
+      "id": "shop-co-javier",
+      "group": "Hachi's shop: COs",
+      "name": "Javier",
+      "steps": []
+    },
+    {
+      "id": "shop-co-nell",
+      "group": "Hachi's shop: COs",
+      "name": "Nell",
+      "steps": []
+    },
+    {
+      "id": "shop-co-hachi",
+      "group": "Hachi's shop: COs",
+      "name": "Hachi",
+      "steps": []
+    },
+    {
+      "id": "shop-co-flak",
+      "group": "Hachi's shop: COs",
+      "name": "Flak",
+      "steps": []
+    },
+    {
+      "id": "shop-co-lash",
+      "group": "Hachi's shop: COs",
+      "name": "Lash",
+      "steps": []
+    },
+    {
+      "id": "shop-co-adder",
+      "group": "Hachi's shop: COs",
+      "name": "Adder",
+      "steps": []
+    },
+    {
+      "id": "shop-co-hawke",
+      "group": "Hachi's shop: COs",
+      "name": "Hawke",
+      "steps": []
+    },
+    {
+      "id": "shop-co-jugger",
+      "group": "Hachi's shop: COs",
+      "name": "Jugger",
+      "steps": []
+    },
+    {
+      "id": "shop-co-koal",
+      "group": "Hachi's shop: COs",
+      "name": "Koal",
+      "steps": []
+    },
+    {
+      "id": "shop-co-kindle",
+      "group": "Hachi's shop: COs",
+      "name": "Kindle",
+      "steps": []
+    },
+    {
+      "id": "shop-co-von-bolt",
+      "group": "Hachi's shop: COs",
+      "name": "Von Bolt",
+      "steps": []
+    },
+    {
+      "id": "shop-combat-co-flak",
+      "group": "Hachi's shop: Combat COs",
+      "name": "Flak",
+      "steps": []
+    },
+    {
+      "id": "shop-combat-co-lash",
+      "group": "Hachi's shop: Combat COs",
+      "name": "Lash",
+      "steps": []
+    },
+    {
+      "id": "shop-combat-co-adder",
+      "group": "Hachi's shop: Combat COs",
+      "name": "Adder",
+      "steps": []
+    },
+    {
+      "id": "shop-combat-co-hawke",
+      "group": "Hachi's shop: Combat COs",
+      "name": "Hawke",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-andy",
+      "group": "Hachi's shop: CO colours",
+      "name": "Andy",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-max",
+      "group": "Hachi's shop: CO colours",
+      "name": "Max",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-sami",
+      "group": "Hachi's shop: CO colours",
+      "name": "Sami",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-rachel",
+      "group": "Hachi's shop: CO colours",
+      "name": "Rachel",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-nell",
+      "group": "Hachi's shop: CO colours",
+      "name": "Nell",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-hachi",
+      "group": "Hachi's shop: CO colours",
+      "name": "Hachi",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-olaf",
+      "group": "Hachi's shop: CO colours",
+      "name": "Olaf",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-grit",
+      "group": "Hachi's shop: CO colours",
+      "name": "Grit",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-colin",
+      "group": "Hachi's shop: CO colours",
+      "name": "Colin",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-sasha",
+      "group": "Hachi's shop: CO colours",
+      "name": "Sasha",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-kanbei",
+      "group": "Hachi's shop: CO colours",
+      "name": "Kanbei",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-sonja",
+      "group": "Hachi's shop: CO colours",
+      "name": "Sonja",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-sensei",
+      "group": "Hachi's shop: CO colours",
+      "name": "Sensei",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-grimm",
+      "group": "Hachi's shop: CO colours",
+      "name": "Grimm",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-eagle",
+      "group": "Hachi's shop: CO colours",
+      "name": "Eagle",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-drake",
+      "group": "Hachi's shop: CO colours",
+      "name": "Drake",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-jess",
+      "group": "Hachi's shop: CO colours",
+      "name": "Jess",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-javier",
+      "group": "Hachi's shop: CO colours",
+      "name": "Javier",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-flak",
+      "group": "Hachi's shop: CO colours",
+      "name": "Flak",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-lash",
+      "group": "Hachi's shop: CO colours",
+      "name": "Lash",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-adder",
+      "group": "Hachi's shop: CO colours",
+      "name": "Adder",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-hawke",
+      "group": "Hachi's shop: CO colours",
+      "name": "Hawke",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-jugger",
+      "group": "Hachi's shop: CO colours",
+      "name": "Jugger",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-koal",
+      "group": "Hachi's shop: CO colours",
+      "name": "Koal",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-kindle",
+      "group": "Hachi's shop: CO colours",
+      "name": "Kindle",
+      "steps": []
+    },
+    {
+      "id": "shop-colour-von-bolt",
+      "group": "Hachi's shop: CO colours",
+      "name": "Von Bolt",
+      "steps": []
+    },
+    {
+      "id": "shop-oozium",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Oozium",
+      "steps": []
+    },
+    {
+      "id": "shop-hard-campaign",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Hard Campaign",
+      "steps": []
+    },
+    {
+      "id": "shop-sound-room",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Sound Room",
+      "steps": []
+    },
+    {
+      "id": "shop-gallery",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Gallery",
+      "steps": []
+    },
+    {
+      "id": "shop-money-champion",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Money Champion Course",
+      "steps": []
+    },
+    {
+      "id": "shop-turn-champion",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Turn Champion Course",
+      "steps": []
+    },
+    {
+      "id": "shop-time-champion",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Time Champion Course",
+      "steps": []
+    },
+    {
+      "id": "shop-hard-combat",
+      "group": "Hachi's shop: modes and extras",
+      "name": "Hard Combat",
+      "steps": []
+    },
+    {
+      "id": "shop-map-little-lion",
+      "group": "Hachi's shop: maps",
+      "name": "Little Lion",
+      "steps": []
+    },
+    {
+      "id": "shop-map-megalopolis",
+      "group": "Hachi's shop: maps",
+      "name": "Megalopolis",
+      "steps": []
+    },
+    {
+      "id": "shop-map-pipeline",
+      "group": "Hachi's shop: maps",
+      "name": "Pipeline",
+      "steps": []
+    },
+    {
+      "id": "shop-map-rabbit-island",
+      "group": "Hachi's shop: maps",
+      "name": "Rabbit Island",
+      "steps": []
+    },
+    {
+      "id": "shop-map-watery-downs",
+      "group": "Hachi's shop: maps",
+      "name": "Watery Downs",
+      "steps": []
+    },
+    {
+      "id": "shop-map-fortress-isle",
+      "group": "Hachi's shop: maps",
+      "name": "Fortress Isle",
+      "steps": []
+    },
+    {
+      "id": "shop-map-treble-ridge",
+      "group": "Hachi's shop: maps",
+      "name": "Treble Ridge",
+      "steps": []
+    },
+    {
+      "id": "shop-map-four-acres",
+      "group": "Hachi's shop: maps",
+      "name": "Four Acres",
+      "steps": []
+    },
+    {
+      "id": "shop-map-final-battle",
+      "group": "Hachi's shop: maps",
+      "name": "Final Battle",
+      "steps": []
+    },
+    {
+      "id": "shop-map-silo-nation",
+      "group": "Hachi's shop: maps",
+      "name": "Silo Nation",
+      "steps": []
+    },
+    {
+      "id": "shop-map-risky-duo",
+      "group": "Hachi's shop: maps",
+      "name": "Risky Duo",
+      "steps": []
+    },
+    {
+      "id": "shop-map-helix-peninsula",
+      "group": "Hachi's shop: maps",
+      "name": "Helix Peninsula",
+      "steps": []
+    },
+    {
+      "id": "shop-map-trifecta-isles",
+      "group": "Hachi's shop: maps",
+      "name": "Trifecta Isles",
+      "steps": []
+    },
+    {
+      "id": "shop-map-ocean-prison",
+      "group": "Hachi's shop: maps",
+      "name": "Ocean Prison",
+      "steps": []
+    },
+    {
+      "id": "shop-map-narrow-ridge",
+      "group": "Hachi's shop: maps",
+      "name": "Narrow Ridge",
+      "steps": []
+    },
+    {
+      "id": "shop-map-deadlakes",
+      "group": "Hachi's shop: maps",
+      "name": "Deadlakes",
+      "steps": []
+    },
+    {
+      "id": "shop-map-no-exit-isles",
+      "group": "Hachi's shop: maps",
+      "name": "No-Exit Isles",
+      "steps": []
+    },
+    {
+      "id": "shop-map-arrow-point",
+      "group": "Hachi's shop: maps",
+      "name": "Arrow Point",
+      "steps": []
+    },
+    {
+      "id": "shop-map-crater-reef",
+      "group": "Hachi's shop: maps",
+      "name": "Crater Reef",
+      "steps": []
+    },
+    {
+      "id": "shop-map-lost-road",
+      "group": "Hachi's shop: maps",
+      "name": "Lost Road",
+      "steps": []
+    },
+    {
+      "id": "shop-map-capital-clash",
+      "group": "Hachi's shop: maps",
+      "name": "Capital Clash",
+      "steps": []
+    },
+    {
+      "id": "shop-map-islands-agogo",
+      "group": "Hachi's shop: maps",
+      "name": "Islands Agogo",
+      "steps": []
+    },
+    {
+      "id": "shop-map-grand-battle",
+      "group": "Hachi's shop: maps",
+      "name": "Grand Battle",
+      "steps": []
+    },
+    {
+      "id": "shop-map-pipes-aplenty",
+      "group": "Hachi's shop: maps",
+      "name": "Pipes Aplenty",
+      "steps": []
+    },
+    {
+      "id": "shop-map-frigid-finale",
+      "group": "Hachi's shop: maps",
+      "name": "Frigid Finale",
+      "steps": []
+    },
+    {
+      "id": "shop-map-fan-isle",
+      "group": "Hachi's shop: maps",
+      "name": "Fan Isle",
+      "steps": []
+    },
+    {
+      "id": "shop-map-gridlock-glen",
+      "group": "Hachi's shop: maps",
+      "name": "Gridlock Glen",
+      "steps": []
+    },
+    {
+      "id": "shop-map-kidney-island",
+      "group": "Hachi's shop: maps",
+      "name": "Kidney Island",
+      "steps": []
+    },
+    {
+      "id": "shop-map-marine-cross",
+      "group": "Hachi's shop: maps",
+      "name": "Marine Cross",
+      "steps": []
+    },
+    {
+      "id": "shop-map-axle-roads",
+      "group": "Hachi's shop: maps",
+      "name": "Axle Roads",
+      "steps": []
+    },
+    {
+      "id": "shop-map-worm-canal",
+      "group": "Hachi's shop: maps",
+      "name": "Worm Canal",
+      "steps": []
+    },
+    {
+      "id": "shop-map-broken-land",
+      "group": "Hachi's shop: maps",
+      "name": "Broken Land",
+      "steps": []
+    },
+    {
+      "id": "shop-map-rough-terrain",
+      "group": "Hachi's shop: maps",
+      "name": "Rough Terrain",
+      "steps": []
+    },
+    {
+      "id": "shop-map-deep-forest",
+      "group": "Hachi's shop: maps",
+      "name": "Deep Forest",
+      "steps": []
+    },
+    {
+      "id": "shop-map-scramble-isle",
+      "group": "Hachi's shop: maps",
+      "name": "Scramble Isle",
+      "steps": []
+    },
+    {
+      "id": "shop-map-danger-pool",
+      "group": "Hachi's shop: maps",
+      "name": "Danger Pool",
+      "steps": []
+    },
+    {
+      "id": "shop-map-dark-city",
+      "group": "Hachi's shop: maps",
+      "name": "Dark City",
+      "steps": []
+    },
+    {
+      "id": "shop-map-clover-pond",
+      "group": "Hachi's shop: maps",
+      "name": "Clover Pond",
+      "steps": []
+    },
+    {
+      "id": "shop-map-cross-cape",
+      "group": "Hachi's shop: maps",
+      "name": "Cross Cape",
+      "steps": []
+    },
+    {
+      "id": "shop-warpaper-1",
+      "group": "Hachi's shop: cartridge items",
+      "name": "Warpaper 1",
+      "excluded": "Needs the Advance Wars GBA cartridge in a real DS (owner, 2026-12-22)"
+    },
+    {
+      "id": "shop-warpaper-2",
+      "group": "Hachi's shop: cartridge items",
+      "name": "Warpaper 2",
+      "excluded": "Needs the Advance Wars 2 GBA cartridge in a real DS (owner, 2026-12-22)"
+    },
+    {
+      "id": "shop-nells-land",
+      "group": "Hachi's shop: cartridge items",
+      "name": "Nell's Land",
+      "excluded": "Needs the Advance Wars GBA cartridge in a real DS (owner, 2026-12-22)"
+    },
+    {
+      "id": "shop-hachis-land",
+      "group": "Hachi's shop: cartridge items",
+      "name": "Hachi's Land",
+      "excluded": "Needs the Advance Wars GBA cartridge in a real DS (owner, 2026-12-22)"
+    },
+    {
+      "id": "shop-sturms-land",
+      "group": "Hachi's shop: cartridge items",
+      "name": "Sturm's Land",
+      "excluded": "Needs the Advance Wars 2 GBA cartridge in a real DS (owner, 2026-12-22)"
+    },
+    {
+      "id": "shop-lashs-land",
+      "group": "Hachi's shop: cartridge items",
+      "name": "Lash's Land",
+      "excluded": "Needs the Advance Wars 2 GBA cartridge in a real DS (owner, 2026-12-22)"
+    },
+    {
+      "id": "rank10-andy",
+      "group": "COs at rank 10",
+      "name": "Andy",
+      "steps": []
+    },
+    {
+      "id": "rank10-max",
+      "group": "COs at rank 10",
+      "name": "Max",
+      "steps": []
+    },
+    {
+      "id": "rank10-sami",
+      "group": "COs at rank 10",
+      "name": "Sami",
+      "steps": []
+    },
+    {
+      "id": "rank10-jake",
+      "group": "COs at rank 10",
+      "name": "Jake",
+      "steps": []
+    },
+    {
+      "id": "rank10-rachel",
+      "group": "COs at rank 10",
+      "name": "Rachel",
+      "steps": []
+    },
+    {
+      "id": "rank10-nell",
+      "group": "COs at rank 10",
+      "name": "Nell",
+      "steps": []
+    },
+    {
+      "id": "rank10-hachi",
+      "group": "COs at rank 10",
+      "name": "Hachi",
+      "steps": []
+    },
+    {
+      "id": "rank10-olaf",
+      "group": "COs at rank 10",
+      "name": "Olaf",
+      "steps": []
+    },
+    {
+      "id": "rank10-grit",
+      "group": "COs at rank 10",
+      "name": "Grit",
+      "steps": []
+    },
+    {
+      "id": "rank10-colin",
+      "group": "COs at rank 10",
+      "name": "Colin",
+      "steps": []
+    },
+    {
+      "id": "rank10-sasha",
+      "group": "COs at rank 10",
+      "name": "Sasha",
+      "steps": []
+    },
+    {
+      "id": "rank10-kanbei",
+      "group": "COs at rank 10",
+      "name": "Kanbei",
+      "steps": []
+    },
+    {
+      "id": "rank10-sonja",
+      "group": "COs at rank 10",
+      "name": "Sonja",
+      "steps": []
+    },
+    {
+      "id": "rank10-sensei",
+      "group": "COs at rank 10",
+      "name": "Sensei",
+      "steps": []
+    },
+    {
+      "id": "rank10-grimm",
+      "group": "COs at rank 10",
+      "name": "Grimm",
+      "steps": []
+    },
+    {
+      "id": "rank10-eagle",
+      "group": "COs at rank 10",
+      "name": "Eagle",
+      "steps": []
+    },
+    {
+      "id": "rank10-drake",
+      "group": "COs at rank 10",
+      "name": "Drake",
+      "steps": []
+    },
+    {
+      "id": "rank10-jess",
+      "group": "COs at rank 10",
+      "name": "Jess",
+      "steps": []
+    },
+    {
+      "id": "rank10-javier",
+      "group": "COs at rank 10",
+      "name": "Javier",
+      "steps": []
+    },
+    {
+      "id": "rank10-flak",
+      "group": "COs at rank 10",
+      "name": "Flak",
+      "steps": []
+    },
+    {
+      "id": "rank10-lash",
+      "group": "COs at rank 10",
+      "name": "Lash",
+      "steps": []
+    },
+    {
+      "id": "rank10-adder",
+      "group": "COs at rank 10",
+      "name": "Adder",
+      "steps": []
+    },
+    {
+      "id": "rank10-hawke",
+      "group": "COs at rank 10",
+      "name": "Hawke",
+      "steps": []
+    },
+    {
+      "id": "rank10-jugger",
+      "group": "COs at rank 10",
+      "name": "Jugger",
+      "steps": []
+    },
+    {
+      "id": "rank10-koal",
+      "group": "COs at rank 10",
+      "name": "Koal",
+      "steps": []
+    },
+    {
+      "id": "rank10-kindle",
+      "group": "COs at rank 10",
+      "name": "Kindle",
+      "steps": []
+    },
+    {
+      "id": "rank10-von-bolt",
+      "group": "COs at rank 10",
+      "name": "Von Bolt",
+      "steps": []
+    }
+  ]
 }

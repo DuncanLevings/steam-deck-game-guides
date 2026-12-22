@@ -32,11 +32,19 @@
 - Capture: none beyond extractions (the page text can't be saved from the browser to disk; re-read through the API).
 - Independence: community wiki; independent of the GameFAQs authors as far as known.
 
-### S001–S003 — GameFAQs PS2 walkthroughs
-- Blocked for the agent (403 / auto-mode refusal). Owner paste requested: `relay/requests.md` P03–P05.
+### S004 — Gbness (Richard Beast), FAQ/Walkthrough, Version Final (2006-08-05)
+- Owner paste 2026-12-22 from the Supercheats walkthrough list → `source-notes/raw/S004-gbness-walkthrough-p01.md` (4,879 lines, complete: walkthrough VIIIa–z, collectibles, puzzle solutions, Challenge Mode).
+- Extraction: `source-notes/S004-gbness-extraction.md`. Used by stages.md and missables.md.
+- The main walkthrough. The second, independent route source is S007. Shotgunnova's guide was unavailable: the site links both list entries to this one (owner, 2026-12-22). GameFAQs is blocked for the agent.
+
+### S001 — Mattias, short FAQ (Supercheats walkthrough01.txt, 2004)
+- Owner paste → `raw/S001-mattias-faq-p01.md`. 4 kB: cheats, last-boss notes, Hypnomatic parts. Minor.
+
+### S003 — Suicidal Lemmings, Monsterpedia (Supercheats walkthrough03.txt, 2004)
+- Owner paste → `raw/S003-suicidal-lemmings-monsterpedia-p01.md`. Enemy list; reference for enemy and boss names.
 
 ### S008 — RetroAchievements game 3072
-- 199 achievements (set by zizom, 2023-03-15; last edit 2025-07-19, per search snippets). Site blocked for agents. Owner paste requested: P01, P02.
+- 199 achievements, 1,182 points, set by zizom. Owner paste 2026-12-22 → `raw/R-A01-retroachievements-3072-p01.md`, parsed to `source-notes/data/ra-set.json` and `coverage.json` achievements (ids `ra-<name slug>`). Comments → `raw/R-A02-retroachievements-comments-p01.md` (method tips).
 
 ### Rejected or unavailable
 - Supercheats walkthrough .txt files (Cloudflare 403). Almar's Guides (cheat codes and controls only). StrategyWiki (four stub pages). LP Archive (no Going Commando LP found at the guessed URL). psnprofiles (403).

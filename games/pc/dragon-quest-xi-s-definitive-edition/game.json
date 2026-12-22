@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-quest-xi-s-definitive-edition",
+  "title": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition",
+  "series": "dragon-quest",
+  "platform": "pc",
+  "edition": "Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Playable (2026-12-22): the on-screen keyboard may need opening by hand.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Draconian Quest",
+    "notes": "Confirm the available Draconian options and which can be combined for 100% during research."
+  },
+  "theme": {
+    "family": "dragon-quest"
+  },
+  "cover": "media/cover.jpg",
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

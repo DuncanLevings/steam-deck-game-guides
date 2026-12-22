@@ -1,19 +1,23 @@
 # Relay and paste requests
 
-Sources the agent couldn't read. Paste each page's full text into the named file under `research/source-notes/raw/` (git-ignored). For long pages, split into `-p01`, `-p02`, … files.
+Sources the agent couldn't read.
 
 ## Owner paste list (2026-12-22)
 
-| ID | Page | Paste into | Why | Status |
-|---|---|---|---|---|
-| P01 | RetroAchievements game 3072, achievement list: https://retroachievements.org/game/3072 | `R-A01-retroachievements-3072-p01.md` | the 199 achievements for `coverage.json` (site blocks agents) | open |
-| P02 | Same page, comments (open "comments" at the bottom, or https://retroachievements.org/game/3072/comments) | `R-A02-retroachievements-comments-p01.md` | tricky-achievement methods | open, optional |
-| P03 | GameFAQs, PS2 Going Commando FAQ list: the most complete **full walkthrough** (open it with `?single=1` added to the guide URL so it shows on one page) | `S001-<author>-walkthrough-p01.md` | walkthrough 1 of 2 required for `stages.md` (GameFAQs and Supercheats return 403 or a Cloudflare check to the agent; Almar's Guides only has cheat codes; StrategyWiki is stubs) | open |
-| P04 | GameFAQs, a second, different author's full walkthrough (same `?single=1` tip) | `S002-<author>-walkthrough-p01.md` | walkthrough 2 of 2 | open |
-| P05 | GameFAQs, a platinum bolt / skill point / 100% FAQ if one is listed | `S003-<author>-collectibles-p01.md` | cross-check of the 40 platinum bolts, 30 skill points, 10 Nanotech Boosts | open, optional |
+Each file already exists under `research/source-notes/raw/` (git-ignored) with its link on line 1. Open the link, select all, copy, paste below line 2, save.
 
-Supercheats lists PS2 walkthroughs by Mattias, Suicidal Lemmings, Gbness, Shotgunnova and Oyhitar; any two complete ones by different authors will do.
+| ID | File | Page | Why | Status |
+|---|---|---|---|---|
+| P01 | `R-A01-retroachievements-3072-p01.md` | retroachievements.org/game/3072 | the 199 achievements for `coverage.json` | pasted 2026-12-22 (199, parsed to data/ra-set.json) |
+| P02 | `R-A02-retroachievements-comments-p01.md` | retroachievements.org/game/3072/comments | tricky-achievement methods | pasted 2026-12-22 |
+| P02b | `R-A02-retroachievements-comments-p02.md` … `-p06.md` | comment pages 2–6 (page 1 had few tips) | method tips | open, optional |
+| P03 | `S004-gbness-walkthrough-p01.md` | Gbness FAQ/Walkthrough (PS2, 2007, 275 kB), from supercheats.com/ratchet-clank-going-commando/walkthrough/ | walkthrough 1 of 2 for `stages.md` | pasted 2026-12-22 (Version Final, 2006) |
+| P04 | `S005-shotgunnova-walkthrough-p01.md` | Shotgunnova FAQ/Walkthrough (PS2, 2007, 275 kB), same list | walkthrough 2 of 2 | unavailable: the site links both entries to the Gbness guide (owner, 2026-12-22). Second walkthrough = S007 Fandom planet pages |
+| — | `S001-mattias-faq-p01.md` | Supercheats walkthrough01.txt: Mattias, 4 kB (cheats, last boss, Hypnomatic parts) | minor | pasted 2026-12-22 |
+| — | `S003-suicidal-lemmings-monsterpedia-p01.md` | Supercheats walkthrough03.txt: Suicidal Lemmings Monsterpedia (enemy list) | enemy reference | pasted 2026-12-22 |
+
+walkthrough02.txt returned "page not found". The agent can't open Supercheats (Cloudflare 403) to get the two big guides' own URLs, so P03 and P04 point at the list and name the guide. If a guide spans several pages, paste page 2 into a `-p02` copy of the file (the agent will create it on request).
 
 ## Relay requests (ChatGPT)
 
-None yet. If the owner prefers, P03–P05 can be relayed instead with `docs/research/relay-request-template.md`.
+None.
