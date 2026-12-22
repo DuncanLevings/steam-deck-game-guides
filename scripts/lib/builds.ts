@@ -4,6 +4,7 @@ import path from 'node:path';
 import type { BuildGoal, BuildMeta, ChoiceDef, CompiledBuild, KeepItem, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
 import { buildPhases } from '../../app/src/lib/build-route.ts';
 import { parseMarkdown } from './markdown.ts';
+import { toString } from 'mdast-util-to-string';
 
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
@@ -65,6 +66,7 @@ export interface BuildsInput {
   dir: string;
   P: (file: string) => string;
   errors: string[];
+  warnings: string[];
   chars: CharactersInput;
   phases: PhaseMeta[];
   steps: Record<string, StepMeta>;
@@ -81,9 +83,27 @@ export interface BuildsInput {
 const KNOWN = new Set(['id', 'title', 'summary', 'masteries', 'sources', 'online', 'order', 'picks', 'skip', 'stages', 'goals', 'gear']);
 const GOAL_KINDS = ['rep', 'item', 'currency', 'other'];
 
+/** Sections every block needs, by the bold label that starts a list item (content-schema.md → Build files). */
+const SECTIONS = {
+  bracket: { 'Gear check': /^gear check/i },
+  loot: { 'Look for': /^look for/i, 'Equip if found': /^equip if found/i, 'Swap when': /^swap when/i },
+  play: { 'Skill bar (or Hotbar)': /^(skill bar|hotbar)/i, 'In a fight': /^in a fight/i, Bosses: /^bosses/i },
+};
+
+/** Bold labels of a block's own list items. Items inside a :::variant don't count: they vanish without the mod. */
+function sectionLabels(node: any): string[] {
+  return (node.children ?? []).filter((c: any) => c.type === 'list')
+    .flatMap((l: any) => l.children.map((item: any) => item.children?.[0]?.children?.[0]))
+    .filter((x: any) => x?.type === 'strong').map((x: any) => toString(x));
+}
+
+function missingSections(labels: string[], kind: keyof typeof SECTIONS): string[] {
+  return Object.entries(SECTIONS[kind]).filter(([, re]) => !labels.some((l) => re.test(l))).map(([name]) => name);
+}
+
 /** Compiles every build listed in game.json. Build steps go into `steps`; their HTML into the returned blocks. */
 export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compiled: CompiledBuild[] } {
-  const { dir, P, errors, chars, phases, steps } = input;
+  const { dir, P, errors, warnings, chars, phases, steps } = input;
   const metas: BuildMeta[] = [];
   const compiled: CompiledBuild[] = [];
   const folder = path.join(dir, 'builds');
@@ -128,6 +148,11 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     const loot: CompiledBuild['loot'] = [];
     const play: CompiledBuild['play'] = [];
     const ids = new Set<string>();
+    const playLabels = new Map<string | undefined, string[]>();
+    const needs = (node: any, kind: 'bracket' | 'loot', blockId: string) => {
+      const missing = missingSections(sectionLabels(node), kind);
+      if (missing.length) warnings.push(`${where} ${kind} "${blockId}": no ${missing.join(', ')}`);
+    };
     const ownId = (x: unknown, what: string) => {
       const ok = typeof x === 'string' && x.startsWith(`${id}-`) && ID_RE.test(x) && !steps[x] && !ids.has(x);
       if (!ok) errors.push(`${where}: ${what} id "${x}" must be "<build-id>-<kebab-slug>" and unique`);
@@ -141,6 +166,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         if (!ownId(a.id, 'bracket')) continue;
         if (!meta.stages.some((x) => x.id === a.stage)) errors.push(`${where} bracket "${a.id}": stage "${a.stage}" is not in stages`);
         if (!a.levels) errors.push(`${where} bracket "${a.id}": needs levels= (e.g. levels="30–40")`);
+        needs(node, 'bracket', a.id);
         meta.brackets.push({ id: a.id, stage: a.stage, levels: a.levels ?? '' });
         brackets.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} bracket "${a.id}"`, a.id) });
         continue;
@@ -149,6 +175,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         const a: Record<string, string> = node.attributes ?? {};
         if (!ownId(a.id, 'loot')) continue;
         for (const k of ['from', 'to']) if (!phaseIds.has(a[k])) errors.push(`${where} loot "${a.id}": ${k}= "${a[k] ?? ''}" is not a phase (repeated phases take a pass suffix)`);
+        needs(node, 'loot', a.id);
         meta.loot.push({ id: a.id, from: a.from ?? '', to: a.to ?? '' });
         loot.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} loot "${a.id}"`, a.id) });
         continue;
@@ -157,6 +184,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         const a: Record<string, string> = node.attributes ?? {};
         if (!ownId(a.id, 'play')) continue;
         if (a.stage !== undefined && !meta.stages.some((x) => x.id === a.stage)) errors.push(`${where} play "${a.id}": stage "${a.stage}" is not in stages`);
+        playLabels.set(a.stage, sectionLabels(node));
         meta.play.push(a.stage ? { id: a.id, stage: a.stage } : { id: a.id });
         play.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} play "${a.id}"`, a.id) });
         continue;
@@ -180,6 +208,11 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     const stageAt = (x: string) => meta.stages.findIndex((st) => st.id === x);
     if (meta.brackets.some((b, i) => i > 0 && stageAt(b.stage) < stageAt(meta.brackets[i - 1].stage))) errors.push(`${where}: brackets must follow the order of stages`);
     checkPlay(meta, where, errors, stageAt);
+    // A stage is explained by its own play block plus the every-stage one.
+    for (const st of meta.stages) {
+      const missing = missingSections([...(playLabels.get(undefined) ?? []), ...(playLabels.get(st.id) ?? [])], 'play');
+      if (missing.length) warnings.push(`${where}: how to play stage "${st.id}" has no ${missing.join(', ')}`);
+    }
     readGoals(input, fm, meta, where, ownId, phaseIds);
     readGear(input, fm, meta, where);
     checkRoute(meta, phases, steps, where, errors);

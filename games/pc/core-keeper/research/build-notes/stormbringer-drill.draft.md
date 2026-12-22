@@ -63,20 +63,25 @@ gear:
     tiers:
       - { stage: sword, item: "{Copper Cross Necklace}, then {Fang Necklace}", via: "Jewelry Workbench; :spoiler[the Hive Mother] and locked copper chests", fallback: "Stay with the cross" }
       - { stage: mid, item: "{Ancient Gem Necklace}", via: "[Mining with Archaeologist](step:stormbringer-drill-gem-hunt)", fallback: "{Fang Necklace}" }
+      - { stage: drill, item: "{Ancient Gem Necklace}", via: "Mining with Archaeologist", fallback: "{Fang Necklace}" }
       - { stage: final, item: "{Ancient Gem Necklace}, level 20", via: "[The upgrades](step:stormbringer-drill-final-upgrades)", fallback: "{Fusioned Chunk Necklace}" }
   - slot: Rings
     tiers:
       - { stage: sword, item: "{Ring of Stone}, then {Clot Ring}", via: "Locked copper chests; :spoiler[the Hive Mother]", fallback: "Any ring with melee damage" }
       - { stage: mid, item: "{Ancient Gem Ring} and {Topaz Ring}", via: "Mining with Archaeologist; locked octarine chests", fallback: "{Clot Ring}" }
+      - { stage: drill, item: "{Ancient Gem Ring} and {Topaz Ring}", via: "Mining with Archaeologist; locked octarine chests", fallback: "{Clot Ring}, for its life on hit" }
       - { stage: final, item: "{Ancient Gem Ring} and {Topaz Ring}, or {Spine Ring} for bosses", via: "The Spine Ring lies in the Sunken Sea's fossil scene", fallback: "{Clot Ring}" }
   - slot: Off-hand
     tiers:
       - { stage: sword, item: "{Wooden Shield}, then {Iron Shield}", via: "Crafted", fallback: "None" }
       - { stage: mid, item: "{Omoroth's Beak}", via: ":spoiler[Omoroth]", fallback: "{Iron Shield}" }
+      - { stage: drill, item: "{Omoroth's Beak}, with the {Iron Shield} for bosses you don't know", via: ":spoiler[Omoroth]", fallback: "{Iron Shield}" }
       - { stage: final, item: "{Omoroth's Beak}, or {Trinity Heart}", via: ":spoiler[Omoroth]; :spoiler[the Core Commander]", fallback: "{Iron Shield}" }
   - slot: Pet
     tiers:
       - { stage: sword, item: "{Owlux}", via: "Lively Eggs from mossy crates and pots", fallback: "The orange slime from your first egg" }
+      - { stage: mid, item: "{Owlux}, levelled by keeping it out", via: "Lively Eggs, still in mossy crates", fallback: "Your current pet" }
+      - { stage: final, item: "{Owlux}, level 10", via: "It levels as you fight", fallback: "Your current pet" }
 ---
 
 ::::play{#stormbringer-drill-play}
@@ -85,28 +90,33 @@ gear:
 - **Healing:** life on hit works on every tick, so staying in contact keeps you alive.
 - **Bosses out of reach:** carry a bow. Sea bosses and :spoiler[Urschleim] need it.
 - **Watch out for:** you're always in melee range on Hard. Learn a new boss with the {Iron Shield} on.
+- **Hotbar:** your main weapon, a bow, a pickaxe, healing potions, food. The off-hand holds a shield or a damage piece.
 ::::
 
 ::::play{#stormbringer-drill-play-sword stage=sword}
 - **Background:** Miner or Fighter. Miner starts with a copper pickaxe, Fighter with a {Copper Sword}.
 - **Play as a sword fighter:** wear the best armour set you can craft and hold the attack.
 - **Skip the {Hand Drill}:** it's weaker than your sword. The {Scarlet Hand Drill} only ties with the {Scarlet Sword}.
+- **Bosses:** lay spike traps where a step calls for them, keep the shield up, and strike between attacks.
 ::::
 
 ::::play{#stormbringer-drill-play-mid stage=mid}
 - **At sea:** use the {Octarine Bow}. Bosses there keep out of melee reach.
 - **On land:** {Rune Song}, whose life on hit covers mistakes.
 - **While travelling:** mine walls instead of walking round them. Archaeologist needs the numbers.
+- **Bosses:** bow for the sea, sword and shield on land. Eat a melee dish before each one.
 ::::
 
 ::::play{#stormbringer-drill-play-drill stage=drill}
 - **Switch to the drill** the moment you own the {Obliteration Ray}. With your mining bonuses it beats every sword so far.
 - **Solarite set:** its life on hit is worth more to a drill than to any other weapon.
+- **Bosses:** learn the attacks with the shield first. Then hold the drill on the boss and let life on hit cover the small hits.
 ::::
 
 ::::play{#stormbringer-drill-play-final stage=final}
 - **Start safe:** {Stormbringer}, the Solarite set, {Fusioned Chunk Necklace} and {Clot Ring}. Swap to the damage pieces once you know the boss.
-- **Urschleim:** use the bow and speed gear. His touch kills.
+- **:spoiler[Urschleim]:** use the bow and speed gear. His touch kills.
+- **In a fight:** eat, close in, hold the attack. Break contact only for the hits a boss step calls deadly.
 ::::
 
 ::::bracket{#stormbringer-drill-s-25 stage=sword levels="Mining and Melee 5–25"}
@@ -121,12 +131,15 @@ gear:
 - **Melee talents:** **Building anger** to 5.
 - **Vitality talents:** **Strong and healthy**.
 - **Gear check:** {Scarlet Sword}, scarlet set, {Fang Necklace}.
+- **Other trees:** spend their points as they come: [the picks for every character](hb:06-skills-and-talents#talent-points-and-resets).
 ::::
 
 ::::bracket{#stormbringer-drill-s-75 stage=mid levels="Mining and Melee 55–80"}
 - **Mining talents:** **Miner's strength** to 5: 10% of mining damage added to melee. Then **Mine, mine, mine!** and **Archaeologist** to 5. Take Archaeologist first if you can: it's the only source of the Ancient Gem pair.
 - **Melee talents:** **Stubborn fighter** to 5.
 - **Vitality talents:** **Lingering potions** to 5.
+- **Upgrades:** weapon first, then the chest piece.
+- **Gear check:** {Rune Song} or {Scarlet Sword}, Galaxite set, {Octarine Bow}, and the Ancient Gem pair if it has dropped.
 ::::
 
 ::::bracket{#stormbringer-drill-s-100 stage=drill levels="Mining and Melee 85–100"}
@@ -139,6 +152,7 @@ gear:
 ::::bracket{#stormbringer-drill-f stage=final levels="Everything at 100"}
 - **Upgrades to level 20, in this order:** drill, chest, legs, helm, necklace, rings, off-hand.
 - **Pet:** Owlux at level 10.
+- **Gear check:** {Stormbringer}, {Atlantean Worm Helmet} or the Solarite one, your best chest and legs, the Ancient Gem pair, {Topaz Ring}, {Omoroth's Beak}.
 
 :::variant{when="mod:pet-tree"}
 - **Pet tree (22 points):** Eye 14, Watch 8. Take Dive 3, Parry 2, Boss Hunter 3, Sharp Beak 3, Keen Eye 3, then Plume Ward 3, Fast Quill 2, Wind Guard 3. The mark never drops off a boss while you drill.
@@ -152,14 +166,17 @@ gear:
 ::::
 
 ::::loot{#stormbringer-drill-loot-2 from=08-base-one to=11-great-wall}
-- **Look for:** {Fang Necklace} and {Clot Ring} from :spoiler[the Hive Mother] and hive growths.
+- **Look for:** melee damage on the necklace, life on hit on the ring.
+- **Equip if found:** {Fang Necklace} and {Clot Ring}, from :spoiler[the Hive Mother]; the ring also from hive growths.
 - **Collect:** Lively Eggs from mossy crates, for {Owlux}.
+- **Swap when:** each one drops: they replace the {Copper Cross Necklace} and the {Ring of Stone}.
 ::::
 
 ::::loot{#stormbringer-drill-loot-3 from=12-wilderness to=19-cooking}
 - **Look for:** mining damage starts to matter. Keep every piece that has it.
 - **Equip if found:** {Scarlet Hand Drill} from locked scarlet chests. Keep the sword as well.
 - **Craft:** {Orb Lantern} at the Scarlet Workbench.
+- **Swap when:** you have Scarlet Bars: craft the {Scarlet Sword} first. The drill only ties with it.
 
 :::variant{when="mod:cakes-prehistoric"}
 - **Best set here:** the {Helm of the sealed beast}, {Cloak of the sealed beast} and {Shin guards of the Sealed beast} always drop from [the sealed beast](step:15-alviols-boss). Wear all three until the Solarite set.
@@ -167,14 +184,18 @@ gear:
 ::::
 
 ::::loot{#stormbringer-drill-loot-4 from=20-sunken-sea to=29-base-two}
-- **Look for:** {Topaz Ring} from locked octarine chests, {Spine Ring} from the big sea fossil, {Omoroth's Beak} from :spoiler[Omoroth].
+- **Look for:** mining damage and critical chance.
+- **Equip if found:** {Topaz Ring} from locked octarine chests, {Spine Ring} from the big sea fossil, {Omoroth's Beak} from :spoiler[Omoroth].
 - **Mine as you go:** {Ancient Gem Necklace} and {Ancient Gem Ring} come out of ordinary walls once Archaeologist is taken.
 - **Dish:** {Pinegrapple} with any healing ingredient.
+- **Swap when:** a Galaxite piece is crafted: it replaces the Scarlet or Octarine one.
 ::::
 
 ::::loot{#stormbringer-drill-loot-5 from=30-frontier to=37-minions}
+- **Look for:** mining damage, life on hit, critical chance.
 - **Equip if found:** {Obliteration Ray} from battle arenas, {Atlantean Worm Helmet} from the worm.
 - **Keep:** the {Obliteration Ray} always. The {Stormbringer} is made from it.
+- **Swap when:** the {Obliteration Ray} drops: the sword retires that minute.
 
 :::variant{when="!mod:apostles-of-ambition"}
 - **From :spoiler[the Core Commander]:** {Core Commander Brigandine}, {Core Commander Greaves} and {Trinity Heart}. Fight her again if you want the missing piece.
@@ -186,8 +207,11 @@ gear:
 ::::
 
 ::::loot{#stormbringer-drill-loot-6 from=38-passage to=42-veil-crux}
+- **Look for:** Pandorium for the {Stormbringer}.
+- **Equip if found:** nothing here beats what you wear for ordinary fights.
 - **Dish for damage:** {Golden Pinegrapple} + {Terra Trilobite}.
 - **For :spoiler[Urschleim]:** the {Pandorium Helm} set gives the speed you need.
+- **Swap when:** the {Stormbringer} is made: it replaces the {Obliteration Ray}, and gets your next upgrades.
 
 :::variant{when="mod:minibalance"}
 - **Dish for safety:** {Golden Pinegrapple} + {Litho Trilobite}. The Litho heals you on every hit here.
@@ -195,15 +219,17 @@ gear:
 ::::
 
 ::::loot{#stormbringer-drill-loot-7 from=43-breakers-reach to=75-final-state}
-- **Final set:** {Atlantean Worm Helmet}, chest and legs from your list, the Ancient Gem pair, {Topaz Ring}, {Omoroth's Beak}.
+- **Look for:** missing pieces of the final set. Everything else is upgrades.
+- **Equip if found:** any piece of the final set you still lack: {Atlantean Worm Helmet}, chest and legs from your list, the Ancient Gem pair, {Topaz Ring}, {Omoroth's Beak}.
+- **Swap when:** you fight a boss: {Spine Ring} for the {Topaz Ring}.
 
 :::variant{when="mod:minibalance"}
 - **Skip:** the {Void-Fused Chestpiece} set. It isn't better than Solarite in this setup.
 :::
 
 :::variant{when="mod:apostles-of-ambition"}
-- **New best legs:** {Railmen Pants} from the Colonel's soldiers.
-- **New best chest:** the coat of the {Field Officer set} from [the Colonel](step:48-colonel-sonora-colonel). Until then the coat of the {Sergeant set} gives damage and the {Solarite Cuirass} gives healing.
+- **New best legs:** {Railmen Pants} from :spoiler[the Colonel's] soldiers.
+- **New best chest:** the coat of the {Field Officer set} from [:spoiler[the Colonel]](step:48-colonel-sonora-colonel). Until then the coat of the {Sergeant set} gives damage and the {Solarite Cuirass} gives healing.
 - **Safe set:** the {Dominator Alpha set}, for learning the last bosses.
 :::
 ::::

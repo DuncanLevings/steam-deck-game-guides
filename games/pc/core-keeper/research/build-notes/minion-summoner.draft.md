@@ -7,12 +7,12 @@ sources:
   - { title: "Summoner Build Guide (Core Keeper Wikidom)", url: "https://core-keeper.run-digital.com/en/guide/build-summon/", patch: "1.3.1.0" }
   - { title: "Summoner scepter build (Cozy Checklist)", url: "https://cozychecklist.com/core-keeper/builds/summoner-scepter-build/", patch: "1.3" }
   - { title: "Core Codex III and IV", url: "https://read.core-codex.com/codex-2", patch: "1.3.0.6" }
-online: "After Ghorm, with two Chieftain pieces (+2 minions)"
+online: "After the second boss, with two Chieftain pieces (+2 minions)"
 skip:
   - { step: 60-summoning-two-summoning-100, why: "Your minions train Summoning all game. Skip it if Summoning is already 100" }
 stages:
   - { id: early, title: "First ring", from: "the start" }
-  - { id: mid, title: "Wilderness to the Core Commander", from: "the Great Wall" }
+  - { id: mid, title: "Wilderness to the Frontier", from: "the Great Wall" }
   - { id: final, title: "Passage and final set", from: "the Passage" }
 goals:
   - id: minion-summoner-chieftain
@@ -54,10 +54,12 @@ gear:
   - slot: Chest
     tiers:
       - { stage: early, item: "{Chieftain Tunic}", via: "[The Chieftain hunt](step:minion-summoner-chieftain-farm)", fallback: "{Witch Doctor Vest}" }
+      - { stage: mid, item: "{Chieftain Tunic}, upgraded after the tome", via: "The one you already wear", fallback: "{Corrupt Warden Tunic} from locked scarlet chests, if you need health more than minions" }
       - { stage: final, item: "{Chieftain Tunic}, level 20", via: "[The upgrades](step:minion-summoner-final-upgrades)", fallback: "{Scholar's Cloak}" }
   - slot: Legs
     tiers:
       - { stage: early, item: "{Chieftain Shorts}", via: "[The Chieftain hunt](step:minion-summoner-chieftain-farm)", fallback: "{Witch Doctor Jeans}" }
+      - { stage: mid, item: "{Chieftain Shorts}", via: "The pair you already wear", fallback: "{Witch Doctor Jeans}" }
       - { stage: final, item: "{Chieftain Shorts}, level 20", via: "[The upgrades](step:minion-summoner-final-upgrades)", fallback: "Wear the {Chieftain Headdress} for the two-piece bonus instead" }
   - slot: Necklace
     tiers:
@@ -77,12 +79,14 @@ gear:
   - slot: Pet
     tiers:
       - { stage: early, item: "[Earie](db:pets/earie) (+1 minion)", via: "The Nocturnal Egg from Ruins crates and locked iron chests", fallback: "The orange slime from your first egg" }
+      - { stage: mid, item: "{Earie}, levelled by keeping it out", via: "Same egg, still in Ruins crates", fallback: "Your current pet" }
+      - { stage: final, item: "{Earie}, level 10", via: "It levels as you fight", fallback: "Your current pet" }
 ---
 
 ::::play{#minion-summoner-play}
 - **The idea:** your minions do the damage. You curse the target, stay alive and keep the army whole ([Magic and minions](hb:12-magic-and-minions)).
-- **On the hotbar:** a tome, a scepter, food, a pickaxe. The off-hand holds a shield or a minion item.
-- **Start of a fight:** hold the tome's second use to call every minion at once. Hit the target with the scepter: the **curse** makes minions hit it 40% harder for 8 seconds.
+- **Hotbar:** a tome, a scepter, food, a pickaxe. The off-hand holds a shield or a minion item.
+- **In a fight:** first hold the tome's second use to call every minion at once. Hit the target with the scepter: the **curse** makes minions hit it 40% harder for 8 seconds.
 - **Then:** hold the shield up and walk. A raised shield cuts damage by 70%, and your minions keep fighting. Drop it only to renew the curse.
 - **Mana:** every minion out reserves part of your mana. If you can't call the full number, the tome's level or your mana is too low, not your minion count.
 - **Stats that help:** minion damage, minion attack speed, minion critical chance, more minions, maximum mana. Your own critical chance and general damage do nothing for them.
@@ -100,11 +104,15 @@ gear:
 - **Off-hand swap:** {Scratched Stone} when you know a boss, the shield when you don't.
 - **Flying and sea bosses:** minions can lose their target. Renew the curse on the part you want hit.
 - **Eat:** a minion attack speed or minion damage dish before every boss.
+- **Bosses:** call the whole army before you start the fight, curse first, then shield. Learn the attacks on the first try and change off-hand on the second.
+- **Defence:** cloth armour protects very little. If two hits kill you, go back to the shield.
 ::::
 
 ::::play{#minion-summoner-play-final stage=final}
 - **Safe set:** {Grim Hood}, {Chieftain Tunic}, {Chieftain Shorts}, {Soul Medallion}, {Puppet Ring}, {Jailor's Ring}, {Scratched Stone} and Earie: 11 minions, and with Tough gang a barrier for each.
-- **Urschleim:** wear speed gear. His touch kills through any shield; let the minions pop the bulbs.
+- **Bosses:** safe set for the first tries, damage pieces once you know every attack. Eat the minion dish first.
+- **:spoiler[Urschleim]:** wear speed gear. His touch kills through any shield; let the minions pop the bulbs.
+- **In a fight:** the loop never changes: call all, curse, shield, renew the curse every 8 seconds.
 
 :::variant{when="mod:apostles-of-ambition"}
 - **Damage set:** the {Black Miko set}, worn with {Puppet Ring}, {Soul Medallion} and {Scratched Stone}. You drop to about 3 very strong minions and lose about 290 health and barrier. Learn each boss in the safe set first.
@@ -122,6 +130,7 @@ gear:
 - **Summoning talents:** **Ferocious creatures** to 5: 20% minion attack speed.
 - **Vitality talents:** finish **Maxed out!**, then **Strong and healthy**.
 - **Gear check:** two Chieftain pieces, {Gold Crystal Necklace}, {Hourglass Ring}, Earie hatched if the egg dropped.
+- **Other trees:** spend their points as they come: [the picks for every character](hb:06-skills-and-talents#talent-points-and-resets).
 ::::
 
 ::::bracket{#minion-summoner-s-75 stage=mid levels="Summoning 55–75"}
@@ -135,11 +144,13 @@ gear:
 - **Summoning talents:** **Tough gang** to 5 (75 barrier for each minion), then **Critical command** to 5 with the last points at level 100.
 - **Vitality talents:** **Protection of the Ancients** to 5: 15% less boss damage.
 - **Gear check:** {Grim Hood}, {Soul Medallion}, 8 minions or more.
+- **Upgrades:** {Grim Hood} and {Soul Medallion} as soon as you wear them.
 ::::
 
 ::::bracket{#minion-summoner-f stage=final levels="Everything at 100"}
 - **Upgrades to level 20, in this order:** tome, tunic, shorts, hood, medallion, rings, off-hand, scepter.
 - **Pet:** Earie at level 10.
+- **Gear check:** hood, tunic, shorts, medallion, both rings, {Scratched Stone} and Earie together call 11 minions.
 
 :::variant{when="mod:pet-tree"}
 - **Pet tree (22 points):** Soul 14, Royal 8. Take Substitute 3, Stay Calm 2, Soul Armor 3, Revive 3, Soul Drain 3, then Target 3, Keen Fangs 3, Focus 2. The souls cover you against single huge hits.
@@ -165,15 +176,18 @@ gear:
 ::::
 
 ::::loot{#minion-summoner-loot-3 from=08-base-one to=11-great-wall}
-- **Look for:** {Hourglass Ring} and {Scratched Stone}, both from hives and :spoiler[the Hive Mother].
+- **Look for:** one more minion in the off-hand, and a ring that lowers what minions cost.
+- **Equip if found:** {Hourglass Ring} from :spoiler[the Hive Mother]; {Scratched Stone} from hive growths and :spoiler[the Hive Mother].
 - **Skip:** the {Skull Necklace}. Its damage costs you health.
 - **Swap when:** you own the {Scratched Stone}: use it in ordinary fights and keep the shield for bosses.
+
 ::::
 
 ::::loot{#minion-summoner-loot-4 from=12-wilderness to=19-cooking}
 - **Look for:** minion critical chance and minion damage.
 - **Equip if found:** {Tome of Sprouts} and {Corrupt Warden Mask} or tunic from locked scarlet chests, :spoiler[Azeos] and :spoiler[Ivy]. {Blightbloom Scepter} from Floracadas.
 - **Keep:** the {Runestone Scepter} and the {Blightbloom Scepter} after you replace them.
+- **Swap when:** the {Tome of Sprouts} drops: use it at once and move your upgrades to it.
 
 :::variant{when="mod:apostles-of-ambition"}
 - **Don't wear the {Miko set}:** it gives two minions fewer than the hat and Chieftain pair and costs about 140 health.
@@ -185,20 +199,26 @@ gear:
 ::::
 
 ::::loot{#minion-summoner-loot-5 from=20-sunken-sea to=29-base-two}
+- **Look for:** one more minion on any ring, and minion damage on the hood.
 - **Equip if found:** {Scholar's Hood} from Caveling Scholars in the Metropolis, as the bridge to the {Grim Hood}. {Puppet Ring} from the Desert. {Grim Hood} from :spoiler[Igneous].
 - **Keep:** the {Abyssal Scepter} from sea fishing.
 - **Swap when:** the {Puppet Ring} drops: it's one more minion.
 ::::
 
 ::::loot{#minion-summoner-loot-6 from=30-frontier to=37-minions}
+- **Look for:** more minions on the necklace, and a level 17 scepter.
 - **Equip if found:** {Soul Medallion} from battle arenas. {Hollowcore Scepter} from arenas (keep it for the temple as well). {Lunacorn} from locked solarite chests: plant it.
 - **Dish:** {Lunacorn} with any barrier or healing ingredient.
+- **Swap when:** the {Soul Medallion} drops: it replaces the {Gold Crystal Necklace}.
+
 ::::
 
 ::::loot{#minion-summoner-loot-7 from=38-passage to=42-veil-crux}
+- **Look for:** the last hood, and food that speeds up minions.
 - **Equip if found:** {Grim Hood} from Passage chests. {Minion Detonator} from :spoiler[Nimruza].
 - **For real armour:** the {Desert Guardian Mask}, {Desert Guardian Tunic} and pants, also from :spoiler[Nimruza], when cloth gets you killed.
 - **Dish:** {Golden Lunacorn} + {Greenhorn Pico}.
+- **Swap when:** you craft the {Pandoric Scepter}: use it, and store the older scepters for the temple.
 
 :::variant{when="mod:minibalance"}
 - **Don't cook {Pinkhorn Pico}:** it has no minion bonus in this setup. Greenhorn is the one you want.
@@ -206,6 +226,7 @@ gear:
 ::::
 
 ::::loot{#minion-summoner-loot-8 from=43-breakers-reach to=75-final-state}
+- **Look for:** the last ring. The rest of your set only needs upgrades.
 - **Equip if found:** {Jailor's Ring} from Breaker's Reach locked chests.
 - **Swap when:** the {Jailor's Ring} is upgraded: it replaces the {Hourglass Ring}. That's your eleventh minion.
 ::::

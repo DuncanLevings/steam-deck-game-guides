@@ -13,7 +13,7 @@
 
 | Check | Result |
 |---|---|
-| Recipe amounts quoted in phases and handbook | 264 checked, 264 match (the script reports one false difference, "Cookies & Milk") |
+| Recipe amounts quoted in phases and handbook | 263 checked by the final run, all match (the script reports one false difference, "Cookies & Milk") |
 | Checklist items mapped to a step | 166 of 166 |
 | Permanent health table | ten items, 590 |
 | Boss order in text before each fight | no names outside spoiler tags, except the Colonel when she moves in |

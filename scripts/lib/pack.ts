@@ -444,7 +444,7 @@ export function compilePack(dir: string): CompiledPack {
   };
   // ---- builds (after the phases and databases, so anchors, order and refs can be checked)
   const { metas: builds, compiled: compiledBuilds } = compileBuilds({
-    dir, P, errors, chars, phases, steps, refLabel, read: (f) => splitFrontmatter(fs.readFileSync(f, 'utf8')),
+    dir, P, errors, warnings, chars, phases, steps, refLabel, read: (f) => splitFrontmatter(fs.readFileSync(f, 'utf8')),
     compileStep: (node, id, phaseId, sw) => {
       const a: Record<string, string> = node.attributes ?? {};
       return compileStep(node, {

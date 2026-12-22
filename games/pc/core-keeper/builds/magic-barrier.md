@@ -7,7 +7,7 @@ sources:
   - { title: "Best Magic Build (Core Keeper Wikidom)", url: "https://core-keeper.run-digital.com/en/guide/magic-build/", patch: "1.3.1.0" }
   - { title: "Mage build (Cozy Checklist)", url: "https://cozychecklist.com/core-keeper/builds/mage-burst-build/", patch: "1.3" }
   - { title: "Core Codex III and IV", url: "https://read.core-codex.com/codex-2", patch: "1.3.0.6" }
-online: "After Morpha, with the Sorcerer set; full strength with Titan Breath"
+online: "In the Sunken Sea, with the Sorcerer set; full strength with Titan Breath"
 skip:
   - { step: 65-magic-one-session, why: "Your main weapon trains Magic. Skip it if Magic is already 100" }
   - { step: 66-magic-two-magic-100, why: "Your main weapon trains Magic. Skip it if Magic is already 100" }
@@ -67,38 +67,43 @@ gear:
   - slot: Off-hand
     tiers:
       - { stage: early, item: "[Wooden Shield](db:gear/wooden-shield), then [Rift Lens](db:gear/rift-lens)", via: "Crafted; :spoiler[the Hive Mother], :spoiler[Malugaz]", fallback: "[Iron Shield](db:gear/iron-shield)" }
-      - { stage: mid, item: "[Blue Leather Tome](db:gear/blue-leather-tome), with a [Moonstone](db:gear/moonstone) for hard fights", via: "Craft it at Malugaz's statue; :spoiler[Omoroth]", fallback: "[Rift Lens](db:gear/rift-lens)" }
+      - { stage: mid, item: "[Blue Leather Tome](db:gear/blue-leather-tome), with a [Moonstone](db:gear/moonstone) for hard fights", via: "Craft it at :spoiler[Malugaz]'s statue; :spoiler[Omoroth]", fallback: "[Rift Lens](db:gear/rift-lens)" }
       - { stage: titan, item: "[Blue Leather Tome](db:gear/blue-leather-tome) for damage, [Moonstone](db:gear/moonstone) for safety", via: "[The upgrades](step:magic-barrier-final-upgrades)", fallback: "Either one" }
   - slot: Pet
     tiers:
       - { stage: early, item: "The orange slime from your first egg", via: "[Your first pet](step:03-clay-caves-first-pet)", fallback: "None" }
       - { stage: mid, item: "[Arcane Symbiote](db:pets/arcane-symbiote)", via: "Arcane Eggs from Floracadas and locked scarlet chests", fallback: "Your current pet" }
+      - { stage: titan, item: "[Arcane Symbiote](db:pets/arcane-symbiote), level 10", via: "It levels as you fight", fallback: "Your current pet" }
 ---
 
 ::::play{#magic-barrier-play}
 - **The idea:** your **magic barrier** soaks hits, and **The best offense** turns 20% of it into magic damage. Barrier is both your health bar and your damage.
-- **Barrier rules:** once hit, it stays down for 6 seconds before it refills. Attack, get hit, back off, let it come back.
-- **Mana:** an empty pool means no damage at all. Keep a weapon that costs no mana on the hotbar, and stop casting before you hit zero.
+- **In a fight:** start at full barrier, attack from range, and back off when it breaks. It refills after 6 seconds without a hit.
+- **Mana:** an empty pool means no damage at all. Keep a sword or bow on the hotbar, since neither costs mana, and stop casting before you hit zero.
 - **Off-hand:** the [Moonstone](db:gear/moonstone) while you learn a boss, the [Blue Leather Tome](db:gear/blue-leather-tome) after.
 - **Watch out for:** you have almost no armour. Never wear the [Glass Bead Necklace](db:gear/glass-bead-necklace): it raises the damage you take by 30%.
 - **Know the risk:** one source lost four of five solo tries at :spoiler[the Core Commander] on Hard with an all-damage version. This plan keeps more defence, but no source shows a solo Hard clear.
+- **Hotbar:** your staff, a sword or bow for an empty pool, a pickaxe, mana and healing potions, food.
 ::::
 
 ::::play{#magic-barrier-play-early stage=early}
 - **Background:** Mage. It starts with a [Simple Staff](db:gear/simple-staff).
 - **Early fights:** staffs are slow. Cast from range, then finish with a copper sword while mana refills.
 - **Blink:** the [Rift Lens](db:gear/rift-lens) moves you out of danger. Use it instead of a shield once you have it.
+- **Bosses:** cast from as far as you can. When the barrier breaks, only dodge until it comes back.
 ::::
 
 ::::play{#magic-barrier-play-mid stage=mid}
 - **[Sun Caller](db:gear/sun-caller)** breaks blocks. Never fire it near your base.
-- **Boss loop:** beam or bolts at full barrier, back off when it breaks, drink a mana potion during the break.
+- **Bosses:** beam or bolts at full barrier, back off when it breaks, drink a mana potion during the break.
+- **From the Sorcerer set on:** stay near full mana. The set hits harder the more mana you have left.
 ::::
 
 ::::play{#magic-barrier-play-titan stage=titan}
 - **[Titan Breath](db:gear/titan-breath)** grows stronger the longer you keep hitting, and loses it 2.5 seconds after you stop. Keep the beam on the boss even while you move.
 - **Bosses that jump around a lot:** use the [Chaos Staff](db:gear/chaos-staff).
-- **Urschleim:** barrier doesn't save you from his touch. Speed gear and range only.
+- **:spoiler[Urschleim]:** barrier doesn't save you from his touch. Speed gear and range only.
+- **Bosses:** start at full barrier and full mana, with the [Moonstone](db:gear/moonstone) on until you know the attacks. A broken barrier means back off, even if the beam loses its power.
 ::::
 
 ::::bracket{#magic-barrier-s-25 stage=early levels="Magic 5–25"}
@@ -111,6 +116,7 @@ gear:
 - **Magic talents:** **Mana channeling** to 5: half the cost back on a critical hit.
 - **Vitality talents:** **Strong and healthy**.
 - **Gear check:** Soaring set, [Boundary Ring](db:gear/boundary-ring), [Fireball Staff](db:gear/fireball-staff).
+- **Other trees:** spend their points as they come: [the picks for every character](hb:06-skills-and-talents#talent-points-and-resets).
 ::::
 
 ::::bracket{#magic-barrier-s-75 stage=mid levels="Magic 55–75"}
@@ -124,11 +130,14 @@ gear:
 - **Magic talents:** **The best offense** to 5. At level 100: **Arcane transfusion** to 5 for long bosses, or **Arcane frenzy** to 5 for short fights.
 - **If mana still runs out:** move points into **Mana recharge**. A reset costs 200 coins.
 - **Vitality talents:** **Protection of the Ancients** to 5.
+- **Upgrades:** the staff you use, then robe and pants.
+- **Gear check:** Sorcerer set, [Sacred Ring](db:gear/sacred-ring), a barrier or mana necklace, [Moonstone](db:gear/moonstone) for new bosses.
 ::::
 
 ::::bracket{#magic-barrier-f stage=titan levels="Everything at 100"}
 - **Upgrades to level 20, in this order:** [Titan Breath](db:gear/titan-breath), robe, pants, helm, necklace, rings, off-hand.
 - **Pet:** Arcane Symbiote at level 10.
+- **Gear check:** [Titan Breath](db:gear/titan-breath), [Chaos Staff](db:gear/chaos-staff), Sorcerer Robe and Pants, your best barrier helm, a mana necklace and ring, [Sacred Ring](db:gear/sacred-ring).
 
 :::variant{when="mod:pet-tree"}
 - **Pet tree (22 points):** Amp 14, Well 8. Take Moisture 3, Magic Circle 3, Boss Hunter 3, Clarity 2, Sharp Magic 3, Boost 3, Mana Spring 3, Heal Light 2. If you die more often than you run dry, use Well 14 and Amp 8.
@@ -146,20 +155,26 @@ gear:
 ::::
 
 ::::loot{#magic-barrier-loot-2 from=04-ghorm to=07-malugaz}
+- **Look for:** magic barrier first, then maximum mana.
 - **Equip if found:** [Arcane Staff](db:gear/arcane-staff) from :spoiler[Ghorm], [Fireball Staff](db:gear/fireball-staff) and the Soaring pieces from Caveling Shamans, locked iron chests and :spoiler[Malugaz].
 - **Plant:** [Glow Tulip](db:food/glow-tulip). It's your mana food until the Frontier.
 - **Craft:** [Glow Tulip Ring](db:gear/glow-tulip-ring) at the Jewelry Workbench.
+- **Swap when:** a Soaring piece drops: it replaces the Apprentice piece in that slot.
 ::::
 
 ::::loot{#magic-barrier-loot-3 from=08-base-one to=11-great-wall}
+- **Look for:** barrier on rings, and an off-hand that helps you dodge.
 - **Equip if found:** [Rift Lens](db:gear/rift-lens) from :spoiler[the Hive Mother], [Boundary Ring](db:gear/boundary-ring) from Caveling Shamans.
 - **Drink:** [Arcane Potion](db:items/arcane-potion) before bosses.
+- **Swap when:** the [Rift Lens](db:gear/rift-lens) drops: it replaces the shield.
 ::::
 
 ::::loot{#magic-barrier-loot-4 from=12-wilderness to=19-cooking}
+- **Look for:** a stronger staff, maximum mana, mana regeneration.
 - **Equip if found:** [Sun Caller](db:gear/sun-caller) from :spoiler[Azeos].
-- **Craft:** [Blue Leather Tome](db:gear/blue-leather-tome) at Malugaz's statue (8 Ancient Gemstones, 8 Fiber).
+- **Craft:** [Blue Leather Tome](db:gear/blue-leather-tome) at :spoiler[Malugaz]'s statue (8 Ancient Gemstones, 8 Fiber).
 - **Collect:** Arcane Eggs from Floracadas, for the [Arcane Symbiote](db:pets/arcane-symbiote).
+- **Swap when:** the [Sun Caller](db:gear/sun-caller) drops, or the tome is crafted: use both at once.
 
 :::variant{when="mod:apostles-of-ambition"}
 - **Best helm for a long time:** the horns of the [Whisperer set](db:gear/whisperer-set), from :spoiler[Azeos] and locked scarlet chests ([the hunt](step:magic-barrier-whisperer-horns)).
@@ -171,8 +186,10 @@ gear:
 ::::
 
 ::::loot{#magic-barrier-loot-5 from=20-sunken-sea to=29-base-two}
+- **Look for:** maximum mana. With **Mental defense** it counts as barrier too.
 - **Equip if found:** the Sorcerer pieces and [Scholar's Staff](db:gear/scholars-staff) from Caveling Scholars and :spoiler[Morpha]; [Moonstone](db:gear/moonstone) from :spoiler[Omoroth]; [Sacred Ring](db:gear/sacred-ring) and [Enigmatic Necklace](db:gear/enigmatic-necklace) from desert dungeon chests.
 - **Craft:** [Octarine Backpack](db:gear/octarine-backpack) and [Pearl Lantern](db:gear/pearl-lantern).
+- **Swap when:** you have the robe and pants and 5 points in **Mental defense**.
 
 :::variant{when="mod:minibalance"}
 - **Compare staffs:** the [Scholar's Staff](db:gear/scholars-staff) is close to the [Sun Caller](db:gear/sun-caller) here and doesn't break your walls.
@@ -180,9 +197,11 @@ gear:
 ::::
 
 ::::loot{#magic-barrier-loot-6 from=30-frontier to=37-minions}
+- **Look for:** maximum mana on the necklace and ring.
 - **Equip if found:** [Warped Necklace](db:gear/warped-necklace) and [Warped Ring](db:gear/warped-ring) from alien crates, [Scholar Backpack](db:gear/scholar-backpack) from the hydras.
 - **Collect:** Coiled Branch, Magma Rod and Frozen Orb, one from each hydra. They become [Titan Breath](db:gear/titan-breath).
 - **Dish:** [Sunrice](db:food/sunrice), planted from locked solarite chests.
+- **Swap when:** [Titan Breath](db:gear/titan-breath) is assembled: it replaces every other staff.
 
 :::variant{when="mod:minibalance"}
 - **Dish:** [Sunrice](db:food/sunrice) + [Pink Coralotl](db:food/pink-coralotl).
@@ -190,8 +209,11 @@ gear:
 :::
 ::::
 
-::::loot{#magic-barrier-loot-7 from=38-passage to=75-final-state}
+::::loot{#magic-barrier-loot-7 from=38-passage to=42-veil-crux}
+- **Look for:** mana regeneration, if long fights leave you empty. Otherwise your set stays.
 - **Equip if found:** [Arcane Monk Blindfold](db:gear/arcane-monk-blindfold), [Arcane Monk Cloak](db:gear/arcane-monk-cloak) and leggings from Passage chests, only if mana is your problem.
+- **Craft:** the [Chaos Staff](db:gear/chaos-staff) at a Rift Statue, for bosses the beam can't follow.
+- **Swap when:** your mana runs out in most boss fights: try one Arcane Monk piece at a time, because the Sorcerer set gives more barrier.
 
 :::variant{when="!mod:minibalance"}
 - **Dish:** [Golden Sunrice](db:food/golden-sunrice) + [Litho Trilobite](db:food/litho-trilobite).
@@ -200,6 +222,12 @@ gear:
 :::variant{when="mod:minibalance"}
 - **Dish:** [Golden Sunrice](db:food/golden-sunrice) + [Riftian Lampfish](db:food/riftian-lampfish). For safety, swap the Lampfish for a [Jasper Angle Fish](db:food/jasper-angle-fish). The [Litho Trilobite](db:food/litho-trilobite) gives no mana or barrier here.
 :::
+::::
+
+::::loot{#magic-barrier-loot-8 from=43-breakers-reach to=75-final-state}
+- **Look for:** missing pieces of the final set. Nothing here replaces it, so spend on upgrades.
+- **Equip if found:** the [Warped Necklace](db:gear/warped-necklace) and [Warped Ring](db:gear/warped-ring) from alien crates in the Frontier, if you still lack them.
+- **Swap when:** you know a boss: change the [Moonstone](db:gear/moonstone) for the [Blue Leather Tome](db:gear/blue-leather-tome).
 ::::
 
 :::step{#magic-barrier-background kind=prep priority=required est=1m before=00-setup-character learn="hb:12-magic-and-minions"}

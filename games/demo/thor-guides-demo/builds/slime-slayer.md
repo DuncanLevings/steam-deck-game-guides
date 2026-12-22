@@ -47,6 +47,7 @@ gear:
 
 ::::play{#slime-slayer-play-final stage=final}
 - **In a fight:** Dawn Strike opens every fight; Light Bolt finishes what's left.
+- **Bosses:** cast Ward first, then open with Dawn Strike.
 ::::
 
 ::::bracket{#slime-slayer-l-01-06 stage=levelling levels="1–6"}
@@ -62,6 +63,7 @@ gear:
 
 ::::bracket{#slime-slayer-f-12 stage=final levels="12+"}
 - **Skills:** respec into Dawn Strike once the Dawn Blade is equipped.
+- **Gear check:** the Dawn Blade and light-resistance armour.
 ::::
 
 ::::loot{#slime-slayer-loot-early from=00-setup to=03-trial-caves@normal}
@@ -72,6 +74,7 @@ gear:
 
 ::::loot{#slime-slayer-loot-tower from=02-the-tower to=03-trial-caves@hard}
 - **Look for:** the :spoiler[Dawn Blade] on the tower floors; light-resistance armour for the warden.
+- **Equip if found:** nothing else here beats the blade.
 - **Swap when:** the blade drops; switch the build to its final stage.
 ::::
 

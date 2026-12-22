@@ -128,7 +128,7 @@ Format and rules: `content-schema.md` → Characters, passes and builds. A build
   - **Skills:** what to put points into, in order, with targets ("Blade Spirit to 10, then Amarasta's Quick Cut to max").
   - **Devotion** (or talents, perks): which nodes, in order.
   - **Attributes:** where points go.
-  - **Gear check:** what the character should be wearing by the end of the bracket, by slot or by stat.
+  - **Gear check** (required): what the character should be wearing by the end of the bracket, by slot or by stat.
   Use the game's exact names and link them to the databases. A respec is called out as its own item.
 - **Brackets match the level bands the build guide uses**, about 5–15 levels each; the player ticks one off when they reach its top level.
 - **Goal targets** read as a finished state: "Black Legion: Respected", "500 Aether Crystals", "[Bloodmane set](db:sets/bloodmane), upgraded". `unlocks` says what reaching it gives the build. Set `by` to the step or phase the build needs it before; leave it out when there is no deadline.
