@@ -20,7 +20,7 @@ Done when: day 1 of Point Stormy starts in Style 1 with Max.
 
 ::area[Point Stormy, style 1]{ends="you take the enemy HQ"}
 
-::::step{#wr-08-point-stormy-s1-s-rank kind=collect priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-08-s1" at="Days 1 to the HQ capture, within 17" verify="The plan is from the original Advance Wars (S056); whether this version keeps the same bases, starting units and enemy behaviour on Point Stormy is unchecked beyond the linked playthrough. To be confirmed while playing."}
+::::step{#wr-08-point-stormy-s1-s-rank kind=collect priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-08-s1" at="Days 1 to the HQ capture, within 17" verify="The plan is from the original Advance Wars; whether this version keeps the same bases, starting units and enemy behaviour on Point Stormy is unchecked beyond the linked playthrough. To be confirmed while playing."}
 ### S-rank Point Stormy with Max by day 17
 Build **30 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
 

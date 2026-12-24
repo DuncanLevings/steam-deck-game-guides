@@ -10,7 +10,7 @@ The last Challenge map, on a new layout where a straight Bomber run at the Death
 
 ::area[Mission 34: Final Front, first half]{ends="you exit the map at the start of day 11"}
 
-::::step{#aw2x-41-final-front-1-black-cannons kind=boss priority=required est=1h13m learn="hb:03-terrain-and-fog#black-hole-structures,hb:04-commanders#black-hole-rising-powers,hb:05-scoring#missions-with-several-armies,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–10"}
+::::step{#aw2x-41-final-front-1-black-cannons kind=boss priority=required est=1h13m learn="hb:03-terrain-and-fog#black-hole-structures,hb:04-commanders#black-hole-rising-powers,hb:05-scoring#missions-with-several-armies,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–10"}
 ### Destroy both Black Cannons with Grit's Artillery
 **The map:** not the [Classic](step:aw2c-22-final-front-1-buildup) layout, though the goal is the same: destroy Sturm's **Deathray** in the north. Each of your three armies starts with **2 Infantry** and an **APC**, with **missile silos** near your bases. Two **Black Cannons**, mini-cannons and pipe seams stand between you and the Deathray. No fog. **Day limit: 25**; the mission itself is lost after day 30. You choose each army's CO:
 

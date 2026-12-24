@@ -1,7 +1,7 @@
 ---
 id: 09-evolution
 title: "Evolution"
-summary: "Every evolution method in Platinum, and the trade ones this guide can't do (SY-07)."
+summary: "Every evolution method in Platinum, and the trade ones this guide can't do."
 ---
 
 ## Levels

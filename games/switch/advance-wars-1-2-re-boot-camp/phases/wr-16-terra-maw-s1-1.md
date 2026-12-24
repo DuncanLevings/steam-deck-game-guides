@@ -27,7 +27,7 @@ Done when: day 1 of Terra Maw starts in Style 1 with Grit.
 
 ::area[Terra Maw, style 1, first half]
 
-::::step{#wr-16-terra-maw-s1-1-first-half kind=story priority=required est=50m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1–10" verify="The plan follows the original game's perfect run; whether this version's Terra Maw has the same layout and enemy setup is unchecked (its day limit is 21 days longer than the original's). If it differs, follow the linked playthrough in part 2. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-16-terra-maw-s1-1-first-half kind=story priority=required est=50m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1–10" verify="The plan follows the original game's perfect run; whether this version's Terra Maw has the same layout and enemy setup is unchecked (its day limit is 21 days longer than the original's). If it differs, follow the linked playthrough in part 2. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Take the north port and defend your HQ by day 10
 This half captures your side, takes the north port, builds a Submarine there and defends your HQ, to the end of day 10.
 

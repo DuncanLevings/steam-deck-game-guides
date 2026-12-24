@@ -211,7 +211,7 @@ Record what you tried in the phase notes. Flag `verify` when the investigation l
 - Innocent cap value: S1 says X, S3 says Y. Used X; step 07-…-innocents flagged verify.
 ```
 
-Steps don't cite inline, because it clutters a tiny screen. `sources.md` lists references; original research files carry claim-level evidence locations. Link consequential claims to step IDs or phase IDs so an audit can trace a recommendation without rereading an entire guide.
+Steps don't cite inline, because it clutters a tiny screen. That includes claim and source IDs: they never appear in player-facing text, summaries and `verify` included (`writing-style.md` → Things not to do). `sources.md` lists references; original research files carry claim-level evidence locations. Link consequential claims to step IDs or phase IDs so an audit can trace a recommendation without rereading an entire guide.
 
 ## Copyright & originality
 

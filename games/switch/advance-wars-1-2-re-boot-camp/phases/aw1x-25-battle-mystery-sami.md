@@ -10,7 +10,7 @@ The rescue map again, with more Anti-Air on the east island and a bigger Drake n
 
 ::area[Mission 21S: Battle Mystery! (Sami)]{ends="your Infantry reaches the south-west island"}
 
-::::step{#aw1x-25-battle-mystery-sami-battle-mystery-sami-s-rank kind=collect priority=required est=49m learn="hb:01-basics#turns-days-and-victory-conditions,hb:05-scoring#power" collects="c-aw1-21s-ch" verify="Whether Battle Mystery! (Sami) has fog: a GBA playthrough (S020) says yes; S052 doesn't say for either mode (TC-18). The step assumes fog. To be confirmed while playing." at="Days 1 to the rescue, within 8"}
+::::step{#aw1x-25-battle-mystery-sami-battle-mystery-sami-s-rank kind=collect priority=required est=49m learn="hb:01-basics#turns-days-and-victory-conditions,hb:05-scoring#power" collects="c-aw1-21s-ch" verify="Whether Battle Mystery! (Sami) has fog: a GBA playthrough says yes; the Re-Boot Camp walkthrough doesn't say for either mode. The step assumes fog. To be confirmed while playing." at="Days 1 to the rescue, within 8"}
 ### S-rank Battle Mystery! (Sami) by flying the Infantry out
 **The map:** as on [Classic](step:aw1c-15-battle-mystery-sami-battle-mystery-sami-clear), probably fogged, your army unchanged, but Drake adds an **Anti-Air** next to your stranded Infantry and his navy is two Battleships (one south-east of your island), three Submarines and three Cruisers. Sami against Drake. **Day limit: 8.** Win by carrying the Infantry to the south-west island by T-Copter.
 

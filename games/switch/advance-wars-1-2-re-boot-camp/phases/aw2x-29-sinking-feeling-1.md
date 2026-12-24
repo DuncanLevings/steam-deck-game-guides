@@ -29,7 +29,7 @@ The Challenge save needs its own lab capture, even though you took this city on 
 Done when: the city shows your colour. It only counts if you also win this mission.
 ::::
 
-::::step{#aw2x-29-sinking-feeling-1-western-push kind=story priority=required est=43m learn="hb:05-scoring#technique,hb:02-units#damage-chart,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 1–8"}
+::::step{#aw2x-29-sinking-feeling-1-western-push kind=story priority=required est=43m learn="hb:05-scoring#technique,hb:02-units#damage-chart,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 1–8"}
 ### Break Lash's first wave on the western path
 **The map:** as on [Classic](step:aw2c-15-sinking-feeling-clear), Jess against Lash, no fog, but harder. One of your Infantry is a **Mech**, and you get two more **Tanks** and a **Medium Tank**. Lash adds two **Rockets** and an **Artillery** around the docked battleships, two **Anti-Airs**, two **Neotanks** and an Artillery on the mainland, a Mech on the north-east island and two **Subs**. **Day limit: 17.** On day 1, check **+** → **Intel Terms**: as on Classic, you win by sinking the docked battleships.
 

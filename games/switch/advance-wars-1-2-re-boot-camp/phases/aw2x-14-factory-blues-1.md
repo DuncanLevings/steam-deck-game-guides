@@ -10,7 +10,7 @@ Factory Blues on Challenge, with Grit and Max against a Lash who now starts with
 
 ::area[Mission 16: Factory Blues, first half]{ends="you exit the map on day 10"}
 
-::::step{#aw2x-14-factory-blues-1-hold-the-opening kind=story priority=required est=1h learn="hb:05-scoring#missions-with-several-armies,hb:04-commanders#picking-a-co-for-an-s-rank" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–9"}
+::::step{#aw2x-14-factory-blues-1-hold-the-opening kind=story priority=required est=1h learn="hb:05-scoring#missions-with-several-armies,hb:04-commanders#picking-a-co-for-an-s-rank" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–9"}
 ### Hold Lash's opening push with Grit and Max
 **The map:** as on [Classic](step:aw2c-06-factory-blues-factory-blues-clear), but Lash no longer starts empty: she has 3 **B-Copters**, a **Neotank**, 2 Artillery, 2 more Anti-Airs, a Tank and 2 Recons, and her factory builds stronger units, Neotanks included. Orange Star gains 2 Mechs and a Rocket, and one Tank becomes a **Medium Tank**; Blue Moon starts as before. No fog. **Day limit: 21.** Win by destroying the **pipe seam**; losing all of Max's army loses the map. Only the army that breaks the seam is scored, so plan for **Grit's** army to do it: his kills and losses are the ones that count.
 

@@ -10,7 +10,7 @@ Sea of Hope on Challenge: Sami's battleships and Sensei's army against a stronge
 
 ::area[Mission 20: Sea of Hope, first half]{ends="you exit the map on day 9"}
 
-::::step{#aw2x-20-sea-of-hope-1-ride-out-the-power-days kind=story priority=required est=54m learn="hb:05-scoring#missions-with-several-armies,hb:04-commanders#black-hole-rising-powers" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–8"}
+::::step{#aw2x-20-sea-of-hope-1-ride-out-the-power-days kind=story priority=required est=54m learn="hb:05-scoring#missions-with-several-armies,hb:04-commanders#black-hole-rising-powers" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–8"}
 ### Ride out Adder's power days with three battleships
 **The map:** as on [Classic](step:aw2c-10-sea-of-hope-clear), but Gold Comet now also starts with a Mech, a Tank, an APC, a **Battleship**, a **Sub** and a **Cruiser**, and Sami still has her four ships. Adder adds 4 **Neotanks**, 2 Tanks and an Anti-Air, and his rear swaps a B-Copter for a **Bomber** and adds one more Bomber. No fog. **Day limit: 18.** Only the army that wins is scored, so plan for **Sensei's** army to finish: Sami's losses don't count against it.
 

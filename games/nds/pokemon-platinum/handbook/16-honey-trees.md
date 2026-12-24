@@ -1,7 +1,7 @@
 ---
 id: 16-honey-trees
 title: "Honey trees"
-summary: "Slathering Honey, the 6-hour wait and finding your Munchlax trees (SY-14)."
+summary: "Slathering Honey, the 6-hour wait and finding your Munchlax trees."
 firstSeen: s03-floaroma-windworks
 ---
 

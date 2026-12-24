@@ -10,7 +10,7 @@ Jess against Hawke around the volcano, now with eight Mechs dug into the mountai
 
 ::area[Mission 31: Rain of Fire, first half]{ends="you exit the map at the start of day 13"}
 
-::::step{#aw2x-35-rain-of-fire-1-northern-bases kind=story priority=required est=1h23m learn="hb:03-terrain-and-fog#black-hole-structures,hb:03-terrain-and-fog#capturing-and-income,hb:05-scoring#technique,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 1–12"}
+::::step{#aw2x-35-rain-of-fire-1-northern-bases kind=story priority=required est=1h23m learn="hb:03-terrain-and-fog#black-hole-structures,hb:03-terrain-and-fog#capturing-and-income,hb:05-scoring#technique,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 1–12"}
 ### Take the northern bases and out-build Hawke to day 12
 **The map:** as on [Classic](step:aw2c-18-rain-of-fire-clear), volcano in the middle and a road round each side, no fog. You start with **2 Tanks**, an **Anti-Air**, an **APC** and **2 Infantry**. Hawke starts with **8 Mechs** around the volcano, **2 Medium Tanks**, 2 Tanks, 2 Recons and a Rocket. **Day limit: 26.** Win by capturing his HQ, so put the main attack in the north.
 

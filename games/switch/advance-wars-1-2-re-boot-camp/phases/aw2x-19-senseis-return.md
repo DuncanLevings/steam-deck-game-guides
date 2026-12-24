@@ -10,7 +10,7 @@ Sensei's Return on Challenge is a larger map with an extra airport and two Cruis
 
 ::area[Mission 19: Sensei's Return]{ends="you take Adder's HQ or rout him"}
 
-::::step{#aw2x-19-senseis-return-senseis-return-s-rank kind=collect priority=required est=1h29m learn="hb:03-terrain-and-fog#fog-of-war,hb:02-units#damage-chart" collects="c-aw2-19-ch" verify="Fog on this map comes from GBA sources only (S053); the RBC walkthrough and S010 don't mention it. To be confirmed while playing." at="Days 1 to the HQ capture, within 22"}
+::::step{#aw2x-19-senseis-return-senseis-return-s-rank kind=collect priority=required est=1h29m learn="hb:03-terrain-and-fog#fog-of-war,hb:02-units#damage-chart" collects="c-aw2-19-ch" verify="Fog on this map comes from GBA sources only; the RBC walkthrough and a reference site don't mention it. To be confirmed while playing." at="Days 1 to the HQ capture, within 22"}
 ### S-rank Sensei's Return by taking the HQ by day 22
 **The map:** as on [Classic](step:aw2c-09-senseis-return-clear), but larger, with an extra airport, and Adder has 2 **Cruisers** that tear up copters. A **Rocket** hides on the forest across the sea north of one of the neutral cities, a **Missile** stands on Adder's HQ and more sit in the north-east. Sensei against Adder, in fog. **Day limit: 22.** Win by HQ capture (a rout also wins).
 

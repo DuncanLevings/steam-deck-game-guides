@@ -18,7 +18,7 @@ The War Room plans use **Sami** and **Max** (free) and three bought COs. Outside
 Done when: Grit, Eagle and Sensei are on your CO list.
 :::
 
-:::step{#wr-01-spann-island-s1-prep kind=prep priority=required est=5m learn="hb:07-war-room#maps-and-unlocks,hb:07-war-room#style-1-and-style-2" verify="Which War Room maps are open at the start, whether the War Room offers Reset Turn, and the enemy CO per map in this version are unconfirmed (TC-15, TC-16, TC-03). To be confirmed while playing."}
+:::step{#wr-01-spann-island-s1-prep kind=prep priority=required est=5m learn="hb:07-war-room#maps-and-unlocks,hb:07-war-room#style-1-and-style-2" verify="Which War Room maps are open at the start, whether the War Room offers Reset Turn, and the enemy CO per map in this version are unconfirmed. To be confirmed while playing."}
 ### Open Spann Island in Style 1 with Sami
 1. From the main menu go to **War Room**, pick **Spann Island** and choose **Style 1** (Advance Wars rules).
 2. Pick **Sami**: her foot soldiers capture faster, and the map is won by taking the enemy HQ.

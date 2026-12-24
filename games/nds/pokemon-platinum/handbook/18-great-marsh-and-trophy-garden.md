@@ -1,7 +1,7 @@
 ---
 id: 18-great-marsh-and-trophy-garden
 title: "Great Marsh and Trophy Garden"
-summary: "Safari rules, the daily marsh species and the garden draws (SY-15, SY-16)."
+summary: "Safari rules, the daily marsh species and the garden draws."
 firstSeen: s14-pastoria-great-marsh
 ---
 

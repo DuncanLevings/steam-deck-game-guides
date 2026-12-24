@@ -1,7 +1,7 @@
 ---
 id: 20-contests
 title: "Super Contests and Poffins"
-summary: "Conditions, Poffin cooking, the dance and acting rounds, and the ranks (SY-18, SY-27)."
+summary: "Conditions, Poffin cooking, the dance and acting rounds, and the ranks."
 firstSeen: s08-route-208-hearthome
 ---
 

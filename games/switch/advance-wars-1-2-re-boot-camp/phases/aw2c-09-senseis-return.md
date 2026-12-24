@@ -10,7 +10,7 @@ Sensei's first map: his B-Copters hit very hard, so this is a two-front push wit
 
 ::area[Mission 19: Sensei's Return]{ends="you take Adder's HQ or rout him"}
 
-::::step{#aw2c-09-senseis-return-clear kind=story priority=required est=45m learn="hb:04-commanders#day-to-day-effects,hb:03-terrain-and-fog#fog-of-war" collects="c-aw2-19-cl" verify="Fog on this map comes from GBA sources only (S053); the RBC walkthrough and S010 don't mention it. To be confirmed while playing." at="Days 1 to the HQ capture"}
+::::step{#aw2c-09-senseis-return-clear kind=story priority=required est=45m learn="hb:04-commanders#day-to-day-effects,hb:03-terrain-and-fog#fog-of-war" collects="c-aw2-19-cl" verify="Fog on this map comes from GBA sources only; the RBC walkthrough and a reference site don't mention it. To be confirmed while playing." at="Days 1 to the HQ capture"}
 ### Clear Sensei's Return with B-Copters on both fronts
 **The map:** Sensei against Adder, in fog. You start with a city and 2 bases; Adder has 2 cities and 2 bases, and there are neutral bases, cities and ports between you. The fighting splits into an **eastern peninsula** and a **southern land front**. Sensei's B-Copters hit at 150% and his Infantry at 140%; his other vehicles are weaker. Win by capturing Adder's HQ or destroying every unit.
 

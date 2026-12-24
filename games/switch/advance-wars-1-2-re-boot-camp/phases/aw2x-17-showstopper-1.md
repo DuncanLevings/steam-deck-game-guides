@@ -10,7 +10,7 @@ Showstopper on Challenge pits Sonja against a bigger Adder army, with the lab ci
 
 ::area[Mission 18: Showstopper, first half]{ends="you exit the map after taking the lab city"}
 
-::::step{#aw2x-17-showstopper-1-hold-the-first-wave kind=story priority=required est=45m learn="hb:03-terrain-and-fog#fog-of-war,hb:05-scoring#power" verify="Fog on this map comes from GBA sources only (S021 on the GBA hard campaign, S053 on Classic); the RBC walkthrough doesn't say either way. To be confirmed while playing." at="Days 1–11"}
+::::step{#aw2x-17-showstopper-1-hold-the-first-wave kind=story priority=required est=45m learn="hb:03-terrain-and-fog#fog-of-war,hb:05-scoring#power" verify="Fog on this map comes from GBA sources only (one on the GBA hard campaign, one on Classic); the RBC walkthrough doesn't say either way. To be confirmed while playing." at="Days 1–11"}
 ### Hold Adder's first wave behind an infantry wall
 **The map:** as on [Classic](step:aw2c-08-showstopper-first-wave), but Adder has more land, air and sea units. His wave comes in steps: 2 Recons by day 2; 2 more Recons, a Tank and an Anti-Air on days 4–5; a **Bomber** and a Recon on day 6; 2 **B-Copters** and a **Medium Tank** on day 7, when a Mech also heads for the northern base; a Mech and an Artillery on day 8. Sonja against Adder, in fog. **Day limit: 38 (39 in practice).** Win by capturing Adder's HQ or routing him.
 
@@ -33,7 +33,7 @@ If the wall breaks and his Medium Tank or B-Copters reach your Artillery before 
 Done when: the first wave is cleared (around day 11) and your wall still holds the bases.
 ::::
 
-::::step{#aw2x-17-showstopper-1-lab-city kind=collect priority=required est=18m learn="hb:06-campaigns#lab-cities-and-hidden-missions" grants="Opens the hidden mission Sea of Hope on the Challenge save." ifSkipped="Sea of Hope stays shut on Challenge until you replay Showstopper and capture the city." verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 12–15"}
+::::step{#aw2x-17-showstopper-1-lab-city kind=collect priority=required est=18m learn="hb:06-campaigns#lab-cities-and-hidden-missions" grants="Opens the hidden mission Sea of Hope on the Challenge save." ifSkipped="Sea of Hope stays shut on Challenge until you replay Showstopper and capture the city." verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 12–15"}
 ### Capture the lab city in Showstopper
 The lab city is the **south-west** city, the same one as on [Classic](step:aw2c-08-showstopper-lab-city). Adder keeps a Neotank, a Tank and a Medium Tank on the south side, so escort the capturer.
 

@@ -10,7 +10,7 @@ A new map for Black Hole's first mission: pipes split your three armies, and Stu
 
 ::area[Mission 33: Hot Pursuit, first half]{ends="you exit the map at the start of day 10"}
 
-::::step{#aw2x-39-hot-pursuit-1-hold-the-fronts kind=boss priority=required est=57m learn="hb:04-commanders#black-hole-rising-powers,hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#black-hole-structures,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–9"}
+::::step{#aw2x-39-hot-pursuit-1-hold-the-fronts kind=boss priority=required est=57m learn="hb:04-commanders#black-hole-rising-powers,hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#black-hole-structures,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–9"}
 ### Hold all three fronts against Sturm to day 9
 **The map:** not the [Classic](step:aw2c-21-hot-pursuit-clear) layout. Three of your armies along the south, each walled off from the others by pipes, no fog. **Black Cannons** stand at the top of the map behind mini-cannons, and destroying them wins. **Day limit: 20.** You choose each army's CO, in this order:
 

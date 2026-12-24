@@ -22,7 +22,7 @@ Done when: day 1 of Stamp Islands starts in Style 2 with Eagle.
 
 ::area[Stamp Islands, style 2]{ends="you take the second enemy HQ"}
 
-::::step{#wr-17-stamp-islands-s2-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#black-hole-rising-powers" collects="wr-17-s2" at="Days 1 to the second HQ capture, within 23" verify="That taking an enemy HQ on a multi-army map removes that army and hands you all its properties comes from a guide to the original game (S056); it hasn't been checked for this version. To be confirmed while playing."}
+::::step{#wr-17-stamp-islands-s2-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#black-hole-rising-powers" collects="wr-17-s2" at="Days 1 to the second HQ capture, within 23" verify="That taking an enemy HQ on a multi-army map removes that army and hands you all its properties comes from a guide to the original game; it hasn't been checked for this version. To be confirmed while playing."}
 ### S-rank Stamp Islands, style 2, by two HQ captures
 Win by two HQ captures, the second after a Power kill turn. Build towards **19 units** so two losses still give full Technique. Count both armies' units for the 10%, to be safe.
 

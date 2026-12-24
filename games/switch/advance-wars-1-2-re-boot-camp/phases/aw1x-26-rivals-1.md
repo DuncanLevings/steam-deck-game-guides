@@ -10,7 +10,7 @@ The hardest map of the Advance Wars Challenge: fog, no forests and a huge enemy 
 
 ::area[Mission 25: Rivals!, first half]{ends="you exit the map at the start of day 11"}
 
-::::step{#aw1x-26-rivals-1-defend-and-build kind=boss priority=required est=57m learn="hb:02-units#damage-chart,hb:05-scoring#technique,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. Also, that Rivals! opens on the Challenge save once every other Challenge mission is cleared is the leading answer, not confirmed for Challenge (TC-11). To be confirmed while playing." at="Unlock check, then days 1–10"}
+::::step{#aw1x-26-rivals-1-defend-and-build kind=boss priority=required est=57m learn="hb:02-units#damage-chart,hb:05-scoring#technique,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. Also, that Rivals! opens on the Challenge save once every other Challenge mission is cleared is the leading answer, not confirmed for Challenge. To be confirmed while playing." at="Unlock check, then days 1–10"}
 ### Days 1–10: survive Eagle's air waves
 Open the Challenge mission list: **Rivals!** should be there once every other Challenge mission is cleared.
 

@@ -1,7 +1,7 @@
 ---
 id: 07-happiness
 title: "Happiness"
-summary: "What raises and lowers it, how to check it, and what needs it (SY-05)."
+summary: "What raises and lowers it, how to check it, and what needs it."
 ---
 
 ## What raises and lowers happiness

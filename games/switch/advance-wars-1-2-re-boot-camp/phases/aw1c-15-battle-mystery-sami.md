@@ -10,7 +10,7 @@ The last skipped alternate: a rescue, not a battle. Get the stranded Infantry on
 
 ::area[Mission 21S: Battle Mystery! (Sami)]{ends="your Infantry reaches the south-west island"}
 
-::::step{#aw1c-15-battle-mystery-sami-battle-mystery-sami-clear kind=story priority=required est=28m learn="hb:01-basics#turns-days-and-victory-conditions,hb:03-terrain-and-fog#fog-of-war" collects="c-aw1-21s-cl" verify="Whether Battle Mystery! (Sami) has fog: a GBA playthrough (S020) says yes; S052 doesn't say (TC-18). The step assumes fog. To be confirmed while playing." at="Days 1 to the rescue"}
+::::step{#aw1c-15-battle-mystery-sami-battle-mystery-sami-clear kind=story priority=required est=28m learn="hb:01-basics#turns-days-and-victory-conditions,hb:03-terrain-and-fog#fog-of-war" collects="c-aw1-21s-cl" verify="Whether Battle Mystery! (Sami) has fog: a GBA playthrough says yes; the Re-Boot Camp walkthrough doesn't say. The step assumes fog. To be confirmed while playing." at="Days 1 to the rescue"}
 ### Fly the stranded Infantry to the south-west island
 Pick **Battle Mystery! (Sami)** from the mission list. Starting from the list skips the world-map dialogue. Check **+** → **Intel Terms** for the exact rescue condition.
 

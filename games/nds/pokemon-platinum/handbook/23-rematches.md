@@ -1,7 +1,7 @@
 ---
 id: 23-rematches
 title: "Rematches and the Battleground"
-summary: "Vs. Seeker, Elite Four rematches, the Battleground and the weekend rival (SY-22, SY-23)."
+summary: "Vs. Seeker, Elite Four rematches, the Battleground and the weekend rival."
 firstSeen: s35-pokemon-league
 ---
 

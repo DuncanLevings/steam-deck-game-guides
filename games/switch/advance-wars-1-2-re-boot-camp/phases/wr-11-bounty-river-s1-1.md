@@ -27,7 +27,7 @@ Done when: day 1 of Bounty River starts in Style 1 with Grit.
 
 ::area[Bounty River, style 1, first half]
 
-::::step{#wr-11-bounty-river-s1-1-first-half kind=story priority=required est=50m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#co-power-and-super-co-power" at="Days 1–12" verify="The plan follows the original game's perfect run; whether this version's Bounty River has the same layout and enemy setup is unchecked (its day limit is 13 days longer than the original's). If it differs, follow the linked playthrough in part 2. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-11-bounty-river-s1-1-first-half kind=story priority=required est=50m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#co-power-and-super-co-power" at="Days 1–12" verify="The plan follows the original game's perfect run; whether this version's Bounty River has the same layout and enemy setup is unchecked (its day limit is 13 days longer than the original's). If it differs, follow the linked playthrough in part 2. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Capture your side and launch two Landers by day 12
 
 :::threats

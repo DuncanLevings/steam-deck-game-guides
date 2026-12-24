@@ -41,7 +41,7 @@ Done when: the lab is yours by day 15. Blue Moon can now build **Neotanks** in B
 
 ::area[Mission 13: T Minus 15]{ends="you take the eighth central city, by day 15"}
 
-::::step{#aw2c-04-neotanks-t-minus-15-clear kind=story priority=required est=40m learn="hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#black-hole-structures" collects="c-aw2-13-cl" verify="Whether day 15 is a hard loss limit or only the target: S052 says to finish by day 15 and the S-rank limit is 15, but no source says the mission ends in defeat then. To be confirmed while playing." at="Days 1 to the eighth city"}
+::::step{#aw2c-04-neotanks-t-minus-15-clear kind=story priority=required est=40m learn="hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#black-hole-structures" collects="c-aw2-13-cl" verify="Whether day 15 is a hard loss limit or only the target: the Re-Boot Camp walkthrough says to finish by day 15 and the S-rank limit is 15, but no source says the mission ends in defeat then. To be confirmed while playing." at="Days 1 to the eighth city"}
 ### Capture the eight central cities in T Minus 15
 **The map:** **Olaf** and **Andy** against Flak, no fog. Pipelines split the map into three fronts, with seams you can break. Win by capturing the **eight Black Hole cities** ringed around the pipe-walled compound in the centre. Killing every enemy isn't enough. Plan to finish **by day 15**.
 

@@ -27,7 +27,7 @@ Done when: day 1 of Strong Land starts in Style 1 with Sami.
 
 ::area[Strong Land, style 1, first half]{ends="you exit the map on day 15"}
 
-::::step{#wr-30-strong-land-s1-1-first-half kind=story priority=required est=1h10m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:03-terrain-and-fog#black-hole-structures" at="Days 1 to 15" verify="The layout (an enemy HQ a few days' walk from yours, pipes with seams between the armies) comes from the Game Boy Advance strategy only. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-30-strong-land-s1-1-first-half kind=story priority=required est=1h10m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:03-terrain-and-fog#black-hole-structures" at="Days 1 to 15" verify="The layout (an enemy HQ a few days' walk from yours, pipes with seams between the armies) comes from the Game Boy Advance strategy only. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Play Strong Land to day 15, then exit the map
 Aim for **28 units** or more by the end so three losses still give full Technique; join spare Infantry near the 50-unit cap.
 

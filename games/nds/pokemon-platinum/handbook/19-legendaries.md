@@ -1,7 +1,7 @@
 ---
 id: 19-legendaries
 title: "Legendaries, roamers and soft resets"
-summary: "One-time Pokémon, roaming Pokémon, catching them, and when a soft reset is allowed (SY-28)."
+summary: "One-time Pokémon, roaming Pokémon, catching them, and when a soft reset is allowed."
 firstSeen: s29-distortion-world
 ---
 

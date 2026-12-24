@@ -8,7 +8,7 @@ est: 38m
 
 S-rank runs under Black Hole Rising rules from here on: win inside each map's day limit, destroy at least a tenth of the enemy's units in one turn, and lose under a fifth of yours. Reset Turn is off, so a run that can no longer make 280 points is yielded and replayed.
 
-:::step{#aw2x-01-border-skirmish-start-challenge kind=unlock priority=required est=5m learn="hb:01-basics#classic-casual-and-challenge,hb:06-campaigns#the-challenge-campaigns,hb:05-scoring#planning-an-s-rank-run" verify="Whether Black Hole Rising Challenge scores Power at 5% kills and Technique at 30% losses (one source) or uses the normal 10% and 20% rules is unconfirmed (TC-05). To be confirmed while playing."}
+:::step{#aw2x-01-border-skirmish-start-challenge kind=unlock priority=required est=5m learn="hb:01-basics#classic-casual-and-challenge,hb:06-campaigns#the-challenge-campaigns,hb:05-scoring#planning-an-s-rank-run" verify="Whether Black Hole Rising Challenge scores Power at 5% kills and Technique at 30% losses (one source) or uses the normal 10% and 20% rules is unconfirmed. To be confirmed while playing."}
 ### Start the Black Hole Rising Challenge campaign
 You bought **Challenge Campaign 2** for 2 coins in Hachi's Shop after Final Front on Classic. It has its own save, so your Classic progress is untouched.
 

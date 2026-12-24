@@ -27,7 +27,7 @@ Done when: day 1 of Ring Islands starts in Style 1 with Sami.
 
 ::area[Ring Islands, style 1, first half]{ends="you exit the map after day 12"}
 
-::::step{#wr-19-ring-islands-s1-1-first-half kind=story priority=required est=1h4m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. That taking an enemy HQ on a multi-army map removes that army and hands you its properties comes from a guide to the original game (S056), not this version. To be confirmed while playing."}
+::::step{#wr-19-ring-islands-s1-1-first-half kind=story priority=required est=1h4m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. That taking an enemy HQ on a multi-army map removes that army and hands you its properties comes from a guide to the original game, not this version. To be confirmed while playing."}
 ### Take the first HQ by Lander, then build up
 This half takes the first enemy HQ and builds up, to the end of day 12. Keep every base building Infantry each day for Technique: you want **19 units** or more by the end. Don't rush the second HQ: you need kills for Power, and an HQ capture's vanished units don't count.
 

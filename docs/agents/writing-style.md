@@ -153,3 +153,4 @@ Format and rules: `content-schema.md` → Characters, passes and builds. A build
 - No guessing dressed up as fact — use `verify=`.
 - No emulator save states, load states or rewind, not even "if you use save states…". The owner plays with in-game saves only (`guide-authoring.md` → Save discipline).
 - No copy-pasted or lightly reworded text from other guides (see `research-and-sourcing.md`).
+- No research IDs in anything the player sees (owner rule, 2026-12-24): no claim IDs (`SY-012`, `MQ-280`), source IDs (`S053`), research-file names or code paths in summaries, steps, `verify` text, handbook topics, coverage reasons or databases. They live in `research/` only. Where a source matters to the player, name it in words ("one walkthrough", "the game's code"). The validator fails them.

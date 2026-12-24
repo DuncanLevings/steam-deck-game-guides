@@ -10,7 +10,7 @@ The Max branch and the other versions of missions 18 to 21 come back after The F
 
 ::area[Mission 7M: Max Strikes! (Max)]{ends="Olaf's last unit falls or you take his HQ"}
 
-::::step{#aw1x-17-max-strikes-max-max-strikes-max-s-rank kind=collect priority=required est=25m learn="hb:05-scoring#speed,hb:04-commanders#day-to-day-effects" collects="c-aw1-7m-ch" verify="Two things are unconfirmed. Whether the skipped missions open on the Challenge save after The Final Battle, as they do on Classic, is the leading answer but no source says so for Challenge (TC-11). And the day limit is 6 in S010's table but 7 in S052's walkthrough (TC-07); the step plans for 6. To be confirmed while playing." at="Days 1 to the rout or HQ capture, within 6"}
+::::step{#aw1x-17-max-strikes-max-max-strikes-max-s-rank kind=collect priority=required est=25m learn="hb:05-scoring#speed,hb:04-commanders#day-to-day-effects" collects="c-aw1-7m-ch" verify="Two things are unconfirmed. Whether the skipped missions open on the Challenge save after The Final Battle, as they do on Classic, is the leading answer but no source says so for Challenge. And the day limit is 6 in a reference site's table but 7 in the Re-Boot Camp walkthrough; the step plans for 6. To be confirmed while playing." at="Days 1 to the rout or HQ capture, within 6"}
 ### S-rank Max Strikes! (Max) inside 6 days
 **The map:** as on [Classic](step:aw1c-11-max-strikes-max-max-strikes-max-clear), with your army unchanged, but Olaf's Infantry are now **Mechs** and he has one more **Battleship** and a second **Medium Tank**. Max against Olaf, no fog. **Day limit: 6.** Win by destroying every Olaf unit or by taking his HQ. Keep losses to two units at most.
 

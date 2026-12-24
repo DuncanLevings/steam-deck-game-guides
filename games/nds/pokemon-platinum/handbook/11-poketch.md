@@ -1,7 +1,7 @@
 ---
 id: 11-poketch
 title: "The Pokétch"
-summary: "The touch-screen watch apps and where each comes from (SY-11)."
+summary: "The touch-screen watch apps and where each comes from."
 ---
 
 ## How to use it

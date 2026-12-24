@@ -1,7 +1,7 @@
 ---
 id: 08-catching
 title: "Catching and the Pokédex"
-summary: "Weakening, status, ball choice, catch odds, and seen versus caught (SY-08, SY-24)."
+summary: "Weakening, status, ball choice, catch odds, and seen versus caught."
 ---
 
 ## How catching works

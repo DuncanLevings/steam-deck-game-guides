@@ -10,7 +10,7 @@ The secret last mission and the hardest map in the campaign. It's a long build-u
 
 ::area[Mission 25: Rivals!]{ends="you take the enemy HQ"}
 
-::::step{#aw1c-16-rivals-rivals-clear kind=boss priority=required est=1h39m learn="hb:03-terrain-and-fog#capturing-and-income,hb:02-units#unit-roster,hb:04-commanders#co-power-and-super-co-power" collects="c-aw1-25-cl" achievement="medal-aw-campaign-silver" verify="Whether Rivals! counts toward the AW Campaign Silver medal's 'every mission' and toward Nell's 'every stage' unlock comes from player reports only (S070, S071, S073; TC-09). To be confirmed while playing." at="Unlock check, then days 1 to the HQ capture"}
+::::step{#aw1c-16-rivals-rivals-clear kind=boss priority=required est=1h39m learn="hb:03-terrain-and-fog#capturing-and-income,hb:02-units#unit-roster,hb:04-commanders#co-power-and-super-co-power" collects="c-aw1-25-cl" achievement="medal-aw-campaign-silver" verify="Whether Rivals! counts toward the AW Campaign Silver medal's 'every mission' and toward Nell's 'every stage' unlock comes from player reports only. To be confirmed while playing." at="Unlock check, then days 1 to the HQ capture"}
 ### Win Rivals! with air superiority and a copter drop
 Rivals! opens only once every other Advance Wars mission is cleared, main and alternate. Open the mission list: if **Rivals!** isn't there, an alternate is still uncleared.
 

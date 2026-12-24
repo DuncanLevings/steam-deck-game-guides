@@ -1,7 +1,7 @@
 ---
 id: 24-ribbons-villa-trainer-card
 title: "Ribbons, the villa and the Trainer Card"
-summary: "Every ribbon source, the Resort Area villa and the Trainer Card stars (SY-29, SY-30)."
+summary: "Every ribbon source, the Resort Area villa and the Trainer Card stars."
 firstSeen: s31-sunyshore
 ---
 

@@ -10,7 +10,7 @@ A pure sea battle against Drake with a short limit. Dive the subs on day 1, let 
 
 ::area[Mission 18M: Captain Drake! (Max)]{ends="Drake's last unit falls"}
 
-::::step{#aw1x-19-captain-drake-max-captain-drake-max-s-rank kind=collect priority=required est=34m learn="hb:02-units#damage-chart,hb:05-scoring#power" collects="c-aw1-18m-ch" verify="Whether Captain Drake! (Max) has fog: two GBA sources (S020, S057) say yes for the GBA map; S052, the Re-Boot Camp walkthrough, doesn't say for either mode (TC-18). The step assumes fog. To be confirmed while playing." at="Days 1 to the rout, within 6"}
+::::step{#aw1x-19-captain-drake-max-captain-drake-max-s-rank kind=collect priority=required est=34m learn="hb:02-units#damage-chart,hb:05-scoring#power" collects="c-aw1-18m-ch" verify="Whether Captain Drake! (Max) has fog: two GBA sources say yes for the GBA map; the Re-Boot Camp walkthrough doesn't say for either mode. The step assumes fog. To be confirmed while playing." at="Days 1 to the rout, within 6"}
 ### S-rank Captain Drake! (Max) by sinking the fleet by day 6
 **The map:** as on [Classic](step:aw1c-12-captain-drake-max-captain-drake-max-clear), probably fogged, with your army unchanged, but Drake has a fourth **Battleship**: 3 Submarines, 2 Cruisers and 4 Battleships. The new Battleship sits where it can reach your Lander on the southern beach. Max against Drake. **Day limit: 6.** Win by destroying every Drake unit. Expect to lose the Lander; lose nothing else.
 

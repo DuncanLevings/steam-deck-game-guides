@@ -27,7 +27,7 @@ Done when: day 1 of Egg Islands starts in Style 1 with Grit.
 
 ::area[Egg Islands, style 1, first half]
 
-::::step{#wr-15-egg-islands-s1-1-first-half kind=story priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1–7" verify="The plan follows a perfect run on the original Black Hole Rising version; whether this version's Egg Islands has the same layout, and whether the enemy again builds near your island and leaves his HQ open, is unchecked. If it differs, follow the linked playthrough in part 2. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-15-egg-islands-s1-1-first-half kind=story priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1–7" verify="The plan follows a perfect run on the original Black Hole Rising version; whether this version's Egg Islands has the same layout, and whether the enemy again builds near your island and leaves his HQ open, is unchecked. If it differs, follow the linked playthrough in part 2. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Launch the Lander and set up the beach guns by day 7
 
 :::threats

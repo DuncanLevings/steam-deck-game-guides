@@ -28,7 +28,7 @@ Done when: day 1 of Kita Straight starts in Style 1 with Grit.
 
 ::area[Kita Straight, style 1, first half]{ends="you exit the map after day 12"}
 
-::::step{#wr-07-kita-straight-s1-1-first-half kind=story priority=required est=44m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-07-kita-straight-s1-1-first-half kind=story priority=required est=44m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Take your side of Kita Straight and build the gunline
 Aim to reach day 12 with every property on your side, a gunline covering the crossings and **at least 20 units built** with no more than one loss.
 

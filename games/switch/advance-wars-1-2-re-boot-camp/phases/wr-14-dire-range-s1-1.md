@@ -20,7 +20,7 @@ Done when: day 1 of Dire Range starts in Style 1 with Max.
 
 ::area[Dire Range, style 1, first half]
 
-::::step{#wr-14-dire-range-s1-1-first-half kind=story priority=required est=1h22m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1–16" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-14-dire-range-s1-1-first-half kind=story priority=required est=1h22m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1–16" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Build Max's army and hold the middle by day 16
 Aim for no more than one loss by day 16: on a map this long losses add up. Join spare Infantry if you near the **50-unit** cap.
 

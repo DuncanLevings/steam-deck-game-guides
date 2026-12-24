@@ -1,7 +1,7 @@
 ---
 id: 12-items-and-money
 title: "Items, shops and money"
-summary: "The Bag, shops, selling, Amulet Coin, Pickup and the Game Corner (SY-19)."
+summary: "The Bag, shops, selling, Amulet Coin, Pickup and the Game Corner."
 ---
 
 ## The Bag and its pockets

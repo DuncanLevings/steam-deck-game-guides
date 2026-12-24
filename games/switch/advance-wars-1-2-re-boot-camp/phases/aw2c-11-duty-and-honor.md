@@ -10,7 +10,7 @@ Two maps with no bases, so every unit you lose is gone for good. Duty & Honor is
 
 ::area[Mission 21: Duty & Honor]{ends="Adder's last unit falls"}
 
-::::step{#aw2c-11-duty-and-honor-duty-and-honor-clear kind=story priority=required est=36m learn="hb:03-terrain-and-fog#black-hole-structures,hb:01-basics#turns-days-and-victory-conditions" collects="c-aw2-21-cl" verify="Two things are unsettled. The day Adder's captures of your north-east cities finish: the RBC walkthrough says day 11, a GBA guide (S053) says day 10, so the step plans for day 10. And the win condition isn't stated anywhere; both sources end by destroying his remaining units. To be confirmed while playing." at="Days 1 to the rout"}
+::::step{#aw2c-11-duty-and-honor-duty-and-honor-clear kind=story priority=required est=36m learn="hb:03-terrain-and-fog#black-hole-structures,hb:01-basics#turns-days-and-victory-conditions" collects="c-aw2-21-cl" verify="Two things are unsettled. The day Adder's captures of your north-east cities finish: the RBC walkthrough says day 11, a GBA guide says day 10, so the step plans for day 10. And the win condition isn't stated anywhere; both sources end by destroying his remaining units. To be confirmed while playing." at="Days 1 to the rout"}
 ### Clear Duty & Honor before Adder takes your cities
 **The map:** Kanbei against Adder, no fog, no bases: only the units you start with (Tanks, Mechs, APCs with Infantry, Artillery and Rockets). Two **laser cannons** stand on the map. From day 5 Adder's Infantry and Mechs start capturing your north-east cities; **if those captures finish (plan for day 10) you lose**, so damage the capturers before then: have units in reach of those cities by **day 9** at the latest. Win by destroying his remaining units.
 
@@ -37,7 +37,7 @@ Done when: Adder has no units left and none of your cities fell. Clearing it put
 
 ::area[Mission 22: A Mirror Darkly]{ends="Lash's last unit falls"}
 
-::::step{#aw2c-11-duty-and-honor-a-mirror-darkly-clear kind=story priority=required est=30m learn="hb:02-units#counterattacks-ammo-and-fuel,hb:03-terrain-and-fog#terrain-and-defence-stars" collects="c-aw2-22-cl" verify="The win and loss conditions aren't stated in the RBC walkthrough. A GBA guide (S053) says Lash wins by standing any unit on your HQ, and both sources end with her army gone, so the step keeps the HQ occupied and plans a rout. To be confirmed while playing." at="Days 1 to the rout"}
+::::step{#aw2c-11-duty-and-honor-a-mirror-darkly-clear kind=story priority=required est=30m learn="hb:02-units#counterattacks-ammo-and-fuel,hb:03-terrain-and-fog#terrain-and-defence-stars" collects="c-aw2-22-cl" verify="The win and loss conditions aren't stated in the RBC walkthrough. A GBA guide says Lash wins by standing any unit on your HQ, and both sources end with her army gone, so the step keeps the HQ occupied and plans a rout. To be confirmed while playing." at="Days 1 to the rout"}
 ### Clear A Mirror Darkly by holding your HQ
 **The map:** Sonja against Lash, no fog, no bases. You have 5 Mechs, 2 Recons, 2 APCs, 3 Tanks, 4 Artillery and **9 Rockets**. Lash has 3 Infantry, 3 Mechs, 2 Recons, 2 APCs, 4 Tanks, **9 Medium Tanks**, 2 **Neotanks**, 2 Artillery, 2 Rockets and 2 Anti-Airs. Mountain ranges split the map. Treat any enemy unit on your HQ as a loss: **always keep a Tank standing on your HQ**. Win by destroying her army.
 

@@ -10,7 +10,7 @@ Enigma! now has fog and a 22-day limit. This half plays the first eight days: br
 
 ::area[Mission 23: Enigma!, first half]{ends="you exit the map after day 8"}
 
-::::step{#aw1x-14-enigma-1-enigma-days-1-to-8 kind=boss priority=required est=1h4m learn="hb:03-terrain-and-fog#fog-of-war,hb:04-commanders#picking-a-co-for-an-s-rank,hb:05-scoring#power" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–8"}
+::::step{#aw1x-14-enigma-1-enigma-days-1-to-8 kind=boss priority=required est=1h4m learn="hb:03-terrain-and-fog#fog-of-war,hb:04-commanders#picking-a-co-for-an-s-rank,hb:05-scoring#power" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–8"}
 ### Open Enigma! with Max and stop after day 8
 **The map:** as on [Classic](step:aw1c-09-enigma-enigma-clear), with **fog** added. Same starting army for you: a Submarine, a Lander, a T-Copter, an APC, Infantry, Mechs, an Anti-Air, Tanks, a Rocket and a Missile. **Day limit: 22** for the whole map. Win by HQ capture or rout.
 

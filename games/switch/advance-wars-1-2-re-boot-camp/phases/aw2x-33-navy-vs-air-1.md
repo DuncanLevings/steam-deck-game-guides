@@ -10,7 +10,7 @@ A completely new layout: Drake's Cruisers and Anti-Airs against Hawke's six B-Co
 
 ::area[Mission 30: Navy vs. Air, first half]{ends="you exit the map at the start of day 13"}
 
-::::step{#aw2x-33-navy-vs-air-1-air-war kind=story priority=required est=1h20m learn="hb:02-units#damage-chart,hb:03-terrain-and-fog#black-hole-structures,hb:04-commanders#black-hole-rising-powers,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 1–12"}
+::::step{#aw2x-33-navy-vs-air-1-air-war kind=story priority=required est=1h20m learn="hb:02-units#damage-chart,hb:03-terrain-and-fog#black-hole-structures,hb:04-commanders#black-hole-rising-powers,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="Days 1–12"}
 ### Break Hawke's air force and push east to day 12
 **The map:** not the [Classic](step:aw2c-17-navy-vs-air-copters) layout, though the idea is the same: you start in the west with **2 Anti-Airs**, **3 Cruisers**, an **Infantry** and a **Lander**; Hawke starts with **6 B-Copters** and **2 Bombers**, many airports, and his HQ on an island in the far east. A **missile silo** stands on the north-central island. No fog. **Day limit: 28.** On day 1, check **+** → **Intel Terms**: plan on taking his HQ, which is faster than a rout.
 

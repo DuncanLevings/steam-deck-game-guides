@@ -39,6 +39,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
   - coverage is complete for vanilla and each declared mod
   - the `phases`/`handbook` lists match the files
   - media budgets hold
+  - player-facing text (pages, data, coverage, `game.json`) holds no research claim or source IDs (`scripts/lib/research-ids.ts`)
   - the theme family exists and passes the contrast checks
 - It runs in CI, and a failing validation blocks deploy. `research/` folders are never copied to the build.
 

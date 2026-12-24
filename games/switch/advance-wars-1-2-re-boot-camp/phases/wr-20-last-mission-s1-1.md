@@ -27,7 +27,7 @@ Done when: day 1 of Last Mission starts in Style 1 with Sami.
 
 ::area[Last Mission, style 1, first half]{ends="you exit the map after day 14"}
 
-::::step{#wr-20-last-mission-s1-1-first-half kind=story priority=required est=1h10m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" at="Days 1 to 14" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. That taking an enemy HQ on a multi-army map removes that army and hands you its properties comes from a guide to the original game (S056), not this version. To be confirmed while playing."}
+::::step{#wr-20-last-mission-s1-1-first-half kind=story priority=required est=1h10m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" at="Days 1 to 14" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. That taking an enemy HQ on a multi-army map removes that army and hands you its properties comes from a guide to the original game, not this version. To be confirmed while playing."}
 ### Snipe the first HQ by T-Copter, then build up
 This half takes the first enemy HQ and builds up, to the end of day 14. Keep every base building Infantry each day for Technique: aim for **19 units** or more so two losses still give full marks. Don't take the second HQ early: you need a kill turn for Power first.
 

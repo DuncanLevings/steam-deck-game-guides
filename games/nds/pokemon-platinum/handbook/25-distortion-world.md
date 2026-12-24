@@ -1,7 +1,7 @@
 ---
 id: 25-distortion-world
 title: "The Distortion World and Turnback Cave"
-summary: "How the Distortion World moves, and Turnback Cave's rooms (SY-25)."
+summary: "How the Distortion World moves, and Turnback Cave's rooms."
 firstSeen: s29-distortion-world
 ---
 

@@ -10,7 +10,7 @@ The hidden mission from Showstopper's lab city: clearing it lets Gold Comet buil
 
 ::area[Mission 20: Sea of Hope]{ends="you take Adder's HQ or rout him"}
 
-::::step{#aw2c-10-sea-of-hope-clear kind=story priority=required est=1h2m learn="hb:05-scoring#missions-with-several-armies,hb:04-commanders#black-hole-rising-powers" collects="c-aw2-20-cl,neo-03" verify="The win condition isn't stated in the RBC walkthrough; a GBA guide (S053) wins by capturing Adder's HQ. The plan aims for the HQ and also works as a rout. To be confirmed while playing." at="CO choice, then days 1 to the HQ capture"}
+::::step{#aw2c-10-sea-of-hope-clear kind=story priority=required est=1h2m learn="hb:05-scoring#missions-with-several-armies,hb:04-commanders#black-hole-rising-powers" collects="c-aw2-20-cl,neo-03" verify="The win condition isn't stated in the RBC walkthrough; a GBA guide wins by capturing Adder's HQ. The plan aims for the HQ and also works as a rout. To be confirmed while playing." at="CO choice, then days 1 to the HQ capture"}
 ### Clear Sea of Hope with Sensei and Sami's battleships
 **The map:** Sami plus a Gold Comet CO of your choice against Adder, no fog. Sami brings a fleet with **Battleships** and a **Cruiser**; your Gold Comet army holds an island with bases, an airport and a port. Adder has a large air force, Subs, Battleships and Neotanks but doesn't build ground units. A neutral airport and port sit on an island a few tiles north. Win by capturing Adder's HQ or destroying every unit.
 

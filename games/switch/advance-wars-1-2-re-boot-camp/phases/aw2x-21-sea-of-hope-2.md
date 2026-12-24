@@ -10,7 +10,7 @@ Resume Sea of Hope on day 9, mass Sensei's B-Copters and break the HQ island's d
 
 ::area[Mission 20: Sea of Hope, second half]{ends="you rout Adder or take his HQ"}
 
-::::step{#aw2x-21-sea-of-hope-2-sea-of-hope-s-rank kind=collect priority=required est=53m learn="hb:05-scoring#power,hb:04-commanders#black-hole-rising-powers" collects="c-aw2-20-ch" verify="The win condition isn't stated: the RBC walkthrough's Challenge plan ends with every Adder unit destroyed, while a GBA guide (S053) captures his HQ on Classic. The step plans the rout and keeps the HQ capture as an option. To be confirmed while playing." at="Resume on day 9, then to the win, within 18"}
+::::step{#aw2x-21-sea-of-hope-2-sea-of-hope-s-rank kind=collect priority=required est=53m learn="hb:05-scoring#power,hb:04-commanders#black-hole-rising-powers" collects="c-aw2-20-ch" verify="The win condition isn't stated: the RBC walkthrough's Challenge plan ends with every Adder unit destroyed, while a GBA guide captures his HQ on Classic. The step plans the rout and keeps the HQ capture as an option. To be confirmed while playing." at="Resume on day 9, then to the win, within 18"}
 ### S-rank Sea of Hope with a B-Copter strike by day 18
 **The map:** as you left it. **Day limit: 18.** Win by destroying every Adder unit or capturing his HQ, with **Sensei's** units landing the last blows.
 

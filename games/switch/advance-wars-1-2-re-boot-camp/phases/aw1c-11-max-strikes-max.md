@@ -63,7 +63,7 @@ Done when: the HQ is yours. Clearing it puts Grit's Theme and "Sniper!" on sale 
 
 ::area[Mission 9M: Blizzard Battle]{ends="your last capture completes"}
 
-::::step{#aw1c-11-max-strikes-max-blizzard-battle-clear kind=story priority=required est=25m learn="hb:03-terrain-and-fog#capturing-and-income,hb:01-basics#turns-days-and-victory-conditions" collects="c-aw1-9m-cl" verify="Whether Blizzard Battle (9M) has fog: S052, S023 and the GBA guide S057 don't say, and the only list that does is inconsistent (TC-18). The step plays it as if fog may be on. To be confirmed while playing." at="Days 1 to the last capture"}
+::::step{#aw1c-11-max-strikes-max-blizzard-battle-clear kind=story priority=required est=25m learn="hb:03-terrain-and-fog#capturing-and-income,hb:01-basics#turns-days-and-victory-conditions" collects="c-aw1-9m-cl" verify="Whether Blizzard Battle (9M) has fog: the Re-Boot Camp walkthrough, a hard-mission guide and a GBA guide don't say, and the only list that does is inconsistent. The step plays it as if fog may be on. To be confirmed while playing." at="Days 1 to the last capture"}
 ### Win Blizzard Battle's capture race
 Pick **Blizzard Battle** from the mission list (take **Max** if offered). Check **+** → **Intel Terms** for the exact win condition.
 

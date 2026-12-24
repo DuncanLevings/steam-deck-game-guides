@@ -27,7 +27,7 @@ Done when: day 1 of Lost Basin starts in Style 1 with Max.
 
 ::area[Lost Basin, style 1, first half]{ends="you exit the map on day 18"}
 
-::::step{#wr-27-lost-basin-s1-1-first-half kind=story priority=required est=50m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 18" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-27-lost-basin-s1-1-first-half kind=story priority=required est=50m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 18" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Play Lost Basin to day 18, then exit the map
 Aim for **28 units** or more by the end (three losses still give full Technique); this map is long enough to reach the 50-unit cap, so join spare Infantry rather than stop building.
 

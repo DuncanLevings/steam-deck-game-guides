@@ -10,7 +10,7 @@ Resume Enigma! on day 9 and finish it inside the 22-day limit. The road column a
 
 ::area[Mission 23: Enigma!, second half]{ends="you take Sturm's HQ or rout him"}
 
-::::step{#aw1x-15-enigma-2-enigma-s-rank kind=boss priority=required est=1h3m learn="hb:04-commanders#co-power-and-super-co-power,hb:05-scoring#power,hb:05-scoring#technique" collects="c-aw1-23-ch" verify="Whether Challenge Enigma! adds enemy units is unresolved: S052 says the units are the same as Classic, the GBA hard-mode version added two Medium Tanks, a Rocket, Infantry and Mechs (stages-aw1 Conflict 14). The plan prepares for the extra units. To be confirmed while playing." at="Days 9 to the win, within 22"}
+::::step{#aw1x-15-enigma-2-enigma-s-rank kind=boss priority=required est=1h3m learn="hb:04-commanders#co-power-and-super-co-power,hb:05-scoring#power,hb:05-scoring#technique" collects="c-aw1-23-ch" verify="Whether Challenge Enigma! adds enemy units is unresolved: the Re-Boot Camp walkthrough says the units are the same as Classic, the GBA hard-mode version added two Medium Tanks, a Rocket, Infantry and Mechs. The plan prepares for the extra units. To be confirmed while playing." at="Days 9 to the win, within 22"}
 ### Finish Enigma! by day 22 with a two-front push
 Pick **Enigma!** from the mission list to resume where [part 1](step:aw1x-14-enigma-1-enigma-days-1-to-8) stopped. If it restarts at day 1 instead, play part 1 again and carry straight on.
 

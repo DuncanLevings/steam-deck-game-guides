@@ -10,7 +10,7 @@ Three armies against a Hawke with far more units than on Classic, and only 21 da
 
 ::area[Mission 32: Great Sea Battle, first half]{ends="you exit the map at the start of day 11"}
 
-::::step{#aw2x-37-great-sea-battle-1-buildup kind=story priority=required est=1h learn="hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#black-hole-structures,hb:03-terrain-and-fog#capturing-and-income,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–10"}
+::::step{#aw2x-37-great-sea-battle-1-buildup kind=story priority=required est=1h learn="hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#black-hole-structures,hb:03-terrain-and-fog#capturing-and-income,hb:01-basics#reset-turn-exit-map-and-saving" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–10"}
 ### Take the islands with Kanbei and hold the north to day 10
 **The map:** as on [Classic](step:aw2c-19-great-sea-battle-1-buildup), three of your armies against Hawke, no fog; destroying the **pipe seam** in front of his factory wins. Hawke has many more units. North: 2 Recons, 2 Tanks, 2 Artillery, an Anti-Air, a Rocket and a Medium Tank. South, at sea: 2 Battleships, 2 Subs, 3 Cruisers, a Missile and a Mech. Only that Mech matters in the south, because it can capture your bases. **Day limit: 21.** You choose each army's CO:
 

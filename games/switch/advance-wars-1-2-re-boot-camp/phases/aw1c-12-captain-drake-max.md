@@ -10,7 +10,7 @@ Three of the skipped alternates, all against Drake's navy. The sea triangle deci
 
 ::area[Mission 18M: Captain Drake! (Max)]{ends="Drake's last unit falls"}
 
-::::step{#aw1c-12-captain-drake-max-captain-drake-max-clear kind=story priority=required est=22m learn="hb:02-units#damage-chart,hb:03-terrain-and-fog#fog-of-war" collects="c-aw1-18m-cl" verify="Whether Captain Drake! (Max) has fog: two GBA sources (S020, S057) say yes; S052, the Re-Boot Camp walkthrough, doesn't say (TC-18). The step assumes fog. To be confirmed while playing." at="Days 1 to the rout"}
+::::step{#aw1c-12-captain-drake-max-captain-drake-max-clear kind=story priority=required est=22m learn="hb:02-units#damage-chart,hb:03-terrain-and-fog#fog-of-war" collects="c-aw1-18m-cl" verify="Whether Captain Drake! (Max) has fog: two GBA sources say yes; the Re-Boot Camp walkthrough doesn't say. The step assumes fog. To be confirmed while playing." at="Days 1 to the rout"}
 ### Clear Captain Drake! (Max) by sinking Drake's fleet
 Pick **Captain Drake! (Max)** from the mission list. Starting from the list skips the world-map dialogue.
 
@@ -37,7 +37,7 @@ Done when: Drake's last unit is destroyed and the map ends.
 
 ::area[Mission 18S: Captain Drake! (Sami)]{ends="your last capture completes"}
 
-::::step{#aw1c-12-captain-drake-max-captain-drake-sami-hold kind=story priority=required est=25m learn="hb:04-commanders#day-to-day-effects,hb:03-terrain-and-fog#terrain-and-defence-stars" verify="Whether Captain Drake! (Sami) has fog: a GBA playthrough (S020) says yes and the GBA guide S057 implies it; S052 doesn't say (TC-18). The step assumes fog. To be confirmed while playing." at="Days 1–5"}
+::::step{#aw1c-12-captain-drake-max-captain-drake-sami-hold kind=story priority=required est=25m learn="hb:04-commanders#day-to-day-effects,hb:03-terrain-and-fog#terrain-and-defence-stars" verify="Whether Captain Drake! (Sami) has fog: a GBA playthrough says yes and a GBA guide implies it; the Re-Boot Camp walkthrough doesn't say. The step assumes fog. To be confirmed while playing." at="Days 1–5"}
 ### Days 1–5: hold the north and sink Drake's southern ships
 Pick **Captain Drake! (Sami)** from the mission list. Check **+** → **Intel Terms** for the properties you need.
 

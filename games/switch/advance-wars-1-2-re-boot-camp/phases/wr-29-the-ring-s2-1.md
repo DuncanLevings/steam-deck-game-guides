@@ -21,7 +21,7 @@ Done when: day 1 of The Ring starts in Style 2 with Sami.
 
 ::area[The Ring, style 2, first half]{ends="you exit the map on day 13"}
 
-::::step{#wr-29-the-ring-s2-1-first-half kind=story priority=required est=51m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 13" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-29-the-ring-s2-1-first-half kind=story priority=required est=51m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 13" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Play The Ring to day 13, then exit the map
 Aim for **28 units** or more by the end so three losses still give full Technique; join spare Infantry if you near the 50-unit cap.
 

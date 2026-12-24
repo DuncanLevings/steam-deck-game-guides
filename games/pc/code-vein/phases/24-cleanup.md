@@ -21,7 +21,7 @@ Finish every Depths map, vestige and request while this world still exists.
 Done when: you have Scout Part D.
 :::
 
-:::step{#24-cleanup-void kind=achievement priority=required est=10m at="Void District" collects="depths-void-district" achievement="ach-deep-trailblazer" verify="S010 unlocked this without the DLC maps. Whether owning the DLC changes the count wasn't found. To be confirmed while playing"}
+:::step{#24-cleanup-void kind=achievement priority=required est=10m at="Void District" collects="depths-void-district" achievement="ach-deep-trailblazer" verify="An achievement walkthrough's author unlocked this without the DLC maps. Whether owning the DLC changes the count wasn't found. To be confirmed while playing"}
 ### Visit the Void District
 1. Travel there with Davis. **Deep Trailblazer** unlocks as you arrive.
 2. Take the path ahead and turn right. In the left corner is a **Queen Tungsten**.
@@ -38,7 +38,7 @@ Done when: you have the Queen Tungsten.
 Done when: you have the Demeter code.
 :::
 
-:::step{#24-cleanup-mender kind=achievement priority=required est=5m at="Io" collects="vestige-scout-ii,vestige-eos-vii" achievement="ach-mender-of-minds" verify="S010 unlocked this without the DLC vestiges. Whether owning the DLC changes the count wasn't found. To be confirmed while playing"}
+:::step{#24-cleanup-mender kind=achievement priority=required est=5m at="Io" collects="vestige-scout-ii,vestige-eos-vii" achievement="ach-mender-of-minds" verify="An achievement walkthrough's author unlocked this without the DLC vestiges. Whether owning the DLC changes the count wasn't found. To be confirmed while playing"}
 ### Restore the last two vestiges
 1. The first ending is done, so **Eos Vestige VII** is safe now.
 2. Restore **Eos VII** and **Scout II** with Io.

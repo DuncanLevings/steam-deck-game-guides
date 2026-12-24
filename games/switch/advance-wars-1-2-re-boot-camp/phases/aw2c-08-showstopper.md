@@ -10,7 +10,7 @@ A long defensive map that opens Gold Comet's hidden mission: hold Adder's first 
 
 ::area[Mission 18: Showstopper]{ends="you take Adder's HQ or rout him"}
 
-::::step{#aw2c-08-showstopper-first-wave kind=story priority=required est=35m learn="hb:03-terrain-and-fog#fog-of-war,hb:03-terrain-and-fog#capturing-and-income" verify="Fog on this map comes from GBA sources only (S053, S021); the RBC walkthrough doesn't say either way. To be confirmed while playing." at="Days 1–11"}
+::::step{#aw2c-08-showstopper-first-wave kind=story priority=required est=35m learn="hb:03-terrain-and-fog#fog-of-war,hb:03-terrain-and-fog#capturing-and-income" verify="Fog on this map comes from GBA sources only; the RBC walkthrough doesn't say either way. To be confirmed while playing." at="Days 1–11"}
 ### Hold Adder's first wave behind an infantry wall
 **The map:** Sonja against Adder, in fog. You build your army from your bases; there are neutral bases and cities near you, two neutral ports in the west and a large cannon structure in the middle of the map. Adder starts with a big mixed army: Infantry, Mechs, 4 Recons, Tanks, a Medium Tank, an Anti-Air, an APC, a T-Copter, 2 Artillery, 4 **Rockets**, 5 B-Copters and 2 **Bombers**. Mini-cannons sit in the north, and each lake holds a Battleship and a Sub. Win by capturing his HQ or destroying every unit. This map can be switched to Casual if it's too much: no rank is needed.
 
@@ -50,7 +50,7 @@ The lab city is the **western** of the two cities just south-west of the big cen
 Done when: the city shows your colour. It only counts if you also win this mission.
 ::::
 
-::::step{#aw2c-08-showstopper-clear kind=story priority=required est=44m learn="hb:03-terrain-and-fog#black-hole-structures,hb:02-units#damage-chart" collects="c-aw2-18-cl" verify="Fog on this map comes from GBA sources only (S053, S021); the RBC walkthrough doesn't say either way. To be confirmed while playing." at="Day 12 to the HQ capture"}
+::::step{#aw2c-08-showstopper-clear kind=story priority=required est=44m learn="hb:03-terrain-and-fog#black-hole-structures,hb:02-units#damage-chart" collects="c-aw2-18-cl" verify="Fog on this map comes from GBA sources only; the RBC walkthrough doesn't say either way. To be confirmed while playing." at="Day 12 to the HQ capture"}
 ### Clear Showstopper by sinking his navy and taking the HQ
 The mini-cannons don't have to die to win.
 

@@ -10,7 +10,7 @@ The last two Max-branch maps: a capture race against Olaf and a sea crossing to 
 
 ::area[Mission 9M: Blizzard Battle!]{ends="your last capture completes"}
 
-::::step{#aw1x-18-blizzard-battle-blizzard-battle-s-rank kind=collect priority=required est=38m learn="hb:03-terrain-and-fog#capturing-and-income,hb:05-scoring#technique" collects="c-aw1-9m-ch" verify="Whether Blizzard Battle! has fog on Challenge: S052 and the GBA guide S057 don't say, and the only list that does is inconsistent (TC-18). The step plays it as if fog may be on. To be confirmed while playing." at="Days 1 to the last capture, within 10"}
+::::step{#aw1x-18-blizzard-battle-blizzard-battle-s-rank kind=collect priority=required est=38m learn="hb:03-terrain-and-fog#capturing-and-income,hb:05-scoring#technique" collects="c-aw1-9m-ch" verify="Whether Blizzard Battle! has fog on Challenge: the Re-Boot Camp walkthrough and a GBA guide don't say, and the only list that does is inconsistent. The step plays it as if fog may be on. To be confirmed while playing." at="Days 1 to the last capture, within 10"}
 ### S-rank Blizzard Battle! by winning the capture race
 **The map:** as on [Classic](step:aw1c-11-max-strikes-max-blizzard-battle-clear), but you start with a **Medium Tank**, a Tank, two Infantry, two Mechs and an APC, and Olaf adds a **Rocket** and two **Mechs** already on your side of the river. Max against Olaf, fog unconfirmed. **Day limit: 10.** Win by owning every neutral property on your side of the river plus one across it; you **lose** if Olaf takes any city on your side. Keep the Medium Tank and Tank alive.
 

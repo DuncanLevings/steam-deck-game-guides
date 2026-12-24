@@ -20,7 +20,7 @@ Done when: day 1 of Land's End starts in Style 1 with Sami.
 
 ::area[Land's End, style 1]{ends="you take the enemy HQ"}
 
-::::step{#wr-06-lands-end-s1-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-06-s1" at="Days 1 to the HQ capture, within 18" verify="The plan is from the original Advance Wars (S056); whether this version keeps the same bases, starting units and enemy behaviour on Land's End is unchecked beyond the linked playthrough. To be confirmed while playing."}
+::::step{#wr-06-lands-end-s1-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-06-s1" at="Days 1 to the HQ capture, within 18" verify="The plan is from the original Advance Wars; whether this version keeps the same bases, starting units and enemy behaviour on Land's End is unchecked beyond the linked playthrough. To be confirmed while playing."}
 ### S-rank Land's End with a T-Copter drop on the HQ
 Build **30 units or more** (three losses still give full Technique). The map is won by capturing his HQ. Against Olaf, hold back damage until the drop so his Blizzard isn't ready to slow the T-Copter.
 

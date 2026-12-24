@@ -1,7 +1,7 @@
 ---
 id: 05-experience
 title: "Experience and levels"
-summary: "How EXP is shared, the Exp. Share and Lucky Egg, and how far to train before each boss (SY-03, RT-01)."
+summary: "How EXP is shared, the Exp. Share and Lucky Egg, and how far to train before each boss."
 ---
 
 ## How EXP is earned and shared

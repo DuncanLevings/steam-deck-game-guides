@@ -22,7 +22,7 @@ Done when: day 1 of Rivers Four starts in Style 2 with Sami.
 
 ::area[Rivers Four, style 2, first half]{ends="you exit the map after day 12"}
 
-::::step{#wr-18-rivers-four-s2-1-first-half kind=story priority=required est=51m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. That taking an enemy HQ on a multi-army map removes that army and hands you its properties comes from a guide to the original game (S056), not this version. To be confirmed while playing."}
+::::step{#wr-18-rivers-four-s2-1-first-half kind=story priority=required est=51m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. That taking an enemy HQ on a multi-army map removes that army and hands you its properties comes from a guide to the original game, not this version. To be confirmed while playing."}
 ### Take the first HQ, then set up three fronts
 This half takes the first enemy HQ and sets up three fronts against the second army, to the end of day 12. Keep bases busy with Infantry every day.
 

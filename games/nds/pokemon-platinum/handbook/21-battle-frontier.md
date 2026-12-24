@@ -1,7 +1,7 @@
 ---
 id: 21-battle-frontier
 title: "The Battle Frontier"
-summary: "Frontier rules, the five facilities, prints, Brains and BP (SY-20, SY-21)."
+summary: "Frontier rules, the five facilities, prints, Brains and BP."
 firstSeen: p04-fight-area
 ---
 

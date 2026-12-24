@@ -36,7 +36,7 @@ Done when: all 8 cannons are destroyed. Clearing it puts :spoiler[Hawke]'s Theme
 
 ::area[Mission 26: Drake's Dilemma]{ends="the last Black Cannon falls"}
 
-::::step{#aw2c-14-sea-fortress-drakes-dilemma-clear kind=story priority=required est=45m learn="hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#fog-of-war" collects="c-aw2-26-cl" verify="Fog on this map comes from GBA sources only (S053, and S054's plan relies on Sub vision); the RBC walkthrough doesn't say either way. The number of Black Cannons (two) is also GBA-sourced. To be confirmed while playing." at="Days 1 to the last Black Cannon"}
+::::step{#aw2c-14-sea-fortress-drakes-dilemma-clear kind=story priority=required est=45m learn="hb:05-scoring#missions-with-several-armies,hb:03-terrain-and-fog#fog-of-war" collects="c-aw2-26-cl" verify="Fog on this map comes from GBA sources only (and one walkthrough's plan relies on Sub vision); the RBC walkthrough doesn't say either way. The number of Black Cannons (two) is also GBA-sourced. To be confirmed while playing." at="Days 1 to the last Black Cannon"}
 ### Clear Drake's Dilemma by shelling the Black Cannons
 **The map:** Drake and Kanbei against :spoiler[Hawke], in fog. Drake has a fleet (Battleships, Cruisers, Subs, a Lander) in a lake and a base; Kanbei holds the land with bases. Two **Black Cannons** sit south of the lake. Win by destroying the Black Cannons.
 

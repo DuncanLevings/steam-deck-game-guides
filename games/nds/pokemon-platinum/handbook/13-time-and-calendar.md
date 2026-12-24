@@ -1,7 +1,7 @@
 ---
 id: 13-time-and-calendar
 title: "Time, days and the calendar"
-summary: "Day and night, weekday events, daily resets, and why this guide never changes the clock (SY-26, SY-13)."
+summary: "Day and night, weekday events, daily resets, and why this guide never changes the clock."
 ---
 
 ## Morning, day and night

@@ -8,7 +8,7 @@ est: 1h11m
 
 S-rank runs from here on: win inside each map's day limit, destroy at least a tenth of the enemy's units in one turn, and lose under a fifth of yours. Reset Turn is off in Challenge, so a run that can no longer make 280 points is yielded and replayed.
 
-:::step{#aw1x-01-tank-ops-start-challenge kind=unlock priority=required est=5m learn="hb:01-basics#classic-casual-and-challenge,hb:05-scoring#planning-an-s-rank-run" verify="Whether the Challenge campaign scores Power and Technique or gives them 100 automatically is unconfirmed (TC-04). To be confirmed while playing."}
+:::step{#aw1x-01-tank-ops-start-challenge kind=unlock priority=required est=5m learn="hb:01-basics#classic-casual-and-challenge,hb:05-scoring#planning-an-s-rank-run" verify="Whether the Challenge campaign scores Power and Technique or gives them 100 automatically is unconfirmed. To be confirmed while playing."}
 ### Start the Advance Wars Challenge campaign
 You bought the Challenge campaign after The Final Battle on Classic. It has its own save, so your Classic progress is untouched.
 

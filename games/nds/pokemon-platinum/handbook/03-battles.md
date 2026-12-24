@@ -1,7 +1,7 @@
 ---
 id: 03-battles
 title: "Battles"
-summary: "Turns, moves, types, physical and special damage, status, abilities and double battles (SY-01)."
+summary: "Turns, moves, types, physical and special damage, status, abilities and double battles."
 ---
 
 ## How a turn works

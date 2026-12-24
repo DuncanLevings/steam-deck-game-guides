@@ -1,7 +1,7 @@
 ---
 id: 14-breeding
 title: "Breeding and the Day Care"
-summary: "Eggs, what babies inherit, and hatching (SY-06)."
+summary: "Eggs, what babies inherit, and hatching."
 firstSeen: s10-solaceon
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: 17-radar-and-swarms
 title: "Poké Radar and swarms"
-summary: "Radar patches and chains, and the daily swarm (SY-12, SY-13)."
+summary: "Radar patches and chains, and the daily swarm."
 firstSeen: p01-national-dex
 ---
 

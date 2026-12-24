@@ -10,7 +10,7 @@ The Hunt's End on Challenge gives Adder nineteen more units, most of them landin
 
 ::area[Mission 24: The Hunt's End, first half]{ends="you exit the map on day 13"}
 
-::::step{#aw2x-25-the-hunts-end-1-hold-the-landing-force kind=story priority=required est=1h17m learn="hb:05-scoring#missions-with-several-armies,hb:02-units#damage-chart" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–12"}
+::::step{#aw2x-25-the-hunts-end-1-hold-the-landing-force kind=story priority=required est=1h17m learn="hb:05-scoring#missions-with-several-armies,hb:02-units#damage-chart" verify="Whether Challenge offers Exit Map (or Save) mid-battle and resumes from it is unconfirmed; if it isn't offered, play both parts in one sitting. To be confirmed while playing." at="CO choice, then days 1–12"}
 ### Hold Adder's landing force with Sensei and Max
 **The map:** as on [Classic](step:aw2c-13-the-hunts-end-build-up), but Gold Comet also starts with an Infantry, an APC, an Anti-Air, a Tank and a Recon, and Orange Star with 2 Infantry. Adder has 19 more units: a Sub in the north; a Tank, Recon and Rocket on the centre-left island; a Rocket and a **Missile** guarding the seam; a Mech by the factory facing Max; and in the south a Sub, a **Cruiser**, a **Neotank**, a Medium Tank, 2 Tanks, a Missile, a Rocket, 2 Artillery, a Mech and an APC. Most of those reach Gold Comet by the end of day 4. No fog. **Day limit: 27.** Win by destroying the **pipe seam**, guarded by a mini-cannon. Only the army that breaks it is scored: plan for **Sensei's** army.
 

@@ -10,7 +10,7 @@ A Mirror Darkly on Challenge gives Sonja Medium Tanks in the centre but Lash man
 
 ::area[Mission 22: A Mirror Darkly]{ends="Lash's last unit falls"}
 
-::::step{#aw2x-23-a-mirror-darkly-a-mirror-darkly-s-rank kind=collect priority=required est=44m learn="hb:03-terrain-and-fog#terrain-and-defence-stars,hb:05-scoring#technique" collects="c-aw2-22-ch" verify="The win and loss conditions aren't stated in the RBC walkthrough. A GBA guide (S053) says Lash wins by standing any unit on your HQ, and every source ends with her army gone, so the step keeps the HQ occupied and plans a rout. To be confirmed while playing." at="Days 1 to the rout, within 10"}
+::::step{#aw2x-23-a-mirror-darkly-a-mirror-darkly-s-rank kind=collect priority=required est=44m learn="hb:03-terrain-and-fog#terrain-and-defence-stars,hb:05-scoring#technique" collects="c-aw2-22-ch" verify="The win and loss conditions aren't stated in the RBC walkthrough. A GBA guide says Lash wins by standing any unit on your HQ, and every source ends with her army gone, so the step keeps the HQ occupied and plans a rout. To be confirmed while playing." at="Days 1 to the rout, within 10"}
 ### S-rank A Mirror Darkly by routing Lash by day 10
 **The map:** as on [Classic](step:aw2c-11-duty-and-honor-a-mirror-darkly-clear), but your central Tanks are now **Medium Tanks**, the eastern Artillery is gone, the western Mech starts a little further forward, and Lash has many more units heading for your HQ. Sonja against Lash, no fog, no bases. **Day limit: 10.** Win by destroying her army; treat any enemy unit on your HQ as a loss. You can't build and start with about 24 units: **lose at most 4**.
 

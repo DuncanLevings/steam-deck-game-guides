@@ -1,7 +1,7 @@
 ---
 id: 06-evs
 title: "Effort values (EVs)"
-summary: "Hidden training points, vitamins, Power items, Macho Brace and Pokérus (SY-04)."
+summary: "Hidden training points, vitamins, Power items, Macho Brace and Pokérus."
 firstSeen: s14-pastoria-great-marsh
 ---
 

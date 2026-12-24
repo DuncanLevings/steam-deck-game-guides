@@ -1,7 +1,7 @@
 ---
 id: 15-underground
 title: "The Underground"
-summary: "Digging, spheres, traps, the secret base and fossils (SY-17)."
+summary: "Digging, spheres, traps, the secret base and fossils."
 firstSeen: s05-eterna-gym
 ---
 

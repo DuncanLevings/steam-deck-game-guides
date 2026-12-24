@@ -1,6 +1,7 @@
 // npm run validate — checks every content pack and theme family. Exit code 1 on any error.
 import path from 'node:path';
 import { compilePack, findPacks, validateThemes, ROOT } from './lib/pack.ts';
+import { checkResearchIds } from './lib/research-ids.ts';
 
 let errorCount = 0;
 let warnCount = 0;
@@ -14,6 +15,7 @@ const ids = new Map<string, string>();
 const groups = new Map<string, { ofTitle: string; platform: string; labels: Set<string> }>();
 for (const dir of findPacks()) {
   const pack = compilePack(dir);
+  pack.errors.push(...checkResearchIds(dir));
   const name = path.relative(ROOT, dir).replaceAll('\\', '/');
   const prev = ids.get(pack.manifest.id);
   if (prev) pack.errors.push(`game id "${pack.manifest.id}" also used by ${prev}`);
