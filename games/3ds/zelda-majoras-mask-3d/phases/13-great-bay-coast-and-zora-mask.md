@@ -3,7 +3,7 @@ id: 13-great-bay-coast-and-zora-mask
 title: "Seventh cycle: Great Bay Coast and the Zora Mask"
 spoilerTitle: "Seventh cycle, part 2"
 summary: "Ride to the coast for the Zora Mask, two owl statues and the Great Bay map, then back to the barn by 2:00 AM to fight off the night raid."
-est: 70m
+est: 1h
 ---
 
 Ride Epona to the coast for the Zora Mask and wake the owls there, then be back at the barn by 2 AM. If the barn holds tonight, tomorrow's escort opens up.
@@ -97,7 +97,7 @@ Done when: the Zora Cape owl is awake.
 1. Climb the ladder behind the house onto its roof: from there you can see and shoot most of the field. Or ride Epona in a loop round the barn.
 2. Shoot whichever is closest to the barn first. The ranch dog barks at the nearest one: follow where it looks.
 3. Each needs one arrow hit to vanish. They drop arrows, and there's a crate of arrows in front of the barn.
-4. If you're about to lose, hold **L5** and load the Milk Road save to try again at 2 AM.
+4. If you're about to lose, hold **L5** (Azahar's Restart) and load the Milk Road owl save to try again at 2 AM.
 
 :::variant{when="mod:project-restoration"}
 The clock runs at normal speed during the defence even with time slowed, so dawn comes sooner.

@@ -114,3 +114,9 @@ Link's health is shown as **hearts** on the lower screen. You start with 3 and c
 The route still resets and loads your statue save after a death, so every retry starts from the same known spot. Because the moon keeps falling either way, it pays to save at a statue before any fight or task you might fail.
 
 Free-flying fairies turn up in the world, and a shop that sells them charges 50 rupees. Bottle a free-flying fairy by swinging an empty bottle at it (see [Bottles](hb:08-items-and-equipment#bottles-and-what-goes-in-them)).
+
+## Grottos
+
+**Grottos** are small underground rooms reached through a hole in the ground, mostly around Termina Field. Walk into the hole to drop in. Some holes are in plain view; others hide under tall grass or a boulder that you have to clear first.
+
+Inside can be a chest, a fight for a Piece of Heart, a Business Scrub selling something, or a Gossip Stone. The route names every grotto worth visiting and where its entrance is, so you don't need to hunt for them.

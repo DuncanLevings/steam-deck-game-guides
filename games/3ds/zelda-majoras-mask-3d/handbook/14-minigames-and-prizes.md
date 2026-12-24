@@ -18,8 +18,10 @@ Both galleries need the **bow**.
 
 | Gallery | Where and when | Fee | Prizes |
 |---|---|---|---|
-| **Town Shooting Gallery** | East Clock Town, 6:00 AM to 10:00 PM | 20 | **40 points or more**: bigger quiver (40). **A perfect 50**: Piece of Heart |
-| **Swamp Shooting Gallery** | On the road to the Southern Swamp | 20 | **Hit every target**: biggest quiver (50). **2,180 points or more**: Piece of Heart |
+| **Town Shooting Gallery** | East Clock Town, 6:00 AM to 10:00 PM | 20 | **40 points or more**: quiver upgrade. **A perfect 50**: Piece of Heart |
+| **Swamp Shooting Gallery** | On the road to the Southern Swamp | 20 | **Hit every target**: quiver upgrade. **2,180 points or more**: Piece of Heart |
+
+Each gallery's upgrade is one size up, in either order: 30 arrows to 40, then 40 to 50.
 
 In the town gallery, **red Octoroks score** and **blue ones cost you**: never shoot blue. In the swamp gallery the score also rewards speed, so hitting everything quickly is what reaches 2,180. Practice is cheap: each try costs 20.
 

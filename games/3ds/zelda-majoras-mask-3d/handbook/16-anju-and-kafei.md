@@ -7,7 +7,7 @@ firstSeen: 27-anju-and-kafei-day-1
 
 ## Why it takes two cycles
 
-**Anju** runs the Stock Pot Inn and is due to marry **Kafei**, who has vanished. Following their story across all three days is the biggest single event chain in the game: it gives **five masks**, a **bottle**, two **Pieces of Heart** (through the masks) and several notebook events.
+**Anju** runs the Stock Pot Inn and is due to marry **Kafei**, who has vanished. Following their story across all three days is the biggest single event chain in the game: it gives **four masks**, a **bottle**, three **Pieces of Heart** (through those masks) and several notebook events.
 
 It needs **two cycles** for one reason. On the Final Day, Kafei hands you a **Special Delivery to Mama**, and that one letter can go to **one** of two people:
 
@@ -31,8 +31,8 @@ Times are the in-game clock. The route slows time with the Inverted Song of Time
 | **Day 2, 4:10 to 6:00 PM** | Kafei's hideout | Talk to Kafei: he gives you the **Pendant of Memories** |
 | **Day 2 or Final Day, 10:00 AM to 7:00 PM** | Inn | Give Anju the pendant |
 | **Final Day, from about 1:00 PM** | Kafei's hideout | The Curiosity Shop man gives the **Keaton Mask** and the **Special Delivery to Mama** |
-| **Final Day, 6:00 PM** | Clock Town | Give the letter to the Postman (follow him, **Postman's Hat**) **or** to Madame Aroma in the Milk Bar (bottle). One per cycle |
-| **Final Day, evening** | Ikana Canyon, Sakon's Hideout | Hide with Kafei, follow the thief in, and recover Kafei's stolen mask with him (below) |
+| **Final Day, by 6:00 PM** | Ikana Canyon, Sakon's Hideout | Hide with Kafei, follow the thief in at about 7:00 PM, and recover Kafei's stolen mask with him (below) |
+| **Final Day, 6:00 PM onward** | Post Office (Postman) or Milk Bar (Madame Aroma) | Give the letter to **one** of them: the Postman after the hideout (he's there until about 5:00 AM; follow him for the **Postman's Hat**), **or** Madame Aroma for the bottle. In the bottle cycle you can skip the hideout |
 | **Final Night, about 4:30 AM** (1:30 left on the clock) | Inn staff room | Watch the reunion: the **Couple's Mask**. Then play the Song of Time |
 
 **Sakon's Hideout** is a two-person puzzle. You switch between Link and Kafei: Kafei presses floor switches and moves blocks on conveyor belts (**avoid the red switches**, which speed the belts up), while Link fights through rooms of enemies (Deku Babas, a Wolfos) to open the way. Reaching the hideout needs **Epona**, **Garo's Mask** and the **Hookshot**.

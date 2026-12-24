@@ -46,7 +46,12 @@ Grouped by step. Device checks come first; they're also the on-device check list
 - **Tried**: two walkthroughs (S001, S002); the decoded scene data places the chests but not their triggers (three fairy chests share one room).
 - **Unchecked**: the chests' switch flags against the switch actors (not decoded). Both steps have fallbacks. To be confirmed while playing
 
-### 40-ocean-fishing-hole-grand-swordfish, 43-after-the-credits-grand-swordfish
+### handbook 06-transformation-masks (Restoration only): Zora barrier while swimming
+- **Question**: With Restoration on, does A+R still raise Zora Link's electric barrier while swimming, now that the fast swim is on A?
+- **Tried**: mods.md; the patch source captures (the fast-swim trigger moves from A+R to A, and R still forces fast swim); the game text.
+- **Unchecked**: the barrier activation code (not in the captures). Handbook 06 and 19 don't claim either way. To be confirmed while playing
+
+### 40b-final-day-fishing-grand-swordfish, 43-after-the-credits-grand-swordfish
 - **Question**: What lets you land the Grand Swordfish in the Ocean fishing hole: no mask (S051), the Goron Mask (S052), or the Fierce Deity's Mask (search lead only)? Can the Fierce Deity's Mask be worn in the fishing holes at all?
 - **Tried**: S051 and S052 fish tables; S060 journal text (says it needs superhuman strength, which fits a transformation); S059 search summaries.
 - **Unchecked**: the fishing actors' code (MM3D-only actors 0x245-0x247, not decoded); a third written source. Plan: try the Goron Mask first. To be confirmed while playing

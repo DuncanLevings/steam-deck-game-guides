@@ -39,18 +39,21 @@ If it never shows in the daytime: save at the Zora Cape owl statue, then come ba
 Done when: the Grand Swordfish is in the journal, or every option above has been tried.
 ::::
 
+::area[Termina, any cycle]{ends="the file is saved after the final check"}
+
 :::step{#43-after-the-credits-leftovers kind=grind priority=optional est=10m at="Any cycle" grants="Whatever is still missing from the 100% list" learn="hb:21-checklist-and-missables#the-100-checklist,hb:20-the-moon-and-fierce-deity#the-four-trials"}
 ### Optional: Finish anything still missing
 Skip this step if the checklist in the next step is already complete.
 
 1. **Fish:** check both fishing journals (on the counter in each hole). Catch any fish still missing; the earlier fishing phases have the place, rod, mask and hour for each.
 2. **A Moon Heart Piece or the Fierce Deity's Mask:** in any cycle, climb the Clock Tower at 00:00 on the Final Night, play the **Oath to Order** and redo the missing trial (you hand over masks again; they come back after the credits).
-3. **Anything else** (a Heart Piece, a notebook event, a prize): find it in the checklist and replay the step that gets it. Mind its day and hour, and bank before every reset.
+3. **The Day 1 lottery win**, if the final cycle's ticket lost: read Day 1's numbers in the notebook, buy a ticket with them at the West Clock Town Lottery Shop before 17:59 on Day 1 and collect between 18:00 and 23:00.
+4. **Anything else** (a Heart Piece, a notebook event, a prize): find it in the checklist and replay the step that gets it. Mind its day and hour, and bank before every reset.
 
 Done when: nothing on the checklist is left except items you chose to skip.
 :::
 
-:::step{#43-after-the-credits-final-check kind=info priority=required est=7m learn="hb:21-checklist-and-missables#the-100-checklist,hb:10-bombers-notebook#the-63-events"}
+:::step{#43-after-the-credits-final-check kind=info priority=required est=7m at="Any owl statue" learn="hb:21-checklist-and-missables#the-100-checklist,hb:10-bombers-notebook#the-63-events"}
 ### Run the final 100% check
 Tick these against the game's own screens:
 

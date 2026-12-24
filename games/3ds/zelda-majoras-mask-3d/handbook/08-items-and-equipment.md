@@ -14,13 +14,13 @@ Gear lives on two screens. The **Gear** screen holds your sword, shield, bags, w
 | **Kokiri Sword** | You start with it | Base damage |
 | **Razor Sword** | Mountain Village smithy: hand over your Kokiri Sword and **100 rupees** on **Day 1**; it's ready the next day | **Twice** the Kokiri Sword's damage. Goes **dull after 100 hits** and back to the Kokiri Sword, and is lost at every reset |
 | **Gilded Sword** | Same smithy: hand over the Razor Sword with **Gold Dust**; it's ready the next dawn, free | Stronger again and **longer reach**. **Never dulls and is kept forever** |
-| **Great Fairy's Sword** | The Ikana Great Fairy, for Stone Tower Temple's 15 Stray Fairies | The **strongest** weapon. It goes on an item slot, not the B button, and is swung with both hands, so **no shield** while you use it |
+| :spoiler[**Great Fairy's Sword**] | :spoiler[The Ikana Great Fairy, for Stone Tower Temple's 15 Stray Fairies] | The **strongest** weapon. It goes on an item slot, not the B button, and is swung with both hands, so **no shield** while you use it |
 
 **The Gilded Sword takes one cycle and two nights.** The smithy only works when its forge has thawed (after the Snowhead boss, or by melting its ice with Hot Spring Water or a Fire Arrow). Order the Razor Sword on Day 1 and collect it on Day 2; win the Goron Race for the Gold Dust; hand both over by Day 2 and collect the Gilded Sword on the Final Day. Lose the Razor Sword or the Gold Dust to a reset and the order is gone.
 
-**Choosing a sword.** The Gilded Sword on B is your everyday weapon from the moment you get it. Put the Great Fairy's Sword on a slot for Iron Knuckles, mini-bosses and the moon, where raw damage matters more than blocking.
+**Choosing a sword.** The Gilded Sword on B is your everyday weapon from the moment you get it. Put the :spoiler[Great Fairy's Sword] on a slot for Iron Knuckles, mini-bosses and the moon, where raw damage matters more than blocking.
 
-**The Takkuri steals swords.** If it takes yours, buy it back at the Curiosity Shop that night (50 rupees; the Great Fairy's Sword 100) before you reset.
+**The Takkuri steals swords.** If it takes yours, buy it back at the Curiosity Shop that night (50 rupees; the :spoiler[Great Fairy's Sword] 100) before you reset.
 
 ## Shields
 
@@ -36,8 +36,10 @@ The **Hero's Bow** comes from Woodfall Temple, the first temple. Put it on a slo
 | Quiver | Arrows | How |
 |---|---|---|
 | Starting | 30 | Comes with the bow |
-| Bigger | 40 | Town Shooting Gallery, 40 points or more |
-| Biggest | 50 | Swamp Shooting Gallery, hit every target |
+| Bigger | 40 | Your first quiver upgrade from either gallery |
+| Biggest | 50 | Your second, from the other gallery |
+
+The Town Shooting Gallery gives its upgrade for **40 points or more**, the Swamp Shooting Gallery for **hitting every target**. Each gives one size up, in either order. The route does the swamp one first.
 
 Arrow types, each from a temple mini-boss and each costing **magic** per shot on top of an arrow:
 
@@ -45,7 +47,7 @@ Arrow types, each from a temple mini-boss and each costing **magic** per shot on
 |---|---|
 | **Fire** | Melts ice, lights torches and burns webs and curtains from range, damages ice enemies |
 | **Ice** | Freezes enemies into platforms, freezes water into ice blocks you can stand on |
-| **Light** | The strongest arrow and the most magic. Hits light-weak enemies hard, flips the Stone Tower Temple, and stuns the final boss |
+| **Light** | The strongest arrow and the most magic. Hits light-weak enemies hard, has :spoiler[two special uses late in the game, at Stone Tower and in the final battle] |
 
 Switching type: each arrow type is a separate item on the Items screen. Put the one you need on a slot; pressing it draws the bow with that arrow.
 
@@ -105,3 +107,11 @@ There are **seven Empty Bottles**, all permanent:
 - **Pictograph Box** (Koume, after you save her): takes **one** picture at a time and keeps it until you take another. People reward pictures of the right subject: a swamp contest, a fisherman who wants a picture of a pirate, and others. Taking a new picture replaces the old one, so don't snap anything else until you've shown the picture you need.
 - **Magic Beans**: plant one in soft soil, water it (spring water, or play the Song of Storms) and it grows into a flying platform you can ride. Sold by the bean seller in Deku Palace (10 rupees each).
 - **Deku Sticks** burn when lit, carrying fire from a torch to another torch or a web, and break after use. **Deku Nuts** flash and stun nearby enemies when thrown.
+
+## Riding Epona
+
+Once you've learned **Epona's Song**, playing it in an open field such as Termina Field, Milk Road or the ranch calls your horse. Riding is much faster than walking, and some places can only be reached on horseback.
+
+- **Carrots** are her bursts of speed, shown as a row on screen while you ride. They refill over time, but using them all means a long wait, so spend one, let the row recover a little, and save a few for the end of a race.
+- **Fences:** ride **straight** at a low fence at speed (a carrot helps) and she jumps it. The fences across the roads out of Termina Field are how you first reach the western and eastern regions.
+- **Shooting from the saddle:** you can use the bow while riding, which the balloon test at the ranch asks for.

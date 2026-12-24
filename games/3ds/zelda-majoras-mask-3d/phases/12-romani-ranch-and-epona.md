@@ -23,26 +23,22 @@ Done when: you hold a Powder Keg and arrows, and time is slowed.
 
 ::area[Milk Road]{ends="you enter Romani Ranch"}
 
-::::step{#12-romani-ranch-and-epona-milk-road-map kind=collect priority=optional est=3m collects="map-romani-ranch" at="On arrival at Milk Road"}
+:::step{#12-romani-ranch-and-epona-milk-road-map kind=collect priority=optional est=3m collects="map-romani-ranch" at="On arrival at Milk Road"}
 ### Optional: buy the Romani Ranch map from Tingle
 1. Leave Clock Town into **Termina Field** and head **south-west**, between two large trees, to **Milk Road**.
 2. **Tingle** floats over the road under a red balloon. Pop it with an arrow (or a Deku bubble) and buy the **Map of Romani Ranch** for **20 rupees**. His Great Bay map is cheaper from the Tingle you'll meet on the coast.
 
 Done when: the Map of Romani Ranch is in your map screen.
-::::
+:::
 
-::::step{#12-romani-ranch-and-epona-boulder kind=story priority=required est=5m missable="Day 1 only for this route: Romani teaches Epona's Song and asks for help only on Day 1, and the boulder is otherwise cleared only on the Final Day" learn="hb:09-songs-and-the-ocarina#owl-statues-and-soaring" at="Milk Road"}
+:::step{#12-romani-ranch-and-epona-boulder kind=story priority=required est=5m missable="Day 1 only for this route: Romani teaches Epona's Song and asks for help only on Day 1, and the boulder is otherwise cleared only on the Final Day" learn="hb:09-songs-and-the-ocarina#owl-statues-and-soaring" at="Milk Road"}
 ### Save at the owl and blast the boulder
 1. Save at the **owl statue** on Milk Road (you woke it in the Bunny Hood cycle).
 2. Go on down the road to the huge **boulder** a carpenter is chipping at.
 3. As a Goron, take out the **Powder Keg** and set it down right against the boulder. Step well back and wait, or take off the mask and shoot the keg with an arrow.
 
-:::variant{when="mod:project-restoration"}
-Owl statues wake when you strike them with your sword.
+Done when: the boulder is gone and you've saved at the Milk Road owl.
 :::
-
-Done when: the boulder is gone and the Milk Road owl is awake.
-::::
 
 ::area[Romani Ranch]{ends="you leave the ranch"}
 

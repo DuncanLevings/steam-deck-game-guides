@@ -10,7 +10,7 @@ Pick up a Town Title Deed for the toilet hand on Night 2, then stay awake throug
 
 ::area[Clock Town, Day 1 to Day 2 morning]{ends="you leave Clock Town on Day 2"}
 
-:::step{#34-grandmother-and-lottery-town-deed kind=prep priority=optional est=8m missable="The deed is lost at the next Song of Time." affects="35-scarecrow-heart-pieces-toilet-hand" ifSkipped="Without a deed the toilet hand has nothing to take on Night 2, so its Heart Piece waits for another cycle." learn="hb:17-title-deeds#the-moon-s-tear" at="Dawn of the First Day, before 08:00"}
+:::step{#34-grandmother-and-lottery-town-deed kind=prep priority=optional est=8m missable="The deed is lost at the next Song of Time." affects="35-scarecrow-heart-pieces-toilet-hand" ifSkipped="Without a deed the toilet hand has nothing to take on Night 2, so its Heart Piece waits for another cycle." learn="hb:17-title-deeds#the-moon-s-tear" at="Dawn of the First Day"}
 ### Get a Town Title Deed for the toilet hand
 The hand in the inn's toilet wants paper, and a deed counts. You'll give it this one on Night 2.
 

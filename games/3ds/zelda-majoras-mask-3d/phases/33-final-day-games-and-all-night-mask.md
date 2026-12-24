@@ -12,7 +12,7 @@ Win both games a third time for their Heart Pieces, record the Final Day's lotte
 
 ::::step{#33-final-day-games-and-all-night-mask-final-day-games kind=grind priority=optional est=20m collects="hp-honey-darling,nb-honey-darling,hp-deku-playground,nb-deku-playground" missable="Only counts if you won both games on Day 1 and Day 2 of this cycle; the Final Day's games close for good at the reset." grants="Two Pieces of Heart (Honey & Darling and the Deku Playground)" ifSkipped="Both Heart Pieces wait for a cycle where you win all three days." learn="hb:14-minigames-and-prizes#three-day-games" at="Final Day, morning"}
 ### Final Day: win both games for two Heart Pieces
-Save at the South Clock Town owl statue first. Go early: Honey & Darling's may shut before its usual 10 p.m. on the Final Day.
+You come in on Night 2 with time slowed: play the **Song of Double Time** to **06:00 on the Final Day**, then save at the South Clock Town owl statue. Go early: Honey & Darling's may shut before its usual 10 p.m. on the Final Day.
 
 1. **Honey & Darling's Shop** (East Clock Town, 10 Rupees): today's game is **Target Shooting**. Hit every target on the walls with the **Hero's Bow** before the song ends (60 seconds). A perfect score on the third day in a row earns the **Piece of Heart**.
 2. Outside, check that **B** still swings your sword. If not, restart Azahar and load the owl save.
@@ -44,7 +44,7 @@ Done when: the notebook shows the winning numbers for Day 1, Day 2 and the Final
 ### Buy the All-Night Mask at the Curiosity Shop
 It costs **500 Rupees**, the most the Giant Wallet holds.
 
-1. Before 18:00, withdraw enough at the **bank** to fill your wallet to **500 Rupees** (the night fee is 4 Rupees, so by day is cheaper).
+1. While you're in town for the lottery ticket, before 18:00, withdraw enough at the **bank** in South Clock Town to fill your wallet to **500 Rupees** (the night fee is 4 Rupees, so by day is cheaper).
 2. At **22:00** on the Final Night, go into the **Curiosity Shop** in West Clock Town.
 3. Because you saved the old lady this cycle, the owner offers the **All-Night Mask**. Buy it for 500 Rupees.
 

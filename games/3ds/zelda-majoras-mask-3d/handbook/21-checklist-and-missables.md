@@ -13,35 +13,35 @@ summary: "What 100% means here (356 goals by group), every deadline inside a cyc
 | What | The deadline |
 |---|---|
 | A temple's 15 Stray Fairies | Collected and delivered to the fountain before the reset |
-| Healed-region tasks | In the cycle you beat that temple's boss: Koume's cruise, the Deku Princess and the Butler's race (swamp); the Goron Race, Powder Keg test, smithy and spring chest (mountain); the fisherman's game (ocean) |
-| The Gilded Sword | Razor Sword ordered Day 1, Gold Dust handed in by Day 2, collected the Final Day |
-| The title deeds | All five trades in one cycle |
-| The frog choir | Every frog returned in one cycle, then the choir in spring (planned as one cycle; to be confirmed while playing) |
-| Anju and Kafei | The whole schedule in one cycle; Madame Aroma's bottle and the Postman's Hat in two different cycles |
-| The Scarecrow's Song | Composed again in each cycle that needs it |
+| :spoiler[Healed-region tasks] | :spoiler[In the cycle you beat that temple's boss: Koume's cruise, the Deku Princess and the Butler's race (swamp); the Goron Race, Powder Keg test, smithy and spring chest (mountain); the fisherman's game (ocean)] |
+| :spoiler[The Gilded Sword] | :spoiler[Razor Sword ordered Day 1, Gold Dust handed in by Day 2, collected the Final Day] |
+| :spoiler[The title deeds] | :spoiler[All five trades in one cycle] |
+| :spoiler[The frog choir] | :spoiler[Every frog returned in one cycle, then the choir in spring (planned as one cycle; to be confirmed while playing)] |
+| :spoiler[Anju and Kafei] | :spoiler[The whole schedule in one cycle; Madame Aroma's bottle and the Postman's Hat in two different cycles] |
+| :spoiler[The Scarecrow's Song] | :spoiler[Composed again in each cycle that needs it] |
 
 **Fixed days and hours**
 
 | What | When |
 |---|---|
-| Oceanside Spider House's Giant Wallet | **Day 1** (Night 1 counts) |
+| :spoiler[Oceanside Spider House's Giant Wallet] | :spoiler[**Day 1** (Night 1 counts)] |
 | Each Spider House | All 30 tokens on the same day |
-| Romani's balloons (Epona's Song) | Day 1, daytime; the Milk Road boulder must be blasted first |
-| Barn defence (bottle) | Night 1, from 2:00 AM |
-| Cremia's escort (Romani's Mask) | Night 2, 6:00 PM, only if the barn held |
-| The old lady's thief (Blast Mask) | Just after midnight, Night 1 |
-| All-Night Mask | Final Night from 10:00 PM, after saving the old lady that cycle, 500 rupees |
-| Grandma's stories | Day 1 or 2, daytime, with the All-Night Mask |
-| Gorman's milk errand | Day 2, 8:00 AM to noon, with the Troupe Leader's Mask |
-| Kamaro's Mask | Midnight to 6:00 AM |
-| Guru-Guru, the Rosa Sisters | Night 1 or 2 |
-| Toilet hand | Midnight to 6:00 AM, Night 1 or 2 |
-| Song of Storms; the graveyard's other two prizes | Night 1; Night 2 and the Final Night |
-| Honey & Darling, Deku Playground | A win on each of the three days of one cycle |
-| The lottery | One win per day; record numbers first, win in a later cycle |
-| Pictograph contest | While the swamp is still poisoned |
-| Don Gero's Mask | While the mountain is still frozen |
-| Postman's counting game | Day 1 from 3:00 PM |
+| :spoiler[Romani's balloons (Epona's Song)] | :spoiler[Day 1, daytime; the Milk Road boulder must be blasted first] |
+| :spoiler[Barn defence (bottle)] | :spoiler[Night 1, from 2:00 AM] |
+| :spoiler[Cremia's escort (Romani's Mask)] | :spoiler[Night 2, 6:00 PM, only if the barn held] |
+| :spoiler[The old lady's thief (Blast Mask)] | :spoiler[Just after midnight, Night 1] |
+| :spoiler[All-Night Mask] | :spoiler[Final Night from 10:00 PM, after saving the old lady that cycle, 500 rupees] |
+| :spoiler[Grandma's stories] | :spoiler[Day 1 or 2, daytime, with the All-Night Mask] |
+| :spoiler[Gorman's milk errand] | :spoiler[Day 2, 8:00 AM to noon, with the Troupe Leader's Mask] |
+| :spoiler[Kamaro's Mask] | :spoiler[Midnight to 6:00 AM] |
+| :spoiler[Guru-Guru, the Rosa Sisters] | :spoiler[Night 1 or 2] |
+| :spoiler[Toilet hand] | :spoiler[Midnight to 6:00 AM, Night 1 or 2] |
+| :spoiler[Song of Storms; the graveyard's other two prizes] | :spoiler[Night 1; Night 2 and the Final Night] |
+| :spoiler[Honey & Darling, Deku Playground] | :spoiler[A win on each of the three days of one cycle] |
+| :spoiler[The lottery] | :spoiler[One win per day; record numbers first, win in a later cycle] |
+| :spoiler[Pictograph contest] | :spoiler[While the swamp is still poisoned] |
+| :spoiler[Don Gero's Mask] | :spoiler[While the mountain is still frozen] |
+| :spoiler[Postman's counting game] | :spoiler[Day 1 from 3:00 PM] |
 
 ## What you can lose
 
@@ -49,11 +49,11 @@ Only three things can really cost progress:
 
 1. **The moon falling, or a reset after your last statue save.** Everything since then is gone. Save at a statue before every risky late-cycle task, and never let the moon fall (see [The three-day cycle](hb:04-the-three-day-cycle#the-song-of-time-and-the-falling-moon)).
 2. **Items stolen by the Takkuri** and not bought back before the reset. Buy them back at the Curiosity Shop that night, or reset to your save (see [Stolen items](hb:13-bank-and-rupees#stolen-items-and-buying-them-back)).
-3. **The version 1.0 sword bug** at Honey & Darling's. Save first; reset if the sword stops working (see [Three-day games](hb:14-minigames-and-prizes#three-day-games)).
+3. **The version 1.0 sword bug** at :spoiler[Honey & Darling's]. Save first; reset if the sword stops working (see [Three-day games](hb:14-minigames-and-prizes#three-day-games)).
 
 Two smaller things to watch:
 
-- **Saving the old lady breaks the Anju and Kafei story** for that cycle. They're done in different cycles.
+- **One rescue breaks one long story** for that cycle: :spoiler[saving the old lady breaks the Anju and Kafei story]. They're done in different cycles.
 - **Like Likes eat the Hero's Shield**: buy another for 80 rupees.
 
 The end of the game is not a point of no return either: after the credits you're back on Day 1 with everything (see [After the credits](hb:20-the-moon-and-fierce-deity#after-the-credits)).

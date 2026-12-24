@@ -42,10 +42,10 @@ Done when: the owl statue is activated and you've saved.
 
 :::step{#01-first-cycle-clock-town-great-fairy kind=unlock priority=required est=8m collects="sf-clock-town,gf-magic,map-clock-town" learn="hb:11-stray-fairies-and-great-fairies#collecting-and-carrying-fairies" at="First Day, morning"}
 ### Return the town's Stray Fairy for magic
-1. Go north round the Clock Tower into **North Clock Town**. **Tingle** (a grown man in green with a balloon) wanders here by day: buy the **Clock Town map** for 5 rupees. Bushes and pots around town give the rupees if you're short. Tingle's maps are kept for good.
-2. Go into the **Fairy Fountain** in the west end of North Clock Town. The **Great Fairy** has been broken into pieces; one of them is somewhere in town.
-3. **By day** the **Stray Fairy** floats over the **Laundry Pool** (the path off South Clock Town's west side, then down the steps). Hop across the water as a Deku Scrub to touch it. **At night** it's in **East Clock Town** instead: launch from the Deku Flower near the Treasure Chest Shop to reach it.
-4. Carry it back to the fountain. The Great Fairy restores herself and gives you **magic**: as a Deku Scrub, **B** now blows a bubble, and holding **B** blows a bigger one.
+1. Go north round the Clock Tower into **North Clock Town** and into the **Fairy Fountain** at its west end. The **Great Fairy** has been broken into pieces; one of them is somewhere in town.
+2. **By day** the **Stray Fairy** floats over the **Laundry Pool** (the path off South Clock Town's west side, then down the steps). Hop across the water as a Deku Scrub to touch it. **At night** it's in **East Clock Town** instead: launch from the Deku Flower near the Treasure Chest Shop to reach it.
+3. Carry it back to the fountain. The Great Fairy restores herself and gives you **magic**: as a Deku Scrub, **B** now blows a bubble, and holding **B** blows a bigger one.
+4. Back in North Clock Town, **Tingle** (a grown man in green) floats on a balloon by day. Pop the balloon with a bubble and buy the **Clock Town map** for 5 rupees. Bushes and pots around town give the rupees if you're short. Tingle's maps are kept for good.
 
 Done when: the magic meter shows under your hearts and you have the Clock Town map.
 :::
@@ -84,7 +84,7 @@ The Clock Tower only opens at **00:00 on the Final Night**, and this cycle has n
 
 1. At the **bank** window behind the Clock Tower, open an account and deposit every rupee you carry. Banked rupees stay through every reset; carried ones don't.
 2. Let the clock run. Stand near the owl and save now and then. Breaking pots and grass for rupees is fine; deposit them before the Final Night.
-3. Leave the Moon's Tear trade, Land Title Deed and Bombers for now: they come back every cycle and the guide uses them later.
+3. The **Land Title Deed** is lost at the reset; the guide fetches it again when it's needed. The Bombers' code stays the same for the whole file.
 4. Be back at the Clock Tower ledge (the Business Scrub's flower takes you up) by **23:50 on the Final Night**, and save at the owl on the way.
 
 Done when: it's just before midnight on the Final Night, you're on the Clock Tower ledge, and you've saved.

@@ -69,7 +69,7 @@ Done when: you have Evan's Piece of Heart.
 Done when: you have at least four bottled fish.
 :::
 
-::area[Back at the lab]{ends="you play the Song of Time"}
+::area[Back at the lab]{ends="you leave the lab"}
 
 :::step{#16-pinnacle-rock-and-bossa-nova-lab-fish kind=collect priority=optional est=8m collects="hp-marine-lab-fish,nb-marine-lab-fish" requires="16-pinnacle-rock-and-bossa-nova-catch-fish" learn="hb:14-minigames-and-prizes#other-prize-games" at="Small aquarium by the lab door"}
 ### Optional: feed the lab's fish for a Heart Piece
@@ -79,6 +79,8 @@ Done when: you have at least four bottled fish.
 
 Done when: you have the aquarium's Piece of Heart.
 :::
+
+::area[Clock Town]{ends="you play the Song of Time"}
 
 ::::step{#16-pinnacle-rock-and-bossa-nova-before-the-reset kind=prep priority=required est=6m learn="hb:04-the-three-day-cycle#before-every-reset,hb:13-bank-and-rupees#the-bank-and-its-rewards" at="Before the cycle ends"}
 ### Before the reset: bank your rupees

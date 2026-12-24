@@ -25,7 +25,7 @@ Done when: you have the Treasure Chest Shop's Piece of Heart.
 1. Go to the **Post Office** in **West Clock Town**. The **Postman** is out on his round until 15:00; play the **Song of Double Time** if you need to wait.
 2. Put on the **Bunny Hood** and talk to him. He challenges you to count to ten: he starts a timer and you stop it.
 3. Stop it at exactly **10.00 seconds**. Without the Bunny Hood the timer vanishes partway; with it, the timer stays on screen the whole time.
-4. Hitting 10.00 wins a **Piece of Heart**. Your first try is free; later tries cost a few rupees.
+4. Hitting 10.00 wins a **Piece of Heart**. Your first try is free; each retry costs **2 rupees**.
 
 Done when: you stop the timer on 10.00 and get the Piece of Heart.
 :::

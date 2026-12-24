@@ -90,5 +90,5 @@ Both big fish only bite a **smaller fish already on your line**. Hook a small fi
 - If Chapu-Chapu never shows, leave, re-enter, and look into the cave with the Zora Mask before renting.
 :::
 
-Done when: the journal shows both. With the earlier steps, that's 11 of 12 swamp fish; the **Colossal Catfish** waits for the Final Day (next phase).
+Done when: the journal shows both. With the earlier steps, that's 11 of 12 swamp fish; the **Colossal Catfish** waits for the Final Day (two phases on).
 ::::

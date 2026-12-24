@@ -25,7 +25,7 @@ Both masks here hang on last night's barn defence: Cremia only sets out if the b
 
 ::::plan
 - Keep shooting: arrows are unlimited, so fire constantly at whichever rider is nearest. A hit knocks him back for a moment.
-- If it fails, hold **L5** and load the Milk Road save.
+- If it fails, hold **L5** (Azahar's Restart) and load the Milk Road owl save.
 ::::
 
 Done when: Cremia has given you Romani's Mask.
@@ -37,7 +37,7 @@ Done when: Cremia has given you Romani's Mask.
 ### Optional: do the Milk Bar sound check for the Troupe Leader's Mask
 You need all four forms: Hylian, Deku, Goron and Zora.
 
-1. Soar to **South Clock Town** and go to the **Latte Milk Bar** in **East Clock Town**. It opens at **10 PM**. Wear **Romani's Mask** at the door to be let in.
+1. Soar to **South Clock Town**. If it's before **10 PM**, play the **Song of Double Time** and pick 10 PM. Go to the **Latte Milk Bar** in **East Clock Town** and wear **Romani's Mask** at the door to be let in.
 2. Talk to **Toto**, the Zora band manager by the stage, and agree to help with his sound check.
 3. He puts each instrument under its own spotlight. Stand where he says and copy the notes he plays:
    - **Hylian** (ocarina): the **centre** spotlight.
@@ -49,7 +49,7 @@ You need all four forms: Hylian, Deku, Goron and Zora.
 Done when: you hold the Troupe Leader's Mask.
 :::
 
-::area[West Clock Town]{ends="you play the Song of Time"}
+::area[South Clock Town]{ends="you play the Song of Time"}
 
 ::::step{#14-cremia-and-the-milk-bar-before-the-reset kind=prep priority=required est=5m learn="hb:04-the-three-day-cycle#before-every-reset,hb:13-bank-and-rupees#the-bank-and-its-rewards" at="Before the cycle ends"}
 ### Before the reset: bank your rupees

@@ -3,12 +3,12 @@ id: 18-clear-ocean
 title: "Ninth cycle: the clear ocean"
 spoilerTitle: "Ninth cycle: after the temple"
 summary: "Double Defense, the fisherman's game, both beaver races and Zora Hall's three small jobs. Before the reset: deliver the fairies and bank."
-est: 1h15m
+est: 1h05m
 ---
 
 With the sea clean, deliver the fairies first, then take the prizes that only open after the temple. The fisherman's game is gone once this cycle ends, until you beat the temple's boss again.
 
-::area[Zora Cape]{ends="you leave Zora Cape for the coast"}
+::area[Zora Cape]{ends="you climb to the Waterfall Rapids"}
 
 :::step{#18-clear-ocean-great-fairy kind=unlock priority=required est=6m collects="gf-double-defense,nb-gf-great-bay" missable="Undelivered fairies vanish when this cycle ends, and you'd have to clear the whole temple again for them" learn="hb:11-stray-fairies-and-great-fairies#what-each-fountain-gives,hb:05-combat-and-enemies#damage-and-defence" at="Right after the boss"}
 ### Deliver the 15 fairies for Double Defense
@@ -70,7 +70,7 @@ Done when: you have the beavers' bottle.
 :::step{#18-clear-ocean-beaver-heart kind=grind priority=optional est=10m collects="hp-beaver-race-2,nb-beaver-races" grants="A Piece of Heart" ifSkipped="The beavers' rematch waits; you can do it in any later cycle." requires="18-clear-ocean-beaver-bottle" learn="hb:14-minigames-and-prizes#races" at="Waterfall Rapids, after the bottle"}
 ### Optional: win the beavers' rematch for a Heart Piece
 1. Talk to the brothers again and accept the rematch.
-2. Beat each of them again, this time in **1 minute 50 seconds** per race. The second brother's course may run differently from before: watch for the next ring rather than swimming from memory.
+2. Beat each of them again, this time in **1 minute 50 seconds** per race. The little brother's course has **20 rings** and the big brother's **25**, as before.
 3. Win both and they give you a **Piece of Heart**.
 
 Done when: you have the beavers' Piece of Heart.

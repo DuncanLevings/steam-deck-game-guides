@@ -2,7 +2,7 @@
 id: 06-swamp-spider-house-and-town-gallery
 title: "Fourth cycle: Swamp Spider House and the town gallery"
 spoilerTitle: "Fourth cycle, part 1"
-summary: "All 30 swamp tokens in one day for the Mask of Truth, then the town gallery's 40 quiver and Heart Piece."
+summary: "All 30 swamp tokens in one day for the Mask of Truth, then the town gallery's quiver and Heart Piece."
 est: 75m
 ---
 
@@ -11,11 +11,12 @@ Clear the Swamp Spider House on the First Day for the Mask of Truth, then shoot 
 :::step{#06-swamp-spider-house-and-town-gallery-prep kind=prep priority=required est=6m learn="hb:12-gold-skulltulas#tools-you-need" at="First Day, 06:00"}
 ### Stock up for the Spider House
 1. Play the **Inverted Song of Time**.
-2. Withdraw about **90 rupees**. At the **Trading Post** in West Clock Town buy **5 Deku Sticks** (10 each) and refill arrows if you're under 30.
-3. Empty both bottles.
-4. Play the **Song of Soaring** to the **Southern Swamp** owl.
+2. Withdraw a full wallet (**99 rupees**). In West Clock Town, buy **2 Deku Sticks** (10 each) and **30 Arrows** (30) at the **Trading Post**, and **10 Bombs** (30) at the **Bomb Shop**. Your arrows and bombs went at the reset, and the house needs both.
+3. That leaves about 20 rupees for two Magic Beans (10 each); cut grass on the way if you're a rupee or two short.
+4. Empty both bottles.
+5. Play the **Song of Soaring** to the **Southern Swamp** owl.
 
-Done when: the clock is slowed and you have sticks, arrows, two empty bottles and about 40 rupees left.
+Done when: the clock is slowed and you have sticks, arrows, bombs, two empty bottles and about 20 rupees left.
 :::
 
 ::area[Southern Swamp and Deku Palace]{ends="you enter the Spider House"}
@@ -94,9 +95,9 @@ Done when: you have the Mask of Truth.
 
 ::area[East Clock Town]{ends="you leave the Shooting Gallery"}
 
-::::step{#06-swamp-spider-house-and-town-gallery-town-gallery kind=grind priority=optional est=15m collects="upg-quiver-40,hp-town-gallery-perfect,nb-town-gallery" learn="hb:14-minigames-and-prizes#shooting-galleries" grants="A quiver upgrade, a Piece of Heart and its notebook event" ifSkipped="One Piece of Heart fewer; the gallery is open 06:00 to 22:00 in every cycle." at="First Day, any time until 22:00"}
+::::step{#06-swamp-spider-house-and-town-gallery-town-gallery kind=grind priority=optional est=15m collects="upg-quiver-50,hp-town-gallery-perfect,nb-town-gallery" learn="hb:14-minigames-and-prizes#shooting-galleries" grants="A quiver upgrade, a Piece of Heart and its notebook event" ifSkipped="One Piece of Heart fewer; the gallery is open 06:00 to 22:00 in every cycle." at="First Day, any time until 22:00"}
 ### Optional: Score 40 and then 50 at the town Shooting Gallery
-1. Play the Song of Soaring to **South Clock Town** and go to the **Shooting Gallery** in **East Clock Town** (06:00 to 22:00). Each game costs **20 rupees**.
+1. Play the Song of Soaring to **South Clock Town**, withdraw rupees for a few games at the bank, and go to the **Shooting Gallery** in **East Clock Town** (06:00 to 22:00). Each game costs **20 rupees**.
 2. Red Octoroks pop up in groups; each one hit is a point. Blue Octoroks cost you time if you hit them.
 3. **40 or more** wins a bigger quiver (each gallery gives one size up: 30, then 40, then 50). A perfect **50** wins the **Piece of Heart**. Both can come from one perfect game.
 

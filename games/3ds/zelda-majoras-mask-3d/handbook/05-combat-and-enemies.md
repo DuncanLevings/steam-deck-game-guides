@@ -23,7 +23,7 @@ Sword attacks with **B**:
 
 The basic rhythm against most enemies: **target, shield until they attack, then hit back** during the gap after their attack. Against an enemy that's stunned or knocked down, use jump attacks.
 
-**Swords hit harder as you upgrade.** The Razor Sword does twice the Kokiri Sword's damage, the Gilded Sword is stronger again with longer reach, and the Great Fairy's Sword is the strongest of all (see [Swords](hb:08-items-and-equipment#swords)).
+**Swords hit harder as you upgrade.** The Razor Sword does twice the Kokiri Sword's damage, the Gilded Sword is stronger again with longer reach, and the :spoiler[Great Fairy's Sword] is the strongest of all (see [Swords](hb:08-items-and-equipment#swords)).
 
 **Other ways to attack**: each transformation fights differently (Deku spin, Goron punches and roll, Zora fins and barrier; see [Transformation masks](hb:06-transformation-masks#deku-link)), and items like the bow, bombs and Deku Nuts stun or damage from range.
 
@@ -67,7 +67,7 @@ Other damage to know:
 
 Most enemies are a nuisance rather than a threat. These are the ones that can end a run or cost you items:
 
-- **Iron Knuckle**: armoured giant with an axe. Four hearts per hit (two with Double Defense). Its swings are slow and wide: stay just out of reach, wait for the swing, step in for a jump attack or two, step out. The Great Fairy's Sword ends it fastest. Met in Ikana Graveyard at night, the Secret Shrine and the moon.
+- **Iron Knuckle**: armoured giant with an axe. Four hearts per hit (two with Double Defense). Its swings are slow and wide: stay just out of reach, wait for the swing, step in for a jump attack or two, step out. The :spoiler[Great Fairy's Sword] ends it fastest. Met in Ikana Graveyard at night, the Secret Shrine and the moon.
 - **Like Like**: a tube that swallows Link and **eats the Hero's Shield**. Kill it from range or swap to the Mirror Shield, which no source reports it eating.
 - **Takkuri**: a big bird in Termina Field near the Milk Road entrance. It swoops and **steals** an item: a bottle, a sword or a shield. You can buy stolen items back at the Curiosity Shop at night. Killing it gives a Huge Rupee, which makes it the best money in the game later (see [Big money](hb:13-bank-and-rupees#big-money-later)). The Stone Mask makes it ignore you.
 - **ReDead and Gibdo**: their scream freezes Link in place while they close in for a hold. Keep your distance. The **Gibdo Mask** makes Gibdos treat you as one of them and ReDeads dance; the **Captain's Hat** makes ReDeads ignore you.
@@ -76,6 +76,14 @@ Most enemies are a nuisance rather than a threat. These are the ones that can en
 - **Freezards and frozen enemies**: their breath freezes Link. Fire Arrows thaw ice in general.
 
 Two masks change the picture: the **Stone Mask** makes most enemies ignore you (useful for walking past fights), and the **Gibdo Mask** and **Captain's Hat** handle the undead above.
+
+## Guards and stealth
+
+A few places are about **not being seen**, because the guards can't be fought off for good. If one catches you, you're thrown out and repeat that stretch. Nothing is lost but the time.
+
+- **Deku palace gardens** (entered as Deku Link): watch where each guard is facing, wait behind a hedge until they turn away, then cross.
+- **Pirates' Fortress**: pirates in the open throw you out if they spot you. An arrow or a thrown fin knocks one out for a while. Some pirates guarding rooms duel you instead: beat them with the sword.
+- **The Stone Mask** (earned inside the fortress) stops most guards and enemies noticing you while you wear it.
 
 ## Healing in a fight
 

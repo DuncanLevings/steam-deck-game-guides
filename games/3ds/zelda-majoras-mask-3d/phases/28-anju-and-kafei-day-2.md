@@ -37,7 +37,7 @@ Done when: you have the sixth bottle.
 1. Be at the **Laundry Pool** (reached from the south-east corner of **South Clock Town**) **before 15:00**. Play the Song of Double Time to **14:00** if you're early.
 2. Around **15:10** the **Postman** rings the bell at a door beside the pool. A masked boy comes out to take the letter.
 3. While he's outside, go in through the door he left open. Wait inside.
-4. When he comes back in (after 16:10), talk to him. He's **Kafei**, turned into a child, and his wedding mask was stolen. He gives you the **Pendant of Memories** for Anju.
+4. When he comes back in (after 16:10), talk to him. He's :spoiler[**Kafei**, turned into a child], and his wedding mask was stolen. He gives you the **Pendant of Memories** for Anju.
 
 Done when: you hold the Pendant of Memories.
 :::

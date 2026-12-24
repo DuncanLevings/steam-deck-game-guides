@@ -41,8 +41,8 @@ Done when: you know the prompt is there and when to answer Yes.
 :::step{#02-clock-town-errands-bomb-bag kind=collect priority=required est=4m collects="upg-bomb-bag" learn="hb:08-items-and-equipment#bombs-bombchus-and-powder-kegs,hb:13-bank-and-rupees#wallet-sizes" at="First Day, morning"}
 ### Buy the Bomb Bag
 1. Withdraw rupees at the **bank** behind the Clock Tower if you need them. Your wallet holds **99**.
-2. In **West Clock Town**, buy the **Bomb Bag** at the **Bomb Shop** for **50 rupees**. Buy **10 Bombs** (30) as well if the bag comes empty.
-3. The bag is kept for good; the bombs in it aren't. Several steps from phase 3 on need bombs.
+2. In **West Clock Town**, buy the **Bomb Bag** at the **Bomb Shop** for **50 rupees**. It comes filled with **20 Bombs**.
+3. The bag is kept for good; the bombs in it aren't. After each reset, refill at the Bomb Shop (**10 Bombs for 30**).
 
 Done when: you own the Bomb Bag.
 :::

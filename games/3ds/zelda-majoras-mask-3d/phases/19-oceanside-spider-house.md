@@ -15,7 +15,7 @@ Clear the Oceanside Spider House of all 30 Gold Skulltulas before the Second Day
 You need bombs (or the Blast Mask) for the door, Fire Arrows for webs, the Hookshot and the Goron Mask.
 
 1. Play the **Inverted Song of Time** straight away.
-2. In **West Clock Town**, withdraw about **150 rupees**. **Bomb Shop:** **10 bombs** (30). **Trading Post:** **50 arrows** (100).
+2. Withdraw **200 rupees** (a full Adult Wallet) at the **bank** behind the Clock Tower in South Clock Town. In West Clock Town, **Bomb Shop:** **10 bombs** (30). **Trading Post:** **50 arrows** (100). Keep the other 70: the next phase needs 120.
 3. Soar to **Great Bay Coast**.
 
 Done when: you're at Great Bay Coast early on Day 1 with bombs and arrows, and time is slowed.
@@ -37,7 +37,7 @@ Done when: you have 3 tokens and you're in the stairwell.
 
 :::step{#19-oceanside-spider-house-library kind=collect priority=optional est=10m collects="gs-ocean-04,gs-ocean-05,gs-ocean-06,gs-ocean-07,gs-ocean-08,gs-ocean-09,gs-ocean-10" at="Library"}
 ### Take the seven library tokens
-1. Burn the cobweb over the door on your **left** and go into the **library**. Two Stalchildren here talk only to someone wearing a captain's hat; leave them for a later visit.
+1. Burn the cobweb over the door on your **left** and go into the **library**. Two Stalchildren here talk only to someone wearing :spoiler[a captain's hat]; leave them for a later visit.
 2. Push the bookcase on the **west** side: two Gold Skulltulas behind it (**4, 5**).
 3. At the **north** end, pull the two end pieces of the shelving unit back, then push the middle piece aside: a hole opens. Hookshot the Gold Skulltula inside (**6**).
 4. In the **north-west** corner, shoot the painting of Skull Kid: a Gold Skulltula is behind it (**7**).
@@ -79,7 +79,7 @@ Done when: you have 24 tokens.
 
 :::step{#19-oceanside-spider-house-dining-room kind=collect priority=optional est=7m collects="gs-ocean-25,gs-ocean-26,gs-ocean-27,gs-ocean-28,gs-ocean-29,gs-ocean-30" at="Dining room"}
 ### Take the last six tokens in the dining room
-1. Go back and into the **dining room**, by the stairs. Four Stalchildren sit at the table; like the library pair, they're for a later visit with a captain's hat.
+1. Go back and into the **dining room**, by the stairs. Four Stalchildren sit at the table; like the library pair, they're for a later visit with :spoiler[a captain's hat].
 2. Roll into the **jar under the red mask** on the wall (**25**).
 3. A painting near the red mask hides another (**26**).
 4. Stand on the **table** and look into the crack where the wall meets the ceiling (**27**).

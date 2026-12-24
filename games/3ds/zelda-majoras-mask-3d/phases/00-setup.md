@@ -3,7 +3,7 @@ id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
 summary: "Install Azahar 2127.1.1, load your cartridge image, pick the screen layout, lock out save states and learn the statue save, the reset and the clean exit."
-est: 65m
+est: 80m
 ---
 
 Set the emulator up once so the only way back from a mistake is a statue save. Menu names are from Azahar 2127.1.1; the on-device checks confirm each part on your Deck.

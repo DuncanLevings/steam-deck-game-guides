@@ -13,7 +13,7 @@ Clear Great Bay Temple in one go with all 15 Stray Fairies. The temple is one bi
 :::step{#17-great-bay-temple-supplies kind=prep priority=required est=6m learn="hb:04-the-three-day-cycle#slowing-and-skipping-time" at="Dawn of the First Day"}
 ### Slow time and stock up
 1. Play the **Inverted Song of Time**.
-2. In **West Clock Town**, withdraw about **200 rupees**. At the **Trading Post**, buy **50 arrows** (100 rupees) and a **Red Potion** (30) into a bottle. At the **Bomb Shop**, buy **10 bombs** (30): the Great Fairy's cave after the temple is blocked by rocks.
+2. Withdraw about **200 rupees** at the **bank** behind the Clock Tower in South Clock Town. At the **Trading Post** in West Clock Town, buy **50 arrows** (100 rupees) and a **Red Potion** (30) into a bottle. At the **Bomb Shop**, buy **10 bombs** (30): the Great Fairy's cave after the temple is blocked by rocks.
 3. Keep another bottle empty for a fairy if you find one.
 
 Done when: you have 50 arrows, bombs, a Red Potion, and time is slowed.
@@ -161,7 +161,7 @@ Done when: you hold all 15 Great Bay fairies and the spout to the boss door is r
 
 :::::step{#17-great-bay-temple-gyorg kind=boss priority=required est=14m collects="hc-gyorg,remains-gyorg" verify="With the enhancement on, which attacks hurt the stunned fish in each stage comes from the patch's code, not from play. To be confirmed while playing" verifyWhen="mod:project-restoration" learn="hb:19-bosses#the-great-bay-boss,hb:06-transformation-masks#zora-link,hb:02-basics#game-over-and-fairies" at="Boss room"}
 ### Defeat :spoiler[Gyorg]
-**Prep:** full hearts and magic, at least 20 arrows, the Red Potion (or a fairy) in a bottle, the Zora Mask on a button. The fight has a land stage and a water stage. A Game Over returns you to the temple entrance with the cycle intact; to redo the fight from your last statue save instead, hold **L5** and load it.
+**Prep:** full hearts and magic, at least 20 arrows, the Red Potion (or a fairy) in a bottle, the Zora Mask on a button. The fight has a land stage and a water stage. A Game Over returns you to the temple entrance with the cycle intact; to redo the fight from your last save at the entrance's quill statue instead, hold **L5** (Azahar's Restart) and load it.
 
 ::::threats
 - **Stage 1:** you stand on a platform in the middle while a huge fish circles in the water. Now and then it leaps onto the platform to ram you or knock you in.

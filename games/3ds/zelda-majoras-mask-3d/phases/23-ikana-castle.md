@@ -10,14 +10,22 @@ Work through the Ancient Castle of Ikana, open its roof with a Powder Keg and de
 
 ::area[Clock Town]{ends="you leave Clock Town"}
 
-:::step{#23-ikana-castle-prep kind=prep priority=required est=6m at="Day 1, dawn" learn="hb:08-items-and-equipment#bombs-bombchus-and-powder-kegs,hb:07-masks#masks-by-use"}
-### Buy a Powder Keg and set your masks
-1. In **West Clock Town**, go into the **Bomb Shop**, put on the **Goron Mask** and talk to the Goron at the counter: buy a **Powder Keg** (**50 rupees**). You can only carry one.
-2. Buy **10 bombs** too (30 rupees) if you carry none; they're useful for the castle's bubbles and spiked balls.
-3. Put these where you can reach them quickly: **Fire Arrows**, **Deku Mask**, **Goron Mask**, **Gibdo Mask** (or the Captain's Hat), **Lens of Truth**, **Stone Mask**.
+::::step{#23-ikana-castle-prep kind=prep priority=required est=8m at="Day 1, dawn" learn="hb:04-the-three-day-cycle#slowing-and-skipping-time,hb:08-items-and-equipment#bombs-bombchus-and-powder-kegs,hb:07-masks#masks-by-use"}
+### Slow time, buy a Powder Keg and arrows, set your masks
+The reset took your arrows and bombs. This cycle also has the Night 2 grave in the next phase, which opens at 18:00 on Day 2, so slow the clock first and keep moving.
 
-Done when: you carry a Powder Keg.
+1. Play the **Inverted Song of Time**.
+2. Withdraw about **250 rupees** from the **bank** behind the Clock Tower in South Clock Town.
+3. In **West Clock Town**, go into the **Bomb Shop**, put on the **Goron Mask** and talk to the Goron at the counter: buy a **Powder Keg** (**50 rupees**). You can only carry one. Take the mask off and buy **10 bombs** (30) too: they're useful for the castle's bubbles and spiked balls, and the next phase's Night 2 grave needs them.
+4. At the **Trading Post**, buy **50 arrows** (100) and a **Red Potion** (30) into a bottle.
+5. Put these where you can reach them quickly: **Fire Arrows**, **Deku Mask**, **Goron Mask**, **Gibdo Mask** (or the Captain's Hat), **Lens of Truth**, **Stone Mask**.
+
+:::variant{when="mod:project-restoration"}
+With the patch the slowed clock runs at a third of normal speed, so this cycle has even more slack.
 :::
+
+Done when: you carry a Powder Keg, bombs, arrows and a Red Potion, and time is slowed.
+::::
 
 ::area[Ancient Castle of Ikana]{ends="the king falls"}
 

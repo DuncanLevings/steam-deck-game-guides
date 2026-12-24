@@ -14,8 +14,9 @@ Farm the thieving bird outside Milk Road for 200-rupee drops and bank them until
 ### Buy a Final Day ticket with the winning numbers
 1. At the **Lottery Shop** in West Clock Town, before **17:59** on the Final Day, buy a **10-Rupee** ticket.
 2. Enter the **Final Day's numbers** from the notebook.
+3. Then deposit everything else you carry, the Secret Shrine's silver rupees included, at the **bank** in South Clock Town: the farm needs an empty wallet.
 
-Done when: you hold a Final Day ticket with the recorded numbers.
+Done when: you hold a Final Day ticket with the recorded numbers and your wallet is empty.
 :::
 
 :::step{#36-bank-with-the-takkuri-save kind=info priority=required est=3m learn="hb:13-bank-and-rupees#stolen-items-and-buying-them-back,hb:13-bank-and-rupees#big-money-later,hb:02-basics#resetting-safely" at="Milk Road owl statue"}
@@ -64,7 +65,7 @@ Done when: the notebook shows the Final Day's lottery won.
 
 :::step{#36-bank-with-the-takkuri-reset kind=prep priority=required est=4m learn="hb:04-the-three-day-cycle#before-every-reset" at="Final Night, before the reset"}
 ### Before the reset: bank and check for stolen items
-1. Deposit every rupee at the **bank** in South Clock Town, including the Secret Shrine's silver rupees and the lottery prizes.
+1. Deposit every rupee at the **bank** in South Clock Town, the lottery prize included.
 2. Open your items and gear: if the Takkuri took anything, buy it back at the **Curiosity Shop** (from 22:00) now.
 3. Save at the **South Clock Town owl statue**, then play the **Song of Time**.
 

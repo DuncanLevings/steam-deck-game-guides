@@ -180,8 +180,8 @@ Done when: the Great Fairy's Sword is in your items.
 ::::step{#26-inverted-stone-tower-before-the-reset kind=prep priority=required est=8m at="Before the Song of Time" learn="hb:04-the-three-day-cycle#before-every-reset,hb:13-bank-and-rupees#the-bank-and-its-rewards,hb:13-bank-and-rupees#stolen-items-and-buying-them-back"}
 ### Before the reset: bank and save
 1. **Song of Soaring** to **South Clock Town**.
-2. Deposit your rupees at the **bank** behind the Clock Tower.
-3. If a Takkuri stole anything this cycle, buy it back at the **Curiosity Shop** (from 22:00) first.
+2. If a Takkuri stole anything this cycle, buy it back at the **Curiosity Shop** in West Clock Town (from 22:00).
+3. Deposit the rest of your rupees at the **bank** behind the Clock Tower.
 4. Play the **Song of Time**.
 5. On the Dawn of the First Day, save at the **South Clock Town** owl statue.
 

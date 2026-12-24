@@ -22,6 +22,23 @@ Each temple has, in chests:
 
 Outside the temples, **Tingle** sells maps of each region (5 rupees for Clock Town; 20 for the region he's in, 40 for its neighbour). Find him floating under a balloon and pop it with an arrow or Deku bubble to get him down. His six maps are kept across resets.
 
+## Switches and puzzles
+
+Temples and the smaller dungeons reuse a few kinds of switch. When a door or chest won't open, look for one of these:
+
+| Switch | How to work it |
+|---|---|
+| **Floor switch** | Stand on it. Some stay down only while something is on them, so leave a block or a statue there. Heavy ones need Goron Link or a Goron Ground Pound |
+| **Eye switch** | Shoot it with an arrow. A **frozen** one needs a Fire Arrow |
+| **Crystal switch** | Hit it with a sword, spin attack, arrow or Zora fins. Some only hold for a short time, so move at once |
+| **Sun block** and **sun face** | Shine light on it: reflect a sunbeam with the :spoiler[Mirror Shield], or later shoot it with a :spoiler[Light Arrow]. A block vanishes; a face usually makes a chest or ladder appear |
+| **Pushable block** | Push or pull it onto a switch or under a ledge |
+| **Torches and webs** | Carry fire with a Deku Stick, or use a Fire Arrow |
+
+:spoiler[Later on, statues from the Elegy of Emptiness hold floor switches down while you walk away.]
+
+The **Lens of Truth** shows hidden platforms and openings when a room seems to have no way on. Each temple's steps say which switch to use and in what order.
+
 ## Temple progress and the reset
 
 The Song of Time resets **everything inside a temple**: puzzles you solved, switches, blocks, keys, opened chests (except the map and compass), enemies and **Stray Fairies**. The region outside also goes back to its cursed state (the poisoned swamp, the endless winter, the murky ocean, the haunted canyon), even if you beat the boss.
@@ -42,9 +59,9 @@ Once you've beaten a temple's boss, **the temple's entrance offers a warp straig
 
 ## Saving inside a temple
 
-Temples have **quill statues** (feather-shaped save statues) at points inside, and each temple's region has an owl statue near its entrance.
+Each temple has a **quill statue** (a feather-shaped save statue) in its **entrance room**, where the boss warp also appears, and each temple's region has an owl statue near its entrance.
 
-- **Save at the last statue before the boss door.** A loaded save puts you back at that statue at the same moment, with the temple's progress intact.
+- **Save at the entrance's quill statue before the boss.** Go back to it once you have the boss key. A loaded save puts you back there at the same moment, with the temple's progress intact.
 - **Game Over** inside a temple sends you to its **entrance** with progress intact, but the route resets to your save instead, so the retry starts where you saved.
 - **Keep an eye on the clock.** A temple plus its fairies takes a big share of a cycle. Slow time with the Inverted Song first, and check the clock before the boss; if the Final Night is close, beating the boss and delivering the fairies must still fit before dawn.
 

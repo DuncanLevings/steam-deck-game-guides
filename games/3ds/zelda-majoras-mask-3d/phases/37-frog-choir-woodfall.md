@@ -3,7 +3,7 @@ id: 37-frog-choir-woodfall
 title: "Eighteenth cycle: frog choir, town and Woodfall"
 spoilerTitle: "Eighteenth cycle, part 1"
 summary: "Gather the frog choir in one cycle: the Laundry Pool frog, the Woodfall Temple frog and the Southern Swamp frog."
-est: 50m
+est: 55m
 ---
 
 Start gathering the frog choir: the Laundry Pool frog, the Woodfall Temple frog and the Southern Swamp frog. All four frogs and the spring choir must happen in this one cycle, so keep moving.

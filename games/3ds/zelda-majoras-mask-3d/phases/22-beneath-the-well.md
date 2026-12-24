@@ -14,7 +14,7 @@ Collect the handful of gifts the Gibdos under Ikana's well ask for, then trade y
 ### Gather a bean, a nut, a bomb, a fish and milk
 The Gibdos on the way to the shield each want one thing. Bring these four from outside; the fifth, a **Big Poe**, you catch inside. Keep **three empty bottles** (fish, milk, Big Poe), and a fourth if you want the optional bug.
 
-1. **Bombs and a Deku Nut:** in **West Clock Town**, buy **10 bombs** at the **Bomb Shop** (30 rupees) and **10 Deku Nuts** at the **Trading Post** (30 rupees) if you carry none. Ammunition was taken at the last reset.
+1. **Bomb and Deku Nut:** you bought bombs at the start of this cycle (if you've used them all, buy **10** more at the **Bomb Shop** in West Clock Town, 30 rupees). Buy **10 Deku Nuts** at the **Trading Post** in West Clock Town (30 rupees).
 2. **Fish:** in western **Termina Field**, find the small pond. Dive in as **Zora Link** and swing an empty bottle at a fish to catch it.
 3. **Milk:** on the road from Termina Field to the swamp, a hollow log sits in the grass. Set a **bomb** in the middle of it, drop through the hole, and play **Epona's Song** to the **cows**: each gives free milk in a bottle.
 4. **Magic Bean:** **Song of Soaring** to **Southern Swamp**. As **Deku Link**, talk to the **Business Scrub** beside the Tourist Center and buy one bean (**10 rupees**).
@@ -62,8 +62,8 @@ Done when: the Mirror Shield is equipped and you're out in the castle grounds.
 ::::step{#22-beneath-the-well-before-the-reset kind=prep priority=required est=8m at="Day 2 or the Final Day" learn="hb:04-the-three-day-cycle#before-every-reset,hb:13-bank-and-rupees#the-bank-and-its-rewards,hb:13-bank-and-rupees#stolen-items-and-buying-them-back"}
 ### Before the reset: bank and save
 1. **Song of Soaring** to **South Clock Town**.
-2. Deposit your rupees at the **bank** behind the Clock Tower.
-3. If a Takkuri stole anything this cycle, buy it back at the **Curiosity Shop** (from 22:00) first.
+2. If a Takkuri stole anything this cycle, buy it back at the **Curiosity Shop** in West Clock Town (from 22:00).
+3. Deposit the rest of your rupees at the **bank** behind the Clock Tower.
 4. Play the **Song of Time**.
 5. On the Dawn of the First Day, save at the **South Clock Town** owl statue.
 

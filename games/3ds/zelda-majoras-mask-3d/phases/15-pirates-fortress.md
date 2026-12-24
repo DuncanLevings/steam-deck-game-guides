@@ -3,7 +3,7 @@ id: 15-pirates-fortress
 title: "Eighth cycle: Pirates' Fortress and the Hookshot"
 spoilerTitle: "Eighth cycle, part 1"
 summary: "Sneak through the Pirates' Fortress for the Hookshot, four Zora Eggs, the Stone Mask, a Heart Piece and a pictograph of a pirate."
-est: 1h25m
+est: 1h15m
 ---
 
 Get into the pirates' base through its flooded sewer, take the Hookshot and rescue the four Zora Eggs kept there. All seven eggs must reach the lab in this one cycle: the other three come in the next phase.
@@ -13,7 +13,7 @@ Get into the pirates' base through its flooded sewer, take the Hookshot and resc
 :::step{#15-pirates-fortress-supplies kind=prep priority=required est=6m learn="hb:08-items-and-equipment#bottles-and-what-goes-in-them,hb:04-the-three-day-cycle#slowing-and-skipping-time" at="Dawn of the First Day"}
 ### Slow time and buy a Red Potion
 1. Play the **Inverted Song of Time**.
-2. In **West Clock Town**, withdraw about **100 rupees**. At the **Trading Post**, buy a **Red Potion** (30 rupees) into a bottle and **30 arrows** (30).
+2. Withdraw about **100 rupees** at the **bank** behind the Clock Tower in South Clock Town. At the **Trading Post** in West Clock Town, buy a **Red Potion** (30 rupees) into a bottle and **30 arrows** (30).
 3. Keep every other bottle empty: each Zora Egg needs one. The potion is a gift for someone inside, so its bottle is free again before the eggs.
 
 Done when: you have a Red Potion, arrows and your other bottles empty.
@@ -71,7 +71,7 @@ Done when: you hold the Stone Mask.
 Done when: you have the Hookshot.
 :::
 
-::::step{#15-pirates-fortress-eggs kind=story priority=required est=24m requires="15-pirates-fortress-hookshot" learn="hb:08-items-and-equipment#bottles-and-what-goes-in-them,hb:05-combat-and-enemies#dangerous-enemies" at="The four tank rooms"}
+::::step{#15-pirates-fortress-eggs kind=story priority=required est=24m missable="Eggs in bottles and in the lab tank are lost when this cycle ends: all seven must reach the lab before you play the Song of Time" requires="15-pirates-fortress-hookshot" learn="hb:08-items-and-equipment#bottles-and-what-goes-in-them,hb:05-combat-and-enemies#dangerous-enemies" at="The four tank rooms"}
 ### Rescue the four Zora Eggs
 Each egg sits at the bottom of a fish tank and goes into an empty bottle. Three of the tanks are behind a pirate guard you must beat (see threats). Keep the Stone Mask on between rooms.
 

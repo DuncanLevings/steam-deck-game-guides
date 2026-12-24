@@ -40,7 +40,7 @@ Done when: you have the Keaton quiz Piece of Heart.
 
 ::area[Sakon's Hideout, Ikana Canyon]{ends="Kafei recovers his mask"}
 
-:::::step{#29-anju-and-kafei-final-day-sakon kind=story priority=optional est=15m at="Final Day, by 18:00" missable="Final Day dusk only: arrive by 18:00 and don't let the thief see you. If the mask falls through, the reunion still happens but there's no second try this cycle." learn="hb:16-anju-and-kafei#the-schedule,hb:07-masks#masks-by-use"}
+:::::step{#29-anju-and-kafei-final-day-sakon kind=story priority=optional est=15m at="Final Day, by 18:00" missable="Final Day only: be hidden beside Kafei by 18:00, and don't let the thief see you." affects="29-anju-and-kafei-final-day-reunion" ifSkipped="Kafei never gets his mask back. Walkthroughs treat the raid as part of the chain that ends in the reunion, so skipping it puts the Couple's Mask at risk this cycle." learn="hb:16-anju-and-kafei#the-schedule,hb:07-masks#masks-by-use"}
 ### Raid Sakon's Hideout with Kafei
 **Prep:** the **Stone Mask** (so the thief doesn't notice you), full hearts. Save at the **Ikana Canyon** owl statue before you go down.
 
@@ -71,6 +71,8 @@ With the patch, the slowed clock speeds back up while Kafei is on screen, so don
 ::::
 
 Kafei recovers the **Sun's Mask** and runs back to town. The night has moved on when the scene ends.
+
+If the thief spots you, or the mask drops through the hole at the end of the belt, use Azahar's **Restart**, load the Ikana Canyon owl save and try again.
 
 Done when: the notebook shows the Sun's Mask recovered.
 :::::

@@ -3,39 +3,10 @@ id: 10-snowhead-temple
 title: "Sixth cycle: Snowhead Temple"
 spoilerTitle: "Sixth cycle: the second temple"
 summary: "Snowhead Temple with all 15 Stray Fairies for the Fire Arrows and Goht's Remains."
-est: 1h40m
+est: 90m
 ---
 
 Clear Snowhead Temple in one go with all 15 Stray Fairies, then beat its boss. Spring comes to the mountain afterwards, and the next phase uses it before this cycle ends.
-
-::area[Clock Town]{ends="you soar to Snowhead"}
-
-:::step{#10-snowhead-temple-supplies kind=prep priority=required est=8m learn="hb:04-the-three-day-cycle#slowing-and-skipping-time,hb:13-bank-and-rupees#the-bank-and-its-rewards" at="Dawn of the First Day"}
-### Slow time and buy arrows, bombs and a potion
-A new cycle starts with no arrows or bombs, and this temple needs both.
-
-1. Play the **Inverted Song of Time** to slow the clock.
-2. Withdraw about **150 rupees** from the **bank** behind the Clock Tower in South Clock Town.
-3. **Trading Post:** buy **30 arrows** (30 rupees) and a **Red Potion** (30). Put the potion in an empty bottle.
-4. **Bomb Shop:** buy **10 bombs** (30).
-5. Keep at least one bottle empty: fairies from pots in the temple are worth catching.
-
-Done when: you hold arrows, bombs and a Red Potion, and time is slowed.
-:::
-
-::area[Snowhead]{ends="you enter the temple"}
-
-:::step{#10-snowhead-temple-biggoron kind=story priority=required est=6m learn="hb:06-transformation-masks#goron-link,hb:08-items-and-equipment#hookshot-lens-and-the-pictograph-box" at="Snowhead owl to the temple door"}
-### Put the giant Goron to sleep and climb to the temple
-He blocks the path again every cycle; the Goron Lullaby clears him each time.
-
-1. Play the **Song of Soaring** and pick **Snowhead**. Save at the owl statue.
-2. Put on the **Goron Mask** and walk up towards the temple. When the wind starts pushing you back, use the **Lens of Truth**: a huge **Goron** is sleep-talking in the blizzard ahead.
-3. Play the **Goron Lullaby** to him. He falls asleep and the wind stops.
-4. Roll up the ramp, then follow the winding trail round the west side of the spire to the temple door.
-
-Done when: you're inside Snowhead Temple.
-:::
 
 ::area[Snowhead Temple]{ends="you take the blue warp after the boss"}
 
@@ -140,7 +111,7 @@ Done when: you hold fourteen Snowhead fairies.
 3. Go through the door it unlocks and open the big chest: the **Boss Key**.
 
 :::plan
-- Corner, wait for the spin, arrow. Fire Arrows hit harder if your magic is full. Follow the red dot on the Compass map when the copies appear.
+- Corner, wait for the spin, arrow. Fire Arrows work too, but cost magic. Follow the red dot on the Compass map when the copies appear.
 :::
 
 Done when: you hold the Boss Key.

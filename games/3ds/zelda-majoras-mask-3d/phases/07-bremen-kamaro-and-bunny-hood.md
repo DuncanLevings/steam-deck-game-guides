@@ -29,7 +29,7 @@ Done when: you have the Peahat grotto's Piece of Heart.
 
 ::::step{#07-bremen-kamaro-and-bunny-hood-dodongo-grotto kind=collect priority=recommended est=6m collects="hp-tf-dodongo-grotto" at="First Day, afternoon"}
 ### Beat the two Dodongos for a Heart Piece
-1. Go back through town and leave by the **north** gate. Run down the slope and look left: a hole in the ground beside a big mushroom-shaped rock.
+1. Go back through town. On the way, refill your bombs at the **Bomb Shop** in West Clock Town (10 for 30, withdrawn from the bank if needed): this fight and the west Gossip Stone grotto use about 15. Leave by the **north** gate. Run down the slope and look left: a hole in the ground beside a big mushroom-shaped rock.
 2. Drop in. Two **Dodongos** (big lizards) wait below. Beat both (see threats) and a chest appears: **Piece of Heart**.
 
 :::threats

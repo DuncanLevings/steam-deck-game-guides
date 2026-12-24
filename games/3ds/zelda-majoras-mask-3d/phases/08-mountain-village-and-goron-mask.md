@@ -77,7 +77,7 @@ Done when: you've learned the Goron Lullaby.
 
 :::step{#08-mountain-village-and-goron-mask-don-gero kind=collect priority=optional est=12m collects="mask-don-gero,nb-goron-grief" learn="hb:07-masks#masks-tied-to-times-and-places" missable="Only while the mountain is frozen, so before the Snowhead boss falls in a cycle. Any later frozen cycle works again." ifSkipped="No Don Gero's Mask, so no frog choir Heart Piece later; get it in any later cycle before clearing Snowhead Temple." at="After the lullaby"}
 ### Feed the hungry Goron for Don Gero's Mask
-1. With the child asleep, the shrine's torches are lit. As a Hylian, light a **Deku Stick** and touch it to every unlit torch round the shrine: the big chandelier of jars starts spinning.
+1. With the child asleep, light the shrine's torches: as a Hylian, light a **Deku Stick** at a burning torch and touch it to every unlit one round the shrine. The big chandelier of jars starts spinning.
 2. As a Goron, go to the room where the child sleeps, curl up (**A**), roll out and off the ramp into the chandelier to smash a jar. Repeat until a jar drops the **Rock Sirloin** (a big lump of meat).
 3. Pick it up and carry it, as a Goron, back to **Mountain Village**. A hungry Goron sits freezing on the **western** ledge above the village. Stand below him and throw it up.
 4. He gives you **Don Gero's Mask**, which lets you talk to frogs.

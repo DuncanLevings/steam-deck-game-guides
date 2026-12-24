@@ -11,11 +11,12 @@ Raise Woodfall Temple and clear it in one go, picking up all 15 Stray Fairies on
 :::step{#04-woodfall-temple-prep kind=prep priority=required est=5m collects="item-deku-stick" learn="hb:18-dungeons#temple-progress-and-the-reset,hb:11-stray-fairies-and-great-fairies#delivering-before-the-reset" at="First Day, 06:00"}
 ### Get ready for the temple
 1. Play the **Inverted Song of Time**.
-2. Withdraw about **60 rupees**. In **West Clock Town**, buy **3 Deku Sticks** at the **Trading Post** (10 each): the temple needs a burning stick early on, and its Deku Babas drop more.
+2. Withdraw about **90 rupees**. In **West Clock Town**, buy **3 Deku Sticks** at the **Trading Post** (10 each): the temple needs a burning stick early on, and its Deku Babas drop more.
 3. Fill your bottle: a **Red Potion** (Trading Post, 30) is the simplest. A fairy caught in a bottle is even better, since it revives you automatically.
-4. Put the **Deku Mask** and the **Great Fairy's Mask** on buttons. You'll switch between them and a Hylian all temple long.
+4. At the **Bomb Shop**, buy **10 Bombs** (30): your bombs went at the reset, and two of the temple's fights go easier with them.
+5. Put the **Deku Mask** and the **Great Fairy's Mask** on buttons. You'll switch between them and a Hylian all temple long.
 
-Done when: the clock is slowed and you have sticks and a full bottle.
+Done when: the clock is slowed and you have sticks, bombs and a full bottle.
 :::
 
 ::area[Woodfall]{ends="you enter the temple"}
@@ -70,7 +71,7 @@ Done when: you have six Stray Fairies, the compass, and you're back in the bridg
 
 :::threats
 - It leaps around the room and swings its sword; after being hit it usually breathes fire straight ahead.
-- At about a quarter heart a hit it's slow to hurt you, but the fire keeps burning you if you stand in it.
+- The flame keeps burning you for as long as you stand in it.
 :::
 
 :::plan
@@ -161,8 +162,8 @@ Done when: you're stocked up, saved, and ready to open the boss door.
 ::::plan
 :::variant{when="!mod:project-restoration"}
 1. Sidestep his charges (target him with **L** and hop sideways). Stay a few steps away so he can't kick.
-2. When he dances and shows the weak spot on his head, dive into a **Deku Flower**, launch above him and drop a **Deku Nut** on his head. He's stunned.
-3. Take the mask off and land several **jump attacks** (**L** + **A**) on the weak spot.
+2. As a Deku Scrub, dive into a **Deku Flower** (he loses track of you underground), launch, glide over him and drop a **Deku Nut** on him. He topples over, stunned. A bomb that bursts at head height does the same.
+3. Take the mask off, target the **eye on top of his head** and land several **jump attacks** (**L** + **A**) on it.
 4. Repeat three or four times. The plants around the edge give back arrows and nuts.
 5. If moths swarm you, swing them off or bubble them before relaunching.
 :::

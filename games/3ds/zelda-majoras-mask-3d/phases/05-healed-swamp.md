@@ -40,7 +40,7 @@ Done when: you have the platform's Piece of Heart.
 
 ::::step{#05-healed-swamp-mask-of-scents kind=collect priority=optional est=12m collects="mask-scents,nb-deku-princess" learn="hb:07-masks#masks-by-use" missable="Only in the cycle you beat the Woodfall boss, with the princess returned that cycle. A later cycle needs the boss again first." ifSkipped="No Mask of Scents. It's only needed for one fish in the Swamp Fishing Hole; redo the boss through its warp in any later cycle to get it." at="Daytime, palace and shrine"}
 ### Return the princess and win the Butler's race
-1. Get to the **Deku Palace**: with the water clean you can swim there as a Hylian from the tourist centre (head north-west across the swamp), or ride Koume's boat if she's at the tourist centre.
+1. Get to the **Deku Palace**: with the water clean you can swim there as a Hylian from the tourist centre (head north-west across the swamp).
 2. Go into the **Royal Chamber**, stand by the king and empty the bottle: the princess sorts out the misunderstanding with her father.
 3. Outside, hop the lily pads **west** of the palace to a cave: the **Deku Shrine**. Talk to the **Deku Butler**: he races off and you must keep up. Fall too far behind and you start again.
 4. Run it as a Hylian (you jump further); switch to a Deku Scrub only to hop across water. The **Bunny Hood**, once you have it, makes this easier.
@@ -62,12 +62,12 @@ Done when: you have the Mask of Scents.
 
 ::area[Southern Swamp]{ends="you leave the swamp"}
 
-::::step{#05-healed-swamp-koume-cruise kind=collect priority=optional est=10m collects="bottle-koume-cruise,nb-koume-cruise" learn="hb:14-minigames-and-prizes#other-prize-games" missable="Only in the cycle you beat the Woodfall boss, 06:00 to 18:00." ifSkipped="One bottle fewer for now. Bottles carry fairies and potions for every later boss; redo it after beating the boss again in a later cycle." at="Daytime, tourist centre"}
+::::step{#05-healed-swamp-koume-cruise kind=collect priority=optional est=18m collects="bottle-koume-cruise,nb-koume-cruise" learn="hb:14-minigames-and-prizes#other-prize-games" missable="Only in the cycle you beat the Woodfall boss, 06:00 to 18:00." ifSkipped="One bottle fewer for now. Bottles carry fairies and potions for every later boss; redo it after beating the boss again in a later cycle." at="Daytime, tourist centre"}
 ### Win Koume's target cruise for a bottle
-1. Enter the **Swamp Tourist Center** before **18:00** and talk to **Koume**: she offers a target game from the boat.
-   - If she isn't there, she's hurt in the **Woods of Mystery** again this cycle. Save her as in [phase 3](step:03-southern-swamp-and-deku-palace-koume): Kotake's potion goes into the bottle you just emptied at the palace.
-2. She flies round the swamp on her broom with a target. Hit the **target 20 times** with arrows, and don't hit **Koume herself 10 times**, before the ride ends.
-3. Win and she gives you an **Empty Bottle**. Lose and you can try again for the fee.
+1. The reset undid your rescue, so **Koume** is hurt in the **Woods of Mystery** again this cycle. Save her first as in [phase 3](step:03-southern-swamp-and-deku-palace-koume); Kotake's potion needs an empty bottle (if the princess is still in yours, take her to the king first).
+2. Enter the **Swamp Tourist Center** before **18:00** and talk to Koume: she offers a target game from the boat.
+3. She flies round the swamp on her broom with a target. Hit the **target 20 times** with arrows, and don't hit **Koume herself 10 times**, before the ride ends.
+4. Win and she gives you an **Empty Bottle**. Lose and you can talk to her and try again.
 
 :::plan
 - Shoot when she flies straight across in front of the boat, not while she's swerving.
@@ -79,7 +79,7 @@ Done when: you have your second bottle.
 
 ::area[Road to Southern Swamp]{ends="you play the Song of Time"}
 
-::::step{#05-healed-swamp-swamp-gallery kind=grind priority=optional est=15m collects="upg-quiver-50,hp-swamp-gallery,nb-swamp-gallery" learn="hb:14-minigames-and-prizes#shooting-galleries" grants="A quiver upgrade, a Piece of Heart and its notebook event" ifSkipped="You keep the smaller quiver until the town gallery in phase 6; the gallery is open in every cycle, 06:00 to 22:00, for a later try." at="Any time 06:00 to 22:00"}
+::::step{#05-healed-swamp-swamp-gallery kind=grind priority=optional est=15m collects="upg-quiver-40,hp-swamp-gallery,nb-swamp-gallery" learn="hb:14-minigames-and-prizes#shooting-galleries" grants="A quiver upgrade, a Piece of Heart and its notebook event" ifSkipped="You keep the smaller quiver until the town gallery in phase 6; the gallery is open in every cycle, 06:00 to 22:00, for a later try." at="Any time 06:00 to 22:00"}
 ### Optional: Clear the Swamp Shooting Gallery for a quiver and Heart Piece
 1. On the **Road to Southern Swamp**, enter the **Swamp Shooting Gallery** (east side, 06:00 to 22:00). Each game costs **20 rupees**.
 2. Deku Scrubs pop up, birds fly over and Wolfos run across. Hitting **every target** wins a **bigger quiver** (each gallery gives one size up: 30, then 40, then 50). A score of **2,180 or more** (every target plus a time bonus) wins the **Piece of Heart**.

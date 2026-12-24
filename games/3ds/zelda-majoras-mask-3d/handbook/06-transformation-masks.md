@@ -23,7 +23,7 @@ The first mask. You spend the first cycle stuck as a Deku Scrub, and get the mas
 
 ## Goron Link
 
-The second mask, from a Goron hero's ghost in the snowy mountains. Heavy, strong and fireproof.
+The second mask, :spoiler[from a Goron hero's ghost in the snowy mountains]. Heavy, strong and fireproof.
 
 - **Punches** with **B**: a three-hit combo that smashes crates, barrels, big snowballs and boulders.
 - **Guard**: hold **R** to curl up and block from all sides.
@@ -39,7 +39,7 @@ With Project Restoration you can also roll the original way: **hold A** to roll 
 
 ## Zora Link
 
-The third mask, from a dying Zora guitarist on the Great Bay Coast. Built for water.
+The third mask, :spoiler[from a dying Zora guitarist on the Great Bay Coast]. Built for water.
 
 - **Fin attacks** with **B**: quick combos. Hold **B** and let go to **throw both fins** like boomerangs at a distant target.
 - **Guard**: hold **R** to block with the fins.
@@ -52,7 +52,7 @@ The third mask, from a dying Zora guitarist on the Great Bay Coast. Built for wa
 :::
 
 :::variant{when="mod:project-restoration"}
-**Swimming.** With Project Restoration the **fast swim is the default and costs no magic**. **D-pad Up / Down** or **ZL** switches between fast and slow, **holding ZR** swims slowly, and **R** forces the fast swim. You can swim anywhere at full speed without watching the meter; the barrier still costs magic.
+**Swimming.** With Project Restoration the **fast swim is the default and costs no magic**. **D-pad Up / Down** or **ZL** switches between fast and slow, **holding ZR** swims slowly, and **R** forces the fast swim. You can swim anywhere at full speed without watching the meter. The barrier still costs magic when it's up. The patch's notes don't say how the barrier behaves while you're swimming (in the normal game it is A + R), so check for the sparks around Zora Link and watch the meter. To be confirmed while playing.
 :::
 
 ## Switching forms quickly

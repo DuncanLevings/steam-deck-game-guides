@@ -3,10 +3,29 @@ id: 21-ikana-graveyard-and-canyon
 title: "Eleventh cycle: Ikana Graveyard and Canyon"
 spoilerTitle: "Eleventh cycle, part 1"
 summary: "Captain Keeta's hat, the canyon's owl statue and map, the Song of Storms on Night 1, then the river and the Gibdo Mask on Day 2."
-est: 60m
+est: 65m
 ---
 
 Win the Captain's Hat in Ikana Graveyard, open up Ikana Canyon, learn the Song of Storms on the First Night and use it to bring the river back for the Gibdo Mask. The song is only buried on Night 1, so don't let the first night slip past.
+
+::area[Clock Town]{ends="you leave Clock Town"}
+
+::::step{#21-ikana-graveyard-and-canyon-supplies kind=prep priority=required est=6m at="Dawn of the First Day" learn="hb:04-the-three-day-cycle#slowing-and-skipping-time,hb:13-bank-and-rupees#the-bank-and-its-rewards"}
+### Slow time and buy arrows, bombs and a potion
+The reset took your arrows and bombs, and this cycle needs both. The grave you need opens only on Night 1, so slow the clock before anything else.
+
+1. Play the **Inverted Song of Time**.
+2. Withdraw about **200 rupees** from the **bank** behind the Clock Tower in South Clock Town.
+3. **Trading Post** (West Clock Town): buy **50 arrows** (100 rupees) and a **Red Potion** (30). Put the potion in an empty bottle.
+4. **Bomb Shop** (West Clock Town): buy **10 bombs** (30).
+5. Keep the rest: Tingle's map in the canyon costs 20, and the next phase needs about 40 more.
+
+:::variant{when="mod:project-restoration"}
+With the patch the slowed clock runs at a third of normal speed, so this cycle has even more slack.
+:::
+
+Done when: you hold arrows, bombs and a Red Potion, and time is slowed.
+::::
 
 ::area[Ikana Graveyard by day]{ends="you leave the graveyard on Day 1"}
 
@@ -29,6 +48,7 @@ Win the Captain's Hat in Ikana Graveyard, open up Ikana Canyon, learn the Song o
 2. When a fire wall blocks you, kill both Stalchildren (a spin attack is quickest), wait for the flames to die, then run on and shoot it again.
 3. Once a hit lands up close, it stands and fights. Strike its legs, then roll or side-hop away before it swings back. When it leaps, run from the shadow.
 4. Repeat until it gives up.
+- If you go down with no fairy, use Azahar's **Restart** and load the graveyard quill statue save.
 :::variant{when="mod:project-restoration"}
 With the patch it runs at its original, faster speed. Shoot early and often: an arrow every time you have a clear line keeps it within reach. Use the **Bunny Hood** to keep up between arrows.
 :::
@@ -49,6 +69,8 @@ Done when: you own the Captain's Hat.
 4. At the broken bridge over the river, shoot both **Octoroks** in the water with **Ice Arrows**. Jump across the frozen Octoroks to the far bank.
 5. Hookshot the tree above you, then the next tree, and the next. Beside the third tree stands an **owl statue**: activate it and save.
 6. Climb the hill beyond. **Tingle** floats overhead on a balloon: pop it with an arrow and buy the **Map of Stone Tower** (20 rupees).
+
+If the clock passes 18:00 while you're in the canyon, finish here first: the grave stays open through Night 1.
 
 Done when: the Ikana Canyon owl statue is active and you have the Stone Tower map.
 :::

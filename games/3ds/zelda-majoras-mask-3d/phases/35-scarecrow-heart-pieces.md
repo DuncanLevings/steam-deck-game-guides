@@ -90,7 +90,7 @@ Done when: the notebook shows Day 2's lottery won.
 Done when: you have the toilet hand's Piece of Heart.
 :::
 
-::area[Termina Field, Snowhead and Ikana, Night 2]{ends="you leave the Secret Shrine"}
+::area[Termina Field, Snowhead and Ikana, Night 2 into the Final Day]{ends="you leave the Secret Shrine"}
 
 :::step{#35-scarecrow-heart-pieces-beehive-grotto kind=collect priority=optional est=6m collects="hp-tf-beehive-grotto" at="Termina Field, west boulder"}
 ### Shoot down the beehives in the west grotto
@@ -133,14 +133,14 @@ Fast Zora swimming makes the river swim quick and costs no magic.
 :::
 
 :::threats
-- Dinofols: two lizard warriors that breathe fire and swing hard.
+- Dinolfos: two lizard warriors that breathe fire and swing hard.
 - Wizrobe: teleports between spots and fires magic at you; it splits into decoys.
 - Wart: a big eye shielded by a ring of bubbles; once the bubbles are gone it charges round the room.
 - Garo Master: fast sword combos, and it explodes when it dies.
 :::
 
 :::plan
-- Dinofols: shield their swings and strike back after each combo; the Great Fairy's Sword takes them down in very few hits.
+- Dinolfos: shield their swings and strike back after each combo; the Great Fairy's Sword takes them down in very few hits.
 - Wizrobe: watch where it reappears and hit it with an arrow before it fires.
 - Wart: shoot or Hookshot the bubbles off from a distance, then hit the eye while it's exposed and dodge its charges.
 - Garo Master: keep the shield up, side-step its combo and counter right after; back off when it falls so the blast misses you.

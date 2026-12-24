@@ -2,7 +2,7 @@
 id: 11-spring-on-the-mountain
 title: "Sixth cycle: spring on the mountain"
 spoilerTitle: "Sixth cycle: after the temple"
-summary: "Spring this cycle only: the spin attack upgrade, the Powder Keg licence, the Goron Race bottle and the Snowhead map. Before the reset: deliver the fairies and bank."
+summary: "Spring this cycle only: the spin attack upgrade, the Powder Keg licence, the Goron Race bottle. Before the reset: deliver the fairies and bank."
 est: 50m
 ---
 
@@ -40,7 +40,7 @@ Done when: the boulder is gone and you've been given the free keg.
 ### Optional: win the Goron Race for the third bottle
 Entry is free, and the race only runs while it's spring.
 
-1. Go through the blasted entrance into the **Goron Racetrack** and talk to the Goron Elder's son **as a Goron**. Agree to race.
+1. Go through the blasted entrance into the **Goron Racetrack** and talk to the Goron at the starting line **as a Goron**. Agree to race.
 2. Roll at full speed (spikes out) the whole way. Smash the **green jars** on the track to refill magic; without magic the spikes stop.
 3. Ram rival Gorons out of your way, but steer round the trees and rocks: a hit stops your roll and costs time.
 4. Cut the inside of corners. If you fall far behind, the game offers a restart.
@@ -63,5 +63,5 @@ Rupees in your wallet and the Gold Dust are lost when time resets; the bank keep
 After the Song of Time, the game offers to save. Saying yes is optional; the next phase starts from the owl statue either way.
 :::
 
-Done when: your wallet is empty into the bank and you're at the Dawn of the First Day.
+Done when: every rupee is in the bank and you're at the Dawn of the First Day.
 ::::

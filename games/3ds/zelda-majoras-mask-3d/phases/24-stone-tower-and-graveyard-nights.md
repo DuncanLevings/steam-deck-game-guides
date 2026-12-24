@@ -3,14 +3,14 @@ id: 24-stone-tower-and-graveyard-nights
 title: "Twelfth cycle: Stone Tower climb and the graveyard nights"
 spoilerTitle: "Twelfth cycle, part 2"
 summary: "Climb Stone Tower to its owl statue, beat the Poe sisters in the Spirit House, then the Night 2 and Final Night graves for three Heart Pieces. Before the reset: bank."
-est: 60m
+est: 65m
 ---
 
 Climb Stone Tower with the Elegy of Emptiness and activate its owl, so next cycle starts at the temple door. Then collect three Heart Pieces: the Spirit House by day, and the two graves you didn't open last cycle, one on each remaining night.
 
 ::area[Stone Tower]{ends="you activate the Stone Tower owl"}
 
-::::step{#24-stone-tower-and-graveyard-nights-climb kind=story priority=required est=15m at="Day 1, after the castle" collects="owl-stone-tower" learn="hb:09-songs-and-the-ocarina#every-song-and-what-it-does,hb:06-transformation-masks#switching-forms-quickly,hb:09-songs-and-the-ocarina#owl-statues-and-soaring"}
+::::step{#24-stone-tower-and-graveyard-nights-climb kind=story priority=required est=15m at="Straight after the castle" collects="owl-stone-tower" learn="hb:09-songs-and-the-ocarina#every-song-and-what-it-does,hb:06-transformation-masks#switching-forms-quickly,hb:09-songs-and-the-ocarina#owl-statues-and-soaring"}
 ### Climb Stone Tower with Elegy statues
 The **Elegy of Emptiness** leaves a statue of whichever form you're in: Hylian, Deku, Goron or Zora, one of each. Playing it again in the same form moves that statue to where you stand. Floor switches here stay down while a statue stands on them, and each one moves a stone block into place.
 
@@ -66,7 +66,7 @@ Done when: you have the Spirit House Piece of Heart, or you've decided to skip i
 
 :::::step{#24-stone-tower-and-graveyard-nights-night-2 kind=collect priority=optional est=12m at="Night 2, after 18:00" collects="hp-graveyard-night-2,nb-graveyard-nights" missable="Night 2 only: on other nights the Stalchildren open a different grave. If you miss it, come back on Night 2 of a later cycle." ifSkipped="One Heart Piece fewer, and the graveyard notebook event stays incomplete. Do it on Night 2 of any later cycle." learn="hb:08-items-and-equipment#hookshot-lens-and-the-pictograph-box,hb:05-combat-and-enemies#dangerous-enemies,hb:04-the-three-day-cycle#slowing-and-skipping-time"}
 ### Night 2: the Iron Knuckle's Heart Piece
-**Prep:** the Captain's Hat, the Lens of Truth, at least 5 **bombs**, full magic, a bottled heal. Play the **Song of Double Time** to **18:00 on Night 2**.
+**Prep:** the Captain's Hat, the Lens of Truth, at least 5 **bombs**, full magic, a bottled heal. Play the **Song of Double Time** to **18:00 on Night 2** if it's still Day 2.
 
 1. Go to **Ikana Graveyard** (ride from Termina Field, or Soar to the canyon and walk back down). Wear the **Captain's Hat**, find the three Stalchildren circling a grave, and order them to **open** it. Drop in.
 2. Jump to the ledge with the rupees. Use the **Lens of Truth**: part of the wall here is fake, with a door behind it. Walk through to the door.
@@ -91,7 +91,7 @@ Done when: you have the Night 2 Piece of Heart.
 
 :::::step{#24-stone-tower-and-graveyard-nights-final-night kind=collect priority=optional est=15m at="Final Night, after 18:00" collects="hp-graveyard-night-3,nb-graveyard-nights" missable="Final Night only. If you miss it, come back on the Final Night of a later cycle." ifSkipped="One Heart Piece fewer, and the graveyard notebook event stays incomplete. Do it on the Final Night of any later cycle." learn="hb:05-combat-and-enemies#dangerous-enemies,hb:08-items-and-equipment#bottles-and-what-goes-in-them,hb:04-the-three-day-cycle#slowing-and-skipping-time"}
 ### Final Night: guide the gravekeeper to the Big Poe
-**Prep:** the Captain's Hat, Fire Arrows, an **empty bottle**, full magic. Make sure the **Inverted Song of Time** is playing (the gravekeeper is slow). Play the **Song of Double Time** to **18:00 on the Final Night**.
+**Prep:** the Captain's Hat, Fire Arrows, an **empty bottle**, full magic. Make sure the **Inverted Song of Time** is playing (the gravekeeper is slow). Play the **Song of Double Time** to **18:00 on the Final Night** if it's still earlier.
 
 1. In the graveyard, wear the Captain's Hat and have the Stalchildren **open** tonight's grave. Drop in.
 2. On the lower level you find **Dampé**, the gravekeeper. Talk to him and agree to help.

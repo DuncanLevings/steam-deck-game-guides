@@ -30,7 +30,7 @@ Wallets are permanent. Their contents are not: **your wallet empties at every re
 
 ## The bank and its rewards
 
-The **bank** is in **South Clock Town**, at a window behind the Clock Tower. Talk to the banker to deposit or withdraw.
+The **bank** is in **South Clock Town**, at a window behind the Clock Tower. Talk to the banker to deposit or withdraw. **Withdraw by day**: at night the teller charges a 4-rupee fee.
 
 **The bank balance survives the Song of Time.** It's the only way to carry money from one cycle to the next. Withdraw at the start of a cycle when you need to buy something; deposit everything before you reset.
 
@@ -70,7 +70,7 @@ The **Takkuri** swoops down and **steals** an item: a sword, a shield, a bottle,
 
 What you can do about a theft:
 
-- **Buy it back** at the **Curiosity Shop** in West Clock Town, which opens at **10:00 PM** each night. Typical prices: bottle 20, shield 20, sword 50, the Great Fairy's Sword 100.
+- **Buy it back** at the **Curiosity Shop** in West Clock Town, which opens at **10:00 PM** each night. Typical prices: bottle 20, shield 20, sword 50, the :spoiler[Great Fairy's Sword] 100.
 - **Always buy it back the same cycle, before you reset.** What happens to an item still in the shop after a reset isn't known, so don't risk a permanent item on it.
 - If buying it back isn't possible (no money, no time), **reset and load your statue save** from before the theft. That's why the Takkuri grind starts with a save at the Milk Road owl.
 - Wearing the **Stone Mask** makes the Takkuri ignore you when you just want to pass.

@@ -12,7 +12,7 @@ Bring spring back to the mountain, have the smith sharpen your sword on the Firs
 
 :::::step{#20-gilded-sword-goht kind=boss priority=optional est=15m at="Day 1, straight after the Spider House" missable="Within this cycle: the smith only takes orders on Day 1 and 2 and only after spring arrives, so the boss must fall on Day 1." ifSkipped="No spring this cycle, so no Razor or Gilded Sword and no spring chest. Repeat this phase in any later cycle, starting on Day 1." affects="20-gilded-sword-razor-order,20-gilded-sword-spring-chest,20-gilded-sword-race,20-gilded-sword-reforge,20-gilded-sword-collect" learn="hb:18-dungeons#boss-warps,hb:19-bosses#the-snowhead-boss,hb:06-transformation-masks#goron-link"}
 ### Bring back spring: beat the Snowhead boss again
-It must still be **Day 1** when you finish here: the smith needs your sword before the day is out. Bring at least **150 rupees** (100 for the smith, 20 for a Powder Keg, some spare), from the bank if needed.
+It must still be **Day 1** when you finish here: the smith needs your sword before the day is out. Bring at least **120 rupees** (100 for the smith, 20 for a Powder Keg). If you're short, soar to **South Clock Town** and withdraw from the bank first.
 
 **Prep:** Fire Arrows, a full quiver, a bottled heal. The boss room's green jars refill magic.
 
@@ -66,9 +66,9 @@ Done when: the smith has your sword and 100 rupees.
 Done when: you have the Piece of Heart.
 :::
 
-::::step{#20-gilded-sword-race kind=grind priority=optional est=15m at="Day 1 or Day 2" missable="Within this cycle: the Gold Dust must reach the smith by the end of Day 2, and it's lost at the reset." grants="Gold Dust for the Gilded Sword (your Goron Race bottle is already yours, so the prize goes into an empty bottle)" learn="hb:14-minigames-and-prizes#races,hb:06-transformation-masks#goron-link,hb:08-items-and-equipment#bombs-bombchus-and-powder-kegs"}
+::::step{#20-gilded-sword-race kind=grind priority=optional est=15m at="Day 1 or Day 2" missable="Within this cycle: the Gold Dust must reach the smith by the end of Day 2, and it's lost at the reset." grants="Gold Dust for the Gilded Sword (and the bottle itself, if you skipped the spring race)" learn="hb:14-minigames-and-prizes#races,hb:06-transformation-masks#goron-link,hb:08-items-and-equipment#bombs-bombchus-and-powder-kegs"}
 ### Open the racetrack and win Gold Dust
-You need an **empty bottle**. You're already approved for Powder Kegs, but the boulder in front of the racetrack is back this cycle.
+You need an **empty bottle**. If you skipped the race in the spring cycle, this win gives you the bottle itself. You're already approved for Powder Kegs, but the boulder in front of the racetrack is back this cycle.
 
 1. Go to **Goron Village**. In the north wall, enter the **Powder Keg shop** cave (open in spring) and, as **Goron Link**, buy a **Powder Keg** from the big Goron: **20 rupees**.
 2. Go back to the **Road to Goron Village** (Twin Islands). Head to the **west side** and up the wooden steps and ramps towards the **Goron Racetrack** sign. Carry the keg up each ramp as a Goron.
@@ -110,7 +110,7 @@ Done when: the Gilded Sword is equipped.
 ### Before the reset: bank and save
 1. **Song of Soaring** to **South Clock Town**.
 2. Deposit your rupees at the **bank** behind the Clock Tower.
-3. If a Takkuri stole anything this cycle, buy it back at the **Curiosity Shop** (from 22:00) first.
+3. If a Takkuri stole anything this cycle, play the **Song of Double Time** to 22:00 and buy it back at the **Curiosity Shop** in West Clock Town first.
 4. Play the **Song of Time**.
 5. On the Dawn of the First Day, save at the **South Clock Town** owl statue.
 

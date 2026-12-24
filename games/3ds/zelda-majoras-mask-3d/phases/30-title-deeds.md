@@ -3,10 +3,10 @@ id: 30-title-deeds
 title: "Fifteenth cycle: the title deeds"
 spoilerTitle: "Fifteenth cycle, part 1"
 summary: "Trade the Moon's Tear up the deed chain in one cycle for five Heart Pieces, including the telescope scrub's."
-est: 60m
+est: 65m
 ---
 
-Carry the Moon's Tear through five Business Scrub trades on Day 1 for four Heart Pieces, and buy the telescope scrub's piece on the way. Be back in Clock Town by 19:30 on Day 1: the next phase needs Anju before 20:00.
+Carry the Moon's Tear through five Business Scrub trades for four Heart Pieces, and buy the telescope scrub's piece on the way. Partway through, stop at the inn on Day 1 afternoon to set up the lovers' letter for the next phase.
 
 ::area[Clock Town and the Astral Observatory]{ends="you leave Clock Town with the Town Title Deed"}
 
@@ -14,7 +14,7 @@ Carry the Moon's Tear through five Business Scrub trades on Day 1 for four Heart
 ### Take the Moon's Tear and watch the telescope scrub
 You start this phase at the Dawn of the First Day after the last phase's Song of Time.
 
-1. Play the **Inverted Song of Time** right away to slow the clock. Every trade below has to fit into Day 1.
+1. Play the **Inverted Song of Time** right away to slow the clock, then withdraw about **150 rupees** from the **bank** behind the Clock Tower in South Clock Town (the telescope scrub wants 100).
 2. In **East Clock Town**, go to the **Bombers' Hideout** entrance and give the gang's code as Hylian Link (the code is in your notebook). Crawl through the sewer tunnel to the **Astral Observatory** and climb to the top.
 3. Talk to the astronomer and look through the **telescope**. Turn to the **Clock Tower**, zoom in on the moon above it and watch a glowing stone fall outside.
 4. Stay in the telescope (or ask to look again): turn **left of the Clock Tower** and find a **Business Scrub** flying over Termina Field. Follow him until he drops into a **hole in the ground beside a tree** near the observatory. Remember where it is: he only waits there after you've watched him land.
@@ -53,13 +53,27 @@ Done when: you have the Piece of Heart for 100 Rupees.
 Done when: you hold the Swamp Title Deed and the roof piece.
 :::
 
+::area[Stock Pot Inn, Day 1]{ends="Anju asks you to the kitchen"}
+
+:::step{#30-title-deeds-anju kind=story priority=optional est=5m missable="Anju only asks for the midnight meeting on Day 1, between 14:10 and 20:00." affects="31-madame-aromas-bottle-letter,31-madame-aromas-bottle-pendant,31-madame-aromas-bottle-mama-letter,31-madame-aromas-bottle-aroma" ifSkipped="Without the Letter to Kafei there's no Final Day letter for Madame Aroma, so the seventh bottle waits for another cycle." learn="hb:16-anju-and-kafei#the-schedule,hb:16-anju-and-kafei#what-breaks-it" at="Day 1, 14:10 to 20:00"}
+### Ask Anju for a midnight meeting
+This cycle also runs the lovers' letters for Madame Aroma's bottle (next phase). Two things break that chain: stopping the thief who robs the old lady in North Clock Town just after midnight tonight, and giving anything to the hand in the inn's toilet. Do neither.
+
+1. Check the clock. If it's before **14:00** on Day 1, play the **Song of Double Time** to **14:00**. If it's already past 20:00, the bottle waits for another cycle: carry on with the deeds.
+2. **Song of Soaring** to **South Clock Town**, walk east into **East Clock Town** and go into the **Stock Pot Inn**. At **14:10** the Postman brings Anju a letter: wait until he has gone.
+3. Put on **Kafei's Mask** and talk to **Anju** at the front desk. She asks you to meet her in the **kitchen at 23:30**. You don't need the Room Key this time.
+4. Soar to the **Mountain Village** owl statue for the next trade.
+
+Done when: Anju has asked you to come to the kitchen tonight.
+:::
+
 ::area[Goron Village]{ends="you leave Goron Village with the Mountain Title Deed"}
 
 :::step{#30-title-deeds-mountain-deed affects="30-title-deeds-ocean-deed,30-title-deeds-canyon-trade" ifSkipped="Each scrub only trades for the deed before his, so every later trade and its Heart Piece waits for a cycle where you run the whole chain." kind=collect priority=optional est=10m collects="hp-goron-village-ledge" missable="Deeds are lost at the next Song of Time." at="Goron Village, south side"}
 ### Trade for the Mountain Title Deed and take the ledge piece
 This scrub sells bomb bags to Gorons, but he only talks deeds with a fellow Deku.
 
-1. Soar to the **Mountain Village** owl statue and follow the snowy road round the frozen lake to **Goron Village**.
+1. From the **Mountain Village** owl statue, follow the snowy road round the frozen lake to **Goron Village**.
 2. Find the **Business Scrub** on the south side of the village, next to his **Deku Flower**.
 3. Put on the **Deku Mask** and show him the **Swamp Title Deed**. He gives you the **Mountain Title Deed**.
 4. Still a Deku, dive into his flower and fly to the high ledge above it for the **Piece of Heart**.
@@ -94,7 +108,7 @@ This scrub sells Blue Potions and dreams of the seaside, so he trades only with 
 1. Soar to the **Ikana Canyon** owl statue. Head to the south-east corner of the canyon, up the slope by **Sakon's Hideout**, where a **Business Scrub** stands by a **Deku Flower**.
 2. Put on the **Zora Mask** and show him the **Ocean Title Deed**. He pays you **200 Rupees** for it.
 3. Put on the **Deku Mask**, dive into his flower and fly east over the gap to the ledge with the **Piece of Heart**.
-4. Check the time. If it's before 19:00 on Day 1, soar to Clock Town for the next phase. If you're running late, go straight to Anju first (next phase, first step) and bank the 200 Rupees afterwards.
+4. Soar to **South Clock Town** and bank the 200 Rupees. Anju's kitchen meeting comes next, from 23:30 on Night 1.
 
 Done when: you have the 200 Rupees and the canyon ledge piece, and the notebook shows all five title deed trades.
 :::

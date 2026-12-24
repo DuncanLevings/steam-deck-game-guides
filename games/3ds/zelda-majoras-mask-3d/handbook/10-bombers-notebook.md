@@ -60,6 +60,6 @@ The notebook holds **63 events**, and 100% means every one completed. Many are t
 | **The swamp** (6) | The swamp gallery; the pictograph contest; the Swamp Spider House; the Woodfall Great Fairy; Koume's cruise; the Deku Princess and the Butler's race |
 | **The mountains** (6) | The Goron Elder's son and the rock sirloin; the Snowhead Great Fairy; the Powder Keg test; the Goron Race; the smithy's swords; the frog choir |
 | **The ocean** (12) | Shiro the soldier; the Marine Lab fish; the Oceanside Spider House; its mask-order treasure; the seahorse and the snakes; the Zora pots; the beaver races; the stage lights; Lulu's pictograph; Mikau's song; the Great Bay Great Fairy; the fisherman's jumping game |
-| **Ikana and the end** (5) | The graveyard's three nights; the Spirit House sisters; the Secret Shrine; the Stone Tower Great Fairy; the moon's children |
+| **Ikana and the end** (5) | The graveyard's three nights; the Spirit House sisters; the Secret Shrine; the Stone Tower Great Fairy; :spoiler[the moon's children] |
 
 A few events are easy to overlook because they give only rupees or nothing at all: the **lottery** (a win on each of the three days), the **Zora pots**, the **stage lights**, **Lulu's pictograph** and the Bombers' **code**. Each has its own step in the route. Several events also need every part done before they count: all three graveyard nights, all three lottery days, all five deed trades, all four Gossip Stones and every frog of the choir.
