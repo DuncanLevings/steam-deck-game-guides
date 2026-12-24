@@ -1,4 +1,3119 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ra-the-jowai-resort",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Jowai Resort",
+      "desc": "Complete Pokitaru in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "01-pokitaru-leave"
+      ]
+    },
+    {
+      "id": "ra-pokitaru-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Pokitaru Explorer",
+      "desc": "Find all Titanium Bolts on Pokitaru (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "01-pokitaru-raft"
+      ]
+    },
+    {
+      "id": "ra-train-faster",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Train Faster",
+      "desc": "Complete the training parkour of Pokitaru in less than 1:32 (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Pokitaru: training section under 1:32.",
+      "steps": [
+        "01-pokitaru-train-faster"
+      ]
+    },
+    {
+      "id": "ra-dont-rock-the-boat",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Don't Rock the Boat",
+      "desc": "Complete the boat challenge of Pokitaru without taking a single hit (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Pokitaru: raft section with no hits.",
+      "steps": [
+        "01-pokitaru-raft"
+      ]
+    },
+    {
+      "id": "ra-do-cows-get-crabby",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Do Cows Get Crabby?",
+      "desc": "Turn 26 crabs into cows with the Mootator/Armoogeddon on Pokitaru (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Pokitaru: 26 crabs into cows with the Mootator (after the Dayni arena).",
+      "steps": [
+        "10-dayni-moon-crabs"
+      ]
+    },
+    {
+      "id": "ra-sprout-o-matic",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Sprout-O-Matic",
+      "desc": "Unlock the Sprout-O-Matic (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same story gadget on PSP (data.md §5).",
+      "steps": [
+        "02-ryllus-sprout-o-matic"
+      ]
+    },
+    {
+      "id": "ra-vetega-jungle",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Vetega Jungle",
+      "desc": "Complete Ryllus in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "02-ryllus-map-room"
+      ]
+    },
+    {
+      "id": "ra-ryllus-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ryllus Explorer",
+      "desc": "Find all Titanium Bolts on Ryllus (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "02-ryllus-temple"
+      ]
+    },
+    {
+      "id": "ra-bury-the-pygmies",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Bury the Pygmies",
+      "desc": "Get Bury Blossoms to eat 5 Pygmy Tribesmen on Ryllus (5 pts)",
+      "psp": "differs: PS2 number is higher; included, the guide aims for the PS2 number (owner, gate 2026-12-24)",
+      "evidence": "PSP skill point needs 4 pygmies (data.md §9; S002, S004); RA asks 5 (S003 says 5 in CM). Doing 5 satisfies both.",
+      "steps": [
+        "02-ryllus-pygmies"
+      ]
+    },
+    {
+      "id": "ra-lights-camera-action",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Lights, Camera, Action!",
+      "desc": "Kill 11 floating cameras on Ryllus (5 pts)",
+      "psp": "differs: PS2 number is higher; included, the guide aims for the PS2 number (owner, gate 2026-12-24)",
+      "evidence": "PSP skill point needs 10 cameras (data.md §9; all guides); RA asks 11. Doing 11 satisfies both.",
+      "steps": [
+        "02-ryllus-cameras"
+      ]
+    },
+    {
+      "id": "ra-ship-it",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ship It",
+      "desc": "Break all the crates on the level on Ryllus (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Ryllus: break every crate, including the Clank temple.",
+      "steps": [
+        "02-ryllus-ship-it"
+      ]
+    },
+    {
+      "id": "ra-shrink-ray",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Shrink Ray",
+      "desc": "Unlock the Shrink Ray (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same story gadget on PSP (data.md §5).",
+      "steps": [
+        "03-kalidon-learners-permit"
+      ]
+    },
+    {
+      "id": "ra-the-mechanoid-factory",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Mechanoid Factory",
+      "desc": "Complete Kalidon in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "03-kalidon-mungo"
+      ]
+    },
+    {
+      "id": "ra-kalidon-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Kalidon Explorer",
+      "desc": "Find all Titanium Bolts on Kalidon (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "03-kalidon-sphere"
+      ]
+    },
+    {
+      "id": "ra-explosive-ordonance-disposal",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Explosive Ordonance Disposal",
+      "desc": "Clear all the remote bombs in the Gravity Boot sphere on Kalidon (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Kalidon: clear every remote bomb in the magnetic-path room.",
+      "steps": [
+        "03-kalidon-sphere"
+      ]
+    },
+    {
+      "id": "ra-super-lombax",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Super Lombax",
+      "desc": "Kill 25 enemies in a row without getting hit on Kalidon (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Kalidon: 25 kills in a row without a hit.",
+      "steps": [
+        "03-kalidon-super-lombax"
+      ]
+    },
+    {
+      "id": "ra-be-a-cool-skyboarder",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Be A Cool Skyboarder",
+      "desc": "Win a Skyboarding race without using boost on Kalidon (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Kalidon: win a Skyboard race without boost.",
+      "steps": [
+        "03-kalidon-learners-permit"
+      ]
+    },
+    {
+      "id": "ra-the-junkyard-lxiv",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Junkyard LXIV",
+      "desc": "Complete Metalis in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "05-giant-clank-dreamtime-space-1"
+      ]
+    },
+    {
+      "id": "ra-metalis-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Metalis Explorer",
+      "desc": "Find the Titanium Bolt on Metalis (1 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "06-moo-metalis-return-metalis-bolt"
+      ]
+    },
+    {
+      "id": "ra-shutout",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Shutout",
+      "desc": "Win a Gadgebot Toss challenge without letting anyone else score on Metalis (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Metalis: win a Gadgebot Toss with no opponent goals.",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "ra-terror-of-the-skies",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Terror of the Skies",
+      "desc": "Get over 600 points in the Giant Clank challenge on Metalis (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Metalis: over 600 points in the Giant Clank section (950 in CM).",
+      "steps": [
+        "05-giant-clank-dreamtime-space-1"
+      ]
+    },
+    {
+      "id": "ra-metalis-ultimate-gladiator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Metalis Ultimate Gladiator",
+      "desc": "Complete all Clank arena challenges on Metalis (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9).",
+      "steps": [
+        "04-metalis-arena-gladiator"
+      ]
+    },
+    {
+      "id": "ra-the-dreamtime",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Dreamtime",
+      "desc": "Complete Dreamtime in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "05-giant-clank-dreamtime-crystallix-body"
+      ]
+    },
+    {
+      "id": "ra-dream-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Dream Explorer",
+      "desc": "Find all Titanium Bolts on Dreamtime (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "05-giant-clank-dreamtime-titanium-bolt-3"
+      ]
+    },
+    {
+      "id": "ra-friends-dont-hurt-friends",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Friends Don't Hurt Friends",
+      "desc": "Get through the Giant Clank fight without taking a single hit in Dreamtime (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Dreamtime: Giant Clank fight with no hits (once per playthrough).",
+      "steps": [
+        "05-giant-clank-dreamtime-friends"
+      ]
+    },
+    {
+      "id": "ra-night-terrors",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Night Terrors",
+      "desc": "Defeat the waves of enemies on the last island in under 45 seconds in Dreamtime (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Dreamtime: last-island waves under 0:45.",
+      "steps": [
+        "05-giant-clank-dreamtime-night-terrors"
+      ]
+    },
+    {
+      "id": "ra-polarizer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Polarizer",
+      "desc": "Unlock the Polarizer (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same story gadget on PSP (data.md §5).",
+      "steps": [
+        "06-moo-metalis-return-interior-decorating"
+      ]
+    },
+    {
+      "id": "ra-the-surgical-facility",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Surgical Facility",
+      "desc": "Complete Medical Outpost Omega in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "06-moo-metalis-return-escape"
+      ]
+    },
+    {
+      "id": "ra-medical-outpost-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Medical Outpost Explorer",
+      "desc": "Find the Titanium Bolt on Medical Outpost Omega (1 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "06-moo-metalis-return-titanium-bolt"
+      ]
+    },
+    {
+      "id": "ra-be-an-awesome-skyboarder",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Be An Awesome Skyboarder",
+      "desc": "Beat the master challenge in under 3:25 in Medical Outpost Omega (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Medical Outpost Omega: master race under 3:25 (which race: verify).",
+      "steps": [
+        "06-moo-metalis-return-awesome-skyboarder"
+      ]
+    },
+    {
+      "id": "ra-technomite-city",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Technomite City",
+      "desc": "Complete Challax in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "08-technomite-city-dropship"
+      ]
+    },
+    {
+      "id": "ra-challax-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Challax Explorer",
+      "desc": "Find all Titanium Bolts on Challax (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "08-technomite-city-bolt-3"
+      ]
+    },
+    {
+      "id": "ra-take-them-down-a-shock",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Take Them Down A Shock",
+      "desc": "Kill 23 Shock Troopers without dying on Challax (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Challax: 23 Shock Troopers without dying.",
+      "steps": [
+        "08-technomite-city-shock-troopers"
+      ]
+    },
+    {
+      "id": "ra-no-more-varmints",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "No More Varmints!",
+      "desc": "Get over 1900 points in the Giant Clank challenge on Challax (5 pts)",
+      "psp": "differs: PS2 number is higher; included, the guide aims for the PS2 number (owner, gate 2026-12-24)",
+      "evidence": "PSP skill point needs over 1,535 (story; data.md §9) or over 2,000 in CM (S002-S004); RA asks over 1,900. Over 1,900 in the story satisfies both.",
+      "steps": [
+        "07-challax-orbit-space-2"
+      ]
+    },
+    {
+      "id": "ra-high-tech-weapons-master",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "High Tech Weapons Master",
+      "desc": "Beat the enemy segment without using the Lacerator, Acid Bomb Glove, Concussion Gun, Shock Rocket, Laser Tracer, Sniper Mine or the RYNO on Challax (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Challax: elevator enemy segment without the 7 listed weapons.",
+      "steps": [
+        "08-technomite-city-elevator"
+      ]
+    },
+    {
+      "id": "ra-the-farming-cooperative",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Farming Cooperative",
+      "desc": "Complete Dayni Moon in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "10-dayni-moon-luna"
+      ]
+    },
+    {
+      "id": "ra-dayni-moon-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Dayni Moon Explorer",
+      "desc": "Find all Titanium Bolts on Dayni Moon (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "10-dayni-moon-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-dainy-moon-ultimate-gladiator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Dainy Moon Ultimate Gladiator",
+      "desc": "Complete all Clank arena challenges on Dainy Moon (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9).",
+      "steps": [
+        "09-dayni-arena-gladiator"
+      ]
+    },
+    {
+      "id": "ra-wool-protest",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Wool Protest",
+      "desc": "Complete Dainy Moon without killing any Angry Rams (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Dayni Moon: finish the planet without killing an Angry Ram.",
+      "steps": [
+        "10-dayni-moon-wool-protest"
+      ]
+    },
+    {
+      "id": "ra-bouncy-bouncy-bouncy",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Bouncy, Bouncy, Bouncy",
+      "desc": "High-jump on a bouncy plant 10 times in a row on Dainy Moon (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Dayni Moon: 10 high jumps in a row on a bounce plant.",
+      "steps": [
+        "10-dayni-moon-bouncy"
+      ]
+    },
+    {
+      "id": "ra-inside-clank",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Inside Clank",
+      "desc": "Complete Inside Clank in Normal Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "11-inside-clank-chute"
+      ]
+    },
+    {
+      "id": "ra-clank-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Clank Explorer",
+      "desc": "Find all Titanium Bolts on Inside Clank (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "11-inside-clank-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-not-the-shock-of-me-now",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Not the Shock of Me Now",
+      "desc": "Don't get hit at all while inside Clank's head (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Inside Clank: no health lost in Clank's head.",
+      "steps": [
+        "11-inside-clank-head"
+      ]
+    },
+    {
+      "id": "ra-ratchet-just-ratchet",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ratchet... Just Ratchet",
+      "desc": "Beat the enemy segment using only the wrench inside Clank (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Inside Clank: wrench only from the ship to the heart repair.",
+      "steps": [
+        "11-inside-clank-heart"
+      ]
+    },
+    {
+      "id": "ra-the-clone-factory",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "The Clone Factory",
+      "desc": "Complete Quodrona in Normal Mode (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Story planet completion; the PSP story has the same 10 planets (data.md §3).",
+      "steps": [
+        "14-quodrona-finale-otto"
+      ]
+    },
+    {
+      "id": "ra-quodrona-explorer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Quodrona Explorer",
+      "desc": "Find the Titanium Bolt on Quodrona (1 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Per-planet titanium bolt counts on PSP match the set (2/2/3/1/3/1/3/2/2/1; S001, S003; data.md §9 flag layout).",
+      "steps": [
+        "12-quodrona-bolt"
+      ]
+    },
+    {
+      "id": "ra-elite-annihilation",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Elite Annihilation",
+      "desc": "Defeat over 70 Elite clones during the Elite clone fight on Quodrona (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Quodrona: over 70 Elite clones in the 3-minute arena.",
+      "steps": [
+        "14-quodrona-finale-elite"
+      ]
+    },
+    {
+      "id": "ra-storm-the-front",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Storm the Front",
+      "desc": "Complete the enemy portion of level 10 in less than 1:45 on Quodrona (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same skill point on PSP (data.md §9): Quodrona: enemy portion under 1:45.",
+      "steps": [
+        "12-quodrona-storm-the-front"
+      ]
+    },
+    {
+      "id": "ra-back-to-pokitaru",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Pokitaru",
+      "desc": "Complete Pokitaru in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "15-cm1-pokitaru-finish"
+      ]
+    },
+    {
+      "id": "ra-back-to-ryllus",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Ryllus",
+      "desc": "Complete Ryllus in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "17-cm1-ryllus-kalidon-temple"
+      ]
+    },
+    {
+      "id": "ra-back-to-kalidon",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Kalidon",
+      "desc": "Complete Kalidon in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "17-cm1-ryllus-kalidon-mungo"
+      ]
+    },
+    {
+      "id": "ra-back-to-metalis",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Metalis",
+      "desc": "Complete Metalis in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "19-cm1-metalis-dreamtime-giant-clank"
+      ]
+    },
+    {
+      "id": "ra-back-to-bed",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Bed",
+      "desc": "Complete Dreamtime in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "19-cm1-metalis-dreamtime-giant-clank-dream"
+      ]
+    },
+    {
+      "id": "ra-back-to-the-medical-outpost-omega",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to the Medical Outpost Omega",
+      "desc": "Complete M.O.O in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "20-cm1-moo-challax-escape"
+      ]
+    },
+    {
+      "id": "ra-back-to-challax",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Challax",
+      "desc": "Complete Challax in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "20-cm1-moo-challax-dropship"
+      ]
+    },
+    {
+      "id": "ra-back-to-the-moon",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to the Moon",
+      "desc": "Complete Dayni Moon in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "21-cm1-dayni-luna"
+      ]
+    },
+    {
+      "id": "ra-back-into-clank",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back into Clank",
+      "desc": "Complete Inside Clank in Challenge Mode (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "27-cm1-finale-escape"
+      ]
+    },
+    {
+      "id": "ra-back-to-quodrona",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Back to Quodrona",
+      "desc": "Complete Quodrona in Challenge Mode (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Challenge Mode planet completion; PSP has Challenge Mode (data.md §8).",
+      "steps": [
+        "27-cm1-finale-otto"
+      ]
+    },
+    {
+      "id": "ra-ratchet-the-maggot",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ratchet the Maggot",
+      "desc": "Increase your maximum HP for the first time (1 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP health table: 5 start, +1 per level, cap 50 story / 75 CM (data.md §8).",
+      "steps": [
+        "01-pokitaru-maggot"
+      ]
+    },
+    {
+      "id": "ra-ratchet-the-fly",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ratchet the Fly",
+      "desc": "Increase your maximum HP to 10 (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP health table: 5 start, +1 per level, cap 50 story / 75 CM (data.md §8).",
+      "steps": [
+        "03-kalidon-fly"
+      ]
+    },
+    {
+      "id": "ra-ratchet-the-healthy",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ratchet the Healthy",
+      "desc": "Increase your maximum HP to 25 (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP health table: 5 start, +1 per level, cap 50 story / 75 CM (data.md §8).",
+      "steps": [
+        "08-technomite-city-health-25"
+      ]
+    },
+    {
+      "id": "ra-ratchet-the-almighty",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Ratchet the Almighty",
+      "desc": "Increase your maximum HP to 50 (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP health table: 5 start, +1 per level, cap 50 story / 75 CM (data.md §8).",
+      "steps": [
+        "13-story-cleanup-health-50"
+      ]
+    },
+    {
+      "id": "ra-lombaxosaurus-rex",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Lombaxosaurus-Rex",
+      "desc": "Increase your maximum HP to 75 (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP health table: 5 start, +1 per level, cap 50 story / 75 CM (data.md §8).",
+      "steps": [
+        "31-cm2-dayni-inside-clank-health"
+      ]
+    },
+    {
+      "id": "ra-wildfire-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Wildfire Armor",
+      "desc": "Unlock every element of the Wildfire Armor (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "03-kalidon-wildfire-boots"
+      ]
+    },
+    {
+      "id": "ra-sludge-mk-9-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Sludge MK 9 Armor",
+      "desc": "Unlock every element of the Sludge MK 9 armor (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "ra-crystallix-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Crystallix Armor",
+      "desc": "Unlock every element of the Crystallix armor (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "06-moo-metalis-return-crystallix-boots"
+      ]
+    },
+    {
+      "id": "ra-electroshock-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Electroshock Armor",
+      "desc": "Unlock every element of the Electroshock armor (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "08-technomite-city-dropship"
+      ]
+    },
+    {
+      "id": "ra-mega-bomb-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Mega-Bomb Armor",
+      "desc": "Unlock every element of the Mega-Bomb armor (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "11-inside-clank-body"
+      ]
+    },
+    {
+      "id": "ra-hyperborean-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Hyperborean Armor",
+      "desc": "Unlock every element of the Hyperborean armor (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "20-cm1-moo-challax-hyperborean-helmet"
+      ]
+    },
+    {
+      "id": "ra-chameleon-armor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Chameleon Armor",
+      "desc": "Unlock every element of the Chameleon armor (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same 7 armour sets × 4 pieces on PSP (data.md §7).",
+      "steps": [
+        "31-cm2-dayni-inside-clank-helmet"
+      ]
+    },
+    {
+      "id": "ra-fashion-victim",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Fashion Victim",
+      "desc": "Unlock a secret armor set (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Combination armour sets exist on PSP (6 rows, data.md §7); what \"unlock\" means (own or equip a combination) is not defined.",
+      "steps": [
+        "04-metalis-arena-wildburst"
+      ]
+    },
+    {
+      "id": "ra-upgrade-matters",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Upgrade Matters",
+      "desc": "Buy all of the weapon upgrades (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Weapon mods exist on PSP (23, data.md §4/§6); \"upgrades\" most likely means the mods (Titans have their own achievements).",
+      "steps": [
+        "37-cm2-farm-6-mods"
+      ]
+    },
+    {
+      "id": "ra-concussion-gun",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Concussion Gun",
+      "desc": "Unlock the Concussion Gun (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "02-ryllus-arrival"
+      ]
+    },
+    {
+      "id": "ra-agents-of-doom",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Agents of Doom",
+      "desc": "Unlock the Agents of Doom (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "03-kalidon-weapons"
+      ]
+    },
+    {
+      "id": "ra-bee-mine-glove",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Bee Mine Glove",
+      "desc": "Unlock the Bee Mine Glove (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "06-moo-metalis-return-vendor"
+      ]
+    },
+    {
+      "id": "ra-static-barrier",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Static Barrier",
+      "desc": "Unlock the Static Barrier (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "11-inside-clank-static-barrier"
+      ]
+    },
+    {
+      "id": "ra-shock-rocket",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Shock Rocket",
+      "desc": "Unlock the Shock Rocket (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "09-dayni-arena-vendor"
+      ]
+    },
+    {
+      "id": "ra-sniper-mine",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Sniper Mine",
+      "desc": "Unlock the Sniper Mine (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "08-technomite-city-vendor"
+      ]
+    },
+    {
+      "id": "ra-scorcher",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Scorcher",
+      "desc": "Unlock the Scorcher (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "03-kalidon-weapons"
+      ]
+    },
+    {
+      "id": "ra-laser-tracer",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Laser Tracer",
+      "desc": "Unlock the Laser Tracer (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "12-quodrona-laser-tracer"
+      ]
+    },
+    {
+      "id": "ra-suck-cannon",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Suck Cannon",
+      "desc": "Unlock the Suck Cannon (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "05-giant-clank-dreamtime-suck-cannon"
+      ]
+    },
+    {
+      "id": "ra-mootator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Mootator",
+      "desc": "Unlock the Mootator (5 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "09-dayni-arena-gladiator"
+      ]
+    },
+    {
+      "id": "ra-ryno",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "RYNO",
+      "desc": "Unlock the RYNO (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "26-cm1-farm-5-ryno"
+      ]
+    },
+    {
+      "id": "ra-pda",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "PDA",
+      "desc": "Unlock the PDA (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "08-technomite-city-vendor"
+      ]
+    },
+    {
+      "id": "ra-bolt-grabber",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Bolt Grabber",
+      "desc": "Unlock the Bolt Grabber (1 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "06-moo-metalis-return-vendor"
+      ]
+    },
+    {
+      "id": "ra-map-o-matic",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Map-O-Matic",
+      "desc": "Unlock the Map-O-Matic (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "09-dayni-arena-vendor"
+      ]
+    },
+    {
+      "id": "ra-box-breaker",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Box Breaker",
+      "desc": "Unlock the Box Breaker (2 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Same weapon/gadget on PSP (data.md §4-5).",
+      "steps": [
+        "06-moo-metalis-return-vendor"
+      ]
+    },
+    {
+      "id": "ra-titan-dual-lacerator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Dual Lacerator",
+      "desc": "Unlock the Titan Dual Lacerator (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "15-cm1-pokitaru-titan-lacerator"
+      ]
+    },
+    {
+      "id": "ra-titan-acid-detonator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Acid Detonator",
+      "desc": "Unlock the Titan Acid Detonator (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "17-cm1-ryllus-kalidon-titan-acid"
+      ]
+    },
+    {
+      "id": "ra-titan-concussion-cannon",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Concussion Cannon",
+      "desc": "Unlock the Titan Concussion Cannon (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "17-cm1-ryllus-kalidon-titan-concussion"
+      ]
+    },
+    {
+      "id": "ra-titan-agents-of-dread",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Agents of Dread",
+      "desc": "Unlock the Titan Agents of Dread (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "19-cm1-metalis-dreamtime-titan-agents"
+      ]
+    },
+    {
+      "id": "ra-titan-killer-bee-mine",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Killer Bee Mine",
+      "desc": "Unlock the Titan Killer Bee Mine (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "20-cm1-moo-challax-titan-bee-mine"
+      ]
+    },
+    {
+      "id": "ra-titan-repulser-field",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Repulser Field",
+      "desc": "Unlock the Titan Repulser Field (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "32-cm2-farm-1-titan"
+      ]
+    },
+    {
+      "id": "ra-titan-electro-rocket",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Electro Rocket",
+      "desc": "Unlock the Titan Electro Rocket (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "22-cm1-farm-1-titan"
+      ]
+    },
+    {
+      "id": "ra-titan-deadeye-mine",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Deadeye Mine",
+      "desc": "Unlock the Titan Deadeye Mine (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "21-cm1-dayni-titan-sniper"
+      ]
+    },
+    {
+      "id": "ra-titan-incinerator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Incinerator",
+      "desc": "Unlock the Titan Incinerator (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "19-cm1-metalis-dreamtime-titan-scorcher"
+      ]
+    },
+    {
+      "id": "ra-titan-optical-laser-array",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Optical Laser Array",
+      "desc": "Unlock the Titan Optical Laser Array (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "33-cm2-farm-2-titan"
+      ]
+    },
+    {
+      "id": "ra-titan-vortex-cannon",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Vortex Cannon",
+      "desc": "Unlock the Titan Vortex Cannon (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "20-cm1-moo-challax-titan-suck-cannon"
+      ]
+    },
+    {
+      "id": "ra-titan-armoogeddon",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Titan Armoogeddon",
+      "desc": "Unlock the Titan Armoogeddon (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "23-cm1-farm-2-titan"
+      ]
+    },
+    {
+      "id": "ra-rynocerator",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "RYNOCERATOR",
+      "desc": "Unlock the RYNOCERATOR (25 pts)",
+      "psp": "exists on PSP",
+      "evidence": "Titan rows and RYNO levels exist on PSP (data.md §4); RA spelling may differ slightly (PSP: Optical Maser Array, Dual Lacerators).",
+      "steps": [
+        "38-final-levels-ryno"
+      ]
+    },
+    {
+      "id": "ra-bolt-juggler",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Bolt Juggler",
+      "desc": "Reach a bolt multiplier of 12 in Challenge Mode (3 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP multiplier caps at ×12 (data.md §8 CM-1).",
+      "steps": [
+        "21-cm1-dayni-bolt-juggler"
+      ]
+    },
+    {
+      "id": "ra-it-was-removed-for-a-reason",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "It Was Removed for a Reason",
+      "desc": "Complete first Secret Clank Challenge in High Impact Treehouse (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP LEVEL_24 (Treehouse) has the arena, challenge menu and Gadgebot Survival classes and the text bank has the emoticon challenge names (TX 1078-1082; 5 names, S002 documents 4). Which disc slot matches which RA number is not checked. Medium confidence.",
+      "steps": [
+        "16-treehouse-1-challenge-1"
+      ]
+    },
+    {
+      "id": "ra-gadgetbot-survivor",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Gadgetbot Survivor",
+      "desc": "Complete second Secret Clank Challenge in High Impact Treehouse (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP LEVEL_24 (Treehouse) has the arena, challenge menu and Gadgebot Survival classes and the text bank has the emoticon challenge names (TX 1078-1082; 5 names, S002 documents 4). Which disc slot matches which RA number is not checked. Medium confidence.",
+      "steps": [
+        "16-treehouse-1-challenge-2"
+      ]
+    },
+    {
+      "id": "ra-lamings",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Lamings",
+      "desc": "Complete third Secret Clank Challenge in High Impact Treehouse (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP LEVEL_24 (Treehouse) has the arena, challenge menu and Gadgebot Survival classes and the text bank has the emoticon challenge names (TX 1078-1082; 5 names, S002 documents 4). Which disc slot matches which RA number is not checked. Medium confidence.",
+      "steps": [
+        "18-treehouse-2-challenge-3"
+      ]
+    },
+    {
+      "id": "ra-puppet-master",
+      "group": "RetroAchievements (PS2 port set 3162)",
+      "name": "Puppet Master",
+      "desc": "Complete fourth Secret Clank Challenge in High Impact Treehouse (10 pts)",
+      "psp": "exists on PSP",
+      "evidence": "PSP LEVEL_24 (Treehouse) has the arena, challenge menu and Gadgebot Survival classes and the text bank has the emoticon challenge names (TX 1078-1082; 5 names, S002 documents 4). Which disc slot matches which RA number is not checked. Medium confidence.",
+      "steps": [
+        "18-treehouse-2-challenge-4"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "tb-pokitaru-1",
+      "group": "Titanium Bolts",
+      "name": "Pokitaru Titanium Bolt 1",
+      "desc": "Top of the first magnetic wall: long jump to the cliff ledge left of the zip circle",
+      "steps": [
+        "01-pokitaru-titanium-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-pokitaru-2",
+      "group": "Titanium Bolts",
+      "name": "Pokitaru Titanium Bolt 2",
+      "desc": "Raft section: second islet after the crab islet, behind the left hut",
+      "steps": [
+        "01-pokitaru-raft"
+      ]
+    },
+    {
+      "id": "tb-ryllus-1",
+      "group": "Titanium Bolts",
+      "name": "Ryllus Titanium Bolt 1",
+      "desc": "Drop from behind the ship onto a stone ledge below",
+      "steps": [
+        "02-ryllus-arrival"
+      ]
+    },
+    {
+      "id": "tb-ryllus-2",
+      "group": "Titanium Bolts",
+      "name": "Ryllus Titanium Bolt 2",
+      "desc": "Inside the temple, behind you on landing from the launch plant",
+      "steps": [
+        "02-ryllus-temple"
+      ]
+    },
+    {
+      "id": "tb-kalidon-1",
+      "group": "Titanium Bolts",
+      "name": "Kalidon Titanium Bolt 1",
+      "desc": "Drop off the landing pad, follow the ledge round behind it",
+      "steps": [
+        "03-kalidon-titanium-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-kalidon-2",
+      "group": "Titanium Bolts",
+      "name": "Kalidon Titanium Bolt 2",
+      "desc": "Left of the factory entrance, behind a corner",
+      "steps": [
+        "03-kalidon-titanium-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-kalidon-3",
+      "group": "Titanium Bolts",
+      "name": "Kalidon Titanium Bolt 3",
+      "desc": "Magnetic-path room ceiling (Gravity Boot sphere)",
+      "steps": [
+        "03-kalidon-sphere"
+      ]
+    },
+    {
+      "id": "tb-metalis-1",
+      "group": "Titanium Bolts",
+      "name": "Metalis Titanium Bolt 1",
+      "desc": "Return with the Polarizer: secret conveyor course behind the grate near the ship",
+      "steps": [
+        "06-moo-metalis-return-metalis-bolt"
+      ]
+    },
+    {
+      "id": "tb-dreamtime-1",
+      "group": "Titanium Bolts",
+      "name": "Dreamtime Titanium Bolt 1",
+      "desc": "From the first moving parasol, Hypershot up onto the hat top",
+      "steps": [
+        "05-giant-clank-dreamtime-titanium-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-dreamtime-2",
+      "group": "Titanium Bolts",
+      "name": "Dreamtime Titanium Bolt 2",
+      "desc": "Left of the building with the first mirror",
+      "steps": [
+        "05-giant-clank-dreamtime-titanium-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-dreamtime-3",
+      "group": "Titanium Bolts",
+      "name": "Dreamtime Titanium Bolt 3",
+      "desc": "Floating bolt behind the first black portal: shoot it, then cross the collapsing path",
+      "steps": [
+        "05-giant-clank-dreamtime-titanium-bolt-3"
+      ]
+    },
+    {
+      "id": "tb-moo-1",
+      "group": "Titanium Bolts",
+      "name": "Medical Outpost Omega Titanium Bolt 1",
+      "desc": "Escape wall-jump room, turn round at the top; if missed, behind the debris by the Dreamtime bed",
+      "steps": [
+        "06-moo-metalis-return-titanium-bolt"
+      ]
+    },
+    {
+      "id": "tb-challax-1",
+      "group": "Titanium Bolts",
+      "name": "Challax Titanium Bolt 1",
+      "desc": "Ledge round the landing pad, at the bottom of a ramp",
+      "steps": [
+        "08-technomite-city-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-challax-2",
+      "group": "Titanium Bolts",
+      "name": "Challax Titanium Bolt 2",
+      "desc": "Chair room baggage belt after the suitcase magnet",
+      "steps": [
+        "08-technomite-city-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-challax-3",
+      "group": "Titanium Bolts",
+      "name": "Challax Titanium Bolt 3",
+      "desc": "Atop the ladder plant: bomb the dark wall behind you",
+      "steps": [
+        "08-technomite-city-bolt-3"
+      ]
+    },
+    {
+      "id": "tb-dayni-1",
+      "group": "Titanium Bolts",
+      "name": "Dayni Moon Titanium Bolt 1",
+      "desc": "First building: two plant platforms up to the ledge over the doorway",
+      "steps": [
+        "10-dayni-moon-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-dayni-2",
+      "group": "Titanium Bolts",
+      "name": "Dayni Moon Titanium Bolt 2",
+      "desc": "Silo: bounce plant inside up to the high platform",
+      "steps": [
+        "10-dayni-moon-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-inside-clank-1",
+      "group": "Titanium Bolts",
+      "name": "Inside Clank Titanium Bolt 1",
+      "desc": "Bottom of the zip-wire, behind the ladder",
+      "steps": [
+        "11-inside-clank-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-inside-clank-2",
+      "group": "Titanium Bolts",
+      "name": "Inside Clank Titanium Bolt 2",
+      "desc": "Dark corridor: wall jump to the high platform",
+      "steps": [
+        "11-inside-clank-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-quodrona-1",
+      "group": "Titanium Bolts",
+      "name": "Quodrona Titanium Bolt 1",
+      "desc": "Box room with clones: up the boxes in the lower-left corner",
+      "steps": [
+        "12-quodrona-bolt"
+      ]
+    },
+    {
+      "id": "sp-train-faster",
+      "group": "Skill Points",
+      "name": "Train Faster",
+      "desc": "Pokitaru: training section under 1:32",
+      "steps": [
+        "01-pokitaru-train-faster"
+      ]
+    },
+    {
+      "id": "sp-dont-rock-the-boat",
+      "group": "Skill Points",
+      "name": "Don't Rock the Boat",
+      "desc": "Pokitaru: raft section with no hits",
+      "steps": [
+        "01-pokitaru-raft"
+      ]
+    },
+    {
+      "id": "sp-do-cows-get-crabby",
+      "group": "Skill Points",
+      "name": "Do Cows Get Crabby?",
+      "desc": "Pokitaru: 26 crabs into cows with the Mootator (after the Dayni arena)",
+      "steps": [
+        "10-dayni-moon-crabs"
+      ]
+    },
+    {
+      "id": "sp-bury-the-pygmies",
+      "group": "Skill Points",
+      "name": "Bury the Pygmies",
+      "desc": "Ryllus: Bury Blossoms eat 4 Pygmy Tribesmen",
+      "steps": [
+        "02-ryllus-pygmies"
+      ]
+    },
+    {
+      "id": "sp-lights-camera-action",
+      "group": "Skill Points",
+      "name": "Lights, Camera, Action!",
+      "desc": "Ryllus: destroy 10 floating cameras",
+      "steps": [
+        "02-ryllus-cameras"
+      ]
+    },
+    {
+      "id": "sp-ship-it",
+      "group": "Skill Points",
+      "name": "Ship It",
+      "desc": "Ryllus: break every crate, including the Clank temple",
+      "steps": [
+        "02-ryllus-ship-it"
+      ]
+    },
+    {
+      "id": "sp-explosive-ordnance-disposal",
+      "group": "Skill Points",
+      "name": "Explosive Ordnance Disposal",
+      "desc": "Kalidon: clear every remote bomb in the magnetic-path room",
+      "steps": [
+        "03-kalidon-sphere"
+      ]
+    },
+    {
+      "id": "sp-super-lombax",
+      "group": "Skill Points",
+      "name": "Super Lombax",
+      "desc": "Kalidon: 25 kills in a row without a hit",
+      "steps": [
+        "03-kalidon-super-lombax"
+      ]
+    },
+    {
+      "id": "sp-be-a-cool-skyboarder",
+      "group": "Skill Points",
+      "name": "Be A Cool Skyboarder",
+      "desc": "Kalidon: win a Skyboard race without boost",
+      "steps": [
+        "03-kalidon-learners-permit"
+      ]
+    },
+    {
+      "id": "sp-shutout",
+      "group": "Skill Points",
+      "name": "Shutout",
+      "desc": "Metalis: win a Gadgebot Toss with no opponent goals",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "sp-terror-of-the-skies",
+      "group": "Skill Points",
+      "name": "Terror of the Skies",
+      "desc": "Metalis: over 600 points in the Giant Clank section (950 in CM)",
+      "steps": [
+        "05-giant-clank-dreamtime-space-1"
+      ]
+    },
+    {
+      "id": "sp-ultimate-gladiator-metalis",
+      "group": "Skill Points",
+      "name": "Ultimate Gladiator (Metalis)",
+      "desc": "Metalis: win all 15 Clank arena challenges",
+      "steps": [
+        "04-metalis-arena-gladiator"
+      ]
+    },
+    {
+      "id": "sp-friends-dont-hurt-friends",
+      "group": "Skill Points",
+      "name": "Friends Don't Hurt Friends",
+      "desc": "Dreamtime: Giant Clank fight with no hits (once per playthrough)",
+      "steps": [
+        "05-giant-clank-dreamtime-friends"
+      ]
+    },
+    {
+      "id": "sp-night-terrors",
+      "group": "Skill Points",
+      "name": "Night Terrors",
+      "desc": "Dreamtime: last-island waves under 0:45",
+      "steps": [
+        "05-giant-clank-dreamtime-night-terrors"
+      ]
+    },
+    {
+      "id": "sp-be-an-awesome-skyboarder",
+      "group": "Skill Points",
+      "name": "Be An Awesome Skyboarder",
+      "desc": "Medical Outpost Omega: master race under 3:25 (which race: verify)",
+      "steps": [
+        "06-moo-metalis-return-awesome-skyboarder"
+      ]
+    },
+    {
+      "id": "sp-take-them-down-a-shock",
+      "group": "Skill Points",
+      "name": "Take Them Down A Shock",
+      "desc": "Challax: 23 Shock Troopers without dying",
+      "steps": [
+        "08-technomite-city-shock-troopers"
+      ]
+    },
+    {
+      "id": "sp-high-tech-weapons-master",
+      "group": "Skill Points",
+      "name": "High Tech Weapons Master",
+      "desc": "Challax: elevator enemy segment without the 7 listed weapons",
+      "steps": [
+        "08-technomite-city-elevator"
+      ]
+    },
+    {
+      "id": "sp-no-more-varmints",
+      "group": "Skill Points",
+      "name": "No More Varmints!",
+      "desc": "Challax: over 1,535 points in the Giant Clank section (2,000 in CM)",
+      "steps": [
+        "07-challax-orbit-space-2"
+      ]
+    },
+    {
+      "id": "sp-ultimate-gladiator-dayni",
+      "group": "Skill Points",
+      "name": "Ultimate Gladiator (Dayni Moon)",
+      "desc": "Dayni Moon: win all 15 Clank arena challenges",
+      "steps": [
+        "09-dayni-arena-gladiator"
+      ]
+    },
+    {
+      "id": "sp-wool-protest",
+      "group": "Skill Points",
+      "name": "Wool Protest",
+      "desc": "Dayni Moon: finish the planet without killing an Angry Ram",
+      "steps": [
+        "10-dayni-moon-wool-protest"
+      ]
+    },
+    {
+      "id": "sp-bouncy-bouncy-bouncy",
+      "group": "Skill Points",
+      "name": "Bouncy, Bouncy, Bouncy",
+      "desc": "Dayni Moon: 10 high jumps in a row on a bounce plant",
+      "steps": [
+        "10-dayni-moon-bouncy"
+      ]
+    },
+    {
+      "id": "sp-not-the-shock-of-me-now",
+      "group": "Skill Points",
+      "name": "Not the Shock of Me Now",
+      "desc": "Inside Clank: no health lost in Clank's head",
+      "steps": [
+        "11-inside-clank-head"
+      ]
+    },
+    {
+      "id": "sp-ratchet-just-ratchet",
+      "group": "Skill Points",
+      "name": "Ratchet… Just Ratchet",
+      "desc": "Inside Clank: wrench only from the ship to the heart repair",
+      "steps": [
+        "11-inside-clank-heart"
+      ]
+    },
+    {
+      "id": "sp-elite-annihilation",
+      "group": "Skill Points",
+      "name": "Elite Annihilation",
+      "desc": "Quodrona: over 70 Elite clones in the 3-minute arena",
+      "steps": [
+        "14-quodrona-finale-elite"
+      ]
+    },
+    {
+      "id": "sp-storm-the-front",
+      "group": "Skill Points",
+      "name": "Storm the Front",
+      "desc": "Quodrona: enemy portion under 1:45",
+      "steps": [
+        "12-quodrona-storm-the-front"
+      ]
+    },
+    {
+      "id": "armour-wildfire-helmet",
+      "group": "Armour",
+      "name": "Wildfire Helmet",
+      "desc": "Ryllus: temple, start of the Clank section",
+      "steps": [
+        "02-ryllus-temple"
+      ]
+    },
+    {
+      "id": "armour-wildfire-body",
+      "group": "Armour",
+      "name": "Wildfire Body Armor",
+      "desc": "Pokitaru: bolt-crank bridge ending training",
+      "steps": [
+        "01-pokitaru-training-clear"
+      ]
+    },
+    {
+      "id": "armour-wildfire-gloves",
+      "group": "Armour",
+      "name": "Wildfire Gloves",
+      "desc": "Pokitaru: outside the strafing cave before the raft",
+      "steps": [
+        "01-pokitaru-wildfire-gloves"
+      ]
+    },
+    {
+      "id": "armour-wildfire-boots",
+      "group": "Armour",
+      "name": "Wildfire Boots",
+      "desc": "Kalidon: top of the round elevator after the acid climb",
+      "steps": [
+        "03-kalidon-wildfire-boots"
+      ]
+    },
+    {
+      "id": "armour-sludge-helmet",
+      "group": "Armour",
+      "name": "Sludge Mk. 9 Helmet",
+      "desc": "Metalis Clank arena: Nigh Impossible (Survival 5)",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "armour-sludge-body",
+      "group": "Armour",
+      "name": "Sludge Mk. 9 Body Armor",
+      "desc": "Kalidon: bridge after Mungo",
+      "steps": [
+        "03-kalidon-mungo"
+      ]
+    },
+    {
+      "id": "armour-sludge-gloves",
+      "group": "Armour",
+      "name": "Sludge Mk. 9 Gloves",
+      "desc": "Kalidon Skyboard: Master's Challenge",
+      "steps": [
+        "03-kalidon-masters-challenge"
+      ]
+    },
+    {
+      "id": "armour-sludge-boots",
+      "group": "Armour",
+      "name": "Sludge Mk. 9 Boots",
+      "desc": "Ryllus: cave opened by bombing the cliff opposite the first bomb wall",
+      "steps": [
+        "02-ryllus-sludge-boots"
+      ]
+    },
+    {
+      "id": "armour-crystallix-helmet",
+      "group": "Armour",
+      "name": "Crystallix Helmet",
+      "desc": "Metalis Clank arena: Smasherbot's Revenge (Derby 5)",
+      "steps": [
+        "04-metalis-arena-destruction-derby"
+      ]
+    },
+    {
+      "id": "armour-crystallix-body",
+      "group": "Armour",
+      "name": "Crystallix Body Armor",
+      "desc": "Dreamtime: after the Giant Clank fight",
+      "steps": [
+        "05-giant-clank-dreamtime-crystallix-body"
+      ]
+    },
+    {
+      "id": "armour-crystallix-gloves",
+      "group": "Armour",
+      "name": "Crystallix Gloves",
+      "desc": "Metalis Clank arena: The Uber Finals (Toss 5)",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "armour-crystallix-boots",
+      "group": "Armour",
+      "name": "Crystallix Boots",
+      "desc": "Medical Outpost Omega: as the escape timer starts",
+      "steps": [
+        "06-moo-metalis-return-crystallix-boots"
+      ]
+    },
+    {
+      "id": "armour-electroshock-helmet",
+      "group": "Armour",
+      "name": "Electroshock Helmet",
+      "desc": "Challax: bridge after the Dropship",
+      "steps": [
+        "08-technomite-city-dropship"
+      ]
+    },
+    {
+      "id": "armour-electroshock-body",
+      "group": "Armour",
+      "name": "Electroshock Body Armor",
+      "desc": "Challax Giant Clank space section: Dreadnaught prize",
+      "steps": [
+        "07-challax-orbit-space-2"
+      ]
+    },
+    {
+      "id": "armour-electroshock-gloves",
+      "group": "Armour",
+      "name": "Electroshock Gloves",
+      "desc": "Metalis Giant Clank space section: Dreadnaught prize",
+      "steps": [
+        "05-giant-clank-dreamtime-space-1"
+      ]
+    },
+    {
+      "id": "armour-electroshock-boots",
+      "group": "Armour",
+      "name": "Electroshock Boots",
+      "desc": "Medical Outpost Omega Skyboard: Vertigo",
+      "steps": [
+        "06-moo-metalis-return-vertigo"
+      ]
+    },
+    {
+      "id": "armour-megabomb-helmet",
+      "group": "Armour",
+      "name": "Mega-Bomb Helmet",
+      "desc": "Dayni Moon: ledge by the silo",
+      "steps": [
+        "10-dayni-moon-helmet"
+      ]
+    },
+    {
+      "id": "armour-megabomb-body",
+      "group": "Armour",
+      "name": "Mega-Bomb Body Armor",
+      "desc": "Inside Clank: magnet-platform ride before the exit",
+      "steps": [
+        "11-inside-clank-body"
+      ]
+    },
+    {
+      "id": "armour-megabomb-gloves",
+      "group": "Armour",
+      "name": "Mega-Bomb Gloves",
+      "desc": "Dayni Clank arena: The Ultimate Showdown (Toss 5)",
+      "steps": [
+        "09-dayni-arena-toss"
+      ]
+    },
+    {
+      "id": "armour-megabomb-boots",
+      "group": "Armour",
+      "name": "Mega-Bomb Boots",
+      "desc": "Dayni Clank arena: Infinite Improbability (Survival 5)",
+      "steps": [
+        "09-dayni-arena-survival"
+      ]
+    },
+    {
+      "id": "armour-hyperborean-helmet",
+      "group": "Armour",
+      "name": "Hyperborean Helmet",
+      "desc": "CM1 Challax: at the toppled Otto statue head (exact spot: verify)",
+      "steps": [
+        "20-cm1-moo-challax-hyperborean-helmet"
+      ]
+    },
+    {
+      "id": "armour-hyperborean-body",
+      "group": "Armour",
+      "name": "Hyperborean Body Armor",
+      "desc": "CM1 Dreamtime: saw-cut flight pad",
+      "steps": [
+        "19-cm1-metalis-dreamtime-hyperborean-body"
+      ]
+    },
+    {
+      "id": "armour-hyperborean-gloves",
+      "group": "Armour",
+      "name": "Hyperborean Gloves",
+      "desc": "CM1 Pokitaru: past the top of the first magnetic wall",
+      "steps": [
+        "15-cm1-pokitaru-hyperborean-gloves"
+      ]
+    },
+    {
+      "id": "armour-hyperborean-boots",
+      "group": "Armour",
+      "name": "Hyperborean Boots",
+      "desc": "CM1 Ryllus: temple front before the Clank section",
+      "steps": [
+        "17-cm1-ryllus-kalidon-hyperborean-boots"
+      ]
+    },
+    {
+      "id": "armour-chameleon-helmet",
+      "group": "Armour",
+      "name": "Chameleon Helmet",
+      "desc": "CM2 Inside Clank: at the start",
+      "steps": [
+        "31-cm2-dayni-inside-clank-helmet"
+      ]
+    },
+    {
+      "id": "armour-chameleon-body",
+      "group": "Armour",
+      "name": "Chameleon Body Armor",
+      "desc": "CM2 Kalidon: after Mungo",
+      "steps": [
+        "29-cm2-kalidon-dreamtime-mungo"
+      ]
+    },
+    {
+      "id": "armour-chameleon-gloves",
+      "group": "Armour",
+      "name": "Chameleon Gloves",
+      "desc": "CM2 Medical Outpost Omega: top of the escape wall jump",
+      "steps": [
+        "30-cm2-moo-challax-gloves"
+      ]
+    },
+    {
+      "id": "armour-chameleon-boots",
+      "group": "Armour",
+      "name": "Chameleon Boots",
+      "desc": "CM2 Pokitaru: platform after the last raft (S002: training bridge; verify)",
+      "steps": [
+        "28-cm2-pokitaru-ryllus-boots"
+      ]
+    },
+    {
+      "id": "weapon-lacerator",
+      "group": "Weapons",
+      "name": "Lacerator",
+      "desc": "start",
+      "steps": [
+        "01-pokitaru-starting-kit"
+      ]
+    },
+    {
+      "id": "weapon-acid-bomb-glove",
+      "group": "Weapons",
+      "name": "Acid Bomb Glove",
+      "desc": "start",
+      "steps": [
+        "01-pokitaru-starting-kit"
+      ]
+    },
+    {
+      "id": "weapon-concussion-gun",
+      "group": "Weapons",
+      "name": "Concussion Gun",
+      "desc": "vendor from Pokitaru, 10,000",
+      "steps": [
+        "02-ryllus-arrival"
+      ]
+    },
+    {
+      "id": "weapon-agents-of-doom",
+      "group": "Weapons",
+      "name": "Agents of Doom",
+      "desc": "vendor from Ryllus, 25,000",
+      "steps": [
+        "03-kalidon-weapons"
+      ]
+    },
+    {
+      "id": "weapon-scorcher",
+      "group": "Weapons",
+      "name": "Scorcher",
+      "desc": "vendor from Kalidon, 20,000",
+      "steps": [
+        "03-kalidon-weapons"
+      ]
+    },
+    {
+      "id": "weapon-suck-cannon",
+      "group": "Weapons",
+      "name": "Suck Cannon",
+      "desc": "vendor from Dreamtime, 30,000",
+      "steps": [
+        "05-giant-clank-dreamtime-suck-cannon"
+      ]
+    },
+    {
+      "id": "weapon-bee-mine-glove",
+      "group": "Weapons",
+      "name": "Bee Mine Glove",
+      "desc": "vendor from Medical Outpost Omega, 50,000",
+      "steps": [
+        "06-moo-metalis-return-vendor"
+      ]
+    },
+    {
+      "id": "weapon-sniper-mine",
+      "group": "Weapons",
+      "name": "Sniper Mine",
+      "desc": "vendor from Challax, 50,000",
+      "steps": [
+        "08-technomite-city-vendor"
+      ]
+    },
+    {
+      "id": "weapon-shock-rocket",
+      "group": "Weapons",
+      "name": "Shock Rocket",
+      "desc": "vendor from Dayni Moon, 55,000",
+      "steps": [
+        "09-dayni-arena-vendor"
+      ]
+    },
+    {
+      "id": "weapon-mootator",
+      "group": "Weapons",
+      "name": "Mootator",
+      "desc": "prize for winning every Dayni arena challenge",
+      "steps": [
+        "09-dayni-arena-gladiator"
+      ]
+    },
+    {
+      "id": "weapon-static-barrier",
+      "group": "Weapons",
+      "name": "Static Barrier",
+      "desc": "vendor from Inside Clank, 65,000",
+      "steps": [
+        "11-inside-clank-static-barrier"
+      ]
+    },
+    {
+      "id": "weapon-laser-tracer",
+      "group": "Weapons",
+      "name": "Laser Tracer",
+      "desc": "vendor from Quodrona, 85,000",
+      "steps": [
+        "12-quodrona-laser-tracer"
+      ]
+    },
+    {
+      "id": "weapon-ryno",
+      "group": "Weapons",
+      "name": "RYNO",
+      "desc": "Challenge Mode vendor, 9,999,000",
+      "steps": [
+        "26-cm1-farm-5-ryno"
+      ]
+    },
+    {
+      "id": "weapon-lacerator-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Dual Lacerators (Lacerator V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-acid-bomb-glove-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Acid Detonator (Acid Bomb Glove V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-concussion-gun-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Concussion Cannon (Concussion Gun V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-agents-of-doom-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Agents of Dread (Agents of Doom V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-scorcher-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Incinerator (Scorcher V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-suck-cannon-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Vortex Cannon (Suck Cannon V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-bee-mine-glove-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Killer Bee Mine (Bee Mine Glove V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-sniper-mine-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Deadeye Mine (Sniper Mine V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-shock-rocket-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Electro Rocket (Shock Rocket V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-mootator-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Armoogeddon (Mootator V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-static-barrier-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Repulser Field (Static Barrier V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-laser-tracer-v4",
+      "group": "Weapon levels (V4)",
+      "name": "Optical Maser Array (Laser Tracer V4)",
+      "desc": "level by XP in the story",
+      "steps": [
+        "13-story-cleanup-weapons-v4"
+      ]
+    },
+    {
+      "id": "weapon-ryno-v4",
+      "group": "Weapon levels (V4)",
+      "name": "RYNOCERATOR (RYNO V4)",
+      "desc": "RYNO has 4 levels only",
+      "steps": [
+        "38-final-levels-ryno"
+      ]
+    },
+    {
+      "id": "titan-lacerator",
+      "group": "Titan weapons",
+      "name": "Titan Dual Lacerators",
+      "desc": "CM vendor, 250,000; needs Lacerator at V4",
+      "steps": [
+        "15-cm1-pokitaru-titan-lacerator"
+      ]
+    },
+    {
+      "id": "titan-acid-bomb-glove",
+      "group": "Titan weapons",
+      "name": "Titan Acid Detonator",
+      "desc": "CM vendor, 250,000; needs Acid Bomb Glove at V4",
+      "steps": [
+        "17-cm1-ryllus-kalidon-titan-acid"
+      ]
+    },
+    {
+      "id": "titan-concussion-gun",
+      "group": "Titan weapons",
+      "name": "Titan Concussion Cannon",
+      "desc": "CM vendor, 250,000; needs Concussion Gun at V4",
+      "steps": [
+        "17-cm1-ryllus-kalidon-titan-concussion"
+      ]
+    },
+    {
+      "id": "titan-agents-of-doom",
+      "group": "Titan weapons",
+      "name": "Titan Agents of Dread",
+      "desc": "CM vendor, 250,000; needs Agents of Doom at V4",
+      "steps": [
+        "19-cm1-metalis-dreamtime-titan-agents"
+      ]
+    },
+    {
+      "id": "titan-scorcher",
+      "group": "Titan weapons",
+      "name": "Titan Incinerator",
+      "desc": "CM vendor, 250,000; needs Scorcher at V4",
+      "steps": [
+        "19-cm1-metalis-dreamtime-titan-scorcher"
+      ]
+    },
+    {
+      "id": "titan-suck-cannon",
+      "group": "Titan weapons",
+      "name": "Titan Vortex Cannon",
+      "desc": "CM vendor, 300,000; needs Suck Cannon at V4",
+      "steps": [
+        "20-cm1-moo-challax-titan-suck-cannon"
+      ]
+    },
+    {
+      "id": "titan-bee-mine-glove",
+      "group": "Titan weapons",
+      "name": "Titan Killer Bee Mine",
+      "desc": "CM vendor, 250,000; needs Bee Mine Glove at V4",
+      "steps": [
+        "20-cm1-moo-challax-titan-bee-mine"
+      ]
+    },
+    {
+      "id": "titan-sniper-mine",
+      "group": "Titan weapons",
+      "name": "Titan Deadeye Mine",
+      "desc": "CM vendor, 500,000; needs Sniper Mine at V4",
+      "steps": [
+        "21-cm1-dayni-titan-sniper"
+      ]
+    },
+    {
+      "id": "titan-shock-rocket",
+      "group": "Titan weapons",
+      "name": "Titan Electro Rocket",
+      "desc": "CM vendor, 1,250,000; needs Shock Rocket at V4",
+      "steps": [
+        "22-cm1-farm-1-titan"
+      ]
+    },
+    {
+      "id": "titan-mootator",
+      "group": "Titan weapons",
+      "name": "Titan Armoogeddon",
+      "desc": "CM vendor, 1,500,000; needs Mootator at V4",
+      "steps": [
+        "23-cm1-farm-2-titan"
+      ]
+    },
+    {
+      "id": "titan-static-barrier",
+      "group": "Titan weapons",
+      "name": "Titan Repulser Field",
+      "desc": "CM vendor, 2,500,000; needs Static Barrier at V4",
+      "steps": [
+        "32-cm2-farm-1-titan"
+      ]
+    },
+    {
+      "id": "titan-laser-tracer",
+      "group": "Titan weapons",
+      "name": "Titan Optical Maser Array",
+      "desc": "CM vendor, 3,000,000; needs Laser Tracer at V4",
+      "steps": [
+        "33-cm2-farm-2-titan"
+      ]
+    },
+    {
+      "id": "titan-lacerator-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Dual Lacerators V.4 (Lacerator V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-acid-bomb-glove-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Acid Detonator V.4 (Acid Bomb Glove V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-concussion-gun-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Concussion Cannon V.4 (Concussion Gun V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-agents-of-doom-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Agents of Dread V.4 (Agents of Doom V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-scorcher-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Incinerator V.4 (Scorcher V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-suck-cannon-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Vortex Cannon V.4 (Suck Cannon V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-bee-mine-glove-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Killer Bee Mine V.4 (Bee Mine Glove V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-sniper-mine-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Deadeye Mine V.4 (Sniper Mine V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-shock-rocket-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Electro Rocket V.4 (Shock Rocket V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-mootator-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Armoogeddon V.4 (Mootator V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-static-barrier-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Repulser Field V.4 (Static Barrier V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "titan-laser-tracer-v8",
+      "group": "Titan weapons (V8)",
+      "name": "Titan Optical Maser Array V.4 (Laser Tracer V8)",
+      "desc": "level the Titan version by XP",
+      "steps": [
+        "38-final-levels-titans"
+      ]
+    },
+    {
+      "id": "mod-lacerator-lock-on",
+      "group": "Weapon mods",
+      "name": "Lock-On (Lacerator)",
+      "desc": "Mod vendor: Kalidon, 5,000",
+      "steps": [
+        "03-kalidon-mods"
+      ]
+    },
+    {
+      "id": "mod-lacerator-double-barrel",
+      "group": "Weapon mods",
+      "name": "Double Barrel (Lacerator)",
+      "desc": "Mod vendor: Challax, 30,000",
+      "steps": [
+        "13-story-cleanup-challax-mods"
+      ]
+    },
+    {
+      "id": "mod-concussion-gun-wide-barrel",
+      "group": "Weapon mods",
+      "name": "Wide Barrel (Concussion Gun)",
+      "desc": "Mod vendor: Kalidon, 15,000",
+      "steps": [
+        "03-kalidon-mods"
+      ]
+    },
+    {
+      "id": "mod-concussion-gun-lock-on",
+      "group": "Weapon mods",
+      "name": "Lock-On (Concussion Gun)",
+      "desc": "Mod vendor: Challax, 5,000",
+      "steps": [
+        "13-story-cleanup-challax-mods"
+      ]
+    },
+    {
+      "id": "mod-concussion-gun-charge-up",
+      "group": "Weapon mods",
+      "name": "Charge Up (Concussion Gun)",
+      "desc": "Mod vendor: Challax, 50,000",
+      "steps": [
+        "13-story-cleanup-challax-mods"
+      ]
+    },
+    {
+      "id": "mod-acid-bomb-glove-acid-burn",
+      "group": "Weapon mods",
+      "name": "Acid Burn (Acid Bomb Glove)",
+      "desc": "Mod vendor: Challax, 30,000",
+      "steps": [
+        "13-story-cleanup-challax-mods"
+      ]
+    },
+    {
+      "id": "mod-acid-bomb-glove-epoxy",
+      "group": "Weapon mods",
+      "name": "Epoxy (Acid Bomb Glove)",
+      "desc": "Mod vendor: Challax, 50,000",
+      "steps": [
+        "13-story-cleanup-challax-mods"
+      ]
+    },
+    {
+      "id": "mod-bee-mine-glove-worker",
+      "group": "Weapon mods",
+      "name": "Worker (Bee Mine Glove)",
+      "desc": "Mod vendor: Challax, 5,000",
+      "steps": [
+        "13-story-cleanup-challax-mods"
+      ]
+    },
+    {
+      "id": "mod-shock-rocket-lock-on",
+      "group": "Weapon mods",
+      "name": "Lock-On (Shock Rocket)",
+      "desc": "Mod vendor: Quodrona, 5,000",
+      "steps": [
+        "13-story-cleanup-quodrona-mods"
+      ]
+    },
+    {
+      "id": "mod-shock-rocket-after-shock",
+      "group": "Weapon mods",
+      "name": "After Shock (Shock Rocket)",
+      "desc": "Mod vendor: Quodrona, 25,000",
+      "steps": [
+        "13-story-cleanup-quodrona-mods"
+      ]
+    },
+    {
+      "id": "mod-scorcher-spitfire",
+      "group": "Weapon mods",
+      "name": "Spitfire (Scorcher)",
+      "desc": "Mod vendor: Quodrona, 15,000",
+      "steps": [
+        "13-story-cleanup-quodrona-mods"
+      ]
+    },
+    {
+      "id": "mod-agents-of-doom-launcher",
+      "group": "Weapon mods",
+      "name": "Launcher (Agents of Doom)",
+      "desc": "Mod vendor: Quodrona, 20,000",
+      "steps": [
+        "13-story-cleanup-quodrona-mods"
+      ]
+    },
+    {
+      "id": "mod-sniper-mine-split-beam",
+      "group": "Weapon mods",
+      "name": "Split Beam (Sniper Mine)",
+      "desc": "Mod vendor: Quodrona, 25,000",
+      "steps": [
+        "13-story-cleanup-quodrona-mods"
+      ]
+    },
+    {
+      "id": "mod-suck-cannon-bounce",
+      "group": "Weapon mods",
+      "name": "Bounce (Suck Cannon)",
+      "desc": "Mod vendor: CM Kalidon, 600,000",
+      "steps": [
+        "34-cm2-farm-3-mods"
+      ]
+    },
+    {
+      "id": "mod-agents-of-doom-explosive",
+      "group": "Weapon mods",
+      "name": "Explosive (Agents of Doom)",
+      "desc": "Mod vendor: CM Kalidon, 450,000",
+      "steps": [
+        "34-cm2-farm-3-mods"
+      ]
+    },
+    {
+      "id": "mod-static-barrier-reflection",
+      "group": "Weapon mods",
+      "name": "Reflection (Static Barrier)",
+      "desc": "Mod vendor: CM Kalidon, 250,000",
+      "steps": [
+        "34-cm2-farm-3-mods"
+      ]
+    },
+    {
+      "id": "mod-scorcher-sunflare",
+      "group": "Weapon mods",
+      "name": "Sunflare (Scorcher)",
+      "desc": "Mod vendor: CM Kalidon, 200,000",
+      "steps": [
+        "34-cm2-farm-3-mods"
+      ]
+    },
+    {
+      "id": "mod-bee-mine-glove-hive-bomb",
+      "group": "Weapon mods",
+      "name": "Hive Bomb (Bee Mine Glove)",
+      "desc": "Mod vendor: CM Kalidon, 300,000",
+      "steps": [
+        "34-cm2-farm-3-mods"
+      ]
+    },
+    {
+      "id": "mod-shock-rocket-multi-launcher",
+      "group": "Weapon mods",
+      "name": "Multi Launcher (Shock Rocket)",
+      "desc": "Mod vendor: CM Challax, 2,000,000",
+      "steps": [
+        "36-cm2-farm-5-mod"
+      ]
+    },
+    {
+      "id": "mod-sniper-mine-smart-reflector",
+      "group": "Weapon mods",
+      "name": "Smart Reflector (Sniper Mine)",
+      "desc": "Mod vendor: CM Challax, 750,000",
+      "steps": [
+        "35-cm2-farm-4-mods"
+      ]
+    },
+    {
+      "id": "mod-laser-tracer-pierce",
+      "group": "Weapon mods",
+      "name": "Pierce (Laser Tracer)",
+      "desc": "Mod vendor: CM Challax, 1,250,000",
+      "steps": [
+        "35-cm2-farm-4-mods"
+      ]
+    },
+    {
+      "id": "mod-static-barrier-mirage",
+      "group": "Weapon mods",
+      "name": "Mirage (Static Barrier)",
+      "desc": "Mod vendor: CM Quodrona, 1,250,000",
+      "steps": [
+        "37-cm2-farm-6-mods"
+      ]
+    },
+    {
+      "id": "mod-laser-tracer-ricochet",
+      "group": "Weapon mods",
+      "name": "Ricochet (Laser Tracer)",
+      "desc": "Mod vendor: CM Quodrona, 500,000",
+      "steps": [
+        "37-cm2-farm-6-mods"
+      ]
+    },
+    {
+      "id": "gadget-hypershot",
+      "group": "Gadgets and items",
+      "name": "Hypershot",
+      "desc": "owned from the start",
+      "steps": [
+        "01-pokitaru-starting-kit"
+      ]
+    },
+    {
+      "id": "gadget-sprout-o-matic",
+      "group": "Gadgets and items",
+      "name": "Sprout-O-Matic",
+      "desc": "Ryllus: given by the professor",
+      "steps": [
+        "02-ryllus-sprout-o-matic"
+      ]
+    },
+    {
+      "id": "gadget-shrink-ray",
+      "group": "Gadgets and items",
+      "name": "Shrink Ray",
+      "desc": "Kalidon Skyboard: Learner's Permit",
+      "steps": [
+        "03-kalidon-learners-permit"
+      ]
+    },
+    {
+      "id": "gadget-polarizer",
+      "group": "Gadgets and items",
+      "name": "Polarizer",
+      "desc": "Medical Outpost Omega Skyboard: Interior Decorating",
+      "steps": [
+        "06-moo-metalis-return-interior-decorating"
+      ]
+    },
+    {
+      "id": "gadget-grind-boots",
+      "group": "Gadgets and items",
+      "name": "Grind Boots",
+      "desc": "story item (where it is given: not described by the guides)",
+      "steps": [
+        "03-kalidon-grind-boots"
+      ]
+    },
+    {
+      "id": "gadget-bolt-grabber",
+      "group": "Gadgets and items",
+      "name": "Bolt Grabber",
+      "desc": "Medical Outpost Omega vendor, 5,000",
+      "steps": [
+        "06-moo-metalis-return-vendor"
+      ]
+    },
+    {
+      "id": "gadget-box-breaker",
+      "group": "Gadgets and items",
+      "name": "Box Breaker",
+      "desc": "Medical Outpost Omega vendor, 20,000",
+      "steps": [
+        "06-moo-metalis-return-vendor"
+      ]
+    },
+    {
+      "id": "gadget-pda",
+      "group": "Gadgets and items",
+      "name": "PDA",
+      "desc": "Challax vendor, 50,000",
+      "steps": [
+        "08-technomite-city-vendor"
+      ]
+    },
+    {
+      "id": "gadget-map-o-matic",
+      "group": "Gadgets and items",
+      "name": "Map-O-Matic",
+      "desc": "Dayni Moon vendor, 50,000",
+      "steps": [
+        "09-dayni-arena-vendor"
+      ]
+    },
+    {
+      "id": "skin-tropical-vacation",
+      "group": "Skins",
+      "name": "Tropical Vacation",
+      "desc": "4 titanium bolts",
+      "steps": [
+        "13-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-super-incognito",
+      "group": "Skins",
+      "name": "Super Incognito",
+      "desc": "4 titanium bolts per the disc table; not listed by the PSP guides (verify in the Skins menu)",
+      "steps": [
+        "13-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-plundering-pirate-captain",
+      "group": "Skins",
+      "name": "Plundering Pirate Captain",
+      "desc": "6 titanium bolts",
+      "steps": [
+        "13-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-ratchetzilla",
+      "group": "Skins",
+      "name": "Ratchetzilla",
+      "desc": "6 titanium bolts",
+      "steps": [
+        "13-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-dan",
+      "group": "Skins",
+      "name": "Dan",
+      "desc": "Multiplayer skin",
+      "excluded": "Earned through online multiplayer, which is out of scope (servers closed; intake)"
+    },
+    {
+      "id": "cheat-big-headed-giant-clank",
+      "group": "Cheats",
+      "name": "Big Headed Giant Clank",
+      "desc": "1 skill point",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-big-headed-clank",
+      "group": "Cheats",
+      "name": "Big Headed Clank",
+      "desc": "3 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-big-headed-ratchet",
+      "group": "Cheats",
+      "name": "Big Headed Ratchet",
+      "desc": "5 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-shes-on-fire",
+      "group": "Cheats",
+      "name": "She's On Fire",
+      "desc": "7 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-more-cowbell",
+      "group": "Cheats",
+      "name": "More Cowbell",
+      "desc": "8 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-mirrored-levels",
+      "group": "Cheats",
+      "name": "Mirrored Levels",
+      "desc": "10 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-super-bloom",
+      "group": "Cheats",
+      "name": "Super Bloom",
+      "desc": "12 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-big-headed-enemies",
+      "group": "Cheats",
+      "name": "Big Headed Enemies",
+      "desc": "14 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-weapon-switching",
+      "group": "Cheats",
+      "name": "Weapon Switching",
+      "desc": "16 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-bolt-confusion",
+      "group": "Cheats",
+      "name": "Bolt Confusion",
+      "desc": "20 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-old-timey",
+      "group": "Cheats",
+      "name": "Old Timey",
+      "desc": "24 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-mooo",
+      "group": "Cheats",
+      "name": "Mooo!",
+      "desc": "24 skill points",
+      "steps": [
+        "13-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-climb-the-treehouse",
+      "group": "Cheats",
+      "name": "Climb the Treehouse",
+      "desc": "25 skill points",
+      "steps": [
+        "16-treehouse-1-enter"
+      ]
+    },
+    {
+      "id": "cheat-hardcore-mode",
+      "group": "Cheats",
+      "name": "Hardcore Mode",
+      "desc": "24 skill points",
+      "excluded": "Owner never plays optional Hardcore modes (intake); it also disables saving"
+    },
+    {
+      "id": "clank-metalis-buzzsaw-blitz",
+      "group": "Clank Challenges",
+      "name": "Buzzsaw Blitz",
+      "desc": "Metalis Destruction Derby 1: 1000 bolts",
+      "steps": [
+        "04-metalis-arena-destruction-derby"
+      ]
+    },
+    {
+      "id": "clank-metalis-charge",
+      "group": "Clank Challenges",
+      "name": "CHARGE!",
+      "desc": "Metalis Destruction Derby 2: 2000 bolts",
+      "steps": [
+        "04-metalis-arena-destruction-derby"
+      ]
+    },
+    {
+      "id": "clank-metalis-electric-boogaloo",
+      "group": "Clank Challenges",
+      "name": "Electric Boogaloo",
+      "desc": "Metalis Destruction Derby 3: 3000 bolts",
+      "steps": [
+        "04-metalis-arena-destruction-derby"
+      ]
+    },
+    {
+      "id": "clank-metalis-showdown",
+      "group": "Clank Challenges",
+      "name": "Showdown!",
+      "desc": "Metalis Destruction Derby 4: 4000 bolts",
+      "steps": [
+        "04-metalis-arena-destruction-derby"
+      ]
+    },
+    {
+      "id": "clank-metalis-smasherbots-revenge",
+      "group": "Clank Challenges",
+      "name": "Smasherbot's Revenge",
+      "desc": "Metalis Destruction Derby 5: 5000 bolts + Crystallix Helmet",
+      "steps": [
+        "04-metalis-arena-destruction-derby"
+      ]
+    },
+    {
+      "id": "clank-metalis-little-league",
+      "group": "Clank Challenges",
+      "name": "Little League",
+      "desc": "Metalis Gadgebot Toss 1: 1000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "clank-metalis-varsity-bracket",
+      "group": "Clank Challenges",
+      "name": "Varsity Bracket",
+      "desc": "Metalis Gadgebot Toss 2: 2000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "clank-metalis-collegiate-division",
+      "group": "Clank Challenges",
+      "name": "Collegiate Division",
+      "desc": "Metalis Gadgebot Toss 3: 3000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "clank-metalis-professional-level",
+      "group": "Clank Challenges",
+      "name": "Professional Level",
+      "desc": "Metalis Gadgebot Toss 4: 4000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "clank-metalis-the-uber-finals",
+      "group": "Clank Challenges",
+      "name": "The Uber Finals",
+      "desc": "Metalis Gadgebot Toss 5: 5000 bolts + Crystallix Gloves",
+      "steps": [
+        "04-metalis-arena-gadgebot-toss"
+      ]
+    },
+    {
+      "id": "clank-metalis-take-two-for-the-team",
+      "group": "Clank Challenges",
+      "name": "Take Two For the Team",
+      "desc": "Metalis Gadgebot Survival 1: 1000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "clank-metalis-bridge-the-gap",
+      "group": "Clank Challenges",
+      "name": "Bridge The Gap",
+      "desc": "Metalis Gadgebot Survival 2: 2000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "clank-metalis-of-trapeze-and-teleporters",
+      "group": "Clank Challenges",
+      "name": "Of Trapeze and Teleporters",
+      "desc": "Metalis Gadgebot Survival 3: 3000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "clank-metalis-brain-trip",
+      "group": "Clank Challenges",
+      "name": "Brain Trip",
+      "desc": "Metalis Gadgebot Survival 4: 4000 bolts",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "clank-metalis-nigh-impossible",
+      "group": "Clank Challenges",
+      "name": "Nigh Impossible",
+      "desc": "Metalis Gadgebot Survival 5: 5000 bolts + Sludge Mk. 9 Helmet",
+      "steps": [
+        "04-metalis-arena-gadgebot-survival"
+      ]
+    },
+    {
+      "id": "clank-dayni-welcome-to-dayni",
+      "group": "Clank Challenges",
+      "name": "Welcome to Dayni",
+      "desc": "Dayni Moon Destruction Derby 1: 1000 bolts",
+      "steps": [
+        "09-dayni-arena-derby"
+      ]
+    },
+    {
+      "id": "clank-dayni-round-up",
+      "group": "Clank Challenges",
+      "name": "Round Up!",
+      "desc": "Dayni Moon Destruction Derby 2: 2000 bolts",
+      "steps": [
+        "09-dayni-arena-derby"
+      ]
+    },
+    {
+      "id": "clank-dayni-variety-is-shocking",
+      "group": "Clank Challenges",
+      "name": "Variety Is Shocking",
+      "desc": "Dayni Moon Destruction Derby 3: 3000 bolts",
+      "steps": [
+        "09-dayni-arena-derby"
+      ]
+    },
+    {
+      "id": "clank-dayni-tom-sawyer",
+      "group": "Clank Challenges",
+      "name": "Tom Sawyer",
+      "desc": "Dayni Moon Destruction Derby 4: 4000 bolts",
+      "steps": [
+        "09-dayni-arena-derby"
+      ]
+    },
+    {
+      "id": "clank-dayni-smasherbot-returns",
+      "group": "Clank Challenges",
+      "name": "Smasherbot Returns!",
+      "desc": "Dayni Moon Destruction Derby 5: 5000 bolts",
+      "steps": [
+        "09-dayni-arena-derby"
+      ]
+    },
+    {
+      "id": "clank-dayni-hay-re-we-are",
+      "group": "Clank Challenges",
+      "name": "HAY-re We Are!",
+      "desc": "Dayni Moon Gadgebot Toss 1: 1000 bolts",
+      "steps": [
+        "09-dayni-arena-toss"
+      ]
+    },
+    {
+      "id": "clank-dayni-tri-bomb-tournament",
+      "group": "Clank Challenges",
+      "name": "Tri-bomb Tournament",
+      "desc": "Dayni Moon Gadgebot Toss 2: 2000 bolts",
+      "steps": [
+        "09-dayni-arena-toss"
+      ]
+    },
+    {
+      "id": "clank-dayni-around-the-bend",
+      "group": "Clank Challenges",
+      "name": "A-rooouund the Bend",
+      "desc": "Dayni Moon Gadgebot Toss 3: 3000 bolts",
+      "steps": [
+        "09-dayni-arena-toss"
+      ]
+    },
+    {
+      "id": "clank-dayni-the-thin-bouncy-line",
+      "group": "Clank Challenges",
+      "name": "The Thin Bouncy Line",
+      "desc": "Dayni Moon Gadgebot Toss 4: 4000 bolts",
+      "steps": [
+        "09-dayni-arena-toss"
+      ]
+    },
+    {
+      "id": "clank-dayni-the-ultimate-showdown",
+      "group": "Clank Challenges",
+      "name": "The Ultimate Showdown",
+      "desc": "Dayni Moon Gadgebot Toss 5: 5000 bolts + Mega-Bomb Gloves",
+      "steps": [
+        "09-dayni-arena-toss"
+      ]
+    },
+    {
+      "id": "clank-dayni-twos-a-crowd",
+      "group": "Clank Challenges",
+      "name": "Two's A Crowd",
+      "desc": "Dayni Moon Gadgebot Survival 1: 1000 bolts",
+      "steps": [
+        "09-dayni-arena-survival"
+      ]
+    },
+    {
+      "id": "clank-dayni-reverse-into-victory",
+      "group": "Clank Challenges",
+      "name": "Reverse Into Victory",
+      "desc": "Dayni Moon Gadgebot Survival 2: 2000 bolts",
+      "steps": [
+        "09-dayni-arena-survival"
+      ]
+    },
+    {
+      "id": "clank-dayni-emergency-bridge",
+      "group": "Clank Challenges",
+      "name": "Emergency Bridge",
+      "desc": "Dayni Moon Gadgebot Survival 3: 3000 bolts",
+      "steps": [
+        "09-dayni-arena-survival"
+      ]
+    },
+    {
+      "id": "clank-dayni-leap-of-faith",
+      "group": "Clank Challenges",
+      "name": "Leap of Faith",
+      "desc": "Dayni Moon Gadgebot Survival 4: 4000 bolts",
+      "steps": [
+        "09-dayni-arena-survival"
+      ]
+    },
+    {
+      "id": "clank-dayni-infinite-improbability",
+      "group": "Clank Challenges",
+      "name": "Infinite Improbability",
+      "desc": "Dayni Moon Gadgebot Survival 5: 5000 bolts + Mega-Bomb Boots",
+      "steps": [
+        "09-dayni-arena-survival"
+      ]
+    },
+    {
+      "id": "skyboard-kalidon-learners-permit",
+      "group": "Skyboard races",
+      "name": "Learner's Permit",
+      "desc": "Kalidon: win 1st place; prize Shrink Ray",
+      "steps": [
+        "03-kalidon-learners-permit"
+      ]
+    },
+    {
+      "id": "skyboard-kalidon-speeding-ticket",
+      "group": "Skyboard races",
+      "name": "Speeding Ticket",
+      "desc": "Kalidon: win 1st place; prize bolts (2,500 per S002)",
+      "steps": [
+        "03-kalidon-speeding-ticket"
+      ]
+    },
+    {
+      "id": "skyboard-kalidon-tricky-air",
+      "group": "Skyboard races",
+      "name": "Tricky Air",
+      "desc": "Kalidon: win 1st place; prize bolts (3,500 per S002)",
+      "steps": [
+        "03-kalidon-tricky-air"
+      ]
+    },
+    {
+      "id": "skyboard-kalidon-masters-challenge",
+      "group": "Skyboard races",
+      "name": "Master's Challenge",
+      "desc": "Kalidon: win 1st place; prize Sludge Mk. 9 Gloves",
+      "steps": [
+        "03-kalidon-masters-challenge"
+      ]
+    },
+    {
+      "id": "skyboard-moo-interior-decorating",
+      "group": "Skyboard races",
+      "name": "Interior Decorating",
+      "desc": "Medical Outpost Omega: win 1st place; prize Polarizer",
+      "steps": [
+        "06-moo-metalis-return-interior-decorating"
+      ]
+    },
+    {
+      "id": "skyboard-moo-danger-high-voltage",
+      "group": "Skyboard races",
+      "name": "Danger, High Voltage",
+      "desc": "Medical Outpost Omega: win 1st place; prize bolts (5,500 per S002)",
+      "steps": [
+        "06-moo-metalis-return-high-voltage"
+      ]
+    },
+    {
+      "id": "skyboard-moo-the-vortex",
+      "group": "Skyboard races",
+      "name": "The Vortex",
+      "desc": "Medical Outpost Omega: win 1st place; prize bolts (7,000 per S002)",
+      "steps": [
+        "06-moo-metalis-return-vortex"
+      ]
+    },
+    {
+      "id": "skyboard-moo-vertigo",
+      "group": "Skyboard races",
+      "name": "Vertigo",
+      "desc": "Medical Outpost Omega: win 1st place; prize Electroshock Boots",
+      "steps": [
+        "06-moo-metalis-return-vertigo"
+      ]
+    },
+    {
+      "id": "treehouse-challenge-1",
+      "group": "Treehouse secret challenges",
+      "name": "Treehouse challenge 1: ^_________^",
+      "desc": "High Impact Treehouse TV, Gadgebot Survival, 10,000 bolts (S002)",
+      "steps": [
+        "16-treehouse-1-challenge-1"
+      ]
+    },
+    {
+      "id": "treehouse-challenge-2",
+      "group": "Treehouse secret challenges",
+      "name": "Treehouse challenge 2: (>'.')>",
+      "desc": "High Impact Treehouse TV, Gadgebot Survival, 10,000 bolts (S002)",
+      "steps": [
+        "16-treehouse-1-challenge-2"
+      ]
+    },
+    {
+      "id": "treehouse-challenge-3",
+      "group": "Treehouse secret challenges",
+      "name": "Treehouse challenge 3: (\"\\(.:...:.)/\")",
+      "desc": "High Impact Treehouse TV, Gadgebot Survival, 10,000 bolts (S002)",
+      "steps": [
+        "18-treehouse-2-challenge-3"
+      ]
+    },
+    {
+      "id": "treehouse-challenge-4",
+      "group": "Treehouse secret challenges",
+      "name": "Treehouse challenge 4: \\m/>_<\\m/",
+      "desc": "High Impact Treehouse TV, Gadgebot Survival, 10,000 bolts (S002)",
+      "steps": [
+        "18-treehouse-2-challenge-4"
+      ]
+    },
+    {
+      "id": "health-50",
+      "group": "Health",
+      "name": "Nanotech 50 (story cap)",
+      "desc": "229,500 hero XP",
+      "steps": [
+        "13-story-cleanup-health-50"
+      ]
+    },
+    {
+      "id": "health-75",
+      "group": "Health",
+      "name": "Nanotech 75 (Challenge Mode cap)",
+      "desc": "488,250 hero XP, Challenge Mode",
+      "steps": [
+        "31-cm2-dayni-inside-clank-health"
+      ]
+    }
+  ]
 }

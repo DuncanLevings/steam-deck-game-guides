@@ -4,38 +4,33 @@
   "title": "Ratchet & Clank: Size Matters",
   "series": "ratchet-and-clank",
   "platform": "psp",
-  "edition": "PSP original, with the PS2 port tracked as an alternate edition",
-  "status": "draft",
+  "edition": "PSP original, USA UCUS-98633 v1.01",
+  "status": "complete",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "PPSSPP",
+    "runsVia": "PPSSPP (standalone)",
     "compat": "good",
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Story, then Challenge Mode (twice)",
+    "notes": "No difficulty menu. Challenge Mode makes enemies tougher and adds Titan weapons; a second Challenge Mode is needed only for Chameleon armour. Hardcore Mode is excluded."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
   "mods": [
     {
-      "id": "size-matters-hd-textures",
-      "name": "Size Matters HD texture pack",
-      "summary": "Uses replacement textures in PPSSPP.",
-      "url": "https://www.reddit.com/r/RatchetAndClank/comments/1j1c997/",
-      "changes": [
-        "visual"
+      "id": "balance",
+      "name": "Size Matters balance (PSP port)",
+      "aliases": [
+        "Size Matters Update",
+        "SMU"
       ],
-      "deviceCompat": "unknown"
-    },
-    {
-      "id": "size-matters-update",
-      "name": "Size Matters Update",
-      "summary": "Rebalances weapons and movement in the alternate PS2 edition through PCSX2. The guide targets the PSP edition.",
+      "version": "0.1 (untested)",
       "url": "https://github.com/usernamecipher/size-matters-update",
+      "summary": "A PPSSPP cheat file that ports the weapon-damage changes of a PS2 fan balance patch: per-planet damage for eight weapons, plus a separate code for the final boss. Fire rates and Heli-Pack speed are unchanged.",
       "changes": [
         "rebalance"
       ],
@@ -43,9 +38,253 @@
     }
   ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-pokitaru",
+    "02-ryllus",
+    "03-kalidon",
+    "04-metalis-arena",
+    "05-giant-clank-dreamtime",
+    "06-moo-metalis-return",
+    "07-challax-orbit",
+    "08-technomite-city",
+    "09-dayni-arena",
+    "10-dayni-moon",
+    "11-inside-clank",
+    "12-quodrona",
+    "13-story-cleanup",
+    "14-quodrona-finale",
+    "15-cm1-pokitaru",
+    "16-treehouse-1",
+    "17-cm1-ryllus-kalidon",
+    "18-treehouse-2",
+    "19-cm1-metalis-dreamtime",
+    "20-cm1-moo-challax",
+    "21-cm1-dayni",
+    "22-cm1-farm-1",
+    "23-cm1-farm-2",
+    "24-cm1-farm-3",
+    "25-cm1-farm-4",
+    "26-cm1-farm-5",
+    "27-cm1-finale",
+    "28-cm2-pokitaru-ryllus",
+    "29-cm2-kalidon-dreamtime",
+    "30-cm2-moo-challax",
+    "31-cm2-dayni-inside-clank",
+    "32-cm2-farm-1",
+    "33-cm2-farm-2",
+    "34-cm2-farm-3",
+    "35-cm2-farm-4",
+    "36-cm2-farm-5",
+    "37-cm2-farm-6",
+    "38-final-levels"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-challenge-mode",
+    "04-weapons",
+    "05-armour",
+    "06-gadgets-items",
+    "07-collectibles",
+    "08-clank",
+    "09-skyboard",
+    "10-money-and-farming",
+    "11-balance-changes"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "price",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "v4",
+        "where",
+        "mods"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "got",
+          "label": "Got in",
+          "kind": "text"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Bolts per round",
+          "kind": "text"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Max ammo",
+          "kind": "text"
+        },
+        {
+          "key": "xpLevels",
+          "label": "XP to V2 / V3 / V4",
+          "kind": "text"
+        },
+        {
+          "key": "xpToV4",
+          "label": "XP V1 to V4",
+          "kind": "number"
+        },
+        {
+          "key": "v4",
+          "label": "V4 name",
+          "kind": "text"
+        },
+        {
+          "key": "v4Reached",
+          "label": "V4 by",
+          "kind": "text"
+        },
+        {
+          "key": "titanPrice",
+          "label": "Titan price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "titanBought",
+          "label": "Titan bought in",
+          "kind": "text"
+        },
+        {
+          "key": "titanXp",
+          "label": "Titan XP to V6 / V7 / V8",
+          "kind": "text"
+        },
+        {
+          "key": "v8Reached",
+          "label": "V8 by",
+          "kind": "text"
+        },
+        {
+          "key": "mods",
+          "label": "Mods (price, vendor)",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "armour",
+      "title": "Armour",
+      "file": "data/armour.json",
+      "summaryFields": [
+        "reduction",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "set",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "set",
+          "label": "Set",
+          "kind": "enum"
+        },
+        {
+          "key": "slot",
+          "label": "Slot",
+          "kind": "enum"
+        },
+        {
+          "key": "reduction",
+          "label": "Damage cut (%)",
+          "kind": "number"
+        },
+        {
+          "key": "fullSet",
+          "label": "Full set (%)",
+          "kind": "number"
+        },
+        {
+          "key": "playthrough",
+          "label": "Appears in",
+          "kind": "enum"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "Found in",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "clank-challenges",
+      "title": "Clank Challenges",
+      "file": "data/clank-challenges.json",
+      "summaryFields": [
+        "category",
+        "prize"
+      ],
+      "searchFields": [
+        "name",
+        "arena",
+        "category"
+      ],
+      "fields": [
+        {
+          "key": "arena",
+          "label": "Arena",
+          "kind": "enum"
+        },
+        {
+          "key": "category",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "position",
+          "label": "Position",
+          "kind": "number"
+        },
+        {
+          "key": "goalsToWin",
+          "label": "Goals to win",
+          "kind": "number"
+        },
+        {
+          "key": "prize",
+          "label": "First-win prize",
+          "kind": "text"
+        },
+        {
+          "key": "won",
+          "label": "Won in",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
