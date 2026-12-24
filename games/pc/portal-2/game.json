@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "portal-2",
+  "title": "Portal 2",
+  "series": "portal",
+  "platform": "pc",
+  "edition": "Steam, 2011 original with both free DLCs",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Valve rates it Verified and ProtonDB Platinum. Not tested on the owner's Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu",
+    "notes": "What counts as max is waiting for the owner's approval."
+  },
+  "theme": {
+    "family": "portal"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}
