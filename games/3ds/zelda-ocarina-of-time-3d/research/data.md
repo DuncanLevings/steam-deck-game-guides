@@ -32,7 +32,28 @@ Option 1 is simpler. Azahar's handling of encrypted titles is checked in Stage 2
 
 **Privacy:** a legit ticket can carry the owner's console and eShop IDs. The CIA must never be shared or uploaded.
 
+## Decrypted cartridge image (received 2026-12-24): the working copy
+
+DATA-002. Decoding uses this image, not the CIA. It stays on the owner's D: drive (`D:\Steam Deck Game Files\3DS\`). Read in place with a header parser that streams the zip, so nothing was extracted.
+
+| Field | Value |
+| --- | --- |
+| Container | zip (TorrentZip, No-Intro-style name) holding one `.3ds` |
+| Zip SHA-256 | `2a6e57d2dfcd67dd6c42e309fb18064da5a9adaf4e97a2131b18289c28830566` |
+| `.3ds` size | 536,870,912 bytes (512 MiB card) |
+| `.3ds` MD5 | `0984d51928ce80623354c820c74f3a16` |
+| `.3ds` SHA-256 | `6510135ae6c385994fccdf525824abdf6be7aa473ed11ef5a07ff4601b7b3288` |
+| `.3ds` CRC32 | `2ac8aa30` |
+| NCSD media ID / NCCH program ID | `0004000000033500`, product code `CTR-P-AQEE` (USA) |
+| Partitions | 0: game NCCH, 476,641,280 bytes at 0x4000; 7: system-update data, 5,120,512 bytes. No e-manual partition |
+| Crypto | NCCH flags `0000000001030004`: **NoCrypto**, so ExeFS and RomFS read without keys |
+| Exheader remaster version | 0 |
+
+DATA-001 is resolved for research: the cartridge image is readable.
+
+**Revision.** The CIA's TMD says title version 16 (v0.1.0). The cartridge image's exheader remaster version is 0. These are different fields, so this alone doesn't show whether the two copies are the same build. Settle it in Stage 2 by comparing against ReFramed's USA target (`mods.md`) and the public revision lists. Then pin the build the owner will actually play in Azahar.
+
 ## Revision checks still to do (Stage 2)
 
 - Whether v0.1.0 (title version 16) is the only USA revision, and whether Ocarina ReFramed's USA build targets it (`mods.md`).
-- The tables to decode once the data is readable: item and collectible locations (Gold Skulltulas, Pieces of Heart), Master Quest dungeon differences, damage values, shop prices, text. Each gets a validation check here.
+- The tables to decode from the cartridge image: item and collectible locations (Gold Skulltulas, Pieces of Heart), Master Quest dungeon differences, damage values, shop prices, text. Each gets a validation check here.
