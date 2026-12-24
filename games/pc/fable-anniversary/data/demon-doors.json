@@ -1,0 +1,157 @@
+{
+ "id": "demon-doors",
+ "entries": [
+  {
+   "id": "heroes-guild",
+   "name": "Heroes' Guild",
+   "firstSeen": "03-wasp-menace",
+   "wants": "Light the lamp in front of it",
+   "holds": "Elixir of Life",
+   "step": "[Open the step](step:03-wasp-menace-guild-door)",
+   "variants": {
+    "mod:redux": {
+     "holds": "Three health and three Will potions"
+    }
+   }
+  },
+  {
+   "id": "greatwood-gorge",
+   "name": "Greatwood Gorge",
+   "firstSeen": "17-silver-round",
+   "wants": "Do evil in front of it: eat 10 crunchy chicks",
+   "holds": "Wellow's Pickhammer",
+   "step": "[Open the step](step:17-silver-round-gorge)"
+  },
+  {
+   "id": "greatwood-caves",
+   "name": "Greatwood Caves",
+   "firstSeen": "07-hobbe-cave",
+   "wants": "Show a combat multiplier of 14",
+   "holds": "Cutlass Bluetane",
+   "step": "[Open the step](step:07-hobbe-cave-caves-door)",
+   "variants": {
+    "mod:redux": {
+     "wants": "Show a combat multiplier of 24"
+    }
+   }
+  },
+  {
+   "id": "darkwood-marshes",
+   "name": "Darkwood Marshes",
+   "firstSeen": "05-darkwood",
+   "wants": "Beat its Hobbes",
+   "holds": "Will Dark robes",
+   "step": "[Open the step](step:05-darkwood-marsh-door)",
+   "variants": {
+    "mod:redux": {
+     "holds": "The Murren Greathammer",
+     "step": "[Open the step](step:05-darkwood-marsh-door-redux)",
+     "firstSeen": "05-darkwood"
+    }
+   }
+  },
+  {
+   "id": "darkwood-bordello",
+   "name": "Darkwood Bordello",
+   "firstSeen": "05-darkwood",
+   "wants": "Ten nights of company",
+   "holds": "A hat and an experience augmentation to dig up",
+   "step": "[Open the step](step:05-darkwood-bordello-door)",
+   "variants": {
+    "mod:redux": {
+     "holds": "A hat, the red wig, and an experience augmentation to dig up"
+    }
+   }
+  },
+  {
+   "id": "barrow-fields",
+   "name": "Barrow Fields",
+   "firstSeen": "06-oakvale",
+   "wants": "Be fat",
+   "holds": "Will Master's Elixir",
+   "step": "[Open the step](step:06-oakvale-fat-door)",
+   "variants": {
+    "mod:redux": {
+     "holds": "Will Dark robes and an obsidian katana"
+    }
+   }
+  },
+  {
+   "id": "rose-cottage",
+   "name": "Rose Cottage",
+   "firstSeen": "07-hobbe-cave",
+   "wants": "Give it a red rose or chocolates",
+   "holds": "Will Bright robes",
+   "step": "[Open the step](step:07-hobbe-cave-rose-door)",
+   "variants": {
+    "mod:redux": {
+     "holds": "Potions and a ruby"
+    }
+   }
+  },
+  {
+   "id": "abandoned-road",
+   "name": "Abandoned Road",
+   "firstSeen": "12-arena",
+   "wants": "Wear Bright Plate, then Will Dark, then the bandit outfit",
+   "holds": "The Dollmaster's Mace",
+   "step": "[Open the step](step:12-arena-door)"
+  },
+  {
+   "id": "knothole-glade",
+   "name": "Knothole Glade",
+   "firstSeen": "11-white-balverine",
+   "wants": "One full shot from an ebony bow, or a level 2 Fireball",
+   "holds": "Elixir of Life",
+   "step": "[Open the step](step:11-white-balverine-door)"
+  },
+  {
+   "id": "grey-house",
+   "name": "Grey House",
+   "firstSeen": "15-lady-grey",
+   "wants": "Be married to Lady Grey",
+   "holds": "Ronok the Axe",
+   "step": "[Open the step](step:15-lady-grey-door)"
+  },
+  {
+   "id": "necropolis",
+   "name": "Necropolis",
+   "firstSeen": "25-all-keys",
+   "wants": "Give up every silver key, for good",
+   "holds": "The Bereaver",
+   "step": "[Open the step](step:25-all-keys-door)"
+  },
+  {
+   "id": "witchwood-stones",
+   "name": "Witchwood Stones",
+   "firstSeen": "10-witchwood",
+   "wants": "Spell HITS on the stones",
+   "holds": "The Archaeologist and a cave with a key chest",
+   "step": "[Open the step](step:10-witchwood-stones)"
+  },
+  {
+   "id": "lychfield-graveyard",
+   "name": "Lychfield Graveyard",
+   "firstSeen": "16-lychfield",
+   "wants": "Bring back Nostro's armour",
+   "holds": "The way to the Circle of the Dead",
+   "step": "[Open the step](step:16-lychfield-armour)"
+  },
+  {
+   "id": "headsmans-hill",
+   "name": "Headsman's Hill",
+   "firstSeen": "15-lady-grey",
+   "wants": "Beat Thunder",
+   "holds": "A way back to Gibbet Woods",
+   "step": "[Open the step](step:15-lady-grey-thunder)"
+  },
+  {
+   "id": "lookout-point",
+   "name": "Lookout Point",
+   "firstSeen": "22-fire-heart",
+   "wants": "Carry Jack's Mask",
+   "holds": "The Fire Heart puzzles",
+   "step": "[Open the step](step:22-fire-heart-start)"
+  }
+ ]
+}

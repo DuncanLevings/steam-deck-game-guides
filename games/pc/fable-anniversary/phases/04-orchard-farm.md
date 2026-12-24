@@ -3,7 +3,7 @@ id: 04-orchard-farm
 title: "Orchard Farm"
 spoilerTitle: "Orchard Farm"
 summary: "Protect the farm with a boast on, then clear the Hobbes and open the first key chest."
-est: 80m
+est: 65m
 ---
 
 Two quests in Greatwood, and the first silver chest. Make a world save before each card.
@@ -36,6 +36,7 @@ Done when: **Becoming A Man** and **That's A Real Lunker!** have both unlocked.
 1. Put your clothes back on.
 2. Fish the three ripples at the water. One gives a **silver key** and one an **Elixir of Life**. Drink the elixir.
 3. Open the two chests. One holds **Treasure Clue 5**.
+4. Dig the grave on the farm for a dress. Keep it.
 
 Done when: you have the key, the elixir and the clue.
 :::
@@ -65,7 +66,6 @@ Done when: you have the key.
 ### Open your first silver chest
 1. The silver chest at Greatwood Lake needs **5 keys**. You should have at least that many.
 2. Drink the **Elixir of Life** inside.
-3. Dig the grave in the area for a dress. Keep it.
 
 Done when: **Get It Off Your Chest** unlocks.
 :::

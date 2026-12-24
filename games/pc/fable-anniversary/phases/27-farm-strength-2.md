@@ -10,7 +10,7 @@ Finish the Strength group, then collect the last achievements that need money, f
 
 ::area[The Necropolis]{ends="Physique is at 7"}
 
-::::step{#27-farm-strength-2-grind kind=grind priority=recommended est=45m at="Necropolis" achievement="ach-thats-my-man" learn="hb:14-farming" grants="A finished Strength group, its achievement, and the Sword in the Stone" ifSkipped="You lose That's My Man! and The Harbinger"}
+::::step{#27-farm-strength-2-grind kind=grind priority=recommended est=45m at="Necropolis" achievement="ach-thats-my-man" affects="27-farm-strength-2-sword" learn="hb:14-farming" grants="A finished Strength group, its achievement, and the Sword in the Stone" ifSkipped="You lose That's My Man! and The Harbinger"}
 ### Farm Physique to 7
 1. Repeat the farm from the last phase and drink your remaining **Ages of Might** potions at the top.
 2. General experience may fill the gap now.
@@ -79,7 +79,7 @@ The bordello brings about 570 a day.
 :::
 
 :::variant{when="mod:albion-deeds"}
-Buying shops in Bowerstone North is by far the quickest, once you have the gold.
+You can also buy occupied houses and shops, which pay every day. Compare price and rent on the sign first.
 :::
 
 It also unlocks if you **die once** with no Resurrection Phial left. That costs a little gold and renown.

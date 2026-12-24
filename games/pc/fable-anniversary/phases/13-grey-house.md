@@ -50,7 +50,7 @@ Done when: you have the key and the augmentation.
 Done when: you are paid 5,000 gold.
 ::::
 
-:::step{#13-grey-house-assassin kind=collect priority=recommended est=5m at="Leave Knothole Glade, then come back"}
+:::step{#13-grey-house-assassin kind=collect priority=recommended est=5m at="Leave Knothole Glade, then come back" affects="19-hook-coast-assassin" ifSkipped="The assassin waits for you. You need all of them for Treasure Clue 3"}
 ### Beat the first assassin
 1. Leave the area and return at once.
 2. Follow the hidden path in the **south-east**, near the gates. An assassin attacks at its end.
@@ -59,7 +59,7 @@ Done when: you are paid 5,000 gold.
 Done when: the first of five assassins is dead.
 :::
 
-:::step{#13-grey-house-archery kind=achievement priority=recommended est=15m at="Village gate" achievement="ach-arthur-or-robin" collects="quest-archery-competition,trophy-silver-arrow"}
+:::step{#13-grey-house-archery kind=achievement priority=recommended est=15m at="Village gate" achievement="ach-arthur-or-robin" collects="quest-archery-competition,trophy-silver-arrow" affects="19-hook-coast-pan" ifSkipped="You miss Treasure Clue 4. The frying pan achievement needs all six"}
 ### Beat your archery score twice
 1. Pay 10 gold at the **archery contest** beside the gate. The score to beat is yours from the Guild.
 2. Aim by hand with full draws. Beat it by **a little**, not a lot.
@@ -70,7 +70,7 @@ Done when: you have **Treasure Clue 4**, the **Silver Arrow**, and **Arthur or R
 
 ::area[Two small errands]{ends="you take the Rescue the Archaeologist card"}
 
-:::step{#13-grey-house-lost-trader kind=story priority=recommended est=10m at="The Lost Trader quest" collects="quest-lost-trader"}
+:::step{#13-grey-house-lost-trader kind=story priority=recommended est=10m at="The Lost Trader quest" collects="quest-lost-trader" affects="19-hook-coast-pan" ifSkipped="You miss Treasure Clue 2. The frying pan achievement needs all six"}
 ### Bring the lost trader back
 1. Take **Lost Trader** and enter the **Abandoned Road** from Oakvale.
 2. Kill the ambushes on the way to **Thomas** at the far end.

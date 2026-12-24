@@ -3,7 +3,7 @@ id: 29-encounters
 title: "Three last fights"
 spoilerTitle: "Three last fights"
 summary: "Optional fights that appear after the credits, with their reward chests."
-est: 75m
+est: 60m
 when: mod:post-game-encounters
 ---
 

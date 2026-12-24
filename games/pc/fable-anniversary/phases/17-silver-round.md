@@ -3,7 +3,7 @@ id: 17-silver-round
 title: "Execution Tree and the hunts"
 spoilerTitle: "Silver quests"
 summary: "Three silver quests, and the evil snack the gorge door asks for."
-est: 80m
+est: 60m
 ---
 
 A round of well-paid silver quests before the prison. Teleport back to the Guild and make a world save before each one.
@@ -45,7 +45,7 @@ Done when: he is delivered to Headsman's Hill.
 Done when: she finishes and you are paid 3,500 gold.
 ::::
 
-::::step{#17-silver-round-bounty kind=story priority=recommended est=15m at="The Bounty Hunt quest" collects="quest-bounty-hunt"}
+::::step{#17-silver-round-bounty kind=story priority=recommended est=15m at="The Bounty Hunt quest" collects="quest-bounty-hunt" affects="19-hook-coast-pan" ifSkipped="You miss Treasure Clue 1. The frying pan achievement needs all six"}
 ### Save both hostages
 **Prep:** take **Bounty Hunt** with **Perform Quickly**, 5 minutes. Have your bow ready.
 
@@ -69,13 +69,13 @@ Done when: you have **Treasure Clue 1**.
 :::step{#17-silver-round-gorge kind=collect priority=required est=5m at="Greatwood Gorge" collects="door-greatwood-gorge,weapon-wellows-pickhammer"}
 ### Eat ten crunchy chicks at the gorge door
 1. Stand in front of the Demon Door in **Greatwood Gorge**.
-2. Eat **10 crunchy chicks** in a row. It wants to see evil, and this is the harmless kind.
+2. Eat **10 crunchy chicks** in a row. It wants to see evil, and this costs you only a little alignment.
 3. Take **Wellow's Pickhammer**, a legendary weapon.
 
 Done when: you have the pickhammer.
 :::
 
-:::step{#17-silver-round-doll-redux kind=collect priority=recommended est=2m at="Greatwood Gorge" collects="doll-scarlet-robe" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing"}
+:::step{#17-silver-round-doll-redux kind=collect priority=recommended est=2m at="Greatwood Gorge" collects="doll-scarlet-robe" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing" affects="25-all-keys-dolls" ifSkipped="You miss a Hero Doll and, with it, Fable Heroes"}
 ### Look for the Scarlet Robe doll
 1. Search the old bandit camps in **Greatwood Gorge** for a **Hero Doll**.
 

@@ -14,8 +14,8 @@ The most important choice for a full collection. **Accept Lady Grey whenever she
 ### Look round Bowerstone North
 1. Talk to **Lady Grey** in the square.
 2. No Thunder doll yet? Buy it in **Drago's shop**, along with one **black rose**.
-3. Take the 500 gold from the chest in his back room.
-4. Search the houses for the last book sold only here.
+3. Open the chest in his back room.
+4. Search the houses for two books found only here: **The Trigamist** and **The Tailor's Tragedy**.
 
 Done when: you own the Thunder doll.
 :::
@@ -66,7 +66,7 @@ Done when: you are sent to fight Thunder.
 6. If you left without the key or the chest, load your world save.
 :::
 
-The Demon Door on the hill opens afterwards and leads to Gibbet Woods.
+The Demon Door on the hill opens afterwards and leads to Gibbet Woods. An ordinary chest on **Headsman's Hill** holds an elemental augmentation. Take it on your way.
 
 Done when: you have the helmet, the key and the chest's **mana augmentation**.
 ::::
@@ -111,7 +111,7 @@ Done when: you have the Solus Greatsword, or you've decided to buy it later.
 :::step{#15-lady-grey-first-books kind=info priority=recommended est=1m at="School, Bowerstone South"}
 ### Count your books, but don't hand them in yet
 1. You want 25 different books. Phase 25 hands them all in at once.
-2. Shops in Oakvale, Knothole Glade and Hook Coast sell any you miss for about 200 gold each.
+2. The [book list](db:books) shows where each one lies. Shops sell only six of them, for about 200 gold each. Hook Coast has all six.
 
 Done when: you know how many you hold.
 :::

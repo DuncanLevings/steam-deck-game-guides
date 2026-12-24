@@ -24,6 +24,6 @@ Each one is easiest from the other's side, so the route does them back to back i
 - Spell prices and who can buy **level 4** of good and evil spells.
 - A halo or horns, and how some people treat you.
 - Expressions: good heroes learn polite ones, evil heroes rude ones.
-- Two Demon Doors.
+- One Demon Door, in Greatwood Gorge, wants to see evil.
 
 It doesn't change the story or lock you out of quests.

@@ -50,7 +50,7 @@ Done when: the quest ends and **Hero, Their Health Is Low** has unlocked.
 ### Fish at the Ancient Cullis Gate
 1. Go back from Barrow Fields through Darkwood Weir to the **Ancient Cullis Gate**.
 2. Fish from the **west bridge** for a **silver key**.
-3. Open the chests and barrels in both areas. One holds a lightning augmentation.
+3. Open the chests and barrels in both areas. They hold gold or an augmentation.
 
 Done when: you have the key.
 :::
@@ -92,7 +92,7 @@ Done when: you have the robes.
 Done when: you have the greathammer.
 :::
 
-:::step{#05-darkwood-bordello kind=collect priority=recommended est=15m at="Gate from Darkwood Lake" collects="quest-darkwood-bordello"}
+:::step{#05-darkwood-bordello kind=collect priority=recommended est=15m at="Gate from Darkwood Lake" collects="quest-darkwood-bordello" affects="05-darkwood-bordello-door" ifSkipped="The Demon Door inside stays shut and you lose its rent"}
 ### Win the bordello
 1. Go through the gate from the lake. It opens after the escort.
 2. Buy **six beers** at the bar and give all six to **Mr Grope**, the owner. He falls asleep and mumbles where the deed is.

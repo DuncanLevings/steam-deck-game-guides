@@ -27,3 +27,11 @@ Owner's choice, 2026-12-23: FA: REDUX, the three small fixes and the three extra
 | 60 FPS Menus 2 | **Requires Modded Game mode** (its readme) and so the Modding DLC. REDUX's author reports that mode sometimes fails to load and can freeze the Lost Bay (S4). FA Configurator smooths the HUD, cursor and lists without it. Recommend dropping it: owner decision at the gate |
 
 Skip REDUX's two optional map files for the same reason: they need Modded Game mode.
+
+## Merged build (M4)
+
+- Made 2026-12-23 by `source-notes/tools/build.cjs` into `source-notes/build/Fable Anniversary/` (827 files, about 348 MB, git-ignored). It contains only replacement files, laid out to be copied over an install.
+- Combined: Freeroam, FA: REDUX in the Heroic slot, its Camera Wobble edition, the Knothole Glade record, Post-Game Encounters, and FA Configurator's files. Albion Deeds stays separate, because it is an installer that patches the program.
+- Re-read after writing: apart from the player movement record (camera) and the buyable house record (Knothole Glade), the Heroic file equals REDUX.
+- Post-Game Encounters adds one block to each of Arena, FrescoDome, GraveyardCircle and LostBay on top of REDUX's versions. REDUX already shipped an older FrescoDome block, which was replaced. No object ids clash.
+- No mod program was run and the installed game wasn't changed. The build has never been started.

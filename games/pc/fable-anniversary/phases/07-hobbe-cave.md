@@ -14,7 +14,7 @@ A cave full of Hobbes: a silver quest, your first farming session, and two Demon
 ### Buy Physical Shield and Turncoat
 1. You need **Physical Shield 1** now. Buy **Turncoat 1** as well, for an achievement in the cave.
 2. Bring five or more **Will potions** and one **Ages** potion of any colour.
-3. Make a world save, then take the **Hobbe Cave** card with the **Cave Dweller** boast. You need renown level 3. If you are short, show trophies in the Guild.
+3. Make a world save, then take the **Hobbe Cave** card with the **Cave Dweller** boast. You need renown level 3. If you are short, show trophies in the Guild, or do more of phase 6 first.
 
 Done when: you have both spells and the quest.
 :::
@@ -97,19 +97,19 @@ If the charmed Hobbe dies or the spell ends too soon, leave the room, return and
 Done when: **There Is No Spoon** unlocks.
 ::::
 
-::::step{#07-hobbe-cave-multiplier kind=grind priority=required est=15m at="Main chamber" achievement="ach-combat-evolved" grants="A combat multiplier high enough for one achievement and a Demon Door, plus a lot of experience" learn="hb:03-experience#the-combat-multiplier"}
+::::step{#07-hobbe-cave-multiplier kind=grind priority=required est=15m at="Inside, then at the cave mouth" achievement="ach-combat-evolved" verify="Whether the doors between the cave's own rooms also halve the number isn't stated. To be confirmed while playing" grants="A combat multiplier high enough for one achievement and a Demon Door, plus a lot of experience" learn="hb:03-experience#the-combat-multiplier"}
 ### Build your combat multiplier here
 1. Cast **Physical Shield** before the first fight and keep it up.
-2. Fight without pausing. When a room is empty, step out and back in.
+2. Fight without pausing, and don't go back and forth between areas.
 3. At a multiplier of **20**, drink one **Ages** potion. That is an achievement.
-4. Go on for the Demon Door outside:
+4. Go on for the Demon Door in Greatwood Caves. The last fights just inside the **cave mouth** count most, since every change of area can halve the number.
 
 :::variant{when="!mod:redux"}
-It wants **14** when you reach it. Leaving an area halves the number, so leave with **28** or more.
+It wants **14** when you reach it. Leaving an area halves the number, so step out with **28** or more. Short? Rebuild it on the enemies outside.
 :::
 
 :::variant{when="mod:redux"}
-It wants **24** when you reach it. Leaving an area halves the number, so leave with **48** or more, or bring about 30 and rebuild it on the balverines and troll outside.
+It wants **24** when you reach it. Leaving an area halves the number, so step out with **48** or more, or bring about 30 and rebuild it on the balverines and troll outside.
 :::
 
 Done when: **Combat, Evolved** has unlocked and your multiplier is high enough to leave.

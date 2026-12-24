@@ -1,0 +1,221 @@
+{
+ "id": "legendary-weapons",
+ "entries": [
+  {
+   "id": "solus-greatsword",
+   "name": "Solus Greatsword",
+   "firstSeen": "15-lady-grey",
+   "kind": "Greatsword, heavy",
+   "damage": "285 damage",
+   "step": "[Open the step](step:15-lady-grey-solus)",
+   "variants": {
+    "mod:redux": {
+     "damage": "265 damage"
+    }
+   }
+  },
+  {
+   "id": "the-bereaver",
+   "name": "The Bereaver",
+   "firstSeen": "25-all-keys",
+   "kind": "Light",
+   "damage": "285 damage",
+   "step": "[Open the step](step:25-all-keys-door)",
+   "variants": {
+    "mod:redux": {
+     "kind": "Heavy",
+     "damage": "280 damage"
+    }
+   }
+  },
+  {
+   "id": "the-murren-greathammer",
+   "name": "The Murren Greathammer",
+   "firstSeen": "25-all-keys",
+   "kind": "Greathammer, heavy",
+   "damage": "270 damage",
+   "step": "[Open the step](step:25-all-keys-guild)",
+   "variants": {
+    "mod:redux": {
+     "damage": "304 damage",
+     "step": "[Open the step](step:05-darkwood-marsh-door-redux)",
+     "firstSeen": "05-darkwood"
+    }
+   }
+  },
+  {
+   "id": "skorms-bow",
+   "name": "Skorm's Bow",
+   "firstSeen": "20-two-temples",
+   "kind": "Bow",
+   "step": "[Open the step](step:20-two-temples-skorm)",
+   "notes": "Its damage couldn't be read from the game's files."
+  },
+  {
+   "id": "the-sentinus",
+   "name": "The Sentinus",
+   "firstSeen": "20-two-temples",
+   "kind": "Two-handed, heavy",
+   "damage": "255 damage",
+   "step": "[Open the step](step:20-two-temples-avo)",
+   "variants": {
+    "mod:redux": {
+     "damage": "258 damage"
+    }
+   }
+  },
+  {
+   "id": "the-murren-greataxe",
+   "name": "The Murren Greataxe",
+   "firstSeen": "19-hook-coast",
+   "kind": "Greataxe, heavy",
+   "damage": "240 damage",
+   "step": "[Open the step](step:19-hook-coast-lighthouse)",
+   "variants": {
+    "mod:redux": {
+     "damage": "248 damage"
+    }
+   }
+  },
+  {
+   "id": "avos-tear",
+   "name": "Avo's Tear",
+   "firstSeen": "22-fire-heart",
+   "kind": "Longsword, light",
+   "damage": "230 damage",
+   "step": "[Open the step](step:22-fire-heart-tear)",
+   "variants": {
+    "mod:redux": {
+     "kind": "Longsword, heavy",
+     "damage": "240 damage"
+    }
+   },
+   "notes": "One hero can own only one of these two swords. Restores health and Will, and adds experience."
+  },
+  {
+   "id": "sword-of-aeons",
+   "name": "Sword of Aeons",
+   "firstSeen": "43-second-aeons",
+   "kind": "Longsword, light",
+   "damage": "230 damage",
+   "step": "[Open the step](step:43-second-aeons-jack)",
+   "variants": {
+    "mod:redux": {
+     "kind": "Longsword, heavy",
+     "damage": "240 damage"
+    }
+   },
+   "notes": "One hero can own only one of these two swords. Restores health and Will, and adds experience."
+  },
+  {
+   "id": "arkens-crossbow",
+   "name": "Arken's Crossbow",
+   "firstSeen": "25-all-keys",
+   "kind": "Crossbow",
+   "step": "[Open the step](step:25-all-keys-darkwood)",
+   "notes": "Its damage couldn't be read from the game's files."
+  },
+  {
+   "id": "katana-hiryu",
+   "name": "Katana Hiryu",
+   "firstSeen": "15-lady-grey",
+   "kind": "Katana, light",
+   "damage": "195 damage",
+   "step": "[Open the step](step:15-lady-grey-manor-chest)",
+   "variants": {
+    "mod:redux": {
+     "step": "[Open the step](step:18-bargate-prison-chest)",
+     "firstSeen": "18-bargate-prison"
+    }
+   }
+  },
+  {
+   "id": "the-harbinger",
+   "name": "The Harbinger",
+   "firstSeen": "27-farm-strength-2",
+   "kind": "Longsword, light",
+   "damage": "180 damage",
+   "step": "[Open the step](step:27-farm-strength-2-sword)",
+   "variants": {
+    "mod:redux": {
+     "kind": "Longsword, heavy",
+     "damage": "232 damage"
+    }
+   }
+  },
+  {
+   "id": "the-avenger",
+   "name": "The Avenger",
+   "firstSeen": "25-all-keys",
+   "kind": "Longsword, light",
+   "damage": "180 damage",
+   "step": "[Open the step](step:25-all-keys-bay)",
+   "variants": {
+    "mod:redux": {
+     "kind": "Longsword, heavy",
+     "damage": "270 damage"
+    }
+   }
+  },
+  {
+   "id": "cutlass-bluetane",
+   "name": "Cutlass Bluetane",
+   "firstSeen": "07-hobbe-cave",
+   "kind": "Light",
+   "damage": "165 damage",
+   "step": "[Open the step](step:07-hobbe-cave-caves-door)",
+   "variants": {
+    "mod:redux": {
+     "damage": "178 damage"
+    }
+   }
+  },
+  {
+   "id": "ronok-the-axe",
+   "name": "Ronok the Axe",
+   "firstSeen": "15-lady-grey",
+   "kind": "Axe, light",
+   "damage": "150 damage",
+   "step": "[Open the step](step:15-lady-grey-door)",
+   "variants": {
+    "mod:redux": {
+     "damage": "166 damage"
+    }
+   }
+  },
+  {
+   "id": "the-dollmasters-mace",
+   "name": "The Dollmaster's Mace",
+   "firstSeen": "12-arena",
+   "kind": "Mace, light",
+   "damage": "135 damage",
+   "step": "[Open the step](step:12-arena-door)"
+  },
+  {
+   "id": "wellows-pickhammer",
+   "name": "Wellow's Pickhammer",
+   "firstSeen": "17-silver-round",
+   "kind": "Pickhammer, light",
+   "damage": "120 damage",
+   "step": "[Open the step](step:17-silver-round-gorge)",
+   "variants": {
+    "mod:redux": {
+     "damage": "105 damage"
+    }
+   }
+  },
+  {
+   "id": "orkons-club",
+   "name": "Orkon's Club",
+   "firstSeen": "23-northern-wastes",
+   "kind": "Club, light",
+   "damage": "140 damage",
+   "step": "[Open the step](step:23-northern-wastes-shrine)",
+   "variants": {
+    "mod:redux": {
+     "damage": "190 damage"
+    }
+   }
+  }
+ ]
+}

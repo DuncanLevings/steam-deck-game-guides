@@ -42,7 +42,7 @@ There is no time limit in the story. Your hero ages as you buy abilities, but ag
 - **World save**, outside quests: keeps your hero, items and the world.
 - **Hero save**, during a quest: keeps your hero's experience and gear. The world and quest items go back to the last world save.
 - During gold and silver quests the game saves by itself as you change area.
-- Dying costs renown and gold unless a **Resurrection Phial** revives you on the spot. You can carry nine.
+- Dying costs renown and gold unless a **Resurrection Phial** revives you on the spot. You can carry nine. The store page says Heroic holds them back, so don't count on finding any.
 
 The habit that avoids trouble: finish a quest, make a world save, spend experience, then take the next card. To undo a mistake, load that world save.
 

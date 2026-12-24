@@ -22,7 +22,7 @@ Done when: all four are ready.
 
 ::area[The Necropolis]{ends="Health and Toughness are at 7"}
 
-::::step{#26-farm-strength-1-grind kind=grind priority=recommended est=75m at="Necropolis" learn="hb:03-experience#the-combat-multiplier" grants="Health 7 and Toughness 7, half of the Strength achievement, and a far easier last fight" ifSkipped="You lose That's My Man! and the Sword in the Stone. Bring twice as many potions to the dragon"}
+::::step{#26-farm-strength-1-grind kind=grind priority=recommended est=75m at="Necropolis" affects="27-farm-strength-2-grind,27-farm-strength-2-sword" learn="hb:03-experience#the-combat-multiplier" grants="Health 7 and Toughness 7, half of the Strength achievement, and a far easier last fight" ifSkipped="You lose That's My Man! and the Sword in the Stone. Bring twice as many potions to the dragon"}
 ### Farm Health and Toughness to 7
 1. Raise Physical Shield and hit the big skeletons with **melee**, which gives Strength experience.
 2. Never leave the area. That halves your multiplier.

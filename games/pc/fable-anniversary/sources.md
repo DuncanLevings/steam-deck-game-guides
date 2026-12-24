@@ -7,10 +7,10 @@
 - [S4] FA: REDUX readme — https://www.nexusmods.com/fableanniversary/mods/40 — used for: the mod's changes and install
 - [S5] ProtonDB — https://www.protondb.com/app/288470 — used for: Steam Deck reports
 - [S6] PCGamingWiki — https://www.pcgamingwiki.com/wiki/Fable_Anniversary — used for: settings and save location
+- [S8] Prima, Fable Anniversary eGuide — https://primagames.com/eguides/fable-anniversary-eguide/ — used for: spell effects, puzzle boards, achievement methods
 - [S9] TrueAchievements walkthrough — https://www.trueachievements.com/game/Fable-Anniversary/walkthrough/2 — used for: achievement methods
 - [D] The game's own data files and the chosen mods' files, compared 2026-12-23
 
 ## Conflicts & open questions
-- Whether accepting Return to Hook Coast really cancels open silver quests.
-- What triggers Assassin Attacks and the archery contest.
 - What exactly unlocks Great Balls Of Fire!.
+- The rest is in research/to-confirm.md.

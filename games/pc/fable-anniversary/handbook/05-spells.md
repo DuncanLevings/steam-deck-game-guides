@@ -12,6 +12,8 @@ summary: "What all 18 spells do and which ones carry the game."
 - **Multi Strike:** each blow lands extra times.
 - **Enflame:** a burst around you that knocks enemies back and spares allies.
 
+Costs of every level are in the [ability list](db:abilities).
+
 Learning level 1 of all 18 unlocks an achievement, so buy the cheap ones when you have spare Will experience.
 
 ## Every spell

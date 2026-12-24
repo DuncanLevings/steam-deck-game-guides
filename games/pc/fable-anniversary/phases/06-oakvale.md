@@ -6,7 +6,7 @@ summary: "Meet Maze again, then finish the errands and contests around the coast
 est: 85m
 ---
 
-Your home town again, with three silver keys, a wedding and a Demon Door that likes a big eater.
+Your home town again, with silver keys, a wedding and a Demon Door that likes a big eater.
 
 ::area[Oakvale]{ends="you leave Oakvale"}
 
@@ -83,9 +83,9 @@ Done when: **Marital Relations** unlocks.
 
 :::step{#06-oakvale-sick-child kind=collect priority=recommended est=15m at="Several towns" collects="quest-the-sick-child" missable="Finish it before Trader Massacre in phase 9, which can kill the mushroom seller"}
 ### Collect four blue mushrooms
-1. **Guild Demon Door pond:** you fished this one up in phase 3.
+1. **Guild Demon Door pond:** fish for this one.
 2. **Cyril**, Guild Woods: he gives a poem for **Myra** in Oakvale. Say it is his, then take her answer back.
-3. **Sad woman**, Picnic Area: use funny expressions, such as Fart or Belch, three times.
+3. **Sad woman**, Picnic Area: cheer her up three times with funny expressions, such as **Giggle** or a dance.
 4. **Trader**, Barrow Fields: buy his for 1,500 gold.
 5. Bring all four to the **witch** at Bowerstone Quay, then her potion to the mother in Bowerstone South.
 

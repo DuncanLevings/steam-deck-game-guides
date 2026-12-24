@@ -3,7 +3,7 @@ id: 11-white-balverine
 title: "White Balverine"
 spoilerTitle: "Knothole Glade"
 summary: "Defend Knothole Glade with silver and open its Demon Door."
-est: 70m
+est: 55m
 ---
 
 A village under siege by werewolves. Silver is the answer, and the village gives you some.
@@ -59,7 +59,7 @@ Done when: you have the key.
 Done when: you have the book.
 :::
 
-:::step{#11-white-balverine-doll-redux kind=collect priority=recommended est=2m at="Knothole Glade" collects="doll-whisper" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing"}
+:::step{#11-white-balverine-doll-redux kind=collect priority=recommended est=2m at="Knothole Glade" collects="doll-whisper" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing" affects="25-all-keys-dolls" ifSkipped="You miss a Hero Doll and, with it, Fable Heroes"}
 ### Look for the Whisper doll in the village
 1. Search the edges of Knothole Glade for a **Hero Doll**.
 

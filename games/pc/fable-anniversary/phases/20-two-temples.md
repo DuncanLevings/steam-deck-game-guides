@@ -19,14 +19,14 @@ Each temple rewards you most when you come from the other side. Go evil first, t
 Done when: the recall point is at the chapel.
 :::
 
-::::step{#20-two-temples-skorm kind=collect priority=required est=25m at="Chapel of Skorm, just before midnight" achievement="ach-choosing-my-religion" collects="quest-chapel-of-skorm,weapon-skorms-bow" learn="hb:08-alignment#the-two-temples"}
+::::step{#20-two-temples-skorm kind=collect priority=required est=25m at="Chapel of Skorm, just before midnight" achievement="ach-choosing-my-religion" collects="quest-chapel-of-skorm,weapon-skorms-bow" verifyWhen="mod:redux" verify="Whether the bow is still the gift in this setup wasn't checked. To be confirmed while playing" learn="hb:08-alignment#the-two-temples"}
 ### Sacrifice ten followers for Skorm's Bow
 1. Hire bodyguards in **Bowerstone South**, **Oakvale** or **Twinblade's Camp**, as many as will follow. Never bring anyone you married.
 2. Recall to the chapel and talk to the priest just **before midnight**.
 3. Sacrifice them one at a time. The better you were and the healthier they are, the more it counts.
 
 :::plan
-1. The first sacrifices, while you are still good, are worth most. The bow usually comes from one of these.
+1. The first sacrifices, while you are still good, are worth most. The bow is most likely here.
 2. If it doesn't, try again just before midnight on day 6, 13 or 20, the nights before Sunday.
 3. Go on to **10** in total for the achievement.
 :::
@@ -56,7 +56,7 @@ Done when: **Open Saysamemiddlefinger** unlocks.
 ### Reach the top of beauty or fear
 Either end counts. Watch the two bars on the status screen.
 
-1. **Beauty:** wear your bright clothes or the red apprentice robes. Have a barber give you a normal haircut, normal beard and the **sheriff moustache** from Bowerstone Jail.
+1. **Beauty:** wear your bright clothes or the clothes you wore when you left the Guild. Have a barber give you a normal haircut, normal beard and the **sheriff moustache** from Bowerstone Jail.
 2. **Fear:** wear a full **dark** set and get the darkest tattoos you own.
 
 :::plan
@@ -68,7 +68,7 @@ Done when: **Beauty Or The Beast** unlocks.
 
 ::area[Temple of Avo]{ends="you own the Sentinus"}
 
-:::step{#20-two-temples-avo kind=collect priority=required est=15m at="Temple of Avo, Witchwood" collects="quest-temple-of-avo,weapon-the-sentinus"}
+:::step{#20-two-temples-avo kind=collect priority=required est=15m at="Temple of Avo, Witchwood" collects="quest-temple-of-avo,weapon-the-sentinus" verifyWhen="mod:redux" verify="Whether the sword is still the gift in this setup wasn't checked. To be confirmed while playing"}
 ### Buy your way back to good
 1. Go straight to the **Temple of Avo** while you are still **evil**.
 2. Donate **10,000 gold** at a time. Evil heroes report the sword at 32,000 to 50,000 in total.

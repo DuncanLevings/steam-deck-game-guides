@@ -8,6 +8,8 @@ summary: "How keys, key chests and doors work, and which door to leave until las
 
 There are **30 silver keys**. A silver chest shows how many you must **hold**. Opening it does **not** use them up.
 
+The full lists: [silver keys](db:silver-keys), [key chests](db:key-chests) and [Demon Doors](db:demon-doors).
+
 Keys come from fishing spots, digging spots, contests and hiding places. You need a **fishing rod** (free in phase 3) and a **spade** (200 gold in Bowerstone South).
 
 :::variant{when="!mod:redux"}

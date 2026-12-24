@@ -34,7 +34,7 @@ In return, being hit costs less of your [combat multiplier](hb:03-experience#the
 
 - The **Sword of Aeons, Avo's Tear, the Avenger, the Bereaver** and **the Harbinger** are now **heavy**. They need Physique 3.
 - **The Murren Greathammer** hits hardest of the melee weapons whose numbers could be read.
-- Every augmentation adds about 5% damage besides its own effect, and all of them cost far more. Sharpening costs 30,000 where it was 2,600.
+- Every augmentation adds about 5% damage besides its own effect, and nearly all of them cost far more. Sharpening costs 30,000 where it was 2,600.
 - Health augmentations heal twice as fast. Mana ones are slower.
 
 ## Keys, chests and dolls
@@ -49,9 +49,9 @@ In return, being hit costs less of your [combat multiplier](hb:03-experience#the
 
 - The final battle pays **750,000 gold** where it paid 20,000.
 - Shops rent for far more. A Bowerstone North shop brings 6,500 a day.
-- Some shops buy back for less, so resale tricks are gone.
+- Some shops buy back for less, so resale pays less.
 - Lady Grey now likes **evil, less attractive** heroes. Flirting still works on her whatever you are.
 
 ## What stays the same
 
-Quests, their order, the achievements, the boasts and every Demon Door's condition except the one above.
+The story and its order, the achievements, the boasts and every Demon Door's condition except the one above. Some later silver quests now need more renown before their card appears.

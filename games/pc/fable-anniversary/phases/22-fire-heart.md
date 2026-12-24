@@ -32,7 +32,7 @@ Each step turns a tile over between **Sun** and **Moon**. Make every tile a **Su
 - **Puzzle 3.** Board: SMMS, MSSM, MSSM, MMMM. Route: up 2, right, up, down, right, up, down, right, down 2, left 3.
 - **Puzzle 4.** Board: SMMM, SMMM, SMMM, MSSM. Route: up, down, up, right, up 2, right 2, down, left, down, right, down.
 - **Puzzle 5.** Board: MMMM, MSMS, MSMS, MMMM. Route: up 3, right 2, down 2, right, up 2, down 3, left 3.
-- **Board different?** Let the time run out and look again. One leftover tile needs one more step on it.
+- **Board different?** Let the time run out and look again. Every tile you cross turns too, so don't try to mend one tile. Let the timer reset the board and walk the route again.
 :::
 
 Done when: you have the Fire Heart and the **Fire Heart Band**.
@@ -40,7 +40,7 @@ Done when: you have the Fire Heart and the **Fire Heart Band**.
 
 ::area[The Guild]{ends="you have the sword"}
 
-:::step{#22-fire-heart-tear kind=collect priority=required est=10m at="Maze's Tower and the Guild courtyard" collects="weapon-avos-tear"}
+:::step{#22-fire-heart-tear kind=collect priority=required est=10m at="Maze's Tower and the Guild courtyard" collects="weapon-avos-tear" verifyWhen="mod:redux" verify="Its place wasn't checked in this setup. To be confirmed while playing"}
 ### Claim Avo's Tear
 1. In **Maze's Tower**, read the notes on his **shelves**.
 2. In the Guild courtyard, examine the **empty grave**. Guides disagree on which side it is, so check both.
@@ -65,6 +65,8 @@ Done when: you have Avo's Tear.
 4. Tell the boy to wait while you clear each area.
 5. Give him to his **father**, not his brother.
 :::
+
+Card not on the map? Raise your renown with trophies first.
 
 Done when: you are paid 3,000 gold.
 ::::

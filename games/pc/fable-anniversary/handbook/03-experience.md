@@ -34,6 +34,8 @@ Never drink one as you find it. Keep them all, and drink them together at the to
 
 ## What to buy first
 
+Every cost is in the [ability list](db:abilities).
+
 1. **Physical Shield 1**, then **Slow Time 1** and **Heal Life 1**.
 2. **Physique 3**, which lets you hold heavy weapons properly.
 3. **Health** and **Toughness** to 3 or 4.

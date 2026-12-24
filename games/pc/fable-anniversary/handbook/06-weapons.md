@@ -26,7 +26,7 @@ Families, all of which you should keep one of for an achievement: axe, cleaver, 
 
 ## Legendary weapons
 
-There are 17, and one hero can own 16. Ten unlock an achievement. The best of them:
+There are 17 in the [weapon list](db:legendary-weapons), and one hero can own 16. Ten unlock an achievement. The best of them:
 
 - **Solus Greatsword:** Lady Grey's gift, or bought in Bowerstone North.
 - **The Bereaver:** the Demon Door that takes your keys.
@@ -43,5 +43,5 @@ There are 17, and one hero can own 16. Ten unlock an achievement. The best of th
 5. **From phase 22:** Avo's Tear for farming.
 
 :::variant{when="mod:redux"}
-From phase 5 the **Murren Greathammer** outclasses all of these for heavy hits, once you have Physique 3. The Sentinus and Solus are the next best.
+From phase 5 the **Murren Greathammer** outclasses all of these for heavy hits, once you have Physique 3. Solus and the Sentinus come next, until the **Bereaver** and the **Avenger** in phase 25.
 :::

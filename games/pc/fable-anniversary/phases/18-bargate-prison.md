@@ -15,22 +15,26 @@ A long quest through tunnels, a prison and a sea monster. Loot as you go, since 
 1. In the first big room, red barriers close. Kill the skeletons to open them.
 2. Break the barrels there for an **Ages of Will** potion.
 3. Shoot the slow skeletons from a distance.
-4. Open the three chests by the underground lake for a **sharpening augmentation** and a phial. The middle chest wakes more skeletons.
 
 Done when: you reach the Cliffside Path, outdoors.
 :::
 
-:::step{#18-bargate-prison-key kind=collect priority=required est=5m at="Cliffside Path" collects="key-cliffside-path"}
-### Dig the mushroom ring on the Cliffside Path
+::::step{#18-bargate-prison-key kind=collect priority=required est=5m at="Cliffside Path" collects="key-cliffside-path"}
+### Search the Cliffside Path
 1. Dig in the **ring of mushrooms** for a **silver key**.
-2. Open the ordinary chest for a **lightning augmentation**.
+2. Open the other ordinary chest for a **lightning augmentation**.
+3. Open the chests by the underground **lake** for a phial and a dark helmet.
+
+:::variant{when="!mod:redux"}
+The **middle** chest holds a **sharpening augmentation**, but it wakes skeletons.
+:::
 
 Done when: you have the key.
-:::
+::::
 
 :::step{#18-bargate-prison-chest kind=collect priority=required est=3m at="Cliffside Path" collects="chest-cliffside-path,weapon-katana-hiryu" when="mod:redux"}
 ### Open the 20-key chest on the Cliffside Path
-1. Open the silver chest here for the **Katana Hiryu**, a legendary weapon.
+1. Open the silver chest in the middle of the lake for the **Katana Hiryu**, a legendary weapon. Skeletons may rise around you.
 
 Done when: you have the katana.
 :::

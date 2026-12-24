@@ -28,7 +28,7 @@ Done when: you have seen the barrier.
 Done when: you have the key and the greataxe.
 :::
 
-:::step{#19-hook-coast-assassin kind=collect priority=recommended est=5m at="The bell, north of town" collects="quest-assassin-attacks"}
+:::step{#19-hook-coast-assassin kind=collect priority=recommended est=5m at="The bell, north of town" collects="quest-assassin-attacks" affects="19-hook-coast-pan" ifSkipped="You miss Treasure Clue 3. The frying pan achievement needs all six"}
 ### Beat the last assassin at the bell
 1. Walk up to the **bell** in the north of town. The last assassin appears.
 2. Missing one of the others? They wait in Knothole Glade, Witchwood Cullis Gate, Windmill Hill and Prison Path.
@@ -36,10 +36,10 @@ Done when: you have the key and the greataxe.
 Done when: you have **Treasure Clue 3** and 1,000 gold.
 :::
 
-:::step{#19-hook-coast-hapenny kind=collect priority=recommended est=10m at="Tavern" learn="hb:13-side-games#tavern-games"}
+:::step{#19-hook-coast-hapenny kind=collect priority=recommended est=10m at="Tavern" affects="19-hook-coast-doll" ifSkipped="You may miss a Hero Doll" learn="hb:13-side-games#tavern-games"}
 ### Win Shove Ha'penny
 1. Aim for **32** points. Gentle shots that stop on the **10** strip are safest.
-2. Upstairs, take the two books: **The Sock Method** and **The Dragons**.
+2. Upstairs, search the shelves for **The Dragons** and anything else there.
 
 Done when: you have the prize.
 :::
@@ -51,7 +51,7 @@ Done when: you have the prize.
 Done when: the doll is in your items.
 :::
 
-:::step{#19-hook-coast-doll-redux kind=collect priority=recommended est=2m at="Hook Coast" collects="doll-briar-rose" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing"}
+:::step{#19-hook-coast-doll-redux kind=collect priority=recommended est=2m at="Hook Coast" collects="doll-briar-rose" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing" affects="25-all-keys-dolls" ifSkipped="You miss a Hero Doll and, with it, Fable Heroes"}
 ### Look for the Briar Rose doll
 1. Search the edges of Hook Coast for a **Hero Doll**.
 
@@ -93,6 +93,8 @@ Done when: you have the book.
 3. At Windmill Hill or Gibbet Woods, find **Otto**, the one trader with a **moustache**.
 4. Talk to him, cast **Slow Time**, and run back. Cast it again whenever it ends.
 :::
+
+Card not on the map? Raise your renown with trophies first.
 
 Done when: you have the Trader's Head trophy.
 ::::

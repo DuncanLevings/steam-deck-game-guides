@@ -141,7 +141,7 @@
       "name": "What Are Ya Sellin'?",
       "desc": "Sell at a profit, or steal from a trader",
       "steps": [
-        "03-wasp-menace-sacks"
+        "03b-bowerstone-sacks"
       ]
     },
     {
@@ -181,7 +181,7 @@
       "name": "The Drinking Game",
       "desc": "Drink until you are sick, or get a villager drunk",
       "steps": [
-        "03-wasp-menace-drink"
+        "03b-bowerstone-drink"
       ]
     },
     {
@@ -616,7 +616,7 @@
       "group": "Silver keys",
       "name": "Bowerstone South balcony",
       "steps": [
-        "03-wasp-menace-shops"
+        "03b-bowerstone-shops"
       ],
       "when": "!mod:redux"
     },
@@ -652,7 +652,7 @@
       "group": "Silver keys",
       "name": "Bowerstone Quay barrel",
       "steps": [
-        "03-wasp-menace-quay-key"
+        "03b-bowerstone-quay-key"
       ],
       "when": "mod:redux"
     },
@@ -661,7 +661,7 @@
       "group": "Silver keys",
       "name": "Bowerstone tavern cellar",
       "steps": [
-        "03-wasp-menace-statue"
+        "03b-bowerstone-statue"
       ],
       "when": "mod:redux"
     },
@@ -679,7 +679,7 @@
       "group": "Silver keys",
       "name": "Greatwood Entrance statue chest",
       "steps": [
-        "03-wasp-menace-statue"
+        "03b-bowerstone-statue"
       ],
       "when": "mod:redux"
     },
@@ -1024,7 +1024,7 @@
       "group": "Hero Dolls",
       "name": "Briar Rose",
       "steps": [
-        "03-wasp-menace-doll-vanilla",
+        "03b-bowerstone-doll-vanilla",
         "19-hook-coast-doll-redux"
       ]
     },
@@ -1142,7 +1142,9 @@
       "id": "weapon-sword-of-aeons",
       "group": "Legendary weapons",
       "name": "Sword of Aeons",
-      "steps": []
+      "steps": [
+        "43-second-aeons-jack"
+      ]
     },
     {
       "id": "weapon-arkens-crossbow",
@@ -1461,7 +1463,9 @@
       "id": "quest-execution-tree-rescue",
       "group": "Silver quests",
       "name": "Execution Tree Rescue",
-      "steps": []
+      "steps": [
+        "41-second-mayor-execution"
+      ]
     },
     {
       "id": "quest-darkwood-disturbance",
@@ -1508,7 +1512,7 @@
       "group": "Bronze quests",
       "name": "Beardy Baldy",
       "steps": [
-        "03-wasp-menace-beardy"
+        "03b-bowerstone-beardy"
       ]
     },
     {

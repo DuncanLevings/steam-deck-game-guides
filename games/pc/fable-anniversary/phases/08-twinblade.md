@@ -32,7 +32,7 @@ Shooting each guard with one full draw from far away also works.
 Done when: you are on the Abandoned Road.
 :::
 
-:::step{#08-twinblade-doll-redux kind=collect priority=recommended est=2m at="Clifftop Path" collects="doll-twinblade" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing"}
+:::step{#08-twinblade-doll-redux kind=collect priority=recommended est=2m at="Clifftop Path" collects="doll-twinblade" when="mod:redux" verify="The place comes from the mod's level files. To be confirmed while playing" affects="25-all-keys-dolls" ifSkipped="You miss a Hero Doll and, with it, Fable Heroes"}
 ### Look for the Twinblade doll on the path
 1. Search the Clifftop Path for a small **Hero Doll** lying in the open.
 2. If you miss it now, come back any time from Oakvale.
@@ -100,7 +100,7 @@ Done when: the cache is empty.
 :::step{#08-twinblade-elite kind=story priority=required est=10m at="Elite Camp"}
 ### Open the way to the tent
 1. Break the barrels for an **Ages of Might** potion and a **golden carrot**. Keep the carrot.
-2. Open the two chests for **assassin trousers** and a phial.
+2. Open the two chests for **assassin trousers** and supplies.
 3. Find the bandit who walks beside the **cage** and kill him for its key.
 4. Free the prisoners. They keep the camp busy.
 5. If the tent gate stays shut, kill every bandit left.

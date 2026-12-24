@@ -1,0 +1,448 @@
+{
+ "id": "abilities",
+ "entries": [
+  {
+   "id": "physique",
+   "name": "Physique",
+   "group": "Strength",
+   "effect": "More melee damage. Level 3 lets you hold heavy weapons",
+   "costs": "500 · 1,200 · 3,000 · 9,000 · 24,000 · 45,000 · 86,000",
+   "total": 168700,
+   "tags": [
+    "strength"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,200 · 3,400 · 6,000 · 22,000 · 42,000 · 69,000 · 150,000",
+     "total": 293600
+    }
+   }
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "group": "Strength",
+   "effect": "A longer health bar",
+   "costs": "400 · 1,000 · 2,500 · 6,000 · 13,500 · 28,000 · 58,000",
+   "total": 109400,
+   "tags": [
+    "strength"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,200 · 3,300 · 5,900 · 21,000 · 41,000 · 71,000 · 150,000",
+     "total": 293400
+    }
+   }
+  },
+  {
+   "id": "toughness",
+   "name": "Toughness",
+   "group": "Strength",
+   "effect": "Less damage taken",
+   "costs": "350 · 900 · 1,800 · 4,800 · 9,000 · 19,000 · 38,000",
+   "total": 73850,
+   "tags": [
+    "strength"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,100 · 3,000 · 5,800 · 20,000 · 43,000 · 68,000 · 150,000",
+     "total": 290900
+    }
+   }
+  },
+  {
+   "id": "speed",
+   "name": "Speed",
+   "group": "Skill",
+   "effect": "Faster swings and reloads",
+   "costs": "350 · 800 · 1,800 · 4,600 · 8,700 · 21,400 · 42,000",
+   "total": 79650,
+   "tags": [
+    "skill"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,200 · 3,150 · 5,900 · 21,500 · 43,000 · 71,000 · 150,000",
+     "total": 295750
+    }
+   }
+  },
+  {
+   "id": "accuracy",
+   "name": "Accuracy",
+   "group": "Skill",
+   "effect": "Better aim, more bow damage",
+   "costs": "400 · 1,100 · 2,900 · 8,000 · 20,500 · 39,000 · 81,000",
+   "total": 152900,
+   "tags": [
+    "skill"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,200 · 3,200 · 6,000 · 20,000 · 44,000 · 69,500 · 150,000",
+     "total": 293900
+    }
+   }
+  },
+  {
+   "id": "guile",
+   "name": "Guile",
+   "group": "Skill",
+   "effect": "Better prices, quieter steps, Steal at level 3",
+   "costs": "350 · 900 · 2,200 · 5,000 · 10,500 · 27,400 · 52,000",
+   "total": 98350,
+   "tags": [
+    "skill"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,200 · 3,100 · 5,800 · 22,000 · 44,000 · 71,500 · 150,000",
+     "total": 297600
+    }
+   }
+  },
+  {
+   "id": "magic-power",
+   "name": "Magic Power",
+   "group": "Will",
+   "effect": "A longer Will bar",
+   "costs": "500 · 1,200 · 2,800 · 6,200 · 11,500 · 25,000 · 54,000",
+   "total": 101200,
+   "tags": [
+    "will"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "1,100 · 3,300 · 5,700 · 21,000 · 42,000 · 70,000 · 150,000",
+     "total": 293100
+    }
+   }
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Aims itself and holds enemies still",
+   "costs": "0 · 5,760 · 18,200 · 48,000",
+   "total": 71960,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "0 · 9,000 · 20,000 · 140,000",
+     "total": 169000
+    }
+   }
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "A charged blast",
+   "costs": "500 · 4,500 · 17,800 · 54,000",
+   "total": 76800,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "900 · 12,000 · 24,500 · 140,000",
+     "total": 177400
+    }
+   }
+  },
+  {
+   "id": "enflame",
+   "name": "Enflame",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "A burst around you that spares allies",
+   "costs": "3,600 · 8,500 · 22,000 · 58,000",
+   "total": 92100,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "4,000 · 17,000 · 28,000 · 150,000",
+     "total": 199000
+    }
+   }
+  },
+  {
+   "id": "battle-charge",
+   "name": "Battle Charge",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "A rush that can't be blocked",
+   "costs": "750 · 5,400 · 17,500 · 52,000",
+   "total": 75650,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 15,000 · 25,000 · 150,000",
+     "total": 193000
+    }
+   }
+  },
+  {
+   "id": "multi-strike",
+   "name": "Multi Strike",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Each blow lands extra times",
+   "costs": "1,200 · 4,680 · 15,700 · 43,500",
+   "total": 65080,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 15,000 · 25,000 · 150,000",
+     "total": 193000
+    }
+   }
+  },
+  {
+   "id": "divine-fury",
+   "name": "Divine Fury",
+   "group": "Spell",
+   "side": "Good",
+   "effect": "A slow, huge area strike",
+   "costs": "4,000 · 9,000 · 25,000 · 66,000",
+   "total": 104000,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "4,500 · 18,000 · 33,000 · 166,000",
+     "total": 221500
+    }
+   }
+  },
+  {
+   "id": "infernal-wrath",
+   "name": "Infernal Wrath",
+   "group": "Spell",
+   "side": "Evil",
+   "effect": "A slow, huge area strike",
+   "costs": "4,000 · 9,000 · 25,000 · 66,000",
+   "total": 104000,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "4,500 · 18,000 · 33,000 · 166,000",
+     "total": 221500
+    }
+   }
+  },
+  {
+   "id": "assassin-rush",
+   "name": "Assassin Rush",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Appear behind the target",
+   "costs": "400 · 2,700 · 8,100 · 20,000",
+   "total": 31200,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 12,000 · 22,000 · 144,000",
+     "total": 181000
+    }
+   }
+  },
+  {
+   "id": "berserk",
+   "name": "Berserk",
+   "group": "Spell",
+   "side": "Evil",
+   "effect": "More damage dealt and taken",
+   "costs": "1,600 · 6,210 · 20,500 · 51,000",
+   "total": 79310,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 15,000 · 25,000 · 150,000",
+     "total": 193000
+    }
+   }
+  },
+  {
+   "id": "ghost-sword",
+   "name": "Ghost Sword",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Floating blades that fight for you",
+   "costs": "2,500 · 6,300 · 17,200 · 51,500",
+   "total": 77500,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "2,500 · 11,000 · 24,000 · 144,000",
+     "total": 181500
+    }
+   }
+  },
+  {
+   "id": "heal-life",
+   "name": "Heal Life",
+   "group": "Spell",
+   "side": "Good",
+   "effect": "Heals you and allies nearby",
+   "costs": "2,300 · 5,850 · 15,900 · 49,000",
+   "total": 73050,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,500 · 12,000 · 22,000 · 144,000",
+     "total": 181500
+    }
+   }
+  },
+  {
+   "id": "multi-arrow",
+   "name": "Multi Arrow",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Several homing arrows, each weaker",
+   "costs": "1,000 · 5,140 · 19,500 · 47,000",
+   "total": 72640,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 15,000 · 25,000 · 150,000",
+     "total": 193000
+    }
+   }
+  },
+  {
+   "id": "physical-shield",
+   "name": "Physical Shield",
+   "group": "Spell",
+   "side": "Good",
+   "effect": "Damage drains Will, and hits don't lower your multiplier",
+   "costs": "3,300 · 6,500 · 20,000 · 55,000",
+   "total": 84800,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "5,000 · 25,000 · 50,000 · 175,000",
+     "total": 255000
+    }
+   }
+  },
+  {
+   "id": "drain-life",
+   "name": "Drain Life",
+   "group": "Spell",
+   "side": "Evil",
+   "effect": "Steals health",
+   "costs": "2,800 · 6,750 · 16,500 · 44,000",
+   "total": 70050,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 14,000 · 27,000 · 144,000",
+     "total": 188000
+    }
+   }
+  },
+  {
+   "id": "force-push",
+   "name": "Force Push",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Throws enemies back",
+   "costs": "600 · 3,600 · 12,600 · 40,000",
+   "total": 56800,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "2,500 · 12,000 · 22,000 · 144,000",
+     "total": 180500
+    }
+   }
+  },
+  {
+   "id": "slow-time",
+   "name": "Slow Time",
+   "group": "Spell",
+   "side": "Neither",
+   "effect": "Slows everything but you",
+   "costs": "2,000 · 6,580 · 18,800 · 47,500",
+   "total": 74880,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,500 · 15,000 · 25,000 · 150,000",
+     "total": 193500
+    }
+   }
+  },
+  {
+   "id": "summon",
+   "name": "Summon",
+   "group": "Spell",
+   "side": "Good",
+   "effect": "A wasp that turns into what it kills",
+   "costs": "1,800 · 5,030 · 14,400 · 46,000",
+   "total": 67230,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "3,000 · 12,000 · 22,000 · 144,000",
+     "total": 181000
+    }
+   }
+  },
+  {
+   "id": "turncoat",
+   "name": "Turncoat",
+   "group": "Spell",
+   "side": "Evil",
+   "effect": "An enemy fights for you for a while",
+   "costs": "3,200 · 6,500 · 16,000 · 45,000",
+   "total": 70700,
+   "tags": [
+    "spell"
+   ],
+   "variants": {
+    "mod:redux": {
+     "costs": "2,500 · 12,000 · 22,000 · 144,000",
+     "total": 180500
+    }
+   }
+  }
+ ]
+}

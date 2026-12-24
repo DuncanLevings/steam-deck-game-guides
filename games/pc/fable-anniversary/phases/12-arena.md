@@ -20,6 +20,16 @@ Eight rounds in a row and one duel. This is the only visit where the achievement
 Done when: you are in the anteroom with your potions.
 :::
 
+:::step{#12-arena-shop kind=prep priority=required est=5m at="Arena shop, before the first round" collects="doll-thunder"}
+### Buy the Thunder doll and Bright Plate
+1. Buy the **Thunder doll** for about 200 gold. Bowerstone North sells it too.
+2. Buy the full **Bright Plate**: chest, leggings, gauntlets and boots, about 18,000 gold. Snowspire sells it later if you are short.
+
+Shop **before** the first round, never between rounds. Short of money? Look again after your win, or get the doll in phase 15 and the armour in phase 23.
+
+Done when: you have the doll, or know you will buy it later.
+:::
+
 ::::step{#12-arena-rounds kind=boss priority=required est=30m at="The Arena" achievement="ach-gladiator-ready,ach-are-you-not-entertained" collects="trophy-champions-seal,trophy-king-scorpion-stinger" missable="No second try once the quest is finished"}
 ### Clear every round without a break
 **Prep:** between rounds, always choose to **go on**. One return to the anteroom ends the achievement and resets the prize to 100 gold.
@@ -42,16 +52,6 @@ Done when: you are in the anteroom with your potions.
 
 Done when: **Gladiator, Ready!** and **Are You Not Entertained?!** have both unlocked.
 ::::
-
-:::step{#12-arena-shop kind=prep priority=required est=5m at="Arena shop, any time in the anteroom" collects="doll-thunder"}
-### Buy the Thunder doll and Bright Plate
-1. Buy the **Thunder doll** for about 200 gold. Bowerstone North sells it too.
-2. Buy the full **Bright Plate**: chest, leggings, gauntlets and boots, about 18,000 gold. Snowspire sells it later if you are short.
-
-If the shop is shut after your win, get the doll in phase 15 and the armour in phase 23.
-
-Done when: you have the doll, and the armour if you can pay.
-:::
 
 :::step{#12-arena-news kind=story priority=required est=5m at="After the duel"}
 ### Hear everyone out

@@ -56,7 +56,7 @@ Done when: the installer reports success.
 2. Start a new game on **Heroic** and walk around Oakvale for a minute.
 3. If it crashes on loading, restore your backup, turn the mods off in this app and play unmodded.
 
-The real proof comes later: in this setup the tavern games give augmentations, not dolls. [Phase 3](step:03-wasp-menace-card-pairs) checks it.
+The real proof comes later: in this setup the tavern games give augmentations, not dolls. [Phase 3](step:03b-bowerstone-card-pairs) checks it.
 
 Done when: you can walk around as a boy without a crash.
 :::

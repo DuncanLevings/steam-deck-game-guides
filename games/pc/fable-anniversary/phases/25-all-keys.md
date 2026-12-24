@@ -3,7 +3,7 @@ id: 25-all-keys
 title: "All thirty keys"
 spoilerTitle: "All thirty keys"
 summary: "Finish the books and dolls, then open every key chest and the last door."
-est: 90m
+est: 80m
 ---
 
 A tour of Albion by Cullis Gate. The order matters only at the end: the Necropolis door comes **last**.
@@ -14,7 +14,7 @@ A tour of Albion by Cullis Gate. The order matters only at the end: the Necropol
 ### Give the school 25 books
 1. Give **Headmaster Gout** 25 different books, one after another.
 2. Hand over the good ones first, such as **The Arena** and **A Hero's Journey**. The first nine decide whether you get a bright or a dark hat.
-3. Short of books? Oakvale, Knothole Glade and Hook Coast sell the common ones for about 200 gold each.
+3. Short of books? **Hook Coast** sells six of them for about 200 gold each. The [book list](db:books) shows the rest.
 
 Done when: you have the last **silver key** and **Education Rules The Nation** has unlocked.
 :::
@@ -22,7 +22,7 @@ Done when: you have the last **silver key** and **Education Rules The Nation** h
 ::::step{#25-all-keys-count kind=achievement priority=required est=5m at="Anywhere" achievement="ach-you-are-a-super-player" learn="hb:12-keys-doors"}
 ### Check that you hold 30 keys
 1. Look at your silver key count. It should be **30**.
-2. If one is missing, look through the unticked key steps in earlier phases.
+2. If one is missing, go through the [key list](db:silver-keys).
 
 :::variant{when="mod:redux"}
 Five keys moved in this setup. The ones easiest to forget: the Bowerstone Quay barrels, the tavern cellar, the chest at Greatwood Entrance, the Chapel of Skorm and west Oakvale.
@@ -87,7 +87,7 @@ Done when: you've checked all four places.
 
 :::step{#25-all-keys-bay kind=collect priority=required est=5m at="The Lost Bay" collects="chest-the-lost-bay,weapon-the-avenger"}
 ### Open the Lost Bay chest
-1. Open the **30-key** chest for **The Avenger**, a legendary weapon, and six gems.
+1. Open the **30-key** chest for **The Avenger**, a legendary weapon, and six gems. Save somewhere else, not in the Lost Bay.
 
 Done when: you have The Avenger.
 :::

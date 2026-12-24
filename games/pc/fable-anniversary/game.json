@@ -5,8 +5,9 @@
   "series": "fable",
   "platform": "pc",
   "edition": "Steam (app 288470, build 434572)",
-  "status": "draft",
-  "writtenThrough": null,
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "44-second-ending",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam, Proton",
@@ -113,6 +114,7 @@
     "01-birthday-gift",
     "02-guild-training",
     "03-wasp-menace",
+    "03b-bowerstone",
     "04-orchard-farm",
     "05-darkwood",
     "06-oakvale",
@@ -171,6 +173,209 @@
     "13-side-games",
     "14-farming"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "silver-keys",
+      "title": "Silver keys",
+      "file": "data/silver-keys.json",
+      "summaryFields": [
+        "how"
+      ],
+      "searchFields": [
+        "name",
+        "how"
+      ],
+      "fields": [
+        {
+          "key": "how",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "step",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "key-chests",
+      "title": "Silver key chests",
+      "file": "data/key-chests.json",
+      "summaryFields": [
+        "keys",
+        "holds"
+      ],
+      "searchFields": [
+        "name",
+        "holds"
+      ],
+      "fields": [
+        {
+          "key": "keys",
+          "label": "Keys to hold",
+          "kind": "text"
+        },
+        {
+          "key": "holds",
+          "label": "Contents",
+          "kind": "text"
+        },
+        {
+          "key": "step",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "demon-doors",
+      "title": "Demon Doors",
+      "file": "data/demon-doors.json",
+      "summaryFields": [
+        "wants",
+        "holds"
+      ],
+      "searchFields": [
+        "name",
+        "wants",
+        "holds"
+      ],
+      "fields": [
+        {
+          "key": "wants",
+          "label": "What it wants",
+          "kind": "text"
+        },
+        {
+          "key": "holds",
+          "label": "Behind it",
+          "kind": "text"
+        },
+        {
+          "key": "step",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "abilities",
+      "title": "Abilities and spells",
+      "file": "data/abilities.json",
+      "summaryFields": [
+        "group",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "side",
+          "label": "Good or evil",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "costs",
+          "label": "Experience, level by level",
+          "kind": "text"
+        },
+        {
+          "key": "total",
+          "label": "Total",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "legendary-weapons",
+      "title": "Legendary weapons",
+      "file": "data/legendary-weapons.json",
+      "summaryFields": [
+        "kind",
+        "damage"
+      ],
+      "searchFields": [
+        "name",
+        "kind"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Before augmentations",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        },
+        {
+          "key": "step",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "trophies",
+      "title": "Trophies",
+      "file": "data/trophies.json",
+      "summaryFields": [
+        "step"
+      ],
+      "searchFields": [
+        "name"
+      ],
+      "fields": [
+        {
+          "key": "step",
+          "label": "Where it comes from",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "title": "Books for the school",
+      "file": "data/books.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "If it is missing",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

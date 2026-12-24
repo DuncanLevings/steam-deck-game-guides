@@ -1,0 +1,242 @@
+{
+ "id": "key-chests",
+ "entries": [
+  {
+   "id": "greatwood-lake",
+   "name": "Greatwood Lake",
+   "firstSeen": "04-orchard-farm",
+   "keys": "5 keys",
+   "holds": "Elixir of Life",
+   "step": "[Open the step](step:04-orchard-farm-chest)"
+  },
+  {
+   "id": "hobbe-cave-larder",
+   "name": "Hobbe Cave larder",
+   "firstSeen": "07-hobbe-cave",
+   "keys": "5 keys",
+   "holds": "Will Master's Elixir",
+   "step": "[Open the step](step:07-hobbe-cave-larder)"
+  },
+  {
+   "id": "grey-house",
+   "name": "Grey House",
+   "firstSeen": "13-grey-house",
+   "keys": "10 keys",
+   "holds": "Sharpening augmentation",
+   "step": "[Open the step](step:13-grey-house-loot)",
+   "variants": {
+    "mod:redux": {
+     "holds": "Silver augmentation"
+    }
+   }
+  },
+  {
+   "id": "circle-of-the-dead",
+   "name": "Circle of the Dead",
+   "firstSeen": "16-lychfield",
+   "keys": "10 keys",
+   "holds": "Piercing augmentation",
+   "step": "[Open the step](step:16-lychfield-circle)",
+   "variants": {
+    "mod:redux": {
+     "holds": "Piercing and sharpening augmentations"
+    }
+   }
+  },
+  {
+   "id": "darkwood-lake",
+   "name": "Darkwood Lake",
+   "firstSeen": "25-all-keys",
+   "keys": "15 keys",
+   "holds": "Arken's Crossbow",
+   "step": "[Open the step](step:25-all-keys-darkwood)",
+   "variants": {
+    "mod:redux": {
+     "keys": "20 keys"
+    }
+   }
+  },
+  {
+   "id": "witchwood-stones-cave",
+   "name": "Witchwood Stones cave",
+   "firstSeen": "10-witchwood",
+   "keys": "15 keys",
+   "holds": "Health augmentation",
+   "step": "[Open the step](step:10-witchwood-cave)",
+   "variants": {
+    "mod:redux": {
+     "holds": "Will Bright robes and an ebony repeating crossbow"
+    }
+   }
+  },
+  {
+   "id": "headsmans-cave",
+   "name": "Headsman's Cave",
+   "firstSeen": "15-lady-grey",
+   "keys": "15 keys",
+   "holds": "Mana augmentation",
+   "step": "[Open the step](step:15-lady-grey-thunder)"
+  },
+  {
+   "id": "hook-coast-lighthouse",
+   "name": "Hook Coast lighthouse",
+   "firstSeen": "19-hook-coast",
+   "keys": "15 keys",
+   "holds": "The Murren Greataxe",
+   "step": "[Open the step](step:19-hook-coast-lighthouse)"
+  },
+  {
+   "id": "heroes-guild",
+   "name": "Heroes' Guild",
+   "firstSeen": "25-all-keys",
+   "keys": "20 keys",
+   "holds": "The Murren Greathammer",
+   "step": "[Open the step](step:25-all-keys-guild)",
+   "variants": {
+    "mod:redux": {
+     "holds": "One Ages potion of each colour",
+     "step": "[Open the step](step:25-all-keys-guild-redux)",
+     "firstSeen": "25-all-keys"
+    }
+   }
+  },
+  {
+   "id": "necropolis",
+   "name": "Necropolis",
+   "firstSeen": "25-all-keys",
+   "keys": "25 keys",
+   "holds": "Archon's Battle Armour, five pieces",
+   "step": "[Open the step](step:25-all-keys-armour)",
+   "variants": {
+    "mod:redux": {
+     "keys": "30 keys"
+    }
+   }
+  },
+  {
+   "id": "the-lost-bay",
+   "name": "The Lost Bay",
+   "firstSeen": "25-all-keys",
+   "keys": "30 keys",
+   "holds": "The Avenger and six gems",
+   "step": "[Open the step](step:25-all-keys-bay)"
+  },
+  {
+   "id": "bowerstone-manor",
+   "name": "Bowerstone Manor",
+   "when": "!mod:redux",
+   "firstSeen": "15-lady-grey",
+   "keys": "15 keys",
+   "holds": "Katana Hiryu",
+   "step": "[Open the step](step:15-lady-grey-manor-chest)"
+  },
+  {
+   "id": "fisher-creek",
+   "name": "Fisher Creek",
+   "when": "mod:redux",
+   "firstSeen": "04-orchard-farm",
+   "keys": "5 keys",
+   "holds": "Three health potions, leather gauntlets",
+   "step": "[Open the step](step:04-orchard-farm-fisher-chest)"
+  },
+  {
+   "id": "abandoned-road",
+   "name": "Abandoned Road",
+   "when": "mod:redux",
+   "firstSeen": "08-twinblade",
+   "keys": "10 keys",
+   "holds": "A wizard hat",
+   "step": "[Open the step](step:08-twinblade-road-chest)"
+  },
+  {
+   "id": "lookout-point",
+   "name": "Lookout Point",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "10 keys",
+   "holds": "Diamond, health potion, Will potion, 500 gold",
+   "step": "[Open the step](step:25-all-keys-tour)"
+  },
+  {
+   "id": "twinblades-tent",
+   "name": "Twinblade's Tent",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "15 keys",
+   "holds": "Two amethysts and two diamonds",
+   "step": "[Open the step](step:25-all-keys-tour)"
+  },
+  {
+   "id": "greatwood-cullis-gate",
+   "name": "Greatwood Cullis Gate",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "15 keys",
+   "holds": "Plate armour, Resurrection Phial, diamond, 5,000 gold",
+   "step": "[Open the step](step:25-all-keys-tour)"
+  },
+  {
+   "id": "outside-knothole-glade",
+   "name": "Outside Knothole Glade",
+   "when": "mod:redux",
+   "firstSeen": "11-white-balverine",
+   "keys": "15 keys",
+   "holds": "A bandit lieutenant's sword, 2,000 gold",
+   "step": "[Open the step](step:11-white-balverine-chest)"
+  },
+  {
+   "id": "gibbet-woods",
+   "name": "Gibbet Woods",
+   "when": "mod:redux",
+   "firstSeen": "14-bowerstone-jail",
+   "keys": "20 keys",
+   "holds": "Scythe's weapon; health, mana and silver augmentations",
+   "step": "[Open the step](step:14-bowerstone-jail-gibbet-chest)"
+  },
+  {
+   "id": "oakvale-west",
+   "name": "Oakvale west",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "20 keys",
+   "holds": "A legendary repeating crossbow",
+   "step": "[Open the step](step:25-all-keys-tour)"
+  },
+  {
+   "id": "cliffside-path",
+   "name": "Cliffside Path",
+   "when": "mod:redux",
+   "firstSeen": "18-bargate-prison",
+   "keys": "20 keys",
+   "holds": "Katana Hiryu",
+   "step": "[Open the step](step:18-bargate-prison-chest)"
+  },
+  {
+   "id": "witchwood-cullis-gate",
+   "name": "Witchwood Cullis Gate",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "25 keys",
+   "holds": "Thunder's sword, amethyst, 10,000 gold",
+   "step": "[Open the step](step:25-all-keys-tour)"
+  },
+  {
+   "id": "bowerstone-quay-barns",
+   "name": "Bowerstone Quay barns",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "30 keys",
+   "holds": "Twelve crystal weapons, 50,000 gold",
+   "step": "[Open the step](step:25-all-keys-thirty)"
+  },
+  {
+   "id": "lychfield-graveyard",
+   "name": "Lychfield Graveyard",
+   "when": "mod:redux",
+   "firstSeen": "25-all-keys",
+   "keys": "30 keys",
+   "holds": "Elixir of Life, Will Master's Elixir, 100,000 gold",
+   "step": "[Open the step](step:25-all-keys-thirty)"
+  }
+ ]
+}

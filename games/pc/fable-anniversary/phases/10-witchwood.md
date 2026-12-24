@@ -19,10 +19,10 @@ Maze sends you to Witchwood. Two odd achievements are easiest here, while a trol
 Done when: you are in Witchwood with both spells.
 :::
 
-:::step{#10-witchwood-moonfish kind=collect priority=recommended est=5m at="Witchwood Cullis Gate"}
+:::step{#10-witchwood-moonfish kind=collect priority=recommended est=5m at="Witchwood Cullis Gate" affects="15-lady-grey-moonfish" ifSkipped="Eat a golden carrot at night instead"}
 ### Fish up the moonfish
 1. Fish the ripple near the gate for a **moonfish**. Keep it. Don't eat it.
-2. Open the chest for a **Resurrection Phial**.
+2. Open the chest. It holds a phial or an **Ages of Might** potion.
 3. By a barrel, pick up an **Ages of Will** potion and the book **The Guild of Zeroes**.
 
 Done when: you have the moonfish.
@@ -84,7 +84,7 @@ Done when: he has told you about Jack of Blades and left.
 :::step{#10-witchwood-cave kind=collect priority=required est=5m at="Behind the door" collects="chest-witchwood-stones-cave"}
 ### Empty the cave and its 15-key chest
 1. Open the silver chest. It needs **15 keys**, and you should have them.
-2. Take the three books, the gems and the phial.
+2. Take the books, the gems and the potions or phial.
 
 Short of keys? Come back in phase 25.
 
