@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "dead-island-definitive-edition",
+  "title": "Dead Island Definitive Edition",
+  "series": "dead-island",
+  "platform": "pc",
+  "edition": "Steam, Definitive Edition",
+  "status": "complete",
+  "writtenThrough": "48-co-op",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Proton on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Valve rates it Playable for its button icons. Not tested on the owner’s Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "One fixed difficulty, with One Punch Mode off",
+    "notes": "No campaign difficulty setting found. Enemies follow your level."
+  },
+  "theme": {
+    "family": "dead-island"
+  },
+  "cover": "media/cover.webp",
+  "mods": [
+    {
+      "id": "dide-patch",
+      "name": "Unofficial DIDE Patch",
+      "url": "https://www.nexusmods.com/deadisland/mods/34",
+      "summary": "Rebalance: weapons and quest XP keep up with your level, better loot, cheaper repairs.",
+      "changes": [
+        "rebalance"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not tested"
+    },
+    {
+      "id": "prison-loot",
+      "name": "Unofficial Patch (vendors and laboratory)",
+      "url": "https://www.nexusmods.com/deadisland/mods/40",
+      "summary": "Restores the missing loot list of the last map, the prison roof.",
+      "changes": [
+        "new-content"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not tested"
+    },
+    {
+      "id": "essential-fix",
+      "name": "Essential Fix",
+      "url": "https://www.nexusmods.com/deadisland/mods/29",
+      "summary": "Removes blur, bloom and gun recoil, widens the view, quicker movement.",
+      "changes": [
+        "qol",
+        "visual"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not tested"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-resort-start",
+    "02-lifeguard-tower",
+    "03-lighthouse",
+    "04-hotel-bungalows",
+    "05-diamond-beach",
+    "06-south-road",
+    "07-hotel-lock-in",
+    "08-act-1-finale",
+    "09-arena-first-visit",
+    "10-church",
+    "11-pump-station",
+    "12-riverside",
+    "13-warehouse",
+    "14-nicks-hub",
+    "15-cerberus",
+    "16-sewers",
+    "17-supermarket",
+    "18-city-hall-return",
+    "19-police-station",
+    "20-act-2-finale",
+    "21-river-village",
+    "22-jungle-west",
+    "23-overpass-camp",
+    "24-overpass-camp-2",
+    "25-laboratory-1",
+    "26-laboratory-2",
+    "27-laboratory-3",
+    "28-tombs",
+    "29-before-the-prison",
+    "30-arena-a",
+    "31-arena-others",
+    "32-arena-counters",
+    "33-prison-1",
+    "34-prison-2",
+    "35-prison-3",
+    "36-ryder-city",
+    "37-ryder-prison-1",
+    "38-ryder-prison-2",
+    "39-xian-mei",
+    "40-logan",
+    "41-purna",
+    "42-new-game-plus",
+    "43-ng-city",
+    "44-ng-jungle",
+    "45-ng-laboratory",
+    "46-ng-prison",
+    "47-level-60",
+    "48-co-op"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-enemies",
+    "04-sam-b",
+    "05-weapons",
+    "06-money-and-workbenches",
+    "07-weapon-mods",
+    "08-travel-and-quests",
+    "09-collectables",
+    "10-patched-balance",
+    "11-arena",
+    "12-ryder-white",
+    "13-other-characters",
+    "14-new-game-plus"
+  ],
+  "databases": [
+    {
+      "id": "blueprints",
+      "title": "Blueprints",
+      "file": "data/blueprints.json",
+      "summaryFields": [
+        "type",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "parts",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "parts",
+          "label": "Parts",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Cost ($)",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "who",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "who",
+          "label": "Character",
+          "kind": "enum"
+        },
+        {
+          "key": "tree",
+          "label": "Tree",
+          "kind": "enum"
+        },
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "number"
+        },
+        {
+          "key": "ranks",
+          "label": "Ranks",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "weapons",
+      "title": "Weapon types",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "kind",
+        "damage"
+      ],
+      "searchFields": [
+        "name",
+        "kind"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Class",
+          "kind": "enum"
+        },
+        {
+          "key": "hands",
+          "label": "Hands",
+          "kind": "enum"
+        },
+        {
+          "key": "damage",
+          "label": "Base damage figure",
+          "kind": "number"
+        },
+        {
+          "key": "from",
+          "label": "Found from level",
+          "kind": "number"
+        },
+        {
+          "key": "upto",
+          "label": "Found up to level",
+          "kind": "number"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

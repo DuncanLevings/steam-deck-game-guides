@@ -1,0 +1,11 @@
+# 02-lifeguard-tower
+- Quest steps, order and rewards: act1a_side_quest.xml and act1a.txt. Spots in words: W03 C11 to C14, C22, C23, checked with W10 and W01.
+- Positions read from act1a.exp (x grows east, z grows south): used for play order and directions.
+- Hank only repairs the car when the player is over 37 m away, then wants a second talk (__ACT1A_Car_Repair_End).
+- Ambulance below Anne's bungalow holds the bag, 2 bandages and painkillers; the infirmary 1 bandage and painkillers; Bungalow 6 one bandage (act1a.exp).
+- The quest text puts the ambulance in the Diamond Bungalows. The object is in the Golden Bungalows, as W03 says.
+- ID card 11: W10 says west of Bungalow 14, W07 east. The map position is west.
+- ID card 4 towel: W03 yellow, W05, W07 and W10 blue. The step names the newspaper instead of a colour.
+- Order changed from the plan: the sweep comes before Bungalow 6, because Jessica rides from there. The bag, necklace and The Lost are handed in with one fast travel.
+- Lighthouse fast travel: the hub unlocks while following Colin (James_Q1).
+- A Thug spawner called Thug_Hank stands by the eastern wreck. Its spawn condition wasn't read, so the text says "can be".

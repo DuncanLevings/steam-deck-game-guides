@@ -1,0 +1,868 @@
+{
+  "id": "weapons",
+  "entries": [
+    {
+      "id": "melee-brassknucklesbadass",
+      "name": "Badass Brass Knuckles",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-ban",
+      "name": "Ban",
+      "kind": "Blunt",
+      "damage": 66,
+      "hands": "One"
+    },
+    {
+      "id": "melee-baseballbat",
+      "name": "Baseball Bat",
+      "kind": "Blunt",
+      "damage": 55,
+      "hands": "Two",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-baseballbatbig",
+      "name": "Big Baseball Bat",
+      "kind": "Blunt",
+      "damage": 55,
+      "hands": "Two",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-bluntspeaker",
+      "name": "Blunt Speaker",
+      "kind": "Blunt",
+      "damage": 55,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-leg-bouncerspal",
+      "name": "Bouncer's Pal",
+      "kind": "Blunt",
+      "damage": 55,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-brassknuckles",
+      "name": "Brass Knuckles",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-brassknucklesbrutal",
+      "name": "Brutal Brass Knuckles",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-sledgehammerconst",
+      "name": "Construction Hammer",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-crowbar",
+      "name": "Crowbar",
+      "kind": "Blunt",
+      "damage": 88,
+      "hands": "One"
+    },
+    {
+      "id": "melee-macecudgel",
+      "name": "Cudgel",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "One"
+    },
+    {
+      "id": "melee-maceexotic",
+      "name": "Exotic Mace",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "One"
+    },
+    {
+      "id": "melee-maceflanged",
+      "name": "Flanged Mace",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "One"
+    },
+    {
+      "id": "melee-leg-gabrielssledgehammer",
+      "name": "Gabriel's Sledgehammer",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-hammer",
+      "name": "Hammer",
+      "kind": "Blunt",
+      "damage": 66,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-bo",
+      "name": "Hanbo",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-heavybaton",
+      "name": "Heavy Baton",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-brassknucklesheavy",
+      "name": "Heavy Brass Knuckles",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-hammerheavy",
+      "name": "Heavy Hammer",
+      "kind": "Blunt",
+      "damage": 66,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-maceheavystar",
+      "name": "Heavy Morning Star",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "One"
+    },
+    {
+      "id": "melee-heavywrench",
+      "name": "Heavy Wrench",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "Two",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-homerun",
+      "name": "Home Run",
+      "kind": "Blunt",
+      "damage": 55,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-leg-italianplumber",
+      "name": "Italian Plumber",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-kanabo",
+      "name": "Kanabo",
+      "kind": "Blunt",
+      "damage": 98,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-brassknuckleslight",
+      "name": "Light Brass Knuckles",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-leg-m-c",
+      "name": "M.C.",
+      "kind": "Blunt",
+      "damage": 66,
+      "hands": "One"
+    },
+    {
+      "id": "melee-mace",
+      "name": "Mace",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "One"
+    },
+    {
+      "id": "melee-sledgehammermaul",
+      "name": "Maul",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-metalbaseballbat",
+      "name": "Metal Baseball Bat",
+      "kind": "Blunt",
+      "damage": 55,
+      "hands": "Two",
+      "from": 14
+    },
+    {
+      "id": "melee-metalbaton",
+      "name": "Metal Baton",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-kanabometal",
+      "name": "Metal Kanabo",
+      "kind": "Blunt",
+      "damage": 98,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-macemorningstar",
+      "name": "Morning Star",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "One"
+    },
+    {
+      "id": "melee-hammernail",
+      "name": "Nail Hammer",
+      "kind": "Blunt",
+      "damage": 66,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-leg-pickofdestiny",
+      "name": "Pick of Destiny",
+      "kind": "Blunt",
+      "damage": 98,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-pickaxe",
+      "name": "Pickaxe",
+      "kind": "Blunt",
+      "damage": 98,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-policebaton",
+      "name": "Police Baton",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-sledgehammer",
+      "name": "Sledgehammer",
+      "kind": "Blunt",
+      "damage": 142,
+      "hands": "Two",
+      "from": 14
+    },
+    {
+      "id": "melee-brassknucklesspiked",
+      "name": "Spiked Brass Knuckles",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-stick",
+      "name": "Stick",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-tonfa",
+      "name": "Tonfa",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-two-parter",
+      "name": "Two-parter",
+      "kind": "Blunt",
+      "damage": 44,
+      "hands": "One"
+    },
+    {
+      "id": "melee-woodenbaton",
+      "name": "Wooden Baton",
+      "kind": "Blunt",
+      "damage": 77,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-wrench",
+      "name": "Wrench",
+      "kind": "Blunt",
+      "damage": 66,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-leg-assassinsgreed",
+      "name": "Assassin's Greed",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One"
+    },
+    {
+      "id": "melee-leg-banisher",
+      "name": "Banisher",
+      "kind": "Edged",
+      "damage": 197,
+      "hands": "One"
+    },
+    {
+      "id": "melee-doublebladebattle",
+      "name": "Battle Double Blade",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-sicklebattle",
+      "name": "Battle Sickle",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-bigaxesplitting",
+      "name": "Big Splitting Axe",
+      "kind": "Edged",
+      "damage": 241,
+      "hands": "Two",
+      "from": 14
+    },
+    {
+      "id": "melee-bigaxeuniversal",
+      "name": "Big Universal Axe",
+      "kind": "Edged",
+      "damage": 241,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-machetebolo",
+      "name": "Bolo Machete",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-machetebrutal",
+      "name": "Brutal Machete",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-sicklebrutal",
+      "name": "Brutal Sickle",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-leg-bushmaster",
+      "name": "Bushmaster",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-caneknife",
+      "name": "Cane Knife",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-cleaver",
+      "name": "Cleaver",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-knifediving",
+      "name": "Diving Knife",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-doubleblade",
+      "name": "Double Blade",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-leg-eviscerator",
+      "name": "Eviscerator",
+      "kind": "Edged",
+      "damage": 284,
+      "hands": "One"
+    },
+    {
+      "id": "melee-caneknifeexotic",
+      "name": "Exotic Cane Knife",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-doublebladeexotic",
+      "name": "Exotic Double Blade",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-sickleexotic",
+      "name": "Exotic Sickle",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-bigaxefire",
+      "name": "Fire Axe",
+      "kind": "Edged",
+      "damage": 241,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-axehatchet",
+      "name": "Hatchet",
+      "kind": "Edged",
+      "damage": 197,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-cleaverhomemade",
+      "name": "Homemade Cleaver",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-doublebladehomemade",
+      "name": "Homemade Double Blade",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-knifehomemade",
+      "name": "Homemade Knife",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-machetehomemade",
+      "name": "Homemade Machete",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-katana",
+      "name": "Katana",
+      "kind": "Edged",
+      "damage": 284,
+      "hands": "Two",
+      "from": 24
+    },
+    {
+      "id": "melee-knifekitchen",
+      "name": "Kitchen Knife",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "upto": 24,
+      "variants": {
+        "mod:dide-patch": {
+          "upto": 60
+        }
+      }
+    },
+    {
+      "id": "melee-knife",
+      "name": "Knife",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-machetekukri",
+      "name": "Kukri",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-machete",
+      "name": "Machete",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-masterchef",
+      "name": "Master Chef",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-knifemilitary",
+      "name": "Military Knife",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-machetemilitary",
+      "name": "Military Machete",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-reaper",
+      "name": "Reaper",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-sicklesavage",
+      "name": "Scythe",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-sickle",
+      "name": "Sickle",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-cleaverslicer",
+      "name": "Slicer",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-axesplitting",
+      "name": "Splitting Axe",
+      "kind": "Edged",
+      "damage": 197,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-caneknifesugar",
+      "name": "Sugar Cane Knife",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-tanto",
+      "name": "Tanto",
+      "kind": "Edged",
+      "damage": 284,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-leg-themachete",
+      "name": "Tijuana Machete",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One"
+    },
+    {
+      "id": "melee-axeuniversal",
+      "name": "Universal Axe",
+      "kind": "Edged",
+      "damage": 197,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-vikingofthesouth",
+      "name": "Viking of the South",
+      "kind": "Edged",
+      "damage": 241,
+      "hands": "Two"
+    },
+    {
+      "id": "melee-wakizashi",
+      "name": "Wakizashi",
+      "kind": "Edged",
+      "damage": 284,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-doublebladewicked",
+      "name": "Wicked Double Blade",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-knifewicked",
+      "name": "Wicked Knife",
+      "kind": "Edged",
+      "damage": 109,
+      "hands": "One",
+      "from": 24
+    },
+    {
+      "id": "melee-sicklewicked",
+      "name": "Wicked Sickle",
+      "kind": "Edged",
+      "damage": 131,
+      "hands": "One",
+      "from": 14
+    },
+    {
+      "id": "melee-leg-zedsdemise",
+      "name": "Zed's Demise",
+      "kind": "Edged",
+      "damage": 284,
+      "hands": "Two"
+    },
+    {
+      "id": "firearm-autorifle",
+      "name": "Auto Rifle",
+      "kind": "Firearm",
+      "from": 20
+    },
+    {
+      "id": "firearm-burstrifle",
+      "name": "Burst Rifle",
+      "kind": "Firearm",
+      "from": 20
+    },
+    {
+      "id": "firearm-leg-crowdpleaser",
+      "name": "Crowd Pleaser",
+      "kind": "Firearm",
+      "from": 19
+    },
+    {
+      "id": "firearm-leg-defenderofthemotherland",
+      "name": "Defender Of The Motherland",
+      "kind": "Firearm",
+      "from": 20
+    },
+    {
+      "id": "firearm-deserteagle",
+      "name": "Heavy Pistol",
+      "kind": "Firearm",
+      "from": 12
+    },
+    {
+      "id": "firearm-magnum",
+      "name": "Magnum",
+      "kind": "Firearm",
+      "from": 10,
+      "variants": {
+        "mod:dide-patch": {
+          "from": 40
+        }
+      }
+    },
+    {
+      "id": "firearm-leg-mccall9mm",
+      "name": "McCall's 9mm",
+      "kind": "Firearm",
+      "from": 12
+    },
+    {
+      "id": "firearm-m9",
+      "name": "Pistol",
+      "kind": "Firearm",
+      "from": 12
+    },
+    {
+      "id": "firearm-colt",
+      "name": "Revolver",
+      "kind": "Firearm",
+      "from": 10,
+      "variants": {
+        "mod:dide-patch": {
+          "from": 30
+        }
+      }
+    },
+    {
+      "id": "firearm-shotgunshort",
+      "name": "Short Shotgun",
+      "kind": "Firearm",
+      "from": 18
+    },
+    {
+      "id": "firearm-shotgun",
+      "name": "Shotgun",
+      "kind": "Firearm",
+      "from": 19
+    },
+    {
+      "id": "firearm-singleshotrifle",
+      "name": "Single Shot Rifle",
+      "kind": "Firearm",
+      "from": 18
+    }
+  ]
+}

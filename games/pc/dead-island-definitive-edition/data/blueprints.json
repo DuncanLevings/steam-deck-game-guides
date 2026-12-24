@@ -1,0 +1,620 @@
+{
+  "id": "blueprints",
+  "entries": [
+    {
+      "id": "assassins-poison",
+      "name": "Assassin's Poison",
+      "type": "Poison",
+      "parts": "3× oleander, 3× bleach, 2× Suicider meat, 2× lemon juice, 2× flexible hose, 4× blade, 4× bolts, 2× metal scrap",
+      "cost": 600,
+      "where": "Golden Beach, counter behind the locked door of the island bar south of the rental shop. [Go to the step](step:05-diamond-beach-assassins-poison)",
+      "firstSeen": "05-diamond-beach"
+    },
+    {
+      "id": "barbed-wire",
+      "name": "Barbed Wire",
+      "type": "Bleeding",
+      "parts": "2× barbed wire",
+      "cost": 200,
+      "where": "Supermarket cellars, on the table by the workbench. [Go to the step](step:17-supermarket-cellar)",
+      "firstSeen": "17-supermarket"
+    },
+    {
+      "id": "bleed-bomb",
+      "name": "Bleed Bomb",
+      "type": "Throwable",
+      "parts": "2× metal scrap, 2× bolts, 2× nails, 1× clamp",
+      "cost": 100,
+      "where": "Diamond Beach, by a lawn chair near the wrecked lifeguard truck. [Go to the step](step:05-diamond-beach-stage)",
+      "firstSeen": "05-diamond-beach"
+    },
+    {
+      "id": "bloody-mary",
+      "name": "Bloody Mary",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 2× large battery, 2× phone, 2× electronic scrap, 2× glue, 2× rag",
+      "cost": 1000,
+      "where": "Laboratory bathroom, right stall. [Go to the step](step:25-laboratory-1-main-building)",
+      "firstSeen": "25-laboratory-1"
+    },
+    {
+      "id": "bluntly-shocked",
+      "name": "Bluntly Shocked",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 2× large battery, 2× magnet, 2× electronic scrap, 2× barbed wire, 1× LP4000 battery",
+      "cost": 1000,
+      "where": "Yours from the start in this edition. [Go to the step](step:01-resort-start-sinamoi)"
+    },
+    {
+      "id": "bodily-harm",
+      "name": "Bodily Harm",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 2× large battery, 2× phone, 2× electronic scrap, 2× nails, 2× clamp",
+      "cost": 600,
+      "where": "Desk in the fuse warehouse, Power Slaves. [Go to the step](step:25-laboratory-1-power-slaves)",
+      "firstSeen": "25-laboratory-1"
+    },
+    {
+      "id": "deathstalker",
+      "name": "Deathstalker",
+      "type": "Poison",
+      "parts": "3× oleander, 3× bleach, 2× Floater meat, 2× soap, 2× flexible hose, 1× stingray tail",
+      "cost": 1000,
+      "where": "Reward for Substance of Matter in the laboratory. [Go to the step](step:27-laboratory-3-substance)",
+      "firstSeen": "27-laboratory-3"
+    },
+    {
+      "id": "deo-bomb",
+      "name": "Deo-Bomb",
+      "type": "Throwable",
+      "parts": "2× deodorant, 1× tape",
+      "cost": 50,
+      "where": "Reward from Mick for Tell Me Where It Hurts. [Go to the step](step:03-lighthouse-medicine)",
+      "firstSeen": "03-lighthouse"
+    },
+    {
+      "id": "detox-gun",
+      "name": "Detox Gun",
+      "type": "Poison",
+      "parts": "2× oleander, 2× metal scrap, 2× bleach, 1× flexible hose",
+      "cost": 600,
+      "where": "Reward from Lachance for Insect Repellent. [Go to the step](step:27-laboratory-3-insect-repellent)",
+      "firstSeen": "27-laboratory-3"
+    },
+    {
+      "id": "detox-rifle",
+      "name": "Detox Rifle",
+      "type": "Poison",
+      "parts": "2× oleander, 2× metal scrap, 2× bleach, 1× flexible hose",
+      "cost": 1200,
+      "where": "Reward from Amanda for Show Must Go On. [Go to the step](step:24-overpass-camp-2-show)",
+      "firstSeen": "24-overpass-camp-2"
+    },
+    {
+      "id": "detox-shotgun",
+      "name": "Detox Shotgun",
+      "type": "Poison",
+      "parts": "2× oleander, 2× metal scrap, 2× bleach, 1× flexible hose",
+      "cost": 1200,
+      "where": "Fallen chair in Nguyen's collapsed bungalow by the cliff. [Go to the step](step:27-laboratory-3-pineapple)",
+      "firstSeen": "27-laboratory-3"
+    },
+    {
+      "id": "devastating-home-run",
+      "name": "Devastating Home Run",
+      "type": "Bleeding",
+      "parts": "2× blade, 3× bolts, 2× metal scrap, 2× barbed wire",
+      "cost": 600,
+      "where": "Laboratory, desk by the workbench near Will. [Go to the step](step:25-laboratory-1-main-building)",
+      "firstSeen": "25-laboratory-1"
+    },
+    {
+      "id": "exploding-meat",
+      "name": "Exploding Meat",
+      "type": "Throwable",
+      "parts": "1× meat bait, 1× tape, 1× wire, 1× battery, 1× watch, 1× bleach",
+      "cost": 50,
+      "where": "Yours from the start in this edition. [Go to the step](step:01-resort-start-sinamoi)"
+    },
+    {
+      "id": "glazed",
+      "name": "Glazed",
+      "type": "Bleeding",
+      "parts": "2× glue, 2× rag",
+      "cost": 400,
+      "where": "On the bed in Alicia's house, Uninvited Guests. [Go to the step](step:18-city-hall-return-uninvited)",
+      "firstSeen": "18-city-hall-return"
+    },
+    {
+      "id": "heavy",
+      "name": "Heavy",
+      "type": "Impact",
+      "parts": "1× weight plate, 1× gear, 2× clamp",
+      "cost": 400,
+      "where": "Reward from Jennifer for Two Hearts. [Go to the step](step:05-diamond-beach-two-hearts)",
+      "firstSeen": "05-diamond-beach"
+    },
+    {
+      "id": "heavy-duty",
+      "name": "Heavy Duty",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 2× large battery, 1× LP4000 battery, 2× electronic scrap, 2× blade, 3× bolts, 2× metal scrap",
+      "cost": 1500,
+      "where": "Floor in front of the counter in the electronics shop, Radio Ga Ga. [Go to the step](step:13-warehouse-electric-shop)",
+      "firstSeen": "13-warehouse"
+    },
+    {
+      "id": "high-voltage",
+      "name": "High Voltage",
+      "type": "Shock",
+      "parts": "2× tape, 2× wire, 3× battery, 2× electronic scrap",
+      "cost": 400,
+      "where": "Moresby pump station. [Go to the step](step:11-pump-station-drowned-hope)",
+      "firstSeen": "11-pump-station"
+    },
+    {
+      "id": "hot-rod",
+      "name": "Hot Rod",
+      "type": "Special",
+      "parts": "2× tape, 2× wire, 2× large battery, 1× belt, 1× large battery, 1× LP4000 battery",
+      "cost": 1000,
+      "where": "Desk by the fence in front of the police station. [Go to the step](step:10-church-last-will)",
+      "firstSeen": "10-church"
+    },
+    {
+      "id": "impact",
+      "name": "Impact",
+      "type": "Impact",
+      "parts": "2× tape, 2× wire, 2× battery",
+      "cost": 200,
+      "where": "Reward from Howard for Last Chance on the Wall. [Go to the step](step:11-pump-station-fortress)",
+      "firstSeen": "11-pump-station"
+    },
+    {
+      "id": "juggernaut-gauntlets",
+      "name": "Juggernaut Gauntlets",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 2× phone, 2× belt, 2× LP4000 battery",
+      "cost": 600,
+      "where": "Abandoned market south of the warehouse, on the ground by a desk. [Go to the step](step:13-warehouse-pharmacy-market)",
+      "firstSeen": "13-warehouse"
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "type": "Special",
+      "parts": "2× tape, 2× wire, 3× battery, 2× metal scrap, 1× weight plate, 1× gear, 2× clamp",
+      "cost": 600,
+      "where": "Sam's flooded bunker, on the floor at the top of the ladder. [Go to the step](step:22-jungle-west-crank)",
+      "firstSeen": "22-jungle-west"
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning",
+      "type": "Impact",
+      "parts": "2× tape, 2× wire, 3× battery, 2× metal scrap",
+      "cost": 400,
+      "where": "Reward from Amber, once you free her for her father Vang Chi. [Go to the step](step:12-riverside-heroes)",
+      "firstSeen": "12-riverside"
+    },
+    {
+      "id": "magic-wand",
+      "name": "Magic Wand",
+      "type": "Impact",
+      "parts": "3× tape, 3× wire, 2× large battery, 2× phone, 2× electronic scrap",
+      "cost": 600,
+      "where": "The mayor's office, once City Hall is overrun. [Go to the step](step:18-city-hall-return-mayor)",
+      "firstSeen": "18-city-hall-return"
+    },
+    {
+      "id": "meat-bait",
+      "name": "Meat Bait",
+      "type": "Throwable",
+      "parts": "3× meat, 1× tape",
+      "cost": 50,
+      "where": "Reward from Mother Helen after Drop by Drop. [Go to the step](step:11-pump-station-hydrants-north)",
+      "firstSeen": "11-pump-station"
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 2× large battery, 2× phone, 2× electronic scrap, 2× barbed wire, 2× nails",
+      "cost": 1000,
+      "where": "Stan Dart's house, on the small table by the couch. One visit. [Go to the step](step:12-riverside-grasp-all)",
+      "firstSeen": "12-riverside"
+    },
+    {
+      "id": "molotov",
+      "name": "Molotov",
+      "type": "Throwable",
+      "parts": "2× alcohol, 1× rag",
+      "cost": 50,
+      "where": "Hotel, in the first server room of Born to be Wild. One visit. [Go to the step](step:07-hotel-lock-in-server-rooms)",
+      "firstSeen": "07-hotel-lock-in"
+    },
+    {
+      "id": "naild",
+      "name": "Nail'd",
+      "type": "Impact",
+      "parts": "2× nails",
+      "cost": 200,
+      "where": "Reward from Sinamoi for Passport to Life. [Go to the step](step:01-resort-start-passport)"
+    },
+    {
+      "id": "nuts-bolts",
+      "name": "Nuts & Bolts",
+      "type": "Impact",
+      "parts": "2× bolts",
+      "cost": 200,
+      "where": "Reward from Anne for Toy Story. [Go to the step](step:02-lifeguard-tower-toy-story)",
+      "firstSeen": "02-lifeguard-tower"
+    },
+    {
+      "id": "old-smoky",
+      "name": "Old Smoky",
+      "type": "Shock",
+      "parts": "3× tape, 3× wire, 1× LP4000 battery, 2× magnet, 2× belt, 2× blade",
+      "cost": 1000,
+      "where": "Reward from Nick for Spy Game. [Go to the step](step:22-jungle-west-city)",
+      "firstSeen": "22-jungle-west"
+    },
+    {
+      "id": "paralyzing-strike",
+      "name": "Paralyzing Strike",
+      "type": "Poison",
+      "parts": "2× oleander, 2× bleach",
+      "cost": 200,
+      "where": "Reward from Jack for Picture of Bliss. [Go to the step](step:13-warehouse-hand-in)",
+      "firstSeen": "13-warehouse"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "type": "Fire",
+      "parts": "1× barbed wire, 2× wire, 2× large battery, 2× steel rod, 1× belt, 3× tape, 1× flares",
+      "cost": 1000,
+      "where": "Table by the boat at Smugglers' Marina, after Afran. [Go to the step](step:24-overpass-camp-2-afran)",
+      "firstSeen": "24-overpass-camp-2"
+    },
+    {
+      "id": "pick-and-ohm",
+      "name": "Pick-and-Ohm",
+      "type": "Special",
+      "parts": "2× tape, 2× wire, 3× battery, 2× metal scrap, 1× weight plate, 1× gear, 2× clamp",
+      "cost": 600,
+      "where": "Mugambe's building, desk by the fridge in the flat before his. [Go to the step](step:12-riverside-in-cold-blood)",
+      "firstSeen": "12-riverside"
+    },
+    {
+      "id": "piranha",
+      "name": "Piranha",
+      "type": "Impact",
+      "parts": "1× weight plate, 1× gear, 1× blade, 2× clamp",
+      "cost": 600,
+      "where": "Reward from Garett for The Third Head of Cerberus. [Go to the step](step:15-cerberus-piranha)",
+      "firstSeen": "15-cerberus"
+    },
+    {
+      "id": "pistol-ammo",
+      "name": "Pistol Ammo",
+      "type": "Ammo",
+      "parts": "2× metal scrap, 1× bleach",
+      "cost": 250,
+      "where": "Police station, in the locked control room by the cells, on the table left of the workbench. A Thug is inside. [Go to the step](step:19-police-station-reza)",
+      "firstSeen": "19-police-station"
+    },
+    {
+      "id": "poison-bomb",
+      "name": "Poison Bomb",
+      "type": "Throwable",
+      "parts": "1× tape, 1× wire, 1× battery, 2× metal scrap, 1× watch",
+      "cost": 50,
+      "where": "Arena C, in the shack with a small boat, on a metal shelf. [Go to the step](step:31-arena-others-c)",
+      "firstSeen": "31-arena-others"
+    },
+    {
+      "id": "pride-gun",
+      "name": "Pride Gun",
+      "type": "Impact",
+      "parts": "2× deodorant, 2× metal scrap, 2× wire, 2× lighter gas",
+      "cost": 1200,
+      "where": "Reward from Tim for Matter of Justice. [Go to the step](step:19-police-station-judgement)",
+      "firstSeen": "19-police-station"
+    },
+    {
+      "id": "pride-rifle",
+      "name": "Pride Rifle",
+      "type": "Impact",
+      "parts": "2× deodorant, 2× metal scrap, 2× wire, 2× lighter gas",
+      "cost": 2400,
+      "where": "Mugger camp in the gully under the bridge of Bridge too far. [Go to the step](step:23-overpass-camp-bridge)",
+      "firstSeen": "23-overpass-camp"
+    },
+    {
+      "id": "pride-shotgun",
+      "name": "Pride Shotgun",
+      "type": "Impact",
+      "parts": "2× deodorant, 2× metal scrap, 2× wire, 2× lighter gas",
+      "cost": 2400,
+      "where": "Fallen podium in the City Hall courtyard, after the supermarket. [Go to the step](step:18-city-hall-return-courtyard)",
+      "firstSeen": "18-city-hall-return"
+    },
+    {
+      "id": "razor",
+      "name": "Razor",
+      "type": "Bleeding",
+      "parts": "2× blade, 3× bolts, 2× metal scrap",
+      "cost": 600,
+      "where": "Russian hideout, the bunker just east of Ghost Town, top floor, on the table by the radio. [Go to the step](step:21-river-village-bunkers)",
+      "firstSeen": "21-river-village"
+    },
+    {
+      "id": "red-hot-blade",
+      "name": "Red Hot Blade",
+      "type": "Fire",
+      "parts": "2× tape, 2× wire, 1× battery, 1× belt, 1× large battery, 1× metal scrap",
+      "cost": 100,
+      "where": "Table in the arena lobby. [Go to the step](step:09-arena-first-visit-lobby)",
+      "firstSeen": "09-arena-first-visit"
+    },
+    {
+      "id": "rending-claws",
+      "name": "Rending Claws",
+      "type": "Bleeding",
+      "parts": "4× blade, 4× bolts, 2× metal scrap",
+      "cost": 600,
+      "where": "Table by the stairs to the Lighthouse transformer, Silver Bungalows. [Go to the step](step:03-lighthouse-power)",
+      "firstSeen": "03-lighthouse"
+    },
+    {
+      "id": "rifle-ammo",
+      "name": "Rifle Ammo",
+      "type": "Ammo",
+      "parts": "2× metal scrap, 1× bleach",
+      "cost": 750,
+      "where": "Reward from Claire for Little Prince. [Go to the step](step:23-overpass-camp-angel)",
+      "firstSeen": "23-overpass-camp"
+    },
+    {
+      "id": "ripper",
+      "name": "Ripper",
+      "type": "Special",
+      "parts": "2× tape, 2× wire, 1× belt, 1× large battery, 1× circular blade, 2× metal scrap",
+      "cost": 100,
+      "where": "Yours from the start in this edition. [Go to the step](step:01-resort-start-sinamoi)"
+    },
+    {
+      "id": "saw-disc-axe",
+      "name": "Saw Disc Axe",
+      "type": "Bleeding",
+      "parts": "1× circular blade, 2× bolts, 1× steel rod, 2× clamp",
+      "cost": 1000,
+      "where": "Reward from Paul for Second Aid. [Go to the step](step:23-overpass-camp-bridge)",
+      "firstSeen": "23-overpass-camp"
+    },
+    {
+      "id": "shark",
+      "name": "Shark",
+      "type": "Impact",
+      "parts": "1× weight plate, 1× gear, 2× metal scrap, 2× clamp, 3× blade",
+      "cost": 1000,
+      "where": "Reward from Carter for Death Wish. [Go to the step](step:22-jungle-west-station)",
+      "firstSeen": "22-jungle-west"
+    },
+    {
+      "id": "shock",
+      "name": "Shock",
+      "type": "Shock",
+      "parts": "2× tape, 2× wire, 2× battery",
+      "cost": 200,
+      "where": "Reward from Sinamoi for Black Hawk Down. [Go to the step](step:08-act-1-finale-voice)",
+      "firstSeen": "08-act-1-finale"
+    },
+    {
+      "id": "shock-bomb",
+      "name": "Shock Bomb",
+      "type": "Throwable",
+      "parts": "1× tape, 1× wire, 1× battery",
+      "cost": 50,
+      "where": "Arena D, on a mattress in the large wooden hut. [Go to the step](step:31-arena-others-d)",
+      "firstSeen": "31-arena-others"
+    },
+    {
+      "id": "shock-gun",
+      "name": "Shock Gun",
+      "type": "Shock",
+      "parts": "2× battery, 2× metal scrap, 2× magnet",
+      "cost": 600,
+      "where": "Sewers, in the control room of the flooded hall, on the shelf by the workbench. ID card 46 is in the same room. [Go to the step](step:16-sewers-valves)",
+      "firstSeen": "16-sewers"
+    },
+    {
+      "id": "shock-rifle",
+      "name": "Shock Rifle",
+      "type": "Shock",
+      "parts": "2× battery, 2× metal scrap, 2× magnet",
+      "cost": 1200,
+      "where": "Reward from Will for Power Slaves. [Go to the step](step:25-laboratory-1-power-slaves)",
+      "firstSeen": "25-laboratory-1"
+    },
+    {
+      "id": "shock-shotgun",
+      "name": "Shock Shotgun",
+      "type": "Shock",
+      "parts": "2× battery, 2× metal scrap, 2× magnet",
+      "cost": 1200,
+      "where": "Shelf inside the gun shop, A Tough Nut to Crack. [Go to the step](step:28-tombs-nut)",
+      "firstSeen": "28-tombs"
+    },
+    {
+      "id": "shocking-crowbar",
+      "name": "Shocking Crowbar",
+      "type": "Special",
+      "parts": "3× tape, 3× wire, 3× large battery, 2× phone, 2× belt, 2× weight plate, 2× bolts",
+      "cost": 1000,
+      "where": "Matutero's hut, on the shelf by the workbench. [Go to the step](step:21-river-village-finds)",
+      "firstSeen": "21-river-village"
+    },
+    {
+      "id": "shocking-sledge",
+      "name": "Shocking Sledge",
+      "type": "Special",
+      "parts": "2× tape, 2× wire, 3× battery, 2× metal scrap, 1× weight plate, 1× gear, 2× clamp",
+      "cost": 600,
+      "where": "Bunker west of Ghost Town, on the desk in the back room. [Go to the step](step:21-river-village-bunkers)",
+      "firstSeen": "21-river-village"
+    },
+    {
+      "id": "short-circuit",
+      "name": "Short-Circuit",
+      "type": "Shock",
+      "parts": "3× tape, 3× wire, 2× large battery, 2× magnet, 2× electronic scrap",
+      "cost": 600,
+      "where": "Reward from Tim for Judgement Day. [Go to the step](step:19-police-station-judgement)",
+      "firstSeen": "19-police-station"
+    },
+    {
+      "id": "shotgun-ammo",
+      "name": "Shotgun Ammo",
+      "type": "Ammo",
+      "parts": "2× metal scrap, 1× bleach",
+      "cost": 500,
+      "where": "Police records room, on the middle shelf, after you accept Matter of Justice. [Go to the step](step:19-police-station-files)",
+      "firstSeen": "19-police-station"
+    },
+    {
+      "id": "shredder",
+      "name": "Shredder",
+      "type": "Bleeding",
+      "parts": "1× circular blade, 2× bolts, 1× steel rod, 2× clamp, 2× metal scrap, 2× glue, 2× rag",
+      "cost": 1000,
+      "where": "Roof of the house in Rotting Flesh. [Go to the step](step:27-laboratory-3-rotting-flesh)",
+      "firstSeen": "27-laboratory-3"
+    },
+    {
+      "id": "slash",
+      "name": "Slash",
+      "type": "Bleeding",
+      "parts": "2× blade, 3× bolts, 2× metal scrap",
+      "cost": 600,
+      "where": "Defined in the game's files, but nothing gives it."
+    },
+    {
+      "id": "sonic-pulse-grenade",
+      "name": "Sonic Pulse Grenade",
+      "type": "Throwable",
+      "parts": "2× tape, 1× wire, 2× electronic scrap, 1× phone, 2× large battery",
+      "cost": 50,
+      "where": "Yours from the start in this edition. [Go to the step](step:01-resort-start-sinamoi)"
+    },
+    {
+      "id": "sticky-bomb",
+      "name": "Sticky Bomb",
+      "type": "Throwable",
+      "parts": "1× bleach, 1× wire, 1× tape, 1× watch",
+      "cost": 50,
+      "where": "Reward for Drowned Hope. [Go to the step](step:11-pump-station-drowned-hope)",
+      "firstSeen": "11-pump-station"
+    },
+    {
+      "id": "striker-gun",
+      "name": "Striker Gun",
+      "type": "Fire",
+      "parts": "2× lighter gas, 2× metal scrap, 2× glue, 2× bleach",
+      "cost": 600,
+      "where": "Supermarket warehouse, on the crates at the back. [Go to the step](step:17-supermarket-warehouse)",
+      "firstSeen": "17-supermarket"
+    },
+    {
+      "id": "striker-rifle",
+      "name": "Striker Rifle",
+      "type": "Fire",
+      "parts": "2× lighter gas, 2× metal scrap, 2× glue, 2× bleach",
+      "cost": 1200,
+      "where": "Counter in the prison armory. [Go to the step](step:33-prison-1-armory)",
+      "firstSeen": "33-prison-1"
+    },
+    {
+      "id": "striker-shotgun",
+      "name": "Striker Shotgun",
+      "type": "Fire",
+      "parts": "2× lighter gas, 2× metal scrap, 2× glue, 2× bleach",
+      "cost": 1200,
+      "where": "Reward from Sam for A Wounded Crank. [Go to the step](step:22-jungle-west-crank)",
+      "firstSeen": "22-jungle-west"
+    },
+    {
+      "id": "stun-bomb",
+      "name": "Stun Bomb",
+      "type": "Throwable",
+      "parts": "1× tape, 1× wire, 1× battery, 2× deodorant, 1× watch",
+      "cost": 50,
+      "where": "Arena B, in the tunnel between two explosive barrels. [Go to the step](step:31-arena-others-b)",
+      "firstSeen": "31-arena-others"
+    },
+    {
+      "id": "stun-gun",
+      "name": "Stun Gun",
+      "type": "Special",
+      "parts": "1× LP4000 battery",
+      "cost": 200,
+      "where": "Ryder White, in the prison corridor held by the rebels. [Go to the step](step:37-ryder-prison-1-power)",
+      "firstSeen": "37-ryder-prison-1"
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "type": "Impact",
+      "parts": "3× tape, 3× wire, 3× large battery, 2× phone, 2× belt, 1× engine part",
+      "cost": 1000,
+      "where": "Generator room in the laboratory. [Go to the step](step:25-laboratory-1-power-slaves)",
+      "firstSeen": "25-laboratory-1"
+    },
+    {
+      "id": "tesla-bomb-knife",
+      "name": "Tesla Bomb Knife",
+      "type": "Throwable",
+      "parts": "1× tape, 1× wire, 2× large battery, 1× nails",
+      "cost": 50,
+      "where": "Arena A, on the floor behind a rock pillar past the workbench. [Go to the step](step:09-arena-first-visit-fists)",
+      "firstSeen": "09-arena-first-visit"
+    },
+    {
+      "id": "torch",
+      "name": "Torch",
+      "type": "Fire",
+      "parts": "2× rag, 2× glue, 2× lighter gas",
+      "cost": 400,
+      "where": "Reward from James for Counsel of Despair. [Go to the step](step:08-act-1-finale-help-sign)",
+      "firstSeen": "08-act-1-finale"
+    },
+    {
+      "id": "toxic",
+      "name": "Toxic",
+      "type": "Poison",
+      "parts": "3× oleander, 3× bleach, 2× Suicider meat, 2× lemon juice, 2× flexible hose",
+      "cost": 600,
+      "where": "Mother Helen's desk in Saint Christopher's Church. [Go to the step](step:10-church-sacred-silence)",
+      "firstSeen": "10-church"
+    },
+    {
+      "id": "venom",
+      "name": "Venom",
+      "type": "Poison",
+      "parts": "2× oleander, 2× bleach, 2× algae, 2× flexible hose",
+      "cost": 400,
+      "where": "Sewers, in the workbench room on the way to City Hall. [Go to the step](step:16-sewers-west)",
+      "firstSeen": "16-sewers"
+    },
+    {
+      "id": "weighted",
+      "name": "Weighted",
+      "type": "Impact",
+      "parts": "1× weight plate, 2× clamp",
+      "cost": 200,
+      "where": "Table in the back room of Bunker 06, in the far south-east of the resort. [Go to the step](step:06-south-road-bunker-06)",
+      "firstSeen": "06-south-road"
+    }
+  ]
+}
