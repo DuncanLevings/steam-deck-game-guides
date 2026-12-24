@@ -1,0 +1,28 @@
+---
+id: "m02-units-11"
+title: "Unit medals: Black Boats"
+spoilerTitle: "Unit medals: Black Boats"
+summary: "Build and destroy enough Black Boats for 6 medals."
+est: 30m
+---
+
+More work on the firing range. You can save in the battle and stop at any point, so do this in short sessions.
+
+::area[The firing range]{ends="the unit medals are done"}
+
+::::step{#m02-units-11-black-boats kind=grind priority=optional est=30m learn="hb:11-shop-and-medals#the-farm-map" achievement="medal-built-black-boats-1,medal-built-black-boats-2,medal-built-black-boats-3,medal-destroyed-black-boats-1,medal-destroyed-black-boats-2,medal-destroyed-black-boats-3" grants="Six medals: 30, 60, 150 Black Boats built, and the same destroyed" ifSkipped="You miss these six medals. Nothing else in the guide needs this." at="First on the range"}
+### Optional: Build and destroy 150 Black Boats
+Target: [Black Boat](db:units/black-boat), 5,000 funds each. Check **History** first: your battles have already given you some.
+
+1. In the **Design Room**, load **RANGE** and check: row 1 army 2 **ports**, row 2 **sea**, row 3 army 1 **airports** with a **Bomber** on each.
+2. Play it in **Versus** with both armies set to human players.
+3. As army 2, build **ten Black Boats** a day, or as many as the money allows. Next day, move them onto the water and build again.
+4. As army 1, attack each one with the Bomber next to it. With the five towers one hit does about 157%, which destroys it.
+5. An army can hold 50 units, so don't let targets pile up.
+
+**If Versus doesn't count:** do it on a War Room map with several bases. Hold the enemy at a narrow place, and build Black Boats for as long as it lasts.
+
+**Rate:** ten built and ten destroyed a day, so 15 days at most.
+
+Done when: History shows all three medals for Black Boats built and all three for Black Boats destroyed.
+::::

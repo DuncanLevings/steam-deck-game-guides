@@ -1,7 +1,5 @@
 # Sources
 
-These links are starting points for future research.
-
-- [Nintendo’s Dual Strike manual](https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_AdvanceWarsDuelStrike_EN.pdf)
-- [Dual Strike unlocks reference](https://awrev.com/awdssecrets.php)
-- [Dual Strike+ patch documentation](https://github.com/EgalLau37/AWDS-plus)
+- The game's own data, read from Dual Strike+ 1.10.8.
+- [Dual Strike+ by EgalLau37](https://github.com/EgalLau37/AWDS-plus), update notes.
+- The sources of the [original guide](../advance-wars-dual-strike/sources.md), for rules and maps that didn't change.

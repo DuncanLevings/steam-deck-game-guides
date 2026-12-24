@@ -1,0 +1,2426 @@
+{
+ "id": "maps",
+ "entries": [
+  {
+   "id": "normal-01",
+   "name": "Normal 1: Jake's Trial",
+   "firstSeen": "n01-jakes-trial",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 7",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Tank",
+   "others": "2 Infantry, 1 Tank"
+  },
+  {
+   "id": "normal-02",
+   "name": "Normal 2: The New Black",
+   "firstSeen": "n02-the-new-black",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 8",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Tank, 1 APC, 2 Artillery",
+   "others": "3 Tank"
+  },
+  {
+   "id": "normal-03",
+   "name": "Normal 3: Max Attacks",
+   "firstSeen": "n03-max-attacks",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 7",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Mech, 1 APC, 1 Artillery, 5 Battle Copter, 1 Transport Copter",
+   "others": "2 Infantry, 2 Tank, 2 Medium Tank, 1 Black Bomb"
+  },
+  {
+   "id": "normal-04",
+   "name": "Normal 4: Reclaim the Skies",
+   "firstSeen": "n04-reclaim-the-skies",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 8",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Tank, 1 Rockets, 3 Anti-Air, 1 Missiles, 1 Transport Copter",
+   "others": "1 Tank, 2 Fighter, 1 Bomber, 1 Battle Copter"
+  },
+  {
+   "id": "normal-05",
+   "name": "Normal 5: Neverending War",
+   "firstSeen": "n05-neverending-war",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 9",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Mech",
+   "others": "2 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 Artillery, 1 Anti-Air"
+  },
+  {
+   "id": "normal-06",
+   "name": "Normal 6: The Ocean Blue",
+   "firstSeen": "n06-the-ocean-blue",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 8",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Tank, 1 APC, 1 Artillery, 1 Rockets, 1 Battle Copter, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine",
+   "others": "1 Infantry, 1 Tank, 1 Rockets, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine"
+  },
+  {
+   "id": "normal-07",
+   "name": "Normal 7: Fog Rolls In",
+   "firstSeen": "n07-fog-rolls-in",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 7",
+   "size": "16 × 12 tiles",
+   "fog": "Yes",
+   "yours": "1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 1 Battle Copter",
+   "others": "1 Infantry, 1 Mech, 1 Recon, 2 Tank, 1 APC, 2 Artillery, 1 Lander"
+  },
+  {
+   "id": "normal-08",
+   "name": "Normal 8: Tag Battle",
+   "firstSeen": "n08-tag-battle",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 16",
+   "size": "16 × 15 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "1 Piperunner"
+  },
+  {
+   "id": "normal-09",
+   "name": "Normal 9: Victory or Death!",
+   "firstSeen": "n09-victory-or-death",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 18",
+   "size": "24 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Tank, 4 Fighter, 2 Bomber",
+   "others": "1 Infantry, 2 Mech, 1 Recon, 1 APC, 3 Artillery, 4 Anti-Air, 2 Missiles, 1 Fighter, 2 Battle Copter"
+  },
+  {
+   "id": "normal-10",
+   "name": "Normal 10: Black Boats Ahoy!",
+   "firstSeen": "n10-black-boats-ahoy",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 9",
+   "size": "17 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Recon, 2 Tank, 1 APC, 1 Artillery, 1 Anti-Air, 1 Lander, 1 Submarine",
+   "others": "1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 APC, 3 Artillery, 1 Anti-Air, 1 Battleship, 2 Black Boat"
+  },
+  {
+   "id": "normal-11",
+   "name": "Normal 11: The Long March",
+   "firstSeen": "n11-the-long-march",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 12",
+   "size": "17 × 20 tiles",
+   "fog": "Yes",
+   "yours": "1 Infantry, 1 Mech, 2 Recon, 1 Tank, 1 Medium Tank, 1 APC, 3 Artillery, 2 Rockets",
+   "others": "Army 2: 1 Infantry, 2 Battleship, 1 Cruiser, 1 Lander, 1 Submarine. Army 3: 2 Infantry, 1 Mech, 2 Recon, 3 Tank, 2 Medium Tank, 2 Neotank, 1 APC, 3 Artillery, 2 Anti-Air, 1 Cruiser, 1 Submarine, 6 Black Boat"
+  },
+  {
+   "id": "normal-12",
+   "name": "Normal 12: Lightning Strikes",
+   "firstSeen": "n12-lightning-strikes",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 16",
+   "size": "16 × 15 tiles",
+   "fog": "No",
+   "yours": "1 Mech, 1 Anti-Air",
+   "others": "None"
+  },
+  {
+   "id": "normal-13",
+   "name": "Normal 13: Frozen Fortress",
+   "firstSeen": "n13-frozen-fortress",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 18",
+   "size": "21 × 12 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "3 Infantry"
+  },
+  {
+   "id": "normal-14",
+   "name": "Normal 14: Lash's Test",
+   "firstSeen": "n14-lashs-test",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 10",
+   "size": "16 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 2 Mech, 2 Tank, 2 Medium Tank, 1 Neotank, 2 APC, 3 Artillery, 1 Rockets, 1 Anti-Air, 1 Battle Copter, 6 Black Bomb",
+   "others": "3 Infantry, 1 Mech, 1 Recon, 4 Tank, 3 Medium Tank, 2 Neotank, 2 APC, 1 Artillery, 2 Rockets, 3 Anti-Air, 1 Missiles"
+  },
+  {
+   "id": "normal-15",
+   "name": "Normal 15: Verdant Hills",
+   "firstSeen": "n15-verdant-hills",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 14",
+   "size": "17 × 20 tiles",
+   "fog": "Yes",
+   "yours": "1 Recon, 1 Tank",
+   "others": "Army 2: 6 Mech, 2 Recon, 2 APC, 4 Artillery, 3 Rockets. Army 3: 2 Infantry, 3 Mech, 2 Recon, 3 Tank, 2 Medium Tank, 1 Megatank, 3 Artillery, 3 Anti-Air"
+  },
+  {
+   "id": "normal-16",
+   "name": "Normal 16: Snow Hunters",
+   "firstSeen": "n16-snow-hunters",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 12",
+   "size": "25 × 16 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 2 Mech, 2 Tank, 2 Medium Tank, 1 APC, 2 Artillery, 2 Rockets, 2 Anti-Air, 1 Missiles, 1 Lander",
+   "others": "3 Infantry, 2 Tank, 2 Medium Tank, 2 Neotank, 3 APC, 3 Artillery, 1 Anti-Air, 2 Piperunner, 1 Bomber, 2 Battle Copter, 2 Black Boat"
+  },
+  {
+   "id": "normal-17",
+   "name": "Normal 17: Spiral Garden",
+   "firstSeen": "n17-spiral-garden",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 19",
+   "size": "16 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Recon, 2 Tank, 1 APC, 2 Artillery",
+   "others": "2 Infantry, 1 Recon, 1 Tank, 1 Medium Tank, 1 Artillery, 1 Anti-Air, 2 Piperunner, 1 Battle Copter"
+  },
+  {
+   "id": "normal-18",
+   "name": "Normal 18: Omens and Signs",
+   "firstSeen": "n18-omens-and-signs",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 15",
+   "size": "26 × 16 tiles",
+   "fog": "No",
+   "yours": "7 Stealth, 2 Infantry, 1 Mech, 2 APC, 1 Artillery, 1 Rockets, 4 Fighter, 1 Bomber, 2 Battle Copter, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine, 7 Carrier",
+   "others": "1 Infantry, 1 Mech, 2 Artillery, 2 Rockets, 2 Anti-Air, 1 Missiles, 1 Fighter, 2 Battle Copter, 1 Transport Copter, 2 Battleship, 4 Cruiser, 4 Black Boat"
+  },
+  {
+   "id": "normal-19",
+   "name": "Normal 19: Into the Woods",
+   "firstSeen": "n19-into-the-woods",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 15",
+   "size": "25 × 12 tiles",
+   "fog": "Yes",
+   "yours": "1 Infantry, 1 Mech, 2 Tank, 2 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 2 Anti-Air",
+   "others": "Army 2: 3 Mech, 1 Recon, 1 Tank, 2 APC, 2 Artillery, 2 Rockets, 1 Anti-Air, 1 Missiles. Army 3: 4 Mech, 3 Recon, 2 Tank, 2 Medium Tank, 2 Neotank, 2 APC, 2 Artillery, 1 Rockets, 2 Anti-Air, 1 Missiles, 2 Battle Copter, 2 Oozium"
+  },
+  {
+   "id": "normal-20",
+   "name": "Normal 20: Muck Amok!",
+   "firstSeen": "n20-muck-amok",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 12",
+   "size": "16 × 16 tiles",
+   "fog": "No",
+   "yours": "2 Mech, 2 Recon, 1 Medium Tank, 1 Neotank, 1 APC, 1 Artillery, 1 Rockets, 1 Battle Copter, 1 Transport Copter, 1 Stealth",
+   "others": "Army 2: 1 APC, 1 Rockets. Army 3: 1 Missiles, 17 Oozium"
+  },
+  {
+   "id": "normal-21",
+   "name": "Normal 21: Healing Touch",
+   "firstSeen": "n21-healing-touch",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 12",
+   "size": "17 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air",
+   "others": "Army 2: 2 Mech, 1 APC, 1 Rockets, 1 Anti-Air, 1 Missiles, 1 Fighter, 1 Bomber, 1 Battle Copter, 1 Transport Copter, 1 Stealth. Army 3: 3 Infantry, 2 Mech, 4 Recon, 3 Tank, 3 Medium Tank, 2 Neotank, 3 APC, 2 Artillery, 2 Rockets, 6 Anti-Air, 3 Missiles, 2 Piperunner, 2 Fighter, 2 Bomber, 4 Battle Copter, 2 Transport Copter"
+  },
+  {
+   "id": "normal-22",
+   "name": "Normal 22: Crystal Calamity",
+   "firstSeen": "n22-crystal-calamity-1",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 16",
+   "size": "21 × 21 tiles",
+   "fog": "No",
+   "yours": "1 Tank, 1 Medium Tank, 1 Artillery",
+   "others": "Army 2: 2 Infantry, 1 Tank, 1 APC, 1 Artillery. Army 3: 1 Anti-Air, 1 Missiles. Army 4: 1 Mech, 3 Recon, 1 Tank, 2 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 2 Anti-Air, 2 Battle Copter, 1 Black Bomb, 2 Black Boat, 2 Oozium"
+  },
+  {
+   "id": "normal-23",
+   "name": "Normal 23: Dark Ambition",
+   "firstSeen": "n23-dark-ambition-1",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 13",
+   "size": "18 × 18 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 2 APC",
+   "others": "Army 2: 2 APC, 2 Artillery, 1 Rockets, 1 Bomber, 1 Battle Copter, 1 Stealth, 1 Carrier. Army 3: 1 Tank, 1 Medium Tank, 1 Neotank, 1 Megatank, 2 APC, 1 Artillery, 1 Anti-Air, 1 Battleship. Army 4: 2 Mech, 2 Recon, 1 Tank, 3 Medium Tank, 1 Neotank, 1 Megatank, 2 APC, 2 Artillery, 4 Anti-Air, 2 Battle Copter"
+  },
+  {
+   "id": "normal-24",
+   "name": "Normal 24: Pincer Strike",
+   "firstSeen": "n24-pincer-strike-1",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 16",
+   "size": "20 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Recon, 1 Tank, 1 Megatank, 1 APC, 2 Battle Copter, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine",
+   "others": "Army 2: 1 Infantry, 2 Mech, 2 Recon, 2 Tank, 2 Medium Tank, 1 Neotank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air. Army 3: 1 Infantry, 2 Mech, 2 Tank, 3 Medium Tank, 1 Neotank, 1 Megatank, 3 Artillery, 4 Rockets, 5 Anti-Air, 1 Missiles, 2 Battleship, 1 Cruiser, 1 Submarine, 3 Black Boat"
+  },
+  {
+   "id": "normal-25",
+   "name": "Normal 25: Ring of Fire",
+   "firstSeen": "n25-ring-of-fire",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 20",
+   "size": "20 × 20 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 8 Mech, 2 APC, 3 Artillery, 4 Rockets, 3 Anti-Air, 1 Missiles, 2 Battle Copter",
+   "others": "2 Infantry, 2 Recon, 5 Tank, 6 Medium Tank, 6 Neotank, 1 Megatank, 2 APC, 6 Artillery, 2 Anti-Air, 4 Black Boat, 1 Oozium"
+  },
+  {
+   "id": "normal-26",
+   "name": "Normal 26: Surrounded!",
+   "firstSeen": "n26-surrounded-1",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 15",
+   "size": "21 × 18 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 Neotank, 1 APC, 1 Artillery, 1 Rockets",
+   "others": "Army 2: 1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 APC, 1 Artillery, 1 Rockets, 2 Anti-Air, 2 Battle Copter. Army 3: 1 Tank, 2 Medium Tank, 2 Artillery, 1 Rockets, 1 Anti-Air, 2 Battle Copter"
+  },
+  {
+   "id": "normal-27",
+   "name": "Normal 27: For the Future!",
+   "firstSeen": "n27-for-the-future-1",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 15",
+   "size": "17 × 30 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 1 Missiles",
+   "others": "Army 2: 1 Infantry, 2 Mech, 1 Battleship, 1 Cruiser, 1 Submarine, 1 Carrier. Army 3: 1 Infantry, 2 Mech, 1 Fighter, 1 Bomber, 1 Battle Copter, 1 Stealth. Army 4: 3 Infantry, 5 Mech, 2 Recon, 2 Tank, 2 Medium Tank, 1 Neotank, 4 Artillery, 2 Anti-Air, 1 Fighter, 1 Bomber, 1 Battle Copter, 1 Battleship, 1 Cruiser, 1 Submarine, 2 Black Boat"
+  },
+  {
+   "id": "normal-28",
+   "name": "Normal 28: Means to an End",
+   "firstSeen": "n28-means-to-an-end-1",
+   "tags": [
+    "normal campaign"
+   ],
+   "limit": "Day 34",
+   "size": "25 × 34 tiles",
+   "fog": "No",
+   "yours": "None. You build everything",
+   "others": "4 Infantry, 7 Oozium"
+  },
+  {
+   "id": "hard-01",
+   "name": "Hard 1: Jake's Trial",
+   "firstSeen": "h01-jakes-trial",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 15",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "5 Mech, 1 Recon, 1 Tank, 1 APC",
+   "others": "1 Recon, 2 Tank, 3 Medium Tank, 1 Anti-Air"
+  },
+  {
+   "id": "hard-02",
+   "name": "Hard 2: The New Black",
+   "firstSeen": "h02-the-new-black",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 11",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Tank, 1 Neotank, 4 Artillery",
+   "others": "2 Infantry, 2 Mech, 1 Recon, 1 Tank, 2 Medium Tank, 2 Neotank, 1 APC, 1 Anti-Air"
+  },
+  {
+   "id": "hard-03",
+   "name": "Hard 3: Max Attacks",
+   "firstSeen": "h03-max-attacks",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 10",
+   "size": "16 × 16 tiles",
+   "fog": "No",
+   "yours": "3 Mech, 1 APC, 1 Artillery, 1 Rockets, 8 Battle Copter, 1 Transport Copter",
+   "others": "2 Infantry, 3 Mech, 2 Recon, 3 Tank, 2 Medium Tank, 2 Neotank, 1 APC, 2 Artillery, 1 Black Bomb"
+  },
+  {
+   "id": "hard-04",
+   "name": "Hard 4: Reclaim the Skies",
+   "firstSeen": "h04-reclaim-the-skies",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 11",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Tank, 2 Rockets, 7 Anti-Air, 2 Missiles",
+   "others": "2 Mech, 2 Tank, 5 Bomber, 5 Battle Copter"
+  },
+  {
+   "id": "hard-05",
+   "name": "Hard 5: Neverending War",
+   "firstSeen": "h05-neverending-war",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 16",
+   "size": "22 × 12 tiles",
+   "fog": "No",
+   "yours": "3 Mech, 1 Tank, 1 APC, 1 Artillery",
+   "others": "2 Mech, 3 Tank, 1 Medium Tank, 1 Artillery, 1 Anti-Air, 2 Battle Copter"
+  },
+  {
+   "id": "hard-06",
+   "name": "Hard 6: The Ocean Blue",
+   "firstSeen": "h06-the-ocean-blue",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 11",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "yours": "1 Mech, 1 Medium Tank, 1 APC, 1 Artillery, 2 Rockets, 2 Battle Copter, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine",
+   "others": "1 Infantry, 2 Mech, 1 Tank, 1 Neotank, 1 APC, 1 Artillery, 1 Anti-Air, 2 Battleship, 2 Cruiser, 1 Lander, 1 Submarine"
+  },
+  {
+   "id": "hard-07",
+   "name": "Hard 7: Fog Rolls In",
+   "firstSeen": "h07-fog-rolls-in",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 10",
+   "size": "18 × 14 tiles",
+   "fog": "Yes",
+   "yours": "1 Infantry, 1 Recon, 1 Tank, 1 APC, 2 Battle Copter",
+   "others": "1 Mech, 2 Recon, 2 Tank, 2 Artillery, 1 Anti-Air, 1 Battle Copter, 2 Battleship, 2 Cruiser, 2 Lander"
+  },
+  {
+   "id": "hard-08",
+   "name": "Hard 8: Tag Battle",
+   "firstSeen": "h08-tag-battle",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 19",
+   "size": "16 × 15 tiles",
+   "fog": "No",
+   "yours": "2 Mech, 1 Tank, 1 Anti-Air",
+   "others": "1 Recon, 2 Tank, 1 Neotank, 1 Artillery, 1 Anti-Air, 1 Piperunner, 2 Battle Copter"
+  },
+  {
+   "id": "hard-09",
+   "name": "Hard 9: Victory or Death!",
+   "firstSeen": "h09-victory-or-death-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 21",
+   "size": "24 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Tank, 2 Anti-Air, 2 Fighter, 2 Bomber, 1 Battle Copter",
+   "others": "1 Infantry, 4 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 APC, 3 Artillery, 4 Anti-Air, 2 Missiles, 1 Fighter, 2 Bomber, 2 Battle Copter"
+  },
+  {
+   "id": "hard-10",
+   "name": "Hard 10: Black Boats Ahoy!",
+   "firstSeen": "h10-black-boats-ahoy",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 12",
+   "size": "17 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Recon, 2 Tank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 2 Cruiser, 1 Lander, 1 Submarine",
+   "others": "1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 APC, 3 Artillery, 1 Anti-Air, 1 Battle Copter, 2 Battleship, 6 Black Boat"
+  },
+  {
+   "id": "hard-11",
+   "name": "Hard 11: The Long March",
+   "firstSeen": "h11-the-long-march",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 15",
+   "size": "17 × 20 tiles",
+   "fog": "Yes",
+   "yours": "1 Infantry, 1 Mech, 2 Recon, 1 Tank, 1 Medium Tank, 1 APC, 4 Artillery, 1 Rockets, 1 Anti-Air, 1 Missiles",
+   "others": "Army 2: 1 Artillery, 1 Rockets, 2 Battleship, 1 Cruiser, 2 Submarine. Army 3: 3 Infantry, 1 Mech, 4 Recon, 4 Tank, 4 Medium Tank, 2 Neotank, 2 APC, 3 Artillery, 1 Rockets, 2 Anti-Air, 2 Battle Copter, 1 Cruiser, 1 Submarine, 6 Black Boat"
+  },
+  {
+   "id": "hard-12",
+   "name": "Hard 12: Lightning Strikes",
+   "firstSeen": "h12-lightning-strikes",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 19",
+   "size": "16 × 15 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Recon, 1 Artillery, 2 Anti-Air",
+   "others": "1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 Artillery, 1 Battle Copter"
+  },
+  {
+   "id": "hard-13",
+   "name": "Hard 13: Frozen Fortress",
+   "firstSeen": "h13-frozen-fortress-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 21",
+   "size": "21 × 12 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Mech, 1 Tank, 1 Anti-Air",
+   "others": "Army 2: 2 Infantry, 1 Mech, 1 Anti-Air. Army 3: 2 Infantry, 2 Mech, 1 Recon, 1 Tank, 2 Medium Tank, 1 Artillery, 1 Anti-Air, 2 Battle Copter"
+  },
+  {
+   "id": "hard-14",
+   "name": "Hard 14: Lash's Test",
+   "firstSeen": "h14-lashs-test",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 13",
+   "size": "16 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 2 Mech, 2 Tank, 2 Medium Tank, 1 Neotank, 2 APC, 3 Artillery, 1 Rockets, 1 Anti-Air, 1 Battle Copter, 6 Black Bomb",
+   "others": "4 Infantry, 1 Mech, 1 Recon, 4 Tank, 3 Medium Tank, 2 Neotank, 2 APC, 2 Artillery, 3 Rockets, 3 Anti-Air, 1 Missiles, 1 Piperunner, 1 Battleship, 1 Cruiser"
+  },
+  {
+   "id": "hard-15",
+   "name": "Hard 15: Verdant Hills",
+   "firstSeen": "h15-verdant-hills-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 16",
+   "size": "17 × 20 tiles",
+   "fog": "Yes",
+   "yours": "2 Infantry, 1 Recon, 1 Medium Tank",
+   "others": "Army 2: 7 Mech, 2 Recon, 2 APC, 8 Artillery, 2 Rockets. Army 3: 6 Infantry, 3 Mech, 3 Recon, 3 Tank, 2 Medium Tank, 2 Neotank, 3 Megatank, 2 APC, 3 Artillery, 3 Anti-Air"
+  },
+  {
+   "id": "hard-16",
+   "name": "Hard 16: Snow Hunters",
+   "firstSeen": "h16-snow-hunters",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 15",
+   "size": "25 × 16 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 2 Tank, 2 Medium Tank, 1 APC, 2 Artillery, 2 Rockets, 3 Anti-Air, 2 Battle Copter, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine",
+   "others": "3 Infantry, 2 Tank, 4 Medium Tank, 2 Neotank, 1 Megatank, 3 APC, 5 Artillery, 1 Rockets, 1 Anti-Air, 2 Piperunner, 2 Bomber, 3 Battle Copter, 1 Battleship, 2 Cruiser, 1 Submarine, 2 Black Boat"
+  },
+  {
+   "id": "hard-17",
+   "name": "Hard 17: Spiral Garden",
+   "firstSeen": "h17-spiral-garden",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 22",
+   "size": "16 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Recon, 3 Tank, 1 APC, 1 Artillery, 2 Anti-Air",
+   "others": "3 Infantry, 1 Recon, 1 Tank, 1 Medium Tank, 1 Neotank, 1 Artillery, 1 Anti-Air, 4 Piperunner, 1 Battle Copter"
+  },
+  {
+   "id": "hard-18",
+   "name": "Hard 18: Omens and Signs",
+   "firstSeen": "h18-omens-and-signs-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 18",
+   "size": "26 × 16 tiles",
+   "fog": "No",
+   "yours": "7 Stealth, 1 Infantry, 1 Mech, 1 Tank, 2 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 4 Fighter, 1 Bomber, 2 Battle Copter, 1 Transport Copter, 1 Battleship, 1 Cruiser, 1 Lander, 1 Submarine, 7 Carrier",
+   "others": "1 Infantry, 1 Mech, 1 Tank, 1 Medium Tank, 1 Neotank, 2 Artillery, 2 Rockets, 2 Anti-Air, 2 Missiles, 1 Fighter, 1 Bomber, 2 Battle Copter, 1 Transport Copter, 2 Battleship, 4 Cruiser, 1 Submarine, 4 Black Boat"
+  },
+  {
+   "id": "hard-19",
+   "name": "Hard 19: Into the Woods",
+   "firstSeen": "h19-into-the-woods",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 18",
+   "size": "25 × 12 tiles",
+   "fog": "Yes",
+   "yours": "1 Infantry, 2 Mech, 1 Recon, 2 Tank, 2 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 1 Rockets, 2 Anti-Air",
+   "others": "Army 2: 1 Infantry, 3 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 2 APC, 2 Artillery, 2 Rockets, 2 Anti-Air, 1 Missiles. Army 3: 4 Mech, 3 Recon, 3 Tank, 2 Medium Tank, 2 Neotank, 1 Megatank, 2 APC, 2 Artillery, 1 Rockets, 3 Anti-Air, 1 Missiles, 3 Battle Copter, 4 Oozium"
+  },
+  {
+   "id": "hard-20",
+   "name": "Hard 20: Muck Amok!",
+   "firstSeen": "h20-muck-amok",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 15",
+   "size": "16 × 16 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 4 Mech, 2 Recon, 1 Medium Tank, 1 Neotank, 2 APC, 1 Artillery, 1 Rockets, 3 Battle Copter, 1 Transport Copter, 1 Stealth",
+   "others": "Army 2: 1 APC, 1 Rockets. Army 3: 1 Tank, 1 Anti-Air, 1 Missiles, 22 Oozium"
+  },
+  {
+   "id": "hard-21",
+   "name": "Hard 21: Healing Touch",
+   "firstSeen": "h21-healing-touch",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 15",
+   "size": "17 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 1 Battle Copter",
+   "others": "Army 2: 2 Mech, 1 APC, 1 Rockets, 1 Anti-Air, 1 Missiles, 2 Fighter, 1 Bomber, 1 Battle Copter, 1 Transport Copter, 1 Stealth. Army 3: 3 Infantry, 2 Mech, 4 Recon, 3 Tank, 4 Medium Tank, 2 Neotank, 3 APC, 2 Artillery, 2 Rockets, 6 Anti-Air, 3 Missiles, 2 Piperunner, 2 Fighter, 2 Bomber, 4 Battle Copter, 2 Transport Copter"
+  },
+  {
+   "id": "hard-22",
+   "name": "Hard 22: Crystal Calamity",
+   "firstSeen": "h22-crystal-calamity-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 19",
+   "size": "21 × 21 tiles",
+   "fog": "No",
+   "yours": "2 Tank, 1 Neotank, 2 Artillery, 1 Anti-Air",
+   "others": "Army 2: 2 Mech, 1 Tank, 1 Medium Tank, 1 APC, 1 Artillery, 1 Lander. Army 3: 2 Infantry, 1 Recon, 1 Tank, 2 Anti-Air, 1 Missiles. Army 4: 1 Infantry, 2 Mech, 3 Recon, 3 Tank, 1 Medium Tank, 5 Neotank, 1 Megatank, 1 APC, 2 Artillery, 1 Anti-Air, 1 Bomber, 1 Battle Copter, 1 Stealth, 1 Cruiser, 2 Black Boat, 4 Oozium"
+  },
+  {
+   "id": "hard-23",
+   "name": "Hard 23: Dark Ambition",
+   "firstSeen": "h23-dark-ambition-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 16",
+   "size": "18 × 18 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Mech, 2 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 1 Missiles",
+   "others": "Army 2: 1 Tank, 2 APC, 2 Artillery, 1 Rockets, 1 Bomber, 1 Battle Copter, 1 Stealth, 1 Carrier. Army 3: 1 Tank, 1 Medium Tank, 1 Neotank, 1 Megatank, 2 APC, 1 Artillery, 2 Anti-Air, 1 Battleship. Army 4: 2 Infantry, 2 Mech, 2 Recon, 1 Tank, 5 Medium Tank, 1 Neotank, 1 Megatank, 2 APC, 2 Artillery, 2 Rockets, 4 Anti-Air, 4 Battle Copter, 1 Black Bomb"
+  },
+  {
+   "id": "hard-24",
+   "name": "Hard 24: Pincer Strike",
+   "firstSeen": "h24-pincer-strike-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 19",
+   "size": "20 × 20 tiles",
+   "fog": "No",
+   "yours": "1 Infantry, 1 Recon, 1 Tank, 1 Neotank, 1 APC, 1 Anti-Air, 2 Battle Copter, 1 Battleship, 2 Cruiser, 1 Lander, 1 Submarine",
+   "others": "Army 2: 1 Infantry, 2 Mech, 2 Recon, 2 Tank, 2 Medium Tank, 1 Neotank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air. Army 3: 1 Infantry, 2 Mech, 2 Tank, 3 Medium Tank, 1 Neotank, 1 Megatank, 3 Artillery, 4 Rockets, 5 Anti-Air, 1 Missiles, 3 Battle Copter, 2 Battleship, 1 Cruiser, 1 Submarine, 4 Black Boat, 2 Oozium"
+  },
+  {
+   "id": "hard-25",
+   "name": "Hard 25: Ring of Fire",
+   "firstSeen": "h25-ring-of-fire-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 23",
+   "size": "20 × 20 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 8 Mech, 2 APC, 5 Artillery, 5 Rockets, 2 Anti-Air, 1 Missiles",
+   "others": "2 Infantry, 2 Recon, 3 Tank, 6 Medium Tank, 6 Neotank, 3 Megatank, 2 APC, 6 Artillery, 2 Anti-Air, 4 Black Boat, 3 Oozium"
+  },
+  {
+   "id": "hard-26",
+   "name": "Hard 26: Surrounded!",
+   "firstSeen": "h26-surrounded-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 18",
+   "size": "21 × 18 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 2 Mech, 1 Recon, 1 Tank, 1 Medium Tank, 1 Neotank, 1 APC, 1 Artillery, 1 Rockets, 1 Battle Copter",
+   "others": "Army 2: 1 Infantry, 2 Mech, 2 Recon, 1 Tank, 1 APC, 1 Artillery, 1 Rockets, 2 Anti-Air, 1 Battle Copter. Army 3: 3 Infantry, 1 Mech, 3 Tank, 2 Medium Tank, 2 Neotank, 2 Artillery, 1 Rockets, 1 Anti-Air, 2 Piperunner, 2 Battle Copter"
+  },
+  {
+   "id": "hard-27",
+   "name": "Hard 27: For the Future!",
+   "firstSeen": "h27-for-the-future-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 18",
+   "size": "17 × 30 tiles",
+   "fog": "No",
+   "yours": "2 Infantry, 1 Tank, 1 Medium Tank, 1 Neotank, 1 Megatank, 1 APC, 1 Artillery, 1 Rockets, 1 Anti-Air, 1 Missiles",
+   "others": "Army 2: 1 Infantry, 2 Mech, 1 Artillery, 1 Battle Copter, 1 Battleship, 1 Cruiser, 1 Submarine, 1 Carrier. Army 3: 1 Infantry, 2 Mech, 1 Artillery, 1 Fighter, 1 Bomber, 1 Battle Copter, 1 Stealth, 1 Cruiser. Army 4: 3 Infantry, 5 Mech, 2 Recon, 5 Tank, 2 Medium Tank, 1 Neotank, 1 Megatank, 4 Artillery, 1 Rockets, 4 Anti-Air, 2 Piperunner, 1 Fighter, 1 Bomber, 1 Battle Copter, 1 Battleship, 1 Cruiser, 1 Submarine, 2 Black Boat, 2 Oozium"
+  },
+  {
+   "id": "hard-28",
+   "name": "Hard 28: Means to an End",
+   "firstSeen": "h28-means-to-an-end-1",
+   "tags": [
+    "hard campaign"
+   ],
+   "limit": "Day 44",
+   "size": "25 × 34 tiles",
+   "fog": "No",
+   "yours": "2 Infantry",
+   "others": "Army 2: 2 Infantry. Army 3: 2 Infantry. Army 4: 6 Infantry, 13 Oozium, 3 Battleship"
+  },
+  {
+   "id": "war-room-01",
+   "name": "War Room 1: Spann Island",
+   "firstSeen": "w01-spann-island",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 14",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "enemy": "Jake",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-02",
+   "name": "War Room 2: Moji Island",
+   "firstSeen": "w02-moji-island",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 16",
+   "size": "25 × 22 tiles",
+   "fog": "No",
+   "enemy": "Koal",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-03",
+   "name": "War Room 3: Duo Falls",
+   "firstSeen": "w03-duo-falls",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 16",
+   "size": "33 × 13 tiles",
+   "fog": "No",
+   "enemy": "Sasha",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-04",
+   "name": "War Room 4: Sole Harbor",
+   "firstSeen": "w04-sole-harbor",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 18",
+   "size": "22 × 15 tiles",
+   "fog": "No",
+   "enemy": "Drake",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-05",
+   "name": "War Room 5: Pivot Isle",
+   "firstSeen": "w05-pivot-isle",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 15",
+   "size": "21 × 14 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-06",
+   "name": "War Room 6: Land's End",
+   "firstSeen": "w06-lands-end",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 15",
+   "size": "32 × 27 tiles",
+   "fog": "No",
+   "enemy": "Jugger",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-07",
+   "name": "War Room 7: Kita Straight",
+   "firstSeen": "w07-kita-straight",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 25",
+   "size": "27 × 35 tiles",
+   "fog": "No",
+   "enemy": "Grimm",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-08",
+   "name": "War Room 8: Point Stormy",
+   "firstSeen": "w08-point-stormy",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 20",
+   "size": "25 × 22 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-09",
+   "name": "War Room 9: Ridge Island",
+   "firstSeen": "w09-ridge-island",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 14",
+   "size": "19 × 16 tiles",
+   "fog": "No",
+   "enemy": "Grit",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-10",
+   "name": "War Room 10: Mial's Hope",
+   "firstSeen": "w10-mials-hope-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 25",
+   "size": "45 × 28 tiles",
+   "fog": "No",
+   "enemy": "Sensei",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-11",
+   "name": "War Room 11: Bounty River",
+   "firstSeen": "w11-bounty-river-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 33",
+   "size": "28 × 22 tiles",
+   "fog": "No",
+   "enemy": "Adder",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-12",
+   "name": "War Room 12: Toil Ferry",
+   "firstSeen": "w12-toil-ferry",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 24",
+   "size": "26 × 16 tiles",
+   "fog": "No",
+   "enemy": "Hawke",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-13",
+   "name": "War Room 13: Twin Isle",
+   "firstSeen": "w13-twin-isle",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 27",
+   "size": "22 × 16 tiles",
+   "fog": "No",
+   "enemy": "Jess",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-14",
+   "name": "War Room 14: Dire Range",
+   "firstSeen": "w14-dire-range-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 32",
+   "size": "37 × 25 tiles",
+   "fog": "No",
+   "enemy": "Colin",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-15",
+   "name": "War Room 15: Egg Islands",
+   "firstSeen": "w15-egg-islands",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 23",
+   "size": "42 × 28 tiles",
+   "fog": "No",
+   "enemy": "Kanbei",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-16",
+   "name": "War Room 16: Terra Maw",
+   "firstSeen": "w16-terra-maw-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 32",
+   "size": "32 × 28 tiles",
+   "fog": "Yes",
+   "enemy": "Sonja",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-17",
+   "name": "War Room 17: Lost Basin",
+   "firstSeen": "w17-lost-basin",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 40",
+   "size": "22 × 15 tiles",
+   "fog": "No",
+   "enemy": "Sami, Sonja",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-18",
+   "name": "War Room 18: Rivers Four",
+   "firstSeen": "w18-rivers-four-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 28",
+   "size": "25 × 16 tiles",
+   "fog": "No",
+   "enemy": "Jake, Sasha",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-19",
+   "name": "War Room 19: Ring Islands",
+   "firstSeen": "w19-ring-islands-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 29",
+   "size": "33 × 35 tiles",
+   "fog": "No",
+   "enemy": "Rachel, Nell",
+   "teams": "Every army is on its own team",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-20",
+   "name": "War Room 20: Last Mission",
+   "firstSeen": "w20-last-mission-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 30",
+   "size": "26 × 20 tiles",
+   "fog": "No",
+   "enemy": "Jugger, Koal",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-21",
+   "name": "War Room 21: Pay Dirt",
+   "firstSeen": "w21-pay-dirt",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 26",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "enemy": "Colin",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-22",
+   "name": "War Room 22: Long Road",
+   "firstSeen": "w22-long-road",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 24",
+   "size": "16 × 20 tiles",
+   "fog": "No",
+   "enemy": "Jess",
+   "yours": "None. You build everything",
+   "others": "2 Recon"
+  },
+  {
+   "id": "war-room-23",
+   "name": "War Room 23: Nest Egg",
+   "firstSeen": "w23-nest-egg",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 30",
+   "size": "18 × 12 tiles",
+   "fog": "No",
+   "enemy": "Max",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-24",
+   "name": "War Room 24: The Trident",
+   "firstSeen": "w24-the-trident",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 22",
+   "size": "19 × 19 tiles",
+   "fog": "No",
+   "enemy": "Nell",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-25",
+   "name": "War Room 25: Banker Hills",
+   "firstSeen": "w25-banker-hills",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 21",
+   "size": "18 × 13 tiles",
+   "fog": "No",
+   "enemy": "Hachi",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-26",
+   "name": "War Room 26: Missile Plains",
+   "firstSeen": "w26-missile-plains",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 15",
+   "size": "20 × 20 tiles",
+   "fog": "No",
+   "enemy": "Sturm",
+   "yours": "None. You build everything",
+   "others": "28 Neotank"
+  },
+  {
+   "id": "war-room-27",
+   "name": "War Room 27: Stamp Islands",
+   "firstSeen": "w27-stamp-islands-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 22",
+   "size": "27 × 22 tiles",
+   "fog": "No",
+   "enemy": "Drake, Eagle",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-28",
+   "name": "War Room 28: Risky Vale",
+   "firstSeen": "w28-risky-vale",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 23",
+   "size": "18 × 12 tiles",
+   "fog": "No",
+   "enemy": "Sami, Sensei",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-29",
+   "name": "War Room 29: The Ring",
+   "firstSeen": "w29-the-ring",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 35",
+   "size": "19 × 18 tiles",
+   "fog": "No",
+   "enemy": "Adder, Hawke, Lash",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-30",
+   "name": "War Room 30: Strong Land",
+   "firstSeen": "w30-strong-land",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 30",
+   "size": "18 × 12 tiles",
+   "fog": "No",
+   "enemy": "Flak, Lash, Adder",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-31",
+   "name": "War Room 31: Little Lion",
+   "firstSeen": "w31-little-lion",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 28",
+   "size": "18 × 18 tiles",
+   "fog": "No",
+   "enemy": "Andy",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-32",
+   "name": "War Room 32: Megalopolis",
+   "firstSeen": "w32-megalopolis",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 25",
+   "size": "26 × 12 tiles",
+   "fog": "No",
+   "enemy": "Kanbei",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-33",
+   "name": "War Room 33: Pipeline",
+   "firstSeen": "w33-pipeline",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 25",
+   "size": "27 × 22 tiles",
+   "fog": "No",
+   "enemy": "Rachel",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-34",
+   "name": "War Room 34: Rabbit Island",
+   "firstSeen": "w34-rabbit-island",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 22",
+   "size": "15 × 28 tiles",
+   "fog": "No",
+   "enemy": "Colin, Sasha",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-35",
+   "name": "War Room 35: Watery Downs",
+   "firstSeen": "w35-watery-downs",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 34",
+   "size": "24 × 12 tiles",
+   "fog": "No",
+   "enemy": "Hawke, Andy",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "1 Cruiser"
+  },
+  {
+   "id": "war-room-36",
+   "name": "War Room 36: Fortress Isle",
+   "firstSeen": "w36-fortress-isle",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 20",
+   "size": "27 × 17 tiles",
+   "fog": "No",
+   "enemy": "Hawke, Jake",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-37",
+   "name": "War Room 37: Treble Ridge",
+   "firstSeen": "w37-treble-ridge",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 20",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "enemy": "Sami, Sonja, Lash",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-38",
+   "name": "War Room 38: Four Acres",
+   "firstSeen": "w38-four-acres-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 26",
+   "size": "26 × 26 tiles",
+   "fog": "No",
+   "enemy": "Sasha, Javier, Grimm",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-39",
+   "name": "War Room 39: Final Battle",
+   "firstSeen": "w39-final-battle",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 13",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "enemy": "Jugger, Koal, Kindle",
+   "teams": "The enemies are allies",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-40",
+   "name": "War Room 40: Jelly Island",
+   "firstSeen": "w40-jelly-island",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 16",
+   "size": "16 × 12 tiles",
+   "fog": "No",
+   "enemy": "Nell, Grit. Second front: Grit, Nell",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-41",
+   "name": "War Room 41: Whiplash",
+   "firstSeen": "w41-whiplash",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 23",
+   "size": "16 × 16 tiles",
+   "fog": "No",
+   "enemy": "Sensei, Grimm. Second front: Sensei, Grimm",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-42",
+   "name": "War Room 42: Silo Nation",
+   "firstSeen": "w42-silo-nation",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 18",
+   "size": "20 × 12 tiles",
+   "fog": "No",
+   "enemy": "Jake, Rachel. Second front: Sonja, Kanbei",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-43",
+   "name": "War Room 43: Risky Duo",
+   "firstSeen": "w43-risky-duo",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 16",
+   "size": "17 × 17 tiles",
+   "fog": "No",
+   "enemy": "Flak, Adder. Second front: Adder, Lash",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-44",
+   "name": "War Room 44: Helix Peninsula",
+   "firstSeen": "w44-helix-peninsula",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 22",
+   "size": "20 × 20 tiles",
+   "fog": "No",
+   "enemy": "Andy, Max. Second front: Max, Andy",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-45",
+   "name": "War Room 45: Dark Snake",
+   "firstSeen": "w45-dark-snake-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 24",
+   "size": "21 × 29 tiles",
+   "fog": "No",
+   "enemy": "Sturm, Adder. Second front: Adder, Sturm",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "war-room-46",
+   "name": "War Room 46: Golden Fields",
+   "firstSeen": "w46-golden-fields-1",
+   "tags": [
+    "war room"
+   ],
+   "limit": "Day 24",
+   "size": "29 × 29 tiles",
+   "fog": "No",
+   "enemy": "Colin, Sasha, Sensei, Grimm. Second front: Sasha, Colin, Grimm, Sensei",
+   "teams": "Every army is on its own team",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "aw1-01",
+   "name": "AW1 1: It's War!",
+   "firstSeen": "a01-its-war",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 10",
+   "size": "19 × 12 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Infantry, 1 Mech, 2 Tank, 2 Artillery, 1 Recon, 1 APC",
+   "others": "3 Medium Tank, 2 Anti-Air, 2 Artillery, 2 Tank, 2 Rockets, 2 Mech, 4 Infantry"
+  },
+  {
+   "id": "aw1-02",
+   "name": "AW1 2: Gunfighter!",
+   "firstSeen": "a02-gunfighter",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 14",
+   "size": "18 × 12 tiles",
+   "fog": "No",
+   "enemy": "Grit",
+   "yours": "2 Infantry",
+   "others": "2 Mech, 3 Infantry, 3 Rockets, 3 Artillery, 4 Tank, 2 Medium Tank, 1 Recon"
+  },
+  {
+   "id": "aw1-03",
+   "name": "AW1 3: Air Ace!",
+   "firstSeen": "a03-air-ace",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 7",
+   "size": "18 × 14 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "2 Mech, 2 Infantry, 1 Battle Copter, 1 Transport Copter, 1 APC, 1 Missiles, 1 Artillery, 3 Anti-Air, 1 Medium Tank, 1 Tank",
+   "others": "3 Infantry, 2 Fighter, 2 Bomber, 8 Battle Copter, 5 Tank, 1 Missiles"
+  },
+  {
+   "id": "aw1-04",
+   "name": "AW1 4: Max Strikes! (A)",
+   "firstSeen": "a04-max-strikes-a",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 10",
+   "size": "19 × 12 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Infantry, 2 Tank, 1 APC, 1 Artillery, 1 Lander, 1 Battleship, 1 Submarine",
+   "others": "4 Battleship, 5 Medium Tank, 3 Tank, 2 Rockets, 2 Artillery, 2 Mech"
+  },
+  {
+   "id": "aw1-05",
+   "name": "AW1 5: Max's Folly?",
+   "firstSeen": "a05-maxs-folly",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 6",
+   "size": "19 × 13 tiles",
+   "fog": "No",
+   "enemy": "Grit",
+   "yours": "2 Infantry, 1 APC, 2 Tank, 2 Medium Tank, 2 Rockets, 2 Artillery",
+   "others": "4 Artillery, 7 Rockets, 1 Medium Tank, 2 Tank, 2 Infantry"
+  },
+  {
+   "id": "aw1-06",
+   "name": "AW1 6: Olaf's Navy",
+   "firstSeen": "a06-olafs-navy",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 7",
+   "size": "19 × 15 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Infantry, 2 Mech, 1 Tank, 1 Medium Tank, 1 Rockets, 1 Artillery, 1 Lander, 1 APC, 1 Recon, 1 Submarine, 1 Battleship",
+   "others": "2 Tank, 4 Medium Tank, 1 Rockets, 2 Artillery, 3 Battleship, 3 Cruiser, 3 Submarine"
+  },
+  {
+   "id": "aw1-07",
+   "name": "AW1 7: Olaf's Sea Strike",
+   "firstSeen": "a07-olafs-sea-strike",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "19 × 14 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Mech, 2 Infantry, 2 Tank, 1 Medium Tank, 1 Recon, 1 APC, 2 Cruiser, 2 Submarine, 2 Battleship, 2 Lander",
+   "others": "2 Rockets, 2 Medium Tank, 1 Recon, 2 Infantry, 4 Battleship, 1 Lander, 2 Cruiser, 3 Submarine"
+  },
+  {
+   "id": "aw1-08",
+   "name": "AW1 8: Max Strikes! (M)",
+   "firstSeen": "a08-max-strikes-m",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 6",
+   "size": "19 × 12 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 3 Tank, 1 APC, 2 Artillery, 1 Lander, 1 Battleship, 2 Submarine",
+   "others": "4 Battleship, 3 Medium Tank, 4 Tank, 1 Rockets, 2 Artillery, 2 Mech"
+  },
+  {
+   "id": "aw1-09",
+   "name": "AW1 9: Sniper!",
+   "firstSeen": "a09-sniper",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "19 × 13 tiles",
+   "fog": "No",
+   "enemy": "Grit",
+   "yours": "2 Infantry, 2 Mech, 1 Tank, 1 Medium Tank, 1 Recon, 1 Rockets, 1 Artillery, 1 Battle Copter, 1 APC, 1 Transport Copter",
+   "others": "1 Infantry, 4 Rockets, 2 Missiles, 3 Artillery, 2 Anti-Air, 1 Medium Tank, 2 Tank"
+  },
+  {
+   "id": "aw1-10",
+   "name": "AW1 10: Blizzard Battle",
+   "firstSeen": "a10-blizzard-battle",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 8",
+   "size": "19 × 13 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Infantry, 2 Mech, 1 APC, 1 Medium Tank, 1 Tank",
+   "others": "2 Mech, 4 Infantry, 2 Tank, 3 Medium Tank, 3 Rockets, 2 Artillery"
+  },
+  {
+   "id": "aw1-11",
+   "name": "AW1 11: History Lesson",
+   "firstSeen": "a11-history-lesson",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 12",
+   "size": "19 × 14 tiles",
+   "fog": "No",
+   "enemy": "Grit",
+   "yours": "2 Mech, 2 Infantry, 2 Tank, 1 Recon, 1 Cruiser, 2 Submarine, 1 Battleship, 2 Lander",
+   "others": "2 Rockets, 4 Artillery, 4 Tank, 2 Infantry, 1 Battleship, 1 Lander, 1 Cruiser, 1 Submarine"
+  },
+  {
+   "id": "aw1-12",
+   "name": "AW1 12: Sami's Debut!",
+   "firstSeen": "a12-samis-debut",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 12",
+   "size": "24 × 12 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 1 Tank, 1 Anti-Air, 1 Battle Copter, 1 Fighter, 1 Transport Copter, 1 APC, 1 Artillery, 1 Missiles",
+   "others": "2 Fighter, 6 Bomber, 5 Battle Copter, 2 Infantry, 1 Tank, 3 Medium Tank"
+  },
+  {
+   "id": "aw1-13",
+   "name": "AW1 13: Kanbei Arrives!",
+   "firstSeen": "a13-kanbei-arrives",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 6",
+   "size": "19 × 11 tiles",
+   "fog": "No",
+   "enemy": "Kanbei",
+   "yours": "2 Infantry, 2 Mech, 2 Medium Tank, 2 Tank, 2 Artillery, 1 Rockets, 1 APC",
+   "others": "2 Rockets, 3 Artillery, 2 Medium Tank, 7 Tank, 2 Mech, 2 Infantry"
+  },
+  {
+   "id": "aw1-14",
+   "name": "AW1 14: Mighty Kanbei!",
+   "firstSeen": "a14-mighty-kanbei",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "17 × 17 tiles",
+   "fog": "No",
+   "enemy": "Kanbei",
+   "yours": "1 Infantry, 1 Mech, 2 Tank, 2 Rockets",
+   "others": "4 Medium Tank, 8 Tank, 3 Rockets, 4 Artillery, 2 Infantry"
+  },
+  {
+   "id": "aw1-15",
+   "name": "AW1 15: Kanbei's Error?",
+   "firstSeen": "a15-kanbeis-error",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "21 × 11 tiles",
+   "fog": "No",
+   "enemy": "Kanbei",
+   "yours": "2 Infantry, 1 Transport Copter, 1 Fighter, 1 Battle Copter, 1 Anti-Air, 1 Missiles",
+   "others": "2 Mech, 3 Infantry, 2 Tank, 1 Medium Tank, 5 Anti-Air, 1 Missiles, 1 Rockets, 3 Fighter, 2 Bomber, 2 Transport Copter, 2 Battle Copter"
+  },
+  {
+   "id": "aw1-16",
+   "name": "AW1 16: Divide & Conquer!",
+   "firstSeen": "a16-divide-conquer",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 12",
+   "size": "15 × 17 tiles",
+   "fog": "Yes",
+   "enemy": "Sonja",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 2 Tank, 1 Recon, 1 APC, 1 Artillery, 1 Rockets",
+   "others": "2 Infantry, 2 Mech, 4 Rockets, 2 Artillery, 4 Tank, 1 Medium Tank"
+  },
+  {
+   "id": "aw1-17",
+   "name": "AW1 17: Sami Marches On!",
+   "firstSeen": "a17-sami-marches-on",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "22 × 13 tiles",
+   "fog": "Yes",
+   "enemy": "Sonja",
+   "yours": "2 Infantry, 2 Mech, 2 Lander, 1 Medium Tank, 1 Tank, 1 APC, 1 Recon, 1 Rockets, 1 Battleship, 1 Submarine, 1 Cruiser",
+   "others": "2 Mech, 4 Infantry, 3 Rockets, 1 Artillery, 3 Tank, 2 Medium Tank, 2 Battleship, 1 Submarine, 1 Cruiser, 3 Lander"
+  },
+  {
+   "id": "aw1-18",
+   "name": "AW1 18: Sonja's Goal!",
+   "firstSeen": "a18-sonjas-goal",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "17 × 17 tiles",
+   "fog": "Yes",
+   "enemy": "Sonja",
+   "yours": "2 Mech, 2 Infantry, 1 Anti-Air, 1 Medium Tank, 1 Tank, 1 Battle Copter, 1 Transport Copter, 1 APC, 1 Recon, 1 Rockets, 1 Missiles, 1 Lander, 1 Battleship, 1 Submarine, 1 Cruiser",
+   "others": "2 Infantry, 2 Mech, 3 Rockets, 3 Tank, 1 Medium Tank, 3 Battle Copter, 1 Fighter, 2 Bomber, 2 Submarine, 1 Cruiser, 1 Battleship"
+  },
+  {
+   "id": "aw1-19",
+   "name": "AW1 19: Captain Drake! (A)",
+   "firstSeen": "a19-captain-drake-a",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 14",
+   "size": "15 × 17 tiles",
+   "fog": "No",
+   "enemy": "Drake",
+   "yours": "1 Lander, 1 APC, 1 Medium Tank, 1 Tank, 1 Artillery, 2 Submarine",
+   "others": "4 Infantry, 2 Tank, 2 Medium Tank, 1 Rockets, 1 Artillery, 2 Lander, 2 Battleship, 1 Submarine"
+  },
+  {
+   "id": "aw1-20",
+   "name": "AW1 20: Captain Drake! (M)",
+   "firstSeen": "a20-captain-drake-m",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 8",
+   "size": "15 × 17 tiles",
+   "fog": "Yes",
+   "enemy": "Drake",
+   "yours": "2 Infantry, 1 Rockets, 1 Lander, 2 Battleship, 2 Cruiser, 4 Submarine",
+   "others": "5 Battleship, 2 Cruiser, 3 Submarine"
+  },
+  {
+   "id": "aw1-21",
+   "name": "AW1 21: Captain Drake! (S)",
+   "firstSeen": "a21-captain-drake-s",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 13",
+   "size": "15 × 21 tiles",
+   "fog": "Yes",
+   "enemy": "Drake",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 1 Tank, 1 APC, 1 Rockets, 2 Lander, 1 Battleship, 1 Cruiser, 2 Submarine",
+   "others": "2 Mech, 2 Infantry, 3 Tank, 3 Medium Tank, 1 Rockets, 2 Artillery, 4 Battleship, 2 Cruiser, 2 Submarine, 1 Lander"
+  },
+  {
+   "id": "aw1-22",
+   "name": "AW1 22: Naval Clash! (A)",
+   "firstSeen": "a22-naval-clash-a",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 10",
+   "size": "27 × 13 tiles",
+   "fog": "Yes",
+   "enemy": "Drake",
+   "yours": "1 Missiles, 1 Medium Tank, 2 Tank, 1 Recon, 1 Rockets, 2 Lander, 1 Battleship, 2 Submarine",
+   "others": "1 Rockets, 2 Tank, 3 Medium Tank, 4 Submarine, 3 Cruiser, 5 Battleship"
+  },
+  {
+   "id": "aw1-23",
+   "name": "AW1 23: Naval Clash! (M)",
+   "firstSeen": "a23-naval-clash-m",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "17 × 20 tiles",
+   "fog": "Yes",
+   "enemy": "Drake",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 2 Tank, 1 APC, 1 Recon, 1 Rockets, 1 Lander, 1 Battleship, 1 Cruiser, 2 Submarine",
+   "others": "1 Infantry, 1 Mech, 1 Rockets, 2 Tank, 3 Medium Tank, 3 Battleship, 1 Cruiser, 1 Submarine"
+  },
+  {
+   "id": "aw1-24",
+   "name": "AW1 24: Naval Clash! (S)",
+   "firstSeen": "a24-naval-clash-s",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 12",
+   "size": "17 × 20 tiles",
+   "fog": "Yes",
+   "enemy": "Drake",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 2 Tank, 1 APC, 1 Recon, 1 Rockets, 2 Lander, 1 Battleship, 1 Cruiser, 1 Submarine",
+   "others": "2 Infantry, 2 Mech, 2 Rockets, 1 Artillery, 2 Medium Tank, 1 Tank, 2 Submarine, 2 Battleship, 1 Cruiser, 2 Lander"
+  },
+  {
+   "id": "aw1-25",
+   "name": "AW1 25: Wings of Victory! (A)",
+   "firstSeen": "a25-wings-of-victory-a",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "20 × 13 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "2 Infantry, 2 Mech, 1 Recon, 1 APC, 1 Transport Copter, 1 Anti-Air, 1 Medium Tank, 1 Tank, 1 Missiles, 1 Rockets, 2 Fighter, 1 Bomber, 1 Battle Copter",
+   "others": "2 Infantry, 2 Mech, 3 Anti-Air, 3 Tank, 2 Medium Tank, 2 Artillery, 1 Rockets, 1 Missiles, 2 Fighter, 4 Bomber"
+  },
+  {
+   "id": "aw1-26",
+   "name": "AW1 26: Wings of Victory! (M)",
+   "firstSeen": "a26-wings-of-victory-m",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 7",
+   "size": "24 × 13 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "1 Infantry, 1 Mech, 1 APC, 2 Anti-Air, 1 Medium Tank, 1 Tank, 1 Missiles, 1 Rockets, 2 Fighter, 1 Bomber, 1 Battle Copter",
+   "others": "3 Infantry, 2 Medium Tank, 1 Anti-Air, 2 Tank, 4 Battle Copter, 2 Fighter, 4 Bomber"
+  },
+  {
+   "id": "aw1-27",
+   "name": "AW1 27: Wings of Victory! (S)",
+   "firstSeen": "a27-wings-of-victory-s",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "20 × 13 tiles",
+   "fog": "Yes",
+   "enemy": "Eagle",
+   "yours": "2 Infantry, 2 Mech, 1 Recon, 1 APC, 1 Transport Copter, 1 Anti-Air, 1 Medium Tank, 1 Tank, 1 Missiles, 1 Rockets, 2 Fighter, 1 Bomber, 1 Battle Copter",
+   "others": "2 Infantry, 2 Mech, 3 Anti-Air, 5 Tank, 3 Medium Tank, 2 Artillery, 1 Rockets, 1 Missiles, 2 Fighter, 5 Bomber"
+  },
+  {
+   "id": "aw1-28",
+   "name": "AW1 28: Battle Mystery! (A)",
+   "firstSeen": "a28-battle-mystery-a",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 12",
+   "size": "19 × 17 tiles",
+   "fog": "Yes",
+   "enemy": "Eagle",
+   "yours": "2 Infantry, 1 APC, 1 Recon, 1 Medium Tank, 2 Tank, 1 Rockets, 2 Lander, 2 Cruiser, 1 Battleship, 2 Submarine",
+   "others": "2 Infantry, 1 Recon, 2 Artillery, 1 Rockets, 1 Medium Tank, 2 Tank, 3 Submarine, 2 Cruiser, 2 Battleship, 1 Lander"
+  },
+  {
+   "id": "aw1-29",
+   "name": "AW1 29: Battle Mystery! (M)",
+   "firstSeen": "a29-battle-mystery-m",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "19 × 17 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "2 Infantry, 2 Mech, 1 APC, 1 Recon, 1 Medium Tank, 1 Tank, 1 Rockets, 2 Lander, 1 Cruiser, 1 Battleship, 1 Submarine",
+   "others": "2 Infantry, 2 Artillery, 1 Rockets, 1 Recon, 1 Anti-Air, 1 Medium Tank, 3 Tank, 1 Lander, 2 Cruiser, 2 Battleship, 1 Submarine"
+  },
+  {
+   "id": "aw1-30",
+   "name": "AW1 30: Battle Mystery! (S)",
+   "firstSeen": "a30-battle-mystery-s",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 8",
+   "size": "19 × 17 tiles",
+   "fog": "Yes",
+   "enemy": "Eagle",
+   "yours": "1 Infantry, 4 Mech, 2 Transport Copter, 2 Battle Copter, 1 Recon, 1 Tank, 1 Rockets, 2 Lander, 2 Cruiser, 1 Battleship, 1 Submarine",
+   "others": "2 Infantry, 1 Missiles, 2 Medium Tank, 1 Artillery, 1 Rockets, 4 Anti-Air, 4 Submarine, 3 Cruiser, 2 Battleship"
+  },
+  {
+   "id": "aw1-31",
+   "name": "AW1 31: Andy Times Two!",
+   "firstSeen": "a31-andy-times-two",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 7",
+   "size": "17 × 20 tiles",
+   "fog": "No",
+   "enemy": "Clone Andy",
+   "teams": "On your team: Eagle",
+   "yours": "2 Infantry, 2 Mech, 1 Medium Tank, 1 Transport Copter, 1 Rockets, 1 Lander, 1 Battleship, 1 Submarine",
+   "others": "Army 2: 3 Fighter, 2 Bomber. Army 3: 2 Infantry, 2 Tank, 3 Medium Tank, 1 Anti-Air, 1 Artillery, 1 Rockets, 1 Missiles, 6 Fighter, 2 Bomber, 3 Battleship, 1 Submarine, 1 Cruiser, 1 Lander"
+  },
+  {
+   "id": "aw1-32",
+   "name": "AW1 32: Enigma",
+   "firstSeen": "a32-enigma",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 17",
+   "size": "26 × 17 tiles",
+   "fog": "No",
+   "enemy": "Olaf",
+   "yours": "2 Infantry, 2 Mech, 1 Anti-Air, 1 Medium Tank, 1 Tank, 1 APC, 1 Missiles, 1 Rockets, 1 Transport Copter, 1 Lander, 1 Submarine",
+   "others": "3 Infantry, 3 Mech, 1 Transport Copter, 1 Tank, 4 Medium Tank, 2 Anti-Air, 1 Rockets, 2 Missiles, 3 Fighter, 1 Bomber, 2 Submarine, 2 Battleship"
+  },
+  {
+   "id": "aw1-33",
+   "name": "AW1 33: The Final Battle!",
+   "firstSeen": "a33-the-final-battle",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 14",
+   "size": "21 × 25 tiles",
+   "fog": "No",
+   "enemy": "Sturm",
+   "teams": "Armies 2 and 3 are on your team",
+   "yours": "2 Infantry, 2 Anti-Air, 2 Medium Tank, 1 Missiles, 1 APC, 1 Transport Copter, 2 Battle Copter",
+   "others": "4 Infantry, 5 Mech, 8 Medium Tank, 3 Tank, 6 Anti-Air, 6 Bomber, 4 Fighter, 4 Battle Copter"
+  },
+  {
+   "id": "aw1-34",
+   "name": "AW1 34: Rivals!",
+   "firstSeen": "a34-rivals-1",
+   "tags": [
+    "aw1 campaign"
+   ],
+   "limit": "Day 26",
+   "size": "30 × 17 tiles",
+   "fog": "No",
+   "enemy": "Eagle",
+   "yours": "1 Infantry, 2 Mech",
+   "others": "4 Infantry, 2 Medium Tank, 2 Tank, 2 Anti-Air, 4 Fighter, 4 Bomber, 3 Battle Copter, 1 Missiles"
+  },
+  {
+   "id": "aw2-01",
+   "name": "AW2 1: Cleanup",
+   "firstSeen": "b01-cleanup",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 8",
+   "size": "15 × 10 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "3 Infantry, 1 APC",
+   "others": "2 Infantry"
+  },
+  {
+   "id": "aw2-02",
+   "name": "AW2 2: Border Skirmish",
+   "firstSeen": "b02-border-skirmish",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "15 × 10 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "1 APC, 2 Battle Copter, 1 Rockets, 1 Medium Tank, 1 Artillery, 1 Tank, 1 Recon, 1 Anti-Air, 3 Mech",
+   "others": "2 Artillery, 3 Mech, 2 Medium Tank, 2 Anti-Air, 1 Recon, 1 Rockets, 1 APC, 4 Tank"
+  },
+  {
+   "id": "aw2-03",
+   "name": "AW2 3: Orange Dawn",
+   "firstSeen": "b03-orange-dawn",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 15",
+   "size": "29 × 10 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "2 Battle Copter, 1 Transport Copter, 1 Infantry, 2 Tank, 1 Medium Tank, 1 Artillery",
+   "others": "2 Medium Tank, 2 Tank, 2 Infantry, 1 Battle Copter"
+  },
+  {
+   "id": "aw2-04",
+   "name": "AW2 4: Flak Attack",
+   "firstSeen": "b04-flak-attack",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 13, on Normal",
+   "size": "15 × 10 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "2 Battle Copter, 4 Anti-Air, 1 Missiles, 1 Infantry, 1 Mech, 1 Transport Copter, 1 Rockets",
+   "others": "2 Bomber, 1 Fighter, 4 Battle Copter, 1 Tank, 1 Infantry"
+  },
+  {
+   "id": "aw2-05",
+   "name": "AW2 5: Lash Out",
+   "firstSeen": "b05-lash-out",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 7, on Normal",
+   "size": "15 × 15 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "1 Rockets, 1 Artillery, 1 APC, 3 Mech, 2 Tank, 1 Battleship, 1 Submarine, 1 Cruiser, 1 Transport Copter, 1 Lander",
+   "others": "1 Cruiser, 1 Submarine, 1 Rockets, 2 Anti-Air, 3 Infantry"
+  },
+  {
+   "id": "aw2-06",
+   "name": "AW2 6: Andy's Time",
+   "firstSeen": "b06-andys-time",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 19",
+   "size": "18 × 15 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "1 Infantry, 1 Transport Copter",
+   "others": "None"
+  },
+  {
+   "id": "aw2-07",
+   "name": "AW2 7: Test of Time",
+   "firstSeen": "b07-test-of-time",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 7",
+   "size": "15 × 10 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "1 Recon, 2 Tank, 1 Anti-Air, 2 Medium Tank, 1 Infantry, 2 Mech, 2 Artillery, 2 Rockets, 1 APC",
+   "others": "3 Medium Tank, 3 Tank, 2 Mech, 2 Artillery, 2 Recon, 1 Lander, 1 Battleship, 1 APC, 2 Infantry, 2 Anti-Air, 2 Rockets"
+  },
+  {
+   "id": "aw2-08",
+   "name": "AW2 8: Liberation",
+   "firstSeen": "b08-liberation",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 15",
+   "size": "20 × 15 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "aw2-09",
+   "name": "AW2 9: Toy Box",
+   "firstSeen": "b09-toy-box",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 27",
+   "size": "17 × 12 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "1 APC, 1 Tank, 1 Mech",
+   "others": "1 Recon, 1 Rockets, 1 Artillery, 1 Medium Tank, 1 Tank"
+  },
+  {
+   "id": "aw2-10",
+   "name": "AW2 10: Tanks!",
+   "firstSeen": "b10-tanks",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 7",
+   "size": "15 × 15 tiles",
+   "fog": "No",
+   "enemy": "Adder",
+   "yours": "4 Rockets, 4 Mech, 4 Recon, 2 Artillery",
+   "others": "4 Mech, 4 Recon, 5 Neotank, 5 Medium Tank, 4 Tank"
+  },
+  {
+   "id": "aw2-11",
+   "name": "AW2 11: Reclamation",
+   "firstSeen": "b11-reclamation",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 20",
+   "size": "21 × 11 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "None. You build everything",
+   "others": "1 Rockets, 1 Tank, 1 Recon, 1 Medium Tank, 1 Artillery, 1 Anti-Air"
+  },
+  {
+   "id": "aw2-12",
+   "name": "AW2 12: T Minus 15",
+   "firstSeen": "b12-t-minus-15",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 12",
+   "size": "25 × 18 tiles",
+   "fog": "No",
+   "enemy": "Andy, Flak",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "5 Medium Tank, 1 Artillery, 2 APC, 4 Mech, 5 Anti-Air, 3 Tank, 3 Rockets, 1 Missiles, 2 Infantry",
+   "others": "Army 2: 3 Bomber, 4 Battle Copter, 1 Fighter, 1 APC. Army 3: 1 Infantry, 1 APC, 5 Neotank, 1 Mech, 2 Artillery, 4 Rockets, 3 Missiles, 4 Medium Tank, 6 Tank, 6 Anti-Air, 4 Battle Copter, 4 Bomber, 1 Recon"
+  },
+  {
+   "id": "aw2-13",
+   "name": "AW2 13: Two-Week Test",
+   "firstSeen": "b13-two-week-test",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 15",
+   "size": "20 × 15 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "2 Tank, 1 Rockets",
+   "others": "1 Battleship, 2 Medium Tank, 2 Recon, 1 Anti-Air, 1 Tank, 2 Infantry, 2 Mech"
+  },
+  {
+   "id": "aw2-14",
+   "name": "AW2 14: Nature Walk",
+   "firstSeen": "b14-nature-walk",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 14",
+   "size": "15 × 30 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "4 Medium Tank, 2 Infantry, 2 Recon, 1 Anti-Air, 4 Artillery, 2 Rockets, 4 Tank, 2 APC, 1 Mech",
+   "others": "4 Neotank, 3 Rockets, 4 Recon, 6 Tank, 4 Artillery, 2 Anti-Air, 2 Mech, 2 Medium Tank, 2 Infantry"
+  },
+  {
+   "id": "aw2-15",
+   "name": "AW2 15: Neotanks?!",
+   "firstSeen": "b15-neotanks",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 14",
+   "size": "17 × 20 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "2 Tank",
+   "others": "1 Rockets, 1 Neotank, 1 Medium Tank, 4 Battle Copter, 1 Mech, 1 Tank, 1 Artillery"
+  },
+  {
+   "id": "aw2-16",
+   "name": "AW2 16: Factory Blues",
+   "firstSeen": "b16-factory-blues",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 21",
+   "size": "18 × 20 tiles",
+   "fog": "No",
+   "enemy": "your choice, Lash",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "None. You build everything",
+   "others": "Army 2: 3 Mech, 1 APC, 1 Tank, 2 Anti-Air, 1 Rockets, 1 Artillery, 1 Medium Tank. Army 3: 1 Tank, 2 Anti-Air, 3 Battle Copter, 2 Artillery, 1 Neotank, 2 Recon"
+  },
+  {
+   "id": "aw2-17",
+   "name": "AW2 17: Silo Scramble",
+   "firstSeen": "b17-silo-scramble",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "23 × 18 tiles",
+   "fog": "No",
+   "enemy": "Flak",
+   "yours": "1 Mech, 1 APC",
+   "others": "2 Rockets, 2 Submarine, 2 Battle Copter"
+  },
+  {
+   "id": "aw2-18",
+   "name": "AW2 18: Showstopper",
+   "firstSeen": "b18-showstopper-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 38",
+   "size": "30 × 15 tiles",
+   "fog": "Yes",
+   "enemy": "Adder",
+   "yours": "None. You build everything",
+   "others": "2 Medium Tank, 5 Recon, 3 Rockets, 4 Artillery, 1 Anti-Air, 2 Tank, 7 Battle Copter, 2 Bomber, 2 Battleship, 2 Submarine, 1 Neotank, 2 Mech, 1 APC, 1 Infantry, 1 Transport Copter"
+  },
+  {
+   "id": "aw2-19",
+   "name": "AW2 19: Sensei's Return",
+   "firstSeen": "b19-senseis-return",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "20 × 20 tiles",
+   "fog": "Yes",
+   "enemy": "Adder",
+   "yours": "2 Infantry",
+   "others": "1 Infantry, 1 Transport Copter, 1 Tank, 1 Anti-Air, 1 Missiles, 1 Medium Tank, 1 Rockets, 1 Artillery, 2 Cruiser"
+  },
+  {
+   "id": "aw2-20",
+   "name": "AW2 20: Duty & Honor",
+   "firstSeen": "b20-duty-honor",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "27 × 14 tiles",
+   "fog": "No",
+   "enemy": "Adder",
+   "yours": "2 Infantry, 5 Mech, 4 Medium Tank, 2 Tank, 2 APC, 2 Artillery, 2 Rockets, 2 Anti-Air",
+   "others": "2 Infantry, 4 Mech, 2 Neotank, 3 Rockets, 7 Tank, 6 Artillery, 1 APC, 1 Recon, 4 Medium Tank, 1 Anti-Air"
+  },
+  {
+   "id": "aw2-21",
+   "name": "AW2 21: A Mirror Darkly",
+   "firstSeen": "b21-a-mirror-darkly",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 17",
+   "size": "18 × 20 tiles",
+   "fog": "Yes",
+   "enemy": "Flak",
+   "yours": "7 Mech, 2 Medium Tank, 2 Recon, 2 APC, 4 Artillery, 9 Rockets",
+   "others": "3 Mech, 3 Infantry, 5 Medium Tank, 6 Neotank, 4 Recon, 8 Tank, 2 APC, 3 Artillery, 2 Rockets, 3 Anti-Air"
+  },
+  {
+   "id": "aw2-22",
+   "name": "AW2 22: Foul Play",
+   "firstSeen": "b22-foul-play",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "20 × 30 tiles",
+   "fog": "No",
+   "enemy": "Adder",
+   "yours": "3 Infantry, 6 Bomber, 3 Battle Copter, 3 Transport Copter, 2 Medium Tank, 1 Artillery",
+   "others": "3 Mech, 8 Medium Tank, 4 Neotank, 12 Tank, 1 Recon, 1 APC, 6 Artillery, 2 Rockets, 3 Anti-Air, 3 Missiles, 4 Infantry"
+  },
+  {
+   "id": "aw2-23",
+   "name": "AW2 23: Sea of Hope",
+   "firstSeen": "b23-sea-of-hope",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "15 × 28 tiles",
+   "fog": "No",
+   "enemy": "Sami, Adder",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "1 Battleship, 1 Submarine, 1 Cruiser, 1 Tank, 1 APC, 1 Mech",
+   "others": "Army 2: 3 Battleship, 1 Cruiser. Army 3: 4 Tank, 1 Recon, 1 Mech, 2 APC, 2 Medium Tank, 1 Artillery, 4 Rockets, 3 Anti-Air, 2 Missiles, 3 Bomber, 3 Submarine, 2 Battleship, 2 Cruiser, 1 Lander, 1 Infantry, 4 Neotank"
+  },
+  {
+   "id": "aw2-24",
+   "name": "AW2 24: The Hunt's End",
+   "firstSeen": "b24-the-hunts-end-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 21",
+   "size": "30 × 20 tiles",
+   "fog": "No",
+   "enemy": "your choice, Adder",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "1 Infantry, 1 APC, 1 Tank, 1 Recon, 1 Anti-Air",
+   "others": "Army 2: 2 Infantry. Army 3: 3 Rockets, 3 Tank, 1 Recon, 1 Medium Tank, 2 Artillery, 2 Submarine, 1 Cruiser, 2 Missiles, 1 Neotank, 2 Mech, 1 APC"
+  },
+  {
+   "id": "aw2-25",
+   "name": "AW2 25: Sea Fortress",
+   "firstSeen": "b25-sea-fortress",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 8",
+   "size": "16 × 33 tiles",
+   "fog": "No",
+   "enemy": "Hawke",
+   "yours": "8 Bomber, 10 Battle Copter, 4 Fighter, 2 Cruiser, 2 Battleship",
+   "others": "10 Battle Copter, 8 Anti-Air, 2 Fighter, 4 Cruiser, 2 Submarine, 4 Neotank, 4 Missiles, 2 Artillery"
+  },
+  {
+   "id": "aw2-26",
+   "name": "AW2 26: Drake's Dilemma",
+   "firstSeen": "b26-drakes-dilemma-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 22",
+   "size": "20 × 32 tiles",
+   "fog": "Yes",
+   "enemy": "Kanbei, Hawke",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "4 Battleship, 4 Cruiser, 1 Lander, 5 Submarine",
+   "others": "3 Infantry, 1 Mech, 4 Medium Tank, 2 Tank, 9 Artillery, 8 Recon, 1 APC, 13 Rockets, 2 Anti-Air, 1 Missiles, 2 Neotank"
+  },
+  {
+   "id": "aw2-27",
+   "name": "AW2 27: Sinking Feeling",
+   "firstSeen": "b27-sinking-feeling",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 15",
+   "size": "20 × 25 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "3 Mech, 1 Infantry, 4 Tank, 3 Medium Tank, 2 Anti-Air, 1 APC, 1 Recon, 2 Artillery, 1 Rockets",
+   "others": "9 Battleship, 2 Infantry, 3 Rockets, 4 Tank, 2 Medium Tank, 3 Anti-Air, 3 Artillery, 2 Mech, 2 Neotank, 2 Submarine"
+  },
+  {
+   "id": "aw2-28",
+   "name": "AW2 28: To the Rescue!",
+   "firstSeen": "b28-to-the-rescue",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 11",
+   "size": "28 × 28 tiles",
+   "fog": "No",
+   "enemy": "Sami, Adder",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "1 Tank, 1 Recon, 1 APC, 2 Anti-Air, 3 Fighter, 2 Bomber, 3 Battle Copter, 1 Medium Tank, 1 Infantry, 1 Mech, 1 Transport Copter",
+   "others": "Army 2: 3 Mech, 1 APC, 1 Rockets, 1 Anti-Air, 1 Missiles. Army 3: 6 Infantry, 5 Tank, 2 Artillery, 5 Rockets, 4 Anti-Air, 6 Missiles, 2 Fighter, 5 Bomber, 6 Battle Copter, 3 Medium Tank, 1 Neotank, 1 Recon"
+  },
+  {
+   "id": "aw2-29",
+   "name": "AW2 29: Navy vs. Air",
+   "firstSeen": "b29-navy-vs-air-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 28",
+   "size": "29 × 16 tiles",
+   "fog": "No",
+   "enemy": "Hawke",
+   "yours": "1 Missiles, 2 Anti-Air, 1 Lander, 3 Cruiser, 1 Infantry",
+   "others": "6 Battle Copter, 2 Bomber"
+  },
+  {
+   "id": "aw2-30",
+   "name": "AW2 30: Rain of Fire",
+   "firstSeen": "b30-rain-of-fire",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 22",
+   "size": "25 × 15 tiles",
+   "fog": "No",
+   "enemy": "Hawke",
+   "yours": "2 Tank, 2 Infantry, 1 APC, 1 Anti-Air",
+   "others": "8 Mech, 2 Recon, 2 Tank, 1 Rockets, 2 Medium Tank"
+  },
+  {
+   "id": "aw2-31",
+   "name": "AW2 31: Danger Times Nine",
+   "firstSeen": "b31-danger-times-nine",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 9",
+   "size": "17 × 17 tiles",
+   "fog": "No",
+   "enemy": "Hawke",
+   "yours": "1 Rockets, 1 Cruiser, 2 Battle Copter, 1 Mech",
+   "others": "1 Infantry, 1 Mech, 3 Medium Tank, 2 Tank, 1 Recon, 2 Rockets, 2 Artillery, 1 Anti-Air, 3 Battle Copter, 1 APC, 1 Neotank"
+  },
+  {
+   "id": "aw2-32",
+   "name": "AW2 32: Great Sea Battle",
+   "firstSeen": "b32-great-sea-battle-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 25",
+   "size": "38 × 26 tiles",
+   "fog": "No",
+   "enemy": "your choice, your choice, Hawke",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "2 Infantry, 1 APC, 1 Tank, 1 Mech",
+   "others": "Army 2: 2 Infantry. Army 3: 1 Lander, 2 Infantry. Army 4: 2 Battleship, 3 Cruiser, 2 Tank, 1 Anti-Air, 2 Artillery, 2 Submarine, 1 Rockets, 2 Recon, 1 Mech, 1 Missiles, 1 Medium Tank"
+  },
+  {
+   "id": "aw2-33",
+   "name": "AW2 33: Hot Pursuit",
+   "firstSeen": "b33-hot-pursuit-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 21",
+   "size": "31 × 20 tiles",
+   "fog": "No",
+   "enemy": "your choice, your choice, Sturm",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "1 Tank, 2 Mech, 1 Artillery, 1 Anti-Air",
+   "others": "Army 2: 1 Mech, 1 APC, 1 Tank. Army 3: 1 Mech, 1 APC, 1 Artillery. Army 4: 2 Cruiser, 4 Battleship, 2 Submarine, 2 Mech, 4 Infantry, 4 Neotank, 6 Medium Tank, 6 Artillery, 6 Tank, 6 Anti-Air, 2 Rockets, 2 Missiles, 2 Recon"
+  },
+  {
+   "id": "aw2-34",
+   "name": "AW2 34: The Final Front",
+   "firstSeen": "b34-the-final-front-1",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 25",
+   "size": "33 × 38 tiles",
+   "fog": "No",
+   "enemy": "your choice, your choice, Sturm",
+   "teams": "Every army starts on its own team. The phase says who to put on yours",
+   "yours": "2 Infantry, 1 APC",
+   "others": "Army 2: 2 Infantry, 1 APC. Army 3: 2 Infantry, 1 APC. Army 4: 2 Battleship, 2 Cruiser, 2 Submarine, 2 Neotank, 2 Medium Tank, 2 Tank, 2 Anti-Air"
+  },
+  {
+   "id": "aw2-35",
+   "name": "AW2 35: Mountain Ops",
+   "firstSeen": "b35-mountain-ops",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "26 × 14 tiles",
+   "fog": "No",
+   "enemy": "Lash",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "aw2-36",
+   "name": "AW2 36: Sea For All",
+   "firstSeen": "b36-sea-for-all",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "30 × 20 tiles",
+   "fog": "No",
+   "enemy": "Hawke",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "aw2-37",
+   "name": "AW2 37: POW Rescue",
+   "firstSeen": "b37-pow-rescue",
+   "tags": [
+    "aw2 campaign"
+   ],
+   "limit": "Day 18",
+   "size": "17 × 20 tiles",
+   "fog": "No",
+   "enemy": "Adder",
+   "yours": "1 APC, 2 Mech, 2 Medium Tank, 2 Tank, 2 Infantry, 2 Recon, 1 Rockets, 1 Anti-Air, 1 Artillery, 4 Battle Copter",
+   "others": "4 Anti-Air, 4 Recon, 4 Tank, 7 Artillery, 4 Rockets, 2 Infantry, 2 Medium Tank, 1 APC"
+  },
+  {
+   "id": "lau-1",
+   "name": "Lau's Challenge: Initialization",
+   "firstSeen": "l01-initialization-1",
+   "tags": [
+    "lau"
+   ],
+   "limit": "Day 30",
+   "size": "27 × 27 tiles",
+   "fog": "No",
+   "enemy": "Lau",
+   "yours": "None. You build everything",
+   "others": "None"
+  },
+  {
+   "id": "lau-2",
+   "name": "Lau's Challenge: Royale",
+   "firstSeen": "l02-royale-1",
+   "tags": [
+    "lau"
+   ],
+   "limit": "Day 30",
+   "size": "29 × 21 tiles",
+   "fog": "No",
+   "enemy": "developer CO 1, Lau",
+   "teams": "Every army is on its own team",
+   "yours": "None. You build everything",
+   "others": "None"
+  }
+ ]
+}

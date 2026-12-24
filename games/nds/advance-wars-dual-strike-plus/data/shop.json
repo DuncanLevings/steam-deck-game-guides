@@ -1,0 +1,631 @@
+{
+ "id": "shop",
+ "entries": [
+  {
+   "id": "co-nell",
+   "name": "Nell",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-hachi",
+   "name": "Hachi",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-sasha",
+   "name": "Sasha",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 600,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "co-grimm",
+   "name": "Grimm",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 600,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "co-javier",
+   "name": "Javier",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 600,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "co-sturm",
+   "name": "Sturm",
+   "firstSeen": "w26-missile-plains",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 5000,
+   "needs": "Clear the Hard Campaign with an average score of 280"
+  },
+  {
+   "id": "co-flak",
+   "name": "Flak",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-lash",
+   "name": "Lash",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-adder",
+   "name": "Adder",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-hawke",
+   "name": "Hawke",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-jugger",
+   "name": "Jugger",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 3000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "co-koal",
+   "name": "Koal",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 3500,
+   "needs": "Clear the Normal Campaign, after Jugger"
+  },
+  {
+   "id": "co-kindle",
+   "name": "Kindle",
+   "firstSeen": "n10-black-boats-ahoy",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 4000,
+   "needs": "Clear the Normal Campaign, after Koal"
+  },
+  {
+   "id": "co-von-bolt",
+   "name": "Von Bolt",
+   "firstSeen": "n20-muck-amok",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 5000,
+   "needs": "Clear the Hard Campaign"
+  },
+  {
+   "id": "commanding-soldiers",
+   "name": "Commanding Soldiers",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 2500,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "clone-cos",
+   "name": "Clone COs",
+   "tags": [
+    "cos"
+   ],
+   "kind": "COs",
+   "price": 5000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "combat-co-flak",
+   "name": "Flak",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 1000,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "combat-co-lash",
+   "name": "Lash",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 1500,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "combat-co-adder",
+   "name": "Adder",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 2000,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "combat-co-hawke",
+   "name": "Hawke",
+   "tags": [
+    "combat-cos"
+   ],
+   "kind": "Combat COs",
+   "price": 2500,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "colour-nell",
+   "name": "Nell",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-andy",
+   "name": "Andy",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-max",
+   "name": "Max",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-olaf",
+   "name": "Olaf",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sami",
+   "name": "Sami",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-grit",
+   "name": "Grit",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-kanbei",
+   "name": "Kanbei",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sonja",
+   "name": "Sonja",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-eagle",
+   "name": "Eagle",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-drake",
+   "name": "Drake",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sturm",
+   "name": "Sturm",
+   "firstSeen": "w26-missile-plains",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 400,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-flak",
+   "name": "Flak",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-lash",
+   "name": "Lash",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-adder",
+   "name": "Adder",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-hawke",
+   "name": "Hawke",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-hachi",
+   "name": "Hachi",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 200,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-colin",
+   "name": "Colin",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-jess",
+   "name": "Jess",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sensei",
+   "name": "Sensei",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-rachel",
+   "name": "Rachel",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-sasha",
+   "name": "Sasha",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-javier",
+   "name": "Javier",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-grimm",
+   "name": "Grimm",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 150,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-jugger",
+   "name": "Jugger",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-koal",
+   "name": "Koal",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-kindle",
+   "name": "Kindle",
+   "firstSeen": "n10-black-boats-ahoy",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "colour-von-bolt",
+   "name": "Von Bolt",
+   "firstSeen": "n20-muck-amok",
+   "tags": [
+    "co-colours"
+   ],
+   "kind": "CO colours",
+   "price": 300,
+   "needs": "Own the CO"
+  },
+  {
+   "id": "oozium",
+   "name": "Oozium",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 1000,
+   "needs": "Clear Normal mission 22"
+  },
+  {
+   "id": "hard-campaign",
+   "name": "Hard Campaign",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 1000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "sound-room",
+   "name": "Sound Room",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "gallery",
+   "name": "Gallery",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 2000,
+   "needs": "Clear the Normal Campaign"
+  },
+  {
+   "id": "money-champion",
+   "name": "Money Champion Course",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 1000,
+   "needs": "Clear the Money Survival Basic Course"
+  },
+  {
+   "id": "turn-champion",
+   "name": "Turn Champion Course",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 1000,
+   "needs": "Clear the Turn Survival Basic Course"
+  },
+  {
+   "id": "time-champion",
+   "name": "Time Champion Course",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 1000,
+   "needs": "Clear the Time Survival Basic Course"
+  },
+  {
+   "id": "hard-combat",
+   "name": "Hard Combat",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 1500,
+   "needs": "Clear Normal Combat"
+  },
+  {
+   "id": "black-hole-inventions",
+   "name": "Black Hole Inventions",
+   "tags": [
+    "modes-and-extras"
+   ],
+   "kind": "Modes and extras",
+   "price": 5000,
+   "needs": "Clear the Hard Campaign with an average score of 280"
+  },
+  {
+   "id": "versus-survival",
+   "name": "Versus: Survival",
+   "tags": [
+    "versus-categories"
+   ],
+   "kind": "Versus categories",
+   "price": 3000,
+   "needs": "Clear 24 maps in each Champion Course"
+  },
+  {
+   "id": "versus-campaign",
+   "name": "Versus: Campaign",
+   "tags": [
+    "versus-categories"
+   ],
+   "kind": "Versus categories",
+   "price": 3000,
+   "needs": "Clear the Hard Campaign with an average score of 280"
+  },
+  {
+   "id": "versus-aw1-campaign",
+   "name": "Versus: AW1 Campaign",
+   "tags": [
+    "versus-categories"
+   ],
+   "kind": "Versus categories",
+   "price": 3500,
+   "needs": "Clear the Hard Campaign with an average score of 280"
+  },
+  {
+   "id": "versus-aw2-campaign",
+   "name": "Versus: AW2 Campaign",
+   "tags": [
+    "versus-categories"
+   ],
+   "kind": "Versus categories",
+   "price": 4000,
+   "needs": "Clear the Hard Campaign with an average score of 280"
+  },
+  {
+   "id": "versus-dor-campaign",
+   "name": "Versus: DoR Campaign",
+   "tags": [
+    "versus-categories"
+   ],
+   "kind": "Versus categories",
+   "price": 3500,
+   "needs": "Clear the Hard Campaign with an average score of 280"
+  },
+  {
+   "id": "developer-secret",
+   "name": "Developer Secret Content",
+   "tags": [
+    "stretch-goal"
+   ],
+   "kind": "Stretch goal",
+   "price": 65535,
+   "needs": "Both Campaigns at an average of 300, 43 War Room maps at 290 or more, and 36 maps in each Champion Course"
+  }
+ ]
+}
