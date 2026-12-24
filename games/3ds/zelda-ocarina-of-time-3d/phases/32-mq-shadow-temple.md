@@ -3,12 +3,12 @@ id: 32-mq-shadow-temple
 title: "Master Quest: the Shadow Temple"
 spoilerTitle: "The graveyard"
 summary: "The Shadow Temple Master Quest for the Hover Boots, five tokens and the Shadow Medallion. It needs Fire Arrows and the Lens."
-est: 85m
+est: 110m
 ---
 
 Warp in with the Nocturne of Shadow and clear the Shadow Temple for the Hover Boots, five tokens and the Shadow Medallion. Almost everything here is invisible: keep the Lens of Truth on whenever a room looks empty or a chest seems to be missing.
 
-::::step{#32-mq-shadow-temple-prep kind=prep priority=required est=10m learn="hb:04-health-and-master-quest-damage#fairies-potions-and-milk,hb:05-items#boots-as-items,hb:05-items#arrows-and-magic-arrows"}
+::::step{#32-mq-shadow-temple-prep kind=prep priority=required est=5m learn="hb:04-health-and-master-quest-damage#fairies-potions-and-milk,hb:05-items#boots-as-items,hb:05-items#arrows-and-magic-arrows"}
 ### Stock up and set your buttons for the Shadow Temple
 **You need:** Din's Fire with double magic, Fire Arrows, the Lens of Truth, the Longshot, the bow with 30 or more arrows, bombs, the Iron Boots, Zelda's Lullaby, the Sun's Song and the Song of Time.
 
@@ -51,7 +51,7 @@ Done when: the gate is open and you've stepped inside.
 Done when: you're at the bottom of the slope in the room with a single Beamos.
 :::
 
-:::step{#32-mq-shadow-temple-map-and-keys kind=collect priority=recommended est=10m at="Beamos room, Gibdo room and scythe room"}
+:::step{#32-mq-shadow-temple-map-and-keys kind=collect priority=required est=10m at="Beamos room, Gibdo room and scythe room"}
 ### Take two small keys and the map
 The rock walls here are fake. Through the Lens they vanish; without it, look for painted faces with glowing eyes.
 
@@ -65,7 +65,7 @@ The rock walls here are fake. Through the Lens they vanish; without it, look for
 Done when: you have the map and two small keys.
 :::
 
-::::step{#32-mq-shadow-temple-hover-boots kind=collect priority=required collects="equip-hover-boots" est=10m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Hall of fake walls and Dead Hand's room"}
+::::step{#32-mq-shadow-temple-hover-boots kind=collect priority=required collects="equip-hover-boots" est=12m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Hall of fake walls and Dead Hand's room"}
 ### Take the Compass, then beat Dead Hand for the Hover Boots
 **Prep:** both bottles of fairies still full, Biggoron's Sword on B, bombs on a button.
 
@@ -85,7 +85,7 @@ Done when: you have the map and two small keys.
 2. Let the arm **farthest** from that shadow grab you, then mash buttons and wiggle the stick to break free before he arrives.
 3. When he bends his head down toward you, hit it once with a **jump attack** (two with Biggoron's Sword usually kill him). Bombs thrown at his head also work.
 4. Back away as he stands up, and repeat.
-5. If your hearts drop to three, use a fairy. If you're out of fairies, Restart, load your save and come back from the entrance.
+5. If your hearts drop to three, use a fairy. If you're out of fairies, use Azahar's **Restart**, load the save from the temple entrance and come back.
 :::
 
 6. A chest appears: the **Hover Boots**. They let Link run a short way over empty air and over invisible spikes, but they have no grip.
@@ -93,7 +93,7 @@ Done when: you have the map and two small keys.
 Done when: the Hover Boots are in your items.
 ::::
 
-:::step{#32-mq-shadow-temple-invisible-blades kind=collect priority=recommended est=10m at="Down the guillotine passage to the invisible-blade room"}
+:::step{#32-mq-shadow-temple-invisible-blades kind=collect priority=required est=10m at="Down the guillotine passage to the invisible-blade room"}
 ### Cross the cavern to the invisible-blade room
 1. Go back to the Beamos room. Of its three rocks, bomb the real one straight ahead and open the **locked door** behind it.
 2. Go down the passage. Kill the Beamos round the corner with bombs, pass the floor spikes, and kill the Skulltula that drops from the ceiling.
@@ -107,7 +107,7 @@ Done when: the Hover Boots are in your items.
 Done when: you have this room's small key.
 :::
 
-:::step{#32-mq-shadow-temple-falling-spikes kind=collect priority=recommended collects="gs-mq-shadow-falling-spikes" est=10m learn="hb:10-gold-skulltulas#finding-them" at="Cavern corner and the falling-spike room"}
+:::step{#32-mq-shadow-temple-falling-spikes kind=collect priority=required collects="gs-mq-shadow-falling-spikes" est=8m learn="hb:10-gold-skulltulas#finding-them" at="Cavern corner and the falling-spike room"}
 ### Hold up the falling spikes: a token and a small key
 1. Back in the cavern, collect the five silver rupees in the corner. Longshot the **Hookshot target** on the ceiling and drop for the two floating ones. A small chest appears: arrows.
 2. Hit the nearby **crystal switch** and go through to the back.
@@ -118,19 +118,19 @@ Done when: you have this room's small key.
 Done when: you have the token and this room's small key.
 :::
 
-:::step{#32-mq-shadow-temple-invisible-spikes kind=collect priority=recommended est=10m at="Sacred-feet guillotine to the invisible-spike room"}
+:::step{#32-mq-shadow-temple-invisible-spikes kind=collect priority=required est=8m at="Sacred-feet guillotine to the invisible-spike room"}
 ### Hover across to the invisible-spike room
 1. Back in the cavern, find the guillotine with a sign about sacred feet. With the Lens on, cross the invisible platforms behind it and open the **locked door**.
-2. Step onto the **moving platform**, put on the **Hover Boots**, and run across the gap to the next **locked door** on the ledge.
+2. Step onto the **moving platform**, put on the **Hover Boots**, and run across the gap to the next door on the ledge. Open it, with a key if it's locked.
 3. The floor of this room hides invisible spikes. Keep the Hover Boots on: they glide over spikes without harm.
 4. Freeze and kill the two **ReDeads** for a chest (blue rupee).
 5. With the Lens on, collect the real **silver rupees**: the floating ones by Longshotting the Hookshot targets on the walls and ceiling, including targets you only see through the Lens.
-6. The east door leads to two Stalfos and a red rupee only: skip it. Open the **locked door** to the north.
+6. The side door leads to two Stalfos and a red rupee only: skip it. Go through the door to the north, using a key if it's locked. (Sources disagree on which of this stretch's doors are locked; the keys you hold cover all of them.)
 
 Done when: the silver rupees are collected and the north door is open.
 :::
 
-:::step{#32-mq-shadow-temple-fan-bridge kind=collect priority=recommended collects="gs-mq-shadow-wind-hint" est=10m at="Fan bridge and the four-ReDead room"}
+:::step{#32-mq-shadow-temple-fan-bridge kind=collect priority=required collects="gs-mq-shadow-wind-hint" est=8m at="Fan bridge and the four-ReDead room"}
 ### Fan bridge: a small key and the second token
 1. Fans blow across this corridor. Put on the **Iron Boots** to walk against the wind, and kill the Skulltula on the way.
 2. At the gap, Longshot the wooden beam across. Where fans blow from the sides, keep the Iron Boots on and walk straight to the door at the end of the bridge.
@@ -154,7 +154,7 @@ Done when: you have the third token.
 
 :::step{#32-mq-shadow-temple-ship kind=story priority=required est=5m at="The brown block and the ship"}
 ### Sink the brown block, then ride the ship
-::callout[Pull the brown block all the way into its slot **before** you climb to the ship. If you go up first, there's no way back down. If that happens, save, Restart, load the save and walk back in from the entrance.]{type=warn}
+::callout[Pull the brown block all the way into its slot **before** you climb to the ship. If you go up first, there's no way back down. If that happens, save, use Azahar's **Restart** and load that save: you start at the temple entrance and can walk back in.]{type=warn}
 
 1. Open the **locked door**. This is the room you fell into from the scythe room, seen from the other side.
 2. Pull the **brown block** along its groove until it drops into the hollow in the floor. It's now a step up and a shortcut back to the scythe room.
@@ -165,7 +165,7 @@ Done when: you have the third token.
 Done when: you're standing on the far shore.
 :::
 
-:::step{#32-mq-shadow-temple-statue-bridge kind=collect priority=recommended collects="gs-mq-shadow-after-ship" est=5m at="The bird-statue bridge"}
+:::step{#32-mq-shadow-temple-statue-bridge kind=collect priority=required collects="gs-mq-shadow-after-ship" est=5m at="The bird-statue bridge"}
 ### Drop the bird statue: the fourth token
 1. Across the pit stands a bird statue on a column of **bomb flowers**. Shoot a bomb flower with an arrow: the statue falls and makes a bridge.
 2. Walk halfway across the statue, turn round and look down into the pit: a **Gold Skulltula** clings to the cliff. Kill it and pull the token in with the Longshot.
@@ -187,7 +187,7 @@ Done when: you have the fourth token and you're through the new door.
 Done when: you hold the Boss Key and at least 20 arrows.
 :::
 
-:::step{#32-mq-shadow-temple-boss-door kind=collect priority=recommended collects="gs-mq-shadow-near-boss" est=5m at="Invisible platforms to the boss door"}
+:::step{#32-mq-shadow-temple-boss-door kind=collect priority=required collects="gs-mq-shadow-near-boss" est=5m at="Invisible platforms to the boss door"}
 ### Cross to the boss door: the fifth token
 1. Leave the maze by its remaining exit and open the last door you haven't used.
 2. Put the Lens on and cross the **invisible platforms** toward the boss door.
@@ -197,7 +197,7 @@ Done when: you hold the Boss Key and at least 20 arrows.
 Done when: you have the fifth token and you've saved at the boss door.
 :::
 
-::::step{#32-mq-shadow-temple-bongo-bongo kind=boss priority=required collects="hc-bongo-bongo,medallion-shadow" est=15m learn="hb:16-boss-challenge#opening-it" at="Boss room"}
+::::step{#32-mq-shadow-temple-bongo-bongo kind=boss priority=required collects="hc-bongo-bongo,medallion-shadow" est=12m learn="hb:16-boss-challenge#opening-it" at="Boss room"}
 ### Defeat :spoiler[Bongo Bongo]
 **Prep:** full hearts and magic, two fairies, 20 or more arrows, Biggoron's Sword on B, the Lens and the bow on buttons. Drop into the hole in the floor to start.
 
@@ -212,7 +212,7 @@ Done when: you have the fifth token and you've saved at the boss door.
 2. With both hands stunned, put the Lens on: the eye shows as it rushes you. Shoot the eye with a **normal arrow** (magic arrows won't fire with the Lens on).
 3. He crashes to the drum. Run in and hit him with jump attacks and slashes from Biggoron's Sword until he rises.
 4. Repeat. Two or three rounds finish him.
-5. If a hand grabs you, mash to break free. Use a fairy when you're down to three hearts. If you lose both fairies, Restart, load the boss-door save and walk back in.
+5. If a hand grabs you, mash to break free. Use a fairy when you're down to three hearts. If you lose both fairies, use Azahar's **Restart**, load the boss-door save and walk back from the entrance (the brown-block shortcut is quickest).
 :::
 
 6. Take the **Heart Container**, then step into the blue light for the **Shadow Medallion**.

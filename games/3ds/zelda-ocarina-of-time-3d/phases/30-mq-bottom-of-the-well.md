@@ -3,7 +3,7 @@ id: 30-mq-bottom-of-the-well
 title: "Master Quest: Song of Storms and the Bottom of the Well"
 spoilerTitle: "Under Kakariko"
 summary: "Song of Storms, then the Bottom of the Well Master Quest as a child for the Lens of Truth. Treasure Chest Game with the Lens."
-est: 75m
+est: 85m
 ---
 
 Learn the Song of Storms as an adult, then go back to being a child to drain the well and clear the Master Quest Bottom of the Well for the Lens of Truth. The Lens lives on the well's bottom floor this time, and the Shadow Temple can't be done without it.
@@ -107,7 +107,7 @@ Done when: you hold one small key and the token is counted.
 2. When the body comes close, target it and wait for it to lean down to bite, then slash its face two or three times.
 3. If an arm grabs you, mash buttons to break free before the body arrives.
 4. Use **Deku Sticks** for bigger hits if your sword is slow to finish it.
-5. If you run out of hearts and fairies, use Azahar's Restart and load your save.
+5. If you run out of hearts and fairies, use Azahar's **Restart** and load the save from before the crypt door (you start at the well entrance).
 :::
 
 3. A chest appears: the **Compass**.
@@ -116,14 +116,14 @@ Done when: you hold one small key and the token is counted.
 Done when: you have the compass and two small keys.
 ::::
 
-:::step{#30-mq-bottom-of-the-well-gibdo-room kind=collect priority=required est=6m collects="gs-mq-well-west-inner-room" learn="hb:08-time-travel-and-day-night#day-night-and-the-sun-s-song" at="Locked room past the drop"}
+:::step{#30-mq-bottom-of-the-well-gibdo-room kind=collect priority=recommended est=6m collects="gs-mq-well-west-inner-room" learn="hb:08-time-travel-and-day-night#day-night-and-the-sun-s-song" at="Locked room past the drop"}
 ### Use a key on the Gibdo room for its token
 1. Back in the ring hall, find the passage with a short **drop and a climb** on the far side, leading to a **locked door**. Open it with a key.
 2. A **Gibdo** stands just inside: play the **Sun's Song** at once to freeze it, then kill it or walk past.
 3. Kill the **Poe** at the back. Don't light the torches: they open the coffins and release more Gibdos.
 4. Two **bird statues** stand at the back. The **Gold Skulltula** is behind one of them (the left one as you face them; check the other if not). Kill it with the Boomerang or sword and take the token.
 
-Done when: the token is counted and you still hold one small key.
+Done when: the token is counted and you still hold a small key.
 :::
 
 :::step{#30-mq-bottom-of-the-well-face-switch kind=collect priority=required est=6m at="Crawl hole to the Floormaster room"}

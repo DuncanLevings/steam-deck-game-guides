@@ -2,11 +2,11 @@
 id: 22-mq-child-hyrule-sweep
 title: "Master Quest: child errands before the Master Sword"
 spoilerTitle: "Before the sword"
-summary: "Lon Lon Ranch night tokens, bean money, the last beans bought, and the Kakariko, graveyard and mountain beans planted."
+summary: "Lon Lon Ranch night tokens, bean money, the last beans bought, and the graveyard and Death Mountain beans planted."
 est: 60m
 ---
 
-The first half of a loop round Hyrule as a child: fill the new wallet, buy the rest of the beans, and plant the Kakariko, graveyard and Death Mountain beans. The second half, in the forest, Gerudo Valley and Lake Hylia, is the next phase.
+The first half of a loop round Hyrule as a child: fill the new wallet, buy the rest of the beans, and plant the graveyard and Death Mountain beans. The second half, in the forest, Gerudo Valley and Lake Hylia, is the next phase.
 
 ::area[Lon Lon Ranch at night]{ends="you leave the ranch"}
 
@@ -54,7 +54,7 @@ Done when: you have 500 rupees (200 if you're still on the Adult's Wallet: then 
 
 :::step{#22-mq-child-hyrule-sweep-buy-beans kind=prep priority=required est=4m learn="hb:12-beans-and-bottles#buying-and-planting-beans" at="The bean seller"}
 ### Buy every bean that's left
-You plant eight beans in this phase. Keep the other two: the Death Mountain Crater soil is only reachable through the Bolero of Fire's warp, and the Desert Colossus soil through the Requiem of Spirit's, so both are planted in later phases.
+With the one left from phase 19 you'll hold eight beans. Plant six in this phase and the next (graveyard, Dodongo's Cavern, three in the forest, Gerudo Valley). Keep the other two: the Death Mountain Crater soil is only reachable through the Bolero of Fire's warp, and the Desert Colossus soil through the Requiem of Spirit's, so both are planted in later phases.
 
 1. Walk to **Zora's River** and talk to the **Magic Bean salesman**.
 2. Keep buying until he has none left: ten beans in all over both visits. Each costs 10 more than the last; after three bought in phase 19, the other seven cost **490**.
@@ -88,8 +88,9 @@ Done when: the graveyard wall token is yours.
 ### Plant a bean in the graveyard
 1. Go back to the graveyard's **soft soil**, where you took its token in phase 17: turn **right** at the graves, then right again; it's at the end of the row.
 2. Stand on it and use a **Magic Bean**. This plant later lifts adult Link to a Piece of Heart.
+3. On the way out, fill every bottle with **bugs** for the three forest soil patches in the next phase. Empty the bottles first (drink potions, use or let go of what's in them). Lift the rock just outside the graveyard's wooden gate and catch the bugs; leave the area and come back for the rock to regrow, until all three bottles hold bugs.
 
-Done when: a sprout is growing in the graveyard.
+Done when: a sprout is growing in the graveyard and all three bottles hold bugs.
 :::
 
 ::area[Death Mountain Trail]{ends="you come back down to Kakariko"}

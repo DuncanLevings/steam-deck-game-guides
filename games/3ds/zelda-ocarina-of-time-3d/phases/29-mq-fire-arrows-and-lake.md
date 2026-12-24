@@ -3,7 +3,7 @@ id: 29-mq-fire-arrows-and-lake
 title: "Master Quest: Fire Arrows and Lake Hylia"
 spoilerTitle: "The sunrise"
 summary: "Fire Arrows at sunrise, the Water Temple token they open, adult fishing and the lake's tokens."
-est: 60m
+est: 50m
 ---
 
 The lake is full again: shoot the sunrise for the Fire Arrows, use them on the Water Temple's last token, then fish for the Golden Scale and sweep the laboratory. The Shadow and Spirit Temples both need Fire Arrows, so don't skip them.

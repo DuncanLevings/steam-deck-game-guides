@@ -23,7 +23,7 @@ Done when: the Light Arrows are in your inventory.
 
 ::area[Hyrule Field: the ten Big Poes]{ends="the Poe buyer hands over the bottle"}
 
-:::step{#37-mq-light-arrows-and-big-poes-poe-prep kind=prep priority=required est=5m learn="hb:15-epona-and-travel#riding-and-carrots,hb:12-beans-and-bottles#the-four-bottles,hb:17-master-quest-differences#mirroring-and-directions"}
+:::step{#37-mq-light-arrows-and-big-poes-poe-prep kind=prep priority=required est=5m learn="hb:15-epona-and-travel#riding-and-carrots,hb:12-beans-and-bottles#the-four-bottles,hb:17-master-quest-differences#mirroring-and-directions" at="Leaving Castle Town"}
 ### Get ready to hunt Big Poes on Epona
 **How it works:** a **Big Poe** is a large ghost with a lantern. It appears at one of ten set spots in Hyrule Field when you ride near on **Epona**, then flies away from you in a straight line and vanishes after a while. Two arrows kill it; it leaves a **soul** you put in an **empty bottle**. The **Poe buyer** in the Castle Town guardhouse pays **50 rupees** and **100 points** per soul, and at **1,000 points** (all ten) gives you a **bottle**.
 

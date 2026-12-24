@@ -3,7 +3,7 @@ id: 04-nq-zoras-and-jabu
 title: "Normal quest: Zora's Domain and Jabu-Jabu"
 spoilerTitle: "The river"
 summary: "Din's Fire at the castle fairy, then the Silver Scale, Ruto's Letter and Jabu-Jabu's Belly."
-est: 80m
+est: 90m
 ---
 
 Pick up Din's Fire at Hyrule Castle while you're close by, then follow Zora's River to the Zoras and fetch the third Spiritual Stone from inside Lord Jabu-Jabu.
@@ -44,7 +44,7 @@ Done when: you've walked into Zora's Domain.
 Done when: you have the Silver Scale.
 :::
 
-:::step{#04-nq-zoras-and-jabu-letter kind=collect priority=required est=8m learn="hb:12-beans-and-bottles#the-four-bottles" at="Lake Hylia and back"}
+:::step{#04-nq-zoras-and-jabu-letter kind=collect priority=required est=6m learn="hb:12-beans-and-bottles#the-four-bottles" at="Lake Hylia and back"}
 ### Fetch the bottle with Ruto's Letter from Lake Hylia
 1. In the diving pool, look for the opening of an **underwater tunnel**. Dive into it with the Silver Scale: you come out in **Lake Hylia**.
 2. Something bubbles in the water just ahead. Dive to it: a **bottle with a letter** from Princess Ruto.
@@ -53,7 +53,7 @@ Done when: you have the Silver Scale.
 Done when: you hold the bottle with Ruto's Letter and are back in Zora's Domain.
 :::
 
-:::step{#04-nq-zoras-and-jabu-king-zora kind=story priority=required est=8m learn="hb:12-beans-and-bottles#what-to-keep-in-bottles" at="King Zora and the shop shallows"}
+:::step{#04-nq-zoras-and-jabu-king-zora kind=story priority=required est=6m learn="hb:12-beans-and-bottles#what-to-keep-in-bottles" at="King Zora and the shop shallows"}
 ### Show the letter to King Zora and bottle a fish
 1. Stand on the platform in front of **King Zora** and use the bottle with the letter. He reads it and starts, very slowly, to shuffle aside. The bottle is now empty.
 2. While he moves, go down to the **lower level** and the shallow water by the **Zora Shop**. Fish swim there: swing the empty bottle at one to catch it.
@@ -74,12 +74,13 @@ Done when: you're inside Jabu-Jabu's Belly.
 
 :::step{#04-nq-zoras-and-jabu-ruto kind=story priority=required est=6m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="First rooms"}
 ### Find Princess Ruto
-Nothing burns in here, so the Deku Shield is safe to use.
+Nothing burns in here, so the Deku Shield is safe to use. You need about five **Deku Nuts** (from Deku Babas or the Kokiri Shop) for the Shaboms and jellyfish.
 
-1. Walk forward: two **Octoroks** spit rocks. Hold up the shield so the rocks bounce back into them. Pop the bubble-like **Shaboms** with a **Deku Nut**.
-2. Shoot the hanging switch with the slingshot to open the door. Go through.
-3. Stun the jellyfish (**Biri**) with a Deku Nut, run along the edge and go through the door at the end.
-4. Walk on to find **Ruto**. She storms off and falls down a hole. Jump in after her, talk to her twice and pick her up with **A**.
+1. Press **Start** → **Save** now: a save anywhere in here reloads at Jabu-Jabu's mouth, so this is your retry point.
+2. Walk forward: two **Octoroks** spit rocks. Hold up the shield so the rocks bounce back into them. Pop the bubble-like **Shaboms** with a **Deku Nut**.
+3. Shoot the hanging switch with the slingshot to open the door. Go through.
+4. Stun the jellyfish (**Biri**) with a Deku Nut, run along the edge and go through the door at the end.
+5. Walk on to find **Ruto**. She storms off and falls down a hole. Jump in after her, talk to her twice and pick her up with **A**.
 
 ::callout[Ruto must be carried everywhere. Walk right up against each door before opening it, or Link may throw her. If you leave her behind, she returns to where you first picked her up.]{type=tip}
 
@@ -127,6 +128,8 @@ Done when: all three tentacles are destroyed.
 3. A few back hits finish it.
 :::
 
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Find Princess Ruto](step:04-nq-zoras-and-jabu-ruto), then fetch Ruto again.
+
 Done when: Bigocto is beaten.
 ::::
 
@@ -142,7 +145,7 @@ Done when: the boss door is open.
 
 :::step{#04-nq-zoras-and-jabu-boss-save kind=info priority=recommended est=1m learn="hb:02-basics#saving-and-where-you-reload" at="Before the boss door"}
 ### Save before the boss
-1. Press **Start** → **Save**. A reload puts you back at Jabu-Jabu's entrance (the mouth).
+1. Press **Start** â **Save**. A reload puts you back at Jabu-Jabu's entrance (the mouth).
 
 Done when: you've saved with full hearts.
 :::
@@ -163,6 +166,8 @@ Done when: you've saved with full hearts.
 3. It moves round the room. Hit it with the Boomerang to stun it, then kill the remaining jellyfish.
 4. With all the jellyfish gone, keep circling to dodge its bolts. Stun it with the Boomerang when it floats about, then slash it repeatedly. Repeat until it dies.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Save before the boss](step:04-nq-zoras-and-jabu-boss-save).
 
 Take the **Heart Container** and step into the blue light. **Ruto** gives you the **Zora's Sapphire**; answer her however you like.
 

@@ -65,7 +65,7 @@ Done when: you're through the door at the top of the stairway.
 
 ::::step{#12-nq-spirit-temple-iron-knuckle kind=boss priority=required est=6m learn="hb:03-combat-and-enemies#targeting-and-the-shield" at="Throne room"}
 ### Defeat the second :spoiler[Iron Knuckle]
-**Prep:** full hearts and a fairy if you have one.
+**Prep:** full hearts and a fairy if you have one. Press **Start** → **Save** before you go in: a save in here reloads at the temple entrance.
 
 :::threats
 - The same axe knight as the child half: it sleeps until hit, then swings side to side or straight down.
@@ -78,6 +78,8 @@ Done when: you're through the door at the top of the stairway.
 3. Behind pillars or the throne you're safe for a moment, and the axe breaking them releases hearts.
 4. The Master Sword does much more damage than the child's sword did, so this fight is shorter.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load that save.
 
 Done when: the Iron Knuckle is beaten.
 ::::
@@ -139,6 +141,8 @@ Done when: you're through the boss door.
 1. Fight it as before: dodge the swings, slash while the axe is stuck in the floor.
 :::
 
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Light the statue's face](step:12-nq-spirit-temple-statue-face).
+
 Done when: the Iron Knuckle is beaten.
 ::::
 
@@ -162,6 +166,8 @@ Done when: the Iron Knuckle is beaten.
 5. Run to her (don't Longshot, it's too slow) and slash her until she rises, then run back to the middle.
 6. Stay near a corner of the platform so you can step aside from the wrong kind. Repeat until she's beaten.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Light the statue's face](step:12-nq-spirit-temple-statue-face).
 
 Done when: Twinrova is gone. Take the **Heart Container** from one of the small platforms, then step into the light.
 ::::

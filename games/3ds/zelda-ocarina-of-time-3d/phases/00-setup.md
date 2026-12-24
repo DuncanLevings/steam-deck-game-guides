@@ -3,7 +3,7 @@ id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
 summary: "Install Azahar 2127.1.1, load your cartridge image, pick the screen layout, lock out save states and learn the reset and clean exit."
-est: 45m
+est: 65m
 ---
 
 Set the emulator up once so the only way back from a mistake is the game's own save. Menu names are from Azahar 2127.1.1; the on-device checks at the end confirm each part on your Deck.
@@ -177,7 +177,7 @@ Done when: you know the normal quest goes in slot 1.
 
 :::step{#00-setup-speed-check kind=info priority=recommended est=5m verify="No measured Steam Deck report for this game on Azahar was found; the 3x internal resolution starting point is untested. To be confirmed while playing"}
 ### On-device check: full speed in the field and a dungeon
-Tick this off later, once you reach Hyrule Field (phase 2) and the first dungeon (phase 1).
+Tick this off later, once you've been inside the Deku Tree (phase 1) and out in Hyrule Field (phase 2).
 
 1. Starting settings: **Vulkan** renderer (the default), **internal resolution 3x**, right-eye rendering off.
 2. In Hyrule Field and inside the Deku Tree, watch for slow-down or crackling sound.

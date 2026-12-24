@@ -48,7 +48,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Question and what was tried**: Graves can't be pulled while Dampé or the boy is in the graveyard. When Dampé goes home at night on 3DS isn't recorded. If a grave won't move, leave the graveyard for a while and come back later in the night. To be confirmed while playing Details and sources: research/phase-notes/17-mq-lost-woods-and-kakariko.md.
 - **Blocked**: nothing; needs a check in play
 
-### 24-mq-forest-temple-skull-kid-money
+### 23b-mq-sacred-forest-meadow-skull-kid-money
 - **Question and what was tried**: One source says this Skull Kid only appears once the adult trade reaches the Poacher's Saw; another gives no condition. To be confirmed while playing. Details and sources: research/phase-notes/24-mq-forest-temple.md.
 - **Blocked**: nothing; needs a check in play
 
@@ -98,6 +98,10 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ### 43-mq-ganons-tower-and-ending-save
 - **Question and what was tried**: Where a save made inside Ganon's Castle reloads on 3DS comes from the original game's code (the tower entrance), not a 3DS check, and no source says whether anything is saved after the credits. To be confirmed while playing. Details and sources: research/phase-notes/43-mq-ganons-tower-and-ending.md.
+- **Blocked**: nothing; needs a check in play
+
+### 18-mq-dodongos-cavern-main-hall
+- **Question and what was tried**: The 3DS walkthrough puts the map chest's rock in the north-west corner, but its compass words are not always mirrored for this file. If there's no rock there, check the opposite (north-east) corner. To be confirmed while playing Details and sources: research/phase-notes/18-mq-dodongos-cavern.md.
 - **Blocked**: nothing; needs a check in play
 
 ## Resolved

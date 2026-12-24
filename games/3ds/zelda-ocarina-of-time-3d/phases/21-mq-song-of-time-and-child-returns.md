@@ -56,28 +56,13 @@ Done when: the ceiling token in the four-torch room is yours.
 Done when: the side-room token is yours and you're back in Kokiri Forest.
 :::
 
-::area[Kakariko Village]{ends="you head up Death Mountain Trail"}
-
-:::step{#21-mq-song-of-time-and-child-returns-skulltula-rewards kind=unlock priority=recommended est=4m collects="quest-shard-of-agony,upg-wallet-giant" learn="hb:10-gold-skulltulas#skulltula-house-rewards,hb:09-rupees-shops-and-minigames#wallets,hb:14-dungeons#map-compass-and-the-shard-of-agony" at="House of Skulltula"}
-### Claim the 20- and 30-token rewards
-You should have 30 tokens or more by now. The next phase spends a lot on beans and Bombchu Bowling, so the bigger wallet matters.
-
-1. Go into the **House of Skulltula** in Kakariko and talk to the person inside.
-2. At **20** tokens you get the **Shard of Agony**: it buzzes when a hidden grotto or secret is near.
-3. At **30** tokens you get the **Giant's Wallet**: it holds **500 rupees**.
-4. At **40**, take the **Bombchus** too.
-5. Short of 30? Claim what you've reached now and come back on the next phase's Kakariko stop.
-
-Done when: you have the Shard of Agony and the Giant's Wallet.
-:::
-
 ::area[Dodongo's Cavern]{ends="you leave Dodongo's Cavern"}
 
 :::step{#21-mq-song-of-time-and-child-returns-dodongo-block-token kind=collect priority=required est=8m collects="gs-mq-dodongo-sot-block-room" at="Time-block room"}
 ### Shift the time blocks for the hidden token
 1. Climb **Death Mountain Trail** to **Dodongo's Cavern** and go in.
-2. Make your way to the room with the ring of bomb flowers round a big staircase: the one behind the lower door you opened from the switch beyond the skull bridge.
-3. Off this room, a doorway leads to a room full of blue **time blocks** (bomb the cracked wall first if it's still closed).
+2. Make your way to the **giant pillar room**, where the Bomb Flower chain lowered the pillar into a staircase (through the lower door that the switch beyond the skull bridge opens).
+3. Go through the door at the foot of that staircase, the one with the strange blocks you left in phase 18: it's a room full of blue **time blocks**.
 4. Play the **Song of Time** over and over: each time, the blocks shift. Work your way to the corner the backmost block covers.
 5. A **Gold Skulltula** waits there. Kill it and take the token.
 
@@ -104,6 +89,20 @@ Only if the wall jump in phase 18 didn't catch.
 4. Leave the cavern.
 
 Done when: the back-room token is yours and you're back on Death Mountain Trail.
+:::
+
+::area[Kakariko Village]{ends="you leave Kakariko for Zora's River"}
+
+:::step{#21-mq-song-of-time-and-child-returns-skulltula-rewards kind=unlock priority=recommended est=4m collects="quest-shard-of-agony,upg-wallet-giant" learn="hb:10-gold-skulltulas#skulltula-house-rewards,hb:09-rupees-shops-and-minigames#wallets,hb:14-dungeons#map-compass-and-the-shard-of-agony" at="House of Skulltula, on the way down the mountain"}
+### Claim the 20- and 30-token rewards
+With every token so far you hold **31** now. The next phase spends a lot on beans and Bombchu Bowling, so the bigger wallet matters.
+
+1. Walk down Death Mountain Trail into Kakariko, go into the **House of Skulltula** and talk to the person inside.
+2. At **20** tokens you get the **Shard of Agony**: it buzzes when a hidden grotto or secret is near.
+3. At **30** tokens you get the **Giant's Wallet**: it holds **500 rupees**.
+4. Short of 30? Claim what you've reached now and come back on the next phase's Kakariko stop.
+
+Done when: you have the Shard of Agony and the Giant's Wallet.
 :::
 
 ::area[Zora's River]{ends="you enter Zora's Domain"}

@@ -1,61 +1,12 @@
 ---
 id: 24-mq-forest-temple
 title: "Master Quest: the Forest Temple"
-spoilerTitle: "The Sacred Forest Meadow"
-summary: "Forest tokens on the way, the Minuet of Forest, then the Forest Temple Master Quest for the Fairy Bow. Afterwards, child travel opens."
-est: 110m
+spoilerTitle: "The forest temple"
+summary: "The Forest Temple Master Quest for the Fairy Bow, six small keys, five tokens and the Forest Medallion."
+est: 90m
 ---
 
-Take the forest's adult night tokens on the way in, learn the Minuet, then clear the Forest Temple for the Fairy Bow, six small keys and five tokens. Afterwards Sheik opens time travel and Boss Challenge.
-
-::area[Kokiri Forest and the Lost Woods]{ends="you reach the Sacred Forest Meadow"}
-
-:::step{#24-mq-forest-temple-forest-tokens kind=collect priority=recommended est=8m collects="gs-kf-house-of-twins,gs-lw-above-theater" learn="hb:10-gold-skulltulas#night-only-tokens,hb:12-beans-and-bottles#riding-the-bean-plants" at="On the way in, at night"}
-### Take the Twins' house and Lost Woods bean tokens
-Both are night-only. Play the **Sun's Song** first if it's day.
-
-1. Ride Epona to the **Kokiri Forest** bridge and walk in. Monsters roam the village now; nobody recognises you.
-2. **Twins' house** (beside Saria's house): walk round the back. The **Gold Skulltula** sits high on the house near the roof. Hookshot it, then the token.
-3. Climb the vine-covered ledge near **Mido's house** and go through the tunnel into the **Lost Woods**. Go **left, right, left**. **Mido** blocks a passage: play **Saria's Song** and he steps aside.
-4. Go through his passage, then turn **right** into the clearing with a tree and two Business Scrubs. Ride the bean plant from the soft soil by the scrubs up to the high ledge over the **Deku Theater**: the token is there at night.
-5. Drop back down and return to Mido's spot.
-
-Done when: you have both tokens.
-:::
-
-:::step{#24-mq-forest-temple-skull-kid-money kind=grind priority=optional est=3m grants="200 rupees per visit" ifSkipped="Money is tighter for potions and Bombchus; the Moblin with the club in the meadow also drops plenty" learn="hb:09-rupees-shops-and-minigames#money-farms" verify="One source says this Skull Kid only appears once the adult trade reaches the Poacher's Saw; another gives no condition. To be confirmed while playing." at="Lost Woods, if you need money"}
-### Optional: Beat the Skull Kid for a 200-rupee rupee
-Only worth it if your wallet is below about 150.
-
-1. From the Lost Woods entrance, turn **right** to the clearing with the stumps where the Skull Kid lived.
-2. He's hostile to adults. Hit him with plain sword slashes and stabs only (no jump or spin attacks). After several hits he gives up and drops a **Huge Rupee** worth 200.
-3. Leave the clearing and come back to repeat.
-
-Done when: your wallet holds what you need, or he isn't there (then skip this).
-:::
-
-::area[Sacred Forest Meadow]{ends="you enter the Forest Temple"}
-
-::::step{#24-mq-forest-temple-meadow kind=collect priority=required est=10m collects="song-minuet-of-forest,gs-sfm-maze-wall" learn="hb:07-songs-and-the-ocarina#the-scarecrow-s-song,hb:07-songs-and-the-ocarina#warp-songs,hb:04-health-and-master-quest-damage#fairies-potions-and-milk" at="Maze to the temple steps"}
-### Cross the meadow maze and learn the Minuet of Forest
-1. From Mido's spot: go through his passage, then **straight, right, left** to the **Sacred Forest Meadow**. Follow the music if you get turned round.
-2. At the maze entrance, Navi flies up to a ledge and turns green. Play the **Scarecrow's Song** and Hookshot to **Pierre**: you skip the maze floor and its **Moblins**. Without Pierre, walk the maze and Hookshot each Moblin from behind a corner.
-3. Follow the upper walkways towards the far end. Near the stairs at the end there's a ladder up onto a walkway; at night the **Gold Skulltula** is on the wall beside it. Hookshot it.
-4. **Fairies:** along that walkway, drop into the first hole: a fairy fountain. Catch a fairy in every empty bottle (walk through each one; on this version a fairy refills all your hearts).
-5. A big **Moblin** with a club guards the stairs. Go down to him, beat him, and climb the stairs.
-6. **Sheik** teaches the **Minuet of Forest**, a warp back to this spot.
-7. Hookshot the tree branch above the broken stairs and go in.
-
-:::threats
-- The club Moblin's ground slam sends a shockwave straight down the path at you.
-:::
-
-:::plan
-- Zigzag towards him so each shockwave misses, then get behind him and slash his legs until he falls. He drops a pile of rupees.
-:::
-
-Done when: you know the Minuet of Forest, have the maze-wall token and stand inside the temple.
-::::
+Clear the Master Quest Forest Temple for the Fairy Bow, six small keys, five tokens and the Forest Medallion. Every hit here is doubled, so heal early.
 
 ::area[Forest Temple]{ends="you take the blue warp after the boss"}
 
@@ -63,11 +14,12 @@ Done when: you know the Minuet of Forest, have the maze-wall token and stand ins
 ### Take the first key and hallway token
 This temple has **six small keys** and five tokens, all on this visit. Everything hits twice as hard: if your hearts drop below a third, back off and heal.
 
-1. **Courtyard with the two big trees:** the vine wall beside the near tree is crawling with Skulltulas. Hookshot the ones you can see, then climb slowly; a Skulltula only turns on you when you're in front of it. (A second clean patch of vines may be on the other side.)
-2. On top, Hookshot the big **Skulltula** hanging from the ceiling, then jump across to the other tree and stand on its **switch**. A chest appears nearby: Hookshot to it for **Small Key 1**.
-3. Drop down and go through the door. Kill the Skulltulas in the corridor.
-4. Before the locked door at the end, look up: a **Gold Skulltula** sits above it. Hookshot it and the token.
-5. Open the door with your key.
+1. Go in through the door at the top of the meadow stairs (the **Minuet of Forest** warps you to the stairs if you left).
+2. **Courtyard with the two big trees:** the vine wall beside the near tree is crawling with Skulltulas. Hookshot the ones you can see, then climb slowly; a Skulltula only turns on you when you're in front of it. (A second clean patch of vines may be on the other side.)
+3. On top, Hookshot the big **Skulltula** hanging from the ceiling, then jump across to the other tree and stand on its **switch**. A chest appears nearby: Hookshot to it for **Small Key 1**.
+4. Drop down and go through the door. Kill the Skulltulas in the corridor.
+5. Before the locked door at the end, look up: a **Gold Skulltula** sits above it. Hookshot it and the token.
+6. Open the door with your key.
 
 Done when: you have the hallway token and the corridor door is open.
 :::
@@ -219,15 +171,3 @@ Done when: the boss door is open and you've saved.
 Done when: :spoiler[Phantom Ganon] is defeated and you've taken the **Heart Container**. Step into the blue light: :spoiler[Saria] gives you the **Forest Medallion**.
 ::::
 
-::area[Temple of Time]{ends="you leave the Temple of Time"}
-
-:::step{#24-mq-forest-temple-sheik kind=info priority=required est=5m collects="song-prelude-of-light,gs-ogc-arch" learn="hb:16-boss-challenge#opening-it,hb:08-time-travel-and-day-night#growing-up-and-going-back" at="After the medallion"}
-### Meet Sheik: the Prelude of Light and Boss Challenge
-1. After the forest scenes, ride to the **Temple of Time** in Castle Town.
-2. **Sheik** waits by the pedestal and teaches the **Prelude of Light**, a warp to this temple.
-3. Sheik also mentions reliving past battles in your bed. **Boss Challenge** is now open from Link's bed in Kokiri Forest; you'll fight it in phase 40, so leave it for now.
-4. You can now put the Master Sword back in its pedestal to become a child, and pull it again to grow up.
-5. **Castle grounds token:** as an adult, walk north out of Castle Town to where the castle stood (now **Ganon's Castle** over lava). Follow the path to the ruined bridge, go down under it and turn round: a **Gold Skulltula** clings to the bridge's side above the lava. Hookshot it and the token.
-
-Done when: you know the Prelude of Light and have the castle grounds token.
-:::

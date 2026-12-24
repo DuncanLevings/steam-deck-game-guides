@@ -14,9 +14,11 @@ Clear the Spirit trial first: its Golden Gauntlets open the last Great Fairy out
 ### Cross the rainbow bridge and clear the entrance hall
 **Bring:** a fairy in all four bottles, 20+ **bombs** and some **Bombchus**, a full quiver, full double magic, the **Mirror Shield** on and **Biggoron's Sword** on B. You'll need Fire and Light Arrows, the Longshot, Hammer, Lens, both pairs of boots, the Goron Tunic and the songs in here; you have them all.
 
-1. As adult, go through Castle Town to where **Hyrule Castle** stood. Walk up to the edge of the lava pit: the sages raise a rainbow bridge. Cross it and go in.
-2. Go down the first corridor. Two **Green Bubbles** float over the stairs: shoot them with arrows.
-3. The next hall holds two **Armos** statues on pillars and an **Iron Knuckle**. The door into the central hall opens once all of them are dead (fight below).
+1. From Link's house, walk to the Temple of Time (or play the **Prelude of Light**) and pull the **Master Sword** to become an adult. Stock up in Castle Town if you're short, then walk to where **Hyrule Castle** stood.
+2. Save (**Start** → **Save**) before you cross. If a fight in here goes wrong and your fairies are gone, use Azahar's **Restart** and load your last save.
+3. Walk up to the edge of the lava pit: the sages raise a rainbow bridge. Cross it and go in.
+4. Go down the first corridor. Two **Green Bubbles** float over the stairs: shoot them with arrows.
+5. The next hall holds two **Armos** statues on pillars and an **Iron Knuckle**. The door into the central hall opens once all of them are dead (fight below).
 
 :::threats
 - The **Iron Knuckle** is the danger: one swing of its axe can cost around eight hearts here, and you don't have Double Defense yet.
@@ -29,7 +31,7 @@ Clear the Spirit trial first: its Golden Gauntlets open the last Great Fairy out
 2. Wake the Iron Knuckle from a distance. Throw bombs or send Bombchus at it as it plods towards you.
 3. When it's close, cast **Nayru's Love**: for as long as it lasts, its hits can't hurt you. Bait a swing, step back as the axe comes down, then jump-attack with Biggoron's Sword and back off.
 4. Once its armour falls it's faster; keep the same rhythm and don't get greedy.
-5. If you take a hit, drink a fairy at once. If two fairies go, reset (Restart) and load your last save.
+5. If you take a hit, drink a fairy at once.
 :::
 
 Done when: the door into the central hall is open.
@@ -46,12 +48,14 @@ Done when: the door into the central hall is open.
 
 Keys: the Forest, Shadow and Spirit trials each give one **small key**. The Water trial spends one; the Light trial spends two.
 
+Save (**Start** → **Save**) here after each trial you clear, so a Restart never costs you a finished trial.
+
 Done when: you can see the Spirit door's orange beam and know where the refill room is.
 :::
 
 ::::step{#42-mq-ganons-castle-trials-spirit kind=story priority=required est=12m collects="upg-golden-gauntlets" learn="hb:06-equipment-and-upgrades#shields,hb:06-equipment-and-upgrades#capacity-upgrades,hb:07-songs-and-the-ocarina#the-twelve-songs" at="Spirit trial (first)"}
 ### Clear the Spirit trial for the Golden Gauntlets
-Do this trial first. Its **Golden Gauntlets** open the last Great Fairy, and they're needed for the Fire and Light trials. It has another Iron Knuckle, so top up your fairies in the refill room before you go in.
+Do this trial first. Its **Golden Gauntlets** open the last Great Fairy, and they're needed for the Fire and Light trials. It has another Iron Knuckle, so top up your fairies in the refill room and save before you go in. If your fairies run out, Azahar's **Restart** and load that save.
 
 1. Room 1: kill the two **Fire Keese** and the **Torch Slug**.
 2. Turn round: an **eye switch** sits above the door you came in by. Shoot it and an **Iron Knuckle** drops in. Let it smash the stone thrones in the middle before you kill it: they hide a **rusted switch** (fight below).
@@ -204,8 +208,9 @@ Last chance to finish anything. Once Ganon falls, the credits roll and the game 
 1. Open the guide's checklist for this game: every item except **Defeat Ganon** should be ticked.
 2. In the game, check:
    - **Hearts:** 20, with the white Double Defense border.
-   - **Quest status:** 100 Gold Skulltula tokens, all six medallions, three stones, every song including the Scarecrow's.
-   - **Items:** four bottles, Fire, Ice and Light Arrows, all three spells, Biggoron's Sword, Golden Gauntlets, Golden Scale.
+   - **Quest status:** 100 Gold Skulltula tokens, all six medallions, three stones, every song including the Scarecrow's, the Shard of Agony and the Gerudo's Membership Card.
+   - **Items:** four bottles, Fire, Ice and Light Arrows, all three spells, the Lens, Megaton Hammer, Longshot, Boomerang and Mask of Truth.
+   - **Gear:** Kokiri, Master and Biggoron's Swords; Deku, Hylian and Mirror Shields; all three tunics and all three pairs of boots; Golden Gauntlets and Golden Scale.
    - **Capacities:** wallet 500, quiver 50, bomb bag 40, seeds 50, sticks 30, nuts 40, double magic.
    - **Boss Challenge:** all eight bosses and the Gauntlet show wins at Link's bed.
 3. If anything is missing, leave the castle (it stays open) and do it now, then come back.

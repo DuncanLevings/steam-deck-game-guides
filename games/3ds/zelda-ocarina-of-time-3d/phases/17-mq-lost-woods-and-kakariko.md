@@ -10,15 +10,15 @@ Learn Saria's Song in the Sacred Forest Meadow, taking the Lost Woods prizes on 
 
 ::area[Lost Woods and the Sacred Forest Meadow]{ends="you leave the forest for Hyrule Field"}
 
-:::step{#17-mq-lost-woods-and-kakariko-target kind=collect priority=recommended est=5m collects="upg-bullet-bag-50" learn="hb:06-equipment-and-upgrades#capacity-upgrades" at="First clearing of the Lost Woods"}
+:::step{#17-mq-lost-woods-and-kakariko-target kind=collect priority=recommended est=5m collects="upg-bullet-bag-40" learn="hb:06-equipment-and-upgrades#capacity-upgrades" at="First clearing of the Lost Woods"}
 ### Hit the Lost Woods target three times
 1. Back in Kokiri Forest, climb the ledge behind **Mido's house**, then the vines on the wall beside it, and walk up the slope to the hole in the wall: the **Lost Woods**. In the woods, a wrong exit drops you back at the entrance.
 2. From the entrance, take the **left** exit. Straight ahead a target hangs from a branch.
-3. Shoot its centre with the Slingshot **three times in a row**. A scrub gives you the next size up of **Deku Seed Bullet Bag**.
+3. Shoot its centre with the Slingshot **three times in a row**. A scrub gives you a bigger **Deku Seed Bullet Bag**: it holds **40** seeds.
 
 Aiming: hold the Slingshot button and steer with the circle pad, or turn off motion aiming in **Options** if the gyro gets in the way.
 
-Done when: you have the bigger bullet bag.
+Done when: the Slingshot holds 40 seeds.
 :::
 
 :::step{#17-mq-lost-woods-and-kakariko-memory-game kind=collect priority=recommended est=5m collects="hp-lw-memory-game" at="Clearing below the target"}

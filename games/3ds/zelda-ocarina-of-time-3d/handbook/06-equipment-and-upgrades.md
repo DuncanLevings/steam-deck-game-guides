@@ -47,7 +47,7 @@ Every ammunition type, the wallet, Link's strength and his diving have upgrades.
 | Upgrade | Steps | Where (in order) |
 |---|---|---|
 | **Bomb Bag** | 20, 30, 40 | Dodongo's Cavern; bomb the rolling Goron in Goron City as a child; Bombchu Bowling prize (needs the 30 bag first) |
-| **Bullet Bag** (Deku Seeds) | 30, 40, 50 | Comes with the Slingshot; Castle Town Shooting Gallery, perfect round; Lost Woods hanging target, three centre hits |
+| **Bullet Bag** (Deku Seeds) | 30, 40, 50 | Comes with the Slingshot; then the Lost Woods hanging target and the Castle Town Shooting Gallery. Each prize is the next size up, so whichever you win first gives 40 (the route: the Lost Woods target) and the other 50 |
 | **Quiver** (arrows) | 30, 40, 50 | Comes with the Bow; Kakariko Shooting Gallery, perfect round; horseback archery, 1,500 points |
 | **Wallet** (rupees) | 99, 200, 500 | Start; 10 Gold Skulltula tokens; 30 tokens |
 | **Deku Sticks** | 10, 20, 30 | Business Scrub by the Lost Woods bridge (40 rupees); Deku Theater wearing the Skull Mask |

@@ -285,7 +285,7 @@
    "contents": "Small key",
    "chest": "Small chest, drops in when a switch is set",
    "room": "0",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-00",
@@ -296,7 +296,7 @@
    "contents": "Small key",
    "chest": "Small chest, appears when the room is cleared",
    "room": "6",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-0c",
@@ -318,7 +318,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "7",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-05",
@@ -329,7 +329,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "7",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-09",
@@ -340,7 +340,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "7, 9",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)",
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)",
    "notes": "The data places a chest with this flag in two rooms; they share the flag, so it counts as one chest."
   },
   {
@@ -352,7 +352,7 @@
    "contents": "Map",
    "chest": "Big chest, appears when the room is cleared",
    "room": "12",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-0f",
@@ -363,7 +363,7 @@
    "contents": "Compass",
    "chest": "Big chest, appears when the room is cleared",
    "room": "13",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-06",
@@ -374,7 +374,7 @@
    "contents": "Arrows (5)",
    "chest": "Small chest, drops in when a switch is set",
    "room": "15",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-0b",
@@ -385,7 +385,7 @@
    "contents": "Arrows (5)",
    "chest": "Small chest",
    "room": "17",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-02",
@@ -396,7 +396,7 @@
    "contents": "Small key",
    "chest": "Small chest, appears when the room is cleared",
    "room": "18",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)"
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)"
   },
   {
    "id": "chest-03-0e",
@@ -406,7 +406,7 @@
    "type": "Boss key",
    "contents": "Boss key",
    "chest": "Big ornate chest",
-   "route": "[Take the Twins' house and Lost Woods bean tokens](step:24-mq-forest-temple-forest-tokens)",
+   "route": "[Take the first key and hallway token](step:24-mq-forest-temple-entrance)",
    "notes": "Not a placed chest in the room data; the game spawns it some other way, so its room is not decoded. Contents from the randomizer's vanilla table."
   },
   {
@@ -418,7 +418,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "2",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-00",
@@ -440,7 +440,7 @@
    "contents": "Compass",
    "chest": "Big chest",
    "room": "4",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-03",
@@ -451,7 +451,7 @@
    "contents": "Bombs (10)",
    "chest": "Small chest",
    "room": "5",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-06",
@@ -462,7 +462,7 @@
    "contents": "Bombs (20)",
    "chest": "Small chest",
    "room": "5",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-05",
@@ -473,7 +473,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "13",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-02",
@@ -484,7 +484,7 @@
    "contents": "Hylian Shield",
    "chest": "Small chest, appears when the room is cleared",
    "room": "17",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-0c",
@@ -495,7 +495,7 @@
    "contents": "Map",
    "chest": "Big chest",
    "room": "17",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-04",
@@ -506,7 +506,7 @@
    "contents": "Boss key",
    "chest": "Big ornate chest",
    "room": "19",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-01",
@@ -517,7 +517,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "22",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-04-08",
@@ -528,7 +528,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "23",
-   "route": "[Stop the rolling Goron for the Goron Tunic](step:25-mq-fire-temple-goron-tunic)"
+   "route": "[Light the lobby torches and take the first key](step:25-mq-fire-temple-lobby-and-first-key)"
   },
   {
    "id": "chest-05-06",
@@ -594,7 +594,7 @@
    "contents": "Bombchus (10)",
    "chest": "Small chest",
    "room": "0",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-1b",
@@ -605,7 +605,7 @@
    "contents": "Small key",
    "chest": "Small chest, drops in when a switch is set",
    "room": "0",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-1e",
@@ -616,7 +616,7 @@
    "contents": "Small key",
    "chest": "Small chest, drops in when a switch is set",
    "room": "0",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-1f",
@@ -627,7 +627,7 @@
    "contents": "Bombchus (10)",
    "chest": "Small chest, drops in when a switch is set",
    "room": "0",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-1d",
@@ -638,7 +638,7 @@
    "contents": "Small key",
    "chest": "Small chest, drops in when a switch is set",
    "room": "1",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-00",
@@ -649,7 +649,7 @@
    "contents": "Map",
    "chest": "Big chest",
    "room": "3",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-08",
@@ -660,7 +660,7 @@
    "contents": "Small key",
    "chest": "Small chest, appears when the room is cleared",
    "room": "3",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-06",
@@ -671,7 +671,7 @@
    "contents": "Bombchus (10)",
    "chest": "Small chest, appears when the room is cleared",
    "room": "4",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-0c",
@@ -682,7 +682,7 @@
    "contents": "Small key",
    "chest": "Small chest, drops in when a switch is set",
    "room": "4",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-02",
@@ -693,7 +693,7 @@
    "contents": "Recovery heart",
    "chest": "Small chest",
    "room": "5",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-03",
@@ -704,7 +704,7 @@
    "contents": "Compass",
    "chest": "Big chest, appears when a switch is set",
    "room": "5",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-0f",
@@ -715,7 +715,7 @@
    "contents": "Blue Rupee (5)",
    "chest": "Small chest, drops in when a switch is set",
    "room": "5",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)",
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)",
    "notes": "The chest data names a large magic jar, which a chest hands out as a blue rupee."
   },
   {
@@ -727,7 +727,7 @@
    "contents": "Small key",
    "chest": "Small chest, drops in when a switch is set",
    "room": "6",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-01",
@@ -738,7 +738,7 @@
    "contents": "Recovery heart",
    "chest": "Small chest, drops in when a switch is set",
    "room": "8",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-07",
@@ -749,7 +749,7 @@
    "contents": "Purple Rupee (50)",
    "chest": "Small chest",
    "room": "12",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-04",
@@ -760,7 +760,7 @@
    "contents": "Purple Rupee (50)",
    "chest": "Small chest, appears when the room is cleared",
    "room": "14",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-19",
@@ -771,7 +771,7 @@
    "contents": "Arrows (30)",
    "chest": "Small chest, appears when the room is cleared",
    "room": "17",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-18",
@@ -782,7 +782,7 @@
    "contents": "Ice trap",
    "chest": "Small chest",
    "room": "18",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-05",
@@ -793,7 +793,7 @@
    "contents": "Boss key",
    "chest": "Big ornate chest",
    "room": "21",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-06-12",
@@ -804,7 +804,7 @@
    "contents": "Small key",
    "chest": "Small chest",
    "room": "26",
-   "route": "[Cross the quicksand to the stone building](step:34-mq-child-spirit-temple-wasteland-crossing)"
+   "route": "[Become a child and warp back with a bug and a bean](step:34-mq-child-spirit-temple-child-prep)"
   },
   {
    "id": "chest-07-01",

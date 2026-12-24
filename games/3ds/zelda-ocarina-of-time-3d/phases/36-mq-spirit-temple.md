@@ -97,7 +97,7 @@ Done when: you're through the corridor door with the Floormaster gone.
 
 ::::step{#36-mq-spirit-temple-mirror-shield kind=collect priority=required est=6m collects="equip-mirror-shield" learn="hb:06-equipment-and-upgrades#shields,hb:03-combat-and-enemies#sword-techniques" at="Iron Knuckle room and the colossus hand"}
 ### Beat the Iron Knuckle and take the Mirror Shield
-**Prep:** hearts full or a fairy in a bottle, Biggoron's Sword on.
+**Prep:** hearts full or a fairy in a bottle, Biggoron's Sword on. If both fairies go, use Azahar's **Restart** and load your save from the Colossus.
 
 :::threats
 - An Iron Knuckle swing at double damage can take half your hearts; one source puts it at eight hearts.
@@ -107,7 +107,7 @@ Done when: you're through the corridor door with the Floormaster gone.
 :::plan
 1. Z-target, let it swing, step back out of reach, then jump-attack straight after the swing and back off.
 2. Bombs dropped at its feet between swings help.
-3. If it hits you, drink a fairy before carrying on. If both fairies go, reset (Restart) and load the save from the Colossus.
+3. If it hits you, drink a fairy before carrying on.
 :::
 
 Go through the door behind its throne: you come out on the colossus's hand. Open the chest: the **Mirror Shield**. Like Likes can't eat it. Go back inside.
@@ -266,7 +266,7 @@ Done when: you're at the boss door with fairies in your bottles and a fresh save
 
 ::::step{#36-mq-spirit-temple-iron-knuckle-boss kind=boss priority=required est=5m learn="hb:03-combat-and-enemies#sword-techniques,hb:04-health-and-master-quest-damage#double-damage-in-master-quest" at="Behind the boss door"}
 ### Defeat the armoured mini-boss, :spoiler[Nabooru]
-**Prep:** saved at the boss door, hearts and magic full, fairies in your bottles, **Biggoron's Sword** on. Open the door with the Boss Key.
+**Prep:** saved at the boss door, hearts and magic full, fairies in your bottles, **Biggoron's Sword** on. Open the door with the Boss Key. If both fairies go here or in the next fight, use Azahar's **Restart** and load the boss-door save.
 
 :::threats
 - Another Iron Knuckle, with the same swing: about half your hearts per hit at double damage.
@@ -276,7 +276,7 @@ Done when: you're at the boss door with fairies in your bottles and a fresh save
 :::plan
 1. Same rhythm as the earlier Iron Knuckles: bait a swing, step back, jump-attack, back off.
 2. Bombchus are worth spending here; they're little use later.
-3. If you take a hit, drink a fairy at once. If both are gone, reset (Restart) and load the boss-door save.
+3. If you take a hit, drink a fairy at once.
 :::
 
 Done when: the mini-boss falls and the way up opens.
@@ -298,7 +298,7 @@ Done when: the mini-boss falls and the way up opens.
 3. **Second half:** keep the shield up. It stores blasts: take **three of the same element** in a row and the shield fires them back at her. A blast of the other element cancels what you've stored, so step aside from those instead of blocking them.
 4. When the shield's beam hits, she falls stunned onto the platform: run in and slash or jump-attack until she rises.
 5. Repeat until she's beaten; usually about three rounds.
-6. If your hearts get low, drink a fairy. If both are gone, reset (Restart) and load the boss-door save.
+6. If your hearts get low, drink a fairy. If both are gone, Restart and load the boss-door save, as in the prep.
 :::
 
 Take the **Heart Container**, then step into the blue light. In the Chamber of Sages you receive the **Spirit Medallion**, and you're sent back to the Desert Colossus.

@@ -15,7 +15,7 @@ Rescue the four carpenters for a Gerudo membership card, cross the Haunted Waste
 Stock up on **arrows** (30 or more) and **bombs** first; the Kakariko shop sells both.
 
 1. Go to the **west** edge of Hyrule Field and into **Gerudo Valley**.
-2. The bridge over the gorge is broken. Longshot across to the far side (Epona can jump it too if you have her).
+2. The bridge over the gorge is broken. Longshot across to the far side.
 3. Follow the path west to **Gerudo's Fortress**.
 
 Done when: you're in front of the fortress.
@@ -127,7 +127,7 @@ Done when: you're through the locked door at the top of the stairs.
 
 ::::step{#11-nq-gerudo-and-child-spirit-iron-knuckle kind=boss priority=required est=8m learn="hb:03-combat-and-enemies#targeting-and-the-shield" at="Throne room"}
 ### Defeat the mini-boss, :spoiler[Iron Knuckle]
-**Prep:** full hearts. Each hit it lands takes about four hearts, so a fairy in the bottle is worth having.
+**Prep:** full hearts. Each hit it lands takes about four hearts, so a fairy in the bottle is worth having. Press **Start** → **Save** before you go in: a save in here reloads at the temple entrance.
 
 :::threats
 - A huge armoured knight with an axe, asleep on a throne until you hit it.
@@ -140,8 +140,9 @@ Done when: you're through the locked door at the top of the stairs.
 2. Lock on and stay just outside its reach. When it swings, backflip or sidestep away.
 3. When the axe sticks in the floor after a downward swing, slash it several times, then back off.
 4. Need hearts? Stand behind a pillar or the throne: its axe smashes it and releases hearts.
-5. If you're down to two hearts with no fairy, reset and reload; you start at the temple entrance.
 :::
+
+If you're down to two hearts with no fairy, hold **L5** (Azahar's Restart) and load that save; you start at the temple entrance.
 
 Done when: the Iron Knuckle is beaten.
 ::::

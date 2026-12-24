@@ -35,8 +35,9 @@ Enemies here hit twice as hard as in the normal quest, and you should plan as if
 1. Check you have: **Slingshot** seeds, **bombs** (10 or more), **Deku Sticks**, **Deku Nuts**, **Din's Fire** and magic, a **Deku Shield** on (Like Likes here swallow shields), and at least one healing item bottled.
 2. Walk onto Jabu-Jabu's platform and stand right in front of his mouth.
 3. Use the bottle with the **fish**: Link lets it go, and Jabu-Jabu swallows the fish and Link with it. The bottle is now empty: bottle a fairy into it if you find one inside.
+4. As soon as you land inside, save (**Start** → **Save**). A save inside a dungeon reloads at its entrance, so this is the save every retry below goes back to.
 
-Done when: you're inside Jabu-Jabu's Belly.
+Done when: you're inside Jabu-Jabu's Belly and the file is saved.
 :::
 
 ::area[Jabu-Jabu's Belly]{ends="you beat the boss"}
@@ -148,8 +149,10 @@ Done when: the hidden-Keese room token is yours.
 1. Throw the **Boomerang** to stun it as it comes round. When it recovers it turns; stun it again until its back faces you.
 2. While it's stunned with its back to you, run in and **jump attack** the glowing patch.
 3. Run the opposite way round the pillar to meet it head on, then stun it before it reaches you.
-4. Two jump attacks finish it. If your hearts get low, drink a potion between laps; if you die, Restart and load your last save.
+4. Two jump attacks finish it.
 :::
+
+If your hearts get low, drink a bottle between laps. If you fall with no fairy left, use Azahar's **Restart** and load the save you made on entering Jabu-Jabu.
 
 Done when: Big Octo is beaten and the central platform works as a lift again.
 ::::
@@ -199,8 +202,10 @@ Done when: the boss door is open and the file is saved.
 2. When the jellyfish spin round it, wait until they float free, then stun the body with the Boomerang. While it's stunned, kill jellyfish with the sword, Deku Nuts, the Boomerang, or Din's Fire when several are close.
 3. Repeat until no jellyfish are left. Throw the Boomerang through any gap in the ring.
 4. Now the body roams alone. Stun it with the Boomerang, run in and slash or jump attack. When it sinks into the floor, back off and keep moving until it surfaces, then repeat.
-5. Below two hearts, drink a potion. If you die, Restart and load the save at the door, then warp back with Farore's Wind if you can.
+5. Below two hearts, drink a potion.
 :::
+
+If you fall with no fairy left, use Azahar's **Restart**, load the save at the door, and cast Farore's Wind in the first room to warp back if the point is still set.
 
 Take the **Heart Container**, then step into the blue light. At Zora's Fountain, Ruto gives you the **Zora's Sapphire**.
 

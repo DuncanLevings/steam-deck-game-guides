@@ -3,7 +3,7 @@ id: 27-mq-ice-cavern
 title: "Master Quest: Zora's Fountain and the Ice Cavern"
 spoilerTitle: "The frozen domain"
 summary: "The Ice Cavern Master Quest for the Iron Boots and Serenade, then thaw King Zora for the Zora Tunic."
-est: 70m
+est: 75m
 ---
 
 Clear the Master Quest Ice Cavern for the Iron Boots and the Serenade of Water, then thaw King Zora with Blue Fire for the Zora Tunic. Carry at least two empty bottles: Blue Fire is the only thing that melts red ice.
@@ -117,7 +117,7 @@ Done when: both tokens are counted (three for this dungeon).
 1. Target it and keep your shield up. Let it swing first; the moment its blow bounces off your shield, slash two or three times.
 2. When it jumps in overhead, sidestep, then hit it as it lands.
 3. A jump attack (target, then attack while moving forward) does double damage when it's open.
-4. If your hearts drop to two or three and you have no fairy, use Azahar's Restart, load your save and try again.
+4. If your hearts drop to two or three and you have no fairy, use Azahar's **Restart**, load the save from step 3 (you start at the cavern entrance) and walk back.
 :::
 
 5. When it falls a chest appears: the **Iron Boots**. Put them on an item button.

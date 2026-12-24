@@ -3,7 +3,7 @@ id: 33-mq-gerudo-fortress
 title: "Master Quest: Gerudo Valley and Fortress"
 spoilerTitle: "The valley"
 summary: "Rescue the carpenters for the Gerudo Token, horseback archery and the valley's tokens."
-est: 80m
+est: 90m
 ---
 
 Free the four captured carpenters for the Gerudo's Membership Card, which opens the Wasteland, the archery range and the Training Ground. Then win the horseback archery prizes and sweep the valley's night tokens and heart pieces on the way out.
@@ -14,7 +14,7 @@ Free the four captured carpenters for the Gerudo's Membership Card, which opens 
 ### Ride across the valley to the fortress
 **You need:** Epona, the bow with 30 or more arrows, the Longshot, Deku Nuts, the Iron Boots and the Sun's Song. Bring 100 rupees for archery, and fill your arrows at the Kakariko Bazaar first.
 
-1. Ride Epona to **Gerudo Valley** and jump the broken bridge at a gallop, as you did for the carpenter boss in phase 31.
+1. From the Shadow Temple, walk down through Kakariko into Hyrule Field and play **Epona's Song**. Ride to **Gerudo Valley** (past Lon Lon Ranch, on the far side of the field from Kakariko) and jump the broken bridge at a gallop with a carrot, as you did for the carpenter boss in phase 31.
 2. Ride on past the carpenter boss's tent to **Gerudo's Fortress**.
 3. Switch from Biggoron's Sword to the **Master Sword** on the Gear screen: the fights in the fortress need your shield.
 
@@ -116,11 +116,11 @@ Done when: you have the 50-arrow quiver.
 Done when: you have both fortress tokens.
 :::
 
-::area[Gerudo Valley at night]{ends="you leave Gerudo Valley"}
+::area[Gerudo Valley at night]{ends="you head back up to the fortress"}
 
 :::step{#33-mq-gerudo-fortress-valley-tokens kind=collect priority=recommended collects="gs-gv-behind-tent,gs-gv-pillar" est=10m at="Carpenters' tent and the rock pillar"}
 ### Take the valley's two adult night tokens
-Still night. Walk back toward Hyrule Field over the mended bridge.
+Still night. Walk back down the valley toward the mended bridge.
 
 1. Behind the **carpenter boss's tent**, a **Gold Skulltula** crawls on the cliff wall. Hookshot it and its token.
 2. Across from the tent, on the south side of this area, stands a tall **rock pillar** with bombable rocks near it. Bomb the rocks for a chest with 50 rupees.
@@ -131,12 +131,10 @@ Done when: you have both valley tokens.
 
 :::step{#33-mq-gerudo-fortress-valley-hearts kind=collect priority=recommended collects="hp-gv-crate,hp-gv-waterfall" est=10m learn="hb:05-items#boots-as-items" at="The gorge below the bridge"}
 ### Take the valley's two heart pieces
-Skip either one you already took as a child.
-
 1. **Crate:** cross to the Hyrule Field side of the bridge. Drop off the ledge as far to the **right** of the "no diving" sign as you can. Walk to the grey boulder, then Longshot to the crate on the ledge across the river. Roll into the crate: **Piece of Heart**.
 2. **Waterfall:** go back to the tent side. Drop from the north end of the ledge to the ledge below, then into the river. Put on the **Iron Boots** at once so the current can't carry you off.
 3. Walk north to the waterfall and Longshot up to the ladder behind it. Climb to the niche: **Piece of Heart**.
-4. Climb out and leave the valley.
+4. Climb out of the river and walk back up past the tent to the fortress: the Wasteland gate is next.
 
-Done when: both valley Pieces of Heart are yours.
+Done when: both valley Pieces of Heart are yours and you're back at the fortress.
 :::

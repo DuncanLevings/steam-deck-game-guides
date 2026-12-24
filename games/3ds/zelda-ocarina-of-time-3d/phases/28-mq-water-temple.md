@@ -98,7 +98,7 @@ Done when: the dragon-statue room is crossed and your bottles hold fairies.
 
 ::::step{#28-mq-water-temple-dark-link kind=boss priority=required est=6m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick,hb:11-magic-and-great-fairies#din-s-fire-farore-s-wind-and-nayru-s-love" at="The misty room"}
 ### Defeat the mini-boss in the misty room
-**Prep:** full hearts, fairies in your bottles, the **Megaton Hammer** on a button and magic for two or three **Din's Fire** casts.
+**Prep:** full hearts, fairies in your bottles, the **Megaton Hammer** on a button and magic for two or three **Din's Fire** casts. Save first (**Start** → **Save**): a save here reloads at the temple entrance.
 
 1. Walk across the shallow water to the far side of the misty room with the lone dead tree, then turn back towards the island.
 
@@ -112,7 +112,7 @@ Done when: the dragon-statue room is crossed and your bottles hold fairies.
 1. Equip the **Megaton Hammer** and swing it whenever he's close: he can't guard against it.
 2. If he keeps dodging, cast **Din's Fire**: it always hits him.
 3. Don't trade sword blows with him.
-4. If you run out of hearts and fairies, use Azahar's Restart and load your last save.
+4. If you run out of hearts and fairies, use Azahar's **Restart** and load the save you made before this room.
 :::
 
 Done when: he falls and the mist clears, showing a plain room.
@@ -167,7 +167,7 @@ Done when: four of the temple's five tokens are counted.
 3. Slash it as fast as you can before it slides back in. Jump attacks hit harder.
 4. If you pin it in the corner with Link facing the wall, it can't escape and you can keep hitting it.
 5. Move to another corner whenever a tentacle reaches for you, and repeat.
-6. If your hearts and fairies run out, use Azahar's Restart and load your save.
+6. If your hearts and fairies run out, use Azahar's **Restart** and load the save from before the boss door.
 :::
 
 4. Take the **Heart Container** and step into the blue light. Ruto gives you the **Water Medallion**.

@@ -1,42 +1,12 @@
 ---
 id: 25-mq-fire-temple
-title: "Master Quest: Goron Tunic and the Fire Temple"
+title: "Master Quest: the Fire Temple"
 spoilerTitle: "The crater"
-summary: "Goron Tunic and Bolero, then the Fire Temple Master Quest, which needs Din's Fire and the Scarecrow's Song."
-est: 105m
+summary: "The Fire Temple Master Quest for the Megaton Hammer. It needs the Goron Tunic, Din's Fire and the Scarecrow's Song."
+est: 90m
 ---
 
-Free the Goron Tunic, learn the Bolero, then clear the Fire Temple for the Megaton Hammer, five small keys and five tokens. This version leans on Din's Fire and Pierre, and its Iron Knuckle hits for eight hearts.
-
-::area[Goron City]{ends="you go through Darunia's room into the crater"}
-
-::::step{#25-mq-fire-temple-goron-tunic kind=collect priority=required est=8m collects="gs-gc-center-platform,equip-goron-tunic" learn="hb:06-equipment-and-upgrades#tunics,hb:04-health-and-master-quest-damage#fairies-potions-and-milk" at="Whole visit"}
-### Stop the rolling Goron for the Goron Tunic
-1. **Stock up first** in Kakariko's **Potion Shop** (by day): a **Green Potion** (30) in one bottle, because this temple burns magic on Din's Fire. Keep a fairy or Red Potion in the others. Have at least 10 bombs and 20 arrows.
-2. Climb **Death Mountain Trail** to **Goron City**. The city is nearly empty.
-3. **Token:** on the top floor, walk out along a rope bridge towards the small platform hanging in the middle. The **Gold Skulltula** is on its far side: Hookshot it from the rope, then the token.
-4. One Goron rolls round a lower floor. Stop him with an explosion: drop a bomb in his path just before he reaches it, or shoot an arrow into a bomb flower beside his track as he passes.
-5. Talk to him (he's **Link**, Darunia's son). Ask about the dragon, then about the Gorons. He gives you the **Goron Tunic** and opens **Darunia's room** and the shop.
-6. Equip the **Goron Tunic**: tap **Gear** on the touch screen, then the red tunic. Wear it for the whole crater and temple; without it the heat kills you.
-
-:::variant{when="mod:ocarina-reframed"}
-Equip the tunic from the pause menu: press **Select**, then **L** or **R** to the **Gear** tab.
-:::
-
-Done when: you wear the Goron Tunic and have the hanging-platform token.
-::::
-
-::area[Death Mountain Crater]{ends="you enter the Fire Temple"}
-
-:::step{#25-mq-fire-temple-bolero kind=collect priority=required est=4m collects="song-bolero-of-fire" learn="hb:07-songs-and-the-ocarina#warp-songs" at="Darunia's room to the broken bridge"}
-### Hookshot the broken bridge and learn the Bolero of Fire
-1. In **Darunia's room** (lowest floor, behind the big doors), grab the statue at the back and pull it out: a passage opens into **Death Mountain Crater**.
-2. Coming out of the passage, the broken bridge is on your **right**. Stand between its two posts and Hookshot the wooden post on the far side.
-3. Walk on: **Sheik** teaches the **Bolero of Fire**, a warp to this crater.
-4. Follow the path down to the temple door and go in.
-
-Done when: you know the Bolero of Fire and stand inside the Fire Temple.
-:::
+Clear the Fire Temple for the Megaton Hammer, five small keys and five tokens. This version leans on Din's Fire and Pierre, and its Iron Knuckle hits for eight hearts.
 
 ::area[Fire Temple]{ends="you take the blue warp after the boss"}
 
@@ -44,7 +14,7 @@ Done when: you know the Bolero of Fire and stand inside the Fire Temple.
 ### Light the lobby torches and take the first key
 Five small keys open five doors here. Keep the Goron Tunic on and refill magic from jars whenever you see them.
 
-1. Climb down the ladder into the **lobby**. A flame wall rises when you climb the big stairs: jump onto the stair rail and walk up it past the fire.
+1. With the Goron Tunic on, go in through the temple door at the bottom of the crater path (the **Bolero of Fire** warps you nearby) and climb down the ladder into the **lobby**. A flame wall rises when you climb the big stairs: jump onto the stair rail and walk up it past the fire.
 2. From the middle of the stairs, cast **Din's Fire** to light the torches. If the door at the top stays shut, cast it again standing by the statues at the top.
 3. Go through to meet **Darunia**, who heads for the boss door across the lava.
 4. Jump across the pillars on your **left** and Hookshot up to the high ledge with crates. Break the crates: a torch hides underneath.

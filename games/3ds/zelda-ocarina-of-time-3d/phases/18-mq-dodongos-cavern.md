@@ -2,11 +2,11 @@
 id: 18-mq-dodongos-cavern
 title: "Master Quest: Goron City and Dodongo's Cavern"
 spoilerTitle: "The mountain"
-summary: "Goron's Bracelet, Dodongo's Cavern Master Quest for the Bomb Bag and Goron's Ruby, then bombs on the mountain: the Big Bomb Bag, the summit Great Fairy's magic and four tokens."
-est: 100m
+summary: "Goron's Bracelet, then Dodongo's Cavern Master Quest for the Bomb Bag and Goron's Ruby."
+est: 95m
 ---
 
-Win Darunia over for Goron's Bracelet and clear the remixed Dodongo's Cavern for the Bomb Bag and Goron's Ruby. Then spend the new bombs on the mountain, from the Big Bomb Bag to the summit Great Fairy's magic.
+Win Darunia over for Goron's Bracelet and clear the remixed Dodongo's Cavern for the Bomb Bag and Goron's Ruby. Bomb Flowers do the work until the Bomb Bag turns up late in the dungeon.
 
 ::area[Death Mountain Trail and Goron City]{ends="you walk into Dodongo's Cavern"}
 
@@ -46,21 +46,23 @@ Done when: you have the urn's Piece of Heart.
 ### Open Dodongo's Cavern and use your bugs
 1. Go up to the top floor and out onto the trail. Turn **left**: a big Goron sits by a **Bomb Flower**.
 2. Pull up the flower and throw it over the short stretch of fence onto the rocks below. The cavern opens. If you miss, wait for the flower to regrow.
-3. Walk down to the cavern mouth. Just inside is a patch of **soft soil**: empty your bottle of bugs onto it. A **Gold Skulltula** pops out; slash it and take the token.
+3. Walk down to the cavern mouth. Right in front of it is a patch of **soft soil**: empty your bottle of bugs onto it. A **Gold Skulltula** pops out; slash it and take the token.
 
-Keep the empty bottle for a fairy inside.
+Keep the empty bottle for a fairy or potion inside.
 
 Done when: the cavern is open and you have its soil token.
 :::
 
 ::area[Dodongo's Cavern]{ends="you leave with Goron's Ruby"}
 
-:::step{#18-mq-dodongos-cavern-main-hall kind=story priority=required est=6m learn="hb:14-dungeons#master-quest-dungeons" at="Entrance and main hall"}
+:::step{#18-mq-dodongos-cavern-main-hall kind=story priority=required est=6m learn="hb:14-dungeons#master-quest-dungeons,hb:02-basics#saving-and-where-you-reload" at="Entrance and main hall" verify="The 3DS walkthrough puts the map chest's rock in the north-west corner, but its compass words are not always mirrored for this file. If there's no rock there, check the opposite (north-east) corner. To be confirmed while playing"}
 ### Blast in, take the map and open the lower door
 You have no bombs until late in this dungeon: **Bomb Flowers** do the work. Pull one up, throw it at a cracked wall or boulder, and stand clear. Fire breath and lava are everywhere here, so keep the Hylian Shield on.
 
+Save as soon as you're inside (**Start** → **Save**): a save inside a dungeon reloads at its entrance, so this is the save every retry below goes back to.
+
 1. Throw a Bomb Flower at the rubble wall at the end of the entrance passage. It opens into the **main hall**, a lava lake with stone platforms and a huge Dodongo skull.
-2. Ride the platforms to the **centre platform**. Pull up its Bomb Flower, ride the moving platform across quickly and throw it at the rock in the **north-west corner** alcove. Open the chest: the **Dungeon Map**.
+2. Ride the platforms to the **centre platform**. Pull up its Bomb Flower, ride the moving platform across quickly and throw it at the rock blocking a **corner alcove** of the hall (north-west on the minimap). Open the chest: the **Dungeon Map**.
 3. Back on the centre platform, pull another flower and throw it at the boulders on the lower floor. One of the two hides a **floor switch**: step on it to set a stone pillar rising and falling. Ride it to the upper floor.
 4. Read the stone plaque about a giant dead Dodongo seeing red. Walk counterclockwise round the upper floor to the bridge over the skull, cross it and step on the switch on the far side: a door below opens.
 5. Drop down and go through that door.
@@ -118,8 +120,10 @@ Done when: you have the egg-room token.
 :::plan
 1. Target one and keep the shield up. Throw a **Deku Nut** to stun both, then jump-attack the nearer one.
 2. Strike straight after each of its slashes, then shield again. Keep turning so the second can't get behind you.
-3. Kill one at a time. If you drop to one heart, use the fairy or reset and reload.
+3. Kill one at a time.
 :::
+
+If you drop to one heart, drink a bottle. If you fall with no fairy left, use Azahar's **Restart** and load the save you made inside the entrance.
 
 Note the boulders along the back of this room: a token hides behind them, and you'll be back with bombs.
 
@@ -184,7 +188,7 @@ Done when: you have the Lizalfos-room token.
 3. Pull the gravestone nearest the burning wall up to the wall, stand on it and throw a bomb over the flames onto the **crystal switch** beyond. A Poe in the side room up the ledge drops 5 rupees; it's optional.
 4. Throw a bomb at the top-left corner of the group of **Armos** statues: the blast trips a switch and a crystal stairway appears.
 5. Stand on the **tallest step**, then walk off it towards the wall on Link's right: he jumps and just catches the top of the wall. Walk along it to the end: a **Gold Skulltula**. Take its token. If the jump won't catch, leave it for the return visit with the Boomerang.
-6. Go up the steps and break the pot on your right: a **fairy**. Catch it in the empty bottle.
+6. Go up the steps and break the pot on your right: a **fairy**. Catch it in an empty bottle if you have one; otherwise walk through it to heal.
 
 Done when: you have the back-room token, or you've given it three tries.
 :::
@@ -214,69 +218,12 @@ Done when: the file is saved and you've dropped into the boss room.
 1. Keep in front of him at a distance. When he opens his mouth to breathe in, throw a bomb (or a Bomb Flower from the corners) into it.
 2. The bomb goes off inside him and he's stunned. Run in and jump-attack (target, **A**), then slash until he stirs.
 3. Back off. When he rolls, get into a corner and hold up the shield until he stops.
-4. About four bombs finish him. If you're down to one heart and out of fairies, Restart and load the save.
+4. About four bombs finish him.
 :::
+
+If you fall with no fairy left, use Azahar's **Restart** and load the save from the previous step; it puts you at the cavern's entrance.
 
 Take the **Heart Container**, then step into the blue light. Outside, **Darunia** gives you **Goron's Ruby**.
 
 Done when: you have the Heart Container and Goron's Ruby.
 ::::
-
-::area[Death Mountain with bombs]{ends="the owl drops you in Kakariko"}
-
-:::step{#18-mq-dodongos-cavern-trail-wall kind=collect priority=recommended est=4m collects="gs-dmt-near-kak" at="Lower trail"}
-### Bomb the cracked wall on the lower trail
-1. Walk down the trail towards Kakariko. The cracked patch you saw is on the **right** as you walk down (the left as you climb), where the Tektites hop about.
-2. Bomb it: a small cave opens. The **Gold Skulltula** is on its wall. Take the token.
-
-Done when: you have the lower-trail token.
-:::
-
-:::step{#18-mq-dodongos-cavern-big-bomb-bag kind=collect priority=recommended est=5m collects="upg-bomb-bag-30" learn="hb:06-equipment-and-upgrades#capacity-upgrades" at="Goron City top floor"}
-### Stop the rolling Goron for the Big Bomb Bag
-1. Climb back to **Goron City**. A Goron rolls round and round the top floor.
-2. Set a bomb in his path so it blows up as he rolls into it. The easiest spot is the back tunnel he passes through.
-3. He stops and gives you the **Big Bomb Bag**: 30 bombs.
-
-Done when: you can carry 30 bombs.
-:::
-
-:::step{#18-mq-dodongos-cavern-boulder-maze kind=collect priority=recommended est=5m collects="gs-gc-boulder-maze" at="Goron City boulder maze"}
-### Bomb through the boulder maze for the crate token
-1. On the top floor, follow the path to your **right** from the city entrance until boulders block it. Bomb through, into a room crammed with boulders of different colours.
-2. Bomb a path towards the back: it ends at two chests and a crate.
-3. Roll into the crate: a **Gold Skulltula**. Take its token. The chests hold rupees.
-
-Done when: you have the boulder-maze token.
-:::
-
-:::step{#18-mq-dodongos-cavern-summit-fairy kind=collect priority=required est=8m collects="fairy-magic-meter" learn="hb:11-magic-and-great-fairies#great-fairy-fountains,hb:11-magic-and-great-fairies#the-magic-meter" at="Upper trail to the summit"}
-### Climb to the summit Great Fairy for magic
-1. Leave Goron City and go back to the **red flag**. Bomb the boulders on the **right** of it; throw the rocks by the city entrance if you run low on bombs, or buy more from the shop on Goron City's bottom floor.
-2. Follow the path up. When rocks start raining down, hold the shield up (**R**). Move on when they've landed, and shield again whenever a shadow appears over you.
-3. Shoot the Skulltulas on the climbable wall with the Slingshot, then climb. Shoot the one near the top from the first ledge.
-4. At the summit an **owl** sits on a sign. Don't talk to him yet. Bomb the cracked rock in the wall nearby and go in.
-5. Stand on the Triforce symbol and play **Zelda's Lullaby**. The **Great Fairy** gives you a **magic meter** and a stronger spin attack: hold **B** to charge it.
-
-Done when: you have the magic meter.
-:::
-
-:::step{#18-mq-dodongos-cavern-crater kind=collect priority=recommended est=5m collects="gs-dmc-crate,hp-dmc-wall-alcove" at="Crater entrance at the summit"}
-### Grab the crater's crate token and wall Piece of Heart
-The crater is so hot that a countdown starts when you enter; Link dies if it reaches zero. Get in and out quickly.
-
-1. Go into the cave entrance at the summit.
-2. Roll into the **crate** just inside: a **Gold Skulltula**. Take its token.
-3. Run straight ahead to the edge. Instead of jumping, Link starts climbing down the wall. Climb down to the little alcove in the wall: a **Piece of Heart**.
-4. Climb back up and leave before the countdown ends.
-
-Done when: you have both and you're back outside.
-:::
-
-:::step{#18-mq-dodongos-cavern-owl-cow-pen kind=collect priority=recommended est=4m collects="hp-kak-impa-cow-pen" at="Owl flight to Kakariko"}
-### Fly down with the owl to the cow-pen Piece of Heart
-1. Talk to the **owl** at the summit and stand under him: he carries Link down to a rooftop in **Kakariko**.
-2. Turn **left** and drop onto the small roof below. Crawl into the gap in the wall: a cow and a **Piece of Heart**.
-
-Done when: you have the cow pen's Piece of Heart and you're back down in Kakariko.
-:::

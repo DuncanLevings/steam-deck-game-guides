@@ -43,7 +43,7 @@ This leg has no timer. Use it as a practice run of the route you'll race in the 
 
 1. Ride Epona to **Kakariko Village** (she stays at the foot of the stairs) and go through the open gate up to **Death Mountain Trail**.
 2. At the entrance to Dodongo's Cavern, step onto the **bean plant** you planted there as a child. It carries you up the trail; jump off when it turns back.
-3. Watch the ground for the shadows of falling rocks and step out of them.
+3. If rocks are still falling on the trail, watch the ground for their shadows and step out of them.
 4. At the climbing wall, kill the **Skulltulas** on it with the Hookshot or the bow before you climb. A **Tektite** drops from above if you wait near the base: kill it first.
 5. At the summit, walk toward the edge beside the **crater entrance**. The giant Goron, **Biggoron**, stands up. Show him the Broken Goron's Sword: he gives you the **Prescription** and asks you to see King Zora.
 
@@ -97,7 +97,7 @@ Retry point: if the Eyedrops spoil, ride back to the laboratory and talk to the 
 2. Ride past Lon Lon Ranch to the **Kakariko** bridge, spending carrots as they refill. Take the bridge straight on: at an angle Epona can stop.
 3. Dismount at the stairs, run through Kakariko to the Death Mountain gate, rolling.
 4. Ride the bean plant from Dodongo's Cavern as in the Prescription step.
-5. Dodge the falling-rock shadows, kill the wall Skulltulas with the Hookshot, climb, and roll to Biggoron.
+5. Dodge any falling-rock shadows, kill the wall Skulltulas with the Hookshot, climb, and roll to Biggoron.
 6. Show him the Eyedrops: he gives you the **Claim Check**.
 :::
 

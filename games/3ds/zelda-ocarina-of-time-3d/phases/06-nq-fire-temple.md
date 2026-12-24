@@ -13,7 +13,7 @@ Collect the warp song at the Temple of Time, then the heat-proof tunic in Goron 
 :::step{#06-nq-fire-temple-prelude kind=collect priority=required est=4m learn="hb:07-songs-and-the-ocarina#warp-songs,hb:08-time-travel-and-day-night#growing-up-and-going-back" at="Pedestal of Time"}
 ### Learn the Prelude of Light from Sheik
 1. Get to the Temple of Time quickly: **Start** → **Save**, hold **L5** to restart and load the file. Adult Link reloads inside the temple.
-2. Talk to **Sheik** by the pedestal. Sheik teaches you the **Prelude of Light**, a warp song to this temple, and mentions reliving past bosses from Link's bed in Kokiri Forest.
+2. Talk to **Sheik** by the pedestal. Sheik teaches you the **Prelude of Light**, a warp song to this temple.
 3. With Sheik gone from the pedestal, you can now put the sword back to turn into a child, and pull it again to grow up. You'll need that in phase 9.
 
 Done when: you know the Prelude of Light.
@@ -21,7 +21,7 @@ Done when: you know the Prelude of Light.
 
 ::area[Goron City]{ends="you go through Darunia's room into the crater"}
 
-:::step{#06-nq-fire-temple-tunic kind=collect priority=required est=10m learn="hb:06-equipment-and-upgrades#tunics" at="Goron City, rolling Goron's floor"}
+:::step{#06-nq-fire-temple-tunic kind=collect priority=required est=8m learn="hb:06-equipment-and-upgrades#tunics" at="Goron City, rolling Goron's floor"}
 ### Stop the rolling Goron for the Goron Tunic
 1. Go to Kakariko, up the Death Mountain trail and into **Goron City**. It's nearly empty now.
 2. One Goron rolls round a lower floor. Stop him with an explosion: stand on the fence opposite the **bomb flowers** on that floor, and when he approaches, shoot a bomb flower with an arrow so it blows up as he passes. A bomb dropped in his path works too.
@@ -46,7 +46,7 @@ Done when: you're inside the Fire Temple with the Bolero learned.
 
 ::area[Fire Temple]{ends="you step into the blue light"}
 
-:::step{#06-nq-fire-temple-first-keys kind=collect priority=required est=10m learn="hb:14-dungeons#keys-and-boss-keys" at="First room, the big lava room and the bridge room"}
+:::step{#06-nq-fire-temple-first-keys kind=collect priority=required est=8m learn="hb:14-dungeons#keys-and-boss-keys" at="First room, the big lava room and the bridge room"}
 ### Free the first three Gorons
 Each trapped Goron's cell holds a **small key**. This route frees them in an order that never leaves a key short.
 
@@ -58,7 +58,7 @@ Each trapped Goron's cell holds a **small key**. This route frees them in an ord
 Done when: you've opened three cells and still hold two small keys.
 :::
 
-:::step{#06-nq-fire-temple-climb kind=story priority=required est=10m at="Climb to the boulder room"}
+:::step{#06-nq-fire-temple-climb kind=story priority=required est=8m at="Climb to the boulder room"}
 ### Climb to the rolling-boulder room
 1. Go back right round the edge to the **locked door** you passed. Inside, walk straight until you slide down a plank. Turn right and climb the fence until you stand on top of it.
 2. Turn round and Hookshot the **Keese**, then Hookshot the spot where they were to reach that walkway. Jump down to the platform with a block on it and push the block forward onto the jet of fire: it rises. Ride it up and go through the **locked door** at the top.
@@ -68,18 +68,17 @@ Done when: you've opened three cells and still hold two small keys.
 Done when: you're in the room with rolling boulders.
 :::
 
-:::step{#06-nq-fire-temple-boulder-keys kind=collect priority=required est=10m at="Boulder room and the bridges"}
+:::step{#06-nq-fire-temple-boulder-keys kind=collect priority=required est=8m at="Boulder room and the bridges"}
 ### Free the boulder-room Gorons
 1. Boulders roll along set paths here: watch them and cross behind them. Go right round the wall and through the door in the niche on the right: free the Goron and take the **small key**.
 2. Back out, make your way to the **opposite side** of the room. In the niche on the left, step on the switch and take the **small key**.
 3. Facing away from that cell, a **locked door** is on the left wall. Go through.
-4. Falling off the bridges in this room drops you back into the big lava room. Shoot the **eye switch** with an arrow and take the **Dungeon Map** from behind the door it opens (optional, it's on the way).
-5. Back in the bridges room, go right through the **locked door**.
+4. Falling off the bridges in this room drops you back into the big lava room. Ignore the eye switch here (it only opens the way to the Map) and go right through the **locked door**.
 
 Done when: you've gone through the bridges room's right-hand locked door.
 :::
 
-:::step{#06-nq-fire-temple-upper-keys kind=collect priority=required est=12m at="Fire-wall room and the upper boulder room"}
+:::step{#06-nq-fire-temple-upper-keys kind=collect priority=required est=10m at="Fire-wall room and the upper boulder room"}
 ### Outrun the wall of fire and free two more Gorons
 1. Jump onto the fence above the lava: a **wall of fire** chases you. Keep moving. At the gap in the fence, keep **left** to avoid the fireball that leaps out of the lava. At the far end, jump to the ledges on the right and go through the door.
 2. You're on the **upper level** of the boulder room. Don't fall: the way back up is long. Go to the big platform straight ahead and bomb the **cracked floor**. Climb down the fence, step on the switch, take the **small key** and climb back up. Ignore the door down there.
@@ -89,13 +88,13 @@ Done when: you've gone through the bridges room's right-hand locked door.
 Done when: you've freed seven Gorons in all and are back above the fire-wall room.
 :::
 
-::::step{#06-nq-fire-temple-flame-maze kind=story priority=required est=12m at="Flame maze to the Flare Dancer"}
+::::step{#06-nq-fire-temple-flame-maze kind=story priority=required est=10m at="Flame maze to the Flare Dancer"}
 ### Cross the flame maze and beat the Flare Dancer
 1. Jump down onto the fence and go to the **locked door** ahead on the right. Go through and straight along the hallway.
-2. In this big room, walls of fire spring up between certain posts as you get close. Move slowly. The door on the right wall holds the **Compass** (optional).
-3. Go back over the fence in the floor and through the **locked door** in the right-hand wall. Cross the small room and leave by its far side.
+2. In this big room, walls of fire spring up between certain posts as you get close. Move slowly. Skip the door in the wall to the right: it only holds the Compass.
+3. Head back the way you came, over the fence in the floor, and go through the **locked door** in the wall on the right. Cross the small room and leave by its far side.
 4. You're back in the flame-maze room. A floor **switch** to your left drops the wall of fire for a short time. Work out a safe path from the switch to the fire wall, step on the switch and run through.
-5. The door ahead is fake: bomb it to find the real one. Go through: the **Flare Dancer** attacks.
+5. The door ahead is fake: bomb it to find the real one. Save (**Start** → **Save**), then go through: the **Flare Dancer** attacks.
 
 :::threats
 - A dancer of living flame whirls round the room; touching it burns.
@@ -108,10 +107,12 @@ Done when: you've freed seven Gorons in all and are back above the fire-wall roo
 3. When it dives back into the fire, wait for it to come out and repeat until it's beaten.
 :::
 
+If it goes wrong, hold **L5** (Azahar's Restart) and load that save. It puts you at the temple entrance, so you walk back through the flame maze.
+
 Done when: the Flare Dancer is beaten.
 ::::
 
-:::step{#06-nq-fire-temple-hammer kind=collect priority=required est=8m learn="hb:05-items#child-only-and-adult-only-items" at="Up to the Megaton Hammer"}
+:::step{#06-nq-fire-temple-hammer kind=collect priority=required est=6m learn="hb:05-items#child-only-and-adult-only-items" at="Up to the Megaton Hammer"}
 ### Take the Megaton Hammer
 1. Ride the platform up to the next floor and go through the door.
 2. Go round to the fence, climb it and drop a **bomb** onto the crystal switch below. Climb up where the flames were and go on.
@@ -121,7 +122,7 @@ Done when: the Flare Dancer is beaten.
 Done when: you hold the Megaton Hammer.
 :::
 
-:::step{#06-nq-fire-temple-last-key kind=collect priority=required est=10m at="Hammer drops to the last Goron"}
+:::step{#06-nq-fire-temple-last-key kind=collect priority=required est=8m at="Hammer drops to the last Goron"}
 ### Hammer down to the eighth Goron
 1. Turn round, go left and down to the lower area. **Hammer the face block** in the floor near where you came in: it drops and opens a hole. Go down.
 2. Knock the **totem** aside with the hammer and go through the door behind it.
@@ -133,7 +134,7 @@ Done when: you hold the Megaton Hammer.
 Done when: you hold the eighth Goron's key and are in the first room.
 :::
 
-::::step{#06-nq-fire-temple-big-key kind=collect priority=required est=10m at="Totem door, second Flare Dancer and the Big Key"}
+::::step{#06-nq-fire-temple-big-key kind=collect priority=required est=8m at="Totem door, second Flare Dancer and the Big Key"}
 ### Beat the second Flare Dancer and take the Big Key
 1. On the lower part of the first room, hammer the **totem** aside and go through the **locked door** behind it.
 2. Kill everything in the next room and go through.
@@ -179,6 +180,8 @@ Done when: you've saved at the boss door with full hearts.
 4. When it flies straight up, watch the floor and step away from every shadow.
 5. Repeat until it's beaten.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Reach the boss door and save](step:06-nq-fire-temple-boss-save).
 
 Take the **Heart Container** and step into the blue light. You receive the **Fire Medallion**.
 

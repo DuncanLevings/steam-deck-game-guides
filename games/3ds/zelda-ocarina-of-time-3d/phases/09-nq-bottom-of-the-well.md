@@ -1,14 +1,28 @@
 ---
 id: 09-nq-bottom-of-the-well
-title: "Normal quest: Nocturne of Shadow and the Bottom of the Well"
+title: "Normal quest: Fire Arrows, Nocturne of Shadow and the Bottom of the Well"
 spoilerTitle: "Under Kakariko"
-summary: "The Nocturne of Shadow in Kakariko, then the Bottom of the Well as a child for the Lens of Truth."
+summary: "Fire Arrows at the Lake Hylia sunrise, the Nocturne of Shadow in Kakariko, then the Bottom of the Well as a child for the Lens of Truth."
 est: 45m
 ---
 
-Learn the Nocturne of Shadow in Kakariko as an adult, then go back to being a child and drain the village well. Only the Lens of Truth matters down there: skip everything else.
+Shoot the sunrise for the Fire Arrows the moment the Water Temple ends, learn the Nocturne of Shadow in Kakariko, then go back to being a child and drain the village well. Only the Lens of Truth matters down there.
 
-::area[Kakariko Village, adult]{ends="you go back to the Temple of Time"}
+::area[Lake Hylia at sunrise]{ends="you leave Lake Hylia"}
+
+:::step{#09-nq-bottom-of-the-well-fire-arrows kind=collect priority=required est=4m learn="hb:05-items#arrows-and-magic-arrows" at="Right after the cutscene"}
+### Shoot the rising sun for the Fire Arrows
+Ganon's Castle needs the **Fire Arrows** later. They're free here, but only at sunrise.
+
+1. After the cutscene the lake is full and the sun is about to rise. Run at once to the small stone platform at the **east** end of the island you're standing on.
+2. Aim the **Bow** at the sun low on the horizon and shoot. An arrow falls from the sky onto a platform out in the lake.
+3. Swim out and take it: the **Fire Arrows**. Put them on a button; they use a little magic per shot.
+4. Missed the sunrise: wait at the lake for the next one (time keeps passing here) and shoot again while the sun is low.
+
+Done when: you have the Fire Arrows.
+:::
+
+::area[Kakariko and the Temple of Time, adult]{ends="you become a child"}
 
 :::step{#09-nq-bottom-of-the-well-nocturne kind=story priority=required est=4m learn="hb:07-songs-and-the-ocarina#warp-songs" at="On arrival"}
 ### Walk into Kakariko for the Nocturne of Shadow
@@ -57,8 +71,9 @@ Done when: the water in the main room is gone.
 ### Defeat the mini-boss, :spoiler[Dead Hand]
 **Prep:** full hearts and the **Kokiri Sword** on B. Nothing in the room refills hearts.
 
-1. Go back to the pool by the room's entrance, now empty. Drop in or climb down the vines. The chest holds **bombs**.
-2. Crawl through the hole in the wall behind the chest. Kill the Skulltula at the far end, climb up and go through the door.
+1. Press **Start** → **Save**: a save in here reloads at the well's entrance.
+2. Go back to the pool by the room's entrance, now empty. Drop in or climb down the vines. The chest holds **bombs**.
+3. Crawl through the hole in the wall behind the chest. Kill the Skulltula at the far end, climb up and go through the door.
 
 :::threats
 - Pale hands stick out of the floor. A hand grabs Link and holds him while the boss rises from the ground and comes for him.
@@ -71,8 +86,9 @@ Done when: the water in the main room is gone.
 2. Wiggle the Circle Pad and press buttons fast to break free before it reaches you.
 3. Slash it in the face until it turns away, then back off at once to clear the shockwave as it sinks.
 4. Let another hand grab you and repeat. It's done when it slumps on the floor and twitches.
-5. If you're down to two hearts, reset and reload (see [Resetting safely](hb:02-basics#resetting-safely)); you start at the well's entrance.
 :::
+
+If you're down to two hearts, hold **L5** (Azahar's Restart) and load the save you just made (see [Resetting safely](hb:02-basics#resetting-safely)); you start at the well's entrance.
 
 Done when: Dead Hand fades away and a chest appears.
 ::::
@@ -80,8 +96,7 @@ Done when: Dead Hand fades away and a chest appears.
 :::step{#09-nq-bottom-of-the-well-lens kind=collect priority=required est=4m learn="hb:11-magic-and-great-fairies#the-magic-meter,hb:05-items#item-buttons-and-the-touch-slots" at="Dead Hand's room"}
 ### Take the Lens of Truth and climb out
 1. Open the chest: the **Lens of Truth**. Put it on a button. While it's on, it shows fake walls, hidden holes and invisible enemies, and drains magic steadily, so switch it off when you're done looking.
-2. Optional: an invisible chest sits behind the Lens chest with a **200-rupee** gold rupee. Use the Lens to see it; skip it if your wallet is full.
-3. Go back through the crawl hole and the main room, out through the fake wall and up the ladder and the well.
+2. Go back through the crawl hole and the main room, out through the fake wall and up the ladder and the well.
 
 Done when: you have the Lens of Truth and you're back in Kakariko.
 :::

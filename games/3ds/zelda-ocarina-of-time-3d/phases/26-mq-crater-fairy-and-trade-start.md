@@ -8,7 +8,7 @@ est: 72m
 
 With the Hammer in hand, double your magic, plant and ride the crater bean, and sweep Death Mountain and Kakariko. Then start the adult trade that ends in Biggoron's Sword, as far as the Odd Potion.
 
-::area[Death Mountain Crater]{ends="you leave the crater"}
+::area[Death Mountain Crater]{ends="you warp to the Temple of Time"}
 
 :::step{#26-mq-crater-fairy-and-trade-start-double-magic kind=unlock priority=required est=5m collects="fairy-double-magic" learn="hb:11-magic-and-great-fairies#great-fairy-fountains,hb:11-magic-and-great-fairies#the-magic-meter" at="On arrival"}
 ### Hammer open the crater fairy for double magic
@@ -19,7 +19,7 @@ With the Hammer in hand, double your magic, plant and ride the crater bean, and 
 Done when: your magic meter is twice as long.
 :::
 
-::area[The crater as a child]{ends="you're back in the Temple of Time as an adult"}
+::area[The crater bean]{ends="you leave the crater by its top exit"}
 
 :::step{#26-mq-crater-fairy-and-trade-start-crater-bean-child kind=collect priority=recommended est=8m collects="gs-dmc-bean-patch" learn="hb:08-time-travel-and-day-night#growing-up-and-going-back,hb:10-gold-skulltulas#soft-soil-and-bugs,hb:12-beans-and-bottles#buying-and-planting-beans" at="A short trip back in time"}
 ### Plant the crater bean as a child
@@ -39,7 +39,7 @@ Done when: the crater bean is planted and you have its token.
 ### Ride the crater bean to the rock stack's Piece of Heart
 1. Put the Goron Tunic on and play the **Bolero of Fire**.
 2. Step onto the grown bean plant by the warp pad. Ride it until it passes over the first smoking rock stack, then jump off onto the stack.
-3. The **Piece of Heart** sits on top. Take it, then warp or climb out.
+3. The **Piece of Heart** sits on top. Take it, then head for the crater's top exit to Death Mountain Trail.
 
 Done when: you have the crater rock-stack Piece of Heart.
 :::
@@ -48,7 +48,7 @@ Done when: you have the crater rock-stack Piece of Heart.
 
 :::step{#26-mq-crater-fairy-and-trade-start-trail-tokens kind=collect priority=recommended est=8m collects="gs-dmt-falling-rocks,gs-dmt-above-dodongo" learn="hb:10-gold-skulltulas#night-only-tokens" at="Walking down the trail, at night"}
 ### Hammer the trail's two night tokens
-Play the **Sun's Song** first if it's day. The falling rocks stopped when the Fire Temple was cleared.
+Play the **Sun's Song** first if it's day.
 
 1. Leave the crater by the top exit onto **Death Mountain Trail** and walk down to the stretch where rocks used to rain down.
 2. Near the top of that stretch, a boulder sits against the wall on the **left** side of the path as you go down. Smash it with the Hammer: a **Gold Skulltula**. Take the token.
@@ -71,7 +71,7 @@ Done when: you have the Piece of Heart above Dodongo's Cavern.
 
 :::step{#26-mq-crater-fairy-and-trade-start-skulltula-50 kind=collect priority=recommended est=2m collects="hp-skulltula-50" learn="hb:10-gold-skulltulas#skulltula-house-rewards,hb:04-health-and-master-quest-damage#hearts-pieces-of-heart-and-containers" at="House of Skulltula, on arrival"}
 ### Claim the 40- and 50-token rewards
-You passed 50 tokens in the Forest Temple phase.
+If you've taken every token so far, you passed 50 in the Forest Temple.
 
 1. Go into the **House of Skulltula**, the house near the village entrance, and talk to each person who is human again.
 2. The 40-token reward is ten **Bombchus**; the 50-token reward is a **Piece of Heart**.
@@ -82,7 +82,7 @@ Done when: you have the 50-token Piece of Heart.
 
 :::step{#26-mq-crater-fairy-and-trade-start-gallery kind=grind priority=recommended est=8m grants="Quiver upgrade to 40 arrows" ifSkipped="You carry 30 arrows until horseback archery; buy arrows more often" collects="upg-quiver-40" learn="hb:09-rupees-shops-and-minigames#minigames-and-their-prizes,hb:06-equipment-and-upgrades#capacity-upgrades" at="By day"}
 ### Win the adult shooting gallery for a bigger quiver
-1. The gallery is the building that was under construction when you were a child, in front of the windmill. Go in and pay **20** rupees.
+1. Play the **Sun's Song** if it's night: the gallery is open by day. It's the building that was under construction when you were a child, in front of the windmill. Go in and pay **20** rupees.
 2. Shoot every rupee target as it appears. The targets are in the same places as the child gallery but in random order.
 3. A perfect score wins a bigger **quiver** (40 arrows). A near-perfect run earns a free retry.
 

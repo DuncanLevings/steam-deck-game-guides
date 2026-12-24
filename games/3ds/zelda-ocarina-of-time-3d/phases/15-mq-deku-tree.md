@@ -102,8 +102,10 @@ Done when: the file is saved at the boss door.
 2. When it glows red, shoot it with the **Slingshot** (or throw a **Deku Nut** when she's on the floor). She falls stunned.
 3. Run in and swing a **Deku Stick** (or jump-attack with the sword: target with **L** and press **A**) until she recovers. Back off.
 4. Kill larvae as soon as they hatch; one slash each.
-5. Three or four stuns finish her. If you're down to one heart, Restart and load the save at the door.
+5. Three or four stuns finish her.
 :::
+
+If you're down to one heart, use Azahar's **Restart** and load the save from the previous step.
 
 Pick up the **Heart Container** (4 hearts), then step into the blue light. Outside, the Great Deku Tree gives you **Kokiri's Emerald**.
 

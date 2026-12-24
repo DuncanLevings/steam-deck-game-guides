@@ -12,9 +12,9 @@ Clear the Gerudo Training Ground for the Ice Arrows. This guide takes the torch-
 ### Ride to the Gerudo Fortress and pay to get in
 You need: **Gerudo's Membership Card**, the **Fairy Bow** with **Fire Arrows** and 30+ arrows, a full magic meter, **Longshot**, **Megaton Hammer**, **Silver Gauntlets**, **Hover Boots**, **Iron Boots**, **Zora Tunic**, **Lens of Truth**, **Din's Fire**, the **Song of Time**, some bombs, and at least **one empty bottle** for Blue Fire. Fill the other bottles with fairies: plan as if enemies drop no hearts.
 
-1. As adult, call **Epona** in Hyrule Field and ride into **Gerudo Valley**, over the bridge and up into the **Gerudo Fortress**.
+1. You're a child in the Temple of Time: pull the **Master Sword** from its pedestal to become an adult. Walk out through Castle Town into Hyrule Field, call **Epona** and ride into **Gerudo Valley**, over the mended bridge and up into the **Gerudo Fortress**.
 2. On the fortress's ground level, find the barred gate with a **Gerudo in white** standing in front of it. It's the small gate into the fortress itself, not the big wooden gate to the desert at the top of the ramp.
-3. Save first (**Start** → **Save**). A save made inside reloads you at the training ground's entrance hall, so you can save again inside.
+3. Save first (**Start** → **Save**). A save made inside reloads you at the training ground's entrance hall, so save again once you're in. If a fight goes wrong and your fairies are gone, use Azahar's **Restart** and load that entrance-hall save.
 4. Talk to the guard and pay **10 rupees**. Every new entry costs another 10, so do it all in one visit.
 
 :::variant{when="!mod:ocarina-reframed"}
@@ -24,7 +24,7 @@ Put the **Hover Boots** and **Iron Boots** on the touch-screen slots **I** and *
 Put the **Hover Boots** and **Iron Boots** on **D-pad Left** and **D-pad Down** from the Items page; keep the **Bow**, **Longshot** and **Hammer** on X and Y as you need them.
 :::
 
-Done when: you're inside the training ground's entrance hall with a saved file.
+Done when: you're inside the training ground's entrance hall and have saved there.
 ::::
 
 ::area[Gerudo Training Ground]{ends="you leave with the Ice Arrows"}
@@ -49,6 +49,8 @@ The hall has three doors beyond the exit: left, middle (the treasure maze, locke
 3. Bombs or Bombchus thrown in between soften it up if it's slow going.
 4. If it lands a hit and you're low, drink a fairy rather than risk a second.
 :::
+
+Out of fairies and losing? Azahar's **Restart**, then load your entrance-hall save.
 
 When it falls, a chest appears with a **blue rupee** and the far door opens.
 

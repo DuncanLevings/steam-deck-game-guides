@@ -42,10 +42,9 @@ Done when: you're inside Dodongo's Cavern.
 :::step{#03-nq-dodongos-cavern-lower kind=story priority=required est=10m learn="hb:14-dungeons#keys-and-boss-keys" at="Entrance to the Lizalfos room"}
 ### Cross the lower floor and beat the first Lizalfos pair
 1. Pick up a bomb flower from beside the walls and throw it at the **cracked brown wall** straight ahead. Go through.
-2. **Optional map:** in the big room with the giant skull, ride the nearby rising platform, step across to the platform on the left from the **Beamos** (the laser statue) platform and bomb the cracked wall there for the **Dungeon Map**.
-3. Use the rising platforms to reach the far side. Carry a bomb flower past the Beamos and blow up the cracked wall there. Go through.
-4. **Baby Dodongos** burrow out of the floor; once hit, they flash and explode, so back off. On the right of this room, push or pull the nearest **Armos statue** onto the **blue switch**: the door opens. Go through, kill the Keese and continue.
-5. Two **Lizalfos** attack. Swing once when one comes close; if it jumps over you, step back and hit it as it lands. When both are down, go through the door that opens.
+2. In the big room with the giant skull, use the rising platforms to reach the far side. Carry a bomb flower past the **Beamos** (the laser statue) and blow up the cracked wall there. Go through.
+3. **Baby Dodongos** burrow out of the floor; once hit, they flash and explode, so back off. On the right of this room, push or pull the nearest **Armos statue** onto the **blue switch**: the door opens. Go through, kill the Keese and continue.
+4. Two **Lizalfos** attack. Swing once when one comes close; if it jumps over you, step back and hit it as it lands. When both are down, go through the door that opens.
 
 Done when: both Lizalfos are beaten and you've gone through their door.
 :::
@@ -111,6 +110,8 @@ Done when: you've saved with full hearts.
 3. When he gets up to roll, step onto the small slope into the lava in the middle; he rolls past. Corners and the lava's edge are safe from the roll.
 4. Follow him. When he stops and turns to breathe in, repeat. Out of bombs? Pick up the bomb flowers in the corners.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Save before the boss](step:03-nq-dodongos-cavern-boss-save).
 
 Take the **Heart Container** and step into the blue light. **Darunia** gives you the **Goron's Ruby**.
 

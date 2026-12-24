@@ -2,11 +2,11 @@
 id: 08-nq-water-temple
 title: "Normal quest: the Water Temple"
 spoilerTitle: "The lake"
-summary: "The Water Temple for the Longshot, then the Fire Arrows at sunrise."
-est: 105m
+summary: "The Water Temple for the Longshot and the Water Medallion."
+est: 95m
 ---
 
-The Water Temple for the Longshot and the Water Medallion, then the Fire Arrows at sunrise. The temple has three water levels, set by playing Zelda's Lullaby at three marks; if you're stuck, the answer is almost always a different level.
+The Water Temple for the Longshot and the Water Medallion. The temple has three water levels, set by playing Zelda's Lullaby at three marks; if you're stuck, the answer is almost always a different level.
 
 ::area[Lake Hylia]{ends="you enter the Water Temple"}
 
@@ -18,6 +18,7 @@ Bring **bombs**, a good stock of **arrows** and a full magic meter. The temple h
 2. Put on the **Zora Tunic** (Gear screen) and keep it on for the whole temple.
 3. Walk into the small patch of deep water in the middle of the lake. Put on the **Iron Boots** and sink.
 4. At the bottom, aim the **Hookshot** at the switch above the gate and hit it. The gate opens: walk in.
+5. Once inside, press **Start** → **Save**. A save anywhere in this temple reloads at its entrance, so this is your retry point.
 
 Done when: you're inside the Water Temple.
 :::
@@ -36,12 +37,12 @@ Doing this now saves a long backtrack for a key later.
 Done when: the block in the right-hand tunnel is pulled out as far as it goes.
 :::
 
-:::step{#08-nq-water-temple-drain kind=story priority=required est=6m at="Ruto's shaft"}
+:::step{#08-nq-water-temple-drain kind=story priority=required est=5m at="Ruto's shaft"}
 ### Follow Ruto up and drain the temple
 1. In the central room, put the boots on and sink to the very bottom. Walk through the passage between two **unlit torches**.
 2. **Ruto** is at the end. After she talks, she swims up: take the boots off and float after her. If you bump the ceiling, move under the hole in it.
 3. Climb out at the top. On the wall here is a **Triforce mark**. Stand by it and play **Zelda's Lullaby**: the whole temple drains to its **lowest** level.
-4. Optional: the door here leads to the **Map** (kill the spiked **Spikes** enemies with the Hookshot while their spikes are in). You don't need it.
+4. Skip the door here: it only leads to the Map.
 5. Drop down the hole in the floor. A fall here doesn't hurt.
 
 Done when: the water is gone and you're back at the bottom of Ruto's shaft.
@@ -49,7 +50,7 @@ Done when: the water is gone and you're back at the bottom of Ruto's shaft.
 
 ::area[Water Temple: lowest water]{ends="you raise the water to the middle level"}
 
-:::step{#08-nq-water-temple-low-keys kind=collect priority=required est=12m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Bottom floor"}
+:::step{#08-nq-water-temple-low-keys kind=collect priority=required est=10m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Bottom floor"}
 ### Take the first two small keys
 1. **Key 1:** at the bottom of Ruto's shaft, two torches flank a door and a lit one stands between them. Shoot an arrow **through the lit torch's flame** at each unlit torch (or use **Din's Fire**). The door opens.
    - Inside are three **Shell Blades**. Lock on, wait for one to open and face you, then Hookshot the pink flesh inside. All three dead: a chest with a **small key** appears.
@@ -74,7 +75,7 @@ Done when: the water is at the middle level.
 
 ::area[Water Temple: middle water]{ends="you raise the water to the top"}
 
-:::step{#08-nq-water-temple-middle-keys kind=collect priority=required est=10m at="Tower and Ruto's shaft"}
+:::step{#08-nq-water-temple-middle-keys kind=collect priority=required est=8m at="Tower and Ruto's shaft"}
 ### Take keys three and four
 1. **Key 3:** inside the tower a block now floats on the water. Spikes line the floor on either side below, so be exact: swim between the floating block and the ledge with the door, put the boots on and drop straight into the hole under the block.
 2. Stay near the entrance and Hookshot the **crystal switch**. Shell Blades and Spikes drop in: kill them all and another ceiling gate opens. Stand under it, boots off, float up and open the chest: **small key**.
@@ -131,8 +132,9 @@ Done when: you're through the door past the Like Like.
 2. If he won't attack at first, backflip or sidestep to start him moving.
 3. When he vanishes after a hit, don't turn straight away: wait for him to appear, then turn and hit again.
 4. Sword fallback: block his swing with the shield, then jump-attack right after; or crouch behind the shield and stab low.
-5. If you're down to two hearts, step back and use a fairy, or reset (see [Resetting safely](hb:02-basics#resetting-safely)) and reload: you start at the temple entrance.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load your last save from this temple (see [Resetting safely](hb:02-basics#resetting-safely)): you start at the temple entrance.
 
 Done when: Dark Link is gone and the room has turned back into a normal chamber.
 ::::
@@ -172,7 +174,7 @@ The last key sits behind the block you pulled at the start. Its door opens only 
 Done when: you've collected all six small keys.
 :::
 
-::::step{#08-nq-water-temple-boss-key kind=collect priority=required est=12m at="North passage"}
+::::step{#08-nq-water-temple-boss-key kind=collect priority=required est=10m at="North passage"}
 ### Cross the whirlpool rooms to the Boss Key
 1. Boots on, walk into the passage in the **north** wall of the central room; you drop a short way. At the end, boots off, climb out and Longshot over the spikes. Open the **locked door** (key 5 used).
 2. **Whirlpool room:** kill the Tektites first if you can (Longshot the four near ones to stun them, then slash; arrows for the far two). Swim across, staying clear of the whirlpools and the boulders rolling through the water. Go through the door on the far side.
@@ -192,7 +194,7 @@ Done when: you hold the Boss Key.
 
 ::area[Water Temple: boss]{ends="you take the blue warp"}
 
-:::step{#08-nq-water-temple-to-boss kind=story priority=required est=6m learn="hb:02-basics#saving-and-where-you-reload" at="Back to the central room"}
+:::step{#08-nq-water-temple-to-boss kind=story priority=required est=5m learn="hb:02-basics#saving-and-where-you-reload" at="Back to the central room"}
 ### Raise the water and climb to the boss door
 1. Drop back into the water, boots on, kill the Shell Blade and walk to the end. Take the boots off: the current pushes you into the whirlpool room. Take the door on your **right**, near the ledge you came from. Longshot across the gap, boots on, and walk back to the central room.
 2. Float up and go through the **west door**. Ride the spout up again and play **Zelda's Lullaby** at the mark: the water is at the **top** again.
@@ -223,19 +225,7 @@ Done when: you're through the boss door.
 5. If a tentacle grabs you, you're thrown; get back to a corner before doing anything else.
 :::
 
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Raise the water and climb to the boss door](step:08-nq-water-temple-to-boss).
+
 Done when: Morpha is gone. Take the **Heart Container**, then step into the blue light.
 ::::
-
-::area[Lake Hylia at sunrise]{ends="you leave Lake Hylia"}
-
-:::step{#08-nq-water-temple-fire-arrows kind=collect priority=required est=4m learn="hb:05-items#arrows-and-magic-arrows" at="Right after the cutscene"}
-### Shoot the rising sun for the Fire Arrows
-Ganon's Castle needs the **Fire Arrows** later. They're free here, but only at sunrise.
-
-1. After the cutscene the lake is full and the sun is about to rise. Run at once to the small stone platform at the **east** end of the island you're standing on.
-2. Aim the **Bow** at the sun low on the horizon and shoot. An arrow falls from the sky onto a platform out in the lake.
-3. Swim out and take it: the **Fire Arrows**. Put them on a button; they use a little magic per shot.
-4. Missed the sunrise: wait for the next one at the lake (or play the **Sun's Song** twice if you have it) and shoot again while the sun is low.
-
-Done when: you have the Fire Arrows.
-:::

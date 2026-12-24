@@ -58,7 +58,7 @@ Done when: the Deku Shield is equipped and Mido has let you through.
 
 :::step{#01-nq-kokiri-and-deku-tree-meet-tree kind=story priority=required est=3m learn="hb:03-combat-and-enemies#targeting-and-the-shield" at="Path to the Deku Tree"}
 ### Reach the Deku Tree
-1. On the path, **Deku Babas** rise from the ground. Target each with **L** and slash it. They drop **Deku Sticks**: collect them until you hold 10 (they grow back if you need more).
+1. On the path, **Deku Babas** rise from the ground. Target each with **L** and slash it. They drop **Deku Sticks** and sometimes **Deku Nuts**: collect them until you hold 10 sticks and a few nuts (they grow back if you need more). Keep the nuts: Jabu-Jabu's Belly in phase 4 needs about five, and the **Kokiri Shop** sells them too.
 2. Walk up to the Deku Tree. Answer **Yes** when it asks for your courage, then walk into its open mouth.
 
 Done when: you're inside the Deku Tree with 10 Deku Sticks.
@@ -84,21 +84,19 @@ To put an item on a button: press **Select** for the Items page, highlight the i
 Done when: the slingshot is on Y and you're back in the big central room on the second floor.
 ::::
 
-:::step{#01-nq-kokiri-and-deku-tree-upper-floors kind=story priority=required est=7m at="Third floor and the compass room"}
+:::step{#01-nq-kokiri-and-deku-tree-upper-floors kind=story priority=required est=5m at="Third floor"}
 ### Climb to the top and drop through the web
 1. From the door, shoot the three **Skulltulas** on the vine wall above the map ledge with the slingshot (hold **Y** to aim with the Circle Pad, release to shoot).
-2. Climb those vines. Near the top, climb sideways to the **right** until you're above the ledge, let go, then follow the ledge round to a door.
-3. Inside, step on the switch: three platforms rise for a short time. Jump across to the far wall's big chest: the **Compass**.
-4. Climb back up to the door you came in by. Hold a **Deku Stick** in the lit torch until its tip burns, carry it to the unlit torch to light it, then press **A** to put the stick away before it burns down. The door opens.
-5. Back on the top ring of the central room, slash the **Skulltula** on the nearest ledge when it turns its soft belly to you.
-6. Run straight off that ledge and release the Circle Pad as soon as you leave the edge. Link falls through the big **web** on the ground floor into the water below. If you miss the web, climb back up and try again.
+2. Climb those vines. Near the top, climb sideways to the **right** until you're above the ledge, let go and step onto the top ring of the central room. Skip the door further round this ledge: the room behind it only holds the Compass.
+3. On the top ring, slash the **Skulltula** on the nearest ledge when it turns its soft belly to you.
+4. Run straight off that ledge and release the Circle Pad as soon as you leave the edge. Link falls through the big **web** on the ground floor into the water below. If you miss the web, climb back up and try again.
 
 Done when: you've splashed into the water under the web.
 :::
 
 :::step{#01-nq-kokiri-and-deku-tree-basement kind=story priority=required est=10m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Basement"}
 ### Cross the basement to the second web
-1. Climb out of the water and step on the switch on the ledge by the bars: a torch lights. Light a Deku Stick on it, jump down to the shallow water and burn the **web over the door** across the room. Go through.
+1. Climb out of the water and step on the switch on the ledge by the bars: a torch lights. Light a Deku Stick on it (put sticks on a button, take one out and hold its tip in the flame), jump down to the shallow water and burn the **web over the door** across the room. Go through.
 2. A **Deku Scrub** here: bounce its nut back and talk to it. It tells you the order **2, 3, 1**: remember it. Shoot the eye above the door with the slingshot and go through.
 3. A spiked log blocks the way over the water. Walk left down the slope into the water, find the **switch on the bottom**, face back towards the slope, line your shadow up over the switch and dive with **A**. The water drains for a while. Get out, ride the moving platform across and jump off at the far side.
 4. Slash the **Skulltula** in front of you. Push the big block along its groove until it stops, climb it and go through the door above.
@@ -159,6 +157,8 @@ The first-person view is on **D-pad Up**.
 4. She climbs back to the ceiling. Keep her targeted; when the eye turns red up there, shoot it to knock her down, then slash again.
 5. Two or three stun-and-slash rounds finish her. Kill any larvae with one slash each. The bushes round the edge often hold hearts.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Save before the boss](step:01-nq-kokiri-and-deku-tree-boss-save).
 
 Take the **Heart Container**, then step into the blue light. The Deku Tree tells his story: answer **Yes** to hear it. You receive the **Kokiri Emerald**.
 

@@ -51,7 +51,7 @@ Done when: you're through the last door at the top of the tower.
 
 ::::step{#43-mq-ganons-tower-and-ending-ganondorf kind=boss priority=required est=12m learn="hb:05-items#arrows-and-magic-arrows,hb:03-combat-and-enemies#sword-techniques" at="Top of the tower"}
 ### Defeat Ganondorf
-**Prep:** Light Arrows on a button, magic and arrows full, at least two fairies, Biggoron's Sword on B. A cutscene plays first; Navi can't help in this fight.
+**Prep:** Light Arrows on a button, magic and arrows full, at least two fairies, Biggoron's Sword on B. A cutscene plays first; Navi can't help in this fight. If you lose with no fairy left, use Azahar's **Restart** and load the save from [the last save step](step:43-mq-ganons-tower-and-ending-save): you start at the tower entrance.
 
 :::threats
 - He hovers over the middle and throws balls of energy. Returned balls fly back and forth faster each time.
@@ -67,7 +67,6 @@ Done when: you're through the last door at the top of the tower.
 4. Jump across and slash him; Biggoron's Sword hits hardest. Get back to the edge before he rises.
 5. When he gathers the multi-orb burst, shoot him with a Light Arrow during the charge: it knocks him down. If you can't, run along the edge.
 6. Low on magic, arrows or hearts? Drop to the floor below and break the jars, then climb back up. Save at least two fairies for the last battle.
-7. If you lose with no fairy left, reset (Restart) and load your save; you start at the tower entrance.
 :::
 
 Done when: Ganondorf falls and Zelda is freed.
@@ -90,7 +89,7 @@ Done when: the last battle begins.
 
 ::::step{#43-mq-ganons-tower-and-ending-ganon kind=boss priority=required est=12m collects="story-ganon-defeated" learn="hb:06-equipment-and-upgrades#swords,hb:18-checklist-and-missables#points-of-no-return" at="Among the ruins"}
 ### Defeat :spoiler[Ganon]
-**Prep:** keep **Biggoron's Sword** on B; it's what you fight with at first. Have the **Light Arrows** on a button and your fairies ready.
+**Prep:** keep **Biggoron's Sword** on B; it's what you fight with at first. Have the **Light Arrows** on a button and your fairies ready. If you lose, use Azahar's **Restart** and load the same pre-tower save: the tower, Ganondorf and the escape come again.
 
 :::threats
 - :spoiler[Ganon] is a huge beast with two great swords that slash anything in front of him.
@@ -106,7 +105,7 @@ Done when: the last battle begins.
 3. When he collapses, the fire dies down. Run to Zelda and take the **Master Sword**: it goes on B.
 4. **Second half:** he's a little faster. Same pattern: Light Arrow to the face or roll under, then slash the tail.
 5. When he collapses again, Zelda holds him still. Strike his face with the **Master Sword** for the final blow.
-6. If you're down to your last fairy, fall back on the Light Arrow stun every time. If you lose, reset and load your save: you start at the tower entrance.
+6. If you're down to your last fairy, fall back on the Light Arrow stun every time.
 :::
 
 After the final blow, let the ending play. Nothing after it is saved, and the Master Quest run is complete.

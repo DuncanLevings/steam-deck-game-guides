@@ -68,9 +68,9 @@ Every minigame with a checklist prize, with what it costs:
 
 | Minigame | Age | Cost | Prize |
 |---|---|---|---|
-| **Shooting Gallery**, Castle Town | child | 20 | Perfect round: Bullet Bag (40) |
+| **Shooting Gallery**, Castle Town | child | 20 | Perfect round: the next Bullet Bag (50 on the route, which wins the Lost Woods target first) |
 | **Shooting Gallery**, Kakariko | adult | 20 | Perfect round: Quiver (40) |
-| **Lost Woods hanging target** | child | free | Three centre hits with the Slingshot: Bullet Bag (50) |
+| **Lost Woods hanging target** | child | free | Three centre hits with the Slingshot: the next Bullet Bag (40 on the route) |
 | **Skull Kid memory game**, Lost Woods | child | free | Repeat his notes for three rounds: Piece of Heart |
 | **Deku Theater**, Lost Woods | child | free | Wear the Skull Mask: Deku Stick upgrade; the Mask of Truth: Deku Nut upgrade |
 | **Bombchu Bowling**, Castle Town | child | 30 a game | Piece of Heart and Bomb Bag (40), each once; the prize on offer is random and shown after you pay |

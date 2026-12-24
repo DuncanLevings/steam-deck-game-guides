@@ -12,7 +12,7 @@ Beat all eight bosses once in Boss Challenge from Link's bed: child bosses on 3 
 
 :::step{#40-mq-boss-challenge-setup kind=prep priority=required est=5m learn="hb:16-boss-challenge#opening-it,hb:16-boss-challenge#master-quest-rules,hb:02-basics#saving-and-where-you-reload" at="On arrival"}
 ### Go to Link's bed and learn the Boss Challenge rules
-**Rules on this file:** every boss deals double damage. Queen Gohma, King Dodongo and Barinade start you on **3 hearts**; the five adult bosses on **5 hearts**. You can't heal, except with a potion if one turns up in a pot or chest during the fight. Your own bottles, 20 hearts, Biggoron's Sword and Double Defense stay behind: each fight hands you the items Link had at that point in the story.
+**Rules on this file:** every boss deals double damage. Queen Gohma, King Dodongo and Barinade start you on **3 hearts**; the five adult bosses on **5 hearts**. You can't heal, except with a potion if one turns up in a pot or chest during the fight. Your own bottles, 20 hearts, Biggoron's Sword and Double Defense stay behind: each fight hands you the items Link had at that point in the story. With the Shadow and Spirit Temples both done, one win against each of the eight opens the Gauntlet.
 
 1. Go to **Link's house** in Kokiri Forest, at either age. From Hyrule Field, cross the wooden bridge into the forest; the house is the tree house with the ladder.
 2. Save first (**Start** → **Save**), so nothing from the cleanup phases can be lost to a crash.

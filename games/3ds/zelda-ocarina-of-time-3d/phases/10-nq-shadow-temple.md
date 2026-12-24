@@ -3,14 +3,14 @@ id: 10-nq-shadow-temple
 title: "Normal quest: the Shadow Temple"
 spoilerTitle: "The graveyard"
 summary: "Grow up again, open the Shadow Temple with Din's Fire and clear it for the Hover Boots."
-est: 100m
+est: 90m
 ---
 
 Grow up again, open the Shadow Temple with Din's Fire, then clear it with the Lens of Truth for the Hover Boots and the Shadow Medallion. Half the walls and floors in here are fake or invisible: when the way seems blocked, look through the Lens.
 
 ::area[Temple of Time and the graveyard]{ends="you enter the Shadow Temple"}
 
-:::step{#10-nq-shadow-temple-grow-up kind=story priority=required est=6m learn="hb:08-time-travel-and-day-night#growing-up-and-going-back" at="On arrival"}
+:::step{#10-nq-shadow-temple-grow-up kind=story priority=required est=4m learn="hb:08-time-travel-and-day-night#growing-up-and-going-back" at="On arrival"}
 ### Go back to the Temple of Time and grow up
 1. Get to the **Temple of Time**: play the **Prelude of Light**. (A child reloads at Link's house, so saving and restarting doesn't help here.)
 2. Draw the **Master Sword** from the pedestal. Link is an adult again.
@@ -42,9 +42,9 @@ Put the **Lens of Truth** on a button before you start: you'll use it in almost 
 Done when: the statue points at the true skull and the gate is open.
 :::
 
-::::step{#10-nq-shadow-temple-dead-hand kind=boss priority=required est=8m learn="hb:05-items#boots-as-items" at="Behind the fake walls"}
+::::step{#10-nq-shadow-temple-dead-hand kind=boss priority=required est=6m learn="hb:05-items#boots-as-items" at="Behind the fake walls"}
 ### Defeat the second :spoiler[Dead Hand] for the Hover Boots
-**Prep:** Lens of Truth ready, hearts full.
+**Prep:** Lens of Truth ready, hearts full. Press **Start** → **Save** first: a save in here reloads at the temple entrance.
 
 1. With the Lens on, find the fake wall in a corner of the statue room and go through.
 2. Turn right and go through the fake wall on your **right**, straight on through another, then right, then left; the Lens shows one more fake wall straight ahead. Go through it and through the door.
@@ -59,6 +59,8 @@ Done when: the statue points at the true skull and the gate is open.
 2. Back off from the shockwave and repeat. Hitting the hands also makes it rise.
 3. The Master Sword hits harder than the Kokiri Sword did, so this is shorter than the first time.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load that save.
 
 3. Open the chest that appears: the **Hover Boots**. They let Link run on air for a moment and walk over quicksand, but slide on normal ground. Put them on an item button as you did the Iron Boots.
 
@@ -76,7 +78,7 @@ Done when: you're through the gate.
 
 ::area[Shadow Temple: the long descent]{ends="you board the ship"}
 
-:::step{#10-nq-shadow-temple-key-1 kind=collect priority=required est=8m learn="hb:14-dungeons#keys-and-boss-keys" at="Beamos rooms"}
+:::step{#10-nq-shadow-temple-key-1 kind=collect priority=required est=6m learn="hb:14-dungeons#keys-and-boss-keys" at="Beamos rooms"}
 ### Collect the silver rupees for the first key
 The temple has **five small keys**; the route below picks up every one, so you never run short.
 
@@ -88,7 +90,7 @@ The temple has **five small keys**; the route below picks up every one, so you n
 Done when: you hold the first small key.
 :::
 
-:::step{#10-nq-shadow-temple-guillotines kind=story priority=required est=10m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Guillotine hall"}
+:::step{#10-nq-shadow-temple-guillotines kind=story priority=required est=8m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick" at="Guillotine hall"}
 ### Get past the guillotine hall
 1. Back in the Beamos room, throw a **bomb** at the Beamos. Bomb the wall to the right of where it stood: a **locked door** appears. Open it.
 2. **Skulltulas** hide in the ceiling here: their shadows show where. Go slowly, kill each as it drops.
@@ -100,7 +102,7 @@ Done when: you hold the first small key.
 Done when: the Stalfos on the far platform is dead.
 :::
 
-:::step{#10-nq-shadow-temple-key-2 kind=collect priority=required est=10m at="Falling spikes room"}
+:::step{#10-nq-shadow-temple-key-2 kind=collect priority=required est=8m at="Falling spikes room"}
 ### Block the falling spikes for the second key
 1. To your right, a platform rises and falls. Put on the **Hover Boots**, wait until it's at its lowest, and run onto it; take the boots off. When it rises near the top, run off it towards the guillotines onto the ledge.
 2. Go **left**, to a **Beamos** and two blade traps. Bomb the Beamos, then collect every **silver rupee** (one was under the Beamos). The gate opens: follow the passage.
@@ -110,7 +112,7 @@ Done when: the Stalfos on the far platform is dead.
 Done when: you hold the second small key.
 :::
 
-:::step{#10-nq-shadow-temple-key-3 kind=collect priority=required est=10m at="Invisible spikes and the giant skull"}
+:::step{#10-nq-shadow-temple-key-3 kind=collect priority=required est=8m at="Invisible spikes and the giant skull"}
 ### Take the third key from the giant skull
 1. Go back to the big guillotine room. With the Lens, find the invisible moving platform past the nearest guillotine. Jump onto it, then to the door.
 2. This room has **ReDeads** (they freeze you with a scream, then grab you) and **invisible floor spikes**: keep the Lens on, or walk on the Hover Boots. Kill the ReDeads from behind, or stun them with the Longshot first.
@@ -121,7 +123,7 @@ Done when: you hold the second small key.
 Done when: you hold the third small key and the Keese are dead.
 :::
 
-:::step{#10-nq-shadow-temple-key-4 kind=collect priority=required est=10m at="Fan hall"}
+:::step{#10-nq-shadow-temple-key-4 kind=collect priority=required est=8m at="Fan hall"}
 ### Get through the fan hall for the fourth key
 1. Go back into the invisible-spikes room. With the Lens, find the invisible target above the **locked door**, Longshot to it and open the door.
 2. Fans in the walls blow Link off the path: put on the **Iron Boots** and walk through. Kill the Skulltula that drops. At the gap, Longshot the wooden beam in the ceiling.
@@ -133,7 +135,7 @@ Done when: you hold the third small key and the Keese are dead.
 Done when: you're through the locked door into the ship room.
 :::
 
-:::step{#10-nq-shadow-temple-ship kind=story priority=required est=8m at="Ship room"}
+:::step{#10-nq-shadow-temple-ship kind=story priority=required est=6m at="Ship room"}
 ### Sail the ghost ship across the chasm
 1. A ghostly ship is moored by a ladder. Longshot up the **ladder** (aim at its upper rungs) and climb to the ship's deck.
    - If that won't catch, pull the block on the left onto the marked tile under the ladder and climb from it. Don't climb the second set of chains on the wall: they lead back to an earlier room, and the block may reset.
@@ -146,7 +148,7 @@ Done when: you're off the ship and through the door.
 
 ::area[Shadow Temple: the last rooms]{ends="you take the blue warp after the boss"}
 
-:::step{#10-nq-shadow-temple-boss-key kind=collect priority=required est=12m at="Invisible maze"}
+:::step{#10-nq-shadow-temple-boss-key kind=collect priority=required est=10m at="Invisible maze"}
 ### Take the Boss Key and the last small key
 This room is a maze of **invisible walls** with **Floormasters** (hands that split into three small ones). Keep the Lens on.
 
@@ -185,8 +187,9 @@ Done when: you've dropped into the boss room.
 3. With both stunned, turn on the Lens: a single **eye** charges at you. Shoot it with an arrow.
 4. Run in and slash the eye until it recovers. Pick up arrows that fell on the drum when it's safe.
 5. Repeat until it's beaten.
-6. If you lose: reload and you start at the temple entrance. Shortcut back: go through the bird-statue room and across the gap to the Beamos room, take the passage to your **left** into the room with the big scythe statues, and drop through the fake wall in one corner: you land on the ship.
 :::
+
+If it goes wrong, hold **L5** (Azahar's Restart) and load the save from [Drop the statue and cross to the boss](step:10-nq-shadow-temple-to-boss). You start at the temple entrance. Shortcut back: go through the bird-statue room and across the gap to the Beamos room, take the passage to your **left** into the room with the big scythe statues, and drop through the fake wall in one corner: you land on the ship.
 
 Done when: Bongo Bongo is gone. Take the **Heart Container**, then step into the blue light.
 ::::

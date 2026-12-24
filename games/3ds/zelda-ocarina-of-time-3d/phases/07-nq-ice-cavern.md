@@ -44,10 +44,9 @@ Done when: the barred door in the blade room is open.
 
 1. Follow the path, past or through one more Freezard, into a tall room. Kill the **Ice Keese** with the Hookshot from a distance: if one touches you, Link is frozen solid for a moment.
 2. Climb onto the ledge. Wait for the Freezard on it to stop breathing, then kill it. Jump to the platform with the **blue flame** and use the empty bottle on it.
-3. Optional: the chest in red ice nearby holds the **Map**. Melt it with the bottle, then refill at the flame. You don't need the map.
-4. Go back to the blade room. Two walls are covered in red ice. The one with **two pots** beside it leads to a side room you don't need; melt **the other one** and go through.
+3. Leave the chest in red ice nearby alone (it's only the Map). Go back to the blade room. Two walls are covered in red ice. The one with **two pots** beside it leads to a side room you don't need; melt **the other one** and go through.
 
-Done when: the second red-ice wall is gone and your bottle is full of Blue Fire again, or you're through it.
+Done when: the second red-ice wall is melted and you're through it.
 :::
 
 ::::step{#07-nq-ice-cavern-block-puzzle kind=story priority=required est=10m at="Sliding block room"}
@@ -76,8 +75,11 @@ Done when: all five silver rupees are taken and you're through the exit.
 ### Beat the White Wolfos for the Iron Boots
 1. Kill the Freezards along the passage. Melt the red ice over the door at the end and go in.
 2. A **White Wolfos** attacks. It blocks hits from the front: lock on with **L**, sidestep its swipe and slash its back. One good hit there usually kills it.
-3. Open the chest: the **Iron Boots**. They sink Link to the bottom of deep water and keep him from being blown back. Put them on an item button now:
-   - on the **Items** screen, drag or assign them to **X**, **Y** or a touch slot. Press that button to put them on and again to take them off.
+3. Open the chest: the **Iron Boots**. They sink Link to the bottom of deep water and keep him from being blown back. Put them on an item button now (below). Press that button to put them on and again to take them off.
+
+:::variant{when="!mod:ocarina-reframed"}
+Tap the **Items** tab and drag the boots onto **X**, **Y** or a touch slot.
+:::
 
 :::variant{when="mod:ocarina-reframed"}
 On the **Items** page, select the Iron Boots and press **D-pad Left** or **Down** to put them on that slot. Then that D-pad button puts them on and takes them off, no touch needed.
