@@ -1,0 +1,150 @@
+{
+ "id": "shops",
+ "entries": [
+  {
+   "id": "kokiri-shop",
+   "name": "Kokiri Shop",
+   "where": "Kokiri Forest",
+   "stock": [
+    "Deku Shield: 40 rupees",
+    "Deku Nuts (5): 15 rupees",
+    "Deku Nuts (10): 30 rupees",
+    "Deku Stick (1): 10 rupees",
+    "Deku Seeds (30): 30 rupees",
+    "Arrows (10): 20 rupees",
+    "Arrows (30): 60 rupees",
+    "Recovery heart: 10 rupees"
+   ]
+  },
+  {
+   "id": "kakariko-potion-shop",
+   "name": "Kakariko Potion Shop",
+   "firstSeen": "02-nq-castle-and-kakariko",
+   "where": "Kakariko Village",
+   "stock": [
+    "Green Potion: 30 rupees",
+    "Blue Fire: 300 rupees",
+    "Red Potion: 30 rupees",
+    "Fairy: 50 rupees",
+    "Deku Nuts (5): 15 rupees",
+    "Bugs: 50 rupees",
+    "Poe: 30 rupees",
+    "Fish: 200 rupees"
+   ]
+  },
+  {
+   "id": "bombchu-shop",
+   "name": "Bombchu Shop",
+   "firstSeen": "02-nq-castle-and-kakariko",
+   "where": "Castle Town back alley",
+   "who": "Child: Castle Town is in ruins once you are an adult",
+   "stock": [
+    "Bombchus (10): 100 rupees",
+    "Bombchus (20): 180 rupees"
+   ],
+   "notes": "The game data prices every Bombchu record at 10 for 100 or 20 for 180. One written source gives other prices for two of the records, so check the counter. To be confirmed while playing."
+  },
+  {
+   "id": "market-potion-shop",
+   "name": "Castle Town Potion Shop",
+   "firstSeen": "02-nq-castle-and-kakariko",
+   "where": "Castle Town",
+   "who": "Child: Castle Town is in ruins once you are an adult",
+   "stock": [
+    "Green Potion: 30 rupees",
+    "Blue Fire: 300 rupees",
+    "Red Potion: 30 rupees",
+    "Fairy: 50 rupees",
+    "Deku Nuts (5): 15 rupees",
+    "Bugs: 50 rupees",
+    "Poe: 30 rupees",
+    "Fish: 200 rupees"
+   ]
+  },
+  {
+   "id": "market-bazaar",
+   "name": "Castle Town Bazaar",
+   "firstSeen": "02-nq-castle-and-kakariko",
+   "where": "Castle Town",
+   "who": "Child: Castle Town is in ruins once you are an adult",
+   "stock": [
+    "Hylian Shield: 80 rupees",
+    "Bombs (5): 25 rupees",
+    "Deku Nuts (5): 15 rupees",
+    "Recovery heart: 10 rupees",
+    "Arrows (10): 20 rupees",
+    "Arrows (50): 90 rupees",
+    "Deku Stick (1): 10 rupees",
+    "Arrows (30): 60 rupees"
+   ],
+   "notes": "Five bombs cost 25 here and 35 at the adult Bazaar in Kakariko; the rest of the stock is the same."
+  },
+  {
+   "id": "kakariko-bazaar",
+   "name": "Kakariko Bazaar",
+   "firstSeen": "05-nq-master-sword-and-forest-temple",
+   "where": "Kakariko Village",
+   "who": "Adult only",
+   "stock": [
+    "Hylian Shield: 80 rupees",
+    "Bombs (5): 35 rupees",
+    "Deku Nuts (5): 15 rupees",
+    "Recovery heart: 10 rupees",
+    "Arrows (10): 20 rupees",
+    "Arrows (50): 90 rupees",
+    "Deku Stick (1): 10 rupees",
+    "Arrows (30): 60 rupees"
+   ],
+   "notes": "The same stock as the child's Castle Town Bazaar, except five bombs cost 35."
+  },
+  {
+   "id": "zora-shop",
+   "name": "Zora Shop",
+   "firstSeen": "04-nq-zoras-and-jabu",
+   "where": "Zora's Domain",
+   "stock": [
+    "Zora Tunic: 300 rupees",
+    "Arrows (10): 20 rupees",
+    "Recovery heart: 10 rupees",
+    "Arrows (30): 60 rupees",
+    "Deku Nuts (5): 15 rupees",
+    "Arrows (50): 90 rupees",
+    "Fish: 200 rupees",
+    "Red Potion: 50 rupees"
+   ]
+  },
+  {
+   "id": "goron-shop",
+   "name": "Goron Shop",
+   "firstSeen": "03-nq-dodongos-cavern",
+   "where": "Goron City",
+   "stock": [
+    "Bombs (5): 25 rupees",
+    "Bombs (10): 50 rupees",
+    "Bombs (20): 80 rupees",
+    "Bombs (30): 120 rupees",
+    "Goron Tunic: 200 rupees",
+    "Recovery heart: 10 rupees",
+    "Red Potion: 40 rupees"
+   ]
+  },
+  {
+   "id": "happy-mask-shop",
+   "name": "Happy Mask Shop",
+   "firstSeen": "02-nq-castle-and-kakariko",
+   "where": "Castle Town",
+   "who": "Child: Castle Town is in ruins once you are an adult",
+   "stock": [
+    "Gerudo Mask: borrowed",
+    "Zora Mask: borrowed",
+    "Mask of Truth: borrowed",
+    "Goron Mask: borrowed",
+    "Skull Mask: borrowed",
+    "Keaton Mask: borrowed",
+    "Bunny Hood: borrowed",
+    "Spooky Mask: borrowed"
+   ],
+   "notes": "Masks are borrowed, not bought: the table has no price. You pay for the four sale masks after selling them (see [Trading sequences](hb:13-trading-sequences#child-trade-and-masks))."
+  }
+ ]
+}

@@ -5,8 +5,8 @@
   "series": "zelda",
   "platform": "3ds",
   "edition": "Nintendo 3DS remake (USA)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "43-mq-ganons-tower-and-ending",
   "goal": "full-100",
   "device": {
     "runsVia": "Azahar",
@@ -55,6 +55,7 @@
     "20-mq-jabu-jabus-belly",
     "21-mq-song-of-time-and-child-returns",
     "22-mq-child-hyrule-sweep",
+    "22b-mq-child-forest-valley-and-lake",
     "23-mq-adult-kakariko-and-epona",
     "24-mq-forest-temple",
     "25-mq-fire-temple",
@@ -96,5 +97,174 @@
     "16-boss-challenge",
     "17-master-quest-differences",
     "18-checklist-and-missables"
+  ],
+  "databases": [
+    {
+      "id": "gold-skulltulas",
+      "title": "Gold Skulltulas",
+      "file": "data/gold-skulltulas.json",
+      "summaryFields": [
+        "area",
+        "needs"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "how",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "What you need",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "pieces-of-heart",
+      "title": "Pieces of Heart and Heart Containers",
+      "file": "data/pieces-of-heart.json",
+      "summaryFields": [
+        "type",
+        "needs"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "how",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "What you need",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "shops",
+      "title": "Shops",
+      "file": "data/shops.json",
+      "summaryFields": [
+        "where",
+        "who"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "stock"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "When you can shop",
+          "kind": "text"
+        },
+        {
+          "key": "stock",
+          "label": "Stock and prices",
+          "kind": "list"
+        }
+      ]
+    },
+    {
+      "id": "dungeon-chests",
+      "title": "Master Quest dungeon chests",
+      "file": "data/dungeon-chests.json",
+      "summaryFields": [
+        "contents",
+        "type"
+      ],
+      "searchFields": [
+        "name",
+        "dungeon",
+        "contents",
+        "type"
+      ],
+      "fields": [
+        {
+          "key": "dungeon",
+          "label": "Dungeon",
+          "kind": "enum"
+        },
+        {
+          "key": "contents",
+          "label": "Contents",
+          "kind": "text"
+        },
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "chest",
+          "label": "Chest",
+          "kind": "text"
+        },
+        {
+          "key": "room",
+          "label": "Room number in the game data",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
