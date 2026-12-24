@@ -1,0 +1,2846 @@
+{
+  "achievements": [
+    {
+      "id": "ach-welcome-aboard",
+      "name": "Welcome Aboard",
+      "desc": "Finish chapter 1",
+      "steps": [
+        "01-new-arrivals-to-medical"
+      ]
+    },
+    {
+      "id": "ach-lab-rat",
+      "name": "Lab Rat",
+      "desc": "Finish chapter 2",
+      "steps": [
+        "03-intensive-care-2-leave"
+      ]
+    },
+    {
+      "id": "ach-all-systems-go",
+      "name": "All Systems Go",
+      "desc": "Finish chapter 3",
+      "steps": [
+        "05-course-correction-2-return"
+      ]
+    },
+    {
+      "id": "ach-cannon-fodder",
+      "name": "Cannon Fodder",
+      "desc": "Finish chapter 4",
+      "steps": [
+        "07-obliteration-2-return"
+      ]
+    },
+    {
+      "id": "ach-true-believer",
+      "name": "True Believer",
+      "desc": "Finish chapter 5",
+      "steps": [
+        "08-lethal-devotion-cryogenics"
+      ]
+    },
+    {
+      "id": "ach-greenhouse-effect",
+      "name": "Greenhouse Effect",
+      "desc": "Finish chapter 6",
+      "steps": [
+        "10-environmental-hazard-2-leave"
+      ]
+    },
+    {
+      "id": "ach-sos",
+      "name": "S.O.S.",
+      "desc": "Finish chapter 7",
+      "steps": [
+        "12-into-the-void-2-escape"
+      ]
+    },
+    {
+      "id": "ach-strange-transmissions",
+      "name": "Strange Transmissions",
+      "desc": "Finish chapter 8",
+      "steps": [
+        "13-search-and-rescue-cross"
+      ]
+    },
+    {
+      "id": "ach-wreckage",
+      "name": "Wreckage",
+      "desc": "Finish chapter 9",
+      "steps": [
+        "14-dead-on-arrival-escape"
+      ]
+    },
+    {
+      "id": "ach-keeper-of-the-faith",
+      "name": "Keeper of the Faith",
+      "desc": "Finish chapter 10",
+      "steps": [
+        "17-end-of-days-2-hunter"
+      ]
+    },
+    {
+      "id": "ach-betrayed",
+      "name": "Betrayed",
+      "desc": "Finish chapter 11",
+      "steps": [
+        "18-alternate-solutions-board"
+      ]
+    },
+    {
+      "id": "ach-exodus",
+      "name": "Exodus",
+      "desc": "Finish chapter 12",
+      "steps": [
+        "19-dead-space-finish"
+      ]
+    },
+    {
+      "id": "ach-final-regeneration",
+      "name": "Final Regeneration",
+      "desc": "Finish the side mission Premeditated Malpractice",
+      "steps": [
+        "15-override-tour-malpractice"
+      ]
+    },
+    {
+      "id": "ach-whole-again",
+      "name": "Whole Again",
+      "desc": "Finish the side mission Scientific Methods",
+      "steps": [
+        "17-end-of-days-2-scientific-methods"
+      ]
+    },
+    {
+      "id": "ach-set-a-benchmark",
+      "name": "Set a Benchmark",
+      "desc": "Finish the game on Medium or harder",
+      "steps": [
+        "19-dead-space-finish"
+      ]
+    },
+    {
+      "id": "ach-untouchable",
+      "name": "Untouchable",
+      "desc": "Finish the game in Impossible mode",
+      "steps": [
+        "38-im-chapters-11-12-hive-mind"
+      ]
+    },
+    {
+      "id": "ach-trusted-contractor",
+      "name": "Trusted Contractor",
+      "desc": "Finish New Game Plus on any difficulty",
+      "steps": [
+        "29-ng-chapter-12-achievements"
+      ]
+    },
+    {
+      "id": "ach-full-arsenal",
+      "name": "Full Arsenal",
+      "desc": "Own all seven weapons",
+      "steps": [
+        "09-environmental-hazard-1-force-gun"
+      ]
+    },
+    {
+      "id": "ach-built-to-order",
+      "name": "Built to Order",
+      "desc": "Install all 21 weapon upgrades",
+      "steps": [
+        "18-alternate-solutions-suspension"
+      ]
+    },
+    {
+      "id": "ach-autofire",
+      "name": "Autofire",
+      "desc": "Kill 30 enemies with the Pulse Rifle",
+      "steps": [
+        "08-lethal-devotion-count"
+      ]
+    },
+    {
+      "id": "ach-live-with-the-hot-ones",
+      "name": "Live With the Hot Ones",
+      "desc": "Kill 30 enemies with the Flamethrower",
+      "steps": [
+        "10-environmental-hazard-2-flamethrower-kills"
+      ]
+    },
+    {
+      "id": "ach-a-cut-above",
+      "name": "A Cut Above",
+      "desc": "Kill 30 enemies with the Ripper",
+      "steps": [
+        "12-into-the-void-2-ripper-kills"
+      ]
+    },
+    {
+      "id": "ach-pusher",
+      "name": "Pusher",
+      "desc": "Kill 30 enemies with the Force Gun",
+      "steps": [
+        "17-end-of-days-2-kills-and-storage"
+      ]
+    },
+    {
+      "id": "ach-eviscerator",
+      "name": "Eviscerator",
+      "desc": "Kill 30 enemies with the Line Gun",
+      "steps": [
+        "16-end-of-days-1-line-gun-kills"
+      ]
+    },
+    {
+      "id": "ach-full-contact",
+      "name": "Full Contact",
+      "desc": "Kill 30 enemies with the Contact Beam",
+      "steps": [
+        "15-override-tour-contact-kills"
+      ]
+    },
+    {
+      "id": "ach-one-gun",
+      "name": "One Gun",
+      "desc": "Finish the game firing only the Plasma Cutter",
+      "steps": [
+        "29-ng-chapter-12-achievements"
+      ]
+    },
+    {
+      "id": "ach-pack-rat",
+      "name": "Pack Rat",
+      "desc": "Keep 25 items in storage",
+      "steps": [
+        "17-end-of-days-2-kills-and-storage"
+      ]
+    },
+    {
+      "id": "ach-story-teller",
+      "name": "Story Teller",
+      "desc": "Collect 75 logs",
+      "steps": [
+        "08-lethal-devotion-count"
+      ]
+    },
+    {
+      "id": "ach-legend-teller",
+      "name": "Legend Teller",
+      "desc": "Collect 150 logs",
+      "steps": [
+        "14-dead-on-arrival-log-count"
+      ]
+    },
+    {
+      "id": "ach-merchant",
+      "name": "Merchant",
+      "desc": "Collect every schematic",
+      "steps": [
+        "16-end-of-days-1-merchant"
+      ]
+    },
+    {
+      "id": "ach-marksman",
+      "name": "Marksman",
+      "desc": "Cut off 50 limbs",
+      "steps": [
+        "04-course-correction-1-marksman"
+      ]
+    },
+    {
+      "id": "ach-surgeon",
+      "name": "Surgeon",
+      "desc": "Cut off 500 limbs",
+      "steps": [
+        "18-alternate-solutions-surgeon"
+      ]
+    },
+    {
+      "id": "ach-wishbone",
+      "name": "Wishbone",
+      "desc": "Tear off a dangling limb with Kinesis",
+      "steps": [
+        "02-intensive-care-1-wishbone"
+      ]
+    },
+    {
+      "id": "ach-raise-the-stakes",
+      "name": "Raise the Stakes",
+      "desc": "Pin an enemy to a surface",
+      "steps": [
+        "02-intensive-care-1-main-lab"
+      ]
+    },
+    {
+      "id": "ach-freeze",
+      "name": "Freeze",
+      "desc": "Use Stasis on 50 enemies",
+      "steps": [
+        "05-course-correction-2-freeze"
+      ]
+    },
+    {
+      "id": "ach-backbreaker",
+      "name": "Backbreaker",
+      "desc": "Kill 10 enemies with a stomp",
+      "steps": [
+        "07-obliteration-2-backbreaker"
+      ]
+    },
+    {
+      "id": "ach-maxed-out",
+      "name": "Maxed Out",
+      "desc": "Fully upgrade every weapon and the suit",
+      "steps": [
+        "28-ng-chapter-11-maxed-out"
+      ]
+    },
+    {
+      "id": "ach-front-toward-enemy",
+      "name": "Front Toward Enemy",
+      "desc": "Survive the Shooting Gallery",
+      "steps": [
+        "14-dead-on-arrival-gallery"
+      ]
+    },
+    {
+      "id": "ach-z-baller",
+      "name": "Z-Baller",
+      "desc": "Finish level 6 in Zero-G Basketball",
+      "steps": [
+        "16-end-of-days-1-gym"
+      ]
+    },
+    {
+      "id": "ach-theres-always-peng",
+      "name": "There's Always Peng!",
+      "desc": "Find the Peng treasure",
+      "steps": [
+        "18-alternate-solutions-peng"
+      ]
+    },
+    {
+      "id": "ach-full-clearance",
+      "name": "Full Clearance",
+      "desc": "Create the Master Security Override",
+      "steps": [
+        "15-override-tour-master-override"
+      ]
+    },
+    {
+      "id": "ach-brute-force",
+      "name": "Brute Force",
+      "desc": "Kill a Brute",
+      "steps": [
+        "06-obliteration-1-brute"
+      ]
+    },
+    {
+      "id": "ach-exterminator",
+      "name": "Exterminator",
+      "desc": "Kill the Leviathan",
+      "steps": [
+        "10-environmental-hazard-2-leviathan"
+      ]
+    },
+    {
+      "id": "ach-get-off-my-ship",
+      "name": "Get Off My Ship!",
+      "desc": "Kill the Leviathan Remnant",
+      "steps": [
+        "13-search-and-rescue-remnant"
+      ]
+    },
+    {
+      "id": "ach-mindless-prey",
+      "name": "Mindless Prey",
+      "desc": "Kill the Hive Mind",
+      "steps": [
+        "19-dead-space-hive-mind"
+      ]
+    },
+    {
+      "id": "ach-marked",
+      "name": "Marked",
+      "desc": "Pick up a Marker Fragment",
+      "steps": [
+        "20-ng-chapters-1-2-fragment-1"
+      ]
+    },
+    {
+      "id": "ach-reunion",
+      "name": "Reunion",
+      "desc": "See the alternative ending",
+      "steps": [
+        "29-ng-chapter-12-achievements"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "weapon-plasma-cutter",
+      "group": "Weapons",
+      "name": "Plasma Cutter",
+      "steps": [
+        "01-new-arrivals-plasma-cutter"
+      ]
+    },
+    {
+      "id": "weapon-pulse-rifle",
+      "group": "Weapons",
+      "name": "Pulse Rifle",
+      "steps": [
+        "02-intensive-care-1-kinesis-rifle"
+      ]
+    },
+    {
+      "id": "weapon-ripper",
+      "group": "Weapons",
+      "name": "Ripper",
+      "steps": [
+        "04-course-correction-1-ripper"
+      ]
+    },
+    {
+      "id": "weapon-flamethrower",
+      "group": "Weapons",
+      "name": "Flamethrower",
+      "steps": [
+        "05-course-correction-2-flamethrower"
+      ]
+    },
+    {
+      "id": "weapon-contact-beam",
+      "group": "Weapons",
+      "name": "Contact Beam",
+      "steps": [
+        "06-obliteration-1-records"
+      ]
+    },
+    {
+      "id": "weapon-line-gun",
+      "group": "Weapons",
+      "name": "Line Gun",
+      "steps": [
+        "08-lethal-devotion-line-gun"
+      ]
+    },
+    {
+      "id": "weapon-force-gun",
+      "group": "Weapons",
+      "name": "Force Gun",
+      "steps": [
+        "09-environmental-hazard-1-force-gun"
+      ]
+    },
+    {
+      "id": "upgrade-cartridge-rack",
+      "group": "Weapon upgrades",
+      "name": "Cartridge Rack (Plasma Cutter)",
+      "steps": [
+        "03-intensive-care-2-barricade"
+      ]
+    },
+    {
+      "id": "upgrade-heat-accumulator",
+      "group": "Weapon upgrades",
+      "name": "Heat Accumulator (Plasma Cutter)",
+      "steps": [
+        "04-course-correction-1-shop-upgrades"
+      ]
+    },
+    {
+      "id": "upgrade-kinetic-autoloader",
+      "group": "Weapon upgrades",
+      "name": "Kinetic Autoloader (Pulse Rifle)",
+      "steps": [
+        "04-course-correction-1-shop-upgrades"
+      ]
+    },
+    {
+      "id": "upgrade-ricochet-tracer",
+      "group": "Weapon upgrades",
+      "name": "Ricochet Tracer (Ripper)",
+      "steps": [
+        "04-course-correction-1-shop-upgrades"
+      ]
+    },
+    {
+      "id": "upgrade-gellified-hydrazine",
+      "group": "Weapon upgrades",
+      "name": "Gellified Hydrazine (Flamethrower)",
+      "steps": [
+        "05-course-correction-2-return"
+      ]
+    },
+    {
+      "id": "upgrade-p-c-s-i-custom-magazine",
+      "group": "Weapon upgrades",
+      "name": "P.C.S.I Custom Magazine (Pulse Rifle)",
+      "steps": [
+        "07-obliteration-2-electrical"
+      ]
+    },
+    {
+      "id": "upgrade-supersymmetry-tether",
+      "group": "Weapon upgrades",
+      "name": "Supersymmetry Tether (Contact Beam)",
+      "steps": [
+        "07-obliteration-2-water"
+      ]
+    },
+    {
+      "id": "upgrade-ionized-capacitor",
+      "group": "Weapon upgrades",
+      "name": "Ionized Capacitor (Line Gun)",
+      "steps": [
+        "08-lethal-devotion-shop"
+      ]
+    },
+    {
+      "id": "upgrade-angled-launcher",
+      "group": "Weapon upgrades",
+      "name": "Angled Launcher (Ripper)",
+      "steps": [
+        "09-environmental-hazard-1-flow-control"
+      ]
+    },
+    {
+      "id": "upgrade-subsonic-oscillator",
+      "group": "Weapon upgrades",
+      "name": "Subsonic Oscillator (Force Gun)",
+      "steps": [
+        "09-environmental-hazard-1-wheezer-3"
+      ]
+    },
+    {
+      "id": "upgrade-macroliter-fuel-tank",
+      "group": "Weapon upgrades",
+      "name": "Macroliter Fuel Tank (Flamethrower)",
+      "steps": [
+        "12-into-the-void-2-utility-room"
+      ]
+    },
+    {
+      "id": "upgrade-weighted-blades",
+      "group": "Weapon upgrades",
+      "name": "Weighted Blades (Plasma Cutter)",
+      "steps": [
+        "13-search-and-rescue-gondola"
+      ]
+    },
+    {
+      "id": "upgrade-high-yield-grenades",
+      "group": "Weapon upgrades",
+      "name": "High-Yield Grenades (Pulse Rifle)",
+      "steps": [
+        "15-override-tour-bridge"
+      ]
+    },
+    {
+      "id": "upgrade-precision-lasers",
+      "group": "Weapon upgrades",
+      "name": "Precision Lasers (Line Gun)",
+      "steps": [
+        "15-override-tour-precision-lasers"
+      ]
+    },
+    {
+      "id": "upgrade-diffraction-module",
+      "group": "Weapon upgrades",
+      "name": "Diffraction Module (Contact Beam)",
+      "steps": [
+        "15-override-tour-mining"
+      ]
+    },
+    {
+      "id": "upgrade-carbon-fiber-blades",
+      "group": "Weapon upgrades",
+      "name": "Carbon-Fiber Blades (Ripper)",
+      "steps": [
+        "15-override-tour-engineering"
+      ]
+    },
+    {
+      "id": "upgrade-portable-heliotron",
+      "group": "Weapon upgrades",
+      "name": "Portable Heliotron (Contact Beam)",
+      "steps": [
+        "15-override-tour-medical"
+      ]
+    },
+    {
+      "id": "upgrade-photon-energizer",
+      "group": "Weapon upgrades",
+      "name": "Photon Energizer (Line Gun)",
+      "steps": [
+        "15-override-tour-medical"
+      ]
+    },
+    {
+      "id": "upgrade-gravitic-amplifier",
+      "group": "Weapon upgrades",
+      "name": "Gravitic Amplifier (Force Gun)",
+      "steps": [
+        "17-end-of-days-2-scientific-methods"
+      ]
+    },
+    {
+      "id": "upgrade-high-pressure-nozzle",
+      "group": "Weapon upgrades",
+      "name": "High-Pressure Nozzle (Flamethrower)",
+      "steps": [
+        "17-end-of-days-2-deluxe"
+      ]
+    },
+    {
+      "id": "upgrade-suspension-module",
+      "group": "Weapon upgrades",
+      "name": "Suspension Module (Force Gun)",
+      "steps": [
+        "18-alternate-solutions-suspension"
+      ]
+    },
+    {
+      "id": "suit-level-2",
+      "group": "Suits",
+      "name": "Level 2",
+      "steps": [
+        "01-new-arrivals-suit-2"
+      ]
+    },
+    {
+      "id": "suit-level-3",
+      "group": "Suits",
+      "name": "Level 3",
+      "steps": [
+        "08-lethal-devotion-suit-3"
+      ]
+    },
+    {
+      "id": "suit-level-4",
+      "group": "Suits",
+      "name": "Level 4",
+      "steps": [
+        "12-into-the-void-2-suit-4"
+      ]
+    },
+    {
+      "id": "suit-level-5",
+      "group": "Suits",
+      "name": "Level 5",
+      "steps": [
+        "16-end-of-days-1-suit-5"
+      ]
+    },
+    {
+      "id": "suit-level-6",
+      "group": "Suits",
+      "name": "Level 6 (New Game Plus)",
+      "steps": [
+        "20-ng-chapters-1-2-suit-6"
+      ]
+    },
+    {
+      "id": "schematic-pulse-rounds",
+      "group": "Schematics",
+      "name": "Pulse Rounds",
+      "steps": [
+        "02-intensive-care-1-tank"
+      ]
+    },
+    {
+      "id": "schematic-stasis-pack",
+      "group": "Schematics",
+      "name": "Stasis Pack",
+      "steps": [
+        "02-intensive-care-1-shock-pad"
+      ]
+    },
+    {
+      "id": "schematic-medium-med-pack",
+      "group": "Schematics",
+      "name": "Medium Med Pack",
+      "steps": [
+        "04-course-correction-1-decontamination"
+      ]
+    },
+    {
+      "id": "schematic-ripper-blades",
+      "group": "Schematics",
+      "name": "Ripper Blades",
+      "steps": [
+        "05-course-correction-2-fuel-storage"
+      ]
+    },
+    {
+      "id": "schematic-flamethrower-fuel",
+      "group": "Schematics",
+      "name": "Flamethrower Fuel",
+      "steps": [
+        "05-course-correction-2-engine-room"
+      ]
+    },
+    {
+      "id": "schematic-intermediate-engineer-rig",
+      "group": "Schematics",
+      "name": "Intermediate Engineer Rig",
+      "steps": [
+        "07-obliteration-2-eva-room"
+      ]
+    },
+    {
+      "id": "schematic-line-racks",
+      "group": "Schematics",
+      "name": "Line Racks",
+      "steps": [
+        "08-lethal-devotion-to-the-lab"
+      ]
+    },
+    {
+      "id": "schematic-force-energy",
+      "group": "Schematics",
+      "name": "Force Energy",
+      "steps": [
+        "10-environmental-hazard-2-tower"
+      ]
+    },
+    {
+      "id": "schematic-contact-energy",
+      "group": "Schematics",
+      "name": "Contact Energy",
+      "steps": [
+        "11-into-the-void-1-deck-b"
+      ]
+    },
+    {
+      "id": "schematic-intermediate-miner-rig",
+      "group": "Schematics",
+      "name": "Intermediate Miner Rig",
+      "steps": [
+        "12-into-the-void-2-workshop"
+      ]
+    },
+    {
+      "id": "schematic-oxygen-tank",
+      "group": "Schematics",
+      "name": "Oxygen Tank",
+      "steps": [
+        "13-search-and-rescue-engineering"
+      ]
+    },
+    {
+      "id": "schematic-large-med-pack",
+      "group": "Schematics",
+      "name": "Large Med Pack",
+      "steps": [
+        "14-dead-on-arrival-infirmary"
+      ]
+    },
+    {
+      "id": "schematic-advanced-engineering-rig",
+      "group": "Schematics",
+      "name": "Advanced Engineering Rig",
+      "steps": [
+        "16-end-of-days-1-common-area"
+      ]
+    },
+    {
+      "id": "node-01",
+      "group": "Power Nodes",
+      "name": "Node 1 (chapter 1)",
+      "steps": [
+        "01-new-arrivals-tram-repair"
+      ]
+    },
+    {
+      "id": "node-02",
+      "group": "Power Nodes",
+      "name": "Node 2 (chapter 1)",
+      "steps": [
+        "01-new-arrivals-data-board"
+      ]
+    },
+    {
+      "id": "node-03",
+      "group": "Power Nodes",
+      "name": "Node 3 (chapter 1)",
+      "steps": [
+        "01-new-arrivals-data-board"
+      ]
+    },
+    {
+      "id": "node-04",
+      "group": "Power Nodes",
+      "name": "Node 4 (chapter 1)",
+      "steps": [
+        "01-new-arrivals-return-to-shuttle"
+      ]
+    },
+    {
+      "id": "node-05",
+      "group": "Power Nodes",
+      "name": "Node 5 (chapter 2)",
+      "steps": [
+        "02-intensive-care-1-imaging"
+      ]
+    },
+    {
+      "id": "node-06",
+      "group": "Power Nodes",
+      "name": "Node 6 (chapter 2)",
+      "steps": [
+        "02-intensive-care-1-shock-pad"
+      ]
+    },
+    {
+      "id": "node-07",
+      "group": "Power Nodes",
+      "name": "Node 7 (chapter 2)",
+      "steps": [
+        "03-intensive-care-2-hallways"
+      ]
+    },
+    {
+      "id": "node-08",
+      "group": "Power Nodes",
+      "name": "Node 8 (chapter 2)",
+      "steps": [
+        "03-intensive-care-2-level-1"
+      ]
+    },
+    {
+      "id": "node-09",
+      "group": "Power Nodes",
+      "name": "Node 9 (chapter 2)",
+      "steps": [
+        "03-intensive-care-2-level-1"
+      ]
+    },
+    {
+      "id": "node-10",
+      "group": "Power Nodes",
+      "name": "Node 10 (chapter 3)",
+      "steps": [
+        "04-course-correction-1-south"
+      ]
+    },
+    {
+      "id": "node-11",
+      "group": "Power Nodes",
+      "name": "Node 11 (chapter 3)",
+      "steps": [
+        "04-course-correction-1-decontamination"
+      ]
+    },
+    {
+      "id": "node-12",
+      "group": "Power Nodes",
+      "name": "Node 12 (chapter 3)",
+      "steps": [
+        "05-course-correction-2-flamethrower"
+      ]
+    },
+    {
+      "id": "node-13",
+      "group": "Power Nodes",
+      "name": "Node 13 (chapter 3)",
+      "steps": [
+        "05-course-correction-2-engine-room"
+      ]
+    },
+    {
+      "id": "node-14",
+      "group": "Power Nodes",
+      "name": "Node 14 (chapter 4)",
+      "steps": [
+        "06-obliteration-1-brute"
+      ]
+    },
+    {
+      "id": "node-15",
+      "group": "Power Nodes",
+      "name": "Node 15 (chapter 4)",
+      "steps": [
+        "06-obliteration-1-records"
+      ]
+    },
+    {
+      "id": "node-16",
+      "group": "Power Nodes",
+      "name": "Node 16 (chapter 4)",
+      "steps": [
+        "06-obliteration-1-mining-admin"
+      ]
+    },
+    {
+      "id": "node-17",
+      "group": "Power Nodes",
+      "name": "Node 17 (chapter 4)",
+      "steps": [
+        "07-obliteration-2-break-room"
+      ]
+    },
+    {
+      "id": "node-18",
+      "group": "Power Nodes",
+      "name": "Node 18 (chapter 4)",
+      "steps": [
+        "07-obliteration-2-break-room"
+      ]
+    },
+    {
+      "id": "node-19",
+      "group": "Power Nodes",
+      "name": "Node 19 (chapter 4)",
+      "steps": [
+        "07-obliteration-2-electrical"
+      ]
+    },
+    {
+      "id": "node-20",
+      "group": "Power Nodes",
+      "name": "Node 20 (chapter 5)",
+      "steps": [
+        "08-lethal-devotion-to-the-lab"
+      ]
+    },
+    {
+      "id": "node-21",
+      "group": "Power Nodes",
+      "name": "Node 21 (chapter 5)",
+      "steps": [
+        "08-lethal-devotion-to-the-lab"
+      ]
+    },
+    {
+      "id": "node-22",
+      "group": "Power Nodes",
+      "name": "Node 22 (chapter 5)",
+      "steps": [
+        "08-lethal-devotion-line-gun"
+      ]
+    },
+    {
+      "id": "node-23",
+      "group": "Power Nodes",
+      "name": "Node 23 (chapter 6)",
+      "steps": [
+        "09-environmental-hazard-1-malpractice"
+      ]
+    },
+    {
+      "id": "node-24",
+      "group": "Power Nodes",
+      "name": "Node 24 (chapter 6)",
+      "steps": [
+        "09-environmental-hazard-1-tram-tunnel"
+      ]
+    },
+    {
+      "id": "node-25",
+      "group": "Power Nodes",
+      "name": "Node 25 (chapter 6)",
+      "steps": [
+        "09-environmental-hazard-1-wheezer-3"
+      ]
+    },
+    {
+      "id": "node-26",
+      "group": "Power Nodes",
+      "name": "Node 26 (chapter 6)",
+      "steps": [
+        "10-environmental-hazard-2-brute"
+      ]
+    },
+    {
+      "id": "node-27",
+      "group": "Power Nodes",
+      "name": "Node 27 (chapter 6)",
+      "steps": [
+        "10-environmental-hazard-2-tower"
+      ]
+    },
+    {
+      "id": "node-28",
+      "group": "Power Nodes",
+      "name": "Node 28 (chapter 6)",
+      "steps": [
+        "10-environmental-hazard-2-tubes"
+      ]
+    },
+    {
+      "id": "node-29",
+      "group": "Power Nodes",
+      "name": "Node 29 (chapter 7)",
+      "steps": [
+        "11-into-the-void-1-first-room"
+      ]
+    },
+    {
+      "id": "node-30",
+      "group": "Power Nodes",
+      "name": "Node 30 (chapter 7)",
+      "steps": [
+        "11-into-the-void-1-deck-b"
+      ]
+    },
+    {
+      "id": "node-31",
+      "group": "Power Nodes",
+      "name": "Node 31 (chapter 7)",
+      "steps": [
+        "12-into-the-void-2-workshop"
+      ]
+    },
+    {
+      "id": "node-32",
+      "group": "Power Nodes",
+      "name": "Node 32 (chapter 7)",
+      "steps": [
+        "12-into-the-void-2-utility-room"
+      ]
+    },
+    {
+      "id": "node-33",
+      "group": "Power Nodes",
+      "name": "Node 33 (chapter 7)",
+      "steps": [
+        "12-into-the-void-2-suit-4"
+      ]
+    },
+    {
+      "id": "node-34",
+      "group": "Power Nodes",
+      "name": "Node 34 (chapter 8)",
+      "steps": [
+        "13-search-and-rescue-engineering"
+      ]
+    },
+    {
+      "id": "node-35",
+      "group": "Power Nodes",
+      "name": "Node 35 (chapter 8)",
+      "steps": [
+        "13-search-and-rescue-gondola"
+      ]
+    },
+    {
+      "id": "node-36",
+      "group": "Power Nodes",
+      "name": "Node 36 (chapter 8)",
+      "steps": [
+        "13-search-and-rescue-gondola"
+      ]
+    },
+    {
+      "id": "node-37",
+      "group": "Power Nodes",
+      "name": "Node 37 (chapter 9)",
+      "steps": [
+        "14-dead-on-arrival-briefing"
+      ]
+    },
+    {
+      "id": "node-38",
+      "group": "Power Nodes",
+      "name": "Node 38 (chapter 9)",
+      "steps": [
+        "14-dead-on-arrival-gallery"
+      ]
+    },
+    {
+      "id": "node-39",
+      "group": "Power Nodes",
+      "name": "Node 39 (chapter 9)",
+      "steps": [
+        "14-dead-on-arrival-cargo-bay"
+      ]
+    },
+    {
+      "id": "node-40",
+      "group": "Power Nodes",
+      "name": "Node 40 (chapter 9)",
+      "steps": [
+        "14-dead-on-arrival-engine-room"
+      ]
+    },
+    {
+      "id": "node-41",
+      "group": "Power Nodes",
+      "name": "Node 41 (chapter 10)",
+      "steps": [
+        "15-override-tour-bridge"
+      ]
+    },
+    {
+      "id": "node-42",
+      "group": "Power Nodes",
+      "name": "Node 42 (chapter 10)",
+      "steps": [
+        "15-override-tour-malpractice"
+      ]
+    },
+    {
+      "id": "node-43",
+      "group": "Power Nodes",
+      "name": "Node 43 (chapter 10)",
+      "steps": [
+        "15-override-tour-malpractice"
+      ]
+    },
+    {
+      "id": "node-44",
+      "group": "Power Nodes",
+      "name": "Node 44 (chapter 10)",
+      "steps": [
+        "16-end-of-days-1-gym"
+      ]
+    },
+    {
+      "id": "node-45",
+      "group": "Power Nodes",
+      "name": "Node 45 (chapter 10)",
+      "steps": [
+        "16-end-of-days-1-mess-hall"
+      ]
+    },
+    {
+      "id": "node-46",
+      "group": "Power Nodes",
+      "name": "Node 46 (chapter 10)",
+      "steps": [
+        "16-end-of-days-1-standard-quarters"
+      ]
+    },
+    {
+      "id": "node-47",
+      "group": "Power Nodes",
+      "name": "Node 47 (chapter 10)",
+      "steps": [
+        "17-end-of-days-2-executive"
+      ]
+    },
+    {
+      "id": "node-48",
+      "group": "Power Nodes",
+      "name": "Node 48 (chapter 10)",
+      "steps": [
+        "17-end-of-days-2-marker"
+      ]
+    },
+    {
+      "id": "node-49",
+      "group": "Power Nodes",
+      "name": "Node 49 (chapter 11)",
+      "steps": [
+        "18-alternate-solutions-suspension"
+      ]
+    },
+    {
+      "id": "node-50",
+      "group": "Power Nodes",
+      "name": "Node 50 (chapter 11)",
+      "steps": [
+        "18-alternate-solutions-hangar"
+      ]
+    },
+    {
+      "id": "node-51",
+      "group": "Power Nodes",
+      "name": "Node 51 (chapter 11)",
+      "steps": [
+        "18-alternate-solutions-flight-control"
+      ]
+    },
+    {
+      "id": "node-52",
+      "group": "Power Nodes",
+      "name": "Node 52 (chapter 12)",
+      "steps": [
+        "19-dead-space-landing"
+      ]
+    },
+    {
+      "id": "node-53",
+      "group": "Power Nodes",
+      "name": "Node 53 (chapter 12)",
+      "steps": [
+        "19-dead-space-landing"
+      ]
+    },
+    {
+      "id": "node-54",
+      "group": "Power Nodes",
+      "name": "Node 54 (chapter 12)",
+      "steps": [
+        "19-dead-space-supply-depot"
+      ]
+    },
+    {
+      "id": "node-55",
+      "group": "Power Nodes",
+      "name": "Node 55 (chapter 12)",
+      "steps": [
+        "19-dead-space-triple-crate"
+      ]
+    },
+    {
+      "id": "node-56",
+      "group": "Power Nodes",
+      "name": "Node 56 (chapter 12)",
+      "steps": [
+        "19-dead-space-triple-crate"
+      ]
+    },
+    {
+      "id": "node-57",
+      "group": "Power Nodes",
+      "name": "Node 57 (chapter 12)",
+      "steps": [
+        "19-dead-space-triple-crate"
+      ]
+    },
+    {
+      "id": "node-58",
+      "group": "Power Nodes",
+      "name": "Node 58 (chapter 12)",
+      "steps": [
+        "19-dead-space-junction-fight"
+      ]
+    },
+    {
+      "id": "node-59",
+      "group": "Power Nodes",
+      "name": "Node 59 (chapter 12)",
+      "steps": [
+        "19-dead-space-node-59"
+      ]
+    },
+    {
+      "id": "mission-scientific-methods",
+      "group": "Side missions",
+      "name": "Scientific Methods",
+      "steps": [
+        "17-end-of-days-2-scientific-methods"
+      ]
+    },
+    {
+      "id": "mission-you-are-not-authorized",
+      "group": "Side missions",
+      "name": "You Are Not Authorized",
+      "steps": [
+        "15-override-tour-master-override"
+      ]
+    },
+    {
+      "id": "mission-premeditated-malpractice",
+      "group": "Side missions",
+      "name": "Premeditated Malpractice",
+      "steps": [
+        "15-override-tour-malpractice"
+      ]
+    },
+    {
+      "id": "fragment-01",
+      "group": "Marker Fragments",
+      "name": "Fragment 1: Flight Deck",
+      "steps": [
+        "20-ng-chapters-1-2-fragment-1"
+      ]
+    },
+    {
+      "id": "fragment-02",
+      "group": "Marker Fragments",
+      "name": "Fragment 2: Medical Deck",
+      "steps": [
+        "20-ng-chapters-1-2-fragment-2"
+      ]
+    },
+    {
+      "id": "fragment-03",
+      "group": "Marker Fragments",
+      "name": "Fragment 3: Engineering Deck",
+      "steps": [
+        "21-ng-chapter-3-fragment-3"
+      ]
+    },
+    {
+      "id": "fragment-04",
+      "group": "Marker Fragments",
+      "name": "Fragment 4: Bridge",
+      "steps": [
+        "22-ng-chapter-4-fragment-4"
+      ]
+    },
+    {
+      "id": "fragment-05",
+      "group": "Marker Fragments",
+      "name": "Fragment 5: Dr. Mercer’s office",
+      "steps": [
+        "23-ng-chapter-5-fragment-5"
+      ]
+    },
+    {
+      "id": "fragment-06",
+      "group": "Marker Fragments",
+      "name": "Fragment 6: Cryogenics",
+      "steps": [
+        "23-ng-chapter-5-fragment-6"
+      ]
+    },
+    {
+      "id": "fragment-07",
+      "group": "Marker Fragments",
+      "name": "Fragment 7: Hydroponics Deck",
+      "steps": [
+        "24-ng-chapter-6-fragment-7"
+      ]
+    },
+    {
+      "id": "fragment-08",
+      "group": "Marker Fragments",
+      "name": "Fragment 8: Mining Deck",
+      "steps": [
+        "25-ng-chapter-7-fragment-8"
+      ]
+    },
+    {
+      "id": "fragment-09",
+      "group": "Marker Fragments",
+      "name": "Fragment 9: Communications",
+      "steps": [
+        "26-ng-chapters-8-9-fragment-9"
+      ]
+    },
+    {
+      "id": "fragment-10",
+      "group": "Marker Fragments",
+      "name": "Fragment 10: Crew Deck (first)",
+      "steps": [
+        "27-ng-chapter-10-fragment-10"
+      ]
+    },
+    {
+      "id": "fragment-11",
+      "group": "Marker Fragments",
+      "name": "Fragment 11: Crew Deck (second)",
+      "steps": [
+        "27-ng-chapter-10-fragment-11"
+      ]
+    },
+    {
+      "id": "fragment-12",
+      "group": "Marker Fragments",
+      "name": "Fragment 12: Cargo Bay",
+      "steps": [
+        "28-ng-chapter-11-fragment-12"
+      ]
+    },
+    {
+      "id": "log-001",
+      "group": "Logs",
+      "name": "1. Background Request",
+      "steps": [
+        "01-new-arrivals-arrival"
+      ]
+    },
+    {
+      "id": "log-002",
+      "group": "Logs",
+      "name": "2. Sponsored Article: The USG Ishimura",
+      "steps": [
+        "01-new-arrivals-arrival"
+      ]
+    },
+    {
+      "id": "log-003",
+      "group": "Logs",
+      "name": "3. Run!",
+      "steps": [
+        "01-new-arrivals-arrival"
+      ]
+    },
+    {
+      "id": "log-004",
+      "group": "Logs",
+      "name": "4. Send Help",
+      "steps": [
+        "01-new-arrivals-plasma-cutter"
+      ]
+    },
+    {
+      "id": "log-005",
+      "group": "Logs",
+      "name": "5. Repair the Tram System",
+      "steps": [
+        "01-new-arrivals-plasma-cutter"
+      ]
+    },
+    {
+      "id": "log-006",
+      "group": "Logs",
+      "name": "6. Stasis Door",
+      "steps": [
+        "01-new-arrivals-stasis-door"
+      ]
+    },
+    {
+      "id": "log-007",
+      "group": "Logs",
+      "name": "7. Dismemberment",
+      "steps": [
+        "01-new-arrivals-stasis-door"
+      ]
+    },
+    {
+      "id": "log-008",
+      "group": "Logs",
+      "name": "8. Stasis Module Request",
+      "steps": [
+        "01-new-arrivals-tram-repair"
+      ]
+    },
+    {
+      "id": "log-009",
+      "group": "Logs",
+      "name": "9. Autoloader",
+      "steps": [
+        "01-new-arrivals-tram-repair"
+      ]
+    },
+    {
+      "id": "log-010",
+      "group": "Logs",
+      "name": "10. Replaced the Tram Car",
+      "steps": [
+        "01-new-arrivals-tram-repair"
+      ]
+    },
+    {
+      "id": "log-011",
+      "group": "Logs",
+      "name": "11. Repair Invoice",
+      "steps": [
+        "01-new-arrivals-data-board"
+      ]
+    },
+    {
+      "id": "log-012",
+      "group": "Logs",
+      "name": "12. Poker Invitation",
+      "steps": [
+        "01-new-arrivals-data-board"
+      ]
+    },
+    {
+      "id": "log-013",
+      "group": "Logs",
+      "name": "13. Found the Data Board",
+      "steps": [
+        "01-new-arrivals-data-board"
+      ]
+    },
+    {
+      "id": "log-014",
+      "group": "Logs",
+      "name": "14. En Route to the Bridge",
+      "steps": [
+        "01-new-arrivals-return-to-shuttle"
+      ]
+    },
+    {
+      "id": "log-015",
+      "group": "Logs",
+      "name": "15. Arrived on the Bridge",
+      "steps": [
+        "01-new-arrivals-return-to-shuttle"
+      ]
+    },
+    {
+      "id": "log-016",
+      "group": "Logs",
+      "name": "16. Go to Medical",
+      "steps": [
+        "01-new-arrivals-return-to-shuttle"
+      ]
+    },
+    {
+      "id": "log-017",
+      "group": "Logs",
+      "name": "17. Destroy the Barricade",
+      "steps": [
+        "02-intensive-care-1-kinesis-rifle"
+      ]
+    },
+    {
+      "id": "log-018",
+      "group": "Logs",
+      "name": "18. Patient Harris",
+      "steps": [
+        "02-intensive-care-1-imaging"
+      ]
+    },
+    {
+      "id": "log-019",
+      "group": "Logs",
+      "name": "19. Calculated Risks",
+      "steps": [
+        "02-intensive-care-1-imaging"
+      ]
+    },
+    {
+      "id": "log-020",
+      "group": "Logs",
+      "name": "20. Found a Hydrazine Tank",
+      "steps": [
+        "02-intensive-care-1-tank"
+      ]
+    },
+    {
+      "id": "log-021",
+      "group": "Logs",
+      "name": "21. Shook the Whole Ship",
+      "steps": [
+        "02-intensive-care-1-tank"
+      ]
+    },
+    {
+      "id": "log-022",
+      "group": "Logs",
+      "name": "22. Almost Got Me",
+      "steps": [
+        "02-intensive-care-1-tank"
+      ]
+    },
+    {
+      "id": "log-023",
+      "group": "Logs",
+      "name": "23. Nicole’s Log",
+      "steps": [
+        "02-intensive-care-1-offices"
+      ]
+    },
+    {
+      "id": "log-024",
+      "group": "Logs",
+      "name": "24. Anonymized Transcript",
+      "steps": [
+        "02-intensive-care-1-offices"
+      ]
+    },
+    {
+      "id": "log-025",
+      "group": "Logs",
+      "name": "25. Marker Discovery",
+      "steps": [
+        "02-intensive-care-1-offices"
+      ]
+    },
+    {
+      "id": "log-026",
+      "group": "Logs",
+      "name": "26. They Defy Death Itself",
+      "steps": [
+        "02-intensive-care-1-offices"
+      ]
+    },
+    {
+      "id": "log-027",
+      "group": "Logs",
+      "name": "27. Vital Personnel",
+      "steps": [
+        "02-intensive-care-1-shock-pad"
+      ]
+    },
+    {
+      "id": "log-028",
+      "group": "Logs",
+      "name": "28. Found a Shock Pad",
+      "steps": [
+        "02-intensive-care-1-shock-pad"
+      ]
+    },
+    {
+      "id": "log-029",
+      "group": "Logs",
+      "name": "29. Find the Captain’s Rig",
+      "steps": [
+        "03-intensive-care-2-barricade"
+      ]
+    },
+    {
+      "id": "log-030",
+      "group": "Logs",
+      "name": "30. Patient Observations",
+      "steps": [
+        "03-intensive-care-2-emergency-room"
+      ]
+    },
+    {
+      "id": "log-031",
+      "group": "Logs",
+      "name": "31. Nicole’s Study",
+      "steps": [
+        "03-intensive-care-2-emergency-room"
+      ]
+    },
+    {
+      "id": "log-032",
+      "group": "Logs",
+      "name": "32. Rats in the Walls",
+      "steps": [
+        "03-intensive-care-2-hallways"
+      ]
+    },
+    {
+      "id": "log-033",
+      "group": "Logs",
+      "name": "33. Colony’s Problems",
+      "steps": [
+        "03-intensive-care-2-hallways"
+      ]
+    },
+    {
+      "id": "log-034",
+      "group": "Logs",
+      "name": "34. Autopsy Report",
+      "steps": [
+        "03-intensive-care-2-morgue"
+      ]
+    },
+    {
+      "id": "log-035",
+      "group": "Logs",
+      "name": "35. Transmitting Codes",
+      "steps": [
+        "03-intensive-care-2-morgue"
+      ]
+    },
+    {
+      "id": "log-036",
+      "group": "Logs",
+      "name": "36. Go to Engineering",
+      "steps": [
+        "03-intensive-care-2-level-1"
+      ]
+    },
+    {
+      "id": "log-037",
+      "group": "Logs",
+      "name": "37. It’s Mine",
+      "steps": [
+        "04-course-correction-1-hangar"
+      ]
+    },
+    {
+      "id": "log-038",
+      "group": "Logs",
+      "name": "38. Growth",
+      "steps": [
+        "04-course-correction-1-control-room"
+      ]
+    },
+    {
+      "id": "log-039",
+      "group": "Logs",
+      "name": "39. Temple’s Log 01",
+      "steps": [
+        "04-course-correction-1-control-room"
+      ]
+    },
+    {
+      "id": "log-040",
+      "group": "Logs",
+      "name": "40. Engine Diagnostics",
+      "steps": [
+        "04-course-correction-1-control-room"
+      ]
+    },
+    {
+      "id": "log-041",
+      "group": "Logs",
+      "name": "41. His Own Teeth",
+      "steps": [
+        "04-course-correction-1-ripper"
+      ]
+    },
+    {
+      "id": "log-042",
+      "group": "Logs",
+      "name": "42. Temple’s Log 02",
+      "steps": [
+        "04-course-correction-1-south"
+      ]
+    },
+    {
+      "id": "log-043",
+      "group": "Logs",
+      "name": "43. Kendra is Alive",
+      "steps": [
+        "04-course-correction-1-south"
+      ]
+    },
+    {
+      "id": "log-044",
+      "group": "Logs",
+      "name": "44. Engines are Refueled",
+      "steps": [
+        "04-course-correction-1-south"
+      ]
+    },
+    {
+      "id": "log-045",
+      "group": "Logs",
+      "name": "45. Chaos",
+      "steps": [
+        "04-course-correction-1-decontamination"
+      ]
+    },
+    {
+      "id": "log-046",
+      "group": "Logs",
+      "name": "46. Rig Transcript",
+      "steps": [
+        "04-course-correction-1-decontamination"
+      ]
+    },
+    {
+      "id": "log-047",
+      "group": "Logs",
+      "name": "47. Centrifuge is Online",
+      "steps": [
+        "04-course-correction-1-centrifuge"
+      ]
+    },
+    {
+      "id": "log-048",
+      "group": "Logs",
+      "name": "48. They Found an Artifact",
+      "steps": [
+        "04-course-correction-1-centrifuge"
+      ]
+    },
+    {
+      "id": "log-049",
+      "group": "Logs",
+      "name": "49. Temple’s Log 03",
+      "steps": [
+        "05-course-correction-2-flamethrower"
+      ]
+    },
+    {
+      "id": "log-050",
+      "group": "Logs",
+      "name": "50. Go to the Bridge",
+      "steps": [
+        "05-course-correction-2-engine-room"
+      ]
+    },
+    {
+      "id": "log-051",
+      "group": "Logs",
+      "name": "51. Nicole?",
+      "steps": [
+        "05-course-correction-2-engine-room"
+      ]
+    },
+    {
+      "id": "log-052",
+      "group": "Logs",
+      "name": "52. The Marker",
+      "steps": [
+        "06-obliteration-1-meet-hammond"
+      ]
+    },
+    {
+      "id": "log-053",
+      "group": "Logs",
+      "name": "53. Bridge Attack",
+      "steps": [
+        "06-obliteration-1-meet-hammond"
+      ]
+    },
+    {
+      "id": "log-054",
+      "group": "Logs",
+      "name": "54. Eckhardt’s Clearance",
+      "steps": [
+        "06-obliteration-1-meet-hammond"
+      ]
+    },
+    {
+      "id": "log-055",
+      "group": "Logs",
+      "name": "55. More Time",
+      "steps": [
+        "06-obliteration-1-meet-hammond"
+      ]
+    },
+    {
+      "id": "log-056",
+      "group": "Logs",
+      "name": "56. Shoot It In the Back",
+      "steps": [
+        "06-obliteration-1-brute"
+      ]
+    },
+    {
+      "id": "log-057",
+      "group": "Logs",
+      "name": "57. Captain’s Fate",
+      "steps": [
+        "06-obliteration-1-security-room"
+      ]
+    },
+    {
+      "id": "log-058",
+      "group": "Logs",
+      "name": "58. Electrical Fault",
+      "steps": [
+        "06-obliteration-1-records"
+      ]
+    },
+    {
+      "id": "log-059",
+      "group": "Logs",
+      "name": "59. Tracking Infection",
+      "steps": [
+        "06-obliteration-1-mining-admin"
+      ]
+    },
+    {
+      "id": "log-060",
+      "group": "Logs",
+      "name": "60. Mining Admin Rerouted",
+      "steps": [
+        "06-obliteration-1-mining-admin"
+      ]
+    },
+    {
+      "id": "log-061",
+      "group": "Logs",
+      "name": "61. Believers",
+      "steps": [
+        "07-obliteration-2-break-room"
+      ]
+    },
+    {
+      "id": "log-062",
+      "group": "Logs",
+      "name": "62. Unitology Article",
+      "steps": [
+        "07-obliteration-2-break-room"
+      ]
+    },
+    {
+      "id": "log-063",
+      "group": "Logs",
+      "name": "63. Unknown",
+      "steps": [
+        "07-obliteration-2-break-room"
+      ]
+    },
+    {
+      "id": "log-064",
+      "group": "Logs",
+      "name": "64. Strange Shanty",
+      "steps": [
+        "07-obliteration-2-break-room"
+      ]
+    },
+    {
+      "id": "log-065",
+      "group": "Logs",
+      "name": "65. Watch the Outlets",
+      "steps": [
+        "07-obliteration-2-electrical"
+      ]
+    },
+    {
+      "id": "log-066",
+      "group": "Logs",
+      "name": "66. Med-Sci Reports",
+      "steps": [
+        "07-obliteration-2-electrical"
+      ]
+    },
+    {
+      "id": "log-067",
+      "group": "Logs",
+      "name": "67. Looking for Elizabeth",
+      "steps": [
+        "07-obliteration-2-water"
+      ]
+    },
+    {
+      "id": "log-068",
+      "group": "Logs",
+      "name": "68. Manual Targeting?",
+      "steps": [
+        "07-obliteration-2-water"
+      ]
+    },
+    {
+      "id": "log-069",
+      "group": "Logs",
+      "name": "69. Water Purification",
+      "steps": [
+        "22-ng-chapter-4-water-first"
+      ]
+    },
+    {
+      "id": "log-070",
+      "group": "Logs",
+      "name": "70. Sync the ADS Cannons",
+      "steps": [
+        "07-obliteration-2-eva-room"
+      ]
+    },
+    {
+      "id": "log-071",
+      "group": "Logs",
+      "name": "71. Hold On",
+      "steps": [
+        "07-obliteration-2-eva-room"
+      ]
+    },
+    {
+      "id": "log-072",
+      "group": "Logs",
+      "name": "72. Follow Nicole’s Signal",
+      "steps": [
+        "08-lethal-devotion-suit-3"
+      ]
+    },
+    {
+      "id": "log-073",
+      "group": "Logs",
+      "name": "73. Locked In",
+      "steps": [
+        "08-lethal-devotion-suit-3"
+      ]
+    },
+    {
+      "id": "log-074",
+      "group": "Logs",
+      "name": "74. Mercer’s Volunteer",
+      "steps": [
+        "08-lethal-devotion-to-the-lab"
+      ]
+    },
+    {
+      "id": "log-075",
+      "group": "Logs",
+      "name": "75. Open the Door!",
+      "steps": [
+        "08-lethal-devotion-first-hunt"
+      ]
+    },
+    {
+      "id": "log-076",
+      "group": "Logs",
+      "name": "76. Hunted",
+      "steps": [
+        "08-lethal-devotion-first-hunt"
+      ]
+    },
+    {
+      "id": "log-077",
+      "group": "Logs",
+      "name": "77. Dr. Kyne’s Dementia",
+      "steps": [
+        "08-lethal-devotion-line-gun"
+      ]
+    },
+    {
+      "id": "log-078",
+      "group": "Logs",
+      "name": "78. Sterile Instruments",
+      "steps": [
+        "08-lethal-devotion-line-gun"
+      ]
+    },
+    {
+      "id": "log-079",
+      "group": "Logs",
+      "name": "79. Harris’s Choice",
+      "steps": [
+        "08-lethal-devotion-line-gun"
+      ]
+    },
+    {
+      "id": "log-080",
+      "group": "Logs",
+      "name": "80. Mercer’s Journal",
+      "steps": [
+        "08-lethal-devotion-line-gun"
+      ]
+    },
+    {
+      "id": "log-081",
+      "group": "Logs",
+      "name": "81. Our Air Supply",
+      "steps": [
+        "08-lethal-devotion-gas"
+      ]
+    },
+    {
+      "id": "log-082",
+      "group": "Logs",
+      "name": "82. Get to Cryogenics",
+      "steps": [
+        "08-lethal-devotion-gas"
+      ]
+    },
+    {
+      "id": "log-083",
+      "group": "Logs",
+      "name": "83. Go to Hydroponics",
+      "steps": [
+        "08-lethal-devotion-cryogenics"
+      ]
+    },
+    {
+      "id": "log-084",
+      "group": "Logs",
+      "name": "84. Hydroponics Access",
+      "steps": [
+        "09-environmental-hazard-1-malpractice"
+      ]
+    },
+    {
+      "id": "log-085",
+      "group": "Logs",
+      "name": "85. A Tissue Sample",
+      "steps": [
+        "09-environmental-hazard-1-malpractice"
+      ]
+    },
+    {
+      "id": "log-086",
+      "group": "Logs",
+      "name": "86. Find a Workstation",
+      "steps": [
+        "09-environmental-hazard-1-tram-tunnel"
+      ]
+    },
+    {
+      "id": "log-087",
+      "group": "Logs",
+      "name": "87. Cross’s Log 01",
+      "steps": [
+        "09-environmental-hazard-1-tram-tunnel"
+      ]
+    },
+    {
+      "id": "log-088",
+      "group": "Logs",
+      "name": "88. Go to Food Storage",
+      "steps": [
+        "09-environmental-hazard-1-enzyme"
+      ]
+    },
+    {
+      "id": "log-089",
+      "group": "Logs",
+      "name": "89. Inject the Wheezers",
+      "steps": [
+        "24-ng-chapter-6-food-storage-first"
+      ]
+    },
+    {
+      "id": "log-090",
+      "group": "Logs",
+      "name": "90. The Leviathan",
+      "steps": [
+        "09-environmental-hazard-1-enzyme"
+      ]
+    },
+    {
+      "id": "log-091",
+      "group": "Logs",
+      "name": "91. Cross’s Log 02",
+      "steps": [
+        "09-environmental-hazard-1-force-gun"
+      ]
+    },
+    {
+      "id": "log-092",
+      "group": "Logs",
+      "name": "92. Use the Enzyme",
+      "steps": [
+        "09-environmental-hazard-1-wheezer-1"
+      ]
+    },
+    {
+      "id": "log-093",
+      "group": "Logs",
+      "name": "93. Jacob and Nicole",
+      "steps": [
+        "09-environmental-hazard-1-wheezer-1"
+      ]
+    },
+    {
+      "id": "log-094",
+      "group": "Logs",
+      "name": "94. Corruption",
+      "steps": [
+        "09-environmental-hazard-1-wheezer-2"
+      ]
+    },
+    {
+      "id": "log-095",
+      "group": "Logs",
+      "name": "95. Help Me…",
+      "steps": [
+        "09-environmental-hazard-1-wheezer-4"
+      ]
+    },
+    {
+      "id": "log-096",
+      "group": "Logs",
+      "name": "96. Ghosts on the Monitor",
+      "steps": [
+        "10-environmental-hazard-2-holts-rig"
+      ]
+    },
+    {
+      "id": "log-097",
+      "group": "Logs",
+      "name": "97. Cross’s Log 03",
+      "steps": [
+        "10-environmental-hazard-2-wheezers-5-6"
+      ]
+    },
+    {
+      "id": "log-098",
+      "group": "Logs",
+      "name": "98. Corporate Assholes",
+      "steps": [
+        "10-environmental-hazard-2-tower"
+      ]
+    },
+    {
+      "id": "log-099",
+      "group": "Logs",
+      "name": "99. Technical Manual",
+      "steps": [
+        "10-environmental-hazard-2-tubes"
+      ]
+    },
+    {
+      "id": "log-100",
+      "group": "Logs",
+      "name": "100. I Need You",
+      "steps": [
+        "10-environmental-hazard-2-wheezers-7-8"
+      ]
+    },
+    {
+      "id": "log-101",
+      "group": "Logs",
+      "name": "101. Space the Leviathan",
+      "steps": [
+        "10-environmental-hazard-2-wheezers-5-6"
+      ]
+    },
+    {
+      "id": "log-102",
+      "group": "Logs",
+      "name": "102. Bad Ideas",
+      "steps": [
+        "10-environmental-hazard-2-leviathan"
+      ]
+    },
+    {
+      "id": "log-103",
+      "group": "Logs",
+      "name": "103. Finish It Off!",
+      "steps": [
+        "10-environmental-hazard-2-leviathan"
+      ]
+    },
+    {
+      "id": "log-104",
+      "group": "Logs",
+      "name": "104. Head Back Inside",
+      "steps": [
+        "10-environmental-hazard-2-leviathan"
+      ]
+    },
+    {
+      "id": "log-105",
+      "group": "Logs",
+      "name": "105. The SOS Beacon",
+      "steps": [
+        "10-environmental-hazard-2-leave"
+      ]
+    },
+    {
+      "id": "log-106",
+      "group": "Logs",
+      "name": "106. Go to the Mining Deck",
+      "steps": [
+        "10-environmental-hazard-2-leave"
+      ]
+    },
+    {
+      "id": "log-107",
+      "group": "Logs",
+      "name": "107. Hammond’s Return",
+      "steps": [
+        "11-into-the-void-1-first-room"
+      ]
+    },
+    {
+      "id": "log-108",
+      "group": "Logs",
+      "name": "108. Custom Lockdown",
+      "steps": [
+        "25-ng-chapter-7-custom-lockdown"
+      ]
+    },
+    {
+      "id": "log-109",
+      "group": "Logs",
+      "name": "109. Weird Malfunctions",
+      "steps": [
+        "11-into-the-void-1-lift-fight"
+      ]
+    },
+    {
+      "id": "log-110",
+      "group": "Logs",
+      "name": "110. Ore Storage Report",
+      "steps": [
+        "11-into-the-void-1-lasers"
+      ]
+    },
+    {
+      "id": "log-111",
+      "group": "Logs",
+      "name": "111. Miner’s Log",
+      "steps": [
+        "11-into-the-void-1-mining-control"
+      ]
+    },
+    {
+      "id": "log-112",
+      "group": "Logs",
+      "name": "112. Mining Progress",
+      "steps": [
+        "11-into-the-void-1-mining-control"
+      ]
+    },
+    {
+      "id": "log-113",
+      "group": "Logs",
+      "name": "113. Launch Tubes Sealed",
+      "steps": [
+        "11-into-the-void-1-mining-control"
+      ]
+    },
+    {
+      "id": "log-114",
+      "group": "Logs",
+      "name": "114. Dr. Kyne’s Hostage",
+      "steps": [
+        "11-into-the-void-1-deck-b"
+      ]
+    },
+    {
+      "id": "log-115",
+      "group": "Logs",
+      "name": "115. Fail-Safes",
+      "steps": [
+        "11-into-the-void-1-processing"
+      ]
+    },
+    {
+      "id": "log-116",
+      "group": "Logs",
+      "name": "116. Supervisor’s Choice",
+      "steps": [
+        "11-into-the-void-1-dallas"
+      ]
+    },
+    {
+      "id": "log-117",
+      "group": "Logs",
+      "name": "117. Found the Admin’s Rig",
+      "steps": [
+        "11-into-the-void-1-dallas"
+      ]
+    },
+    {
+      "id": "log-118",
+      "group": "Logs",
+      "name": "118. Through the Vents",
+      "steps": [
+        "12-into-the-void-2-secure-storage"
+      ]
+    },
+    {
+      "id": "log-119",
+      "group": "Logs",
+      "name": "119. Nicole and Dr. Kyne",
+      "steps": [
+        "12-into-the-void-2-secure-storage"
+      ]
+    },
+    {
+      "id": "log-120",
+      "group": "Logs",
+      "name": "120. Thank You, Isaac",
+      "steps": [
+        "12-into-the-void-2-secure-storage"
+      ]
+    },
+    {
+      "id": "log-121",
+      "group": "Logs",
+      "name": "121. Found the SOS Beacon",
+      "steps": [
+        "12-into-the-void-2-workshop"
+      ]
+    },
+    {
+      "id": "log-122",
+      "group": "Logs",
+      "name": "122. Launch the Asteroid",
+      "steps": [
+        "12-into-the-void-2-suit-4"
+      ]
+    },
+    {
+      "id": "log-123",
+      "group": "Logs",
+      "name": "123. Gravity Tethers",
+      "steps": [
+        "12-into-the-void-2-asteroid"
+      ]
+    },
+    {
+      "id": "log-124",
+      "group": "Logs",
+      "name": "124. Beacon is Away",
+      "steps": [
+        "12-into-the-void-2-asteroid"
+      ]
+    },
+    {
+      "id": "log-125",
+      "group": "Logs",
+      "name": "125. Manual Override",
+      "steps": [
+        "12-into-the-void-2-escape"
+      ]
+    },
+    {
+      "id": "log-126",
+      "group": "Logs",
+      "name": "126. Go to Communications",
+      "steps": [
+        "12-into-the-void-2-escape"
+      ]
+    },
+    {
+      "id": "log-127",
+      "group": "Logs",
+      "name": "127. Chief Engineer’s Log",
+      "steps": [
+        "13-search-and-rescue-engineering"
+      ]
+    },
+    {
+      "id": "log-128",
+      "group": "Logs",
+      "name": "128. Chance for Rescue",
+      "steps": [
+        "13-search-and-rescue-atrium"
+      ]
+    },
+    {
+      "id": "log-129",
+      "group": "Logs",
+      "name": "129. Eavesdropper",
+      "steps": [
+        "13-search-and-rescue-atrium"
+      ]
+    },
+    {
+      "id": "log-130",
+      "group": "Logs",
+      "name": "130. Comm Array Error",
+      "steps": [
+        "13-search-and-rescue-comms-control"
+      ]
+    },
+    {
+      "id": "log-131",
+      "group": "Logs",
+      "name": "131. Mayday",
+      "steps": [
+        "13-search-and-rescue-comms-control"
+      ]
+    },
+    {
+      "id": "log-132",
+      "group": "Logs",
+      "name": "132. Open a Channel",
+      "steps": [
+        "13-search-and-rescue-array"
+      ]
+    },
+    {
+      "id": "log-133",
+      "group": "Logs",
+      "name": "133. First Contact",
+      "steps": [
+        "13-search-and-rescue-array"
+      ]
+    },
+    {
+      "id": "log-134",
+      "group": "Logs",
+      "name": "134. Hit the Manual Release",
+      "steps": [
+        "13-search-and-rescue-array"
+      ]
+    },
+    {
+      "id": "log-135",
+      "group": "Logs",
+      "name": "135. The Comms Relay Crew",
+      "steps": [
+        "13-search-and-rescue-gondola"
+      ]
+    },
+    {
+      "id": "log-136",
+      "group": "Logs",
+      "name": "136. Big Problems",
+      "steps": [
+        "13-search-and-rescue-gondola"
+      ]
+    },
+    {
+      "id": "log-137",
+      "group": "Logs",
+      "name": "137. Deploy the Antenna",
+      "steps": [
+        "13-search-and-rescue-remnant"
+      ]
+    },
+    {
+      "id": "log-138",
+      "group": "Logs",
+      "name": "138. Collision Imminent",
+      "steps": [
+        "13-search-and-rescue-prepare"
+      ]
+    },
+    {
+      "id": "log-139",
+      "group": "Logs",
+      "name": "139. No Survivors",
+      "steps": [
+        "13-search-and-rescue-prepare"
+      ]
+    },
+    {
+      "id": "log-140",
+      "group": "Logs",
+      "name": "140. Get to the Valor",
+      "steps": [
+        "13-search-and-rescue-prepare"
+      ]
+    },
+    {
+      "id": "log-141",
+      "group": "Logs",
+      "name": "141. Hammond on the Bridge",
+      "steps": [
+        "13-search-and-rescue-cross"
+      ]
+    },
+    {
+      "id": "log-142",
+      "group": "Logs",
+      "name": "142. Eject the Warhead",
+      "steps": [
+        "14-dead-on-arrival-briefing"
+      ]
+    },
+    {
+      "id": "log-143",
+      "group": "Logs",
+      "name": "143. Transformed Soldiers",
+      "steps": [
+        "14-dead-on-arrival-briefing"
+      ]
+    },
+    {
+      "id": "log-144",
+      "group": "Logs",
+      "name": "144. Orders",
+      "steps": [
+        "14-dead-on-arrival-briefing"
+      ]
+    },
+    {
+      "id": "log-145",
+      "group": "Logs",
+      "name": "145. Alien Boarders",
+      "steps": [
+        "14-dead-on-arrival-briefing"
+      ]
+    },
+    {
+      "id": "log-146",
+      "group": "Logs",
+      "name": "146. Dr. Kyne",
+      "steps": [
+        "14-dead-on-arrival-torpedo"
+      ]
+    },
+    {
+      "id": "log-147",
+      "group": "Logs",
+      "name": "147. Why Bring a Nuke?",
+      "steps": [
+        "14-dead-on-arrival-torpedo"
+      ]
+    },
+    {
+      "id": "log-148",
+      "group": "Logs",
+      "name": "148. He’s Alive",
+      "steps": [
+        "14-dead-on-arrival-infirmary"
+      ]
+    },
+    {
+      "id": "log-149",
+      "group": "Logs",
+      "name": "149. Dead on Arrival",
+      "steps": [
+        "14-dead-on-arrival-cargo-bay"
+      ]
+    },
+    {
+      "id": "log-150",
+      "group": "Logs",
+      "name": "150. Go! Go!",
+      "steps": [
+        "14-dead-on-arrival-escape"
+      ]
+    },
+    {
+      "id": "log-151",
+      "group": "Logs",
+      "name": "151. Go to the Crew Deck",
+      "steps": [
+        "14-dead-on-arrival-escape"
+      ]
+    },
+    {
+      "id": "log-152",
+      "group": "Logs",
+      "name": "152. Working Discreetly",
+      "steps": [
+        "15-override-tour-malpractice"
+      ]
+    },
+    {
+      "id": "log-153",
+      "group": "Logs",
+      "name": "153. The Marker is Active",
+      "steps": [
+        "16-end-of-days-1-common-area"
+      ]
+    },
+    {
+      "id": "log-154",
+      "group": "Logs",
+      "name": "154. Z-Ball Rules",
+      "steps": [
+        "16-end-of-days-1-common-area"
+      ]
+    },
+    {
+      "id": "log-155",
+      "group": "Logs",
+      "name": "155. Thank You Doctor",
+      "steps": [
+        "16-end-of-days-1-standard-quarters"
+      ]
+    },
+    {
+      "id": "log-156",
+      "group": "Logs",
+      "name": "156. Get to the Shuttle",
+      "steps": [
+        "16-end-of-days-1-standard-quarters"
+      ]
+    },
+    {
+      "id": "log-157",
+      "group": "Logs",
+      "name": "157. More than Sacrifices",
+      "steps": [
+        "17-end-of-days-2-executive"
+      ]
+    },
+    {
+      "id": "log-158",
+      "group": "Logs",
+      "name": "158. Planetary Mining – An Investor’s Guide",
+      "steps": [
+        "17-end-of-days-2-executive"
+      ]
+    },
+    {
+      "id": "log-159",
+      "group": "Logs",
+      "name": "159. Eternal Rest",
+      "steps": [
+        "17-end-of-days-2-executive"
+      ]
+    },
+    {
+      "id": "log-160",
+      "group": "Logs",
+      "name": "160. White’s List",
+      "steps": [
+        "17-end-of-days-2-executive"
+      ]
+    },
+    {
+      "id": "log-161",
+      "group": "Logs",
+      "name": "161. Nexus Organism",
+      "steps": [
+        "17-end-of-days-2-steward"
+      ]
+    },
+    {
+      "id": "log-162",
+      "group": "Logs",
+      "name": "162. Mercer is Close",
+      "steps": [
+        "17-end-of-days-2-marker"
+      ]
+    },
+    {
+      "id": "log-163",
+      "group": "Logs",
+      "name": "163. Retrieve the Marker",
+      "steps": [
+        "17-end-of-days-2-hunter"
+      ]
+    },
+    {
+      "id": "log-164",
+      "group": "Logs",
+      "name": "164. Get to Cargo",
+      "steps": [
+        "18-alternate-solutions-peng"
+      ]
+    },
+    {
+      "id": "log-165",
+      "group": "Logs",
+      "name": "165. Last Word",
+      "steps": [
+        "18-alternate-solutions-suspension"
+      ]
+    },
+    {
+      "id": "log-166",
+      "group": "Logs",
+      "name": "166. Wish Me Luck",
+      "steps": [
+        "18-alternate-solutions-crane"
+      ]
+    },
+    {
+      "id": "log-167",
+      "group": "Logs",
+      "name": "167. He’s Here",
+      "steps": [
+        "18-alternate-solutions-crane"
+      ]
+    },
+    {
+      "id": "log-168",
+      "group": "Logs",
+      "name": "168. Arrival",
+      "steps": [
+        "18-alternate-solutions-hangar"
+      ]
+    },
+    {
+      "id": "log-169",
+      "group": "Logs",
+      "name": "169. Loading Procedure",
+      "steps": [
+        "18-alternate-solutions-hangar"
+      ]
+    },
+    {
+      "id": "log-170",
+      "group": "Logs",
+      "name": "170. Safety First",
+      "steps": [
+        "18-alternate-solutions-hangar"
+      ]
+    },
+    {
+      "id": "log-171",
+      "group": "Logs",
+      "name": "171. Let Him In",
+      "steps": [
+        "18-alternate-solutions-hangar"
+      ]
+    },
+    {
+      "id": "log-172",
+      "group": "Logs",
+      "name": "172. Betrayal",
+      "steps": [
+        "18-alternate-solutions-flight-control"
+      ]
+    },
+    {
+      "id": "log-173",
+      "group": "Logs",
+      "name": "173. Nicole’s Return",
+      "steps": [
+        "18-alternate-solutions-flight-control"
+      ]
+    },
+    {
+      "id": "log-174",
+      "group": "Logs",
+      "name": "174. We Lost Her",
+      "steps": [
+        "18-alternate-solutions-flight-control"
+      ]
+    },
+    {
+      "id": "log-175",
+      "group": "Logs",
+      "name": "175. Retrieval Order",
+      "steps": [
+        "19-dead-space-landing"
+      ]
+    },
+    {
+      "id": "log-176",
+      "group": "Logs",
+      "name": "176. They Left Us",
+      "steps": [
+        "19-dead-space-landing"
+      ]
+    },
+    {
+      "id": "log-177",
+      "group": "Logs",
+      "name": "177. There’s A Dead Space",
+      "steps": [
+        "19-dead-space-server-room"
+      ]
+    },
+    {
+      "id": "log-178",
+      "group": "Logs",
+      "name": "178. Do You Miss Them?",
+      "steps": [
+        "19-dead-space-supply-depot"
+      ]
+    },
+    {
+      "id": "log-179",
+      "group": "Logs",
+      "name": "179. Groundside Tether",
+      "steps": [
+        "19-dead-space-supply-depot"
+      ]
+    },
+    {
+      "id": "log-180",
+      "group": "Logs",
+      "name": "180. Power is Restored",
+      "steps": [
+        "19-dead-space-tether-control"
+      ]
+    },
+    {
+      "id": "log-181",
+      "group": "Logs",
+      "name": "181. Return the Marker!",
+      "steps": [
+        "19-dead-space-excavation"
+      ]
+    },
+    {
+      "id": "log-182",
+      "group": "Logs",
+      "name": "182. Recombination Study",
+      "steps": [
+        "19-dead-space-excavation"
+      ]
+    },
+    {
+      "id": "log-183",
+      "group": "Logs",
+      "name": "183. Nicole’s Farewell",
+      "steps": [
+        "19-dead-space-excavation"
+      ]
+    },
+    {
+      "id": "log-184",
+      "group": "Logs",
+      "name": "184. Completion log 1",
+      "steps": [
+        "20-ng-chapters-1-2-start"
+      ]
+    },
+    {
+      "id": "log-185",
+      "group": "Logs",
+      "name": "185. Completion log 2",
+      "steps": [
+        "20-ng-chapters-1-2-start"
+      ]
+    },
+    {
+      "id": "log-186",
+      "group": "Logs",
+      "name": "186. Completion log 3",
+      "steps": [
+        "20-ng-chapters-1-2-start"
+      ]
+    },
+    {
+      "id": "log-187",
+      "group": "Logs",
+      "name": "187. Completion log 4",
+      "steps": [
+        "20-ng-chapters-1-2-start"
+      ]
+    },
+    {
+      "id": "log-188",
+      "group": "Logs",
+      "name": "188. Completion log 5",
+      "steps": [
+        "20-ng-chapters-1-2-start"
+      ]
+    }
+  ]
+}

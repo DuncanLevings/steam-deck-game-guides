@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "id": "dead-space",
+  "title": "Dead Space",
+  "series": "dead-space",
+  "platform": "pc",
+  "edition": "Steam, 2023 remake",
+  "status": "complete",
+  "writtenThrough": "38-im-chapters-11-12",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Windows PC, streamed with Sunshine and Moonlight",
+    "compat": "unknown",
+    "notes": "The PC runs the game and the Deck shows it, so you need the PC on and a good home network. Streaming has not been tested yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard, then Impossible",
+    "notes": "Impossible uses Hard's damage settings, with one save slot, no autosave and one life."
+  },
+  "theme": {
+    "family": "dead-space"
+  },
+  "cover": "media/cover.jpg",
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-new-arrivals",
+    "02-intensive-care-1",
+    "03-intensive-care-2",
+    "04-course-correction-1",
+    "05-course-correction-2",
+    "06-obliteration-1",
+    "07-obliteration-2",
+    "08-lethal-devotion",
+    "09-environmental-hazard-1",
+    "10-environmental-hazard-2",
+    "11-into-the-void-1",
+    "12-into-the-void-2",
+    "13-search-and-rescue",
+    "14-dead-on-arrival",
+    "15-override-tour",
+    "16-end-of-days-1",
+    "17-end-of-days-2",
+    "18-alternate-solutions",
+    "19-dead-space",
+    "20-ng-chapters-1-2",
+    "21-ng-chapter-3",
+    "22-ng-chapter-4",
+    "23-ng-chapter-5",
+    "24-ng-chapter-6",
+    "25-ng-chapter-7",
+    "26-ng-chapters-8-9",
+    "27-ng-chapter-10",
+    "28-ng-chapter-11",
+    "29-ng-chapter-12",
+    "30-im-chapters-1-2",
+    "31-im-chapter-3",
+    "32-im-chapter-4",
+    "33-im-chapter-5",
+    "34-im-chapter-6",
+    "35-im-chapter-7",
+    "36-im-chapters-8-9",
+    "37-im-chapter-10",
+    "38-im-chapters-11-12"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-stasis-and-kinesis",
+    "04-weapons",
+    "05-upgrades",
+    "06-suits-shop-credits",
+    "07-exploration",
+    "08-zero-gravity",
+    "09-enemies",
+    "10-side-missions",
+    "11-new-game-plus",
+    "12-impossible"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "how",
+        "best"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "how",
+        "best",
+        "parts"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "How it works",
+          "kind": "text"
+        },
+        {
+          "key": "best",
+          "label": "Best for",
+          "kind": "text"
+        },
+        {
+          "key": "parts",
+          "label": "Upgrades",
+          "kind": "text"
+        },
+        {
+          "key": "nodes",
+          "label": "Nodes to fill",
+          "kind": "number"
+        },
+        {
+          "key": "ammo",
+          "label": "Ammo price each",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "title": "Weapon upgrades",
+      "file": "data/upgrades.json",
+      "summaryFields": [
+        "weapon",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "weapon",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Weapon",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Source",
+          "kind": "enum"
+        }
+      ]
+    },
+    {
+      "id": "schematics",
+      "title": "Schematics",
+      "file": "data/schematics.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "cut",
+        "use"
+      ],
+      "searchFields": [
+        "name",
+        "attack",
+        "cut",
+        "use"
+      ],
+      "fields": [
+        {
+          "key": "attack",
+          "label": "Attack",
+          "kind": "text"
+        },
+        {
+          "key": "cut",
+          "label": "What to hit",
+          "kind": "text"
+        },
+        {
+          "key": "use",
+          "label": "Best tools",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Items and prices",
+      "file": "data/items.json",
+      "summaryFields": [
+        "use",
+        "sell"
+      ],
+      "searchFields": [
+        "name",
+        "use"
+      ],
+      "fields": [
+        {
+          "key": "use",
+          "label": "Use",
+          "kind": "text"
+        },
+        {
+          "key": "buy",
+          "label": "Buy",
+          "kind": "number"
+        },
+        {
+          "key": "sell",
+          "label": "Sell",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "nodes",
+      "title": "Power Nodes",
+      "file": "data/nodes.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "logs",
+      "title": "Logs",
+      "file": "data/logs.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "fragments",
+      "title": "Marker Fragments",
+      "file": "data/fragments.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

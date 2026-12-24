@@ -12,3 +12,5 @@ Private library: `source-notes/` (git-ignored). Coverage and where each fact liv
 | F01 | Intake findings (OpenRAC, PCSX2, scope) | intake-findings.md | complete | Runtime and scope facts with URLs |
 
 Missing material: none blocking. Not decodable in the pass 2 budget (data.md §5): Ranger mission logic (S001's prizes used), planet-unlock order (S001's chart), ship upgrade prices (S001), story-boss replays.
+
+| S003 | odino, "In-Depth FAQ on Qwark Vid-Comics" v1.29 (2005), GameFAQs | `source-notes/raw/S003-vid-comics-faq-p01.md` (private) | Owner paste 2026-12-24. Token, health-upgrade and time-trial routes for comics 1–5, Museum note. PAL-based; author says no regional differences. |

@@ -38,7 +38,7 @@ Located from `weapon_level_up` (0x416640: `lui 0x2C / addiu 0x5640`, row × 240)
 | +0x86 | bolts per round ×10, used when the vendor is opened in mode 4 | 0x4B8C7C, 0x4BECBC, `vendor_open` 0x4B7A08 |
 | +0x88 / +0x8A / +0x8E | pickup amount / max ammo / starting ammo | row data |
 
-**Price rule.** Only the current row's +0x7C is charged. The Mega row's price is the V5 row's +0x7C (copied by 0x417810). A Mega row is offered only **in Challenge Mode**, for an owned weapon at V5, never for item 151 (RY3NO) (`vendor_weapon_list` 0x4B6E88). Buying Mega (`weapon_buy_mega` 0x4176F8) sets level 6 (row level 5), fills ammo, resets weapon XP to 0. Outside Challenge Mode a V5 weapon gets no kill XP (`moby_killed` 0x4412D0).
+**Price rule.** Only the current row's +0x7C is charged. The Mega row's price is the V5 row's +0x7C (copied by 0x417810). Note 2026-12-24 (Stage 5 audit): the decoded V5 rows do not hold the Mega prices (e.g. the Shock Blaster V5 row holds 0); the Mega prices used everywhere are the Mega rows' own +0x7C values, so the copy direction in this sentence is unconfirmed. A Mega row is offered only **in Challenge Mode**, for an owned weapon at V5, never for item 151 (RY3NO) (`vendor_weapon_list` 0x4B6E88). Buying Mega (`weapon_buy_mega` 0x4176F8) sets level 6 (row level 5), fills ammo, resets weapon XP to 0. Outside Challenge Mode a V5 weapon gets no kill XP (`moby_killed` 0x4412D0).
 
 **UYA weapons** (XP is cumulative weapon XP for V1→V2, →V3, →V4, →V5; Mega→Giga, Giga→Omega):
 

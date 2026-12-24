@@ -5,8 +5,8 @@
   "series": "ratchet-and-clank",
   "platform": "ps2",
   "edition": "NTSC-U v1.00 (SCUS-97353)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "56-cm-finale",
   "goal": "full-100",
   "device": {
     "runsVia": "PCSX2",
@@ -22,9 +22,236 @@
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-veldin",
+    "02-florana",
+    "03-phoenix-vr",
+    "04-marcadia",
+    "05-vid-comic-1",
+    "06-annihilation-nation-1",
+    "07-vid-comic-2",
+    "08-aquatos",
+    "09-tyhrranosis",
+    "10-island-strike-training",
+    "11-daxx",
+    "12-annihilation-nation-2",
+    "13-vid-comic-3",
+    "14-obani-gemini",
+    "15-blackwater-city",
+    "16-marcadia-arena",
+    "17-holostar-studios",
+    "18-obani-draco",
+    "19-zeldrin-starport",
+    "20-vid-comic-4",
+    "21-metropolis",
+    "22-urban-storm",
+    "23-crash-site",
+    "24-vid-comic-5",
+    "25-aridia",
+    "26-daxx-qwarks-hideout",
+    "27-aquatos-sewers",
+    "28-koros",
+    "29-command-center",
+    "30-final-fight",
+    "31-arena-wrench",
+    "32-arena-champion",
+    "33-story-cleanup",
+    "34-cm-start",
+    "35-cm-phoenix-marcadia",
+    "36-cm-nation-1",
+    "37-cm-comic-2-aquatos",
+    "38-cm-tyhrranosis",
+    "39-cm-daxx-nation-2",
+    "40-cm-comic-3-obani-gemini",
+    "41-cm-blackwater-arena",
+    "42-cm-holostar-draco",
+    "43-cm-zeldrin-comic-4",
+    "44-cm-arena-sewers",
+    "45-cm-metropolis",
+    "46-cm-crash-site-comic-5",
+    "47-cm-aridia",
+    "48-cm-qwark-koros",
+    "49-cm-arena-final",
+    "50-cm-command-center",
+    "51-cm-ryno-riches",
+    "52-cm-omega-1",
+    "53-cm-omega-2",
+    "54-cm-omega-3",
+    "55-cm-museum",
+    "56-cm-finale"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-difficulty",
+    "04-weapons",
+    "05-gadgets-armour-items",
+    "06-collectibles",
+    "07-annihilation-nation",
+    "08-rangers-and-vr",
+    "09-vid-comics",
+    "10-special-sections",
+    "11-challenge-mode-and-money"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "price",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "v5",
+        "mega",
+        "omega"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "bought",
+          "label": "Bought in",
+          "kind": "text"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Ammo, bolts per round",
+          "kind": "text"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Most ammo held",
+          "kind": "text"
+        },
+        {
+          "key": "xpLevels",
+          "label": "Weapon XP for V2 / V3 / V4 / V5 (running total)",
+          "kind": "text"
+        },
+        {
+          "key": "xpToV5",
+          "label": "XP from V1 to V5",
+          "kind": "number"
+        },
+        {
+          "key": "v5",
+          "label": "Name at V5",
+          "kind": "text"
+        },
+        {
+          "key": "v5Reached",
+          "label": "Reaches V5 in",
+          "kind": "text"
+        },
+        {
+          "key": "mega",
+          "label": "Mega version (Challenge Mode)",
+          "kind": "text"
+        },
+        {
+          "key": "megaPrice",
+          "label": "Mega price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "megaBought",
+          "label": "Mega bought in",
+          "kind": "text"
+        },
+        {
+          "key": "gigaOmegaXp",
+          "label": "XP from Mega to Giga / to Omega",
+          "kind": "text"
+        },
+        {
+          "key": "omega",
+          "label": "Name at Omega",
+          "kind": "text"
+        },
+        {
+          "key": "omegaReached",
+          "label": "Reaches Omega in",
+          "kind": "text"
+        },
+        {
+          "key": "levels",
+          "label": "Levels",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "arena",
+      "title": "Annihilation Nation challenges",
+      "file": "data/arena.json",
+      "summaryFields": [
+        "kind",
+        "prize"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "unlock"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "unlock",
+          "label": "Unlock",
+          "kind": "text"
+        },
+        {
+          "key": "prize",
+          "label": "Prize, first win (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "secondPrize",
+          "label": "Second win (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "laterPrize",
+          "label": "Third win and after (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "cmPrize",
+          "label": "Challenge Mode, first win (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "won",
+          "label": "Won in",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

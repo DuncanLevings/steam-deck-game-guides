@@ -1,0 +1,149 @@
+{
+ "id": "enemies",
+ "entries": [
+  {
+   "tags": [],
+   "id": "slasher",
+   "name": "Slasher",
+   "firstSeen": "01-new-arrivals",
+   "attack": "Runs in and swings two arm blades",
+   "cut": "Both arms, or the legs when it runs",
+   "use": "Plasma Cutter"
+  },
+  {
+   "tags": [],
+   "id": "leaper",
+   "name": "Leaper",
+   "firstSeen": "01-new-arrivals",
+   "attack": "Jumps from range, crawls on its arms, whips its tail",
+   "cut": "Arms or tail, just after it lands",
+   "use": "Plasma Cutter, Ripper"
+  },
+  {
+   "tags": [],
+   "id": "lurker",
+   "name": "Lurker",
+   "firstSeen": "02-intensive-care-1",
+   "attack": "Clings to walls and fires from three tentacles",
+   "cut": "All three tentacles, once they open",
+   "use": "Plasma Cutter, Pulse Rifle"
+  },
+  {
+   "tags": [],
+   "id": "infector",
+   "name": "Infector",
+   "firstSeen": "02-intensive-care-1",
+   "attack": "Flies to corpses and revives them. Can grab you",
+   "cut": "Kill it first. Break up corpses before the fight",
+   "use": "Pulse Rifle, Stasis first"
+  },
+  {
+   "tags": [],
+   "id": "swarmer",
+   "name": "Swarmer",
+   "firstSeen": "04-course-correction-1",
+   "attack": "Small ones in groups that cling to you",
+   "cut": "Burn them. Tap A to shake them off",
+   "use": "Flamethrower, canisters"
+  },
+  {
+   "tags": [],
+   "id": "pregnant",
+   "name": "Pregnant",
+   "firstSeen": "04-course-correction-1",
+   "attack": "Heavy Slasher with a belly full of Swarmers",
+   "cut": "Arms or legs. Never the belly",
+   "use": "Plasma Cutter"
+  },
+  {
+   "tags": [],
+   "id": "drag-tentacle",
+   "name": "Drag tentacle",
+   "firstSeen": "04-course-correction-1",
+   "attack": "Grabs your leg and pulls you into a hole. Fatal",
+   "cut": "The glowing yellow sac, at once",
+   "use": "Plasma Cutter, Pulse Rifle"
+  },
+  {
+   "tags": [],
+   "id": "brute",
+   "name": "Brute",
+   "firstSeen": "06-obliteration-1",
+   "attack": "Armoured charge and heavy blows",
+   "cut": "Glands on its back, after Stasis",
+   "use": "Contact Beam, Plasma Cutter"
+  },
+  {
+   "tags": [],
+   "id": "guardian",
+   "name": "Guardian",
+   "firstSeen": "08-lethal-devotion",
+   "attack": "Grows on a wall, launches pods. Going close is fatal",
+   "cut": "Its tentacles, from range",
+   "use": "Force Gun, canisters, Plasma Cutter"
+  },
+  {
+   "tags": [],
+   "id": "hunter",
+   "name": "Hunter",
+   "firstSeen": "08-lethal-devotion",
+   "attack": "Follows you through vents. Its limbs grow back",
+   "cut": "One leg, then Stasis, then leave",
+   "use": "Stasis. Don’t spend ammo"
+  },
+  {
+   "tags": [],
+   "id": "wheezer",
+   "name": "Wheezer",
+   "firstSeen": "09-environmental-hazard-1",
+   "attack": "Doesn’t attack. Poisons the air",
+   "cut": "Use the enzyme",
+   "use": "None"
+  },
+  {
+   "tags": [],
+   "id": "exploder",
+   "name": "Exploder",
+   "firstSeen": "09-environmental-hazard-1",
+   "attack": "Runs up and detonates the sac on its arm",
+   "cut": "The yellow sac, from far away",
+   "use": "Plasma Cutter, Pulse Rifle"
+  },
+  {
+   "tags": [],
+   "id": "spitter",
+   "name": "Spitter",
+   "firstSeen": "02-intensive-care-1",
+   "attack": "Spits from range, slashes up close",
+   "cut": "Arms, after Stasis",
+   "use": "Plasma Cutter"
+  },
+  {
+   "tags": [],
+   "id": "divider",
+   "name": "Divider",
+   "firstSeen": "13-search-and-rescue",
+   "attack": "Tall. Splits into small parts when it falls",
+   "cut": "Arms, then stomp or burn the parts",
+   "use": "Flamethrower, Contact Beam"
+  },
+  {
+   "tags": [],
+   "id": "twitcher",
+   "name": "Twitcher",
+   "firstSeen": "14-dead-on-arrival",
+   "attack": "Very fast soldier",
+   "cut": "Stasis first, or shoot the pack on its chest. Then arms",
+   "use": "Plasma Cutter, Line Gun"
+  },
+  {
+   "tags": [],
+   "id": "phantom",
+   "name": "Phantom",
+   "firstSeen": "20-ng-chapters-1-2",
+   "attack": "Dark, tougher version of a familiar enemy",
+   "cut": "Same cuts as the normal one, after Stasis",
+   "use": "Plasma Cutter"
+  }
+ ]
+}

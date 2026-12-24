@@ -1,0 +1,89 @@
+{
+ "id": "weapons",
+ "entries": [
+  {
+   "tags": [],
+   "id": "plasma-cutter",
+   "name": "Plasma Cutter",
+   "firstSeen": "01-new-arrivals",
+   "where": "Service Workshop bench, chapter 1",
+   "how": "Precise cut. Second mode turns the line.",
+   "best": "Everything. Cut limbs.",
+   "parts": "Cartridge Rack, Heat Accumulator, Weighted Blades",
+   "nodes": 23,
+   "ammo": 200
+  },
+  {
+   "tags": [],
+   "id": "pulse-rifle",
+   "name": "Pulse Rifle",
+   "firstSeen": "02-intensive-care-1",
+   "where": "Medical Tram Station, chapter 2",
+   "how": "Fast shots. Second mode places mines, or grenades with an upgrade.",
+   "best": "Swarms, tentacles, weak points",
+   "parts": "Kinetic Autoloader, P.C.S.I. Custom Magazine, High-Yield Grenades",
+   "nodes": 23,
+   "ammo": 50
+  },
+  {
+   "tags": [],
+   "id": "ripper",
+   "name": "Ripper",
+   "firstSeen": "04-course-correction-1",
+   "where": "Machine Shop floor, chapter 3",
+   "how": "Holds a spinning blade in front of you. Second mode launches it.",
+   "best": "One strong enemy in a corridor",
+   "parts": "Ricochet Tracer, Angled Launcher, Carbon-Fiber Blades",
+   "nodes": 23,
+   "ammo": 500
+  },
+  {
+   "tags": [],
+   "id": "flamethrower",
+   "name": "Flamethrower",
+   "firstSeen": "04-course-correction-1",
+   "where": "Corridor before Fuel Storage, chapter 3",
+   "how": "Burns and weakens every limb. Second mode lays a wall of fire.",
+   "best": "Swarmers, groups, Guardian pods",
+   "parts": "Gellified Hydrazine, Macroliter Fuel Tank, High-Pressure Nozzle",
+   "nodes": 25,
+   "ammo": 70
+  },
+  {
+   "tags": [],
+   "id": "contact-beam",
+   "name": "Contact Beam",
+   "firstSeen": "06-obliteration-1",
+   "where": "Records Office on the Bridge, chapter 4",
+   "how": "Held beam. Second mode is a blast for 3 ammo.",
+   "best": "Brutes, Guardians, tough enemies",
+   "parts": "Supersymmetry Tether, Diffraction Module, Portable Heliotron",
+   "nodes": 21,
+   "ammo": 400
+  },
+  {
+   "tags": [],
+   "id": "line-gun",
+   "name": "Line Gun",
+   "firstSeen": "08-lethal-devotion",
+   "where": "Emergency Equipment Storage, chapter 5",
+   "how": "Wide cut. Second mode sets a laser trap.",
+   "best": "Corridors, legs, two limbs at once",
+   "parts": "Ionized Capacitor, Precision Lasers, Photon Energizer",
+   "nodes": 24,
+   "ammo": 700
+  },
+  {
+   "tags": [],
+   "id": "force-gun",
+   "name": "Force Gun",
+   "firstSeen": "09-environmental-hazard-1",
+   "where": "West Seedling Room A, chapter 6",
+   "how": "Short blast that knocks down. Second mode pulls enemies together.",
+   "best": "Groups close to you, Guardians",
+   "parts": "Subsonic Oscillator, Gravitic Amplifier, Suspension Module",
+   "nodes": 23,
+   "ammo": 800
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "fable-anniversary",
+  "title": "Fable Anniversary",
+  "series": "fable",
+  "platform": "pc",
+  "edition": "Steam (app 288470, build 434572)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "great",
+    "notes": "Valve Verified. Recent Deck players report smooth runs on Proton 9 and 10. The mods are untested on the Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Heroic",
+    "notes": "The hardest setting, chosen at a new game."
+  },
+  "theme": {
+    "family": "fable"
+  },
+  "mods": [
+    {
+      "id": "freeroam",
+      "name": "Freeroam",
+      "version": "0.1",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/25",
+      "summary": "Removes invisible barriers. Other mods here need it.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "redux",
+      "name": "FA: REDUX",
+      "aliases": [
+        "REDUX",
+        "Fable Anniversary - REDUX"
+      ],
+      "version": "2.2",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/40",
+      "summary": "Rebalances the whole game, restores cut content, and adds chests and enemies.",
+      "changes": [
+        "rebalance",
+        "new-content",
+        "difficulty"
+      ],
+      "requires": [
+        "freeroam"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "post-game-encounters",
+      "name": "Post-Game Encounters",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/74",
+      "summary": "Four hard optional fights after the final boss.",
+      "changes": [
+        "new-content"
+      ],
+      "requires": [
+        "freeroam"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "camera-wobble-fix",
+      "name": "Camera Wobble Fix",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/90",
+      "summary": "Stops the camera swaying from side to side.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "knothole-npc-fix",
+      "name": "Knothole Glade Missing NPC Fix",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/86",
+      "summary": "Prevents a bug that can make a property impossible to buy.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "fa-configurator",
+      "name": "FA Configurator",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/105",
+      "summary": "Field of view, HUD options and a quick-select wheel.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "albion-deeds",
+      "name": "Albion Deeds",
+      "url": "https://www.nexusmods.com/fableanniversary/mods/106",
+      "summary": "Lets you buy occupied houses and shops without killing anyone.",
+      "changes": [
+        "qol",
+        "rebalance"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-birthday-gift",
+    "02-guild-training",
+    "03-wasp-menace",
+    "04-orchard-farm",
+    "05-darkwood",
+    "06-oakvale",
+    "07-hobbe-cave",
+    "08-twinblade",
+    "09-camp-jobs",
+    "10-witchwood",
+    "11-white-balverine",
+    "12-arena",
+    "13-grey-house",
+    "14-bowerstone-jail",
+    "15-lady-grey",
+    "16-lychfield",
+    "17-silver-round",
+    "18-bargate-prison",
+    "19-hook-coast",
+    "20-two-temples",
+    "21-jack-of-blades",
+    "22-fire-heart",
+    "23-northern-wastes",
+    "24-souls",
+    "25-all-keys",
+    "26-farm-strength-1",
+    "27-farm-strength-2",
+    "28-final-battle",
+    "29-encounters",
+    "30-max-1",
+    "31-max-2",
+    "32-max-3",
+    "33-max-4",
+    "34-max-5",
+    "35-max-6",
+    "36-max-7",
+    "37-max-8",
+    "38-second-start",
+    "39-second-bandits",
+    "40-second-arena",
+    "41-second-mayor",
+    "42-second-prison",
+    "43-second-aeons",
+    "44-second-ending"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-redux-changes",
+    "03-experience",
+    "04-fighting",
+    "05-spells",
+    "06-weapons",
+    "07-armour-looks",
+    "08-alignment",
+    "09-renown-boasts",
+    "10-money",
+    "11-marriage",
+    "12-keys-doors",
+    "13-side-games",
+    "14-farming"
+  ],
+  "databases": [],
+  "glossary": {}
+}
