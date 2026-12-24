@@ -40,7 +40,7 @@
    "weight": 12,
    "range": "1–2",
    "uses": 25,
-   "effect": "Magic damage. Double might against dragons and wyvern riders",
+   "effect": "Magic damage. Double might against dragons",
    "where": "Ch 25 drop"
   },
   {
@@ -200,6 +200,20 @@
    "uses": 15,
    "effect": "Plain weapon",
    "where": "Ch 20 drop, Ch 22 chest or visit"
+  },
+  {
+   "id": "item-bravebow",
+   "name": "Brave Bow",
+   "type": "Bow",
+   "rank": "B",
+   "might": 10,
+   "hit": 70,
+   "crit": 0,
+   "weight": 12,
+   "range": "2",
+   "uses": 30,
+   "effect": "Strikes twice per attack. Double might against fliers",
+   "where": "Ch 18, from Shinon"
   },
   {
    "id": "item-longlongbow",
@@ -1325,7 +1339,7 @@
    "weight": 13,
    "range": "3–10",
    "uses": 5,
-   "effect": "Very long range, few uses. Double might against dragons and wyvern riders",
+   "effect": "Very long range, few uses. Double might against dragons",
    "where": "Ch 16 chest or visit, Ch 22 drop"
   },
   {
@@ -1339,7 +1353,7 @@
    "weight": 6,
    "range": "1–2",
    "uses": 30,
-   "effect": "Double might against dragons and wyvern riders",
+   "effect": "Double might against dragons",
    "where": "Sold: Ch 16, Ch 21, Ch 24, Ch 28, Final",
    "price": 1950
   },
@@ -1354,7 +1368,7 @@
    "weight": 14,
    "range": "1–2",
    "uses": 20,
-   "effect": "Double might against dragons and wyvern riders",
+   "effect": "Double might against dragons",
    "where": "Ch 28 drop"
   },
   {
@@ -1368,7 +1382,7 @@
    "weight": 7,
    "range": "1–2",
    "uses": 20,
-   "effect": "Double might against dragons and wyvern riders",
+   "effect": "Double might against dragons",
    "where": "Ch 21 chest or visit"
   },
   {
@@ -1382,7 +1396,7 @@
    "weight": 3,
    "range": "1–2",
    "uses": 40,
-   "effect": "Double might against dragons and wyvern riders",
+   "effect": "Double might against dragons",
    "where": "Sold: Ch 10, Ch 12, Ch 14, Ch 17, Ch 21, Ch 24, Ch 26, Ch 28",
    "price": 600
   },

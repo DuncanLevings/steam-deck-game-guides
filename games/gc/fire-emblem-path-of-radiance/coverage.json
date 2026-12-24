@@ -3,674 +3,1078 @@
     {
       "id": "ra-fresh-member-of-the-greil-mercenaries",
       "name": "Fresh Member of the Greil Mercenaries",
-      "desc": "Clear Ch 1"
+      "desc": "Clear Ch 1",
+      "steps": [
+        "01-prologue-ch2-ch1"
+      ]
     },
     {
       "id": "ra-kidnapped",
       "name": "Kidnapped!",
-      "desc": "Clear Ch 2"
+      "desc": "Clear Ch 2",
+      "steps": [
+        "01-prologue-ch2-ch2"
+      ]
     },
     {
       "id": "ra-sea-scum",
       "name": "Sea Scum",
-      "desc": "Clear Ch 3"
+      "desc": "Clear Ch 3",
+      "steps": [
+        "02-ch3-ch4-ch3"
+      ]
     },
     {
       "id": "ra-the-war-begins",
       "name": "The War Begins",
-      "desc": "Clear Ch 4"
+      "desc": "Clear Ch 4",
+      "steps": [
+        "02-ch3-ch4-ch4"
+      ]
     },
     {
       "id": "ra-into-the-mist",
       "name": "Into the Mist",
-      "desc": "Clear Ch 5"
+      "desc": "Clear Ch 5",
+      "steps": [
+        "03-ch5-ch6-ch5"
+      ]
     },
     {
       "id": "ra-dakova-the-slain",
       "name": "Dakova the Slain",
-      "desc": "Clear Ch 5 after killing Dakova"
+      "desc": "Clear Ch 5 after killing Dakova",
+      "steps": [
+        "03-ch5-ch6-ch5-drops"
+      ]
     },
     {
       "id": "ra-escaping-the-homeland",
       "name": "Escaping the Homeland",
-      "desc": "Clear Ch 6"
+      "desc": "Clear Ch 6",
+      "steps": [
+        "03-ch5-ch6-ch6"
+      ]
     },
     {
       "id": "ra-a-hard-march-towards-the-south",
       "name": "A Hard March Towards the South",
-      "desc": "Clear Ch 6 on Difficult"
+      "desc": "Clear Ch 6 on Difficult",
+      "steps": [
+        "03-ch5-ch6-ch6"
+      ]
     },
     {
       "id": "ra-reunited",
       "name": "Reunited",
-      "desc": "Clear Ch 7"
+      "desc": "Clear Ch 7",
+      "steps": [
+        "04-ch7-clear"
+      ]
     },
     {
       "id": "ra-heya-boss",
       "name": "Heya, Boss!",
-      "desc": "Recruit Mia"
+      "desc": "Recruit Mia",
+      "steps": [
+        "04-ch7-mia"
+      ]
     },
     {
       "id": "ra-backed-into-a-corner",
       "name": "Backed into a Corner",
-      "desc": "Clear Ch 8"
+      "desc": "Clear Ch 8",
+      "steps": [
+        "06-ch8-clear"
+      ]
     },
     {
       "id": "ra-hero-training",
       "name": "Hero Training",
-      "desc": "Clear Ch 8 with Ike alone"
+      "desc": "Clear Ch 8 with Ike alone",
+      "steps": [
+        "05-ch8-branch-solo"
+      ]
     },
     {
       "id": "ra-merchant-mercenary",
       "name": "Merchant Mercenary",
-      "desc": "Recruit Ilyana"
+      "desc": "Recruit Ilyana",
+      "steps": [
+        "06-ch8-ilyana"
+      ]
     },
     {
       "id": "ra-pirates",
       "name": "Pirates!",
-      "desc": "Clear Ch 9"
+      "desc": "Clear Ch 9",
+      "steps": [
+        "07-ch9-clear"
+      ]
     },
     {
       "id": "ra-on-wings",
       "name": "On Wings",
-      "desc": "Recruit Marcia"
+      "desc": "Recruit Marcia",
+      "steps": [
+        "07-ch9-marcia"
+      ]
     },
     {
       "id": "ra-pressured-shoulders",
       "name": "Pressured Shoulders",
-      "desc": "Clear Ch 10"
+      "desc": "Clear Ch 10",
+      "steps": [
+        "08-ch10-clear"
+      ]
     },
     {
       "id": "ra-solid-ike",
       "name": "Solid Ike",
-      "desc": "Clear Ch 10 without raising the alarm"
+      "desc": "Clear Ch 10 without raising the alarm",
+      "steps": [
+        "08-ch10-clear"
+      ]
     },
     {
       "id": "ra-a-classic-profession",
       "name": "A Classic Profession",
-      "desc": "Hire Volke"
+      "desc": "Hire Volke",
+      "steps": [
+        "08-ch10-volke"
+      ]
     },
     {
       "id": "ra-ignorance-is-bliss",
       "name": "Ignorance Is Bliss",
-      "desc": "Clear Ch 11"
+      "desc": "Clear Ch 11",
+      "steps": [
+        "09-ch11-clear"
+      ]
     },
     {
       "id": "ra-united-we-stand",
       "name": "United We Stand",
-      "desc": "Recruit Zihark"
+      "desc": "Recruit Zihark",
+      "steps": [
+        "09-ch11-zihark"
+      ]
     },
     {
       "id": "ra-helping-hand",
       "name": "Helping Hand",
-      "desc": "Clear Ch 12"
+      "desc": "Clear Ch 12",
+      "steps": [
+        "10-ch12-clear"
+      ]
     },
     {
       "id": "ra-stowaway",
       "name": "Stowaway",
-      "desc": "Recruit Sothe"
+      "desc": "Recruit Sothe",
+      "steps": [
+        "10-ch12-sothe"
+      ]
     },
     {
       "id": "ra-laguz-hunter",
       "name": "Laguz Hunter",
-      "desc": "Recruit Jill"
+      "desc": "Recruit Jill",
+      "steps": [
+        "10-ch12-jill"
+      ]
     },
     {
       "id": "ra-begnion-beginnings",
       "name": "Begnion Beginnings",
-      "desc": "Clear Ch 13"
+      "desc": "Clear Ch 13",
+      "steps": [
+        "12-ch13-clear"
+      ]
     },
     {
       "id": "ra-the-true-lord-of-begnion",
       "name": "The True Lord of Begnion",
-      "desc": "Clear Ch 13 deploying only Ike"
+      "desc": "Clear Ch 13 deploying only Ike",
+      "steps": [
+        "11-ch13-branch-solo"
+      ]
     },
     {
       "id": "ra-shiny",
       "name": "Shiny!",
-      "desc": "Take all seven Ch 13 chests in one go; no enemy opens any"
+      "desc": "Take all seven Ch 13 chests in one go; no enemy opens any",
+      "steps": [
+        "12-ch13-chests"
+      ]
     },
     {
       "id": "ra-halfway-through-a-hard-journey",
       "name": "Halfway through a Hard Journey",
-      "desc": "Clear Ch 13 on Difficult"
+      "desc": "Clear Ch 13 on Difficult",
+      "steps": [
+        "12-ch13-clear"
+      ]
     },
     {
       "id": "ra-pushed-by-the-storm",
       "name": "Pushed by the Storm",
-      "desc": "Recruit Astrid and Gatrie on turn 1 of Ch 13"
+      "desc": "Recruit Astrid and Gatrie on turn 1 of Ch 13",
+      "steps": [
+        "12-ch13-turn-1"
+      ]
     },
     {
       "id": "ra-sniffing-the-truth",
       "name": "Sniffing the Truth",
-      "desc": "Clear Ch 14"
+      "desc": "Clear Ch 14",
+      "steps": [
+        "13-ch14-clear"
+      ]
     },
     {
       "id": "ra-stupid-brother",
       "name": "Stupid Brother",
-      "desc": "Recruit Makalov"
+      "desc": "Recruit Makalov",
+      "steps": [
+        "13-ch14-makalov"
+      ]
     },
     {
       "id": "ra-desert-classic",
       "name": "Desert Classic",
-      "desc": "Clear Ch 15"
+      "desc": "Clear Ch 15",
+      "steps": [
+        "14-ch15-clear"
+      ]
     },
     {
       "id": "ra-freedom-and-peace",
       "name": "Freedom and Peace",
-      "desc": "Clear Ch 15 without killing any laguz"
+      "desc": "Clear Ch 15 without killing any laguz",
+      "steps": [
+        "14-ch15-clear"
+      ]
     },
     {
       "id": "ra-is-that-an-osrs-reference",
       "name": "Is That an OSRS Reference?",
-      "desc": "Clear Ch 15 with every desert treasure"
+      "desc": "Clear Ch 15 with every desert treasure",
+      "steps": [
+        "14-ch15-treasure"
+      ]
     },
     {
       "id": "ra-hidden-swordsmaster",
       "name": "Hidden Swordsmaster",
-      "desc": "Recruit Stefan"
+      "desc": "Recruit Stefan",
+      "steps": [
+        "14-ch15-stefan"
+      ]
     },
     {
       "id": "ra-suspicious-bishop",
       "name": "Suspicious Bishop",
-      "desc": "Clear Ch 16"
+      "desc": "Clear Ch 16",
+      "steps": [
+        "15-ch16-clear"
+      ]
     },
     {
       "id": "ra-polite-and-well-mannered",
       "name": "Polite and Well Mannered!",
-      "desc": "Recruit Devdan"
+      "desc": "Recruit Devdan",
+      "steps": [
+        "15-ch16-devdan"
+      ]
     },
     {
       "id": "ra-champion-of-beauty",
       "name": "Champion of Beauty",
-      "desc": "Clear Ch 17"
+      "desc": "Clear Ch 17",
+      "steps": [
+        "17-ch17b-stage-4"
+      ]
     },
     {
       "id": "ra-counterattack",
       "name": "Counterattack!",
-      "desc": "Clear Ch 18"
+      "desc": "Clear Ch 18",
+      "steps": [
+        "18-ch18-clear"
+      ]
     },
     {
       "id": "ra-bullseye",
       "name": "Bullseye!",
-      "desc": "Recruit Shinon"
+      "desc": "Recruit Shinon",
+      "steps": [
+        "18-ch18-shinon"
+      ]
     },
     {
       "id": "ra-birds-of-a-feather-flock-together",
       "name": "Birds of a Feather Flock Together",
-      "desc": "Recruit Ulki, Janaff and Reyson"
+      "desc": "Recruit Ulki, Janaff and Reyson",
+      "steps": [
+        "18-ch18-birds"
+      ]
     },
     {
       "id": "ra-normal-route",
       "name": "Normal Route",
-      "desc": "Clear Ch 19"
+      "desc": "Clear Ch 19",
+      "steps": [
+        "20-ch19-clear"
+      ]
     },
     {
       "id": "ra-pacifist-route",
       "name": "Pacifist Route",
-      "desc": "Ch 19: reconcile Naesala and Reyson, no raven killed"
+      "desc": "Ch 19: reconcile Naesala and Reyson, no raven killed",
+      "steps": [
+        "20-ch19-knight-ring"
+      ]
     },
     {
       "id": "ra-challenger-route",
       "name": "Challenger Route",
-      "desc": "Ch 19: defeat Naesala, no raven killed"
+      "desc": "Ch 19: defeat Naesala, no raven killed",
+      "steps": [
+        "19-ch19-branch-naesala"
+      ]
     },
     {
       "id": "ra-dialogue-route",
       "name": "Dialogue Route",
-      "desc": "Ch 19: every sword user meets Homasa"
+      "desc": "Ch 19: every sword user meets Homasa",
+      "steps": [
+        "20-ch19-swords"
+      ]
     },
     {
       "id": "ra-reminisce",
       "name": "Reminisce",
-      "desc": "Clear Ch 20"
+      "desc": "Clear Ch 20",
+      "steps": [
+        "21-ch20-clear"
+      ]
     },
     {
       "id": "ra-what-side-are-you-on",
       "name": "What Side Are You On?",
-      "desc": "Ch 20 on Difficult: watch the Jill and Shiharam talk in full and keep Jill"
+      "desc": "Ch 20 on Difficult: watch the Jill and Shiharam talk in full and keep Jill",
+      "steps": [
+        "21-ch20-jill-talk"
+      ]
     },
     {
       "id": "ra-the-first-lover",
       "name": "The First Lover",
-      "desc": "Recruit Calill"
+      "desc": "Recruit Calill",
+      "steps": [
+        "21-ch20-calill"
+      ]
     },
     {
       "id": "ra-the-truth-revealed",
       "name": "The Truth Revealed",
-      "desc": "Clear Ch 21"
+      "desc": "Clear Ch 21",
+      "steps": [
+        "22-ch21-clear"
+      ]
     },
     {
       "id": "ra-finders-keepers",
       "name": "Finders Keepers",
-      "desc": "Take every Ch 21 chest in one go; no enemy opens any"
+      "desc": "Take every Ch 21 chest in one go; no enemy opens any",
+      "steps": [
+        "22-ch21-chests"
+      ]
     },
     {
       "id": "ra-arrival",
       "name": "Arrival",
-      "desc": "Clear Ch 21 on Difficult"
+      "desc": "Clear Ch 21 on Difficult",
+      "steps": [
+        "22-ch21-clear"
+      ]
     },
     {
       "id": "ra-honorable-general",
       "name": "Honorable General",
-      "desc": "Recruit Tauroneo"
+      "desc": "Recruit Tauroneo",
+      "steps": [
+        "22-ch21-tauroneo"
+      ]
     },
     {
       "id": "ra-holy-spirit-activate",
       "name": "Holy Spirit Activate",
-      "desc": "Clear Ch 22"
+      "desc": "Clear Ch 22",
+      "steps": [
+        "23-ch22-clear"
+      ]
     },
     {
       "id": "ra-pacifist",
       "name": "Pacifist",
-      "desc": "Clear Ch 22 with no priest killed"
+      "desc": "Clear Ch 22 with no priest killed",
+      "steps": [
+        "23-ch22-clear"
+      ]
     },
     {
       "id": "ra-peters-pence",
       "name": "Peter's Pence",
-      "desc": "Take every Ch 22 chest in one go; no enemy opens any"
+      "desc": "Take every Ch 22 chest in one go; no enemy opens any",
+      "steps": [
+        "23-ch22-chests"
+      ]
     },
     {
       "id": "ra-riven-bridge",
       "name": "Riven Bridge",
-      "desc": "Clear Ch 23"
+      "desc": "Clear Ch 23",
+      "steps": [
+        "24-ch23-clear"
+      ]
     },
     {
       "id": "ra-taking-a-nap",
       "name": "Taking a Nap",
-      "desc": "Recruit Haar"
+      "desc": "Recruit Haar",
+      "steps": [
+        "24-ch23-haar"
+      ]
     },
     {
       "id": "ra-the-elite-guard",
       "name": "The Elite Guard",
-      "desc": "Clear Ch 24"
+      "desc": "Clear Ch 24",
+      "steps": [
+        "25-ch24-clear"
+      ]
     },
     {
       "id": "ra-early-exit",
       "name": "Early Exit",
-      "desc": "Ch 24: make the Black Knight leave early, then clear"
+      "desc": "Ch 24: make the Black Knight leave early, then clear",
+      "steps": [
+        "25-ch24-early-exit"
+      ]
     },
     {
       "id": "ra-uphill-battle",
       "name": "Uphill Battle",
-      "desc": "Clear Ch 25"
+      "desc": "Clear Ch 25",
+      "steps": [
+        "26-ch25-clear"
+      ]
     },
     {
       "id": "ra-a-new-recruit",
       "name": "A New Recruit",
-      "desc": "Clear Ch 26"
+      "desc": "Clear Ch 26",
+      "steps": [
+        "27-ch26-clear"
+      ]
     },
     {
       "id": "ra-bad-omen",
       "name": "Bad Omen",
-      "desc": "Clear Ch 27 and get Ena"
+      "desc": "Clear Ch 27 and get Ena",
+      "steps": [
+        "30-ch27-branch-escape"
+      ]
     },
     {
       "id": "ra-growth",
       "name": "Growth",
-      "desc": "Clear Ch 27 and get Nasir"
+      "desc": "Clear Ch 27 and get Nasir",
+      "steps": [
+        "29-black-knight-duel"
+      ]
     },
     {
       "id": "ra-child-of-gawain",
       "name": "Child of Gawain",
-      "desc": "Clear Ch 27 and get Nasir on Difficult"
+      "desc": "Clear Ch 27 and get Nasir on Difficult",
+      "steps": [
+        "29-black-knight-duel"
+      ]
     },
     {
       "id": "ra-last-call",
       "name": "Last Call",
-      "desc": "Take every Ch 27 chest in one go; no enemy opens any"
+      "desc": "Take every Ch 27 chest in one go; no enemy opens any",
+      "steps": [
+        "28-ch27-chests"
+      ]
     },
     {
       "id": "ra-laguz-slayer",
       "name": "Laguz Slayer",
-      "desc": "Clear Ch 28"
+      "desc": "Clear Ch 28",
+      "steps": [
+        "31-ch28-clear"
+      ]
     },
     {
       "id": "ra-it-is-truly-over",
       "name": "It Is Truly Over",
-      "desc": "Clear the final chapter"
+      "desc": "Clear the final chapter",
+      "steps": [
+        "32-final-ashnard"
+      ]
     },
     {
       "id": "ra-an-end-to-the-terror",
       "name": "An End to the Terror",
-      "desc": "Clear the final chapter on Difficult"
+      "desc": "Clear the final chapter on Difficult",
+      "steps": [
+        "32-final-ashnard"
+      ]
     },
     {
       "id": "ra-shining-light",
       "name": "Shining Light",
-      "desc": "Steal the Rexaura in the final chapter"
+      "desc": "Steal the Rexaura in the final chapter",
+      "steps": [
+        "32-final-rexaura"
+      ]
     },
     {
       "id": "ra-upwards",
       "name": "Upwards!",
-      "desc": "Clear the Trial Map Hillside Battle"
+      "desc": "Clear the Trial Map Hillside Battle",
+      "steps": [
+        "35-trial-maps-hillside"
+      ]
     },
     {
       "id": "ra-stranded",
       "name": "Stranded",
-      "desc": "Clear the Trial Map Lonely Isle"
+      "desc": "Clear the Trial Map Lonely Isle",
+      "steps": [
+        "35-trial-maps-lonely-isle"
+      ]
     },
     {
       "id": "ra-hostage",
       "name": "Hostage",
-      "desc": "Clear the Trial Map Strange Turn"
+      "desc": "Clear the Trial Map Strange Turn",
+      "steps": [
+        "36-wrap-up-strange-turn"
+      ]
     },
     {
       "id": "ra-tough-love",
       "name": "Tough Love",
-      "desc": "Have Mist scold Ike about how he treats his sword"
+      "desc": "Have Mist scold Ike about how he treats his sword",
+      "steps": [
+        "01-prologue-ch2-tough-love"
+      ]
     }
   ],
   "collectibles": [
     {
       "id": "recruit-ike",
       "group": "Recruits",
-      "name": "Ike"
+      "name": "Ike",
+      "steps": [
+        "01-prologue-ch2-prologue"
+      ]
     },
     {
       "id": "recruit-titania",
       "group": "Recruits",
-      "name": "Titania"
+      "name": "Titania",
+      "steps": [
+        "01-prologue-ch2-ch1"
+      ]
     },
     {
       "id": "recruit-oscar",
       "group": "Recruits",
-      "name": "Oscar"
+      "name": "Oscar",
+      "steps": [
+        "01-prologue-ch2-ch1"
+      ]
     },
     {
       "id": "recruit-boyd",
       "group": "Recruits",
-      "name": "Boyd"
+      "name": "Boyd",
+      "steps": [
+        "01-prologue-ch2-ch1"
+      ]
     },
     {
       "id": "recruit-rhys",
       "group": "Recruits",
-      "name": "Rhys"
+      "name": "Rhys",
+      "steps": [
+        "01-prologue-ch2-ch2"
+      ]
     },
     {
       "id": "recruit-shinon",
       "group": "Recruits",
-      "name": "Shinon"
+      "name": "Shinon",
+      "steps": [
+        "02-ch3-ch4-ch3",
+        "18-ch18-shinon"
+      ]
     },
     {
       "id": "recruit-gatrie",
       "group": "Recruits",
-      "name": "Gatrie"
+      "name": "Gatrie",
+      "steps": [
+        "02-ch3-ch4-ch3",
+        "12-ch13-turn-1"
+      ]
     },
     {
       "id": "recruit-soren",
       "group": "Recruits",
-      "name": "Soren"
+      "name": "Soren",
+      "steps": [
+        "02-ch3-ch4-ch4"
+      ]
     },
     {
       "id": "recruit-mia",
       "group": "Recruits",
-      "name": "Mia"
+      "name": "Mia",
+      "steps": [
+        "04-ch7-mia"
+      ]
     },
     {
       "id": "recruit-ilyana",
       "group": "Recruits",
-      "name": "Ilyana"
+      "name": "Ilyana",
+      "steps": [
+        "06-ch8-ilyana"
+      ]
     },
     {
       "id": "recruit-marcia",
       "group": "Recruits",
-      "name": "Marcia"
+      "name": "Marcia",
+      "steps": [
+        "07-ch9-marcia"
+      ]
     },
     {
       "id": "recruit-mist",
       "group": "Recruits",
-      "name": "Mist"
+      "name": "Mist",
+      "steps": [
+        "07-ch9-clear"
+      ]
     },
     {
       "id": "recruit-rolf",
       "group": "Recruits",
-      "name": "Rolf"
+      "name": "Rolf",
+      "steps": [
+        "07-ch9-clear"
+      ]
     },
     {
       "id": "recruit-lethe",
       "group": "Recruits",
-      "name": "Lethe"
+      "name": "Lethe",
+      "steps": [
+        "07-ch9-partners"
+      ]
     },
     {
       "id": "recruit-mordecai",
       "group": "Recruits",
-      "name": "Mordecai"
+      "name": "Mordecai",
+      "steps": [
+        "07-ch9-partners"
+      ]
     },
     {
       "id": "recruit-volke",
       "group": "Recruits",
-      "name": "Volke"
+      "name": "Volke",
+      "steps": [
+        "08-ch10-volke"
+      ]
     },
     {
       "id": "recruit-kieran",
       "group": "Recruits",
-      "name": "Kieran"
+      "name": "Kieran",
+      "steps": [
+        "08-ch10-prisoners"
+      ]
     },
     {
       "id": "recruit-brom",
       "group": "Recruits",
-      "name": "Brom"
+      "name": "Brom",
+      "steps": [
+        "08-ch10-prisoners"
+      ]
     },
     {
       "id": "recruit-nephenee",
       "group": "Recruits",
-      "name": "Nephenee"
+      "name": "Nephenee",
+      "steps": [
+        "08-ch10-prisoners"
+      ]
     },
     {
       "id": "recruit-zihark",
       "group": "Recruits",
-      "name": "Zihark"
+      "name": "Zihark",
+      "steps": [
+        "09-ch11-zihark"
+      ]
     },
     {
       "id": "recruit-sothe",
       "group": "Recruits",
-      "name": "Sothe"
+      "name": "Sothe",
+      "steps": [
+        "10-ch12-sothe"
+      ]
     },
     {
       "id": "recruit-jill",
       "group": "Recruits",
-      "name": "Jill"
+      "name": "Jill",
+      "steps": [
+        "10-ch12-jill"
+      ]
     },
     {
       "id": "recruit-astrid",
       "group": "Recruits",
-      "name": "Astrid"
+      "name": "Astrid",
+      "steps": [
+        "12-ch13-turn-1"
+      ]
     },
     {
       "id": "recruit-makalov",
       "group": "Recruits",
-      "name": "Makalov"
+      "name": "Makalov",
+      "steps": [
+        "13-ch14-makalov"
+      ]
     },
     {
       "id": "recruit-tormod",
       "group": "Recruits",
-      "name": "Tormod"
+      "name": "Tormod",
+      "steps": [
+        "14-ch15-clear"
+      ]
     },
     {
       "id": "recruit-muarim",
       "group": "Recruits",
-      "name": "Muarim"
+      "name": "Muarim",
+      "steps": [
+        "14-ch15-clear"
+      ]
     },
     {
       "id": "recruit-stefan",
       "group": "Recruits",
-      "name": "Stefan"
+      "name": "Stefan",
+      "steps": [
+        "14-ch15-stefan"
+      ]
     },
     {
       "id": "recruit-devdan",
       "group": "Recruits",
-      "name": "Devdan"
+      "name": "Devdan",
+      "steps": [
+        "15-ch16-devdan"
+      ]
     },
     {
       "id": "recruit-tanith",
       "group": "Recruits",
-      "name": "Tanith"
+      "name": "Tanith",
+      "steps": [
+        "18-ch18-birds"
+      ]
     },
     {
       "id": "recruit-reyson",
       "group": "Recruits",
-      "name": "Reyson"
+      "name": "Reyson",
+      "steps": [
+        "18-ch18-birds"
+      ]
     },
     {
       "id": "recruit-janaff",
       "group": "Recruits",
-      "name": "Janaff"
+      "name": "Janaff",
+      "steps": [
+        "18-ch18-birds"
+      ]
     },
     {
       "id": "recruit-ulki",
       "group": "Recruits",
-      "name": "Ulki"
+      "name": "Ulki",
+      "steps": [
+        "18-ch18-birds"
+      ]
     },
     {
       "id": "recruit-calill",
       "group": "Recruits",
-      "name": "Calill"
+      "name": "Calill",
+      "steps": [
+        "21-ch20-calill"
+      ]
     },
     {
       "id": "recruit-tauroneo",
       "group": "Recruits",
-      "name": "Tauroneo"
+      "name": "Tauroneo",
+      "steps": [
+        "22-ch21-tauroneo"
+      ]
     },
     {
       "id": "recruit-ranulf",
       "group": "Recruits",
-      "name": "Ranulf"
+      "name": "Ranulf",
+      "steps": [
+        "24-ch23-haar"
+      ]
     },
     {
       "id": "recruit-haar",
       "group": "Recruits",
-      "name": "Haar"
+      "name": "Haar",
+      "steps": [
+        "24-ch23-haar"
+      ]
     },
     {
       "id": "recruit-lucia",
       "group": "Recruits",
-      "name": "Lucia"
+      "name": "Lucia",
+      "steps": [
+        "25-ch24-clear"
+      ]
     },
     {
       "id": "recruit-bastian",
       "group": "Recruits",
-      "name": "Bastian"
+      "name": "Bastian",
+      "steps": [
+        "25-ch24-clear"
+      ]
     },
     {
       "id": "recruit-geoffrey",
       "group": "Recruits",
-      "name": "Geoffrey"
+      "name": "Geoffrey",
+      "steps": [
+        "25-ch24-clear"
+      ]
     },
     {
       "id": "recruit-largo",
       "group": "Recruits",
-      "name": "Largo"
+      "name": "Largo",
+      "steps": [
+        "26-ch25-largo"
+      ]
     },
     {
       "id": "recruit-elincia",
       "group": "Recruits",
-      "name": "Elincia"
+      "name": "Elincia",
+      "steps": [
+        "27-ch26-clear"
+      ]
     },
     {
       "id": "recruit-ena",
       "group": "Recruits",
-      "name": "Ena"
+      "name": "Ena",
+      "steps": [
+        "30-ch27-branch-escape"
+      ]
     },
     {
       "id": "recruit-nasir",
       "group": "Recruits",
-      "name": "Nasir"
+      "name": "Nasir",
+      "steps": [
+        "29-black-knight-duel"
+      ]
     },
     {
       "id": "recruit-tibarn",
       "group": "Recruits",
-      "name": "Tibarn"
+      "name": "Tibarn",
+      "steps": [
+        "32-final-ashnard"
+      ]
     },
     {
       "id": "recruit-naesala",
       "group": "Recruits",
-      "name": "Naesala"
+      "name": "Naesala",
+      "steps": [
+        "33-final-branch-1-naesala"
+      ]
     },
     {
       "id": "recruit-giffca",
       "group": "Recruits",
-      "name": "Giffca"
+      "name": "Giffca",
+      "steps": [
+        "34-final-branch-2-giffca"
+      ]
     },
     {
       "id": "weapon-ragnell",
       "group": "Best weapons",
-      "name": "Ragnell"
+      "name": "Ragnell",
+      "steps": [
+        "29-black-knight-duel"
+      ]
     },
     {
       "id": "weapon-vague-katti",
       "group": "Best weapons",
-      "name": "Vague Katti"
+      "name": "Vague Katti",
+      "steps": [
+        "14-ch15-stefan"
+      ]
     },
     {
       "id": "weapon-ashera-staff",
       "group": "Best weapons",
-      "name": "Ashera Staff"
+      "name": "Ashera Staff",
+      "steps": [
+        "23-ch22-clear"
+      ]
     },
     {
       "id": "weapon-double-bow",
       "group": "Best weapons",
-      "name": "Double Bow"
+      "name": "Double Bow",
+      "steps": [
+        "28-ch27-double-bow"
+      ]
     },
     {
       "id": "weapon-rexbolt",
       "group": "Best weapons",
-      "name": "Rexbolt"
+      "name": "Rexbolt",
+      "steps": [
+        "31-ch28-clear"
+      ]
     },
     {
       "id": "weapon-rexaura",
       "group": "Best weapons",
-      "name": "Rexaura"
+      "name": "Rexaura",
+      "steps": [
+        "32-final-rexaura"
+      ]
     },
     {
       "id": "item-laguzslayer-ch-11-conversation",
       "group": "One-chance items",
-      "name": "Laguzslayer (Ch 11 conversation)"
+      "name": "Laguzslayer (Ch 11 conversation)",
+      "steps": [
+        "09-ch11-base"
+      ]
     },
     {
       "id": "item-occult-ch-13-chest",
       "group": "One-chance items",
-      "name": "Occult (Ch 13 chest)"
+      "name": "Occult (Ch 13 chest)",
+      "steps": [
+        "12-ch13-chests"
+      ]
     },
     {
       "id": "item-boots",
       "group": "One-chance items",
-      "name": "Boots"
+      "name": "Boots",
+      "steps": [
+        "14-ch15-treasure"
+      ]
     },
     {
       "id": "item-occult-ch-16-conversation",
       "group": "One-chance items",
-      "name": "Occult (Ch 16 conversation)"
+      "name": "Occult (Ch 16 conversation)",
+      "steps": [
+        "15-ch16-occult"
+      ]
     },
     {
       "id": "item-shade",
       "group": "One-chance items",
-      "name": "Shade"
+      "name": "Shade",
+      "steps": [
+        "18-ch18-shade"
+      ]
     },
     {
       "id": "item-knight-ring",
       "group": "One-chance items",
-      "name": "Knight Ring"
+      "name": "Knight Ring",
+      "steps": [
+        "20-ch19-knight-ring"
+      ]
     },
     {
       "id": "item-hammerne",
       "group": "One-chance items",
-      "name": "Hammerne"
+      "name": "Hammerne",
+      "steps": [
+        "24-ch23-hammerne"
+      ]
     },
     {
       "id": "item-nihil",
       "group": "One-chance items",
-      "name": "Nihil"
+      "name": "Nihil",
+      "steps": [
+        "25-ch24-villages"
+      ]
     },
     {
       "id": "item-savior",
       "group": "One-chance items",
-      "name": "Savior"
+      "name": "Savior",
+      "steps": [
+        "25-ch24-villages"
+      ]
     },
     {
       "id": "item-occult-ch-27-boss",
       "group": "One-chance items",
-      "name": "Occult (Ch 27 boss)"
+      "name": "Occult (Ch 27 boss)",
+      "steps": [
+        "28-ch27-clear"
+      ]
     },
     {
       "id": "item-renewal",
@@ -681,27 +1085,42 @@
     {
       "id": "triangle-three-brothers",
       "group": "Triangle attacks",
-      "name": "Three brothers"
+      "name": "Three brothers",
+      "steps": [
+        "20-ch19-brothers"
+      ]
     },
     {
       "id": "triangle-pegasus-knights",
       "group": "Triangle attacks",
-      "name": "Pegasus knights"
+      "name": "Pegasus knights",
+      "steps": [
+        "31-ch28-triangle"
+      ]
     },
     {
       "id": "trial-map-hillside-battle",
       "group": "Trial Maps",
-      "name": "Hillside Battle"
+      "name": "Hillside Battle",
+      "steps": [
+        "35-trial-maps-hillside"
+      ]
     },
     {
       "id": "trial-map-lonely-isle",
       "group": "Trial Maps",
-      "name": "Lonely Isle"
+      "name": "Lonely Isle",
+      "steps": [
+        "35-trial-maps-lonely-isle"
+      ]
     },
     {
       "id": "trial-map-strange-turn",
       "group": "Trial Maps",
-      "name": "Strange Turn"
+      "name": "Strange Turn",
+      "steps": [
+        "36-wrap-up-strange-turn"
+      ]
     },
     {
       "id": "trial-map-desperation",
@@ -724,7 +1143,10 @@
     {
       "id": "trial-unit-oliver",
       "group": "Trial Map characters",
-      "name": "Oliver"
+      "name": "Oliver",
+      "steps": [
+        "r3-14-ch28-final-oliver"
+      ]
     },
     {
       "id": "trial-unit-shiharam",
@@ -753,17 +1175,26 @@
     {
       "id": "extras-sound-room",
       "group": "Extras",
-      "name": "Sound Room"
+      "name": "Sound Room",
+      "steps": [
+        "36-wrap-up-extras"
+      ]
     },
     {
       "id": "extras-theater",
       "group": "Extras",
-      "name": "Theater"
+      "name": "Theater",
+      "steps": [
+        "36-wrap-up-extras"
+      ]
     },
     {
       "id": "extras-illustrations",
       "group": "Extras",
-      "name": "Illustrations"
+      "name": "Illustrations",
+      "steps": [
+        "36-wrap-up-extras"
+      ]
     }
   ]
 }

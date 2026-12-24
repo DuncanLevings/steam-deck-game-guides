@@ -1,6 +1,8 @@
 # Research state
 
-- **Stages 1 and 2 done and approved. Stage 3 skeleton drafted, waiting for the owner's approval.** Last updated: 2026-12-24
-- Skeleton: 39 phases, 16 new handbook topics, all stubs. Coverage map: `skeleton-coverage.md`. Regenerating it with `source-notes/tools/skeleton.cjs` **overwrites every phase and handbook stub**: never run it after Stage 4 starts.
-- Next: Stage 4. Handbook basics first, then phases in order, each with a phase research pass. Read S006 before Ch 17, 20 and the late maps.
-- Thin evidence to settle in phase passes: "Tough Love", "Dialogue Route", `to-confirm.md`.
+- **Complete. Stages 1 to 5 done, two review passes.** Last updated: 2026-12-24. 65 phases, 176 steps, 17 handbook topics, 4 databases.
+- Owner approvals (2026-12-24): scope, research gate, and the skeleton with one change: the two Oliver replays are split into 14 phases each, none over 90 minutes.
+- Review record: `audit.md`. Open items: `to-confirm.md`.
+- Nothing has been tried on the owner's Deck yet.
+- Regenerate databases with `source-notes/tools/gen-db.cjs` (run from `source-notes/`). **Never run** `skeleton.cjs`, `split-replays.cjs` or `put.cjs` with old bundles: they overwrite the written phases, which were edited afterwards.
+- Next: fix what the owner finds while playing.

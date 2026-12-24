@@ -51,7 +51,7 @@ No map has an arena in either source. The wiki lists no shop before Ch 8 (the da
 1. Win: survive 6 turns. Lose: Ike, or an enemy on the defend tile (16,10). Deploy 8, all forced: Ike, Titania, Oscar, Boyd, Rhys, Soren, Shinon, Gatrie.
 2. Drops, all to be taken before turn 6 ends: Torch (16,18), Hammer (10,19), Vulnerary (8,20), Iron Blade (15,25), Ashera Icon (Dakova, 16,25; killing him also changes later scenes).
 3. BEXP: none.
-4. Fog of war [W]. 26 enemies, plus 5 reinforcements on turn 4 and 5 again on turn 5 (south and west edges). Dakova starts moving on turn 5 or when a unit gets two or more tiles south of the gap in the south fences.
+4. Fog of war [W]. 26 enemies, plus 5 reinforcements on turn 4 and 5 again on turn 5 (south and west edges). Dakova starts moving on turn 4 (script C06 fn14; the wiki says 5) or when a unit gets two or more tiles south of the gap in the south fences.
 5. Hold the two fort entrances (south, west) with Titania and Gatrie; feed Boyd and Oscar. Dakova: Lv 13 Knight, HP 33, Str 11, Def 11, Iron Lance and Javelin (range 1-2).
 
 ## Ch 6: A Brief Diversion (C07)

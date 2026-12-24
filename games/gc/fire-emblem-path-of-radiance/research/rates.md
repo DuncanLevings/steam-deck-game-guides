@@ -12,7 +12,7 @@ No repeatable grind exists, so there are no farming rates. Phase times are **pla
 | Trial Maps 1 to 3, extras | 35, 36 | 1h55 |
 | **Main run and Trial Maps** | | **37h15** |
 | Branch saves | 05, 11, 19, 30, 33, 34 | 5h50 |
-| Replay 2 (optional) | 37 | 18h |
-| Replay 3 (optional) | 38 | 16h |
+| Replay 2 (optional) | r2-01 to r2-14 | 18h |
+| Replay 3 (optional) | r3-01 to r3-14 | 16h40 |
 
 Replays assume skipped scenes, a known plan and no detours.

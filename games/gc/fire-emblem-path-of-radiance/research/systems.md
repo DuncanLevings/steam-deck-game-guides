@@ -12,7 +12,7 @@ Handbook outline. Sources: DAT = `data.md`, S004/S005 = `source-manifest.md`.
 | SYS-06 | Base | Ch 8 | Info conversations, supports, Bonus EXP, shops, forge, skills, all before a map. Conversations expire when the map starts |
 | SYS-07 | Bonus EXP | First earned Ch 1 | Table below. Cost per level rises from 85 (Lv 1) to 143 (Lv 20) unpromoted, 148 to 444 promoted. Paragon halves it, Blossom multiplies it by 1.5. The only controllable EXP: there are no arenas, skirmishes or repeatable maps |
 | SYS-08 | Supports | Base | Built only by fielding both units in the same map, then read at the base. Bond thresholds in S004. 5 levels per character at most |
-| SYS-09 | Skills and capacity | Base | Standard 5 to 20 capacity, mastery (Occult) 20 and promoted only. Whether a removed skill is lost is unchecked |
+| SYS-09 | Skills and capacity | Base | Standard 5 to 20 capacity, mastery (Occult) 20 and promoted only. A removed skill is lost (one playthrough, S006; not in game data) |
 | SYS-10 | Occult scrolls | Ch 13, 16, 21, 27 | Four scrolls: Ch 13 chest, Ch 16 base conversation, Tauroneo's inventory (Ch 21), Ch 27 boss drop |
 | SYS-11 | Promotion | Lv 10 with Master Seal, or automatic at Lv 21 | Ike promotes by story after Ch 17. Volke after Ch 19. Sothe never. Mounted knights choose one second weapon: Oscar must take **bows** for the brothers' triangle attack |
 | SYS-12 | Master Seals | Ch 10, 11, 21 | Free ones: Ch 10 boss, Ch 11 boss, Ch 21 chest. Shops sell none on Difficult through Ch 28 (DAT-08) |
@@ -51,7 +51,7 @@ Turn bonus falls by the bracketed amount for each turn past the limit. The separ
 | 19 | 9 | 300 (-30) | 30 per raven that escapes (10) |
 | 20 | 10 | 400 (-30) | |
 | 21 | 18 | 400 (-40) | |
-| 22 | 12 | 300 (-20) | 20 per priest alive (18) |
+| 22 | 12 | 300 (-30) | 20 per priest alive |
 | 23 | 12 | 400 (-30) | |
 | 24 | 7 | 400 (-40) | |
 | 25 | 7 | 300 (-30) | |
