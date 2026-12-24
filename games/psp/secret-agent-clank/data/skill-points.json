@@ -1,0 +1,525 @@
+{
+  "id": "skill-points",
+  "entries": [
+    {
+      "id": "sp-furious-fists-of-fury",
+      "name": "Furious Fists Of Fury",
+      "firstSeen": "01-boltaire",
+      "area": "Outside, Boltaire",
+      "level": 1,
+      "condition": "Finish the level using melee only"
+    },
+    {
+      "id": "sp-silent-night",
+      "name": "Silent Night",
+      "firstSeen": "01-boltaire",
+      "area": "Outside, Boltaire",
+      "level": 1,
+      "condition": "Stealth takedown on every museum guard"
+    },
+    {
+      "id": "sp-pyrrhic-victory",
+      "name": "Pyrrhic Victory",
+      "firstSeen": "01-boltaire",
+      "area": "Main Halls, Boltaire",
+      "level": 2,
+      "condition": "Take damage only in the final stretch"
+    },
+    {
+      "id": "sp-triple-platinum-record",
+      "name": "Triple Platinum Record",
+      "firstSeen": "01-boltaire",
+      "area": "Main Halls, Boltaire",
+      "level": 2,
+      "condition": "Finish the rhythm segment with no missed inputs"
+    },
+    {
+      "id": "sp-stainless-steel",
+      "name": "Stainless Steel",
+      "firstSeen": "02-max-security-cells",
+      "area": "Max-Security Cellblocks (prison)",
+      "level": 3,
+      "condition": "No damage in the Mega Challenge"
+    },
+    {
+      "id": "sp-playing-with-fire",
+      "name": "Playing With Fire",
+      "firstSeen": "02-max-security-cells",
+      "area": "Max-Security Cellblocks (prison)",
+      "level": 3,
+      "condition": "Get 5 enemies killed by running them into thrown firebombs"
+    },
+    {
+      "id": "sp-speed-demon",
+      "name": "Speed Demon",
+      "firstSeen": "03-asyanica-gadgebots",
+      "area": "Skyline Rooftops, Asyanica",
+      "level": 4,
+      "condition": "Finish Rescue Clank! within 1:25"
+    },
+    {
+      "id": "sp-robot-finds-ninja",
+      "name": "Robot Finds Ninja",
+      "firstSeen": "04-asyanica-rooftops",
+      "area": "Skyline Rooftops, Asyanica",
+      "level": 4,
+      "condition": "Finish Rescue Clank! with no Gadgebot hurt"
+    },
+    {
+      "id": "sp-perfect-chrome-finish",
+      "name": "Perfect Chrome Finish",
+      "firstSeen": "03-asyanica-gadgebots",
+      "area": "Skyline Rooftops, Asyanica",
+      "level": 4,
+      "condition": "Stealth-kill every enemy that allows it"
+    },
+    {
+      "id": "sp-black-tie-affair",
+      "name": "Black Tie Affair",
+      "firstSeen": "04-asyanica-rooftops",
+      "area": "Skyline Rooftops, Asyanica",
+      "level": 4,
+      "condition": "Kill with the Tie-A-Rang only"
+    },
+    {
+      "id": "sp-like-the-wind",
+      "name": "Like The Wind",
+      "firstSeen": "04-asyanica-rooftops",
+      "area": "Skyline Rooftops, Asyanica",
+      "level": 4,
+      "condition": "Finish without being hit"
+    },
+    {
+      "id": "sp-inverse-ninja-law",
+      "name": "Inverse Ninja Law",
+      "firstSeen": "04-asyanica-rooftops",
+      "area": "Larger Than Life, Asyanica",
+      "level": 5,
+      "condition": "Kill 99 ninjas in the fight"
+    },
+    {
+      "id": "sp-blaster-overload",
+      "name": "Blaster Overload",
+      "firstSeen": "04-asyanica-rooftops",
+      "area": "Larger Than Life, Asyanica",
+      "level": 5,
+      "condition": "Beat the boss without the standard blaster"
+    },
+    {
+      "id": "sp-perfect-tango",
+      "name": "Perfect Tango",
+      "firstSeen": "05-glaciara",
+      "area": "Countess's Villa, Glaciara",
+      "level": 7,
+      "condition": "No missed inputs in the dance"
+    },
+    {
+      "id": "sp-black-diamond",
+      "name": "Black Diamond",
+      "firstSeen": "05-glaciara",
+      "area": "Ski Slopes, Glaciara",
+      "level": 8,
+      "condition": "Hit no obstacles (enemy fire is fine)"
+    },
+    {
+      "id": "sp-smooth-moves",
+      "name": "Smooth Moves",
+      "firstSeen": "05-glaciara",
+      "area": "Ski Slopes, Glaciara",
+      "level": 8,
+      "condition": "Get 15 enemies killed by their own side"
+    },
+    {
+      "id": "sp-ringleader",
+      "name": "Ringleader",
+      "firstSeen": "05-glaciara",
+      "area": "Ski Slopes, Glaciara",
+      "level": 8,
+      "condition": "Every ring in Go for the Gold"
+    },
+    {
+      "id": "sp-empty-the-warrens",
+      "name": "Empty The Warrens",
+      "firstSeen": "06-mess-hall",
+      "area": "Mess Hall (prison)",
+      "level": 9,
+      "condition": "More than 89 kills in Tyhrranoid Recycling"
+    },
+    {
+      "id": "sp-antaeus",
+      "name": "Antaeus",
+      "firstSeen": "06-mess-hall",
+      "area": "Mess Hall (prison)",
+      "level": 9,
+      "condition": "Beat the Mega Challenge without jumping"
+    },
+    {
+      "id": "sp-master-of-disguise",
+      "name": "Master of Disguise",
+      "firstSeen": "07-azcotal-alley",
+      "area": "Azcotal Alley, Rionosis",
+      "level": 10,
+      "condition": "Use a disguise station every time the Kingpin grows suspicious"
+    },
+    {
+      "id": "sp-trash-talk",
+      "name": "Trash Talk",
+      "firstSeen": "07-azcotal-alley",
+      "area": "Azcotal Alley, Rionosis",
+      "level": 10,
+      "condition": "Lure out and kill every Henchman with trashcans"
+    },
+    {
+      "id": "sp-deadly-hands",
+      "name": "Deadly Hands",
+      "firstSeen": "07-azcotal-alley",
+      "area": "Azcotal Alley, Rionosis",
+      "level": 10,
+      "condition": "Kill all the Kingpin's guards before his fourth tourist cart"
+    },
+    {
+      "id": "sp-steel-rain",
+      "name": "Steel Rain",
+      "firstSeen": "08-gondola-jack",
+      "area": "Mountainside Ascent, Rionosis",
+      "level": 11,
+      "condition": "Knock at least 10 Henchbots off the gondolas"
+    },
+    {
+      "id": "sp-52-card-pickup",
+      "name": "52 Card Pickup",
+      "firstSeen": "08-gondola-jack",
+      "area": "Mountainside Ascent, Rionosis",
+      "level": 11,
+      "condition": "Finish Jack with cards or punches, never bombs"
+    },
+    {
+      "id": "sp-dress-for-success",
+      "name": "Dress For Success",
+      "firstSeen": "08-gondola-jack",
+      "area": "Mountainside Ascent, Rionosis",
+      "level": 11,
+      "condition": "Make Jack hit himself with 3 of his hats"
+    },
+    {
+      "id": "sp-beat-the-house",
+      "name": "Beat The House",
+      "firstSeen": "09-casino",
+      "area": "Main Floor (casino)",
+      "level": 13,
+      "condition": "20 stealth kills in the level"
+    },
+    {
+      "id": "sp-indian-burn",
+      "name": "Indian Burn",
+      "firstSeen": "10-exercise-yard",
+      "area": "The Exercise Yard (prison)",
+      "level": 14,
+      "condition": "10 dodgeball kills"
+    },
+    {
+      "id": "sp-the-law-can-t-touch-me",
+      "name": "The Law Can't Touch Me",
+      "firstSeen": "10-exercise-yard",
+      "area": "The Exercise Yard (prison)",
+      "level": 14,
+      "condition": "Mega Challenge without a hit from the yard guns"
+    },
+    {
+      "id": "sp-lucky-sevens",
+      "name": "Lucky Sevens",
+      "firstSeen": "11-high-stakes",
+      "area": "High Stakes Room (casino)",
+      "level": 15,
+      "condition": "Score 77,700 in the timing segment"
+    },
+    {
+      "id": "sp-a-gadgebot-stands-alone",
+      "name": "A Gadgebot Stands Alone",
+      "firstSeen": "11-high-stakes",
+      "area": "High Stakes Room (casino)",
+      "level": 15,
+      "condition": "Never revive a Gadgebot in either arena here"
+    },
+    {
+      "id": "sp-all-slime-must-burn",
+      "name": "All Slime Must Burn",
+      "firstSeen": "12-venantonio-lab",
+      "area": "Secret Laboratory, Venantonio",
+      "level": 16,
+      "condition": "Kill amoeboids with melee and the Blowtorch Briefcase only"
+    },
+    {
+      "id": "sp-ramming-speed",
+      "name": "Ramming Speed!",
+      "firstSeen": "12-venantonio-lab",
+      "area": "Secret Laboratory, Venantonio",
+      "level": 16,
+      "condition": "Ram 10 amoeboids with a small engine block"
+    },
+    {
+      "id": "sp-evasive-maneuvers",
+      "name": "Evasive Maneuvers",
+      "firstSeen": "13-canals",
+      "area": "Canals, Venantonio",
+      "level": 17,
+      "condition": "Dodge 8 torpedoes in the hydrofoil"
+    },
+    {
+      "id": "sp-deep-six",
+      "name": "Deep Six",
+      "firstSeen": "13-canals",
+      "area": "Canals, Venantonio",
+      "level": 17,
+      "condition": "Never touch a seeking mine"
+    },
+    {
+      "id": "sp-wake-of-destruction",
+      "name": "Wake Of Destruction",
+      "firstSeen": "13-canals",
+      "area": "Canals, Venantonio",
+      "level": 17,
+      "condition": "Destroy everything breakable, bridges and tunnel covers included"
+    },
+    {
+      "id": "sp-ringmaster",
+      "name": "Ringmaster",
+      "firstSeen": "13-canals",
+      "area": "Canals, Venantonio",
+      "level": 17,
+      "condition": "Every ring in Threading the Needle"
+    },
+    {
+      "id": "sp-twinkle-toes",
+      "name": "Twinkle Toes",
+      "firstSeen": "14-opera",
+      "area": "Madam Butterqwark, Venantonio",
+      "level": 18,
+      "condition": "Chain 5 butterfly bounces without landing on stage"
+    },
+    {
+      "id": "sp-magnum-opus",
+      "name": "Magnum Opus",
+      "firstSeen": "14-opera",
+      "area": "Madam Butterqwark, Venantonio",
+      "level": 18,
+      "condition": "Get through the whole opera unhit"
+    },
+    {
+      "id": "sp-sold-out",
+      "name": "Sold Out",
+      "firstSeen": "14-opera",
+      "area": "Madam Butterqwark, Venantonio",
+      "level": 18,
+      "condition": "Reach 150,000 box office"
+    },
+    {
+      "id": "sp-with-interest",
+      "name": "With Interest",
+      "firstSeen": "15-fort-sprocket",
+      "area": "Mine Shafts, Fort Sprocket",
+      "level": 19,
+      "condition": "Get 5 Static Midges killed by Bolt Thief fire"
+    },
+    {
+      "id": "sp-androids-in-disguise",
+      "name": "Androids In Disguise",
+      "firstSeen": "15-fort-sprocket",
+      "area": "Mine Shafts, Fort Sprocket",
+      "level": 19,
+      "condition": "Stealth-kill 2 disguised Doppelgangers while disguised as one"
+    },
+    {
+      "id": "sp-vault-vault",
+      "name": "Vault Vault",
+      "firstSeen": "16-vaultbreakers",
+      "area": "Galactic Bolt Reserve, Fort Sprocket",
+      "level": 20,
+      "condition": "Finish Vaultbreakers within 8:25"
+    },
+    {
+      "id": "sp-el-d-a-de-los-muertos",
+      "name": "El Día de los Muertos",
+      "firstSeen": "16-vaultbreakers",
+      "area": "Galactic Bolt Reserve, Fort Sprocket",
+      "level": 20,
+      "condition": "All three Gadgebots wearing Static Midge helmets at once"
+    },
+    {
+      "id": "sp-ruba-dub-club",
+      "name": "Ruba-Dub Club",
+      "firstSeen": "17-showers",
+      "area": "Showers (prison)",
+      "level": 21,
+      "condition": "Damage the Amoeboid king with the wrench only"
+    },
+    {
+      "id": "sp-modesty",
+      "name": "Modesty",
+      "firstSeen": "17-showers",
+      "area": "Showers (prison)",
+      "level": 21,
+      "condition": "Never lose your towel in the Mega Challenge"
+    },
+    {
+      "id": "sp-it-s-a-delicacy-somewhere",
+      "name": "It's A Delicacy Somewhere",
+      "firstSeen": "18-spaceship-graveyard",
+      "area": "Launch Pad, Spaceship Graveyard",
+      "level": 22,
+      "condition": "Blow up every mature spore"
+    },
+    {
+      "id": "sp-revenant",
+      "name": "Revenant",
+      "firstSeen": "18-spaceship-graveyard",
+      "area": "Launch Pad, Spaceship Graveyard",
+      "level": 22,
+      "condition": "Clear the salvage yard unseen before the last door opens"
+    },
+    {
+      "id": "sp-punchy",
+      "name": "Punchy",
+      "firstSeen": "19-saint-qwark-quasar",
+      "area": "Saint Qwark, Spaceship Graveyard",
+      "level": 23,
+      "condition": "Beat all the pirates with punches only"
+    },
+    {
+      "id": "sp-sour-victory",
+      "name": "Sour Victory",
+      "firstSeen": "19-saint-qwark-quasar",
+      "area": "Saint Qwark, Spaceship Graveyard",
+      "level": 23,
+      "condition": "Kill the Kudzu Monster with lemons only"
+    },
+    {
+      "id": "sp-min-maxing",
+      "name": "Min Maxing",
+      "firstSeen": "19-saint-qwark-quasar",
+      "area": "The Quasar Fields, Giant Clank",
+      "level": 24,
+      "condition": "Score 1,075 (1,550 in Challenge Mode)"
+    },
+    {
+      "id": "sp-i-kill-the-rock",
+      "name": "I Kill the Rock",
+      "firstSeen": "19-saint-qwark-quasar",
+      "area": "The Quasar Fields, Giant Clank",
+      "level": 24,
+      "condition": "Destroy all 3 Mega Rock dreadnoughts"
+    },
+    {
+      "id": "sp-whip-it-good",
+      "name": "Whip It Good",
+      "firstSeen": "20-prison-breakout",
+      "area": "Breakout! (prison)",
+      "level": 25,
+      "condition": "40 Plasma Whip kills"
+    },
+    {
+      "id": "sp-hanging-judge",
+      "name": "Hanging Judge",
+      "firstSeen": "20-prison-breakout",
+      "area": "Breakout! (prison)",
+      "level": 25,
+      "condition": "Beat the main challenge with no prisoner escaping"
+    },
+    {
+      "id": "sp-yeeee-haaaaaw",
+      "name": "Yeeee Haaaaaw!",
+      "firstSeen": "21-dams-edge",
+      "area": "Dam's Edge, Hydrano",
+      "level": 26,
+      "condition": "Roll as you go off a cliff"
+    },
+    {
+      "id": "sp-offensive-driver",
+      "name": "Offensive Driver",
+      "firstSeen": "21-dams-edge",
+      "area": "Dam's Edge, Hydrano",
+      "level": 26,
+      "condition": "Finish the timed challenge with 60 s or more left"
+    },
+    {
+      "id": "sp-slippery-slope",
+      "name": "Slippery Slope",
+      "firstSeen": "21-dams-edge",
+      "area": "Dam's Edge, Hydrano",
+      "level": 26,
+      "condition": "5 oil slicks in one life"
+    },
+    {
+      "id": "sp-ring-around-the-rosie",
+      "name": "Ring Around the Rosie",
+      "firstSeen": "21-dams-edge",
+      "area": "Dam's Edge, Hydrano",
+      "level": 26,
+      "condition": "Every ring in Driving Test"
+    },
+    {
+      "id": "sp-he-cleans-pools-too",
+      "name": "He Cleans Pools, Too!",
+      "firstSeen": "22-qwark-dam",
+      "area": "A Fictionful of Dollars!, Hydrano",
+      "level": 27,
+      "condition": "20 kills with one lawnmower"
+    },
+    {
+      "id": "sp-perfect-mirror",
+      "name": "Perfect Mirror",
+      "firstSeen": "22-qwark-dam",
+      "area": "A Fictionful of Dollars!, Hydrano",
+      "level": 27,
+      "condition": "No leak ever springs"
+    },
+    {
+      "id": "sp-cereal-decoder-ring",
+      "name": "Cereal Decoder Ring",
+      "firstSeen": "23-underwater-bunker",
+      "area": "Main Bulkhead Lock, Underwater Base",
+      "level": 28,
+      "condition": "Finish Knockin' on Klunk's Door within 4:30"
+    },
+    {
+      "id": "sp-l33t-h4xx0r",
+      "name": "l33t h4XX0r",
+      "firstSeen": "24-clank-under-glass",
+      "area": "Super Secret Base, Underwater Base",
+      "level": 29,
+      "condition": "Fail no Omni-Key puzzle"
+    },
+    {
+      "id": "sp-rust-proof",
+      "name": "Rust Proof",
+      "firstSeen": "24-clank-under-glass",
+      "area": "Super Secret Base, Underwater Base",
+      "level": 29,
+      "condition": "Never fall in the water"
+    },
+    {
+      "id": "sp-i-m-not-there",
+      "name": "I'm Not There",
+      "firstSeen": "24-clank-under-glass",
+      "area": "Super Secret Base, Underwater Base",
+      "level": 29,
+      "condition": "Never be seen by enemies, lasers or fish"
+    },
+    {
+      "id": "sp-turn-the-tables",
+      "name": "Turn The Tables",
+      "firstSeen": "26-finale",
+      "area": "Klunk's Villainous Lair, Underwater Base",
+      "level": 30,
+      "condition": "4 or more takedowns on Klunk, never taken down yourself"
+    },
+    {
+      "id": "sp-a-pretty-good-likeness",
+      "name": "A Pretty Good Likeness",
+      "firstSeen": "26-finale",
+      "area": "Klunk's Villainous Lair, Underwater Base",
+      "level": 30,
+      "condition": "Beat Klunk without damaging Robo-Ratchet"
+    }
+  ]
+}

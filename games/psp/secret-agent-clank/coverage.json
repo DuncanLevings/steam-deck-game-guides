@@ -1,4 +1,3885 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ra-lost-and-found",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "LOST and Found",
+      "desc": "Acquire the co-ordinates to Asyanica. (3 pts)",
+      "steps": [
+        "03-asyanica-gadgebots-arrive"
+      ]
+    },
+    {
+      "id": "ra-from-brushing-teeth-to-smashing-them",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "From Brushing Teeth to Smashing Them",
+      "desc": "Survive Ratchet's first day in prison and obtain the Fire Wrench mod, Walloper, and Shard Gun. (5 pts)",
+      "steps": [
+        "02-max-security-cells-karmic-beatdown"
+      ]
+    },
+    {
+      "id": "ra-the-turkey-is-in-the-dishwasher",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Turkey Is in the Dishwasher",
+      "desc": "Rescue Clank from the trap laid by Number Woo. (3 pts)",
+      "steps": [
+        "03-asyanica-gadgebots-rescue-clank"
+      ]
+    },
+    {
+      "id": "ra-woo-got-played",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Woo Got Played",
+      "desc": "Acquire the co-ordinates to the Countess' Villa. (3 pts)",
+      "steps": [
+        "04-asyanica-rooftops-finish-run"
+      ]
+    },
+    {
+      "id": "ra-adjusting-a-doo-hicky",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Adjusting a Doo-hicky",
+      "desc": "Defeat the 50-feet tall winged menace. (3 pts)",
+      "steps": [
+        "04-asyanica-rooftops-larger-than-life"
+      ]
+    },
+    {
+      "id": "ra-death-defying-dancing",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Death Defying Dancing",
+      "desc": "Acquire the co-ordinates to Rionosis. (3 pts)",
+      "steps": [
+        "05-glaciara-villa-escape"
+      ]
+    },
+    {
+      "id": "ra-messy-eaters",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Messy Eaters",
+      "desc": "Live through the lunch rush in the Mess Hall. (3 pts)",
+      "steps": [
+        "06-mess-hall-nails-for-breakfast"
+      ]
+    },
+    {
+      "id": "ra-ace-up-the-sleeve",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ace up the Sleeve",
+      "desc": "Acquire the co-ordinates to the Casino. (3 pts)",
+      "steps": [
+        "08-gondola-jack-jack"
+      ]
+    },
+    {
+      "id": "ra-publisher-s-notes",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Publisher's Notes?",
+      "desc": "Defeat Jack of All Trades. (3 pts)",
+      "steps": [
+        "08-gondola-jack-jack"
+      ]
+    },
+    {
+      "id": "ra-playtime",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Playtime!",
+      "desc": "Make it through your Prison Yard time. (3 pts)",
+      "steps": [
+        "10-exercise-yard-dodgeball"
+      ]
+    },
+    {
+      "id": "ra-an-exchange-of-quips",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "An Exchange of Quips",
+      "desc": "Acquire the co-ordinates to Venantonio. (3 pts)",
+      "steps": [
+        "11-high-stakes-poker"
+      ]
+    },
+    {
+      "id": "ra-beam-me-up",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Beam Me Up",
+      "desc": "Acquire the co-ordinates to the Bolt Foundry. (3 pts)",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "ra-good-ol-marv",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Good ol' Marv",
+      "desc": "Sing your heart out on Venantonio. (3 pts)",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "ra-the-porcupine-has-eaten-the-snowman",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Porcupine Has Eaten the Snowman",
+      "desc": "Free Clank from the vault at the Bolt Foundry. (5 pts)",
+      "steps": [
+        "16-vaultbreakers-story"
+      ]
+    },
+    {
+      "id": "ra-de-briefing",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "De-Briefing",
+      "desc": "Preserve your modesty in The Showers and obtain the PDA. (3 pts)",
+      "steps": [
+        "17-showers-king"
+      ]
+    },
+    {
+      "id": "ra-i-never-learned-to-drive-stick",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "I Never Learned to Drive Stick",
+      "desc": "Catch up to the Kingpin in the Spaceship Graveyard. (3 pts)",
+      "steps": [
+        "18-spaceship-graveyard-hangar"
+      ]
+    },
+    {
+      "id": "ra-spacenuns-and-orphans",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Spacenuns and Orphans",
+      "desc": "Defeat the All-seeing SpaceEye. (3 pts)",
+      "steps": [
+        "19-saint-qwark-quasar-saint-qwark"
+      ]
+    },
+    {
+      "id": "ra-the-iron-giant",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Iron Giant",
+      "desc": "Find your ship after flying through the Quasar Fields. (3 pts)",
+      "steps": [
+        "19-saint-qwark-quasar-quasar-fields"
+      ]
+    },
+    {
+      "id": "ra-catch-me-if-you-can",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Catch Me If You Can!",
+      "desc": "Prevent the prisoners from escaping! (3 pts)",
+      "steps": [
+        "20-prison-breakout-catch-as-catch-can"
+      ]
+    },
+    {
+      "id": "ra-clank-s-incredible-car",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Clank's Incredible Car",
+      "desc": "Discover the location of Klunk's lair. (3 pts)",
+      "steps": [
+        "21-dams-edge-chasing-a-lead"
+      ]
+    },
+    {
+      "id": "ra-down-to-his-skivvies",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Down to His Skivvies",
+      "desc": "\"Save\" the dam and then take a dip. (3 pts)",
+      "steps": [
+        "22-qwark-dam-fictionful"
+      ]
+    },
+    {
+      "id": "ra-cold-call-bots",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Cold Call Bots",
+      "desc": "Find a way around the door in Klunk's lair. (3 pts)",
+      "steps": [
+        "23-underwater-bunker-knockin"
+      ]
+    },
+    {
+      "id": "ra-evil-suck-vac-3000",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Evil Suck-Vac 3000",
+      "desc": "Witness Klunk's ultimate fate. (25 pts)",
+      "steps": [
+        "26-finale-klunk"
+      ]
+    },
+    {
+      "id": "ra-maximum-overlombax",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Maximum OverLombax",
+      "desc": "Complete all the arena challenges in the Max-Security Cells. (5 pts)",
+      "steps": [
+        "02-max-security-cells-mega-challenge"
+      ]
+    },
+    {
+      "id": "ra-chow-time",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Chow Time",
+      "desc": "Complete all the arena challenges in the Mess Hall. (5 pts)",
+      "steps": [
+        "06-mess-hall-mega-challenge"
+      ]
+    },
+    {
+      "id": "ra-pumping-raritanium",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Pumping Raritanium",
+      "desc": "Complete all the arena challenges in the Exercise Yard. (5 pts)",
+      "steps": [
+        "10-exercise-yard-mega"
+      ]
+    },
+    {
+      "id": "ra-don-t-drop-the-soap",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Don't Drop the Soap",
+      "desc": "Complete all the arena challenges in The Showers. (5 pts)",
+      "steps": [
+        "17-showers-mega"
+      ]
+    },
+    {
+      "id": "ra-the-great-escape-in-spaaaaace",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Great Escape in Spaaaaace!",
+      "desc": "Complete all the arena challenges during the Prison Breakout. (5 pts)",
+      "steps": [
+        "20-prison-breakout-battle-royale"
+      ]
+    },
+    {
+      "id": "ra-small-bots-big-city",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Small Bots, Big City",
+      "desc": "Complete all the Gadgebot challenges on Asyanica. (5 pts)",
+      "steps": [
+        "03-asyanica-gadgebots-great-divide"
+      ]
+    },
+    {
+      "id": "ra-tiny-heist",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Tiny Heist",
+      "desc": "Complete all the Gadgebot challenges at Fort Sprocket. (5 pts)",
+      "steps": [
+        "16-vaultbreakers-go-long"
+      ]
+    },
+    {
+      "id": "ra-bots-in-a-bubble",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Bots in a Bubble",
+      "desc": "Complete all the Gadgebot challenges at the Underwater Bunker. (5 pts)",
+      "steps": [
+        "23-underwater-bunker-mission-possible"
+      ]
+    },
+    {
+      "id": "ra-extreme-sports-mode-activated",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Extreme Sports Mode Activated",
+      "desc": "Complete all the snowboard challenges on Glaciara. (5 pts)",
+      "steps": [
+        "05-glaciara-go-for-the-gold"
+      ]
+    },
+    {
+      "id": "ra-turning-the-tide",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Turning the Tide",
+      "desc": "Complete all the boating challenges on Venantonio. (5 pts)",
+      "steps": [
+        "13-canals-threading"
+      ]
+    },
+    {
+      "id": "ra-rush-hour-rampage",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Rush Hour Rampage",
+      "desc": "Complete all the driving challenges on Hydrano. (5 pts)",
+      "steps": [
+        "21-dams-edge-driving-test"
+      ]
+    },
+    {
+      "id": "ra-sharp-dresser",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Sharp Dresser",
+      "desc": "Obtain the Tie-A-Rang, then save the game. (3 pts)",
+      "steps": [
+        "01-boltaire-tie-a-rang"
+      ]
+    },
+    {
+      "id": "ra-off-the-cuff",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Off the Cuff",
+      "desc": "Obtain the Cufflink Bomb, then save the game. (3 pts)",
+      "steps": [
+        "04-asyanica-rooftops-cufflink-bomb"
+      ]
+    },
+    {
+      "id": "ra-melt-the-locks-off",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Melt the Locks Off",
+      "desc": "Obtain the Blowtorch Briefcase, then save the game. (3 pts)",
+      "steps": [
+        "12-venantonio-lab-blowtorch"
+      ]
+    },
+    {
+      "id": "ra-plants-vs-robots",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Plants vs. Robots",
+      "desc": "Obtain the Tanglevine Carnation, then save the game. (3 pts)",
+      "steps": [
+        "07-azcotal-alley-tanglevine"
+      ]
+    },
+    {
+      "id": "ra-loud-stick",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Loud Stick",
+      "desc": "Purchase the ThunderStorm Umbrella. (3 pts)",
+      "steps": [
+        "12-venantonio-lab-vendor"
+      ]
+    },
+    {
+      "id": "ra-wham",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Wham!",
+      "desc": "Purchase the Holo-Knuckles. (3 pts)",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "ra-blotter",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Blotter",
+      "desc": "Obtain the Blackout Pen, then save the game. (3 pts)",
+      "steps": [
+        "01-boltaire-blackout-pen"
+      ]
+    },
+    {
+      "id": "ra-you-are-feeling-very-sleeeepyyyy",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "You Are Feeling Very Sleeeepyyyy",
+      "desc": "Purchase the Hypno-Watch. (3 pts)",
+      "steps": [
+        "09-casino-vendor"
+      ]
+    },
+    {
+      "id": "ra-spiffing-eyeware-old-chap",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Spiffing Eyeware Old Chap",
+      "desc": "Obtain the Holo-Monocle. (3 pts)",
+      "steps": [
+        "09-casino-holo-monocle"
+      ]
+    },
+    {
+      "id": "ra-pretty-dang-awesome",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Pretty Dang Awesome",
+      "desc": "Purchase the Agency PDA. (3 pts)",
+      "steps": [
+        "07-azcotal-alley-vendor"
+      ]
+    },
+    {
+      "id": "ra-nice-shades-dude",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Nice Shades Dude!",
+      "desc": "Obtain the Therm-Optic Shades, then save the game. (3 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-shades"
+      ]
+    },
+    {
+      "id": "ra-do-a-flip",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Do a Flip!",
+      "desc": "Obtain the Jet Boots, then enter the Gem Wing. (3 pts)",
+      "steps": [
+        "01-boltaire-gem-wing"
+      ]
+    },
+    {
+      "id": "ra-locks-ha",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Locks? HA!",
+      "desc": "Obtain the Omni-Key. (3 pts)",
+      "steps": [
+        "04-asyanica-rooftops-omni-key"
+      ]
+    },
+    {
+      "id": "ra-attractive-for-a-robot",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Attractive, for a Robot",
+      "desc": "Purchase the Bolt Grabber. (3 pts)",
+      "steps": [
+        "15-fort-sprocket-vendor"
+      ]
+    },
+    {
+      "id": "ra-fleet-feet",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Fleet Feet",
+      "desc": "Purchase the Clank Fu Kick. (3 pts)",
+      "steps": [
+        "01-boltaire-clank-fu-kick"
+      ]
+    },
+    {
+      "id": "ra-a-fire-in-my-sole",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "A Fire in My Sole",
+      "desc": "Purchase the Clank Fu Hot Foot Download. (4 pts)",
+      "steps": [
+        "12-venantonio-lab-vendor"
+      ]
+    },
+    {
+      "id": "ra-an-inferno-where-i-tread",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "An Inferno Where I Tread",
+      "desc": "Purchase the Clank Fu Hot Foot 2.1 Beta Download. (5 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-hot-foot"
+      ]
+    },
+    {
+      "id": "ra-dual-wieldable",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Dual Wieldable",
+      "desc": "Obtain the Dual Lancerators, then save the game or go to a checkpoint. (3 pts)",
+      "steps": [
+        "01-boltaire-dual-lacerators"
+      ]
+    },
+    {
+      "id": "ra-balls-that-seek",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Balls That Seek",
+      "desc": "Obtain the Mine Launcher, then save the game or go to a checkpoint. (3 pts)",
+      "steps": [
+        "04-asyanica-rooftops-mine-launcher"
+      ]
+    },
+    {
+      "id": "ra-angry-bee-noises",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "*Angry Bee Noises*",
+      "desc": "Obtain the Bee Mine Launcher Mk. II, then save the game or go to a checkpoint. (3 pts)",
+      "steps": [
+        "07-azcotal-alley-walk-back"
+      ]
+    },
+    {
+      "id": "ra-makin-bacon",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Makin' Bacon",
+      "desc": "Purchase the Pork Bomb Gun. (3 pts)",
+      "steps": [
+        "09-casino-vendor"
+      ]
+    },
+    {
+      "id": "ra-no-bottles-here",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "No Bottles Here",
+      "desc": "Purchase the Shock Rocket. (3 pts)",
+      "steps": [
+        "15-fort-sprocket-vendor"
+      ]
+    },
+    {
+      "id": "ra-long-hot-and-flexible",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Long, Hot and Flexible",
+      "desc": "Purchase the Plasma Whip. (3 pts)",
+      "steps": [
+        "12-venantonio-lab-vendor"
+      ]
+    },
+    {
+      "id": "ra-that-one-gun",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "That One Gun",
+      "desc": "Purchase the RYNO. (10 pts)",
+      "steps": [
+        "39-cm-farm-4-big-buys"
+      ]
+    },
+    {
+      "id": "ra-razor-whit",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Razor Whit",
+      "desc": "Upgrade the ProtoWhirlwind Throwtie to max level, then save the game. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "ra-mortar-fyring",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Mortar-Fyring",
+      "desc": "Upgrade the ProtoWrist Mortar to max level, then save the game. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "ra-a-fire-upon-the-deep",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "A Fire upon the Deep",
+      "desc": "Upgrade the ProtoHellfire Haversack to max level, then save the game. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "ra-it-s-deadly-fun",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "It's Deadly Fun",
+      "desc": "Upgrade the ProtoKudzu Tangle to max level, then save the game. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "ra-very-very-frightening",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Very, Very Frightening",
+      "desc": "Upgrade the ProtoLightning Rod to max level, then save the game. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "ra-ka-pow",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ka-pow!",
+      "desc": "Upgrade the ProtoHardlight Fist to max level, then save the game. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "ra-broadside",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Broadside",
+      "desc": "Upgrade the TitanShard Cannon to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-one-hell-of-a-punch",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "One Hell of a Punch",
+      "desc": "Upgrade the TitanMaruder to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-memories-of-dreadzone",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Memories of Dreadzone",
+      "desc": "Upgrade the TitanDual Vindicators to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-mine-d-your-business",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Mine-d Your Business",
+      "desc": "Upgrade the TitanOrdnance Launcher to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-oh-bother",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Oh Bother",
+      "desc": "Upgrade the TitanKiller Bee Mine to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-meat-lovers",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Meat Lovers",
+      "desc": "Upgrade the TitanMeat Mortar to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-it-s-got-a-lot-of-kick",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "It's Got a Lot of Kick",
+      "desc": "Upgrade the TitanShock Barrage to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-quantam-foam",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Quantam Foam",
+      "desc": "Upgrade the TitanPlasma Cord to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "ra-rip-ya-new-one",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Rip. Ya. New. One.",
+      "desc": "Upgrade the Ryno to max level, then save the game. (10 pts)",
+      "steps": [
+        "41-final-levels-ryno"
+      ]
+    },
+    {
+      "id": "ra-inductive",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Inductive!",
+      "desc": "Purchase the Molten Bolt mod. (5 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-clank-mods"
+      ]
+    },
+    {
+      "id": "ra-capacitive",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Capacitive!",
+      "desc": "Purchase all the Lightning Rod mods. (5 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-clank-mods"
+      ]
+    },
+    {
+      "id": "ra-piece-of-mind",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Piece of Mind",
+      "desc": "Obtain all the Shard Gun mods. (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "ra-earthed-strike",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Earthed Strike",
+      "desc": "Obtain all the Walloper mods. (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "ra-dualie-noted",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Dualie Noted",
+      "desc": "Purchase all the Dual Lancerator mods. (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "ra-major-seekage",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Major Seekage",
+      "desc": "Purchase all the Mine Launcher mods. (5 pts)",
+      "steps": [
+        "07-azcotal-alley-vendor"
+      ]
+    },
+    {
+      "id": "ra-the-bee-does-not-care-what-others-think",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Bee Does Not Care What Others Think",
+      "desc": "Obtain all the Bee Mine Glove mods. (5 pts)",
+      "steps": [
+        "12-venantonio-lab-vendor"
+      ]
+    },
+    {
+      "id": "ra-butchers-delight",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Butchers Delight",
+      "desc": "Purchase all the Pork Bomb Gun mods. (5 pts)",
+      "steps": [
+        "18-spaceship-graveyard-mods"
+      ]
+    },
+    {
+      "id": "ra-the-fourth-state-of-kickass",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Fourth State of Kickass",
+      "desc": "Purchase all the Plasma Whip mods. (5 pts)",
+      "steps": [
+        "20-prison-breakout-pda-mods"
+      ]
+    },
+    {
+      "id": "ra-emp-and-dynamite",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "EMP and Dynamite",
+      "desc": "Purchase all the Shock Rocket mods. (5 pts)",
+      "steps": [
+        "20-prison-breakout-pda-mods"
+      ]
+    },
+    {
+      "id": "ra-ride-the-wave",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ride the Wave",
+      "desc": "Obtain and equip the Triple Wave Wrench mod. (5 pts)",
+      "steps": [
+        "20-prison-breakout-catch-as-catch-can"
+      ]
+    },
+    {
+      "id": "ra-shock-horror",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Shock Horror",
+      "desc": "Obtain and equip the Shock Crystal Wrench mod. (10 pts)",
+      "steps": [
+        "02-max-security-cells-speak-softly"
+      ]
+    },
+    {
+      "id": "ra-wild-wrench",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Wild Wrench",
+      "desc": "Obtain and equip the Wild Burst Wrench mod. (10 pts)",
+      "steps": [
+        "10-exercise-yard-steel"
+      ]
+    },
+    {
+      "id": "ra-jingling-pockets",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Jingling Pockets",
+      "desc": "Carry 5,000,000 bolts at once. (25 pts)",
+      "steps": [
+        "39-cm-farm-4-jingling"
+      ]
+    },
+    {
+      "id": "ra-multiplicative-gains",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Multiplicative Gains",
+      "desc": "Reach a bolt multiplier of 12. (10 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-multiplier"
+      ]
+    },
+    {
+      "id": "ra-who-is-dallas",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Who Is Dallas?",
+      "desc": "Find all three keycards and acquire a very powerful cup. (10 pts)",
+      "steps": [
+        "36-cm-treehouse-chalice"
+      ]
+    },
+    {
+      "id": "ra-furious-fists-of-fury",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Furious Fists of Fury",
+      "desc": "Use only melee attacks to complete Boltair Museum. (5 pts)",
+      "steps": [
+        "01-boltaire-finish-run"
+      ]
+    },
+    {
+      "id": "ra-silent-night",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Silent Night",
+      "desc": "Defeat every possible guard in Boltaire Museum using stealth takedowns. (10 pts)",
+      "steps": [
+        "01-boltaire-finish-run"
+      ]
+    },
+    {
+      "id": "ra-pyrrhic-victory",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Pyrrhic Victory",
+      "desc": "Get damaged on the very last segment of the Gem Wing rhythm minigame. (5 pts)",
+      "steps": [
+        "01-boltaire-pyrrhic-victory"
+      ]
+    },
+    {
+      "id": "ra-triple-platinum-record",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Triple Platinum Record",
+      "desc": "Get through the whole Gem Wing rhythm minigame without missing any button presses. (10 pts)",
+      "steps": [
+        "01-boltaire-gem-wing"
+      ]
+    },
+    {
+      "id": "ra-stainless-steel",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Stainless Steel",
+      "desc": "Take no damage during the Mega Challenge in the Max-Security Cells. (5 pts)",
+      "steps": [
+        "25-story-cleanup-stainless-steel"
+      ]
+    },
+    {
+      "id": "ra-playing-with-fire",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Playing with Fire",
+      "desc": "Kill 5 enemies by luring them into Lizard Thug molotov cocktails. (5 pts)",
+      "steps": [
+        "02-max-security-cells-playing-with-fire"
+      ]
+    },
+    {
+      "id": "ra-speed-demon",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Speed Demon",
+      "desc": "Complete the \"Rescue Clank\" challenge in under 1 minute and 25 seconds. (10 pts)",
+      "steps": [
+        "03-asyanica-gadgebots-speed-demon"
+      ]
+    },
+    {
+      "id": "ra-perfect-chrome-finish",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Perfect Chrome Finish",
+      "desc": "Complete \"Rescue Clank!\" without any Gadgebot taking damage. (10 pts)",
+      "steps": [
+        "03-asyanica-gadgebots-perfect-chrome"
+      ]
+    },
+    {
+      "id": "ra-robot-finds-ninja",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Robot Finds Ninja",
+      "desc": "Get all possible stealth kills during \"Number Woo works for..?\". (10 pts)",
+      "steps": [
+        "04-asyanica-rooftops-finish-run"
+      ]
+    },
+    {
+      "id": "ra-black-tie-affair",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Black Tie Affair",
+      "desc": "Complete \"Number Woo works for..?\" while defeating all enemies with only the Tie-A-Rang or its upgrades. (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-black-tie"
+      ]
+    },
+    {
+      "id": "ra-like-the-wind",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Like the Wind",
+      "desc": "Complete \"Number Woo works for..?\" without taking damage. (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-finish-run"
+      ]
+    },
+    {
+      "id": "ra-inverse-ninja-law",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Inverse Ninja Law",
+      "desc": "Defeat 99 Giant Ninjas during \"Larger than Life\". (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-larger-than-life"
+      ]
+    },
+    {
+      "id": "ra-blaster-overload",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Blaster Overload",
+      "desc": "Complete \"Larger than Life\" without using the blaster. (10 pts)",
+      "steps": [
+        "04-asyanica-rooftops-larger-than-life"
+      ]
+    },
+    {
+      "id": "ra-perfect-tango",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Perfect Tango",
+      "desc": "Complete the Tango at the Countesses Villa without missing any button presses. (10 pts)",
+      "steps": [
+        "05-glaciara-tango"
+      ]
+    },
+    {
+      "id": "ra-black-diamond",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Black Diamond",
+      "desc": "Complete \"Villa Escape\" without hitting any obstacles. (5 pts)",
+      "steps": [
+        "05-glaciara-villa-escape"
+      ]
+    },
+    {
+      "id": "ra-smooth-moves",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Smooth Moves",
+      "desc": "Kill 15 guards on the Glaciara ski slopes with attacks from another guard. (5 pts)",
+      "steps": [
+        "05-glaciara-black-diamond"
+      ]
+    },
+    {
+      "id": "ra-ringleader",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ringleader",
+      "desc": "Collect all the rings in \"Go for Gold\" on the Galciara ski slopes. (5 pts)",
+      "steps": [
+        "05-glaciara-go-for-the-gold"
+      ]
+    },
+    {
+      "id": "ra-empty-the-warrens",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Empty the Warrens",
+      "desc": "Kill 89 tyhrranoids during \"Tyhrranoid Recycling\". (5 pts)",
+      "steps": [
+        "06-mess-hall-tyhrranoid-recycling"
+      ]
+    },
+    {
+      "id": "ra-antaeus",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Antaeus",
+      "desc": "Complete \"Mega Challenge: Cafeteria\" without jumping. (5 pts)",
+      "steps": [
+        "06-mess-hall-mega-challenge"
+      ]
+    },
+    {
+      "id": "ra-master-of-disguise",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Master of Disguise",
+      "desc": "Use all 8 of the disguises at the tourist carts in the mission \"All the Kingpin's Men\". (5 pts)",
+      "steps": [
+        "07-azcotal-alley-disguise-replay"
+      ]
+    },
+    {
+      "id": "ra-trash-talk",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Trash Talk",
+      "desc": "Kill all of Kingpin's guards by luring them with a trash can in the mission \"All the Kingpin's Men\". (5 pts)",
+      "steps": [
+        "07-azcotal-alley-tail"
+      ]
+    },
+    {
+      "id": "ra-deadly-hands",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Deadly Hands",
+      "desc": "Kill all of Kingpin's guards before reaching the fourth tourist cart in \"All the Kingpins's Men\". (10 pts)",
+      "steps": [
+        "07-azcotal-alley-tail"
+      ]
+    },
+    {
+      "id": "ra-steel-rain",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Steel Rain",
+      "desc": "Smack 10 henchbots off of the gondolas in the mission \"Get a Lift\". (5 pts)",
+      "steps": [
+        "08-gondola-jack-get-a-lift"
+      ]
+    },
+    {
+      "id": "ra-52-card-pickup",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "52 Card Pickup",
+      "desc": "Only use melee attacks or his own cards to defeat Jack of All Trades. (10 pts)",
+      "steps": [
+        "08-gondola-jack-jack"
+      ]
+    },
+    {
+      "id": "ra-dress-for-success",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Dress for Success",
+      "desc": "Hit Jack of All Trades with his own hat three times. (5 pts)",
+      "steps": [
+        "08-gondola-jack-jack"
+      ]
+    },
+    {
+      "id": "ra-beat-the-house",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Beat the House",
+      "desc": "Perform a stealth takedown on all the guards in the Casino during the mission \"Paradise Exploited\". (10 pts)",
+      "steps": [
+        "09-casino-beat-the-house"
+      ]
+    },
+    {
+      "id": "ra-indian-burn",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Indian Burn",
+      "desc": "Kill 10 enemies using the dodgeball cannons in the Prison Planet Exercise Yard. (5 pts)",
+      "steps": [
+        "10-exercise-yard-dodgeball"
+      ]
+    },
+    {
+      "id": "ra-the-law-can-t-touch-me",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Law Can't Touch Me",
+      "desc": "Complete \"Mega Challenge: Exercise Yard\" without being damaged by the giant turrets. (5 pts)",
+      "steps": [
+        "10-exercise-yard-mega"
+      ]
+    },
+    {
+      "id": "ra-lucky-sevens",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Lucky Sevens",
+      "desc": "Complete \"High Risk vs. High Stakes\" with a score of exactly 77,700 points. (5 pts)",
+      "steps": [
+        "11-high-stakes-poker"
+      ]
+    },
+    {
+      "id": "ra-a-gadgebot-stands-alone",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "A Gadgebot Stands Alone",
+      "desc": "Complete the Gadgebot section of \"High Risk vs. High Stakes\" without reviving the other Gadgebots. (10 pts)",
+      "steps": [
+        "11-high-stakes-poker"
+      ]
+    },
+    {
+      "id": "ra-all-slime-must-burn",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "All Slime Must Burn",
+      "desc": "Kill all the Amoeboids during \"Crashing the Party\" using only the Blowtorch Briefcase or Hellfire Haversack. (5 pts)",
+      "steps": [
+        "12-venantonio-lab-all-slime"
+      ]
+    },
+    {
+      "id": "ra-ramming-speed",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ramming Speed!",
+      "desc": "Kill 10 Amoeboids using a floating platform in \"Crashing the Party\". (5 pts)",
+      "steps": [
+        "12-venantonio-lab-ramming"
+      ]
+    },
+    {
+      "id": "ra-evasive-manoeuvres",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Evasive Manoeuvres",
+      "desc": "Avoid 8 torpedoes using the Hydrofoil move during \"Great Escape\". (5 pts)",
+      "steps": [
+        "13-canals-evasive"
+      ]
+    },
+    {
+      "id": "ra-deep-six",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Deep Six",
+      "desc": "Avoid all the mines during \"Great Escape\". (10 pts)",
+      "steps": [
+        "13-canals-great-escape"
+      ]
+    },
+    {
+      "id": "ra-wake-of-destruction",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Wake of Destruction",
+      "desc": "Destroy every object during \"Great Escape\". (10 pts)",
+      "steps": [
+        "13-canals-great-escape"
+      ]
+    },
+    {
+      "id": "ra-ringmaster",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ringmaster",
+      "desc": "Collect all the rings in \"Threading the Needle\". (5 pts)",
+      "steps": [
+        "13-canals-threading"
+      ]
+    },
+    {
+      "id": "ra-twinkle-toes",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Twinkle Toes",
+      "desc": "Get 5 butterfly bounces in a row during \"Madame Butterqwark\". (5 pts)",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "ra-magnum-opus",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Magnum Opus",
+      "desc": "Complete \"Madame Butterqwark\" without taking damage. (10 pts)",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "ra-sold-out",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Sold Out",
+      "desc": "Get a score of 150,000 or higher during \"Madame Butterqwark\". (10 pts)",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "ra-with-interest",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "With Interest",
+      "desc": "Kill 5 Static Midges with friendly fire from Bolt Thieves at Fort Sprocket. (5 pts)",
+      "steps": [
+        "15-fort-sprocket-with-interest"
+      ]
+    },
+    {
+      "id": "ra-androids-in-disguise",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Androids in Disguise",
+      "desc": "Stealth kill two disguised Doppelgangers in Fort Sprocket while being disguised as a Doppelganger. (5 pts)",
+      "steps": [
+        "15-fort-sprocket-doppelganger-2"
+      ]
+    },
+    {
+      "id": "ra-vault-vault",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Vault Vault",
+      "desc": "Complete the \"Vaultbreakers\" challenge in under 8 minutes and 25 seconds. (10 pts)",
+      "steps": [
+        "16-vaultbreakers-vault-vault"
+      ]
+    },
+    {
+      "id": "ra-el-dia-de-los-muertos",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "El Dia de los Muertos",
+      "desc": "Have all three Gadgebots wear Static Midge helmets at the same time during \"Vaultbreakers\". (5 pts)",
+      "steps": [
+        "16-vaultbreakers-helmets"
+      ]
+    },
+    {
+      "id": "ra-ruba-dub-club",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ruba-Dub Club",
+      "desc": "Kill the Amoeboid King using only the OmniWrench during \"No good deed goes unpunished\". (10 pts)",
+      "steps": [
+        "17-showers-king"
+      ]
+    },
+    {
+      "id": "ra-modesty",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Modesty",
+      "desc": "Complete \"Mega Challenge: Shower\" without taking damage. (10 pts)",
+      "steps": [
+        "17-showers-mega"
+      ]
+    },
+    {
+      "id": "ra-it-s-a-delicacy-somewhere",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "It's a Delicacy Somewhere",
+      "desc": "Destroy all the Sargasso spores during \"Tracking the Kingpin\". (5 pts)",
+      "steps": [
+        "18-spaceship-graveyard-spores"
+      ]
+    },
+    {
+      "id": "ra-revenant",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Revenant",
+      "desc": "Destroy every enemy in the Salvage Yard before the final door opens without being seen in the Spaceship Graveyard. (10 pts)",
+      "steps": [
+        "18-spaceship-graveyard-revenant"
+      ]
+    },
+    {
+      "id": "ra-punchy",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Punchy",
+      "desc": "Defeat all pirates using only punches in \"Saint Qwark\". (10 pts)",
+      "steps": [
+        "19-saint-qwark-quasar-saint-qwark"
+      ]
+    },
+    {
+      "id": "ra-sour-victory",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Sour Victory",
+      "desc": "Kill the Kudzu Monster using only lemons in \"Saint Qwark\". (10 pts)",
+      "steps": [
+        "19-saint-qwark-quasar-saint-qwark"
+      ]
+    },
+    {
+      "id": "ra-min-maxing",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Min-Maxing",
+      "desc": "Score 1,075 points in \"Escape the Kudzu\" (1,550 in Challenge Mode). (5 pts)",
+      "steps": [
+        "19-saint-qwark-quasar-quasar-fields"
+      ]
+    },
+    {
+      "id": "ra-i-kill-the-rock",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "I Kill the Rock",
+      "desc": "Kill all 3 MegaRock-class dreadnoughts. (10 pts)",
+      "steps": [
+        "19-saint-qwark-quasar-quasar-fields"
+      ]
+    },
+    {
+      "id": "ra-whip-it-good",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Whip It Good",
+      "desc": "Get 40 kills with the Plasma Whip or Plasma Chord during any Prison Breakout challenge. (5 pts)",
+      "steps": [
+        "20-prison-breakout-amoeboid-on-a-pole"
+      ]
+    },
+    {
+      "id": "ra-hanging-judge",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Hanging Judge",
+      "desc": "Don't let any prisoners escape during \"Catch-as-Catch-Can\". (10 pts)",
+      "steps": [
+        "20-prison-breakout-catch-as-catch-can"
+      ]
+    },
+    {
+      "id": "ra-yeeee-haaaaaw",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Yeeee Haaaaaw!",
+      "desc": "Perform a roll after jumping off a cliff in one of the Hydrano vehicle challenges. (2 pts)",
+      "steps": [
+        "21-dams-edge-chasing-a-lead"
+      ]
+    },
+    {
+      "id": "ra-offensive-driver",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Offensive Driver",
+      "desc": "Complete the \"Rush Hour\" challenge with at least 60 seconds remaining. (5 pts)",
+      "steps": [
+        "21-dams-edge-rush-hour"
+      ]
+    },
+    {
+      "id": "ra-slippery-slope",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Slippery Slope",
+      "desc": "Hit 5 oil slicks without dying in the one of the Hydrano vehicle challenges. (5 pts)",
+      "steps": [
+        "21-dams-edge-chasing-a-lead"
+      ]
+    },
+    {
+      "id": "ra-ring-around-the-rosie",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Ring around the Rosie",
+      "desc": "Collect all the rings in the \"Driving Test\" challenge. (5 pts)",
+      "steps": [
+        "21-dams-edge-driving-test"
+      ]
+    },
+    {
+      "id": "ra-he-cleans-pools-too",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "He Cleans Pools, Too!",
+      "desc": "Kill 20 enemies with a single lawnmower in \"A Fiction Full of Dollars!\". (10 pts)",
+      "steps": [
+        "22-qwark-dam-fictionful"
+      ]
+    },
+    {
+      "id": "ra-perfect-mirror",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Perfect Mirror",
+      "desc": "Complete \"A Fiction Full of Dollars!\" without the dam taking any damage. (10 pts)",
+      "steps": [
+        "22-qwark-dam-fictionful"
+      ]
+    },
+    {
+      "id": "ra-cereal-decoder-ring",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Cereal Decoder Ring",
+      "desc": "Complete \"Knockin' on Klunk's Door\" in under 4 minutes and 30 seconds. (10 pts)",
+      "steps": [
+        "23-underwater-bunker-cereal-decoder"
+      ]
+    },
+    {
+      "id": "ra-l33t-h4xx0r",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "l33t h4xx0r",
+      "desc": "Don't fail any OmniKey puzzles during \"Clank under Glass\". (5 pts)",
+      "steps": [
+        "24-clank-under-glass-finish"
+      ]
+    },
+    {
+      "id": "ra-rust-proof",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Rust Proof",
+      "desc": "Don't fall in the water at any point during \"Clank under Glass\". (5 pts)",
+      "steps": [
+        "24-clank-under-glass-finish"
+      ]
+    },
+    {
+      "id": "ra-i-m-not-there",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "I'm Not There",
+      "desc": "Complete \"Clank under Glass\" without being spotted by any enemies, fish, or lasers. (5 pts)",
+      "steps": [
+        "24-clank-under-glass-finish"
+      ]
+    },
+    {
+      "id": "ra-turn-the-tables",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Turn the Tables",
+      "desc": "Perform 4 successful takedowns in a row on Klunk during \"All the Marbles\". (10 pts)",
+      "steps": [
+        "26-finale-klunk"
+      ]
+    },
+    {
+      "id": "ra-a-pretty-good-likeness",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "A Pretty Good Likeness",
+      "desc": "Complete \"All the Marbles\" without damaging Robo-Ratchet at all. (5 pts)",
+      "steps": [
+        "26-finale-klunk"
+      ]
+    },
+    {
+      "id": "ra-spymaster",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Spymaster",
+      "desc": "Obtain every skill point. (50 pts)",
+      "steps": [
+        "26-finale-spymaster"
+      ]
+    },
+    {
+      "id": "ra-these-belong-in-a-wait-a-minute",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "These Belong in a...Wait a Minute",
+      "desc": "Obtain all the Titanium Bolts on Boltair. (10 pts)",
+      "steps": [
+        "01-boltaire-titanium-bolts"
+      ]
+    },
+    {
+      "id": "ra-who-leaves-change-this-high-up",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Who Leaves Change This High Up?",
+      "desc": "Obtain the Titanium Bolt on the Asyanica Rooftops. (5 pts)",
+      "steps": [
+        "04-asyanica-rooftops-titanium-bolt"
+      ]
+    },
+    {
+      "id": "ra-tourists-will-lose-anything",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Tourists Will Lose Anything",
+      "desc": "Obtain all the Titanium Bolts on Rionosis. (10 pts)",
+      "steps": [
+        "08-gondola-jack-titanium-bolt"
+      ]
+    },
+    {
+      "id": "ra-now-these-are-real-chips",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Now These Are Real Chips",
+      "desc": "Obtain the Titanium Bolt in the High-Rollers Casino. (5 pts)",
+      "steps": [
+        "09-casino-bolt"
+      ]
+    },
+    {
+      "id": "ra-experimental-currency",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Experimental Currency",
+      "desc": "Obtain all the Titanium Bolts on Vanantonio. (10 pts)",
+      "steps": [
+        "12-venantonio-lab-bolt-2"
+      ]
+    },
+    {
+      "id": "ra-straight-from-the-source",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Straight from the Source",
+      "desc": "Obtain all the Titanium Bolts in Fort Sprocket. (10 pts)",
+      "steps": [
+        "15-fort-sprocket-bolt-3"
+      ]
+    },
+    {
+      "id": "ra-prison-dosh",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Prison Dosh",
+      "desc": "Obtain all the Titanium Bolts on the Prison Planet. (10 pts)",
+      "steps": [
+        "20-prison-breakout-battle-royale"
+      ]
+    },
+    {
+      "id": "ra-graverobbing",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Graverobbing",
+      "desc": "Obtain all the Titanium Bolts in the Spaceship Graveyard. (10 pts)",
+      "steps": [
+        "18-spaceship-graveyard-bolt-side-room"
+      ]
+    },
+    {
+      "id": "ra-stealing-from-the-villain",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Stealing from the Villain",
+      "desc": "Obtain the Titanium Bolt on Hydrano. (5 pts)",
+      "steps": [
+        "24-clank-under-glass-bolt"
+      ]
+    },
+    {
+      "id": "ra-messages-from-the-past",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Messages from the Past",
+      "desc": "Find all the Alien Codes in Boltair Museum. (10 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-codes"
+      ]
+    },
+    {
+      "id": "ra-rooftop-graffiti",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Rooftop Graffiti",
+      "desc": "Find all the Alien Codes on the Asyanica Rooftops. (10 pts)",
+      "steps": [
+        "28-cm-asyanica-rooftop-codes-2-3"
+      ]
+    },
+    {
+      "id": "ra-wall-scrawl",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Wall Scrawl",
+      "desc": "Find all the Alien Codes in Azcotal Alley. (10 pts)",
+      "steps": [
+        "29-cm-glaciara-rionosis-azcotal-codes"
+      ]
+    },
+    {
+      "id": "ra-sky-writing",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Sky Writing",
+      "desc": "Find all the Alien Codes on the Gondola Ascent. (10 pts)",
+      "steps": [
+        "29-cm-glaciara-rionosis-gondola-codes"
+      ]
+    },
+    {
+      "id": "ra-the-house-always-writes",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The House Always Writes",
+      "desc": "Find all the Alien Codes in the High-Rollers Casino. (10 pts)",
+      "steps": [
+        "30-cm-casino-codes"
+      ]
+    },
+    {
+      "id": "ra-solana-science-journal",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Solana Science Journal",
+      "desc": "Find all the Alien Codes in Venantonio Labs. (10 pts)",
+      "steps": [
+        "31-cm-venantonio-lab-codes"
+      ]
+    },
+    {
+      "id": "ra-blank-cheque",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Blank Cheque",
+      "desc": "Find all the Alien Codes in the Galactic Bolt Reserve. (10 pts)",
+      "steps": [
+        "32-cm-fort-sprocket-showers-codes"
+      ]
+    },
+    {
+      "id": "ra-encoded-epitaphs",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Encoded Epitaphs",
+      "desc": "Find all the Alien Codes in the Spaceship Graveyard. (10 pts)",
+      "steps": [
+        "34-cm-graveyard-breakout-codes"
+      ]
+    },
+    {
+      "id": "ra-klunky-codes",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Klunky Codes",
+      "desc": "Find all the Alien Codes in the Underwater Bunker. (10 pts)",
+      "steps": [
+        "35-cm-hydrano-underwater-codes"
+      ]
+    },
+    {
+      "id": "ra-no-gurlz-alowd",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "No Gurlz Alowd",
+      "desc": "Visit the HIG Treehouse after collecting all of the Alien Codes. (25 pts)",
+      "steps": [
+        "36-cm-treehouse-enter"
+      ]
+    },
+    {
+      "id": "ra-lombaxxx",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Lombaxxx",
+      "desc": "Unlock the Towel Ratchet skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-prior-heroics",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Prior Heroics",
+      "desc": "Unlock several skins by importing a Ratchet & Clank: Size Matters save file. (1 pts)",
+      "excluded": "Needs a Size Matters save on the memory stick; owner chose to exclude (gate, 2026-12-24)"
+    },
+    {
+      "id": "ra-robo-hero",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Robo-Hero",
+      "desc": "Unlock the Robo-Ratchet skin. (3 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-skins"
+      ]
+    },
+    {
+      "id": "ra-i-know-clank-fu",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "I Know Clank-Fu",
+      "desc": "Unlock the Kung Fu Ratchet skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-rotten-lombax",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Rotten Lombax",
+      "desc": "Unlock the Zombie Ratchet skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-a-friend-dearly-missed",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "A Friend, Dearly Missed",
+      "desc": "Unlock the Dan Ratchet skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-giddy-up-robo-bronco",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Giddy Up Robo-Bronco",
+      "desc": "Unlock the Cowboy Clank skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-clan-klunk",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Clan-Klunk!?",
+      "desc": "Unlock the Klunk Clank skin. (3 pts)",
+      "steps": [
+        "27-cm-boltaire-cells-skins"
+      ]
+    },
+    {
+      "id": "ra-let-s-boogie",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Let's Boogie",
+      "desc": "Unlock the 70s Clank skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-the-long-metal-arm-of-the-law",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "The Long Metal Arm of the Law",
+      "desc": "Unlock the Cop Clank skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-will-it-blend",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Will it Blend?",
+      "desc": "Unlock the Blender Clank skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-zoni",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Zoni!",
+      "desc": "Unlock the Zoni Clank skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-zoni"
+      ]
+    },
+    {
+      "id": "ra-20-gallon-hat",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "20 Gallon Hat",
+      "desc": "Unlock the Cowboy Qwark skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-housekeeping",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "Housekeeping!",
+      "desc": "Unlock the Maid Qwark skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "ra-el-qwarko",
+      "group": "RetroAchievements (PSP set 2758)",
+      "name": "EL QWARKO",
+      "desc": "Unlock the Lucha Libre Qwark skin. (3 pts)",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "sp-furious-fists-of-fury",
+      "group": "Skill Points",
+      "name": "Furious Fists Of Fury",
+      "desc": "Boltaire Museum",
+      "steps": [
+        "01-boltaire-finish-run"
+      ]
+    },
+    {
+      "id": "sp-silent-night",
+      "group": "Skill Points",
+      "name": "Silent Night",
+      "desc": "Boltaire Museum",
+      "steps": [
+        "01-boltaire-finish-run"
+      ]
+    },
+    {
+      "id": "sp-pyrrhic-victory",
+      "group": "Skill Points",
+      "name": "Pyrrhic Victory",
+      "desc": "Boltaire Museum",
+      "steps": [
+        "01-boltaire-pyrrhic-victory"
+      ]
+    },
+    {
+      "id": "sp-triple-platinum-record",
+      "group": "Skill Points",
+      "name": "Triple Platinum Record",
+      "desc": "Boltaire Museum",
+      "steps": [
+        "01-boltaire-gem-wing"
+      ]
+    },
+    {
+      "id": "sp-stainless-steel",
+      "group": "Skill Points",
+      "name": "Stainless Steel",
+      "desc": "Planet Galattica",
+      "steps": [
+        "25-story-cleanup-stainless-steel"
+      ]
+    },
+    {
+      "id": "sp-playing-with-fire",
+      "group": "Skill Points",
+      "name": "Playing With Fire",
+      "desc": "Planet Galattica",
+      "steps": [
+        "02-max-security-cells-playing-with-fire"
+      ]
+    },
+    {
+      "id": "sp-speed-demon",
+      "group": "Skill Points",
+      "name": "Speed Demon",
+      "desc": "Asyanica",
+      "steps": [
+        "03-asyanica-gadgebots-speed-demon"
+      ]
+    },
+    {
+      "id": "sp-robot-finds-ninja",
+      "group": "Skill Points",
+      "name": "Robot Finds Ninja",
+      "desc": "Asyanica",
+      "steps": [
+        "04-asyanica-rooftops-finish-run"
+      ]
+    },
+    {
+      "id": "sp-perfect-chrome-finish",
+      "group": "Skill Points",
+      "name": "Perfect Chrome Finish",
+      "desc": "Asyanica",
+      "steps": [
+        "03-asyanica-gadgebots-perfect-chrome"
+      ]
+    },
+    {
+      "id": "sp-black-tie-affair",
+      "group": "Skill Points",
+      "name": "Black Tie Affair",
+      "desc": "Asyanica",
+      "steps": [
+        "04-asyanica-rooftops-black-tie"
+      ]
+    },
+    {
+      "id": "sp-like-the-wind",
+      "group": "Skill Points",
+      "name": "Like The Wind",
+      "desc": "Asyanica",
+      "steps": [
+        "04-asyanica-rooftops-finish-run"
+      ]
+    },
+    {
+      "id": "sp-inverse-ninja-law",
+      "group": "Skill Points",
+      "name": "Inverse Ninja Law",
+      "desc": "Asyanica",
+      "steps": [
+        "04-asyanica-rooftops-larger-than-life"
+      ]
+    },
+    {
+      "id": "sp-blaster-overload",
+      "group": "Skill Points",
+      "name": "Blaster Overload",
+      "desc": "Asyanica",
+      "steps": [
+        "04-asyanica-rooftops-larger-than-life"
+      ]
+    },
+    {
+      "id": "sp-perfect-tango",
+      "group": "Skill Points",
+      "name": "Perfect Tango",
+      "desc": "Glaciara",
+      "steps": [
+        "05-glaciara-tango"
+      ]
+    },
+    {
+      "id": "sp-black-diamond",
+      "group": "Skill Points",
+      "name": "Black Diamond",
+      "desc": "Glaciara",
+      "steps": [
+        "05-glaciara-villa-escape"
+      ]
+    },
+    {
+      "id": "sp-smooth-moves",
+      "group": "Skill Points",
+      "name": "Smooth Moves",
+      "desc": "Glaciara",
+      "steps": [
+        "05-glaciara-black-diamond"
+      ]
+    },
+    {
+      "id": "sp-ringleader",
+      "group": "Skill Points",
+      "name": "Ringleader",
+      "desc": "Glaciara",
+      "steps": [
+        "05-glaciara-go-for-the-gold"
+      ]
+    },
+    {
+      "id": "sp-empty-the-warrens",
+      "group": "Skill Points",
+      "name": "Empty The Warrens",
+      "desc": "Prison Planet",
+      "steps": [
+        "06-mess-hall-tyhrranoid-recycling"
+      ]
+    },
+    {
+      "id": "sp-antaeus",
+      "group": "Skill Points",
+      "name": "Antaeus",
+      "desc": "Prison Planet",
+      "steps": [
+        "06-mess-hall-mega-challenge"
+      ]
+    },
+    {
+      "id": "sp-master-of-disguise",
+      "group": "Skill Points",
+      "name": "Master of Disguise",
+      "desc": "Rionosis",
+      "steps": [
+        "07-azcotal-alley-disguise-replay"
+      ]
+    },
+    {
+      "id": "sp-trash-talk",
+      "group": "Skill Points",
+      "name": "Trash Talk",
+      "desc": "Rionosis",
+      "steps": [
+        "07-azcotal-alley-tail"
+      ]
+    },
+    {
+      "id": "sp-deadly-hands",
+      "group": "Skill Points",
+      "name": "Deadly Hands",
+      "desc": "Rionosis",
+      "steps": [
+        "07-azcotal-alley-tail"
+      ]
+    },
+    {
+      "id": "sp-steel-rain",
+      "group": "Skill Points",
+      "name": "Steel Rain",
+      "desc": "Rionosis",
+      "steps": [
+        "08-gondola-jack-get-a-lift"
+      ]
+    },
+    {
+      "id": "sp-52-card-pickup",
+      "group": "Skill Points",
+      "name": "52 Card Pickup",
+      "desc": "Rionosis",
+      "steps": [
+        "08-gondola-jack-jack"
+      ]
+    },
+    {
+      "id": "sp-dress-for-success",
+      "group": "Skill Points",
+      "name": "Dress For Success",
+      "desc": "Rionosis",
+      "steps": [
+        "08-gondola-jack-jack"
+      ]
+    },
+    {
+      "id": "sp-beat-the-house",
+      "group": "Skill Points",
+      "name": "Beat The House",
+      "desc": "Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "09-casino-beat-the-house"
+      ]
+    },
+    {
+      "id": "sp-indian-burn",
+      "group": "Skill Points",
+      "name": "Indian Burn",
+      "desc": "Prison Planet",
+      "steps": [
+        "10-exercise-yard-dodgeball"
+      ]
+    },
+    {
+      "id": "sp-the-law-can-t-touch-me",
+      "group": "Skill Points",
+      "name": "The Law Can't Touch Me",
+      "desc": "Prison Planet",
+      "steps": [
+        "10-exercise-yard-mega"
+      ]
+    },
+    {
+      "id": "sp-lucky-sevens",
+      "group": "Skill Points",
+      "name": "Lucky Sevens",
+      "desc": "Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "11-high-stakes-poker"
+      ]
+    },
+    {
+      "id": "sp-a-gadgebot-stands-alone",
+      "group": "Skill Points",
+      "name": "A Gadgebot Stands Alone",
+      "desc": "Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "11-high-stakes-poker"
+      ]
+    },
+    {
+      "id": "sp-all-slime-must-burn",
+      "group": "Skill Points",
+      "name": "All Slime Must Burn",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "12-venantonio-lab-all-slime"
+      ]
+    },
+    {
+      "id": "sp-ramming-speed",
+      "group": "Skill Points",
+      "name": "Ramming Speed!",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "12-venantonio-lab-ramming"
+      ]
+    },
+    {
+      "id": "sp-evasive-maneuvers",
+      "group": "Skill Points",
+      "name": "Evasive Maneuvers",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-evasive"
+      ]
+    },
+    {
+      "id": "sp-deep-six",
+      "group": "Skill Points",
+      "name": "Deep Six",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-great-escape"
+      ]
+    },
+    {
+      "id": "sp-wake-of-destruction",
+      "group": "Skill Points",
+      "name": "Wake Of Destruction",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-great-escape"
+      ]
+    },
+    {
+      "id": "sp-ringmaster",
+      "group": "Skill Points",
+      "name": "Ringmaster",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-threading"
+      ]
+    },
+    {
+      "id": "sp-twinkle-toes",
+      "group": "Skill Points",
+      "name": "Twinkle Toes",
+      "desc": "Venantonio",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "sp-magnum-opus",
+      "group": "Skill Points",
+      "name": "Magnum Opus",
+      "desc": "Venantonio",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "sp-sold-out",
+      "group": "Skill Points",
+      "name": "Sold Out",
+      "desc": "Venantonio",
+      "steps": [
+        "14-opera-butterqwark"
+      ]
+    },
+    {
+      "id": "sp-with-interest",
+      "group": "Skill Points",
+      "name": "With Interest",
+      "desc": "Fort Sprocket",
+      "steps": [
+        "15-fort-sprocket-with-interest"
+      ]
+    },
+    {
+      "id": "sp-androids-in-disguise",
+      "group": "Skill Points",
+      "name": "Androids In Disguise",
+      "desc": "Fort Sprocket",
+      "steps": [
+        "15-fort-sprocket-doppelganger-2"
+      ]
+    },
+    {
+      "id": "sp-vault-vault",
+      "group": "Skill Points",
+      "name": "Vault Vault",
+      "desc": "Fort Sprocket",
+      "steps": [
+        "16-vaultbreakers-vault-vault"
+      ]
+    },
+    {
+      "id": "sp-el-d-a-de-los-muertos",
+      "group": "Skill Points",
+      "name": "El Día de los Muertos",
+      "desc": "Fort Sprocket",
+      "steps": [
+        "16-vaultbreakers-helmets"
+      ]
+    },
+    {
+      "id": "sp-ruba-dub-club",
+      "group": "Skill Points",
+      "name": "Ruba-Dub Club",
+      "desc": "Prison Planet",
+      "steps": [
+        "17-showers-king"
+      ]
+    },
+    {
+      "id": "sp-modesty",
+      "group": "Skill Points",
+      "name": "Modesty",
+      "desc": "Prison Planet",
+      "steps": [
+        "17-showers-mega"
+      ]
+    },
+    {
+      "id": "sp-it-s-a-delicacy-somewhere",
+      "group": "Skill Points",
+      "name": "It's A Delicacy Somewhere",
+      "desc": "Spaceship Graveyard",
+      "steps": [
+        "18-spaceship-graveyard-spores"
+      ]
+    },
+    {
+      "id": "sp-revenant",
+      "group": "Skill Points",
+      "name": "Revenant",
+      "desc": "Spaceship Graveyard",
+      "steps": [
+        "18-spaceship-graveyard-revenant"
+      ]
+    },
+    {
+      "id": "sp-punchy",
+      "group": "Skill Points",
+      "name": "Punchy",
+      "desc": "Spaceship Graveyard",
+      "steps": [
+        "19-saint-qwark-quasar-saint-qwark"
+      ]
+    },
+    {
+      "id": "sp-sour-victory",
+      "group": "Skill Points",
+      "name": "Sour Victory",
+      "desc": "Spaceship Graveyard",
+      "steps": [
+        "19-saint-qwark-quasar-saint-qwark"
+      ]
+    },
+    {
+      "id": "sp-min-maxing",
+      "group": "Skill Points",
+      "name": "Min Maxing",
+      "desc": "The Quasar Fields, Giant Clank",
+      "steps": [
+        "19-saint-qwark-quasar-quasar-fields"
+      ]
+    },
+    {
+      "id": "sp-i-kill-the-rock",
+      "group": "Skill Points",
+      "name": "I Kill the Rock",
+      "desc": "The Quasar Fields, Giant Clank",
+      "steps": [
+        "19-saint-qwark-quasar-quasar-fields"
+      ]
+    },
+    {
+      "id": "sp-whip-it-good",
+      "group": "Skill Points",
+      "name": "Whip It Good",
+      "desc": "Prison Planet",
+      "steps": [
+        "20-prison-breakout-amoeboid-on-a-pole"
+      ]
+    },
+    {
+      "id": "sp-hanging-judge",
+      "group": "Skill Points",
+      "name": "Hanging Judge",
+      "desc": "Prison Planet",
+      "steps": [
+        "20-prison-breakout-catch-as-catch-can"
+      ]
+    },
+    {
+      "id": "sp-yeeee-haaaaaw",
+      "group": "Skill Points",
+      "name": "Yeeee Haaaaaw!",
+      "desc": "Hydrano",
+      "steps": [
+        "21-dams-edge-chasing-a-lead"
+      ]
+    },
+    {
+      "id": "sp-offensive-driver",
+      "group": "Skill Points",
+      "name": "Offensive Driver",
+      "desc": "Hydrano",
+      "steps": [
+        "21-dams-edge-rush-hour"
+      ]
+    },
+    {
+      "id": "sp-slippery-slope",
+      "group": "Skill Points",
+      "name": "Slippery Slope",
+      "desc": "Hydrano",
+      "steps": [
+        "21-dams-edge-chasing-a-lead"
+      ]
+    },
+    {
+      "id": "sp-ring-around-the-rosie",
+      "group": "Skill Points",
+      "name": "Ring Around the Rosie",
+      "desc": "Hydrano",
+      "steps": [
+        "21-dams-edge-driving-test"
+      ]
+    },
+    {
+      "id": "sp-he-cleans-pools-too",
+      "group": "Skill Points",
+      "name": "He Cleans Pools, Too!",
+      "desc": "Hydrano",
+      "steps": [
+        "22-qwark-dam-fictionful"
+      ]
+    },
+    {
+      "id": "sp-perfect-mirror",
+      "group": "Skill Points",
+      "name": "Perfect Mirror",
+      "desc": "Hydrano",
+      "steps": [
+        "22-qwark-dam-fictionful"
+      ]
+    },
+    {
+      "id": "sp-cereal-decoder-ring",
+      "group": "Skill Points",
+      "name": "Cereal Decoder Ring",
+      "desc": "Underwater Base",
+      "steps": [
+        "23-underwater-bunker-cereal-decoder"
+      ]
+    },
+    {
+      "id": "sp-l33t-h4xx0r",
+      "group": "Skill Points",
+      "name": "l33t h4XX0r",
+      "desc": "Underwater Base",
+      "steps": [
+        "24-clank-under-glass-finish"
+      ]
+    },
+    {
+      "id": "sp-rust-proof",
+      "group": "Skill Points",
+      "name": "Rust Proof",
+      "desc": "Underwater Base",
+      "steps": [
+        "24-clank-under-glass-finish"
+      ]
+    },
+    {
+      "id": "sp-i-m-not-there",
+      "group": "Skill Points",
+      "name": "I'm Not There",
+      "desc": "Underwater Base",
+      "steps": [
+        "24-clank-under-glass-finish"
+      ]
+    },
+    {
+      "id": "sp-turn-the-tables",
+      "group": "Skill Points",
+      "name": "Turn The Tables",
+      "desc": "Underwater Base",
+      "steps": [
+        "26-finale-klunk"
+      ]
+    },
+    {
+      "id": "sp-a-pretty-good-likeness",
+      "group": "Skill Points",
+      "name": "A Pretty Good Likeness",
+      "desc": "Underwater Base",
+      "steps": [
+        "26-finale-klunk"
+      ]
+    },
+    {
+      "id": "tb-l1-1",
+      "group": "Titanium Bolts",
+      "name": "Outside, Boltaire Titanium Bolt 1",
+      "desc": "Outside, Boltaire",
+      "steps": [
+        "01-boltaire-titanium-bolts"
+      ]
+    },
+    {
+      "id": "tb-l1-2",
+      "group": "Titanium Bolts",
+      "name": "Outside, Boltaire Titanium Bolt 2",
+      "desc": "Outside, Boltaire",
+      "steps": [
+        "01-boltaire-titanium-bolts"
+      ]
+    },
+    {
+      "id": "tb-l3-1",
+      "group": "Titanium Bolts",
+      "name": "Camera #12: Max-Security Cellblocks, Prison Planet Titanium Bolt",
+      "desc": "Camera #12: Max-Security Cellblocks, Prison Planet",
+      "steps": [
+        "02-max-security-cells-mega-challenge"
+      ]
+    },
+    {
+      "id": "tb-l4-1",
+      "group": "Titanium Bolts",
+      "name": "Skyline Rooftops, Asyanica Titanium Bolt",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "04-asyanica-rooftops-titanium-bolt"
+      ]
+    },
+    {
+      "id": "tb-l9-1",
+      "group": "Titanium Bolts",
+      "name": "Camera #23: Mess Hall, Prison Planet Titanium Bolt",
+      "desc": "Camera #23: Mess Hall, Prison Planet",
+      "steps": [
+        "06-mess-hall-mega-challenge"
+      ]
+    },
+    {
+      "id": "tb-l10-1",
+      "group": "Titanium Bolts",
+      "name": "Azcotal Alley, Rionosis Titanium Bolt 1",
+      "desc": "Azcotal Alley, Rionosis",
+      "steps": [
+        "07-azcotal-alley-walk-back"
+      ]
+    },
+    {
+      "id": "tb-l10-2",
+      "group": "Titanium Bolts",
+      "name": "Azcotal Alley, Rionosis Titanium Bolt 2",
+      "desc": "Azcotal Alley, Rionosis",
+      "steps": [
+        "07-azcotal-alley-walk-back"
+      ]
+    },
+    {
+      "id": "tb-l10-3",
+      "group": "Titanium Bolts",
+      "name": "Azcotal Alley, Rionosis Titanium Bolt 3",
+      "desc": "Azcotal Alley, Rionosis",
+      "steps": [
+        "07-azcotal-alley-tunnel-bolt"
+      ]
+    },
+    {
+      "id": "tb-l11-1",
+      "group": "Titanium Bolts",
+      "name": "Mountainside Ascent, Rionosis Titanium Bolt",
+      "desc": "Mountainside Ascent, Rionosis",
+      "steps": [
+        "08-gondola-jack-titanium-bolt"
+      ]
+    },
+    {
+      "id": "tb-l13-1",
+      "group": "Titanium Bolts",
+      "name": "Main Floor, Le Paradis Des Tricheurs Casino Titanium Bolt",
+      "desc": "Main Floor, Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "09-casino-bolt"
+      ]
+    },
+    {
+      "id": "tb-l14-1",
+      "group": "Titanium Bolts",
+      "name": "Camera 6: The Exercise Yard, Prison Planet Titanium Bolt",
+      "desc": "Camera 6: The Exercise Yard, Prison Planet",
+      "steps": [
+        "10-exercise-yard-mega"
+      ]
+    },
+    {
+      "id": "tb-l16-1",
+      "group": "Titanium Bolts",
+      "name": "Secret Laboratory, Venantonio Titanium Bolt 1",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "12-venantonio-lab-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-l16-2",
+      "group": "Titanium Bolts",
+      "name": "Secret Laboratory, Venantonio Titanium Bolt 2",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "12-venantonio-lab-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-l19-1",
+      "group": "Titanium Bolts",
+      "name": "Mine Shafts, Fort Sprocket Titanium Bolt 1",
+      "desc": "Mine Shafts, Fort Sprocket",
+      "steps": [
+        "15-fort-sprocket-bolt-1"
+      ]
+    },
+    {
+      "id": "tb-l19-2",
+      "group": "Titanium Bolts",
+      "name": "Mine Shafts, Fort Sprocket Titanium Bolt 2",
+      "desc": "Mine Shafts, Fort Sprocket",
+      "steps": [
+        "15-fort-sprocket-bolt-2"
+      ]
+    },
+    {
+      "id": "tb-l19-3",
+      "group": "Titanium Bolts",
+      "name": "Mine Shafts, Fort Sprocket Titanium Bolt 3",
+      "desc": "Mine Shafts, Fort Sprocket",
+      "steps": [
+        "15-fort-sprocket-bolt-3"
+      ]
+    },
+    {
+      "id": "tb-l21-1",
+      "group": "Titanium Bolts",
+      "name": "Restricted Camera #4: Showers, Prison Planet Titanium Bolt",
+      "desc": "Restricted Camera #4: Showers, Prison Planet",
+      "steps": [
+        "17-showers-mega"
+      ]
+    },
+    {
+      "id": "tb-l22-1",
+      "group": "Titanium Bolts",
+      "name": "Launch Pad, Spaceship Graveyard Titanium Bolt 1",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "18-spaceship-graveyard-bolt-glass-case"
+      ]
+    },
+    {
+      "id": "tb-l22-2",
+      "group": "Titanium Bolts",
+      "name": "Launch Pad, Spaceship Graveyard Titanium Bolt 2",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "18-spaceship-graveyard-bolt-fan-room"
+      ]
+    },
+    {
+      "id": "tb-l22-3",
+      "group": "Titanium Bolts",
+      "name": "Launch Pad, Spaceship Graveyard Titanium Bolt 3",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "18-spaceship-graveyard-bolt-spore-pit"
+      ]
+    },
+    {
+      "id": "tb-l22-4",
+      "group": "Titanium Bolts",
+      "name": "Launch Pad, Spaceship Graveyard Titanium Bolt 4",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "18-spaceship-graveyard-bolt-side-room"
+      ]
+    },
+    {
+      "id": "tb-l25-1",
+      "group": "Titanium Bolts",
+      "name": "Riot Cam #9: Breakout!, Prison Planet Titanium Bolt",
+      "desc": "Riot Cam #9: Breakout!, Prison Planet",
+      "steps": [
+        "20-prison-breakout-battle-royale"
+      ]
+    },
+    {
+      "id": "tb-l29-1",
+      "group": "Titanium Bolts",
+      "name": "Super Secret Base, Underwater Base Titanium Bolt",
+      "desc": "Super Secret Base, Underwater Base",
+      "steps": [
+        "24-clank-under-glass-bolt"
+      ]
+    },
+    {
+      "id": "skin-clank-cowboy",
+      "group": "Skins",
+      "name": "Cowboy (Clank)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-clank-klunk",
+      "group": "Skins",
+      "name": "Klunk (Clank)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "27-cm-boltaire-cells-skins"
+      ]
+    },
+    {
+      "id": "skin-clank-70s-clank",
+      "group": "Skins",
+      "name": "70s Clank (Clank)",
+      "desc": "1 titanium bolt",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-clank-cop-clank",
+      "group": "Skins",
+      "name": "Cop Clank (Clank)",
+      "desc": "1 titanium bolt",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-clank-blender",
+      "group": "Skins",
+      "name": "Blender (Clank)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-clank-zoni",
+      "group": "Skins",
+      "name": "Zoni (Clank)",
+      "desc": "button code",
+      "steps": [
+        "25-story-cleanup-zoni"
+      ]
+    },
+    {
+      "id": "skin-ratchet-towel",
+      "group": "Skins",
+      "name": "Towel (Ratchet)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-ratchet-super-incognito",
+      "group": "Skins",
+      "name": "Super Incognito (Ratchet)",
+      "desc": "free with Size Matters save",
+      "excluded": "Needs a Size Matters save on the memory stick; owner chose to exclude (gate, 2026-12-24)"
+    },
+    {
+      "id": "skin-ratchet-tropical-vacation",
+      "group": "Skins",
+      "name": "Tropical Vacation (Ratchet)",
+      "desc": "free with Size Matters save",
+      "excluded": "Needs a Size Matters save on the memory stick; owner chose to exclude (gate, 2026-12-24)"
+    },
+    {
+      "id": "skin-ratchet-plundering-pirate-captain",
+      "group": "Skins",
+      "name": "Plundering Pirate Captain (Ratchet)",
+      "desc": "free with Size Matters save",
+      "excluded": "Needs a Size Matters save on the memory stick; owner chose to exclude (gate, 2026-12-24)"
+    },
+    {
+      "id": "skin-ratchet-ratchetzilla",
+      "group": "Skins",
+      "name": "Ratchetzilla (Ratchet)",
+      "desc": "free with Size Matters save",
+      "excluded": "Needs a Size Matters save on the memory stick; owner chose to exclude (gate, 2026-12-24)"
+    },
+    {
+      "id": "skin-ratchet-robo-ratchet",
+      "group": "Skins",
+      "name": "Robo-Ratchet (Ratchet)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "27-cm-boltaire-cells-skins"
+      ]
+    },
+    {
+      "id": "skin-ratchet-kung-fu-ratchet",
+      "group": "Skins",
+      "name": "Kung Fu Ratchet (Ratchet)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-ratchet-zombie-ratchet",
+      "group": "Skins",
+      "name": "Zombie Ratchet (Ratchet)",
+      "desc": "1 titanium bolt",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-ratchet-dan",
+      "group": "Skins",
+      "name": "Dan (Ratchet)",
+      "desc": "3 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-qwark-cowboy",
+      "group": "Skins",
+      "name": "Cowboy (Qwark)",
+      "desc": "1 titanium bolt",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-qwark-maid-qwark",
+      "group": "Skins",
+      "name": "Maid Qwark (Qwark)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "skin-qwark-lucha-libre-qwark",
+      "group": "Skins",
+      "name": "Lucha Libre Qwark (Qwark)",
+      "desc": "2 titanium bolts",
+      "steps": [
+        "25-story-cleanup-skins"
+      ]
+    },
+    {
+      "id": "cheat-big-headed-clank",
+      "group": "Cheats",
+      "name": "Big Headed Clank",
+      "desc": "4 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-big-headed-ratchet",
+      "group": "Cheats",
+      "name": "Big Headed Ratchet",
+      "desc": "8 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-mirrored-levels",
+      "group": "Cheats",
+      "name": "Mirrored Levels",
+      "desc": "12 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-weapon-switching",
+      "group": "Cheats",
+      "name": "Weapon Switching",
+      "desc": "16 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-big-headed-enemies",
+      "group": "Cheats",
+      "name": "Big Headed Enemies",
+      "desc": "20 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-super-bloom",
+      "group": "Cheats",
+      "name": "Super Bloom",
+      "desc": "24 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-old-timey",
+      "group": "Cheats",
+      "name": "Old Timey",
+      "desc": "26 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-expat-exchange",
+      "group": "Cheats",
+      "name": "Expat Exchange",
+      "desc": "28 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-bolt-confusion",
+      "group": "Cheats",
+      "name": "Bolt Confusion",
+      "desc": "32 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-pumpkin-heads",
+      "group": "Cheats",
+      "name": "Pumpkin Heads",
+      "desc": "40 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-snowman-heads",
+      "group": "Cheats",
+      "name": "Snowman Heads",
+      "desc": "45 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-kapow",
+      "group": "Cheats",
+      "name": "Kapow",
+      "desc": "50 skill points",
+      "steps": [
+        "25-story-cleanup-cheats"
+      ]
+    },
+    {
+      "id": "cheat-ratchet-pack",
+      "group": "Cheats",
+      "name": "Ratchet Pack",
+      "desc": "65 skill points",
+      "steps": [
+        "26-finale-spymaster"
+      ]
+    },
+    {
+      "id": "cheat-hardcore-mode",
+      "group": "Cheats",
+      "name": "Hardcore Mode",
+      "desc": "65 skill points",
+      "excluded": "Owner never plays optional Hardcore modes (intake)"
+    },
+    {
+      "id": "arena-max-security-cells-1",
+      "group": "Arena challenges",
+      "name": "Karmic Beatdown",
+      "desc": "Max-Security Cells",
+      "steps": [
+        "02-max-security-cells-karmic-beatdown"
+      ]
+    },
+    {
+      "id": "arena-max-security-cells-2",
+      "group": "Arena challenges",
+      "name": "No Shelter",
+      "desc": "Max-Security Cells",
+      "steps": [
+        "02-max-security-cells-no-shelter"
+      ]
+    },
+    {
+      "id": "arena-max-security-cells-3",
+      "group": "Arena challenges",
+      "name": "Past Due",
+      "desc": "Max-Security Cells",
+      "steps": [
+        "02-max-security-cells-past-due"
+      ]
+    },
+    {
+      "id": "arena-max-security-cells-4",
+      "group": "Arena challenges",
+      "name": "Speak Softly And…",
+      "desc": "Max-Security Cells",
+      "steps": [
+        "02-max-security-cells-speak-softly"
+      ]
+    },
+    {
+      "id": "arena-max-security-cells-5",
+      "group": "Arena challenges",
+      "name": "Mega Challenge: Cellblock",
+      "desc": "Max-Security Cells",
+      "steps": [
+        "02-max-security-cells-mega-challenge"
+      ]
+    },
+    {
+      "id": "arena-mess-hall-1",
+      "group": "Arena challenges",
+      "name": "Nails For Breakfast",
+      "desc": "Mess Hall",
+      "steps": [
+        "06-mess-hall-nails-for-breakfast"
+      ]
+    },
+    {
+      "id": "arena-mess-hall-2",
+      "group": "Arena challenges",
+      "name": "Tyhrranoid Recycling",
+      "desc": "Mess Hall",
+      "steps": [
+        "06-mess-hall-tyhrranoid-recycling"
+      ]
+    },
+    {
+      "id": "arena-mess-hall-3",
+      "group": "Arena challenges",
+      "name": "It's Raining Phlegm! Hallelujah!",
+      "desc": "Mess Hall",
+      "steps": [
+        "06-mess-hall-raining-phlegm"
+      ]
+    },
+    {
+      "id": "arena-mess-hall-4",
+      "group": "Arena challenges",
+      "name": "Meatloaf Tuesdays",
+      "desc": "Mess Hall",
+      "steps": [
+        "06-mess-hall-meatloaf-tuesdays"
+      ]
+    },
+    {
+      "id": "arena-mess-hall-5",
+      "group": "Arena challenges",
+      "name": "Mega Challenge: Cafeteria",
+      "desc": "Mess Hall",
+      "steps": [
+        "06-mess-hall-mega-challenge"
+      ]
+    },
+    {
+      "id": "arena-exercise-yard-1",
+      "group": "Arena challenges",
+      "name": "Last One Picked For Dodgeball",
+      "desc": "Exercise Yard",
+      "steps": [
+        "10-exercise-yard-dodgeball"
+      ]
+    },
+    {
+      "id": "arena-exercise-yard-2",
+      "group": "Arena challenges",
+      "name": "Steel Is Steel",
+      "desc": "Exercise Yard",
+      "steps": [
+        "10-exercise-yard-steel"
+      ]
+    },
+    {
+      "id": "arena-exercise-yard-3",
+      "group": "Arena challenges",
+      "name": "Pumping Iron. Molten Iron.",
+      "desc": "Exercise Yard",
+      "steps": [
+        "10-exercise-yard-pumping-iron"
+      ]
+    },
+    {
+      "id": "arena-exercise-yard-4",
+      "group": "Arena challenges",
+      "name": "Great Balls Of Fire!",
+      "desc": "Exercise Yard",
+      "steps": [
+        "10-exercise-yard-fireballs"
+      ]
+    },
+    {
+      "id": "arena-exercise-yard-5",
+      "group": "Arena challenges",
+      "name": "Mega Challenge: Prison Yard",
+      "desc": "Exercise Yard",
+      "steps": [
+        "10-exercise-yard-mega"
+      ]
+    },
+    {
+      "id": "arena-showers-1",
+      "group": "Arena challenges",
+      "name": "No good deed goes unpunished.",
+      "desc": "Showers",
+      "steps": [
+        "17-showers-king"
+      ]
+    },
+    {
+      "id": "arena-showers-2",
+      "group": "Arena challenges",
+      "name": "Cover Your Shame!",
+      "desc": "Showers",
+      "steps": [
+        "17-showers-cover"
+      ]
+    },
+    {
+      "id": "arena-showers-3",
+      "group": "Arena challenges",
+      "name": "Didn't need to see that!",
+      "desc": "Showers",
+      "steps": [
+        "17-showers-didnt-need"
+      ]
+    },
+    {
+      "id": "arena-showers-4",
+      "group": "Arena challenges",
+      "name": "It's a Dry Heat",
+      "desc": "Showers",
+      "steps": [
+        "17-showers-dry-heat"
+      ]
+    },
+    {
+      "id": "arena-showers-5",
+      "group": "Arena challenges",
+      "name": "Mega Challenge: Shower",
+      "desc": "Showers",
+      "steps": [
+        "17-showers-mega"
+      ]
+    },
+    {
+      "id": "arena-prison-breakout-1",
+      "group": "Arena challenges",
+      "name": "Catch-as-Catch-Can",
+      "desc": "Prison Breakout!",
+      "steps": [
+        "20-prison-breakout-catch-as-catch-can"
+      ]
+    },
+    {
+      "id": "arena-prison-breakout-2",
+      "group": "Arena challenges",
+      "name": "Amoeboid on a Pole",
+      "desc": "Prison Breakout!",
+      "steps": [
+        "20-prison-breakout-amoeboid-on-a-pole"
+      ]
+    },
+    {
+      "id": "arena-prison-breakout-3",
+      "group": "Arena challenges",
+      "name": "Iron Man",
+      "desc": "Prison Breakout!",
+      "steps": [
+        "20-prison-breakout-iron-man"
+      ]
+    },
+    {
+      "id": "arena-prison-breakout-4",
+      "group": "Arena challenges",
+      "name": "Triple Threat",
+      "desc": "Prison Breakout!",
+      "steps": [
+        "20-prison-breakout-triple-threat"
+      ]
+    },
+    {
+      "id": "arena-prison-breakout-5",
+      "group": "Arena challenges",
+      "name": "Mega Challenge: Battle Royale",
+      "desc": "Prison Breakout!",
+      "steps": [
+        "20-prison-breakout-battle-royale"
+      ]
+    },
+    {
+      "id": "gb-rescue-clank",
+      "group": "Gadgebot challenges",
+      "name": "Rescue Clank!",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "03-asyanica-gadgebots-rescue-clank"
+      ]
+    },
+    {
+      "id": "gb-working-down",
+      "group": "Gadgebot challenges",
+      "name": "Working Down",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "03-asyanica-gadgebots-working-down"
+      ]
+    },
+    {
+      "id": "gb-great-divide",
+      "group": "Gadgebot challenges",
+      "name": "Great Divide",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "03-asyanica-gadgebots-great-divide"
+      ]
+    },
+    {
+      "id": "gb-vaultbreakers",
+      "group": "Gadgebot challenges",
+      "name": "Vaultbreakers",
+      "desc": "Galactic Bolt Reserve, Fort Sprocket",
+      "steps": [
+        "16-vaultbreakers-story"
+      ]
+    },
+    {
+      "id": "gb-dark-helmet",
+      "group": "Gadgebot challenges",
+      "name": "Dark Helmet",
+      "desc": "Galactic Bolt Reserve, Fort Sprocket",
+      "steps": [
+        "16-vaultbreakers-dark-helmet"
+      ]
+    },
+    {
+      "id": "gb-go-long",
+      "group": "Gadgebot challenges",
+      "name": "Go Long",
+      "desc": "Galactic Bolt Reserve, Fort Sprocket",
+      "steps": [
+        "16-vaultbreakers-go-long"
+      ]
+    },
+    {
+      "id": "gb-knockin-on-klunk-s-door",
+      "group": "Gadgebot challenges",
+      "name": "Knockin' on Klunk's Door",
+      "desc": "Main Bulkhead Lock, Underwater Base",
+      "steps": [
+        "23-underwater-bunker-knockin"
+      ]
+    },
+    {
+      "id": "gb-mission-possible",
+      "group": "Gadgebot challenges",
+      "name": "Mission: Possible",
+      "desc": "Main Bulkhead Lock, Underwater Base",
+      "steps": [
+        "23-underwater-bunker-mission-possible"
+      ]
+    },
+    {
+      "id": "veh-villa-escape",
+      "group": "Vehicle challenges",
+      "name": "Villa Escape",
+      "desc": "Ski Slopes, Glaciara",
+      "steps": [
+        "05-glaciara-villa-escape"
+      ]
+    },
+    {
+      "id": "veh-black-diamond",
+      "group": "Vehicle challenges",
+      "name": "Black Diamond",
+      "desc": "Ski Slopes, Glaciara",
+      "steps": [
+        "05-glaciara-black-diamond"
+      ]
+    },
+    {
+      "id": "veh-go-for-the-gold",
+      "group": "Vehicle challenges",
+      "name": "Go for the Gold",
+      "desc": "Ski Slopes, Glaciara",
+      "steps": [
+        "05-glaciara-go-for-the-gold"
+      ]
+    },
+    {
+      "id": "veh-great-escape",
+      "group": "Vehicle challenges",
+      "name": "Great Escape",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-great-escape"
+      ]
+    },
+    {
+      "id": "veh-speedboating",
+      "group": "Vehicle challenges",
+      "name": "Speedboating",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-speedboating"
+      ]
+    },
+    {
+      "id": "veh-threading-the-needle",
+      "group": "Vehicle challenges",
+      "name": "Threading the Needle",
+      "desc": "Canals, Venantonio",
+      "steps": [
+        "13-canals-threading"
+      ]
+    },
+    {
+      "id": "veh-chasing-a-lead",
+      "group": "Vehicle challenges",
+      "name": "Chasing a Lead",
+      "desc": "Dam's Edge, Hydrano",
+      "steps": [
+        "21-dams-edge-chasing-a-lead"
+      ]
+    },
+    {
+      "id": "veh-rush-hour",
+      "group": "Vehicle challenges",
+      "name": "Rush Hour",
+      "desc": "Dam's Edge, Hydrano",
+      "steps": [
+        "21-dams-edge-rush-hour"
+      ]
+    },
+    {
+      "id": "veh-driving-test",
+      "group": "Vehicle challenges",
+      "name": "Driving Test",
+      "desc": "Dam's Edge, Hydrano",
+      "steps": [
+        "21-dams-edge-driving-test"
+      ]
+    },
+    {
+      "id": "ac-l1-1",
+      "group": "Alien codes",
+      "name": "Outside, Boltaire Alien Code 1",
+      "desc": "Outside, Boltaire",
+      "steps": [
+        "27-cm-boltaire-cells-codes"
+      ]
+    },
+    {
+      "id": "ac-l1-2",
+      "group": "Alien codes",
+      "name": "Outside, Boltaire Alien Code 2",
+      "desc": "Outside, Boltaire",
+      "steps": [
+        "27-cm-boltaire-cells-codes"
+      ]
+    },
+    {
+      "id": "ac-l1-3",
+      "group": "Alien codes",
+      "name": "Outside, Boltaire Alien Code 3",
+      "desc": "Outside, Boltaire",
+      "steps": [
+        "27-cm-boltaire-cells-codes"
+      ]
+    },
+    {
+      "id": "ac-l4-1",
+      "group": "Alien codes",
+      "name": "Skyline Rooftops, Asyanica Alien Code 1",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "28-cm-asyanica-rooftop-code-1"
+      ]
+    },
+    {
+      "id": "ac-l4-2",
+      "group": "Alien codes",
+      "name": "Skyline Rooftops, Asyanica Alien Code 2",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "28-cm-asyanica-rooftop-codes-2-3"
+      ]
+    },
+    {
+      "id": "ac-l4-3",
+      "group": "Alien codes",
+      "name": "Skyline Rooftops, Asyanica Alien Code 3",
+      "desc": "Skyline Rooftops, Asyanica",
+      "steps": [
+        "28-cm-asyanica-rooftop-codes-2-3"
+      ]
+    },
+    {
+      "id": "ac-l10-1",
+      "group": "Alien codes",
+      "name": "Azcotal Alley, Rionosis Alien Code 1",
+      "desc": "Azcotal Alley, Rionosis",
+      "steps": [
+        "29-cm-glaciara-rionosis-azcotal-codes"
+      ]
+    },
+    {
+      "id": "ac-l10-2",
+      "group": "Alien codes",
+      "name": "Azcotal Alley, Rionosis Alien Code 2",
+      "desc": "Azcotal Alley, Rionosis",
+      "steps": [
+        "29-cm-glaciara-rionosis-azcotal-codes"
+      ]
+    },
+    {
+      "id": "ac-l10-3",
+      "group": "Alien codes",
+      "name": "Azcotal Alley, Rionosis Alien Code 3",
+      "desc": "Azcotal Alley, Rionosis",
+      "steps": [
+        "29-cm-glaciara-rionosis-azcotal-codes"
+      ]
+    },
+    {
+      "id": "ac-l11-1",
+      "group": "Alien codes",
+      "name": "Mountainside Ascent, Rionosis Alien Code 1",
+      "desc": "Mountainside Ascent, Rionosis",
+      "steps": [
+        "29-cm-glaciara-rionosis-gondola-codes"
+      ]
+    },
+    {
+      "id": "ac-l11-2",
+      "group": "Alien codes",
+      "name": "Mountainside Ascent, Rionosis Alien Code 2",
+      "desc": "Mountainside Ascent, Rionosis",
+      "steps": [
+        "29-cm-glaciara-rionosis-gondola-codes"
+      ]
+    },
+    {
+      "id": "ac-l11-3",
+      "group": "Alien codes",
+      "name": "Mountainside Ascent, Rionosis Alien Code 3",
+      "desc": "Mountainside Ascent, Rionosis",
+      "steps": [
+        "29-cm-glaciara-rionosis-gondola-codes"
+      ]
+    },
+    {
+      "id": "ac-l13-1",
+      "group": "Alien codes",
+      "name": "Main Floor, Le Paradis Des Tricheurs Casino Alien Code 1",
+      "desc": "Main Floor, Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "30-cm-casino-codes"
+      ]
+    },
+    {
+      "id": "ac-l13-2",
+      "group": "Alien codes",
+      "name": "Main Floor, Le Paradis Des Tricheurs Casino Alien Code 2",
+      "desc": "Main Floor, Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "30-cm-casino-codes"
+      ]
+    },
+    {
+      "id": "ac-l13-3",
+      "group": "Alien codes",
+      "name": "Main Floor, Le Paradis Des Tricheurs Casino Alien Code 3",
+      "desc": "Main Floor, Le Paradis Des Tricheurs Casino",
+      "steps": [
+        "30-cm-casino-codes"
+      ]
+    },
+    {
+      "id": "ac-l16-1",
+      "group": "Alien codes",
+      "name": "Secret Laboratory, Venantonio Alien Code 1",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "31-cm-venantonio-lab-codes"
+      ]
+    },
+    {
+      "id": "ac-l16-2",
+      "group": "Alien codes",
+      "name": "Secret Laboratory, Venantonio Alien Code 2",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "31-cm-venantonio-lab-codes"
+      ]
+    },
+    {
+      "id": "ac-l16-3",
+      "group": "Alien codes",
+      "name": "Secret Laboratory, Venantonio Alien Code 3",
+      "desc": "Secret Laboratory, Venantonio",
+      "steps": [
+        "31-cm-venantonio-lab-codes"
+      ]
+    },
+    {
+      "id": "ac-l19-1",
+      "group": "Alien codes",
+      "name": "Mine Shafts, Fort Sprocket Alien Code 1",
+      "desc": "Mine Shafts, Fort Sprocket",
+      "steps": [
+        "32-cm-fort-sprocket-showers-codes"
+      ]
+    },
+    {
+      "id": "ac-l19-2",
+      "group": "Alien codes",
+      "name": "Mine Shafts, Fort Sprocket Alien Code 2",
+      "desc": "Mine Shafts, Fort Sprocket",
+      "steps": [
+        "32-cm-fort-sprocket-showers-codes"
+      ]
+    },
+    {
+      "id": "ac-l19-3",
+      "group": "Alien codes",
+      "name": "Mine Shafts, Fort Sprocket Alien Code 3",
+      "desc": "Mine Shafts, Fort Sprocket",
+      "steps": [
+        "32-cm-fort-sprocket-showers-codes"
+      ]
+    },
+    {
+      "id": "ac-l22-1",
+      "group": "Alien codes",
+      "name": "Launch Pad, Spaceship Graveyard Alien Code 1",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "34-cm-graveyard-breakout-codes"
+      ]
+    },
+    {
+      "id": "ac-l22-2",
+      "group": "Alien codes",
+      "name": "Launch Pad, Spaceship Graveyard Alien Code 2",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "34-cm-graveyard-breakout-codes"
+      ]
+    },
+    {
+      "id": "ac-l22-3",
+      "group": "Alien codes",
+      "name": "Launch Pad, Spaceship Graveyard Alien Code 3",
+      "desc": "Launch Pad, Spaceship Graveyard",
+      "steps": [
+        "34-cm-graveyard-breakout-codes"
+      ]
+    },
+    {
+      "id": "ac-l29-1",
+      "group": "Alien codes",
+      "name": "Super Secret Base, Underwater Base Alien Code 1",
+      "desc": "Super Secret Base, Underwater Base",
+      "steps": [
+        "35-cm-hydrano-underwater-codes"
+      ]
+    },
+    {
+      "id": "ac-l29-2",
+      "group": "Alien codes",
+      "name": "Super Secret Base, Underwater Base Alien Code 2",
+      "desc": "Super Secret Base, Underwater Base",
+      "steps": [
+        "35-cm-hydrano-underwater-codes"
+      ]
+    },
+    {
+      "id": "ac-l29-3",
+      "group": "Alien codes",
+      "name": "Super Secret Base, Underwater Base Alien Code 3",
+      "desc": "Super Secret Base, Underwater Base",
+      "steps": [
+        "35-cm-hydrano-underwater-codes"
+      ]
+    },
+    {
+      "id": "wmax-dual-vindicators",
+      "group": "Weapons at max level",
+      "name": "Dual Vindicators",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-shard-cannon",
+      "group": "Weapons at max level",
+      "name": "Shard Cannon",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-killer-bee-mine",
+      "group": "Weapons at max level",
+      "name": "Killer Bee Mine",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-shock-barrage",
+      "group": "Weapons at max level",
+      "name": "Shock Barrage",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-marauder",
+      "group": "Weapons at max level",
+      "name": "Marauder",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-plasma-cord",
+      "group": "Weapons at max level",
+      "name": "Plasma Cord",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-meat-mortar",
+      "group": "Weapons at max level",
+      "name": "Meat Mortar",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-ordnance-launcher",
+      "group": "Weapons at max level",
+      "name": "Ordnance Launcher",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "41-final-levels-titans"
+      ]
+    },
+    {
+      "id": "wmax-ryno",
+      "group": "Weapons at max level",
+      "name": "RYNO",
+      "desc": "RYNO bought (2,000,000) and levelled to max",
+      "steps": [
+        "41-final-levels-ryno"
+      ]
+    },
+    {
+      "id": "wmax-whirlwind-throwtie",
+      "group": "Weapons at max level",
+      "name": "Whirlwind Throwtie",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "wmax-wrist-mortar",
+      "group": "Weapons at max level",
+      "name": "Wrist Mortar",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "wmax-kudzu-tangle",
+      "group": "Weapons at max level",
+      "name": "Kudzu Tangle",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "wmax-hardlight-fist",
+      "group": "Weapons at max level",
+      "name": "Hardlight Fist",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "wmax-hellfire-haversack",
+      "group": "Weapons at max level",
+      "name": "Hellfire Haversack",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "wmax-lightning-rod",
+      "group": "Weapons at max level",
+      "name": "Lightning Rod",
+      "desc": "Titan/Proto top level",
+      "steps": [
+        "36-cm-treehouse-proto-max"
+      ]
+    },
+    {
+      "id": "mod-seeker",
+      "group": "Weapon mods",
+      "name": "Seeker Mod",
+      "desc": "Dual Lacerators",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "mod-hunter",
+      "group": "Weapon mods",
+      "name": "Hunter Mod",
+      "desc": "Dual Lacerators",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "mod-icy-halo",
+      "group": "Weapon mods",
+      "name": "Icy Halo Mod",
+      "desc": "Shard Gun",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "mod-charge-up",
+      "group": "Weapon mods",
+      "name": "Charge-Up Mod",
+      "desc": "Shard Gun",
+      "steps": [
+        "02-max-security-cells-no-shelter"
+      ]
+    },
+    {
+      "id": "mod-explosive-nature",
+      "group": "Weapon mods",
+      "name": "Explosive Nature Mod",
+      "desc": "Bee Mine Mk. II",
+      "steps": [
+        "12-venantonio-lab-vendor"
+      ]
+    },
+    {
+      "id": "mod-killer-honey",
+      "group": "Weapon mods",
+      "name": "Killer Honey Mod",
+      "desc": "Bee Mine Mk. II",
+      "steps": [
+        "09-casino-vendor"
+      ]
+    },
+    {
+      "id": "mod-static-charge",
+      "group": "Weapon mods",
+      "name": "Static Charge Mod",
+      "desc": "Shock Rocket",
+      "steps": [
+        "18-spaceship-graveyard-mods"
+      ]
+    },
+    {
+      "id": "mod-taser",
+      "group": "Weapon mods",
+      "name": "Taser Mod",
+      "desc": "Shock Rocket",
+      "steps": [
+        "20-prison-breakout-pda-mods"
+      ]
+    },
+    {
+      "id": "mod-lightning-speed",
+      "group": "Weapon mods",
+      "name": "Lightning Speed Mod",
+      "desc": "Walloper",
+      "steps": [
+        "04-asyanica-rooftops-vendor"
+      ]
+    },
+    {
+      "id": "mod-earthquake",
+      "group": "Weapon mods",
+      "name": "Earthquake Mod",
+      "desc": "Walloper",
+      "steps": [
+        "02-max-security-cells-past-due"
+      ]
+    },
+    {
+      "id": "mod-flame-trails",
+      "group": "Weapon mods",
+      "name": "Flame Trails Mod",
+      "desc": "Plasma Whip",
+      "steps": [
+        "20-prison-breakout-pda-mods"
+      ]
+    },
+    {
+      "id": "mod-fire-snake",
+      "group": "Weapon mods",
+      "name": "Fire Snake Mod",
+      "desc": "Plasma Whip",
+      "steps": [
+        "18-spaceship-graveyard-mods"
+      ]
+    },
+    {
+      "id": "mod-war-pigs",
+      "group": "Weapon mods",
+      "name": "War Pigs Mod",
+      "desc": "Pork Bomb Gun",
+      "steps": [
+        "17-showers-war-pigs"
+      ]
+    },
+    {
+      "id": "mod-tasty-pigs",
+      "group": "Weapon mods",
+      "name": "Tasty Pigs Mod",
+      "desc": "Pork Bomb Gun",
+      "steps": [
+        "18-spaceship-graveyard-mods"
+      ]
+    },
+    {
+      "id": "mod-ordnance",
+      "group": "Weapon mods",
+      "name": "Ordnance Mod",
+      "desc": "Mine Launcher",
+      "steps": [
+        "07-azcotal-alley-vendor"
+      ]
+    },
+    {
+      "id": "mod-persistence",
+      "group": "Weapon mods",
+      "name": "Persistence Mod",
+      "desc": "Mine Launcher",
+      "steps": [
+        "07-azcotal-alley-vendor"
+      ]
+    },
+    {
+      "id": "mod-molten-bolt",
+      "group": "Weapon mods",
+      "name": "Molten Bolt Mod",
+      "desc": "Blowtorch Briefcase",
+      "steps": [
+        "27-cm-boltaire-cells-clank-mods"
+      ]
+    },
+    {
+      "id": "mod-xeno-s-capacitor",
+      "group": "Weapon mods",
+      "name": "Xeno's Capacitor Mod",
+      "desc": "Thunderstorm Umbrella",
+      "steps": [
+        "27-cm-boltaire-cells-clank-mods"
+      ]
+    },
+    {
+      "id": "mod-thundercloud",
+      "group": "Weapon mods",
+      "name": "Thundercloud Mod",
+      "desc": "Thunderstorm Umbrella",
+      "steps": [
+        "27-cm-boltaire-cells-clank-mods"
+      ]
+    },
+    {
+      "id": "wrench-fire-bomb",
+      "group": "Wrench mods",
+      "name": "Fire-Bomb Wrench Mod",
+      "desc": "OmniWrench",
+      "steps": [
+        "02-max-security-cells-karmic-beatdown"
+      ]
+    },
+    {
+      "id": "wrench-triple-wave",
+      "group": "Wrench mods",
+      "name": "Triple Wave Wrench Mod",
+      "desc": "OmniWrench",
+      "steps": [
+        "20-prison-breakout-catch-as-catch-can"
+      ]
+    },
+    {
+      "id": "wrench-shock-crystal",
+      "group": "Wrench mods",
+      "name": "Shock Crystal Wrench Mod",
+      "desc": "OmniWrench",
+      "steps": [
+        "02-max-security-cells-speak-softly"
+      ]
+    },
+    {
+      "id": "wrench-wild-burst",
+      "group": "Wrench mods",
+      "name": "Wild Burst Wrench Mod",
+      "desc": "OmniWrench",
+      "steps": [
+        "10-exercise-yard-steel"
+      ]
+    },
+    {
+      "id": "item-blackout-pen",
+      "group": "Gadgets and items",
+      "name": "Blackout Pen",
+      "desc": "",
+      "steps": [
+        "01-boltaire-blackout-pen"
+      ]
+    },
+    {
+      "id": "item-hypno-watch",
+      "group": "Gadgets and items",
+      "name": "Hypno-Watch",
+      "desc": "",
+      "steps": [
+        "09-casino-vendor"
+      ]
+    },
+    {
+      "id": "item-hypershot",
+      "group": "Gadgets and items",
+      "name": "Hypershot",
+      "desc": "",
+      "excluded": "Leftover entry in the game files: no shop sells it and no guide finds it in play, so it cannot be obtained"
+    },
+    {
+      "id": "item-pda",
+      "group": "Gadgets and items",
+      "name": "PDA",
+      "desc": "Showers arena prize (No good deed goes unpunished)",
+      "steps": [
+        "17-showers-king"
+      ]
+    },
+    {
+      "id": "item-agency-pda",
+      "group": "Gadgets and items",
+      "name": "Agency PDA",
+      "desc": "",
+      "steps": [
+        "07-azcotal-alley-vendor"
+      ]
+    },
+    {
+      "id": "item-holo-monocle",
+      "group": "Gadgets and items",
+      "name": "Holo-Monocle",
+      "desc": "",
+      "steps": [
+        "09-casino-holo-monocle"
+      ]
+    },
+    {
+      "id": "item-therm-optic-shades",
+      "group": "Gadgets and items",
+      "name": "Therm-Optic Shades",
+      "desc": "",
+      "steps": [
+        "27-cm-boltaire-cells-shades"
+      ]
+    },
+    {
+      "id": "item-slim-cognito-s-bolt-extractor",
+      "group": "Gadgets and items",
+      "name": "Slim Cognito's Bolt Extractor",
+      "desc": "",
+      "steps": [
+        "06-mess-hall-nails-for-breakfast"
+      ]
+    },
+    {
+      "id": "item-jet-boots",
+      "group": "Gadgets and items",
+      "name": "Jet Boots",
+      "desc": "",
+      "steps": [
+        "01-boltaire-jet-boots"
+      ]
+    },
+    {
+      "id": "item-omni-key",
+      "group": "Gadgets and items",
+      "name": "Omni-Key",
+      "desc": "",
+      "steps": [
+        "04-asyanica-rooftops-omni-key"
+      ]
+    },
+    {
+      "id": "item-map-o-matic",
+      "group": "Gadgets and items",
+      "name": "Map-O-Matic",
+      "desc": "",
+      "excluded": "Leftover entry in the game files: no shop sells it and no guide finds it in play, so it cannot be obtained"
+    },
+    {
+      "id": "item-bolt-grabber",
+      "group": "Gadgets and items",
+      "name": "Bolt Grabber",
+      "desc": "",
+      "steps": [
+        "15-fort-sprocket-vendor"
+      ]
+    },
+    {
+      "id": "item-box-breaker",
+      "group": "Gadgets and items",
+      "name": "Box Breaker",
+      "desc": "",
+      "excluded": "Leftover entry in the game files: no shop sells it and no guide finds it in play, so it cannot be obtained"
+    },
+    {
+      "id": "item-clank-fu-kick",
+      "group": "Gadgets and items",
+      "name": "Clank Fu Kick",
+      "desc": "",
+      "steps": [
+        "01-boltaire-clank-fu-kick"
+      ]
+    },
+    {
+      "id": "item-clank-fu-hot-foot",
+      "group": "Gadgets and items",
+      "name": "Clank Fu Hot Foot",
+      "desc": "",
+      "steps": [
+        "12-venantonio-lab-vendor"
+      ]
+    },
+    {
+      "id": "item-clank-fu-hot-foot-2-1-beta",
+      "group": "Gadgets and items",
+      "name": "Clank Fu Hot Foot 2.1 Beta",
+      "desc": "",
+      "steps": [
+        "27-cm-boltaire-cells-hot-foot"
+      ]
+    },
+    {
+      "id": "health-max",
+      "group": "Health",
+      "name": "Maximum health",
+      "desc": "Ratchet 90 and Clank 85 (Challenge Mode caps)",
+      "steps": [
+        "41-final-levels-health"
+      ]
+    }
+  ]
 }

@@ -4,38 +4,250 @@
   "title": "Secret Agent Clank",
   "series": "ratchet-and-clank",
   "platform": "psp",
-  "edition": "PSP original",
+  "edition": "PSP original (USA UCUS-98697, v1.01)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "PPSSPP",
+    "runsVia": "PPSSPP (standalone)",
     "compat": "good",
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Story, then Challenge Mode",
+    "notes": "No difficulty menu. Story first, then one full Challenge Mode run; Hardcore Mode excluded."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "secret-agent-clank-hd-textures",
-      "name": "Secret Agent Clank HD texture pack",
-      "summary": "Uses replacement textures in PPSSPP.",
-      "url": "https://www.reddit.com/r/RatchetAndClank/comments/1j1c997/",
-      "changes": [
-        "visual"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "cover": "media/cover.jpg",
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-boltaire",
+    "02-max-security-cells",
+    "03-asyanica-gadgebots",
+    "04-asyanica-rooftops",
+    "05-glaciara",
+    "06-mess-hall",
+    "07-azcotal-alley",
+    "08-gondola-jack",
+    "09-casino",
+    "10-exercise-yard",
+    "11-high-stakes",
+    "12-venantonio-lab",
+    "13-canals",
+    "14-opera",
+    "15-fort-sprocket",
+    "16-vaultbreakers",
+    "17-showers",
+    "18-spaceship-graveyard",
+    "19-saint-qwark-quasar",
+    "20-prison-breakout",
+    "21-dams-edge",
+    "22-qwark-dam",
+    "23-underwater-bunker",
+    "24-clank-under-glass",
+    "25-story-cleanup",
+    "26-finale",
+    "27-cm-boltaire-cells",
+    "28-cm-asyanica",
+    "29-cm-glaciara-rionosis",
+    "30-cm-casino",
+    "31-cm-venantonio",
+    "32-cm-fort-sprocket-showers",
+    "33-cm-farm-1",
+    "34-cm-graveyard-breakout",
+    "35-cm-hydrano-underwater",
+    "36-cm-treehouse",
+    "37-cm-farm-2",
+    "38-cm-farm-3",
+    "39-cm-farm-4",
+    "40-cm-titan-levels",
+    "41-final-levels"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-stealth",
+    "04-gadgets-clank-fu",
+    "05-rhythm",
+    "06-weapons",
+    "07-upgrades-ryno-mods",
+    "08-health",
+    "09-bolts-and-farming",
+    "10-prison-arenas",
+    "11-gadgebots",
+    "12-vehicles",
+    "13-qwark",
+    "14-giant-clank",
+    "15-challenge-mode",
+    "16-skill-points-cheats",
+    "17-titanium-bolts-skins",
+    "18-alien-codes-treehouse",
+    "19-final-boss",
+    "20-checklist-missables"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "user",
+        "got"
+      ],
+      "searchFields": [
+        "name",
+        "v4",
+        "got",
+        "mods"
+      ],
+      "fields": [
+        {
+          "key": "user",
+          "label": "Used by",
+          "kind": "enum"
+        },
+        {
+          "key": "got",
+          "label": "Got",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "names",
+          "label": "Levels",
+          "kind": "text"
+        },
+        {
+          "key": "v4",
+          "label": "V4 name",
+          "kind": "text"
+        },
+        {
+          "key": "xpLevels",
+          "label": "XP to V2 / V3 / V4",
+          "kind": "text"
+        },
+        {
+          "key": "xpToV4",
+          "label": "XP V1 to V4",
+          "kind": "number"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Max ammo",
+          "kind": "text"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Bolts per ammo",
+          "kind": "text"
+        },
+        {
+          "key": "upgrade",
+          "label": "Upgrade",
+          "kind": "text"
+        },
+        {
+          "key": "upgradePrice",
+          "label": "Upgrade price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "upgradeXp",
+          "label": "Upgraded XP",
+          "kind": "text"
+        },
+        {
+          "key": "mods",
+          "label": "Mods (bolts, source)",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skill-points",
+      "title": "Skill points",
+      "file": "data/skill-points.json",
+      "summaryFields": [
+        "area",
+        "condition"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "condition"
+      ],
+      "fields": [
+        {
+          "key": "condition",
+          "label": "Condition",
+          "kind": "text"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "enum"
+        },
+        {
+          "key": "level",
+          "label": "Level number",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "challenges",
+      "title": "Challenges",
+      "file": "data/challenges.json",
+      "summaryFields": [
+        "area",
+        "prize"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "prize",
+        "type"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "enum"
+        },
+        {
+          "key": "position",
+          "label": "Order",
+          "kind": "number"
+        },
+        {
+          "key": "prize",
+          "label": "Prize",
+          "kind": "text"
+        },
+        {
+          "key": "bolts",
+          "label": "Bolts",
+          "kind": "number"
+        },
+        {
+          "key": "needs",
+          "label": "Needs first",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
