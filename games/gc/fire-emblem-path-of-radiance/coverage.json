@@ -1,4 +1,769 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ra-fresh-member-of-the-greil-mercenaries",
+      "name": "Fresh Member of the Greil Mercenaries",
+      "desc": "Clear Ch 1"
+    },
+    {
+      "id": "ra-kidnapped",
+      "name": "Kidnapped!",
+      "desc": "Clear Ch 2"
+    },
+    {
+      "id": "ra-sea-scum",
+      "name": "Sea Scum",
+      "desc": "Clear Ch 3"
+    },
+    {
+      "id": "ra-the-war-begins",
+      "name": "The War Begins",
+      "desc": "Clear Ch 4"
+    },
+    {
+      "id": "ra-into-the-mist",
+      "name": "Into the Mist",
+      "desc": "Clear Ch 5"
+    },
+    {
+      "id": "ra-dakova-the-slain",
+      "name": "Dakova the Slain",
+      "desc": "Clear Ch 5 after killing Dakova"
+    },
+    {
+      "id": "ra-escaping-the-homeland",
+      "name": "Escaping the Homeland",
+      "desc": "Clear Ch 6"
+    },
+    {
+      "id": "ra-a-hard-march-towards-the-south",
+      "name": "A Hard March Towards the South",
+      "desc": "Clear Ch 6 on Difficult"
+    },
+    {
+      "id": "ra-reunited",
+      "name": "Reunited",
+      "desc": "Clear Ch 7"
+    },
+    {
+      "id": "ra-heya-boss",
+      "name": "Heya, Boss!",
+      "desc": "Recruit Mia"
+    },
+    {
+      "id": "ra-backed-into-a-corner",
+      "name": "Backed into a Corner",
+      "desc": "Clear Ch 8"
+    },
+    {
+      "id": "ra-hero-training",
+      "name": "Hero Training",
+      "desc": "Clear Ch 8 with Ike alone"
+    },
+    {
+      "id": "ra-merchant-mercenary",
+      "name": "Merchant Mercenary",
+      "desc": "Recruit Ilyana"
+    },
+    {
+      "id": "ra-pirates",
+      "name": "Pirates!",
+      "desc": "Clear Ch 9"
+    },
+    {
+      "id": "ra-on-wings",
+      "name": "On Wings",
+      "desc": "Recruit Marcia"
+    },
+    {
+      "id": "ra-pressured-shoulders",
+      "name": "Pressured Shoulders",
+      "desc": "Clear Ch 10"
+    },
+    {
+      "id": "ra-solid-ike",
+      "name": "Solid Ike",
+      "desc": "Clear Ch 10 without raising the alarm"
+    },
+    {
+      "id": "ra-a-classic-profession",
+      "name": "A Classic Profession",
+      "desc": "Hire Volke"
+    },
+    {
+      "id": "ra-ignorance-is-bliss",
+      "name": "Ignorance Is Bliss",
+      "desc": "Clear Ch 11"
+    },
+    {
+      "id": "ra-united-we-stand",
+      "name": "United We Stand",
+      "desc": "Recruit Zihark"
+    },
+    {
+      "id": "ra-helping-hand",
+      "name": "Helping Hand",
+      "desc": "Clear Ch 12"
+    },
+    {
+      "id": "ra-stowaway",
+      "name": "Stowaway",
+      "desc": "Recruit Sothe"
+    },
+    {
+      "id": "ra-laguz-hunter",
+      "name": "Laguz Hunter",
+      "desc": "Recruit Jill"
+    },
+    {
+      "id": "ra-begnion-beginnings",
+      "name": "Begnion Beginnings",
+      "desc": "Clear Ch 13"
+    },
+    {
+      "id": "ra-the-true-lord-of-begnion",
+      "name": "The True Lord of Begnion",
+      "desc": "Clear Ch 13 deploying only Ike"
+    },
+    {
+      "id": "ra-shiny",
+      "name": "Shiny!",
+      "desc": "Take all seven Ch 13 chests in one go; no enemy opens any"
+    },
+    {
+      "id": "ra-halfway-through-a-hard-journey",
+      "name": "Halfway through a Hard Journey",
+      "desc": "Clear Ch 13 on Difficult"
+    },
+    {
+      "id": "ra-pushed-by-the-storm",
+      "name": "Pushed by the Storm",
+      "desc": "Recruit Astrid and Gatrie on turn 1 of Ch 13"
+    },
+    {
+      "id": "ra-sniffing-the-truth",
+      "name": "Sniffing the Truth",
+      "desc": "Clear Ch 14"
+    },
+    {
+      "id": "ra-stupid-brother",
+      "name": "Stupid Brother",
+      "desc": "Recruit Makalov"
+    },
+    {
+      "id": "ra-desert-classic",
+      "name": "Desert Classic",
+      "desc": "Clear Ch 15"
+    },
+    {
+      "id": "ra-freedom-and-peace",
+      "name": "Freedom and Peace",
+      "desc": "Clear Ch 15 without killing any laguz"
+    },
+    {
+      "id": "ra-is-that-an-osrs-reference",
+      "name": "Is That an OSRS Reference?",
+      "desc": "Clear Ch 15 with every desert treasure"
+    },
+    {
+      "id": "ra-hidden-swordsmaster",
+      "name": "Hidden Swordsmaster",
+      "desc": "Recruit Stefan"
+    },
+    {
+      "id": "ra-suspicious-bishop",
+      "name": "Suspicious Bishop",
+      "desc": "Clear Ch 16"
+    },
+    {
+      "id": "ra-polite-and-well-mannered",
+      "name": "Polite and Well Mannered!",
+      "desc": "Recruit Devdan"
+    },
+    {
+      "id": "ra-champion-of-beauty",
+      "name": "Champion of Beauty",
+      "desc": "Clear Ch 17"
+    },
+    {
+      "id": "ra-counterattack",
+      "name": "Counterattack!",
+      "desc": "Clear Ch 18"
+    },
+    {
+      "id": "ra-bullseye",
+      "name": "Bullseye!",
+      "desc": "Recruit Shinon"
+    },
+    {
+      "id": "ra-birds-of-a-feather-flock-together",
+      "name": "Birds of a Feather Flock Together",
+      "desc": "Recruit Ulki, Janaff and Reyson"
+    },
+    {
+      "id": "ra-normal-route",
+      "name": "Normal Route",
+      "desc": "Clear Ch 19"
+    },
+    {
+      "id": "ra-pacifist-route",
+      "name": "Pacifist Route",
+      "desc": "Ch 19: reconcile Naesala and Reyson, no raven killed"
+    },
+    {
+      "id": "ra-challenger-route",
+      "name": "Challenger Route",
+      "desc": "Ch 19: defeat Naesala, no raven killed"
+    },
+    {
+      "id": "ra-dialogue-route",
+      "name": "Dialogue Route",
+      "desc": "Ch 19: every sword user meets Homasa"
+    },
+    {
+      "id": "ra-reminisce",
+      "name": "Reminisce",
+      "desc": "Clear Ch 20"
+    },
+    {
+      "id": "ra-what-side-are-you-on",
+      "name": "What Side Are You On?",
+      "desc": "Ch 20 on Difficult: watch the Jill and Shiharam talk in full and keep Jill"
+    },
+    {
+      "id": "ra-the-first-lover",
+      "name": "The First Lover",
+      "desc": "Recruit Calill"
+    },
+    {
+      "id": "ra-the-truth-revealed",
+      "name": "The Truth Revealed",
+      "desc": "Clear Ch 21"
+    },
+    {
+      "id": "ra-finders-keepers",
+      "name": "Finders Keepers",
+      "desc": "Take every Ch 21 chest in one go; no enemy opens any"
+    },
+    {
+      "id": "ra-arrival",
+      "name": "Arrival",
+      "desc": "Clear Ch 21 on Difficult"
+    },
+    {
+      "id": "ra-honorable-general",
+      "name": "Honorable General",
+      "desc": "Recruit Tauroneo"
+    },
+    {
+      "id": "ra-holy-spirit-activate",
+      "name": "Holy Spirit Activate",
+      "desc": "Clear Ch 22"
+    },
+    {
+      "id": "ra-pacifist",
+      "name": "Pacifist",
+      "desc": "Clear Ch 22 with no priest killed"
+    },
+    {
+      "id": "ra-peters-pence",
+      "name": "Peter's Pence",
+      "desc": "Take every Ch 22 chest in one go; no enemy opens any"
+    },
+    {
+      "id": "ra-riven-bridge",
+      "name": "Riven Bridge",
+      "desc": "Clear Ch 23"
+    },
+    {
+      "id": "ra-taking-a-nap",
+      "name": "Taking a Nap",
+      "desc": "Recruit Haar"
+    },
+    {
+      "id": "ra-the-elite-guard",
+      "name": "The Elite Guard",
+      "desc": "Clear Ch 24"
+    },
+    {
+      "id": "ra-early-exit",
+      "name": "Early Exit",
+      "desc": "Ch 24: make the Black Knight leave early, then clear"
+    },
+    {
+      "id": "ra-uphill-battle",
+      "name": "Uphill Battle",
+      "desc": "Clear Ch 25"
+    },
+    {
+      "id": "ra-a-new-recruit",
+      "name": "A New Recruit",
+      "desc": "Clear Ch 26"
+    },
+    {
+      "id": "ra-bad-omen",
+      "name": "Bad Omen",
+      "desc": "Clear Ch 27 and get Ena"
+    },
+    {
+      "id": "ra-growth",
+      "name": "Growth",
+      "desc": "Clear Ch 27 and get Nasir"
+    },
+    {
+      "id": "ra-child-of-gawain",
+      "name": "Child of Gawain",
+      "desc": "Clear Ch 27 and get Nasir on Difficult"
+    },
+    {
+      "id": "ra-last-call",
+      "name": "Last Call",
+      "desc": "Take every Ch 27 chest in one go; no enemy opens any"
+    },
+    {
+      "id": "ra-laguz-slayer",
+      "name": "Laguz Slayer",
+      "desc": "Clear Ch 28"
+    },
+    {
+      "id": "ra-it-is-truly-over",
+      "name": "It Is Truly Over",
+      "desc": "Clear the final chapter"
+    },
+    {
+      "id": "ra-an-end-to-the-terror",
+      "name": "An End to the Terror",
+      "desc": "Clear the final chapter on Difficult"
+    },
+    {
+      "id": "ra-shining-light",
+      "name": "Shining Light",
+      "desc": "Steal the Rexaura in the final chapter"
+    },
+    {
+      "id": "ra-upwards",
+      "name": "Upwards!",
+      "desc": "Clear the Trial Map Hillside Battle"
+    },
+    {
+      "id": "ra-stranded",
+      "name": "Stranded",
+      "desc": "Clear the Trial Map Lonely Isle"
+    },
+    {
+      "id": "ra-hostage",
+      "name": "Hostage",
+      "desc": "Clear the Trial Map Strange Turn"
+    },
+    {
+      "id": "ra-tough-love",
+      "name": "Tough Love",
+      "desc": "Have Mist scold Ike about how he treats his sword"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "recruit-ike",
+      "group": "Recruits",
+      "name": "Ike"
+    },
+    {
+      "id": "recruit-titania",
+      "group": "Recruits",
+      "name": "Titania"
+    },
+    {
+      "id": "recruit-oscar",
+      "group": "Recruits",
+      "name": "Oscar"
+    },
+    {
+      "id": "recruit-boyd",
+      "group": "Recruits",
+      "name": "Boyd"
+    },
+    {
+      "id": "recruit-rhys",
+      "group": "Recruits",
+      "name": "Rhys"
+    },
+    {
+      "id": "recruit-shinon",
+      "group": "Recruits",
+      "name": "Shinon"
+    },
+    {
+      "id": "recruit-gatrie",
+      "group": "Recruits",
+      "name": "Gatrie"
+    },
+    {
+      "id": "recruit-soren",
+      "group": "Recruits",
+      "name": "Soren"
+    },
+    {
+      "id": "recruit-mia",
+      "group": "Recruits",
+      "name": "Mia"
+    },
+    {
+      "id": "recruit-ilyana",
+      "group": "Recruits",
+      "name": "Ilyana"
+    },
+    {
+      "id": "recruit-marcia",
+      "group": "Recruits",
+      "name": "Marcia"
+    },
+    {
+      "id": "recruit-mist",
+      "group": "Recruits",
+      "name": "Mist"
+    },
+    {
+      "id": "recruit-rolf",
+      "group": "Recruits",
+      "name": "Rolf"
+    },
+    {
+      "id": "recruit-lethe",
+      "group": "Recruits",
+      "name": "Lethe"
+    },
+    {
+      "id": "recruit-mordecai",
+      "group": "Recruits",
+      "name": "Mordecai"
+    },
+    {
+      "id": "recruit-volke",
+      "group": "Recruits",
+      "name": "Volke"
+    },
+    {
+      "id": "recruit-kieran",
+      "group": "Recruits",
+      "name": "Kieran"
+    },
+    {
+      "id": "recruit-brom",
+      "group": "Recruits",
+      "name": "Brom"
+    },
+    {
+      "id": "recruit-nephenee",
+      "group": "Recruits",
+      "name": "Nephenee"
+    },
+    {
+      "id": "recruit-zihark",
+      "group": "Recruits",
+      "name": "Zihark"
+    },
+    {
+      "id": "recruit-sothe",
+      "group": "Recruits",
+      "name": "Sothe"
+    },
+    {
+      "id": "recruit-jill",
+      "group": "Recruits",
+      "name": "Jill"
+    },
+    {
+      "id": "recruit-astrid",
+      "group": "Recruits",
+      "name": "Astrid"
+    },
+    {
+      "id": "recruit-makalov",
+      "group": "Recruits",
+      "name": "Makalov"
+    },
+    {
+      "id": "recruit-tormod",
+      "group": "Recruits",
+      "name": "Tormod"
+    },
+    {
+      "id": "recruit-muarim",
+      "group": "Recruits",
+      "name": "Muarim"
+    },
+    {
+      "id": "recruit-stefan",
+      "group": "Recruits",
+      "name": "Stefan"
+    },
+    {
+      "id": "recruit-devdan",
+      "group": "Recruits",
+      "name": "Devdan"
+    },
+    {
+      "id": "recruit-tanith",
+      "group": "Recruits",
+      "name": "Tanith"
+    },
+    {
+      "id": "recruit-reyson",
+      "group": "Recruits",
+      "name": "Reyson"
+    },
+    {
+      "id": "recruit-janaff",
+      "group": "Recruits",
+      "name": "Janaff"
+    },
+    {
+      "id": "recruit-ulki",
+      "group": "Recruits",
+      "name": "Ulki"
+    },
+    {
+      "id": "recruit-calill",
+      "group": "Recruits",
+      "name": "Calill"
+    },
+    {
+      "id": "recruit-tauroneo",
+      "group": "Recruits",
+      "name": "Tauroneo"
+    },
+    {
+      "id": "recruit-ranulf",
+      "group": "Recruits",
+      "name": "Ranulf"
+    },
+    {
+      "id": "recruit-haar",
+      "group": "Recruits",
+      "name": "Haar"
+    },
+    {
+      "id": "recruit-lucia",
+      "group": "Recruits",
+      "name": "Lucia"
+    },
+    {
+      "id": "recruit-bastian",
+      "group": "Recruits",
+      "name": "Bastian"
+    },
+    {
+      "id": "recruit-geoffrey",
+      "group": "Recruits",
+      "name": "Geoffrey"
+    },
+    {
+      "id": "recruit-largo",
+      "group": "Recruits",
+      "name": "Largo"
+    },
+    {
+      "id": "recruit-elincia",
+      "group": "Recruits",
+      "name": "Elincia"
+    },
+    {
+      "id": "recruit-ena",
+      "group": "Recruits",
+      "name": "Ena"
+    },
+    {
+      "id": "recruit-nasir",
+      "group": "Recruits",
+      "name": "Nasir"
+    },
+    {
+      "id": "recruit-tibarn",
+      "group": "Recruits",
+      "name": "Tibarn"
+    },
+    {
+      "id": "recruit-naesala",
+      "group": "Recruits",
+      "name": "Naesala"
+    },
+    {
+      "id": "recruit-giffca",
+      "group": "Recruits",
+      "name": "Giffca"
+    },
+    {
+      "id": "weapon-ragnell",
+      "group": "Best weapons",
+      "name": "Ragnell"
+    },
+    {
+      "id": "weapon-vague-katti",
+      "group": "Best weapons",
+      "name": "Vague Katti"
+    },
+    {
+      "id": "weapon-ashera-staff",
+      "group": "Best weapons",
+      "name": "Ashera Staff"
+    },
+    {
+      "id": "weapon-double-bow",
+      "group": "Best weapons",
+      "name": "Double Bow"
+    },
+    {
+      "id": "weapon-rexbolt",
+      "group": "Best weapons",
+      "name": "Rexbolt"
+    },
+    {
+      "id": "weapon-rexaura",
+      "group": "Best weapons",
+      "name": "Rexaura"
+    },
+    {
+      "id": "item-laguzslayer-ch-11-conversation",
+      "group": "One-chance items",
+      "name": "Laguzslayer (Ch 11 conversation)"
+    },
+    {
+      "id": "item-occult-ch-13-chest",
+      "group": "One-chance items",
+      "name": "Occult (Ch 13 chest)"
+    },
+    {
+      "id": "item-boots",
+      "group": "One-chance items",
+      "name": "Boots"
+    },
+    {
+      "id": "item-occult-ch-16-conversation",
+      "group": "One-chance items",
+      "name": "Occult (Ch 16 conversation)"
+    },
+    {
+      "id": "item-shade",
+      "group": "One-chance items",
+      "name": "Shade"
+    },
+    {
+      "id": "item-knight-ring",
+      "group": "One-chance items",
+      "name": "Knight Ring"
+    },
+    {
+      "id": "item-hammerne",
+      "group": "One-chance items",
+      "name": "Hammerne"
+    },
+    {
+      "id": "item-nihil",
+      "group": "One-chance items",
+      "name": "Nihil"
+    },
+    {
+      "id": "item-savior",
+      "group": "One-chance items",
+      "name": "Savior"
+    },
+    {
+      "id": "item-occult-ch-27-boss",
+      "group": "One-chance items",
+      "name": "Occult (Ch 27 boss)"
+    },
+    {
+      "id": "item-renewal",
+      "group": "One-chance items",
+      "name": "Renewal",
+      "excluded": "Only given for refusing Reyson, Janaff and Ulki."
+    },
+    {
+      "id": "triangle-three-brothers",
+      "group": "Triangle attacks",
+      "name": "Three brothers"
+    },
+    {
+      "id": "triangle-pegasus-knights",
+      "group": "Triangle attacks",
+      "name": "Pegasus knights"
+    },
+    {
+      "id": "trial-map-hillside-battle",
+      "group": "Trial Maps",
+      "name": "Hillside Battle"
+    },
+    {
+      "id": "trial-map-lonely-isle",
+      "group": "Trial Maps",
+      "name": "Lonely Isle"
+    },
+    {
+      "id": "trial-map-strange-turn",
+      "group": "Trial Maps",
+      "name": "Strange Turn"
+    },
+    {
+      "id": "trial-map-desperation",
+      "group": "Trial Maps",
+      "name": "Desperation",
+      "excluded": "Needs a linked GBA Fire Emblem game; no evidence that this link works in Dolphin."
+    },
+    {
+      "id": "trial-map-escape",
+      "group": "Trial Maps",
+      "name": "Escape",
+      "excluded": "Needs a linked GBA Fire Emblem game; no evidence that this link works in Dolphin."
+    },
+    {
+      "id": "trial-map-trapped",
+      "group": "Trial Maps",
+      "name": "Trapped",
+      "excluded": "Needs a linked GBA Fire Emblem game; no evidence that this link works in Dolphin."
+    },
+    {
+      "id": "trial-unit-oliver",
+      "group": "Trial Map characters",
+      "name": "Oliver"
+    },
+    {
+      "id": "trial-unit-shiharam",
+      "group": "Trial Map characters",
+      "name": "Shiharam",
+      "excluded": "Needs 5 full clears; outside the agreed three."
+    },
+    {
+      "id": "trial-unit-petrine",
+      "group": "Trial Map characters",
+      "name": "Petrine",
+      "excluded": "Needs 7 full clears; outside the agreed three."
+    },
+    {
+      "id": "trial-unit-bryce",
+      "group": "Trial Map characters",
+      "name": "Bryce",
+      "excluded": "Needs 10 full clears; outside the agreed three."
+    },
+    {
+      "id": "trial-unit-ashnard",
+      "group": "Trial Map characters",
+      "name": "Ashnard",
+      "excluded": "Needs 15 full clears; outside the agreed three."
+    },
+    {
+      "id": "extras-sound-room",
+      "group": "Extras",
+      "name": "Sound Room"
+    },
+    {
+      "id": "extras-theater",
+      "group": "Extras",
+      "name": "Theater"
+    },
+    {
+      "id": "extras-illustrations",
+      "group": "Extras",
+      "name": "Illustrations"
+    }
+  ]
 }

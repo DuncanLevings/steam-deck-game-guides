@@ -4,34 +4,349 @@
   "title": "Fire Emblem: Path of Radiance",
   "series": "fire-emblem",
   "platform": "gc",
-  "edition": "Nintendo GameCube original",
+  "edition": "Nintendo GameCube original (US)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
     "runsVia": "Dolphin",
     "compat": "unknown",
-    "verified": false
+    "verified": false,
+    "notes": "Rated problem-free in Dolphin; not yet tried on this Deck. The Setup phase locks out save states and sets the reset and clean exit."
   },
+  "cover": "media/cover.jpg",
   "theme": {
     "family": "fire-emblem"
   },
-  "mods": [
-    {
-      "id": "reverse-recruitment-ultimate",
-      "name": "Reverse Recruitment Ultimate",
-      "summary": "Optional challenge with a different recruitment order.",
-      "url": "https://feuniverse.us/t/fe9-path-of-radiance-reverse-recruitment-ultimate-fe9rru/33238",
-      "changes": [
-        "rebalance"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-prologue-ch2",
+    "02-ch3-ch4",
+    "03-ch5-ch6",
+    "04-ch7",
+    "05-ch8-branch",
+    "06-ch8",
+    "07-ch9",
+    "08-ch10",
+    "09-ch11",
+    "10-ch12",
+    "11-ch13-branch",
+    "12-ch13",
+    "13-ch14",
+    "14-ch15",
+    "15-ch16",
+    "16-ch17a",
+    "17-ch17b",
+    "18-ch18",
+    "19-ch19-branch",
+    "20-ch19",
+    "21-ch20",
+    "22-ch21",
+    "23-ch22",
+    "24-ch23",
+    "25-ch24",
+    "26-ch25",
+    "27-ch26",
+    "28-ch27",
+    "29-black-knight",
+    "30-ch27-branch",
+    "31-ch28",
+    "32-final",
+    "33-final-branch-1",
+    "34-final-branch-2",
+    "35-trial-maps",
+    "36-wrap-up",
+    "r2-01-prologue-ch2",
+    "r2-02-ch3-ch5",
+    "r2-03-ch6-ch8",
+    "r2-04-ch9-ch10",
+    "r2-05-ch11-ch12",
+    "r2-06-ch13-ch14",
+    "r2-07-ch15-ch16",
+    "r2-08-ch17",
+    "r2-09-ch18-ch19",
+    "r2-10-ch20-ch21",
+    "r2-11-ch22-ch23",
+    "r2-12-ch24-ch25",
+    "r2-13-ch26-ch27",
+    "r2-14-ch28-final",
+    "r3-01-prologue-ch2",
+    "r3-02-ch3-ch5",
+    "r3-03-ch6-ch8",
+    "r3-04-ch9-ch10",
+    "r3-05-ch11-ch12",
+    "r3-06-ch13-ch14",
+    "r3-07-ch15-ch16",
+    "r3-08-ch17",
+    "r3-09-ch18-ch19",
+    "r3-10-ch20-ch21",
+    "r3-11-ch22-ch23",
+    "r3-12-ch24-ch25",
+    "r3-13-ch26-ch27",
+    "r3-14-ch28-final"
   ],
   "handbook": [
+    "02-basics",
+    "03-permadeath-saves-and-branches",
+    "04-combat",
+    "05-moving-people",
+    "06-the-base",
+    "07-bonus-exp",
+    "08-units-to-raise",
+    "09-promotion",
+    "10-supports",
+    "11-skills",
+    "12-laguz",
+    "13-weapons-and-forging",
+    "14-stealing",
+    "15-triangle-attacks",
+    "16-extras-and-replays",
+    "17-checklist-and-missables",
     "01-links"
+  ],
+  "difficulty": {
+    "setting": "Difficult",
+    "notes": "The hardest setting on the US disc. Owner rule on top: nobody dies (zero-loss)."
+  },
+  "permadeath": {
+    "enabled": true,
+    "policy": "zero-loss"
+  },
+  "databases": [
+    {
+      "id": "units",
+      "title": "Playable units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "cls",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "cls",
+        "joins",
+        "skill"
+      ],
+      "fields": [
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "cls",
+          "label": "Class and level",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Stats on joining",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "skill",
+          "label": "Personal skill",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Supports (shared maps for C/B/A)",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "weapons"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "enum"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "mov",
+          "label": "Move",
+          "kind": "number"
+        },
+        {
+          "key": "con",
+          "label": "Build",
+          "kind": "number"
+        },
+        {
+          "key": "capacity",
+          "label": "Skill capacity",
+          "kind": "number"
+        },
+        {
+          "key": "caps",
+          "label": "Stat caps",
+          "kind": "text"
+        },
+        {
+          "key": "promotesTo",
+          "label": "Promotes to",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank",
+          "kind": "text"
+        },
+        {
+          "key": "might",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Crit",
+          "kind": "number"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "number"
+        },
+        {
+          "key": "price",
+          "label": "Shop price",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters and enemies",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "win",
+        "boss"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "enemies",
+        "loot",
+        "drops",
+        "shops"
+      ],
+      "fields": [
+        {
+          "key": "win",
+          "label": "Objective",
+          "kind": "text"
+        },
+        {
+          "key": "bexp",
+          "label": "Bonus EXP on Difficult",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "loot",
+          "label": "Chests, villages, houses",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "shops",
+          "label": "Base shop",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
