@@ -8,7 +8,8 @@ Stage 1 complete (owner, 2026-12-24).
 - **Difficulty:** no difficulty menu. Story, then Challenge Mode (tougher enemies, Titan weapons, RYNO, Hyperborean armour), then a second Challenge Mode only as far as Chameleon armour and anything left needs. Hardcore Mode excluded (owner never plays optional Hardcore modes).
 - **100% scope:** everything in the game (titanium bolts, skill points, armour, weapons to Titan V8, gadgets, nanotech, Skyboard, Clank sections, skins), plus the RetroAchievements PSP set **if** the owner's paste shows it is live and supports this disc. Online and ad hoc multiplayer out of scope.
 - **Mods:** none. The HD texture pack (cosmetic) is left out, as for the other Ratchet guides; the "Size Matters Update" rebalance is PS2-only.
-- **Defaults:** new game; intended bolt farms allowed; no earlier-game saves; cover image later.
+- **Defaults:** new game; intended bolt farms allowed; no earlier-game saves.
+- **Cover art:** supplied by the owner 2026-12-24 (media/cover.jpg, 174×300).
 - **OpenRAC:** decomp covers the PS2 port only, no port; re-check when play starts.
 
 Research: [state](research/state.md) · [Intake findings](research/intake-findings.md)

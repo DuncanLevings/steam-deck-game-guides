@@ -8,7 +8,7 @@
 - Pass 2 (2026-12-22) settled from game code: arena table and prize rule (x10 CM, repeats 33%/10%), Sewer Crystal pay (2,000, x10 CM) and count (99 in the sewers + 2 on Aquatos), VR prizes (x20 CM), RY3NO (any vendor, CM only), OmniWrench (set to V4 by Challenge Mode, no story upgrades), nanotech cap (story 100, CM 200; boost flags never set), armour unlocks (Infernox after the Phoenix attack), skins (40 bolts; Robo Rooster = "Bugged Robot").
 - Open (play or later passes): visit order after Daxx; Ranger mission logic and CM pay; story-boss replays before CM; ship upgrade prices (S001's used); which CM damage-record bytes are damage; whether Sewer Crystals respawn in CM; whether RA needs Old School Ratchet (gate question).
 - Decoders added in pass 2 (private): `source-notes/tools/dec3/lvtext3.py`, `prizes3.py`, `fn3.py`.
-- Cover image: outstanding.
+- Cover image: supplied by the owner 2026-12-24 (`media/cover.jpg`).
 - **Research gate passed 2026-12-22** (owner). Skeleton (Stage 3) deferred until the owner is closer to playing; re-check OpenRAC's rac3 port then (runtime decision may change `00-setup`).
 - **OpenRAC re-checked 2026-12-24:** README still lists Up Your Arsenal as in progress; latest launcher launcher-v1.2.0 (2026-12-06), develop head efbc1485. PCSX2 stays the runtime. Stage 3 skeleton started.
 - **Stage 3 skeleton drafted 2026-12-24:** `skeleton.md`; 57 phases (story 01-33, Challenge Mode 34-56), about 66 h; 11 handbook topics; 354/354 coverage ids placed once (generator `source-notes/tools/skeleton/gen.cjs`). Validator: 0 errors for this pack.

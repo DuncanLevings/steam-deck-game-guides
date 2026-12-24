@@ -8,7 +8,7 @@
 - Key findings: Dread Points gate the planets and Ghost Station's 250,000 needs nearly every side; first-win Dread Points total 354,000, so the Ace Hardlight card needs second wins (S17); data.md T4's medal colours are wrong (walkthroughs agree on Green/Blue/Gold/Black).
 - Open (play): gate.md verify candidates 1-11 (alpha mod source in the story, CM carry-over, Mega flag order, skins, cut rows, two RA fallbacks, Mini-Turret capacity, Exterminator unlock point, story money, farm rate, nanotech off-by-one).
 - Paste requests: P01-P04 received; none open.
-- Cover image: outstanding.
+- Cover image: supplied by the owner 2026-12-24 (`media/cover.jpg`).
 - **Research gate passed 2026-12-23** (owner). Stage 3 skeleton next.
 - **Stage 3 skeleton written 2026-12-23** (`skeleton.md`): 42 phases plus 00-setup (about 41 h), 10 handbook topics including 01-links; every coverage id named once in a phase's planned steps (generator `source-notes/tools/skeleton/`). Waiting on owner approval before Stage 4.
 - **Stage 3 skeleton approved by the owner 2026-12-23.** Stage 4 writing started.

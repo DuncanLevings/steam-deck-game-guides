@@ -16,7 +16,7 @@ Stage 1 complete (owner, 2026-12-22).
 - **Prior experience:** context only; handbooks assume the player has never played the game
 - **100% scope:** every in-game collectible and unlock (40 Titanium Bolts, 30 skill points, Nanotech, weapons to their top level, armour, gadgets, Sewer Crystals, Qwark vid-comics, arenas, Ranger missions, VR training) plus the RetroAchievements base set (game 3073, 200 achievements; v1.00 hash supported), tracked by hand. The 42-achievement bonus subset is out of scope.
 - **Starting point:** new game
-- **Cover art:** outstanding: owner to supply the NTSC-U cover.
+- **Cover art:** supplied by the owner 2026-12-24 (media/cover.jpg, 213×300).
 - **Extra spoiler notes:** none
 
 [Research handoff](sources.md) · [Research state](research/state.md) · [Intake findings](research/intake-findings.md)

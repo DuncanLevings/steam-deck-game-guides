@@ -17,7 +17,7 @@ Stage 1 complete (owner, 2026-12-23).
 - **100% scope:** every in-game collectible and unlock (165 skill points, weapons and mods to their top, Dreadzone challenges, vehicles, bots, skins, cards) plus the RetroAchievements set (game 10873, 133 achievements), tracked by hand.
 - **Earlier saves:** none assumed.
 - **Starting point:** new game
-- **Cover art:** outstanding: owner to supply the NTSC-U cover.
+- **Cover art:** supplied by the owner 2026-12-24 (media/cover.jpg, 212×300).
 - **Extra spoiler notes:** none
 
 [Research handoff](sources.md) · [Research state](research/state.md) · [Intake findings](research/intake-findings.md)
