@@ -27,6 +27,8 @@ If one breaks, play on to the end for the story, then replay the level: Start â†
 6. Take your time on every Omni-Key lock; a failed attempt ends l33t h4XX0r.
 7. Rooms that lock until every enemy is dead: kill them by stealth or from behind cover, never in view of another.
 
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang).
+
 Done when: you reach the final hallway with nothing broken. The skill points themselves are ticked in the last step.
 :::
 
@@ -46,6 +48,8 @@ Done when: the bolt is picked up without being seen.
 1. Go through the main door. Put on the **Holo-Monocle** disguise to get through the last room.
 2. Walk on to the end of the level.
 3. If any skill point is missing, replay the level from Case Files as the first step says. It can wait until the cleanup phase, but must be done before Challenge Mode.
+
+Cards: [I'm Not There](db:skill-points/sp-i-m-not-there), [Rust Proof](db:skill-points/sp-rust-proof), [l33t h4XX0r](db:skill-points/sp-l33t-h4xx0r).
 
 Done when: all three skill point messages have appeared, or the missing ones are noted for a replay.
 :::

@@ -4,7 +4,7 @@ Evidence: stages.md §B7; S001 L284-296 (disguise flow: guard, kitchen worker, n
 
 ## Decisions
 - One run for everything: Monocle, bolt and vendor buys don't break stealth; fallback replay from Case Files → Clank → High-Rollers Casino.
-- Tally checkpoints 9 / 16 / 20. The console room count (6) is arithmetic from S003's total of 20 and the guards it names; S003 does not give the room's number.
+- Tally checkpoints 9 / 16 / 20. The console room count (6) is arithmetic from S003's total of 20 and the guards it names; S003 does not give the room's number. Stage 5 review: the step now says the 16 is worked out, not counted by any source, and falls back to finishing the last four and checking for the message.
 - Hypno-Watch (F12): "skip if already bought at an earlier vendor"; coverage stays here.
 - Save, retry and Case Files paths use the game's menu words (OPTIONS, SAVE, CASE FILES, RESTART LEVEL in the text bank); S005 gives Options → Save.
 

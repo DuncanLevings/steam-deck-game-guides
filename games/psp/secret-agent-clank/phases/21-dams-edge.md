@@ -22,6 +22,8 @@ The story challenge: chase the head goon's car down the dam road to find out whe
 2. Count oil slicks as you hit them. Pick the ones with open road after them, not the ones just before a hazard, and clear the cars behind you with mines and missiles so they can't finish you off while you spin.
 3. Lost a life before five? The count restarts; carry on and keep counting, or get it in Rush Hour or the Driving Test.
 
+Cards: [Chasing a Lead](db:challenges/veh-chasing-a-lead), [Yeeee Haaaaaw!](db:skill-points/sp-yeeee-haaaaaw), [Slippery Slope](db:skill-points/sp-slippery-slope).
+
 Done when: the chase is won. Each skill point not shown yet moves to the next two steps.
 :::
 
@@ -36,6 +38,8 @@ The timed challenge: beat the course and its enemy cars before the clock runs ou
 5. Under a minute left before the end? Finish anyway for the challenge, then run it again for the skill point.
 6. Still need the roll or the oil slicks? Do them here as in the chase step.
 
+Cards: [Rush Hour](db:challenges/veh-rush-hour), [Offensive Driver](db:skill-points/sp-offensive-driver).
+
 Done when: Rush Hour is won with the Offensive Driver message.
 :::
 
@@ -48,6 +52,8 @@ The ring course. Prize **18,000**. **Ring Around the Rosie** needs **all 66 ring
 3. Use the two-wheel tilt (**Square** + **L** / **R**) for narrow gaps.
 4. Missed a ring? Finish the run for the challenge, then restart and learn the lines that cost you.
 5. Still need the roll or the oil slicks? Do them here.
+
+Cards: [Driving Test](db:challenges/veh-driving-test), [Ring Around the Rosie](db:skill-points/sp-ring-around-the-rosie).
 
 Done when: the Driving Test is won with the ring skill point, and the roll and oil-slick skill points are both shown. That's all three Hydrano car challenges.
 :::

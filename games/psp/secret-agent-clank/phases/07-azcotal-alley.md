@@ -32,6 +32,8 @@ If the tail fails, the game puts you back at the last continue point. If a skill
 4. With the guards gone, keep following him at 10 to 20 until he stops in the plaza at the top of the street.
 :::
 
+Cards: [Trash Talk](db:skill-points/sp-trash-talk), [Deadly Hands](db:skill-points/sp-deadly-hands).
+
 Done when: the Kingpin has stopped in the plaza, and the Trash Talk and Deadly Hands messages have appeared.
 ::::
 
@@ -40,6 +42,8 @@ Done when: the Kingpin has stopped in the plaza, and the Trash Talk and Deadly H
 1. In the plaza at the top of the map, the Kingpin meets his partner and a scene plays.
 2. Clank then has the **Tanglevine Carnation**: a thrown flower whose vines grab enemies and jam machines.
 3. Save: pause → **OPTIONS** → **SAVE**, file 1. (Plants vs. Robots needs the pickup and a save.)
+
+Cards: [Tanglevine Carnation](db:weapons/gadget-13-tanglevine-carnation).
 
 Done when: the Tanglevine is yours and the game is saved.
 :::
@@ -66,6 +70,8 @@ Left and right below are as you faced while following the Kingpin.
 3. **Titanium bolt 2:** go back to the main street and carry on the way the Kingpin went. The next alley on the **left** has the bolt in plain view from the street.
 4. Save (pause → **OPTIONS** → **SAVE**). (*Angry Bee Noises* needs the pickup and then a save or a continue point.)
 
+Cards: [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii).
+
 Done when: both bolts and the Bee Mine are yours and you've saved.
 :::
 
@@ -88,6 +94,8 @@ Done when: the third bolt is yours and you're through the tunnel door.
    - Ratchet Merchandise: **Ordnance Mod** (20,000) and **Persistence Mod** (15,000) for the Mine Launcher (Major Seekage is both).
 3. Short of bolts? Each stays on sale at every later vendor; buy it at the next one and tick this step then.
 
+Cards: [Mine Launcher](db:weapons/gadget-9-mine-launcher).
+
 Done when: the Agency PDA and both mods are bought.
 :::
 
@@ -102,6 +110,8 @@ Done when: the Agency PDA and both mods are bought.
 4. Take him down after the message, then finish the tail.
 5. When the replay ends, carry on from the gondola level; if the game doesn't put you back there, load the save from item 1 of [the vendor step](step:07-azcotal-alley-vendor).
 :::
+
+Cards: [Master of Disguise](db:skill-points/sp-master-of-disguise).
 
 Done when: the Master of Disguise message has appeared.
 ::::

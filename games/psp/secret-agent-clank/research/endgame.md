@@ -50,12 +50,13 @@ Prices: every Titan/Proto price in S005 (L362-1721) equals the V4-row price in D
 
 ### Challenge Mode (replay count 1)
 1. Boltaire: Therm-Optic Shades (drop box on the slope before the first stealth section) and the Agency PDA buys; codes on every Clank level (9 × 3) as the replay reopens it (Case Files are cleared), keycards again on their missions, then the Treehouse (RA 173) and the Chalice behind the keycard wall (RA 88), but **no concept art until all 65 skill points are earned**.
-2. Build x12 early (RA 87). Buy Hot Foot 2.1 and the Protos of the main Clank weapons; bank to 5,000,000 (RA 86); then RYNO, Titans, remaining Protos.
-3. Level every Titan/Proto to V.4 and the RYNO to RYNOCERATOR, **saving the game after each max** (RA 58-72 need the save).
-4. Ratchet arenas for Ratchet hero XP to 90; Clank levels for Clank to 85.
+2. Build x12 early (RA 87). Buy Hot Foot 2.1, the three Clank mods and all six Protos as the run pays for them. Then farm by replaying Clank levels from Case Files at x12 (each level pays its full enemy bolts on three visits per run, `confirm-code.md` §8.3; rates.md §5), holding the RYNO and Titans back until the balance passes 5,000,000 (RA 86); then buy them.
+3. Level every Proto to V.4 in late Clank levels (Proto catch-up up to ×9) and every Titan and the RYNO in arena challenges not yet won in this run, then Restart Challenge on the last unwon one (Titans earn plain kill XP; only arena kill pools count). **Save after each max** (RA 58-72 need the save).
+4. Ratchet's health 90 comes with the Titan arena work (about 213,000 XP after the big buys, rates.md §4); Clank's 85 from the farm replays' second visits plus a top-up at the lab drone spawner.
 5. Leftover skill points; Spymaster.
 6. A second CM only if money or XP is unfinished and replaying levels in CM1 is slower than a fresh run (not expected).
 
 ## Open
 - Settled 2026-12-24 (S005, Q01): Titan/Proto prices (total 7,863,000), the Clank mods' sale point, the Dallas Chalice.
 - Whether the game can be continued after the CM credits for leftover grinding (replay count 2) or levels replayed from Case Files in CM1 (expected yes).
+- Farm rework 2026-12-24 (`confirm-code.md` §8): arena loops pay almost nothing (kill pool unmultiplied, prizes ×0.25 then ×0.0625 on repeats); Clank-level enemies and scenery are the multiplied sources; Ratchet's arena XP need (about 213,000 after the big buys) makes Titan levelling about 5.5 h; Clank's 85 may fall about 95,000 short of the full-rate sources (rates.md §4).

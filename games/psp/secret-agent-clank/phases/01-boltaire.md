@@ -44,6 +44,8 @@ Done when: you're across the ledge shimmy.
 3. Climb to the roof. Two guards patrol it: take both down by stealth, not with the Tie-A-Rang.
 4. Go in through the open window.
 
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang).
+
 Done when: the Tie-A-Rang is yours, the game is saved, and both roof guards are down.
 :::
 
@@ -75,6 +77,8 @@ An **Agency vendor** stands just inside the chamber's entrance. The chamber is a
 2. On the **lower floor**, at the foot of the ramps, two lasers guard a display stand. Ink them and take the **Dual Lacerators**. They're a weapon for **Ratchet**: the game sends them to him.
 3. Save (pause → **OPTIONS** → **SAVE**) or reach the next continue point. (Dual Wieldable needs the pickup and then a save or a continue point.)
 
+Cards: [Dual Lacerators](db:weapons/gadget-2-dual-lacerators).
+
 Done when: the chamber's guards are down, the Dual Lacerators are yours, and you've saved.
 :::
 
@@ -84,6 +88,8 @@ Done when: the chamber's guards are down, the Dual Lacerators are yours, and you
 2. Buy **Download Clank Fu Kick** for **7,000** bolts. It adds a kick to the end of Clank's melee combo, which helps in every melee-only run ahead.
 3. The vendor also lists the **Holo-Knuckles** (23,000). Leave them for Asyanica.
 4. Short of 7,000? Buy the kick at the first vendor on Asyanica's rooftops instead, and tick this step then.
+
+Cards: [Holo-Knuckles](db:weapons/gadget-14-holo-knuckles).
 
 Done when: Clank Fu Kick is bought.
 :::
@@ -121,6 +127,8 @@ Done when: both titanium bolts are collected (These Belong in a… Wait a Minute
 2. Both skill point messages, **Furious Fists Of Fury** and **Silent Night**, should appear as the level ends.
 3. Missing one? Carry on with the story. Later in this phase, replay **Outside, Boltaire** from Case Files and play the whole museum again under [the run's rules](step:01-boltaire-run-rules).
 
+Cards: [Furious Fists Of Fury](db:skill-points/sp-furious-fists-of-fury), [Silent Night](db:skill-points/sp-silent-night).
+
 Done when: both skill point messages have appeared.
 :::
 
@@ -136,6 +144,8 @@ Entering the Gem Wing with the Jet Boots earns **Do a Flip!**. The Gem Wing is a
 3. If presses you're sure of count as late, see [the latency settings](step:00-setup-latency).
 4. If you miss one, finish the section anyway: the story moves on to the prison, and the Gem Wing can be replayed from **Case Files** as often as you like. Replay it until you get the skill point.
 :::
+
+Cards: [Triple Platinum Record](db:skill-points/sp-triple-platinum-record).
 
 Done when: the Triple Platinum Record message has appeared, on this run or a Case Files replay.
 ::::
@@ -154,6 +164,8 @@ Done when: the Triple Platinum Record message has appeared, on this run or a Cas
 2. When the last segment starts, stop pressing buttons. Clank is hit by the very last laser.
 3. If you took damage earlier, finish and replay.
 :::
+
+Cards: [Pyrrhic Victory](db:skill-points/sp-pyrrhic-victory).
 
 Done when: the Pyrrhic Victory message has appeared.
 ::::

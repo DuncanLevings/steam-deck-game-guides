@@ -8,7 +8,8 @@
       "type": "Arena",
       "area": "Max-Security Cells",
       "position": 1,
-      "prize": "Fire-Bomb Wrench Mod"
+      "prize": "Fire-Bomb Wrench Mod",
+      "route": "[Step](step:02-max-security-cells-karmic-beatdown)"
     },
     {
       "id": "arena-max-security-cells-2",
@@ -18,7 +19,8 @@
       "area": "Max-Security Cells",
       "position": 2,
       "prize": "Charge-Up Mod for [Shard Gun](db:weapons/gadget-3-shard-gun)",
-      "needs": "Challenge 1"
+      "needs": "Challenge 1",
+      "route": "[Step](step:02-max-security-cells-no-shelter)"
     },
     {
       "id": "arena-max-security-cells-3",
@@ -28,7 +30,8 @@
       "area": "Max-Security Cells",
       "position": 3,
       "prize": "Earthquake Mod for [Walloper](db:weapons/gadget-6-walloper)",
-      "needs": "Challenge 1"
+      "needs": "Challenge 1",
+      "route": "[Step](step:02-max-security-cells-past-due)"
     },
     {
       "id": "arena-max-security-cells-4",
@@ -38,7 +41,8 @@
       "area": "Max-Security Cells",
       "position": 4,
       "prize": "Shock Crystal Wrench Mod",
-      "needs": "Challenge 3"
+      "needs": "Challenge 3",
+      "route": "[Step](step:02-max-security-cells-speak-softly)"
     },
     {
       "id": "arena-max-security-cells-5",
@@ -48,7 +52,8 @@
       "area": "Max-Security Cells",
       "position": 5,
       "prize": "Titanium Bolt",
-      "needs": "Challenge 2, 3, 4"
+      "needs": "Challenge 2, 3, 4",
+      "route": "[Step](step:02-max-security-cells-mega-challenge)"
     },
     {
       "id": "arena-mess-hall-1",
@@ -57,7 +62,8 @@
       "type": "Arena",
       "area": "Mess Hall",
       "position": 1,
-      "prize": "Slim Cognito's Bolt Extractor"
+      "prize": "Slim Cognito's Bolt Extractor",
+      "route": "[Step](step:06-mess-hall-nails-for-breakfast)"
     },
     {
       "id": "arena-mess-hall-2",
@@ -68,7 +74,8 @@
       "position": 2,
       "prize": "9,000 bolts",
       "needs": "Challenge 1",
-      "bolts": 9000
+      "bolts": 9000,
+      "route": "[Step](step:06-mess-hall-tyhrranoid-recycling)"
     },
     {
       "id": "arena-mess-hall-3",
@@ -79,7 +86,8 @@
       "position": 3,
       "prize": "10,000 bolts",
       "needs": "Challenge 2",
-      "bolts": 10000
+      "bolts": 10000,
+      "route": "[Step](step:06-mess-hall-raining-phlegm)"
     },
     {
       "id": "arena-mess-hall-4",
@@ -90,7 +98,8 @@
       "position": 4,
       "prize": "11,000 bolts",
       "needs": "Challenge 3",
-      "bolts": 11000
+      "bolts": 11000,
+      "route": "[Step](step:06-mess-hall-meatloaf-tuesdays)"
     },
     {
       "id": "arena-mess-hall-5",
@@ -100,7 +109,8 @@
       "area": "Mess Hall",
       "position": 5,
       "prize": "Titanium Bolt",
-      "needs": "Challenge 2, 3, 4"
+      "needs": "Challenge 2, 3, 4",
+      "route": "[Step](step:06-mess-hall-mega-challenge)"
     },
     {
       "id": "arena-exercise-yard-1",
@@ -110,7 +120,8 @@
       "area": "Exercise Yard",
       "position": 1,
       "prize": "10,000 bolts",
-      "bolts": 10000
+      "bolts": 10000,
+      "route": "[Step](step:10-exercise-yard-dodgeball)"
     },
     {
       "id": "arena-exercise-yard-2",
@@ -120,7 +131,8 @@
       "area": "Exercise Yard",
       "position": 2,
       "prize": "Wild Burst Wrench Mod",
-      "needs": "Challenge 1"
+      "needs": "Challenge 1",
+      "route": "[Step](step:10-exercise-yard-steel)"
     },
     {
       "id": "arena-exercise-yard-3",
@@ -131,7 +143,8 @@
       "position": 3,
       "prize": "10,000 bolts",
       "needs": "Challenge 2",
-      "bolts": 10000
+      "bolts": 10000,
+      "route": "[Step](step:10-exercise-yard-pumping-iron)"
     },
     {
       "id": "arena-exercise-yard-4",
@@ -142,7 +155,8 @@
       "position": 4,
       "prize": "12,000 bolts",
       "needs": "Challenge 3",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:10-exercise-yard-fireballs)"
     },
     {
       "id": "arena-exercise-yard-5",
@@ -152,7 +166,8 @@
       "area": "Exercise Yard",
       "position": 5,
       "prize": "Titanium Bolt",
-      "needs": "Challenge 2, 3, 4"
+      "needs": "Challenge 2, 3, 4",
+      "route": "[Step](step:10-exercise-yard-mega)"
     },
     {
       "id": "arena-showers-1",
@@ -161,7 +176,8 @@
       "type": "Arena",
       "area": "Showers",
       "position": 1,
-      "prize": "PDA"
+      "prize": "PDA",
+      "route": "[Step](step:17-showers-king)"
     },
     {
       "id": "arena-showers-2",
@@ -172,7 +188,8 @@
       "position": 2,
       "prize": "11,000 bolts",
       "needs": "Challenge 1",
-      "bolts": 11000
+      "bolts": 11000,
+      "route": "[Step](step:17-showers-cover)"
     },
     {
       "id": "arena-showers-3",
@@ -183,7 +200,8 @@
       "position": 3,
       "prize": "12,000 bolts",
       "needs": "Challenge 2",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:17-showers-didnt-need)"
     },
     {
       "id": "arena-showers-4",
@@ -194,7 +212,8 @@
       "position": 4,
       "prize": "14,000 bolts",
       "needs": "Challenge 3",
-      "bolts": 14000
+      "bolts": 14000,
+      "route": "[Step](step:17-showers-dry-heat)"
     },
     {
       "id": "arena-showers-5",
@@ -204,7 +223,8 @@
       "area": "Showers",
       "position": 5,
       "prize": "Titanium Bolt",
-      "needs": "Challenge 4"
+      "needs": "Challenge 4",
+      "route": "[Step](step:17-showers-mega)"
     },
     {
       "id": "arena-prison-breakout-1",
@@ -213,7 +233,8 @@
       "type": "Arena",
       "area": "Prison Breakout!",
       "position": 1,
-      "prize": "Triple Wave Wrench Mod"
+      "prize": "Triple Wave Wrench Mod",
+      "route": "[Step](step:20-prison-breakout-catch-as-catch-can)"
     },
     {
       "id": "arena-prison-breakout-2",
@@ -224,7 +245,8 @@
       "position": 2,
       "prize": "12,000 bolts",
       "needs": "Challenge 1",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:20-prison-breakout-amoeboid-on-a-pole)"
     },
     {
       "id": "arena-prison-breakout-3",
@@ -235,7 +257,8 @@
       "position": 3,
       "prize": "13,000 bolts",
       "needs": "Challenge 2",
-      "bolts": 13000
+      "bolts": 13000,
+      "route": "[Step](step:20-prison-breakout-iron-man)"
     },
     {
       "id": "arena-prison-breakout-4",
@@ -246,7 +269,8 @@
       "position": 4,
       "prize": "15,000 bolts",
       "needs": "Challenge 3",
-      "bolts": 15000
+      "bolts": 15000,
+      "route": "[Step](step:20-prison-breakout-triple-threat)"
     },
     {
       "id": "arena-prison-breakout-5",
@@ -256,7 +280,8 @@
       "area": "Prison Breakout!",
       "position": 5,
       "prize": "Titanium Bolt",
-      "needs": "Challenge 2, 3, 4"
+      "needs": "Challenge 2, 3, 4",
+      "route": "[Step](step:20-prison-breakout-battle-royale)"
     },
     {
       "id": "gb-rescue-clank",
@@ -266,7 +291,8 @@
       "area": "Skyline Rooftops, Asyanica",
       "position": 1,
       "prize": "4,000 bolts",
-      "bolts": 4000
+      "bolts": 4000,
+      "route": "[Step](step:03-asyanica-gadgebots-rescue-clank)"
     },
     {
       "id": "gb-working-down",
@@ -276,7 +302,8 @@
       "area": "Skyline Rooftops, Asyanica",
       "position": 2,
       "prize": "5,000 bolts",
-      "bolts": 5000
+      "bolts": 5000,
+      "route": "[Step](step:03-asyanica-gadgebots-working-down)"
     },
     {
       "id": "gb-great-divide",
@@ -286,7 +313,8 @@
       "area": "Skyline Rooftops, Asyanica",
       "position": 3,
       "prize": "5,000 bolts",
-      "bolts": 5000
+      "bolts": 5000,
+      "route": "[Step](step:03-asyanica-gadgebots-great-divide)"
     },
     {
       "id": "gb-vaultbreakers",
@@ -295,7 +323,8 @@
       "type": "Gadgebot",
       "area": "Galactic Bolt Reserve, Fort Sprocket",
       "position": 1,
-      "prize": "No bolts"
+      "prize": "No bolts",
+      "route": "[Step](step:16-vaultbreakers-story)"
     },
     {
       "id": "gb-dark-helmet",
@@ -305,7 +334,8 @@
       "area": "Galactic Bolt Reserve, Fort Sprocket",
       "position": 2,
       "prize": "9,000 bolts",
-      "bolts": 9000
+      "bolts": 9000,
+      "route": "[Step](step:16-vaultbreakers-dark-helmet)"
     },
     {
       "id": "gb-go-long",
@@ -315,7 +345,8 @@
       "area": "Galactic Bolt Reserve, Fort Sprocket",
       "position": 3,
       "prize": "9,000 bolts",
-      "bolts": 9000
+      "bolts": 9000,
+      "route": "[Step](step:16-vaultbreakers-go-long)"
     },
     {
       "id": "gb-knockin-on-klunk-s-door",
@@ -325,7 +356,8 @@
       "area": "Main Bulkhead Lock, Underwater Base",
       "position": 1,
       "prize": "12,000 bolts",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:23-underwater-bunker-knockin)"
     },
     {
       "id": "gb-mission-possible",
@@ -335,7 +367,8 @@
       "area": "Main Bulkhead Lock, Underwater Base",
       "position": 2,
       "prize": "12,000 bolts",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:23-underwater-bunker-mission-possible)"
     },
     {
       "id": "veh-villa-escape",
@@ -345,7 +378,8 @@
       "area": "Ski Slopes, Glaciara",
       "position": 1,
       "prize": "7,000 bolts",
-      "bolts": 7000
+      "bolts": 7000,
+      "route": "[Step](step:05-glaciara-villa-escape)"
     },
     {
       "id": "veh-black-diamond",
@@ -355,7 +389,8 @@
       "area": "Ski Slopes, Glaciara",
       "position": 2,
       "prize": "7,000 bolts",
-      "bolts": 7000
+      "bolts": 7000,
+      "route": "[Step](step:05-glaciara-black-diamond)"
     },
     {
       "id": "veh-go-for-the-gold",
@@ -365,7 +400,8 @@
       "area": "Ski Slopes, Glaciara",
       "position": 3,
       "prize": "7,000 bolts",
-      "bolts": 7000
+      "bolts": 7000,
+      "route": "[Step](step:05-glaciara-go-for-the-gold)"
     },
     {
       "id": "veh-great-escape",
@@ -375,7 +411,8 @@
       "area": "Canals, Venantonio",
       "position": 1,
       "prize": "9,000 bolts",
-      "bolts": 9000
+      "bolts": 9000,
+      "route": "[Step](step:13-canals-great-escape)"
     },
     {
       "id": "veh-speedboating",
@@ -385,7 +422,8 @@
       "area": "Canals, Venantonio",
       "position": 2,
       "prize": "10,000 bolts",
-      "bolts": 10000
+      "bolts": 10000,
+      "route": "[Step](step:13-canals-speedboating)"
     },
     {
       "id": "veh-threading-the-needle",
@@ -395,7 +433,8 @@
       "area": "Canals, Venantonio",
       "position": 3,
       "prize": "13,000 bolts",
-      "bolts": 13000
+      "bolts": 13000,
+      "route": "[Step](step:13-canals-threading)"
     },
     {
       "id": "veh-chasing-a-lead",
@@ -405,7 +444,8 @@
       "area": "Dam's Edge, Hydrano",
       "position": 1,
       "prize": "12,000 bolts",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:21-dams-edge-chasing-a-lead)"
     },
     {
       "id": "veh-rush-hour",
@@ -415,7 +455,8 @@
       "area": "Dam's Edge, Hydrano",
       "position": 2,
       "prize": "12,000 bolts",
-      "bolts": 12000
+      "bolts": 12000,
+      "route": "[Step](step:21-dams-edge-rush-hour)"
     },
     {
       "id": "veh-driving-test",
@@ -425,7 +466,8 @@
       "area": "Dam's Edge, Hydrano",
       "position": 3,
       "prize": "18,000 bolts",
-      "bolts": 18000
+      "bolts": 18000,
+      "route": "[Step](step:21-dams-edge-driving-test)"
     }
   ]
 }

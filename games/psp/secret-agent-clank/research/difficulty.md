@@ -16,7 +16,7 @@ The game has no difficulty menu. The only harder states are **Challenge Mode** (
 | D-5 Carried over | — | weapons, bolts, skill points (game text); levels and health carry by the hero tables | TX 485; D§6 |
 | D-6 Skill point threshold | Min Maxing 1,075 | 1,550 ("Replay Mode") | D§7 CM-7; S003 L647-648 |
 | D-7 New collectibles | — | Therm-Optic Shades in Boltaire, 27 alien codes, then the HIG Treehouse | D§9; S004 L40-46 |
-| D-8 Listings gated by "beaten or replay" | — | Robo-Ratchet and Klunk skins, Hot Foot (earlier than level 16), the alien code counter | D§7 CM-3, D§9 |
+| D-8 Listings gated by "beaten or replay" (replay count ≥ 1, so CM only: D§13) | — | Robo-Ratchet and Klunk skins, Hot Foot (earlier than level 16), the alien code counter | D§7 CM-3, D§9, D§13 |
 
 ## Why this plan is max difficulty
 - **Challenge Mode is the hardest enemy state the guide can route.** Hardcore Mode is a separate new game with no saving and one life (TX 489-491; S003 L885-886); the owner never plays optional Hardcore modes. Whether Hardcore also uses CM enemy values was not traced (D§7), but it is excluded either way.
@@ -28,10 +28,10 @@ The game has no difficulty menu. The only harder states are **Challenge Mode** (
 - Story strategies assume the 60-health story caps and story vendor, no multiplier, no Titans/Protos.
 - **Story-first skill points:** Min Maxing at 1,075 (CM needs 1,550). Anything needing a no-hit or no-detection run is easier on story enemies; the route plans most skill points in the story visit or a story replay, with CM as fallback.
 - **CM shifts:** pick up the Therm-Optic Shades early in Boltaire (D-7) and collect each level's three codes on the CM pass; build x12 early and keep it (money plan, `rates.md`); buy Protos of the main Clank weapons first (S004 L77-81 suggests Tie-A-Rang, Cufflink Bomb, Tanglevine); keep ammo money for the final boss (S004 L89-91), and the Agency PDA for in-fight ammo (S001 L482-486).
-- **Ratchet's arenas in CM** are worth replaying for Ratchet hero XP (health 90) and Titan XP; replays of beaten challenges reportedly give Ratchet only 20% weapon XP (RA-C L2574-2578).
+- **Ratchet's arenas in CM** are worth replaying for Ratchet hero XP (health 90) and Titan XP; won challenges pay ×0.25 of their XP and CM clears every win (D§13), so CM arenas pay in full until won again.
 - **Hardcore Mode:** never selected, even though it unlocks at 65 skill points alongside Ratchet Pack.
 
 ## Open
 - CM enemy health/damage factors (not decoded: SAC's tables were not located). Not needed for the route; strategies carry a fallback (more health levels, Protos, PDA ammo).
 - Whether the story eases after repeated deaths (not searched; no source mentions it).
-- Whether the arenas, Gadgebot and vehicle challenges reset to "not done" in CM (affects repeat prizes and the 20% XP rule).
+- ~~Whether the arenas, Gadgebot and vehicle challenges reset to "not done" in CM~~ **Answered (D§13):** all cleared at the CM start.

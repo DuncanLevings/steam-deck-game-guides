@@ -22,6 +22,8 @@ The Tango at the Countess's Villa plays like the Gem Wing: button symbols scroll
 3. If presses you're sure of count as late, see [the latency settings](step:00-setup-latency).
 :::
 
+Cards: [Perfect Tango](db:skill-points/sp-perfect-tango).
+
 Done when: the Perfect Tango message has appeared, on this run or a replay.
 ::::
 
@@ -44,6 +46,8 @@ If you tumble, finish the run, then replay **Villa Escape** from the snowboard c
 3. Slow down before tight turns; a fast run doesn't matter here.
 :::
 
+Cards: [Villa Escape](db:challenges/veh-villa-escape), [Black Diamond](db:skill-points/sp-black-diamond).
+
 Done when: Villa Escape is won and the Black Diamond message has appeared.
 ::::
 
@@ -56,6 +60,8 @@ The **Black Diamond** challenge (not the skill point of the same name) asks you 
 2. Repeat that every time a pair lines up, until the Smooth Moves message appears.
 3. Then go for the kill count: attack everything in reach and don't brake more than you have to. If time runs out, pause → **RESTART CHALLENGE**.
 :::
+
+Cards: [Black Diamond](db:challenges/veh-black-diamond), [Smooth Moves](db:skill-points/sp-smooth-moves).
 
 Done when: Black Diamond is won and the Smooth Moves message has appeared.
 ::::
@@ -70,6 +76,8 @@ Done when: Black Diamond is won and the Smooth Moves message has appeared.
 3. Some rings sit behind obstacles; steer round the obstacle on the ring's side.
 4. The moment one is missed, pause → **RESTART CHALLENGE**.
 :::
+
+Cards: [Go for the Gold](db:challenges/veh-go-for-the-gold), [Ringleader](db:skill-points/sp-ringleader).
 
 Done when: Go for the Gold is won with all 62 rings and the Ringleader message has appeared. Then continue the story.
 ::::

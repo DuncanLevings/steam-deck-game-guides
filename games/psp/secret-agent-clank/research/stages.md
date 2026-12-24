@@ -217,7 +217,7 @@ Each entry: gear and vendor stock (D§4-5; the vendor list is cumulative), titan
 
 - The game offers **Replay** (Challenge Mode, keeping weapons, bolts and skill points) or **Warp** back to before the final boss (TX 485-487; D§7 CM-1).
 - **Choosing Replay overwrites the current save at once, with no slot choice** (S005 L243-248). So before the final sequence, save by hand to a second slot from Start → Options → Save; that slot keeps the finished story file for any story-side leftovers.
-- The "beaten or replay" test opens the RYNO (2,000,000), Hot Foot 2.1 Beta (200,000), the bolt multiplier, the Robo-Ratchet and Klunk skin listings and the Therm-Optic counter (D§7 CM-3, D§9). S005 describes these only as Challenge Mode gains (L2204-2211); whether the Warp file already gets them is untested but no longer matters, because the route buys all of them in Challenge Mode.
+- The "beaten or replay" test opens the RYNO (2,000,000), Hot Foot 2.1 Beta (200,000), the bolt multiplier, the Robo-Ratchet and Klunk skin listings and the Therm-Optic counter (D§7 CM-3, D§9). The confirm pass corrected the test: it needs replay count ≥ 1, so these are Challenge Mode only and the Warp file gets none of them (D§13; S005 L2204-2211 agrees).
 
 ## C. Not tied to one planet
 
@@ -244,7 +244,7 @@ Each entry: gear and vendor stock (D§4-5; the vendor list is cumulative), titan
 | HIG Treehouse | after all 27 codes: Case Files → Special Missions → bottom of the list → The HIG Treehouse, no need to beat the boss again. Holds the Chalice of Power (keycard door, §C) | C50-53, C294-297; S005 L1031-1036, L2225-2228; TX 2181/2222; RA#174 |
 | Progression | only the first challenge of each arena set is required to move on (also true in the story) | C83-85; S005 L1078-1081 |
 | Final boss | optional to refight in Challenge Mode (S004 wording) | C89-91 |
-| Ratchet XP | replaying an arena challenge already beaten gives 20% weapon XP (Ratchet only) | R-A01 comment (one source) |
+| Ratchet XP | a won arena challenge pays ×0.25 of its XP and drop-bolt pools (the RA player's "20%"); Challenge Mode clears every arena, Gadgebot and vehicle win, so CM arenas pay in full until won again | D§13 (code); R-A01 comment |
 
 **Order of revisits (proposal for Stage 3, not settled):** finish all story-side 100% (skill points, especially Min Maxing at the 1,075 threshold; all arena, Gadgebot and vehicle challenges; 23 titanium bolts; skins buyable so far) before the credits, plus the three keycards on their story missions → save by hand to a second slot before the final sequence (Replay overwrites the active one) → Replay → Boltaire first: shades, its 3 codes, and the Agency PDA buys (Hot Foot 2.1 and the three Clank mods early; RYNO later, see endgame.md) → collect codes in each Clank level as the Challenge Mode story reopens it (Case Files are cleared, S005 L2216-2217), and pick up the keycards again on their missions if they are there → Treehouse once 27 are in: Chalice behind the keycard wall; concept art only after all 65 skill points → bolt farming at ×12 for RYNO and all Titan/Proto tracks → RYNOCERATOR and every track to max → final RA bolt and upgrade feats.
 
@@ -267,7 +267,7 @@ Each entry: gear and vendor stock (D§4-5; the vendor list is cumulative), titan
 
 | # | Topic | Sources | Resolution |
 |---|---|---|---|
-| F1 | **Lucky Sevens** threshold | D§8 "with 77,700 points"; RA#118 "exactly 77,700"; K422-430 warns against overshooting | Treat as *exactly* 77,700 when the segment ends (the strictest reading satisfies all three). `verify` |
+| F1 | **Lucky Sevens** threshold | D§8 "with 77,700 points"; RA#118 "exactly 77,700"; K422-430 warns against overshooting | **Resolved (D§13):** the code tests score == 77,700 once at the segment end; misses keep the score and reset the multiplier, so the route steers the last 1,000 at ×1 |
 | F2 | Go for the Gold ring total | K277 62 rings; L512-514 "about 70", 55 to pass | K's exact count for Ringleader; L's 55 is the pass mark |
 | F3 | "Black Diamond" | D§9 is a snowboard challenge name; D§8 skill point = hit no obstacles; RA#104 places the skill point in Villa Escape; L509-510 says the challenge is 72 kills | Two things share the name: the challenge (kills) and the skill point (no obstacles, in Villa Escape) |
 | F4 | Saint Qwark boss name | K633 / D§8 Kudzu Monster; RA#17 "All-seeing SpaceEye"; L424 lemons | Same fight (RA order 16-17-18); name follows the game data |

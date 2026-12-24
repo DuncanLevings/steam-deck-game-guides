@@ -14,7 +14,7 @@ Disguises open the casino. Beat The House needs every guard taken down by stealt
 ### Save before the first guard
 **Beat The House** needs 20 stealth takedowns in this level. Guards that respawn later don't add to the count, and two guards can't be taken without being seen, so there is almost no slack.
 
-1. Pause → **Options** → **Save** into your story file.
+1. Pause → **Options** → **Save** into file 1.
 2. If a takedown fails or a guard spots you before the skill point appears, carry on and finish the level with the other steps, then replay it for the skill point: pause → **Case Files** → **Clank** → **High-Rollers Casino**.
 
 Done when: the save is made.
@@ -63,10 +63,10 @@ Done when: the casino's titanium bolt is collected (the only one in this level).
 1. Every guard in the console room can be taken without being seen. Start with the one on patrol, then work from the door you came in towards the exit.
 2. Before each takedown, watch which way the others are looking and pick the guard nobody is facing.
 3. Take the lone guard in the next hallway as well.
-4. The last stretch has only four guards you can take, so your tally must be 16 when this stretch is done. If it's lower, the skill point is out of reach on this run: finish the level and replay it.
+4. The skill point guide doesn't count this room's guards; it reaches 20 with four takeable guards after this stretch, which works out at **16** by now. If your tally is lower, still take the last four: if no message comes at what you counted as the 20th, finish the level and replay it from Case Files.
 :::
 
-Done when: the consoles are destroyed, every guard there and the hallway guard are down, and your tally is 16.
+Done when: the consoles are destroyed, and every guard there and the hallway guard are down (a tally of about 16).
 ::::
 
 :::step{#09-casino-vendor kind=prep priority=required est=4m at="Vendor after the consoles" collects="item-hypno-watch,mod-killer-honey" achievement="ra-makin-bacon,ra-you-are-feeling-very-sleeeepyyyy" learn="hb:06-weapons#buying-order-and-story-money,hb:04-gadgets-clank-fu#bought-items,hb:07-upgrades-ryno-mods#weapon-mods"}
@@ -77,6 +77,8 @@ The vendor past the consoles adds three things. Buy in this order, as far as you
 2. **Hypno-Watch** (23,000): a thrown watch that puts guards in range to sleep. If you already bought it at an earlier vendor, skip it.
 3. **Killer Honey Mod** (15,000) for Ratchet's Bee Mine Mk. II.
 4. Short of bolts? Buy what you can; anything left is bought in the story cleanup, where every vendor still lists it.
+
+Cards: [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun).
 
 Done when: all three are bought, or the rest is noted for the cleanup.
 :::
@@ -93,6 +95,8 @@ The skill point appears when the 20th guard goes down. The two guards in front o
 :::
 
 If the count falls short or a guard sees you, finish the level anyway, then replay it from Case Files (step [Save before the first guard](step:09-casino-save)).
+
+Cards: [Beat The House](db:skill-points/sp-beat-the-house).
 
 Done when: the **Beat The House** skill point message has appeared and you're through the last door.
 ::::

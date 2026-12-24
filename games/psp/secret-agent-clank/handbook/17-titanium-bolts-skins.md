@@ -32,22 +32,22 @@ Skins change how Clank, Ratchet or Qwark look; they do nothing else. Buy them in
 
 | Skin | Titanium bolts | Listed |
 |---|---|---|
-| Ratchet: Towel | 2 | after a point in the story |
+| Ratchet: Towel | 2 | once the Showers' first challenge is won |
 | Ratchet: Kung Fu Ratchet | 2 | from the start |
 | Ratchet: Zombie Ratchet | 1 | from the start |
 | Ratchet: Dan | 3 | from the start |
-| Ratchet: Robo-Ratchet | 2 | only after the game is beaten (Challenge Mode) |
-| Clank: Cowboy | 2 | after a point in the story |
+| Ratchet: :spoiler[Robo-Ratchet] | 2 | only in Challenge Mode |
+| Clank: Cowboy | 2 | after a cutscene in the casino's High Stakes Room |
 | Clank: 70s Clank | 1 | from the start |
 | Clank: Cop Clank | 1 | from the start |
 | Clank: Blender | 2 | from the start |
-| Clank: :spoiler[Klunk] | 2 | only after the game is beaten (Challenge Mode) |
-| Qwark: Cowboy | 1 | after a point in the story |
+| Clank: :spoiler[Klunk] | 2 | only in Challenge Mode |
+| Qwark: Cowboy | 1 | after a cutscene in Qwark's last story chapter |
 | Qwark: Maid Qwark | 2 | from the start |
 | Qwark: Lucha Libre Qwark | 2 | from the start |
 
 - **The route's split:** the 11 skins listed in the story cost 19 bolts and are bought in the story cleanup. The last **4 titanium bolts are kept** and spent on the two Challenge-Mode-only skins at the start of Challenge Mode. Titanium bolts carry into Challenge Mode.
-- The story-flag skins (Towel and both Cowboys) also appear once the game is beaten, so they can't be locked out.
+- The three story skins (Towel and both Cowboys) are listed again in Challenge Mode whatever happened in the story, so they can't be locked out. The post-credits **Warp** file doesn't count as Challenge Mode: Robo-Ratchet and Klunk stay hidden there.
 - Each skin bought is a checklist entry. Starting Challenge Mode may unequip your skin; equip it again if you care.
 - Each hero's default look (Prison Scrubs, Suit, Regular) is owned from the start.
 

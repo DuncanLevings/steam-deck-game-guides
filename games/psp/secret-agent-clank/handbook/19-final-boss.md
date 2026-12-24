@@ -14,7 +14,9 @@ The last mission, **All The Marbles**, is a long boss fight against **Klunk**, C
 - A failed sequence lets Klunk take Clank down instead, which costs health.
 - Practise the habit in earlier stealth levels; by the finale it has to be automatic.
 
-Between sequences it's a normal fight: strafe with the D-pad, keep moving and use your best weapons.
+Between sequences it's a normal fight: strafe with the D-pad, keep moving and use your best weapons. Klunk also brings robots in, to attack you and to hide behind.
+
+**How far along you are:** Klunk taunts each time his health passes about 90, 75, 60, 50, 40 and 25%, and a short cutscene plays once when he reaches half health. Use them as your gauge.
 
 ## Ammo and the Agency PDA
 
@@ -37,10 +39,10 @@ These are the last two of the 65, so beating the fight with both ticks **Spymast
 
 One player who closed the emulator in the middle of this fight found the save could no longer start the fight again. The cause isn't known, but the guide plays it safe:
 
-1. **Before the final sequence**, make the slot-2 backup save the guide asks for ([Challenge Mode](hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save)). That backup is also what lets you refight Klunk for a missed skill point.
+1. **Before the final sequence**, make the file-2 backup save the guide asks for ([Challenge Mode](hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save)). That backup is also what lets you refight Klunk for a missed skill point.
 2. **Never close PPSSPP, press Reset or quit to the title during the fight.** If you need to stop, die or finish the fight first.
-3. If something goes wrong, load the slot-2 save, not the slot you were playing.
+3. If something goes wrong, load the file-2 save, not the file you were playing.
 
 To be confirmed while playing.
 
-After the credits the game offers **Replay** (Challenge Mode) or **Warp**. Choosing Replay writes over the active slot at once, which is why slot 2 matters.
+After the credits the game offers **Replay** (Challenge Mode) or **Warp**. Choosing Replay writes over the active file at once, which is why file 2 matters.

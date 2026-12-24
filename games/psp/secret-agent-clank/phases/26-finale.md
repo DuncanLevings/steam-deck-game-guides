@@ -6,23 +6,23 @@ summary: "Save a finished-story backup, beat Klunk with four takedowns in a row 
 est: 35m
 ---
 
-Save to a second slot before the final fight: Replay overwrites the active file at once. Never close PPSSPP during the fight; one player could not refight after doing so.
+Save to file 2 before the final fight: Replay overwrites the active file (file 1) at once. Never close PPSSPP during the fight; one player could not refight after doing so.
 
 ::area[Klunk's lair]{ends="the credits roll"}
 
 :::step{#26-finale-backup-save kind=prep priority=required est=4m at="Before All The Marbles" learn="hb:02-basics#saving-retrying-and-restarting,hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save"}
-### Save a backup in a second slot before the last fight
-After the credits, choosing **Replay** (Challenge Mode) overwrites the save you're playing on at once, with no slot choice. A second slot keeps the finished story safe for anything you find missing later.
+### Save a backup in file 2 before the last fight
+After the credits, choosing **Replay** (Challenge Mode) overwrites the save you're playing on at once, with no choice of file. File 2 keeps the finished story safe for anything you find missing later ([the two-file plan](step:00-setup-saves)).
 
 1. Make sure the cleanup phase is done: 63 skill points, every purchase, 4 titanium bolts kept.
 2. Refill every weapon at a vendor and keep plenty of bolts: the fight runs on bought ammo.
-3. Start → **Options** → **Save**, and pick a slot **other than your active one**. Note which slot is the backup.
-4. Save to your active slot as well.
+3. Pause → **OPTIONS** → **SAVE** into **file 2**, the finished-story backup.
+4. Save into **file 1** as well.
 
-Done when: the backup slot and the active slot both hold a save from just before All The Marbles.
+Done when: file 2 and file 1 both hold a save from just before All The Marbles.
 :::
 
-::::step{#26-finale-klunk kind=boss priority=required est=20m at="All The Marbles" collects="sp-turn-the-tables,sp-a-pretty-good-likeness" achievement="ra-turn-the-tables,ra-a-pretty-good-likeness,ra-evil-suck-vac-3000" learn="hb:19-final-boss#takedown-sequences,hb:19-final-boss#ammo-and-the-agency-pda,hb:19-final-boss#the-final-skill-points,hb:19-final-boss#never-quit-mid-fight" verify="Only short notes describe this fight: the three suits, takedown button prompts on a faster timer, Cufflink Bombs with Agency PDA ammo, and dodging the Robo-Ratchet suit until Klunk switches back. His attacks and when takedown prompts appear are not described. To be confirmed while playing"}
+::::step{#26-finale-klunk kind=boss priority=required est=20m at="All The Marbles" collects="sp-turn-the-tables,sp-a-pretty-good-likeness" achievement="ra-turn-the-tables,ra-a-pretty-good-likeness,ra-evil-suck-vac-3000" learn="hb:19-final-boss#takedown-sequences,hb:19-final-boss#ammo-and-the-agency-pda,hb:19-final-boss#the-final-skill-points,hb:19-final-boss#never-quit-mid-fight" verify="The guides, a French fan guide and the game's code give the three suits, takedown prompts on a faster timer, his robots, the half-health cutscene and when he taunts, but not his attack patterns, when the takedown prompts appear or when he changes suit (the code's attack tables were not decoded). To be confirmed while playing"}
 ### Defeat Klunk with four takedowns in a row
 Two skill points ride on this fight:
 - **Turn The Tables**: **4 successful takedowns in a row** on Klunk, and Klunk never takes Clank down.
@@ -37,6 +37,7 @@ Two skill points ride on this fight:
 - Klunk fights in three suits in turn: the Kingpin, :spoiler[Nefarious] and :spoiler[Robo-Ratchet].
 - Takedown prompts run on a faster timer than anywhere else in the game; a missed button breaks the chain.
 - Klunk has takedowns of his own: being taken down once ends Turn The Tables.
+- He brings robots into the fight, both to attack Clank and to shield himself.
 - Any hit on the :spoiler[Robo-Ratchet] suit, from any weapon or splash, ends A Pretty Good Likeness.
 :::
 
@@ -45,7 +46,10 @@ Two skill points ride on this fight:
 2. Every takedown prompt: watch the buttons, not Klunk, and press each as it flashes. Four clean ones in a row are needed; if a chain breaks, keep going and build a new run of four.
 3. :spoiler[Robo-Ratchet] suit: stop attacking. Put away splash weapons, then run and dodge until he switches back to another suit after a while.
 4. Repeat until he's beaten.
+5. **Progress marker:** Klunk taunts as his health drops (at about 90, 75, 60, 50, 40 and 25%), and a short cutscene plays once, when he's down to half. After that cutscene you're past the middle of the fight.
 :::
+
+Cards: [Turn The Tables](db:skill-points/sp-turn-the-tables), [A Pretty Good Likeness](db:skill-points/sp-a-pretty-good-likeness), [Cufflink Bomb](db:weapons/gadget-12-cufflink-bomb).
 
 Done when: Klunk is beaten and the credits roll. Note which of the two skill point messages appeared.
 ::::
@@ -68,9 +72,9 @@ Done when: both Klunk skill points are earned, and Ratchet Pack shows in the Che
 ### Choose Replay to start Challenge Mode
 Challenge Mode is the story again with tougher enemies. You keep every weapon, bolt, skill point, skin and cheat; Case Files and Map/Missions are cleared.
 
-1. Choose **Replay**. It overwrites your active save straight away; the backup slot from the first step keeps the finished story.
+1. Choose **Replay**. It overwrites file 1 straight away; file 2 from the first step keeps the finished story.
 2. Cheats and skins may come back unequipped: re-wear any skin you like, and keep every cheat off.
-3. As soon as you can, Start → **Options** → **Save** into your active slot, never over the backup.
+3. As soon as you can, pause → **OPTIONS** → **SAVE** into file 1, never over file 2.
 
-Done when: a Challenge Mode game is running, saved in your active slot, with the backup slot untouched.
+Done when: a Challenge Mode game is running, saved in file 1, with file 2 untouched.
 :::

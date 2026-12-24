@@ -31,6 +31,8 @@ Six waves. You already own the Bolt Extractor, so every kill pays and builds the
 2. Mix in the **Killer Bee Mine Mk. II** on clusters. Keep moving: a hit resets the multiplier to x1.
 3. Pick up ammo from the blue crates on the two ammo pads when a weapon runs low.
 
+Cards: [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
+
 Done when: the sixth wave falls and the story moves to Rionosis.
 :::
 
@@ -70,6 +72,8 @@ Done when: Azcotal Alley shows 3 of 3 alien codes (**Wall Scrawl** on the checkl
 4. Cross the first room of gondolas. **Code 2**: turn round and look at the doorway you came in through; it's just below it.
 5. In the room where you climb the walls, jumping side to side to avoid the crushing cylinders, go **down** the path between the cylinders instead of up. **Code 3** is on the wall at the end.
 6. Climb back up, jump the last gondolas and pick the lock to head down.
+
+Cards: [Tanglevine Carnation](db:weapons/gadget-13-tanglevine-carnation).
 
 Done when: the Mountainside Ascent shows 3 of 3 alien codes (**Sky Writing** on the checklist).
 :::

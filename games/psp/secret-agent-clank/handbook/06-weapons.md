@@ -57,12 +57,14 @@ Experience to reach V4 (game data):
 | Blowtorch Briefcase, Thunderstorm Umbrella | 3,000 / 5,000 / 8,000 | 16,000 |
 | Shock Rocket, Plasma Whip | 2,500 / 5,000 / 7,000 | 14,500 |
 
+Each weapon's level names, XP per level, ammo, upgrade and mods, from the game data: [Weapons](db:weapons).
+
 That's 282,000 in all. **Every weapon must reach V4 before Challenge Mode** offers its Titan or Proto upgrade ([Upgrades](hb:07-upgrades-ryno-mods#titan-and-proto-upgrades)), so the route levels all 14 in the story:
 
 - **Rotate.** Use a different weapon on each group of enemies, favouring whichever is furthest from V4. Most weapons get there in normal play.
 - **Clank's spots:** the Asyanica rooftops (steady enemies and plenty of ammo crates) and a robot spawner room in the Venantonio lab, where the Agency keeps dropping Cufflink Bomb ammo as long as you leave the conveyor belt alone.
 - **Ratchet's spot:** the Exercise Yard challenge **Pumping Iron. Molten Iron.** switches Ratchet through every weapon he owns, so they all level together.
-- **Ratchet levels only in arenas**, and replaying a challenge you've already won reportedly pays his weapons much less ([Replays and weapon XP](hb:10-prison-arenas#replays-and-weapon-xp)). Level his weapons while each challenge is new.
+- **Ratchet levels only in arenas**, and a challenge you've already won pays only a quarter of its experience ([Replays and weapon XP](hb:10-prison-arenas#replays-and-weapon-xp)). Level his weapons while each challenge is new.
 
 ## Buying order and story money
 

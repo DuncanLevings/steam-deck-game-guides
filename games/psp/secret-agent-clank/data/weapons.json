@@ -16,7 +16,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 400000,
       "upgradeXp": "8,000 per level",
-      "mods": "Seeker Mod 15,000 (vendor from Skyline Rooftops, Asyanica); Hunter Mod 10,000 (vendor from Skyline Rooftops, Asyanica)"
+      "mods": "Seeker Mod 15,000 (on vendor lists from Skyline Rooftops, Asyanica on); Hunter Mod 10,000 (on vendor lists from Skyline Rooftops, Asyanica on)",
+      "route": "[Step](step:01-boltaire-dual-lacerators)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-3-shard-gun",
@@ -33,7 +35,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 200000,
       "upgradeXp": "8,000 per level",
-      "mods": "Icy Halo Mod 10,000 (vendor from Max-Security Cellblocks (prison)); Charge-Up Mod 50,000 (Max-Security Cells arena, challenge 2)"
+      "mods": "Icy Halo Mod 10,000 (on vendor lists from Max-Security Cellblocks (prison) on); Charge-Up Mod 50,000 (Max-Security Cells arena, challenge 2)",
+      "route": "[Step](step:02-max-security-cells-karmic-beatdown)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-4-bee-mine-mk-ii",
@@ -50,7 +54,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 400000,
       "upgradeXp": "8,000 per level",
-      "mods": "Explosive Nature Mod 15,000 (vendor from The Exercise Yard (prison)); Killer Honey Mod 15,000 (vendor from Main Floor (casino))"
+      "mods": "Explosive Nature Mod 15,000 (on vendor lists from The Exercise Yard (prison) on); Killer Honey Mod 15,000 (on vendor lists from Main Floor (casino) on)",
+      "route": "[Step](step:07-azcotal-alley-walk-back)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-5-shock-rocket",
@@ -68,7 +74,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 600000,
       "upgradeXp": "8,000 per level",
-      "mods": "Static Charge Mod 25,000 (vendor from Launch Pad, Spaceship Graveyard); Taser Mod 35,000 (vendor from Breakout! (prison))"
+      "mods": "Static Charge Mod 25,000 (on vendor lists from Launch Pad, Spaceship Graveyard on); Taser Mod 35,000 (on vendor lists from Breakout! (prison) on)",
+      "route": "[Step](step:15-fort-sprocket-vendor)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-6-walloper",
@@ -85,7 +93,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 200000,
       "upgradeXp": "8,000 per level",
-      "mods": "Lightning Speed Mod 10,000 (vendor from Max-Security Cellblocks (prison)); Earthquake Mod (prize) (Max-Security Cells arena, challenge 3)"
+      "mods": "Lightning Speed Mod 10,000 (on vendor lists from Max-Security Cellblocks (prison) on); Earthquake Mod (prize) (Max-Security Cells arena, challenge 3)",
+      "route": "[Step](step:02-max-security-cells-karmic-beatdown)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-7-plasma-whip",
@@ -103,7 +113,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 400000,
       "upgradeXp": "8,000 per level",
-      "mods": "Flame Trails Mod 35,000 (vendor from Breakout! (prison)); Fire Snake Mod 25,000 (vendor from Launch Pad, Spaceship Graveyard)"
+      "mods": "Flame Trails Mod 35,000 (on vendor lists from Breakout! (prison) on); Fire Snake Mod 25,000 (on vendor lists from Launch Pad, Spaceship Graveyard on)",
+      "route": "[Step](step:12-venantonio-lab-vendor)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-8-pork-bomb-gun",
@@ -121,7 +133,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 400000,
       "upgradeXp": "8,000 per level",
-      "mods": "War Pigs Mod 25,000 (vendor from Showers (prison)); Tasty Pigs Mod 25,000 (vendor from Launch Pad, Spaceship Graveyard)"
+      "mods": "War Pigs Mod 25,000 (on vendor lists from Showers (prison) on); Tasty Pigs Mod 25,000 (on vendor lists from Launch Pad, Spaceship Graveyard on)",
+      "route": "[Step](step:09-casino-vendor)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-9-mine-launcher",
@@ -138,7 +152,9 @@
       "upgrade": "Titan (needs V4)",
       "upgradePrice": 600000,
       "upgradeXp": "8,000 per level",
-      "mods": "Ordnance Mod 20,000 (vendor from Mess Hall (prison)); Persistence Mod 15,000 (vendor from Azcotal Alley, Rionosis)"
+      "mods": "Ordnance Mod 20,000 (on vendor lists from Mess Hall (prison) on); Persistence Mod 15,000 (on vendor lists from Azcotal Alley, Rionosis on)",
+      "route": "[Step](step:04-asyanica-rooftops-mine-launcher)",
+      "maxed": "[Step](step:41-final-levels-titans)"
     },
     {
       "id": "gadget-10-ryno",
@@ -152,7 +168,9 @@
       "xpLevels": "14,300 / 14,300 / 14,300",
       "xpToV4": 42900,
       "maxAmmo": "V1–V4: 30 / 30 / 40 / 50",
-      "ammoPrice": "5,000 a unit"
+      "ammoPrice": "5,000 a unit",
+      "route": "[Step](step:39-cm-farm-4-big-buys)",
+      "maxed": "[Step](step:41-final-levels-ryno)"
     },
     {
       "id": "gadget-11-tie-a-rang",
@@ -168,7 +186,9 @@
       "ammoPrice": "10 a unit, 30 as a Proto",
       "upgrade": "Proto (needs V4)",
       "upgradePrice": 400000,
-      "upgradeXp": "10,000 per level"
+      "upgradeXp": "10,000 per level",
+      "route": "[Step](step:01-boltaire-tie-a-rang)",
+      "maxed": "[Step](step:36-cm-treehouse-proto-max)"
     },
     {
       "id": "gadget-12-cufflink-bomb",
@@ -184,7 +204,9 @@
       "ammoPrice": "50 a unit, 150 as a Proto",
       "upgrade": "Proto (needs V4)",
       "upgradePrice": 400000,
-      "upgradeXp": "10,000 per level"
+      "upgradeXp": "10,000 per level",
+      "route": "[Step](step:04-asyanica-rooftops-cufflink-bomb)",
+      "maxed": "[Step](step:36-cm-treehouse-proto-max)"
     },
     {
       "id": "gadget-13-tanglevine-carnation",
@@ -200,7 +222,9 @@
       "ammoPrice": "50 a unit, 150 as a Proto",
       "upgrade": "Proto (needs V4)",
       "upgradePrice": 400000,
-      "upgradeXp": "8,000 per level"
+      "upgradeXp": "8,000 per level",
+      "route": "[Step](step:07-azcotal-alley-tanglevine)",
+      "maxed": "[Step](step:36-cm-treehouse-proto-max)"
     },
     {
       "id": "gadget-14-holo-knuckles",
@@ -217,7 +241,9 @@
       "ammoPrice": "8 a unit, 16 as a Proto",
       "upgrade": "Proto (needs V4)",
       "upgradePrice": 200000,
-      "upgradeXp": "9,000 per level"
+      "upgradeXp": "9,000 per level",
+      "route": "[Step](step:04-asyanica-rooftops-vendor)",
+      "maxed": "[Step](step:36-cm-treehouse-proto-max)"
     },
     {
       "id": "gadget-15-blowtorch-briefcase",
@@ -234,7 +260,9 @@
       "upgrade": "Proto (needs V4)",
       "upgradePrice": 50000,
       "upgradeXp": "9,000 per level",
-      "mods": "Molten Bolt Mod 100,000 (Challenge Mode, Agency PDA)"
+      "mods": "Molten Bolt Mod 100,000 (Challenge Mode, Agency PDA)",
+      "route": "[Step](step:12-venantonio-lab-blowtorch)",
+      "maxed": "[Step](step:36-cm-treehouse-proto-max)"
     },
     {
       "id": "gadget-16-thunderstorm-umbrella",
@@ -252,7 +280,9 @@
       "upgrade": "Proto (needs V4)",
       "upgradePrice": 50000,
       "upgradeXp": "8,000 per level",
-      "mods": "Xeno's Capacitor Mod 100,000 (Challenge Mode, Agency PDA); Thundercloud Mod 200,000 (Challenge Mode, Agency PDA)"
+      "mods": "Xeno's Capacitor Mod 100,000 (Challenge Mode, Agency PDA); Thundercloud Mod 200,000 (Challenge Mode, Agency PDA)",
+      "route": "[Step](step:12-venantonio-lab-vendor)",
+      "maxed": "[Step](step:36-cm-treehouse-proto-max)"
     }
   ]
 }

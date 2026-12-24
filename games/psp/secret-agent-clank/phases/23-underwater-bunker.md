@@ -35,6 +35,8 @@ The story challenge: the three Gadgebots open Klunk's bay door from the inside. 
 7. **Last keyhole:** run ahead to press the two switches, then send the last bot back to charge and run it to the end to overcharge. It's tight; keep trying.
 :::
 
+Cards: [Knockin' on Klunk's Door](db:challenges/gb-knockin-on-klunk-s-door).
+
 Done when: the door opens and the challenge is won.
 ::::
 
@@ -46,16 +48,20 @@ Done when: the door opens and the challenge is won.
 2. Skip every enemy you can and go straight to each puzzle, using the answers from the last step.
 3. Over time? Finish or restart and go again; the overcharge run at the end is where most time is lost.
 
+Cards: [Cereal Decoder Ring](db:skill-points/sp-cereal-decoder-ring).
+
 Done when: the skill point message appears.
 :::
 
-:::step{#23-underwater-bunker-mission-possible kind=achievement priority=required est=15m at="Challenge 2" collects="gb-mission-possible" achievement="ra-bots-in-a-bubble" learn="hb:11-gadgebots#the-eight-challenges" verify="No source describes Mission: Possible. Its name and 12,000 prize come from the game data, and its in-game blurb only hints that it needs all three bots working together. Read the goal on the challenge screen. To be confirmed while playing"}
+:::step{#23-underwater-bunker-mission-possible kind=achievement priority=required est=15m at="Challenge 2" collects="gb-mission-possible" achievement="ra-bots-in-a-bubble" learn="hb:11-gadgebots#the-eight-challenges" verify="No source describes Mission: Possible. Its name and 12,000 prize come from the game data, and its in-game blurb only hints that it needs all three bots working together. The level's object list has a pillar raised by a wheel or switch that can drop when left, but the layout and objective are in level files that were not decoded. Read the goal on the challenge screen. To be confirmed while playing"}
 ### Win Mission: Possible
 The last Gadgebot challenge in the game. Prize **12,000**; with it, both Underwater Base Gadgebot challenges are done.
 
 1. Start **Mission: Possible** from the challenge list and read its goal.
-2. Use the same tools as the door: stack, charge, switches and wheels, keeping charged bots out of water.
+2. Use the same tools as the door: stack, charge, switches and wheels, keeping charged bots out of water. If a pillar rises when a bot turns a wheel or stands on a switch, leave that bot there until the others are across: the level's pillars can drop again when no one holds them.
 3. If it fails, restart it from the list.
+
+Cards: [Mission: Possible](db:challenges/gb-mission-possible).
 
 Done when: Mission: Possible is won.
 :::

@@ -22,6 +22,8 @@ The Agency vendor on the landing platform adds three of Ratchet's mods. Clank bu
 3. With War Pigs from the Showers, Tasty Pigs completes the Pork Bomb Gun's mods.
 4. Short of bolts? Buy what you can. The cleanup phase before the finale buys the rest.
 
+Cards: [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun), [Plasma Whip](db:weapons/gadget-7-plasma-whip), [Shock Rocket](db:weapons/gadget-5-shock-rocket).
+
 Done when: all three are bought, or the ones you can't afford are noted for the cleanup.
 :::
 
@@ -33,6 +35,8 @@ Done when: all three are bought, or the ones you can't afford are noted for the 
 2. The pit right of the big elevator's exit is full of them (the third bolt step).
 3. Shoot them from range: they explode when hit. They give no weapon XP, so use whatever has the most ammo.
 4. In the regrowing-mine corridor, only kill what blocks your way.
+
+Cards: [It's A Delicacy Somewhere](db:skill-points/sp-it-s-a-delicacy-somewhere).
 
 Done when: the skill point message appears. If you reach the hangar without it, a spore was missed: finish the level and use the replay step at the end of this phase.
 :::
@@ -54,6 +58,8 @@ Done when: the bolt is picked up.
 3. In the room with fans along the walls, two boxes hang from the ceiling. Cut their ropes with the **Tie-A-Rang**: one box holds the bolt.
 4. Pick the lock on the far left of the room to start the fans. Hit each fan with the **Tanglevine Carnation** to stop it, jump across, and keep out of the steam. Do the same for the second group of fans.
 5. Ride the elevator up to the continue point.
+
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang), [Tanglevine Carnation](db:weapons/gadget-13-tanglevine-carnation).
 
 Done when: the bolt is picked up and you're at the top of the elevator.
 :::
@@ -90,6 +96,8 @@ Done when: the bolt is picked up. Case Files → Clank → Spaceship Graveyard n
 3. Use stealth takedowns from behind idle enemies, and the Holo-Monocle disguise to walk past watchers. Blackout Pen any lasers rather than crossing their beams.
 4. Never fire on an enemy that another one can see.
 5. If you're seen, the skill point is lost for this run: finish the level and use the replay step at the end of this phase.
+
+Cards: [Revenant](db:skill-points/sp-revenant).
 
 Done when: the skill point message appears as the last enemy falls.
 :::

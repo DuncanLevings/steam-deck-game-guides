@@ -22,6 +22,8 @@ The first challenge pays Slim Cognito's Bolt Extractor: from here, Ratchet's pri
 3. Shard Gun on anything that catches up.
 :::
 
+Cards: [Nails For Breakfast](db:challenges/arena-mess-hall-1), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
+
 Done when: Nails For Breakfast is won and the Bolt Extractor is Ratchet's.
 ::::
 
@@ -30,11 +32,13 @@ Done when: Nails For Breakfast is won and the Bolt Extractor is Ratchet's.
 Tyhrranoids pour out of the food tubes and you survive until security returns; the win pays **9,000** bolts. **Empty The Warrens** needs **more than 89** Tyhrranoid kills in one run, so aim for 90 or more.
 
 :::plan
-1. Shoot only Tyhrranoids. Dodge the other enemies rather than fighting them.
-2. Stay near where the Tyhrranoids arrive, so none are wasted.
+1. Shoot only Tyhrranoids. Dodge the other enemies rather than fighting them (the skill point guide's one tip).
+2. General habits: stay near where the Tyhrranoids arrive, so none are wasted.
 3. Area weapons (Mine Launcher, Shard Gun) kill several at once.
 4. Short at the end? Pause → **RESTART CHALLENGE** and go again.
 :::
+
+Cards: [Tyhrranoid Recycling](db:challenges/arena-mess-hall-2), [Empty The Warrens](db:skill-points/sp-empty-the-warrens).
 
 Done when: the challenge is won and the Empty The Warrens message has appeared.
 ::::
@@ -44,9 +48,12 @@ Done when: the challenge is won and the Empty The Warrens message has appeared.
 The cafeteria fills with living slime. The win pays **10,000** bolts.
 
 :::plan
-1. Keep moving and never stand in slime on the floor.
+No guide describes this challenge beyond the game's briefing (the cafeteria fills with living slime). General arena habits:
+1. Keep moving.
 2. Mine Launcher and Shard Gun for crowds; Lacerators for anything at range.
 :::
+
+Cards: [It's Raining Phlegm! Hallelujah!](db:challenges/arena-mess-hall-3).
 
 Done when: the challenge is won.
 ::::
@@ -56,10 +63,13 @@ Done when: the challenge is won.
 Ratchet is poisoned at the start and loses health slowly, so the challenge must be finished before the poison wins. The win pays **11,000** bolts.
 
 :::plan
+No guide describes this fight beyond the game's briefing (poison that kills slowly, so finish before it does). General arena habits:
 1. Kill fast: your strongest weapons only, no slow picking-off.
 2. Take every health pickup you see.
 3. Lost? Pick it again from the list.
 :::
+
+Cards: [Meatloaf Tuesdays](db:challenges/arena-mess-hall-4).
 
 Done when: the challenge is won.
 ::::
@@ -75,6 +85,8 @@ If you jump, the skill point is gone for that run: pause → **RESTART CHALLENGE
 2. Strafe (**D-pad**) round the enemies while firing, and keep your distance with the Mine Launcher.
 3. The Walloper's strike carries Ratchet forward without a jump: use it to break out of a crowd.
 :::
+
+Cards: [Mega Challenge: Cafeteria](db:challenges/arena-mess-hall-5), [Antaeus](db:skill-points/sp-antaeus).
 
 Done when: the Mega Challenge is won without a jump, the titanium bolt is yours and the Antaeus message has appeared. Then continue the story.
 ::::

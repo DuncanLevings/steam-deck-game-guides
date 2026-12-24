@@ -74,18 +74,18 @@ The game turns the camera left and right with the PSP's **L** and **R** buttons.
 Done when: the right stick turns the camera the way you push it, L4 opens PPSSPP's pause screen, and the game ignores R4.
 ::::
 
-:::step{#00-setup-steam-shortcut kind=prep priority=required est=4m verify="The launch options were not tried on a Deck. If the game doesn't start straight away, the Flatpak version's access to the image folder or the quoted path may need adjusting. To be confirmed while playing"}
+:::step{#00-setup-steam-shortcut kind=prep priority=required est=4m verify="The Flatpak's permissions and PPSSPP's command-line flags were read from their sources, but the exact launch-option string was not tried on a Deck. To be confirmed while playing"}
 ### Add the game to Steam for Gaming Mode
 1. In Desktop Mode, Steam → **Games** → **Add a Non-Steam Game to My Library** → tick **PPSSPP** → **Add Selected Programs**. If you already have a Size Matters entry, add PPSSPP again so each game has its own entry.
 2. Right-click the new entry → **Properties**. Rename it **Secret Agent Clank**.
-3. At the end of **Launch Options**, after what's already there, add a space and then the full path of your image in quotes, e.g. `"/home/deck/Games/PSP/SecretAgentClank/<your image file>"`.
+3. At the end of **Launch Options**, after what's already there (it ends with `org.ppsspp.PPSSPP`), add a space, `--fullscreen`, another space, and the full path of your image in quotes, e.g. `--fullscreen "/home/deck/Games/PSP/SecretAgentClank/<your image file>"`. An image on the SD card (a path under `/run/media/`) works too: the Flatpak can already read it.
 4. Make sure the controller layout from [the controls step](step:00-setup-controls) is the one on this entry.
-5. Switch to Gaming Mode and start the entry. If PPSSPP opens in a window or at its game browser instead, set **Settings** → **Graphics** → **Fullscreen** on and start the game from the browser this once.
+5. Switch to Gaming Mode and start the entry. If PPSSPP opens at its game browser instead, check the path's spelling and quotes. If the image is on the SD card and PPSSPP can't see it, open **Flatseal** (from Discover), pick **PPSSPP**, and add `/run/media` under **Other files**.
 
 Done when: from Gaming Mode, the entry starts the game full screen.
 :::
 
-:::step{#00-setup-saves kind=prep priority=required est=3m learn="hb:02-basics#saving-retrying-and-restarting,hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save" verify="The game's text shows it saves automatically at certain points and that a save error turns auto-save off until you save by hand, but no source says when it auto-saves or how many save files the save screen offers. To be confirmed while playing"}
+:::step{#00-setup-saves kind=prep priority=required est=3m learn="hb:02-basics#saving-retrying-and-restarting,hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save" verify="The game's text shows it saves automatically at certain points, but neither the guides nor the game's code (the routine that asks for an auto-save was not found) say when: at the end of a mission, at checkpoints or after cutscenes. To be confirmed while playing"}
 ### Learn how the game saves and plan two files
 The game saves on the PSP's memory stick, which PPSSPP keeps as a folder. Only the game's own saves are used in this guide.
 
@@ -97,27 +97,28 @@ The game saves on the PSP's memory stick, which PPSSPP keeps as a folder. Only t
    - **File 1, active:** your game from the new game on. Challenge Mode later continues in this file.
    - **File 2, finished-story backup:** made by hand just before the final boss. Starting Challenge Mode **writes over the active file at once**, with no choice of slot, so the finale phase has you save this copy first.
 6. **Backups:** every few sessions, in Desktop Mode, copy PPSSPP's `PSP/SAVEDATA` folder to a USB stick (**Settings** → **System** → **Show Memory Stick Folder** opens it). Restore a copy only if a save is damaged, never to undo something that happened in play.
-7. Open the pause menu once now and find **OPTIONS** → **SAVE**, **LOAD** and **QUIT**. Note how many files the save screen offers: you need at least two.
+7. Open the pause menu once now and find **OPTIONS** → **SAVE**, **LOAD** and **QUIT**. The save screen offers **five files**; the guide uses two.
 
-Done when: you've found SAVE, LOAD and QUIT and the save screen has room for two files.
+Done when: you've found SAVE, LOAD and QUIT.
 :::
 
-::::step{#00-setup-lockdown kind=prep priority=required est=4m verify="PPSSPP's documentation names the System settings used here, but not every hotkey entry name in Control Mapping; check the list on the Deck and clear any save-state, rewind or speed entry with a slightly different name. To be confirmed while playing"}
+::::step{#00-setup-lockdown kind=prep priority=required est=5m}
 ### Remove PPSSPP's save-state, rewind and speed shortcuts
 PPSSPP can save and load states, undo them, rewind, and run the game faster. Any of them could undo a failed skill point or bend a timed challenge, so they stay locked out. These settings are PPSSPP-wide: if you did this for Size Matters, check each item is still set.
 
-1. **Settings** → **Controls** → **Control Mapping**: clear every key and button on **Save State**, **Load State**, **Next Slot** and **Previous Slot**, **Rewind**, **Fast-forward**, and any alternative-speed or speed-toggle entry. Keep only **Pause** (Escape).
-2. **Settings** → **System**:
-   - **Rewind Snapshot Interval**: off (0).
+1. **Settings** → **Controls** → **Control Mapping**, group **Emulator controls**: clear every binding on **Save state**, **Load state**, **Previous Slot**, **Next slot**, **Rewind**, **Fast-forward**, **Speed toggle**, **Alt speed 1**, **Alt speed 2**, **Analog speed**, **Frame advance** and **Reset**. PPSSPP's controller defaults put **Analog speed** on the right trigger, so check that one even if you never set it.
+2. Same group, **Pause**: keep only the keyboard **Escape** key (L4 sends it). Remove **Pause** from the left trigger and from the **Select** button, where PPSSPP's defaults put it: this game uses Select for the Therm-Optic Shades, and a Pause there would open PPSSPP's menu instead. Clear **Pause (no menu)** too.
+3. **Settings** → **General**: **Rewind Snapshot Interval**: **Off** (0).
+4. **Settings** → **System**, **Save states** section:
    - **Auto load savestate**: **Off**.
    - **Savestate slot backups**: off (it adds Undo Save and Undo Load).
-3. Check that no controller button is bound to any PPSSPP hotkey.
-4. **Rules of play** for what PPSSPP won't let you remove:
+5. Press every Deck button once in the game and check that none opens a PPSSPP screen except L4.
+6. **Rules of play** for what PPSSPP won't let you remove:
    - PPSSPP's pause screen shows save-state slots with **Save State** and **Load State** buttons. Never press them.
    - Never use the **Cheats** entry on PPSSPP's pause screen. (The game's own **CHEATS** menu on its title screen is different; the guide uses it later.)
    - Never change the PSP clock or language in PPSSPP's System settings.
 
-Done when: the save-state, rewind and speed entries have no bindings, rewind and auto load are off, and L4 still opens the pause screen.
+Done when: every entry in step 1 has no binding, Pause is only on Escape, rewind and auto load are off, and only L4 opens PPSSPP's pause screen.
 ::::
 
 :::step{#00-setup-reset-and-exit kind=prep priority=required est=3m learn="hb:02-basics#saving-retrying-and-restarting"}
@@ -147,12 +148,12 @@ Done when: you've reset once through L4, loaded your file from the title screen,
 Done when: you've brought the guide up with R4 in the game and gone back, and the game carried on where it was.
 :::
 
-:::step{#00-setup-latency kind=prep priority=required est=3m learn="hb:05-rhythm#input-lag-on-the-deck,hb:05-rhythm#timing-on-the-cursor" verify="No report of input lag in this game on PPSSPP was found, and the two latency settings' exact names in the Deck's PPSSPP version were not checked. Whether the takedown prompts and the Gem Wing presses land on time at default settings is unknown. To be confirmed while playing"}
+:::step{#00-setup-latency kind=prep priority=required est=3m learn="hb:05-rhythm#input-lag-on-the-deck,hb:05-rhythm#timing-on-the-cursor" verify="No report of input lag in this game on PPSSPP was found. The setting names match PPSSPP 2.0.2's source (Buffer graphics commands: No buffer / Up to 1 / Up to 2, default Up to 2, needs a restart; Low latency display, shown only where the driver offers it). Whether takedown prompts and Gem Wing presses land on time at the defaults is unchecked. To be confirmed while playing"}
 ### Know the two latency settings for the rhythm sections
 Three rhythm sections (the museum's Gem Wing, the Glaciara tango, the casino poker game) and every stealth takedown ask for buttons on time, and four skill points need no missed press. If presses seem to land late, PPSSPP has two settings that cut input lag. Leave them alone unless you need them.
 
 1. Find them now: **Game settings** (the per-game config from [the picture step](step:00-setup-picture)) → **Graphics**:
-   - **Buffer graphics commands**: a lower value means less lag, at some cost in speed.
+   - **Buffer graphics commands** (**Latency** section): **No buffer** or **Up to 1** means less lag than the default **Up to 2**, at some cost in speed. PPSSPP has to restart after a change.
    - **Low latency display** (Vulkan): less lag without tearing; turn it off again if motion turns jerky.
 2. Test at the first stealth takedown in the museum and in the Gem Wing: time each press off the moving cursor on the right of the screen, not the music.
 3. If presses you're sure were on time still count as late, lower **Buffer graphics commands** one step and switch **Low latency display** on, then try again.

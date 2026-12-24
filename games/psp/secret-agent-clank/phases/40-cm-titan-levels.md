@@ -2,33 +2,37 @@
 id: 40-cm-titan-levels
 title: "Challenge Mode · Levelling the Titans"
 spoilerTitle: "Challenge Mode"
-summary: "Level the eight Titans and the RYNO in arena challenges not yet won in this run, which reportedly pay full weapon XP."
+summary: "Test that Restart Challenge keeps experience, then win fourteen arena challenges not yet won in this run, which pay their full experience and prizes to the new Titans."
 est: 90m
 ---
 
-Challenges already won in this run reportedly give Ratchet only a fifth of the weapon XP, so level in the ones you left unwon on the way through.
+Ratchet's weapons and his health level only from arena kills, and each challenge hands out a fixed pot of experience: 3,500 to 5,000 in Challenge Mode, a quarter once it's won in this run. Challenge Mode cleared the story's wins, and the run so far won only each arena's first challenge, so twenty challenges still pay in full. This phase and the next spend them, then keep one unwon for restarts.
 
-::area[Prison arenas]{ends="every Titan reaches Titan V.3"}
+::area[Prison arenas]{ends="fourteen more challenges are won"}
 
 :::step{#40-cm-titan-levels-setup kind=prep priority=required est=5m at="Before the first challenge" learn="hb:10-prison-arenas#replays-and-weapon-xp,hb:06-weapons#how-weapons-level-up,hb:07-upgrades-ryno-mods#the-ryno"}
 ### Plan the Titan levelling
-Each Titan needs **24,000 XP** (8,000 per level) to go from Titan V1 to **Titan V.4**; the RYNO needs **42,900** (14,300 per level) to become the **RYNOCERATOR**. XP goes to the weapon that makes the kill.
+Each Titan needs **24,000 XP** (8,000 per level) to go from Titan V1 to **Titan V.4**, and gets exactly the experience of the enemies it kills. The RYNO needs 14,300 per level, but in Challenge Mode it earns 16 times the kill's experience at RYNO V1, 9 times at V.2 and 4 times at V.3, so it levels in a few runs. Ratchet's own health climbs from the same kills: he needs hero level 70 (333,600 XP) for **90** health.
 
-1. Pause → **Case Files** → **Ratchet** and list, per arena, the challenges you **haven't won in this run**. You won only the first challenge of each arena on the way here, so the rest should all be open, apart from any you replayed in the farm.
-2. Choose **Tyhrranoid Recycling** in the Mess Hall as your levelling room and **never win it**: it throws the most Tyhrranoids at you.
-3. Put the Titans and the RYNO on quick select: pause → **Inventory**, then press **○** to arrange the ring.
-4. The RYNO starts every challenge with a full load and can't be restocked, so use it on the biggest groups early in each run.
+1. Pause → **Case Files** → **Ratchet** and check which challenges you've won in this run: it should be only the first of each arena.
+2. **Never win the Prison Breakout's Mega Challenge, Battle Royale,** in this run: it's the challenge you'll restart over and over once the others are won.
+3. Put the eight Titans and the RYNO on quick select: pause → **Inventory**, then press **○** to arrange the ring.
+4. Use the RYNO on the biggest groups early in each run: it starts every challenge full and can't be restocked.
 
-Done when: your list of unwon challenges is written and the Titans and RYNO are on quick select.
+Cards: [RYNO](db:weapons/gadget-10-ryno).
+
+Done when: you know which challenges are unwon and the Titans and RYNO are on quick select.
 :::
 
-:::step{#40-cm-titan-levels-grind kind=grind priority=required est=85m at="Unwon challenges, then Tyhrranoid Recycling" grants="Titan and RYNO XP toward Titan V.4 and the RYNOCERATOR, plus Ratchet hero XP toward 90 health" learn="hb:10-prison-arenas#replays-and-weapon-xp,hb:10-prison-arenas#how-arenas-work" verify="One RetroAchievements player reports that replaying an arena challenge already won gives Ratchet only 20% of the weapon XP, and that restarting an unwon challenge before it ends keeps the full rate. Whether that's true, whether Challenge Mode resets the story's wins (so the challenges count as unwon here), and whether XP earned before a Restart Challenge is kept were not checked in the game's code. If every challenge pays the cut rate, the same loop still works, only slower. To be confirmed while playing"}
-### Level the Titans in unwon challenges
-1. Play your unwon challenges one by one, **except Tyhrranoid Recycling**, and win each. Rotate kills over the Titans furthest behind and the RYNO; the inventory shows each one's XP.
-2. Breakout challenges are poor for this (escapers distract you); do them last.
-3. When those run out, start **Tyhrranoid Recycling**. Fight it for full XP, and before it can end, pause → **RESTART CHALLENGE**. Repeat as long as you need.
-4. **Whenever a Titan reaches Titan V.4, or the RYNO becomes the RYNOCERATOR, pause → Options → Save** straight after the challenge (Quit Challenge if you're in Tyhrranoid Recycling). Its checklist item needs the save.
-5. Keep the multiplier up too: the bolts pay for Titan ammo.
+:::step{#40-cm-titan-levels-grind kind=grind priority=required est=85m at="Cells, Mess Hall, Yard, then the Showers" grants="Titan and RYNO experience, Ratchet hero experience toward 90 health, and about 127,000 bolts of prizes" learn="hb:10-prison-arenas#replays-and-weapon-xp,hb:10-prison-arenas#how-arenas-work" verify="The game's code works out a challenge's experience when it starts (a quarter if already won) and adds it at each kill straight to the weapon and hero totals, with no rollback found, but the Restart Challenge path itself was not traced. Whether experience earned before a restart is kept is unchecked; step 1 tests it. To be confirmed while playing"}
+### Test a restart, then win fourteen challenges
+1. **Restart test.** Start **No Shelter** (Cells). Note one Titan's experience in the inventory, kill a few enemies with it, then pause → **RESTART CHALLENGE** and look again. If the experience stayed, restarting works and the next phases rely on it. If it dropped back, write that down: the next phases tell you what to do instead.
+2. Win, in order: **Max-Security Cells** challenges 2 to 5 (No Shelter, Past Due, Speak Softly And…, then the Mega Challenge), **Mess Hall** 2 to 5 (Tyhrranoid Recycling, It's Raining Phlegm!, Meatloaf Tuesdays, Mega), **Exercise Yard** 2 to 5 (Steel Is Steel, Pumping Iron. Molten Iron., Great Balls Of Fire!, Mega), then **Showers** 2 and 3 (Cover Your Shame!, Didn't need to see that!).
+3. Rotate kills over the Titans furthest behind, and give the RYNO the first big group of each run until it reads **RYNOCERATOR**. Speak Softly And… is Walloper only, so it feeds the **Marauder**; Pumping Iron. Molten Iron. cycles every weapon, so it spreads the experience.
+4. Every first win also pays its prize as bolts (the mods and titanium bolts you already own turn into their bolt value): about 127,000 in this phase, for Titan ammo.
+5. **Whenever a Titan reaches Titan V.4, or the RYNO becomes the RYNOCERATOR, pause → Options → Save** straight after that challenge. Its checklist item needs the save.
 
-Done when: every Titan reads at least **Titan … V.3** and the RYNO at least **RYNO V.3**; the next phase finishes the rest.
+Cards: [RYNO](db:weapons/gadget-10-ryno), [Walloper](db:weapons/gadget-6-walloper).
+
+Done when: the fourteen challenges above are won in this run and you know whether a restart keeps experience.
 :::

@@ -12,3 +12,6 @@ Stage 4, 2026-12-24, from the pack's source library only.
 
 ## Gaps
 - Codes rest on S004 only.
+
+## Stage 5 review
+- The alien code spots in this phase rest on S004 alone; no second source places them. The game data confirms only the count per level (3). Kept as written; a code that isn't where S004 puts it is searched for with the Shades as in handbook 18.

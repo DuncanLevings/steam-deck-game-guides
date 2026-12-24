@@ -42,5 +42,7 @@ Qwark's opera is a long run of scenes, ending with a boss. Three skill points ri
 9. Any hit in scene 3 or later costs Sold Out as well as Magnum Opus: replay from Case Files.
 :::
 
+Cards: [Magnum Opus](db:skill-points/sp-magnum-opus), [Sold Out](db:skill-points/sp-sold-out), [Twinkle Toes](db:skill-points/sp-twinkle-toes).
+
 Done when: the opera is over, the co-ordinates to the Bolt Foundry are yours, and the **Magnum Opus**, **Sold Out** and **Twinkle Toes** skill point messages have all appeared.
 ::::

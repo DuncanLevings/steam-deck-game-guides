@@ -39,9 +39,9 @@ Starting Challenge Mode writes over your active save and clears Case Files ([Cha
 - **Every weapon at V4**, so each Titan and Proto upgrade is offered the moment Challenge Mode starts.
 - **Everything the story vendors sell**: 5 weapons, 5 items, 14 mods.
 - **Each wrench mod equipped** at least once.
-- **The 11 skins listed in the story** bought (19 titanium bolts), **4 titanium bolts kept** for the two skins listed after the credits, and the **Zoni** code entered.
+- **The 11 skins listed in the story** bought (19 titanium bolts), **4 titanium bolts kept** for the two skins listed only in Challenge Mode, and the **Zoni** code entered.
 - **The three keycards** picked up on their story missions (they're collected again in Challenge Mode anyway).
-- **The slot-2 backup save** made just before the final sequence.
+- **The file-2 backup save** made just before the final sequence.
 
 ## Challenge Mode only
 
@@ -50,7 +50,7 @@ These can't be had in the story:
 - **Therm-Optic Shades** (Boltaire) and the **27 alien codes**, then the secret area they open and the **Chalice** inside it ([Alien codes](hb:18-alien-codes-treehouse)).
 - **The bolt multiplier** at x12, and **holding 5,000,000 bolts**.
 - **Hot Foot 2.1 Beta**, **Clank's three weapon mods**, the **RYNO**, all **six Protos** and **eight Titans**, each levelled to its maximum and saved.
-- **The two late skins** (Robo-Ratchet and :spoiler[Klunk]).
+- **The two late skins** (:spoiler[Robo-Ratchet] and :spoiler[Klunk]).
 - **Health 85 and 90.**
 
 Order inside Challenge Mode: shades first, codes level by level as the replay reaches them, Clank's gear as money comes in, then the farm to 5,000,000, then the RYNO and Titans. The concept art in the secret area waits until all 65 skill points are confirmed ([warning](hb:18-alien-codes-treehouse#the-concept-art-warning)).

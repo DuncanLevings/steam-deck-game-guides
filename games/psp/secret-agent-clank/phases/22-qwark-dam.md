@@ -53,5 +53,7 @@ If a leak springs, finish the chapter anyway and replay it: Start → **Case Fil
 19. **Round 20:** middle and right. Two gunners middle; three gunners and three plasma gunners right.
 :::
 
+Cards: [Perfect Mirror](db:skill-points/sp-perfect-mirror), [He Cleans Pools, Too!](db:skill-points/sp-he-cleans-pools-too).
+
 Done when: round 20 is over with both skill point messages shown, and the chapter's ending has played.
 ::::

@@ -6,7 +6,7 @@ summary: "Take the Galactic Bolt Reserve's three alien codes, pick up the blue k
 est: 55m
 ---
 
-Three codes in Clank's Fort Sprocket level, then the second keycard. Winning the Showers challenge reopens the arena that the first farm session measures.
+Three codes in Clank's Fort Sprocket level, then the second keycard. This visit to the Mine Shafts reopens the level that the first farm session times.
 
 ::area[Galactic Bolt Reserve]{ends="Clank's Fort Sprocket level ends"}
 
@@ -18,6 +18,8 @@ The level plays as in the story: bomb the mineral rocks, cut the cords, stop the
 2. **Code 2**: in the room with the big lift, stand in front of the lift and look straight up the shaft. The code is on the wall near the top.
 3. **Code 3**: in the large round room, work your way round its outer edge. After you jump the last set of crates, turn round and look up: the code is on the back of a monitor.
 4. Buy any missing Protos at the vendor on the landing pad, or from the Agency PDA.
+
+Cards: [Tanglevine Carnation](db:weapons/gadget-13-tanglevine-carnation).
 
 Done when: the Galactic Bolt Reserve shows 3 of 3 alien codes (**Blank Cheque** on the checklist) and the level is complete.
 :::
@@ -54,6 +56,8 @@ Done when: the blue keycard message has shown on this run and Vaultbreakers is c
 3. When he splits, back off and lay mines and bee mines behind you so the small ones run into them.
 4. If Ratchet goes down, the challenge restarts.
 :::
+
+Cards: [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Shock Rocket](db:weapons/gadget-5-shock-rocket), [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
 
 Done when: the sixth round ends and the challenge is won.
 ::::

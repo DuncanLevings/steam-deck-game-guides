@@ -10,9 +10,9 @@ Learn the vault on the story run (blue keycard on the way), then replay it again
 
 ::area[Inside the A-Eye: story run]{ends="Clank is free"}
 
-:::step{#16-vaultbreakers-keycard kind=collect priority=required est=12m at="First stage to the end of the second" learn="hb:18-alien-codes-treehouse#the-dallas-chalice,hb:11-gadgebots#commands,hb:11-gadgebots#puzzle-types"}
+:::step{#16-vaultbreakers-keycard kind=collect priority=required est=12m at="First stage to the end of the second" learn="hb:11-gadgebots#commands,hb:11-gadgebots#puzzle-types"}
 ### Ride the sled backwards for the blue keycard
-**Payback's a Punch** is the Gadgebots' **Vaultbreakers** challenge. The **blue keycard** is one of three that open the Dallas Chalice wall in a secret area after the credits. It never shows in your inventory, so the message is your only proof.
+**Payback's a Punch** is the Gadgebots' **Vaultbreakers** challenge. The **blue keycard** is one of three keycards for a reward much later (:spoiler[they open the Dallas Chalice wall in the HIG Treehouse]). It never shows in your inventory, so the message is your only proof.
 
 1. Play through the first stage (switches, the wheel, swings, charging and overcharging locks).
 2. At the end of the second stage, after you power a pair of transformers, a sled sits at the upper-right edge of the map.
@@ -38,6 +38,8 @@ Play the rest of the mission at your own pace and learn it: the next step replay
 7. Near the end, cross the spinning bridge and platforms as they turn, kill the last enemies, use the face on the door and overcharge the final switches.
 :::
 
+Cards: [Vaultbreakers](db:challenges/gb-vaultbreakers).
+
 Done when: the mission is complete and Clank is free.
 ::::
 
@@ -57,21 +59,25 @@ Done when: the mission is complete and Clank is free.
 5. If you're clearly behind, restart the challenge rather than finishing slowly.
 :::
 
+Cards: [Vault Vault](db:skill-points/sp-vault-vault).
+
 Done when: the **Vault Vault** skill point message has appeared.
 ::::
 
-::::step{#16-vaultbreakers-helmets kind=achievement priority=required est=12m at="Second replay" collects="sp-el-d-a-de-los-muertos" achievement="ra-el-dia-de-los-muertos" learn="hb:11-gadgebots#commands" verify="No source explains how a Gadgebot puts on a Static Midge helmet; the skill point guide only says the helmets fall off when a bot attacks or uses a handle, and stay where they fall. Checked: both skill point guides, the walkthrough, the weapon guide's Gadgebot section, the game's own text. To be confirmed while playing"}
+::::step{#16-vaultbreakers-helmets kind=achievement priority=required est=12m at="Second replay" collects="sp-el-d-a-de-los-muertos" achievement="ra-el-dia-de-los-muertos" learn="hb:11-gadgebots#commands" verify="The method (destroy a Static Midge and pick up its head) comes from one French guide and fits a skill point guide's note that helmets stay where they fall; neither says which input picks the head up. To be confirmed while playing"}
 ### Replay Vaultbreakers with helmets on all three bots
 **El Día de los Muertos** needs all three Gadgebots wearing a **Static Midge helmet** at the same moment.
 
 1. Start **Vaultbreakers** again from the challenge list.
 
 :::plan
-1. Find the Static Midge helmets in this challenge and get one onto each bot. How a bot puts one on is the unconfirmed part: try biting a helmet, or standing over it.
+1. Destroy a **Static Midge** (the small static robots) and its head drops as a helmet. Move a bot onto the head to pick it up and wear it; if walking over it does nothing, stop on it and press bite. Repeat until each bot wears one.
 2. A helmet falls off whenever its bot bites (attacks) or grabs a handle. It doesn't vanish: it stays where it fell, so you can put it back on.
 3. Once two bots wear helmets, lead with the bot that has none: let it do the biting and handle work, and keep the helmeted pair still.
 4. The skill point appears the moment the third helmet goes on; after that, finish or quit the challenge as you like.
 :::
+
+Cards: [El Día de los Muertos](db:skill-points/sp-el-d-a-de-los-muertos).
 
 Done when: the **El Día de los Muertos** skill point message has appeared.
 ::::
@@ -88,17 +94,21 @@ Done when: the **El Día de los Muertos** skill point message has appeared.
 3. Stack the bots to reach the high point, take charge and overcharge the lock.
 :::
 
+Cards: [Dark Helmet](db:challenges/gb-dark-helmet).
+
 Done when: Dark Helmet is won.
 ::::
 
-:::step{#16-vaultbreakers-go-long kind=achievement priority=required est=10m at="Third Gadgebot challenge" collects="gb-go-long" achievement="ra-tiny-heist" learn="hb:11-gadgebots#the-eight-challenges,hb:11-gadgebots#puzzle-types" verify="No guide describes Go Long. The game's own text says only that a pillar must be lifted and a power station found to charge it; the layout, any time limit and the exact objective are unknown. Checked: the walkthrough, both skill point guides, the weapon guide's Gadgebot section, the wiki game page and the RetroAchievements comments. To be confirmed while playing"}
+:::step{#16-vaultbreakers-go-long kind=achievement priority=required est=10m at="Third Gadgebot challenge" collects="gb-go-long" achievement="ra-tiny-heist" learn="hb:11-gadgebots#the-eight-challenges,hb:11-gadgebots#puzzle-types" verify="No guide describes Go Long. The game's text says a pillar must be lifted after the bots find the power station that charges it, and the level's object list holds levers and a generator that unlocks something for a limited time, but the layout, any time limit and the exact objective are in level files that were not decoded. Checked: the walkthrough, both skill point guides, the weapon guide's Gadgebot section, the wiki game page, the RetroAchievements comments, a French fan guide and the game's code. To be confirmed while playing"}
 ### Win Go Long
 The game's briefing for **Go Long**: a pillar must be raised to get through, and the bots first have to find the power station that charges it. Prize **9,000** bolts.
 
 1. Pick **Go Long** from the Gadgebot challenge list.
-2. Look for the power station. Elsewhere, Gadgebots take charge from a charger and overcharge locks and switches with it, so expect the same here; keep a charged bot out of water.
+2. Look for the power station. Elsewhere, Gadgebots take charge from a charger and overcharge locks and switches with it, so expect the same here; keep a charged bot out of water. The level also has levers for the bots to pull, and the game's code shows its generator unlocks things only for a limited time once charged: have the other two bots in place before you charge it.
 3. Once the pillar is up, get all three bots past it to the goal.
 4. Note anything unexpected (a timer, a different goal) in your own notes; it isn't documented anywhere.
+
+Cards: [Go Long](db:challenges/gb-go-long).
 
 Done when: Go Long is won. All three Fort Sprocket Gadgebot challenges are now won.
 :::

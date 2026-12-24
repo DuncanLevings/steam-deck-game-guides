@@ -33,6 +33,8 @@ Ratchet earns hero experience (his health, [Health](hb:08-health)) and weapon ex
 | Showers (4th) | No good deed goes unpunished.; Cover Your Shame!; Didn't need to see that!; It's a Dry Heat; Mega Challenge |
 | Prison Breakout! (5th) | Catch-as-Catch-Can; Amoeboid on a Pole; Iron Man; Triple Threat; Mega Challenge |
 
+Each challenge's prize and what opens it: [Challenges](db:challenges).
+
 What stands out:
 
 - **Max-Security Cells:** Lizard Thugs throw fire canisters; Speak Softly And… is Walloper only.
@@ -87,6 +89,9 @@ Three checklist entries need a wrench mod **won and equipped** (Shock Crystal, W
 ## Replays and weapon XP
 
 - **Any challenge can be replayed** for practice, bolts or experience.
-- **Replaying a challenge you've already won reportedly pays Ratchet's weapons only 20% of the usual experience** (one player's report; it doesn't affect Clank). The guide plans around it rather than testing it: Ratchet's weapons level in challenges not yet won in the current playthrough. To be confirmed while playing.
-- **The workaround** that player used is legitimate and needs no glitch: play a challenge you haven't won, fight as long as you like for full experience, and restart it from the pause menu before it ends.
-- In Challenge Mode the route levels the Titans in challenges not yet won in that run, so each one pays full experience ([Upgrades](hb:07-upgrades-ryno-mods#titan-and-proto-upgrades)).
+- **Each challenge's enemies share a fixed pot of experience and a small pot of bolts** (1,000), split between them by type and set when the challenge starts. The experience pot is bigger in later arenas: in Challenge Mode 3,500 (Cells), 3,800 (Mess Hall), 4,000 (Exercise Yard), 4,400 (Showers) and 5,000 (Prison Breakout).
+- **A challenge you've already won pays only a quarter** of both pots. Its prize falls to a quarter on the second win and a sixteenth after that. Neither the arena bolts nor the prizes are touched by the bolt multiplier.
+- **Challenge Mode clears every arena win** (and every Gadgebot and vehicle win), so all 25 challenges pay in full again there, prize included, until you win them a second time.
+- **The restart loop** is legitimate and needs no glitch: play a challenge you haven't won, fight for full experience, and restart it from the pause menu before it ends, so it is never marked won. Whether experience earned before a restart is kept looks likely from the code (it is added at each kill) but is untested; the guide tests it first. To be confirmed while playing. Keep a **Mega Challenge** for this: nothing depends on it, while leaving an earlier challenge unwon would keep its arena's Mega locked.
+- **How weapons share it.** The weapon that makes a kill gets that kill's experience. In Challenge Mode a weapon behind the game's pace gets more: the **RYNO** earns 16 times the kill's experience at RYNO V1, 9 times at V.2 and 4 times at V.3, but a **Titan earns exactly the kill's experience**. Eight Titans need 24,000 each, so the Titans and Ratchet's own health (90 needs 333,600 in all) take about five and a half hours of arena play after the big buys.
+- In Challenge Mode the route wins the 19 challenges not yet won in that run, each paying full experience and its prize, then restarts the Prison Breakout's Mega Challenge ([Upgrades](hb:07-upgrades-ryno-mods#titan-and-proto-upgrades)).

@@ -10,12 +10,12 @@ The yellow keycard is invisible until collected: jump toward the pink mound befo
 
 ::area[Saint Qwark]{ends="the Kudzu Monster falls"}
 
-::::step{#19-saint-qwark-quasar-saint-qwark kind=boss priority=required est=25m at="The whole chapter" collects="sp-punchy,sp-sour-victory" achievement="ra-punchy,ra-sour-victory,ra-spacenuns-and-orphans" learn="hb:13-qwark#how-qwark-plays,hb:13-qwark#qwark-skill-points,hb:18-alien-codes-treehouse#the-dallas-chalice"}
+::::step{#19-saint-qwark-quasar-saint-qwark kind=boss priority=required est=25m at="The whole chapter" collects="sp-punchy,sp-sour-victory" achievement="ra-punchy,ra-sour-victory,ra-spacenuns-and-orphans" learn="hb:13-qwark#how-qwark-plays,hb:13-qwark#qwark-skill-points"}
 ### Free the space nuns and beat the :spoiler[Kudzu Monster]
 Two skill points last the whole chapter, and the yellow keycard sits on the way:
 - **Punchy**: every pirate killed by punches (**Square**) only. Never fire the blaster at a pirate, not even in the boss fight.
 - **Sour Victory**: the boss is hurt only by its lemons. Never punch or shoot the boss itself.
-- **Yellow keycard**: one of the three cards for the Dallas Chalice in Challenge Mode. It never shows in the inventory, and you take it again on the Challenge Mode run.
+- **Yellow keycard**: one of three keycards for a reward much later (:spoiler[the Dallas Chalice, in Challenge Mode]). It never shows in the inventory, and you take it again on the Challenge Mode run.
 
 If either skill point breaks, finish the chapter and replay it: Start → **Case Files** → **Qwark** → **Saint Qwark**.
 
@@ -39,6 +39,8 @@ If either skill point breaks, finish the chapter and replay it: Start → **Case
 3. When a lemon rolls up, jump on top of it: it squirts juice into the boss's eye. Repeat until it falls.
 4. If a skill point broke, finish the fight anyway and replay the chapter from Case Files.
 :::
+
+Cards: [Punchy](db:skill-points/sp-punchy), [Sour Victory](db:skill-points/sp-sour-victory).
 
 Done when: the boss is beaten with both skill point messages shown, and the keycard message has appeared.
 ::::
@@ -70,6 +72,8 @@ Clank flies through the Quasar Fields as Giant Clank, shooting everything in his
 4. Yellow bursts: learn their rhythm and be elsewhere when they come. Shoot the pink missiles down or slide away from them.
 5. Final pair: focus fire on one until it dies, then the other.
 :::
+
+Cards: [Min Maxing](db:skill-points/sp-min-maxing), [I Kill the Rock](db:skill-points/sp-i-kill-the-rock).
 
 Done when: both skill point messages have appeared and Giant Clank has found the ship.
 ::::

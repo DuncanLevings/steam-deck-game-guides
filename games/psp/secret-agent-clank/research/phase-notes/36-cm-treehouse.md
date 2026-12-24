@@ -12,3 +12,4 @@ Stage 4, 2026-12-24, from the pack's source library only.
 
 ## Gaps
 - Where the concept art prompts sit isn't sourced; the step says to avoid any such prompt until the check.
+- Confirm pass (D01 code, `confirm-code.md` §5): no skill point var writes in the Treehouse module (L31); the skill list reads only the earned bits plus an unwritten debug byte. The RA report is probably RA-side. Order kept as a precaution; wording changed from "bug" to precaution; resolved in to-confirm.md.

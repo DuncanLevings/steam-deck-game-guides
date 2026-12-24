@@ -20,6 +20,8 @@ Pumping Iron. Molten Iron. cycles every one of Ratchet's weapons, so it is the p
 4. The count is slow. Keep running until the **Indian Burn** message appears; only then finish the rounds with your weapons.
 5. If you win before the skill point appears, play this challenge again from the Yard's challenge list and just run.
 
+Cards: [Last One Picked For Dodgeball](db:challenges/arena-exercise-yard-1), [Indian Burn](db:skill-points/sp-indian-burn).
+
 Done when: the challenge is won (10,000 bolts and the password) and the **Indian Burn** skill point message has appeared.
 :::
 
@@ -31,6 +33,8 @@ In **Steel Is Steel** the yard guns rain explosive steel on anyone fighting too 
 2. Keep moving between kills: never stand still where the steel is landing.
 3. After the win, pause → **Inventory**, press L or R and select **Wild Burst**. It oozes poison on every swing, and a jump-slam (✕, then □ in the air) raises a poison blister that bursts.
 
+Cards: [Steel Is Steel](db:challenges/arena-exercise-yard-2).
+
 Done when: Steel Is Steel is won and Wild Burst is the equipped wrench mod.
 :::
 
@@ -41,7 +45,9 @@ The game switches Ratchet's weapon for you about every ten seconds, cycling thro
 1. Pick **Pumping Iron. Molten Iron.** from the list.
 2. Use whatever you're handed. Don't fight the switch.
 3. Check pause → **Inventory** afterwards for weapons lagging behind on XP.
-4. Don't replay it for XP. A challenge you've already won pays only a fraction of the weapon XP (one player measured about a fifth). Lagging weapons catch up in the next arenas and the story cleanup.
+4. Don't replay it for XP. A challenge you've already won pays only a quarter of the weapon XP (the game's code). Lagging weapons catch up in the next arenas and the story cleanup.
+
+Cards: [Pumping Iron. Molten Iron.](db:challenges/arena-exercise-yard-3).
 
 Done when: the challenge is won.
 :::
@@ -53,6 +59,8 @@ The yard turrets now fire giant fireballs. Prize **12,000** bolts.
 1. Pick **Great Balls Of Fire!** from the list.
 2. Keep moving and watch the turrets: don't stop in the open while they're aiming at you.
 3. If health runs low, break the nanotech crate on its pad.
+
+Cards: [Great Balls Of Fire!](db:challenges/arena-exercise-yard-4).
 
 Done when: the challenge is won.
 :::
@@ -74,6 +82,8 @@ Done when: the challenge is won.
 3. Break health crates only when the guns are aimed elsewhere.
 4. If it keeps failing, leave it: it can wait for the story cleanup, with more health and stronger weapons. The bolt is already yours.
 :::
+
+Cards: [Mega Challenge: Prison Yard](db:challenges/arena-exercise-yard-5), [The Law Can't Touch Me](db:skill-points/sp-the-law-can-t-touch-me).
 
 Done when: the titanium bolt is collected and **The Law Can't Touch Me** skill point message has appeared. All five Yard challenges are now won.
 ::::

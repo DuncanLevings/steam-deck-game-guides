@@ -2,7 +2,7 @@
 id: 39-cm-farm-4
 title: "Challenge Mode · Farm 4 and the big buys"
 spoilerTitle: "Challenge Mode"
-summary: "Farm to 5,400,000 bolts, which holds 5,000,000 at once on the way, then buy the RYNO and all eight Titans."
+summary: "Replay the remaining Clank levels to 5,400,000 bolts, which holds 5,000,000 at once on the way, then buy the RYNO and all eight Titans."
 est: 90m
 ---
 
@@ -10,13 +10,14 @@ The last farm session takes the balance past 5,000,000, then everything held bac
 
 ::area[Farm loop]{ends="the RYNO and the Titans are bought"}
 
-:::step{#39-cm-farm-4-farm kind=grind priority=required est=70m at="Most of the session" grants="The 5,400,000 bolts for the RYNO, all eight Titans and their ammo" ifSkipped="The RYNO and the Titans can't be bought until the balance reaches 5,400,000, and the Titan levelling in the next two phases waits." affects="39-cm-farm-4-big-buys" learn="hb:09-bolts-and-farming#farm-loops-and-measuring-your-rate,hb:09-bolts-and-farming#the-money-plan-and-holding-5-000-000"}
-### Farm the loop at x12 to 5,400,000 bolts
-The same loop and rules as [the first session](step:33-cm-farm-1-farm).
+:::step{#39-cm-farm-4-farm kind=grind priority=required est=70m at="Most of the session" grants="The 5,400,000 bolts for the RYNO, all eight Titans and their ammo" ifSkipped="The RYNO and the Titans can't be bought until the balance reaches 5,400,000, and the Titan levelling in the next four phases waits." affects="39-cm-farm-4-big-buys" learn="hb:09-bolts-and-farming#farm-loops-and-measuring-your-rate,hb:09-bolts-and-farming#the-money-plan-and-holding-5-000-000"}
+### Replay the remaining levels to 5,400,000 bolts
+The same rules as [the first session](step:33-cm-farm-1-farm).
 
-1. Build x12 at the start of each run and protect it.
-2. Replay only challenges already won in this run.
+1. Replay from **Case Files** → **Clank**, in this order, until the target: **Main Floor**, **Secret Laboratory**, **Skyline Rooftops**, **Outside, Boltaire**, **Azcotal Alley**. Skip any level you've already replayed twice in this run: from its fourth visit its enemies pay only a quarter. Spawner farm instead? Stay at the drone spawner.
+2. Build x12 at the start of each replay and protect it.
 3. **Still buy nothing held back.** 5,400,000 is the RYNO (2,000,000), the eight Titans (3,200,000) and 200,000 for ammo.
+4. Every level used up and still short? Farm the drone spawner, or replay the richest level at a quarter for its scenery and crates.
 
 Done when: your bolt balance is at least **5,400,000**.
 :::
@@ -37,8 +38,10 @@ Done when: your bolts have read at least 5,000,000 (**Jingling Pockets** on the 
 
 1. As Clank, open the **Agency PDA** (hold **△**) and buy the **RYNO** for **2,000,000**. Only Clank can buy it; it's sent to Ratchet.
 2. From the same PDA or any Agency vendor (or Ratchet's own PDA later), buy the eight **Titans**: **Dual Vindicators** 400,000, **Shard Cannon** 200,000, **Killer Bee Mine Mk. II** 400,000, **Shock Barrage** 600,000, **Marauder** 200,000, **Plasma Cord** 400,000, **Meat Mortar** 400,000, **Ordnance Launcher** 600,000.
-3. Keep the 200,000 left over for Titan ammo, which costs about three times story ammo. The RYNO needs none: Ratchet starts every challenge with it full.
+3. Keep the 200,000 left over for Titan ammo, which costs about three times story ammo. The RYNO needs none: Ratchet starts every challenge with it full. The arena prizes in the next phases add about 193,000 more.
 4. Pause → **Options** → **Save**.
+
+Cards: [Dual Lacerators](db:weapons/gadget-2-dual-lacerators), [Shard Gun](db:weapons/gadget-3-shard-gun), [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Shock Rocket](db:weapons/gadget-5-shock-rocket), [Walloper](db:weapons/gadget-6-walloper), [Plasma Whip](db:weapons/gadget-7-plasma-whip), [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun), [Mine Launcher](db:weapons/gadget-9-mine-launcher), [RYNO](db:weapons/gadget-10-ryno).
 
 Done when: the RYNO and all eight Titans are in Ratchet's inventory (**That One Gun** on the checklist) and you've saved.
 :::

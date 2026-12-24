@@ -31,7 +31,7 @@ Both Challenge Mode maximums (Clank 85, Ratchet 90) are on the 100% list as the 
 How the route gets there:
 
 - **Story:** no grinding for health. Normal play, every arena challenge and the stealth bonuses raise both heroes as far as they go; the story cap isn't on the 100% list.
-- **Challenge Mode:** Clank reaches 85 through the replay's levels and any Clank-level farming. Ratchet's last 30 points come from arena play during the bolt farm and Titan levelling. The last Challenge Mode phase checks both. The game data doesn't say how much experience each enemy gives, so the guide checks your level at set points instead of promising a time.
+- **Challenge Mode:** each Clank level hands out a fixed pot of experience, full on its first two visits in a run and a quarter after that, so Clank reaches 85 through the replay's levels, the farm replays and, if he's still short, the Venantonio lab's endless drone spawner. Ratchet's last 30 points come from the arena challenges and restarts that level the Titans. The last Challenge Mode phase checks both and re-budgets from your own numbers.
 
 ## Healing
 

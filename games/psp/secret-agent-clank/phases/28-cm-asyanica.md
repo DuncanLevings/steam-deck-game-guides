@@ -29,6 +29,8 @@ Done when: Clank is free and the rooftop mission (Number Woo works for…?) star
 3. Cross the first set of floating buses. After the rooftop where ninjas pop out of the skylights in groups of four, cross the bridge and stand on the **Omni-Key** lock.
 4. Look back across the bridge at the building you just left: the code is on its side, on a window just below the bridge, slightly to the right.
 
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang).
+
 Done when: the rooftops show 1 of 3 alien codes.
 :::
 

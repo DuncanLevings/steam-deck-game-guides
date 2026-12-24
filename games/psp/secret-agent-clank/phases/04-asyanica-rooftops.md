@@ -32,6 +32,8 @@ If you're hit or miss a takedown, play on for the pickups and finish the level; 
 5. Near machine guns, keep moving and strafe (**D-pad**) while throwing.
 :::
 
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang).
+
 Done when: you're past the first laser crossing without a hit.
 ::::
 
@@ -59,6 +61,8 @@ Done when: the Omni-Key is yours and the second lock is open.
 1. Ride the **second triangular launch pad**. On the platform above it, beside the level's second **Agency vendor**, an **Agency drop box** holds the **Cufflink Bomb**: a lobbed explosive, good against turrets and groups.
 2. Save: pause → **OPTIONS** → **SAVE**, file 1. (Off the Cuff needs the pickup and a save.)
 
+Cards: [Cufflink Bomb](db:weapons/gadget-12-cufflink-bomb).
+
 Done when: the Cufflink Bomb is yours and the game is saved.
 :::
 
@@ -74,6 +78,8 @@ Buy in this order, as far as your bolts go. The vendor has a **Clank Merchandise
 
 Everything here costs **68,000**. Anything you can't afford stays on sale at every later vendor: buy it at the next one, and tick this step when the last is bought.
 
+Cards: [Dual Lacerators](db:weapons/gadget-2-dual-lacerators), [Shard Gun](db:weapons/gadget-3-shard-gun), [Walloper](db:weapons/gadget-6-walloper), [Holo-Knuckles](db:weapons/gadget-14-holo-knuckles).
+
 Done when: the Holo-Knuckles and all four mods are bought.
 :::
 
@@ -83,6 +89,8 @@ Done when: the Holo-Knuckles and all four mods are bought.
 2. Cross the second set of buses (five in a row). Don't go after anything below them on this run.
 3. On the platform after the buses, before the third launch pad, pick up the **Mine Launcher**: another weapon the game sends to Ratchet.
 4. Save (pause → **OPTIONS** → **SAVE**) or reach the next continue point. (Balls That Seek needs the pickup and then a save or a continue point.)
+
+Cards: [Mine Launcher](db:weapons/gadget-9-mine-launcher).
 
 Done when: the Mine Launcher is yours and you've saved.
 :::
@@ -94,12 +102,14 @@ Done when: the Mine Launcher is yours and you've saved.
 3. **Robot Finds Ninja** and **Like The Wind** should both appear by the end. Woo Got Played is the co-ordinates to the next stop, which the story gives you after this level.
 4. Missing one? The Tie-A-Rang replay below can't share a run with Robot Finds Ninja, so replay the level once more for whichever is missing.
 
+Cards: [Robot Finds Ninja](db:skill-points/sp-robot-finds-ninja), [Like The Wind](db:skill-points/sp-like-the-wind).
+
 Done when: both skill point messages have appeared and the level is finished.
 :::
 
 ::area[Asyanica rooftops: the Tie-A-Rang replay]{ends="you go back to the story"}
 
-::::step{#04-asyanica-rooftops-black-tie kind=achievement priority=required est=18m at="From Case Files, the whole level" collects="sp-black-tie-affair" achievement="ra-black-tie-affair" learn="hb:02-basics#case-files-and-replays,hb:18-alien-codes-treehouse#the-dallas-chalice"}
+::::step{#04-asyanica-rooftops-black-tie kind=achievement priority=required est=18m at="From Case Files, the whole level" collects="sp-black-tie-affair" achievement="ra-black-tie-affair" learn="hb:02-basics#case-files-and-replays"}
 ### Replay the rooftops with the Tie-A-Rang; take the red keycard
 **Black Tie Affair** needs every enemy beaten with the **Tie-A-Rang only**, including the ones you'd normally take down by stealth, so it can't share a run with Robot Finds Ninja. The ninjas at the very end don't count: the skill point comes at the last lock.
 
@@ -115,6 +125,8 @@ This run also picks up the **red keycard**, the first of three keycards for a re
 2. A levelled Tie-A-Rang throws several clips at once and burns ammo fast; pick up every ammo crate.
 3. The machine-gun rooftops: keep moving sideways and throw at the gunners first.
 :::
+
+Cards: [Black Tie Affair](db:skill-points/sp-black-tie-affair), [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang).
 
 Done when: the red keycard message and the Black Tie Affair message have both appeared.
 ::::
@@ -141,6 +153,8 @@ Done when: the red keycard message and the Black Tie Affair message have both ap
 4. Repeat for the other two stations.
 5. Finish it with the Mega Blaster and punches.
 :::
+
+Cards: [Inverse Ninja Law](db:skill-points/sp-inverse-ninja-law), [Blaster Overload](db:skill-points/sp-blaster-overload).
 
 Done when: the monster is beaten and both skill point messages have appeared.
 ::::

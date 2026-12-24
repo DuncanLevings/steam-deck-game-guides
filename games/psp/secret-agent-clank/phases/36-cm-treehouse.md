@@ -6,7 +6,7 @@ summary: "Visit the Treehouse, open the keycard wall for the Dallas Chalice, ope
 est: 60m
 ---
 
-All 27 codes open the developers' Treehouse from Case Files. Viewing its concept art can mark skill points done without earning them, which this guide treats as a bug, so check all 65 are earned first.
+All 27 codes open the developers' Treehouse from Case Files. One player reported that viewing its concept art marked unearned skill points as done; the game's code shows no way for that to happen, but as a precaution check all 65 are earned first.
 
 ::area[The HIG Treehouse]{ends="you leave the Treehouse"}
 
@@ -34,7 +34,7 @@ Done when: the Chalice message has shown (**Who Is Dallas?** on the checklist).
 :::step{#36-cm-treehouse-concept-art kind=info priority=required est=5m at="Before you leave the Treehouse" learn="hb:18-alien-codes-treehouse#the-concept-art-warning,hb:16-skill-points-cheats#how-skill-points-work"}
 ### Check all 65 skill points, then view the concept art
 1. Pause → **Special** → **Skill Points** and count them: all **65** must show as earned, and your checklist must have every skill point and **Spymaster** ticked from the story.
-2. If any is missing, **stop here**: leave the concept art alone and go back to that skill point first, using the finished-story backup slot if it's a story-only one.
+2. If any is missing, **stop here**: leave the concept art alone and go back to that skill point first, using the finished-story backup in file 2 if it's a story-only one.
 3. With 65 confirmed, walk up to any **View Concept Art** prompt and look through the art. Nothing else in the guide depends on it.
 
 Done when: you've confirmed 65 earned skill points and then viewed the concept art.
@@ -53,6 +53,8 @@ Each Proto needs three levels after you buy it: **Whirlwind Throwtie** and **Wri
 3. Replay the Venantonio lab from **Case Files** → **Clank** and fight at the drone room behind the left Blowtorch door, leaving its conveyor standing. If that room doesn't keep spawning, replay the **Asyanica rooftops** instead: plenty of enemies and ammo crates.
 4. Give every kill to the Protos still short; XP goes to the weapon that makes the kill. Keep the multiplier at x12 for the bolts.
 5. **Each time a Proto reaches V.4, pause → Options → Save** at once: its checklist item needs the save after the level-up.
+
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang), [Cufflink Bomb](db:weapons/gadget-12-cufflink-bomb), [Tanglevine Carnation](db:weapons/gadget-13-tanglevine-carnation), [Holo-Knuckles](db:weapons/gadget-14-holo-knuckles), [Blowtorch Briefcase](db:weapons/gadget-15-blowtorch-briefcase), [Thunderstorm Umbrella](db:weapons/gadget-16-thunderstorm-umbrella).
 
 Done when: all six Protos read V.4 in the inventory and you've saved after the last one.
 :::

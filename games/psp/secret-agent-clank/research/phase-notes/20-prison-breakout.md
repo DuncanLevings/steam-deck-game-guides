@@ -7,4 +7,4 @@ Evidence: data.md §9 (challenges, prizes 12k/13k/15k, Mega needs 2-4), §4 (mod
 - Whip It Good placed in Amoeboid on a Pole.
 
 ## verify
-1. `20-prison-breakout-iron-man`, 2. `-triple-threat`, 3. `-battle-royale`: rules not described by any source; the challenge screen shows the goal. Tried S001, S003, S005, text bank, RA.
+1. `20-prison-breakout-iron-man`, 2. `-triple-threat`, 3. `-battle-royale`: rules not described by any source; the challenge screen shows the goal. Tried S001, S003, S005, text bank, RA, D01 code (arena records hold only XP and bolt pools, `confirm-code.md` §6), fan-wiki and trophy-guide search summaries (`confirm-web.md` §4, low: round counts, escapee wording ambiguous, not used).

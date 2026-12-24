@@ -7,5 +7,5 @@ Evidence: S001 L360-388 (Vaultbreakers puzzle sequence), L522-536 (Dark Helmet a
 
 ## verify
 - 16-vaultbreakers-helmets: how a bot puts on a helmet is undocumented.
-- 16-vaultbreakers-go-long: F11, objective only from the game's briefing.
+- 16-vaultbreakers-go-long: F11, objective only from the game's briefing. Confirm pass: D01 code (`confirm-code.md` §6) lists L20 objects `Lvl07Generator` {lock, inactiveTime} and `GadgetBotLever`; the Gadgebot records hold no objective or timer. Step now mentions the levers and the timed generator; verify kept. G and SP don't cover it.
 Both in to-confirm.md.

@@ -45,6 +45,8 @@ Play **Rescue Clank!** once at your own pace: this run is for learning the route
 8. In the centre, bite the **laser generators** holding Clank while the other two fight. Clank is free when they're all down.
 :::
 
+Cards: [Rescue Clank!](db:challenges/gb-rescue-clank).
+
 Done when: Clank is rescued.
 ::::
 
@@ -58,6 +60,8 @@ Done when: Clank is rescued.
 3. At the end, ignore the enemies completely and bite the laser generators as fast as you can.
 4. Each attempt shows a quicker line; the route is short, so a few tries are normal.
 :::
+
+Cards: [Speed Demon](db:skill-points/sp-speed-demon).
 
 Done when: the Speed Demon message has appeared.
 ::::
@@ -77,6 +81,8 @@ Done when: the Speed Demon message has appeared.
 3. In the final room, go straight for the laser generators and bite them down quickly, before the enemy count builds up.
 :::
 
+Cards: [Perfect Chrome Finish](db:skill-points/sp-perfect-chrome-finish).
+
 Done when: the Perfect Chrome Finish message has appeared.
 ::::
 
@@ -92,6 +98,8 @@ The Gadgebots drop into enemy territory and have to find the long way round to w
 5. Bite the **two red towers** until both are destroyed.
 :::
 
+Cards: [Working Down](db:challenges/gb-working-down).
+
 Done when: Working Down is won.
 ::::
 
@@ -106,6 +114,8 @@ The Gadgebots have to split up: one crosses to the far side while the others wai
 4. Charge up, keep clear of the water, and bite the switch that powers the **bridge**.
 5. Bite the **red tower** until it's destroyed.
 :::
+
+Cards: [Great Divide](db:challenges/gb-great-divide).
 
 Done when: Great Divide is won and all three Asyanica Gadgebot challenges are done. Then choose to continue the story.
 ::::

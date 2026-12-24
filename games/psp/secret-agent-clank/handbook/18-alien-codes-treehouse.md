@@ -82,12 +82,12 @@ It's a convenience, never a requirement: no step depends on it.
 
 ## The concept art warning
 
-One player reports that **viewing the concept art in the Treehouse marked skill points they hadn't earned as done**: the game's skill point total went up, but the skill points' checklist entries were never earned. Whether a skill point marked that way can still be earned for real afterwards isn't known.
+One player reports that **viewing the concept art in the Treehouse marked skill points they hadn't earned as done**, without their checklist entries. The game's own code shows no way for this to happen: nothing in the Treehouse writes skill points, and the skill point list reads only the earned flags. So it was most likely a fault in how that player's achievement tracker read the game, not in the game itself.
 
-The guide treats this as a bug and avoids it:
+It costs nothing to play safe, so the guide still keeps the order:
 
 1. Before entering the Treehouse, open the skill point list and check you have **all 65**, earned by playing. The route finishes them all in the story, so you should.
 2. Do the Chalice and anything else first.
 3. Only then look at the concept art, if you want to.
 
-If you're missing even one skill point, leave the concept art alone until it's earned. It's a single report and which skill points it affects isn't known. To be confirmed while playing.
+If you're missing even one skill point, leave the concept art alone until it's earned: a precaution, not a known game fault.

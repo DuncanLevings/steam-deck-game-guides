@@ -144,7 +144,7 @@ Hero type at hero data +0x44: 0 = Ratchet (LEVEL_03 struct), 1 = Clank (LEVEL_01
 |---|---|---|---|
 | CM-1 | Offered after the final boss: replay in Challenge Mode keeping all weapons, bolts and skill points, or warp back before the boss. | text 485–487 | high |
 | CM-2 | Replay count = game +0xED4 (save screen "Replay Count"), +1 by the credits module (L32 0x19440). | code | high |
-| CM-3 | "Beaten or replay" test `0x20818` = game var 0x4A set, or replay count > 0. It gates the multiplier, the RYNO and Hot Foot 2.1 in the vendor, several skin listings and the Therm-Optic counter. | code | high |
+| CM-3 | **Corrected in §13:** `0x20818` = replay count ≥ 1 **and** var 0x4A clear (Challenge Mode only). First reading: game var 0x4A set, or replay count > 0. It gates the multiplier, the RYNO and Hot Foot 2.1 in the vendor, several skin listings and the Therm-Optic counter. | code | high |
 | CM-4 | **Bolt multiplier** var 0x4D (cap **×12**), kill counter var 0x4E; kills needed ×1→2: 1, →3: 1, →4: 2, →5: 3, →6: 3, →7: 5, →8: 5, →9: 6, →10: 6, →11: 8, →12: 10 (50 kills). Same thresholds as Size Matters. Reset on damage not re-traced. | 0x20AC8, table 0x27233C | high (thresholds), medium (reset) |
 | CM-5 | Health caps rise (§6). | 0x201A0 | high |
 | CM-6 | Titan/Proto weapon rows exist (§4); purchase path not traced. | rows | medium |
@@ -238,7 +238,7 @@ Buying a Qwark skin also sets its twin in a fourth identical group (ids 21–24,
 | Showers (21) | No good deed goes unpunished.: PDA | Cover Your Shame!: 11,000 | Didn't need to see that!: 12,000 | It's a Dry Heat: 14,000 | Titanium Bolt |
 | Prison Breakout! (25) | Catch-as-Catch-Can: Triple Wave Wrench Mod | Amoeboid on a Pole: 12,000 | Iron Man: 13,000 | Triple Threat: 15,000 | Titanium Bolt |
 
-Mega prerequisites: 2, 3, 4 (Showers: 4 only). Item, mod and titanium-bolt prizes also carry a bolt value (6,000 / 8,000 / 10,000 / 12,000 / 14,000 per arena), probably paid when the prize is already owned (the reward builder L03 0x289E0 checks ownership); not confirmed. Three more numbers per record (e.g. 6,500 / 3,500 / 1,000) are unexplained. Validation: arena → level is consistent with the titanium bolt table (exactly 1 on 3, 9, 14, 21, 25), skill points Stainless Steel, Antaeus, Empty The Warrens, The Law Can't Touch Me, Modesty, Hanging Judge sit on those levels. Confidence **high** for prizes.
+Mega prerequisites: 2, 3, 4 (Showers: 4 only). Item, mod and titanium-bolt prizes also carry a bolt value (6,000 / 8,000 / 10,000 / 12,000 / 14,000 per arena), probably paid when the prize is already owned (the reward builder L03 0x289E0 checks ownership); not confirmed. Three more numbers per record (e.g. 6,500 / 3,500 / 1,000) are the story XP pool, the Challenge Mode XP pool and a 1,000 drop-bolt pool, each ×0.25 once the challenge is won (§13); not time limits. Validation: arena → level is consistent with the titanium bolt table (exactly 1 on 3, 9, 14, 21, 25), skill points Stainless Steel, Antaeus, Empty The Warrens, The Law Can't Touch Me, Modesty, Hanging Judge sit on those levels. Confidence **high** for prizes.
 
 ### Gadgebot and vehicle challenges (bolt prizes)
 
@@ -265,10 +265,10 @@ Skill points 65 · titanium bolts 23 · skins 21 distinct (3 defaults, 13 bought
 | Titan/Proto purchase (where, which price row) | Rows read; vendor UI path not traced. |
 | Treehouse unlock ("Climb the Treehouse") | Name only; no cheat row, trigger not found. |
 | Reward for all 27 Therm-Optic targets | Messages found, reward not traced. |
-| Story flags behind Towel / Cowboy listings (vars 0xB3, 0x08, 0x10) | Unnamed vars. |
+| Story flags behind Towel / Cowboy listings (vars 0xB3, 0x08, 0x10) | Answered (§13). |
 | Bolt cap | Only display clamps found. |
 | Multiplier reset on damage | Not re-traced (true in SM). |
-| Ratchet arena extra numbers, prize bolt value on item prizes | Not traced. |
+| Ratchet arena extra numbers, prize bolt value on item prizes | Extra numbers answered (§13: XP and bolt pools). Prize bolt value not traced. |
 | Weapon owner (Ratchet vs Clank) | No field identified. |
 | Hardcore effects | Excluded; only flag and texts. |
 
@@ -278,4 +278,25 @@ Skill points 65 · titanium bolts 23 · skins 21 distinct (3 defaults, 13 bought
 2. ~~Where are the 18 non-arena titanium bolts?~~ **Answered:** S001 + W01 (stages.md §B).
 3. ~~Titan/Proto upgrade price actually charged~~ **Answered:** the V4-row price; Blowtorch and Umbrella Protos 50,000, all other S005 prices equal their rows (S005 L362-1721, L539, L604). Var 0xCB / 0x4A reading for the Dallas code revised too: the code works in Challenge Mode after the Treehouse Chalice (S005 L1029-1071; Q01 L30-34), so 0x4A is not a plain "game beaten" block on it.
 4. ~~Does var 0x4A make the multiplier and RYNO available before starting Challenge Mode?~~ **Not needed:** S005 lists them only as Challenge Mode gains (L2201-2211) and the route buys them there. Untested.
-5. Do the Ratchet arena prizes pay bolts when replayed or in Challenge Mode? Open; covered by the CM money measurement (rates.md §5), not a route fact.
+5. Do the Ratchet arena prizes pay bolts when replayed or in Challenge Mode? Open. CM clears every win (§13), so a first CM win is a first win again; the prize path itself was not traced. Covered by the CM money measurement (rates.md §5), not a route fact.
+
+## 13. Confirm pass (2026-12-24)
+
+Findings with addresses are in `confirm-code.md`. New data facts:
+
+| Item | Fact | Evidence | Confidence |
+|---|---|---|---|
+| Game var API | Byte vars at game + 0x4E0 + id. L01: getvar 0x1F5DC, setvar 0x1F664, getbit 0x1F690, setbit 0x1F6B4, 16-bit get/set 0x1F704 / 0x1F72C (other modules shifted). Skill point n = var 0x18 + n/8, bit n%8. | code | high |
+| `0x20818` (correction to CM-3) | True only when replay count ≥ 1 **and** var 0x4A is clear. Var 0x4A is set on the Hardcore prompt path (L01 0x20FAC via 0x22798) and cleared after the final boss. On a first run, the skin, RYNO and Hot Foot 2.1 listings gated by it stay closed until Challenge Mode. | L01 0x20818, 0x2085C | high |
+| Lucky Sevens | Score == 77,700 exactly. Checked once in the end state after 4.0 s. Hit = +100 × min(streak/4 + 1, 20); a miss resets the streak and keeps the score. | L15 0xC9344, 0x118C74, 0x118DA0 | high |
+| Clip-seen bits | Vars 0x00–0x13: 16 bits per planet (var 2p − 2, bit = clip letter); copy at 0x7C + 2p. Planet = (level − 1)/3 + 1. | L01 0x1E7A4, 0x1ED04 | high |
+| Skin flags | Towel = var 0xB3 bit 1 = first Showers challenge won. Clank Cowboy = clip 05D seen (played in L15). Qwark Cowboy = clip 09E seen (played in L27). All open before the credits. | L21 0x29E88; L15 0x1047B0; L27 0xBFE18 | high / medium-high |
+| Arena entry table (0x27351C, 0x20 each) | {case text, first name, first desc, var A, won-var base, flag var, bit "first won", bit "all won"}. Won var for challenge n = base + n (0x54, 0x5C, 0x64, 0x6C, 0x74). | L21 0x286E4, 0x29E38 | high |
+| Arena record +0x24/+0x28/+0x2C | Story XP pool / Challenge Mode XP pool / 1,000 drop-bolt pool, split across the enemies; **×0.25 if the challenge is already won**. | L21 0x28D0C–0x28E2C, 0x2921C, 0x2935C | high |
+| Challenge Mode start | Zeroes all vars, keeping 0x18–0x20, 0x28–0x47, 0x4B, 0x4C, 0x7C, 0xAA, 0xC4, 0xCB, 0xCD, 0xCE and 0x7E–0x95. Arena, Gadgebot and vehicle completions are cleared. | L32 0x19C48 | high |
+| Save files | 5 (`UCUS98697` DATA0–DATA4). Auto-save trigger points not found. | BOOT 0xF004 | medium-high |
+| Treehouse | No skill point var writes in L31. The skill list reads only the bits plus an unwritten debug byte (0x2863F0). | L31 scan; L01 0x8ECB4 | medium |
+| Gadgebot records | {level, var, var, count, bolts}; no objective data. | L01 0x299C28 | high |
+| Klunk | Taunts below 90/75/60/50/40/25% health; clip 10C plays once at ≤ 50%. | L30 0xE9530, floats 0x288458 | medium |
+
+§11 updates: "Ratchet arena extra numbers" is now answered (XP and bolt pools). "Story flags behind Towel / Cowboy listings" is now answered (above). Still open: auto-save points, Restart Challenge XP, Gadgebot objectives and timers (level files), Klunk attack states.

@@ -11,12 +11,12 @@ Stage 3, 2026-12-24. **Approved by the owner 2026-12-24.** Story in mission orde
 | Story cleanup and the finale | 25-26 | 2h05m |
 | Challenge Mode run: shades, 27 codes, keycards, Treehouse, Protos | 27-32, 34-36 | 8h40m |
 | Farm block (first phase measures the rate) | 33, 37-39 | 6h |
-| Titan and RYNO levels, health caps, final check | 40-41 | 2h45m |
-| **Total** | 42 phases | **39h20m** |
+| Titan and RYNO levels, health caps, final check | 40-41 | 6h15m |
+| **Total** | 42 phases | **42h50m** |
 
-Longest phase 90m (cleanup, farms, Titan levels). Every time is a planning budget from `rates.md` (no source times a grind or measures a bolt rate). Story = rates.md's 11 h of chapter play plus the top of its 4-8 h skill point retry budget, spread over the phases by how many hard skill points each holds. The Challenge Mode run = rates.md's 7.5 h plus the Treehouse and Proto stragglers. The total sits about 4 h above rates.md's 26-35 h because the cleanup (90m), the Titan levelling that the 5,000,000 hold pushes to the end (rates §4: 1-2 h beyond the farm) and both health caps are counted as their own phases.
+Longest phase 41 at 285m (the arena restart loop, played over several sittings; the farm rework of 2026-12-24 found Ratchet needs about 213,000 arena XP after the big buys, rates.md §4); every other phase 90m or less. Every time is a planning budget from `rates.md` (no source times a grind or measures a bolt rate). Story = rates.md's 11 h of chapter play plus the top of its 4-8 h skill point retry budget, spread over the phases by how many hard skill points each holds. The Challenge Mode run = rates.md's 7.5 h plus the Treehouse and Proto stragglers. The total sits about 4 h above rates.md's 26-35 h because the cleanup (90m), the Titan levelling that the 5,000,000 hold pushes to the end and both health caps are counted as their own phases; the farm rework (2026-12-24, `confirm-code.md` §8) adds about 3.5 h of arena restarts for Ratchet's health and the Titans.
 
-**Farm budget arithmetic (planning budget).** Challenge Mode must buy 7,300,000 (Hot Foot 2.1 200,000; three Clank mods 400,000; six Protos 1,500,000; RYNO 2,000,000; eight Titans 3,200,000) plus ammo; with the story's 563,000 the fixed total is 7,863,000 (endgame.md §2). Assumed (rates.md §4): about 0.2 M carried from the story; the replay itself at x12 brings about 2 M (middle of 1.5-3 M), which pays Clank's gear (2.1 M) as it goes. The farm must then earn the held-back 5.2 M (RYNO and Titans) plus about 0.2 M ammo = 5.4 M. At 0.9 M per hour (middle of rates.md's 0.6-1.2 M) that is 6 h: four 90m farm phases (33, 37, 38, 39). Nothing held back is bought before the balance reaches 5,000,000 at the end of 39, so Jingling Pockets costs no extra bolts. **The first farm phase (33) measures bolts and minutes per loop for the three candidates (Showers arena at x12, a Clank level at x12, the Cells pillars); 37-39 are re-budgeted from that measurement** (add or drop farm phases before they are written; nothing else in the order changes).
+**Farm budget arithmetic (planning budget).** Challenge Mode must buy 7,300,000 (Hot Foot 2.1 200,000; three Clank mods 400,000; six Protos 1,500,000; RYNO 2,000,000; eight Titans 3,200,000) plus ammo; with the story's 563,000 the fixed total is 7,863,000 (endgame.md §2). Assumed (rates.md §4): about 0.2 M carried from the story; the replay itself at x12 brings about 2 M (13 Clank levels × 21,000 at ×1 × 2 for Challenge Mode × 3.5 average multiplier, plus first-win prizes), which pays Clank's gear (2.1 M) as it goes. The farm must then earn the held-back 5.2 M (RYNO and Titans) plus about 0.2 M ammo = 5.4 M. The farm replays Clank levels from Case Files at x12: the code pays each level's full enemy bolts on three visits per run (×2 in Challenge Mode, × multiplier; arena kills and repeat prizes are unmultiplied and damped, so arena loops are out). A rich level ≈ 30,000 × 2 × 7.5 = 450,000 per 30-minute replay ⇒ 0.9 M per hour (budget) ⇒ 6 h = 12 replays: four 90m farm phases (33, 37, 38, 39). Nothing held back is bought before the balance reaches 5,000,000 at the end of 39, so Jingling Pockets costs no extra bolts. **The first farm phase (33) measures bolts per hour for a full Mine Shafts replay at x12 against the Venantonio lab's endless drone spawner (and, optionally, the Cells pillars); 37-39 are re-budgeted from that measurement** (minutes per session = 1,350,000 × 60 ÷ rate; the balance targets end the sessions).
 
 ## Phases
 
@@ -62,8 +62,11 @@ Longest phase 90m (cleanup, farms, Titan levels). Every time is a planning budge
 | 37-cm-farm-2 | CM: farm 2 | 90m | 0 |
 | 38-cm-farm-3 | CM: farm 3 | 90m | 0 |
 | 39-cm-farm-4 | CM: farm 4 and the big buys | 90m | 2 |
-| 40-cm-titan-levels | CM: levelling the Titans | 90m | 0 |
-| 41-final-levels | Titan V.4, the RYNOCERATOR and the last check | 75m | 19 |
+| 40-cm-titan-levels | CM: levelling the Titans (restart test, 14 wins) | 90m | 0 |
+| 41a-cm-last-wins | Last five full-price wins, Battle Royale restarts (sitting 1) | 80m | — |
+| 41b-cm-breakout-restarts-2 | Battle Royale restarts (sitting 2) | 80m | — |
+| 41c-cm-breakout-restarts-3 | Battle Royale restarts (sitting 3) | 80m | — |
+| 41-final-levels | Last Titans, the RYNOCERATOR, health caps and the last check | 70m | 19 |
 
 Phase design:
 - Story: one phase per mission group in the game's own order (stages.md §A), with each level's titanium bolts, gear, arena, Gadgebot and vehicle challenges and skill points on the first visit. Levels with skill points that exclude each other get a Case Files replay inside the same phase: Gem Wing (01), rooftops (04), Azcotal Alley (07), the lab with the Blowtorch from the start (12), the Canals torpedo run (13), Vaultbreakers (16).
@@ -72,7 +75,7 @@ Phase design:
 - The cleanup (25) comes before the finale because starting Challenge Mode overwrites the active save and clears Case Files. The finale (26) holds the last two skill points, so Spymaster and the Ratchet Pack cheat are ticked there.
 - Challenge Mode replays only the story missions (Case Files reopen as the replay reaches them), taking each Clank level's three codes and the three keycards again. Clank's gear (Hot Foot 2.1, three Clank mods, six Protos) is bought as money arrives; the RYNO and the Titans are held back for the 5,000,000 hold.
 - The Treehouse (36) comes right after the last codes (35); Proto V.4 is checked there, since Protos level through the Clank levels of the replay.
-- Titans are levelled (40) in arena challenges not yet won in this run, which pay full weapon XP (one RA player reports 20% on challenges already won).
+- Titans are levelled (40-41) in arena challenges not yet won in this run, which pay their full XP pool (the code pays a quarter once won), then by Restart Challenge on the Prison Breakout Mega Challenge, kept unwon. Titans earn plain kill XP (×1) in Challenge Mode; the RYNO ×16/×9/×4.
 
 ## Big grinds
 
@@ -85,8 +88,8 @@ Phase design:
 | CM money 7.3 M | replay income (27-36), farm 33 (measured), 37-39 | every Challenge Mode purchase made | Purchases required; each farm phase is skippable only in the sense that it delays the RYNO and Titans; nothing is lost |
 | Hold 5,000,000 | end of 39 | 5,000,000 held at once | Required (`ra-jingling-pockets`); free if the held-back buys wait |
 | Proto V.4 (6) | through the replay; stragglers in 36 | all six at V.4, saved | Required |
-| Titan V.4 (8), RYNOCERATOR | 40, stragglers in 41 | all eight at V.4 and the RYNO at V4, saved after each | Required |
-| Health 90 / 85 | farm and Titan phases (Ratchet), Clank levels (Clank); checked in 41 | Ratchet level 70, Clank level 70 | Required (strongest state) |
+| Titan V.4 (8), RYNOCERATOR | 40 (14 wins), 41 (5 wins and restarts) | all eight at V.4 and the RYNO at V4, saved after each | Required |
+| Health 90 / 85 | arena wins and restarts in 40-41 (Ratchet); Clank levels' first two visits in the run and farm replays, then the lab spawner (Clank); checked in 41 | Ratchet level 70, Clank level 70 | Required (strongest state) |
 | Clank weapon levelling at the lab spawner | 12 | every Clank weapon on track for V4 | **Optional**: skip if normal play is enough; the cleanup (25) checks |
 
 ## Missables and order traps
@@ -183,7 +186,7 @@ The Treehouse concept-art skill point credit is not used (bug, owner).
 | Towel and Cowboy skins listed by the cleanup | 25 (fallback 27) |
 | Repeat prizes and multiplier on prizes in Challenge Mode | 27, 33 |
 | Clank mods visible on the Agency PDA before Hot Foot 2.1 | 27 |
-| Real farm rate (bolts per loop, minutes) | 33, then re-budget 37-39 |
+| Real farm rate (bolts per hour, replay vs drone spawner) | 33, then re-budget 37-39 |
 | Keycards carried into Challenge Mode | 28 / 32 / 34, result at 36 |
 | Arena 20% weapon XP on challenges already won | 40 |
 | Hero XP per kill (health 90 / 85 timing) | 41 |
@@ -621,3 +624,6 @@ Every non-excluded coverage id, in route order, with its phase (`node gen.cjs <p
 | `wmax-ryno` | 41-final-levels |
 | `ra-rip-ya-new-one` | 41-final-levels |
 | `health-max` | 41-final-levels |
+
+
+**Split 2026-12-24 (farm rework):** phase 41 (285m) split into 41a, 41b, 41c (80m each, new step ids) and 41 (70m); no ids renamed. Total unchanged at about 42h50m.

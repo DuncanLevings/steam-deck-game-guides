@@ -25,6 +25,8 @@ How it works:
 | Proto Holo-Knuckles, Proto Blowtorch | 9,000 | 27,000 |
 | Proto Tanglevine, Proto Umbrella | 8,000 | 24,000 |
 
+Each weapon's upgrade price and XP: [Weapons](db:weapons).
+
 Each weapon at Titan or Proto V.4 is on the 100% list, and **the checklist entries for them need a save after the weapon maxes out**: save by hand each time one reaches V.4. Ratchet's Titans level only in arenas, and best in challenges you haven't yet won in Challenge Mode ([Replays and weapon XP](hb:10-prison-arenas#replays-and-weapon-xp)).
 
 ## Prices and buying order
@@ -77,6 +79,8 @@ Ratchet's mods sold by vendors (Clank buys them; Ratchet's PDA sells them too on
 | Plasma Whip | Flame Trails (35,000) | prison breakout (Ratchet's PDA) |
 | Shock Rocket | Static Charge (25,000) | Spaceship Graveyard |
 | Shock Rocket | Taser (35,000) | prison breakout (Ratchet's PDA) |
+
+Every mod with its weapon and price is also on that weapon's card in [Weapons](db:weapons).
 
 That's 14 mods for 280,000. Two more are **arena prizes** in Max-Security Cells: **Charge-Up** (Shard Gun, challenge 2) and **Earthquake** (Walloper, challenge 3). The Hunter mod makes the Lacerators follow your target while you strafe. Some of Ratchet's mods add a slam attack: jump, then press **Circle** before landing.
 

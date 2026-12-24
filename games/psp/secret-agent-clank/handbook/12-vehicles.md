@@ -5,6 +5,8 @@ summary: "The snowboard, hydrofoil and car, their nine challenges, and the ring 
 firstSeen: 05-glaciara
 ---
 
+The nine vehicle challenges with their prizes are in [Challenges](db:challenges).
+
 ## Snowboard
 
 Three times the story puts Clank on a vehicle that moves forward by itself down a fixed course: a snowboard on Glaciara, a hydrofoil boat in Venantonio's canals and a car on Hydrano. You steer, dodge, fight and collect. Each course has **three challenges**: the first is the story chase, the other two stay open and are replayed from Case Files → **Special Missions**. All nine are on the 100% list.
@@ -38,7 +40,7 @@ Venantonio's **Canals**:
 | Button | Does |
 |---|---|
 | L / R | bump enemy boats into obstacles, or shake off a sticky mine |
-| hold L + R | raise the hydrofoil: pass over mines and let shots and torpedoes go underneath |
+| hold L + R | raise the hydrofoil: pass over mines and let shots and torpedoes go underneath. On the Deck, hold both **bumpers**: the right stick only sends one of L or R at a time |
 | Cross | jump obstacles; at the top of a ramp, jump to clear an acid whirlpool |
 | Circle | drop mines behind you |
 | Triangle | fire a torpedo at a red target (enemies, mines, structures) |

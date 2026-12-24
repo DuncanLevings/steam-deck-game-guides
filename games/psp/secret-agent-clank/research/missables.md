@@ -27,14 +27,14 @@ So every in-mission skill point and RA mission feat (RA#90-154) is **replayable*
 | HIG Treehouse (RA#174) | all 27 codes | C50-53, C294-297 |
 | Dallas Chalice (RA#89) | the three keycards plus the Treehouse (so Challenge Mode and all 27 codes) | S005 L1029-1046; Q01 L22 |
 | Molten Bolt, Xeno's Capacitor, Thundercloud (RA#74-75) | Challenge Mode, Agency PDA at the replay start | S005 L257-263, L574-588, L638-644 |
-| RYNO 2,000,000 (RA#58, RA#73) | beaten / replay | D§5, D§7 CM-3 |
-| Hot Foot 2.1 Beta 200,000 (RA#51) | Hot Foot owned, and beaten / replay | D§5 |
+| RYNO 2,000,000 (RA#58, RA#73) | Challenge Mode (replay count ≥ 1) | D§5, D§13 (CM-3 corrected) |
+| Hot Foot 2.1 Beta 200,000 (RA#51) | Hot Foot owned, and Challenge Mode | D§5, D§13 |
 | Titan / Proto upgrades (RA#59-72) | Challenge Mode | D§4; C68-70 |
-| Robo-Ratchet and Klunk skins (RA#177, RA#182) | listed only after the game is beaten / replay | D§9 |
-| Bolt multiplier (RA#88) | beaten / replay | D§7 CM-3/4 |
+| Robo-Ratchet and Klunk skins (RA#177, RA#182) | listed only in Challenge Mode | D§9, D§13 |
+| Bolt multiplier (RA#88) | Challenge Mode | D§7 CM-4, D§13 |
 | Health above 60 | Challenge Mode caps 90 / 85 | D§6 |
 
-S005 lists all of these as Challenge Mode gains (L2201-2211). Whether the post-credits **Warp** file already gets the vendor ones is untested and not needed: the route buys them in Challenge Mode.
+S005 lists all of these as Challenge Mode gains (L2201-2211). The confirm pass settled it from code: the "beaten or replay" test `0x20818` needs replay count ≥ 1 (and var 0x4A clear), so the post-credits **Warp** file gets none of them (D§13).
 
 ## Easier in the story than in Challenge Mode
 
@@ -47,9 +47,9 @@ S005 lists all of these as Challenge Mode gains (L2201-2211). Whether the post-c
 
 | ID | Item | What is known | Uncertain | Deadline |
 |---|---|---|---|---|
-| M2 | Treehouse **concept art** credits skill points | One RA player: viewing the concept art in the Treehouse counts unearned skill points toward the in-game total, without the RA unlock | One source; which skill points; whether it can be undone | Don't open the concept art until all 65 skill points are earned. To be confirmed while playing |
+| M2 | Treehouse **concept art** credits skill points | One RA player: viewing the concept art counted unearned skill points, without the RA unlock. **Confirm pass:** no skill point writes in the Treehouse module; the skill list reads only the earned bits (D§13). Probably RA-side | Resolved as far as the game goes | Precaution kept: concept art only after all 65 |
 | M3 | Final boss softlock | One RA player: closing the emulator during the Klunk fight left the save unable to refight him | One source; cause unknown | Never close PPSSPP during All The Marbles; keep a separate in-game save slot from before the fight. To be confirmed while playing |
-| M5 | Lucky Sevens exact score | RA#118 says exactly 77,700; D§8 "with 77,700"; K422-430 warns against going over | Whether overshooting fails | One attempt per poker run; replay the level if missed (stages §F1) |
+| M5 | Lucky Sevens exact score | **Resolved (D§13):** score must equal 77,700, checked once at the end; hits +100 × multiplier, misses reset the multiplier and keep the score | — | One attempt per poker run; replay the level if missed (stages §F1) |
 
 ## Settled since the first draft (S005, Q01)
 
@@ -95,13 +95,13 @@ All are replayable from Case Files; listed so the route plans one clean run each
 | Azcotal bolts and codes | hard during the chase | finish the chase, backtrack before entering the tunnel (L564-569; W50; C147-149) |
 | Whip It Good | needs the Plasma Whip (vendor from Lv16) before the Breakout | buy it before Lv25 (D§5) |
 | Case Files in Challenge Mode | cleared at the replay start; levels reopen only as the Challenge Mode story reaches them | collect each level's alien codes as the replay passes it; story leftovers from the second save slot (S005 L2216-2218) |
-| Ratchet weapon XP in Challenge Mode | beaten arena challenges give 20% XP (Ratchet only; one RA player) | level Ratchet's weapons in challenges not yet beaten in that playthrough (R-A01 comment) |
+| Ratchet weapon XP | a won arena challenge pays a quarter of its XP and drop bolts (D§13); Challenge Mode clears all wins | level Ratchet's weapons in challenges not yet won in that playthrough |
 | Hardcore Mode cheat | starts a no-save game (TX 489); out of scope | never select it |
 
 ## Not missable (checked)
 
 - Titanium bolts: all 18 non-arena bolts are on the main path or a short side path of a replayable level (S001 + W01), the other 5 are arena Mega prizes (D§9).
 - Arena, Gadgebot and vehicle challenges: stay open after the story mission (L180-182, L202, L330-331).
-- Skins: Towel, Clank Cowboy and Qwark Cowboy are listed after a story flag *or* once the game is beaten (D§9), so they can't be locked out.
+- Skins: Towel (first Showers challenge won), Clank Cowboy (clip 05D, High Stakes Room) and Qwark Cowboy (clip 09E, Qwark Dam chapter) are listed before the credits, and listed again in Challenge Mode regardless (D§13), so they can't be locked out.
 - Cheats: unlock by skill point count (D§9).
 - Weapons and mods sold by the vendor: the stock is cumulative, so nothing leaves the shop (D§5).

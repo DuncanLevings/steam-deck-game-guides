@@ -32,6 +32,8 @@ Ratchet fights his old enemies in a round arena, wave after wave. **Karmic Beatd
 4. If Ratchet falls, the challenge can be tried again straight away.
 :::
 
+Cards: [Karmic Beatdown](db:challenges/arena-max-security-cells-1), [Dual Lacerators](db:weapons/gadget-2-dual-lacerators), [Shard Gun](db:weapons/gadget-3-shard-gun), [Walloper](db:weapons/gadget-6-walloper).
+
 Done when: Karmic Beatdown is won, and the Walloper, Shard Gun and Fire-Bomb Wrench Mod are Ratchet's.
 ::::
 
@@ -45,9 +47,12 @@ After each win the game offers the arena's challenge list or the story. Stay and
 :::
 
 :::plan
+No guide describes this fight beyond the game's own briefing (the orb can't be killed; dodge its beams and clear the inmates). General arena habits:
 1. Ignore the orb except to dodge: keep moving and jump sideways when it fires.
-2. Kill the inmates as fast as possible with the Shard Gun up close; every second shortens the orb's time on you.
+2. Kill the inmates as fast as you can with the Shard Gun up close; the sooner they're down, the sooner the orb is gone.
 :::
+
+Cards: [No Shelter](db:challenges/arena-max-security-cells-2), [Shard Gun](db:weapons/gadget-3-shard-gun).
 
 Done when: No Shelter is won and the Charge-Up Mod is on the Shard Gun.
 ::::
@@ -61,10 +66,13 @@ Done when: No Shelter is won and the Charge-Up Mod is on the Shard Gun.
 :::
 
 :::plan
-1. Fight in the middle of each group, where the Shard Gun's spread hits several at once.
+No guide describes this fight beyond the game's briefing (another gang, against the clock). General arena habits:
+1. Fight close to each group, where the Shard Gun's spread hits several at once.
 2. Don't chase bolts or crates.
 3. If time runs short with a few enemies left, the Lacerators finish stragglers at range.
 :::
+
+Cards: [Past Due](db:challenges/arena-max-security-cells-3), [Walloper](db:weapons/gadget-6-walloper).
 
 Done when: Past Due is won and the Earthquake Mod is on the Walloper.
 ::::
@@ -81,6 +89,8 @@ Done when: Past Due is won and the Earthquake Mod is on the Walloper.
 2. Back off to the edge between punches and let enemies come to you one or two at a time.
 :::
 
+Cards: [Speak Softly And…](db:challenges/arena-max-security-cells-4), [Walloper](db:weapons/gadget-6-walloper).
+
 Done when: the challenge is won and the Shock Crystal Wrench Mod is equipped.
 ::::
 
@@ -94,6 +104,8 @@ Done when: the challenge is won and the Shock Crystal Wrench Mod is equipped.
 3. The spiked pillars in the arena's corners spin and break apart: standing beside one when a fire bomb lands is another way to catch enemies in the blaze.
 4. Kill the Lizard Thugs only once the message appears.
 :::
+
+Cards: [Playing With Fire](db:skill-points/sp-playing-with-fire).
 
 Done when: the Playing With Fire message has appeared.
 ::::
@@ -113,6 +125,8 @@ The Mega Challenge opens once No Shelter, Past Due and Speak Softly And… are w
 3. Watch for rolling Tyhrranoids coming from behind, especially in the whirlwind round. Jump over them.
 4. Lost? Pick it again from the list.
 :::
+
+Cards: [Mega Challenge: Cellblock](db:challenges/arena-max-security-cells-5).
 
 Done when: the Mega Challenge is won and the titanium bolt is yours (Maximum OverLombax is all five Cells challenges). Then choose to continue the story.
 ::::

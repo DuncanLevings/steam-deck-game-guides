@@ -18,6 +18,8 @@ The vendor on the landing pad adds two things. Buy in this order:
 2. **Bolt Grabber** (30,000): doubles the range at which Clank picks up bolts.
 3. Short of bolts? The story cleanup buys whatever is left.
 
+Cards: [Shock Rocket](db:weapons/gadget-5-shock-rocket).
+
 Done when: both are bought, or the rest is noted for the cleanup.
 :::
 
@@ -27,6 +29,8 @@ Done when: both are bought, or the rest is noted for the cleanup.
 2. Before you go on towards the first Static Midges, look **right**: another mineral rock sits on top of a pillar. It has no target marker, but a Cufflink Bomb still breaks it.
 3. Follow the platforms along that wall and blow up the second rock behind it.
 4. Jump across into the small alcove for the bolt.
+
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang).
 
 Done when: the first Fort Sprocket bolt is collected.
 :::
@@ -44,6 +48,8 @@ Done when: the first Fort Sprocket bolt is collected.
 3. Run in circles round the midges instead of killing them; leave the Bolt Thief alive until the count is done.
 :::
 
+Cards: [With Interest](db:skill-points/sp-with-interest).
+
 Done when: the **With Interest** skill point message has appeared.
 ::::
 
@@ -53,6 +59,8 @@ Done when: the **With Interest** skill point message has appeared.
 2. At the spinning platforms, plant a **Tanglevine Carnation** to stop each one; throw a bomb to make new platforms appear, then stop those too.
 3. Climb up, kill the enemies and pick the lock, then step on the launch pad.
 4. Clear the next rooms, then step on the square in the middle of the large room: it's the **freight elevator**. Kill the enemies that appear on the way up.
+
+Cards: [Tie-A-Rang](db:weapons/gadget-11-tie-a-rang), [Tanglevine Carnation](db:weapons/gadget-13-tanglevine-carnation).
 
 Done when: you're at the top of the freight elevator.
 :::
@@ -96,6 +104,8 @@ Done when: all three Fort Sprocket bolts are collected.
 2. Take the second disguised Doppelganger the same way as the first, while you're disguised: at the end of the vault (there's a risk of being spotted there) or in the rooms past it.
 3. Go through the door. Past the lasers, use the **Blackout Pen** whenever it's ready, kill the enemies and take the next door.
 4. Missed it? Replay the level from pause → **Case Files** → **Clank** → **Galactic Bolt Reserve** and take both again; the bolts stay collected.
+
+Cards: [Androids In Disguise](db:skill-points/sp-androids-in-disguise).
 
 Done when: the **Androids In Disguise** skill point message has appeared and the level is finished.
 :::

@@ -5,6 +5,4 @@ Evidence: S001 L303-306 (two Gadgebot breaks; henchmen trigger traps that hurt C
 ## Decisions
 - One run for both skill points; fallback replay from Case Files → Special Missions → High Stakes Room.
 - "Stop pressing at 77,700" follows S003's implication that misses cost health but not points.
-
-## verify
-- 11-high-stakes-poker: F1 (going over 77,700, and steering to it exactly). In to-confirm.md.
+- Confirm pass (D01 code, `confirm-code.md` §1): the score must equal 77,700 exactly, checked once about 4 s into the end state; each hit +100 × min(streak/4 + 1, 20); a miss resets the multiplier and keeps the score. The plan now steers the last 1,000 at ×1 and the step's `verify` is removed.

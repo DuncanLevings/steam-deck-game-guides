@@ -25,6 +25,8 @@ Past the tunnel door, Clank fights his way onto a line of moving gondolas. **Ste
 3. Count to ten; the message appears when you get there. If the gondolas run out first, finish the level and replay it from **Case Files**.
 :::
 
+Cards: [Steel Rain](db:skill-points/sp-steel-rain).
+
 Done when: the Steel Rain message has appeared.
 ::::
 
@@ -70,6 +72,8 @@ Two skill points share this fight:
 3. When he throws his hat, circle round him so he stands between you and the returning hat: it hits him on the way back. Hide behind a pillar if the angle is wrong. Three hat hits earn Dress For Success.
 4. Between card volleys, run in and punch.
 :::
+
+Cards: [52 Card Pickup](db:skill-points/sp-52-card-pickup), [Dress For Success](db:skill-points/sp-dress-for-success).
 
 Done when: Jack is beaten and both skill point messages have appeared.
 ::::

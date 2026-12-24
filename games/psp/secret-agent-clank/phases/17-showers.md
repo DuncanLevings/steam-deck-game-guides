@@ -31,6 +31,8 @@ The first challenge pays Ratchet's PDA (ammo anywhere, mods and Titans later). T
 4. Once he splits into small amoeboids, the skill point condition is over: finish them with anything.
 :::
 
+Cards: [No good deed goes unpunished.](db:challenges/arena-showers-1), [Ruba-Dub Club](db:skill-points/sp-ruba-dub-club).
+
 Done when: the challenge is won, the **PDA** is in Ratchet's gadgets and the **Ruba-Dub Club** skill point message has appeared.
 ::::
 
@@ -40,6 +42,8 @@ Ratchet's **PDA** sells his weapon mods at normal price and ammo at ten times th
 
 1. Open the PDA from Ratchet's gadgets and buy **War Pigs**. It needs the Pork Bomb Gun from the casino; if you couldn't afford that yet, both wait for the story cleanup.
 2. Don't buy ammo with it unless you must: the arenas restock you for free at the start of every challenge.
+
+Cards: [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun).
 
 Done when: War Pigs is bought, or noted for the cleanup.
 :::
@@ -52,6 +56,8 @@ Paparazzi cameras are hidden in the shower: if they photograph Ratchet without h
 2. The moment Ratchet loses his towel, run to the nearest laundry bin for a new one before carrying on.
 3. Fight close to the bins so the run back is short.
 
+Cards: [Cover Your Shame!](db:challenges/arena-showers-2).
+
 Done when: the challenge is won.
 :::
 
@@ -61,6 +67,8 @@ Kill the inmates without letting them lose their towels. The game's own hint: th
 
 1. Pick **Didn't need to see that!** from the challenge list.
 2. Lure enemies under the running showers and in front of the dryers to finish them there, rather than blasting them in the open.
+
+Cards: [Didn't need to see that!](db:challenges/arena-showers-3).
 
 Done when: the challenge is won.
 :::
@@ -72,6 +80,8 @@ The dryers have been hacked to pour heat into the room. Keep the showers running
 1. Pick **It's a Dry Heat** from the challenge list.
 2. Fight beside the showers and keep them running; the heat builds whenever you're away from the water.
 3. Clear the room as fast as you can.
+
+Cards: [It's a Dry Heat](db:challenges/arena-showers-4).
 
 Done when: the challenge is won. This opens the Mega Challenge.
 :::
@@ -90,6 +100,8 @@ Done when: the challenge is won. This opens the Mega Challenge.
 4. Break health crates when nobody is near, not in the middle of a crowd.
 5. If it keeps failing, leave it for the story cleanup, with more health and stronger weapons; the bolt is already yours.
 :::
+
+Cards: [Mega Challenge: Shower](db:challenges/arena-showers-5), [Modesty](db:skill-points/sp-modesty), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
 
 Done when: the titanium bolt is collected and the **Modesty** skill point message has appeared. All five Showers challenges are now won.
 ::::

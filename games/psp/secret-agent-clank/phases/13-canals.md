@@ -17,7 +17,7 @@ Three hydrofoil challenges and four skill points. Raise the hydrofoil with L and
 - **Deep Six**: never get hit by a seeking mine (the ones with **red** lights; the yellow ones don't count).
 - **Wake Of Destruction**: destroy every breakable object on the course: bridges, tunnel covers, boats, signs.
 
-**Boat controls:** ✕ jumps; tap L or R to ram sideways with the pistons (also shakes off sticky mines); hold **L and R together** to raise the hydrofoil for a moment so mines, shots and torpedoes pass underneath; ○ drops mines behind you; △ fires torpedoes at red targets; □ or pulling back brakes.
+**Boat controls:** ✕ jumps; tap L or R to ram sideways with the pistons (also shakes off sticky mines); hold **L and R together** (on the Deck, both **bumpers**: the right stick sends only one at a time) to raise the hydrofoil for a moment so mines, shots and torpedoes pass underneath; ○ drops mines behind you; △ fires torpedoes at red targets; □ or pulling back brakes.
 
 :::threats
 - Red-lit seeking mines that home in on the boat.
@@ -34,6 +34,8 @@ Three hydrofoil challenges and four skill points. Raise the hydrofoil with L and
 :::
 
 If either skill point fails, finish the course anyway, then replay it from pause → **Case Files** → **Special Missions** → **Venantonio Canals** → **Great Escape**.
+
+Cards: [Great Escape](db:challenges/veh-great-escape), [Deep Six](db:skill-points/sp-deep-six), [Wake Of Destruction](db:skill-points/sp-wake-of-destruction).
 
 Done when: the Great Escape is won, and the **Deep Six** and **Wake Of Destruction** skill point messages have both appeared.
 ::::
@@ -52,6 +54,8 @@ Done when: the Great Escape is won, and the **Deep Six** and **Wake Of Destructi
 4. Torpedoes that come from behind can also be dodged, or rammed into posts and gondolas.
 :::
 
+Cards: [Evasive Maneuvers](db:skill-points/sp-evasive-maneuvers).
+
 Done when: the **Evasive Maneuvers** skill point message has appeared.
 ::::
 
@@ -63,6 +67,8 @@ Clank is a pizza delivery bot under attack: **Speedboating** asks for **40** ene
 2. Fire torpedoes (△) at every red target and ram (L or R) anything alongside you. Drop mines (○) for boats behind you.
 3. Don't slow down to finish one enemy; more keep coming ahead.
 4. If time runs out, restart the challenge.
+
+Cards: [Speedboating](db:challenges/veh-speedboating).
 
 Done when: Speedboating is won.
 :::
@@ -79,6 +85,8 @@ Done when: Speedboating is won.
 2. Use □ (or pull back) to brake when a ring sits right after a turn.
 3. One missed ring means the skill point is gone for this run: restart straight away.
 :::
+
+Cards: [Threading the Needle](db:challenges/veh-threading-the-needle), [Ringmaster](db:skill-points/sp-ringmaster).
 
 Done when: Threading the Needle is won and the **Ringmaster** skill point message has appeared. All three canal challenges are now won.
 ::::

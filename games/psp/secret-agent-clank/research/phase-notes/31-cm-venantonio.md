@@ -12,4 +12,7 @@ Stage 4, 2026-12-24, from the pack's source library only.
 - Added an optional spawner levelling step (grants/ifSkipped, affects 36-cm-treehouse-proto-max, skipnote there).
 
 ## Verify
-- 31-cm-venantonio-spawner: which Blowtorch room holds the endless spawner. Tried S005, S001, W01, S003. Next: look on device.
+- 31-cm-venantonio-spawner: which Blowtorch room holds the endless spawner. Tried S005, S001, W01, S003, G (BlueLombaX, Ratchet Galaxy forum guide, `confirm-web.md` end) (drone generator with a titanium bolt behind the first door on the left; "endless" not stated: weak support). Next: look on device.
+
+## Stage 5 review
+- The alien code spots in this phase rest on S004 alone; no second source places them. The game data confirms only the count per level (3). Kept as written; a code that isn't where S004 puts it is searched for with the Shades as in handbook 18.

@@ -41,7 +41,7 @@ Done when: every Proto you own has gained at least one Proto level here.
 ### Escape down the canals
 No skill point or target is needed this time.
 
-1. **△** fires torpedoes at red targets, **○** drops mines, **✕** jumps, **L** / **R** bumps boats aside. Hold **L + R** together to raise the hydrofoil over mine lines and under enemy shots.
+1. **△** fires torpedoes at red targets, **○** drops mines, **✕** jumps, **L** / **R** bumps boats aside. Hold **L + R** together on the Deck's bumpers to raise the hydrofoil over mine lines and under enemy shots.
 2. Jump the acid whirlpools from the top of each ramp.
 3. A wreck restarts you at the last checkpoint.
 

@@ -8,6 +8,8 @@ summary: "How the 65 skill points work, run-long conditions and replays, and the
 
 **Skill points** are hidden feats, a few on almost every level. There are **65**. A message pops up the moment you earn one, and the pause menu keeps a list of the ones you have. The guide spells out every condition in the step where it happens.
 
+All 65 with their level and condition, from the game data: [Skill points](db:skill-points).
+
 What they ask for, roughly:
 
 - **Play a level a certain way**: melee only, one weapon only, never hit, never seen, every guard taken down by stealth.
@@ -18,7 +20,7 @@ What they ask for, roughly:
 
 Each skill point counts towards the **cheats** ([below](#cheats)), and earning all 65 is its own checklist entry (**Spymaster**). Every skill point also has its own checklist entry. The guide places each one in the step where it happens, with the condition spelled out, and gets all 65 in the story, where enemies are softer ([Challenge Mode](hb:15-challenge-mode#no-difficulty-menu)).
 
-**One trap.** In Challenge Mode's secret area, viewing the **concept art** reportedly marks skill points you haven't earned as done: they count towards the total but the real feat (and its checklist entry) is never earned. The guide treats this as a bug and opens the concept art only after all 65 are earned for real ([The concept art warning](hb:18-alien-codes-treehouse#the-concept-art-warning)). It's one player's report. To be confirmed while playing.
+**One precaution.** One player reported that viewing the **concept art** in Challenge Mode's secret area marked unearned skill points as done. The game's code shows no way for that to happen, so it was probably their achievement tracker, but the guide still opens the concept art only after all 65 are earned for real ([The concept art warning](hb:18-alien-codes-treehouse#the-concept-art-warning)).
 
 ## Run-long conditions and replays
 

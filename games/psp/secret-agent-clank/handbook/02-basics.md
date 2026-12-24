@@ -57,9 +57,9 @@ Clank and Ratchet each have their own **hero level** that raises their maximum h
 
 This guide uses **the game's own saves only**. PPSSPP's save states, rewind and speed controls are switched off in setup and never used.
 
-- **Saving by hand:** Start → **Options** → **Save**, then pick a slot. The guide asks for a hand save before every level with a hard condition, before each skill point attempt you might want to retry, and at the end of each phase.
+- **Saving by hand:** Start → **Options** → **Save**, then pick a file. The guide asks for a hand save before every level with a hard condition, before each skill point attempt you might want to retry, and at the end of each phase.
 - **Auto-save:** the game also saves by itself at certain points. If a save ever fails, auto-save stays off until you save once by hand. The guide never relies on auto-save, because it can fire just after a mistake.
-- **Two slots.** Slot 1 is your active game all the way through. Before the final story sequence, the guide has you save a copy to **slot 2** and leave it alone: starting Challenge Mode writes over the active slot at once, with no choice of slot, so slot 2 keeps the finished story file ([why](hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save)).
+- **Two files.** The game has five save files; the guide uses two. File 1 is your active game all the way through. Before the final story sequence, the guide has you save a copy to **file 2** and leave it alone: starting Challenge Mode writes over the active file at once, with no choice of file, so file 2 keeps the finished story file ([why](hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save)).
 - **Checkpoints.** If Clank, Ratchet or Qwark dies, play resumes at the last checkpoint with bolts and purchases kept. Some skill points survive a checkpoint restart (the guide says which); most don't.
 - **Retrying.** When a run-long condition breaks (one hit, one wrong weapon, one guard who sees you), don't play on. Press **L4** → **Reset**, then load your hand save from the title screen. Or replay the level from Case Files if you've already finished it.
 - **Arena and vehicle challenges** offer to play again when they end, and can be quit and restarted from their pause menu; nothing is lost.

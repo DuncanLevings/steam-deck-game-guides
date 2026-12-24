@@ -64,7 +64,7 @@ The level plays as in the story: fish searchlights, stealth takedowns, Omni-Key 
 1. **Code 1**: when you open the door to the **second** room (the first one with fish), look straight across at the far wall.
 2. **Code 2**: when you open the door to the room after the **first** tunnel of homing mines, look straight across at the far wall.
 3. **Code 3**: when you open the door to the room after the **second** tunnel of homing mines, look straight across at the far wall.
-4. A message says you've found every alien code. Pause → **Options** → **Save** into your active slot.
+4. A message says you've found every alien code. Pause → **Options** → **Save** into file 1.
 5. You don't need to finish the level or fight Klunk: the next phase goes straight to the secret area.
 
 Done when: the base shows 3 of 3 alien codes (**Klunky Codes** on the checklist), Case Files shows 27 in all, and you've saved.

@@ -12,4 +12,6 @@ Evidence: `device-compat.md` (PPSSPP facts for UCUS-98697: compat.ini DeswizzleD
 - No Size Matters-style three-file plan: only one Challenge Mode run.
 
 ## verify (in steps)
-picture (Deck speed incl. gondolas, bloom at 1x), controls (right-stick direction, Camera Left/Right, Strafe Controls), Steam shortcut launch options, saves (slot count, autosave timing), lockdown (hotkey names), app-switching (sleep/wake with PPSSPP), latency (need and setting names).
+picture (Deck speed incl. gondolas, bloom at 1x), controls (right-stick direction, Camera Left/Right, Strafe Controls), Steam shortcut (exact launch string), saves (autosave timing only), app-switching (sleep/wake with PPSSPP), latency (timing feel only).
+
+Confirm pass 2026-12-24: lockdown hotkey names and latency setting names settled from PPSSPP v2.0.2 source (W03, `confirm-web.md` §1-2); lockdown `verify` removed. Save files = 5 (DATA0-DATA4, D01 BOOT code, `confirm-code.md` §4); the saves `verify` now asks only when auto-save fires.

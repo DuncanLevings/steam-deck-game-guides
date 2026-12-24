@@ -32,6 +32,8 @@ Eight rounds; winning gives the password Clank needs.
 2. Kill from range on the move with the **Killer Bee Mine Mk. II** and the **Ordnance Launcher**, and keep the multiplier alive.
 3. Refill from the ammo crates when a weapon runs low.
 
+Cards: [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
+
 Done when: the eighth round ends and the password is won.
 :::
 

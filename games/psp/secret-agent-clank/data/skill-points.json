@@ -7,7 +7,8 @@
       "firstSeen": "01-boltaire",
       "area": "Outside, Boltaire",
       "level": 1,
-      "condition": "Finish the level using melee only"
+      "condition": "Finish the level using melee only",
+      "route": "[Step](step:01-boltaire-finish-run)"
     },
     {
       "id": "sp-silent-night",
@@ -15,7 +16,8 @@
       "firstSeen": "01-boltaire",
       "area": "Outside, Boltaire",
       "level": 1,
-      "condition": "Stealth takedown on every museum guard"
+      "condition": "Stealth takedown on every museum guard",
+      "route": "[Step](step:01-boltaire-finish-run)"
     },
     {
       "id": "sp-pyrrhic-victory",
@@ -23,7 +25,8 @@
       "firstSeen": "01-boltaire",
       "area": "Main Halls, Boltaire",
       "level": 2,
-      "condition": "Take damage only in the final stretch"
+      "condition": "Take damage only in the final stretch",
+      "route": "[Step](step:01-boltaire-pyrrhic-victory)"
     },
     {
       "id": "sp-triple-platinum-record",
@@ -31,7 +34,8 @@
       "firstSeen": "01-boltaire",
       "area": "Main Halls, Boltaire",
       "level": 2,
-      "condition": "Finish the rhythm segment with no missed inputs"
+      "condition": "Finish the rhythm segment with no missed inputs",
+      "route": "[Step](step:01-boltaire-gem-wing)"
     },
     {
       "id": "sp-stainless-steel",
@@ -39,7 +43,8 @@
       "firstSeen": "02-max-security-cells",
       "area": "Max-Security Cellblocks (prison)",
       "level": 3,
-      "condition": "No damage in the Mega Challenge"
+      "condition": "No damage in the Mega Challenge",
+      "route": "[Step](step:25-story-cleanup-stainless-steel)"
     },
     {
       "id": "sp-playing-with-fire",
@@ -47,7 +52,8 @@
       "firstSeen": "02-max-security-cells",
       "area": "Max-Security Cellblocks (prison)",
       "level": 3,
-      "condition": "Get 5 enemies killed by running them into thrown firebombs"
+      "condition": "Get 5 enemies killed by running them into thrown firebombs",
+      "route": "[Step](step:02-max-security-cells-playing-with-fire)"
     },
     {
       "id": "sp-speed-demon",
@@ -55,7 +61,8 @@
       "firstSeen": "03-asyanica-gadgebots",
       "area": "Skyline Rooftops, Asyanica",
       "level": 4,
-      "condition": "Finish Rescue Clank! within 1:25"
+      "condition": "Finish Rescue Clank! within 1:25",
+      "route": "[Step](step:03-asyanica-gadgebots-speed-demon)"
     },
     {
       "id": "sp-robot-finds-ninja",
@@ -63,7 +70,8 @@
       "firstSeen": "04-asyanica-rooftops",
       "area": "Skyline Rooftops, Asyanica",
       "level": 4,
-      "condition": "Finish Rescue Clank! with no Gadgebot hurt"
+      "condition": "Finish Rescue Clank! with no Gadgebot hurt",
+      "route": "[Step](step:04-asyanica-rooftops-finish-run)"
     },
     {
       "id": "sp-perfect-chrome-finish",
@@ -71,7 +79,8 @@
       "firstSeen": "03-asyanica-gadgebots",
       "area": "Skyline Rooftops, Asyanica",
       "level": 4,
-      "condition": "Stealth-kill every enemy that allows it"
+      "condition": "Stealth-kill every enemy that allows it",
+      "route": "[Step](step:03-asyanica-gadgebots-perfect-chrome)"
     },
     {
       "id": "sp-black-tie-affair",
@@ -79,7 +88,8 @@
       "firstSeen": "04-asyanica-rooftops",
       "area": "Skyline Rooftops, Asyanica",
       "level": 4,
-      "condition": "Kill with the Tie-A-Rang only"
+      "condition": "Kill with the Tie-A-Rang only",
+      "route": "[Step](step:04-asyanica-rooftops-black-tie)"
     },
     {
       "id": "sp-like-the-wind",
@@ -87,7 +97,8 @@
       "firstSeen": "04-asyanica-rooftops",
       "area": "Skyline Rooftops, Asyanica",
       "level": 4,
-      "condition": "Finish without being hit"
+      "condition": "Finish without being hit",
+      "route": "[Step](step:04-asyanica-rooftops-finish-run)"
     },
     {
       "id": "sp-inverse-ninja-law",
@@ -95,7 +106,8 @@
       "firstSeen": "04-asyanica-rooftops",
       "area": "Larger Than Life, Asyanica",
       "level": 5,
-      "condition": "Kill 99 ninjas in the fight"
+      "condition": "Kill 99 ninjas in the fight",
+      "route": "[Step](step:04-asyanica-rooftops-larger-than-life)"
     },
     {
       "id": "sp-blaster-overload",
@@ -103,7 +115,8 @@
       "firstSeen": "04-asyanica-rooftops",
       "area": "Larger Than Life, Asyanica",
       "level": 5,
-      "condition": "Beat the boss without the standard blaster"
+      "condition": "Beat the boss without the standard blaster",
+      "route": "[Step](step:04-asyanica-rooftops-larger-than-life)"
     },
     {
       "id": "sp-perfect-tango",
@@ -111,7 +124,8 @@
       "firstSeen": "05-glaciara",
       "area": "Countess's Villa, Glaciara",
       "level": 7,
-      "condition": "No missed inputs in the dance"
+      "condition": "No missed inputs in the dance",
+      "route": "[Step](step:05-glaciara-tango)"
     },
     {
       "id": "sp-black-diamond",
@@ -119,7 +133,8 @@
       "firstSeen": "05-glaciara",
       "area": "Ski Slopes, Glaciara",
       "level": 8,
-      "condition": "Hit no obstacles (enemy fire is fine)"
+      "condition": "Hit no obstacles (enemy fire is fine)",
+      "route": "[Step](step:05-glaciara-villa-escape)"
     },
     {
       "id": "sp-smooth-moves",
@@ -127,7 +142,8 @@
       "firstSeen": "05-glaciara",
       "area": "Ski Slopes, Glaciara",
       "level": 8,
-      "condition": "Get 15 enemies killed by their own side"
+      "condition": "Get 15 enemies killed by their own side",
+      "route": "[Step](step:05-glaciara-black-diamond)"
     },
     {
       "id": "sp-ringleader",
@@ -135,7 +151,8 @@
       "firstSeen": "05-glaciara",
       "area": "Ski Slopes, Glaciara",
       "level": 8,
-      "condition": "Every ring in Go for the Gold"
+      "condition": "Every ring in Go for the Gold",
+      "route": "[Step](step:05-glaciara-go-for-the-gold)"
     },
     {
       "id": "sp-empty-the-warrens",
@@ -143,7 +160,8 @@
       "firstSeen": "06-mess-hall",
       "area": "Mess Hall (prison)",
       "level": 9,
-      "condition": "More than 89 kills in Tyhrranoid Recycling"
+      "condition": "More than 89 kills in Tyhrranoid Recycling",
+      "route": "[Step](step:06-mess-hall-tyhrranoid-recycling)"
     },
     {
       "id": "sp-antaeus",
@@ -151,7 +169,8 @@
       "firstSeen": "06-mess-hall",
       "area": "Mess Hall (prison)",
       "level": 9,
-      "condition": "Beat the Mega Challenge without jumping"
+      "condition": "Beat the Mega Challenge without jumping",
+      "route": "[Step](step:06-mess-hall-mega-challenge)"
     },
     {
       "id": "sp-master-of-disguise",
@@ -159,7 +178,8 @@
       "firstSeen": "07-azcotal-alley",
       "area": "Azcotal Alley, Rionosis",
       "level": 10,
-      "condition": "Use a disguise station every time the Kingpin grows suspicious"
+      "condition": "Use a disguise station every time the Kingpin grows suspicious",
+      "route": "[Step](step:07-azcotal-alley-disguise-replay)"
     },
     {
       "id": "sp-trash-talk",
@@ -167,7 +187,8 @@
       "firstSeen": "07-azcotal-alley",
       "area": "Azcotal Alley, Rionosis",
       "level": 10,
-      "condition": "Lure out and kill every Henchman with trashcans"
+      "condition": "Lure out and kill every Henchman with trashcans",
+      "route": "[Step](step:07-azcotal-alley-tail)"
     },
     {
       "id": "sp-deadly-hands",
@@ -175,7 +196,8 @@
       "firstSeen": "07-azcotal-alley",
       "area": "Azcotal Alley, Rionosis",
       "level": 10,
-      "condition": "Kill all the Kingpin's guards before his fourth tourist cart"
+      "condition": "Kill all the Kingpin's guards before his fourth tourist cart",
+      "route": "[Step](step:07-azcotal-alley-tail)"
     },
     {
       "id": "sp-steel-rain",
@@ -183,7 +205,8 @@
       "firstSeen": "08-gondola-jack",
       "area": "Mountainside Ascent, Rionosis",
       "level": 11,
-      "condition": "Knock at least 10 Henchbots off the gondolas"
+      "condition": "Knock at least 10 Henchbots off the gondolas",
+      "route": "[Step](step:08-gondola-jack-get-a-lift)"
     },
     {
       "id": "sp-52-card-pickup",
@@ -191,7 +214,8 @@
       "firstSeen": "08-gondola-jack",
       "area": "Mountainside Ascent, Rionosis",
       "level": 11,
-      "condition": "Finish Jack with cards or punches, never bombs"
+      "condition": "Finish Jack with cards or punches, never bombs",
+      "route": "[Step](step:08-gondola-jack-jack)"
     },
     {
       "id": "sp-dress-for-success",
@@ -199,7 +223,8 @@
       "firstSeen": "08-gondola-jack",
       "area": "Mountainside Ascent, Rionosis",
       "level": 11,
-      "condition": "Make Jack hit himself with 3 of his hats"
+      "condition": "Make Jack hit himself with 3 of his hats",
+      "route": "[Step](step:08-gondola-jack-jack)"
     },
     {
       "id": "sp-beat-the-house",
@@ -207,7 +232,8 @@
       "firstSeen": "09-casino",
       "area": "Main Floor (casino)",
       "level": 13,
-      "condition": "20 stealth kills in the level"
+      "condition": "20 stealth kills in the level",
+      "route": "[Step](step:09-casino-beat-the-house)"
     },
     {
       "id": "sp-indian-burn",
@@ -215,7 +241,8 @@
       "firstSeen": "10-exercise-yard",
       "area": "The Exercise Yard (prison)",
       "level": 14,
-      "condition": "10 dodgeball kills"
+      "condition": "10 dodgeball kills",
+      "route": "[Step](step:10-exercise-yard-dodgeball)"
     },
     {
       "id": "sp-the-law-can-t-touch-me",
@@ -223,7 +250,8 @@
       "firstSeen": "10-exercise-yard",
       "area": "The Exercise Yard (prison)",
       "level": 14,
-      "condition": "Mega Challenge without a hit from the yard guns"
+      "condition": "Mega Challenge without a hit from the yard guns",
+      "route": "[Step](step:10-exercise-yard-mega)"
     },
     {
       "id": "sp-lucky-sevens",
@@ -231,7 +259,8 @@
       "firstSeen": "11-high-stakes",
       "area": "High Stakes Room (casino)",
       "level": 15,
-      "condition": "Score 77,700 in the timing segment"
+      "condition": "Score 77,700 in the timing segment",
+      "route": "[Step](step:11-high-stakes-poker)"
     },
     {
       "id": "sp-a-gadgebot-stands-alone",
@@ -239,7 +268,8 @@
       "firstSeen": "11-high-stakes",
       "area": "High Stakes Room (casino)",
       "level": 15,
-      "condition": "Never revive a Gadgebot in either arena here"
+      "condition": "Never revive a Gadgebot in either arena here",
+      "route": "[Step](step:11-high-stakes-poker)"
     },
     {
       "id": "sp-all-slime-must-burn",
@@ -247,7 +277,8 @@
       "firstSeen": "12-venantonio-lab",
       "area": "Secret Laboratory, Venantonio",
       "level": 16,
-      "condition": "Kill amoeboids with melee and the Blowtorch Briefcase only"
+      "condition": "Kill amoeboids with melee and the Blowtorch Briefcase only",
+      "route": "[Step](step:12-venantonio-lab-all-slime)"
     },
     {
       "id": "sp-ramming-speed",
@@ -255,7 +286,8 @@
       "firstSeen": "12-venantonio-lab",
       "area": "Secret Laboratory, Venantonio",
       "level": 16,
-      "condition": "Ram 10 amoeboids with a small engine block"
+      "condition": "Ram 10 amoeboids with a small engine block",
+      "route": "[Step](step:12-venantonio-lab-ramming)"
     },
     {
       "id": "sp-evasive-maneuvers",
@@ -263,7 +295,8 @@
       "firstSeen": "13-canals",
       "area": "Canals, Venantonio",
       "level": 17,
-      "condition": "Dodge 8 torpedoes in the hydrofoil"
+      "condition": "Dodge 8 torpedoes in the hydrofoil",
+      "route": "[Step](step:13-canals-evasive)"
     },
     {
       "id": "sp-deep-six",
@@ -271,7 +304,8 @@
       "firstSeen": "13-canals",
       "area": "Canals, Venantonio",
       "level": 17,
-      "condition": "Never touch a seeking mine"
+      "condition": "Never touch a seeking mine",
+      "route": "[Step](step:13-canals-great-escape)"
     },
     {
       "id": "sp-wake-of-destruction",
@@ -279,7 +313,8 @@
       "firstSeen": "13-canals",
       "area": "Canals, Venantonio",
       "level": 17,
-      "condition": "Destroy everything breakable, bridges and tunnel covers included"
+      "condition": "Destroy everything breakable, bridges and tunnel covers included",
+      "route": "[Step](step:13-canals-great-escape)"
     },
     {
       "id": "sp-ringmaster",
@@ -287,7 +322,8 @@
       "firstSeen": "13-canals",
       "area": "Canals, Venantonio",
       "level": 17,
-      "condition": "Every ring in Threading the Needle"
+      "condition": "Every ring in Threading the Needle",
+      "route": "[Step](step:13-canals-threading)"
     },
     {
       "id": "sp-twinkle-toes",
@@ -295,7 +331,8 @@
       "firstSeen": "14-opera",
       "area": "Madam Butterqwark, Venantonio",
       "level": 18,
-      "condition": "Chain 5 butterfly bounces without landing on stage"
+      "condition": "Chain 5 butterfly bounces without landing on stage",
+      "route": "[Step](step:14-opera-butterqwark)"
     },
     {
       "id": "sp-magnum-opus",
@@ -303,7 +340,8 @@
       "firstSeen": "14-opera",
       "area": "Madam Butterqwark, Venantonio",
       "level": 18,
-      "condition": "Get through the whole opera unhit"
+      "condition": "Get through the whole opera unhit",
+      "route": "[Step](step:14-opera-butterqwark)"
     },
     {
       "id": "sp-sold-out",
@@ -311,7 +349,8 @@
       "firstSeen": "14-opera",
       "area": "Madam Butterqwark, Venantonio",
       "level": 18,
-      "condition": "Reach 150,000 box office"
+      "condition": "Reach 150,000 box office",
+      "route": "[Step](step:14-opera-butterqwark)"
     },
     {
       "id": "sp-with-interest",
@@ -319,7 +358,8 @@
       "firstSeen": "15-fort-sprocket",
       "area": "Mine Shafts, Fort Sprocket",
       "level": 19,
-      "condition": "Get 5 Static Midges killed by Bolt Thief fire"
+      "condition": "Get 5 Static Midges killed by Bolt Thief fire",
+      "route": "[Step](step:15-fort-sprocket-with-interest)"
     },
     {
       "id": "sp-androids-in-disguise",
@@ -327,7 +367,8 @@
       "firstSeen": "15-fort-sprocket",
       "area": "Mine Shafts, Fort Sprocket",
       "level": 19,
-      "condition": "Stealth-kill 2 disguised Doppelgangers while disguised as one"
+      "condition": "Stealth-kill 2 disguised Doppelgangers while disguised as one",
+      "route": "[Step](step:15-fort-sprocket-doppelganger-2)"
     },
     {
       "id": "sp-vault-vault",
@@ -335,7 +376,8 @@
       "firstSeen": "16-vaultbreakers",
       "area": "Galactic Bolt Reserve, Fort Sprocket",
       "level": 20,
-      "condition": "Finish Vaultbreakers within 8:25"
+      "condition": "Finish Vaultbreakers within 8:25",
+      "route": "[Step](step:16-vaultbreakers-vault-vault)"
     },
     {
       "id": "sp-el-d-a-de-los-muertos",
@@ -343,7 +385,8 @@
       "firstSeen": "16-vaultbreakers",
       "area": "Galactic Bolt Reserve, Fort Sprocket",
       "level": 20,
-      "condition": "All three Gadgebots wearing Static Midge helmets at once"
+      "condition": "All three Gadgebots wearing Static Midge helmets at once",
+      "route": "[Step](step:16-vaultbreakers-helmets)"
     },
     {
       "id": "sp-ruba-dub-club",
@@ -351,7 +394,8 @@
       "firstSeen": "17-showers",
       "area": "Showers (prison)",
       "level": 21,
-      "condition": "Damage the Amoeboid king with the wrench only"
+      "condition": "Damage the Amoeboid king with the wrench only",
+      "route": "[Step](step:17-showers-king)"
     },
     {
       "id": "sp-modesty",
@@ -359,7 +403,8 @@
       "firstSeen": "17-showers",
       "area": "Showers (prison)",
       "level": 21,
-      "condition": "Never lose your towel in the Mega Challenge"
+      "condition": "Never lose your towel in the Mega Challenge",
+      "route": "[Step](step:17-showers-mega)"
     },
     {
       "id": "sp-it-s-a-delicacy-somewhere",
@@ -367,7 +412,8 @@
       "firstSeen": "18-spaceship-graveyard",
       "area": "Launch Pad, Spaceship Graveyard",
       "level": 22,
-      "condition": "Blow up every mature spore"
+      "condition": "Blow up every mature spore",
+      "route": "[Step](step:18-spaceship-graveyard-spores)"
     },
     {
       "id": "sp-revenant",
@@ -375,7 +421,8 @@
       "firstSeen": "18-spaceship-graveyard",
       "area": "Launch Pad, Spaceship Graveyard",
       "level": 22,
-      "condition": "Clear the salvage yard unseen before the last door opens"
+      "condition": "Clear the salvage yard unseen before the last door opens",
+      "route": "[Step](step:18-spaceship-graveyard-revenant)"
     },
     {
       "id": "sp-punchy",
@@ -383,7 +430,8 @@
       "firstSeen": "19-saint-qwark-quasar",
       "area": "Saint Qwark, Spaceship Graveyard",
       "level": 23,
-      "condition": "Beat all the pirates with punches only"
+      "condition": "Beat all the pirates with punches only",
+      "route": "[Step](step:19-saint-qwark-quasar-saint-qwark)"
     },
     {
       "id": "sp-sour-victory",
@@ -391,7 +439,8 @@
       "firstSeen": "19-saint-qwark-quasar",
       "area": "Saint Qwark, Spaceship Graveyard",
       "level": 23,
-      "condition": "Kill the Kudzu Monster with lemons only"
+      "condition": "Kill the Kudzu Monster with lemons only",
+      "route": "[Step](step:19-saint-qwark-quasar-saint-qwark)"
     },
     {
       "id": "sp-min-maxing",
@@ -399,7 +448,8 @@
       "firstSeen": "19-saint-qwark-quasar",
       "area": "The Quasar Fields, Giant Clank",
       "level": 24,
-      "condition": "Score 1,075 (1,550 in Challenge Mode)"
+      "condition": "Score 1,075 (1,550 in Challenge Mode)",
+      "route": "[Step](step:19-saint-qwark-quasar-quasar-fields)"
     },
     {
       "id": "sp-i-kill-the-rock",
@@ -407,7 +457,8 @@
       "firstSeen": "19-saint-qwark-quasar",
       "area": "The Quasar Fields, Giant Clank",
       "level": 24,
-      "condition": "Destroy all 3 Mega Rock dreadnoughts"
+      "condition": "Destroy all 3 Mega Rock dreadnoughts",
+      "route": "[Step](step:19-saint-qwark-quasar-quasar-fields)"
     },
     {
       "id": "sp-whip-it-good",
@@ -415,7 +466,8 @@
       "firstSeen": "20-prison-breakout",
       "area": "Breakout! (prison)",
       "level": 25,
-      "condition": "40 Plasma Whip kills"
+      "condition": "40 Plasma Whip kills",
+      "route": "[Step](step:20-prison-breakout-amoeboid-on-a-pole)"
     },
     {
       "id": "sp-hanging-judge",
@@ -423,7 +475,8 @@
       "firstSeen": "20-prison-breakout",
       "area": "Breakout! (prison)",
       "level": 25,
-      "condition": "Beat the main challenge with no prisoner escaping"
+      "condition": "Beat the main challenge with no prisoner escaping",
+      "route": "[Step](step:20-prison-breakout-catch-as-catch-can)"
     },
     {
       "id": "sp-yeeee-haaaaaw",
@@ -431,7 +484,8 @@
       "firstSeen": "21-dams-edge",
       "area": "Dam's Edge, Hydrano",
       "level": 26,
-      "condition": "Roll as you go off a cliff"
+      "condition": "Roll as you go off a cliff",
+      "route": "[Step](step:21-dams-edge-chasing-a-lead)"
     },
     {
       "id": "sp-offensive-driver",
@@ -439,7 +493,8 @@
       "firstSeen": "21-dams-edge",
       "area": "Dam's Edge, Hydrano",
       "level": 26,
-      "condition": "Finish the timed challenge with 60 s or more left"
+      "condition": "Finish the timed challenge with 60 s or more left",
+      "route": "[Step](step:21-dams-edge-rush-hour)"
     },
     {
       "id": "sp-slippery-slope",
@@ -447,7 +502,8 @@
       "firstSeen": "21-dams-edge",
       "area": "Dam's Edge, Hydrano",
       "level": 26,
-      "condition": "5 oil slicks in one life"
+      "condition": "5 oil slicks in one life",
+      "route": "[Step](step:21-dams-edge-chasing-a-lead)"
     },
     {
       "id": "sp-ring-around-the-rosie",
@@ -455,7 +511,8 @@
       "firstSeen": "21-dams-edge",
       "area": "Dam's Edge, Hydrano",
       "level": 26,
-      "condition": "Every ring in Driving Test"
+      "condition": "Every ring in Driving Test",
+      "route": "[Step](step:21-dams-edge-driving-test)"
     },
     {
       "id": "sp-he-cleans-pools-too",
@@ -463,7 +520,8 @@
       "firstSeen": "22-qwark-dam",
       "area": "A Fictionful of Dollars!, Hydrano",
       "level": 27,
-      "condition": "20 kills with one lawnmower"
+      "condition": "20 kills with one lawnmower",
+      "route": "[Step](step:22-qwark-dam-fictionful)"
     },
     {
       "id": "sp-perfect-mirror",
@@ -471,7 +529,8 @@
       "firstSeen": "22-qwark-dam",
       "area": "A Fictionful of Dollars!, Hydrano",
       "level": 27,
-      "condition": "No leak ever springs"
+      "condition": "No leak ever springs",
+      "route": "[Step](step:22-qwark-dam-fictionful)"
     },
     {
       "id": "sp-cereal-decoder-ring",
@@ -479,7 +538,8 @@
       "firstSeen": "23-underwater-bunker",
       "area": "Main Bulkhead Lock, Underwater Base",
       "level": 28,
-      "condition": "Finish Knockin' on Klunk's Door within 4:30"
+      "condition": "Finish Knockin' on Klunk's Door within 4:30",
+      "route": "[Step](step:23-underwater-bunker-cereal-decoder)"
     },
     {
       "id": "sp-l33t-h4xx0r",
@@ -487,7 +547,8 @@
       "firstSeen": "24-clank-under-glass",
       "area": "Super Secret Base, Underwater Base",
       "level": 29,
-      "condition": "Fail no Omni-Key puzzle"
+      "condition": "Fail no Omni-Key puzzle",
+      "route": "[Step](step:24-clank-under-glass-finish)"
     },
     {
       "id": "sp-rust-proof",
@@ -495,7 +556,8 @@
       "firstSeen": "24-clank-under-glass",
       "area": "Super Secret Base, Underwater Base",
       "level": 29,
-      "condition": "Never fall in the water"
+      "condition": "Never fall in the water",
+      "route": "[Step](step:24-clank-under-glass-finish)"
     },
     {
       "id": "sp-i-m-not-there",
@@ -503,7 +565,8 @@
       "firstSeen": "24-clank-under-glass",
       "area": "Super Secret Base, Underwater Base",
       "level": 29,
-      "condition": "Never be seen by enemies, lasers or fish"
+      "condition": "Never be seen by enemies, lasers or fish",
+      "route": "[Step](step:24-clank-under-glass-finish)"
     },
     {
       "id": "sp-turn-the-tables",
@@ -511,7 +574,8 @@
       "firstSeen": "26-finale",
       "area": "Klunk's Villainous Lair, Underwater Base",
       "level": 30,
-      "condition": "4 or more takedowns on Klunk, never taken down yourself"
+      "condition": "4 or more takedowns on Klunk, never taken down yourself",
+      "route": "[Step](step:26-finale-klunk)"
     },
     {
       "id": "sp-a-pretty-good-likeness",
@@ -519,7 +583,8 @@
       "firstSeen": "26-finale",
       "area": "Klunk's Villainous Lair, Underwater Base",
       "level": 30,
-      "condition": "Beat Klunk without damaging Robo-Ratchet"
+      "condition": "Beat Klunk without damaging Robo-Ratchet",
+      "route": "[Step](step:26-finale-klunk)"
     }
   ]
 }

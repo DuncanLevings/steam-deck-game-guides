@@ -20,6 +20,8 @@ The story challenge: four rounds of a prison break, and you must stop the prison
 4. A prisoner got out? The challenge can still be won, but Hanging Judge needs another run. Start Catch-as-Catch-Can again from the challenge list and repeat.
 5. After the win: Start → **Inventory**, press **L** or **R** and pick **Triple Wave**.
 
+Cards: [Catch-as-Catch-Can](db:challenges/arena-prison-breakout-1), [Hanging Judge](db:skill-points/sp-hanging-judge), [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
+
 Done when: Catch-as-Catch-Can is won with the Hanging Judge message, and Triple Wave is equipped.
 :::
 
@@ -31,6 +33,8 @@ These two mods are first offered at the Breakout. Ratchet's **PDA** (the Showers
 2. Buy **Flame Trails** (Plasma Whip) **35,000** and **Taser** (Shock Rocket) **35,000**.
 3. With Fire Snake and Static Charge from the Spaceship Graveyard, that completes both weapons' mods.
 4. Short of bolts? The challenge prizes below pay 40,000; buy them after those, or in the cleanup phase.
+
+Cards: [Plasma Whip](db:weapons/gadget-7-plasma-whip), [Shock Rocket](db:weapons/gadget-5-shock-rocket).
 
 Done when: both mods are bought, or noted for the cleanup.
 :::
@@ -44,6 +48,8 @@ Another prison break, with more prisoners to stop. Prize **12,000**. **Whip It G
 3. Don't chase every enemy into the crowd: health drains faster than you expect at whip range. Step back and lash at the edge of a group.
 4. Short of 40 at the end? Play the challenge again; the count starts fresh each run.
 
+Cards: [Amoeboid on a Pole](db:challenges/arena-prison-breakout-2), [Whip It Good](db:skill-points/sp-whip-it-good), [Plasma Whip](db:weapons/gadget-7-plasma-whip).
+
 Done when: the challenge is won and the Whip It Good message has appeared.
 :::
 
@@ -55,6 +61,8 @@ Prize **13,000**. The challenge screen states the goal before you start.
 2. Lead with the **Shock Rocket**, Bee Mine hives and the **Pork Bomb Gun** (War Pigs and Tasty Pigs: bacon from its kills restores health).
 3. Keep moving and use the ammo crates; order ammo from the PDA if you run dry.
 
+Cards: [Iron Man](db:challenges/arena-prison-breakout-3), [Shock Rocket](db:weapons/gadget-5-shock-rocket), [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun).
+
 Done when: Iron Man is won.
 :::
 
@@ -64,6 +72,8 @@ Prize **15,000**. It opens the Mega Challenge once Amoeboid on a Pole and Iron M
 
 1. Start **Triple Threat** from the challenge list and read its goal.
 2. Fight as in Iron Man: rockets, hives and Pork Bombs, always moving.
+
+Cards: [Triple Threat](db:challenges/arena-prison-breakout-4).
 
 Done when: Triple Threat is won.
 :::
@@ -75,6 +85,8 @@ The last arena event. The prize is a **titanium bolt**: with it you hold all fiv
 1. Refill everything, then start **Mega Challenge: Battle Royale** and read its goal.
 2. The weapons that carry Mega Challenges: **Shock Rocket**, **Bee Mine Mk. II**, **Pork Bomb Gun** with War Pigs, and **Mine Launcher**.
 3. Lost? Restart it from the challenge list; nothing is lost but time.
+
+Cards: [Mega Challenge: Battle Royale](db:challenges/arena-prison-breakout-5), [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Shock Rocket](db:weapons/gadget-5-shock-rocket), [Pork Bomb Gun](db:weapons/gadget-8-pork-bomb-gun), [Mine Launcher](db:weapons/gadget-9-mine-launcher).
 
 Done when: the titanium bolt is yours.
 :::

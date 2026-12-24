@@ -81,5 +81,7 @@ Four rounds of stopping escaping prisoners. Only the win counts this time; a few
 2. Use fast weapons that hit at range (**Dual Vindicators**, **Shard Cannon**) on runners, and lay mines on their paths.
 3. Win only this challenge here. The other Breakout challenges stay unwon in this run for levelling the Titans later.
 
+Cards: [Dual Lacerators](db:weapons/gadget-2-dual-lacerators), [Shard Gun](db:weapons/gadget-3-shard-gun).
+
 Done when: the fourth round ends and the challenge is won.
 :::

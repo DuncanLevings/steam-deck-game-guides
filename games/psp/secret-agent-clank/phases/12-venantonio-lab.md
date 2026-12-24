@@ -20,6 +20,8 @@ The vendor beside the landing platform adds four things. Buy in this order:
 4. **Explosive Nature Mod** (15,000) for Ratchet's Bee Mine. With Killer Honey from the casino, that's both Bee Mine mods.
 5. Short of bolts? Buy what you can in this order; the story cleanup buys the rest.
 
+Cards: [Bee Mine Mk. II](db:weapons/gadget-4-bee-mine-mk-ii), [Plasma Whip](db:weapons/gadget-7-plasma-whip), [Thunderstorm Umbrella](db:weapons/gadget-16-thunderstorm-umbrella).
+
 Done when: all four are bought (or everything after the Plasma Whip is noted for the cleanup).
 :::
 
@@ -30,10 +32,12 @@ Done when: all four are bought (or everything after the Plasma Whip is noted for
 3. Past the maze, take the **left** fork. It ends in a dead end with two side rooms; the **Blowtorch Briefcase** stands on a pedestal there.
 4. Pause → **Options** → **Save**. The Agency entry for the Blowtorch only counts once you've saved after picking it up.
 
+Cards: [Cufflink Bomb](db:weapons/gadget-12-cufflink-bomb), [Blowtorch Briefcase](db:weapons/gadget-15-blowtorch-briefcase).
+
 Done when: the Blowtorch Briefcase is in your weapons and the game is saved.
 :::
 
-:::step{#12-venantonio-lab-spawner kind=grind priority=optional est=15m at="Left blowtorch room, before you bomb its spawner" grants="XP for every Clank weapon you use, towards V4 (needed before any Proto upgrade in Challenge Mode)" ifSkipped="Clank's weapons rely on normal play to reach V4; the story cleanup checks them and Challenge Mode finishes any that lag." learn="hb:06-weapons#how-weapons-level-up,hb:06-weapons#clank-s-weapons"}
+:::step{#12-venantonio-lab-spawner kind=grind priority=optional est=15m at="Left blowtorch room, before you bomb its spawner" grants="XP for every Clank weapon you use, towards V4 (needed before any Proto upgrade in Challenge Mode)" ifSkipped="Clank's weapons rely on normal play to reach V4; the story cleanup checks them and Challenge Mode finishes any that lag." learn="hb:06-weapons#how-weapons-level-up,hb:06-weapons#clank-s-weapons" verify="The weapon guide says one Blowtorch room spawns robots without end while its conveyor stands, with Cufflink Bomb packs dropped as needed, but not which room; the titanium bolt page puts a trash-drone spawner in the left room, so the step takes that one, with the next room as the fallback. To be confirmed while playing"}
 ### Optional: Level Clank's weapons at the drone spawner
 The Blowtorch room has two doors with locks only the Blowtorch can melt. The **left** one (nearest the entrance as you come in) holds a trash-drone spawner on a conveyor that keeps sending robots until you destroy it. While it runs, the Agency drops a fresh Cufflink Bomb pack whenever you run dry.
 
@@ -71,6 +75,8 @@ Done when: the experiment is destroyed and you're at the first floating-platform
 1. In each platform room, punch the small platforms you can move so that they slide into amoeboids. Line them up **before** they rise; climb only once they float.
 2. Keep count. If both rooms don't give you 10, pause → **Restart Level** after the bolt in the next step is collected, and ram again.
 
+Cards: [Ramming Speed!](db:skill-points/sp-ramming-speed).
+
 Done when: the **Ramming Speed!** skill point message has appeared.
 :::
 
@@ -94,6 +100,8 @@ Done when: both lab titanium bolts are collected and the level is finished.
 2. Equip the Blowtorch whenever amoeboids are near. Use other weapons only on robots, and keep Cufflink blasts and floating platforms away from amoeboids.
 3. Don't leave any amoeboid alive behind you.
 4. If something else kills one, pause → **Restart Level**.
+
+Cards: [All Slime Must Burn](db:skill-points/sp-all-slime-must-burn), [Blowtorch Briefcase](db:weapons/gadget-15-blowtorch-briefcase).
 
 Done when: the **All Slime Must Burn** skill point message has appeared.
 :::

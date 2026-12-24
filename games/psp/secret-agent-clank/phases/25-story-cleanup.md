@@ -6,7 +6,7 @@ summary: "Win Stainless Steel, buy every story weapon, item and mod still missin
 est: 90m
 ---
 
-Starting Challenge Mode overwrites the save and clears Case Files, so everything story-only finishes here. Keep 4 titanium bolts for the two skins that appear only after the credits.
+Starting Challenge Mode overwrites the save and clears Case Files, so everything story-only finishes here. Keep 4 titanium bolts for the two skins that appear only in Challenge Mode.
 
 :::step{#25-story-cleanup-check kind=info priority=required est=8m at="Start menu" learn="hb:15-challenge-mode#starting-challenge-mode-overwrites-the-save,hb:20-checklist-missables#before-challenge-mode,hb:02-basics#case-files-and-replays"}
 ### Check everything the story can give before Challenge Mode
@@ -21,16 +21,16 @@ Starting Challenge Mode overwrites the save and clears Case Files, so everything
 Done when: every gap is either fixed or listed for the steps below.
 :::
 
-:::step{#25-story-cleanup-skins kind=unlock priority=required est=4m at="Special menu" collects="skin-ratchet-towel,skin-ratchet-kung-fu-ratchet,skin-ratchet-zombie-ratchet,skin-ratchet-dan,skin-clank-cowboy,skin-clank-70s-clank,skin-clank-cop-clank,skin-clank-blender,skin-qwark-cowboy,skin-qwark-maid-qwark,skin-qwark-lucha-libre-qwark" achievement="ra-lombaxxx,ra-i-know-clank-fu,ra-rotten-lombax,ra-a-friend-dearly-missed,ra-giddy-up-robo-bronco,ra-let-s-boogie,ra-the-long-metal-arm-of-the-law,ra-will-it-blend,ra-20-gallon-hat,ra-housekeeping,ra-el-qwarko" learn="hb:17-titanium-bolts-skins#skins-and-their-cost" verify="The game data lists Towel and both Cowboys only after an unnamed story flag or once the game is beaten. Whether they show before the credits is unchecked. To be confirmed while playing"}
+:::step{#25-story-cleanup-skins kind=unlock priority=required est=4m at="Special menu" collects="skin-ratchet-towel,skin-ratchet-kung-fu-ratchet,skin-ratchet-zombie-ratchet,skin-ratchet-dan,skin-clank-cowboy,skin-clank-70s-clank,skin-clank-cop-clank,skin-clank-blender,skin-qwark-cowboy,skin-qwark-maid-qwark,skin-qwark-lucha-libre-qwark" achievement="ra-lombaxxx,ra-i-know-clank-fu,ra-rotten-lombax,ra-a-friend-dearly-missed,ra-giddy-up-robo-bronco,ra-let-s-boogie,ra-the-long-metal-arm-of-the-law,ra-will-it-blend,ra-20-gallon-hat,ra-housekeeping,ra-el-qwarko" learn="hb:17-titanium-bolts-skins#skins-and-their-cost"}
 ### Buy 11 skins with 19 titanium bolts, keeping 4
-Skins cost titanium bolts and only change looks. Two more (Robo-Ratchet and Klunk, 2 each) are listed only after the credits, so **keep 4 bolts**.
+Skins cost titanium bolts and only change looks. Two more (:spoiler[Robo-Ratchet] and Klunk, 2 each) are listed only in Challenge Mode, so **keep 4 bolts**. Three of the 11 appear partway through the story: **Towel** once you've won the Showers' first challenge, Clank's **Cowboy** after a cutscene in the casino's High Stakes Room, and Qwark's **Cowboy** after a cutscene in his Hydrano chapter. By now all three should be listed.
 
 1. Open **Special → Skins**.
 2. Buy these, **19** bolts in all:
    - Ratchet: **Towel** 2, **Kung Fu Ratchet** 2, **Zombie Ratchet** 1, **Dan** 3
    - Clank: **Cowboy** 2, **70s Clank** 1, **Cop Clank** 1, **Blender** 2
    - Qwark: **Cowboy** 1, **Maid Qwark** 2, **Lucha Libre Qwark** 2
-3. If Towel or a Cowboy isn't listed yet, buy the rest and leave it for the start of Challenge Mode, keeping its bolts. Never go below 4 bolts.
+3. If a Cowboy is missing (its cutscene may not count if you skipped it), replay that mission from Case Files and watch the cutscenes, or leave it for the start of Challenge Mode, keeping its bolts; every story-listed skin is listed there too. Never go below 4 bolts.
 4. Wear whatever you like.
 
 Done when: all 11 are bought (or the unlisted ones noted) and 4 bolts remain.
@@ -81,6 +81,8 @@ Done when: all 12 show as unlocked and none is switched on.
 4. Final round: fight against the pull, keep hives around you, and rocket the rollers early.
 :::
 
+Cards: [Stainless Steel](db:skill-points/sp-stainless-steel).
+
 Done when: the skill point message appears. That's 63 of 65.
 ::::
 
@@ -125,7 +127,7 @@ Only kills count: special uses, crates and organic enemies give no XP.
 
 1. **Clank:** Start → **Case Files** → **Clank** → **Venantonio Labs**. Go to the Blowtorch room with the robot spawner and fight the robots as they keep coming, using only weapons that still show Next Level, furthest behind first. Leave the conveyor belt alone: then the Agency drops a Cufflink ammo pack whenever you run dry.
 2. **Ratchet:** Case Files → **Ratchet** → **The Exercise Yard** → **Pumping Iron. Molten Iron.**, which switches Ratchet through all his weapons every ten seconds.
-3. One player reports that challenges already won pay only a fifth of the weapon XP. If a whole Ratchet run barely moves the bars, stop: in Challenge Mode the arena challenges are fresh and pay in full.
+3. A challenge you've already won pays only **a quarter** of its kill XP (the game's code). If a whole Ratchet run barely moves the bars, stop: Challenge Mode clears every arena win, so there the challenges pay in full again.
 
 Done when: all 14 show their V4 names. If some are still short after about 45 minutes, leave this step open; they finish early in Challenge Mode, and their upgrades wait until then.
 :::

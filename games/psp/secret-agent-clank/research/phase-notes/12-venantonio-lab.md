@@ -12,4 +12,6 @@ Evidence: S001 L313-327 (maze, spawners, Omni-Key, Blowtorch room's two doors, e
 - The left blowtorch room is the spawner room S005 describes (W01 puts a trash-drone spawner there).
 
 ## verify
-None. M-replay (skill points count on a replay) is flagged at 01 and applies here.
+- Stage 5 review: 12-venantonio-lab-spawner now carries the same verify as 31-cm-venantonio-spawner (which room is the endless spawner).
+- Confirm pass: G (BlueLombaX, Ratchet Galaxy forum guide, `confirm-web.md` end) puts a drone generator holding a titanium bolt through the first door on the left in the Blowtorch room; it doesn't say the spawner is endless. Weak support for the left-room reading; verify kept.
+- M-replay (skill points count on a replay) is flagged at 01 and applies here.

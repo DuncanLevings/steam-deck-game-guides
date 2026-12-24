@@ -46,6 +46,8 @@ Each Gadgebot level is a set of challenges, played like a short level each. The 
 | Fort Sprocket, Galactic Bolt Reserve | Vaultbreakers (story, no prize); Dark Helmet (9,000); Go Long (9,000) |
 | Underwater Base | :spoiler[Knockin' on Klunk's Door] (12,000, story); Mission: Possible (12,000) |
 
+Prizes and order for every challenge: [Challenges](db:challenges).
+
 - **Working Down, Great Divide, Vaultbreakers and Dark Helmet** combine the pieces above: buttons for several bots, charge carried past water, stacks, swings and wheels, usually ending with red towers to destroy or an overcharge. Their steps hold the solutions.
 - **Go Long and Mission: Possible** aren't described by any source; only their names and prizes are known from the game's data. Their steps describe them from what you see when you start them. To be confirmed while playing.
 
