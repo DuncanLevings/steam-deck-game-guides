@@ -29,9 +29,9 @@ Done when: you're inside the training ground's entrance hall and have saved ther
 
 ::area[Gerudo Training Ground]{ends="you leave with the Ice Arrows"}
 
-::::step{#35-mq-gerudo-training-ground-iron-knuckle kind=collect priority=required est=7m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick,hb:17-master-quest-differences#mirroring-and-directions" at="Entrance hall and the sand room" verify="The sources don't say what happens when a timer runs out here (probably you're put back outside and pay again). To be confirmed while playing."}
+::::step{#35-mq-gerudo-training-ground-iron-knuckle kind=collect priority=required est=7m learn="hb:03-combat-and-enemies#enemies-that-need-a-trick,hb:17-master-quest-differences#mirroring-and-directions" at="Entrance hall and the sand room"}
 ### Open the right wing and beat the timed Iron Knuckle
-The hall has three doors beyond the exit: left, middle (the treasure maze, locked for now) and right. This route starts on the **right**. Five rooms in this dungeon are timed: the timer starts as you walk in.
+The hall has three doors beyond the exit: left, middle (the treasure maze, locked for now) and right. This route starts on the **right**. Five rooms in this dungeon are timed: the timer starts as you walk in, and clearing the room stops it. If it reaches zero you're dropped back at the door you came in by, as after a fall into a pit, and the room's clock starts again. You stay inside the training ground and don't pay again.
 
 1. Open the two chests in front of you: **Bombchus (5)** and **arrows**.
 2. Light the hall's two unlit torches with **Fire Arrows**. The **right-hand door** opens.
@@ -40,7 +40,7 @@ The hall has three doors beyond the exit: left, middle (the treasure maze, locke
 :::threats
 - An Iron Knuckle swing at double damage takes a huge bite of your hearts; one source puts it at eight.
 - The sand slows Link down, so dodging is harder on it.
-- If the minute runs out, the challenge fails.
+- If the minute runs out, you're thrown back to this room's doorway and the minute starts over.
 :::
 
 :::plan
@@ -197,11 +197,11 @@ Need hearts? Shoot the **Spirit symbol** above this room's door with an arrow: a
 Done when: you hold all three small keys and you're in the entrance hall.
 ::::
 
-::::step{#35-mq-gerudo-training-ground-maze kind=collect priority=required est=6m learn="hb:14-dungeons#keys-and-boss-keys" at="Treasure maze" verify="The middle of the maze is said to hide its rusted switch under a wooden crate (one source only). To be confirmed while playing."}
+::::step{#35-mq-gerudo-training-ground-maze kind=collect priority=required est=6m learn="hb:14-dungeons#keys-and-boss-keys" at="Treasure maze"}
 ### Open the maze and hammer its rusted switch
 1. Go through the **middle door** of the entrance hall into a maze of cages.
 2. Follow the path in. Each of the three locked doors takes one small key. Open the chests you pass: **green rupee**, **red rupee (20)**, **green rupee**.
-3. In the centre, break the **wooden crate** to uncover a **rusted switch** and hit it with the **Hammer**. The Ice Arrows chest appears in another room.
+3. In the centre, break the big **wooden crate**: it sits right on top of a **rusted switch**. Hit the switch with the **Hammer**. The Ice Arrows chest appears in another room.
 
 The maze also holds a blue rupee, a green rupee and a purple rupee hidden above a false wall. They're rupees only and this guide skips them.
 

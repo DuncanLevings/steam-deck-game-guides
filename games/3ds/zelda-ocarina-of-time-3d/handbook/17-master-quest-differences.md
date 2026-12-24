@@ -17,7 +17,7 @@ summary: "What Master Quest changes from the normal quest (separate files, doubl
 | **Dungeons** | The original twelve | All twelve rebuilt: new layouts, puzzles, chests, enemies, key spots and Gold Skulltula spots (see [Master Quest dungeons](hb:14-dungeons#master-quest-dungeons)) |
 | **Chests** | 158 placed chests | 148: the dungeons have 125 instead of 135 |
 | **Sheikah Stones** (hint visions by Link's house and in the Temple of Time) | Present | **Gone**. No hint videos |
-| **Enemy heart drops** | Normal | Unsettled. The route plans as if they can't be relied on (see [Double damage](hb:04-health-and-master-quest-damage#double-damage-in-master-quest)) |
+| **Enemy heart drops** | Normal | Unchanged: enemies, pots and grass drop hearts as in the normal quest. Each heart covers less, so bottles still matter (see [Double damage](hb:04-health-and-master-quest-damage#double-damage-in-master-quest)) |
 | **Boss Challenge** | 5-heart Gauntlet | 3 hearts for child bosses and the whole Gauntlet, 5 for adult bosses, no healing (see [Master Quest rules](hb:16-boss-challenge#master-quest-rules)) |
 
 What the rebuilt dungeons ask for that the normal quest doesn't:

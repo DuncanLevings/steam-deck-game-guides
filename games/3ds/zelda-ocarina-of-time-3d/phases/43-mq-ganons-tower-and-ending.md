@@ -10,14 +10,14 @@ Save once, fully stocked, then climb the tower and play the last fights straight
 
 ::area[Ganon's Castle: before the tower]{ends="you cross into the tower"}
 
-:::step{#43-mq-ganons-tower-and-ending-save kind=prep priority=required est=8m learn="hb:02-basics#saving-and-where-you-reload,hb:18-checklist-and-missables#points-of-no-return,hb:04-health-and-master-quest-damage#fairies-potions-and-milk" at="Refill room, then the central hall" verify="Where a save made inside Ganon's Castle reloads on 3DS comes from the original game's code (the tower entrance), not a 3DS check, and no source says whether anything is saved after the credits. To be confirmed while playing."}
+:::step{#43-mq-ganons-tower-and-ending-save kind=prep priority=required est=8m learn="hb:02-basics#saving-and-where-you-reload,hb:18-checklist-and-missables#points-of-no-return,hb:04-health-and-master-quest-damage#fairies-potions-and-milk" at="Refill room, then the central hall" verify="Whether the game writes anything to your file after the credits is unchecked (where saves reload is settled from the 3DS code). To be confirmed while playing."}
 ### Restock and make the last save before the tower
-From the tower onwards the fights, the escape and the last battle run on without a break. This save is your retry point for all of them, and nothing is saved after the credits, so this is the save your file keeps.
+From the tower onwards the fights, the escape and the last battle run on without a break. This save is your retry point for all of them. Don't count on the credits saving anything, so treat this as the save your file keeps.
 
 1. Go to the **refill room** (Lens wall on the lower floor below the entrance). Fill all four bottles with **fairies**. Buy arrows and bombs from the scrubs until both are full.
 2. Fill your magic from jars in any trial's core room if it's low.
 3. Equip **Biggoron's Sword** on B, the **Mirror Shield**, and put the **Light Arrows**, the **Megaton Hammer** and **Nayru's Love** on buttons.
-4. Save (**Start** → **Save**). A reload from now on starts you at the tower entrance.
+4. Save (**Start** → **Save**). A reload from this save starts you just inside the castle's front entrance, a short walk from the tower bridge. Any save made once you're in the tower reloads at the tower entrance instead.
 
 Done when: you've saved with four fairies, full hearts, magic, arrows and bombs.
 :::

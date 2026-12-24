@@ -23,7 +23,7 @@ A full Master Quest file spends about **1,500 rupees** in all, retries included:
 Two farms are reliable, and both are normal game behaviour:
 
 - **Child: Castle Town pots.** In the house full of pots near the drawbridge entrance to Castle Town, break every pot, leave, come back, and they're full again. About **30 rupees a minute** (a figure from the original game). Done when your wallet is full.
-- **Adult: the Skull Kid in the Lost Woods.** From the Lost Woods entrance in Kokiri Forest, take the first turn (:spoiler[it's on your right in Master Quest, left in the normal quest]). Hit the Skull Kid there with plain sword slashes until he drops a **200-rupee** gold rupee, then leave the area and come back to do it again. About a minute per visit. One source says he only does this after the adult trade's Poacher's Saw; another gives no condition. To be confirmed while playing.
+- **Adult: the Skull Kid in the Lost Woods.** From the Lost Woods entrance in Kokiri Forest, take the first turn (:spoiler[it's on your right in Master Quest, left in the normal quest]). Hit the Skull Kid there with plain sword slashes until he drops a **200-rupee** gold rupee, then leave the area and come back to do it again. About a minute per visit. He only appears once your adult trade item is the Poacher's Saw or later (the game's Lost Woods data and the original game's code agree; the 3DS check itself is still to be seen in play).
 
 Other income:
 

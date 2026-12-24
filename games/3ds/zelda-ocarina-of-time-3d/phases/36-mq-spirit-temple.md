@@ -12,7 +12,7 @@ The adult half of the Spirit Temple: the Mirror Shield, five Gold Skulltulas, on
 ### Stock up and warp to the Desert Colossus
 You need: **Fire Arrows** with 30+ arrows and full magic, at least **5 Bombchus**, **Longshot**, **Megaton Hammer**, **Silver Gauntlets**, **Hover Boots**, **Lens of Truth**, **Din's Fire**, **Farore's Wind**, **Nayru's Love**, **Biggoron's Sword**, and the songs **Zelda's Lullaby**, **Song of Time**, **Epona's Song**, **Sun's Song**, **Song of Storms**, **Requiem of Spirit** and **Prelude of Light**.
 
-1. Fill every bottle with a **fairy** (or a red potion if you can't find one). Enemy drops can't be relied on here.
+1. Fill every bottle with a **fairy** (or a red potion if you can't find one). Enemies still drop hearts, but at double damage each covers little.
 2. Top up arrows and Bombchus if you're short. With no Bombchus, the entrance hall has a fallback (next step).
 3. As adult, play the **Requiem of Spirit** to warp to the **Desert Colossus**. Save (**Start** → **Save**): a save made in the temple reloads you at its entrance.
 
@@ -218,27 +218,28 @@ Done when: you're adult at the temple door with the key and a fresh save.
 
 ::area[Spirit Temple, second adult pass]{ends="you leave with the Spirit Medallion"}
 
-::::step{#36-mq-spirit-temple-mirror-room kind=collect priority=required est=8m learn="hb:06-equipment-and-upgrades#shields,hb:14-dungeons#keys-and-boss-keys" at="Beamos room to the mirror room" verify="The two sources order the mirror-room puzzle, its hidden key and the crate room around it differently. To be confirmed while playing."}
+::::step{#36-mq-spirit-temple-mirror-room kind=collect priority=required est=8m learn="hb:06-equipment-and-upgrades#shields,hb:14-dungeons#keys-and-boss-keys" at="Beamos room to the mirror room" verify="The game's data settles the order of the rooms, the switch under the crate and the key's invisible chest. How the sun face in the mirror room gets lit, and how far each snake statue has to turn, weren't decoded. To be confirmed while playing."}
 ### Climb the rupee wall and find the hidden key in the mirror room
 1. Go back in by the ceiling target, through the statue room, up the stairs and into the **Beamos room**.
 2. Open its **locked door** with a small key. Kill the **Fire Keese** overhead.
-3. The wall here is covered with **silver rupees** on moving sections. Collect them all; the door at the top opens. A **Torch Slug** patrols the top.
-4. Play **Zelda's Lullaby** on the Triforce mark to open the next door. If the door beyond stays shut, break the crates on the floor below: a **rusted switch** under them opens it when hammered.
-5. **Mirror room:** a long room of snake statues with mirrors, bars at the far end. Clear the two **Green Bubbles** and the **Dinolfos**.
-6. Put on the **Lens of Truth** near the bars: an invisible chest holds a **Small Key**.
+3. The wall here is covered with **silver rupees** on moving sections. Collect all five; the door at the top opens. A **Torch Slug** patrols the top.
+4. **Triforce-mark room:** a small room with two doors besides the one you came in by. The **locked** one leads to the thrones (next step). Play **Zelda's Lullaby** on the Triforce mark: the other door opens.
+5. **Crate room:** you come out on a ledge. Below is the big platform and two pairs of large crates, one pair under each door. Drop down to the pair under the far door and break them: the **rusted switch** is under the crate further from the wall. Hammer it and the far door opens. Climb back up to it.
+6. **Mirror room:** two snake statues with mirrors. Light falls from the ceiling onto one; the other stands in a ring of fire. Clear the two **Green Bubbles**, the **Torch Slug** and the **Dinolfos**.
+7. Put on the **Lens of Truth**: an invisible chest stands on the floor between the doorway and the statue in the fire. It holds a **Small Key**.
 
 :::plan
 1. Rupee wall: Longshot the top section that doesn't move, then let go and drop down through the rupees. Repeat for any you miss, then climb up.
-2. Mirrors: shine the Mirror Shield on the sun face on the wall, then turn the far snake statue so its mirror faces the bars. Then turn the first statue to face the second, so the light runs the length of the room.
+2. Mirrors: light the **sun face** high on the wall to put out the ring of fire. Then turn the statue in the sunlight so its mirror sends the beam to the other statue. Turn that one so the beam goes back towards the crate room's big mirror. That beam is the light you reflect onto the big statue's face later, so finish it now.
 :::
 
 Done when: you hold the mirror room's key.
 ::::
 
-::::step{#36-mq-spirit-temple-throne-tokens kind=collect priority=required est=5m collects="gs-mq-spirit-thrones-west,gs-mq-spirit-thrones-north" learn="hb:10-gold-skulltulas#finding-them,hb:17-master-quest-differences#mirroring-and-directions" at="The throne room" verify="Which two thrones hold the tokens is mirrored from GameCube sources (north and west there). To be confirmed while playing."}
+::::step{#36-mq-spirit-temple-throne-tokens kind=collect priority=required est=5m collects="gs-mq-spirit-thrones-west,gs-mq-spirit-thrones-north" learn="hb:10-gold-skulltulas#finding-them,hb:17-master-quest-differences#mirroring-and-directions" at="The throne room"}
 ### Let the Iron Knuckle smash the thrones for two tokens
 1. Go back to the Triforce-mark room and open the other **locked door** with your last needed small key: a room of thrones with a sleeping **Iron Knuckle**.
-2. Two thrones hide **Gold Skulltulas**: the one on the **north** wall and the one on the **east** side (check the dungeon map: north is up). Listen for their scratching sound.
+2. Two thrones hide **Gold Skulltulas**: the one **straight ahead** against the far wall as you walk in, and the one on your **right**. Listen for their scratching sound.
 3. You don't need to kill the Iron Knuckle.
 
 :::threats

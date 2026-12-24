@@ -55,14 +55,14 @@ Done when: the cavern is open and you have its soil token.
 
 ::area[Dodongo's Cavern]{ends="you leave with Goron's Ruby"}
 
-:::step{#18-mq-dodongos-cavern-main-hall kind=story priority=required est=6m learn="hb:14-dungeons#master-quest-dungeons,hb:02-basics#saving-and-where-you-reload" at="Entrance and main hall" verify="The 3DS walkthrough puts the map chest's rock in the north-west corner, but its compass words are not always mirrored for this file. If there's no rock there, check the opposite (north-east) corner. To be confirmed while playing"}
+:::step{#18-mq-dodongos-cavern-main-hall kind=story priority=required est=6m learn="hb:14-dungeons#master-quest-dungeons,hb:02-basics#saving-and-where-you-reload" at="Entrance and main hall"}
 ### Blast in, take the map and open the lower door
 You have no bombs until late in this dungeon: **Bomb Flowers** do the work. Pull one up, throw it at a cracked wall or boulder, and stand clear. Fire breath and lava are everywhere here, so keep the Hylian Shield on.
 
 Save as soon as you're inside (**Start** → **Save**): a save inside a dungeon reloads at its entrance, so this is the save every retry below goes back to.
 
 1. Throw a Bomb Flower at the rubble wall at the end of the entrance passage. It opens into the **main hall**, a lava lake with stone platforms and a huge Dodongo skull.
-2. Ride the platforms to the **centre platform**. Pull up its Bomb Flower, ride the moving platform across quickly and throw it at the rock blocking a **corner alcove** of the hall (north-west on the minimap). Open the chest: the **Dungeon Map**.
+2. Ride the platforms to the **centre platform**. Pull up its Bomb Flower, ride the moving platform across quickly and throw it at the rock blocking a **corner alcove** of the hall: the **far left** corner as seen from the entrance, at floor level near the skull (north-west on the minimap). Open the chest: the **Dungeon Map**.
 3. Back on the centre platform, pull another flower and throw it at the boulders on the lower floor. One of the two hides a **floor switch**: step on it to set a stone pillar rising and falling. Ride it to the upper floor.
 4. Read the stone plaque about a giant dead Dodongo seeing red. Walk counterclockwise round the upper floor to the bridge over the skull, cross it and step on the switch on the far side: a door below opens.
 5. Drop down and go through that door.

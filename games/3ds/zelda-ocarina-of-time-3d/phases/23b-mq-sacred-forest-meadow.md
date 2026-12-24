@@ -23,15 +23,11 @@ Both are night-only. Play the **Sun's Song** first if it's day.
 Done when: you have both tokens.
 :::
 
-:::step{#23b-mq-sacred-forest-meadow-skull-kid-money kind=grind priority=optional est=3m grants="200 rupees per visit" ifSkipped="Money is tighter for potions and Bombchus; the Moblin with the club in the meadow also drops plenty" learn="hb:09-rupees-shops-and-minigames#money-farms" verify="One source says this Skull Kid only appears once the adult trade reaches the Poacher's Saw; another gives no condition. To be confirmed while playing." at="Lost Woods, if you need money"}
+:::step{#23b-mq-sacred-forest-meadow-skull-kid-money kind=grind priority=optional est=3m grants="200 rupees per visit" deprecated="The adult Skull Kid only appears once the trade reaches the Poacher's Saw; see 31-mq-biggoron-trade-skull-kid-money" at="Lost Woods, if you need money"}
 ### Optional: Beat the Skull Kid for a 200-rupee rupee
-Only worth it if your wallet is below about 150.
+Moved to the Biggoron trade phase.
 
-1. Get back to the Lost Woods entrance clearing: leaving any clearing by a wrong exit sends you there. From it, turn **right** to the clearing with the stumps where the Skull Kid lived.
-2. He's hostile to adults. Hit him with plain sword slashes and stabs only (no jump or spin attacks). After several hits he gives up and drops a **Huge Rupee** worth 200.
-3. Leave the clearing and come back to repeat.
-
-Done when: your wallet holds what you need, or he isn't there (then skip this).
+Done when: nothing to do here.
 :::
 
 ::area[Sacred Forest Meadow]{ends="you reach the Forest Temple door"}

@@ -62,7 +62,7 @@ Three **magic arrows** add an effect and cost magic per shot (see [The magic met
 In Master Quest the Fire Arrows are required: :spoiler[the Shadow Temple's entry torches and an eye switch, and three torches in the Spirit Temple, need them.]
 
 :::variant{when="mod:ocarina-reframed"}
-With Ocarina ReFramed, the arrow menu's button route wasn't documented. To be confirmed while playing: on the Items page, press the Bow's slot button twice. If no arrow menu opens, swap screens with **L4** and tap the Bow twice on the lower screen, which the mod still reads.
+With Ocarina ReFramed, the Items page is the game's own Items screen, shrunk onto the upper screen. The mod passes touches through to it but adds no arrow control of its own, so you choose arrows by tapping the Bow twice, as above. A touch on the lower screen lands on the item shown at the same spot in the upper picture (the lower screen is stretched to fit it). If you can't reach the lower screen, swap screens with **L4**, tap twice where the Bow sits, and swap back. Whether a button press also opens the arrow menu is unchecked. To be confirmed while playing.
 :::
 
 ## Boots as items

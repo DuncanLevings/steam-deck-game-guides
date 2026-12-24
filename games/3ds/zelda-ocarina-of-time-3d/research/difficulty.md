@@ -12,11 +12,12 @@ Original summary, Stage 2, 2026-12-24. Claim IDs are permanent. No difficulty me
 - **DF-006** No Sheikah Stones. [S001; S220; MQ-005]
 - **DF-007** Boss Challenge MQ rules: SY-151.
 
-## Recovery heart drops (conflict MC-01, not settled)
+## Recovery heart drops (conflict MC-01, settled from 3DS code: confirm-pass-code.md CF-C01)
 
 - **DF-010** Says no enemy drops hearts in 3DS MQ: S050 (Wikibooks MQ) only. 
 - **DF-011** Against: S053, S052, S054, S226, S227 list double damage and mirroring and no drop change (silence, not a statement); S228 (a fan challenge that bans picking up recovery hearts and anything enemies drop except rupees) implies drops exist; S051 mentions heart drops (GameCube text). No second source for "no drops", no first-hand confirmation either way; game code not decoded. Zelda Dungeon page blocked.
-- **DF-012** **Planning position:** assume enemy drops cannot be relied on. Bring fairies and potions; pots, grass, chests and pink-fairy fountains still give healing (MQ-008). Owner can settle it on the first MQ enemy kill; remove the caveat then. This replaces MC-01's "treat as present" for preparation purposes only.
+- **DF-035** **Settled (3DS code):** heart drops are unchanged in Master Quest. The 3DS drop routines (`Item_DropCollectible` 0x36DF58, the random-drop function 0x374444, `EnItem00_Init`/`Update`/`Collected`) never read `masterQuestFlag`; DF-010 (S050) is wrong. Bottles still matter because each heart covers half as much damage. (CF-C01)
+- **DF-012** (superseded by DF-035) **Planning position:** assume enemy drops cannot be relied on. Bring fairies and potions; pots, grass, chests and pink-fairy fountains still give healing (MQ-008). Owner can settle it on the first MQ enemy kill; remove the caveat then. This replaces MC-01's "treat as present" for preparation purposes only.
 
 ## How it shifts the route
 
@@ -36,12 +37,12 @@ Original summary, Stage 2, 2026-12-24. Claim IDs are permanent. No difficulty me
 
 ## Open questions
 
-1. Heart drops (DF-010..012; DF-033: the R01 pastes don't settle it).
+1. ~~Heart drops~~ settled by DF-035 (CF-C01).
 2. Whether any 3DS-only MQ changes beyond mirroring, damage, stones and the Water Temple key fix (MG-04).
 3. Damage values in 3DS; Double Defense stacking with MQ (assumed 2 x 0.5 = 1x).
 
 ## Owner pastes for R01 (2026-12-24)
 
 - **DF-032** Master Quest in the 3DS version: unlocked by finishing the normal quest; the title screen then offers either quest, each with its own three save files. Everything is mirrored, and enemies and bosses deal double damage. Visions (Sheikah Stones) aren't available. All 3DS upgrades carry over. [S053 3DS version; S058 Master Quest; S057 3DS version] Matches MQ-001..007; nothing new beyond the Visions wording.
-- **DF-033** **Heart drops (MC-01) are still unsettled.** None of the three pasted pages mentions recovery hearts from enemies, grass or pots in Master Quest. DF-012 stands: plan as if enemy drops can't be relied on, and settle it on the first MQ enemy kill.
+- **DF-033** (superseded by DF-035) **Heart drops (MC-01) are still unsettled.** None of the three pasted pages mentions recovery hearts from enemies, grass or pots in Master Quest. DF-012 stands: plan as if enemy drops can't be relied on, and settle it on the first MQ enemy kill.
 - **DF-034** At Fairy Fountains on 3DS, fairies heal one at a time as Link walks into them. [S058 Other changes] Step text should say to walk through each fairy.

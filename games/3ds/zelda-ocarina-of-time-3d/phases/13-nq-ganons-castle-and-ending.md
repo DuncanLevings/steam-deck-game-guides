@@ -10,12 +10,12 @@ Climb the tower and win the final battles, then watch the whole ending without t
 
 ::area[The refill room and the tower]{ends="Ganondorf falls"}
 
-:::step{#13-nq-ganons-castle-and-ending-save kind=prep priority=required est=5m learn="hb:02-basics#saving-and-where-you-reload,hb:18-checklist-and-missables#unlocking-master-quest" at="Before the tower" verify="Where a save made inside Ganon's Castle reloads on 3DS is taken from the N64 code (the tower entrance), not checked on 3DS. To be confirmed while playing."}
+:::step{#13-nq-ganons-castle-and-ending-save kind=prep priority=required est=5m learn="hb:02-basics#saving-and-where-you-reload,hb:18-checklist-and-missables#unlocking-master-quest" at="Before the tower"}
 ### Restock and save before the tower
 From the tower onwards, the fights, the escape and the last battle run straight on. Make this save count.
 
 1. Go to the refill room: catch a **fairy** in your bottle, buy potions if you have spare rupees, and top up arrows and magic from pots.
-2. Save from the pause menu here, before crossing into the tower. A reload from now on puts you at the tower entrance.
+2. Save from the pause menu here, before crossing into the tower. A reload from this save puts you just inside the castle's front entrance, a short walk from the tower bridge. Saves made once you're in the tower reload at the tower entrance instead.
 
 Done when: you've saved with a fairy in the bottle, full hearts and plenty of arrows.
 :::

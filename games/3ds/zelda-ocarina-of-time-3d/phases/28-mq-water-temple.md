@@ -71,9 +71,9 @@ Done when: the water is at the middle floor and the first token is counted.
 Done when: the second token is counted.
 :::
 
-:::step{#28-mq-water-temple-key-1 kind=collect priority=required est=8m verify="Which Triforce mark raises the water to the top: the 3DS walkthrough plays it just outside the crate-switch room on the middle floor, while a GameCube walkthrough reaches one from the top of the central pillar. Checked three walkthroughs; no map of the marks was found. If the mark by the door does nothing, try the one reached from the pillar top. To be confirmed while playing." at="High water and the pillar basement"}
+:::step{#28-mq-water-temple-key-1 kind=collect priority=required est=8m at="High water and the pillar basement"}
 ### Raise the water to the top and find the first small key
-1. Leave that room. Play **Zelda's Lullaby** at the Triforce mark on the middle floor nearby: the water rises to the **top**.
+1. Leave that room by the **upper door**, on the level where you found the token. It lets out onto a ledge high on the hall wall, and the Triforce mark is just outside the door. Play **Zelda's Lullaby** on it: the water rises to the **top**. (The mark inside the central pillar only sets the middle level.)
 2. Put the boots on, sink to the central pillar's **middle doorway** and walk in. Take the boots off and float up onto the platform.
 3. Where Navi turns green in the middle, play the **Song of Time**: a block rises. Stand on it and cast **Din's Fire** to light the torches round the room. A grate opens in the pillar floor.
 4. Boots on, sink through the grate and follow the passage to a stone room with crates.

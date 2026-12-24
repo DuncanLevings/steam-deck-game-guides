@@ -65,13 +65,13 @@ Done when: you have the compass and you're back on the ground floor.
 Done when: you're in the water on the lowest floor, facing three Deku Scrubs.
 :::
 
-::::step{#15-mq-deku-tree-three-scrubs kind=story priority=required est=3m at="Lowest floor" verify="Sources disagree on the order: one gives right, left, middle on 3DS, one gives the reverse of the GameCube order, and the 3DS walkthrough says first, third, second without saying which end it counts from. To be confirmed while playing"}
+::::step{#15-mq-deku-tree-three-scrubs kind=story priority=required est=3m at="Lowest floor"}
 ### Beat the three Deku Scrubs in the right order
 Swim to dry land. The three scrubs must be beaten in one order: hit back each one's nut with the shield. A wrong order makes them pop back up, so just start again.
 
 :::plan
-1. Facing the three of them, beat the **right** one first, then the **left**, then the **middle**.
-2. If they pop back up, try **left**, **right**, **middle**.
+1. Facing the three of them from where you landed, beat the **left** one first, then the **right**, then the **middle**.
+2. If they pop back up, you hit one out of turn: start again from the left one.
 3. Talk to the last one: he gives you a hint about the boss, and the boss door opens.
 :::
 

@@ -22,8 +22,8 @@ No tracked collectible in `coverage.json` was found to be permanently missable o
 
 | ID | Event | What happens | Sources | Grade |
 |---|---|---|---|---|
-| MI-030 | Ganondorf, collapse, Ganon | Played straight through; save before entering the tower. A save made in Ganon's Castle, the tower, the collapse or either Ganon fight reloads at the Ganon's Tower entrance on N64 (S200 `Sram_OpenSave`: collapse scenes and both Ganon boss scenes map to `ENTR_GANONS_TOWER_0`). Assume the same on 3DS until checked | ST-254; S200; S002 ganons-castle > Ganon (save prompt during the Ganon fight) | lead (N64 code), 1 source for the save |
-| MI-031 | After the credits | The credits end the run; no source says the game saves after them. On N64 the file keeps its last save, so a reload goes back to Ganon's Tower entrance with Ganon unbeaten (S200). So on the MQ file everything optional must be done before the final save in Ganon's Castle, or done after reloading from a pre-tower save | S200; G-05 in stages.md | lead |
+| MI-030 | Ganondorf, collapse, Ganon | Played straight through; save before entering the tower. **3DS code (CF-C02):** a save inside Ganon's Castle (scene 0x0D) reloads at the castle entrance (0x0467); a save in the tower (0x0A), either collapse scene, or either Ganon fight reloads at the Ganon's Tower entrance (0x041B). Function 0x44FBD4 matches N64 `Sram_OpenSave` case for case | ST-254; S200; S002 ganons-castle > Ganon; CF-C02 (code.bin) | settled (3DS code) |
+| MI-031 | After the credits | The credits end the run; no source says the game saves after them, and the 3DS ending code wasn't traced (CF-C02). On N64 the file keeps its last save, so a reload goes back to that save with Ganon unbeaten (S200). So on the MQ file everything optional must be done before the final save in Ganon's Castle, or done after reloading from a pre-tower save | S200; G-05 in stages.md | lead |
 | MI-032 | Double Defense | The pillar by Ganon's Castle bridge needs the Golden Gauntlets (MQ: from the Spirit trial; normal quest: from the trial named in ST-191) and stays reachable afterwards; do it before the tower | MQ-228; ST-191 | 2 sources |
 | MI-033 | Unclaimed Heart Container | Stepping into the blue warp without taking a boss's Heart Container does not lose it; it can be collected by revisiting | MQ section 13 (S052) | 1 source (MG-06) |
 | MI-034 | Reload in a dungeon or boss room | A save made inside a dungeon or boss room reloads at that dungeon's entrance; elsewhere child reloads at Link's House and adult at the Temple of Time | S200 | lead (N64 code) |
@@ -84,5 +84,5 @@ None of these loses an item; each forces a return visit or a set order.
 ## Open questions
 
 - **Q-M1** What happens to the MQ unlock if the console is reset during the extended credits (MI-002)? Route answer: never reset until the title screen returns.
-- **Q-M2** Where a 3DS reload after the credits puts Link, and whether the file is saved at all after Ganon (MI-030, MI-031): N64 code says the Ganon's Tower entrance with no save; confirm on the normal-quest clear, which is the first chance.
+- **Q-M2** Whether the file is saved at all after Ganon (MI-031): open; confirm on the normal-quest clear, which is the first chance. Where late saves reload (MI-030) is settled from the 3DS code (CF-C02).
 - **Q-M3** Is any Boss Challenge entry or the Gauntlet lost after the credits reload? Unlikely (it runs from Link's bed), unsourced.

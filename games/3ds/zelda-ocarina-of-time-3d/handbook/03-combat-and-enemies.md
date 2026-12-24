@@ -54,7 +54,7 @@ Most enemies fall to target, shield and slash. These ones don't, or punish you f
 - **Invisible enemies:** some rooms hide Keese and other enemies you can't see. Navi still targets them: press L and swing where she flies. :spoiler[The Lens of Truth shows them too.]
 - **Iron Knuckle** (a huge armoured knight with an axe): its swing is slow and enormous. One source puts a hit at **eight hearts** in Master Quest. Never stand in front of it when it winds up; strike its back and sides.
 - **Big Poes** (large lantern ghosts in Hyrule Field) flee from a walker; you fight them from horseback with the Bow (see [Riding and carrots](hb:15-epona-and-travel#riding-and-carrots)).
-- **The Skull Kid** in the Lost Woods as an adult: hit him with plain sword slashes and he drops a 200-rupee piece, again on every visit (see [Money farms](hb:09-rupees-shops-and-minigames#money-farms)).
+- **The Skull Kid** in the Lost Woods as an adult: once your adult trade reaches the Poacher's Saw, hit him with plain sword slashes and he drops a 200-rupee piece, again on every visit (see [Money farms](hb:09-rupees-shops-and-minigames#money-farms)).
 
 **Bosses** each have a weak point that the dungeon's item reaches. The route's boss steps give the prep, the dangers and the full plan in separate layers, so you can try a fight yourself first.
 

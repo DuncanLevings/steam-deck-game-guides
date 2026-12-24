@@ -167,9 +167,9 @@ If you skipped a token on the way and have fewer than 10, leave this for the nex
 Done when: you have the Adult's Wallet.
 :::
 
-:::step{#17-mq-lost-woods-and-kakariko-hylian-shield kind=collect priority=recommended est=3m collects="equip-hylian-shield" learn="hb:06-equipment-and-upgrades#shields" at="Graveyard at night" verify="Graves can't be pulled while Dampé or the boy is in the graveyard. When Dampé goes home at night on 3DS isn't recorded. If a grave won't move, leave the graveyard for a while and come back later in the night. To be confirmed while playing"}
+:::step{#17-mq-lost-woods-and-kakariko-hylian-shield kind=collect priority=recommended est=3m collects="equip-hylian-shield" learn="hb:06-equipment-and-upgrades#shields" at="Graveyard at night"}
 ### Pull the flowered grave for the Hylian Shield
-1. At night, with nobody walking around the graveyard, find the grave with **flowers** in front of it, in the row nearest the entrance.
+1. Come at **night**: as a child you can't pull a grave by day (a message stops you). At night it works whenever you like, whoever is walking around. Find the grave with **flowers** in front of it, in the row nearest the entrance.
 2. Stand behind it and pull it back: a hole opens. Drop in.
 3. Open the chest at the end: the **Hylian Shield**. Equip it.
 

@@ -203,7 +203,7 @@ Done when: all six beams are gone and the barrier round the tower falls.
 
 :::step{#42-mq-ganons-castle-trials-final-check kind=info priority=required est=5m learn="hb:18-checklist-and-missables#points-of-no-return" at="Central hall"}
 ### Check the 100% list before you go up
-Last chance to finish anything. Once Ganon falls, the credits roll and the game saves nothing afterwards, and a save made anywhere in the castle from now on reloads at the tower entrance with Ganon unbeaten. So every item must be done before the next phase.
+Last chance to finish anything. Once Ganon falls the credits roll, and the guide assumes nothing more is saved after them. A save made in the castle reloads at its front entrance, and one made in the tower reloads at the tower entrance, with Ganon unbeaten either way. So every item must be done before the next phase.
 
 1. Open the guide's checklist for this game: every item except **Defeat Ganon** should be ticked.
 2. In the game, check:

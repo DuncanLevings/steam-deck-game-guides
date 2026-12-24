@@ -30,7 +30,7 @@ Done when: you have Farore's Wind on an item button.
 
 :::step{#20-mq-jabu-jabus-belly-enter kind=prep priority=required est=3m learn="hb:04-health-and-master-quest-damage#double-damage-in-master-quest,hb:04-health-and-master-quest-damage#fairies-potions-and-milk,hb:14-dungeons#master-quest-dungeons" at="Jabu-Jabu's platform"}
 ### Check your kit and feed Jabu-Jabu the fish
-Enemies here hit twice as hard as in the normal quest, and you should plan as if they drop no hearts.
+Enemies here hit twice as hard as in the normal quest. They still drop hearts, but each one covers less, so carry fairies.
 
 1. Check you have: **Slingshot** seeds, **bombs** (10 or more), **Deku Sticks**, **Deku Nuts**, **Din's Fire** and magic, a **Deku Shield** on (Like Likes here swallow shields), and at least one healing item bottled.
 2. Walk onto Jabu-Jabu's platform and stand right in front of his mouth.

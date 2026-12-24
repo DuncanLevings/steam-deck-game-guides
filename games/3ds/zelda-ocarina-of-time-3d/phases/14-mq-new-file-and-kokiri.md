@@ -10,7 +10,7 @@ Start a fresh Master Quest file and gear up in Kokiri Forest on three hearts. Ev
 
 ::area[Kokiri Forest]{ends="you walk into the Deku Tree"}
 
-::::step{#14-mq-new-file-and-kokiri-start-file kind=info priority=required est=5m learn="hb:17-master-quest-differences#mirroring-and-directions,hb:04-health-and-master-quest-damage#double-damage-in-master-quest,hb:02-basics#saving-and-where-you-reload,hb:02-basics#resetting-safely" at="Title screen to Link's house" verify="Whether enemies ever drop recovery hearts in Master Quest is unsettled: one walkthrough says they never do, the others don't mention it. Watch the first dozen enemies you kill in Kokiri Forest and the Deku Tree, and note whether any heart drops. To be confirmed while playing"}
+::::step{#14-mq-new-file-and-kokiri-start-file kind=info priority=required est=5m learn="hb:17-master-quest-differences#mirroring-and-directions,hb:04-health-and-master-quest-damage#double-damage-in-master-quest,hb:02-basics#saving-and-where-you-reload,hb:02-basics#resetting-safely" at="Title screen to Link's house"}
 ### Start a new Master Quest file
 Master Quest has its own three save files and starts from nothing: no item, song, heart or token carries over from the normal quest.
 
@@ -21,7 +21,7 @@ Master Quest has its own three save files and starts from nothing: no item, song
 What changes from here:
 - **The whole world is mirrored.** Everything that was on the left is now on the right. Every direction in this guide is already the Master Quest one, and "left" or "right" is said as you face a named landmark. Walkthroughs written for the normal quest have them the wrong way round.
 - **Enemies and bosses deal double damage.** On three hearts, two or three hits can end you.
-- **Plan as if enemies drop no hearts.** Heal from pots, grass, chests and fairies. A bottled fairy refills every heart on 3DS.
+- **Enemies still drop hearts**, just as in the normal quest, but at double damage a few hearts from a kill won't carry you. Keep fairies in your bottles and heal from pots and grass too. A bottled fairy refills every heart on 3DS.
 - The dungeons are rebuilt: new puzzles, chests and Gold Skulltula spots. Towns, songs and the overworld are the same apart from the mirroring. There are no Sheikah Stones.
 
 Saving: **Start** → **Save**. A child saved outside a dungeon wakes up in Link's house; a save inside a dungeon reloads at that dungeon's entrance. To retry anything, use Azahar's **Restart** and load your last save ([Resetting safely](hb:02-basics#resetting-safely)).

@@ -41,7 +41,7 @@ How they hide:
 
 **Listen for them.** A Gold Skulltula makes a scratching noise. If you hear it but see nothing, it's behind a wall, in a tree or under the ground. With the volume up, the route's descriptions are enough to find each one.
 
-**The map tells you when an area is done.** On the Map tab, an icon appears next to an area's name once it has no tokens left. Whether the game shows your running token total is to be confirmed while playing; tick each token's step as you go.
+**The map tells you when an area is done.** On the Map tab, an icon appears next to an area's name once it has no tokens left. For your running total, talk to the cursed family in the House of Skulltula: they tell you how many you've destroyed so far. The Gear screen has a token icon, but whether it shows a number beside it is to be confirmed while playing. Tick each token's step as you go.
 
 ## Night-only tokens
 

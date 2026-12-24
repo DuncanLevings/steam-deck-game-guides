@@ -52,8 +52,8 @@ Almost nothing can be missed for good on either file. Child-only things wait for
 **The end of the game.** :spoiler[Defeating Ganondorf at the top of Ganon's Tower starts a sequence you play straight through: the tower collapses, you escape with Zelda against a three-minute timer, then fight Ganon.] Plan for it:
 
 - **Finish the checklist first.** Everything except :spoiler[defeating Ganon] must be done before you climb the tower, including every Boss Challenge entry.
-- **Save before you enter the tower, and keep that save.** In the original game, a save made anywhere in :spoiler[Ganon's Castle, the tower, the escape or the final fight] reloads at the entrance of Ganon's Tower; expect the same here. To be confirmed while playing.
-- **After the credits nothing is saved.** On the original game a reload goes back to the tower's entrance with :spoiler[Ganon] unbeaten. To be confirmed while playing, on the normal-quest finish first.
+- **Save before you enter the tower, and keep that save.** A save made in :spoiler[Ganon's Castle] reloads just inside the castle's front entrance. Once you're in :spoiler[the tower, the escape or the final fight], a save reloads at the entrance of Ganon's Tower.
+- **Don't count on a save after the credits.** On the original game nothing is written, so a reload goes back to your last save with :spoiler[Ganon] unbeaten. Whether the 3DS writes anything to the file then is unchecked. To be confirmed while playing, on the normal-quest finish first.
 - :spoiler[**Get Double Defense before the tower.** The Great Fairy outside the castle needs the Golden Gauntlets from inside it; she stays reachable, but there's no reason to leave her.]
 
 **Strandings inside a room:**

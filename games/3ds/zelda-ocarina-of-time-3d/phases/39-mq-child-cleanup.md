@@ -60,15 +60,13 @@ Show the mask to the theater's scrubs **before** you sell it: once sold, it's go
 Done when: you can carry 30 Deku Sticks.
 :::
 
-:::step{#39-mq-child-cleanup-nut-scrub kind=collect priority=recommended est=6m collects="upg-deku-nut-30" learn="hb:06-equipment-and-upgrades#capacity-upgrades" verify="Sources put the boulder at the start of the way into the Sacred Forest Meadow; which Lost Woods clearing that is on this file is not pinned down. To be confirmed while playing." at="Last clearing before the meadow"}
+:::step{#39-mq-child-cleanup-nut-scrub kind=collect priority=recommended est=6m collects="upg-deku-nut-30" learn="hb:06-equipment-and-upgrades#capacity-upgrades" at="Last clearing before the meadow"}
 ### Bomb open the scrub grotto by the meadow for more Deku Nuts
 1. Climb out of the theater and leave the clearing by any exit you didn't come in by: you land back at the woods' entrance.
 2. Follow the meadow route you used for Saria: **left, right, left, right, straight on, right**. This is the last clearing before the **Sacred Forest Meadow** (its **left** exit leads into the meadow).
-3. Find the **boulder** at the edge of the clearing near the meadow exit. Set a **bomb** beside it and drop into the hole it leaves.
+3. Head out by that left exit. The **boulder** is in the short stretch beyond it, beside the path a little before the meadow's entrance. It's still in the Lost Woods, not in the meadow. Set a **bomb** beside it and drop into the hole it leaves.
 4. Two **Business Scrubs** live inside. Bounce a nut back at the one near you with your shield to stun it, then talk to it.
 5. Pay it (**40 rupees**; one source says 50) for a bigger **Deku Nut** capacity: 30 nuts.
-
-If the boulder isn't in this clearing, check the meadow's first stretch, just inside the entrance before the Wolfos gate.
 
 Done when: you can carry 30 Deku Nuts.
 :::

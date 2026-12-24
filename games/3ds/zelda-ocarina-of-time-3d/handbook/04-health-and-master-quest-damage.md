@@ -33,7 +33,7 @@ What it means in play:
 - **Block and counter instead of trading hits** (see [Targeting and the shield](hb:03-combat-and-enemies#targeting-and-the-shield)). Kill dangerous enemies from range when you can.
 - **Falls, lava and other hazards** hurt too. Respect them.
 
-**Do enemies still drop hearts in Master Quest?** The sources disagree. One says no enemy drops a recovery heart; the others don't mention any change, and a fan challenge's rules imply drops still happen. So the route **plans as if enemy drops can't be relied on**: every dungeon starts with fairies and potions in your bottles, and steps point out pots, grass and fairy fountains, which still give healing. To be confirmed while playing: watch your first few kills on the Master Quest file, and if hearts drop, treat them as a bonus.
+**Enemies still drop hearts in Master Quest.** One walkthrough claims they never do, but the game's own drop code has no Master Quest check: enemies, pots and grass drop recovery hearts exactly as in the normal quest. What changes is how far a heart goes: a recovery heart still heals one heart, which now covers a single hit from the weakest enemies. So the route still starts every dungeon with fairies and potions in your bottles and points out pots, grass and fairy fountains along the way.
 
 The normal-quest run is undoubled, and the route there needs no extra preparation.
 
@@ -66,5 +66,5 @@ Healing you carry lives in **bottles** (four in the game; see [The four bottles]
 
 - **Walking into a boss with empty bottles.** In Master Quest, two fairies are your margin for error.
 - **Catching only one fairy at a fountain.** Walk through each one, then bottle the rest.
-- **Counting on enemy drops.** Plan as if they don't come.
+- **Counting on enemy drops.** They still come, but at double damage a dropped heart covers half a hit. Bottles are your real healing.
 - **Skipping a Piece of Heart "for later".** Hearts make every later fight easier; take them as soon as they're reachable.

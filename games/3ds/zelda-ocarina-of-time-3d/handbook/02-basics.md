@@ -83,16 +83,17 @@ Where you save is not where you reload. When you load a file:
 | Anywhere outside a dungeon, as a child | **Link's House** in Kokiri Forest |
 | Anywhere outside a dungeon, as an adult | The **Temple of Time** in Castle Town |
 | Inside a dungeon or its boss room | That **dungeon's entrance** |
-| :spoiler[Inside Ganon's Castle, the tower, the escape or the final fight] | :spoiler[The entrance of Ganon's Tower] |
+| :spoiler[Inside Ganon's Castle, before the tower] | :spoiler[Just inside the castle's front entrance] |
+| :spoiler[Ganon's Tower, the escape or the final fight] | :spoiler[The entrance of Ganon's Tower] |
 
-The last row comes from the original game's code and is expected to hold on 3DS. To be confirmed while playing, on the normal-quest finish.
+These last two rows are read from the 3DS game's own code.
 
 What this means in play:
 
 - **A save keeps everything you've collected**, wherever you reload. Saving inside a dungeon keeps its chests, keys and switches; you just walk back from the entrance.
 - **Before a boss**, save in the room before the boss door. A reload puts you at the dungeon entrance, so know the quickest way back. Every boss step in the route names it.
 - **Game Over:** when Link runs out of hearts with no fairy in a bottle, the game offers **Continue**, which restarts you at the entrance of the area or dungeon you're in. The route doesn't use it; it resets and loads the last save instead (below).
-- **After the credits** nothing more is saved. On the Master Quest file, finish every collectible before the final save in Ganon's Castle (see [Points of no return](hb:18-checklist-and-missables#points-of-no-return)).
+- **After the credits**, don't count on anything more being saved to your file: whether the game writes to it then is unchecked. To be confirmed while playing, on the normal-quest finish. On the Master Quest file, finish every collectible before the final save in Ganon's Castle (see [Points of no return](hb:18-checklist-and-missables#points-of-no-return)).
 
 **Quitting.** Wait for the save to finish, then close Azahar from its own menu (**File → Exit**). Never quit with Steam's **Exit Game**: it kills the emulator, and a save that hasn't finished writing could be lost.
 

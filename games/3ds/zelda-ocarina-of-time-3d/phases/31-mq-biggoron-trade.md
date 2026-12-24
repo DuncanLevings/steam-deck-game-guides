@@ -22,6 +22,17 @@ The **Odd Potion** from phase 26 doesn't spoil, so this leg has no timer.
 Done when: the Poacher's Saw is in your trade slot.
 :::
 
+:::step{#31-mq-biggoron-trade-skull-kid-money kind=grind priority=optional est=3m grants="200 rupees per visit" ifSkipped="Money is tighter for potions and Bombchus; the Moblin with the club in the meadow also drops plenty" learn="hb:09-rupees-shops-and-minigames#money-farms" verify="The game's Lost Woods data and the original game's code both point to him only appearing once your adult trade item is the Poacher's Saw or later; the 3DS code check itself wasn't found. To be confirmed while playing." at="Lost Woods, after the Poacher's Saw"}
+### Optional: Beat the Skull Kid for a 200-rupee rupee
+Only worth it if your wallet is below about 150. He only turns up once your adult trade item is the **Poacher's Saw** or anything after it, so from now on he's a repeatable money source on any trip through the woods.
+
+1. Go back to the Lost Woods entrance clearing: leaving any clearing by a wrong exit sends you there. From it, turn **right** to the clearing with the stumps where the Skull Kid lived.
+2. He's hostile to adults. Hit him with plain sword slashes and stabs only (no jump or spin attacks). After several hits he gives up and drops a **Huge Rupee** worth 200.
+3. Leave the clearing and come back to repeat.
+
+Done when: your wallet holds what you need, or he isn't there (then skip this).
+:::
+
 :::step{#31-mq-biggoron-trade-broken-sword kind=collect priority=required collects="trade-adult-broken-sword" est=10m learn="hb:15-epona-and-travel#riding-and-carrots" at="Gerudo Valley, across the broken bridge"}
 ### Give the Poacher's Saw to the carpenter boss
 No timer on this leg either.
