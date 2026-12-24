@@ -1,7 +1,7 @@
 ---
 id: 11-bosses-and-challenges
 title: "Bosses and challenges"
-summary: "How boss fights work, the challenge and no-damage achievements, and the save-before-the-boss retry routine (DA-041, MI-014)."
+summary: "How boss fights work, the challenge and no-damage achievements, and the save-before-the-boss retry routine."
 ---
 
 ## How boss fights work

@@ -1,7 +1,7 @@
 ---
 id: 18-checklist-and-missables
 title: "Checklist and missables"
-summary: "What 100% means on the Master Quest file (261 goals by group), how to unlock Master Quest without losing it, the end-of-game point of no return, and every age, time and order window (CV-001 to CV-005, CV-060, MI-001 to MI-054)."
+summary: "What 100% means on the Master Quest file (261 goals by group), how to unlock Master Quest without losing it, the end-of-game point of no return, and every age, time and order window."
 ---
 
 ## The 100% list

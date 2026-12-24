@@ -1,7 +1,7 @@
 ---
 id: 17-master-quest-differences
 title: "Master Quest differences"
-summary: "What Master Quest changes from the normal quest (separate files, double damage, a mirrored world, twelve remixed dungeons, no Sheikah Stones, harder Boss Challenge), how this guide gives directions in a mirrored world, and what stays the same (MQ-001 to MQ-010, DF-001 to DF-006, DF-032, MQ-280 to MQ-286, MQ-315, DATA-003, DATA-005)."
+summary: "What Master Quest changes from the normal quest (separate files, double damage, a mirrored world, twelve remixed dungeons, no Sheikah Stones, harder Boss Challenge), how this guide gives directions in a mirrored world, and what stays the same."
 ---
 
 ## What changes

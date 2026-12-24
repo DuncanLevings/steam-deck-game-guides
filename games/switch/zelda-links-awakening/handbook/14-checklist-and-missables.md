@@ -1,7 +1,7 @@
 ---
 id: 14-checklist-and-missables
 title: "The 100% checklist"
-summary: "What 100% means here, what can be missed and when, the point of no return and the post-credits finish (CV-001, MI)."
+summary: "What 100% means here, what can be missed and when, the point of no return and the post-credits finish."
 ---
 
 ## What counts towards 100%

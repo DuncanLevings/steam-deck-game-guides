@@ -1,7 +1,7 @@
 ---
 id: 04-health-and-healing
 title: "Health and healing"
-summary: "Hearts, Heart Containers and Pieces of Heart, fairies, bottles and potions (SY, DA-014)."
+summary: "Hearts, Heart Containers and Pieces of Heart, fairies, bottles and potions."
 ---
 
 ## Hearts

@@ -1,7 +1,7 @@
 ---
 id: 03-combat
 title: "Combat"
-summary: "Sword levels, the spin attack and sword beam, damage, armour, knockback and which weapons work on which enemies (SY, DA-004 to DA-009)."
+summary: "Sword levels, the spin attack and sword beam, damage, armour, knockback and which weapons work on which enemies."
 ---
 
 ## Your sword

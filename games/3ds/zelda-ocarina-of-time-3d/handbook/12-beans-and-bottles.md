@@ -1,7 +1,7 @@
 ---
 id: 12-beans-and-bottles
 title: "Magic beans and bottles"
-summary: "Buying and planting the ten Magic Beans, riding the plants as an adult, the four bottles and where they come from, and what to carry in them (SY-090 to SY-092, SY-130, ST-220, ST-234, MI-006, RT-024, RT-028, RT-029, DF-021)."
+summary: "Buying and planting the ten Magic Beans, riding the plants as an adult, the four bottles and where they come from, and what to carry in them."
 ---
 
 ## Buying and planting beans

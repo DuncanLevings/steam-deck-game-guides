@@ -1,7 +1,7 @@
 ---
 id: 15-epona-and-travel
 title: "Epona and travel"
-summary: "Learning Epona's Song and winning Epona from Ingo, riding and carrots, and every fast way around Hyrule: warp songs, owls, underwater shortcuts and Farore's Wind (SY-070, SY-052, SY-053, SY-033, ST-103, MI-008, MI-052)."
+summary: "Learning Epona's Song and winning Epona from Ingo, riding and carrots, and every fast way around Hyrule: warp songs, owls, underwater shortcuts and Farore's Wind."
 ---
 
 ## Winning Epona

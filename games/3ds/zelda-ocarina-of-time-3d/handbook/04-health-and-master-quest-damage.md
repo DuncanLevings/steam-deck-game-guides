@@ -1,7 +1,7 @@
 ---
 id: 04-health-and-master-quest-damage
 title: "Health and Master Quest damage"
-summary: "Hearts and how to raise them to 20, what Master Quest's double damage means, healing with fairies, potions and milk, and Double Defense (SY-100, SY-091, DF-002, DF-012, DF-033, DF-034, MQ-283, SY-101, DF-025)."
+summary: "Hearts and how to raise them to 20, what Master Quest's double damage means, healing with fairies, potions and milk, and Double Defense."
 ---
 
 ## Hearts, Pieces of Heart and containers

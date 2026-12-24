@@ -1,7 +1,7 @@
 ---
 id: 10-gold-skulltulas
 title: "Gold Skulltulas"
-summary: "The 100 Gold Skulltula tokens: where they hide, which come out only at night, the soft-soil ones that need a bug, and the House of Skulltula rewards (SY-110, SY-111, DATA-004, CV-010, CV-011, CV-020, CV-021, RT-010, RT-029, MI-009)."
+summary: "The 100 Gold Skulltula tokens: where they hide, which come out only at night, the soft-soil ones that need a bug, and the House of Skulltula rewards."
 ---
 
 ## Finding them

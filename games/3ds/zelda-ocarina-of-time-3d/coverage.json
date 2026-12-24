@@ -2100,13 +2100,13 @@
       "id": "excl-sheikah-stones",
       "group": "Exclusions",
       "name": "Sheikah Stone visions",
-      "excluded": "Not present in Master Quest (MQ-005); never tracked"
+      "excluded": "Not present in Master Quest; never tracked"
     },
     {
       "id": "excl-dungeon-chests",
       "group": "Exclusions",
       "name": "Dungeon maps, compasses, keys and minor chests",
-      "excluded": "Not tracked by the game; the dungeon steps open every Master Quest chest anyway (125 placed, DATA-005)"
+      "excluded": "Not tracked by the game; the dungeon steps open every Master Quest chest anyway (125 placed)"
     },
     {
       "id": "excl-giants-knife",
@@ -2130,7 +2130,7 @@
       "id": "excl-normal-quest-file",
       "group": "Exclusions",
       "name": "Normal-quest collectibles",
-      "excluded": "The 100% is done on the Master Quest file; the normal-quest file is a main-path clear and nothing carries over (MQ-001)"
+      "excluded": "The 100% is done on the Master Quest file; the normal-quest file is a main-path clear and nothing carries over"
     }
   ]
 }

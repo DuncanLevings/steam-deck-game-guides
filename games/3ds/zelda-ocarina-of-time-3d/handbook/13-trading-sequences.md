@@ -1,7 +1,7 @@
 ---
 id: 13-trading-sequences
 title: "Trading sequences"
-summary: "The child's egg, letter and mask sales that end with the Mask of Truth, the adult's eleven trades that end with Biggoron's Sword, and the rules for the three timed legs (ST-200 to ST-205, CV-026, MI-010 to MI-015, RT-025, SY-052)."
+summary: "The child's egg, letter and mask sales that end with the Mask of Truth, the adult's eleven trades that end with Biggoron's Sword, and the rules for the three timed legs."
 ---
 
 ## Child trade and masks

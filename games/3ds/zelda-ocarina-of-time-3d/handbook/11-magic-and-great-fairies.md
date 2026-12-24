@@ -1,7 +1,7 @@
 ---
 id: 11-magic-and-great-fairies
 title: "Magic and Great Fairies"
-summary: "The magic meter and what drains it, the six Great Fairy fountains and their gifts, and the three spells (SY-030 to SY-035, SY-120, ST-235, DF-023, MI-043, MQ-284)."
+summary: "The magic meter and what drains it, the six Great Fairy fountains and their gifts, and the three spells."
 ---
 
 ## The magic meter

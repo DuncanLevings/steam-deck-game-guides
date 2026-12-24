@@ -1,7 +1,7 @@
 ---
 id: 06-items
 title: "Items"
-summary: "Every Y-button item and medallion: what it does, its hidden uses, and where the route gets it (SY)."
+summary: "Every Y-button item and medallion: what it does, its hidden uses, and where the route gets it."
 ---
 
 ## Selecting and using items

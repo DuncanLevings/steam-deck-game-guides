@@ -1,7 +1,7 @@
 ---
 id: 06-equipment-and-upgrades
 title: "Equipment and upgrades"
-summary: "The three swords, three shields and three tunics, how to equip and replace them, and every capacity upgrade with where it comes from (SY-012, SY-015, SY-020 to SY-022, SY-080, EG-007, EG-020, EG-021, CV-024, MI-014, MI-020)."
+summary: "The three swords, three shields and three tunics, how to equip and replace them, and every capacity upgrade with where it comes from."
 ---
 
 ## Swords
@@ -55,7 +55,7 @@ Every ammunition type, the wallet, Link's strength and his diving have upgrades.
 | **Strength** | Goron's Bracelet, :spoiler[Silver Gauntlets, Golden Gauntlets] | Darunia in Goron City (child); :spoiler[the Spirit Temple, child half; Ganon's Castle] |
 | **Diving** | Silver Scale, Golden Scale | Zora's Domain diving game (child, 20 rupees); fishing pond prize (adult) |
 
-- **Deku Stick and Nut upgrades** each give the next step, whichever you get first. On the original game, getting the adult trade's Poacher's Saw first lost the nut scrub's upgrade. Sources say the 3DS fixed that (CV-024), so the route takes the scrub late, in the child cleanup.
+- **Deku Stick and Nut upgrades** each give the next step, whichever you get first. On the original game, getting the adult trade's Poacher's Saw first lost the nut scrub's upgrade. Sources say the 3DS fixed that, so the route takes the scrub late, in the child cleanup.
 - **Wallets come from Gold Skulltula tokens** (see [Skulltula house rewards](hb:10-gold-skulltulas#skulltula-house-rewards)). Get them before money-heavy stretches: the Magic Beans alone cost 550.
 - **Strength** lets Link lift heavier things. The bracelet picks up Bomb Flowers (bomb plants found in Goron territory); :spoiler[the gauntlets lift big blocks and pillars].
 - **Scales** let Link dive deeper when swimming. The Silver Scale is needed on the main path; the Golden Scale opens two Pieces of Heart and an underwater shortcut.

@@ -2,7 +2,7 @@
 id: 09-light-and-dark-world
 title: "The two worlds"
 firstSeen: 07-death-mountain-and-the-mirror
-summary: "How the two versions of Hyrule connect: portals, the Magic Mirror, the Moon Pearl and flute travel (SY)."
+summary: "How the two versions of Hyrule connect: portals, the Magic Mirror, the Moon Pearl and flute travel."
 ---
 
 ## Two maps of one land

@@ -1,7 +1,7 @@
 ---
 id: 12-checklist-and-missables
 title: "The 100% checklist"
-summary: "What 100% means here, the achievement checklist, what can be missed and when, and the one-file plan (CV, MI)."
+summary: "What 100% means here, the achievement checklist, what can be missed and when, and the one-file plan."
 ---
 
 ## What counts towards 100%

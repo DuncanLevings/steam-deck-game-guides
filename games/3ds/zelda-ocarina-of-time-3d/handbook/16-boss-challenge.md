@@ -1,7 +1,7 @@
 ---
 id: 16-boss-challenge
 title: "Boss Challenge"
-summary: "How Boss Challenge opens from Link's bed, the fixed hearts and items in each fight, Master Quest's harsher rules, and the Boss Gauntlet with its unlock and chests (SY-150, SY-151, EG-030, EG-034 to EG-038, MQ-006, MQ-007, CV-028)."
+summary: "How Boss Challenge opens from Link's bed, the fixed hearts and items in each fight, Master Quest's harsher rules, and the Boss Gauntlet with its unlock and chests."
 firstSeen: 24-mq-forest-temple
 ---
 

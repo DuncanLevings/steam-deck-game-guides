@@ -1,7 +1,7 @@
 ---
 id: 09-rupees-shops-and-minigames
 title: "Rupees, shops and minigames"
-summary: "Wallet sizes, the two reliable money farms and selling bottled goods, shop prices, and every minigame with its cost and prize (SY-080 to SY-083, RT-001 to RT-006, RT-012 to RT-023, RT-028, RT-029, DATA-007, CV-040)."
+summary: "Wallet sizes, the two reliable money farms and selling bottled goods, shop prices, and every minigame with its cost and prize."
 ---
 
 ## Wallets

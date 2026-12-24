@@ -1,7 +1,7 @@
 ---
 id: 05-items
 title: "Items"
-summary: "The four item slots, which items each age can use, arrow types and magic arrows, the boots as items, and what each tool does (SY-002 to SY-006, SY-040 to SY-042, DC-022, DC-023, MQ-282, MI-021, MI-046)."
+summary: "The four item slots, which items each age can use, arrow types and magic arrows, the boots as items, and what each tool does."
 ---
 
 ## Item buttons and the touch slots

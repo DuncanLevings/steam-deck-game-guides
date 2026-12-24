@@ -1,7 +1,7 @@
 ---
 id: 14-dungeons
 title: "Dungeons"
-summary: "Small keys and boss keys, the map, compass and Shard of Agony, what makes the twelve Master Quest dungeons different, and the return visits they need (MQ-002, MQ-009, MQ-010, MQ-240 to MQ-252, MI-033, MI-034, MI-040 to MI-053, SY-112)."
+summary: "Small keys and boss keys, the map, compass and Shard of Agony, what makes the twelve Master Quest dungeons different, and the return visits they need."
 ---
 
 ## Keys and boss keys

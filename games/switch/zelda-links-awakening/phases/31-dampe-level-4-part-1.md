@@ -22,7 +22,7 @@ All twelve Level 4 challenges opened with Ticking Clock. Each pays **300 rupees*
 Done when: Dampé pays the 300 rupees.
 :::
 
-::::step{#31-dampe-level-4-part-1-crafting-a-shield kind=collect priority=required est=20m collects="chamber-crafting-a-shield" learn="hb:11-chamber-dungeons#restricted-and-timed-challenges,hb:04-health-and-hero-mode#what-heals-in-hero-mode" verify="Two open questions: whether a Game Over inside a challenge counts as a death, and whether the +Hearts effect still makes hearts appear in Hero Mode (no source covers either; DF-002). To be confirmed while playing" at="Crafting a Shield"}
+::::step{#31-dampe-level-4-part-1-crafting-a-shield kind=collect priority=required est=20m collects="chamber-crafting-a-shield" learn="hb:11-chamber-dungeons#restricted-and-timed-challenges,hb:04-health-and-hero-mode#what-heals-in-hero-mode" verify="Two open questions: whether a Game Over inside a challenge counts as a death, and whether the +Hearts effect still makes hearts appear in Hero Mode (no source covers either). To be confirmed while playing" at="Crafting a Shield"}
 ### Clear Crafting a Shield on five hearts
 You get only **5 hearts** for the whole run, whatever your maximum, and Hero Mode doubles every hit. The shape is large, so the dungeon is long. This and Heart Shortage are the hardest challenges in the game on this difficulty.
 

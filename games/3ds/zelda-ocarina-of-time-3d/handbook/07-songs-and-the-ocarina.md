@@ -1,7 +1,7 @@
 ---
 id: 07-songs-and-the-ocarina
 title: "Songs and the ocarina"
-summary: "How to play the ocarina, all twelve songs and what they do, the six warp songs and their limits, and the player-made Scarecrow's Song (SY-050 to SY-053, MI-007, MI-010, CV-022)."
+summary: "How to play the ocarina, all twelve songs and what they do, the six warp songs and their limits, and the player-made Scarecrow's Song."
 ---
 
 ## Playing songs

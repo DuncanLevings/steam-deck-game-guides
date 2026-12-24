@@ -1,7 +1,7 @@
 ---
 id: 05-magic
 title: "Magic"
-summary: "The magic meter, what each item costs, magic jars and potions, and the half-magic upgrade (DA-015)."
+summary: "The magic meter, what each item costs, magic jars and potions, and the half-magic upgrade."
 ---
 
 ## The magic meter

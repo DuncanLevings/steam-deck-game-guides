@@ -1,7 +1,7 @@
 ---
 id: 03-combat-and-enemies
 title: "Combat and enemies"
-summary: "Targeting, the shield, sword damage and the jump attack, the spin attack, and the enemies that need a specific answer (SY-010 to SY-015, SY-020, SY-021, SY-051, DF-027)."
+summary: "Targeting, the shield, sword damage and the jump attack, the spin attack, and the enemies that need a specific answer."
 ---
 
 ## Targeting and the shield

@@ -1,7 +1,7 @@
 ---
 id: 12-dungeons
 title: "Dungeons"
-summary: "Keys and the Nightmare Key, maps, compasses, Stone Beaks and owl statues, mini-boss warps, and going back for chests (SY-061, MI-024, MI-025)."
+summary: "Keys and the Nightmare Key, maps, compasses, Stone Beaks and owl statues, mini-boss warps, and going back for chests."
 ---
 
 ## Keys and locked doors

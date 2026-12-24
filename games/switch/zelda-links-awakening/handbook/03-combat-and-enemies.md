@@ -1,7 +1,7 @@
 ---
 id: 03-combat-and-enemies
 title: "Combat and enemies"
-summary: "Sword and shield fighting, enemies that need a trick, mini-bosses and bosses, and the random power-ups (SY-002, SY-003, SY-025)."
+summary: "Sword and shield fighting, enemies that need a trick, mini-bosses and bosses, and the random power-ups."
 ---
 
 ## Sword and shield

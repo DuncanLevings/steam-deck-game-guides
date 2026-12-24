@@ -1,7 +1,7 @@
 ---
 id: 07-songs-and-the-ocarina
 title: "Songs and the Ocarina"
-summary: "The Ocarina, its three songs and what each one opens (SY-018, ST-129)."
+summary: "The Ocarina, its three songs and what each one opens."
 ---
 
 ## The Ocarina

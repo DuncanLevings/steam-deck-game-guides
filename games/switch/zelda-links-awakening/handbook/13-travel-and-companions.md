@@ -1,7 +1,7 @@
 ---
 id: 13-travel-and-companions
 title: "Travel and companions"
-summary: "Warp points, Manbo's Mambo, phone booths, map pins and Memories, and the companions who follow you (SY-060 to SY-062, SY-070)."
+summary: "Warp points, Manbo's Mambo, phone booths, map pins and Memories, and the companions who follow you."
 ---
 
 ## The island

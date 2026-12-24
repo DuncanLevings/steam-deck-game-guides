@@ -1,7 +1,7 @@
 ---
 id: 02-basics
 title: "Basics"
-summary: "Buttons, the touch screen, how saving works, where a save reloads, and how to reset safely with Azahar (SY-001, DC-020, DC-022, DC-050, DC-051, DC-052, MI-030, MI-031, MI-034)."
+summary: "Buttons, the touch screen, how saving works, where a save reloads, and how to reset safely with Azahar."
 ---
 
 ## Controls and the touch screen

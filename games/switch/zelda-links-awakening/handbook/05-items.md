@@ -1,7 +1,7 @@
 ---
 id: 05-items
 title: "Items"
-summary: "Every assignable item: what it does, where it matters and the tricks it opens (SY-010 to SY-019)."
+summary: "Every assignable item: what it does, where it matters and the tricks it opens."
 ---
 
 ## Item buttons

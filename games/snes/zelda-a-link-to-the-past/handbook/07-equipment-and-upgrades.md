@@ -1,7 +1,7 @@
 ---
 id: 07-equipment-and-upgrades
 title: "Equipment and upgrades"
-summary: "Swords, shields, mail, gloves, boots, flippers and the Moon Pearl, and how each is upgraded (EN, DA-045 to DA-048)."
+summary: "Swords, shields, mail, gloves, boots, flippers and the Moon Pearl, and how each is upgraded."
 ---
 
 ## Equipment you always wear

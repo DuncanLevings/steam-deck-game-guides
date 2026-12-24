@@ -1,7 +1,7 @@
 ---
 id: 10-dungeons
 title: "Dungeons"
-summary: "Keys and big keys, maps and compasses, switches, saving inside a dungeon, and coming back later (DA-040, DA-012)."
+summary: "Keys and big keys, maps and compasses, switches, saving inside a dungeon, and coming back later."
 ---
 
 ## Keys and big keys

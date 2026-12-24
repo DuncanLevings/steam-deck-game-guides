@@ -1,7 +1,7 @@
 ---
 id: 08-time-travel-and-day-night
 title: "Time travel and day and night"
-summary: "How Link changes age at the Temple of Time, when he can first go back, what each age can do, and the day and night windows the Sun's Song controls (SY-060, SY-061, SY-041, ST-092, ST-112, MI-005 to MI-009, CV-011)."
+summary: "How Link changes age at the Temple of Time, when he can first go back, what each age can do, and the day and night windows the Sun's Song controls."
 firstSeen: 05-nq-master-sword-and-forest-temple
 ---
 

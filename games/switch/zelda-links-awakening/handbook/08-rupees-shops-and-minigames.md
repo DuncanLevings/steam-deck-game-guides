@@ -1,7 +1,7 @@
 ---
 id: 08-rupees-shops-and-minigames
 title: "Rupees, shops and minigames"
-summary: "Rupees and the wallet, the Town Tool Shop and why never to steal, the crane game, fishing, the Rapids Ride and the money plan (SY-031, SY-040 to SY-052, RT)."
+summary: "Rupees and the wallet, the Town Tool Shop and why never to steal, the crane game, fishing, the Rapids Ride and the money plan."
 ---
 
 ## Rupees and the wallet
