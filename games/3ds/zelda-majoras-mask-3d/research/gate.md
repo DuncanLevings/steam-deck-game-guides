@@ -1,6 +1,6 @@
 # Research gate — The Legend of Zelda: Majora's Mask 3D (3DS, USA v1.0; as shipped; Project Restoration toggle)
 
-Stage 2, 2026-12-24. **Awaiting the owner's approval.** Each line is ticked, or open with its reason.
+Stage 2, 2026-12-24. **Approved by the owner 2026-12-24** with both recommended options (decisions recorded at the end). Each line is ticked, or open with its reason.
 
 - [x] **Source manifest.** `source-manifest.md` lists S001–S006, S050–S060, S100–S112, S200–S207, S300 and D01–D06, with capture status, reviewed sections, missing material and blocked URLs. Duplicate IDs for the same source are named under Independence (S052 = S001 = S206; S207 is part of S051; S200 = S050).
   - Walkthroughs: S001 (Gamer Guides) and S002 (Link's Hideaway) are two complete, independent 3DS walkthroughs. S003–S006 (IGN, Thonky, Zelda Xtreme, Zelda Dungeon) cross-check; they're mostly N64 text with 3DS notes.
@@ -44,3 +44,5 @@ Stage 2, 2026-12-24. **Awaiting the owner's approval.** Each line is ticked, or 
 2. **If Restoration crashes on Azahar** (on-device check 2).
    - **Recommended:** keep the guide as planned (both modes are written anyway) and play vanilla until a fix is found; the toggle off covers every step. Send the Azahar log.
    - **Option b:** try an older Azahar or Citra build for Restoration; the agent would research and pin one.
+
+**Owner, 2026-12-24:** approved as recommended. (1) Base Restoration patch, Large Screen layout with swap. (2) If Restoration crashes on Azahar, play with the toggle off until a fix is found and keep the Azahar log.

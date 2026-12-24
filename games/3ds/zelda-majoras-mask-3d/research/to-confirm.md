@@ -21,6 +21,11 @@ Stage 2 entries carry a topic heading until Stage 4 gives them a step id.
 - **Tried**: mods.md MOD-006 (Nintendo's 1.1 notes via S108, S109); S300 search summaries (link it to hanging from a ledge during a game); Project Restoration issue 164 says the mod keeps it.
 - **Unchecked**: zeldawiki.wiki glitch and version pages (blocked earlier, 403); the v1.0 code. Plan: statue save before the shop, normal play. To be confirmed while playing
 
+### route: frog choir needs all frogs in one cycle (37-frog-choir-woodfall)
+- **Question**: Does the 3DS keep the N64 rule that returned frogs reset with the Song of Time, so all four must be returned in the cycle of the choir?
+- **Tried**: N64 decomp (D01 `z_en_minifrog.c` frog flags; `z_sram_NES.c` persistent-flag list: not kept); missables.md MI-020; route-plan.md question 1.
+- **Unchecked**: the 3DS code (not decoded). Cheap test: return the Laundry Pool frog, reset, check it's back at the pool. To be confirmed while playing
+
 ### data lead: Pirates' Fortress barrel (no coverage item)
 - **Question**: A barrel in the Pirates' Fortress has the Stray Fairy drop index with the variant bit set (DATA-005). Does a Stray Fairy ever appear from it?
 - **Tried**: DATA-005 drop-table reading; every temple total already matches 15 and Clock Town 1.
