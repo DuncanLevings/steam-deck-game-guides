@@ -1,0 +1,52 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "small-med-pack",
+   "name": "Small Med Pack",
+   "firstSeen": "02-hospital-2",
+   "use": "Heals 25",
+   "buy": 2000
+  },
+  {
+   "id": "medium-med-pack",
+   "name": "Medium Med Pack",
+   "firstSeen": "06-crypts",
+   "use": "Heals 50",
+   "buy": 5000
+  },
+  {
+   "id": "large-med-pack",
+   "name": "Large Med Pack",
+   "firstSeen": "11-cec",
+   "use": "Heals fully",
+   "buy": 10000
+  },
+  {
+   "id": "stasis-pack",
+   "name": "Stasis Pack",
+   "firstSeen": "03-apartments",
+   "use": "Refills Stasis at once",
+   "buy": 2500
+  },
+  {
+   "id": "small-air-can",
+   "name": "Small Air Can",
+   "use": "Refills some air",
+   "buy": 1000
+  },
+  {
+   "id": "large-air-can",
+   "name": "Large Air Can",
+   "use": "Refills air",
+   "buy": 2500
+  },
+  {
+   "id": "power-node",
+   "name": "Power Node",
+   "firstSeen": "03-apartments",
+   "use": "Used at benches and on locked doors",
+   "buy": 10000
+  }
+ ]
+}

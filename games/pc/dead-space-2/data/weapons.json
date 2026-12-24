@@ -1,0 +1,134 @@
+{
+ "id": "weapons",
+ "entries": [
+  {
+   "id": "plasma-cutter",
+   "name": "Plasma Cutter",
+   "firstSeen": "01-hospital-1",
+   "where": "Found in chapter 1",
+   "how": "A precise cut. Second fire turns the line on its side.",
+   "best": "Limbs of any enemy",
+   "ammo": "6 for 1,200",
+   "special": "Sets enemies on fire",
+   "tree": 20
+  },
+  {
+   "id": "line-gun",
+   "name": "Line Gun",
+   "firstSeen": "03-apartments",
+   "where": "No schematic needed, from chapter 2",
+   "price": 9000,
+   "how": "A wide cut. Second fire drops a timed mine.",
+   "best": "Groups, and big enemies up close",
+   "ammo": "2 for 2,000",
+   "special": "None",
+   "tree": 26
+  },
+  {
+   "id": "javelin-gun",
+   "name": "Javelin Gun",
+   "firstSeen": "03-apartments",
+   "where": "No schematic needed, from chapter 2",
+   "price": 11000,
+   "how": "Pins an enemy. Second fire electrifies the spear.",
+   "best": "Slow enemies, and groups round a pinned one",
+   "ammo": "2 for 400",
+   "special": "The spear explodes after the shock",
+   "tree": 24
+  },
+  {
+   "id": "pulse-rifle",
+   "name": "Pulse Rifle",
+   "firstSeen": "04-concourse",
+   "where": "Schematic in chapter 3",
+   "price": 7000,
+   "how": "Fast, weak shots. Second fire is a grenade for 25 rounds.",
+   "best": "Small enemies, window triangles",
+   "ammo": "25 for 1,250",
+   "special": "None",
+   "tree": 23
+  },
+  {
+   "id": "ripper",
+   "name": "Ripper",
+   "firstSeen": "06-crypts",
+   "where": "Schematic in chapter 5",
+   "price": 8000,
+   "how": "Holds a spinning blade in front of you. Second fire launches it.",
+   "best": "Close enemies in narrow places",
+   "ammo": "3 for 1,350",
+   "special": "None",
+   "tree": 23
+  },
+  {
+   "id": "detonator",
+   "name": "Detonator",
+   "firstSeen": "06-crypts",
+   "where": "Schematic in chapter 5",
+   "price": 8000,
+   "how": "Sticks laser mines, five at most. Second fire disarms one.",
+   "best": "Rooms where you know the enemies come from",
+   "ammo": "3 for 1,200",
+   "special": "Bigger explosions",
+   "tree": 18
+  },
+  {
+   "id": "seeker-rifle",
+   "name": "Seeker Rifle",
+   "firstSeen": "07-return-1",
+   "where": "Schematic in chapter 6",
+   "price": 11000,
+   "how": "A sniper rifle. Second fire zooms in, and zoomed shots hurt more.",
+   "best": "Nests and Guardians from far away",
+   "ammo": "5 for 1,000",
+   "special": "None",
+   "tree": 26
+  },
+  {
+   "id": "flamethrower",
+   "name": "Flamethrower",
+   "firstSeen": "08-return-2",
+   "where": "Schematic in chapter 6",
+   "price": 11000,
+   "how": "A short stream of fire. Second fire throws the tank.",
+   "best": "Small enemies in air",
+   "ammo": "25 for 1,000",
+   "special": "None",
+   "tree": 26
+  },
+  {
+   "id": "force-gun",
+   "name": "Force Gun",
+   "firstSeen": "09-solar-1",
+   "where": "Schematic in chapter 7",
+   "price": 11000,
+   "how": "Pushes enemies back. Second fire is a narrower, stronger blast.",
+   "best": "Stopping a Stalker charge",
+   "ammo": "3 for 900",
+   "special": "None",
+   "tree": 24
+  },
+  {
+   "id": "contact-beam",
+   "name": "Contact Beam",
+   "firstSeen": "10-solar-2",
+   "where": "Schematic in chapter 7",
+   "price": 9000,
+   "how": "Hold to charge a very strong shot. Second fire hits the ground.",
+   "best": "Big slow enemies, and clearing space round you",
+   "ammo": "2 for 4,000",
+   "special": "The ground hit also freezes enemies",
+   "tree": 26
+  },
+  {
+   "id": "hand-cannon",
+   "name": "Hand Cannon",
+   "firstSeen": "40-rewards",
+   "where": "Reward for finishing Hard Core",
+   "how": "A foam finger. Free at the first store.",
+   "best": "Fun",
+   "ammo": "None",
+   "special": "None"
+  }
+ ]
+}

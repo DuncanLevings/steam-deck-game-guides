@@ -1,0 +1,421 @@
+{
+ "id": "nodes",
+ "entries": [
+  {
+   "id": "node-01-1",
+   "name": "Chapter 1, node 1",
+   "firstSeen": "01-hospital-1",
+   "where": "Lobby: on the reception desk after the ambush",
+   "chapter": 1
+  },
+  {
+   "id": "node-01-2",
+   "name": "Chapter 1, node 2",
+   "firstSeen": "02-hospital-2",
+   "where": "Morgue: in the room with the two Pukers",
+   "chapter": 1
+  },
+  {
+   "id": "node-01-3",
+   "name": "Chapter 1, node 3",
+   "firstSeen": "02-hospital-2",
+   "where": "Gift shop: desk opposite the one with balloons",
+   "chapter": 1
+  },
+  {
+   "id": "node-01-4",
+   "name": "Chapter 1, node 4",
+   "firstSeen": "02-hospital-2",
+   "where": "Suit shop room: locker down the right corridor from the save station",
+   "chapter": 1
+  },
+  {
+   "id": "node-01-5",
+   "name": "Chapter 1, node 5",
+   "firstSeen": "02-hospital-2",
+   "where": "Airless corridor: floating outside the broken wall",
+   "chapter": 1
+  },
+  {
+   "id": "node-01-6",
+   "name": "Chapter 1, node 6",
+   "firstSeen": "02-hospital-2",
+   "when": "mod:markerpatch",
+   "where": "Conduit Room: from the Patient Care lift, left to the end of the hallway",
+   "chapter": 1
+  },
+  {
+   "id": "node-02-1",
+   "name": "Chapter 2, node 1",
+   "firstSeen": "03-apartments",
+   "where": "Titan Heights ground floor: on the floor to the left",
+   "chapter": 2
+  },
+  {
+   "id": "node-03-1",
+   "name": "Chapter 3, node 1",
+   "firstSeen": "04-concourse",
+   "where": "Warehouse: wall locker on the left, far corner",
+   "chapter": 3
+  },
+  {
+   "id": "node-03-2",
+   "name": "Chapter 3, node 2",
+   "firstSeen": "04-concourse",
+   "where": "Dark corridor past the save station: locker at the end of the left arm",
+   "chapter": 3
+  },
+  {
+   "id": "node-03-3",
+   "name": "Chapter 3, node 3",
+   "firstSeen": "04-concourse",
+   "where": "Garbage compactor: locker in the room under the Control Room",
+   "chapter": 3
+  },
+  {
+   "id": "node-03-4",
+   "name": "Chapter 3, node 4",
+   "firstSeen": "04-concourse",
+   "where": "Cassini Towers: wall locker on the left off the lift",
+   "chapter": 3
+  },
+  {
+   "id": "node-04-1",
+   "name": "Chapter 4, node 1",
+   "firstSeen": "05-church",
+   "where": "Reading Room: left side, under a vent",
+   "chapter": 4
+  },
+  {
+   "id": "node-04-2",
+   "name": "Chapter 4, node 2",
+   "firstSeen": "05-church",
+   "where": "Office after the vent scene: on the desk",
+   "chapter": 4
+  },
+  {
+   "id": "node-04-3",
+   "name": "Chapter 4, node 3",
+   "firstSeen": "05-church",
+   "where": "Basilica: left side of the upper balcony, near a body",
+   "chapter": 4
+  },
+  {
+   "id": "node-04-4",
+   "name": "Chapter 4, node 4",
+   "firstSeen": "05-church",
+   "when": "mod:markerpatch",
+   "where": "Conduit Room: Funerary Wing, first door on the left",
+   "chapter": 4
+  },
+  {
+   "id": "node-05-1",
+   "name": "Chapter 5, node 1",
+   "firstSeen": "06-crypts",
+   "where": "Gravity core: bottom floor, next to the hack panel",
+   "chapter": 5
+  },
+  {
+   "id": "node-05-2",
+   "name": "Chapter 5, node 2",
+   "firstSeen": "06-crypts",
+   "where": "Top office: on the desk",
+   "chapter": 5
+  },
+  {
+   "id": "node-06-1",
+   "name": "Chapter 6, node 1",
+   "firstSeen": "07-return-1",
+   "where": "Second apartment near the chapter start",
+   "chapter": 6
+  },
+  {
+   "id": "node-06-2",
+   "name": "Chapter 6, node 2",
+   "firstSeen": "07-return-1",
+   "where": "After the maintenance lift, wall locker by the save station",
+   "chapter": 6
+  },
+  {
+   "id": "node-06-3",
+   "name": "Chapter 6, node 3",
+   "firstSeen": "08-return-2",
+   "where": "School lobby, in front of a shop on the right",
+   "chapter": 6
+  },
+  {
+   "id": "node-06-4",
+   "name": "Chapter 6, node 4",
+   "firstSeen": "08-return-2",
+   "where": "Playground, inside the toy rocket on the left",
+   "chapter": 6
+  },
+  {
+   "id": "node-06-5",
+   "name": "Chapter 6, node 5",
+   "firstSeen": "07-return-1",
+   "where": "Container in the corridor right beside the fire room, by a door",
+   "chapter": 6
+  },
+  {
+   "id": "node-07-1",
+   "name": "Chapter 7, node 1",
+   "firstSeen": "09-solar-1",
+   "where": "Elevator Maintenance Bay, opening under the giant lift",
+   "chapter": 7
+  },
+  {
+   "id": "node-07-2",
+   "name": "Chapter 7, node 2",
+   "firstSeen": "09-solar-1",
+   "where": "Living quarters shop room, by the drinks machine",
+   "chapter": 7
+  },
+  {
+   "id": "node-07-3",
+   "name": "Chapter 7, node 3",
+   "firstSeen": "09-solar-1",
+   "where": "Laser corridors, locker in the side corridor",
+   "chapter": 7
+  },
+  {
+   "id": "node-07-4",
+   "name": "Chapter 7, node 4",
+   "firstSeen": "10-solar-2",
+   "where": "Bench floor, locker down the left branch past the bridge",
+   "chapter": 7
+  },
+  {
+   "id": "node-07-5",
+   "name": "Chapter 7, node 5",
+   "firstSeen": "10-solar-2",
+   "where": "Hidden room off the left circuit room, first of two",
+   "chapter": 7
+  },
+  {
+   "id": "node-07-6",
+   "name": "Chapter 7, node 6",
+   "firstSeen": "10-solar-2",
+   "where": "Hidden room off the left circuit room, second of two",
+   "chapter": 7
+  },
+  {
+   "id": "node-08-1",
+   "name": "Chapter 8, node 1",
+   "firstSeen": "11-cec",
+   "where": "Administrator Entrance, wall locker on the right",
+   "chapter": 8
+  },
+  {
+   "id": "node-08-2",
+   "name": "Chapter 8, node 2",
+   "firstSeen": "11-cec",
+   "where": "Secure Storage (node-locked), Operation Control Room",
+   "chapter": 8
+  },
+  {
+   "id": "node-08-3",
+   "name": "Chapter 8, node 3",
+   "firstSeen": "11-cec",
+   "where": "Records Room, wall locker",
+   "chapter": 8
+  },
+  {
+   "id": "node-08-4",
+   "name": "Chapter 8, node 4",
+   "firstSeen": "11-cec",
+   "where": "Control room after the blue tunnel, in a locker",
+   "chapter": 8
+  },
+  {
+   "id": "node-09-1",
+   "name": "Chapter 9, node 1",
+   "firstSeen": "12-fuel",
+   "where": "High Pressure Storage, locker on the right",
+   "chapter": 9
+  },
+  {
+   "id": "node-09-2",
+   "name": "Chapter 9, node 2",
+   "firstSeen": "12-fuel",
+   "where": "Pressurized Fuel Storage, locker in the near left corner",
+   "chapter": 9
+  },
+  {
+   "id": "node-09-3",
+   "name": "Chapter 9, node 3",
+   "firstSeen": "12-fuel",
+   "when": "mod:markerpatch",
+   "where": "Conduit Room: fuel tower, left of the catwalk just before the Crawlers",
+   "chapter": 9
+  },
+  {
+   "id": "node-10-1",
+   "name": "Chapter 10, node 1",
+   "firstSeen": "13-ishimura-1",
+   "where": "Flight lounge restroom: side rooms behind the right-hand door",
+   "chapter": 10
+  },
+  {
+   "id": "node-10-2",
+   "name": "Chapter 10, node 2",
+   "firstSeen": "13-ishimura-1",
+   "where": "Tram tunnel: locker at the far end, past the lift",
+   "chapter": 10
+  },
+  {
+   "id": "node-10-3",
+   "name": "Chapter 10, node 3",
+   "firstSeen": "13-ishimura-1",
+   "where": "Engineering: locker at the end of the left dead end past decontamination",
+   "chapter": 10
+  },
+  {
+   "id": "node-10-4",
+   "name": "Chapter 10, node 4",
+   "firstSeen": "14-ishimura-2",
+   "where": "Medical control room: dim room before the large hall",
+   "chapter": 10
+  },
+  {
+   "id": "node-10-5",
+   "name": "Chapter 10, node 5",
+   "firstSeen": "14-ishimura-2",
+   "where": "Message room: locker, right-hand door after the save station",
+   "chapter": 10
+  },
+  {
+   "id": "node-10-6",
+   "name": "Chapter 10, node 6",
+   "firstSeen": "14-ishimura-2",
+   "where": "Stasis bays: locker in the right-hand room on the lower floor",
+   "chapter": 10
+  },
+  {
+   "id": "node-10-7",
+   "name": "Chapter 10, node 7",
+   "firstSeen": "14-ishimura-2",
+   "where": "Zero-gravity tram tunnel: on the left after the first large obstacles",
+   "chapter": 10
+  },
+  {
+   "id": "node-11-1",
+   "name": "Chapter 11, node 1",
+   "firstSeen": "15-mines",
+   "where": "Cyst corridor: green box across the gap, on the right at the middle",
+   "chapter": 11
+  },
+  {
+   "id": "node-11-2",
+   "name": "Chapter 11, node 2",
+   "firstSeen": "15-mines",
+   "where": "Cyst corridor: wall locker by the last Cyst before the end door",
+   "chapter": 11
+  },
+  {
+   "id": "node-11-3",
+   "name": "Chapter 11, node 3",
+   "firstSeen": "15-mines",
+   "where": "Outside in space: about 30 metres above the air station by the higher laser",
+   "chapter": 11
+  },
+  {
+   "id": "node-11-4",
+   "name": "Chapter 11, node 4",
+   "firstSeen": "15-mines",
+   "where": "Upper gantries: shining object on the left of the walkway",
+   "chapter": 11
+  },
+  {
+   "id": "node-11-5",
+   "name": "Chapter 11, node 5",
+   "firstSeen": "15-mines",
+   "where": "Secure Storage (node-locked), after the upper gantries",
+   "chapter": 11
+  },
+  {
+   "id": "node-11-6",
+   "name": "Chapter 11, node 6",
+   "firstSeen": "15-mines",
+   "where": "Big lift: across the chasm, left side, behind a body",
+   "chapter": 11
+  },
+  {
+   "id": "node-12-1",
+   "name": "Chapter 12, node 1",
+   "firstSeen": "16-drill",
+   "where": "Drill cavern: behind the drill, a little to the right from the railing",
+   "chapter": 12
+  },
+  {
+   "id": "node-13-1",
+   "name": "Chapter 13, node 1",
+   "firstSeen": "17-government-1",
+   "where": "Upper hallway: wall locker where the right corridor splits",
+   "chapter": 13
+  },
+  {
+   "id": "node-13-2",
+   "name": "Chapter 13, node 2",
+   "firstSeen": "17-government-1",
+   "where": "Lobby: wall locker in the corridor right of the reception desk",
+   "chapter": 13
+  },
+  {
+   "id": "node-13-3",
+   "name": "Chapter 13, node 3",
+   "firstSeen": "17-government-1",
+   "where": "Restroom: by the mirrors on the left",
+   "chapter": 13
+  },
+  {
+   "id": "node-13-4",
+   "name": "Chapter 13, node 4",
+   "firstSeen": "18-government-2",
+   "where": "Core Sample Storage: in a locker",
+   "chapter": 13
+  },
+  {
+   "id": "node-13-5",
+   "name": "Chapter 13, node 5",
+   "firstSeen": "18-government-2",
+   "where": "Reconstruction Room: locker in the second side room",
+   "chapter": 13
+  },
+  {
+   "id": "node-14-1",
+   "name": "Chapter 14, node 1",
+   "firstSeen": "19-ending",
+   "where": "Marker Access corridor: wall locker on the right after the first escape",
+   "chapter": 14
+  },
+  {
+   "id": "node-14-2",
+   "name": "Chapter 14, node 2",
+   "firstSeen": "19-ending",
+   "where": "Marker Thermal Vent Conduits: dark spot at the back of the room",
+   "chapter": 14
+  },
+  {
+   "id": "node-14-3",
+   "name": "Chapter 14, node 3",
+   "firstSeen": "19-ending",
+   "where": "Quiet room after the stairs: straight on, locker on the right wall",
+   "chapter": 14
+  },
+  {
+   "id": "node-14-4",
+   "name": "Chapter 14, node 4",
+   "firstSeen": "19-ending",
+   "where": "Last Secure Storage (node-locked), right after the zero-gravity hall",
+   "chapter": 14
+  },
+  {
+   "id": "node-14-5",
+   "name": "Chapter 14, node 5",
+   "firstSeen": "19-ending",
+   "where": "Radiation Containment: wall locker",
+   "chapter": 14
+  }
+ ]
+}

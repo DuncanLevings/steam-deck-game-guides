@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "id": "dead-space-2",
+  "title": "Dead Space 2",
+  "series": "dead-space",
+  "cover": "media/cover.jpg",
+  "platform": "pc",
+  "edition": "Steam, 2011 original",
+  "status": "complete",
+  "writtenThrough": "40-rewards",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Proton on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Runs on the Deck itself. Not tested on the owner's Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Zealot, then New Game Plus on Zealot, then Hard Core",
+    "notes": "Zealot should be open from the start. If it is not, run 1 is on Survivalist."
+  },
+  "theme": {
+    "family": "dead-space"
+  },
+  "mods": [
+    {
+      "id": "markerpatch",
+      "name": "MarkerPatch",
+      "version": "3.3.1",
+      "url": "https://github.com/Wemino/MarkerPatch",
+      "summary": "Fan-made fix: smooth play above 30 FPS, reliable reward tracking, and four rooms that are locked on PC.",
+      "changes": [
+        "qol",
+        "new-content"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "The PC version has no achievements, so they are ticked by hand"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-hospital-1",
+    "02-hospital-2",
+    "03-apartments",
+    "04-concourse",
+    "05-church",
+    "06-crypts",
+    "07-return-1",
+    "08-return-2",
+    "09-solar-1",
+    "10-solar-2",
+    "11-cec",
+    "12-fuel",
+    "13-ishimura-1",
+    "14-ishimura-2",
+    "15-mines",
+    "16-drill",
+    "17-government-1",
+    "18-government-2",
+    "19-ending",
+    "20-ng-chapters-1-2",
+    "21-ng-chapters-3-4",
+    "22-ng-chapter-5",
+    "23-ng-chapter-6",
+    "24-ng-chapter-7",
+    "25-ng-chapters-8-9",
+    "26-ng-chapter-10",
+    "27-ng-chapters-11-12",
+    "28-ng-chapter-13",
+    "29-ng-ending",
+    "30-hc-chapters-1-2",
+    "31-hc-chapters-3-4",
+    "32-hc-chapter-5",
+    "33-hc-chapter-6",
+    "34-hc-chapter-7",
+    "35-hc-chapters-8-9",
+    "36-hc-chapter-10",
+    "37-hc-chapters-11-12",
+    "38-hc-chapter-13",
+    "39-hc-ending",
+    "40-rewards"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-stasis-and-kinesis",
+    "04-weapons",
+    "05-nodes-and-bench",
+    "06-suits-shop-credits",
+    "07-exploration",
+    "08-zero-gravity",
+    "09-enemies",
+    "10-counters",
+    "11-new-game-plus",
+    "12-hard-core"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "how",
+        "best"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "how",
+        "best"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "number"
+        },
+        {
+          "key": "how",
+          "label": "How it works",
+          "kind": "text"
+        },
+        {
+          "key": "best",
+          "label": "Best for",
+          "kind": "text"
+        },
+        {
+          "key": "ammo",
+          "label": "Ammo price",
+          "kind": "text"
+        },
+        {
+          "key": "special",
+          "label": "Special upgrade",
+          "kind": "text"
+        },
+        {
+          "key": "tree",
+          "label": "Slots on its tree",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "suits",
+      "title": "Suits",
+      "file": "data/suits.json",
+      "summaryFields": [
+        "bonus",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "bonus",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Inventory slots",
+          "kind": "number"
+        },
+        {
+          "key": "armour",
+          "label": "Less damage taken (%)",
+          "kind": "number"
+        },
+        {
+          "key": "bonus",
+          "label": "Bonus",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "hit",
+        "use"
+      ],
+      "searchFields": [
+        "name",
+        "attack",
+        "hit",
+        "use"
+      ],
+      "fields": [
+        {
+          "key": "attack",
+          "label": "Attack",
+          "kind": "text"
+        },
+        {
+          "key": "hit",
+          "label": "What to hit",
+          "kind": "text"
+        },
+        {
+          "key": "use",
+          "label": "Best tools",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Items and prices",
+      "file": "data/items.json",
+      "summaryFields": [
+        "use"
+      ],
+      "searchFields": [
+        "name",
+        "use"
+      ],
+      "fields": [
+        {
+          "key": "use",
+          "label": "Use",
+          "kind": "text"
+        },
+        {
+          "key": "buy",
+          "label": "Buy",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "nodes",
+      "title": "Power Nodes",
+      "file": "data/nodes.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "schematics",
+      "title": "Schematics",
+      "file": "data/schematics.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "logs",
+      "title": "Logs",
+      "file": "data/logs.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors",
+      "title": "Semiconductors",
+      "file": "data/semiconductors.json",
+      "summaryFields": [
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "chapter",
+          "label": "Chapter",
+          "kind": "number"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

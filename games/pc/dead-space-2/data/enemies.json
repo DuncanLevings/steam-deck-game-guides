@@ -1,0 +1,157 @@
+{
+ "id": "enemies",
+ "entries": [
+  {
+   "id": "slasher",
+   "name": "Slasher",
+   "firstSeen": "01-hospital-1",
+   "attack": "Runs in and swings two blade arms",
+   "hit": "Legs, then arms",
+   "use": "Plasma Cutter, thrown blades"
+  },
+  {
+   "id": "puker",
+   "name": "Puker",
+   "firstSeen": "02-hospital-2",
+   "attack": "Spits acid that hurts and slows you",
+   "hit": "Limbs, after Stasis",
+   "use": "Stasis, then your best gun"
+  },
+  {
+   "id": "tripod",
+   "name": "Tripod",
+   "firstSeen": "02-hospital-2",
+   "attack": "Leaps onto you and swings heavy arms",
+   "hit": "Orange spots on its limbs",
+   "use": "Stasis, then Plasma Cutter or Line Gun"
+  },
+  {
+   "id": "leaper",
+   "name": "Leaper",
+   "firstSeen": "03-apartments",
+   "attack": "Jumps from far away and climbs walls",
+   "hit": "Arms and tail",
+   "use": "Stasis in mid-jump"
+  },
+  {
+   "id": "exploder",
+   "name": "Exploder",
+   "firstSeen": "03-apartments",
+   "attack": "Runs up and blows up its sac",
+   "hit": "The orange sac, from a distance",
+   "use": "Any gun, when others stand near it"
+  },
+  {
+   "id": "infector",
+   "name": "Infector",
+   "firstSeen": "03-apartments",
+   "attack": "Turns dead bodies into new enemies",
+   "hit": "Kill it first, whole body",
+   "use": "Stasis, then Line Gun"
+  },
+  {
+   "id": "tormentor",
+   "name": "Tormentor",
+   "firstSeen": "03-apartments",
+   "attack": "A huge beast that grabs and drags you",
+   "hit": "Yellow sacs",
+   "use": "Line Gun, one shot per sac"
+  },
+  {
+   "id": "pack",
+   "name": "The Pack",
+   "firstSeen": "04-concourse",
+   "attack": "A crowd of fast children that surrounds you",
+   "hit": "Anywhere",
+   "use": "Pulse Rifle, Line Gun, Ripper"
+  },
+  {
+   "id": "swarm",
+   "name": "Swarm",
+   "firstSeen": "04-concourse",
+   "attack": "Tiny things that climb on you",
+   "hit": "Anywhere",
+   "use": "Pulse Rifle. Mash the button on screen if they latch on"
+  },
+  {
+   "id": "stalker",
+   "name": "Stalker",
+   "firstSeen": "05-church",
+   "attack": "Hides in a group, then charges",
+   "hit": "Limbs, when it charges",
+   "use": "Stasis, mines, your back in a corner"
+  },
+  {
+   "id": "lurker",
+   "name": "Lurker",
+   "firstSeen": "06-crypts",
+   "attack": "Sits on walls and fires from three tentacles",
+   "hit": "All three tentacles",
+   "use": "Plasma Cutter or Line Gun"
+  },
+  {
+   "id": "pregnant",
+   "name": "Pregnant",
+   "firstSeen": "07-return-1",
+   "attack": "Slow and strong. Lets out Swarm if its belly is hit",
+   "hit": "Limbs only",
+   "use": "Stasis, then Line Gun or Contact Beam"
+  },
+  {
+   "id": "cyst",
+   "name": "Cyst",
+   "firstSeen": "07-return-1",
+   "attack": "Shoots a mine when you come near",
+   "hit": "Itself, from a distance",
+   "use": "Plasma Cutter, or throw its mine back"
+  },
+  {
+   "id": "crawler",
+   "name": "Crawler",
+   "firstSeen": "08-return-2",
+   "attack": "A baby with a bomb on its back",
+   "hit": "From far away. The head, if it must not explode",
+   "use": "Pulse Rifle"
+  },
+  {
+   "id": "brute",
+   "name": "Brute",
+   "firstSeen": "08-return-2",
+   "attack": "Charges, and guards its front",
+   "hit": "Orange spots on arms and legs",
+   "use": "Mines, Stasis, Line Gun"
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian",
+   "firstSeen": "08-return-2",
+   "attack": "Stuck to a wall. Kills at once up close",
+   "hit": "Tentacles, from far away",
+   "use": "Detonator, canisters, Seeker Rifle"
+  },
+  {
+   "id": "nest",
+   "name": "Nest",
+   "firstSeen": "10-solar-2",
+   "attack": "Fires homing shots",
+   "hit": "Orange spots",
+   "use": "Seeker Rifle or Detonator, from cover"
+  },
+  {
+   "id": "divider",
+   "name": "Divider",
+   "firstSeen": "12-fuel",
+   "attack": "Falls apart into small crawling pieces",
+   "hit": "The pieces, one by one",
+   "use": "Pulse Rifle from a distance"
+  },
+  {
+   "id": "ubermorph",
+   "name": "Ubermorph",
+   "firstSeen": "19-ending",
+   "attack": "Hunts you. Every limb grows back",
+   "hit": "Legs, to slow it",
+   "use": "Stasis, then leave"
+  }
+ ]
+}

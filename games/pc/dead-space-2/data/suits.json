@@ -1,0 +1,214 @@
+{
+ "id": "suits",
+ "entries": [
+  {
+   "id": "engineering",
+   "name": "Engineering Suit",
+   "firstSeen": "02-hospital-2",
+   "slots": 10,
+   "armour": 5,
+   "bonus": "None",
+   "where": "First store, chapter 1",
+   "price": 1000
+  },
+  {
+   "id": "security",
+   "name": "Security Suit",
+   "firstSeen": "05-church",
+   "slots": 15,
+   "armour": 10,
+   "bonus": "Pulse Rifle +5% damage",
+   "where": "Schematic in chapter 4",
+   "price": 20000
+  },
+  {
+   "id": "vintage",
+   "name": "Vintage Suit",
+   "firstSeen": "11-cec",
+   "slots": 20,
+   "armour": 15,
+   "bonus": "Store prices 10% lower",
+   "where": "Schematic in chapter 8",
+   "price": 40000
+  },
+  {
+   "id": "advanced",
+   "name": "Advanced Suit",
+   "firstSeen": "15-mines",
+   "slots": 25,
+   "armour": 20,
+   "bonus": "Stasis recharges in half the time",
+   "where": "Schematic in chapter 11",
+   "price": 40000
+  },
+  {
+   "id": "hacker",
+   "name": "Hacker Suit",
+   "firstSeen": "03-apartments",
+   "when": "mod:markerpatch",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Hacking needs one stage less",
+   "where": "Schematic in a sealed room, chapter 2",
+   "price": 20000
+  },
+  {
+   "id": "arctic-security",
+   "name": "Arctic Security Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "Flamethrower +10% damage",
+   "where": "Reward for finishing on Zealot"
+  },
+  {
+   "id": "riot-security",
+   "name": "Riot Security Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "Contact Beam +10% damage",
+   "where": "First store in New Game Plus"
+  },
+  {
+   "id": "soldier",
+   "name": "Soldier Suit",
+   "firstSeen": "40-rewards",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "Seeker Rifle +10% damage",
+   "where": "Reward for finishing Hard Core"
+  },
+  {
+   "id": "elite-engineering",
+   "name": "Elite Engineering Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "Med packs heal 15% more",
+   "where": "New Game Plus, chapter 1",
+   "price": 11000
+  },
+  {
+   "id": "elite-vintage",
+   "name": "Elite Vintage Suit",
+   "firstSeen": "23-ng-chapter-6",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "Store prices 15% lower",
+   "where": "New Game Plus, chapter 6",
+   "price": 50000
+  },
+  {
+   "id": "elite-security",
+   "name": "Elite Security Suit",
+   "firstSeen": "25-ng-chapters-8-9",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "Javelin Gun +15% damage",
+   "where": "New Game Plus, chapter 9",
+   "price": 30000
+  },
+  {
+   "id": "elite-advanced",
+   "name": "Elite Advanced Suit",
+   "firstSeen": "27-ng-chapters-11-12",
+   "slots": 25,
+   "armour": 25,
+   "bonus": "All weapons +10% damage, Stasis lasts 15% longer",
+   "where": "New Game Plus, chapter 11",
+   "price": 50000
+  },
+  {
+   "id": "zealot",
+   "name": "Zealot Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Force Gun +5% damage",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "shockpoint",
+   "name": "Shockpoint Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Stasis recharges 5% faster",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "bloody-vintage",
+   "name": "Bloody Vintage Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Flamethrower, Javelin Gun and Force Gun +5% damage",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "forged-engineering",
+   "name": "Forged Engineering Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Med packs heal 15% more",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "earthgov-security",
+   "name": "Earthgov Security Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Detonator, Seeker Rifle and Pulse Rifle +5% damage",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "heavy-duty-vintage",
+   "name": "Heavy Duty Vintage Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Line Gun, Detonator and Contact Beam +5% damage",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "hazard",
+   "name": "Hazard Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Med packs heal 10% more",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "agility-advanced",
+   "name": "Agility Advanced Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Stasis lasts 10% longer",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "triage",
+   "name": "Triage Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Stasis lasts 5% longer",
+   "where": "Bonus pack, free at the first store in run 2"
+  },
+  {
+   "id": "patrol",
+   "name": "Patrol Suit",
+   "firstSeen": "20-ng-chapters-1-2",
+   "when": "mod:markerpatch",
+   "slots": 15,
+   "armour": 15,
+   "bonus": "Pulse Rifle and Seeker Rifle +5% damage",
+   "where": "Bonus pack, free at the first store in run 2"
+  }
+ ]
+}
