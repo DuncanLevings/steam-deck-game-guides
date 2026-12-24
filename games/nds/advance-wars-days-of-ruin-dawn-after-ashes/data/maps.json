@@ -1,0 +1,1055 @@
+{
+ "id": "maps",
+ "entries": [
+  {
+   "id": "map-c1",
+   "name": "Mission 1: Days of Ruin",
+   "firstSeen": "c01-days-of-ruin",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 6",
+   "full": "Day 3",
+   "size": "16 × 11 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "1 Infantry",
+   "others": "The Beast (enemy): 2 Mech, 1 Flare, 1 Artillery, 1 Tank",
+   "funds": "None",
+   "opens": "Mission 2"
+  },
+  {
+   "id": "map-c2",
+   "name": "Mission 2: A Single Life",
+   "firstSeen": "c02-a-single-life",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 4",
+   "full": "Day 2",
+   "size": "16 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "3 Tank, 1 Artillery, 2 Mech",
+   "others": "The Beast (enemy): 1 Medium Tank, 1 Infantry, 1 Bike, 2 Recon, 3 Tank, 2 Anti-Air",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 3"
+  },
+  {
+   "id": "map-c3",
+   "name": "Mission 3: Freehaven",
+   "firstSeen": "c03-freehaven",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 7",
+   "full": "Day 3",
+   "size": "16 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "2 Mech, 2 Tank, 2 Artillery",
+   "others": "The Beast (enemy): 2 Infantry, 1 Bike, 3 Mech, 2 Recon, 2 Tank, 1 Artillery, 1 Flare, 1 Medium Tank",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 4"
+  },
+  {
+   "id": "map-c4",
+   "name": "Mission 4: Concealed in Dark",
+   "firstSeen": "c04-concealed-in-dark",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 13",
+   "full": "Day 6",
+   "size": "16 × 14 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Lin",
+   "yours": "2 Anti-Air, 2 Tank, 1 Infantry, 2 Mech, 1 Recon, 1 Flare, 2 Artillery",
+   "others": "The Beast (enemy): 3 Flare, 4 Infantry, 1 Bike, 3 Recon, 2 Tank, 1 Medium Tank, 4 Mech",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 5"
+  },
+  {
+   "id": "map-c5",
+   "name": "Mission 5: New Allies",
+   "firstSeen": "c05-new-allies",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 12",
+   "full": "Day 6",
+   "size": "19 × 14 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "1 Infantry, 1 Mech, 1 Bike, 1 Recon, 1 Tank, 1 Artillery",
+   "others": "The Beast (enemy): 2 Infantry, 2 Bike, 3 Tank, 2 Medium Tank",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 6"
+  },
+  {
+   "id": "map-c6",
+   "name": "Mission 6: Fear Experiment",
+   "firstSeen": "c06-fear-experiment",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 24",
+   "full": "Day 12",
+   "size": "20 × 15 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "2 Infantry, 1 Mech, 1 Bike, 2 Tank, 1 Artillery",
+   "others": "Penny (enemy): 4 Infantry, 2 Mech, 1 Recon, 3 Tank",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 7"
+  },
+  {
+   "id": "map-c7",
+   "name": "Mission 7: A Kind of Home",
+   "firstSeen": "c07-a-kind-of-home",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 22",
+   "full": "Day 11",
+   "size": "22 × 16 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "1 Infantry, 1 Mech, 1 Bike, 1 Recon, 3 Anti-Air, 1 Tank, 1 Artillery, 2 Missiles",
+   "others": "Waylon (ally): 1 B Copter. Tasha (enemy): 1 Medium Tank, 1 Infantry, 2 Mech, 1 Recon, 1 Tank, 1 Rockets, 3 Duster, 3 Bomber, 3 B Copter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 8"
+  },
+  {
+   "id": "map-c8",
+   "name": "Mission 8: A New Threat",
+   "firstSeen": "c08-a-new-threat",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 24",
+   "full": "Day 12",
+   "size": "25 × 16 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Lin",
+   "yours": "2 Infantry, 1 Mech, 2 Bike, 1 Recon, 1 Tank, 1 B Copter, 2 T Copter",
+   "others": "The Beast (enemy): 5 Infantry, 2 Mech, 3 Recon, 3 Tank, 3 Rockets, 1 Missiles, 2 B Copter, 1 Medium Tank",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 9"
+  },
+  {
+   "id": "map-c9",
+   "name": "Mission 9: Almost Home",
+   "firstSeen": "c09-almost-home",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "18 × 24 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "1 Infantry, 3 Anti-Air, 1 Rig, 1 Fighter, 1 Bomber, 2 Duster",
+   "others": "The Beast (enemy): 4 Infantry, 4 Anti-Air, 6 Tank, 4 Medium Tank, 2 War Tank, 2 Anti-Tank, 2 Rockets, 2 Missiles, 3 Duster, 2 Bomber, 6 B Copter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 10, Trial Map 28: The Ring"
+  },
+  {
+   "id": "map-c10",
+   "name": "Mission 10: Final Destination",
+   "firstSeen": "c10-final-destination",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 28",
+   "full": "Day 14",
+   "size": "22 × 28 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "3 Infantry, 1 Recon, 1 Mech, 1 Bike, 1 Anti-Air, 1 Tank, 1 Missiles, 1 Rig, 1 Fighter, 2 Duster, 1 B Copter, 1 T Copter",
+   "others": "The Beast (enemy): 1 Medium Tank, 1 War Tank, 2 Infantry, 1 Mech, 1 Recon, 3 Tank, 1 Anti-Air, 1 Artillery, 1 Missiles, 3 Fighter, 3 Duster, 2 B Copter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 11, Trial Map 27: Web River"
+  },
+  {
+   "id": "map-c11",
+   "name": "Mission 11: A Storm Brews",
+   "firstSeen": "c11-a-storm-brews",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 30",
+   "full": "Day 15",
+   "size": "24 × 17 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Isabella",
+   "yours": "1 Infantry, 1 Rig, 3 Cruiser, 1 Gunboat, 1 Lander, 1 Missiles",
+   "others": "Davis (ally): 1 Anti-Air, 1 Tank, 1 Infantry. Tasha (enemy): 3 Seaplane, 1 Carrier, 1 War Tank, 1 Tank, 2 Infantry, 1 Artillery, 2 Cruiser, 5 Gunboat, 4 B Copter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 12"
+  },
+  {
+   "id": "map-c12",
+   "name": "Mission 12: History of Hate",
+   "firstSeen": "c12-history-of-hate",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "27 × 20 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Will",
+   "yours": "1 Infantry, 1 Rig, 2 Battleship, 2 Submarine, 3 Cruiser, 1 Carrier, 1 Lander, 3 Gunboat, 2 Bomber, 2 Duster, 2 B Copter, 1 Flare",
+   "others": "Waylon (ally): 3 B Copter, 1 Duster, 3 Gunboat. Tasha (enemy): 5 Gunboat, 6 Battleship, 1 Carrier, 3 Submarine, 6 Cruiser, 4 B Copter, 4 Bomber, 4 Seaplane, 5 Mech",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 13, Trial Map 24: Final Battle"
+  },
+  {
+   "id": "map-c13",
+   "name": "Mission 13: Greyfield Strikes",
+   "firstSeen": "c13-greyfield-strikes",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "25 × 19 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Brenner",
+   "yours": "2 Infantry, 1 Rig, 1 Battleship, 1 Carrier, 1 Submarine, 1 Cruiser, 1 Lander, 2 Gunboat",
+   "others": "Greyfield (ally): 1 Rig, 1 Cruiser, 1 Gunboat. Gage (enemy): 4 Gunboat, 2 Battleship, 3 Cruiser, 1 Lander, 1 Infantry, 5 Mech, 1 Anti-Air, 1 Tank, 1 Medium Tank, 4 Anti-Tank, 2 Missiles, 1 Carrier",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 14, Trial Map 23: Rivers Four"
+  },
+  {
+   "id": "map-c14",
+   "name": "Mission 14: A Valiant Past",
+   "firstSeen": "c14-a-valiant-past",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 21",
+   "full": "Day 10",
+   "size": "21 × 28 tiles",
+   "weather": "Rain",
+   "fog": "Yes",
+   "co": "Isabella",
+   "yours": "2 Tank, 4 Mech, 1 Artillery, 1 Anti-Tank, 2 Infantry, 2 Anti-Air, 1 Flare, 1 Medium Tank, 1 Submarine, 1 Cruiser, 2 Gunboat, 6 Lander",
+   "others": "Davis (ally): 2 Flare, 2 Anti-Air, 3 Tank, 3 Medium Tank, 4 Anti-Tank, 2 Rig, 1 Cruiser, 4 Battleship, 4 Bomber, 2 Fighter. Gage (enemy): 1 Anti-Tank, 2 Cruiser, 1 Submarine, 4 Battleship, 5 Medium Tank, 5 Anti-Air, 4 Tank, 6 Rockets, 2 Bomber, 1 Missiles, 4 War Tank, 2 Infantry, 2 Flare",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 15, Trial Map 22: Risky Duo"
+  },
+  {
+   "id": "map-c15",
+   "name": "Mission 15: A Hero's Farewell",
+   "firstSeen": "c15-a-heros-farewell",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "20 × 27 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "2 Infantry, 1 Mech, 1 Bike, 2 Tank, 1 Medium Tank, 1 Artillery, 1 Missiles, 1 Rig, 1 Duster, 2 Submarine, 2 Cruiser",
+   "others": "Forsythe (enemy): 3 Mech, 2 Tank, 2 Medium Tank, 1 War Tank, 2 Artillery, 3 Rockets, 2 B Copter, 1 Duster, 2 Bomber, 1 Battleship, 1 Carrier, 1 Cruiser",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 16, Trial Map 21: Bounty River"
+  },
+  {
+   "id": "map-c16",
+   "name": "Mission 16: Icy Retreat",
+   "firstSeen": "c16-icy-retreat",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 18",
+   "full": "Day 9",
+   "size": "28 × 14 tiles",
+   "weather": "Snow",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "1 Medium Tank, 1 Mech, 2 Anti-Air, 2 Tank, 2 Anti-Tank, 1 Rig, 2 B Copter",
+   "others": "Gage (ally, you move it): 1 Artillery, 1 Bike. Waylon (enemy): 5 B Copter, 3 Mech, 1 Recon, 6 Tank, 4 Anti-Air, 1 Infantry, 1 Bike, 7 War Tank, 3 Artillery, 1 Rockets, 1 Missiles",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 17"
+  },
+  {
+   "id": "map-c17",
+   "name": "Mission 17: Hope Rising",
+   "firstSeen": "c17-hope-rising",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "22 × 22 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "No CO",
+   "yours": "2 Infantry, 3 Mech, 1 Anti-Air, 3 Tank, 1 War Tank, 1 Artillery, 1 B Copter, 1 T Copter",
+   "others": "Greyfield (enemy): 3 War Tank, 4 Infantry, 2 Mech, 3 Anti-Air, 5 Tank, 4 Medium Tank",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 18"
+  },
+  {
+   "id": "map-c18",
+   "name": "Mission 18: Two-Headed Wolf",
+   "firstSeen": "c18-two-headed-wolf",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "24 × 18 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "2 Mech, 2 Anti-Air, 1 Tank, 1 Medium Tank, 1 Bike, 1 Anti-Tank",
+   "others": "Davis (enemy): 3 Infantry, 4 Tank, 3 B Copter, 2 Bike, 3 Mech, 1 Medium Tank, 1 Missiles",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 19"
+  },
+  {
+   "id": "map-c19",
+   "name": "Mission 19: Biological Terrors",
+   "firstSeen": "c19-biological-terrors",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "28 × 14 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Tasha",
+   "yours": "3 Infantry, 2 Mech, 1 Anti-Air, 3 Medium Tank, 1 Rockets, 1 Rig, 2 Duster, 1 Missiles",
+   "others": "Tabitha (enemy): 3 Infantry, 2 Mech, 3 Tank, 1 Rockets, 4 Anti-Air, 6 Missiles, 2 Fighter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 20"
+  },
+  {
+   "id": "map-c20",
+   "name": "Mission 20: Renewed Bonds",
+   "firstSeen": "c20-renewed-bonds",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "26 × 20 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Tasha",
+   "yours": "3 Infantry, 1 B Copter, 3 Duster, 1 Missiles",
+   "others": "Waylon (enemy): 2 Fighter, 7 Bomber, 3 Anti-Air, 2 T Copter, 2 Infantry",
+   "funds": "2,000 a day per property",
+   "opens": "Mission 21, Trial Map 19: Meaning of Life"
+  },
+  {
+   "id": "map-c21",
+   "name": "Mission 21: Panic in the Ranks",
+   "firstSeen": "c21-panic-in-the-ranks-1",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "24 × 32 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "1 War Tank, 2 Infantry, 2 Mech, 1 Anti-Air, 2 Tank, 3 Medium Tank, 2 Duster, 1 Rig",
+   "others": "Gage (ally, you move it): 1 Missiles, 1 Infantry, 2 Mech, 2 Anti-Air, 3 Artillery, 1 Fighter, 1 Bomber, 2 Anti-Tank, 1 Rig. Greyfield (enemy): 1 War Tank, 4 Medium Tank, 1 Infantry, 6 Mech, 2 Bike, 2 Anti-Air, 3 Tank, 1 Fighter, 3 Bomber, 1 Duster, 5 B Copter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 22"
+  },
+  {
+   "id": "map-c22",
+   "name": "Mission 22: Salvation",
+   "firstSeen": "c22-salvation-1",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "19 × 22 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Gage",
+   "yours": "2 Infantry, 2 Mech, 2 Bike, 2 Recon, 1 Tank",
+   "others": "Fanatic (enemy): 1 Medium Tank, 1 War Tank, 12 Infantry, 10 Mech, 8 Recon, 4 Tank. Davis (enemy): 1 Infantry",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 23, Trial Map 17: Last Mission, Trial Map 20: Ring Islands"
+  },
+  {
+   "id": "map-c23",
+   "name": "Mission 23: Waylon Flies Again",
+   "firstSeen": "c23-waylon-flies-again",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "26 × 19 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "2 Infantry, 2 Mech, 3 Anti-Air",
+   "others": "Tasha (ally, you move it): 4 Duster, 2 Anti-Air, 2 Tank, 2 Missiles. Waylon (enemy): 3 Fighter, 4 Bomber, 3 Duster, 2 B Copter",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 24, Trial Map 18: Watery Downs"
+  },
+  {
+   "id": "map-c24",
+   "name": "Mission 24: Lin's Gambit",
+   "firstSeen": "c24-lins-gambit",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "24 × 26 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Lin",
+   "yours": "2 Infantry, 2 Bike, 2 Tank, 2 Medium Tank, 2 Artillery, 1 Recon, 4 Submarine, 1 Cruiser, 2 Battleship, 1 Carrier, 3 B Copter, 1 Missiles",
+   "others": "Greyfield (enemy): 4 Bike, 7 Medium Tank, 3 War Tank, 2 Anti-Tank, 4 Rockets, 6 Battleship, 2 Carrier, 4 Cruiser, 2 Gunboat",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 25, Trial Map 16: Peril Maze"
+  },
+  {
+   "id": "map-c25",
+   "name": "Mission 25: The Great Owl",
+   "firstSeen": "c25-the-great-owl",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "24 × 18 tiles",
+   "weather": "Sandstorm",
+   "fog": "No",
+   "co": "Will",
+   "yours": "2 Infantry, 2 Mech, 1 Bike, 2 Anti-Air, 1 War Tank, 2 Tank, 1 B Copter, 3 Fighter",
+   "others": "Penny (enemy): 1 Duster, 3 War Tank, 3 Anti-Tank, 4 Missiles, 3 Rockets, 7 Fighter, 3 Bomber, 3 Tank, 3 Bike, 3 Medium Tank, 3 Mech, 3 Infantry",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 26, Trial Map 14: Eerie Lake"
+  },
+  {
+   "id": "map-c26",
+   "name": "Mission 26: Sacrificial Lamb",
+   "firstSeen": "c26-sacrificial-lamb-1",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "29 × 24 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "1 Mech, 1 Artillery, 1 Medium Tank, 1 Anti-Tank, 4 Infantry, 1 Tank, 2 War Tank, 3 Lander, 2 Cruiser, 2 Submarine, 2 Battleship",
+   "others": "Tabitha (enemy): 5 Rockets, 3 Missiles, 4 Mech, 2 Gunboat, 2 Lander, 4 Cruiser, 2 Submarine, 3 Battleship, 2 Medium Tank, 2 Artillery, 2 Anti-Tank, 1 Anti-Air",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 27"
+  },
+  {
+   "id": "map-c27",
+   "name": "Mission 27: Crash Landing",
+   "firstSeen": "c27-crash-landing",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "20 × 15 tiles",
+   "weather": "Rain",
+   "fog": "No",
+   "co": "Lin",
+   "yours": "2 War Tank, 1 Rockets, 3 Medium Tank, 3 Anti-Air, 2 Tank, 1 Artillery, 3 Mech, 2 Anti-Tank, 1 Rig, 2 Recon, 2 Flare",
+   "others": "Penny (enemy): 2 Anti-Tank, 3 Infantry, 2 Flare, 4 Anti-Air, 5 Tank, 3 Mech, 3 Medium Tank, 1 Artillery, 2 Recon, 1 War Tank, 3 Rockets. No CO (ally, you move it): 1 Infantry",
+   "funds": "1,000 a day per property, 20,000 at the start",
+   "opens": "Mission 28"
+  },
+  {
+   "id": "map-c28",
+   "name": "Mission 28: Lab Rats",
+   "firstSeen": "c28-lab-rats",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "32 × 13 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Tasha",
+   "yours": "1 Mech, 2 Duster, 1 Tank, 2 Medium Tank, 1 Anti-Air",
+   "others": "Tabitha (enemy): 3 Bomber, 1 Rockets, 5 War Tank, 2 Rig, 2 Fighter, 4 Missiles, 2 Bike, 3 Anti-Air, 3 Tank, 2 Medium Tank",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 29, Trial Map 12: Slime Cove"
+  },
+  {
+   "id": "map-c29",
+   "name": "Mission 29: Meaning of Life",
+   "firstSeen": "c29-meaning-of-life-1",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "29 × 31 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Penny",
+   "yours": "2 Infantry, 2 Mech, 4 T Copter, 4 Fighter, 5 Bomber, 4 Duster",
+   "others": "Isabella (ally, you move it): 1 Anti-Tank, 1 Mech, 1 Missiles, 2 Infantry, 1 Anti-Air, 3 Lander, 4 Battleship, 4 Submarine, 5 Cruiser. Tabitha (enemy): 4 Battleship, 2 Infantry, 3 Submarine, 5 Cruiser, 2 Gunboat, 1 Medium Tank, 1 War Tank, 2 Anti-Tank, 1 Missiles. Tabitha (enemy): 4 Seaplane, 5 Infantry, 1 Carrier, 3 T Copter, 3 Fighter, 2 Bomber, 3 Rockets, 2 Anti-Tank, 1 Medium Tank, 1 War Tank, 1 Missiles",
+   "funds": "1,000 a day per property",
+   "opens": "Mission 30, Trial Map 13: Star Islands"
+  },
+  {
+   "id": "map-c30",
+   "name": "Mission 30: Sunrise",
+   "firstSeen": "c30-sunrise-1",
+   "tags": [
+    "mission"
+   ],
+   "limit": "Day 16",
+   "full": "Day 8",
+   "size": "25 × 36 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Will",
+   "yours": "1 Medium Tank, 3 Tank, 1 War Tank, 3 Infantry, 1 Anti-Air",
+   "others": "Gage (ally, you move it): 1 Tank, 1 Rockets, 1 Anti-Tank, 3 Infantry, 1 Artillery, 2 Anti-Air. Cyrus (ally, you move it): 1 Anti-Tank, 1 Rockets, 3 B Copter, 3 Infantry, 1 Anti-Air. Caulder (enemy): 5 War Tank, 8 Infantry, 10 Tank, 7 Medium Tank, 9 B Copter",
+   "funds": "1,100 a day per property, 5,000 at the start",
+   "opens": "Trial Map 1: Metro Island, Trial Map 10: Lost Basin, Trial Map 15: Fortress Isle"
+  },
+  {
+   "id": "map-t1",
+   "name": "Trial Map 1: Metro Island",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "16 × 15 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Isabella",
+   "yours": "None. You build everything",
+   "others": "Will (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t2",
+   "name": "Trial Map 2: Forest Aflame",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "25 × 15 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Lin",
+   "yours": "None. You build everything",
+   "others": "Penny (enemy): 6 Rockets",
+   "funds": "500 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t3",
+   "name": "Trial Map 3: Mountain Pass",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "16 × 18 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Will",
+   "yours": "2 Infantry, 1 Mech, 1 Bike, 2 Anti-Air, 2 Tank, 1 Medium Tank, 1 Anti-Tank, 1 Rockets, 2 Missiles, 1 B Copter",
+   "others": "Tasha (enemy): 2 Infantry, 1 Rig, 5 Medium Tank, 2 War Tank, 5 Seaplane, 2 Bomber",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 30: Axle Roads"
+  },
+  {
+   "id": "map-t4",
+   "name": "Trial Map 4: Land's End",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "24 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Lin",
+   "yours": "None. You build everything",
+   "others": "Tasha (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 29: Strong Land"
+  },
+  {
+   "id": "map-t5",
+   "name": "Trial Map 5: Shade Coast",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "32 × 27 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Lin",
+   "yours": "None. You build everything",
+   "others": "Waylon (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 29: Strong Land"
+  },
+  {
+   "id": "map-t6",
+   "name": "Trial Map 6: Megalopolis",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "26 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Tasha",
+   "yours": "None. You build everything",
+   "others": "Waylon (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t7",
+   "name": "Trial Map 7: Fire & Water",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "18 × 17 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Brenner",
+   "yours": "None. You build everything",
+   "others": "Gage (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t8",
+   "name": "Trial Map 8: Metro Map",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "16 × 15 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "The Beast",
+   "yours": "None. You build everything",
+   "others": "Will (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 26: Destiny Ocean"
+  },
+  {
+   "id": "map-t9",
+   "name": "Trial Map 9: Clear Island",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "24 × 18 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "The Beast",
+   "yours": "None. You build everything",
+   "others": "Lin (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 25: Comb Map"
+  },
+  {
+   "id": "map-t10",
+   "name": "Trial Map 10: Lost Basin",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "22 × 15 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "The Beast",
+   "yours": "None. You build everything",
+   "others": "Brenner (enemy): no units. Davis (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t11",
+   "name": "Trial Map 11: Duo Falls",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "33 × 13 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Tasha",
+   "yours": "None. You build everything",
+   "others": "Forsythe (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t12",
+   "name": "Trial Map 12: Slime Cove",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "31 × 16 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Gage",
+   "yours": "None. You build everything",
+   "others": "Greyfield (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t13",
+   "name": "Trial Map 13: Star Islands",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "18 × 12 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Gage",
+   "yours": "None. You build everything",
+   "others": "Isabella (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t14",
+   "name": "Trial Map 14: Eerie Lake",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "No day limit: Speed is always 0",
+   "full": "Not possible",
+   "size": "25 × 18 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Forsythe",
+   "yours": "None. You build everything",
+   "others": "Brenner (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t15",
+   "name": "Trial Map 15: Fortress Isle",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "27 × 17 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Forsythe",
+   "yours": "None. You build everything",
+   "others": "The Beast (enemy): no units. Fanatic (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t16",
+   "name": "Trial Map 16: Peril Maze",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "25 × 23 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Waylon",
+   "yours": "None. You build everything",
+   "others": "Lin (enemy): no units. The Beast (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t17",
+   "name": "Trial Map 17: Last Mission",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "26 × 20 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Waylon",
+   "yours": "None. You build everything",
+   "others": "Brenner (enemy): no units. Gage (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t18",
+   "name": "Trial Map 18: Watery Downs",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "24 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Davis",
+   "yours": "None. You build everything",
+   "others": "Will (enemy): no units. Isabella (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t19",
+   "name": "Trial Map 19: Meaning of Life",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "27 × 22 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Greyfield",
+   "yours": "None. You build everything",
+   "others": "Tasha (enemy): no units. Gage (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t20",
+   "name": "Trial Map 20: Ring Islands",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "33 × 35 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Greyfield",
+   "yours": "None. You build everything",
+   "others": "Will (ally): no units. Cyrus (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t21",
+   "name": "Trial Map 21: Bounty River",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "28 × 22 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Penny",
+   "yours": "None. You build everything",
+   "others": "Gage (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 13: Star Islands"
+  },
+  {
+   "id": "map-t22",
+   "name": "Trial Map 22: Risky Duo",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "17 × 23 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Penny",
+   "yours": "None. You build everything",
+   "others": "Waylon (enemy): no units. Tabitha (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 12: Slime Cove"
+  },
+  {
+   "id": "map-t23",
+   "name": "Trial Map 23: Rivers Four",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "25 × 16 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Tabitha",
+   "yours": "None. You build everything",
+   "others": "Isabella (enemy): no units. Davis (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 11: Duo Falls"
+  },
+  {
+   "id": "map-t24",
+   "name": "Trial Map 24: Final Battle",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "16 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Tabitha",
+   "yours": "None. You build everything",
+   "others": "Will (enemy): no units. Forsythe (enemy): no units. Penny (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t25",
+   "name": "Trial Map 25: Comb Map",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "30 × 20 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Brenner",
+   "yours": "2 Artillery",
+   "others": "Forsythe (enemy): 5 Mech, 3 Medium Tank, 1 Battleship. Greyfield (enemy): 2 Medium Tank, 2 Seaplane, 6 Bike. Caulder (enemy): 1 Lander, 3 Battleship, 2 Submarine, 2 Cruiser",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 9: Clear Island"
+  },
+  {
+   "id": "map-t26",
+   "name": "Trial Map 26: Destiny Ocean",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "19 × 19 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Cyrus",
+   "yours": "None. You build everything",
+   "others": "Caulder (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 8: Metro Map"
+  },
+  {
+   "id": "map-t27",
+   "name": "Trial Map 27: Web River",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "21 × 27 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Cyrus",
+   "yours": "None. You build everything",
+   "others": "Penny (enemy): no units. Tabitha (enemy): no units. Caulder (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Trial Map 7: Fire & Water, Trial Map 6: Megalopolis"
+  },
+  {
+   "id": "map-t28",
+   "name": "Trial Map 28: The Ring",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "19 × 18 tiles",
+   "weather": "Clear",
+   "fog": "Yes",
+   "co": "Davis",
+   "yours": "None. You build everything",
+   "others": "Greyfield (enemy): no units. Fanatic (enemy): no units. The Beast (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t29",
+   "name": "Trial Map 29: Strong Land",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "18 × 12 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Fanatic",
+   "yours": "None. You build everything",
+   "others": "Davis (enemy): no units. Will (enemy): no units. Gage (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  },
+  {
+   "id": "map-t30",
+   "name": "Trial Map 30: Axle Roads",
+   "tags": [
+    "trial map"
+   ],
+   "limit": "Day 20",
+   "full": "Day 10",
+   "size": "25 × 25 tiles",
+   "weather": "Clear",
+   "fog": "No",
+   "co": "Fanatic",
+   "yours": "None. You build everything",
+   "others": "Tasha (enemy): no units. Greyfield (enemy): no units. Will (enemy): no units",
+   "funds": "1,000 a day per property",
+   "opens": "Nothing"
+  }
+ ]
+}

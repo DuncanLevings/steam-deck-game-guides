@@ -1,0 +1,447 @@
+{
+ "id": "units",
+ "entries": [
+  {
+   "id": "unit-1",
+   "name": "Infantry",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Cheapest unit. Captures properties and blocks tiles.",
+   "cost": 1500,
+   "move": "3 · On foot",
+   "vision": 2,
+   "range": "1",
+   "fuel": 99,
+   "main": "None",
+   "second": "Infantry 55, Mech 45, Bike 45, T Copter 30, Anti-Tank 30, Rockets 20, Missiles 14, Recon 12, Rig 12, Artillery 10, Flare 9, B Copter 8, Gunboat 6, Tank 4, Anti-Air 3, Medium Tank 2, War Tank 1, Battleship 1, Carrier 1, Submarine 1, Cruiser 1, Lander 1",
+   "threats": "[Bomber](db:units/unit-15) 115, [Cruiser](db:units/unit-23) 110, [Anti-Air](db:units/unit-6) 105, [War Tank](db:units/unit-9) 105, [Rockets](db:units/unit-11) 95, [Recon](db:units/unit-4) 90"
+  },
+  {
+   "id": "unit-2",
+   "name": "Mech",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Slow foot soldier that hurts vehicles and other foot soldiers. Best on mountains and woods.",
+   "cost": 2500,
+   "move": "2 · On foot (mountains cost 1)",
+   "vision": 2,
+   "range": "1",
+   "fuel": 85,
+   "main": "Recon 85, Rockets 85, Flare 80, Missiles 75, Rig 75, Artillery 70, Anti-Air 55, Tank 55, Anti-Tank 55, Infantry 50, Gunboat 45, Mech 40, Bike 40, Medium Tank 25, War Tank 15, Lander 14, Submarine 8, Cruiser 8, Battleship 5, Carrier 5",
+   "second": "Infantry 65, Mech 55, Bike 55, Rockets 35, T Copter 35, Anti-Tank 35, Missiles 25, Rig 20, Recon 18, Flare 15, Artillery 15, B Copter 12, Tank 7, Gunboat 7, Anti-Air 5, Medium Tank 3, Lander 2, War Tank 1, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[Bomber](db:units/unit-15) 110, [Cruiser](db:units/unit-23) 105, [Anti-Air](db:units/unit-6) 100, [War Tank](db:units/unit-9) 95, [Rockets](db:units/unit-11) 90, [Artillery](db:units/unit-10) 85"
+  },
+  {
+   "id": "unit-3",
+   "name": "Bike",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Captures like Infantry, but crosses open ground quickly.",
+   "cost": 2500,
+   "move": "5 · Light wheels",
+   "vision": 2,
+   "range": "1",
+   "fuel": 85,
+   "main": "None",
+   "second": "Infantry 65, Mech 55, Bike 55, Rockets 35, T Copter 35, Anti-Tank 35, Missiles 25, Rig 20, Recon 18, Flare 15, Artillery 15, B Copter 12, Tank 7, Gunboat 7, Anti-Air 5, Medium Tank 3, Lander 2, War Tank 1, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[Bomber](db:units/unit-15) 110, [Cruiser](db:units/unit-23) 105, [Anti-Air](db:units/unit-6) 100, [War Tank](db:units/unit-9) 95, [Rockets](db:units/unit-11) 90, [Artillery](db:units/unit-10) 85"
+  },
+  {
+   "id": "unit-4",
+   "name": "Recon",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Fast hunter of foot soldiers and the best scout in fog. Needs roads.",
+   "cost": 4000,
+   "move": "8 · Wheels",
+   "vision": 5,
+   "range": "1",
+   "fuel": 80,
+   "main": "None",
+   "second": "Infantry 90, Mech 80, Bike 80, Rockets 55, Artillery 45, Missiles 45, Rig 45, Recon 40, T Copter 35, Flare 30, Anti-Tank 25, B Copter 14, Anti-Air 12, Tank 12, Medium Tank 8, Gunboat 8, Lander 2, War Tank 1, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[War Tank](db:units/unit-9) 120, [Bomber](db:units/unit-15) 105, [Medium Tank](db:units/unit-8) 95, [Rockets](db:units/unit-11) 90, [Mech](db:units/unit-2) 85, [Tank](db:units/unit-7) 85"
+  },
+  {
+   "id": "unit-5",
+   "name": "Flare",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Lights up distant fog if it has not moved. Also good against foot soldiers.",
+   "cost": 5000,
+   "move": "5 · Tracks",
+   "vision": 2,
+   "range": "1",
+   "fuel": 75,
+   "main": "None",
+   "second": "Infantry 90, Mech 75, Bike 75, Rockets 65, Recon 60, Artillery 55, Missiles 50, Rig 50, Flare 45, Anti-Air 40, T Copter 35, Anti-Tank 25, B Copter 18, Tank 14, Medium Tank 10, Gunboat 8, War Tank 2, Lander 2, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[War Tank](db:units/unit-9) 110, [Bomber](db:units/unit-15) 105, [Medium Tank](db:units/unit-8) 90, [Rockets](db:units/unit-11) 85, [Anti-Tank](db:units/unit-26) 85, [Mech](db:units/unit-2) 80"
+  },
+  {
+   "id": "unit-6",
+   "name": "Anti-Air",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Stops aircraft and foot soldiers. Keep it away from Tanks.",
+   "cost": 7000,
+   "move": "6 · Tracks",
+   "vision": 3,
+   "range": "1",
+   "fuel": 70,
+   "main": "T Copter 120, Infantry 105, B Copter 105, Mech 100, Bike 100, Recon 65, Duster 65, Seaplane 65, Fighter 60, Bomber 60, Flare 55, Rockets 55, Artillery 50, Missiles 50, Rig 50, Anti-Air 45, Anti-Tank 25, Tank 19, Gunboat 16, Medium Tank 13, Lander 8, War Tank 7, Submarine 5, Cruiser 4, Battleship 3, Carrier 3",
+   "second": "None",
+   "threats": "[War Tank](db:units/unit-9) 105, [Bomber](db:units/unit-15) 85, [Medium Tank](db:units/unit-8) 80, [Anti-Tank](db:units/unit-26) 80, [Tank](db:units/unit-7) 70, [Rockets](db:units/unit-11) 70"
+  },
+  {
+   "id": "unit-7",
+   "name": "Tank",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "The all-round fighter, and the best value on most maps.",
+   "cost": 7000,
+   "move": "6 · Tracks",
+   "vision": 3,
+   "range": "1",
+   "fuel": 70,
+   "main": "Recon 85, Rockets 85, Flare 75, Missiles 75, Rig 75, Anti-Air 70, Artillery 70, Tank 55, Gunboat 55, Infantry 45, Mech 35, Bike 35, Medium Tank 35, Anti-Tank 25, Lander 18, War Tank 15, Submarine 9, Cruiser 9, Battleship 6, Carrier 6",
+   "second": "Infantry 75, Mech 70, Bike 70, Rockets 45, Recon 40, Missiles 40, T Copter 40, Flare 35, Artillery 35, Rig 35, B Copter 18, Anti-Air 10, Tank 10, Gunboat 8, Medium Tank 6, Anti-Tank 3, Lander 2, War Tank 1, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[Bomber](db:units/unit-15) 105, [War Tank](db:units/unit-9) 100, [Anti-Tank](db:units/unit-26) 80, [Seaplane](db:units/unit-17) 75, [Medium Tank](db:units/unit-8) 70, [Rockets](db:units/unit-11) 70"
+  },
+  {
+   "id": "unit-8",
+   "name": "Medium Tank",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Beats Tanks one against one. Slower and dearer.",
+   "cost": 12000,
+   "move": "5 · Tracks",
+   "vision": 2,
+   "range": "1",
+   "fuel": 60,
+   "main": "Recon 95, Flare 90, Rockets 90, Artillery 85, Missiles 85, Anti-Air 80, Rig 80, Tank 70, Medium Tank 55, Gunboat 55, Infantry 50, Mech 40, Bike 40, War Tank 30, Anti-Tank 30, Lander 22, Submarine 12, Cruiser 12, Battleship 7, Carrier 7",
+   "second": "Infantry 90, Mech 80, Bike 80, Rockets 50, Recon 45, Missiles 45, Flare 40, Artillery 40, Rig 40, T Copter 40, B Copter 24, Anti-Air 11, Tank 11, Gunboat 10, Medium Tank 7, Anti-Tank 4, Lander 3, War Tank 2, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[Bomber](db:units/unit-15) 95, [War Tank](db:units/unit-9) 75, [Anti-Tank](db:units/unit-26) 70, [Seaplane](db:units/unit-17) 65, [Medium Tank](db:units/unit-8) 55, [Rockets](db:units/unit-11) 55"
+  },
+  {
+   "id": "unit-9",
+   "name": "War Tank",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Strongest direct ground unit. Shrugs off Artillery.",
+   "cost": 16000,
+   "move": "5 · Tracks",
+   "vision": 2,
+   "range": "1",
+   "fuel": 50,
+   "main": "Recon 120, Rockets 120, Missiles 115, Rig 115, Flare 110, Artillery 110, Anti-Air 105, Tank 100, Medium Tank 75, Infantry 65, Gunboat 65, Mech 60, Bike 60, War Tank 55, Anti-Tank 40, Lander 28, Submarine 15, Cruiser 15, Battleship 8, Carrier 8",
+   "second": "Infantry 105, Mech 95, Bike 95, Rockets 55, Recon 50, Missiles 50, Flare 45, Artillery 45, Rig 45, T Copter 45, B Copter 35, Anti-Air 12, Tank 12, Gunboat 12, Medium Tank 8, Anti-Tank 5, Lander 4, War Tank 3, Submarine 2, Battleship 1, Carrier 1, Cruiser 1",
+   "threats": "[Bomber](db:units/unit-15) 60, [Anti-Tank](db:units/unit-26) 60, [War Tank](db:units/unit-9) 55"
+  },
+  {
+   "id": "unit-10",
+   "name": "Artillery",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Fires over a wall of friendly units. Cannot move and fire on the same day.",
+   "cost": 6000,
+   "move": "5 · Tracks",
+   "vision": 3,
+   "range": "2–3",
+   "fuel": 70,
+   "main": "Gunboat 100, Infantry 90, Mech 85, Bike 85, Recon 80, Rockets 80, Artillery 75, Missiles 75, Flare 70, Rig 70, Anti-Air 65, Tank 65, Lander 65, Anti-Tank 55, Medium Tank 45, Submarine 45, Cruiser 45, Battleship 25, Carrier 25, War Tank 20",
+   "second": "None",
+   "threats": "[War Tank](db:units/unit-9) 110, [Bomber](db:units/unit-15) 105, [Medium Tank](db:units/unit-8) 85, [Rockets](db:units/unit-11) 80, [Artillery](db:units/unit-10) 75, [Seaplane](db:units/unit-17) 75"
+  },
+  {
+   "id": "unit-11",
+   "name": "Rockets",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Longer reach than Artillery. Very fragile up close.",
+   "cost": 15000,
+   "move": "5 · Wheels",
+   "vision": 3,
+   "range": "3–5",
+   "fuel": 50,
+   "main": "Gunboat 105, Infantry 95, Mech 90, Bike 90, Recon 90, Flare 85, Rockets 85, Artillery 80, Missiles 80, Rig 80, Lander 75, Anti-Air 70, Tank 70, Anti-Tank 65, Medium Tank 55, Submarine 55, Cruiser 55, Battleship 35, Carrier 35, War Tank 30",
+   "second": "None",
+   "threats": "[War Tank](db:units/unit-9) 120, [Bomber](db:units/unit-15) 105, [Medium Tank](db:units/unit-8) 90, [Mech](db:units/unit-2) 85, [Tank](db:units/unit-7) 85, [Rockets](db:units/unit-11) 85"
+  },
+  {
+   "id": "unit-12",
+   "name": "Missiles",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Only hits aircraft, from far away.",
+   "cost": 12000,
+   "move": "5 · Light wheels",
+   "vision": 5,
+   "range": "3–6",
+   "fuel": 50,
+   "main": "B Copter 125, T Copter 125, Duster 115, Seaplane 115, Fighter 110, Bomber 110",
+   "second": "None",
+   "threats": "[War Tank](db:units/unit-9) 115, [Bomber](db:units/unit-15) 95, [Medium Tank](db:units/unit-8) 85, [Rockets](db:units/unit-11) 80, [Mech](db:units/unit-2) 75, [Tank](db:units/unit-7) 75"
+  },
+  {
+   "id": "unit-13",
+   "name": "Rig",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Refuels and rearms neighbours, carries one foot unit, builds temporary bases.",
+   "cost": 4000,
+   "move": "6 · Tracks",
+   "vision": 1,
+   "range": "Unarmed",
+   "fuel": 99,
+   "main": "None",
+   "second": "None",
+   "threats": "[War Tank](db:units/unit-9) 115, [Bomber](db:units/unit-15) 105, [Medium Tank](db:units/unit-8) 80, [Rockets](db:units/unit-11) 80, [Mech](db:units/unit-2) 75, [Tank](db:units/unit-7) 75"
+  },
+  {
+   "id": "unit-14",
+   "name": "Fighter",
+   "tags": [
+    "air"
+   ],
+   "kind": "Air",
+   "role": "Rules the air. Cannot attack the ground.",
+   "cost": 17000,
+   "move": "9 · Air",
+   "vision": 5,
+   "range": "1",
+   "fuel": 99,
+   "main": "B Copter 120, T Copter 120, Duster 75, Bomber 65, Seaplane 65, Fighter 55",
+   "second": "None",
+   "threats": "[Missiles](db:units/unit-12) 110, [Cruiser](db:units/unit-23) 105, [Carrier](db:units/unit-21) 70, [Anti-Air](db:units/unit-6) 60, [Fighter](db:units/unit-14) 55, [Seaplane](db:units/unit-17) 45"
+  },
+  {
+   "id": "unit-15",
+   "name": "Bomber",
+   "tags": [
+    "air"
+   ],
+   "kind": "Air",
+   "role": "Destroys most ground units and ships in one hit.",
+   "cost": 20000,
+   "move": "7 · Air",
+   "vision": 3,
+   "range": "1",
+   "fuel": 99,
+   "main": "Gunboat 120, Infantry 115, Mech 110, Bike 110, Recon 105, Flare 105, Tank 105, Artillery 105, Rockets 105, Rig 105, Medium Tank 95, Missiles 95, Submarine 95, Lander 95, Anti-Air 85, Anti-Tank 80, Battleship 65, War Tank 60, Cruiser 50, Carrier 40",
+   "second": "None",
+   "threats": "[Missiles](db:units/unit-12) 110, [Cruiser](db:units/unit-23) 105, [Carrier](db:units/unit-21) 70, [Fighter](db:units/unit-14) 65, [Anti-Air](db:units/unit-6) 60, [Seaplane](db:units/unit-17) 55"
+  },
+  {
+   "id": "unit-16",
+   "name": "Duster",
+   "tags": [
+    "air"
+   ],
+   "kind": "Air",
+   "role": "Cheap aircraft with a machine gun for copters and foot soldiers.",
+   "cost": 13000,
+   "move": "8 · Air",
+   "vision": 4,
+   "range": "1",
+   "fuel": 99,
+   "main": "T Copter 90, B Copter 75, Infantry 55, Duster 55, Mech 45, Bike 45, Bomber 45, Seaplane 45, Fighter 40, Rockets 20, Recon 18, Flare 15, Artillery 15, Rig 15, Missiles 10, Tank 8, Gunboat 6, Anti-Air 5, Medium Tank 5, Anti-Tank 5, Lander 4, Submarine 2, War Tank 1, Battleship 1, Carrier 1, Cruiser 1",
+   "second": "None",
+   "threats": "[Missiles](db:units/unit-12) 115, [Cruiser](db:units/unit-23) 110, [Carrier](db:units/unit-21) 80, [Fighter](db:units/unit-14) 75, [Anti-Air](db:units/unit-6) 65, [Seaplane](db:units/unit-17) 65"
+  },
+  {
+   "id": "unit-17",
+   "name": "Seaplane",
+   "tags": [
+    "air"
+   ],
+   "kind": "Air",
+   "role": "Built by Carriers. Hits everything, but has little fuel and ammo.",
+   "cost": 15000,
+   "move": "7 · Air",
+   "vision": 4,
+   "range": "1",
+   "fuel": 50,
+   "main": "Gunboat 105, T Copter 95, Infantry 90, Mech 85, Bike 85, B Copter 85, Lander 85, Recon 80, Flare 80, Rockets 80, Tank 75, Artillery 75, Rig 75, Missiles 70, Medium Tank 65, Duster 65, Bomber 55, Seaplane 55, Submarine 55, Anti-Tank 55, Anti-Air 45, Fighter 45, War Tank 40, Cruiser 40, Battleship 35, Carrier 30",
+   "second": "None",
+   "threats": "[Missiles](db:units/unit-12) 115, [Cruiser](db:units/unit-23) 110, [Carrier](db:units/unit-21) 80, [Anti-Air](db:units/unit-6) 65, [Fighter](db:units/unit-14) 65, [Seaplane](db:units/unit-17) 55"
+  },
+  {
+   "id": "unit-18",
+   "name": "B Copter",
+   "tags": [
+    "air"
+   ],
+   "kind": "Air",
+   "role": "Good against tanks when no Anti-Air is near.",
+   "cost": 9000,
+   "move": "6 · Air",
+   "vision": 2,
+   "range": "1",
+   "fuel": 99,
+   "main": "Gunboat 85, Recon 75, Flare 75, Rockets 75, Tank 70, Rig 70, Artillery 65, Missiles 55, Infantry 45, Medium Tank 45, Mech 35, Bike 35, Submarine 25, Lander 25, War Tank 20, Battleship 20, Anti-Tank 20, Carrier 15, Anti-Air 10, Cruiser 5",
+   "second": "T Copter 85, Infantry 75, Mech 65, Bike 65, B Copter 65, Recon 35, Rockets 35, Flare 30, Artillery 25, Missiles 20, Rig 20, Anti-Tank 10, Tank 8, Gunboat 8, Medium Tank 5, Lander 2, Anti-Air 1, War Tank 1, Battleship 1, Carrier 1, Submarine 1, Cruiser 1",
+   "threats": "[Missiles](db:units/unit-12) 125, [Fighter](db:units/unit-14) 120, [Cruiser](db:units/unit-23) 120, [Anti-Air](db:units/unit-6) 105, [Carrier](db:units/unit-21) 105, [Seaplane](db:units/unit-17) 85"
+  },
+  {
+   "id": "unit-19",
+   "name": "T Copter",
+   "tags": [
+    "air"
+   ],
+   "kind": "Air",
+   "role": "Flies one foot unit over anything. Unarmed.",
+   "cost": 5000,
+   "move": "6 · Air",
+   "vision": 1,
+   "range": "Unarmed",
+   "fuel": 99,
+   "main": "None",
+   "second": "None",
+   "threats": "[Missiles](db:units/unit-12) 125, [Anti-Air](db:units/unit-6) 120, [Fighter](db:units/unit-14) 120, [Cruiser](db:units/unit-23) 120, [Carrier](db:units/unit-21) 110, [Seaplane](db:units/unit-17) 95"
+  },
+  {
+   "id": "unit-20",
+   "name": "Battleship",
+   "tags": [
+    "sea"
+   ],
+   "kind": "Sea",
+   "role": "Fires far, and can move first.",
+   "cost": 20000,
+   "move": "5 · Ship (beaches cost 2)",
+   "vision": 3,
+   "range": "3–5",
+   "fuel": 99,
+   "main": "Gunboat 95, Infantry 75, Rockets 75, Missiles 75, Lander 75, Mech 70, Bike 70, Recon 70, Flare 70, Artillery 70, Anti-Air 65, Tank 65, Rig 65, Submarine 65, Cruiser 65, Anti-Tank 55, Medium Tank 50, Battleship 45, Carrier 45, War Tank 30",
+   "second": "None",
+   "threats": "[Submarine](db:units/unit-22) 70, [Bomber](db:units/unit-15) 65, [Battleship](db:units/unit-20) 45"
+  },
+  {
+   "id": "unit-21",
+   "name": "Carrier",
+   "tags": [
+    "sea"
+   ],
+   "kind": "Sea",
+   "role": "Holds aircraft, builds Seaplanes, shreds aircraft and shoots at the coast.",
+   "cost": 22000,
+   "move": "6 · Ship (beaches cost 2)",
+   "vision": 4,
+   "range": "1",
+   "fuel": 99,
+   "main": "None",
+   "second": "T Copter 110, B Copter 105, Infantry 80, Duster 80, Seaplane 80, Mech 70, Bike 70, Fighter 70, Bomber 70, Recon 50, Rockets 50, Flare 45, Artillery 45, Missiles 45, Rig 45, Anti-Air 40, Tank 40, Anti-Tank 35, Medium Tank 30, War Tank 15, Gunboat 12, Lander 10, Submarine 3, Battleship 2, Carrier 2, Cruiser 2",
+   "threats": "[Submarine](db:units/unit-22) 60, [Battleship](db:units/unit-20) 45"
+  },
+  {
+   "id": "unit-22",
+   "name": "Submarine",
+   "tags": [
+    "sea"
+   ],
+   "kind": "Sea",
+   "role": "Sinks ships. Can dive to hide, which burns more fuel.",
+   "cost": 12000,
+   "move": "6 · Ship (beaches cost 2)",
+   "vision": 5,
+   "range": "1",
+   "fuel": 70,
+   "main": "Gunboat 120, Lander 95, Battleship 70, Carrier 60, Submarine 55, Cruiser 15",
+   "second": "None",
+   "threats": "[Cruiser](db:units/unit-23) 100, [Bomber](db:units/unit-15) 95, [Battleship](db:units/unit-20) 65, [Rockets](db:units/unit-11) 55, [Seaplane](db:units/unit-17) 55, [Submarine](db:units/unit-22) 55"
+  },
+  {
+   "id": "unit-23",
+   "name": "Cruiser",
+   "tags": [
+    "sea"
+   ],
+   "kind": "Sea",
+   "role": "Hunts Submarines and aircraft, and its gun sweeps foot soldiers off the coast.",
+   "cost": 14000,
+   "move": "6 · Ship (beaches cost 2)",
+   "vision": 5,
+   "range": "1",
+   "fuel": 99,
+   "main": "Submarine 100, Gunboat 85, Lander 40, Cruiser 35, Battleship 25, Carrier 25",
+   "second": "B Copter 120, T Copter 120, Infantry 110, Duster 110, Seaplane 110, Mech 105, Bike 105, Fighter 105, Bomber 105, Recon 65, Flare 60, Rockets 60, Artillery 55, Missiles 50, Rig 50, Anti-Air 45, Tank 45, Anti-Tank 45, Medium Tank 30, Gunboat 25, War Tank 20, Lander 12, Submarine 5, Cruiser 5, Battleship 3, Carrier 3",
+   "threats": "[Battleship](db:units/unit-20) 65, [Rockets](db:units/unit-11) 55, [Bomber](db:units/unit-15) 50, [Artillery](db:units/unit-10) 45"
+  },
+  {
+   "id": "unit-24",
+   "name": "Lander",
+   "tags": [
+    "sea"
+   ],
+   "kind": "Sea",
+   "role": "Carries two ground units to beaches and ports.",
+   "cost": 8000,
+   "move": "6 · Transport ship",
+   "vision": 1,
+   "range": "Unarmed",
+   "fuel": 99,
+   "main": "None",
+   "second": "None",
+   "threats": "[Bomber](db:units/unit-15) 95, [Submarine](db:units/unit-22) 95, [Seaplane](db:units/unit-17) 85, [Rockets](db:units/unit-11) 75, [Battleship](db:units/unit-20) 75, [Artillery](db:units/unit-10) 65"
+  },
+  {
+   "id": "unit-25",
+   "name": "Gunboat",
+   "tags": [
+    "sea"
+   ],
+   "kind": "Sea",
+   "role": "Carries one foot unit and has a single missile.",
+   "cost": 5000,
+   "move": "7 · Transport ship",
+   "vision": 2,
+   "range": "1",
+   "fuel": 99,
+   "main": "Gunboat 75, Lander 55, Battleship 40, Carrier 40, Submarine 40, Cruiser 40",
+   "second": "None",
+   "threats": "[Bomber](db:units/unit-15) 120, [Submarine](db:units/unit-22) 120, [Rockets](db:units/unit-11) 105, [Seaplane](db:units/unit-17) 105, [Artillery](db:units/unit-10) 100, [Battleship](db:units/unit-20) 95"
+  },
+  {
+   "id": "unit-26",
+   "name": "Anti-Tank",
+   "tags": [
+    "ground"
+   ],
+   "kind": "Ground",
+   "role": "Breaks tanks at 1 to 3 tiles, and strikes back when attacked.",
+   "cost": 10000,
+   "move": "5 · Light wheels",
+   "vision": 2,
+   "range": "1–3",
+   "fuel": 60,
+   "main": "Recon 85, Flare 85, Anti-Air 80, Tank 80, Infantry 70, Medium Tank 70, Rockets 70, Artillery 65, Missiles 65, Rig 65, Mech 60, Bike 60, War Tank 60, T Copter 55, Anti-Tank 55, B Copter 45, Gunboat 40, Lander 35, Submarine 30, Cruiser 30, Battleship 20, Carrier 20",
+   "second": "None",
+   "threats": "[Bomber](db:units/unit-15) 80, [Rockets](db:units/unit-11) 65, [Mech](db:units/unit-2) 55, [Artillery](db:units/unit-10) 55, [Seaplane](db:units/unit-17) 55, [Battleship](db:units/unit-20) 55"
+  }
+ ]
+}

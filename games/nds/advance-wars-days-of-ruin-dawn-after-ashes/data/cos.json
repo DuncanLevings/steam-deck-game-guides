@@ -1,0 +1,175 @@
+{
+ "id": "cos",
+ "entries": [
+  {
+   "id": "no-co",
+   "name": "No CO",
+   "opens": "Start",
+   "zone": "None",
+   "bonus": "None. Cannot board a unit",
+   "power": "None",
+   "best": "Farm maps, and its colours can be any army",
+   "maps": "[Mission 17](db:maps/map-c17)"
+  },
+  {
+   "id": "will",
+   "name": "Will",
+   "opens": "Mission 1",
+   "zone": "2 tiles",
+   "bonus": "Direct-fire ground units +20 attack",
+   "power": "Rally Cry: direct-fire ground units move 2 further",
+   "best": "Tank pushes",
+   "maps": "[Mission 1](db:maps/map-c1), [Mission 6](db:maps/map-c6), [Mission 10](db:maps/map-c10), [Mission 12](db:maps/map-c12), [Mission 18](db:maps/map-c18), [Mission 21](db:maps/map-c21), [Mission 23](db:maps/map-c23), [Mission 25](db:maps/map-c25), [Mission 26](db:maps/map-c26), [Mission 30](db:maps/map-c30), [Trial 3](db:maps/map-t3)"
+  },
+  {
+   "id": "brenner",
+   "name": "Brenner",
+   "opens": "Mission 1",
+   "zone": "3 tiles",
+   "bonus": "All units +20 defence",
+   "power": "Reinforce: all your units repair 3 HP",
+   "best": "Holding a line",
+   "maps": "[Mission 2](db:maps/map-c2), [Mission 3](db:maps/map-c3), [Mission 5](db:maps/map-c5), [Mission 7](db:maps/map-c7), [Mission 9](db:maps/map-c9), [Mission 13](db:maps/map-c13), [Mission 15](db:maps/map-c15), [Mission 16](db:maps/map-c16), [Trial 7](db:maps/map-t7), [Trial 25](db:maps/map-t25)"
+  },
+  {
+   "id": "lin",
+   "name": "Lin",
+   "opens": "Mission 1",
+   "zone": "1 tile",
+   "bonus": "Ground units +20 attack and defence",
+   "power": "Scout: ground units see 2 further",
+   "best": "Small ground groups, fog",
+   "maps": "[Mission 4](db:maps/map-c4), [Mission 8](db:maps/map-c8), [Mission 24](db:maps/map-c24), [Mission 27](db:maps/map-c27), [Trial 2](db:maps/map-t2), [Trial 4](db:maps/map-t4), [Trial 5](db:maps/map-t5)"
+  },
+  {
+   "id": "isabella",
+   "name": "Isabella",
+   "opens": "Mission 2",
+   "zone": "2 tiles",
+   "bonus": "All units +10 attack and defence",
+   "power": "Deep Strike: all units move 1 further, indirect units also reach 1 further",
+   "best": "Mixed armies",
+   "maps": "[Mission 11](db:maps/map-c11), [Mission 14](db:maps/map-c14), [Trial 1](db:maps/map-t1)"
+  },
+  {
+   "id": "the-beast",
+   "name": "The Beast",
+   "opens": "Mission 10",
+   "zone": "2 tiles",
+   "bonus": "Direct-fire ground units +80 attack, -30 defence",
+   "power": "Bloodbath: direct-fire ground units +160 attack",
+   "best": "One-hit kills",
+   "maps": "[Trial 8](db:maps/map-t8), [Trial 9](db:maps/map-t9), [Trial 10](db:maps/map-t10)"
+  },
+  {
+   "id": "tasha",
+   "name": "Tasha",
+   "opens": "Mission 17",
+   "zone": "1 tile",
+   "bonus": "Aircraft +50 attack, +30 defence",
+   "power": "Sonic Boom: aircraft move 2 further, and units that cannot capture act a second time",
+   "best": "Air strikes on a big target",
+   "maps": "[Mission 19](db:maps/map-c19), [Mission 20](db:maps/map-c20), [Mission 28](db:maps/map-c28), [Trial 6](db:maps/map-t6), [Trial 11](db:maps/map-t11)"
+  },
+  {
+   "id": "gage",
+   "name": "Gage",
+   "opens": "Mission 17",
+   "zone": "2 tiles",
+   "bonus": "Indirect-fire units and ships +30 attack, +20 defence",
+   "power": "Longshot: indirect-fire units reach 2 further",
+   "best": "Artillery lines and fleets",
+   "maps": "[Mission 22](db:maps/map-c22), [Trial 12](db:maps/map-t12), [Trial 13](db:maps/map-t13)"
+  },
+  {
+   "id": "forsythe",
+   "name": "Forsythe",
+   "opens": "Mission 17",
+   "zone": "5 tiles",
+   "bonus": "All units +15 attack and defence",
+   "power": "None",
+   "best": "Wide fronts",
+   "maps": "[Trial 14](db:maps/map-t14), [Trial 15](db:maps/map-t15)"
+  },
+  {
+   "id": "davis",
+   "name": "Davis",
+   "opens": "Mission 22",
+   "zone": "2 tiles",
+   "bonus": "All units +50 defence, but up to 30 bad luck",
+   "power": "Desperation: luck from -20 to +60",
+   "best": "Blocking",
+   "maps": "[Trial 18](db:maps/map-t18), [Trial 28](db:maps/map-t28)"
+  },
+  {
+   "id": "fanatic",
+   "name": "Fanatic",
+   "opens": "Mission 22",
+   "zone": "2 tiles",
+   "bonus": "All units repair 4 HP a day",
+   "power": "None",
+   "best": "Long defences",
+   "maps": "[Trial 29](db:maps/map-t29), [Trial 30](db:maps/map-t30)"
+  },
+  {
+   "id": "waylon",
+   "name": "Waylon",
+   "opens": "Mission 23",
+   "zone": "2 tiles",
+   "bonus": "Aircraft +20 attack, +40 defence",
+   "power": "Wingman: aircraft +300 defence",
+   "best": "Aircraft that must survive",
+   "maps": "[Trial 16](db:maps/map-t16), [Trial 17](db:maps/map-t17)"
+  },
+  {
+   "id": "greyfield",
+   "name": "Greyfield",
+   "opens": "Mission 24",
+   "zone": "1 tile",
+   "bonus": "Ships, and units that cost 12,000 or more, +40 attack and defence",
+   "power": "High Command: refills fuel, ammo and materials, and raises every unit one level",
+   "best": "Expensive armies, fleets",
+   "maps": "[Trial 19](db:maps/map-t19), [Trial 20](db:maps/map-t20)"
+  },
+  {
+   "id": "penny",
+   "name": "Penny",
+   "opens": "Mission 27",
+   "zone": "2 tiles",
+   "bonus": "All units +10 defence and 1 HP a day. Weather does not slow her",
+   "power": "Stormfront: random weather for 3 days",
+   "best": "Bad weather",
+   "maps": "[Mission 29](db:maps/map-c29), [Trial 21](db:maps/map-t21), [Trial 22](db:maps/map-t22)"
+  },
+  {
+   "id": "tabitha",
+   "name": "Tabitha",
+   "opens": "Mission 29",
+   "zone": "Her unit only",
+   "bonus": "+60 attack, +50 defence",
+   "power": "Firestorm: 8 HP to everything within 2 tiles of the target, your units included",
+   "best": "One unstoppable unit",
+   "maps": "[Trial 23](db:maps/map-t23), [Trial 24](db:maps/map-t24)"
+  },
+  {
+   "id": "cyrus",
+   "name": "Cyrus",
+   "opens": "Mission 30",
+   "zone": "2 tiles",
+   "bonus": "Foot units, copters, transports and indirect-fire units +30 defence, and captures go 4 points faster",
+   "power": "Safeguard: captures go 9 points faster, all units move 1 further",
+   "best": "Capturing",
+   "maps": "[Trial 26](db:maps/map-t26), [Trial 27](db:maps/map-t27)"
+  },
+  {
+   "id": "caulder",
+   "name": "Caulder",
+   "opens": "Mission 30",
+   "zone": "4 tiles",
+   "bonus": "All units +60 attack and defence, and 4 HP a day",
+   "power": "None",
+   "best": "Everything. The strongest by far",
+   "maps": "None"
+  }
+ ]
+}

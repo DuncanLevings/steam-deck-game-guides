@@ -1,4 +1,3378 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "medal-games-1",
+      "name": "Times played: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "medal-games-2",
+      "name": "Times played: 80",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "medal-games-3",
+      "name": "Times played: 150",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "medal-time-1",
+      "name": "Hours played: 10",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "medal-time-2",
+      "name": "Hours played: 30",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "medal-time-3",
+      "name": "Hours played: 50",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "medal-started-1",
+      "name": "Battles started: 250",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-started-2",
+      "name": "Battles started: 500",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-started-3",
+      "name": "Battles started: 750",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-completed-1",
+      "name": "Battles completed: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-completed-2",
+      "name": "Battles completed: 200",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-completed-3",
+      "name": "Battles completed: 500",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-days-1",
+      "name": "Days passed: 1,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m15-battle-days-1-5000"
+      ]
+    },
+    {
+      "id": "medal-days-2",
+      "name": "Days passed: 5,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m15-battle-days-1-5000"
+      ]
+    },
+    {
+      "id": "medal-days-3",
+      "name": "Days passed: 10,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m15-battle-days-4-10000"
+      ]
+    },
+    {
+      "id": "medal-rank-s-1",
+      "name": "S ranks: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m12-rank-s-1-96"
+      ]
+    },
+    {
+      "id": "medal-rank-s-2",
+      "name": "S ranks: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m12-rank-s-1-96"
+      ]
+    },
+    {
+      "id": "medal-rank-s-3",
+      "name": "S ranks: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m12-rank-s-2-128"
+      ]
+    },
+    {
+      "id": "medal-rank-a-1",
+      "name": "A ranks: 16",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m11-rank-a-1-32"
+      ]
+    },
+    {
+      "id": "medal-rank-a-2",
+      "name": "A ranks: 32",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m11-rank-a-1-32"
+      ]
+    },
+    {
+      "id": "medal-rank-a-3",
+      "name": "A ranks: 64",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m11-rank-a-2-64"
+      ]
+    },
+    {
+      "id": "medal-rank-b-1",
+      "name": "B ranks: 16",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m11-rank-b-1-32"
+      ]
+    },
+    {
+      "id": "medal-rank-b-2",
+      "name": "B ranks: 32",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m11-rank-b-1-32"
+      ]
+    },
+    {
+      "id": "medal-rank-b-3",
+      "name": "B ranks: 64",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m11-rank-b-2-64"
+      ]
+    },
+    {
+      "id": "medal-rank-c-1",
+      "name": "C ranks: 16",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m11-rank-c-1-32"
+      ]
+    },
+    {
+      "id": "medal-rank-c-2",
+      "name": "C ranks: 32",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m11-rank-c-1-32"
+      ]
+    },
+    {
+      "id": "medal-rank-c-3",
+      "name": "C ranks: 64",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m11-rank-c-2-64"
+      ]
+    },
+    {
+      "id": "medal-hq-1",
+      "name": "HQ capture wins: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m04-hq-captures-1-100"
+      ]
+    },
+    {
+      "id": "medal-hq-2",
+      "name": "HQ capture wins: 250",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m04-hq-captures-3-300"
+      ]
+    },
+    {
+      "id": "medal-hq-3",
+      "name": "HQ capture wins: 500",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m04-hq-captures-5-500"
+      ]
+    },
+    {
+      "id": "medal-rout-1",
+      "name": "Rout wins: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-rout-2",
+      "name": "Rout wins: 250",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-rout-3",
+      "name": "Rout wins: 500",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "medal-property-1",
+      "name": "Property capture wins: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m05-property-wins-2-170"
+      ]
+    },
+    {
+      "id": "medal-property-2",
+      "name": "Property capture wins: 250",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m05-property-wins-3-250"
+      ]
+    },
+    {
+      "id": "medal-property-3",
+      "name": "Property capture wins: 250",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m05-property-wins-3-250"
+      ]
+    },
+    {
+      "id": "medal-defeats-1",
+      "name": "Defeats: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-1-100"
+      ]
+    },
+    {
+      "id": "medal-defeats-2",
+      "name": "Defeats: 250",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-2-250"
+      ]
+    },
+    {
+      "id": "medal-defeats-3",
+      "name": "Defeats: 250",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m03-wins-and-defeats-2-250"
+      ]
+    },
+    {
+      "id": "medal-funds-1",
+      "name": "Funds spent: 1,000,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-funds-2",
+      "name": "Funds spent: 10,000,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-funds-3",
+      "name": "Funds spent: 50,000,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-damage-1",
+      "name": "Damage taken: 1,000,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-damage-2",
+      "name": "Damage taken: 10,000,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-damage-3",
+      "name": "Damage taken: 50,000,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-co-power-1",
+      "name": "CO Powers used: 20",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m10-co-units-1-powers"
+      ]
+    },
+    {
+      "id": "medal-co-power-2",
+      "name": "CO Powers used: 50",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m10-co-units-1-powers"
+      ]
+    },
+    {
+      "id": "medal-co-power-3",
+      "name": "CO Powers used: 100",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m10-co-units-1-powers"
+      ]
+    },
+    {
+      "id": "medal-co-board-1",
+      "name": "CO boarded a unit: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m10-co-units-1-board"
+      ]
+    },
+    {
+      "id": "medal-co-board-2",
+      "name": "CO boarded a unit: 500",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m10-co-units-2-board"
+      ]
+    },
+    {
+      "id": "medal-co-board-3",
+      "name": "CO boarded a unit: 1,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m10-co-units-3-board"
+      ]
+    },
+    {
+      "id": "medal-co-retreat-1",
+      "name": "CO retreated: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m10-co-units-1-board"
+      ]
+    },
+    {
+      "id": "medal-co-retreat-2",
+      "name": "CO retreated: 150",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m10-co-units-2-board"
+      ]
+    },
+    {
+      "id": "medal-co-retreat-3",
+      "name": "CO retreated: 300",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m10-co-units-3-board"
+      ]
+    },
+    {
+      "id": "medal-direct-1",
+      "name": "Direct attacks: 2,500",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m09-attacks-1-both"
+      ]
+    },
+    {
+      "id": "medal-direct-2",
+      "name": "Direct attacks: 5,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m09-attacks-2-both"
+      ]
+    },
+    {
+      "id": "medal-direct-3",
+      "name": "Direct attacks: 10,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m09-attacks-3-both"
+      ]
+    },
+    {
+      "id": "medal-indirect-1",
+      "name": "Indirect attacks: 2,500",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m09-attacks-1-both"
+      ]
+    },
+    {
+      "id": "medal-indirect-2",
+      "name": "Indirect attacks: 5,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m09-attacks-2-both"
+      ]
+    },
+    {
+      "id": "medal-indirect-3",
+      "name": "Indirect attacks: 10,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m09-attacks-3-both"
+      ]
+    },
+    {
+      "id": "medal-silo-1",
+      "name": "Missile silo launches: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-3-silos"
+      ]
+    },
+    {
+      "id": "medal-silo-2",
+      "name": "Missile silo launches: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-3-silos"
+      ]
+    },
+    {
+      "id": "medal-silo-3",
+      "name": "Missile silo launches: 400",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-3-silos"
+      ]
+    },
+    {
+      "id": "medal-captures-started-1",
+      "name": "Captures started: 1,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m08-captures-1-map"
+      ]
+    },
+    {
+      "id": "medal-captures-started-2",
+      "name": "Captures started: 2,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m08-captures-2-map"
+      ]
+    },
+    {
+      "id": "medal-captures-started-3",
+      "name": "Captures started: 5,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m08-captures-3-map"
+      ]
+    },
+    {
+      "id": "medal-captures-1",
+      "name": "Captures completed: 1,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m08-captures-1-map"
+      ]
+    },
+    {
+      "id": "medal-captures-2",
+      "name": "Captures completed: 2,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m08-captures-2-map"
+      ]
+    },
+    {
+      "id": "medal-captures-3",
+      "name": "Captures completed: 5,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m08-captures-3-map"
+      ]
+    },
+    {
+      "id": "medal-temporaries-1",
+      "name": "Temporary bases built: 25",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-2-temporaries"
+      ]
+    },
+    {
+      "id": "medal-temporaries-2",
+      "name": "Temporary bases built: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-2-temporaries"
+      ]
+    },
+    {
+      "id": "medal-temporaries-3",
+      "name": "Temporary bases built: 250",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-2-temporaries"
+      ]
+    },
+    {
+      "id": "medal-resupply-1",
+      "name": "Units resupplied: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-2-resupply"
+      ]
+    },
+    {
+      "id": "medal-resupply-2",
+      "name": "Units resupplied: 500",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-2-resupply"
+      ]
+    },
+    {
+      "id": "medal-resupply-3",
+      "name": "Units resupplied: 1,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-2-resupply"
+      ]
+    },
+    {
+      "id": "medal-join-1",
+      "name": "Units joined: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-1-join"
+      ]
+    },
+    {
+      "id": "medal-join-2",
+      "name": "Units joined: 150",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-1-join"
+      ]
+    },
+    {
+      "id": "medal-join-3",
+      "name": "Units joined: 500",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-1-join"
+      ]
+    },
+    {
+      "id": "medal-load-1",
+      "name": "Units loaded: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-1-load-drop"
+      ]
+    },
+    {
+      "id": "medal-load-2",
+      "name": "Units loaded: 500",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-1-load-drop"
+      ]
+    },
+    {
+      "id": "medal-load-3",
+      "name": "Units loaded: 1,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-1-load-drop"
+      ]
+    },
+    {
+      "id": "medal-drop-1",
+      "name": "Units dropped: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-1-load-drop"
+      ]
+    },
+    {
+      "id": "medal-drop-2",
+      "name": "Units dropped: 500",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-1-load-drop"
+      ]
+    },
+    {
+      "id": "medal-drop-3",
+      "name": "Units dropped: 1,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-1-load-drop"
+      ]
+    },
+    {
+      "id": "medal-delete-1",
+      "name": "Units deleted: 10",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-2-delete"
+      ]
+    },
+    {
+      "id": "medal-delete-2",
+      "name": "Units deleted: 25",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-2-delete"
+      ]
+    },
+    {
+      "id": "medal-delete-3",
+      "name": "Units deleted: 100",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-2-delete"
+      ]
+    },
+    {
+      "id": "medal-surprise-1",
+      "name": "Surprise encounters: 100",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-4-surprise"
+      ]
+    },
+    {
+      "id": "medal-surprise-2",
+      "name": "Surprise encounters: 500",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-4-surprise"
+      ]
+    },
+    {
+      "id": "medal-surprise-3",
+      "name": "Surprise encounters: 1,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-4-surprise"
+      ]
+    },
+    {
+      "id": "medal-flares-1",
+      "name": "Flares launched: 25",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-3-flares"
+      ]
+    },
+    {
+      "id": "medal-flares-2",
+      "name": "Flares launched: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-3-flares"
+      ]
+    },
+    {
+      "id": "medal-flares-3",
+      "name": "Flares launched: 250",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-3-flares"
+      ]
+    },
+    {
+      "id": "medal-dive-1",
+      "name": "Submarines dived: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m07-field-actions-3-dives"
+      ]
+    },
+    {
+      "id": "medal-dive-2",
+      "name": "Submarines dived: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m07-field-actions-3-dives"
+      ]
+    },
+    {
+      "id": "medal-dive-3",
+      "name": "Submarines dived: 150",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m07-field-actions-3-dives"
+      ]
+    },
+    {
+      "id": "medal-actions-1",
+      "name": "Unit actions: 25,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-actions-2",
+      "name": "Unit actions: 50,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-actions-3",
+      "name": "Unit actions: 100,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-distance-1",
+      "name": "Distance moved: 50,000",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-distance-2",
+      "name": "Distance moved: 150,000",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-distance-3",
+      "name": "Distance moved: 300,000",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m16-final-check-movement"
+      ]
+    },
+    {
+      "id": "medal-wfc-1",
+      "name": "Nintendo WFC battles: 10",
+      "desc": "Records goal 1 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-wfc-2",
+      "name": "Nintendo WFC battles: 30",
+      "desc": "Records goal 2 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-wfc-3",
+      "name": "Nintendo WFC battles: 50",
+      "desc": "Records goal 3 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-multiplayer-1",
+      "name": "Multiplayer battles: 10",
+      "desc": "Records goal 1 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-multiplayer-2",
+      "name": "Multiplayer battles: 30",
+      "desc": "Records goal 2 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-multiplayer-3",
+      "name": "Multiplayer battles: 50",
+      "desc": "Records goal 3 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-trade-1",
+      "name": "Maps traded: 5",
+      "desc": "Records goal 1 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-trade-2",
+      "name": "Maps traded: 15",
+      "desc": "Records goal 2 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-trade-3",
+      "name": "Maps traded: 30",
+      "desc": "Records goal 3 of 3.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "medal-meteors-1",
+      "name": "Meteors destroyed: 20",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m14-meteors-field"
+      ]
+    },
+    {
+      "id": "medal-meteors-2",
+      "name": "Meteors destroyed: 50",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m14-meteors-field"
+      ]
+    },
+    {
+      "id": "medal-meteors-3",
+      "name": "Meteors destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m14-meteors-field"
+      ]
+    },
+    {
+      "id": "medal-talon-gun-1",
+      "name": "Talon Guns destroyed: 5",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m13-talon-guns-1-10"
+      ]
+    },
+    {
+      "id": "medal-talon-gun-2",
+      "name": "Talon Guns destroyed: 10",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m13-talon-guns-1-10"
+      ]
+    },
+    {
+      "id": "medal-talon-gun-3",
+      "name": "Talon Guns destroyed: 50",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m13-talon-guns-5-50"
+      ]
+    },
+    {
+      "id": "medal-play-no-co-1",
+      "name": "Battles with No CO: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-a"
+      ]
+    },
+    {
+      "id": "medal-play-no-co-2",
+      "name": "Battles with No CO: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-a"
+      ]
+    },
+    {
+      "id": "medal-play-no-co-3",
+      "name": "Battles with No CO: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-07-a"
+      ]
+    },
+    {
+      "id": "medal-play-will-1",
+      "name": "Battles with Will: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-a"
+      ]
+    },
+    {
+      "id": "medal-play-will-2",
+      "name": "Battles with Will: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-a"
+      ]
+    },
+    {
+      "id": "medal-play-will-3",
+      "name": "Battles with Will: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-07-a"
+      ]
+    },
+    {
+      "id": "medal-play-brenner-1",
+      "name": "Battles with Brenner: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-a"
+      ]
+    },
+    {
+      "id": "medal-play-brenner-2",
+      "name": "Battles with Brenner: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-a"
+      ]
+    },
+    {
+      "id": "medal-play-brenner-3",
+      "name": "Battles with Brenner: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-07-a"
+      ]
+    },
+    {
+      "id": "medal-play-lin-1",
+      "name": "Battles with Lin: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-a"
+      ]
+    },
+    {
+      "id": "medal-play-lin-2",
+      "name": "Battles with Lin: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-a"
+      ]
+    },
+    {
+      "id": "medal-play-lin-3",
+      "name": "Battles with Lin: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-07-a"
+      ]
+    },
+    {
+      "id": "medal-play-isabella-1",
+      "name": "Battles with Isabella: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-b"
+      ]
+    },
+    {
+      "id": "medal-play-isabella-2",
+      "name": "Battles with Isabella: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-b"
+      ]
+    },
+    {
+      "id": "medal-play-isabella-3",
+      "name": "Battles with Isabella: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-08-a"
+      ]
+    },
+    {
+      "id": "medal-play-tasha-1",
+      "name": "Battles with Tasha: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-b"
+      ]
+    },
+    {
+      "id": "medal-play-tasha-2",
+      "name": "Battles with Tasha: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-b"
+      ]
+    },
+    {
+      "id": "medal-play-tasha-3",
+      "name": "Battles with Tasha: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-08-a"
+      ]
+    },
+    {
+      "id": "medal-play-gage-1",
+      "name": "Battles with Gage: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-b"
+      ]
+    },
+    {
+      "id": "medal-play-gage-2",
+      "name": "Battles with Gage: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-b"
+      ]
+    },
+    {
+      "id": "medal-play-gage-3",
+      "name": "Battles with Gage: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-08-a"
+      ]
+    },
+    {
+      "id": "medal-play-forsythe-1",
+      "name": "Battles with Forsythe: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-01-b"
+      ]
+    },
+    {
+      "id": "medal-play-forsythe-2",
+      "name": "Battles with Forsythe: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-04-b"
+      ]
+    },
+    {
+      "id": "medal-play-forsythe-3",
+      "name": "Battles with Forsythe: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-08-a"
+      ]
+    },
+    {
+      "id": "medal-play-davis-1",
+      "name": "Battles with Davis: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-a"
+      ]
+    },
+    {
+      "id": "medal-play-davis-2",
+      "name": "Battles with Davis: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-a"
+      ]
+    },
+    {
+      "id": "medal-play-davis-3",
+      "name": "Battles with Davis: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-09-a"
+      ]
+    },
+    {
+      "id": "medal-play-waylon-1",
+      "name": "Battles with Waylon: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-a"
+      ]
+    },
+    {
+      "id": "medal-play-waylon-2",
+      "name": "Battles with Waylon: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-a"
+      ]
+    },
+    {
+      "id": "medal-play-waylon-3",
+      "name": "Battles with Waylon: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-09-a"
+      ]
+    },
+    {
+      "id": "medal-play-greyfield-1",
+      "name": "Battles with Greyfield: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-a"
+      ]
+    },
+    {
+      "id": "medal-play-greyfield-2",
+      "name": "Battles with Greyfield: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-a"
+      ]
+    },
+    {
+      "id": "medal-play-greyfield-3",
+      "name": "Battles with Greyfield: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-09-a"
+      ]
+    },
+    {
+      "id": "medal-play-penny-1",
+      "name": "Battles with Penny: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-a"
+      ]
+    },
+    {
+      "id": "medal-play-penny-2",
+      "name": "Battles with Penny: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-a"
+      ]
+    },
+    {
+      "id": "medal-play-penny-3",
+      "name": "Battles with Penny: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-09-a"
+      ]
+    },
+    {
+      "id": "medal-play-tabitha-1",
+      "name": "Battles with Tabitha: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-b"
+      ]
+    },
+    {
+      "id": "medal-play-tabitha-2",
+      "name": "Battles with Tabitha: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-b"
+      ]
+    },
+    {
+      "id": "medal-play-tabitha-3",
+      "name": "Battles with Tabitha: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-10-a"
+      ]
+    },
+    {
+      "id": "medal-play-caulder-1",
+      "name": "Battles with Caulder: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-b"
+      ]
+    },
+    {
+      "id": "medal-play-caulder-2",
+      "name": "Battles with Caulder: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-b"
+      ]
+    },
+    {
+      "id": "medal-play-caulder-3",
+      "name": "Battles with Caulder: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-10-a"
+      ]
+    },
+    {
+      "id": "medal-play-cyrus-1",
+      "name": "Battles with Cyrus: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-b"
+      ]
+    },
+    {
+      "id": "medal-play-cyrus-2",
+      "name": "Battles with Cyrus: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-b"
+      ]
+    },
+    {
+      "id": "medal-play-cyrus-3",
+      "name": "Battles with Cyrus: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-10-a"
+      ]
+    },
+    {
+      "id": "medal-play-the-beast-1",
+      "name": "Battles with The Beast: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-02-b"
+      ]
+    },
+    {
+      "id": "medal-play-the-beast-2",
+      "name": "Battles with The Beast: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-05-b"
+      ]
+    },
+    {
+      "id": "medal-play-the-beast-3",
+      "name": "Battles with The Beast: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-10-a"
+      ]
+    },
+    {
+      "id": "medal-play-fanatic-1",
+      "name": "Battles with Fanatic: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-03-b"
+      ]
+    },
+    {
+      "id": "medal-play-fanatic-2",
+      "name": "Battles with Fanatic: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-06-b"
+      ]
+    },
+    {
+      "id": "medal-play-fanatic-3",
+      "name": "Battles with Fanatic: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-12-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-1-1",
+      "name": "Battles with Secret CO 1: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-03-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-1-2",
+      "name": "Battles with Secret CO 1: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-06-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-1-3",
+      "name": "Battles with Secret CO 1: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-11-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-2-1",
+      "name": "Battles with Secret CO 2: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-03-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-2-2",
+      "name": "Battles with Secret CO 2: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-06-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-2-3",
+      "name": "Battles with Secret CO 2: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-11-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-3-1",
+      "name": "Battles with Secret CO 3: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-03-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-3-2",
+      "name": "Battles with Secret CO 3: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-06-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-3-3",
+      "name": "Battles with Secret CO 3: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-11-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-4-1",
+      "name": "Battles with Secret CO 4: 32",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m02-commander-battles-03-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-4-2",
+      "name": "Battles with Secret CO 4: 64",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m02-commander-battles-06-a"
+      ]
+    },
+    {
+      "id": "medal-play-secret-co-4-3",
+      "name": "Battles with Secret CO 4: 128",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m02-commander-battles-11-a"
+      ]
+    },
+    {
+      "id": "medal-infantry-built-1",
+      "name": "Infantry: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-01-infantry"
+      ]
+    },
+    {
+      "id": "medal-infantry-built-2",
+      "name": "Infantry: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-01-infantry"
+      ]
+    },
+    {
+      "id": "medal-infantry-built-3",
+      "name": "Infantry: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-01-infantry"
+      ]
+    },
+    {
+      "id": "medal-infantry-defeated-1",
+      "name": "Infantry: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-01-infantry"
+      ]
+    },
+    {
+      "id": "medal-infantry-defeated-2",
+      "name": "Infantry: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-01-infantry"
+      ]
+    },
+    {
+      "id": "medal-infantry-defeated-3",
+      "name": "Infantry: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-01-infantry"
+      ]
+    },
+    {
+      "id": "medal-mech-built-1",
+      "name": "Mech: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-01-mech"
+      ]
+    },
+    {
+      "id": "medal-mech-built-2",
+      "name": "Mech: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-01-mech"
+      ]
+    },
+    {
+      "id": "medal-mech-built-3",
+      "name": "Mech: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-01-mech"
+      ]
+    },
+    {
+      "id": "medal-mech-defeated-1",
+      "name": "Mech: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-01-mech"
+      ]
+    },
+    {
+      "id": "medal-mech-defeated-2",
+      "name": "Mech: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-01-mech"
+      ]
+    },
+    {
+      "id": "medal-mech-defeated-3",
+      "name": "Mech: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-01-mech"
+      ]
+    },
+    {
+      "id": "medal-bike-built-1",
+      "name": "Bike: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-01-bike"
+      ]
+    },
+    {
+      "id": "medal-bike-built-2",
+      "name": "Bike: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-01-bike"
+      ]
+    },
+    {
+      "id": "medal-bike-built-3",
+      "name": "Bike: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-01-bike"
+      ]
+    },
+    {
+      "id": "medal-bike-defeated-1",
+      "name": "Bike: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-01-bike"
+      ]
+    },
+    {
+      "id": "medal-bike-defeated-2",
+      "name": "Bike: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-01-bike"
+      ]
+    },
+    {
+      "id": "medal-bike-defeated-3",
+      "name": "Bike: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-01-bike"
+      ]
+    },
+    {
+      "id": "medal-recon-built-1",
+      "name": "Recon: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-02-recon"
+      ]
+    },
+    {
+      "id": "medal-recon-built-2",
+      "name": "Recon: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-02-recon"
+      ]
+    },
+    {
+      "id": "medal-recon-built-3",
+      "name": "Recon: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-02-recon"
+      ]
+    },
+    {
+      "id": "medal-recon-defeated-1",
+      "name": "Recon: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-02-recon"
+      ]
+    },
+    {
+      "id": "medal-recon-defeated-2",
+      "name": "Recon: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-02-recon"
+      ]
+    },
+    {
+      "id": "medal-recon-defeated-3",
+      "name": "Recon: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-02-recon"
+      ]
+    },
+    {
+      "id": "medal-flare-built-1",
+      "name": "Flare: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-02-flare"
+      ]
+    },
+    {
+      "id": "medal-flare-built-2",
+      "name": "Flare: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-02-flare"
+      ]
+    },
+    {
+      "id": "medal-flare-built-3",
+      "name": "Flare: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-02-flare"
+      ]
+    },
+    {
+      "id": "medal-flare-defeated-1",
+      "name": "Flare: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-02-flare"
+      ]
+    },
+    {
+      "id": "medal-flare-defeated-2",
+      "name": "Flare: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-02-flare"
+      ]
+    },
+    {
+      "id": "medal-flare-defeated-3",
+      "name": "Flare: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-02-flare"
+      ]
+    },
+    {
+      "id": "medal-anti-air-built-1",
+      "name": "Anti-Air: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-03-anti-air"
+      ]
+    },
+    {
+      "id": "medal-anti-air-built-2",
+      "name": "Anti-Air: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-03-anti-air"
+      ]
+    },
+    {
+      "id": "medal-anti-air-built-3",
+      "name": "Anti-Air: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-03-anti-air"
+      ]
+    },
+    {
+      "id": "medal-anti-air-defeated-1",
+      "name": "Anti-Air: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-03-anti-air"
+      ]
+    },
+    {
+      "id": "medal-anti-air-defeated-2",
+      "name": "Anti-Air: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-03-anti-air"
+      ]
+    },
+    {
+      "id": "medal-anti-air-defeated-3",
+      "name": "Anti-Air: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-03-anti-air"
+      ]
+    },
+    {
+      "id": "medal-tank-built-1",
+      "name": "Tank: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-03-tank"
+      ]
+    },
+    {
+      "id": "medal-tank-built-2",
+      "name": "Tank: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-03-tank"
+      ]
+    },
+    {
+      "id": "medal-tank-built-3",
+      "name": "Tank: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-03-tank"
+      ]
+    },
+    {
+      "id": "medal-tank-defeated-1",
+      "name": "Tank: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-03-tank"
+      ]
+    },
+    {
+      "id": "medal-tank-defeated-2",
+      "name": "Tank: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-03-tank"
+      ]
+    },
+    {
+      "id": "medal-tank-defeated-3",
+      "name": "Tank: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-03-tank"
+      ]
+    },
+    {
+      "id": "medal-medium-tank-built-1",
+      "name": "Medium Tank: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-04-medium-tank"
+      ]
+    },
+    {
+      "id": "medal-medium-tank-built-2",
+      "name": "Medium Tank: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-04-medium-tank"
+      ]
+    },
+    {
+      "id": "medal-medium-tank-built-3",
+      "name": "Medium Tank: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-04-medium-tank"
+      ]
+    },
+    {
+      "id": "medal-medium-tank-defeated-1",
+      "name": "Medium Tank: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-04-medium-tank"
+      ]
+    },
+    {
+      "id": "medal-medium-tank-defeated-2",
+      "name": "Medium Tank: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-04-medium-tank"
+      ]
+    },
+    {
+      "id": "medal-medium-tank-defeated-3",
+      "name": "Medium Tank: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-04-medium-tank"
+      ]
+    },
+    {
+      "id": "medal-war-tank-built-1",
+      "name": "War Tank: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-04-war-tank"
+      ]
+    },
+    {
+      "id": "medal-war-tank-built-2",
+      "name": "War Tank: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-04-war-tank"
+      ]
+    },
+    {
+      "id": "medal-war-tank-built-3",
+      "name": "War Tank: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-04-war-tank"
+      ]
+    },
+    {
+      "id": "medal-war-tank-defeated-1",
+      "name": "War Tank: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-04-war-tank"
+      ]
+    },
+    {
+      "id": "medal-war-tank-defeated-2",
+      "name": "War Tank: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-04-war-tank"
+      ]
+    },
+    {
+      "id": "medal-war-tank-defeated-3",
+      "name": "War Tank: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-04-war-tank"
+      ]
+    },
+    {
+      "id": "medal-artillery-built-1",
+      "name": "Artillery: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-05-artillery"
+      ]
+    },
+    {
+      "id": "medal-artillery-built-2",
+      "name": "Artillery: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-05-artillery"
+      ]
+    },
+    {
+      "id": "medal-artillery-built-3",
+      "name": "Artillery: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-05-artillery"
+      ]
+    },
+    {
+      "id": "medal-artillery-defeated-1",
+      "name": "Artillery: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-05-artillery"
+      ]
+    },
+    {
+      "id": "medal-artillery-defeated-2",
+      "name": "Artillery: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-05-artillery"
+      ]
+    },
+    {
+      "id": "medal-artillery-defeated-3",
+      "name": "Artillery: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-05-artillery"
+      ]
+    },
+    {
+      "id": "medal-rockets-built-1",
+      "name": "Rockets: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-06-rockets"
+      ]
+    },
+    {
+      "id": "medal-rockets-built-2",
+      "name": "Rockets: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-06-rockets"
+      ]
+    },
+    {
+      "id": "medal-rockets-built-3",
+      "name": "Rockets: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-06-rockets"
+      ]
+    },
+    {
+      "id": "medal-rockets-defeated-1",
+      "name": "Rockets: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-06-rockets"
+      ]
+    },
+    {
+      "id": "medal-rockets-defeated-2",
+      "name": "Rockets: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-06-rockets"
+      ]
+    },
+    {
+      "id": "medal-rockets-defeated-3",
+      "name": "Rockets: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-06-rockets"
+      ]
+    },
+    {
+      "id": "medal-missiles-built-1",
+      "name": "Missiles: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-06-missiles"
+      ]
+    },
+    {
+      "id": "medal-missiles-built-2",
+      "name": "Missiles: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-06-missiles"
+      ]
+    },
+    {
+      "id": "medal-missiles-built-3",
+      "name": "Missiles: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-06-missiles"
+      ]
+    },
+    {
+      "id": "medal-missiles-defeated-1",
+      "name": "Missiles: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-06-missiles"
+      ]
+    },
+    {
+      "id": "medal-missiles-defeated-2",
+      "name": "Missiles: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-06-missiles"
+      ]
+    },
+    {
+      "id": "medal-missiles-defeated-3",
+      "name": "Missiles: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-06-missiles"
+      ]
+    },
+    {
+      "id": "medal-rig-built-1",
+      "name": "Rig: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-07-rig"
+      ]
+    },
+    {
+      "id": "medal-rig-built-2",
+      "name": "Rig: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-07-rig"
+      ]
+    },
+    {
+      "id": "medal-rig-built-3",
+      "name": "Rig: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-07-rig"
+      ]
+    },
+    {
+      "id": "medal-rig-defeated-1",
+      "name": "Rig: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-07-rig"
+      ]
+    },
+    {
+      "id": "medal-rig-defeated-2",
+      "name": "Rig: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-07-rig"
+      ]
+    },
+    {
+      "id": "medal-rig-defeated-3",
+      "name": "Rig: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-07-rig"
+      ]
+    },
+    {
+      "id": "medal-fighter-built-1",
+      "name": "Fighter: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-09-fighter"
+      ]
+    },
+    {
+      "id": "medal-fighter-built-2",
+      "name": "Fighter: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-09-fighter"
+      ]
+    },
+    {
+      "id": "medal-fighter-built-3",
+      "name": "Fighter: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-09-fighter"
+      ]
+    },
+    {
+      "id": "medal-fighter-defeated-1",
+      "name": "Fighter: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-09-fighter"
+      ]
+    },
+    {
+      "id": "medal-fighter-defeated-2",
+      "name": "Fighter: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-09-fighter"
+      ]
+    },
+    {
+      "id": "medal-fighter-defeated-3",
+      "name": "Fighter: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-09-fighter"
+      ]
+    },
+    {
+      "id": "medal-bomber-built-1",
+      "name": "Bomber: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-09-bomber"
+      ]
+    },
+    {
+      "id": "medal-bomber-built-2",
+      "name": "Bomber: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-09-bomber"
+      ]
+    },
+    {
+      "id": "medal-bomber-built-3",
+      "name": "Bomber: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-09-bomber"
+      ]
+    },
+    {
+      "id": "medal-bomber-defeated-1",
+      "name": "Bomber: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-09-bomber"
+      ]
+    },
+    {
+      "id": "medal-bomber-defeated-2",
+      "name": "Bomber: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-09-bomber"
+      ]
+    },
+    {
+      "id": "medal-bomber-defeated-3",
+      "name": "Bomber: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-09-bomber"
+      ]
+    },
+    {
+      "id": "medal-duster-built-1",
+      "name": "Duster: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-08-duster"
+      ]
+    },
+    {
+      "id": "medal-duster-built-2",
+      "name": "Duster: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-08-duster"
+      ]
+    },
+    {
+      "id": "medal-duster-built-3",
+      "name": "Duster: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-08-duster"
+      ]
+    },
+    {
+      "id": "medal-duster-defeated-1",
+      "name": "Duster: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-08-duster"
+      ]
+    },
+    {
+      "id": "medal-duster-defeated-2",
+      "name": "Duster: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-08-duster"
+      ]
+    },
+    {
+      "id": "medal-duster-defeated-3",
+      "name": "Duster: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-08-duster"
+      ]
+    },
+    {
+      "id": "medal-seaplane-built-1",
+      "name": "Seaplane: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-10-seaplane"
+      ]
+    },
+    {
+      "id": "medal-seaplane-built-2",
+      "name": "Seaplane: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-10-seaplane"
+      ]
+    },
+    {
+      "id": "medal-seaplane-built-3",
+      "name": "Seaplane: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-10-seaplane"
+      ]
+    },
+    {
+      "id": "medal-seaplane-defeated-1",
+      "name": "Seaplane: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-10-seaplane"
+      ]
+    },
+    {
+      "id": "medal-seaplane-defeated-2",
+      "name": "Seaplane: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-10-seaplane"
+      ]
+    },
+    {
+      "id": "medal-seaplane-defeated-3",
+      "name": "Seaplane: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-10-seaplane"
+      ]
+    },
+    {
+      "id": "medal-b-copter-built-1",
+      "name": "B Copter: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-08-b-copter"
+      ]
+    },
+    {
+      "id": "medal-b-copter-built-2",
+      "name": "B Copter: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-08-b-copter"
+      ]
+    },
+    {
+      "id": "medal-b-copter-built-3",
+      "name": "B Copter: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-08-b-copter"
+      ]
+    },
+    {
+      "id": "medal-b-copter-defeated-1",
+      "name": "B Copter: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-08-b-copter"
+      ]
+    },
+    {
+      "id": "medal-b-copter-defeated-2",
+      "name": "B Copter: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-08-b-copter"
+      ]
+    },
+    {
+      "id": "medal-b-copter-defeated-3",
+      "name": "B Copter: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-08-b-copter"
+      ]
+    },
+    {
+      "id": "medal-t-copter-built-1",
+      "name": "T Copter: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-07-t-copter"
+      ]
+    },
+    {
+      "id": "medal-t-copter-built-2",
+      "name": "T Copter: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-07-t-copter"
+      ]
+    },
+    {
+      "id": "medal-t-copter-built-3",
+      "name": "T Copter: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-07-t-copter"
+      ]
+    },
+    {
+      "id": "medal-t-copter-defeated-1",
+      "name": "T Copter: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-07-t-copter"
+      ]
+    },
+    {
+      "id": "medal-t-copter-defeated-2",
+      "name": "T Copter: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-07-t-copter"
+      ]
+    },
+    {
+      "id": "medal-t-copter-defeated-3",
+      "name": "T Copter: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-07-t-copter"
+      ]
+    },
+    {
+      "id": "medal-battleship-built-1",
+      "name": "Battleship: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-11-battleship"
+      ]
+    },
+    {
+      "id": "medal-battleship-built-2",
+      "name": "Battleship: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-11-battleship"
+      ]
+    },
+    {
+      "id": "medal-battleship-built-3",
+      "name": "Battleship: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-11-battleship"
+      ]
+    },
+    {
+      "id": "medal-battleship-defeated-1",
+      "name": "Battleship: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-11-battleship"
+      ]
+    },
+    {
+      "id": "medal-battleship-defeated-2",
+      "name": "Battleship: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-11-battleship"
+      ]
+    },
+    {
+      "id": "medal-battleship-defeated-3",
+      "name": "Battleship: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-11-battleship"
+      ]
+    },
+    {
+      "id": "medal-carrier-built-1",
+      "name": "Carrier: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-10-carrier"
+      ]
+    },
+    {
+      "id": "medal-carrier-built-2",
+      "name": "Carrier: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-10-carrier"
+      ]
+    },
+    {
+      "id": "medal-carrier-built-3",
+      "name": "Carrier: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-10-carrier"
+      ]
+    },
+    {
+      "id": "medal-carrier-defeated-1",
+      "name": "Carrier: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-10-carrier"
+      ]
+    },
+    {
+      "id": "medal-carrier-defeated-2",
+      "name": "Carrier: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-10-carrier"
+      ]
+    },
+    {
+      "id": "medal-carrier-defeated-3",
+      "name": "Carrier: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-10-carrier"
+      ]
+    },
+    {
+      "id": "medal-submarine-built-1",
+      "name": "Submarine: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-12-submarine"
+      ]
+    },
+    {
+      "id": "medal-submarine-built-2",
+      "name": "Submarine: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-12-submarine"
+      ]
+    },
+    {
+      "id": "medal-submarine-built-3",
+      "name": "Submarine: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-12-submarine"
+      ]
+    },
+    {
+      "id": "medal-submarine-defeated-1",
+      "name": "Submarine: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-12-submarine"
+      ]
+    },
+    {
+      "id": "medal-submarine-defeated-2",
+      "name": "Submarine: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-12-submarine"
+      ]
+    },
+    {
+      "id": "medal-submarine-defeated-3",
+      "name": "Submarine: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-12-submarine"
+      ]
+    },
+    {
+      "id": "medal-cruiser-built-1",
+      "name": "Cruiser: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-11-cruiser"
+      ]
+    },
+    {
+      "id": "medal-cruiser-built-2",
+      "name": "Cruiser: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-11-cruiser"
+      ]
+    },
+    {
+      "id": "medal-cruiser-built-3",
+      "name": "Cruiser: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-11-cruiser"
+      ]
+    },
+    {
+      "id": "medal-cruiser-defeated-1",
+      "name": "Cruiser: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-11-cruiser"
+      ]
+    },
+    {
+      "id": "medal-cruiser-defeated-2",
+      "name": "Cruiser: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-11-cruiser"
+      ]
+    },
+    {
+      "id": "medal-cruiser-defeated-3",
+      "name": "Cruiser: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-11-cruiser"
+      ]
+    },
+    {
+      "id": "medal-lander-built-1",
+      "name": "Lander: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-12-lander"
+      ]
+    },
+    {
+      "id": "medal-lander-built-2",
+      "name": "Lander: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-12-lander"
+      ]
+    },
+    {
+      "id": "medal-lander-built-3",
+      "name": "Lander: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-12-lander"
+      ]
+    },
+    {
+      "id": "medal-lander-defeated-1",
+      "name": "Lander: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-12-lander"
+      ]
+    },
+    {
+      "id": "medal-lander-defeated-2",
+      "name": "Lander: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-12-lander"
+      ]
+    },
+    {
+      "id": "medal-lander-defeated-3",
+      "name": "Lander: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-12-lander"
+      ]
+    },
+    {
+      "id": "medal-gunboat-built-1",
+      "name": "Gunboat: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-12-gunboat"
+      ]
+    },
+    {
+      "id": "medal-gunboat-built-2",
+      "name": "Gunboat: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-12-gunboat"
+      ]
+    },
+    {
+      "id": "medal-gunboat-built-3",
+      "name": "Gunboat: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-12-gunboat"
+      ]
+    },
+    {
+      "id": "medal-gunboat-defeated-1",
+      "name": "Gunboat: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-12-gunboat"
+      ]
+    },
+    {
+      "id": "medal-gunboat-defeated-2",
+      "name": "Gunboat: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-12-gunboat"
+      ]
+    },
+    {
+      "id": "medal-gunboat-defeated-3",
+      "name": "Gunboat: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-12-gunboat"
+      ]
+    },
+    {
+      "id": "medal-anti-tank-built-1",
+      "name": "Anti-Tank: produced: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-05-anti-tank"
+      ]
+    },
+    {
+      "id": "medal-anti-tank-built-2",
+      "name": "Anti-Tank: produced: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-05-anti-tank"
+      ]
+    },
+    {
+      "id": "medal-anti-tank-built-3",
+      "name": "Anti-Tank: produced: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-05-anti-tank"
+      ]
+    },
+    {
+      "id": "medal-anti-tank-defeated-1",
+      "name": "Anti-Tank: destroyed: 50",
+      "desc": "Records goal 1 of 3.",
+      "steps": [
+        "m06-units-05-anti-tank"
+      ]
+    },
+    {
+      "id": "medal-anti-tank-defeated-2",
+      "name": "Anti-Tank: destroyed: 100",
+      "desc": "Records goal 2 of 3.",
+      "steps": [
+        "m06-units-05-anti-tank"
+      ]
+    },
+    {
+      "id": "medal-anti-tank-defeated-3",
+      "name": "Anti-Tank: destroyed: 200",
+      "desc": "Records goal 3 of 3.",
+      "steps": [
+        "m06-units-05-anti-tank"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "s-rank-c1",
+      "name": "S rank: Days of Ruin",
+      "desc": "Hard mission 1",
+      "steps": [
+        "c01-days-of-ruin-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c2",
+      "name": "S rank: A Single Life",
+      "desc": "Hard mission 2",
+      "steps": [
+        "c02-a-single-life-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c3",
+      "name": "S rank: Freehaven",
+      "desc": "Hard mission 3",
+      "steps": [
+        "c03-freehaven-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c4",
+      "name": "S rank: Concealed in Dark",
+      "desc": "Hard mission 4",
+      "steps": [
+        "c04-concealed-in-dark-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c5",
+      "name": "S rank: New Allies",
+      "desc": "Hard mission 5",
+      "steps": [
+        "c05-new-allies-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c6",
+      "name": "S rank: Fear Experiment",
+      "desc": "Hard mission 6",
+      "steps": [
+        "c06-fear-experiment-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c7",
+      "name": "S rank: A Kind of Home",
+      "desc": "Hard mission 7",
+      "steps": [
+        "c07-a-kind-of-home-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c8",
+      "name": "S rank: A New Threat",
+      "desc": "Hard mission 8",
+      "steps": [
+        "c08-a-new-threat-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c9",
+      "name": "S rank: Almost Home",
+      "desc": "Hard mission 9",
+      "steps": [
+        "c09-almost-home-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c10",
+      "name": "S rank: Final Destination",
+      "desc": "Hard mission 10",
+      "steps": [
+        "c10-final-destination-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c11",
+      "name": "S rank: A Storm Brews",
+      "desc": "Hard mission 11",
+      "steps": [
+        "c11-a-storm-brews-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c12",
+      "name": "S rank: History of Hate",
+      "desc": "Hard mission 12",
+      "steps": [
+        "c12-history-of-hate-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c13",
+      "name": "S rank: Greyfield Strikes",
+      "desc": "Hard mission 13",
+      "steps": [
+        "c13-greyfield-strikes-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c14",
+      "name": "S rank: A Valiant Past",
+      "desc": "Hard mission 14",
+      "steps": [
+        "c14-a-valiant-past-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c15",
+      "name": "S rank: A Hero's Farewell",
+      "desc": "Hard mission 15",
+      "steps": [
+        "c15-a-heros-farewell-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c16",
+      "name": "S rank: Icy Retreat",
+      "desc": "Hard mission 16",
+      "steps": [
+        "c16-icy-retreat-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c17",
+      "name": "S rank: Hope Rising",
+      "desc": "Hard mission 17",
+      "steps": [
+        "c17-hope-rising-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c18",
+      "name": "S rank: Two-Headed Wolf",
+      "desc": "Hard mission 18",
+      "steps": [
+        "c18-two-headed-wolf-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c19",
+      "name": "S rank: Biological Terrors",
+      "desc": "Hard mission 19",
+      "steps": [
+        "c19-biological-terrors-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c20",
+      "name": "S rank: Renewed Bonds",
+      "desc": "Hard mission 20",
+      "steps": [
+        "c20-renewed-bonds-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c21",
+      "name": "S rank: Panic in the Ranks",
+      "desc": "Hard mission 21",
+      "steps": [
+        "c21-panic-in-the-ranks-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c22",
+      "name": "S rank: Salvation",
+      "desc": "Hard mission 22",
+      "steps": [
+        "c22-salvation-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c23",
+      "name": "S rank: Waylon Flies Again",
+      "desc": "Hard mission 23",
+      "steps": [
+        "c23-waylon-flies-again-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c24",
+      "name": "S rank: Lin's Gambit",
+      "desc": "Hard mission 24",
+      "steps": [
+        "c24-lins-gambit-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c25",
+      "name": "S rank: The Great Owl",
+      "desc": "Hard mission 25",
+      "steps": [
+        "c25-the-great-owl-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c26",
+      "name": "S rank: Sacrificial Lamb",
+      "desc": "Hard mission 26",
+      "steps": [
+        "c26-sacrificial-lamb-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c27",
+      "name": "S rank: Crash Landing",
+      "desc": "Hard mission 27",
+      "steps": [
+        "c27-crash-landing-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c28",
+      "name": "S rank: Lab Rats",
+      "desc": "Hard mission 28",
+      "steps": [
+        "c28-lab-rats-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c29",
+      "name": "S rank: Meaning of Life",
+      "desc": "Hard mission 29",
+      "steps": [
+        "c29-meaning-of-life-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-c30",
+      "name": "S rank: Sunrise",
+      "desc": "Hard mission 30",
+      "steps": [
+        "c30-sunrise-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t1",
+      "name": "S rank: Metro Island",
+      "desc": "Hard Trial Map 1",
+      "steps": [
+        "t01-metro-island-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t2",
+      "name": "S rank: Forest Aflame",
+      "desc": "Hard Trial Map 2",
+      "steps": [
+        "t02-forest-aflame-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t3",
+      "name": "S rank: Mountain Pass",
+      "desc": "Hard Trial Map 3",
+      "steps": [
+        "t03-mountain-pass-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t4",
+      "name": "S rank: Land's End",
+      "desc": "Hard Trial Map 4",
+      "steps": [
+        "t04-lands-end-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t5",
+      "name": "S rank: Shade Coast",
+      "desc": "Hard Trial Map 5",
+      "steps": [
+        "t05-shade-coast-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t6",
+      "name": "S rank: Megalopolis",
+      "desc": "Hard Trial Map 6",
+      "steps": [
+        "t06-megalopolis-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t7",
+      "name": "S rank: Fire & Water",
+      "desc": "Hard Trial Map 7",
+      "steps": [
+        "t07-fire-and-water-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t8",
+      "name": "S rank: Metro Map",
+      "desc": "Hard Trial Map 8",
+      "steps": [
+        "t08-metro-map-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t9",
+      "name": "S rank: Clear Island",
+      "desc": "Hard Trial Map 9",
+      "steps": [
+        "t09-clear-island-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t10",
+      "name": "S rank: Lost Basin",
+      "desc": "Hard Trial Map 10",
+      "steps": [
+        "t10-lost-basin-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t11",
+      "name": "S rank: Duo Falls",
+      "desc": "Hard Trial Map 11",
+      "steps": [
+        "t11-duo-falls-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t12",
+      "name": "S rank: Slime Cove",
+      "desc": "Hard Trial Map 12",
+      "steps": [
+        "t12-slime-cove-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t13",
+      "name": "S rank: Star Islands",
+      "desc": "Hard Trial Map 13",
+      "steps": [
+        "t13-star-islands-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t14",
+      "name": "S rank: Eerie Lake",
+      "desc": "Hard Trial Map 14",
+      "steps": [
+        "t14-eerie-lake-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t15",
+      "name": "S rank: Fortress Isle",
+      "desc": "Hard Trial Map 15",
+      "steps": [
+        "t15-fortress-isle-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t16",
+      "name": "S rank: Peril Maze",
+      "desc": "Hard Trial Map 16",
+      "steps": [
+        "t16-peril-maze-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t17",
+      "name": "S rank: Last Mission",
+      "desc": "Hard Trial Map 17",
+      "steps": [
+        "t17-last-mission-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t18",
+      "name": "S rank: Watery Downs",
+      "desc": "Hard Trial Map 18",
+      "steps": [
+        "t18-watery-downs-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t19",
+      "name": "S rank: Meaning of Life",
+      "desc": "Hard Trial Map 19",
+      "steps": [
+        "t19-meaning-of-life-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t20",
+      "name": "S rank: Ring Islands",
+      "desc": "Hard Trial Map 20",
+      "steps": [
+        "t20-ring-islands-2-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t21",
+      "name": "S rank: Bounty River",
+      "desc": "Hard Trial Map 21",
+      "steps": [
+        "t21-bounty-river-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t22",
+      "name": "S rank: Risky Duo",
+      "desc": "Hard Trial Map 22",
+      "steps": [
+        "t22-risky-duo-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t23",
+      "name": "S rank: Rivers Four",
+      "desc": "Hard Trial Map 23",
+      "steps": [
+        "t23-rivers-four-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t24",
+      "name": "S rank: Final Battle",
+      "desc": "Hard Trial Map 24",
+      "steps": [
+        "t24-final-battle-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t25",
+      "name": "S rank: Comb Map",
+      "desc": "Hard Trial Map 25",
+      "steps": [
+        "t25-comb-map-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t26",
+      "name": "S rank: Destiny Ocean",
+      "desc": "Hard Trial Map 26",
+      "steps": [
+        "t26-destiny-ocean-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t27",
+      "name": "S rank: Web River",
+      "desc": "Hard Trial Map 27",
+      "steps": [
+        "t27-web-river-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t28",
+      "name": "S rank: The Ring",
+      "desc": "Hard Trial Map 28",
+      "steps": [
+        "t28-the-ring-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t29",
+      "name": "S rank: Strong Land",
+      "desc": "Hard Trial Map 29",
+      "steps": [
+        "t29-strong-land-s-rank"
+      ]
+    },
+    {
+      "id": "s-rank-t30",
+      "name": "S rank: Axle Roads",
+      "desc": "Hard Trial Map 30",
+      "steps": [
+        "t30-axle-roads-s-rank"
+      ]
+    },
+    {
+      "id": "co-will",
+      "name": "Commander: Will",
+      "desc": "Clear mission 1.",
+      "steps": [
+        "c01-days-of-ruin-win"
+      ]
+    },
+    {
+      "id": "co-brenner",
+      "name": "Commander: Brenner",
+      "desc": "Clear mission 1.",
+      "steps": [
+        "c01-days-of-ruin-win"
+      ]
+    },
+    {
+      "id": "co-lin",
+      "name": "Commander: Lin",
+      "desc": "Clear mission 1.",
+      "steps": [
+        "c01-days-of-ruin-win"
+      ]
+    },
+    {
+      "id": "co-isabella",
+      "name": "Commander: Isabella",
+      "desc": "Clear mission 2.",
+      "steps": [
+        "c02-a-single-life-win"
+      ]
+    },
+    {
+      "id": "co-the-beast",
+      "name": "Commander: The Beast",
+      "desc": "Clear mission 10.",
+      "steps": [
+        "c10-final-destination-win"
+      ]
+    },
+    {
+      "id": "co-tasha",
+      "name": "Commander: Tasha",
+      "desc": "Clear mission 17.",
+      "steps": [
+        "c17-hope-rising-win"
+      ]
+    },
+    {
+      "id": "co-gage",
+      "name": "Commander: Gage",
+      "desc": "Clear mission 17.",
+      "steps": [
+        "c17-hope-rising-win"
+      ]
+    },
+    {
+      "id": "co-forsythe",
+      "name": "Commander: Forsythe",
+      "desc": "Clear mission 17.",
+      "steps": [
+        "c17-hope-rising-win"
+      ]
+    },
+    {
+      "id": "co-davis",
+      "name": "Commander: Davis",
+      "desc": "Clear mission 22.",
+      "steps": [
+        "c22-salvation-2-win"
+      ]
+    },
+    {
+      "id": "co-fanatic",
+      "name": "Commander: Fanatic",
+      "desc": "Clear mission 22.",
+      "steps": [
+        "c22-salvation-2-win"
+      ]
+    },
+    {
+      "id": "co-waylon",
+      "name": "Commander: Waylon",
+      "desc": "Clear mission 23.",
+      "steps": [
+        "c23-waylon-flies-again-win"
+      ]
+    },
+    {
+      "id": "co-greyfield",
+      "name": "Commander: Greyfield",
+      "desc": "Clear mission 24.",
+      "steps": [
+        "c24-lins-gambit-win"
+      ]
+    },
+    {
+      "id": "co-penny",
+      "name": "Commander: Penny",
+      "desc": "Clear mission 27.",
+      "steps": [
+        "c27-crash-landing-win"
+      ]
+    },
+    {
+      "id": "co-tabitha",
+      "name": "Commander: Tabitha",
+      "desc": "Clear mission 29.",
+      "steps": [
+        "c29-meaning-of-life-2-win"
+      ]
+    },
+    {
+      "id": "co-cyrus",
+      "name": "Commander: Cyrus",
+      "desc": "Clear mission 30.",
+      "steps": [
+        "c30-sunrise-2-win"
+      ]
+    },
+    {
+      "id": "co-caulder",
+      "name": "Commander: Caulder",
+      "desc": "Clear mission 30.",
+      "steps": [
+        "c30-sunrise-2-win"
+      ]
+    },
+    {
+      "id": "co-secret-1",
+      "name": "Secret commander 1",
+      "desc": "How this commander opens is not known.",
+      "steps": [
+        "m01-farm-maps-secret-commanders"
+      ]
+    },
+    {
+      "id": "co-secret-2",
+      "name": "Secret commander 2",
+      "desc": "How this commander opens is not known.",
+      "steps": [
+        "m01-farm-maps-secret-commanders"
+      ]
+    },
+    {
+      "id": "co-secret-3",
+      "name": "Secret commander 3",
+      "desc": "How this commander opens is not known.",
+      "steps": [
+        "m01-farm-maps-secret-commanders"
+      ]
+    },
+    {
+      "id": "co-secret-4",
+      "name": "Secret commander 4",
+      "desc": "How this commander opens is not known.",
+      "steps": [
+        "m01-farm-maps-secret-commanders"
+      ]
+    },
+    {
+      "id": "large-medal-time",
+      "name": "Large medal: Time",
+      "desc": "Play time goals.",
+      "steps": [
+        "m16-final-check-time"
+      ]
+    },
+    {
+      "id": "large-medal-s-rank",
+      "name": "Large medal: S Rank",
+      "desc": "S rank goals.",
+      "steps": [
+        "m12-rank-s-2-128"
+      ]
+    },
+    {
+      "id": "large-medal-production",
+      "name": "Large medal: Units Production",
+      "desc": "Goals for units produced.",
+      "steps": [
+        "m06-units-12-large-medals"
+      ]
+    },
+    {
+      "id": "large-medal-destroyed",
+      "name": "Large medal: Units Destroyed",
+      "desc": "Goals for units destroyed.",
+      "steps": [
+        "m06-units-12-large-medals"
+      ]
+    },
+    {
+      "id": "large-medal-multiplayer",
+      "name": "Large medal: Multiplayer",
+      "desc": "Multiplayer goals.",
+      "excluded": "Needs a second DS and game card or Wi-Fi, which this guide excludes (owner, 2026-12-23)"
+    },
+    {
+      "id": "large-medal-played",
+      "name": "Large medal: Maps Played",
+      "desc": "Battles started.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "large-medal-cleared",
+      "name": "Large medal: Maps Cleared",
+      "desc": "Battles completed.",
+      "steps": [
+        "m03-wins-and-defeats-1-check"
+      ]
+    },
+    {
+      "id": "large-medal-gun",
+      "name": "Large medal: Gun",
+      "desc": "Talon Guns and meteors.",
+      "steps": [
+        "m14-meteors-field"
+      ]
+    }
+  ]
 }

@@ -4,19 +4,19 @@
   "title": "Advance Wars: Days of Ruin+ ~ The Dawn After Ashes",
   "series": "advance-wars",
   "platform": "nds",
-  "edition": "North American base with The Dawn After Ashes",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "Nintendo DS, North American release with The Dawn After Ashes γ10.0",
+  "status": "complete",
+  "writtenThrough": "m16-final-check",
   "goal": "full-100",
   "device": {
-    "runsVia": "DS emulator on Steam Deck",
+    "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",
     "compat": "unknown",
-    "notes": "Device setup is pending verification.",
+    "notes": "Same setup as the original. No report of this hack on the Deck was found.",
     "verified": false
   },
   "difficulty": {
-    "setting": "Replacement Hard Campaign",
-    "notes": ""
+    "setting": "Hard, with an S rank on every map",
+    "notes": "The hack adds a Hard set of maps. All three Gameplay settings stay on Plus. An S rank needs 300 of 450 points."
   },
   "theme": {
     "family": "advance-wars"
@@ -25,27 +25,342 @@
     "of": "advance-wars-days-of-ruin",
     "ofTitle": "Advance Wars: Days of Ruin",
     "label": "The Dawn After Ashes",
-    "summary": "Replacement Hard Campaign with new officers and unit changes.",
+    "summary": "Hard campaign with 30 missions, 30 Trial Maps, new playable commanders and rebalanced units.",
     "order": 1
   },
   "mods": [],
   "phases": [
     "00-setup",
-    "01-campaign-arc-1",
-    "02-campaign-arc-2",
-    "03-campaign-arc-3",
-    "04-campaign-arc-4",
-    "05-trial-maps",
-    "06-records"
+    "c01-days-of-ruin",
+    "c02-a-single-life",
+    "c03-freehaven",
+    "c04-concealed-in-dark",
+    "c05-new-allies",
+    "c06-fear-experiment",
+    "c07-a-kind-of-home",
+    "c08-a-new-threat",
+    "c09-almost-home",
+    "c10-final-destination",
+    "c11-a-storm-brews",
+    "c12-history-of-hate",
+    "c13-greyfield-strikes",
+    "c14-a-valiant-past",
+    "c15-a-heros-farewell",
+    "c16-icy-retreat",
+    "c17-hope-rising",
+    "c18-two-headed-wolf",
+    "c19-biological-terrors",
+    "c20-renewed-bonds",
+    "c21-panic-in-the-ranks-1",
+    "c21-panic-in-the-ranks-2",
+    "c22-salvation-1",
+    "c22-salvation-2",
+    "c23-waylon-flies-again",
+    "c24-lins-gambit",
+    "c25-the-great-owl",
+    "c26-sacrificial-lamb-1",
+    "c26-sacrificial-lamb-2",
+    "c27-crash-landing",
+    "c28-lab-rats",
+    "c29-meaning-of-life-1",
+    "c29-meaning-of-life-2",
+    "c30-sunrise-1",
+    "c30-sunrise-2",
+    "t24-final-battle",
+    "t23-rivers-four",
+    "t22-risky-duo",
+    "t21-bounty-river",
+    "t18-watery-downs",
+    "t17-last-mission",
+    "t16-peril-maze",
+    "t15-fortress-isle",
+    "t27-web-river",
+    "t28-the-ring",
+    "t19-meaning-of-life",
+    "t20-ring-islands-1",
+    "t20-ring-islands-2",
+    "t10-lost-basin",
+    "t13-star-islands",
+    "t01-metro-island",
+    "t11-duo-falls",
+    "n11-star-islands-normal",
+    "t07-fire-and-water",
+    "t02-forest-aflame",
+    "t14-eerie-lake",
+    "n12-intricate-map-normal",
+    "t08-metro-map",
+    "t26-destiny-ocean",
+    "t03-mountain-pass",
+    "t30-axle-roads",
+    "t09-clear-island",
+    "t25-comb-map",
+    "n16-pentagram-normal",
+    "t12-slime-cove",
+    "n09-hourglass-normal",
+    "t05-shade-coast-1",
+    "t05-shade-coast-2",
+    "t04-lands-end",
+    "t29-strong-land",
+    "t06-megalopolis",
+    "m01-farm-maps",
+    "m02-commander-battles-01",
+    "m02-commander-battles-02",
+    "m02-commander-battles-03",
+    "m02-commander-battles-04",
+    "m02-commander-battles-05",
+    "m02-commander-battles-06",
+    "m02-commander-battles-07",
+    "m02-commander-battles-08",
+    "m02-commander-battles-09",
+    "m02-commander-battles-10",
+    "m02-commander-battles-11",
+    "m02-commander-battles-12",
+    "m03-wins-and-defeats-1",
+    "m03-wins-and-defeats-2",
+    "m04-hq-captures-1",
+    "m04-hq-captures-2",
+    "m04-hq-captures-3",
+    "m04-hq-captures-4",
+    "m04-hq-captures-5",
+    "m05-property-wins-1",
+    "m05-property-wins-2",
+    "m05-property-wins-3",
+    "m06-units-01",
+    "m06-units-02",
+    "m06-units-03",
+    "m06-units-04",
+    "m06-units-05",
+    "m06-units-06",
+    "m06-units-07",
+    "m06-units-08",
+    "m06-units-09",
+    "m06-units-10",
+    "m06-units-11",
+    "m06-units-12",
+    "m07-field-actions-1",
+    "m07-field-actions-2",
+    "m07-field-actions-3",
+    "m07-field-actions-4",
+    "m08-captures-1",
+    "m08-captures-2",
+    "m08-captures-3",
+    "m09-attacks-1",
+    "m09-attacks-2",
+    "m09-attacks-3",
+    "m10-co-units-1",
+    "m10-co-units-2",
+    "m10-co-units-3",
+    "m11-rank-c-1",
+    "m11-rank-c-2",
+    "m11-rank-b-1",
+    "m11-rank-b-2",
+    "m11-rank-a-1",
+    "m11-rank-a-2",
+    "m12-rank-s-1",
+    "m12-rank-s-2",
+    "m13-talon-guns-1",
+    "m13-talon-guns-2",
+    "m13-talon-guns-3",
+    "m13-talon-guns-4",
+    "m13-talon-guns-5",
+    "m14-meteors",
+    "m15-battle-days-1",
+    "m15-battle-days-2",
+    "m15-battle-days-3",
+    "m15-battle-days-4",
+    "m16-final-check"
   ],
   "handbook": [
     "01-basics",
+    "02-dawn-after-ashes-changes",
     "02-units",
-    "03-commanders",
-    "04-trial-maps",
-    "05-records",
-    "06-version-differences"
+    "03-terrain-and-weather",
+    "04-commanders",
+    "05-scoring",
+    "06-trial-maps",
+    "07-medals"
   ],
-  "databases": [],
-  "glossary": {}
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units and damage",
+      "file": "data/units.json",
+      "summaryFields": [
+        "role",
+        "cost"
+      ],
+      "searchFields": [
+        "name",
+        "role",
+        "kind"
+      ],
+      "fields": [
+        {
+          "key": "role",
+          "label": "Use",
+          "kind": "text"
+        },
+        {
+          "key": "cost",
+          "label": "Cost",
+          "kind": "number"
+        },
+        {
+          "key": "move",
+          "label": "Movement",
+          "kind": "text"
+        },
+        {
+          "key": "range",
+          "label": "Attack range",
+          "kind": "text"
+        },
+        {
+          "key": "vision",
+          "label": "Vision",
+          "kind": "number"
+        },
+        {
+          "key": "fuel",
+          "label": "Fuel",
+          "kind": "number"
+        },
+        {
+          "key": "main",
+          "label": "Main weapon damage",
+          "kind": "text"
+        },
+        {
+          "key": "second",
+          "label": "Machine gun damage",
+          "kind": "text"
+        },
+        {
+          "key": "threats",
+          "label": "Hurt most by",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "cos",
+      "title": "Commanders",
+      "file": "data/cos.json",
+      "summaryFields": [
+        "bonus",
+        "opens"
+      ],
+      "searchFields": [
+        "name",
+        "bonus",
+        "power"
+      ],
+      "fields": [
+        {
+          "key": "bonus",
+          "label": "Bonus inside the zone",
+          "kind": "text"
+        },
+        {
+          "key": "power",
+          "label": "CO Power",
+          "kind": "text"
+        },
+        {
+          "key": "zone",
+          "label": "Zone",
+          "kind": "text"
+        },
+        {
+          "key": "best",
+          "label": "Good for",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Opens in Free Battle after",
+          "kind": "text"
+        },
+        {
+          "key": "maps",
+          "label": "You play them in",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps and day limits",
+      "file": "data/maps.json",
+      "summaryFields": [
+        "limit",
+        "co"
+      ],
+      "searchFields": [
+        "name",
+        "co",
+        "yours",
+        "others"
+      ],
+      "fields": [
+        {
+          "key": "limit",
+          "label": "100 Speed until",
+          "kind": "text"
+        },
+        {
+          "key": "full",
+          "label": "150 Speed until",
+          "kind": "text"
+        },
+        {
+          "key": "co",
+          "label": "Your commander",
+          "kind": "text"
+        },
+        {
+          "key": "yours",
+          "label": "Your units at the start",
+          "kind": "text"
+        },
+        {
+          "key": "others",
+          "label": "Other armies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "fog",
+          "label": "Fog of War",
+          "kind": "text"
+        },
+        {
+          "key": "weather",
+          "label": "Weather",
+          "kind": "text"
+        },
+        {
+          "key": "funds",
+          "label": "Funds",
+          "kind": "text"
+        },
+        {
+          "key": "size",
+          "label": "Size",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Clearing it opens on Hard",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "CO": "Commanding officer: the character who leads your army and can ride in a unit",
+    "HQ": "Headquarters: capture the enemy one to win at once",
+    "HP": "Hit points: every unit has 10 at full health",
+    "Rout": "Win by destroying every enemy unit",
+    "Plus": "The hack's own balance for commanders, units and maps, set in Options"
+  }
 }
