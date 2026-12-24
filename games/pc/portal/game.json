@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "portal",
+  "title": "Portal",
+  "series": "portal",
+  "platform": "pc",
+  "edition": "Steam, 2007 original",
+  "status": "complete",
+  "writtenThrough": "24-commentary-2",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Valve rates it Verified and ProtonDB Platinum. Not tested on the owner's Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu",
+    "notes": "The hard content is the six advanced chambers and the gold medals."
+  },
+  "theme": {
+    "family": "portal"
+  },
+  "variant": {
+    "of": "portal",
+    "ofTitle": "Portal",
+    "label": "Vanilla",
+    "summary": "The original 2007 game.",
+    "order": 0
+  },
+  "cover": "media/cover.jpg",
+  "mods": [
+    {
+      "id": "qol-mod",
+      "name": "Quality of Life Mod",
+      "aliases": [
+        "QoL Mod",
+        "Portal QoL"
+      ],
+      "version": "2.1",
+      "url": "https://gamebanana.com/mods/36419",
+      "summary": "Restored sounds and reflections, better models, and the Still Alive chambers as an optional extra.",
+      "changes": [
+        "qol",
+        "visual",
+        "new-content"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not known yet; checked at the first achievement"
+    },
+    {
+      "id": "evic",
+      "name": "Expanded Voicelines and Improved Captions",
+      "aliases": [
+        "EVIC"
+      ],
+      "version": "1.3",
+      "url": "https://gamebanana.com/mods/674858",
+      "summary": "Corrected captions and restored voice lines.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not known yet; checked at the first achievement"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-chambers-00-05",
+    "02-chambers-06-10",
+    "03-chambers-11-13",
+    "04-chambers-14-15",
+    "05-chambers-16-17",
+    "06-chambers-18-19",
+    "07-escape",
+    "08-radios-00-09",
+    "09-radios-10-15",
+    "10-radios-16-19",
+    "11-radios-escape",
+    "12-advanced-13-15",
+    "13-advanced-16-17",
+    "14-advanced-18",
+    "15-gold-portals-13-15",
+    "16-gold-portals-16-18",
+    "17-gold-time-13-15",
+    "18-gold-time-16-18",
+    "19-gold-steps-13-15",
+    "20-gold-steps-16-18",
+    "21-still-alive",
+    "21b-still-alive-2",
+    "22-still-alive-challenges",
+    "22b-still-alive-challenges-2",
+    "23-commentary-1",
+    "24-commentary-2"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-portals",
+    "03-cubes-and-pellets",
+    "04-hazards",
+    "05-flinging",
+    "06-turrets",
+    "07-rockets",
+    "08-cameras",
+    "09-radios",
+    "10-challenges",
+    "11-advanced-moves",
+    "12-achievements",
+    "13-still-alive"
+  ],
+  "databases": [],
+  "glossary": {}
+}

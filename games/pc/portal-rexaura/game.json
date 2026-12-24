@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "portal-rexaura",
+  "title": "Portal: Rexaura",
+  "series": "portal",
+  "platform": "pc",
+  "edition": "Steam, free mod",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Valve rates it Playable: the default controls do not work fully. Not tested on the owner's Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Not researched yet",
+    "notes": "Research starts once the game is installed."
+  },
+  "theme": {
+    "family": "portal"
+  },
+  "variant": {
+    "of": "portal",
+    "ofTitle": "Portal",
+    "label": "Rexaura",
+    "summary": "A separate campaign of 20 chambers built around energy pellets, for people who have finished Portal.",
+    "order": 1
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

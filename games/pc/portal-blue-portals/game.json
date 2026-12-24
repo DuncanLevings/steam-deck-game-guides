@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "portal-blue-portals",
+  "title": "Portal: Blue Portals",
+  "series": "portal",
+  "platform": "pc",
+  "edition": "Mod for the Steam version",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Not researched yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Not researched yet",
+    "notes": "Research starts once the mod is installed."
+  },
+  "theme": {
+    "family": "portal"
+  },
+  "variant": {
+    "of": "portal",
+    "ofTitle": "Portal",
+    "label": "Blue Portals",
+    "summary": "A separate campaign where you only control the blue portal.",
+    "order": 2
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

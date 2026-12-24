@@ -1,0 +1,796 @@
+{
+  "achievements": [
+    {
+      "id": "ach-lab-rat",
+      "name": "Lab Rat",
+      "desc": "Get the full portal gun in chamber 11",
+      "steps": []
+    },
+    {
+      "id": "ach-fratricide",
+      "name": "Fratricide",
+      "desc": "Finish the incinerator scene in chamber 17",
+      "steps": []
+    },
+    {
+      "id": "ach-partygoer",
+      "name": "Partygoer",
+      "desc": "Escape the fire pit at the end of chamber 19",
+      "steps": []
+    },
+    {
+      "id": "ach-heartbreaker",
+      "name": "Heartbreaker",
+      "desc": "Finish the game",
+      "steps": []
+    },
+    {
+      "id": "ach-terminal-velocity",
+      "name": "Terminal Velocity",
+      "desc": "Fall 30,000 feet without stopping",
+      "steps": []
+    },
+    {
+      "id": "ach-long-jump",
+      "name": "Long Jump",
+      "desc": "Travel 300 feet in one jump",
+      "steps": []
+    },
+    {
+      "id": "ach-cupcake",
+      "name": "Cupcake",
+      "desc": "Finish two advanced chambers",
+      "steps": []
+    },
+    {
+      "id": "ach-fruitcake",
+      "name": "Fruitcake",
+      "desc": "Finish four advanced chambers",
+      "steps": []
+    },
+    {
+      "id": "ach-vanilla-crazy-cake",
+      "name": "Vanilla Crazy Cake",
+      "desc": "Finish all six advanced chambers",
+      "steps": []
+    },
+    {
+      "id": "ach-basic-science",
+      "name": "Basic Science",
+      "desc": "Bronze or better on all 18 challenges",
+      "steps": []
+    },
+    {
+      "id": "ach-rocket-science",
+      "name": "Rocket Science",
+      "desc": "Silver or better on all 18 challenges",
+      "steps": []
+    },
+    {
+      "id": "ach-aperture-science",
+      "name": "Aperture Science",
+      "desc": "Gold on all 18 challenges",
+      "steps": []
+    },
+    {
+      "id": "ach-camera-shy",
+      "name": "Camera Shy",
+      "desc": "Knock all 33 cameras that can be detached off their walls in one playthrough",
+      "steps": []
+    },
+    {
+      "id": "ach-friendly-fire",
+      "name": "Friendly Fire",
+      "desc": "Knock one turret over with another",
+      "steps": []
+    },
+    {
+      "id": "ach-transmission-received",
+      "name": "Transmission Received",
+      "desc": "Carry all 26 radios to their signal spots",
+      "steps": []
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "gold-13-portals",
+      "group": "Gold medals",
+      "name": "Chamber 13, least portals: 4 portals or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-13-steps",
+      "group": "Gold medals",
+      "name": "Chamber 13, least steps: 10 steps or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-13-time",
+      "group": "Gold medals",
+      "name": "Chamber 13, least time: 19 seconds or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-14-portals",
+      "group": "Gold medals",
+      "name": "Chamber 14, least portals: 2 portals or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-14-steps",
+      "group": "Gold medals",
+      "name": "Chamber 14, least steps: 10 steps or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-14-time",
+      "group": "Gold medals",
+      "name": "Chamber 14, least time: 10 seconds or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-15-portals",
+      "group": "Gold medals",
+      "name": "Chamber 15, least portals: 14 portals or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-15-steps",
+      "group": "Gold medals",
+      "name": "Chamber 15, least steps: 55 steps or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-15-time",
+      "group": "Gold medals",
+      "name": "Chamber 15, least time: 54 seconds or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-16-portals",
+      "group": "Gold medals",
+      "name": "Chamber 16, least portals: 2 portals or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-16-steps",
+      "group": "Gold medals",
+      "name": "Chamber 16, least steps: 40 steps or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-16-time",
+      "group": "Gold medals",
+      "name": "Chamber 16, least time: 52 seconds or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-17-portals",
+      "group": "Gold medals",
+      "name": "Chamber 17, least portals: 2 portals or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-17-steps",
+      "group": "Gold medals",
+      "name": "Chamber 17, least steps: 150 steps or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-17-time",
+      "group": "Gold medals",
+      "name": "Chamber 17, least time: 87 seconds or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-18-portals",
+      "group": "Gold medals",
+      "name": "Chamber 18, least portals: 16 portals or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-18-steps",
+      "group": "Gold medals",
+      "name": "Chamber 18, least steps: 85 steps or fewer",
+      "steps": []
+    },
+    {
+      "id": "gold-18-time",
+      "group": "Gold medals",
+      "name": "Chamber 18, least time: 73 seconds or fewer",
+      "steps": []
+    },
+    {
+      "id": "advanced-13",
+      "group": "Advanced chambers",
+      "name": "Advanced chamber 13",
+      "steps": []
+    },
+    {
+      "id": "advanced-14",
+      "group": "Advanced chambers",
+      "name": "Advanced chamber 14",
+      "steps": []
+    },
+    {
+      "id": "advanced-15",
+      "group": "Advanced chambers",
+      "name": "Advanced chamber 15",
+      "steps": []
+    },
+    {
+      "id": "advanced-16",
+      "group": "Advanced chambers",
+      "name": "Advanced chamber 16",
+      "steps": []
+    },
+    {
+      "id": "advanced-17",
+      "group": "Advanced chambers",
+      "name": "Advanced chamber 17",
+      "steps": []
+    },
+    {
+      "id": "advanced-18",
+      "group": "Advanced chambers",
+      "name": "Advanced chamber 18",
+      "steps": []
+    },
+    {
+      "id": "camera-01",
+      "group": "Security cameras",
+      "name": "Camera 1 (chamber 02)",
+      "steps": []
+    },
+    {
+      "id": "camera-02",
+      "group": "Security cameras",
+      "name": "Camera 2 (chamber 02)",
+      "steps": []
+    },
+    {
+      "id": "camera-03",
+      "group": "Security cameras",
+      "name": "Camera 3 (chamber 02)",
+      "steps": []
+    },
+    {
+      "id": "camera-04",
+      "group": "Security cameras",
+      "name": "Camera 4 (chamber 03)",
+      "steps": []
+    },
+    {
+      "id": "camera-05",
+      "group": "Security cameras",
+      "name": "Camera 5 (chamber 03)",
+      "steps": []
+    },
+    {
+      "id": "camera-06",
+      "group": "Security cameras",
+      "name": "Camera 6 (chamber 03)",
+      "steps": []
+    },
+    {
+      "id": "camera-07",
+      "group": "Security cameras",
+      "name": "Camera 7 (chamber 04)",
+      "steps": []
+    },
+    {
+      "id": "camera-08",
+      "group": "Security cameras",
+      "name": "Camera 8 (chamber 04)",
+      "steps": []
+    },
+    {
+      "id": "camera-09",
+      "group": "Security cameras",
+      "name": "Camera 9 (chamber 05)",
+      "steps": []
+    },
+    {
+      "id": "camera-10",
+      "group": "Security cameras",
+      "name": "Camera 10 (chamber 05)",
+      "steps": []
+    },
+    {
+      "id": "camera-11",
+      "group": "Security cameras",
+      "name": "Camera 11 (chamber 05)",
+      "steps": []
+    },
+    {
+      "id": "camera-12",
+      "group": "Security cameras",
+      "name": "Camera 12 (chamber 10)",
+      "steps": []
+    },
+    {
+      "id": "camera-13",
+      "group": "Security cameras",
+      "name": "Camera 13 (chamber 11)",
+      "steps": []
+    },
+    {
+      "id": "camera-14",
+      "group": "Security cameras",
+      "name": "Camera 14 (chamber 13)",
+      "steps": []
+    },
+    {
+      "id": "camera-15",
+      "group": "Security cameras",
+      "name": "Camera 15 (chamber 13)",
+      "steps": []
+    },
+    {
+      "id": "camera-16",
+      "group": "Security cameras",
+      "name": "Camera 16 (chamber 13)",
+      "steps": []
+    },
+    {
+      "id": "camera-17",
+      "group": "Security cameras",
+      "name": "Camera 17 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "camera-18",
+      "group": "Security cameras",
+      "name": "Camera 18 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "camera-19",
+      "group": "Security cameras",
+      "name": "Camera 19 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "camera-20",
+      "group": "Security cameras",
+      "name": "Camera 20 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "camera-21",
+      "group": "Security cameras",
+      "name": "Camera 21 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "camera-22",
+      "group": "Security cameras",
+      "name": "Camera 22 (chamber 16)",
+      "steps": []
+    },
+    {
+      "id": "camera-23",
+      "group": "Security cameras",
+      "name": "Camera 23 (chamber 16)",
+      "steps": []
+    },
+    {
+      "id": "camera-24",
+      "group": "Security cameras",
+      "name": "Camera 24 (chamber 16)",
+      "steps": []
+    },
+    {
+      "id": "camera-25",
+      "group": "Security cameras",
+      "name": "Camera 25 (chamber 16)",
+      "steps": []
+    },
+    {
+      "id": "camera-26",
+      "group": "Security cameras",
+      "name": "Camera 26 (chamber 16)",
+      "steps": []
+    },
+    {
+      "id": "camera-27",
+      "group": "Security cameras",
+      "name": "Camera 27 (chamber 17)",
+      "steps": []
+    },
+    {
+      "id": "camera-28",
+      "group": "Security cameras",
+      "name": "Camera 28 (chamber 17)",
+      "steps": []
+    },
+    {
+      "id": "camera-29",
+      "group": "Security cameras",
+      "name": "Camera 29 (chamber 18)",
+      "steps": []
+    },
+    {
+      "id": "camera-30",
+      "group": "Security cameras",
+      "name": "Camera 30 (chamber 18)",
+      "steps": []
+    },
+    {
+      "id": "camera-31",
+      "group": "Security cameras",
+      "name": "Camera 31 (chamber 19)",
+      "steps": []
+    },
+    {
+      "id": "camera-32",
+      "group": "Security cameras",
+      "name": "Camera 32 (chamber 19)",
+      "steps": []
+    },
+    {
+      "id": "camera-33",
+      "group": "Security cameras",
+      "name": "Camera 33 (chamber 19)",
+      "steps": []
+    },
+    {
+      "id": "radio-01",
+      "group": "Radios",
+      "name": "Radio 1 (chamber 00)",
+      "steps": []
+    },
+    {
+      "id": "radio-02",
+      "group": "Radios",
+      "name": "Radio 2 (chamber 01)",
+      "steps": []
+    },
+    {
+      "id": "radio-03",
+      "group": "Radios",
+      "name": "Radio 3 (chamber 02)",
+      "steps": []
+    },
+    {
+      "id": "radio-04",
+      "group": "Radios",
+      "name": "Radio 4 (chamber 03)",
+      "steps": []
+    },
+    {
+      "id": "radio-05",
+      "group": "Radios",
+      "name": "Radio 5 (chamber 04)",
+      "steps": []
+    },
+    {
+      "id": "radio-06",
+      "group": "Radios",
+      "name": "Radio 6 (chamber 05)",
+      "steps": []
+    },
+    {
+      "id": "radio-07",
+      "group": "Radios",
+      "name": "Radio 7 (chamber 06)",
+      "steps": []
+    },
+    {
+      "id": "radio-08",
+      "group": "Radios",
+      "name": "Radio 8 (chamber 07)",
+      "steps": []
+    },
+    {
+      "id": "radio-09",
+      "group": "Radios",
+      "name": "Radio 9 (chamber 08)",
+      "steps": []
+    },
+    {
+      "id": "radio-10",
+      "group": "Radios",
+      "name": "Radio 10 (chamber 09)",
+      "steps": []
+    },
+    {
+      "id": "radio-11",
+      "group": "Radios",
+      "name": "Radio 11 (chamber 10)",
+      "steps": []
+    },
+    {
+      "id": "radio-12",
+      "group": "Radios",
+      "name": "Radio 12 (chamber 11)",
+      "steps": []
+    },
+    {
+      "id": "radio-13",
+      "group": "Radios",
+      "name": "Radio 13 (chamber 12)",
+      "steps": []
+    },
+    {
+      "id": "radio-14",
+      "group": "Radios",
+      "name": "Radio 14 (chamber 13)",
+      "steps": []
+    },
+    {
+      "id": "radio-15",
+      "group": "Radios",
+      "name": "Radio 15 (chamber 14)",
+      "steps": []
+    },
+    {
+      "id": "radio-16",
+      "group": "Radios",
+      "name": "Radio 16 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "radio-17",
+      "group": "Radios",
+      "name": "Radio 17 (chamber 15)",
+      "steps": []
+    },
+    {
+      "id": "radio-18",
+      "group": "Radios",
+      "name": "Radio 18 (chamber 16)",
+      "steps": []
+    },
+    {
+      "id": "radio-19",
+      "group": "Radios",
+      "name": "Radio 19 (chamber 17)",
+      "steps": []
+    },
+    {
+      "id": "radio-20",
+      "group": "Radios",
+      "name": "Radio 20 (chamber 18)",
+      "steps": []
+    },
+    {
+      "id": "radio-21",
+      "group": "Radios",
+      "name": "Radio 21 (chamber 18)",
+      "steps": []
+    },
+    {
+      "id": "radio-22",
+      "group": "Radios",
+      "name": "Radio 22 (chamber 18)",
+      "steps": []
+    },
+    {
+      "id": "radio-23",
+      "group": "Radios",
+      "name": "Radio 23 (chamber 19)",
+      "steps": []
+    },
+    {
+      "id": "radio-24",
+      "group": "Radios",
+      "name": "Radio 24 (escape, part 1)",
+      "steps": []
+    },
+    {
+      "id": "radio-25",
+      "group": "Radios",
+      "name": "Radio 25 (escape, part 2)",
+      "steps": []
+    },
+    {
+      "id": "radio-26",
+      "group": "Radios",
+      "name": "Radio 26 (escape, part 3)",
+      "steps": []
+    },
+    {
+      "id": "commentary",
+      "group": "Developer commentary (optional)",
+      "name": "All 68 commentary points",
+      "steps": []
+    },
+    {
+      "id": "still-alive-01",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 1",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-01",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 1: 3 portals, 18 steps, 0:30",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-02",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 2",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-02",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 2: 4 portals, 20 steps, 0:25",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-03",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 3",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-03",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 3: 2 portals, 60 steps, 0:45",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-04",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 4",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-04",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 4: 4 portals, 30 steps, 0:30",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-05",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 5",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-05",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 5: 4 portals, 75 steps, 0:55",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-06",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 6",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-06",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 6: 22 portals, 195 steps, 2:25",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-07",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 7",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-07",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 7: 6 portals, 85 steps, 1:00",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-08",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 8",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-08",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 8: 4 portals, 30 steps, 0:30",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-09",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 9",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-09",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 9: 5 portals, 60 steps, 0:56",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-10",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 10",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-10",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 10: 7 portals, 70 steps, 0:45",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-11",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 11",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-11",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 11: 10 portals, 60 steps, 0:55",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-12",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 12",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-12",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 12: 13 portals, 135 steps, 1:23",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-13",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 13",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-13",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 13: 12 portals, 165 steps, 1:35",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-14",
+      "group": "Extra chambers (optional)",
+      "name": "Extra chamber 14",
+      "when": "mod:qol-mod",
+      "steps": []
+    },
+    {
+      "id": "still-alive-medals-14",
+      "group": "Extra medals (optional)",
+      "name": "Extra chamber 14: 6 portals, 125 steps, 1:20",
+      "when": "mod:qol-mod",
+      "steps": []
+    }
+  ]
+}
