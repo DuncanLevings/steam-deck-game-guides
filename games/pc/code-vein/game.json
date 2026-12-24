@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "code-vein",
+  "title": "Code Vein",
+  "series": "code-vein",
+  "platform": "pc",
+  "edition": "Steam, all DLC (Hellfire Knight, Frozen Empress, Lord of Thunder)",
+  "status": "complete",
+  "writtenThrough": "42-run3-ending",
+  "goal": "full-100",
+  "cover": "media/cover.jpg",
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "playable",
+    "notes": "Valve rates it Playable and ProtonDB rates it Gold. Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Enhanced difficulty in every New Game Plus",
+    "notes": "There is no difficulty menu in the first playthrough."
+  },
+  "theme": {
+    "family": "code-vein"
+  },
+  "mods": [
+    {
+      "id": "controller-ui",
+      "name": "Controller UI Overhaul",
+      "url": "https://www.nexusmods.com/codevein/mods/457",
+      "summary": "Button prompts that match the Steam Deck.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "fast-pickup",
+      "name": "Pick Up Items Faster",
+      "url": "https://www.nexusmods.com/codevein/mods/340",
+      "summary": "Shortens the pick-up animation. No effect on combat.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-underground",
+    "01b-underground-2",
+    "02-home-base",
+    "03-city-center",
+    "03b-city-center-2",
+    "04-first-depths",
+    "05-howling-pit",
+    "05b-howling-pit-2",
+    "06-butterfly",
+    "07-trenches",
+    "08-side-trips",
+    "09-cathedral-1",
+    "09b-cathedral-crossroads",
+    "10-memory",
+    "11-cathedral-2",
+    "12-swirling-flood",
+    "13-ridge",
+    "14-depths-2",
+    "15-ashen-cavern",
+    "16-falling-flame",
+    "17-depths-3",
+    "18-crown-of-sand",
+    "19-crypt-spire-1",
+    "20-crypt-spire-2",
+    "21-outskirts",
+    "22-gov-center",
+    "23-gaol",
+    "24-cleanup",
+    "25-extra-ending",
+    "26-towers",
+    "27-marks-1",
+    "27b-boss-gear",
+    "28-fiery-oblivion",
+    "28b-fiery-trials",
+    "29-marks-2",
+    "30-celestial-ice-prison",
+    "30b-celestial-trials",
+    "31-marks-3",
+    "32-eternal-abyss",
+    "32b-eternal-trials",
+    "33-marks-4",
+    "33b-marks-5",
+    "34-prepare",
+    "35-run2-underground-to-trenches",
+    "36-run2-cathedral-to-ridge",
+    "37-run2-cavern-to-sand",
+    "38-run2-ending",
+    "39-run3-underground-to-trenches",
+    "40-run3-cathedral-to-ridge",
+    "41-run3-cavern-to-sand",
+    "42-run3-ending"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-blood-codes",
+    "04-gifts",
+    "05-vestiges",
+    "06-gear",
+    "07-companions",
+    "08-depths",
+    "09-builds",
+    "10-endings",
+    "11-dlc-trials"
+  ],
+  "databases": [
+    {
+      "id": "codes",
+      "title": "Blood Codes",
+      "file": "data/codes.json",
+      "summaryFields": [
+        "from",
+        "stats"
+      ],
+      "searchFields": [
+        "name",
+        "from",
+        "stats",
+        "ichor",
+        "gifts"
+      ],
+      "fields": [
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "ichor",
+          "label": "Ichor",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight limit",
+          "kind": "number"
+        },
+        {
+          "key": "gifts",
+          "label": "Gifts",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "title": "Gifts",
+      "file": "data/gifts.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "from",
+        "needs",
+        "share"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "Learned on",
+          "kind": "text"
+        },
+        {
+          "key": "learn",
+          "label": "Haze to learn",
+          "kind": "number"
+        },
+        {
+          "key": "ichor",
+          "label": "Ichor cost",
+          "kind": "number"
+        },
+        {
+          "key": "needs",
+          "label": "Stats needed",
+          "kind": "text"
+        },
+        {
+          "key": "share",
+          "label": "Usable on other codes",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "vestiges",
+      "title": "Vestiges",
+      "file": "data/vestiges.json",
+      "summaryFields": [
+        "where",
+        "needs"
+      ],
+      "searchFields": [
+        "name",
+        "needs",
+        "where",
+        "unlocks"
+      ],
+      "fields": [
+        {
+          "key": "needs",
+          "label": "Parts needed",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "unlocks",
+          "label": "Gifts it opens",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "weak",
+        "resist"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist",
+        "health",
+        "haze"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weakest to",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Resists most",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first run",
+          "kind": "text"
+        },
+        {
+          "key": "haze",
+          "label": "Haze, first run",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "depths",
+      "title": "Depths maps",
+      "file": "data/depths.json",
+      "summaryFields": [
+        "boss",
+        "drops"
+      ],
+      "searchFields": [
+        "name",
+        "map",
+        "keys",
+        "boss",
+        "vestige",
+        "drops"
+      ],
+      "fields": [
+        {
+          "key": "map",
+          "label": "Where the map is",
+          "kind": "text"
+        },
+        {
+          "key": "keys",
+          "label": "Keys",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "text"
+        },
+        {
+          "key": "vestige",
+          "label": "Vestige part",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Rewards",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "valuables",
+      "title": "Valuables",
+      "file": "data/valuables.json",
+      "summaryFields": [
+        "best",
+        "good"
+      ],
+      "searchFields": [
+        "name",
+        "best",
+        "good"
+      ],
+      "fields": [
+        {
+          "key": "best",
+          "label": "Worth 5 points to",
+          "kind": "text"
+        },
+        {
+          "key": "good",
+          "label": "Worth 3 points to",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "gear",
+      "title": "Weapons and veils",
+      "file": "data/gear.json",
+      "summaryFields": [
+        "kind",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "where",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats needed",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        },
+        {
+          "key": "attack",
+          "label": "Base attack",
+          "kind": "number"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

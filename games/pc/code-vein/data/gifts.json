@@ -1,0 +1,3565 @@
+{
+ "id": "gifts",
+ "entries": [
+  {
+   "id": "leak-removal",
+   "name": "Leak Removal",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Skill or support",
+   "effect": "Cures leak on you and your partner, or blocks it if cast first",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 2,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "treasure-tracker",
+   "name": "Treasure Tracker",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Skill or support",
+   "effect": "Shows nearby uncollected items on your radar",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 2,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "vitality-up",
+   "name": "Vitality Up",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Passive",
+   "effect": "Raises Vitality",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige Core is restored",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "leak-resistance",
+   "name": "Leak Resistance",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Passive",
+   "effect": "Raises leak resistance",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige Core is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "guard-stability",
+   "name": "Guard Stability",
+   "firstSeen": "16-falling-flame",
+   "type": "Defence",
+   "effect": "Guarding costs less stamina for a while",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige I is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "valiant-heart",
+   "name": "Valiant Heart",
+   "firstSeen": "16-falling-flame",
+   "type": "Buff",
+   "effect": "Dodging costs less stamina for a while",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige II is restored",
+   "learn": 36000,
+   "ichor": 5,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "life-steal",
+   "name": "Life Steal",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive",
+   "effect": "Restores HP each time you defeat an enemy",
+   "from": "[Survivor](db:codes/survivor), once Survivor Vestige III is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "shock-web",
+   "name": "Shock Web",
+   "firstSeen": "12-swirling-flood",
+   "type": "Special",
+   "effect": "A trap at your feet that staggers whoever steps in",
+   "from": "[Artemis](db:codes/artemis)",
+   "learn": 6400,
+   "ichor": 3,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "ice-armor",
+   "name": "Ice Armor",
+   "firstSeen": "12-swirling-flood",
+   "type": "Defence",
+   "effect": "More ice resistance for you and your partner",
+   "from": "[Artemis](db:codes/artemis)",
+   "learn": 6400,
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "freezing-roar",
+   "name": "Freezing Roar",
+   "firstSeen": "12-swirling-flood",
+   "type": "Attack",
+   "effect": "A large ice shot",
+   "from": "[Artemis](db:codes/artemis)",
+   "learn": 6400,
+   "ichor": 6,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "guard-of-honor",
+   "name": "Guard of Honor",
+   "firstSeen": "12-swirling-flood",
+   "type": "Attack",
+   "effect": "A row of ice pillars that keep firing at the target",
+   "from": "[Artemis](db:codes/artemis)",
+   "learn": 36000,
+   "ichor": 6,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "fusillade-rondo",
+   "name": "Fusillade Rondo",
+   "firstSeen": "12-swirling-flood",
+   "type": "Skill or support",
+   "effect": "Bayonet skill: a volley of homing bullets",
+   "from": "[Artemis](db:codes/artemis)",
+   "learn": 6400,
+   "ichor": 7,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "focused-gift-speed",
+   "name": "Focused Gift Speed",
+   "firstSeen": "12-swirling-flood",
+   "type": "Passive, while focused",
+   "effect": "You cast faster while focused",
+   "from": "[Artemis](db:codes/artemis)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dexterity-willpower-up",
+   "name": "Dexterity/Willpower Up",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive",
+   "effect": "Raises Dexterity and Willpower",
+   "from": "[Artemis](db:codes/artemis), once Artemis Vestige I is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "bloodsucking-blades",
+   "name": "Bloodsucking Blades",
+   "firstSeen": "16-falling-flame",
+   "type": "Buff",
+   "effect": "Weapon hits drain more Ichor, for you and your partner",
+   "from": "[Artemis](db:codes/artemis), once Artemis Vestige II is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "bayonet-mastery",
+   "name": "Bayonet Mastery",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive",
+   "effect": "Raises attack power with a bayonet",
+   "from": "[Artemis](db:codes/artemis), once Survivor Vestige I is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "blood-grab",
+   "name": "Blood Grab",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive",
+   "effect": "Dodging an attack drains Ichor from the attacker",
+   "from": "[Artemis](db:codes/artemis), once Survivor Vestige III is restored",
+   "learn": 48000,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "foulblood-barrier",
+   "name": "Foulblood Barrier",
+   "firstSeen": "04-first-depths",
+   "type": "Defence",
+   "effect": "A barrier that greatly weakens the next hit on you and your partner",
+   "from": "[Atlas](db:codes/atlas)",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "MND D+, VIT B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "flashing-fang",
+   "name": "Flashing Fang",
+   "firstSeen": "04-first-depths",
+   "type": "Buff",
+   "effect": "Your next attack hits much harder",
+   "from": "[Atlas](db:codes/atlas)",
+   "learn": 6400,
+   "ichor": 6,
+   "needs": "STR A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "impact-wave",
+   "name": "Impact Wave",
+   "firstSeen": "04-first-depths",
+   "type": "Buff",
+   "effect": "Strikes send out a damaging shockwave for a while",
+   "from": "[Atlas](db:codes/atlas)",
+   "learn": 36000,
+   "ichor": 5,
+   "needs": "STR B, VIT B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "tormenting-blast",
+   "name": "Tormenting Blast",
+   "firstSeen": "04-first-depths",
+   "type": "Skill or support",
+   "effect": "Two-handed sword or hammer skill: leap forward and strike twice, knocking enemies back",
+   "from": "[Atlas](db:codes/atlas)",
+   "learn": 920,
+   "ichor": 6,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "resilient-focus",
+   "name": "Resilient Focus",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Taking hits fills the focus gauge faster",
+   "from": "[Atlas](db:codes/atlas)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "guard-drain-rating-up",
+   "name": "Guard Drain Rating Up",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Guarding an attack gives more Ichor",
+   "from": "[Atlas](db:codes/atlas)",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dogged-fighter",
+   "name": "Dogged Fighter",
+   "firstSeen": "06-butterfly",
+   "type": "Defence",
+   "effect": "Harder to stagger for a while",
+   "from": "[Atlas](db:codes/atlas), once Assassin Vestige I is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "VIT B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "guard-reversal",
+   "name": "Guard Reversal",
+   "firstSeen": "06-butterfly",
+   "type": "Defence",
+   "effect": "A successful guard deflects the attack and staggers the attacker",
+   "from": "[Atlas](db:codes/atlas), once Atlas Vestige I is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "VIT B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "two-handed-sword-mastery",
+   "name": "Two-handed Sword Mastery",
+   "firstSeen": "06-butterfly",
+   "type": "Passive",
+   "effect": "Raises attack power with a two-handed sword",
+   "from": "[Atlas](db:codes/atlas), once Atlas Vestige II is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "strength-vitality-up",
+   "name": "Strength/Vitality Up",
+   "firstSeen": "06-butterfly",
+   "type": "Passive",
+   "effect": "Raises Strength and Vitality",
+   "from": "[Atlas](db:codes/atlas), once Assassin Vestige II is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "firm-stand",
+   "name": "Firm Stand",
+   "firstSeen": "06-butterfly",
+   "type": "Passive",
+   "effect": "Survive a killing hit with 1 HP, if your HP was high enough",
+   "from": "[Atlas](db:codes/atlas), once Assassin Vestige III is restored",
+   "learn": 48000,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "nightstalker",
+   "name": "Nightstalker",
+   "firstSeen": "05-howling-pit",
+   "type": "Skill or support",
+   "effect": "You make less noise",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige Core is restored",
+   "ichor": 6,
+   "needs": "DEX C, FOR C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "numbing-mark",
+   "name": "Numbing Mark",
+   "firstSeen": "05-howling-pit",
+   "type": "Buff",
+   "effect": "Your weapon builds up stun for a while",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige Core is restored",
+   "learn": 920,
+   "ichor": 4,
+   "needs": "DEX C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "overdrive",
+   "name": "Overdrive",
+   "firstSeen": "05-howling-pit",
+   "type": "Buff",
+   "effect": "Raises attack for you and your partner. Ends when you take damage",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige Core is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "DEX C, FOR C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "shadow-assault",
+   "name": "Shadow Assault",
+   "firstSeen": "05-howling-pit",
+   "type": "Skill or support",
+   "effect": "One-handed sword, halberd or bayonet skill: a fast short dash attack",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige Core is restored",
+   "learn": 920,
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "sharpened-fangs",
+   "name": "Sharpened Fangs",
+   "firstSeen": "05-howling-pit",
+   "type": "Passive",
+   "effect": "Drains after a parry or backstab do more damage",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige Core is restored",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "concentration",
+   "name": "Concentration",
+   "firstSeen": "06-butterfly",
+   "type": "Buff",
+   "effect": "All actions cost less stamina. Ends when you take damage",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige I is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "FOR C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "merciless-reaper",
+   "name": "Merciless Reaper",
+   "firstSeen": "06-butterfly",
+   "type": "Buff",
+   "effect": "Your next attack ignores part of the target's defence",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige II is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "DEX C, FOR C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "stun-trap",
+   "name": "Stun Trap",
+   "firstSeen": "06-butterfly",
+   "type": "Special",
+   "effect": "A trap that builds up stun",
+   "from": "[Assassin](db:codes/assassin), once Assassin Vestige III is restored",
+   "learn": 920,
+   "ichor": 6,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "lightning-spike",
+   "name": "Lightning Spike",
+   "firstSeen": "02-home-base",
+   "type": "Attack",
+   "effect": "A quick lightning shot",
+   "from": "[Astrea](db:codes/astrea)",
+   "learn": 560,
+   "ichor": 4,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "guardian-aid",
+   "name": "Guardian Aid",
+   "firstSeen": "02-home-base",
+   "type": "Skill or support",
+   "effect": "Costs HP to heal your partner and raise your defence briefly",
+   "from": "[Astrea](db:codes/astrea)",
+   "ichor": 2,
+   "share": "No, this code only",
+   "tags": [
+    "skill-or-support",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "gift-extension",
+   "name": "Gift Extension",
+   "firstSeen": "02-home-base",
+   "type": "Buff",
+   "effect": "Your and your partner's gifts last longer",
+   "from": "[Astrea](db:codes/astrea)",
+   "learn": 6400,
+   "ichor": 8,
+   "needs": "MND C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "torchbearer",
+   "name": "Torchbearer",
+   "firstSeen": "02-home-base",
+   "type": "Passive",
+   "effect": "Gives back regeneration uses when your partner falls",
+   "from": "[Astrea](db:codes/astrea)",
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "blood-shot",
+   "name": "Blood Shot",
+   "firstSeen": "01-underground",
+   "type": "Attack",
+   "effect": "A stronger, larger blood shot",
+   "from": "[Caster](db:codes/caster)",
+   "ichor": 2,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "blazing-roar",
+   "name": "Blazing Roar",
+   "firstSeen": "01-underground",
+   "type": "Attack",
+   "effect": "A large fire shot",
+   "from": "[Caster](db:codes/caster)",
+   "learn": 560,
+   "ichor": 6,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "weapon-drain-rating-up",
+   "name": "Weapon Drain Rating Up",
+   "firstSeen": "01-underground",
+   "type": "Passive",
+   "effect": "Weapon hits drain more Ichor",
+   "from": "[Caster](db:codes/caster)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dark-impulse",
+   "name": "Dark Impulse",
+   "firstSeen": "01-underground",
+   "type": "Passive, while focused",
+   "effect": "Dark gifts are stronger while focused",
+   "from": "[Caster](db:codes/caster)",
+   "learn": 560,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "blood-weapon",
+   "name": "Blood Weapon",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Buff",
+   "effect": "Adds blood damage to your and your partner's weapons",
+   "from": "[Dark Knight](db:codes/dark-knight), once Dark Knight Vestige Core is restored",
+   "ichor": 5,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "flame-protection",
+   "name": "Flame Protection",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Defence",
+   "effect": "More fire resistance for you and your partner",
+   "from": "[Dark Knight](db:codes/dark-knight), once Dark Knight Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "blood-spike",
+   "name": "Blood Spike",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Attack",
+   "effect": "A quick blood shot",
+   "from": "[Dark Knight](db:codes/dark-knight), once Dark Knight Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "somatic-zeal",
+   "name": "Somatic Zeal",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Buff",
+   "effect": "Raises Strength and Dexterity for a while",
+   "from": "[Dark Knight](db:codes/dark-knight), once Dark Knight Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 4,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "chariot-rush",
+   "name": "Chariot Rush",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Skill or support",
+   "effect": "Halberd skill: dash through as mist into a combo",
+   "from": "[Dark Knight](db:codes/dark-knight), once Dark Knight Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "halberd-mastery",
+   "name": "Halberd Mastery",
+   "firstSeen": "15-ashen-cavern",
+   "type": "Passive",
+   "effect": "Raises attack power with a halberd",
+   "from": "[Dark Knight](db:codes/dark-knight), once Dark Knight Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "disremember",
+   "name": "Disremember",
+   "firstSeen": "24-cleanup",
+   "type": "Skill or support",
+   "effect": "Gifts still recharging can be used at once",
+   "from": "[Demeter](db:codes/demeter), once Demeter Vestige Core is restored",
+   "ichor": 10,
+   "needs": "MND C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "prismatic-veil",
+   "name": "Prismatic Veil",
+   "firstSeen": "24-cleanup",
+   "type": "Defence",
+   "effect": "Guarding blocks more elemental damage for a while",
+   "from": "[Demeter](db:codes/demeter), once Demeter Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 6,
+   "needs": "MND C+, VIT B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "auto-heal",
+   "name": "Auto Heal",
+   "firstSeen": "24-cleanup",
+   "type": "Skill or support",
+   "effect": "Revives your partner by itself when they fall, paid for with HP in advance",
+   "from": "[Demeter](db:codes/demeter), once Demeter Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "skill-or-support",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "mind-fortitude-up",
+   "name": "Mind/Fortitude Up",
+   "firstSeen": "24-cleanup",
+   "type": "Passive",
+   "effect": "Raises Mind and Fortitude",
+   "from": "[Demeter](db:codes/demeter), once Demeter Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "sympathetic-boon",
+   "name": "Sympathetic Boon",
+   "firstSeen": "12-swirling-flood",
+   "type": "Skill or support",
+   "effect": "Costs a lot of HP to heal your partner a lot",
+   "from": "[Eos](db:codes/eos)",
+   "ichor": 2,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "mind-vitality-up",
+   "name": "Mind/Vitality Up",
+   "firstSeen": "12-swirling-flood",
+   "type": "Passive",
+   "effect": "Raises Mind and Vitality",
+   "from": "[Eos](db:codes/eos), once Eos Vestige I is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "antibody-generation",
+   "name": "Antibody Generation",
+   "firstSeen": "14-depths-2",
+   "type": "Defence",
+   "effect": "More resistance to every status effect for a while",
+   "from": "[Eos](db:codes/eos), once Eos Vestige II is restored",
+   "learn": 6400,
+   "ichor": 6,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "elemental-wall",
+   "name": "Elemental Wall",
+   "firstSeen": "17-depths-3",
+   "type": "Defence",
+   "effect": "More resistance to every element for you and your partner",
+   "from": "[Eos](db:codes/eos), once Eos Vestige III is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "bridge-to-glory",
+   "name": "Bridge to Glory",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Buff",
+   "effect": "Raises attack power for a while",
+   "from": "[Eos](db:codes/eos), once Eos Vestige IV is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND B+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "regenerator",
+   "name": "Regenerator",
+   "firstSeen": "22-gov-center",
+   "type": "Skill or support",
+   "effect": "Regeneration heals more, for you and your partner",
+   "from": "[Eos](db:codes/eos), once Eos Vestige V is restored",
+   "learn": 36000,
+   "ichor": 5,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "panaceas-essence",
+   "name": "Panacea's Essence",
+   "firstSeen": "22-gov-center",
+   "type": "Skill or support",
+   "effect": "Cures every status effect on you and your partner",
+   "from": "[Eos](db:codes/eos), once Eos Vestige VI is restored",
+   "learn": 36000,
+   "ichor": 3,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "ablative-blood",
+   "name": "Ablative Blood",
+   "firstSeen": "24-cleanup",
+   "type": "Defence",
+   "effect": "Hits cost Ichor instead of most of the HP they would take",
+   "from": "[Eos](db:codes/eos), once Eos Vestige VII is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "defence",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "adrenaline",
+   "name": "Adrenaline",
+   "firstSeen": "01-underground",
+   "type": "Buff",
+   "effect": "Raises attack power by about 10% for 3 minutes",
+   "from": "[Fighter](db:codes/fighter)",
+   "ichor": 5,
+   "needs": "STR B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "blood-guard",
+   "name": "Blood Guard",
+   "firstSeen": "01-underground",
+   "type": "Defence",
+   "effect": "More blood resistance for you and your partner",
+   "from": "[Fighter](db:codes/fighter)",
+   "learn": 560,
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "triple-annihilator",
+   "name": "Triple Annihilator",
+   "firstSeen": "01-underground",
+   "type": "Skill or support",
+   "effect": "Two-handed sword or hammer skill: three fast swings",
+   "from": "[Fighter](db:codes/fighter)",
+   "ichor": 5,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "health-boost",
+   "name": "Health Boost",
+   "firstSeen": "01-underground",
+   "type": "Passive",
+   "effect": "Raises maximum HP",
+   "from": "[Fighter](db:codes/fighter)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "focused-stamina-usage",
+   "name": "Focused Stamina Usage",
+   "firstSeen": "01-underground",
+   "type": "Passive, while focused",
+   "effect": "Actions cost less stamina while focused",
+   "from": "[Fighter](db:codes/fighter)",
+   "learn": 560,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "ice-barrage",
+   "name": "Ice Barrage",
+   "firstSeen": "13-ridge",
+   "type": "Attack",
+   "effect": "A burst of small ice shots",
+   "from": "[Fionn](db:codes/fionn)",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "WIL D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "grave-knocker",
+   "name": "Grave Knocker",
+   "firstSeen": "13-ridge",
+   "type": "Skill or support",
+   "effect": "A stomp that sends out a shockwave",
+   "from": "[Fionn](db:codes/fionn)",
+   "learn": 6400,
+   "ichor": 3,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "fortitude-up",
+   "name": "Fortitude Up",
+   "firstSeen": "13-ridge",
+   "type": "Passive",
+   "effect": "Raises Fortitude",
+   "from": "[Fionn](db:codes/fionn)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "crushing-might",
+   "name": "Crushing Might",
+   "firstSeen": "13-ridge",
+   "type": "Defence",
+   "effect": "You break guards more easily for a while",
+   "from": "[Fionn](db:codes/fionn), once Fionn Vestige I is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "STR B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "frost-weapon",
+   "name": "Frost Weapon",
+   "firstSeen": "13-ridge",
+   "type": "Buff",
+   "effect": "Adds ice damage to your and your partner's weapons",
+   "from": "[Fionn](db:codes/fionn), once Fionn Vestige II is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "hammer-mastery",
+   "name": "Hammer Mastery",
+   "firstSeen": "13-ridge",
+   "type": "Passive",
+   "effect": "Raises attack power with a hammer",
+   "from": "[Fionn](db:codes/fionn), once Fionn Vestige III is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "focused-guard",
+   "name": "Focused Guard",
+   "firstSeen": "13-ridge",
+   "type": "Passive, while focused",
+   "effect": "Guarding blocks more physical damage while focused",
+   "from": "[Fionn](db:codes/fionn), once Fionn Vestige IV is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "red-shoes",
+   "name": "Red Shoes",
+   "firstSeen": "13-ridge",
+   "type": "Buff",
+   "effect": "When stamina runs out, actions spend HP instead",
+   "from": "[Fionn](db:codes/fionn), once Fionn Vestige V is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "buff",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "argent-wolf-cross",
+   "name": "Argent Wolf Cross",
+   "firstSeen": "23-gaol",
+   "type": "Attack",
+   "effect": "A cross-shaped blood blade",
+   "from": "[Hades](db:codes/hades)",
+   "learn": 36000,
+   "ichor": 3,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "execution",
+   "name": "Execution",
+   "firstSeen": "23-gaol",
+   "type": "Attack",
+   "effect": "A giant sword falls on the target",
+   "from": "[Hades](db:codes/hades)",
+   "learn": 36000,
+   "ichor": 6,
+   "needs": "MND C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "regenerative-drain",
+   "name": "Regenerative Drain",
+   "firstSeen": "23-gaol",
+   "type": "Passive",
+   "effect": "Drain attacks restore HP",
+   "from": "[Hades](db:codes/hades)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "survival-instinct",
+   "name": "Survival Instinct",
+   "firstSeen": "23-gaol",
+   "type": "Passive",
+   "effect": "Gifts, weapon hits and drains are stronger at low HP",
+   "from": "[Hades](db:codes/hades)",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "gift-prowess",
+   "name": "Gift Prowess",
+   "firstSeen": "18-crown-of-sand",
+   "type": "Buff",
+   "effect": "You and your partner cast faster for a while",
+   "from": "[Harmonia](db:codes/harmonia)",
+   "ichor": 5,
+   "needs": "MND C, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "max-ichor-boost",
+   "name": "Max Ichor Boost",
+   "firstSeen": "18-crown-of-sand",
+   "type": "Passive",
+   "effect": "Raises maximum Ichor",
+   "from": "[Harmonia](db:codes/harmonia)",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "mind-willpower-up",
+   "name": "Mind/Willpower Up",
+   "firstSeen": "18-crown-of-sand",
+   "type": "Passive",
+   "effect": "Raises Mind and Willpower",
+   "from": "[Harmonia](db:codes/harmonia), once Harmonia Vestige I is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "sand-edge",
+   "name": "Sand Edge",
+   "firstSeen": "18-crown-of-sand",
+   "type": "Attack",
+   "effect": "A blade of sand that knocks enemies away",
+   "from": "[Harmonia](db:codes/harmonia), once Harmonia Vestige II is restored",
+   "learn": 36000,
+   "ichor": 6,
+   "needs": "MND C, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "volatile-storm",
+   "name": "Volatile Storm",
+   "firstSeen": "18-crown-of-sand",
+   "type": "Attack",
+   "effect": "Sand blades close in on the target and explode",
+   "from": "[Harmonia](db:codes/harmonia), once Harmonia Vestige III is restored",
+   "learn": 36000,
+   "ichor": 7,
+   "needs": "MND C, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "supernatural-blood",
+   "name": "Supernatural Blood",
+   "firstSeen": "18-crown-of-sand",
+   "type": "Buff",
+   "effect": "When Ichor runs out, gifts spend HP instead",
+   "from": "[Harmonia](db:codes/harmonia), once Harmonia Vestige IV is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "buff",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "night-fog-veil",
+   "name": "Night Fog Veil",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Skill or support",
+   "effect": "Enemies notice you less easily",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "ichor": 6,
+   "needs": "DEX B, WIL D+, FOR B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "morale-boost",
+   "name": "Morale Boost",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Buff",
+   "effect": "Refills and raises stamina for you and your partner",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 36000,
+   "ichor": 6,
+   "needs": "DEX B, MND D+, FOR B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "sacrificial-edge",
+   "name": "Sacrificial Edge",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Buff",
+   "effect": "A big attack boost that drains your HP down to 1",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "buff",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "severing-abyss",
+   "name": "Severing Abyss",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Skill or support",
+   "effect": "One-handed sword, halberd or bayonet skill: leap and slam down for very high damage",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 36000,
+   "ichor": 6,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "regeneration-shift",
+   "name": "Regeneration Shift",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Fewer regeneration uses, but each heals more",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "stamina-stimulant",
+   "name": "Stamina Stimulant",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Raises maximum stamina",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dexterity-fortitude-up",
+   "name": "Dexterity/Fortitude Up",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Raises Dexterity and Fortitude",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "charge-accelerator",
+   "name": "Charge Accelerator",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Charged actions are faster",
+   "from": "[Heimdall](db:codes/heimdall)",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "countermeasure",
+   "name": "Countermeasure",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Defence",
+   "effect": "For a while, dodging a hit leaves projectiles that hurt enemies",
+   "from": "[Hephaestus](db:codes/hephaestus)",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "DEX B, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "inhibit-removal",
+   "name": "Inhibit Removal",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Skill or support",
+   "effect": "Cures inhibit on you and your partner, or blocks it if cast first",
+   "from": "[Hephaestus](db:codes/hephaestus)",
+   "learn": 6400,
+   "ichor": 2,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "vanishing-hollow",
+   "name": "Vanishing Hollow",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Skill or support",
+   "effect": "Turn to mist and reappear above where you stood",
+   "from": "[Hephaestus](db:codes/hephaestus)",
+   "learn": 6400,
+   "ichor": 2,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "avarice",
+   "name": "Avarice",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Drain attacks give more Ichor",
+   "from": "[Hephaestus](db:codes/hephaestus)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "inhibit-resistance",
+   "name": "Inhibit Resistance",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Raises inhibit resistance",
+   "from": "[Hephaestus](db:codes/hephaestus)",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "pioneers-guidance",
+   "name": "Pioneer's Guidance",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Gifts are mastered faster",
+   "from": "[Hephaestus](db:codes/hephaestus)",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "flames-of-rage",
+   "name": "Flames of Rage",
+   "firstSeen": "20-crypt-spire-2",
+   "type": "Special",
+   "effect": "A fire trap at your feet",
+   "from": "[Hephaestus](db:codes/hephaestus), once Hephaestus Vestige I is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "swift-destruction",
+   "name": "Swift Destruction",
+   "firstSeen": "20-crypt-spire-2",
+   "type": "Passive",
+   "effect": "More damage the higher your mobility",
+   "from": "[Hephaestus](db:codes/hephaestus), once Hephaestus Vestige II is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dancing-blaze",
+   "name": "Dancing Blaze",
+   "firstSeen": "20-crypt-spire-2",
+   "type": "Attack",
+   "effect": "A fire shot that ricochets",
+   "from": "[Hephaestus](db:codes/hephaestus), once Hephaestus Vestige III is restored",
+   "learn": 36000,
+   "ichor": 5,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "evasive-snare",
+   "name": "Evasive Snare",
+   "firstSeen": "20-crypt-spire-2",
+   "type": "Passive",
+   "effect": "Dodging a hit spends Ichor to leave projectiles that hurt enemies",
+   "from": "[Hephaestus](db:codes/hephaestus), once Warrior Vestige I is restored",
+   "learn": 48000,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "bloody-impact",
+   "name": "Bloody Impact",
+   "firstSeen": "08-side-trips",
+   "type": "Attack",
+   "effect": "A burst that pushes nearby enemies away",
+   "from": "[Hermes](db:codes/hermes)",
+   "ichor": 6,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "floating-light",
+   "name": "Floating Light",
+   "firstSeen": "08-side-trips",
+   "type": "Skill or support",
+   "effect": "Leaves a ball of light where you stand",
+   "from": "[Hermes](db:codes/hermes)",
+   "learn": 920,
+   "ichor": 1,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "stun-removal",
+   "name": "Stun Removal",
+   "firstSeen": "08-side-trips",
+   "type": "Skill or support",
+   "effect": "Cures stun on you and your partner, or blocks it if cast first",
+   "from": "[Hermes](db:codes/hermes)",
+   "learn": 920,
+   "ichor": 2,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "frost-spike",
+   "name": "Frost Spike",
+   "firstSeen": "08-side-trips",
+   "type": "Attack",
+   "effect": "A quick ice shot",
+   "from": "[Hermes](db:codes/hermes)",
+   "learn": 920,
+   "ichor": 4,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "steady-bulwark",
+   "name": "Steady Bulwark",
+   "firstSeen": "08-side-trips",
+   "type": "Defence",
+   "effect": "Guarding blocks more physical damage for a while",
+   "from": "[Hermes](db:codes/hermes)",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "swallow-cutter",
+   "name": "Swallow Cutter",
+   "firstSeen": "08-side-trips",
+   "type": "Skill or support",
+   "effect": "Two-handed sword or hammer skill: one very fast slash",
+   "from": "[Hermes](db:codes/hermes)",
+   "learn": 560,
+   "ichor": 5,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "stun-resistance",
+   "name": "Stun Resistance",
+   "firstSeen": "08-side-trips",
+   "type": "Passive",
+   "effect": "Raises stun resistance",
+   "from": "[Hermes](db:codes/hermes)",
+   "learn": 560,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "strength-up",
+   "name": "Strength Up",
+   "firstSeen": "08-side-trips",
+   "type": "Passive",
+   "effect": "Raises Strength",
+   "from": "[Hermes](db:codes/hermes), once Hermes Vestige I is restored",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "revenants-greed",
+   "name": "Revenant's Greed",
+   "firstSeen": "12-swirling-flood",
+   "type": "Passive",
+   "effect": "Enemies drop items more often",
+   "from": "[Hermes](db:codes/hermes), once Hermes Vestige II is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "focused-carnage",
+   "name": "Focused Carnage",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive, while focused",
+   "effect": "Your attacks use up less of the focus gauge while focused",
+   "from": "[Hermes](db:codes/hermes), once Hermes Vestige III is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "heroic-fang",
+   "name": "Heroic Fang",
+   "firstSeen": "24-cleanup",
+   "type": "Passive",
+   "effect": "Charged drains do more damage",
+   "from": "[Hermes](db:codes/hermes), once Scout Vestige II is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "goddesss-smile",
+   "name": "Goddess's Smile",
+   "firstSeen": "21-outskirts",
+   "type": "Passive, while focused",
+   "effect": "Restores HP when you become focused",
+   "from": "[Ishtar](db:codes/ishtar), once Ishtar Vestige Core is restored",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "light-impulse",
+   "name": "Light Impulse",
+   "firstSeen": "21-outskirts",
+   "type": "Passive, while focused",
+   "effect": "Light gifts are stronger while focused",
+   "from": "[Ishtar](db:codes/ishtar), once Ishtar Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "mind-up",
+   "name": "Mind Up",
+   "firstSeen": "21-outskirts",
+   "type": "Passive",
+   "effect": "Raises Mind",
+   "from": "[Ishtar](db:codes/ishtar), once Ishtar Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "deliverance",
+   "name": "Deliverance",
+   "firstSeen": "21-outskirts",
+   "type": "Passive",
+   "effect": "You take the rest of a killing blow aimed at an ally",
+   "from": "[Ishtar](db:codes/ishtar), once Ishtar Vestige Core is restored",
+   "learn": 48000,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "plasma-roar",
+   "name": "Plasma Roar",
+   "firstSeen": "11-cathedral-2",
+   "type": "Attack",
+   "effect": "A large lightning shot",
+   "from": "[Isis](db:codes/isis)",
+   "ichor": 6,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "shadow-leap",
+   "name": "Shadow Leap",
+   "firstSeen": "11-cathedral-2",
+   "type": "Attack",
+   "effect": "A shockwave around you, then a jump backward",
+   "from": "[Isis](db:codes/isis)",
+   "learn": 48000,
+   "ichor": 3,
+   "share": "No, this code only",
+   "tags": [
+    "attack",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "draconic-stake",
+   "name": "Draconic Stake",
+   "firstSeen": "11-cathedral-2",
+   "type": "Attack",
+   "effect": "A fast, strong blood stake",
+   "from": "[Isis](db:codes/isis)",
+   "learn": 6400,
+   "ichor": 8,
+   "needs": "MND C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "vow-of-ichor",
+   "name": "Vow of Ichor",
+   "firstSeen": "11-cathedral-2",
+   "type": "Passive",
+   "effect": "Less maximum HP for more maximum Ichor",
+   "from": "[Isis](db:codes/isis), once Isis Vestige I is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "blast-bolt",
+   "name": "Blast Bolt",
+   "firstSeen": "11-cathedral-2",
+   "type": "Attack",
+   "effect": "A string of lightning shots along the ground",
+   "from": "[Isis](db:codes/isis), once Isis Vestige II is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "indras-coil",
+   "name": "Indra's Coil",
+   "firstSeen": "11-cathedral-2",
+   "type": "Attack",
+   "effect": "Three lightning bolts strike at the target's feet",
+   "from": "[Isis](db:codes/isis), once Isis Vestige III is restored",
+   "learn": 36000,
+   "ichor": 7,
+   "needs": "MND C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "fourfold-verdict",
+   "name": "Fourfold Verdict",
+   "firstSeen": "11-cathedral-2",
+   "type": "Attack",
+   "effect": "A heavy barrage of lightning shots",
+   "from": "[Isis](db:codes/isis), once Isis Vestige IV is restored",
+   "learn": 36000,
+   "ichor": 10,
+   "needs": "MND B, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "cloak-of-winter",
+   "name": "Cloak of Winter",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "Freezes everything around you",
+   "from": "[Queen's Breath](db:codes/queens-breath), once Breath Vestige Core is restored",
+   "ichor": 5,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "aurora-flash",
+   "name": "Aurora Flash",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "A wide sweep with an ice blade",
+   "from": "[Queen's Breath](db:codes/queens-breath), once Breath Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "MND B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Defence",
+   "effect": "Better balance and physical resistance, but less mobility and elemental resistance",
+   "from": "[Queen's Breath](db:codes/queens-breath), once Breath Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 6,
+   "share": "No, this code only",
+   "tags": [
+    "defence",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "legion-punisher",
+   "name": "Legion Punisher",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Skill or support",
+   "effect": "Two-handed sword or hammer skill: throw your weapon so it spins",
+   "from": "[Queen's Breath](db:codes/queens-breath), once Breath Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "revenants-ambition",
+   "name": "Revenant's Ambition",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Passive",
+   "effect": "Lets you carry heavier weapons and veils",
+   "from": "[Queen's Breath](db:codes/queens-breath), once Breath Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dark-shout",
+   "name": "Dark Shout",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Buff",
+   "effect": "Your next dark gift is much stronger",
+   "from": "[Queen's Throat](db:codes/queens-throat), once Throat Vestige Core is restored",
+   "ichor": 4,
+   "needs": "MND C, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "arm-of-set",
+   "name": "Arm of Set",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Attack",
+   "effect": "A sand arm crushes the target from below",
+   "from": "[Queen's Throat](db:codes/queens-throat), once Throat Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 4,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "sands-of-depravity",
+   "name": "Sands of Depravity",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Attack",
+   "effect": "A sandstorm around the target",
+   "from": "[Queen's Throat](db:codes/queens-throat), once Throat Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 8,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "ichor-reduction",
+   "name": "Ichor Reduction",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Passive, while focused",
+   "effect": "Gifts cost less Ichor while focused",
+   "from": "[Queen's Throat](db:codes/queens-throat), once Throat Vestige Core is restored",
+   "learn": 48000,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "dusk-edge",
+   "name": "Dusk Edge",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "A wide sweep with a blood blade",
+   "from": "[Queen's Ribcage](db:codes/queens-ribcage), once Ribcage Vestige Core is restored",
+   "ichor": 5,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "elder-contract",
+   "name": "Elder Contract",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "A pillar of blood erupts under the target",
+   "from": "[Queen's Ribcage](db:codes/queens-ribcage), once Ribcage Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 7,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "ichorous-ice",
+   "name": "Ichorous Ice",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "Several strong ice shards",
+   "from": "[Queen's Ribcage](db:codes/queens-ribcage), once Ribcage Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 5,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "vodnik-mass",
+   "name": "Vodnik Mass",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "A burst of concentrated blood",
+   "from": "[Queen's Ribcage](db:codes/queens-ribcage), once Ribcage Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "needs": "WIL A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "twilight",
+   "name": "Twilight",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "type": "Attack",
+   "effect": "A wide piercing laser",
+   "from": "[Queen's Ribcage](db:codes/queens-ribcage), once Ribcage Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "attack",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "rose-flame",
+   "name": "Rose Flame",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Attack",
+   "effect": "Scatters fire bombs that explode after a moment",
+   "from": "[Queen's Claw](db:codes/queens-claw), once Claw Vestige Core is restored",
+   "ichor": 5,
+   "needs": "DEX B, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "fire-lily",
+   "name": "Fire Lily",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Attack",
+   "effect": "A blade that sticks, then explodes",
+   "from": "[Queen's Claw](db:codes/queens-claw), once Claw Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "sly-vengeance",
+   "name": "Sly Vengeance",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Defence",
+   "effect": "For a while, taking damage leaves fire projectiles that hurt enemies",
+   "from": "[Queen's Claw](db:codes/queens-claw), once Claw Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "defence",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "increased-gift-speed",
+   "name": "Increased Gift Speed",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "type": "Passive",
+   "effect": "You cast faster",
+   "from": "[Queen's Claw](db:codes/queens-claw), once Claw Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "fire-storm",
+   "name": "Fire Storm",
+   "firstSeen": "02-home-base",
+   "type": "Attack",
+   "effect": "A burst of small fire shots that staggers",
+   "from": "[Prometheus](db:codes/prometheus)",
+   "learn": 560,
+   "ichor": 5,
+   "needs": "WIL D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "blade-dance",
+   "name": "Blade Dance",
+   "firstSeen": "02-home-base",
+   "type": "Buff",
+   "effect": "Each weapon hit raises your attack power for a while",
+   "from": "[Prometheus](db:codes/prometheus)",
+   "learn": 920,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "buff",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "warding-mark",
+   "name": "Warding Mark",
+   "firstSeen": "02-home-base",
+   "type": "Buff",
+   "effect": "Your weapon builds up inhibit for a while",
+   "from": "[Prometheus](db:codes/prometheus)",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "DEX C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "hasten",
+   "name": "Hasten",
+   "firstSeen": "02-home-base",
+   "type": "Buff",
+   "effect": "Improves your dodge for a while",
+   "from": "[Prometheus](db:codes/prometheus)",
+   "learn": 36000,
+   "ichor": 10,
+   "needs": "DEX C, MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "phantom-assault",
+   "name": "Phantom Assault",
+   "firstSeen": "02-home-base",
+   "type": "Skill or support",
+   "effect": "One-handed sword, halberd or bayonet skill: vanish, then a jumping slash",
+   "from": "[Prometheus](db:codes/prometheus)",
+   "learn": 560,
+   "ichor": 3,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "flame-weapon",
+   "name": "Flame Weapon",
+   "firstSeen": "06-butterfly",
+   "type": "Buff",
+   "effect": "Adds fire damage to your and your partner's weapons",
+   "from": "[Prometheus](db:codes/prometheus), once Prometheus Vestige I is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "savvy-evasion",
+   "name": "Savvy Evasion",
+   "firstSeen": "08-side-trips",
+   "type": "Passive",
+   "effect": "Dodging attacks fills the focus gauge faster",
+   "from": "[Prometheus](db:codes/prometheus), once Prometheus Vestige II is restored",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "deft-parry",
+   "name": "Deft Parry",
+   "firstSeen": "12-swirling-flood",
+   "type": "Passive",
+   "effect": "A parry refills all stamina",
+   "from": "[Prometheus](db:codes/prometheus), once Prometheus Vestige III is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "eternal-blade-dance",
+   "name": "Eternal Blade Dance",
+   "firstSeen": "12-swirling-flood",
+   "type": "Passive",
+   "effect": "Each dodged attack raises your attack power",
+   "from": "[Prometheus](db:codes/prometheus), once Hunter Vestige IV is restored",
+   "learn": 48000,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "strength-dexterity-up",
+   "name": "Strength/Dexterity Up",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Raises Strength and Dexterity",
+   "from": "[Prometheus](db:codes/prometheus), once Hunter Vestige I is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "one-handed-sword-mastery",
+   "name": "One-handed Sword Mastery",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Raises attack power with a one-handed sword",
+   "from": "[Prometheus](db:codes/prometheus), once Hunter Vestige II is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "ranged-impact",
+   "name": "Ranged Impact",
+   "firstSeen": "03-city-center",
+   "type": "Buff",
+   "effect": "Bayonet shots hit harder for a while",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige Core is restored",
+   "ichor": 5,
+   "needs": "DEX C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "binding-mark",
+   "name": "Binding Mark",
+   "firstSeen": "03-city-center",
+   "type": "Buff",
+   "effect": "Your weapon builds up slow for a while",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige Core is restored",
+   "learn": 560,
+   "ichor": 4,
+   "needs": "DEX C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "flame-spike",
+   "name": "Flame Spike",
+   "firstSeen": "03-city-center",
+   "type": "Attack",
+   "effect": "A quick fire shot",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige Core is restored",
+   "learn": 920,
+   "ichor": 4,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "active-iff",
+   "name": "Active IFF",
+   "firstSeen": "03-city-center",
+   "type": "Skill or support",
+   "effect": "Shows nearby enemies on your radar",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige Core is restored",
+   "learn": 560,
+   "ichor": 1,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "ichor-strikes",
+   "name": "Ichor Strikes",
+   "firstSeen": "04-first-depths",
+   "type": "Passive, while focused",
+   "effect": "Weapon attacks that use Ichor cost less while focused",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige I is restored",
+   "learn": 560,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "dexterity-up",
+   "name": "Dexterity Up",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Raises Dexterity",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige II is restored",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "blood-sacrifice",
+   "name": "Blood Sacrifice",
+   "firstSeen": "04-first-depths",
+   "type": "Skill or support",
+   "effect": "Spend HP to gain Ichor",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige III is restored",
+   "learn": 920,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "hunting-feast",
+   "name": "Hunting Feast",
+   "firstSeen": "12-swirling-flood",
+   "type": "Buff",
+   "effect": "Weapon hits drain more Ichor for a while",
+   "from": "[Hunter](db:codes/hunter), once Hunter Vestige IV is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "MND C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "blow-of-madness",
+   "name": "Blow of Madness",
+   "firstSeen": "01-underground",
+   "type": "Buff",
+   "effect": "Your next attack hits harder",
+   "from": "[Berserker](db:codes/berserker), once Berserker Vestige Core is restored",
+   "ichor": 5,
+   "needs": "STR B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "precision",
+   "name": "Precision",
+   "firstSeen": "01-underground",
+   "type": "Buff",
+   "effect": "Your weapon staggers enemies more easily for a while",
+   "from": "[Berserker](db:codes/berserker), once Berserker Vestige Core is restored",
+   "learn": 560,
+   "ichor": 5,
+   "needs": "STR B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "royal-heart",
+   "name": "Royal Heart",
+   "firstSeen": "01-underground",
+   "type": "Defence",
+   "effect": "Harder to stagger for a while",
+   "from": "[Berserker](db:codes/berserker), once Berserker Vestige Core is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "FOR C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "iron-will",
+   "name": "Iron Will",
+   "firstSeen": "01-underground",
+   "type": "Defence",
+   "effect": "Reduces damage taken for a while",
+   "from": "[Berserker](db:codes/berserker), once Berserker Vestige Core is restored",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "FOR C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "dragon-lunge",
+   "name": "Dragon Lunge",
+   "firstSeen": "01-underground",
+   "type": "Skill or support",
+   "effect": "Two-handed sword or hammer skill: a long leap into an overhead blow",
+   "from": "[Berserker](db:codes/berserker), once Berserker Vestige Core is restored",
+   "learn": 560,
+   "ichor": 6,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "balance-up",
+   "name": "Balance Up",
+   "firstSeen": "01-underground",
+   "type": "Passive",
+   "effect": "Raises balance, so hits stagger you less",
+   "from": "[Berserker](db:codes/berserker), once Berserker Vestige Core is restored",
+   "learn": 560,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "venom-removal",
+   "name": "Venom Removal",
+   "firstSeen": "04-first-depths",
+   "type": "Skill or support",
+   "effect": "Cures venom on you and your partner, or blocks it if cast first",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 920,
+   "ichor": 2,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "slow-removal",
+   "name": "Slow Removal",
+   "firstSeen": "04-first-depths",
+   "type": "Skill or support",
+   "effect": "Cures slow on you and your partner, or blocks it if cast first",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 6400,
+   "ichor": 2,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "lightning-weapon",
+   "name": "Lightning Weapon",
+   "firstSeen": "04-first-depths",
+   "type": "Buff",
+   "effect": "Adds lightning damage to your and your partner's weapons",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 920,
+   "ichor": 5,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "raijins-veil",
+   "name": "Raijin's Veil",
+   "firstSeen": "04-first-depths",
+   "type": "Defence",
+   "effect": "More lightning resistance for you and your partner",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 920,
+   "ichor": 4,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "venom-resistance",
+   "name": "Venom Resistance",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Raises venom resistance",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "sprinter",
+   "name": "Sprinter",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Dashing costs less stamina",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "slow-resistance",
+   "name": "Slow Resistance",
+   "firstSeen": "04-first-depths",
+   "type": "Passive",
+   "effect": "Raises slow resistance",
+   "from": "[Mercury](db:codes/mercury)",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "vivification",
+   "name": "Vivification",
+   "firstSeen": "04-first-depths",
+   "type": "Skill or support",
+   "effect": "Returns you to the last Mistle without losing Haze",
+   "from": "[Mercury](db:codes/mercury), once Hunter Vestige III is restored",
+   "learn": 920,
+   "ichor": 10,
+   "needs": "MND D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "revenants-hunger",
+   "name": "Revenant's Hunger",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive",
+   "effect": "Enemies give more Haze",
+   "from": "[Mercury](db:codes/mercury), once Survivor Vestige II is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "maintained-focus",
+   "name": "Maintained Focus",
+   "firstSeen": "22-gov-center",
+   "type": "Passive, while focused",
+   "effect": "The focus gauge runs out more slowly while focused",
+   "from": "[Mercury](db:codes/mercury), once Scout Vestige I is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "chaotic-ash",
+   "name": "Chaotic Ash",
+   "firstSeen": "25-extra-ending",
+   "type": "Attack",
+   "effect": "A shot that drains Ichor from the target",
+   "from": "[Queen](db:codes/queen)",
+   "ichor": 1,
+   "needs": "MND B, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "rage-of-perkunas",
+   "name": "Rage of Perkunas",
+   "firstSeen": "25-extra-ending",
+   "type": "Attack",
+   "effect": "A wide lightning shock",
+   "from": "[Queen](db:codes/queen)",
+   "learn": 36000,
+   "ichor": 10,
+   "needs": "WIL A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "baba-yagas-gaze",
+   "name": "Baba Yaga's Gaze",
+   "firstSeen": "25-extra-ending",
+   "type": "Attack",
+   "effect": "A wide wave of cold",
+   "from": "[Queen](db:codes/queen)",
+   "learn": 48000,
+   "ichor": 10,
+   "needs": "WIL A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "walpurgis-fire",
+   "name": "Walpurgis Fire",
+   "firstSeen": "25-extra-ending",
+   "type": "Attack",
+   "effect": "A wide blaze",
+   "from": "[Queen](db:codes/queen)",
+   "learn": 48000,
+   "ichor": 10,
+   "needs": "WIL A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "purging-thorn",
+   "name": "Purging Thorn",
+   "firstSeen": "25-extra-ending",
+   "type": "Attack",
+   "effect": "A giant thorn forms in the air and pierces the target",
+   "from": "[Queen](db:codes/queen)",
+   "learn": 48000,
+   "ichor": 10,
+   "needs": "MND B, WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "willpower-up",
+   "name": "Willpower Up",
+   "firstSeen": "25-extra-ending",
+   "type": "Passive",
+   "effect": "Raises Willpower",
+   "from": "[Queen](db:codes/queen)",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "sonic-arrow",
+   "name": "Sonic Arrow",
+   "firstSeen": "01-underground",
+   "type": "Attack",
+   "effect": "A cheap blood shot, good for luring one enemy",
+   "from": "[Ranger](db:codes/ranger)",
+   "ichor": 1,
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "venom-mark",
+   "name": "Venom Mark",
+   "firstSeen": "01-underground",
+   "type": "Buff",
+   "effect": "Your weapon builds up venom for a while",
+   "from": "[Ranger](db:codes/ranger)",
+   "learn": 560,
+   "ichor": 4,
+   "needs": "DEX C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "shifting-hollow",
+   "name": "Shifting Hollow",
+   "firstSeen": "01-underground",
+   "type": "Skill or support",
+   "effect": "Dash forward as mist, through attacks",
+   "from": "[Ranger](db:codes/ranger)",
+   "ichor": 1,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "spoils-spotter",
+   "name": "Spoils Spotter",
+   "firstSeen": "01-underground",
+   "type": "Skill or support",
+   "effect": "Tells you whether uncollected items are nearby",
+   "from": "[Ranger](db:codes/ranger)",
+   "learn": 560,
+   "ichor": 2,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "stamina-boost",
+   "name": "Stamina Boost",
+   "firstSeen": "01-underground",
+   "type": "Passive",
+   "effect": "Raises maximum stamina",
+   "from": "[Ranger](db:codes/ranger)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "guard-stability-focus",
+   "name": "Guard Stability",
+   "firstSeen": "01-underground",
+   "type": "Passive, while focused",
+   "effect": "Guarding costs less stamina while focused",
+   "from": "[Ranger](db:codes/ranger)",
+   "learn": 560,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "frenzied-fire",
+   "name": "Frenzied Fire",
+   "firstSeen": "10-memory",
+   "type": "Special",
+   "effect": "A shot that lowers the target's focus gauge",
+   "from": "[Queenslayer](db:codes/queenslayer), once Queenslayer Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "cleansing-light",
+   "name": "Cleansing Light",
+   "firstSeen": "10-memory",
+   "type": "Skill or support",
+   "effect": "For a while, part of the damage you take heals back slowly",
+   "from": "[Queenslayer](db:codes/queenslayer), once Queenslayer Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 10,
+   "needs": "MND C, VIT C+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "final-journey",
+   "name": "Final Journey",
+   "firstSeen": "10-memory",
+   "type": "Buff",
+   "effect": "Fully heals you and raises everything, then kills you when it runs out. Resting or beating the boss ends it safely",
+   "from": "[Queenslayer](db:codes/queenslayer), once Queenslayer Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "share": "No, this code only",
+   "tags": [
+    "buff",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "circulating-pulse",
+   "name": "Circulating Pulse",
+   "firstSeen": "10-memory",
+   "type": "Skill or support",
+   "effect": "One-handed sword, halberd or bayonet skill: a flurry of strikes",
+   "from": "[Queenslayer](db:codes/queenslayer), once Queenslayer Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 3,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "drain-boost",
+   "name": "Drain Boost",
+   "firstSeen": "10-memory",
+   "type": "Passive, while focused",
+   "effect": "All drains give more while focused",
+   "from": "[Queenslayer](db:codes/queenslayer), once Queenslayer Vestige Core is restored",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "fire-buff",
+   "name": "Fire Buff",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive, while focused",
+   "effect": "Your weapon gains fire damage while focused",
+   "from": "[Scathach](db:codes/scathach)",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "crimson-moon",
+   "name": "Crimson Moon",
+   "firstSeen": "16-falling-flame",
+   "type": "Attack",
+   "effect": "A wide sweep with a fire blade",
+   "from": "[Scathach](db:codes/scathach), once Scathach Vestige I is restored",
+   "learn": 6400,
+   "ichor": 5,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "ember-reversal",
+   "name": "Ember Reversal",
+   "firstSeen": "16-falling-flame",
+   "type": "Attack",
+   "effect": "Fire shots that also cover your back",
+   "from": "[Scathach](db:codes/scathach), once Scathach Vestige II is restored",
+   "learn": 6400,
+   "ichor": 4,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "strength-willpower-up",
+   "name": "Strength/Willpower Up",
+   "firstSeen": "16-falling-flame",
+   "type": "Passive",
+   "effect": "Raises Strength and Willpower",
+   "from": "[Scathach](db:codes/scathach), once Scathach Vestige III is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "time-crunch",
+   "name": "Time Crunch",
+   "firstSeen": "16-falling-flame",
+   "type": "Buff",
+   "effect": "Charged actions are faster for a while",
+   "from": "[Scathach](db:codes/scathach), once Scathach Vestige IV is restored",
+   "learn": 36000,
+   "ichor": 5,
+   "needs": "DEX C, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "peony-flash",
+   "name": "Peony Flash",
+   "firstSeen": "16-falling-flame",
+   "type": "Attack",
+   "effect": "A huge explosion around the target",
+   "from": "[Scathach](db:codes/scathach), once Scathach Vestige V is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "share": "No, this code only",
+   "tags": [
+    "attack",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "slowing-shot",
+   "name": "Slowing Shot",
+   "firstSeen": "22-gov-center",
+   "type": "Special",
+   "effect": "A shot that builds up slow",
+   "from": "[Scout](db:codes/scout), once Scout Vestige Core is restored",
+   "ichor": 3,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "blood-barrage",
+   "name": "Blood Barrage",
+   "firstSeen": "22-gov-center",
+   "type": "Attack",
+   "effect": "A burst of small blood shots",
+   "from": "[Scout](db:codes/scout), once Scout Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 4,
+   "needs": "WIL D+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "slow-trap",
+   "name": "Slow Trap",
+   "firstSeen": "22-gov-center",
+   "type": "Special",
+   "effect": "A trap that builds up slow",
+   "from": "[Scout](db:codes/scout), once Scout Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 6,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "prize-perception",
+   "name": "Prize Perception",
+   "firstSeen": "22-gov-center",
+   "type": "Skill or support",
+   "effect": "Tells you whether uncollected items remain on the map",
+   "from": "[Scout](db:codes/scout), once Scout Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "stun-buff",
+   "name": "Stun Buff",
+   "firstSeen": "22-gov-center",
+   "type": "Passive, while focused",
+   "effect": "Your weapon builds up stun while focused",
+   "from": "[Scout](db:codes/scout), once Scout Vestige Core is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "augmented-regeneration",
+   "name": "Augmented Regeneration",
+   "firstSeen": "22-gov-center",
+   "type": "Passive",
+   "effect": "More regeneration uses",
+   "from": "[Scout](db:codes/scout), once Scout Vestige I is restored",
+   "learn": 36000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "will-o-the-wisp",
+   "name": "Will-o'-the-Wisp",
+   "firstSeen": "24-cleanup",
+   "type": "Attack",
+   "effect": "A blood shot that arcs around to your back",
+   "from": "[Scout](db:codes/scout), once Scout Vestige II is restored",
+   "learn": 36000,
+   "ichor": 3,
+   "needs": "DEX B, WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "desperate-burst",
+   "name": "Desperate Burst",
+   "firstSeen": "02-home-base",
+   "type": "Attack",
+   "effect": "A risky, very large explosion around you",
+   "from": "[Harbinger](db:codes/harbinger)",
+   "ichor": 10,
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "perfect-balance",
+   "name": "Perfect Balance",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Defence",
+   "effect": "The next hit doesn't stagger you",
+   "from": "[Warrior](db:codes/warrior), once Warrior Vestige Core is restored",
+   "learn": 36000,
+   "ichor": 4,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "health-stimulant",
+   "name": "Health Stimulant",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Raises maximum HP",
+   "from": "[Warrior](db:codes/warrior), once Warrior Vestige Core is restored",
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "improved-regeneration",
+   "name": "Improved Regeneration",
+   "firstSeen": "19-crypt-spire-1",
+   "type": "Passive",
+   "effect": "Each regeneration heals more",
+   "from": "[Warrior](db:codes/warrior), once Warrior Vestige Core is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "feral-tenacity",
+   "name": "Feral Tenacity",
+   "firstSeen": "20-crypt-spire-2",
+   "type": "Defence",
+   "effect": "Survive one killing hit with 1 HP, if your HP was high enough",
+   "from": "[Warrior](db:codes/warrior), once Warrior Vestige I is restored",
+   "learn": 36000,
+   "ichor": 10,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "venom-trap",
+   "name": "Venom Trap",
+   "firstSeen": "07-trenches",
+   "type": "Special",
+   "effect": "A trap that builds up venom",
+   "from": "[Darkseeker](db:codes/darkseeker), once Darkseeker Vestige Core is restored",
+   "ichor": 6,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "venomous-shot",
+   "name": "Venomous Shot",
+   "firstSeen": "07-trenches",
+   "type": "Special",
+   "effect": "A shot that builds up venom",
+   "from": "[Darkseeker](db:codes/darkseeker), once Darkseeker Vestige Core is restored",
+   "learn": 920,
+   "ichor": 3,
+   "needs": "WIL C",
+   "share": "Yes, once mastered",
+   "tags": [
+    "special"
+   ]
+  },
+  {
+   "id": "sanguine-roar",
+   "name": "Sanguine Roar",
+   "firstSeen": "07-trenches",
+   "type": "Attack",
+   "effect": "A large blood shot",
+   "from": "[Darkseeker](db:codes/darkseeker), once Darkseeker Vestige Core is restored",
+   "learn": 6400,
+   "ichor": 6,
+   "needs": "WIL B",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "fall-damage-reduction",
+   "name": "Fall Damage Reduction",
+   "firstSeen": "07-trenches",
+   "type": "Passive",
+   "effect": "Falls hurt less",
+   "from": "[Darkseeker](db:codes/darkseeker), once Darkseeker Vestige Core is restored",
+   "learn": 920,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "venom-buff",
+   "name": "Venom Buff",
+   "firstSeen": "07-trenches",
+   "type": "Passive, while focused",
+   "effect": "Your weapon builds up venom while focused",
+   "from": "[Darkseeker](db:codes/darkseeker), once Darkseeker Vestige Core is restored",
+   "learn": 6400,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "blood-draining-venom",
+   "name": "Blood-draining Venom",
+   "firstSeen": "08-side-trips",
+   "type": "Passive",
+   "effect": "Nearby enemies hurt by venom give you Ichor",
+   "from": "[Darkseeker](db:codes/darkseeker), once Darkseeker Vestige I is restored",
+   "learn": 6400,
+   "share": "No, this code only",
+   "tags": [
+    "passive",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "tranquil-slice",
+   "name": "Tranquil Slice",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Skill or support",
+   "effect": "One-handed sword skill: an instant slash from a still stance",
+   "from": "[Achilles](db:codes/achilles), once Achilles Vestige Core is restored",
+   "ichor": 7,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "circular-cleaver",
+   "name": "Circular Cleaver",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Skill or support",
+   "effect": "One-handed sword, halberd or bayonet skill: a leaping spin slash",
+   "from": "[Achilles](db:codes/achilles), once Achilles Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 6,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "invigorating-rush",
+   "name": "Invigorating Rush",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Skill or support",
+   "effect": "For a while, dodging an attack refills stamina",
+   "from": "[Achilles](db:codes/achilles), once Achilles Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 6,
+   "needs": "FOR S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "serene-stance",
+   "name": "Serene Stance",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Skill or support",
+   "effect": "A stance that refills all stamina",
+   "from": "[Achilles](db:codes/achilles), once Achilles Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "FOR S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "savage-dive",
+   "name": "Savage Dive",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Skill or support",
+   "effect": "One-handed sword, halberd or bayonet skill: dive from the air into a sweep",
+   "from": "[Surt](db:codes/surt)",
+   "ichor": 4,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "homing-hellfire",
+   "name": "Homing Hellfire",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Attack",
+   "effect": "A whirl of fire that follows the target",
+   "from": "[Surt](db:codes/surt), once Surt Flamecore I is restored",
+   "learn": 48000,
+   "ichor": 8,
+   "needs": "WIL C+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "dancing-fireblade",
+   "name": "Dancing Fireblade",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Attack",
+   "effect": "A fire blade circles around you",
+   "from": "[Surt](db:codes/surt), once Surt Flamecore II is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "WIL C+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "strength-fortitude-up",
+   "name": "Strength/Fortitude Up",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Passive",
+   "effect": "Raises Strength and Fortitude",
+   "from": "[Surt](db:codes/surt), once Surt Flamecore III is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "meteor-crush",
+   "name": "Meteor Crush",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Attack",
+   "effect": "Burning rocks rain on the target",
+   "from": "[Perseus](db:codes/perseus), once Perseus Vestige Core is restored",
+   "ichor": 10,
+   "needs": "WIL S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "frost-wave",
+   "name": "Frost Wave",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Attack",
+   "effect": "Cold spreads along the ground around you",
+   "from": "[Perseus](db:codes/perseus), once Perseus Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "MND S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "field-of-thirst",
+   "name": "Field of Thirst",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Attack",
+   "effect": "A field that keeps draining Ichor from enemies inside",
+   "from": "[Perseus](db:codes/perseus), once Perseus Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 2,
+   "needs": "WIL S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "ichor-regeneration",
+   "name": "Ichor Regeneration",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Skill or support",
+   "effect": "Ichor refills over time, but your weapon attack and defence drop",
+   "from": "[Perseus](db:codes/perseus), once Perseus Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 4,
+   "needs": "WIL S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "frost-turret",
+   "name": "Frost Turret",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Attack",
+   "effect": "An ice block that keeps firing shards",
+   "from": "[Ymir](db:codes/ymir)",
+   "ichor": 7,
+   "needs": "WIL A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "hoarfrost-stream",
+   "name": "Hoarfrost Stream",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Attack",
+   "effect": "Ice beams sweep out in every direction",
+   "from": "[Ymir](db:codes/ymir), once Ymir Frostcore I is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "needs": "WIL A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "ichor-focus",
+   "name": "Ichor Focus",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Passive, while focused",
+   "effect": "Restores Ichor when you become focused",
+   "from": "[Ymir](db:codes/ymir), once Ymir Frostcore II is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "willpower-vitality-up",
+   "name": "Willpower/Vitality Up",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Passive",
+   "effect": "Raises Willpower and Vitality",
+   "from": "[Ymir](db:codes/ymir), once Ymir Frostcore III is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "radiant-barrel",
+   "name": "Radiant Barrel",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Skill or support",
+   "effect": "Bayonet skill: strong piercing shots",
+   "from": "[Orion](db:codes/orion), once Orion Vestige Core is restored",
+   "ichor": 10,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "focus-recovery",
+   "name": "Focus Recovery",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Skill or support",
+   "effect": "Fills part of the focus gauge",
+   "from": "[Orion](db:codes/orion), once Orion Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "DEX S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "ichor-efficiency",
+   "name": "Ichor Efficiency",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Buff",
+   "effect": "Weapon attacks that use Ichor cost less for a while",
+   "from": "[Orion](db:codes/orion), once Orion Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "WIL S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "stopping-power",
+   "name": "Stopping Power",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Passive, while focused",
+   "effect": "Bayonet shots stagger more while focused",
+   "from": "[Orion](db:codes/orion), once Orion Vestige Core is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "rush-of-blood",
+   "name": "Rush of Blood",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Passive",
+   "effect": "A much higher Ichor limit, but weaker gifts and slower stamina recovery",
+   "from": "[Orion](db:codes/orion), once Orion Vestige Core is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "steadfast-strike",
+   "name": "Steadfast Strike",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Skill or support",
+   "effect": "Two-handed sword or hammer skill: one blow that is very hard to interrupt",
+   "from": "[Pollux](db:codes/pollux), once Pollux Vestige Core is restored",
+   "ichor": 6,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "usurpers-blade",
+   "name": "Usurper's Blade",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Skill or support",
+   "effect": "Halberd skill: a slash that heals you",
+   "from": "[Pollux](db:codes/pollux), once Pollux Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 6,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "sturdy-body",
+   "name": "Sturdy Body",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Buff",
+   "effect": "Raises maximum HP for a while, but weakens your gifts",
+   "from": "[Pollux](db:codes/pollux), once Pollux Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "VIT S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "circular-guard",
+   "name": "Circular Guard",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Defence",
+   "effect": "Guard covers every direction",
+   "from": "[Pollux](db:codes/pollux), once Pollux Vestige Core is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "VIT S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "ichor-resonance-receive",
+   "name": "Ichor Resonance (Receive)",
+   "firstSeen": "21-outskirts",
+   "type": "Skill or support",
+   "effect": "You gain the same Ichor your partner gains",
+   "from": "[Asclepius](db:codes/asclepius), once Asclepius Vestige Core is restored",
+   "ichor": 5,
+   "needs": "VIT S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "ichor-resonance-send",
+   "name": "Ichor Resonance (Send)",
+   "firstSeen": "28-fiery-oblivion",
+   "type": "Skill or support",
+   "effect": "Your partner gains the same Ichor you gain",
+   "from": "[Asclepius](db:codes/asclepius), once Asclepius Vestige I is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "FOR S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "offensive-order",
+   "name": "Offensive Order",
+   "firstSeen": "30-celestial-ice-prison",
+   "type": "Buff",
+   "effect": "You and your partner trade defence for attack for a while",
+   "from": "[Asclepius](db:codes/asclepius), once Asclepius Vestige II is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "FOR S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "buff"
+   ]
+  },
+  {
+   "id": "defensive-order",
+   "name": "Defensive Order",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Defence",
+   "effect": "You and your partner trade attack for defence for a while",
+   "from": "[Asclepius](db:codes/asclepius), once Asclepius Vestige III is restored",
+   "learn": 48000,
+   "ichor": 5,
+   "needs": "VIT S",
+   "share": "Yes, once mastered",
+   "tags": [
+    "defence"
+   ]
+  },
+  {
+   "id": "zero-recast",
+   "name": "Zero Recast",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Skill or support",
+   "effect": "Makes your partner's gifts ready at once",
+   "from": "[Asclepius](db:codes/asclepius), once Asclepius Vestige IV is restored",
+   "learn": 48000,
+   "ichor": 10,
+   "needs": "VIT C+, FOR C+",
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  },
+  {
+   "id": "thunderbolt-impact",
+   "name": "Thunderbolt Impact",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Attack",
+   "effect": "Leap up and land in a lightning explosion",
+   "from": "[Váli](db:codes/vali)",
+   "learn": 48000,
+   "ichor": 6,
+   "needs": "MND A",
+   "share": "Yes, once mastered",
+   "tags": [
+    "attack"
+   ]
+  },
+  {
+   "id": "dexterity-mind-up",
+   "name": "Dexterity/Mind Up",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Passive",
+   "effect": "Raises Dexterity and Mind",
+   "from": "[Váli](db:codes/vali), once Váli Thundercore I is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "all-stats-up",
+   "name": "All Stats Up",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Passive, while focused",
+   "effect": "Raises every stat while focused",
+   "from": "[Váli](db:codes/vali), once Váli Thundercore II is restored",
+   "learn": 48000,
+   "share": "Yes, once mastered",
+   "tags": [
+    "passive"
+   ]
+  },
+  {
+   "id": "lightning-charge",
+   "name": "Lightning Charge",
+   "firstSeen": "32-eternal-abyss",
+   "type": "Skill or support",
+   "effect": "Rush in and strike with a lightning palm",
+   "from": "[Váli](db:codes/vali), once Váli Thundercore III is restored",
+   "learn": 48000,
+   "ichor": 2,
+   "share": "Yes, once mastered",
+   "tags": [
+    "skill-or-support"
+   ]
+  }
+ ]
+}

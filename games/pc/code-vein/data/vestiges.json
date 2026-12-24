@@ -1,0 +1,650 @@
+{
+ "id": "vestiges",
+ "entries": [
+  {
+   "id": "survivor-core",
+   "name": "Survivor Vestige Core",
+   "firstSeen": "15-ashen-cavern",
+   "where": "Ashen Cavern, past the second pillar-hall Mistle",
+   "unlocks": "[Leak Removal](db:gifts/leak-removal), [Treasure Tracker](db:gifts/treasure-tracker), [Vitality Up](db:gifts/vitality-up), [Leak Resistance](db:gifts/leak-resistance)"
+  },
+  {
+   "id": "survivor-i",
+   "name": "Survivor Vestige I",
+   "firstSeen": "16-falling-flame",
+   "needs": "Survivor Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Guard Stability](db:gifts/guard-stability), [Bayonet Mastery](db:gifts/bayonet-mastery)"
+  },
+  {
+   "id": "survivor-ii",
+   "name": "Survivor Vestige II",
+   "firstSeen": "16-falling-flame",
+   "needs": "Survivor Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Valiant Heart](db:gifts/valiant-heart), [Revenant's Hunger](db:gifts/revenants-hunger)"
+  },
+  {
+   "id": "survivor-iii",
+   "name": "Survivor Vestige III",
+   "firstSeen": "16-falling-flame",
+   "needs": "Survivor Part C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Life Steal](db:gifts/life-steal), [Blood Grab](db:gifts/blood-grab)"
+  },
+  {
+   "id": "artemis-i",
+   "name": "Artemis Vestige I",
+   "firstSeen": "16-falling-flame",
+   "needs": "Artemis Part A, Artemis Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Dexterity/Willpower Up](db:gifts/dexterity-willpower-up)"
+  },
+  {
+   "id": "artemis-ii",
+   "name": "Artemis Vestige II",
+   "firstSeen": "16-falling-flame",
+   "needs": "Artemis Part C, Artemis Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Bloodsucking Blades](db:gifts/bloodsucking-blades)"
+  },
+  {
+   "id": "assassin-i",
+   "name": "Assassin Vestige I",
+   "firstSeen": "06-butterfly",
+   "needs": "Assassin Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Dogged Fighter](db:gifts/dogged-fighter), [Concentration](db:gifts/concentration)"
+  },
+  {
+   "id": "atlas-i",
+   "name": "Atlas Vestige I",
+   "firstSeen": "06-butterfly",
+   "needs": "Atlas Part A, Atlas Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Guard Reversal](db:gifts/guard-reversal)"
+  },
+  {
+   "id": "atlas-ii",
+   "name": "Atlas Vestige II",
+   "firstSeen": "06-butterfly",
+   "needs": "Atlas Part C, Atlas Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Two-handed Sword Mastery](db:gifts/two-handed-sword-mastery)"
+  },
+  {
+   "id": "assassin-ii",
+   "name": "Assassin Vestige II",
+   "firstSeen": "06-butterfly",
+   "needs": "Assassin Part B, Assassin Part C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Strength/Vitality Up](db:gifts/strength-vitality-up), [Merciless Reaper](db:gifts/merciless-reaper)"
+  },
+  {
+   "id": "assassin-iii",
+   "name": "Assassin Vestige III",
+   "firstSeen": "06-butterfly",
+   "needs": "Assassin Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Firm Stand](db:gifts/firm-stand), [Stun Trap](db:gifts/stun-trap)"
+  },
+  {
+   "id": "assassin-core",
+   "name": "Assassin Vestige Core",
+   "firstSeen": "05-howling-pit",
+   "where": "Howling Pit, raised platform in the first flooded area",
+   "unlocks": "[Nightstalker](db:gifts/nightstalker), [Numbing Mark](db:gifts/numbing-mark), [Overdrive](db:gifts/overdrive), [Shadow Assault](db:gifts/shadow-assault), [Sharpened Fangs](db:gifts/sharpened-fangs)"
+  },
+  {
+   "id": "dark-knight-core",
+   "name": "Dark Knight Vestige Core",
+   "firstSeen": "15-ashen-cavern",
+   "where": "From the boss of the Ashen Cavern",
+   "unlocks": "[Blood Weapon](db:gifts/blood-weapon), [Flame Protection](db:gifts/flame-protection), [Blood Spike](db:gifts/blood-spike), [Somatic Zeal](db:gifts/somatic-zeal), [Chariot Rush](db:gifts/chariot-rush), [Halberd Mastery](db:gifts/halberd-mastery)"
+  },
+  {
+   "id": "demeter-core",
+   "name": "Demeter Vestige Core",
+   "firstSeen": "24-cleanup",
+   "where": "Crypt of the Ribcage, down the stairs, after an ending",
+   "unlocks": "[Disremember](db:gifts/disremember), [Prismatic Veil](db:gifts/prismatic-veil), [Auto Heal](db:gifts/auto-heal), [Mind/Fortitude Up](db:gifts/mind-fortitude-up)"
+  },
+  {
+   "id": "eos-i",
+   "name": "Eos Vestige I",
+   "firstSeen": "12-swirling-flood",
+   "where": "From Io, after the Cathedral",
+   "unlocks": "[Mind/Vitality Up](db:gifts/mind-vitality-up)"
+  },
+  {
+   "id": "eos-ii",
+   "name": "Eos Vestige II",
+   "firstSeen": "14-depths-2",
+   "needs": "Eos Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Antibody Generation](db:gifts/antibody-generation)"
+  },
+  {
+   "id": "eos-iii",
+   "name": "Eos Vestige III",
+   "firstSeen": "17-depths-3",
+   "needs": "Eos Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Elemental Wall](db:gifts/elemental-wall)"
+  },
+  {
+   "id": "eos-iv",
+   "name": "Eos Vestige IV",
+   "firstSeen": "19-crypt-spire-1",
+   "needs": "Eos Part C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Bridge to Glory](db:gifts/bridge-to-glory)"
+  },
+  {
+   "id": "eos-v",
+   "name": "Eos Vestige V",
+   "firstSeen": "22-gov-center",
+   "needs": "Eos Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Regenerator](db:gifts/regenerator)"
+  },
+  {
+   "id": "eos-vi",
+   "name": "Eos Vestige VI",
+   "firstSeen": "22-gov-center",
+   "needs": "Eos Part E",
+   "where": "Restore with the Attendant of the Relics",
+   "unlocks": "[Panacea's Essence](db:gifts/panaceas-essence)"
+  },
+  {
+   "id": "eos-vii",
+   "name": "Eos Vestige VII",
+   "firstSeen": "24-cleanup",
+   "needs": "Eos Part F",
+   "where": "Restore with Io, only after the first ending",
+   "unlocks": "[Ablative Blood](db:gifts/ablative-blood)"
+  },
+  {
+   "id": "fionn-i",
+   "name": "Fionn Vestige I",
+   "firstSeen": "05-howling-pit",
+   "where": "Given to you after the Howling Pit boss",
+   "unlocks": "[Crushing Might](db:gifts/crushing-might)"
+  },
+  {
+   "id": "fionn-ii",
+   "name": "Fionn Vestige II",
+   "firstSeen": "13-ridge",
+   "needs": "Fionn Part A, Fionn Part B",
+   "where": "Restore with the attendant before the Ridge boss",
+   "unlocks": "[Frost Weapon](db:gifts/frost-weapon)"
+  },
+  {
+   "id": "fionn-iii",
+   "name": "Fionn Vestige III",
+   "firstSeen": "13-ridge",
+   "where": "Cutscene in the cave on the Ridge",
+   "unlocks": "[Hammer Mastery](db:gifts/hammer-mastery)"
+  },
+  {
+   "id": "fionn-iv",
+   "name": "Fionn Vestige IV",
+   "firstSeen": "13-ridge",
+   "needs": "Fionn Part C, Fionn Part D",
+   "where": "Restore with the attendant before the Ridge boss",
+   "unlocks": "[Focused Guard](db:gifts/focused-guard)"
+  },
+  {
+   "id": "fionn-v",
+   "name": "Fionn Vestige V",
+   "firstSeen": "13-ridge",
+   "where": "Restore the Successor of the Breath",
+   "unlocks": "[Red Shoes](db:gifts/red-shoes)"
+  },
+  {
+   "id": "harmonia-i",
+   "name": "Harmonia Vestige I",
+   "firstSeen": "18-crown-of-sand",
+   "needs": "Harmonia Part A",
+   "where": "Restore with the attendant before the boss",
+   "unlocks": "[Mind/Willpower Up](db:gifts/mind-willpower-up)"
+  },
+  {
+   "id": "harmonia-ii",
+   "name": "Harmonia Vestige II",
+   "firstSeen": "18-crown-of-sand",
+   "needs": "Harmonia Part B, Harmonia Part C",
+   "where": "Restore with the attendant before the boss",
+   "unlocks": "[Sand Edge](db:gifts/sand-edge)"
+  },
+  {
+   "id": "harmonia-iii",
+   "name": "Harmonia Vestige III",
+   "firstSeen": "18-crown-of-sand",
+   "needs": "Harmonia Part D, Harmonia Part E",
+   "where": "Restore with the attendant before the boss",
+   "unlocks": "[Volatile Storm](db:gifts/volatile-storm)"
+  },
+  {
+   "id": "harmonia-iv",
+   "name": "Harmonia Vestige IV",
+   "firstSeen": "18-crown-of-sand",
+   "where": "Restore the Successor of the Throat",
+   "unlocks": "[Supernatural Blood](db:gifts/supernatural-blood)"
+  },
+  {
+   "id": "hephaestus-i",
+   "name": "Hephaestus Vestige I",
+   "firstSeen": "20-crypt-spire-2",
+   "needs": "Hephaestus Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Flames of Rage](db:gifts/flames-of-rage)"
+  },
+  {
+   "id": "hephaestus-ii",
+   "name": "Hephaestus Vestige II",
+   "firstSeen": "20-crypt-spire-2",
+   "needs": "Hephaestus Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Swift Destruction](db:gifts/swift-destruction)"
+  },
+  {
+   "id": "hephaestus-iii",
+   "name": "Hephaestus Vestige III",
+   "firstSeen": "20-crypt-spire-2",
+   "needs": "Hephaestus Part C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Dancing Blaze](db:gifts/dancing-blaze)"
+  },
+  {
+   "id": "warrior-i",
+   "name": "Warrior Vestige I",
+   "firstSeen": "20-crypt-spire-2",
+   "needs": "Warrior Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Evasive Snare](db:gifts/evasive-snare), [Feral Tenacity](db:gifts/feral-tenacity)"
+  },
+  {
+   "id": "hermes-i",
+   "name": "Hermes Vestige I",
+   "firstSeen": "04-first-depths",
+   "needs": "Hermes Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Strength Up](db:gifts/strength-up)"
+  },
+  {
+   "id": "hermes-ii",
+   "name": "Hermes Vestige II",
+   "firstSeen": "12-swirling-flood",
+   "needs": "Hermes Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Revenant's Greed](db:gifts/revenants-greed)"
+  },
+  {
+   "id": "hermes-iii",
+   "name": "Hermes Vestige III",
+   "firstSeen": "16-falling-flame",
+   "needs": "Hermes Part C, Hermes Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Focused Carnage](db:gifts/focused-carnage)"
+  },
+  {
+   "id": "scout-ii",
+   "name": "Scout Vestige II",
+   "firstSeen": "24-cleanup",
+   "needs": "Scout Part C, Scout Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Heroic Fang](db:gifts/heroic-fang), [Will-o'-the-Wisp](db:gifts/will-o-the-wisp)"
+  },
+  {
+   "id": "ishtar-core",
+   "name": "Ishtar Vestige Core",
+   "firstSeen": "21-outskirts",
+   "where": "From the boss of the Outskirts",
+   "unlocks": "[Goddess's Smile](db:gifts/goddesss-smile), [Light Impulse](db:gifts/light-impulse), [Mind Up](db:gifts/mind-up), [Deliverance](db:gifts/deliverance)"
+  },
+  {
+   "id": "isis-i",
+   "name": "Isis Vestige I",
+   "firstSeen": "11-cathedral-2",
+   "needs": "Isis Part A",
+   "where": "Restore with the attendant before the Cathedral boss",
+   "unlocks": "[Vow of Ichor](db:gifts/vow-of-ichor)"
+  },
+  {
+   "id": "isis-ii",
+   "name": "Isis Vestige II",
+   "firstSeen": "11-cathedral-2",
+   "needs": "Isis Part B, Isis Part C",
+   "where": "Restore with the attendant before the Cathedral boss",
+   "unlocks": "[Blast Bolt](db:gifts/blast-bolt)"
+  },
+  {
+   "id": "isis-iii",
+   "name": "Isis Vestige III",
+   "firstSeen": "11-cathedral-2",
+   "needs": "Isis Part D, Isis Part E",
+   "where": "Restore with the attendant before the Cathedral boss",
+   "unlocks": "[Indra's Coil](db:gifts/indras-coil)"
+  },
+  {
+   "id": "isis-iv",
+   "name": "Isis Vestige IV",
+   "firstSeen": "11-cathedral-2",
+   "where": "Restore the Successor of the Ribcage",
+   "unlocks": "[Fourfold Verdict](db:gifts/fourfold-verdict)"
+  },
+  {
+   "id": "breath-core",
+   "name": "Breath Vestige Core",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "where": "Leave the Successor of the Breath unrestored",
+   "unlocks": "[Cloak of Winter](db:gifts/cloak-of-winter), [Aurora Flash](db:gifts/aurora-flash), [Juggernaut](db:gifts/juggernaut), [Legion Punisher](db:gifts/legion-punisher), [Revenant's Ambition](db:gifts/revenants-ambition)"
+  },
+  {
+   "id": "throat-core",
+   "name": "Throat Vestige Core",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "where": "Leave the Successor of the Throat unrestored",
+   "unlocks": "[Dark Shout](db:gifts/dark-shout), [Arm of Set](db:gifts/arm-of-set), [Sands of Depravity](db:gifts/sands-of-depravity), [Ichor Reduction](db:gifts/ichor-reduction)"
+  },
+  {
+   "id": "ribcage-core",
+   "name": "Ribcage Vestige Core",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "where": "Leave the Successor of the Ribcage unrestored",
+   "unlocks": "[Dusk Edge](db:gifts/dusk-edge), [Elder Contract](db:gifts/elder-contract), [Ichorous Ice](db:gifts/ichorous-ice), [Vodnik Mass](db:gifts/vodnik-mass), [Twilight](db:gifts/twilight)"
+  },
+  {
+   "id": "claw-core",
+   "name": "Claw Vestige Core",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "where": "Leave the Successor of the Claw unrestored",
+   "unlocks": "[Rose Flame](db:gifts/rose-flame), [Fire Lily](db:gifts/fire-lily), [Sly Vengeance](db:gifts/sly-vengeance), [Increased Gift Speed](db:gifts/increased-gift-speed)"
+  },
+  {
+   "id": "prometheus-i",
+   "name": "Prometheus Vestige I",
+   "firstSeen": "06-butterfly",
+   "where": "Given to you on the way into the Trenches",
+   "unlocks": "[Flame Weapon](db:gifts/flame-weapon)"
+  },
+  {
+   "id": "prometheus-ii",
+   "name": "Prometheus Vestige II",
+   "firstSeen": "08-side-trips",
+   "needs": "Prometheus Part A, Prometheus Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Savvy Evasion](db:gifts/savvy-evasion)"
+  },
+  {
+   "id": "prometheus-iii",
+   "name": "Prometheus Vestige III",
+   "firstSeen": "12-swirling-flood",
+   "needs": "Prometheus Part C, Prometheus Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Deft Parry](db:gifts/deft-parry)"
+  },
+  {
+   "id": "hunter-iv",
+   "name": "Hunter Vestige IV",
+   "firstSeen": "12-swirling-flood",
+   "needs": "Hunter Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Eternal Blade Dance](db:gifts/eternal-blade-dance), [Hunting Feast](db:gifts/hunting-feast)"
+  },
+  {
+   "id": "hunter-i",
+   "name": "Hunter Vestige I",
+   "firstSeen": "04-first-depths",
+   "needs": "Hunter Part A",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Strength/Dexterity Up](db:gifts/strength-dexterity-up), [Ichor Strikes](db:gifts/ichor-strikes)"
+  },
+  {
+   "id": "hunter-ii",
+   "name": "Hunter Vestige II",
+   "firstSeen": "04-first-depths",
+   "needs": "Hunter Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[One-handed Sword Mastery](db:gifts/one-handed-sword-mastery), [Dexterity Up](db:gifts/dexterity-up)"
+  },
+  {
+   "id": "hunter-core",
+   "name": "Hunter Vestige Core",
+   "firstSeen": "03-city-center",
+   "where": "City Center, behind the truck at the first Trial of Blood",
+   "unlocks": "[Ranged Impact](db:gifts/ranged-impact), [Binding Mark](db:gifts/binding-mark), [Flame Spike](db:gifts/flame-spike), [Active IFF](db:gifts/active-iff)"
+  },
+  {
+   "id": "hunter-iii",
+   "name": "Hunter Vestige III",
+   "firstSeen": "04-first-depths",
+   "needs": "Hunter Part C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Blood Sacrifice](db:gifts/blood-sacrifice), [Vivification](db:gifts/vivification)"
+  },
+  {
+   "id": "berserker-core",
+   "name": "Berserker Vestige Core",
+   "firstSeen": "01-underground",
+   "where": "On the ground after the first boss",
+   "unlocks": "[Blow of Madness](db:gifts/blow-of-madness), [Precision](db:gifts/precision), [Royal Heart](db:gifts/royal-heart), [Iron Will](db:gifts/iron-will), [Dragon Lunge](db:gifts/dragon-lunge), [Balance Up](db:gifts/balance-up)"
+  },
+  {
+   "id": "scout-i",
+   "name": "Scout Vestige I",
+   "firstSeen": "22-gov-center",
+   "needs": "Scout Part A, Scout Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Maintained Focus](db:gifts/maintained-focus), [Augmented Regeneration](db:gifts/augmented-regeneration)"
+  },
+  {
+   "id": "queenslayer-core",
+   "name": "Queenslayer Vestige Core",
+   "firstSeen": "10-memory",
+   "where": "From the boss of the Memory of Player",
+   "unlocks": "[Frenzied Fire](db:gifts/frenzied-fire), [Cleansing Light](db:gifts/cleansing-light), [Final Journey](db:gifts/final-journey), [Circulating Pulse](db:gifts/circulating-pulse), [Drain Boost](db:gifts/drain-boost)"
+  },
+  {
+   "id": "scathach-i",
+   "name": "Scathach Vestige I",
+   "firstSeen": "16-falling-flame",
+   "where": "Cutscene halfway through the City of Falling Flame",
+   "unlocks": "[Crimson Moon](db:gifts/crimson-moon)"
+  },
+  {
+   "id": "scathach-ii",
+   "name": "Scathach Vestige II",
+   "firstSeen": "16-falling-flame",
+   "needs": "Scathach Part A",
+   "where": "Restore with the attendant before the boss",
+   "unlocks": "[Ember Reversal](db:gifts/ember-reversal)"
+  },
+  {
+   "id": "scathach-iii",
+   "name": "Scathach Vestige III",
+   "firstSeen": "16-falling-flame",
+   "needs": "Scathach Part B, Scathach Part C",
+   "where": "Restore with the attendant before the boss",
+   "unlocks": "[Strength/Willpower Up](db:gifts/strength-willpower-up)"
+  },
+  {
+   "id": "scathach-iv",
+   "name": "Scathach Vestige IV",
+   "firstSeen": "16-falling-flame",
+   "needs": "Scathach Part D, Scathach Part E",
+   "where": "Restore with the attendant before the boss",
+   "unlocks": "[Time Crunch](db:gifts/time-crunch)"
+  },
+  {
+   "id": "scathach-v",
+   "name": "Scathach Vestige V",
+   "firstSeen": "16-falling-flame",
+   "where": "Restore the Successor of the Claw",
+   "unlocks": "[Peony Flash](db:gifts/peony-flash)"
+  },
+  {
+   "id": "scout-core",
+   "name": "Scout Vestige Core",
+   "firstSeen": "22-gov-center",
+   "where": "Rocky Ruins",
+   "unlocks": "[Slowing Shot](db:gifts/slowing-shot), [Blood Barrage](db:gifts/blood-barrage), [Slow Trap](db:gifts/slow-trap), [Prize Perception](db:gifts/prize-perception), [Stun Buff](db:gifts/stun-buff)"
+  },
+  {
+   "id": "warrior-core",
+   "name": "Warrior Vestige Core",
+   "firstSeen": "19-crypt-spire-1",
+   "where": "Crypt Spire, up the ladder past the four Monkeys",
+   "unlocks": "[Perfect Balance](db:gifts/perfect-balance), [Health Stimulant](db:gifts/health-stimulant), [Improved Regeneration](db:gifts/improved-regeneration)"
+  },
+  {
+   "id": "darkseeker-core",
+   "name": "Darkseeker Vestige Core",
+   "firstSeen": "07-trenches",
+   "where": "At the Bloodspring behind the Trenches boss",
+   "unlocks": "[Venom Trap](db:gifts/venom-trap), [Venomous Shot](db:gifts/venomous-shot), [Sanguine Roar](db:gifts/sanguine-roar), [Fall Damage Reduction](db:gifts/fall-damage-reduction), [Venom Buff](db:gifts/venom-buff)"
+  },
+  {
+   "id": "darkseeker-i",
+   "name": "Darkseeker Vestige I",
+   "firstSeen": "08-side-trips",
+   "needs": "Darkseeker Part A, Darkseeker Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Blood-draining Venom](db:gifts/blood-draining-venom)"
+  },
+  {
+   "id": "achilles-core",
+   "name": "Achilles Vestige Core",
+   "firstSeen": "28-fiery-oblivion",
+   "needs": "Achilles Core Fragment A, Achilles Core Fragment B, Achilles Core Fragment C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Tranquil Slice](db:gifts/tranquil-slice), [Circular Cleaver](db:gifts/circular-cleaver), [Invigorating Rush](db:gifts/invigorating-rush), [Serene Stance](db:gifts/serene-stance)"
+  },
+  {
+   "id": "surt-flamecore-i",
+   "name": "Surt Flamecore I",
+   "firstSeen": "28-fiery-oblivion",
+   "where": "Trial: 30 hits in a row unhurt on the Hellfire Knight",
+   "unlocks": "[Homing Hellfire](db:gifts/homing-hellfire)"
+  },
+  {
+   "id": "surt-flamecore-ii",
+   "name": "Surt Flamecore II",
+   "firstSeen": "28-fiery-oblivion",
+   "where": "Trial: 5 dodges in a row on the Hellfire Knight",
+   "unlocks": "[Dancing Fireblade](db:gifts/dancing-fireblade)"
+  },
+  {
+   "id": "surt-flamecore-iii",
+   "name": "Surt Flamecore III",
+   "firstSeen": "28-fiery-oblivion",
+   "where": "Trial: parry the Hellfire Knight once",
+   "unlocks": "[Strength/Fortitude Up](db:gifts/strength-fortitude-up)"
+  },
+  {
+   "id": "perseus-core",
+   "name": "Perseus Vestige Core",
+   "firstSeen": "32-eternal-abyss",
+   "needs": "Perseus Core Fragment A, Perseus Core Fragment B, Perseus Core Fragment C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Meteor Crush](db:gifts/meteor-crush), [Frost Wave](db:gifts/frost-wave), [Field of Thirst](db:gifts/field-of-thirst), [Ichor Regeneration](db:gifts/ichor-regeneration)"
+  },
+  {
+   "id": "ymir-frostcore-i",
+   "name": "Ymir Frostcore I",
+   "firstSeen": "30-celestial-ice-prison",
+   "where": "Trial: 30 hits in a row unhurt on the Frozen Empress",
+   "unlocks": "[Hoarfrost Stream](db:gifts/hoarfrost-stream)"
+  },
+  {
+   "id": "ymir-frostcore-ii",
+   "name": "Ymir Frostcore II",
+   "firstSeen": "30-celestial-ice-prison",
+   "where": "Trial: 5 dodges in a row on the Frozen Empress",
+   "unlocks": "[Ichor Focus](db:gifts/ichor-focus)"
+  },
+  {
+   "id": "ymir-frostcore-iii",
+   "name": "Ymir Frostcore III",
+   "firstSeen": "30-celestial-ice-prison",
+   "where": "Trial: parry the Frozen Empress once",
+   "unlocks": "[Willpower/Vitality Up](db:gifts/willpower-vitality-up)"
+  },
+  {
+   "id": "orion-core",
+   "name": "Orion Vestige Core",
+   "firstSeen": "32-eternal-abyss",
+   "where": "Trial: one hit of 40,000 on the Lord of Thunder",
+   "unlocks": "[Radiant Barrel](db:gifts/radiant-barrel), [Focus Recovery](db:gifts/focus-recovery), [Ichor Efficiency](db:gifts/ichor-efficiency), [Stopping Power](db:gifts/stopping-power), [Rush of Blood](db:gifts/rush-of-blood)"
+  },
+  {
+   "id": "pollux-core",
+   "name": "Pollux Vestige Core",
+   "firstSeen": "30-celestial-ice-prison",
+   "needs": "Pollux Core Fragment A, Pollux Core Fragment B, Pollux Core Fragment C",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Steadfast Strike](db:gifts/steadfast-strike), [Usurper's Blade](db:gifts/usurpers-blade), [Sturdy Body](db:gifts/sturdy-body), [Circular Guard](db:gifts/circular-guard)"
+  },
+  {
+   "id": "asclepius-core",
+   "name": "Asclepius Vestige Core",
+   "firstSeen": "20-crypt-spire-2",
+   "where": "Down the stairs beyond the Crypt Spire boss",
+   "unlocks": "[Ichor Resonance (Receive)](db:gifts/ichor-resonance-receive)"
+  },
+  {
+   "id": "asclepius-i",
+   "name": "Asclepius Vestige I",
+   "firstSeen": "28-fiery-oblivion",
+   "needs": "Asclepius Part A, Asclepius Part B",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Ichor Resonance (Send)](db:gifts/ichor-resonance-send)"
+  },
+  {
+   "id": "asclepius-ii",
+   "name": "Asclepius Vestige II",
+   "firstSeen": "30-celestial-ice-prison",
+   "needs": "Asclepius Part C, Asclepius Part D",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Offensive Order](db:gifts/offensive-order)"
+  },
+  {
+   "id": "asclepius-iii",
+   "name": "Asclepius Vestige III",
+   "firstSeen": "32-eternal-abyss",
+   "needs": "Asclepius Part E, Asclepius Part F",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Defensive Order](db:gifts/defensive-order)"
+  },
+  {
+   "id": "asclepius-iv",
+   "name": "Asclepius Vestige IV",
+   "firstSeen": "32-eternal-abyss",
+   "needs": "Asclepius Part G",
+   "where": "Restore with Io at Home Base",
+   "unlocks": "[Zero Recast](db:gifts/zero-recast)"
+  },
+  {
+   "id": "vali-thundercore-i",
+   "name": "Váli Thundercore I",
+   "firstSeen": "32-eternal-abyss",
+   "where": "Trial: 30 hits in a row unhurt on the Lord of Thunder",
+   "unlocks": "[Dexterity/Mind Up](db:gifts/dexterity-mind-up)"
+  },
+  {
+   "id": "vali-thundercore-ii",
+   "name": "Váli Thundercore II",
+   "firstSeen": "32-eternal-abyss",
+   "where": "Trial: 5 dodges in a row on the Lord of Thunder",
+   "unlocks": "[All Stats Up](db:gifts/all-stats-up)"
+  },
+  {
+   "id": "vali-thundercore-iii",
+   "name": "Váli Thundercore III",
+   "firstSeen": "32-eternal-abyss",
+   "where": "Trial: parry the Lord of Thunder once",
+   "unlocks": "[Lightning Charge](db:gifts/lightning-charge)"
+  }
+ ]
+}

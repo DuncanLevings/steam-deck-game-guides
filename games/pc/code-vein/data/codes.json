@@ -1,0 +1,425 @@
+{
+ "id": "codes",
+ "entries": [
+  {
+   "id": "survivor",
+   "name": "Survivor",
+   "firstSeen": "15-ashen-cavern",
+   "stats": "STR C · DEX A · MND C+ · WIL D+ · VIT C · FOR B",
+   "ichor": "24, up to 48",
+   "weight": 80,
+   "from": "Survivor Vestige Core, past the middle Mistle",
+   "gifts": "[Leak Removal](db:gifts/leak-removal), [Treasure Tracker](db:gifts/treasure-tracker), [Vitality Up](db:gifts/vitality-up), [Leak Resistance](db:gifts/leak-resistance), [Guard Stability](db:gifts/guard-stability), [Valiant Heart](db:gifts/valiant-heart), [Life Steal](db:gifts/life-steal)"
+  },
+  {
+   "id": "artemis",
+   "name": "Artemis",
+   "firstSeen": "12-swirling-flood",
+   "stats": "STR D · DEX B+ · MND C+ · WIL A · VIT C+ · FOR B",
+   "ichor": "30, up to 50",
+   "weight": 80,
+   "from": "Talk to Mia at Home Base after the Cathedral",
+   "gifts": "[Shock Web](db:gifts/shock-web), [Ice Armor](db:gifts/ice-armor), [Freezing Roar](db:gifts/freezing-roar), [Guard of Honor](db:gifts/guard-of-honor), [Fusillade Rondo](db:gifts/fusillade-rondo), [Focused Gift Speed](db:gifts/focused-gift-speed), [Dexterity/Willpower Up](db:gifts/dexterity-willpower-up), [Bloodsucking Blades](db:gifts/bloodsucking-blades), [Bayonet Mastery](db:gifts/bayonet-mastery), [Blood Grab](db:gifts/blood-grab)"
+  },
+  {
+   "id": "atlas",
+   "name": "Atlas",
+   "firstSeen": "04-first-depths",
+   "stats": "STR A+ · DEX D+ · MND D+ · WIL C · VIT A+ · FOR C+",
+   "ichor": "10, up to 30",
+   "weight": 247,
+   "from": "Talk to Yakumo after first reaching the Howling Pit",
+   "gifts": "[Foulblood Barrier](db:gifts/foulblood-barrier), [Flashing Fang](db:gifts/flashing-fang), [Impact Wave](db:gifts/impact-wave), [Tormenting Blast](db:gifts/tormenting-blast), [Resilient Focus](db:gifts/resilient-focus), [Guard Drain Rating Up](db:gifts/guard-drain-rating-up), [Dogged Fighter](db:gifts/dogged-fighter), [Guard Reversal](db:gifts/guard-reversal), [Two-handed Sword Mastery](db:gifts/two-handed-sword-mastery), [Strength/Vitality Up](db:gifts/strength-vitality-up), [Firm Stand](db:gifts/firm-stand)"
+  },
+  {
+   "id": "assassin",
+   "name": "Assassin",
+   "firstSeen": "05-howling-pit",
+   "stats": "STR C+ · DEX B+ · MND D+ · WIL C+ · VIT C · FOR B+",
+   "ichor": "10, up to 30",
+   "weight": 58,
+   "from": "Assassin Vestige Core, raised platform in the first flooded area",
+   "gifts": "[Nightstalker](db:gifts/nightstalker), [Numbing Mark](db:gifts/numbing-mark), [Overdrive](db:gifts/overdrive), [Shadow Assault](db:gifts/shadow-assault), [Sharpened Fangs](db:gifts/sharpened-fangs), [Concentration](db:gifts/concentration), [Merciless Reaper](db:gifts/merciless-reaper), [Stun Trap](db:gifts/stun-trap)"
+  },
+  {
+   "id": "astrea",
+   "name": "Astrea",
+   "firstSeen": "02-home-base",
+   "stats": "STR C · DEX C+ · MND B · WIL B · VIT D+ · FOR C",
+   "ichor": "30, up to 60",
+   "weight": 85,
+   "from": "Home Base basement, bonus content only",
+   "gifts": "[Lightning Spike](db:gifts/lightning-spike), [Guardian Aid](db:gifts/guardian-aid), [Gift Extension](db:gifts/gift-extension), [Torchbearer](db:gifts/torchbearer)"
+  },
+  {
+   "id": "caster",
+   "name": "Caster",
+   "firstSeen": "01-underground",
+   "stats": "STR D+ · DEX C · MND B · WIL B+ · VIT E+ · FOR E+",
+   "ichor": "30, up to 54",
+   "weight": 98,
+   "from": "After the tutorial",
+   "gifts": "[Blood Shot](db:gifts/blood-shot), [Blazing Roar](db:gifts/blazing-roar), [Weapon Drain Rating Up](db:gifts/weapon-drain-rating-up), [Dark Impulse](db:gifts/dark-impulse)"
+  },
+  {
+   "id": "dark-knight",
+   "name": "Dark Knight",
+   "firstSeen": "15-ashen-cavern",
+   "stats": "STR A · DEX B · MND C · WIL C · VIT C+ · FOR D+",
+   "ichor": "20, up to 40",
+   "weight": 102,
+   "from": "From the boss of the Ashen Cavern",
+   "gifts": "[Blood Weapon](db:gifts/blood-weapon), [Flame Protection](db:gifts/flame-protection), [Blood Spike](db:gifts/blood-spike), [Somatic Zeal](db:gifts/somatic-zeal), [Chariot Rush](db:gifts/chariot-rush), [Halberd Mastery](db:gifts/halberd-mastery)"
+  },
+  {
+   "id": "demeter",
+   "name": "Demeter",
+   "firstSeen": "24-cleanup",
+   "stats": "STR A · DEX D+ · MND A · WIL C+ · VIT B+ · FOR E+",
+   "ichor": "30, up to 60",
+   "weight": 99,
+   "from": "Demeter Vestige Core, down the stairs in the Crypt of the Ribcage after the ending",
+   "gifts": "[Disremember](db:gifts/disremember), [Prismatic Veil](db:gifts/prismatic-veil), [Auto Heal](db:gifts/auto-heal), [Mind/Fortitude Up](db:gifts/mind-fortitude-up)"
+  },
+  {
+   "id": "eos",
+   "name": "Eos",
+   "firstSeen": "12-swirling-flood",
+   "stats": "STR B · DEX C · MND A+ · WIL C+ · VIT A · FOR C",
+   "ichor": "30, up to 60",
+   "weight": 98,
+   "from": "Talk to Io again after her memories",
+   "gifts": "[Sympathetic Boon](db:gifts/sympathetic-boon), [Mind/Vitality Up](db:gifts/mind-vitality-up), [Antibody Generation](db:gifts/antibody-generation), [Elemental Wall](db:gifts/elemental-wall), [Bridge to Glory](db:gifts/bridge-to-glory), [Regenerator](db:gifts/regenerator), [Panacea's Essence](db:gifts/panaceas-essence), [Ablative Blood](db:gifts/ablative-blood)"
+  },
+  {
+   "id": "fighter",
+   "name": "Fighter",
+   "firstSeen": "01-underground",
+   "stats": "STR B+ · DEX B · MND C · WIL D+ · VIT D · FOR D",
+   "ichor": "16, up to 36",
+   "weight": 120,
+   "from": "You start with it",
+   "gifts": "[Adrenaline](db:gifts/adrenaline), [Blood Guard](db:gifts/blood-guard), [Triple Annihilator](db:gifts/triple-annihilator), [Health Boost](db:gifts/health-boost), [Focused Stamina Usage](db:gifts/focused-stamina-usage)"
+  },
+  {
+   "id": "fionn",
+   "name": "Fionn",
+   "firstSeen": "13-ridge",
+   "stats": "STR A · DEX C · MND B · WIL D+ · VIT B · FOR C+",
+   "ichor": "14, up to 34",
+   "weight": 250,
+   "from": "Restore the Successor of the Breath",
+   "gifts": "[Ice Barrage](db:gifts/ice-barrage), [Grave Knocker](db:gifts/grave-knocker), [Fortitude Up](db:gifts/fortitude-up), [Crushing Might](db:gifts/crushing-might), [Frost Weapon](db:gifts/frost-weapon), [Hammer Mastery](db:gifts/hammer-mastery), [Focused Guard](db:gifts/focused-guard), [Red Shoes](db:gifts/red-shoes)"
+  },
+  {
+   "id": "hades",
+   "name": "Hades",
+   "firstSeen": "23-gaol",
+   "stats": "STR A+ · DEX B · MND C · WIL C · VIT C+ · FOR B",
+   "ichor": "14, up to 40",
+   "weight": 250,
+   "from": "After the first ending",
+   "gifts": "[Argent Wolf Cross](db:gifts/argent-wolf-cross), [Execution](db:gifts/execution), [Regenerative Drain](db:gifts/regenerative-drain), [Survival Instinct](db:gifts/survival-instinct)"
+  },
+  {
+   "id": "harmonia",
+   "name": "Harmonia",
+   "firstSeen": "18-crown-of-sand",
+   "stats": "STR D · DEX C · MND B · WIL A+ · VIT C · FOR C",
+   "ichor": "30, up to 60",
+   "weight": 80,
+   "from": "Restore the Successor of the Throat",
+   "gifts": "[Gift Prowess](db:gifts/gift-prowess), [Max Ichor Boost](db:gifts/max-ichor-boost), [Mind/Willpower Up](db:gifts/mind-willpower-up), [Sand Edge](db:gifts/sand-edge), [Volatile Storm](db:gifts/volatile-storm), [Supernatural Blood](db:gifts/supernatural-blood)"
+  },
+  {
+   "id": "heimdall",
+   "name": "Heimdall",
+   "firstSeen": "19-crypt-spire-1",
+   "stats": "STR C+ · DEX A+ · MND C+ · WIL C+ · VIT C · FOR A+",
+   "ichor": "16, up to 40",
+   "weight": 55,
+   "from": "Talk to Jack at Home Base after reaching the Crypt Spire",
+   "gifts": "[Night Fog Veil](db:gifts/night-fog-veil), [Morale Boost](db:gifts/morale-boost), [Sacrificial Edge](db:gifts/sacrificial-edge), [Severing Abyss](db:gifts/severing-abyss), [Regeneration Shift](db:gifts/regeneration-shift), [Stamina Stimulant](db:gifts/stamina-stimulant), [Dexterity/Fortitude Up](db:gifts/dexterity-fortitude-up), [Charge Accelerator](db:gifts/charge-accelerator)"
+  },
+  {
+   "id": "hephaestus",
+   "name": "Hephaestus",
+   "firstSeen": "19-crypt-spire-1",
+   "stats": "STR C · DEX A · MND C · WIL B+ · VIT B · FOR C+",
+   "ichor": "20, up to 40",
+   "weight": 80,
+   "from": "Talk to Murasame after reaching the Crypt Spire",
+   "gifts": "[Countermeasure](db:gifts/countermeasure), [Inhibit Removal](db:gifts/inhibit-removal), [Vanishing Hollow](db:gifts/vanishing-hollow), [Avarice](db:gifts/avarice), [Inhibit Resistance](db:gifts/inhibit-resistance), [Pioneer's Guidance](db:gifts/pioneers-guidance), [Flames of Rage](db:gifts/flames-of-rage), [Swift Destruction](db:gifts/swift-destruction), [Dancing Blaze](db:gifts/dancing-blaze), [Evasive Snare](db:gifts/evasive-snare)"
+  },
+  {
+   "id": "hermes",
+   "name": "Hermes",
+   "firstSeen": "08-side-trips",
+   "stats": "STR B · DEX C · MND B+ · WIL C · VIT C+ · FOR C+",
+   "ichor": "24, up to 50",
+   "weight": 100,
+   "from": "Talk to Davis after the Trenches",
+   "gifts": "[Bloody Impact](db:gifts/bloody-impact), [Floating Light](db:gifts/floating-light), [Stun Removal](db:gifts/stun-removal), [Frost Spike](db:gifts/frost-spike), [Steady Bulwark](db:gifts/steady-bulwark), [Swallow Cutter](db:gifts/swallow-cutter), [Stun Resistance](db:gifts/stun-resistance), [Strength Up](db:gifts/strength-up), [Revenant's Greed](db:gifts/revenants-greed), [Focused Carnage](db:gifts/focused-carnage), [Heroic Fang](db:gifts/heroic-fang)"
+  },
+  {
+   "id": "ishtar",
+   "name": "Ishtar",
+   "firstSeen": "21-outskirts",
+   "stats": "STR B+ · DEX C · MND A · WIL B · VIT C · FOR A+",
+   "ichor": "30, up to 60",
+   "weight": 100,
+   "from": "From the boss of the Outskirts",
+   "gifts": "[Goddess's Smile](db:gifts/goddesss-smile), [Light Impulse](db:gifts/light-impulse), [Mind Up](db:gifts/mind-up), [Deliverance](db:gifts/deliverance)"
+  },
+  {
+   "id": "isis",
+   "name": "Isis",
+   "firstSeen": "11-cathedral-2",
+   "stats": "STR C · DEX B · MND B+ · WIL B+ · VIT C+ · FOR C+",
+   "ichor": "30, up to 60",
+   "weight": 249,
+   "from": "Restore the Successor of the Ribcage",
+   "gifts": "[Plasma Roar](db:gifts/plasma-roar), [Shadow Leap](db:gifts/shadow-leap), [Draconic Stake](db:gifts/draconic-stake), [Vow of Ichor](db:gifts/vow-of-ichor), [Blast Bolt](db:gifts/blast-bolt), [Indra's Coil](db:gifts/indras-coil), [Fourfold Verdict](db:gifts/fourfold-verdict)"
+  },
+  {
+   "id": "queens-breath",
+   "name": "Queen's Breath",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "stats": "STR A · DEX D+ · MND A · WIL D+ · VIT C+ · FOR D+",
+   "ichor": "28, up to 60",
+   "weight": 95,
+   "from": "Leave the Successor of the Breath unrestored",
+   "gifts": "[Cloak of Winter](db:gifts/cloak-of-winter), [Aurora Flash](db:gifts/aurora-flash), [Juggernaut](db:gifts/juggernaut), [Legion Punisher](db:gifts/legion-punisher), [Revenant's Ambition](db:gifts/revenants-ambition)"
+  },
+  {
+   "id": "queens-throat",
+   "name": "Queen's Throat",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "stats": "STR D · DEX D · MND A+ · WIL A · VIT D · FOR D+",
+   "ichor": "30, up to 60",
+   "weight": 63,
+   "from": "Leave the Successor of the Throat unrestored",
+   "gifts": "[Dark Shout](db:gifts/dark-shout), [Arm of Set](db:gifts/arm-of-set), [Sands of Depravity](db:gifts/sands-of-depravity), [Ichor Reduction](db:gifts/ichor-reduction)"
+  },
+  {
+   "id": "queens-ribcage",
+   "name": "Queen's Ribcage",
+   "firstSeen": "36-run2-cathedral-to-ridge",
+   "stats": "STR D+ · DEX C+ · MND B+ · WIL A · VIT E+ · FOR D",
+   "ichor": "30, up to 60",
+   "weight": 105,
+   "from": "Leave the Successor of the Ribcage unrestored",
+   "gifts": "[Dusk Edge](db:gifts/dusk-edge), [Elder Contract](db:gifts/elder-contract), [Ichorous Ice](db:gifts/ichorous-ice), [Vodnik Mass](db:gifts/vodnik-mass), [Twilight](db:gifts/twilight)"
+  },
+  {
+   "id": "queens-claw",
+   "name": "Queen's Claw",
+   "firstSeen": "37-run2-cavern-to-sand",
+   "stats": "STR B+ · DEX A · MND C+ · WIL B+ · VIT E+ · FOR C",
+   "ichor": "30, up to 50",
+   "weight": 80,
+   "from": "Leave the Successor of the Claw unrestored",
+   "gifts": "[Rose Flame](db:gifts/rose-flame), [Fire Lily](db:gifts/fire-lily), [Sly Vengeance](db:gifts/sly-vengeance), [Increased Gift Speed](db:gifts/increased-gift-speed)"
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "firstSeen": "02-home-base",
+   "stats": "STR B+ · DEX B+ · MND C+ · WIL C+ · VIT C+ · FOR A",
+   "ichor": "20, up to 40",
+   "weight": 103,
+   "from": "Talk to Louis twice at Home Base",
+   "gifts": "[Fire Storm](db:gifts/fire-storm), [Blade Dance](db:gifts/blade-dance), [Warding Mark](db:gifts/warding-mark), [Hasten](db:gifts/hasten), [Phantom Assault](db:gifts/phantom-assault), [Flame Weapon](db:gifts/flame-weapon), [Savvy Evasion](db:gifts/savvy-evasion), [Deft Parry](db:gifts/deft-parry), [Eternal Blade Dance](db:gifts/eternal-blade-dance), [Strength/Dexterity Up](db:gifts/strength-dexterity-up), [One-handed Sword Mastery](db:gifts/one-handed-sword-mastery)"
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "firstSeen": "03-city-center",
+   "stats": "STR C · DEX B · MND C+ · WIL B+ · VIT C+ · FOR C",
+   "ichor": "30, up to 50",
+   "weight": 80,
+   "from": "Hunter Vestige Core, behind the truck at the first Trial of Blood",
+   "gifts": "[Ranged Impact](db:gifts/ranged-impact), [Binding Mark](db:gifts/binding-mark), [Flame Spike](db:gifts/flame-spike), [Active IFF](db:gifts/active-iff), [Ichor Strikes](db:gifts/ichor-strikes), [Dexterity Up](db:gifts/dexterity-up), [Blood Sacrifice](db:gifts/blood-sacrifice), [Hunting Feast](db:gifts/hunting-feast)"
+  },
+  {
+   "id": "berserker",
+   "name": "Berserker",
+   "firstSeen": "01-underground",
+   "stats": "STR A · DEX D · MND D+ · WIL D+ · VIT B+ · FOR B+",
+   "ichor": "10, up to 30",
+   "weight": 250,
+   "from": "From the vestige after the first boss",
+   "gifts": "[Blow of Madness](db:gifts/blow-of-madness), [Precision](db:gifts/precision), [Royal Heart](db:gifts/royal-heart), [Iron Will](db:gifts/iron-will), [Dragon Lunge](db:gifts/dragon-lunge), [Balance Up](db:gifts/balance-up)"
+  },
+  {
+   "id": "mercury",
+   "name": "Mercury",
+   "firstSeen": "04-first-depths",
+   "stats": "STR B · DEX B+ · MND C+ · WIL C+ · VIT C · FOR C+",
+   "ichor": "20, up to 40",
+   "weight": 95,
+   "from": "Talk to Coco after first reaching the Howling Pit",
+   "gifts": "[Venom Removal](db:gifts/venom-removal), [Slow Removal](db:gifts/slow-removal), [Lightning Weapon](db:gifts/lightning-weapon), [Raijin's Veil](db:gifts/raijins-veil), [Venom Resistance](db:gifts/venom-resistance), [Sprinter](db:gifts/sprinter), [Slow Resistance](db:gifts/slow-resistance), [Vivification](db:gifts/vivification), [Revenant's Hunger](db:gifts/revenants-hunger), [Maintained Focus](db:gifts/maintained-focus)"
+  },
+  {
+   "id": "queen",
+   "name": "Queen",
+   "firstSeen": "25-extra-ending",
+   "stats": "STR C+ · DEX C · MND A · WIL A · VIT C+ · FOR C",
+   "ichor": "30, up to 60",
+   "weight": 103,
+   "from": "Finish the ending with the extra scene",
+   "gifts": "[Chaotic Ash](db:gifts/chaotic-ash), [Rage of Perkunas](db:gifts/rage-of-perkunas), [Baba Yaga's Gaze](db:gifts/baba-yagas-gaze), [Walpurgis Fire](db:gifts/walpurgis-fire), [Purging Thorn](db:gifts/purging-thorn), [Willpower Up](db:gifts/willpower-up)"
+  },
+  {
+   "id": "ranger",
+   "name": "Ranger",
+   "firstSeen": "01-underground",
+   "stats": "STR C · DEX B+ · MND D+ · WIL C · VIT D · FOR C",
+   "ichor": "16, up to 36",
+   "weight": 70,
+   "from": "After the tutorial",
+   "gifts": "[Sonic Arrow](db:gifts/sonic-arrow), [Venom Mark](db:gifts/venom-mark), [Shifting Hollow](db:gifts/shifting-hollow), [Spoils Spotter](db:gifts/spoils-spotter), [Stamina Boost](db:gifts/stamina-boost), [Guard Stability](db:gifts/guard-stability-focus)"
+  },
+  {
+   "id": "queenslayer",
+   "name": "Queenslayer",
+   "firstSeen": "10-memory",
+   "stats": "STR B+ · DEX A · MND B · WIL C+ · VIT C+ · FOR C",
+   "ichor": "20, up to 40",
+   "weight": 100,
+   "from": "Beat the boss of the Memory of Player",
+   "gifts": "[Frenzied Fire](db:gifts/frenzied-fire), [Cleansing Light](db:gifts/cleansing-light), [Final Journey](db:gifts/final-journey), [Circulating Pulse](db:gifts/circulating-pulse), [Drain Boost](db:gifts/drain-boost)"
+  },
+  {
+   "id": "scathach",
+   "name": "Scathach",
+   "firstSeen": "16-falling-flame",
+   "stats": "STR C+ · DEX B+ · MND B · WIL B · VIT C · FOR B",
+   "ichor": "30, up to 50",
+   "weight": 99,
+   "from": "Restore the Successor of the Claw",
+   "gifts": "[Fire Buff](db:gifts/fire-buff), [Crimson Moon](db:gifts/crimson-moon), [Ember Reversal](db:gifts/ember-reversal), [Strength/Willpower Up](db:gifts/strength-willpower-up), [Time Crunch](db:gifts/time-crunch), [Peony Flash](db:gifts/peony-flash)"
+  },
+  {
+   "id": "scout",
+   "name": "Scout",
+   "firstSeen": "22-gov-center",
+   "stats": "STR C+ · DEX A · MND B · WIL C+ · VIT C+ · FOR C",
+   "ichor": "24, up to 44",
+   "weight": 60,
+   "from": "Scout Vestige Core, in Rocky Ruins",
+   "gifts": "[Slowing Shot](db:gifts/slowing-shot), [Blood Barrage](db:gifts/blood-barrage), [Slow Trap](db:gifts/slow-trap), [Prize Perception](db:gifts/prize-perception), [Stun Buff](db:gifts/stun-buff), [Augmented Regeneration](db:gifts/augmented-regeneration), [Will-o'-the-Wisp](db:gifts/will-o-the-wisp)"
+  },
+  {
+   "id": "harbinger",
+   "name": "Harbinger",
+   "firstSeen": "02-home-base",
+   "stats": "STR C+ · DEX C · MND D+ · WIL C · VIT A · FOR B+",
+   "ichor": "20, up to 44",
+   "weight": 100,
+   "from": "Home Base basement, bonus content only",
+   "gifts": "[Desperate Burst](db:gifts/desperate-burst)"
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "firstSeen": "19-crypt-spire-1",
+   "stats": "STR A+ · DEX C+ · MND C · WIL B · VIT B · FOR E+",
+   "ichor": "10, up to 30",
+   "weight": 245,
+   "from": "Warrior Vestige Core, up the ladder past the four Monkeys",
+   "gifts": "[Perfect Balance](db:gifts/perfect-balance), [Health Stimulant](db:gifts/health-stimulant), [Improved Regeneration](db:gifts/improved-regeneration), [Feral Tenacity](db:gifts/feral-tenacity)"
+  },
+  {
+   "id": "darkseeker",
+   "name": "Darkseeker",
+   "firstSeen": "07-trenches",
+   "stats": "STR D+ · DEX B · MND B+ · WIL B+ · VIT D · FOR D",
+   "ichor": "24, up to 50",
+   "weight": 105,
+   "from": "Darkseeker Vestige Core, at the Bloodspring behind the boss",
+   "gifts": "[Venom Trap](db:gifts/venom-trap), [Venomous Shot](db:gifts/venomous-shot), [Sanguine Roar](db:gifts/sanguine-roar), [Fall Damage Reduction](db:gifts/fall-damage-reduction), [Venom Buff](db:gifts/venom-buff), [Blood-draining Venom](db:gifts/blood-draining-venom)"
+  },
+  {
+   "id": "achilles",
+   "name": "Achilles",
+   "firstSeen": "28-fiery-oblivion",
+   "stats": "STR D+ · DEX S+ · MND D+ · WIL D · VIT D · FOR S+",
+   "ichor": "14, up to 34",
+   "weight": 56,
+   "from": "Three Achilles Core Fragments in Fiery Oblivion",
+   "gifts": "[Tranquil Slice](db:gifts/tranquil-slice), [Circular Cleaver](db:gifts/circular-cleaver), [Invigorating Rush](db:gifts/invigorating-rush), [Serene Stance](db:gifts/serene-stance)"
+  },
+  {
+   "id": "surt",
+   "name": "Surt",
+   "firstSeen": "28-fiery-oblivion",
+   "stats": "STR S · DEX C · MND C+ · WIL C+ · VIT D · FOR S",
+   "ichor": "16, up to 40",
+   "weight": 59,
+   "from": "Trial: beat the Hellfire Knight with your HP reaching zero at most 5 times",
+   "gifts": "[Savage Dive](db:gifts/savage-dive), [Homing Hellfire](db:gifts/homing-hellfire), [Dancing Fireblade](db:gifts/dancing-fireblade), [Strength/Fortitude Up](db:gifts/strength-fortitude-up)"
+  },
+  {
+   "id": "perseus",
+   "name": "Perseus",
+   "firstSeen": "32-eternal-abyss",
+   "stats": "STR D · DEX D+ · MND S+ · WIL S+ · VIT D+ · FOR D",
+   "ichor": "30, up to 60",
+   "weight": 72,
+   "from": "Three Perseus Core Fragments in the Eternal Abyss",
+   "gifts": "[Meteor Crush](db:gifts/meteor-crush), [Frost Wave](db:gifts/frost-wave), [Field of Thirst](db:gifts/field-of-thirst), [Ichor Regeneration](db:gifts/ichor-regeneration)"
+  },
+  {
+   "id": "ymir",
+   "name": "Ymir",
+   "firstSeen": "30-celestial-ice-prison",
+   "stats": "STR C+ · DEX D · MND C · WIL S · VIT S · FOR C+",
+   "ichor": "30, up to 60",
+   "weight": 244,
+   "from": "Trial: beat the Frozen Empress with your HP reaching zero at most 5 times",
+   "gifts": "[Frost Turret](db:gifts/frost-turret), [Hoarfrost Stream](db:gifts/hoarfrost-stream), [Ichor Focus](db:gifts/ichor-focus), [Willpower/Vitality Up](db:gifts/willpower-vitality-up)"
+  },
+  {
+   "id": "orion",
+   "name": "Orion",
+   "firstSeen": "32-eternal-abyss",
+   "stats": "STR D · DEX S+ · MND D+ · WIL S+ · VIT D · FOR D+",
+   "ichor": "26, up to 46",
+   "weight": 78,
+   "from": "Trial: one hit of 40,000 on the Lord of Thunder",
+   "gifts": "[Radiant Barrel](db:gifts/radiant-barrel), [Focus Recovery](db:gifts/focus-recovery), [Ichor Efficiency](db:gifts/ichor-efficiency), [Stopping Power](db:gifts/stopping-power), [Rush of Blood](db:gifts/rush-of-blood)"
+  },
+  {
+   "id": "pollux",
+   "name": "Pollux",
+   "firstSeen": "30-celestial-ice-prison",
+   "stats": "STR S+ · DEX D · MND D+ · WIL D+ · VIT S+ · FOR D",
+   "ichor": "12, up to 32",
+   "weight": 246,
+   "from": "Three Pollux Core Fragments in the Celestial Ice Prison",
+   "gifts": "[Steadfast Strike](db:gifts/steadfast-strike), [Usurper's Blade](db:gifts/usurpers-blade), [Sturdy Body](db:gifts/sturdy-body), [Circular Guard](db:gifts/circular-guard)"
+  },
+  {
+   "id": "asclepius",
+   "name": "Asclepius",
+   "firstSeen": "20-crypt-spire-2",
+   "stats": "STR C · DEX C · MND C · WIL D+ · VIT S+ · FOR S+",
+   "ichor": "24, up to 48",
+   "weight": 110,
+   "from": "Asclepius Vestige Core, down the stairs beyond the Crypt Spire boss",
+   "gifts": "[Ichor Resonance (Receive)](db:gifts/ichor-resonance-receive), [Ichor Resonance (Send)](db:gifts/ichor-resonance-send), [Offensive Order](db:gifts/offensive-order), [Defensive Order](db:gifts/defensive-order), [Zero Recast](db:gifts/zero-recast)"
+  },
+  {
+   "id": "vali",
+   "name": "Váli",
+   "firstSeen": "32-eternal-abyss",
+   "stats": "STR D · DEX S · MND S · WIL C+ · VIT C+ · FOR C",
+   "ichor": "26, up to 56",
+   "weight": 101,
+   "from": "Trial: beat the Lord of Thunder with your HP reaching zero at most 5 times",
+   "gifts": "[Thunderbolt Impact](db:gifts/thunderbolt-impact), [Dexterity/Mind Up](db:gifts/dexterity-mind-up), [All Stats Up](db:gifts/all-stats-up), [Lightning Charge](db:gifts/lightning-charge)"
+  }
+ ]
+}
