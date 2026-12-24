@@ -1,5 +1,7 @@
 # Mods
 
+**Decision (owner, 2026-12-24):** no mods in this guide. Portal: Revolution, Portal Stories: Mel and Portal Reloaded each get their own.
+
 Read 2026-12-24 from GameBanana's API and Steam. No files opened.
 
 ## For the original game

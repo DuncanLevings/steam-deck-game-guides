@@ -1,4 +1,915 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ach-wake-up-call",
+      "name": "Wake Up Call",
+      "desc": "Survive the ride out of the relaxation centre",
+      "steps": [
+        "01-chapter-1-wake-up"
+      ]
+    },
+    {
+      "id": "ach-you-monster",
+      "name": "You Monster",
+      "desc": "Wake GLaDOS",
+      "steps": [
+        "01-chapter-1-incinerator"
+      ]
+    },
+    {
+      "id": "ach-undiscouraged",
+      "name": "Undiscouraged",
+      "desc": "Finish the first laser test",
+      "steps": [
+        "02-chapter-2-lasers-chambers-01-02"
+      ]
+    },
+    {
+      "id": "ach-final-transmission",
+      "name": "Final Transmission",
+      "desc": "Carry the radio into the hidden den in chamber 06",
+      "steps": [
+        "03-chapter-2-plates-radio"
+      ]
+    },
+    {
+      "id": "ach-drop-box",
+      "name": "Drop Box",
+      "desc": "Get a cube onto a button without touching it",
+      "steps": [
+        "03-chapter-2-plates-drop-box"
+      ]
+    },
+    {
+      "id": "ach-pturretdactyl",
+      "name": "Pturretdactyl",
+      "desc": "Launch a turret with a faith plate",
+      "steps": [
+        "03-chapter-2-plates-turret"
+      ]
+    },
+    {
+      "id": "ach-preservation-of-mass",
+      "name": "Preservation of Mass",
+      "desc": "Bring the companion cube out of chamber 07",
+      "steps": [
+        "03-chapter-2-plates-keep-cube"
+      ]
+    },
+    {
+      "id": "ach-overclocker",
+      "name": "Overclocker",
+      "desc": "Finish chamber 10 within 70 seconds",
+      "steps": [
+        "04-chapter-3-bridges-overclocker"
+      ]
+    },
+    {
+      "id": "ach-bridge-over-troubling-water",
+      "name": "Bridge Over Troubling Water",
+      "desc": "Finish the first light bridge test",
+      "steps": [
+        "04-chapter-3-bridges-chamber-11"
+      ]
+    },
+    {
+      "id": "ach-sabotour",
+      "name": "SaBOTour",
+      "desc": "Start the escape",
+      "steps": [
+        "06-chapter-4-sabotour"
+      ]
+    },
+    {
+      "id": "ach-good-listener",
+      "name": "Good Listener",
+      "desc": "Enter the chamber GLaDOS solved for you",
+      "steps": [
+        "06-chapter-4-good-listener"
+      ]
+    },
+    {
+      "id": "ach-no-hard-feelings",
+      "name": "No Hard Feelings",
+      "desc": "Pick up the turret on the second conveyor line",
+      "steps": [
+        "07-chapter-5-second-line"
+      ]
+    },
+    {
+      "id": "ach-scanned-alone",
+      "name": "Scanned Alone",
+      "desc": "Stand in the turret scanner",
+      "steps": [
+        "07-chapter-5-scanner"
+      ]
+    },
+    {
+      "id": "ach-stalemate-associate",
+      "name": "Stalemate Associate",
+      "desc": "Press the stalemate button",
+      "steps": [
+        "07-chapter-5-stalemate"
+      ]
+    },
+    {
+      "id": "ach-door-prize",
+      "name": "Door Prize",
+      "desc": "Use the intercoms at all six sealed doors",
+      "steps": [
+        "09-chapter-6-spheres-doors-2"
+      ]
+    },
+    {
+      "id": "ach-vertically-unchallenged",
+      "name": "Vertically Unchallenged",
+      "desc": "Finish the blue gel tests",
+      "steps": [
+        "09-chapter-6-spheres-sphere-2"
+      ]
+    },
+    {
+      "id": "ach-schrodingers-catch",
+      "name": "Schrodinger's Catch",
+      "desc": "Catch the blue cube before it lands",
+      "steps": [
+        "09-chapter-6-spheres-catch"
+      ]
+    },
+    {
+      "id": "ach-ship-overboard",
+      "name": "Ship Overboard",
+      "desc": "Find the empty dry dock",
+      "steps": [
+        "09-chapter-6-spheres-doors-2"
+      ]
+    },
+    {
+      "id": "ach-tater-tote",
+      "name": "Tater Tote",
+      "desc": "Pick up GLaDOS",
+      "steps": [
+        "09-chapter-6-spheres-control-room"
+      ]
+    },
+    {
+      "id": "ach-portrait-of-a-lady",
+      "name": "Portrait of a Lady",
+      "desc": "Find the hidden portrait",
+      "steps": [
+        "10-chapter-7-orange-portrait"
+      ]
+    },
+    {
+      "id": "ach-stranger-than-friction",
+      "name": "Stranger Than Friction",
+      "desc": "Finish the orange gel tests",
+      "steps": [
+        "10-chapter-7-orange-sphere-5"
+      ]
+    },
+    {
+      "id": "ach-white-out",
+      "name": "White Out",
+      "desc": "Finish the first white gel test",
+      "steps": [
+        "11-chapter-7-white-sphere-6"
+      ]
+    },
+    {
+      "id": "ach-you-made-your-point",
+      "name": "You Made Your Point",
+      "desc": "Leave the first test of chapter 8 unsolved for 45 seconds",
+      "steps": [
+        "12-chapter-8-funnels-wait"
+      ]
+    },
+    {
+      "id": "ach-dual-pit-experiment",
+      "name": "Dual Pit Experiment",
+      "desc": "Solve the same test twice",
+      "steps": [
+        "12-chapter-8-funnels-twice"
+      ]
+    },
+    {
+      "id": "ach-tunnel-of-funnel",
+      "name": "Tunnel of Funnel",
+      "desc": "Finish chamber 15 of chapter 8",
+      "steps": [
+        "14-chapter-8-gels-chamber-15"
+      ]
+    },
+    {
+      "id": "ach-smash-tv",
+      "name": "Smash TV",
+      "desc": "Break 11 of Wheatley's monitors",
+      "steps": [
+        "14-chapter-8-gels-last-screen"
+      ]
+    },
+    {
+      "id": "ach-the-part-where-he-kills-you",
+      "name": "The Part Where He Kills You",
+      "desc": "Escape the crusher trap",
+      "steps": [
+        "15-chapter-9-trap"
+      ]
+    },
+    {
+      "id": "ach-pit-boss",
+      "name": "Pit Boss",
+      "desc": "Go back when asked and jump into the pit",
+      "steps": [
+        "15-chapter-9-pit-boss"
+      ]
+    },
+    {
+      "id": "ach-lunacy",
+      "name": "Lunacy",
+      "desc": "Finish the game",
+      "steps": [
+        "15-chapter-9-final"
+      ]
+    },
+    {
+      "id": "ach-high-five",
+      "name": "High Five",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-team-building",
+      "name": "Team Building",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-confidence-building",
+      "name": "Confidence Building",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-bridge-building",
+      "name": "Bridge Building",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-obstacle-building",
+      "name": "Obstacle Building",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-you-saved-science",
+      "name": "You Saved Science",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-rock-portal-scissors",
+      "name": "Rock Portal Scissors",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-air-show",
+      "name": "Air Show",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-asking-for-trouble",
+      "name": "Asking for Trouble",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-four-ring-circus",
+      "name": "Four Ring Circus",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-narbacular-drop",
+      "name": "Narbacular Drop",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-empty-gesture",
+      "name": "Empty Gesture",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-cant-touch-this",
+      "name": "Can't Touch This",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-gesticul-8",
+      "name": "Gesticul-8",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-friends-list-with-benefits",
+      "name": "Friends List With Benefits",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-party-of-three",
+      "name": "Party of Three",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-triple-crown",
+      "name": "Triple Crown",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-iron-grip",
+      "name": "Iron Grip",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-talent-show",
+      "name": "Talent Show",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-portal-conservation-society",
+      "name": "Portal Conservation Society",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-still-alive",
+      "name": "Still Alive",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    },
+    {
+      "id": "ach-professor-portal",
+      "name": "Professor Portal",
+      "excluded": "Co-op only, and the owner is playing without a partner"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "den-1",
+      "group": "Rat Man dens",
+      "name": "Den 1: chapter 1, after chamber 04",
+      "steps": [
+        "01-chapter-1-den-1"
+      ]
+    },
+    {
+      "id": "den-2",
+      "group": "Rat Man dens",
+      "name": "Den 2: chapter 2, chamber 03",
+      "steps": [
+        "02-chapter-2-lasers-den-2"
+      ]
+    },
+    {
+      "id": "den-3",
+      "group": "Rat Man dens",
+      "name": "Den 3: chapter 2, chamber 06",
+      "steps": [
+        "03-chapter-2-plates-radio"
+      ]
+    },
+    {
+      "id": "den-4",
+      "group": "Rat Man dens",
+      "name": "Den 4: chapter 3, chamber 11",
+      "steps": [
+        "04-chapter-3-bridges-den-4"
+      ]
+    },
+    {
+      "id": "den-5",
+      "group": "Rat Man dens",
+      "name": "Den 5: chapter 3, chamber 12",
+      "steps": [
+        "04-chapter-3-bridges-den-5"
+      ]
+    },
+    {
+      "id": "den-6",
+      "group": "Rat Man dens",
+      "name": "Den 6: chapter 3, chamber 16",
+      "steps": [
+        "05-chapter-3-turrets-den-6"
+      ]
+    },
+    {
+      "id": "den-7",
+      "group": "Rat Man dens",
+      "name": "Den 7: chapter 3, chamber 17",
+      "steps": [
+        "05-chapter-3-turrets-den-7"
+      ]
+    },
+    {
+      "id": "secret-singing-turrets",
+      "group": "Hidden sights",
+      "name": "The singing turrets",
+      "steps": [
+        "05-chapter-3-turrets-den-6"
+      ]
+    },
+    {
+      "id": "secret-chells-potato",
+      "group": "Hidden sights",
+      "name": "The biggest potato in the science fair",
+      "steps": [
+        "07-chapter-5-science-fair"
+      ]
+    },
+    {
+      "id": "secret-p-body",
+      "group": "Hidden sights",
+      "name": "A robot running from chamber 15",
+      "steps": [
+        "14-chapter-8-gels-runner"
+      ]
+    },
+    {
+      "id": "portals-intro3",
+      "group": "Least portals (optional)",
+      "name": "Chapter 1, Portal Gun: 3 portals or fewer",
+      "steps": [
+        "16-portals-chapter-1-intro3"
+      ]
+    },
+    {
+      "id": "portals-intro4",
+      "group": "Least portals (optional)",
+      "name": "Chapter 1, Smooth Jazz: 4 portals or fewer",
+      "steps": [
+        "16-portals-chapter-1-intro4"
+      ]
+    },
+    {
+      "id": "portals-intro5",
+      "group": "Least portals (optional)",
+      "name": "Chapter 1, Cube Momentum: 3 portals or fewer",
+      "steps": [
+        "16-portals-chapter-1-intro5"
+      ]
+    },
+    {
+      "id": "portals-intro6",
+      "group": "Least portals (optional)",
+      "name": "Chapter 1, Future Starter: 6 portals or fewer",
+      "steps": [
+        "16-portals-chapter-1-intro6"
+      ]
+    },
+    {
+      "id": "portals-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 1, Incinerator: 9 portals or fewer",
+      "steps": [
+        "16-portals-chapter-1-a2-intro"
+      ]
+    },
+    {
+      "id": "portals-laser-stairs",
+      "group": "Least portals (optional)",
+      "name": "Chapter 2, Laser Stairs: 4 portals or fewer",
+      "steps": [
+        "17-portals-chapter-2-laser-stairs"
+      ]
+    },
+    {
+      "id": "portals-dual-lasers",
+      "group": "Least portals (optional)",
+      "name": "Chapter 2, Dual Lasers: 4 portals or fewer",
+      "steps": [
+        "17-portals-chapter-2-dual-lasers"
+      ]
+    },
+    {
+      "id": "portals-laser-over-goo",
+      "group": "Least portals (optional)",
+      "name": "Chapter 2, Laser Over Goo: 3 portals or fewer",
+      "steps": [
+        "17-portals-chapter-2-laser-over-goo"
+      ]
+    },
+    {
+      "id": "portals-trust-fling",
+      "group": "Least portals (optional)",
+      "name": "Chapter 2, Trust Fling: 3 portals or fewer",
+      "steps": [
+        "17-portals-chapter-2-trust-fling"
+      ]
+    },
+    {
+      "id": "portals-pit-flings",
+      "group": "Least portals (optional)",
+      "name": "Chapter 2, Pit Flings: 6 portals or fewer",
+      "steps": [
+        "17-portals-chapter-2-pit-flings"
+      ]
+    },
+    {
+      "id": "portals-fizzler-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 2, Fizzler Intro: 2 portals or fewer",
+      "steps": [
+        "17-portals-chapter-2-fizzler-intro"
+      ]
+    },
+    {
+      "id": "portals-sphere-peek",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Ceiling Catapult: 8 portals or fewer",
+      "steps": [
+        "18-portals-chapter-3-a-sphere-peek"
+      ]
+    },
+    {
+      "id": "portals-ricochet",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Ricochet: 4 portals or fewer",
+      "steps": [
+        "18-portals-chapter-3-a-ricochet"
+      ]
+    },
+    {
+      "id": "portals-bridge-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Bridge Intro: 8 portals or fewer",
+      "steps": [
+        "18-portals-chapter-3-a-bridge-intro"
+      ]
+    },
+    {
+      "id": "portals-bridge-the-gap",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Bridge the Gap: 5 portals or fewer",
+      "steps": [
+        "18-portals-chapter-3-a-bridge-the-gap"
+      ]
+    },
+    {
+      "id": "portals-turret-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Turret Intro: 5 portals or fewer",
+      "steps": [
+        "18-portals-chapter-3-a-turret-intro"
+      ]
+    },
+    {
+      "id": "portals-laser-relays",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Laser Relays: 2 portals or fewer",
+      "steps": [
+        "19-portals-chapter-3-b-laser-relays"
+      ]
+    },
+    {
+      "id": "portals-turret-blocker",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Turret Blocker: 6 portals or fewer",
+      "steps": [
+        "19-portals-chapter-3-b-turret-blocker"
+      ]
+    },
+    {
+      "id": "portals-laser-vs-turret",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Laser vs. Turret: 2 portals or fewer",
+      "steps": [
+        "19-portals-chapter-3-b-laser-vs-turret"
+      ]
+    },
+    {
+      "id": "portals-pull-the-rug",
+      "group": "Least portals (optional)",
+      "name": "Chapter 3, Pull the Rug: 4 portals or fewer",
+      "steps": [
+        "19-portals-chapter-3-b-pull-the-rug"
+      ]
+    },
+    {
+      "id": "portals-column-blocker",
+      "group": "Least portals (optional)",
+      "name": "Chapter 4, Column Blocker: 8 portals or fewer",
+      "steps": [
+        "20-portals-chapter-4-column-blocker"
+      ]
+    },
+    {
+      "id": "portals-laser-chaining",
+      "group": "Least portals (optional)",
+      "name": "Chapter 4, Laser Chaining: 13 portals or fewer",
+      "steps": [
+        "20-portals-chapter-4-laser-chaining"
+      ]
+    },
+    {
+      "id": "portals-triple-laser",
+      "group": "Least portals (optional)",
+      "name": "Chapter 4, Triple Laser: 2 portals or fewer",
+      "steps": [
+        "20-portals-chapter-4-triple-laser"
+      ]
+    },
+    {
+      "id": "portals-bts1",
+      "group": "Least portals (optional)",
+      "name": "Chapter 4, Jail Break: 2 portals or fewer",
+      "steps": [
+        "20-portals-chapter-4-bts1"
+      ]
+    },
+    {
+      "id": "portals-bts2",
+      "group": "Least portals (optional)",
+      "name": "Chapter 4, Escape: 2 portals or fewer",
+      "steps": [
+        "20-portals-chapter-4-bts2"
+      ]
+    },
+    {
+      "id": "portals-bts3",
+      "group": "Least portals (optional)",
+      "name": "Chapter 5, Turret Factory: 7 portals or fewer",
+      "steps": [
+        "21-portals-chapter-5-bts3"
+      ]
+    },
+    {
+      "id": "portals-bts4",
+      "group": "Least portals (optional)",
+      "name": "Chapter 5, Turret Sabotage: 8 portals or fewer",
+      "steps": [
+        "21-portals-chapter-5-bts4"
+      ]
+    },
+    {
+      "id": "portals-bts5",
+      "group": "Least portals (optional)",
+      "name": "Chapter 5, Neurotoxin Sabotage: 3 portals or fewer",
+      "steps": [
+        "21-portals-chapter-5-bts5"
+      ]
+    },
+    {
+      "id": "portals-01",
+      "group": "Least portals (optional)",
+      "name": "Chapter 6, Underground: 13 portals or fewer",
+      "steps": [
+        "22-portals-chapter-6-a3-01"
+      ]
+    },
+    {
+      "id": "portals-03",
+      "group": "Least portals (optional)",
+      "name": "Chapter 6, Cave Johnson: 11 portals or fewer",
+      "steps": [
+        "22-portals-chapter-6-a3-03"
+      ]
+    },
+    {
+      "id": "portals-jump-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 6, Repulsion Intro: 10 portals or fewer",
+      "steps": [
+        "22-portals-chapter-6-jump-intro"
+      ]
+    },
+    {
+      "id": "portals-bomb-flings",
+      "group": "Least portals (optional)",
+      "name": "Chapter 6, Bomb Flings: 14 portals or fewer",
+      "steps": [
+        "22-portals-chapter-6-bomb-flings"
+      ]
+    },
+    {
+      "id": "portals-crazy-box",
+      "group": "Least portals (optional)",
+      "name": "Chapter 6, Crazy Box: 22 portals or fewer",
+      "steps": [
+        "22-portals-chapter-6-crazy-box"
+      ]
+    },
+    {
+      "id": "portals-transition01",
+      "group": "Least portals (optional)",
+      "name": "Chapter 6, PotatOS: 13 portals or fewer",
+      "steps": [
+        "22-portals-chapter-6-transition01"
+      ]
+    },
+    {
+      "id": "portals-speed-ramp",
+      "group": "Least portals (optional)",
+      "name": "Chapter 7, Propulsion Intro: 20 portals or fewer",
+      "steps": [
+        "23-portals-chapter-7-speed-ramp"
+      ]
+    },
+    {
+      "id": "portals-speed-flings",
+      "group": "Least portals (optional)",
+      "name": "Chapter 7, Propulsion Flings: 14 portals or fewer",
+      "steps": [
+        "23-portals-chapter-7-speed-flings"
+      ]
+    },
+    {
+      "id": "portals-portal-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 7, Conversion Intro: 37 portals or fewer",
+      "steps": [
+        "23-portals-chapter-7-portal-intro"
+      ]
+    },
+    {
+      "id": "portals-end",
+      "group": "Least portals (optional)",
+      "name": "Chapter 7, Three Gels: 38 portals or fewer",
+      "steps": [
+        "23-portals-chapter-7-a3-end"
+      ]
+    },
+    {
+      "id": "portals-tb-intro",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Funnel Intro: 3 portals or fewer",
+      "steps": [
+        "24-portals-chapter-8-a-tb-intro"
+      ]
+    },
+    {
+      "id": "portals-tb-trust-drop",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Ceiling Button: 7 portals or fewer",
+      "steps": [
+        "24-portals-chapter-8-a-tb-trust-drop"
+      ]
+    },
+    {
+      "id": "portals-tb-wall-button",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Wall Button: 8 portals or fewer",
+      "steps": [
+        "24-portals-chapter-8-a-tb-wall-button"
+      ]
+    },
+    {
+      "id": "portals-tb-polarity",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Polarity: 7 portals or fewer",
+      "steps": [
+        "24-portals-chapter-8-a-tb-polarity"
+      ]
+    },
+    {
+      "id": "portals-tb-catch",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Funnel Catch: 5 portals or fewer",
+      "steps": [
+        "24-portals-chapter-8-a-tb-catch"
+      ]
+    },
+    {
+      "id": "portals-stop-the-box",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Stop the Box: 8 portals or fewer",
+      "steps": [
+        "24-portals-chapter-8-a-stop-the-box"
+      ]
+    },
+    {
+      "id": "portals-laser-catapult",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Laser Catapult: 14 portals or fewer",
+      "steps": [
+        "25-portals-chapter-8-b-laser-catapult"
+      ]
+    },
+    {
+      "id": "portals-laser-platform",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Laser Platform: 19 portals or fewer",
+      "steps": [
+        "25-portals-chapter-8-b-laser-platform"
+      ]
+    },
+    {
+      "id": "portals-speed-tb-catch",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Propulsion Catch: 11 portals or fewer",
+      "steps": [
+        "25-portals-chapter-8-b-speed-tb-catch"
+      ]
+    },
+    {
+      "id": "portals-jump-polarity",
+      "group": "Least portals (optional)",
+      "name": "Chapter 8, Repulsion Polarity: 12 portals or fewer",
+      "steps": [
+        "25-portals-chapter-8-b-jump-polarity"
+      ]
+    },
+    {
+      "id": "portals-finale2",
+      "group": "Least portals (optional)",
+      "name": "Chapter 9, Finale 2: 21 portals or fewer",
+      "steps": [
+        "26-portals-chapter-9-finale2"
+      ]
+    },
+    {
+      "id": "portals-finale3",
+      "group": "Least portals (optional)",
+      "name": "Chapter 9, Finale 3: 11 portals or fewer",
+      "steps": [
+        "26-portals-chapter-9-finale3"
+      ]
+    },
+    {
+      "id": "portals-finale4",
+      "group": "Least portals (optional)",
+      "name": "Chapter 9, Finale 4: 17 portals or fewer",
+      "steps": [
+        "26-portals-chapter-9-finale4"
+      ]
+    },
+    {
+      "id": "commentary-1",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 1: 14 points",
+      "steps": [
+        "27-commentary-1-start",
+        "27-commentary-1-chapter-1"
+      ]
+    },
+    {
+      "id": "commentary-2",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 2: 5 points",
+      "steps": [
+        "27-commentary-1-chapter-2"
+      ]
+    },
+    {
+      "id": "commentary-3",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 3: 5 points",
+      "steps": [
+        "28-commentary-2-chapter-3"
+      ]
+    },
+    {
+      "id": "commentary-4",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 4: 1 point",
+      "steps": [
+        "28-commentary-2-chapter-4"
+      ]
+    },
+    {
+      "id": "commentary-5",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 5: 4 points",
+      "steps": [
+        "28-commentary-2-chapter-5"
+      ]
+    },
+    {
+      "id": "commentary-6",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 6: 10 points",
+      "steps": [
+        "29-commentary-3-chapter-6"
+      ]
+    },
+    {
+      "id": "commentary-7",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 7: 5 points",
+      "steps": [
+        "29-commentary-3-chapter-7"
+      ]
+    },
+    {
+      "id": "commentary-8",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 8: 8 points",
+      "steps": [
+        "30-commentary-4-chapter-8"
+      ]
+    },
+    {
+      "id": "commentary-9",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 9: 7 points",
+      "steps": [
+        "30-commentary-4-chapter-9"
+      ]
+    },
+    {
+      "id": "challenge-time",
+      "group": "Least time",
+      "name": "Least time in all 51 challenge maps",
+      "excluded": "Left out by the owner. Fewest portals is the only challenge target"
+    }
+  ]
 }

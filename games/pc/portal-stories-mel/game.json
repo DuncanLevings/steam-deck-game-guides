@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "portal-stories-mel",
+  "title": "Portal Stories: Mel",
+  "series": "portal",
+  "platform": "pc",
+  "edition": "Steam, free mod for Portal 2",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Valve rates it Playable and ProtonDB Platinum (39 reports). Not tested on the owner's Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Not researched yet",
+    "notes": "Research starts once the game is installed."
+  },
+  "theme": {
+    "family": "portal"
+  },
+  "variant": {
+    "of": "portal-2",
+    "ofTitle": "Portal 2",
+    "label": "Stories: Mel",
+    "summary": "A new story about Mel, who meets a new personality core.",
+    "order": 2
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

@@ -5,8 +5,8 @@
   "series": "portal",
   "platform": "pc",
   "edition": "Steam, 2011 original with both free DLCs",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "30-commentary-4",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam on the Steam Deck",
@@ -16,17 +16,68 @@
   },
   "difficulty": {
     "setting": "No difficulty menu",
-    "notes": "What counts as max is waiting for the owner's approval."
+    "notes": "Challenge mode is a skippable extra with targets set by the guide."
   },
+  "cover": "media/cover.jpg",
   "theme": {
     "family": "portal"
   },
+  "variant": {
+    "of": "portal-2",
+    "ofTitle": "Portal 2",
+    "label": "Vanilla",
+    "summary": "The original 2011 game, single-player.",
+    "order": 0
+  },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-chapter-1",
+    "02-chapter-2-lasers",
+    "03-chapter-2-plates",
+    "04-chapter-3-bridges",
+    "05-chapter-3-turrets",
+    "06-chapter-4",
+    "07-chapter-5",
+    "08-chapter-6-pit",
+    "09-chapter-6-spheres",
+    "10-chapter-7-orange",
+    "11-chapter-7-white",
+    "12-chapter-8-funnels",
+    "13-chapter-8-reverse",
+    "14-chapter-8-gels",
+    "15-chapter-9",
+    "16-portals-chapter-1",
+    "17-portals-chapter-2",
+    "18-portals-chapter-3-a",
+    "19-portals-chapter-3-b",
+    "20-portals-chapter-4",
+    "21-portals-chapter-5",
+    "22-portals-chapter-6",
+    "23-portals-chapter-7",
+    "24-portals-chapter-8-a",
+    "25-portals-chapter-8-b",
+    "26-portals-chapter-9",
+    "27-commentary-1",
+    "28-commentary-2",
+    "29-commentary-3",
+    "30-commentary-4"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-portals",
+    "03-cubes-and-buttons",
+    "04-flinging",
+    "05-lasers",
+    "06-faith-plates",
+    "07-light-bridges",
+    "08-turrets",
+    "09-gels",
+    "10-funnels",
+    "11-achievements",
+    "12-monitors",
+    "13-secrets",
+    "14-challenges"
   ],
   "databases": [],
   "glossary": {}
