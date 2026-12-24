@@ -1,4 +1,3502 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ra-ah-how-many-fingers-am-i-holding-up",
+      "name": "Ah, How Many Fingers Am I Holding Up?",
+      "desc": "Complete the introductory training course",
+      "steps": [
+        "01-boot-camp-marauder-boot-camp"
+      ]
+    },
+    {
+      "id": "ra-advanced-qualifier",
+      "name": "Advanced Qualifier",
+      "desc": "Complete the \"Advanced Qualifier\" challenge on DreadZone Station",
+      "steps": [
+        "01-boot-camp-marauder-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "ra-excellent-work-team-darkstar",
+      "name": "Excellent Work, Team Darkstar!",
+      "desc": "Complete any dread challenge on DreadZone Station",
+      "steps": [
+        "01-boot-camp-marauder-grist"
+      ]
+    },
+    {
+      "id": "ra-time-for-some-real-action",
+      "name": "Time for Some Real Action",
+      "desc": "Complete 6 dread challenges on DreadZone Station",
+      "steps": [
+        "10-crusader-tournament-heavy-metal"
+      ]
+    },
+    {
+      "id": "ra-let-s-hear-it-for-ratchet-and-team-darkstar",
+      "name": "Let's Hear It for Ratchet and Team Darkstar!",
+      "desc": "Complete 11 dread challenges on DreadZone Station",
+      "steps": [
+        "17-liberator-tournament-sides"
+      ]
+    },
+    {
+      "id": "ra-downright-nasty",
+      "name": "Downright Nasty",
+      "desc": "Complete any challenge without taking damage, on DreadZone Station",
+      "steps": [
+        "01-boot-camp-marauder-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "ra-nobody-saw-that-one-coming",
+      "name": "Nobody Saw That One Coming",
+      "desc": "Defeat Eviscerator using only the Scorpion Flail, on DreadZone Station",
+      "steps": [
+        "14-vindicator-tournament-eviscerator"
+      ]
+    },
+    {
+      "id": "ra-stay-down-ace",
+      "name": "Stay Down, Ace",
+      "desc": "In the \"Ace Hardlight Battle\" challenge, on DreadZone Station, defeat Ace Hardlight without taking damage",
+      "steps": [
+        "17-liberator-tournament-ace"
+      ]
+    },
+    {
+      "id": "ra-dreadzone-station-ace",
+      "name": "DreadZone Station Ace",
+      "desc": "Earn all skill points on DreadZone Station",
+      "steps": [
+        "17-liberator-tournament-ace"
+      ]
+    },
+    {
+      "id": "ra-the-swapper",
+      "name": "The Swapper",
+      "desc": "Complete the \"Endzone\" challenge, on DreadZone Station, without having the same gun equipped for longer than 5 seconds",
+      "steps": [
+        "10-crusader-tournament-endzone"
+      ]
+    },
+    {
+      "id": "ra-weapon-roulette",
+      "name": "Weapon Roulette",
+      "desc": "Complete the \"Heavy Metal\" challenge, on DreadZone Station, without equipping the same weapon twice",
+      "steps": [
+        "10-crusader-tournament-heavy-metal"
+      ]
+    },
+    {
+      "id": "ra-mini-turret-mayhem",
+      "name": "Mini Turret Mayhem",
+      "desc": "Have exactly 15 mini turrets active within the first 30 seconds of starting any challenge on DreadZone Station, then complete it without firing any gun from that point onward",
+      "steps": [
+        "41-cm-alpha-and-speed-mini-turrets"
+      ]
+    },
+    {
+      "id": "ra-pure-madness",
+      "name": "Pure Madness",
+      "desc": "Complete the \"Accelerator\" challenge, on DreadZone Station, while only firing weapons without NanoLeech Alpha mods equipped, on Exterminator difficulty",
+      "steps": [
+        "37-cm-liberator-accelerator"
+      ]
+    },
+    {
+      "id": "ra-parental-supervision-recommended",
+      "name": "Parental Supervision Recommended",
+      "desc": "Complete any non vehicle based challenge at DreadZone Station, while only firing weapons equipped with the Acid Omega mod, on Exterminator difficulty",
+      "steps": [
+        "21-cm-start-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "ra-rise-up",
+      "name": "Rise Up!",
+      "desc": "Complete the \"Rise Up\" challenge on Catacrom Four",
+      "steps": [
+        "02-catacrom-four-rise-up"
+      ]
+    },
+    {
+      "id": "ra-blazing-a-trail",
+      "name": "Blazing a Trail",
+      "desc": "Complete any dread challenge on Catacrom Four",
+      "steps": [
+        "02-catacrom-four-hoverbike"
+      ]
+    },
+    {
+      "id": "ra-bigger-and-deadlier-than-ever",
+      "name": "Bigger and Deadlier Than Ever",
+      "desc": "Complete 3 dread challenges on Catacrom Four",
+      "steps": [
+        "02-catacrom-four-monuments"
+      ]
+    },
+    {
+      "id": "ra-that-lombax-is-terminating-with-extreme-prejudice",
+      "name": "That Lombax Is Terminating With Extreme Prejudice!",
+      "desc": "Complete any challenge using only the Magma Cannon, on Catacrom Four",
+      "steps": [
+        "02-catacrom-four-rise-up"
+      ]
+    },
+    {
+      "id": "ra-i-ve-seen-war",
+      "name": "I've Seen War...",
+      "desc": "Have your bots kill 15 enemies in any challenge on Catacrom Four",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "ra-let-s-get-some-real-enemies-in-here",
+      "name": "Let's Get Some Real Enemies in Here",
+      "desc": "Kill 25 enemies without taking damage, in any challenge on Catacrom Four",
+      "steps": [
+        "02-catacrom-four-rise-up-replay"
+      ]
+    },
+    {
+      "id": "ra-catacrom-four-ace",
+      "name": "Catacrom Four Ace",
+      "desc": "Earn all skill points on Catacrom Four",
+      "steps": [
+        "22-cm-catacrom-valley"
+      ]
+    },
+    {
+      "id": "ra-lightning-storm",
+      "name": "Lightning Storm",
+      "desc": "Equip the Dual Vipers with 10 Alpha speed mods plus the Shock Omega mod and complete the \"Rise Up\" challenge, on Catacrom Four, using only them and the wrench",
+      "steps": [
+        "41-cm-alpha-and-speed-lightning-storm"
+      ]
+    },
+    {
+      "id": "ra-under-my-spell",
+      "name": "Under My Spell",
+      "desc": "Complete any non vehicle based challenge at Catacrom Four, while only firing weapons equipped with the Brainwash Omega mod, on Exterminator difficulty",
+      "steps": [
+        "22-cm-catacrom-on-the-prowl"
+      ]
+    },
+    {
+      "id": "ra-king-of-the-leviathans",
+      "name": "King of The Leviathans",
+      "desc": "Complete the \"King of The Leviathans\" challenge on Sarathos",
+      "steps": [
+        "03-sarathos-king"
+      ]
+    },
+    {
+      "id": "ra-muy-bueno",
+      "name": "Muy Bueno!",
+      "desc": "Complete any dread challenge on Sarathos",
+      "steps": [
+        "03-sarathos-check-me-out"
+      ]
+    },
+    {
+      "id": "ra-we-are-loving-this-carnage-folks",
+      "name": "We Are Loving This Carnage, Folks!",
+      "desc": "Complete 2 dread challenges on Sarathos",
+      "steps": [
+        "03-sarathos-swamp-fever"
+      ]
+    },
+    {
+      "id": "ra-this-is-what-they-mean-by-gratuitous-violence",
+      "name": "This Is What They Mean by Gratuitous Violence",
+      "desc": "Kill four DZ Strikers in one shot in any challenge on Sarathos",
+      "steps": [
+        "03-sarathos-leviathans-roam"
+      ]
+    },
+    {
+      "id": "ra-have-we-got-a-show-for-you",
+      "name": "Have We Got a Show for You!",
+      "desc": "Complete the \"King of the Leviathans\" challenge in less than 2 minutes, on Sarathos",
+      "steps": [
+        "03-sarathos-king"
+      ]
+    },
+    {
+      "id": "ra-bring-it",
+      "name": "Bring it!",
+      "desc": "Kill 10 enemies in 60 seconds with the Fusion Rifle, in any challenge on Sarathos",
+      "steps": [
+        "12-valix-sides-return-sarathos-fusion"
+      ]
+    },
+    {
+      "id": "ra-sarathos-ace",
+      "name": "Sarathos Ace",
+      "desc": "Earn all skill points on Sarathos",
+      "steps": [
+        "12-valix-sides-return-sarathos-dropships"
+      ]
+    },
+    {
+      "id": "ra-eight-gigavolts",
+      "name": "Eight Gigavolts",
+      "desc": "Complete any non vehicle based challenge at Sarathos, while only firing weapons equipped with the Shock Omega mod, on Exterminator difficulty",
+      "steps": [
+        "23-cm-sarathos-alien-soil"
+      ]
+    },
+    {
+      "id": "ra-showdown-with-shellshock",
+      "name": "Showdown With Shellshock",
+      "desc": "Complete the \"Showdown With Shellshock\" challenge on Kronos",
+      "steps": [
+        "05-kronos-showdown-showdown"
+      ]
+    },
+    {
+      "id": "ra-straight-to-the-action",
+      "name": "Straight to the Action!",
+      "desc": "Complete any dread challenge on Kronos",
+      "steps": [
+        "05-kronos-showdown-night-flight"
+      ]
+    },
+    {
+      "id": "ra-seems-we-ve-underestimated-our-lombax-friend",
+      "name": "Seems We've Underestimated Our Lombax Friend",
+      "desc": "Complete 3 dread challenges on Kronos",
+      "steps": [
+        "05-kronos-showdown-sides"
+      ]
+    },
+    {
+      "id": "ra-initiate-annihilation-program",
+      "name": "Initiate Annihilation Program!",
+      "desc": "Defeat Shellshock in the \"Shellshock Returns\" challenge without taking damage, on Kronos",
+      "steps": [
+        "05-kronos-showdown-returns"
+      ]
+    },
+    {
+      "id": "ra-oh-man-even-i-felt-that-one",
+      "name": "Oh Man, Even I Felt That One!",
+      "desc": "Use the Fusion Rifle to kill three DZ Strikers in one shot, in any challenge on Kronos",
+      "steps": [
+        "04-kronos-cathedral-infiltrate"
+      ]
+    },
+    {
+      "id": "ra-nice-shot-hairball",
+      "name": "Nice Shot, Hairball!",
+      "desc": "Kill 7 enemies at once with the Hovership missiles, on Kronos",
+      "steps": [
+        "05-kronos-showdown-night-flight"
+      ]
+    },
+    {
+      "id": "ra-it-s-time-for-death-from-above",
+      "name": "It's Time for Death From Above",
+      "desc": "Complete the \"Night Flight\" challenge, on Kronos, in 40 seconds or less",
+      "steps": [
+        "05-kronos-showdown-night-flight"
+      ]
+    },
+    {
+      "id": "ra-kronos-ace",
+      "name": "Kronos Ace",
+      "desc": "Earn all skill points on Kronos",
+      "steps": [
+        "12-valix-sides-return-kronos-morph"
+      ]
+    },
+    {
+      "id": "ra-transmuted",
+      "name": "Transmuted",
+      "desc": "Complete any non vehicle based challenge at Kronos, while only firing weapons equipped with the Morph Omega mod, on Exterminator difficulty",
+      "steps": [
+        "24-cm-kronos-infiltrate"
+      ]
+    },
+    {
+      "id": "ra-we-now-have-a-new-avenger",
+      "name": "We Now Have a New Avenger!",
+      "desc": "Complete the \"Avenger Tournament\" held in the Battledome",
+      "steps": [
+        "06-avenger-tournament-climb"
+      ]
+    },
+    {
+      "id": "ra-as-the-wrench-turns",
+      "name": "As the Wrench Turns",
+      "desc": "Complete the \"As the Wrench Turns\" challenge on Shaar",
+      "steps": [
+        "07-shaar-deathbowl-wrench-turns"
+      ]
+    },
+    {
+      "id": "ra-ready-for-some-more-carnage",
+      "name": "Ready for Some More Carnage!",
+      "desc": "Complete any dread challenge on Shaar",
+      "steps": [
+        "08-shaar-sides-frozen-tundra"
+      ]
+    },
+    {
+      "id": "ra-our-contestant-is-really-kicking-some-proverbial-butt",
+      "name": "Our Contestant Is Really Kicking Some Proverbial Butt",
+      "desc": "Complete 4 dread challenges on Shaar",
+      "steps": [
+        "08-shaar-sides-robots-in-a-barrel"
+      ]
+    },
+    {
+      "id": "ra-death-mechanic",
+      "name": "Death Mechanic",
+      "desc": "Kill a Landstalker with your wrench in the \"Landstalker Stalkin'\" challenge, on Shaar",
+      "steps": [
+        "07-shaar-deathbowl-wrench-landstalker"
+      ]
+    },
+    {
+      "id": "ra-for-a-little-guy-this-lombax-can-really-put-the-smack-down",
+      "name": "For a Little Guy This Lombax Can Really Put the Smack Down!",
+      "desc": "Destroy 5 Executioners with the Fusion Rifle, on Shaar",
+      "steps": [
+        "07-shaar-deathbowl-landstalker-replay"
+      ]
+    },
+    {
+      "id": "ra-and-now-for-my-finishing-move",
+      "name": "And Now, for My Finishing Move!",
+      "desc": "Kill a Landstalker with the Fusion Rifle, on Shaar",
+      "steps": [
+        "07-shaar-deathbowl-landstalker-replay"
+      ]
+    },
+    {
+      "id": "ra-what-he-survived-he-must-have-cheated",
+      "name": "What, He Survived? He Must Have Cheated!",
+      "desc": "Complete the \"As the Wrench Turns\" challenge, on Shaar, without firing a single shot",
+      "steps": [
+        "07-shaar-deathbowl-no-shot"
+      ]
+    },
+    {
+      "id": "ra-shaar-ace",
+      "name": "Shaar Ace",
+      "desc": "Earn all skill points on Shaar",
+      "steps": [
+        "08-shaar-sides-dropships"
+      ]
+    },
+    {
+      "id": "ra-boom-boom-boom",
+      "name": "Boom Boom Boom",
+      "desc": "Complete any non vehicle based challenge at Shaar, while only firing weapons equipped with the Mini-Bomb Omega mod, on Exterminator difficulty",
+      "steps": [
+        "26-cm-shaar-deathbowl"
+      ]
+    },
+    {
+      "id": "ra-chains-of-villainy",
+      "name": "Chains of Villainy",
+      "desc": "Complete the \"Chains of Villainy\" challenge on Orxon",
+      "steps": [
+        "09-orxon-chains"
+      ]
+    },
+    {
+      "id": "ra-that-little-lombax-never-ceases-to-amaze-me",
+      "name": "That Little Lombax Never Ceases to Amaze Me!",
+      "desc": "Complete any dread challenge on Orxon",
+      "steps": [
+        "09-orxon-gauntlet"
+      ]
+    },
+    {
+      "id": "ra-hold-on-to-your-seats-folks",
+      "name": "Hold On to Your Seats, Folks!",
+      "desc": "Complete 2 dread challenges on Orxon",
+      "steps": [
+        "09-orxon-blarg"
+      ]
+    },
+    {
+      "id": "ra-totally-blown-away",
+      "name": "Totally Blown Away",
+      "desc": "Destroy five Dropships in any challenge on Orxon",
+      "steps": [
+        "09-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "ra-is-it-cold-in-here-or-is-it-just-me",
+      "name": "Is It Cold in Here or Is It Just Me?",
+      "desc": "Complete any challenge using only the Magma Cannon and the Freeze mod, on Orxon",
+      "steps": [
+        "09-orxon-refinery"
+      ]
+    },
+    {
+      "id": "ra-let-s-crank-it",
+      "name": "Let's Crank It!",
+      "desc": "Capture six bolt cranks on your own in the \"Node Overload\" challenge, on Orxon",
+      "steps": [
+        "09-orxon-node-overload"
+      ]
+    },
+    {
+      "id": "ra-orxon-ace",
+      "name": "Orxon Ace",
+      "desc": "Earn all skill points on Orxon",
+      "steps": [
+        "27-cm-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "ra-feel-the-chill",
+      "name": "Feel the Chill",
+      "desc": "Complete any non vehicle based challenge at Orxon, while only firing weapons equipped with the Freeze Omega mod, on Exterminator difficulty",
+      "steps": [
+        "27-cm-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "ra-please-welcome-our-new-crusader",
+      "name": "Please Welcome Our New Crusader!",
+      "desc": "Complete the \"Crusader Tournament\" held in the Battledome",
+      "steps": [
+        "10-crusader-tournament-reactor"
+      ]
+    },
+    {
+      "id": "ra-let-the-light-shine-through",
+      "name": "Let the Light Shine Through",
+      "desc": "Complete the \"Let the Light Shine Through\" challenge on The Valix Belt",
+      "steps": [
+        "11-valix-belt-light"
+      ]
+    },
+    {
+      "id": "ra-tough-cookie",
+      "name": "Tough Cookie",
+      "desc": "Complete any dread challenge on The Valix Belt",
+      "steps": [
+        "12-valix-sides-return-time-extension"
+      ]
+    },
+    {
+      "id": "ra-we-adapt-and-survive",
+      "name": "We Adapt and Survive!",
+      "desc": "Complete 2 dread challenges on The Valix Belt",
+      "steps": [
+        "12-valix-sides-return-your-land"
+      ]
+    },
+    {
+      "id": "ra-oh-they-really-did-some-damage",
+      "name": "Oh, They Really Did Some Damage",
+      "desc": "Kill 20 enemies using the Mini-turret Launcher in any challenge, on The Valix Belt",
+      "steps": [
+        "11-valix-belt-turrets-and-bombs"
+      ]
+    },
+    {
+      "id": "ra-cult-following",
+      "name": "Cult Following",
+      "desc": "Keep five enemies brainwashed at the same time using the Brainwash mod, in any challenge, on The Valix Belt",
+      "steps": [
+        "11-valix-belt-turrets-and-bombs"
+      ]
+    },
+    {
+      "id": "ra-your-skill-is-improving",
+      "name": "Your Skill Is Improving",
+      "desc": "Kill 30 Pincer Rays using the Hovership, on The Valix Belt",
+      "steps": [
+        "11-valix-belt-space-ace"
+      ]
+    },
+    {
+      "id": "ra-the-valix-belt-ace",
+      "name": "The Valix Belt Ace",
+      "desc": "Earn all skill points on The Valix Belt",
+      "steps": [
+        "12-valix-sides-return-valix-mods"
+      ]
+    },
+    {
+      "id": "ra-tick-tock",
+      "name": "Tick Tock",
+      "desc": "Complete any non vehicle based challenge at The Valix Belt, while only firing weapons equipped with the Time Bomb Omega mod, on Exterminator difficulty",
+      "steps": [
+        "30-cm-valix-lost-and-found"
+      ]
+    },
+    {
+      "id": "ra-blast-of-fresh-air",
+      "name": "Blast of Fresh Air",
+      "desc": "Complete the \"Blast of Fresh Air\" challenge on Planet Torval",
+      "steps": [
+        "13-torval-blast"
+      ]
+    },
+    {
+      "id": "ra-that-s-enough-fun-for-one-day",
+      "name": "That's Enough Fun for One Day",
+      "desc": "Complete the dread challenge on Planet Torval",
+      "steps": [
+        "13-torval-turret-trouble"
+      ]
+    },
+    {
+      "id": "ra-is-that-even-safe",
+      "name": "Is That Even Safe?!",
+      "desc": "Complete any challenge without using Omega mods, on Planet Torval",
+      "steps": [
+        "13-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "ra-zookeeper",
+      "name": "Zookeeper",
+      "desc": "Morph five Laser Backs into animals in any challenge, on Planet Torval",
+      "steps": [
+        "13-torval-turn-on-replay"
+      ]
+    },
+    {
+      "id": "ra-those-guys-are-toast",
+      "name": "Those Guys Are Toast",
+      "desc": "Kill 10 Robot Zombies with Napalm, on Planet Torval",
+      "steps": [
+        "13-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "ra-planet-torval-ace",
+      "name": "Planet Torval Ace",
+      "desc": "Earn all skill points on Planet Torval",
+      "steps": [
+        "31-cm-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "ra-the-action-is-hot",
+      "name": "The Action Is Hot",
+      "desc": "Complete any non vehicle based challenge at Planet Torval, while only firing weapons equipped with the Napalm Omega mod, on Exterminator difficulty",
+      "steps": [
+        "31-cm-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "ra-make-way-for-our-new-vindicator",
+      "name": "Make Way for Our New Vindicator!",
+      "desc": "Complete the \"Vindicator Tournament\" held in the Battledome",
+      "steps": [
+        "14-vindicator-tournament-eviscerator"
+      ]
+    },
+    {
+      "id": "ra-shield-survival",
+      "name": "Shield Survival",
+      "desc": "Complete the \"Shield Survival\" challenge on Stygia",
+      "steps": [
+        "15-stygia-shield-survival"
+      ]
+    },
+    {
+      "id": "ra-bingo-bango-the-shields-are-up",
+      "name": "Bingo Bango the Shields Are Up!",
+      "desc": "Block 10 attacks with the Holoshield Launcher in any challenge, on Stygia",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "ra-wow-i-wouldn-t-wanna-be-the-cleaning-crew-tonight",
+      "name": "Wow! I Wouldn't Wanna Be the Cleaning Crew Tonight!",
+      "desc": "Use the Napalm mod to ignite three Executioners in any challenge, on Stygia",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "ra-this-guy-is-a-walking-highlight-reel",
+      "name": "This Guy Is a Walking Highlight Reel!",
+      "desc": "Kill 20 enemies in 40 seconds, on Stygia",
+      "steps": [
+        "15-stygia-speed-chains"
+      ]
+    },
+    {
+      "id": "ra-stygia-ace",
+      "name": "Stygia Ace",
+      "desc": "Earn all skill points on Stygia",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "ra-the-impossible-has-been-achieved",
+      "name": "The Impossible Has Been Achieved!",
+      "desc": "Complete any non vehicle based challenge at Stygia, Maraxus or Ghost Station while only firing weapons with no Omega mod equipped, on Exterminator difficulty",
+      "steps": [
+        "34-cm-stygia-energy-collector"
+      ]
+    },
+    {
+      "id": "ra-showdown-in-delta-block",
+      "name": "Showdown in Delta Block",
+      "desc": "Complete the \"Showdown in Delta Block\" challenge on Maraxus",
+      "steps": [
+        "16-maraxus-delta-block"
+      ]
+    },
+    {
+      "id": "ra-we-just-might-have-a-competitor",
+      "name": "We Just Might Have a Competitor!",
+      "desc": "Complete any dread challenge on Maraxus",
+      "steps": [
+        "17-liberator-tournament-speed-trap"
+      ]
+    },
+    {
+      "id": "ra-spectacular-success",
+      "name": "Spectacular Success",
+      "desc": "Complete 2 dread challenges on Maraxus",
+      "steps": [
+        "17-liberator-tournament-spider"
+      ]
+    },
+    {
+      "id": "ra-a-grueling-test-of-reflexes-and-nerve",
+      "name": "A Grueling Test of Reflexes and Nerve!",
+      "desc": "Complete any challenge with an accuracy above 75 percent, on Maraxus",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "ra-holy-mackerel",
+      "name": "Holy Mackerel!",
+      "desc": "Complete the \"Speed Trap\" challenge with more than 10 seconds remaining, on Maraxus",
+      "steps": [
+        "17-liberator-tournament-speed-trap"
+      ]
+    },
+    {
+      "id": "ra-blast-everything-in-sight",
+      "name": "Blast Everything in Sight!",
+      "desc": "Kill five enemies in a row using the Hunter Mine Launcher, on Maraxus",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "ra-maraxus-ace",
+      "name": "Maraxus Ace",
+      "desc": "Earn all skill points on Maraxus",
+      "steps": [
+        "17-liberator-tournament-speed-trap"
+      ]
+    },
+    {
+      "id": "ra-watch-out-for-the-new-liberator",
+      "name": "Watch Out for the New Liberator!",
+      "desc": "Complete the \"Liberator Tournament\" held in the Battledome",
+      "steps": [
+        "17-liberator-tournament-ace"
+      ]
+    },
+    {
+      "id": "ra-escape",
+      "name": "Escape",
+      "desc": "Complete the \"Escape\" challenge on Ghost Station",
+      "steps": [
+        "18-ghost-station-escape"
+      ]
+    },
+    {
+      "id": "ra-impervious-to-pain",
+      "name": "Impervious to Pain",
+      "desc": "Complete any challenge without using health crates, on Ghost Station",
+      "steps": [
+        "18-ghost-station-escape"
+      ]
+    },
+    {
+      "id": "ra-double-the-fun",
+      "name": "Double the Fun",
+      "desc": "Complete any challenge using only the Dual Vipers, on Ghost Station",
+      "steps": [
+        "18-ghost-station-prison-break"
+      ]
+    },
+    {
+      "id": "ra-you-got-a-prize-time-to-collect",
+      "name": "You Got a Prize, Time to Collect!",
+      "desc": "Destroy five bolt crates in any challenge, on Ghost Station",
+      "steps": [
+        "18-ghost-station-gauntlet"
+      ]
+    },
+    {
+      "id": "ra-ghost-station-ace",
+      "name": "Ghost Station Ace",
+      "desc": "Earn all skill points on Ghost Station",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "ra-one-of-the-greatest-performances-in-the-history-of-dreadzone",
+      "name": "One of the Greatest Performances in the History of Dreadzone!",
+      "desc": "Complete the \"Defeat Gleeman Vox\" challenge on DreadZone Station (Interior)",
+      "steps": [
+        "20-vox-boss"
+      ]
+    },
+    {
+      "id": "ra-trigger-fingers-don-t-fail-me-now",
+      "name": "Trigger Fingers Don't Fail Me Now!",
+      "desc": "Reach a bolt multiplier of 20 in challenge mode",
+      "steps": [
+        "29-cm-farm-1-farm"
+      ]
+    },
+    {
+      "id": "ra-up-your-arsenal",
+      "name": "Up Your Arsenal",
+      "desc": "Purchase all possible weapons",
+      "steps": [
+        "29-cm-farm-1-harbinger"
+      ]
+    },
+    {
+      "id": "ra-here-comes-the-big-guns",
+      "name": "Here Comes the Big Guns!",
+      "desc": "Purchase your first Mega weapon",
+      "steps": [
+        "29-cm-farm-1-megas"
+      ]
+    },
+    {
+      "id": "ra-rainbow-power",
+      "name": "Rainbow Power",
+      "desc": "Get any weapon to level 99",
+      "steps": [
+        "40-cm-farm-4-v99"
+      ]
+    },
+    {
+      "id": "ra-the-ultimate-weapon",
+      "name": "The Ultimate Weapon",
+      "desc": "Equip 10 Alpha mods on any single weapon",
+      "steps": [
+        "19-story-wrap-up-alpha-mods"
+      ]
+    },
+    {
+      "id": "ra-a-good-start",
+      "name": "A Good Start",
+      "desc": "Own 10 Alpha mods",
+      "steps": [
+        "19-story-wrap-up-alpha-mods"
+      ]
+    },
+    {
+      "id": "ra-stocking-up",
+      "name": "Stocking Up!",
+      "desc": "Own 50 Alpha mods",
+      "steps": [
+        "19-story-wrap-up-alpha-mods"
+      ]
+    },
+    {
+      "id": "ra-one-for-every-occasion",
+      "name": "One For Every Occasion",
+      "desc": "Own 100 Alpha mods",
+      "steps": [
+        "41-cm-alpha-and-speed-hundred"
+      ]
+    },
+    {
+      "id": "ra-versa-wrench-multicore",
+      "name": "Versa-Wrench Multicore",
+      "desc": "Purchase the first wrench upgrade: Versa-Wrench Multicore",
+      "steps": [
+        "06-avenger-tournament-buy"
+      ]
+    },
+    {
+      "id": "ra-obsidian-blade",
+      "name": "Obsidian Blade",
+      "desc": "Purchase the fourth wrench upgrade: Obsidian Blade",
+      "steps": [
+        "17-liberator-tournament-buy"
+      ]
+    },
+    {
+      "id": "ra-obsidian-blade-x",
+      "name": "Obsidian Blade X",
+      "desc": "Purchase the seventh wrench upgrade: Obsidian Blade X",
+      "steps": [
+        "37-cm-liberator-shop"
+      ]
+    },
+    {
+      "id": "ra-hey-nice-digs",
+      "name": "Hey, Nice Digs!",
+      "desc": "Purchase all skins",
+      "steps": [
+        "42-cm-final-skins"
+      ]
+    },
+    {
+      "id": "ra-juice-em-up",
+      "name": "Juice 'Em Up!",
+      "desc": "Purchase any bot weapon",
+      "steps": [
+        "01-boot-camp-marauder-al-shop"
+      ]
+    },
+    {
+      "id": "ra-i-always-dreamed-of-being-a-combat-bot",
+      "name": "I Always Dreamed Of Being a Combat Bot",
+      "desc": "Purchase all bot weapons",
+      "steps": [
+        "14-vindicator-tournament-shop"
+      ]
+    },
+    {
+      "id": "ra-go-comet-a",
+      "name": "Go-Comet A",
+      "desc": "Purchase the first bot upgrade: Go-Comet A",
+      "steps": [
+        "06-avenger-tournament-buy"
+      ]
+    },
+    {
+      "id": "ra-hyper-tron",
+      "name": "Hyper-Tron",
+      "desc": "Purchase the fourth bot upgrade: Hyper-Tron",
+      "steps": [
+        "17-liberator-tournament-buy"
+      ]
+    },
+    {
+      "id": "ra-ultranator",
+      "name": "Ultranator",
+      "desc": "Purchase the seventh bot upgrade: Ultranator",
+      "steps": [
+        "37-cm-liberator-shop"
+      ]
+    },
+    {
+      "id": "ra-stylish-bot",
+      "name": "Stylish Bot",
+      "desc": "Purchase and equip a new bot paintjob",
+      "steps": [
+        "01-boot-camp-marauder-al-shop"
+      ]
+    },
+    {
+      "id": "ra-loaded",
+      "name": "Loaded",
+      "desc": "Have 1 million bolts on hand",
+      "steps": [
+        "40-cm-farm-4-loaded"
+      ]
+    },
+    {
+      "id": "ra-live-the-legend",
+      "name": "Live the Legend",
+      "desc": "Complete the game in challenge mode",
+      "steps": [
+        "39-cm-vox-boss"
+      ]
+    },
+    {
+      "id": "ra-shellshock",
+      "name": "Shellshock",
+      "desc": "Earn the Shellshock trading card by purchasing all of Ratchet's weapons and all omega mods",
+      "steps": [
+        "30-cm-valix-shellshock-card"
+      ]
+    },
+    {
+      "id": "ra-reactor",
+      "name": "Reactor",
+      "desc": "Earn the Reactor trading card by purchasing the Mega upgrade of each weapon",
+      "steps": [
+        "38-cm-ghost-station-reactor-card"
+      ]
+    },
+    {
+      "id": "ra-eviscerator",
+      "name": "Eviscerator",
+      "desc": "Earn the Eviscerator trading card by obtaining one hundred nanotech",
+      "steps": [
+        "22-cm-catacrom-cards"
+      ]
+    },
+    {
+      "id": "ra-ace-hardlight",
+      "name": "Ace Hardlight",
+      "desc": "Earn the Ace Hardlight trading card by obtaining 400,000 dread points",
+      "steps": [
+        "22-cm-catacrom-cards"
+      ]
+    },
+    {
+      "id": "ra-gleeman-vox",
+      "name": "Gleeman Vox",
+      "desc": "Earn the Gleeman Vox trading card by acquiring all skill points",
+      "steps": [
+        "32-cm-farm-2-vox-card"
+      ]
+    },
+    {
+      "id": "ra-slugga",
+      "name": "Slugga",
+      "desc": "Earn the Slugga trading card by completing the game and all challenges on Exterminator difficulty",
+      "steps": [
+        "39-cm-vox-slugga"
+      ]
+    },
+    {
+      "id": "ra-it-is-an-acceptable-risk",
+      "name": "It Is an Acceptable Risk",
+      "desc": "Complete any non vehicle based challenge while only firing weapons without NanoLeech Alpha mods equipped, on Exterminator difficulty",
+      "steps": [
+        "21-cm-start-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "ra-high-speed-hero",
+      "name": "High-Speed Hero",
+      "desc": "Complete any challenge within 30 seconds",
+      "steps": [
+        "10-crusader-tournament-reactor"
+      ]
+    },
+    {
+      "id": "ra-maniac-contestant",
+      "name": "Maniac Contestant",
+      "desc": "Complete 10 challenges on Exterminator difficulty",
+      "steps": [
+        "22-cm-catacrom-sides"
+      ]
+    },
+    {
+      "id": "ra-the-butcher-of-bogon",
+      "name": "The \"Butcher of Bogon\"",
+      "desc": "Complete 25 challenges on Exterminator difficulty",
+      "steps": [
+        "24-cm-kronos-sides"
+      ]
+    },
+    {
+      "id": "ra-you-re-the-hero-now",
+      "name": "You're the Hero, Now",
+      "desc": "Complete 50 challenges on Exterminator difficulty",
+      "steps": [
+        "28-cm-crusader-sides"
+      ]
+    },
+    {
+      "id": "ra-you-re-exterminated",
+      "name": "You're Exterminated!",
+      "desc": "Complete 75 challenges on Exterminator difficulty",
+      "steps": [
+        "35-cm-maraxus-sides"
+      ]
+    },
+    {
+      "id": "ra-turret-demolisher",
+      "name": "Turret Demolisher",
+      "desc": "Defeat 250 Turrets",
+      "steps": [
+        "42-cm-final-kill-counts"
+      ]
+    },
+    {
+      "id": "ra-brains",
+      "name": "Brains!",
+      "desc": "Defeat 500 zombies",
+      "steps": [
+        "42-cm-final-kill-counts"
+      ]
+    },
+    {
+      "id": "ra-ball-breaker",
+      "name": "Ball Breaker",
+      "desc": "Defeat 1000 Blade Balls",
+      "steps": [
+        "42-cm-final-kill-counts"
+      ]
+    },
+    {
+      "id": "ra-dz-more-like-ez",
+      "name": "DZ? More Like EZ!",
+      "desc": "Defeat 2000 DZ class enemies",
+      "steps": [
+        "42-cm-final-kill-counts"
+      ]
+    },
+    {
+      "id": "ra-like-shooting-fish-in-a-barrel",
+      "name": "Like Shooting Fish in a Barrel",
+      "desc": "Defeat 3000 Swarmers",
+      "steps": [
+        "42-cm-final-kill-counts"
+      ]
+    },
+    {
+      "id": "ra-psychotic-killing-machine",
+      "name": "Psychotic Killing Machine",
+      "desc": "Defeat 10,000 enemies",
+      "steps": [
+        "42-cm-final-kill-counts"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "skill-point-dreadzone-station-skillful",
+      "group": "Skill points",
+      "name": "DreadZone Station: Skillful",
+      "steps": [
+        "01-boot-camp-marauder-grist"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-fiver",
+      "group": "Skill points",
+      "name": "DreadZone Station: Fiver",
+      "steps": [
+        "01-boot-camp-marauder-grist"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-get-some-balls",
+      "group": "Skill points",
+      "name": "DreadZone Station: Get Some Balls",
+      "steps": [
+        "01-boot-camp-marauder-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-ankle-biters",
+      "group": "Skill points",
+      "name": "DreadZone Station: Ankle Biters",
+      "steps": [
+        "01-boot-camp-marauder-grist"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-the-protector",
+      "group": "Skill points",
+      "name": "DreadZone Station: The Protector",
+      "steps": [
+        "01-boot-camp-marauder-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-eagle-eye",
+      "group": "Skill points",
+      "name": "DreadZone Station: Eagle Eye",
+      "steps": [
+        "01-boot-camp-marauder-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-cant-touch-this",
+      "group": "Skill points",
+      "name": "DreadZone Station: Can't Touch This",
+      "steps": [
+        "01-boot-camp-marauder-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-speedy",
+      "group": "Skill points",
+      "name": "DreadZone Station: Speedy",
+      "steps": [
+        "06-avenger-tournament-speed-demon"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-dead-again",
+      "group": "Skill points",
+      "name": "DreadZone Station: Dead Again",
+      "steps": [
+        "10-crusader-tournament-zombie-attack"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-the-bomb",
+      "group": "Skill points",
+      "name": "DreadZone Station: The Bomb",
+      "steps": [
+        "10-crusader-tournament-zombie-attack"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-five-in-one",
+      "group": "Skill points",
+      "name": "DreadZone Station: Five In One",
+      "steps": [
+        "06-avenger-tournament-grist-replay"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-two-in-one",
+      "group": "Skill points",
+      "name": "DreadZone Station: Two In One",
+      "steps": [
+        "06-avenger-tournament-grist-replay"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-reactionary",
+      "group": "Skill points",
+      "name": "DreadZone Station: Reactionary",
+      "steps": [
+        "10-crusader-tournament-reactor"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-eviscerator-raider",
+      "group": "Skill points",
+      "name": "DreadZone Station: Eviscerator Raider",
+      "steps": [
+        "14-vindicator-tournament-eviscerator"
+      ]
+    },
+    {
+      "id": "skill-point-dreadzone-station-ace-in-the-hole",
+      "group": "Skill points",
+      "name": "DreadZone Station: Ace In The Hole",
+      "steps": [
+        "17-liberator-tournament-ace"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-piece-meal",
+      "group": "Skill points",
+      "name": "Catacrom Four: Piece Meal",
+      "steps": [
+        "02-catacrom-four-rise-up-replay"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-nap-time",
+      "group": "Skill points",
+      "name": "Catacrom Four: Nap Time",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-crank-it-up",
+      "group": "Skill points",
+      "name": "Catacrom Four: Crank It Up",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-the-perfect-mod",
+      "group": "Skill points",
+      "name": "Catacrom Four: The Perfect Mod",
+      "steps": [
+        "02-catacrom-four-rise-up-replay"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-all-scattered",
+      "group": "Skill points",
+      "name": "Catacrom Four: All Scattered",
+      "steps": [
+        "02-catacrom-four-rise-up"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-lights-out",
+      "group": "Skill points",
+      "name": "Catacrom Four: Lights Out",
+      "steps": [
+        "02-catacrom-four-derby"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-tough-as-nails",
+      "group": "Skill points",
+      "name": "Catacrom Four: Tough As Nails",
+      "steps": [
+        "22-cm-catacrom-valley"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-i-dare-ya",
+      "group": "Skill points",
+      "name": "Catacrom Four: I Dare Ya!",
+      "steps": [
+        "02-catacrom-four-rise-up-replay"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-cha-ching",
+      "group": "Skill points",
+      "name": "Catacrom Four: Cha Ching",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-vandalism",
+      "group": "Skill points",
+      "name": "Catacrom Four: Vandalism",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-camera-shy",
+      "group": "Skill points",
+      "name": "Catacrom Four: Camera Shy",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-chase-the-goose",
+      "group": "Skill points",
+      "name": "Catacrom Four: Chase the Goose",
+      "steps": [
+        "02-catacrom-four-hoverbike"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-derby-death",
+      "group": "Skill points",
+      "name": "Catacrom Four: Derby Death",
+      "steps": [
+        "02-catacrom-four-derby"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-unstoppable",
+      "group": "Skill points",
+      "name": "Catacrom Four: Unstoppable",
+      "steps": [
+        "02-catacrom-four-rise-up-replay"
+      ]
+    },
+    {
+      "id": "skill-point-catacrom-four-holey-warriors",
+      "group": "Skill points",
+      "name": "Catacrom Four: Holey Warriors",
+      "steps": [
+        "02-catacrom-four-on-the-prowl"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-shocking",
+      "group": "Skill points",
+      "name": "Sarathos: Shocking",
+      "steps": [
+        "03-sarathos-alien-soil"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-long-shot",
+      "group": "Skill points",
+      "name": "Sarathos: Long Shot",
+      "steps": [
+        "12-valix-sides-return-sarathos-fusion"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-mystic-warrior",
+      "group": "Skill points",
+      "name": "Sarathos: Mystic Warrior",
+      "steps": [
+        "03-sarathos-alien-soil"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-mix-and-match",
+      "group": "Skill points",
+      "name": "Sarathos: Mix and Match",
+      "steps": [
+        "12-valix-sides-return-sarathos-mods"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-beat-em-up",
+      "group": "Skill points",
+      "name": "Sarathos: Beat Em Up",
+      "steps": [
+        "12-valix-sides-return-sarathos-mods"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-the-big-bang",
+      "group": "Skill points",
+      "name": "Sarathos: The Big Bang",
+      "steps": [
+        "03-sarathos-leviathans-roam"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-thatll-fix-em",
+      "group": "Skill points",
+      "name": "Sarathos: That'll Fix Em",
+      "steps": [
+        "03-sarathos-alien-soil"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-no-fly-zone",
+      "group": "Skill points",
+      "name": "Sarathos: No Fly Zone",
+      "steps": [
+        "12-valix-sides-return-sarathos-dropships"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-camera-shy",
+      "group": "Skill points",
+      "name": "Sarathos: Camera Shy",
+      "steps": [
+        "03-sarathos-leviathans-roam"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-no-peas-allowed",
+      "group": "Skill points",
+      "name": "Sarathos: No Peas Allowed",
+      "steps": [
+        "03-sarathos-check-me-out"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-death-from-above",
+      "group": "Skill points",
+      "name": "Sarathos: Death From Above",
+      "steps": [
+        "03-sarathos-swamp-fever"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-denied",
+      "group": "Skill points",
+      "name": "Sarathos: Denied",
+      "steps": [
+        "03-sarathos-check-me-out"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-dont-come-back",
+      "group": "Skill points",
+      "name": "Sarathos: Don't Come Back",
+      "steps": [
+        "03-sarathos-dont-come-back"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-time-to-kill",
+      "group": "Skill points",
+      "name": "Sarathos: Time To Kill",
+      "steps": [
+        "03-sarathos-king"
+      ]
+    },
+    {
+      "id": "skill-point-sarathos-gone-in-30-seconds",
+      "group": "Skill points",
+      "name": "Sarathos: Gone In 30 Seconds",
+      "steps": [
+        "03-sarathos-leviathans-roam"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-cow-patties",
+      "group": "Skill points",
+      "name": "Kronos: Cow Patties",
+      "steps": [
+        "04-kronos-cathedral-infiltrate"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-raining-shells",
+      "group": "Skill points",
+      "name": "Kronos: Raining Shells",
+      "steps": [
+        "04-kronos-cathedral-shellshock"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-slip-and-slide",
+      "group": "Skill points",
+      "name": "Kronos: Slip and Slide",
+      "steps": [
+        "04-kronos-cathedral-grind"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-punishment",
+      "group": "Skill points",
+      "name": "Kronos: Punishment",
+      "steps": [
+        "04-kronos-cathedral-shellshock"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-too-nimble",
+      "group": "Skill points",
+      "name": "Kronos: Too Nimble",
+      "steps": [
+        "04-kronos-cathedral-part-2"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-big-changes",
+      "group": "Skill points",
+      "name": "Kronos: Big Changes",
+      "steps": [
+        "12-valix-sides-return-kronos-morph"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-cant-hit-me",
+      "group": "Skill points",
+      "name": "Kronos: Can't Hit Me",
+      "steps": [
+        "05-kronos-showdown-returns"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-jet-assist",
+      "group": "Skill points",
+      "name": "Kronos: Jet Assist",
+      "steps": [
+        "12-valix-sides-return-kronos-runs"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-lucky-shot",
+      "group": "Skill points",
+      "name": "Kronos: Lucky Shot",
+      "steps": [
+        "04-kronos-cathedral-infiltrate"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-dizzy",
+      "group": "Skill points",
+      "name": "Kronos: Dizzy",
+      "steps": [
+        "05-kronos-showdown-showdown"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-flying-high",
+      "group": "Skill points",
+      "name": "Kronos: Flying High",
+      "steps": [
+        "05-kronos-showdown-night-flight"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-who-am-i",
+      "group": "Skill points",
+      "name": "Kronos: Who Am I?",
+      "steps": [
+        "12-valix-sides-return-kronos-runs"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-dont-flail-me-now",
+      "group": "Skill points",
+      "name": "Kronos: Don't Flail Me Now",
+      "steps": [
+        "12-valix-sides-return-kronos-runs"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-now-its-personal",
+      "group": "Skill points",
+      "name": "Kronos: Now It's Personal",
+      "steps": [
+        "05-kronos-showdown-executioner"
+      ]
+    },
+    {
+      "id": "skill-point-kronos-just-passing-through",
+      "group": "Skill points",
+      "name": "Kronos: Just Passing Through",
+      "steps": [
+        "04-kronos-cathedral-part-2"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-drunk-for-joy",
+      "group": "Skill points",
+      "name": "Shaar: Drunk For Joy",
+      "steps": [
+        "07-shaar-deathbowl-landstalker-replay"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-catch-me-if-you-can",
+      "group": "Skill points",
+      "name": "Shaar: Catch Me If You Can",
+      "steps": [
+        "07-shaar-deathbowl-deathbowl"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-hot-stuff",
+      "group": "Skill points",
+      "name": "Shaar: Hot Stuff",
+      "steps": [
+        "07-shaar-deathbowl-wrench-turns"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-thats-gotta-hurt",
+      "group": "Skill points",
+      "name": "Shaar: That's Gotta Hurt",
+      "steps": [
+        "07-shaar-deathbowl-wrench-landstalker"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-the-smashing-machine",
+      "group": "Skill points",
+      "name": "Shaar: The Smashing Machine",
+      "steps": [
+        "07-shaar-deathbowl-wrench-turns"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-boom-stick",
+      "group": "Skill points",
+      "name": "Shaar: Boom Stick",
+      "steps": [
+        "08-shaar-sides-whack-a-swarmer"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-all-balls",
+      "group": "Skill points",
+      "name": "Shaar: All Balls",
+      "steps": [
+        "08-shaar-sides-robots-in-a-barrel"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-the-run-away",
+      "group": "Skill points",
+      "name": "Shaar: The Run Away",
+      "steps": [
+        "07-shaar-deathbowl-landstalker"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-far-far-away",
+      "group": "Skill points",
+      "name": "Shaar: Far Far Away",
+      "steps": [
+        "07-shaar-deathbowl-landstalker-replay"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-tea-cups",
+      "group": "Skill points",
+      "name": "Shaar: Tea Cups",
+      "steps": [
+        "07-shaar-deathbowl-landstalker-replay"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-shocking",
+      "group": "Skill points",
+      "name": "Shaar: Shocking",
+      "steps": [
+        "07-shaar-deathbowl-wrench-turns"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-look-out-below",
+      "group": "Skill points",
+      "name": "Shaar: Look Out Below",
+      "steps": [
+        "08-shaar-sides-whack-a-swarmer"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-blow-ships-up",
+      "group": "Skill points",
+      "name": "Shaar: Blow Ships Up",
+      "steps": [
+        "08-shaar-sides-dropships"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-locked-and-loaded",
+      "group": "Skill points",
+      "name": "Shaar: Locked and Loaded",
+      "steps": [
+        "07-shaar-deathbowl-deathbowl"
+      ]
+    },
+    {
+      "id": "skill-point-shaar-lights-out",
+      "group": "Skill points",
+      "name": "Shaar: Lights Out",
+      "steps": [
+        "07-shaar-deathbowl-landstalker"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-the-disease",
+      "group": "Skill points",
+      "name": "The Valix Belt: The Disease",
+      "steps": [
+        "11-valix-belt-turrets-and-bombs"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-medieval-power",
+      "group": "Skill points",
+      "name": "The Valix Belt: Medieval Power",
+      "steps": [
+        "11-valix-belt-flail-run"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-touchy-feely",
+      "group": "Skill points",
+      "name": "The Valix Belt: Touchy Feely",
+      "steps": [
+        "11-valix-belt-lost-and-found"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-invulnerable",
+      "group": "Skill points",
+      "name": "The Valix Belt: Invulnerable",
+      "steps": [
+        "11-valix-belt-power-up"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-fuselage",
+      "group": "Skill points",
+      "name": "The Valix Belt: Fuselage",
+      "steps": [
+        "11-valix-belt-lost-and-found"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-schooled",
+      "group": "Skill points",
+      "name": "The Valix Belt: Schooled",
+      "steps": [
+        "11-valix-belt-space-ace"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-healthy",
+      "group": "Skill points",
+      "name": "The Valix Belt: Healthy",
+      "steps": [
+        "11-valix-belt-power-up"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-mix-and-match",
+      "group": "Skill points",
+      "name": "The Valix Belt: Mix And Match",
+      "steps": [
+        "12-valix-sides-return-valix-mods"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-turret-syndrome",
+      "group": "Skill points",
+      "name": "The Valix Belt: Turret Syndrome",
+      "steps": [
+        "11-valix-belt-turrets-and-bombs"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-chill-out",
+      "group": "Skill points",
+      "name": "The Valix Belt: Chill Out",
+      "steps": [
+        "11-valix-belt-flail-run"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-a-bakers-dozen",
+      "group": "Skill points",
+      "name": "The Valix Belt: A Baker's Dozen",
+      "steps": [
+        "11-valix-belt-light"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-ring-my-bell",
+      "group": "Skill points",
+      "name": "The Valix Belt: Ring My Bell",
+      "steps": [
+        "12-valix-sides-return-time-extension"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-the-big-bang",
+      "group": "Skill points",
+      "name": "The Valix Belt: The Big Bang",
+      "steps": [
+        "12-valix-sides-return-valix-mods"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-in-a-row",
+      "group": "Skill points",
+      "name": "The Valix Belt: In A Row",
+      "steps": [
+        "12-valix-sides-return-valix-mods"
+      ]
+    },
+    {
+      "id": "skill-point-valix-belt-bombs-away",
+      "group": "Skill points",
+      "name": "The Valix Belt: Bombs Away",
+      "steps": [
+        "11-valix-belt-turrets-and-bombs"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-hard-to-hit",
+      "group": "Skill points",
+      "name": "Orxon: Hard To Hit",
+      "steps": [
+        "09-orxon-gauntlet"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-the-frying-pan",
+      "group": "Skill points",
+      "name": "Orxon: The Frying Pan",
+      "steps": [
+        "09-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-running-in-circles",
+      "group": "Skill points",
+      "name": "Orxon: Running in Circles",
+      "steps": [
+        "09-orxon-node-overload"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-the-electrical-socket",
+      "group": "Skill points",
+      "name": "Orxon: The Electrical Socket",
+      "steps": [
+        "09-orxon-refinery-shock"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-snooker",
+      "group": "Skill points",
+      "name": "Orxon: Snooker",
+      "steps": [
+        "09-orxon-gauntlet"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-counter-sniper",
+      "group": "Skill points",
+      "name": "Orxon: Counter Sniper",
+      "steps": [
+        "09-orxon-node-overload"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-batter-up",
+      "group": "Skill points",
+      "name": "Orxon: Batter Up",
+      "steps": [
+        "09-orxon-gauntlet"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-toughen-up",
+      "group": "Skill points",
+      "name": "Orxon: Toughen Up",
+      "steps": [
+        "09-orxon-refinery"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-iron-skin",
+      "group": "Skill points",
+      "name": "Orxon: Iron Skin",
+      "steps": [
+        "09-orxon-refinery-shock"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-light-them-up",
+      "group": "Skill points",
+      "name": "Orxon: Light Them Up",
+      "steps": [
+        "09-orxon-node-overload"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-light-speed",
+      "group": "Skill points",
+      "name": "Orxon: Light Speed",
+      "steps": [
+        "09-orxon-chains"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-special-delivery",
+      "group": "Skill points",
+      "name": "Orxon: Special Delivery",
+      "steps": [
+        "09-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-half-and-half",
+      "group": "Skill points",
+      "name": "Orxon: Half And Half",
+      "steps": [
+        "09-orxon-refinery-shock"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-chilly-proposition",
+      "group": "Skill points",
+      "name": "Orxon: Chilly Proposition",
+      "steps": [
+        "09-orxon-refinery"
+      ]
+    },
+    {
+      "id": "skill-point-orxon-dont-be-a-wimp",
+      "group": "Skill points",
+      "name": "Orxon: Don't Be A Wimp",
+      "steps": [
+        "27-cm-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "skill-point-torval-frenzied",
+      "group": "Skill points",
+      "name": "Planet Torval: Frenzied",
+      "steps": [
+        "13-torval-turn-on-replay"
+      ]
+    },
+    {
+      "id": "skill-point-torval-bits-and-pieces",
+      "group": "Skill points",
+      "name": "Planet Torval: Bits And Pieces",
+      "steps": [
+        "13-torval-turn-on"
+      ]
+    },
+    {
+      "id": "skill-point-torval-hard-luck",
+      "group": "Skill points",
+      "name": "Planet Torval: Hard Luck",
+      "steps": [
+        "31-cm-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "skill-point-torval-hard-to-hit",
+      "group": "Skill points",
+      "name": "Planet Torval: Hard To Hit",
+      "steps": [
+        "13-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "skill-point-torval-unfair-game",
+      "group": "Skill points",
+      "name": "Planet Torval: Unfair Game",
+      "steps": [
+        "13-torval-turn-on-replay"
+      ]
+    },
+    {
+      "id": "skill-point-torval-mined-out",
+      "group": "Skill points",
+      "name": "Planet Torval: Mined Out",
+      "steps": [
+        "13-torval-turn-on-replay"
+      ]
+    },
+    {
+      "id": "skill-point-torval-no-help",
+      "group": "Skill points",
+      "name": "Planet Torval: No Help",
+      "steps": [
+        "13-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "skill-point-torval-dead-on",
+      "group": "Skill points",
+      "name": "Planet Torval: Dead On",
+      "steps": [
+        "13-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "skill-point-torval-not-a-scratch",
+      "group": "Skill points",
+      "name": "Planet Torval: Not A Scratch",
+      "steps": [
+        "13-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "skill-point-torval-in-the-open",
+      "group": "Skill points",
+      "name": "Planet Torval: In The Open",
+      "steps": [
+        "13-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "skill-point-torval-muniez",
+      "group": "Skill points",
+      "name": "Planet Torval: Muniez",
+      "steps": [
+        "13-torval-turn-on"
+      ]
+    },
+    {
+      "id": "skill-point-torval-stripped",
+      "group": "Skill points",
+      "name": "Planet Torval: Stripped",
+      "steps": [
+        "13-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "skill-point-torval-im-melting",
+      "group": "Skill points",
+      "name": "Planet Torval: I'm Melting",
+      "steps": [
+        "13-torval-turn-on-replay"
+      ]
+    },
+    {
+      "id": "skill-point-torval-far-away-from-it-all",
+      "group": "Skill points",
+      "name": "Planet Torval: Far Away From It All",
+      "steps": [
+        "13-torval-turn-on"
+      ]
+    },
+    {
+      "id": "skill-point-torval-quick-fix",
+      "group": "Skill points",
+      "name": "Planet Torval: Quick Fix",
+      "steps": [
+        "13-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-skilled-warrior",
+      "group": "Skill points",
+      "name": "Stygia: Skilled Warrior",
+      "steps": [
+        "15-stygia-speed-chains"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-clean-sweep",
+      "group": "Skill points",
+      "name": "Stygia: Clean Sweep",
+      "steps": [
+        "15-stygia-speed-chains"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-shocking-conclusions",
+      "group": "Skill points",
+      "name": "Stygia: Shocking Conclusions",
+      "steps": [
+        "15-stygia-speed-chains"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-all-mixed-up",
+      "group": "Skill points",
+      "name": "Stygia: All Mixed up",
+      "steps": [
+        "15-stygia-shield-survival"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-electrical-storm",
+      "group": "Skill points",
+      "name": "Stygia: Electrical Storm",
+      "steps": [
+        "15-stygia-energy-collector"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-well-protected",
+      "group": "Skill points",
+      "name": "Stygia: Well Protected",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-low-blow",
+      "group": "Skill points",
+      "name": "Stygia: Low Blow",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-dont-come-back",
+      "group": "Skill points",
+      "name": "Stygia: Don't Come Back",
+      "steps": [
+        "15-stygia-shields-up"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-drop-dead",
+      "group": "Skill points",
+      "name": "Stygia: Drop Dead",
+      "steps": [
+        "15-stygia-junking"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-strange-changes",
+      "group": "Skill points",
+      "name": "Stygia: Strange Changes",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-payback",
+      "group": "Skill points",
+      "name": "Stygia: Payback",
+      "steps": [
+        "15-stygia-speed-chains"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-super-hero",
+      "group": "Skill points",
+      "name": "Stygia: Super Hero",
+      "steps": [
+        "15-stygia-shields-up"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-ravaged",
+      "group": "Skill points",
+      "name": "Stygia: Ravaged",
+      "steps": [
+        "15-stygia-energy-collector"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-bash-em",
+      "group": "Skill points",
+      "name": "Stygia: Bash 'Em",
+      "steps": [
+        "15-stygia-speed-chains"
+      ]
+    },
+    {
+      "id": "skill-point-stygia-hot-seat",
+      "group": "Skill points",
+      "name": "Stygia: Hot Seat",
+      "steps": [
+        "15-stygia-tools"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-kill-em-all",
+      "group": "Skill points",
+      "name": "Maraxus: Kill 'Em All",
+      "steps": [
+        "16-maraxus-leave-no-man"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-frenzy",
+      "group": "Skill points",
+      "name": "Maraxus: Frenzy",
+      "steps": [
+        "16-maraxus-delta-block"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-watch-your-step",
+      "group": "Skill points",
+      "name": "Maraxus: Watch Your Step",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-true-shot",
+      "group": "Skill points",
+      "name": "Maraxus: True Shot",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-aa-assault",
+      "group": "Skill points",
+      "name": "Maraxus: AA Assault",
+      "steps": [
+        "16-maraxus-jail-break"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-speed-bumps",
+      "group": "Skill points",
+      "name": "Maraxus: Speed Bumps",
+      "steps": [
+        "16-maraxus-total-control"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-rapid-fire",
+      "group": "Skill points",
+      "name": "Maraxus: Rapid-Fire",
+      "steps": [
+        "16-maraxus-leave-no-man"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-modified",
+      "group": "Skill points",
+      "name": "Maraxus: Modified",
+      "steps": [
+        "16-maraxus-leave-no-man"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-chill-out",
+      "group": "Skill points",
+      "name": "Maraxus: Chill Out",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-heatwave",
+      "group": "Skill points",
+      "name": "Maraxus: Heatwave",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-heavy-metal",
+      "group": "Skill points",
+      "name": "Maraxus: Heavy Metal",
+      "steps": [
+        "16-maraxus-total-control"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-dead-last",
+      "group": "Skill points",
+      "name": "Maraxus: Dead Last",
+      "steps": [
+        "16-maraxus-jail-break"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-pocket-rocket",
+      "group": "Skill points",
+      "name": "Maraxus: Pocket Rocket",
+      "steps": [
+        "16-maraxus-chains"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-fatal-frenzy",
+      "group": "Skill points",
+      "name": "Maraxus: Fatal Frenzy",
+      "steps": [
+        "16-maraxus-jail-break"
+      ]
+    },
+    {
+      "id": "skill-point-maraxus-time-will-tell",
+      "group": "Skill points",
+      "name": "Maraxus: Time Will Tell",
+      "steps": [
+        "17-liberator-tournament-speed-trap"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-mine-forever",
+      "group": "Skill points",
+      "name": "Ghost Station: Mine Forever",
+      "steps": [
+        "18-ghost-station-grinding-chase"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-meltdown",
+      "group": "Skill points",
+      "name": "Ghost Station: Meltdown",
+      "steps": [
+        "18-ghost-station-grinding-chase"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-friendly-fire",
+      "group": "Skill points",
+      "name": "Ghost Station: Friendly Fire",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-no-landing",
+      "group": "Skill points",
+      "name": "Ghost Station: No Landing",
+      "steps": [
+        "18-ghost-station-gauntlet"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-death-is-near",
+      "group": "Skill points",
+      "name": "Ghost Station: Death Is Near",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-double-trouble",
+      "group": "Skill points",
+      "name": "Ghost Station: Double Trouble",
+      "steps": [
+        "18-ghost-station-prison-break"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-warming-up",
+      "group": "Skill points",
+      "name": "Ghost Station: Warming Up",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-sharpshooter",
+      "group": "Skill points",
+      "name": "Ghost Station: Sharpshooter",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-the-great-escape",
+      "group": "Skill points",
+      "name": "Ghost Station: The Great Escape",
+      "steps": [
+        "18-ghost-station-prison-break"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-too-hot-to-handle",
+      "group": "Skill points",
+      "name": "Ghost Station: Too Hot to Handle",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-fodder-follies",
+      "group": "Skill points",
+      "name": "Ghost Station: Fodder Follies",
+      "steps": [
+        "18-ghost-station-gauntlet"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-no-medic-here",
+      "group": "Skill points",
+      "name": "Ghost Station: No Medic Here",
+      "steps": [
+        "18-ghost-station-escape"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-skill-kill",
+      "group": "Skill points",
+      "name": "Ghost Station: Skill Kill",
+      "steps": [
+        "18-ghost-station-prison-break"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-show-me-the-money",
+      "group": "Skill points",
+      "name": "Ghost Station: Show me the Money",
+      "steps": [
+        "18-ghost-station-gauntlet"
+      ]
+    },
+    {
+      "id": "skill-point-ghost-station-put-em-on-ice",
+      "group": "Skill points",
+      "name": "Ghost Station: Put Em On Ice",
+      "steps": [
+        "18-ghost-station-chains"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-the-tower-of-power",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: The Tower of Power",
+      "steps": [
+        "25-cm-avenger-mains"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-grist-for-the-mill",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Grist for the Mill",
+      "steps": [
+        "21-cm-start-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-the-big-sleep",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: The Big Sleep",
+      "steps": [
+        "21-cm-start-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-perfect-chrome-finish",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Perfect Chrome Finish",
+      "steps": [
+        "25-cm-avenger-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-manic-speed-demon",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Manic Speed Demon",
+      "steps": [
+        "25-cm-avenger-mains"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-close-and-personal",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Close and Personal",
+      "steps": [
+        "25-cm-avenger-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-climb-the-tower-of-power",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Climb the Tower of Power",
+      "steps": [
+        "25-cm-avenger-mains"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-zombie-attack",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Zombie Attack",
+      "steps": [
+        "28-cm-crusader-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-static-deathtrap",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Static Deathtrap",
+      "steps": [
+        "28-cm-crusader-mains"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-marathon",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Marathon",
+      "steps": [
+        "28-cm-crusader-mains"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-heavy-metal",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Heavy Metal",
+      "steps": [
+        "28-cm-crusader-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-endzone",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Endzone",
+      "steps": [
+        "28-cm-crusader-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-murphys-law",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Murphy's Law",
+      "steps": [
+        "33-cm-vindicator-murphy-air"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-higher-ground",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Higher Ground",
+      "steps": [
+        "33-cm-vindicator-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-reactor-battle",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Reactor Battle",
+      "steps": [
+        "28-cm-crusader-reactor"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-the-corkscrew",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: The Corkscrew",
+      "steps": [
+        "33-cm-vindicator-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-air-drop",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Air Drop",
+      "steps": [
+        "33-cm-vindicator-murphy-air"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-dynamite-baseball",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Dynamite Baseball",
+      "steps": [
+        "37-cm-liberator-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-swarmer-surprise",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Swarmer Surprise",
+      "steps": [
+        "37-cm-liberator-swarmer-surprise"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-accelerator",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Accelerator",
+      "steps": [
+        "37-cm-liberator-accelerator"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-less-is-more",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Less is More",
+      "steps": [
+        "37-cm-liberator-sides"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-advanced-qualifier",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Advanced Qualifier",
+      "steps": [
+        "21-cm-start-advanced-qualifier"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-eviscerator-battle",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Eviscerator Battle",
+      "steps": [
+        "33-cm-vindicator-eviscerator"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-station-ace-hardlight-battle",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station: Ace Hardlight Battle",
+      "steps": [
+        "37-cm-liberator-ace-hardlight"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-valley-of-heroes",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: Valley of Heroes",
+      "steps": [
+        "22-cm-catacrom-valley"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-on-the-prowl",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: On the Prowl",
+      "steps": [
+        "22-cm-catacrom-on-the-prowl"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-all-aboard-the-landstalker",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: All Aboard the Landstalker",
+      "steps": [
+        "22-cm-catacrom-mains"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-rise-up",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: Rise Up",
+      "steps": [
+        "22-cm-catacrom-mains"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-hoverbike-madness",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: Hoverbike Madness",
+      "steps": [
+        "22-cm-catacrom-sides"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-destruction-derby",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: Destruction Derby",
+      "steps": [
+        "22-cm-catacrom-sides"
+      ]
+    },
+    {
+      "id": "challenge-catacrom-four-monuments-of-death",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Catacrom Four: Monuments of Death",
+      "steps": [
+        "22-cm-catacrom-sides"
+      ]
+    },
+    {
+      "id": "challenge-sarathos-alien-soil",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Sarathos: Alien Soil",
+      "steps": [
+        "23-cm-sarathos-alien-soil"
+      ]
+    },
+    {
+      "id": "challenge-sarathos-sarathos-sprint",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Sarathos: Sarathos Sprint",
+      "steps": [
+        "23-cm-sarathos-mains"
+      ]
+    },
+    {
+      "id": "challenge-sarathos-where-the-leviathans-roam",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Sarathos: Where the Leviathans Roam",
+      "steps": [
+        "23-cm-sarathos-mains"
+      ]
+    },
+    {
+      "id": "challenge-sarathos-king-of-the-leviathans",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Sarathos: King of the Leviathans",
+      "steps": [
+        "23-cm-sarathos-mains"
+      ]
+    },
+    {
+      "id": "challenge-sarathos-check-me-out",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Sarathos: Check Me Out",
+      "steps": [
+        "23-cm-sarathos-sides"
+      ]
+    },
+    {
+      "id": "challenge-sarathos-swamp-fever",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Sarathos: Swamp Fever",
+      "steps": [
+        "23-cm-sarathos-sides"
+      ]
+    },
+    {
+      "id": "challenge-kronos-infiltrate-the-cathedral",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Infiltrate the Cathedral",
+      "steps": [
+        "24-cm-kronos-infiltrate"
+      ]
+    },
+    {
+      "id": "challenge-kronos-introducing-shellshock",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Introducing Shellshock",
+      "steps": [
+        "24-cm-kronos-introducing-shellshock"
+      ]
+    },
+    {
+      "id": "challenge-kronos-enemies-are-such-a-grind",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Enemies are Such a Grind",
+      "steps": [
+        "24-cm-kronos-middle"
+      ]
+    },
+    {
+      "id": "challenge-kronos-infiltrate-the-cathedral-part-2",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Infiltrate the Cathedral, Part 2",
+      "steps": [
+        "24-cm-kronos-middle"
+      ]
+    },
+    {
+      "id": "challenge-kronos-shellshock-returns",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Shellshock Returns!",
+      "steps": [
+        "24-cm-kronos-shellshock-returns"
+      ]
+    },
+    {
+      "id": "challenge-kronos-fight-to-the-cathedral",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Fight to the Cathedral",
+      "steps": [
+        "24-cm-kronos-fight-to-the-cathedral"
+      ]
+    },
+    {
+      "id": "challenge-kronos-showdown-with-shellshock",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Showdown with Shellshock",
+      "steps": [
+        "24-cm-kronos-showdown"
+      ]
+    },
+    {
+      "id": "challenge-kronos-night-flight",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Night Flight",
+      "steps": [
+        "24-cm-kronos-sides"
+      ]
+    },
+    {
+      "id": "challenge-kronos-inverted-action",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Inverted Action",
+      "steps": [
+        "24-cm-kronos-sides"
+      ]
+    },
+    {
+      "id": "challenge-kronos-dark-city-arenas",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Kronos: Dark City Arenas",
+      "steps": [
+        "24-cm-kronos-sides"
+      ]
+    },
+    {
+      "id": "challenge-shaar-return-to-the-deathbowl",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: Return to the Deathbowl",
+      "steps": [
+        "26-cm-shaar-deathbowl"
+      ]
+    },
+    {
+      "id": "challenge-shaar-landstalker-stalkin",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: Landstalker Stalkin'",
+      "steps": [
+        "26-cm-shaar-mains"
+      ]
+    },
+    {
+      "id": "challenge-shaar-as-the-wrench-turns",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: As the Wrench Turns",
+      "steps": [
+        "26-cm-shaar-mains"
+      ]
+    },
+    {
+      "id": "challenge-shaar-assault-on-the-frozen-tundra",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: Assault on the Frozen Tundra",
+      "steps": [
+        "26-cm-shaar-sides"
+      ]
+    },
+    {
+      "id": "challenge-shaar-shoot-to-kill",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: Shoot to Kill",
+      "steps": [
+        "26-cm-shaar-sides"
+      ]
+    },
+    {
+      "id": "challenge-shaar-whack-a-swarmer",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: Whack-A-Swarmer",
+      "steps": [
+        "26-cm-shaar-sides"
+      ]
+    },
+    {
+      "id": "challenge-shaar-robots-in-a-barrel",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Shaar: Robots in a Barrel",
+      "steps": [
+        "26-cm-shaar-sides"
+      ]
+    },
+    {
+      "id": "challenge-valix-belt-lost-and-found",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "The Valix Belt: Lost and Found",
+      "steps": [
+        "30-cm-valix-lost-and-found"
+      ]
+    },
+    {
+      "id": "challenge-valix-belt-space-ace",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "The Valix Belt: Space Ace",
+      "steps": [
+        "30-cm-valix-mains"
+      ]
+    },
+    {
+      "id": "challenge-valix-belt-power-up",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "The Valix Belt: Power Up!",
+      "steps": [
+        "30-cm-valix-mains"
+      ]
+    },
+    {
+      "id": "challenge-valix-belt-let-the-light-shine-through",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "The Valix Belt: Let the Light Shine Through",
+      "steps": [
+        "30-cm-valix-mains"
+      ]
+    },
+    {
+      "id": "challenge-valix-belt-time-extension",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "The Valix Belt: Time Extension!",
+      "steps": [
+        "30-cm-valix-sides"
+      ]
+    },
+    {
+      "id": "challenge-valix-belt-your-land-is-my-land",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "The Valix Belt: Your Land is my Land",
+      "steps": [
+        "30-cm-valix-sides"
+      ]
+    },
+    {
+      "id": "challenge-orxon-labyrinth-of-death",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Orxon: Labyrinth of Death",
+      "steps": [
+        "27-cm-orxon-labyrinth"
+      ]
+    },
+    {
+      "id": "challenge-orxon-node-overload",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Orxon: Node Overload",
+      "steps": [
+        "27-cm-orxon-mains"
+      ]
+    },
+    {
+      "id": "challenge-orxon-refinery-ambush",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Orxon: Refinery Ambush",
+      "steps": [
+        "27-cm-orxon-mains"
+      ]
+    },
+    {
+      "id": "challenge-orxon-chains-of-villainy",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Orxon: Chains of Villainy",
+      "steps": [
+        "27-cm-orxon-mains"
+      ]
+    },
+    {
+      "id": "challenge-orxon-swarming-the-gauntlet",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Orxon: Swarming the Gauntlet",
+      "steps": [
+        "27-cm-orxon-sides"
+      ]
+    },
+    {
+      "id": "challenge-orxon-scoring-with-the-blarg",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Orxon: Scoring with the Blarg",
+      "steps": [
+        "27-cm-orxon-sides"
+      ]
+    },
+    {
+      "id": "challenge-torval-hoverbike-or-bust",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Planet Torval: Hoverbike or Bust",
+      "steps": [
+        "31-cm-torval-hoverbike-or-bust"
+      ]
+    },
+    {
+      "id": "challenge-torval-seek-and-destroy",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Planet Torval: Seek and Destroy",
+      "steps": [
+        "31-cm-torval-seek-and-destroy"
+      ]
+    },
+    {
+      "id": "challenge-torval-the-turn-on",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Planet Torval: The Turn On",
+      "steps": [
+        "31-cm-torval-rest"
+      ]
+    },
+    {
+      "id": "challenge-torval-blast-of-fresh-air",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Planet Torval: Blast of Fresh Air",
+      "steps": [
+        "31-cm-torval-rest"
+      ]
+    },
+    {
+      "id": "challenge-torval-turret-trouble",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Planet Torval: Turret Trouble",
+      "steps": [
+        "31-cm-torval-rest"
+      ]
+    },
+    {
+      "id": "challenge-stygia-junking-the-jammers",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Stygia: Junking the Jammers",
+      "steps": [
+        "34-cm-stygia-jammers"
+      ]
+    },
+    {
+      "id": "challenge-stygia-energy-collector",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Stygia: Energy Collector",
+      "steps": [
+        "34-cm-stygia-energy-collector"
+      ]
+    },
+    {
+      "id": "challenge-stygia-shields-up",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Stygia: Shields Up!",
+      "steps": [
+        "34-cm-stygia-shields"
+      ]
+    },
+    {
+      "id": "challenge-stygia-shield-survival",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Stygia: Shield Survival",
+      "steps": [
+        "34-cm-stygia-shields"
+      ]
+    },
+    {
+      "id": "challenge-maraxus-jail-break",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Maraxus: Jail Break",
+      "steps": [
+        "35-cm-maraxus-jail-control"
+      ]
+    },
+    {
+      "id": "challenge-maraxus-total-control",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Maraxus: Total Control",
+      "steps": [
+        "35-cm-maraxus-jail-control"
+      ]
+    },
+    {
+      "id": "challenge-maraxus-leave-no-man-behind",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Maraxus: Leave No Man Behind",
+      "steps": [
+        "35-cm-maraxus-leave-delta"
+      ]
+    },
+    {
+      "id": "challenge-maraxus-showdown-in-delta-block",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Maraxus: Showdown in Delta Block",
+      "steps": [
+        "35-cm-maraxus-leave-delta"
+      ]
+    },
+    {
+      "id": "challenge-maraxus-speed-trap",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Maraxus: Speed Trap",
+      "steps": [
+        "35-cm-maraxus-sides"
+      ]
+    },
+    {
+      "id": "challenge-maraxus-spider-on-a-wire",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Maraxus: Spider on a Wire",
+      "steps": [
+        "35-cm-maraxus-sides"
+      ]
+    },
+    {
+      "id": "challenge-ghost-station-the-grinding-chase",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Ghost Station: The Grinding Chase",
+      "steps": [
+        "38-cm-ghost-station-chase-gauntlet"
+      ]
+    },
+    {
+      "id": "challenge-ghost-station-running-the-gauntlet",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Ghost Station: Running the Gauntlet",
+      "steps": [
+        "38-cm-ghost-station-chase-gauntlet"
+      ]
+    },
+    {
+      "id": "challenge-ghost-station-prison-break",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Ghost Station: Prison Break",
+      "steps": [
+        "38-cm-ghost-station-prison-escape"
+      ]
+    },
+    {
+      "id": "challenge-ghost-station-escape",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "Ghost Station: Escape",
+      "steps": [
+        "38-cm-ghost-station-prison-escape"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-interior-destroy-the-east-generator",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station Interior: Destroy the East Generator",
+      "steps": [
+        "39-cm-vox-generators"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-interior-destroy-the-west-generator",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station Interior: Destroy the West Generator",
+      "steps": [
+        "39-cm-vox-generators"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-interior-destroy-the-central-core",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station Interior: Destroy the Central Core",
+      "steps": [
+        "39-cm-vox-generators"
+      ]
+    },
+    {
+      "id": "challenge-dreadzone-interior-defeat-gleeman-vox",
+      "group": "Dreadzone challenges won on Exterminator",
+      "name": "DreadZone Station Interior: Defeat Gleeman Vox",
+      "steps": [
+        "39-cm-vox-boss"
+      ]
+    },
+    {
+      "id": "exterminator-card-shellshock",
+      "group": "Exterminator cards",
+      "name": "Shellshock",
+      "steps": [
+        "30-cm-valix-shellshock-card"
+      ]
+    },
+    {
+      "id": "exterminator-card-reactor",
+      "group": "Exterminator cards",
+      "name": "Reactor",
+      "steps": [
+        "38-cm-ghost-station-reactor-card"
+      ]
+    },
+    {
+      "id": "exterminator-card-eviscerator",
+      "group": "Exterminator cards",
+      "name": "Eviscerator",
+      "steps": [
+        "22-cm-catacrom-cards"
+      ]
+    },
+    {
+      "id": "exterminator-card-ace-hardlight",
+      "group": "Exterminator cards",
+      "name": "Ace Hardlight",
+      "steps": [
+        "22-cm-catacrom-cards"
+      ]
+    },
+    {
+      "id": "exterminator-card-vox",
+      "group": "Exterminator cards",
+      "name": "Vox",
+      "steps": [
+        "32-cm-farm-2-vox-card"
+      ]
+    },
+    {
+      "id": "exterminator-card-slugga",
+      "group": "Exterminator cards",
+      "name": "Slugga",
+      "steps": [
+        "39-cm-vox-slugga"
+      ]
+    },
+    {
+      "id": "weapon-b6-obliterator",
+      "group": "Weapons bought",
+      "name": "B6-Obliterator",
+      "steps": [
+        "01-boot-camp-marauder-buy-b6-acid"
+      ]
+    },
+    {
+      "id": "weapon-holoshield-launcher",
+      "group": "Weapons bought",
+      "name": "Holoshield Launcher",
+      "steps": [
+        "02-catacrom-four-buy"
+      ]
+    },
+    {
+      "id": "weapon-hunter-mine-launcher",
+      "group": "Weapons bought",
+      "name": "Hunter Mine Launcher",
+      "steps": [
+        "03-sarathos-buy"
+      ]
+    },
+    {
+      "id": "weapon-fusion-rifle",
+      "group": "Weapons bought",
+      "name": "Fusion Rifle",
+      "steps": [
+        "04-kronos-cathedral-buy"
+      ]
+    },
+    {
+      "id": "weapon-the-arbiter",
+      "group": "Weapons bought",
+      "name": "The Arbiter",
+      "steps": [
+        "06-avenger-tournament-buy"
+      ]
+    },
+    {
+      "id": "weapon-scorpion-flail",
+      "group": "Weapons bought",
+      "name": "Scorpion Flail",
+      "steps": [
+        "07-shaar-deathbowl-buy"
+      ]
+    },
+    {
+      "id": "weapon-mini-turret-launcher",
+      "group": "Weapons bought",
+      "name": "Mini-Turret Launcher",
+      "steps": [
+        "10-crusader-tournament-shop"
+      ]
+    },
+    {
+      "id": "weapon-the-harbinger",
+      "group": "Weapons bought",
+      "name": "The Harbinger",
+      "steps": [
+        "29-cm-farm-1-harbinger"
+      ]
+    },
+    {
+      "id": "omega-mod-acid",
+      "group": "Omega mods",
+      "name": "Acid",
+      "steps": [
+        "01-boot-camp-marauder-buy-b6-acid"
+      ]
+    },
+    {
+      "id": "omega-mod-napalm",
+      "group": "Omega mods",
+      "name": "Napalm",
+      "steps": [
+        "02-catacrom-four-buy"
+      ]
+    },
+    {
+      "id": "omega-mod-shock",
+      "group": "Omega mods",
+      "name": "Shock",
+      "steps": [
+        "03-sarathos-buy"
+      ]
+    },
+    {
+      "id": "omega-mod-freeze",
+      "group": "Omega mods",
+      "name": "Freeze",
+      "steps": [
+        "04-kronos-cathedral-buy"
+      ]
+    },
+    {
+      "id": "omega-mod-mini-bomb",
+      "group": "Omega mods",
+      "name": "Mini-Bomb",
+      "steps": [
+        "07-shaar-deathbowl-buy"
+      ]
+    },
+    {
+      "id": "omega-mod-morph",
+      "group": "Omega mods",
+      "name": "Morph",
+      "steps": [
+        "09-orxon-buy-morph"
+      ]
+    },
+    {
+      "id": "omega-mod-brainwash",
+      "group": "Omega mods",
+      "name": "Brainwash",
+      "steps": [
+        "11-valix-belt-buy-brainwash"
+      ]
+    },
+    {
+      "id": "omega-mod-time-bomb",
+      "group": "Omega mods",
+      "name": "Time Bomb",
+      "steps": [
+        "14-vindicator-tournament-shop"
+      ]
+    },
+    {
+      "id": "mega-vulcan-cannon",
+      "group": "Mega weapons",
+      "name": "Mega Vulcan Cannon",
+      "steps": [
+        "32-cm-farm-2-megas"
+      ]
+    },
+    {
+      "id": "mega-dual-raptors",
+      "group": "Mega weapons",
+      "name": "Mega Dual Raptors",
+      "steps": [
+        "32-cm-farm-2-megas"
+      ]
+    },
+    {
+      "id": "mega-silencer",
+      "group": "Mega weapons",
+      "name": "Mega Silencer",
+      "steps": [
+        "36-cm-farm-3-megas"
+      ]
+    },
+    {
+      "id": "mega-anti-matter-rifle",
+      "group": "Mega weapons",
+      "name": "Mega Anti-Matter Rifle",
+      "steps": [
+        "32-cm-farm-2-megas"
+      ]
+    },
+    {
+      "id": "mega-stalker-mine-launcher",
+      "group": "Mega weapons",
+      "name": "Mega Stalker Mine Launcher",
+      "steps": [
+        "32-cm-farm-2-megas"
+      ]
+    },
+    {
+      "id": "mega-b11-vaporizer",
+      "group": "Mega weapons",
+      "name": "Mega B11-Vaporizer",
+      "steps": [
+        "29-cm-farm-1-megas"
+      ]
+    },
+    {
+      "id": "mega-omni-shield-launcher",
+      "group": "Mega weapons",
+      "name": "Mega Omni-shield Launcher",
+      "steps": [
+        "29-cm-farm-1-megas"
+      ]
+    },
+    {
+      "id": "mega-quasar-turret-launcher",
+      "group": "Mega weapons",
+      "name": "Mega Quasar Turret Launcher",
+      "steps": [
+        "36-cm-farm-3-megas"
+      ]
+    },
+    {
+      "id": "mega-supernova",
+      "group": "Mega weapons",
+      "name": "Mega SuperNova",
+      "steps": [
+        "36-cm-farm-3-megas"
+      ]
+    },
+    {
+      "id": "mega-leviathan-flail",
+      "group": "Mega weapons",
+      "name": "Mega Leviathan Flail",
+      "steps": [
+        "29-cm-farm-1-megas"
+      ]
+    },
+    {
+      "id": "wrench-multicore",
+      "group": "Wrench upgrades",
+      "name": "Multicore",
+      "steps": [
+        "06-avenger-tournament-buy"
+      ]
+    },
+    {
+      "id": "wrench-striker",
+      "group": "Wrench upgrades",
+      "name": "Striker",
+      "steps": [
+        "10-crusader-tournament-shop"
+      ]
+    },
+    {
+      "id": "wrench-fission-lance",
+      "group": "Wrench upgrades",
+      "name": "Fission Lance",
+      "steps": [
+        "14-vindicator-tournament-shop"
+      ]
+    },
+    {
+      "id": "wrench-obsidian-blade",
+      "group": "Wrench upgrades",
+      "name": "Obsidian Blade",
+      "steps": [
+        "17-liberator-tournament-buy"
+      ]
+    },
+    {
+      "id": "wrench-obsidian-blade-v2",
+      "group": "Wrench upgrades",
+      "name": "Obsidian Blade V2",
+      "steps": [
+        "25-cm-avenger-buy"
+      ]
+    },
+    {
+      "id": "wrench-obsidian-blade-v3",
+      "group": "Wrench upgrades",
+      "name": "Obsidian Blade V3",
+      "steps": [
+        "33-cm-vindicator-shop"
+      ]
+    },
+    {
+      "id": "wrench-obsidian-blade-x",
+      "group": "Wrench upgrades",
+      "name": "Obsidian Blade X",
+      "steps": [
+        "37-cm-liberator-shop"
+      ]
+    },
+    {
+      "id": "bot-upgrade-go-comet-a",
+      "group": "Bot upgrades",
+      "name": "Go-Comet A",
+      "steps": [
+        "06-avenger-tournament-buy"
+      ]
+    },
+    {
+      "id": "bot-upgrade-go-comet-x",
+      "group": "Bot upgrades",
+      "name": "Go-Comet X",
+      "steps": [
+        "10-crusader-tournament-shop"
+      ]
+    },
+    {
+      "id": "bot-upgrade-go-comet-xr",
+      "group": "Bot upgrades",
+      "name": "Go-Comet XR",
+      "steps": [
+        "14-vindicator-tournament-shop"
+      ]
+    },
+    {
+      "id": "bot-upgrade-hyper-tron",
+      "group": "Bot upgrades",
+      "name": "Hyper-Tron",
+      "steps": [
+        "17-liberator-tournament-buy"
+      ]
+    },
+    {
+      "id": "bot-upgrade-dreadinator",
+      "group": "Bot upgrades",
+      "name": "Dreadinator",
+      "steps": [
+        "25-cm-avenger-buy"
+      ]
+    },
+    {
+      "id": "bot-upgrade-dz-ultra",
+      "group": "Bot upgrades",
+      "name": "DZ Ultra",
+      "steps": [
+        "33-cm-vindicator-shop"
+      ]
+    },
+    {
+      "id": "bot-upgrade-ultranator",
+      "group": "Bot upgrades",
+      "name": "Ultranator",
+      "steps": [
+        "37-cm-liberator-shop"
+      ]
+    },
+    {
+      "id": "bot-weapon-shield-link",
+      "group": "Bot weapons",
+      "name": "Shield Link",
+      "steps": [
+        "01-boot-camp-marauder-al-shop"
+      ]
+    },
+    {
+      "id": "bot-weapon-bogo",
+      "group": "Bot weapons",
+      "name": "Bogo",
+      "steps": [
+        "06-avenger-tournament-buy"
+      ]
+    },
+    {
+      "id": "bot-weapon-range-warrior",
+      "group": "Bot weapons",
+      "name": "Range Warrior",
+      "steps": [
+        "10-crusader-tournament-shop"
+      ]
+    },
+    {
+      "id": "bot-weapon-beta-ravager",
+      "group": "Bot weapons",
+      "name": "Beta Ravager",
+      "steps": [
+        "14-vindicator-tournament-shop"
+      ]
+    }
+  ]
 }

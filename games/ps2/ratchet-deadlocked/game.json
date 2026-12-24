@@ -4,9 +4,9 @@
   "title": "Ratchet: Deadlocked",
   "series": "ratchet-and-clank",
   "platform": "ps2",
-  "edition": "PS2 original (Ratchet: Gladiator in PAL regions)",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "NTSC-U v1.00 (SCUS-97465)",
+  "status": "complete",
+  "writtenThrough": "42-cm-final",
   "goal": "full-100",
   "device": {
     "runsVia": "PCSX2",
@@ -14,28 +14,223 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Hero, then Exterminator in Challenge Mode",
+    "notes": "Story on Hero (the highest open at the start); Challenge Mode on Exterminator for the rest of the 100%."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "deadlocked-hd-textures",
-      "name": "Deadlocked 4K texture pack",
-      "summary": "Replaces textures in PCSX2. Check the disc region before installing.",
-      "url": "https://www.reddit.com/r/RatchetAndClank/comments/1e6kvtr/",
-      "changes": [
-        "visual"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-boot-camp-marauder",
+    "02-catacrom-four",
+    "03-sarathos",
+    "04-kronos-cathedral",
+    "05-kronos-showdown",
+    "06-avenger-tournament",
+    "07-shaar-deathbowl",
+    "08-shaar-sides",
+    "09-orxon",
+    "10-crusader-tournament",
+    "11-valix-belt",
+    "12-valix-sides-return",
+    "13-torval",
+    "14-vindicator-tournament",
+    "15-stygia",
+    "16-maraxus",
+    "17-liberator-tournament",
+    "18-ghost-station",
+    "19-story-wrap-up",
+    "20-vox",
+    "21-cm-start",
+    "22-cm-catacrom",
+    "23-cm-sarathos",
+    "24-cm-kronos",
+    "25-cm-avenger",
+    "26-cm-shaar",
+    "27-cm-orxon",
+    "28-cm-crusader",
+    "29-cm-farm-1",
+    "30-cm-valix",
+    "31-cm-torval",
+    "32-cm-farm-2",
+    "33-cm-vindicator",
+    "34-cm-stygia",
+    "35-cm-maraxus",
+    "36-cm-farm-3",
+    "37-cm-liberator",
+    "38-cm-ghost-station",
+    "39-cm-vox",
+    "40-cm-farm-4",
+    "41-cm-alpha-and-speed",
+    "42-cm-final"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-difficulty",
+    "04-challenges-and-dread-points",
+    "05-weapons-and-mods",
+    "06-bots-and-wrench",
+    "07-vehicles-and-gadgets",
+    "08-skill-points",
+    "09-challenge-mode-and-money",
+    "10-cards-skins-and-stats"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "price",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where",
+        "v10",
+        "mega"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "bought",
+          "label": "Bought in",
+          "kind": "text"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Ammo, bolts per round",
+          "kind": "number"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Most ammo held",
+          "kind": "text"
+        },
+        {
+          "key": "xpToV10",
+          "label": "XP from V1 to V10",
+          "kind": "number"
+        },
+        {
+          "key": "v10",
+          "label": "Name at V10",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Base damage",
+          "kind": "text"
+        },
+        {
+          "key": "mega",
+          "label": "Mega version (Challenge Mode)",
+          "kind": "text"
+        },
+        {
+          "key": "megaPrice",
+          "label": "Mega price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "megaBought",
+          "label": "Mega bought in",
+          "kind": "text"
+        },
+        {
+          "key": "challengeMode",
+          "label": "Challenge Mode",
+          "kind": "text"
+        },
+        {
+          "key": "wrenchTiers",
+          "label": "Wrench tiers",
+          "kind": "list"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "challenges",
+      "title": "Dreadzone challenges",
+      "file": "data/challenges.json",
+      "summaryFields": [
+        "planet",
+        "type"
+      ],
+      "searchFields": [
+        "name",
+        "planet",
+        "type"
+      ],
+      "fields": [
+        {
+          "key": "planet",
+          "label": "Planet",
+          "kind": "enum"
+        },
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "counted",
+          "label": "Counts toward the 89 (Slugga card)",
+          "kind": "enum"
+        },
+        {
+          "key": "prize",
+          "label": "Story prize, first win (bolts; halves on each repeat, none from the 4th)",
+          "kind": "number"
+        },
+        {
+          "key": "cmPrize",
+          "label": "Challenge Mode prize, every win (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "dread",
+          "label": "Dread Points, first win (halves on each repeat)",
+          "kind": "number"
+        },
+        {
+          "key": "medal",
+          "label": "Medal",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank-up",
+          "kind": "text"
+        },
+        {
+          "key": "exterminator",
+          "label": "Won on Exterminator in",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
