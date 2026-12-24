@@ -20,7 +20,7 @@ Stage 2, 2026-12-24. Source IDs are permanent. Ranges: S001–S049 normal quest 
 | Batch | IDs | Research files |
 |---|---|---|
 | Normal quest and overworld | S001–S004 | stages.md |
-| Master Quest | S050–S057 | stages-mq.md |
+| Master Quest | S050–S058 | stages-mq.md |
 | Device and mod | S100–S121 | device-compat.md, mods.md |
 | Game data | D01–D05 | data.md |
 | Systems | S220–S228 | systems.md, difficulty.md, endgame.md, rates.md |
@@ -129,6 +129,7 @@ All accessed 2026-12-24. Claim IDs MQ-001 to MQ-252 are in `../stages-mq.md`. Ca
 - URL: https://zeldawiki.wiki/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_Master_Quest , /wiki/Sheikah_Stone , /wiki/Boss_Challenge
 - Edition: 3DS
 - Capture: not saved to file (read in built-in browser; curl 403). Relevant passages summarised in MQ-001, 003, 005-007
+- Owner paste requested 2026-12-24 (replaces relay R01): raw/S053-zeldawiki-master-quest-p01.md, raw/S053-zeldawiki-boss-challenge-p01.md
 - Reviewed: those sections
 
 ### S054 — Wikipedia, Ocarina of Time 3D
@@ -149,6 +150,12 @@ All accessed 2026-12-24. Claim IDs MQ-001 to MQ-252 are in `../stages-mq.md`. Ca
 ### S057 — Zelda Dungeon, Master Quest walkthrough (blocked)
 - URL: https://www.zeldadungeon.net/ocarina-of-time-walkthrough/master-quest-water-temple/ and https://www.zeldadungeon.net/wiki/Master_Quest
 - Capture: blocked (curl 403; built-in browser bot check). Not retried
+- Owner paste requested 2026-12-24 (optional, replaces relay R01): raw/S057-zeldadungeon-wiki-master-quest-p01.md
+
+### S058 — Zelda Wiki: Ocarina of Time 3D
+- URL: https://zeldawiki.wiki/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_3D
+- Edition: 3DS
+- Capture: awaiting owner paste, raw/S058-zeldawiki-oot3d-p01.md (R01 Q6 token counter, Q8 3DS changes)
 
 ## Other blocked or failed URLs
 - https://www.neoseeker.com/the-legend-of-zelda-ocarina-of-time-3d/ (403)

@@ -49,7 +49,7 @@ Stage 2, 2026-12-24. Waiting for owner approval before Stage 3. Each line is tic
   - Reset: OoT3D has no soft-reset combo (manual, S120), so use Azahar's Restart on an L5 long press. **A+B+X+Y at boot erases all saves:** `00-setup` warns about it.
   - Switching: pause in background on, plus the R4 step. No Deck reports on freeze and resume. Open Azahar issue 2664 is a Steam Deck launch crash.
   - The owner's on-device check list is in DC section "On-device checks".
-- [x] **Relay requests.** R01 (`relay/R01-oot3d-master-quest-rules.prompt.md`) asks about Master Quest healing, the unlock, Boss Challenge and the Gauntlet, end-of-game saves, the token counter and 3DS changes, from the blocked Zelda Wiki and Zelda Dungeon pages. If it isn't run, those stay as items to confirm while playing. None blocks the route order. **Gate decision 2.**
+- [x] **Relay requests.** R01 (`relay/R01-oot3d-master-quest-rules.prompt.md`) asks about Master Quest healing, the unlock, Boss Challenge and the Gauntlet, end-of-game saves, the token counter and 3DS changes, from the blocked Zelda Wiki and Zelda Dungeon pages. ChatGPT is rate-limited, so R01 is replaced by four owner pastes (`relay/requests.md`, tasks 2–5); Q5 (late-save reload point) stays a to-confirm item. Anything not pasted stays an item to confirm while playing. None blocks the route order. **Gate decision 2.**
 - [x] **Source registry** updated (`docs/research/source-registry.md`, Zelda section).
 
 ## Owner decisions
@@ -58,6 +58,6 @@ Stage 2, 2026-12-24. Waiting for owner approval before Stage 3. Each line is tic
    - **Recommended:** play the decrypted Rev 0 cartridge image you already have, with ReFramed installed as a mod folder. It should work, because the executables match. If ReFramed misbehaves on it, fall back to option b.
    - **Option b:** make a decrypted copy of your `.cia` with GodMode9 now (probably Rev 1, the version ReFramed officially targets). The agent would then rerun the data tools on it.
    - Either way, the runtime is Azahar 2127.1.1.
-2. **Relay R01.** Run it now (paste the prompt file into ChatGPT and save the reply next to it), or accept its questions as items to confirm while playing.
+2. **R01 pastes.** Paste the Zelda Wiki and Zelda Dungeon pages into the four files listed in `relay/requests.md` (tasks 2–5; task 4 is optional), or accept their questions as items to confirm while playing.
 3. **Bug refill loop.** Treat it as intended and fair game (recommended), or leave it out.
 4. **Optional paste.** Paste the GameFAQs Master Quest FAQ into `research/source-notes/raw/S056-gamefaqs-oot3d-mq-75450-p01.md` for a 3DS-native Master Quest cross-check, or skip it.

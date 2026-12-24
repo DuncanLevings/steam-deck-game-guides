@@ -7,7 +7,7 @@
 - Current task: none.
 - Relevant research files / claim IDs: gate.md lists them per gate line.
 - Open gaps and consequences: Master Quest heart drops (MC-01, DF-012: planned as unreliable); Boss Gauntlet unlock (C-11); end-of-game reload point on 3DS (MI-030/031, N64 lead); token counter (Q-01); Rev 0 vs Rev 1 RomFS differences (Q-08); Gerudo's Fortress heart-piece lead (Q-03); inferred room pairings in the Master Quest chest tables (Q-04). Cover art outstanding.
-- Sources or private captures unavailable: Zelda Dungeon, zeldawiki.wiki, Neoseeker, Fandom, tcrf.net and others (registry entry "Blocked for Ocarina of Time 3D"). Relay R01 covers the questions that matter; S056 GameFAQs is an optional paste.
-- Next bounded investigation: after the gate, fold in R01 if run; if a Rev 1 copy is supplied, rerun `source-notes/tools/` and diff against Rev 0.
+- Sources or private captures unavailable: Zelda Dungeon, zeldawiki.wiki, Neoseeker, Fandom, tcrf.net and others (registry entry "Blocked for Ocarina of Time 3D"). R01 is replaced by owner pastes (relay/requests.md tasks 2–5) because ChatGPT is rate-limited; S056 GameFAQs is an optional paste.
+- Next bounded investigation: after the gate, fold in the R01 pastes if made; if a Rev 1 copy is supplied, rerun `source-notes/tools/` and diff against Rev 0.
 - Search/time budget and stopping condition: Stage 2 budget spent; only the named gaps above.
 - Gate / owner checkpoint status: intake passed 2026-12-22; research gate presented 2026-12-24.
