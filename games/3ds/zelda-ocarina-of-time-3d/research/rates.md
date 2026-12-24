@@ -42,7 +42,12 @@ Each optional grind (RT-010..020, 023, 025, 027 and tunics by purchase) is skipp
 
 ## Open questions
 
-1. Is the bug-recatch loop (RT-006) allowed?
+1. ~~Is the bug-recatch loop (RT-006) allowed?~~ Yes, owner approved (RT-028); soil-patch bugs can't be recaught (RT-029).
 2. Fishing weights (C-06), Skull Kid condition (RT-004), nut scrub price (EG-020), bowling prize order (C-10).
 3. No measured times exist for any activity; all minute figures are budgets.
 4. 3DS verification of pot (RT-003) and Skull Kid (RT-004) farms.
+
+## Owner decisions and pastes (2026-12-24)
+
+- **RT-028** **Bug refill loop: owner approved as intended** (gate decision 3). Routed where it saves time.
+- **RT-029** 3DS change: bugs released at a Magic Bean soil patch to draw out its Gold Skulltula can't be caught again. [S058 Other changes] Step text: bring a spare bug per soil patch, or catch a fresh one nearby; don't plan to recatch the released one.

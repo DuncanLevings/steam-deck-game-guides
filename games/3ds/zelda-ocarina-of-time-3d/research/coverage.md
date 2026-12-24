@@ -391,7 +391,7 @@ Gate wording: C = child, A = adult; "night" = night only. "First visit" means ob
 | boss-challenge-morpha | Boss Challenge (Master Quest): Morpha | Link's bed, Relive a Battle | Forest Temple done and Sheik's scene; Morpha beaten on this file | ST-240; MQ-006; S003 boss-challenge |
 | boss-challenge-bongo-bongo | Boss Challenge (Master Quest): Bongo Bongo | Link's bed, Relive a Battle | Forest Temple done and Sheik's scene; Bongo Bongo beaten on this file | ST-240; MQ-006; S003 boss-challenge |
 | boss-challenge-twinrova | Boss Challenge (Master Quest): Twinrova | Link's bed, Relive a Battle | Forest Temple done and Sheik's scene; Twinrova beaten on this file | ST-240; MQ-006; S003 boss-challenge |
-| boss-challenge-gauntlet | Boss Challenge (Master Quest): Boss Gauntlet | Link's bed; all eight in a row on 3 hearts, no healing | Spirit Temple done; all eight beaten in Boss Challenge (C-11) | ST-240; MQ-007; S003 boss-challenge; S001 3DS_Version_Differences |
+| boss-challenge-gauntlet | Boss Challenge (Master Quest): Boss Gauntlet | Link's bed; all eight in a row on 3 hearts, no healing | Spirit and Shadow Temples done; all eight beaten in Boss Challenge (EG-036) | ST-240; MQ-007; S003 boss-challenge; S001 3DS_Version_Differences |
 
 ### Story milestones (3)
 
@@ -415,11 +415,11 @@ Gate wording: C = child, A = adult; "night" = night only. "First visit" means ob
 
 ## Open questions
 
-- **Q-01** Does the 3DS Quest Status screen show the Gold Skulltula token count (as on N64), and does any screen show a heart-piece or completion count? No captured source describes it; confirm while playing or from `romfs/menu`.
+- **Q-01** *(the R01 pastes don't describe it; still confirm while playing)* Does the 3DS Quest Status screen show the Gold Skulltula token count (as on N64), and does any screen show a heart-piece or completion count? No captured source describes it; confirm while playing or from `romfs/menu`.
 - **Q-02** Wall-Skulltula night flag: params bit 13 is read as "night only" from a perfect correlation with the written sources (CV-011). Confirm from the decomp's `EnSw` or while playing; it only matters for tokens where the sources disagree (C-01 to C-03).
 - **Q-03** Gerudo's Fortress child-day freestanding heart piece (CV-015): reachable or not?
 - **Q-04** Room pairings marked "inferred" (Deku basement, Dodongo scrub vs Song of Time room, Forest courtyards, Fire maze centre, Water hallway vs storeroom, Well basement vs coffin room, Shadow wind-hint room) need a check against the decoded positions when the MQ steps are written.
-- **Q-05** Boss Challenge: is a clear recorded per boss on the file (so the player can tick from the menu), and is the Gauntlet's unlock "all eight beaten in Boss Challenge" (S003) or "all eight beaten in the story" (S001)? (C-11)
+- **Q-05** *(settled 2026-12-24: the menu records each boss's wins and best time, EG-034; the Gauntlet opens once every boss is beaten in Boss Challenge after Shadow and Spirit, EG-036)* Boss Challenge: is a clear recorded per boss on the file (so the player can tick from the menu), and is the Gauntlet's unlock "all eight beaten in Boss Challenge" (S003) or "all eight beaten in the story" (S001)? (C-11)
 - **Q-06** Nut capacity tiers (CV-024): which giver is the 30 and which the 40 on 3DS; irrelevant to coverage, relevant to step text.
 - **Q-07** Bombchu Bowling: the Bomb Bag prize appears only after the 30 bag (C-10), single-source implication.
 - **Q-08** The decoded data is Rev 0; the play copy for ReFramed is Rev 1 (DATA-009). Coverage counts assume the revisions share scene data; re-run the validators on a Rev 1 copy if one is decrypted.

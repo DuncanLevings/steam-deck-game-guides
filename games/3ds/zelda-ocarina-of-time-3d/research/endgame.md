@@ -37,6 +37,16 @@ Original summary, Stage 2, 2026-12-24. Claim IDs are permanent. Sources as elsew
 ## Open questions
 
 1. Post-credits reload location (G-05).
-2. Boss Gauntlet unlock condition (C-11) and chest contents (single source S003).
+2. ~~Boss Gauntlet unlock condition (C-11)~~ settled by EG-036. Chest contents now two sources (S003, S053), and they're random.
 3. Whether Boss Challenge records or times count as tracked content: nothing sourced; included in scope by owner intake.
 4. Giant's Knife, Malon's obstacle course cow and Running Man race: no tracked collectible (ST-233); Knife excluded unless the owner wants it.
+
+## Owner pastes for R01 (2026-12-24)
+
+Sources: S053 (Zelda Wiki Boss Challenge and Master Quest pages), S058 (Zelda Wiki Ocarina of Time 3D page), S057 (Zelda Dungeon wiki Master Quest), all pasted by the owner.
+
+- **EG-034** Boss Challenge opens after the Forest Temple once Sheik has spoken to Link in the Temple of Time; Sheik's Prelude of Light scene mentions it. It's started from Link's bed in Kokiri Forest, which also restores health. Only bosses already beaten on the file can be picked; Ganondorf and Ganon are never offered. Fights are timed, and the menu tallies wins and the best time per boss. [S053 Overview; S058 Boss Challenge, Characters] This answers Q-05 part 1: each boss's clear shows on the menu, so it can be ticked from there.
+- **EG-035** Each Boss Challenge fight uses a fixed heart count and the items Link had at that point in the story (normal quest: 3 hearts for Gohma, 4 for King Dodongo, rising per boss). [S053 Overview]
+- **EG-036** **Gauntlet unlock (settles C-11):** after both the Shadow and Spirit Temples are done, beat every boss once in Boss Challenge mode; the Gauntlet then appears. Two Zelda Wiki pages agree (S053; S058 "every boss once again"), matching S003. S001's "all eight beaten" wording is read as the same rule, less precisely put. Route: clear all eight Boss Challenge entries after Spirit and Shadow, then the Gauntlet.
+- **EG-037** The Gauntlet fights all eight bosses in a row, from Gohma. Between fights Link picks one of two chests with a random reward (ammunition, a bottle, potions, recovery hearts, sometimes a Heart Container or an item). Only bottled items heal between fights. The total time is recorded. No reward beyond the record is described. [S053 Boss Gauntlet, Treasure Chests; S058]
+- **EG-038** **Master Quest Boss Challenge:** bosses deal double damage; child bosses start Link on 3 hearts and adult bosses on 5; Link can't recover health at all except with potions found in chests or pots during the fight. The MQ Gauntlet keeps those rules on 3 hearts for the whole run, though reward chests can hold extra Heart Containers. [S053 Master Quest Boss Challenge] This is the hardest fight set in the route; the step needs a full strategy per boss on fixed hearts.

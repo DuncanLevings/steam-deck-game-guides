@@ -541,3 +541,58 @@ Checked: chests, keys and the open conflict points in the Deku Tree, Dodongo, Ja
 | MC-19 | Dodongo silver rupees: S052 puts the fifth in a chest; the data has no such chest (MQ-042 says vines) | MQ-042 |
 
 Remaining: MG-01 (3DS mirrored wording), MG-04 to MG-07; the Spirit entry-hall key chests (0/27, 0/30) and row 6/28 are not matched to a single claim.
+
+## S056 cross-check (GameFAQs OoT3D Master Quest FAQ, 2026-12-24)
+
+S056 is a 3DS-native FAQ whose MQ dungeon pages say they need no mirroring (see MQ-281 for how far that holds). Section names below are the FAQ's. "MQ Deku Tree" means its "Inside the Deku Tree Master Quest" page. "Child return" means the "For Master Quest Players" boxes in its main walkthrough. "Data" means `data.md` and the decoded tables behind it.
+
+### General
+
+- MQ-280 Unlock after the normal quest, mirrored overworld, redone dungeons and double damage agree with MQ-001 to 004. [S056 What's New on 3DS?; Master Quest Dungeons intro]
+- MQ-281 **Directions are only partly 3DS-native.** Screen-relative left and right are mirrored in the Fire Temple first key, the Spirit child entry, the Well's crystal-face crawl hole, the Training Ground entry and the Light trial torch. Some compass words still read as GameCube (Forest west door and west courtyard, Fire east side for MQ-110, the Well's north-east lens passage). Keep preferring landmarks. **MG-01 narrowed, not closed.** [S056 MQ Fire, Spirit, Well, Ganon's Castle, Forest] The data does not cover handedness.
+- MQ-282 On 3DS the Iron Boots and Hover Boots are items used from the item slots, with no Gear screen trip. The touch screen manages items. The FAQ reports no MQ-specific touch difference. [S056 What's New on 3DS?]
+- MQ-283 3DS fairies restore all health, not eight hearts. New fact, relevant to MQ's double damage. [S056 What's New on 3DS?]
+- MQ-284 Get **Din's Fire before Jabu-Jabu**: the FAQ treats it as required for Master Quest and fetches it first. This allows the Jabu web token on the first visit. [S056 Zora's Domain objectives]
+- MQ-285 Dungeon Gold Skulltula counts (4, 5, 4, 5, 5, 3, 5, 3, 5, 5 = 44) agree with section 14 and DATA-004. No Training Ground or Ganon's Castle tokens. [S056 MQ dungeon pages; child returns]
+- MQ-286 No MQ page adds a new item or contradicts the dungeon equipment or key counts of MQ-009 and 010. [S056 MQ dungeon pages]
+
+### Dungeons
+
+- MQ-287 Deku Tree: Map, Slingshot, Compass, basement chest and the four tokens agree with MQ-020 to 031 and the chest table. The child return (Bombchu, Song of Time) agrees with MQ-032. The FAQ omits the Boomerang and the spiked-log chests beyond the heart. [S056 MQ Deku Tree; child return]
+- MQ-288 **Deku Scrub order:** the FAQ gives first, third, second without saying from which side. Counted from the right this is MQ-030's 3DS order (right, left, middle). Counted from the left it is the GameCube order. MC-02 stays open, to confirm in play. [S056 MQ Deku Tree] Data does not cover it.
+- MQ-289 Dodongo's Cavern: silver rupees (including the vine one, so MQ-042 over MC-19), Compass, torch room, fire-ring rupee chest, Bomb Bag, skull, five tokens and antechamber agree with MQ-040 to 054. The child return takes GS1 (Song of Time) and GS4 (Poe side room). [S056 MQ Dodongo's Cavern; child return]
+- MQ-290 The Dodongo Map chest is reachable at first entry, by bomb flower from the central platform, before the lift switch. **MC-03 resolved** (same main-hall room, data room 0). [S056 MQ Dodongo's Cavern]
+- MQ-291 Jabu-Jabu: Compass, Ruto carry, Bombchu and Nut chests (**MC-04** as data), Boomerang, tentacle order blue, red, green, Big Octo, Barinade and four tokens agree with MQ-060 to 071. GS1 is the child return with Song of Time. [S056 MQ Jabu-Jabu's Belly; child return]
+- MQ-292 Disagreement: the FAQ puts a blue rupee chest at the first pair of cow heads; MQ-060 (S051) says Deku Nuts. **Data supports Deku Nuts** (chest 0/05). [S056 MQ Jabu-Jabu's Belly]
+- MQ-293 Jabu GS3 (invisible Keese): the FAQ kills them all without the Lens by target lock and takes the token on the first visit. It mentions no web to burn (MQ-068 does; keep the Din's note). Its GS4 barrier is called crystal where MQ-070 says webbing; Boomerang either way. [S056 MQ Jabu-Jabu's Belly] Data does not cover either.
+- MQ-294 Forest Temple: all six keys, Boss Key in the Wallmaster hall, Bow, both sisters' Map and Compass, falling ceiling, Amy, Meg, rotating basement and all five tokens on one visit agree with MQ-080 to 095. The well key comes before the balcony key, as MQ-089/090 order them (**MC-17**). MC-05 is not settled (MQ-281). [S056 MQ Forest Temple]
+- MQ-295 Fire Temple: Din's gates, Hammer, Map, Boss Key, maze Compass and keys, Scarecrow's Song chest and Volvagia agree with MQ-100 to 114. The five tokens are Goron cell, spiral block, time-block ledge, false wall and stone-face room: **MC-06 resolved** (data: 5). The fourth key lies under the second Flare Dancer's platform: **MC-07** as data. Scarecrow's Song is used for key 5 (supports MC-18's "required"). [S056 MQ Fire Temple]
+- MQ-296 New: the lower **right-hand** (3DS) lobby room has a Like Like whose defeat gives a chest (blue rupee, or the gear it ate). This is the far side of the Map cell and fits data chest 17/02 (Hylian Shield, on clear), previously "not mentioned". [S056 MQ Fire Temple] Data supports.
+- MQ-297 Ice Cavern: Map, Piece of Heart and Compass in one room (**MC-08**), three tokens by under-ice switch and Scarecrow alcove (**MC-09** to S050/S052), Stalfos, Iron Boots and Sheik agree with MQ-120 to 126. [S056 MQ Ice Cavern]
+- MQ-298 Water Temple: Map, Compass, both keys, Dark Link (Hammer or Din's), Boss Key, Morpha and five tokens agree with MQ-130 to 145. [S056 MQ Water Temple]
+- MQ-299 The Longshot chest is up the Ruto shaft, reached from the Hookshot target on the second level: **MC-10 resolved** for S051 (data room 17). [S056 MQ Water Temple]
+- MQ-300 **Fire Arrows timing disputed.** The FAQ takes them after Morpha and returns for GS5 (agrees with the plan in MQ-142/245), but says they could technically be fetched mid-dungeon, against the S052 note that 3DS forbids it. New conflict **MC-20**. Keep the planned return. [S056 MQ Water Temple; main walkthrough "Shooting the Sun"] Data does not cover it.
+- MQ-301 Bottom of the Well: Map, Dead Hand Compass and key, Lens, three tokens and two loose keys agree with MQ-150 to 156 and data (**MC-16**: no key chest). The invisible path to Key 1 needs no Lens: three floating jars mark it (**MC-11 resolved** for route purposes). [S056 MQ Bottom of the Well]
+- MQ-302 Shadow Temple: six keys, Map, Compass, Hover Boots, boat, Boss Key and boss door token agree with MQ-160 to 174. The Beamos-area silver rupees give an arrows chest (confirms data 9/15, was "probable"). [S056 MQ Shadow Temple]
+- MQ-303 **Shadow GS2 location corrected.** MQ-168 puts it on the face in the invisible-spikes room. The FAQ has no token there; its second token is in the ReDead room at the end of the fan bridge (MQ-169's invisible key chest room), taken before leaving. **Data supports the FAQ:** MQ tokens are in rooms 3, 10, 19, 20 and 21; room 19 holds the fan-bridge key chest (19/21) and room 11 (invisible spikes) has none. [S056 MQ Shadow Temple]
+- MQ-304 The invisible arrows chest after the fan (data 20/20, was "not mentioned") is in the rubble room with GS3. [S056 MQ Shadow Temple] Data supports.
+- MQ-305 Spirit Temple: child rooms, Silver Gauntlets, adult re-entry, Mirror Shield, Boss Key, seven keys, five tokens agree with MQ-180 to 199. The FAQ has no Twinrova strategy (MQ-200 unchanged). [S056 MQ Spirit Temple]
+- MQ-306 The Spirit entry key chest can be opened by adult Link on a first look, before the Requiem (Bombchus from the middle chest, rock, eye switch). MC-12 stays "either". The other entry-hall key chest is then the silver-rupee reward of MQ-194; which of data 0/27 and 0/30 is which is still open. [S056 MQ Spirit Temple]
+- MQ-307 The Spirit Map chest is taken on entering the first child room, not after the Anubis: **MC-13 resolved** for S051 (data 3/00 has no trigger; the key 3/08 appears on clear). [S056 MQ Spirit Temple]
+- MQ-308 The statue-pit eye-switch key chest matches data 6/28 (was "probable"). [S056 MQ Spirit Temple] Data supports.
+- MQ-309 Order note: on the first adult visit the FAQ lights the three statue-room torches with **Fire Arrows** before the right-hand door and the Hammer switch (MQ-188), not only before the Stalfos door (MQ-191). Bring Fire Arrows to the first adult visit. Single source. [S056 MQ Spirit Temple]
+- MQ-310 For the sun-block GS1, the crate-on-switch puzzle in the statue room has to be redone to get back in as adult. The Stalfos-room gate opens once every Wallmaster from the sun faces is dead (clarifies MQ-191). [S056 MQ Spirit Temple]
+- MQ-311 Gerudo Training Ground: entry chests, timed Iron Knuckle and Stalfos, statue eyes, ring-of-flames key, lava and water silver rupees, Dinolfos key and three-key maze agree with MQ-210 to 216. The FAQ starts with the Iron Knuckle wing (3DS right), fitting MC-14 "either". [S056 MQ Gerudo Training Grounds]
+- MQ-312 Ice Arrows: a rusted switch in the maze centre must be hammered, then the chest is collected in the purple-flame spot by the statue room. **MC-15 resolved** for S050 (data 8/04 appears on a switch). [S056 MQ Gerudo Training Grounds]
+- MQ-313 The maze also has green and blue rupee chests and a purple one above a false wall (data rows 8/05, 8/08, 8/11, previously "not mentioned"). [S056 MQ Gerudo Training Grounds] Data supports.
+- MQ-314 Ganon's Castle: all six trials, Golden Gauntlets, Double Defense, tower fights and Boss Key agree with MQ-220 and 222 to 229. [S056 MQ Ganon's Castle]
+- MQ-315 **Trial order is looser than MQ-221.** Forest, Shadow or Spirit can go first; Water needs a small key and Fire and Light need the Golden Gauntlets. The FAQ does **Spirit first** so Double Defense covers the other trials. Keys are not tied to a trial (data: three key sources), so this does not conflict with the data. [S056 MQ Ganon's Castle]
+
+### Conflicts after S056
+
+- Resolved: MC-03, MC-06, MC-10, MC-11 (route), MC-13, MC-15. Further support for the positions already taken: MC-04, MC-07, MC-08, MC-09, MC-16, MC-17, MC-19.
+- Open: MC-01 (no statement on enemy heart drops), MC-02, MC-05, MC-12 and MC-14 (either works), MC-18, new MC-20.
+
+| ID | Conflict (S056) | Position taken |
+|---|---|---|
+| MC-20 | Fire Arrows before Morpha on 3DS: S052 no; S056 says possible | Keep the planned return; to confirm |

@@ -332,7 +332,7 @@ ST-197 table [S001 Heart_Pieces; S003 heart-pieces; S004 heart-pieces]. All sour
 - C-08 Giant's Knife durability: 100 hits (S001), 8 hits (S004).
 - C-09 Light Arrows trigger: S003 "after the Spirit Temple"; S002 after all temples. Likely both true in the usual order.
 - C-10 Bombchu prizes: S001 random; S002 implies the bag depends on already holding the 30 bag.
-- C-11 Gauntlet unlock: S001 beat all eight bosses; S003 beat all in Boss Challenge through Twinrova.
+- C-11 Gauntlet unlock: S001 beat all eight bosses; S003 beat all in Boss Challenge through Twinrova. **Settled 2026-12-24** for S003: after Shadow and Spirit, beat every boss in Boss Challenge (endgame.md EG-036, S053, S058).
 - C-12 Epona money: S001 says bring 70 rupees; S002 at least 60.
 
 ## Gaps

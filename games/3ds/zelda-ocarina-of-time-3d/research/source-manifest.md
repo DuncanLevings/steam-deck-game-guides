@@ -129,7 +129,7 @@ All accessed 2026-12-24. Claim IDs MQ-001 to MQ-252 are in `../stages-mq.md`. Ca
 - URL: https://zeldawiki.wiki/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_Master_Quest , /wiki/Sheikah_Stone , /wiki/Boss_Challenge
 - Edition: 3DS
 - Capture: not saved to file (read in built-in browser; curl 403). Relevant passages summarised in MQ-001, 003, 005-007
-- Owner paste requested 2026-12-24 (replaces relay R01): raw/S053-zeldawiki-master-quest-p01.md, raw/S053-zeldawiki-boss-challenge-p01.md
+- Owner paste received 2026-12-24 (replaces relay R01): raw/S053-zeldawiki-master-quest-p01.md, raw/S053-zeldawiki-boss-challenge-p01.md; reviewed in full, see endgame.md EG-034..038, difficulty.md DF-032
 - Reviewed: those sections
 
 ### S054 — Wikipedia, Ocarina of Time 3D
@@ -144,18 +144,18 @@ All accessed 2026-12-24. Claim IDs MQ-001 to MQ-252 are in `../stages-mq.md`. Ca
 
 ### S056 — GameFAQs, OoT 3D FAQ 75450 (has per-dungeon Master Quest pages)
 - URL: https://gamefaqs.gamespot.com/3ds/997842-the-legend-of-zelda-ocarina-of-time-3d/faqs/75450?single=1
-- Capture: awaiting owner paste, raw/S056-gamefaqs-oot3d-mq-75450-p01.md (optional; 3DS-native check for MG-01)
+- Capture: owner paste received 2026-12-24, raw/S056-gamefaqs-oot3d-mq-75450-p01.md; reviewed in full, see stages-mq.md MQ-280+
 - Not fetched (registry: agents get 403)
 
 ### S057 — Zelda Dungeon, Master Quest walkthrough (blocked)
 - URL: https://www.zeldadungeon.net/ocarina-of-time-walkthrough/master-quest-water-temple/ and https://www.zeldadungeon.net/wiki/Master_Quest
 - Capture: blocked (curl 403; built-in browser bot check). Not retried
-- Owner paste requested 2026-12-24 (optional, replaces relay R01): raw/S057-zeldadungeon-wiki-master-quest-p01.md
+- Owner paste received 2026-12-24 (wiki page only; the walkthrough stays blocked): raw/S057-zeldadungeon-wiki-master-quest-p01.md; reviewed in full, DF-032
 
 ### S058 — Zelda Wiki: Ocarina of Time 3D
 - URL: https://zeldawiki.wiki/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_3D
 - Edition: 3DS
-- Capture: awaiting owner paste, raw/S058-zeldawiki-oot3d-p01.md (R01 Q6 token counter, Q8 3DS changes)
+- Capture: owner paste received 2026-12-24, raw/S058-zeldawiki-oot3d-p01.md; reviewed in full, see EG-036, DF-034, RT-029. It doesn't mention the token counter (Q-01 open)
 
 ## Other blocked or failed URLs
 - https://www.neoseeker.com/the-legend-of-zelda-ocarina-of-time-3d/ (403)

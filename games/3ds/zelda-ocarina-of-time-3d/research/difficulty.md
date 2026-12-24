@@ -36,6 +36,12 @@ Original summary, Stage 2, 2026-12-24. Claim IDs are permanent. No difficulty me
 
 ## Open questions
 
-1. Heart drops (DF-010..012).
+1. Heart drops (DF-010..012; DF-033: the R01 pastes don't settle it).
 2. Whether any 3DS-only MQ changes beyond mirroring, damage, stones and the Water Temple key fix (MG-04).
 3. Damage values in 3DS; Double Defense stacking with MQ (assumed 2 x 0.5 = 1x).
+
+## Owner pastes for R01 (2026-12-24)
+
+- **DF-032** Master Quest in the 3DS version: unlocked by finishing the normal quest; the title screen then offers either quest, each with its own three save files. Everything is mirrored, and enemies and bosses deal double damage. Visions (Sheikah Stones) aren't available. All 3DS upgrades carry over. [S053 3DS version; S058 Master Quest; S057 3DS version] Matches MQ-001..007; nothing new beyond the Visions wording.
+- **DF-033** **Heart drops (MC-01) are still unsettled.** None of the three pasted pages mentions recovery hearts from enemies, grass or pots in Master Quest. DF-012 stands: plan as if enemy drops can't be relied on, and settle it on the first MQ enemy kill.
+- **DF-034** At Fairy Fountains on 3DS, fairies heal one at a time as Link walks into them. [S058 Other changes] Step text should say to walk through each fairy.

@@ -1,6 +1,6 @@
 # Research gate — The Legend of Zelda: Ocarina of Time 3D (3DS, USA; normal-quest main-path clear, then 100% in Master Quest; Ocarina ReFramed toggle)
 
-Stage 2, 2026-12-24. Waiting for owner approval before Stage 3. Each line is ticked, or open with its reason.
+Stage 2, 2026-12-24. **Approved by the owner 2026-12-24** (decisions recorded at the end). Each line is ticked, or open with its reason.
 
 - [x] **Source manifest.** `source-manifest.md` lists S001–S004, S050–S057, S100–S121, S200, S220–S228 and D01–D05, with capture status, reviewed sections, missing material and blocked URLs.
   - Normal quest: S001 (IGN OoT3D wiki, 3DS) and S002 (Thonky, N64 with 3DS notes) are independent. S002 was read in full. S001's dungeon pages were read against `stages.md` in a second pass (ST-256 to ST-271, G-01 resolved for chests).
@@ -61,3 +61,12 @@ Stage 2, 2026-12-24. Waiting for owner approval before Stage 3. Each line is tic
 2. **R01 pastes.** Paste the Zelda Wiki and Zelda Dungeon pages into the four files listed in `relay/requests.md` (tasks 2–5; task 4 is optional), or accept their questions as items to confirm while playing.
 3. **Bug refill loop.** Treat it as intended and fair game (recommended), or leave it out.
 4. **Optional paste.** Paste the GameFAQs Master Quest FAQ into `research/source-notes/raw/S056-gamefaqs-oot3d-mq-75450-p01.md` for a 3DS-native Master Quest cross-check, or skip it.
+
+## Owner decision (2026-12-24)
+
+Owner: "Pastes done, approve".
+
+1. **Play copy:** as recommended, the decrypted Rev 0 cartridge image with Ocarina ReFramed installed as a mod folder, on Azahar 2127.1.1. If ReFramed misbehaves on Rev 0, fall back to a decrypted Rev 1 copy of the CIA. Q-08 stays open until then.
+2. **R01:** answered by owner pastes S053 (two Zelda Wiki pages), S057 and S058. Folded in as endgame.md EG-034..038 (C-11 and Q-05 settled), difficulty.md DF-032..034 (MC-01 still open), rates.md RT-029. Q-01 (token counter) and Q5 (late-save reload, MI-030/031) stay to-confirm items.
+3. **Bug refill loop:** intended, fair game (rates.md RT-028).
+4. **S056 GameFAQs:** pasted; the cross-check against stages-mq.md is recorded there (MQ-280 onward).
