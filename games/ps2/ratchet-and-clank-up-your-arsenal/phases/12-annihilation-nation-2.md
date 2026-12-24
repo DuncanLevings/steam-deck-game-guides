@@ -69,7 +69,7 @@ The skill point comes when every gauntlet is won: the last of each chain is **Su
 Done when: all three are won and the **Be an eight time champ** skill point message appears.
 :::
 
-:::step{#12-annihilation-nation-2-map-check kind=info priority=required est=2m at="Back at the ship" verify="The game's planet-unlock order couldn't be read from its data, and the two walkthroughs visit the next planets in different orders. This guide follows the one with a numbered mission chart: the Phoenix for comic 3, Obani Gemini, Blackwater City, a Marcadia revisit, then Holostar Studios. To be confirmed while playing"}
+:::step{#12-annihilation-nation-2-map-check kind=info priority=required est=2m at="Back at the ship" verify="The game's planet-unlock order couldn't be read from its data (the unlock routine was found, but most planets are unlocked by a shared object whose target planet is filled in at run time, not stored in the level files), and the two walkthroughs visit the next planets in different orders. This guide follows the one with a numbered mission chart: the Phoenix for comic 3, Obani Gemini, Blackwater City, a Marcadia revisit, then Holostar Studios. To be confirmed while playing"}
 ### Check which planets the map offers
 1. Before you leave, open the ship's map and note which planets are offered.
 2. Expect the **Starship Phoenix** (for the new comic), **Obani Gemini** and **Holostar Studios**.

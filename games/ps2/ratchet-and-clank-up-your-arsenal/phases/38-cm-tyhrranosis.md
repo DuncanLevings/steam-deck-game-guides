@@ -56,8 +56,10 @@ Done when: the last turret falls and the Dropship blasts open the base door.
 Done when: Momma Tyhrranoid is defeated.
 ::::
 
-:::step{#38-cm-tyhrranosis-island-strike kind=grind priority=optional est=20m at="After Momma" grants="The four Island Strike first-win prizes this run (story prizes 8,000, 12,000, 16,000 and 20,000)" ifSkipped="Fewer bolts for the Megas; nothing else needs it" learn="hb:08-rangers-and-vr#galactic-ranger-battles,hb:08-rangers-and-vr#hovership-and-turret-parts" verify="How much Ranger parts pay in Challenge Mode isn't in the decoded game data; one walkthrough says only that they pay much more than in the story. To be confirmed while playing"}
+:::step{#38-cm-tyhrranosis-island-strike kind=grind priority=optional est=20m at="After Momma" grants="392,000 bolts: the four Island Strike first wins at seven times the story prizes" ifSkipped="Fewer bolts for the Megas; nothing else needs it" learn="hb:08-rangers-and-vr#galactic-ranger-battles,hb:08-rangers-and-vr#hovership-and-turret-parts"}
 ### Optional: Win Island Strike again for money
+In Challenge Mode Island Strike pays **seven times** the story prizes: **56,000**, **84,000**, **112,000** and **140,000**, 392,000 for the four first wins. A part's first replay pays a third of that, later replays a tenth.
+
 After Momma, the Ranger menu offers **Destroy the Encampment**. Pick **Return to your ship** instead to skip it. Each part starts with full health and ammo.
 
 1. **Assault on Kavu Island:** freefall (missiles turn red when they home in), clear the bunker's attackers, crank the bridge bolt. **Missile Launchers** pop up as you get close and can only be hit while up.

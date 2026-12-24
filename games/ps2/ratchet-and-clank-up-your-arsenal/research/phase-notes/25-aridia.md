@@ -11,3 +11,7 @@ Decisions
 verify
 - `25-aridia-tyhrranoid-tunnels`: what "complete the entire first mission as a tyhrranoid" checks. Tried: both walkthroughs, R-A01 description and comments (none), S001 Tyhrra-Guise notes. Plan reads it as the Tyhrra-Guise worn through Part 1; unchecked whether a replay counts. To be confirmed while playing.
 - `25-aridia-reclaim-the-valley`: whether Part 4 holds 20 Mechs and whether RA's count carries across parts. Tried: S001 ("more than enough Mechs" for 10), D-SP (10), R-A01 (20). To be confirmed while playing.
+
+## Verify pass 2026-12-24 (game data)
+- Ranger prizes here are now game data (Aridia gameplay file, part records at 0x220C0C: 10,000 / 15,000 / 20,000 / 25,000 / 30,000, data.md P3-2); the 'one walkthrough' caveat was removed from the Part 1 step.
+- `25-aridia-tyhrranoid-tunnels`, `25-aridia-reclaim-the-valley` still open: they depend on RetroAchievements' trigger logic, not available locally.

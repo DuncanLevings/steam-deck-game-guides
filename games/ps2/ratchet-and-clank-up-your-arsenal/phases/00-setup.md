@@ -119,7 +119,7 @@ Done when: from Gaming Mode, the entry goes straight to the game's title screen,
 Done when: you've brought the guide up with R4 in the game and gone back, and the game carried on where it was.
 :::
 
-:::step{#00-setup-saves kind=prep priority=required est=2m learn="hb:02-basics#saving-retrying-and-restarting" verify="The game's own text shows it auto-saves, and that a failed save turns auto-save off until you save by hand, but no source says when it auto-saves (on landing, after a mission, or both) or whether the AUTOSAVE entry in its menus is a switch. To be confirmed while playing"}
+:::step{#00-setup-saves kind=prep priority=required est=2m learn="hb:02-basics#saving-retrying-and-restarting" verify="The game's own text shows it auto-saves, and that a failed save turns auto-save off until you save by hand, but no source says when it auto-saves (on landing, after a mission, or both) or whether the AUTOSAVE entry in its menus is a switch. The game code was searched too: the AUTOSAVE label is filed next to help-message titles rather than menu labels, and no code or table reference to it, or to an auto-save trigger, was found. To be confirmed while playing"}
 ### Learn how the game saves
 The game has 4 save files on the card and saves in two ways. Only its own saves are used in this guide ([saving and retrying](hb:02-basics#saving-retrying-and-restarting)).
 

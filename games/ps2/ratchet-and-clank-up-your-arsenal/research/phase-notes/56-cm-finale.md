@@ -12,3 +12,7 @@ Research pass 2026-12-23, from the library only. Evidence: data.md P2-10 (skin t
 - `56-cm-finale-constructobot`: what the 100% flag counts and when it's set. Tried: data.md P2-10 (flag found, setter not traced), S001 L6838 ("finish the game 100%"). Next: check the Skins screen before the fight and again in the new run.
 - `56-cm-finale-wardrobe`: whether RA needs Old School Ratchet. Tried: RA text ("Purchase every skin"; Old School is never sold), gate.md. Next: if it doesn't unlock with all seven bought skins, exclude it with that reason.
 - `56-cm-finale-legendary`: whether carried-over skins, ship parts and items count for the single playthrough, and whether Old School Ratchet is required. Tried: RA text, missables.md Open 4. Next: check after the final fight.
+
+## Verify pass 2026-12-24 (game data)
+- `56-cm-finale-constructobot` settled: 0x14279F (Constructobot) is set only by the Phoenix's class-7891 object, 10 frames after the Phoenix loads, when trophy flags 0x142790-0x14279D (all but Omega Arsenal) are set (data.md P3-4). Step rewritten with the 14 trophies and the re-land fallback.
+- `56-cm-finale-wardrobe`, `56-cm-finale-legendary` still open: RetroAchievements trigger logic isn't in the local evidence (ra-set.json and R-A01 hold titles, descriptions and comments only).

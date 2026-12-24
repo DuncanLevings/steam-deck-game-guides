@@ -372,3 +372,53 @@ Bought skins total **40** Titanium Bolts, all of them. S001 is right; S002's 46 
 ### P2-12 — Replaying story fights before Challenge Mode
 
 **Not decodable in this pass** (each fight is a per-level script). What the data does settle: Scorpio and the Twins are arena challenges (rows 3, 4, 6, 22) and can be fought again at any time; VR and gauntlets likewise. The Qwark (Florana), Momma Tyhrranoid and other story bosses remain open (missables.md).
+
+## 6. Verify pass (2026-12-24)
+
+Same build and rules. Code refs are NTSC-U `NN:addr`; gameplay-file refs are offsets in the cached `data/gameplay/NN.bin` (private).
+
+### P3-1 — Ship upgrades table (01:0x2BD340, 38 records x 0x24, read by 01:0x4B7798)
+
+Record {+0 index, +4 name text id, +8/+0xC part or paint data, +0x14 skill points needed, +0x18 price}. The list builder skips a record while the skill points earned (01:0x44F5A0 counts nonzero bytes of 0x1D54B0, capped 30; 28:0x41E720 `skill_point_award` writes that array) are below +0x14, and shows an owned entry at price 0.
+
+| Part | Price |
+|---|---|
+| Standard Wings, Standard Nose | 0 (fitted) |
+| Hi-Lift Wings, Heavy Ordinance Wings | 2,000 each |
+| Split Nose, Scoop Nose | 4,000 each |
+| Blargian Red | 0 (fitted) |
+| 6 paints (skill points 0-4) | 500 |
+| 14 paints (5-15, 17-19) | 1,000 |
+| 10 paints (20-29) | 5,000 |
+| Insomniac Special (30) | 9,000 |
+
+Total to buy: 88,000. No paint needs 16 points. Confirms S001 and the handbook. Confidence **high**.
+
+### P3-2 — Galactic Ranger prizes and Challenge Mode pay
+
+- **Prizes** sit in each mission level's gameplay file as 0x70-byte part records {+0 part number 100-500, +0x1C name text, +0x54 prize}: Marcadia 04 at 0x2729CC (3,000 / 4,500 / 6,000 / 7,500 / 9,000), Rilgar 12 at 0x21C42C (15,000 / 20,000 / 25,000), Kerwan ranger missions 26 at 0x1FB8CC (10,000 / 35,000 / 20,000 / 15,000 / 20,000), Aridia 18 at 0x220C0C (10,000 / 15,000 / 20,000 / 25,000 / 30,000), Tyhrranosis ranger missions 29 at 0x22D5CC (8,000 / 12,000 / 16,000 / 20,000, plus an unnamed part 300 at 14,000). Levels 09 and 16 hold the same part names with prize 0 (their dropship menus only). All 22 match S001. Confidence **high**.
+- **Pay rule** (`func_L01_00328D78`, shared by levels 01/04/09/12/16/18/20/22/26/29; read in 26:0x328808): prize = +0x54; in Challenge Mode (0x142692) x the per-level factor (table identical in all 10 copies: Rilgar 4, Aridia 3.5, Kerwan ranger missions 4, Tyhrranosis ranger missions 7, others 1; Annihilation Nation with 0x14275B uses a $gp constant, 1.0) and then **x15 when the level is Marcadia**. Then divided by 1 (first clear), 3 (second) or 10 (third on), from a per-part count byte at 0x1426E0 + table +0xC (table 26:0x2AE890, 0x38-byte records {level, part number, previous count, own count, ...}; counts at offsets 88-112), or by 10 when the part's progress flag (0x1BBC40) is set and it has no count; a divided prize is rounded down to a multiple of 100 (minimum 100). The 26:0x3B8DE0 caller adds the result to `player_bolts`.
+- **Challenge Mode first clears:** Iron Shield 450,000 (x15), Island Strike 392,000 (x7), Black Tide 240,000 (x4), Urban Storm 400,000 (x4), Death Valley 350,000 (x3.5): **1,832,000**. The count bytes are not in the new-Challenge-Mode keep list, and the global block is reloaded (P3-3), so each run's first clears pay in full. Confidence **high** (that Island Strike and Urban Storm pay in levels 29 and 26 rests on their prizes being only there).
+
+### P3-3 — What a new Challenge Mode resets
+
+The new-Challenge-Mode routine (01:0x47F7E0) calls 01:0x4303A0, which reads the default save image from the disc (01:0x45CA00, sector from the table at 0x160C40) and unpacks it with 01:0x4302C0: one global block list (01:0x2E74B8: 0x142660, 0x1426E0 x0x110, 0x1D54B0, item tables...) and 37 per-level block lists (01:0x2E7748: 0x1D5570 visited, 0x1A9318 x0x800, 0x1BBB18 Titanium Bolts, 0x1BBC40 progress flags, **0x1BBE90 x0x400 the pickup-source nibble map**, 0x1C5290 deaths, bolt-rate counters). Only the blocks listed in T8 are copied back. So the Sewer Crystal sources (nibble map) and the held / sold counts reset: **the crystals come back in every new Challenge Mode**. Confidence **high** (play not yet seen). Pass 1's note that 0x4181A0 resets data is wrong: 0x4181A0 is the text lookup.
+
+### P3-4 — Constructobot (0x14279F) and the trophy flags
+
+- Trophy flags are 0x142790-0x14279E in text order 4775-4789: Ratchet, Clank, Captain Qwark, Dr. Nefarious, Skrunch, Lawrence, Plumber, Courtney Gears, Al, Titanium Collector, Skill Master, Nano Finder (0x14279B, as T5), Annihilation Nation Champion (0x14279C, as P2-1), Friend of the Rangers, Omega Arsenal (0x14279E, set by `weapon_level_up`'s copy, e.g. 01:0x416D48, with text 4789). They are in the keep list (0x1426E0+0xB0, 15 bytes).
+- The only writer of 0x14279F is 03:0x3CE974 in `func_L03_003CE848`, the update of the Phoenix's single class-7891 object (uid 30): on frame 10 after the level loads (0x1DF540 is a per-level frame counter, 03:0x4A2960), if bytes 0x142790-0x14279D (all trophies except Omega Arsenal) are all set, it sets 0x14279F. `skin_list` then shows Constructobot unlocked. 0x14279F is not kept by a new Challenge Mode, but the trophies are, so the next Phoenix load sets it again. Confidence **high**.
+
+### P3-5 — Holo Shield Glove unlock (0x14271D)
+
+Only writer: 09:0x3BAB54 in `func_L09_003BAA10`, the death routine (moby delete 0x44F860, explosion, then 0x42FE18(103), the Holo Shield Glove's item) of Tyhrranosis's single class-6623 object (uid 3), called from its update `func_L09_003B6D38`. That object is taken to be Momma Tyhrranoid (single boss-sized object whose death ends the base; S001 lists the glove only after her). So the glove is listed at every vendor (T2 rule) from Momma's death on. Confidence **medium-high**.
+
+### P3-6 — Green bolt-multiplier crates (class 0x1F7)
+
+Placements in the gameplay files: Koros 2 (uids 1096, 160), Phoenix under attack 2, one each on Florana, Marcadia, Daxx, Aquatos, Tyhrranosis, Zeldrin Starport, Obani Moons, Holostar Studios, Kerwan, Crash Site, Thran Asteroid Belt, Mylon. Placed objects return with the level, and the per-level save blocks reset in each new Challenge Mode (P3-3), so they are there on every run's first visit. Whether they return on a second visit within one run is not traced.
+
+### P3-7 — Not settled in this pass
+
+- **Planet unlocks:** `unlock_planet` is 01:0x449A50 (sets 0x1D5530[level], shows text 2841 + level). Most calls come from the shared class-3950 object (`func_L01_00329D10`, planets at its runtime data +0x09 / +0x38); its placements have no pvars, so the targets are set at run time. Visit order stays open.
+- **Auto-save:** text 1052 "AUTOSAVE" is filed among help-message titles (1053 Use Map, 1054 Wrench Throw, 1055 Help Off); no immediate, word or halfword reference in the boot, front-end or level programs. `request_level_change` (01:0x417DA0) records the save slot's level when its second argument is set, but the save trigger was not traced.
+- **RetroAchievements logic:** `ra-set.json` and the R-A01 page hold titles, descriptions and comments only; no trigger logic is available locally.

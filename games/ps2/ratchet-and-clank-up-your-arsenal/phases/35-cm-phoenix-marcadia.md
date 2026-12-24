@@ -84,12 +84,12 @@ Done when: Hit n' Run is won and the President sends you to the laser shield.
 Done when: Al has given you the comic and you take the teleporter back to the Dropship.
 :::
 
-:::step{#35-cm-phoenix-marcadia-iron-shield-replay kind=grind priority=optional est=12m at="At the Dropship, before you leave" grants="Each Iron Shield part's repeat prize this run" ifSkipped="Fewer bolts for the Megas; nothing else needs it" learn="hb:08-rangers-and-vr#galactic-ranger-battles" verify="How much Ranger parts pay in Challenge Mode, first time and on a replay, isn't in the decoded game data; one walkthrough says only that they pay much more than in the story. To be confirmed while playing"}
+:::step{#35-cm-phoenix-marcadia-iron-shield-replay kind=grind priority=optional est=12m at="At the Dropship, before you leave" grants="150,000 bolts for one replay of each Iron Shield part (a third of this run's first prizes)" ifSkipped="Fewer bolts for the Megas; nothing else needs it" learn="hb:08-rangers-and-vr#galactic-ranger-battles"}
 ### Optional: Replay the Iron Shield parts for money
-Once all five are won, the Dropship lets you replay any part in any order, for a lower prize than the first win.
+In Challenge Mode Marcadia's Ranger prizes are **15 times** the story's: the five first wins you just had paid **45,000**, **67,500**, **90,000**, **112,500** and **135,000** (450,000 in all). Once all five are won, the Dropship lets you replay any part, in any order. A part's first replay pays a third of its prize, later replays a tenth.
 
-1. Look at what the five parts paid on their first win a moment ago. If the repeat prizes would be small next to a Mega, skip this step.
-2. Otherwise replay each part once from the Dropship menu. Each starts with full health and ammo, so it doubles as a free refill.
+1. Replay each part once from the Dropship menu: **15,000**, **22,500**, **30,000**, **37,500** and **45,000**, 150,000 for all five. Each starts with full health and ammo, so it doubles as a free refill.
+2. Don't replay them a third time: that pays only 4,500 to 13,500 a part.
 
 Done when: each of the five parts has been replayed once this run.
 :::

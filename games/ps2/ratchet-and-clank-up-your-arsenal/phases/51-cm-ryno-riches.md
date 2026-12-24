@@ -10,13 +10,13 @@ Farm Koros without spending until the counter shows five million, then buy the R
 
 ::area[Koros]{ends="the last Mega is bought"}
 
-:::step{#51-cm-ryno-riches-x40 kind=achievement priority=required est=10m at="First run" achievement="ra-bolt-maniac" verify="The green crate spots are from one walkthrough's story route (Koros square, and the crate stack past the tunnel in the second mission); that they're there on every Challenge Mode visit isn't confirmed. To be confirmed while playing" learn="hb:11-challenge-mode-and-money#the-bolt-multiplier"}
+:::step{#51-cm-ryno-riches-x40 kind=achievement priority=required est=10m at="First run" achievement="ra-bolt-maniac" learn="hb:11-challenge-mode-and-money#the-bolt-multiplier"}
 ### Break a green crate at x20 for x40
 The multiplier needs 190 kills in a row without being hurt to reach **x20**, and it carries from planet to planet until you're hit. A green **bolt multiplier crate** doubles it for a short while.
 
 1. If you already saw **x40** (on the Phoenix during the attack, or on Koros in the last farm), this is done.
 2. Land on Koros and build the multiplier up without taking a hit: kill from range, shield up against gunfire, Infernox on.
-3. Leave the green crates alone until the multiplier reads x20. On Koros they're among the crates on the square after the Trooper waves, and in the crate stack past the short tunnel in the second mission.
+3. Leave the green crates alone until the multiplier reads x20. Koros has two, back on every Challenge Mode run: among the crates on the square after the Trooper waves, and in the crate stack past the short tunnel in the second mission.
 4. At x20, break one and look under the bolt count (L3 shows it): it should read **x40**.
 5. If you're hit before x20, keep going: the second crate, or the next run, gives another chance.
 

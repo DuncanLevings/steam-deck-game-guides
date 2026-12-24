@@ -2,11 +2,11 @@
 id: 44-cm-arena-sewers
 title: "CM: arena rounds and the sewers"
 spoilerTitle: "Challenge Mode 11"
-summary: "Win six more round challenges at ten times the prize, and sweep the Sewer Crystals again at 20,000 each if they came back."
+summary: "Win six more round challenges at ten times the prize, and sweep the Sewer Crystals again at 20,000 each (a new Challenge Mode puts them all back)."
 est: 90m
 ---
 
-Two money blocks before Metropolis: six arena challenges worth 570,000, then the sewers at 20,000 a crystal if they reset. Together they can pay for several of the dearest Megas.
+Two money blocks before Metropolis: six arena challenges worth 570,000, then the sewers at 20,000 a crystal, since a new Challenge Mode puts every crystal back. Together they can pay for several of the dearest Megas.
 
 ::area[Annihilation Nation]{ends="you leave Annihilation Nation"}
 

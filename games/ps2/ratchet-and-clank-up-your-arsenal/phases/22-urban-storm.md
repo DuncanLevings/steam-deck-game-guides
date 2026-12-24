@@ -10,7 +10,7 @@ The Rangers' optional battle on Metropolis gives the Map-O-Matic, which marks se
 
 ::area[Metropolis: Urban Storm]{ends="you leave Metropolis"}
 
-:::step{#22-urban-storm-countdown kind=collect priority=required est=5m at="At the Rangers' dropship" collects="ranger-mission-metropolis-countdown" verify="The five parts' prizes (10,000, 35,000, 20,000, 15,000 and 20,000 bolts) come from one walkthrough only; the battle scripts weren't decoded. To be confirmed while playing" learn="hb:08-rangers-and-vr#galactic-ranger-battles,hb:08-rangers-and-vr#hovership-and-turret-parts"}
+:::step{#22-urban-storm-countdown kind=collect priority=required est=5m at="At the Rangers' dropship" collects="ranger-mission-metropolis-countdown" learn="hb:08-rangers-and-vr#galactic-ranger-battles,hb:08-rangers-and-vr#hovership-and-turret-parts"}
 ### Part 1, Countdown: destroy the mines from the hovership
 Walk into the **Rangers' dropship** by your ship to pick a part. The five parts pay **10,000**, **35,000**, **20,000**, **15,000** and **20,000** bolts. Parts 1, 3 and 4 are flown in a **hovership** (**L1** and **L2** change height; **R3** or **Select** opens the map). The dropship's **Return to your ship** option refills health and ammo for free.
 

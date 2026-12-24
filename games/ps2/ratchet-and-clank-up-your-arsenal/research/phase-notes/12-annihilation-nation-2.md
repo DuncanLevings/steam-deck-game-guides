@@ -10,3 +10,6 @@ Research pass 2026-12-23. Evidence: stages.md §B 14, §D (visit order); data.md
 
 ## Verify
 - `12-annihilation-nation-2-map-check`: planet-unlock order after Daxx (data.md P2-11 not decoded; S001 and S002 differ). Route follows S001's chart; S001 says Scorpio also gives the Holostar coordinates, S002 that the Daxx facility gives the Obani coordinates, so both are likely offered. Next: read the map in play.
+
+## Verify pass 2026-12-24 (game data)
+- `12-annihilation-nation-2-map-check` still open: `unlock_planet` (01:0x449A50) found, but most unlocks come from a shared class-3950 object whose target planets are set at run time (data.md P3-7).

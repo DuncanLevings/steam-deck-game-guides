@@ -28,7 +28,7 @@ Skins change Ratchet's look only; your armour still protects you. Buy and wear t
 |---|---|
 | Snowman, Tuxedo Ratchet, Buginoid, Brainius, Robo Rooster | 6 Titanium Bolts each |
 | Trooper, Robo | 5 Titanium Bolts each |
-| Constructobot | free, once the game is 100% complete |
+| Constructobot | free, on landing on the Phoenix with every trophy but Omega Arsenal |
 | Old School Ratchet | only with a save from the first Ratchet & Clank on the card: not available in this guide |
 
 The seven bought skins cost exactly **40**, every Titanium Bolt. Each is an achievement, and one more asks for every skin; whether that one also wants Old School Ratchet is checked when you get there.
@@ -110,7 +110,7 @@ With **all 15**, a door in the Trophy Room opens: the way into the **Insomniac M
 - **The Map-O-Matic marks them** on the map. Some hide under vendor icons on the map, so look closely.
 - **Selling the last of the 99 sewer crystals** earns the Hit the Motherload skill point and its achievement. The guide clears them in one visit, once it has the Gravity Boots, the Map-O-Matic and the Hypershot.
 - pause → **Items** shows crystals found, remaining and sold.
-- In Challenge Mode they very likely appear again, worth about 2,000,000 at the higher price. The guide checks on its first Challenge Mode sewer visit.
+- Every new Challenge Mode puts them all back, worth about 2,000,000 at the higher price.
 
 ## Ship upgrades
 

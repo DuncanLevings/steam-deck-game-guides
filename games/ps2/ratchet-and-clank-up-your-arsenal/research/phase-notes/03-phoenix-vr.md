@@ -18,3 +18,7 @@ Research pass 2026-12-23 (Stage 4).
 ## verify
 - `03-phoenix-vr-tour`: ship part prices from S001 only (data.md P2-10 couldn't read the list). Informational; buying is in the story cleanup.
 - `03-phoenix-vr-path-timed`: no on-screen timer is mentioned and the timing points for RA's 42 s aren't stated; how to get back to the start after a run isn't described. Tried S001, S002, R-A01.
+
+## Verify pass 2026-12-24 (game data)
+- `03-phoenix-vr-tour` settled: ship upgrade table 01:0x2BD340 (data.md P3-1) gives wings 2,000 each, noses 4,000 each, paints 500-9,000 by skill point count, 88,000 in all. verify removed; prices added to the step.
+- `03-phoenix-vr-path-timed` still open: the timing window is RetroAchievements' own logic, not in the local evidence.

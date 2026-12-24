@@ -21,7 +21,9 @@ On five planets you fight alongside the **Galactic Rangers** in **battles** of s
 | Urban Storm (Metropolis, optional in the story) | Countdown 10,000; Urban Combat 35,000; Tower Attack 20,000; Air Superiority 15,000; Turret Command 20,000; all five give the **Map-O-Matic** |
 | Death Valley (Aridia) | The Tunnels of Outpost X12 10,000; Ambush in Red Rock Valley 15,000; Assassination 20,000; Reclaim the Valley 25,000; X12 Endgame 30,000, plus the **Warp Pad** |
 
-First clears pay **346,000** in all. These prizes come from one walkthrough; the game's own figures for Ranger battles weren't decoded, and nor were replay or Challenge Mode pay (the walkthrough says Challenge Mode pays a lot more).
+First clears pay **346,000** in all; the game's own mission data holds these figures. A replay pays a third of the part's prize the first time and a tenth after that, rounded down to the nearest 100.
+
+**In Challenge Mode** every prize is multiplied: Iron Shield **x15**, Island Strike **x7**, Black Tide and Urban Storm **x4**, Death Valley **x3.5**, **1,832,000** for every first clear. Each new Challenge Mode starts the replay count again, so its first clears pay in full.
 
 Parts with special rules:
 

@@ -13,3 +13,7 @@ Research pass 2026-12-23, from the library only. Evidence: stages.md §B 9-10; S
 ## Verify
 - `09-tyhrranosis-vendor`: when the Holo Shield Glove is listed. S001 lists it at M23 (after Momma), S002 on Tyhrranosis; T2 shows a separate flag (0x14271D) that wasn't traced. Tried: both guides, data.md T2. Next: watch the vendor list on arrival and after the boss.
 - `09-tyhrranosis-momma`: where a Suck-Cannon-sized Tyhrranoid first appears in the fight. Both guides mention small Tyhrranoids only in the missile-chase corridor (S001 L2462, S002 B2477-2481); no source describes the achievement. Tried: S001, S002, R-A01 (no comments). Next: check the first room in play.
+
+## Verify pass 2026-12-24 (game data)
+- `09-tyhrranosis-vendor` settled: the Holo Shield Glove's vendor flag 0x14271D is set only in the death routine of Tyhrranosis's single class-6623 object (Momma Tyhrranoid; 09:0x3BAB54), data.md P3-5. Step now buys the Annihilator here and the glove at the first vendor after Momma (Daxx at the latest). `achievement=` unchanged.
+- `09-tyhrranosis-momma` still open (needs play).

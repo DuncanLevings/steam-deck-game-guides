@@ -10,18 +10,18 @@ Check the one-playthrough list and the whole 100% before this run's credits, bea
 
 ::area[Starship Phoenix]{ends="you fly to the Command Center"}
 
-:::step{#56-cm-finale-constructobot kind=collect priority=required est=3m at="Pause menu, on the Phoenix" achievement="ra-all-rounder" verify="What the game's 100% flag counts isn't traced in the game data, and the walkthrough only says the skin comes for finishing the game 100%; whether it unlocks before this run's final fight is unknown. To be confirmed while playing" learn="hb:06-collectibles#skins"}
+:::step{#56-cm-finale-constructobot kind=collect priority=required est=3m at="Pause menu, on the Phoenix" achievement="ra-all-rounder" learn="hb:06-collectibles#skins"}
 ### Unlock the Constructobot skin
-**Constructobot** isn't bought: it unlocks for free when the game counts you at 100%.
+**Constructobot** isn't bought. The game unlocks it for free when you land on the Phoenix holding **14 trophies**: every trophy except **Omega Arsenal**. The check runs once, just after the Phoenix loads.
 
-1. Pause → **Special** → **Skins**. Look for Constructobot.
-2. If it's unlocked, select it once to check it's yours.
-3. If it's still locked, run through [the 100% check](step:56-cm-finale-checklist) below for anything missing. If nothing is, carry on: the [last step](step:56-cm-finale-second-cm) checks it again once the second Challenge Mode has started (skins carry over).
+1. Make sure you hold these 14: **Ratchet**, **Clank**, **Captain Qwark**, **Dr. Nefarious**, **Skrunch**, **Lawrence**, **Plumber**, **Courtney Gears**, **Al**, **Titanium Collector**, **Skill Master**, **Nano Finder**, **Annihilation Nation Champion** and **Friend of the Rangers**. The Trophy Room shows them.
+2. If the last of them came while you were already on the Phoenix, fly to any planet and come back, so the check runs again.
+3. Pause → **Special** → **Skins**: Constructobot shows as unlocked. Select it once to check it's yours.
 
 Done when: Constructobot shows as unlocked on the Skins screen.
 :::
 
-:::step{#56-cm-finale-wardrobe kind=achievement priority=required est=3m at="Skins screen" achievement="ra-huge-wardrobe" verify="Old School Ratchet comes only from an earlier-game save, which this guide doesn't use, and it's never sold. The achievement asks for every skin bought, so it should not need Old School Ratchet, but that isn't confirmed. If it hasn't unlocked with every buyable skin owned, record that it needs Old School Ratchet and exclude it. To be confirmed while playing" learn="hb:06-collectibles#skins"}
+:::step{#56-cm-finale-wardrobe kind=achievement priority=required est=3m at="Skins screen" achievement="ra-huge-wardrobe" verify="Old School Ratchet comes only from an earlier-game save, which this guide doesn't use, and it's never sold. The achievement asks for every skin bought, so it should not need Old School Ratchet, but that isn't confirmed. If it hasn't unlocked with every buyable skin owned, record that it needs Old School Ratchet and exclude it. RetroAchievements' trigger logic isn't in the local evidence (the saved set lists only titles and descriptions, and no player comment covers it). To be confirmed while playing" learn="hb:06-collectibles#skins"}
 ### Check every buyable skin is owned
 1. On the same **Skins** screen, check all seven bought skins are owned: **Snowman**, **Tuxedo Ratchet**, **Buginoid**, **Brainius** and **Robo Rooster** (6 Titanium Bolts each), **Trooper** and **Robo** (5 each). All 40 Titanium Bolts buy them.
 2. Buy any still locked.
@@ -30,7 +30,7 @@ Done when: Constructobot shows as unlocked on the Skins screen.
 Done when: all seven buyable skins show as owned.
 :::
 
-:::step{#56-cm-finale-legendary kind=achievement priority=required est=10m at="Pause menu and the hangar ship vendor" achievement="ra-legendary-lombax" verify="Whether RetroAchievements counts the skins, ship parts and items carried over from the story as part of this run isn't known, and whether it needs Old School Ratchet isn't either. If the list below is complete and it still hasn't unlocked after the final fight, record what's missing. To be confirmed while playing" learn="hb:11-challenge-mode-and-money#single-playthrough-achievements"}
+:::step{#56-cm-finale-legendary kind=achievement priority=required est=10m at="Pause menu and the hangar ship vendor" achievement="ra-legendary-lombax" verify="Whether RetroAchievements counts the skins, ship parts and items carried over from the story as part of this run isn't known, and whether it needs Old School Ratchet isn't either. If the list below is complete and it still hasn't unlocked after the final fight, record what's missing. RetroAchievements' trigger logic isn't in the local evidence (the saved set lists only titles and descriptions, and no player comment covers it). To be confirmed while playing" learn="hb:11-challenge-mode-and-money#single-playthrough-achievements"}
 ### Check the single-playthrough list for Legendary Lombax
 Legendary Lombax wants, in this one run: every trophy, every gadget and item that isn't tied to a mission, every skin and ship part bought, and every comic.
 

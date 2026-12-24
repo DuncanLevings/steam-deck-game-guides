@@ -13,3 +13,7 @@ Research pass 2026-12-23. Evidence: data.md T4/P2-8 (Infernox 1,000,000, x0.20, 
 
 ## S003 pass (2026-12-24)
 - Comic replay step links the story time-trial route as the quickest way through (S003 G0800). CM comics can be skipped (S003 L87-88): the step still says never skip.
+
+## Verify pass 2026-12-24 (game data)
+- `37-cm-comic-2-aquatos-crystal-check` settled: a new Challenge Mode reloads every per-level save block from the disc's default image, including the pickup-source nibble map 0x1BBE90 the crystals use, and doesn't restore it (data.md P3-3). The crystals come back every run. verify removed; step rewritten as a check that they're back.
+- Follow-up outside the verify step (not edited here): this phase's summary and intro, and the King Amoeboid step's line 'If a Sewer Crystal drops ... the crystals reset', still treat the reset as unknown; so does `44-cm-arena-sewers`.

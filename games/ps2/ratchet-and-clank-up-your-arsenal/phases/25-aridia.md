@@ -10,9 +10,9 @@ Aridia is one long Ranger battle, and its last part completes all 22 Ranger part
 
 ::area[Aridia: Operation Death Valley]{ends="you fly to Daxx"}
 
-::::step{#25-aridia-tyhrranoid-tunnels kind=achievement priority=required est=15m at="Part 1" collects="ranger-mission-aridia-the-tunnels-of-outpost-x12" achievement="ra-i-m-one-of-you-guys-i-swear" verify="No walkthrough covers this achievement. The plan reads 'as a tyhrranoid' as wearing the Tyhrra-Guise from the start of Part 1 until it ends; whether a replay of Part 1 also counts is unknown. To be confirmed while playing" learn="hb:08-rangers-and-vr#galactic-ranger-battles,hb:10-special-sections#the-tyhrra-guise"}
+::::step{#25-aridia-tyhrranoid-tunnels kind=achievement priority=required est=15m at="Part 1" collects="ranger-mission-aridia-the-tunnels-of-outpost-x12" achievement="ra-i-m-one-of-you-guys-i-swear" verify="No walkthrough covers this achievement. The plan reads 'as a tyhrranoid' as wearing the Tyhrra-Guise from the start of Part 1 until it ends; whether a replay of Part 1 also counts is unknown. RetroAchievements' trigger logic isn't in the local evidence (the saved set lists only titles and descriptions, and no player comment covers it). To be confirmed while playing" learn="hb:08-rangers-and-vr#galactic-ranger-battles,hb:10-special-sections#the-tyhrra-guise"}
 ### Walk Part 1 to the Hovership in the Tyhrra-Guise
-**The Tunnels of Outpost X12** pays about **10,000** (Ranger prizes here are one walkthrough's figures, not game data). The Ranger achievement for this planet asks you to finish the whole first mission as a Tyhrranoid, which means the **Tyhrra-Guise** on the whole time.
+**The Tunnels of Outpost X12** pays **10,000**. The Ranger achievement for this planet asks you to finish the whole first mission as a Tyhrranoid, which means the **Tyhrra-Guise** on the whole time.
 
 - In the disguise you can walk, jump and talk, nothing else. Pressing Square turns you back into Ratchet and spoils the attempt.
 - Enemies outside the disguise sections see straight through it, so you will be shot at and can't shoot back. Deaths here count toward the 50-death limit (see [The 50-death limit](hb:03-difficulty#the-50-death-limit)).
@@ -56,9 +56,9 @@ Done when: Part 1 has ended at the Hovership and you never turned back into Ratc
 Done when: Part 3 ends after the fifth four-eyed Tyhrranoid falls.
 ::::
 
-::::step{#25-aridia-reclaim-the-valley kind=collect priority=required est=25m at="Part 4" collects="ranger-mission-aridia-reclaim-the-valley,titanium-bolt-aridia-1,skill-point-zap-back-at-ya,skill-point-go-for-hang-time" achievement="ra-zap-back-at-ya,ra-go-for-hang-time" verify="RetroAchievements asks for 20 Refractor kills on Aridia, the skill point 10. Whether Part 4 holds 20 Mechs, and whether the count carries across parts, isn't recorded. To be confirmed while playing" learn="hb:06-collectibles#skill-points-and-cheats,hb:10-special-sections#turbo-slider-and-hovership"}
+::::step{#25-aridia-reclaim-the-valley kind=collect priority=required est=25m at="Part 4" collects="ranger-mission-aridia-reclaim-the-valley,titanium-bolt-aridia-1,skill-point-zap-back-at-ya,skill-point-go-for-hang-time" achievement="ra-zap-back-at-ya,ra-go-for-hang-time" verify="RetroAchievements asks for 20 Refractor kills on Aridia, the skill point 10. Whether Part 4 holds 20 Mechs, and whether the count carries across parts, isn't recorded, and RetroAchievements' counter logic isn't in the local evidence (the saved set lists only titles and descriptions). To be confirmed while playing" learn="hb:06-collectibles#skill-points-and-cheats,hb:10-special-sections#turbo-slider-and-hovership"}
 ### Take two skill points and the bridge bolt in Reclaim the Valley
-**Part 4** (about **25,000**) only ends when you activate the **four Auto-Turrets**, so do everything else first. Three goals here:
+**Part 4** (**25,000**) only ends when you activate the **four Auto-Turrets**, so do everything else first. Three goals here:
 
 - **Zap Back at Ya':** kill enemies with the **Refractor**: 10 for the skill point, **20** for the achievement. Only **Mechs** fire the kind of laser it reflects.
 - **Go for Hang Time:** 2 seconds of air on the **Turbo-Slider**.

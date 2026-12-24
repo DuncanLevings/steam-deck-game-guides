@@ -25,3 +25,6 @@ Written 2026-12-23 (Stage 4). Modelled on `games/ps2/ratchet-deadlocked/phases/0
 
 ## Handbook claims resting on one walkthrough (not game data)
 - Ranger prizes (S001), ship-part and paint prices (S001), free-refill methods (S001 C03E), weapons level faster on first planet visits (S001 C02C), Twins/Scorpio attack patterns (S001), vid-comic and Giant Clank and Turbo-Slider controls (S002), laser-sword and tutu codes (S001/S002), Museum passwords (S001).
+
+## Verify pass 2026-12-24 (game data)
+- `00-setup-saves` still open: text 1052 AUTOSAVE is filed among help-message titles; no code or table reference to it or to an auto-save trigger was found (data.md P3-7).

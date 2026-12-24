@@ -9,3 +9,6 @@ Research pass 2026-12-23, from the library only. Evidence: data.md T8 (multiplie
 
 ## Verify
 - `51-cm-ryno-riches-x40`: green crate spots on Koros in Challenge Mode. Tried: S001 story route (two crates on Koros, one on the Phoenix attack, one in Qwark's Hideout); S002 has no locations; RA comments none. Next: confirm on the first CM Koros run; the Phoenix and hideout crates are noted in phase 48 as alternatives.
+
+## Verify pass 2026-12-24 (game data)
+- `51-cm-ryno-riches-x40` settled: Koros's gameplay file places 2 green bolt-multiplier crates (class 0x1F7, uids 1096 and 160); per-level save data resets in each new Challenge Mode, so both are there on every run's first visit (data.md P3-6). Whether they return on a second visit in one run is not traced; the step doesn't rely on it.

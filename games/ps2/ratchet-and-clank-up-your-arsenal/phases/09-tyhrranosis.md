@@ -85,14 +85,14 @@ Done when: the Titanium Bolt is collected (1 of 2 here).
 Done when: the second turret is destroyed.
 :::
 
-:::step{#09-tyhrranosis-vendor kind=prep priority=recommended est=3m at="At the Weapons Vendor up the north road" achievement="ra-jrpg-means-junior-rocket-propelled-grenade,ra-iron-man" grants="The Annihilator, a heavy rocket launcher for the boss here and every later one, and the Holo Shield Glove, which throws down cover" ifSkipped="Buy them at any later vendor; the boss here takes longer without the Annihilator, and Daxx is much harder without the Holo Shield" affects="09-tyhrranosis-momma" verify="S001 lists the Holo Shield Glove only after Momma Tyhrranoid is beaten; S002 lists it on Tyhrranosis without saying when, and the game data shows it needs its own unlock flag that wasn't traced. If it isn't for sale here, buy it at the vendor after the boss or on the Phoenix. To be confirmed while playing" learn="hb:04-weapons#buying-order-and-money-in-the-story"}
-### Buy the Annihilator and the Holo Shield Glove
+:::step{#09-tyhrranosis-vendor kind=prep priority=recommended est=3m at="At the Weapons Vendor up the north road" achievement="ra-jrpg-means-junior-rocket-propelled-grenade,ra-iron-man" grants="The Annihilator, a heavy rocket launcher for the boss here and every later one, and the Holo Shield Glove, which throws down cover" ifSkipped="Buy them at any later vendor; the boss here takes longer without the Annihilator, and Daxx is much harder without the Holo Shield" affects="09-tyhrranosis-momma" learn="hb:04-weapons#buying-order-and-money-in-the-story"}
+### Buy the Annihilator now, the Holo Shield Glove after the boss
 1. Return to the Turbo-Slider and drive **north** up the road until you reach the **Weapons Vendor**.
 2. Buy the **[Annihilator](db:weapons/item-63-annihilator)** for **150,000** if you can.
-3. Buy the **[Holo Shield Glove](db:weapons/item-103-holo-shield-glove)** for **30,000** if it's listed.
-4. Refill everything, the Flux Rifle included.
+3. Refill everything, the Flux Rifle included.
+4. The **[Holo Shield Glove](db:weapons/item-103-holo-shield-glove)** (**30,000**) isn't on sale yet: the game adds it to every Weapons Vendor only when Momma Tyhrranoid dies. Buy it at the first vendor you reach after her, and at the latest on Daxx before you set off.
 
-Done when: both are bought, or you're short and will buy them as soon as you can (the Holo Shield before Daxx).
+Done when: the Annihilator is bought (or you're short and will buy it as soon as you can), and the Holo Shield Glove is bought at the first vendor after the boss.
 :::
 
 :::step{#09-tyhrranosis-underground-turret kind=story priority=required est=10m at="Down the round lift by the vendor"}

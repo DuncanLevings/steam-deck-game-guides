@@ -52,8 +52,8 @@ Where it comes from, in the order the guide uses it:
 
 1. **Arena first wins at ×10:** 4,400,000 for all 31, Qwarktastic Battle alone 2,000,000. Spread through the replay as each challenge opens ([Prizes and repeat pay](hb:07-annihilation-nation#prizes-and-repeat-pay)).
 2. **VR first wins at ×20:** 120,000 early on the Phoenix.
-3. **Sewer Crystals at 20,000 each:** about 2,000,000 if they've reappeared ([Sewer Crystals](hb:06-collectibles#sewer-crystals)).
-4. **Ranger battles**, which the walkthroughs say pay much more in Challenge Mode.
+3. **Sewer Crystals at 20,000 each:** about 2,000,000; every new Challenge Mode puts them back ([Sewer Crystals](hb:06-collectibles#sewer-crystals)).
+4. **Ranger battles** at 3.5 to 15 times the story prizes: 1,832,000 for every part's first clear ([Galactic Ranger battles](hb:08-rangers-and-vr#galactic-ranger-battles)).
 5. **Enemy drops with the multiplier running**, on every planet. This is what covers the rest.
 
 **Order of spending:** Infernox first (it makes the early planets survivable), then Megas **cheapest first**, and fight with the weapons whose Megas you already own: kill XP a weapon earns at V5 is lost when its Mega is bought, because buying it starts the XP again. **Hold 5,000,000 once before buying the RY3NO**, then buy it.

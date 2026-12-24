@@ -2,11 +2,11 @@
 id: 37-cm-comic-2-aquatos
 title: "CM: Infernox, comic 2 and Aquatos"
 spoilerTitle: "Challenge Mode 4"
-summary: "Buy Infernox for the 30th skill point and the Skill Master trophy, buy every ship upgrade, play comic 2 again, replay Aquatos and check whether the Sewer Crystals came back."
+summary: "Buy Infernox for the 30th skill point and the Skill Master trophy, buy every ship upgrade, play comic 2 again, replay Aquatos and confirm the Sewer Crystals are back (a new Challenge Mode resets them)."
 est: 80m
 ---
 
-Infernox is the last skill point, which completes Skill Master and unlocks the last two ship paints. Then comic 2 for the one-playthrough count, and Aquatos, where the sewers show whether the crystals reset.
+Infernox is the last skill point, which completes Skill Master and unlocks the last two ship paints. Then comic 2 for the one-playthrough count, and Aquatos, where the sewers confirm the crystals are back: a new Challenge Mode restores them.
 
 ::area[Starship Phoenix]{ends="you fly to Aquatos"}
 
@@ -55,7 +55,7 @@ Done when: comic 2 is finished (two of seven this run) and the next mission poin
 1. Ride the platform down and follow **Skidd**, opening doors for him with the floor buttons. Shoot **Amoeboids** until their smallest form dies; kill the flying **Robot Guards** first in each room.
 2. In the first room, break the green **multiplier crate** on the right before the crates across the room.
 3. Swim the first pool, then kill the **King Amoeboid** in the tunnel behind the green barrier: it has a strong poison attack.
-4. If a **Sewer Crystal** drops when it dies, the crystals reset in Challenge Mode. Note it for the check at the Waterworker.
+4. It should drop a **Sewer Crystal**, since a new Challenge Mode puts every crystal back; that confirms the sweep in the arena-and-sewers phase will pay.
 5. Swim the second pool (outrun the mines with **R1**), kill the second King Amoeboid, and ride on past Slim Cognito's box to the submarine. You own his weapons already.
 
 Done when: the submarine takes you to Nefarious' base.
@@ -84,15 +84,13 @@ Clank and Ratchet in the Tyhrra-Guise take turns. Neither section has combat if 
 Done when: you land by the Waterworker in the sewers.
 ::::
 
-:::step{#37-cm-comic-2-aquatos-crystal-check kind=info priority=required est=7m at="At the Waterworker" learn="hb:06-collectibles#sewer-crystals" verify="Whether the Sewer Crystals reset in Challenge Mode isn't settled: the game data shows their counters aren't among what a new Challenge Mode game keeps, so they very likely do, but this hasn't been seen in play. To be confirmed while playing"}
-### Check whether the Sewer Crystals came back
-The Waterworker pays **20,000** a crystal in Challenge Mode, ten times the story price, so a full set is worth about 2,000,000 if they reset.
+:::step{#37-cm-comic-2-aquatos-crystal-check kind=info priority=required est=7m at="At the Waterworker" learn="hb:06-collectibles#sewer-crystals"}
+### Check the Sewer Crystals are back
+Every new Challenge Mode puts all the Sewer Crystals back, and the Waterworker pays **20,000** a crystal, ten times the story price: about 2,000,000 for the full set.
 
-1. Sell any crystals you're holding (the two King Amoeboids drop one each if they reset).
-2. Pause → **Items** → **Sewer Crystals**: read **Remain**. Your **Map-O-Matic** also marks every crystal still out there on the sewer map.
-3. **Remain above 0:** they reset. The full sweep waits until the Gravity Boots are back, in the arena rounds and sewers phase.
-4. **Remain 0 and no crystals on the map:** they didn't reset. Skip that sweep later; the arena first wins cover the money.
-5. Walk to the submarine and ride it back to your ship.
+1. Sell any crystals you're holding (the two King Amoeboids drop one each).
+2. Pause → **Items** → **Sewer Crystals**: **Remain** should read above 0, and your **Map-O-Matic** marks every crystal on the sewer map. The full sweep waits until the Gravity Boots are back, in the arena rounds and sewers phase.
+3. Walk to the submarine and ride it back to your ship.
 
-Done when: you know whether the crystals reset, and you're back at your ship.
+Done when: you've seen the crystals are back, and you're back at your ship.
 :::

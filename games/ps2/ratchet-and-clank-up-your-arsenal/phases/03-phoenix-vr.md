@@ -19,13 +19,13 @@ The Phoenix is your base for the whole game. Win the eight VR Deck challenges fo
 Done when: the briefing ends and Marcadia is on your galactic map.
 :::
 
-:::step{#03-phoenix-vr-tour kind=prep priority=required est=5m at="After the briefing" learn="hb:02-basics#planets-missions-and-the-phoenix" verify="The ship part prices come from one walkthrough only (2,000 per wing, 4,000 per nose); the game data didn't settle them. To be confirmed while playing"}
+:::step{#03-phoenix-vr-tour kind=prep priority=required est=5m at="After the briefing" learn="hb:02-basics#planets-missions-and-the-phoenix"}
 ### Find the Phoenix's vendors, VR Deck and Trophy Room
 The map (Select) marks the vendors. Walk round once so you know where everything is:
 
 1. **Weapons vendor**: sells weapons and ammo. Here only, Square on a weapon tests it in VR before you buy.
 2. **Armour vendor**, on the east side: one armour upgrade at a time.
-3. **Ship vendor**, left of the hangar entrance near your ship: wings, noses and paint jobs, all cosmetic. Most paints unlock with skill points. Leave it for now: the story cleanup buys everything.
+3. **Ship vendor**, left of the hangar entrance near your ship: wings (2,000 each), noses (4,000 each) and paint jobs, all cosmetic. Most paints unlock with skill points. Leave it for now: the story cleanup buys everything.
 4. **VR Deck**: from your quarters, the first door on the right. Step on the machine and press Triangle.
 5. **VG-9000** in your quarters plays Qwark vid-comics once you have one.
 6. **Trophy Room**: shows trophies; Triangle opens the viewer.

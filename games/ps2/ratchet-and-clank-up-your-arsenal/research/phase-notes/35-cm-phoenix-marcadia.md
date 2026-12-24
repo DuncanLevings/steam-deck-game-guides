@@ -10,3 +10,6 @@ Research pass 2026-12-23. Evidence: S001 M06-M11 (L1323-1716: Phoenix, VR order 
 
 ## verify
 - `35-cm-phoenix-marcadia-iron-shield-replay`: Ranger pay in CM (first and repeat) is not decoded; only S001 L7063 "pay a lot more". Tried: data.md P2-3 (mission scripts per level, no table). Next: read the prize on the first CM clear.
+
+## Verify pass 2026-12-24 (game data)
+- `35-cm-phoenix-marcadia-iron-shield-replay` settled: Ranger pay rule (data.md P3-2) multiplies Marcadia's prizes by 15 in Challenge Mode (45,000-135,000, 450,000 total); first replay a third (150,000 for all five), later a tenth, rounded down to 100. Counts reset each new Challenge Mode (P3-3). verify removed; grants and text updated.

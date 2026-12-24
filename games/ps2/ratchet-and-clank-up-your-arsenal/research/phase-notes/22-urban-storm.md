@@ -14,3 +14,6 @@ Written 2026-12-23 (Stage 4).
 
 ## verify
 1. `22-urban-storm-countdown`: all five prizes (S001 only; Ranger scripts not decoded, data.md P2-3).
+
+## Verify pass 2026-12-24 (game data)
+- `22-urban-storm-countdown` settled: the five prizes (10,000, 35,000, 20,000, 15,000, 20,000) are in the Kerwan ranger-missions gameplay file (level 26, part records at 0x1FB8CC, +0x54), data.md P3-2. verify removed.

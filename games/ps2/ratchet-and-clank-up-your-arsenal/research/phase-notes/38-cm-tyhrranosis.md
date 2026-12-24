@@ -10,3 +10,6 @@ Research pass 2026-12-23. Evidence: S001 M18-M25 (L2278-2625: generators, four t
 
 ## verify
 - `38-cm-tyhrranosis-island-strike`: Ranger pay in CM, as in 35.
+
+## Verify pass 2026-12-24 (game data)
+- `38-cm-tyhrranosis-island-strike` settled: Island Strike's prizes are in the Tyhrranosis ranger-missions gameplay file (level 29); in Challenge Mode they're x7 (56,000 / 84,000 / 112,000 / 140,000 = 392,000), data.md P3-2. verify removed; grants and text updated.
