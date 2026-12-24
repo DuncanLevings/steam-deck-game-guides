@@ -3,7 +3,7 @@
 Stage 1 complete (owner, 2026-12-24).
 
 - **Edition / version / DLC:** Nintendo 3DS remake, USA release. No DLC exists. Region/language: USA, English. The exact cartridge/eShop revision is read from the owner's dump in Stage 2 (`research/data.md`) and pinned there; Project Restoration's build is matched to it.
-- **Game data:** the owner will supply their own dump, a decrypted .3ds or CIA made with GodMode9 (an encrypted legit CIA can't be read). Stage 2 decodes it first (`research/data.md`): hash, revision, tools and validated tables. ROMs and keys are never downloaded; decoded files, the dump and in-game text are never committed.
+- **Game data:** owner dump received 2026-12-24: USA cartridge image, decrypted (NoCrypto), remaster version 0 (`research/data.md` DATA-001). Stage 2 decodes it first (`research/data.md`): hash, revision, tools and validated tables. ROMs and keys are never downloaded; decoded files, the dump and in-game text are never committed.
 - **Runtime:** agent researches and recommends at the gate (draft: Azahar). Dual-screen layout chosen per `docs/agents/research-and-sourcing.md` → Dual-screen systems.
 - **Mods planned:** **Project Restoration** as an in-app toggle (slate-approved enhancement); the owner plays with it on. Vanilla and Restoration both supported; Restoration-only movement, control and boss tactics sit behind `when="mod:project-restoration"`. Stage 2 checks the Restoration build against the owner's revision on Azahar before locking it.
 - **Already tested on the Steam Deck?:** no (agent researches compatibility)
