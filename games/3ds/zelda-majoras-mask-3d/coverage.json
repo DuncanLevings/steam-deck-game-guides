@@ -1,4 +1,2195 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "mask-deku",
+      "group": "Masks",
+      "name": "Deku Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-goron",
+      "group": "Masks",
+      "name": "Goron Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-zora",
+      "group": "Masks",
+      "name": "Zora Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-fierce-deity",
+      "group": "Masks",
+      "name": "Fierce Deity's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-great-fairy",
+      "group": "Masks",
+      "name": "Great Fairy's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-blast",
+      "group": "Masks",
+      "name": "Blast Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-bremen",
+      "group": "Masks",
+      "name": "Bremen Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-bunny-hood",
+      "group": "Masks",
+      "name": "Bunny Hood",
+      "steps": []
+    },
+    {
+      "id": "mask-kafei",
+      "group": "Masks",
+      "name": "Kafei's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-keaton",
+      "group": "Masks",
+      "name": "Keaton Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-couples",
+      "group": "Masks",
+      "name": "Couple's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-all-night",
+      "group": "Masks",
+      "name": "All-Night Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-kamaro",
+      "group": "Masks",
+      "name": "Kamaro's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-scents",
+      "group": "Masks",
+      "name": "Mask of Scents",
+      "steps": []
+    },
+    {
+      "id": "mask-truth",
+      "group": "Masks",
+      "name": "Mask of Truth",
+      "steps": []
+    },
+    {
+      "id": "mask-don-gero",
+      "group": "Masks",
+      "name": "Don Gero's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-postman-hat",
+      "group": "Masks",
+      "name": "Postman's Hat",
+      "steps": []
+    },
+    {
+      "id": "mask-romani",
+      "group": "Masks",
+      "name": "Romani's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-troupe-leader",
+      "group": "Masks",
+      "name": "Troupe Leader's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-garo",
+      "group": "Masks",
+      "name": "Garo's Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-captains-hat",
+      "group": "Masks",
+      "name": "Captain's Hat",
+      "steps": []
+    },
+    {
+      "id": "mask-stone",
+      "group": "Masks",
+      "name": "Stone Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-gibdo",
+      "group": "Masks",
+      "name": "Gibdo Mask",
+      "steps": []
+    },
+    {
+      "id": "mask-giant",
+      "group": "Masks",
+      "name": "Giant's Mask",
+      "steps": []
+    },
+    {
+      "id": "hp-clock-tower-ledge",
+      "group": "Pieces of Heart",
+      "name": "South Clock Town, Clock Tower ledge",
+      "steps": []
+    },
+    {
+      "id": "hp-nct-tree",
+      "group": "Pieces of Heart",
+      "name": "North Clock Town, tree by the slide",
+      "steps": []
+    },
+    {
+      "id": "hp-deku-playground",
+      "group": "Pieces of Heart",
+      "name": "Deku Scrub Playground, three days",
+      "steps": []
+    },
+    {
+      "id": "hp-inn-toilet-hand",
+      "group": "Pieces of Heart",
+      "name": "Stock Pot Inn toilet hand",
+      "steps": []
+    },
+    {
+      "id": "hp-swordsman-school",
+      "group": "Pieces of Heart",
+      "name": "Swordsman's School expert course",
+      "steps": []
+    },
+    {
+      "id": "hp-postman-counting",
+      "group": "Pieces of Heart",
+      "name": "Postman's 10-second count",
+      "steps": []
+    },
+    {
+      "id": "hp-bank-5000",
+      "group": "Pieces of Heart",
+      "name": "Bank, 5,000 rupees banked",
+      "steps": []
+    },
+    {
+      "id": "hp-tf-peahat-grotto",
+      "group": "Pieces of Heart",
+      "name": "Termina Field, Peahat grotto",
+      "steps": []
+    },
+    {
+      "id": "hp-tf-dodongo-grotto",
+      "group": "Pieces of Heart",
+      "name": "Termina Field, Dodongo grotto",
+      "steps": []
+    },
+    {
+      "id": "hp-rosa-sisters",
+      "group": "Pieces of Heart",
+      "name": "Rosa Sisters, West Clock Town",
+      "steps": []
+    },
+    {
+      "id": "hp-swamp-road-tree",
+      "group": "Pieces of Heart",
+      "name": "Road to Southern Swamp, tree",
+      "steps": []
+    },
+    {
+      "id": "hp-deku-palace-garden",
+      "group": "Pieces of Heart",
+      "name": "Deku Palace, west garden",
+      "steps": []
+    },
+    {
+      "id": "hp-pictograph-contest",
+      "group": "Pieces of Heart",
+      "name": "Swamp Tourist Center pictograph contest",
+      "steps": []
+    },
+    {
+      "id": "hp-tourist-center-roof",
+      "group": "Pieces of Heart",
+      "name": "Swamp Tourist Center roof",
+      "steps": []
+    },
+    {
+      "id": "hp-woodfall-platform-chest",
+      "group": "Pieces of Heart",
+      "name": "Woodfall, chest on a platform",
+      "steps": []
+    },
+    {
+      "id": "hp-town-gallery-perfect",
+      "group": "Pieces of Heart",
+      "name": "Town Shooting Gallery, perfect 50",
+      "steps": []
+    },
+    {
+      "id": "hp-swamp-gallery",
+      "group": "Pieces of Heart",
+      "name": "Swamp Shooting Gallery, 2,180+",
+      "steps": []
+    },
+    {
+      "id": "hp-honey-darling",
+      "group": "Pieces of Heart",
+      "name": "Honey & Darling, three days",
+      "steps": []
+    },
+    {
+      "id": "hp-gossip-stones",
+      "group": "Pieces of Heart",
+      "name": "Four Gossip Stone grottos, one colour",
+      "steps": []
+    },
+    {
+      "id": "hp-doggy-race",
+      "group": "Pieces of Heart",
+      "name": "Doggy Racetrack, 150 rupees won",
+      "steps": []
+    },
+    {
+      "id": "hp-goron-village-ledge",
+      "group": "Pieces of Heart",
+      "name": "Goron Village ledge",
+      "steps": []
+    },
+    {
+      "id": "hp-treasure-chest-goron",
+      "group": "Pieces of Heart",
+      "name": "Treasure Chest Shop as Goron",
+      "steps": []
+    },
+    {
+      "id": "hp-graveyard-night-2",
+      "group": "Pieces of Heart",
+      "name": "Beneath the Graveyard, Night 2",
+      "steps": []
+    },
+    {
+      "id": "hp-graveyard-night-3",
+      "group": "Pieces of Heart",
+      "name": "Dampé's digging, Night 3",
+      "steps": []
+    },
+    {
+      "id": "hp-pirates-sewer-cage",
+      "group": "Pieces of Heart",
+      "name": "Pirates' Fortress sewer cage",
+      "steps": []
+    },
+    {
+      "id": "hp-pinnacle-rock",
+      "group": "Pieces of Heart",
+      "name": "Pinnacle Rock sea snakes",
+      "steps": []
+    },
+    {
+      "id": "hp-tf-beehive-grotto",
+      "group": "Pieces of Heart",
+      "name": "Termina Field, beehive grotto (west boulder)",
+      "steps": []
+    },
+    {
+      "id": "hp-snowhead-road-pillar",
+      "group": "Pieces of Heart",
+      "name": "Road to Snowhead, pillar",
+      "steps": []
+    },
+    {
+      "id": "hp-great-bay-ledge",
+      "group": "Pieces of Heart",
+      "name": "Great Bay Coast, cliff ledge",
+      "steps": []
+    },
+    {
+      "id": "hp-marine-lab-fish",
+      "group": "Pieces of Heart",
+      "name": "Marine Research Lab, feed the fish",
+      "steps": []
+    },
+    {
+      "id": "hp-zora-cape-like-like",
+      "group": "Pieces of Heart",
+      "name": "Zora Cape, Like Like by the waterfall",
+      "steps": []
+    },
+    {
+      "id": "hp-beaver-race-2",
+      "group": "Pieces of Heart",
+      "name": "Beaver brothers, second race",
+      "steps": []
+    },
+    {
+      "id": "hp-oceanside-mask-order",
+      "group": "Pieces of Heart",
+      "name": "Oceanside Spider House, mask order",
+      "steps": []
+    },
+    {
+      "id": "hp-zora-hall-lulu-room",
+      "group": "Pieces of Heart",
+      "name": "Zora Hall, Lulu's room ledge",
+      "steps": []
+    },
+    {
+      "id": "hp-ikana-canyon-ledge",
+      "group": "Pieces of Heart",
+      "name": "Ikana Canyon ledge",
+      "steps": []
+    },
+    {
+      "id": "hp-telescope-scrub",
+      "group": "Pieces of Heart",
+      "name": "Business Scrub in the field hole",
+      "steps": []
+    },
+    {
+      "id": "hp-grandma-carnival",
+      "group": "Pieces of Heart",
+      "name": "Anju's Grandmother, carnival story",
+      "steps": []
+    },
+    {
+      "id": "hp-grandma-giants",
+      "group": "Pieces of Heart",
+      "name": "Anju's Grandmother, giants story",
+      "steps": []
+    },
+    {
+      "id": "hp-zora-hall-evan",
+      "group": "Pieces of Heart",
+      "name": "Zora Hall, Evan's song",
+      "steps": []
+    },
+    {
+      "id": "hp-fisherman-jumping",
+      "group": "Pieces of Heart",
+      "name": "Fisherman's jumping game",
+      "steps": []
+    },
+    {
+      "id": "hp-frog-choir",
+      "group": "Pieces of Heart",
+      "name": "Frog choir, spring Mountain Village",
+      "steps": []
+    },
+    {
+      "id": "hp-goron-road-spring-chest",
+      "group": "Pieces of Heart",
+      "name": "Road to Goron Village, underwater chest",
+      "steps": []
+    },
+    {
+      "id": "hp-spirit-house",
+      "group": "Pieces of Heart",
+      "name": "Spirit House, Poe sisters",
+      "steps": []
+    },
+    {
+      "id": "hp-ikana-castle-roof",
+      "group": "Pieces of Heart",
+      "name": "Ikana Castle roof",
+      "steps": []
+    },
+    {
+      "id": "hp-secret-shrine",
+      "group": "Pieces of Heart",
+      "name": "Secret Shrine",
+      "steps": []
+    },
+    {
+      "id": "hp-postman-hat-mailbox",
+      "group": "Pieces of Heart",
+      "name": "First mailbox opened with the Postman's Hat",
+      "steps": []
+    },
+    {
+      "id": "hp-keaton-quiz",
+      "group": "Pieces of Heart",
+      "name": "Keaton quiz",
+      "steps": []
+    },
+    {
+      "id": "hp-mayor-couples-mask",
+      "group": "Pieces of Heart",
+      "name": "Mayor's meeting with the Couple's Mask",
+      "steps": []
+    },
+    {
+      "id": "hp-moon-odolwa-trial",
+      "group": "Pieces of Heart",
+      "name": "Moon, Odolwa child's trial",
+      "steps": []
+    },
+    {
+      "id": "hp-moon-goht-trial",
+      "group": "Pieces of Heart",
+      "name": "Moon, Goht child's trial",
+      "steps": []
+    },
+    {
+      "id": "hp-moon-gyorg-trial",
+      "group": "Pieces of Heart",
+      "name": "Moon, Gyorg child's trial",
+      "steps": []
+    },
+    {
+      "id": "hp-moon-twinmold-trial",
+      "group": "Pieces of Heart",
+      "name": "Moon, Twinmold child's trial",
+      "steps": []
+    },
+    {
+      "id": "hc-odolwa",
+      "group": "Heart Containers",
+      "name": "Heart Container: Odolwa",
+      "steps": []
+    },
+    {
+      "id": "hc-goht",
+      "group": "Heart Containers",
+      "name": "Heart Container: Goht",
+      "steps": []
+    },
+    {
+      "id": "hc-gyorg",
+      "group": "Heart Containers",
+      "name": "Heart Container: Gyorg",
+      "steps": []
+    },
+    {
+      "id": "hc-twinmold",
+      "group": "Heart Containers",
+      "name": "Heart Container: Twinmold",
+      "steps": []
+    },
+    {
+      "id": "remains-odolwa",
+      "group": "Boss Remains",
+      "name": "Odolwa's Remains",
+      "steps": []
+    },
+    {
+      "id": "remains-goht",
+      "group": "Boss Remains",
+      "name": "Goht's Remains",
+      "steps": []
+    },
+    {
+      "id": "remains-gyorg",
+      "group": "Boss Remains",
+      "name": "Gyorg's Remains",
+      "steps": []
+    },
+    {
+      "id": "remains-twinmold",
+      "group": "Boss Remains",
+      "name": "Twinmold's Remains",
+      "steps": []
+    },
+    {
+      "id": "song-time",
+      "group": "Songs",
+      "name": "Song of Time",
+      "steps": []
+    },
+    {
+      "id": "song-healing",
+      "group": "Songs",
+      "name": "Song of Healing",
+      "steps": []
+    },
+    {
+      "id": "song-soaring",
+      "group": "Songs",
+      "name": "Song of Soaring",
+      "steps": []
+    },
+    {
+      "id": "song-sonata",
+      "group": "Songs",
+      "name": "Sonata of Awakening",
+      "steps": []
+    },
+    {
+      "id": "song-goron-lullaby",
+      "group": "Songs",
+      "name": "Goron Lullaby",
+      "steps": []
+    },
+    {
+      "id": "song-epona",
+      "group": "Songs",
+      "name": "Epona's Song",
+      "steps": []
+    },
+    {
+      "id": "song-bossa-nova",
+      "group": "Songs",
+      "name": "New Wave Bossa Nova",
+      "steps": []
+    },
+    {
+      "id": "song-storms",
+      "group": "Songs",
+      "name": "Song of Storms",
+      "steps": []
+    },
+    {
+      "id": "song-elegy",
+      "group": "Songs",
+      "name": "Elegy of Emptiness",
+      "steps": []
+    },
+    {
+      "id": "song-oath",
+      "group": "Songs",
+      "name": "Oath to Order",
+      "steps": []
+    },
+    {
+      "id": "song-inverted-time",
+      "group": "Songs",
+      "name": "Inverted Song of Time",
+      "steps": []
+    },
+    {
+      "id": "song-double-time",
+      "group": "Songs",
+      "name": "Song of Double Time",
+      "steps": []
+    },
+    {
+      "id": "sf-clock-town",
+      "group": "Stray Fairies: Clock Town",
+      "name": "Clock Town Stray Fairy",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-01",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 01: entrance room, middle platform",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-02",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 02: chest reached by a Deku flower",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-03",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 03: Deku Baba in the main room",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-04",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 04: pots in a main-room corner",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-05",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 05: Skulltula in the bridge room",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-06",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 06: chest after the Black Boe room",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-07",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 07: north-east corner of the lower flower maze (3DS)",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-08",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 08: north end of the main room",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-09",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 09: beehive (3DS: upper level of the flower room)",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-10",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 10: switch that spawns a south chest",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-11",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 11: beehive in the bridge room",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-12",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 12: bubble at the back left of the last room",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-13",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 13: east alcove",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-14",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 14: higher up on the east side",
+      "steps": []
+    },
+    {
+      "id": "sf-wf-15",
+      "group": "Stray Fairies: Woodfall Temple",
+      "name": "Woodfall Stray Fairy 15: west side",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-01",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 01: bubble right of the bridge",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-02",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 02: middle pillar",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-03",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 03: by the map room",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-04",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 04: small chest behind a false wall, pillar room",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-05",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 05: ceiling bubble in the White Boe room (Lens)",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-06",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 06: basement lava switch chest",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-07",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 07: chest after three Freezards (3DS: east end)",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-08",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 08: crate on a pillar (bomb)",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-09",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 09: switch and block chest",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-10",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 10: chest behind the block door",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-11",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 11: invisible platforms, Bombchu room (Lens)",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-12",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 12: cubby in the Eeno room (Lens)",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-13",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 13: first Dinolfos",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-14",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 14: second Dinolfos",
+      "steps": []
+    },
+    {
+      "id": "sf-sh-15",
+      "group": "Stray Fairies: Snowhead Temple",
+      "name": "Snowhead Stray Fairy 15: hidden cubby below the central pillar (Lens)",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-01",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 01: four-torch chest",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-02",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 02: under the entry platform",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-03",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 03: upper ledge by a Skulltula",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-04",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 04: barrel up the ladder, central chamber",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-05",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 05: jar at the bottom centre",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-06",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 06: pots in the map room",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-07",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 07: Bio Deku Baba room chest",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-08",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 08: jar in the compass room",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-09",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 09: upper chest after the first green switch",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-10",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 10: chest beyond the gear via the torch platform",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-11",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 11: north alcove chest (freeze the waterfall)",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-12",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 12: barrel under the see-saw",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-13",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 13: fenced chest via the green pipes",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-14",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 14: bubble in the exit passage",
+      "steps": []
+    },
+    {
+      "id": "sf-gb-15",
+      "group": "Stray Fairies: Great Bay Temple",
+      "name": "Great Bay Stray Fairy 15: bubble under the final room's central platform",
+      "steps": []
+    },
+    {
+      "id": "sf-st-01",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 01: eye-switch chest, entrance",
+      "steps": []
+    },
+    {
+      "id": "sf-st-02",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 02: ceiling Hookshot chest, switch and bridge room",
+      "steps": []
+    },
+    {
+      "id": "sf-st-03",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 03: sun-face chest, mirror room",
+      "steps": []
+    },
+    {
+      "id": "sf-st-04",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 04: alcove behind the sun block",
+      "steps": []
+    },
+    {
+      "id": "sf-st-05",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 05: hot-air room chest (pound the switch first)",
+      "steps": []
+    },
+    {
+      "id": "sf-st-06",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 06: second hot-air room chest",
+      "steps": []
+    },
+    {
+      "id": "sf-st-07",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 07: Eyegore chest, inverted bridge room",
+      "steps": []
+    },
+    {
+      "id": "sf-st-08",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 08: sun face at the inverted entrance",
+      "steps": []
+    },
+    {
+      "id": "sf-st-09",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 09: frozen eye switch chest, air room",
+      "steps": []
+    },
+    {
+      "id": "sf-st-10",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 10: statue on a switch holds the flames off the chest",
+      "steps": []
+    },
+    {
+      "id": "sf-st-11",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 11: Wizrobe chest",
+      "steps": []
+    },
+    {
+      "id": "sf-st-12",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 12: upright entrance lower chest (after the inverted crystal switch)",
+      "steps": []
+    },
+    {
+      "id": "sf-st-13",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 13: sun block and Beamos chest, upright bridge room",
+      "steps": []
+    },
+    {
+      "id": "sf-st-14",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 14: water room chest spawned earlier",
+      "steps": []
+    },
+    {
+      "id": "sf-st-15",
+      "group": "Stray Fairies: Stone Tower Temple",
+      "name": "Stone Tower Stray Fairy 15: under the Hiploop bridge",
+      "steps": []
+    },
+    {
+      "id": "gf-magic",
+      "group": "Great Fairy gifts",
+      "name": "Magic meter (Great Fairy of Magic)",
+      "steps": []
+    },
+    {
+      "id": "gf-double-magic",
+      "group": "Great Fairy gifts",
+      "name": "Doubled magic meter (Woodfall fountain)",
+      "steps": []
+    },
+    {
+      "id": "gf-spin-attack",
+      "group": "Great Fairy gifts",
+      "name": "Stronger spin attack (Snowhead fountain)",
+      "steps": []
+    },
+    {
+      "id": "gf-double-defense",
+      "group": "Great Fairy gifts",
+      "name": "Double Defense (Zora Cape fountain)",
+      "steps": []
+    },
+    {
+      "id": "gf-great-fairy-sword",
+      "group": "Great Fairy gifts",
+      "name": "Great Fairy's Sword (Ikana Canyon fountain)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-01",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 01: entrance, water at the foot of the ramp",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-02",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 02: entrance, north-east pillar",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-03",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 03: entrance, jar left of the ramp",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-04",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 04: entrance, soft soil by the east wall (bugs)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-05",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 05: entrance, soft soil by the west wall (bugs)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-06",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 06: tombstone room, crate third from left (north-west)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-07",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 07: tombstone room, south-west crate",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-08",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 08: tombstone room, north-east boulder (bean and lily ride)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-09",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 09: tombstone room, on the tombstone (upper floor)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-10",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 10: tombstone room, behind a torch (upper floor)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-11",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 11: main room upper floor, north-west pillar",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-12",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 12: main room upper floor, north wall (Deku flower)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-13",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 13: main room upper floor, south-east soft soil (bugs)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-14",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 14: jar room, first beehive",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-15",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 15: jar room, second beehive",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-16",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 16: jar room, northern pot",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-17",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 17: jar room, second-southernmost pot",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-18",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 18: jar room, pots at the south end",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-19",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 19: jar room, vines in the north alcove",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-20",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 20: jar room, upper-ledge wall (wake the Deku with the Sonata)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-21",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 21: golden room, north beehive",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-22",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 22: golden room, north-east pillar",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-23",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 23: golden room, ladder after the crystal switch",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-24",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 24: golden room, west end (bean and spring water)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-25",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 25: tree room, north-east beehive",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-26",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 26: tree room, roll into the tree (1 of 3)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-27",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 27: tree room, roll into the tree (2 of 3)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-28",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 28: tree room, roll into the tree (3 of 3)",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-29",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 29: tree room, grass on the west side",
+      "steps": []
+    },
+    {
+      "id": "gs-swamp-30",
+      "group": "Gold Skulltulas: Swamp Spider House",
+      "name": "Swamp Spider House 30: tree room, perimeter grass",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-01",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 01: entry ramp (1 of 2)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-02",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 02: entry ramp (2 of 2)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-03",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 03: lower entrance, behind the ceiling web (fire)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-04",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 04: library, behind the west push bookcase (1 of 2)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-05",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 05: library, behind the west push bookcase (2 of 2)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-06",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 06: library, behind the pulled-apart north shelving",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-07",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 07: library, behind the north-west Skull Kid painting",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-08",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 08: library, north ceiling",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-09",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 09: library, top of the south-east bookshelf",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-10",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 10: library, behind the south-west painting",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-11",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 11: stairwell, first jar",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-12",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 12: stairwell, webbed last jar",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-13",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 13: stairwell, wall",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-14",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 14: stairwell, rafters",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-15",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 15: stairwell, crevice between floors",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-16",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 16: stairwell, jar by the door",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-17",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 17: stairwell, hole behind the webbed crates",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-18",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 18: stairwell, top jar on the crates",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-19",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 19: stairwell, mask on the wall",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-20",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 20: storage room, south brown crate",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-21",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 21: storage room, north brown crate",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-22",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 22: storage room, west wall",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-23",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 23: storage room, ceiling web",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-24",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 24: storage room, barrel above the south crates (Hookshot)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-25",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 25: dining room, jar under the red mask",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-26",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 26: dining room, behind a painting",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-27",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 27: dining room, wall-ceiling crack seen from the table",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-28",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 28: dining room, Goron pound on the table (1 of 3)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-29",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 29: dining room, Goron pound on the table (2 of 3)",
+      "steps": []
+    },
+    {
+      "id": "gs-ocean-30",
+      "group": "Gold Skulltulas: Oceanside Spider House",
+      "name": "Oceanside Spider House 30: dining room, Goron pound on the table (3 of 3)",
+      "steps": []
+    },
+    {
+      "id": "item-ocarina",
+      "group": "Inventory items",
+      "name": "Ocarina of Time",
+      "steps": []
+    },
+    {
+      "id": "item-bow",
+      "group": "Inventory items",
+      "name": "Hero's Bow",
+      "steps": []
+    },
+    {
+      "id": "item-fire-arrow",
+      "group": "Inventory items",
+      "name": "Fire Arrows",
+      "steps": []
+    },
+    {
+      "id": "item-ice-arrow",
+      "group": "Inventory items",
+      "name": "Ice Arrows",
+      "steps": []
+    },
+    {
+      "id": "item-light-arrow",
+      "group": "Inventory items",
+      "name": "Light Arrows",
+      "steps": []
+    },
+    {
+      "id": "item-bombchu",
+      "group": "Inventory items",
+      "name": "Bombchus",
+      "steps": []
+    },
+    {
+      "id": "item-deku-stick",
+      "group": "Inventory items",
+      "name": "Deku Sticks",
+      "steps": []
+    },
+    {
+      "id": "item-deku-nut",
+      "group": "Inventory items",
+      "name": "Deku Nuts",
+      "steps": []
+    },
+    {
+      "id": "item-magic-beans",
+      "group": "Inventory items",
+      "name": "Magic Beans",
+      "steps": []
+    },
+    {
+      "id": "item-powder-keg",
+      "group": "Inventory items",
+      "name": "Powder Keg",
+      "steps": []
+    },
+    {
+      "id": "item-pictograph-box",
+      "group": "Inventory items",
+      "name": "Pictograph Box",
+      "steps": []
+    },
+    {
+      "id": "item-lens",
+      "group": "Inventory items",
+      "name": "Lens of Truth",
+      "steps": []
+    },
+    {
+      "id": "item-hookshot",
+      "group": "Inventory items",
+      "name": "Hookshot",
+      "steps": []
+    },
+    {
+      "id": "equip-gilded-sword",
+      "group": "Equipment and quest items",
+      "name": "Gilded Sword",
+      "steps": []
+    },
+    {
+      "id": "equip-mirror-shield",
+      "group": "Equipment and quest items",
+      "name": "Mirror Shield",
+      "steps": []
+    },
+    {
+      "id": "quest-bombers-notebook",
+      "group": "Equipment and quest items",
+      "name": "Bombers' Notebook",
+      "steps": []
+    },
+    {
+      "id": "upg-adult-wallet",
+      "group": "Upgrades",
+      "name": "Adult Wallet (200)",
+      "steps": []
+    },
+    {
+      "id": "upg-giant-wallet",
+      "group": "Upgrades",
+      "name": "Giant Wallet (500)",
+      "steps": []
+    },
+    {
+      "id": "upg-bomb-bag",
+      "group": "Upgrades",
+      "name": "Bomb Bag (20)",
+      "steps": []
+    },
+    {
+      "id": "upg-big-bomb-bag",
+      "group": "Upgrades",
+      "name": "Big Bomb Bag (30)",
+      "steps": []
+    },
+    {
+      "id": "upg-biggest-bomb-bag",
+      "group": "Upgrades",
+      "name": "Biggest Bomb Bag (40)",
+      "steps": []
+    },
+    {
+      "id": "upg-quiver-40",
+      "group": "Upgrades",
+      "name": "Quiver (40)",
+      "steps": []
+    },
+    {
+      "id": "upg-quiver-50",
+      "group": "Upgrades",
+      "name": "Quiver (50)",
+      "steps": []
+    },
+    {
+      "id": "bottle-kotake",
+      "group": "Bottles",
+      "name": "Bottle 1: Kotake's Red Potion",
+      "steps": []
+    },
+    {
+      "id": "bottle-koume-cruise",
+      "group": "Bottles",
+      "name": "Bottle 2: Koume's target cruise",
+      "steps": []
+    },
+    {
+      "id": "bottle-goron-race",
+      "group": "Bottles",
+      "name": "Bottle 3: Goron Race (Gold Dust)",
+      "steps": []
+    },
+    {
+      "id": "bottle-alien-defense",
+      "group": "Bottles",
+      "name": "Bottle 4: Romani's barn defence (milk)",
+      "steps": []
+    },
+    {
+      "id": "bottle-beaver-race",
+      "group": "Bottles",
+      "name": "Bottle 5: Beaver race, first win",
+      "steps": []
+    },
+    {
+      "id": "bottle-gorman-milk",
+      "group": "Bottles",
+      "name": "Bottle 6: Gorman's Mystery Milk errand (3DS)",
+      "steps": []
+    },
+    {
+      "id": "bottle-aroma-chateau",
+      "group": "Bottles",
+      "name": "Bottle 7: Madame Aroma (Chateau Romani)",
+      "steps": []
+    },
+    {
+      "id": "nb-bombers-code",
+      "group": "Bombers' Notebook events",
+      "name": "Bombers' hide-and-seek code (first cycle)",
+      "steps": []
+    },
+    {
+      "id": "nb-inn-reservation",
+      "group": "Bombers' Notebook events",
+      "name": "Room Key: claim the Goron's inn reservation",
+      "steps": []
+    },
+    {
+      "id": "nb-anju-letter",
+      "group": "Bombers' Notebook events",
+      "name": "Anju's letter to Kafei and the pendant",
+      "steps": []
+    },
+    {
+      "id": "nb-anju-kafei-vow",
+      "group": "Bombers' Notebook events",
+      "name": "Anju and Kafei reunion",
+      "steps": []
+    },
+    {
+      "id": "nb-mayor-meeting",
+      "group": "Bombers' Notebook events",
+      "name": "Mayor's meeting ended with the Couple's Mask",
+      "steps": []
+    },
+    {
+      "id": "nb-aroma-search",
+      "group": "Bombers' Notebook events",
+      "name": "Madame Aroma's search: Kafei's Mask and the Mama delivery",
+      "steps": []
+    },
+    {
+      "id": "nb-postman-count",
+      "group": "Bombers' Notebook events",
+      "name": "Postman's counting game",
+      "steps": []
+    },
+    {
+      "id": "nb-postman-delivery",
+      "group": "Bombers' Notebook events",
+      "name": "Postman delivers the Mama letter (Postman's Hat)",
+      "steps": []
+    },
+    {
+      "id": "nb-all-night-mask",
+      "group": "Bombers' Notebook events",
+      "name": "All-Night Mask bought at the Curiosity Shop",
+      "steps": []
+    },
+    {
+      "id": "nb-bomb-business",
+      "group": "Bombers' Notebook events",
+      "name": "Old lady saved, Big Bomb Bag, Biggest Bomb Bag",
+      "steps": []
+    },
+    {
+      "id": "nb-grandma-carnival",
+      "group": "Bombers' Notebook events",
+      "name": "Grandmother's carnival story",
+      "steps": []
+    },
+    {
+      "id": "nb-grandma-giants",
+      "group": "Bombers' Notebook events",
+      "name": "Grandmother's giants story",
+      "steps": []
+    },
+    {
+      "id": "nb-toilet-hand",
+      "group": "Bombers' Notebook events",
+      "name": "Inn toilet hand",
+      "steps": []
+    },
+    {
+      "id": "nb-guru-guru",
+      "group": "Bombers' Notebook events",
+      "name": "Guru-Guru's story (Bremen Mask)",
+      "steps": []
+    },
+    {
+      "id": "nb-kamaro",
+      "group": "Bombers' Notebook events",
+      "name": "Kamaro's dance and the Rosa Sisters",
+      "steps": []
+    },
+    {
+      "id": "nb-sound-check",
+      "group": "Bombers' Notebook events",
+      "name": "Milk Bar sound checks (Troupe Leader's Mask)",
+      "steps": []
+    },
+    {
+      "id": "nb-gorman-race",
+      "group": "Bombers' Notebook events",
+      "name": "Gorman Track race",
+      "steps": []
+    },
+    {
+      "id": "nb-alien-defense",
+      "group": "Bombers' Notebook events",
+      "name": "Romani's balloon game and barn defence",
+      "steps": []
+    },
+    {
+      "id": "nb-cremia-escort",
+      "group": "Bombers' Notebook events",
+      "name": "Cremia's milk escort",
+      "steps": []
+    },
+    {
+      "id": "nb-cucco-chicks",
+      "group": "Bombers' Notebook events",
+      "name": "Cucco Shack chicks (Bunny Hood)",
+      "steps": []
+    },
+    {
+      "id": "nb-shiro",
+      "group": "Bombers' Notebook events",
+      "name": "Shiro the invisible soldier (Stone Mask)",
+      "steps": []
+    },
+    {
+      "id": "nb-gf-clock-town",
+      "group": "Bombers' Notebook events",
+      "name": "Great Fairy of Clock Town",
+      "steps": []
+    },
+    {
+      "id": "nb-town-gallery",
+      "group": "Bombers' Notebook events",
+      "name": "Town Shooting Gallery (40+ and perfect)",
+      "steps": []
+    },
+    {
+      "id": "nb-honey-darling",
+      "group": "Bombers' Notebook events",
+      "name": "Honey & Darling, three days",
+      "steps": []
+    },
+    {
+      "id": "nb-lottery",
+      "group": "Bombers' Notebook events",
+      "name": "Lottery wins, three days",
+      "steps": []
+    },
+    {
+      "id": "nb-swordsman",
+      "group": "Bombers' Notebook events",
+      "name": "Swordsman's School expert course",
+      "steps": []
+    },
+    {
+      "id": "nb-treasure-chest",
+      "group": "Bombers' Notebook events",
+      "name": "Treasure Chest Shop as Goron",
+      "steps": []
+    },
+    {
+      "id": "nb-deku-playground",
+      "group": "Bombers' Notebook events",
+      "name": "Deku Scrub Playground, three days",
+      "steps": []
+    },
+    {
+      "id": "nb-keaton",
+      "group": "Bombers' Notebook events",
+      "name": "Keaton quiz",
+      "steps": []
+    },
+    {
+      "id": "nb-bank",
+      "group": "Bombers' Notebook events",
+      "name": "Bank deposits (200 and 5,000)",
+      "steps": []
+    },
+    {
+      "id": "nb-deed-chain",
+      "group": "Bombers' Notebook events",
+      "name": "Moon's Tear and the title deed trades",
+      "steps": []
+    },
+    {
+      "id": "nb-gossip-stones",
+      "group": "Bombers' Notebook events",
+      "name": "Four Gossip Stone grottos",
+      "steps": []
+    },
+    {
+      "id": "nb-telescope-scrub",
+      "group": "Bombers' Notebook events",
+      "name": "Telescope Business Scrub",
+      "steps": []
+    },
+    {
+      "id": "nb-swamp-gallery",
+      "group": "Bombers' Notebook events",
+      "name": "Swamp Shooting Gallery (perfect and 2,180+)",
+      "steps": []
+    },
+    {
+      "id": "nb-pictograph-contest",
+      "group": "Bombers' Notebook events",
+      "name": "Swamp pictograph contest",
+      "steps": []
+    },
+    {
+      "id": "nb-swamp-spider-house",
+      "group": "Bombers' Notebook events",
+      "name": "Swamp Spider House cleared",
+      "steps": []
+    },
+    {
+      "id": "nb-gf-woodfall",
+      "group": "Bombers' Notebook events",
+      "name": "Great Fairy of Woodfall",
+      "steps": []
+    },
+    {
+      "id": "nb-koume-cruise",
+      "group": "Bombers' Notebook events",
+      "name": "Koume's target cruise",
+      "steps": []
+    },
+    {
+      "id": "nb-deku-princess",
+      "group": "Bombers' Notebook events",
+      "name": "Deku Princess and the Butler race",
+      "steps": []
+    },
+    {
+      "id": "nb-goron-grief",
+      "group": "Bombers' Notebook events",
+      "name": "Goron Elder's son, chandelier and rock sirloin",
+      "steps": []
+    },
+    {
+      "id": "nb-gf-snowhead",
+      "group": "Bombers' Notebook events",
+      "name": "Great Fairy of Snowhead",
+      "steps": []
+    },
+    {
+      "id": "nb-keg-test",
+      "group": "Bombers' Notebook events",
+      "name": "Powder Keg test",
+      "steps": []
+    },
+    {
+      "id": "nb-goron-race",
+      "group": "Bombers' Notebook events",
+      "name": "Goron Race",
+      "steps": []
+    },
+    {
+      "id": "nb-smithy",
+      "group": "Bombers' Notebook events",
+      "name": "Razor and Gilded Sword",
+      "steps": []
+    },
+    {
+      "id": "nb-frog-choir",
+      "group": "Bombers' Notebook events",
+      "name": "Frog choir",
+      "steps": []
+    },
+    {
+      "id": "nb-doggy-race",
+      "group": "Bombers' Notebook events",
+      "name": "Doggy Racetrack win",
+      "steps": []
+    },
+    {
+      "id": "nb-marine-lab-fish",
+      "group": "Bombers' Notebook events",
+      "name": "Marine Lab fish feeding",
+      "steps": []
+    },
+    {
+      "id": "nb-ocean-spider-house",
+      "group": "Bombers' Notebook events",
+      "name": "Oceanside Spider House cleared",
+      "steps": []
+    },
+    {
+      "id": "nb-ocean-mask-order",
+      "group": "Bombers' Notebook events",
+      "name": "Oceanside mask-order treasure",
+      "steps": []
+    },
+    {
+      "id": "nb-seahorse",
+      "group": "Bombers' Notebook events",
+      "name": "Seahorse and the Pinnacle Rock snakes",
+      "steps": []
+    },
+    {
+      "id": "nb-zora-pots",
+      "group": "Bombers' Notebook events",
+      "name": "Zora pot-breaking game",
+      "steps": []
+    },
+    {
+      "id": "nb-beaver-races",
+      "group": "Bombers' Notebook events",
+      "name": "Beaver races (both)",
+      "steps": []
+    },
+    {
+      "id": "nb-stage-lights",
+      "group": "Bombers' Notebook events",
+      "name": "Zora Hall stage lights",
+      "steps": []
+    },
+    {
+      "id": "nb-lulu-pictograph",
+      "group": "Bombers' Notebook events",
+      "name": "Lulu pictograph sold",
+      "steps": []
+    },
+    {
+      "id": "nb-zora-song",
+      "group": "Bombers' Notebook events",
+      "name": "Mikau's song with Japas and Evan",
+      "steps": []
+    },
+    {
+      "id": "nb-gf-great-bay",
+      "group": "Bombers' Notebook events",
+      "name": "Great Fairy of Great Bay",
+      "steps": []
+    },
+    {
+      "id": "nb-fisherman-jumping",
+      "group": "Bombers' Notebook events",
+      "name": "Fisherman's jumping game",
+      "steps": []
+    },
+    {
+      "id": "nb-graveyard-nights",
+      "group": "Bombers' Notebook events",
+      "name": "Beneath the Graveyard, three nights",
+      "steps": []
+    },
+    {
+      "id": "nb-spirit-house",
+      "group": "Bombers' Notebook events",
+      "name": "Spirit House Poe sisters",
+      "steps": []
+    },
+    {
+      "id": "nb-secret-shrine",
+      "group": "Bombers' Notebook events",
+      "name": "Secret Shrine",
+      "steps": []
+    },
+    {
+      "id": "nb-gf-stone-tower",
+      "group": "Bombers' Notebook events",
+      "name": "Great Fairy of Stone Tower",
+      "steps": []
+    },
+    {
+      "id": "nb-moon-children",
+      "group": "Bombers' Notebook events",
+      "name": "Moon children and the Fierce Deity's Mask",
+      "steps": []
+    },
+    {
+      "id": "nb-gorman-milk",
+      "group": "Bombers' Notebook events",
+      "name": "Gorman's Mystery Milk errand",
+      "steps": []
+    },
+    {
+      "id": "fish-termina-bass",
+      "group": "Fishing journal",
+      "name": "Termina Bass (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-termina-loach",
+      "group": "Fishing journal",
+      "name": "Termina Loach (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-groovy-carp",
+      "group": "Fishing journal",
+      "name": "Groovy Carp (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-sweet-ranchfish",
+      "group": "Fishing journal",
+      "name": "Sweet Ranchfish (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-fragrant-reekfish",
+      "group": "Fishing journal",
+      "name": "Fragrant Reekfish (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-mooranha",
+      "group": "Fishing journal",
+      "name": "Mooranha (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-postal-salmon",
+      "group": "Fishing journal",
+      "name": "Postal Salmon (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-cuccofish",
+      "group": "Fishing journal",
+      "name": "Cuccofish (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-ancient-fish",
+      "group": "Fishing journal",
+      "name": "Ancient Fish (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-ferocious-pirarucu",
+      "group": "Fishing journal",
+      "name": "Ferocious Pirarucu (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-colossal-catfish",
+      "group": "Fishing journal",
+      "name": "Colossal Catfish (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-lord-chapu-chapu",
+      "group": "Fishing journal",
+      "name": "Lord Chapu-Chapu (Swamp fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-termina-seabass",
+      "group": "Fishing journal",
+      "name": "Termina Seabass (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-goodta-goby",
+      "group": "Fishing journal",
+      "name": "Goodta Goby (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-ambrosial-amberjack",
+      "group": "Fishing journal",
+      "name": "Ambrosial Amberjack (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-bashful-angler",
+      "group": "Fishing journal",
+      "name": "Bashful Angler (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-dancing-sea-bream",
+      "group": "Fishing journal",
+      "name": "Dancing Sea Bream (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-fairy-fish",
+      "group": "Fishing journal",
+      "name": "Fairy Fish (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-ninja-flounder",
+      "group": "Fishing journal",
+      "name": "Ninja Flounder (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-skullfish",
+      "group": "Fishing journal",
+      "name": "Skullfish (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-nuptuna",
+      "group": "Fishing journal",
+      "name": "Nuptuna (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-grand-swordfish",
+      "group": "Fishing journal",
+      "name": "Grand Swordfish (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-savage-shark",
+      "group": "Fishing journal",
+      "name": "Savage Shark (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "fish-great-fairy-fish",
+      "group": "Fishing journal",
+      "name": "Great Fairy Fish (Ocean fishing hole)",
+      "steps": []
+    },
+    {
+      "id": "map-clock-town",
+      "group": "Tingle maps",
+      "name": "Tingle's map: Clock Town",
+      "steps": []
+    },
+    {
+      "id": "map-woodfall",
+      "group": "Tingle maps",
+      "name": "Tingle's map: Woodfall",
+      "steps": []
+    },
+    {
+      "id": "map-snowhead",
+      "group": "Tingle maps",
+      "name": "Tingle's map: Snowhead",
+      "steps": []
+    },
+    {
+      "id": "map-romani-ranch",
+      "group": "Tingle maps",
+      "name": "Tingle's map: Romani Ranch",
+      "steps": []
+    },
+    {
+      "id": "map-great-bay",
+      "group": "Tingle maps",
+      "name": "Tingle's map: Great Bay",
+      "steps": []
+    },
+    {
+      "id": "map-stone-tower",
+      "group": "Tingle maps",
+      "name": "Tingle's map: Stone Tower",
+      "steps": []
+    },
+    {
+      "id": "owl-south-clock-town",
+      "group": "Owl statues",
+      "name": "Owl statue: South Clock Town",
+      "steps": []
+    },
+    {
+      "id": "owl-milk-road",
+      "group": "Owl statues",
+      "name": "Owl statue: Milk Road",
+      "steps": []
+    },
+    {
+      "id": "owl-southern-swamp",
+      "group": "Owl statues",
+      "name": "Owl statue: Southern Swamp",
+      "steps": []
+    },
+    {
+      "id": "owl-woodfall",
+      "group": "Owl statues",
+      "name": "Owl statue: Woodfall",
+      "steps": []
+    },
+    {
+      "id": "owl-mountain-village",
+      "group": "Owl statues",
+      "name": "Owl statue: Mountain Village",
+      "steps": []
+    },
+    {
+      "id": "owl-snowhead",
+      "group": "Owl statues",
+      "name": "Owl statue: Snowhead",
+      "steps": []
+    },
+    {
+      "id": "owl-great-bay-coast",
+      "group": "Owl statues",
+      "name": "Owl statue: Great Bay Coast",
+      "steps": []
+    },
+    {
+      "id": "owl-zora-cape",
+      "group": "Owl statues",
+      "name": "Owl statue: Zora Cape",
+      "steps": []
+    },
+    {
+      "id": "owl-ikana-canyon",
+      "group": "Owl statues",
+      "name": "Owl statue: Ikana Canyon",
+      "steps": []
+    },
+    {
+      "id": "owl-stone-tower",
+      "group": "Owl statues",
+      "name": "Owl statue: Stone Tower",
+      "steps": []
+    },
+    {
+      "id": "story-majora",
+      "group": "Story milestones",
+      "name": "Majora defeated and the credits watched",
+      "steps": []
+    },
+    {
+      "id": "excl-achievements",
+      "group": "Exclusions",
+      "name": "Achievements",
+      "excluded": "The 3DS has no achievement system; collectibles are ticked by hand"
+    },
+    {
+      "id": "excl-dungeon-chests",
+      "group": "Exclusions",
+      "name": "Dungeon maps, compasses, keys and minor chests",
+      "excluded": "Not tracked; maps and compasses are kept but give nothing new; the dungeon steps sweep all 86 item chests anyway"
+    },
+    {
+      "id": "excl-starting-gear",
+      "group": "Exclusions",
+      "name": "Kokiri Sword, Hero's Shield and the Razor Sword",
+      "excluded": "Starting gear, or forged into the Gilded Sword; the Razor Sword is lost at every reset"
+    },
+    {
+      "id": "excl-quest-keepsakes",
+      "group": "Exclusions",
+      "name": "Moon's Tear, title deeds, Room Key, letters, Pendant of Memories, Zora Eggs, Deku Princess, Seahorse",
+      "excluded": "One-cycle quest items lost at reset; their events are tracked by the notebook entries"
+    },
+    {
+      "id": "excl-scarecrow-song",
+      "group": "Exclusions",
+      "name": "Scarecrow's Song",
+      "excluded": "Player-composed and forgotten at every reset; it is a means to two Pieces of Heart, set again in the cycle they are taken"
+    },
+    {
+      "id": "excl-minigame-extras",
+      "group": "Exclusions",
+      "name": "Records and repeat prizes",
+      "excluded": "Repeat rupee prizes (Honey & Darling and Playground single days, Treasure Chest as Hylian, Deku or Zora, Zora pots, stage lights, Lulu pictographs), fish size records and repeat chest rupees give no tracked item"
+    },
+    {
+      "id": "excl-gossip-sheikah",
+      "group": "Exclusions",
+      "name": "Gossip Stones and the Sheikah Stone",
+      "excluded": "Hints only; never tracked"
+    },
+    {
+      "id": "excl-cows-shops",
+      "group": "Exclusions",
+      "name": "Cows, milk, shop stock and Business Scrub sales",
+      "excluded": "Consumables; the bags and capacity they relate to are tracked"
+    },
+    {
+      "id": "excl-test-scenes",
+      "group": "Exclusions",
+      "name": "Test-scene chests and heart piece",
+      "excluded": "Unreachable developer scenes"
+    }
+  ]
 }

@@ -2,14 +2,14 @@
 
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
-- Scope / edition / patch / active mods: 3DS, USA, decrypted cartridge image, remaster version 0 (data.md DATA-001). Played as shipped (no difficulty setting). Project Restoration as an in-app toggle. New game, full 100%. See ../intake.md.
-- Current stage: intake complete 2026-12-24; Stage 2 waits for the owner's go-ahead.
+- Scope / edition / patch / active mods: 3DS, USA, decrypted cartridge image v1.0 (remaster 0; data.md DATA-001, DATA-002), the build Project Restoration 1.5.9 targets (`v100`); don't install the 1.1 update. Played as shipped. Project Restoration as an in-app toggle. Runtime: Azahar 2127.1.1 AppImage (recommended). New game, full 100%. See ../intake.md.
+- Current stage: Stage 2 complete 2026-12-24; research gate (gate.md) awaits the owner's approval and decisions 1–2.
 - Last updated: 2026-12-24
-- Completed: intake (../intake.md); research/ created from the template; owner dump located and checked readable (data.md DATA-001).
+- Completed: data.md (DATA-001 to DATA-009); stages.md (ST-001 to ST-187; conflicts C-01 to C-13 resolved); systems.md (SY-001 to SY-223); difficulty.md (DF-001 to DF-027); endgame.md (EG-001 to EG-027); rates.md (RT-001 to RT-026); missables.md (MI-001 to MI-043); coverage.md (CV-001 to CV-061) and ../coverage.json (356 tracked, 9 excluded); mods.md (MOD-001 to MOD-081); device-compat.md (DC-001 to DC-074); source-manifest.md (S001–S006, S050–S060, S100–S112, S200–S207, S300, D01–D06); source registry updated.
 - Current task: none.
-- Relevant research files / claim IDs: data.md (DATA-001).
-- Open gaps and consequences: Project Restoration revision match unchecked; cover art outstanding.
-- Sources or private captures unavailable: not checked yet. Expect the OoT3D blocks (Zelda Wiki, Zelda Dungeon and others, see docs/research/source-registry.md); prefer premade paste files (link on line 1) over ChatGPT relays.
-- Next bounded investigation: Stage 2 starts with data.md (extract ExeFS/RomFS privately, pick decoding tools) and the Project Restoration revision check, then device-compat.md on Azahar.
-- Search/time budget and stopping condition: set at the start of Stage 2.
-- Gate / owner checkpoint status: intake passed 2026-12-24; research gate not started.
+- Relevant research files / claim IDs: gate.md lists them per gate line.
+- Open gaps and consequences: Restoration crashing on Azahar (MOD-020, on-device check 2); Grand Swordfish method; Honey & Darling v1.0 sword-bug trigger (MI-040); whether the 3DS keeps per-file lottery numbers (CV-041); Majora fight 3DS changes unsourced; damage table single-source; G-08 (low priority); not decoded: grotto contents, NPC rewards, notebook data, shop stock, fishing data, damage (DATA-009). Spider House tokens need matching to decoded positions in Stage 4. Cover art outstanding.
+- Sources or private captures unavailable: zeldawiki.wiki, StrategyWiki (403), Wikibooks (429); Zelda Dungeon and GBAtemp only in the built-in browser. None needed.
+- Next bounded investigation: after gate approval, Stage 3 route skeleton (three-day cycles as phases), with per-phase research passes.
+- Search/time budget and stopping condition: Stage 2 budget spent; only the named gaps above.
+- Gate / owner checkpoint status: intake passed 2026-12-24; research gate written 2026-12-24, awaiting approval.
