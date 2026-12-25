@@ -3,6 +3,7 @@ import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import { FontSizePicker } from '../components/FontSizePicker';
+import { SettingsGroup } from '../components/SettingsGroup';
 import { updateProgress, resetGame, settings } from '../lib/store';
 import { hasCharacterChoices } from '../lib/content';
 import { navigate, route } from '../lib/router';
@@ -68,7 +69,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
 
   return (
     <GamePage m={m} prog={prog} title="Game settings" back={`/g/${m.id}/more`}>
-      {!firstSetup && <FontSizePicker />}
+      {!firstSetup && <SettingsGroup title="Display" icon="monitor"><FontSizePicker /></SettingsGroup>}
       {m.mods.length > 0 && (
         <section>
           <h2 class="section-title">Mods</h2>
@@ -98,13 +99,12 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
       )}
 
       {!firstSetup && (
-        <section>
-          <h2 class="section-title">Boss help</h2>
+        <SettingsGroup title="Boss help" icon="skull">
           <HelpLevelPicker
             value={prog.helpLevel} inherited={settings.value.helpLevel}
             onChange={(v) => updateProgress(m.id, (p) => ({ ...p, helpLevel: v }))}
           />
-        </section>
+        </SettingsGroup>
       )}
 
       <section>
