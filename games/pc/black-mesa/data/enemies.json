@@ -1,0 +1,160 @@
+{
+  "id": "enemies",
+  "entries": [
+    {
+      "id": "headcrab",
+      "name": "Headcrab",
+      "firstSeen": "02-unforeseen-consequences",
+      "health": "15",
+      "does": "Jumps at your face for 15",
+      "beat": "Crowbar as it lands, or the shotgun in the air"
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "firstSeen": "02-unforeseen-consequences",
+      "health": "50 to 60, in an HEV suit 120",
+      "does": "Claws for 30 or 60. Some throw barrels",
+      "beat": "Shoot the head and step back. The headcrab can survive"
+    },
+    {
+      "id": "barnacle",
+      "name": "Barnacle",
+      "firstSeen": "02-unforeseen-consequences",
+      "health": "35",
+      "does": "Hangs from ceilings and pulls you up by its tongue",
+      "beat": "Look up. Shoot it, or feed it a barrel and walk past"
+    },
+    {
+      "id": "houndeye",
+      "name": "Houndeye",
+      "firstSeen": "02-unforeseen-consequences",
+      "health": "50",
+      "does": "Charges up a sound blast for 30",
+      "beat": "Shotgun. Back off when it starts to hum"
+    },
+    {
+      "id": "vortigaunt",
+      "name": "Vortigaunt",
+      "firstSeen": "02-unforeseen-consequences",
+      "health": "70",
+      "does": "Zaps for 45 after a short charge, claws for 30",
+      "beat": "Break its line of sight during the charge, then shoot"
+    },
+    {
+      "id": "bullsquid",
+      "name": "Bullsquid",
+      "firstSeen": "02-unforeseen-consequences",
+      "health": "80",
+      "does": "Spits acid from far away. Its tail does 75",
+      "beat": "Magnum or shotgun. Pistol and MP5 rounds only do about a third"
+    },
+    {
+      "id": "soldier",
+      "name": "Soldiers",
+      "firstSeen": "04-weve-got-hostiles",
+      "health": "50 to 70",
+      "does": "Flank, throw grenades and heal each other",
+      "beat": "Headshots do double. Fight from a corner and throw their grenades back"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "firstSeen": "03-office-complex",
+      "health": "40 on the ground, 50 on the ceiling",
+      "does": "Fires as soon as its scan finds you",
+      "beat": "Knock ground ones over, or pick them up from behind. Switch ceiling ones off"
+    },
+    {
+      "id": "tentacle",
+      "name": "Tentacles",
+      "firstSeen": "05-blast-pit",
+      "does": "Strike at any sound",
+      "beat": "Crouch, or throw a grenade away from your path. Guns don't stop them"
+    },
+    {
+      "id": "gargantua",
+      "name": "Gargantua",
+      "firstSeen": "06-power-up",
+      "does": "Flames, claws and shock waves along the ground",
+      "beat": "Run. Only what the level gives you kills it"
+    },
+    {
+      "id": "ichthyosaur",
+      "name": "Ichthyosaur",
+      "firstSeen": "08-apprehension",
+      "health": "295",
+      "does": "Bites for 30 under water",
+      "beat": "Crossbow, or the Tau from dry land"
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "firstSeen": "08-apprehension",
+      "health": "42",
+      "does": "Fast, jumps high and turns nearly invisible",
+      "beat": "Shotgun or Magnum with your back in a corner"
+    },
+    {
+      "id": "alien-grunt",
+      "name": "Alien grunt",
+      "firstSeen": "10-questionable-ethics",
+      "health": "120",
+      "does": "Hornets that curve towards you. Hits for 45 up close",
+      "beat": "Aim for the back or the head. The front takes 20% less"
+    },
+    {
+      "id": "helicopter",
+      "name": "Attack helicopter",
+      "firstSeen": "11-surface-tension-1",
+      "health": "400",
+      "does": "Machine gun and, later on, volleys of rockets",
+      "beat": "Rockets or charged Tau shots from a doorway"
+    },
+    {
+      "id": "tank",
+      "name": "Tank",
+      "firstSeen": "11-surface-tension-1",
+      "does": "A main gun that breaks cover and a machine gun",
+      "beat": "Rockets or Tau from behind something solid"
+    },
+    {
+      "id": "lav",
+      "name": "Armoured car",
+      "firstSeen": "11-surface-tension-1",
+      "health": "300",
+      "does": "A fast cannon that hurts near where it hits",
+      "beat": "Three rockets, from cover"
+    },
+    {
+      "id": "sniper",
+      "name": "Sniper",
+      "firstSeen": "12-surface-tension-2",
+      "does": "A red beam, then one heavy shot",
+      "beat": "Don't cross the beam. Put a rocket through the window"
+    },
+    {
+      "id": "controller",
+      "name": "Alien controller",
+      "firstSeen": "15-lambda-core-2",
+      "health": "90, in Interloper 125",
+      "does": "Flies and throws energy balls. Can take over vortigaunts",
+      "beat": "Magnum, or the Tau at range"
+    },
+    {
+      "id": "gonarch",
+      "name": "Gonarch",
+      "firstSeen": "18-gonarchs-lair-1",
+      "does": "Charges, acid and small headcrabs",
+      "beat": "Explosives do about 30% more. Rockets and satchels"
+    },
+    {
+      "id": "nihilanth",
+      "name": "Nihilanth",
+      "firstSeen": "23-nihilanth",
+      "health": "3000, behind a shield of 3000",
+      "does": "Energy storms, beams and thrown rubble",
+      "beat": "Satchels on the healing crystals, then the Gluon gun"
+    }
+  ]
+}

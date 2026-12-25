@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "black-mesa",
+  "title": "Black Mesa",
+  "series": "half-life",
+  "platform": "pc",
+  "edition": "Steam, Anomalous Improvements update (November 2026)",
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "24-clean-up",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on the Steam Deck",
+    "compat": "unknown",
+    "notes": "Valve rates it Verified, ProtonDB Gold (457 reports). Start on the native version with the public beta, with Proton Experimental as the fallback. Not tested on the owner's Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard",
+    "notes": "Damage dealt x0.75, damage taken x1.5. Puzzle difficulty is a separate setting."
+  },
+  "theme": {
+    "family": "half-life"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-anomalous-materials",
+    "02-unforeseen-consequences",
+    "03-office-complex",
+    "04-weve-got-hostiles",
+    "05-blast-pit",
+    "06-power-up",
+    "07-on-a-rail",
+    "08-apprehension",
+    "09-residue-processing",
+    "10-questionable-ethics",
+    "11-surface-tension-1",
+    "12-surface-tension-2",
+    "13-forget-about-freeman",
+    "14-lambda-core-1",
+    "15-lambda-core-2",
+    "16-xen-1",
+    "17-xen-2",
+    "18-gonarchs-lair-1",
+    "19-gonarchs-lair-2",
+    "20-interloper-1",
+    "21-interloper-2",
+    "22-interloper-3",
+    "23-nihilanth",
+    "24-clean-up"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-weapons",
+    "04-followers",
+    "05-soldiers",
+    "06-aliens",
+    "07-puzzles",
+    "08-xen-movement",
+    "09-protozoans-and-bodies",
+    "10-gonarch",
+    "11-interloper",
+    "12-nihilanth",
+    "13-achievements"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "use",
+        "damage"
+      ],
+      "searchFields": [
+        "name",
+        "use",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "First found",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Damage on Hard",
+          "kind": "text"
+        },
+        {
+          "key": "max",
+          "label": "You can carry",
+          "kind": "text"
+        },
+        {
+          "key": "use",
+          "label": "Best for",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "health",
+        "beat"
+      ],
+      "searchFields": [
+        "name",
+        "does",
+        "beat"
+      ],
+      "fields": [
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "text"
+        },
+        {
+          "key": "does",
+          "label": "What it does, on Hard",
+          "kind": "text"
+        },
+        {
+          "key": "beat",
+          "label": "How to beat it",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

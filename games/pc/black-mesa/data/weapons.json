@@ -1,0 +1,126 @@
+{
+  "id": "weapons",
+  "entries": [
+    {
+      "id": "crowbar",
+      "name": "Crowbar",
+      "firstSeen": "02-unforeseen-consequences",
+      "where": "Unforeseen Consequences, past the lobby vent",
+      "use": "Crates, vent covers, single headcrabs and slow zombies"
+    },
+    {
+      "id": "glock",
+      "name": "Pistol",
+      "firstSeen": "02-unforeseen-consequences",
+      "where": "Unforeseen Consequences, at the latest in the locker by the temperature doors",
+      "max": "150, shared with the MP5",
+      "use": "Barnacles, explosive barrels and anything far away"
+    },
+    {
+      "id": "frag",
+      "name": "Grenade",
+      "firstSeen": "02-unforeseen-consequences",
+      "where": "Unforeseen Consequences, the locker by the temperature doors",
+      "damage": "75, 3 second fuse",
+      "max": "10",
+      "use": "Groups, sentries behind cover, noise for the silo"
+    },
+    {
+      "id": "shotgun",
+      "name": "Shotgun",
+      "firstSeen": "03-office-complex",
+      "where": "Office Complex, the first guard's store",
+      "max": "64",
+      "use": "Anything close. Second fire shoots two shells"
+    },
+    {
+      "id": "mp5",
+      "name": "MP5",
+      "firstSeen": "04-weve-got-hostiles",
+      "where": "\"We've Got Hostiles!\"",
+      "damage": "Its grenade: 86.3",
+      "max": "150 rounds and 3 grenades",
+      "use": "Soldiers at medium range. Second fire launches a grenade"
+    },
+    {
+      "id": "satchel",
+      "name": "Satchel charge",
+      "firstSeen": "05-blast-pit",
+      "where": "Blast Pit, up the ladder by the silo",
+      "damage": "112.5",
+      "max": "5",
+      "use": "Ambushes and bosses. Throw, step back, then set it off"
+    },
+    {
+      "id": "magnum",
+      "name": ".357 Magnum",
+      "firstSeen": "05-blast-pit",
+      "where": "Blast Pit, on a ledge at the bottom of the silo",
+      "max": "18",
+      "use": "Headshots on soldiers. Assassins and vortigaunts"
+    },
+    {
+      "id": "tripmine",
+      "name": "Trip mine",
+      "firstSeen": "06-power-up",
+      "where": "The store room at the start of Power Up",
+      "damage": "112.5",
+      "max": "6",
+      "use": "Doorways that enemies will run through"
+    },
+    {
+      "id": "crossbow",
+      "name": "Crossbow",
+      "firstSeen": "08-apprehension",
+      "where": "Apprehension, in the shark cage",
+      "damage": "Direct hit: 86.3",
+      "max": "10",
+      "use": "Ichthyosaurs and single targets far away. It has a scope"
+    },
+    {
+      "id": "snark",
+      "name": "Snarks",
+      "firstSeen": "10-questionable-ethics",
+      "where": "Questionable Ethics, the gas chamber's control room",
+      "damage": "6 a bite",
+      "max": "15",
+      "use": "Throw and hide. With no enemy near, they turn on you"
+    },
+    {
+      "id": "tau",
+      "name": "Tau cannon",
+      "firstSeen": "10-questionable-ethics",
+      "where": "Questionable Ethics, laser room Aux 2",
+      "damage": "15 a shot, up to 90 charged",
+      "max": "100 energy, shared with the Gluon gun",
+      "use": "Tough single targets and vehicles. Let go before it overcharges"
+    },
+    {
+      "id": "rpg",
+      "name": "Rocket launcher",
+      "firstSeen": "11-surface-tension-1",
+      "where": "Surface Tension, the camp after the cliffs",
+      "damage": "131.3",
+      "max": "6",
+      "use": "Tanks, helicopters and bosses. The rocket follows the red dot"
+    },
+    {
+      "id": "hivehand",
+      "name": "Hivehand",
+      "firstSeen": "12-surface-tension-2",
+      "where": "Surface Tension, the lift after the mined store",
+      "damage": "7.5 a hornet",
+      "max": "8, refills by itself",
+      "use": "Shooting round corners and finishing weak enemies for free"
+    },
+    {
+      "id": "gluon",
+      "name": "Gluon gun",
+      "firstSeen": "14-lambda-core-1",
+      "where": "Lambda Core, from a scientist past the entrance",
+      "damage": "172.5 a second",
+      "max": "100 energy, shared with the Tau cannon",
+      "use": "Bosses and crowds. It burns energy very fast"
+    }
+  ]
+}
