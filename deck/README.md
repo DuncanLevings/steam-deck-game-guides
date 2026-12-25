@@ -33,7 +33,7 @@ Launch **Game Guides** through Steam, then start the game while keeping Chrome r
 
 ## Acceptance and rollback
 
-- Turn networking off. From Gaming Mode change the demo note, mark a step and switch back to play. Repeat 20 times with a long step midway down the screen. Record time to readable guide and time to responsive game. Check touch, keyboard, audio, accidental inputs and focus after sleep. Settings → Device info → Switch diagnostics measures only the browser's time to the next animation frame.
+- Turn networking off. From Gaming Mode change the demo note, mark a step and switch back to play. Repeat 20 times with a long step midway down the screen. Record time to readable guide and time to responsive game. Check touch, keyboard, audio, accidental inputs and focus after sleep. Settings → Advanced → Switch diagnostics measures only the browser's time to the next animation frame.
 - Quit cleanly and return to Desktop Mode. Check **Continue**, the note and step. Clear the mark, edit the note and return to Gaming Mode offline after a normal restart. Check both changes. No imports between modes. If data differs, stop and compare profiles and URLs before editing.
 - Disable or remove the KWin script in System Settings and the optional plugin in Decky. Remove the non-Steam shortcut and keep your Chrome profile and site data. Export a backup before clearing any browser storage.
 

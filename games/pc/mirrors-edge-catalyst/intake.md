@@ -22,7 +22,7 @@ Scaffolded 2026-12-24. **The owner approved this scope on 2026-12-24, without Be
 - **Grind types to de-prioritise:** none proposed
 - **Prior experience:** not asked; handbooks assume the player has never played the game
 - **Starting point:** new game (assumed)
-- **Cover art:** pending from the owner, in `media/`
+- **Cover art:** supplied by the owner, `media/cover.webp`
 
 ## Answers and open questions
 

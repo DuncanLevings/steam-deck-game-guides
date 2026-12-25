@@ -8,6 +8,9 @@ export const returns = signal<number[]>([]);
 export const updateStatus = signal('');
 /** A new version finished downloading after a manual check; shows the update bar even after Later. */
 export const updateReady = signal(false);
+interface DownloadProgress { done: number; total: number }
+/** Files fetched so far by the version being installed; null when nothing is downloading. */
+export const downloadProgress = signal<DownloadProgress | null>(null);
 let swRegistration: ServiceWorkerRegistration | undefined;
 let checkId = 0;
 
@@ -48,7 +51,18 @@ export function watchInstallation(_url: string, registration?: ServiceWorkerRegi
   worker?.addEventListener('statechange', () => {
     if (worker.state === 'redundant' && !registration.active) registrationFailed();
   });
+  trackDownload(registration);
   watchForUpdates(registration);
+}
+
+/** Follow the installing worker's reports (app/sw.js), for the first install and for every update. */
+function trackDownload(registration: ServiceWorkerRegistration) {
+  new BroadcastChannel('install-progress').onmessage = ({ data }: MessageEvent<DownloadProgress>) => {
+    if (registration.installing) downloadProgress.value = data;
+  };
+  const clearWhenFinished = () => registration.installing?.addEventListener('statechange', () => { downloadProgress.value = null; });
+  clearWhenFinished();
+  registration.addEventListener('updatefound', clearWhenFinished);
 }
 
 // Hash routing never reloads the page, so the browser alone would only look for a new

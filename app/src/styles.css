@@ -496,16 +496,42 @@ a.video.offline .video-meta::after { content: ' · needs internet'; color: var(-
 .cov-text { flex: 1; min-width: 0; }
 
 /* ---------- settings ---------- */
-.setting-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--tap); padding: 0.25rem 0; border-bottom: 1px solid var(--border); }
-.stepper { display: inline-flex; align-items: center; gap: 0.25rem; }
+.settings-group { margin-bottom: 1.5rem; }
+.settings-group > h2 { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.5rem 0.25rem; font-size: 1rem; }
+.settings-group > h2 .icon { color: var(--accent); }
+.settings-card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.settings-card > * + *, .setting-fold-body .setting-row, .settings-card .toggle-list li + li { border-top: 1px solid var(--border); }
+.setting-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.5rem 1rem; min-height: 60px; padding: 0.6rem 1rem; }
+label.setting-row { flex-wrap: nowrap; cursor: pointer; }
+.setting-text { flex: 1 1 14rem; min-width: 0; overflow-wrap: anywhere; }
+.setting-text > span { display: block; }
+.setting-control { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; max-width: 100%; }
+.setting-control .btn { margin: 0; }
+.setting-note { margin: 0; padding: 0.75rem 1rem; font-size: 0.85rem; color: var(--text-muted); }
+.setting-note.warn-text { color: var(--warn); }
+.settings-card > .setting-progress { padding: 0 1rem 0.75rem; border-top: 0; }
+.setting-progress p { margin: 0; }
+.setting-fold > summary { display: flex; align-items: center; justify-content: space-between; min-height: 60px; padding: 0.6rem 1rem; font-weight: 600; cursor: pointer; list-style: none; }
+.setting-fold > summary::-webkit-details-marker { display: none; }
+.setting-fold > summary::after { content: ''; flex: none; width: 9px; height: 9px; margin: 0 6px; border: solid var(--text-muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.setting-fold[open] > summary::after { transform: rotate(-135deg); }
+.setting-fold-body { padding: 0 1rem 0.75rem; }
+.setting-fold-body .setting-row { padding-inline: 0; }
+.settings-card .toggle-row { padding: 0.6rem 1rem; border-bottom: 0; }
+.settings-card .impact { margin: 0; border-radius: 0; }
+.stepper { display: inline-flex; align-items: center; gap: 8px; }
+.stepper .icon-btn { border: 1px solid var(--border); background: var(--surface-alt); }
 .stepper output { min-width: 3rem; text-align: center; white-space: nowrap; }
-.font-size-row { flex-wrap: wrap; gap: 8px; }
-.font-size-row .stepper { flex: none; gap: 8px; }
-.font-size-preview { padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
-.switch { width: 1.4rem; height: 1.4rem; accent-color: var(--accent); }
+.settings-card > .font-size-preview { margin: 0; padding: 0 1rem 0.75rem; border-top: 0; color: var(--text-muted); }
+.switch {
+  appearance: none; flex: none; position: relative; width: 48px; height: 28px; margin: 0; border-radius: 999px;
+  background: var(--border); cursor: pointer;
+}
+.switch::after { content: ''; position: absolute; top: 4px; left: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--text-muted); }
+.switch:checked { background: var(--accent); }
+.switch:checked::after { left: 24px; background: #000; }
 .toggle-row { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.6rem 0; border-bottom: 1px solid var(--border); cursor: pointer; }
 .toggle-row input { width: 1.4rem; height: 1.4rem; margin-top: 0.15rem; accent-color: var(--accent); flex: none; }
-label.btn { position: relative; }
 
 /* ---------- sheets & overlays ---------- */
 .sheet-backdrop { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-end; justify-content: center; background: rgb(0 0 0 / 0.65); }
@@ -632,7 +658,6 @@ label.btn { position: relative; }
 .sync-chip { min-height: 44px; font-size: 14px; color: var(--warn); background: transparent; border: 0; cursor: pointer; }
 .sync-chip span { display: inline-block; width: 52px; color: var(--text-muted); }
 .sync-panel, .sync-panel .btn { overflow-wrap: anywhere; white-space: normal; max-width: 100%; }
-.sync-panel details { margin-block: .6rem; }
 .sync-panel input { max-width: 100%; font: inherit; box-sizing: border-box; }
 
 /* Build tab: bracket, goal, loot, play and keep rows, stages, gear cards (ui-guidelines.md → Characters and builds). */
