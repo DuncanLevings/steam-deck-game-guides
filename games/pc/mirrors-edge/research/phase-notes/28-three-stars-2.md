@@ -1,0 +1,3 @@
+# 28-three-stars-2
+
+Times: D01. Pace: S07 run scaled to the star time, approximate. Shown without the kick glitch (S17): Edge, Arland, Flight.
