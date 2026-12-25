@@ -1,13 +1,13 @@
 # Route plan — The Wind Waker HD (Stage 3 skeleton)
 
-Stage 3, 2026-12-24. Awaiting owner approval. Inputs: `gate.md` (approved), `stages.md`, `systems.md`, `missables.md`, `rates.md`, `endgame.md`, `coverage.md` and `../coverage.json`, `mods.md`, `device-compat.md`, `difficulty.md`, `data.md`. Phase stubs are in `../phases/` (planned steps in a comment in each), handbook stubs in `../handbook/`.
+Stage 3, 2026-12-24. **Approved by the owner 2026-12-24.** Inputs: `gate.md` (approved), `stages.md`, `systems.md`, `missables.md`, `rates.md`, `endgame.md`, `coverage.md` and `../coverage.json`, `mods.md`, `device-compat.md`, `difficulty.md`, `data.md`. Phase stubs are in `../phases/` (planned steps in a comment in each), handbook stubs in `../handbook/`.
 
 ## Principles used
 
 - **Story order, with optional sweeps where a new tool opens them.** Each sweep follows the tool that unlocks it: Boomerang and Deku Leaf (08–09), Bombs (12–14), Bow (17), Skull Hammer (19), Power Bracelets (21), Hookshot (24–28). No sweep comes back for something an earlier one could have taken, except the dungeon Tingle Statues, which need Bombs (14).
 - **Compounding unlocks first:** Deluxe Picto Box on the first Windfall visit (03), because every figurine photo needs colour and three deadlines come soon (Kogoli, Big Octo, Cyclos); double magic (08); Swift Sail at the first auction after the Woods (10; satisfies all three readings of C-06); wallet 1,000 and 5,000 together on the Bombs trip (12) before Rock Spire's 900–950 purchases (14); bomb bag (17) and quiver (19) as soon as they open; Hurricane Spin and Hero's Charm before the Triforce hunt's hardest fights (24–25).
 - **Hero Mode** (`difficulty.md`): every dungeon phase opens with a prep step (full bottles, potions or fairies, Elixir Soup once Grandma makes it), and every boss step has a `:::plan` with Hero Mode damage in mind. The Savage Labyrinth (25) comes after the Mirror Shield, Hurricane Spin and the fourth bottle.
-- **Rupees:** sunken treasure pays about 5,550 against 8,000–9,000 spent (RT-015, RT-020), so salvage is done as charts arrive (09, 24, 28), and the one optional top-up is Fishman target practice (17).
+- **Rupees:** chart salvage pays about 5,100 (DATA-007) against 8,000–9,000 spent (RT-015, RT-020), so salvage is done as charts arrive (09, 24, 28), and the one optional top-up is Fishman target practice (17).
 - **Times are planning budgets** from `rates.md` and the walkthrough lengths; no source measures HD times. Each phase is 30–90 minutes.
 
 ## Phases
@@ -49,7 +49,7 @@ Stage 3, 2026-12-24. Awaiting owner approval. Inputs: `gate.md` (approved), `sta
 | 32 | 32-ganons-tower | Hyrule and Ganon's Tower | 90m | rematch and maze photos | **Mighty Darknut, rematch bosses, Phantom Ganon, Puppet Ganon** (MI-017 to MI-020); portal back to the sea until the last door (MI-030) |
 | 33 | 33-the-final-battle | The final battle | 35m | credits | Ganon and Zelda photo or Legendary Pictographs (MI-021); point of no return (MI-031) |
 
-**Total: 2,515 minutes, about 42 hours** (41.4 h without setup).
+**Total: 2,515 minutes, about 42 hours** (41.4 h without setup). After the Stage 4 first draft the phase files total **2,570 minutes (about 43 hours)**; the phase files' `est` is current, this table is the approved plan. Stage 4 moved a few collectibles between phases (logged in `phase-notes/consistency-pass.md` and each phase note).
 
 Figurine photos are taken all through the route as each subject appears (the Picto Box holds 12; Carlov makes up to 12 a visit), so phases 30–31 only catch what's left.
 
@@ -58,7 +58,7 @@ Figurine photos are taken all through the route as each subject appears (the Pic
 | Grind | Phase | Budget | Optional? |
 |---|---|---|---|
 | Joy Pendants: 20 for the Cabana Deed (RT-040) | collected along the route; topped up in 25 | 0–30 min | the first 20 are **required** (the Cabana shard) |
-| Joy Pendants: 40 more for TC 45 | 29 | 20–40 min | yes (TC 45's Silver Rupee) |
+| Joy Pendants: 20 more for TC 45 (40 in total) | 29 | 10–20 min | yes (TC 45's Silver Rupee) |
 | Skull Necklaces 20 + 3 (RT-041) | 21 | 30–40 min | yes (TC 2 → PoH 32, TC 42) |
 | Golden Feathers 20 (RT-043) | 21 | 20–30 min | yes (PoH 38) |
 | Knight's Crests 10 (RT-042) | met through dungeons; 24 | 0–20 min | yes (Hurricane Spin) |

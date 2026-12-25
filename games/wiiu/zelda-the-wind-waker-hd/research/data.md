@@ -120,3 +120,19 @@ The seven gallery rooms (`figureA`–`figureG`, `Room0`) hold 24, 27, 14, 18, 19
 - D02 — same repo, `logic/data/item_data.yaml`.
 - D03 — same repo, `command/WriteLocations.cpp` (actor field layout per actor name).
 - D04 — same repo, `README.md` (USA-only support; decrypted game layout).
+
+## DATA-010: Nintendo Gallery rooms by figurine id
+
+The `Figure` actors' parameter byte in `figureA_Room0` to `figureG_Room0` gives each pedestal's figurine id (decoded in the phase 30 pass; counts match DATA-009). The figurine description messages run in the same id order, which names each room's subjects.
+
+| Room | Figurine ids | Count | Subjects |
+|---|---|---|---|
+| A | 41–64 | 24 | Great Sea people and travellers; the last pedestal is the Link and King of Red Lions statue |
+| B | 14–40 | 27 | Windfall Island |
+| C | 0–13 | 14 | Outset Island |
+| D | 116–133 | 18 | bosses and the fortress |
+| E | 97–115 | 19 | monsters |
+| F | 65–82 | 18 | Dragon Roost Island |
+| G | 83–96 | 14 | Forest Haven |
+
+Used by phases 30–33 and `coverage.json` gallery-room-a to g.

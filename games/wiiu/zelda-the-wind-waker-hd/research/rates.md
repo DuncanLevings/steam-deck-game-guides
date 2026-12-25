@@ -25,7 +25,7 @@ Original summary, Stage 2, 2026-12-24 (systems agent). Claim IDs are permanent. 
 
 ## Rupee income that the 100% route collects anyway
 
-- **RT-020** Sunken treasure from charts: 25 Silver (5,000), 5 Orange (500), 1 Purple (50) = **5,550** (sourced, S050 Sunken Treasure HD tab). This alone covers most of RT-015, so a dedicated Rupee grind is mostly avoidable if charts are salvaged before the big purchases (recommendation).
+- **RT-020** Sunken treasure from charts: **24 Silver (4,800), 3 Orange (300), 1 Green (1) = 5,101** from the game data (data.md DATA-007: 12 charts hold Pieces of Heart, 6 hold special charts). S050's HD tab gives 25 Silver, 5 Orange, 1 Purple = 5,550; the dump wins. This alone covers most of RT-015, so a dedicated Rupee grind is mostly avoidable if charts are salvaged before the big purchases (recommendation).
 - **RT-021** Tingle Statues: 5 x 50 + 500 = 750 (sourced, S050 Tingle Statue, Knuckle).
 - **RT-022** One-time prizes: Orca combat training Purple (100 hits), Orange (300), Silver (1,000 hits) (S052 Minigames); Private Oasis sliding puzzles 50 each plus 200 for all (S052; puzzle count **data**); Mail Center 25-letter sort at 3 Rupees per letter once (S050); Savage Labyrinth rest floors, 3 large vases of 101 each (S050); Big Octo and warship rings (stages.md).
 - **RT-023** Selling spare spoils to Beedle: 20 each for Joy Pendants, Skull Necklaces, Knight's Crests, Golden Feathers, Boko Baba Seeds; 10-15 for jellies (sourced S050 Spoil table). Never sell below the quest counts in RT-040, nor Blue Chu Jelly (finite).
