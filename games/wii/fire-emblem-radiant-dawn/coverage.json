@@ -1,4 +1,1398 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ra-a-silver-haired-maiden",
+      "name": "A Silver-Haired Maiden",
+      "desc": "Clear 1-Prologue on Normal",
+      "steps": [
+        "02-ch1-prologue-prologue@normal"
+      ]
+    },
+    {
+      "id": "ra-a-miracle-in-the-alley",
+      "name": "A Miracle In the Alley",
+      "desc": "Clear 1-1 on Normal",
+      "steps": [
+        "02-ch1-prologue-ch1@normal"
+      ]
+    },
+    {
+      "id": "ra-recovery-thievery",
+      "name": "Recovery Thievery",
+      "desc": "Clear 1-2 on Normal",
+      "steps": [
+        "03-ch1-2-3-ch2@normal"
+      ]
+    },
+    {
+      "id": "ra-fight-for-what-s-right",
+      "name": "Fight for What's Right",
+      "desc": "1-3: Laura talks to Aran",
+      "steps": [
+        "03-ch1-2-3-aran@normal"
+      ]
+    },
+    {
+      "id": "ra-a-strong-country",
+      "name": "A Strong Country",
+      "desc": "Clear 1-3 on Normal",
+      "steps": [
+        "03-ch1-2-3-ch3@normal"
+      ]
+    },
+    {
+      "id": "ra-a-shy-party",
+      "name": "A Shy Party",
+      "desc": "1-4 base: talk to Meg",
+      "steps": [
+        "04-ch1-4-meg@normal"
+      ]
+    },
+    {
+      "id": "ra-an-angel-in-the-darkness",
+      "name": "An Angel in the Darkness",
+      "desc": "Clear 1-4 on Normal",
+      "steps": [
+        "04-ch1-4-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-defending-in-the-desert",
+      "name": "Defending in the Desert",
+      "desc": "Clear 1-5 on Normal",
+      "steps": [
+        "05-ch1-5-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-the-choice-to-protect",
+      "name": "The Choice to Protect",
+      "desc": "Clear 1-6 with Fiona alive",
+      "steps": [
+        "06-ch1-6-stage-2@normal"
+      ]
+    },
+    {
+      "id": "ra-vicious-tactics",
+      "name": "Vicious Tactics",
+      "desc": "Clear 1-6 on Normal",
+      "steps": [
+        "06-ch1-6-stage-2@normal"
+      ]
+    },
+    {
+      "id": "ra-companions",
+      "name": "Companions",
+      "desc": "1-7 base: Meg and Zihark",
+      "steps": [
+        "07-ch1-7-meg-zihark@normal"
+      ]
+    },
+    {
+      "id": "ra-three-s-a-crowd",
+      "name": "Three's a Crowd",
+      "desc": "1-7: Sothe talks to Tormod",
+      "steps": [
+        "07-ch1-7-tormod@normal"
+      ]
+    },
+    {
+      "id": "ra-prison-break",
+      "name": "Prison Break",
+      "desc": "Clear 1-7 on Normal",
+      "steps": [
+        "07-ch1-7-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-rescue-rangers",
+      "name": "Rescue Rangers",
+      "desc": "Clear 1-8 on Normal with every prisoner alive",
+      "steps": [
+        "08-ch1-8-prisoners@normal"
+      ]
+    },
+    {
+      "id": "ra-swamp-life",
+      "name": "Swamp Life",
+      "desc": "Clear 1-8 on Normal",
+      "steps": [
+        "08-ch1-8-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-rescue-party",
+      "name": "Rescue Party",
+      "desc": "Clear 1-9 on Normal",
+      "steps": [
+        "09-ch1-endgame-ch9@normal"
+      ]
+    },
+    {
+      "id": "ra-last-bastion",
+      "name": "Last Bastion",
+      "desc": "Clear 1-Endgame on Normal",
+      "steps": [
+        "09-ch1-endgame-endgame@normal"
+      ]
+    },
+    {
+      "id": "ra-head-in-the-clouds",
+      "name": "Head in the Clouds",
+      "desc": "2-Prologue: Marcia talks to Haar",
+      "steps": [
+        "10-ch2-prologue-haar@normal"
+      ]
+    },
+    {
+      "id": "ra-of-countries-and-kings",
+      "name": "Of Countries and Kings",
+      "desc": "Clear 2-Prologue on Normal",
+      "steps": [
+        "10-ch2-prologue-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-a-girl-s-girl",
+      "name": "A Girl's Girl",
+      "desc": "2-1: Nephenee or Brom talks to Heather",
+      "steps": [
+        "11-ch2-1-heather@normal"
+      ]
+    },
+    {
+      "id": "ra-queen-s-guard",
+      "name": "Queen's Guard",
+      "desc": "Clear 2-1 on Normal",
+      "steps": [
+        "11-ch2-1-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-eyes-in-the-dark",
+      "name": "Eyes in the Dark",
+      "desc": "Clear 2-2 on Normal",
+      "steps": [
+        "12-ch2-2-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-who-is-this-strange-man",
+      "name": "Who Is This Strange Man?",
+      "desc": "2-3 base: talk to Danved",
+      "steps": [
+        "13-ch2-3-danved@normal"
+      ]
+    },
+    {
+      "id": "ra-the-brave-lance",
+      "name": "The Brave Lance",
+      "desc": "2-3 base: Elincia and Geoffrey",
+      "steps": [
+        "13-ch2-3-brave-lance@normal"
+      ]
+    },
+    {
+      "id": "ra-quell-the-rebellion",
+      "name": "Quell the Rebellion",
+      "desc": "Clear 2-3 on Normal",
+      "steps": [
+        "13-ch2-3-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-everyone-knows-her-name",
+      "name": "Everyone Knows Her Name",
+      "desc": "2-Endgame base: talk to Calill",
+      "steps": [
+        "14-ch2-endgame-calill@normal"
+      ]
+    },
+    {
+      "id": "ra-last-of-the-line",
+      "name": "Last of the Line",
+      "desc": "Clear 2-Endgame on Normal",
+      "steps": [
+        "14-ch2-endgame-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-intersecting-vows",
+      "name": "Intersecting Vows",
+      "desc": "Clear 3-Prologue on Normal",
+      "steps": [
+        "15-ch3-prologue-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-kitten-smitten",
+      "name": "Kitten Smitten",
+      "desc": "3-1 base: Shinon and Gatrie",
+      "steps": [
+        "16-ch3-1-shinon-gatrie@normal"
+      ]
+    },
+    {
+      "id": "ra-siege-of-the-fortress",
+      "name": "Siege of the Fortress",
+      "desc": "Clear 3-1 on Normal",
+      "steps": [
+        "16-ch3-1-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-the-three-brothers",
+      "name": "The Three Brothers",
+      "desc": "3-2 base: Oscar, Boyd and Rolf",
+      "steps": [
+        "17-ch3-2-three-brothers@normal"
+      ]
+    },
+    {
+      "id": "ra-alliances",
+      "name": "Alliances",
+      "desc": "Clear 3-2 on Normal",
+      "steps": [
+        "17-ch3-2-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-now-you-re-just-horsin-around",
+      "name": "Now You're Just Horsin' Around",
+      "desc": "Clear 3-3 on Normal with every horse alive",
+      "steps": [
+        "18-ch3-3-horses@normal"
+      ]
+    },
+    {
+      "id": "ra-failing-supplies",
+      "name": "Failing Supplies",
+      "desc": "Clear 3-3 on Normal",
+      "steps": [
+        "18-ch3-3-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-rescue-mission",
+      "name": "Rescue Mission",
+      "desc": "Clear 3-4 on Normal",
+      "steps": [
+        "19-ch3-4-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-defender",
+      "name": "Defender",
+      "desc": "Clear 3-5 on Normal",
+      "steps": [
+        "20-ch3-5-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-stalemate-in-the-forest",
+      "name": "Stalemate in the Forest",
+      "desc": "Clear 3-6 on Normal",
+      "steps": [
+        "21-ch3-6-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-early-bird",
+      "name": "Early Bird",
+      "desc": "3-7: Ike or Reyson talks to Janaff or Ulki",
+      "steps": [
+        "22-ch3-7-hawks@normal"
+      ]
+    },
+    {
+      "id": "ra-through-the-river",
+      "name": "Through the River",
+      "desc": "Clear 3-7 on Normal",
+      "steps": [
+        "22-ch3-7-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-ash-and-flame",
+      "name": "Ash and Flame",
+      "desc": "Clear 3-8 on Normal",
+      "steps": [
+        "23-ch3-8-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-village-heroes",
+      "name": "Village Heroes",
+      "desc": "Clear 3-9 on Normal",
+      "steps": [
+        "24-ch3-9-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-in-defense",
+      "name": "In Defense",
+      "desc": "Clear 3-10 on Normal",
+      "steps": [
+        "25-ch3-10-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-bridge-standoff",
+      "name": "Bridge Standoff",
+      "desc": "Clear 3-11 on Normal",
+      "steps": [
+        "26-ch3-11-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-against-the-wall",
+      "name": "Against the Wall",
+      "desc": "Clear 3-12 on Normal",
+      "steps": [
+        "27-ch3-12-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-the-future-has-changed",
+      "name": "The Future Has Changed",
+      "desc": "3-13 base, second run: spare Pelleas",
+      "steps": [
+        "29-ch3-13-spare-pelleas@hard"
+      ]
+    },
+    {
+      "id": "ra-hold-the-line",
+      "name": "Hold the Line",
+      "desc": "Clear 3-13 on Normal",
+      "steps": [
+        "29-ch3-13-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-a-fight-against-friends",
+      "name": "A Fight Against Friends",
+      "desc": "3-13 on Normal: defeat Ike",
+      "steps": [
+        "28-ch3-13-ike-ike@normal"
+      ]
+    },
+    {
+      "id": "ra-protection",
+      "name": "Protection",
+      "desc": "3-Endgame base: Boyd and Mist",
+      "steps": [
+        "30-ch3-endgame-protection@normal"
+      ]
+    },
+    {
+      "id": "ra-the-release",
+      "name": "The Release",
+      "desc": "Clear 3-Endgame on Normal",
+      "steps": [
+        "30-ch3-endgame-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-mjolnir-king-of-lightning",
+      "name": "Mjolnir, King of Lightning",
+      "desc": "4-Prologue base: get Rexbolt",
+      "steps": [
+        "31-ch4-prologue-base@normal"
+      ]
+    },
+    {
+      "id": "ra-gods-and-men",
+      "name": "Gods and Men",
+      "desc": "Clear 4-Prologue on Normal",
+      "steps": [
+        "31-ch4-prologue-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-fimbulveltr-king-of-wind",
+      "name": "Fimbulveltr, King of Wind",
+      "desc": "4-1 base: get Rexcalibur",
+      "steps": [
+        "32-ch4-1-base@normal"
+      ]
+    },
+    {
+      "id": "ra-ambush-in-the-snow",
+      "name": "Ambush in the Snow",
+      "desc": "Clear 4-1 on Normal",
+      "steps": [
+        "32-ch4-1-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-unnamed-king-of-flames",
+      "name": "Unnamed King of Flames",
+      "desc": "4-2 base: get Rexflame",
+      "steps": [
+        "33-ch4-2-base@normal"
+      ]
+    },
+    {
+      "id": "ra-cruel-irony",
+      "name": "Cruel Irony",
+      "desc": "Clear 4-2 on Normal",
+      "steps": [
+        "33-ch4-2-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-secret-swordfighter",
+      "name": "Secret Swordfighter",
+      "desc": "4-3: Micaiah finds Stefan",
+      "steps": [
+        "34-ch4-3-stefan@normal"
+      ]
+    },
+    {
+      "id": "ra-befitting-treasure-for-a-rogue",
+      "name": "Befitting Treasure for a Rogue",
+      "desc": "4-3: dig up Baselard",
+      "steps": [
+        "34-ch4-3-baselard@normal"
+      ]
+    },
+    {
+      "id": "ra-treachery-in-the-sand",
+      "name": "Treachery in the Sand",
+      "desc": "Clear 4-3 on Normal",
+      "steps": [
+        "34-ch4-3-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-finally-true-beauty",
+      "name": "Finally, True Beauty!",
+      "desc": "4-4: Rafiel meets Oliver",
+      "steps": [
+        "35-ch4-4-oliver@normal"
+      ]
+    },
+    {
+      "id": "ra-housewarming",
+      "name": "Housewarming",
+      "desc": "Clear 4-4 on Normal",
+      "steps": [
+        "35-ch4-4-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-for-a-price",
+      "name": "...For a Price",
+      "desc": "4-5: hire Volke for 3,000 gold",
+      "steps": [
+        "36-ch4-5-volke@normal"
+      ]
+    },
+    {
+      "id": "ra-repent",
+      "name": "Repent",
+      "desc": "Clear 4-5 on Normal",
+      "steps": [
+        "36-ch4-5-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-a-familiar-affair",
+      "name": "A Familiar Affair",
+      "desc": "4-Endgame 1 base: recruit Renning",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "ra-the-last-arm-of-greil",
+      "name": "The Last Arm of Greil",
+      "desc": "4-Endgame 1 base: get Urvan",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "ra-entering-the-tower",
+      "name": "Entering the Tower",
+      "desc": "Clear 4-Endgame 1 on Normal",
+      "steps": [
+        "37-tower-1-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-fated-showdown",
+      "name": "Fated Showdown",
+      "desc": "Clear 4-Endgame 2 on Normal",
+      "steps": [
+        "38-tower-2-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-bonds",
+      "name": "Bonds",
+      "desc": "4-Endgame 3 base: Micaiah and Sothe",
+      "steps": [
+        "39-tower-3-bonds@normal"
+      ]
+    },
+    {
+      "id": "ra-on-the-edge",
+      "name": "On the Edge",
+      "desc": "Clear 4-Endgame 3 on Normal",
+      "steps": [
+        "39-tower-3-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-puppetmaster",
+      "name": "Puppetmaster...?",
+      "desc": "Clear 4-Endgame 4 on Normal",
+      "steps": [
+        "40-tower-4-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-light-of-creation",
+      "name": "Light of Creation",
+      "desc": "4-Endgame 5, second run: Lehran joins",
+      "steps": [
+        "41-tower-5-lehran@hard"
+      ]
+    },
+    {
+      "id": "ra-radiant-dawn",
+      "name": "Radiant Dawn",
+      "desc": "Clear 4-Endgame 5 on Normal",
+      "steps": [
+        "41-tower-5-clear@normal"
+      ]
+    },
+    {
+      "id": "ra-escape",
+      "name": "Escape!",
+      "desc": "Clear 1-Prologue on Hard",
+      "steps": [
+        "02-ch1-prologue-prologue@hard"
+      ]
+    },
+    {
+      "id": "ra-stairway-to-victory",
+      "name": "Stairway to Victory",
+      "desc": "Clear 1-Endgame on Hard",
+      "steps": [
+        "09-ch1-endgame-endgame@hard"
+      ]
+    },
+    {
+      "id": "ra-airborne",
+      "name": "Airborne",
+      "desc": "Clear 2-Prologue on Hard",
+      "steps": [
+        "10-ch2-prologue-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-castle-under-seige",
+      "name": "Castle Under Seige",
+      "desc": "Clear 2-Endgame on Hard",
+      "steps": [
+        "14-ch2-endgame-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-alliances-forged",
+      "name": "Alliances Forged",
+      "desc": "Clear 3-Prologue on Hard",
+      "steps": [
+        "15-ch3-prologue-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-factions",
+      "name": "Factions",
+      "desc": "Clear 3-7 on Hard",
+      "steps": [
+        "22-ch3-7-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-judgement",
+      "name": "Judgement",
+      "desc": "Clear 3-Endgame on Hard",
+      "steps": [
+        "30-ch3-endgame-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-cold-decisions",
+      "name": "Cold Decisions",
+      "desc": "Clear 4-Prologue on Hard",
+      "steps": [
+        "31-ch4-prologue-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-heart-of-sand",
+      "name": "Heart of Sand",
+      "desc": "Clear 4-3 on Hard",
+      "steps": [
+        "34-ch4-3-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-advances",
+      "name": "Advances",
+      "desc": "Clear 4-Endgame 1 on Hard",
+      "steps": [
+        "37-tower-1-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-a-father-s-fight",
+      "name": "A Father's Fight",
+      "desc": "Clear 4-Endgame 3 on Hard",
+      "steps": [
+        "39-tower-3-clear@hard"
+      ]
+    },
+    {
+      "id": "ra-the-path-of-radiance",
+      "name": "The Path of Radiance",
+      "desc": "Clear 4-Endgame 5 on Hard",
+      "steps": [
+        "41-tower-5-clear@hard"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "recruit-micaiah",
+      "group": "Recruits",
+      "name": "Micaiah",
+      "steps": [
+        "02-ch1-prologue-prologue@normal"
+      ]
+    },
+    {
+      "id": "recruit-edward",
+      "group": "Recruits",
+      "name": "Edward",
+      "steps": [
+        "02-ch1-prologue-prologue@normal"
+      ]
+    },
+    {
+      "id": "recruit-leonardo",
+      "group": "Recruits",
+      "name": "Leonardo",
+      "steps": [
+        "02-ch1-prologue-prologue@normal"
+      ]
+    },
+    {
+      "id": "recruit-nolan",
+      "group": "Recruits",
+      "name": "Nolan",
+      "steps": [
+        "02-ch1-prologue-ch1@normal"
+      ]
+    },
+    {
+      "id": "recruit-laura",
+      "group": "Recruits",
+      "name": "Laura",
+      "steps": [
+        "03-ch1-2-3-ch2@normal"
+      ]
+    },
+    {
+      "id": "recruit-sothe",
+      "group": "Recruits",
+      "name": "Sothe",
+      "steps": [
+        "03-ch1-2-3-ch2@normal"
+      ]
+    },
+    {
+      "id": "recruit-ilyana",
+      "group": "Recruits",
+      "name": "Ilyana",
+      "steps": [
+        "03-ch1-2-3-ch3@normal"
+      ]
+    },
+    {
+      "id": "recruit-aran",
+      "group": "Recruits",
+      "name": "Aran",
+      "steps": [
+        "03-ch1-2-3-aran@normal"
+      ]
+    },
+    {
+      "id": "recruit-meg",
+      "group": "Recruits",
+      "name": "Meg",
+      "steps": [
+        "04-ch1-4-meg@normal"
+      ]
+    },
+    {
+      "id": "recruit-volug",
+      "group": "Recruits",
+      "name": "Volug",
+      "steps": [
+        "05-ch1-5-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-jill",
+      "group": "Recruits",
+      "name": "Jill",
+      "steps": [
+        "06-ch1-6-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-tauroneo",
+      "group": "Recruits",
+      "name": "Tauroneo",
+      "steps": [
+        "06-ch1-6-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-zihark",
+      "group": "Recruits",
+      "name": "Zihark",
+      "steps": [
+        "06-ch1-6-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-fiona",
+      "group": "Recruits",
+      "name": "Fiona",
+      "steps": [
+        "07-ch1-7-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-tormod",
+      "group": "Recruits",
+      "name": "Tormod",
+      "steps": [
+        "07-ch1-7-tormod@normal"
+      ]
+    },
+    {
+      "id": "recruit-muarim",
+      "group": "Recruits",
+      "name": "Muarim",
+      "steps": [
+        "07-ch1-7-tormod@normal"
+      ]
+    },
+    {
+      "id": "recruit-vika",
+      "group": "Recruits",
+      "name": "Vika",
+      "steps": [
+        "07-ch1-7-tormod@normal"
+      ]
+    },
+    {
+      "id": "recruit-nailah",
+      "group": "Recruits",
+      "name": "Nailah",
+      "steps": [
+        "08-ch1-8-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-rafiel",
+      "group": "Recruits",
+      "name": "Rafiel",
+      "steps": [
+        "08-ch1-8-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-black-knight",
+      "group": "Recruits",
+      "name": "Black Knight",
+      "steps": [
+        "09-ch1-endgame-black-knight@normal"
+      ]
+    },
+    {
+      "id": "recruit-elincia",
+      "group": "Recruits",
+      "name": "Elincia",
+      "steps": [
+        "10-ch2-prologue-start@normal"
+      ]
+    },
+    {
+      "id": "recruit-marcia",
+      "group": "Recruits",
+      "name": "Marcia",
+      "steps": [
+        "10-ch2-prologue-start@normal"
+      ]
+    },
+    {
+      "id": "recruit-leanne",
+      "group": "Recruits",
+      "name": "Leanne",
+      "steps": [
+        "10-ch2-prologue-start@normal"
+      ]
+    },
+    {
+      "id": "recruit-nealuchi",
+      "group": "Recruits",
+      "name": "Nealuchi",
+      "steps": [
+        "10-ch2-prologue-start@normal"
+      ]
+    },
+    {
+      "id": "recruit-haar",
+      "group": "Recruits",
+      "name": "Haar",
+      "steps": [
+        "10-ch2-prologue-haar@normal"
+      ]
+    },
+    {
+      "id": "recruit-brom",
+      "group": "Recruits",
+      "name": "Brom",
+      "steps": [
+        "11-ch2-1-heather@normal"
+      ]
+    },
+    {
+      "id": "recruit-nephenee",
+      "group": "Recruits",
+      "name": "Nephenee",
+      "steps": [
+        "11-ch2-1-heather@normal"
+      ]
+    },
+    {
+      "id": "recruit-heather",
+      "group": "Recruits",
+      "name": "Heather",
+      "steps": [
+        "11-ch2-1-heather@normal"
+      ]
+    },
+    {
+      "id": "recruit-lucia",
+      "group": "Recruits",
+      "name": "Lucia",
+      "steps": [
+        "12-ch2-2-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-mordecai",
+      "group": "Recruits",
+      "name": "Mordecai",
+      "steps": [
+        "12-ch2-2-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-lethe",
+      "group": "Recruits",
+      "name": "Lethe",
+      "steps": [
+        "12-ch2-2-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-geoffrey",
+      "group": "Recruits",
+      "name": "Geoffrey",
+      "steps": [
+        "13-ch2-3-clear@normal"
+      ]
+    },
+    {
+      "id": "recruit-kieran",
+      "group": "Recruits",
+      "name": "Kieran",
+      "steps": [
+        "13-ch2-3-clear@normal"
+      ]
+    },
+    {
+      "id": "recruit-astrid",
+      "group": "Recruits",
+      "name": "Astrid",
+      "steps": [
+        "13-ch2-3-clear@normal"
+      ]
+    },
+    {
+      "id": "recruit-makalov",
+      "group": "Recruits",
+      "name": "Makalov",
+      "steps": [
+        "13-ch2-3-clear@normal"
+      ]
+    },
+    {
+      "id": "recruit-danved",
+      "group": "Recruits",
+      "name": "Danved",
+      "steps": [
+        "13-ch2-3-danved@normal"
+      ]
+    },
+    {
+      "id": "recruit-calill",
+      "group": "Recruits",
+      "name": "Calill",
+      "steps": [
+        "14-ch2-endgame-calill@normal"
+      ]
+    },
+    {
+      "id": "recruit-ike",
+      "group": "Recruits",
+      "name": "Ike",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-titania",
+      "group": "Recruits",
+      "name": "Titania",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-soren",
+      "group": "Recruits",
+      "name": "Soren",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-mist",
+      "group": "Recruits",
+      "name": "Mist",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-rolf",
+      "group": "Recruits",
+      "name": "Rolf",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-boyd",
+      "group": "Recruits",
+      "name": "Boyd",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-oscar",
+      "group": "Recruits",
+      "name": "Oscar",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-shinon",
+      "group": "Recruits",
+      "name": "Shinon",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-gatrie",
+      "group": "Recruits",
+      "name": "Gatrie",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-rhys",
+      "group": "Recruits",
+      "name": "Rhys",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-mia",
+      "group": "Recruits",
+      "name": "Mia",
+      "steps": [
+        "15-ch3-prologue-army@normal"
+      ]
+    },
+    {
+      "id": "recruit-ranulf",
+      "group": "Recruits",
+      "name": "Ranulf",
+      "steps": [
+        "19-ch3-4-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-kyza",
+      "group": "Recruits",
+      "name": "Kyza",
+      "steps": [
+        "19-ch3-4-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-lyre",
+      "group": "Recruits",
+      "name": "Lyre",
+      "steps": [
+        "19-ch3-4-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-reyson",
+      "group": "Recruits",
+      "name": "Reyson",
+      "steps": [
+        "20-ch3-5-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-janaff",
+      "group": "Recruits",
+      "name": "Janaff",
+      "steps": [
+        "22-ch3-7-hawks@normal"
+      ]
+    },
+    {
+      "id": "recruit-ulki",
+      "group": "Recruits",
+      "name": "Ulki",
+      "steps": [
+        "22-ch3-7-hawks@normal"
+      ]
+    },
+    {
+      "id": "recruit-sigrun",
+      "group": "Recruits",
+      "name": "Sigrun",
+      "steps": [
+        "26-ch3-11-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-tanith",
+      "group": "Recruits",
+      "name": "Tanith",
+      "steps": [
+        "26-ch3-11-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-skrimir",
+      "group": "Recruits",
+      "name": "Skrimir",
+      "steps": [
+        "31-ch4-prologue-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-naesala",
+      "group": "Recruits",
+      "name": "Naesala",
+      "steps": [
+        "31-ch4-prologue-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-sanaki",
+      "group": "Recruits",
+      "name": "Sanaki",
+      "steps": [
+        "31-ch4-prologue-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-tibarn",
+      "group": "Recruits",
+      "name": "Tibarn",
+      "steps": [
+        "33-ch4-2-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-pelleas",
+      "group": "Recruits",
+      "name": "Pelleas",
+      "steps": [
+        "33-ch4-2-pelleas@hard"
+      ]
+    },
+    {
+      "id": "recruit-stefan",
+      "group": "Recruits",
+      "name": "Stefan",
+      "steps": [
+        "34-ch4-3-stefan@normal"
+      ]
+    },
+    {
+      "id": "recruit-oliver",
+      "group": "Recruits",
+      "name": "Oliver",
+      "steps": [
+        "35-ch4-4-oliver@normal"
+      ]
+    },
+    {
+      "id": "recruit-bastian",
+      "group": "Recruits",
+      "name": "Bastian",
+      "steps": [
+        "36-ch4-5-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-volke",
+      "group": "Recruits",
+      "name": "Volke",
+      "steps": [
+        "36-ch4-5-volke@normal"
+      ]
+    },
+    {
+      "id": "recruit-caineghis",
+      "group": "Recruits",
+      "name": "Caineghis",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-giffca",
+      "group": "Recruits",
+      "name": "Giffca",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-kurthnaga",
+      "group": "Recruits",
+      "name": "Kurthnaga",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-ena",
+      "group": "Recruits",
+      "name": "Ena",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-renning",
+      "group": "Recruits",
+      "name": "Renning",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "recruit-nasir",
+      "group": "Recruits",
+      "name": "Nasir",
+      "steps": [
+        "39-tower-3-nasir-gareth@normal"
+      ]
+    },
+    {
+      "id": "recruit-gareth",
+      "group": "Recruits",
+      "name": "Gareth",
+      "steps": [
+        "39-tower-3-nasir-gareth@normal"
+      ]
+    },
+    {
+      "id": "recruit-lehran",
+      "group": "Recruits",
+      "name": "Lehran",
+      "steps": [
+        "41-tower-5-lehran@hard"
+      ]
+    },
+    {
+      "id": "ss-vague-katti",
+      "group": "SS weapons and staves",
+      "name": "Vague Katti",
+      "steps": [
+        "34-ch4-3-stefan@normal"
+      ]
+    },
+    {
+      "id": "ss-alondite",
+      "group": "SS weapons and staves",
+      "name": "Alondite",
+      "steps": [
+        "38-tower-2-clear@normal"
+      ]
+    },
+    {
+      "id": "ss-wishblade",
+      "group": "SS weapons and staves",
+      "name": "Wishblade",
+      "steps": [
+        "38-tower-2-wishblade@normal"
+      ]
+    },
+    {
+      "id": "ss-urvan",
+      "group": "SS weapons and staves",
+      "name": "Urvan",
+      "steps": [
+        "37-tower-1-base@normal"
+      ]
+    },
+    {
+      "id": "ss-double-bow",
+      "group": "SS weapons and staves",
+      "name": "Double Bow",
+      "steps": [
+        "37-tower-1-clear@normal"
+      ]
+    },
+    {
+      "id": "ss-baselard",
+      "group": "SS weapons and staves",
+      "name": "Baselard",
+      "steps": [
+        "34-ch4-3-baselard@normal"
+      ]
+    },
+    {
+      "id": "ss-rexflame",
+      "group": "SS weapons and staves",
+      "name": "Rexflame",
+      "steps": [
+        "33-ch4-2-base@normal"
+      ]
+    },
+    {
+      "id": "ss-rexbolt",
+      "group": "SS weapons and staves",
+      "name": "Rexbolt",
+      "steps": [
+        "31-ch4-prologue-base@normal"
+      ]
+    },
+    {
+      "id": "ss-rexcalibur",
+      "group": "SS weapons and staves",
+      "name": "Rexcalibur",
+      "steps": [
+        "32-ch4-1-base@normal"
+      ]
+    },
+    {
+      "id": "ss-rexaura",
+      "group": "SS weapons and staves",
+      "name": "Rexaura",
+      "steps": [
+        "37-tower-1-clear@normal"
+      ]
+    },
+    {
+      "id": "ss-balberith",
+      "group": "SS weapons and staves",
+      "name": "Balberith",
+      "steps": [
+        "36-ch4-5-clear@normal"
+      ]
+    },
+    {
+      "id": "ss-matrona",
+      "group": "SS weapons and staves",
+      "name": "Matrona",
+      "steps": [
+        "37-tower-1-matrona@normal"
+      ]
+    },
+    {
+      "id": "ss-ashera-staff",
+      "group": "SS weapons and staves",
+      "name": "Ashera Staff",
+      "steps": [
+        "41-tower-5-lehran@hard"
+      ]
+    },
+    {
+      "id": "scene-ike-s-memory-scene",
+      "group": "Hidden scenes",
+      "name": "Ike's memory scene",
+      "steps": [
+        "38-tower-2-memory@hard"
+      ]
+    },
+    {
+      "id": "scene-soren-s-last-base-conversation",
+      "group": "Hidden scenes",
+      "name": "Soren's last base conversation",
+      "steps": [
+        "41-tower-5-soren-talk@hard"
+      ]
+    },
+    {
+      "id": "scene-almedha-and-soren-in-the-epilogue",
+      "group": "Hidden scenes",
+      "name": "Almedha and Soren in the epilogue",
+      "steps": [
+        "42-epilogue-almedha-soren@hard"
+      ]
+    },
+    {
+      "id": "clear-hard-mode-opened",
+      "group": "Clears",
+      "name": "Hard mode opened",
+      "steps": [
+        "42-epilogue-clear-data@normal"
+      ]
+    },
+    {
+      "id": "clear-both-runs-cleared",
+      "group": "Clears",
+      "name": "Both runs cleared",
+      "steps": [
+        "42-epilogue-clear-data@hard"
+      ]
+    }
+  ]
 }

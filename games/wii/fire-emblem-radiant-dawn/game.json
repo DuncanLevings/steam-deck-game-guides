@@ -4,9 +4,10 @@
   "title": "Fire Emblem: Radiant Dawn",
   "series": "fire-emblem",
   "platform": "wii",
-  "edition": "Wii original",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "Wii original (US, Rev 1)",
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "43-wrap-up",
   "goal": "full-100",
   "device": {
     "runsVia": "Dolphin",
@@ -16,22 +17,429 @@
   "theme": {
     "family": "fire-emblem"
   },
-  "mods": [
-    {
-      "id": "reverse-recruitment",
-      "name": "Reverse Recruitment",
-      "summary": "Optional challenge with a different recruitment order.",
-      "url": "https://feuniverse.us/t/radiant-dawn-reverse-recruitment-complete/8261",
-      "changes": [
-        "rebalance"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-hard-run-start",
+    "02-ch1-prologue",
+    "03-ch1-2-3",
+    "04-ch1-4",
+    "05-ch1-5",
+    "06-ch1-6",
+    "07-ch1-7",
+    "08-ch1-8",
+    "09-ch1-endgame",
+    "10-ch2-prologue",
+    "11-ch2-1",
+    "12-ch2-2",
+    "13-ch2-3",
+    "14-ch2-endgame",
+    "15-ch3-prologue",
+    "16-ch3-1",
+    "17-ch3-2",
+    "18-ch3-3",
+    "19-ch3-4",
+    "20-ch3-5",
+    "21-ch3-6",
+    "22-ch3-7",
+    "23-ch3-8",
+    "24-ch3-9",
+    "25-ch3-10",
+    "26-ch3-11",
+    "27-ch3-12",
+    "28-ch3-13-ike",
+    "29-ch3-13",
+    "30-ch3-endgame",
+    "31-ch4-prologue",
+    "32-ch4-1",
+    "33-ch4-2",
+    "34-ch4-3",
+    "35-ch4-4",
+    "36-ch4-5",
+    "37-tower-1",
+    "38-tower-2",
+    "39-tower-3",
+    "40-tower-4",
+    "41-tower-5",
+    "42-epilogue",
+    "43-wrap-up"
   ],
   "handbook": [
+    "02-basics",
+    "03-two-runs-and-saves",
+    "04-difficulty",
+    "05-combat",
+    "06-ground-and-height",
+    "07-moving-people",
+    "08-armies-and-base",
+    "09-bonus-exp",
+    "10-promotion",
+    "11-skills",
+    "12-supports",
+    "13-biorhythm",
+    "14-laguz",
+    "15-herons",
+    "16-weapons",
+    "17-shops-and-forging",
+    "18-hidden-items-and-stealing",
+    "19-units-to-raise",
+    "20-path-of-radiance-file",
+    "21-second-run-secrets",
+    "22-final-chapter",
+    "23-checklist-and-missables",
     "01-links"
-  ]
+  ],
+  "characters": {
+    "passes": [
+      {
+        "id": "normal",
+        "label": "Normal"
+      },
+      {
+        "id": "hard",
+        "label": "Hard"
+      }
+    ]
+  },
+  "difficulty": {
+    "setting": "Hard",
+    "notes": "The hardest setting on the US disc. It opens after a Normal clear, so the first run is on Normal. Owner rule on top: nobody dies (zero-loss)."
+  },
+  "permadeath": {
+    "enabled": true,
+    "policy": "zero-loss"
+  },
+  "databases": [
+    {
+      "id": "units",
+      "title": "Playable units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "cls",
+        "affinity"
+      ],
+      "searchFields": [
+        "name",
+        "cls",
+        "joins",
+        "affinity"
+      ],
+      "fields": [
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "cls",
+          "label": "Class and level",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Stats on joining",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "affinity",
+          "label": "Affinity",
+          "kind": "enum"
+        },
+        {
+          "key": "skill",
+          "label": "Personal skills",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotes to",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "weapons",
+        "mastery"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "enum"
+        },
+        {
+          "key": "weapons",
+          "label": "Highest weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "mov",
+          "label": "Move",
+          "kind": "number"
+        },
+        {
+          "key": "transformed",
+          "label": "Transformed",
+          "kind": "text"
+        },
+        {
+          "key": "con",
+          "label": "Build",
+          "kind": "number"
+        },
+        {
+          "key": "capacity",
+          "label": "Skill capacity",
+          "kind": "number"
+        },
+        {
+          "key": "caps",
+          "label": "Stat caps",
+          "kind": "text"
+        },
+        {
+          "key": "mastery",
+          "label": "Mastery skill",
+          "kind": "text"
+        },
+        {
+          "key": "promotesTo",
+          "label": "Promotes to",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "who",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "capacity",
+          "label": "Capacity cost",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Who has it",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Scrolls",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank",
+          "kind": "text"
+        },
+        {
+          "key": "might",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Crit",
+          "kind": "number"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "number"
+        },
+        {
+          "key": "price",
+          "label": "Shop price",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters and enemies",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "win",
+        "boss"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "loot",
+        "hidden",
+        "drops",
+        "steal",
+        "gifts",
+        "shops"
+      ],
+      "fields": [
+        {
+          "key": "win",
+          "label": "Goal",
+          "kind": "text"
+        },
+        {
+          "key": "lose",
+          "label": "You lose if",
+          "kind": "text"
+        },
+        {
+          "key": "bexp",
+          "label": "Bonus EXP on Normal",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start (Normal; ordinary soldiers are about 2 levels higher on Hard)",
+          "kind": "text"
+        },
+        {
+          "key": "later",
+          "label": "Enemies that arrive later",
+          "kind": "text"
+        },
+        {
+          "key": "loot",
+          "label": "Chests and visits",
+          "kind": "text"
+        },
+        {
+          "key": "hidden",
+          "label": "Hidden items",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Can be stolen",
+          "kind": "text"
+        },
+        {
+          "key": "gifts",
+          "label": "Gifts from events and the base",
+          "kind": "text"
+        },
+        {
+          "key": "shops",
+          "label": "Base shop",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "EXP": "Experience: 100 points make a level",
+    "Bonus EXP": "Experience paid for finishing maps, spent in the base",
+    "HP": "Hit points: at 0 the unit dies",
+    "Mov": "Move: tiles a unit can walk in a turn",
+    "Str": "Strength",
+    "Mag": "Magic",
+    "Skl": "Skill",
+    "Spd": "Speed",
+    "Lck": "Luck",
+    "Def": "Defence",
+    "Res": "Resistance",
+    "Kn": "Knight, in class names",
+    "Pal": "Paladin, in class names",
+    "Gen": "General, in class names",
+    "Armr": "Armour, in class names"
+  }
 }

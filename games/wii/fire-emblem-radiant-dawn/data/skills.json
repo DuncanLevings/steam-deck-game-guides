@@ -1,0 +1,653 @@
+{
+ "id": "skills",
+ "entries": [
+  {
+   "id": "skill-canto",
+   "name": "Canto",
+   "type": "Class",
+   "capacity": 10,
+   "effect": "After acting, the unit can use the rest of its movement",
+   "who": "Nobody starts with it",
+   "where": "None"
+  },
+  {
+   "id": "skill-tackle",
+   "name": "Shove",
+   "type": "Class",
+   "capacity": 5,
+   "effect": "Pushes a neighbour one tile",
+   "who": "Nobody starts with it",
+   "where": "None"
+  },
+  {
+   "id": "skill-steal",
+   "name": "Steal",
+   "type": "Class",
+   "capacity": 0,
+   "effect": "Takes an unequipped item from a slower enemy",
+   "who": "Nobody starts with it",
+   "where": "None"
+  },
+  {
+   "id": "skill-galldrer",
+   "name": "Galdrar",
+   "type": "Class",
+   "capacity": 0,
+   "effect": "Sings songs that let allies act again. More songs at higher levels",
+   "who": "Nobody starts with it",
+   "where": "None"
+  },
+  {
+   "id": "skill-king",
+   "name": "Formshift",
+   "type": "Class",
+   "capacity": 0,
+   "effect": "Can transform at any time and stays transformed",
+   "who": "Nobody starts with it",
+   "where": "None"
+  },
+  {
+   "id": "skill-aether",
+   "name": "Aether",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "One hit that heals, then one that ignores Defence",
+   "who": "Class: Vanguard",
+   "where": "None"
+  },
+  {
+   "id": "skill-astra",
+   "name": "Astra",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Five hits in a row",
+   "who": "Class: Trueblade",
+   "where": "None"
+  },
+  {
+   "id": "skill-crush",
+   "name": "Impale",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Four times the damage",
+   "who": "Class: Sentinel",
+   "where": "None"
+  },
+  {
+   "id": "skill-colossus",
+   "name": "Colossus",
+   "type": "Mastery",
+   "capacity": 25,
+   "effect": "Triple Strength for the blow",
+   "who": "Class: Reaver",
+   "where": "None"
+  },
+  {
+   "id": "skill-deadeye",
+   "name": "Deadeye",
+   "type": "Mastery",
+   "capacity": 25,
+   "effect": "Triple damage, and the target sleeps",
+   "who": "Class: Marksman",
+   "where": "None"
+  },
+  {
+   "id": "skill-luna",
+   "name": "Luna",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Ignores Defence and triples damage",
+   "who": "Class: Marshall",
+   "where": "None"
+  },
+  {
+   "id": "skill-luna2",
+   "name": "Eclipse",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Ignores Defence and multiplies damage by five",
+   "who": "Class: Black Knight",
+   "where": "None"
+  },
+  {
+   "id": "skill-lethality",
+   "name": "Bane",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Leaves the enemy at 1 HP. Bosses are immune",
+   "who": "Class: Whisper",
+   "where": "None"
+  },
+  {
+   "id": "skill-bane",
+   "name": "Lethality",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Kills in one hit; bosses are immune",
+   "who": "Class: Assassin",
+   "where": "None"
+  },
+  {
+   "id": "skill-flare",
+   "name": "Flare",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Ignores Resistance and heals the user",
+   "who": "Class: Arch Sage, Empress, Summoner",
+   "where": "None"
+  },
+  {
+   "id": "skill-auroral",
+   "name": "Corona",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Ignores Resistance and lowers the target's hit rate for a turn",
+   "who": "Class: Light Priestess, Saint, Chancellor",
+   "where": "None"
+  },
+  {
+   "id": "skill-sol",
+   "name": "Sol",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Triple damage, and heals the user",
+   "who": "Class: Silver Knight, Gold Knight, Valkyrie",
+   "where": "None"
+  },
+  {
+   "id": "skill-stun",
+   "name": "Stun",
+   "type": "Mastery",
+   "capacity": 25,
+   "effect": "Triple damage, and the target can't act for a turn",
+   "who": "Class: Dragonlord, Queen, Seraph Kn",
+   "where": "None"
+  },
+  {
+   "id": "skill-roar",
+   "name": "Roar",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Triple Strength, and the target can't act for a turn",
+   "who": "Class: Tiger, Lion, Lion King",
+   "where": "None"
+  },
+  {
+   "id": "skill-smash",
+   "name": "Rend",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Five times Strength, and the target can't act for a turn",
+   "who": "Class: Cat",
+   "where": "None"
+  },
+  {
+   "id": "skill-grandeur",
+   "name": "Savage",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Triple Strength, and halves the target's Skill for a turn",
+   "who": "Class: Wolf, Wolf Queen",
+   "where": "None"
+  },
+  {
+   "id": "skill-soaring",
+   "name": "Tear",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Triple Strength, and halves the target's Speed for a turn",
+   "who": "Class: Raven, Hawk, Hawk King, Raven King",
+   "where": "None"
+  },
+  {
+   "id": "skill-displeasure",
+   "name": "Ire",
+   "type": "Mastery",
+   "capacity": 30,
+   "effect": "Triple damage",
+   "who": "Class: Dragon Prince, Red Dragon, White Dragon",
+   "where": "None"
+  },
+  {
+   "id": "skill-healinghand",
+   "name": "Sacrifice",
+   "type": "Personal",
+   "capacity": 0,
+   "effect": "Micaiah gives her own HP to heal a neighbour and remove conditions",
+   "who": "Starts on Micaiah",
+   "where": "None"
+  },
+  {
+   "id": "skill-evileye",
+   "name": "Glare",
+   "type": "Personal",
+   "capacity": 0,
+   "effect": "Nailah freezes one enemy for the rest of the map",
+   "who": "Starts on Nailah",
+   "where": "None"
+  },
+  {
+   "id": "skill-insight",
+   "name": "Insight",
+   "type": "Personal",
+   "capacity": 0,
+   "effect": "Hit +20, and sees 5 tiles further in fog",
+   "who": "Starts on Janaff",
+   "where": "None"
+  },
+  {
+   "id": "skill-vigilance",
+   "name": "Vigilance",
+   "type": "Personal",
+   "capacity": 0,
+   "effect": "Avoid and dodge +20",
+   "who": "Starts on Ulki",
+   "where": "None"
+  },
+  {
+   "id": "skill-mantle",
+   "name": "Mantle",
+   "type": "Personal",
+   "capacity": 0,
+   "effect": "Only blessed weapons can hurt the unit. Heals every turn",
+   "who": "Starts on Lehran",
+   "where": "None"
+  },
+  {
+   "id": "skill-halfbeast",
+   "name": "Wildheart",
+   "type": "Class",
+   "capacity": 10,
+   "effect": "The laguz can always fight transformed, with weaker stats and half EXP",
+   "who": "Volug has it in Part 1",
+   "where": "None"
+  },
+  {
+   "id": "skill-howl",
+   "name": "Howl",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "A chance to stop an enemy who attacked from range",
+   "who": "Starts on Volug",
+   "where": "3-7 event or base"
+  },
+  {
+   "id": "skill-call",
+   "name": "Shriek",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "A chance to cut an attacker's Luck to 0 for a turn",
+   "who": "Starts on Vika",
+   "where": "4-5 event or base"
+  },
+  {
+   "id": "skill-sonic",
+   "name": "Quickclaw",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "A chance to strike back at an enemy who attacked from range",
+   "who": "Starts on Kyza",
+   "where": "Sold: 3-7"
+  },
+  {
+   "id": "skill-vortex",
+   "name": "Maelstrom",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "A chance to strike back at an enemy who attacked from range",
+   "who": "Starts on Naesala",
+   "where": "4-4 hidden"
+  },
+  {
+   "id": "skill-blessing",
+   "name": "Blessing",
+   "type": "Personal",
+   "capacity": 15,
+   "effect": "Heals neighbouring allies each turn",
+   "who": "Starts on Rafiel, Leanne, Reyson",
+   "where": "None"
+  },
+  {
+   "id": "skill-boon",
+   "name": "Boon",
+   "type": "Personal",
+   "capacity": 15,
+   "effect": "Removes conditions from neighbouring allies",
+   "who": "Starts on Ena, Nasir",
+   "where": "None"
+  },
+  {
+   "id": "skill-redwave",
+   "name": "Blood Tide",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "Strength and Skill +5 for neighbouring allies",
+   "who": "Starts on Ena, Gareth",
+   "where": "None"
+  },
+  {
+   "id": "skill-whitewave",
+   "name": "White Pool",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "Magic and Speed +5 for neighbouring allies",
+   "who": "Starts on Nasir",
+   "where": "None"
+  },
+  {
+   "id": "skill-blackwave",
+   "name": "Night Tide",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "Defence and Resistance +5 for neighbouring allies",
+   "who": "Starts on Kurthnaga",
+   "where": "None"
+  },
+  {
+   "id": "skill-shade",
+   "name": "Shade",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "Enemies prefer other targets",
+   "who": "Starts on Ilyana",
+   "where": "3-3 drop"
+  },
+  {
+   "id": "skill-hide",
+   "name": "Stillness",
+   "type": "Personal",
+   "capacity": 25,
+   "effect": "Enemies ignore the unit while others are in reach",
+   "who": "Starts on Volke",
+   "where": "None"
+  },
+  {
+   "id": "skill-corrosion",
+   "name": "Corrosion",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "A chance to wear down the enemy's weapon",
+   "who": "Starts on Bastian",
+   "where": "3-5 event or base"
+  },
+  {
+   "id": "skill-release",
+   "name": "Disarm",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "A chance to make the enemy drop their weapon",
+   "who": "Starts on Brom",
+   "where": "None"
+  },
+  {
+   "id": "skill-battlewise",
+   "name": "Discipline",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "Weapon ranks rise twice as fast",
+   "who": "Nobody starts with it",
+   "where": "1-3 steal, 2-2 hidden"
+  },
+  {
+   "id": "skill-miracle",
+   "name": "Miracle",
+   "type": "Personal",
+   "capacity": 5,
+   "effect": "A chance to survive a killing blow",
+   "who": "Starts on Mist, Pelleas, Ena",
+   "where": "None"
+  },
+  {
+   "id": "skill-resolve",
+   "name": "Resolve",
+   "type": "Personal",
+   "capacity": 15,
+   "effect": "Strength, Skill and Speed x1.5 at very low HP",
+   "who": "Starts on Tauroneo, Skrimir",
+   "where": "None"
+  },
+  {
+   "id": "skill-wrath",
+   "name": "Wrath",
+   "type": "Personal",
+   "capacity": 15,
+   "effect": "Critical +50 below 30% HP",
+   "who": "Starts on Edward, Nealuchi, Nephenee",
+   "where": "None"
+  },
+  {
+   "id": "skill-cancel",
+   "name": "Cancel",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "A chance to stop the enemy's counterattack",
+   "who": "Starts on Leonardo, Haar",
+   "where": "None"
+  },
+  {
+   "id": "skill-adept",
+   "name": "Adept",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "A chance of an extra attack",
+   "who": "Starts on Zihark, Soren",
+   "where": "Sold: 3-9"
+  },
+  {
+   "id": "skill-counter",
+   "name": "Counter",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "A chance to return half the damage taken in close combat",
+   "who": "Starts on Titania",
+   "where": "None"
+  },
+  {
+   "id": "skill-vantage",
+   "name": "Vantage",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "A chance to strike first when attacked",
+   "who": "Starts on Mia, Naesala",
+   "where": "1-Endgame chest or visit"
+  },
+  {
+   "id": "skill-warmup",
+   "name": "Flourish",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "Deals half damage. Useful for leaving an enemy alive",
+   "who": "Nobody starts with it",
+   "where": "Sold: 3-3"
+  },
+  {
+   "id": "skill-mercy",
+   "name": "Mercy",
+   "type": "Class",
+   "capacity": 10,
+   "effect": "Leaves the enemy at 1 HP instead of killing",
+   "who": "Nobody starts with it",
+   "where": "None"
+  },
+  {
+   "id": "skill-through",
+   "name": "Pass",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Walks through enemies",
+   "who": "Starts on Heather",
+   "where": "1-9 event or base"
+  },
+  {
+   "id": "skill-nihil",
+   "name": "Nihil",
+   "type": "Personal",
+   "capacity": 20,
+   "effect": "Switches off the enemy's combat skills",
+   "who": "Starts on Nolan, Calill, Nasir. Ike gets it when he promotes in Part 4",
+   "where": "None"
+  },
+  {
+   "id": "skill-lucky",
+   "name": "Fortune",
+   "type": "Personal",
+   "capacity": 20,
+   "effect": "The unit can't be hit by criticals",
+   "who": "Starts on Meg, Caineghis",
+   "where": "None"
+  },
+  {
+   "id": "skill-expert",
+   "name": "Nullify",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "Bonus damage against armour, riders, fliers and so on doesn't work on the unit",
+   "who": "Starts on Giffca",
+   "where": "2-Endgame drop"
+  },
+  {
+   "id": "skill-provoke",
+   "name": "Provoke",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "Enemies attack this unit first",
+   "who": "Starts on Shinon, Skrimir",
+   "where": "None"
+  },
+  {
+   "id": "skill-daunt",
+   "name": "Daunt",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "Enemies within 3 tiles lose 5 hit and 5 critical",
+   "who": "Nobody starts with it",
+   "where": "3-8 event or base"
+  },
+  {
+   "id": "skill-paragon",
+   "name": "Paragon",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Doubles EXP",
+   "who": "Starts on Geoffrey, Astrid",
+   "where": "1-6 drop"
+  },
+  {
+   "id": "skill-renewal",
+   "name": "Renewal",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Heals 10% of maximum HP each turn",
+   "who": "Starts on Elincia, Ena",
+   "where": "1-6 event or base"
+  },
+  {
+   "id": "skill-cure",
+   "name": "Imbue",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Heals HP equal to Magic each turn",
+   "who": "Starts on Fiona",
+   "where": "3-11 event or base"
+  },
+  {
+   "id": "skill-blossom",
+   "name": "Blossom",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "Better level-ups, half EXP",
+   "who": "Nobody starts with it",
+   "where": "3-3 chest or visit"
+  },
+  {
+   "id": "skill-celerity",
+   "name": "Celerity",
+   "type": "Personal",
+   "capacity": 15,
+   "effect": "Move +2",
+   "who": "Starts on Tormod",
+   "where": "None"
+  },
+  {
+   "id": "skill-savior",
+   "name": "Savior",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "No penalty while carrying someone",
+   "who": "Starts on Fiona, Tibarn",
+   "where": "None"
+  },
+  {
+   "id": "skill-guard",
+   "name": "Guard",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "Can take a hit meant for a support partner standing next to the unit",
+   "who": "Starts on Sothe, Nailah",
+   "where": "4-Endgame, map 3 event or base"
+  },
+  {
+   "id": "skill-pavis",
+   "name": "Pavise",
+   "type": "Scroll",
+   "capacity": 20,
+   "effect": "A chance to block an attack completely",
+   "who": "Starts on Tibarn",
+   "where": "4-Endgame, map 3 event or base"
+  },
+  {
+   "id": "skill-beastbuster",
+   "name": "Beastfoe",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Bonus damage against beast laguz",
+   "who": "Nobody starts with it",
+   "where": "1-4 hidden"
+  },
+  {
+   "id": "skill-birdbuster",
+   "name": "Birdfoe",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Bonus damage against bird laguz",
+   "who": "Nobody starts with it",
+   "where": "Sold: 4-5"
+  },
+  {
+   "id": "skill-dragonbuster",
+   "name": "Dragonfoe",
+   "type": "Scroll",
+   "capacity": 15,
+   "effect": "Bonus damage against dragon laguz",
+   "who": "Nobody starts with it",
+   "where": "4-3 hidden"
+  },
+  {
+   "id": "skill-parity",
+   "name": "Parity",
+   "type": "Scroll",
+   "capacity": 10,
+   "effect": "Cancels both sides' skills, supports and terrain",
+   "who": "Starts on Lucia",
+   "where": "1-Endgame chest or visit"
+  },
+  {
+   "id": "skill-gamble",
+   "name": "Gamble",
+   "type": "Personal",
+   "capacity": 10,
+   "effect": "Half the hit rate, double the critical rate",
+   "who": "Starts on Kieran",
+   "where": "None"
+  },
+  {
+   "id": "skill-smite",
+   "name": "Smite",
+   "type": "Personal",
+   "capacity": 15,
+   "effect": "Pushes a neighbour two tiles",
+   "who": "Starts on Mordecai",
+   "where": "None"
+  }
+ ]
+}

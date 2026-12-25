@@ -13,7 +13,7 @@ The last map. Nothing carries over after it, so use everything you own. You have
 
 :::step{#32-final-spend at="Before the battle" kind=prep priority=required est=15m learn="hb:07-bonus-exp#spending-it"}
 ### Spend everything
-1. **Bonus EXP:** Ike to 20 first, then your best fighters.
+1. **Support:** read Ike and Soren's **A** if it's waiting. This is the last chance. **Bonus EXP:** Ike to 20 first, then your best fighters.
 2. **Boosters, scrolls, Occult:** use every one.
 3. **Shop:** Silver weapons, **Elixirs**, **Physic** for each healer, Pure Water. Money is useless after this.
 4. **Hammerne:** repair the Vague Katti, Brave Bow or Double Bow.

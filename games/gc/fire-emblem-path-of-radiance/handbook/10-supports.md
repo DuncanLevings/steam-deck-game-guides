@@ -18,11 +18,13 @@ How many maps each pair needs is on every [unit card](db:units).
 
 An A takes three of the five levels, so nobody can have two. These fit together:
 
-- **Ike and Oscar:** B after 8 maps, A after 11. Deploy Oscar on every map you can from Chapter 5. Missing Chapter 15 is fine.
-- **Oscar and Kieran:** stop at **B**, after 5.
+- **Ike and Soren:** C after 5 shared maps, B after 12, A after 19. It's slow, so deploy Soren on **every** map until the A is read, and check at each base from Chapter 23 on. Give neither of them another A.
+- **Oscar and Kieran:** B after 5, A after 8.
 - **Titania and Mist:** stop at **B**, after 6. Mist keeps her A for somebody else.
 - :spoiler[**Nephenee and Calill**]: A after 5.
 - :spoiler[**Jill and Haar**]: stop at **B**, after 2, late in the game.
+
+Ike and Soren's A also pays off later: carry this file over to **Radiant Dawn**, and it's one of the conditions for a conversation near the end of that game.
 
 Some bonds need no support: siblings and old comrades standing **next to each other** get critical chance. See [critical hits](hb:04-combat#critical-hits).
 

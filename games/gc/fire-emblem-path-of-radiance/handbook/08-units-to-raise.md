@@ -12,7 +12,7 @@ EXP is limited, so pick **about ten fighters** and stay with them. Later maps mo
 - **Titania:** the strongest unit for the first ten chapters. Let her wound and block, and let others take the kills. She stays useful to the end.
 - **Oscar:** fast, sturdy, and part of a triangle attack.
 - **Boyd:** the axe hitter, also part of the triangle attack.
-- **Soren** or **Ilyana:** one mage is enough; two is fine.
+- **Soren:** your main mage. He goes on every map for his [support with Ike](hb:10-supports#best-pairs). **Ilyana** is a fine second.
 - **Mist:** healer who turns into a mounted one, and helps in the late duel. Also needed for a support.
 - :spoiler[**Kieran, Marcia, Jill and Nephenee**] join between Chapters 9 and 12 and are all worth a place. :spoiler[Jill and Marcia] fly, which wins maps.
 - :spoiler[**Zihark**] is ready to fight the moment he joins. :spoiler[**Astrid**] starts weak, but learns twice as fast.
