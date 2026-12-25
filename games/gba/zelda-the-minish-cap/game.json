@@ -4,17 +4,19 @@
   "title": "The Legend of Zelda: The Minish Cap",
   "series": "zelda",
   "platform": "gba",
-  "edition": "Game Boy Advance original",
+  "edition": "Game Boy Advance, USA (rev 0)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
     "runsVia": "mGBA",
     "compat": "unknown",
-    "verified": false
+    "verified": false,
+    "notes": "Draft runtime from the slate; Stage 2 researches the Deck setup."
   },
   "difficulty": {
-    "setting": "Hardest available"
+    "setting": "As shipped (no difficulty setting)",
+    "notes": "With Definitive Edition on, its hardest options apply."
   },
   "theme": {
     "family": "zelda"
