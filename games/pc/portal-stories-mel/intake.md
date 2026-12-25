@@ -4,7 +4,7 @@ Chosen by the owner on 2026-12-24 as its own guide next to Portal 2. **Approved 
 
 - **Edition / version / DLC:** Steam app 317400, build 6522712 (last game update April 2021), free, English, new game. The soundtrack DLC adds nothing to play
 - **Mods planned:** none
-- **Difficulty:** two campaigns in the menu. **Advanced** is the original (22 maps, `sp_`), **Story mode** has easier puzzles (21 maps, `st_`). The guide plays Advanced
+- **Difficulty:** two campaigns in the menu. **Advanced** is the original (22 maps plus the credits, `sp_`), **Story mode** has easier puzzles (22 maps, `st_`). The guide plays Advanced
 - **Permadeath policy:** n/a
 - **Save discipline:** in-game saves only. The game's own quicksave is allowed; save-file restores are not
 - **Replayable, build-driven:** no

@@ -1,4 +1,232 @@
 {
-  "achievements": [],
+  "achievements": [
+    {
+      "id": "ach-welcome-to-aperture",
+      "name": "Welcome to Aperture",
+      "desc": "Get off the train in chapter 1",
+      "steps": [
+        "01-chapter-1-lift"
+      ]
+    },
+    {
+      "id": "ach-persistent",
+      "name": "Persistent",
+      "desc": "Try all 11 locked doors in chapter 1",
+      "steps": [
+        "01-chapter-1-locked-doors"
+      ]
+    },
+    {
+      "id": "ach-testing-the-waters",
+      "name": "Testing the Waters",
+      "desc": "Jump in the lake in chapter 1",
+      "steps": [
+        "01-chapter-1-lake"
+      ]
+    },
+    {
+      "id": "ach-long-term-relaxation",
+      "name": "Long-Term Relaxation",
+      "desc": "Wake up in chapter 2",
+      "steps": [
+        "02-chapter-2-wake-gun"
+      ]
+    },
+    {
+      "id": "ach-curious",
+      "name": "Curious",
+      "desc": "Use all five sealed-door intercoms in Past Power",
+      "steps": [
+        "04-chapter-2-past-power-door-1",
+        "04-chapter-2-past-power-doors-2-3",
+        "04-chapter-2-past-power-door-4",
+        "04-chapter-2-past-power-door-5"
+      ]
+    },
+    {
+      "id": "ach-you-shouldnt-be-here",
+      "name": "You Shouldn't be Here",
+      "desc": "Turn the wheel on the unsealed door in Past Power",
+      "steps": [
+        "04-chapter-2-past-power-wheel"
+      ]
+    },
+    {
+      "id": "ach-voices-from-above",
+      "name": "Voices from Above",
+      "desc": "Hear AEGIS for the first time",
+      "steps": [
+        "05-chapter-2-ramp-fire-chamber-07-way"
+      ]
+    },
+    {
+      "id": "ach-firefighting-101",
+      "name": "Firefighting 101",
+      "desc": "Put out the first fire",
+      "steps": [
+        "05-chapter-2-ramp-fire-offices"
+      ]
+    },
+    {
+      "id": "ach-beyond-your-range-of-hearing",
+      "name": "Beyond your Range of Hearing",
+      "desc": "Press Use on Virgil 10 times before turning on the power",
+      "steps": [
+        "06-chapter-3-climb-annoy"
+      ]
+    },
+    {
+      "id": "ach-electrocution",
+      "name": "Electrocution",
+      "desc": "Step in live water",
+      "steps": [
+        "06-chapter-3-climb-water"
+      ]
+    },
+    {
+      "id": "ach-back-on-track",
+      "name": "Back on Track",
+      "desc": "Enter Virgil's testing track",
+      "steps": [
+        "06-chapter-3-climb-virgil"
+      ]
+    },
+    {
+      "id": "ach-under-the-stairs",
+      "name": "Under the Stairs",
+      "desc": "Find the hidden room in chamber 01 of chapter 3",
+      "steps": [
+        "06-chapter-3-climb-under-stairs"
+      ]
+    },
+    {
+      "id": "ach-deja-vu",
+      "name": "Deja-Vu",
+      "desc": "Solve the same test three times",
+      "steps": [
+        "08-chapter-3-offices-quality"
+      ]
+    },
+    {
+      "id": "ach-ignorant",
+      "name": "Ignorant",
+      "desc": "Ride the trap lift at the end of chapter 3",
+      "steps": [
+        "08-chapter-3-offices-trap-lift"
+      ]
+    },
+    {
+      "id": "ach-organic-complications",
+      "name": "Organic Complications",
+      "desc": "Get into the system in the overgrown offices",
+      "steps": [
+        "09-chapter-4-overgrown-offices"
+      ]
+    },
+    {
+      "id": "ach-forever-alone",
+      "name": "Forever Alone",
+      "desc": "Pick up the companion cube in Funnel Over Goo",
+      "steps": [
+        "10-chapter-4-funnel-over-goo-forever-alone"
+      ]
+    },
+    {
+      "id": "ach-single-rainbow",
+      "name": "Single rainbow",
+      "desc": "Find the walkway behind the loose panel in Two of a Kind",
+      "steps": [
+        "11-chapter-4-two-of-a-kind-rainbow"
+      ]
+    },
+    {
+      "id": "ach-determined",
+      "name": "Determined",
+      "desc": "Solve the broken test in Factory",
+      "steps": [
+        "13-chapter-4-factory-broken-test"
+      ]
+    },
+    {
+      "id": "ach-burned-in-goo",
+      "name": "Burned in Goo",
+      "desc": "Step into the laser in the goo of the broken test",
+      "steps": [
+        "13-chapter-4-factory-goo"
+      ]
+    },
+    {
+      "id": "ach-back-off-track",
+      "name": "Back off Track",
+      "desc": "Leave the test chambers in Factory",
+      "steps": [
+        "13-chapter-4-factory-out"
+      ]
+    },
+    {
+      "id": "ach-crushed",
+      "name": "Crushed",
+      "desc": "Let the cube-button test door close on you",
+      "steps": [
+        "13-chapter-4-factory-crushed"
+      ]
+    },
+    {
+      "id": "ach-in-the-vents",
+      "name": "In the Vents",
+      "desc": "Go through the office vent in Factory",
+      "steps": [
+        "13-chapter-4-factory-vents"
+      ]
+    },
+    {
+      "id": "ach-into-darkness",
+      "name": "Into Darkness",
+      "desc": "Fall into the pit in the dark",
+      "steps": [
+        "13-chapter-4-factory-pit"
+      ]
+    },
+    {
+      "id": "ach-2056",
+      "name": "2056",
+      "desc": "Look at the 2056 mural in Core Access",
+      "steps": [
+        "14-chapter-5-core-access-2056"
+      ]
+    },
+    {
+      "id": "ach-shot",
+      "name": "Shot",
+      "desc": "Die on the turret range in Core Access",
+      "steps": [
+        "14-chapter-5-core-access-shot"
+      ]
+    },
+    {
+      "id": "ach-welcome-to-my-domain",
+      "name": "Welcome to my Domain",
+      "desc": "Enter the AEGIS chamber",
+      "steps": [
+        "15-chapter-5-finale-enter"
+      ]
+    },
+    {
+      "id": "ach-system-shutdown",
+      "name": "System Shutdown",
+      "desc": "Shut AEGIS down in Advanced mode",
+      "steps": [
+        "15-chapter-5-finale-climb"
+      ]
+    },
+    {
+      "id": "ach-story-shutdown",
+      "name": "Story Shutdown",
+      "desc": "Shut AEGIS down in Story mode",
+      "steps": [
+        "16-story-mode-end"
+      ]
+    }
+  ],
   "collectibles": []
 }

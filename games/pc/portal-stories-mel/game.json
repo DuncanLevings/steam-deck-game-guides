@@ -5,8 +5,9 @@
   "series": "portal",
   "platform": "pc",
   "edition": "Steam, free mod for Portal 2",
-  "status": "draft",
-  "writtenThrough": null,
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "16-story-mode",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam on the Steam Deck",
@@ -30,10 +31,38 @@
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-chapter-1",
+    "02-chapter-2-wake",
+    "03-chapter-2-second-sphere",
+    "04-chapter-2-past-power",
+    "05-chapter-2-ramp-fire",
+    "06-chapter-3-climb",
+    "07-chapter-3-chambers",
+    "08-chapter-3-offices",
+    "09-chapter-4-overgrown",
+    "10-chapter-4-funnel-over-goo",
+    "11-chapter-4-two-of-a-kind",
+    "12-chapter-4-destroyed",
+    "13-chapter-4-factory",
+    "14-chapter-5-core-access",
+    "15-chapter-5-finale",
+    "16-story-mode"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-portals-and-flinging",
+    "03-old-parts",
+    "04-gels",
+    "05-fire-and-water",
+    "06-cubes-and-buttons",
+    "07-fields",
+    "08-funnels",
+    "09-lasers-and-bridges",
+    "10-launch-plates",
+    "11-turrets",
+    "12-achievements",
+    "13-about-the-mod"
   ],
   "databases": [],
   "glossary": {}
