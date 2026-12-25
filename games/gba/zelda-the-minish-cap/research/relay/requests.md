@@ -4,8 +4,11 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 
 | ID | Topic | Prompt file | Unblocks | Status |
 |---|---|---|---|---|
+| R01 | Definitive Edition release page and player reports | R01-definitive-edition.prompt.md | mods.md MOD-030, MOD-050, MOD-056 | open |
 
 ## Owner tasks (files ChatGPT can't open, e.g. a readme inside a download)
 
 | # | File | Why | Status |
 |---|---|---|---|
+| 1 | `MinishCapDefinitiveEdition_1.4_IPS.7z` from https://www.romhacking.net/hacks/9976/ (USA `.ips` and readme) | Definitive Edition toggle | open |
+| 2 | Patcher64+ Tool from https://github.com/Admentus64/Patcher64Plus-Tool, or the Reborn ROM it makes from the USA dump | Reborn toggle | open |

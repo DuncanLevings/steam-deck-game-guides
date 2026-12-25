@@ -1,0 +1,89 @@
+# Mods: Minish Cap Reborn and Definitive Edition
+
+Stage 2, 2026-12-25. Original summary; sources in `source-notes/manifest-device.md` (S200-S299). Neither patch was downloaded, applied or run. Evidence: **[DOC]** author's readme or release page - **[SRC]** read from source code or tool scripts - **[REPORT]** user report or search snippet - **[INF]** inference.
+
+Both are optional, mutually exclusive toggles (`mod:reborn`, `mod:definitive-edition`); the owner plays vanilla.
+
+## Summary
+
+| | Reborn | Definitive Edition |
+|---|---|---|
+| Author | Admentus | Zeldafangirl |
+| Version | 1.1 (S204) | 1.4 (S210, S212) |
+| Format | BPS inside the Patcher64+ Tool | IPS (distributed as a 7z), USA and Europe files |
+| Base ROM | **Europe rev 0**; the tool converts a USA rev 0 first | **USA** (CRC32 ABCEBBB1, SHA-1 b4bd50e4...7130 = owner's dump) or Europe |
+| Difficulty | 4 levels | Normal, Hard, Hero |
+
+## Minish Cap Reborn
+
+### Distribution and base
+
+- **MOD-001** [SRC] Formerly "Minish Cap Redux", renamed in the Patcher64+ Tool (S205). The GitHub repo is a fork of the zeldaret decomp: three commits (1.0 on 2024-08-31, 1.1 on 2024-09-12, a licence file) on top of upstream `cd2b8d4b`; no releases (S200, S201). GPL-3.0.
+- **MOD-002** [SRC] The playable patch ships as `reborn.bps` inside **Patcher64+ Tool** (a Windows PowerShell program; newest release v25.3.7, 2025-12-31) (S203, S204).
+- **MOD-003** [SRC] **Base ROM is the European release.** The tool lists "Rev 0 (PAL)" as the revision for this patch and carries `us_rev0_to_eu_rev0.bps`, applying it automatically when given a USA ROM (S204, S206). The tool's USA entry is MD5 `A104896DA0047ABE8BEE2A6E3F4C7290`, which **matches the owner's dump** [checked 2026-12-25]. European MD5 expected: `2AF78EDBE244B5DE44471368AE2B6F0B`.
+- **MOD-004** [INF] Applying `reborn.bps` straight onto the USA ROM (RetroArch soft patching included) should fail its checksum. The owner makes the patched ROM with the tool, or converts then patches. The BPS footer itself was not read.
+- **MOD-005** [INF] The result is a Europe-based, multi-language build rewritten to use US wording and US fixes. Whether the shipped BPS matches the repo source exactly is unchecked: the facts below are from the 1.1 source and need a spot check in play.
+
+### Changes vs vanilla
+
+| ID | System | Change [SRC] (S200, S202, S205) | Story point | Route impact |
+|---|---|---|---|---|
+| MOD-010 | Buttons | Two extra item slots used while holding L (L+A, L+B), assigned by holding Select in the item menu; L+R uses the Pegasus Boots; L+Select plays the Ocarina | Once the items are owned | Handbook controls only |
+| MOD-011 | Dialogue | Many automatic Ezlo hint triggers removed (Deepwood Shrine, Cave of Flames, Mt. Crenel caves and paths, Temple of Droplets, Palace of Winds); a forced Ezlo talk is disabled; no Ezlo hint on resuming a file | Throughout | No. Route text must not rely on a hint |
+| MOD-012 | Items | Small Key and Kinstone piece no longer play the pickup cutscene every time; Kinstone pickup gets its own sound | Throughout | No |
+| MOD-013 | Shells | Cap 999 to 9999; Stockwell's shell purchase follows the new cap | Figurines | Yes: no need to spend early to avoid overflow |
+| MOD-014 | Figurines | Minimum new-figurine chance tripled: 45/36/27/18 (vanilla 15/12/9/6) for under 50 / 80 / 110 / above figurines owned | Figurine grind | **Yes**: shell budget and grind time |
+| MOD-015 | Kinstones | Din, Nayru and Farore offer their fusion from story progress 5 instead of 7; the oracle left without a house also offers her charm | Mid-game | **Yes**: earlier fusion (Joy Butterfly per the author) and charm access |
+| MOD-016 | Mirror Shield | Biggoron's shield exchange is gated on an opening-game flag instead of the game-clear flag, and his wait drops from 36000 timer ticks to 10 | Once Biggoron is reachable (his Kinstone fusion) | **Yes**: moves the step much earlier. Confirm the earliest point against game data |
+| MOD-017 | Library | The library guard is no longer placed, so the library stays open after the Four Sword | Late game | **Yes**: removes a library missable, if the vanilla route has one |
+| MOD-018 | Rupee Like | Keeps stealing for a fixed ten bites; with no rupees it takes the normal Shield, then a quarter-heart per bite. Like Likes can no longer take the Mirror Shield | Wherever they appear | Handbook note |
+| MOD-019 | Difficulty | Press L on the file-select options screen to cycle: Earth (vanilla), Fire (2x damage taken; no low-health heart priority), Water (2x taken, half dealt, no heart or fairy drops, also from pots), Wind (4x taken, quarter dealt, no heart or fairy drops). Set per file, changeable there | New game | **Yes** if used: healing plan |
+| MOD-020 | NPC | A new townsperson in South Hyrule Field explains the difficulty levels | Early | No |
+| MOD-021 | Text | Near-US wording; "Light Arrow" renamed "Bow of Light" (both item name and pickup text) | Late | Name difference in mod text |
+| MOD-022 | Other | Also touches one Goron's punching spot, a map-tile update at story progress 9, and graphics for extra languages (French, German, Spanish, Italian) | - | None expected |
+
+- **MOD-023** [DOC] The readme's "shorter text" claim is limited: apart from hints and pickup cutscenes, only 37 English messages differ from the US script (S202).
+- **MOD-024** [SRC] Possible bug to check: the settings-header check rejects difficulty values of 3 or more while the menu allows Wind (3). Wind may reset global options after a restart. Unconfirmed (S202).
+- **MOD-025** [DOC] Tool "additional options", off unless ticked: Kinstone Boost (higher piece drop rates), Music House after 10 figurines instead of all of them, Red Rupee Like stealing per 10 rupees, swap A/B, Wind Waker voices, no low-health beep (S204). The guide should assume they are **off**.
+- **MOD-026** [SRC/INF] Saves: Reborn moves the equipped-item bytes and adds a difficulty byte. Never share a save between vanilla and Reborn.
+
+## Minish Cap Definitive Edition 1.4
+
+### Distribution and base
+
+- **MOD-030** [DOC] Release page: romhacking.net hack 9976, archive `MinishCapDefinitiveEdition_1.4_IPS.7z` (S211, S212). The page refused the agent (403); facts here come from the author's readme, copied unchanged into the MinishCapRecomp repo (S210), and one search snippet (release date 2026-09-08) (S212). Confirm on the page that 1.4 is still current.
+- **MOD-031** [DOC] IPS for clean **USA** (BZME, CRC32 ABCEBBB1, SHA-1 b4bd50e4131b027c334547b4524e2dbbd4227130, the owner's dump) or Europe (SHA-1 cff199b36ff173fb6faf152653d1bccf87c26fb7) (S210). IPS has no source check: apply only to a verified clean copy.
+- **MOD-032** [DOC] Version notes: 1.1 fixed a possible soft lock after a new figurine; 1.4 fixed minor glitches and moved the map to Select (Ezlo to L+Select or R+Select) (S210). **Use 1.4 only.**
+
+### Changes vs vanilla
+
+| ID | System | Change [DOC] (S210) | Route impact |
+|---|---|---|---|
+| MOD-040 | Quick swap | Hold L: Boomerang, Gust Jar, Pegasus Boots, Cane of Pacci, Sword, Shield. Hold R: Roc's Cape, Lantern, Mole Mitts, Bow, Bombs, Ocarina. L+R picks A or B; Start in the wheel shows help. The inventory still works | Controls only |
+| MOD-041 | Difficulty | Added to Options on file select, changeable there. Normal = vanilla. Hard: 2x damage taken, sword damage -1. **Hero (hardest): 3x damage taken, sword damage -2, no normal heart drops; Game Over returns you with full health.** Other items keep their damage on Hard and Hero | **Yes**: the guide's setting for this mod is Hero; early fights, healing plan |
+| MOD-042 | Wallets | 1000 / 3000 / 5000 / 9999, four-digit counter | **Yes**: rupee targets and overflow |
+| MOD-043 | Shells | Cap 9999; loose shells worth 5x; Hyrule Town shop sells 300 instead of 30 | **Yes**: shell grind mostly shrinks |
+| MOD-044 | Figurines | The draw is rolled three times and the lowest kept; misses still possible; egg animation near instant | **Yes**: figurine grind |
+| MOD-045 | Map and menus | Select opens the map (once owned, per S213), Start the inventory, B leaves; Ezlo on L or R + Select | Handbook controls |
+| MOD-046 | Charms | Din, Nayru and Farore charms last 5 minutes (vanilla 1) | Boss strategies |
+| MOD-047 | Fairies | Every fairy heals 12 hearts, bottled and revival included | Healing plan (matters on Hero) |
+| MOD-048 | Reset | A RESET button on the pause screen saves and returns to title | Handbook. It saves first, so **never use it to undo a mistake**; R3 does that |
+| MOD-049 | Other | No low-health beep; clearer hearts | No |
+
+- **MOD-050** [INF] The readme lists no story, acquisition-timing, Kinstone or dialogue changes. No source code exists to confirm that nothing else changes.
+
+## Compatibility with mGBA
+
+- **MOD-055** [REPORT/INF] No mGBA-specific fault report for either patch was found. Both are ordinary GBA ROM patches with the vanilla save type as far as the sources show. MinishCapRecomp's support for the 1.4 patch is not mGBA evidence. Untested on mGBA/Deck.
+- **MOD-056** [INF] Player reports for Definitive Edition: the two Reddit threads are unread (relay R01).
+
+## Install and toggle (for 00-setup)
+
+- **MOD-060** [INF] Three separate ROM files, so three separate `.srm` saves: `Minish Cap.gba` (vanilla), `Minish Cap DE.gba` (copy of the USA ROM with a same-named `.ips` beside it, RetroArch soft patch), `Minish Cap Reborn.gba` (already patched by Patcher64+ on a PC; no soft patch). Toggle = load the other file. Never move a save between them.
+- **MOD-061** [INF] The two patches are never combined: different base handling and overlapping code.
+
+## Owner supplies
+
+1. Reborn: a Patcher64+ Tool download, or the ROM it produces from the owner's dump.
+2. Definitive Edition: `MinishCapDefinitiveEdition_1.4_IPS.7z` from romhacking.net hack 9976 (USA `.ips` and readme).
+Files go in `D:\Steam Deck Game Files\GBA\Games\Zelda - The Minish Cap\`; they are never committed.
