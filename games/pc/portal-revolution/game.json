@@ -5,8 +5,8 @@
   "series": "portal",
   "platform": "pc",
   "edition": "Steam, free mod for Portal 2",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "20-commentary-5",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam on the Steam Deck",
@@ -15,9 +15,10 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Not researched yet",
-    "notes": "Research starts once the game is installed."
+    "setting": "No difficulty menu",
+    "notes": "The aim is every achievement."
   },
+  "cover": "media/cover.jpg",
   "theme": {
     "family": "portal"
   },
@@ -30,10 +31,42 @@
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-chapter-1-one-portal",
+    "02-chapter-1-cubes",
+    "03-chapter-1-exam",
+    "04-chapter-2",
+    "05-chapter-3-gels",
+    "06-chapter-3-upgrade",
+    "07-chapter-4-turrets",
+    "08-chapter-4-switches",
+    "09-chapter-5",
+    "10-chapter-6-tubes",
+    "11-chapter-6-gel",
+    "12-chapter-6-climb",
+    "13-chapter-7-quantum",
+    "14-chapter-7-exam",
+    "15-chapter-8",
+    "16-commentary-1",
+    "17-commentary-2",
+    "18-commentary-3",
+    "19-commentary-4",
+    "20-commentary-5"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-one-portal-gun",
+    "03-cubes-and-buttons",
+    "04-flinging",
+    "05-lasers",
+    "06-faith-plates",
+    "07-fans-bombs-switches",
+    "08-gels",
+    "09-turrets",
+    "10-funnels",
+    "11-vacuum-tubes",
+    "12-quantum-cubes",
+    "13-achievements"
   ],
   "databases": [],
   "glossary": {}

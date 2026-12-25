@@ -1,8 +1,8 @@
 # Research state
 
 - Scope: ../intake.md
-- Current stage: Stage 1, draft only
+- Current stage: Stage 5 passed 2026-12-24. Written and reviewed; nobody has played through it yet
 - Last updated: 2026-12-24
-- Next: owner installs the game (Steam app 601360); then Stage 2
-- Outstanding: install, cover image
+- Next: fixes from play
+- Outstanding: to-confirm.md (seven flagged steps)
 - Related packs: ../../portal-2

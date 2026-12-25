@@ -1,4 +1,298 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ach-volunteer",
+      "name": "Volunteer",
+      "desc": "Sign up at the start of chapter 1",
+      "steps": [
+        "01-chapter-1-one-portal-volunteer"
+      ]
+    },
+    {
+      "id": "ach-hired",
+      "name": "Hired",
+      "desc": "Finish chapter 1",
+      "steps": [
+        "03-chapter-1-exam-hired"
+      ]
+    },
+    {
+      "id": "ach-fingerprinter",
+      "name": "Fingerprinter",
+      "desc": "Touch all five glass panels",
+      "steps": [
+        "02-chapter-1-cubes-glass-1",
+        "04-chapter-2-glass-2",
+        "08-chapter-4-switches-glass-3",
+        "12-chapter-6-climb-glass-4",
+        "15-chapter-8-glass-5"
+      ]
+    },
+    {
+      "id": "ach-just-in-time",
+      "name": "Just in Time",
+      "desc": "Empty the conveyor of cubes in chapter 2",
+      "steps": [
+        "04-chapter-2-just-in-time"
+      ]
+    },
+    {
+      "id": "ach-sending-a-message",
+      "name": "Sending a Message",
+      "desc": "Blow up the chamber sign in Bombs?",
+      "steps": [
+        "04-chapter-2-sign"
+      ]
+    },
+    {
+      "id": "ach-to-the-surface",
+      "name": "To the Surface and Beyond",
+      "desc": "Take the lift at the end of chapter 2",
+      "steps": [
+        "04-chapter-2-lift"
+      ]
+    },
+    {
+      "id": "ach-refreshing-shower",
+      "name": "Refreshing Shower",
+      "desc": "Stand under one gel shower for 30 seconds",
+      "steps": [
+        "05-chapter-3-gels-shower"
+      ]
+    },
+    {
+      "id": "ach-upgrade",
+      "name": "Upgrade?",
+      "desc": "Upgrade the portal gun in chapter 3",
+      "steps": [
+        "06-chapter-3-upgrade-3-8"
+      ]
+    },
+    {
+      "id": "ach-pacifist",
+      "name": "Pacifist",
+      "desc": "Finish 4-9 with every turret standing",
+      "steps": [
+        "07-chapter-4-turrets-pacifist"
+      ]
+    },
+    {
+      "id": "ach-bullseye",
+      "name": "Bullseye",
+      "desc": "Land the ball straight in the socket in 4-10",
+      "steps": [
+        "07-chapter-4-turrets-bullseye"
+      ]
+    },
+    {
+      "id": "ach-endless-loop",
+      "name": "Endless Loop",
+      "desc": "Fly five times through a loop in 4-11 without landing",
+      "steps": [
+        "08-chapter-4-switches-loop"
+      ]
+    },
+    {
+      "id": "ach-supply-chain-problems",
+      "name": "Supply Chain Problems",
+      "desc": "Use up the gel in the cube dropper in 4-11",
+      "steps": [
+        "08-chapter-4-switches-supply"
+      ]
+    },
+    {
+      "id": "ach-journey-complete",
+      "name": "Journey Complete",
+      "desc": "Reach the end of chapter 4",
+      "steps": [
+        "08-chapter-4-switches-spire"
+      ]
+    },
+    {
+      "id": "ach-still-a-pacifist",
+      "name": "Still a Pacifist",
+      "desc": "Finish 5-1 with every turret standing",
+      "steps": [
+        "09-chapter-5-still-pacifist"
+      ]
+    },
+    {
+      "id": "ach-new-friends",
+      "name": "New Friends",
+      "desc": "Start chapter 6",
+      "steps": [
+        "10-chapter-6-tubes-6-2"
+      ]
+    },
+    {
+      "id": "ach-two-times-the-charm",
+      "name": "Two Times the Charm",
+      "desc": "Solve 6-2 twice",
+      "steps": [
+        "10-chapter-6-tubes-twice"
+      ]
+    },
+    {
+      "id": "ach-captivating-looks",
+      "name": "Captivating Looks",
+      "desc": "Stay by the mannequins for 40 seconds",
+      "steps": [
+        "10-chapter-6-tubes-mannequins"
+      ]
+    },
+    {
+      "id": "ach-boring-solution",
+      "name": "The Boring Solution",
+      "desc": "Solve 6-6 the simple way",
+      "steps": [
+        "11-chapter-6-gel-boring"
+      ]
+    },
+    {
+      "id": "ach-fun-solution",
+      "name": "The Fun Solution",
+      "desc": "Solve 6-6 with the double bounce",
+      "steps": [
+        "11-chapter-6-gel-fun"
+      ]
+    },
+    {
+      "id": "ach-one-last-time",
+      "name": "Let's Do This One Last Time",
+      "desc": "Start chapter 7",
+      "steps": [
+        "13-chapter-7-quantum-reunion"
+      ]
+    },
+    {
+      "id": "ach-back-to-bed",
+      "name": "Back to Bed",
+      "desc": "Finish the story",
+      "steps": [
+        "15-chapter-8-room-4"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "glass-1",
+      "group": "Glass panels",
+      "name": "Glass 1: chapter 1, chamber 1-6",
+      "steps": [
+        "02-chapter-1-cubes-glass-1"
+      ]
+    },
+    {
+      "id": "glass-2",
+      "group": "Glass panels",
+      "name": "Glass 2: chapter 2, the conveyor room",
+      "steps": [
+        "04-chapter-2-glass-2"
+      ]
+    },
+    {
+      "id": "glass-3",
+      "group": "Glass panels",
+      "name": "Glass 3: chapter 4, Power Switches",
+      "steps": [
+        "08-chapter-4-switches-glass-3"
+      ]
+    },
+    {
+      "id": "glass-4",
+      "group": "Glass panels",
+      "name": "Glass 4: chapter 6, chamber 6-8",
+      "steps": [
+        "12-chapter-6-climb-glass-4"
+      ]
+    },
+    {
+      "id": "glass-5",
+      "group": "Glass panels",
+      "name": "Glass 5: chapter 8, control room 3",
+      "steps": [
+        "15-chapter-8-glass-5"
+      ]
+    },
+    {
+      "id": "secret-white-room",
+      "group": "Hidden sights",
+      "name": "The white room in chapter 3",
+      "steps": [
+        "06-chapter-3-upgrade-white-room"
+      ]
+    },
+    {
+      "id": "secret-puppet-room",
+      "group": "Hidden sights",
+      "name": "The second hidden room in chapter 3",
+      "steps": [
+        "06-chapter-3-upgrade-hidden-room"
+      ]
+    },
+    {
+      "id": "commentary-1",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 1: 49 points",
+      "steps": [
+        "16-commentary-1-chapter-1"
+      ]
+    },
+    {
+      "id": "commentary-2",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 2: 22 points",
+      "steps": [
+        "17-commentary-2-chapter-2"
+      ]
+    },
+    {
+      "id": "commentary-3",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 3: 22 points",
+      "steps": [
+        "17-commentary-2-chapter-3"
+      ]
+    },
+    {
+      "id": "commentary-4",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 4: 24 points",
+      "steps": [
+        "18-commentary-3-chapter-4"
+      ]
+    },
+    {
+      "id": "commentary-5",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 5: 24 points",
+      "steps": [
+        "18-commentary-3-chapter-5"
+      ]
+    },
+    {
+      "id": "commentary-6",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 6: 33 points",
+      "steps": [
+        "19-commentary-4-chapter-6"
+      ]
+    },
+    {
+      "id": "commentary-7",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 7: 12 points",
+      "steps": [
+        "20-commentary-5-chapter-7"
+      ]
+    },
+    {
+      "id": "commentary-8",
+      "group": "Developer commentary (optional)",
+      "name": "Chapter 8: 23 points",
+      "steps": [
+        "20-commentary-5-chapter-8"
+      ]
+    }
+  ]
 }
