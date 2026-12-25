@@ -80,6 +80,6 @@ Each hole has giant "boss" fish that only appear after you've **hooked a smaller
 | **Great Fairy Fish** (Ocean cave, Final Day) | Hook a **Fairy Fish** |
 | **Grand Swordfish** (Ocean) | Appears near the platforms; landing it is the hard part |
 
-**The Grand Swordfish** needs more strength than human Link has; the journal itself says so. Sources disagree on the fix: one says to wear the **Goron Mask** to reel it in, another lists no mask, and a third suggests the :spoiler[Fierce Deity's Mask]. The route tries the Goron Mask first and, if that fails, comes back after the credits. To be confirmed while playing.
+**The Grand Swordfish** needs more strength than human Link has; the journal itself says so. Hook it, then reel it in wearing the **Goron Mask**; the :spoiler[Fierce Deity's Mask] also works and can be worn in the fishing holes. Hooking a smaller fish nearby draws it out, and the line snaps most often while lifting it over a platform edge. The route tries during the nineteenth cycle and keeps a fallback after the credits.
 
 Giants pull hard and long. Keep reeling steadily and ease off when the line strains rather than letting it snap.

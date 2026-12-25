@@ -12,13 +12,13 @@ This cycle you save the old lady from the Night 1 thief and start both three-day
 
 :::step{#32-old-lady-and-three-day-games-save kind=info priority=required est=4m learn="hb:02-basics#saving-at-owl-and-quill-statues,hb:02-basics#resetting-safely,hb:13-bank-and-rupees#wallet-sizes" at="Dawn of the First Day"}
 ### Save first: the Honey & Darling sword bug
-Your game is version 1.0, which has a known bug in **Honey & Darling's Shop**: after a game there, Link can be left with a sword that no longer swings. Later versions fixed it, but this build keeps it.
+Your game is version 1.0, which has a known bug in **Honey & Darling's Shop**: after a game there, the **B** button can end up holding the Ocarina or a bottle instead of the sword. Later versions fixed it, but this build keeps it.
 
 1. Play the **Inverted Song of Time**.
 2. At the **bank** in South Clock Town, withdraw about **400 Rupees** for this phase's fees and the two bomb bags. Do it by day: the teller charges a 4-rupee fee at night.
 3. Save at the **South Clock Town owl statue** before every visit to Honey & Darling.
-4. Play the games normally. Reports tie the bug to hanging from a ledge during a game, so don't grab the platform's edge.
-5. After each game, press **B** once outside the shop. If the sword doesn't swing, use Azahar's **Restart** (long press on L5) and load the owl save. Don't carry on with a broken sword.
+4. Play the games normally. Reports tie the bug to the shop's game itself, so there's nothing to avoid while playing.
+5. After each game, press **B** once outside the shop. If the sword doesn't come out, walk out to **Termina Field**, call **Epona** and get on and off once (player reports say that puts the sword back). If it's still wrong, use Azahar's **Restart** (long press on L5) and load the owl save, which was made before the bug. Don't save with a broken sword.
 
 Done when: the game is saved at the owl statue and you have about 400 Rupees.
 :::

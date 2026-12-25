@@ -41,30 +41,16 @@ Grouped by step. Device checks come first; they're also the on-device check list
 - **Tried**: mods.md (the patch's change list and source); the patch's readme and site (two lookups); no written strategy for the patched fights exists.
 - **Unchecked**: a play-through with the patch. The vanilla plans are sourced. To be confirmed while playing
 
-### 26-inverted-stone-tower-air-room, 26-inverted-stone-tower-upright-sweep
-- **Question**: What spawns Stray Fairy 10's chest (one guide: the underwater switch in the upright water room, pressed this cycle) and Stray Fairy 14's chest (guides name different switches)?
-- **Tried**: two walkthroughs (S001, S002); the decoded scene data places the chests but not their triggers (three fairy chests share one room).
-- **Unchecked**: the chests' switch flags against the switch actors (not decoded). Both steps have fallbacks. To be confirmed while playing
-
 ### handbook 06-transformation-masks (Restoration only): Zora barrier while swimming
 - **Question**: With Restoration on, does A+R still raise Zora Link's electric barrier while swimming, now that the fast swim is on A?
 - **Tried**: mods.md; the patch source captures (the fast-swim trigger moves from A+R to A, and R still forces fast swim); the game text.
-- **Unchecked**: the barrier activation code (not in the captures). Handbook 06 and 19 don't claim either way. To be confirmed while playing
-
-### 40b-final-day-fishing-grand-swordfish, 43-after-the-credits-grand-swordfish
-- **Question**: What lets you land the Grand Swordfish in the Ocean fishing hole: no mask (S051), the Goron Mask (S052), or the Fierce Deity's Mask (search lead only)? Can the Fierce Deity's Mask be worn in the fishing holes at all?
-- **Tried**: S051 and S052 fish tables; S060 journal text (says it needs superhuman strength, which fits a transformation); S059 search summaries.
-- **Unchecked**: the fishing actors' code (MM3D-only actors 0x245-0x247, not decoded); a third written source. Plan: try the Goron Mask first. To be confirmed while playing
+- **Also tried (2026-12-24)**: the patch source on GitHub (`source/rst/link.cpp` lines 103-128 move fast swim to A and only check whether the barrier is up; `hooks/rst_zora_swim.hks` overwrites original code whose contents aren't visible), README, release notes, issues.
+- **Unchecked**: what the overwritten original code did. Handbook 06 and 19 don't claim either way. To be confirmed while playing
 
 ### 35-scarecrow-heart-pieces-lottery-day-2, 36-bank-with-the-takkuri-lottery-final-day, 41-the-moon-lottery-day-1
 - **Question**: Does the 3DS keep the N64 rule that each day's winning lottery numbers are drawn once per file, so numbers recorded in the notebook after a losing ticket win in a later cycle?
 - **Tried**: N64 decomp (D01 `z_sram_NES.c`, `z_en_kujiya.c`: drawn at file creation only); S060 (the 3DS announces the numbers and records them in the notebook after a loss); coverage.md CV-041.
 - **Unchecked**: the 3DS code itself (not decoded). The first ticket bought with recorded numbers confirms it. To be confirmed while playing
-
-### 32-old-lady-and-three-day-games-save (Honey & Darling sword bug, v1.0)
-- **Question**: What exactly triggers the v1.0 glitch that leaves Link without a usable sword in Honey & Darling's shop, and does a soft reset to a statue save fully recover?
-- **Tried**: mods.md MOD-006 (Nintendo's 1.1 notes via S108, S109); S300 search summaries (link it to hanging from a ledge during a game); Project Restoration issue 164 says the mod keeps it.
-- **Unchecked**: zeldawiki.wiki glitch and version pages (blocked earlier, 403); the v1.0 code. Plan: statue save before the shop, normal play. To be confirmed while playing
 
 ### 37-frog-choir-woodfall-one-cycle
 - **Question**: Does the 3DS keep the N64 rule that returned frogs reset with the Song of Time, so all four must be returned in the cycle of the choir?
@@ -84,5 +70,15 @@ Grouped by step. Device checks come first; they're also the on-device check list
 -->
 
 ## Resolved
+
+### 26-inverted-stone-tower-air-room, 26-inverted-stone-tower-upright-sweep (resolved 2026-12-24)
+- Settled from the scene data (data.md DATA-010): the Elegy-platform fairy chest needs the upright underwater switch (same cycle); the upright water-room fairy is the chest the inverted sun face makes. Steps rewritten, verify removed.
+
+### 40b-final-day-fishing-grand-swordfish, 43-after-the-credits-grand-swordfish (resolved 2026-12-24)
+- Goron Mask or Fierce Deity's Mask reels it in, and Fierce Deity can be worn in the fishing holes: a first-hand catch account (touriantourist blog, Fierce Deity, says Goron also works) and Gamer Guides (Goron Mask, draw it out with a smaller fish) agree; Fandom lists both. No catch account supports "no mask". Verify removed; route order unchanged.
+
+### 32-old-lady-and-three-day-games-save (resolved 2026-12-24)
+- Symptom: after a game, B holds the Ocarina or a bottle instead of the sword (Nintendo Life on the 1.1 patch; player reports). Fix reported: get on and off Epona; the Song of Time doesn't fix it. The statue save made before each visit makes recovery certain either way. Step and handbook 14 updated.
+
 
 <!-- Move entries here when settled: answer, source, date. -->

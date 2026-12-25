@@ -21,7 +21,7 @@ Done when: the file is loaded and the Fierce Deity's Mask is on the Masks screen
 
 ::area[Ocean Fishing Hole]{ends="you leave the Ocean Fishing Hole"}
 
-::::step{#43-after-the-credits-grand-swordfish kind=grind priority=optional est=15m at="Any day" collects="fish-grand-swordfish" grants="The Grand Swordfish journal entry, the last of the 24 fish" verify="Sources disagree on what lands the Grand Swordfish (the Goron Mask, no mask, or only the Fierce Deity's Mask, with one fan page adding that it only appears late on the Final Night). Fierce Deity is the strongest option; the Final Night timing is the last thing to try. To be confirmed while playing" learn="hb:15-fishing-holes#the-big-fish,hb:20-the-moon-and-fierce-deity#the-fierce-deity-s-mask"}
+::::step{#43-after-the-credits-grand-swordfish kind=grind priority=optional est=15m at="Any day" collects="fish-grand-swordfish" grants="The Grand Swordfish journal entry, the last of the 24 fish" learn="hb:15-fishing-holes#the-big-fish,hb:20-the-moon-and-fierce-deity#the-fierce-deity-s-mask"}
 ### Optional: Land the Grand Swordfish with the Fierce Deity's Mask
 Skip this step if the Grand Swordfish is already in the journal.
 

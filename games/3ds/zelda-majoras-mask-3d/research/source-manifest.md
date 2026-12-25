@@ -293,3 +293,10 @@ None.
 
 ### Blocked (coverage)
 None.
+
+## Added 2026-12-24 (final to-confirm pass)
+- S310 touriantourist.blogspot.com, MM3D fishing journal entry 1 (first-hand Grand Swordfish catch with Fierce Deity; Goron also works). Used for 40b/43 swordfish. Not preserved (short read).
+- S311 gamerguides.com, MM3D guide, Great Bay Coast fishing hole (Goron Mask, draw out with a smaller fish). Independent of S310.
+- S312 nintendolife.com, 2015-02 news on the 1.1 patch fixing the Honey & Darling glitch (symptom: B item replaced).
+- S313 github.com/leoetlino/project-restoration source (`source/rst/link.cpp`, `hooks/rst_zora_swim.hks`): Zora swim controls; barrier not settled.
+- D07 scene data re-read for Stone Tower room 3 chest/switch flags (DATA-010).

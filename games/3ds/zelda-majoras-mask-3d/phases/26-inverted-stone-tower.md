@@ -19,14 +19,14 @@ Turn the tower upside down with a Light Arrow, take the Boss Key and four more f
 Done when: you're inside the upside-down temple.
 :::
 
-:::step{#26-inverted-stone-tower-air-room kind=collect priority=required est=10m at="Entrance hall and the air room" collects="sf-st-08,sf-st-09,sf-st-10" missable="Within this cycle: Stray Fairies vanish at the reset unless all 15 are delivered." verify="Stray Fairy 10's chest is reported to appear only after the underwater switch in the upright water room was pressed this cycle (one guide). Checked two walkthroughs; the game data shows the chest but not what spawns it. To be confirmed while playing." learn="hb:06-transformation-masks#deku-link,hb:09-songs-and-the-ocarina#every-song-and-what-it-does"}
+:::step{#26-inverted-stone-tower-air-room kind=collect priority=required est=10m at="Entrance hall and the air room" collects="sf-st-08,sf-st-09,sf-st-10" missable="Within this cycle: Stray Fairies vanish at the reset unless all 15 are delivered." learn="hb:06-transformation-masks#deku-link,hb:09-songs-and-the-ocarina#every-song-and-what-it-does"}
 ### Entrance and air room: three fairies and Small Key 3
 1. Walk to the grey symbol in the middle of the entrance hall, turn round and look up: a **sun face** high on the wall. Shoot it with a **Light Arrow**. A chest drops in front of you: **Stray Fairy 8**.
 2. Take the **east** door. Burn the **sun block** with a Light Arrow and go round the corner. Ignore the air vents for now and jump down.
 3. Turn round: a **frozen eye switch** on the wall. Melt it with a **Fire Arrow**. As **Deku Link**, step into the **middle** vent and glide to the chest that appeared: **Stray Fairy 9**.
 4. Ride a vent up to the **bridge** in the middle. Pull the **Masked Hiploop**'s mask off with the Hookshot and kill it. Go through the passage at the bridge's end, step on the switch, and open the chest that appears behind you: **Small Key 3**.
-5. Ride the vents up to the small platform on the east wall with a **floor switch**. Play the **Elegy** on it: the fire round the chest above goes out. Glide or Hookshot up to it: **Stray Fairy 10**. If there's no chest at all, the underwater switch in the upright water room wasn't pressed this cycle; come back after the upright sweep later in this phase.
-6. Drop down, look up at the platform you just used and shoot the **sun face** under it with a Light Arrow.
+5. Ride the vents up to the small platform on the east wall with a **floor switch**. Play the **Elegy** on it: the fire round the chest above goes out. Glide or Hookshot up to it: **Stray Fairy 10**. This chest only exists once the underwater switch in the upright water room (phase 25) has been pressed this cycle. If there's no chest, take it on the way back (step "Flip again and reach the boss door").
+6. Drop down, look up at the platform you just used and shoot the **sun face** under it with a Light Arrow. Don't chase the chest it makes here: that chest is **Stray Fairy 14**, and you open it from the water once the tower is upright again.
 7. Ride the vents to the highest point, weave between the **spike mines** and open the locked door in the corner with Small Key 3.
 
 Done when: you have Stray Fairies 8, 9 and 10 and you're through the locked door.
@@ -102,13 +102,13 @@ Done when: you have the Boss Key.
 Done when: the crystal switch in the spiked log room is hit.
 :::
 
-:::step{#26-inverted-stone-tower-upright-sweep kind=collect priority=required est=15m at="Back upright for the last four fairies" collects="sf-st-12,sf-st-13,sf-st-14,sf-st-15" missable="Within this cycle: Stray Fairies vanish at the reset unless all 15 are delivered." verify="Stray Fairy 14's chest: one guide says it's the water-room chest spawned earlier, another names a different switch. Checked two walkthroughs and the game data (three fairy chests share that room). The fallback in step 5 covers both readings. To be confirmed while playing." learn="hb:09-songs-and-the-ocarina#owl-statues-and-soaring,hb:06-transformation-masks#zora-link"}
+:::step{#26-inverted-stone-tower-upright-sweep kind=collect priority=required est=15m at="Back upright for the last four fairies" collects="sf-st-12,sf-st-13,sf-st-14,sf-st-15" missable="Within this cycle: Stray Fairies vanish at the reset unless all 15 are delivered." learn="hb:09-songs-and-the-ocarina#owl-statues-and-soaring,hb:06-transformation-masks#zora-link"}
 ### Flip back upright and take Stray Fairies 12 to 15
 1. Play the **Song of Soaring** and warp to the temple **entrance**, step outside, then Soar to the **Stone Tower** owl. The tower is upright again.
 2. Put statues on the three switches again (right, left, then nearest the entrance) and go in.
 3. **Fairy 12:** drop into the pit in the entrance hall and open the chest on its floor.
 4. **Fairy 13:** climb out and redo the **west switch room** (block on one small switch, Hylian and Zora statues on the others, Goron statue on the huge one). Through the gate, take the door on the **right**: you're in the pool room. Burn the **sun block** on the left with a Light Arrow. If you didn't hit the fenced **crystal switch** earlier, swim to that ledge and spin-attack it through the fence. Swim to the ledge on the opposite side, **bomb** the **Beamos**, and open the chest: **Stray Fairy 13**.
-5. **Fairy 14:** as Zora Link, swim under the bridge and through the passage under the Dexihand. In the water room, swim straight ahead to a chest on a small platform. If it isn't there, step on the south-wall **underwater switch** again and shoot the **frozen eye** above the water with a Fire Arrow, then look again.
+5. **Fairy 14:** as Zora Link, swim under the bridge and through the passage under the Dexihand. In the water room, swim straight ahead and down to the chest on a small platform: it's the one the air room's **sun face** made (step 6 of the air room). No chest? Flip the tower over again, shoot that sun face, and come back. If you also skipped Stray Fairy 10, a second chest sits on the same column; stepping on the south-wall **underwater switch** makes it if it's missing, and you can open it here instead.
 6. **Fairy 15:** surface, climb onto the bridge and go through the **north** door, then the mirror room's **north** door (clear any sun block with a Light Arrow). Drop to the lava and walk the ledge round the room. Where you can see the third hot-air vent, look up: a **sun face**. Light Arrow it, climb the ladder that appears and go through the door into the Garo Master's room. Take the door on the **left**, drop down below the bridge and open the chest.
 
 Done when: the fairy counter shows 15 of 15 for this temple (or 14, with Fairy 10 still to take on the way back).

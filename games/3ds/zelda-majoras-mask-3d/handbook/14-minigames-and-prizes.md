@@ -41,7 +41,7 @@ It needs a **Bomb Bag** and the **bow**. A perfect on Day 1 or Day 2 alone pays 
 
 **Deku Scrub Playground** (North Clock Town, 6:00 AM to 11:30 PM, 10 rupees, as Deku Link). Launch from Deku Flowers and hop across platforms collecting rupees before time runs out. You must **beat that day's record**, on each of the three days. Day 1 and Day 2 wins alone pay 50.
 
-**The version 1.0 sword bug.** This guide plays version 1.0 of the game, without Nintendo's later update. Version 1.0 has a glitch in Honey & Darling's games that can leave Link **unable to use his sword** afterwards. The update fixed it. One report ties it to hanging from a ledge during a game.
+**The version 1.0 sword bug.** This guide plays version 1.0 of the game, without Nintendo's later update. Version 1.0 has a glitch in Honey & Darling's games that can leave the **B** button holding the Ocarina or a bottle instead of the sword afterwards. The update fixed it. Player reports say getting on and off Epona puts the sword back; a statue save made before the game is the sure way out.
 
 - **Save at a statue before you go in** (the nearest is South Clock Town's owl).
 - Play the games normally and don't hang from ledges inside the shop.

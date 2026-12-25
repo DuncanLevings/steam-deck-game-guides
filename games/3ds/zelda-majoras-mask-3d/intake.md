@@ -18,7 +18,7 @@ Stage 1 complete (owner, 2026-12-24).
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:** context only; handbooks assume the player has never played the game
 - **Starting point:** new game
-- **Cover art:** pending (owner to supply; `"cover"` stays out of `game.json` until then)
+- **Cover art:** supplied by the owner 2026-12-24 (`media/cover.webp`, 341×300, 22 KB).
 - **Extra spoiler notes:** none
 
 [Approved Zelda slate](../../../docs/research/zelda-guide-slate.md) · [Research state](research/state.md)

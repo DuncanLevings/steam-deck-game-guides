@@ -20,13 +20,13 @@ Finish the ocean hole on the Final Day, try for the Grand Swordfish, then catch 
 Done when: the journal shows every ocean fish except, perhaps, the Grand Swordfish (next step).
 :::
 
-::::step{#40b-final-day-fishing-grand-swordfish kind=grind priority=optional est=12m at="Final Day, after the Nuptuna" collects="fish-grand-swordfish" grants="The Grand Swordfish journal entry" ifSkipped="It can be caught after the credits instead, where every mask is allowed." affects="43-after-the-credits-grand-swordfish" verify="Sources disagree on what lands the Grand Swordfish: one walkthrough says to wear the Goron Mask, the official guide says no mask is needed (it's just hard to reel), and fan pages say only the Fierce Deity's Mask works (one adds that it only shows late on the Final Night). The game's own journal says it takes superhuman strength. Goron first; if that fails, it's the post-credits fallback. To be confirmed while playing" learn="hb:15-fishing-holes#the-big-fish,hb:06-transformation-masks#goron-link"}
+::::step{#40b-final-day-fishing-grand-swordfish kind=grind priority=optional est=12m at="Final Day, after the Nuptuna" collects="fish-grand-swordfish" grants="The Grand Swordfish journal entry" ifSkipped="It can be caught after the credits instead, where every mask is allowed." affects="43-after-the-credits-grand-swordfish" learn="hb:15-fishing-holes#the-big-fish,hb:06-transformation-masks#goron-link"}
 ### Optional: Try for the Grand Swordfish with the Goron Mask
 The biggest ocean fish circles between the **platforms**, and the fishing journal says landing it takes superhuman strength.
 
 1. Rent the **standard rod** and fish between the platforms. Hook a smaller fish nearby and let it swim: that draws the swordfish out.
 2. When the swordfish is on, put on the **Goron Mask** and reel it in.
-3. If you can't get the Goron Mask on with the rod, or it still won't come in after about 10 minutes, stop. It moves to after the credits, where :spoiler[the Fierce Deity's Mask] can be worn in the fishing holes.
+3. If it breaks the line, hook it again; don't lift it out over a platform edge, where the line snaps most. After about 10 minutes without a catch, stop: it moves to after the credits, where :spoiler[the Fierce Deity's Mask] can be worn in the fishing holes and reels it in too.
 
 Done when: it's in the journal, or you've tried for about 10 minutes and noted it for after the credits.
 ::::
