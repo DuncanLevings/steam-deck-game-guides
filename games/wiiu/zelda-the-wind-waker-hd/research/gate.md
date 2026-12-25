@@ -1,6 +1,6 @@
 # Research gate — The Wind Waker HD (Wii U, USA)
 
-Stage 2 ended 2026-12-24. Each line is ticked or listed as an open gap with its reason. Owner approval is needed before Stage 3.
+Stage 2 ended 2026-12-24. Each line is ticked or listed as an open gap with its reason. **Approved by the owner 2026-12-24** (answers below).
 
 - [x] **Core sources in the manifest.** `source-manifest.md`: D01–D04 (TWWHD Randomizer tables, checked against the dump), S001 Prima HD eGuide (150 pages) and S002 Zelda Central (37 pages) as the two complete walkthroughs, reviewed end to end; S003 Gamer Guides (HD differences only), S004 Zelda Xtreme HD lists; S050–S058 systems; S100–S113 Minimap HD; S200–S219 Cemu, the native port, EmuDeck and the e-manual. Missing material: Prima's images and dungeon maps.
 - [x] **Game data read.** `data.md` DATA-001 to DATA-009: the owner's `.wua` is USA base v0 (no update). 300 file-backed locations checked against the randomizer's table (275 exact, 25 explained). Decoded directly: all 46 Treasure Charts' sunken treasure (45 match the walkthroughs; TC 18 is 1 Rupee, not 50), all eight Triforce Shards, dungeon chest rooms, 134 gallery figurines, wallet caps 500/1,000/5,000. Not decoded (in code): auction lots and prices, Hero Mode multipliers, figurine subject per pedestal, magic and Magic Armor costs.
@@ -41,3 +41,10 @@ Settled at each phase's own research pass in Stage 4, or flagged `verify` with a
 2. **Gyro aiming:** install SteamDeckGyroDSU (a third-party background service EmuDeck sets up) for real gyro, or use Steam Input's gyro-to-right-stick with nothing extra installed?
 3. **Second Quest:** excluded as a new file. Figurines carry over into it, so the gallery windows could be caught on a second run; the guide treats them as deadlines on this one file. Agree?
 4. **Accept the open gaps above?**
+
+## Owner answers (2026-12-24)
+
+1. Runtime: **Cemu 2.6 via EmuDeck.**
+2. Gyro: **Steam Input gyro to right stick**; no SteamDeckGyroDSU.
+3. Second Quest: **excluded**; Nintendo Gallery windows are hard deadlines on this one file.
+4. Open gaps: **accepted**; settle each in its phase's research pass or flag `verify` with a fallback.
