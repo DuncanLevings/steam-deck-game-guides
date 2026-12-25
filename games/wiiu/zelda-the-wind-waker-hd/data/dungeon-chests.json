@@ -1,0 +1,697 @@
+{
+ "id": "dungeon-chests",
+ "entries": [
+  {
+   "id": "chest-ma2room-0a20",
+   "name": "Forsaken Fortress: lantern room, across the gap (swing on the lantern)",
+   "firstSeen": "02-pirate-ship-and-forsaken-fortress",
+   "dungeon": "Forsaken Fortress",
+   "contents": "Dungeon Map",
+   "room": "0",
+   "route": "[Get the map and the first Piece of Heart](step:02-pirate-ship-and-forsaken-fortress-map-and-heart-piece)"
+  },
+  {
+   "id": "chest-ma2room-0a80",
+   "name": "Forsaken Fortress: lower jail cell, opened by the floor switch under the barrels",
+   "firstSeen": "02-pirate-ship-and-forsaken-fortress",
+   "dungeon": "Forsaken Fortress",
+   "contents": "[Piece of Heart](db:pieces-of-heart/forsaken-fortress-chest-inside-lower-jail-cell)",
+   "room": "0",
+   "route": "[Get the map and the first Piece of Heart](step:02-pirate-ship-and-forsaken-fortress-map-and-heart-piece)"
+  },
+  {
+   "id": "chest-ma2room-0a60",
+   "name": "Forsaken Fortress: behind the barrels on the way to the third searchlight",
+   "firstSeen": "02-pirate-ship-and-forsaken-fortress",
+   "dungeon": "Forsaken Fortress",
+   "contents": "Compass",
+   "room": "1",
+   "route": "[Get the compass and put out the third searchlight](step:02-pirate-ship-and-forsaken-fortress-third-searchlight)"
+  },
+  {
+   "id": "chest-ma2room-0a40",
+   "name": "Forsaken Fortress: bottom bunk in the sleeping quarters",
+   "firstSeen": "02-pirate-ship-and-forsaken-fortress",
+   "dungeon": "Forsaken Fortress",
+   "type": "Rupees",
+   "contents": "Yellow Rupee (10)",
+   "room": "4",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-m-newd2-1e40",
+   "name": "Dragon Roost Cavern: first floor, light the two torches on the raised platform",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "contents": "Small Key",
+   "room": "0",
+   "route": "One of: [Cross the first floor for the map and two keys](step:05-dragon-roost-cavern-first-floor), [Take the compass, two keys and a Joy Pendant](step:05-dragon-roost-cavern-compass-and-keys)"
+  },
+  {
+   "id": "chest-m-newd2-1e60",
+   "name": "Dragon Roost Cavern: boarded-up ledge in the south-west corner of the first floor",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "contents": "Small Key",
+   "room": "1",
+   "route": "One of: [Cross the first floor for the map and two keys](step:05-dragon-roost-cavern-first-floor), [Take the compass, two keys and a Joy Pendant](step:05-dragon-roost-cavern-compass-and-keys)"
+  },
+  {
+   "id": "chest-m-newd2-1e20",
+   "name": "Dragon Roost Cavern: dark room, by the east wall once the torch is lit",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "4",
+   "route": "One of: [Take the compass, two keys and a Joy Pendant](step:05-dragon-roost-cavern-compass-and-keys), [Open the blue warp pot and win Treasure Chart 39](step:05-dragon-roost-cavern-treasure-chart-39), [Swing down to the Big Key](step:05-dragon-roost-cavern-big-key), [Climb back to the boss stairs and bottle a fairy](step:05-dragon-roost-cavern-boss-stairs)"
+  },
+  {
+   "id": "chest-m-newd2-1e00",
+   "name": "Dragon Roost Cavern: pot-shelf room, light the torch on the west side",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 39](db:treasure-charts/tc-39)",
+   "room": "6",
+   "route": "[Open the blue warp pot and win Treasure Chart 39](step:05-dragon-roost-cavern-treasure-chart-39)"
+  },
+  {
+   "id": "chest-m-newd2-1ec0",
+   "name": "Dragon Roost Cavern: rock bridge below the burned rope bridge, east end",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "7",
+   "route": "One of: [Take the compass, two keys and a Joy Pendant](step:05-dragon-roost-cavern-compass-and-keys), [Open the blue warp pot and win Treasure Chart 39](step:05-dragon-roost-cavern-treasure-chart-39), [Swing down to the Big Key](step:05-dragon-roost-cavern-big-key), [Climb back to the boss stairs and bottle a fairy](step:05-dragon-roost-cavern-boss-stairs)"
+  },
+  {
+   "id": "chest-m-newd2-1dc0",
+   "name": "Dragon Roost Cavern: right-hand chest by the boss stairs",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Spoils",
+   "contents": "Knight's Crest",
+   "room": "10",
+   "route": "[Climb back to the boss stairs and bottle a fairy](step:05-dragon-roost-cavern-boss-stairs)"
+  },
+  {
+   "id": "chest-m-newd2-1de0",
+   "name": "Dragon Roost Cavern: left-hand chest by the boss stairs",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Rupees",
+   "contents": "Yellow Rupee (10)",
+   "room": "10",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-m-newd2-1ee0",
+   "name": "Dragon Roost Cavern: north alcove across the wide gap, reached with the Grappling Hook",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 11](db:treasure-charts/tc-11)",
+   "room": "11",
+   "route": "[Warp down for Treasure Chart 11](step:05-dragon-roost-cavern-treasure-chart-11)"
+  },
+  {
+   "id": "chest-m-newd2-1da0",
+   "name": "Dragon Roost Cavern: ring of flames, put out with a curled Magtail on the switch",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "contents": "Big Key",
+   "room": "12",
+   "route": "[Swing down to the Big Key](step:05-dragon-roost-cavern-big-key)"
+  },
+  {
+   "id": "chest-m-newd2-1ea0",
+   "name": "Dragon Roost Cavern: lava room, ledge reached on a water-pot rock platform",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "contents": "Dungeon Map",
+   "room": "13",
+   "route": "[Cross the first floor for the map and two keys](step:05-dragon-roost-cavern-first-floor)"
+  },
+  {
+   "id": "chest-m-newd2-1e80",
+   "name": "Dragon Roost Cavern: second floor, climb the block at the base of the north wall",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "contents": "Compass",
+   "room": "14",
+   "route": "[Take the compass, two keys and a Joy Pendant](step:05-dragon-roost-cavern-compass-and-keys)"
+  },
+  {
+   "id": "chest-m-newd2-1f00",
+   "name": "Dragon Roost Cavern: second floor, boarded alcove burned open with a thrown stick",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "contents": "Small Key",
+   "room": "14",
+   "route": "One of: [Cross the first floor for the map and two keys](step:05-dragon-roost-cavern-first-floor), [Take the compass, two keys and a Joy Pendant](step:05-dragon-roost-cavern-compass-and-keys)"
+  },
+  {
+   "id": "chest-m-newd2-1f20",
+   "name": "Dragon Roost Cavern: grapple-post lava room before the Big Key, bomb the empty wall ledge",
+   "firstSeen": "05-dragon-roost-cavern",
+   "dungeon": "Dragon Roost Cavern",
+   "type": "Tingle Statue",
+   "contents": "Dragon Tingle Statue",
+   "room": "15",
+   "route": "[Bomb the hidden Dragon Tingle Statue](step:14-tingle-statues-and-rock-spire-dragon-statue)"
+  },
+  {
+   "id": "chest-kindan-1934",
+   "name": "Forbidden Woods: first room, up the slope in the top-right corner",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "contents": "Dungeon Map",
+   "room": "0",
+   "route": "[Take the map and climb the Baba Bud room](step:07-forest-haven-and-forbidden-woods-first-floor)"
+  },
+  {
+   "id": "chest-kindan-18f4",
+   "name": "Forbidden Woods: Baba Bud room, high ledge in the south-west corner",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 1](db:treasure-charts/tc-01)",
+   "room": "1",
+   "route": "[Detour for Treasure Chart 1 near the entrance](step:07-forest-haven-and-forbidden-woods-treasure-chart-1)"
+  },
+  {
+   "id": "chest-kindan-1914",
+   "name": "Forbidden Woods: Baba Bud room, inside the hollow tree on the ground floor",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Spoils",
+   "contents": "Knight's Crest",
+   "room": "1",
+   "route": "[Take the map and climb the Baba Bud room](step:07-forest-haven-and-forbidden-woods-first-floor)"
+  },
+  {
+   "id": "chest-kindan-1974",
+   "name": "Forbidden Woods: pinwheel room, glide into the opening in the big trunk",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Rupees",
+   "contents": "Red Rupee (20)",
+   "room": "3",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-kindan-1a74",
+   "name": "Forbidden Woods: Morth room, by the pinecones",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Rupees",
+   "contents": "Yellow Rupee (10)",
+   "room": "6",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-kindan-1954",
+   "name": "Forbidden Woods: vine maze, boarded south-west alcove",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "contents": "Small Key",
+   "room": "7",
+   "route": "[Find the compass and the Small Key in the vine maze](step:07-forest-haven-and-forbidden-woods-vine-maze)"
+  },
+  {
+   "id": "chest-kindan-19b4",
+   "name": "Forbidden Woods: vine maze, boarded south alcove",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "contents": "Compass",
+   "room": "7",
+   "route": "[Find the compass and the Small Key in the vine maze](step:07-forest-haven-and-forbidden-woods-vine-maze)"
+  },
+  {
+   "id": "chest-kindan-1a54",
+   "name": "Forbidden Woods: chasm room, left of the south door",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "8",
+   "route": "One of: [Find the compass and the Small Key in the vine maze](step:07-forest-haven-and-forbidden-woods-vine-maze), [Defeat the winged Mothula for the Boomerang](step:07-forest-haven-and-forbidden-woods-mothula), [Cut the hanging flower down into the basement](step:07-forest-haven-and-forbidden-woods-drop-the-flower), [Ride the updraft to the boss door](step:07-forest-haven-and-forbidden-woods-to-the-boss-door)"
+  },
+  {
+   "id": "chest-kindan-1a14",
+   "name": "Forbidden Woods: room before the mini-boss, up the snaking platforms",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "9",
+   "route": "One of: [Find the compass and the Small Key in the vine maze](step:07-forest-haven-and-forbidden-woods-vine-maze), [Defeat the winged Mothula for the Boomerang](step:07-forest-haven-and-forbidden-woods-mothula), [Cut the hanging flower down into the basement](step:07-forest-haven-and-forbidden-woods-drop-the-flower), [Ride the updraft to the boss door](step:07-forest-haven-and-forbidden-woods-to-the-boss-door)"
+  },
+  {
+   "id": "chest-kinmb-04ac",
+   "name": "Forbidden Woods: after the winged Mothula",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Dungeon item",
+   "contents": "Boomerang",
+   "room": "10",
+   "route": "[Defeat the winged Mothula for the Boomerang](step:07-forest-haven-and-forbidden-woods-mothula)"
+  },
+  {
+   "id": "chest-kindan-1a94",
+   "name": "Forbidden Woods: basement, platform beyond the hanging flower",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Rupees",
+   "contents": "Yellow Rupee (10)",
+   "room": "12",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-kindan-19f4",
+   "name": "Forbidden Woods: inside the stump",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "contents": "Big Key",
+   "room": "13",
+   "route": "[Win the Big Key in the stump room](step:07-forest-haven-and-forbidden-woods-big-key)"
+  },
+  {
+   "id": "chest-kindan-19d4",
+   "name": "Forbidden Woods: basement side room, inside the central platform once a bomb clears the flower",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 15](db:treasure-charts/tc-15)",
+   "room": "14",
+   "route": "[Take Treasure Chart 15 from the basement's side room](step:07-forest-haven-and-forbidden-woods-treasure-chart-15)"
+  },
+  {
+   "id": "chest-kindan-1ab4",
+   "name": "Forbidden Woods: hollow-trunk room, bomb the grassy ledge right of the door",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Tingle Statue",
+   "contents": "Forbidden Tingle Statue",
+   "room": "14",
+   "route": "[Bomb the hidden Forbidden Tingle Statue](step:14-tingle-statues-and-rock-spire-forbidden-statue)"
+  },
+  {
+   "id": "chest-kindan-1a34",
+   "name": "Forbidden Woods: beat the two Wingless Mothulas on the way to the boss",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "dungeon": "Forbidden Woods",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "15",
+   "route": "One of: [Find the compass and the Small Key in the vine maze](step:07-forest-haven-and-forbidden-woods-vine-maze), [Defeat the winged Mothula for the Boomerang](step:07-forest-haven-and-forbidden-woods-mothula), [Cut the hanging flower down into the basement](step:07-forest-haven-and-forbidden-woods-drop-the-flower), [Ride the updraft to the boss door](step:07-forest-haven-and-forbidden-woods-to-the-boss-door)"
+  },
+  {
+   "id": "chest-siren-19c4",
+   "name": "Tower of the Gods: west side, light the two torches by the south-west door",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "0",
+   "route": "One of: [Ride the tide for a Joy Pendant and the map](step:15-tower-of-the-gods-map-room), [Take the compass and the second statue to stop the waterfall](step:15-tower-of-the-gods-compass-and-waterfall), [Optional: Fetch Treasure Chart 6 and an east-wing Joy Pendant](step:15-tower-of-the-gods-tc6)"
+  },
+  {
+   "id": "chest-siren-1964",
+   "name": "Tower of the Gods: north-west room on the first floor, past the Red Bubble",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "contents": "Compass",
+   "room": "1",
+   "route": "[Take the compass and the second statue to stop the waterfall](step:15-tower-of-the-gods-compass-and-waterfall)"
+  },
+  {
+   "id": "chest-siren-19e4",
+   "name": "Tower of the Gods: behind the bars in the compass room, shoot the eye plaque",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 6](db:treasure-charts/tc-06)",
+   "room": "1",
+   "route": "[Optional: Fetch Treasure Chart 6 and an east-wing Joy Pendant](step:15-tower-of-the-gods-tc6)"
+  },
+  {
+   "id": "chest-siren-1944",
+   "name": "Tower of the Gods: tide room right of the entrance, behind the cracked south wall",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "contents": "Dungeon Map",
+   "room": "3",
+   "route": "[Ride the tide for a Joy Pendant and the map](step:15-tower-of-the-gods-map-room)"
+  },
+  {
+   "id": "chest-siren-1924",
+   "name": "Tower of the Gods: box-bridge room, light the two torches on the far side",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "contents": "Small Key",
+   "room": "5",
+   "route": "One of: [Build a box bridge and light the torches for the key](step:15-tower-of-the-gods-small-key), [Win the key and the third statue, then balance the scales](step:15-tower-of-the-gods-third-statue)"
+  },
+  {
+   "id": "chest-siren-1a64",
+   "name": "Tower of the Gods: lift room, bomb the one platform that never moves",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Tingle Statue",
+   "contents": "Goddess Tingle Statue",
+   "room": "6",
+   "route": "[Ride up to the second floor and bomb the Goddess Tingle Statue](step:15-tower-of-the-gods-goddess-statue)"
+  },
+  {
+   "id": "chest-siren-1a24",
+   "name": "Tower of the Gods: room east of the scales, on the platform that never moves",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "contents": "Small Key",
+   "room": "9",
+   "route": "One of: [Build a box bridge and light the torches for the key](step:15-tower-of-the-gods-small-key), [Win the key and the third statue, then balance the scales](step:15-tower-of-the-gods-third-statue)"
+  },
+  {
+   "id": "chest-siren-1a44",
+   "name": "Tower of the Gods: room east of the scales, south side after the second eye plaque",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "9",
+   "route": "One of: [Ride the tide for a Joy Pendant and the map](step:15-tower-of-the-gods-map-room), [Take the compass and the second statue to stop the waterfall](step:15-tower-of-the-gods-compass-and-waterfall), [Optional: Fetch Treasure Chart 6 and an east-wing Joy Pendant](step:15-tower-of-the-gods-tc6)"
+  },
+  {
+   "id": "chest-siren-1a84",
+   "name": "Tower of the Gods: third floor, behind the barrier lowered by three floor switches",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "contents": "Big Key",
+   "room": "17",
+   "route": "[Take the Big Key and climb the Beamos stairs](step:15-tower-of-the-gods-big-key)"
+  },
+  {
+   "id": "chest-siren-1a04",
+   "name": "Tower of the Gods: behind the scale room's cracked west wall, wind symbol and two Armos Knights",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 30](db:treasure-charts/tc-30)",
+   "room": "21",
+   "route": "[Bomb the scale room's west wall for Treasure Chart 30](step:15-tower-of-the-gods-tc30)"
+  },
+  {
+   "id": "chest-siren-19a4",
+   "name": "Tower of the Gods: second floor east wing, beat the two Armos Knights",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "22",
+   "route": "One of: [Ride the tide for a Joy Pendant and the map](step:15-tower-of-the-gods-map-room), [Take the compass and the second statue to stop the waterfall](step:15-tower-of-the-gods-compass-and-waterfall), [Optional: Fetch Treasure Chart 6 and an east-wing Joy Pendant](step:15-tower-of-the-gods-tc6)"
+  },
+  {
+   "id": "chest-sirenmb-0520",
+   "name": "Tower of the Gods: after the Darknut in the west wing",
+   "firstSeen": "15-tower-of-the-gods",
+   "dungeon": "Tower of the Gods",
+   "type": "Spoils",
+   "contents": "Hero's Bow",
+   "room": "23",
+   "route": "[Take the second statue across, then beat the Darknut for the Bow](step:15-tower-of-the-gods-darknut)"
+  },
+  {
+   "id": "chest-m-dai-1988",
+   "name": "Earth Temple: ChuChu room, light the faint chest with Medli's harp",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "contents": "Dungeon Map",
+   "room": "2",
+   "route": "[Work the twin switches and reveal the map](step:22-earth-temple-map)"
+  },
+  {
+   "id": "chest-m-dai-19a8",
+   "name": "Earth Temple: first crypt south of the giant face, light the see-through chest",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "contents": "Small Key",
+   "room": "4",
+   "route": "One of: [Take the first Small Key](step:22-earth-temple-first-key), [Clear the crypts and win the Mirror Shield](step:22-earth-temple-mirror-shield), [Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room)"
+  },
+  {
+   "id": "chest-m-dai-19c8",
+   "name": "Earth Temple: block room, east end once the blocks are pushed",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "contents": "Compass",
+   "room": "6",
+   "route": "[Climb the stone ChuChus and take the compass](step:22-earth-temple-compass)"
+  },
+  {
+   "id": "chest-m-dai-19e8",
+   "name": "Earth Temple: Poe room, light the statues at the east end",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "7",
+   "route": "One of: [Clear the crypts and win the Mirror Shield](step:22-earth-temple-mirror-shield), [Light both eyes of the giant face](step:22-earth-temple-face-eyes), [Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room), [Light the face in the mirror statue room](step:22-earth-temple-mirror-puzzle)"
+  },
+  {
+   "id": "chest-m-dai-1b28",
+   "name": "Earth Temple: rope bridge room, bomb the floor of the small side room",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Tingle Statue",
+   "contents": "Earth Tingle Statue",
+   "room": "9",
+   "route": "[Cross the rope bridge and take the Earth Tingle Statue](step:22-earth-temple-bridge-statue)"
+  },
+  {
+   "id": "chest-m-dai-1a08",
+   "name": "Earth Temple: Floormaster fog room, alcove at the north end",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "contents": "Small Key",
+   "room": "11",
+   "route": "One of: [Take the first Small Key](step:22-earth-temple-first-key), [Clear the crypts and win the Mirror Shield](step:22-earth-temple-mirror-shield), [Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room)"
+  },
+  {
+   "id": "chest-m-dai-1aa8",
+   "name": "Earth Temple: Floormaster fog room, beat all six Floormasters",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 20](db:treasure-charts/tc-20)",
+   "room": "11",
+   "route": "[Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room)"
+  },
+  {
+   "id": "chest-m-daimb-063c",
+   "name": "Earth Temple: after the Stalfos mini-boss",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Dungeon item",
+   "contents": "Mirror Shield",
+   "room": "12",
+   "route": "[Clear the crypts and win the Mirror Shield](step:22-earth-temple-mirror-shield)"
+  },
+  {
+   "id": "chest-m-dai-1a28",
+   "name": "Earth Temple: basement coffin halls, end of the west hall",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Rupees",
+   "contents": "Red Rupee (20)",
+   "room": "14",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-m-dai-1a68",
+   "name": "Earth Temple: mirror statue room, behind the mirror in the east alcove",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Rupees",
+   "contents": "Purple Rupee (50)",
+   "room": "16",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-m-dai-1a88",
+   "name": "Earth Temple: mirror statue room, see-through chest on the west side",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "16",
+   "route": "One of: [Clear the crypts and win the Mirror Shield](step:22-earth-temple-mirror-shield), [Light both eyes of the giant face](step:22-earth-temple-face-eyes), [Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room), [Light the face in the mirror statue room](step:22-earth-temple-mirror-puzzle)"
+  },
+  {
+   "id": "chest-m-dai-1a48",
+   "name": "Earth Temple: behind the sun face, after the Darknut",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "contents": "Big Key",
+   "room": "17",
+   "route": "[Defeat the Darknut for the Big Key](step:22-earth-temple-big-key)"
+  },
+  {
+   "id": "chest-m-dai-1ac8",
+   "name": "Earth Temple: room right of the giant face, light the yellow symbols on the west wall",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "18",
+   "route": "One of: [Clear the crypts and win the Mirror Shield](step:22-earth-temple-mirror-shield), [Light both eyes of the giant face](step:22-earth-temple-face-eyes), [Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room), [Light the face in the mirror statue room](step:22-earth-temple-mirror-puzzle)"
+  },
+  {
+   "id": "chest-m-dai-1ae8",
+   "name": "Earth Temple: west crypt, beat the three Stalfos",
+   "firstSeen": "22-earth-temple",
+   "dungeon": "Earth Temple",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 12](db:treasure-charts/tc-12)",
+   "room": "19",
+   "route": "[Beat the three crypt Stalfos for Treasure Chart 12](step:22-earth-temple-stalfos-chart)"
+  },
+  {
+   "id": "chest-kaze-0f84",
+   "name": "Wind Temple: springboard room, Makar plants the two low mounds",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Rupees",
+   "contents": "Orange Rupee (100)",
+   "room": "0",
+   "route": "Not a route stop: Rupees only"
+  },
+  {
+   "id": "chest-kaze-0ee4",
+   "name": "Wind Temple: central room, chest near the top",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "2",
+   "route": "One of: [Ride the wind for the map and drop to the basement](step:23-wind-temple-map), [Hookshot up the central room and free Makar](step:23-wind-temple-free-makar), [Grow the trees and take the second Small Key](step:23-wind-temple-second-key)"
+  },
+  {
+   "id": "chest-kaze-0fa4",
+   "name": "Wind Temple: central room, chest behind a stone face",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "2",
+   "route": "One of: [Ride the wind for the map and drop to the basement](step:23-wind-temple-map), [Hookshot up the central room and free Makar](step:23-wind-temple-free-makar), [Grow the trees and take the second Small Key](step:23-wind-temple-second-key)"
+  },
+  {
+   "id": "chest-kaze-1024",
+   "name": "Wind Temple: central room, alcove on the way up",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "contents": "Compass",
+   "room": "2",
+   "route": "[Hookshot up the central room and free Makar](step:23-wind-temple-free-makar)"
+  },
+  {
+   "id": "chest-kaze-1064",
+   "name": "Wind Temple: terraced room, bomb the gap between two grassy platforms on the lowest floor",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Tingle Statue",
+   "contents": "Wind Tingle Statue",
+   "room": "3",
+   "route": "[Take the Wind Tingle Statue in the terraced room](step:23-wind-temple-tingle-statue)"
+  },
+  {
+   "id": "chest-kaze-0f04",
+   "name": "Wind Temple: beat all seven Armos",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "contents": "Small Key",
+   "room": "4",
+   "route": "One of: [Take the key and Treasure Chart 35 from the stone panels](step:23-wind-temple-key-and-chart), [Grow the trees and take the second Small Key](step:23-wind-temple-second-key)"
+  },
+  {
+   "id": "chest-kaze-0f64",
+   "name": "Wind Temple: chest in a left-hand alcove",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Spoils",
+   "contents": "Joy Pendant",
+   "room": "5",
+   "route": "One of: [Ride the wind for the map and drop to the basement](step:23-wind-temple-map), [Hookshot up the central room and free Makar](step:23-wind-temple-free-makar), [Grow the trees and take the second Small Key](step:23-wind-temple-second-key)"
+  },
+  {
+   "id": "chest-kazemb-02d8",
+   "name": "Wind Temple: after the masked Wizzrobe",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Dungeon item",
+   "contents": "Hookshot",
+   "room": "6",
+   "route": "[Photograph and beat the masked Wizzrobe for the Hookshot](step:23-wind-temple-wizzrobe)"
+  },
+  {
+   "id": "chest-kaze-0fe4",
+   "name": "Wind Temple: wind tunnel room, behind the fence",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "contents": "Dungeon Map",
+   "room": "7",
+   "route": "[Ride the wind for the map and drop to the basement](step:23-wind-temple-map)"
+  },
+  {
+   "id": "chest-kaze-0f24",
+   "name": "Wind Temple: after the three Darknuts",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "contents": "Big Key",
+   "room": "8",
+   "route": "[Beat three Darknuts for the Big Key](step:23-wind-temple-big-key)"
+  },
+  {
+   "id": "chest-kaze-0f44",
+   "name": "Wind Temple: stone panel room, spring up from the empty panel",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "contents": "Small Key",
+   "room": "9",
+   "route": "One of: [Take the key and Treasure Chart 35 from the stone panels](step:23-wind-temple-key-and-chart), [Grow the trees and take the second Small Key](step:23-wind-temple-second-key)"
+  },
+  {
+   "id": "chest-kaze-0fc4",
+   "name": "Wind Temple: stone panel room, break every panel and beat the enemies",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 35](db:treasure-charts/tc-35)",
+   "room": "9",
+   "route": "[Take the key and Treasure Chart 35 from the stone panels](step:23-wind-temple-key-and-chart)"
+  },
+  {
+   "id": "chest-kaze-1004",
+   "name": "Wind Temple: east basement, beat every enemy",
+   "firstSeen": "23-wind-temple",
+   "dungeon": "Wind Temple",
+   "type": "Treasure Chart",
+   "contents": "[Treasure Chart 5](db:treasure-charts/tc-05)",
+   "room": "10",
+   "route": "[Clear the east basement for Treasure Chart 5](step:23-wind-temple-basement-chart)"
+  },
+  {
+   "id": "chest-ganonj-0858",
+   "name": "Ganon's Tower: maze, after the seventh fight",
+   "firstSeen": "32-ganons-tower",
+   "dungeon": "Ganon's Tower",
+   "type": "Dungeon item",
+   "contents": "Light Arrows",
+   "room": "13",
+   "route": "[Beat Phantom Ganon through the maze for the Light Arrows](step:32-ganons-tower-phantom-ganon-maze)"
+  }
+ ]
+}

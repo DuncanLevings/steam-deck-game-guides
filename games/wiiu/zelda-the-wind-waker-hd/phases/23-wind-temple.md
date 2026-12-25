@@ -30,11 +30,11 @@ Done when: four bottles are full and arrows, bombs and magic are topped up.
 Done when: you've learned the Wind God's Aria.
 :::
 
-:::step{#23-wind-temple-makar kind=story priority=required est=5m at="Forest Haven"}
+:::step{#23-wind-temple-makar kind=story priority=required est=5m learn="hb:09-picto-box-and-gallery#photo-deadlines" at="Forest Haven"}
 ### Find Makar behind the waterfall
 1. Play the Ballad of Gales to the **Forest Haven**. At the top of the steps outside, go left towards the waterfalls.
 2. Grapple the post over the gap, swing, and let go into the waterfall: behind it waits **Makar**.
-3. Photograph him front on if you still need his photo (he stays in the temple's boss room afterwards, a second chance).
+3. **Photo:** if his figurine isn't done yet, take a pictograph of him now with the **Deluxe Picto Box**, front on and whole body, and check for the gold Carlov mark. It's easiest now; after the temple he is found only in its boss chamber.
 4. Play the **Wind God's Aria** for him. He agrees to come.
 5. Play the Ballad of Gales to Windfall and sail back to Gale Isle.
 
@@ -64,7 +64,7 @@ Done when: you're through the Armos room's north door.
 This tall room of grassy terraces has **Floormasters** in the floor shadows. The first time you're here, they snatch Makar and carry him to a cage in the central room; that's expected, and you free him later.
 
 1. Bring Makar in, control him and plant seeds in the mounds as you climb. When the Floormasters take him, carry on alone.
-2. **Statue:** on the room's lowest floor, find the gap between the bases of two grassy platforms. Set a **bomb** in it: a hidden chest with the **Wind Tingle Statue**.
+2. **Statue:** on the room's lowest floor, find the gap between the bases of two grassy platforms. Set a **bomb** in it: a hidden chest with the **[Wind Tingle Statue](db:dungeon-chests/chest-kaze-1064)**.
 3. Leave by the far door into the big central room.
 
 Done when: you have the Wind Tingle Statue.
@@ -86,7 +86,7 @@ Five cracked stone panels sit in the floor. With the Iron Boots on, stomp on one
 
 1. The second panel from the left is empty. Break it and push the springboard block onto the marked floor tile, then push the other block against it, climb and spring up: a chest with a **Small Key**.
 2. For the chart, break all five panels. From left to right they release: four Red ChuChus, nothing, two Floormasters, three Armos, five Green ChuChus.
-3. Beat every enemy. A chest appears left of the key platform: **Treasure Chart 35**.
+3. Beat every enemy. A chest appears left of the key platform: **[Treasure Chart 35](db:treasure-charts/tc-35)**.
 
 Done when: you have the Small Key and Treasure Chart 35.
 :::
@@ -108,6 +108,7 @@ Done when: you have the Small Key and Treasure Chart 35.
 1. Shoot it with arrows (Fire or Ice Arrows work) while it's still. Each hit interrupts it.
 2. Ignore summoned Moblins if you can keep shooting; beat any Darknut by parrying before going back to the mage.
 3. Drink the soup early: double damage shortens the fight a lot.
+4. If it goes badly and the fairies are gone, quit Cemu with a long press of **L5**, relaunch and load the save you made before the door; you start at the temple entrance.
 :::
 
 Done when: you have the Hookshot and a qualifying photo of the masked Wizzrobe.
@@ -149,6 +150,7 @@ Done when: you have the second Small Key.
 1. Back into a corner so only one or two can reach you, target one, and parry every swing until its armour falls off.
 2. Grapple each one's **Knight's Crest** before it dies.
 3. Don't swing first; wait for their attacks. Drink a fairy rather than trade blows at one heart.
+4. If they overwhelm you, quit Cemu with a long press of **L5**, relaunch and load your last save (temple entrance), then come back with full bottles.
 :::
 
 Done when: you have the Big Key.
@@ -158,7 +160,7 @@ Done when: you have the Big Key.
 ### Clear the east basement for Treasure Chart 5
 1. Go through the big fan's passage in the basement and unlock the east door.
 2. Beat the two Stalfos and the Blue Wizzrobe. Hookshot up to the high platform in the north-west and stomp its heavy switch with the Iron Boots.
-3. Hookshot down the stone faces on the walls: Bokoblins drop out. When every enemy in the room is beaten, a chest appears: **Treasure Chart 5**.
+3. Hookshot down the stone faces on the walls: Bokoblins drop out. When every enemy in the room is beaten, a chest appears: **[Treasure Chart 5](db:treasure-charts/tc-05)**.
 
 Done when: you have Treasure Chart 5.
 :::
@@ -168,12 +170,13 @@ Done when: you have Treasure Chart 5.
 1. **Fan room:** Shield Bokoblins and two Armos Knights. Have Makar plant the mound on the east side (keep clear of the Floormaster) to switch the fans off, then Hookshot the tree and cross. Beat the Peahats.
 2. **Blade trap room:** push the blocks to pin the sliding blade traps, wear the Iron Boots inside the wind vortices, and push the last block into the gap to cross.
 3. Play the Wind God's Aria by the monument at the end with Makar: the boss door opens.
-4. Full hearts and four full bottles. **Save.** Loading puts you at the temple entrance.
+4. No gold-marked photo of **Makar** yet? Take it now while he stands beside you; afterwards you'd have to walk back to the boss chamber for it.
+5. Full hearts and four full bottles. **Save.** Loading puts you at the temple entrance.
 
 Done when: you're at the boss door with full bottles and a fresh save.
 :::
 
-::::step{#23-wind-temple-molgera kind=boss priority=required est=9m collects="hc-molgera,gear-master-sword-full-power" learn="hb:15-bosses#molgera" at="Boss room"}
+::::step{#23-wind-temple-molgera kind=boss priority=required est=9m collects="hc-molgera,gear-master-sword-full-power" learn="hb:15-bosses#the-wind-temple-boss" at="Boss room"}
 ### Defeat :spoiler[Molgera]
 **Prep:** Hookshot on a button, full hearts, Elixir Soup and fairies bottled, one free Picto Box slot for the boss. Saved at the door.
 
@@ -188,7 +191,7 @@ Done when: you're at the boss door with full bottles and a fresh save.
 2. Hookshot the larvae to pull them in, or slash them as they come.
 3. When it flies, keep running sideways and don't stop; when it lands, its tongue is open again.
 4. Photograph it during any pause if you still need its picture.
-5. Three or four rounds finish it. If you run out of fairies, hold **L5**, relaunch, load and come back.
+5. Three or four rounds finish it. If you run out of fairies, quit Cemu with a long press of **L5**, relaunch and load your last save: you start at the temple entrance, so take the warp pots and walk back to the boss door.
 :::
 
 1. Take the **Heart Container** and step into the glowing triangle. Makar plays the Aria with you and the Master Sword's power is fully restored. You rise back to Gale Isle.

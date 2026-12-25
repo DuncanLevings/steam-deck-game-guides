@@ -59,7 +59,14 @@ A song you play correctly starts its effect. Each song's full performance plays 
 | **Earth God's Lyric** | :spoiler[A stone tablet on Headstone Island (story)] | :spoiler[Awakens a sage; used in the Earth Temple] |
 | **Wind God's Aria** | :spoiler[A stone tablet on Gale Isle (story)] | :spoiler[Awakens a sage; used in the Wind Temple] |
 
-**Wind's Requiem pattern**: up, left, right, in 3/4. You'll use it constantly before the Swift Sail.
+**Song patterns** (left stick directions; "centre" means let the stick rest for that beat). The GamePad shows each one too once you know the song.
+
+- **Wind's Requiem** (3/4): up, left, right. You'll use it constantly before the Swift Sail.
+- **Song of Passing** (3/4): right, left, down.
+- **Command Melody** (4/4): left, centre, right, centre.
+- :spoiler[**Ballad of Gales** (4/4): down, right, left, up.]
+- :spoiler[**Earth God's Lyric** (6/4): down, down, centre, right, left, centre.]
+- :spoiler[**Wind God's Aria** (6/4): up, up, down, right, left, right.]
 
 **Song of Passing uses**: waiting for night (the auction, night-only people), skipping a day while **Carlov** makes figurines, and moving the moon through its phases for Lenzo's Legendary Pictographs (see [Carlov and the figurines](hb:09-picto-box-and-gallery#carlov-and-the-figurines)). Each play flips day to night or night to day.
 

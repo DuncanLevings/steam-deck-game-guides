@@ -26,7 +26,7 @@ Done when: the Song of Passing is in your Wind Waker's song list.
 Only if you showed Anton the colour picture of Linda on your first visit ([Show Anton a colour picture of Linda](step:03-windfall-island-linda-and-anton)).
 
 1. By day, go into the **café** near the town square. **Linda** now sits there.
-2. Talk to her: she thanks you and gives you a **Piece of Heart**.
+2. Talk to her: she thanks you and gives you a **[Piece of Heart](db:pieces-of-heart/windfall-island-linda-and-anton)**.
 3. If she isn't there, play the Song of Passing twice outside to move to the next day and look again.
 
 Done when: you hold Linda's Piece of Heart.
@@ -36,7 +36,7 @@ Done when: you hold Linda's Piece of Heart.
 ### Show Minenco her own photo
 1. By day, find **Minenco**, a woman standing outside the **Chu Jelly Juice Shop**.
 2. Take a colour photo of her facing you, with most of her in frame.
-3. Talk to her and show her the photo. She gives you **Treasure Chart 33**.
+3. Talk to her and show her the photo. She gives you **[Treasure Chart 33](db:treasure-charts/tc-33)**.
 4. Keep the photo too: it also counts for her figurine.
 
 Done when: you hold Treasure Chart 33.
@@ -46,7 +46,7 @@ Done when: you hold Treasure Chart 33.
 ### Glide into the hidden room above Lenzo's shop
 1. Climb the wooden stairs that lead to the big house's **upper floor**. At the top, turn to face **Lenzo's Pictography Shop**: a small balcony with a door sits on its second floor.
 2. Play the **Wind's Requiem** and set the wind towards the shop, then jump and glide to the balcony with the **Deku Leaf**.
-3. Go through the door into a walled-off room with two chests: **Treasure Chart 29** and a **Purple Rupee**.
+3. Go through the door into a walled-off room with two chests: **[Treasure Chart 29](db:treasure-charts/tc-29)** and a **Purple Rupee**.
 4. Check your Rupees first if you're close to 500; the auction tonight wants every one you can carry.
 
 Done when: you hold Treasure Chart 29.
@@ -57,7 +57,7 @@ Done when: you hold Treasure Chart 29.
 1. In the hidden room, a small **crawlspace** opens between the two chests. Crawl through it: you come out of a picture frame over Lenzo's stairwell.
 2. Below, **Lenzo** is talking with **Minenco**. Take a colour photo with both of them in the shot. If they aren't together, leave, play the Song of Passing twice and come back.
 3. Outside, find **Pompie and Vera**, the two gossiping women near the Chu Jelly Juice Shop (daytime).
-4. Show them the photo of Lenzo and Minenco. They give you **Treasure Chart 24**.
+4. Show them the photo of Lenzo and Minenco. They give you **[Treasure Chart 24](db:treasure-charts/tc-24)**.
 5. While you're about it, a photo of **Pompie and Vera** themselves (both facing you) is one figurine, and **Lenzo** alone is another.
 
 Done when: you hold Treasure Chart 24.
@@ -75,7 +75,7 @@ The Swift Sail makes the boat faster and keeps the wind at your back all the tim
 4. The item is shown before bidding starts. If it isn't the **Swift Sail**, back out of the auction, leave the room, and come back in: each auction draws a fresh item at random. Other lots wait for later in the guide.
 5. Bidding lasts **one minute**; the clock stops while anyone talks. Tap **A** quickly to fill your bid gauge, then enter a bid when it's full.
 6. A bid **20% or more** above the current price stuns the other bidders for a few seconds. Save that big jump for the last seconds.
-7. If you're outbid at more than you have, let it go and try again later with more Rupees; the next phase raises your wallet's limit.
+7. If you're outbid at more than you have, let it go and try again later with more Rupees; phase 12 raises your wallet's limit.
 
 Done when: the Swift Sail is yours.
 :::
@@ -85,7 +85,7 @@ Done when: the Swift Sail is yours.
 1. Outside at night, look at the moon. If it isn't **full**, play the **Song of Passing** twice (night to day, day to night): each night the moon moves on one phase. Repeat until it's a full moon.
 2. Take a colour photo of the full moon.
 3. Play the Song of Passing once more to make it day.
-4. Find **Kamo**, a young man who sits on the steps near Zunari's stall by day. Show him the photo: **Treasure Chart 31**.
+4. Find **Kamo**, a young man who sits on the steps near Zunari's stall by day. Show him the photo: **[Treasure Chart 31](db:treasure-charts/tc-31)**.
 5. Photograph Kamo himself for his figurine while you're there.
 
 Done when: you hold Treasure Chart 31.
@@ -108,7 +108,7 @@ Done when: your Picto Box holds the photos you want to hand in.
 2. A **Blue ChuChu** sits by the eastern palm tree: take its jelly. The fountain inside the shell needs Bombs; you'll be back.
 3. **Old Man Ho-Ho** on the island points his telescope at the **submarine** west of the island. Sail to it and go inside.
 4. Five **Moblins** (big spear-carrying pigs) patrol the floor below. You don't need to fight them.
-5. Grapple the ropes of the **hanging lanterns** and swing from one to the next across the room to the far side. Open the chest: **Treasure Chart 22**.
+5. Grapple the ropes of the **hanging lanterns** and swing from one to the next across the room to the far side. Open the chest: **[Treasure Chart 22](db:treasure-charts/tc-22)**.
 6. Optional: drop down and grapple the Moblins for **Skull Necklaces** (you'll need some later), but each hits hard in Hero Mode. Fight one at a time and drink a potion early.
 
 Done when: you hold Treasure Chart 22.
@@ -116,7 +116,7 @@ Done when: you hold Treasure Chart 22.
 
 :::step{#10-windfall-second-visit-northern-fairy-salvage kind=collect priority=optional est=3m collects="tc-24" learn="hb:07-sea-chart-and-salvage#treasure-charts-and-salvage" ifSkipped="200 Rupees fewer for now; the chest stays." at="Square C1, in the boat"}
 ### Salvage Treasure Chart 24's Silver Rupee
-1. If the auction spent your Rupees, you have room: open **Treasure Chart 24**; its circle is beside Northern Fairy Island.
+1. If the auction spent your Rupees, you have room: open **[Treasure Chart 24](db:treasure-charts/tc-24)**; its circle is beside Northern Fairy Island.
 2. Salvage the chest: **Silver Rupee (200)**.
 
 Done when: the chest from Treasure Chart 24 is open.
@@ -129,14 +129,14 @@ Done when: the chest from Treasure Chart 24 is open.
 3. Climb the ladder to the cannon and talk to the man beside it. A game costs **50 Rupees**: sink all **five barrels** floating on the sea using no more than **ten shots**.
 4. Line the cannon up so the barrel sits straight ahead, then set the height. Take the farthest barrels while you have most shots left; near ones are easier to hit with what's left.
 5. Watch where each miss lands and correct from it, rather than guessing fresh.
-6. The first win gives a **Piece of Heart**, the second **Treasure Chart 17**. Later wins pay an Orange Rupee.
+6. The first win gives a **[Piece of Heart](db:pieces-of-heart/spectacle-island-barrel-shooting-first-prize)**, the second **[Treasure Chart 17](db:treasure-charts/tc-17)**. Later wins pay an Orange Rupee.
 
 Done when: you've won twice and hold both the Piece of Heart and Treasure Chart 17.
 :::
 
 :::step{#10-windfall-second-visit-spectacle-salvage kind=collect priority=optional est=3m collects="tc-22" learn="hb:07-sea-chart-and-salvage#treasure-charts-and-salvage" ifSkipped="200 Rupees fewer for now; the chest stays." at="Square C2, in the boat"}
 ### Salvage Treasure Chart 22's Silver Rupee
-1. Open **Treasure Chart 22**; its circle is beside Spectacle Island.
+1. Open **[Treasure Chart 22](db:treasure-charts/tc-22)**; its circle is beside Spectacle Island.
 2. Check your wallet has 200 Rupees of room, then salvage the chest: **Silver Rupee (200)**. If it doesn't, leave it for after your wallet grows.
 
 Done when: the chest from Treasure Chart 22 is open, or you've left it for later.

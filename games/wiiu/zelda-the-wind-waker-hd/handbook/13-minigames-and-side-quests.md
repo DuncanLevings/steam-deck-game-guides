@@ -6,7 +6,7 @@ summary: "Every minigame with a tracked prize, and the side quests that pay out.
 
 ## Minigames
 
-Every minigame can be retried as often as you like; only the fee is lost. If one goes badly and the fee or a spoil matters, reset to your last save (see [Resetting and quitting safely](hb:02-basics#resetting-and-quitting-safely)).
+Every minigame can be retried as often as you like; only the fee is lost. If one goes badly and the fee or a spoil matters, quit Cemu with a long press of **L5**, relaunch and load your last save (see [Resetting and quitting safely](hb:02-basics#resetting-and-quitting-safely)).
 
 | Minigame | Where, cost | Tracked prizes |
 |---|---|---|
@@ -24,7 +24,7 @@ Every minigame can be retried as often as you like; only the fee is lost. If one
 
 **Rupee-only games**, worth knowing when you're short: **Fishman target practice** (10 per target, 200 for all 10; see [The Sea Chart and Fishmen](hb:07-sea-chart-and-salvage#the-sea-chart-and-fishmen)), the **Boating Course** (F7; 30 to play, up to 150 to collect), the cannon game after its prizes, and :spoiler[the sliding puzzles in the Private Oasis cabana (50 each and 200 for all)].
 
-**The Savage Labyrinth** on Outset is an optional 50-floor dungeon of enemy rooms under the island. :spoiler[Floor 30 holds a Triforce Shard (story) and floor 50 the **Hero's Charm**.] Enemies there drop nothing, not even in Normal mode; rest floors every ten floors have an exit. In Hero Mode it's the hardest stretch of the game, so enter with every bottle full (see [Preparing for a dungeon](hb:03-hero-mode#preparing-for-a-dungeon)).
+**The Savage Labyrinth** on Outset is an optional 50-floor dungeon of enemy rooms under the island. :spoiler[Floor 30 holds a Triforce Shard (story) and floor 50 the **Hero's Charm**.] Enemies there drop nothing, not even in Normal mode; rest floors every ten floors have an exit, and every visit starts again from floor 1. In Hero Mode it's the hardest stretch of the game, so enter with every bottle full (see [Preparing for a dungeon](hb:03-hero-mode#preparing-for-a-dungeon)).
 
 ## Side quests
 
@@ -63,7 +63,7 @@ Letters are delivered to the **postbox nearest to Link**, and postboxes stand on
 - **Baito's mother**: a **Piece of Heart**, after the mail-sorting chain.
 - **Hoskit's girlfriend**: a **Piece of Heart**, after the 20 Golden Feathers.
 - **Beedle**: **Beedle's Chart**, and later the membership notices with the **Complimentary ID** and **Fill-up Coupon** (see [Shops and Beedle](hb:10-rupees-auction-and-shops#shops-and-beedle)).
-- **Tingle**: the **IN-credible Chart**, after the second Forsaken Fortress visit; you pay **201 Rupees** postage when it arrives.
+- **Tingle**: the **IN-credible Chart**, :spoiler[from the first new day after your second visit to the Forsaken Fortress], at any postbox; you pay **201 Rupees** postage when you take it, and it waits if you can't pay.
 - **Orca**: a hint about Knight's Crests and the Hurricane Spin.
 - **Grandma**: a Red Rupee.
 

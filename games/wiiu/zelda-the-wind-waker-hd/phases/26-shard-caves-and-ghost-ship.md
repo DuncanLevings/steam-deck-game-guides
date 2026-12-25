@@ -24,7 +24,7 @@ Done when: four full bottles, full ammo and a fresh save.
 ### Clear the Stone Watcher cave for a Triforce Shard
 1. Warp to **Greatfish Isle** (B4) and sail one square south-east to **Stone Watcher Island** (C5).
 2. Climb to the giant stone head on top. If you still need Blue Chu Jelly, a **Blue ChuChu** waits behind the head.
-3. Lift the head with the **Power Bracelets**, throw it aside and drop in. Go through the door ahead.
+3. Save on the island (GamePad picture, **Save**). Lift the head with the **Power Bracelets**, throw it aside and drop in. Go through the door ahead.
 4. The hub room has a sealed door opposite you and four other doors. Clear the enemies behind each of the four; a flame lights over each cleared doorway.
 5. With all four lit, two **Darknuts** drop into the hub. Beat them and the sealed door opens.
 6. Beyond it, stand on the **Wind Crest** and play the **Wind's Requiem**: a chest appears with a **Triforce Shard**.
@@ -40,7 +40,7 @@ Done when: four full bottles, full ammo and a fresh save.
 3. **Blue Wizzrobes:** arrow each one the moment it appears.
 4. **Bokoblins:** Hurricane Spin the group.
 5. **Darknuts:** drink the soup as they land. Keep circling so one Darknut stands behind the other. Parry until a Darknut's armour comes off, then hit its back. Grapple its Knight's Crest once it's bare if you want spare crests.
-6. If you lose more than half your hearts to the first Darknut, let a fairy catch you rather than drink the Blue Potion early. A Game Over: quit Cemu and reload the save from the prep step.
+6. If you lose more than half your hearts to the first Darknut, let a fairy catch you rather than drink the Blue Potion early. After a Game Over or with no healing left, quit Cemu with a long press of **L5**, relaunch and load your save: you start on Stone Watcher Island; expect to clear the cave's rooms again.
 :::
 
 Done when: the Stone Watcher Triforce Shard is yours.
@@ -52,7 +52,7 @@ Done when: the Stone Watcher Triforce Shard is yours.
 ### Raise the Secret Cave Chart off Overlook Island
 1. Warp to **Dragon Roost Island** (F2) and sail one square north-east to **Overlook Island** (G1).
 2. Two **warships** patrol here: sink them with the boat's cannon, or keep moving so their shots miss.
-3. Open **Treasure Chart 13** and raise its chest: the **Secret Cave Chart**.
+3. Open **[Treasure Chart 13](db:treasure-charts/tc-13)** and raise its chest: the **Secret Cave Chart**.
 
 Done when: the Secret Cave Chart is in your chart list.
 :::
@@ -60,7 +60,7 @@ Done when: the Secret Cave Chart is in your chart list.
 ::::step{#26-shard-caves-and-ghost-ship-overlook-cave kind=story priority=required est=20m collects="shard-8" at="The cave on top of the island"}
 ### Clear the Overlook cave for a Triforce Shard
 1. From the boat, **Hookshot** the lowest palm tree on the cliffs, then Hookshot from tree to tree to the top. A **Blue ChuChu** sits on the second ledge.
-2. Drop into the hole at the top. The layout matches Stone Watcher's: four side rooms around a hub with a sealed door.
+2. Save at the top, then drop into the hole. The layout matches Stone Watcher's: four side rooms around a hub with a sealed door.
 3. Clear all four side rooms; each lights a torch over its door.
 4. Four **Darknuts**, two with shields and two without, then appear in the hub. Beat all four and the sealed door opens.
 5. Beyond it, play the **Wind's Requiem** on the **Wind Crest**: a chest appears with a **Triforce Shard**.
@@ -77,7 +77,7 @@ Done when: the Secret Cave Chart is in your chart list.
 3. **Blue Wizzrobes:** arrow them at once.
 4. **Shield Bokoblins:** parry or spin them once they're out of their pots.
 5. **Four Darknuts:** drink the soup when they appear. Run to a corner so they come at you from one side only, Hurricane Spin when they bunch, and parry the nearest. Kill the unshielded two first; their armour comes off faster. A Darknut that loses its sword grabs it back, so finish it while it's bare.
-6. Fallback: a bottled fairy revives you once; after that, quit Cemu and reload, since a Game Over continue gives you nothing back.
+6. Fallback: each bottled fairy revives you once; after that, quit Cemu with a long press of **L5**, relaunch and load your save from the top of the island, since a Game Over continue gives you nothing back.
 :::
 
 Done when: the Overlook Triforce Shard is yours and the game is saved.
@@ -139,6 +139,7 @@ The seven islands, by the moon (handy if you want to check the sky with the Tele
 1. Shoot the Wizzrobe with an arrow first.
 2. Shine the **Mirror Shield** at the Poes to make them solid (use the thin beam of light through the broken hull), then cut them down.
 3. Clear anything the Wizzrobe summoned before the ladder appears.
+4. If it goes wrong, quit Cemu with a long press of **L5**, relaunch and load the save you made near the ship. You start in that sea square; if night has passed, play the Song of Passing again and check tonight's island on the Sea Chart.
 :::
 
 Done when: the Ghost Ship's Triforce Shard is yours.

@@ -2,7 +2,7 @@
 id: "07-forest-haven-and-forbidden-woods"
 title: "Forest Haven and the Forbidden Woods"
 spoilerTitle: "The second dungeon"
-summary: "Get the Deku Leaf and magic, then clear the Forbidden Woods for the Boomerang, Kalle Demos and Farore's Pearl."
+summary: "Get the Deku Leaf and magic, then clear the Forbidden Woods for the Boomerang, the boss and Farore's Pearl."
 est: "90m"
 ---
 
@@ -120,7 +120,7 @@ Done when: you've used the Small Key on the hanging-flower room's north door.
 
 ::::step{#07-forest-haven-and-forbidden-woods-mothula kind=boss priority=required est=9m collects="gear-boomerang" learn="hb:05-combat-and-enemies#enemies-and-their-weak-points,hb:05-combat-and-enemies#grabbing-spoils-with-the-grappling-hook" at="Up to the fourth floor"}
 ### Defeat the winged Mothula for the Boomerang
-**Prep:** a filled bottle, full magic (cut grass), the Deku Leaf on a button.
+**Prep:** a filled bottle, full magic (cut grass), the Deku Leaf on a button. Save before the north door (**L4** → **Save**): a reload starts you at the Woods' entrance, and the Green Warp Pot there takes you to the Blue one in the hanging-flower room.
 
 1. **Water room:** call the hanging platform with the pinwheel right of the door and blow yourself north. Peahats hover here; the water below is safe if you fall.
 2. **Next room:** a **Wingless Mothula** (a big crawling moth) and Boko Babas. Kill the north-east Boko Baba for a Baba Bud, launch to the north platform, then take the south-east bud up to the **fourth floor**.
@@ -141,6 +141,7 @@ Done when: you've used the Small Key on the hanging-flower room's north door.
 3. With all four wings gone it fights like the Wingless Mothula: sidestep its lunge and hit it from the side, a couple of hits finishes it.
 4. Spin-attack whenever Morths stick to you.
 5. For the gallery, its photo can be taken while it hovers facing you; Mothulas also appear later.
+6. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load your save.
 :::
 
 Done when: you hold the Boomerang and the door is open again.
@@ -163,7 +164,7 @@ Done when: you're standing in the basement.
 3. A **Bomb Flower** grows on the platform across from the boarded **north door**. Pick one, turn, hop back onto the flower and throw it at the boards. Go through.
 4. **Side room:** Peahats overhead. Blow the leaf pile off the platform on your right, kill the Boko Babas on the way, and work round the large central platform to its north-west side. Clear the Morth-covered platform, kill the Boko Baba beyond it and use its Baba Bud to glide to the north landing.
 5. Blow the pinwheel slightly east to call the hanging platform and blow yourself across.
-6. Carry a bomb from this room's **Bomb Flower** and throw it into the **hole on top of the central platform**. It destroys the flower sealing a chest inside. Drop in: **Treasure Chart 15**.
+6. Carry a bomb from this room's **Bomb Flower** and throw it into the **hole on top of the central platform**. It destroys the flower sealing a chest inside. Drop in: **[Treasure Chart 15](db:treasure-charts/tc-15)**.
 7. One of the five **Tingle Statues** is hidden in this room behind a wall only a real bomb opens. You'll come back for it once you have Bombs.
 
 Done when: you hold Treasure Chart 15.
@@ -197,13 +198,13 @@ Done when: the Yellow Warp Pot is open and you're at the boss door.
 ### Detour for Treasure Chart 1 near the entrance
 1. Jump into the **Yellow Warp Pot**: it drops you at the entrance.
 2. Go through the north door into the Baba Bud room. Use the bud on the room's **west** side to glide to the higher bud on the **east** side, then launch up to the ledge in the **south-west corner**, at third-floor height.
-3. A one-eyed flower sits on the chest: Boomerang it, then open the chest: **Treasure Chart 1**.
+3. A one-eyed flower sits on the chest: Boomerang it, then open the chest: **[Treasure Chart 1](db:treasure-charts/tc-01)**.
 4. Glide down, go back through the south door, and jump into the **Green Warp Pot** on your left. You come out of the Blue pot; jump in again to reach the Yellow pot at the boss door.
 
 Done when: you hold Treasure Chart 1 and stand at the boss door again.
 :::
 
-:::step{#07-forest-haven-and-forbidden-woods-boss-prep kind=prep priority=required est=2m learn="hb:02-basics#saving-and-where-you-restart,hb:02-basics#resetting-and-quitting-safely,hb:15-bosses#kalle-demos" at="Boss door"}
+:::step{#07-forest-haven-and-forbidden-woods-boss-prep kind=prep priority=required est=2m learn="hb:02-basics#saving-and-where-you-restart,hb:02-basics#resetting-and-quitting-safely,hb:15-bosses#the-forbidden-woods-boss" at="Boss door"}
 ### Prepare for the boss
 1. Both bottles filled (the antechamber fairy, or a potion), full magic.
 2. Boomerang on a button you can reach fast. If you want this boss's gallery photo, put the **Picto Box** on a button too: there's a second chance in the final dungeon if you miss it.
@@ -213,7 +214,7 @@ Done when: you hold Treasure Chart 1 and stand at the boss door again.
 Done when: you're stocked, saved and ready to open the boss door.
 :::
 
-::::step{#07-forest-haven-and-forbidden-woods-kalle-demos kind=boss priority=required est=8m collects="hc-kalle" learn="hb:15-bosses#kalle-demos" at="Boss room"}
+::::step{#07-forest-haven-and-forbidden-woods-kalle-demos kind=boss priority=required est=8m collects="hc-kalle" learn="hb:15-bosses#the-forbidden-woods-boss" at="Boss room"}
 ### Defeat :spoiler[Kalle Demos]
 **Prep:** both bottles filled, full magic, saved at the boss door. The boss room's grass and pots give no hearts in Hero Mode.
 

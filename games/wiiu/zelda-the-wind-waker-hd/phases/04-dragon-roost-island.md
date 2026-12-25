@@ -13,9 +13,9 @@ Learn to change the wind, meet the Rito and open the way into Dragon Roost Caver
 :::step{#04-dragon-roost-island-wind-waker kind=story priority=required est=8m collects="gear-wind-waker,song-wind-s-requiem" learn="hb:06-sailing-and-songs#the-wind-waker-and-its-songs,hb:06-sailing-and-songs#wind-and-the-swift-sail" at="On arrival"}
 ### Get the Wind Waker and learn the Wind's Requiem
 1. As you land, the King of Red Lions gives you the **Wind Waker**. It has its own button, **D-pad Up**, and never needs a slot.
-2. How it works: the left stick sets the beat (centre for three beats, left for four, right for six), the right stick conducts one note per beat (up, down, left, right, or centre for a rest).
+2. How it works: the right stick sets the beat (left alone for three beats, held left for four, held right for six), and the left stick conducts one note per beat (up, down, left, right, or centre for a rest).
 3. Go through the tunnel slightly to your right and swim to the small island: the **Wind Shrine**. The left-hand stone is carved with notes.
-4. Conduct them in three beats (left stick centred): **Up, Left, Right**. You learn the **Wind's Requiem**, which turns the wind to any of eight directions, and **Zephos** turns up to talk about his brother.
+4. Conduct them in three beats (right stick left alone) with the left stick: **Up, Left, Right**. You learn the **Wind's Requiem**, which turns the wind to any of eight directions, and **Zephos** turns up to talk about his brother.
 
 Done when: you've learned the Wind's Requiem.
 :::
@@ -54,7 +54,7 @@ Done when: Komali has the letter.
 Done when: a marked colour picture of Kogoli is in your Picto Box.
 :::
 
-:::step{#04-dragon-roost-island-mail-sorting kind=collect priority=optional est=6m ifSkipped="The Piece of Heart that Baito's mother mails you later needs this first; you can still come back and sort before then." learn="hb:13-minigames-and-side-quests#minigames,hb:13-minigames-and-side-quests#mail" at="Rito Aerie, upper floor"}
+:::step{#04-dragon-roost-island-mail-sorting kind=collect priority=optional est=6m ifSkipped="The Piece of Heart that Baito's mother mails you later needs this first; you can still come back and sort before then." affects="06-first-open-sea-baito" learn="hb:13-minigames-and-side-quests#minigames,hb:13-minigames-and-side-quests#mail" at="Rito Aerie, upper floor"}
 ### Optional: Sort mail for Koboli up to 25 letters
 1. Talk to **Koboli** in the middle of the upper floor's main hall to play mail sorting: put each letter in the box whose symbol matches its seal, against a 30-second clock.
 2. **First round:** 10 letters (1 Rupee for every 2 sorted). **Second:** 20 letters (1 Rupee each). **Third:** 25 letters (3 Rupees each).

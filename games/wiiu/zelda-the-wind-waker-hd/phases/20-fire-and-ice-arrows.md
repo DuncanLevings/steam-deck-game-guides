@@ -41,7 +41,8 @@ You get **five minutes** from the moment the mountain freezes. Fill your magic f
 :::plan
 1. Knock the Fire Keese down with the **Boomerang** before you start hopping.
 2. Cross the platforms without stopping.
-3. Target each Magtail and parry it when the sword icon flashes; it curls up, then finish it.
+3. Target each Magtail, wait for it to open its jaws and slash the glowing eye: it curls into a spiked ball. Slash the ball to finish it.
+4. If you die, quit Cemu (**L5** long press), relaunch and load your last save, then freeze the mountain again.
 :::
 
 Done when: you have the Power Bracelets.
@@ -55,7 +56,7 @@ Again you get **five minutes**, and the ice is slippery: walk, don't run, on slo
 
 1. Play the Ballad of Gales to the **Forest Haven** and sail one square west to **Ice Ring Isle** (E6).
 2. Shoot a **Fire Arrow** into the mouth of the dragon-shaped cave entrance. The freezing wind stops and the timer starts.
-3. Land and take the path to the left of the dragon's head. On the way, a chest is frozen in a block of ice: melt it with a Fire Arrow and open it for **Treasure Chart 36**.
+3. Land and take the path to the left of the dragon's head. On the way, a chest is frozen in a block of ice: melt it with a Fire Arrow and open it for **[Treasure Chart 36](db:treasure-charts/tc-36)**.
 4. Climb the ledges on your right, follow the narrow path to its end, hop across the platforms in the water to your left and go into the dragon's mouth.
 5. If the timer shows less than about **1:00** at the mouth, go back, let it refreeze and start again. If you fall in the water, grapple the posts above the stone platform below the entrance to climb back.
 6. Inside, creep slowly across the catwalk on the right and up the steps (Keese attack here). At the long slope, start sliding slowly and steer to stay on the path. A chest you pass on the left holds only rupees.
@@ -86,7 +87,7 @@ This needs night, the **Song of Passing**, the Wind's Requiem, Fire Arrows and t
 2. The lighthouse stands on top of the **Squid-Hunt** building. Behind it, up and left of the stairs facing **Zunari's stall**, a ladder leads to a switch. Stand on it and play the Wind's Requiem with the wind set **north**: the windmill starts turning.
 3. Go through the Squid-Hunt building to the door on its second floor and follow the deck to the windmill's gondolas. Play the **Song of Passing** if it isn't night yet.
 4. Ride a gondola (see plan for the shot).
-5. When the lamp lights, a chest appears on the small islet south-west of the **Bomb Shop**. Go to the Bomb Shop, set the wind **south-east** and glide from the high ground there to the islet: the chest holds a **Piece of Heart**.
+5. When the lamp lights, a chest appears on the small islet south-west of the **Bomb Shop**. Go to the Bomb Shop, set the wind **south-east** and glide from the high ground there to the islet: the chest holds a **[Piece of Heart](db:pieces-of-heart/windfall-island-transparent-chest)**.
 
 :::plan
 1. Get on a gondola with Fire Arrows selected.
@@ -100,7 +101,7 @@ Done when: the lighthouse is lit and you have the islet's Piece of Heart.
 :::step{#20-fire-and-ice-arrows-kreeb kind=collect priority=optional est=3m collects="poh-28" ifSkipped="One Piece of Heart fewer." at="Windfall, daytime"}
 ### Collect Kreeb's thanks
 1. Play the Song of Passing to turn night into day.
-2. Find **Kreeb** on the deck by the windmill gondolas (you passed him on the way up) and talk to him: **Piece of Heart**.
+2. Find **Kreeb** on the deck by the windmill gondolas (you passed him on the way up) and talk to him: **[Piece of Heart](db:pieces-of-heart/windfall-island-kreeb-light-the-lighthouse)**.
 3. Save.
 
 Done when: Kreeb has given you his Piece of Heart.

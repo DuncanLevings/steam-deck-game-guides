@@ -33,7 +33,7 @@ Enemies recover from a hit faster in this version than on the original GameCube 
 | **Spin attack** | Hold **B** about a second, let go; or rotate the stick once and press **B** | Hits all around; clears groups of small enemies |
 | **Parry** | **A** when the sword icon flashes | See above |
 
-**The Hurricane Spin** is an upgraded spin attack: Link spins many times, carving through everything around him. **Orca** on Outset Island teaches it in exchange for **10 Knight's Crests**, a spoil dropped by Darknuts (see [Quotas to keep](hb:11-spoils-and-trading#quotas-to-keep)). Once learned, hold **B** to charge and let go to unleash it. **Each use costs magic**, so don't spam it with a low meter. It is the best answer to the crowded rooms of the late game.
+**The Hurricane Spin** is an upgraded spin attack: Link spins many times, carving through everything around him. **Orca** on Outset Island teaches it in exchange for **10 Knight's Crests**, a spoil dropped by Darknuts (see [Quotas to keep](hb:11-spoils-and-trading#quotas-to-keep)). Once learned, hold **B** to charge and let go to unleash it. **Each use costs a little magic**: an eighth of the starting meter, or a sixteenth once it's doubled. It is the best answer to the crowded rooms of the late game.
 
 **The Hero's Charm** is an optional trinket at the bottom of a long optional dungeon, the :spoiler[Savage Labyrinth on Outset]. Touch its icon on the Items screen (GamePad picture) to turn it on or off. While on, it shows the targeted enemy's health bar, and a long bar for most bosses. :spoiler[It shows nothing for the final two bosses.]
 

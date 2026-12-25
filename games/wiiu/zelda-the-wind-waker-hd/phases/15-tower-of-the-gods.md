@@ -6,7 +6,7 @@ summary: "Place the three pearls, then clear the Tower of the Gods for the Comma
 est: "90m"
 ---
 
-Set the three pearls on their statues, then clear the tower that rises from the sea. Photograph the boss before you leave its room: it's a Nintendo Gallery subject with no other known chance.
+Set the three pearls on their statues, then clear the tower that rises from the sea. Keep two Picto Box slots free for the boss room.
 
 :::step{#15-tower-of-the-gods-prep kind=prep priority=required est=5m learn="hb:03-hero-mode#preparing-for-a-dungeon,hb:14-dungeons#keys-maps-and-compasses"}
 ### Get ready for the tower
@@ -88,11 +88,11 @@ Done when: the waterfall is off and you're in the passage behind it.
 
 ::area[Tower of the Gods, second floor]{ends="you step into the light to the third floor"}
 
-:::step{#15-tower-of-the-gods-goddess-statue kind=collect priority=optional est=10m collects="tingle-statue-goddess" learn="hb:14-dungeons#tingle-statues" ifSkipped="No Goddess Tingle Statue means no 500-Rupee bonus and no Knuckle figurine; the room stays open after the tower is cleared." verify="Only one guide places this statue, on the platform that doesn't move in a moving-platform shaft; the game's own data puts its chest in this lift room. The exact spot is unchecked. To be confirmed while playing" at="The lift room up to the second floor"}
+:::step{#15-tower-of-the-gods-goddess-statue kind=collect priority=optional est=10m collects="tingle-statue-goddess" learn="hb:14-dungeons#tingle-statues" ifSkipped="No Goddess Tingle Statue means no 500-Rupee bonus and no Knuckle figurine; the room stays open after the tower is cleared." at="The lift room up to the second floor"}
 ### Ride up to the second floor and bomb the Goddess Tingle Statue
 1. Through the door at the end of the passage, two small **Armos statues** stand by the door and a **Beamos** (a stone eye that fires a laser when you're in front of it) watches the room. Keep to the **left** wall to stay out of its sight.
 2. Carry an Armos statue to one of the floor switches on the north side, go back for the second and set it on another switch, then stand on the third. Moving platforms start up ahead.
-3. As the platforms carry you up, look for the **one platform that stays still** while the others pass it. Jump onto it from a moving one, set a **bomb** on it and step off. A chest appears: **Goddess Tingle Statue**.
+3. The moving platforms rise in two columns, left and right. Near the **top** of the ride, **one platform stays still**: it hangs in the middle, between the two columns and a little out from them over the switches below. Jump onto it from a moving one as you draw level, set a **bomb** on it and step back. A chest appears on it: **[Goddess Tingle Statue](db:dungeon-chests/chest-siren-1a64)**.
 4. Ride on up to the second floor. The pots by each of this hall's four doors hold supplies.
 
 Done when: you're on the second floor (with the statue, if you took it).
@@ -129,7 +129,7 @@ Done when: you've learned the Command Melody.
 2. With the armour gone, slash its back. Back off before each swing and parry again.
 3. Before the last hit, use the **Grappling Hook** on it to steal its **Knight's Crest** (Orca wants 10 later).
 4. Drinking the soup first doubles your damage until you're hit.
-5. If it goes badly, reset (**L5** long press) and load your save.
+5. If it goes badly, quit Cemu (**L5** long press), relaunch and load your save: you start at the tower entrance, with the rooms you solved still solved.
 :::
 
 Done when: you have the Hero's Bow.
@@ -148,7 +148,7 @@ Done when: two statues stand on their pedestals.
 
 :::step{#15-tower-of-the-gods-tc6 kind=collect priority=optional est=10m collects="tc-06" ifSkipped="You miss Treasure Chart 6 (a Silver Rupee off Six-Eye Reef)." at="Back to the first floor"}
 ### Optional: Fetch Treasure Chart 6 and an east-wing Joy Pendant
-1. Return to the first floor's **north-west** room (the compass room). Shoot the Red Bubble, then the **eye plaque** on the wall: the bars vanish. Open the chest: **Treasure Chart 6**. A few Armos appear; fight or ignore them.
+1. Return to the first floor's **north-west** room (the compass room). Shoot the Red Bubble, then the **eye plaque** on the wall: the bars vanish. Open the chest: **[Treasure Chart 6](db:treasure-charts/tc-06)**. A few Armos appear; fight or ignore them.
 2. Back on the second floor, go through the **east** door. Kill the Yellow ChuChu and the **Wizzrobe** (a bird-faced wizard that teleports and shoots fire: an arrow each time it appears).
 3. Ride the moving platform, face south and shoot the eye plaque there: another platform starts moving. Ride it up to the door and go in.
 4. Two **Armos Knights** (giant Armos) wake up. After three hops toward you, one opens its mouth: throw a bomb in and back away while it spins. Do the same to the other. The chest holds a **Joy Pendant**. Glide back with the Deku Leaf.
@@ -161,7 +161,7 @@ Done when: you hold Treasure Chart 6 (and the Joy Pendant, if you took it).
 1. Go through the **north** door into the room with two big hanging **scales** over water.
 2. Step onto the lowered scale. A cracked wall sits on the room's **west** side. Take out a bomb, wait until it flashes fast, and throw it so it bursts right against the wall instead of dropping in the water.
 3. Go through the door behind it. Stand on the **wind symbol** on the floor and play the **Wind's Requiem**. A chest appears and two **Armos Knights** wake up: bomb each one's open mouth after its third hop.
-4. Open the chest: **Treasure Chart 30**.
+4. Open the chest: **[Treasure Chart 30](db:treasure-charts/tc-30)**.
 
 Done when: you hold Treasure Chart 30.
 :::
@@ -197,7 +197,7 @@ Done when: you've stepped into the light with all three statues placed.
 Done when: you're at the boss door with the Big Key.
 :::
 
-:::step{#15-tower-of-the-gods-boss-prep kind=prep priority=required est=3m learn="hb:15-bosses#gohdan,hb:02-basics#saving-and-where-you-restart" at="Boss door"}
+:::step{#15-tower-of-the-gods-boss-prep kind=prep priority=required est=3m learn="hb:15-bosses#the-tower-of-the-gods-boss,hb:02-basics#saving-and-where-you-restart" at="Boss door"}
 ### Prepare for the boss
 1. Full hearts. Soup in one bottle, a fairy in another.
 2. Arrows and bombs full from the pots here. You need both for this fight.
@@ -207,7 +207,7 @@ Done when: you're at the boss door with the Big Key.
 Done when: stocked up, two photo slots free, saved.
 :::
 
-::::step{#15-tower-of-the-gods-gohdan kind=boss priority=required est=10m collects="hc-gohdan" learn="hb:15-bosses#gohdan" at="Boss room"}
+::::step{#15-tower-of-the-gods-gohdan kind=boss priority=required est=10m collects="hc-gohdan" learn="hb:15-bosses#the-tower-of-the-gods-boss" at="Boss room"}
 ### Defeat :spoiler[Gohdan, the tower's guardian]
 **Prep:** full hearts, soup and a fairy, arrows and bombs full, saved at the boss door. The arena is a raised platform over an electrified floor.
 
@@ -226,18 +226,17 @@ Done when: stocked up, two photo slots free, saved.
 5. Repeat the cycle: three bombs win. If you run low, it blows out a bundle of arrows for you.
 6. Dodging: when both hands land beside you with palms facing in, roll out from between them; when one hand lands in front of you, get out of line with its palm; when a fist rises over you, roll away at once.
 7. Knocked off: run to the nearest corner ladder and climb straight back up.
-8. If you die, reset (**L5** long press), load, and walk back from the entrance.
+8. If you die, quit Cemu (**L5** long press), relaunch and load the boss-door save: you start at the tower entrance; everything you solved stays solved, so walk straight back up to the boss door.
 :::
 
 Done when: the guardian is beaten and you've picked up its **Heart Container**.
 ::::
 
-:::step{#15-tower-of-the-gods-gohdan-photo kind=collect priority=optional est=3m learn="hb:09-picto-box-and-gallery#photo-deadlines" missable="Photograph the boss before leaving its room for good; no later chance is known." verify="One guide says a photo of the lifeless face on the wall after the fight counts for the figurine; another describes the face returning to the wall. Whether Carlov accepts it is unconfirmed. The step checks the photo's gold Carlov mark and falls back to a photo during the fight. To be confirmed while playing" ifSkipped="The boss's figurine is lost, and with it the gallery's final statue." at="Boss room, after the fight"}
+:::step{#15-tower-of-the-gods-gohdan-photo kind=collect priority=optional est=3m learn="hb:09-picto-box-and-gallery#photo-deadlines" ifSkipped="You need the photo later: the face stays on the boss room wall on every visit, so phase 31 can still take it." at="Boss room, after the fight"}
 ### Photograph the boss's face on the wall
-1. Don't step into the light yet. Stand back from the wall where the giant face rests so the whole face fits, and take a photo with the **Deluxe Picto Box**.
+1. Don't step into the light yet. The giant face goes back to its place on the wall after the fight and still counts as a subject. Stand in front of it, back far enough that the whole face fits, and take a photo with the **Deluxe Picto Box**.
 2. Open the Picto Box and check the new photo for the **gold Carlov mark**.
-3. **Mark shown:** save (**L4** → **Save**).
-4. **No mark:** don't save. Reset (**L5** long press), load your boss-door save and fight again. This time photograph the head while it lies stunned on the floor with its mouth open, check for the mark, then finish the fight.
+3. **No mark:** stand more squarely in front of the face, or a little closer, and take another. The face stays on the wall on later visits too, so this photo can't be lost.
 
 Done when: you have a photo of the boss with the gold Carlov mark.
 :::

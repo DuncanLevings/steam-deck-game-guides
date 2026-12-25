@@ -13,6 +13,8 @@ A **dungeon** is a building or cave full of locked doors, puzzles and enemies, e
 - **Small keys**: each opens one locked door, in that dungeon only.
 - **The Big Key**: opens the boss door.
 
+Every dungeon chest, with what it holds and the step that opens it: [Dungeon chests](db:dungeon-chests).
+
 Every main dungeon also gives you a new **item** partway through, usually after a mini-boss, and the rest of the dungeon is built around it. The boss gives a **Heart Container**.
 
 **Dungeons stay open** after you beat them, and nothing inside can be lost: chests you skipped, Treasure Charts and Tingle Statues can all be collected later. **Warp pots** link a dungeon's entrance with places deeper inside once you've reached them, so a return trip is short.
@@ -32,6 +34,8 @@ Each of the five main dungeons hides one **gold Tingle Statue** in a chest that 
 | **Goddess Tingle Statue** | Tower of the Gods |
 | **Earth Tingle Statue** | :spoiler[Earth Temple] |
 | **Wind Tingle Statue** | :spoiler[Wind Temple] |
+
+Each statue's chest, with the step that bombs it, is in [Dungeon chests](db:dungeon-chests).
 
 You get Bombs after the first two dungeons, so the route **goes back** to Dragon Roost Cavern and the Forbidden Woods for their statues (phase 14); the other three are taken during the dungeon.
 

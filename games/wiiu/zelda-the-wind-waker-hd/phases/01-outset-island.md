@@ -2,7 +2,7 @@
 id: "01-outset-island"
 title: "Outset Island"
 spoilerTitle: "Outset Island"
-summary: "The prologue on Link's home island: clothes, telescope, sword training and the rescue in the Forest of Fairies that ends with Aryll taken."
+summary: "The prologue on Link's home island: clothes, telescope, sword training, the rescue in the Forest of Fairies and the shield."
 est: "45m"
 ---
 
@@ -31,7 +31,7 @@ Done when: you have the Hero's Sword.
 
 ::::step{#01-outset-island-forest-of-fairies kind=story priority=required est=8m learn="hb:03-hero-mode#what-changes,hb:05-combat-and-enemies#enemies-and-their-weak-points" at="Forest of Fairies"}
 ### Rescue the girl in the Forest of Fairies
-1. From Orca's house, cross the two bridges, pass the lookout and go up the hill, cutting the small trees in the way. Cross the bridge over the gorge and go through the passage: the **Forest of Fairies**.
+1. Save first (**L4** → **Save**); a reload puts you back on Outset. From Orca's house, cross the two bridges, pass the lookout and go up the hill, cutting the small trees in the way. Cross the bridge over the gorge and go through the passage: the **Forest of Fairies**.
 2. Follow the path along the right-hand wall and drop down the ledge: your first **Bokoblin** (see threats).
 3. Climb the stump and the ledge beyond. Before you do, turn round: crouch (**ZR**) and crawl into the fallen log for a **Red Rupee** (20).
 4. Walk past the big boulder (leave it for much later), climb the fallen log on the left and drop into the clearing: two more Bokoblins drop in.
@@ -45,6 +45,7 @@ Done when: you have the Hero's Sword.
 :::plan
 1. Target each Bokoblin (**ZL**) and hit it with quick slashes; step back when it raises its club.
 2. With two at once, keep both in front of you and finish one before turning to the other.
+3. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load your save.
 :::
 
 Done when: the scene at the bridge has played and you can move again.

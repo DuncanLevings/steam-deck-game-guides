@@ -2,7 +2,7 @@
 id: "05-dragon-roost-cavern"
 title: "Dragon Roost Cavern"
 spoilerTitle: "The first dungeon"
-summary: "The first dungeon in Hero Mode: Grappling Hook, Gohma and Din's Pearl, with both Treasure Charts."
+summary: "The first dungeon in Hero Mode: the Grappling Hook, the boss and Din's Pearl, with both Treasure Charts."
 est: "90m"
 ---
 
@@ -14,7 +14,7 @@ The first dungeon, on three hearts with nothing that refills them except one fai
 ### Get ready for Hero Mode damage
 1. Enemies hit for double here and nothing drops hearts. The only healing before the boss is a **fairy** in the pots beside the boss door: you'll bottle one there.
 2. Saving inside the cavern is fine: a reload starts you at the entrance, and the **warp pots** you open on the way bring you back up fast.
-3. If a fight goes badly, a Game Over offers **Continue**, which restarts you at the entrance with everything you've collected. Holding **L5** and loading your last save also works.
+3. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load your last save: you start at the cavern entrance.
 4. Keep your **All-Purpose Bait**: dropping some by a Rat hole on the second floor stops the Rats stealing Rupees.
 
 Done when: you're ready to explore.
@@ -66,7 +66,7 @@ Done when: the barred door after the dark room is open.
 1. Just inside, a boulder sits on the **blue warp pot** to the left: blow it up with a bomb from the Bomb Flower by the entrance. You can now warp between here and the entrance.
 2. Cross the rope bridge and go through the door. Bars drop behind you: a Bokoblin stands in the middle and more hide in the pots on the shelves.
 3. Beat the first, then roll into the walls to knock the shelf pots down. Two release Bokoblins; one of the high pots holds a **Joy Pendant**.
-4. When all are beaten the south door opens. Before leaving, light a stick and light the torch on the room's west side: a chest appears with **Treasure Chart 39**.
+4. When all are beaten the south door opens. Before leaving, light a stick and light the torch on the room's west side: a chest appears with **[Treasure Chart 39](db:treasure-charts/tc-39)**.
 
 Done when: you have Treasure Chart 39.
 :::
@@ -83,7 +83,7 @@ Done when: you're through the doorway at the top of the crumbling stairs.
 
 :::::step{#05-dragon-roost-cavern-mini-boss kind=boss priority=required est=8m collects="gear-grappling-hook" learn="hb:05-combat-and-enemies#targeting-and-the-parry,hb:05-combat-and-enemies#grabbing-spoils-with-the-grappling-hook" at="Valoo's roost"}
 ### Free Medli and win the Grappling Hook
-**Prep:** save first (**L4** → **Save**); a reload puts you at the entrance and the yellow warp pot brings you back. Medli is caged ahead. The gate shuts behind you, and two fights come in a row.
+**Prep:** save first (**L4** → **Save**); a reload puts you at the entrance and the yellow warp pot brings you back. Medli is caged ahead, and the gate shuts behind you.
 
 ::::threats
 - Two **Shield Bokoblins** first: their shields block anything from the front.
@@ -95,6 +95,7 @@ Done when: you're through the doorway at the top of the crumbling stairs.
 2. **Moblin:** target it (**ZL**) and keep a few steps out of spear range. When it finishes a thrust, step in and slash once or twice, then back off at once.
 3. When the sword icon flashes while you're targeting it, press **A** to parry: Link flips round and hits it from behind.
 4. If it blocks, change attack (a thrust instead of a slash), and never chain long combos.
+5. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load the save: the yellow warp pot brings you back from the entrance.
 ::::
 
 1. Medli thanks you and gives you the **Grappling Hook**. Put it on a button.
@@ -134,13 +135,13 @@ Done when: a fairy is in your bottle and both stair chests are open.
 ### Warp down for Treasure Chart 11
 1. Jump into the **yellow warp pot** and come out at the **green** one on the first floor.
 2. Leave by that room's north door into the main cavern, turn left and go through the door straight ahead: the room where you burned the boards to reach the floor switch.
-3. Turn right: the wide gap now has a bar above it. Hook it and swing to the alcove on the north side. Break the boards with your sword: the chest holds **Treasure Chart 11**.
+3. Turn right: the wide gap now has a bar above it. Hook it and swing to the alcove on the north side. Break the boards with your sword: the chest holds **[Treasure Chart 11](db:treasure-charts/tc-11)**.
 4. Swing back, warp to the yellow pot and walk back up to the boss door.
 
 Done when: you have Treasure Chart 11 and you're back at the boss door.
 :::
 
-:::step{#05-dragon-roost-cavern-boss-prep kind=prep priority=required est=3m learn="hb:15-bosses#gohma,hb:03-hero-mode#preparing-for-a-dungeon" at="Boss door"}
+:::step{#05-dragon-roost-cavern-boss-prep kind=prep priority=required est=3m learn="hb:15-bosses#the-dragon-roost-cavern-boss,hb:03-hero-mode#preparing-for-a-dungeon" at="Boss door"}
 ### Prepare for the boss
 1. Touch one of the free fairies by the boss door to refill your hearts. Your bottled fairy stays as insurance: it revives you once if your hearts run out.
 2. Save (**L4** → **Save**). A reload puts you at the entrance; the yellow warp pot brings you back here.
@@ -149,7 +150,7 @@ Done when: you have Treasure Chart 11 and you're back at the boss door.
 Done when: your hearts are full, a fairy is bottled and you've saved.
 :::
 
-:::::step{#05-dragon-roost-cavern-boss kind=boss priority=required est=8m collects="hc-gohma" learn="hb:15-bosses#gohma" at="Boss room"}
+:::::step{#05-dragon-roost-cavern-boss kind=boss priority=required est=8m collects="hc-gohma" learn="hb:15-bosses#the-dragon-roost-cavern-boss" at="Boss room"}
 ### Defeat :spoiler[Gohma]
 **Prep:** full hearts, a fairy in the bottle, the Grappling Hook ready, saved at the boss door. The room is a ring of floor round a lava pool, with wooden ledges on the walls; in Hero Mode its pots give no hearts.
 

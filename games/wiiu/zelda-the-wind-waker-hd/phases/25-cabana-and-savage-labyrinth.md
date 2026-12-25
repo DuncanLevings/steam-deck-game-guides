@@ -16,7 +16,7 @@ Fight down the Savage Labyrinth on Outset for a Triforce Shard on floor 30 and t
 2. Fill the other three bottles. Fairies are free at the **Great Fairy** fountain in the Forest of Fairies; a **Blue Potion** (Doc Bandam on Windfall, or Hollo in Forest Haven) covers hearts and magic. A good mix: soup, two fairies, one Blue Potion.
 3. Top up **arrows** and **bombs** to full (Beedle's ship off Outset sells both). Bombs open the Armos Knights; arrows handle Wizzrobes and Armos eyes.
 4. Count your **Joy Pendants** in the Spoils Bag. Mrs. Marie wants **20**. If you're short, plan to grapple them from Bokoblins in the labyrinth (next step).
-5. Save from the GamePad's Item screen. If anything goes wrong inside, quit Cemu (**L5** long press), relaunch and load: you start on Outset.
+5. Save from the GamePad picture. If anything goes wrong inside, quit Cemu with a long press of **L5**, relaunch and load your last save: you start on Outset.
 
 Done when: four full bottles, full arrows and bombs, and a fresh save on Outset.
 :::
@@ -38,7 +38,7 @@ Each floor is an arena: beat everything on it and a hole opens to the next. Floo
 
 - Enemies here drop nothing. To collect spoils, grab them with the **Grappling Hook** before the kill. If you need Joy Pendants, grapple every **Bokoblin** (floors 3, 8, 14, 17, 18 and 26): one pendant each.
 - On **floor 30**, stand on the **Wind Crest** and play the **Wind's Requiem**: a chest appears with a **Triforce Shard**.
-- Save on floor 30 once the shard is yours, so a failed run deeper down can't cost you the shard.
+- Save on floor 30 once the shard is yours, so a failed run deeper down can't cost you the shard. Loading that save starts you at the top of the labyrinth again, with the shard kept.
 
 ::skipnote[No Hurricane Spin yet? Grapple a **Knight's Crest** from each Darknut on floors 26 and 29 once its armour is off; with 10 in the bag, show them to Orca on Outset after the labyrinth.]{of=24-statues-reward-and-hurricane-spin-hurricane-spin}
 
@@ -56,16 +56,16 @@ Each floor is an arena: beat everything on it and a hole opens to the next. Floo
 4. Blue Wizzrobes: arrow or Hookshot them as soon as they appear, before they summon.
 5. Yellow ChuChus: stun with the Boomerang or a bomb before touching them.
 6. Use the **Hurricane Spin** on groups (floors 17, 18 and 26) and when two enemies close in.
-7. Drink **Elixir Soup** when you're down to a third of your hearts before floor 21: it also doubles sword damage until you're hit. Let a bottled fairy catch you if things go badly.
-8. If both bottles of healing are gone before floor 30, take the floor-20 warp out, restock and start again. Losing everything here only costs time: quit Cemu and reload the Outset save.
+7. Drink **Elixir Soup** when you're down to a third of your hearts: it also doubles sword damage until you're hit. Let a bottled fairy catch you if things go badly.
+8. If your healing bottles are empty by floor 20, take the floor-20 warp out, restock and start again from floor 1. Losing everything here only costs time: quit Cemu with a long press of **L5**, relaunch and load your Outset save.
 :::
 
 Done when: the Triforce Shard from floor 30 is yours.
 ::::
 
-::::step{#25-cabana-and-savage-labyrinth-floors-31-to-50 kind=grind priority=recommended est=30m collects="gear-hero-s-charm" grants="The Hero's Charm: wear it and a targeted enemy's health bar shows, including most bosses" ifSkipped="You fight Darknuts and bosses without seeing their health. Nothing else changes; you can come back any time before Ganon's Tower, starting again from floor 1." verify="Whether a later visit to the labyrinth starts again from floor 1 or lets you resume deeper. To be confirmed while playing." learn="hb:05-combat-and-enemies#targeting-and-the-parry" at="Floors 31 to 50"}
+::::step{#25-cabana-and-savage-labyrinth-floors-31-to-50 kind=grind priority=recommended est=30m collects="gear-hero-s-charm" grants="The Hero's Charm: wear it and a targeted enemy's health bar shows, including most bosses" ifSkipped="You fight Darknuts and bosses without seeing their health. Nothing else changes; you can come back any time before Ganon's Tower, starting again from floor 1." learn="hb:05-combat-and-enemies#targeting-and-the-parry" at="Floors 31 to 50"}
 ### Clear floors 31 to 50 for the Hero's Charm
-The last twenty floors are harder and floor **40** is the only rest floor (its pots hold only Rupees, more than 500 in all). Go on only with at least three bottles still full.
+The last twenty floors are harder and floor **40** is the only rest floor (its pots hold only Rupees, more than 500 in all). Go on only with at least three bottles still full. If you leave now instead, a later visit starts again from floor 1: the labyrinth has only one way in, and it always leads to the top.
 
 1. On floor 30, stand in the beam of light and raise the **Mirror Shield** (**ZR**) at the elephant statue on the right side of the room. It shatters and opens the way to floor 31.
 2. Clear floors 31 to 49.
@@ -88,7 +88,7 @@ The last twenty floors are harder and floor **40** is the only rest floor (its p
 5. **Floor 42:** throw a bomb into the ChuChu crowd to stun them all, then spin.
 6. **Floor 48:** Bomb Flowers blow up the Stalfos for you; keep your distance.
 7. **Darknut floors (46, 47, 49):** drink the soup at the top of floor 46. Lure one Darknut away from the others, parry it bare, finish it, then the next. Hurricane Spin only when they're stunned or bunched. On 47, shoot the Wizzrobes first; on 49, fight away from the statues' flames.
-8. If you get low after floor 40, finish the floor you're on, then keep a fairy for the next Darknut room. If the run fails, quit Cemu and reload your last save; the shard and everything before it are kept.
+8. If you get low after floor 40, finish the floor you're on, then keep a fairy for the next Darknut room. If the run fails, quit Cemu with a long press of **L5**, relaunch and load your last save; the shard and everything before it are kept, but the next run starts from floor 1.
 :::
 
 Done when: the Hero's Charm is yours and you're back on Outset.
@@ -146,8 +146,8 @@ Done when: you've solved as many as you want, or all 16 bulbs are lit.
 ### Take Treasure Chart 27 above the waterfall
 1. Walk round the cabana's circular porch until you see a **palm tree on a rocky ledge**.
 2. **Hookshot** to the tree, land on the ledge, and walk towards the top of the waterfall (don't fall in).
-3. Open the chest: **Treasure Chart 27**. Its treasure is near **Star Belt Archipelago** (G3); phase 28 raises it.
-4. Save before you sail on.
+3. Open the chest: **[Treasure Chart 27](db:treasure-charts/tc-27)**. Its treasure is near **Star Belt Archipelago** (G3); phase 28 raises it.
+4. Save before you sail on (GamePad picture, **Save**).
 
 Done when: Treasure Chart 27 is in your chart list.
 :::

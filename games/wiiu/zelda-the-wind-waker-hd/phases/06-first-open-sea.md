@@ -6,18 +6,18 @@ summary: "Short detours on the way to Forest Haven: a cave Piece of Heart, the S
 est: "55m"
 ---
 
-Sail from Dragon Roost to Forest Haven, picking up a Piece of Heart, a second Bottle and your first sunken treasure on the way. The King of Red Lions only lets you sail towards Forest Haven or to squares you've already crossed, so everything here sits on or beside that route.
+Sail from Dragon Roost to Forest Haven, picking up a Piece of Heart, a second Bottle and your first sunken treasure on the way. Everything here sits on or beside the route south.
 
 ::area[Dragon Roost Island]{ends="you sail away from Dragon Roost"}
 
 :::step{#06-first-open-sea-stock-up kind=prep priority=recommended est=5m learn="hb:07-sea-chart-and-salvage#the-sea-chart-and-fishmen,hb:11-spoils-and-trading#quotas-to-keep" at="Before you leave"}
 ### Stock up on bait before you sail
 1. Find **Beedle's Shop Ship**: it circles Dragon Roost Island slowly. Sail up to it and climb aboard.
-2. Buy **All-Purpose Bait** twice (30 Rupees each, three servings each). This phase charts five squares, one serving each.
-3. If a bottle is empty, fill it with a **fairy** or keep it for the second bottle's first potion later. Hearts never drop in Hero Mode, so a full bottle is your only safety net on this trip.
+2. Buy **All-Purpose Bait** twice (30 Rupees each, three servings each). This phase charts six squares (F2, E2, F3, F4, F5, F6), one serving each.
+3. Your bottle should still hold the fairy from Dragon Roost Cavern. Hearts never drop in Hero Mode, so it's your only safety net on this trip; the second bottle comes later in this phase.
 4. From now on, whenever a **Bokoblin** shows up, hit it with the **Grappling Hook** before you kill it: that steals its **Joy Pendant**. You need 20 of them later for a required item, so never sell them.
 
-Done when: you hold at least five servings of All-Purpose Bait.
+Done when: you hold at least six servings of All-Purpose Bait.
 :::
 
 :::step{#06-first-open-sea-baito kind=collect priority=optional est=8m learn="hb:13-minigames-and-side-quests#mail" ifSkipped="No Note to Mom, so no Piece of Heart from Baito's mother. You can do this on any later visit to Dragon Roost." affects="06-first-open-sea-baito-letter" at="Rito Aerie, upper floor"}
@@ -35,8 +35,8 @@ Done when: the Note to Mom is posted.
 The Grappling Hook doubles as a salvage arm while you sit in the boat. Treasure Chart 39, from Dragon Roost Cavern, marks a chest right here.
 
 1. Check your Rupees first. This chest holds a **Silver Rupee (200)**, and anything over your wallet's 500 limit is lost. If you have more than 300, still feed the Fishman below but leave the chest: the treasure waits forever.
-2. The King won't let you board until the wind blows **south**: play the **Wind's Requiem** (up, left, right) and set it south, then board.
-3. Swap to the GamePad picture (**L4**), open the **Sea Chart**, then the list of charts, and open **Treasure Chart 39**. Its circle shows where the chest lies off Dragon Roost.
+2. Play the **Wind's Requiem** (up, left, right) and set the wind **south**, then board.
+3. Swap to the GamePad picture (**L4**), open the **Sea Chart**, then the list of charts, and open **[Treasure Chart 39](db:treasure-charts/tc-39)**. Its circle shows where the chest lies off Dragon Roost.
 4. **Fishmen** start appearing now that the cavern is cleared. When you see a fish jumping near the boat in Dragon Roost's square (F2), sail over and feed it a serving of bait: it draws F2 on your Sea Chart and gives a hint. Every square has one; this guide feeds each as you pass.
 5. Sail to the chart's circle. Near the spot a **ring of light** with a beam appears on the water; it fades as you get close, so watch for it from a distance.
 6. Lower the sail so the boat drifts slowly, stop with the ring right beside the boat, and use the **salvage arm** (its icon appears on the D-pad while you sit in the boat).
@@ -58,7 +58,7 @@ Done when: the chest from Treasure Chart 39 is open and F2 is drawn on your Sea 
 3. Feed the E2 **Fishman** a serving of bait when you see a fish jumping near the island.
 4. On the largest island, cut the grass at the base of the big **blue dome** to uncover a small opening. Crawl in and drop down the hole inside.
 5. Follow the passage to the main cave. A boulder blocks the tunnel straight ahead (it needs bombs later), so take the passage on the **right** instead.
-6. That passage has another boulder halfway along; walk past it to the small room at the end. Kill the **Red ChuChus** there and open the chest: **Piece of Heart**.
+6. That passage has another boulder halfway along; walk past it to the small room at the end. Kill the **Red ChuChus** there and open the chest: **[Piece of Heart](db:pieces-of-heart/pawprint-isle-chu-chu-cave-chest)**.
 7. Step into the beam of light in the middle of the room, then crawl out under the little house at the dome's base.
 
 Done when: you hold the Piece of Heart and E2 is drawn on your Sea Chart.
@@ -67,7 +67,7 @@ Done when: you hold the Piece of Heart and E2 is drawn on your Sea Chart.
 :::step{#06-first-open-sea-baito-letter kind=collect priority=optional est=2m collects="poh-05" learn="hb:13-minigames-and-side-quests#mail" at="Below the dome"}
 ### Collect Baito's mother's letter
 1. Below the dome's entrance, on a lower ledge to the right, stands a **postbox**. It rocks from side to side when it holds mail.
-2. Check it. The letter from **Baito's mother** holds a **Piece of Heart**.
+2. Check it. The letter from **Baito's mother** holds a **[Piece of Heart](db:pieces-of-heart/mailbox-letter-from-baitos-mother)**.
 3. If it's empty, the letter waits in whichever postbox you check next: Dragon Roost's is on your way north in phase 8.
 
 Done when: you've read Baito's mother's letter and taken the Piece of Heart.
@@ -78,7 +78,7 @@ Done when: you've read Baito's mother's letter and taken the Piece of Heart.
 :::step{#06-first-open-sea-salvage-corp kind=collect priority=optional est=3m collects="tc-34" ifSkipped="No Treasure Chart 34 yet. The Salvage Corp. keep roaming the sea all game, so take it whenever you meet them." at="Whenever you meet their boat"}
 ### Talk to the Salvage Corp. when you meet them
 1. Keep an eye out for a **small boat with a crane** and a crew of divers. It roams the sea; it's often seen around Pawprint Isle and the Eastern Triangle Island square (F4).
-2. Sail alongside, climb aboard and talk to their leader. The first time, he gives you **Treasure Chart 34**.
+2. Sail alongside, climb aboard and talk to their leader. The first time, he gives you **[Treasure Chart 34](db:treasure-charts/tc-34)**.
 3. Its treasure lies off Eastern Triangle Island. Leave it for after your wallet grows: it's a Silver Rupee.
 4. If you already have Treasure Chart 34 from an earlier meeting, just tick this step.
 
@@ -87,7 +87,7 @@ Done when: you hold Treasure Chart 34.
 
 :::step{#06-first-open-sea-chart-the-way-south kind=unlock priority=recommended est=8m collects="square-f3,square-f4" learn="hb:07-sea-chart-and-salvage#the-sea-chart-and-fishmen,hb:06-sailing-and-songs#wind-and-the-swift-sail" at="Squares F3 and F4"}
 ### Chart the squares on the way south
-1. Set the wind **south** and sail down column F.
+1. From Pawprint, set the wind **south-east** to reach **F3**, then **south** down column F.
 2. **F3, Fire Mountain:** stay well away from the volcano and from any **flock of circling seagulls** (a Big Octo lives under them, and you can't fight one yet). Feed the F3 Fishman when you see it jump.
 3. **F4, Eastern Triangle Island:** a small triangular island with a statue. Feed the F4 Fishman.
 4. Ignore the **sea platforms** in column F: their cannons fire at you, and you have nothing that can break them yet.
@@ -98,7 +98,7 @@ Done when: F3 and F4 are drawn on your Sea Chart.
 
 ::::step{#06-first-open-sea-bomb-island-submarine kind=collect priority=recommended est=8m collects="bottle-2,sub-bomb-island,square-f5" learn="hb:03-hero-mode#potions-fairies-and-elixir-soup,hb:05-combat-and-enemies#grabbing-spoils-with-the-grappling-hook" ifSkipped="One Bottle fewer for every boss until you come back. In Hero Mode bottles are your healing, so this is the most valuable stop of the phase." at="Square F5, Bomb Island"}
 ### Clear the Bomb Island submarine for a second Bottle
-1. In **F5**, feed the Fishman near **Bomb Island**.
+1. In **F5**, feed the Fishman near **Bomb Island**. Save in the boat (**L4** → **Save**); a reload starts you in this square.
 2. Look around the square for a small **submarine** sitting low in the water; the **Telescope** helps. Sail up to it, climb on and go in through the hatch.
 3. Inside wait two **Blue Bokoblins**, a **Bokoblin with a shield** and some **Rats** (see threats).
 4. Once every Bokoblin is down, a chest appears at the far end: **Empty Bottle**.
@@ -115,6 +115,7 @@ Done when: F3 and F4 are drawn on your Sea Chart.
 2. Grapple each Bokoblin's Joy Pendant as it comes, then fight one at a time: target it, guard until it swings, then slash back.
 3. For the shielded one, target it and jump-attack, or circle to its side.
 4. Ignore the Rats. If your hearts get low, drink from your bottle before the last Bokoblin, not after.
+5. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load the save from the boat.
 :::
 
 Done when: you hold your second Empty Bottle and F5 is charted.

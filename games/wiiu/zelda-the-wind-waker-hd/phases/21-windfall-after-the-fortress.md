@@ -16,17 +16,19 @@ With the captured girls home, Windfall has new errands by day and by night, and 
 2. Talk to **Maggie**: she gives you **Maggie's Letter**. Post it in the postbox by the town gate.
 3. Go back into the mansion. A scene plays: her father turns the Rito postman away.
 4. Find the postman, **Ilari**, in the **Café Bar** up the stairs above Zunari's stall. Talk to him and agree to help: **Moblin's Letter**.
-5. Give it to Maggie: **Piece of Heart**.
+5. Give it to Maggie: **[Piece of Heart](db:pieces-of-heart/windfall-island-maggie-delivery-reward)**.
 
 Done when: Maggie has given you the Piece of Heart.
 :::
 
-:::step{#21-windfall-after-the-fortress-incredible-chart kind=collect priority=optional est=2m collects="chart-incredible" learn="hb:07-sea-chart-and-salvage#special-charts,hb:13-minigames-and-side-quests#mail" ifSkipped="No IN-credible Chart, which only marks where the Triforce Charts and shards are: phase 27 describes each one where it visits it." verify="The game's text sets the postage at 201 Rupees, but the sources disagree on when Tingle's letter starts waiting (after the second Forsaken Fortress visit, or only once your wallet can hold the fee) and on whether any postbox or only a particular one hands it over. To be confirmed while playing" at="Any postbox"}
+:::step{#21-windfall-after-the-fortress-incredible-chart kind=collect priority=optional est=2m collects="chart-incredible" learn="hb:07-sea-chart-and-salvage#special-charts,hb:13-minigames-and-side-quests#mail" ifSkipped="No IN-credible Chart, which only marks where the Triforce Charts and shards are: phase 27 describes each one where it visits it." at="Any postbox"}
 ### Pay the postage on Tingle's letter for the IN-credible Chart
-1. Have at least **201 Rupees** on you, then open any postbox; the one by Windfall's town gate is handiest.
-2. If a letter from **Tingle** is waiting, the postbox asks for **201 Rupees** postage due. Pay it.
-3. The letter holds the **IN-credible Chart**, which marks every Triforce Chart and Triforce Shard.
-4. No letter yet? Check each postbox you pass from now on (Dragon Roost's, Thorned Fairy Island's) until it turns up.
+Tingle's letter starts waiting at the first new day after the second Forsaken Fortress (you freed Tingle long ago). Any postbox hands it over.
+
+1. If you haven't seen a new day since the fortress, go outside and play the **Song of Passing** twice (or wait until midnight).
+2. Have at least **201 Rupees** on you, then open any postbox; the one by Windfall's town gate is handiest.
+3. The postbox asks for **201 Rupees** postage due on a letter from **Tingle**. Pay it. If you're short, the letter simply stays in the post until you come back with the money.
+4. The letter holds the **IN-credible Chart**, which marks every Triforce Chart and Triforce Shard.
 
 Done when: the IN-credible Chart is in your chart list.
 :::
@@ -35,13 +37,13 @@ Done when: the IN-credible Chart is in your chart list.
 ### Bring Maggie's father 20 Skull Necklaces
 You need **23** in all: 20 for him and 3 for Dampa's game below. Check your count on the GamePad's spoils bag.
 
-1. If you already have 20, talk to **Maggie's father** in the mansion and hand them over: **Treasure Chart 2**. He buys any extra necklaces after that, so don't sell your spares for Piggy-Sitting.
+1. If you already have 20, talk to **Maggie's father** in the mansion and hand them over: **[Treasure Chart 2](db:treasure-charts/tc-02)**. He buys any extra necklaces after that, so don't sell your spares for Piggy-Sitting.
 2. If you're short, collect from **Moblins**. Hit each one with the **Grappling Hook** before fighting it: a successful hook steals its necklace (one per Moblin), and a beaten Moblin may drop one too. Moblins on the route so far:
    - The **Forest of Fairies** on Outset: climb the log leaning on the ledge as you leave the forest. Two Moblins.
    - The **Northern Fairy Island** submarine (C1): five Moblins.
    - The **Six-Eye Reef** submarine (D4): three Moblins.
    - The **Forsaken Fortress** (A1): Moblins in the upper rooms.
-   - No source says whether Moblins you've already beaten in these places come back, so count only on the ones you find there.
+   - Moblins you've already beaten in these places may not come back, so count only on the ones you find there.
 3. Return to Maggie's father when you have 20 or more.
 
 Done when: Maggie's father has given you Treasure Chart 2, or you've noted how many you still need and will hand them in after the Earth Temple.
@@ -54,7 +56,7 @@ Each try costs **3 Skull Necklaces**. Dampa is the big sailor standing in front 
 1. Give Dampa 3 Skull Necklaces and say you'll play.
 2. Listen to which game he asks for: either bring him **all three pigs**, or find **one particular pig** (the angry, the stinky or the not-so-bright one) with one wrong guess allowed. You have a time limit he states.
 3. Carry each pig back to him and press the action button to set it down beside him. Don't throw or drop them.
-4. The first win gives **Treasure Chart 42**.
+4. The first win gives **[Treasure Chart 42](db:treasure-charts/tc-42)**.
 
 :::plan
 The three pigs start in these places:
@@ -81,11 +83,11 @@ Done when: you have your fourth Empty Bottle.
 
 :::step{#21-windfall-after-the-fortress-auction kind=collect priority=optional est=15m collects="poh-13,tc-18,tc-38" learn="hb:10-rupees-auction-and-shops#the-auction" ifSkipped="One Piece of Heart, Treasure Chart 18 (a single Rupee) and Treasure Chart 38 (a Piece of Heart) fewer. The lots stay on offer every night for later." at="Night, the Auction House"}
 ### Win the auction's remaining lots
-The auction runs each night on the Auction House's ground floor; talk to **Zunari** to join. Bring about **400 Rupees**. You won the Swift Sail here before; the other lots are a **Piece of Heart** (opening bid 80), **Treasure Chart 38** (60), **Treasure Chart 18** (5) and a **Joy Pendant** (40).
+The auction runs each night on the Auction House's ground floor; talk to **Zunari** to join. Bring about **700 Rupees** (expect roughly 200 to 300 for the Piece of Heart and 100 to 200 for each of the others). You won the Swift Sail here before; the other lots are a **[Piece of Heart](db:pieces-of-heart/windfall-island-auction-80-rupee)** (opening bid 80), **[Treasure Chart 38](db:treasure-charts/tc-38)** (60), **[Treasure Chart 18](db:treasure-charts/tc-18)** (5) and a **Joy Pendant** (40).
 
 1. Join the auction. If the lot isn't one you still need, leave and come straight back in for a new one.
 2. Mash the action button to fill your bid gauge; when it's full you choose a bid. Bid small early.
-3. In the last seconds, raise the price by **20% or more**: the other bidders freeze for a moment, and a late freeze usually wins it.
+3. In the last seconds, once the bid is 40 or more, raise it by **20% or more** (at 20 to 39 you need 50%): the other bidders freeze for a moment, and a late freeze usually wins it. If a lot goes badly, quit Cemu (**L5** long press) before saving, relaunch and load your save to get your Rupees back.
 4. Win the Piece of Heart and both charts. The Joy Pendant is worth taking too (Mrs. Marie collects them).
 5. Play the Song of Passing twice to come back to a new night if the auction closes.
 
@@ -100,7 +102,7 @@ Bring **All-Purpose Bait** (Beedle's shop ship, 30 Rupees).
 
 1. Play the Ballad of Gales to **Outset Island** and go up to **Rose and Abe's** house. The pig in their pen has grown huge; the **Power Bracelets** let you lift it.
 2. Carry it down to the lower part of the island and over the wooden planks to the east side, where there are two patches of dark soil.
-3. Put it down on the dark patch **nearest the rocky wall** and use All-Purpose Bait on it. The pig eats and digs up a **Piece of Heart**.
+3. Put it down on the dark patch **nearest the rocky wall** and use All-Purpose Bait on it. The pig eats and digs up a **[Piece of Heart](db:pieces-of-heart/outset-island-dig-up-black-soil)**.
 4. If it only digs up rupees, try the other dark patch with more bait.
 
 Done when: the pig has dug up the Piece of Heart.
@@ -113,7 +115,7 @@ Done when: the pig has dug up the Piece of Heart.
 1. Count your **Golden Feathers**. Sea-platform chests you've opened may already have given some.
 2. If you're short, farm **Kargarocs** (big birds): one walkthrough recommends the ones circling the platforms at **Seven-Star Isles** (F1). Hit each with the **Grappling Hook** to steal a feather before you finish it. **Peahats** (flying plants) carry them too.
 3. Play the Ballad of Gales to **Dragon Roost Island**, go into the **Rito Aerie** and find **Hoskit**, the guard on the second floor. Hand over 20: **Orange Rupee**.
-4. His girlfriend's thank-you letter with a **Piece of Heart** comes by post later. The next phase checks the Dragon Roost postbox for it.
+4. His girlfriend's thank-you letter with a **[Piece of Heart](db:pieces-of-heart/mailbox-letter-from-hoskits-girlfriend)** comes by post later. The next phase checks the Dragon Roost postbox for it.
 5. Save.
 
 Done when: Hoskit has your 20 feathers.

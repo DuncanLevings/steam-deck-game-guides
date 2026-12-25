@@ -25,7 +25,7 @@ Each Korok stands by the sapling he planted. Room G (Forest Haven) needs any you
 Done when: every Korok you still needed is in the Picto Box.
 :::
 
-:::step{#31-nintendo-gallery-part-2-great-sea kind=collect priority=optional est=15m collects="gallery-room-a" learn="hb:09-picto-box-and-gallery#the-picto-box,hb:14-dungeons#tingle-statues" at="Alongside the Korok round" ifSkipped="Room A stays incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue" verify="Only one source places Loot the Sailor, at the Boating Course; no second source or game data confirms it. To be confirmed while playing"}
+:::step{#31-nintendo-gallery-part-2-great-sea kind=collect priority=optional est=15m collects="gallery-room-a" learn="hb:09-picto-box-and-gallery#the-picto-box,hb:14-dungeons#tingle-statues" at="Alongside the Korok round" ifSkipped="Room A stays incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue"}
 ### Photograph the sea's travellers
 Room A (Great Sea) needs these. Fit them into the Korok round by square:
 
@@ -45,18 +45,18 @@ Done when: every sea subject you still needed is in the Picto Box, or the box is
 
 ::area[Dungeon revisits]{ends="you warp to Windfall"}
 
-:::step{#31-nintendo-gallery-part-2-monsters kind=collect priority=optional est=20m collects="gallery-room-e,gallery-room-d" learn="hb:05-combat-and-enemies#enemies-and-their-weak-points,hb:03-hero-mode#potions-fairies-and-elixir-soup" at="Dungeons and the sea" ifSkipped="Rooms D and E stay incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue" verify="Only one source says Gohdan can be photographed on the wall of his room after the fight, and none says whether that still works on a later visit. To be confirmed while playing"}
+:::step{#31-nintendo-gallery-part-2-monsters kind=collect priority=optional est=20m collects="gallery-room-e,gallery-room-d" learn="hb:05-combat-and-enemies#enemies-and-their-weak-points,hb:03-hero-mode#potions-fairies-and-elixir-soup" at="Dungeons and the sea" ifSkipped="Rooms D and E stay incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue"}
 ### Photograph the missing monsters and minor bosses
 Photograph each before you hit it; Hero Mode damage still applies, so bring a fairy. Enemies return when you re-enter a room. Pick only the stops you need:
 
 1. **At sea:** **Seahat**, **Gyorg** (shark packs), and an ocean **Octorok**.
 2. **Dragon Roost Cavern** (Dragon Roost warp): **Magtail**, **Keese & Fire Keese**, **Bokoblin**.
 3. **Forbidden Woods** (from Forest Haven): **Peahat**, **Morth**, **Boko Baba**, and a wingless **Mothula**. The Horseshoe Island cave (A7) also has Mothulas.
-4. **Tower of the Gods** (warp point): **Armos**, **Armos Knight**, **Red Bubble & Blue Bubble** (either), a **Darknut**, and a blue **Wizzrobe**. If **Gohdan**'s pedestal is empty, try his face on the wall of the boss room.
-5. **Earth Temple** (Headstone Island, C7): **Poe**, **ReDead**, **Floor Master**, **Stalfos**, and a shielded **Darknut**. One source says a photo of either Darknut fills both Darknut pedestals; if one stays empty, photograph the other kind.
+4. **Tower of the Gods** (warp point): **Armos**, **Armos Knight**, **Red Bubble & Blue Bubble** (either), a **Darknut**, and a blue **Wizzrobe**. If **Gohdan**'s pedestal is empty, climb to the boss room at the top: his face stays on the wall on every visit, and a photo of it from the front counts.
+5. **Earth Temple** (Headstone Island, C7): **Poe**, **ReDead**, **Floor Master**, **Stalfos**, and a shielded **Darknut** (the round-buckler kind; it has its own figurine, separate from the Tower's Darknut).
 6. **Forsaken Fortress** (A1): **Moblin**, **Miniblin**, **Rat**. Any coloured **ChuChu** works from anywhere.
 
-Gohma, Kalle Demos, Jalhalla, Molgera, Phantom Ganon and the Mighty Darknut come in the final tower. Ganondorf comes from Lenzo.
+Gohma, Kalle Demos, Jalhalla, Molgera and Phantom Ganon, if still missing, :spoiler[come back for a rematch in the final tower, and the Mighty Darknut is met on the way there]. Ganondorf comes from Lenzo.
 
 Done when: every monster you still needed, and every minor boss above, is in the Picto Box.
 :::
@@ -65,7 +65,7 @@ Done when: every monster you still needed, and every minor boss above, is in the
 
 :::step{#31-nintendo-gallery-part-2-legendary-pictographs kind=collect priority=optional est=15m collects="quest-legendary-pictographs,gallery-room-a,gallery-room-c,gallery-room-d,gallery-room-f,gallery-room-g" learn="hb:09-picto-box-and-gallery#legendary-pictographs,hb:06-sailing-and-songs#the-wind-waker-and-its-songs" missable="Lenzo's pictographs can be bought only until you go through the last doorway of the final tower." at="Lenzo's Picto Shop, over several days" ifSkipped="Jabun, Laruto, Fado, the Great Fairy, the Queen of Fairies, the King of Hyrule, Princess Zelda and Ganondorf stay missing, so rooms A, C, D, F and G and the final statue can't be finished." affects="33-the-final-battle-statue"}
 ### Buy all seven Legendary Pictographs from Lenzo
-Each costs **150 Rupees** (1,050 for all seven) and needs a **free Picto Box slot**. Lenzo offers one a day, picked by the moon phase:
+Each costs **150 Rupees** (1,050 for all seven) and needs a **free Picto Box slot**. Lenzo offers one a day, picked by the moon of the night that has just ended:
 
 - Waxing crescent: the **Wind Sage** (Fado).
 - First quarter: the **Earth Sage** (Laruto).
@@ -77,7 +77,7 @@ Each costs **150 Rupees** (1,050 for all seven) and needs a **free Picto Box slo
 
 1. Warp to **Windfall** (D2), go to **Lenzo's Picto Shop** and talk to him. Buy whatever he offers if you don't already have that figurine.
 2. Go outside, play the **Song of Passing** twice (a full day passes and the moon moves on one phase), and ask again.
-3. Repeat until you hold all seven. A full cycle takes about eight days, so it's 16 plays of the song at most.
+3. Repeat until you hold all seven. The cycle is seven days, so that's at most six skips (12 plays of the song).
 
 Done when: all seven Legendary Pictographs (or those you still need) are in the Picto Box.
 :::
@@ -89,7 +89,7 @@ Done when: all seven Legendary Pictographs (or those you still need) are in the 
 1. Warp to **Forest Haven** and show Carlov everything with the gold mark.
 2. Play the **Song of Passing** twice outside, go back in, and visit the rooms he names.
 3. Check that **rooms B, C, E, F and G** are completely full (27, 14, 19, 18 and 14 figurines). Retake any refused photo now.
-4. **Room A** should lack only the final statue. **Room D** should lack only the subjects of the final tower: Gohma, Kalle Demos, Jalhalla and Molgera (if you missed them in their dungeons), Phantom Ganon (if you missed him at the fortress), the **Mighty Darknut** and :spoiler[Puppet Ganon].
+4. **Room A** should lack only the final statue. **Room D** should lack only subjects you can still take later: Gohma, Kalle Demos, Jalhalla and Molgera (if you missed them in their dungeons), Phantom Ganon (if you missed him at the fortress), :spoiler[the **Mighty Darknut** and Puppet Ganon, both met on the way to or inside the final tower].
 5. Leave the Picto Box with at least **8 free slots** for the tower.
 
 Done when: rooms B, C, E, F and G are full and the only gaps left are the final-tower subjects and the statue.

@@ -75,7 +75,7 @@ Done when: all three searchlights are out.
 3. Go through the door on your left. Two **Moblins** patrol this room; you can't fight them yet. Take the barrel on the left and creep (tilt the stick only slightly) to the door up the small stairs at the north end. Stop whenever a Moblin turns your way; if one twitches, stay still until it walks on.
 4. Outside, climb the three long flights of stairs, take the barrel at the top and follow the path to the left. Creep past the Moblin in the distance and round the corner, then drop the barrel past the lit yellow window.
 5. Up the slope is a gap. Drop into it, push the box on the left over the ledge (another way back up), climb back and **sidle** across the narrow ledge (press **A** at the wall when the icon says Sidle). Sidle across the second gap the same way; falling here sends you a long way down.
-6. Climb the stairs: your sword lies past the grate. A **Shield Bokoblin** jumps in (see threats).
+6. Save before you climb the stairs (**L4** → **Save**); a reload starts you at the fortress entrance. Your sword lies past the grate at the top. A **Shield Bokoblin** jumps in (see threats).
 7. Go through the big wooden doors. The scene that follows ends with you thrown out to sea.
 
 :::threats
@@ -86,6 +86,7 @@ Done when: all three searchlights are out.
 :::plan
 1. Keep your shield up (**ZR**) until it swings, then roll round behind it.
 2. Hit its back: that often knocks it over and makes it drop the shield. Keep hitting while it's down.
+3. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load your save.
 :::
 
 Done when: you've seen Aryll and the scene has played out.

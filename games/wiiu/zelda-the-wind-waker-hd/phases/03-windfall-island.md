@@ -91,8 +91,8 @@ Done when: Anton has seen the picture of Linda.
 2. The board is 8 by 8 with three hidden squids, 2, 3 and 4 squares long. You get **24 shots** to sink all three.
 3. Prizes:
    - first win: **Piece of Heart 3**
-   - second win: **Treasure Chart 7**
-   - a win in **19 shots or fewer**: **Treasure Chart 23**
+   - second win: **[Treasure Chart 7](db:treasure-charts/tc-07)**
+   - a win in **19 shots or fewer**: **[Treasure Chart 23](db:treasure-charts/tc-23)**
    - later wins: Rupees only.
 4. How to play it well: the smallest squid covers two squares, so firing on every other square in a checkerboard pattern can't miss any squid entirely. After a hit, try the four squares around it to find which way it runs, then follow that line to its end. You need 9 hits, so a record game allows only 10 misses.
 5. It's luck as much as skill: about ten games is normal. Budget about 100 Rupees.

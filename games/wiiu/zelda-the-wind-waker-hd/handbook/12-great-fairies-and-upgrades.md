@@ -24,7 +24,7 @@ Eight **Great Fairies** live in fountains around the sea, most of them hidden be
 1. **Double magic** right after the Forbidden Woods. It makes gliding last longer and is needed for the Bird-Man Contest's Piece of Heart.
 2. **Both wallets** together as soon as you have Bombs: the 1,000 wallet opens Beedle's 900 and 950 purchases at Rock Spire, and the 5,000 wallet stops Rupees going to waste.
 3. **Bomb bag** 60 and 99 once you can warp.
-4. :spoiler[**Fire and Ice Arrows**, then the **quiver** 60 and 99 once you have the Skull Hammer.]
+4. :spoiler[The **quiver** 60 and 99 once you have the Skull Hammer, then the **Fire and Ice Arrows**.]
 
 **After the gift**, each fountain keeps a supply of ordinary fairies you can catch in an empty bottle (swing the bottle at one). That makes every visited fountain a free refill point for Hero Mode insurance (see [Potions, fairies and Elixir Soup](hb:03-hero-mode#potions-fairies-and-elixir-soup)).
 
@@ -43,11 +43,11 @@ You start with **3 hearts**. The maximum is **20**:
 |---|---|
 | Sunken treasure from Treasure Charts | 12 |
 | Other sunken treasure (two Big Octos, a warship at Rock Spire) | 3 |
-| Chests on islands, in caves, submarines and on platforms | 12 |
+| Chests on islands, in caves, submarines and on platforms, and one in the open on Headstone Island | 12 |
 | Minigame and contest prizes (Squid-Hunt, cannon game, Bird-Man Contest, Orca's training, the auction) | 5 |
 | Side quests and letters (people on Windfall and Dragon Roost, the trading chain, decorating, the Withered Trees, a dig on Outset) | 11 |
 | Beedle's special ship at Rock Spire | 1 (950 Rupees) |
 
-Every piece has its own step with the place and the method. The **Island Hearts Chart** and the **Sea Hearts Chart** (special charts, see [Special charts](hb:07-sea-chart-and-salvage#special-charts)) mark the island pieces and the sunken ones if you want to check the map.
+Every piece has its own step with the place and the method, and all 50 are listed with their steps in [Pieces of Heart and Heart Containers](db:pieces-of-heart). The **Island Hearts Chart** and the **Sea Hearts Chart** (special charts, see [Special charts](hb:07-sea-chart-and-salvage#special-charts)) mark the island pieces and the sunken ones if you want to check the map.
 
 **In Hero Mode, more hearts are worth more** than in a normal game: each one is a bigger cushion against double damage. The route takes pieces as soon as each one opens rather than saving them for the end.

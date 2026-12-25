@@ -25,7 +25,7 @@ Done when: you have bait for every blank square and a list of the charts still t
 ### Take Treasure Chart 43 from Horseshoe's sea platforms
 1. Warp to **Outset Island** (B7) and sail one square west to **Horseshoe Island** (A7).
 2. Two **sea platforms** stand in this square. Climb the ladder of one and step on its pressure switch: a chest appears on the other platform.
-3. Sail over and climb the other platform's ladder. One chest holds a small reward and the other **Treasure Chart 43**; step on this platform's switch too if the chart isn't in the first chest.
+3. Sail over and climb the other platform's ladder. One chest holds a small reward and the other **[Treasure Chart 43](db:treasure-charts/tc-43)**; step on this platform's switch too if the chart isn't in the first chest.
 
 Done when: Treasure Chart 43 is in your chart list.
 :::
@@ -34,8 +34,8 @@ Done when: Treasure Chart 43 is in your chart list.
 ### Raise the south-west treasures and chart the squares
 Raise each chest, and feed the Fishman in any of these squares still blank:
 
-1. **Outset Island** (B7): **Treasure Chart 43**, an Orange Rupee.
-2. **Five-Eye Reef** (B6), one square north of Outset: **Treasure Chart 12**, a Silver Rupee. Sink the reef's cannons first if they fire.
+1. **Outset Island** (B7): **[Treasure Chart 43](db:treasure-charts/tc-43)**, an Orange Rupee.
+2. **Five-Eye Reef** (B6), one square north of Outset: **[Treasure Chart 12](db:treasure-charts/tc-12)**, a Silver Rupee. Sink the reef's cannons first if they fire.
 
 Catch-up, only if you skipped them earlier:
 
@@ -50,9 +50,9 @@ Done when: A6, A7, B6 and B7 are charted and none of these treasures is left.
 :::step{#28-sea-chart-and-last-salvage-west kind=collect priority=optional est=8m collects="tc-35,tc-28,tc-08" at="Around Greatfish Isle"}
 ### Raise the western treasures and chart the squares
 1. Warp to **Greatfish Isle** (B4).
-2. **Islet of Steel** (B5), one square south: **Treasure Chart 35**, a Silver Rupee.
-3. **Needle Rock Isle** (A5), one square west: **Treasure Chart 28**, a Silver Rupee.
-4. **Western Fairy Island** (A3), two squares north: **Treasure Chart 8**, a Silver Rupee.
+2. **Islet of Steel** (B5), one square south: **[Treasure Chart 35](db:treasure-charts/tc-35)**, a Silver Rupee.
+3. **Needle Rock Isle** (A5), one square west: **[Treasure Chart 28](db:treasure-charts/tc-28)**, a Silver Rupee.
+4. **Western Fairy Island** (A3), two squares north: **[Treasure Chart 8](db:treasure-charts/tc-08)**, a Silver Rupee.
 5. Feed the Fishman in any blank square of A2, A3, A4, A5, B3, B4, B5, C4 and C5 on the way.
 
 Done when: those nine squares are charted and none of these three treasures is left.
@@ -62,10 +62,10 @@ Done when: those nine squares are charted and none of these three treasures is l
 
 :::step{#28-sea-chart-and-last-salvage-north-west kind=collect priority=optional est=15m collects="tc-18,tc-42,tc-25,tc-29" at="A loop from Windfall"}
 ### Raise the north-west treasures and chart the squares
-1. Warp to **Windfall Island** (D2): **Treasure Chart 18** (a Green Rupee, worth 1).
-2. **Gale Isle** (D1), one square north: **Treasure Chart 42**, an Orange Rupee.
-3. **Forsaken Fortress** (A1), three squares west: **Treasure Chart 25**, a Silver Rupee. Stay outside the fortress walls.
-4. **Mother & Child Isles** (B2), one square south-east of the fortress: **Treasure Chart 29**, a Silver Rupee.
+1. Warp to **Windfall Island** (D2): **[Treasure Chart 18](db:treasure-charts/tc-18)** (a Green Rupee, worth 1).
+2. **Gale Isle** (D1), one square north: **[Treasure Chart 42](db:treasure-charts/tc-42)**, an Orange Rupee.
+3. **Forsaken Fortress** (A1), three squares west: **[Treasure Chart 25](db:treasure-charts/tc-25)**, a Silver Rupee. Stay outside the fortress walls.
+4. **Mother & Child Isles** (B2), one square south-east of the fortress: **[Treasure Chart 29](db:treasure-charts/tc-29)**, a Silver Rupee.
 5. Feed the Fishman in any blank square of A1, B1, C1, D1, E1, B2, C2, D2, C3 and D3.
 
 Catch-up, only for charts whose chest you left earlier:
@@ -83,12 +83,12 @@ Done when: those ten squares are charted and none of these treasures is left.
 
 ::::step{#28-sea-chart-and-last-salvage-chart-46 kind=collect priority=optional est=12m collects="tc-46" at="Pawprint Isle's toe isle"}
 ### Win Treasure Chart 46 in the Wizzrobe cave
-**Prep:** four full bottles (soup, two fairies, a Blue Potion), full arrows. Save before you go in; this cave has no checkpoint.
+**Prep:** four full bottles (soup, two fairies, a Blue Potion), full arrows. Save on the toe isle before you drop in; this cave has no checkpoint.
 
 1. Warp to **Dragon Roost Island** (F2) and sail one square west to **Pawprint Isle** (E2).
 2. Next to the main island is a row of four tiny "toe" isles. Of the two middle ones, the left one has a cactus-like tree: **Hookshot** it from the boat.
 3. Drop into the hole on that isle.
-4. Walk to the middle of the room to start the fight. When every enemy is gone, a chest appears in the middle: **Treasure Chart 46**. Leave through the warp by the entrance.
+4. Walk to the middle of the room to start the fight. When every enemy is gone, a chest appears in the middle: **[Treasure Chart 46](db:treasure-charts/tc-46)**. Leave through the warp by the entrance.
 
 :::threats
 - **Summoning Wizzrobes** (the yellow kind) appear one, then three more: each keeps calling in other monsters while it lives, so the room fills up fast.
@@ -99,7 +99,7 @@ Done when: those ten squares are charted and none of these treasures is left.
 1. Shoot or Hookshot each Summoning Wizzrobe the moment it appears; ignore its summons until it's dead.
 2. Back into a corner so summons come from one side, and Hurricane Spin when they bunch.
 3. Drink the soup when the three-Wizzrobe wave starts.
-4. A Game Over here: quit Cemu and reload; the cave starts fresh.
+4. If you're out of fairies and losing, quit Cemu with a long press of **L5**, relaunch and load the save you made before dropping in: you start on Pawprint Isle and the cave starts fresh.
 :::
 
 Done when: Treasure Chart 46 is in your chart list.
@@ -109,16 +109,16 @@ Done when: Treasure Chart 46 is in your chart list.
 ### Take Treasure Chart 44 from Star Belt's sea platform
 1. Sail to **Star Belt Archipelago** (G3), one square south-east of Dragon Roost.
 2. Sail to the single **sea platform** and climb its ladder.
-3. Open the chest: **Treasure Chart 44**.
+3. Open the chest: **[Treasure Chart 44](db:treasure-charts/tc-44)**.
 
 Done when: Treasure Chart 44 is in your chart list.
 :::
 
 :::step{#28-sea-chart-and-last-salvage-north-east kind=collect priority=optional est=10m collects="tc-27,tc-34,tc-36" at="Around Dragon Roost"}
 ### Raise the north-east treasures and chart the squares
-1. **Star Belt Archipelago** (G3): **Treasure Chart 27**, a Silver Rupee.
-2. **Bird's Peak Rock** (G5), two squares south: **Treasure Chart 36**, a Silver Rupee.
-3. **Eastern Triangle Island** (F4): **Treasure Chart 34**, a Silver Rupee.
+1. **Star Belt Archipelago** (G3): **[Treasure Chart 27](db:treasure-charts/tc-27)**, a Silver Rupee.
+2. **Bird's Peak Rock** (G5), two squares south: **[Treasure Chart 36](db:treasure-charts/tc-36)**, a Silver Rupee.
+3. **Eastern Triangle Island** (F4): **[Treasure Chart 34](db:treasure-charts/tc-34)**, a Silver Rupee.
 4. Feed the Fishman in any blank square of F1, G1, E2, F2, G2, E3, F3, G3, F4, G4 and G5.
 
 Catch-up, only for charts whose chest you left earlier:
@@ -135,8 +135,8 @@ Done when: those eleven squares are charted and none of these treasures is left.
 
 :::step{#28-sea-chart-and-last-salvage-centre kind=collect priority=optional est=7m collects="tc-44,tc-01" at="Around the tower"}
 ### Raise the treasures around the Tower of the Gods
-1. Warp to the **Tower of the Gods** (E4) and sail one square south-west to **Southern Triangle Island** (D5): **Treasure Chart 44**, an Orange Rupee.
-2. **Private Oasis** (E5), one square east: **Treasure Chart 1**, a Silver Rupee.
+1. Warp to the **Tower of the Gods** (E4) and sail one square south-west to **Southern Triangle Island** (D5): **[Treasure Chart 44](db:treasure-charts/tc-44)**, an Orange Rupee.
+2. **Private Oasis** (E5), one square east: **[Treasure Chart 1](db:treasure-charts/tc-01)**, a Silver Rupee.
 3. Feed the Fishman in any blank square of D4, E4, D5, E5 and F5.
 
 Catch-up, only for charts whose chest you left earlier:
@@ -151,10 +151,10 @@ Done when: those five squares are charted and none of these treasures is left.
 
 :::step{#28-sea-chart-and-last-salvage-south kind=collect priority=optional est=10m collects="tc-40,tc-16,tc-17" at="Around Southern Fairy Island"}
 ### Raise the southern treasures and chart the squares
-1. Warp to **Southern Fairy Island** (D6). No **Treasure Chart 40** yet? Sink the cannons on the island's **sea platforms**, climb up and open the chests that appear: one holds the chart.
+1. Warp to **Southern Fairy Island** (D6). No **[Treasure Chart 40](db:treasure-charts/tc-40)** yet? Sink the cannons on the island's **sea platforms**, climb up and open the chests that appear: one holds the chart.
 2. **Headstone Island** (C7), one square south-west: **Treasure Chart 40**, a Silver Rupee.
-3. **Shark Island** (C6), one square north: **Treasure Chart 16**, a Silver Rupee.
-4. **Ice Ring Isle** (E6), two squares east: **Treasure Chart 17**, a Silver Rupee.
+3. **Shark Island** (C6), one square north: **[Treasure Chart 16](db:treasure-charts/tc-16)**, a Silver Rupee.
+4. **Ice Ring Isle** (E6), two squares east: **[Treasure Chart 17](db:treasure-charts/tc-17)**, a Silver Rupee.
 5. Catch-up: **Angular Isles** (E7), one square south: **Treasure Chart 15**, a **Piece of Heart**, only if you skipped [phase 8's salvage](step:08-eastern-sea-and-double-magic-angular-isles).
 6. Feed the Fishman in any blank square of C6, D6, C7, E6, E7, F6, F7, G6 and G7 (G6 and G7 are east of Forest Haven).
 
@@ -165,7 +165,7 @@ Done when: those squares are charted and none of these treasures is left.
 ### Raise the last Piece of Heart at Two-Eye Reef
 1. Warp to **Southern Fairy Island** (D6) and sail one square south to **Two-Eye Reef** (D7).
 2. If the reef's cannons fire while you line up, sink the ones in range first.
-3. Open **Treasure Chart 46** and raise the chest: a **Piece of Heart**.
+3. Open **[Treasure Chart 46](db:treasure-charts/tc-46)** and raise the chest: a **Piece of Heart**.
 4. Feed this square's Fishman if D7 is still blank.
 
 Done when: the Piece of Heart is yours.

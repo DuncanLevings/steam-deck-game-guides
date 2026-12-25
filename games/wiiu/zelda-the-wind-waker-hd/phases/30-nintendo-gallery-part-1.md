@@ -11,7 +11,7 @@ Check which figurines are still missing, then photograph the people of Dragon Ro
 
 :::step{#30-nintendo-gallery-part-1-check-gallery kind=info priority=recommended est=10m learn="hb:09-picto-box-and-gallery#carlov-and-the-figurines,hb:09-picto-box-and-gallery#photo-deadlines,hb:06-sailing-and-songs#warping" at="On arrival"}
 ### Check the gallery for empty pedestals
-1. Play the **Ballad of Gales** and warp to **Forest Haven** (F6). Sail to the small round island just north of it and climb down the **gallery hatch**.
+1. Play the **Ballad of Gales** and warp to **Forest Haven** (F6). Reach the tall islet just north of it as in [phase 08](step:08-eastern-sea-and-double-magic-open-gallery) (glide from Forest Haven's second-highest ledge) and drop through the **gallery hatch**.
 2. Hand **Carlov** any figurine-ready pictographs you still carry (the gold Carlov mark in the Picto Box shows which ones he'll take). Then delete the rest, so all **12 Picto Box slots** are free.
 3. Walk through all seven rooms and note the empty pedestals. The checklist names the rooms by letter:
    - **Room A**, Great Sea: 24 pedestals, the last one is the final Link and King of Red Lions statue.
@@ -22,14 +22,14 @@ Check which figurines are still missing, then photograph the people of Dragon Ro
    - **Room F**, Dragon Roost: 18.
    - **Room G**, Forest Haven: 14.
 4. Eight figurines come only from **Lenzo's seven Legendary Pictographs** (next phase): Jabun, Laruto, Fado, the Great Fairy, the Queen of Fairies, the King of Hyrule (who also brings Princess Zelda) and Ganondorf. Leave those pedestals for then.
-5. Some photos could only be taken earlier: **Kogoli**, **Zephos & Cyclos**, the **Helmaroc King**, the masked **Wizzrobe**, **Tetra** (with her six crew), and the **Big Octo** once all six are dead. If any of these is still empty, that room can't be finished on this file and the final statue is out of reach. Carry on with the rest anyway.
+5. Some photos could only be taken earlier: **Kogoli**, **Zephos & Cyclos**, the **Helmaroc King**, the masked **Wizzrobe**, **Tetra** (with her six crew), and the **Big Octo** once all six are dead. If any of these is still empty, that room can't be finished on this file and the final statue is out of reach. Carry on with the rest anyway. **Makar** and **Medli** can now be found only in their temples' boss chambers; the Forest Haven and Dragon Roost steps below say how to reach them.
 
 How a batch works: fill up to 12 slots, warp here, show them all to Carlov, go outside and play the **Song of Passing** twice (night, then morning), then come back in. Carlov points you to the rooms where the new figurines stand.
 
 Done when: you know which pedestals are empty and your Picto Box is empty.
 :::
 
-:::step{#30-nintendo-gallery-part-1-forest-haven kind=collect priority=optional est=10m collects="gallery-room-g" learn="hb:09-picto-box-and-gallery#the-picto-box" at="Gallery and Forest Haven" ifSkipped="Room G stays incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue" verify="Makar now stays at the Wind Temple after becoming the sage. Whether he can still be photographed there for the gallery is unchecked; no source covers a late photo of him. To be confirmed while playing"}
+:::step{#30-nintendo-gallery-part-1-forest-haven kind=collect priority=optional est=10m collects="gallery-room-g" learn="hb:09-picto-box-and-gallery#the-picto-box" at="Gallery and Forest Haven" ifSkipped="Room G stays incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue"}
 ### Photograph Forest Haven's residents
 Room G (Forest Haven) needs these. Skip anyone whose pedestal is already filled.
 
@@ -37,7 +37,7 @@ Room G (Forest Haven) needs these. Skip anyone whose pedestal is already filled.
 2. **Manny**: the red-haired young man by the gallery hatch or inside the gallery.
 3. **Deku Tree**: inside Forest Haven, photographed from the water in front of his face.
 4. **Hollo**: in his potion shop inside Forest Haven.
-5. **Makar**: if his pedestal is empty, sail to **Gale Isle** (D1) and photograph him inside the **Wind Temple**, where he stays after becoming the sage.
+5. **Makar**: only if his pedestal is empty (you'll normally have photographed him in [phase 23](step:23-wind-temple-makar)). After becoming the sage he is found only in the Wind Temple's boss chamber, and a photo of him there counts. Sail to **Gale Isle** (D1), go in through the temple entrance, use the warp pots and walk back through the boss door.
 6. While inside Forest Haven, take the monsters room's local subjects if missing: a **Boko Baba** (red bud plants), an **Octorok** in the water, a **Peahat** and any **ChuChu**.
 
 The eight Korok islands and Fado come in the next phase.
@@ -47,7 +47,7 @@ Done when: every Forest Haven resident and monster you still needed is in the Pi
 
 ::area[Dragon Roost and the Flight Control Platform]{ends="you warp to Windfall"}
 
-:::step{#30-nintendo-gallery-part-1-dragon-roost kind=collect priority=optional est=15m collects="gallery-room-f" learn="hb:09-picto-box-and-gallery#the-picto-box" at="Rito Aerie, the summit and the platform" ifSkipped="Room F stays incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue" verify="Medli now stays at the Earth Temple after becoming the sage. Whether she can still be photographed there for the gallery is unchecked. To be confirmed while playing"}
+:::step{#30-nintendo-gallery-part-1-dragon-roost kind=collect priority=optional est=15m collects="gallery-room-f" learn="hb:09-picto-box-and-gallery#the-picto-box" at="Rito Aerie, the summit and the platform" ifSkipped="Room F stays incomplete, so the final statue is out of reach." affects="33-the-final-battle-statue"}
 ### Photograph the Rito and the bird-men
 Warp to **Dragon Roost Island** (F2). Room F (Dragon Roost) needs:
 
@@ -56,7 +56,7 @@ Warp to **Dragon Roost Island** (F2). Room F (Dragon Roost) needs:
 3. **Basht & Bisht**: either of the two guard posts on the aerie (one photo gives both).
 4. Outside: **Ilari** on a high ledge near the post office, and **Komali** on the walkways around the aerie.
 5. **Valoo**: from the summit, or from the boat on the island's north side, so his head and body fit in the frame.
-6. **Medli**: if her pedestal is empty, photograph her inside the **Earth Temple** on Headstone Island (C7), where she stays after becoming the sage.
+6. **Medli**: only if her pedestal is empty (you'll normally have photographed her in [phase 22](step:22-earth-temple-medli)). After becoming the sage she is found only in the Earth Temple's boss chamber, and a photo of her there counts. Sail to **Headstone Island** (C7), go in through the temple entrance, use the warp pots and walk back through the boss door.
 7. Sail one square east to the **Flight Control Platform** (G2): photograph both brothers in bird costumes, **Obli** and **Willi** (one runs the contest at the top, the other takes the fee).
 8. Monsters if missing: a **Kargaroc** (big birds round the island peaks) and a **Seahat** (flying fish at sea near the platform).
 

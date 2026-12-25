@@ -25,7 +25,7 @@ Done when: you've made a Blue Potion with Hollo, or bottled another potion or fa
 1. Use the **Baba Buds** inside Forest Haven to climb as you did for the Deku Leaf, then keep going up to the **highest ledge** along the outside wall. It takes a couple of committed launches and glides.
 2. Go out through the doorway on that ledge. A short scene shows a **round islet** far below with a chest on it.
 3. Play the **Wind's Requiem** and set the wind towards the islet (south-east). Glide down and turn the camera until you can see your shadow.
-4. Let go of the leaf as soon as your shadow is over the islet, and open the chest: **Treasure Chart 3**.
+4. Let go of the leaf as soon as your shadow is over the islet, and open the chest: **[Treasure Chart 3](db:treasure-charts/tc-03)**.
 
 Done when: you hold Treasure Chart 3.
 :::
@@ -64,11 +64,11 @@ Done when: you hold the Submarine Chart.
 
 ::::step{#08-eastern-sea-and-double-magic-five-star-submarine kind=collect priority=optional est=6m collects="poh-06,sub-five-star,square-g7" learn="hb:05-combat-and-enemies#enemies-and-their-weak-points" ifSkipped="One Piece of Heart fewer; the submarine stays here all game." at="Square G7"}
 ### Clear the Five-Star submarine for a Piece of Heart
-1. Sail east to **Five-Star Isles (G7)**, a cluster of rock spires. **Kargarocs** (big birds) dive at you near the spires: keep moving. Feed the G7 Fishman.
+1. Sail east to **Five-Star Isles (G7)**, a cluster of rock spires. **Kargarocs** (big birds) dive at you near the spires: keep moving. Feed the G7 Fishman, then save in the boat (**L4** → **Save**); a reload starts you in this square.
 2. Stay clear of the **sea platform** here: its cannons fire at you.
 3. Find the **submarine** in this square. A chest on a raft beside it holds a **Red Rupee**.
 4. Climb onto the submarine and go inside. Beat the **Bokoblins** and **Keese** (see threats).
-5. A ladder drops from the ceiling. Climb it and open the chest: **Piece of Heart**.
+5. A ladder drops from the ceiling. Climb it and open the chest: **[Piece of Heart](db:pieces-of-heart/five-star-isles-submarine-chest)**.
 
 :::threats
 - Several Bokoblins at once, each hitting for double damage.
@@ -79,6 +79,7 @@ Done when: you hold the Submarine Chart.
 1. Back into a corner and let them come to you.
 2. Boomerang the Keese first: one throw can lock onto several.
 3. Grapple each Bokoblin's Joy Pendant, then target and parry or slash one at a time.
+4. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load the save from the boat.
 :::
 
 Done when: you hold the Piece of Heart and G7 is charted.
@@ -93,7 +94,7 @@ Done when: you hold the Piece of Heart and G7 is charted.
 5. Walk along the second level to another movable block. Push it off the edge so it drops to the first level, and hop down onto it.
 6. Stand behind that block and pull it a short way so it lines up with a small recess, then climb onto it.
 7. In front of you is a stack of two movable blocks. Pull the **bottom** one halfway out, climb up to the top and open the chest: **Piece of Heart**.
-8. Back in the boat, open **Treasure Chart 15** on the GamePad's Sea Chart. Its circle is in the sea right beside these isles. Find the ring of light, stop next to it and salvage the chest: **Piece of Heart**.
+8. Back in the boat, open **[Treasure Chart 15](db:treasure-charts/tc-15)** on the GamePad's Sea Chart. Its circle is in the sea right beside these isles. Find the ring of light, stop next to it and salvage the chest: **Piece of Heart**.
 
 Done when: both Pieces of Heart are yours and E7 is charted.
 :::
@@ -112,7 +113,7 @@ Done when: a Big Octo photo with the gold Carlov icon is in your Picto Box.
 
 ::::step{#08-eastern-sea-and-double-magic-two-eye-big-octo kind=boss priority=required est=6m collects="octo-two-eye,fairy-two-eye,gear-double-magic" learn="hb:12-great-fairies-and-upgrades#great-fairies,hb:06-sailing-and-songs#the-boat-and-its-tools" at="Square D7, the whirlpool"}
 ### Defeat the Two-Eye Reef Big Octo for double magic
-**Prep:** at least one full bottle; the Boomerang on a button. You can only use the Boomerang from the boat here.
+**Prep:** at least one full bottle; the Boomerang on a button. You can only use the Boomerang from the boat here. Save before you sail into the gulls (**L4** → **Save**); a reload starts you in this square.
 
 :::threats
 - The whirlpool drags the boat round and in towards its mouth the whole fight.
@@ -124,6 +125,7 @@ Done when: a Big Octo photo with the gold Carlov icon is in your Picto Box.
 1. Stay in the boat and hold the Boomerang. Lock onto its four yellow **eyes** and throw; each eye closes after a few hits.
 2. Keep throwing as fast as the Boomerang returns. Steer gently away from the mouth between throws.
 3. When all four eyes are shut, it sinks. If your hearts get low, drink a potion before the mouth reaches you.
+4. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load your save.
 :::
 
 A **Great Fairy** who was trapped inside appears and doubles your **magic meter**.
@@ -145,14 +147,14 @@ Done when: the platform chest is open.
 ### Chart column E on the way north
 1. Set the wind north and sail up column E, feeding each square's Fishman: **E6** (Ice Ring Isle, a frozen island), **E5** (Private Oasis, a walled island with a locked cabana), **E4** (a ring of stone pillars in open water), **E3** (Eastern Fairy Island).
 2. **E4** may have no Fishman until the Tower of the Gods rises there. If none leaps, move on: phase 16 feeds it.
-3. In **E3**, open **Treasure Chart 3** (from [the Forest Haven ledge](step:08-eastern-sea-and-double-magic-treasure-chart-3)) and salvage its ring of light: a **Silver Rupee (200)**. Your wallet still holds only 500, so if you have over 300, leave it; phase 17 passes here again.
+3. In **E3**, open **[Treasure Chart 3](db:treasure-charts/tc-03)** (from [the Forest Haven ledge](step:08-eastern-sea-and-double-magic-treasure-chart-3)) and salvage its ring of light: a **Silver Rupee (200)**. Your wallet still holds only 500, so if you have over 300, leave it; phase 17 passes here again.
 4. You can't do anything on these islands yet. The Eastern Fairy's fountain needs Bombs.
 5. Avoid the seagull flock in **E5** for now, unless you take the next step.
 
 Done when: E6, E5 and E3 are drawn on your Sea Chart (E4 too if its Fishman showed up), and Treasure Chart 3's chest is up or left for phase 17.
 :::
 
-:::step{#08-eastern-sea-and-double-magic-more-big-octos kind=grind priority=optional est=8m collects="octo-private-oasis,octo-fire-mountain" grants="An Orange Rupee (100) from each of two Big Octos, and both ticked off for 100%." ifSkipped="Nothing changes: these two stay where they are until you come back with the Boomerang." at="Squares E5 and F3"}
+:::step{#08-eastern-sea-and-double-magic-more-big-octos kind=grind priority=optional est=8m collects="octo-private-oasis,octo-fire-mountain" grants="An Orange Rupee (100) from each of two Big Octos, and both ticked off for 100%." ifSkipped="Nothing changes: these two stay where they are until you come back for them." at="Squares E5 and F3"}
 ### Optional: beat the Private Oasis and Fire Mountain Big Octos
 These two have eight eyes each and guard an Orange Rupee. Fight them the same way as the Two-Eye one.
 
@@ -166,7 +168,7 @@ Done when: both Big Octos are beaten and their chests salvaged.
 
 :::step{#08-eastern-sea-and-double-magic-rito-letter kind=collect priority=optional est=2m collects="poh-07" learn="hb:13-minigames-and-side-quests#mail" at="Any postbox"}
 ### Collect the Rito Chieftain's letter
-1. Around now a letter from the **Rito Chieftain** arrives, thanking you for helping his son. It comes with a **Piece of Heart**.
+1. Around now a letter from the **Rito Chieftain** arrives, thanking you for helping his son. It comes with a **[Piece of Heart](db:pieces-of-heart/mailbox-letter-from-komalis-father)**.
 2. Check the next **postbox** you pass. Dragon Roost's, beside the path below the Rito Aerie, is one square from the Bird-Man Contest.
 3. If it's empty, check again on your next island with a postbox.
 
@@ -181,7 +183,7 @@ Done when: you've taken the Piece of Heart from the Rito Chieftain's letter.
 4. Set the wind with the **Wind's Requiem** so it blows from the ramp towards the banner before you pay.
 5. Watch the **updrafts** (spinning columns of air) moving across the course. Jump so you glide straight into one: it lifts you back up. Aim for one or two on the way.
 6. Glide in a straight line; turning sideways slows you down.
-7. Pass the banner and the prize is a **Piece of Heart**. Each later record pays a Purple Rupee.
+7. Pass the banner and the prize is a **[Piece of Heart](db:pieces-of-heart/flight-control-platform-first-prize)**. Each later record pays a Purple Rupee.
 8. If you fall short, pay again; refill magic first if needed.
 
 Done when: you hold the Bird-Man Contest's Piece of Heart.

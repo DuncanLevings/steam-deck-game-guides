@@ -1,0 +1,465 @@
+{
+ "id": "treasure-charts",
+ "entries": [
+  {
+   "id": "tc-01",
+   "name": "Treasure Chart 1",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "square": "E5, Private Oasis",
+   "treasure": "Silver Rupee (200)",
+   "found": "Forbidden Woods: Baba Bud room, high ledge in the south-west corner",
+   "get": "[Detour for Treasure Chart 1 near the entrance](step:07-forest-haven-and-forbidden-woods-treasure-chart-1)",
+   "salvage": "[Raise the treasures around the Tower of the Gods](step:28-sea-chart-and-last-salvage-centre)"
+  },
+  {
+   "id": "tc-02",
+   "name": "Treasure Chart 2",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "square": "B3, Rock Spire",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/rock-spire-sunken-treasure)",
+   "found": "Windfall Island: Maggie's father, for 20 Skull Necklaces",
+   "get": "[Bring Maggie's father 20 Skull Necklaces](step:21-windfall-after-the-fortress-skull-necklaces)",
+   "salvage": "[Raise the hearts at Three-Eye Reef and Rock Spire](step:24-statues-reward-and-hurricane-spin-west-hearts)"
+  },
+  {
+   "id": "tc-03",
+   "name": "Treasure Chart 3",
+   "firstSeen": "08-eastern-sea-and-double-magic",
+   "square": "E3, Eastern Fairy",
+   "treasure": "Silver Rupee (200)",
+   "found": "Forest Haven: small island reached by gliding from the top ledge",
+   "get": "[Glide from the top ledge to Treasure Chart 3](step:08-eastern-sea-and-double-magic-treasure-chart-3)",
+   "salvage": "[Chart column E on the way north](step:08-eastern-sea-and-double-magic-chart-column-e)"
+  },
+  {
+   "id": "tc-04",
+   "name": "Treasure Chart 4",
+   "firstSeen": "14-tingle-statues-and-rock-spire",
+   "square": "D6, Southern Fairy",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/southern-fairy-sunken-treasure)",
+   "found": "Rock Spire Isle: Beedle's special shop ship, 900 Rupees",
+   "get": "[Buy the Bottle, Piece of Heart and Treasure Chart 4 from Beedle](step:14-tingle-statues-and-rock-spire-shop)",
+   "salvage": "[Salvage Treasure Chart 4 for a Piece of Heart](step:17-bow-sweep-tc4-salvage)"
+  },
+  {
+   "id": "tc-05",
+   "name": "Treasure Chart 5",
+   "firstSeen": "23-wind-temple",
+   "square": "G4, Thorned Fairy",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/thorned-fairy-sunken-treasure)",
+   "found": "Wind Temple: east basement, beat every enemy",
+   "get": "[Clear the east basement for Treasure Chart 5](step:23-wind-temple-basement-chart)",
+   "salvage": "[Raise the hearts at Bomb Island and Thorned Fairy Island](step:24-statues-reward-and-hurricane-spin-bomb-and-thorned)"
+  },
+  {
+   "id": "tc-06",
+   "name": "Treasure Chart 6",
+   "firstSeen": "15-tower-of-the-gods",
+   "square": "D4, Six-Eye Reef",
+   "treasure": "Silver Rupee (200)",
+   "found": "Tower of the Gods: behind the bars in the compass room, shoot the eye plaque",
+   "get": "[Optional: Fetch Treasure Chart 6 and an east-wing Joy Pendant](step:15-tower-of-the-gods-tc6)",
+   "salvage": "[Salvage Treasure Chart 6 at Six-Eye Reef](step:16-hyrule-and-cyclos-six-eye-salvage)"
+  },
+  {
+   "id": "tc-07",
+   "name": "Treasure Chart 7",
+   "firstSeen": "03-windfall-island",
+   "square": "B1, Star Island",
+   "treasure": "Silver Rupee (200)",
+   "found": "Windfall Island: Squid-Hunt game, second prize",
+   "get": "[Win Squid-Hunt for a Piece of Heart and two charts](step:03-windfall-island-squid-hunt)",
+   "salvage": "[Clear Star Island's cave for a Piece of Heart](step:13-western-sea-with-bombs-star-island)"
+  },
+  {
+   "id": "tc-08",
+   "name": "Treasure Chart 8",
+   "firstSeen": "13-western-sea-with-bombs",
+   "square": "A3, Western Fairy",
+   "treasure": "Silver Rupee (200)",
+   "found": "Horseshoe Island: cave chest after the three Mothulas",
+   "get": "[Beat the Mothulas in Horseshoe's cave for Treasure Chart 8](step:13-western-sea-with-bombs-horseshoe-cave)",
+   "salvage": "[Raise the western treasures and chart the squares](step:28-sea-chart-and-last-salvage-west)"
+  },
+  {
+   "id": "tc-09",
+   "name": "Treasure Chart 9",
+   "firstSeen": "09-northern-sea-big-octos",
+   "square": "A7, Horseshoe",
+   "treasure": "Silver Rupee (200)",
+   "found": "Crescent Moon Island: in the submarine",
+   "get": "[Clear the Crescent Moon submarine for Treasure Chart 9](step:09-northern-sea-big-octos-crescent-moon-submarine)",
+   "salvage": "[Sink three Deku Nuts on Horseshoe Island for Treasure Chart 28](step:13-western-sea-with-bombs-horseshoe-golf)"
+  },
+  {
+   "id": "tc-10",
+   "name": "Treasure Chart 10",
+   "firstSeen": "09-northern-sea-big-octos",
+   "square": "C3, Tingle Island",
+   "treasure": "Silver Rupee (200)",
+   "found": "Crescent Moon Island: on the highest point, guarded by two Blue ChuChus",
+   "get": "[Take Treasure Chart 10 from Crescent Moon Island](step:09-northern-sea-big-octos-crescent-moon-chart)",
+   "salvage": "[Salvage Treasure Chart 10's Silver Rupee](step:09-northern-sea-big-octos-tingle-salvage)"
+  },
+  {
+   "id": "tc-11",
+   "name": "Treasure Chart 11",
+   "firstSeen": "05-dragon-roost-cavern",
+   "square": "E1, Crescent Moon",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/crescent-moon-sunken-treasure)",
+   "found": "Dragon Roost Cavern: north alcove across the wide gap, reached with the Grappling Hook",
+   "get": "[Warp down for Treasure Chart 11](step:05-dragon-roost-cavern-treasure-chart-11)",
+   "salvage": "[Salvage Treasure Chart 11's Piece of Heart](step:09-northern-sea-big-octos-crescent-moon-salvage)"
+  },
+  {
+   "id": "tc-12",
+   "name": "Treasure Chart 12",
+   "firstSeen": "22-earth-temple",
+   "square": "B6, Five-Eye Reef",
+   "treasure": "Silver Rupee (200)",
+   "found": "Earth Temple: west crypt, beat the three Stalfos",
+   "get": "[Beat the three crypt Stalfos for Treasure Chart 12](step:22-earth-temple-stalfos-chart)",
+   "salvage": "[Raise the south-west treasures and chart the squares](step:28-sea-chart-and-last-salvage-south-west)"
+  },
+  {
+   "id": "tc-13",
+   "name": "Treasure Chart 13",
+   "firstSeen": "19-reef-fortresses",
+   "square": "G1, Overlook",
+   "treasure": "Secret Cave Chart",
+   "found": "Two-Eye Reef: chest on a pillar once every cannon and gunboat is sunk",
+   "get": "[Clear Two-Eye Reef for Treasure Chart 13](step:19-reef-fortresses-two-eye)",
+   "salvage": "[Raise the Secret Cave Chart off Overlook Island](step:26-shard-caves-and-ghost-ship-secret-cave-chart)"
+  },
+  {
+   "id": "tc-14",
+   "name": "Treasure Chart 14",
+   "firstSeen": "13-western-sea-with-bombs",
+   "square": "E4, Tower of the Gods",
+   "treasure": "Silver Rupee (200)",
+   "found": "Headstone Island: in the Bombchu submarine",
+   "get": "[Clear the Bombchu submarine for Treasure Chart 14](step:13-western-sea-with-bombs-headstone-sub)",
+   "salvage": "[Salvage Treasure Chart 14 and restock at the tower](step:16-hyrule-and-cyclos-tower-salvage)"
+  },
+  {
+   "id": "tc-15",
+   "name": "Treasure Chart 15",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "square": "E7, Angular",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/angular-sunken-treasure)",
+   "found": "Forbidden Woods: basement side room, inside the central platform once a bomb clears the flower",
+   "get": "[Take Treasure Chart 15 from the basement's side room](step:07-forest-haven-and-forbidden-woods-treasure-chart-15)",
+   "salvage": "[Solve the Angular Isles blocks and salvage Treasure Chart 15](step:08-eastern-sea-and-double-magic-angular-isles)"
+  },
+  {
+   "id": "tc-16",
+   "name": "Treasure Chart 16",
+   "firstSeen": "17-bow-sweep",
+   "square": "C6, Shark Island",
+   "treasure": "Silver Rupee (200)",
+   "found": "Seven-Star Isles: south sea platform, after the Wizzrobes",
+   "get": "[Beat the Wizzrobes on the Seven-Star platforms for Treasure Chart 16](step:17-bow-sweep-seven-star)",
+   "salvage": "[Raise the southern treasures and chart the squares](step:28-sea-chart-and-last-salvage-south)"
+  },
+  {
+   "id": "tc-17",
+   "name": "Treasure Chart 17",
+   "firstSeen": "10-windfall-second-visit",
+   "square": "E6, Ice Ring",
+   "treasure": "Silver Rupee (200)",
+   "found": "Spectacle Island: cannon game, second prize",
+   "get": "[Win the Spectacle Island cannon game twice](step:10-windfall-second-visit-spectacle-cannon)",
+   "salvage": "[Raise the southern treasures and chart the squares](step:28-sea-chart-and-last-salvage-south)"
+  },
+  {
+   "id": "tc-18",
+   "name": "Treasure Chart 18",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "square": "D2, Windfall",
+   "treasure": "Green Rupee (1)",
+   "found": "Windfall Island: night auction",
+   "get": "[Win the auction's remaining lots](step:21-windfall-after-the-fortress-auction)",
+   "salvage": "[Raise the north-west treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-west)"
+  },
+  {
+   "id": "tc-19",
+   "name": "Treasure Chart 19",
+   "firstSeen": "19-reef-fortresses",
+   "square": "G2, Flight Control",
+   "treasure": "Island Hearts Chart",
+   "found": "Four-Eye Reef: chest on a pillar once every cannon and gunboat is sunk",
+   "get": "[Clear Four-Eye Reef for Treasure Chart 19](step:19-reef-fortresses-four-eye)",
+   "salvage": "[Raise the Island Hearts Chart and check for missed hearts](step:24-statues-reward-and-hurricane-spin-island-hearts)"
+  },
+  {
+   "id": "tc-20",
+   "name": "Treasure Chart 20",
+   "firstSeen": "22-earth-temple",
+   "square": "F5, Bomb Island",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/bomb-island-sunken-treasure)",
+   "found": "Earth Temple: Floormaster fog room, beat all six Floormasters",
+   "get": "[Take the key and Treasure Chart 20 from the Floormaster fog](step:22-earth-temple-fog-room)",
+   "salvage": "[Raise the hearts at Bomb Island and Thorned Fairy Island](step:24-statues-reward-and-hurricane-spin-bomb-and-thorned)"
+  },
+  {
+   "id": "tc-21",
+   "name": "Treasure Chart 21",
+   "firstSeen": "19-reef-fortresses",
+   "square": "C4, Cyclops Reef",
+   "treasure": "Light Ring Chart",
+   "found": "Cyclops Reef: chest on a pillar once every cannon and gunboat is sunk",
+   "get": "[Clear Cyclops Reef for Treasure Chart 21](step:19-reef-fortresses-cyclops)",
+   "salvage": "[Raise the Octo Chart and the Light Ring Chart](step:24-statues-reward-and-hurricane-spin-octo-and-light-ring)"
+  },
+  {
+   "id": "tc-22",
+   "name": "Treasure Chart 22",
+   "firstSeen": "10-windfall-second-visit",
+   "square": "C2, Spectacle",
+   "treasure": "Silver Rupee (200)",
+   "found": "Northern Fairy Island: in the submarine",
+   "get": "[Swing over the Moblins in the Northern Fairy submarine](step:10-windfall-second-visit-northern-fairy-submarine)",
+   "salvage": "[Salvage Treasure Chart 22's Silver Rupee](step:10-windfall-second-visit-spectacle-salvage)"
+  },
+  {
+   "id": "tc-23",
+   "name": "Treasure Chart 23",
+   "firstSeen": "03-windfall-island",
+   "square": "A6, Diamond Steppe",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/diamond-steppe-sunken-treasure)",
+   "found": "Windfall Island: Squid-Hunt game, win in under 20 shots",
+   "get": "[Win Squid-Hunt for a Piece of Heart and two charts](step:03-windfall-island-squid-hunt)",
+   "salvage": "[Salvage Treasure Chart 23 for a Piece of Heart](step:13-western-sea-with-bombs-diamond-steppe-salvage)"
+  },
+  {
+   "id": "tc-24",
+   "name": "Treasure Chart 24",
+   "firstSeen": "10-windfall-second-visit",
+   "square": "C1, Northern Fairy",
+   "treasure": "Silver Rupee (200)",
+   "found": "Windfall Island: a photo of Pompie and Vera's secret meeting",
+   "get": "[Photograph Lenzo with Minenco for Pompie and Vera](step:10-windfall-second-visit-lenzo-and-minenco)",
+   "salvage": "[Salvage Treasure Chart 24's Silver Rupee](step:10-windfall-second-visit-northern-fairy-salvage)"
+  },
+  {
+   "id": "tc-25",
+   "name": "Treasure Chart 25",
+   "firstSeen": "27-triforce-charts",
+   "square": "A1, Forsaken Fortress",
+   "treasure": "Silver Rupee (200)",
+   "found": "Cliff Plateau Isles: top of the big isle, through the cave",
+   "get": "[Take Treasure Chart 25 through the Cliff Plateau cave](step:27-triforce-charts-chart-25)",
+   "salvage": "[Raise the north-west treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-west)"
+  },
+  {
+   "id": "tc-26",
+   "name": "Treasure Chart 26",
+   "firstSeen": "19-reef-fortresses",
+   "square": "D3, Northern Triangle",
+   "treasure": "Octo Chart",
+   "found": "Six-Eye Reef: chest on a pillar once every cannon and gunboat is sunk",
+   "get": "[Clear Six-Eye Reef for Treasure Chart 26](step:19-reef-fortresses-six-eye)",
+   "salvage": "[Raise the Octo Chart and the Light Ring Chart](step:24-statues-reward-and-hurricane-spin-octo-and-light-ring)"
+  },
+  {
+   "id": "tc-27",
+   "name": "Treasure Chart 27",
+   "firstSeen": "25-cabana-and-savage-labyrinth",
+   "square": "G3, Star Belt",
+   "treasure": "Silver Rupee (200)",
+   "found": "Private Oasis: above the waterfall",
+   "get": "[Take Treasure Chart 27 above the waterfall](step:25-cabana-and-savage-labyrinth-chart-27)",
+   "salvage": "[Raise the north-east treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-east)"
+  },
+  {
+   "id": "tc-28",
+   "name": "Treasure Chart 28",
+   "firstSeen": "13-western-sea-with-bombs",
+   "square": "A5, Needle Rock",
+   "treasure": "Silver Rupee (200)",
+   "found": "Horseshoe Island: the golf puzzle",
+   "get": "[Sink three Deku Nuts on Horseshoe Island for Treasure Chart 28](step:13-western-sea-with-bombs-horseshoe-golf)",
+   "salvage": "[Raise the western treasures and chart the squares](step:28-sea-chart-and-last-salvage-west)"
+  },
+  {
+   "id": "tc-29",
+   "name": "Treasure Chart 29",
+   "firstSeen": "10-windfall-second-visit",
+   "square": "B2, Mother & Child",
+   "treasure": "Silver Rupee (200)",
+   "found": "Windfall Island: hidden room above Lenzo's shop",
+   "get": "[Glide into the hidden room above Lenzo's shop](step:10-windfall-second-visit-lenzos-attic)",
+   "salvage": "[Raise the north-west treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-west)"
+  },
+  {
+   "id": "tc-30",
+   "name": "Treasure Chart 30",
+   "firstSeen": "15-tower-of-the-gods",
+   "square": "E2, Pawprint",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/pawprint-sunken-treasure)",
+   "found": "Tower of the Gods: behind the scale room's cracked west wall, wind symbol and two Armos Knights",
+   "get": "[Bomb the scale room's west wall for Treasure Chart 30](step:15-tower-of-the-gods-tc30)",
+   "salvage": "[Salvage Treasure Chart 30 for a Piece of Heart](step:17-bow-sweep-pawprint)"
+  },
+  {
+   "id": "tc-31",
+   "name": "Treasure Chart 31",
+   "firstSeen": "10-windfall-second-visit",
+   "square": "F6, Forest Haven",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/forest-haven-sunken-treasure)",
+   "found": "Windfall Island: Kamo, for a photo of the full moon",
+   "get": "[Photograph the full moon for Kamo](step:10-windfall-second-visit-kamo)",
+   "salvage": "[Raise the treasures around Forest Haven](step:24-statues-reward-and-hurricane-spin-forest-haven-loop)"
+  },
+  {
+   "id": "tc-32",
+   "name": "Treasure Chart 32",
+   "firstSeen": "19-reef-fortresses",
+   "square": "F7, Boating Course",
+   "treasure": "Sea Hearts Chart",
+   "found": "Three-Eye Reef: chest on a pillar once every cannon and gunboat is sunk",
+   "get": "[Clear Three-Eye Reef for Treasure Chart 32](step:19-reef-fortresses-three-eye)",
+   "salvage": "[Raise the treasures around Forest Haven](step:24-statues-reward-and-hurricane-spin-forest-haven-loop)"
+  },
+  {
+   "id": "tc-33",
+   "name": "Treasure Chart 33",
+   "firstSeen": "10-windfall-second-visit",
+   "square": "G7, Five-Star",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/five-star-sunken-treasure)",
+   "found": "Windfall Island: Minenco, for her Miss Windfall photo",
+   "get": "[Show Minenco her own photo](step:10-windfall-second-visit-minenco)",
+   "salvage": "[Raise the treasures around Forest Haven](step:24-statues-reward-and-hurricane-spin-forest-haven-loop)"
+  },
+  {
+   "id": "tc-34",
+   "name": "Treasure Chart 34",
+   "firstSeen": "06-first-open-sea",
+   "square": "F4, Eastern Triangle",
+   "treasure": "Silver Rupee (200)",
+   "found": "Great Sea: gift from the Salvage Corp.",
+   "get": "[Talk to the Salvage Corp. when you meet them](step:06-first-open-sea-salvage-corp)",
+   "salvage": "[Raise the north-east treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-east)"
+  },
+  {
+   "id": "tc-35",
+   "name": "Treasure Chart 35",
+   "firstSeen": "23-wind-temple",
+   "square": "B5, Islet of Steel",
+   "treasure": "Silver Rupee (200)",
+   "found": "Wind Temple: stone panel room, break every panel and beat the enemies",
+   "get": "[Take the key and Treasure Chart 35 from the stone panels](step:23-wind-temple-key-and-chart)",
+   "salvage": "[Raise the western treasures and chart the squares](step:28-sea-chart-and-last-salvage-west)"
+  },
+  {
+   "id": "tc-36",
+   "name": "Treasure Chart 36",
+   "firstSeen": "20-fire-and-ice-arrows",
+   "square": "G5, Bird's Peak",
+   "treasure": "Silver Rupee (200)",
+   "found": "Ice Ring Isle: chest frozen in ice, melted with a Fire Arrow",
+   "get": "[Thaw Ice Ring Isle for the Iron Boots and Treasure Chart 36](step:20-fire-and-ice-arrows-ice-ring)",
+   "salvage": "[Raise the north-east treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-east)"
+  },
+  {
+   "id": "tc-37",
+   "name": "Treasure Chart 37",
+   "firstSeen": "14-tingle-statues-and-rock-spire",
+   "square": "F3, Fire Mountain",
+   "treasure": "Silver Rupee (200)",
+   "found": "Rock Spire Isle: cave chest, light the two torches",
+   "get": "[Bomb across the spires to the cave for Treasure Chart 37](step:14-tingle-statues-and-rock-spire-cave)",
+   "salvage": "[Salvage Treasure Chart 37 by Fire Mountain](step:17-bow-sweep-fire-mountain-salvage)"
+  },
+  {
+   "id": "tc-38",
+   "name": "Treasure Chart 38",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "square": "A4, Three-Eye",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/three-eye-sunken-treasure)",
+   "found": "Windfall Island: night auction",
+   "get": "[Win the auction's remaining lots](step:21-windfall-after-the-fortress-auction)",
+   "salvage": "[Raise the hearts at Three-Eye Reef and Rock Spire](step:24-statues-reward-and-hurricane-spin-west-hearts)"
+  },
+  {
+   "id": "tc-39",
+   "name": "Treasure Chart 39",
+   "firstSeen": "05-dragon-roost-cavern",
+   "square": "F2, Dragon Roost",
+   "treasure": "Silver Rupee (200)",
+   "found": "Dragon Roost Cavern: pot-shelf room, light the torch on the west side",
+   "get": "[Open the blue warp pot and win Treasure Chart 39](step:05-dragon-roost-cavern-treasure-chart-39)",
+   "salvage": "[Feed the first Fishman and haul up your first sunken treasure](step:06-first-open-sea-first-salvage)"
+  },
+  {
+   "id": "tc-40",
+   "name": "Treasure Chart 40",
+   "firstSeen": "17-bow-sweep",
+   "square": "C7, Headstone",
+   "treasure": "Silver Rupee (200)",
+   "found": "Southern Fairy Island: north-west lookout platform chest, once its cannons are gone",
+   "get": "[Clear Southern Fairy's platforms for Treasure Chart 40](step:17-bow-sweep-southern-platforms)",
+   "salvage": "[Raise the southern treasures and chart the squares](step:28-sea-chart-and-last-salvage-south)"
+  },
+  {
+   "id": "tc-41",
+   "name": "Treasure Chart 41",
+   "firstSeen": "19-reef-fortresses",
+   "square": "A2, Four-Eye",
+   "treasure": "Great Fairy Chart",
+   "found": "Five-Eye Reef: chest on a pillar once every cannon is sunk",
+   "get": "[Clear Five-Eye Reef for Treasure Chart 41](step:19-reef-fortresses-five-eye)",
+   "salvage": "[Raise the Great Fairy Chart at Four-Eye Reef](step:24-statues-reward-and-hurricane-spin-great-fairy-chart)"
+  },
+  {
+   "id": "tc-42",
+   "name": "Treasure Chart 42",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "square": "D1, Gale Isle",
+   "treasure": "Orange Rupee (100)",
+   "found": "Windfall Island: the pig minigame",
+   "get": "[Win Dampa's Piggy-Sitting for Treasure Chart 42](step:21-windfall-after-the-fortress-piggy-sitting)",
+   "salvage": "[Raise the north-west treasures and chart the squares](step:28-sea-chart-and-last-salvage-north-west)"
+  },
+  {
+   "id": "tc-43",
+   "name": "Treasure Chart 43",
+   "firstSeen": "28-sea-chart-and-last-salvage",
+   "square": "B7, Outset",
+   "treasure": "Orange Rupee (100)",
+   "found": "Horseshoe Island: north-west sea platform",
+   "get": "[Take Treasure Chart 43 from Horseshoe's sea platforms](step:28-sea-chart-and-last-salvage-chart-43)",
+   "salvage": "[Raise the south-west treasures and chart the squares](step:28-sea-chart-and-last-salvage-south-west)"
+  },
+  {
+   "id": "tc-44",
+   "name": "Treasure Chart 44",
+   "firstSeen": "28-sea-chart-and-last-salvage",
+   "square": "D5, Southern Triangle",
+   "treasure": "Orange Rupee (100)",
+   "found": "Star Belt Archipelago: sea platform",
+   "get": "[Take Treasure Chart 44 from Star Belt's sea platform](step:28-sea-chart-and-last-salvage-chart-44)",
+   "salvage": "[Raise the treasures around the Tower of the Gods](step:28-sea-chart-and-last-salvage-centre)"
+  },
+  {
+   "id": "tc-45",
+   "name": "Treasure Chart 45",
+   "firstSeen": "29-side-quest-sweep",
+   "square": "F1, Seven-Star",
+   "treasure": "Silver Rupee (200)",
+   "found": "Windfall Island: Mrs. Marie, for 40 Joy Pendants",
+   "get": "[Raise Treasure Chart 45's treasure](step:29-side-quest-sweep-chart-45-salvage)",
+   "salvage": "Same step"
+  },
+  {
+   "id": "tc-46",
+   "name": "Treasure Chart 46",
+   "firstSeen": "28-sea-chart-and-last-salvage",
+   "square": "D7, Two-Eye",
+   "treasure": "[Piece of Heart](db:pieces-of-heart/two-eye-sunken-treasure)",
+   "found": "Pawprint Isle: Wizzrobe cave",
+   "get": "[Win Treasure Chart 46 in the Wizzrobe cave](step:28-sea-chart-and-last-salvage-chart-46)",
+   "salvage": "[Raise the last Piece of Heart at Two-Eye Reef](step:28-sea-chart-and-last-salvage-last-heart)"
+  }
+ ]
+}

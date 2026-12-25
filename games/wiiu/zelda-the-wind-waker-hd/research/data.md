@@ -32,6 +32,8 @@ DATA-001. A Cemu Wii U Archive (`.wua`), kept on the owner's D: drive (`D:\Steam
 | `salvage.mjs`, `dungeon_chests.mjs`, `figures.mjs` | sunken treasure per sea square; dungeon chest rooms; gallery pedestals |
 | `find_trip.mjs`, `bc.mjs` | search code for capacity constants and decode the branch around them (DATA-006) |
 | `scan_stages.mjs` | scans every stage and room for chests and item actors in every layer; writes `decoded/item-locations.json` and `decoded/actor-names.json` |
+| `dungeon_rooms.mjs` | each dungeon's `stage.dzs` chests with byte offset, room and item; writes `decoded/dungeon-chest-rooms.json` |
+| `pack_index.py`, `gen_databases.py`, `link_steps.py`, `audit.py` | Stage 5: generate `data/*.json`, add `db:` links to steps, and audit the pack against the data (`audit.md`) |
 
 ## DATA-002: File layout
 
@@ -136,3 +138,25 @@ The `Figure` actors' parameter byte in `figureA_Room0` to `figureG_Room0` gives 
 | G | 83–96 | 14 | Forest Haven |
 
 Used by phases 30–33 and `coverage.json` gallery-room-a to g.
+
+## DATA-011: Photo subjects, labyrinth entry and the Tower of the Gods lift room (Stage 5, 2026-12-25)
+
+Read from every stage and room's actor, path and scene-exit tables (`tools/dump_actors.mjs` → `decoded/all-actors.json`, `tools/dump_scls.mjs` → `decoded/scls.txt`), with the actors' logic from the GameCube decomp [D05].
+
+- **Gohdan** (`Bst`, three records: head and two hands) sits in the plain `ACTR` list of `SirenB_Room0`, so it spawns on every visit. The decomp's create routine never refuses it after the boss is beaten, it is never deleted, and its draw routine registers the head as a photo subject every frame (`dSnap_RegistFig`). Its photo can be taken after the fight and on any later visit.
+- **Medli** (`Md1`): once the Master Sword is half-powered she is created only in `M_DaiB` (Jalhalla's chamber; `M_DaiB_Room0`, all layers). **Makar** (`Cb1`, type 5): once the Master Sword is fully powered he is created only in `kazeB` (Molgera's chamber; `kazeB_Room0`, layers 0 and 1, the day and night layers). Both register as photo subjects whenever drawn.
+- **Savage Labyrinth:** the only scene exit into it is Outset's (`sea_Room44` exit 8 → `Cave09` room 0, spawn 0); room 0's pitfall leads to the first floor, and the rest-floor exits return to room 0. No exit or actor leads deeper: every visit starts at floor 1.
+- **Goddess Tingle Statue:** its chest (`Siren_Stage`, room 6, at 2, 505, −5,556) sits on the lift actor whose path 6 has two identical points (0, 500, −5,650): the one lift that never moves. The moving lifts run on paths 0–5 in two columns at x = ±265, between heights −1,600 and 550.
+- **Loot the Sailor:** his figurine text (US message 14358) says he works at the boating course.
+
+## DATA-012: Lenzo's Legendary Pictographs, the Rock Spire countdown and Tingle's letter (decomp [D05] + US text)
+
+- **Lenzo** picks the subject by the calendar day (`dKy_get_dayofweek`, date mod 7), with his offers in US messages 14202–14208 in this order for days 0–6: King of Hyrule, Ganondorf, Great Fairy, Jabun, Queen of Fairies, Wind Sage, Earth Sage. The moon phase is the same weekday index taken back one day before noon (`dKy_moon_type_chk`); type 0 is the full moon (full-moon salvage and dialogue check type 0). So Ganondorf is offered on the day after a full-moon night, which matches the moon order the guides give.
+- **Rock Spire shop (Beedle type 1):** the first talk sets the countdown flag; each day change adds one to a 0–7 counter (US messages 12101, 12120–12126: seven days down to "closing today"); the next day change sets the remodel flag (12127, "remodeled and reopened"). After the remodel, only slots already bought (Bottle, Piece of Heart, chart; one flag each, set on purchase) are refilled with 30 Bombs, 30 Arrows or a Red Potion; unbought rare items stay.
+- **Tingle's letter:** stocked at the first day change once both the post-Helmaroc flag and the Tingle-rescued flag are set; any postbox holds it; postage `0xC9` = 201 Rupees (matches US text), and if you can't pay it stays in stock.
+
+## DATA-013: HD code checks (`cking.rpx`)
+
+- **Song patterns:** the HD table at `0x1018DBB8` is byte-identical to the decomp's `mMelodyPattern` (beats, then stick directions 1 up, 2 right, 3 down, 4 left, 0 centre): Wind's Requiem 3/4 up-left-right; Ballad of Gales 4/4 down-right-left-up; Command Melody 4/4 left-centre-right-centre; Earth God's Lyric 6/4 down-down-centre-right-left-centre; Wind God's Aria 6/4 up-up-down-right-left-right; Song of Passing 3/4 right-left-down.
+- **Hurricane Spin cost:** at `0x2441A90` the HD code plays the spin voice (sound `0x1059`) and subtracts 2 from the pending magic counter, as the decomp's `procCutRoll_init` does. The meter holds 16 units from the Deku Leaf and 32 after the upgrade [D05 `d_item.cpp`]; the HD meter sizes were not located in the code.
+- **Magic Armor:** HD replaced the magic drain with a Rupee cost (US message 143). The RPX keeps no internal symbols (its symbol table lists imports only), and the routine is new to HD, so the per-hit amount was not found.

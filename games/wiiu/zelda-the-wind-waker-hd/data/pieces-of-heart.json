@@ -1,0 +1,517 @@
+{
+ "id": "pieces-of-heart",
+ "entries": [
+  {
+   "id": "forsaken-fortress-chest-inside-lower-jail-cell",
+   "name": "Forsaken Fortress: Chest in the lower jail cell",
+   "firstSeen": "02-pirate-ship-and-forsaken-fortress",
+   "type": "Piece of Heart",
+   "area": "Forsaken Fortress",
+   "how": "Chest in the lower jail cell; a floor switch under the barrels opens it",
+   "found": "In a chest",
+   "route": "[Get the map and the first Piece of Heart](step:02-pirate-ship-and-forsaken-fortress-map-and-heart-piece)"
+  },
+  {
+   "id": "windfall-island-ivan-catch-killer-bees",
+   "name": "Windfall Island: Find all four Killer Bees in their hide-and-seek game",
+   "firstSeen": "03-windfall-island",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "Find all four Killer Bees in their hide-and-seek game",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Find the Killer Bees for a Piece of Heart](step:03-windfall-island-killer-bees)"
+  },
+  {
+   "id": "windfall-island-battle-squid-first-prize",
+   "name": "Windfall Island: First win at the Squid-Hunt game",
+   "firstSeen": "03-windfall-island",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "First win at the Squid-Hunt game",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Win Squid-Hunt for a Piece of Heart and two charts](step:03-windfall-island-squid-hunt)"
+  },
+  {
+   "id": "pawprint-isle-chu-chu-cave-chest",
+   "name": "Pawprint Isle: Chest at the end of the ChuChu cave under the dome",
+   "firstSeen": "06-first-open-sea",
+   "type": "Piece of Heart",
+   "area": "Pawprint Isle",
+   "how": "Chest at the end of the ChuChu cave under the dome",
+   "found": "In a chest",
+   "route": "[Take the Piece of Heart under Pawprint's dome](step:06-first-open-sea-pawprint-cave)"
+  },
+  {
+   "id": "mailbox-letter-from-baitos-mother",
+   "name": "Dragon Roost Island: Letter from Baito's mother after you sort mail for Koboli and Baito",
+   "firstSeen": "06-first-open-sea",
+   "type": "Piece of Heart",
+   "area": "Dragon Roost Island",
+   "how": "Letter from Baito's mother after you sort mail for Koboli and Baito",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Collect Baito's mother's letter](step:06-first-open-sea-baito-letter)"
+  },
+  {
+   "id": "five-star-isles-submarine-chest",
+   "name": "Five-Star Isles: Chest in the submarine",
+   "firstSeen": "08-eastern-sea-and-double-magic",
+   "type": "Piece of Heart",
+   "area": "Five-Star Isles",
+   "how": "Chest in the submarine",
+   "found": "In a chest",
+   "route": "[Clear the Five-Star submarine for a Piece of Heart](step:08-eastern-sea-and-double-magic-five-star-submarine)"
+  },
+  {
+   "id": "mailbox-letter-from-komalis-father",
+   "name": "Any postbox: Letter from the Rito Chieftain after the Forbidden Woods",
+   "firstSeen": "08-eastern-sea-and-double-magic",
+   "type": "Piece of Heart",
+   "area": "Any postbox",
+   "how": "Letter from the Rito Chieftain after the Forbidden Woods",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Collect the Rito Chieftain's letter](step:08-eastern-sea-and-double-magic-rito-letter)"
+  },
+  {
+   "id": "angular-isles-peak-chest",
+   "name": "Angular Isles: Chest on top of the block stack on the larger isle",
+   "firstSeen": "08-eastern-sea-and-double-magic",
+   "type": "Piece of Heart",
+   "area": "Angular Isles",
+   "how": "Chest on top of the block stack on the larger isle",
+   "found": "In a chest",
+   "route": "[Solve the Angular Isles blocks and salvage Treasure Chart 15](step:08-eastern-sea-and-double-magic-angular-isles)"
+  },
+  {
+   "id": "angular-sunken-treasure",
+   "name": "Angular Isles: sunken treasure of Treasure Chart 15",
+   "firstSeen": "08-eastern-sea-and-double-magic",
+   "type": "Piece of Heart",
+   "area": "Angular Isles",
+   "how": "Sunken treasure of Treasure Chart 15",
+   "found": "Sunken treasure at square E7: the chart point holds a Piece of Heart",
+   "route": "[Solve the Angular Isles blocks and salvage Treasure Chart 15](step:08-eastern-sea-and-double-magic-angular-isles)",
+   "chart": "[Treasure Chart 15](db:treasure-charts/tc-15)"
+  },
+  {
+   "id": "flight-control-platform-first-prize",
+   "name": "Flight Control Platform: First win in the Bird-Man contest",
+   "firstSeen": "08-eastern-sea-and-double-magic",
+   "type": "Piece of Heart",
+   "area": "Flight Control Platform",
+   "how": "First win in the Bird-Man contest",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Beat the Bird-Man Contest record](step:08-eastern-sea-and-double-magic-bird-man)"
+  },
+  {
+   "id": "seven-star-isles-big-octo",
+   "name": "Seven-Star Isles: Ring of light left by the Big Octo",
+   "firstSeen": "09-northern-sea-big-octos",
+   "type": "Piece of Heart",
+   "area": "Seven-Star Isles",
+   "how": "Ring of light left by the Big Octo",
+   "found": "In a ring of light left by a beaten enemy",
+   "route": "[Beat the Seven-Star Big Octo for a Piece of Heart](step:09-northern-sea-big-octos-seven-star-octo)"
+  },
+  {
+   "id": "crescent-moon-sunken-treasure",
+   "name": "Crescent Moon Island: sunken treasure of Treasure Chart 11",
+   "firstSeen": "09-northern-sea-big-octos",
+   "type": "Piece of Heart",
+   "area": "Crescent Moon Island",
+   "how": "Sunken treasure of Treasure Chart 11",
+   "found": "Sunken treasure at square E1: the chart point holds a Piece of Heart",
+   "route": "[Salvage Treasure Chart 11's Piece of Heart](step:09-northern-sea-big-octos-crescent-moon-salvage)",
+   "chart": "[Treasure Chart 11](db:treasure-charts/tc-11)"
+  },
+  {
+   "id": "windfall-island-auction-80-rupee",
+   "name": "Windfall Island: One of the night auction lots",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "One of the night auction lots",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Win the auction's remaining lots](step:21-windfall-after-the-fortress-auction)"
+  },
+  {
+   "id": "windfall-island-linda-and-anton",
+   "name": "Windfall Island: Linda and Anton's photo errand",
+   "firstSeen": "10-windfall-second-visit",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "Linda and Anton's photo errand; needs the Deluxe Picto Box",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Collect Linda's Piece of Heart in the café](step:10-windfall-second-visit-linda)"
+  },
+  {
+   "id": "spectacle-island-barrel-shooting-first-prize",
+   "name": "Spectacle Island: First win at the cannon game",
+   "firstSeen": "10-windfall-second-visit",
+   "type": "Piece of Heart",
+   "area": "Spectacle Island",
+   "how": "First win at the cannon game",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Win the Spectacle Island cannon game twice](step:10-windfall-second-visit-spectacle-cannon)"
+  },
+  {
+   "id": "tingle-island-big-octo",
+   "name": "Tingle Island: Ring of light left by the Big Octo",
+   "firstSeen": "09-northern-sea-big-octos",
+   "type": "Piece of Heart",
+   "area": "Tingle Island",
+   "how": "Ring of light left by the Big Octo",
+   "found": "In a ring of light left by a beaten enemy",
+   "route": "[Beat the Tingle Island Big Octo for a Piece of Heart](step:09-northern-sea-big-octos-tingle-island-octo)"
+  },
+  {
+   "id": "greatfish-isle-hidden-chest",
+   "name": "Greatfish Isle: Chest in a cliff alcove",
+   "firstSeen": "11-greatfish-and-bombs",
+   "type": "Piece of Heart",
+   "area": "Greatfish Isle",
+   "how": "Chest in a cliff alcove, reached by gliding with the Deku Leaf",
+   "found": "In a chest",
+   "route": "[Glide to the Piece of Heart in Greatfish's side](step:11-greatfish-and-bombs-greatfish-heart)"
+  },
+  {
+   "id": "stone-watcher-island-lookout-platform-destroy-cannons",
+   "name": "Stone Watcher Island: Lookout platform chest once its cannons are destroyed",
+   "firstSeen": "11-greatfish-and-bombs",
+   "type": "Piece of Heart",
+   "area": "Stone Watcher Island",
+   "how": "Lookout platform chest once its cannons are destroyed",
+   "found": "In a chest",
+   "route": "[Shell the Stone Watcher platform for a Piece of Heart](step:11-greatfish-and-bombs-stone-watcher)"
+  },
+  {
+   "id": "outset-island-orca-hit-500-times",
+   "name": "Outset Island: Land 500 hits in Orca's training",
+   "firstSeen": "12-outset-and-jabun",
+   "type": "Piece of Heart",
+   "area": "Outset Island",
+   "how": "Land 500 hits in Orca's training",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Optional: Land 500 hits on Orca for a Piece of Heart](step:12-outset-and-jabun-orca)"
+  },
+  {
+   "id": "headstone-island-top-of-island",
+   "name": "Headstone Island: On top of the island",
+   "firstSeen": "13-western-sea-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Headstone Island",
+   "how": "On top of the island, reached by steering a seagull with a Hyoi Pear",
+   "found": "Lying in the open",
+   "route": "[Fly a seagull to the top of Headstone for a Piece of Heart](step:13-western-sea-with-bombs-headstone-seagull)"
+  },
+  {
+   "id": "diamond-steppe-sunken-treasure",
+   "name": "Diamond Steppe Island: sunken treasure of Treasure Chart 23",
+   "firstSeen": "13-western-sea-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Diamond Steppe Island",
+   "how": "Sunken treasure of Treasure Chart 23",
+   "found": "Sunken treasure at square A6: the chart point holds a Piece of Heart",
+   "route": "[Salvage Treasure Chart 23 for a Piece of Heart](step:13-western-sea-with-bombs-diamond-steppe-salvage)",
+   "chart": "[Treasure Chart 23](db:treasure-charts/tc-23)"
+  },
+  {
+   "id": "needle-rock-isle-chest",
+   "name": "Needle Rock Isle: Chest inside the ring of fire",
+   "firstSeen": "13-western-sea-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Needle Rock Isle",
+   "how": "Chest inside the ring of fire; a seagull hits the switch that puts it out",
+   "found": "In a chest",
+   "route": "[Fly a seagull into Needle Rock's switch for a Piece of Heart](step:13-western-sea-with-bombs-needle-rock)"
+  },
+  {
+   "id": "six-eye-reef-submarine-chest",
+   "name": "Six-Eye Reef: Chest in the submarine",
+   "firstSeen": "11-greatfish-and-bombs",
+   "type": "Piece of Heart",
+   "area": "Six-Eye Reef",
+   "how": "Chest in the submarine, after its three Moblins",
+   "found": "In a chest",
+   "route": "[Clear the Six-Eye submarine for a Piece of Heart](step:11-greatfish-and-bombs-six-eye-submarine)"
+  },
+  {
+   "id": "bomb-island-cave-chest",
+   "name": "Bomb Island: Secret cave under the boulder you bomb",
+   "firstSeen": "13-western-sea-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Bomb Island",
+   "how": "Secret cave under the boulder you bomb",
+   "found": "In a chest",
+   "route": "[Use Magtails as weights in Bomb Island's cave for a Piece of Heart](step:13-western-sea-with-bombs-bomb-island-cave)"
+  },
+  {
+   "id": "rock-spire-isle-beedle-950-rupee-item",
+   "name": "Rock Spire Isle: Beedle's special shop ship",
+   "firstSeen": "14-tingle-statues-and-rock-spire",
+   "type": "Piece of Heart",
+   "area": "Rock Spire Isle",
+   "how": "Beedle's special shop ship, 950 Rupees",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Buy the Bottle, Piece of Heart and Treasure Chart 4 from Beedle](step:14-tingle-statues-and-rock-spire-shop)"
+  },
+  {
+   "id": "rock-spire-isle-defeat-southeast-gunboat",
+   "name": "Rock Spire Isle: Ring of light from the south-east warship",
+   "firstSeen": "14-tingle-statues-and-rock-spire",
+   "type": "Piece of Heart",
+   "area": "Rock Spire Isle",
+   "how": "Ring of light from the south-east warship",
+   "found": "In a ring of light left by a beaten enemy",
+   "route": "[Sink Rock Spire's two warships for a Piece of Heart](step:14-tingle-statues-and-rock-spire-warships)"
+  },
+  {
+   "id": "star-island-cave-chest",
+   "name": "Star Island: Secret cave under the boulder you bomb",
+   "firstSeen": "13-western-sea-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Star Island",
+   "how": "Secret cave under the boulder you bomb",
+   "found": "In a chest",
+   "route": "[Clear Star Island's cave for a Piece of Heart](step:13-western-sea-with-bombs-star-island)"
+  },
+  {
+   "id": "windfall-island-kreeb-light-the-lighthouse",
+   "name": "Windfall Island: Kreeb's reward once the lighthouse is lit",
+   "firstSeen": "20-fire-and-ice-arrows",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "Kreeb's reward once the lighthouse is lit",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Collect Kreeb's thanks](step:20-fire-and-ice-arrows-kreeb)"
+  },
+  {
+   "id": "windfall-island-transparent-chest",
+   "name": "Windfall Island: Chest on the islet south-west of the Bomb Shop",
+   "firstSeen": "20-fire-and-ice-arrows",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "Chest on the islet south-west of the Bomb Shop, there once the lighthouse is lit",
+   "found": "In a chest",
+   "route": "[Relight the lighthouse and open the islet chest](step:20-fire-and-ice-arrows-lighthouse)"
+  },
+  {
+   "id": "windfall-island-maggie-delivery-reward",
+   "name": "Windfall Island: Maggie's reward for delivering the Moblin's Letter",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "Maggie's reward for delivering the Moblin's Letter",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Carry Maggie's letters both ways](step:21-windfall-after-the-fortress-maggie)"
+  },
+  {
+   "id": "southern-fairy-sunken-treasure",
+   "name": "Southern Fairy Island: sunken treasure of Treasure Chart 4",
+   "firstSeen": "17-bow-sweep",
+   "type": "Piece of Heart",
+   "area": "Southern Fairy Island",
+   "how": "Sunken treasure of Treasure Chart 4",
+   "found": "Sunken treasure at square D6: the chart point holds a Piece of Heart",
+   "route": "[Salvage Treasure Chart 4 for a Piece of Heart](step:17-bow-sweep-tc4-salvage)",
+   "chart": "[Treasure Chart 4](db:treasure-charts/tc-04)"
+  },
+  {
+   "id": "rock-spire-sunken-treasure",
+   "name": "Rock Spire Isle: sunken treasure of Treasure Chart 2",
+   "firstSeen": "24-statues-reward-and-hurricane-spin",
+   "type": "Piece of Heart",
+   "area": "Rock Spire Isle",
+   "how": "Sunken treasure of Treasure Chart 2",
+   "found": "Sunken treasure at square B3: the chart point holds a Piece of Heart",
+   "route": "[Raise the hearts at Three-Eye Reef and Rock Spire](step:24-statues-reward-and-hurricane-spin-west-hearts)",
+   "chart": "[Treasure Chart 2](db:treasure-charts/tc-02)"
+  },
+  {
+   "id": "three-eye-sunken-treasure",
+   "name": "Three-Eye Reef: sunken treasure of Treasure Chart 38",
+   "firstSeen": "24-statues-reward-and-hurricane-spin",
+   "type": "Piece of Heart",
+   "area": "Three-Eye Reef",
+   "how": "Sunken treasure of Treasure Chart 38",
+   "found": "Sunken treasure at square A4: the chart point holds a Piece of Heart",
+   "route": "[Raise the hearts at Three-Eye Reef and Rock Spire](step:24-statues-reward-and-hurricane-spin-west-hearts)",
+   "chart": "[Treasure Chart 38](db:treasure-charts/tc-38)"
+  },
+  {
+   "id": "forest-haven-sunken-treasure",
+   "name": "Forest Haven: sunken treasure of Treasure Chart 31",
+   "firstSeen": "24-statues-reward-and-hurricane-spin",
+   "type": "Piece of Heart",
+   "area": "Forest Haven",
+   "how": "Sunken treasure of Treasure Chart 31",
+   "found": "Sunken treasure at square F6: the chart point holds a Piece of Heart",
+   "route": "[Raise the treasures around Forest Haven](step:24-statues-reward-and-hurricane-spin-forest-haven-loop)",
+   "chart": "[Treasure Chart 31](db:treasure-charts/tc-31)"
+  },
+  {
+   "id": "five-star-sunken-treasure",
+   "name": "Five-Star Isles: sunken treasure of Treasure Chart 33",
+   "firstSeen": "24-statues-reward-and-hurricane-spin",
+   "type": "Piece of Heart",
+   "area": "Five-Star Isles",
+   "how": "Sunken treasure of Treasure Chart 33",
+   "found": "Sunken treasure at square G7: the chart point holds a Piece of Heart",
+   "route": "[Raise the treasures around Forest Haven](step:24-statues-reward-and-hurricane-spin-forest-haven-loop)",
+   "chart": "[Treasure Chart 33](db:treasure-charts/tc-33)"
+  },
+  {
+   "id": "pawprint-sunken-treasure",
+   "name": "Pawprint Isle: sunken treasure of Treasure Chart 30",
+   "firstSeen": "17-bow-sweep",
+   "type": "Piece of Heart",
+   "area": "Pawprint Isle",
+   "how": "Sunken treasure of Treasure Chart 30",
+   "found": "Sunken treasure at square E2: the chart point holds a Piece of Heart",
+   "route": "[Salvage Treasure Chart 30 for a Piece of Heart](step:17-bow-sweep-pawprint)",
+   "chart": "[Treasure Chart 30](db:treasure-charts/tc-30)"
+  },
+  {
+   "id": "outset-island-dig-up-black-soil",
+   "name": "Outset Island: The giant pig digs it up from the dark soil after you feed it All-Purpose Bait",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "type": "Piece of Heart",
+   "area": "Outset Island",
+   "how": "The giant pig digs it up from the dark soil after you feed it All-Purpose Bait",
+   "found": "Buried in dark soil",
+   "route": "[Let the giant pig dig up a Piece of Heart](step:21-windfall-after-the-fortress-pig)"
+  },
+  {
+   "id": "mailbox-letter-from-hoskits-girlfriend",
+   "name": "Dragon Roost Island: Letter after you give Hoskit 20 Golden Feathers",
+   "firstSeen": "21-windfall-after-the-fortress",
+   "type": "Piece of Heart",
+   "area": "Dragon Roost Island",
+   "how": "Letter after you give Hoskit 20 Golden Feathers",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Give Hoskit 20 Golden Feathers](step:21-windfall-after-the-fortress-golden-feathers)"
+  },
+  {
+   "id": "bomb-island-sunken-treasure",
+   "name": "Bomb Island: sunken treasure of Treasure Chart 20",
+   "firstSeen": "24-statues-reward-and-hurricane-spin",
+   "type": "Piece of Heart",
+   "area": "Bomb Island",
+   "how": "Sunken treasure of Treasure Chart 20",
+   "found": "Sunken treasure at square F5: the chart point holds a Piece of Heart",
+   "route": "[Raise the hearts at Bomb Island and Thorned Fairy Island](step:24-statues-reward-and-hurricane-spin-bomb-and-thorned)",
+   "chart": "[Treasure Chart 20](db:treasure-charts/tc-20)"
+  },
+  {
+   "id": "great-sea-withered-trees",
+   "name": "Great Sea: Water all eight withered trees within 30 minutes",
+   "firstSeen": "29-side-quest-sweep",
+   "type": "Piece of Heart",
+   "area": "Great Sea",
+   "how": "Water all eight withered trees within 30 minutes",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Water the eight withered trees within 30 minutes](step:29-side-quest-sweep-withered-trees)"
+  },
+  {
+   "id": "thorned-fairy-sunken-treasure",
+   "name": "Thorned Fairy Island: sunken treasure of Treasure Chart 5",
+   "firstSeen": "24-statues-reward-and-hurricane-spin",
+   "type": "Piece of Heart",
+   "area": "Thorned Fairy Island",
+   "how": "Sunken treasure of Treasure Chart 5",
+   "found": "Sunken treasure at square G4: the chart point holds a Piece of Heart",
+   "route": "[Raise the hearts at Bomb Island and Thorned Fairy Island](step:24-statues-reward-and-hurricane-spin-bomb-and-thorned)",
+   "chart": "[Treasure Chart 5](db:treasure-charts/tc-05)"
+  },
+  {
+   "id": "great-sea-goron-trading-reward",
+   "name": "Greatfish Isle: End of the Goron trading chain (the Shop Guru Statue)",
+   "firstSeen": "29-side-quest-sweep",
+   "type": "Piece of Heart",
+   "area": "Greatfish Isle",
+   "how": "End of the Goron trading chain (the Shop Guru Statue)",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Trade up to the Shop Guru Statue for a Piece of Heart](step:29-side-quest-sweep-trading-statues)"
+  },
+  {
+   "id": "windfall-island-sam-decorate-island",
+   "name": "Windfall Island: Sam's reward once all 14 outdoor pedestals hold Zunari's goods",
+   "firstSeen": "29-side-quest-sweep",
+   "type": "Piece of Heart",
+   "area": "Windfall Island",
+   "how": "Sam's reward once all 14 outdoor pedestals hold Zunari's goods",
+   "found": "A reward from a person, letter, shop or minigame",
+   "route": "[Decorate Windfall's 14 Joy Pedestals](step:29-side-quest-sweep-decorate)"
+  },
+  {
+   "id": "two-eye-sunken-treasure",
+   "name": "Two-Eye Reef: sunken treasure of Treasure Chart 46",
+   "firstSeen": "28-sea-chart-and-last-salvage",
+   "type": "Piece of Heart",
+   "area": "Two-Eye Reef",
+   "how": "Sunken treasure of Treasure Chart 46",
+   "found": "Sunken treasure at square D7: the chart point holds a Piece of Heart",
+   "route": "[Raise the last Piece of Heart at Two-Eye Reef](step:28-sea-chart-and-last-salvage-last-heart)",
+   "chart": "[Treasure Chart 46](db:treasure-charts/tc-46)"
+  },
+  {
+   "id": "dragon-roost-cavern-gohma-heart-container",
+   "name": "Dragon Roost Cavern: Gohma",
+   "firstSeen": "05-dragon-roost-cavern",
+   "type": "Heart Container",
+   "area": "Dragon Roost Cavern",
+   "how": "Beat Gohma, the dungeon boss",
+   "found": "Dropped by the boss",
+   "route": "[Defeat Gohma](step:05-dragon-roost-cavern-boss)"
+  },
+  {
+   "id": "forbidden-woods-kalle-demos-heart-container",
+   "name": "Forbidden Woods: Kalle Demos",
+   "firstSeen": "07-forest-haven-and-forbidden-woods",
+   "type": "Heart Container",
+   "area": "Forbidden Woods",
+   "how": "Beat Kalle Demos, the dungeon boss",
+   "found": "Dropped by the boss",
+   "route": "[Defeat Kalle Demos](step:07-forest-haven-and-forbidden-woods-kalle-demos)"
+  },
+  {
+   "id": "tower-of-the-gods-gohdan-heart-container",
+   "name": "Tower of the Gods: Gohdan",
+   "firstSeen": "15-tower-of-the-gods",
+   "type": "Heart Container",
+   "area": "Tower of the Gods",
+   "how": "Beat Gohdan, the dungeon boss",
+   "found": "Dropped by the boss",
+   "route": "[Defeat Gohdan, the tower's guardian](step:15-tower-of-the-gods-gohdan)"
+  },
+  {
+   "id": "forsaken-fortress-helmaroc-king-heart-container",
+   "name": "Forsaken Fortress: Helmaroc King",
+   "firstSeen": "18-forsaken-fortress-again",
+   "type": "Heart Container",
+   "area": "Forsaken Fortress",
+   "how": "Beat Helmaroc King, the dungeon boss",
+   "found": "Dropped by the boss",
+   "route": "[Defeat the Helmaroc King and photograph it](step:18-forsaken-fortress-again-helmaroc)"
+  },
+  {
+   "id": "earth-temple-jalhalla-heart-container",
+   "name": "Earth Temple: Jalhalla",
+   "firstSeen": "22-earth-temple",
+   "type": "Heart Container",
+   "area": "Earth Temple",
+   "how": "Beat Jalhalla, the dungeon boss",
+   "found": "Dropped by the boss",
+   "route": "[Defeat Jalhalla](step:22-earth-temple-jalhalla)"
+  },
+  {
+   "id": "wind-temple-molgera-heart-container",
+   "name": "Wind Temple: Molgera",
+   "firstSeen": "23-wind-temple",
+   "type": "Heart Container",
+   "area": "Wind Temple",
+   "how": "Beat Molgera, the dungeon boss",
+   "found": "Dropped by the boss",
+   "route": "[Defeat Molgera](step:23-wind-temple-molgera)"
+  }
+ ]
+}

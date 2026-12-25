@@ -24,7 +24,7 @@ Done when: soup and fairies are bottled, bombs are full and the Picto Box has th
 ### Blast the gate and beat the courtyard guardian
 1. Play the Ballad of Gales to **Windfall Island** and sail north-west to the fortress in square **A1**.
 2. Two cannons sit either side of the big wooden gate at the front. Sink them first with the boat's cannon, then hit the gate until it breaks, and sail in.
-3. Land where you landed last time. This visit you don't need to hide: walk up into the central courtyard. The doors close and a mini-boss attacks (see threats). Its photo counts for the gallery, and you get another chance much later, so take one if a clean shot comes.
+3. Land where you landed last time and save (loading now puts you back at the fortress). This visit you don't need to hide: walk up into the central courtyard. The doors close and a mini-boss attacks (see threats). Its photo counts for the gallery, and you get another chance much later, so take one if a clean shot comes.
 4. When it falls, a chest appears in the middle of the courtyard: the **Skull Hammer**. Put it on an item button.
 
 :::threats
@@ -37,6 +37,7 @@ Done when: soup and fairies are bottled, bombs are full and the Picto Box has th
 2. When an orb finally hits it, it drops to the ground: run in and slash until it rises.
 3. When it vanishes, raise your shield or roll away, then turn and strike when it appears.
 4. A few rounds of this finish it. If you take two orbs in a row, drink a fairy rather than wait for the auto-revive.
+5. If you run out of hearts with no fairy left, quit Cemu (**L5** long press), relaunch and load the save from step 3: you start back at the fortress.
 :::
 
 Done when: you have the Skull Hammer.
@@ -69,8 +70,8 @@ Done when: you've saved at the unlocked tower doors.
 
 ::area[The tower]{ends="the scene in the fortress's top room ends"}
 
-::::step{#18-forsaken-fortress-again-helmaroc kind=boss priority=required est=15m collects="hc-helmaroc" learn="hb:15-bosses#helmaroc-king,hb:09-picto-box-and-gallery#the-picto-box" missable="The boss's photo can only be taken during this fight. Once it is beaten it never appears again." at="Tower and roof"}
-### Defeat the Helmaroc King and photograph it
+::::step{#18-forsaken-fortress-again-helmaroc kind=boss priority=required est=15m collects="hc-helmaroc" learn="hb:15-bosses#the-fortress-boss,hb:09-picto-box-and-gallery#the-picto-box" missable="The boss's photo can only be taken during this fight. Once it is beaten it never appears again." at="Tower and roof"}
+### Defeat :spoiler[the Helmaroc King] and photograph it
 **Prep:** full hearts, Elixir Soup and fairies bottled, the Skull Hammer and the Deluxe Picto Box on buttons, at least one free Picto Box slot. You saved at the tower doors.
 
 Go through the doors. A scene plays, then the fight starts at once.
@@ -90,7 +91,7 @@ Go through the doors. A scene plays, then the fight starts at once.
 5. **Beak slam:** keep a medium distance and sidestep as it strikes. The beak sticks in the floor: hit the mask with the Skull Hammer. Four hits break the mask.
 6. **Photo:** the stuck-beak moment is the best shot. Switch to the Deluxe Picto Box, frame the whole head and body, and shoot. Check the gold Carlov mark on the picture; if it isn't there, take another at the next slam.
 7. After the mask breaks, keep using the same opening: about six more hammer hits to the bare head end it. Drink the soup before this part for double sword damage if you prefer the sword.
-8. If it goes badly with no fairy left, hold **L5**, relaunch and load the save at the tower doors.
+8. If it goes badly with no fairy left, quit Cemu (**L5** long press), relaunch and load the save from the tower doors, then walk back up if you start at the fortress entrance.
 :::
 
 1. Take the **Heart Container**.
@@ -113,7 +114,7 @@ Done when: a qualifying photo of Tetra is in the Picto Box.
 :::
 
 :::step{#18-forsaken-fortress-again-hyrule-scene kind=story priority=required est=5m at="Room beneath the statue"}
-### Hear the King out beneath the castle
+### Watch the scene beneath the castle
 1. Go down into the room beneath the statue, where you drew the Master Sword. A long scene explains your next goals.
 2. Afterwards you're back on the Great Sea with your boat. Save.
 

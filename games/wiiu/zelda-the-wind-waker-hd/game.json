@@ -6,7 +6,7 @@
   "series": "zelda",
   "platform": "wiiu",
   "edition": "Wii U HD remaster (USA)",
-  "status": "in-progress",
+  "status": "complete",
   "writtenThrough": "33-the-final-battle",
   "goal": "full-100",
   "device": {
@@ -87,5 +87,166 @@
     "14-dungeons",
     "15-bosses",
     "16-checklist-and-missables"
+  ],
+  "databases": [
+    {
+      "id": "pieces-of-heart",
+      "title": "Pieces of Heart and Heart Containers",
+      "file": "data/pieces-of-heart.json",
+      "summaryFields": [
+        "type",
+        "area"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "how"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Where",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "chart",
+          "label": "Treasure Chart",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "treasure-charts",
+      "title": "Treasure Charts",
+      "file": "data/treasure-charts.json",
+      "summaryFields": [
+        "square",
+        "treasure"
+      ],
+      "searchFields": [
+        "name",
+        "square",
+        "treasure",
+        "found"
+      ],
+      "fields": [
+        {
+          "key": "square",
+          "label": "Treasure square",
+          "kind": "text"
+        },
+        {
+          "key": "treasure",
+          "label": "Sunken treasure",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "Where the chart is",
+          "kind": "text"
+        },
+        {
+          "key": "get",
+          "label": "Get the chart",
+          "kind": "text"
+        },
+        {
+          "key": "salvage",
+          "label": "Raise the treasure",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "dungeon-chests",
+      "title": "Dungeon chests",
+      "file": "data/dungeon-chests.json",
+      "summaryFields": [
+        "contents",
+        "type"
+      ],
+      "searchFields": [
+        "name",
+        "dungeon",
+        "contents",
+        "type"
+      ],
+      "fields": [
+        {
+          "key": "dungeon",
+          "label": "Dungeon",
+          "kind": "enum"
+        },
+        {
+          "key": "contents",
+          "label": "Contents",
+          "kind": "text"
+        },
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "room",
+          "label": "Room number in the game data",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "figurines",
+      "title": "Nintendo Gallery figurines",
+      "file": "data/figurines.json",
+      "summaryFields": [
+        "room"
+      ],
+      "searchFields": [
+        "name",
+        "room"
+      ],
+      "fields": [
+        {
+          "key": "room",
+          "label": "Gallery room",
+          "kind": "enum"
+        },
+        {
+          "key": "number",
+          "label": "Figurine number in the game data",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Photograph it",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

@@ -111,7 +111,7 @@ Done when: you have the compass and any empty bottle holds a fairy.
 2. Climb the west ladder to the lit ledge, control Medli, fly her into that light and shine it on each Poe until it drops its lantern, then slash it. Stairs appear in the south of the room.
 3. Shine the light on the statues at the east end: a chest with a **Joy Pendant**.
 4. **Coffin room:** go through the east door, leave Medli on the raised west side and drop down. Walking near the five coffins on the east half opens them: three **ReDeads**, a Yellow Rupee and a **Small Key**. ReDeads freeze you with a scream if you face them up close; bombs or many sword hits beat them. With all three down, the east ladder drops.
-5. Carry Medli back through the south door, unlock the locked south door with the key, and go in alone. It locks behind you: a mini-boss fight (see threats).
+5. Carry Medli back through the south door. Save first if you want a clean retry (loading puts you at the temple entrance). Unlock the locked south door with the key and go in alone. It locks behind you: a mini-boss fight (see threats).
 6. The chest at the top of the stairs that appear: the **Mirror Shield**. It replaces your shield; hold it up in a beam of light to reflect it, and tilt it with the stick.
 
 :::threats
@@ -125,6 +125,7 @@ Done when: you have the compass and any empty bottle holds a fairy.
 2. Target the hopping **head** at once and hit it until it's gone (six to ten hits).
 3. Stay away from the coffins until the first one is finished, then take the other two one at a time, keeping the second at a distance while you break the first.
 4. The skulls in the south-west corner of the room before held bombs if you ran low.
+5. If you die with no fairy left, quit Cemu (**L5** long press), relaunch and load your save, then walk back from the temple entrance.
 :::
 
 Done when: you have the Mirror Shield.
@@ -147,7 +148,7 @@ Done when: the stairs below the face are open.
 ### Cross the rope bridge and take the Earth Tingle Statue
 1. Leave Medli near the entrance and go down to the rope bridge with two **Blue Bubbles** (flaming blue skulls) above it. A Blue Bubble's touch stops you using items for a while. Target one, blow its flame out with a **Deku Leaf** gust, then hit the skull.
 2. Falling off the bridge drops you through the same weapon-blocking fog to a lower floor with Floormasters; a ladder on the north side leads back up.
-3. **Statue:** carry Medli to the middle of the bridge, face east and fly to the hanging platform. Put her down and jump east to the next platform. Beat the **Red Bubble** over the north ledge and go into the small side room there. Set a **bomb** on its empty floor: a chest appears with the **Earth Tingle Statue**.
+3. **Statue:** carry Medli to the middle of the bridge, face east and fly to the hanging platform. Put her down and jump east to the next platform. Beat the **Red Bubble** over the north ledge and go into the small side room there. Set a **bomb** on its empty floor: a chest appears with the **[Earth Tingle Statue](db:dungeon-chests/chest-m-dai-1b28)**.
 4. Bring Medli back across, carry her to the south door blocked by a stone tablet, and play the **Earth God's Lyric** beside her. The tablet shatters.
 
 Done when: you have the Earth Tingle Statue and the south door is open.
@@ -157,7 +158,7 @@ Done when: you have the Earth Tingle Statue and the south door is open.
 ### Take the key and Treasure Chart 20 from the Floormaster fog
 1. **Mirror room:** leave Medli at the door and beat the two ReDeads. Stand in the central beam and reflect it onto the statue on the south block, then onto the big mirrors in the south-west and south-east corners: their beams break the statues hiding the west and east doors.
 2. Take Medli through the **west** door and leave her at the entrance. The north end is full of weapon-blocking fog with **six Floormasters** hidden in it. Roll quickly to the alcove at the north end: the chest holds a **Small Key**, and the fog clears.
-3. Now beat all six Floormasters (target, jump attacks). A chest appears: **Treasure Chart 20**.
+3. Now beat all six Floormasters (target, jump attacks). A chest appears: **[Treasure Chart 20](db:treasure-charts/tc-20)**.
 4. Carry Medli back and through the **east** door. Two more Floormasters hide in fog in this hall: leave Medli at the fog's north end and shoot them with arrows from the edges of the fog.
 5. Climb to the hall's west end, hammer the peg to open a skylight, and push the big mirror as far west as it goes so it throws light through the fence into the next room. Optional: burn the south-west tapestry for a **Joy Pendant**.
 6. Back in the mirror room, throw Medli up onto the south ledge, push the middle block south, climb it and unlock the south door.
@@ -203,7 +204,7 @@ Done when: the door under the north face is open.
 ### Beat the three crypt Stalfos for Treasure Chart 12
 1. Carry Medli through the doorway you opened on the west wall. Three coffins sit in the lower west half, and a beam of light falls from the ceiling.
 2. Each coffin opens when light hits it, and each holds a **Stalfos**. Open them one at a time (see plan).
-3. When all three are beaten, a chest appears in the middle. Pull out the block in the south of the sunken area and climb it: **Treasure Chart 12**.
+3. When all three are beaten, a chest appears in the middle. Pull out the block in the south of the sunken area and climb it: **[Treasure Chart 12](db:treasure-charts/tc-12)**.
 
 :::plan
 1. Put Link down in the west half and leave Medli in the light.
@@ -228,12 +229,13 @@ Done when: you have Treasure Chart 12.
 1. Deal with the Blue Bubbles first: Deku Leaf gust, then hit the skull.
 2. Target the Darknut and wait for it to swing. Parry when the sword icon flashes: Link flips behind it and cuts its armour straps. Keep parrying until the armour is off, then keep attacking from behind.
 3. Grapple its **Knight's Crest** before it falls: Orca on Outset wants 10.
+4. If you die with no fairy left, quit Cemu (**L5** long press), relaunch and load your last save: you start at the temple entrance, and the warp pots shorten the walk back.
 :::
 
 Done when: you have the Big Key.
 ::::
 
-:::step{#22-earth-temple-boss-door kind=prep priority=required est=3m learn="hb:02-basics#saving-and-where-you-restart,hb:15-bosses#jalhalla" at="Spiral room, top"}
+:::step{#22-earth-temple-boss-door kind=prep priority=required est=3m learn="hb:02-basics#saving-and-where-you-restart,hb:15-bosses#the-earth-temple-boss" at="Spiral room, top"}
 ### Get to the boss door and save
 1. Go back through the sun-face room's south door to the tall spiral room. Climb the stairs; at the gap, climb the vines to the stairs above. Go to the top on the east side and face the boss door across the gap to the west.
 2. Play the **Command Melody** and bring Medli to you. Pick her up and jump off towards the door: she carries you across.
@@ -243,7 +245,7 @@ Done when: you have the Big Key.
 Done when: you're at the boss door with full bottles and a fresh save.
 :::
 
-::::step{#22-earth-temple-jalhalla kind=boss priority=required est=8m collects="hc-jalhalla" learn="hb:15-bosses#jalhalla" at="Boss room"}
+::::step{#22-earth-temple-jalhalla kind=boss priority=required est=8m collects="hc-jalhalla" learn="hb:15-bosses#the-earth-temple-boss" at="Boss room"}
 ### Defeat :spoiler[Jalhalla]
 **Prep:** Mirror Shield, full hearts, Elixir Soup and fairies bottled, one free Picto Box slot. The boss's photo counts for the gallery; a later rematch gives another chance if you miss it. Saved at the door.
 
@@ -259,10 +261,10 @@ Done when: you're at the boss door with full bottles and a fresh save.
 3. Lift it with the **Power Bracelets** and throw it into one of the four spiked pillars. It bursts into small solid Poes.
 4. Cut down as many small Poes as you can (spin attacks catch several) before they merge again. Each round it reforms with fewer.
 5. Repeat until no Poes are left. If your controls reverse, step into a light shaft or wait it out away from the ghost.
-6. If you run out of fairies, hold **L5**, relaunch, load and come back via the warp pots.
+6. If you run out of hearts and fairies, quit Cemu (**L5** long press), relaunch and load the boss-door save: you start at the temple entrance. Take the green warp pot in the map room to the round room by the boss door.
 :::
 
-1. Take the **Heart Container** and step into the glowing triangle. Medli and the old sage play the Lyric with you, and the Master Sword regains part of its power. You rise back to Headstone Island.
+1. Take the **Heart Container** and step into the glowing triangle. :spoiler[Medli and the old sage play the Lyric with you, and the Master Sword regains part of its power.] You rise back to Headstone Island.
 2. Save.
 
 Done when: you have the Heart Container and you're back on Headstone Island.

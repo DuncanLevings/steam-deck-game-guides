@@ -13,7 +13,7 @@ Return to Hyrule with the Triforce and climb Ganon's Tower up to the last boss b
 1. Fill all **four bottles**: one **Elixir Soup** (Grandma, Outset), two **fairies** (any Great Fairy fountain), and a **Blue Potion** (Doc Bandam or Hollo).
 2. Top up to **99 arrows** and **99 bombs**, and keep at least **1,000 Rupees** for the **Magic Armor** as an emergency layer.
 3. Make sure the Picto Box has at least **8 free slots**. The tower has up to seven photos for you (four rematch bosses, Phantom Ganon, the Mighty Darknut and the boss before the summit).
-4. Save, then warp to the **Tower of the Gods** (E4) and take the boat into the beam of light in its middle, as on your first trip down to Hyrule.
+4. Warp to the **Tower of the Gods** (E4) and save there (loading this save puts you back at the tower). Then take the boat into the beam of light in its middle, as on your first trip down to Hyrule.
 
 Done when: the bottles are full, the Picto Box has room, and you're in Hyrule.
 :::
@@ -35,7 +35,7 @@ Done when: the bottles are full, the Picto Box has room, and you're in Hyrule.
 2. Burn each cape with a **Fire Arrow**, or slash it off.
 3. Wait for a swing, then press **A** when your sword flashes to parry: Link leaps over and cuts the straps or the helmet.
 4. With the armour gone, slash freely. Drink the **Elixir Soup** first if you want double sword damage for this fight.
-5. If it goes badly, switch on the **Magic Armor**. On a Game Over, don't save: quit Cemu (**L5** long press) and reload.
+5. If it goes badly, switch on the **Magic Armor**. On a Game Over, don't save: quit Cemu with a long press of **L5**, relaunch and load the save from the prep step. You start at the Tower of the Gods; sail into the beam again.
 :::
 
 Done when: the Mighty Darknut photo is in the Picto Box and both Darknuts are down.
@@ -46,13 +46,14 @@ Done when: the Mighty Darknut photo is in the Picto Box and both Darknuts are do
 1. Leave the main hall by the door opposite the entrance.
 2. Walk up to the red barrier: the Master Sword breaks it.
 3. Cross the long stone bridge to **Ganon's Tower**. Stray enemies can patrol it; run past them rather than spend potions.
+4. Inside the entrance hall, save. If a rematch below goes wrong, quit Cemu with a long press of **L5**, relaunch and load this save: you restart at the tower's entrance.
 
 Done when: you're inside the tower's entrance hall.
 :::
 
 ::area[The four doors]{ends="the four-symbol door opens"}
 
-::::step{#32-ganons-tower-gohma kind=boss priority=required est=8m learn="hb:15-bosses#gohma,hb:15-bosses#ganon-s-tower" missable="Last chance for Gohma's photo if its pedestal is still empty. The rematch is black and white, and Carlov still accepts it." at="First door on the left"}
+::::step{#32-ganons-tower-gohma kind=boss priority=required est=8m learn="hb:15-bosses#the-dragon-roost-cavern-boss,hb:15-bosses#the-final-tower" missable="Last chance for Gohma's photo if its pedestal is still empty. The rematch is black and white, and Carlov still accepts it." at="First door on the left"}
 ### Cross the lava and beat Gohma again
 **Prep:** full hearts. Each rematch limits you to the gear you had in that dungeon, and the black-and-white picture is normal here. The left-hand door shows lava.
 
@@ -71,7 +72,7 @@ Done when: you're inside the tower's entrance hall.
 Done when: Gohma is beaten and you're back in the entrance hall with one symbol lit.
 ::::
 
-::::step{#32-ganons-tower-kalle-demos kind=boss priority=required est=7m learn="hb:15-bosses#kalle-demos" missable="Last chance for Kalle Demos's photo if its pedestal is still empty." at="Second door on the left"}
+::::step{#32-ganons-tower-kalle-demos kind=boss priority=required est=7m learn="hb:15-bosses#the-forbidden-woods-boss" missable="Last chance for Kalle Demos's photo if its pedestal is still empty." at="Second door on the left"}
 ### Ride the platforms and beat Kalle Demos again
 **Prep:** full hearts and magic for the **Deku Leaf**.
 
@@ -91,7 +92,7 @@ Done when: Gohma is beaten and you're back in the entrance hall with one symbol 
 Done when: Kalle Demos is beaten and two symbols are lit.
 ::::
 
-::::step{#32-ganons-tower-jalhalla kind=boss priority=required est=10m learn="hb:15-bosses#jalhalla" missable="Last chance for Jalhalla's photo if its pedestal is still empty." at="First door on the right"}
+::::step{#32-ganons-tower-jalhalla kind=boss priority=required est=10m learn="hb:15-bosses#the-earth-temple-boss" missable="Last chance for Jalhalla's photo if its pedestal is still empty." at="First door on the right"}
 ### Get through the coffins and beat Jalhalla again
 **Prep:** full hearts and the **Mirror Shield**. This is the hardest of the four rooms; drink a potion before the boss door if you've been hit.
 
@@ -113,7 +114,7 @@ Done when: Kalle Demos is beaten and two symbols are lit.
 Done when: Jalhalla is beaten and three symbols are lit.
 ::::
 
-::::step{#32-ganons-tower-molgera kind=boss priority=required est=8m learn="hb:15-bosses#molgera" missable="Last chance for Molgera's photo if its pedestal is still empty." at="Second door on the right"}
+::::step{#32-ganons-tower-molgera kind=boss priority=required est=8m learn="hb:15-bosses#the-wind-temple-boss" missable="Last chance for Molgera's photo if its pedestal is still empty." at="Second door on the right"}
 ### Spring across and beat Molgera again
 **Prep:** full hearts, magic for the Deku Leaf, and the **Iron Boots** and **Hookshot** on buttons.
 
@@ -147,7 +148,7 @@ Climb the stairs to the round main hall (Miniblins roam there). The door straigh
 Done when: the portal is open and you've dropped into the pit.
 ::::
 
-::::step{#32-ganons-tower-phantom-ganon-maze kind=boss priority=required est=12m collects="gear-light-arrows" learn="hb:15-bosses#ganon-s-tower,hb:05-combat-and-enemies#sword-techniques" missable="Phantom Ganon can be photographed only until his last defeat in the main hall." at="Below the pit"}
+::::step{#32-ganons-tower-phantom-ganon-maze kind=boss priority=required est=12m collects="gear-light-arrows" learn="hb:15-bosses#the-final-tower,hb:05-combat-and-enemies#sword-techniques" missable="Phantom Ganon can be photographed only until his last defeat in the main hall." at="Below the pit"}
 ### Beat Phantom Ganon through the maze for the Light Arrows
 **Prep:** full hearts and magic. If Phantom Ganon's pedestal is empty, photograph him in the first maze fight. Each room has several doors and only one leads on.
 
@@ -188,7 +189,7 @@ Done when: every enemy on the stairs is dead, you've saved, and the top door is 
 
 ::area[The boss before the summit]{ends="you reload your save"}
 
-::::step{#32-ganons-tower-puppet-ganon kind=boss priority=required est=12m learn="hb:15-bosses#ganon-s-tower,hb:09-picto-box-and-gallery#photo-deadlines" missable="This boss can be photographed only during this fight. Its photo leaves the tower only through the save and reload in the next step." at="Through the top door"}
+::::step{#32-ganons-tower-puppet-ganon kind=boss priority=required est=12m learn="hb:15-bosses#the-final-tower,hb:09-picto-box-and-gallery#photo-deadlines" missable="This boss can be photographed only during this fight. Its photo leaves the tower only through the save and reload in the next step." at="Through the top door"}
 ### Photograph and defeat :spoiler[Puppet Ganon]
 **Prep:** full hearts, all four bottles, full magic, saved at the top of the stairs. Boomerang and Light Arrows on buttons, Picto Box on the third. The enemy health bar doesn't work in this fight. Photograph the boss in its **first form**, facing you, before your first hit.
 
@@ -203,7 +204,7 @@ Done when: every enemy on the stairs is dead, you've saved, and the top door is 
 1. **First form:** roll sideways from the fists. Target several blue strings and throw the Boomerang; each string takes two hits. Once the **tail string** is cut, shoot the blue orb on its tail with a **Light Arrow**. Three hits.
 2. **Second form:** angle the camera down at the water ring in the middle: it shows the body on the ceiling. When it stops spinning, run to the side its blue orb faces and shoot the orb as soon as it lands. Three hits.
 3. **Third form:** shoot the blue orb on its tail with Light Arrows. A sword hit or bomb to its face stops it briefly; or Hookshot up to the ledges round the room and shoot from there. Three hits.
-4. On a Game Over, choose not to save, quit Cemu (**L5** long press) and reload the save from the top of the stairs.
+4. On a Game Over, choose not to save, quit Cemu with a long press of **L5**, relaunch and load the save from the top of the stairs. You restart lower in the tower, so climb back up to the top door.
 :::
 
 Done when: the boss's photo is in the Picto Box and the boss is beaten.
@@ -215,7 +216,7 @@ Done when: the boss's photo is in the Picto Box and the boss is beaten.
 2. Grapple the next post up. On that platform, break the lid off the **warp pot** and the pots around it.
 3. The doorway on this level leads to the final battle. **Don't go through it.**
 4. On the GamePad screen (**L4**), choose **Save**. Wait until the save message has gone.
-5. Hold **L5** to quit Cemu, start the game again and load the file.
+5. Quit Cemu with a long press of **L5**, start the game again and load the file.
 6. Link starts on a lower floor of the tower, by one guide's account the main hall where Phantom Ganon fell. Check on the GamePad screen that the boss's photo is still in the Picto Box.
 
 Done when: you've reloaded and the photo is still in the Picto Box.

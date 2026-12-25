@@ -24,7 +24,7 @@ Done when: the scene with Quill has ended.
 1. South-east of the beach is a rock spire with a **corkscrew path** winding up it. Climb to the top, where a withered tree stands.
 2. Look towards the gap between the beach and the big landmass on your right. On the right-hand landmass, a small **ledge** leads into a shallow cave.
 3. Play the **Wind's Requiem** and set the wind to blow from the spire towards that ledge, then jump and glide over with the **Deku Leaf**.
-4. Walk into the cave and open the chest: **Piece of Heart**.
+4. Walk into the cave and open the chest: **[Piece of Heart](db:pieces-of-heart/greatfish-isle-hidden-chest)**.
 5. If you fall short, swim to shore and climb the spire again; refill magic from grass first.
 
 Done when: you hold the Greatfish Piece of Heart.
@@ -79,9 +79,9 @@ Done when: D3 is drawn on your Sea Chart.
 ::::step{#11-greatfish-and-bombs-six-eye-submarine kind=collect priority=optional est=8m collects="poh-23,sub-six-eye,square-d4" learn="hb:05-combat-and-enemies#enemies-and-their-weak-points,hb:05-combat-and-enemies#grabbing-spoils-with-the-grappling-hook" ifSkipped="One Piece of Heart fewer; the submarine stays all game." at="Square D4, outside the reef"}
 ### Clear the Six-Eye submarine for a Piece of Heart
 1. Sail into **Six-Eye Reef (D4)** and feed the D4 Fishman. Keep clear of the reef's walls if anything on them fires at you.
-2. Find the **submarine** in this square and go inside.
+2. Find the **submarine** in this square. Save in the boat (**L4** → **Save**); a reload starts you in this square. Then go inside.
 3. Three **Moblins** guard it. Most barrels in here hide more enemies, so leave them alone.
-4. Beat the three Moblins: a ladder drops. Climb it and open the chest: **Piece of Heart**.
+4. Beat the three Moblins: a ladder drops. Climb it and open the chest: **[Piece of Heart](db:pieces-of-heart/six-eye-reef-submarine-chest)**.
 
 :::threats
 - Moblins swing their spears in wide sweeps and lunge with a running thrust; each hit is double damage.
@@ -93,6 +93,7 @@ Done when: D3 is drawn on your Sea Chart.
 2. Grapple each one's **Skull Necklace** before you hurt it.
 3. Target, wait for a swing to finish, then step in and slash two or three times; back off before the next sweep. A thrown bomb knocks one down for free hits.
 4. Drink a potion at three hearts or fewer.
+5. If your hearts run out, say **No** to saving at Game Over, hold **L5**, relaunch and load the save from the boat.
 :::
 
 Done when: you hold the Piece of Heart and D4 is charted.
@@ -103,8 +104,8 @@ Done when: you hold the Piece of Heart and D4 is charted.
 1. Sail west to **Stone Watcher Island (C5)**, an island with a giant stone head. Feed the C5 Fishman.
 2. On the island, a **Blue ChuChu** waits behind the head: take its jelly.
 3. West of the island stands a **sea platform** ringed with **cannons**. Stay at long range and bring out the boat's **cannon**.
-4. Line up the shot path on each cannon and fire. Keep the boat moving between shots so its cannonballs miss you. If you run out of Bombs, the Boomerang also breaks them.
-5. When every cannon is gone, a chest appears on top. Climb the ladder and open it: **Piece of Heart**.
+4. Line up the shot path on each cannon and fire. Keep the boat moving between shots so its cannonballs miss you. Each shot uses one Bomb.
+5. When every cannon is gone, a chest appears on top. Climb the ladder and open it: **[Piece of Heart](db:pieces-of-heart/stone-watcher-island-lookout-platform-destroy-cannons)**.
 
 Done when: you hold the platform's Piece of Heart and C5 is charted.
 :::

@@ -107,7 +107,7 @@ The tall middle isle can only be reached through a cave that starts on one of th
 3. A wall of thorns springs up when you get close: walk slowly round it.
 4. Beat the **Boko Baba** by the two tree stumps; it leaves a **Baba Bud**. Jump into the bud to reach the stump tops, then hang and drop to the chest below (a **Joy Pendant**).
 5. Use the bud again to get back on the stumps. Burn the nearby **wooden gate** with a **Fire Arrow**, then glide from the closest stump to the ledge behind it.
-6. Step into the shaft of light: you come out on top of the big isle. Open the chest: **Treasure Chart 25** (treasure near the Forsaken Fortress, A1; phase 28 raises it). The **Blue ChuChu** here gives jelly; the dead little tree is phase 29's.
+6. Step into the shaft of light: you come out on top of the big isle. Open the chest: **[Treasure Chart 25](db:treasure-charts/tc-25)** (treasure near the Forsaken Fortress, A1; phase 28 raises it). The **Blue ChuChu** here gives jelly; the dead little tree is phase 29's.
 
 Done when: Treasure Chart 25 is in your chart list.
 :::

@@ -49,7 +49,7 @@ Done when: you stand on the warp-pot platform with full hearts, magic, ammo and 
 Done when: the checklist is complete (or you've chosen to leave a gap), you've saved, and you're through the doorway.
 :::
 
-::::step{#33-the-final-battle-ganondorf kind=boss priority=required est=10m learn="hb:15-bosses#ganon-s-tower,hb:05-combat-and-enemies#targeting-and-the-parry,hb:03-hero-mode#potions-fairies-and-elixir-soup" at="Through the doorway"}
+::::step{#33-the-final-battle-ganondorf kind=boss priority=required est=10m learn="hb:15-bosses#the-final-tower,hb:05-combat-and-enemies#targeting-and-the-parry,hb:03-hero-mode#potions-fairies-and-elixir-soup" at="Through the doorway"}
 ### Defeat :spoiler[Ganondorf]
 **Prep:** saved at the warp pot, four full bottles, full magic, the **Mirror Shield** equipped, and Rupees in the wallet for the **Magic Armor**. Drink the **Elixir Soup** right before for double sword damage. The enemy health bar doesn't work in this fight.
 
@@ -65,7 +65,7 @@ Done when: the checklist is complete (or you've chosen to leave a gap), you've s
 2. **Second stage:** same idea, but wait for the jumping strike that ends each combo, then parry.
 3. **Last stage:** keep Zelda and Ganondorf both in front of you, at a middle distance. When light glints on her bow, raise the **Mirror Shield**: the arrow bounces into him.
 4. One reflected arrow fells him: run in and press **A** for the finishing blow.
-5. In trouble: fairies revive you automatically, and the Magic Armor blocks damage for Rupees. On a Game Over, choose not to save, quit Cemu (**L5** long press) and load the warp-pot save.
+5. In trouble: fairies revive you automatically, and the Magic Armor blocks damage for Rupees. On a Game Over, choose not to save, quit Cemu with a long press of **L5**, relaunch and load the warp-pot save. You restart lower in the tower: climb back to the warp-pot platform, refill and go through the doorway again.
 :::
 
 Done when: the credits roll. The Second Quest the game then offers is a new file, outside this guide.

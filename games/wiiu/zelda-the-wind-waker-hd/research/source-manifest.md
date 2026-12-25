@@ -8,7 +8,7 @@
 
 Keep credentials and private access links out of this file.
 
-## Game data (D01–D04)
+## Game data (D01–D05)
 
 ### D01–D04 — TWWHD Randomizer (SuperDude88)
 - URL: https://github.com/SuperDude88/TWWHD-Randomizer (main branch, pushed 2026-12-19): `logic/data/location_data.yaml` (D01), `logic/data/item_data.yaml` (D02), `command/WriteLocations.cpp` (D03), `README.md` (D04)
@@ -18,6 +18,16 @@ Keep credentials and private access links out of this file.
 - Reviewed sections: whole files; every location checked against the dump (data.md DATA-004)
 - Shared origins / independence: independent of the walkthroughs; its offsets are checked against the owner's dump, so file-backed entries count as game data
 - Original research files and claim IDs: data.md DATA-003 to DATA-009
+- Next action: none
+
+### D05 — zeldaret/tww, decompilation of the GameCube original
+- URL: https://github.com/zeldaret/tww (main branch), read 2026-12-25 through the GitHub API: `src/d/actor/d_a_bst.cpp`, `d_a_npc_md.cpp`, `d_a_npc_cb1.cpp`, `d_a_npc_photo.cpp`, `d_a_npc_bs1.cpp`, `d_a_obj_toripost.cpp`, `d_a_fganon.cpp`, `d_a_hmlif.cpp`, `d_a_player_sword.inc`; `src/d/d_snap.cpp`, `d_kankyo.cpp`, `d_kankyo_dayproc.inc`, `d_com_inf_game.cpp`, `d_item.cpp`; `src/JAZelAudio/JAIZelInst.cpp`
+- Game edition, platform and patch: GameCube (all versions); HD shares most logic. HD-specific checks were made against the dump where possible (data.md DATA-011 to DATA-013)
+- Accessed: 2026-12-25
+- Capture status: not captured (public source code; re-read on demand); working copies were kept in a scratch folder only
+- Reviewed sections: photo registration (Gohdan, Medli, Makar), their creation conditions, Lenzo's schedule, the Rock Spire shop countdown, the postbox letters, Phantom Ganon's sword, lift paths, Hurricane Spin cost, song patterns
+- Shared origins / independence: independent of the walkthroughs; game logic, not a guide
+- Original research files and claim IDs: data.md DATA-011 to DATA-013; to-confirm.md Resolved
 - Next action: none
 
 ## Walkthroughs and collectible lists (S001–S049)

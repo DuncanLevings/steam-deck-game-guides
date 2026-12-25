@@ -43,7 +43,7 @@ The **Moblins** and **Darknuts** in the hall are awake now, on both floors, and 
 3. **Moblins:** parry (**A** when the sword icon flashes) after a jab, then slash the back.
 4. **Darknuts:** parry to strip the helmet and armour straps, then slash the back. A dropped Darknut sword can be picked up and swung at the others.
 5. Grapple each Darknut and Moblin with the **Grappling Hook** before it dies to steal its spoil.
-6. If you die, reset (**L5** long press) and load the save from the sword step.
+6. If you die, quit Cemu (**L5** long press), relaunch and load the save from the sword step. If you start outside by the tower, sail into the light again.
 :::
 
 Then climb the stairs, go out to the courtyard and board the boat. Sail into the light to return to the Great Sea.
@@ -58,7 +58,7 @@ Done when: the hall is clear and you're back above the sea by the Tower of the G
 You come out beside the **Tower of the Gods** (E4).
 
 1. Feed the Fishman if the square is blank.
-2. Open **Treasure Chart 14** and salvage its ring of light here: a **Silver Rupee**.
+2. Open **[Treasure Chart 14](db:treasure-charts/tc-14)** and salvage its ring of light here: a **Silver Rupee**.
 3. **Beedle's Shop Ship** now circles the tower: buy **30 arrows** (60) if your quiver is low, and a **Red Potion** (30) for any empty bottle.
 
 Done when: the chest is up and your arrows are full.
@@ -67,7 +67,7 @@ Done when: the chest is up and your arrows are full.
 :::step{#16-hyrule-and-cyclos-six-eye-salvage kind=collect priority=optional est=5m collects="tc-06" ifSkipped="A Silver Rupee stays on the seabed for later." at="Six-Eye Reef, on the way"}
 ### Salvage Treasure Chart 6 at Six-Eye Reef
 1. Sail one square **west** to **Six-Eye Reef** (D4), a ring of rock walls.
-2. Open **Treasure Chart 6** and salvage its ring of light: a **Silver Rupee**.
+2. Open **[Treasure Chart 6](db:treasure-charts/tc-06)** and salvage its ring of light: a **Silver Rupee**.
 
 Done when: Treasure Chart 6's chest is up.
 :::
@@ -77,7 +77,7 @@ Done when: Treasure Chart 6's chest is up.
 1. Sail one square north to **Northern Triangle Island** (D3). The giant **cyclone** appears nearby. Save first (**L4** → **Save**); loading puts you back in this square.
 2. Put the **Deluxe Picto Box** on a button. Sail into the cyclone and let it pull you in.
 3. While it carries you round, aim up at the frog-like god riding the cloud at its top, and take the photo. Don't shoot him yet.
-4. Check the photo for the **gold Carlov mark**. If you were thrown out first, or there's no mark, sail back to the cyclone and try again.
+4. Check the photo for the **gold Carlov mark**. If you were thrown out first, or there's no mark, sail back to the cyclone and try again. If he's beaten before you have a good photo, don't save: quit Cemu (**L5** long press), relaunch and load the save from step 1.
 
 Done when: you have a photo of the wind god with the gold Carlov mark.
 :::

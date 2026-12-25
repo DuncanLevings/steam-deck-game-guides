@@ -20,7 +20,7 @@ A colour photo needs the Deluxe Picto Box (ST-034). Carlov's gallery opens after
 | MI-013 | Helmaroc King | During the Forsaken Fortress 2 boss fight only (e.g. while its beak is stuck) | S001 nintendo-gallery, ff-a1 (visit 2); S002 figurine-collection | 2 sources |
 | MI-014 | Tetra (also gives Gonzo, Mako, Niko, Nudge, Senza, Zuko) | Between the Helmaroc King and the scene in Hyrule that reveals her as Zelda (she follows Link). S002 adds a Second Quest chance on Outset | S001 nintendo-gallery, ff-a1; S002 figurine-collection | 2 sources |
 | MI-015 | Red (masked) Wizzrobe, Wind Temple mini-boss | Before defeating it | S001 nintendo-gallery, wind-temple-d1; S002 figurine-collection | 2 sources |
-| MI-016 | Gohdan | S001: photograph him on the wall after the fight (boss room can be re-entered); no source gives a second chance after leaving the tower for good | S001 nintendo-gallery, tower-of-the-gods-e5 | 1 source |
+| MI-016 | Gohdan | **Not missable** (settled 2026-12-25): the Gohdan head actor is placed in every layer of `SirenB_Room0` (DATA-011), is never deleted after the fight, and registers itself as a photo subject every frame it is drawn [zeldaret/tww `d_a_bst.cpp`]. S001: boss room can be re-entered | S001 nintendo-gallery; DATA-011 | dump + decomp + 1 source |
 | MI-017 | Gohma, Kalle Demos, Jalhalla, Molgera | First fight, or the Ganon's Tower rematch rooms | S001 nintendo-gallery, ganons-tower; S002 figurine-collection | 2 sources |
 | MI-018 | Mighty Darknut (caped) | Between returning to Hyrule with the full Triforce and the end of Ganon's Tower | S001 nintendo-gallery; S002 100-completion-checklist | 2 sources |
 | MI-019 | Phantom Ganon | Forsaken Fortress 2 mini-boss or any Ganon's Tower maze fight, before the last one | S001 ganons-tower; S002 figurine-collection | 2 sources |
@@ -67,5 +67,5 @@ Rich/poor pairs (Maggie's father, Mila's father) and young/old pairs (Komali, Me
 
 ## Gaps
 
-- Exact actor conditions for Kogoli (C-05), Gohdan's wall photo, and Legendary Pictograph availability by phase: data or first play.
+- Exact actor conditions for Kogoli (C-05): data or first play. Gohdan's wall photo and the Legendary Pictograph schedule were settled from the decomp and dump (DATA-011, DATA-012).
 - Whether Carlov keeps accepting photos once Ganon's Tower opens (S002 says go back through the portal; nothing says he stops).

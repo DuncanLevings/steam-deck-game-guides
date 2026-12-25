@@ -114,7 +114,7 @@ Practise on a throwaway file in the **third** Quest Log; your real file starts a
 1. At the file screen pick the third **Quest Log** → **New Game**, any name, and choose **Wii U GamePad** when asked for a controller. Play until you can move Link on the lookout tower.
 2. **Save:** press **L4**, tap **Save** on the Items screen, confirm, then press **L4** again. You keep playing after a save. Loading puts Link at a set start point of the island or dungeon, not the exact spot.
 3. **Reset:** hold **L5** until Cemu closes. Start the game's shortcut again and load the file. Anything since the save is gone. This is the guide's only reset: the game has no button combination for it.
-4. **Game Over:** the game offers to save, then **Continue** or **To Title Screen**. Saving there is an ordinary in-game save. If you'd rather go back to an older save, don't save; hold **L5** instead.
+4. **Game Over:** the game offers to save, then **Continue** or **To Title Screen**. The route never saves here: say **No**, hold **L5**, relaunch and load your last save, so every retry starts from a known spot.
 5. **Clean exit:** save, wait until the saving message is gone, then hold **L5**. Never close the game with the Steam menu's **Exit Game** while a file is open.
 6. Relaunch, load and check you're where the save put you. Then erase the practice file: at the file screen choose **Erase** → the third Quest Log.
 

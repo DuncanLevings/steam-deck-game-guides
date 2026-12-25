@@ -48,7 +48,6 @@ The Wii U version has no achievements and no completion percentage. The game's o
 | Kogoli | Before Dragon Roost Cavern |
 | Big Octo | Before the last of the six is killed |
 | :spoiler[Cyclos] | :spoiler[Before he's shot down] |
-| :spoiler[Gohdan] | :spoiler[Before leaving its room after the fight] |
 | :spoiler[Helmaroc King] | :spoiler[During the fight] |
 | :spoiler[Tetra and her crew] | :spoiler[Before the scene in Hyrule after the second Forsaken Fortress] |
 | :spoiler[Masked Wizzrobe] | :spoiler[Before it's killed] |
@@ -69,7 +68,7 @@ Each is a missable step, placed before the event that closes it. Taking the phot
 
 ## Point of no return
 
-:spoiler[**Ganon's Tower** is not a trap at first. Lighting the torches in its main hall opens a portal back to the sea, so you can still leave to finish anything. The point of no return is the **final doorway** after the warp-pot platform.]
+:spoiler[**Ganon's Tower** is not a trap at first. Solving the torch puzzle off its main hall opens a portal back to the sea, so you can still leave to finish anything. The point of no return is the **final doorway** after the warp-pot platform.]
 
 :spoiler[**Before you go through it:**]
 

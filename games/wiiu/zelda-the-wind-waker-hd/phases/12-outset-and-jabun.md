@@ -47,7 +47,7 @@ Done when: a bottle shows Elixir Soup.
 **Orca**, the old swordsman, is in his house, where he trained you in the prologue. His training game is free and can be repeated.
 
 - The session ends when Orca hits you **three times**.
-- Prizes by hits in one session: **100** a Purple Rupee, **300** an Orange Rupee, **500** a **Piece of Heart**. Higher tiers include the lower ones, so aim straight for 500.
+- Prizes by hits in one session: **100** a Purple Rupee, **300** an Orange Rupee, **500** a **[Piece of Heart](db:pieces-of-heart/outset-island-orca-hit-500-times)**. Higher tiers include the lower ones, so aim straight for 500.
 - Save first (**L4** → **Save**) so a bad run costs nothing.
 
 :::threats
@@ -59,7 +59,7 @@ Done when: a bottle shows Elixir Soup.
 1. Target him (hold **ZL**) and stand still.
 2. Slash three or four times with **B**, then raise the shield (**ZR**) before he swings. Lower it and repeat.
 3. Don't use parries; plain slashes and the shield are safer.
-4. If he catches you a third time early, just talk to him again and start over.
+4. If he catches you a third time early, just talk to him again and start over. If you ever run out of hearts, quit Cemu (**L5** long press), relaunch and load your save on Outset.
 :::
 
 Done when: you have 500 hits in one session and the Piece of Heart.
@@ -78,7 +78,7 @@ Done when: you have the Outset photos you want, with at least two empty slots.
 ::::step{#12-outset-and-jabun-jabun kind=story priority=required est=10m collects="gear-nayru-s-pearl" learn="hb:06-sailing-and-songs#the-boat-and-its-tools" at="Jabun's cave"}
 ### Blast open Jabun's cave for Nayru's Pearl
 1. Save on the island (**L4** → **Save**). If the whirlpool goes badly you can retry from here.
-2. Board the boat and sail around Outset's cliffs, away from the village beach, until you see a huge stone slab set into the cliff face.
+2. Board the boat and sail round to the back of Outset, the side facing away from the village beach and pier, until you see a huge cracked stone slab set into the cliff face.
 3. As you get close a **whirlpool** forms and drags the boat round in circles. Set **Bombs** to a button: on the boat they fire from the cannon.
 4. Shoot the slab to pieces (see plan). The boat sails into the cave on its own.
 5. **Jabun**, the water spirit, speaks with the King of Red Lions and hands over **Nayru's Pearl**. The endless night lifts when you leave.
@@ -91,7 +91,7 @@ Done when: you have the Outset photos you want, with at least two empty slots.
 :::plan
 1. Aim each shot only when the target circle sits on the slab, and only fire as you swing past it.
 2. Break the **top** section first, then work downward. About three hits break each section.
-3. If you're thrown out, buy 30 more bombs at Beedle's ship and try again.
+3. If you're thrown out, buy 30 more bombs at Beedle's ship and try again. If you lose all your hearts instead, quit Cemu (**L5** long press), relaunch and load the save from step 1: you start on Outset.
 :::
 
 Done when: you have Nayru's Pearl and you're back outside under a clear sky.
@@ -104,7 +104,7 @@ Done when: you have Nayru's Pearl and you're back outside under a clear sky.
 **Northern Fairy Island** is at C1, near the top of the Sea Chart, a long sail north. Use the **Swift Sail** and head straight there.
 
 1. If you left Treasure Chart 24's chest in [phase 10](step:10-windfall-second-visit-northern-fairy-salvage) because your wallet was full, open the chart as you arrive: its ring of light is in this square. Stop on the ring and use the **Grappling Hook** from the boat to haul up the chest: a **Silver Rupee** (200).
-2. Land on the small heart-shaped island. A **Blue ChuChu** sits near the eastern palm tree: stun it with the **Boomerang**, then slash it for **Blue Chu Jelly**. Never sell Blue Chu Jelly; each Blue ChuChu drops it only once.
+2. Land on the small island. A **Blue ChuChu** sits near the eastern palm tree: stun it with the **Boomerang**, then slash it for **Blue Chu Jelly**. Never sell Blue Chu Jelly; each Blue ChuChu drops it only once.
 3. Bomb the large boulder blocking the giant conch shell in the middle, go in and drop down the hole.
 4. The **Great Fairy** raises your wallet to **5,000 Rupees**.
 5. Catch a fairy in any empty bottle, then save before you leave.

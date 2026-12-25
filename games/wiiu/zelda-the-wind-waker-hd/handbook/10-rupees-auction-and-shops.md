@@ -38,9 +38,9 @@ summary: "Wallet sizes, where Rupees come from, the night auction and every shop
 - **Prizes**: minigames, chests, Big Octos and reef fortresses (see [Minigames](hb:13-minigames-and-side-quests#minigames)).
 - **Selling spare spoils** to Beedle, 10 to 20 each, but only above the counts you need (see [Quotas to keep](hb:11-spoils-and-trading#quotas-to-keep)).
 
-**If you're short**, the best top-up is **Fishman target practice** once you have the Hero's Bow: 10 Rupees per target and 200 for hitting all 10, free and repeatable, at roughly 100 Rupees a minute once you're steady (see [The Sea Chart and Fishmen](hb:07-sea-chart-and-salvage#the-sea-chart-and-fishmen)). The Boating Course (F7) also pays, more slowly.
+**If you're short**, the best top-up is **Fishman target practice** once you have the Hero's Bow: 10 Rupees per hit and 200 for hitting him with all 10 arrows, repeatable for one scoop of bait (10 Rupees) a game, at roughly 100 Rupees a minute once you're steady (see [The Sea Chart and Fishmen](hb:07-sea-chart-and-salvage#the-sea-chart-and-fishmen)). The Boating Course (F7) also pays, more slowly.
 
-**Magic Armor spends Rupees.** :spoiler[In this version the Magic Armor protects you by spending Rupees for each hit you take, and switches off at 0. Keep a full 5,000 wallet before relying on it.] How much each hit costs isn't documented; watch your counter the first time.
+**Magic Armor spends Rupees.** :spoiler[In this version the Magic Armor protects you by spending Rupees for each hit you take, and switches off at 0. Keep a full 5,000 wallet before relying on it.] Neither the game nor any guide says how much each hit costs, so watch your counter the first time you're hit with it on. To be confirmed while playing.
 
 Breaking the vases in the Auction House costs **10 Rupees each** after a warning. Leave them alone.
 

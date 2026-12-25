@@ -25,7 +25,7 @@ Forest Water from Forest Haven turns into plain water **30 minutes** after you l
    5. **Private Oasis** (E5): warp to the **Tower of the Gods**, sail one square south; the tree is by the pool.
    6. **Eastern Fairy Island** (E3): warp to the Tower again, sail one square north.
    7. **Mother & Child Isles** (B2): warp to **Tingle Island** and sail north-west (warping straight to Mother & Child drops you inside the cliff ring). The tree is on **Child Isle**, the small one.
-   8. **Star Island** (B1): one square north. The eighth tree grows at once and gives you a **Piece of Heart**.
+   8. **Star Island** (B1): one square north. The eighth tree grows at once and gives you a **[Piece of Heart](db:pieces-of-heart/great-sea-withered-trees)**.
 5. If the water turns plain before the last tree, go back to Forest Haven, refill and start again: every tree must be watered on one bottle.
 
 Done when: the eighth tree has given you its Piece of Heart.
@@ -63,7 +63,7 @@ Done when: the Fountain Idol is in your Delivery Bag.
 2. **Bomb Island:** warp to **Forest Haven**, sail north. Trade the **Big Sale Flag** for a **Hero's Flag** (75).
 3. **Greatfish Isle:** warp there. Trade the **Hero's Flag** for a **Postman Statue** (100).
 4. **Child Isle:** warp to Tingle Island, sail north-west. Trade the **Postman Statue** for the **Shop Guru Statue** (200).
-5. **Greatfish Isle:** warp there and show the **Shop Guru Statue** to the merchant who's been dreaming of it: he gives you a **Piece of Heart**.
+5. **Greatfish Isle:** warp there and show the **Shop Guru Statue** to the merchant who's been dreaming of it: he gives you a **[Piece of Heart](db:pieces-of-heart/great-sea-goron-trading-reward)**.
 6. If a merchant says he's done for the day, play the **Song of Passing** to the next morning and try again.
 
 Done when: the Greatfish merchant has given you his Piece of Heart.
@@ -77,9 +77,9 @@ Do this only if you're short: Mrs. Marie wants **20 more Joy Pendants**, and Doc
 
 1. Warp to **Outset Island** (B7). Fill your bottles as in [phase 25](step:25-cabana-and-savage-labyrinth-prep) and enter the **Savage Labyrinth** under the stone head.
 2. Before killing anything, grab its spoil with the **Grappling Hook**: one **Joy Pendant** from each **Bokoblin** (floors 3, 8, 14, 17, 18) and **Green Chu Jelly** from the Green ChuChus (floors 12 and 17). Nothing drops after a kill here.
-3. On floor **20**, take the warp back to the surface. Repeat the run if you're still short.
+3. On floor **20**, take the warp back to the surface. Each run gives at least five Joy Pendants; repeat until you have enough (each new visit starts at floor 1).
 
-Done when: you hold at least 20 Joy Pendants and 15 Green Chu Jelly, or after two runs.
+Done when: you hold at least 20 Joy Pendants and 15 Green Chu Jelly.
 :::
 
 ::area[Windfall Island, second stop]{ends="you leave Windfall"}
@@ -99,7 +99,7 @@ Windfall has small metal **Joy Pedestals** set out around town. Fill the **14 ou
 1. Buy decorations at **Zunari's** stall. **Town Flowers** at 10 Rupees each are fine for every pedestal. He lets you carry only **three** of his goods at a time.
 2. Set a decoration to a button and use it at a pedestal. Repeat, three at a time, until all 14 outdoor pedestals hold something (5 trips, 140 Rupees).
 3. Look along the waterfront paths and up the hill as well as in the plaza.
-4. Talk to **Sam**, the man on the bench on the cliff near the café (daytime): he gives you a **Piece of Heart**. If he doesn't, a pedestal is still empty.
+4. Talk to **Sam**, the man on the bench on the cliff near the café (daytime): he gives you a **[Piece of Heart](db:pieces-of-heart/windfall-island-sam-decorate-island)**. If he doesn't, a pedestal is still empty.
 
 Done when: Sam has given you his Piece of Heart.
 :::
@@ -127,7 +127,7 @@ Done when: both potions are on sale at Doc Bandam's.
 :::step{#29-side-quest-sweep-chart-45-salvage kind=collect priority=optional est=6m collects="tc-45" learn="hb:07-sea-chart-and-salvage#treasure-charts-and-salvage" at="On arrival"}
 ### Raise Treasure Chart 45's treasure
 1. From Windfall, sail north-east through **Crescent Moon Island** (E1) to **Seven-Star Isles** (F1).
-2. Open **Treasure Chart 45** and raise the chest: a **Silver Rupee**. Every Treasure Chart is now salvaged.
+2. Open **[Treasure Chart 45](db:treasure-charts/tc-45)** and raise the chest: a **Silver Rupee**. Every Treasure Chart is now salvaged.
 3. Save.
 
 Done when: Treasure Chart 45's treasure is raised and the game is saved.

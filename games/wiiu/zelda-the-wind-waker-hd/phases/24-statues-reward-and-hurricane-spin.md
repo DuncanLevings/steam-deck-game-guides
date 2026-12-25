@@ -10,8 +10,8 @@ Cash in the five Tingle Statues, learn the Hurricane Spin before the Triforce hu
 
 :::step{#24-statues-reward-and-hurricane-spin-prep kind=prep priority=recommended est=3m learn="hb:07-sea-chart-and-salvage#treasure-charts-and-salvage,hb:06-sailing-and-songs#warping"}
 ### Check your statues, crests and charts
-1. Press **L4** for the GamePad picture. On the **Quest Status** screen check you have all **five Tingle Statues** collected from the dungeons (they wait for you on Tingle Island, so they don't show as items; if you skipped one, the statue reward below pays only for those you found).
-2. Open the **Spoils Bag**: count your **Knight's Crests**. Orca needs **10**.
+1. Check you took all **five Tingle Statues**: [Forbidden](step:14-tingle-statues-and-rock-spire-forbidden-statue), [Dragon](step:14-tingle-statues-and-rock-spire-dragon-statue), [Goddess](step:15-tower-of-the-gods-goddess-statue), [Earth](step:22-earth-temple-bridge-statue) and [Wind](step:23-wind-temple-tingle-statue). They go straight to Tingle Island, so they never show in your items; those steps' ticks are your record. A missing one can still be fetched from its dungeon before you visit Ankle.
+2. Press **L4** for the GamePad picture and open the **Spoils Bag**: count your **Knight's Crests**. Orca needs **10**.
 3. Open the **Sea Chart** and the chart list. This phase raises the treasure of **Treasure Charts 2, 5, 20, 31, 33 and 38** (Pieces of Heart) and **19, 21, 26, 32 and 41** (special charts), plus Treasure Chart 4 if you left it in phase 17. Treasure Chart 13 waits for phase 26. Charts already raised show as salvaged in the list.
 4. Salvage reminder: open the chart, sail to the marked spot, find the beam of light, take the sail down and creep in, then drop the **Grappling Hook** from the D-pad when the chime is loudest.
 
@@ -45,16 +45,16 @@ Done when: the Picto Box holds a gold-marked colour pictograph of Knuckle.
 
 :::step{#24-statues-reward-and-hurricane-spin-octo-and-light-ring kind=collect priority=optional est=6m collects="tc-26,chart-octo,tc-21,chart-light-ring" learn="hb:07-sea-chart-and-salvage#special-charts" at="East and south of Tingle Island"}
 ### Raise the Octo Chart and the Light Ring Chart
-1. Sail one square east to **Northern Triangle Island** (D3). Open **Treasure Chart 26** and raise its chest: the **Octo Chart**.
-2. Sail one square south-west to **Cyclops Reef** (C4). If its cannons fire on you, sink them with the boat's cannon first. Open **Treasure Chart 21** and raise the **Light Ring Chart**.
+1. Sail one square east to **Northern Triangle Island** (D3). Open **[Treasure Chart 26](db:treasure-charts/tc-26)** and raise its chest: the **Octo Chart**.
+2. Sail one square south-west to **Cyclops Reef** (C4). If its cannons fire on you, sink them with the boat's cannon first. Open **[Treasure Chart 21](db:treasure-charts/tc-21)** and raise the **Light Ring Chart**.
 
 Done when: both special charts are in your chart list.
 :::
 
 :::step{#24-statues-reward-and-hurricane-spin-west-hearts kind=collect priority=optional est=7m collects="tc-38,poh-33,tc-02,poh-32" at="Three-Eye Reef and Rock Spire"}
 ### Raise the hearts at Three-Eye Reef and Rock Spire
-1. Sail west past **Greatfish Isle** (B4) to **Three-Eye Reef** (A4). Sink any cannons that open fire. Open **Treasure Chart 38** and raise a **Piece of Heart**.
-2. Sail one square north-east to **Rock Spire Isle** (B3). Open **Treasure Chart 2** (Maggie's father's chart) and raise another **Piece of Heart**.
+1. Sail west past **Greatfish Isle** (B4) to **Three-Eye Reef** (A4). Sink any cannons that open fire. Open **[Treasure Chart 38](db:treasure-charts/tc-38)** and raise a **Piece of Heart**.
+2. Sail one square north-east to **Rock Spire Isle** (B3). Open **[Treasure Chart 2](db:treasure-charts/tc-02)** (Maggie's father's chart) and raise another **Piece of Heart**.
 
 Done when: both Pieces of Heart are yours.
 :::
@@ -62,7 +62,7 @@ Done when: both Pieces of Heart are yours.
 :::step{#24-statues-reward-and-hurricane-spin-great-fairy-chart kind=collect priority=optional est=4m collects="tc-41,chart-great-fairy" at="Four-Eye Reef"}
 ### Raise the Great Fairy Chart at Four-Eye Reef
 1. Sail one square north-west to **Four-Eye Reef** (A2). Sink any cannons that fire.
-2. Open **Treasure Chart 41** and raise the **Great Fairy Chart**.
+2. Open **[Treasure Chart 41](db:treasure-charts/tc-41)** and raise the **Great Fairy Chart**.
 
 Done when: the Great Fairy Chart is in your chart list.
 :::
@@ -95,17 +95,17 @@ Done when: the Piece of Heart is yours, or you raised it in phase 17.
 
 :::step{#24-statues-reward-and-hurricane-spin-forest-haven-loop kind=collect priority=optional est=10m collects="tc-31,poh-34,tc-32,chart-sea-hearts,tc-33,poh-35" at="Forest Haven, Boating Course and Five-Star Isles"}
 ### Raise the treasures around Forest Haven
-1. Warp to **Forest Haven** (F6). Open **Treasure Chart 31** (Kamo's full-moon chart) and raise a **Piece of Heart**.
-2. Sail one square south to the **Boating Course** (F7). Open **Treasure Chart 32** and raise the **Sea Hearts Chart**.
-3. Sail one square east to **Five-Star Isles** (G7). Open **Treasure Chart 33** (Minenco's chart) and raise a **Piece of Heart**.
+1. Warp to **Forest Haven** (F6). Open **[Treasure Chart 31](db:treasure-charts/tc-31)** (Kamo's full-moon chart) and raise a **Piece of Heart**.
+2. Sail one square south to the **Boating Course** (F7). Open **[Treasure Chart 32](db:treasure-charts/tc-32)** and raise the **Sea Hearts Chart**.
+3. Sail one square east to **Five-Star Isles** (G7). Open **[Treasure Chart 33](db:treasure-charts/tc-33)** (Minenco's chart) and raise a **Piece of Heart**.
 
 Done when: both Pieces of Heart and the Sea Hearts Chart are yours.
 :::
 
 :::step{#24-statues-reward-and-hurricane-spin-bomb-and-thorned kind=collect priority=optional est=8m collects="tc-20,poh-39,tc-05,poh-41" at="Bomb Island and Thorned Fairy Island"}
 ### Raise the hearts at Bomb Island and Thorned Fairy Island
-1. Warp to **Forest Haven** again and sail one square north to **Bomb Island** (F5). Open **Treasure Chart 20** (from the Earth Temple) and raise a **Piece of Heart**.
-2. Sail one square north-east to **Thorned Fairy Island** (G4). Open **Treasure Chart 5** (from the Wind Temple) and raise a **Piece of Heart**.
+1. Warp to **Forest Haven** again and sail one square north to **Bomb Island** (F5). Open **[Treasure Chart 20](db:treasure-charts/tc-20)** (from the Earth Temple) and raise a **Piece of Heart**.
+2. Sail one square north-east to **Thorned Fairy Island** (G4). Open **[Treasure Chart 5](db:treasure-charts/tc-05)** (from the Wind Temple) and raise a **Piece of Heart**.
 
 Done when: both Pieces of Heart are yours.
 :::
@@ -115,7 +115,7 @@ Done when: both Pieces of Heart are yours.
 :::step{#24-statues-reward-and-hurricane-spin-island-hearts kind=collect priority=optional est=5m collects="tc-19,chart-island-hearts" learn="hb:12-great-fairies-and-upgrades#heart-pieces-and-containers" at="On arrival"}
 ### Raise the Island Hearts Chart and check for missed hearts
 1. Warp to **Dragon Roost Island** (F2) and sail one square east to the **Flight Control Platform** (G2).
-2. Open **Treasure Chart 19** and raise the **Island Hearts Chart**.
+2. Open **[Treasure Chart 19](db:treasure-charts/tc-19)** and raise the **Island Hearts Chart**.
 3. Open the **Island Hearts Chart** and the **Sea Hearts Chart**: between them they mark every Piece of Heart on islands and under the sea. Note any marked spot you haven't cleared; phases 28 and 29 pick up the rest.
 4. Save from the GamePad's Item screen.
 

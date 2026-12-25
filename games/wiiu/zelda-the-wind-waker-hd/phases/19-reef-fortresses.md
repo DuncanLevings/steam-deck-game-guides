@@ -15,6 +15,7 @@ With the fortress fallen, the six "eye" reefs now bristle with cannons and gunbo
 - When the last one goes, a chest appears on top of one of the round "eye" pillars inside.
 - Land at the wall by the entrance gap, walk up the slope along the top of the wall to its highest point, play the **Wind's Requiem** to set the wind towards the chest, and glide to it with the **Deku Leaf**.
 - Cannon hits do double damage in Hero Mode, and nothing at sea drops hearts. Keep moving between shots, and keep a fairy bottled.
+- Save before sailing into each reef. If you run out of hearts, quit Cemu (**L5** long press), relaunch and load: you start at sea in the square where you saved.
 
 1. Fill up to **99 bombs** (Windfall **Bomb Shop**: 30 for 50 Rupees).
 2. Check your bomb count after each reef. Below 30, refill before the next one.
@@ -28,7 +29,7 @@ Done when: the bomb bag is full and a fairy is bottled.
 ### Clear Six-Eye Reef for Treasure Chart 26
 1. Play the **Ballad of Gales** to the **Tower of the Gods** and sail one square west to **Six-Eye Reef** (D4).
 2. Sink every wall cannon and gunboat inside the reef.
-3. The chest appears on the south-western pillar. Climb the wall from the entrance slope, set the wind towards it and glide over: **Treasure Chart 26**.
+3. The chest appears on the south-western pillar. Climb the wall from the entrance slope, set the wind towards it and glide over: **[Treasure Chart 26](db:treasure-charts/tc-26)**.
 4. Optional: the lone sea platform in this square holds a **Skull Necklace** once its cannons are sunk; climb its ladder for the chest.
 
 Done when: you have Treasure Chart 26.
@@ -38,7 +39,7 @@ Done when: you have Treasure Chart 26.
 ### Clear Cyclops Reef for Treasure Chart 21
 1. Sail one square west to **Cyclops Reef** (C4), the reef with a single pillar.
 2. Sink every wall cannon and gunboat.
-3. The chest appears on the lone pillar. Climb the wall from the entrance slope and glide to it: **Treasure Chart 21**.
+3. The chest appears on the lone pillar. Climb the wall from the entrance slope and glide to it: **[Treasure Chart 21](db:treasure-charts/tc-21)**.
 4. Optional: the sea platform in this square gives a **Golden Feather** once you beat the enemies on top. Hoskit on Dragon Roost wants 20 of those.
 
 Done when: you have Treasure Chart 21.
@@ -50,14 +51,14 @@ Done when: you have Treasure Chart 21.
 ### Clear Three-Eye Reef for Treasure Chart 32
 1. Play the Ballad of Gales to **Greatfish Isle** and sail one square west to **Three-Eye Reef** (A4).
 2. Sink every wall cannon and gunboat.
-3. The chest appears on the southernmost pillar. Glide to it from the high point of the wall: **Treasure Chart 32**.
+3. The chest appears on the southernmost pillar. Glide to it from the high point of the wall: **[Treasure Chart 32](db:treasure-charts/tc-32)**.
 
 Done when: you have Treasure Chart 32.
 :::
 
 :::step{#19-reef-fortresses-western-fairy kind=unlock priority=recommended est=8m collects="fairy-western,upgrade-quiver-60" learn="hb:12-great-fairies-and-upgrades#great-fairies,hb:08-items-and-equipment#capacity-upgrades" ifSkipped="The quiver stays at 30 arrows; the Wind Temple and the later Triforce hunt use many arrows, so you'd buy refills more often." affects="19-reef-fortresses-thorned-fairy" at="Western Fairy Island, A3"}
 ### Free the Western Fairy for a bigger quiver
-1. Sail one square north to **Western Fairy Island** (A3), the small heart-shaped island with a ring of flames round its shell.
+1. Sail one square north to **Western Fairy Island** (A3), a small island with a ring of flames round its shell.
 2. Pound the wooden peg in front of the shell with the **Skull Hammer**: the flames go out.
 3. Go in, drop down the hole and talk to the **Great Fairy**: your quiver now holds **60 arrows**. Scoop a fairy into any empty bottle before you leave.
 4. Outside, a **Blue ChuChu** hides by the southern palm tree. Beat it for **Blue Chu Jelly** (Blue ChuChus never come back, so never sell the jelly).
@@ -70,7 +71,7 @@ Done when: the quiver holds 60 arrows.
 ### Clear Four-Eye Reef for Treasure Chart 19
 1. Sail one square north to **Four-Eye Reef** (A2), just south of the fortress.
 2. Sink every wall cannon and gunboat.
-3. The chest appears on the north-western pillar. Glide to it from the high point of the wall: **Treasure Chart 19**.
+3. The chest appears on the north-western pillar. Glide to it from the high point of the wall: **[Treasure Chart 19](db:treasure-charts/tc-19)**.
 
 Done when: you have Treasure Chart 19.
 :::
@@ -80,8 +81,8 @@ Done when: you have Treasure Chart 19.
 :::step{#19-reef-fortresses-five-eye kind=collect priority=optional est=10m collects="reef-five-eye,tc-41" ifSkipped="No Treasure Chart 41, so no Great Fairy Chart later." at="Five-Eye Reef, B6"}
 ### Clear Five-Eye Reef for Treasure Chart 41
 1. Refill bombs if you're below 30. Play the Ballad of Gales to **Outset Island** and sail one square north to **Five-Eye Reef** (B6).
-2. Sink every wall cannon and gunboat. The pillars hide some cannons: circle the reef and stop the boat to aim.
-3. The chest appears on the central pillar. Glide to it from the high point of the wall: **Treasure Chart 41**.
+2. Sink every cannon; the chest appears once the last one is gone. The pillars hide some of them: circle the reef and stop the boat to aim.
+3. The chest appears on the central pillar. Glide to it from the high point of the wall: **[Treasure Chart 41](db:treasure-charts/tc-41)**.
 4. Optional: the sea platform in this square has a chest with a **Golden Feather**.
 
 Done when: you have Treasure Chart 41.
@@ -91,7 +92,7 @@ Done when: you have Treasure Chart 41.
 ### Clear Two-Eye Reef for Treasure Chart 13
 1. Play the Ballad of Gales to **Southern Fairy Island** and sail one square south to **Two-Eye Reef** (D7).
 2. Sink every wall cannon and gunboat.
-3. The chest appears on one of the two pillars. Glide to it from the high point of the wall: **Treasure Chart 13**.
+3. The chest appears on one of the two pillars. Glide to it from the high point of the wall: **[Treasure Chart 13](db:treasure-charts/tc-13)**.
 
 Done when: you have Treasure Chart 13.
 :::

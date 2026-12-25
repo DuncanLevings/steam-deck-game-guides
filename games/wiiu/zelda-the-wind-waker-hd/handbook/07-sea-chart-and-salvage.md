@@ -16,7 +16,7 @@ The **Sea Chart** is the map of the whole ocean, on the GamePad picture (L4, the
 
 Fishmen appear only after Dragon Roost Cavern, the first dungeon. In this version a Fishman stays put after he's been fed, and you can **re-read every tip** from the Sea Chart, so you don't need to remember them. Charting all 49 squares is part of 100%; the route feeds each Fishman as it passes.
 
-**Target practice.** Once you have the Hero's Bow, a Fishman offers a shooting game: 10 Rupees for each target you hit and 200 for hitting all 10. It's free and repeatable, and the best way to top up Rupees when you're short (see [Wallets and Rupee income](hb:10-rupees-auction-and-shops#wallets-and-rupee-income)).
+**Target practice.** Once you have the Hero's Bow, a Fishman offers a shooting game after his tip: he lends you 10 arrows and leaps out of the sea, paying 10 Rupees for each arrow that hits him, or 200 if all 10 hit. Each game costs one scoop of bait (10 Rupees); to play again, throw more bait. It's repeatable and the best way to top up Rupees when you're short (see [Wallets and Rupee income](hb:10-rupees-auction-and-shops#wallets-and-rupee-income)).
 
 ## Treasure Charts and salvage
 
@@ -41,6 +41,8 @@ If the crane comes up empty, you're off the spot: raise it, nudge the boat with 
 | Green Rupee (1) | 1 (Treasure Chart 18) |
 
 The other sunken treasures (Big Octo rewards, warships and Rupee rings) don't need a chart: rings of light simply appear where they are.
+
+Every chart with its square, its treasure, where it comes from and the steps that get and raise it: [Treasure Charts](db:treasure-charts).
 
 ## Special charts
 

@@ -2,6 +2,7 @@
 id: "15-bosses"
 title: "Bosses"
 summary: "Every boss and mini-boss: how the fight works and the safe way through in Hero Mode."
+firstSeen: 05-dragon-roost-cavern
 ---
 
 ## Preparing for a boss
@@ -10,7 +11,7 @@ Each main dungeon ends with a boss behind the Big Key door. Beating it gives a *
 
 Before every boss:
 
-- **Save just outside the door.** A death means a reset to that save (see [Resetting and quitting safely](hb:02-basics#resetting-and-quitting-safely)).
+- **Save just outside the door.** After a death with no fairy left, quit Cemu with a long press of **L5**, relaunch and load that save; loading puts you at the dungeon's entrance, so the walk back is short if you've opened the warp pots (see [Resetting and quitting safely](hb:02-basics#resetting-and-quitting-safely)).
 - **At least one bottled fairy.** Most dungeons have a fairy in a pot just outside the boss door; bottle it.
 - **Elixir Soup**, once Grandma makes it: drink a serving at the door for full health and double sword damage until you're hit.
 - **Full ammunition and magic** for the dungeon's item: arrows, bombs, or magic for gliding.
@@ -18,7 +19,7 @@ Before every boss:
 
 Each boss step in the route has the full plan behind its help tiers; this topic explains how each fight works.
 
-## Gohma
+## The Dragon Roost Cavern boss
 
 The boss of **Dragon Roost Cavern**: a giant armoured insect in a lava pit, with :spoiler[the dragon **Valoo's** tail hanging from the ceiling above it].
 
@@ -29,7 +30,7 @@ The boss of **Dragon Roost Cavern**: a giant armoured insect in a lava pit, with
 
 With only a few hearts at this point, every hit hurts. Carry a fairy or a Red Potion in Medli's bottle.
 
-## Kalle Demos
+## The Forbidden Woods boss
 
 The boss of the **Forbidden Woods**: a giant flower-like plant hanging from vines in the ceiling, :spoiler[holding Makar captive].
 
@@ -38,7 +39,7 @@ The boss of the **Forbidden Woods**: a giant flower-like plant hanging from vine
 - **This version's change**: :spoiler[the Boomerang no longer hits the core on its way back, so all damage is with the sword.]
 - **Dangers**: :spoiler[tendrils and roots lash out across the floor. Stand back far enough to see several vines at once, and keep moving while you aim.]
 
-## Gohdan
+## The Tower of the Gods boss
 
 The boss of the **Tower of the Gods**: a huge stone head on the wall with two floating hands.
 
@@ -47,9 +48,9 @@ The boss of the **Tower of the Gods**: a huge stone head on the wall with two fl
 - **Damaging it**: :spoiler[throw a **bomb** into the open mouth. Three bombs finish it; each round it gets a little faster.]
 - **Dangers**: :spoiler[the hands slap and shove you towards the edge of the platform, and the head spits homing fireballs. Falling off drops you to an electrified floor: run to a ladder in a corner and climb back up.]
 - **Ammunition**: :spoiler[if you run out of arrows, it eventually spits out a bundle for you. Don't rely on it: enter with a full quiver and bomb bag.]
-- **Photo**: :spoiler[after the fight, Gohdan stays on the wall. Photograph it before you leave the room.]
+- **Photo**: :spoiler[after the fight, Gohdan's face goes back to the wall and stays there on every later visit. A photo of it from the front counts, so this one can't be missed.]
 
-## Helmaroc King
+## The fortress boss
 
 :spoiler[The giant masked bird, fought in the **Forsaken Fortress** on your second visit.]
 
@@ -59,7 +60,7 @@ The boss of the **Tower of the Gods**: a huge stone head on the wall with two fl
 - **Dangers**: :spoiler[the wing gusts. Walk against the wind, never with it, so you don't hit the spikes.]
 - **Photo**: :spoiler[only during this fight, for example while the beak is stuck.]
 
-## Jalhalla
+## The Earth Temple boss
 
 :spoiler[The boss of the **Earth Temple**: a giant Poe made of many small ones, fought in a round room with spiked pillars and a beam of light from the ceiling that moves around.]
 
@@ -69,7 +70,7 @@ The boss of the **Tower of the Gods**: a huge stone head on the wall with two fl
 - **Dangers**: :spoiler[if it lands on Link he's flattened and his **controls reverse** for a while (stepping into the light cures it). The small Poes also attack if you stand still.]
 - **No fairy pot** :spoiler[outside this boss door. Bottle your fairies before you come down.]
 
-## Molgera
+## The Wind Temple boss
 
 :spoiler[The boss of the **Wind Temple**: a giant sand worm in a pit of sinking sand that slowly pulls you to the middle.]
 
@@ -90,12 +91,12 @@ Each main dungeon has a mini-boss partway through, usually guarding the dungeon'
 - :spoiler[**Wind Temple**: the **masked Wizzrobe**, a teleporting wizard who summons other enemies. Photograph it first, then hit it with arrows or the sword whenever it appears. The Hookshot chest follows.]
 - :spoiler[**Mighty Darknuts**: caped Darknuts in Hyrule and Ganon's Tower. Cut or burn the cape off, then fight as with any Darknut. Each hit is 4 hearts.]
 
-## Ganon's Tower
+## The final tower
 
 :spoiler[The final dungeon, reached from Hyrule once the Triforce of Courage is complete.]
 
 - :spoiler[**Four rematch rooms**: Gohma, Kalle Demos, Jalhalla and Molgera again, each with only the items you had when you first fought them. Same plans as above. These are second chances at their photos; they give no Heart Container.]
-- :spoiler[**The main hall**: lighting its torches opens a portal back to the sea. Until you pass the final doorway, you can still leave and finish anything outstanding (see [Point of no return](hb:16-checklist-and-missables#point-of-no-return)).]
+- :spoiler[**The main hall**: solving its torch puzzle (watch the torch order, then hit crystals in that order with the Boomerang) opens a portal back to the sea. Until you pass the final doorway, you can still leave and finish anything outstanding (see [Point of no return](hb:16-checklist-and-missables#point-of-no-return)).]
 - :spoiler[**Phantom Ganon's maze**: a chain of rooms where Phantom Ganon (or several copies) attacks. Hit the real one with his orbs, as before. When he falls he drops his sword: go through the door its handle points to. At the end, a chest holds the **Light Arrows**.]
 - :spoiler[**Puppet Ganon**: three forms, each with a glowing blue weak point at the end of its tail. **Light Arrows** are the weapon. The first form is a puppet hung on strings: shoot the tail from behind (the Boomerang can cut its strings to slow it). The second is a spider that drops from the ceiling: watch its reflection in the water on the floor, dodge, and shoot the weak point as it lands. The third is a fast flying worm: shoot the tail as it passes. Three hits per form. Enter with full magic and Blue Potions or Elixir Soup. Photograph the first form, then save and reload to carry the photo out.]
 - :spoiler[**Ganondorf**, on the roof: a sword duel against his two swords, with **Princess Zelda** helping. Parry his strikes. When Zelda fires a **Light Arrow** at him, hold up the **Mirror Shield** to reflect it onto him; then attack. The final blow is a parry. The Hero's Charm shows nothing for this fight or Puppet Ganon.]

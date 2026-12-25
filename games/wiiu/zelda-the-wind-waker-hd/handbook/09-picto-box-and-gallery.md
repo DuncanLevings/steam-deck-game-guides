@@ -18,7 +18,7 @@ A few people ask for a picture of something as a side quest (a full moon, a pers
 
 ## Carlov and the figurines
 
-**Carlov** is a sculptor who makes a **figurine** from a pictograph of each person, creature or boss in the game, and displays them in the **Nintendo Gallery**. The gallery is a hidden cave on the side of Forest Haven: the entrance opens once you fly a seagull (with a **Hyoi Pear**) into a switch on the cliff. It opens for figurines after the Forbidden Woods.
+**Carlov** is a sculptor who makes a **figurine** from a pictograph of each person, creature or boss in the game, and displays them in the **Nintendo Gallery**. The gallery lies under a tall, thin islet just north of Forest Haven (F6), reached by gliding from Forest Haven's outer ledges. Its hatch opens once you fly a seagull (with a **Hyoi Pear**) into a switch on Forest Haven's cliff, and it opens for figurines after the Forbidden Woods.
 
 **What makes a pictograph count:**
 
@@ -36,14 +36,14 @@ In this version a **gold Carlov icon** marks every pictograph in your album that
 - There are **134 figurines** in all.
 - Some subjects come as a set from one picture (a group of children, several merchants), and some pairs need only one picture.
 - A **Beamos** pictograph gives the Armos figurine.
-- Darknuts with and without their armour count as one subject.
+- A Darknut counts with or without its armour, but the plain Darknut and the shielded Darknut are two separate figurines.
 - :spoiler[Boss pictographs taken in the rematch rooms at the end of the game are accepted, even though those rooms are shown in black and white.]
 - **Knuckle** is required here: he appears on Tingle Island only after you've found all five gold Tingle Statues (see [Tingle Statues](hb:14-dungeons#tingle-statues)).
 - When every figurine is done, the gallery gives you its last prize: a statue of Link and the King of Red Lions.
 
 **Before your first visit, back up your save folder** as Setup describes: one emulator report mentions a crash on first entering the gallery.
 
-The route photographs subjects as it meets them and hands photos in on its way past; phases 30 and 31 collect whatever is left.
+The route photographs subjects as it meets them and hands photos in on its way past; phases 30 and 31 collect whatever is left. Every figurine by gallery room, with the step that photographs it: [Nintendo Gallery figurines](db:figurines).
 
 ## Photo deadlines
 
@@ -54,7 +54,6 @@ Only these subjects can be lost for good, and each is a missable step in the pha
 | **Kogoli**, a Rito on the Dragon Roost ledge | Entering Dragon Roost Cavern |
 | **Big Octo** | Killing the last of the six Big Octos |
 | :spoiler[**Cyclos** in his cyclone (gives the Zephos and Cyclos figurine)] | :spoiler[Shooting him for his song] |
-| :spoiler[**Gohdan**] | :spoiler[Leaving the boss room after the fight: he stays on the wall] |
 | :spoiler[**Helmaroc King**] | :spoiler[The end of the fight with it: during the fight only] |
 | :spoiler[**Tetra** (gives her whole crew too)] | :spoiler[The scene in Hyrule that reveals who she is; she follows you until then] |
 | :spoiler[**The masked Wizzrobe**] | :spoiler[Killing the Wind Temple's mini-boss] |
@@ -62,6 +61,8 @@ Only these subjects can be lost for good, and each is a missable step in the pha
 | :spoiler[**Mighty Darknut**] | :spoiler[The end of Ganon's Tower; they appear only after you return to Hyrule with the Triforce] |
 | :spoiler[**Phantom Ganon**] | :spoiler[His last fight in Ganon's Tower] |
 | :spoiler[**Puppet Ganon**] | :spoiler[The end of that fight: take the picture, then save and reload to carry it out] |
+
+:spoiler[**Medli** and **Makar** aren't strict deadlines, but they're easiest before each becomes a sage: after their temples they are found only in the temples' boss chambers, so you'd have to walk back through the temple to photograph them.]
 
 :spoiler[**Ganon and Princess Zelda** are safest from Lenzo's Legendary Pictographs (below), not from the final fight.]
 
@@ -76,7 +77,7 @@ Some subjects can't be photographed at all. **Lenzo** sells a **Legendary Pictog
 - **One subject a day, chosen by the moon's phase**, and only subjects Link has already met. You need a free slot in the Picto Box.
 - If you hand one in or delete it, you can buy that subject again at its next matching moon phase.
 
-The seven subjects, in the moon order the written guides give, from waxing crescent to waning crescent:
+The subject goes by the calendar day, which turns over at midnight, and it matches the moon of the night that has just ended: look at the moon the night before you visit. The seven subjects, from waxing crescent to waning crescent:
 
 | Moon phase | Subject |
 |---|---|
