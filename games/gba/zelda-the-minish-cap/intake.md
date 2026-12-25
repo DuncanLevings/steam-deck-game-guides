@@ -18,7 +18,7 @@ Stage 1 complete (owner, 2026-12-25).
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:** context only. Handbooks assume the player has never played the game.
 - **Starting point:** new game
-- **Cover art:** supplied by the owner 2026-12-25 (USA box art, 1000×1000, saved at `C:\Users\Duncan Levings\Downloads\image.jpg`). Still needs converting to `media/cover.webp` (about 300 px tall, 40 KB or less). No WebP encoder was found on this machine (no sharp, PIL, cwebp or ImageMagick).
+- **Cover art:** supplied by the owner 2026-12-25 (`media/cover.webp`, USA box art, 300×300, 19 KB; the full-size original is kept at `D:\Steam Deck Game Files\GBA\Games\Zelda - The Minish Cap\cover-original.jpg`).
 - **Extra spoiler notes:** none
 
 [Approved Zelda slate](../../../docs/research/zelda-guide-slate.md) · [Research state](research/state.md)
