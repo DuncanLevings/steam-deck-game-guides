@@ -190,7 +190,19 @@ Get explicit approval. Adjust and re-present if asked.
 
 ## Stage 5 — Review pass
 
-Before setting `status: "complete"`:
+Before setting `status: "complete"`, first work through the open to-confirm items, then the checklist.
+
+### Final pass on to-confirm items
+
+Go back to every item under Open in `research/to-confirm.md` and try to settle it. Phase budgets no longer apply here: an item may stay open only when every avenue that could answer it has been tried.
+
+1. Start from the item's **Tried** and **Untried** lines. Don't repeat a failed search; try a different approach.
+2. Work through every route in `research-and-sourcing.md` → Settle it before flagging it that could hold the answer, and try several approaches: decode another table or script from the game's files, reword the search, watch a video of that exact moment, check another-language or other-version source, derive the answer from facts already settled.
+3. A blocked source counts as tried only once its relay request has been answered or the owner has declined it (never work around the block).
+4. **Settled** → update the step, remove `verify`, and move the item to Resolved with its source. The usual evidence rules apply: never settle an item on a guess or a weak source just to clear the list.
+5. **Still open** → record each avenue tried and what it showed, give the reason any other route can't apply, and set **Untried** to "none". Update the step's `verify` text to match.
+
+### Checklist
 
 - [ ] `research/gate.md` passed and every phase has its `phase-notes` research pass
 - [ ] No open relay request that a written step depends on
@@ -206,6 +218,7 @@ Before setting `status: "complete"`:
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
 - [ ] Where game data was decoded: databases are generated from it, and the data audit was re-run after the last edit with its counts in `research/audit.md`
 - [ ] Version packs and overhaul mods: the version differences topic covers every *changed*, *new* and *removed* row of `delta.md` (or `mods.md`), with spoilers hidden
+- [ ] The final pass on to-confirm items is done: every item still open lists the avenues tried, and has no untried avenue left
 - [ ] Every `verify` flag records the investigation and its limits, is listed in `research/to-confirm.md`, and follows the research gate rules; none is about time or readiness alone
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content

@@ -8,6 +8,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 ### <step-id>
 - **Question**: what exactly is uncertain
 - **Tried**: sources, game files and mod files checked
+- **Untried**: avenues still worth trying ("none" is required for anything left open when the guide is marked complete)
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 

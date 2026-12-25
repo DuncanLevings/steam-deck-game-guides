@@ -1,4 +1,1468 @@
 {
-  "achievements": [],
-  "collectibles": []
+ "achievements": [],
+ "collectibles": [
+  {
+   "id": "sp-a-smashing-good-time",
+   "group": "Skill Points",
+   "name": "A Smashing Good Time",
+   "desc": "Cobalia: Break every crate and consumer robot in the spaceport and gel plant (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-i-should-have-gone-down-in-a-barrel",
+   "group": "Skill Points",
+   "name": "I Should Have Gone Down in a Barrel",
+   "desc": "Cobalia: Fall into both gel waterfalls in the gel plant (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-giant-hunter",
+   "group": "Skill Points",
+   "name": "Giant Hunter",
+   "desc": "Cobalia: Kill every Basilisk Leviathan in the wilderness (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-wrench-ninja-3",
+   "group": "Skill Points",
+   "name": "Wrench Ninja 3",
+   "desc": "Kortog: Reach the Robo-Wings using only the wrench (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-we-dont-need-no-stinkin-bridges",
+   "group": "Skill Points",
+   "name": "We Don't Need No Stinkin' Bridges!",
+   "desc": "Kortog: Bounce across the tri-pad gap on gel cubes (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-surface-to-air-plasma-beasts",
+   "group": "Skill Points",
+   "name": "Surface-to-Air Plasma Beasts",
+   "desc": "Kortog: Down 3 flying targets with Plasma Beasts (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-been-around",
+   "group": "Skill Points",
+   "name": "Been Around",
+   "desc": "Kortog: Launch from all 11 Robo-Wing pads in Stratus City (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-collectors-addition",
+   "group": "Skill Points",
+   "name": "Collector's Addition",
+   "desc": "Voron Asteroid Belt: Shoot all 10 cargo containers (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-minesweeper",
+   "group": "Skill Points",
+   "name": "Minesweeper",
+   "desc": "Voron Asteroid Belt: Shoot at least 10 mines (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-whats-that-r2",
+   "group": "Skill Points",
+   "name": "What's That, R2?",
+   "desc": "Voron Asteroid Belt: Barrel roll 10 times (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-i-think-im-gonna-be-sick",
+   "group": "Skill Points",
+   "name": "I Think I'm Gonna Be Sick",
+   "desc": "Mukow: Ride the ferris wheel 5 loops with no damage (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-fast-and-the-fiery-ous",
+   "group": "Skill Points",
+   "name": "Fast and the Fiery-ous",
+   "desc": "Mukow: Charge-Boot over the flame bridge to the arena unburned (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-one-heckuva-peephole",
+   "group": "Skill Points",
+   "name": "One Heckuva Peephole",
+   "desc": "Mukow: Cut the Geo-Laser wall on the Challenger path (second visit) (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-alphabet-city",
+   "group": "Skill Points",
+   "name": "Alphabet City",
+   "desc": "Nundac Asteroid Ring: Teleport Alpha to Zeta in order (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-knock-you-down-to-size",
+   "group": "Skill Points",
+   "name": "Knock You Down to Size",
+   "desc": "Nundac Asteroid Ring: Hyper Strike 5 Cerullean Centipedes (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-dancin-with-the-stars",
+   "group": "Skill Points",
+   "name": "Dancin' with the Stars",
+   "desc": "Nundac Asteroid Ring: 5 enemies dancing at once on one asteroid (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-taste-o-yer-own-medicine",
+   "group": "Skill Points",
+   "name": "Taste o' Yer Own Medicine",
+   "desc": "Ardolis: Kill every Corsair with the Combuster (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-preemptive-strike",
+   "group": "Skill Points",
+   "name": "Preemptive Strike",
+   "desc": "Ardolis: Kill 5 Thwogs while they sleep (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-its-mutanty-capn",
+   "group": "Skill Points",
+   "name": "It's Mutanty Cap'n!",
+   "desc": "Ardolis: Turn 5 pirates into penguins with one shot (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-you-sank-my-battleship",
+   "group": "Skill Points",
+   "name": "You Sank My Battleship!",
+   "desc": "Rakar Star Cluster: Sink 75% of the big destroyers (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-pretty-lights",
+   "group": "Skill Points",
+   "name": "Pretty Lights",
+   "desc": "Rakar Star Cluster: Finish without destroying any Snatcher (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-ive-got-places-to-be",
+   "group": "Skill Points",
+   "name": "I've Got Places to Be",
+   "desc": "Rakar Star Cluster: Beat Iron Crotch Caruso inside 2:30 (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-the-consumer-is-not-always-right",
+   "group": "Skill Points",
+   "name": "The Consumer is Not (Always) Right",
+   "desc": "Rykan V: Destroy 18 consumer robots (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-live-strong",
+   "group": "Skill Points",
+   "name": "Live Strong",
+   "desc": "Rykan V: Gyro-cycle tunnel in 1:45 without dying (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-untouchable",
+   "group": "Skill Points",
+   "name": "Untouchable",
+   "desc": "Rykan V: No damage on the Gyro-cycle (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-it-sounded-like-a-freight-train",
+   "group": "Skill Points",
+   "name": "It Sounded Like a Freight Train",
+   "desc": "Sargasso: 11 Anthropods in one tornado (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-head-examiner",
+   "group": "Skill Points",
+   "name": "Head Examiner",
+   "desc": "Sargasso: Stand on all 5 Troglosaurs' heads (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-extinction",
+   "group": "Skill Points",
+   "name": "Extinction",
+   "desc": "Sargasso: Kill all 16 Grunthors (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-lombaxes-dont-like-cold",
+   "group": "Skill Points",
+   "name": "Lombaxes Don't Like Cold",
+   "desc": "Kreeli Comet: Break every breakable icicle (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-mow-down-hoedown",
+   "group": "Skill Points",
+   "name": "Mow Down Hoedown",
+   "desc": "Kreeli Comet: Turret-kill 10 dancing pirates (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-saucy-wrench",
+   "group": "Skill Points",
+   "name": "Saucy Wrench",
+   "desc": "Kreeli Comet: Wrench all 4 campfire sauce pots (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-dancin-on-the-ceiling",
+   "group": "Skill Points",
+   "name": "Dancin' on the Ceiling",
+   "desc": "Viceron: Throw a Groovitron while on a Gravity Ramp (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-seared-ahi",
+   "group": "Skill Points",
+   "name": "Seared Ahi",
+   "desc": "Viceron: Pyro Blaster 3 Drophyds out of their suits (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-expert-marksman",
+   "group": "Skill Points",
+   "name": "Expert Marksman",
+   "desc": "Verdigris Black Hole: Kill 75% of the enemies (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-cant-touch-this",
+   "group": "Skill Points",
+   "name": "Can't Touch This",
+   "desc": "Verdigris Black Hole: No damage before the Greasepalms McGee fight (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-pyew-pyew",
+   "group": "Skill Points",
+   "name": "Pyew Pyew",
+   "desc": "Verdigris Black Hole: Finish without secondary fire (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-dead-aim",
+   "group": "Skill Points",
+   "name": "Dead Aim",
+   "desc": "Jasindu: Destroy 3 towers from the pirate barge (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-fire-with-fire",
+   "group": "Skill Points",
+   "name": "Fire With Fire",
+   "desc": "Jasindu: Pyro Blaster 2 Kerchu Pyroguards (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-six-gun-salute",
+   "group": "Skill Points",
+   "name": "Six Gun Salute",
+   "desc": "Ublik Passage: 6 pirates in a row salute you in disguise (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-gotta-catch-em-all",
+   "group": "Skill Points",
+   "name": "Gotta Catch 'Em All",
+   "desc": "Reepor: Net every Cragmite Warrior with the Mag-Net Launcher (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-stay-still-so-i-can-shoot-you",
+   "group": "Skill Points",
+   "name": "Stay Still So I Can Shoot You!",
+   "desc": "Igliak: 10 strafe flips while fighting Cragmite Warriors (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-now-boarding",
+   "group": "Skill Points",
+   "name": "Now Boarding",
+   "desc": "Igliak: Gyro-cycle area in 0:55 without dying (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-low-flying-howls",
+   "group": "Skill Points",
+   "name": "Low Flying Howls",
+   "desc": "Igliak: Fly under an electrified barrier on Robo-Wings (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-nowhere-to-hide",
+   "group": "Skill Points",
+   "name": "Nowhere to Hide",
+   "desc": "Fastoon (return): Break every piece of breakable cover (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-no-up-your-arsenal",
+   "group": "Skill Points",
+   "name": "No, Up YOUR Arsenal",
+   "desc": "General: Every weapon at its top level (Omega level 10) (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-roflcopter",
+   "group": "Skill Points",
+   "name": "Roflcopter",
+   "desc": "General: Penguin an enemy, then kill it with the Visi-copter (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-golden-children",
+   "group": "Skill Points",
+   "name": "Golden Children",
+   "desc": "General: All 32 gold bolts (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-cheapskate",
+   "group": "Skill Points",
+   "name": "Cheapskate",
+   "desc": "General: Buy one single Combuster shot (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-everybody-dance-now",
+   "group": "Skill Points",
+   "name": "Everybody Dance Now",
+   "desc": "General: Make every enemy type dance (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-chorus-line",
+   "group": "Skill Points",
+   "name": "Chorus Line",
+   "desc": "General: 11 enemies dancing together (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-happy-feat",
+   "group": "Skill Points",
+   "name": "Happy Feat",
+   "desc": "General: 9 penguins dancing on screen (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-disco-inferno",
+   "group": "Skill Points",
+   "name": "Disco Inferno",
+   "desc": "General: Groovitron, then Pyro Blaster (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-bolts-in-the-bank",
+   "group": "Skill Points",
+   "name": "Bolts in the Bank",
+   "desc": "General: Sell 20 Leviathan Souls (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-its-like-the-south-pole-here",
+   "group": "Skill Points",
+   "name": "It's Like the South Pole Here",
+   "desc": "General: 15 penguins at one time (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-say-hello-to-my-little-friend",
+   "group": "Skill Points",
+   "name": "Say Hello to My Little Friend",
+   "desc": "General: 15 kills with one RYNO shot (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-for-the-hoard",
+   "group": "Skill Points",
+   "name": "For The Hoard!",
+   "desc": "General: Own all 8 devices (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-promoted-to-inspector",
+   "group": "Skill Points",
+   "name": "Promoted to Inspector",
+   "desc": "General: Own every gadget (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-global-thermonuclear-war",
+   "group": "Skill Points",
+   "name": "Global Thermonuclear War",
+   "desc": "General: Own all 15 weapons (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-even-better-the-second-time",
+   "group": "Skill Points",
+   "name": "Even Better the Second Time",
+   "desc": "General: Finish Challenge Mode (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-the-hardest-of-core",
+   "group": "Skill Points",
+   "name": "The Hardest of Core",
+   "desc": "General: Every other skill point and everything else (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "gb-cobalia-1",
+   "group": "Gold Bolts",
+   "name": "Cobalia Gold Bolt",
+   "desc": "Cobalia",
+   "steps": []
+  },
+  {
+   "id": "gb-stratus-city-1",
+   "group": "Gold Bolts",
+   "name": "Stratus City Gold Bolt 1",
+   "desc": "Stratus City, Kortog",
+   "steps": []
+  },
+  {
+   "id": "gb-stratus-city-2",
+   "group": "Gold Bolts",
+   "name": "Stratus City Gold Bolt 2",
+   "desc": "Stratus City, Kortog",
+   "steps": []
+  },
+  {
+   "id": "gb-voron-asteroid-belt",
+   "group": "Gold Bolts",
+   "name": "Voron Asteroid Belt Gold Bolt",
+   "desc": "Shoot all 5 rainbow bonus targets in one run",
+   "steps": []
+  },
+  {
+   "id": "gb-imperial-fight-festival-1",
+   "group": "Gold Bolts",
+   "name": "Imperial Fight Festival Gold Bolt 1",
+   "desc": "Imperial Fight Festival, Mukow",
+   "steps": []
+  },
+  {
+   "id": "gb-imperial-fight-festival-2",
+   "group": "Gold Bolts",
+   "name": "Imperial Fight Festival Gold Bolt 2",
+   "desc": "Imperial Fight Festival, Mukow",
+   "steps": []
+  },
+  {
+   "id": "gb-imperial-fight-festival-3",
+   "group": "Gold Bolts",
+   "name": "Imperial Fight Festival Gold Bolt 3",
+   "desc": "Imperial Fight Festival, Mukow",
+   "steps": []
+  },
+  {
+   "id": "gb-imperial-fight-festival-4",
+   "group": "Gold Bolts",
+   "name": "Imperial Fight Festival Gold Bolt 4",
+   "desc": "Imperial Fight Festival, Mukow",
+   "steps": []
+  },
+  {
+   "id": "gb-apogee-space-station-1",
+   "group": "Gold Bolts",
+   "name": "Apogee Space Station Gold Bolt",
+   "desc": "Apogee Space Station, Nundac Asteroid Ring",
+   "steps": []
+  },
+  {
+   "id": "gb-pirate-base-1",
+   "group": "Gold Bolts",
+   "name": "Pirate Base Gold Bolt 1",
+   "desc": "Pirate Base, Ardolis",
+   "steps": []
+  },
+  {
+   "id": "gb-pirate-base-2",
+   "group": "Gold Bolts",
+   "name": "Pirate Base Gold Bolt 2",
+   "desc": "Pirate Base, Ardolis",
+   "steps": []
+  },
+  {
+   "id": "gb-pirate-base-3",
+   "group": "Gold Bolts",
+   "name": "Pirate Base Gold Bolt 3",
+   "desc": "Pirate Base, Ardolis",
+   "steps": []
+  },
+  {
+   "id": "gb-rakar-star-cluster",
+   "group": "Gold Bolts",
+   "name": "Rakar Star Cluster Gold Bolt",
+   "desc": "Shoot all 5 rainbow bonus targets in one run",
+   "steps": []
+  },
+  {
+   "id": "gb-rykan-v-1",
+   "group": "Gold Bolts",
+   "name": "Rykan V Gold Bolt 1",
+   "desc": "Rykan V",
+   "steps": []
+  },
+  {
+   "id": "gb-rykan-v-2",
+   "group": "Gold Bolts",
+   "name": "Rykan V Gold Bolt 2",
+   "desc": "Rykan V",
+   "steps": []
+  },
+  {
+   "id": "gb-sargasso-1",
+   "group": "Gold Bolts",
+   "name": "Sargasso Gold Bolt 1",
+   "desc": "Sargasso",
+   "steps": []
+  },
+  {
+   "id": "gb-sargasso-2",
+   "group": "Gold Bolts",
+   "name": "Sargasso Gold Bolt 2",
+   "desc": "Sargasso",
+   "steps": []
+  },
+  {
+   "id": "gb-sargasso-3",
+   "group": "Gold Bolts",
+   "name": "Sargasso Gold Bolt 3",
+   "desc": "Sargasso",
+   "steps": []
+  },
+  {
+   "id": "gb-sargasso-4",
+   "group": "Gold Bolts",
+   "name": "Sargasso Gold Bolt 4",
+   "desc": "Sargasso",
+   "steps": []
+  },
+  {
+   "id": "gb-iris-supercomputer-1",
+   "group": "Gold Bolts",
+   "name": "IRIS Supercomputer Gold Bolt",
+   "desc": "IRIS Supercomputer, Kreeli Comet",
+   "steps": []
+  },
+  {
+   "id": "gb-zordoom-prison-1",
+   "group": "Gold Bolts",
+   "name": "Zordoom Prison Gold Bolt 1",
+   "desc": "Zordoom Prison, Viceron",
+   "steps": []
+  },
+  {
+   "id": "gb-zordoom-prison-2",
+   "group": "Gold Bolts",
+   "name": "Zordoom Prison Gold Bolt 2",
+   "desc": "Zordoom Prison, Viceron",
+   "steps": []
+  },
+  {
+   "id": "gb-verdigris-black-hole",
+   "group": "Gold Bolts",
+   "name": "Verdigris Black Hole Gold Bolt",
+   "desc": "Shoot all 5 rainbow bonus targets in one run",
+   "steps": []
+  },
+  {
+   "id": "gb-kerchu-city-1",
+   "group": "Gold Bolts",
+   "name": "Kerchu City Gold Bolt 1",
+   "desc": "Kerchu City, Jasindu",
+   "steps": []
+  },
+  {
+   "id": "gb-kerchu-city-2",
+   "group": "Gold Bolts",
+   "name": "Kerchu City Gold Bolt 2",
+   "desc": "Kerchu City, Jasindu",
+   "steps": []
+  },
+  {
+   "id": "gb-slags-fleet-1",
+   "group": "Gold Bolts",
+   "name": "Slag's Fleet Gold Bolt 1",
+   "desc": "Slag's Fleet, Ublik Passage",
+   "steps": []
+  },
+  {
+   "id": "gb-slags-fleet-2",
+   "group": "Gold Bolts",
+   "name": "Slag's Fleet Gold Bolt 2",
+   "desc": "Slag's Fleet, Ublik Passage",
+   "steps": []
+  },
+  {
+   "id": "gb-cragmite-ruins-1",
+   "group": "Gold Bolts",
+   "name": "Cragmite Ruins Gold Bolt 1",
+   "desc": "Cragmite Ruins, Reepor",
+   "steps": []
+  },
+  {
+   "id": "gb-cragmite-ruins-2",
+   "group": "Gold Bolts",
+   "name": "Cragmite Ruins Gold Bolt 2",
+   "desc": "Cragmite Ruins, Reepor",
+   "steps": []
+  },
+  {
+   "id": "gb-meridian-city-1",
+   "group": "Gold Bolts",
+   "name": "Meridian City Gold Bolt 1",
+   "desc": "Meridian City, Igliak",
+   "steps": []
+  },
+  {
+   "id": "gb-meridian-city-2",
+   "group": "Gold Bolts",
+   "name": "Meridian City Gold Bolt 2",
+   "desc": "Meridian City, Igliak",
+   "steps": []
+  },
+  {
+   "id": "gb-return-to-fastoon-1",
+   "group": "Gold Bolts",
+   "name": "Return to Fastoon Gold Bolt",
+   "desc": "Return to Fastoon, Fastoon",
+   "steps": []
+  },
+  {
+   "id": "hp-stratus-city",
+   "group": "RYNO IV Holo-plans",
+   "name": "Stratus City Holo-plan",
+   "desc": "Stratus City, Kortog; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-imperial-fight-festival",
+   "group": "RYNO IV Holo-plans",
+   "name": "Imperial Fight Festival Holo-plan",
+   "desc": "Imperial Fight Festival, Mukow; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-apogee-space-station",
+   "group": "RYNO IV Holo-plans",
+   "name": "Apogee Space Station Holo-plan",
+   "desc": "Apogee Space Station, Nundac Asteroid Ring; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-pirate-base",
+   "group": "RYNO IV Holo-plans",
+   "name": "Pirate Base Holo-plan",
+   "desc": "Pirate Base, Ardolis; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-rykan-v",
+   "group": "RYNO IV Holo-plans",
+   "name": "Rykan V Holo-plan",
+   "desc": "Rykan V; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-sargasso",
+   "group": "RYNO IV Holo-plans",
+   "name": "Sargasso Holo-plan",
+   "desc": "Sargasso; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-iris-supercomputer",
+   "group": "RYNO IV Holo-plans",
+   "name": "IRIS Supercomputer Holo-plan",
+   "desc": "IRIS Supercomputer, Kreeli Comet; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-zordoom-prison",
+   "group": "RYNO IV Holo-plans",
+   "name": "Zordoom Prison Holo-plan",
+   "desc": "Zordoom Prison, Viceron; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-kerchu-city",
+   "group": "RYNO IV Holo-plans",
+   "name": "Kerchu City Holo-plan",
+   "desc": "Kerchu City, Jasindu; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-slags-fleet",
+   "group": "RYNO IV Holo-plans",
+   "name": "Slag's Fleet Holo-plan",
+   "desc": "Slag's Fleet, Ublik Passage; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-cragmite-ruins",
+   "group": "RYNO IV Holo-plans",
+   "name": "Cragmite Ruins Holo-plan",
+   "desc": "Cragmite Ruins, Reepor; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-meridian-city",
+   "group": "RYNO IV Holo-plans",
+   "name": "Meridian City Holo-plan",
+   "desc": "Meridian City, Igliak; in a crate",
+   "steps": []
+  },
+  {
+   "id": "hp-return-to-fastoon",
+   "group": "RYNO IV Holo-plans",
+   "name": "Return to Fastoon Holo-plan",
+   "desc": "Return to Fastoon, Fastoon; in a crate",
+   "steps": []
+  },
+  {
+   "id": "wmax-combuster",
+   "group": "Weapons at max level",
+   "name": "Omega Magma Combuster level 10",
+   "desc": "Combuster (start); Omega 5,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-fusion-grenade",
+   "group": "Weapons at max level",
+   "name": "Omega Fusion Bomb level 10",
+   "desc": "Fusion Grenade (start); Omega 6,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-plasma-beasts",
+   "group": "Weapons at max level",
+   "name": "Omega Plasma Stalker level 10",
+   "desc": "Plasma Beasts (15,000 bolts, sold from cobalia); Omega 3,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-tornado-launcher",
+   "group": "Weapons at max level",
+   "name": "Omega Tempest Launcher level 10",
+   "desc": "Tornado Launcher (40,000 bolts, sold from cobalia); Omega 5,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-predator-launcher",
+   "group": "Weapons at max level",
+   "name": "Omega Raptor Launcher level 10",
+   "desc": "Predator Launcher (25,000 bolts, sold from stratus); Omega 7,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-shock-ravager",
+   "group": "Weapons at max level",
+   "name": "Omega Lightning Ravager level 10",
+   "desc": "Shock Ravager (given on Kortog); Omega 4,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-shard-reaper",
+   "group": "Weapons at max level",
+   "name": "Omega Nitro Reaper level 10",
+   "desc": "Shard Reaper (35,000 bolts, sold from imperial); Omega 7,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-buzz-blades",
+   "group": "Weapons at max level",
+   "name": "Omega Doom Blades level 10",
+   "desc": "Buzz Blades (40,000 bolts, sold from pirate base); Omega 8,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-nano-swarmers",
+   "group": "Weapons at max level",
+   "name": "Omega Toxic Swarmers level 10",
+   "desc": "Nano-Swarmers (65,000 bolts, sold from pirate base); Omega 9,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-alpha-cannon",
+   "group": "Weapons at max level",
+   "name": "Omega Alpha Cannon level 10",
+   "desc": "Alpha Cannon (found on Sargasso); Omega 8,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-razor-claws",
+   "group": "Weapons at max level",
+   "name": "Omega Shredder Claws level 10",
+   "desc": "Razor Claws (125,000 bolts, sold from kerchu); Omega 3,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-negotiator",
+   "group": "Weapons at max level",
+   "name": "Omega Judicator level 10",
+   "desc": "Negotiator (200,000 bolts, sold from zordoom); Omega 9,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-pyro-blaster",
+   "group": "Weapons at max level",
+   "name": "Omega Incinerator level 10",
+   "desc": "Pyro Blaster (100,000 bolts, sold from iris); Omega 4,500,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-mag-net-launcher",
+   "group": "Weapons at max level",
+   "name": "Omega-Net Cannon level 10",
+   "desc": "Mag-Net Launcher (250,000 bolts, sold from slag); Omega 6,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "wmax-ryno-iv",
+   "group": "Weapons at max level",
+   "name": "Omega RYNO 4-Ever level 10",
+   "desc": "RYNO IV (Smuggler, all 13 holo-plans); Omega 50,000,000 bolts in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "rar-combuster",
+   "group": "Raritanium upgrades",
+   "name": "Combuster: all upgrades",
+   "desc": "13 upgrades, 1,325 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-fusion-grenade",
+   "group": "Raritanium upgrades",
+   "name": "Fusion Grenade: all upgrades",
+   "desc": "10 upgrades, 2,400 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-plasma-beasts",
+   "group": "Raritanium upgrades",
+   "name": "Plasma Beasts: all upgrades",
+   "desc": "12 upgrades, 1,850 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-tornado-launcher",
+   "group": "Raritanium upgrades",
+   "name": "Tornado Launcher: all upgrades",
+   "desc": "11 upgrades, 5,450 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-predator-launcher",
+   "group": "Raritanium upgrades",
+   "name": "Predator Launcher: all upgrades",
+   "desc": "15 upgrades, 3,275 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-shock-ravager",
+   "group": "Raritanium upgrades",
+   "name": "Shock Ravager: all upgrades",
+   "desc": "13 upgrades, 2,800 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-shard-reaper",
+   "group": "Raritanium upgrades",
+   "name": "Shard Reaper: all upgrades",
+   "desc": "13 upgrades, 4,200 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-buzz-blades",
+   "group": "Raritanium upgrades",
+   "name": "Buzz Blades: all upgrades",
+   "desc": "13 upgrades, 7,350 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-razor-claws",
+   "group": "Raritanium upgrades",
+   "name": "Razor Claws: all upgrades",
+   "desc": "11 upgrades, 19,500 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-alpha-cannon",
+   "group": "Raritanium upgrades",
+   "name": "Alpha Cannon: all upgrades",
+   "desc": "10 upgrades, 15,000 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-nano-swarmers",
+   "group": "Raritanium upgrades",
+   "name": "Nano-Swarmers: all upgrades",
+   "desc": "14 upgrades, 13,100 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-negotiator",
+   "group": "Raritanium upgrades",
+   "name": "Negotiator: all upgrades",
+   "desc": "11 upgrades, 16,700 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-pyro-blaster",
+   "group": "Raritanium upgrades",
+   "name": "Pyro Blaster: all upgrades",
+   "desc": "14 upgrades, 9,900 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-mag-net-launcher",
+   "group": "Raritanium upgrades",
+   "name": "Mag-Net Launcher: all upgrades",
+   "desc": "15 upgrades, 25,000 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "rar-ryno-iv",
+   "group": "Raritanium upgrades",
+   "name": "RYNO IV: all upgrades",
+   "desc": "14 upgrades, 37,000 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "dev-groovitron",
+   "group": "Devices",
+   "name": "Groovitron",
+   "desc": "500 bolts per unit, sold from cobalia",
+   "steps": []
+  },
+  {
+   "id": "dev-leech-bomb",
+   "group": "Devices",
+   "name": "Leech Bomb",
+   "desc": "1,000 bolts per unit, sold from cobalia",
+   "steps": []
+  },
+  {
+   "id": "dev-confuzzler-gas",
+   "group": "Devices",
+   "name": "Confuzzler Gas",
+   "desc": "1,500 bolts per unit, sold from stratus",
+   "steps": []
+  },
+  {
+   "id": "dev-mr-zurkon",
+   "group": "Devices",
+   "name": "Mr. Zurkon",
+   "desc": "5,000 bolts per unit, sold from rykan",
+   "steps": []
+  },
+  {
+   "id": "dev-visi-copter",
+   "group": "Devices",
+   "name": "Visi-copter",
+   "desc": "10,000 bolts per unit, sold from zordoom",
+   "steps": []
+  },
+  {
+   "id": "dev-mega-leech-bomb",
+   "group": "Devices",
+   "name": "Mega Leech Bomb",
+   "desc": "6,000 bolts per unit, sold from kerchu",
+   "steps": []
+  },
+  {
+   "id": "dev-transmorpher",
+   "group": "Devices",
+   "name": "Transmorpher",
+   "desc": "8,000 bolts per unit, sold from kerchu",
+   "steps": []
+  },
+  {
+   "id": "dev-death-springs",
+   "group": "Devices",
+   "name": "Death Springs",
+   "desc": "15,000 bolts per unit, sold from meridian",
+   "steps": []
+  },
+  {
+   "id": "dev-golden-groovitron",
+   "group": "Devices",
+   "name": "Golden Groovitron",
+   "desc": "Cobalia device vendor, Challenge Mode only, 2,000,000 Raritanium",
+   "steps": []
+  },
+  {
+   "id": "gad-swingshot",
+   "group": "Gadgets and items",
+   "name": "Swingshot",
+   "desc": "start",
+   "steps": []
+  },
+  {
+   "id": "gad-grind-boots",
+   "group": "Gadgets and items",
+   "name": "Grind Boots",
+   "desc": "start",
+   "steps": []
+  },
+  {
+   "id": "gad-gravity-boots",
+   "group": "Gadgets and items",
+   "name": "Gravity Boots",
+   "desc": "start",
+   "steps": []
+  },
+  {
+   "id": "gad-heli-pack",
+   "group": "Gadgets and items",
+   "name": "Heli-Pack",
+   "desc": "start (Clank)",
+   "steps": []
+  },
+  {
+   "id": "gad-thruster-pack",
+   "group": "Gadgets and items",
+   "name": "Thruster-Pack",
+   "desc": "start (Clank)",
+   "steps": []
+  },
+  {
+   "id": "gad-hydro-pack",
+   "group": "Gadgets and items",
+   "name": "Hydro-Pack",
+   "desc": "start (Clank)",
+   "steps": []
+  },
+  {
+   "id": "gad-gelanator",
+   "group": "Gadgets and items",
+   "name": "Gelanator",
+   "desc": "Cobalia, from the Smuggler",
+   "steps": []
+  },
+  {
+   "id": "gad-robo-wings",
+   "group": "Gadgets and items",
+   "name": "Robo-Wings",
+   "desc": "Kortog, end of the docks",
+   "steps": []
+  },
+  {
+   "id": "gad-charge-boots",
+   "group": "Gadgets and items",
+   "name": "Charge Boots",
+   "desc": "Mukow, Trail of Turning Terror",
+   "steps": []
+  },
+  {
+   "id": "gad-heli-pods",
+   "group": "Gadgets and items",
+   "name": "Heli-Pods",
+   "desc": "Mukow arena, Introducing Crushto",
+   "steps": []
+  },
+  {
+   "id": "gad-holo-pirate-disguise",
+   "group": "Gadgets and items",
+   "name": "Holo-Pirate Disguise",
+   "desc": "Mukow arena, Introducing Zorthan",
+   "steps": []
+  },
+  {
+   "id": "gad-geo-laser",
+   "group": "Gadgets and items",
+   "name": "Geo-Laser",
+   "desc": "Apogee Space Station",
+   "steps": []
+  },
+  {
+   "id": "gad-decryptor",
+   "group": "Gadgets and items",
+   "name": "Decryptor",
+   "desc": "Sargasso, 3 Leviathan Souls",
+   "steps": []
+  },
+  {
+   "id": "gad-gyro-cycle",
+   "group": "Gadgets and items",
+   "name": "Gyro-cycle",
+   "desc": "Rykan V, 5,000 bolts from the Smuggler",
+   "steps": []
+  },
+  {
+   "id": "gad-o2-mask",
+   "group": "Gadgets and items",
+   "name": "O2 Mask",
+   "desc": "story",
+   "steps": []
+  },
+  {
+   "id": "gad-armor-magnetizer",
+   "group": "Gadgets and items",
+   "name": "Armor Magnetizer",
+   "desc": "Ardolis",
+   "steps": []
+  },
+  {
+   "id": "gad-box-breaker",
+   "group": "Gadgets and items",
+   "name": "Box Breaker",
+   "desc": "Jasindu gel factory",
+   "steps": []
+  },
+  {
+   "id": "gad-treasure-mapper",
+   "group": "Gadgets and items",
+   "name": "Treasure Mapper",
+   "desc": "Ublik Passage, after Captain Slag",
+   "steps": []
+  },
+  {
+   "id": "arm-blackstar-armor",
+   "group": "Armour",
+   "name": "Blackstar Armor",
+   "desc": "25% less damage; 30,000 bolts, armour vendor from cobalia",
+   "steps": []
+  },
+  {
+   "id": "arm-helios-armor",
+   "group": "Armour",
+   "name": "Helios Armor",
+   "desc": "40% less damage; 100,000 bolts, armour vendor from rykan",
+   "steps": []
+  },
+  {
+   "id": "arm-terraflux-armor",
+   "group": "Armour",
+   "name": "Terraflux Armor",
+   "desc": "55% less damage; 300,000 bolts, armour vendor from cragmite",
+   "steps": []
+  },
+  {
+   "id": "arm-trillium-armor",
+   "group": "Armour",
+   "name": "Trillium Armor",
+   "desc": "65% less damage; 10,000,000 bolts, Challenge Mode armour vendor",
+   "steps": []
+  },
+  {
+   "id": "skin-mustachio-furioso",
+   "group": "Skins",
+   "name": "Mustachio Furioso",
+   "desc": "3 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-snowman",
+   "group": "Skins",
+   "name": "Snowman",
+   "desc": "3 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-cronk",
+   "group": "Skins",
+   "name": "Cronk",
+   "desc": "4 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-zephyr",
+   "group": "Skins",
+   "name": "Zephyr",
+   "desc": "4 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-dan-johnson",
+   "group": "Skins",
+   "name": "Dan Johnson",
+   "desc": "6 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-cragmite",
+   "group": "Skins",
+   "name": "Cragmite",
+   "desc": "6 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-rusty-pete",
+   "group": "Skins",
+   "name": "Rusty Pete",
+   "desc": "6 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-convict-ratchet",
+   "group": "Skins",
+   "name": "Convict Ratchet",
+   "desc": "button code entered in play (W16)",
+   "steps": []
+  },
+  {
+   "id": "cheat-2007-e3-trailer",
+   "group": "Cheats and extras",
+   "name": "2007 E3 Trailer",
+   "desc": "unlocks at 25 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-big-head-mode",
+   "group": "Cheats and extras",
+   "name": "Big Head Mode",
+   "desc": "unlocks at 50 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-character-concept-art",
+   "group": "Cheats and extras",
+   "name": "Character Concept Art",
+   "desc": "unlocks at 75 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-big-head-enemies",
+   "group": "Cheats and extras",
+   "name": "Big Head Enemies",
+   "desc": "unlocks at 100 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-2006-gdc-trailer",
+   "group": "Cheats and extras",
+   "name": "2006 GDC Trailer",
+   "desc": "unlocks at 150 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-tools-of-production",
+   "group": "Cheats and extras",
+   "name": "Tools of Production",
+   "desc": "unlocks at 200 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-environment-concept-art",
+   "group": "Cheats and extras",
+   "name": "Environment Concept Art",
+   "desc": "unlocks at 250 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-wrench-replacement",
+   "group": "Cheats and extras",
+   "name": "Wrench Replacement",
+   "desc": "unlocks at 300 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-how-to-draw-by-dave-guertin",
+   "group": "Cheats and extras",
+   "name": "How to Draw by Dave Guertin",
+   "desc": "unlocks at 350 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-james-the-galactic-defender",
+   "group": "Cheats and extras",
+   "name": "James the Galactic Defender",
+   "desc": "unlocks at 400 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-weapon-concept-art",
+   "group": "Cheats and extras",
+   "name": "Weapon Concept Art",
+   "desc": "unlocks at 450 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-levels-are-mirrored",
+   "group": "Cheats and extras",
+   "name": "Levels Are Mirrored",
+   "desc": "unlocks at 500 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-script-to-screen",
+   "group": "Cheats and extras",
+   "name": "Script to Screen",
+   "desc": "unlocks at 600 skill points",
+   "steps": []
+  },
+  {
+   "id": "cheat-ratchet-paintings",
+   "group": "Cheats and extras",
+   "name": "Ratchet Paintings",
+   "desc": "unlocks at 750 skill points",
+   "steps": []
+  },
+  {
+   "id": "arena-noobius-maximus",
+   "group": "Arena challenges",
+   "name": "Noobius Maximus",
+   "desc": "Rogar Tournament; first win 3,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-introducing-crushto",
+   "group": "Arena challenges",
+   "name": "Introducing Crushto",
+   "desc": "Rogar Tournament; first win Heli-Pods + 5,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-deadlines-are-brutal",
+   "group": "Arena challenges",
+   "name": "Deadlines are Brutal",
+   "desc": "Rogar Tournament; first win 4,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-flaming-cragmite",
+   "group": "Arena challenges",
+   "name": "Flaming Cragmite",
+   "desc": "Rogar Tournament; first win 6,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-the-lightning-round",
+   "group": "Arena challenges",
+   "name": "The Lightning Round",
+   "desc": "Rogar Tournament; first win 8,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-smack-down-at-the-disco",
+   "group": "Arena challenges",
+   "name": "Smack Down at the Disco",
+   "desc": "Rogar Tournament; first win 5,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-return-of-crushto",
+   "group": "Arena challenges",
+   "name": "Return of Crushto",
+   "desc": "Rogar Tournament; first win 10,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-get-your-dang-hands-off",
+   "group": "Arena challenges",
+   "name": "Get Your Dang Hands Off!",
+   "desc": "Rogar Tournament; first win 9,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-well-done-mustachio",
+   "group": "Arena challenges",
+   "name": "Well Done, Mustachio!",
+   "desc": "Magnetum Tournament; first win 5,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-introducing-zorthan",
+   "group": "Arena challenges",
+   "name": "Introducing Zorthan",
+   "desc": "Magnetum Tournament; first win Holo-Pirate Disguise + 6,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-variety-is-the-spice-of-death",
+   "group": "Arena challenges",
+   "name": "Variety is the Spice of Death",
+   "desc": "Magnetum Tournament; first win 6,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-they-were-on-sale",
+   "group": "Arena challenges",
+   "name": "They Were On Sale",
+   "desc": "Magnetum Tournament; first win 7,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-untouchable",
+   "group": "Arena challenges",
+   "name": "Untouchable",
+   "desc": "Magnetum Tournament; first win 10,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-tag-team",
+   "group": "Arena challenges",
+   "name": "Tag Team",
+   "desc": "Magnetum Tournament; first win 11,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-light-a-match-mustachio",
+   "group": "Arena challenges",
+   "name": "Light a Match, Mustachio!",
+   "desc": "Magnetum Tournament; first win 12,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-heavy-hitters",
+   "group": "Arena challenges",
+   "name": "Heavy Hitters",
+   "desc": "Magnetum Tournament; first win 5,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-zorthans-revenge",
+   "group": "Arena challenges",
+   "name": "Zorthan's Revenge",
+   "desc": "Magnetum Tournament; first win 13,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "arena-everyone-wants-a-piece-of-mustachio",
+   "group": "Arena challenges",
+   "name": "Everyone Wants a Piece of Mustachio",
+   "desc": "Magnetum Tournament; first win 15,000 bolts",
+   "steps": []
+  },
+  {
+   "id": "prog-story-complete",
+   "group": "Progress",
+   "name": "Story complete (Tachyon defeated)",
+   "desc": "Return to Fastoon",
+   "steps": []
+  },
+  {
+   "id": "prog-challenge-mode-complete",
+   "group": "Progress",
+   "name": "Challenge Mode complete",
+   "desc": "Second Tachyon defeat",
+   "steps": []
+  },
+  {
+   "id": "prog-hero-max-level",
+   "group": "Progress",
+   "name": "Hero level 98 (999 health)",
+   "desc": "989,000 hero XP",
+   "steps": []
+  }
+ ]
 }

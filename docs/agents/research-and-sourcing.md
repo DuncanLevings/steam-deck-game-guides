@@ -191,7 +191,7 @@ Owner rule, 2026-12-22, for every dual-screen game. Start from `docs/research/du
 
 Record what you tried in the phase notes. Flag `verify` when the investigation leaves the fact unresolved, with its limits stated. An open consequential gap still follows the research gate rules. Then:
 - End the `verify` text with **"To be confirmed while playing"**, after saying what's uncertain and what was tried.
-- Add the item to the pack's `research/to-confirm.md`: step ID, the open question, what was tried, and which sources were blocked. The owner may give this list to another agent (such as Codex) to settle before playing. When an item is settled (by that agent, a relay or the owner), update the step, remove `verify`, and move the item to the file's Resolved section with its source.
+- Add the item to the pack's `research/to-confirm.md`: step ID, the open question, what was tried, what remains untried, and which sources were blocked. Listing it is provisional: the final review tries every remaining avenue before the guide is marked complete (`guide-authoring.md` → Final pass on to-confirm items). The owner may give this list to another agent (such as Codex) to settle before playing. When an item is settled (by that agent, a relay or the owner), update the step, remove `verify`, and move the item to the file's Resolved section with its source.
 - This applies to blocked sources too: write the relay request (Blocked sources above), flag the step, and list it in `to-confirm.md`.
 - Never fill gaps from memory alone for niche specifics (exact numbers, recruitment conditions). If you can't confirm it, flag it.
 - Efficiency claims ("fastest method") need a source or must be phrased as a recommendation.
