@@ -1,8 +1,8 @@
 # Research state
 
 - Scope: ../intake.md
-- Current stage: Stage 1, draft only
-- Last updated: 2026-12-24
-- Next: owner installs the game (Steam app 1255980); then Stage 2
-- Outstanding: install, cover image
+- Current stage: complete, not yet played through
+- Last updated: 2026-12-25
+- Next: owner playtest
+- Outstanding: to-confirm.md. Chamber solutions are in source-notes/solve/
 - Related packs: ../../portal-2

@@ -5,8 +5,9 @@
   "series": "portal",
   "platform": "pc",
   "edition": "Steam, free mod for Portal 2",
-  "status": "draft",
-  "writtenThrough": null,
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "10-chamber-25",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam on the Steam Deck",
@@ -15,8 +16,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Not researched yet",
-    "notes": "Research starts once the game is installed."
+    "setting": "No difficulty menu",
+    "notes": "The game has one version of each chamber. The guide covers all 25, both endings and the secrets."
   },
   "theme": {
     "family": "portal"
@@ -30,10 +31,32 @@
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-chambers-01-05",
+    "02-chambers-06-08",
+    "03-chambers-09-10",
+    "04-chambers-11-12",
+    "05-chambers-13-15",
+    "06-chambers-16-18",
+    "07-chambers-19-20",
+    "08-chambers-21-22",
+    "09-chambers-23-24",
+    "10-chamber-25"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-time-portal",
+    "03-cubes-in-two-eras",
+    "04-portals-in-two-eras",
+    "05-ghosting",
+    "06-flinging",
+    "07-timing",
+    "08-lasers",
+    "09-faith-plates",
+    "10-light-bridges",
+    "11-turrets",
+    "12-funnels",
+    "13-secrets-and-endings"
   ],
   "databases": [],
   "glossary": {}

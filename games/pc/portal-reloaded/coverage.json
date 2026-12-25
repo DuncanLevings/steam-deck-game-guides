@@ -1,4 +1,309 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "chamber-01",
+      "group": "Chambers",
+      "name": "Test chamber 1",
+      "steps": [
+        "01-chambers-01-05-chamber-1"
+      ]
+    },
+    {
+      "id": "chamber-02",
+      "group": "Chambers",
+      "name": "Test chamber 2",
+      "steps": [
+        "01-chambers-01-05-chamber-2"
+      ]
+    },
+    {
+      "id": "chamber-03",
+      "group": "Chambers",
+      "name": "Test chamber 3",
+      "steps": [
+        "01-chambers-01-05-chamber-3"
+      ]
+    },
+    {
+      "id": "chamber-04",
+      "group": "Chambers",
+      "name": "Test chamber 4",
+      "steps": [
+        "01-chambers-01-05-chamber-4"
+      ]
+    },
+    {
+      "id": "chamber-05",
+      "group": "Chambers",
+      "name": "Test chamber 5",
+      "steps": [
+        "01-chambers-01-05-chamber-5"
+      ]
+    },
+    {
+      "id": "chamber-06",
+      "group": "Chambers",
+      "name": "Test chamber 6",
+      "steps": [
+        "02-chambers-06-08-chamber-6"
+      ]
+    },
+    {
+      "id": "chamber-07",
+      "group": "Chambers",
+      "name": "Test chamber 7",
+      "steps": [
+        "02-chambers-06-08-chamber-7"
+      ]
+    },
+    {
+      "id": "chamber-08",
+      "group": "Chambers",
+      "name": "Test chamber 8",
+      "steps": [
+        "02-chambers-06-08-chamber-8"
+      ]
+    },
+    {
+      "id": "chamber-09",
+      "group": "Chambers",
+      "name": "Test chamber 9",
+      "steps": [
+        "03-chambers-09-10-chamber-9"
+      ]
+    },
+    {
+      "id": "chamber-10",
+      "group": "Chambers",
+      "name": "Test chamber 10",
+      "steps": [
+        "03-chambers-09-10-chamber-10"
+      ]
+    },
+    {
+      "id": "chamber-11",
+      "group": "Chambers",
+      "name": "Test chamber 11",
+      "steps": [
+        "04-chambers-11-12-chamber-11"
+      ]
+    },
+    {
+      "id": "chamber-12",
+      "group": "Chambers",
+      "name": "Test chamber 12",
+      "steps": [
+        "04-chambers-11-12-chamber-12b"
+      ]
+    },
+    {
+      "id": "chamber-13",
+      "group": "Chambers",
+      "name": "Test chamber 13",
+      "steps": [
+        "05-chambers-13-15-chamber-13"
+      ]
+    },
+    {
+      "id": "chamber-14",
+      "group": "Chambers",
+      "name": "Test chamber 14",
+      "steps": [
+        "05-chambers-13-15-chamber-14"
+      ]
+    },
+    {
+      "id": "chamber-15",
+      "group": "Chambers",
+      "name": "Test chamber 15",
+      "steps": [
+        "05-chambers-13-15-chamber-15c"
+      ]
+    },
+    {
+      "id": "chamber-16",
+      "group": "Chambers",
+      "name": "Test chamber 16",
+      "steps": [
+        "06-chambers-16-18-chamber-16"
+      ]
+    },
+    {
+      "id": "chamber-17",
+      "group": "Chambers",
+      "name": "Test chamber 17",
+      "steps": [
+        "06-chambers-16-18-chamber-17b"
+      ]
+    },
+    {
+      "id": "chamber-18",
+      "group": "Chambers",
+      "name": "Test chamber 18",
+      "steps": [
+        "06-chambers-16-18-chamber-18c"
+      ]
+    },
+    {
+      "id": "chamber-19",
+      "group": "Chambers",
+      "name": "Test chamber 19",
+      "steps": [
+        "07-chambers-19-20-chamber-19b"
+      ]
+    },
+    {
+      "id": "chamber-20",
+      "group": "Chambers",
+      "name": "Test chamber 20",
+      "steps": [
+        "07-chambers-19-20-chamber-20b"
+      ]
+    },
+    {
+      "id": "chamber-21",
+      "group": "Chambers",
+      "name": "Test chamber 21",
+      "steps": [
+        "08-chambers-21-22-chamber-21b"
+      ]
+    },
+    {
+      "id": "chamber-22",
+      "group": "Chambers",
+      "name": "Test chamber 22",
+      "steps": [
+        "08-chambers-21-22-chamber-22b"
+      ]
+    },
+    {
+      "id": "chamber-23",
+      "group": "Chambers",
+      "name": "Test chamber 23",
+      "steps": [
+        "09-chambers-23-24-chamber-23b"
+      ]
+    },
+    {
+      "id": "chamber-24",
+      "group": "Chambers",
+      "name": "Test chamber 24",
+      "steps": [
+        "09-chambers-23-24-chamber-24b"
+      ]
+    },
+    {
+      "id": "chamber-25",
+      "group": "Chambers",
+      "name": "Test chamber 25",
+      "steps": [
+        "10-chamber-25-field-4"
+      ]
+    },
+    {
+      "id": "ending-stasis",
+      "group": "Endings",
+      "name": "The short ending",
+      "steps": [
+        "10-chamber-25-ending-stasis"
+      ]
+    },
+    {
+      "id": "ending-escape",
+      "group": "Endings",
+      "name": "The other ending",
+      "steps": [
+        "10-chamber-25-ending-escape"
+      ]
+    },
+    {
+      "id": "secret-first-robot",
+      "group": "Secrets",
+      "name": "The waving robot before chamber 9",
+      "steps": [
+        "03-chambers-09-10-robot"
+      ]
+    },
+    {
+      "id": "secret-companion-cube",
+      "group": "Secrets",
+      "name": "Companion cube between chambers 21 and 22",
+      "steps": [
+        "08-chambers-21-22-companion-cube"
+      ]
+    },
+    {
+      "id": "secret-second-robot",
+      "group": "Secrets",
+      "name": "The startled robot after chamber 23",
+      "steps": [
+        "09-chambers-23-24-robot"
+      ]
+    },
+    {
+      "id": "sight-cube-a",
+      "group": "Companion cubes to spot",
+      "name": "On the rail ride in the intro",
+      "steps": [
+        "01-chambers-01-05-cube-rail"
+      ]
+    },
+    {
+      "id": "sight-cube-b",
+      "group": "Companion cubes to spot",
+      "name": "In the tube ride of the intro",
+      "steps": [
+        "01-chambers-01-05-cube-tube"
+      ]
+    },
+    {
+      "id": "sight-cube-c",
+      "group": "Companion cubes to spot",
+      "name": "From the lift after chamber 2",
+      "steps": [
+        "01-chambers-01-05-cube-lift"
+      ]
+    },
+    {
+      "id": "sight-cube-d",
+      "group": "Companion cubes to spot",
+      "name": "Chamber 10, in the future",
+      "steps": [
+        "03-chambers-09-10-cube-10"
+      ]
+    },
+    {
+      "id": "sight-cube-e",
+      "group": "Companion cubes to spot",
+      "name": "On the stairs between chambers 13 and 14",
+      "steps": [
+        "05-chambers-13-15-cube-stairs"
+      ]
+    },
+    {
+      "id": "sight-cube-f",
+      "group": "Companion cubes to spot",
+      "name": "In the air between chambers 17 and 18",
+      "steps": [
+        "06-chambers-16-18-cube-flight"
+      ]
+    },
+    {
+      "id": "sight-cube-g",
+      "group": "Companion cubes to spot",
+      "name": "Chamber 20, above the entry",
+      "steps": [
+        "07-chambers-19-20-cube-20"
+      ]
+    },
+    {
+      "id": "sight-cube-h",
+      "group": "Companion cubes to spot",
+      "name": "Chamber 25, in the future",
+      "steps": [
+        "10-chamber-25-cube-25"
+      ]
+    }
+  ]
 }
