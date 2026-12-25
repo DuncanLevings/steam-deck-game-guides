@@ -3,10 +3,11 @@
   "id": "fire-emblem-awakening",
   "title": "Fire Emblem Awakening",
   "series": "fire-emblem",
+  "cover": "media/cover.jpg",
   "platform": "3ds",
   "edition": "Nintendo 3DS original",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "79-wrap-up",
   "goal": "full-100",
   "device": {
     "runsVia": "Azahar",
@@ -20,7 +21,7 @@
     {
       "id": "rebalanced-awakening",
       "name": "Rebalanced Awakening",
-      "version": "4.2",
+      "version": "4.21",
       "summary": "Optional rebalance with a redesigned Lunatic difficulty.",
       "url": "https://feuniverse.us/t/fe13-rebalanced-awakening-v4-2/11965",
       "changes": [
@@ -31,9 +32,506 @@
     }
   ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-prologue",
+    "02-chapters-1-2",
+    "03-chapter-3",
+    "04-paralogue-1",
+    "05-chapter-4",
+    "06-outrealm-first",
+    "07-chapter-5",
+    "08-paralogue-2",
+    "09-chapter-6",
+    "10-chapter-7",
+    "11-champions-1",
+    "12-paralogue-3",
+    "13-chapter-8",
+    "14-chapter-9",
+    "15-paralogue-4",
+    "16-champions-2",
+    "17-chapter-10",
+    "18-chapter-11",
+    "19-chapter-12",
+    "20-champions-3",
+    "21-growth-1",
+    "22-chapter-13",
+    "23-catch-up",
+    "24-paralogue-12",
+    "25-paralogue-8",
+    "26-chapter-14",
+    "27-paralogue-5",
+    "28-paralogue-14",
+    "29-harvest-scramble",
+    "30-chapter-15",
+    "31-paralogue-7",
+    "32-growth-2",
+    "33-paralogue-13",
+    "34-chapter-16",
+    "35-paralogue-10",
+    "36-paralogue-9",
+    "37-summer-scramble",
+    "38-chapter-17",
+    "39-paralogue-15",
+    "40-paralogue-11",
+    "41-chapter-18",
+    "42-paralogue-6",
+    "43-paralogue-17",
+    "44-growth-3",
+    "45-chapter-19",
+    "46-paralogue-16",
+    "47-hot-spring-scramble",
+    "48-chapter-20",
+    "49-infinite-regalia",
+    "50-growth-4",
+    "51-chapter-21",
+    "52-bloodlines-1",
+    "53-chapter-22",
+    "54-bloodlines-2",
+    "55-chapter-23",
+    "56-growth-5",
+    "57-bloodlines-3",
+    "58-chapter-24",
+    "59-growth-6",
+    "60-chapter-25",
+    "60a-paralogues-18-20",
+    "60b-paralogues-21-23",
+    "61-future-past-1",
+    "62-smash-1",
+    "63-smash-2",
+    "64-growth-7",
+    "65-roster-rescue",
+    "66-smash-3",
+    "67-rogues-1",
+    "68-rogues-2",
+    "69-rogues-3",
+    "70-limit-breaker",
+    "71-five-anna",
+    "72-deaths-embrace",
+    "73-future-past-2",
+    "74-future-past-3",
+    "75-growth-8",
+    "76-endgame",
+    "77-apotheosis",
+    "78-apotheosis-secret",
+    "79-wrap-up"
   ],
   "handbook": [
+    "02-basics",
+    "03-changes",
+    "04-two-runs",
+    "05-lunatic",
+    "06-pair-up",
+    "07-classes",
+    "08-skills",
+    "09-supports",
+    "10-children",
+    "11-money-and-forging",
+    "12-renown-and-barracks",
+    "13-outrealm-gate",
+    "14-who-to-raise",
+    "15-lunatic-plus",
+    "16-dangerous-weapons",
+    "17-final-team",
+    "18-checklist",
     "01-links"
-  ]
+  ],
+  "difficulty": {
+    "setting": "Lunatic+ Classic",
+    "notes": "The hardest mode. It opens after a Lunatic Classic clear, so the first run is on Lunatic. Owner rule on top: nobody dies (zero-loss)."
+  },
+  "permadeath": {
+    "enabled": true,
+    "policy": "zero-loss"
+  },
+  "characters": {
+    "passes": [
+      {
+        "id": "lunatic",
+        "label": "Lunatic"
+      },
+      {
+        "id": "lunatic-plus",
+        "label": "Lunatic+"
+      }
+    ]
+  },
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "cls",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "cls",
+        "joins",
+        "skills",
+        "classes"
+      ],
+      "fields": [
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "cls",
+          "label": "Class and level",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Stats on joining, Lunatic",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates, class included",
+          "kind": "text"
+        },
+        {
+          "key": "limits",
+          "label": "Changes to class limits",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Skills on joining",
+          "kind": "text"
+        },
+        {
+          "key": "gear",
+          "label": "Brings",
+          "kind": "text"
+        },
+        {
+          "key": "classes",
+          "label": "Can change class to",
+          "kind": "text"
+        },
+        {
+          "key": "passes",
+          "label": "Classes for a child",
+          "kind": "text"
+        },
+        {
+          "key": "partners",
+          "label": "Can marry, by support speed",
+          "kind": "text"
+        },
+        {
+          "key": "friends",
+          "label": "Friends only",
+          "kind": "text"
+        },
+        {
+          "key": "family",
+          "label": "Family",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "weapons",
+        "skills",
+        "who"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "enum"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "mov",
+          "label": "Move",
+          "kind": "number"
+        },
+        {
+          "key": "skills",
+          "label": "Skills",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "Promotes from",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Takes bonus damage from weapons against",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Stat limits",
+          "kind": "text"
+        },
+        {
+          "key": "pair",
+          "label": "Bonus to a partner",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Who",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "effect",
+        "rate"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "learn"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "rate",
+          "label": "When or how often",
+          "kind": "text"
+        },
+        {
+          "key": "learn",
+          "label": "Learned from",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Units who join with it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "found"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank",
+          "kind": "text"
+        },
+        {
+          "key": "might",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Critical",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "Found",
+          "kind": "text"
+        },
+        {
+          "key": "sold",
+          "label": "Sold in shops",
+          "kind": "text"
+        },
+        {
+          "key": "merchant",
+          "label": "Travelling merchants",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps",
+      "file": "data/maps.json",
+      "summaryFields": [
+        "kind",
+        "win"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "enemies",
+        "drops",
+        "chests",
+        "reward"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "win",
+          "label": "Win",
+          "kind": "text"
+        },
+        {
+          "key": "lose",
+          "label": "You lose if",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Units you can bring",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Opens",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Bosses, Lunatic",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "watch",
+          "label": "Dangerous weapons",
+          "kind": "text"
+        },
+        {
+          "key": "later",
+          "label": "Reinforcements, Lunatic",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "chests",
+          "label": "Chests and visits",
+          "kind": "text"
+        },
+        {
+          "key": "shop",
+          "label": "Shop it opens",
+          "kind": "text"
+        },
+        {
+          "key": "merchant",
+          "label": "Travelling merchants after it",
+          "kind": "text"
+        },
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "HP": "Hit points: at 0 the unit is gone for good",
+    "EXP": "Experience: 100 points make a level",
+    "G": "Gold",
+    "LB": "Limit Breaker: raises the limit of every stat by 10",
+    "DLC": "The extra maps at the Outrealm Gate",
+    "S": "The highest support rank: marriage"
+  }
 }

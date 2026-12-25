@@ -1,0 +1,1404 @@
+{
+ "id": "units",
+ "entries": [
+  {
+   "id": "unit-robin",
+   "name": "Robin",
+   "firstSeen": "01-prologue",
+   "joins": "[Prologue](db:maps/map-prologue): from the start",
+   "cls": "[Tactician](db:classes/class-tactician) Lv 1",
+   "bases": "HP 19 · Str 6 · Mag 5 · Skl 5 · Spd 6 · Lck 4 · Def 6 · Res 4",
+   "growths": "HP 80% · Str 55% · Mag 50% · Skl 50% · Spd 50% · Lck 55% · Def 40% · Res 30%",
+   "limits": "You choose one strong and one weak stat",
+   "ranks": "Sword E, Tome E",
+   "skills": "[Veteran](db:skills/skill-veteran)",
+   "classes": "Every standard class for their sex",
+   "passes": "Same as their own",
+   "partners": "Anyone of the other sex, children included",
+   "friends": "Everyone of the same sex",
+   "family": "Child: [Morgan](db:units/unit-morgan)",
+   "gear": "[Thunder](db:items/item-thunder), [Bronze Sword](db:items/item-bronze-sword)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 24 · Str 6 · Mag 6 · Skl 5 · Spd 7 · Lck 4 · Def 4 · Res 4",
+     "growths": "HP 50% · Str 55% · Mag 50% · Skl 50% · Spd 40% · Lck 55% · Def 35% · Res 35%",
+     "skills": "[Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "classes": "[Tactician](db:classes/class-tactician), [Dark Mage](db:classes/class-dark-mage), [Mercenary](db:classes/class-mercenary). To be confirmed while playing"
+    }
+   }
+  },
+  {
+   "id": "unit-chrom",
+   "name": "Chrom",
+   "firstSeen": "01-prologue",
+   "joins": "[Premonition](db:maps/map-premonition): from the start",
+   "cls": "[Lord](db:classes/class-lord) Lv 1",
+   "bases": "HP 20 · Str 7 · Mag 1 · Skl 8 · Spd 8 · Lck 5 · Def 7 · Res 1",
+   "growths": "HP 85% · Str 60% · Mag 10% · Skl 60% · Spd 60% · Lck 70% · Def 45% · Res 25%",
+   "limits": "Str +1 · Skl +1 · Spd +1 · Lck +1 · Def −1 · Res −1",
+   "ranks": "Sword E",
+   "skills": "[Dual Strike+](db:skills/skill-dual-strike-plus)",
+   "classes": "[Lord](db:classes/class-lord), [Cavalier](db:classes/class-cavalier), [Archer](db:classes/class-archer)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Sumia](db:units/unit-sumia). **Medium:** [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle). **Slow:** [Robin](db:units/unit-robin) (f), [Olivia](db:units/unit-olivia)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Lissa](db:units/unit-lissa), [Vaike](db:units/unit-vaike), [Gaius](db:units/unit-gaius), [Frederick](db:units/unit-frederick)",
+   "family": "His daughter is [Lucina](db:units/unit-lucina)",
+   "gear": "[Falchion](db:items/item-falchion), [Rapier](db:items/item-rapier), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 25 · Str 7 · Mag 1 · Skl 8 · Spd 8 · Lck 5 · Def 5 · Res 1",
+     "growths": "HP 60% · Str 55% · Mag 10% · Skl 50% · Spd 50% · Lck 85% · Def 45% · Res 25%"
+    }
+   }
+  },
+  {
+   "id": "unit-lissa",
+   "name": "Lissa",
+   "firstSeen": "01-prologue",
+   "joins": "[Prologue](db:maps/map-prologue): from the start",
+   "cls": "[Cleric](db:classes/class-cleric) Lv 1",
+   "bases": "HP 17 · Str 1 · Mag 5 · Skl 4 · Spd 4 · Lck 8 · Def 3 · Res 4",
+   "growths": "HP 70% · Str 30% · Mag 50% · Skl 45% · Spd 50% · Lck 65% · Def 20% · Res 50%",
+   "limits": "Str −2 · Mag +2 · Skl −1 · Lck +2 · Def −1 · Res +1",
+   "ranks": "Staff E",
+   "skills": "[Miracle](db:skills/skill-miracle)",
+   "classes": "[Cleric](db:classes/class-cleric), [Pegasus Knight](db:classes/class-pegasus-knight), [Troubadour](db:classes/class-troubadour)",
+   "passes": "A child of the other sex gets [Priest](db:classes/class-priest), [Myrmidon](db:classes/class-myrmidon), [Barbarian](db:classes/class-barbarian)",
+   "partners": "**Fast:** [Vaike](db:units/unit-vaike). **Medium:** [Frederick](db:units/unit-frederick). **Slow:** [Robin](db:units/unit-robin) (m), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Ricken](db:units/unit-ricken), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Chrom](db:units/unit-chrom), [Maribelle](db:units/unit-maribelle)",
+   "family": "Her child is [Owain](db:units/unit-owain)",
+   "gear": "[Heal](db:items/item-heal), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 22 · Str 1 · Mag 5 · Skl 7 · Spd 6 · Lck 12 · Def 4 · Res 3",
+     "growths": "HP 25% · Str 40% · Mag 45% · Skl 40% · Spd 60% · Lck 80% · Def 15% · Res 55%"
+    }
+   }
+  },
+  {
+   "id": "unit-frederick",
+   "name": "Frederick",
+   "firstSeen": "01-prologue",
+   "joins": "[Prologue](db:maps/map-prologue): from the start",
+   "cls": "[Great Knight](db:classes/class-great-knight) Lv 1",
+   "bases": "HP 28 · Str 13 · Mag 2 · Skl 12 · Spd 10 · Lck 6 · Def 14 · Res 3",
+   "growths": "HP 110% · Str 65% · Mag 10% · Skl 55% · Spd 50% · Lck 40% · Def 55% · Res 25%",
+   "limits": "Str +2 · Mag −2 · Skl +2 · Spd −2 · Def +2",
+   "ranks": "Sword D, Lance B, Axe D",
+   "skills": "[Discipline](db:skills/skill-discipline), [Outdoor Fighter](db:skills/skill-outdoor-fighter)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Knight](db:classes/class-knight), [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Maribelle](db:units/unit-maribelle). **Medium:** [Lissa](db:units/unit-lissa). **Slow:** [Robin](db:units/unit-robin) (f), [Sumia](db:units/unit-sumia), [Sully](db:units/unit-sully), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Henry](db:units/unit-henry), [Virion](db:units/unit-virion), [Chrom](db:units/unit-chrom)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Silver Lance](db:items/item-silver-lance)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 28 · Str 11 · Mag 2 · Skl 12 · Spd 10 · Lck 11 · Def 9 · Res 4",
+     "growths": "HP 80% · Str 60% · Mag 10% · Skl 50% · Spd 40% · Lck 45% · Def 60% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "unit-sully",
+   "name": "Sully",
+   "firstSeen": "02-chapters-1-2",
+   "joins": "[Chapter 1](db:maps/map-chapter-1): on her own at the start of turn 2",
+   "cls": "[Cavalier](db:classes/class-cavalier) Lv 2",
+   "bases": "HP 20 · Str 7 · Mag 1 · Skl 8 · Spd 8 · Lck 6 · Def 7 · Res 2",
+   "growths": "HP 85% · Str 55% · Mag 20% · Skl 60% · Spd 60% · Lck 60% · Def 45% · Res 25%",
+   "limits": "Str −1 · Mag −1 · Skl +2 · Spd +2 · Def −1",
+   "ranks": "Sword E, Lance E",
+   "skills": "[Discipline](db:skills/skill-discipline)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Myrmidon](db:classes/class-myrmidon), [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Kellam](db:units/unit-kellam). **Medium:** [Chrom](db:units/unit-chrom), [Stahl](db:units/unit-stahl). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Ricken](db:units/unit-ricken), [Vaike](db:units/unit-vaike), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Miriel](db:units/unit-miriel), [Sumia](db:units/unit-sumia)",
+   "family": "Her child is [Kjelle](db:units/unit-kjelle)",
+   "gear": "[Bronze Lance](db:items/item-bronze-lance)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 25 · Str 8 · Mag 2 · Skl 9 · Spd 8 · Lck 10 · Def 6 · Res 5",
+     "growths": "HP 50% · Str 50% · Mag 20% · Skl 50% · Spd 50% · Lck 75% · Def 45% · Res 25%",
+     "ranks": "Sword D, Lance D",
+     "gear": "[Iron Lance](db:items/item-iron-lance)"
+    }
+   }
+  },
+  {
+   "id": "unit-virion",
+   "name": "Virion",
+   "firstSeen": "02-chapters-1-2",
+   "joins": "[Chapter 1](db:maps/map-chapter-1): on his own at the start of turn 2",
+   "cls": "[Archer](db:classes/class-archer) Lv 2",
+   "bases": "HP 19 · Str 6 · Mag 0 · Skl 9 · Spd 5 · Lck 7 · Def 6 · Res 1",
+   "growths": "HP 80% · Str 55% · Mag 30% · Skl 70% · Spd 60% · Lck 40% · Def 35% · Res 30%",
+   "limits": "Skl +2 · Spd +2 · Lck −1 · Def −2",
+   "ranks": "Bow D",
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2)",
+   "classes": "[Archer](db:classes/class-archer), [Wyvern Rider](db:classes/class-wyvern-rider), [Mage](db:classes/class-mage)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Cherche](db:units/unit-cherche). **Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Libra](db:units/unit-libra), [Frederick](db:units/unit-frederick)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Iron Bow](db:items/item-iron-bow), [Elixir](db:items/item-elixir)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "cls": "[Archer](db:classes/class-archer) Lv 3",
+     "bases": "HP 26 · Str 7 · Mag 0 · Skl 8 · Spd 7 · Lck 7 · Def 5 · Res 2",
+     "growths": "HP 45% · Str 65% · Mag 30% · Skl 55% · Spd 60% · Lck 45% · Def 35% · Res 25%"
+    }
+   }
+  },
+  {
+   "id": "unit-stahl",
+   "name": "Stahl",
+   "firstSeen": "02-chapters-1-2",
+   "joins": "[Chapter 2](db:maps/map-chapter-2): from the start",
+   "cls": "[Cavalier](db:classes/class-cavalier) Lv 2",
+   "bases": "HP 22 · Str 8 · Mag 0 · Skl 7 · Spd 6 · Lck 5 · Def 8 · Res 1",
+   "growths": "HP 95% · Str 65% · Mag 10% · Skl 55% · Spd 50% · Lck 50% · Def 60% · Res 15%",
+   "limits": "Str +2 · Mag −1 · Skl +1 · Lck −2 · Def +2 · Res −1",
+   "ranks": "Sword E, Lance E",
+   "skills": "[Discipline](db:skills/skill-discipline)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Myrmidon](db:classes/class-myrmidon), [Archer](db:classes/class-archer)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Miriel](db:units/unit-miriel). **Medium:** [Sully](db:units/unit-sully). **Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Donnel](db:units/unit-donnel), [Kellam](db:units/unit-kellam)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Bronze Sword](db:items/item-bronze-sword)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "cls": "[Cavalier](db:classes/class-cavalier) Lv 3",
+     "bases": "HP 27 · Str 10 · Mag 1 · Skl 8 · Spd 7 · Lck 9 · Def 8 · Res 4",
+     "growths": "HP 60% · Str 60% · Mag 10% · Skl 45% · Spd 40% · Lck 65% · Def 60% · Res 15%",
+     "ranks": "Sword D, Lance D",
+     "gear": "[Iron Sword](db:items/item-iron-sword)"
+    }
+   }
+  },
+  {
+   "id": "unit-vaike",
+   "name": "Vaike",
+   "firstSeen": "02-chapters-1-2",
+   "joins": "[Chapter 2](db:maps/map-chapter-2): from the start, without a weapon. Miriel brings his axe",
+   "cls": "[Fighter](db:classes/class-fighter) Lv 3",
+   "bases": "HP 24 · Str 9 · Mag 0 · Skl 8 · Spd 6 · Lck 4 · Def 5 · Res 0",
+   "growths": "HP 105% · Str 75% · Mag 10% · Skl 65% · Spd 50% · Lck 45% · Def 50% · Res 10%",
+   "limits": "Str +3 · Mag −2 · Skl +1 · Spd +1 · Lck −1 · Res −2",
+   "ranks": "Axe D",
+   "skills": "[HP +5](db:skills/skill-hp-plus-5)",
+   "classes": "[Fighter](db:classes/class-fighter), [Barbarian](db:classes/class-barbarian), [Thief](db:classes/class-thief)",
+   "passes": "A child of the other sex gets [Knight](db:classes/class-knight), [Mercenary](db:classes/class-mercenary), [Thief](db:classes/class-thief)",
+   "partners": "**Fast:** [Lissa](db:units/unit-lissa). **Medium:** [Nowi](db:units/unit-nowi). **Slow:** [Robin](db:units/unit-robin) (f), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Lon'qu](db:units/unit-lonqu), [Chrom](db:units/unit-chrom)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "Nothing",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 29 · Str 14 · Mag 0 · Skl 10 · Spd 7 · Lck 6 · Def 5 · Res 0",
+     "growths": "HP 80% · Str 70% · Mag 10% · Skl 60% · Spd 50% · Lck 50% · Def 45% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "unit-miriel",
+   "name": "Miriel",
+   "firstSeen": "02-chapters-1-2",
+   "joins": "[Chapter 2](db:maps/map-chapter-2): on her own at the start of turn 2",
+   "cls": "[Mage](db:classes/class-mage) Lv 1",
+   "bases": "HP 18 · Str 0 · Mag 6 · Skl 5 · Spd 7 · Lck 6 · Def 3 · Res 4",
+   "growths": "HP 70% · Str 15% · Mag 60% · Skl 60% · Spd 60% · Lck 50% · Def 25% · Res 40%",
+   "limits": "Str −2 · Mag +3 · Skl +1 · Spd +1 · Def −2",
+   "ranks": "Tome E",
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2)",
+   "classes": "[Mage](db:classes/class-mage), [Troubadour](db:classes/class-troubadour), [Dark Mage](db:classes/class-dark-mage)",
+   "passes": "A child of the other sex gets [Mage](db:classes/class-mage), [Barbarian](db:classes/class-barbarian), [Dark Mage](db:classes/class-dark-mage)",
+   "partners": "**Fast:** [Stahl](db:units/unit-stahl). **Medium:** [Kellam](db:units/unit-kellam). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Ricken](db:units/unit-ricken), [Vaike](db:units/unit-vaike), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Sully](db:units/unit-sully), [Cherche](db:units/unit-cherche)",
+   "family": "Her child is [Laurent](db:units/unit-laurent)",
+   "gear": "[Fire](db:items/item-fire), [Iron Axe](db:items/item-iron-axe)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 23 · Str 0 · Mag 7 · Skl 7 · Spd 10 · Lck 7 · Def 3 · Res 4",
+     "growths": "HP 25% · Str 20% · Mag 55% · Skl 50% · Spd 65% · Lck 55% · Def 20% · Res 40%"
+    }
+   }
+  },
+  {
+   "id": "unit-sumia",
+   "name": "Sumia",
+   "firstSeen": "03-chapter-3",
+   "joins": "[Chapter 3](db:maps/map-chapter-3): on her own on turn 1",
+   "cls": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 1",
+   "bases": "HP 18 · Str 6 · Mag 3 · Skl 11 · Spd 11 · Lck 8 · Def 5 · Res 7",
+   "growths": "HP 75% · Str 45% · Mag 25% · Skl 70% · Spd 70% · Lck 60% · Def 30% · Res 40%",
+   "limits": "Str −2 · Skl +2 · Spd +3 · Def −2 · Res +1",
+   "ranks": "Lance D",
+   "skills": "[Speed +2](db:skills/skill-speed-plus-2)",
+   "classes": "[Pegasus Knight](db:classes/class-pegasus-knight), [Knight](db:classes/class-knight), [Cleric](db:classes/class-cleric)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Chrom](db:units/unit-chrom). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Gaius](db:units/unit-gaius), [Henry](db:units/unit-henry)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Sully](db:units/unit-sully), [Cordelia](db:units/unit-cordelia)",
+   "family": "Her child is [Cynthia](db:units/unit-cynthia)",
+   "gear": "[Iron Lance](db:items/item-iron-lance), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 23 · Str 5 · Mag 1 · Skl 9 · Spd 11 · Lck 12 · Def 3 · Res 7",
+     "growths": "HP 35% · Str 40% · Mag 20% · Skl 55% · Spd 60% · Lck 80% · Def 25% · Res 50%"
+    }
+   }
+  },
+  {
+   "id": "unit-kellam",
+   "name": "Kellam",
+   "firstSeen": "03-chapter-3",
+   "joins": "[Chapter 3](db:maps/map-chapter-3): Chrom talks to him",
+   "cls": "[Knight](db:classes/class-knight) Lv 5",
+   "bases": "HP 21 · Str 10 · Mag 0 · Skl 7 · Spd 5 · Lck 3 · Def 12 · Res 2",
+   "growths": "HP 100% · Str 65% · Mag 15% · Skl 55% · Spd 45% · Lck 35% · Def 70% · Res 35%",
+   "limits": "Str +1 · Skl +1 · Spd −2 · Lck −2 · Def +3",
+   "ranks": "Lance D",
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2)",
+   "classes": "[Knight](db:classes/class-knight), [Thief](db:classes/class-thief), [Priest](db:classes/class-priest)",
+   "passes": "A child of the other sex gets [Knight](db:classes/class-knight), [Thief](db:classes/class-thief), [Cleric](db:classes/class-cleric)",
+   "partners": "**Fast:** [Sully](db:units/unit-sully). **Medium:** [Miriel](db:units/unit-miriel). **Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Donnel](db:units/unit-donnel), [Stahl](db:units/unit-stahl)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Iron Lance](db:items/item-iron-lance), [Javelin](db:items/item-javelin), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 27 · Str 10 · Mag 0 · Skl 8 · Spd 7 · Lck 6 · Def 9 · Res 3",
+     "growths": "HP 70% · Str 60% · Mag 15% · Skl 55% · Spd 40% · Lck 45% · Def 75% · Res 30%"
+    }
+   }
+  },
+  {
+   "id": "unit-donnel",
+   "name": "Donnel",
+   "firstSeen": "04-paralogue-1@lunatic-plus",
+   "joins": "[Paralogue 1](db:maps/map-paralogue-1): he must gain a level on this map and live",
+   "cls": "[Villager](db:classes/class-villager) Lv 1",
+   "bases": "HP 16 · Str 4 · Mag 0 · Skl 2 · Spd 3 · Lck 11 · Def 3 · Res 0",
+   "growths": "HP 85% · Str 55% · Mag 15% · Skl 45% · Spd 50% · Lck 80% · Def 45% · Res 20%",
+   "limits": "Str +1 · Mag −1 · Skl −1 · Spd −1 · Lck +3 · Def +1 · Res −1",
+   "ranks": "Lance E",
+   "skills": "[Aptitude](db:skills/skill-aptitude)",
+   "classes": "[Villager](db:classes/class-villager), [Fighter](db:classes/class-fighter), [Mercenary](db:classes/class-mercenary)",
+   "passes": "A child of the other sex gets [Troubadour](db:classes/class-troubadour), [Pegasus Knight](db:classes/class-pegasus-knight), [Mercenary](db:classes/class-mercenary)",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Bronze Lance](db:items/item-bronze-lance), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 22 · Str 6 · Mag 0 · Skl 4 · Spd 5 · Lck 11 · Def 5 · Res 0",
+     "growths": "HP 50% · Str 55% · Mag 15% · Skl 50% · Spd 55% · Lck 75% · Def 45% · Res 15%",
+     "classes": "[Villager](db:classes/class-villager), [Cavalier](db:classes/class-cavalier), [Mercenary](db:classes/class-mercenary)"
+    }
+   }
+  },
+  {
+   "id": "unit-lonqu",
+   "name": "Lon'qu",
+   "firstSeen": "05-chapter-4",
+   "joins": "[Chapter 4](db:maps/map-chapter-4): after the win",
+   "cls": "[Myrmidon](db:classes/class-myrmidon) Lv 4",
+   "bases": "HP 20 · Str 6 · Mag 1 · Skl 12 · Spd 13 · Lck 7 · Def 7 · Res 2",
+   "growths": "HP 80% · Str 55% · Mag 20% · Skl 75% · Spd 75% · Lck 55% · Def 30% · Res 25%",
+   "limits": "Skl +3 · Spd +3 · Def −2 · Res −2",
+   "ranks": "Sword C",
+   "skills": "[Avoid +10](db:skills/skill-avoid-plus-10)",
+   "classes": "[Myrmidon](db:classes/class-myrmidon), [Thief](db:classes/class-thief), [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Vaike](db:units/unit-vaike), [Gregor](db:units/unit-gregor)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Killing Edge](db:items/item-killing-edge)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "cls": "[Myrmidon](db:classes/class-myrmidon) Lv 5",
+     "bases": "HP 27 · Str 8 · Mag 1 · Skl 11 · Spd 13 · Lck 11 · Def 7 · Res 4",
+     "growths": "HP 50% · Str 45% · Mag 20% · Skl 65% · Spd 70% · Lck 70% · Def 25% · Res 30%"
+    }
+   }
+  },
+  {
+   "id": "unit-ricken",
+   "name": "Ricken",
+   "firstSeen": "07-chapter-5",
+   "joins": "[Chapter 5](db:maps/map-chapter-5): from the start, cut off with Maribelle",
+   "cls": "[Mage](db:classes/class-mage) Lv 3",
+   "bases": "HP 20 · Str 3 · Mag 8 · Skl 6 · Spd 5 · Lck 10 · Def 6 · Res 3",
+   "growths": "HP 85% · Str 20% · Mag 55% · Skl 50% · Spd 50% · Lck 65% · Def 35% · Res 35%",
+   "limits": "Str −1 · Mag +2 · Lck +1 · Def −1",
+   "ranks": "Tome D",
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2)",
+   "classes": "[Mage](db:classes/class-mage), [Cavalier](db:classes/class-cavalier), [Archer](db:classes/class-archer)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Panne](db:units/unit-panne). **Medium:** [Cherche](db:units/unit-cherche). **Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Gregor](db:units/unit-gregor), [Henry](db:units/unit-henry)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Elwind](db:items/item-elwind)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 24 · Str 3 · Mag 8 · Skl 8 · Spd 9 · Lck 11 · Def 5 · Res 3",
+     "growths": "HP 40% · Str 25% · Mag 60% · Skl 40% · Spd 55% · Lck 70% · Def 30% · Res 35%",
+     "gear": "[Grafcalibur](db:items/item-excalibur)"
+    }
+   }
+  },
+  {
+   "id": "unit-maribelle",
+   "name": "Maribelle",
+   "firstSeen": "07-chapter-5",
+   "joins": "[Chapter 5](db:maps/map-chapter-5): from the start, cut off with Ricken",
+   "cls": "[Troubadour](db:classes/class-troubadour) Lv 3",
+   "bases": "HP 18 · Str 0 · Mag 5 · Skl 4 · Spd 6 · Lck 5 · Def 3 · Res 6",
+   "growths": "HP 65% · Str 20% · Mag 60% · Skl 50% · Spd 50% · Lck 80% · Def 15% · Res 55%",
+   "limits": "Str −3 · Mag +2 · Skl +1 · Lck +3 · Def −3 · Res +2",
+   "ranks": "Staff D",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2)",
+   "classes": "[Troubadour](db:classes/class-troubadour), [Pegasus Knight](db:classes/class-pegasus-knight), [Mage](db:classes/class-mage)",
+   "passes": "A child of the other sex gets [Priest](db:classes/class-priest), [Cavalier](db:classes/class-cavalier), [Mage](db:classes/class-mage)",
+   "partners": "**Fast:** [Frederick](db:units/unit-frederick). **Medium:** [Chrom](db:units/unit-chrom). **Slow:** [Robin](db:units/unit-robin) (m), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Ricken](db:units/unit-ricken), [Vaike](db:units/unit-vaike), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Olivia](db:units/unit-olivia), [Lissa](db:units/unit-lissa)",
+   "family": "Her child is [Brady](db:units/unit-brady)",
+   "gear": "[Mend](db:items/item-mend), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 23 · Str 2 · Mag 9 · Skl 14 · Spd 10 · Lck 11 · Def 5 · Res 9",
+     "growths": "HP 20% · Str 30% · Mag 50% · Skl 60% · Spd 50% · Lck 95% · Def 10% · Res 55%",
+     "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Rally Resistance](db:skills/skill-rally-resistance)"
+    }
+   }
+  },
+  {
+   "id": "unit-panne",
+   "name": "Panne",
+   "firstSeen": "09-chapter-6",
+   "joins": "[Chapter 6](db:maps/map-chapter-6): on her own on turn 2",
+   "cls": "[Taguel](db:classes/class-taguel) Lv 6",
+   "bases": "HP 28 · Str 8 · Mag 1 · Skl 9 · Spd 10 · Lck 8 · Def 7 · Res 3",
+   "growths": "HP 100% · Str 60% · Mag 15% · Skl 70% · Spd 75% · Lck 40% · Def 50% · Res 20%",
+   "limits": "Str +2 · Mag −1 · Skl +2 · Spd +3 · Lck −1 · Def +1 · Res −1",
+   "ranks": "None needed for stones or dancing",
+   "skills": "[Even Rhythm](db:skills/skill-even-rhythm)",
+   "classes": "[Taguel](db:classes/class-taguel), [Wyvern Rider](db:classes/class-wyvern-rider), [Thief](db:classes/class-thief)",
+   "passes": "A child of the other sex gets [Taguel](db:classes/class-taguel), [Barbarian](db:classes/class-barbarian), [Thief](db:classes/class-thief)",
+   "partners": "**Fast:** [Ricken](db:units/unit-ricken). **Medium:** [Libra](db:units/unit-libra). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Vaike](db:units/unit-vaike), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Cordelia](db:units/unit-cordelia), [Olivia](db:units/unit-olivia)",
+   "family": "Her child is [Yarne](db:units/unit-yarne)",
+   "gear": "[Beaststone](db:items/item-beaststone), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 33 · Str 8 · Mag 1 · Skl 9 · Spd 10 · Lck 8 · Def 7 · Res 3",
+     "growths": "HP 80% · Str 65% · Mag 15% · Skl 55% · Spd 70% · Lck 45% · Def 50% · Res 15%",
+     "classes": "[Taguel](db:classes/class-taguel), [Barbarian](db:classes/class-barbarian), [Cavalier](db:classes/class-cavalier)",
+     "passes": "Same as their own"
+    }
+   }
+  },
+  {
+   "id": "unit-gaius",
+   "name": "Gaius",
+   "firstSeen": "09-chapter-6",
+   "joins": "[Chapter 6](db:maps/map-chapter-6): an enemy: Chrom talks to him",
+   "cls": "[Thief](db:classes/class-thief) Lv 5",
+   "bases": "HP 22 · Str 7 · Mag 0 · Skl 13 · Spd 15 · Lck 6 · Def 5 · Res 2",
+   "growths": "HP 85% · Str 60% · Mag 20% · Skl 70% · Spd 70% · Lck 35% · Def 30% · Res 20%",
+   "limits": "Str +1 · Mag −1 · Skl +2 · Spd +2 · Lck −2 · Def −1",
+   "ranks": "Sword D",
+   "skills": "[Locktouch](db:skills/skill-locktouch)",
+   "classes": "[Thief](db:classes/class-thief), [Myrmidon](db:classes/class-myrmidon), [Fighter](db:classes/class-fighter)",
+   "passes": "A child of the other sex gets [Thief](db:classes/class-thief), [Myrmidon](db:classes/class-myrmidon), [Pegasus Knight](db:classes/class-pegasus-knight)",
+   "partners": "**Fast:** [Tharja](db:units/unit-tharja). **Medium:** [Cordelia](db:units/unit-cordelia). **Slow:** [Robin](db:units/unit-robin) (f), [Sumia](db:units/unit-sumia), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Libra](db:units/unit-libra), [Chrom](db:units/unit-chrom)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Iron Sword](db:items/item-iron-sword)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 27 · Str 9 · Mag 1 · Skl 11 · Spd 15 · Lck 7 · Def 5 · Res 6",
+     "growths": "HP 50% · Str 55% · Mag 20% · Skl 55% · Spd 65% · Lck 35% · Def 25% · Res 35%",
+     "gear": "[Iron Sword](db:items/item-iron-sword), [Speed Tonic](db:items/item-speed-tonic)"
+    }
+   }
+  },
+  {
+   "id": "unit-cordelia",
+   "name": "Cordelia",
+   "firstSeen": "10-chapter-7",
+   "joins": "[Chapter 7](db:maps/map-chapter-7): on her own on turn 3, or after the win if that is sooner",
+   "cls": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 7",
+   "bases": "HP 25 · Str 9 · Mag 3 · Skl 13 · Spd 12 · Lck 9 · Def 8 · Res 8",
+   "growths": "HP 90% · Str 60% · Mag 20% · Skl 60% · Spd 60% · Lck 45% · Def 45% · Res 35%",
+   "limits": "Str +1 · Mag −1 · Skl +2 · Spd +2 · Lck −1 · Res −1",
+   "ranks": "Lance C",
+   "skills": "[Speed +2](db:skills/skill-speed-plus-2)",
+   "classes": "[Pegasus Knight](db:classes/class-pegasus-knight), [Mercenary](db:classes/class-mercenary), [Dark Mage](db:classes/class-dark-mage)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Libra](db:units/unit-libra). **Medium:** [Gaius](db:units/unit-gaius). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Ricken](db:units/unit-ricken), [Vaike](db:units/unit-vaike), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Panne](db:units/unit-panne), [Sumia](db:units/unit-sumia)",
+   "family": "Her child is [Severa](db:units/unit-severa)",
+   "gear": "[Steel Lance](db:items/item-steel-lance), [Javelin](db:items/item-javelin), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 30 · Str 8 · Mag 1 · Skl 11 · Spd 11 · Lck 13 · Def 6 · Res 8",
+     "growths": "HP 50% · Str 55% · Mag 15% · Skl 45% · Spd 50% · Lck 65% · Def 40% · Res 45%"
+    }
+   }
+  },
+  {
+   "id": "unit-gregor",
+   "name": "Gregor",
+   "firstSeen": "13-chapter-8",
+   "joins": "[Chapter 8](db:maps/map-chapter-8): from the start",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "bases": "HP 31 · Str 13 · Mag 0 · Skl 14 · Spd 12 · Lck 8 · Def 11 · Res 2",
+   "growths": "HP 105% · Str 60% · Mag 10% · Skl 65% · Spd 50% · Lck 45% · Def 50% · Res 15%",
+   "limits": "Str +2 · Mag −1 · Skl +2 · Lck −1 · Def +1 · Res −2",
+   "ranks": "Sword C",
+   "skills": "[Armsthrift](db:skills/skill-armsthrift), [Patience](db:skills/skill-patience)",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Barbarian](db:classes/class-barbarian), [Myrmidon](db:classes/class-myrmidon)",
+   "passes": "A child of the other sex gets [Mercenary](db:classes/class-mercenary), [Troubadour](db:classes/class-troubadour), [Myrmidon](db:classes/class-myrmidon)",
+   "partners": "**Fast:** [Nowi](db:units/unit-nowi). **Medium:** [Olivia](db:units/unit-olivia). **Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Ricken](db:units/unit-ricken), [Lon'qu](db:units/unit-lonqu)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Steel Sword](db:items/item-steel-sword), [Vulnerary](db:items/item-vulnerary)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 36 · Str 12 · Mag 0 · Skl 12 · Spd 12 · Lck 12 · Def 12 · Res 6",
+     "growths": "HP 70% · Str 55% · Mag 10% · Skl 60% · Spd 45% · Lck 50% · Def 50% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "unit-nowi",
+   "name": "Nowi",
+   "firstSeen": "13-chapter-8",
+   "joins": "[Chapter 8](db:maps/map-chapter-8): from the start",
+   "cls": "[Manakete](db:classes/class-manakete) Lv 3",
+   "bases": "HP 19 · Str 5 · Mag 0 · Skl 3 · Spd 4 · Lck 9 · Def 3 · Res 3",
+   "growths": "HP 120% · Str 65% · Mag 40% · Skl 50% · Spd 50% · Lck 65% · Def 65% · Res 50%",
+   "limits": "Str +1 · Mag +1 · Skl −1 · Spd −2 · Lck +1 · Def +3 · Res +2",
+   "ranks": "None needed for stones or dancing",
+   "skills": "[Odd Rhythm](db:skills/skill-odd-rhythm)",
+   "classes": "[Manakete](db:classes/class-manakete), [Wyvern Rider](db:classes/class-wyvern-rider), [Mage](db:classes/class-mage)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Gregor](db:units/unit-gregor). **Medium:** [Vaike](db:units/unit-vaike). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Ricken](db:units/unit-ricken), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Cherche](db:units/unit-cherche), [Tharja](db:units/unit-tharja)",
+   "family": "Her child is [Nah](db:units/unit-nah)",
+   "gear": "[Dragonstone](db:items/item-dragonstone)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 23 · Str 4 · Mag 0 · Skl 2 · Spd 3 · Lck 8 · Def 2 · Res 2",
+     "growths": "HP 100% · Str 70% · Mag 40% · Skl 35% · Spd 45% · Lck 70% · Def 65% · Res 45%",
+     "classes": "[Manakete](db:classes/class-manakete), [Wyvern Rider](db:classes/class-wyvern-rider), [Mercenary](db:classes/class-mercenary)"
+    }
+   }
+  },
+  {
+   "id": "unit-libra",
+   "name": "Libra",
+   "firstSeen": "14-chapter-9",
+   "joins": "[Chapter 9](db:maps/map-chapter-9): an ally: Chrom talks to him",
+   "cls": "[War Monk](db:classes/class-war-monk) Lv 1",
+   "bases": "HP 40 · Str 15 · Mag 16 · Skl 13 · Spd 14 · Lck 11 · Def 12 · Res 17",
+   "growths": "HP 90% · Str 40% · Mag 50% · Skl 55% · Spd 50% · Lck 45% · Def 35% · Res 40%",
+   "limits": "Mag +1 · Skl +1 · Lck −1 · Res +1",
+   "ranks": "Axe C, Staff C",
+   "skills": "[Miracle](db:skills/skill-miracle), [Healtouch](db:skills/skill-healtouch)",
+   "classes": "[Priest](db:classes/class-priest), [Mage](db:classes/class-mage), [Dark Mage](db:classes/class-dark-mage)",
+   "passes": "A child of the other sex gets [Cleric](db:classes/class-cleric), [Mage](db:classes/class-mage), [Dark Mage](db:classes/class-dark-mage)",
+   "partners": "**Fast:** [Cordelia](db:units/unit-cordelia). **Medium:** [Panne](db:units/unit-panne). **Slow:** [Robin](db:units/unit-robin) (f), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Nowi](db:units/unit-nowi), [Olivia](db:units/unit-olivia), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel), [Tharja](db:units/unit-tharja)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Virion](db:units/unit-virion), [Gaius](db:units/unit-gaius)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Killer Axe](db:items/item-killer-axe), [Mend](db:items/item-mend), [Ward](db:items/item-ward), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 39 · Str 17 · Mag 15 · Skl 15 · Spd 15 · Lck 16 · Def 11 · Res 16",
+     "growths": "HP 55% · Str 40% · Mag 40% · Skl 50% · Spd 50% · Lck 60% · Def 35% · Res 40%"
+    }
+   }
+  },
+  {
+   "id": "unit-tharja",
+   "name": "Tharja",
+   "firstSeen": "14-chapter-9",
+   "joins": "[Chapter 9](db:maps/map-chapter-9): an enemy: Chrom talks to her",
+   "cls": "[Dark Mage](db:classes/class-dark-mage) Lv 10",
+   "bases": "HP 26 · Str 4 · Mag 12 · Skl 5 · Spd 13 · Lck 3 · Def 10 · Res 7",
+   "growths": "HP 90% · Str 30% · Mag 60% · Skl 40% · Spd 60% · Lck 40% · Def 45% · Res 30%",
+   "limits": "Mag +3 · Skl −1 · Spd +1 · Lck −3 · Def +1",
+   "ranks": "Tome D",
+   "skills": "[Hex](db:skills/skill-hex), [Anathema](db:skills/skill-anathema)",
+   "classes": "[Dark Mage](db:classes/class-dark-mage), [Archer](db:classes/class-archer), [Knight](db:classes/class-knight)",
+   "passes": "Same as their own",
+   "partners": "**Fast:** [Gaius](db:units/unit-gaius). **Medium:** [Henry](db:units/unit-henry). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Ricken](db:units/unit-ricken), [Vaike](db:units/unit-vaike), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Virion](db:units/unit-virion), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Nowi](db:units/unit-nowi)",
+   "family": "Her child is [Noire](db:units/unit-noire)",
+   "gear": "[Elthunder](db:items/item-elthunder), [Nosferatu](db:items/item-nosferatu)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 28 · Str 3 · Mag 13 · Skl 6 · Spd 13 · Lck 4 · Def 9 · Res 8",
+     "growths": "HP 30% · Str 35% · Mag 65% · Skl 25% · Spd 65% · Lck 40% · Def 40% · Res 30%"
+    }
+   }
+  },
+  {
+   "id": "unit-anna",
+   "name": "Anna",
+   "firstSeen": "15-paralogue-4@lunatic-plus",
+   "joins": "[Paralogue 4](db:maps/map-paralogue-4): Chrom talks to her, or after the win if she lives",
+   "cls": "[Trickster](db:classes/class-trickster) Lv 1",
+   "bases": "HP 37 · Str 13 · Mag 18 · Skl 23 · Spd 22 · Lck 27 · Def 9 · Res 11",
+   "growths": "HP 80% · Str 40% · Mag 45% · Skl 60% · Spd 55% · Lck 80% · Def 35% · Res 40%",
+   "limits": "Str −1 · Skl +1 · Lck +3 · Def −1",
+   "ranks": "Sword C, Staff D",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1)",
+   "classes": "[Thief](db:classes/class-thief), [Archer](db:classes/class-archer), [Mage](db:classes/class-mage)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Tiki](db:units/unit-tiki)",
+   "family": "No child of her own. With Robin: [Morgan](db:units/unit-morgan)",
+   "gear": "[Steel Sword](db:items/item-steel-sword), [Heal](db:items/item-heal), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 38 · Str 12 · Mag 19 · Skl 18 · Spd 21 · Lck 28 · Def 8 · Res 14",
+     "growths": "HP 45% · Str 35% · Mag 45% · Skl 40% · Spd 55% · Lck 80% · Def 30% · Res 50%"
+    }
+   }
+  },
+  {
+   "id": "unit-olivia",
+   "name": "Olivia",
+   "firstSeen": "18-chapter-11",
+   "joins": "[Chapter 11](db:maps/map-chapter-11): from the start",
+   "cls": "[Dancer](db:classes/class-dancer) Lv 1",
+   "bases": "HP 18 · Str 3 · Mag 1 · Skl 8 · Spd 9 · Lck 5 · Def 3 · Res 2",
+   "growths": "HP 75% · Str 40% · Mag 25% · Skl 70% · Spd 70% · Lck 60% · Def 25% · Res 25%",
+   "limits": "Skl +1 · Spd +1 · Def −1 · Res −1",
+   "ranks": "Sword D",
+   "skills": "[Luck +4](db:skills/skill-luck-plus-4)",
+   "classes": "[Dancer](db:classes/class-dancer), [Pegasus Knight](db:classes/class-pegasus-knight), [Myrmidon](db:classes/class-myrmidon)",
+   "passes": "A child of the other sex gets [Mercenary](db:classes/class-mercenary), [Barbarian](db:classes/class-barbarian), [Myrmidon](db:classes/class-myrmidon)",
+   "partners": "**Fast:** [Henry](db:units/unit-henry). **Medium:** [Gregor](db:units/unit-gregor). **Slow:** [Robin](db:units/unit-robin) (m), [Chrom](db:units/unit-chrom), [Frederick](db:units/unit-frederick), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Ricken](db:units/unit-ricken), [Vaike](db:units/unit-vaike), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gaius](db:units/unit-gaius), [Virion](db:units/unit-virion), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Maribelle](db:units/unit-maribelle), [Panne](db:units/unit-panne)",
+   "family": "Her child is [Inigo](db:units/unit-inigo)",
+   "gear": "[Iron Sword](db:items/item-iron-sword), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 23 · Str 5 · Mag 0 · Skl 9 · Spd 8 · Lck 8 · Def 2 · Res 4",
+     "growths": "HP 40% · Str 45% · Mag 25% · Skl 65% · Spd 65% · Lck 80% · Def 20% · Res 20%",
+     "gear": "[Rapier](db:items/item-rapier), [Concoction](db:items/item-concoction)"
+    }
+   }
+  },
+  {
+   "id": "unit-cherche",
+   "name": "Cherche",
+   "firstSeen": "19-chapter-12",
+   "joins": "[Chapter 12](db:maps/map-chapter-12): from the start",
+   "cls": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 12",
+   "bases": "HP 33 · Str 16 · Mag 2 · Skl 14 · Spd 13 · Lck 10 · Def 17 · Res 2",
+   "growths": "HP 100% · Str 70% · Mag 20% · Skl 55% · Spd 50% · Lck 50% · Def 55% · Res 15%",
+   "limits": "Str +3 · Skl −1 · Spd −1 · Def +2 · Res −2",
+   "ranks": "Axe C",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Tantivy](db:skills/skill-tantivy)",
+   "classes": "[Wyvern Rider](db:classes/class-wyvern-rider), [Troubadour](db:classes/class-troubadour), [Cleric](db:classes/class-cleric)",
+   "passes": "A child of the other sex gets [Wyvern Rider](db:classes/class-wyvern-rider), [Fighter](db:classes/class-fighter), [Priest](db:classes/class-priest)",
+   "partners": "**Fast:** [Virion](db:units/unit-virion). **Medium:** [Ricken](db:units/unit-ricken). **Slow:** [Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Stahl](db:units/unit-stahl), [Kellam](db:units/unit-kellam), [Vaike](db:units/unit-vaike), [Libra](db:units/unit-libra), [Lon'qu](db:units/unit-lonqu), [Gregor](db:units/unit-gregor), [Gaius](db:units/unit-gaius), [Henry](db:units/unit-henry), [Donnel](db:units/unit-donnel)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Nowi](db:units/unit-nowi), [Miriel](db:units/unit-miriel)",
+   "family": "Her child is [Gerome](db:units/unit-gerome)",
+   "gear": "[Steel Axe](db:items/item-steel-axe), [Hammer](db:items/item-hammer)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 34 · Str 14 · Mag 1 · Skl 12 · Spd 11 · Lck 11 · Def 15 · Res 2",
+     "growths": "HP 65% · Str 55% · Mag 35% · Skl 50% · Spd 45% · Lck 55% · Def 65% · Res 10%",
+     "classes": "[Wyvern Rider](db:classes/class-wyvern-rider), [Dark Mage](db:classes/class-dark-mage), [Cleric](db:classes/class-cleric)"
+    }
+   }
+  },
+  {
+   "id": "unit-henry",
+   "name": "Henry",
+   "firstSeen": "22-chapter-13",
+   "joins": "[Chapter 13](db:maps/map-chapter-13): from the start",
+   "cls": "[Dark Mage](db:classes/class-dark-mage) Lv 12",
+   "bases": "HP 31 · Str 7 · Mag 15 · Skl 16 · Spd 10 · Lck 11 · Def 14 · Res 6",
+   "growths": "HP 95% · Str 40% · Mag 50% · Skl 60% · Spd 55% · Lck 40% · Def 50% · Res 30%",
+   "limits": "Str +1 · Mag +1 · Skl +2 · Lck −2 · Def +1 · Res −1",
+   "ranks": "Tome C",
+   "skills": "[Hex](db:skills/skill-hex), [Anathema](db:skills/skill-anathema)",
+   "classes": "[Dark Mage](db:classes/class-dark-mage), [Barbarian](db:classes/class-barbarian), [Thief](db:classes/class-thief)",
+   "passes": "A child of the other sex gets [Dark Mage](db:classes/class-dark-mage), [Troubadour](db:classes/class-troubadour), [Thief](db:classes/class-thief)",
+   "partners": "**Fast:** [Olivia](db:units/unit-olivia). **Medium:** [Tharja](db:units/unit-tharja). **Slow:** [Robin](db:units/unit-robin) (f), [Sumia](db:units/unit-sumia), [Lissa](db:units/unit-lissa), [Sully](db:units/unit-sully), [Maribelle](db:units/unit-maribelle), [Cordelia](db:units/unit-cordelia), [Panne](db:units/unit-panne), [Nowi](db:units/unit-nowi), [Cherche](db:units/unit-cherche), [Miriel](db:units/unit-miriel)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Frederick](db:units/unit-frederick), [Ricken](db:units/unit-ricken)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Ruin](db:items/item-ruin), [Elfire](db:items/item-elfire), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "cls": "[Sorcerer](db:classes/class-sorcerer) Lv 1",
+     "bases": "HP 34 · Str 7 · Mag 22 · Skl 18 · Spd 17 · Lck 13 · Def 15 · Res 11",
+     "growths": "HP 45% · Str 35% · Mag 60% · Skl 45% · Spd 50% · Lck 40% · Def 45% · Res 35%"
+    }
+   }
+  },
+  {
+   "id": "unit-lucina",
+   "name": "Lucina",
+   "firstSeen": "22-chapter-13",
+   "joins": "[Chapter 13](db:maps/map-chapter-13): after the win",
+   "cls": "[Lord](db:classes/class-lord) Lv 10",
+   "bases": "HP 28 · Str 10 · Mag 2 · Skl 14 · Spd 12 · Lck 13 · Def 9 · Res 4, before the parents’ share",
+   "growths": "HP 85% · Str 55% · Mag 20% · Skl 65% · Spd 65% · Lck 80% · Def 35% · Res 30%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Sword C",
+   "skills": "[Dual Strike+](db:skills/skill-dual-strike-plus), [Charm](db:skills/skill-charm)",
+   "classes": "[Lord](db:classes/class-lord), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Laurent](db:units/unit-laurent). **Slow:** [Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Owain](db:units/unit-owain), [Inigo](db:units/unit-inigo), [Brady](db:units/unit-brady), [Yarne](db:units/unit-yarne), [Morgan](db:units/unit-morgan) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Kjelle](db:units/unit-kjelle), [Tiki](db:units/unit-tiki), [Cynthia](db:units/unit-cynthia)",
+   "family": "Child of [Chrom](db:units/unit-chrom)",
+   "gear": "[Parallel Falchion](db:items/item-parallel-falchion), [Rapier](db:items/item-rapier)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 36 · Str 13 · Mag 5 · Skl 17 · Spd 15 · Lck 16 · Def 10 · Res 7, before the parents’ share",
+     "growths": "HP 60% · Str 50% · Mag 20% · Skl 55% · Spd 55% · Lck 95% · Def 35% · Res 30%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-sayri",
+   "name": "Say'ri",
+   "firstSeen": "30-chapter-15",
+   "joins": "[Chapter 15](db:maps/map-chapter-15): Chrom talks to her, or after the win if she lives. She can die on the first enemy turn",
+   "cls": "[Swordmaster](db:classes/class-swordmaster) Lv 1",
+   "bases": "HP 43 · Str 19 · Mag 8 · Skl 26 · Spd 29 · Lck 22 · Def 14 · Res 12",
+   "growths": "HP 90% · Str 55% · Mag 20% · Skl 65% · Spd 65% · Lck 45% · Def 40% · Res 40%",
+   "limits": "Str +1 · Mag −1 · Skl +1 · Spd +1 · Lck −1 · Res +1",
+   "ranks": "Sword B",
+   "skills": "[Avoid +10](db:skills/skill-avoid-plus-10), [Vantage](db:skills/skill-vantage)",
+   "classes": "[Myrmidon](db:classes/class-myrmidon), [Wyvern Rider](db:classes/class-wyvern-rider), [Pegasus Knight](db:classes/class-pegasus-knight)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Tiki](db:units/unit-tiki)",
+   "family": "No child of her own. With Robin: [Morgan](db:units/unit-morgan)",
+   "gear": "[Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 43 · Str 17 · Mag 8 · Skl 25 · Spd 25 · Lck 25 · Def 12 · Res 12",
+     "growths": "HP 60% · Str 45% · Mag 25% · Skl 55% · Spd 65% · Lck 60% · Def 35% · Res 40%"
+    }
+   }
+  },
+  {
+   "id": "unit-tiki",
+   "name": "Tiki",
+   "firstSeen": "43-paralogue-17@lunatic-plus",
+   "joins": "[Paralogue 17](db:maps/map-paralogue-17): after the win, if she lives",
+   "cls": "[Manakete](db:classes/class-manakete) Lv 20",
+   "bases": "HP 49 · Str 23 · Mag 14 · Skl 20 · Spd 22 · Lck 24 · Def 20 · Res 17",
+   "growths": "HP 130% · Str 60% · Mag 45% · Skl 55% · Spd 50% · Lck 80% · Def 60% · Res 60%",
+   "limits": "Mag −1 · Spd +1 · Lck +2 · Def +1 · Res +2",
+   "ranks": "None needed for stones or dancing",
+   "skills": "[Odd Rhythm](db:skills/skill-odd-rhythm), [Wyrmsbane](db:skills/skill-wyrmsbane)",
+   "classes": "[Manakete](db:classes/class-manakete), [Wyvern Rider](db:classes/class-wyvern-rider), [Mage](db:classes/class-mage)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Lucina](db:units/unit-lucina), [Anna](db:units/unit-anna), [Nah](db:units/unit-nah), [Say'ri](db:units/unit-sayri)",
+   "family": "No child of her own. With Robin: [Morgan](db:units/unit-morgan)",
+   "gear": "[Dragonstone+](db:items/item-dragonstone-plus), given when she joins",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 48 · Str 21 · Mag 12 · Skl 16 · Spd 19 · Lck 21 · Def 17 · Res 14",
+     "growths": "HP 110% · Str 65% · Mag 45% · Skl 40% · Spd 45% · Lck 85% · Def 60% · Res 55%"
+    }
+   }
+  },
+  {
+   "id": "unit-basilio",
+   "name": "Basilio",
+   "firstSeen": "55-chapter-23",
+   "joins": "[Chapter 23](db:maps/map-chapter-23): on his own once the boss has fallen for the first time",
+   "cls": "[Warrior](db:classes/class-warrior) Lv 10",
+   "bases": "HP 67 · Str 37 · Mag 4 · Skl 31 · Spd 28 · Lck 23 · Def 25 · Res 10",
+   "growths": "HP 110% · Str 70% · Mag 10% · Skl 60% · Spd 50% · Lck 45% · Def 50% · Res 20%",
+   "limits": "Str +3 · Mag −2 · Skl +1 · Spd +1 · Lck −1 · Def +1 · Res −1",
+   "ranks": "Axe A, Bow B",
+   "skills": "[HP +5](db:skills/skill-hp-plus-5), [Zeal](db:skills/skill-zeal), [Rally Strength](db:skills/skill-rally-strength)",
+   "classes": "[Fighter](db:classes/class-fighter), [Knight](db:classes/class-knight), [Barbarian](db:classes/class-barbarian)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Flavia](db:units/unit-flavia)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Silver Axe](db:items/item-silver-axe), [Hammer](db:items/item-hammer), [Silver Bow](db:items/item-silver-bow)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 60 · Str 31 · Mag 6 · Skl 31 · Spd 27 · Lck 26 · Def 26 · Res 10",
+     "growths": "HP 85% · Str 60% · Mag 10% · Skl 55% · Spd 45% · Lck 50% · Def 55% · Res 15%",
+     "ranks": "Axe A, Bow A",
+     "skills": "[HP +5](db:skills/skill-hp-plus-5), [Zeal](db:skills/skill-zeal), [Rally Strength](db:skills/skill-rally-strength), [Counter](db:skills/skill-counter)",
+     "classes": "[Barbarian](db:classes/class-barbarian), [Knight](db:classes/class-knight), [Archer](db:classes/class-archer)"
+    }
+   }
+  },
+  {
+   "id": "unit-flavia",
+   "name": "Flavia",
+   "firstSeen": "55-chapter-23",
+   "joins": "[Chapter 23](db:maps/map-chapter-23): on her own once the boss has fallen for the first time",
+   "cls": "[Hero](db:classes/class-hero) Lv 10",
+   "bases": "HP 58 · Str 31 · Mag 7 · Skl 35 · Spd 35 · Lck 27 · Def 27 · Res 14",
+   "growths": "HP 95% · Str 55% · Mag 20% · Skl 70% · Spd 65% · Lck 55% · Def 40% · Res 30%",
+   "limits": "Str +1 · Mag −1 · Skl +2 · Spd +1 · Def −1",
+   "ranks": "Sword A, Axe B",
+   "skills": "[Armsthrift](db:skills/skill-armsthrift), [Patience](db:skills/skill-patience), [Sol](db:skills/skill-sol)",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Thief](db:classes/class-thief), [Knight](db:classes/class-knight)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Basilio](db:units/unit-basilio)",
+   "family": "No child of her own. With Robin: [Morgan](db:units/unit-morgan)",
+   "gear": "[Silver Sword](db:items/item-silver-sword), [Short Axe](db:items/item-short-axe)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 57 · Str 30 · Mag 7 · Skl 32 · Spd 30 · Lck 29 · Def 26 · Res 13",
+     "growths": "HP 70% · Str 50% · Mag 20% · Skl 65% · Spd 60% · Lck 60% · Def 40% · Res 25%",
+     "ranks": "Sword A, Axe A",
+     "skills": "[Armsthrift](db:skills/skill-armsthrift), [Patience](db:skills/skill-patience), [Sol](db:skills/skill-sol), [Axebreaker](db:skills/skill-axebreaker)",
+     "classes": "[Mercenary](db:classes/class-mercenary), [Wyvern Rider](db:classes/class-wyvern-rider), [Myrmidon](db:classes/class-myrmidon)"
+    }
+   }
+  },
+  {
+   "id": "unit-owain",
+   "name": "Owain",
+   "firstSeen": "27-paralogue-5@lunatic-plus",
+   "joins": "[Paralogue 5](db:maps/map-paralogue-5): Chrom or Lissa talks to him, or after the win if he lives",
+   "cls": "[Myrmidon](db:classes/class-myrmidon) Lv 10",
+   "bases": "HP 26 · Str 8 · Mag 5 · Skl 14 · Spd 16 · Lck 9 · Def 10 · Res 6, before the parents’ share",
+   "growths": "HP 85% · Str 60% · Mag 30% · Skl 70% · Spd 60% · Lck 50% · Def 35% · Res 35%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Sword C",
+   "skills": "[Avoid +10](db:skills/skill-avoid-plus-10), [Vantage](db:skills/skill-vantage)",
+   "classes": "[Myrmidon](db:classes/class-myrmidon), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Kjelle](db:units/unit-kjelle). **Slow:** [Robin](db:units/unit-robin) (f), [Lucina](db:units/unit-lucina), [Cynthia](db:units/unit-cynthia), [Severa](db:units/unit-severa), [Noire](db:units/unit-noire), [Nah](db:units/unit-nah), [Morgan](db:units/unit-morgan) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Inigo](db:units/unit-inigo), [Morgan](db:units/unit-morgan) (m), [Brady](db:units/unit-brady)",
+   "family": "Child of [Lissa](db:units/unit-lissa)",
+   "gear": "[Steel Sword](db:items/item-steel-sword)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 35 · Str 11 · Mag 7 · Skl 15 · Spd 17 · Lck 15 · Def 12 · Res 10, before the parents’ share",
+     "growths": "HP 55% · Str 50% · Mag 30% · Skl 60% · Spd 55% · Lck 65% · Def 30% · Res 40%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-inigo",
+   "name": "Inigo",
+   "firstSeen": "42-paralogue-6@lunatic-plus",
+   "joins": "[Paralogue 6](db:maps/map-paralogue-6): Chrom or Olivia talks to him, or after the win if he lives",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "bases": "HP 29 · Str 10 · Mag 2 · Skl 12 · Spd 16 · Lck 12 · Def 9 · Res 4, before the parents’ share",
+   "growths": "HP 95% · Str 55% · Mag 15% · Skl 60% · Spd 65% · Lck 65% · Def 40% · Res 25%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Sword C",
+   "skills": "[Armsthrift](db:skills/skill-armsthrift), [Patience](db:skills/skill-patience)",
+   "classes": "[Mercenary](db:classes/class-mercenary), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Cynthia](db:units/unit-cynthia). **Slow:** [Robin](db:units/unit-robin) (f), [Lucina](db:units/unit-lucina), [Kjelle](db:units/unit-kjelle), [Severa](db:units/unit-severa), [Noire](db:units/unit-noire), [Nah](db:units/unit-nah), [Morgan](db:units/unit-morgan) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Brady](db:units/unit-brady), [Owain](db:units/unit-owain)",
+   "family": "Child of [Olivia](db:units/unit-olivia)",
+   "gear": "[Killing Edge](db:items/item-killing-edge), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 36 · Str 13 · Mag 5 · Skl 14 · Spd 21 · Lck 17 · Def 12 · Res 8, before the parents’ share",
+     "growths": "HP 60% · Str 50% · Mag 15% · Skl 55% · Spd 60% · Lck 70% · Def 40% · Res 25%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-brady",
+   "name": "Brady",
+   "firstSeen": "31-paralogue-7@lunatic-plus",
+   "joins": "[Paralogue 7](db:maps/map-paralogue-7): Chrom or Maribelle talks to him, or after the win if he lives",
+   "cls": "[Priest](db:classes/class-priest) Lv 10",
+   "bases": "HP 25 · Str 6 · Mag 8 · Skl 5 · Spd 6 · Lck 10 · Def 8 · Res 10, before the parents’ share",
+   "growths": "HP 90% · Str 35% · Mag 55% · Skl 40% · Spd 45% · Lck 60% · Def 35% · Res 45%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Staff D",
+   "skills": "[Miracle](db:skills/skill-miracle), [Healtouch](db:skills/skill-healtouch)",
+   "classes": "[Priest](db:classes/class-priest), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Severa](db:units/unit-severa). **Slow:** [Robin](db:units/unit-robin) (f), [Lucina](db:units/unit-lucina), [Kjelle](db:units/unit-kjelle), [Cynthia](db:units/unit-cynthia), [Noire](db:units/unit-noire), [Nah](db:units/unit-nah), [Morgan](db:units/unit-morgan) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Yarne](db:units/unit-yarne), [Inigo](db:units/unit-inigo), [Owain](db:units/unit-owain)",
+   "family": "Child of [Maribelle](db:units/unit-maribelle)",
+   "gear": "[Mend](db:items/item-mend), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 33 · Str 9 · Mag 11 · Skl 11 · Spd 10 · Lck 17 · Def 12 · Res 12, before the parents’ share",
+     "growths": "HP 55% · Str 35% · Mag 50% · Skl 35% · Spd 45% · Lck 75% · Def 30% · Res 50%. The parents’ rates are averaged in",
+     "ranks": "Sword E, Staff D"
+    }
+   }
+  },
+  {
+   "id": "unit-kjelle",
+   "name": "Kjelle",
+   "firstSeen": "25-paralogue-8@lunatic-plus",
+   "joins": "[Paralogue 8](db:maps/map-paralogue-8): Chrom or Sully talks to her, or after the win if she lives",
+   "cls": "[Knight](db:classes/class-knight) Lv 10",
+   "bases": "HP 28 · Str 14 · Mag 2 · Skl 10 · Spd 7 · Lck 11 · Def 14 · Res 3, before the parents’ share",
+   "growths": "HP 90% · Str 60% · Mag 25% · Skl 55% · Spd 55% · Lck 55% · Def 55% · Res 25%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Lance C",
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2), [Indoor Fighter](db:skills/skill-indoor-fighter)",
+   "classes": "[Knight](db:classes/class-knight), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Owain](db:units/unit-owain). **Slow:** [Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Inigo](db:units/unit-inigo), [Brady](db:units/unit-brady), [Yarne](db:units/unit-yarne), [Laurent](db:units/unit-laurent), [Morgan](db:units/unit-morgan) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Severa](db:units/unit-severa), [Lucina](db:units/unit-lucina)",
+   "family": "Child of [Sully](db:units/unit-sully)",
+   "gear": "[Silver Lance](db:items/item-silver-lance), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 37 · Str 17 · Mag 5 · Skl 14 · Spd 12 · Lck 17 · Def 14 · Res 7, before the parents’ share",
+     "growths": "HP 60% · Str 55% · Mag 25% · Skl 55% · Spd 50% · Lck 65% · Def 60% · Res 20%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-cynthia",
+   "name": "Cynthia",
+   "firstSeen": "36-paralogue-9@lunatic-plus",
+   "joins": "[Paralogue 9](db:maps/map-paralogue-9): an enemy: Chrom or Sumia must talk to her, or she is lost",
+   "cls": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 10",
+   "bases": "HP 23 · Str 9 · Mag 4 · Skl 11 · Spd 18 · Lck 17 · Def 10 · Res 12, before the parents’ share",
+   "growths": "HP 85% · Str 50% · Mag 25% · Skl 50% · Spd 70% · Lck 70% · Def 35% · Res 40%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Lance C",
+   "skills": "[Speed +2](db:skills/skill-speed-plus-2), [Relief](db:skills/skill-relief)",
+   "classes": "[Pegasus Knight](db:classes/class-pegasus-knight), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Inigo](db:units/unit-inigo). **Slow:** [Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Owain](db:units/unit-owain), [Brady](db:units/unit-brady), [Yarne](db:units/unit-yarne), [Laurent](db:units/unit-laurent), [Morgan](db:units/unit-morgan) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Nah](db:units/unit-nah), [Severa](db:units/unit-severa), [Lucina](db:units/unit-lucina)",
+   "family": "Child of [Sumia](db:units/unit-sumia)",
+   "gear": "[Steel Lance](db:items/item-steel-lance)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 31 · Str 11 · Mag 5 · Skl 12 · Spd 20 · Lck 24 · Def 11 · Res 15, before the parents’ share",
+     "growths": "HP 45% · Str 45% · Mag 20% · Skl 35% · Spd 60% · Lck 90% · Def 30% · Res 50%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-severa",
+   "name": "Severa",
+   "firstSeen": "35-paralogue-10@lunatic-plus",
+   "joins": "[Paralogue 10](db:maps/map-paralogue-10): Severa must talk to Holland before Nelson falls, or she is lost",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "bases": "HP 26 · Str 11 · Mag 1 · Skl 15 · Spd 13 · Lck 6 · Def 11 · Res 5, before the parents’ share",
+   "growths": "HP 90% · Str 60% · Mag 10% · Skl 70% · Spd 55% · Lck 35% · Def 50% · Res 35%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Sword C",
+   "skills": "[Armsthrift](db:skills/skill-armsthrift), [Patience](db:skills/skill-patience)",
+   "classes": "[Mercenary](db:classes/class-mercenary), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Brady](db:units/unit-brady). **Slow:** [Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Owain](db:units/unit-owain), [Inigo](db:units/unit-inigo), [Yarne](db:units/unit-yarne), [Laurent](db:units/unit-laurent), [Morgan](db:units/unit-morgan) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Kjelle](db:units/unit-kjelle), [Cynthia](db:units/unit-cynthia), [Noire](db:units/unit-noire)",
+   "family": "Child of [Cordelia](db:units/unit-cordelia)",
+   "gear": "[Steel Sword](db:items/item-steel-sword)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 33 · Str 14 · Mag 4 · Skl 17 · Spd 15 · Lck 11 · Def 14 · Res 9, before the parents’ share",
+     "growths": "HP 55% · Str 55% · Mag 10% · Skl 65% · Spd 50% · Lck 40% · Def 50% · Res 35%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-gerome",
+   "name": "Gerome",
+   "firstSeen": "40-paralogue-11@lunatic-plus",
+   "joins": "[Paralogue 11](db:maps/map-paralogue-11): Chrom or Cherche talks to him, or after the win if he lives",
+   "cls": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 10",
+   "bases": "HP 32 · Str 15 · Mag 0 · Skl 10 · Spd 13 · Lck 5 · Def 13 · Res 1, before the parents’ share",
+   "growths": "HP 110% · Str 80% · Mag 15% · Skl 55% · Spd 55% · Lck 30% · Def 50% · Res 15%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Axe C",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Tantivy](db:skills/skill-tantivy)",
+   "classes": "[Wyvern Rider](db:classes/class-wyvern-rider), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Nah](db:units/unit-nah). **Slow:** [Robin](db:units/unit-robin) (f), [Lucina](db:units/unit-lucina), [Kjelle](db:units/unit-kjelle), [Cynthia](db:units/unit-cynthia), [Severa](db:units/unit-severa), [Noire](db:units/unit-noire), [Morgan](db:units/unit-morgan) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Laurent](db:units/unit-laurent), [Inigo](db:units/unit-inigo)",
+   "family": "Child of [Cherche](db:units/unit-cherche)",
+   "gear": "[Steel Axe](db:items/item-steel-axe), [Concoction](db:items/item-concoction)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 38 · Str 17 · Mag 3 · Skl 12 · Spd 15 · Lck 10 · Def 15 · Res 4, before the parents’ share",
+     "growths": "HP 75% · Str 65% · Mag 20% · Skl 50% · Spd 50% · Lck 35% · Def 60% · Res 10%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-morgan",
+   "name": "Morgan",
+   "firstSeen": "24-paralogue-12@lunatic-plus",
+   "joins": "[Paralogue 12](db:maps/map-paralogue-12): Chrom or Robin talks to them, or after the win if they live",
+   "cls": "[Tactician](db:classes/class-tactician) Lv 10",
+   "bases": "HP 25 · Str 10 · Mag 11 · Skl 12 · Spd 11 · Lck 7 · Def 8 · Res 10, before the parents’ share",
+   "growths": "HP 75% · Str 50% · Mag 55% · Skl 55% · Spd 55% · Lck 50% · Def 35% · Res 35%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Sword E, Tome E",
+   "skills": "None",
+   "classes": "Every class open to Robin’s child",
+   "passes": "Has no children",
+   "partners": "**Slow:** [Kjelle](db:units/unit-kjelle), [Lucina](db:units/unit-lucina), [Cynthia](db:units/unit-cynthia), [Severa](db:units/unit-severa), [Noire](db:units/unit-noire), [Nah](db:units/unit-nah)",
+   "friends": "[Owain](db:units/unit-owain), [Yarne](db:units/unit-yarne)",
+   "family": "Child of [Robin](db:units/unit-robin)",
+   "gear": "Nothing",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 33 · Str 13 · Mag 14 · Skl 15 · Spd 15 · Lck 10 · Def 9 · Res 13, before the parents’ share",
+     "growths": "HP 45% · Str 50% · Mag 55% · Skl 55% · Spd 45% · Lck 50% · Def 30% · Res 40%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-yarne",
+   "name": "Yarne",
+   "firstSeen": "33-paralogue-13@lunatic-plus",
+   "joins": "[Paralogue 13](db:maps/map-paralogue-13): Chrom or Panne talks to him, or after the win if he lives",
+   "cls": "[Taguel](db:classes/class-taguel) Lv 10",
+   "bases": "HP 34 · Str 12 · Mag 1 · Skl 8 · Spd 8 · Lck 13 · Def 10 · Res 2, before the parents’ share",
+   "growths": "HP 115% · Str 70% · Mag 10% · Skl 60% · Spd 55% · Lck 60% · Def 60% · Res 15%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "None needed for stones or dancing",
+   "skills": "[Even Rhythm](db:skills/skill-even-rhythm)",
+   "classes": "[Taguel](db:classes/class-taguel), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Noire](db:units/unit-noire). **Slow:** [Robin](db:units/unit-robin) (f), [Lucina](db:units/unit-lucina), [Kjelle](db:units/unit-kjelle), [Cynthia](db:units/unit-cynthia), [Severa](db:units/unit-severa), [Nah](db:units/unit-nah), [Morgan](db:units/unit-morgan) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Brady](db:units/unit-brady), [Morgan](db:units/unit-morgan) (m), [Laurent](db:units/unit-laurent)",
+   "family": "Child of [Panne](db:units/unit-panne)",
+   "gear": "[Beaststone](db:items/item-beaststone), [Elixir](db:items/item-elixir)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 42 · Str 15 · Mag 4 · Skl 11 · Spd 11 · Lck 16 · Def 13 · Res 5, before the parents’ share",
+     "growths": "HP 90% · Str 70% · Mag 10% · Skl 50% · Spd 55% · Lck 65% · Def 55% · Res 10%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-laurent",
+   "name": "Laurent",
+   "firstSeen": "28-paralogue-14@lunatic-plus",
+   "joins": "[Paralogue 14](db:maps/map-paralogue-14): Chrom or Miriel must visit the south-west village, or he is lost",
+   "cls": "[Mage](db:classes/class-mage) Lv 10",
+   "bases": "HP 26 · Str 3 · Mag 11 · Skl 10 · Spd 8 · Lck 11 · Def 6 · Res 8, before the parents’ share",
+   "growths": "HP 80% · Str 20% · Mag 60% · Skl 60% · Spd 50% · Lck 50% · Def 30% · Res 45%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Tome C",
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2), [Focus](db:skills/skill-focus)",
+   "classes": "[Mage](db:classes/class-mage), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Lucina](db:units/unit-lucina). **Slow:** [Robin](db:units/unit-robin) (f), [Kjelle](db:units/unit-kjelle), [Cynthia](db:units/unit-cynthia), [Severa](db:units/unit-severa), [Noire](db:units/unit-noire), [Nah](db:units/unit-nah), [Morgan](db:units/unit-morgan) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Yarne](db:units/unit-yarne)",
+   "family": "Child of [Miriel](db:units/unit-miriel)",
+   "gear": "[Elwind](db:items/item-elwind)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 33 · Str 6 · Mag 14 · Skl 15 · Spd 13 · Lck 15 · Def 8 · Res 9, before the parents’ share",
+     "growths": "HP 45% · Str 25% · Mag 55% · Skl 50% · Spd 45% · Lck 55% · Def 25% · Res 45%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-noire",
+   "name": "Noire",
+   "firstSeen": "39-paralogue-15@lunatic-plus",
+   "joins": "[Paralogue 15](db:maps/map-paralogue-15): yours from turn 2",
+   "cls": "[Archer](db:classes/class-archer) Lv 10",
+   "bases": "HP 24 · Str 10 · Mag 3 · Skl 12 · Spd 13 · Lck 10 · Def 9 · Res 6, before the parents’ share",
+   "growths": "HP 75% · Str 60% · Mag 40% · Skl 65% · Spd 65% · Lck 40% · Def 40% · Res 45%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "Bow C",
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2), [Prescience](db:skills/skill-prescience)",
+   "classes": "[Archer](db:classes/class-archer), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Yarne](db:units/unit-yarne). **Slow:** [Robin](db:units/unit-robin) (m), [Gerome](db:units/unit-gerome), [Owain](db:units/unit-owain), [Inigo](db:units/unit-inigo), [Brady](db:units/unit-brady), [Laurent](db:units/unit-laurent), [Morgan](db:units/unit-morgan) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Severa](db:units/unit-severa), [Morgan](db:units/unit-morgan) (f)",
+   "family": "Child of [Tharja](db:units/unit-tharja)",
+   "gear": "[Steel Bow](db:items/item-steel-bow), given when she joins",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 33 · Str 13 · Mag 6 · Skl 14 · Spd 16 · Lck 15 · Def 11 · Res 10, before the parents’ share",
+     "growths": "HP 40% · Str 70% · Mag 40% · Skl 50% · Spd 65% · Lck 45% · Def 40% · Res 40%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-nah",
+   "name": "Nah",
+   "firstSeen": "46-paralogue-16@lunatic-plus",
+   "joins": "[Paralogue 16](db:maps/map-paralogue-16): Chrom or Nowi talks to her, or after the win if she lives",
+   "cls": "[Manakete](db:classes/class-manakete) Lv 10",
+   "bases": "HP 23 · Str 5 · Mag 3 · Skl 6 · Spd 7 · Lck 8 · Def 5 · Res 5, before the parents’ share",
+   "growths": "HP 120% · Str 55% · Mag 40% · Skl 65% · Spd 55% · Lck 70% · Def 60% · Res 55%. The parents’ rates are averaged in",
+   "limits": "From the parents",
+   "ranks": "None needed for stones or dancing",
+   "skills": "[Odd Rhythm](db:skills/skill-odd-rhythm)",
+   "classes": "[Manakete](db:classes/class-manakete), plus the parents’ classes",
+   "passes": "Has no children",
+   "partners": "**Fast:** [Gerome](db:units/unit-gerome). **Slow:** [Robin](db:units/unit-robin) (m), [Owain](db:units/unit-owain), [Inigo](db:units/unit-inigo), [Brady](db:units/unit-brady), [Yarne](db:units/unit-yarne), [Laurent](db:units/unit-laurent), [Morgan](db:units/unit-morgan) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f), [Morgan](db:units/unit-morgan) (f), [Tiki](db:units/unit-tiki), [Cynthia](db:units/unit-cynthia)",
+   "family": "Child of [Nowi](db:units/unit-nowi)",
+   "gear": "[Dragonstone](db:items/item-dragonstone)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "bases": "HP 31 · Str 8 · Mag 6 · Skl 9 · Spd 10 · Lck 11 · Def 8 · Res 8, before the parents’ share",
+     "growths": "HP 100% · Str 60% · Mag 40% · Skl 50% · Spd 50% · Lck 75% · Def 60% · Res 50%. The parents’ rates are averaged in"
+    }
+   }
+  },
+  {
+   "id": "unit-gangrel",
+   "name": "Gangrel",
+   "firstSeen": "60a-paralogues-18-20@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "joins": "[Paralogue 18](db:maps/map-paralogue-18): an enemy: Chrom must talk to him three times",
+   "cls": "[Trickster](db:classes/class-trickster) Lv 15",
+   "bases": "HP 50 · Str 25 · Mag 31 · Skl 30 · Spd 37 · Lck 24 · Def 22 · Res 34",
+   "growths": "HP 40% · Str 45% · Mag 45% · Skl 55% · Spd 70% · Lck 30% · Def 30% · Res 50%",
+   "limits": "Str −2 · Skl +3 · Spd +3 · Lck −1 · Def −1",
+   "ranks": "Sword B, Staff C",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Lucky Seven](db:skills/skill-lucky-seven), [Despoil](db:skills/skill-despoil), [Pass](db:skills/skill-pass), [Rally Spectrum](db:skills/skill-rally-spectrum)",
+   "classes": "[Thief](db:classes/class-thief), [Barbarian](db:classes/class-barbarian), [Dark Mage](db:classes/class-dark-mage)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Levin Sword](db:items/item-levin-sword)"
+  },
+  {
+   "id": "unit-walhart",
+   "name": "Walhart",
+   "firstSeen": "60a-paralogues-18-20@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "joins": "[Paralogue 19](db:maps/map-paralogue-19): after the win, if Chrom fought him himself",
+   "cls": "[Conqueror](db:classes/class-conqueror) Lv 30",
+   "bases": "HP 75 · Str 40 · Mag 18 · Skl 34 · Spd 33 · Lck 30 · Def 34 · Res 24",
+   "growths": "HP 125% · Str 80% · Mag 15% · Skl 45% · Spd 45% · Lck 45% · Def 55% · Res 35%",
+   "limits": "None",
+   "ranks": "Sword A, Lance A, Axe A",
+   "skills": "[Conquest](db:skills/skill-conquest), [Renewal](db:skills/skill-renewal), [Prescience](db:skills/skill-prescience), [Vantage](db:skills/skill-vantage), [Luna](db:skills/skill-luna)",
+   "classes": "[Conqueror](db:classes/class-conqueror), [Knight](db:classes/class-knight), [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Wolf Berg](db:items/item-wolf-berg)"
+  },
+  {
+   "id": "unit-emmeryn",
+   "name": "Emmeryn",
+   "firstSeen": "60a-paralogues-18-20@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "joins": "[Paralogue 20](db:maps/map-paralogue-20): after the win, if she lives",
+   "cls": "[Sage](db:classes/class-sage) Lv 10",
+   "bases": "HP 55 · Str 19 · Mag 38 · Skl 31 · Spd 33 · Lck 33 · Def 23 · Res 35",
+   "growths": "HP 45% · Str 10% · Mag 75% · Skl 50% · Spd 55% · Lck 70% · Def 25% · Res 50%",
+   "limits": "Mag +5 · Spd +1 · Lck +6 · Def −2 · Res +4",
+   "ranks": "Tome A, Staff A",
+   "skills": "[Tomefaire](db:skills/skill-tomefaire), [Miracle](db:skills/skill-miracle), [Rally Magic](db:skills/skill-rally-magic), [Charm](db:skills/skill-charm), [Aether](db:skills/skill-aether)",
+   "classes": "[Cleric](db:classes/class-cleric), [Myrmidon](db:classes/class-myrmidon), [Pegasus Knight](db:classes/class-pegasus-knight)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f)",
+   "family": "No child of her own. With Robin: [Morgan](db:units/unit-morgan)",
+   "gear": "[Purge](db:items/item-superior-jolt), [Physic](db:items/item-physic)"
+  },
+  {
+   "id": "unit-yenfay",
+   "name": "Yen'fay",
+   "firstSeen": "60b-paralogues-21-23@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "joins": "[Paralogue 21](db:maps/map-paralogue-21): an ally: Say'ri talks to him",
+   "cls": "[Swordmaster](db:classes/class-swordmaster) Lv 20",
+   "bases": "HP 55 · Str 31 · Mag 7 · Skl 36 · Spd 40 · Lck 33 · Def 26 · Res 29",
+   "growths": "HP 70% · Str 55% · Mag 15% · Skl 60% · Spd 75% · Lck 75% · Def 30% · Res 30%",
+   "limits": "Str +1 · Mag −2 · Skl +2 · Spd +4 · Def −1 · Res −2",
+   "ranks": "Sword A",
+   "skills": "[Avoid +10](db:skills/skill-avoid-plus-10), [Vantage](db:skills/skill-vantage), [Astra](db:skills/skill-astra), [Swordfaire](db:skills/skill-swordfaire), [Patience](db:skills/skill-patience)",
+   "classes": "[Myrmidon](db:classes/class-myrmidon), [Wyvern Rider](db:classes/class-wyvern-rider), [Archer](db:classes/class-archer)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Superior Edge](db:items/item-superior-edge), [Killing Edge](db:items/item-killing-edge), [Elixir](db:items/item-elixir)"
+  },
+  {
+   "id": "unit-aversa",
+   "name": "Aversa",
+   "firstSeen": "60b-paralogues-21-23@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "joins": "[Paralogue 22](db:maps/map-paralogue-22): after the win, if the friendly Aversa lives",
+   "cls": "[Dark Flier](db:classes/class-dark-flier) Lv 20",
+   "bases": "HP 55 · Str 26 · Mag 35 · Skl 30 · Spd 35 · Lck 30 · Def 26 · Res 35",
+   "growths": "HP 45% · Str 35% · Mag 65% · Skl 40% · Spd 55% · Lck 80% · Def 30% · Res 50%",
+   "limits": "Str −1 · Mag +3 · Skl +1 · Spd +1 · Lck −2",
+   "ranks": "Lance B, Tome A",
+   "skills": "[Shadowgift](db:skills/skill-shadowgift), [Speed +2](db:skills/skill-speed-plus-2), [Galeforce](db:skills/skill-galeforce), [Lifetaker](db:skills/skill-lifetaker), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+   "classes": "[Pegasus Knight](db:classes/class-pegasus-knight), [Wyvern Rider](db:classes/class-wyvern-rider), [Dark Mage](db:classes/class-dark-mage)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (m)",
+   "friends": "[Robin](db:units/unit-robin) (f)",
+   "family": "No child of her own. With Robin: [Morgan](db:units/unit-morgan)",
+   "gear": "[Bolganone](db:items/item-bolganone), [Nosferatu](db:items/item-nosferatu)"
+  },
+  {
+   "id": "unit-priam",
+   "name": "Priam",
+   "firstSeen": "60b-paralogues-21-23@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "joins": "[Paralogue 23](db:maps/map-paralogue-23): after the win",
+   "cls": "[Hero](db:classes/class-hero) Lv 20",
+   "bases": "HP 60 · Str 42 · Mag 35 · Skl 45 · Spd 42 · Lck 41 · Def 40 · Res 37",
+   "growths": "HP 100% · Str 75% · Mag 10% · Skl 60% · Spd 45% · Lck 55% · Def 50% · Res 10%",
+   "limits": "HP +10 · Str +10 · Mag +10 · Skl +10 · Spd +10 · Lck +10 · Def +10 · Res +10",
+   "ranks": "Sword A, Axe B",
+   "skills": "[Swordbreaker](db:skills/skill-swordbreaker), [Lancebreaker](db:skills/skill-lancebreaker), [Axebreaker](db:skills/skill-axebreaker), [Aether](db:skills/skill-aether), [Swordfaire](db:skills/skill-swordfaire)",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Fighter](db:classes/class-fighter), [Myrmidon](db:classes/class-myrmidon)",
+   "passes": "Same as their own",
+   "partners": "**Slow:** [Robin](db:units/unit-robin) (f)",
+   "friends": "[Robin](db:units/unit-robin) (m)",
+   "family": "The child belongs to the mother he marries",
+   "gear": "[Ragnell](db:items/item-ragnell), [Tomahawk](db:items/item-tomahawk)"
+  },
+  {
+   "id": "unit-marth",
+   "name": "Marth",
+   "firstSeen": "11-champions-1@lunatic-plus",
+   "joins": "[Champions of Yore 1](db:maps/map-champions-of-yore-1): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Lodestar](db:classes/class-lodestar) Lv 8",
+   "bases": "HP 25 · Str 10 · Mag 2 · Skl 12 · Spd 12 · Lck 8 · Def 7 · Res 3",
+   "growths": "Not known",
+   "ranks": "Sword C",
+   "skills": "[Aptitude](db:skills/skill-aptitude), [Charm](db:skills/skill-charm)",
+   "classes": "Every class men can normally take, and [Lodestar](db:classes/class-lodestar)",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-roy",
+   "name": "Roy",
+   "firstSeen": "16-champions-2@lunatic-plus",
+   "joins": "[Champions of Yore 2](db:maps/map-champions-of-yore-2): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 11",
+   "bases": "HP 27 · Str 11 · Mag 1 · Skl 13 · Spd 12 · Lck 6 · Def 8 · Res 0",
+   "growths": "Not known",
+   "ranks": "Sword C",
+   "skills": "[Dual Strike+](db:skills/skill-dual-strike-plus), [Aegis](db:skills/skill-aegis)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-micaiah",
+   "name": "Micaiah",
+   "firstSeen": "20-champions-3@lunatic-plus",
+   "joins": "[Champions of Yore 3](db:maps/map-champions-of-yore-3): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Dark Mage](db:classes/class-dark-mage) Lv 12",
+   "bases": "HP 26 · Str 2 · Mag 13 · Skl 12 · Spd 11 · Lck 14 · Def 7 · Res 11",
+   "growths": "Not known",
+   "ranks": "Tome C",
+   "skills": "[Shadowgift](db:skills/skill-shadowgift), [Rally Luck](db:skills/skill-rally-luck)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-leif",
+   "name": "Leif",
+   "firstSeen": "52-bloodlines-1@lunatic-plus",
+   "joins": "[Lost Bloodlines 1](db:maps/map-lost-bloodlines-1): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Trickster](db:classes/class-trickster) Lv 1",
+   "bases": "HP 40 · Str 22 · Mag 20 · Skl 25 · Spd 28 · Lck 24 · Def 17 · Res 12",
+   "growths": "Not known",
+   "ranks": "Sword C, Staff E",
+   "skills": "[Underdog](db:skills/skill-underdog), [Locktouch](db:skills/skill-locktouch), [Renewal](db:skills/skill-renewal)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-alm",
+   "name": "Alm",
+   "firstSeen": "54-bloodlines-2@lunatic-plus",
+   "joins": "[Lost Bloodlines 2](db:maps/map-lost-bloodlines-2): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Dread Fighter](db:classes/class-dread-fighter) Lv 21",
+   "bases": "HP 50 · Str 26 · Mag 5 · Skl 21 · Spd 20 · Lck 18 · Def 22 · Res 17",
+   "growths": "Not known",
+   "ranks": "Sword B, Axe D, Tome E",
+   "skills": "[Resistance +10](db:skills/skill-resistance-plus-10), [Aggressor](db:skills/skill-aggressor), [Rally Resistance](db:skills/skill-rally-resistance)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "cls": "Probably [Dance Fighter](db:classes/class-dance-fighter) Lv 21",
+     "bases": "HP 50 · Str 26 · Mag 5 · Skl 21 · Spd 20 · Lck 18 · Def 22 · Res 17. These may differ"
+    }
+   }
+  },
+  {
+   "id": "unit-seliph",
+   "name": "Seliph",
+   "firstSeen": "57-bloodlines-3@lunatic-plus",
+   "joins": "[Lost Bloodlines 3](db:maps/map-lost-bloodlines-3): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Swordmaster](db:classes/class-swordmaster) Lv 2",
+   "bases": "HP 43 · Str 22 · Mag 11 · Skl 23 · Spd 28 · Lck 25 · Def 19 · Res 12",
+   "growths": "Not known",
+   "ranks": "Sword B",
+   "skills": "[Galeforce](db:skills/skill-galeforce), [Avoid +10](db:skills/skill-avoid-plus-10), [Charm](db:skills/skill-charm)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-elincia",
+   "name": "Elincia",
+   "firstSeen": "62-smash-1@lunatic-plus",
+   "joins": "[Smash Brethren 1](db:maps/map-smash-brethren-1): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Falcon Knight](db:classes/class-falcon-knight) Lv 6",
+   "bases": "HP 40 · Str 16 · Mag 18 · Skl 24 · Spd 25 · Lck 19 · Def 12 · Res 19",
+   "growths": "Not known",
+   "ranks": "Lance C, Staff B",
+   "skills": "[Charm](db:skills/skill-charm), [Rally Speed](db:skills/skill-rally-speed), [Dual Support+](db:skills/skill-dual-support-plus), [Renewal](db:skills/skill-renewal)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-eirika",
+   "name": "Eirika",
+   "firstSeen": "63-smash-2@lunatic-plus",
+   "joins": "[Smash Brethren 2](db:maps/map-smash-brethren-2): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Bride](db:classes/class-bride) Lv 23",
+   "bases": "HP 44 · Str 20 · Mag 12 · Skl 26 · Spd 26 · Lck 22 · Def 17 · Res 16",
+   "growths": "Not known",
+   "ranks": "Lance D, Bow B, Staff D",
+   "skills": "[Rally Heart](db:skills/skill-rally-heart), [Bond](db:skills/skill-bond), [Luck +4](db:skills/skill-luck-plus-4), [Miracle](db:skills/skill-miracle)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-lyn",
+   "name": "Lyn",
+   "firstSeen": "66-smash-3@lunatic-plus",
+   "joins": "[Smash Brethren 3](db:maps/map-smash-brethren-3): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Swordmaster](db:classes/class-swordmaster) Lv 8",
+   "bases": "HP 44 · Str 23 · Mag 8 · Skl 31 · Spd 36 · Lck 21 · Def 14 · Res 12",
+   "growths": "Not known",
+   "ranks": "Sword A",
+   "skills": "[Avoid +10](db:skills/skill-avoid-plus-10), [Zeal](db:skills/skill-zeal), [Acrobat](db:skills/skill-acrobat), [Astra](db:skills/skill-astra)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-ephraim",
+   "name": "Ephraim",
+   "firstSeen": "67-rogues-1@lunatic-plus",
+   "joins": "[Rogues & Redeemers 1](db:maps/map-rogues-redeemers-1): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Great Knight](db:classes/class-great-knight) Lv 20",
+   "bases": "HP 71 · Str 40 · Mag 3 · Skl 35 · Spd 33 · Lck 31 · Def 36 · Res 10",
+   "growths": "Not known",
+   "ranks": "Sword C, Lance A, Axe C",
+   "skills": "[Conquest](db:skills/skill-conquest), [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Luna](db:skills/skill-luna), [Deliverer](db:skills/skill-deliverer), [Defender](db:skills/skill-defender)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-celica",
+   "name": "Celica",
+   "firstSeen": "68-rogues-2@lunatic-plus",
+   "joins": "[Rogues & Redeemers 2](db:maps/map-rogues-redeemers-2): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Sage](db:classes/class-sage) Lv 20",
+   "bases": "HP 53 · Str 6 · Mag 35 · Skl 31 · Spd 31 · Lck 34 · Def 21 · Res 25",
+   "growths": "Not known",
+   "ranks": "Tome A, Staff B",
+   "skills": "[Rightful King](db:skills/skill-rightful-king), [Tomefaire](db:skills/skill-tomefaire), [Miracle](db:skills/skill-miracle), [Aegis](db:skills/skill-aegis), [Dual Support+](db:skills/skill-dual-support-plus)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-ike",
+   "name": "Ike",
+   "firstSeen": "69-rogues-3@lunatic-plus",
+   "joins": "[Rogues & Redeemers 3](db:maps/map-rogues-redeemers-3): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Hero](db:classes/class-hero) Lv 20",
+   "bases": "HP 76 · Str 41 · Mag 16 · Skl 38 · Spd 37 · Lck 30 · Def 33 · Res 18",
+   "growths": "Not known",
+   "ranks": "Sword A, Axe C",
+   "skills": "[Aether](db:skills/skill-aether), [Patience](db:skills/skill-patience), [Sol](db:skills/skill-sol), [Axebreaker](db:skills/skill-axebreaker), [Luna](db:skills/skill-luna)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-eldigan",
+   "name": "Eldigan",
+   "firstSeen": "49-infinite-regalia@lunatic-plus",
+   "joins": "[Infinite Regalia](db:maps/map-infinite-regalia): win the map. Hired afterwards as a bonus unit",
+   "cls": "[Paladin](db:classes/class-paladin) Lv 14",
+   "bases": "HP 54 · Str 27 · Mag 8 · Skl 34 · Spd 26 · Lck 11 · Def 29 · Res 31",
+   "growths": "Not known",
+   "ranks": "Sword B, Lance D",
+   "skills": "[Outdoor Fighter](db:skills/skill-outdoor-fighter), [Defender](db:skills/skill-defender), [Charm](db:skills/skill-charm), [Swordfaire](db:skills/skill-swordfaire)",
+   "classes": "Every class men can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-est",
+   "name": "Est",
+   "firstSeen": "72-deaths-embrace@lunatic-plus",
+   "joins": "[Death's Embrace](db:maps/map-deaths-embrace): defeat Algol within 10 turns, then win. Aim for turn 9. Hired afterwards as a bonus unit",
+   "cls": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 5",
+   "bases": "HP 20 · Str 6 · Mag 2 · Skl 7 · Spd 13 · Lck 11 · Def 8 · Res 6",
+   "growths": "Not known",
+   "ranks": "Lance D",
+   "skills": "[Galeforce](db:skills/skill-galeforce), [Aptitude](db:skills/skill-aptitude), [Underdog](db:skills/skill-underdog), [Luck +4](db:skills/skill-luck-plus-4), [Luna](db:skills/skill-luna)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-catria",
+   "name": "Catria",
+   "firstSeen": "71-five-anna@lunatic-plus",
+   "joins": "[Five-Anna Firefight](db:maps/map-five-anna-firefight): win with all five Annas alive. Hired afterwards as a bonus unit",
+   "cls": "[Dark Flier](db:classes/class-dark-flier) Lv 20",
+   "bases": "HP 58 · Str 31 · Mag 24 · Skl 34 · Spd 44 · Lck 34 · Def 24 · Res 18",
+   "growths": "Not known",
+   "ranks": "Lance A, Tome B",
+   "skills": "[Galeforce](db:skills/skill-galeforce), [Dual Strike+](db:skills/skill-dual-strike-plus), [Lancefaire](db:skills/skill-lancefaire), [Tomefaire](db:skills/skill-tomefaire), [Astra](db:skills/skill-astra)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-palla",
+   "name": "Palla",
+   "firstSeen": "65-roster-rescue@lunatic-plus",
+   "joins": "[Roster Rescue](db:maps/map-roster-rescue): win without letting any of the seven Revenants escape. Hired afterwards as a bonus unit",
+   "cls": "[Falcon Knight](db:classes/class-falcon-knight) Lv 20",
+   "bases": "HP 60 · Str 38 · Mag 27 · Skl 45 · Spd 40 · Lck 25 · Def 27 · Res 22",
+   "growths": "Not known",
+   "ranks": "Lance A, Staff B",
+   "skills": "[Galeforce](db:skills/skill-galeforce), [Counter](db:skills/skill-counter), [Rally Strength](db:skills/skill-rally-strength), [Rally Speed](db:skills/skill-rally-speed), [Sol](db:skills/skill-sol)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  },
+  {
+   "id": "unit-katarina",
+   "name": "Katarina",
+   "firstSeen": "77-apotheosis@lunatic-plus",
+   "joins": "[Apotheosis](db:maps/map-apotheosis): win the normal route. Hired afterwards as a bonus unit",
+   "cls": "[Grandmaster](db:classes/class-grandmaster) Lv 20",
+   "bases": "HP 56 · Str 12 · Mag 37 · Skl 36 · Spd 35 · Lck 34 · Def 24 · Res 25",
+   "growths": "Not known",
+   "ranks": "Sword B, Tome A",
+   "skills": "[Shadowgift](db:skills/skill-shadowgift), [Rally Strength](db:skills/skill-rally-strength), [Rally Magic](db:skills/skill-rally-magic), [Rally Speed](db:skills/skill-rally-speed), [Rally Spectrum](db:skills/skill-rally-spectrum)",
+   "classes": "Every class women can normally take",
+   "family": "Extra hero. Supports with nobody"
+  }
+ ]
+}

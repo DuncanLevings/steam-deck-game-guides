@@ -1,0 +1,1280 @@
+{
+ "id": "classes",
+ "entries": [
+  {
+   "id": "class-archer",
+   "name": "Archer",
+   "tier": "Base",
+   "weapons": "Bow",
+   "mov": 5,
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2) Lv 1, [Prescience](db:skills/skill-prescience) Lv 10",
+   "promotes": "[Sniper](db:classes/class-sniper), [Bow Knight](db:classes/class-bow-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 26 · Mag 20 · Skl 29 · Spd 25 · Lck 30 · Def 25 · Res 21",
+   "pair": "Str +2 · Skl +2 · Def +2",
+   "bases": "HP 16 · Str 5 · Mag 0 · Skl 8 · Spd 6 · Lck 0 · Def 5 · Res 0",
+   "growths": "HP 45% · Str 15% · Mag 0% · Skl 30% · Spd 15% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 40 · Str 21 · Mag 15 · Skl 23 · Spd 21 · Lck 20 · Def 20 · Res 17",
+     "pair": "Skl +4",
+     "bases": "HP 22 · Str 5 · Mag 0 · Skl 7 · Spd 6 · Lck 2 · Def 4 · Res 1",
+     "growths": "HP 10% · Str 25% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 10% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-barbarian",
+   "name": "Barbarian",
+   "tier": "Base",
+   "weapons": "Axe",
+   "mov": 5,
+   "skills": "[Despoil](db:skills/skill-despoil) Lv 1, [Gamble](db:skills/skill-gamble) Lv 10",
+   "promotes": "[Berserker](db:classes/class-berserker), [Warrior](db:classes/class-warrior)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 30 · Mag 20 · Skl 23 · Spd 27 · Lck 30 · Def 22 · Res 20",
+   "pair": "Str +4 · Spd +2",
+   "bases": "HP 22 · Str 8 · Mag 0 · Skl 3 · Spd 8 · Lck 0 · Def 3 · Res 0",
+   "growths": "HP 50% · Str 25% · Mag 0% · Skl 15% · Spd 20% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 45 · Str 25 · Mag 15 · Skl 23 · Spd 22 · Lck 21 · Def 19 · Res 18",
+     "pair": "Str +2",
+     "bases": "HP 24 · Str 7 · Mag 0 · Skl 5 · Spd 6 · Lck 2 · Def 4 · Res 0",
+     "growths": "HP 20% · Str 20% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 5% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-cavalier",
+   "name": "Cavalier",
+   "tier": "Base",
+   "weapons": "Sword, Lance",
+   "mov": 7,
+   "skills": "[Discipline](db:skills/skill-discipline) Lv 1, [Outdoor Fighter](db:skills/skill-outdoor-fighter) Lv 10",
+   "promotes": "[Paladin](db:classes/class-paladin), [Great Knight](db:classes/class-great-knight)",
+   "from": "No class",
+   "weak": "beasts and riders",
+   "caps": "HP 60 · Str 26 · Mag 20 · Skl 25 · Spd 25 · Lck 30 · Def 26 · Res 26",
+   "pair": "Str +2 · Skl +1 · Spd +1 · Def +2",
+   "bases": "HP 18 · Str 6 · Mag 0 · Skl 5 · Spd 6 · Lck 0 · Def 7 · Res 0",
+   "growths": "HP 45% · Str 20% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 40 · Str 22 · Mag 15 · Skl 21 · Spd 20 · Lck 24 · Def 22 · Res 21",
+     "pair": "Str +2",
+     "bases": "HP 22 · Str 6 · Mag 0 · Skl 5 · Spd 5 · Lck 3 · Def 5 · Res 2",
+     "growths": "HP 10% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-cleric",
+   "name": "Cleric",
+   "tier": "Base",
+   "weapons": "Staff",
+   "mov": 5,
+   "skills": "[Miracle](db:skills/skill-miracle) Lv 1, [Healtouch](db:skills/skill-healtouch) Lv 10",
+   "promotes": "[Sage](db:classes/class-sage), [War Cleric](db:classes/class-war-cleric)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 22 · Mag 25 · Skl 24 · Spd 25 · Lck 30 · Def 22 · Res 27",
+   "pair": "Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 16 · Str 0 · Mag 3 · Skl 2 · Spd 4 · Lck 0 · Def 1 · Res 6",
+   "growths": "HP 35% · Str 5% · Mag 15% · Skl 15% · Spd 15% · Lck 0% · Def 5% · Res 15%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 18 · Mag 21 · Skl 20 · Spd 22 · Lck 23 · Def 17 · Res 24",
+     "pair": "Lck +6",
+     "bases": "HP 21 · Str 0 · Mag 3 · Skl 5 · Spd 5 · Lck 4 · Def 2 · Res 5",
+     "growths": "HP 0% · Str 5% · Mag 10% · Skl 10% · Spd 15% · Lck 15% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-dark-mage",
+   "name": "Dark Mage",
+   "tier": "Base",
+   "weapons": "Tome",
+   "mov": 5,
+   "skills": "[Hex](db:skills/skill-hex) Lv 1, [Anathema](db:skills/skill-anathema) Lv 10",
+   "promotes": "[Sorcerer](db:classes/class-sorcerer), [Dark Knight](db:classes/class-dark-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 20 · Mag 27 · Skl 25 · Spd 25 · Lck 30 · Def 25 · Res 27",
+   "pair": "Mag +3 · Def +3",
+   "bases": "HP 18 · Str 1 · Mag 3 · Skl 2 · Spd 3 · Lck 0 · Def 4 · Res 4",
+   "growths": "HP 50% · Str 5% · Mag 15% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 19 · Mag 24 · Skl 16 · Spd 19 · Lck 18 · Def 19 · Res 22",
+     "pair": "Mag +2",
+     "bases": "HP 21 · Str 0 · Mag 5 · Skl 3 · Spd 4 · Lck 1 · Def 3 · Res 5",
+     "growths": "HP 0% · Str 10% · Mag 20% · Skl 0% · Spd 10% · Lck 0% · Def 5% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-fighter",
+   "name": "Fighter",
+   "tier": "Base",
+   "weapons": "Axe",
+   "mov": 5,
+   "skills": "[HP +5](db:skills/skill-hp-plus-5) Lv 1, [Zeal](db:skills/skill-zeal) Lv 10",
+   "promotes": "[Hero](db:classes/class-hero), [Warrior](db:classes/class-warrior)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 29 · Mag 20 · Skl 26 · Spd 25 · Lck 30 · Def 25 · Res 23",
+   "pair": "Str +4 · Def +2",
+   "bases": "HP 20 · Str 8 · Mag 0 · Skl 5 · Spd 5 · Lck 0 · Def 4 · Res 0",
+   "growths": "HP 45% · Str 25% · Mag 0% · Skl 20% · Spd 15% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 45 · Str 25 · Mag 15 · Skl 23 · Spd 22 · Lck 21 · Def 19 · Res 18",
+     "pair": "Str +2",
+     "bases": "HP 24 · Str 7 · Mag 0 · Skl 5 · Spd 6 · Lck 2 · Def 4 · Res 0",
+     "growths": "HP 20% · Str 20% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 5% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-knight",
+   "name": "Knight",
+   "tier": "Base",
+   "weapons": "Lance",
+   "mov": 4,
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2) Lv 1, [Indoor Fighter](db:skills/skill-indoor-fighter) Lv 10",
+   "promotes": "[General](db:classes/class-general), [Great Knight](db:classes/class-great-knight)",
+   "from": "No class",
+   "weak": "armour",
+   "caps": "HP 60 · Str 30 · Mag 20 · Skl 26 · Spd 23 · Lck 30 · Def 30 · Res 22",
+   "pair": "Str +2 · Def +4",
+   "bases": "HP 18 · Str 8 · Mag 0 · Skl 4 · Spd 2 · Lck 0 · Def 11 · Res 0",
+   "growths": "HP 50% · Str 25% · Mag 0% · Skl 15% · Spd 10% · Lck 0% · Def 15% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 45 · Str 24 · Mag 15 · Skl 22 · Spd 17 · Lck 22 · Def 26 · Res 18",
+     "pair": "Def +2",
+     "bases": "HP 24 · Str 8 · Mag 0 · Skl 5 · Spd 4 · Lck 3 · Def 8 · Res 1",
+     "growths": "HP 20% · Str 20% · Mag 0% · Skl 15% · Spd 5% · Lck 10% · Def 20% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-lord",
+   "name": "Lord",
+   "tier": "Base",
+   "weapons": "Sword",
+   "mov": 5,
+   "skills": "[Dual Strike+](db:skills/skill-dual-strike-plus) Lv 1, [Charm](db:skills/skill-charm) Lv 10",
+   "promotes": "[Great Lord](db:classes/class-great-lord)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "Men: HP 60 · Str 27 · Mag 20 · Skl 25 · Spd 26 · Lck 30 · Def 26 · Res 25. Women: HP 60 · Str 25 · Mag 20 · Skl 26 · Spd 28 · Lck 30 · Def 25 · Res 25",
+   "pair": "Spd +3 · Lck +3",
+   "bases": "Men: HP 18 · Str 6 · Mag 0 · Skl 5 · Spd 7 · Lck 0 · Def 7 · Res 0. Women: HP 16 · Str 5 · Mag 1 · Skl 6 · Spd 8 · Lck 0 · Def 6 · Res 1",
+   "growths": "HP 40% · Str 20% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Chrom and Lucina only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 40 · Str 22 · Mag 15 · Skl 22 · Spd 21 · Lck 22 · Def 21 · Res 19",
+     "pair": "Spd +2",
+     "bases": "Men: HP 23 · Str 6 · Mag 0 · Skl 5 · Spd 7 · Lck 0 · Def 5 · Res 0. Women: HP 21 · Str 5 · Mag 1 · Skl 6 · Spd 8 · Lck 0 · Def 6 · Res 1",
+     "growths": "HP 15% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-mage",
+   "name": "Mage",
+   "tier": "Base",
+   "weapons": "Tome",
+   "mov": 5,
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2) Lv 1, [Focus](db:skills/skill-focus) Lv 10",
+   "promotes": "[Sage](db:classes/class-sage), [Dark Knight](db:classes/class-dark-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 20 · Mag 28 · Skl 27 · Spd 26 · Lck 30 · Def 21 · Res 25",
+   "pair": "Mag +4 · Skl +2",
+   "bases": "HP 16 · Str 0 · Mag 4 · Skl 3 · Spd 4 · Lck 0 · Def 2 · Res 3",
+   "growths": "HP 35% · Str 0% · Mag 20% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 17 · Mag 22 · Skl 20 · Spd 23 · Lck 19 · Def 16 · Res 20",
+     "pair": "Mag +2",
+     "bases": "HP 20 · Str 0 · Mag 4 · Skl 5 · Spd 6 · Lck 1 · Def 1 · Res 3",
+     "growths": "HP 0% · Str 5% · Mag 15% · Skl 10% · Spd 15% · Lck 5% · Def 0% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-mercenary",
+   "name": "Mercenary",
+   "tier": "Base",
+   "weapons": "Sword",
+   "mov": 5,
+   "skills": "[Armsthrift](db:skills/skill-armsthrift) Lv 1, [Patience](db:skills/skill-patience) Lv 10",
+   "promotes": "[Hero](db:classes/class-hero), [Bow Knight](db:classes/class-bow-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 26 · Mag 20 · Skl 28 · Spd 26 · Lck 30 · Def 25 · Res 23",
+   "pair": "Skl +2 · Spd +3 · Def +1",
+   "bases": "HP 18 · Str 5 · Mag 0 · Skl 8 · Spd 7 · Lck 0 · Def 5 · Res 0",
+   "growths": "HP 45% · Str 20% · Mag 0% · Skl 25% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 40 · Str 22 · Mag 15 · Skl 24 · Spd 22 · Lck 20 · Def 21 · Res 19",
+     "pair": "Skl +4",
+     "bases": "HP 22 · Str 5 · Mag 0 · Skl 7 · Spd 6 · Lck 2 · Def 5 · Res 1",
+     "growths": "HP 10% · Str 15% · Mag 0% · Skl 20% · Spd 15% · Lck 5% · Def 10% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-myrmidon",
+   "name": "Myrmidon",
+   "tier": "Base",
+   "weapons": "Sword",
+   "mov": 5,
+   "skills": "[Avoid +10](db:skills/skill-avoid-plus-10) Lv 1, [Vantage](db:skills/skill-vantage) Lv 10",
+   "promotes": "[Swordmaster](db:classes/class-swordmaster), [Assassin](db:classes/class-assassin)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 24 · Mag 22 · Skl 27 · Spd 28 · Lck 30 · Def 22 · Res 24",
+   "pair": "Spd +4 · Lck +2",
+   "bases": "HP 16 · Str 4 · Mag 1 · Skl 9 · Spd 10 · Lck 0 · Def 4 · Res 1",
+   "growths": "HP 40% · Str 20% · Mag 0% · Skl 25% · Spd 25% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 40 · Str 20 · Mag 16 · Skl 23 · Spd 25 · Lck 24 · Def 18 · Res 20",
+     "pair": "Spd +2",
+     "bases": "HP 22 · Str 4 · Mag 0 · Skl 7 · Spd 8 · Lck 3 · Def 3 · Res 2",
+     "growths": "HP 10% · Str 10% · Mag 0% · Skl 15% · Spd 20% · Lck 15% · Def 0% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-pegasus-knight",
+   "name": "Pegasus Knight",
+   "tier": "Base",
+   "weapons": "Lance",
+   "mov": 7,
+   "skills": "[Speed +2](db:skills/skill-speed-plus-2) Lv 1, [Relief](db:skills/skill-relief) Lv 10",
+   "promotes": "[Falcon Knight](db:classes/class-falcon-knight), [Dark Flier](db:classes/class-dark-flier)",
+   "from": "No class",
+   "weak": "fliers, beasts and riders",
+   "caps": "HP 60 · Str 24 · Mag 23 · Skl 28 · Spd 27 · Lck 30 · Def 22 · Res 25",
+   "pair": "Spd +3 · Res +3",
+   "bases": "HP 16 · Str 4 · Mag 2 · Skl 7 · Spd 8 · Lck 0 · Def 4 · Res 6",
+   "growths": "HP 40% · Str 15% · Mag 5% · Skl 25% · Spd 25% · Lck 0% · Def 5% · Res 10%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 19 · Mag 16 · Skl 21 · Spd 23 · Lck 25 · Def 18 · Res 25",
+     "pair": "Res +4",
+     "bases": "HP 21 · Str 3 · Mag 0 · Skl 5 · Spd 7 · Lck 4 · Def 2 · Res 6",
+     "growths": "HP 0% · Str 10% · Mag 0% · Skl 10% · Spd 15% · Lck 20% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-priest",
+   "name": "Priest",
+   "tier": "Base",
+   "weapons": "Staff",
+   "mov": 5,
+   "skills": "[Miracle](db:skills/skill-miracle) Lv 1, [Healtouch](db:skills/skill-healtouch) Lv 10",
+   "promotes": "[Sage](db:classes/class-sage), [War Monk](db:classes/class-war-monk)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 22 · Mag 25 · Skl 24 · Spd 25 · Lck 30 · Def 22 · Res 27",
+   "pair": "Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 16 · Str 0 · Mag 3 · Skl 2 · Spd 4 · Lck 0 · Def 1 · Res 6",
+   "growths": "HP 35% · Str 5% · Mag 15% · Skl 15% · Spd 15% · Lck 0% · Def 5% · Res 15%",
+   "who": "Men only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "weapons": "Sword, Staff",
+     "caps": "HP 35 · Str 18 · Mag 21 · Skl 20 · Spd 22 · Lck 23 · Def 17 · Res 24",
+     "pair": "Lck +6",
+     "bases": "HP 18 · Str 0 · Mag 3 · Skl 5 · Spd 5 · Lck 4 · Def 2 · Res 5",
+     "growths": "HP 0% · Str 5% · Mag 10% · Skl 10% · Spd 15% · Lck 15% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-tactician",
+   "name": "Tactician",
+   "tier": "Base",
+   "weapons": "Sword, Tome",
+   "mov": 5,
+   "skills": "[Veteran](db:skills/skill-veteran) Lv 1, [Solidarity](db:skills/skill-solidarity) Lv 10",
+   "promotes": "[Grandmaster](db:classes/class-grandmaster)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 25 · Mag 25 · Skl 25 · Spd 25 · Lck 30 · Def 25 · Res 25",
+   "pair": "Str +1 · Mag +1 · Skl +2 · Spd +2",
+   "bases": "HP 16 · Str 4 · Mag 3 · Skl 5 · Spd 5 · Lck 0 · Def 5 · Res 3",
+   "growths": "HP 40% · Str 15% · Mag 15% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 10%",
+   "who": "Robin’s own class",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "skills": "[Hit Rate +10](db:skills/skill-hit-rate-plus-10) Lv 1, [Solidarity](db:skills/skill-solidarity) Lv 10",
+     "caps": "HP 40 · Str 22 · Mag 22 · Skl 22 · Spd 20 · Lck 23 · Def 20 · Res 20",
+     "pair": "Mag +2",
+     "bases": "HP 21 · Str 4 · Mag 3 · Skl 5 · Spd 6 · Lck 0 · Def 3 · Res 3",
+     "growths": "HP 10% · Str 15% · Mag 15% · Skl 15% · Spd 5% · Lck 0% · Def 5% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-thief",
+   "name": "Thief",
+   "tier": "Base",
+   "weapons": "Sword",
+   "mov": 5,
+   "skills": "[Locktouch](db:skills/skill-locktouch) Lv 1, [Movement +1](db:skills/skill-movement-plus-1) Lv 10",
+   "promotes": "[Assassin](db:classes/class-assassin), [Trickster](db:classes/class-trickster)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 22 · Mag 20 · Skl 29 · Spd 28 · Lck 30 · Def 21 · Res 20",
+   "pair": "HP +1 · Skl +2 · Spd +2",
+   "bases": "HP 16 · Str 3 · Mag 0 · Skl 6 · Spd 8 · Lck 0 · Def 2 · Res 0",
+   "growths": "HP 35% · Str 15% · Mag 5% · Skl 25% · Spd 25% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 19 · Mag 18 · Skl 20 · Spd 24 · Lck 18 · Def 17 · Res 22",
+     "pair": "Spd +2",
+     "bases": "HP 21 · Str 3 · Mag 1 · Skl 4 · Spd 8 · Lck 1 · Def 2 · Res 4",
+     "growths": "HP 0% · Str 10% · Mag 5% · Skl 10% · Spd 20% · Lck 0% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-troubadour",
+   "name": "Troubadour",
+   "tier": "Base",
+   "weapons": "Staff",
+   "mov": 7,
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2) Lv 1, [Demoiselle](db:skills/skill-demoiselle) Lv 10",
+   "promotes": "[Valkyrie](db:classes/class-valkyrie), [War Cleric](db:classes/class-war-cleric)",
+   "from": "No class",
+   "weak": "beasts and riders",
+   "caps": "HP 60 · Str 20 · Mag 26 · Skl 24 · Spd 26 · Lck 30 · Def 20 · Res 28",
+   "pair": "Mag +2 · Spd +1 · Res +3",
+   "bases": "HP 16 · Str 0 · Mag 3 · Skl 2 · Spd 5 · Lck 0 · Def 1 · Res 5",
+   "growths": "HP 35% · Str 0% · Mag 20% · Skl 10% · Spd 20% · Lck 0% · Def 5% · Res 15%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 16 · Mag 19 · Skl 24 · Spd 20 · Lck 23 · Def 16 · Res 21",
+     "pair": "Res +4",
+     "bases": "HP 20 · Str 0 · Mag 3 · Skl 7 · Spd 5 · Lck 4 · Def 1 · Res 4",
+     "growths": "HP 0% · Str 0% · Mag 10% · Skl 20% · Spd 10% · Lck 15% · Def 0% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-wyvern-rider",
+   "name": "Wyvern Rider",
+   "tier": "Base",
+   "weapons": "Axe",
+   "mov": 7,
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2) Lv 1, [Tantivy](db:skills/skill-tantivy) Lv 10",
+   "promotes": "[Wyvern Lord](db:classes/class-wyvern-lord), [Griffon Rider](db:classes/class-griffon-rider)",
+   "from": "No class",
+   "weak": "fliers, dragons",
+   "caps": "HP 60 · Str 28 · Mag 20 · Skl 24 · Spd 24 · Lck 30 · Def 28 · Res 20",
+   "pair": "Str +3 · Def +3",
+   "bases": "HP 19 · Str 7 · Mag 0 · Skl 6 · Spd 5 · Lck 0 · Def 8 · Res 0",
+   "growths": "HP 45% · Str 30% · Mag 0% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 40 · Str 22 · Mag 17 · Skl 21 · Spd 20 · Lck 19 · Def 24 · Res 15",
+     "pair": "Def +2",
+     "bases": "HP 22 · Str 6 · Mag 0 · Skl 5 · Spd 4 · Lck 2 · Def 7 · Res 0",
+     "growths": "HP 10% · Str 15% · Mag 5% · Skl 10% · Spd 10% · Lck 5% · Def 20% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-assassin",
+   "name": "Assassin",
+   "tier": "Advanced",
+   "weapons": "Sword, Bow",
+   "mov": 6,
+   "skills": "[Lethality](db:skills/skill-lethality) Lv 5, [Pass](db:skills/skill-pass) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Myrmidon](db:classes/class-myrmidon), [Thief](db:classes/class-thief)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 30 · Skl 48 · Spd 46 · Lck 45 · Def 31 · Res 30",
+   "pair": "Str +2 · Skl +2 · Spd +4",
+   "bases": "HP 21 · Str 8 · Mag 0 · Skl 13 · Spd 12 · Lck 0 · Def 5 · Res 1",
+   "growths": "HP 40% · Str 20% · Mag 0% · Skl 30% · Spd 25% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 27 · Mag 25 · Skl 35 · Spd 35 · Lck 28 · Def 26 · Res 34",
+     "pair": "Skl +4 · Spd +2",
+     "bases": "HP 22 · Str 5 · Mag 0 · Skl 10 · Spd 11 · Lck 2 · Def 4 · Res 8",
+     "growths": "HP 5% · Str 5% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-berserker",
+   "name": "Berserker",
+   "tier": "Advanced",
+   "weapons": "Axe",
+   "mov": 6,
+   "skills": "[Wrath](db:skills/skill-wrath) Lv 5, [Axefaire](db:skills/skill-axefaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Barbarian](db:classes/class-barbarian)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 50 · Mag 30 · Skl 35 · Spd 44 · Lck 45 · Def 34 · Res 30",
+   "pair": "Str +5 · Spd +3",
+   "bases": "HP 30 · Str 13 · Mag 0 · Skl 5 · Spd 11 · Lck 0 · Def 5 · Res 1",
+   "growths": "HP 50% · Str 25% · Mag 0% · Skl 15% · Spd 20% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 70 · Str 40 · Mag 25 · Skl 32 · Spd 33 · Lck 25 · Def 27 · Res 25",
+     "pair": "Str +2 · Spd +2",
+     "bases": "HP 29 · Str 12 · Mag 0 · Skl 8 · Spd 9 · Lck 0 · Def 5 · Res 0",
+     "growths": "HP 30% · Str 25% · Mag 0% · Skl 15% · Spd 15% · Lck 0% · Def 0% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-bow-knight",
+   "name": "Bow Knight",
+   "tier": "Advanced",
+   "weapons": "Sword, Bow",
+   "mov": 8,
+   "skills": "[Rally Skill](db:skills/skill-rally-skill) Lv 5, [Bowbreaker](db:skills/skill-bowbreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Mercenary](db:classes/class-mercenary), [Archer](db:classes/class-archer)",
+   "weak": "beasts and riders",
+   "caps": "HP 80 · Str 40 · Mag 30 · Skl 43 · Spd 41 · Lck 45 · Def 35 · Res 30",
+   "pair": "HP +1 · Skl +3 · Spd +3",
+   "bases": "HP 24 · Str 8 · Mag 0 · Skl 10 · Spd 10 · Lck 0 · Def 6 · Res 2",
+   "growths": "HP 50% · Str 20% · Mag 0% · Skl 25% · Spd 20% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 29 · Mag 25 · Skl 32 · Spd 33 · Lck 30 · Def 27 · Res 32",
+     "pair": "HP +1 · Skl +4",
+     "bases": "HP 23 · Str 6 · Mag 0 · Skl 8 · Spd 9 · Lck 3 · Def 6 · Res 6",
+     "growths": "HP 10% · Str 25% · Mag 0% · Skl 15% · Spd 15% · Lck 10% · Def 0% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-dance-fighter",
+   "name": "Dance Fighter",
+   "when": "mod:rebalanced-awakening",
+   "tier": "Advanced",
+   "weapons": "Sword",
+   "mov": 6,
+   "skills": "[Astra](db:skills/skill-astra), [Galeforce](db:skills/skill-galeforce)",
+   "promotes": "Nothing",
+   "from": "[Dancer](db:classes/class-dancer)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 30 · Mag 28 · Skl 35 · Spd 38 · Lck 33 · Def 27 · Res 31",
+   "pair": "Str +2 · Spd +2",
+   "bases": "HP 23 · Str 6 · Mag 2 · Skl 12 · Spd 11 · Lck 4 · Def 5 · Res 5",
+   "growths": "HP 10% · Str 10% · Mag 5% · Skl 15% · Spd 20% · Lck 15% · Def 0% · Res 10%",
+   "who": "What Dancers promote into. Its skills come at levels 5 and 15"
+  },
+  {
+   "id": "class-dark-flier",
+   "name": "Dark Flier",
+   "tier": "Advanced",
+   "weapons": "Lance, Tome",
+   "mov": 8,
+   "skills": "[Rally Movement](db:skills/skill-rally-movement) Lv 5, [Galeforce](db:skills/skill-galeforce) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Pegasus Knight](db:classes/class-pegasus-knight)",
+   "weak": "fliers, beasts and riders",
+   "caps": "HP 80 · Str 36 · Mag 42 · Skl 41 · Spd 42 · Lck 45 · Def 32 · Res 41",
+   "pair": "Mag +3 · Spd +3 · Res +2",
+   "bases": "HP 19 · Str 5 · Mag 6 · Skl 8 · Spd 10 · Lck 0 · Def 5 · Res 9",
+   "growths": "HP 40% · Str 10% · Mag 15% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 10%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "skills": "[Rally Movement](db:skills/skill-rally-movement) Lv 5, [Shadowgift](db:skills/skill-shadowgift) Lv 15",
+     "caps": "HP 55 · Str 27 · Mag 32 · Skl 29 · Spd 34 · Lck 32 · Def 26 · Res 35",
+     "pair": "HP +1 · Mag +2",
+     "bases": "HP 22 · Str 4 · Mag 8 · Skl 5 · Spd 10 · Lck 4 · Def 4 · Res 9",
+     "growths": "HP 0% · Str 10% · Mag 20% · Skl 5% · Spd 15% · Lck 15% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-dark-knight",
+   "name": "Dark Knight",
+   "tier": "Advanced",
+   "weapons": "Sword, Tome",
+   "mov": 8,
+   "skills": "[Slow Burn](db:skills/skill-slow-burn) Lv 5, [Lifetaker](db:skills/skill-lifetaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Mage](db:classes/class-mage), [Dark Mage](db:classes/class-dark-mage)",
+   "weak": "beasts and riders",
+   "caps": "HP 80 · Str 38 · Mag 41 · Skl 40 · Spd 40 · Lck 45 · Def 42 · Res 38",
+   "pair": "HP +1 · Mag +2 · Def +3 · Res +1",
+   "bases": "HP 25 · Str 4 · Mag 5 · Skl 6 · Spd 5 · Lck 0 · Def 9 · Res 5",
+   "growths": "HP 50% · Str 15% · Mag 15% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 32 · Mag 31 · Skl 28 · Spd 29 · Lck 31 · Def 34 · Res 30",
+     "pair": "Mag +2 · Def +2",
+     "bases": "HP 24 · Str 10 · Mag 7 · Skl 6 · Spd 5 · Lck 3 · Def 7 · Res 6",
+     "growths": "HP 15% · Str 20% · Mag 10% · Skl 5% · Spd 0% · Lck 5% · Def 15% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-falcon-knight",
+   "name": "Falcon Knight",
+   "tier": "Advanced",
+   "weapons": "Lance, Staff",
+   "mov": 8,
+   "skills": "[Rally Speed](db:skills/skill-rally-speed) Lv 5, [Lancefaire](db:skills/skill-lancefaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Pegasus Knight](db:classes/class-pegasus-knight)",
+   "weak": "fliers, beasts and riders",
+   "caps": "HP 80 · Str 38 · Mag 35 · Skl 45 · Spd 44 · Lck 45 · Def 33 · Res 40",
+   "pair": "Spd +4 · Res +4",
+   "bases": "HP 20 · Str 6 · Mag 3 · Skl 10 · Spd 11 · Lck 0 · Def 6 · Res 9",
+   "growths": "HP 40% · Str 15% · Mag 10% · Skl 25% · Spd 25% · Lck 0% · Def 5% · Res 10%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 28 · Mag 27 · Skl 30 · Spd 34 · Lck 35 · Def 27 · Res 35",
+     "pair": "HP +1 · Res +4",
+     "bases": "HP 23 · Str 5 · Mag 4 · Skl 6 · Spd 10 · Lck 5 · Def 5 · Res 9",
+     "growths": "HP 0% · Str 10% · Mag 10% · Skl 10% · Spd 15% · Lck 20% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-general",
+   "name": "General",
+   "tier": "Advanced",
+   "weapons": "Lance, Axe",
+   "mov": 5,
+   "skills": "[Rally Defense](db:skills/skill-rally-defense) Lv 5, [Pavise](db:skills/skill-pavise) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Knight](db:classes/class-knight)",
+   "weak": "armour",
+   "caps": "HP 80 · Str 50 · Mag 30 · Skl 41 · Spd 35 · Lck 45 · Def 50 · Res 35",
+   "pair": "Str +3 · Def +5",
+   "bases": "HP 28 · Str 12 · Mag 0 · Skl 7 · Spd 4 · Lck 0 · Def 15 · Res 3",
+   "growths": "HP 50% · Str 25% · Mag 0% · Skl 15% · Spd 10% · Lck 0% · Def 15% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "weapons": "Sword, Lance, Axe",
+     "caps": "HP 70 · Str 38 · Mag 25 · Skl 32 · Spd 27 · Lck 32 · Def 40 · Res 30",
+     "pair": "Str +2 · Def +2",
+     "bases": "HP 27 · Str 11 · Mag 0 · Skl 7 · Spd 5 · Lck 4 · Def 12 · Res 3",
+     "growths": "HP 25% · Str 20% · Mag 0% · Skl 15% · Spd 0% · Lck 10% · Def 20% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-grandmaster",
+   "name": "Grandmaster",
+   "tier": "Advanced",
+   "weapons": "Sword, Tome",
+   "mov": 6,
+   "skills": "[Ignis](db:skills/skill-ignis) Lv 5, [Rally Spectrum](db:skills/skill-rally-spectrum) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Tactician](db:classes/class-tactician)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 40 · Spd 40 · Lck 45 · Def 40 · Res 40",
+   "pair": "Str +2 · Mag +2 · Skl +2 · Spd +2",
+   "bases": "HP 20 · Str 7 · Mag 6 · Skl 7 · Spd 7 · Lck 0 · Def 7 · Res 5",
+   "growths": "HP 40% · Str 15% · Mag 15% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 31 · Mag 33 · Skl 33 · Spd 29 · Lck 26 · Def 28 · Res 33",
+     "pair": "Str +2 · Mag +2",
+     "bases": "HP 23 · Str 7 · Mag 6 · Skl 8 · Spd 8 · Lck 2 · Def 6 · Res 8",
+     "growths": "HP 10% · Str 15% · Mag 15% · Skl 15% · Spd 5% · Lck 0% · Def 5% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-great-knight",
+   "name": "Great Knight",
+   "tier": "Advanced",
+   "weapons": "Sword, Lance, Axe",
+   "mov": 7,
+   "skills": "[Luna](db:skills/skill-luna) Lv 5, [Dual Guard+](db:skills/skill-dual-guard-plus) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Cavalier](db:classes/class-cavalier), [Knight](db:classes/class-knight)",
+   "weak": "beasts and riders, armour",
+   "caps": "HP 80 · Str 48 · Mag 20 · Skl 34 · Spd 37 · Lck 45 · Def 48 · Res 30",
+   "pair": "HP +1 · Str +3 · Def +3",
+   "bases": "HP 26 · Str 11 · Mag 0 · Skl 6 · Spd 5 · Lck 0 · Def 14 · Res 1",
+   "growths": "HP 50% · Str 25% · Mag 0% · Skl 15% · Spd 15% · Lck 0% · Def 15% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 65 · Str 35 · Mag 25 · Skl 29 · Spd 28 · Lck 28 · Def 37 · Res 28",
+     "pair": "HP +1 · Def +2",
+     "bases": "HP 26 · Str 9 · Mag 0 · Skl 6 · Spd 5 · Lck 5 · Def 9 · Res 2",
+     "growths": "HP 20% · Str 20% · Mag 0% · Skl 10% · Spd 5% · Lck 5% · Def 20% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-great-lord",
+   "name": "Great Lord",
+   "tier": "Advanced",
+   "weapons": "Sword, Lance",
+   "mov": 6,
+   "skills": "[Aether](db:skills/skill-aether) Lv 5, [Rightful King](db:skills/skill-rightful-king) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Lord](db:classes/class-lord)",
+   "weak": "Nothing",
+   "caps": "Men: HP 80 · Str 43 · Mag 30 · Skl 40 · Spd 41 · Lck 45 · Def 42 · Res 40. Women: HP 80 · Str 40 · Mag 30 · Skl 42 · Spd 44 · Lck 45 · Def 40 · Res 40",
+   "pair": "Spd +4 · Lck +4",
+   "bases": "Men: HP 23 · Str 10 · Mag 0 · Skl 7 · Spd 9 · Lck 0 · Def 10 · Res 3. Women: HP 20 · Str 8 · Mag 1 · Skl 9 · Spd 11 · Lck 0 · Def 8 · Res 4",
+   "growths": "HP 40% · Str 20% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Chrom and Lucina only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "weapons": "Sword, Bow",
+     "mov": 7,
+     "caps": "HP 60 · Str 30 · Mag 25 · Skl 32 · Spd 34 · Lck 35 · Def 29 · Res 31",
+     "pair": "Spd +2 · Lck +6",
+     "bases": "Men: HP 23 · Str 9 · Mag 1 · Skl 8 · Spd 10 · Lck 5 · Def 7 · Res 3. Women: HP 21 · Str 8 · Mag 2 · Skl 9 · Spd 11 · Lck 5 · Def 8 · Res 4",
+     "growths": "HP 15% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-griffon-rider",
+   "name": "Griffon Rider",
+   "tier": "Advanced",
+   "weapons": "Axe",
+   "mov": 8,
+   "skills": "[Deliverer](db:skills/skill-deliverer) Lv 5, [Lancebreaker](db:skills/skill-lancebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Wyvern Rider](db:classes/class-wyvern-rider)",
+   "weak": "fliers, beasts and riders",
+   "caps": "HP 80 · Str 40 · Mag 30 · Skl 43 · Spd 41 · Lck 45 · Def 40 · Res 30",
+   "pair": "HP +1 · Str +3 · Lck +1 · Def +2",
+   "bases": "HP 22 · Str 9 · Mag 0 · Skl 10 · Spd 9 · Lck 0 · Def 8 · Res 3",
+   "growths": "HP 45% · Str 25% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "weapons": "Sword, Axe",
+     "caps": "HP 58 · Str 31 · Mag 26 · Skl 32 · Spd 32 · Lck 32 · Def 31 · Res 31",
+     "pair": "HP +1 · Str +2",
+     "bases": "HP 24 · Str 7 · Mag 2 · Skl 8 · Spd 8 · Lck 4 · Def 8 · Res 5",
+     "growths": "HP 5% · Str 13% · Mag 5% · Skl 13% · Spd 13% · Lck 13% · Def 10% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-hero",
+   "name": "Hero",
+   "tier": "Advanced",
+   "weapons": "Sword, Axe",
+   "mov": 6,
+   "skills": "[Sol](db:skills/skill-sol) Lv 5, [Axebreaker](db:skills/skill-axebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Fighter](db:classes/class-fighter), [Mercenary](db:classes/class-mercenary)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 42 · Mag 30 · Skl 46 · Spd 42 · Lck 45 · Def 40 · Res 36",
+   "pair": "Skl +3 · Spd +3 · Def +2",
+   "bases": "HP 22 · Str 8 · Mag 1 · Skl 11 · Spd 10 · Lck 0 · Def 8 · Res 3",
+   "growths": "HP 45% · Str 20% · Mag 0% · Skl 25% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 60 · Str 32 · Mag 25 · Skl 35 · Spd 32 · Lck 31 · Def 30 · Res 27",
+     "pair": "Skl +4 · Spd +2",
+     "bases": "HP 25 · Str 8 · Mag 0 · Skl 10 · Spd 8 · Lck 3 · Def 7 · Res 2",
+     "growths": "HP 20% · Str 15% · Mag 0% · Skl 20% · Spd 15% · Lck 5% · Def 10% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-paladin",
+   "name": "Paladin",
+   "tier": "Advanced",
+   "weapons": "Sword, Lance",
+   "mov": 8,
+   "skills": "[Defender](db:skills/skill-defender) Lv 5, [Aegis](db:skills/skill-aegis) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Cavalier](db:classes/class-cavalier)",
+   "weak": "beasts and riders",
+   "caps": "HP 80 · Str 42 · Mag 30 · Skl 40 · Spd 40 · Lck 45 · Def 42 · Res 42",
+   "pair": "Str +2 · Skl +2 · Spd +2 · Def +2",
+   "bases": "HP 25 · Str 9 · Mag 1 · Skl 7 · Spd 8 · Lck 0 · Def 10 · Res 6",
+   "growths": "HP 45% · Str 20% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 60 · Str 31 · Mag 26 · Skl 30 · Spd 30 · Lck 32 · Def 32 · Res 32",
+     "pair": "HP +1 · Str +2",
+     "bases": "Men: HP 24 · Str 7 · Mag 1 · Skl 7 · Spd 6 · Lck 4 · Def 7 · Res 4. Women: HP 24 · Str 7 · Mag 1 · Skl 7 · Spd 6 · Lck 4 · Def 7 · Res 5",
+     "growths": "HP 10% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-sage",
+   "name": "Sage",
+   "tier": "Advanced",
+   "weapons": "Tome, Staff",
+   "mov": 6,
+   "skills": "[Rally Magic](db:skills/skill-rally-magic) Lv 5, [Tomefaire](db:skills/skill-tomefaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Priest](db:classes/class-priest), [Cleric](db:classes/class-cleric), [Mage](db:classes/class-mage)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 30 · Mag 46 · Skl 43 · Spd 42 · Lck 45 · Def 31 · Res 40",
+   "pair": "Mag +4 · Skl +2 · Res +2",
+   "bases": "HP 20 · Str 1 · Mag 7 · Skl 5 · Spd 7 · Lck 0 · Def 4 · Res 5",
+   "growths": "HP 35% · Str 0% · Mag 20% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 25 · Mag 33 · Skl 31 · Spd 32 · Lck 27 · Def 25 · Res 31",
+     "pair": "Mag +2 · Lck +6",
+     "bases": "HP 21 · Str 0 · Mag 9 · Skl 6 · Spd 9 · Lck 2 · Def 3 · Res 6",
+     "growths": "HP 0% · Str 0% · Mag 20% · Skl 10% · Spd 15% · Lck 0% · Def 0% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-sniper",
+   "name": "Sniper",
+   "tier": "Advanced",
+   "weapons": "Bow",
+   "mov": 6,
+   "skills": "[Hit Rate +20](db:skills/skill-hit-rate-plus-20) Lv 5, [Bowfaire](db:skills/skill-bowfaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Archer](db:classes/class-archer)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 41 · Mag 30 · Skl 48 · Spd 40 · Lck 45 · Def 40 · Res 31",
+   "pair": "Str +3 · Skl +3 · Def +2",
+   "bases": "HP 20 · Str 7 · Mag 1 · Skl 12 · Spd 9 · Lck 0 · Def 10 · Res 3",
+   "growths": "HP 45% · Str 15% · Mag 0% · Skl 30% · Spd 15% · Lck 0% · Def 15% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 31 · Mag 25 · Skl 35 · Spd 33 · Lck 30 · Def 31 · Res 28",
+     "pair": "Str +2 · Skl +4",
+     "bases": "HP 24 · Str 9 · Mag 0 · Skl 10 · Spd 11 · Lck 3 · Def 6 · Res 2",
+     "growths": "HP 10% · Str 25% · Mag 0% · Skl 20% · Spd 15% · Lck 5% · Def 10% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-sorcerer",
+   "name": "Sorcerer",
+   "tier": "Advanced",
+   "weapons": "Tome",
+   "mov": 6,
+   "skills": "[Vengeance](db:skills/skill-vengeance) Lv 5, [Tomebreaker](db:skills/skill-tomebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Dark Mage](db:classes/class-dark-mage)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 30 · Mag 44 · Skl 38 · Spd 40 · Lck 45 · Def 41 · Res 44",
+   "pair": "Mag +3 · Def +2 · Res +3",
+   "bases": "HP 23 · Str 2 · Mag 6 · Skl 4 · Spd 4 · Lck 0 · Def 7 · Res 7",
+   "growths": "HP 45% · Str 0% · Mag 20% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 60 · Str 25 · Mag 35 · Skl 26 · Spd 29 · Lck 26 · Def 29 · Res 33",
+     "pair": "Mag +2 · Skl +4",
+     "bases": "HP 22 · Str 0 · Mag 9 · Skl 4 · Spd 7 · Lck 1 · Def 5 · Res 8",
+     "growths": "HP 0% · Str 0% · Mag 25% · Skl 0% · Spd 10% · Lck 0% · Def 5% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-swordmaster",
+   "name": "Swordmaster",
+   "tier": "Advanced",
+   "weapons": "Sword",
+   "mov": 6,
+   "skills": "[Astra](db:skills/skill-astra) Lv 5, [Swordfaire](db:skills/skill-swordfaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Myrmidon](db:classes/class-myrmidon)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 38 · Mag 34 · Skl 44 · Spd 46 · Lck 45 · Def 33 · Res 38",
+   "pair": "Spd +5 · Lck +3",
+   "bases": "HP 20 · Str 7 · Mag 2 · Skl 11 · Spd 13 · Lck 0 · Def 6 · Res 4",
+   "growths": "HP 40% · Str 20% · Mag 0% · Skl 25% · Spd 25% · Lck 0% · Def 5% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 30 · Mag 28 · Skl 34 · Spd 36 · Lck 33 · Def 27 · Res 31",
+     "pair": "Str +2 · Spd +2",
+     "bases": "HP 23 · Str 6 · Mag 2 · Skl 12 · Spd 11 · Lck 4 · Def 5 · Res 5",
+     "growths": "HP 10% · Str 10% · Mag 5% · Skl 15% · Spd 25% · Lck 15% · Def 0% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-trickster",
+   "name": "Trickster",
+   "tier": "Advanced",
+   "weapons": "Sword, Staff",
+   "mov": 6,
+   "skills": "[Lucky Seven](db:skills/skill-lucky-seven) Lv 5, [Acrobat](db:skills/skill-acrobat) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Thief](db:classes/class-thief)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 35 · Mag 38 · Skl 45 · Spd 43 · Lck 45 · Def 30 · Res 40",
+   "pair": "HP +1 · Mag +2 · Skl +1 · Spd +3",
+   "bases": "HP 19 · Str 4 · Mag 4 · Skl 10 · Spd 11 · Lck 0 · Def 3 · Res 5",
+   "growths": "HP 35% · Str 10% · Mag 15% · Skl 25% · Spd 20% · Lck 0% · Def 5% · Res 10%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 50 · Str 27 · Mag 31 · Skl 27 · Spd 34 · Lck 27 · Def 25 · Res 34",
+     "pair": "HP +1 · Spd +2",
+     "bases": "HP 22 · Str 4 · Mag 6 · Skl 6 · Spd 10 · Lck 2 · Def 3 · Res 8",
+     "growths": "HP 0% · Str 5% · Mag 15% · Skl 5% · Spd 20% · Lck 0% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-valkyrie",
+   "name": "Valkyrie",
+   "tier": "Advanced",
+   "weapons": "Tome, Staff",
+   "mov": 8,
+   "skills": "[Rally Resistance](db:skills/skill-rally-resistance) Lv 5, [Dual Support+](db:skills/skill-dual-support-plus) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Troubadour](db:classes/class-troubadour)",
+   "weak": "beasts and riders",
+   "caps": "HP 80 · Str 30 · Mag 42 · Skl 38 · Spd 43 · Lck 45 · Def 30 · Res 45",
+   "pair": "Mag +3 · Spd +2 · Res +3",
+   "bases": "HP 19 · Str 0 · Mag 5 · Skl 4 · Spd 8 · Lck 0 · Def 3 · Res 8",
+   "growths": "HP 35% · Str 0% · Mag 20% · Skl 10% · Spd 20% · Lck 0% · Def 5% · Res 15%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 25 · Mag 33 · Skl 28 · Spd 31 · Lck 33 · Def 25 · Res 32",
+     "pair": "Mag +2 · Res +4",
+     "bases": "HP 21 · Str 0 · Mag 9 · Skl 6 · Spd 7 · Lck 5 · Def 2 · Res 7",
+     "growths": "HP 0% · Str 0% · Mag 15% · Skl 5% · Spd 10% · Lck 20% · Def 0% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-war-cleric",
+   "name": "War Cleric",
+   "tier": "Advanced",
+   "weapons": "Axe, Staff",
+   "mov": 6,
+   "skills": "[Rally Luck](db:skills/skill-rally-luck) Lv 5, [Renewal](db:skills/skill-renewal) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Troubadour](db:classes/class-troubadour), [Cleric](db:classes/class-cleric)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 38 · Spd 41 · Lck 45 · Def 38 · Res 43",
+   "pair": "Str +2 · Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 24 · Str 5 · Mag 5 · Skl 4 · Spd 6 · Lck 0 · Def 6 · Res 6",
+   "growths": "HP 45% · Str 15% · Mag 15% · Skl 10% · Spd 15% · Lck 0% · Def 10% · Res 10%",
+   "who": "Women only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 32 · Mag 30 · Skl 31 · Spd 33 · Lck 32 · Def 28 · Res 32",
+     "pair": "Str +2 · Res +4",
+     "bases": "HP 24 · Str 10 · Mag 5 · Skl 6 · Spd 7 · Lck 5 · Def 8 · Res 6",
+     "growths": "HP 10% · Str 15% · Mag 5% · Skl 5% · Spd 15% · Lck 15% · Def 10% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-war-monk",
+   "name": "War Monk",
+   "tier": "Advanced",
+   "weapons": "Axe, Staff",
+   "mov": 6,
+   "skills": "[Rally Luck](db:skills/skill-rally-luck) Lv 5, [Renewal](db:skills/skill-renewal) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Priest](db:classes/class-priest)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 38 · Spd 41 · Lck 45 · Def 38 · Res 43",
+   "pair": "Str +2 · Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 24 · Str 5 · Mag 5 · Skl 4 · Spd 6 · Lck 0 · Def 6 · Res 6",
+   "growths": "HP 45% · Str 15% · Mag 15% · Skl 10% · Spd 15% · Lck 0% · Def 10% · Res 10%",
+   "who": "Men only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 55 · Str 32 · Mag 30 · Skl 31 · Spd 33 · Lck 32 · Def 28 · Res 32",
+     "pair": "Str +2 · Res +4",
+     "bases": "HP 24 · Str 10 · Mag 5 · Skl 6 · Spd 7 · Lck 5 · Def 8 · Res 6",
+     "growths": "HP 10% · Str 15% · Mag 5% · Skl 5% · Spd 15% · Lck 15% · Def 10% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-warrior",
+   "name": "Warrior",
+   "tier": "Advanced",
+   "weapons": "Axe, Bow",
+   "mov": 6,
+   "skills": "[Rally Strength](db:skills/skill-rally-strength) Lv 5, [Counter](db:skills/skill-counter) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Barbarian](db:classes/class-barbarian), [Fighter](db:classes/class-fighter)",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 48 · Mag 30 · Skl 42 · Spd 40 · Lck 45 · Def 40 · Res 35",
+   "pair": "Str +5 · Def +3",
+   "bases": "HP 28 · Str 12 · Mag 0 · Skl 8 · Spd 7 · Lck 0 · Def 7 · Res 3",
+   "growths": "HP 45% · Str 25% · Mag 0% · Skl 20% · Spd 15% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 65 · Str 33 · Mag 25 · Skl 32 · Spd 31 · Lck 30 · Def 32 · Res 27",
+     "pair": "Str +2 · Def +2",
+     "bases": "HP 26 · Str 8 · Mag 0 · Skl 9 · Spd 8 · Lck 3 · Def 8 · Res 2",
+     "growths": "HP 20% · Str 15% · Mag 0% · Skl 15% · Spd 10% · Lck 5% · Def 15% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-wyvern-lord",
+   "name": "Wyvern Lord",
+   "tier": "Advanced",
+   "weapons": "Lance, Axe",
+   "mov": 8,
+   "skills": "[Quick Burn](db:skills/skill-quick-burn) Lv 5, [Swordbreaker](db:skills/skill-swordbreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Wyvern Rider](db:classes/class-wyvern-rider)",
+   "weak": "fliers, dragons",
+   "caps": "HP 80 · Str 46 · Mag 30 · Skl 38 · Spd 38 · Lck 45 · Def 46 · Res 30",
+   "pair": "Str +4 · Def +4",
+   "bases": "HP 24 · Str 11 · Mag 0 · Skl 8 · Spd 7 · Lck 0 · Def 11 · Res 3",
+   "growths": "HP 45% · Str 30% · Mag 0% · Skl 15% · Spd 15% · Lck 0% · Def 10% · Res 5%",
+   "who": "Men and women",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 60 · Str 33 · Mag 25 · Skl 33 · Spd 29 · Lck 28 · Def 35 · Res 26",
+     "pair": "HP +1 · Def +2",
+     "bases": "HP 24 · Str 8 · Mag 0 · Skl 9 · Spd 6 · Lck 3 · Def 10 · Res 1",
+     "growths": "HP 10% · Str 15% · Mag 0% · Skl 15% · Spd 10% · Lck 5% · Def 20% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-bride",
+   "name": "Bride",
+   "tier": "Special",
+   "weapons": "Lance, Bow, Staff",
+   "mov": 6,
+   "skills": "[Rally Heart](db:skills/skill-rally-heart) Lv 1, [Bond](db:skills/skill-bond) Lv 15",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 39 · Skl 42 · Spd 42 · Lck 45 · Def 41 · Res 40",
+   "pair": "Mag +2 · Spd +2 · Lck +2 · Res +2",
+   "bases": "HP 21 · Str 7 · Mag 6 · Skl 11 · Spd 10 · Lck 0 · Def 7 · Res 6",
+   "growths": "HP 40% · Str 20% · Mag 10% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 10%",
+   "who": "Women only, with a [Wedding Bouquet](db:items/item-wedding-bouquet)"
+  },
+  {
+   "id": "class-dancer",
+   "name": "Dancer",
+   "tier": "Special",
+   "weapons": "Sword",
+   "mov": 5,
+   "skills": "[Luck +4](db:skills/skill-luck-plus-4) Lv 1, [Special Dance](db:skills/skill-special-dance) Lv 15",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 30 · Mag 30 · Skl 40 · Spd 40 · Lck 45 · Def 30 · Res 30",
+   "pair": "Spd +3 · Lck +3",
+   "bases": "HP 16 · Str 1 · Mag 1 · Skl 5 · Spd 8 · Lck 0 · Def 3 · Res 1",
+   "growths": "HP 35% · Str 5% · Mag 0% · Skl 25% · Spd 25% · Lck 0% · Def 5% · Res 5%",
+   "who": "Olivia only. Can let another unit act again",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "promotes": "[Dance Fighter](db:classes/class-dance-fighter)",
+     "caps": "HP 45 · Str 28 · Mag 27 · Skl 31 · Spd 31 · Lck 35 · Def 27 · Res 28",
+     "pair": "Lck +6",
+     "bases": "HP 21 · Str 3 · Mag 0 · Skl 6 · Spd 5 · Lck 3 · Def 2 · Res 3",
+     "growths": "HP 0% · Str 10% · Mag 0% · Skl 20% · Spd 20% · Lck 20% · Def 0% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-dread-fighter",
+   "name": "Dread Fighter",
+   "when": "!mod:rebalanced-awakening",
+   "tier": "Special",
+   "weapons": "Sword, Axe, Tome",
+   "mov": 6,
+   "skills": "[Resistance +10](db:skills/skill-resistance-plus-10) Lv 1, [Aggressor](db:skills/skill-aggressor) Lv 15",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 42 · Mag 38 · Skl 40 · Spd 41 · Lck 45 · Def 39 · Res 43",
+   "pair": "Str +3 · Mag +1 · Spd +1 · Res +3",
+   "bases": "HP 22 · Str 8 · Mag 4 · Skl 8 · Spd 9 · Lck 0 · Def 7 · Res 10",
+   "growths": "HP 40% · Str 20% · Mag 10% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 10%",
+   "who": "Men only, with a [Dread Scroll](db:items/item-dread-scroll)"
+  },
+  {
+   "id": "class-lodestar",
+   "name": "Lodestar",
+   "tier": "Special",
+   "weapons": "Sword",
+   "mov": 6,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 41 · Mag 30 · Skl 43 · Spd 43 · Lck 45 · Def 41 · Res 40",
+   "pair": "Str +2 · Spd +3 · Lck +3",
+   "bases": "HP 21 · Str 9 · Mag 1 · Skl 10 · Spd 10 · Lck 0 · Def 8 · Res 4",
+   "growths": "HP 40% · Str 20% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Marth’s class. It teaches nothing",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 60 · Str 29 · Mag 26 · Skl 35 · Spd 33 · Lck 40 · Def 30 · Res 29",
+     "pair": "Spd +2 · Lck +6",
+     "bases": "HP 24 · Str 7 · Mag 0 · Skl 10 · Spd 9 · Lck 7 · Def 7 · Res 2",
+     "growths": "HP 15% · Str 10% · Mag 0% · Skl 20% · Spd 10% · Lck 25% · Def 5% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-manakete",
+   "name": "Manakete",
+   "tier": "Special",
+   "weapons": "Dragonstone",
+   "mov": 6,
+   "skills": "[Odd Rhythm](db:skills/skill-odd-rhythm) Lv 1, [Wyrmsbane](db:skills/skill-wyrmsbane) Lv 15",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "dragons",
+   "caps": "HP 80 · Str 40 · Mag 35 · Skl 35 · Spd 35 · Lck 45 · Def 40 · Res 40",
+   "pair": "Str +2 · Mag +2 · Def +2 · Res +2",
+   "bases": "HP 18 · Str 2 · Mag 0 · Skl 1 · Spd 1 · Lck 0 · Def 2 · Res 2",
+   "growths": "HP 50% · Str 20% · Mag 5% · Skl 20% · Spd 20% · Lck 0% · Def 15% · Res 15%",
+   "who": "Nowi, Nah and Tiki. Fights only with a dragonstone",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 70 · Str 29 · Mag 25 · Skl 23 · Spd 24 · Lck 26 · Def 26 · Res 25",
+     "pair": "Def +2 · Res +4",
+     "bases": "HP 23 · Str 2 · Mag 0 · Skl 1 · Spd 1 · Lck 0 · Def 2 · Res 2",
+     "growths": "HP 30% · Str 25% · Mag 5% · Skl 5% · Spd 15% · Lck 5% · Def 15% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-taguel",
+   "name": "Taguel",
+   "tier": "Special",
+   "weapons": "Beaststone",
+   "mov": 6,
+   "skills": "[Even Rhythm](db:skills/skill-even-rhythm) Lv 1, [Beastbane](db:skills/skill-beastbane) Lv 15",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "beasts and riders",
+   "caps": "HP 80 · Str 35 · Mag 30 · Skl 40 · Spd 40 · Lck 45 · Def 35 · Res 30",
+   "pair": "Str +3 · Skl +2 · Spd +3",
+   "bases": "Men: HP 18 · Str 3 · Mag 0 · Skl 4 · Spd 4 · Lck 0 · Def 4 · Res 1. Women: HP 18 · Str 2 · Mag 0 · Skl 4 · Spd 5 · Lck 0 · Def 3 · Res 2",
+   "growths": "Men: HP 45% · Str 20% · Mag 0% · Skl 15% · Spd 15% · Lck 0% · Def 15% · Res 5%. Women: HP 40% · Str 15% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 10% · Res 5%",
+   "who": "Panne and Yarne. Fights only with a beaststone",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 65 · Str 31 · Mag 25 · Skl 26 · Spd 27 · Lck 22 · Def 30 · Res 27",
+     "pair": "Str +2 · Skl +4",
+     "bases": "Men: HP 23 · Str 3 · Mag 0 · Skl 4 · Spd 4 · Lck 0 · Def 4 · Res 1. Women: HP 23 · Str 2 · Mag 0 · Skl 4 · Spd 5 · Lck 0 · Def 3 · Res 2",
+     "growths": "HP 20% · Str 20% · Mag 0% · Skl 5% · Spd 15% · Lck 5% · Def 10% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-villager",
+   "name": "Villager",
+   "tier": "Special",
+   "weapons": "Lance",
+   "mov": 5,
+   "skills": "[Aptitude](db:skills/skill-aptitude) Lv 1, [Underdog](db:skills/skill-underdog) Lv 15",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 20 · Mag 20 · Skl 20 · Spd 20 · Lck 30 · Def 20 · Res 20",
+   "pair": "Skl +3 · Lck +3",
+   "bases": "HP 16 · Str 1 · Mag 0 · Skl 1 · Spd 1 · Lck 0 · Def 1 · Res 0",
+   "growths": "HP 35% · Str 10% · Mag 0% · Skl 5% · Spd 5% · Lck 0% · Def 10% · Res 5%",
+   "who": "Donnel only at first. Change class with a Second Seal, it has no advanced class",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 35 · Str 19 · Mag 15 · Skl 19 · Spd 19 · Lck 22 · Def 18 · Res 15",
+     "pair": "Lck +6",
+     "bases": "HP 22 · Str 5 · Mag 0 · Skl 4 · Spd 5 · Lck 3 · Def 4 · Res 0",
+     "growths": "HP 10% · Str 10% · Mag 0% · Skl 10% · Spd 10% · Lck 20% · Def 10% · Res 0%"
+    }
+   }
+  },
+  {
+   "id": "class-conqueror",
+   "name": "Conqueror",
+   "firstSeen": "45-chapter-19",
+   "tier": "Enemy only",
+   "weapons": "Sword, Lance, Axe",
+   "mov": 8,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "beasts and riders, armour",
+   "caps": "HP 80 · Str 45 · Mag 25 · Skl 40 · Spd 40 · Lck 45 · Def 45 · Res 35",
+   "pair": "HP +1 · Str +2 · Spd +2 · Def +2",
+   "bases": "HP 24 · Str 10 · Mag 2 · Skl 9 · Spd 8 · Lck 0 · Def 12 · Res 5",
+   "growths": "Enemies only",
+   "who": "Walhart’s class",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 75 · Str 40 · Mag 25 · Skl 34 · Spd 33 · Lck 30 · Def 34 · Res 24",
+     "pair": "HP +1 · Str +2"
+    }
+   }
+  },
+  {
+   "id": "class-entombed",
+   "name": "Entombed",
+   "tier": "Enemy only",
+   "weapons": "Claws",
+   "mov": 6,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Risen monsters",
+   "caps": "HP 80 · Str 40 · Mag 30 · Skl 35 · Spd 35 · Lck 45 · Def 35 · Res 30",
+   "pair": "None",
+   "bases": "HP 20 · Str 3 · Mag 1 · Skl 2 · Spd 2 · Lck 0 · Def 2 · Res 1",
+   "growths": "Enemies only",
+   "who": "Monster with a lot of HP that gives plenty of EXP",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "mov": 4,
+     "caps": "HP 80 · Str 5 · Mag 0 · Skl 0 · Spd 0 · Lck 0 · Def 0 · Res 0",
+     "bases": "HP 80 · Str 5 · Mag 0 · Skl 0 · Spd 0 · Lck 0 · Def 0 · Res 0"
+    }
+   }
+  },
+  {
+   "id": "class-grima",
+   "name": "Grima",
+   "firstSeen": "76-endgame",
+   "tier": "Enemy only",
+   "weapons": "Breath",
+   "mov": 0,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Grima",
+   "caps": "HP 99 · Str 50 · Mag 40 · Skl 50 · Spd 45 · Lck 45 · Def 50 · Res 50",
+   "pair": "None",
+   "bases": "HP 30 · Str 15 · Mag 15 · Skl 15 · Spd 15 · Lck 0 · Def 15 · Res 10",
+   "growths": "Enemies only",
+   "who": "The last boss. It never moves",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 99 · Str 45 · Mag 38 · Skl 33 · Spd 38 · Lck 38 · Def 38 · Res 38",
+     "bases": "HP 30 · Str 15 · Mag 15 · Skl 2 · Spd 15 · Lck 0 · Def 4 · Res 2"
+    }
+   }
+  },
+  {
+   "id": "class-merchant",
+   "name": "Merchant",
+   "tier": "Enemy only",
+   "weapons": "Lance",
+   "mov": 5,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 20 · Mag 20 · Skl 20 · Spd 20 · Lck 30 · Def 20 · Res 20",
+   "pair": "None",
+   "bases": "HP 18 · Str 3 · Mag 0 · Skl 2 · Spd 2 · Lck 0 · Def 4 · Res 1",
+   "growths": "Enemies only",
+   "who": "Anna’s class as an enemy and ally in the extra maps",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 45 · Str 24 · Mag 15 · Skl 19 · Spd 19 · Lck 21 · Def 24 · Res 20",
+     "pair": "Str +2 · Def +2",
+     "bases": "HP 23 · Str 6 · Mag 0 · Skl 4 · Spd 4 · Lck 2 · Def 6 · Res 2"
+    }
+   }
+  },
+  {
+   "id": "class-revenant",
+   "name": "Revenant",
+   "tier": "Enemy only",
+   "weapons": "Claws",
+   "mov": 5,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Risen monsters",
+   "caps": "HP 80 · Str 30 · Mag 20 · Skl 25 · Spd 25 · Lck 30 · Def 30 · Res 30",
+   "pair": "None",
+   "bases": "HP 18 · Str 3 · Mag 0 · Skl 0 · Spd 0 · Lck 0 · Def 0 · Res 0",
+   "growths": "Enemies only",
+   "who": "Slow monster with claws",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 5 · Str 10 · Mag 0 · Skl 0 · Spd 0 · Lck 0 · Def 0 · Res 0",
+     "bases": "HP 5 · Str 10 · Mag 0 · Skl 0 · Spd 0 · Lck 0 · Def 0 · Res 0"
+    }
+   }
+  },
+  {
+   "id": "class-soldier",
+   "name": "Soldier",
+   "tier": "Enemy only",
+   "weapons": "Lance",
+   "mov": 5,
+   "skills": "None",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 30 · Mag 30 · Skl 30 · Spd 30 · Lck 45 · Def 30 · Res 30",
+   "pair": "Str +2 · Lck +2 · Def +2",
+   "bases": "HP 16 · Str 3 · Mag 0 · Skl 3 · Spd 3 · Lck 0 · Def 3 · Res 0",
+   "growths": "Enemies only",
+   "who": "Lance infantry, enemies only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "caps": "HP 60 · Str 31 · Mag 25 · Skl 29 · Spd 29 · Lck 30 · Def 31 · Res 29",
+     "pair": "Str +2 · Def +2",
+     "bases": "HP 21 · Str 3 · Mag 0 · Skl 3 · Spd 3 · Lck 0 · Def 3 · Res 0"
+    }
+   }
+  }
+ ]
+}

@@ -18,6 +18,6 @@ title: Links
 Enable the enhancement in Game settings to show its sources.
 
 :::variant{when="mod:rebalanced-awakening"}
-- [Author’s v4.2 release](https://feuniverse.us/t/fe13-rebalanced-awakening-v4-2/11965)
+- [Author’s v4.21 release](https://feuniverse.us/t/fe13-rebalanced-awakening-v4-2/11965)
 - [Player feedback](https://www.reddit.com/r/fireemblem/comments/1n9ld3f/)
 :::

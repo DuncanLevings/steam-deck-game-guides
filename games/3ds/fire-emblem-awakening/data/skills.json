@@ -1,0 +1,979 @@
+{
+ "id": "skills",
+ "entries": [
+  {
+   "id": "skill-acrobat",
+   "name": "Acrobat",
+   "type": "Class",
+   "effect": "Forest, sand and other slow ground cost one point of movement, as long as the class can enter it",
+   "rate": "Always on",
+   "learn": "[Trickster](db:classes/class-trickster) Lv 15",
+   "who": "[Lyn](db:units/unit-lyn)"
+  },
+  {
+   "id": "skill-aegis",
+   "name": "Aegis",
+   "type": "Class",
+   "effect": "Halves a hit from a bow, tome or dragonstone",
+   "rate": "Skill %",
+   "learn": "[Paladin](db:classes/class-paladin) Lv 15",
+   "who": "[Roy](db:units/unit-roy), [Celica](db:units/unit-celica)"
+  },
+  {
+   "id": "skill-aegis-plus",
+   "name": "Aegis+",
+   "type": "Enemy or special",
+   "effect": "Halves every hit from a bow, tome or dragonstone",
+   "rate": "Always on",
+   "learn": "On Lunatic+ any enemy can roll it from Chapter 3 on",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-aether",
+   "name": "Aether",
+   "type": "Class",
+   "effect": "Two strikes in one: the first heals like Sol, the second cuts defences like Luna",
+   "rate": "Skill ÷ 2 %",
+   "learn": "[Great Lord](db:classes/class-great-lord) Lv 5",
+   "who": "[Ike](db:units/unit-ike)"
+  },
+  {
+   "id": "skill-aggressor",
+   "name": "Aggressor",
+   "type": "Class",
+   "effect": "Attack +10 in your own turn",
+   "rate": "Your turn",
+   "learn": "[Dread Fighter](db:classes/class-dread-fighter) Lv 15",
+   "who": "[Alm](db:units/unit-alm)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "type": "Enemy or special",
+     "learn": "Nobody teaches it"
+    }
+   }
+  },
+  {
+   "id": "skill-all-stats-plus-2",
+   "name": "All Stats +2",
+   "type": "Skill book",
+   "effect": "Every stat is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "Skill book from [Champions of Yore 3](db:maps/map-champions-of-yore-3), one every clear",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-anathema",
+   "name": "Anathema",
+   "type": "Class",
+   "effect": "Enemies within 3 tiles lose 10 avoid and 10 critical avoid",
+   "rate": "Always on",
+   "learn": "[Dark Mage](db:classes/class-dark-mage) Lv 10",
+   "who": "[Tharja](db:units/unit-tharja), [Henry](db:units/unit-henry)"
+  },
+  {
+   "id": "skill-aptitude",
+   "name": "Aptitude",
+   "type": "Class",
+   "effect": "Each stat is 20 points more likely to rise at every level up",
+   "rate": "Always on",
+   "learn": "[Villager](db:classes/class-villager) Lv 1",
+   "who": "[Donnel](db:units/unit-donnel), [Marth](db:units/unit-marth), [Est](db:units/unit-est)"
+  },
+  {
+   "id": "skill-armsthrift",
+   "name": "Armsthrift",
+   "type": "Class",
+   "effect": "The attack costs no weapon use. At 50 Luck weapons never wear out",
+   "rate": "Luck × 2 %",
+   "learn": "[Mercenary](db:classes/class-mercenary) Lv 1",
+   "who": "[Gregor](db:units/unit-gregor), [Flavia](db:units/unit-flavia), [Inigo](db:units/unit-inigo), [Severa](db:units/unit-severa)"
+  },
+  {
+   "id": "skill-astra",
+   "name": "Astra",
+   "type": "Class",
+   "effect": "Five strikes, each for half damage",
+   "rate": "Skill ÷ 2 %",
+   "learn": "[Swordmaster](db:classes/class-swordmaster) Lv 5",
+   "who": "[Lyn](db:units/unit-lyn), [Catria](db:units/unit-catria)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "learn": "[Swordmaster](db:classes/class-swordmaster) Lv 5, [Dance Fighter](db:classes/class-dance-fighter)"
+    }
+   }
+  },
+  {
+   "id": "skill-avoid-plus-10",
+   "name": "Avoid +10",
+   "type": "Class",
+   "effect": "Enemies are 10 points less likely to hit this unit",
+   "rate": "Always on",
+   "learn": "[Myrmidon](db:classes/class-myrmidon) Lv 1",
+   "who": "[Lon'qu](db:units/unit-lonqu), [Say'ri](db:units/unit-sayri), [Owain](db:units/unit-owain), [Seliph](db:units/unit-seliph), [Lyn](db:units/unit-lyn)"
+  },
+  {
+   "id": "skill-axebreaker",
+   "name": "Axebreaker",
+   "type": "Class",
+   "effect": "Hit and avoid +50 against an enemy holding an axe",
+   "rate": "Always on",
+   "learn": "[Hero](db:classes/class-hero) Lv 15",
+   "who": "[Ike](db:units/unit-ike)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "who": "[Flavia](db:units/unit-flavia), [Ike](db:units/unit-ike)"
+    }
+   }
+  },
+  {
+   "id": "skill-axefaire",
+   "name": "Axefaire",
+   "type": "Class",
+   "effect": "Attacks with axes are 5 points stronger, the Bolt Axe included",
+   "rate": "Always on",
+   "learn": "[Berserker](db:classes/class-berserker) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-beastbane",
+   "name": "Beastbane",
+   "type": "Class",
+   "effect": "Beaststone attacks do bonus damage to beasts and riders",
+   "rate": "Transformed",
+   "learn": "[Taguel](db:classes/class-taguel) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-bond",
+   "name": "Bond",
+   "type": "Class",
+   "effect": "Allies within 3 tiles heal 10 HP at the start of your turn",
+   "rate": "Always on",
+   "learn": "[Bride](db:classes/class-bride) Lv 15",
+   "who": "[Eirika](db:units/unit-eirika)"
+  },
+  {
+   "id": "skill-bowbreaker",
+   "name": "Bowbreaker",
+   "type": "Class",
+   "effect": "Hit and avoid +50 against an enemy holding a bow",
+   "rate": "Always on",
+   "learn": "[Bow Knight](db:classes/class-bow-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-bowfaire",
+   "name": "Bowfaire",
+   "type": "Class",
+   "effect": "Attacks with bows are 5 points stronger",
+   "rate": "Always on",
+   "learn": "[Sniper](db:classes/class-sniper) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-charm",
+   "name": "Charm",
+   "type": "Class",
+   "effect": "Allies within 3 tiles get hit and avoid +5",
+   "rate": "Always on",
+   "learn": "[Lord](db:classes/class-lord) Lv 10",
+   "who": "[Lucina](db:units/unit-lucina), [Marth](db:units/unit-marth), [Seliph](db:units/unit-seliph), [Elincia](db:units/unit-elincia), [Eldigan](db:units/unit-eldigan)"
+  },
+  {
+   "id": "skill-conquest",
+   "name": "Conquest",
+   "type": "Enemy or special",
+   "effect": "Weapons that do bonus damage to riders, beasts and armour lose that bonus against this unit",
+   "rate": "Always on",
+   "learn": "Walhart as an enemy",
+   "who": "[Ephraim](db:units/unit-ephraim)"
+  },
+  {
+   "id": "skill-counter",
+   "name": "Counter",
+   "type": "Class",
+   "effect": "An enemy that hits from the next tile takes the same damage back. Attack from range, or kill in one blow, to avoid it",
+   "rate": "Always on",
+   "learn": "[Warrior](db:classes/class-warrior) Lv 15. Lunatic+ enemies can roll it too, from Chapter 3 on",
+   "who": "[Palla](db:units/unit-palla)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "who": "[Basilio](db:units/unit-basilio), [Palla](db:units/unit-palla)"
+    }
+   }
+  },
+  {
+   "id": "skill-defender",
+   "name": "Defender",
+   "type": "Class",
+   "effect": "Every stat +1 while in a pair",
+   "rate": "While paired",
+   "learn": "[Paladin](db:classes/class-paladin) Lv 5",
+   "who": "[Ephraim](db:units/unit-ephraim), [Eldigan](db:units/unit-eldigan)"
+  },
+  {
+   "id": "skill-defense-plus-2",
+   "name": "Defense +2",
+   "type": "Class",
+   "effect": "Defence is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "[Knight](db:classes/class-knight) Lv 1",
+   "who": "[Kellam](db:units/unit-kellam), [Kjelle](db:units/unit-kjelle)"
+  },
+  {
+   "id": "skill-deliverer",
+   "name": "Deliverer",
+   "type": "Class",
+   "effect": "Moves 2 tiles further while carrying a partner",
+   "rate": "While paired",
+   "learn": "[Griffon Rider](db:classes/class-griffon-rider) Lv 5",
+   "who": "[Ephraim](db:units/unit-ephraim)"
+  },
+  {
+   "id": "skill-demoiselle",
+   "name": "Demoiselle",
+   "type": "Class",
+   "effect": "Men within 3 tiles get avoid +10 and critical avoid +10",
+   "rate": "Always on",
+   "learn": "[Troubadour](db:classes/class-troubadour) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-despoil",
+   "name": "Despoil",
+   "type": "Class",
+   "effect": "A kill on your own turn gives a Bullion (S)",
+   "rate": "Luck %",
+   "learn": "[Barbarian](db:classes/class-barbarian) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-discipline",
+   "name": "Discipline",
+   "type": "Class",
+   "effect": "Weapon ranks climb twice as fast",
+   "rate": "Always on",
+   "learn": "[Cavalier](db:classes/class-cavalier) Lv 1",
+   "who": "[Frederick](db:units/unit-frederick), [Sully](db:units/unit-sully), [Stahl](db:units/unit-stahl)"
+  },
+  {
+   "id": "skill-dragonskin",
+   "name": "Dragonskin",
+   "type": "Enemy or special",
+   "effect": "Halves all damage at the least, and can’t be hit by Counter or Lethality",
+   "rate": "Always on",
+   "learn": "Late bosses: Validar, Grima and the Apotheosis leaders",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dual-guard-plus",
+   "name": "Dual Guard+",
+   "type": "Class",
+   "effect": "This unit blocks a hit for its partner 10 points more often",
+   "rate": "Always on",
+   "learn": "[Great Knight](db:classes/class-great-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dual-strike-plus",
+   "name": "Dual Strike+",
+   "type": "Class",
+   "effect": "This unit joins in on a partner’s attack 10 points more often",
+   "rate": "Always on",
+   "learn": "[Lord](db:classes/class-lord) Lv 1",
+   "who": "[Chrom](db:units/unit-chrom), [Lucina](db:units/unit-lucina), [Roy](db:units/unit-roy), [Catria](db:units/unit-catria)"
+  },
+  {
+   "id": "skill-dual-support-plus",
+   "name": "Dual Support+",
+   "type": "Class",
+   "effect": "Partners standing next to each other, or paired, get a bigger bonus from this unit",
+   "rate": "Always on",
+   "learn": "[Valkyrie](db:classes/class-valkyrie) Lv 15",
+   "who": "[Elincia](db:units/unit-elincia), [Celica](db:units/unit-celica)"
+  },
+  {
+   "id": "skill-even-rhythm",
+   "name": "Even Rhythm",
+   "type": "Class",
+   "effect": "Hit and avoid +10 on turns 2, 4, 6 and so on",
+   "rate": "Even turns",
+   "learn": "[Taguel](db:classes/class-taguel) Lv 1",
+   "who": "[Panne](db:units/unit-panne), [Yarne](db:units/unit-yarne)"
+  },
+  {
+   "id": "skill-focus",
+   "name": "Focus",
+   "type": "Class",
+   "effect": "Critical +10 while no ally is within 3 tiles",
+   "rate": "Alone",
+   "learn": "[Mage](db:classes/class-mage) Lv 10",
+   "who": "[Laurent](db:units/unit-laurent)"
+  },
+  {
+   "id": "skill-galeforce",
+   "name": "Galeforce",
+   "type": "Class",
+   "effect": "A kill on your own turn lets the unit act again. Once a turn",
+   "rate": "After a kill",
+   "learn": "[Dark Flier](db:classes/class-dark-flier) Lv 15",
+   "who": "[Seliph](db:units/unit-seliph), [Est](db:units/unit-est), [Catria](db:units/unit-catria), [Palla](db:units/unit-palla)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "learn": "[Dance Fighter](db:classes/class-dance-fighter)"
+    }
+   }
+  },
+  {
+   "id": "skill-gamble",
+   "name": "Gamble",
+   "type": "Class",
+   "effect": "Critical +10, but hit −5",
+   "rate": "Always on",
+   "learn": "[Barbarian](db:classes/class-barbarian) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-hawkeye",
+   "name": "Hawkeye",
+   "type": "Enemy or special",
+   "effect": "Never misses, whatever the shown hit chance",
+   "rate": "Always on",
+   "learn": "On Lunatic+ any enemy can roll it. A few bosses in the extra maps have it",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-healtouch",
+   "name": "Healtouch",
+   "type": "Class",
+   "effect": "Healing staves give back 5 more HP",
+   "rate": "When healing",
+   "learn": "[Priest](db:classes/class-priest) Lv 10, [Cleric](db:classes/class-cleric) Lv 10",
+   "who": "[Libra](db:units/unit-libra), [Brady](db:units/unit-brady)"
+  },
+  {
+   "id": "skill-hex",
+   "name": "Hex",
+   "type": "Class",
+   "effect": "Enemies on the next tile lose 15 avoid",
+   "rate": "Always on",
+   "learn": "[Dark Mage](db:classes/class-dark-mage) Lv 1",
+   "who": "[Tharja](db:units/unit-tharja), [Henry](db:units/unit-henry)"
+  },
+  {
+   "id": "skill-hit-rate-plus-10",
+   "name": "Hit Rate +10",
+   "type": "Enemy or special",
+   "effect": "Hit chance is 10 points better",
+   "rate": "Always on",
+   "learn": "Many later enemies have it",
+   "who": "Nobody",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "learn": "[Tactician](db:classes/class-tactician) Lv 1. Many later enemies have it",
+     "who": "[Robin](db:units/unit-robin)"
+    }
+   }
+  },
+  {
+   "id": "skill-hit-rate-plus-20",
+   "name": "Hit Rate +20",
+   "type": "Class",
+   "effect": "Hit chance is 20 points better",
+   "rate": "Always on",
+   "learn": "[Sniper](db:classes/class-sniper) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-hp-plus-5",
+   "name": "HP +5",
+   "type": "Class",
+   "effect": "Maximum HP is 5 higher, always",
+   "rate": "Always on",
+   "learn": "[Fighter](db:classes/class-fighter) Lv 1",
+   "who": "[Vaike](db:units/unit-vaike), [Basilio](db:units/unit-basilio)"
+  },
+  {
+   "id": "skill-ignis",
+   "name": "Ignis",
+   "type": "Class",
+   "effect": "Adds half of Magic to a physical strike, or half of Strength to a magical one",
+   "rate": "Skill %",
+   "learn": "[Grandmaster](db:classes/class-grandmaster) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-indoor-fighter",
+   "name": "Indoor Fighter",
+   "type": "Class",
+   "effect": "Hit and avoid +10 inside buildings",
+   "rate": "Indoors",
+   "learn": "[Knight](db:classes/class-knight) Lv 10",
+   "who": "[Kjelle](db:units/unit-kjelle)"
+  },
+  {
+   "id": "skill-iotes-shield",
+   "name": "Iote's Shield",
+   "type": "Skill book",
+   "effect": "Takes no bonus damage for being a flier",
+   "rate": "Always on",
+   "learn": "Skill book from [Smash Brethren 3](db:maps/map-smash-brethren-3), one every clear",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lancebreaker",
+   "name": "Lancebreaker",
+   "type": "Class",
+   "effect": "Hit and avoid +50 against an enemy holding a lance",
+   "rate": "Always on",
+   "learn": "[Griffon Rider](db:classes/class-griffon-rider) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lancefaire",
+   "name": "Lancefaire",
+   "type": "Class",
+   "effect": "Attacks with lances are 5 points stronger, the Shockstick included",
+   "rate": "Always on",
+   "learn": "[Falcon Knight](db:classes/class-falcon-knight) Lv 15",
+   "who": "[Catria](db:units/unit-catria)"
+  },
+  {
+   "id": "skill-lethality",
+   "name": "Lethality",
+   "type": "Class",
+   "effect": "The hit kills outright. Dragonskin blocks it",
+   "rate": "Skill ÷ 4 %",
+   "learn": "[Assassin](db:classes/class-assassin) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lifetaker",
+   "name": "Lifetaker",
+   "type": "Class",
+   "effect": "A kill on your own turn heals half of maximum HP",
+   "rate": "After a kill",
+   "learn": "[Dark Knight](db:classes/class-dark-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-limit-breaker",
+   "name": "Limit Breaker",
+   "type": "Skill book",
+   "effect": "Every stat can grow 10 points past its class limit, except HP",
+   "rate": "Always on",
+   "learn": "Skill book from [Rogues & Redeemers 3](db:maps/map-rogues-redeemers-3), one every clear",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-locktouch",
+   "name": "Locktouch",
+   "type": "Class",
+   "effect": "Opens doors and chests with no key",
+   "rate": "Always on",
+   "learn": "[Thief](db:classes/class-thief) Lv 1",
+   "who": "[Gaius](db:units/unit-gaius), [Anna](db:units/unit-anna), [Leif](db:units/unit-leif)"
+  },
+  {
+   "id": "skill-luck-plus-4",
+   "name": "Luck +4",
+   "type": "Class",
+   "effect": "Luck is 4 points higher, always",
+   "rate": "Always on",
+   "learn": "[Dancer](db:classes/class-dancer) Lv 1",
+   "who": "[Olivia](db:units/unit-olivia), [Eirika](db:units/unit-eirika), [Est](db:units/unit-est)"
+  },
+  {
+   "id": "skill-lucky-seven",
+   "name": "Lucky Seven",
+   "type": "Class",
+   "effect": "Hit and avoid +20 at the start of a map",
+   "rate": "Turns 1 to 7",
+   "learn": "[Trickster](db:classes/class-trickster) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-luna",
+   "name": "Luna",
+   "type": "Class",
+   "effect": "The strike ignores half of the target’s Defence or Resistance",
+   "rate": "Skill %",
+   "learn": "[Great Knight](db:classes/class-great-knight) Lv 5",
+   "who": "[Ephraim](db:units/unit-ephraim), [Ike](db:units/unit-ike), [Est](db:units/unit-est)"
+  },
+  {
+   "id": "skill-luna-plus",
+   "name": "Luna+",
+   "type": "Enemy or special",
+   "effect": "Every strike ignores half of the target’s Defence or Resistance. It does not add up with Luna",
+   "rate": "Always on",
+   "learn": "On Lunatic+ any enemy can roll it. A few bosses in the extra maps have it",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-magic-plus-2",
+   "name": "Magic +2",
+   "type": "Class",
+   "effect": "Magic is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "[Mage](db:classes/class-mage) Lv 1",
+   "who": "[Miriel](db:units/unit-miriel), [Ricken](db:units/unit-ricken), [Laurent](db:units/unit-laurent)"
+  },
+  {
+   "id": "skill-miracle",
+   "name": "Miracle",
+   "type": "Class",
+   "effect": "Survives a killing blow with 1 HP. Needs more than 1 HP left",
+   "rate": "Luck %",
+   "learn": "[Priest](db:classes/class-priest) Lv 1, [Cleric](db:classes/class-cleric) Lv 1",
+   "who": "[Lissa](db:units/unit-lissa), [Libra](db:units/unit-libra), [Brady](db:units/unit-brady), [Eirika](db:units/unit-eirika), [Celica](db:units/unit-celica)"
+  },
+  {
+   "id": "skill-movement-plus-1",
+   "name": "Movement +1",
+   "type": "Class",
+   "effect": "Moves one tile further each turn",
+   "rate": "Always on",
+   "learn": "[Thief](db:classes/class-thief) Lv 10",
+   "who": "[Anna](db:units/unit-anna)"
+  },
+  {
+   "id": "skill-odd-rhythm",
+   "name": "Odd Rhythm",
+   "type": "Class",
+   "effect": "Hit and avoid +10 on turns 1, 3, 5 and so on",
+   "rate": "Odd turns",
+   "learn": "[Manakete](db:classes/class-manakete) Lv 1",
+   "who": "[Nowi](db:units/unit-nowi), [Nah](db:units/unit-nah), [Tiki](db:units/unit-tiki)"
+  },
+  {
+   "id": "skill-outdoor-fighter",
+   "name": "Outdoor Fighter",
+   "type": "Class",
+   "effect": "Hit and avoid +10 on open-air maps",
+   "rate": "Outdoors",
+   "learn": "[Cavalier](db:classes/class-cavalier) Lv 10",
+   "who": "[Frederick](db:units/unit-frederick), [Ephraim](db:units/unit-ephraim), [Eldigan](db:units/unit-eldigan)"
+  },
+  {
+   "id": "skill-paragon",
+   "name": "Paragon",
+   "type": "Skill book",
+   "effect": "Doubles the EXP earned",
+   "rate": "Always on",
+   "learn": "Skill book from [Lost Bloodlines 3](db:maps/map-lost-bloodlines-3), one every clear",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-pass",
+   "name": "Pass",
+   "type": "Class",
+   "effect": "Walks through enemies instead of being blocked. A wall of units will not stop it",
+   "rate": "Always on",
+   "learn": "[Assassin](db:classes/class-assassin) Lv 15. Lunatic+ enemies can roll it too",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-patience",
+   "name": "Patience",
+   "type": "Class",
+   "effect": "Hit and avoid +10 in fights the enemy starts",
+   "rate": "On the defence",
+   "learn": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "who": "[Gregor](db:units/unit-gregor), [Flavia](db:units/unit-flavia), [Inigo](db:units/unit-inigo), [Severa](db:units/unit-severa), [Ike](db:units/unit-ike)"
+  },
+  {
+   "id": "skill-pavise",
+   "name": "Pavise",
+   "type": "Class",
+   "effect": "Halves a hit from a sword, lance, axe, beaststone or monster claw",
+   "rate": "Skill %",
+   "learn": "[General](db:classes/class-general) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-pavise-plus",
+   "name": "Pavise+",
+   "type": "Enemy or special",
+   "effect": "Halves every hit from a sword, lance, axe or beaststone",
+   "rate": "Always on",
+   "learn": "On Lunatic+ any enemy can roll it from Chapter 3 on",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-prescience",
+   "name": "Prescience",
+   "type": "Class",
+   "effect": "Hit and avoid +15 in fights this unit starts",
+   "rate": "On the attack",
+   "learn": "[Archer](db:classes/class-archer) Lv 10",
+   "who": "[Noire](db:units/unit-noire)"
+  },
+  {
+   "id": "skill-quick-burn",
+   "name": "Quick Burn",
+   "type": "Class",
+   "effect": "Hit and avoid start the map at +15 and lose a point each turn",
+   "rate": "Turns 1 to 15",
+   "learn": "[Wyvern Lord](db:classes/class-wyvern-lord) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-defense",
+   "name": "Rally Defense",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Defence +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[General](db:classes/class-general) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-heart",
+   "name": "Rally Heart",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get movement +1 and every other stat +2 until your next turn",
+   "rate": "Command",
+   "learn": "[Bride](db:classes/class-bride) Lv 1",
+   "who": "[Eirika](db:units/unit-eirika)"
+  },
+  {
+   "id": "skill-rally-luck",
+   "name": "Rally Luck",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Luck +8 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[War Monk](db:classes/class-war-monk) Lv 5, [War Cleric](db:classes/class-war-cleric) Lv 5",
+   "who": "[Micaiah](db:units/unit-micaiah)"
+  },
+  {
+   "id": "skill-rally-magic",
+   "name": "Rally Magic",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Magic +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Sage](db:classes/class-sage) Lv 5",
+   "who": "[Katarina](db:units/unit-katarina)"
+  },
+  {
+   "id": "skill-rally-movement",
+   "name": "Rally Movement",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get movement +1 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Dark Flier](db:classes/class-dark-flier) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-resistance",
+   "name": "Rally Resistance",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Resistance +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Valkyrie](db:classes/class-valkyrie) Lv 5",
+   "who": "[Alm](db:units/unit-alm)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "who": "[Maribelle](db:units/unit-maribelle), [Alm](db:units/unit-alm)"
+    }
+   }
+  },
+  {
+   "id": "skill-rally-skill",
+   "name": "Rally Skill",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Skill +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Bow Knight](db:classes/class-bow-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-spectrum",
+   "name": "Rally Spectrum",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get every stat +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Grandmaster](db:classes/class-grandmaster) Lv 15",
+   "who": "[Katarina](db:units/unit-katarina)"
+  },
+  {
+   "id": "skill-rally-speed",
+   "name": "Rally Speed",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Speed +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Falcon Knight](db:classes/class-falcon-knight) Lv 5",
+   "who": "[Elincia](db:units/unit-elincia), [Palla](db:units/unit-palla), [Katarina](db:units/unit-katarina)"
+  },
+  {
+   "id": "skill-rally-strength",
+   "name": "Rally Strength",
+   "type": "Class",
+   "effect": "Spend the turn on Rally: allies within 3 tiles get Strength +4 until your next turn. The user gets nothing",
+   "rate": "Command",
+   "learn": "[Warrior](db:classes/class-warrior) Lv 5",
+   "who": "[Basilio](db:units/unit-basilio), [Palla](db:units/unit-palla), [Katarina](db:units/unit-katarina)"
+  },
+  {
+   "id": "skill-relief",
+   "name": "Relief",
+   "type": "Class",
+   "effect": "Heals 20% of maximum HP at the start of the turn while nobody is within 3 tiles",
+   "rate": "Alone",
+   "learn": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 10",
+   "who": "[Cynthia](db:units/unit-cynthia)"
+  },
+  {
+   "id": "skill-renewal",
+   "name": "Renewal",
+   "type": "Class",
+   "effect": "Heals 30% of maximum HP at the start of every turn",
+   "rate": "Always on",
+   "learn": "[War Monk](db:classes/class-war-monk) Lv 15, [War Cleric](db:classes/class-war-cleric) Lv 15",
+   "who": "[Leif](db:units/unit-leif), [Elincia](db:units/unit-elincia)"
+  },
+  {
+   "id": "skill-resistance-plus-10",
+   "name": "Resistance +10",
+   "type": "Class",
+   "effect": "Resistance is 10 points higher, always",
+   "rate": "Always on",
+   "learn": "[Dread Fighter](db:classes/class-dread-fighter) Lv 1",
+   "who": "[Alm](db:units/unit-alm)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "type": "Enemy or special",
+     "learn": "Nobody teaches it"
+    }
+   }
+  },
+  {
+   "id": "skill-resistance-plus-2",
+   "name": "Resistance +2",
+   "type": "Class",
+   "effect": "Resistance is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "[Troubadour](db:classes/class-troubadour) Lv 1",
+   "who": "[Maribelle](db:units/unit-maribelle)"
+  },
+  {
+   "id": "skill-rightful-god",
+   "name": "Rightful God",
+   "type": "Enemy or special",
+   "effect": "Adds 30 points to the chance of every skill that rolls",
+   "rate": "Always on",
+   "learn": "Grima and Anna in Apotheosis",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rightful-king",
+   "name": "Rightful King",
+   "type": "Class",
+   "effect": "Adds 10 points to the chance of every skill that rolls",
+   "rate": "Always on",
+   "learn": "[Great Lord](db:classes/class-great-lord) Lv 15",
+   "who": "[Celica](db:units/unit-celica)"
+  },
+  {
+   "id": "skill-shadowgift",
+   "name": "Shadowgift",
+   "type": "Enemy or special",
+   "effect": "Uses dark tomes in classes that normally can’t",
+   "rate": "Always on",
+   "learn": "Aversa as an enemy",
+   "who": "[Micaiah](db:units/unit-micaiah), [Katarina](db:units/unit-katarina)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "type": "Class",
+     "learn": "[Dark Flier](db:classes/class-dark-flier) Lv 15. Aversa as an enemy"
+    }
+   }
+  },
+  {
+   "id": "skill-skill-plus-2",
+   "name": "Skill +2",
+   "type": "Class",
+   "effect": "Skill is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "[Archer](db:classes/class-archer) Lv 1",
+   "who": "[Virion](db:units/unit-virion), [Noire](db:units/unit-noire)"
+  },
+  {
+   "id": "skill-slow-burn",
+   "name": "Slow Burn",
+   "type": "Class",
+   "effect": "Hit and avoid grow by a point a turn, up to +15",
+   "rate": "Grows until turn 15",
+   "learn": "[Dark Knight](db:classes/class-dark-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-sol",
+   "name": "Sol",
+   "type": "Class",
+   "effect": "Heals the user by half the damage dealt",
+   "rate": "Skill %",
+   "learn": "[Hero](db:classes/class-hero) Lv 5",
+   "who": "[Flavia](db:units/unit-flavia), [Ike](db:units/unit-ike), [Palla](db:units/unit-palla)"
+  },
+  {
+   "id": "skill-solidarity",
+   "name": "Solidarity",
+   "type": "Class",
+   "effect": "Allies on the next tile get critical +10 and critical avoid +10",
+   "rate": "Always on",
+   "learn": "[Tactician](db:classes/class-tactician) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-special-dance",
+   "name": "Special Dance",
+   "type": "Class",
+   "effect": "Whoever this unit dances for also gets Strength, Magic, Defence and Resistance +2 for the turn",
+   "rate": "When dancing",
+   "learn": "[Dancer](db:classes/class-dancer) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-speed-plus-2",
+   "name": "Speed +2",
+   "type": "Class",
+   "effect": "Speed is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 1",
+   "who": "[Sumia](db:units/unit-sumia), [Cordelia](db:units/unit-cordelia), [Cynthia](db:units/unit-cynthia)"
+  },
+  {
+   "id": "skill-strength-plus-2",
+   "name": "Strength +2",
+   "type": "Class",
+   "effect": "Strength is 2 points higher, always",
+   "rate": "Always on",
+   "learn": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 1",
+   "who": "[Cherche](db:units/unit-cherche), [Gerome](db:units/unit-gerome)"
+  },
+  {
+   "id": "skill-swordbreaker",
+   "name": "Swordbreaker",
+   "type": "Class",
+   "effect": "Hit and avoid +50 against an enemy holding a sword",
+   "rate": "Always on",
+   "learn": "[Wyvern Lord](db:classes/class-wyvern-lord) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-swordfaire",
+   "name": "Swordfaire",
+   "type": "Class",
+   "effect": "Attacks with swords are 5 points stronger, the Levin Sword included",
+   "rate": "Always on",
+   "learn": "[Swordmaster](db:classes/class-swordmaster) Lv 15",
+   "who": "[Eldigan](db:units/unit-eldigan)"
+  },
+  {
+   "id": "skill-tantivy",
+   "name": "Tantivy",
+   "type": "Class",
+   "effect": "Hit and avoid +10 while no ally is within 3 tiles",
+   "rate": "Alone",
+   "learn": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 10",
+   "who": "[Cherche](db:units/unit-cherche), [Gerome](db:units/unit-gerome)"
+  },
+  {
+   "id": "skill-tomebreaker",
+   "name": "Tomebreaker",
+   "type": "Class",
+   "effect": "Hit and avoid +50 against an enemy holding a tome",
+   "rate": "Always on",
+   "learn": "[Sorcerer](db:classes/class-sorcerer) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-tomefaire",
+   "name": "Tomefaire",
+   "type": "Class",
+   "effect": "Attacks with tomes are 5 points stronger",
+   "rate": "Always on",
+   "learn": "[Sage](db:classes/class-sage) Lv 15",
+   "who": "[Celica](db:units/unit-celica), [Catria](db:units/unit-catria)"
+  },
+  {
+   "id": "skill-underdog",
+   "name": "Underdog",
+   "type": "Class",
+   "effect": "Hit and avoid +15 against an enemy of a higher level. Advanced classes count as 20 levels more",
+   "rate": "Lower level than the enemy",
+   "learn": "[Villager](db:classes/class-villager) Lv 15",
+   "who": "[Leif](db:units/unit-leif), [Est](db:units/unit-est)"
+  },
+  {
+   "id": "skill-vantage",
+   "name": "Vantage",
+   "type": "Class",
+   "effect": "Strikes first even when the enemy starts the fight",
+   "rate": "Half HP or less",
+   "learn": "[Myrmidon](db:classes/class-myrmidon) Lv 10",
+   "who": "[Say'ri](db:units/unit-sayri), [Owain](db:units/unit-owain)"
+  },
+  {
+   "id": "skill-vantage-plus",
+   "name": "Vantage+",
+   "type": "Enemy or special",
+   "effect": "Always strikes first, at any HP",
+   "rate": "Always on",
+   "learn": "On Lunatic+ any enemy can roll it. A few bosses in the extra maps have it",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-vengeance",
+   "name": "Vengeance",
+   "type": "Class",
+   "effect": "Adds half of the HP this unit has lost to the strike",
+   "rate": "Skill × 2 %",
+   "learn": "[Sorcerer](db:classes/class-sorcerer) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-veteran",
+   "name": "Veteran",
+   "type": "Class",
+   "effect": "Earns half as much EXP again while in a pair",
+   "rate": "While paired",
+   "learn": "[Tactician](db:classes/class-tactician) Lv 1",
+   "who": "[Robin](db:units/unit-robin)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "type": "Enemy or special",
+     "learn": "Nobody teaches it",
+     "who": "Nobody"
+    }
+   }
+  },
+  {
+   "id": "skill-wrath",
+   "name": "Wrath",
+   "type": "Class",
+   "effect": "Critical +20 while hurt",
+   "rate": "Half HP or less",
+   "learn": "[Berserker](db:classes/class-berserker) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-wyrmsbane",
+   "name": "Wyrmsbane",
+   "type": "Class",
+   "effect": "Dragonstone attacks do bonus damage to dragons",
+   "rate": "Transformed",
+   "learn": "[Manakete](db:classes/class-manakete) Lv 15",
+   "who": "[Tiki](db:units/unit-tiki)"
+  },
+  {
+   "id": "skill-zeal",
+   "name": "Zeal",
+   "type": "Class",
+   "effect": "Critical +5",
+   "rate": "Always on",
+   "learn": "[Fighter](db:classes/class-fighter) Lv 10",
+   "who": "[Basilio](db:units/unit-basilio), [Lyn](db:units/unit-lyn)"
+  }
+ ]
+}

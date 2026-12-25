@@ -1,0 +1,1842 @@
+{
+ "id": "maps",
+ "entries": [
+  {
+   "id": "map-premonition",
+   "name": "Premonition: Invisible Ties",
+   "firstSeen": "01-prologue",
+   "kind": "Story",
+   "win": "Defeat Validar",
+   "lose": "Chrom or Robin falls",
+   "slots": "2, fixed: Chrom and Robin",
+   "opens": "The first map",
+   "boss": "**Validar** (Sorcerer Lv 5): HP 39 · Str 5 · Mag 21 · Skl 15 · Spd 13 · Lck 12 · Def 15 · Res 12. Grima's Truth. No skills",
+   "enemies": "Sorcerer ×1 (Lv 5)",
+   "watch": "None",
+   "later": "None",
+   "drops": "None",
+   "chests": "None",
+   "shop": "Nothing",
+   "merchant": "Nothing",
+   "reward": "Story only",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Validar** (Sorcerer Lv 5): HP 38 · Str 3 · Mag 24 · Skl 15 · Spd 16 · Lck 13 · Def 13 · Res 13. Grima's Truth. No skills"
+    }
+   }
+  },
+  {
+   "id": "map-prologue",
+   "name": "Prologue: The Verge of History",
+   "firstSeen": "01-prologue",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "4, fixed",
+   "opens": "After the Premonition",
+   "boss": "**Garrick** (Barbarian Lv 3): HP 34 · Str 14 · Mag 0 · Skl 8 · Spd 12 · Lck 5 · Def 3 · Res 0. Short Axe. Skills: [Gamble](db:skills/skill-gamble)",
+   "enemies": "Barbarian ×5 (Lv 1 to 3), Myrmidon ×4 (Lv 1), Mage ×2 (Lv 1)",
+   "watch": "None",
+   "later": "None",
+   "drops": "None",
+   "chests": "5,000 gold after the win",
+   "shop": "[Bronze Sword](db:items/item-bronze-sword), [Bronze Lance](db:items/item-bronze-lance), [Bronze Axe](db:items/item-bronze-axe), [Bronze Bow](db:items/item-bronze-bow), [Fire](db:items/item-fire)",
+   "merchant": "[Iron Sword](db:items/item-iron-sword), [Iron Lance](db:items/item-iron-lance), [Iron Axe](db:items/item-iron-axe), [Iron Bow](db:items/item-iron-bow), [Wyrmslayer](db:items/item-wyrmslayer), [Hammer](db:items/item-hammer), [Concoction](db:items/item-concoction), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Robin](db:units/unit-robin), [Lissa](db:units/unit-lissa), [Frederick](db:units/unit-frederick)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Garrick** (Barbarian Lv 3): HP 27 · Str 11 · Mag 0 · Skl 10 · Spd 7 · Lck 5 · Def 5 · Res 1. Short Axe. Skills: [Gamble](db:skills/skill-gamble)",
+     "enemies": "Barbarian ×5 (Lv 1 to 3), Myrmidon ×3 (Lv 1), Mage ×2 (Lv 1), Swordmaster ×1 (Lv 1)",
+     "drops": "[Bullion (S)](db:items/item-bullion-s)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-1",
+   "name": "Chapter 1: Unwelcome Change",
+   "firstSeen": "02-chapters-1-2",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "4, fixed. Sully and Virion join on turn 2",
+   "opens": "After the Prologue",
+   "boss": "**Risen Chief** (Fighter Lv 3): HP 37 · Str 15 · Mag 0 · Skl 13 · Spd 9 · Lck 11 · Def 5 · Res 0. Short Axe. Skills: [HP +5](db:skills/skill-hp-plus-5)",
+   "enemies": "Fighter ×5 (Lv 1 to 3), Mercenary ×2 (Lv 1), Archer ×1 (Lv 1)",
+   "watch": "[Hammer](db:items/item-hammer) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "None",
+   "shop": "[Heal](db:items/item-heal), [Vulnerary](db:items/item-vulnerary)",
+   "merchant": "[Iron Sword](db:items/item-iron-sword), [Iron Lance](db:items/item-iron-lance), [Iron Axe](db:items/item-iron-axe), [Iron Bow](db:items/item-iron-bow), [Rescue](db:items/item-rescue), [Physic](db:items/item-physic), [Concoction](db:items/item-concoction), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Sully](db:units/unit-sully), [Virion](db:units/unit-virion)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat the Risen Chief. The map ends at once",
+     "boss": "**Risen Chief** (Fighter Lv 3): HP 33 · Str 12 · Mag 0 · Skl 11 · Spd 9 · Lck 8 · Def 5 · Res 1. Short Axe. No skills",
+     "enemies": "Fighter ×5 (Lv 1 to 3), Mercenary ×2 (Lv 1), Archer ×2 (Lv 1)",
+     "later": "None. One more Archer starts in the north-east"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-2",
+   "name": "Chapter 2: Shepherds",
+   "firstSeen": "02-chapters-1-2",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "8, fixed. Miriel joins on turn 2",
+   "opens": "After Chapter 1",
+   "boss": "**Risen Chief** (Barbarian Lv 4): HP 40 · Str 17 · Mag 0 · Skl 10 · Spd 13 · Lck 6 · Def 4 · Res 1. Short Axe. Skills: [Gamble](db:skills/skill-gamble)",
+   "enemies": "Barbarian ×6 (Lv 2 to 4), Soldier ×6 (Lv 2), Mercenary ×4 (Lv 2)",
+   "watch": "None",
+   "later": "None",
+   "drops": "[Iron Lance](db:items/item-iron-lance), [Iron Sword](db:items/item-iron-sword)",
+   "chests": "None",
+   "shop": "[Fire](db:items/item-fire), [Thunder](db:items/item-thunder), [Wind](db:items/item-wind), [Flux](db:items/item-flux)",
+   "merchant": "[Iron Sword](db:items/item-iron-sword), [Iron Lance](db:items/item-iron-lance), [Iron Axe](db:items/item-iron-axe), [Iron Bow](db:items/item-iron-bow), [Beast Killer](db:items/item-beast-killer), [Blessed Bow](db:items/item-blessed-bow), [Concoction](db:items/item-concoction), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Stahl](db:units/unit-stahl), [Vaike](db:units/unit-vaike), [Miriel](db:units/unit-miriel)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat the Risen Chief. The map ends at once",
+     "boss": "**Risen Chief** (Barbarian Lv 4): HP 33 · Str 14 · Mag 0 · Skl 12 · Spd 8 · Lck 6 · Def 6 · Res 2. Short Axe. Skills: [Gamble](db:skills/skill-gamble)",
+     "enemies": "Barbarian ×6 (Lv 2 to 4), Soldier ×6 (Lv 2), Mercenary ×3 (Lv 2)",
+     "drops": "None"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-3",
+   "name": "Chapter 3: Warrior Realm",
+   "firstSeen": "03-chapter-3",
+   "kind": "Story",
+   "win": "Defeat Raimi. The map ends at once",
+   "lose": "Chrom or Robin falls, or both door keys are lost before a door is open",
+   "slots": "8",
+   "opens": "After Chapter 2",
+   "boss": "**Raimi** (Knight Lv 5): HP 42 · Str 18 · Mag 0 · Skl 13 · Spd 5 · Lck 10 · Def 12 · Res 1. Short Spear. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter)",
+   "enemies": "Knight ×5 (Lv 3 to 5), Archer ×5 (Lv 3), Soldier ×3 (Lv 3), Mercenary ×3 (Lv 3), Fighter ×2 (Lv 3)",
+   "watch": "[Hammer](db:items/item-hammer) ×1",
+   "later": "None",
+   "drops": "[Door Key](db:items/item-door-key) ×2, [Heal](db:items/item-heal), [Hammer](db:items/item-hammer)",
+   "chests": "None",
+   "shop": "[Heal](db:items/item-heal), [Vulnerary](db:items/item-vulnerary), [Strength Tonic](db:items/item-strength-tonic), [Defense Tonic](db:items/item-defense-tonic), [Reeking Box](db:items/item-reeking-box)",
+   "merchant": "[Iron Sword](db:items/item-iron-sword), [Iron Lance](db:items/item-iron-lance), [Iron Axe](db:items/item-iron-axe), [Iron Bow](db:items/item-iron-bow), [Rescue](db:items/item-rescue), [Concoction](db:items/item-concoction), [HP Tonic](db:items/item-hp-tonic), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Sumia](db:units/unit-sumia), [Kellam](db:units/unit-kellam)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Raimi** (Knight Lv 5): HP 39 · Str 15 · Mag 0 · Skl 13 · Spd 5 · Lck 10 · Def 9 · Res 3. Short Spear. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Defense +2](db:skills/skill-defense-plus-2), [Resistance +2](db:skills/skill-resistance-plus-2)",
+     "watch": "[Hammer](db:items/item-hammer) ×1, [Longbow](db:items/item-longbow) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-4",
+   "name": "Chapter 4: Two Falchions",
+   "firstSeen": "05-chapter-4",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "6",
+   "opens": "After Chapter 3",
+   "boss": "**Marth** (Lord Lv 8): HP 38 · Str 14 · Mag 2 · Skl 18 · Spd 16 · Lck 17 · Def 8 · Res 7. Parallel Falchion. Skills: [Dual Strike+](db:skills/skill-dual-strike-plus)",
+   "enemies": "Fighter ×4 (Lv 5), Mage ×2 (Lv 5), Knight ×2 (Lv 5), Lord ×1 (Lv 8)",
+   "watch": "None",
+   "later": "None",
+   "drops": "[Thunder](db:items/item-thunder), [Vulnerary](db:items/item-vulnerary)",
+   "chests": "None",
+   "shop": "[Iron Lance](db:items/item-iron-lance), [Iron Bow](db:items/item-iron-bow), [Thunder](db:items/item-thunder)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elfire](db:items/item-elfire), [Wyrmslayer](db:items/item-wyrmslayer), [Blessed Lance](db:items/item-blessed-lance), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Lon'qu](db:units/unit-lonqu)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Marth. The map ends at once",
+     "boss": "**Marth** (Lord Lv 8): HP 39 · Str 13 · Mag 2 · Skl 16 · Spd 16 · Lck 14 · Def 9 · Res 6. Parallel Falchion, Rapier. Skills: [Dual Strike+](db:skills/skill-dual-strike-plus)",
+     "enemies": "Fighter ×4 (Lv 5), Mage ×2 (Lv 5), Knight ×2 (Lv 5), Lord ×1 (Lv 8), War Cleric ×1 (Lv 1)",
+     "drops": "[Thunder](db:items/item-thunder), [Vulnerary](db:items/item-vulnerary), [Physic](db:items/item-physic)",
+     "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elfire](db:items/item-elfire), [Physic](db:items/item-physic), [Blessed Lance](db:items/item-blessed-lance), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-5",
+   "name": "Chapter 5: The Exalt and the King",
+   "firstSeen": "07-chapter-5",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "9",
+   "opens": "After Chapter 4",
+   "boss": "**Orton** (Wyvern Rider Lv 9): HP 41 · Str 18 · Mag 0 · Skl 13 · Spd 12 · Lck 11 · Def 13 · Res 1. Tomahawk, Bullion (M). Skills: [Tantivy](db:skills/skill-tantivy)",
+   "enemies": "Wyvern Rider ×7 (Lv 7 to 9), Barbarian ×6 (Lv 5), Myrmidon ×5 (Lv 5), Dark Mage ×3 (Lv 5), Mage ×1 (Lv 5)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×4",
+   "later": "Turn 3: 3. Turn 4: 2 Wyvern Riders. Turn 5: 5",
+   "drops": "[Bullion (M)](db:items/item-bullion-m), [Hand Axe](db:items/item-hand-axe)",
+   "chests": "None",
+   "shop": "[Iron Sword](db:items/item-iron-sword), [Iron Axe](db:items/item-iron-axe), [Wind](db:items/item-wind)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elthunder](db:items/item-elthunder), [Rescue](db:items/item-rescue), [Elixir](db:items/item-elixir), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Ricken](db:units/unit-ricken), [Maribelle](db:units/unit-maribelle)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Orton. The map ends at once",
+     "boss": "**Orton** (Wyvern Rider Lv 9): HP 40 · Str 17 · Mag 0 · Skl 14 · Spd 12 · Lck 11 · Def 15 · Res 2. Short Axe, Bullion (M). Skills: [Tantivy](db:skills/skill-tantivy)",
+     "enemies": "Wyvern Rider ×7 (Lv 7 to 9), Barbarian ×6 (Lv 5), Myrmidon ×4 (Lv 5), Dark Mage ×3 (Lv 5), Mage ×1 (Lv 5)",
+     "watch": "[Nosferatu](db:items/item-nosferatu) ×1",
+     "later": "None",
+     "drops": "[Bullion (M)](db:items/item-bullion-m)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-6",
+   "name": "Chapter 6: Foreseer",
+   "firstSeen": "09-chapter-6",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls, or Emmeryn falls",
+   "slots": "10",
+   "opens": "After Chapter 5",
+   "boss": "**Validar** (Sorcerer Lv 1): HP 43 · Str 3 · Mag 17 · Skl 13 · Spd 12 · Lck 8 · Def 10 · Res 14. Arcfire, Heal. Skills: [Anathema](db:skills/skill-anathema), [Vengeance](db:skills/skill-vengeance)",
+   "enemies": "Fighter ×8 (Lv 6), Dark Mage ×6 (Lv 6), Thief ×4 (Lv 6), Cavalier ×4 (Lv 6), Sorcerer ×1 (Lv 1)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×4",
+   "later": "None",
+   "drops": "[Heal](db:items/item-heal), [Wind](db:items/item-wind), [Iron Lance](db:items/item-iron-lance)",
+   "chests": "Chest: [Secret Book](db:items/item-secret-book)",
+   "shop": "[Heal](db:items/item-heal), [Mend](db:items/item-mend), [Vulnerary](db:items/item-vulnerary), [Magic Tonic](db:items/item-magic-tonic), [Resistance Tonic](db:items/item-resistance-tonic)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elwind](db:items/item-elwind), [Rapier](db:items/item-rapier), [Hammer](db:items/item-hammer), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Panne](db:units/unit-panne), [Gaius](db:units/unit-gaius)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Validar. The map ends at once",
+     "boss": "**Validar** (Sorcerer Lv 1): HP 34 · Str 1 · Mag 18 · Skl 12 · Spd 14 · Lck 6 · Def 7 · Res 14. Elfire, Grima's Truth, Heal, Speed Tonic. Skills: [Anathema](db:skills/skill-anathema)",
+     "enemies": "Fighter ×6 (Lv 5), Dark Mage ×6 (Lv 5), Cavalier ×4 (Lv 5), Assassin ×4 (Lv 1), Sorcerer ×1 (Lv 1)",
+     "watch": "None",
+     "drops": "[Heal](db:items/item-heal), [Speed Tonic](db:items/item-speed-tonic), [Wind](db:items/item-wind), [Iron Lance](db:items/item-iron-lance)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-7",
+   "name": "Chapter 7: Incursion",
+   "firstSeen": "10-chapter-7",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "11",
+   "opens": "After Chapter 6",
+   "boss": "**Vasto** (Wyvern Rider Lv 12): HP 48 · Str 21 · Mag 0 · Skl 17 · Spd 14 · Lck 13 · Def 15 · Res 2. Silver Axe. Skills: [Tantivy](db:skills/skill-tantivy)",
+   "enemies": "Wyvern Rider ×9 (Lv 9 to 12), Barbarian ×5 (Lv 7), Archer ×3 (Lv 7), Thief ×2 (Lv 7)",
+   "watch": "[Hammer](db:items/item-hammer) ×1",
+   "later": "Turn 5: 3 Wyvern Riders in the west",
+   "drops": "[Steel Axe](db:items/item-steel-axe), [Concoction](db:items/item-concoction), [Steel Sword](db:items/item-steel-sword), [Steel Bow](db:items/item-steel-bow), [Bullion (M)](db:items/item-bullion-m)",
+   "chests": "None",
+   "shop": "[Iron Sword](db:items/item-iron-sword), [Javelin](db:items/item-javelin), [Hand Axe](db:items/item-hand-axe), [Iron Bow](db:items/item-iron-bow), [Fire](db:items/item-fire)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elthunder](db:items/item-elthunder), [Armorslayer](db:items/item-armorslayer), [Rescue](db:items/item-rescue), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Cordelia](db:units/unit-cordelia)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Vasto. The map ends at once",
+     "boss": "**Vasto** (Wyvern Rider Lv 12): HP 40 · Str 17 · Mag 0 · Skl 15 · Spd 11 · Lck 11 · Def 14 · Res 2. Steel Axe. Skills: [Tantivy](db:skills/skill-tantivy)",
+     "later": "Turn 5: 3 Barbarians",
+     "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elthunder](db:items/item-elthunder), [Armorslayer](db:items/item-armorslayer), [Physic](db:items/item-physic), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-8",
+   "name": "Chapter 8: The Grimleal",
+   "firstSeen": "13-chapter-8",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "After Chapter 7",
+   "boss": "**Chalard** (Dark Mage Lv 12): HP 43 · Str 2 · Mag 14 · Skl 11 · Spd 12 · Lck 8 · Def 8 · Res 13. Nosferatu, Energy Drop. Skills: [Hex](db:skills/skill-hex)",
+   "enemies": "Dark Mage ×9 (Lv 8 to 12), Fighter ×5 (Lv 8), Myrmidon ×5 (Lv 8), Cavalier ×4 (Lv 8)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×5, [Killing Edge](db:items/item-killing-edge) ×1",
+   "later": "None",
+   "drops": "[Energy Drop](db:items/item-energy-drop), [Killing Edge](db:items/item-killing-edge), [Steel Lance](db:items/item-steel-lance)",
+   "chests": "Villages: [Rescue](db:items/item-rescue), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "shop": "[Mend](db:items/item-mend), [Concoction](db:items/item-concoction), [Skill Tonic](db:items/item-skill-tonic), [Speed Tonic](db:items/item-speed-tonic), [Luck Tonic](db:items/item-luck-tonic)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elwind](db:items/item-elwind), [Hammer](db:items/item-hammer), [Ward](db:items/item-ward), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Gregor](db:units/unit-gregor), [Nowi](db:units/unit-nowi)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Chalard. The map ends at once",
+     "boss": "**Chalard** (Dark Mage Lv 12): HP 35 · Str 1 · Mag 15 · Skl 11 · Spd 12 · Lck 7 · Def 7 · Res 13. Nosferatu, Energy Drop. Skills: [Hex](db:skills/skill-hex), [Vantage](db:skills/skill-vantage), [Vengeance](db:skills/skill-vengeance)",
+     "enemies": "Dark Mage ×9 (Lv 8 to 12), Myrmidon ×7 (Lv 8), Fighter ×6 (Lv 8), Cavalier ×4 (Lv 8)",
+     "watch": "[Nosferatu](db:items/item-nosferatu) ×1, [Killing Edge](db:items/item-killing-edge) ×1, [Mire](db:items/item-mire) ×4"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-9",
+   "name": "Chapter 9: Emmeryn",
+   "firstSeen": "14-chapter-9",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "After Chapter 8",
+   "boss": "**Campari** (General Lv 1): HP 61 · Str 27 · Mag 1 · Skl 21 · Spd 9 · Lck 18 · Def 23 · Res 6. Spear, Dracoshield. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Pavise](db:skills/skill-pavise)",
+   "enemies": "Soldier ×7 (Lv 11), Wyvern Rider ×5 (Lv 11), Archer ×4 (Lv 9), Mage ×2 (Lv 9), General ×1 (Lv 1), Dark Mage ×1 (Lv 9)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×1, [Killer Bow](db:items/item-killer-bow) ×2",
+   "later": "Turn 5: 6 Wyvern Riders in the north, a Soldier and a Mage",
+   "drops": "[Dracoshield](db:items/item-dracoshield), [Javelin](db:items/item-javelin), [Killer Bow](db:items/item-killer-bow), [Elthunder](db:items/item-elthunder), [Hand Axe](db:items/item-hand-axe)",
+   "chests": "None",
+   "shop": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Flux](db:items/item-flux)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Nosferatu](db:items/item-nosferatu), [Beast Killer](db:items/item-beast-killer), [Blessed Bow](db:items/item-blessed-bow), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Can join: [Libra](db:units/unit-libra), [Tharja](db:units/unit-tharja)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Campari. The map ends at once",
+     "boss": "**Campari** (General Lv 1): HP 47 · Str 21 · Mag 1 · Skl 18 · Spd 7 · Lck 16 · Def 19 · Res 6. Gradivus, Dracoshield. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Pavise](db:skills/skill-pavise)",
+     "enemies": "Soldier ×7 (Lv 11), Mage ×5 (Lv 9), Archer ×4 (Lv 9), Wyvern Rider ×2 (Lv 11), Sage ×2 (Lv 1), Dark Mage ×1 (Lv 9), General ×1 (Lv 1)",
+     "watch": "[Killer Bow](db:items/item-killer-bow) ×2",
+     "later": "Turn 5: 6 Mages",
+     "drops": "[Javelin](db:items/item-javelin), [Killer Bow](db:items/item-killer-bow), [Elthunder](db:items/item-elthunder), [Dracoshield](db:items/item-dracoshield), [Elfire](db:items/item-elfire)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-10",
+   "name": "Chapter 10: Renewal",
+   "firstSeen": "17-chapter-10",
+   "kind": "Story",
+   "win": "Defeat Mustafa. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "After Chapter 9",
+   "boss": "**Mustafa** (Berserker Lv 1): HP 50 · Str 24 · Mag 0 · Skl 15 · Spd 15 · Lck 8 · Def 11 · Res 4. Tomahawk, Beaststone. Skills: [Gamble](db:skills/skill-gamble), [Axefaire](db:skills/skill-axefaire)",
+   "enemies": "Barbarian ×11 (Lv 11), Soldier ×8 (Lv 13), Wyvern Rider ×7 (Lv 13), Thief ×4 (Lv 5), Berserker ×1 (Lv 1)",
+   "watch": "[Wyrmslayer](db:items/item-wyrmslayer) ×1",
+   "later": "Turn 5: 2 Wyvern Riders. Turn 6: 3. Turn 7: 7",
+   "drops": "[Beaststone](db:items/item-beaststone), [Bullion (M)](db:items/item-bullion-m), [Wyrmslayer](db:items/item-wyrmslayer), [Master Seal](db:items/item-master-seal), [Seraph Robe](db:items/item-seraph-robe)",
+   "chests": "None. Thieves carry loot and leave on turn 5",
+   "shop": "[Iron Lance](db:items/item-iron-lance), [Javelin](db:items/item-javelin), [Iron Axe](db:items/item-iron-axe), [Hand Axe](db:items/item-hand-axe)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Elfire](db:items/item-elfire), [Blessed Lance](db:items/item-blessed-lance), [Elixir](db:items/item-elixir), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Mustafa** (Berserker Lv 1): HP 43 · Str 19 · Mag 0 · Skl 18 · Spd 11 · Lck 5 · Def 11 · Res 3. Tomahawk, Beaststone. Skills: [Gamble](db:skills/skill-gamble), [Renewal](db:skills/skill-renewal), [Charm](db:skills/skill-charm)",
+     "later": "Turn 5: 2. Turn 6: 3. Turn 7: 4"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-11",
+   "name": "Chapter 11: Mad King Gangrel",
+   "firstSeen": "18-chapter-11",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "After Chapter 10",
+   "boss": "**Gangrel** (Trickster Lv 5): HP 49 · Str 20 · Mag 15 · Skl 29 · Spd 29 · Lck 22 · Def 11 · Res 16. Levin Sword, Dragonstone. Skills: [Locktouch](db:skills/skill-locktouch), [Lucky Seven](db:skills/skill-lucky-seven), [Acrobat](db:skills/skill-acrobat)",
+   "enemies": "Mage ×6 (Lv 12), Wyvern Rider ×4 (Lv 14), Mercenary ×4 (Lv 14), Fighter ×4 (Lv 14), Trickster ×1 (Lv 5), Thief ×1 (Lv 7), Hero ×1 (Lv 1), Sage ×1 (Lv 1)",
+   "watch": "[Levin Sword](db:items/item-levin-sword) ×1, [Armorslayer](db:items/item-armorslayer) ×1",
+   "later": "Turns 3 to 8: 25 in all",
+   "drops": "[Levin Sword](db:items/item-levin-sword), [Dragonstone](db:items/item-dragonstone), [Master Seal](db:items/item-master-seal), [Spirit Dust](db:items/item-spirit-dust), [Armorslayer](db:items/item-armorslayer), [Speedwing](db:items/item-speedwing)",
+   "chests": "Chests: [Bullion (L)](db:items/item-bullion-l), [Goddess Icon](db:items/item-goddess-icon). A Thief goes for the west one",
+   "shop": "[Iron Sword](db:items/item-iron-sword), [Iron Bow](db:items/item-iron-bow), [Fire](db:items/item-fire), [Thunder](db:items/item-thunder), [Wind](db:items/item-wind)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcthunder](db:items/item-arcthunder), [Levin Sword](db:items/item-levin-sword), [Rapier](db:items/item-rapier), [Short Spear](db:items/item-short-spear), [Killer Bow](db:items/item-killer-bow)",
+   "reward": "Can join: [Olivia](db:units/unit-olivia)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Gangrel. The map ends at once",
+     "boss": "**Gangrel** (Trickster Lv 5): HP 45 · Str 16 · Mag 15 · Skl 19 · Spd 24 · Lck 18 · Def 9 · Res 20. Levin Sword, Dragonstone. Skills: [Locktouch](db:skills/skill-locktouch), [Lucky Seven](db:skills/skill-lucky-seven), [Speed +2](db:skills/skill-speed-plus-2), [Pass](db:skills/skill-pass)",
+     "enemies": "Wyvern Rider ×8 (Lv 14), Mage ×8 (Lv 12), Mercenary ×5 (Lv 14), Fighter ×4 (Lv 14), Trickster ×1 (Lv 5), Thief ×1 (Lv 7), Hero ×1 (Lv 1), Sage ×1 (Lv 1)",
+     "later": "Turns 3, 5, 6, 7, 8 and 9",
+     "drops": "[Levin Sword](db:items/item-levin-sword), [Dragonstone](db:items/item-dragonstone), [Steel Sword](db:items/item-steel-sword), [Master Seal](db:items/item-master-seal), [Spirit Dust](db:items/item-spirit-dust), [Armorslayer](db:items/item-armorslayer), [Speedwing](db:items/item-speedwing)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-12",
+   "name": "Chapter 12: The Seacomers",
+   "firstSeen": "19-chapter-12",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "After Chapter 11",
+   "boss": "**Dalton** (Paladin Lv 5): HP 59 · Str 27 · Mag 1 · Skl 24 · Spd 23 · Lck 24 · Def 23 · Res 15. Spear, Bullion (L). Skills: [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Aegis](db:skills/skill-aegis)",
+   "enemies": "Cavalier ×23 (Lv 15), Knight ×13 (Lv 15), Paladin ×5 (Lv 1 to 5), Bow Knight ×2 (Lv 1)",
+   "watch": "[Beast Killer](db:items/item-beast-killer) ×4",
+   "later": "None",
+   "drops": "[Bullion (L)](db:items/item-bullion-l), [Beast Killer](db:items/item-beast-killer), [Master Seal](db:items/item-master-seal), [Elixir](db:items/item-elixir), [Second Seal](db:items/item-second-seal), [Silver Lance](db:items/item-silver-lance), [Silver Sword](db:items/item-silver-sword)",
+   "chests": "None",
+   "shop": "[Dragonstone](db:items/item-dragonstone), [Beaststone](db:items/item-beaststone), [Mend](db:items/item-mend), [Rescue](db:items/item-rescue), [Master Seal](db:items/item-master-seal)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcfire](db:items/item-arcfire), [Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow)",
+   "reward": "Can join: [Cherche](db:units/unit-cherche)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Dalton. The map ends at once",
+     "boss": "**Dalton** (Paladin Lv 5): HP 46 · Str 22 · Mag 12 · Skl 19 · Spd 16 · Lck 21 · Def 18 · Res 11. Finn's Lance, Levin Sword, Bullion (L). Skills: [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Aegis](db:skills/skill-aegis), [Charm](db:skills/skill-charm)",
+     "enemies": "Cavalier ×19 (Lv 15), Knight ×9 (Lv 15), Paladin ×5 (Lv 1 to 5), General ×4 (Lv 1), Great Knight ×4 (Lv 1), War Cleric ×4 (Lv 1), Bow Knight ×2 (Lv 1)",
+     "watch": "[Levin Sword](db:items/item-levin-sword) ×1, [Beast Killer](db:items/item-beast-killer) ×4"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-13",
+   "name": "Chapter 13: Of Sacred Blood",
+   "firstSeen": "22-chapter-13",
+   "kind": "Story",
+   "win": "Defeat the Risen Chief. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "After Chapter 12",
+   "boss": "**Risen Chief** (Warrior Lv 6): HP 67 · Str 33 · Mag 0 · Skl 25 · Spd 20 · Lck 25 · Def 17 · Res 9. Tomahawk, Secret Book. Skills: [Zeal](db:skills/skill-zeal), [Counter](db:skills/skill-counter)",
+   "enemies": "Fighter ×10 (Lv 16), Myrmidon ×8 (Lv 16), Archer ×7 (Lv 16), Warrior ×2 (Lv 2 to 6), Sniper ×2 (Lv 2)",
+   "watch": "[Longbow](db:items/item-longbow) ×6",
+   "later": "Turns 3 to 7: 22 in all",
+   "drops": "[Secret Book](db:items/item-secret-book), [Longbow](db:items/item-longbow), [Silver Bow](db:items/item-silver-bow), [Silver Axe](db:items/item-silver-axe)",
+   "chests": "None",
+   "shop": "[Elfire](db:items/item-elfire), [Elthunder](db:items/item-elthunder), [Elwind](db:items/item-elwind), [Nosferatu](db:items/item-nosferatu), [Reeking Box](db:items/item-reeking-box)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcwind](db:items/item-arcwind), [Armorslayer](db:items/item-armorslayer), [Blessed Lance](db:items/item-blessed-lance), [Short Axe](db:items/item-short-axe), [Elixir](db:items/item-elixir)",
+   "reward": "Can join: [Henry](db:units/unit-henry), [Lucina](db:units/unit-lucina)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen Chief** (Warrior Lv 6): HP 52 · Str 23 · Mag 0 · Skl 22 · Spd 18 · Lck 21 · Def 17 · Res 7. Short Axe, Hauteclere, Secret Book. Skills: [Zeal](db:skills/skill-zeal), [Sol](db:skills/skill-sol)",
+     "enemies": "Fighter ×10 (Lv 16), Myrmidon ×8 (Lv 16), Archer ×7 (Lv 16), Sniper ×7 (Lv 2), Warrior ×2 (Lv 2 to 6), Sorcerer ×2 (Lv 2)",
+     "watch": "[Longbow](db:items/item-longbow) ×11, [Nosferatu](db:items/item-nosferatu) ×2",
+     "later": "Turns 3 to 7: 17 in all",
+     "shop": "[Elfire](db:items/item-elfire), [Elthunder](db:items/item-elthunder), [Elwind](db:items/item-elwind), [Physic](db:items/item-physic), [Reeking Box](db:items/item-reeking-box)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-14",
+   "name": "Chapter 14: Flames on the Blue",
+   "firstSeen": "26-chapter-14",
+   "kind": "Story",
+   "win": "Defeat Ignatius. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "After Chapter 13",
+   "boss": "**Ignatius** (General Lv 7): HP 69 · Str 34 · Mag 0 · Skl 25 · Spd 18 · Lck 23 · Def 30 · Res 13. Spear, Master Seal. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter)",
+   "enemies": "Pegasus Knight ×11 (Lv 18), Knight ×7 (Lv 18), Cavalier ×7 (Lv 18), Mage ×6 (Lv 18), General ×3 (Lv 3 to 7), Great Knight ×2 (Lv 3)",
+   "watch": "None",
+   "later": "Turns 3, 4 and 5: 3 Pegasus Knights each",
+   "drops": "[Master Seal](db:items/item-master-seal), [Short Spear](db:items/item-short-spear), [Chest Key](db:items/item-chest-key), [Short Axe](db:items/item-short-axe), [Talisman](db:items/item-talisman)",
+   "chests": "Chests: [Bullion (M)](db:items/item-bullion-m), [Recover](db:items/item-recover), [Second Seal](db:items/item-second-seal)",
+   "shop": "[Steel Lance](db:items/item-steel-lance), [Silver Lance](db:items/item-silver-lance), [Javelin](db:items/item-javelin), [Steel Bow](db:items/item-steel-bow), [Silver Bow](db:items/item-silver-bow)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Ruin](db:items/item-ruin), [Rapier](db:items/item-rapier), [Short Spear](db:items/item-short-spear), [Short Axe](db:items/item-short-axe), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Ignatius** (General Lv 7): HP 55 · Str 28 · Mag 0 · Skl 22 · Spd 16 · Lck 21 · Def 26 · Res 13. Armads, Master Seal. Skills: [Sol](db:skills/skill-sol)",
+     "enemies": "Pegasus Knight ×9 (Lv 18), Knight ×7 (Lv 18), Cavalier ×7 (Lv 18), Mage ×5 (Lv 18), General ×3 (Lv 1 to 7), Great Knight ×2 (Lv 1 to 5), Sage ×1 (Lv 5), Swordmaster ×1 (Lv 5)",
+     "watch": "[Meteor](db:items/item-micaiahs-pyre) ×1, [Superior Edge](db:items/item-superior-edge) ×1, [Superior Lance](db:items/item-superior-lance) ×1, [Superior Axe](db:items/item-superior-axe) ×1",
+     "later": "Turns 4, 5 and 6",
+     "drops": "[Master Seal](db:items/item-master-seal), [Short Spear](db:items/item-short-spear), [Meteor](db:items/item-micaiahs-pyre), [Chest Key](db:items/item-chest-key), [Short Axe](db:items/item-short-axe), [Talisman](db:items/item-talisman), [Bullion (M)](db:items/item-bullion-m)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-15",
+   "name": "Chapter 15: Smoldering Resistance",
+   "firstSeen": "30-chapter-15",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "After Chapter 14",
+   "boss": "**Farber** (Dark Knight Lv 8): HP 66 · Str 24 · Mag 26 · Skl 28 · Spd 21 · Lck 18 · Def 24 · Res 20. Bolganone, Master Seal. Skills: [Slow Burn](db:skills/skill-slow-burn)",
+   "enemies": "Cavalier ×12 (Lv 19), Knight ×8 (Lv 19), Mage ×8 (Lv 19), General ×5 (Lv 3), Dark Knight ×4 (Lv 3 to 8)",
+   "watch": "[Hammer](db:items/item-hammer) ×1",
+   "later": "None",
+   "drops": "[Master Seal](db:items/item-master-seal), [Steel Lance](db:items/item-steel-lance), [Arcthunder](db:items/item-arcthunder), [Hammer](db:items/item-hammer), [Steel Sword](db:items/item-steel-sword)",
+   "chests": "Houses: [Second Seal](db:items/item-second-seal), [Arms Scroll](db:items/item-arms-scroll), [Physic](db:items/item-physic), [Bullion (L)](db:items/item-bullion-l)",
+   "shop": "[Steel Sword](db:items/item-steel-sword), [Silver Sword](db:items/item-silver-sword), [Steel Axe](db:items/item-steel-axe), [Silver Axe](db:items/item-silver-axe), [Hand Axe](db:items/item-hand-axe)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Arcwind](db:items/item-arcwind), [Wyrmslayer](db:items/item-wyrmslayer), [Short Spear](db:items/item-short-spear), [Hammer](db:items/item-hammer), [Elixir](db:items/item-elixir)",
+   "reward": "Can join: [Say'ri](db:units/unit-sayri)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Farber. The map ends at once",
+     "boss": "**Farber** (Dark Knight Lv 8): HP 52 · Str 27 · Mag 24 · Skl 23 · Spd 19 · Lck 17 · Def 21 · Res 18. Thoron, Bolting, Hammerne. Skills: [Slow Burn](db:skills/skill-slow-burn), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Tomefaire](db:skills/skill-tomefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Cavalier ×12 (Lv 19), Knight ×8 (Lv 19), General ×5 (Lv 1), Sage ×5 (Lv 1), Dark Knight ×4 (Lv 1 to 8), Assassin ×4 (Lv 3), Mage ×3 (Lv 19)",
+     "watch": "[Bolting](db:items/item-katarinas-bolt) ×1, [Hammer](db:items/item-hammer) ×1, [Brave Bow](db:items/item-brave-bow) ×1, [Killing Edge](db:items/item-killing-edge) ×3, [Wyrmslayer](db:items/item-wyrmslayer) ×1, [Killer Bow](db:items/item-killer-bow) ×1",
+     "drops": "[Bolting](db:items/item-katarinas-bolt), [Hammerne](db:items/item-hammerne), [Steel Lance](db:items/item-steel-lance), [Arcthunder](db:items/item-arcthunder), [Hammer](db:items/item-hammer), [Steel Sword](db:items/item-steel-sword)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-16",
+   "name": "Chapter 16: Naga's Voice",
+   "firstSeen": "34-chapter-16",
+   "kind": "Story",
+   "win": "Defeat Cervantes. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "14",
+   "opens": "After Chapter 15",
+   "boss": "**Cervantes** (General Lv 10): HP 75 · Str 38 · Mag 0 · Skl 32 · Spd 20 · Lck 28 · Def 33 · Res 15. Tomahawk, Bullion (M). Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Pavise](db:skills/skill-pavise), [Defense +2](db:skills/skill-defense-plus-2)",
+   "enemies": "Fighter ×8 (Lv 20), Hero ×6 (Lv 3), Warrior ×5 (Lv 3), Thief ×3 (Lv 15), Pegasus Knight ×3 (Lv 20), Falcon Knight ×2 (Lv 3), Bow Knight ×2 (Lv 3), General ×1 (Lv 10), Sniper ×1 (Lv 3)",
+   "watch": "[Beast Killer](db:items/item-beast-killer) ×1, [Killer Axe](db:items/item-killer-axe) ×1, [Longbow](db:items/item-longbow) ×2",
+   "later": "Turn 4: 10. Turn 5: 6 Falcon Knights. Turn 6: 6 Bow Knights",
+   "drops": "[Bullion (M)](db:items/item-bullion-m) ×2, [Speedwing](db:items/item-speedwing), [Master Seal](db:items/item-master-seal) ×2, [Beast Killer](db:items/item-beast-killer), [Silver Sword](db:items/item-silver-sword), [Killer Axe](db:items/item-killer-axe), [Short Spear](db:items/item-short-spear), [Mend](db:items/item-mend), [Steel Sword](db:items/item-steel-sword), [Steel Bow](db:items/item-steel-bow), [Concoction](db:items/item-concoction)",
+   "chests": "None. Thieves carry loot and leave",
+   "shop": "[Heal](db:items/item-heal), [Ward](db:items/item-ward), [Pure Water](db:items/item-pure-water), [HP Tonic](db:items/item-hp-tonic), [Second Seal](db:items/item-second-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Arcthunder](db:items/item-arcthunder), [Levin Sword](db:items/item-levin-sword), [Beast Killer](db:items/item-beast-killer), [Short Axe](db:items/item-short-axe), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Cervantes** (General Lv 10): HP 61 · Str 32 · Mag 0 · Skl 29 · Spd 18 · Lck 26 · Def 29 · Res 15. Tomahawk, Pugi, Bullion (M). Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Defense +2](db:skills/skill-defense-plus-2), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Fighter ×8 (Lv 20), Hero ×6 (Lv 1), Warrior ×5 (Lv 1), Thief ×3 (Lv 15), Pegasus Knight ×3 (Lv 20), Falcon Knight ×2 (Lv 1), Bow Knight ×2 (Lv 1), General ×1 (Lv 10), Sniper ×1 (Lv 1)",
+     "watch": "[Beast Killer](db:items/item-beast-killer) ×2, [Killer Axe](db:items/item-killer-axe) ×1, [Brave Lance](db:items/item-brave-lance) ×1, [Brave Bow](db:items/item-brave-bow) ×1, [Brave Sword](db:items/item-brave-sword) ×1, [Brave Axe](db:items/item-brave-axe) ×1, [Longbow](db:items/item-longbow) ×2, [Shockstick](db:items/item-shockstick) ×1",
+     "later": "Turns 3, 4, 6 and 8",
+     "drops": "[Bullion (M)](db:items/item-bullion-m) ×2, [Speedwing](db:items/item-speedwing), [Master Seal](db:items/item-master-seal) ×2, [Beast Killer](db:items/item-beast-killer), [Silver Sword](db:items/item-silver-sword), [Killer Axe](db:items/item-killer-axe), [Short Spear](db:items/item-short-spear), [Mend](db:items/item-mend), [Steel Sword](db:items/item-steel-sword), [Steel Bow](db:items/item-steel-bow), [Concoction](db:items/item-concoction) ×2, [Shockstick](db:items/item-shockstick)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-17",
+   "name": "Chapter 17: Inexorable Death",
+   "firstSeen": "38-chapter-17",
+   "kind": "Story",
+   "win": "Defeat Pheros. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "14",
+   "opens": "After Chapter 16",
+   "boss": "**Pheros** (Valkyrie Lv 12): HP 59 · Str 0 · Mag 29 · Skl 24 · Spd 34 · Lck 35 · Def 15 · Res 31. Bolganone, Fortify. Skills: [Demoiselle](db:skills/skill-demoiselle), [Resistance +2](db:skills/skill-resistance-plus-2), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Hero ×11 (Lv 3), Valkyrie ×9 (Lv 3 to 12), War Monk ×9 (Lv 3), Sniper ×7 (Lv 3), Thief ×1 (Lv 15)",
+   "watch": "[Longbow](db:items/item-longbow) ×3, [Hammer](db:items/item-hammer) ×1, [Killer Bow](db:items/item-killer-bow) ×1",
+   "later": "Turns 8, 9, 11 and 12: 4 each. Turn 10: 2. Turn 13: 6",
+   "drops": "[Fortify](db:items/item-fortify), [Mend](db:items/item-mend), [Concoction](db:items/item-concoction), [Killer Bow](db:items/item-killer-bow), [Chest Key](db:items/item-chest-key)",
+   "chests": "Chests: [Boots](db:items/item-boots), [Seraph Robe](db:items/item-seraph-robe), [Master Seal](db:items/item-master-seal), [Bullion (L)](db:items/item-bullion-l)",
+   "shop": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcfire](db:items/item-arcfire)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Rexcalibur](db:items/item-rexcalibur), [Wyrmslayer](db:items/item-wyrmslayer), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer), [Dragonstone+](db:items/item-dragonstone-plus)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Pheros** (Valkyrie Lv 12): HP 52 · Str 0 · Mag 30 · Skl 23 · Spd 25 · Lck 32 · Def 18 · Res 25. Bolganone, Meteor, Physic, Fortify. Skills: [Demoiselle](db:skills/skill-demoiselle), [Resistance +2](db:skills/skill-resistance-plus-2), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Tomefaire](db:skills/skill-tomefaire), [Tomebreaker](db:skills/skill-tomebreaker)",
+     "enemies": "Hero ×12 (Lv 2 to 10), Valkyrie ×9 (Lv 2 to 12), War Monk ×9 (Lv 2), Sniper ×7 (Lv 2), Thief ×1 (Lv 15)",
+     "watch": "[Meteor](db:items/item-micaiahs-pyre) ×3, [Longbow](db:items/item-longbow) ×10, [Hammer](db:items/item-hammer) ×1, [Killer Bow](db:items/item-killer-bow) ×1, [Bolting](db:items/item-katarinas-bolt) ×1",
+     "later": "Turns 8, 11, 12 and 13. Turn 18: 7 Snipers with Longbows and a Sage with Meteor",
+     "drops": "[Meteor](db:items/item-micaiahs-pyre) ×2, [Fortify](db:items/item-fortify), [Mend](db:items/item-mend), [Concoction](db:items/item-concoction), [Killer Bow](db:items/item-killer-bow), [Chest Key](db:items/item-chest-key), [Bolting](db:items/item-katarinas-bolt)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-18",
+   "name": "Chapter 18: Sibling Blades",
+   "firstSeen": "41-chapter-18",
+   "kind": "Story",
+   "win": "Defeat Yen'fay. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "After Chapter 17",
+   "boss": "**Yen'fay** (Swordmaster Lv 15): HP 66 · Str 32 · Mag 3 · Skl 39 · Spd 41 · Lck 34 · Def 21 · Res 19. Amatsu, Noble Rapier. Skills: [Vantage](db:skills/skill-vantage), [Astra](db:skills/skill-astra), [Avoid +10](db:skills/skill-avoid-plus-10), [Swordfaire](db:skills/skill-swordfaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Griffon Rider ×15 (Lv 7), Warrior ×9 (Lv 5), Swordmaster ×8 (Lv 7 to 15), Paladin ×8 (Lv 5), Sage ×7 (Lv 5)",
+   "watch": "[Killer Lance](db:items/item-killer-lance) ×1, [Armorslayer](db:items/item-armorslayer) ×1",
+   "later": "None",
+   "drops": "[Amatsu](db:items/item-amatsu), [Noble Rapier](db:items/item-noble-rapier), [Concoction](db:items/item-concoction), [Silver Axe](db:items/item-silver-axe), [Silver Lance](db:items/item-silver-lance), [Arcfire](db:items/item-arcfire), [Killer Lance](db:items/item-killer-lance), [Armorslayer](db:items/item-armorslayer)",
+   "chests": "Chests, lost when the lava rises: [Bullion (M)](db:items/item-bullion-m) on turn 7, [Energy Drop](db:items/item-energy-drop) on turn 10, [Rescue](db:items/item-rescue) and [Second Seal](db:items/item-second-seal) on turn 11",
+   "shop": "[Dragonstone](db:items/item-dragonstone), [Beaststone](db:items/item-beaststone), [Physic](db:items/item-physic), [Recover](db:items/item-recover), [Ward](db:items/item-ward)",
+   "merchant": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Thoron](db:items/item-thoron), [Noble Rapier](db:items/item-noble-rapier), [Killer Lance](db:items/item-killer-lance), [Tomahawk](db:items/item-tomahawk), [Beaststone+](db:items/item-beaststone-plus)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Yen'fay** (Swordmaster Lv 15): HP 55 · Str 25 · Mag 3 · Skl 33 · Spd 32 · Lck 30 · Def 17 · Res 17. Amatsu, Noble Rapier, Elixir. Skills: [Vantage](db:skills/skill-vantage), [Astra](db:skills/skill-astra), [Avoid +10](db:skills/skill-avoid-plus-10), [Swordfaire](db:skills/skill-swordfaire), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+     "enemies": "Warrior ×9 (Lv 3), Griffon Rider ×9 (Lv 4), Swordmaster ×8 (Lv 4 to 15), Paladin ×7 (Lv 3), Sage ×7 (Lv 3)",
+     "watch": "[Killer Lance](db:items/item-killer-lance) ×1, [Armorslayer](db:items/item-armorslayer) ×1, [Brave Sword](db:items/item-brave-sword) ×1",
+     "drops": "[Concoction](db:items/item-concoction), [Silver Lance](db:items/item-silver-lance), [Arcfire](db:items/item-arcfire), [Killer Lance](db:items/item-killer-lance), [Armorslayer](db:items/item-armorslayer), [Amatsu](db:items/item-amatsu), [Noble Rapier](db:items/item-noble-rapier)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-19",
+   "name": "Chapter 19: The Conqueror",
+   "firstSeen": "45-chapter-19",
+   "kind": "Story",
+   "win": "Defeat Walhart. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 18",
+   "boss": "**Walhart** (Conqueror Lv 25): HP 80 · Str 43 · Mag 20 · Skl 38 · Spd 37 · Lck 33 · Def 38 · Res 29. Sol. Skills: [Conquest](db:skills/skill-conquest), [Aegis](db:skills/skill-aegis), [Prescience](db:skills/skill-prescience), [Pavise](db:skills/skill-pavise), [Rightful King](db:skills/skill-rightful-king)",
+   "enemies": "Paladin ×11 (Lv 8), General ×8 (Lv 8), Great Knight ×7 (Lv 8), Dark Knight ×6 (Lv 6), Wyvern Lord ×6 (Lv 8), Bow Knight ×5 (Lv 6), Conqueror ×1 (Lv 25)",
+   "watch": "None",
+   "later": "Turns 4 to 7: 8 each. Turn 8: 16",
+   "drops": "[Sol](db:items/item-sol), [Silver Bow](db:items/item-silver-bow), [Elixir](db:items/item-elixir), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Arcwind](db:items/item-arcwind), [Silver Sword](db:items/item-silver-sword)",
+   "chests": "None",
+   "shop": "[Silver Sword](db:items/item-silver-sword), [Killing Edge](db:items/item-killing-edge), [Silver Bow](db:items/item-silver-bow), [Killer Bow](db:items/item-killer-bow), [Ruin](db:items/item-ruin)",
+   "merchant": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Bolganone](db:items/item-bolganone), [Spear](db:items/item-spear), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Fortify](db:items/item-fortify)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Walhart** (Conqueror Lv 25): HP 70 · Str 37 · Mag 15 · Skl 32 · Spd 31 · Lck 27 · Def 32 · Res 22. Sol. Skills: [Conquest](db:skills/skill-conquest), [Renewal](db:skills/skill-renewal), [Prescience](db:skills/skill-prescience), [Vantage+](db:skills/skill-vantage-plus)",
+     "enemies": "Paladin ×10 (Lv 5), General ×8 (Lv 5), Great Knight ×8 (Lv 5), Wyvern Lord ×6 (Lv 5), Bow Knight ×4 (Lv 5), Dark Knight ×3 (Lv 5), Conqueror ×1 (Lv 25)",
+     "watch": "[Beast Killer](db:items/item-beast-killer) ×1",
+     "later": "Turns 4, 6 and 8: 8 each. Turns 5 and 7: 4 each"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-20",
+   "name": "Chapter 20: The Sword or the Knee",
+   "firstSeen": "48-chapter-20",
+   "kind": "Story",
+   "win": "Defeat Walhart. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 19",
+   "boss": "**Walhart** (Conqueror Lv 25): HP 80 · Str 43 · Mag 20 · Skl 38 · Spd 37 · Lck 33 · Def 38 · Res 29. Wolf Berg, Bullion (L). Skills: [Conquest](db:skills/skill-conquest), [Aegis](db:skills/skill-aegis), [Prescience](db:skills/skill-prescience), [Pavise](db:skills/skill-pavise), [Rightful King](db:skills/skill-rightful-king). **Cervantes** (General Lv 10): HP 75 · Str 38 · Mag 0 · Skl 32 · Spd 20 · Lck 28 · Def 33 · Res 15. Tomahawk, Dracoshield. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Pavise](db:skills/skill-pavise), [Defense +2](db:skills/skill-defense-plus-2), [Hit Rate +10](db:skills/skill-hit-rate-plus-10). **Excellus** (Sage Lv 10): HP 60 · Str 5 · Mag 33 · Skl 29 · Spd 30 · Lck 26 · Def 17 · Res 26. Bolganone. Skills: [Focus](db:skills/skill-focus), [Tomefaire](db:skills/skill-tomefaire), [Magic +2](db:skills/skill-magic-plus-2), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "General ×16 (Lv 8 to 10), Sage ×12 (Lv 6 to 10), Hero ×8 (Lv 8), Warrior ×6 (Lv 8), Sniper ×4 (Lv 8), War Monk ×2 (Lv 6), Conqueror ×1 (Lv 25), Thief ×1 (Lv 20)",
+   "watch": "[Longbow](db:items/item-longbow) ×2",
+   "later": "Turn 4: 18 in the south",
+   "drops": "[Bullion (L)](db:items/item-bullion-l), [Dracoshield](db:items/item-dracoshield), [Elixir](db:items/item-elixir), [Bolganone](db:items/item-bolganone), [Longbow](db:items/item-longbow), [Physic](db:items/item-physic)",
+   "chests": "Chests: [Second Seal](db:items/item-second-seal), [Dragonstone+](db:items/item-dragonstone-plus), [Beaststone+](db:items/item-beaststone-plus), [Spirit Dust](db:items/item-spirit-dust)",
+   "shop": "[Silver Lance](db:items/item-silver-lance), [Killer Lance](db:items/item-killer-lance), [Silver Axe](db:items/item-silver-axe), [Killer Axe](db:items/item-killer-axe)",
+   "merchant": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Waste](db:items/item-waste), [Levin Sword](db:items/item-levin-sword), [Beast Killer](db:items/item-beast-killer), [Tomahawk](db:items/item-tomahawk), [Killer Bow](db:items/item-killer-bow)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Walhart** (Conqueror Lv 25): HP 70 · Str 37 · Mag 15 · Skl 32 · Spd 31 · Lck 27 · Def 32 · Res 22. Wolf Berg, Bullion (L), Elixir. Skills: [Conquest](db:skills/skill-conquest), [Renewal](db:skills/skill-renewal), [Prescience](db:skills/skill-prescience), [Vantage+](db:skills/skill-vantage-plus). **Cervantes** (General Lv 10): HP 63 · Str 37 · Mag 0 · Skl 30 · Spd 18 · Lck 26 · Def 30 · Res 15. Pugi, Dracoshield. Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Wrath](db:skills/skill-wrath), [Defense +2](db:skills/skill-defense-plus-2), [Pavise+](db:skills/skill-pavise-plus), [Hit Rate +10](db:skills/skill-hit-rate-plus-10). **Excellus** (Sage Lv 10): HP 53 · Str 4 · Mag 33 · Skl 26 · Spd 26 · Lck 21 · Def 14 · Res 24. Bolganone, Tornado, Catharsis. Skills: [Focus](db:skills/skill-focus), [Tomefaire](db:skills/skill-tomefaire), [Magic +2](db:skills/skill-magic-plus-2), [Aegis+](db:skills/skill-aegis-plus), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "General ×12 (Lv 6 to 10), Sage ×11 (Lv 5 to 10), Hero ×6 (Lv 6), Warrior ×6 (Lv 6), Sniper ×4 (Lv 6), Conqueror ×1 (Lv 25), Thief ×1 (Lv 20), Berserker ×1 (Lv 10), Great Knight ×1 (Lv 10), Falcon Knight ×1 (Lv 10), Swordmaster ×1 (Lv 10)",
+     "watch": "[Longbow](db:items/item-longbow) ×2, [Meteor](db:items/item-micaiahs-pyre) ×2, [Killer Axe](db:items/item-killer-axe) ×1, [Superior Edge](db:items/item-superior-edge) ×1, [Superior Lance](db:items/item-superior-lance) ×1, [Superior Axe](db:items/item-superior-axe) ×1, [Fenrir](db:items/item-aversas-night) ×1, [Brave Lance](db:items/item-brave-lance) ×1, [Shockstick](db:items/item-shockstick) ×1, [Tornado](db:items/item-celicas-gale) ×1",
+     "later": "Turn 6",
+     "drops": "[Bullion (L)](db:items/item-bullion-l) ×2, [Pugi](db:items/item-orsins-hatchet), [Dracoshield](db:items/item-dracoshield), [Elixir](db:items/item-elixir) ×2, [Longbow](db:items/item-longbow), [Killer Axe](db:items/item-killer-axe), [Superior Axe](db:items/item-superior-axe), [Catharsis](db:items/item-catharsis)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-21",
+   "name": "Chapter 21: Five Gemstones",
+   "firstSeen": "51-chapter-21",
+   "kind": "Story",
+   "win": "Defeat Algol. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "14",
+   "opens": "After Chapter 20",
+   "boss": "**Algol** (Berserker Lv 15): HP 80 · Str 45 · Mag 22 · Skl 25 · Spd 34 · Lck 24 · Def 21 · Res 14. Bolt Axe. Skills: [Gamble](db:skills/skill-gamble), [Wrath](db:skills/skill-wrath), [Axefaire](db:skills/skill-axefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Sorcerer ×14 (Lv 10), Berserker ×9 (Lv 10 to 15), Swordmaster ×7 (Lv 10), Assassin ×7 (Lv 10)",
+   "watch": "[Bolt Axe](db:items/item-bolt-axe) ×1, [Mire](db:items/item-mire) ×29, [Nosferatu](db:items/item-nosferatu) ×3, [Ruin](db:items/item-ruin) ×5, [Killer Bow](db:items/item-killer-bow) ×2, [Armorslayer](db:items/item-armorslayer) ×1",
+   "later": "Turns 2 to 13: 2 Sorcerers with Mire each. 4 more on turns 5 and 8 in the north-west, 6 and 9 in the centre, 7 and 9 in the boss hall",
+   "drops": "[Bolt Axe](db:items/item-bolt-axe), [Concoction](db:items/item-concoction), [Mire](db:items/item-mire), [Master Key](db:items/item-master-key) ×2, [Ruin](db:items/item-ruin)",
+   "chests": "Chests: [Secret Book](db:items/item-secret-book), [Noble Rapier](db:items/item-noble-rapier), [Fortify](db:items/item-fortify), [Bullion (L)](db:items/item-bullion-l)",
+   "shop": "[Javelin](db:items/item-javelin), [Hand Axe](db:items/item-hand-axe), [Arcfire](db:items/item-arcfire), [Arcthunder](db:items/item-arcthunder), [Arcwind](db:items/item-arcwind)",
+   "merchant": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Thoron](db:items/item-thoron), [Armorslayer](db:items/item-armorslayer), [Noble Rapier](db:items/item-noble-rapier), [Longbow](db:items/item-longbow), [Mire](db:items/item-mire)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Algol** (Berserker Lv 15): HP 68 · Str 36 · Mag 22 · Skl 26 · Spd 28 · Lck 18 · Def 18 · Res 11. Bolt Axe. Skills: [Gamble](db:skills/skill-gamble), [Wrath](db:skills/skill-wrath), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Axefaire](db:skills/skill-axefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Sorcerer ×14 (Lv 8), Berserker ×9 (Lv 8 to 15), Swordmaster ×7 (Lv 8), Assassin ×7 (Lv 8)",
+     "later": "Turns 5, 7, 8, 9 and 10, plus the Sorcerers with Mire"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-22",
+   "name": "Chapter 22: An Ill Presage",
+   "firstSeen": "53-chapter-22",
+   "kind": "Story",
+   "win": "Defeat Aversa. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "After Chapter 21",
+   "boss": "**Aversa** (Dark Flier Lv 16): HP 71 · Str 30 · Mag 40 · Skl 39 · Spd 42 · Lck 38 · Def 24 · Res 39. Goetia, Goddess Icon. Skills: [Shadowgift](db:skills/skill-shadowgift), [Galeforce](db:skills/skill-galeforce), [Speed +2](db:skills/skill-speed-plus-2), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Dark Flier ×1 (Lv 16), General ×1 (Lv 15), Bow Knight ×1 (Lv 15), Warrior ×1 (Lv 15), War Cleric ×1 (Lv 15), Sniper ×1 (Lv 15), Dark Knight ×1 (Lv 15), Paladin ×1 (Lv 15), Sage ×1 (Lv 15), Swordmaster ×1 (Lv 15), Sorcerer ×1 (Lv 15), Valkyrie ×1 (Lv 15), Assassin ×1 (Lv 15)",
+   "watch": "[Goetia](db:items/item-goetia) ×1, [Brave Lance](db:items/item-brave-lance) ×1, [Brave Bow](db:items/item-brave-bow) ×1, [Waste](db:items/item-waste) ×1, [Brave Sword](db:items/item-brave-sword) ×1",
+   "later": "None",
+   "drops": "[Goddess Icon](db:items/item-goddess-icon), [Helswath](db:items/item-helswath), [Recover](db:items/item-recover), [Yewfelle](db:items/item-yewfelle), [Gungnir](db:items/item-gungnir), [Balmung](db:items/item-balmung), [Valflame](db:items/item-valflame)",
+   "chests": "None",
+   "shop": "[Heal](db:items/item-heal), [Mend](db:items/item-mend), [Rescue](db:items/item-rescue), [Ward](db:items/item-ward), [Concoction](db:items/item-concoction)",
+   "merchant": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Bolganone](db:items/item-bolganone), [Killing Edge](db:items/item-killing-edge), [Spear](db:items/item-spear), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Aversa** (Dark Flier Lv 16): HP 55 · Str 25 · Mag 35 · Skl 28 · Spd 34 · Lck 29 · Def 17 · Res 32. Goetia, Goddess Icon. Skills: [Shadowgift](db:skills/skill-shadowgift), [Galeforce](db:skills/skill-galeforce), [Speed +2](db:skills/skill-speed-plus-2), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Vantage+](db:skills/skill-vantage-plus)",
+     "enemies": "Dark Flier ×1 (Lv 16), General ×1 (Lv 20), Bow Knight ×1 (Lv 20), Warrior ×1 (Lv 20), War Cleric ×1 (Lv 20), Sniper ×1 (Lv 20), Dark Knight ×1 (Lv 20), Paladin ×1 (Lv 20), Sage ×1 (Lv 20), Swordmaster ×1 (Lv 20), Sorcerer ×1 (Lv 20), Valkyrie ×1 (Lv 20), Assassin ×1 (Lv 20)",
+     "watch": "[Goetia](db:items/item-goetia) ×1",
+     "drops": "[Goddess Icon](db:items/item-goddess-icon), [Gáe Bolg](db:items/item-gae-bolg), [Mystletainn](db:items/item-mystletainn), [Helswath](db:items/item-helswath), [Valkyrie](db:items/item-goddess-staff), [Yewfelle](db:items/item-yewfelle), [Mjölnir](db:items/item-mjolnir), [Gungnir](db:items/item-gungnir), [Forseti](db:items/item-forseti), [Balmung](db:items/item-balmung), [Book of Naga](db:items/item-book-of-naga), [Valflame](db:items/item-valflame), [Tyrfing](db:items/item-tyrfing)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-23",
+   "name": "Chapter 23: Invisible Ties",
+   "firstSeen": "55-chapter-23",
+   "kind": "Story",
+   "win": "Defeat Validar, then every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "15. Chrom and Robin start alone in the north-west",
+   "opens": "After Chapter 22",
+   "boss": "**Validar** (Sorcerer Lv 5): HP 39 · Str 5 · Mag 21 · Skl 15 · Spd 13 · Lck 12 · Def 15 · Res 12. Grima's Truth. No skills. **Validar** (Sorcerer Lv 18): HP 80 · Str 6 · Mag 44 · Skl 33 · Spd 31 · Lck 29 · Def 34 · Res 34. Grima's Truth, Talisman. Skills: [Anathema](db:skills/skill-anathema), [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Rightful King](db:skills/skill-rightful-king), [Renewal](db:skills/skill-renewal)",
+   "enemies": "Berserker ×11 (Lv 12), Sorcerer ×9 (Lv 5 to 12), Assassin ×7 (Lv 12), General ×7 (Lv 12), Hero ×7 (Lv 12)",
+   "watch": "[Ruin](db:items/item-ruin) ×5, [Nosferatu](db:items/item-nosferatu) ×1, [Wyrmslayer](db:items/item-wyrmslayer) ×1, [Killing Edge](db:items/item-killing-edge) ×1, [Killer Bow](db:items/item-killer-bow) ×1",
+   "later": "After the first win: Validar again. Turn 4: 3. Turns 5 and 6: 6 each",
+   "drops": "[Arcfire](db:items/item-arcfire), [Wyrmslayer](db:items/item-wyrmslayer), [Silver Bow](db:items/item-silver-bow), [Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Talisman](db:items/item-talisman), [Silver Axe](db:items/item-silver-axe)",
+   "chests": "None",
+   "shop": "[Dragonstone+](db:items/item-dragonstone-plus), [Beaststone+](db:items/item-beaststone-plus), [Physic](db:items/item-physic), [Recover](db:items/item-recover), [Elixir](db:items/item-elixir)",
+   "merchant": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Rexcalibur](db:items/item-rexcalibur), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Longbow](db:items/item-longbow), [Fortify](db:items/item-fortify)",
+   "reward": "[Basilio](db:units/unit-basilio) and [Flavia](db:units/unit-flavia) join",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat Validar twice",
+     "boss": "**Validar** (Sorcerer Lv 5): HP 38 · Str 3 · Mag 24 · Skl 15 · Spd 16 · Lck 13 · Def 13 · Res 13. Grima's Truth. No skills. **Validar** (Sorcerer Lv 18): HP 60 · Str 4 · Mag 35 · Skl 26 · Spd 28 · Lck 22 · Def 26 · Res 28. Grima's Truth, Talisman. Skills: [Anathema](db:skills/skill-anathema), [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Rightful King](db:skills/skill-rightful-king), [Renewal](db:skills/skill-renewal)",
+     "enemies": "Berserker ×11 (Lv 10), Sorcerer ×9 (Lv 5 to 10), Assassin ×7 (Lv 10), General ×7 (Lv 10), Hero ×7 (Lv 10)",
+     "watch": "[Ruin](db:items/item-ruin) ×5, [Nosferatu](db:items/item-nosferatu) ×4, [Killing Edge](db:items/item-killing-edge) ×1, [Killer Bow](db:items/item-killer-bow) ×1, [Mire](db:items/item-mire) ×3",
+     "later": "After the first win: Validar again. Turn 4: 3. Turn 6: 6. Turns 7 to 9: 3 each",
+     "drops": "[Arcfire](db:items/item-arcfire), [Silver Bow](db:items/item-silver-bow), [Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Talisman](db:items/item-talisman)"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-24",
+   "name": "Chapter 24: Awakening",
+   "firstSeen": "58-chapter-24",
+   "kind": "Story",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 23",
+   "boss": "**Risen Chief** (Great Knight Lv 18): HP 80 · Str 42 · Mag 4 · Skl 31 · Spd 29 · Lck 28 · Def 38 · Res 17. Tomahawk, Bullion (M). Skills: [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Luna](db:skills/skill-luna), [Defense +2](db:skills/skill-defense-plus-2), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+   "enemies": "Wyvern Lord ×11 (Lv 14), Great Knight ×7 (Lv 14 to 18), Paladin ×5 (Lv 14), Valkyrie ×5 (Lv 14), Bow Knight ×2 (Lv 14)",
+   "watch": "None",
+   "later": "Turns 2 to 5: 18 in all, from the forts",
+   "drops": "[Bullion (M)](db:items/item-bullion-m), [Elixir](db:items/item-elixir), [Thoron](db:items/item-thoron), [Spear](db:items/item-spear), [Tomahawk](db:items/item-tomahawk)",
+   "chests": "None",
+   "shop": "[Bolganone](db:items/item-bolganone), [Thoron](db:items/item-thoron), [Rexcalibur](db:items/item-rexcalibur), [Waste](db:items/item-waste)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "[Exalted Falchion](db:items/item-exalted-falchion)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat the Risen Chief. The map ends at once",
+     "boss": "**Risen Chief** (Great Knight Lv 18): HP 65 · Str 34 · Mag 4 · Skl 28 · Spd 24 · Lck 25 · Def 31 · Res 18. Tomahawk, Bullion (M). Skills: [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Luna](db:skills/skill-luna), [Defense +2](db:skills/skill-defense-plus-2), [Vengeance](db:skills/skill-vengeance), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+     "enemies": "Wyvern Lord ×8 (Lv 12), Great Knight ×6 (Lv 12 to 18), Paladin ×5 (Lv 12), Valkyrie ×5 (Lv 12), Bow Knight ×2 (Lv 12)",
+     "watch": "[Tornado](db:items/item-celicas-gale) ×1",
+     "later": "Turns 2 to 5, from the forts"
+    }
+   }
+  },
+  {
+   "id": "map-chapter-25",
+   "name": "Chapter 25: To Slay a God",
+   "firstSeen": "60-chapter-25",
+   "kind": "Story",
+   "win": "Defeat Aversa. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 24",
+   "boss": "**Aversa** (Dark Flier Lv 20): HP 79 · Str 33 · Mag 43 · Skl 42 · Spd 43 · Lck 43 · Def 30 · Res 41. Goetia. Skills: [Shadowgift](db:skills/skill-shadowgift), [Galeforce](db:skills/skill-galeforce), [Speed +2](db:skills/skill-speed-plus-2), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+   "enemies": "Dark Flier ×7 (Lv 16 to 20), Griffon Rider ×6 (Lv 16), General ×6 (Lv 16), Swordmaster ×5 (Lv 16), Sorcerer ×4 (Lv 16), Trickster ×4 (Lv 16), Berserker ×3 (Lv 16), Warrior ×2 (Lv 16), Sage ×2 (Lv 16)",
+   "watch": "[Goetia](db:items/item-goetia) ×1, [Mire](db:items/item-mire) ×4, [Levin Sword](db:items/item-levin-sword) ×3, [Killing Edge](db:items/item-killing-edge) ×1, [Killer Lance](db:items/item-killer-lance) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Hammer](db:items/item-hammer) ×1, [Ruin](db:items/item-ruin) ×1, [Waste](db:items/item-waste) ×3",
+   "later": "Turns 3 to 8: 46 in all",
+   "drops": "[Goetia](db:items/item-goetia), [Levin Sword](db:items/item-levin-sword), [Physic](db:items/item-physic)",
+   "chests": "None",
+   "shop": "[Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Reeking Box](db:items/item-reeking-box)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Aversa** (Dark Flier Lv 20): HP 55 · Str 26 · Mag 35 · Skl 30 · Spd 35 · Lck 30 · Def 24 · Res 35. Goetia. Skills: [Shadowgift](db:skills/skill-shadowgift), [Galeforce](db:skills/skill-galeforce), [Speed +2](db:skills/skill-speed-plus-2), [Vantage+](db:skills/skill-vantage-plus), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+     "enemies": "Dark Flier ×7 (Lv 15 to 20), General ×7 (Lv 15), Griffon Rider ×6 (Lv 15), Swordmaster ×6 (Lv 15), Sorcerer ×4 (Lv 15), Trickster ×4 (Lv 15), Berserker ×4 (Lv 15), Warrior ×2 (Lv 15), Sage ×2 (Lv 15)",
+     "watch": "[Goetia](db:items/item-goetia) ×1, [Mire](db:items/item-mire) ×4, [Waste](db:items/item-waste) ×7, [Levin Sword](db:items/item-levin-sword) ×3, [Killing Edge](db:items/item-killing-edge) ×1, [Killer Lance](db:items/item-killer-lance) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Hammer](db:items/item-hammer) ×1, [Brave Sword](db:items/item-brave-sword) ×1, [Ruin](db:items/item-ruin) ×1, [Fenrir](db:items/item-aversas-night) ×4",
+     "later": "Turns 5, 7 to 12, 14 and 16",
+     "drops": "[Goetia](db:items/item-goetia), [Levin Sword](db:items/item-levin-sword), [Physic](db:items/item-physic), [Catharsis](db:items/item-catharsis)"
+    }
+   }
+  },
+  {
+   "id": "map-endgame",
+   "name": "Endgame: Grima",
+   "firstSeen": "76-endgame",
+   "kind": "Story",
+   "win": "Defeat Grima. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "16",
+   "opens": "After Chapter 25",
+   "boss": "**Grima** (Grima Lv 30): HP 99 · Str 50 · Mag 40 · Skl 50 · Spd 45 · Lck 45 · Def 50 · Res 50. Expiration. Skills: [Dragonskin](db:skills/skill-dragonskin), [Anathema](db:skills/skill-anathema), [Ignis](db:skills/skill-ignis), [Pavise](db:skills/skill-pavise), [Rightful God](db:skills/skill-rightful-god)",
+   "enemies": "General ×6 (Lv 20), Berserker ×5 (Lv 20), Paladin ×2 (Lv 20), Great Knight ×2 (Lv 20), Grima ×1 (Lv 30), Sniper ×1 (Lv 20), Assassin ×1 (Lv 20), Griffon Rider ×1 (Lv 20), Hero ×1 (Lv 20), Bow Knight ×1 (Lv 20), War Monk ×1 (Lv 20), Swordmaster ×1 (Lv 20), Wyvern Lord ×1 (Lv 20), Trickster ×1 (Lv 20), Warrior ×1 (Lv 20), Dark Flier ×1 (Lv 20), Sorcerer ×1 (Lv 20), Valkyrie ×1 (Lv 20), Sage ×1 (Lv 20), Dark Knight ×1 (Lv 20), Falcon Knight ×1 (Lv 20)",
+   "watch": "[Longbow](db:items/item-longbow) ×2, [Killing Edge](db:items/item-killing-edge) ×2, [Killer Bow](db:items/item-killer-bow) ×2, [Hammer](db:items/item-hammer) ×2, [Killer Axe](db:items/item-killer-axe) ×2, [Levin Sword](db:items/item-levin-sword) ×2, [Waste](db:items/item-waste) ×2, [Mire](db:items/item-mire) ×2, [Beast Killer](db:items/item-beast-killer) ×2",
+   "later": "From turn 2: 4 at a time, without end",
+   "drops": "None",
+   "chests": "None. No event tiles either",
+   "shop": "Nothing",
+   "merchant": "Nothing",
+   "reward": "The end of the story",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Grima** (Grima Lv 30): HP 88 · Str 41 · Mag 31 · Skl 25 · Spd 33 · Lck 33 · Def 30 · Res 27. Expiration. Skills: [Dragonskin](db:skills/skill-dragonskin), [Anathema](db:skills/skill-anathema), [Ignis](db:skills/skill-ignis), [Pavise](db:skills/skill-pavise), [Vantage+](db:skills/skill-vantage-plus)",
+     "enemies": "General ×6 (Lv 18), Berserker ×5 (Lv 18), Valkyrie ×4 (Lv 18 to 20), Paladin ×2 (Lv 18), Great Knight ×2 (Lv 18), Grima ×1 (Lv 30), Sniper ×1 (Lv 18), Assassin ×1 (Lv 18), Griffon Rider ×1 (Lv 18), Hero ×1 (Lv 18), Bow Knight ×1 (Lv 18), War Monk ×1 (Lv 18), Swordmaster ×1 (Lv 18), Wyvern Lord ×1 (Lv 18), Trickster ×1 (Lv 18), Warrior ×1 (Lv 18), Dark Flier ×1 (Lv 18), Sorcerer ×1 (Lv 18), Sage ×1 (Lv 18), Dark Knight ×1 (Lv 18), Falcon Knight ×1 (Lv 18)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-1",
+   "name": "Paralogue 1: Sickle to Sword",
+   "firstSeen": "04-paralogue-1@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat Roddick. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "8, plus Donnel",
+   "opens": "After Chapter 3",
+   "boss": "**Roddick** (Barbarian Lv 7): HP 43 · Str 19 · Mag 0 · Skl 11 · Spd 15 · Lck 7 · Def 5 · Res 1. Silver Axe, Short Axe. Skills: [Gamble](db:skills/skill-gamble)",
+   "enemies": "Barbarian ×12 (Lv 4 to 7), Archer ×7 (Lv 4), Thief ×3 (Lv 4)",
+   "watch": "[Hammer](db:items/item-hammer) ×1",
+   "later": "None",
+   "drops": "[Chest Key](db:items/item-chest-key) ×2, [Door Key](db:items/item-door-key)",
+   "chests": "Chests: [Killer Lance](db:items/item-killer-lance), [Rescue](db:items/item-rescue)",
+   "shop": "[Iron Sword](db:items/item-iron-sword), [Iron Lance](db:items/item-iron-lance), [Iron Axe](db:items/item-iron-axe), [Iron Bow](db:items/item-iron-bow)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elthunder](db:items/item-elthunder), [Wyrmslayer](db:items/item-wyrmslayer), [Rescue](db:items/item-rescue), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "[Donnel](db:units/unit-donnel) stays if he gained a level",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Roddick** (Barbarian Lv 7): HP 36 · Str 16 · Mag 0 · Skl 13 · Spd 10 · Lck 7 · Def 7 · Res 2. Silver Axe, Short Axe. Skills: [Gamble](db:skills/skill-gamble)",
+     "enemies": "Barbarian ×11 (Lv 4 to 7), Archer ×7 (Lv 4), Thief ×3 (Lv 4)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-2",
+   "name": "Paralogue 2: The Secret Seller",
+   "firstSeen": "08-paralogue-2@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "After Chapter 5",
+   "boss": "**Victor** (Berserker Lv 1): HP 52 · Str 23 · Mag 0 · Skl 11 · Spd 15 · Lck 5 · Def 7 · Res 2. Tomahawk, Goddess Icon. Skills: [Gamble](db:skills/skill-gamble), [Wrath](db:skills/skill-wrath)",
+   "enemies": "Barbarian ×14 (Lv 6), Archer ×5 (Lv 6), Mage ×3 (Lv 6), Berserker ×1 (Lv 1)",
+   "watch": "None",
+   "later": "None",
+   "drops": "[Goddess Icon](db:items/item-goddess-icon)",
+   "chests": "Village: [Physic](db:items/item-physic)",
+   "shop": "[Javelin](db:items/item-javelin), [Hand Axe](db:items/item-hand-axe), [Fire](db:items/item-fire), [Thunder](db:items/item-thunder), [Wind](db:items/item-wind)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Elwind](db:items/item-elwind), [Hammer](db:items/item-hammer), [Physic](db:items/item-physic), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Victor** (Berserker Lv 1): HP 44 · Str 17 · Mag 0 · Skl 14 · Spd 11 · Lck 2 · Def 7 · Res 1. Short Axe, Tomahawk, Goddess Icon. Skills: [Gamble](db:skills/skill-gamble), [Wrath](db:skills/skill-wrath)",
+     "enemies": "Barbarian ×14 (Lv 6), Archer ×5 (Lv 6), Mage ×2 (Lv 6), Berserker ×1 (Lv 1)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-3",
+   "name": "Paralogue 3: A Strangled Peace",
+   "firstSeen": "12-paralogue-3@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "After Chapter 7",
+   "boss": "**Risen Chief** (Soldier Lv 12): HP 47 · Str 17 · Mag 0 · Skl 17 · Spd 17 · Lck 14 · Def 8 · Res 4. Silver Lance, Elixir. Skills: [Underdog](db:skills/skill-underdog)",
+   "enemies": "Fighter ×7 (Lv 8), Archer ×4 (Lv 8), Knight ×4 (Lv 8), Mercenary ×3 (Lv 6), Pegasus Knight ×3 (Lv 6), Soldier ×1 (Lv 12)",
+   "watch": "None",
+   "later": "None",
+   "drops": "[Elixir](db:items/item-elixir)",
+   "chests": "Village: [Blessed Bow](db:items/item-blessed-bow). For villagers who live: 1 [Seraph Robe](db:items/item-seraph-robe), 2 [Log](db:items/item-log), 3 [Ladle](db:items/item-ladle)",
+   "shop": "[Heal](db:items/item-heal), [Mend](db:items/item-mend), [Vulnerary](db:items/item-vulnerary), [Concoction](db:items/item-concoction)",
+   "merchant": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow), [Nosferatu](db:items/item-nosferatu), [Beast Killer](db:items/item-beast-killer), [Elixir](db:items/item-elixir), [Master Seal](db:items/item-master-seal), [Second Seal](db:items/item-second-seal)",
+   "reward": "Nothing more",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen Chief** (Soldier Lv 12): HP 42 · Str 15 · Mag 0 · Skl 15 · Spd 15 · Lck 10 · Def 8 · Res 4. Silver Lance, Elixir. Skills: [Underdog](db:skills/skill-underdog)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-4",
+   "name": "Paralogue 4: Anna the Merchant",
+   "firstSeen": "15-paralogue-4@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "After Chapter 9",
+   "boss": "**Vincent** (Berserker Lv 3): HP 57 · Str 26 · Mag 0 · Skl 15 · Spd 20 · Lck 5 · Def 11 · Res 4. Tomahawk, Talisman. Skills: [Wrath](db:skills/skill-wrath), [Axefaire](db:skills/skill-axefaire)",
+   "enemies": "Mage ×10 (Lv 10), Barbarian ×9 (Lv 10), Myrmidon ×8 (Lv 10), Archer ×5 (Lv 10), Berserker ×1 (Lv 3), Thief ×1 (Lv 6)",
+   "watch": "None",
+   "later": "None",
+   "drops": "[Talisman](db:items/item-talisman)",
+   "chests": "Chests: [Bullion (L)](db:items/item-bullion-l), [Killing Edge](db:items/item-killing-edge), [Arms Scroll](db:items/item-arms-scroll), [Mend](db:items/item-mend)",
+   "shop": "[Steel Sword](db:items/item-steel-sword), [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Steel Bow](db:items/item-steel-bow)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcthunder](db:items/item-arcthunder), [Ruin](db:items/item-ruin), [Short Spear](db:items/item-short-spear), [Short Axe](db:items/item-short-axe), [Elixir](db:items/item-elixir)",
+   "reward": "Can join: [Anna](db:units/unit-anna)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Vincent** (Berserker Lv 3): HP 49 · Str 20 · Mag 0 · Skl 18 · Spd 16 · Lck 2 · Def 11 · Res 3. Short Axe, Tomahawk, Talisman. Skills: [Wrath](db:skills/skill-wrath), [Axefaire](db:skills/skill-axefaire)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-5",
+   "name": "Paralogue 5: Scion of Legend",
+   "firstSeen": "27-paralogue-5@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Lissa married and Chapter 13 cleared. Reached after Chapter 14, or once Paralogues 9 and 10 are open",
+   "boss": "**Gecko** (Assassin Lv 10): HP 59 · Str 29 · Mag 0 · Skl 35 · Spd 34 · Lck 19 · Def 17 · Res 7. Silver Sword, Silver Bow, Second Seal. Skills: [Vantage](db:skills/skill-vantage), [Pass](db:skills/skill-pass)",
+   "enemies": "Assassin ×6 (Lv 3 to 10), Wyvern Rider ×6 (Lv 20), Barbarian ×5 (Lv 20), Dark Mage ×4 (Lv 20), Berserker ×4 (Lv 3), Myrmidon ×4 (Lv 20)",
+   "watch": "[Ruin](db:items/item-ruin) ×1, [Nosferatu](db:items/item-nosferatu) ×1",
+   "later": "None",
+   "drops": "[Second Seal](db:items/item-second-seal)",
+   "chests": "From the sages: [Elixir](db:items/item-elixir), [Spirit Dust](db:items/item-spirit-dust), and [Missiletainn](db:items/item-missiletainn) if Owain is the one to call. Anyone else gets a [Speed Tonic](db:items/item-speed-tonic) instead",
+   "shop": "[Iron Sword](db:items/item-iron-sword), [Steel Sword](db:items/item-steel-sword), [Silver Sword](db:items/item-silver-sword), [Killing Edge](db:items/item-killing-edge)",
+   "merchant": "[Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcfire](db:items/item-arcfire), [Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Thoron](db:items/item-thoron)",
+   "reward": "Can join: [Owain](db:units/unit-owain)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Gecko** (Assassin Lv 6): HP 50 · Str 21 · Mag 0 · Skl 27 · Spd 28 · Lck 17 · Def 15 · Res 16. Silver Sword, Silver Bow, Second Seal. Skills: [Vantage](db:skills/skill-vantage), [Pass](db:skills/skill-pass)",
+     "enemies": "Assassin ×6 (Lv 1 to 6), Wyvern Rider ×6 (Lv 16), Barbarian ×5 (Lv 16), Dark Mage ×4 (Lv 16), Berserker ×4 (Lv 1), Myrmidon ×4 (Lv 16)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-6",
+   "name": "Paralogue 6: A Man for Flowers",
+   "firstSeen": "42-paralogue-6@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Olivia married and Chapter 13 cleared. Reached after Chapter 14, or once Paralogue 12 is open",
+   "boss": "**Jamil** (Assassin Lv 15): HP 68 · Str 33 · Mag 0 · Skl 41 · Spd 38 · Lck 22 · Def 20 · Res 12. Silver Sword, Silver Bow, Master Seal. Skills: [Avoid +10](db:skills/skill-avoid-plus-10), [Pass](db:skills/skill-pass), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Assassin ×9 (Lv 8 to 15), General ×8 (Lv 8), Dark Flier ×7 (Lv 8), Griffon Rider ×7 (Lv 8), Sorcerer ×7 (Lv 8)",
+   "watch": "[Ruin](db:items/item-ruin) ×2, [Nosferatu](db:items/item-nosferatu) ×2, [Waste](db:items/item-waste) ×1",
+   "later": "None",
+   "drops": "[Master Seal](db:items/item-master-seal), [Door Key](db:items/item-door-key)",
+   "chests": "For Inigo’s kills: 1 [Elixir](db:items/item-elixir), 2 [Killing Edge](db:items/item-killing-edge), 3 [Speedwing](db:items/item-speedwing), 4 [Bullion (M)](db:items/item-bullion-m), 5 [Hammerne](db:items/item-hammerne)",
+   "shop": "[Heal](db:items/item-heal), [Rescue](db:items/item-rescue), [Concoction](db:items/item-concoction), [Elixir](db:items/item-elixir), [Second Seal](db:items/item-second-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Levin Sword](db:items/item-levin-sword), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Can join: [Inigo](db:units/unit-inigo)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Jamil** (Assassin Lv 11): HP 55 · Str 25 · Mag 0 · Skl 32 · Spd 31 · Lck 19 · Def 16 · Res 20. Silver Sword, Silver Bow, Master Seal. Skills: [Avoid +10](db:skills/skill-avoid-plus-10), [Pass](db:skills/skill-pass), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Assassin ×9 (Lv 4 to 11), General ×8 (Lv 4), Dark Flier ×7 (Lv 4), Griffon Rider ×7 (Lv 4), Sorcerer ×7 (Lv 4)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-7",
+   "name": "Paralogue 7: Noble Lineage",
+   "firstSeen": "31-paralogue-7@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat Xalbador. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Maribelle married and Chapter 13 cleared. Reached after Chapter 15, or sooner with Paralogue 6 open",
+   "boss": "**Xalbador** (Hero Lv 12): HP 66 · Str 32 · Mag 1 · Skl 35 · Spd 33 · Lck 24 · Def 23 · Res 14. Tomahawk, Master Seal. Skills: [Patience](db:skills/skill-patience), [Sol](db:skills/skill-sol), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Sniper ×11 (Lv 5), Hero ×9 (Lv 5 to 12), Swordmaster ×9 (Lv 5), Paladin ×7 (Lv 5)",
+   "watch": "[Longbow](db:items/item-longbow) ×11",
+   "later": "None",
+   "drops": "[Master Seal](db:items/item-master-seal)",
+   "chests": "For villagers who live: 1 [Mend](db:items/item-mend), 2 [Blessed Lance](db:items/item-blessed-lance), 3 [Bullion (M)](db:items/item-bullion-m), 4 [Seraph Robe](db:items/item-seraph-robe), 5 [Fortify](db:items/item-fortify)",
+   "shop": "[Heal](db:items/item-heal), [Mend](db:items/item-mend), [Physic](db:items/item-physic), [Rescue](db:items/item-rescue), [Ward](db:items/item-ward)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Armorslayer](db:items/item-armorslayer), [Levin Sword](db:items/item-levin-sword), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Can join: [Brady](db:units/unit-brady)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Xalbador** (Hero Lv 8): HP 58 · Str 27 · Mag 0 · Skl 29 · Spd 26 · Lck 21 · Def 20 · Res 11. Tomahawk, Master Seal. Skills: [Patience](db:skills/skill-patience), [Sol](db:skills/skill-sol), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Sniper ×11 (Lv 1), Hero ×9 (Lv 1 to 8), Swordmaster ×9 (Lv 1), Paladin ×7 (Lv 1)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-8",
+   "name": "Paralogue 8: A Duel Disgraced",
+   "firstSeen": "25-paralogue-8@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Sully married and Chapter 13 cleared",
+   "boss": "**Cassius** (Sorcerer Lv 8): HP 67 · Str 2 · Mag 28 · Skl 20 · Spd 21 · Lck 19 · Def 22 · Res 24. Waste, Dracoshield. Skills: [Hex](db:skills/skill-hex), [Vengeance](db:skills/skill-vengeance)",
+   "enemies": "Archer ×8 (Lv 19), Knight ×7 (Lv 19), Dark Mage ×5 (Lv 19), Mercenary ×4 (Lv 19), Sorcerer ×2 (Lv 3 to 8), General ×1 (Lv 3)",
+   "watch": "[Waste](db:items/item-waste) ×2, [Ruin](db:items/item-ruin) ×2, [Nosferatu](db:items/item-nosferatu) ×3, [Longbow](db:items/item-longbow) ×1",
+   "later": "Turn 2: 4. Turn 3: 7. Turn 4: 4. Turn 5: 10",
+   "drops": "[Dracoshield](db:items/item-dracoshield), [Door Key](db:items/item-door-key)",
+   "chests": "Chests: [Short Spear](db:items/item-short-spear), [Bullion (M)](db:items/item-bullion-m)",
+   "shop": "[Physic](db:items/item-physic), [Elixir](db:items/item-elixir), [HP Tonic](db:items/item-hp-tonic), [Luck Tonic](db:items/item-luck-tonic), [Master Seal](db:items/item-master-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Wyrmslayer](db:items/item-wyrmslayer), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Can join: [Kjelle](db:units/unit-kjelle)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Cassius** (Sorcerer Lv 4): HP 54 · Str 0 · Mag 28 · Skl 17 · Spd 21 · Lck 15 · Def 18 · Res 23. Waste, Dracoshield. Skills: [Hex](db:skills/skill-hex), [Vengeance](db:skills/skill-vengeance)",
+     "enemies": "Archer ×8 (Lv 15), Knight ×7 (Lv 15), Dark Mage ×5 (Lv 15), Mercenary ×4 (Lv 15), Sorcerer ×2 (Lv 1 to 4), General ×1 (Lv 1)",
+     "later": "Turns 3 to 6"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-9",
+   "name": "Paralogue 9: Wings of Justice",
+   "firstSeen": "36-paralogue-9@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Sumia married and Chapter 13 cleared. Reached after Chapter 18, or sooner with Paralogue 5 or 10 open",
+   "boss": "**Ruger** (Trickster Lv 12): HP 59 · Str 27 · Mag 24 · Skl 34 · Spd 35 · Lck 21 · Def 14 · Res 19. Levin Sword, Bullion (L). Skills: [Lucky Seven](db:skills/skill-lucky-seven), [Movement +1](db:skills/skill-movement-plus-1)",
+   "enemies": "Hero ×10 (Lv 3), Sniper ×9 (Lv 3), Berserker ×7 (Lv 3), Trickster ×1 (Lv 12), Warrior ×1 (Lv 5), Great Knight ×1 (Lv 5), Sage ×1 (Lv 5), War Cleric ×1 (Lv 5)",
+   "watch": "[Levin Sword](db:items/item-levin-sword) ×1",
+   "later": "None",
+   "drops": "[Bullion (L)](db:items/item-bullion-l), [Elixir](db:items/item-elixir), [Second Seal](db:items/item-second-seal), [Arms Scroll](db:items/item-arms-scroll), [Physic](db:items/item-physic)",
+   "chests": "None",
+   "shop": "[Iron Lance](db:items/item-iron-lance), [Steel Lance](db:items/item-steel-lance), [Silver Lance](db:items/item-silver-lance), [Javelin](db:items/item-javelin), [Killer Lance](db:items/item-killer-lance)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Axe](db:items/item-silver-axe), [Silver Bow](db:items/item-silver-bow), [Arcthunder](db:items/item-arcthunder), [Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Bolganone](db:items/item-bolganone)",
+   "reward": "Can join: [Cynthia](db:units/unit-cynthia)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Ruger** (Trickster Lv 8): HP 50 · Str 22 · Mag 23 · Skl 23 · Spd 29 · Lck 17 · Def 12 · Res 22. Levin Sword, Bullion (L). Skills: [Lucky Seven](db:skills/skill-lucky-seven), [Movement +1](db:skills/skill-movement-plus-1)",
+     "enemies": "Hero ×10 (Lv 1), Sniper ×9 (Lv 1), Berserker ×7 (Lv 1), Trickster ×1 (Lv 8), Warrior ×1 (Lv 1), Great Knight ×1 (Lv 1), Sage ×1 (Lv 1), War Cleric ×1 (Lv 1)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-10",
+   "name": "Paralogue 10: Ambivalence",
+   "firstSeen": "35-paralogue-10@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat Nelson. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Cordelia married and Chapter 13 cleared",
+   "boss": "**Nelson** (Sage Lv 13): HP 55 · Str 1 · Mag 29 · Skl 24 · Spd 28 · Lck 24 · Def 16 · Res 24. Thoron, Talisman. Skills: [Focus](db:skills/skill-focus), [Tomefaire](db:skills/skill-tomefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Berserker ×15 (Lv 6), Sage ×7 (Lv 6 to 13), Assassin ×6 (Lv 6), Trickster ×6 (Lv 6), Villager ×1 (Lv 20)",
+   "watch": "[Hammer](db:items/item-hammer) ×1, [Killer Axe](db:items/item-killer-axe) ×2, [Levin Sword](db:items/item-levin-sword) ×7, [Killing Edge](db:items/item-killing-edge) ×1",
+   "later": "Turns 2, 3 and 4: 4 each. 8 more after Severa’s talk",
+   "drops": "[Talisman](db:items/item-talisman), [Master Key](db:items/item-master-key)",
+   "chests": "Chests: [Bullion (M)](db:items/item-bullion-m), [Levin Sword](db:items/item-levin-sword)",
+   "shop": "[Recover](db:items/item-recover), [Elixir](db:items/item-elixir), [Magic Tonic](db:items/item-magic-tonic), [Resistance Tonic](db:items/item-resistance-tonic), [Second Seal](db:items/item-second-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Wyrmslayer](db:items/item-wyrmslayer), [Levin Sword](db:items/item-levin-sword), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer)",
+   "reward": "Can join: [Severa](db:units/unit-severa)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Nelson** (Sage Lv 9): HP 47 · Str 0 · Mag 28 · Skl 21 · Spd 25 · Lck 19 · Def 14 · Res 22. Thoron, Talisman. Skills: [Focus](db:skills/skill-focus), [Tomefaire](db:skills/skill-tomefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Berserker ×15 (Lv 2), Sage ×7 (Lv 2 to 9), Assassin ×6 (Lv 2), Trickster ×6 (Lv 2), Villager ×1 (Lv 18)",
+     "later": "Turns 3 to 5"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-11",
+   "name": "Paralogue 11: Twin Wyverns",
+   "firstSeen": "40-paralogue-11@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Cherche married and Chapter 13 cleared. Reached after Chapter 16, or sooner with Paralogue 5 open",
+   "boss": "**Morristan** (Berserker Lv 15): HP 80 · Str 45 · Mag 0 · Skl 26 · Spd 33 · Lck 22 · Def 22 · Res 11. Tomahawk, Bullion (M). Skills: [Gamble](db:skills/skill-gamble), [Axefaire](db:skills/skill-axefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Wyvern Lord ×16 (Lv 8), Berserker ×9 (Lv 8 to 15), Sniper ×7 (Lv 8), Swordmaster ×7 (Lv 8)",
+   "watch": "None",
+   "later": "Turns 4 and 5: 6 Wyvern Lords each",
+   "drops": "[Bullion (M)](db:items/item-bullion-m)",
+   "chests": "For villagers who live: 1 [Wyrmslayer](db:items/item-wyrmslayer), 2 [Arms Scroll](db:items/item-arms-scroll), 3 [Recover](db:items/item-recover), 4 [Bullion (M)](db:items/item-bullion-m), 5 [Seraph Robe](db:items/item-seraph-robe)",
+   "shop": "[Iron Axe](db:items/item-iron-axe), [Steel Axe](db:items/item-steel-axe), [Silver Axe](db:items/item-silver-axe), [Hand Axe](db:items/item-hand-axe), [Killer Axe](db:items/item-killer-axe)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Bow](db:items/item-silver-bow), [Ruin](db:items/item-ruin), [Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Bolganone](db:items/item-bolganone)",
+   "reward": "Can join: [Gerome](db:units/unit-gerome)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Morristan** (Berserker Lv 11): HP 70 · Str 36 · Mag 0 · Skl 27 · Spd 27 · Lck 16 · Def 19 · Res 8. Tomahawk, Bullion (M). Skills: [Gamble](db:skills/skill-gamble), [Axefaire](db:skills/skill-axefaire), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Wyvern Lord ×16 (Lv 4), Berserker ×9 (Lv 4 to 11), Sniper ×7 (Lv 4), Swordmaster ×7 (Lv 4)",
+     "later": "Turns 4 and 6"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-12",
+   "name": "Paralogue 12: Disowned by Time",
+   "firstSeen": "24-paralogue-12@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat the Risen Chief. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Robin married and Chapter 13 cleared",
+   "boss": "**Risen Chief** (Griffon Rider Lv 10): HP 63 · Str 31 · Mag 0 · Skl 28 · Spd 29 · Lck 22 · Def 22 · Res 8. Tomahawk, Goddess Icon. Skills: [Tantivy](db:skills/skill-tantivy), [Lancebreaker](db:skills/skill-lancebreaker)",
+   "enemies": "Wyvern Rider ×10 (Lv 20), Myrmidon ×6 (Lv 20), Mage ×6 (Lv 20), Sage ×4 (Lv 3), Griffon Rider ×3 (Lv 3 to 10), Swordmaster ×3 (Lv 3), Thief ×2 (Lv 15)",
+   "watch": "None",
+   "later": "Turn 2: 1. Turns 4 and 5: 3 each. Turn 6: 4",
+   "drops": "[Goddess Icon](db:items/item-goddess-icon)",
+   "chests": "Chests: [Bullion (M)](db:items/item-bullion-m), [Fortify](db:items/item-fortify), [Second Seal](db:items/item-second-seal). After the win: [Naga's Tear](db:items/item-nagas-tear)",
+   "shop": "[Mend](db:items/item-mend), [Ward](db:items/item-ward), [Concoction](db:items/item-concoction), [Elixir](db:items/item-elixir), [Master Seal](db:items/item-master-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Wyrmslayer](db:items/item-wyrmslayer), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Can join: [Morgan](db:units/unit-morgan)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen Chief** (Griffon Rider Lv 6): HP 53 · Str 25 · Mag 3 · Skl 22 · Spd 24 · Lck 20 · Def 21 · Res 11. Tomahawk, Goddess Icon. Skills: [Tantivy](db:skills/skill-tantivy), [Lancebreaker](db:skills/skill-lancebreaker)",
+     "enemies": "Wyvern Rider ×10 (Lv 16), Myrmidon ×6 (Lv 16), Mage ×6 (Lv 16), Sage ×4 (Lv 1), Griffon Rider ×3 (Lv 1 to 6), Swordmaster ×3 (Lv 1), Thief ×2 (Lv 13)",
+     "later": "Turns 3, 5, 6 and 7"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-13",
+   "name": "Paralogue 13: Rival Bands",
+   "firstSeen": "33-paralogue-13@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Panne married and Chapter 13 cleared",
+   "boss": "**Gyral** (General Lv 13): HP 78 · Str 38 · Mag 0 · Skl 28 · Spd 20 · Lck 28 · Def 35 · Res 16. Tomahawk, Bullion (M). Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Pavise](db:skills/skill-pavise), [Hit Rate +10](db:skills/skill-hit-rate-plus-10). **Dalen** (Paladin Lv 13): HP 70 · Str 34 · Mag 1 · Skl 31 · Spd 32 · Lck 30 · Def 28 · Res 23. Spear, Bullion (M). Skills: [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Aegis](db:skills/skill-aegis), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "General ×6 (Lv 6 to 13), Paladin ×6 (Lv 6 to 13), Bow Knight ×3 (Lv 6), Swordmaster ×2 (Lv 6), Sage ×2 (Lv 6), Valkyrie ×2 (Lv 6)",
+   "watch": "None",
+   "later": "None. Both gangs are there from turn 1",
+   "drops": "[Bullion (M)](db:items/item-bullion-m) ×2",
+   "chests": "Villages: [Beast Killer](db:items/item-beast-killer), [Dracoshield](db:items/item-dracoshield), [Energy Drop](db:items/item-energy-drop), [Hammer](db:items/item-hammer)",
+   "shop": "[Beaststone](db:items/item-beaststone), [Concoction](db:items/item-concoction), [Skill Tonic](db:items/item-skill-tonic), [Speed Tonic](db:items/item-speed-tonic), [Master Seal](db:items/item-master-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Armorslayer](db:items/item-armorslayer), [Levin Sword](db:items/item-levin-sword), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "10,000 gold and every village if you side with neither gang. Can join: [Yarne](db:units/unit-yarne)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Gyral** (General Lv 9): HP 64 · Str 32 · Mag 0 · Skl 25 · Spd 18 · Lck 26 · Def 31 · Res 16. Tomahawk, Bullion (M). Skills: [Indoor Fighter](db:skills/skill-indoor-fighter), [Pavise](db:skills/skill-pavise), [Hit Rate +10](db:skills/skill-hit-rate-plus-10). **Dalen** (Paladin Lv 9): HP 57 · Str 27 · Mag 1 · Skl 26 · Spd 25 · Lck 27 · Def 23 · Res 19. Spear, Bullion (M). Skills: [Outdoor Fighter](db:skills/skill-outdoor-fighter), [Aegis](db:skills/skill-aegis), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "General ×6 (Lv 2 to 9), Paladin ×6 (Lv 2 to 9), Bow Knight ×3 (Lv 2), Swordmaster ×2 (Lv 2), Sage ×2 (Lv 2), Valkyrie ×2 (Lv 2)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-14",
+   "name": "Paralogue 14: Shadow in the Sands",
+   "firstSeen": "28-paralogue-14@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat Nombry. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Miriel married and Chapter 13 cleared",
+   "boss": "**Nombry** (Warrior Lv 10): HP 70 · Str 36 · Mag 0 · Skl 29 · Spd 23 · Lck 27 · Def 19 · Res 11. Silver Axe, Silver Bow, Master Seal. Skills: [Zeal](db:skills/skill-zeal), [Counter](db:skills/skill-counter)",
+   "enemies": "Falcon Knight ×6 (Lv 3), Warrior ×5 (Lv 3 to 10), Mage ×5 (Lv 20), Fighter ×4 (Lv 20), Pegasus Knight ×4 (Lv 20), Barbarian ×3 (Lv 20), Berserker ×2 (Lv 3)",
+   "watch": "None",
+   "later": "Only after a village is visited",
+   "drops": "[Master Seal](db:items/item-master-seal)",
+   "chests": "Villages: [Strength Tonic](db:items/item-strength-tonic), [Speedwing](db:items/item-speedwing), [Bullion (L)](db:items/item-bullion-l). Then the [Goddess Staff](db:items/item-goddess-staff)",
+   "shop": "[Elfire](db:items/item-elfire), [Elthunder](db:items/item-elthunder), [Elwind](db:items/item-elwind), [Flux](db:items/item-flux), [Nosferatu](db:items/item-nosferatu)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Wyrmslayer](db:items/item-wyrmslayer), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Can join: [Laurent](db:units/unit-laurent)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Nombry** (Warrior Lv 6): HP 55 · Str 26 · Mag 0 · Skl 26 · Spd 21 · Lck 23 · Def 19 · Res 9. Silver Axe, Silver Bow, Master Seal. Skills: [Zeal](db:skills/skill-zeal), [Counter](db:skills/skill-counter)",
+     "enemies": "Falcon Knight ×6 (Lv 1), Warrior ×5 (Lv 1 to 6), Mage ×5 (Lv 16), Fighter ×4 (Lv 16), Pegasus Knight ×4 (Lv 16), Barbarian ×3 (Lv 16), Berserker ×2 (Lv 1)",
+     "later": "None",
+     "chests": "Village: [Strength Tonic](db:items/item-strength-tonic). The later ones look out of reach",
+     "shop": "[Elfire](db:items/item-elfire), [Elthunder](db:items/item-elthunder), [Elwind](db:items/item-elwind), [Flux](db:items/item-flux)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-15",
+   "name": "Paralogue 15: A Shot from the Dark",
+   "firstSeen": "39-paralogue-15@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Tharja married and Chapter 13 cleared",
+   "boss": "**Ezra** (Bow Knight Lv 14): HP 70 · Str 30 · Mag 0 · Skl 34 · Spd 33 · Lck 23 · Def 22 · Res 12. Silver Bow, Silver Sword, Energy Drop. Skills: [Prescience](db:skills/skill-prescience), [Bowbreaker](db:skills/skill-bowbreaker), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Griffon Rider ×10 (Lv 7), Paladin ×9 (Lv 7), Falcon Knight ×9 (Lv 7), Bow Knight ×8 (Lv 7 to 14)",
+   "watch": "None",
+   "later": "None",
+   "drops": "[Energy Drop](db:items/item-energy-drop), [Master Seal](db:items/item-master-seal), [Bullion (M)](db:items/item-bullion-m)",
+   "chests": "None",
+   "shop": "[Iron Bow](db:items/item-iron-bow), [Steel Bow](db:items/item-steel-bow), [Silver Bow](db:items/item-silver-bow), [Killer Bow](db:items/item-killer-bow)",
+   "merchant": "[Silver Sword](db:items/item-silver-sword), [Silver Lance](db:items/item-silver-lance), [Silver Axe](db:items/item-silver-axe), [Arcwind](db:items/item-arcwind), [Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Rexcalibur](db:items/item-rexcalibur)",
+   "reward": "Can join: [Noire](db:units/unit-noire)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Ezra** (Bow Knight Lv 10): HP 55 · Str 22 · Mag 0 · Skl 28 · Spd 28 · Lck 20 · Def 19 · Res 16. Silver Bow, Silver Sword, Energy Drop. Skills: [Prescience](db:skills/skill-prescience), [Bowbreaker](db:skills/skill-bowbreaker), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Griffon Rider ×10 (Lv 3), Paladin ×9 (Lv 3), Falcon Knight ×9 (Lv 3), Bow Knight ×8 (Lv 3 to 10)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-16",
+   "name": "Paralogue 16: Daughter to Dragons",
+   "firstSeen": "46-paralogue-16@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat the Risen Chief. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "13",
+   "opens": "Nowi married and Chapter 13 cleared",
+   "boss": "**Risen Chief** (Sorcerer Lv 14): HP 71 · Str 2 · Mag 31 · Skl 22 · Spd 22 · Lck 21 · Def 26 · Res 29. Waste, Spirit Dust. Skills: [Anathema](db:skills/skill-anathema), [Vengeance](db:skills/skill-vengeance), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Sorcerer ×13 (Lv 7 to 14), Dark Knight ×12 (Lv 7), Warrior ×11 (Lv 7), General ×9 (Lv 7), Revenant ×2 (Lv 25), Entombed ×2 (Lv 25)",
+   "watch": "[Waste](db:items/item-waste) ×2, [Mire](db:items/item-mire) ×6, [Nosferatu](db:items/item-nosferatu) ×5, [Ruin](db:items/item-ruin) ×6",
+   "later": "None",
+   "drops": "[Spirit Dust](db:items/item-spirit-dust), [Door Key](db:items/item-door-key) ×3, [Chest Key](db:items/item-chest-key)",
+   "chests": "Chests: [Bullion (M)](db:items/item-bullion-m), [Recover](db:items/item-recover), [Second Seal](db:items/item-second-seal)",
+   "shop": "[Dragonstone](db:items/item-dragonstone), [Concoction](db:items/item-concoction), [Strength Tonic](db:items/item-strength-tonic), [Defense Tonic](db:items/item-defense-tonic), [Second Seal](db:items/item-second-seal)",
+   "merchant": "[Killing Edge](db:items/item-killing-edge), [Killer Lance](db:items/item-killer-lance), [Killer Axe](db:items/item-killer-axe), [Killer Bow](db:items/item-killer-bow), [Armorslayer](db:items/item-armorslayer), [Levin Sword](db:items/item-levin-sword), [Beast Killer](db:items/item-beast-killer), [Hammer](db:items/item-hammer), [Blessed Bow](db:items/item-blessed-bow)",
+   "reward": "Can join: [Nah](db:units/unit-nah)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen Chief** (Sorcerer Lv 10): HP 56 · Str 0 · Mag 31 · Skl 19 · Spd 22 · Lck 16 · Def 21 · Res 27. Waste, Spirit Dust. Skills: [Anathema](db:skills/skill-anathema), [Vengeance](db:skills/skill-vengeance), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Sorcerer ×13 (Lv 3 to 10), Dark Knight ×12 (Lv 3), Warrior ×11 (Lv 3), General ×9 (Lv 3), Revenant ×2 (Lv 20), Entombed ×2 (Lv 20)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-17",
+   "name": "Paralogue 17: The Threat of Silence",
+   "firstSeen": "43-paralogue-17@lunatic-plus",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "13, already placed around Tiki",
+   "opens": "After Chapter 18",
+   "boss": "**Risen Chief** (Griffon Rider Lv 12): HP 67 · Str 30 · Mag 0 · Skl 31 · Spd 30 · Lck 25 · Def 22 · Res 11. Tomahawk, Hammerne. Skills: [Tantivy](db:skills/skill-tantivy), [Lancebreaker](db:skills/skill-lancebreaker), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Griffon Rider ×5 (Lv 5 to 12), Falcon Knight ×3 (Lv 5), Wyvern Lord ×3 (Lv 5)",
+   "watch": "None",
+   "later": "Turn 2: 8. Turn 3: 10. Turn 4: 12. Turn 5: 14",
+   "drops": "[Hammerne](db:items/item-hammerne)",
+   "chests": "None",
+   "shop": "[Arcfire](db:items/item-arcfire), [Arcthunder](db:items/item-arcthunder), [Arcwind](db:items/item-arcwind), [Nosferatu](db:items/item-nosferatu), [Ruin](db:items/item-ruin)",
+   "merchant": "[Bolganone](db:items/item-bolganone), [Thoron](db:items/item-thoron), [Rexcalibur](db:items/item-rexcalibur), [Waste](db:items/item-waste), [Brave Sword](db:items/item-brave-sword), [Brave Lance](db:items/item-brave-lance), [Brave Axe](db:items/item-brave-axe), [Brave Bow](db:items/item-brave-bow), [Fortify](db:items/item-fortify)",
+   "reward": "Can join: [Tiki](db:units/unit-tiki)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "win": "Defeat the Risen Chief. The map ends at once",
+     "boss": "**Risen Chief** (Griffon Rider Lv 10): HP 57 · Str 24 · Mag 3 · Skl 25 · Spd 25 · Lck 23 · Def 21 · Res 14. Tomahawk, Hammerne. Skills: [Tantivy](db:skills/skill-tantivy), [Lancebreaker](db:skills/skill-lancebreaker), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+     "enemies": "Griffon Rider ×5 (Lv 3 to 10), Falcon Knight ×3 (Lv 3), Wyvern Lord ×3 (Lv 3)",
+     "later": "Turns 2 to 5",
+     "shop": "[Arcfire](db:items/item-arcfire), [Arcthunder](db:items/item-arcthunder), [Arcwind](db:items/item-arcwind), [Ruin](db:items/item-ruin)"
+    }
+   }
+  },
+  {
+   "id": "map-paralogue-18",
+   "name": "Paralogue 18: The Dead King's Lament",
+   "firstSeen": "60a-paralogues-18-20@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "kind": "Paralogue",
+   "win": "Defeat Zanth. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 25",
+   "boss": "**Zanth** (Berserker Lv 18): HP 70 · Str 40 · Mag 0 · Skl 32 · Spd 33 · Lck 22 · Def 23 · Res 14. Tomahawk, Bullion (L). Skills: [Wrath](db:skills/skill-wrath), [Axefaire](db:skills/skill-axefaire), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Hit Rate +10](db:skills/skill-hit-rate-plus-10)",
+   "enemies": "Wyvern Lord ×17 (Lv 18), Berserker ×10 (Lv 18), Assassin ×4 (Lv 18), Sage ×4 (Lv 18), Sniper ×4 (Lv 18)",
+   "watch": "[Hammer](db:items/item-hammer) ×1, [Longbow](db:items/item-longbow) ×4",
+   "later": "None",
+   "drops": "[Bullion (L)](db:items/item-bullion-l)",
+   "chests": "Village: [Seraph Robe](db:items/item-seraph-robe)",
+   "shop": "[Silver Axe](db:items/item-silver-axe), [Brave Axe](db:items/item-brave-axe), [Hammer](db:items/item-hammer), [Dragonstone+](db:items/item-dragonstone-plus), [Beaststone+](db:items/item-beaststone-plus)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Can join: [Gangrel](db:units/unit-gangrel)"
+  },
+  {
+   "id": "map-paralogue-19",
+   "name": "Paralogue 19: Irreconcilable Paths",
+   "firstSeen": "60a-paralogues-18-20@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "kind": "Paralogue",
+   "win": "Defeat Walhart. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 25",
+   "boss": "**Walhart** (Conqueror Lv 30): HP 75 · Str 40 · Mag 18 · Skl 34 · Spd 33 · Lck 30 · Def 34 · Res 24. Wolf Berg, Elixir, Energy Drop, Dracoshield. Skills: [Conquest](db:skills/skill-conquest), [Renewal](db:skills/skill-renewal), [Prescience](db:skills/skill-prescience), [Vantage](db:skills/skill-vantage), [Luna](db:skills/skill-luna)",
+   "enemies": "Paladin ×11 (Lv 18), Bow Knight ×5 (Lv 18), Great Knight ×5 (Lv 18), Valkyrie ×4 (Lv 18), Dark Knight ×3 (Lv 18), Conqueror ×1 (Lv 30)",
+   "watch": "None",
+   "later": "Turn 4: 10, all over the map. Turn 5: 3 from the west edge, 3 from the south edge. Turn 6: 10",
+   "drops": "[Elixir](db:items/item-elixir), [Energy Drop](db:items/item-energy-drop), [Dracoshield](db:items/item-dracoshield)",
+   "chests": "None",
+   "shop": "[Silver Lance](db:items/item-silver-lance), [Brave Lance](db:items/item-brave-lance), [Beast Killer](db:items/item-beast-killer), [Blessed Lance](db:items/item-blessed-lance), [Thoron](db:items/item-thoron)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Can join: [Walhart](db:units/unit-walhart)"
+  },
+  {
+   "id": "map-paralogue-20",
+   "name": "Paralogue 20: A Hard Miracle",
+   "firstSeen": "60a-paralogues-18-20@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "kind": "Paralogue",
+   "win": "Defeat Ardri. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 25",
+   "boss": "**Ardri** (Sorcerer Lv 18): HP 60 · Str 0 · Mag 35 · Skl 26 · Spd 29 · Lck 24 · Def 29 · Res 33. Waste, Mire, Talisman. Skills: [Hex](db:skills/skill-hex), [Vengeance](db:skills/skill-vengeance), [Hit Rate +20](db:skills/skill-hit-rate-plus-20), [Tomebreaker](db:skills/skill-tomebreaker), [Anathema](db:skills/skill-anathema)",
+   "enemies": "Dark Flier ×14 (Lv 18), Dark Knight ×12 (Lv 18), Assassin ×9 (Lv 18), Sorcerer ×7 (Lv 18)",
+   "watch": "[Waste](db:items/item-waste) ×3, [Mire](db:items/item-mire) ×3, [Ruin](db:items/item-ruin) ×4",
+   "later": "None",
+   "drops": "[Talisman](db:items/item-talisman), [Bullion (M)](db:items/item-bullion-m)",
+   "chests": "Village: [Rescue](db:items/item-rescue). After the win: [Fortify](db:items/item-fortify), if Emmeryn lives",
+   "shop": "[Silver Bow](db:items/item-silver-bow), [Brave Bow](db:items/item-brave-bow), [Blessed Bow](db:items/item-blessed-bow), [Rexcalibur](db:items/item-rexcalibur), [Waste](db:items/item-waste)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Can join: [Emmeryn](db:units/unit-emmeryn)"
+  },
+  {
+   "id": "map-paralogue-21",
+   "name": "Paralogue 21: Ghost of a Blade",
+   "firstSeen": "60b-paralogues-21-23@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "kind": "Paralogue",
+   "win": "Defeat the Risen Chief. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 25",
+   "boss": "**Risen Chief** (Swordmaster Lv 18): HP 55 · Str 30 · Mag 2 · Skl 34 · Spd 36 · Lck 33 · Def 27 · Res 30. Sol Katti, Speedwing. Skills: [Vantage](db:skills/skill-vantage), [Swordfaire](db:skills/skill-swordfaire), [Avoid +10](db:skills/skill-avoid-plus-10), [Astra](db:skills/skill-astra), [Movement +1](db:skills/skill-movement-plus-1)",
+   "enemies": "Swordmaster ×14 (Lv 18), Assassin ×11 (Lv 18), Trickster ×8 (Lv 18), Hero ×7 (Lv 18)",
+   "watch": "[Levin Sword](db:items/item-levin-sword) ×8",
+   "later": "None",
+   "drops": "[Sol Katti](db:items/item-sol-katti), [Speedwing](db:items/item-speedwing)",
+   "chests": "None",
+   "shop": "[Silver Sword](db:items/item-silver-sword), [Brave Sword](db:items/item-brave-sword), [Armorslayer](db:items/item-armorslayer), [Wyrmslayer](db:items/item-wyrmslayer), [Bolganone](db:items/item-bolganone)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Can join: [Yen'fay](db:units/unit-yenfay)"
+  },
+  {
+   "id": "map-paralogue-22",
+   "name": "Paralogue 22: The Wellspring of Truth",
+   "firstSeen": "60b-paralogues-21-23@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "kind": "Paralogue",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "After Chapter 25",
+   "boss": "**Aversa** (Dark Flier Lv 20): HP 55 · Str 26 · Mag 35 · Skl 30 · Spd 35 · Lck 30 · Def 26 · Res 35. Bolganone, Nosferatu. Skills: [Shadowgift](db:skills/skill-shadowgift), [Speed +2](db:skills/skill-speed-plus-2), [Galeforce](db:skills/skill-galeforce), [Lifetaker](db:skills/skill-lifetaker), [Hit Rate +20](db:skills/skill-hit-rate-plus-20)",
+   "enemies": "Mirage ×15, copies of your own units. Aversa (Dark Flier Lv 20)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "After the win: [Spirit Dust](db:items/item-spirit-dust) and [Bullion (L)](db:items/item-bullion-l), if the friendly Aversa lives",
+   "shop": "[Physic](db:items/item-physic), [Recover](db:items/item-recover), [Rescue](db:items/item-rescue), [Ward](db:items/item-ward), [Elixir](db:items/item-elixir)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Can join: [Aversa](db:units/unit-aversa)"
+  },
+  {
+   "id": "map-paralogue-23",
+   "name": "Paralogue 23: The Radiant Hero",
+   "firstSeen": "60b-paralogues-21-23@lunatic-plus",
+   "when": "mod:rebalanced-awakening",
+   "kind": "Paralogue",
+   "win": "Defeat Priam. The map ends at once",
+   "lose": "Chrom or Robin falls",
+   "slots": "30",
+   "opens": "After Chapter 25",
+   "boss": "**Priam** (Hero Lv 20): HP 60 · Str 42 · Mag 35 · Skl 45 · Spd 42 · Lck 41 · Def 40 · Res 37. Ragnell, Naga's Tear, Bullion (L), Tornado, Fenrir. Skills: [Swordbreaker](db:skills/skill-swordbreaker), [Lancebreaker](db:skills/skill-lancebreaker), [Axebreaker](db:skills/skill-axebreaker), [Aether](db:skills/skill-aether), [Swordfaire](db:skills/skill-swordfaire)",
+   "enemies": "General ×9 (Lv 20), Swordmaster ×9 (Lv 20), Warrior ×9 (Lv 20), Sage ×9 (Lv 20), Hero ×7 (Lv 20), Sniper ×7 (Lv 20)",
+   "watch": "[Hammer](db:items/item-hammer) ×1, [Longbow](db:items/item-longbow) ×7, [Wyrmslayer](db:items/item-wyrmslayer) ×1, [Beast Killer](db:items/item-beast-killer) ×1",
+   "later": "None. All 50 enemies move from turn 1",
+   "drops": "[Naga's Tear](db:items/item-nagas-tear), [Bullion (L)](db:items/item-bullion-l), [Tornado](db:items/item-celicas-gale), [Fenrir](db:items/item-aversas-night)",
+   "chests": "None",
+   "shop": "[Noble Rapier](db:items/item-noble-rapier), [Levin Sword](db:items/item-levin-sword), [Short Spear](db:items/item-short-spear), [Short Axe](db:items/item-short-axe), [Longbow](db:items/item-longbow)",
+   "merchant": "[Hammerne](db:items/item-hammerne), [Seraph Robe](db:items/item-seraph-robe), [Energy Drop](db:items/item-energy-drop), [Spirit Dust](db:items/item-spirit-dust), [Secret Book](db:items/item-secret-book), [Speedwing](db:items/item-speedwing), [Goddess Icon](db:items/item-goddess-icon), [Dracoshield](db:items/item-dracoshield), [Talisman](db:items/item-talisman)",
+   "reward": "Can join: [Priam](db:units/unit-priam)"
+  },
+  {
+   "id": "map-champions-of-yore-1",
+   "name": "Champions of Yore 1",
+   "firstSeen": "11-champions-1@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "7",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Mage ×4 (Lv 7 to 8), Pegasus Knight ×2 (Lv 7), Myrmidon ×2 (Lv 7 to 8), Dark Mage ×1 (Lv 7), Troubadour ×1 (Lv 7)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "Two villages, one random item each",
+   "reward": "[Marth](db:units/unit-marth)"
+  },
+  {
+   "id": "map-champions-of-yore-2",
+   "name": "Champions of Yore 2",
+   "firstSeen": "16-champions-2@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "7, in two squads",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Mercenary ×3 (Lv 11 to 12), Cavalier ×2 (Lv 9 to 11), Thief ×2 (Lv 9 to 10), Lodestar ×1 (Lv 11), Myrmidon ×1 (Lv 10), Soldier ×1 (Lv 12)",
+   "watch": "[Armorslayer](db:items/item-armorslayer) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "Two villages, one random item each",
+   "reward": "[Roy](db:units/unit-roy)"
+  },
+  {
+   "id": "map-champions-of-yore-3",
+   "name": "Champions of Yore 3",
+   "firstSeen": "20-champions-3@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Mercenary ×3 (Lv 13 to 15), Myrmidon ×3 (Lv 11 to 13), Mage ×3 (Lv 15), Cavalier ×2 (Lv 10 to 14), Thief ×2 (Lv 10 to 11), Pegasus Knight ×2 (Lv 11 to 12), Dark Mage ×2 (Lv 10 to 12), Lodestar ×1 (Lv 13), Soldier ×1 (Lv 15), Troubadour ×1 (Lv 11)",
+   "watch": "[Armorslayer](db:items/item-armorslayer) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Ruin](db:items/item-ruin) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "Two villages, one random item each",
+   "reward": "[Micaiah](db:units/unit-micaiah), and [All Stats +2](db:items/item-all-stats-plus-2) every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Armorslayer](db:items/item-armorslayer) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Tornado](db:items/item-celicas-gale) ×1, [Ruin](db:items/item-ruin) ×1, [Meteor](db:items/item-micaiahs-pyre) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-the-golden-gaffe",
+   "name": "The Golden Gaffe",
+   "firstSeen": "06-outrealm-first",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None",
+   "enemies": "18 Risen, picked at random: Barbarian, Dark Mage and Thief (Lv 1 or 10), Berserker, Sorcerer and Trickster (Lv 5 or 20)",
+   "watch": "[Levin Sword](db:items/item-levin-sword) ×3, [Nosferatu](db:items/item-nosferatu) ×1, [Ruin](db:items/item-ruin) ×1, [Waste](db:items/item-waste) ×1",
+   "later": "None. Enemies run for the exits",
+   "drops": "None",
+   "chests": "None",
+   "reward": "1,000 to 7,000 gold per kill, about 72,000 in all"
+  },
+  {
+   "id": "map-exponential-growth",
+   "name": "EXPonential Growth",
+   "firstSeen": "06-outrealm-first",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "6",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None",
+   "enemies": "17 Entombed, at Lv 1, 10, 20 or 30",
+   "watch": "None",
+   "later": "None. Enemies run for the exits",
+   "drops": "None",
+   "chests": "None",
+   "reward": "A lot of EXP"
+  },
+  {
+   "id": "map-infinite-regalia",
+   "name": "Infinite Regalia",
+   "firstSeen": "49-infinite-regalia@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat Mus. The map ends at once, so open the chests first",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Mus** (General Lv 18): HP 72 · Str 36 · Mag 2 · Skl 30 · Spd 21 · Lck 25 · Def 35 · Res 18. Gradivus. Skills: [Defense +2](db:skills/skill-defense-plus-2), [Indoor Fighter](db:skills/skill-indoor-fighter), [Rally Defense](db:skills/skill-rally-defense), [Pavise](db:skills/skill-pavise)",
+   "enemies": "12 captains in many classes (Lv 18), Thief ×4 (Lv 20)",
+   "watch": "None",
+   "later": "None",
+   "drops": "None",
+   "chests": "Three chests. Each holds one of 31 legendary items, at even odds",
+   "reward": "[Eldigan](db:units/unit-eldigan), and one [Silver Card](db:items/item-silver-card) per file",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Mus** (General Lv 18): HP 70 · Str 35 · Mag 2 · Skl 30 · Spd 22 · Lck 29 · Def 32 · Res 18. Gradivus. Skills: [Defense +2](db:skills/skill-defense-plus-2), [Indoor Fighter](db:skills/skill-indoor-fighter), [Rally Defense](db:skills/skill-rally-defense), [Pavise](db:skills/skill-pavise)"
+    }
+   }
+  },
+  {
+   "id": "map-lost-bloodlines-1",
+   "name": "Lost Bloodlines 1",
+   "firstSeen": "52-bloodlines-1@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Myrmidon ×3 (Lv 17 to 20), Sage ×3 (Lv 1 to 3), Dark Mage ×2 (Lv 17), Troubadour ×2 (Lv 16), Sorcerer ×2 (Lv 4 to 5), Mage ×2 (Lv 16 to 19), Swordmaster ×2 (Lv 1 to 2), Knight ×1 (Lv 18), Archer ×1 (Lv 18), Paladin ×1 (Lv 4), Warrior ×1 (Lv 2), Dark Knight ×1 (Lv 1), Cavalier ×1 (Lv 19), General ×1 (Lv 4), Trickster ×1 (Lv 1)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×2, [Killer Bow](db:items/item-killer-bow) ×1, [Hammer](db:items/item-hammer) ×1, [Levin Sword](db:items/item-levin-sword) ×1",
+   "later": "None after turn 1",
+   "drops": "None",
+   "chests": "Two villages, one random item each",
+   "reward": "[Leif](db:units/unit-leif)"
+  },
+  {
+   "id": "map-lost-bloodlines-2",
+   "name": "Lost Bloodlines 2",
+   "firstSeen": "54-bloodlines-2@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12, in two squads",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Mage ×5 (Lv 16 to 20), Pegasus Knight ×3 (Lv 16 to 18), Swordmaster ×2 (Lv 1 to 3), Sorcerer ×2 (Lv 3 to 5), Lodestar ×2 (Lv 20 to 25), General ×2 (Lv 3 to 4), Sage ×1 (Lv 1), Manakete ×1 (Lv 20), Wyvern Lord ×1 (Lv 1), Hero ×1 (Lv 3), Great Knight ×1 (Lv 1), Dread Fighter ×1 (Lv 21), Archer ×1 (Lv 16), Mercenary ×1 (Lv 17), Myrmidon ×1 (Lv 19), Berserker ×1 (Lv 2)",
+   "watch": "[Killer Lance](db:items/item-killer-lance) ×1, [Killing Edge](db:items/item-killing-edge) ×1, [Armorslayer](db:items/item-armorslayer) ×1, [Waste](db:items/item-waste) ×1, [Killer Axe](db:items/item-killer-axe) ×1",
+   "later": "None after turn 1",
+   "drops": "None",
+   "chests": "Two villages, one random item each",
+   "reward": "[Alm](db:units/unit-alm), and a [Dread Scroll](db:items/item-dread-scroll) every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "enemies": "Mage ×5 (Lv 16 to 20), Pegasus Knight ×3 (Lv 16 to 18), Swordmaster ×2 (Lv 1 to 3), Sorcerer ×2 (Lv 3 to 5), Lodestar ×2 (Lv 20 to 25), General ×2 (Lv 3 to 4), Sage ×1 (Lv 1), Manakete ×1 (Lv 20), Wyvern Lord ×1 (Lv 1), Hero ×1 (Lv 3), Great Knight ×1 (Lv 1), Dance Fighter ×1 (Lv 21), Archer ×1 (Lv 16), Mercenary ×1 (Lv 17), Myrmidon ×1 (Lv 19), Berserker ×1 (Lv 2)",
+     "watch": "[Killer Lance](db:items/item-killer-lance) ×1, [Killing Edge](db:items/item-killing-edge) ×1, [Armorslayer](db:items/item-armorslayer) ×1, [Waste](db:items/item-waste) ×1, [Killer Axe](db:items/item-killer-axe) ×1, [Bolting](db:items/item-katarinas-bolt) ×1, [Tornado](db:items/item-celicas-gale) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-lost-bloodlines-3",
+   "name": "Lost Bloodlines 3",
+   "firstSeen": "57-bloodlines-3@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "15, in two squads",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Mage ×5 (Lv 16 to 20), Myrmidon ×5 (Lv 16 to 20), Sage ×4 (Lv 1 to 3), Sorcerer ×4 (Lv 3 to 5), Pegasus Knight ×3 (Lv 16 to 18), General ×3 (Lv 3 to 4), Wyvern Lord ×2 (Lv 1), Swordmaster ×2 (Lv 2 to 3), Lodestar ×2 (Lv 20 to 25), Dark Mage ×2 (Lv 17), Troubadour ×2 (Lv 16), Paladin ×2 (Lv 1 to 4), Manakete ×1 (Lv 20), Hero ×1 (Lv 3), Archer ×1 (Lv 16), Mercenary ×1 (Lv 17), Berserker ×1 (Lv 2), Dark Knight ×1 (Lv 3), Trickster ×1 (Lv 1)",
+   "watch": "[Killer Lance](db:items/item-killer-lance) ×1, [Killing Edge](db:items/item-killing-edge) ×1, [Goetia](db:items/item-goetia) ×2, [Armorslayer](db:items/item-armorslayer) ×1, [Waste](db:items/item-waste) ×1, [Killer Axe](db:items/item-killer-axe) ×1, [Nosferatu](db:items/item-nosferatu) ×2, [Brave Sword](db:items/item-brave-sword) ×2, [Levin Sword](db:items/item-levin-sword) ×1, [Killer Bow](db:items/item-killer-bow) ×1, [Hammer](db:items/item-hammer) ×1",
+   "later": "None after turn 1",
+   "drops": "None",
+   "chests": "Two villages, one random item each",
+   "reward": "[Seliph](db:units/unit-seliph), and [Paragon](db:items/item-paragon) every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Killer Lance](db:items/item-killer-lance) ×1, [Killing Edge](db:items/item-killing-edge) ×1, [Goetia](db:items/item-goetia) ×2, [Armorslayer](db:items/item-armorslayer) ×1, [Waste](db:items/item-waste) ×1, [Killer Axe](db:items/item-killer-axe) ×1, [Bolting](db:items/item-katarinas-bolt) ×1, [Nosferatu](db:items/item-nosferatu) ×2, [Brave Sword](db:items/item-brave-sword) ×2, [Levin Sword](db:items/item-levin-sword) ×1, [Killer Bow](db:items/item-killer-bow) ×1, [Hammer](db:items/item-hammer) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-smash-brethren-1",
+   "name": "Smash Brethren 1",
+   "firstSeen": "62-smash-1@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Sage ×4 (Lv 5 to 10), Swordmaster ×4 (Lv 3 to 8), General ×3 (Lv 5 to 10), Falcon Knight ×2 (Lv 6 to 7), Valkyrie ×1 (Lv 3), Great Knight ×1 (Lv 8), Paladin ×1 (Lv 8), Wyvern Lord ×1 (Lv 10), Hero ×1 (Lv 10), Sniper ×1 (Lv 3), Trickster ×1 (Lv 7)",
+   "watch": "[Killing Edge](db:items/item-killing-edge) ×1, [Levin Sword](db:items/item-levin-sword) ×1",
+   "later": "None. Rooms open over time",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Elincia](db:units/unit-elincia)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Killing Edge](db:items/item-killing-edge) ×1, [Levin Sword](db:items/item-levin-sword) ×1, [Meteor](db:items/item-micaiahs-pyre) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-smash-brethren-2",
+   "name": "Smash Brethren 2",
+   "firstSeen": "63-smash-2@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12, spread over five places",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Sage ×4 (Lv 3 to 10), Sorcerer ×4 (Lv 4 to 10), Paladin ×3 (Lv 7 to 9), General ×3 (Lv 4 to 10), Swordmaster ×3 (Lv 7 to 9), Sniper ×2 (Lv 3 to 8), Falcon Knight ×2 (Lv 4 to 5), War Cleric ×2 (Lv 5 to 8), Assassin ×2 (Lv 6 to 9), Valkyrie ×1 (Lv 8), Hero ×1 (Lv 9), Bride ×1 (Lv 23), War Monk ×1 (Lv 6), Great Knight ×1 (Lv 10)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×1, [Ruin](db:items/item-ruin) ×1, [Bolt Axe](db:items/item-bolt-axe) ×2, [Killing Edge](db:items/item-killing-edge) ×2, [Armorslayer](db:items/item-armorslayer) ×1, [Waste](db:items/item-waste) ×2, [Killer Bow](db:items/item-killer-bow) ×1, [Killer Axe](db:items/item-killer-axe) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Eirika](db:units/unit-eirika), and a [Wedding Bouquet](db:items/item-wedding-bouquet) every clear"
+  },
+  {
+   "id": "map-smash-brethren-3",
+   "name": "Smash Brethren 3",
+   "firstSeen": "66-smash-3@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "15",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Sage ×8 (Lv 3 to 10), Swordmaster ×8 (Lv 3 to 9), General ×6 (Lv 4 to 10), Falcon Knight ×4 (Lv 4 to 7), Sorcerer ×4 (Lv 4 to 10), Paladin ×4 (Lv 7 to 9), Sniper ×3 (Lv 3 to 8), Valkyrie ×2 (Lv 3 to 8), Hero ×2 (Lv 9 to 10), War Cleric ×2 (Lv 5 to 8), Assassin ×2 (Lv 6 to 9), Great Knight ×2 (Lv 8 to 10), War Monk ×1 (Lv 6), Wyvern Lord ×1 (Lv 10), Trickster ×1 (Lv 7)",
+   "watch": "[Nosferatu](db:items/item-nosferatu) ×1, [Ruin](db:items/item-ruin) ×1, [Brave Lance](db:items/item-brave-lance) ×5, [Brave Sword](db:items/item-brave-sword) ×2, [Bolt Axe](db:items/item-bolt-axe) ×2, [Killing Edge](db:items/item-killing-edge) ×3, [Goetia](db:items/item-goetia) ×2, [Killer Axe](db:items/item-killer-axe) ×1, [Brave Axe](db:items/item-brave-axe) ×1, [Levin Sword](db:items/item-levin-sword) ×1",
+   "later": "None. Rooms open over time",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Lyn](db:units/unit-lyn), and [Iote’s Shield](db:items/item-iotes-shield) every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Nosferatu](db:items/item-nosferatu) ×1, [Ruin](db:items/item-ruin) ×1, [Brave Lance](db:items/item-brave-lance) ×5, [Brave Sword](db:items/item-brave-sword) ×2, [Bolt Axe](db:items/item-bolt-axe) ×2, [Killing Edge](db:items/item-killing-edge) ×3, [Goetia](db:items/item-goetia) ×2, [Killer Axe](db:items/item-killer-axe) ×1, [Brave Axe](db:items/item-brave-axe) ×1, [Levin Sword](db:items/item-levin-sword) ×1, [Meteor](db:items/item-micaiahs-pyre) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-rogues-redeemers-1",
+   "name": "Rogues & Redeemers 1",
+   "firstSeen": "67-rogues-1@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Sorcerer ×7 (Lv 20), General ×4 (Lv 20), Sage ×4 (Lv 20), Wyvern Lord ×3 (Lv 20), Paladin ×3 (Lv 20), Swordmaster ×3 (Lv 20), Dark Knight ×2 (Lv 20), Hero ×1 (Lv 20), Valkyrie ×1 (Lv 20), Sniper ×1 (Lv 20), Assassin ×1 (Lv 20)",
+   "watch": "[Goetia](db:items/item-goetia) ×4, [Hammer](db:items/item-hammer) ×1, [Brave Lance](db:items/item-brave-lance) ×3, [Brave Sword](db:items/item-brave-sword) ×2, [Waste](db:items/item-waste) ×1, [Nosferatu](db:items/item-nosferatu) ×2, [Killing Edge](db:items/item-killing-edge) ×3, [Killer Bow](db:items/item-killer-bow) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Ephraim](db:units/unit-ephraim)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Goetia](db:items/item-goetia) ×4, [Hammer](db:items/item-hammer) ×1, [Brave Lance](db:items/item-brave-lance) ×3, [Brave Sword](db:items/item-brave-sword) ×2, [Waste](db:items/item-waste) ×1, [Nosferatu](db:items/item-nosferatu) ×2, [Killing Edge](db:items/item-killing-edge) ×3, [Bolting](db:items/item-katarinas-bolt) ×1, [Killer Bow](db:items/item-killer-bow) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-rogues-redeemers-2",
+   "name": "Rogues & Redeemers 2",
+   "firstSeen": "68-rogues-2@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Sage ×7 (Lv 20), Swordmaster ×5 (Lv 20), Hero ×3 (Lv 20), Paladin ×3 (Lv 20), Trickster ×2 (Lv 20), Falcon Knight ×2 (Lv 20), Sorcerer ×2 (Lv 20), Lodestar ×1 (Lv 30), Great Knight ×1 (Lv 20), Valkyrie ×1 (Lv 20), Sniper ×1 (Lv 20), Dark Knight ×1 (Lv 20), Assassin ×1 (Lv 20)",
+   "watch": "[Levin Sword](db:items/item-levin-sword) ×2, [Brave Sword](db:items/item-brave-sword) ×2, [Brave Lance](db:items/item-brave-lance) ×1, [Killer Lance](db:items/item-killer-lance) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Nosferatu](db:items/item-nosferatu) ×2, [Shockstick](db:items/item-shockstick) ×1, [Killing Edge](db:items/item-killing-edge) ×3, [Killer Bow](db:items/item-killer-bow) ×1",
+   "later": "None",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Celica](db:units/unit-celica)",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Levin Sword](db:items/item-levin-sword) ×2, [Brave Sword](db:items/item-brave-sword) ×2, [Brave Lance](db:items/item-brave-lance) ×1, [Killer Lance](db:items/item-killer-lance) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Tornado](db:items/item-celicas-gale) ×1, [Nosferatu](db:items/item-nosferatu) ×2, [Shockstick](db:items/item-shockstick) ×1, [Meteor](db:items/item-micaiahs-pyre) ×1, [Killing Edge](db:items/item-killing-edge) ×3, [Bolting](db:items/item-katarinas-bolt) ×1, [Killer Bow](db:items/item-killer-bow) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-rogues-redeemers-3",
+   "name": "Rogues & Redeemers 3",
+   "firstSeen": "69-rogues-3@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "20",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "None. Every enemy is a named hero",
+   "enemies": "Sage ×8 (Lv 20), Sorcerer ×8 (Lv 20), Swordmaster ×6 (Lv 20), Paladin ×5 (Lv 20), Hero ×4 (Lv 20), General ×4 (Lv 20), Wyvern Lord ×3 (Lv 20), Trickster ×2 (Lv 20), Falcon Knight ×2 (Lv 20), Valkyrie ×2 (Lv 20), Dark Knight ×2 (Lv 20), Lodestar ×1 (Lv 30), Great Knight ×1 (Lv 20), Sniper ×1 (Lv 20), Assassin ×1 (Lv 20)",
+   "watch": "[Levin Sword](db:items/item-levin-sword) ×2, [Brave Sword](db:items/item-brave-sword) ×4, [Brave Lance](db:items/item-brave-lance) ×4, [Killer Lance](db:items/item-killer-lance) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Nosferatu](db:items/item-nosferatu) ×3, [Shockstick](db:items/item-shockstick) ×1, [Goetia](db:items/item-goetia) ×4, [Hammer](db:items/item-hammer) ×1, [Waste](db:items/item-waste) ×1, [Killing Edge](db:items/item-killing-edge) ×3, [Killer Bow](db:items/item-killer-bow) ×1",
+   "later": "None. The waves stand on the map from the start",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Ike](db:units/unit-ike), and [Limit Breaker](db:items/item-limit-breaker) every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "watch": "[Levin Sword](db:items/item-levin-sword) ×2, [Brave Sword](db:items/item-brave-sword) ×4, [Brave Lance](db:items/item-brave-lance) ×4, [Killer Lance](db:items/item-killer-lance) ×1, [Beast Killer](db:items/item-beast-killer) ×1, [Tornado](db:items/item-celicas-gale) ×1, [Nosferatu](db:items/item-nosferatu) ×3, [Shockstick](db:items/item-shockstick) ×1, [Meteor](db:items/item-micaiahs-pyre) ×1, [Goetia](db:items/item-goetia) ×4, [Hammer](db:items/item-hammer) ×1, [Waste](db:items/item-waste) ×1, [Killing Edge](db:items/item-killing-edge) ×3, [Bolting](db:items/item-katarinas-bolt) ×1, [Killer Bow](db:items/item-killer-bow) ×1"
+    }
+   }
+  },
+  {
+   "id": "map-deaths-embrace",
+   "name": "Death's Embrace",
+   "firstSeen": "72-deaths-embrace@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Algol** (Berserker Lv 20): HP 80 · Str 50 · Mag 0 · Skl 35 · Spd 44 · Lck 28 · Def 34 · Res 30. Silver Axe. Skills: [Vengeance](db:skills/skill-vengeance), [Swordbreaker](db:skills/skill-swordbreaker), [Axefaire](db:skills/skill-axefaire), [Vantage](db:skills/skill-vantage), [Sol](db:skills/skill-sol). **Risen Chief** (Soldier Lv 20): HP 80 · Str 50 · Mag 10 · Skl 50 · Spd 50 · Lck 28 · Def 50 · Res 34. Brave Lance. Skills: [Vengeance](db:skills/skill-vengeance), [Counter](db:skills/skill-counter), [Lancefaire](db:skills/skill-lancefaire), [Axebreaker](db:skills/skill-axebreaker), [Luna](db:skills/skill-luna)",
+   "enemies": "Sniper ×9 (Lv 20), Assassin ×6 (Lv 20), Hero ×5 (Lv 20), Warrior ×5 (Lv 20), Berserker ×4 (Lv 20), Sorcerer ×4 (Lv 20), Swordmaster ×4 (Lv 20)",
+   "watch": "[Longbow](db:items/item-longbow) ×5, [Nosferatu](db:items/item-nosferatu) ×5, [Mire](db:items/item-mire) ×3, [Brave Lance](db:items/item-brave-lance) ×1",
+   "later": "Turns 2 to 7: 30 in all",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Est](db:units/unit-est), if Algol falls within 10 turns",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Algol** (Berserker Lv 20): HP 70 · Str 40 · Mag 0 · Skl 32 · Spd 33 · Lck 22 · Def 27 · Res 25. Silver Axe. Skills: [Vengeance](db:skills/skill-vengeance), [Swordbreaker](db:skills/skill-swordbreaker), [Axefaire](db:skills/skill-axefaire), [Vantage](db:skills/skill-vantage), [Sol](db:skills/skill-sol). **Risen Chief** (Soldier Lv 20): HP 60 · Str 51 · Mag 10 · Skl 49 · Spd 49 · Lck 24 · Def 51 · Res 37. Brave Lance. Skills: [Vengeance](db:skills/skill-vengeance), [Counter](db:skills/skill-counter), [Lancefaire](db:skills/skill-lancefaire), [Axebreaker](db:skills/skill-axebreaker), [Luna](db:skills/skill-luna)"
+    }
+   }
+  },
+  {
+   "id": "map-five-anna-firefight",
+   "name": "Five-Anna Firefight",
+   "firstSeen": "71-five-anna@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Risen** (Wyvern Lord Lv 20): HP 80 · Str 46 · Mag 25 · Skl 38 · Spd 38 · Lck 20 · Def 46 · Res 30. Hauteclere. Skills: [Swordbreaker](db:skills/skill-swordbreaker), [Bowbreaker](db:skills/skill-bowbreaker), [Renewal](db:skills/skill-renewal), [Anathema](db:skills/skill-anathema), [Vantage](db:skills/skill-vantage)",
+   "enemies": "General ×5 (Lv 20), Wyvern Lord ×4 (Lv 20), Dark Flier ×4 (Lv 20), Griffon Rider ×3 (Lv 20), Sniper ×2 (Lv 20), Falcon Knight ×1 (Lv 20)",
+   "watch": "[Mire](db:items/item-mire) ×2",
+   "later": "Turns 4 to 8: 38 in all",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Catria](db:units/unit-catria), if all five Annas live",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen** (Wyvern Lord Lv 20): HP 60 · Str 33 · Mag 25 · Skl 33 · Spd 29 · Lck 16 · Def 35 · Res 26. Hauteclere. Skills: [Swordbreaker](db:skills/skill-swordbreaker), [Bowbreaker](db:skills/skill-bowbreaker), [Renewal](db:skills/skill-renewal), [Anathema](db:skills/skill-anathema), [Vantage](db:skills/skill-vantage)"
+    }
+   }
+  },
+  {
+   "id": "map-roster-rescue",
+   "name": "Roster Rescue",
+   "firstSeen": "65-roster-rescue@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "14, in two rooms",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Risen** (Swordmaster Lv 20): HP 80 · Str 38 · Mag 17 · Skl 44 · Spd 46 · Lck 26 · Def 33 · Res 32. Brave Sword. Skills: [Astra](db:skills/skill-astra), [Luna](db:skills/skill-luna), [Tomebreaker](db:skills/skill-tomebreaker), [Swordfaire](db:skills/skill-swordfaire), [Lancebreaker](db:skills/skill-lancebreaker)",
+   "enemies": "General ×15 (Lv 20), Sniper ×8 (Lv 20), Swordmaster ×6 (Lv 20), War Monk ×6 (Lv 20), Revenant ×5 (Lv 18), Sage ×5 (Lv 20), Trickster ×3 (Lv 20)",
+   "watch": "[Brave Sword](db:items/item-brave-sword) ×1, [Longbow](db:items/item-longbow) ×10",
+   "later": "Turns 3 to 7. The last 2 Revenants come from turn 7 on",
+   "drops": "[Bullion (S)](db:items/item-bullion-s) ×7",
+   "chests": "Two chests, one random item each",
+   "reward": "[Palla](db:units/unit-palla), if none of the 7 Revenants escapes",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen** (Swordmaster Lv 20): HP 55 · Str 30 · Mag 17 · Skl 34 · Spd 36 · Lck 24 · Def 27 · Res 31. Brave Sword. Skills: [Astra](db:skills/skill-astra), [Luna](db:skills/skill-luna), [Tomebreaker](db:skills/skill-tomebreaker), [Swordfaire](db:skills/skill-swordfaire), [Lancebreaker](db:skills/skill-lancebreaker)"
+    }
+   }
+  },
+  {
+   "id": "map-harvest-scramble",
+   "name": "Harvest Scramble",
+   "firstSeen": "29-harvest-scramble@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Risen** (Entombed Lv 20): HP 80 · Str 16 · Mag 1 · Skl 46 · Spd 11 · Lck 65 · Def 9 · Res 4. Blighted Talons, Master Seal. Skills: [Vantage](db:skills/skill-vantage), [Vengeance](db:skills/skill-vengeance), [Counter](db:skills/skill-counter), [Renewal](db:skills/skill-renewal), [Miracle](db:skills/skill-miracle)",
+   "enemies": "Revenant ×20 (Lv 5), Entombed ×1 (Lv 20)",
+   "watch": "None",
+   "later": "Turns 5 and 8: 4 Revenants each",
+   "drops": "[Master Seal](db:items/item-master-seal)",
+   "chests": "None. 18 event tiles",
+   "reward": "The drops, every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen** (Entombed Lv 20): HP 80 · Str 5 · Mag 0 · Skl 20 · Spd 0 · Lck 20 · Def 0 · Res 0. Blighted Talons, Master Seal. Skills: [Vantage](db:skills/skill-vantage), [Vengeance](db:skills/skill-vengeance), [Counter](db:skills/skill-counter), [Renewal](db:skills/skill-renewal), [Miracle](db:skills/skill-miracle)"
+    }
+   }
+  },
+  {
+   "id": "map-summer-scramble",
+   "name": "Summer Scramble",
+   "firstSeen": "37-summer-scramble@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "10",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Mercenary** (Assassin Lv 5): HP 61 · Str 33 · Mag 0 · Skl 31 · Spd 35 · Lck 8 · Def 22 · Res 15. Brave Sword, Seed of Trust. Skills: [Vengeance](db:skills/skill-vengeance), [Anathema](db:skills/skill-anathema)",
+   "enemies": "Barbarian ×6 (Lv 18), Wyvern Rider ×3 (Lv 18), Berserker ×3 (Lv 1), Warrior ×3 (Lv 1), Thief ×2 (Lv 18), Trickster ×2 (Lv 1), Dark Mage ×2 (Lv 18), Sorcerer ×2 (Lv 1), Griffon Rider ×2 (Lv 1), Assassin ×1 (Lv 5), Wyvern Lord ×1 (Lv 1)",
+   "watch": "[Brave Sword](db:items/item-brave-sword) ×1, [Killing Edge](db:items/item-killing-edge) ×2, [Ruin](db:items/item-ruin) ×2, [Waste](db:items/item-waste) ×2",
+   "later": "Turns 4, 6 and 8: 2 fliers each",
+   "drops": "[Seed of Trust](db:items/item-seed-of-trust) ×3",
+   "chests": "None. 15 event tiles",
+   "reward": "The drops, every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Mercenary** (Assassin Lv 5): HP 55 · Str 27 · Mag 0 · Skl 29 · Spd 35 · Lck 6 · Def 21 · Res 32. Brave Sword, Seed of Trust. Skills: [Vengeance](db:skills/skill-vengeance), [Anathema](db:skills/skill-anathema)"
+    }
+   }
+  },
+  {
+   "id": "map-hot-spring-scramble",
+   "name": "Hot-Spring Scramble",
+   "firstSeen": "47-hot-spring-scramble@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "14",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Risen** (Swordmaster Lv 8): HP 70 · Str 45 · Mag 2 · Skl 44 · Spd 47 · Lck 18 · Def 28 · Res 26. Amatsu, Seed of Trust. Skills: [Acrobat](db:skills/skill-acrobat), [Astra](db:skills/skill-astra), [Swordfaire](db:skills/skill-swordfaire), [Pass](db:skills/skill-pass), [Movement +1](db:skills/skill-movement-plus-1)",
+   "enemies": "Swordmaster ×15 (Lv 1 to 8), Bow Knight ×9 (Lv 1), Trickster ×8 (Lv 1), Revenant ×3 (Lv 23), Entombed ×1 (Lv 18)",
+   "watch": "[Superior Edge](db:items/item-superior-edge) ×14, [Brave Sword](db:items/item-brave-sword) ×14, [Levin Sword](db:items/item-levin-sword) ×12, [Killing Edge](db:items/item-killing-edge) ×7",
+   "later": "Turns 3 to 6: 26 in all",
+   "drops": "[Seed of Trust](db:items/item-seed-of-trust) ×3",
+   "chests": "None. 20 event tiles",
+   "reward": "The drops, every clear",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Risen** (Swordmaster Lv 8): HP 55 · Str 40 · Mag 2 · Skl 44 · Spd 46 · Lck 16 · Def 27 · Res 28. Amatsu, Seed of Trust. Skills: [Acrobat](db:skills/skill-acrobat), [Astra](db:skills/skill-astra), [Swordfaire](db:skills/skill-swordfaire), [Pass](db:skills/skill-pass), [Movement +1](db:skills/skill-movement-plus-1)"
+    }
+   }
+  },
+  {
+   "id": "map-the-future-past-1",
+   "name": "The Future Past 1",
+   "firstSeen": "61-future-past-1@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "14",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Unknown leader** (Sorcerer Lv 20): HP 80 · Str 12 · Mag 44 · Skl 37 · Spd 39 · Lck 21 · Def 37 · Res 44. Goetia. Skills: [Anathema](db:skills/skill-anathema), [Counter](db:skills/skill-counter), [Tomebreaker](db:skills/skill-tomebreaker)",
+   "enemies": "General ×9 (Lv 20), Berserker ×6 (Lv 20), Swordmaster ×5 (Lv 20), Trickster ×3 (Lv 20), Warrior ×3 (Lv 20), War Monk ×2 (Lv 20), Knight ×2 (Lv 15), Mercenary ×2 (Lv 15), Revenant ×2 (Lv 15), Barbarian ×2 (Lv 15), Sniper ×2 (Lv 20), Sage ×2 (Lv 20), Sorcerer ×1 (Lv 20)",
+   "watch": "[Goetia](db:items/item-goetia) ×1, [Longbow](db:items/item-longbow) ×2, [Killing Edge](db:items/item-killing-edge) ×1, [Killer Axe](db:items/item-killer-axe) ×1, [Brave Sword](db:items/item-brave-sword) ×1, [Waste](db:items/item-waste) ×1, [Mire](db:items/item-mire) ×2, [Nosferatu](db:items/item-nosferatu) ×1",
+   "later": "Turns 2 to 8: 24 in all",
+   "drops": "None",
+   "chests": "Two chests, one random item each",
+   "reward": "Better ending if all four girls live",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Unknown leader** (Sorcerer Lv 20): HP 60 · Str 10 · Mag 35 · Skl 26 · Spd 29 · Lck 16 · Def 29 · Res 33. Goetia. Skills: [Anathema](db:skills/skill-anathema), [Counter](db:skills/skill-counter), [Tomebreaker](db:skills/skill-tomebreaker)"
+    }
+   }
+  },
+  {
+   "id": "map-the-future-past-2",
+   "name": "The Future Past 2",
+   "firstSeen": "73-future-past-2@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat every enemy",
+   "lose": "Chrom or Robin falls",
+   "slots": "12",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Unknown leader** (Wyvern Lord Lv 20): HP 80 · Str 46 · Mag 25 · Skl 38 · Spd 38 · Lck 20 · Def 46 · Res 30. Hauteclere. Skills: [Bowbreaker](db:skills/skill-bowbreaker), [Anathema](db:skills/skill-anathema), [Vantage](db:skills/skill-vantage), [Pavise](db:skills/skill-pavise)",
+   "enemies": "Great Knight ×7 (Lv 20), Sniper ×6 (Lv 20), Cavalier ×6 (Lv 20), Falcon Knight ×3 (Lv 20), Dark Knight ×3 (Lv 20), Archer ×2 (Lv 20), General ×2 (Lv 20), Dark Flier ×2 (Lv 20), Trickster ×2 (Lv 20), Paladin ×2 (Lv 20), Wyvern Lord ×1 (Lv 20), Sorcerer ×1 (Lv 20)",
+   "watch": "[Waste](db:items/item-waste) ×1",
+   "later": "Turns 3 to 8: 44 in all",
+   "drops": "None",
+   "chests": "None",
+   "reward": "Better ending if all four boys live",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Unknown leader** (Wyvern Lord Lv 20): HP 60 · Str 33 · Mag 25 · Skl 33 · Spd 29 · Lck 16 · Def 35 · Res 26. Hauteclere. Skills: [Bowbreaker](db:skills/skill-bowbreaker), [Anathema](db:skills/skill-anathema), [Vantage](db:skills/skill-vantage), [Pavise](db:skills/skill-pavise)"
+    }
+   }
+  },
+  {
+   "id": "map-the-future-past-3",
+   "name": "The Future Past 3",
+   "firstSeen": "74-future-past-3@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Defeat Grima. The map ends at once",
+   "lose": "Chrom or Robin falls, or the green Lucina falls",
+   "slots": "14",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**Grima** (Grima Lv 30): HP 99 · Str 50 · Mag 40 · Skl 50 · Spd 45 · Lck 45 · Def 50 · Res 50. Expiration. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis](db:skills/skill-aegis), [Pavise](db:skills/skill-pavise), [Rightful God](db:skills/skill-rightful-god)",
+   "enemies": "General ×7 (Lv 20), Sniper ×5 (Lv 20), Sage ×5 (Lv 20), Swordmaster ×4 (Lv 20), Hero ×4 (Lv 20), Sorcerer ×4 (Lv 20), Berserker ×3 (Lv 20), War Monk ×3 (Lv 20), Assassin ×3 (Lv 20), Falcon Knight ×2 (Lv 20), Dark Flier ×2 (Lv 20), Wyvern Lord ×2 (Lv 20), Griffon Rider ×2 (Lv 20), Grima ×1 (Lv 30), Warrior ×1 (Lv 20), Trickster ×1 (Lv 20)",
+   "watch": "[Waste](db:items/item-waste) ×6, [Mire](db:items/item-mire) ×3, [Brave Lance](db:items/item-brave-lance) ×5, [Killing Edge](db:items/item-killing-edge) ×1, [Brave Sword](db:items/item-brave-sword) ×7, [Killer Axe](db:items/item-killer-axe) ×2, [Nosferatu](db:items/item-nosferatu) ×2, [Goetia](db:items/item-goetia) ×1",
+   "later": "Without end, from turn 2. From turn 8 the stairs send more every turn",
+   "drops": "None",
+   "chests": "None",
+   "reward": "Best ending if Laurent, Severa and Gerome live too",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**Grima** (Grima Lv 30): HP 99 · Str 45 · Mag 38 · Skl 33 · Spd 38 · Lck 38 · Def 38 · Res 38. Expiration. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis](db:skills/skill-aegis), [Pavise](db:skills/skill-pavise), [Rightful God](db:skills/skill-rightful-god)"
+    }
+   }
+  },
+  {
+   "id": "map-apotheosis",
+   "name": "Apotheosis",
+   "firstSeen": "77-apotheosis@lunatic-plus",
+   "kind": "Extra map",
+   "win": "Win five battles in a row, or six on the hidden route. That route opens if the first falls by turn 2",
+   "lose": "Chrom or Robin falls",
+   "slots": "20",
+   "opens": "At the Outrealm Gate, after Chapter 4",
+   "boss": "**General** (Lv 20): HP 80 · Str 75 · Mag 55 · Skl 66 · Spd 50 · Lck 60 · Def 65 · Res 50. Silver Lance. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Pavise+](db:skills/skill-pavise-plus), [Rally Defense](db:skills/skill-rally-defense), [Movement +1](db:skills/skill-movement-plus-1). **War Monk** (Lv 20): HP 80 · Str 65 · Mag 65 · Skl 63 · Spd 56 · Lck 60 · Def 53 · Res 58. Tomahawk, Fortify. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Aegis+](db:skills/skill-aegis-plus), [Renewal](db:skills/skill-renewal), [Movement +1](db:skills/skill-movement-plus-1). **Falcon Knight** (Lv 20): HP 80 · Str 63 · Mag 60 · Skl 70 · Spd 59 · Lck 60 · Def 48 · Res 55. Spear, Fortify. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis+](db:skills/skill-aegis-plus), [Lancefaire](db:skills/skill-lancefaire), [Movement +1](db:skills/skill-movement-plus-1). **Sniper** (Lv 20): HP 80 · Str 66 · Mag 55 · Skl 73 · Spd 55 · Lck 60 · Def 55 · Res 46. Longbow. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis+](db:skills/skill-aegis-plus), [Bowfaire](db:skills/skill-bowfaire), [Movement +1](db:skills/skill-movement-plus-1). **Dark Flier** (Lv 20): HP 80 · Str 61 · Mag 67 · Skl 66 · Spd 57 · Lck 60 · Def 47 · Res 56. Superior Jolt. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Aegis+](db:skills/skill-aegis-plus), [Rally Movement](db:skills/skill-rally-movement), [Movement +1](db:skills/skill-movement-plus-1). **Paladin** (Lv 20): HP 80 · Str 67 · Mag 55 · Skl 65 · Spd 55 · Lck 60 · Def 57 · Res 57. Spear. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis+](db:skills/skill-aegis-plus), [Resistance +2](db:skills/skill-resistance-plus-2), [Movement +1](db:skills/skill-movement-plus-1). **Hero** (Lv 20): HP 80 · Str 72 · Mag 60 · Skl 76 · Spd 57 · Lck 60 · Def 55 · Res 51. Silver Axe. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Pavise+](db:skills/skill-pavise-plus), [Axebreaker](db:skills/skill-axebreaker), [Movement +1](db:skills/skill-movement-plus-1). **Warrior** (Lv 20): HP 80 · Str 78 · Mag 60 · Skl 72 · Spd 55 · Lck 60 · Def 55 · Res 50. Silver Axe, Silver Bow. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Pavise+](db:skills/skill-pavise-plus), [Counter](db:skills/skill-counter), [Movement +1](db:skills/skill-movement-plus-1). **Sniper** (Lv 20): HP 80 · Str 76 · Mag 55 · Skl 83 · Spd 70 · Lck 60 · Def 70 · Res 46. Brave Bow. Skills: [Dragonskin](db:skills/skill-dragonskin), [Aegis+](db:skills/skill-aegis-plus), [Luna+](db:skills/skill-luna-plus), [Vantage+](db:skills/skill-vantage-plus), [Pavise+](db:skills/skill-pavise-plus). **Sorcerer** (Lv 20): HP 80 · Str 55 · Mag 74 · Skl 68 · Spd 60 · Lck 99 · Def 56 · Res 64. Nosferatu. Skills: [Dragonskin](db:skills/skill-dragonskin), [Luna+](db:skills/skill-luna-plus), [Vantage](db:skills/skill-vantage), [Pavise+](db:skills/skill-pavise-plus), [Miracle](db:skills/skill-miracle). **Berserker** (Lv 20): HP 99 · Str 80 · Mag 50 · Skl 65 · Spd 64 · Lck 65 · Def 59 · Res 55. Helswath. Skills: [Dragonskin](db:skills/skill-dragonskin), [Aegis+](db:skills/skill-aegis-plus), [Hawkeye](db:skills/skill-hawkeye), [Counter](db:skills/skill-counter), [Luna+](db:skills/skill-luna-plus). **Anna** (Merchant Lv 30): HP 99 · Str 60 · Mag 50 · Skl 70 · Spd 70 · Lck 65 · Def 55 · Res 55. Spear, Brave Lance. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vantage+](db:skills/skill-vantage-plus), [Counter](db:skills/skill-counter), [Aether](db:skills/skill-aether), [Rightful God](db:skills/skill-rightful-god)",
+   "enemies": "First battle: General ×5 (Lv 20), War Cleric ×2 (Lv 20)",
+   "watch": "[Bolt Axe](db:items/item-bolt-axe) ×8, [Longbow](db:items/item-longbow) ×10, [Superior Jolt](db:items/item-superior-jolt) ×4, [Armorslayer](db:items/item-armorslayer) ×1, [Wyrmslayer](db:items/item-wyrmslayer) ×2, [Superior Edge](db:items/item-superior-edge) ×1, [Superior Axe](db:items/item-superior-axe) ×1, [Hammer](db:items/item-hammer) ×1, [Volant Axe](db:items/item-volant-axe) ×1, [Brave Bow](db:items/item-brave-bow) ×2, [Killer Lance](db:items/item-killer-lance) ×3, [Killer Axe](db:items/item-killer-axe) ×1, [Levin Sword](db:items/item-levin-sword) ×4, [Killing Edge](db:items/item-killing-edge) ×1, [Nosferatu](db:items/item-nosferatu) ×10, [Brave Sword](db:items/item-brave-sword) ×1, [Beast Killer](db:items/item-beast-killer) ×3, [Shockstick](db:items/item-shockstick) ×1, [Killer Bow](db:items/item-killer-bow) ×2, [Brave Lance](db:items/item-brave-lance) ×3, [Mire](db:items/item-mire) ×5, [Ruin](db:items/item-ruin) ×1",
+   "later": "No saving between the battles: 77 enemies in all, 90 on the hidden route",
+   "drops": "None",
+   "chests": "None",
+   "reward": "[Katarina](db:units/unit-katarina) on the normal route, [Supreme Emblem](db:items/item-supreme-emblem) on the hidden one",
+   "variants": {
+    "mod:rebalanced-awakening": {
+     "boss": "**General** (Lv 20): HP 70 · Str 63 · Mag 50 · Skl 57 · Spd 42 · Lck 47 · Def 55 · Res 45. Silver Lance. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Pavise+](db:skills/skill-pavise-plus), [Rally Defense](db:skills/skill-rally-defense), [Movement +1](db:skills/skill-movement-plus-1). **War Monk** (Lv 20): HP 55 · Str 57 · Mag 55 · Skl 56 · Spd 48 · Lck 47 · Def 43 · Res 47. Tomahawk, Fortify. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Aegis+](db:skills/skill-aegis-plus), [Renewal](db:skills/skill-renewal), [Movement +1](db:skills/skill-movement-plus-1). **Falcon Knight** (Lv 20): HP 55 · Str 53 · Mag 52 · Skl 55 · Spd 49 · Lck 50 · Def 42 · Res 50. Spear, Fortify. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis+](db:skills/skill-aegis-plus), [Lancefaire](db:skills/skill-lancefaire), [Movement +1](db:skills/skill-movement-plus-1). **Sniper** (Lv 20): HP 55 · Str 56 · Mag 50 · Skl 60 · Spd 48 · Lck 45 · Def 46 · Res 43. Longbow. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis+](db:skills/skill-aegis-plus), [Bowfaire](db:skills/skill-bowfaire), [Movement +1](db:skills/skill-movement-plus-1). **Dark Flier** (Lv 20): HP 55 · Str 52 · Mag 57 · Skl 54 · Spd 49 · Lck 47 · Def 41 · Res 50. Purge. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Aegis+](db:skills/skill-aegis-plus), [Rally Movement](db:skills/skill-rally-movement), [Movement +1](db:skills/skill-movement-plus-1). **Paladin** (Lv 20): HP 60 · Str 56 · Mag 51 · Skl 55 · Spd 45 · Lck 47 · Def 47 · Res 47. Spear. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Aegis+](db:skills/skill-aegis-plus), [Resistance +2](db:skills/skill-resistance-plus-2), [Movement +1](db:skills/skill-movement-plus-1). **Hero** (Lv 20): HP 60 · Str 62 · Mag 55 · Skl 65 · Spd 47 · Lck 46 · Def 45 · Res 42. Silver Axe. Skills: [Dragonskin](db:skills/skill-dragonskin), [Hawkeye](db:skills/skill-hawkeye), [Pavise+](db:skills/skill-pavise-plus), [Axebreaker](db:skills/skill-axebreaker), [Movement +1](db:skills/skill-movement-plus-1). **Warrior** (Lv 20): HP 65 · Str 63 · Mag 55 · Skl 62 · Spd 46 · Lck 45 · Def 47 · Res 42. Silver Axe, Silver Bow. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vengeance](db:skills/skill-vengeance), [Pavise+](db:skills/skill-pavise-plus), [Counter](db:skills/skill-counter), [Movement +1](db:skills/skill-movement-plus-1). **Sniper** (Lv 20): HP 55 · Str 66 · Mag 50 · Skl 70 · Spd 63 · Lck 45 · Def 61 · Res 43. Brave Bow. Skills: [Dragonskin](db:skills/skill-dragonskin), [Aegis+](db:skills/skill-aegis-plus), [Luna+](db:skills/skill-luna-plus), [Vantage+](db:skills/skill-vantage-plus), [Pavise+](db:skills/skill-pavise-plus). **Sorcerer** (Lv 20): HP 60 · Str 50 · Mag 65 · Skl 56 · Spd 49 · Lck 80 · Def 44 · Res 53. Nosferatu. Skills: [Dragonskin](db:skills/skill-dragonskin), [Luna+](db:skills/skill-luna-plus), [Vantage](db:skills/skill-vantage), [Pavise+](db:skills/skill-pavise-plus), [Miracle](db:skills/skill-miracle). **Berserker** (Lv 20): HP 89 · Str 70 · Mag 45 · Skl 62 · Spd 53 · Lck 45 · Def 52 · Res 50. Helswath. Skills: [Dragonskin](db:skills/skill-dragonskin), [Aegis+](db:skills/skill-aegis-plus), [Hawkeye](db:skills/skill-hawkeye), [Counter](db:skills/skill-counter), [Luna+](db:skills/skill-luna-plus). **Anna** (Merchant Lv 30): HP 84 · Str 64 · Mag 45 · Skl 69 · Spd 69 · Lck 56 · Def 59 · Res 55. Spear, Brave Lance. Skills: [Dragonskin](db:skills/skill-dragonskin), [Vantage+](db:skills/skill-vantage-plus), [Counter](db:skills/skill-counter), [Aether](db:skills/skill-aether), [Rightful God](db:skills/skill-rightful-god)",
+     "watch": "[Bolt Axe](db:items/item-bolt-axe) ×8, [Longbow](db:items/item-longbow) ×10, [Purge](db:items/item-superior-jolt) ×4, [Armorslayer](db:items/item-armorslayer) ×1, [Wyrmslayer](db:items/item-wyrmslayer) ×2, [Superior Edge](db:items/item-superior-edge) ×1, [Superior Axe](db:items/item-superior-axe) ×1, [Hammer](db:items/item-hammer) ×1, [Volant Axe](db:items/item-volant-axe) ×1, [Brave Bow](db:items/item-brave-bow) ×2, [Killer Lance](db:items/item-killer-lance) ×3, [Killer Axe](db:items/item-killer-axe) ×1, [Levin Sword](db:items/item-levin-sword) ×4, [Killing Edge](db:items/item-killing-edge) ×1, [Nosferatu](db:items/item-nosferatu) ×10, [Brave Sword](db:items/item-brave-sword) ×1, [Beast Killer](db:items/item-beast-killer) ×3, [Shockstick](db:items/item-shockstick) ×1, [Killer Bow](db:items/item-killer-bow) ×2, [Brave Lance](db:items/item-brave-lance) ×3, [Mire](db:items/item-mire) ×5, [Ruin](db:items/item-ruin) ×1, [Tornado](db:items/item-celicas-gale) ×4"
+    }
+   }
+  }
+ ]
+}

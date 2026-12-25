@@ -1,4 +1,3524 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "ch-premonition",
+      "group": "Story chapters",
+      "name": "Premonition: Invisible Ties",
+      "steps": [
+        "01-prologue-premonition@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-prologue",
+      "group": "Story chapters",
+      "name": "Prologue: The Verge of History",
+      "steps": [
+        "01-prologue-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-1",
+      "group": "Story chapters",
+      "name": "Chapter 1: Unwelcome Change",
+      "steps": [
+        "02-chapters-1-2-chapter-1@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-2",
+      "group": "Story chapters",
+      "name": "Chapter 2: Shepherds",
+      "steps": [
+        "02-chapters-1-2-chapter-2@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-3",
+      "group": "Story chapters",
+      "name": "Chapter 3: Warrior Realm",
+      "steps": [
+        "03-chapter-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-4",
+      "group": "Story chapters",
+      "name": "Chapter 4: Two Falchions",
+      "steps": [
+        "05-chapter-4-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-5",
+      "group": "Story chapters",
+      "name": "Chapter 5: The Exalt and the King",
+      "steps": [
+        "07-chapter-5-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-6",
+      "group": "Story chapters",
+      "name": "Chapter 6: Foreseer",
+      "steps": [
+        "09-chapter-6-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-7",
+      "group": "Story chapters",
+      "name": "Chapter 7: Incursion",
+      "steps": [
+        "10-chapter-7-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-8",
+      "group": "Story chapters",
+      "name": "Chapter 8: The Grimleal",
+      "steps": [
+        "13-chapter-8-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-9",
+      "group": "Story chapters",
+      "name": "Chapter 9: Emmeryn",
+      "steps": [
+        "14-chapter-9-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-10",
+      "group": "Story chapters",
+      "name": "Chapter 10: Renewal",
+      "steps": [
+        "17-chapter-10-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-11",
+      "group": "Story chapters",
+      "name": "Chapter 11: Mad King Gangrel",
+      "steps": [
+        "18-chapter-11-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-12",
+      "group": "Story chapters",
+      "name": "Chapter 12: The Seacomers",
+      "steps": [
+        "19-chapter-12-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-13",
+      "group": "Story chapters",
+      "name": "Chapter 13: Of Sacred Blood",
+      "steps": [
+        "22-chapter-13-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-14",
+      "group": "Story chapters",
+      "name": "Chapter 14: Flames on the Blue",
+      "steps": [
+        "26-chapter-14-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-15",
+      "group": "Story chapters",
+      "name": "Chapter 15: Smoldering Resistance",
+      "steps": [
+        "30-chapter-15-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-16",
+      "group": "Story chapters",
+      "name": "Chapter 16: Naga's Voice",
+      "steps": [
+        "34-chapter-16-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-17",
+      "group": "Story chapters",
+      "name": "Chapter 17: Inexorable Death",
+      "steps": [
+        "38-chapter-17-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-18",
+      "group": "Story chapters",
+      "name": "Chapter 18: Sibling Blades",
+      "steps": [
+        "41-chapter-18-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-19",
+      "group": "Story chapters",
+      "name": "Chapter 19: The Conqueror",
+      "steps": [
+        "45-chapter-19-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-20",
+      "group": "Story chapters",
+      "name": "Chapter 20: The Sword or the Knee",
+      "steps": [
+        "48-chapter-20-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-21",
+      "group": "Story chapters",
+      "name": "Chapter 21: Five Gemstones",
+      "steps": [
+        "51-chapter-21-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-22",
+      "group": "Story chapters",
+      "name": "Chapter 22: An Ill Presage",
+      "steps": [
+        "53-chapter-22-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-23",
+      "group": "Story chapters",
+      "name": "Chapter 23: Invisible Ties",
+      "steps": [
+        "55-chapter-23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-24",
+      "group": "Story chapters",
+      "name": "Chapter 24: Awakening",
+      "steps": [
+        "58-chapter-24-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-chapter-25",
+      "group": "Story chapters",
+      "name": "Chapter 25: To Slay a God",
+      "steps": [
+        "60-chapter-25-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "ch-endgame",
+      "group": "Story chapters",
+      "name": "Endgame: Grima",
+      "steps": [
+        "76-endgame-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-1",
+      "group": "Paralogues",
+      "name": "Paralogue 1: Sickle to Sword",
+      "steps": [
+        "04-paralogue-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-2",
+      "group": "Paralogues",
+      "name": "Paralogue 2: The Secret Seller",
+      "steps": [
+        "08-paralogue-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-3",
+      "group": "Paralogues",
+      "name": "Paralogue 3: A Strangled Peace",
+      "steps": [
+        "12-paralogue-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-4",
+      "group": "Paralogues",
+      "name": "Paralogue 4: Anna the Merchant",
+      "steps": [
+        "15-paralogue-4-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-5",
+      "group": "Paralogues",
+      "name": "Paralogue 5: Scion of Legend",
+      "steps": [
+        "27-paralogue-5-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-6",
+      "group": "Paralogues",
+      "name": "Paralogue 6: A Man for Flowers",
+      "steps": [
+        "42-paralogue-6-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-7",
+      "group": "Paralogues",
+      "name": "Paralogue 7: Noble Lineage",
+      "steps": [
+        "31-paralogue-7-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-8",
+      "group": "Paralogues",
+      "name": "Paralogue 8: A Duel Disgraced",
+      "steps": [
+        "25-paralogue-8-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-9",
+      "group": "Paralogues",
+      "name": "Paralogue 9: Wings of Justice",
+      "steps": [
+        "36-paralogue-9-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-10",
+      "group": "Paralogues",
+      "name": "Paralogue 10: Ambivalence",
+      "steps": [
+        "35-paralogue-10-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-11",
+      "group": "Paralogues",
+      "name": "Paralogue 11: Twin Wyverns",
+      "steps": [
+        "40-paralogue-11-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-12",
+      "group": "Paralogues",
+      "name": "Paralogue 12: Disowned by Time",
+      "steps": [
+        "24-paralogue-12-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-13",
+      "group": "Paralogues",
+      "name": "Paralogue 13: Rival Bands",
+      "steps": [
+        "33-paralogue-13-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-14",
+      "group": "Paralogues",
+      "name": "Paralogue 14: Shadow in the Sands",
+      "steps": [
+        "28-paralogue-14-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-15",
+      "group": "Paralogues",
+      "name": "Paralogue 15: A Shot from the Dark",
+      "steps": [
+        "39-paralogue-15-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-16",
+      "group": "Paralogues",
+      "name": "Paralogue 16: Daughter to Dragons",
+      "steps": [
+        "46-paralogue-16-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-17",
+      "group": "Paralogues",
+      "name": "Paralogue 17: The Threat of Silence",
+      "steps": [
+        "43-paralogue-17-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-18",
+      "group": "Paralogues",
+      "name": "Paralogue 18",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "par-19",
+      "group": "Paralogues",
+      "name": "Paralogue 19",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "par-20",
+      "group": "Paralogues",
+      "name": "Paralogue 20",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "par-21",
+      "group": "Paralogues",
+      "name": "Paralogue 21",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "par-22",
+      "group": "Paralogues",
+      "name": "Paralogue 22",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "par-23",
+      "group": "Paralogues",
+      "name": "Paralogue 23",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "par-18-open",
+      "group": "Paralogues",
+      "name": "Paralogue 18: The Dead King's Lament",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p18-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-19-open",
+      "group": "Paralogues",
+      "name": "Paralogue 19: Irreconcilable Paths",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p19-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-20-open",
+      "group": "Paralogues",
+      "name": "Paralogue 20: A Hard Miracle",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p20-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-21-open",
+      "group": "Paralogues",
+      "name": "Paralogue 21: Ghost of a Blade",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p21-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-22-open",
+      "group": "Paralogues",
+      "name": "Paralogue 22: The Wellspring of Truth",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p22-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "par-23-open",
+      "group": "Paralogues",
+      "name": "Paralogue 23: The Radiant Hero",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-robin",
+      "group": "Recruits",
+      "name": "Robin",
+      "steps": [
+        "01-prologue-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-chrom",
+      "group": "Recruits",
+      "name": "Chrom",
+      "steps": [
+        "01-prologue-premonition@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-lissa",
+      "group": "Recruits",
+      "name": "Lissa",
+      "steps": [
+        "01-prologue-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-frederick",
+      "group": "Recruits",
+      "name": "Frederick",
+      "steps": [
+        "01-prologue-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-sully",
+      "group": "Recruits",
+      "name": "Sully",
+      "steps": [
+        "02-chapters-1-2-chapter-1@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-virion",
+      "group": "Recruits",
+      "name": "Virion",
+      "steps": [
+        "02-chapters-1-2-chapter-1@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-stahl",
+      "group": "Recruits",
+      "name": "Stahl",
+      "steps": [
+        "02-chapters-1-2-chapter-2@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-vaike",
+      "group": "Recruits",
+      "name": "Vaike",
+      "steps": [
+        "02-chapters-1-2-chapter-2@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-miriel",
+      "group": "Recruits",
+      "name": "Miriel",
+      "steps": [
+        "02-chapters-1-2-chapter-2@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-sumia",
+      "group": "Recruits",
+      "name": "Sumia",
+      "steps": [
+        "03-chapter-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-kellam",
+      "group": "Recruits",
+      "name": "Kellam",
+      "steps": [
+        "03-chapter-3-kellam@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-donnel",
+      "group": "Recruits",
+      "name": "Donnel",
+      "steps": [
+        "04-paralogue-1-donnel@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-lonqu",
+      "group": "Recruits",
+      "name": "Lon'qu",
+      "steps": [
+        "05-chapter-4-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-ricken",
+      "group": "Recruits",
+      "name": "Ricken",
+      "steps": [
+        "07-chapter-5-rescue@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-maribelle",
+      "group": "Recruits",
+      "name": "Maribelle",
+      "steps": [
+        "07-chapter-5-rescue@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-panne",
+      "group": "Recruits",
+      "name": "Panne",
+      "steps": [
+        "09-chapter-6-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-gaius",
+      "group": "Recruits",
+      "name": "Gaius",
+      "steps": [
+        "09-chapter-6-gaius@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-cordelia",
+      "group": "Recruits",
+      "name": "Cordelia",
+      "steps": [
+        "10-chapter-7-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-gregor",
+      "group": "Recruits",
+      "name": "Gregor",
+      "steps": [
+        "13-chapter-8-nowi@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-nowi",
+      "group": "Recruits",
+      "name": "Nowi",
+      "steps": [
+        "13-chapter-8-nowi@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-libra",
+      "group": "Recruits",
+      "name": "Libra",
+      "steps": [
+        "14-chapter-9-libra@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-tharja",
+      "group": "Recruits",
+      "name": "Tharja",
+      "steps": [
+        "14-chapter-9-tharja@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-anna",
+      "group": "Recruits",
+      "name": "Anna",
+      "steps": [
+        "15-paralogue-4-anna@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-olivia",
+      "group": "Recruits",
+      "name": "Olivia",
+      "steps": [
+        "18-chapter-11-olivia@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-cherche",
+      "group": "Recruits",
+      "name": "Cherche",
+      "steps": [
+        "19-chapter-12-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-henry",
+      "group": "Recruits",
+      "name": "Henry",
+      "steps": [
+        "22-chapter-13-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-sayri",
+      "group": "Recruits",
+      "name": "Say'ri",
+      "steps": [
+        "30-chapter-15-sayri@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-tiki",
+      "group": "Recruits",
+      "name": "Tiki",
+      "steps": [
+        "43-paralogue-17-tiki@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-basilio",
+      "group": "Recruits",
+      "name": "Basilio",
+      "steps": [
+        "55-chapter-23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-flavia",
+      "group": "Recruits",
+      "name": "Flavia",
+      "steps": [
+        "55-chapter-23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-lucina",
+      "group": "Children",
+      "name": "Lucina",
+      "steps": [
+        "22-chapter-13-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-owain",
+      "group": "Children",
+      "name": "Owain",
+      "steps": [
+        "27-paralogue-5-owain@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-inigo",
+      "group": "Children",
+      "name": "Inigo",
+      "steps": [
+        "42-paralogue-6-inigo@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-brady",
+      "group": "Children",
+      "name": "Brady",
+      "steps": [
+        "31-paralogue-7-brady@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-kjelle",
+      "group": "Children",
+      "name": "Kjelle",
+      "steps": [
+        "25-paralogue-8-kjelle@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-cynthia",
+      "group": "Children",
+      "name": "Cynthia",
+      "steps": [
+        "36-paralogue-9-cynthia@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-severa",
+      "group": "Children",
+      "name": "Severa",
+      "steps": [
+        "35-paralogue-10-severa@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-gerome",
+      "group": "Children",
+      "name": "Gerome",
+      "steps": [
+        "40-paralogue-11-gerome@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-morgan",
+      "group": "Children",
+      "name": "Morgan",
+      "steps": [
+        "24-paralogue-12-morgan@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-yarne",
+      "group": "Children",
+      "name": "Yarne",
+      "steps": [
+        "33-paralogue-13-yarne@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-laurent",
+      "group": "Children",
+      "name": "Laurent",
+      "steps": [
+        "28-paralogue-14-laurent@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-noire",
+      "group": "Children",
+      "name": "Noire",
+      "steps": [
+        "39-paralogue-15-noire@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-nah",
+      "group": "Children",
+      "name": "Nah",
+      "steps": [
+        "46-paralogue-16-nah@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-gangrel",
+      "group": "Recruits",
+      "name": "Gangrel",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "char-gangrel-open",
+      "group": "Recruits",
+      "name": "Gangrel",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p18-recruit@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-walhart",
+      "group": "Recruits",
+      "name": "Walhart",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "char-walhart-open",
+      "group": "Recruits",
+      "name": "Walhart",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p19-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-emmeryn",
+      "group": "Recruits",
+      "name": "Emmeryn",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "char-emmeryn-open",
+      "group": "Recruits",
+      "name": "Emmeryn",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p20-recruit@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-yenfay",
+      "group": "Recruits",
+      "name": "Yen'fay",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "char-yenfay-open",
+      "group": "Recruits",
+      "name": "Yen'fay",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p21-recruit@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-aversa",
+      "group": "Recruits",
+      "name": "Aversa",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "char-aversa-open",
+      "group": "Recruits",
+      "name": "Aversa",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p22-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "char-priam",
+      "group": "Recruits",
+      "name": "Priam",
+      "when": "!mod:rebalanced-awakening",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "char-priam-open",
+      "group": "Recruits",
+      "name": "Priam",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "spotpass-bonus",
+      "group": "Extras",
+      "name": "SpotPass bonus teams and items",
+      "excluded": "Needs SpotPass data. Nintendo's service has ended and the owner has no saved copy"
+    },
+    {
+      "id": "dlc-champions-of-yore-1",
+      "group": "DLC maps",
+      "name": "Champions of Yore 1",
+      "steps": [
+        "11-champions-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-champions-of-yore-2",
+      "group": "DLC maps",
+      "name": "Champions of Yore 2",
+      "steps": [
+        "16-champions-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-champions-of-yore-3",
+      "group": "DLC maps",
+      "name": "Champions of Yore 3",
+      "steps": [
+        "20-champions-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-the-golden-gaffe",
+      "group": "DLC maps",
+      "name": "The Golden Gaffe",
+      "steps": [
+        "06-outrealm-first-gold@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-exponential-growth",
+      "group": "DLC maps",
+      "name": "EXPonential Growth",
+      "steps": [
+        "06-outrealm-first-levels@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-infinite-regalia",
+      "group": "DLC maps",
+      "name": "Infinite Regalia",
+      "steps": [
+        "49-infinite-regalia-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-lost-bloodlines-1",
+      "group": "DLC maps",
+      "name": "Lost Bloodlines 1",
+      "steps": [
+        "52-bloodlines-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-lost-bloodlines-2",
+      "group": "DLC maps",
+      "name": "Lost Bloodlines 2",
+      "steps": [
+        "54-bloodlines-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-lost-bloodlines-3",
+      "group": "DLC maps",
+      "name": "Lost Bloodlines 3",
+      "steps": [
+        "57-bloodlines-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-smash-brethren-1",
+      "group": "DLC maps",
+      "name": "Smash Brethren 1",
+      "steps": [
+        "62-smash-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-smash-brethren-2",
+      "group": "DLC maps",
+      "name": "Smash Brethren 2",
+      "steps": [
+        "63-smash-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-smash-brethren-3",
+      "group": "DLC maps",
+      "name": "Smash Brethren 3",
+      "steps": [
+        "66-smash-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-rogues-redeemers-1",
+      "group": "DLC maps",
+      "name": "Rogues & Redeemers 1",
+      "steps": [
+        "67-rogues-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-rogues-redeemers-2",
+      "group": "DLC maps",
+      "name": "Rogues & Redeemers 2",
+      "steps": [
+        "68-rogues-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-rogues-redeemers-3",
+      "group": "DLC maps",
+      "name": "Rogues & Redeemers 3",
+      "steps": [
+        "69-rogues-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-deaths-embrace",
+      "group": "DLC maps",
+      "name": "Death's Embrace",
+      "steps": [
+        "72-deaths-embrace-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-five-anna-firefight",
+      "group": "DLC maps",
+      "name": "Five-Anna Firefight",
+      "steps": [
+        "71-five-anna-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-roster-rescue",
+      "group": "DLC maps",
+      "name": "Roster Rescue",
+      "steps": [
+        "65-roster-rescue-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-harvest-scramble",
+      "group": "DLC maps",
+      "name": "Harvest Scramble",
+      "steps": [
+        "29-harvest-scramble-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-summer-scramble",
+      "group": "DLC maps",
+      "name": "Summer Scramble",
+      "steps": [
+        "37-summer-scramble-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-hot-spring-scramble",
+      "group": "DLC maps",
+      "name": "Hot-Spring Scramble",
+      "steps": [
+        "47-hot-spring-scramble-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-the-future-past-1",
+      "group": "DLC maps",
+      "name": "The Future Past 1",
+      "steps": [
+        "61-future-past-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-the-future-past-2",
+      "group": "DLC maps",
+      "name": "The Future Past 2",
+      "steps": [
+        "73-future-past-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-the-future-past-3",
+      "group": "DLC maps",
+      "name": "The Future Past 3",
+      "steps": [
+        "74-future-past-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-apotheosis",
+      "group": "DLC maps",
+      "name": "Apotheosis",
+      "steps": [
+        "77-apotheosis-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-marth",
+      "group": "DLC characters",
+      "name": "Marth, Champions of Yore 1",
+      "steps": [
+        "11-champions-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-roy",
+      "group": "DLC characters",
+      "name": "Roy, Champions of Yore 2",
+      "steps": [
+        "16-champions-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-micaiah",
+      "group": "DLC characters",
+      "name": "Micaiah, Champions of Yore 3",
+      "steps": [
+        "20-champions-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-leif",
+      "group": "DLC characters",
+      "name": "Leif, Lost Bloodlines 1",
+      "steps": [
+        "52-bloodlines-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-alm",
+      "group": "DLC characters",
+      "name": "Alm, Lost Bloodlines 2",
+      "steps": [
+        "54-bloodlines-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-seliph",
+      "group": "DLC characters",
+      "name": "Seliph, Lost Bloodlines 3",
+      "steps": [
+        "57-bloodlines-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-elincia",
+      "group": "DLC characters",
+      "name": "Elincia, Smash Brethren 1",
+      "steps": [
+        "62-smash-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-eirika",
+      "group": "DLC characters",
+      "name": "Eirika, Smash Brethren 2",
+      "steps": [
+        "63-smash-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-lyn",
+      "group": "DLC characters",
+      "name": "Lyn, Smash Brethren 3",
+      "steps": [
+        "66-smash-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-ephraim",
+      "group": "DLC characters",
+      "name": "Ephraim, Rogues & Redeemers 1",
+      "steps": [
+        "67-rogues-1-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-celica",
+      "group": "DLC characters",
+      "name": "Celica, Rogues & Redeemers 2",
+      "steps": [
+        "68-rogues-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-ike",
+      "group": "DLC characters",
+      "name": "Ike, Rogues & Redeemers 3",
+      "steps": [
+        "69-rogues-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-eldigan",
+      "group": "DLC characters",
+      "name": "Eldigan, Infinite Regalia",
+      "steps": [
+        "49-infinite-regalia-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-est",
+      "group": "DLC characters",
+      "name": "Est, Death's Embrace",
+      "steps": [
+        "72-deaths-embrace-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-catria",
+      "group": "DLC characters",
+      "name": "Catria, Five-Anna Firefight",
+      "steps": [
+        "71-five-anna-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-palla",
+      "group": "DLC characters",
+      "name": "Palla, Roster Rescue",
+      "steps": [
+        "65-roster-rescue-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-char-katarina",
+      "group": "DLC characters",
+      "name": "Katarina, Apotheosis",
+      "steps": [
+        "77-apotheosis-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-all-stats-plus-2",
+      "group": "DLC rewards",
+      "name": "All Stats +2, Champions of Yore 3",
+      "steps": [
+        "20-champions-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-dread-scroll",
+      "group": "DLC rewards",
+      "name": "Dread Scroll, Lost Bloodlines 2",
+      "steps": [
+        "54-bloodlines-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-paragon",
+      "group": "DLC rewards",
+      "name": "Paragon, Lost Bloodlines 3",
+      "steps": [
+        "57-bloodlines-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-wedding-bouquet",
+      "group": "DLC rewards",
+      "name": "Wedding Bouquet, Smash Brethren 2",
+      "steps": [
+        "63-smash-2-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-iotes-shield",
+      "group": "DLC rewards",
+      "name": "Iote's Shield, Smash Brethren 3",
+      "steps": [
+        "66-smash-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-limit-breaker",
+      "group": "DLC rewards",
+      "name": "Limit Breaker, Rogues & Redeemers 3",
+      "steps": [
+        "69-rogues-3-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-silver-card",
+      "group": "DLC rewards",
+      "name": "Silver Card, Infinite Regalia",
+      "steps": [
+        "49-infinite-regalia-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "dlc-item-supreme-emblem",
+      "group": "DLC rewards",
+      "name": "Supreme Emblem, Apotheosis",
+      "steps": [
+        "78-apotheosis-secret-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "double-duel",
+      "group": "Extras",
+      "name": "Double Duel teams",
+      "excluded": "Needs a second console on local wireless"
+    },
+    {
+      "id": "unlock-lunatic-plus",
+      "group": "Modes",
+      "name": "Unlock Lunatic+ Classic",
+      "steps": [
+        "76-endgame-record@lunatic"
+      ]
+    },
+    {
+      "id": "clear-lunatic-plus",
+      "group": "Modes",
+      "name": "Clear Lunatic+ Classic",
+      "steps": [
+        "76-endgame-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-p002-bullion-s",
+      "group": "Map treasures",
+      "name": "Bullion (S), Prologue",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "01-prologue-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-002-iron-lance",
+      "group": "Map treasures",
+      "name": "Iron Lance, Chapter 2",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "02-chapters-1-2-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-002-iron-sword",
+      "group": "Map treasures",
+      "name": "Iron Sword, Chapter 2",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "02-chapters-1-2-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-003-heal",
+      "group": "Map treasures",
+      "name": "Heal, Chapter 3",
+      "steps": [
+        "03-chapter-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-003-hammer",
+      "group": "Map treasures",
+      "name": "Hammer, Chapter 3",
+      "steps": [
+        "03-chapter-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-004-thunder",
+      "group": "Map treasures",
+      "name": "Thunder, Chapter 4",
+      "steps": [
+        "05-chapter-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-004-vulnerary",
+      "group": "Map treasures",
+      "name": "Vulnerary, Chapter 4",
+      "steps": [
+        "05-chapter-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-004-physic",
+      "group": "Map treasures",
+      "name": "Physic, Chapter 4",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "05-chapter-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-005-hand-axe",
+      "group": "Map treasures",
+      "name": "Hand Axe, Chapter 5",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "07-chapter-5-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-005-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 5",
+      "steps": [
+        "07-chapter-5-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-006-wind",
+      "group": "Map treasures",
+      "name": "Wind, Chapter 6",
+      "steps": [
+        "09-chapter-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-006-iron-lance",
+      "group": "Map treasures",
+      "name": "Iron Lance, Chapter 6",
+      "steps": [
+        "09-chapter-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-006-heal",
+      "group": "Map treasures",
+      "name": "Heal, Chapter 6",
+      "steps": [
+        "09-chapter-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-006-secret-book",
+      "group": "Map treasures",
+      "name": "Secret Book, Chapter 6",
+      "steps": [
+        "09-chapter-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-006-speed-tonic",
+      "group": "Map treasures",
+      "name": "Speed Tonic, Chapter 6",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "09-chapter-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-007-steel-axe",
+      "group": "Map treasures",
+      "name": "Steel Axe, Chapter 7",
+      "steps": [
+        "10-chapter-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-007-steel-sword",
+      "group": "Map treasures",
+      "name": "Steel Sword, Chapter 7",
+      "steps": [
+        "10-chapter-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-007-steel-bow",
+      "group": "Map treasures",
+      "name": "Steel Bow, Chapter 7",
+      "steps": [
+        "10-chapter-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-007-concoction",
+      "group": "Map treasures",
+      "name": "Concoction, Chapter 7",
+      "steps": [
+        "10-chapter-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-007-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 7",
+      "steps": [
+        "10-chapter-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-008-steel-lance",
+      "group": "Map treasures",
+      "name": "Steel Lance, Chapter 8",
+      "steps": [
+        "13-chapter-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-008-energy-drop",
+      "group": "Map treasures",
+      "name": "Energy Drop, Chapter 8",
+      "steps": [
+        "13-chapter-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-008-killing-edge",
+      "group": "Map treasures",
+      "name": "Killing Edge, Chapter 8",
+      "steps": [
+        "13-chapter-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-008-rescue",
+      "group": "Map treasures",
+      "name": "Rescue, Chapter 8",
+      "steps": [
+        "13-chapter-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-008-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 8",
+      "steps": [
+        "13-chapter-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-008-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Chapter 8",
+      "steps": [
+        "13-chapter-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-009-javelin",
+      "group": "Map treasures",
+      "name": "Javelin, Chapter 9",
+      "steps": [
+        "14-chapter-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-009-hand-axe",
+      "group": "Map treasures",
+      "name": "Hand Axe, Chapter 9",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "14-chapter-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-009-dracoshield",
+      "group": "Map treasures",
+      "name": "Dracoshield, Chapter 9",
+      "steps": [
+        "14-chapter-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-009-killer-bow",
+      "group": "Map treasures",
+      "name": "Killer Bow, Chapter 9",
+      "steps": [
+        "14-chapter-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-009-elthunder",
+      "group": "Map treasures",
+      "name": "Elthunder, Chapter 9",
+      "steps": [
+        "14-chapter-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-009-elfire",
+      "group": "Map treasures",
+      "name": "Elfire, Chapter 9",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "14-chapter-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-010-beaststone",
+      "group": "Map treasures",
+      "name": "Beaststone, Chapter 10",
+      "steps": [
+        "17-chapter-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-010-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 10",
+      "steps": [
+        "17-chapter-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-010-wyrmslayer",
+      "group": "Map treasures",
+      "name": "Wyrmslayer, Chapter 10",
+      "steps": [
+        "17-chapter-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-010-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 10",
+      "steps": [
+        "17-chapter-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-010-seraph-robe",
+      "group": "Map treasures",
+      "name": "Seraph Robe, Chapter 10",
+      "steps": [
+        "17-chapter-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-levin-sword",
+      "group": "Map treasures",
+      "name": "Levin Sword, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-armorslayer",
+      "group": "Map treasures",
+      "name": "Armorslayer, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-dragonstone",
+      "group": "Map treasures",
+      "name": "Dragonstone, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-spirit-dust",
+      "group": "Map treasures",
+      "name": "Spirit Dust, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-speedwing",
+      "group": "Map treasures",
+      "name": "Speedwing, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-goddess-icon",
+      "group": "Map treasures",
+      "name": "Goddess Icon, Chapter 11",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-011-steel-sword",
+      "group": "Map treasures",
+      "name": "Steel Sword, Chapter 11",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "18-chapter-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-beast-killer",
+      "group": "Map treasures",
+      "name": "Beast Killer, Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-silver-lance",
+      "group": "Map treasures",
+      "name": "Silver Lance, Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-silver-sword",
+      "group": "Map treasures",
+      "name": "Silver Sword, Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-012-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Chapter 12",
+      "steps": [
+        "19-chapter-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-013-longbow",
+      "group": "Map treasures",
+      "name": "Longbow, Chapter 13",
+      "steps": [
+        "22-chapter-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-013-silver-bow",
+      "group": "Map treasures",
+      "name": "Silver Bow, Chapter 13",
+      "steps": [
+        "22-chapter-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-013-silver-axe",
+      "group": "Map treasures",
+      "name": "Silver Axe, Chapter 13",
+      "steps": [
+        "22-chapter-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-013-secret-book",
+      "group": "Map treasures",
+      "name": "Secret Book, Chapter 13",
+      "steps": [
+        "22-chapter-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-short-spear",
+      "group": "Map treasures",
+      "name": "Short Spear, Chapter 14",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-short-axe",
+      "group": "Map treasures",
+      "name": "Short Axe, Chapter 14",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 14",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-talisman",
+      "group": "Map treasures",
+      "name": "Talisman, Chapter 14",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 14 (1 of 2)",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-bullion-m-2",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 14 (2 of 2)",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-recover",
+      "group": "Map treasures",
+      "name": "Recover, Chapter 14",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Chapter 14",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-014-meteor",
+      "group": "Map treasures",
+      "name": "Meteor, Chapter 14",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "26-chapter-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-steel-lance",
+      "group": "Map treasures",
+      "name": "Steel Lance, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-arcthunder",
+      "group": "Map treasures",
+      "name": "Arcthunder, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-hammer",
+      "group": "Map treasures",
+      "name": "Hammer, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-steel-sword",
+      "group": "Map treasures",
+      "name": "Steel Sword, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 15",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-arms-scroll",
+      "group": "Map treasures",
+      "name": "Arms Scroll, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-physic",
+      "group": "Map treasures",
+      "name": "Physic, Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 15",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-bolting",
+      "group": "Map treasures",
+      "name": "Bolting, Chapter 15",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-015-hammerne",
+      "group": "Map treasures",
+      "name": "Hammerne, Chapter 15",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "30-chapter-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-beast-killer",
+      "group": "Map treasures",
+      "name": "Beast Killer, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-silver-sword",
+      "group": "Map treasures",
+      "name": "Silver Sword, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-killer-axe",
+      "group": "Map treasures",
+      "name": "Killer Axe, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-short-spear",
+      "group": "Map treasures",
+      "name": "Short Spear, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-steel-sword",
+      "group": "Map treasures",
+      "name": "Steel Sword, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-steel-bow",
+      "group": "Map treasures",
+      "name": "Steel Bow, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 16 (1 of 2)",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-bullion-m-2",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 16 (2 of 2)",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-speedwing",
+      "group": "Map treasures",
+      "name": "Speedwing, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 16 (1 of 2)",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-master-seal-2",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 16 (2 of 2)",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-mend",
+      "group": "Map treasures",
+      "name": "Mend, Chapter 16",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-concoction",
+      "group": "Map treasures",
+      "name": "Concoction, Chapter 16 (1 of 2)",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-concoction-2",
+      "group": "Map treasures",
+      "name": "Concoction, Chapter 16 (2 of 2)",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-016-shockstick",
+      "group": "Map treasures",
+      "name": "Shockstick, Chapter 16",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "34-chapter-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-killer-bow",
+      "group": "Map treasures",
+      "name": "Killer Bow, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-fortify",
+      "group": "Map treasures",
+      "name": "Fortify, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-mend",
+      "group": "Map treasures",
+      "name": "Mend, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-concoction",
+      "group": "Map treasures",
+      "name": "Concoction, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-boots",
+      "group": "Map treasures",
+      "name": "Boots, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-seraph-robe",
+      "group": "Map treasures",
+      "name": "Seraph Robe, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 17",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-meteor",
+      "group": "Map treasures",
+      "name": "Meteor, Chapter 17 (1 of 2)",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-meteor-2",
+      "group": "Map treasures",
+      "name": "Meteor, Chapter 17 (2 of 2)",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-017-bolting",
+      "group": "Map treasures",
+      "name": "Bolting, Chapter 17",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "38-chapter-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-silver-axe",
+      "group": "Map treasures",
+      "name": "Silver Axe, Chapter 18",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-silver-lance",
+      "group": "Map treasures",
+      "name": "Silver Lance, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-arcfire",
+      "group": "Map treasures",
+      "name": "Arcfire, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-killer-lance",
+      "group": "Map treasures",
+      "name": "Killer Lance, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-armorslayer",
+      "group": "Map treasures",
+      "name": "Armorslayer, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-amatsu",
+      "group": "Map treasures",
+      "name": "Amatsu, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-noble-rapier",
+      "group": "Map treasures",
+      "name": "Noble Rapier, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-concoction",
+      "group": "Map treasures",
+      "name": "Concoction, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-rescue",
+      "group": "Map treasures",
+      "name": "Rescue, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-energy-drop",
+      "group": "Map treasures",
+      "name": "Energy Drop, Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-018-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 18",
+      "steps": [
+        "41-chapter-18-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-silver-bow",
+      "group": "Map treasures",
+      "name": "Silver Bow, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-silver-lance",
+      "group": "Map treasures",
+      "name": "Silver Lance, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-silver-axe",
+      "group": "Map treasures",
+      "name": "Silver Axe, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-arcwind",
+      "group": "Map treasures",
+      "name": "Arcwind, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-silver-sword",
+      "group": "Map treasures",
+      "name": "Silver Sword, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-sol",
+      "group": "Map treasures",
+      "name": "Sol, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-019-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Chapter 19",
+      "steps": [
+        "45-chapter-19-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-bolganone",
+      "group": "Map treasures",
+      "name": "Bolganone, Chapter 20",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-longbow",
+      "group": "Map treasures",
+      "name": "Longbow, Chapter 20",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 20 (1 of 2)",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-bullion-l-2",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 20 (2 of 2)",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-dracoshield",
+      "group": "Map treasures",
+      "name": "Dracoshield, Chapter 20",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Chapter 20 (1 of 2)",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-elixir-2",
+      "group": "Map treasures",
+      "name": "Elixir, Chapter 20 (2 of 2)",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-physic",
+      "group": "Map treasures",
+      "name": "Physic, Chapter 20",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Chapter 20",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-dragonstone-plus",
+      "group": "Map treasures",
+      "name": "Dragonstone+, Chapter 20",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-beaststone-plus",
+      "group": "Map treasures",
+      "name": "Beaststone+, Chapter 20",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-spirit-dust",
+      "group": "Map treasures",
+      "name": "Spirit Dust, Chapter 20",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-killer-axe",
+      "group": "Map treasures",
+      "name": "Killer Axe, Chapter 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-pugi",
+      "group": "Map treasures",
+      "name": "Pugi, Chapter 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-superior-axe",
+      "group": "Map treasures",
+      "name": "Superior Axe, Chapter 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-020-catharsis",
+      "group": "Map treasures",
+      "name": "Catharsis, Chapter 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "48-chapter-20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-bolt-axe",
+      "group": "Map treasures",
+      "name": "Bolt Axe, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-ruin",
+      "group": "Map treasures",
+      "name": "Ruin, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-concoction",
+      "group": "Map treasures",
+      "name": "Concoction, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-mire",
+      "group": "Map treasures",
+      "name": "Mire, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-secret-book",
+      "group": "Map treasures",
+      "name": "Secret Book, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-noble-rapier",
+      "group": "Map treasures",
+      "name": "Noble Rapier, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-fortify",
+      "group": "Map treasures",
+      "name": "Fortify, Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-021-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Chapter 21",
+      "steps": [
+        "51-chapter-21-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-goddess-icon",
+      "group": "Map treasures",
+      "name": "Goddess Icon, Chapter 22",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-helswath",
+      "group": "Map treasures",
+      "name": "Helswath, Chapter 22",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-recover",
+      "group": "Map treasures",
+      "name": "Recover, Chapter 22",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-yewfelle",
+      "group": "Map treasures",
+      "name": "Yewfelle, Chapter 22",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-gungnir",
+      "group": "Map treasures",
+      "name": "Gungnir, Chapter 22",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-balmung",
+      "group": "Map treasures",
+      "name": "Balmung, Chapter 22",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-valflame",
+      "group": "Map treasures",
+      "name": "Valflame, Chapter 22",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-gae-bolg",
+      "group": "Map treasures",
+      "name": "Gáe Bolg, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-mystletainn",
+      "group": "Map treasures",
+      "name": "Mystletainn, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-valkyrie",
+      "group": "Map treasures",
+      "name": "Valkyrie, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-mjolnir",
+      "group": "Map treasures",
+      "name": "Mjölnir, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-forseti",
+      "group": "Map treasures",
+      "name": "Forseti, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-book-of-naga",
+      "group": "Map treasures",
+      "name": "Book of Naga, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-022-tyrfing",
+      "group": "Map treasures",
+      "name": "Tyrfing, Chapter 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "53-chapter-22-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-arcfire",
+      "group": "Map treasures",
+      "name": "Arcfire, Chapter 23",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-wyrmslayer",
+      "group": "Map treasures",
+      "name": "Wyrmslayer, Chapter 23",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-silver-bow",
+      "group": "Map treasures",
+      "name": "Silver Bow, Chapter 23",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-silver-sword",
+      "group": "Map treasures",
+      "name": "Silver Sword, Chapter 23",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-silver-lance",
+      "group": "Map treasures",
+      "name": "Silver Lance, Chapter 23",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-silver-axe",
+      "group": "Map treasures",
+      "name": "Silver Axe, Chapter 23",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-023-talisman",
+      "group": "Map treasures",
+      "name": "Talisman, Chapter 23",
+      "steps": [
+        "55-chapter-23-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-024-thoron",
+      "group": "Map treasures",
+      "name": "Thoron, Chapter 24",
+      "steps": [
+        "58-chapter-24-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-024-spear",
+      "group": "Map treasures",
+      "name": "Spear, Chapter 24",
+      "steps": [
+        "58-chapter-24-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-024-tomahawk",
+      "group": "Map treasures",
+      "name": "Tomahawk, Chapter 24",
+      "steps": [
+        "58-chapter-24-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-024-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Chapter 24",
+      "steps": [
+        "58-chapter-24-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-024-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Chapter 24",
+      "steps": [
+        "58-chapter-24-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-025-levin-sword",
+      "group": "Map treasures",
+      "name": "Levin Sword, Chapter 25",
+      "steps": [
+        "60-chapter-25-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-025-goetia",
+      "group": "Map treasures",
+      "name": "Goetia, Chapter 25",
+      "steps": [
+        "60-chapter-25-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-025-physic",
+      "group": "Map treasures",
+      "name": "Physic, Chapter 25",
+      "steps": [
+        "60-chapter-25-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-025-catharsis",
+      "group": "Map treasures",
+      "name": "Catharsis, Chapter 25",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60-chapter-25-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x001-killer-lance",
+      "group": "Map treasures",
+      "name": "Killer Lance, Paralogue 1",
+      "steps": [
+        "04-paralogue-1-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x001-rescue",
+      "group": "Map treasures",
+      "name": "Rescue, Paralogue 1",
+      "steps": [
+        "04-paralogue-1-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x002-goddess-icon",
+      "group": "Map treasures",
+      "name": "Goddess Icon, Paralogue 2",
+      "steps": [
+        "08-paralogue-2-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x002-physic",
+      "group": "Map treasures",
+      "name": "Physic, Paralogue 2",
+      "steps": [
+        "08-paralogue-2-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x003-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Paralogue 3",
+      "steps": [
+        "12-paralogue-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x003-seraph-robe",
+      "group": "Map treasures",
+      "name": "Seraph Robe, Paralogue 3",
+      "steps": [
+        "12-paralogue-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x003-log",
+      "group": "Map treasures",
+      "name": "Log, Paralogue 3",
+      "steps": [
+        "12-paralogue-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x003-ladle",
+      "group": "Map treasures",
+      "name": "Ladle, Paralogue 3",
+      "steps": [
+        "12-paralogue-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x003-blessed-bow",
+      "group": "Map treasures",
+      "name": "Blessed Bow, Paralogue 3",
+      "steps": [
+        "12-paralogue-3-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x004-talisman",
+      "group": "Map treasures",
+      "name": "Talisman, Paralogue 4",
+      "steps": [
+        "15-paralogue-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x004-killing-edge",
+      "group": "Map treasures",
+      "name": "Killing Edge, Paralogue 4",
+      "steps": [
+        "15-paralogue-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x004-mend",
+      "group": "Map treasures",
+      "name": "Mend, Paralogue 4",
+      "steps": [
+        "15-paralogue-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x004-arms-scroll",
+      "group": "Map treasures",
+      "name": "Arms Scroll, Paralogue 4",
+      "steps": [
+        "15-paralogue-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x004-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Paralogue 4",
+      "steps": [
+        "15-paralogue-4-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x005-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Paralogue 5",
+      "steps": [
+        "27-paralogue-5-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x005-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Paralogue 5",
+      "steps": [
+        "27-paralogue-5-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x005-spirit-dust",
+      "group": "Map treasures",
+      "name": "Spirit Dust, Paralogue 5",
+      "steps": [
+        "27-paralogue-5-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x005-missiletainn",
+      "group": "Map treasures",
+      "name": "Missiletainn, Paralogue 5",
+      "steps": [
+        "27-paralogue-5-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x006-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Paralogue 6",
+      "steps": [
+        "42-paralogue-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x006-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Paralogue 6",
+      "steps": [
+        "42-paralogue-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x006-killing-edge",
+      "group": "Map treasures",
+      "name": "Killing Edge, Paralogue 6",
+      "steps": [
+        "42-paralogue-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x006-speedwing",
+      "group": "Map treasures",
+      "name": "Speedwing, Paralogue 6",
+      "steps": [
+        "42-paralogue-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x006-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 6",
+      "steps": [
+        "42-paralogue-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x006-hammerne",
+      "group": "Map treasures",
+      "name": "Hammerne, Paralogue 6",
+      "steps": [
+        "42-paralogue-6-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x007-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Paralogue 7",
+      "steps": [
+        "31-paralogue-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x007-mend",
+      "group": "Map treasures",
+      "name": "Mend, Paralogue 7",
+      "steps": [
+        "31-paralogue-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x007-blessed-lance",
+      "group": "Map treasures",
+      "name": "Blessed Lance, Paralogue 7",
+      "steps": [
+        "31-paralogue-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x007-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 7",
+      "steps": [
+        "31-paralogue-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x007-seraph-robe",
+      "group": "Map treasures",
+      "name": "Seraph Robe, Paralogue 7",
+      "steps": [
+        "31-paralogue-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x007-fortify",
+      "group": "Map treasures",
+      "name": "Fortify, Paralogue 7",
+      "steps": [
+        "31-paralogue-7-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x008-dracoshield",
+      "group": "Map treasures",
+      "name": "Dracoshield, Paralogue 8",
+      "steps": [
+        "25-paralogue-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x008-short-spear",
+      "group": "Map treasures",
+      "name": "Short Spear, Paralogue 8",
+      "steps": [
+        "25-paralogue-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x008-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 8",
+      "steps": [
+        "25-paralogue-8-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x009-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Paralogue 9",
+      "steps": [
+        "36-paralogue-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x009-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Paralogue 9",
+      "steps": [
+        "36-paralogue-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x009-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Paralogue 9",
+      "steps": [
+        "36-paralogue-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x009-arms-scroll",
+      "group": "Map treasures",
+      "name": "Arms Scroll, Paralogue 9",
+      "steps": [
+        "36-paralogue-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x009-physic",
+      "group": "Map treasures",
+      "name": "Physic, Paralogue 9",
+      "steps": [
+        "36-paralogue-9-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x010-talisman",
+      "group": "Map treasures",
+      "name": "Talisman, Paralogue 10",
+      "steps": [
+        "35-paralogue-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x010-levin-sword",
+      "group": "Map treasures",
+      "name": "Levin Sword, Paralogue 10",
+      "steps": [
+        "35-paralogue-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x010-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 10",
+      "steps": [
+        "35-paralogue-10-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x011-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 11 (1 of 2)",
+      "steps": [
+        "40-paralogue-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x011-bullion-m-2",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 11 (2 of 2)",
+      "steps": [
+        "40-paralogue-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x011-wyrmslayer",
+      "group": "Map treasures",
+      "name": "Wyrmslayer, Paralogue 11",
+      "steps": [
+        "40-paralogue-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x011-arms-scroll",
+      "group": "Map treasures",
+      "name": "Arms Scroll, Paralogue 11",
+      "steps": [
+        "40-paralogue-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x011-recover",
+      "group": "Map treasures",
+      "name": "Recover, Paralogue 11",
+      "steps": [
+        "40-paralogue-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x011-seraph-robe",
+      "group": "Map treasures",
+      "name": "Seraph Robe, Paralogue 11",
+      "steps": [
+        "40-paralogue-11-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x012-goddess-icon",
+      "group": "Map treasures",
+      "name": "Goddess Icon, Paralogue 12",
+      "steps": [
+        "24-paralogue-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x012-nagas-tear",
+      "group": "Map treasures",
+      "name": "Naga's Tear, Paralogue 12",
+      "steps": [
+        "24-paralogue-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x012-fortify",
+      "group": "Map treasures",
+      "name": "Fortify, Paralogue 12",
+      "steps": [
+        "24-paralogue-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x012-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Paralogue 12",
+      "steps": [
+        "24-paralogue-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x012-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 12",
+      "steps": [
+        "24-paralogue-12-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x013-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 13 (1 of 2)",
+      "steps": [
+        "33-paralogue-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x013-bullion-m-2",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 13 (2 of 2)",
+      "steps": [
+        "33-paralogue-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x013-beast-killer",
+      "group": "Map treasures",
+      "name": "Beast Killer, Paralogue 13",
+      "steps": [
+        "33-paralogue-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x013-dracoshield",
+      "group": "Map treasures",
+      "name": "Dracoshield, Paralogue 13",
+      "steps": [
+        "33-paralogue-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x013-energy-drop",
+      "group": "Map treasures",
+      "name": "Energy Drop, Paralogue 13",
+      "steps": [
+        "33-paralogue-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x013-hammer",
+      "group": "Map treasures",
+      "name": "Hammer, Paralogue 13",
+      "steps": [
+        "33-paralogue-13-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x014-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Paralogue 14",
+      "steps": [
+        "28-paralogue-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x014-goddess-staff",
+      "group": "Map treasures",
+      "name": "Goddess Staff, Paralogue 14",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "28-paralogue-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x014-strength-tonic",
+      "group": "Map treasures",
+      "name": "Strength Tonic, Paralogue 14",
+      "steps": [
+        "28-paralogue-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x014-speedwing",
+      "group": "Map treasures",
+      "name": "Speedwing, Paralogue 14",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "28-paralogue-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x014-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Paralogue 14",
+      "when": "!mod:rebalanced-awakening",
+      "steps": [
+        "28-paralogue-14-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x015-energy-drop",
+      "group": "Map treasures",
+      "name": "Energy Drop, Paralogue 15",
+      "steps": [
+        "39-paralogue-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x015-master-seal",
+      "group": "Map treasures",
+      "name": "Master Seal, Paralogue 15",
+      "steps": [
+        "39-paralogue-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x015-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 15",
+      "steps": [
+        "39-paralogue-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x015-steel-bow",
+      "group": "Map treasures",
+      "name": "Steel Bow, Paralogue 15",
+      "steps": [
+        "39-paralogue-15-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x016-spirit-dust",
+      "group": "Map treasures",
+      "name": "Spirit Dust, Paralogue 16",
+      "steps": [
+        "46-paralogue-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x016-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 16",
+      "steps": [
+        "46-paralogue-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x016-recover",
+      "group": "Map treasures",
+      "name": "Recover, Paralogue 16",
+      "steps": [
+        "46-paralogue-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x016-second-seal",
+      "group": "Map treasures",
+      "name": "Second Seal, Paralogue 16",
+      "steps": [
+        "46-paralogue-16-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x017-hammerne",
+      "group": "Map treasures",
+      "name": "Hammerne, Paralogue 17",
+      "steps": [
+        "43-paralogue-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x017-dragonstone-plus",
+      "group": "Map treasures",
+      "name": "Dragonstone+, Paralogue 17",
+      "steps": [
+        "43-paralogue-17-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x018-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Paralogue 18",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p18-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x018-seraph-robe",
+      "group": "Map treasures",
+      "name": "Seraph Robe, Paralogue 18",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p18-village@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x019-elixir",
+      "group": "Map treasures",
+      "name": "Elixir, Paralogue 19",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p19-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x019-energy-drop",
+      "group": "Map treasures",
+      "name": "Energy Drop, Paralogue 19",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p19-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x019-dracoshield",
+      "group": "Map treasures",
+      "name": "Dracoshield, Paralogue 19",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p19-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x020-talisman",
+      "group": "Map treasures",
+      "name": "Talisman, Paralogue 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p20-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x020-bullion-m",
+      "group": "Map treasures",
+      "name": "Bullion (M), Paralogue 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x020-fortify",
+      "group": "Map treasures",
+      "name": "Fortify, Paralogue 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p20-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x020-rescue",
+      "group": "Map treasures",
+      "name": "Rescue, Paralogue 20",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60a-paralogues-18-20-p20-items@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x021-sol-katti",
+      "group": "Map treasures",
+      "name": "Sol Katti, Paralogue 21",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p21-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x021-speedwing",
+      "group": "Map treasures",
+      "name": "Speedwing, Paralogue 21",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p21-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x022-spirit-dust",
+      "group": "Map treasures",
+      "name": "Spirit Dust, Paralogue 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p22-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x022-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Paralogue 22",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p22-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x023-nagas-tear",
+      "group": "Map treasures",
+      "name": "Naga's Tear, Paralogue 23",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x023-bullion-l",
+      "group": "Map treasures",
+      "name": "Bullion (L), Paralogue 23",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x023-tornado",
+      "group": "Map treasures",
+      "name": "Tornado, Paralogue 23",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-x023-fenrir",
+      "group": "Map treasures",
+      "name": "Fenrir, Paralogue 23",
+      "when": "mod:rebalanced-awakening",
+      "steps": [
+        "60b-paralogues-21-23-p23-clear@lunatic-plus"
+      ]
+    },
+    {
+      "id": "tr-024-exalted-falchion",
+      "group": "Map treasures",
+      "name": "Exalted Falchion, Chapter 24",
+      "steps": [
+        "58-chapter-24-items@lunatic-plus"
+      ]
+    }
+  ]
 }
