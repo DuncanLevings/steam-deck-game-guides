@@ -1,4 +1,2378 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ach-law-abiding-citizen",
+      "name": "Law-abiding citizen",
+      "desc": "Walk to the gate at the start of Release",
+      "steps": [
+        "01-release-walk"
+      ]
+    },
+    {
+      "id": "ach-reunion",
+      "name": "Reunion",
+      "desc": "Finish Reunion",
+      "steps": [
+        "01-release-reunion"
+      ]
+    },
+    {
+      "id": "ach-learn-to-walk",
+      "name": "Learn to walk",
+      "desc": "Buy your second upgrade",
+      "steps": [
+        "02-first-roofs-upgrades"
+      ]
+    },
+    {
+      "id": "ach-learn-to-fly",
+      "name": "Learn to Fly",
+      "desc": "Finish Be Like Water",
+      "steps": [
+        "02-first-roofs-be-like-water"
+      ]
+    },
+    {
+      "id": "ach-in-his-bad-books",
+      "name": "In his bad books",
+      "desc": "Finish Back in the Game",
+      "steps": [
+        "04-back-in-the-game-escape"
+      ]
+    },
+    {
+      "id": "ach-time-for-a-frenzied-rumble",
+      "name": "Time for a Frenzied Rumble",
+      "desc": "Finish Mischief Maker",
+      "steps": [
+        "05-mischief-maker-antenna"
+      ]
+    },
+    {
+      "id": "ach-devastation",
+      "name": "Devastation",
+      "desc": "Finish gridNode Run",
+      "steps": [
+        "07-gridnode-run-escape"
+      ]
+    },
+    {
+      "id": "ach-payback",
+      "name": "Payback",
+      "desc": "Finish Benefactor",
+      "steps": [
+        "08-benefactor-clamps"
+      ]
+    },
+    {
+      "id": "ach-never-forgotten",
+      "name": "Never forgotten",
+      "desc": "Finish Fly Trap",
+      "steps": [
+        "14-fly-trap-lair"
+      ]
+    },
+    {
+      "id": "ach-the-enemy-of-my-enemy",
+      "name": "The enemy of my enemy",
+      "desc": "Finish Sanctuary",
+      "steps": [
+        "14-fly-trap-sanctuary"
+      ]
+    },
+    {
+      "id": "ach-this-is-glass",
+      "name": "This. Is. Glass.",
+      "desc": "Finish Encroachment",
+      "steps": [
+        "15-vive-la-resistance-encroachment"
+      ]
+    },
+    {
+      "id": "ach-smash-grab",
+      "name": "Smash & grab",
+      "desc": "Finish Vive La Resistance",
+      "steps": [
+        "15-vive-la-resistance-finish"
+      ]
+    },
+    {
+      "id": "ach-vengeful-strike",
+      "name": "Vengeful Strike",
+      "desc": "Finish the mission Payback",
+      "steps": [
+        "22-prisoner-x-payback"
+      ]
+    },
+    {
+      "id": "ach-little-girl-found",
+      "name": "Little girl found",
+      "desc": "Finish Prisoner X",
+      "steps": [
+        "22-prisoner-x-train"
+      ]
+    },
+    {
+      "id": "ach-into-the-light",
+      "name": "Into the light",
+      "desc": "Finish Thy Kingdom Come",
+      "steps": [
+        "25-thy-kingdom-come-escape"
+      ]
+    },
+    {
+      "id": "ach-shattered-dreams",
+      "name": "Shattered Dreams",
+      "desc": "Finish Family Matters",
+      "steps": [
+        "26-family-matters-finish"
+      ]
+    },
+    {
+      "id": "ach-hacker-time",
+      "name": "Hacker Time",
+      "desc": "Finish Tickets, Please",
+      "steps": [
+        "30-the-shard-tickets"
+      ]
+    },
+    {
+      "id": "ach-blood-is-thicker-than-everything",
+      "name": "Blood is thicker than everything",
+      "desc": "Finish The Shard",
+      "steps": [
+        "30-the-shard-finish"
+      ]
+    },
+    {
+      "id": "ach-knowledge-is-power",
+      "name": "Knowledge is power",
+      "desc": "Finish Plastic's 4 metaGrid missions",
+      "steps": [
+        "29-last-side-missions-complete-coverage"
+      ]
+    },
+    {
+      "id": "ach-downtown-girl",
+      "name": "Downtown Girl",
+      "desc": "Finish the 5 Downtown side missions",
+      "steps": [
+        "29-last-side-missions-complete-coverage"
+      ]
+    },
+    {
+      "id": "ach-i-refuse-to-sink",
+      "name": "I refuse to sink",
+      "desc": "Finish the 2 Anchor side missions",
+      "steps": [
+        "08-benefactor-caught-in-the-web"
+      ]
+    },
+    {
+      "id": "ach-building-blocks",
+      "name": "Building Blocks",
+      "desc": "Finish the 2 Rezoning side missions",
+      "steps": [
+        "19-rezoning-missions-an-ear-to-the-ground"
+      ]
+    },
+    {
+      "id": "ach-viewfinder",
+      "name": "Viewfinder",
+      "desc": "Finish the 2 side missions in The View",
+      "steps": [
+        "29-last-side-missions-exit-strategy"
+      ]
+    },
+    {
+      "id": "ach-running-errands",
+      "name": "Running Errands",
+      "desc": "Finish all 11 side missions",
+      "steps": [
+        "29-last-side-missions-exit-strategy"
+      ]
+    },
+    {
+      "id": "ach-run-free",
+      "name": "Run free",
+      "desc": "Own 16 upgrades",
+      "steps": [
+        "10-triumvirate-and-charter-upgrades"
+      ]
+    },
+    {
+      "id": "ach-with-bells-on",
+      "name": "With Bells On",
+      "desc": "Own all 33 counted upgrades",
+      "steps": [
+        "32-move-chains-upgrades"
+      ]
+    },
+    {
+      "id": "ach-praise-the-run",
+      "name": "Praise the Run",
+      "desc": "Stay in full focus for 90 seconds",
+      "steps": [
+        "02-first-roofs-full-focus"
+      ]
+    },
+    {
+      "id": "ach-belle-of-the-ball",
+      "name": "Belle of the Ball",
+      "desc": "Chain of 10 moves",
+      "steps": [
+        "32-move-chains-belle-of-the-ball"
+      ]
+    },
+    {
+      "id": "ach-easy-runner",
+      "name": "Easy Runner",
+      "desc": "Chain of 6 moves",
+      "steps": [
+        "32-move-chains-easy-runner"
+      ]
+    },
+    {
+      "id": "ach-veteran-runner",
+      "name": "Veteran Runner",
+      "desc": "Chain of 6 moves",
+      "steps": [
+        "32-move-chains-veteran-runner"
+      ]
+    },
+    {
+      "id": "ach-tenacious-traceur",
+      "name": "Tenacious Traceur",
+      "desc": "Chain of 9 moves",
+      "steps": [
+        "32-move-chains-tenacious-traceur"
+      ]
+    },
+    {
+      "id": "ach-sebs-salute",
+      "name": "Seb's Salute",
+      "desc": "Chain of 5 moves",
+      "steps": [
+        "32-move-chains-sebs-salute"
+      ]
+    },
+    {
+      "id": "ach-georges-garrison",
+      "name": "Georges' Garrison",
+      "desc": "Chain of 7 moves",
+      "steps": [
+        "32-move-chains-georges-garrison"
+      ]
+    },
+    {
+      "id": "ach-danger-zone",
+      "name": "Danger Zone",
+      "desc": "Take out 10 enemies during one full focus",
+      "steps": [
+        "14-fly-trap-danger-zone"
+      ]
+    },
+    {
+      "id": "ach-hey-its-a-me-again",
+      "name": "Hey, it's-a-me again!",
+      "desc": "Finish an enemy with an attack from above",
+      "steps": [
+        "05-mischief-maker-from-above"
+      ]
+    },
+    {
+      "id": "ach-undetected-surge",
+      "name": "Undetected Surge",
+      "desc": "Shut down a gridNode without touching a laser",
+      "steps": [
+        "07-gridnode-run-anchor"
+      ]
+    },
+    {
+      "id": "ach-roof-runner",
+      "name": "Roof Runner",
+      "desc": "Complete 10 Dashes",
+      "steps": [
+        "35-dashes-3-consumer-mayhem"
+      ]
+    },
+    {
+      "id": "ach-peak-performer",
+      "name": "Peak Performer",
+      "desc": "Earn 3 stars on all 22 Dashes",
+      "steps": [
+        "37-dashes-5-the-scenic-route"
+      ]
+    },
+    {
+      "id": "ach-express-delivery",
+      "name": "Express delivery",
+      "desc": "Deliver 10 packages",
+      "steps": [
+        "12-downtown-trouble-dead-drops"
+      ]
+    },
+    {
+      "id": "ach-elegant-flight",
+      "name": "Elegant Flight",
+      "desc": "Deliver a fragile package undamaged",
+      "steps": [
+        "02-first-roofs-the-vial"
+      ]
+    },
+    {
+      "id": "ach-fighting-the-system",
+      "name": "Fighting the system",
+      "desc": "Complete 15 of the 8 interventions and 12 billboard hacks",
+      "steps": [
+        "18-anchor-trouble-billboard-eden"
+      ]
+    },
+    {
+      "id": "ach-five-finger-discount",
+      "name": "Five Finger Discount",
+      "desc": "Take 10 electronic parts",
+      "steps": [
+        "02-first-roofs-parts"
+      ]
+    },
+    {
+      "id": "ach-i-saw-you-on-the-battlefield",
+      "name": "I Saw You On The Battlefield",
+      "desc": "Destroy all 8 security hubs",
+      "steps": [
+        "23-the-view-missions-hubs"
+      ]
+    },
+    {
+      "id": "ach-pi-connors",
+      "name": "P.I. Connors",
+      "desc": "Find all 40 secret bags",
+      "steps": [
+        "30-the-shard-helipad"
+      ]
+    },
+    {
+      "id": "ach-story-teller",
+      "name": "Story Teller",
+      "desc": "Find all 45 recordings and 42 documents",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "ach-full-exposure",
+      "name": "Full Exposure",
+      "desc": "Collect all 324 gridLeaks",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "ach-spooky",
+      "name": "Spooky",
+      "desc": "Customise your Echo",
+      "steps": [
+        "02-first-roofs-echo"
+      ]
+    },
+    {
+      "id": "ach-you-cant-keep-me-down",
+      "name": "You can't keep me down",
+      "desc": "Reach a player-made Beat L.E.",
+      "excluded": "Needs online features EA closed in December 2023"
+    },
+    {
+      "id": "ach-user-generated-finisher",
+      "name": "User Generated Finisher",
+      "desc": "Complete a player-made time trial",
+      "excluded": "Needs online features EA closed in December 2023"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "side-pigeons-down-erato",
+      "group": "Side missions",
+      "name": "Pigeons Down: Erato",
+      "steps": [
+        "03-pigeons-down-erato"
+      ]
+    },
+    {
+      "id": "side-pigeons-down-thalia",
+      "group": "Side missions",
+      "name": "Pigeons Down: Thalia",
+      "steps": [
+        "03-pigeons-down-thalia"
+      ]
+    },
+    {
+      "id": "side-break-and-entry",
+      "group": "Side missions",
+      "name": "Break and Entry",
+      "steps": [
+        "05-mischief-maker-break-and-entry"
+      ]
+    },
+    {
+      "id": "side-drone-works",
+      "group": "Side missions",
+      "name": "Drone Works",
+      "steps": [
+        "05-mischief-maker-drone-works"
+      ]
+    },
+    {
+      "id": "side-the-metagrid",
+      "group": "Side missions",
+      "name": "The metaGrid",
+      "steps": [
+        "07-gridnode-run-metagrid"
+      ]
+    },
+    {
+      "id": "side-caught-in-the-web",
+      "group": "Side missions",
+      "name": "Caught in the Web",
+      "steps": [
+        "08-benefactor-caught-in-the-web"
+      ]
+    },
+    {
+      "id": "side-top-of-the-world",
+      "group": "Side missions",
+      "name": "Top of the World",
+      "steps": [
+        "19-rezoning-missions-top-of-the-world"
+      ]
+    },
+    {
+      "id": "side-an-ear-to-the-ground",
+      "group": "Side missions",
+      "name": "An Ear to the Ground",
+      "steps": [
+        "19-rezoning-missions-an-ear-to-the-ground"
+      ]
+    },
+    {
+      "id": "side-finger-on-the-pulse",
+      "group": "Side missions",
+      "name": "Finger on the Pulse",
+      "steps": [
+        "23-the-view-missions-finger-on-the-pulse"
+      ]
+    },
+    {
+      "id": "side-complete-coverage",
+      "group": "Side missions",
+      "name": "Complete Coverage",
+      "steps": [
+        "29-last-side-missions-complete-coverage"
+      ]
+    },
+    {
+      "id": "side-exit-strategy",
+      "group": "Side missions",
+      "name": "Exit Strategy",
+      "steps": [
+        "29-last-side-missions-exit-strategy"
+      ]
+    },
+    {
+      "id": "gridnode-anchor",
+      "group": "gridNodes",
+      "name": "Anchor",
+      "steps": [
+        "07-gridnode-run-anchor"
+      ]
+    },
+    {
+      "id": "gridnode-downtown",
+      "group": "gridNodes",
+      "name": "Downtown",
+      "steps": [
+        "07-gridnode-run-downtown"
+      ]
+    },
+    {
+      "id": "gridnode-rezoning",
+      "group": "gridNodes",
+      "name": "Rezoning",
+      "steps": [
+        "19-rezoning-missions-gridnode"
+      ]
+    },
+    {
+      "id": "gridnode-the-view",
+      "group": "gridNodes",
+      "name": "The View",
+      "steps": [
+        "23-the-view-missions-gridnode"
+      ]
+    },
+    {
+      "id": "hub-mischief-maker-antenna",
+      "group": "Security hubs",
+      "name": "Mischief Maker antenna",
+      "steps": [
+        "05-mischief-maker-antenna"
+      ]
+    },
+    {
+      "id": "hub-payback-antenna",
+      "group": "Security hubs",
+      "name": "Payback antenna",
+      "steps": [
+        "22-prisoner-x-payback"
+      ]
+    },
+    {
+      "id": "hub-anchor-2",
+      "group": "Security hubs",
+      "name": "Anchor 2",
+      "steps": [
+        "18-anchor-trouble-hubs"
+      ]
+    },
+    {
+      "id": "hub-anchor-3",
+      "group": "Security hubs",
+      "name": "Anchor 3",
+      "steps": [
+        "18-anchor-trouble-hubs"
+      ]
+    },
+    {
+      "id": "hub-downtown-1",
+      "group": "Security hubs",
+      "name": "Downtown 1",
+      "steps": [
+        "12-downtown-trouble-hubs"
+      ]
+    },
+    {
+      "id": "hub-downtown-3",
+      "group": "Security hubs",
+      "name": "Downtown 3",
+      "steps": [
+        "12-downtown-trouble-hubs"
+      ]
+    },
+    {
+      "id": "hub-downtown-4",
+      "group": "Security hubs",
+      "name": "Downtown 4",
+      "steps": [
+        "12-downtown-trouble-hubs"
+      ]
+    },
+    {
+      "id": "hub-the-view-1",
+      "group": "Security hubs",
+      "name": "The View 1",
+      "steps": [
+        "23-the-view-missions-hubs"
+      ]
+    },
+    {
+      "id": "dash-birdmans-route",
+      "group": "Dashes, 3 stars",
+      "name": "Birdman's Route",
+      "steps": [
+        "33-dashes-1-birdmans-route"
+      ]
+    },
+    {
+      "id": "dash-high-roller-avenue",
+      "group": "Dashes, 3 stars",
+      "name": "High Roller Avenue",
+      "steps": [
+        "33-dashes-1-high-roller-avenue"
+      ]
+    },
+    {
+      "id": "dash-feature-creep",
+      "group": "Dashes, 3 stars",
+      "name": "Feature Creep",
+      "steps": [
+        "33-dashes-1-feature-creep"
+      ]
+    },
+    {
+      "id": "dash-backstreet-bluff",
+      "group": "Dashes, 3 stars",
+      "name": "Backstreet Bluff",
+      "steps": [
+        "33-dashes-1-backstreet-bluff"
+      ]
+    },
+    {
+      "id": "dash-concrete-canyon",
+      "group": "Dashes, 3 stars",
+      "name": "Concrete Canyon",
+      "steps": [
+        "34-dashes-2-concrete-canyon"
+      ]
+    },
+    {
+      "id": "dash-a-handy-shortcut",
+      "group": "Dashes, 3 stars",
+      "name": "A Handy Shortcut",
+      "steps": [
+        "34-dashes-2-a-handy-shortcut"
+      ]
+    },
+    {
+      "id": "dash-nomads-run",
+      "group": "Dashes, 3 stars",
+      "name": "Nomad's Run",
+      "steps": [
+        "34-dashes-2-nomads-run"
+      ]
+    },
+    {
+      "id": "dash-donkey-in-an-oven",
+      "group": "Dashes, 3 stars",
+      "name": "Donkey in an Oven",
+      "steps": [
+        "34-dashes-2-donkey-in-an-oven"
+      ]
+    },
+    {
+      "id": "dash-the-allcom-shuffle",
+      "group": "Dashes, 3 stars",
+      "name": "The AllCom Shuffle",
+      "steps": [
+        "34-dashes-2-the-allcom-shuffle"
+      ]
+    },
+    {
+      "id": "dash-take-me-to-the-gridnode",
+      "group": "Dashes, 3 stars",
+      "name": "Take Me to the gridNode",
+      "steps": [
+        "35-dashes-3-take-me-to-the-gridnode"
+      ]
+    },
+    {
+      "id": "dash-consumer-mayhem",
+      "group": "Dashes, 3 stars",
+      "name": "Consumer Mayhem",
+      "steps": [
+        "35-dashes-3-consumer-mayhem"
+      ]
+    },
+    {
+      "id": "dash-quite-a-view",
+      "group": "Dashes, 3 stars",
+      "name": "Quite a View",
+      "steps": [
+        "35-dashes-3-quite-a-view"
+      ]
+    },
+    {
+      "id": "dash-heading-home",
+      "group": "Dashes, 3 stars",
+      "name": "Heading Home",
+      "steps": [
+        "35-dashes-3-heading-home"
+      ]
+    },
+    {
+      "id": "dash-rezoning-dash",
+      "group": "Dashes, 3 stars",
+      "name": "Rezoning Dash",
+      "steps": [
+        "36-dashes-4-rezoning-dash"
+      ]
+    },
+    {
+      "id": "dash-under-construction",
+      "group": "Dashes, 3 stars",
+      "name": "Under Construction",
+      "steps": [
+        "36-dashes-4-under-construction"
+      ]
+    },
+    {
+      "id": "dash-out-in-the-open",
+      "group": "Dashes, 3 stars",
+      "name": "Out in the Open",
+      "steps": [
+        "36-dashes-4-out-in-the-open"
+      ]
+    },
+    {
+      "id": "dash-old-tunnels",
+      "group": "Dashes, 3 stars",
+      "name": "Old Tunnels",
+      "steps": [
+        "36-dashes-4-old-tunnels"
+      ]
+    },
+    {
+      "id": "dash-noahs-run",
+      "group": "Dashes, 3 stars",
+      "name": "Noah's Run",
+      "steps": [
+        "37-dashes-5-noahs-run"
+      ]
+    },
+    {
+      "id": "dash-dont-fall-down",
+      "group": "Dashes, 3 stars",
+      "name": "Don't Fall Down",
+      "steps": [
+        "37-dashes-5-dont-fall-down"
+      ]
+    },
+    {
+      "id": "dash-too-close-to-the-sun",
+      "group": "Dashes, 3 stars",
+      "name": "Too Close to the Sun",
+      "steps": [
+        "37-dashes-5-too-close-to-the-sun"
+      ]
+    },
+    {
+      "id": "dash-calebs-run",
+      "group": "Dashes, 3 stars",
+      "name": "Caleb's Run",
+      "steps": [
+        "37-dashes-5-calebs-run"
+      ]
+    },
+    {
+      "id": "dash-the-scenic-route",
+      "group": "Dashes, 3 stars",
+      "name": "The Scenic Route",
+      "steps": [
+        "37-dashes-5-the-scenic-route"
+      ]
+    },
+    {
+      "id": "job-the-vial",
+      "group": "Fragile deliveries",
+      "name": "The Vial",
+      "steps": [
+        "02-first-roofs-the-vial"
+      ]
+    },
+    {
+      "id": "job-memento",
+      "group": "Fragile deliveries",
+      "name": "Memento",
+      "steps": [
+        "11-downtown-deliveries-memento"
+      ]
+    },
+    {
+      "id": "job-tree-of-life",
+      "group": "Fragile deliveries",
+      "name": "Tree of Life",
+      "steps": [
+        "11-downtown-deliveries-tree-of-life"
+      ]
+    },
+    {
+      "id": "job-she-loves-me-she-loves-me-not",
+      "group": "Fragile deliveries",
+      "name": "She Loves Me, She Loves Me Not",
+      "steps": [
+        "11-downtown-deliveries-she-loves-me-she-loves-me-not"
+      ]
+    },
+    {
+      "id": "job-a-particular-taste",
+      "group": "Fragile deliveries",
+      "name": "A Particular Taste",
+      "steps": [
+        "11-downtown-deliveries-a-particular-taste"
+      ]
+    },
+    {
+      "id": "job-von-oben",
+      "group": "Fragile deliveries",
+      "name": "Von Oben",
+      "steps": [
+        "17-anchor-deliveries-von-oben"
+      ]
+    },
+    {
+      "id": "job-the-spice-must-flow",
+      "group": "Fragile deliveries",
+      "name": "The Spice Must Flow",
+      "steps": [
+        "17-anchor-deliveries-the-spice-must-flow"
+      ]
+    },
+    {
+      "id": "job-contraband-tunes",
+      "group": "Fragile deliveries",
+      "name": "Contraband Tunes",
+      "steps": [
+        "21-omnistat-and-jobs-contraband-tunes"
+      ]
+    },
+    {
+      "id": "job-just-add-a-slice-of-lime",
+      "group": "Fragile deliveries",
+      "name": "Just Add a Slice of Lime",
+      "steps": [
+        "21-omnistat-and-jobs-just-add-a-slice-of-lime"
+      ]
+    },
+    {
+      "id": "job-the-heart-of-a-fighter",
+      "group": "Fragile deliveries",
+      "name": "The Heart of a Fighter",
+      "steps": [
+        "21-omnistat-and-jobs-the-heart-of-a-fighter"
+      ]
+    },
+    {
+      "id": "job-aurorian-cuisine",
+      "group": "Fragile deliveries",
+      "name": "Aurorian Cuisine",
+      "steps": [
+        "28-the-view-jobs-aurorian-cuisine"
+      ]
+    },
+    {
+      "id": "job-the-lie",
+      "group": "Fragile deliveries",
+      "name": "The Lie",
+      "steps": [
+        "28-the-view-jobs-the-lie"
+      ]
+    },
+    {
+      "id": "job-stay-out-of-sight",
+      "group": "Covert deliveries",
+      "name": "Stay Out of Sight",
+      "steps": [
+        "11-downtown-deliveries-stay-out-of-sight"
+      ]
+    },
+    {
+      "id": "job-run-just-run",
+      "group": "Covert deliveries",
+      "name": "Run, Just Run",
+      "steps": [
+        "11-downtown-deliveries-run-just-run"
+      ]
+    },
+    {
+      "id": "job-you-can-run-can-you-hide",
+      "group": "Covert deliveries",
+      "name": "You Can Run, Can You Hide?",
+      "steps": [
+        "11-downtown-deliveries-you-can-run-can-you-hide"
+      ]
+    },
+    {
+      "id": "job-cameras-and-drones",
+      "group": "Covert deliveries",
+      "name": "Cameras and Drones",
+      "steps": [
+        "11-downtown-deliveries-cameras-and-drones"
+      ]
+    },
+    {
+      "id": "job-dogens-latest-thing",
+      "group": "Covert deliveries",
+      "name": "Dogen's Latest Thing",
+      "steps": [
+        "17-anchor-deliveries-dogens-latest-thing"
+      ]
+    },
+    {
+      "id": "job-an-impatient-man",
+      "group": "Covert deliveries",
+      "name": "An Impatient Man",
+      "steps": [
+        "17-anchor-deliveries-an-impatient-man"
+      ]
+    },
+    {
+      "id": "job-you-know-the-drill",
+      "group": "Covert deliveries",
+      "name": "You Know the Drill",
+      "steps": [
+        "17-anchor-deliveries-you-know-the-drill"
+      ]
+    },
+    {
+      "id": "job-dont-get-dogen-angry",
+      "group": "Covert deliveries",
+      "name": "Don't Get Dogen Angry",
+      "steps": [
+        "17-anchor-deliveries-dont-get-dogen-angry"
+      ]
+    },
+    {
+      "id": "job-pronto-ok",
+      "group": "Covert deliveries",
+      "name": "Pronto, OK?",
+      "steps": [
+        "21-omnistat-and-jobs-pronto-ok"
+      ]
+    },
+    {
+      "id": "job-game-over-runner",
+      "group": "Covert deliveries",
+      "name": "Game Over, Runner",
+      "steps": [
+        "28-the-view-jobs-game-over-runner"
+      ]
+    },
+    {
+      "id": "job-the-greylands-in-no-time",
+      "group": "Covert deliveries",
+      "name": "The Greylands in No Time",
+      "steps": [
+        "28-the-view-jobs-the-greylands-in-no-time"
+      ]
+    },
+    {
+      "id": "job-the-associates-side-deal",
+      "group": "Covert deliveries",
+      "name": "The Associate's Side Deal",
+      "steps": [
+        "28-the-view-jobs-the-associates-side-deal"
+      ]
+    },
+    {
+      "id": "job-the-raposa-datagrab",
+      "group": "Diversions",
+      "name": "The Raposa Datagrab",
+      "steps": [
+        "12-downtown-trouble-the-raposa-datagrab"
+      ]
+    },
+    {
+      "id": "job-under-surveillance",
+      "group": "Diversions",
+      "name": "Under Surveillance",
+      "steps": [
+        "12-downtown-trouble-under-surveillance"
+      ]
+    },
+    {
+      "id": "job-bugging-wfyo",
+      "group": "Diversions",
+      "name": "Bugging WFYO",
+      "steps": [
+        "18-anchor-trouble-bugging-wfyo"
+      ]
+    },
+    {
+      "id": "job-patterns",
+      "group": "Diversions",
+      "name": "Patterns",
+      "steps": [
+        "18-anchor-trouble-patterns"
+      ]
+    },
+    {
+      "id": "job-a-small-job-for-dogen",
+      "group": "Diversions",
+      "name": "A Small Job for Dogen",
+      "steps": [
+        "18-anchor-trouble-a-small-job-for-dogen"
+      ]
+    },
+    {
+      "id": "job-the-henchmen-meetup",
+      "group": "Diversions",
+      "name": "The Henchmen Meetup",
+      "steps": [
+        "21-omnistat-and-jobs-the-henchmen-meetup"
+      ]
+    },
+    {
+      "id": "job-a-lecture-for-an-exec",
+      "group": "Diversions",
+      "name": "A Lecture for an Exec",
+      "steps": [
+        "21-omnistat-and-jobs-a-lecture-for-an-exec"
+      ]
+    },
+    {
+      "id": "job-black-november-supplies",
+      "group": "Diversions",
+      "name": "Black November Supplies",
+      "steps": [
+        "28-the-view-jobs-black-november-supplies"
+      ]
+    },
+    {
+      "id": "intervention-downtown-1",
+      "group": "Interventions",
+      "name": "Downtown intervention 1",
+      "steps": [
+        "12-downtown-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-downtown-2",
+      "group": "Interventions",
+      "name": "Downtown intervention 2",
+      "steps": [
+        "12-downtown-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-downtown-3",
+      "group": "Interventions",
+      "name": "Downtown intervention 3",
+      "steps": [
+        "12-downtown-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-anchor-1",
+      "group": "Interventions",
+      "name": "Anchor intervention 1",
+      "steps": [
+        "18-anchor-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-anchor-2",
+      "group": "Interventions",
+      "name": "Anchor intervention 2",
+      "steps": [
+        "18-anchor-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-anchor-3",
+      "group": "Interventions",
+      "name": "Anchor intervention 3",
+      "steps": [
+        "18-anchor-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-anchor-4",
+      "group": "Interventions",
+      "name": "Anchor intervention 4",
+      "steps": [
+        "18-anchor-trouble-interventions"
+      ]
+    },
+    {
+      "id": "intervention-anchor-5",
+      "group": "Interventions",
+      "name": "Anchor intervention 5",
+      "steps": [
+        "18-anchor-trouble-interventions"
+      ]
+    },
+    {
+      "id": "deaddrop-downtown-1",
+      "group": "Dead drop deliveries",
+      "name": "Downtown dead drop 1",
+      "steps": [
+        "18-anchor-trouble-dead-drops-rope"
+      ]
+    },
+    {
+      "id": "deaddrop-downtown-2",
+      "group": "Dead drop deliveries",
+      "name": "Downtown dead drop 2",
+      "steps": [
+        "18-anchor-trouble-dead-drops-rope"
+      ]
+    },
+    {
+      "id": "deaddrop-downtown-3",
+      "group": "Dead drop deliveries",
+      "name": "Downtown dead drop 3",
+      "steps": [
+        "12-downtown-trouble-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-downtown-4",
+      "group": "Dead drop deliveries",
+      "name": "Downtown dead drop 4",
+      "steps": [
+        "12-downtown-trouble-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-downtown-5",
+      "group": "Dead drop deliveries",
+      "name": "Downtown dead drop 5",
+      "steps": [
+        "12-downtown-trouble-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-downtown-6",
+      "group": "Dead drop deliveries",
+      "name": "Downtown dead drop 6",
+      "steps": [
+        "12-downtown-trouble-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-anchor-1",
+      "group": "Dead drop deliveries",
+      "name": "Anchor dead drop 1",
+      "steps": [
+        "17-anchor-deliveries-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-anchor-2",
+      "group": "Dead drop deliveries",
+      "name": "Anchor dead drop 2",
+      "steps": [
+        "17-anchor-deliveries-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-anchor-3",
+      "group": "Dead drop deliveries",
+      "name": "Anchor dead drop 3",
+      "steps": [
+        "17-anchor-deliveries-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-anchor-4",
+      "group": "Dead drop deliveries",
+      "name": "Anchor dead drop 4",
+      "steps": [
+        "17-anchor-deliveries-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-anchor-5",
+      "group": "Dead drop deliveries",
+      "name": "Anchor dead drop 5",
+      "steps": [
+        "17-anchor-deliveries-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-anchor-6",
+      "group": "Dead drop deliveries",
+      "name": "Anchor dead drop 6",
+      "steps": [
+        "17-anchor-deliveries-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-rezoning-1",
+      "group": "Dead drop deliveries",
+      "name": "Rezoning dead drop 1",
+      "steps": [
+        "21-omnistat-and-jobs-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-rezoning-2",
+      "group": "Dead drop deliveries",
+      "name": "Rezoning dead drop 2",
+      "steps": [
+        "21-omnistat-and-jobs-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-rezoning-3",
+      "group": "Dead drop deliveries",
+      "name": "Rezoning dead drop 3",
+      "steps": [
+        "21-omnistat-and-jobs-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-the-view-1",
+      "group": "Dead drop deliveries",
+      "name": "The View dead drop 1",
+      "steps": [
+        "28-the-view-jobs-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-the-view-2",
+      "group": "Dead drop deliveries",
+      "name": "The View dead drop 2",
+      "steps": [
+        "28-the-view-jobs-dead-drops"
+      ]
+    },
+    {
+      "id": "deaddrop-the-view-3",
+      "group": "Dead drop deliveries",
+      "name": "The View dead drop 3",
+      "steps": [
+        "28-the-view-jobs-dead-drops"
+      ]
+    },
+    {
+      "id": "billboard-downtown-1",
+      "group": "Billboard hacks",
+      "name": "Downtown billboard 1",
+      "steps": [
+        "12-downtown-trouble-billboard-triumvirate-north"
+      ]
+    },
+    {
+      "id": "billboard-downtown-2",
+      "group": "Billboard hacks",
+      "name": "Downtown billboard 2",
+      "steps": [
+        "12-downtown-trouble-billboard-triumvirate-south"
+      ]
+    },
+    {
+      "id": "billboard-downtown-3",
+      "group": "Billboard hacks",
+      "name": "Downtown billboard 3",
+      "steps": [
+        "12-downtown-trouble-billboard-concord"
+      ]
+    },
+    {
+      "id": "billboard-downtown-4",
+      "group": "Billboard hacks",
+      "name": "Downtown billboard 4 (Charter Hill)",
+      "steps": [
+        "12-downtown-trouble-billboard-charter"
+      ]
+    },
+    {
+      "id": "billboard-anchor-1",
+      "group": "Billboard hacks",
+      "name": "Anchor billboard 1",
+      "steps": [
+        "18-anchor-trouble-billboard-shimmering"
+      ]
+    },
+    {
+      "id": "billboard-anchor-2",
+      "group": "Billboard hacks",
+      "name": "Anchor billboard 2",
+      "steps": [
+        "18-anchor-trouble-billboard-crystal"
+      ]
+    },
+    {
+      "id": "billboard-anchor-3",
+      "group": "Billboard hacks",
+      "name": "Anchor billboard 3",
+      "steps": [
+        "18-anchor-trouble-billboard-eden"
+      ]
+    },
+    {
+      "id": "billboard-rezoning-1",
+      "group": "Billboard hacks",
+      "name": "Rezoning billboard 1",
+      "steps": [
+        "21-omnistat-and-jobs-billboard-south"
+      ]
+    },
+    {
+      "id": "billboard-rezoning-2",
+      "group": "Billboard hacks",
+      "name": "Rezoning billboard 2",
+      "steps": [
+        "21-omnistat-and-jobs-billboard-north"
+      ]
+    },
+    {
+      "id": "billboard-the-view-1",
+      "group": "Billboard hacks",
+      "name": "The View billboard 1",
+      "steps": [
+        "28-the-view-jobs-billboard-regatta"
+      ]
+    },
+    {
+      "id": "billboard-the-view-2",
+      "group": "Billboard hacks",
+      "name": "The View billboard 2",
+      "steps": [
+        "28-the-view-jobs-billboard-pier-east"
+      ]
+    },
+    {
+      "id": "billboard-the-view-3",
+      "group": "Billboard hacks",
+      "name": "The View billboard 3",
+      "steps": [
+        "28-the-view-jobs-billboard-pier-west"
+      ]
+    },
+    {
+      "id": "gridleaks-downtown",
+      "group": "gridLeaks",
+      "name": "Downtown, 87 gridLeaks",
+      "steps": [
+        "31-gridleaks-downtown"
+      ]
+    },
+    {
+      "id": "gridleaks-anchor",
+      "group": "gridLeaks",
+      "name": "Anchor, 83 gridLeaks",
+      "steps": [
+        "31-gridleaks-anchor"
+      ]
+    },
+    {
+      "id": "gridleaks-rezoning",
+      "group": "gridLeaks",
+      "name": "Rezoning, 74 gridLeaks",
+      "steps": [
+        "31-gridleaks-rezoning"
+      ]
+    },
+    {
+      "id": "gridleaks-the-view",
+      "group": "gridLeaks",
+      "name": "The View, 80 gridLeaks",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "bag-centurian-yards-1",
+      "group": "Secret bags",
+      "name": "Centurian Yards bag 1",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-middle"
+      ]
+    },
+    {
+      "id": "bag-back-in-the-game-1",
+      "group": "Secret bags",
+      "name": "Back in the Game bag 1",
+      "steps": [
+        "04-back-in-the-game-lower"
+      ]
+    },
+    {
+      "id": "bag-back-in-the-game-2",
+      "group": "Secret bags",
+      "name": "Back in the Game bag 2",
+      "steps": [
+        "04-back-in-the-game-offices"
+      ]
+    },
+    {
+      "id": "bag-concord-plaza-1",
+      "group": "Secret bags",
+      "name": "Concord Plaza bag 1",
+      "steps": [
+        "09-centurian-and-concord-concord-plaza-birdman"
+      ]
+    },
+    {
+      "id": "bag-triumvirate-drive-1",
+      "group": "Secret bags",
+      "name": "Triumvirate Drive bag 1",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-north"
+      ]
+    },
+    {
+      "id": "bag-triumvirate-drive-2",
+      "group": "Secret bags",
+      "name": "Triumvirate Drive bag 2",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-middle"
+      ]
+    },
+    {
+      "id": "bag-triumvirate-drive-3",
+      "group": "Secret bags",
+      "name": "Triumvirate Drive bag 3",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-safe-house"
+      ]
+    },
+    {
+      "id": "bag-charter-hill-1",
+      "group": "Secret bags",
+      "name": "Charter Hill bag 1",
+      "steps": [
+        "10-triumvirate-and-charter-charter-hill-screen"
+      ]
+    },
+    {
+      "id": "bag-shimmering-heights-1",
+      "group": "Secret bags",
+      "name": "Shimmering Heights bag 1",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-safe-house"
+      ]
+    },
+    {
+      "id": "bag-shimmering-heights-2",
+      "group": "Secret bags",
+      "name": "Shimmering Heights bag 2",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-pirandello"
+      ]
+    },
+    {
+      "id": "bag-savant-extraordinaire-1",
+      "group": "Secret bags",
+      "name": "Savant Extraordinaire bag 1",
+      "steps": [
+        "06-savant-extraordinaire-climb"
+      ]
+    },
+    {
+      "id": "bag-savant-extraordinaire-2",
+      "group": "Secret bags",
+      "name": "Savant Extraordinaire bag 2",
+      "steps": [
+        "06-savant-extraordinaire-slide"
+      ]
+    },
+    {
+      "id": "bag-crystal-valley-1",
+      "group": "Secret bags",
+      "name": "Crystal Valley bag 1",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-safe-house"
+      ]
+    },
+    {
+      "id": "bag-crystal-valley-2",
+      "group": "Secret bags",
+      "name": "Crystal Valley bag 2",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-gastro"
+      ]
+    },
+    {
+      "id": "bag-eden-village-1",
+      "group": "Secret bags",
+      "name": "Eden Village bag 1",
+      "steps": [
+        "16-eden-village-eden-village-safe-house"
+      ]
+    },
+    {
+      "id": "bag-eden-village-2",
+      "group": "Secret bags",
+      "name": "Eden Village bag 2",
+      "steps": [
+        "16-eden-village-eden-village-west"
+      ]
+    },
+    {
+      "id": "bag-benefactor-1",
+      "group": "Secret bags",
+      "name": "Benefactor bag 1",
+      "steps": [
+        "08-benefactor-lower"
+      ]
+    },
+    {
+      "id": "bag-benefactor-2",
+      "group": "Secret bags",
+      "name": "Benefactor bag 2",
+      "steps": [
+        "08-benefactor-top"
+      ]
+    },
+    {
+      "id": "bag-development-zone-1",
+      "group": "Secret bags",
+      "name": "Development Zone bag 1",
+      "steps": [
+        "20-development-zone-development-zone-tower"
+      ]
+    },
+    {
+      "id": "bag-development-zone-2",
+      "group": "Secret bags",
+      "name": "Development Zone bag 2",
+      "steps": [
+        "20-development-zone-development-zone-safe-house"
+      ]
+    },
+    {
+      "id": "bag-development-zone-3",
+      "group": "Secret bags",
+      "name": "Development Zone bag 3",
+      "steps": [
+        "20-development-zone-development-zone-west"
+      ]
+    },
+    {
+      "id": "bag-vive-la-resistance-1",
+      "group": "Secret bags",
+      "name": "Vive La Resistance bag 1",
+      "steps": [
+        "15-vive-la-resistance-turrets"
+      ]
+    },
+    {
+      "id": "bag-vive-la-resistance-2",
+      "group": "Secret bags",
+      "name": "Vive La Resistance bag 2",
+      "steps": [
+        "15-vive-la-resistance-crane"
+      ]
+    },
+    {
+      "id": "bag-omnistat-tunnels-1",
+      "group": "Secret bags",
+      "name": "OmniStat Tunnels bag 1",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-containers"
+      ]
+    },
+    {
+      "id": "bag-omnistat-tunnels-2",
+      "group": "Secret bags",
+      "name": "OmniStat Tunnels bag 2",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-safe-house"
+      ]
+    },
+    {
+      "id": "bag-omnistat-tunnels-3",
+      "group": "Secret bags",
+      "name": "OmniStat Tunnels bag 3",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-treatment"
+      ]
+    },
+    {
+      "id": "bag-thy-kingdom-come-1",
+      "group": "Secret bags",
+      "name": "Thy Kingdom Come bag 1",
+      "steps": [
+        "25-thy-kingdom-come-down"
+      ]
+    },
+    {
+      "id": "bag-thy-kingdom-come-2",
+      "group": "Secret bags",
+      "name": "Thy Kingdom Come bag 2",
+      "steps": [
+        "25-thy-kingdom-come-inside"
+      ]
+    },
+    {
+      "id": "bag-ocean-pier-1",
+      "group": "Secret bags",
+      "name": "Ocean Pier bag 1",
+      "steps": [
+        "24-ocean-pier-ocean-pier-safe-house"
+      ]
+    },
+    {
+      "id": "bag-ocean-pier-2",
+      "group": "Secret bags",
+      "name": "Ocean Pier bag 2",
+      "steps": [
+        "24-ocean-pier-ocean-pier-waterfalls"
+      ]
+    },
+    {
+      "id": "bag-ocean-pier-3",
+      "group": "Secret bags",
+      "name": "Ocean Pier bag 3",
+      "steps": [
+        "24-ocean-pier-ocean-pier-middle"
+      ]
+    },
+    {
+      "id": "bag-ocean-pier-4",
+      "group": "Secret bags",
+      "name": "Ocean Pier bag 4",
+      "steps": [
+        "24-ocean-pier-ocean-pier-west"
+      ]
+    },
+    {
+      "id": "bag-prisoner-x-1",
+      "group": "Secret bags",
+      "name": "Prisoner X bag 1",
+      "steps": [
+        "22-prisoner-x-headquarters"
+      ]
+    },
+    {
+      "id": "bag-prisoner-x-2",
+      "group": "Secret bags",
+      "name": "Prisoner X bag 2",
+      "steps": [
+        "22-prisoner-x-towers"
+      ]
+    },
+    {
+      "id": "bag-regatta-bay-1",
+      "group": "Secret bags",
+      "name": "Regatta Bay bag 1",
+      "steps": [
+        "27-regatta-bay-regatta-bay-north"
+      ]
+    },
+    {
+      "id": "bag-regatta-bay-2",
+      "group": "Secret bags",
+      "name": "Regatta Bay bag 2",
+      "steps": [
+        "27-regatta-bay-regatta-bay-safe-house"
+      ]
+    },
+    {
+      "id": "bag-family-matters-1",
+      "group": "Secret bags",
+      "name": "Family Matters bag 1",
+      "steps": [
+        "26-family-matters-museum"
+      ]
+    },
+    {
+      "id": "bag-family-matters-2",
+      "group": "Secret bags",
+      "name": "Family Matters bag 2",
+      "steps": [
+        "26-family-matters-lift-shaft"
+      ]
+    },
+    {
+      "id": "bag-the-shard-1",
+      "group": "Secret bags",
+      "name": "The Shard bag 1",
+      "steps": [
+        "30-the-shard-lift-shaft"
+      ]
+    },
+    {
+      "id": "bag-the-shard-2",
+      "group": "Secret bags",
+      "name": "The Shard bag 2",
+      "steps": [
+        "30-the-shard-helipad"
+      ]
+    },
+    {
+      "id": "doc-faith-connors",
+      "group": "Documents",
+      "name": "Faith Connors",
+      "steps": [
+        "01-release-documents"
+      ]
+    },
+    {
+      "id": "doc-noah-kekai",
+      "group": "Documents",
+      "name": "Noah Kekai",
+      "steps": [
+        "01-release-documents"
+      ]
+    },
+    {
+      "id": "doc-kruger-holding",
+      "group": "Documents",
+      "name": "Kruger Holding",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-check"
+      ]
+    },
+    {
+      "id": "doc-sky-city-and-the-shard",
+      "group": "Documents",
+      "name": "Sky City and the Shard",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-check"
+      ]
+    },
+    {
+      "id": "doc-nomad",
+      "group": "Documents",
+      "name": "Nomad",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-check"
+      ]
+    },
+    {
+      "id": "doc-the-conglomerate",
+      "group": "Documents",
+      "name": "The Conglomerate",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-check"
+      ]
+    },
+    {
+      "id": "doc-the-omnistat-years",
+      "group": "Documents",
+      "name": "The OmniStat Years",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-check"
+      ]
+    },
+    {
+      "id": "doc-elysium-corp",
+      "group": "Documents",
+      "name": "Elysium Corp",
+      "steps": [
+        "04-back-in-the-game-lower"
+      ]
+    },
+    {
+      "id": "doc-gabriel-kruger",
+      "group": "Documents",
+      "name": "Gabriel Kruger",
+      "steps": [
+        "04-back-in-the-game-offices"
+      ]
+    },
+    {
+      "id": "doc-martin-connors",
+      "group": "Documents",
+      "name": "Martin Connors",
+      "steps": [
+        "09-centurian-and-concord-concord-plaza-check"
+      ]
+    },
+    {
+      "id": "doc-downtown",
+      "group": "Documents",
+      "name": "Downtown",
+      "steps": [
+        "09-centurian-and-concord-concord-plaza-check"
+      ]
+    },
+    {
+      "id": "doc-birdman",
+      "group": "Documents",
+      "name": "Birdman",
+      "steps": [
+        "09-centurian-and-concord-concord-plaza-check"
+      ]
+    },
+    {
+      "id": "doc-the-kruger-uprising",
+      "group": "Documents",
+      "name": "The Kruger Uprising",
+      "steps": [
+        "09-centurian-and-concord-concord-plaza-check"
+      ]
+    },
+    {
+      "id": "doc-erika-connors",
+      "group": "Documents",
+      "name": "Erika Connors",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "doc-the-civil-war",
+      "group": "Documents",
+      "name": "The Civil War",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "doc-silvine-systems",
+      "group": "Documents",
+      "name": "Silvine Systems",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "doc-icarus",
+      "group": "Documents",
+      "name": "Icarus",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "doc-bryson-industries",
+      "group": "Documents",
+      "name": "Bryson Industries",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-check"
+      ]
+    },
+    {
+      "id": "doc-cascadia-founded",
+      "group": "Documents",
+      "name": "Cascadia Founded",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-check"
+      ]
+    },
+    {
+      "id": "doc-dogen",
+      "group": "Documents",
+      "name": "Dogen",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-check"
+      ]
+    },
+    {
+      "id": "doc-anchor",
+      "group": "Documents",
+      "name": "Anchor",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-check"
+      ]
+    },
+    {
+      "id": "doc-allcom",
+      "group": "Documents",
+      "name": "AllCom",
+      "steps": [
+        "06-savant-extraordinaire-climb"
+      ]
+    },
+    {
+      "id": "doc-plastic",
+      "group": "Documents",
+      "name": "Plastic",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-check"
+      ]
+    },
+    {
+      "id": "doc-aline-maera",
+      "group": "Documents",
+      "name": "Aline Maera",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-check"
+      ]
+    },
+    {
+      "id": "doc-the-triumvirate-war",
+      "group": "Documents",
+      "name": "The Triumvirate War",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-check"
+      ]
+    },
+    {
+      "id": "doc-rise-of-the-corporate-houses",
+      "group": "Documents",
+      "name": "Rise of the Corporate Houses",
+      "steps": [
+        "16-eden-village-eden-village-check"
+      ]
+    },
+    {
+      "id": "doc-beatrix-bloch",
+      "group": "Documents",
+      "name": "Beatrix Bloch",
+      "steps": [
+        "16-eden-village-eden-village-check"
+      ]
+    },
+    {
+      "id": "doc-anansi-group",
+      "group": "Documents",
+      "name": "Anansi Group",
+      "steps": [
+        "08-benefactor-lower"
+      ]
+    },
+    {
+      "id": "doc-the-november-riots",
+      "group": "Documents",
+      "name": "The November Riots",
+      "steps": [
+        "10-triumvirate-and-charter-charter-hill-check"
+      ]
+    },
+    {
+      "id": "doc-callaghan-construction-corp",
+      "group": "Documents",
+      "name": "Callaghan Construction Corp",
+      "steps": [
+        "10-triumvirate-and-charter-charter-hill-check"
+      ]
+    },
+    {
+      "id": "doc-the-conglomerate-seizes-power",
+      "group": "Documents",
+      "name": "The Conglomerate Seizes Power",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "doc-rebecca-thane",
+      "group": "Documents",
+      "name": "Rebecca Thane",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "doc-the-omnistat-tunnels",
+      "group": "Documents",
+      "name": "The OmniStat Tunnels",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "doc-development-zone-g",
+      "group": "Documents",
+      "name": "Development Zone G",
+      "steps": [
+        "20-development-zone-development-zone-check"
+      ]
+    },
+    {
+      "id": "doc-everdyne-energy",
+      "group": "Documents",
+      "name": "Everdyne Energy",
+      "steps": [
+        "20-development-zone-development-zone-check"
+      ]
+    },
+    {
+      "id": "doc-cascadia-logistics",
+      "group": "Documents",
+      "name": "Cascadia Logistics",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "doc-the-view",
+      "group": "Documents",
+      "name": "The View",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "doc-maya-media-group",
+      "group": "Documents",
+      "name": "Maya Media Group",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "doc-isabel-kruger",
+      "group": "Documents",
+      "name": "Isabel Kruger",
+      "steps": [
+        "25-thy-kingdom-come-aline"
+      ]
+    },
+    {
+      "id": "doc-raposa",
+      "group": "Documents",
+      "name": "Raposa",
+      "steps": [
+        "27-regatta-bay-regatta-bay-check"
+      ]
+    },
+    {
+      "id": "doc-pirandello-group",
+      "group": "Documents",
+      "name": "Pirandello Group",
+      "steps": [
+        "27-regatta-bay-regatta-bay-check"
+      ]
+    },
+    {
+      "id": "doc-wfyo-insurance",
+      "group": "Documents",
+      "name": "WFYO Insurance",
+      "steps": [
+        "27-regatta-bay-regatta-bay-check"
+      ]
+    },
+    {
+      "id": "rec-new-guy-1",
+      "group": "Recordings",
+      "name": "New Guy 1",
+      "steps": [
+        "09-centurian-and-concord-leaks"
+      ]
+    },
+    {
+      "id": "rec-new-guy-2",
+      "group": "Recordings",
+      "name": "New Guy 2",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "rec-new-guy-3",
+      "group": "Recordings",
+      "name": "New Guy 3",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "rec-new-guy-4",
+      "group": "Recordings",
+      "name": "New Guy 4",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "rec-new-guy-5",
+      "group": "Recordings",
+      "name": "New Guy 5",
+      "steps": [
+        "31-gridleaks-the-view"
+      ]
+    },
+    {
+      "id": "rec-one-hand-clapping-1",
+      "group": "Recordings",
+      "name": "One Hand Clapping 1",
+      "steps": [
+        "09-centurian-and-concord-centurian-yards-check"
+      ]
+    },
+    {
+      "id": "rec-one-hand-clapping-2",
+      "group": "Recordings",
+      "name": "One Hand Clapping 2",
+      "steps": [
+        "06-savant-extraordinaire-climb"
+      ]
+    },
+    {
+      "id": "rec-one-hand-clapping-3",
+      "group": "Recordings",
+      "name": "One Hand Clapping 3",
+      "steps": [
+        "08-benefactor-lower"
+      ]
+    },
+    {
+      "id": "rec-one-hand-clapping-4",
+      "group": "Recordings",
+      "name": "One Hand Clapping 4",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "rec-one-hand-clapping-5",
+      "group": "Recordings",
+      "name": "One Hand Clapping 5",
+      "steps": [
+        "25-thy-kingdom-come-inside"
+      ]
+    },
+    {
+      "id": "rec-the-connors-equation-1",
+      "group": "Recordings",
+      "name": "The Connors Equation 1",
+      "steps": [
+        "04-back-in-the-game-lower"
+      ]
+    },
+    {
+      "id": "rec-the-connors-equation-2",
+      "group": "Recordings",
+      "name": "The Connors Equation 2",
+      "steps": [
+        "06-savant-extraordinaire-slide"
+      ]
+    },
+    {
+      "id": "rec-the-connors-equation-3",
+      "group": "Recordings",
+      "name": "The Connors Equation 3",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-check"
+      ]
+    },
+    {
+      "id": "rec-the-connors-equation-4",
+      "group": "Recordings",
+      "name": "The Connors Equation 4",
+      "steps": [
+        "16-eden-village-eden-village-check"
+      ]
+    },
+    {
+      "id": "rec-the-connors-equation-5",
+      "group": "Recordings",
+      "name": "The Connors Equation 5",
+      "steps": [
+        "22-prisoner-x-towers"
+      ]
+    },
+    {
+      "id": "rec-travel-diary-1",
+      "group": "Recordings",
+      "name": "Travel Diary 1",
+      "steps": [
+        "04-back-in-the-game-offices"
+      ]
+    },
+    {
+      "id": "rec-travel-diary-2",
+      "group": "Recordings",
+      "name": "Travel Diary 2",
+      "steps": [
+        "09-centurian-and-concord-concord-plaza-check"
+      ]
+    },
+    {
+      "id": "rec-travel-diary-3",
+      "group": "Recordings",
+      "name": "Travel Diary 3",
+      "steps": [
+        "20-development-zone-development-zone-check"
+      ]
+    },
+    {
+      "id": "rec-travel-diary-4",
+      "group": "Recordings",
+      "name": "Travel Diary 4",
+      "steps": [
+        "27-regatta-bay-regatta-bay-check"
+      ]
+    },
+    {
+      "id": "rec-travel-diary-5",
+      "group": "Recordings",
+      "name": "Travel Diary 5",
+      "steps": [
+        "26-family-matters-apartment"
+      ]
+    },
+    {
+      "id": "rec-omnistat-gold-1",
+      "group": "Recordings",
+      "name": "OmniStat Gold 1",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "rec-omnistat-gold-2",
+      "group": "Recordings",
+      "name": "OmniStat Gold 2",
+      "steps": [
+        "08-benefactor-top"
+      ]
+    },
+    {
+      "id": "rec-omnistat-gold-3",
+      "group": "Recordings",
+      "name": "OmniStat Gold 3",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "rec-omnistat-gold-4",
+      "group": "Recordings",
+      "name": "OmniStat Gold 4",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "rec-omnistat-gold-5",
+      "group": "Recordings",
+      "name": "OmniStat Gold 5",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "rec-the-scientific-principle-1",
+      "group": "Recordings",
+      "name": "The Scientific Principle 1",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "rec-the-scientific-principle-2",
+      "group": "Recordings",
+      "name": "The Scientific Principle 2",
+      "steps": [
+        "13-shimmering-and-crystal-shimmering-heights-check"
+      ]
+    },
+    {
+      "id": "rec-the-scientific-principle-3",
+      "group": "Recordings",
+      "name": "The Scientific Principle 3",
+      "steps": [
+        "16-eden-village-eden-village-check"
+      ]
+    },
+    {
+      "id": "rec-the-scientific-principle-4",
+      "group": "Recordings",
+      "name": "The Scientific Principle 4",
+      "steps": [
+        "15-vive-la-resistance-crane"
+      ]
+    },
+    {
+      "id": "rec-the-scientific-principle-5",
+      "group": "Recordings",
+      "name": "The Scientific Principle 5",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "rec-paths-diverged-1",
+      "group": "Recordings",
+      "name": "Paths Diverged 1",
+      "steps": [
+        "10-triumvirate-and-charter-triumvirate-drive-check"
+      ]
+    },
+    {
+      "id": "rec-paths-diverged-2",
+      "group": "Recordings",
+      "name": "Paths Diverged 2",
+      "steps": [
+        "13-shimmering-and-crystal-crystal-valley-check"
+      ]
+    },
+    {
+      "id": "rec-paths-diverged-3",
+      "group": "Recordings",
+      "name": "Paths Diverged 3",
+      "steps": [
+        "15-vive-la-resistance-turrets"
+      ]
+    },
+    {
+      "id": "rec-paths-diverged-4",
+      "group": "Recordings",
+      "name": "Paths Diverged 4",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "rec-paths-diverged-5",
+      "group": "Recordings",
+      "name": "Paths Diverged 5",
+      "steps": [
+        "30-the-shard-lift-shaft"
+      ]
+    },
+    {
+      "id": "rec-subterranean-love-1",
+      "group": "Recordings",
+      "name": "Subterranean Love 1",
+      "steps": [
+        "06-savant-extraordinaire-roof"
+      ]
+    },
+    {
+      "id": "rec-subterranean-love-2",
+      "group": "Recordings",
+      "name": "Subterranean Love 2",
+      "steps": [
+        "10-triumvirate-and-charter-charter-hill-check"
+      ]
+    },
+    {
+      "id": "rec-subterranean-love-3",
+      "group": "Recordings",
+      "name": "Subterranean Love 3",
+      "steps": [
+        "21-omnistat-and-jobs-omnistat-tunnels-check"
+      ]
+    },
+    {
+      "id": "rec-subterranean-love-4",
+      "group": "Recordings",
+      "name": "Subterranean Love 4",
+      "steps": [
+        "20-development-zone-development-zone-check"
+      ]
+    },
+    {
+      "id": "rec-subterranean-love-5",
+      "group": "Recordings",
+      "name": "Subterranean Love 5",
+      "steps": [
+        "26-family-matters-lift-shaft"
+      ]
+    },
+    {
+      "id": "rec-a-new-life-1",
+      "group": "Recordings",
+      "name": "A New Life 1",
+      "steps": [
+        "24-ocean-pier-ocean-pier-check"
+      ]
+    },
+    {
+      "id": "rec-a-new-life-2",
+      "group": "Recordings",
+      "name": "A New Life 2",
+      "steps": [
+        "22-prisoner-x-headquarters"
+      ]
+    },
+    {
+      "id": "rec-a-new-life-3",
+      "group": "Recordings",
+      "name": "A New Life 3",
+      "steps": [
+        "25-thy-kingdom-come-down"
+      ]
+    },
+    {
+      "id": "rec-a-new-life-4",
+      "group": "Recordings",
+      "name": "A New Life 4",
+      "steps": [
+        "27-regatta-bay-regatta-bay-check"
+      ]
+    },
+    {
+      "id": "rec-a-new-life-5",
+      "group": "Recordings",
+      "name": "A New Life 5",
+      "steps": [
+        "30-the-shard-helipad"
+      ]
+    },
+    {
+      "id": "parts-first-10",
+      "group": "Electronic parts",
+      "name": "First 10 parts",
+      "steps": [
+        "02-first-roofs-parts"
+      ]
+    },
+    {
+      "id": "parts-all",
+      "group": "Electronic parts",
+      "name": "All 251 parts",
+      "steps": [
+        "40-parts-3-check"
+      ]
+    }
+  ]
 }
