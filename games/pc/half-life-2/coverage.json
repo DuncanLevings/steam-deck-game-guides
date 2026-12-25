@@ -1,0 +1,1036 @@
+{
+  "achievements": [
+    {
+      "id": "ach-defiant",
+      "name": "Defiant",
+      "desc": "Hit the officer with the can",
+      "steps": [
+        "01-point-insertion-can"
+      ]
+    },
+    {
+      "id": "ach-submissive",
+      "name": "Submissive",
+      "desc": "Bin the can",
+      "steps": [
+        "01-point-insertion-can"
+      ]
+    },
+    {
+      "id": "ach-malcontent",
+      "name": "Malcontent",
+      "desc": "Escape the raid",
+      "steps": [
+        "01-point-insertion-roofs"
+      ]
+    },
+    {
+      "id": "ach-what-cat",
+      "name": "What cat?",
+      "desc": "Break the small teleporter",
+      "steps": [
+        "01-point-insertion-what-cat"
+      ]
+    },
+    {
+      "id": "ach-trusty-hardware",
+      "name": "Trusty Hardware",
+      "desc": "Take the crowbar",
+      "steps": [
+        "01-point-insertion-crowbar"
+      ]
+    },
+    {
+      "id": "ach-barnacle-bowling",
+      "name": "Barnacle Bowling",
+      "desc": "5 barnacles, one blast",
+      "steps": [
+        "02-route-kanal-barnacles"
+      ]
+    },
+    {
+      "id": "ach-anchor-s-aweigh",
+      "name": "Anchor's Aweigh!",
+      "desc": "Get the airboat",
+      "steps": [
+        "02-route-kanal-airboat"
+      ]
+    },
+    {
+      "id": "ach-heavy-weapons",
+      "name": "Heavy Weapons",
+      "desc": "Get the boat gun",
+      "steps": [
+        "04-water-hazard-2-gun"
+      ]
+    },
+    {
+      "id": "ach-vorticough",
+      "name": "Vorticough",
+      "desc": "Find the singing vortigaunt",
+      "steps": [
+        "04-water-hazard-2-vorticough"
+      ]
+    },
+    {
+      "id": "ach-revenge",
+      "name": "Revenge!",
+      "desc": "Destroy the chopper",
+      "steps": [
+        "04-water-hazard-2-chopper"
+      ]
+    },
+    {
+      "id": "ach-blast-from-the-past",
+      "name": "Blast from the Past",
+      "desc": "Find the charger faceplate",
+      "steps": [
+        "05-black-mesa-east-faceplate"
+      ]
+    },
+    {
+      "id": "ach-zero-point-energy",
+      "name": "Zero-Point Energy",
+      "desc": "Get the Gravity Gun",
+      "steps": [
+        "05-black-mesa-east-gravity-gun"
+      ]
+    },
+    {
+      "id": "ach-two-points",
+      "name": "Two Points",
+      "desc": "Score with DOG's ball",
+      "steps": [
+        "05-black-mesa-east-basket"
+      ]
+    },
+    {
+      "id": "ach-zombie-chopper",
+      "name": "Zombie Chopper",
+      "desc": "Ravenholm, Gravity Gun only",
+      "steps": [
+        "06-ravenholm-zombie-chopper"
+      ]
+    },
+    {
+      "id": "ach-hallowed-ground",
+      "name": "Hallowed Ground",
+      "desc": "Cross the cemetery with Grigori",
+      "steps": [
+        "06-ravenholm-cemetery"
+      ]
+    },
+    {
+      "id": "ach-osha-violation",
+      "name": "OSHA Violation",
+      "desc": "3 kills with the crane",
+      "steps": [
+        "07-highway-17-1-crane"
+      ]
+    },
+    {
+      "id": "ach-targetted-advertising",
+      "name": "Targetted Advertising",
+      "desc": "Pin the billboard soldier",
+      "steps": [
+        "08-highway-17-2-crossbow"
+      ]
+    },
+    {
+      "id": "ach-where-cubbage-fears-to-tread",
+      "name": "Where Cubbage Fears to Tread",
+      "desc": "Down the Odessa gunship",
+      "steps": [
+        "07-highway-17-1-odessa"
+      ]
+    },
+    {
+      "id": "ach-one-man-army",
+      "name": "One Man Army",
+      "desc": "6 gunships",
+      "steps": [
+        "09-sandtraps-yard"
+      ]
+    },
+    {
+      "id": "ach-keep-off-the-sand",
+      "name": "Keep Off the Sand!",
+      "desc": "Cross the beach off the sand",
+      "steps": [
+        "09-sandtraps-keep-off"
+      ]
+    },
+    {
+      "id": "ach-bug-hunt",
+      "name": "Bug Hunt",
+      "desc": "50 antlion kills",
+      "steps": [
+        "10-nova-prospekt-bug-hunt"
+      ]
+    },
+    {
+      "id": "ach-flushed",
+      "name": "Flushed",
+      "desc": "Toilet kill",
+      "steps": [
+        "10-nova-prospekt-toilet"
+      ]
+    },
+    {
+      "id": "ach-hack-attack",
+      "name": "Hack Attack!",
+      "desc": "5 manhack kills",
+      "steps": [
+        "11-entanglement-hack-attack"
+      ]
+    },
+    {
+      "id": "ach-warden-freeman",
+      "name": "Warden Freeman",
+      "desc": "Second turret stand",
+      "steps": [
+        "11-entanglement-second-stand"
+      ]
+    },
+    {
+      "id": "ach-follow-freeman",
+      "name": "Follow Freeman",
+      "desc": "Lead a rebel squad",
+      "steps": [
+        "12-anticitizen-one-1-squad"
+      ]
+    },
+    {
+      "id": "ach-radiation-levels-detected",
+      "name": "Radiation Levels Detected",
+      "desc": "Cross the toxic tunnel",
+      "steps": [
+        "12-anticitizen-one-1-sludge"
+      ]
+    },
+    {
+      "id": "ach-plaza-defender",
+      "name": "Plaza Defender",
+      "desc": "Hold the plaza",
+      "steps": [
+        "13-anticitizen-one-2-plaza"
+      ]
+    },
+    {
+      "id": "ach-counter-sniper",
+      "name": "Counter-Sniper",
+      "desc": "5 snipers",
+      "steps": [
+        "14-follow-freeman-1-snipers-3-5"
+      ]
+    },
+    {
+      "id": "ach-fight-the-power",
+      "name": "Fight the Power",
+      "desc": "Stop 3 generators",
+      "steps": [
+        "14-follow-freeman-1-generators"
+      ]
+    },
+    {
+      "id": "ach-giant-killer",
+      "name": "Giant Killer",
+      "desc": "Rooftop striders",
+      "steps": [
+        "15-follow-freeman-2-roof"
+      ]
+    },
+    {
+      "id": "ach-atomizer",
+      "name": "Atomizer",
+      "desc": "15 soldiers into ball fields",
+      "steps": [
+        "16-our-benefactors-atomizer"
+      ]
+    },
+    {
+      "id": "ach-singularity-collapse",
+      "name": "Singularity Collapse",
+      "desc": "Destroy the reactor",
+      "steps": [
+        "16-our-benefactors-reactor"
+      ]
+    },
+    {
+      "id": "ach-lambda-locator",
+      "name": "Lambda Locator",
+      "desc": "45 caches",
+      "steps": [
+        "15-follow-freeman-2-cache-45"
+      ]
+    },
+    {
+      "id": "ach-watch-your-head",
+      "name": "Watch Your Head!",
+      "desc": "Survive the lift",
+      "steps": [
+        "17-undue-alarm-lift"
+      ]
+    },
+    {
+      "id": "ach-containment",
+      "name": "Containment",
+      "desc": "Contain the core",
+      "steps": [
+        "18-direct-intervention-stabilisers"
+      ]
+    },
+    {
+      "id": "ach-pacifist",
+      "name": "Pacifist",
+      "desc": "No stalker deaths at the core",
+      "steps": [
+        "18-direct-intervention-stabilisers"
+      ]
+    },
+    {
+      "id": "ach-car-crusher",
+      "name": "Car Crusher",
+      "desc": "15 antlions with cars",
+      "steps": [
+        "19-lowlife-car-crusher"
+      ]
+    },
+    {
+      "id": "ach-elevator-action",
+      "name": "Elevator Action",
+      "desc": "Reach the garage lift",
+      "steps": [
+        "19-lowlife-lift"
+      ]
+    },
+    {
+      "id": "ach-live-bait",
+      "name": "Live Bait",
+      "desc": "30 kills by Alyx's rifle",
+      "steps": [
+        "20-urban-flight-live-bait"
+      ]
+    },
+    {
+      "id": "ach-attica",
+      "name": "Attica!",
+      "desc": "Attic gunship",
+      "steps": [
+        "20-urban-flight-attic"
+      ]
+    },
+    {
+      "id": "ach-citizen-escort",
+      "name": "Citizen Escort",
+      "desc": "No citizen deaths",
+      "steps": [
+        "21-exit-17-escort"
+      ]
+    },
+    {
+      "id": "ach-escape-from-city-17",
+      "name": "Escape From City 17",
+      "desc": "Finish",
+      "steps": [
+        "21-exit-17-strider"
+      ]
+    },
+    {
+      "id": "ach-the-one-free-bullet",
+      "name": "The One Free Bullet",
+      "desc": "Whole episode, one bullet",
+      "steps": [
+        "21-exit-17-free-bullet"
+      ]
+    },
+    {
+      "id": "ach-zombie-que",
+      "name": "Zombie-que",
+      "desc": "Ignite 15 zombies",
+      "steps": [
+        "19-lowlife-flares"
+      ]
+    },
+    {
+      "id": "ach-conservationist",
+      "name": "Conservationist",
+      "desc": "5 kills, one ball",
+      "steps": [
+        "18-direct-intervention-conservationist"
+      ]
+    },
+    {
+      "id": "ach-think-fast",
+      "name": "Think Fast!",
+      "desc": "Return an elite's ball",
+      "steps": [
+        "18-direct-intervention-think-fast"
+      ]
+    },
+    {
+      "id": "ach-acid-reflex",
+      "name": "Acid Reflex",
+      "desc": "Kill an acid worker",
+      "steps": [
+        "22-to-the-white-forest-acid"
+      ]
+    },
+    {
+      "id": "ach-get-some-grub",
+      "name": "Get Some Grub",
+      "desc": "333 grubs",
+      "steps": [
+        "24-this-vortal-coil-2-last-grub"
+      ]
+    },
+    {
+      "id": "ach-pi-ata-party",
+      "name": "Piñata Party",
+      "desc": "9 web caches",
+      "steps": [
+        "24-this-vortal-coil-2-webs-8-9"
+      ]
+    },
+    {
+      "id": "ach-into-the-breach",
+      "name": "Into the Breach",
+      "desc": "Hold the mine",
+      "steps": [
+        "23-this-vortal-coil-1-siege"
+      ]
+    },
+    {
+      "id": "ach-twofer",
+      "name": "Twofer",
+      "desc": "Kill both guards",
+      "steps": [
+        "25-freeman-pontifex-twofer"
+      ]
+    },
+    {
+      "id": "ach-hit-and-run",
+      "name": "Hit and Run",
+      "desc": "20 car kills",
+      "steps": [
+        "27-under-the-radar-hit-and-run"
+      ]
+    },
+    {
+      "id": "ach-meet-the-hunters",
+      "name": "Meet the Hunters",
+      "desc": "Beat the ambush",
+      "steps": [
+        "26-riding-shotgun-hunters"
+      ]
+    },
+    {
+      "id": "ach-puttin-on-a-clinic",
+      "name": "Puttin' On a Clinic",
+      "desc": "No missed bombs",
+      "steps": [
+        "26-riding-shotgun-clinic"
+      ]
+    },
+    {
+      "id": "ach-gunishment",
+      "name": "Gunishment!",
+      "desc": "Destroy the autogun",
+      "steps": [
+        "27-under-the-radar-autogun"
+      ]
+    },
+    {
+      "id": "ach-cache-checker",
+      "name": "Cache Checker",
+      "desc": "5 radar caches",
+      "steps": [
+        "27-under-the-radar-hanging"
+      ]
+    },
+    {
+      "id": "ach-gordon-propelled-rocket",
+      "name": "Gordon Propelled Rocket",
+      "desc": "Open the rocket cache",
+      "steps": [
+        "27-under-the-radar-rocket"
+      ]
+    },
+    {
+      "id": "ach-pedal-to-the-metal",
+      "name": "Pedal to the Metal",
+      "desc": "Beat DOG",
+      "steps": [
+        "27-under-the-radar-race"
+      ]
+    },
+    {
+      "id": "ach-quiet-mountain-getaway",
+      "name": "Quiet Mountain Getaway",
+      "desc": "Inn ambush",
+      "steps": [
+        "27-under-the-radar-inn"
+      ]
+    },
+    {
+      "id": "ach-little-rocket-man",
+      "name": "Little Rocket Man",
+      "desc": "Gnome in the rocket",
+      "excluded": "Left out by the owner: carrying the gnome through the whole episode is tedious"
+    },
+    {
+      "id": "ach-secondary-silo-secured",
+      "name": "Secondary Silo Secured",
+      "desc": "Close silo 2",
+      "steps": [
+        "28-our-mutual-fiend-silo"
+      ]
+    },
+    {
+      "id": "ach-neighborhood-watch",
+      "name": "Neighborhood Watch",
+      "desc": "Keep 3 buildings",
+      "steps": [
+        "28-our-mutual-fiend-second-half"
+      ]
+    },
+    {
+      "id": "ach-defense-of-the-armament",
+      "name": "Defense of the Armament",
+      "desc": "Save the silo",
+      "steps": [
+        "28-our-mutual-fiend-second-half"
+      ]
+    },
+    {
+      "id": "ach-payback",
+      "name": "Payback",
+      "desc": "Kill a Hunter with flechettes",
+      "steps": [
+        "26-riding-shotgun-payback"
+      ]
+    },
+    {
+      "id": "ach-grave-robber",
+      "name": "Grave Robber",
+      "desc": "Take a zombine's grenade",
+      "steps": [
+        "19-lowlife-zombines"
+      ]
+    },
+    {
+      "id": "ach-bone-breaker",
+      "name": "Bone Breaker",
+      "desc": "30 kills with thrown props",
+      "steps": [
+        "23-this-vortal-coil-1-bone-breaker"
+      ]
+    },
+    {
+      "id": "ach-deadly-harvest",
+      "name": "Deadly Harvest",
+      "desc": "Kill with your hopper",
+      "steps": [
+        "23-this-vortal-coil-1-hopper"
+      ]
+    },
+    {
+      "id": "ach-hot-potat0wned",
+      "name": "Hot Potat0wned",
+      "desc": "Return a grenade",
+      "steps": [
+        "26-riding-shotgun-grenade"
+      ]
+    },
+    {
+      "id": "ach-gnome-alone",
+      "name": "Gnome Alone",
+      "desc": "Launch the game. It unlocks by itself, at the latest on entering Episode Two",
+      "steps": [
+        "22-to-the-white-forest-start"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "lambda-01",
+      "group": "Lambda caches",
+      "name": "Lambda cache 1",
+      "steps": [
+        "01-point-insertion-lab"
+      ]
+    },
+    {
+      "id": "lambda-02",
+      "group": "Lambda caches",
+      "name": "Lambda cache 2",
+      "steps": [
+        "02-route-kanal-caches-2-3"
+      ]
+    },
+    {
+      "id": "lambda-03",
+      "group": "Lambda caches",
+      "name": "Lambda cache 3",
+      "steps": [
+        "02-route-kanal-caches-2-3"
+      ]
+    },
+    {
+      "id": "lambda-04",
+      "group": "Lambda caches",
+      "name": "Lambda cache 4",
+      "steps": [
+        "02-route-kanal-cache-4"
+      ]
+    },
+    {
+      "id": "lambda-05",
+      "group": "Lambda caches",
+      "name": "Lambda cache 5",
+      "steps": [
+        "02-route-kanal-cache-5"
+      ]
+    },
+    {
+      "id": "lambda-06",
+      "group": "Lambda caches",
+      "name": "Lambda cache 6",
+      "steps": [
+        "02-route-kanal-cache-6"
+      ]
+    },
+    {
+      "id": "lambda-07",
+      "group": "Lambda caches",
+      "name": "Lambda cache 7",
+      "steps": [
+        "02-route-kanal-cache-7"
+      ]
+    },
+    {
+      "id": "lambda-08",
+      "group": "Lambda caches",
+      "name": "Lambda cache 8",
+      "steps": [
+        "02-route-kanal-cache-8"
+      ]
+    },
+    {
+      "id": "lambda-09",
+      "group": "Lambda caches",
+      "name": "Lambda cache 9",
+      "steps": [
+        "03-water-hazard-1-cache-9"
+      ]
+    },
+    {
+      "id": "lambda-10",
+      "group": "Lambda caches",
+      "name": "Lambda cache 10",
+      "steps": [
+        "03-water-hazard-1-cache-10"
+      ]
+    },
+    {
+      "id": "lambda-11",
+      "group": "Lambda caches",
+      "name": "Lambda cache 11",
+      "steps": [
+        "03-water-hazard-1-cache-11"
+      ]
+    },
+    {
+      "id": "lambda-12",
+      "group": "Lambda caches",
+      "name": "Lambda cache 12",
+      "steps": [
+        "03-water-hazard-1-cache-12"
+      ]
+    },
+    {
+      "id": "lambda-13",
+      "group": "Lambda caches",
+      "name": "Lambda cache 13",
+      "steps": [
+        "03-water-hazard-1-cache-13"
+      ]
+    },
+    {
+      "id": "lambda-14",
+      "group": "Lambda caches",
+      "name": "Lambda cache 14",
+      "steps": [
+        "03-water-hazard-1-cache-14"
+      ]
+    },
+    {
+      "id": "lambda-15",
+      "group": "Lambda caches",
+      "name": "Lambda cache 15",
+      "steps": [
+        "03-water-hazard-1-cache-15"
+      ]
+    },
+    {
+      "id": "lambda-16",
+      "group": "Lambda caches",
+      "name": "Lambda cache 16",
+      "steps": [
+        "04-water-hazard-2-cache-16"
+      ]
+    },
+    {
+      "id": "lambda-17",
+      "group": "Lambda caches",
+      "name": "Lambda cache 17",
+      "steps": [
+        "04-water-hazard-2-cache-17"
+      ]
+    },
+    {
+      "id": "lambda-18",
+      "group": "Lambda caches",
+      "name": "Lambda cache 18",
+      "steps": [
+        "04-water-hazard-2-cache-18"
+      ]
+    },
+    {
+      "id": "lambda-19",
+      "group": "Lambda caches",
+      "name": "Lambda cache 19",
+      "steps": [
+        "05-black-mesa-east-arrive"
+      ]
+    },
+    {
+      "id": "lambda-20",
+      "group": "Lambda caches",
+      "name": "Lambda cache 20",
+      "steps": [
+        "06-ravenholm-cache-20"
+      ]
+    },
+    {
+      "id": "lambda-21",
+      "group": "Lambda caches",
+      "name": "Lambda cache 21",
+      "steps": [
+        "06-ravenholm-cache-21"
+      ]
+    },
+    {
+      "id": "lambda-22",
+      "group": "Lambda caches",
+      "name": "Lambda cache 22",
+      "steps": [
+        "06-ravenholm-cache-22"
+      ]
+    },
+    {
+      "id": "lambda-23",
+      "group": "Lambda caches",
+      "name": "Lambda cache 23",
+      "steps": [
+        "06-ravenholm-cache-23"
+      ]
+    },
+    {
+      "id": "lambda-24",
+      "group": "Lambda caches",
+      "name": "Lambda cache 24",
+      "steps": [
+        "07-highway-17-1-cache-24"
+      ]
+    },
+    {
+      "id": "lambda-25",
+      "group": "Lambda caches",
+      "name": "Lambda cache 25",
+      "steps": [
+        "07-highway-17-1-cache-25"
+      ]
+    },
+    {
+      "id": "lambda-26",
+      "group": "Lambda caches",
+      "name": "Lambda cache 26",
+      "steps": [
+        "07-highway-17-1-cache-26"
+      ]
+    },
+    {
+      "id": "lambda-27",
+      "group": "Lambda caches",
+      "name": "Lambda cache 27",
+      "steps": [
+        "08-highway-17-2-cache-27"
+      ]
+    },
+    {
+      "id": "lambda-28",
+      "group": "Lambda caches",
+      "name": "Lambda cache 28",
+      "steps": [
+        "08-highway-17-2-cache-28"
+      ]
+    },
+    {
+      "id": "lambda-29",
+      "group": "Lambda caches",
+      "name": "Lambda cache 29",
+      "steps": [
+        "09-sandtraps-cache-29"
+      ]
+    },
+    {
+      "id": "lambda-30",
+      "group": "Lambda caches",
+      "name": "Lambda cache 30",
+      "steps": [
+        "09-sandtraps-cache-30"
+      ]
+    },
+    {
+      "id": "lambda-31",
+      "group": "Lambda caches",
+      "name": "Lambda cache 31",
+      "steps": [
+        "10-nova-prospekt-cache-31"
+      ]
+    },
+    {
+      "id": "lambda-32",
+      "group": "Lambda caches",
+      "name": "Lambda cache 32",
+      "steps": [
+        "10-nova-prospekt-cache-32"
+      ]
+    },
+    {
+      "id": "lambda-33",
+      "group": "Lambda caches",
+      "name": "Lambda cache 33",
+      "steps": [
+        "10-nova-prospekt-cache-33"
+      ]
+    },
+    {
+      "id": "lambda-34",
+      "group": "Lambda caches",
+      "name": "Lambda cache 34",
+      "steps": [
+        "11-entanglement-cache-34"
+      ]
+    },
+    {
+      "id": "lambda-35",
+      "group": "Lambda caches",
+      "name": "Lambda cache 35",
+      "steps": [
+        "12-anticitizen-one-1-cache-35"
+      ]
+    },
+    {
+      "id": "lambda-36",
+      "group": "Lambda caches",
+      "name": "Lambda cache 36",
+      "steps": [
+        "12-anticitizen-one-1-cache-36"
+      ]
+    },
+    {
+      "id": "lambda-37",
+      "group": "Lambda caches",
+      "name": "Lambda cache 37",
+      "steps": [
+        "12-anticitizen-one-1-cache-37"
+      ]
+    },
+    {
+      "id": "lambda-38",
+      "group": "Lambda caches",
+      "name": "Lambda cache 38",
+      "steps": [
+        "12-anticitizen-one-1-cache-38"
+      ]
+    },
+    {
+      "id": "lambda-39",
+      "group": "Lambda caches",
+      "name": "Lambda cache 39",
+      "steps": [
+        "13-anticitizen-one-2-cache-39"
+      ]
+    },
+    {
+      "id": "lambda-40",
+      "group": "Lambda caches",
+      "name": "Lambda cache 40",
+      "steps": [
+        "13-anticitizen-one-2-cache-40"
+      ]
+    },
+    {
+      "id": "lambda-41",
+      "group": "Lambda caches",
+      "name": "Lambda cache 41",
+      "steps": [
+        "13-anticitizen-one-2-cache-41"
+      ]
+    },
+    {
+      "id": "lambda-42",
+      "group": "Lambda caches",
+      "name": "Lambda cache 42",
+      "steps": [
+        "13-anticitizen-one-2-cache-42"
+      ]
+    },
+    {
+      "id": "lambda-43",
+      "group": "Lambda caches",
+      "name": "Lambda cache 43",
+      "steps": [
+        "13-anticitizen-one-2-cache-43"
+      ]
+    },
+    {
+      "id": "lambda-44",
+      "group": "Lambda caches",
+      "name": "Lambda cache 44",
+      "steps": [
+        "13-anticitizen-one-2-cache-44"
+      ]
+    },
+    {
+      "id": "lambda-45",
+      "group": "Lambda caches",
+      "name": "Lambda cache 45",
+      "steps": [
+        "15-follow-freeman-2-cache-45"
+      ]
+    },
+    {
+      "id": "web-1",
+      "group": "Web caches",
+      "name": "Web cache 1",
+      "steps": [
+        "22-to-the-white-forest-web-1"
+      ]
+    },
+    {
+      "id": "web-2",
+      "group": "Web caches",
+      "name": "Web cache 2",
+      "steps": [
+        "23-this-vortal-coil-1-grubs-105"
+      ]
+    },
+    {
+      "id": "web-3",
+      "group": "Web caches",
+      "name": "Web cache 3",
+      "steps": [
+        "23-this-vortal-coil-1-grubs-120"
+      ]
+    },
+    {
+      "id": "web-4",
+      "group": "Web caches",
+      "name": "Web cache 4",
+      "steps": [
+        "23-this-vortal-coil-1-grubs-142"
+      ]
+    },
+    {
+      "id": "web-5",
+      "group": "Web caches",
+      "name": "Web cache 5",
+      "steps": [
+        "23-this-vortal-coil-1-grubs-142"
+      ]
+    },
+    {
+      "id": "web-6",
+      "group": "Web caches",
+      "name": "Web cache 6",
+      "steps": [
+        "24-this-vortal-coil-2-webs-6-7"
+      ]
+    },
+    {
+      "id": "web-7",
+      "group": "Web caches",
+      "name": "Web cache 7",
+      "steps": [
+        "24-this-vortal-coil-2-webs-6-7"
+      ]
+    },
+    {
+      "id": "web-8",
+      "group": "Web caches",
+      "name": "Web cache 8",
+      "steps": [
+        "24-this-vortal-coil-2-webs-8-9"
+      ]
+    },
+    {
+      "id": "web-9",
+      "group": "Web caches",
+      "name": "Web cache 9",
+      "steps": [
+        "24-this-vortal-coil-2-webs-8-9"
+      ]
+    },
+    {
+      "id": "radar-van",
+      "group": "Radar caches",
+      "name": "Radar cache: white van",
+      "steps": [
+        "27-under-the-radar-van"
+      ]
+    },
+    {
+      "id": "radar-shack",
+      "group": "Radar caches",
+      "name": "Radar cache: container yard shed",
+      "steps": [
+        "27-under-the-radar-shed"
+      ]
+    },
+    {
+      "id": "radar-rpg",
+      "group": "Radar caches",
+      "name": "Radar cache: rocket launcher building",
+      "steps": [
+        "27-under-the-radar-rocket"
+      ]
+    },
+    {
+      "id": "radar-cave",
+      "group": "Radar caches",
+      "name": "Radar cache: cave",
+      "steps": [
+        "27-under-the-radar-cave"
+      ]
+    },
+    {
+      "id": "radar-hanging",
+      "group": "Radar caches",
+      "name": "Radar cache: hanging crate",
+      "steps": [
+        "27-under-the-radar-hanging"
+      ]
+    },
+    {
+      "id": "antlion-grubs",
+      "group": "Antlion grubs",
+      "name": "All 333 antlion grubs",
+      "steps": [
+        "24-this-vortal-coil-2-last-grub"
+      ]
+    }
+  ]
+}
