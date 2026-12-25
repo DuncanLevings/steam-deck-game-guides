@@ -480,14 +480,14 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Author / underlying source: Zeldafangirl (per slate)
 - Game edition, platform and patch: DE
 - Accessed: 2026-12-25
-- Capture status: blocked
-- Capture path: -
+- Capture status: raw (owner paste, 2026-12-25)
+- Capture path: source-notes/raw/S220-de-release-thread-p01.md
 - Capture completeness / missing material: unread
-- Reviewed sections: none
+- Reviewed sections: post and all comments (mods.md MOD-082 to MOD-084)
 - Shared origins / independence: -
 - Original research files and claim IDs: MOD-056
 - Evidence locators: -
-- Next action: relay R01
+- Next action: none
 
 ### S221 — Reddit: Definitive Edition player report
 
@@ -495,11 +495,11 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Author / underlying source: player
 - Game edition, platform and patch: DE
 - Accessed: 2026-12-25
-- Capture status: blocked
-- Capture path: -
+- Capture status: raw (owner paste, 2026-12-25)
+- Capture path: source-notes/raw/S221-de-player-report-p01.md
 - Capture completeness / missing material: unread
-- Reviewed sections: none
+- Reviewed sections: post and all comments (mods.md MOD-082 to MOD-084)
 - Shared origins / independence: -
 - Original research files and claim IDs: MOD-056
 - Evidence locators: -
-- Next action: relay R01
+- Next action: none
