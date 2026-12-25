@@ -1,4 +1,264 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ach-intentionally-out-of-reach",
+      "name": "Intentionally Out of Reach",
+      "desc": "Pick up the full portal gun in chamber 09",
+      "steps": [
+        "03-chambers-09-10-full-gun"
+      ]
+    },
+    {
+      "id": "ach-aperture-diet",
+      "name": "Aperture Diet",
+      "desc": "Find all three cakes in one game",
+      "steps": [
+        "04-chambers-11-12-cake-1",
+        "05-chambers-13-14-cake-2",
+        "07-chambers-17-18-cake-3"
+      ]
+    },
+    {
+      "id": "ach-full-time-employee",
+      "name": "Full-Time Employee",
+      "desc": "Finish the game",
+      "steps": [
+        "08-chamber-19-ending"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "chamber-00",
+      "group": "Chambers",
+      "name": "Test chamber 00",
+      "steps": [
+        "01-chambers-00-05-chamber-00"
+      ]
+    },
+    {
+      "id": "chamber-01",
+      "group": "Chambers",
+      "name": "Test chamber 01",
+      "steps": [
+        "01-chambers-00-05-chamber-01"
+      ]
+    },
+    {
+      "id": "chamber-02",
+      "group": "Chambers",
+      "name": "Test chamber 02",
+      "steps": [
+        "01-chambers-00-05-chamber-02"
+      ]
+    },
+    {
+      "id": "chamber-03",
+      "group": "Chambers",
+      "name": "Test chamber 03",
+      "steps": [
+        "01-chambers-00-05-chamber-03"
+      ]
+    },
+    {
+      "id": "chamber-04",
+      "group": "Chambers",
+      "name": "Test chamber 04",
+      "steps": [
+        "01-chambers-00-05-chamber-04"
+      ]
+    },
+    {
+      "id": "chamber-05",
+      "group": "Chambers",
+      "name": "Test chamber 05",
+      "steps": [
+        "01-chambers-00-05-chamber-05"
+      ]
+    },
+    {
+      "id": "chamber-06",
+      "group": "Chambers",
+      "name": "Test chamber 06",
+      "steps": [
+        "02-chambers-06-08-chamber-06"
+      ]
+    },
+    {
+      "id": "chamber-07",
+      "group": "Chambers",
+      "name": "Test chamber 07",
+      "steps": [
+        "02-chambers-06-08-chamber-07b"
+      ]
+    },
+    {
+      "id": "chamber-08",
+      "group": "Chambers",
+      "name": "Test chamber 08",
+      "steps": [
+        "02-chambers-06-08-chamber-08"
+      ]
+    },
+    {
+      "id": "chamber-09",
+      "group": "Chambers",
+      "name": "Test chamber 09",
+      "steps": [
+        "03-chambers-09-10-chamber-09b"
+      ]
+    },
+    {
+      "id": "chamber-10",
+      "group": "Chambers",
+      "name": "Test chamber 10",
+      "steps": [
+        "03-chambers-09-10-chamber-10"
+      ]
+    },
+    {
+      "id": "chamber-11",
+      "group": "Chambers",
+      "name": "Test chamber 11",
+      "steps": [
+        "04-chambers-11-12-chamber-11b"
+      ]
+    },
+    {
+      "id": "chamber-12",
+      "group": "Chambers",
+      "name": "Test chamber 12",
+      "steps": [
+        "04-chambers-11-12-chamber-12"
+      ]
+    },
+    {
+      "id": "chamber-13",
+      "group": "Chambers",
+      "name": "Test chamber 13",
+      "steps": [
+        "05-chambers-13-14-chamber-13"
+      ]
+    },
+    {
+      "id": "chamber-14",
+      "group": "Chambers",
+      "name": "Test chamber 14",
+      "steps": [
+        "05-chambers-13-14-chamber-14c"
+      ]
+    },
+    {
+      "id": "chamber-15",
+      "group": "Chambers",
+      "name": "Test chamber 15",
+      "steps": [
+        "06-chambers-15-16-chamber-15b"
+      ]
+    },
+    {
+      "id": "chamber-16",
+      "group": "Chambers",
+      "name": "Test chamber 16",
+      "steps": [
+        "06-chambers-15-16-chamber-16b"
+      ]
+    },
+    {
+      "id": "chamber-17",
+      "group": "Chambers",
+      "name": "Test chamber 17",
+      "steps": [
+        "07-chambers-17-18-chamber-17"
+      ]
+    },
+    {
+      "id": "chamber-18",
+      "group": "Chambers",
+      "name": "Test chamber 18",
+      "steps": [
+        "07-chambers-17-18-chamber-18c"
+      ]
+    },
+    {
+      "id": "chamber-19",
+      "group": "Chambers",
+      "name": "Test chamber 19",
+      "steps": [
+        "08-chamber-19-chamber-19b"
+      ]
+    },
+    {
+      "id": "cake-1",
+      "group": "Cakes",
+      "name": "Cake in chamber 11",
+      "steps": [
+        "04-chambers-11-12-cake-1"
+      ]
+    },
+    {
+      "id": "cake-2",
+      "group": "Cakes",
+      "name": "Cake in chamber 14",
+      "steps": [
+        "05-chambers-13-14-cake-2"
+      ]
+    },
+    {
+      "id": "cake-3",
+      "group": "Cakes",
+      "name": "Cake in chamber 18",
+      "steps": [
+        "07-chambers-17-18-cake-3"
+      ]
+    },
+    {
+      "id": "chamber-09-advanced",
+      "group": "Advanced chambers",
+      "name": "Chamber 09 Advanced",
+      "steps": [
+        "09-advanced-chambers-09b"
+      ]
+    },
+    {
+      "id": "chamber-15-advanced",
+      "group": "Advanced chambers",
+      "name": "Chamber 15 Advanced",
+      "steps": [
+        "09-advanced-chambers-15b"
+      ]
+    },
+    {
+      "id": "bonus-01",
+      "group": "Bonus chambers",
+      "name": "Bonus 01",
+      "steps": [
+        "10-bonus-chambers-01"
+      ]
+    },
+    {
+      "id": "bonus-02",
+      "group": "Bonus chambers",
+      "name": "Bonus 02",
+      "steps": [
+        "10-bonus-chambers-02"
+      ]
+    },
+    {
+      "id": "bonus-03",
+      "group": "Bonus chambers",
+      "name": "Bonus 03",
+      "steps": [
+        "10-bonus-chambers-03b"
+      ]
+    },
+    {
+      "id": "bonus-04",
+      "group": "Bonus chambers",
+      "name": "Bonus 04",
+      "steps": [
+        "10-bonus-chambers-04"
+      ]
+    }
+  ]
 }
