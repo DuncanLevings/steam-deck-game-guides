@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "id": "zelda-the-wind-waker-hd",
   "title": "The Legend of Zelda: The Wind Waker HD",
+  "cover": "media/cover.webp",
   "series": "zelda",
   "platform": "wiiu",
-  "edition": "Wii U HD remaster",
+  "edition": "Wii U HD remaster (USA)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -14,7 +15,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Hero Mode"
+    "setting": "Hero Mode (chosen at file creation)",
+    "notes": "Double damage taken; no recovery hearts drop."
   },
   "theme": {
     "family": "zelda"
