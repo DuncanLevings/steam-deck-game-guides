@@ -1,0 +1,91 @@
+{
+  "id": "devices",
+  "entries": [
+    {
+      "id": "dev-groovitron",
+      "name": "Groovitron",
+      "firstSeen": "01-kerwan-cobalia",
+      "price": 500,
+      "carry": 3,
+      "vendor": "Cobalia on",
+      "duration": "12 s",
+      "route": "[Step](step:01-kerwan-cobalia-hitch-ride)"
+    },
+    {
+      "id": "dev-minileech",
+      "name": "Leech Bomb",
+      "firstSeen": "01-kerwan-cobalia",
+      "price": 1000,
+      "carry": 2,
+      "vendor": "Cobalia on",
+      "route": "[Step](step:01-kerwan-cobalia-hitch-ride)"
+    },
+    {
+      "id": "dev-confusiongas",
+      "name": "Confuzzler Gas",
+      "firstSeen": "02-kortog",
+      "price": 1500,
+      "carry": 2,
+      "vendor": "Kortog on",
+      "duration": "8 s",
+      "route": "[Step](step:02-kortog-escape)"
+    },
+    {
+      "id": "dev-zurkon",
+      "name": "Mr. Zurkon",
+      "firstSeen": "07-rykan-v",
+      "price": 5000,
+      "carry": 4,
+      "vendor": "Rykan V on",
+      "route": "[Step](step:07-rykan-v-helios-gyro-cycle)"
+    },
+    {
+      "id": "dev-copter",
+      "name": "Visi-copter",
+      "firstSeen": "11-viceron-verdigris",
+      "price": 10000,
+      "carry": 3,
+      "vendor": "Viceron on",
+      "duration": "30 s",
+      "route": "[Step](step:11-viceron-verdigris-visi-copter)"
+    },
+    {
+      "id": "dev-maxileech",
+      "name": "Mega Leech Bomb",
+      "firstSeen": "12-jasindu",
+      "price": 6000,
+      "carry": 1,
+      "vendor": "Jasindu on",
+      "route": "[Step](step:12-jasindu-devices)"
+    },
+    {
+      "id": "dev-morph",
+      "name": "Transmorpher",
+      "firstSeen": "12-jasindu",
+      "price": 8000,
+      "carry": 3,
+      "vendor": "Jasindu on",
+      "duration": "15 s",
+      "route": "[Step](step:12-jasindu-devices)"
+    },
+    {
+      "id": "dev-slinkonator",
+      "name": "Death Springs",
+      "firstSeen": "15-igliak",
+      "price": 15000,
+      "carry": 3,
+      "vendor": "Igliak on",
+      "duration": "60 s",
+      "route": "[Step](step:15-igliak-death-springs)"
+    },
+    {
+      "id": "dev-golden-groovitron",
+      "name": "Golden Groovitron",
+      "firstSeen": "27-cm-verdigris-jasindu",
+      "cost": "2,000,000 Raritanium",
+      "vendor": "Cobalia device vendor, Challenge Mode only",
+      "notes": "Never runs out: an endless Groovitron.",
+      "route": "[Step](step:27-cm-verdigris-jasindu-golden-groovitron)"
+    }
+  ]
+}

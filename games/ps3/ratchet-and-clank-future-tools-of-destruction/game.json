@@ -5,8 +5,9 @@
   "series": "ratchet-and-clank",
   "platform": "ps3",
   "edition": "PS3 original",
-  "status": "draft",
-  "writtenThrough": null,
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "35-cm-tachyon",
   "goal": "full-100",
   "device": {
     "runsVia": "RPCS3",
@@ -14,28 +15,332 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "No difficulty menu: story, then Challenge Mode",
+    "notes": "The game has a hidden adaptive difficulty and no difficulty select. Max means a full story run followed by one full Challenge Mode run."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "rpcs3-framerate-unlock",
-      "name": "RPCS3 frame-rate unlock",
-      "summary": "Optional frame-rate patch showcased by RPCS3. Sustained performance on Deck needs testing.",
-      "url": "https://www.youtube.com/watch?v=MXHfGzEDzI",
-      "changes": [
-        "qol"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-kerwan-cobalia",
+    "02-kortog",
+    "03-fastoon-voron",
+    "04-mukow",
+    "05-nundac",
+    "06-ardolis-rakar",
+    "07-rykan-v",
+    "08-sargasso",
+    "09-mukow-revisit",
+    "10-kreeli",
+    "11-viceron-verdigris",
+    "12-jasindu",
+    "13-ardolis-ublik",
+    "14-reepor",
+    "15-igliak",
+    "16-fastoon-return",
+    "17-court-ryno",
+    "18-tachyon",
+    "19-cm-kerwan-cobalia",
+    "20-cm-kortog-fastoon",
+    "21-cm-voron-mukow",
+    "22-cm-nundac-ardolis",
+    "23-cm-rakar-rykan",
+    "24-cm-sargasso",
+    "25-cm-mukow-revisit",
+    "26-cm-kreeli-viceron",
+    "27-cm-verdigris-jasindu",
+    "28-cm-ublik-reepor",
+    "29-cm-farm-1",
+    "30-cm-igliak",
+    "31-cm-farm-2",
+    "32-cm-fastoon-return",
+    "33-cm-farm-3",
+    "34-cm-farm-4",
+    "35-cm-tachyon"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-weapons",
+    "04-raritanium",
+    "05-armour-health-devices",
+    "06-gadgets-clank",
+    "07-space-combat",
+    "08-smuggler-souls",
+    "09-arena",
+    "10-skill-points-extras",
+    "11-challenge-mode",
+    "12-farming",
+    "13-checklist-missables"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "got",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "levels",
+        "got"
+      ],
+      "fields": [
+        {
+          "key": "got",
+          "label": "Got",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "vendor",
+          "label": "Sold",
+          "kind": "text"
+        },
+        {
+          "key": "levels",
+          "label": "Names",
+          "kind": "text"
+        },
+        {
+          "key": "omega",
+          "label": "Omega",
+          "kind": "text"
+        },
+        {
+          "key": "xpRate",
+          "label": "XP rate",
+          "kind": "enum"
+        },
+        {
+          "key": "xpLevels",
+          "label": "XP to each level",
+          "kind": "text"
+        },
+        {
+          "key": "xpToL5",
+          "label": "XP to level 5",
+          "kind": "number"
+        },
+        {
+          "key": "damage",
+          "label": "Damage per level",
+          "kind": "text"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Max ammo",
+          "kind": "text"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Bolts per ammo",
+          "kind": "number"
+        },
+        {
+          "key": "raritanium",
+          "label": "Raritanium tree",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "First held",
+          "kind": "text"
+        },
+        {
+          "key": "maxed",
+          "label": "Level 10",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "raritanium",
+      "title": "Raritanium upgrades",
+      "file": "data/raritanium.json",
+      "summaryFields": [
+        "total",
+        "nodeCount"
+      ],
+      "searchFields": [
+        "name",
+        "special"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Weapon",
+          "kind": "text"
+        },
+        {
+          "key": "total",
+          "label": "Total cost (Raritanium)",
+          "kind": "number"
+        },
+        {
+          "key": "nodeCount",
+          "label": "Nodes",
+          "kind": "number"
+        },
+        {
+          "key": "special",
+          "label": "Special node",
+          "kind": "text"
+        },
+        {
+          "key": "nodes",
+          "label": "Nodes: upgrade, cost",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Finished at",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "devices",
+      "title": "Devices",
+      "file": "data/devices.json",
+      "summaryFields": [
+        "price",
+        "vendor"
+      ],
+      "searchFields": [
+        "name",
+        "vendor"
+      ],
+      "fields": [
+        {
+          "key": "price",
+          "label": "Bolts each",
+          "kind": "number"
+        },
+        {
+          "key": "cost",
+          "label": "Cost",
+          "kind": "text"
+        },
+        {
+          "key": "carry",
+          "label": "Carried at once",
+          "kind": "number"
+        },
+        {
+          "key": "duration",
+          "label": "Lasts",
+          "kind": "text"
+        },
+        {
+          "key": "vendor",
+          "label": "Sold",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "armour",
+      "title": "Armour",
+      "file": "data/armour.json",
+      "summaryFields": [
+        "damageTaken",
+        "price"
+      ],
+      "searchFields": [
+        "name"
+      ],
+      "fields": [
+        {
+          "key": "damageTaken",
+          "label": "Damage taken",
+          "kind": "text"
+        },
+        {
+          "key": "reduction",
+          "label": "Damage cut",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "vendor",
+          "label": "Sold",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "arena",
+      "title": "Arena challenges",
+      "file": "data/arena.json",
+      "summaryFields": [
+        "cup",
+        "firstWin"
+      ],
+      "searchFields": [
+        "name",
+        "cup",
+        "rule"
+      ],
+      "fields": [
+        {
+          "key": "cup",
+          "label": "Cup",
+          "kind": "enum"
+        },
+        {
+          "key": "rule",
+          "label": "Rule",
+          "kind": "text"
+        },
+        {
+          "key": "firstWin",
+          "label": "First win",
+          "kind": "text"
+        },
+        {
+          "key": "nextWin",
+          "label": "Next win (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "cmFirstWin",
+          "label": "First win in Challenge Mode (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

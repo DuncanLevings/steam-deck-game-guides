@@ -1,0 +1,185 @@
+{
+  "id": "arena",
+  "entries": [
+    {
+      "id": "arena-iff-a-1",
+      "name": "Noobius Maximus",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "3 rounds",
+      "firstWin": "Story fight: no bolts",
+      "nextWin": 3000,
+      "route": "[Step](step:04-mukow-find-qwark)"
+    },
+    {
+      "id": "arena-iff-a-4",
+      "name": "Introducing Crushto",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "boss fight",
+      "firstWin": "Story fight: Heli-Pods, no bolts",
+      "nextWin": 5000,
+      "route": "[Step](step:04-mukow-find-qwark)"
+    },
+    {
+      "id": "arena-iff-a-2",
+      "name": "Deadlines are Brutal",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "5 rounds in 2:00",
+      "firstWin": "4,000 bolts",
+      "cmFirstWin": 400000,
+      "route": "[Step](step:04-mukow-rogar)"
+    },
+    {
+      "id": "arena-iff-a-3",
+      "name": "Flaming Cragmite",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "5 rounds among flame statues",
+      "firstWin": "6,000 bolts",
+      "cmFirstWin": 600000,
+      "route": "[Step](step:04-mukow-rogar)"
+    },
+    {
+      "id": "arena-iff-a-7",
+      "name": "The Lightning Round",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "Shock Ravager only",
+      "firstWin": "8,000 bolts",
+      "cmFirstWin": 800000,
+      "route": "[Step](step:04-mukow-rogar)"
+    },
+    {
+      "id": "arena-iff-a-5",
+      "name": "Smack Down at the Disco",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "wrench only",
+      "firstWin": "5,000 bolts",
+      "cmFirstWin": 500000,
+      "route": "[Step](step:04-mukow-rogar)"
+    },
+    {
+      "id": "arena-iff-a-8",
+      "name": "Return of Crushto",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "boss fight in 1:00",
+      "firstWin": "10,000 bolts",
+      "cmFirstWin": 1000000,
+      "route": "[Step](step:04-mukow-rogar)"
+    },
+    {
+      "id": "arena-iff-a-alt2",
+      "name": "Get Your Dang Hands Off!",
+      "firstSeen": "04-mukow",
+      "cup": "Rogar Tournament",
+      "rule": "no hits allowed",
+      "firstWin": "9,000 bolts",
+      "cmFirstWin": 900000,
+      "route": "[Step](step:04-mukow-rogar)"
+    },
+    {
+      "id": "arena-iff-a-6",
+      "name": "Well Done, Mustachio!",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "5 rounds in 5:00",
+      "firstWin": "Story fight: no bolts",
+      "nextWin": 5000,
+      "route": "[Step](step:09-mukow-revisit-zorthan)"
+    },
+    {
+      "id": "arena-iff-b-10",
+      "name": "Introducing Zorthan",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "boss fight",
+      "firstWin": "Story fight: Holo-Pirate Disguise, no bolts",
+      "nextWin": 6000,
+      "route": "[Step](step:09-mukow-revisit-zorthan)"
+    },
+    {
+      "id": "arena-iff-b-11",
+      "name": "Variety is the Spice of Death",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "random weapon each round",
+      "firstWin": "6,000 bolts",
+      "cmFirstWin": 600000,
+      "route": "[Step](step:09-mukow-revisit-upper-branch)"
+    },
+    {
+      "id": "arena-iff-b-12",
+      "name": "They Were On Sale",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "100 bomb bots",
+      "firstWin": "7,000 bolts",
+      "cmFirstWin": 700000,
+      "route": "[Step](step:09-mukow-revisit-upper-branch)"
+    },
+    {
+      "id": "arena-iff-b-15",
+      "name": "Untouchable",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "no hits allowed",
+      "firstWin": "10,000 bolts",
+      "cmFirstWin": 1000000,
+      "route": "[Step](step:09-mukow-revisit-lower-branch)"
+    },
+    {
+      "id": "arena-iff-b-16",
+      "name": "Tag Team",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "two bosses",
+      "firstWin": "11,000 bolts",
+      "cmFirstWin": 1100000,
+      "route": "[Step](step:09-mukow-revisit-upper-branch)"
+    },
+    {
+      "id": "arena-iff-a-alt1",
+      "name": "Light a Match, Mustachio!",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "poison gas",
+      "firstWin": "12,000 bolts",
+      "cmFirstWin": 1200000,
+      "route": "[Step](step:09-mukow-revisit-upper-branch)"
+    },
+    {
+      "id": "arena-iff-b-9",
+      "name": "Heavy Hitters",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "Alpha Disruptor only, endless ammo",
+      "firstWin": "5,000 bolts",
+      "cmFirstWin": 500000,
+      "route": "[Step](step:09-mukow-revisit-lower-branch)"
+    },
+    {
+      "id": "arena-iff-b-18",
+      "name": "Zorthan's Revenge",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "boss fight in 2:00",
+      "firstWin": "13,000 bolts",
+      "cmFirstWin": 1300000,
+      "route": "[Step](step:09-mukow-revisit-upper-branch)"
+    },
+    {
+      "id": "arena-iff-b-20",
+      "name": "Everyone Wants a Piece of Mustachio",
+      "firstSeen": "09-mukow-revisit",
+      "cup": "Magnetum Tournament",
+      "rule": "5 rounds and a tag team",
+      "firstWin": "15,000 bolts",
+      "cmFirstWin": 1500000,
+      "route": "[Step](step:09-mukow-revisit-lower-branch)"
+    }
+  ]
+}

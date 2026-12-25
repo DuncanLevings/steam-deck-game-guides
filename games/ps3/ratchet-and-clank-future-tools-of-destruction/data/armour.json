@@ -1,0 +1,45 @@
+{
+  "id": "armour",
+  "entries": [
+    {
+      "id": "armor-durafiber",
+      "name": "Blackstar Armor",
+      "firstSeen": "01-kerwan-cobalia",
+      "damageTaken": "×0.75",
+      "reduction": "25%",
+      "price": 30000,
+      "vendor": "Cobalia on",
+      "route": "[Step](step:01-kerwan-cobalia-blackstar)"
+    },
+    {
+      "id": "armor-hyperplate",
+      "name": "Helios Armor",
+      "firstSeen": "07-rykan-v",
+      "damageTaken": "×0.60",
+      "reduction": "40%",
+      "price": 100000,
+      "vendor": "Rykan V on",
+      "route": "[Step](step:07-rykan-v-helios-gyro-cycle)"
+    },
+    {
+      "id": "armor-tetramesh",
+      "name": "Terraflux Armor",
+      "firstSeen": "14-reepor",
+      "damageTaken": "×0.45",
+      "reduction": "55%",
+      "price": 300000,
+      "vendor": "Reepor on",
+      "route": "[Step](step:14-reepor-terraflux)"
+    },
+    {
+      "id": "armor-quantonium",
+      "name": "Trillium Armor",
+      "firstSeen": "21-cm-voron-mukow",
+      "damageTaken": "×0.35",
+      "reduction": "65%",
+      "price": 10000000,
+      "vendor": "Mukow armour vendor, Challenge Mode only",
+      "route": "[Step](step:21-cm-voron-mukow-trillium)"
+    }
+  ]
+}

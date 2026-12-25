@@ -79,6 +79,7 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **GameRevolution FAQ mirror** — https://www.gamerevolution.com/guides/39639-ratchet-clank-future-tools-of-destruction-faq-walkthrough — full Darren Kuzela (HellViper69) walkthrough v6.0; WebFetch 403, the in-app browser reads it whole (last used: Tools of Destruction (PS3), 2026-12-24).
 - **Fandom wiki, Tools of Destruction** — https://ratchetandclank.fandom.com — the in-app browser read it again with no Cloudflare check; `api.php` with `titles=A|B|C` returns wikitext, and a large result saves to a file that can be split without retyping (last used: Tools of Destruction (PS3), 2026-12-24).
 - **Blocked for Tools of Destruction** — GameFAQs (paste files); Neoseeker FAQ index, SuperCheats and speedrun.com guides return 403 to WebFetch; StrategyWiki reads in the browser but has no walkthrough for this game (last used: Tools of Destruction (PS3), 2026-12-24).
+- **RPCS3 game pages (Tools of Destruction, 2026-12-24)** — the RPCS3 wiki game page (wiki.rpcs3.net), forum game threads (forums.rpcs3.net) and rpcs3.net/quickstart return 403 to WebFetch: go straight to paste files. The official patch file (https://rpcs3.net/compatibility?api=v1&patch=1&v=1.2) and RPCS3 GitHub read normally; patches are keyed by PPU hash, and BCUS98127 has two executables ("1.0 Original", "2.0 Greatest Hits") with different patch sets.
 
 <!-- Add a heading per series as it's researched, e.g.:
 ### Disgaea
