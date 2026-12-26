@@ -1,6 +1,6 @@
 # Route plan — Twilight Princess HD (Stage 3 skeleton)
 
-Stage 3, 2026-12-26. **Awaiting owner approval.** Inputs: `gate.md` (approved), `stages.md`, `systems.md`, `missables.md`, `rates.md`, `endgame.md`, `difficulty.md`, `coverage.md` and `../coverage.json`, `mods.md`, `device-compat.md`, `data.md`, `reconcile.md`. Phase stubs are in `../phases/` (planned steps in a comment in each), handbook stubs in `../handbook/`.
+Stage 3, 2026-12-26. **Approved by the owner 2026-12-26.** Inputs: `gate.md` (approved), `stages.md`, `systems.md`, `missables.md`, `rates.md`, `endgame.md`, `difficulty.md`, `coverage.md` and `../coverage.json`, `mods.md`, `device-compat.md`, `data.md`, `reconcile.md`. Phase stubs are in `../phases/` (planned steps in a comment in each), handbook stubs in `../handbook/`.
 
 ## Principles used
 
