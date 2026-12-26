@@ -2,19 +2,22 @@
   "schemaVersion": 1,
   "id": "zelda-twilight-princess-hd",
   "title": "The Legend of Zelda: Twilight Princess HD",
+  "cover": "media/cover.webp",
   "series": "zelda",
   "platform": "wiiu",
-  "edition": "Wii U HD remaster",
+  "edition": "Wii U HD remaster (USA)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "Cemu",
+    "runsVia": "Cemu (EmuDeck)",
     "compat": "unknown",
+    "notes": "USA dump pending; revision, update and Deck setup settled in Stage 2.",
     "verified": false
   },
   "difficulty": {
-    "setting": "Hero Mode"
+    "setting": "Hero Mode (new file)",
+    "notes": "Double damage taken; no recovery hearts. No amiibo."
   },
   "theme": {
     "family": "zelda"
@@ -23,7 +26,7 @@
     {
       "id": "screen-mirroring",
       "name": "Screen Mirroring",
-      "summary": "Changes the map orientation in Cemu.",
+      "summary": "Mirrors the picture in Cemu, undoing Hero Mode's flipped world.",
       "url": "https://github.com/cemu-project/cemu_graphic_packs/tree/master/src/TwilightPrincessHD",
       "changes": [
         "visual"
