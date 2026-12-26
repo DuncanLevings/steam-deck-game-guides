@@ -1,4 +1,203 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "wpn-combuster",
+      "group": "Weapons",
+      "name": "Combuster at level 5",
+      "desc": "Level it to 5 (1,575 weapon XP); it becomes the Magma Combuster",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "wpn-fusion-grenade",
+      "group": "Weapons",
+      "name": "Fusion Grenade at level 5",
+      "desc": "Level it to 5 (1,838 weapon XP); it becomes the Fusion Bomb",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "wpn-tornado-launcher",
+      "group": "Weapons",
+      "name": "Tornado Launcher at level 5",
+      "desc": "Level it to 5 (1,800 weapon XP); it becomes the Tempest Launcher",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "wpn-shock-ravager",
+      "group": "Weapons",
+      "name": "Shock Ravager at level 5",
+      "desc": "Level it to 5 (1,725 weapon XP); it becomes the Lightning Ravager",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "wpn-predator-launcher",
+      "group": "Weapons",
+      "name": "Predator Launcher at level 5",
+      "desc": "Level it to 5 (1,994 weapon XP); it becomes the Raptor Rockets",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "wpn-nano-swarmers",
+      "group": "Weapons",
+      "name": "Nano-Swarmers at level 5",
+      "desc": "Level it to 5 (1,719 weapon XP); it becomes the Toxic Swarmers",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "wpn-alpha-disruptor",
+      "group": "Weapons",
+      "name": "Alpha Disruptor",
+      "desc": "Buy from the Smuggler for 50,000 bolts (already at level 5); last chance on the finale barge",
+      "steps": [
+        "06-lythoin-caves-alpha"
+      ]
+    },
+    {
+      "id": "mod-pyrocidic-precipitation",
+      "group": "Weapon mods",
+      "name": "Pyrocidic Precipitation",
+      "desc": "Combuster mod: hidden pickup, missable",
+      "steps": [
+        "03-morrow-caverns-combuster-mod"
+      ]
+    },
+    {
+      "id": "mod-concussion-detonators",
+      "group": "Weapon mods",
+      "name": "Concussion Detonators",
+      "desc": "Fusion Grenade mod: hidden pickup, missable",
+      "steps": [
+        "04-island-battle-bay-mods"
+      ]
+    },
+    {
+      "id": "mod-voltage-multiplier",
+      "group": "Weapon mods",
+      "name": "Voltage Multiplier",
+      "desc": "Shock Ravager mod: hidden pickup, missable",
+      "steps": [
+        "04-island-battle-bay-mods"
+      ]
+    },
+    {
+      "id": "mod-gyro-turbine",
+      "group": "Weapon mods",
+      "name": "Gyro-Turbine",
+      "desc": "Tornado Launcher mod: hidden pickup, missable",
+      "steps": [
+        "05-darkwater-cove-gyro-turbine"
+      ]
+    },
+    {
+      "id": "mod-zero-kelvin-laser-diode",
+      "group": "Weapon mods",
+      "name": "Zero-Kelvin Laser Diode",
+      "desc": "Nano-Swarmers mod: hidden pickup, missable",
+      "steps": [
+        "06-lythoin-caves-zero-kelvin"
+      ]
+    },
+    {
+      "id": "mod-dual-target-detectors",
+      "group": "Weapon mods",
+      "name": "Dual Target Detectors",
+      "desc": "Predator Launcher mod: hidden pickup, missable",
+      "steps": [
+        "06-lythoin-caves-dual-target"
+      ]
+    },
+    {
+      "id": "mod-anti-matter-transfluxor",
+      "group": "Weapon mods",
+      "name": "Anti-Matter Transfluxor",
+      "desc": "Alpha Disruptor mod: hidden pickup, missable",
+      "steps": [
+        "07-finale-alpha-mod"
+      ]
+    },
+    {
+      "id": "hero-level-11",
+      "group": "Health",
+      "name": "Hero level 11",
+      "desc": "20 nanotech (15,000 hero XP)",
+      "steps": [
+        "07-finale-level-check"
+      ]
+    },
+    {
+      "id": "mission-talwyn-rescued",
+      "group": "Mission log",
+      "name": "Talwyn Rescued!",
+      "desc": "Morrow Caverns: kill the Pythor that holds Talwyn before leaving",
+      "steps": [
+        "03-morrow-caverns-talwyn"
+      ]
+    },
+    {
+      "id": "story-prologue",
+      "group": "Story",
+      "name": "Prologue: Fight the Pirates",
+      "desc": "Finish this part of the story",
+      "steps": [
+        "01-prologue-second-ship"
+      ]
+    },
+    {
+      "id": "story-hoolefar",
+      "group": "Story",
+      "name": "Hoolefar Island",
+      "desc": "Finish this part of the story",
+      "steps": [
+        "02-hoolefar-leave"
+      ]
+    },
+    {
+      "id": "story-morrow-caverns",
+      "group": "Story",
+      "name": "Morrow Caverns",
+      "desc": "Finish this part of the story",
+      "steps": [
+        "03-morrow-caverns-leave"
+      ]
+    },
+    {
+      "id": "story-island-battle",
+      "group": "Story",
+      "name": "Battle for Hoolefar",
+      "desc": "Finish this part of the story",
+      "steps": [
+        "04-island-battle-obsidian-eye"
+      ]
+    },
+    {
+      "id": "story-darkwater-cove",
+      "group": "Story",
+      "name": "Darkwater Cove and Lythoin Caves",
+      "desc": "Finish this part of the story",
+      "steps": [
+        "06-lythoin-caves-sprocket"
+      ]
+    },
+    {
+      "id": "story-finale",
+      "group": "Story",
+      "name": "Recover the Fulcrum Star (ending)",
+      "desc": "Finish this part of the story",
+      "steps": [
+        "07-finale-slag-4"
+      ]
+    }
+  ]
 }

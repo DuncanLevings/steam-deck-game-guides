@@ -4,9 +4,10 @@
   "title": "Ratchet & Clank Future: Quest for Booty",
   "series": "ratchet-and-clank",
   "platform": "ps3",
-  "edition": "PS3 original",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "PS3 disc, Europe BCES00301",
+  "cover": "media/cover.jpg",
+  "status": "complete",
+  "writtenThrough": "07-finale",
   "goal": "full-100",
   "device": {
     "runsVia": "RPCS3",
@@ -14,28 +15,171 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Hard",
+    "notes": "Easy, Medium and Hard are chosen at new game and can be changed from the pause menu. Stay on Hard for the whole run."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "rpcs3-framerate-unlock",
-      "name": "RPCS3 frame-rate unlock",
-      "summary": "Optional frame-rate patch showcased by RPCS3. Sustained performance on Deck needs testing.",
-      "url": "https://www.youtube.com/watch?v=MXHfGzEDzI",
-      "changes": [
-        "qol"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-prologue",
+    "02-hoolefar",
+    "03-morrow-caverns",
+    "04-island-battle",
+    "05-darkwater-cove",
+    "06-lythoin-caves",
+    "07-finale"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-tether-throws",
+    "04-weapons",
+    "05-weapon-mods",
+    "06-health-ammo-bolts",
+    "07-gadgets",
+    "08-riddles",
+    "09-bosses",
+    "10-checklist-missables"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "power",
+        "xpToL5"
+      ],
+      "searchFields": [
+        "name",
+        "levels",
+        "got"
+      ],
+      "fields": [
+        {
+          "key": "got",
+          "label": "Got",
+          "kind": "text"
+        },
+        {
+          "key": "levels",
+          "label": "Names",
+          "kind": "text"
+        },
+        {
+          "key": "xpToL4",
+          "label": "Weapon XP to level 4",
+          "kind": "number"
+        },
+        {
+          "key": "xpToL5",
+          "label": "Weapon XP to level 5",
+          "kind": "number"
+        },
+        {
+          "key": "power",
+          "label": "Power (weapon screen)",
+          "kind": "text"
+        },
+        {
+          "key": "hard",
+          "label": "Hard",
+          "kind": "text"
+        },
+        {
+          "key": "level5",
+          "label": "Level 5 adds",
+          "kind": "text"
+        },
+        {
+          "key": "maxAmmo",
+          "label": "Max ammo",
+          "kind": "number"
+        },
+        {
+          "key": "crateAmmo",
+          "label": "Ammo per crate",
+          "kind": "text"
+        },
+        {
+          "key": "mod",
+          "label": "Mod",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "First held",
+          "kind": "text"
+        },
+        {
+          "key": "maxed",
+          "label": "Level 5 check",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "weapon-mods",
+      "title": "Weapon mods",
+      "file": "data/weapon-mods.json",
+      "summaryFields": [
+        "weapon",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "weapon",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Weapon",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "hero-levels",
+      "title": "Hero levels",
+      "file": "data/hero-levels.json",
+      "summaryFields": [
+        "xp",
+        "health"
+      ],
+      "searchFields": [
+        "name"
+      ],
+      "fields": [
+        {
+          "key": "xp",
+          "label": "Hero XP",
+          "kind": "number"
+        },
+        {
+          "key": "health",
+          "label": "Health (nanotech)",
+          "kind": "number"
+        }
+      ]
+    }
   ]
 }

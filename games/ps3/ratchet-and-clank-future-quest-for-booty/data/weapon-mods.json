@@ -1,0 +1,68 @@
+{
+  "id": "weapon-mods",
+  "entries": [
+    {
+      "id": "mod-combuster",
+      "name": "Pyrocidic Precipitation",
+      "firstSeen": "03-morrow-caverns",
+      "weapon": "[Combuster](db:weapons/wpn-combuster)",
+      "effect": "Shots leave burning patches (+4 s)",
+      "where": ":spoiler[Morrow Caverns, behind steel crates inside Talwyn's gate]",
+      "route": "[Step](step:03-morrow-caverns-combuster-mod)"
+    },
+    {
+      "id": "mod-grenade",
+      "name": "Concussion Detonators",
+      "firstSeen": "04-island-battle",
+      "weapon": "[Fusion Grenade](db:weapons/wpn-grenade)",
+      "effect": "Blasts knock enemies back harder (knockback +1)",
+      "where": ":spoiler[Hoolefar on the battle visit: the underwater tunnel in the bay]",
+      "route": "[Step](step:04-island-battle-bay-mods)"
+    },
+    {
+      "id": "mod-ravager",
+      "name": "Voltage Multiplier",
+      "firstSeen": "04-island-battle",
+      "weapon": "[Shock Ravager](db:weapons/wpn-ravager)",
+      "effect": "Wider hit area (+1.5)",
+      "where": ":spoiler[Hoolefar on the battle visit: the same tunnel, past the first mod]",
+      "route": "[Step](step:04-island-battle-bay-mods)"
+    },
+    {
+      "id": "mod-tornado",
+      "name": "Gyro-Turbine",
+      "firstSeen": "05-darkwater-cove",
+      "weapon": "[Tornado Launcher](db:weapons/wpn-tornado)",
+      "effect": "Tornadoes last 5 s longer",
+      "where": ":spoiler[Darkwater Cove, the left path before the first riddle]",
+      "route": "[Step](step:05-darkwater-cove-gyro-turbine)"
+    },
+    {
+      "id": "mod-predator",
+      "name": "Dual Target Detectors",
+      "firstSeen": "06-lythoin-caves",
+      "weapon": "[Predator Launcher](db:weapons/wpn-predator)",
+      "effect": "Two rockets can lock onto each target",
+      "where": ":spoiler[Lythoin Caves, before Sprocket]",
+      "route": "[Step](step:06-lythoin-caves-dual-target)"
+    },
+    {
+      "id": "mod-robohive",
+      "name": "Zero-Kelvin Laser Diode",
+      "firstSeen": "06-lythoin-caves",
+      "weapon": "[Nano-Swarmers](db:weapons/wpn-robohive)",
+      "effect": "The swarm fires freezing rays",
+      "where": ":spoiler[Lythoin Caves, early]",
+      "route": "[Step](step:06-lythoin-caves-zero-kelvin)"
+    },
+    {
+      "id": "mod-alphanova",
+      "name": "Anti-Matter Transfluxor",
+      "firstSeen": "07-finale",
+      "weapon": "[Alpha Disruptor](db:weapons/wpn-alphanova)",
+      "effect": "The beam passes through enemies into the ones behind",
+      "where": ":spoiler[the finale, on the first ship's roof]",
+      "route": "[Step](step:07-finale-alpha-mod)"
+    }
+  ]
+}
