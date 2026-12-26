@@ -5,13 +5,13 @@
   "series": "dark-souls",
   "platform": "pc",
   "edition": "Prepare to Die Edition (Steam) with Daughters of Ash 1.6.0",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "63-r4-forge",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam, Proton",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Not yet checked on this Deck.",
     "verified": false
   },
   "difficulty": {
@@ -28,7 +28,57 @@
     "summary": "A huge overhaul with new bosses, characters, quests and routes.",
     "order": 1
   },
-  "mods": [],
+  "mods": [
+    {
+      "id": "dsfix",
+      "name": "DSfix",
+      "url": "https://www.nexusmods.com/darksouls/mods/19",
+      "summary": "Sharper rendering and better effects.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "hd-fonts",
+      "name": "High-Res UI and Subtitle Fonts",
+      "url": "https://www.nexusmods.com/darksouls/mods/21",
+      "summary": "Sharper text on a small screen.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "health-bars",
+      "name": "Highly Visible Health Bars",
+      "url": "https://www.nexusmods.com/darksouls/mods/40",
+      "summary": "Clearer enemy health bars.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "deck-prompts",
+      "name": "Steam Deck button prompts",
+      "url": "https://www.nexusmods.com/darksouls/mods/1930",
+      "summary": "On-screen buttons that match the Deck.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
   "phases": [
     "00-setup",
     "01-asylum",
@@ -112,6 +162,197 @@
     "14-farming",
     "15-four-runs"
   ],
-  "databases": [],
-  "glossary": {}
+  "databases": [
+    {
+      "id": "rare-weapons",
+      "title": "Knight's Honor weapons",
+      "file": "data/rare-weapons.json",
+      "summaryFields": [
+        "kind",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to use it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "spells",
+      "title": "Spells",
+      "file": "data/spells.json",
+      "summaryFields": [
+        "school",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "school",
+        "effect",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to cast it",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Casts per slot",
+          "kind": "number"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Rings",
+      "file": "data/rings.json",
+      "summaryFields": [
+        "effect",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "runes",
+      "title": "Runes",
+      "file": "data/runes.json",
+      "summaryFields": [
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "weak",
+        "health"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist",
+        "health",
+        "health2",
+        "souls"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Lowest defence",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Resists",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first run",
+          "kind": "text"
+        },
+        {
+          "key": "health2",
+          "label": "Health, second run",
+          "kind": "text"
+        },
+        {
+          "key": "souls",
+          "label": "Souls, first run",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "characters": {
+    "builds": [
+      "lords-blade",
+      "knight-of-astora",
+      "crystal-sorcerer",
+      "heir-of-izalith",
+      "dragonbreaker",
+      "runeblade"
+    ]
+  }
 }

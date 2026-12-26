@@ -40,6 +40,7 @@ Wiki pages mostly describe the Remastered version, 1.6.0; the files are a little
 - Hollow costs about a quarter of maximum health. Bonerust weakens healing and stamina; Green Moss, a Sunlight Elixir or a bonfire cures it.
 - The Master Key is used up by the first door it opens. The route uses the Sinners' Key for Lautrec.
 - Run 1 keeps Priscilla, the Fair Lady, Quelana and Ciaran alive. Velka's pact starts at the end of 11. Do not kill Nito, Seath or Jeremiah before it.
+- Do NOT ring the second bell (behind Quelaag) before 34: with both bells rung, the coffin to Nito stops working and the Gravelord offerings are lost. Defeat Quelaag in 15 and leave the lever alone.
 - Do not return the Pale Eye Orb before 25. Do not beat Sen's Iron Golem before 21.
 - Save every Eye of Death, Sunlight Medal, Souvenir of Reprisal and boss soul.
 - The Chthonic Spark allows warping from 10 on. Dying to Jeremiah while carrying it loses it.

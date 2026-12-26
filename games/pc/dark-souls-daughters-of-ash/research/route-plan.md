@@ -51,3 +51,16 @@ Flooded New Londo calls the same lighting switch the siege uses, on its own map 
 ## Builds
 
 Six builds (builds.md): five shared by every Dark Souls 1 version, and Runeblade only here. The route is build-neutral, so the phase order is the same for each. The base guide gets the other three new ones, refitted to its gear.
+
+## Changed while writing
+
+- **Second bell moved from 15 to 34 (2026-12-26).** Ringing both bells wakes Nito, and from then on the Bone Chimney coffin no longer takes you to him, so the Gravelord covenant and the ten offerings close. Nine of the ten Eyes come after the siege. So 15 beats Quelaag and leaves her bell alone; 34 joins, offers ten, rings it, then fights Nito. Nothing else needs the second bell: Frampt and Oswald react to the first. Evidence: m14_00 11400200, m10_01 11010700, m13_00 11305000, m13_01 11310051.
+- Joining the Gravelords does not use up an Eye according to the 1.3.0 notes, which list it as an unfixed bug. If a later version takes it, the last offering comes in run 2.
+- **2026-12-26, after the fact-check:** run 3's first bell moved to 56, and Ciaran's gift to 57 after the Spark, because nothing else brings you back to Oolacile. Sanctuary Guardian 30 to 13, Lithic Bond 10 to 14, second White Slab trade added to 33. Logan's catalyst only in 32.
+
+- Playthrough 2: Dusk and the Butterfly moved from 43 to 47; draining New Londo and the Seance Ring from 48 to 46 (90-minute limit). "Alternate Oolacile quest" is ticked in 13, not 42
+- Cold Tearstone Ring 02 to 24, Amber Tearstone Ring 03 to 10, Hush 05 to 11 (not reachable earlier)
+- Lordvessel is fed in 37, after Logan's story ends in 32
+- Great Chaos Fireball: no trigger found; one optional try in 35
+
+**Play-order review, 2026-12-26:** neutral titles for 9, 10, 13, 18, 19, 21, 23, 29, 31, 33, 34, 35, 40, 41 and 43; the phase files are authoritative. 53-ten and 53-forge optional.
