@@ -13,6 +13,6 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Sources or private captures unavailable: Zelda Dungeon, zeldawiki.wiki, Prima eGuide, zelda.fandom.com, GameFAQs, StrategyWiki, Neoseeker, GameRevolution, Siliconera (403). Gamer Guides and IGN have no usable TPHD walkthrough (404).
 - Next bounded investigation: Stage 3 route skeleton after gate approval; relay responses folded in if the owner runs R01–R04.
 - Search/time budget and stopping condition: Stage 2 budget spent.
-- Gate / owner checkpoint status: intake passed 2026-12-26; research gate pending owner approval.
+- Gate / owner checkpoint status: intake passed 2026-12-26; research gate answers recorded 2026-12-26 (gate.md → Owner answers); waiting on owner pastes of 8 blocked pages in source-notes/raw/, then fold in and start Stage 3.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

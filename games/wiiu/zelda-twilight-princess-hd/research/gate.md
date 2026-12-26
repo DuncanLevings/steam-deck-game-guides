@@ -51,3 +51,10 @@ Settled at each phase's own research pass in Stage 4, or flagged `verify` with a
 2. **Scope of unscored extras:** keep the Fish Journal (6 fish), both lures, all 64 Rollgoal boards and all 16 letters in the 100% list as skippable optional grinds (recommended), or drop any of them?
 3. **Relay requests R01–R04:** run them now (prompts in `relay/`), or accept those gaps to be settled at the phase passes and in play?
 4. **Accept the open gaps above?**
+
+## Owner answers (2026-12-26)
+
+1. Runtime: Cemu 2.6 via EmuDeck, Steam Input gyro to right stick (as The Wind Waker HD).
+2. Extras: Fish Journal, both lures, all 64 Rollgoal boards and all 16 letters stay in the 100% list as skippable grinds.
+3. Relays: ChatGPT unavailable; the owner pastes the blocked pages instead (`source-notes/raw/R01A…R04B-*-p01.md`, URL on line 1). R04's walkthrough chapter has no paste file: the cavern path stays a phase-pass item or `verify`.
+4. Gate approval follows once the pastes are folded in.
