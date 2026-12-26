@@ -122,9 +122,9 @@ Done when: you hold Gustaf's Gold Kinstone and you're back in the valley.
 ::area[Graveyard fusions]{ends="you leave the Royal Valley"}
 
 :::step{#16-royal-valley-and-royal-crypt-spookter-second kind=collect priority=recommended est=3m collects="fusion-040" learn="hb:10-kinstones-and-fusions#shy-fusers-and-re-rolls" at="Graveyard"}
-### Fuse with Spookter again to clear Anju's house
+### Fuse with Spookter again to send his brother away
 1. Find **Spookter** in the graveyard again. If he shows no bubble, leave the screen and come back.
-2. Fuse a **blue squarish** piece. A cutscene shows his brother leaving Hyrule Town, which clears the way into **Anju's** house: her Cucco game, with its Piece of Heart, is reached through it later.
+2. Fuse a **blue squarish** piece. A cutscene shows his brother leaving Hyrule Town, which unblocks the door of **Anju's** henhouse. Nothing tracked is behind it; the Cucco game itself is played at her pen outdoors and never needed this.
 
 Done when: the second Spookter fusion is done.
 :::

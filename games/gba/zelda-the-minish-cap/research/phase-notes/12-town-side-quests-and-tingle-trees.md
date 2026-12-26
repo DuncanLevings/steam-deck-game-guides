@@ -33,11 +33,9 @@ fusion-063 -> 12-town-side-quests-and-tingle-trees-trilby-caves
 item-magic-boomerang -> 12-town-side-quests-and-tingle-trees-magical-boomerang
 fusion-100 -> 12-town-side-quests-and-tingle-trees-field-crack
 fusion-076 -> 12-town-side-quests-and-tingle-trees-castle-garden
-poh-garden-fountains-east-f148 -> 12-town-side-quests-and-tingle-trees-castle-garden
 poh-tree-interiors-western-woods-heart-piece-f152 -> 12-town-side-quests-and-tingle-trees-western-wood
 fusion-036 -> 12-town-side-quests-and-tingle-trees-western-wood
 golden-i -> 12-town-side-quests-and-tingle-trees-western-wood
-golden-g -> 12-town-side-quests-and-tingle-trees-crenel
 
 ## To confirm
 None.

@@ -9,6 +9,7 @@ Start state assumed (route-plan): Ocarina with the Mt. Crenel crest, Mole Mitts,
 - Shape names follow phase 07's wording (green square-tooth, blue squarish, red triangle).
 
 ## Coverage mapping
+golden-g -> 14-mount-crenel-revisited-golden-tektite
 - fusion-056 -> 14-mount-crenel-revisited-mountain-minish
 - fusion-067 -> 14-mount-crenel-revisited-mountain-minish
 - fusion-079 -> 14-mount-crenel-revisited-mountain-minish

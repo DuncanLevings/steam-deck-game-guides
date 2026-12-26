@@ -78,7 +78,7 @@ Done when: the chest is open.
 8. Grow at the portal a screen north. Go back down a screen and hit the switch on the left with the Boomerang or an arrow: a **Small Key** drops and the door opens.
 
 :::plan
-1. **Four switches:** stand on the tiles to make copies, then line up just above the gaps between the switches and slash: all four Links hit one each.
+1. **Four switches:** stand on the tiles to make copies, then line up just above the three gaps between the switches and slash: each of your three Links strikes the two switches either side of its gap, so all four are hit at once.
 2. **Three switches:** charge on the top-left tile and let the copies form on the bottom-left and bottom-right tiles, then slash together.
 3. **Pots:** push the first pot down off the ledge, then the next one to the left. From then on, push pots up or down where you can rather than left, until the pots match the picture on the floor.
 :::

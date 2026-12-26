@@ -34,7 +34,7 @@ Done when: you hold the Carlov Medal.
 
 :::step{#27-carlov-medal-and-music-house-music-house kind=collect priority=recommended est=6m collects="poh-house-interiors3-figurine-house-f180" learn="hb:11-figurines-and-shells#herb-s-music-house" at="Herb, by Mama's Cafe"}
 ### Open Herb's Music House for the last Piece of Heart
-Herb opens his house once you own every figurine numbered 1 to 130.
+Herb opens his house once you own every figurine numbered 1 to 130, before or after the credits; you hold all 136 by now.
 
 1. **Herb** sits at the tables by **Mama's Cafe**, just north of Swiftblade's dojo. Talk to him twice: the first time he only introduces himself.
 2. His house is just north of where he sits, with a robot on the roof. Go in by the east door, which is now open.

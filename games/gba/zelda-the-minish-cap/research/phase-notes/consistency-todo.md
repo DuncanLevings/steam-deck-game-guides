@@ -1,28 +1,54 @@
 # Consistency pass to-do (main session, Stage 4 merge)
 
 - Reborn Wind: handbook says cleared (in-patch, L on file options; reset bug only hits shared settings). Reconcile with 00–06 writer's MOD-090.
+  - DONE: handbook 02/03 now give the 00-setup procedure (R, then L to the 4th icon, A + save); reset quirk described as the shared header (cursor, language, speed, brightness) only, per MOD-090.
 - Charm order: handbook 05 says Nayru first, Din second; phase 12 oracle step must match.
+  - DONE: phase 12 oracle step now houses Nayru first (talk to her), Din second (Farore as the safer alternative), linking hb:05#charms.
 - Picolyte price 200 (USA data), not 100: grep phases.
+  - DONE: 200 everywhere already (12, 21, hb 12); no 100 found.
 - Apostrophe anchors use hyphen (#beedle-s-picolyte).
+  - DONE: all links use #beedle-s-picolyte etc.; validator clean.
 - Glitched figurine: solved in decomp (draw with nothing new marks owned without count; soft reset without saving undoes). Close to-confirm entry; 27 has fallback.
+  - DONE: closed under Resolved in to-confirm.md (decomp trace from phase-notes/27).
 - Herb's Music House opens at figurines 1–130 (handbook 11 agrees).
+  - DONE: decomp sittingPerson.c counts figurines 1–130 only, before or after the credits; phase 27, handbook 11 (which said 136 after credits) and missables MI-006 fixed to match the data.
 - coverage.json f161 label wrong: f161 = Veil Falls dock piece with Flippers; f77 = fusion-031 platform piece. Rename; map f161 to 18 (22 has catch-up).
+  - DONE: f161 renamed (Veil Falls wooden dock), f171 (lakeside peninsula), f77 (dig cave under fusion 031 platform); f161 maps to 18 only.
 - Kinstone shape names: red jagged/long/triangle, green square/slant/triangle; check handbook 10.
+  - DONE: handbook 10 names no shapes; phases use phase 07 names. Left as is.
 - 21–27 assumptions: Down Thrust in 20 (7 scrolls at 21); Goron quest done in 20; fusion 027 oracles + housing in 12/17; Librari 084 in 12 (fallback 22); Royal Crypt 16; Reborn butterflies 17; red potions from Syrup.
+  - DONE: checked: Down Thrust 20 (7 scrolls by 21), Goron walls 037/042/038/043/047 by 20, fusion 027 + housing in 12, Librari 12 (22 fallback, no longer double-collects), Royal Crypt 16, Reborn butterflies 17, red potion via Syrup (12).
 - Phase 14 goron-wall step points at nonexistent phase-20 step ids (validator error).
+  - DONE: ids resolve; validator clean.
 - Phase 11 ::: fence nesting error.
+  - DONE: validator clean.
 - Reborn Wind: 00–06 writer agrees (MOD-090): highlight file, R for Options, L until the 4th icon (Wind) blinks; per file. Make handbook 02/03 wording match 00-setup.
+  - DONE: see first item.
 - 00–06 cross-phase: golden-b kill moved 04→06 (fusion-059 stays 04); Hagen fusion 030 in 08; Percy's-house talk in 06 also sets Boots trigger (07 relies on Castor Wilds step anyway); inn PoH left to 08; town Wind Crest in 03.
+  - DONE: golden-b in 06, fusion-059 in 04, Hagen 030 in 08, inn PoH f184 in 08, town crest in 03; Percy fusion 033 only in 08 (06 is a visit), 08 step now points back to the 06 house.
 - to-confirm: 00-setup-app-switching (R4 + sleep/wake) from note 00; 22 Reborn shield; handbook Picolyte colours.
+  - DONE: moved to to-confirm.md Open (00-setup-app-switching, 22 reborn-shield, hb 12 Picolyte, plus phase 13 f8/f10 id note).
 - 07–13: DE Boomerang cleared (MOD-091; 3 hooks not disassembled). Phase 12 is 95m > 90: move its Mt. Crenel step to 14 (check 14 doesn't duplicate).
+  - DONE: DE Boomerang needs nothing more (MOD-091, 08 variant). Crenel step moved to 14 as 14-mount-crenel-revisited-golden-tektite (golden-g + David Jr. chest); 12 now 90m, 14 65m; 12 text points to 14.
 - 07–13 moves: Lake Hylia Wind Crest → 10 (registers with Ocarina); fusions 051/041/098 → 07; Goron wall 037 → 11 (ids by fusion order: 037 in 11, 042+038 in 12, 043 in 14, 047 in 20); fusion 023 quiver, fusion-100 chest, golden-a → 13; shared fusion 024 unmapped (fountain PoH in Castle Garden step).
+  - DONE: placements confirmed; f148 (fountain, shared fusion 024) moved from 12 to 22's Tingle Trophy step with 024 itself, plus golden d/e/h (shared 085/060/086) which were unmapped.
 - PoH f10 = Flippers piece west of cabin (13); f8 = Roc's Cape piece → phase 20 must map f8 not f10.
+  - DONE: 20 maps f8, 13 maps f9/f10; coverage names updated to the positions.
 - Percy fusion 033: if 06 does it, 08's Percy step redundant. 12 handles golden-g and David Jr.'s Crenel chest (14 must not). 14 opens Meenie's Crenel wall chest.
+  - DONE: only 08 fuses. 14 now also opens Meenie's Crenel Wall chest (beanstalk step). David Jr.'s chest and golden-g now in 14 (12 no longer).
 - 07–13 writer used collects= on steps: check schema meaning vs coverage.json steps.
+  - DONE: schema: steps' collects= reverse-map into coverage; phase-note mappings and collects= agree 1:1; coverage.json steps filled from both.
 - 14–20: f161 collected twice (18 dock step and 22-four-sword-and-last-fusions-veil-falls): data says f161 and f171 both reachable before the climb; fusion 031's piece is dig-cave f77. 22 drops f161; fix coverage.json f161 name.
+  - DONE: 22 no longer collects f161; its text says it was taken in 18 (link).
 - 18 Gregal last-chance step: add link to 08-boots-side-quests-gregal.
+  - DONE: link to 08-boots-side-quests-gregal added.
 - Spookter fusion-040 (placed in 16) opens Anju's house; the Cucco game PoH is planned in 12 — check order (12's Cucco PoH may be impossible before 16).
+  - DONE: decomp shows the Cucco game (cuccoMinigame.c) has no ghost gate and is played at the outdoor pen from 03; 16's text claiming the PoH is behind the ghost was wrong and is fixed (worldEvent14: the ghost only blocks a house door). 12's Cucco PoH stays.
 - 21 castor-wilds step collects butterfly-dig without `when` → Reborn file has two steps for it (17 Reborn-only). Add when=!mod:reborn (check schema syntax) on 21's.
+  - DONE: butterfly split into new step 21-blade-brothers-and-wind-tribe-fusions-butterfly-dig with when="!mod:reborn"; castor-wilds keeps golden-c + fast spin.
 - Grayblade fusion 012: 21 keeps it; 14 says early is fine — make consistent.
+  - DONE: 14 says fusing early is fine and counts on 21's step; 21 says skip the climb if done and lowers the red-jagged count.
 - 16 got Grimblade's Sword Beam and six graveyard fusions moved from 17 (route-plan update). 16 and 19 at 90m.
+  - DONE: route-plan table updated (16 90m, 17 60m, gains moved).
 - Kinstone shape names follow phase 07; handbook 10 names none — fine, or add.
+  - DONE: no change.

@@ -11,7 +11,7 @@ A loop of late fusions before the Four Sword: the oracles, three Blade Brothers 
 ### Check your pieces for this loop
 This phase uses 14 pieces. Open the Kinstone bag from the pause menu and count:
 
-- **Red jagged**: 2 (Farore, Grayblade).
+- **Red jagged**: 2 (Farore, Grayblade; 1 if you already fused with Grayblade in phase 14).
 - **Red long**: 2 (Din, Grimblade).
 - **Red triangle**: 3 (Nayru, Waveblade, Gale).
 - **Green square**: 4 (Flurris twice, Siroc, Hailey).
@@ -78,7 +78,7 @@ Done when: Grimblade has fused.
 
 :::step{#21-blade-brothers-and-wind-tribe-fusions-grayblade-waveblade kind=collect priority=recommended est=8m collects="fusion-012,fusion-021" learn="hb:07-sword-techniques#the-three-upgrades,hb:13-getting-around#wind-crests-and-the-ocarina" at="Grayblade's dojo, then Waveblade's" grants="Opens Scarblade's dojo in Castor Wilds (faster spin charge) and Greatblade's in North Hyrule Field (longer Great Spin)" ifSkipped="No faster spin charge and no longer Great Spin; those dojo steps can't be done." affects="21-blade-brothers-and-wind-tribe-fusions-castor-wilds,21-blade-brothers-and-wind-tribe-fusions-greatblade"}
 ### Fuse with Grayblade and Waveblade
-1. Warp to **Mt. Crenel** and walk to **Grayblade's** dojo, where you learned the Roll Attack. Fuse a red jagged piece: a waterfall in north-east **Castor Wilds** opens onto **Scarblade's** dojo.
+1. Warp to **Mt. Crenel** and walk to **Grayblade's** dojo, where you learned the Roll Attack. Fuse a red jagged piece: a waterfall in north-east **Castor Wilds** opens onto **Scarblade's** dojo. If you already fused with him at the end of phase 14, skip this climb.
 2. Warp to **Lake Hylia** and climb into **Waveblade's** dojo, the tree in the south-west of the lake where you learned the Peril Beam. Fuse a red triangle piece: a waterfall in **North Hyrule Field** opens onto **Greatblade's** dojo.
 
 Done when: both brothers have fused.
@@ -154,20 +154,22 @@ Done when: the game says you can swim faster.
 
 ::area[Castor Wilds and the Wind Ruins]{ends="you warp to Hyrule Town"}
 
-::::step{#21-blade-brothers-and-wind-tribe-fusions-castor-wilds kind=collect priority=optional est=10m collects="butterfly-dig,golden-c,skill-fast-spin" learn="hb:07-sword-techniques#the-three-upgrades,hb:12-rupees-shops-and-minigames#golden-enemies" at="Around the swamp" grants="Faster digging, 100 Rupees and a faster spin charge"}
-### Collect the butterfly, golden Rope and Scarblade's lesson
-Warp to **Castor Wilds**. Use the **Pegasus Boots** to cross the swamp.
+:::step{#21-blade-brothers-and-wind-tribe-fusions-butterfly-dig kind=collect priority=optional est=2m when="!mod:reborn" collects="butterfly-dig" at="Castor Wilds Wind Crest" requires="21-blade-brothers-and-wind-tribe-fusions-oracles" grants="Faster digging for good"}
+### Catch Farore's Joy Butterfly
+Warp to **Castor Wilds**. The butterfly hovers over the grass near the Wind Crest. Run into it.
 
-1. **Joy Butterfly** (Farore's): it hovers over the grass near the Wind Crest. Run into it: you dig faster.
-2. **Golden Rope**: find it by its map marker in the north of the swamp and kill it with the sword.
-3. **Scarblade**: the new waterfall is in the small pool in the far north-east corner. Swim into it and do his lesson: your spin attack charges faster.
-
-:::variant{when="mod:reborn"}
-You caught Farore's butterfly earlier; skip it here.
+Done when: the game says you can dig faster.
 :::
 
-Done when: you have the faster spin charge, the Rope is dead and (if you fused with Farore) the butterfly is caught.
-::::
+:::step{#21-blade-brothers-and-wind-tribe-fusions-castor-wilds kind=collect priority=optional est=8m collects="golden-c,skill-fast-spin" learn="hb:07-sword-techniques#the-three-upgrades,hb:12-rupees-shops-and-minigames#golden-enemies" at="Around the swamp" grants="100 Rupees and a faster spin charge"}
+### Kill the golden Rope and take Scarblade's lesson
+From the **Castor Wilds** Wind Crest, use the **Pegasus Boots** to cross the swamp.
+
+1. **Golden Rope**: find it by its map marker in the north of the swamp and kill it with the sword.
+2. **Scarblade**: the new waterfall is in the small pool in the far north-east corner. Swim into it and do his lesson: your spin attack charges faster.
+
+Done when: you have the faster spin charge and the Rope is dead.
+:::
 
 :::step{#21-blade-brothers-and-wind-tribe-fusions-great-spin kind=collect priority=recommended est=6m collects="skill-great-spin" learn="hb:07-sword-techniques#the-great-spin" at="Swiftblade the First's grave"}
 ### Learn the Great Spin from Swiftblade the First

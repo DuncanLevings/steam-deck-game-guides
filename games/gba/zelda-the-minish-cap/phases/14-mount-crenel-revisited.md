@@ -1,20 +1,30 @@
 ---
 id: "14-mount-crenel-revisited"
 title: "Mount Crenel revisited"
-summary: "A warp back up the mountain: Melari's beanstalk, the Mole Mitts cave, the Crenel Goron wall, the mountain Minish fusions, and Grayblade's Piece of Heart and Roll Attack."
-est: "60m"
+summary: "A warp back up the mountain: the golden Tektite and David Jr.'s chest, Melari's beanstalk, the Mole Mitts cave, the Crenel Goron wall, the mountain Minish fusions, and Grayblade's Piece of Heart and Roll Attack."
+est: "65m"
 ---
 
 One warp back to Mt. Crenel picks up everything the Mole Mitts and the two-Element sword left behind: three Pieces of Heart, the Roll Attack and six mountain fusions. Bring every Kinstone piece you have.
 
 ::area[Melari's Mines]{ends="you leave the mines by the west door"}
 
+:::step{#14-mount-crenel-revisited-golden-tektite kind=collect priority=optional est=5m collects="golden-g" learn="hb:13-getting-around#wind-crests-and-the-ocarina,hb:12-rupees-shops-and-minigames#golden-enemies" at="On arrival"}
+### Beat the golden Tektite and open David Jr.'s chest
+1. Open the map, play the **Ocarina of Wind** and fly to the **Mt. Crenel** Wind Crest. It stands just below the Cave of Flames entrance, outside the west door of **Melari's Mines**.
+2. The **golden Tektite** from Tingle's fusion in phase 12 hops about near the crest. It takes many more hits than a normal one: wait for it to land, then strike. Use the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back). It pays a large Rupee prize.
+3. Stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. On the Minish path towards the mines, open the chest from **David Jr.'s** fusion: **200 Mysterious Shells**.
+4. If you never did those two fusions in phase 12, skip this step.
+
+Done when: the golden Tektite is beaten and the chest is open.
+:::
+
 :::step{#14-mount-crenel-revisited-mountain-minish kind=collect priority=optional est=6m collects="fusion-056,fusion-067,fusion-079" learn="hb:10-kinstones-and-fusions#who-offers-a-fusion,hb:13-getting-around#wind-crests-and-the-ocarina" at="On arrival"}
 ### Fuse with the three Mountain Minish
 Each gives a chest with a blue Kinstone piece; two of the chests are on this mountain.
 
-1. Open the map, play the **Ocarina of Wind** and fly to the **Mt. Crenel** Wind Crest. It stands just below the Cave of Flames entrance, outside the west door of **Melari's Mines**.
-2. Stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. Go through the mines' west door.
+1. You're at the **Mt. Crenel** Wind Crest, outside the west door of **Melari's Mines**.
+2. If you're full size, stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. Go through the mines' west door.
 3. The **Mountain Minish** standing by the west door takes a **green triangle** piece: a chest appears in the south-west of the **Minish Woods**. Open it whenever you pass that way.
 4. The Mountain Minish by the **east door** takes a **green square-tooth** piece: a chest appears on the rainy Minish path on the summit (you open it later in this phase).
 5. The **left-most Minish swinging a pickaxe** takes a **green slant** piece: a chest appears on the hot-spring Minish path at Mt. Crenel Base (also this phase).
@@ -37,7 +47,7 @@ Done when: the beanstalk cutscene has played and you're full size outside the mi
 :::step{#14-mount-crenel-revisited-beanstalk kind=collect priority=recommended est=8m collects="poh-beanstalks-mount-crenel-f131" requires="14-mount-crenel-revisited-melari" at="Up Crenel Wall to the beanstalk"}
 ### Climb Melari's beanstalk for a Piece of Heart
 1. Jump down off the ledges below the Wind Crest to the lower slopes and go west to **Crenel Wall**, the rough red cliff you climbed with the **Grip Ring** in phase 04.
-2. Climb it to the top. Boulders roll down at intervals: wait on a ledge until one has passed, then climb.
+2. Climb it to the top. Boulders roll down at intervals: wait on a ledge until one has passed, then climb. If you fused with **Meenie** in phase 07, his chest sits on a ledge of this wall (the map marks it): open it on the way for a **blue Kinstone piece**.
 3. The top is the rainy summit. The new beanstalk grows near the top-left of this area; **Spiny Beetles** walk the ledges on the way, so roll past them or wait for a gap.
 4. Climb the beanstalk to a cloud ringed by **eight red Rupees** (160 in all) and a pedestal with a **Piece of Heart**. Take everything, then climb back down.
 
@@ -114,7 +124,7 @@ Done when: your spare bottles hold fairies.
 2. The cave has glowing **split tiles** and two coloured switches. Charge the sword on the tiles until you split into two, then walk both Links onto the switches at the same time: the blocks sink. Go north into the dojo.
 3. Take the **Piece of Heart** from the pedestal and open the **two chests**: 50 Rupees each.
 4. Talk to **Grayblade** and accept his lesson. He calls out when to roll: roll with **R** and press the sword's button before the roll ends. That's the **Roll Attack**, and you get its **Tiger Scroll**.
-5. He also offers a red fusion that opens a dojo in Castor Wilds. The guide does it in phase 21 with the other two sword upgrades; if you have a spare **red jagged** piece, fusing now is fine and saves the climb later.
+5. He also offers a red fusion that opens a dojo in Castor Wilds. The guide does it in phase 21 with the other two sword upgrades; if you have a spare **red jagged** piece, fusing now is fine and saves the climb later. It still counts on phase 21's [Grayblade and Waveblade step](step:21-blade-brothers-and-wind-tribe-fusions-grayblade-waveblade): tick that step there once Waveblade has fused too.
 6. Play the Ocarina and warp to the **Lake Hylia** Wind Crest for the next phase.
 
 Done when: you have the Piece of Heart and the Roll Attack scroll, and you've warped to Lake Hylia.

@@ -1,8 +1,8 @@
 ---
 id: "22-four-sword-and-last-fusions"
 title: "The Four Sword and the last fusions"
-summary: "The Four Sword turns the castle dark and shuts the library. Then the last free-roam window: the schoolyard piece, the sixth Heart Container, the Veil Falls pieces, Biggoron's fusion and the hundredth fusion for the Tingle Trophy."
-est: "80m"
+summary: "The Four Sword turns the castle dark and shuts the library. Then the last free-roam window: the schoolyard piece, the sixth Heart Container, the Veil Falls dig-cave piece, Biggoron's fusion, then the last shared fusions (the garden fountain piece and three golden enemies) and the Tingle Trophy."
+est: "90m"
 ---
 
 The Four Sword turns Hyrule Castle into the last dungeon and shuts the town library. Walk into the castle only as far as its first exit, then use the four-Link split for the last Pieces of Heart, the sixth Heart Container and the hundredth fusion.
@@ -82,12 +82,12 @@ Done when: he has fused the red long and red jagged pieces.
 
 ::area[Lake Hylia]{ends="you walk to Lon Lon Ranch"}
 
-:::step{#22-four-sword-and-last-fusions-librari kind=collect priority=recommended est=8m collects="hc-librari,fusion-084" learn="hb:05-hearts-and-healing#hearts-and-heart-containers" at="The crack by the Wind Crest" requires="22-four-sword-and-last-fusions-forest-minish"}
+:::step{#22-four-sword-and-last-fusions-librari kind=collect priority=recommended est=8m collects="hc-librari" learn="hb:05-hearts-and-healing#hearts-and-heart-containers" at="The crack by the Wind Crest" requires="22-four-sword-and-last-fusions-forest-minish"}
 ### Reach Librari for the sixth Heart Container
 1. Warp to **Lake Hylia**, shrink on the stump by the Wind Crest and drop into the new crack at the south-west edge of the platform.
 2. In the cave, blow the dust away with the **Gust Jar** to uncover pits. Hide in a pit as each spiked roller passes; use **Roc's Cape** for the gaps.
 3. Climb the stairs at the far end into the Minish house. **Librari** gives you a **Heart Container**.
-4. If you never did his fusion, he offers it here (a green piece): fuse it, and remember the golden Octorok in the Wind Ruins.
+4. If you never did his fusion, he offers it here (a green slant piece): fuse it, tick [Librari's fusion](step:12-town-side-quests-and-tingle-trees-librari), then beat the golden Octorok in the Wind Ruins (as in [the ruins sweep](step:13-lake-and-waterway-heart-pieces-ruins-sweep)) before the credits.
 5. To leave, step off the edge of the crack's ledge into the water and swim to the stump above Mayor Hagen's cabin to grow.
 
 Done when: you have the Heart Container.
@@ -103,10 +103,10 @@ Done when: you have the Heart Container.
 Done when: the cutscene shows Biggoron awake.
 :::
 
-:::step{#22-four-sword-and-last-fusions-veil-falls kind=collect priority=recommended est=10m collects="poh-veil-falls-dig-cave-main-f77,poh-veil-falls-main-f161" learn="hb:08-items-and-equipment#mole-mitts" at="The new platform" requires="22-four-sword-and-last-fusions-forest-minish"}
+:::step{#22-four-sword-and-last-fusions-veil-falls kind=collect priority=recommended est=10m collects="poh-veil-falls-dig-cave-main-f77" learn="hb:08-items-and-equipment#mole-mitts" at="The new platform" requires="22-four-sword-and-last-fusions-forest-minish"}
 ### Dig into the Veil Falls cave for a Piece of Heart
 1. Warp to **Hyrule Town**, go north into **North Hyrule Field** and take the north-east exit to **Veil Falls** (the Wind Crest drops you on the far side).
-2. Take the ladder down into the water and swim north. The small wooden dock holds a Piece of Heart: take it now if it's still there.
+2. Take the ladder down into the water and swim north. You took the wooden dock's Piece of Heart in phase 18; if you skipped it, take it now and tick [that step](step:18-veil-falls-and-cloud-tops-dock-heart).
 3. The new platform is just east of the dock, below a cave. Climb onto it and dig in with the **Mole Mitts**.
 4. Dig straight up to the **Piece of Heart**. Digging on north and then east leads to a chest with 50 Mysterious Shells (a Spark on the way turns into a fairy if you hit it with the Boomerang).
 
@@ -129,13 +129,15 @@ Done when: the Mirror Shield is equipped.
 
 ::area[South Hyrule Field]{ends="you head for Dark Hyrule Castle"}
 
-:::step{#22-four-sword-and-last-fusions-tingle-trophy kind=collect priority=recommended est=15m collects="tingle-trophy,fusion-024,fusion-045,fusion-053,fusion-054,fusion-055,fusion-057,fusion-060,fusion-068,fusion-070,fusion-071,fusion-078,fusion-080,fusion-083,fusion-085,fusion-086,fusion-088,fusion-095,fusion-096" learn="hb:10-kinstones-and-fusions#the-tingle-trophy,hb:10-kinstones-and-fusions#tracking-fusions-on-the-map,hb:16-checklist-and-missables#the-100-checklist" at="Tingle, after any last fusions"}
+:::step{#22-four-sword-and-last-fusions-tingle-trophy kind=collect priority=recommended est=25m collects="tingle-trophy,poh-garden-fountains-east-f148,golden-d,golden-e,golden-h,fusion-024,fusion-045,fusion-053,fusion-054,fusion-055,fusion-057,fusion-060,fusion-068,fusion-070,fusion-071,fusion-078,fusion-080,fusion-083,fusion-085,fusion-086,fusion-088,fusion-095,fusion-096" learn="hb:10-kinstones-and-fusions#the-tingle-trophy,hb:10-kinstones-and-fusions#tracking-fusions-on-the-map,hb:16-checklist-and-missables#the-100-checklist" at="Tingle, after any last fusions"}
 ### Finish the last fusions and claim the Tingle Trophy
 1. Open the guide's checklist (Kinstone Fusions) and look for unticked fusions. Most leftovers are **shared** ones: any fuser with a thought bubble you haven't used can offer them. Fickle fusers show their bubble only some of the time, so walk out and back in to re-roll.
-2. Fuse each one and collect what it opens (map marker). Kill any golden enemy with the sword.
+2. Fuse each one and collect what it opens (map marker). Four things they open are on the checklist; check them off as they appear:
+   - **Castle Garden east fountain** drains (fusion 024): walk down its steps for a **Piece of Heart**, unless you already took it in phase 12.
+   - **Golden Rope** in the **Eastern Hills** (fusion 085), **golden Rope** in the **Castle Garden** (fusion 060) and **golden Octorok** in the **Minish Woods** (fusion 086). Kill each with the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back); each pays a large Rupee prize.
 3. When all 100 are done, warp to **South Hyrule Field** and talk to **Tingle** in the east of the field (talk twice if he just chats). He swaps your Kinstone bag for the **Tingle Trophy**.
 
 From here on, grass and enemies stop dropping Kinstone pieces.
 
-Done when: you hold the Tingle Trophy.
+Done when: you hold the Tingle Trophy, the east fountain's Piece of Heart and the three golden enemies are done.
 :::

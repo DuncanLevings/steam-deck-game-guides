@@ -27,12 +27,11 @@ poh-minish-paths-hyrule-town-f126 -> 22-four-sword-and-last-fusions-schoolyard
 fusion-031 -> 22-four-sword-and-last-fusions-forest-minish
 fusion-018 -> 22-four-sword-and-last-fusions-forest-minish
 hc-librari -> 22-four-sword-and-last-fusions-librari
-fusion-084 -> 22-four-sword-and-last-fusions-librari
 fusion-014 -> 22-four-sword-and-last-fusions-biggoron-fusion
 poh-veil-falls-dig-cave-main-f77 -> 22-four-sword-and-last-fusions-veil-falls
-poh-veil-falls-main-f161 -> 22-four-sword-and-last-fusions-veil-falls
 item-mirror-shield -> 22-four-sword-and-last-fusions-reborn-shield (Reborn only)
 tingle-trophy -> 22-four-sword-and-last-fusions-tingle-trophy
+poh-garden-fountains-east-f148, golden-d, golden-e, golden-h -> 22-four-sword-and-last-fusions-tingle-trophy
 fusion-024, fusion-045, fusion-053, fusion-054, fusion-055, fusion-057, fusion-060, fusion-068, fusion-070, fusion-071, fusion-078, fusion-080, fusion-083, fusion-085, fusion-086, fusion-088, fusion-095, fusion-096 -> 22-four-sword-and-last-fusions-tingle-trophy
 
 ## To confirm

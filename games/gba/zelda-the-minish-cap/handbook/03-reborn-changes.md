@@ -15,7 +15,7 @@ when: mod:reborn
 
 ## Difficulty levels
 
-Each file has its own level. On the file screen, open that file's **options** page and press **L** to cycle through four icons; the chosen one blinks. You can change it later the same way. A new townsperson in South Hyrule Field explains the levels in game.
+Each file has its own level, stored in the file. On the file screen, highlight the file and press **R** for its options. Below message speed and brightness is a row of four element icons, Earth, Fire, Water and Wind from left to right; the current one blinks. Press **L** to move one step (it wraps round) until the one you want blinks, then press **A** and confirm the save. A new file is saved as soon as it is named, so you can set it before the first start. You can change it later the same way. A new townsperson in South Hyrule Field explains the levels in game.
 
 | Level | What changes |
 |---|---|
@@ -31,7 +31,7 @@ Each file has its own level. On the file screen, open that file's **options** pa
 - **Healing comes only from what you carry or find on purpose**: bottled fairies, potions, milk and fairy fountains. Fairy fountains are not random drops, so they still work. Keep **every bottle full** before a dungeon.
 - **Nayru's charm cancels Wind exactly**: the game multiplies damage by 4 first, then the charm divides by 4, so with it on, hits cost what they cost on Earth. **Din's charm** doubles your damage before the quarter is taken, so with it you do half of normal. All three charms are on offer in this version (see [Kinstones and the oracles](#kinstones-and-the-oracles)).
 
-**About resets and Wind.** The source has a check that treats a Wind setting as invalid in the shared settings block (message speed, brightness and language, plus the last file you picked). After a restart, those shared settings can go back to their defaults. The file's own level is stored in the file itself and isn't touched, so your Wind file stays on Wind. If message speed or brightness looks different after a reset, set it again on the options page. Check the blinking Wind icon on your file each time you load.
+**About resets and Wind.** The patch has a check that wrongly treats Wind as invalid in the shared settings block at the front of the save (the file cursor, language, message speed and brightness). After a soft reset or a restart, that block can go back to its defaults, so the cursor may sit on the first file or the language may jump back. Each file's own level is stored in the file and isn't touched, so your Wind file stays on Wind, and its own options come back when you highlight it. Check the blinking Wind icon on your file each time you load.
 
 ## Buttons and the extra item slots
 

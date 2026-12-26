@@ -20,7 +20,7 @@ One reward is confirmed permanently missable: **the Light Arrows**. The other pe
 | ID | What | Note | Sources |
 |---|---|---|---|
 | MI-005 | Librari's fusion (Golden Octorok in the Wind Ruins) | Not offered in the library after the Four Sword, but he can be fused with at Lake Hylia later. Simplest to do it in the library anyway | S002 r-golden-enemies; S003 kinstone-fusion |
-| MI-006 | Music House heart piece (PoH 44) | 130 figurines before beating Vaati; after saving past the credits the requirement becomes all 136. Nothing lost | S002 r-figurines, postgame; S003 carlov-figurines |
+| MI-006 | Music House heart piece (PoH 44) | 130 figurines before beating Vaati; sources say all 136 after the credits, but the data (decomp `sittingPerson.c`) checks figurines 1–130 only, before or after. Nothing lost | S002 r-figurines, postgame; S003 carlov-figurines |
 
 ## Version trap (not this dump)
 

@@ -25,29 +25,29 @@ Stage 3, 2026-12-25. Awaiting owner approval. Inputs: `gate.md` (approved 2026-1
 | 4 | 04-mount-crenel | Mount Crenel | 70m | Grip Ring, 2 PoH, bomb bag 30, Crenel Hermit, fusion 059 (golden Tektite), Wind Crest | — |
 | 5 | 05-cave-of-flames | Cave of Flames | 70m | Cane of Pacci, Fire Element, HC 2, PoH | — |
 | 6 | 06-white-sword-and-the-first-infusion | The White Sword and the first infusion | 60m | White Sword (2 Elements), Rock Breaker, 2 PoH | — |
-| 7 | 07-pegasus-boots-and-lake-hylia | Pegasus Boots and Lake Hylia | 60m | Pegasus Boots, Dash Attack, wallet 500, Lake Hylia Wind Crest, 2 PoH | — |
+| 7 | 07-pegasus-boots-and-lake-hylia | Pegasus Boots and Lake Hylia | 60m | Pegasus Boots, Dash Attack, wallet 500, fusions 051/041/098 (Goron Cave opened), 2 PoH | — |
 | 8 | 08-boots-side-quests | Boots side quests | 85m | Boomerang, wallet 999, bottles 2–3, 14 fusions, Goron quest start, 3 Tingle trees, PoH | **Gregal's rescue** (MI-001) |
 | 9 | 09-castor-wilds-and-wind-ruins | Castor Wilds and the Wind Ruins | 60m | Bow, 3 gold fusions, Wind Crest, fusion 039, 2 PoH | — |
-| 10 | 10-fortress-of-winds | Fortress of Winds | 80m | Mole Mitts, Ocarina of Wind, HC 3, PoH | — |
-| 11 | 11-library-books-and-flippers | The library books and the Flippers | 75m | Power Bracelets, Flippers, PoH | — |
-| 12 | 12-town-side-quests-and-tingle-trees | Town side quests and the Tingle trees | 85m | Magical Boomerang, quiver 50 + 70, bomb bag 50, 20 fusions, 4 PoH, golden enemies a, g, i | Library fusion 084 (MI-005: recoverable, done here anyway) |
-| 13 | 13-lake-and-waterway-heart-pieces | Lake and waterway Pieces of Heart | 70m | Peril Beam, 7 PoH, 3 lily-pad fusions | — |
-| 14 | 14-mount-crenel-revisited | Mount Crenel revisited | 60m | Roll Attack, 3 PoH, 6 fusions | — |
+| 10 | 10-fortress-of-winds | Fortress of Winds | 85m | Mole Mitts, Ocarina of Wind, Lake Hylia Wind Crest, HC 3, PoH | — |
+| 11 | 11-library-books-and-flippers | The library books and the Flippers | 75m | Power Bracelets, Flippers, Goron wall fusion 037, PoH | — |
+| 12 | 12-town-side-quests-and-tingle-trees | Town side quests and the Tingle trees | 90m | Magical Boomerang, Stockwell's quiver and bomb bag, oracles housed (Nayru, Din), Goron walls 042/038, fusion 100, 3 PoH, golden enemy i | Library fusion 084 (MI-005: recoverable, done here anyway) |
+| 13 | 13-lake-and-waterway-heart-pieces | Lake and waterway Pieces of Heart | 75m | Peril Beam, 7 PoH, lily-pad fusions, fusion 023 (Wind Ruins beanstalk quiver), fusion-100 chest, golden enemy a | — |
+| 14 | 14-mount-crenel-revisited | Mount Crenel revisited | 65m | Roll Attack, 3 PoH, 7 fusions incl. Goron wall 043, golden enemy g, David Jr.'s and Meenie's chests | — |
 | 15 | 15-temple-of-droplets | Temple of Droplets | 85m | Flame Lantern, Water Element, HC 4 | — |
-| 16 | 16-royal-valley-and-royal-crypt | Royal Valley and the Royal Crypt | 80m | White Sword (3 Elements), quiver 99, PoH, Gustaf's Gold Kinstone | — |
-| 17 | 17-lantern-sweep | The Lantern sweep | 70m | Sword Beam, Remote Bombs, bomb bag 99, PoH, 8 fusions (ghost, Dampé, Gina) | — |
-| 18 | 18-veil-falls-and-cloud-tops | Veil Falls and the Cloud Tops | 80m | 6 gold fusions, 2 Wind Crests, PoH, Light Arrows | **Last chance for Gregal** before the whirlwind ride (MI-001, ST-141) |
+| 16 | 16-royal-valley-and-royal-crypt | Royal Valley and the Royal Crypt | 90m | Sword Beam (Grimblade), White Sword (3 Elements), quiver 99, PoH, Gustaf's Gold Kinstone, six graveyard fusions (Spookter, Dampé, Gina) | — |
+| 17 | 17-lantern-sweep | The Lantern sweep | 60m | Remote Bombs, bomb bag 99, Simon's PoH, graveyard fusion chests; with Reborn, the oracle fusions and Joy Butterflies | — |
+| 18 | 18-veil-falls-and-cloud-tops | Veil Falls and the Cloud Tops | 80m | 6 gold fusions, 2 Wind Crests, 2 PoH (f171, f161), Light Arrows | **Last chance for Gregal** before the whirlwind ride (MI-001, ST-141) |
 | 19 | 19-palace-of-winds | Palace of Winds | 90m | Roc's Cape, Wind Element, HC 5, PoH | — |
-| 20 | 20-cape-sweep-and-the-goron-cave | The Cape sweep and the Goron Cave | 70m | Down Thrust, 4 PoH, sixth Goron, bottle 4 | — |
+| 20 | 20-cape-sweep-and-the-goron-cave | The Cape sweep and the Goron Cave | 70m | Down Thrust, 4 PoH (incl. Lake Hylia f8), Goron wall 047, sixth Goron, bottle 4 | — |
 | 21 | 21-blade-brothers-and-wind-tribe-fusions | The Blade Brothers and the Wind Tribe fusions | 75m | 3 Joy Butterflies, 14 fusions, golden enemies c, f, 3 sword upgrades, Great Spin, PoH | — |
-| 22 | 22-four-sword-and-last-fusions | The Four Sword and the last fusions | 80m | Four Sword, HC 6, 3 PoH, fusions 014/018/031 and any left, Tingle Trophy | **Library closes** at the Four Sword (MI-002): check step first |
+| 22 | 22-four-sword-and-last-fusions | The Four Sword and the last fusions | 90m | Four Sword, HC 6, 2 PoH (schoolyard, Veil Falls dig cave f77) + garden fountain f148, fusions 014/018/031 and the 18 shared, golden enemies d, e, h, Tingle Trophy | **Library closes** at the Four Sword (MI-002): check step first |
 | 23 | 23-dark-hyrule-castle | Dark Hyrule Castle | 75m | — | — |
 | 24 | 24-vaati-and-the-ending | Vaati and the ending | 40m | credits, cleared-file save | point of no return for the pre-ending state; save after the credits (ST-191) |
 | 25 | 25-biggoron-and-figurines-part-1 | Biggoron and figurines, part 1 | 75m | Mirror Shield, figurines 1–100 | — |
 | 26 | 26-figurines-part-2 | Figurines, part 2 | 60m | figurines to 125 | — |
 | 27 | 27-carlov-medal-and-music-house | The Carlov Medal and the Music House | 75m | figurines to 136, Carlov Medal, last PoH, phonograph; strongest-state check | — |
 
-**Total: 1,940 minutes, about 32 hours** (31.8 h without setup).
+**Total: 1,970 minutes, about 33 hours** (32.3 h without setup). Final Stage 4 placements, 2026-12-25 merge: the Crenel golden Tektite and David Jr.'s chest moved 12 → 14; f148 and golden d/e/h sit on 22's last-fusions step; Grimblade and the graveyard fusions moved 17 → 16.
 
 Figurine phase split from the decoded odds at pool 136 (one shell per try): 1–100 about 181 draws, 101–125 about 163, 126–136 about 177; at 15–20 s per draw (RT-004) that is 45–60 minutes each.
 
@@ -125,6 +125,8 @@ None proposed. All 364 items in `coverage.json` map to a phase (summary below); 
 | Great Fairies (3) | 04 Crenel wall, 07 Minish Woods, 16 Royal Valley |
 | Golden Enemies (9) | 04 b; 12 a, g, i; 21 c, f; d, e, h from shared fusions, killed when spawned |
 | Completion (2) | 22 Tingle Trophy; 27 Carlov Medal |
+
+**Stage 4 final placements:** the `steps` in `../coverage.json` are authoritative. Main differences from this table: golden b in 06 (fusion 059 stays 04), a in 13, g in 14, d/e/h on 22's last-fusions step with the Castle Garden fountain piece f148; Lake Hylia Wind Crest in 10; fusions 051/041/098 in 07, 037 in 11, 023 and the fusion-100 chest in 13, 043 in 14, Grimblade and the six graveyard fusions in 16; Sword Beam in 16; Veil Falls f161 and f171 in 18, f77 in 22; Lake Hylia f8 in 20, f9 and f10 in 13; Librari 084 in 12 only (22 is a fallback).
 
 Placement notes for Stage 4: the Lake Hylia (f8, f9, f10), Minish Woods (f60, f61) and Veil Falls (f161, f171) pieces are named by map position in `coverage.json`; the phases above follow their requirements in `coverage.md` and are matched to exact spots when each phase is researched. The town Minish caves piece (f195) and the Lon Lon field piece (f126) may move one phase earlier once their entrances are traced.
 

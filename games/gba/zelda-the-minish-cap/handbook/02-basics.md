@@ -100,7 +100,7 @@ The game as released has **no difficulty option**, no hard mode and no second qu
 What makes it hard is a thin health bar early on (3 hearts at the start, about 6 by the second dungeon) and bosses that punish standing still. What makes it easier, and the guide uses all of it: Pieces of Heart and Heart Containers as early as the route reaches them, **fairies in bottles** before every dungeon from the third one, **potions**, the oracles' **charms** for boss fights, and the **sword techniques** (see [Hearts, bottles and healing](hb:05-hearts-and-healing) and [Sword techniques](hb:07-sword-techniques)).
 
 :::variant{when="mod:reborn"}
-**With the enhancement on, each file has a difficulty level**, chosen on the file screen's options page. This guide plays it on **Wind**: enemies hit **four times as hard**, Link's attacks do **a quarter** of normal damage, and **no hearts or fairies drop**. Details and the other three levels: [Difficulty levels](hb:03-reborn-changes#difficulty-levels).
+**With the enhancement on, each file has a difficulty level**: highlight the file on the file screen, press **R** for its options, then press **L** until the fourth icon (Wind) blinks. This guide plays it on **Wind**: enemies hit **four times as hard**, Link's attacks do **a quarter** of normal damage, and **no hearts or fairies drop**. Details and the other three levels: [Difficulty levels](hb:03-reborn-changes#difficulty-levels).
 :::
 
 :::variant{when="mod:definitive-edition"}

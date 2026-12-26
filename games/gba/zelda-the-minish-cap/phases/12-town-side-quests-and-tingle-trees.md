@@ -1,8 +1,8 @@
 ---
 id: "12-town-side-quests-and-tingle-trees"
 title: "Town side quests and the Tingle trees"
-summary: "The first half of the big sweep before the fourth dungeon: Anju's last Cucco rounds, the Magical Boomerang, the bigger quiver and bomb bag, new houses in town, the library fusion, beanstalks and three Goron walls."
-est: "95m"
+summary: "The first half of the big sweep before the fourth dungeon: Anju's last Cucco rounds, the Magical Boomerang, the bigger quiver and bomb bag, new houses in town, the library fusion, beanstalks and two Goron walls."
+est: "90m"
 ---
 
 The first half of the big sweep before the fourth dungeon: Anju's last Cucco round, the bigger quiver and bomb bag, new houses in town, the library fusion, the Magical Boomerang, a beanstalk and two Goron walls. Almost everything here is a Kinstone fusion, so carry a full bag.
@@ -38,15 +38,15 @@ Done when: all four chests are open.
 Done when: you've bought both.
 :::
 
-:::step{#12-town-side-quests-and-tingle-trees-oracle-and-bremor kind=collect priority=optional est=7m collects="fusion-027,fusion-011" at="The inn, the vacant house and the post office"}
+:::step{#12-town-side-quests-and-tingle-trees-oracle-and-bremor kind=collect priority=optional est=7m collects="fusion-027,fusion-011" learn="hb:05-hearts-and-healing#charms" at="The inn, the vacant house and the post office"}
 ### Fuse with Farore and Bremor to fill two houses
 1. Enter the inn by its **second-floor** door. Three sisters, **Din**, **Nayru** and **Farore**, are staying there. Fuse a **red long-tooth** piece with Farore, on the right.
 2. A man named **Gorman** arrives at the empty blue-roofed house in the south-east of town. Talk to him and say you know someone who wants it.
-3. Go back to the inn and talk to any sister: she moves into the house.
+3. Go back to the inn and talk to **Nayru** (blue hair): the sister you talk to is the one who moves in, and she then gives you her **charm** (damage taken ÷ 4) whenever you visit with an empty bottle. The choice can't be undone; see [Charms](hb:05-hearts-and-healing#charms) for why Nayru first.
 4. **Bremor**, the head carpenter, now stands near the post office in the north-west. Fuse a **red jagged** piece with him.
-5. Go in and out of any building twice: the new house goes up. Gorman wants a tenant again; offer it to one of the other sisters if you like.
+5. Go in and out of any building twice: the new house goes up. Talk to Gorman again and say yes, then talk to **Din** (red hair) at the inn: she takes the new house and gives **Din's charm** (double damage dealt). Prefer safety to speed? Pick **Farore** (green hair) instead.
 
-Done when: both fusions are done.
+Done when: both fusions are done and Nayru and Din (or Farore) have moved in.
 :::
 
 :::step{#12-town-side-quests-and-tingle-trees-librari kind=collect priority=recommended est=4m collects="fusion-084" learn="hb:16-checklist-and-missables#what-changes-at-the-four-sword" at="Librari's room in the library"}
@@ -81,14 +81,14 @@ Done when: you've checked the town for bubbles and your bag has a few pieces of 
 :::step{#12-town-side-quests-and-tingle-trees-lake-fusions kind=collect priority=recommended est=4m collects="fusion-017,fusion-069" at="Lake Hylia Wind Crest"}
 ### Fuse with the lake Minish and David Jr.
 1. Warp to **Lake Hylia**. Shrink on the stump and enter the Minish house by the crest. Fuse a **red jagged** piece with the Minish: a hollow tree opens in the **Western Wood** with a Piece of Heart inside.
-2. Grow back. **David Jr.** stands by the boat dock south-east of Stockwell's house. Fuse a **green square-tooth** piece: a chest with **200 Mysterious Shells** appears on the Minish path to Melari's mine (end of this phase).
+2. Grow back. **David Jr.** stands by the boat dock south-east of Stockwell's house. Fuse a **green square-tooth** piece: a chest with **200 Mysterious Shells** appears on the Minish path to Melari's mine (you open it in phase 14).
 
 Done when: both fusions are done.
 :::
 
 :::step{#12-town-side-quests-and-tingle-trees-south-field kind=collect priority=recommended est=5m collects="fusion-013,fusion-020" learn="hb:05-hearts-and-healing#potions,hb:12-rupees-shops-and-minigames#golden-enemies" at="South Hyrule Field"}
 ### Fuse with Tingle again and the South Field Minish
-1. Warp to **South Hyrule Field**. On Tingle's ledge east of Link's house, fuse a **red jagged** piece with **Tingle**: a **golden Tektite** appears by the Cave of Flames (end of this phase).
+1. Warp to **South Hyrule Field**. On Tingle's ledge east of Link's house, fuse a **red jagged** piece with **Tingle**: a **golden Tektite** appears by the Cave of Flames (you beat it in phase 14).
 2. Go to the south-west corner of the field and dash into the lone tree with the **Boots**: it becomes a stump. Shrink and enter the little house to the north.
 3. Fuse a **red triangle-wedge** piece with the **Minish**: **Syrup** starts brewing a **red potion** (refills 20 hearts, 150 Rupees at her hut). Bottled red potions are your best healing for the dungeons ahead.
 4. Grow back at the stump.
@@ -168,16 +168,16 @@ Done when: you have the Magical Boomerang.
 Done when: the fusion is done.
 :::
 
-:::step{#12-town-side-quests-and-tingle-trees-castle-garden kind=collect priority=recommended est=5m collects="fusion-076,poh-garden-fountains-east-f148" at="Hyrule Castle Garden"}
+:::step{#12-town-side-quests-and-tingle-trees-castle-garden kind=collect priority=recommended est=5m collects="fusion-076" at="Hyrule Castle Garden"}
 ### Fuse with the garden Minish and check the east fountain
 1. Go north into the **Castle Garden**. Shrink on the stump and visit the Minish in the crack in the upper-right corner. Fuse a **green square-tooth** piece: a tree in the **Western Wood** rises over a patch of diggable earth.
 2. Grow back. In the north-east of the garden is the **east fountain**. If it has drained (a shared fusion), walk down the steps and take the **Piece of Heart**.
-3. If it's still full, nobody has offered that fusion yet: keep fusing shared offers wherever you go, and come back when the map shows the fountain drained.
+3. If it's still full, nobody has offered that fusion yet: keep fusing shared offers wherever you go. The piece is checked off on phase 22's [last-fusions step](step:22-four-sword-and-last-fusions-tingle-trophy), so tick it there whenever you take it.
 
 Done when: the garden fusion is done, and you have the fountain's Piece of Heart (or you know it's still waiting).
 :::
 
-::area[Western Wood]{ends="you warp to Mt. Crenel"}
+::area[Western Wood]{ends="the phase ends"}
 
 :::step{#12-town-side-quests-and-tingle-trees-western-wood kind=collect priority=recommended est=8m collects="poh-tree-interiors-western-woods-heart-piece-f152,fusion-036,golden-i" at="Western Wood"}
 ### Sweep the Western Wood: tree, beanstalk and a golden Octorok
@@ -187,15 +187,4 @@ Done when: the garden fusion is done, and you have the fountain's Piece of Heart
 4. In the far south, shrink on the stump and fuse a **blue squarish** piece with the **Minish** in the house to the north: a beanstalk sprouts to the west. Grow back (a Moblin attacks) and climb it: a **Kinstone piece** and lots of Rupees.
 
 Done when: you have the Piece of Heart, the golden Octorok is beaten and the beanstalk is climbed.
-:::
-
-::area[Mt. Crenel]{ends="you warp away from the mountain"}
-
-:::step{#12-town-side-quests-and-tingle-trees-crenel kind=collect priority=optional est=5m collects="golden-g" at="Mt. Crenel Wind Crest"}
-### Beat the golden Tektite and open David Jr.'s chest
-1. Warp to **Mt. Crenel**. The crest is by the **Cave of Flames**, where the **golden Tektite** now hops about. Beat it for a large Rupee reward.
-2. Walk to the Minish path that leads to **Melari's mine**, shrink and open the chest from David Jr.'s fusion: **200 Mysterious Shells**.
-3. If you haven't bought both bag upgrades yet, warp to town and do it now.
-
-Done when: the golden Tektite is beaten and the chest is open.
 :::

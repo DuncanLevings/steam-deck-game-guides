@@ -46,7 +46,7 @@ golden-f -> 21-blade-brothers-and-wind-tribe-fusions-veil-falls-plateau
 poh-veil-falls-caves-heart-piece-f92 -> 21-blade-brothers-and-wind-tribe-fusions-gale-heart-piece
 skill-fast-split -> 21-blade-brothers-and-wind-tribe-fusions-splitblade
 butterfly-swim -> 21-blade-brothers-and-wind-tribe-fusions-butterfly-swim
-butterfly-dig -> 21-blade-brothers-and-wind-tribe-fusions-castor-wilds
+butterfly-dig -> 21-blade-brothers-and-wind-tribe-fusions-butterfly-dig
 golden-c -> 21-blade-brothers-and-wind-tribe-fusions-castor-wilds
 skill-fast-spin -> 21-blade-brothers-and-wind-tribe-fusions-castor-wilds
 skill-great-spin -> 21-blade-brothers-and-wind-tribe-fusions-great-spin

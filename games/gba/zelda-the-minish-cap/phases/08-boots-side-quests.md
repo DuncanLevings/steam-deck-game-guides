@@ -157,7 +157,7 @@ Done when: the fusion is done.
 :::step{#08-boots-side-quests-percy kind=collect priority=optional est=6m collects="fusion-033" at="South-west Trilby Highlands"}
 ### Fuse with Percy and open Smith's chest
 1. Walk west out of town into **Trilby Highlands**. Open the chest from Smith's second fusion where the map marks it: a **red Kinstone piece**.
-2. In the south-west of the highlands, enter the hollow tree where **Percy**, a poet in a blue cap, is staying.
+2. In the south-west of the highlands, enter the hollow tree where **Percy**, a poet in a blue cap, is staying (the tiny house from phase 06, reached by shrinking on the stump by the pond).
 3. Fuse a **red long-tooth** piece: a fallen tree in the **Western Wood** stands back up, opening the way to his house. Nothing there needs doing now.
 
 Done when: the fusion is done.

@@ -9,7 +9,7 @@ Gustaf's Gold Kinstone opens the way up Veil Falls to a whirlwind that lifts Lin
 
 :::step{#18-veil-falls-and-cloud-tops-gregal-last-chance kind=collect priority=recommended est=8m missable="Once you ride the great whirlwind at the top of Veil Falls, Gregal can no longer be saved and the Light Arrows are gone for good." learn="hb:16-checklist-and-missables#what-can-be-lost" at="Before you leave town"}
 ### Make sure Gregal was saved
-**Skip this step if you saved Gregal in phase 08.** If you're not sure, do it: it takes a few minutes.
+**Skip this step if you saved Gregal in [phase 08](step:08-boots-side-quests-gregal).** If you're not sure, do it: it takes a few minutes.
 
 1. In west Hyrule Town, find the **Stranger** in the yellow-roofed house and fuse a **red jagged** piece with him if you haven't already: a warp tile appears in **South Hyrule Field**, just north of Link's house.
 2. Walk out of town south and step on the warp tile. It takes you into the Wind Tribe's house.

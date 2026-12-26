@@ -77,8 +77,7 @@ With best-of-three draws, the full set costs about **240 shells**, and shells ar
 
 **Herb**, standing outside Mama's Cafe in Hyrule Town, wants to see a complete collection. Show him enough figurines and he opens the house with the robot on its roof:
 
-- **Before the ending:** he wants all **130** available figurines.
-- **After the credits:** he wants all **136**.
+- He checks figurines **1 to 130** only, before or after the credits. (Some written guides say all 136 after the credits; the game's own code counts only the first 130.)
 
 Inside: a **Piece of Heart**, three chests of **200 Rupees**, and a **phonograph** that plays the game's music: 28 tracks before the ending, **52** after.
 
