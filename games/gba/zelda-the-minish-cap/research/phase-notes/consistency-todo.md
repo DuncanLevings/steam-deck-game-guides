@@ -1,0 +1,28 @@
+# Consistency pass to-do (main session, Stage 4 merge)
+
+- Reborn Wind: handbook says cleared (in-patch, L on file options; reset bug only hits shared settings). Reconcile with 00–06 writer's MOD-090.
+- Charm order: handbook 05 says Nayru first, Din second; phase 12 oracle step must match.
+- Picolyte price 200 (USA data), not 100: grep phases.
+- Apostrophe anchors use hyphen (#beedle-s-picolyte).
+- Glitched figurine: solved in decomp (draw with nothing new marks owned without count; soft reset without saving undoes). Close to-confirm entry; 27 has fallback.
+- Herb's Music House opens at figurines 1–130 (handbook 11 agrees).
+- coverage.json f161 label wrong: f161 = Veil Falls dock piece with Flippers; f77 = fusion-031 platform piece. Rename; map f161 to 18 (22 has catch-up).
+- Kinstone shape names: red jagged/long/triangle, green square/slant/triangle; check handbook 10.
+- 21–27 assumptions: Down Thrust in 20 (7 scrolls at 21); Goron quest done in 20; fusion 027 oracles + housing in 12/17; Librari 084 in 12 (fallback 22); Royal Crypt 16; Reborn butterflies 17; red potions from Syrup.
+- Phase 14 goron-wall step points at nonexistent phase-20 step ids (validator error).
+- Phase 11 ::: fence nesting error.
+- Reborn Wind: 00–06 writer agrees (MOD-090): highlight file, R for Options, L until the 4th icon (Wind) blinks; per file. Make handbook 02/03 wording match 00-setup.
+- 00–06 cross-phase: golden-b kill moved 04→06 (fusion-059 stays 04); Hagen fusion 030 in 08; Percy's-house talk in 06 also sets Boots trigger (07 relies on Castor Wilds step anyway); inn PoH left to 08; town Wind Crest in 03.
+- to-confirm: 00-setup-app-switching (R4 + sleep/wake) from note 00; 22 Reborn shield; handbook Picolyte colours.
+- 07–13: DE Boomerang cleared (MOD-091; 3 hooks not disassembled). Phase 12 is 95m > 90: move its Mt. Crenel step to 14 (check 14 doesn't duplicate).
+- 07–13 moves: Lake Hylia Wind Crest → 10 (registers with Ocarina); fusions 051/041/098 → 07; Goron wall 037 → 11 (ids by fusion order: 037 in 11, 042+038 in 12, 043 in 14, 047 in 20); fusion 023 quiver, fusion-100 chest, golden-a → 13; shared fusion 024 unmapped (fountain PoH in Castle Garden step).
+- PoH f10 = Flippers piece west of cabin (13); f8 = Roc's Cape piece → phase 20 must map f8 not f10.
+- Percy fusion 033: if 06 does it, 08's Percy step redundant. 12 handles golden-g and David Jr.'s Crenel chest (14 must not). 14 opens Meenie's Crenel wall chest.
+- 07–13 writer used collects= on steps: check schema meaning vs coverage.json steps.
+- 14–20: f161 collected twice (18 dock step and 22-four-sword-and-last-fusions-veil-falls): data says f161 and f171 both reachable before the climb; fusion 031's piece is dig-cave f77. 22 drops f161; fix coverage.json f161 name.
+- 18 Gregal last-chance step: add link to 08-boots-side-quests-gregal.
+- Spookter fusion-040 (placed in 16) opens Anju's house; the Cucco game PoH is planned in 12 — check order (12's Cucco PoH may be impossible before 16).
+- 21 castor-wilds step collects butterfly-dig without `when` → Reborn file has two steps for it (17 Reborn-only). Add when=!mod:reborn (check schema syntax) on 21's.
+- Grayblade fusion 012: 21 keeps it; 14 says early is fine — make consistent.
+- 16 got Grimblade's Sword Beam and six graveyard fusions moved from 17 (route-plan update). 16 and 19 at 90m.
+- Kinstone shape names follow phase 07; handbook 10 names none — fine, or add.
