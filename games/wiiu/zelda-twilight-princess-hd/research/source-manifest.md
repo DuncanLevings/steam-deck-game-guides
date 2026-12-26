@@ -628,3 +628,87 @@ WWHD claims reused by reference are sourced in `games/wiiu/zelda-the-wind-waker-
 
 - zeldadungeon.net (403 to curl). Not needed for device or mod facts.
 - Manual button symbols: not blocked, but not extractable here (no PDF page renderer).
+
+## Owner pastes
+
+Pages the owner pasted on 2026-12-26 for relay requests R01 to R04. Claims cite them by paste name (R01A and so on).
+
+#### S060 — Zelda Wiki: Magic Armor
+
+- URL: https://zeldawiki.wiki/wiki/Magic_Armor
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R01A-zeldawiki-magic-armor-p01.md
+- Reviewed sections: Twilight Princess section
+- Original research files and claim IDs: SY-153, DF-014, RT-031
+- Notes: no version stated for drain; its west bridge matches Wii / Hero orientation
+
+#### S061 — Zelda Dungeon wiki: Magic Armor
+
+- URL: https://www.zeldadungeon.net/wiki/Magic_Armor
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R01B-zd-wiki-magic-armor-p01.md
+- Reviewed sections: Twilight Princess section
+- Original research files and claim IDs: SY-153, DF-014, RT-031
+- Notes: GameCube / HD Normal orientation, Wii and Hero noted
+
+#### S062 — Zelda Wiki: Permanently Missable Items
+
+- URL: https://zeldawiki.wiki/wiki/Permanently_Missable_Items
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R02A-zeldawiki-permanently-missable-p01.md
+- Reviewed sections: Twilight Princess section
+- Original research files and claim IDs: MI-002, MI-045, MI-070, MI-072, MI-073
+- Notes: no directions, no HD notes
+
+#### S063 — Zelda Wiki: Unrevisitable Area
+
+- URL: https://zeldawiki.wiki/wiki/Unrevisitable_Area
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R02B-zeldawiki-unrevisitable-area-p01.md
+- Reviewed sections: Twilight Princess section
+- Original research files and claim IDs: MI-071, EG-022
+- Notes: no directions, no HD notes
+
+#### S064 — Zelda Wiki: Sky Cannon
+
+- URL: https://zeldawiki.wiki/wiki/Sky_Cannon
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R02C-zeldawiki-sky-cannon-p01.md
+- Reviewed sections: whole article
+- Original research files and claim IDs: MI-040
+- Notes: silent on the softlock
+
+#### S065 — Zelda Wiki: Letter
+
+- URL: https://zeldawiki.wiki/wiki/Letter
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R03A-zeldawiki-letter-p01.md
+- Reviewed sections: Twilight Princess section; HD quote on the Collection screen button
+- Original research files and claim IDs: CV-014
+- Notes: no letter list; linked Renado's Letter page not captured
+
+#### S066 — Zelda Wiki: Ooccoo
+
+- URL: https://zeldawiki.wiki/wiki/Ooccoo
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R03B-zeldawiki-ooccoo-p01.md
+- Reviewed sections: Location and Uses
+- Original research files and claim IDs: MI-002
+- Notes: nothing on letters; leaving a dungeon before the boss without warping leaves Ooccoo's Note
+
+#### S067 — Zelda Dungeon wiki: Golden Bugs
+
+- URL: https://www.zeldadungeon.net/wiki/Golden_Bugs
+- Accessed: 2026-12-26
+- Capture status: raw
+- Capture path: source-notes/raw/R04B-zd-wiki-golden-bugs-p01.md
+- Reviewed sections: Locations, Rewards
+- Original research files and claim IDs: ST-064, C-04, RT-020
+- Notes: GameCube / HD orientation, Wii and Hero in brackets (the page flags itself as not yet consistent)

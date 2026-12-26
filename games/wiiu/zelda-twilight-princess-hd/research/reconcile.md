@@ -27,20 +27,20 @@ Written sources checked against the decoded dump (D00, Wii U USA v81; `data.md`)
 | RC-12 | Wallets, quivers, bomb bags, bottles | Wallets 500 / 1,000 / 2,000 (Colossal 9,999, amiibo only, excluded): code table and get messages. Quivers 60 / 100 (base 30). Giant Bomb Bag doubles every bag; HD base capacities not found in code (sources: 30 / 15 / 10). Bottles: 4 from sources; the Fishing Hole bottle is a one-time bobber catch in the GameCube code (Sera, Coro and Jovani are NPC rewards, not file-checkable) | DATA-006; D01 `d_a_mg_rod.cpp` | coverage.md CV-008, systems.md SY-055 |
 | RC-13 | Poes 60, bugs 24 | 60 Poes (56 + 4) all matched to the randomizer; 20/60 thresholds kept. 24 bugs matched by stage, species and sex | DATA-004, DATA-006 | coverage.md CV-003, CV-004 |
 | RC-14 | City in the Sky Baba Tower chest (data C-01) | 20 arrows in HD (randomizer's GameCube table: Red Rupee). Dump wins | DATA-004 | data.md C-01 |
-| RC-15 | Magic Armor drain (SY-153, DF-014) | **Partly.** GameCube code: 1 Rupee every 11 frames while worn (paused in events), 10 Rupees per damage unit per hit, heavy at 0. HD values and Hero Mode doubling not checked (no symbol-free anchor in `Zelda.rpx` within budget) | D01 `d_a_alink.cpp` | systems.md SY-153, difficulty.md DF-014; relay R01 |
+| RC-15 | Magic Armor drain (SY-153, DF-014) | **Partly.** GameCube code: 1 Rupee every 11 frames while worn (paused in events), 10 Rupees per damage unit per hit, heavy at 0. HD values and Hero Mode doubling not checked (no symbol-free anchor in `Zelda.rpx` within budget) | D01 `d_a_alink.cpp` | systems.md SY-153, difficulty.md DF-014; relay R01 Settled: wiki figures differ (2 a second and 12 per attack [R01A]; 1 a second [R01B]), none for HD or Hero Mode; code values kept. |
 | RC-16 | Small settled-for-routing items | Snowpeak broken-floor Piece of Heart: use the Ball and Chain (coverage C-03). Plumm: after the Master Sword with Lanayru restored (systems C-03). Bulblin roast: take before the gate (MI-012). Snowpeak scent-trail Poe: visit at night (C-06) | as cited | coverage.md, systems.md, missables.md, stages.md |
 
 ## Still open
 
 | Item | Why open | Consequence | Next |
 |---|---|---|---|
-| Kakariko Gorge Lantern Cavern turns (coverage C-04) | turn sequences are not in the data; both items are in one room | step gives the path by landmark; `verify` only if still unclear at the phase pass | relay R04; play |
+| Kakariko Gorge Lantern Cavern turns (coverage C-04) | turn sequences are not in the data; both items are in one room. Settled: no paste covers the path | step gives the path by landmark; `verify` only if still unclear at the phase pass | relay R04; play |
 | Female Ant house side (stages C-04) | interior R_SP109 room 6 known; door not traced | landmark wording ("the boarded house you can enter") | Stage 4: trace Kakariko scene exits |
 | Grotto layers (which field entrance loads which grotto) | field `SCLS` tables not mapped to grotto layers | grotto stamps and Poes placed from S050/S052 names | Stage 4 if a step needs it |
-| Magic Armor HD drain and Hero Mode hit cost (RC-15) | HD code not located | rupee budget uses the GameCube values as a planning figure | relay R01 |
-| Sky Cannon save softlock in HD (MI-040) | no HD source; blocked wiki | conservative rule: no save from Renado's basement with the book until the cannon leaves | relay R02; play |
-| Ooccoo letter triggers (MI-002) | letter trigger flags not decoded | route follows S004's timing (both visits) | relay R03 |
-| Post-game and Hyrule Castle revisit (EG-020, EG-022) | not stated by any captured source | all 100% work before the final door; castle stamps on the way in | relay R02 |
+| Magic Armor HD drain and Hero Mode hit cost (RC-15) | HD code not located. Settled: wikis give no HD figure [R01A; R01B] | rupee budget uses the GameCube values as a planning figure | relay R01 |
+| Sky Cannon save softlock in HD (MI-040) | no HD source; blocked wiki. Settled: Sky Cannon page silent [R02C]; still open | conservative rule: no save from Renado's basement with the book until the cannon leaves | relay R02; play |
+| Ooccoo letter triggers (MI-002) | letter trigger flags not decoded. Settled: conditions from Zelda Wiki [R02A], see MI-002; only the flags stay undecoded | route follows S004's timing (both visits) | relay R03 |
+| Post-game and Hyrule Castle revisit (EG-020, EG-022) | not stated by any captured source. Settled: not stated in the pastes [R02A; R02B]; still open | all 100% work before the final door; castle stamps on the way in | relay R02 |
 | Hero Mode damage multiplier, shop prices, HD bomb-bag base | in code, not decoded | sourced values used; boss plans don't depend on exact numbers | Stage 4 phase passes |
 | Screen Mirroring on a brand-new Hero file (MOD-011) | patch skips the new-file path; untested | 00-setup note: save, quit and load if still mirrored | on-device check (MOD-020) |
 | Cave of Ordeals buried hearts in Hero Mode (DF-011, ST-255) | single source; Hero Mode drops off | plan without them | Stage 4 |

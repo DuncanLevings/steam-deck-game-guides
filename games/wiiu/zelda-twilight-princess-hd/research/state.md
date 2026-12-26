@@ -11,8 +11,8 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Open gaps and consequences: gate.md → Open gaps (Magic Armor drain in HD, Kakariko Gorge cavern turns, female ant house, grotto entrance mapping, Sky Cannon save softlock, Ooccoo letter triggers, Screen Mirroring on a brand-new Hero file as an on-device check).
 - Directions: walkthroughs S001, S003, S004, S050–S052 use GameCube = HD Normal orientation and must be flipped for Hero Mode; Wii-orientation text matches Hero Mode as written (mods.md).
 - Sources or private captures unavailable: Zelda Dungeon, zeldawiki.wiki, Prima eGuide, zelda.fandom.com, GameFAQs, StrategyWiki, Neoseeker, GameRevolution, Siliconera (403). Gamer Guides and IGN have no usable TPHD walkthrough (404).
-- Next bounded investigation: Stage 3 route skeleton after gate approval; relay responses folded in if the owner runs R01–R04.
+- Next bounded investigation: Stage 3 route skeleton after gate approval.
 - Search/time budget and stopping condition: Stage 2 budget spent.
-- Gate / owner checkpoint status: intake passed 2026-12-26; research gate answers recorded 2026-12-26 (gate.md → Owner answers); waiting on owner pastes of 8 blocked pages in source-notes/raw/, then fold in and start Stage 3.
+- Gate / owner checkpoint status: intake passed 2026-12-26; research gate answers recorded 2026-12-26; owner pastes folded in (S060–S067; R01–R03 partly answered, R04 not); awaiting gate approval with the remaining open gaps (gate.md), then Stage 3.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

@@ -67,7 +67,7 @@ Original summary, Stage 2, 2026-12-26, stages agent. Written from the private li
 - **ST-061 (M)** Sumo Bo in Ordon (two wins per S001); Iron Boots. [S001 death-mountain; S003 s9; S002 death-mountain; S004 dmgm]
 - **ST-062 (M)** Climb with Iron Boots, launch off curled Gorons, beat Gor Coron at sumo. [S001 death-mountain; S003 s9; S004 dmgm]
 - **ST-063 (O)** Heart Piece #1: herd Fado's goats with Epona in under 3 minutes (20 goats). No deadline stated. [S001 death-mountain; S002 death-mountain; S004 dmgm]
-- **ST-064 (O)** Bugs Male Ant (graveyard) and Female Ant (boarded house, east side of Kakariko). [S001 death-mountain checklist; S004 bugs, kakariko (both ants; female house side differs, C-04)]
+- **ST-064 (O)** Bugs Male Ant (graveyard) and Female Ant (boarded house, east side of Kakariko). [S001 death-mountain checklist; S004 bugs, kakariko (both ants; female house side differs, C-04)] Settled: the Zelda Dungeon Golden Bugs page only says the female ant is in Kakariko Village, no house [R04B Locations]; C-04 still open.
 
 ## 7. Goron Mines (dungeon 2)
 

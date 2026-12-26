@@ -21,7 +21,7 @@ Stage 2, 2026-12-26 (systems agent). Claim IDs are permanent. **No source gives 
 
 | ID | Source | Amount | Basis |
 |---|---|---|---|
-| RT-020 | Agitha, all 24 bugs | 12 x 150 = 1,800, spread across the game | S050; S051 |
+| RT-020 | Agitha, all 24 bugs | 12 x 150 = 1,800, spread across the game | S050; S051 Conflict: the Zelda Dungeon wiki totals 1,650 Rupees, because the first bug and the last give a wallet [R04B Rewards]. Budget 1,650 until checked. |
 | RT-021 | Kakariko Sanctuary bell shot with a bomb arrow | 200 (once) | S056; S050 walkthrough |
 | RT-022 | Underwater chest by the first South Hyrule Field bridge | 100 (once) | S050 walkthrough |
 | RT-023 | Gengle after 60 Poes | up to 200 per Castle Town visit, repeatable | S050; S051 |
@@ -35,7 +35,7 @@ Stage 2, 2026-12-26 (systems agent). Claim IDs are permanent. **No source gives 
 | ID | Grind | Budget | Plan |
 |---|---|---|---|
 | RT-030 | Rupees for donations + armor | 20-30 min beyond story pickups | do it after the first bugs; use RT-021, RT-022, buried field rupees, rupee chests; stop when 1,800 plus a reserve is held |
-| RT-031 | Magic Armor upkeep | 10 min per major fight stock-up | keep a few hundred spare; wear only for fights (drain rate unconfirmed, SY-153) |
+| RT-031 | Magic Armor upkeep | 10 min per major fight stock-up | keep a few hundred spare; wear only for fights (drain rate unconfirmed, SY-153). Settled: wiki figures (2 a second and 12 per attack [R01A]; 1 a second [R01B]) are not HD-specific and not above the code's 2.7 a second; budget on the code values with 12 per unit as the cautious hit cost. |
 | RT-032 | Poe sweep, field and caves (all reachable Poes after the Master Sword) | 60-90 min in two or three night passes | follow area totals in `coverage.md`; use Ghost Lantern after 20 |
 | RT-033 | Golden Bug sweep | 45-60 min total, mostly folded into travel | pick up as the area is first crossed |
 | RT-034 | Fishing journal and lure | 30-45 min | Reekfish and Hylian Loach are the slow ones |

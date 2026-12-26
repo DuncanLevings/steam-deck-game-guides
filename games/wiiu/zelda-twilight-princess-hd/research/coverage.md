@@ -27,7 +27,7 @@ Stage 2, 2026-12-26 (systems agent). Claim IDs are permanent. Sources in `source
 | CV-011 | Rollgoal all boards | 1 | SY-120 | S050 | 1 Settled: Rollgoal exists in HD [D00; reconcile.md RC-08]. |
 | CV-012 | Key items and gear | 19 | story, shops, donation chain | S050; S051 | 3 |
 | CV-013 | Cave of Ordeals floor 50 | 1 | SY-130 | S050; S051 | 3 |
-| CV-014 | Postman letters | unknown | one item `letters-all`; count and triggers from the dump | S050 walkthrough (partial) | open Settled: 16 letters; `coverage.json` now lists them as `letter-01`..`letter-16` by sender. Triggers not decoded [D00 letter table; reconcile.md RC-04]. |
+| CV-014 | Postman letters | unknown | one item `letters-all`; count and triggers from the dump | S050 walkthrough (partial) | open Settled: 16 letters; `coverage.json` now lists them as `letter-01`..`letter-16` by sender. Triggers not decoded [D00 letter table; reconcile.md RC-04]. Settled: only Ooccoo's two are missable (missables.md MI-002) [R02A]; the Zelda Wiki Letter page has no list of letters or triggers [R03A], so the other 14 triggers and the "Jr." sender stay open. |
 | CV-015 | amiibo items | 2 | excluded | S053; S050 | 3 |
 
 ## Segment buckets (first time each thing is possible)
@@ -88,7 +88,7 @@ Stamp, then location in HD Normal layout [S050 table, S052 detail]. Cave of Orde
 - **C-01** Cave of Ordeals fairy stamp floor: S050 floor 49; S052 "end of 5th ordeal" (compatible); S056 speaks of a floor-50 stamp. Check in the dump. Settled: floor 50 [D00 D_SB01 room 49; reconcile.md RC-03].
 - **C-02** S050's checklist page puts stamp V in the Palace of Twilight; its own stamp table and S052 say South Hyrule Field. Use the field. Settled: South Hyrule Field, outside south Castle Town fountain chest (F_SP122 room 16) [D00].
 - **C-03** Pieces of Heart 38: S050 heart-pieces says bombs or Ball and Chain; its checklist says Ball and Chain only. Settled for routing: this is the Snowpeak Ruins broken-floor chest (D_MN11 room 7); both pages accept the Ball and Chain, so the route uses it. Whether bombs also break the floor is not in the data and not needed.
-- **C-04** Kakariko Gorge cavern turns: S050 gives "right, right, left, right" for the heart piece and "right, right, left, left" for Poe 19 (possibly two different rooms). Verify. Partly settled: the Heart Piece lantern chest, Poe and stamp O are all in the one room of the Eldin Lantern Cave (D_SB02 room 0), so these are two paths in the same cave. The turn sequences are not in the data; flip them for Hero Mode. Play check (stays open, reconcile.md).
+- **C-04** Kakariko Gorge cavern turns: S050 gives "right, right, left, right" for the heart piece and "right, right, left, left" for Poe 19 (possibly two different rooms). Verify. Partly settled: the Heart Piece lantern chest, Poe and stamp O are all in the one room of the Eldin Lantern Cave (D_SB02 room 0), so these are two paths in the same cave. The turn sequences are not in the data; flip them for Hero Mode. Play check (stays open, reconcile.md). Settled: the Golden Bugs page has no cavern path [R04B]; still open.
 - **C-05** Golden Bug numbering and Poe numbering differ between S050 pages and S051; ids here follow S050's location pages. Settled: numbering only; all 24 bugs match the data by stage, species and sex (DATA-004).
 
 ## Gaps

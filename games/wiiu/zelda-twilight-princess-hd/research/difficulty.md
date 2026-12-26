@@ -17,7 +17,7 @@ Stage 2, 2026-12-26 (systems agent). Claim IDs are permanent. Sources in `source
 - **DF-011** Buried hearts in the Cave of Ordeals: whether they exist in Hero Mode is **unconfirmed**; plan as if they do not. **data**
 - **DF-012** Plumm, jars and pots that drop hearts in Normal give nothing useful for health in Hero Mode (follows from DF-003; **data** for pots that drop fairies).
 - **DF-013** Great Spin needs full health, so in Hero Mode it is only reliable right after healing. [S050 howling-stones; S051 hidden-skills]
-- **DF-014** Magic Armor stops all heart loss while rupees remain, at double rupee cost unconfirmed for Hero Mode. **data** Partly settled (GameCube code): 10 Rupees per damage unit per hit; whether HD Hero Mode doubles it is not checked (systems.md SY-153, relay R01).
+- **DF-014** Magic Armor stops all heart loss while rupees remain, at double rupee cost unconfirmed for Hero Mode. **data** Partly settled (GameCube code): 10 Rupees per damage unit per hit; whether HD Hero Mode doubles it is not checked (systems.md SY-153, relay R01). Settled: neither wiki says anything about Hero Mode or doubling [R01A; R01B]; still unconfirmed, plan with a reserve.
 
 ## Resource plan
 

@@ -21,6 +21,6 @@ Stage 2, 2026-12-26 (systems agent). Claim IDs are permanent.
 
 ## Post-game
 
-- **EG-020** Whether a save made after the final boss opens new post-game content, or simply reloads before the finale, is **not stated by any captured source**. Plan all 100% work before entering Hyrule Castle / the final boss; the Twilight of the Ganondorf fight is a point of no return for the guide. **data** / to confirm in play.
+- **EG-020** Whether a save made after the final boss opens new post-game content, or simply reloads before the finale, is **not stated by any captured source**. Plan all 100% work before entering Hyrule Castle / the final boss; the Twilight of the Ganondorf fight is a point of no return for the guide. **data** / to confirm in play. Settled: not covered by the pasted missables, unrevisitable or Sky Cannon pages [R02A; R02B; R02C]; still open.
 - **EG-021** Cave of Ordeals is optional and best done last-but-one, before Hyrule Castle, so its Tears and fairies are available for the finale. [S050; S051]
-- **EG-022** Hyrule Castle contains two Zelda stamps (Happy, Sad), so collect them on the way in: there is no later chance if the game does not allow return. [S050 miiverse-stamps; S052] **data**
+- **EG-022** Hyrule Castle contains two Zelda stamps (Happy, Sad), so collect them on the way in: there is no later chance if the game does not allow return. [S050 miiverse-stamps; S052] **data** Settled: the unrevisitable list covers only the sewers, roof and Zelda's room (MI-071), not the Hyrule Castle dungeon [R02B]; no confirmation of return, so take both stamps on the way in.
