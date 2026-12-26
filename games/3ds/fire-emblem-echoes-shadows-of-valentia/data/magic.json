@@ -1,0 +1,354 @@
+{
+ "id": "magic",
+ "entries": [
+  {
+   "id": "spell-fire",
+   "name": "Fire",
+   "kind": "Black, attack",
+   "cost": 1,
+   "mt": 3,
+   "hit": 80,
+   "crit": 0,
+   "wt": 3,
+   "range": "1–2",
+   "effect": "Plain attack magic.",
+   "who": "[Gray](db:units/unit-gray) (Mage), [Tobin](db:units/unit-tobin) (Mage), [Kliff](db:units/unit-kliff) (Mage), [Faye](db:units/unit-faye) (Mage), [Luthier](db:units/unit-luthier) (Mage), [Delthea](db:units/unit-delthea) (Mage), [Celica](db:units/unit-celica) (from the start), [Mae](db:units/unit-mae) (Mage), [Boey](db:units/unit-boey) (Mage), [Atlas](db:units/unit-atlas) (Mage), [Sonya](db:units/unit-sonya) (Mage), [Nomah](db:units/unit-nomah) (Mage), [Yuzu](db:units/unit-yuzu) (Mage). The [Harrier](db:classes/class-harrier) class (add-on content) teaches it too."
+  },
+  {
+   "id": "spell-thunder",
+   "name": "Thunder",
+   "kind": "Black, attack",
+   "cost": 2,
+   "mt": 4,
+   "hit": 70,
+   "crit": 0,
+   "wt": 5,
+   "range": "1–3",
+   "effect": "Plain attack magic with long reach.",
+   "who": "[Gray](db:units/unit-gray) (Mage Lv 10), [Kliff](db:units/unit-kliff) (Mage Lv 4), [Luthier](db:units/unit-luthier) (Mage Lv 10), [Celica](db:units/unit-celica) (Lv 8), [Mae](db:units/unit-mae) (Mage), [Boey](db:units/unit-boey) (Mage Lv 3), [Sonya](db:units/unit-sonya) (Mage), [Nomah](db:units/unit-nomah) (Mage)."
+  },
+  {
+   "id": "spell-excalibur",
+   "name": "Excalibur",
+   "kind": "Black, attack",
+   "cost": 3,
+   "mt": 5,
+   "hit": 95,
+   "crit": 20,
+   "wt": 1,
+   "range": "1–2",
+   "effect": "Light, accurate, and often a critical hit.",
+   "who": "[Tobin](db:units/unit-tobin) (Mage Lv 6), [Kliff](db:units/unit-kliff) (Mage Lv 9), [Luthier](db:units/unit-luthier) (Mage), [Celica](db:units/unit-celica) (Lv 15), [Boey](db:units/unit-boey) (Mage Lv 18), [Sonya](db:units/unit-sonya) (Mage), [Nomah](db:units/unit-nomah) (Mage)."
+  },
+  {
+   "id": "spell-seraphim",
+   "name": "Seraphim",
+   "kind": "White, attack",
+   "cost": 4,
+   "mt": 7,
+   "hit": 90,
+   "crit": 0,
+   "wt": 4,
+   "range": "1–2",
+   "effect": "Triple might against Terrors.",
+   "who": "[Faye](db:units/unit-faye) (Mage Lv 8, Saint), [Silque](db:units/unit-silque) (Saint), [Delthea](db:units/unit-delthea) (Mage Lv 11), [Tatiana](db:units/unit-tatiana) (Saint), [Celica](db:units/unit-celica) (Lv 5), [Mae](db:units/unit-mae) (Mage Lv 14), [Genny](db:units/unit-genny) (Saint), [Shade](db:units/unit-shade) (Saint Lv 7)."
+  },
+  {
+   "id": "spell-aura",
+   "name": "Aura",
+   "kind": "Black, attack",
+   "cost": 6,
+   "mt": 12,
+   "hit": 80,
+   "crit": 0,
+   "wt": 8,
+   "range": "1–2",
+   "effect": "Strong attack magic.",
+   "who": "[Kliff](db:units/unit-kliff) (Sage Lv 5), [Delthea](db:units/unit-delthea) (Mage), [Mae](db:units/unit-mae) (Mage Lv 9). The [Rigain](db:classes/class-rigain) class (add-on content) teaches it too."
+  },
+  {
+   "id": "spell-sagittae",
+   "name": "Sagittae",
+   "kind": "Black, attack",
+   "cost": 8,
+   "mt": 16,
+   "hit": 70,
+   "crit": 0,
+   "wt": 11,
+   "range": "1–3",
+   "effect": "Strong attack magic with long reach.",
+   "who": "[Gray](db:units/unit-gray) (Mage Lv 9), [Kliff](db:units/unit-kliff) (Mage Lv 15), [Faye](db:units/unit-faye) (Mage Lv 12), [Luthier](db:units/unit-luthier) (Mage Lv 15), [Boey](db:units/unit-boey) (Mage Lv 12), [Atlas](db:units/unit-atlas) (Mage Lv 8), [Nomah](db:units/unit-nomah) (Mage), [Yuzu](db:units/unit-yuzu) (Priestess Lv 5)."
+  },
+  {
+   "id": "spell-ragnarok",
+   "name": "Ragnarok",
+   "kind": "Black, attack",
+   "cost": 10,
+   "mt": 20,
+   "hit": 95,
+   "crit": 0,
+   "wt": 14,
+   "range": "1–2",
+   "effect": "The strongest attack magic you can learn.",
+   "who": "[Delthea](db:units/unit-delthea) (Mage Lv 16), [Celica](db:units/unit-celica) (Lv 20)."
+  },
+  {
+   "id": "spell-miasma",
+   "name": "Miasma",
+   "kind": "Black, attack",
+   "cost": 1,
+   "mt": 3,
+   "hit": 80,
+   "crit": 0,
+   "wt": 3,
+   "range": "1–2",
+   "effect": "Plain dark magic, used by enemies.",
+   "who": "No unit of yours. Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 4
+    }
+   }
+  },
+  {
+   "id": "spell-mire",
+   "name": "Mire",
+   "kind": "Black, attack",
+   "cost": 2,
+   "mt": 10,
+   "hit": 70,
+   "crit": 0,
+   "wt": 6,
+   "range": "1–3",
+   "effect": "Dark magic with long reach.",
+   "who": "The [Enchantress](db:classes/class-enchantress) class (add-on content) teaches it too.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 12
+    }
+   }
+  },
+  {
+   "id": "spell-death",
+   "name": "Death",
+   "kind": "Black, attack",
+   "cost": 5,
+   "mt": 14,
+   "hit": 70,
+   "crit": 0,
+   "wt": 9,
+   "range": "1–3",
+   "effect": "Strong dark magic with long reach.",
+   "who": "The [Enchantress](db:classes/class-enchantress) class (add-on content) teaches it too.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 18
+    }
+   }
+  },
+  {
+   "id": "spell-medusa",
+   "name": "Medusa",
+   "kind": "Black, attack",
+   "cost": 7,
+   "mt": 0,
+   "hit": 70,
+   "crit": 0,
+   "wt": 11,
+   "range": "1–5",
+   "effect": "Leaves the target at 1 HP, or kills it if it is already at 1 HP.",
+   "who": "No unit of yours. Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "hit": 85
+    }
+   }
+  },
+  {
+   "id": "spell-ocular-beam",
+   "name": "Ocular Beam",
+   "firstSeen": "062-final-battle",
+   "kind": "Black, attack",
+   "cost": 0,
+   "mt": 10,
+   "hit": 55,
+   "crit": 0,
+   "wt": 8,
+   "range": "1–5",
+   "effect": "The last boss's long-range attack.",
+   "who": "No unit of yours. Enemies only."
+  },
+  {
+   "id": "spell-oculus",
+   "name": "Oculus",
+   "firstSeen": "062-final-battle",
+   "kind": "Black, attack",
+   "cost": 0,
+   "mt": 10,
+   "hit": 80,
+   "crit": 0,
+   "wt": 10,
+   "range": "1–5",
+   "effect": "The last boss's attack. It stops the target from moving.",
+   "who": "No unit of yours. Enemies only."
+  },
+  {
+   "id": "spell-apocalypse",
+   "name": "Apocalypse",
+   "firstSeen": "082-the-creation",
+   "kind": "Black, attack",
+   "cost": 12,
+   "mt": 30,
+   "hit": 0,
+   "crit": 0,
+   "wt": 0,
+   "effect": "Only one boss has it.",
+   "who": "No unit of yours. Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "hit": 90,
+     "wt": 15,
+     "range": "1–2"
+    }
+   }
+  },
+  {
+   "id": "spell-nosferatu",
+   "name": "Nosferatu",
+   "kind": "White, attack",
+   "cost": 0,
+   "mt": 0,
+   "hit": 60,
+   "crit": 0,
+   "wt": 2,
+   "range": "1–2",
+   "effect": "Heals the caster by the damage dealt. Can finish the last boss.",
+   "who": "[Faye](db:units/unit-faye) (Cleric), [Silque](db:units/unit-silque) (Cleric), [Tatiana](db:units/unit-tatiana) (Cleric), [Genny](db:units/unit-genny) (Cleric), [Shade](db:units/unit-shade) (Cleric)."
+  },
+  {
+   "id": "spell-recover",
+   "name": "Recover",
+   "kind": "White, support",
+   "cost": 1,
+   "range": "1",
+   "effect": "Heals one neighbouring ally.",
+   "who": "[Gray](db:units/unit-gray) (Sage), [Tobin](db:units/unit-tobin) (Sage), [Kliff](db:units/unit-kliff) (Sage), [Faye](db:units/unit-faye) (Priestess, Cleric), [Silque](db:units/unit-silque) (Cleric), [Luthier](db:units/unit-luthier) (Sage), [Delthea](db:units/unit-delthea) (Priestess), [Celica](db:units/unit-celica) (Lv 9), [Mae](db:units/unit-mae) (Priestess), [Boey](db:units/unit-boey) (Sage), [Genny](db:units/unit-genny) (Cleric), [Atlas](db:units/unit-atlas) (Sage), [Sonya](db:units/unit-sonya) (Priestess), [Nomah](db:units/unit-nomah) (Sage), [Yuzu](db:units/unit-yuzu) (Priestess)."
+  },
+  {
+   "id": "spell-physic",
+   "name": "Physic",
+   "kind": "White, support",
+   "cost": 3,
+   "range": "Up to the caster's Attack",
+   "effect": "Heals one ally from a distance.",
+   "who": "[Tobin](db:units/unit-tobin) (Sage Lv 5), [Faye](db:units/unit-faye) (Cleric Lv 6), [Tatiana](db:units/unit-tatiana) (Cleric), [Genny](db:units/unit-genny) (Cleric Lv 8), [Shade](db:units/unit-shade) (Cleric)."
+  },
+  {
+   "id": "spell-fortify",
+   "name": "Fortify",
+   "kind": "White, support",
+   "cost": 12,
+   "range": "Half the caster's Attack",
+   "effect": "Heals every ally in range.",
+   "who": "[Tatiana](db:units/unit-tatiana) (Cleric Lv 4)."
+  },
+  {
+   "id": "spell-warp",
+   "name": "Warp",
+   "kind": "White, support",
+   "cost": 8,
+   "range": "1",
+   "effect": "Sends a neighbouring ally up to half the caster's Attack in tiles away.",
+   "who": "[Silque](db:units/unit-silque) (Cleric Lv 7), [Tatiana](db:units/unit-tatiana) (Cleric Lv 8)."
+  },
+  {
+   "id": "spell-rewarp",
+   "name": "Rewarp",
+   "kind": "White, support",
+   "cost": 5,
+   "range": "Anywhere",
+   "effect": "Moves the caster next to another ally.",
+   "who": "[Delthea](db:units/unit-delthea) (Priestess Lv 10), [Sonya](db:units/unit-sonya) (Priestess Lv 5)."
+  },
+  {
+   "id": "spell-rescue",
+   "name": "Rescue",
+   "kind": "White, support",
+   "cost": 6,
+   "range": "Half the caster's Attack",
+   "effect": "Pulls a far ally to the caster's side.",
+   "who": "[Faye](db:units/unit-faye) (Cleric Lv 10), [Atlas](db:units/unit-atlas) (Sage Lv 4), [Shade](db:units/unit-shade) (Saint Lv 10)."
+  },
+  {
+   "id": "spell-anew",
+   "name": "Anew",
+   "kind": "White, support",
+   "cost": 24,
+   "range": "1",
+   "effect": "Lets a neighbouring ally act again.",
+   "who": "[Faye](db:units/unit-faye) (Saint Lv 14)."
+  },
+  {
+   "id": "spell-entrap",
+   "name": "Entrap",
+   "kind": "White, support",
+   "cost": 12,
+   "hit": 70,
+   "range": "A quarter of the caster's Attack",
+   "effect": "Pulls an enemy next to the caster.",
+   "who": "[Sonya](db:units/unit-sonya) (Priestess Lv 10)."
+  },
+  {
+   "id": "spell-freeze",
+   "name": "Freeze",
+   "kind": "White, support",
+   "cost": 11,
+   "hit": 70,
+   "range": "A quarter of the caster's Attack",
+   "effect": "The target cannot move for a turn.",
+   "who": "[Faye](db:units/unit-faye) (Priestess Lv 6), [Shade](db:units/unit-shade) (Saint Lv 5)."
+  },
+  {
+   "id": "spell-silence",
+   "name": "Silence",
+   "kind": "White, support",
+   "cost": 10,
+   "hit": 70,
+   "range": "A quarter of the caster's Attack",
+   "effect": "The target cannot use magic for a turn.",
+   "who": "[Mae](db:units/unit-mae) (Priestess Lv 6), [Shade](db:units/unit-shade) (Saint)."
+  },
+  {
+   "id": "spell-expel",
+   "name": "Expel",
+   "kind": "White, support",
+   "cost": 14,
+   "hit": 65,
+   "range": "Half the caster's Attack",
+   "effect": "Destroys some of the weaker Terrors in range.",
+   "who": "[Silque](db:units/unit-silque) (Cleric Lv 14), [Genny](db:units/unit-genny) (Cleric Lv 12)."
+  },
+  {
+   "id": "spell-invoke",
+   "name": "Invoke",
+   "kind": "White, support",
+   "cost": 12,
+   "range": "2–3",
+   "effect": "Calls illusory soldiers to fight for you, 8 at most.",
+   "who": "[Silque](db:units/unit-silque) (Cleric Lv 18), [Tatiana](db:units/unit-tatiana) (Cleric Lv 7), [Genny](db:units/unit-genny) (Cleric Lv 4). The [Guru](db:classes/class-guru) class (add-on content) teaches it too.",
+   "variants": {
+    "mod:lunatic": {
+     "who": "The [Guru](db:classes/class-guru) class (add-on content) teaches it too."
+    }
+   }
+  },
+  {
+   "id": "spell-conjure",
+   "name": "Conjure",
+   "kind": "Summon",
+   "cost": 1,
+   "effect": "Calls Terrors or illusory soldiers. Only enemies have it.",
+   "who": "No unit of yours. Enemies only."
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+ "id": "arts",
+ "entries": [
+  {
+   "id": "art-wrath-strike",
+   "name": "Wrath Strike",
+   "kind": "Attack",
+   "cost": 1,
+   "mt": "+5",
+   "hit": "+10",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "A stronger attack.",
+   "from": "[Iron Sword](db:items/item-iron-sword) (10 fights), [Ilwoon](db:items/item-ilwoon) (10 fights), [Clive's Lance](db:items/item-clives-lance) (10 fights)."
+  },
+  {
+   "id": "art-windsweep",
+   "name": "Windsweep",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+3",
+   "hit": "+20",
+   "crit": "+10",
+   "range": "The weapon's range",
+   "effect": "The enemy cannot strike back.",
+   "from": "[Iron Sword](db:items/item-iron-sword) (25 fights), [Fernand's Lance](db:items/item-fernands-lance) (25 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Iron Sword](db:items/item-iron-sword) (25 fights), [Tizona](db:items/item-tizona) (25 fights), [Fernand's Lance](db:items/item-fernands-lance) (25 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-sunder",
+   "name": "Sunder",
+   "kind": "Attack",
+   "cost": 2,
+   "mt": "+4",
+   "hit": "+10",
+   "crit": "+30",
+   "range": "The weapon's range",
+   "effect": "A stronger attack.",
+   "from": "[Steel Sword](db:items/item-steel-sword) (15 fights), [Zweihänder](db:items/item-zweihander) (15 fights)."
+  },
+  {
+   "id": "art-crosswise-cut",
+   "name": "Crosswise Cut",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+3",
+   "hit": "+30",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "A more accurate attack.",
+   "from": "[Steel Sword](db:items/item-steel-sword) (20 fights)."
+  },
+  {
+   "id": "art-duelist-sword",
+   "name": "Duelist Sword",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+3",
+   "hit": "+10",
+   "crit": "+20",
+   "avoid": "+40",
+   "range": "The weapon's range",
+   "effect": "You are harder to hit during the attack.",
+   "from": "[Silver Sword](db:items/item-silver-sword) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Silver Sword](db:items/item-silver-sword) (20 fights), [Ancient Blade](db:items/item-ancient-blade) (20 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-roundhouse",
+   "name": "Roundhouse",
+   "kind": "Attack",
+   "cost": 7,
+   "mt": "+4",
+   "hit": "+20",
+   "crit": "+20",
+   "avoid": "+20",
+   "range": "The weapon's range",
+   "effect": "Ignores half of Defence.",
+   "from": "[Silver Sword](db:items/item-silver-sword) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Silver Sword](db:items/item-silver-sword) (20 fights), [Ancient Blade](db:items/item-ancient-blade) (20 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-penetrate",
+   "name": "Penetrate",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+2",
+   "hit": "+20",
+   "crit": "0",
+   "avoid": "+10",
+   "range": "The weapon's range",
+   "effect": "You end up behind the enemy.",
+   "from": "[Brave Sword](db:items/item-brave-sword) (10 fights), [Zweihänder](db:items/item-zweihander) (10 fights), [Fernand's Lance](db:items/item-fernands-lance) (10 fights)."
+  },
+  {
+   "id": "art-grounder",
+   "name": "Grounder",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+5",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Triple might against fliers.",
+   "from": "[Brave Sword](db:items/item-brave-sword) (25 fights)."
+  },
+  {
+   "id": "art-thunderclap",
+   "name": "Thunderclap",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+2",
+   "hit": "0",
+   "crit": "0",
+   "range": "The weapon's range +1",
+   "effect": "The enemy gets half the usual terrain bonus.",
+   "from": "[Lightning Sword](db:items/item-lightning-sword) (20 fights)."
+  },
+  {
+   "id": "art-foudroyant",
+   "name": "Foudroyant",
+   "kind": "Attack",
+   "cost": 8,
+   "mt": "0",
+   "hit": "+30",
+   "crit": "0",
+   "avoid": "+15",
+   "range": "The weapon's range +-1",
+   "effect": "Adjacent targets only.",
+   "from": "[Lightning Sword](db:items/item-lightning-sword) (20 fights)."
+  },
+  {
+   "id": "art-subdue",
+   "name": "Subdue",
+   "kind": "Attack",
+   "cost": 0,
+   "mt": "0",
+   "hit": "+20",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Never kills: the target keeps 1 HP.",
+   "from": "[Royal Sword](db:items/item-royal-sword) (5 fights), [Beloved Zofia](db:items/item-beloved-zofia) (5 fights), [Rapier](db:items/item-rapier) (5 fights), [Emperor Lance](db:items/item-emperor-lance) (5 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Royal Sword](db:items/item-royal-sword) (5 fights), [Beloved Zofia](db:items/item-beloved-zofia) (5 fights), [Rapier](db:items/item-rapier) (5 fights), [Emperor Lance](db:items/item-emperor-lance) (5 fights), [Fernand's Lance](db:items/item-fernands-lance) (5 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-double-lion",
+   "name": "Double Lion",
+   "kind": "Attack",
+   "cost": 6,
+   "mt": "+5",
+   "hit": "+20",
+   "crit": "0",
+   "avoid": "+10",
+   "range": "The weapon's range",
+   "effect": "Two hits.",
+   "from": "[Royal Sword](db:items/item-royal-sword) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Royal Sword](db:items/item-royal-sword) (20 fights), [Tizona](db:items/item-tizona) (20 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-scendscale",
+   "name": "Scendscale",
+   "kind": "Attack",
+   "cost": 16,
+   "mt": "+14",
+   "hit": "0",
+   "crit": "0",
+   "range": "The weapon's range +2",
+   "effect": "Only Alm can use it.",
+   "from": "[Royal Sword](db:items/item-royal-sword) (50 fights), [Falchion](db:items/item-falchion) (50 fights)."
+  },
+  {
+   "id": "art-astral-blade",
+   "name": "Astral Blade",
+   "kind": "Attack",
+   "cost": 10,
+   "mt": "0",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Five hits at half damage.",
+   "from": "[Astra](db:items/item-astra) (30 fights)."
+  },
+  {
+   "id": "art-plenitude",
+   "name": "Plenitude",
+   "kind": "Attack",
+   "cost": 0,
+   "mt": "0",
+   "hit": "+10",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Heals you by the damage dealt.",
+   "from": "[Golden Dagger](db:items/item-golden-dagger) (10 fights)."
+  },
+  {
+   "id": "art-earths-boon",
+   "name": "Earth's Boon",
+   "kind": "Attack",
+   "cost": 2,
+   "mt": "+3",
+   "hit": "+20",
+   "crit": "+5",
+   "avoid": "+5",
+   "range": "The weapon's range",
+   "effect": "A kill gives food.",
+   "from": "[Golden Dagger](db:items/item-golden-dagger) (25 fights)."
+  },
+  {
+   "id": "art-tigerstance",
+   "name": "Tigerstance",
+   "kind": "Attack",
+   "cost": 8,
+   "mt": "+5",
+   "hit": "+30",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Adds your Skill to the damage.",
+   "from": "[Zweihänder](db:items/item-zweihander) (25 fights)."
+  },
+  {
+   "id": "art-hexblade",
+   "name": "Hexblade",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+7",
+   "hit": "+10",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Magic damage, measured against Resistance.",
+   "from": "[Ladyblade](db:items/item-ladyblade) (15 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Ladyblade](db:items/item-ladyblade) (15 fights), [Golden Sword](db:items/item-golden-sword) (15 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-flamberge",
+   "name": "Flamberge",
+   "kind": "Attack",
+   "cost": 15,
+   "mt": "0",
+   "hit": "0",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Two magic hits.",
+   "from": "[Ladyblade](db:items/item-ladyblade) (20 fights)."
+  },
+  {
+   "id": "art-swap",
+   "name": "Swap",
+   "kind": "Move an ally",
+   "cost": 0,
+   "range": "1",
+   "effect": "Trades places with a neighbouring ally.",
+   "from": "[Beloved Zofia](db:items/item-beloved-zofia) (5 fights), [Saunion](db:items/item-saunion) (5 fights), [Leather Shield](db:items/item-leather-shield) (5 fights), [Fugue Shield](db:items/item-fugue-shield) (5 fights), [Emperor Shield](db:items/item-emperor-shield) (5 fights), [Lukas's Shield](db:items/item-lukass-shield) (5 fights)."
+  },
+  {
+   "id": "art-ragnarok",
+   "name": "Ragnarok Ω",
+   "kind": "Attack",
+   "cost": 14,
+   "mt": "+24",
+   "hit": "0",
+   "crit": "0",
+   "range": "The weapon's range +1",
+   "effect": "Only Celica can use it.",
+   "from": "[Beloved Zofia](db:items/item-beloved-zofia) (25 fights)."
+  },
+  {
+   "id": "art-lunge",
+   "name": "Lunge",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+2",
+   "hit": "+20",
+   "crit": "+10",
+   "range": "The weapon's range",
+   "effect": "Trades places with the enemy after the hit.",
+   "from": "[Ilwoon](db:items/item-ilwoon) (10 fights), [Clive's Lance](db:items/item-clives-lance) (10 fights)."
+  },
+  {
+   "id": "art-death-blow",
+   "name": "Death Blow",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+6",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Triple might against armoured units.",
+   "from": "[Ilwoon](db:items/item-ilwoon) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Ilwoon](db:items/item-ilwoon) (20 fights), [Fernand's Lance](db:items/item-fernands-lance) (20 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-shadow-gambit",
+   "name": "Shadow Gambit",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+2",
+   "hit": "+20",
+   "crit": "+10",
+   "range": "The weapon's range",
+   "effect": "Ignores the enemy's terrain bonus.",
+   "from": "[Rapier](db:items/item-rapier) (15 fights)."
+  },
+  {
+   "id": "art-destreza",
+   "name": "Destreza",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+3",
+   "hit": "+20",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Cannot miss when the hit would kill.",
+   "from": "[Rapier](db:items/item-rapier) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Rapier](db:items/item-rapier) (20 fights), [Glaive](db:items/item-glaive) (20 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-hit-and-run",
+   "name": "Hit and Run",
+   "kind": "Attack",
+   "cost": 1,
+   "mt": "+2",
+   "hit": "+10",
+   "crit": "0",
+   "avoid": "+30",
+   "range": "The weapon's range",
+   "effect": "You are harder to hit during the attack.",
+   "from": "[Iron Lance](db:items/item-iron-lance) (20 fights)."
+  },
+  {
+   "id": "art-longearche",
+   "name": "Longearche",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+1",
+   "hit": "0",
+   "crit": "0",
+   "range": "The weapon's range +1",
+   "effect": "Reaches farther than a normal attack.",
+   "from": "[Iron Lance](db:items/item-iron-lance) (20 fights), [Fernand's Lance](db:items/item-fernands-lance) (20 fights)."
+  },
+  {
+   "id": "art-armorcrush",
+   "name": "Armorcrush",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+4",
+   "hit": "+10",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Triple might against armoured units.",
+   "from": "[Steel Lance](db:items/item-steel-lance) (15 fights), [Rhomphaia](db:items/item-rhomphaia) (15 fights), [Clive's Lance](db:items/item-clives-lance) (15 fights)."
+  },
+  {
+   "id": "art-tempest-lance",
+   "name": "Tempest Lance",
+   "kind": "Attack",
+   "cost": 5,
+   "mt": "+10",
+   "hit": "+20",
+   "crit": "0",
+   "range": "1",
+   "effect": "Adjacent targets only.",
+   "from": "[Steel Lance](db:items/item-steel-lance) (20 fights)."
+  },
+  {
+   "id": "art-mistdancer",
+   "name": "Mistdancer",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+2",
+   "hit": "+15",
+   "crit": "0",
+   "avoid": "+10",
+   "range": "The weapon's range",
+   "effect": "You resist magic during the attack.",
+   "from": "[Silver Lance](db:items/item-silver-lance) (20 fights), [Clair's Lance](db:items/item-clairs-lance) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Silver Lance](db:items/item-silver-lance) (20 fights), [Golden Sword](db:items/item-golden-sword) (20 fights), [Clair's Lance](db:items/item-clairs-lance) (20 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-overrun",
+   "name": "Overrun",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+4",
+   "hit": "+10",
+   "crit": "0",
+   "avoid": "+10",
+   "range": "The weapon's range",
+   "effect": "Pushes the enemy 1 tile.",
+   "from": "[Silver Lance](db:items/item-silver-lance) (20 fights)."
+  },
+  {
+   "id": "art-solar-thrust",
+   "name": "Solar Thrust",
+   "kind": "Attack",
+   "cost": 10,
+   "mt": "+20",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "A stronger attack.",
+   "from": "[Sol](db:items/item-sol) (30 fights)."
+  },
+  {
+   "id": "art-vendetta",
+   "name": "Vendetta",
+   "kind": "Attack",
+   "cost": 5,
+   "mt": "+3",
+   "hit": "+20",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Adds half of your missing HP to the damage.",
+   "from": "[Duma's Lance](db:items/item-dumas-lance) (20 fights)."
+  },
+  {
+   "id": "art-shove",
+   "name": "Shove",
+   "kind": "Move an ally",
+   "cost": 0,
+   "range": "1",
+   "effect": "Pushes a neighbouring ally 1 tile.",
+   "from": "[Emperor Lance](db:items/item-emperor-lance) (10 fights), [Iron Shield](db:items/item-iron-shield) (10 fights), [Rion Shield](db:items/item-rion-shield) (10 fights), [Emperor Shield](db:items/item-emperor-shield) (10 fights), [Lukas's Shield](db:items/item-lukass-shield) (10 fights)."
+  },
+  {
+   "id": "art-leonine-poise",
+   "name": "Leonine Poise",
+   "kind": "Attack",
+   "cost": 3,
+   "mt": "+3",
+   "hit": "+20",
+   "crit": "+50",
+   "avoid": "−30",
+   "range": "The weapon's range",
+   "effect": "You strike second.",
+   "from": "[Emperor Lance](db:items/item-emperor-lance) (25 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Emperor Lance](db:items/item-emperor-lance) (25 fights), [Trident](db:items/item-trident) (25 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-knightkneeler",
+   "name": "Knightkneeler",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+5",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Triple might against mounted units.",
+   "from": "[Rhomphaia](db:items/item-rhomphaia) (15 fights)."
+  },
+  {
+   "id": "art-dragonhaze",
+   "name": "Dragonhaze",
+   "kind": "Attack",
+   "cost": 8,
+   "mt": "+5",
+   "hit": "+20",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Adds your Speed to the damage.",
+   "from": "[Rhomphaia](db:items/item-rhomphaia) (20 fights)."
+  },
+  {
+   "id": "art-defensive",
+   "name": "Defensive",
+   "kind": "Stance",
+   "cost": 1,
+   "effect": "Stance: physical damage −5 until your next turn.",
+   "from": "[Saunion](db:items/item-saunion) (15 fights), [Steel Shield](db:items/item-steel-shield) (15 fights), [Rion Shield](db:items/item-rion-shield) (15 fights), [Emperor Shield](db:items/item-emperor-shield) (15 fights), [Lukas's Shield](db:items/item-lukass-shield) (15 fights)."
+  },
+  {
+   "id": "art-archballista",
+   "name": "Archballista",
+   "kind": "Attack",
+   "cost": 6,
+   "mt": "+2",
+   "hit": "+10",
+   "crit": "0",
+   "range": "The weapon's range +2",
+   "effect": "Reaches farther than a normal attack.",
+   "from": "[Saunion](db:items/item-saunion) (25 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Saunion](db:items/item-saunion) (25 fights), [Glaive](db:items/item-glaive) (25 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-curved-shot",
+   "name": "Curved Shot",
+   "kind": "Attack",
+   "cost": 1,
+   "mt": "+1",
+   "hit": "+30",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "A more accurate attack.",
+   "from": "[Iron Bow](db:items/item-iron-bow) (15 fights), [Python's Bow](db:items/item-pythons-bow) (15 fights)."
+  },
+  {
+   "id": "art-heavy-draw",
+   "name": "Heavy Draw",
+   "kind": "Attack",
+   "cost": 2,
+   "mt": "+8",
+   "hit": "+10",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "A stronger attack.",
+   "from": "[Steel Bow](db:items/item-steel-bow) (20 fights), [Python's Bow](db:items/item-pythons-bow) (20 fights)."
+  },
+  {
+   "id": "art-ward-arrow",
+   "name": "Ward Arrow",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "0",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "The target cannot use magic for a turn.",
+   "from": "[Silver Bow](db:items/item-silver-bow) (25 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "from": "[Silver Bow](db:items/item-silver-bow) (25 fights), [Golden Shortbow](db:items/item-golden-shortbow) (25 fights)."
+    }
+   }
+  },
+  {
+   "id": "art-lunar-flash",
+   "name": "Lunar Flash",
+   "kind": "Attack",
+   "cost": 10,
+   "mt": "+12",
+   "hit": "+500",
+   "crit": "+10",
+   "range": "The weapon's range",
+   "effect": "Never misses.",
+   "from": "[Luna](db:items/item-luna) (30 fights)."
+  },
+  {
+   "id": "art-trance-shot",
+   "name": "Trance Shot",
+   "kind": "Attack",
+   "cost": 8,
+   "mt": "+4",
+   "hit": "+30",
+   "crit": "0",
+   "range": "The weapon's range +3",
+   "effect": "Reaches farther than a normal attack.",
+   "from": "[Parthia](db:items/item-parthia) (30 fights)."
+  },
+  {
+   "id": "art-encloser",
+   "name": "Encloser",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "0",
+   "hit": "+15",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "The target cannot move for a turn.",
+   "from": "[Longbow](db:items/item-longbow) (20 fights), [Python's Bow](db:items/item-pythons-bow) (20 fights)."
+  },
+  {
+   "id": "art-hunters-volley",
+   "name": "Hunter's Volley",
+   "kind": "Attack",
+   "cost": 8,
+   "mt": "+1",
+   "hit": "+15",
+   "crit": "+10",
+   "range": "The weapon's range",
+   "effect": "Two hits.",
+   "from": "[Killer Bow](db:items/item-killer-bow) (20 fights)."
+  },
+  {
+   "id": "art-celestial-bow",
+   "name": "Celestial Bow",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "+5",
+   "hit": "+20",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Triple might against Terrors.",
+   "from": "[Radiant Bow](db:items/item-radiant-bow) (20 fights)."
+  },
+  {
+   "id": "art-coral-cover",
+   "name": "Coral Cover",
+   "kind": "Stance",
+   "cost": 2,
+   "effect": "Stance: terrain bonus doubled until your next turn.",
+   "from": "[Fugue Shield](db:items/item-fugue-shield) (15 fights), [Coral Ring](db:items/item-coral-ring) (15 fights)."
+  },
+  {
+   "id": "art-earths-kiss",
+   "name": "Earth's Kiss",
+   "kind": "Stance",
+   "cost": 4,
+   "effect": "Stance: half magic damage.",
+   "from": "[Royal Shield](db:items/item-royal-shield) (25 fights)."
+  },
+  {
+   "id": "art-solo-triangle-atk",
+   "name": "Solo Triangle Atk.",
+   "firstSeen": "067-cipher",
+   "kind": "Attack",
+   "cost": 5,
+   "mt": "0",
+   "hit": "0",
+   "crit": "0",
+   "range": "The weapon's range",
+   "effect": "Three hits. Only Emma can use it.",
+   "from": "[Trainee's Lance](db:items/item-trainees-lance) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "020-levels-1"
+    }
+   }
+  },
+  {
+   "id": "art-heaven-or-hell",
+   "name": "Heaven or Hell",
+   "firstSeen": "067-cipher",
+   "kind": "Attack",
+   "cost": 4,
+   "mt": "0",
+   "hit": "−30",
+   "crit": "+30",
+   "range": "The weapon's range",
+   "effect": "Two hits. Only Randal can use it.",
+   "from": "[Wayward Lance](db:items/item-wayward-lance) (20 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "020-levels-1"
+    }
+   }
+  },
+  {
+   "id": "art-armor-disruptor",
+   "name": "Armor Disruptor",
+   "firstSeen": "067-cipher",
+   "kind": "Attack",
+   "cost": 5,
+   "mt": "+5",
+   "hit": "+30",
+   "crit": "+10",
+   "range": "The weapon's range",
+   "effect": "Triple might against armoured units.",
+   "from": "[Warrior's Sword](db:items/item-warriors-sword) (15 fights).",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "020-levels-1"
+    }
+   }
+  },
+  {
+   "id": "art-triangle-attack",
+   "name": "Triangle Attack",
+   "firstSeen": "031-citadel-interior",
+   "kind": "Attack",
+   "cost": 10,
+   "mt": "+8",
+   "hit": "+30",
+   "crit": "+40",
+   "effect": "[Palla](db:units/unit-palla), [Catria](db:units/unit-catria), [Est](db:units/unit-est) surround one enemy and strike it together.",
+   "from": "Not learned from an item. The three sisters know it."
+  },
+  {
+   "id": "art-pavise",
+   "name": "Pavise",
+   "kind": "Stance",
+   "cost": 3,
+   "effect": "Stance: half physical damage.",
+   "from": "[Duma's Shield](db:items/item-dumas-shield) (20 fights).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "art-hailstorm",
+   "name": "Hailstorm",
+   "kind": "Attack",
+   "cost": 10,
+   "mt": "0",
+   "hit": "−20",
+   "crit": "+10",
+   "range": "The weapon's range +1",
+   "effect": "Five hits at half damage.",
+   "from": "[Trebuchet](db:items/item-trebuchet) (4 fights).",
+   "when": "mod:lunatic"
+  }
+ ]
+}

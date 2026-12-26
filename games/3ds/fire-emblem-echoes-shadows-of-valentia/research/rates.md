@@ -16,10 +16,10 @@ Numbers for every accolade and grind. US 1.1, Hard and Classic, all paid DLC. Ma
 | Accolade | Need | Renown | Where it comes from |
 |---|---|---|---|
 | Maiden Victory | First battle won | 100 | Story |
-| Zofia's Champion | Zofia Castle | 200 | Story |
+| Zofia's Champion | Zofia Gate, end of Act 1 (map script) | 200 | Story |
 | Shrine Keeper | Seabound Shrine | 200 | Act 2 |
 | Temple Liberator | Temple of Mila | 300 | Story, Act 3 |
-| Armistice | Main story ending | 500 | Act 5 |
+| Armistice | Rigel Castle, end of Act 4 (map script) | 500 | Act 5 |
 | Humanity's Genesis | Duma defeated | 1000 | Act 5 |
 | Strategic Retreat | Retreat once | 100 | From turn 3 of any small battle |
 | Combat Artist | Use one art | 100 | Wrath Strike, after 10 combats |

@@ -1,4 +1,1463 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "acc-maiden-victory",
+      "name": "Maiden Victory",
+      "desc": "Win the first battle",
+      "steps": [
+        "001-prologue-win-the-first-battle"
+      ]
+    },
+    {
+      "id": "acc-terrain-pro",
+      "name": "Terrain Pro",
+      "desc": "Fight 10 times on a tile that helps you avoid hits",
+      "steps": [
+        "002-ram-woods-clear-ram-woods"
+      ]
+    },
+    {
+      "id": "acc-strategic-retreat",
+      "name": "Strategic Retreat",
+      "desc": "Retreat from a battle once",
+      "steps": [
+        "002-ram-woods-retreat-once-on-purpose"
+      ]
+    },
+    {
+      "id": "acc-combat-artist",
+      "name": "Combat Artist",
+      "desc": "Use a combat art",
+      "steps": [
+        "004-ram-valley-learn-the-first-combat-arts"
+      ]
+    },
+    {
+      "id": "acc-zofias-champion",
+      "name": "Zofia's Champion",
+      "desc": "Win at Zofia Gate at the end of Act 1",
+      "steps": [
+        "008-zofia-gate-win-the-battle-and-take-the-dracoshield",
+        "008-zofia-gate-win-the-battle-against-slayde"
+      ]
+    },
+    {
+      "id": "acc-shrine-keeper",
+      "name": "Shrine Keeper",
+      "desc": "Win the Beast Hunt at Seabound Shrine",
+      "steps": [
+        "013-seaway-3-win-the-beast-hunt"
+      ]
+    },
+    {
+      "id": "acc-craftsmanship",
+      "name": "Craftsmanship",
+      "desc": "Forge a weapon by one star",
+      "steps": [
+        "018-mountain-village-forge-one-weapon"
+      ]
+    },
+    {
+      "id": "acc-temple-liberator",
+      "name": "Temple Liberator",
+      "desc": "Win at the Temple of Mila in Act 3",
+      "steps": [
+        "033-temple-of-mila-win-the-battle"
+      ]
+    },
+    {
+      "id": "acc-triangle-attacker",
+      "name": "Triangle Attacker",
+      "desc": "Use the Triangle Attack of the three sisters",
+      "steps": [
+        "048-duma-tower-use-the-triangle-attack"
+      ]
+    },
+    {
+      "id": "acc-mila-incarnate",
+      "name": "Mila Incarnate",
+      "desc": "Celica uses Ragnarok Omega",
+      "steps": [
+        "048-duma-tower-use-ragnarok-omega"
+      ]
+    },
+    {
+      "id": "acc-dragonslayer",
+      "name": "Dragonslayer",
+      "desc": "Beat 300 dragons",
+      "steps": [
+        "051-dragon-farm-3-reach-300-dragons"
+      ]
+    },
+    {
+      "id": "acc-renowned-knight",
+      "name": "Renowned Knight",
+      "desc": "Renown rank 3",
+      "steps": [
+        "056-rigel-castle-win-at-rigel-castle"
+      ]
+    },
+    {
+      "id": "acc-renowned-general",
+      "name": "Renowned General",
+      "desc": "Renown rank 7",
+      "steps": [
+        "056-rigel-castle-win-at-rigel-castle"
+      ]
+    },
+    {
+      "id": "acc-armistice",
+      "name": "Armistice",
+      "desc": "Win at Rigel Castle at the end of Act 4",
+      "steps": [
+        "056-rigel-castle-win-at-rigel-castle"
+      ]
+    },
+    {
+      "id": "acc-duma-incarnate",
+      "name": "Duma Incarnate",
+      "desc": "Alm uses Scendscale",
+      "steps": [
+        "061-royal-vault-use-scendscale"
+      ]
+    },
+    {
+      "id": "acc-humanitys-genesis",
+      "name": "Humanity's Genesis",
+      "desc": "Beat the last boss of the story",
+      "steps": [
+        "062-final-battle-defeat-duma"
+      ]
+    },
+    {
+      "id": "acc-cherisher-of-life",
+      "name": "Cherisher of Life",
+      "desc": "Finish the story in Classic mode",
+      "steps": [
+        "062-final-battle-defeat-duma"
+      ]
+    },
+    {
+      "id": "acc-valentias-conqueror",
+      "name": "Valentia's Conqueror",
+      "desc": "Finish the story on Hard",
+      "steps": [
+        "062-final-battle-defeat-duma"
+      ]
+    },
+    {
+      "id": "acc-fire-emblem",
+      "name": "Fire Emblem",
+      "desc": "Finish the story on Hard and Classic with nobody lost",
+      "steps": [
+        "062-final-battle-defeat-duma"
+      ]
+    },
+    {
+      "id": "acc-blitzkrieg",
+      "name": "Blitzkrieg",
+      "desc": "Finish the story in 500 battle turns or fewer",
+      "steps": [
+        "084-wrap-up-earn-blitzkrieg-on-a-short-second-file"
+      ]
+    },
+    {
+      "id": "acc-gourmand",
+      "name": "Gourmand",
+      "desc": "Eat 30 different foods",
+      "steps": [
+        "064-leftover-quests-eat-30-different-foods"
+      ]
+    },
+    {
+      "id": "acc-unbreakable-bonds",
+      "name": "Unbreakable Bonds",
+      "desc": "Finish the base conversations of 20 characters",
+      "steps": [
+        "064-leftover-quests-finish-20-base-conversation-series"
+      ]
+    },
+    {
+      "id": "acc-undertaker",
+      "name": "Undertaker",
+      "desc": "Beat 300 undead",
+      "steps": [
+        "069-undertaker-reach-300-undead"
+      ]
+    },
+    {
+      "id": "acc-seasoned-hero",
+      "name": "Seasoned Hero",
+      "desc": "Fight 500 times, both armies together",
+      "steps": [
+        "069-undertaker-reach-500-and-2000-combats"
+      ]
+    },
+    {
+      "id": "acc-indomitable-army",
+      "name": "Indomitable Army",
+      "desc": "Fight 2,000 times, both armies together",
+      "steps": [
+        "069-undertaker-reach-500-and-2000-combats"
+      ]
+    },
+    {
+      "id": "acc-gold-fiend",
+      "name": "Gold Fiend",
+      "desc": "Hold 30 gold at once",
+      "steps": [
+        "072-gold-hold-30-gold"
+      ]
+    },
+    {
+      "id": "acc-archaneas-regalia",
+      "name": "Archanea's Regalia",
+      "desc": "Hold Mercurius, Gradivus and Parthia together",
+      "steps": [
+        "072-gold-make-mercurius-and-parthia"
+      ]
+    },
+    {
+      "id": "acc-renowned-conqueror",
+      "name": "Renowned Conqueror",
+      "desc": "Renown rank 10",
+      "steps": [
+        "072-gold-check-renown-rank-10"
+      ]
+    },
+    {
+      "id": "acc-meteoric-rise",
+      "name": "Meteoric Rise",
+      "desc": "Raise five stats in one level-up",
+      "steps": [
+        "073-strongest-1-get-one-level-up-with-five-stats"
+      ]
+    },
+    {
+      "id": "acc-thrum-of-despair",
+      "name": "Thrum of Despair",
+      "desc": "Beat the last enemy of the Act 6 dungeon",
+      "steps": [
+        "082-the-creation-defeat-the-creation"
+      ]
+    },
+    {
+      "id": "acc-mystery-relics",
+      "name": "Mystery Relics",
+      "desc": "Hold Astra, Luna and Sol together",
+      "steps": [
+        "083-mystery-relics-break-the-sanctum-pots-until-you-hold-all-three"
+      ]
+    },
+    {
+      "id": "acc-wheel-of-time",
+      "name": "Wheel of Time",
+      "desc": "Use Mila's Turnwheel once",
+      "steps": [
+        "084-wrap-up-use-the-turnwheel-once-if-you-havent"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "char-alm",
+      "group": "Characters",
+      "name": "Alm",
+      "steps": [
+        "001-prologue-win-the-first-battle"
+      ]
+    },
+    {
+      "id": "char-lukas",
+      "group": "Characters",
+      "name": "Lukas",
+      "steps": [
+        "001-prologue-take-all-four-friends-and-lukas"
+      ]
+    },
+    {
+      "id": "char-gray",
+      "group": "Characters",
+      "name": "Gray",
+      "steps": [
+        "001-prologue-take-all-four-friends-and-lukas"
+      ]
+    },
+    {
+      "id": "char-tobin",
+      "group": "Characters",
+      "name": "Tobin",
+      "steps": [
+        "001-prologue-take-all-four-friends-and-lukas"
+      ]
+    },
+    {
+      "id": "char-kliff",
+      "group": "Characters",
+      "name": "Kliff",
+      "steps": [
+        "001-prologue-take-all-four-friends-and-lukas"
+      ]
+    },
+    {
+      "id": "char-faye",
+      "group": "Characters",
+      "name": "Faye",
+      "steps": [
+        "001-prologue-take-all-four-friends-and-lukas"
+      ]
+    },
+    {
+      "id": "char-silque",
+      "group": "Characters",
+      "name": "Silque",
+      "steps": [
+        "003-thieves-shrine-talk-to-silque"
+      ]
+    },
+    {
+      "id": "char-clair",
+      "group": "Characters",
+      "name": "Clair",
+      "steps": [
+        "005-southern-outpost-collect-the-lightning-sword-and-free-clair"
+      ]
+    },
+    {
+      "id": "char-clive",
+      "group": "Characters",
+      "name": "Clive",
+      "steps": [
+        "007-deliverance-hideout-meet-the-deliverance"
+      ]
+    },
+    {
+      "id": "char-forsyth",
+      "group": "Characters",
+      "name": "Forsyth",
+      "steps": [
+        "007-deliverance-hideout-meet-the-deliverance"
+      ]
+    },
+    {
+      "id": "char-python",
+      "group": "Characters",
+      "name": "Python",
+      "steps": [
+        "007-deliverance-hideout-meet-the-deliverance"
+      ]
+    },
+    {
+      "id": "char-celica",
+      "group": "Characters",
+      "name": "Celica",
+      "steps": [
+        "010-novis-take-mae-boey-and-genny"
+      ]
+    },
+    {
+      "id": "char-mae",
+      "group": "Characters",
+      "name": "Mae",
+      "steps": [
+        "010-novis-take-mae-boey-and-genny"
+      ]
+    },
+    {
+      "id": "char-boey",
+      "group": "Characters",
+      "name": "Boey",
+      "steps": [
+        "010-novis-take-mae-boey-and-genny"
+      ]
+    },
+    {
+      "id": "char-genny",
+      "group": "Characters",
+      "name": "Genny",
+      "steps": [
+        "010-novis-take-mae-boey-and-genny"
+      ]
+    },
+    {
+      "id": "char-saber",
+      "group": "Characters",
+      "name": "Saber",
+      "steps": [
+        "011-seaways-1-hire-saber"
+      ]
+    },
+    {
+      "id": "char-valbar",
+      "group": "Characters",
+      "name": "Valbar",
+      "steps": [
+        "012-pirate-throne-ask-all-three-to-join"
+      ]
+    },
+    {
+      "id": "char-kamui",
+      "group": "Characters",
+      "name": "Kamui",
+      "steps": [
+        "012-pirate-throne-ask-all-three-to-join"
+      ]
+    },
+    {
+      "id": "char-leon",
+      "group": "Characters",
+      "name": "Leon",
+      "steps": [
+        "012-pirate-throne-ask-all-three-to-join"
+      ]
+    },
+    {
+      "id": "char-palla",
+      "group": "Characters",
+      "name": "Palla",
+      "steps": [
+        "017-zofian-coast-ask-palla-and-catria-to-join"
+      ]
+    },
+    {
+      "id": "char-catria",
+      "group": "Characters",
+      "name": "Catria",
+      "steps": [
+        "017-zofian-coast-ask-palla-and-catria-to-join"
+      ]
+    },
+    {
+      "id": "char-atlas",
+      "group": "Characters",
+      "name": "Atlas",
+      "steps": [
+        "018-mountain-village-ask-atlas-to-join"
+      ]
+    },
+    {
+      "id": "char-jesse",
+      "group": "Characters",
+      "name": "Jesse",
+      "steps": [
+        "019-desert-stronghold-free-jesse-and-take-the-rion-shield"
+      ]
+    },
+    {
+      "id": "char-emma",
+      "group": "Characters",
+      "name": "Emma",
+      "steps": [
+        "020-levels-1-recruit-emma-and-randal-with-celica",
+        "067-cipher-clear-cipher-legends-i"
+      ]
+    },
+    {
+      "id": "char-randal",
+      "group": "Characters",
+      "name": "Randal",
+      "steps": [
+        "020-levels-1-recruit-emma-and-randal-with-celica",
+        "067-cipher-clear-cipher-legends-i"
+      ]
+    },
+    {
+      "id": "char-yuzu",
+      "group": "Characters",
+      "name": "Yuzu",
+      "steps": [
+        "020-levels-1-recruit-yuzu-and-shade-with-alm",
+        "067-cipher-clear-cipher-legends-ii"
+      ]
+    },
+    {
+      "id": "char-shade",
+      "group": "Characters",
+      "name": "Shade",
+      "steps": [
+        "020-levels-1-recruit-yuzu-and-shade-with-alm",
+        "067-cipher-clear-cipher-legends-ii"
+      ]
+    },
+    {
+      "id": "char-luthier",
+      "group": "Characters",
+      "name": "Luthier",
+      "steps": [
+        "023-forest-village-ask-luthier-to-join"
+      ]
+    },
+    {
+      "id": "char-mathilda",
+      "group": "Characters",
+      "name": "Mathilda",
+      "steps": [
+        "024-desaix-fortress-ask-mathilda-to-join"
+      ]
+    },
+    {
+      "id": "char-delthea",
+      "group": "Characters",
+      "name": "Delthea",
+      "steps": [
+        "027-sluice-gate-ask-delthea-to-join"
+      ]
+    },
+    {
+      "id": "char-est",
+      "group": "Characters",
+      "name": "Est",
+      "steps": [
+        "031-citadel-interior-see-atlass-scene-free-est-open-irmas-cell"
+      ]
+    },
+    {
+      "id": "char-sonya-or-deen",
+      "group": "Characters",
+      "name": "Sonya or Deen",
+      "steps": [
+        "031-citadel-interior-recruit-the-desert-leader-who-remains"
+      ]
+    },
+    {
+      "id": "char-nomah",
+      "group": "Characters",
+      "name": "Nomah",
+      "steps": [
+        "036-dead-mans-mire-ask-nomah-to-join-and-collect-the-basement"
+      ]
+    },
+    {
+      "id": "char-conrad",
+      "group": "Characters",
+      "name": "Conrad",
+      "steps": [
+        "037-dolth-keep-win-at-dolth-keep"
+      ]
+    },
+    {
+      "id": "char-tatiana",
+      "group": "Characters",
+      "name": "Tatiana",
+      "steps": [
+        "044-nuibabas-abode-ask-tatiana-to-join"
+      ]
+    },
+    {
+      "id": "char-zeke",
+      "group": "Characters",
+      "name": "Zeke",
+      "steps": [
+        "045-rigel-plains-ask-zeke-to-join"
+      ]
+    },
+    {
+      "id": "char-mycen",
+      "group": "Characters",
+      "name": "Mycen",
+      "steps": [
+        "056-rigel-castle-collect-the-castle"
+      ]
+    },
+    {
+      "id": "q-02-the-sommelier",
+      "group": "Sub-quests",
+      "name": "The Sommelier",
+      "steps": [
+        "003-thieves-shrine-finish-the-sommelier"
+      ]
+    },
+    {
+      "id": "q-21-the-wages-of-sin",
+      "group": "Sub-quests",
+      "name": "The Wages of Sin",
+      "steps": [
+        "009-zofia-castle-finish-the-wages-of-sin"
+      ]
+    },
+    {
+      "id": "q-22-peace-for-the-departed",
+      "group": "Sub-quests",
+      "name": "Peace for the Departed",
+      "steps": [
+        "010-novis-finish-peace-for-the-departed"
+      ]
+    },
+    {
+      "id": "q-35-the-famished-fisherman",
+      "group": "Sub-quests",
+      "name": "The Famished Fisherman",
+      "steps": [
+        "014-seabound-shrine-finish-the-famished-fisherman",
+        "021-seabound-shrine-late-finish-the-famished-fisherman"
+      ]
+    },
+    {
+      "id": "q-11-corraling-coral",
+      "group": "Sub-quests",
+      "name": "Corraling Coral",
+      "steps": [
+        "016-zofia-harbor-finish-corraling-coral",
+        "021-seabound-shrine-late-collect-five-coral-fragments-and-finish-corraling-coral"
+      ]
+    },
+    {
+      "id": "q-05-a-dried-delicacy",
+      "group": "Sub-quests",
+      "name": "A Dried Delicacy",
+      "steps": [
+        "018-mountain-village-finish-a-dried-delicacy-and-chopped"
+      ]
+    },
+    {
+      "id": "q-32-chopped",
+      "group": "Sub-quests",
+      "name": "Chopped!",
+      "steps": [
+        "018-mountain-village-finish-a-dried-delicacy-and-chopped"
+      ]
+    },
+    {
+      "id": "q-24-taken-treasure-desaixs-vault",
+      "group": "Sub-quests",
+      "name": "Taken Treasure: Desaix's Vault",
+      "steps": [
+        "022-northern-zofia-collect-memory-prism-8-and-the-castle-quests"
+      ]
+    },
+    {
+      "id": "q-12-a-bargain-bauble",
+      "group": "Sub-quests",
+      "name": "A Bargain Bauble",
+      "steps": [
+        "024-desaix-fortress-buy-the-ring-from-alessio"
+      ]
+    },
+    {
+      "id": "q-16-one-mans-trash",
+      "group": "Sub-quests",
+      "name": "One Man's Trash",
+      "steps": [
+        "025-hideout-return-finish-one-mans-trash-and-take-the-lima-armlet",
+        "064-leftover-quests-finish-the-two-hideout-fights"
+      ]
+    },
+    {
+      "id": "q-20-a-royal-requiem",
+      "group": "Sub-quests",
+      "name": "A Royal Requiem",
+      "steps": [
+        "025-hideout-return-finish-a-royal-requiem-and-take-the-royal-shield",
+        "064-leftover-quests-finish-the-two-hideout-fights"
+      ]
+    },
+    {
+      "id": "q-03-grand-duke-of-dairy",
+      "group": "Sub-quests",
+      "name": "Grand Duke of Dairy",
+      "steps": [
+        "025-hideout-return-finish-grand-duke-of-dairy"
+      ]
+    },
+    {
+      "id": "q-26-goylenapped",
+      "group": "Sub-quests",
+      "name": "Goylenapped",
+      "steps": [
+        "026-sylvan-shrine-finish-goylenapped"
+      ]
+    },
+    {
+      "id": "q-30-craving-cute",
+      "group": "Sub-quests",
+      "name": "Craving Cute",
+      "steps": [
+        "026-sylvan-shrine-trade-for-gifts-with-the-girl"
+      ]
+    },
+    {
+      "id": "q-13-the-merchant-of-death",
+      "group": "Sub-quests",
+      "name": "The Merchant of Death",
+      "steps": [
+        "031-citadel-interior-finish-the-merchant-of-death"
+      ]
+    },
+    {
+      "id": "q-25-taken-treasure-grieths-vault",
+      "group": "Sub-quests",
+      "name": "Taken Treasure: Grieth's Vault",
+      "steps": [
+        "031-citadel-interior-finish-grieths-vault-sweet-treats-and-the-graveyard-quests"
+      ]
+    },
+    {
+      "id": "q-29-memories-of-a-father",
+      "group": "Sub-quests",
+      "name": "Memories of a Father",
+      "steps": [
+        "031-citadel-interior-finish-grieths-vault-sweet-treats-and-the-graveyard-quests"
+      ]
+    },
+    {
+      "id": "q-33-the-stolen-icon",
+      "group": "Sub-quests",
+      "name": "The Stolen Icon",
+      "steps": [
+        "031-citadel-interior-finish-grieths-vault-sweet-treats-and-the-graveyard-quests"
+      ]
+    },
+    {
+      "id": "q-28-in-search-of-a-son",
+      "group": "Sub-quests",
+      "name": "In Search of a Son",
+      "steps": [
+        "032-dragon-shrine-finish-in-search-of-a-son"
+      ]
+    },
+    {
+      "id": "q-04-sweet-treats",
+      "group": "Sub-quests",
+      "name": "Sweet Treats",
+      "steps": [
+        "033-temple-of-mila-finish-sweet-treats"
+      ]
+    },
+    {
+      "id": "q-19-the-clumsy-cleric",
+      "group": "Sub-quests",
+      "name": "The Clumsy Cleric",
+      "steps": [
+        "036-dead-mans-mire-finish-the-clumsy-cleric"
+      ]
+    },
+    {
+      "id": "q-27-the-prisoners-whereabouts",
+      "group": "Sub-quests",
+      "name": "The Prisoner's Whereabouts",
+      "steps": [
+        "045-rigel-plains-finish-the-prisoners-whereabouts"
+      ]
+    },
+    {
+      "id": "q-17-a-dazzling-delicacy",
+      "group": "Sub-quests",
+      "name": "A Dazzling Delicacy",
+      "steps": [
+        "057-before-the-temple-finish-the-unbreakable-shield-and-a-dazzling-delicacy"
+      ]
+    },
+    {
+      "id": "q-40-faraway-frontiers",
+      "group": "Sub-quests",
+      "name": "Faraway Frontiers",
+      "steps": [
+        "063-furia-harbor-reach-furia-harbor"
+      ]
+    },
+    {
+      "id": "q-09-a-few-gears-short",
+      "group": "Sub-quests",
+      "name": "A Few Gears Short",
+      "when": "vanilla",
+      "steps": [
+        "064-leftover-quests-finish-a-few-gears-short"
+      ]
+    },
+    {
+      "id": "q-36-ethereal-fishing-line",
+      "group": "Sub-quests",
+      "name": "Ethereal Fishing Line",
+      "steps": [
+        "064-leftover-quests-finish-the-fishing-quests"
+      ]
+    },
+    {
+      "id": "q-06-a-fishy-request",
+      "group": "Sub-quests",
+      "name": "A Fishy Request",
+      "steps": [
+        "064-leftover-quests-finish-the-fishing-quests"
+      ]
+    },
+    {
+      "id": "q-23-do-you-ear-what-i-ear",
+      "group": "Sub-quests",
+      "name": "Do You Ear What I Ear?",
+      "steps": [
+        "064-leftover-quests-finish-the-gargoyle-ear-oil-and-nectar-quests"
+      ]
+    },
+    {
+      "id": "q-10-its-oil-right",
+      "group": "Sub-quests",
+      "name": "It's Oil Right",
+      "steps": [
+        "064-leftover-quests-finish-the-gargoyle-ear-oil-and-nectar-quests"
+      ]
+    },
+    {
+      "id": "q-07-the-dram-of-the-gods",
+      "group": "Sub-quests",
+      "name": "The Dram of the Gods",
+      "steps": [
+        "064-leftover-quests-finish-the-gargoyle-ear-oil-and-nectar-quests"
+      ]
+    },
+    {
+      "id": "q-15-the-unbreakable-shield",
+      "group": "Sub-quests",
+      "name": "The Unbreakable Shield",
+      "steps": [
+        "064-leftover-quests-finish-the-unbreakable-shield"
+      ]
+    },
+    {
+      "id": "q-14-secret-menu",
+      "group": "Sub-quests",
+      "name": "Secret Menu",
+      "steps": [
+        "064-leftover-quests-finish-secret-menu-and-mythic-medicine"
+      ]
+    },
+    {
+      "id": "q-31-mythic-medicine",
+      "group": "Sub-quests",
+      "name": "Mythic Medicine",
+      "steps": [
+        "064-leftover-quests-finish-secret-menu-and-mythic-medicine"
+      ]
+    },
+    {
+      "id": "prism-01",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 1",
+      "steps": [
+        "014-seabound-shrine-explore-the-shrine",
+        "021-seabound-shrine-late-explore-the-shrine"
+      ]
+    },
+    {
+      "id": "prism-08",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 8",
+      "steps": [
+        "022-northern-zofia-collect-memory-prism-8-and-the-castle-quests"
+      ]
+    },
+    {
+      "id": "prism-09",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 9",
+      "steps": [
+        "023-forest-village-collect-the-village-and-forge"
+      ]
+    },
+    {
+      "id": "prism-06",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 6",
+      "steps": [
+        "031-citadel-interior-collect-the-citadel"
+      ]
+    },
+    {
+      "id": "prism-05",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 5",
+      "steps": [
+        "038-sages-hamlet-collect-the-hamlet"
+      ]
+    },
+    {
+      "id": "prism-07",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 7",
+      "steps": [
+        "045-rigel-plains-collect-the-village"
+      ]
+    },
+    {
+      "id": "prism-04",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 4",
+      "steps": [
+        "056-rigel-castle-collect-the-castle"
+      ]
+    },
+    {
+      "id": "prism-02",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 2",
+      "steps": [
+        "059-duma-temple-reach-berkuts-hall"
+      ]
+    },
+    {
+      "id": "prism-03",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 3",
+      "steps": [
+        "059-duma-temple-collect-the-hall"
+      ]
+    },
+    {
+      "id": "prism-11",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 11",
+      "steps": [
+        "065-deliverance-1-clear-battle-of-zofia-harbor"
+      ]
+    },
+    {
+      "id": "prism-12",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 12",
+      "steps": [
+        "065-deliverance-1-clear-battle-of-zofia-harbor"
+      ]
+    },
+    {
+      "id": "prism-13",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 13",
+      "steps": [
+        "066-deliverance-2-clear-flight-from-the-ruins"
+      ]
+    },
+    {
+      "id": "prism-10",
+      "group": "Memory Prisms",
+      "name": "Memory Prism 10",
+      "steps": [
+        "082-the-creation-pick-up-the-last-memory-prism"
+      ]
+    },
+    {
+      "id": "cog-novis-priory",
+      "group": "Cogs",
+      "name": "Cog: Novis Priory",
+      "when": "vanilla",
+      "steps": [
+        "010-novis-collect-the-priory-and-use-its-springs"
+      ]
+    },
+    {
+      "id": "cog-pirate-throne",
+      "group": "Cogs",
+      "name": "Cog: Pirate Throne",
+      "when": "vanilla",
+      "steps": [
+        "012-pirate-throne-collect-the-hideout"
+      ]
+    },
+    {
+      "id": "cog-desaixs-fortress",
+      "group": "Cogs",
+      "name": "Cog: Desaix's Fortress",
+      "when": "vanilla",
+      "steps": [
+        "024-desaix-fortress-collect-the-royal-sword-and-the-treasury"
+      ]
+    },
+    {
+      "id": "cog-dragon-shrine",
+      "group": "Cogs",
+      "name": "Cog: Dragon Shrine",
+      "when": "vanilla",
+      "steps": [
+        "032-dragon-shrine-explore-dragon-shrine"
+      ]
+    },
+    {
+      "id": "cog-temple-of-mila-entrance",
+      "group": "Cogs",
+      "name": "Cog: Temple of Mila entrance",
+      "when": "vanilla",
+      "steps": [
+        "033-temple-of-mila-collect-the-temple-and-open-the-sluice"
+      ]
+    },
+    {
+      "id": "cog-temple-of-mila-control-room",
+      "group": "Cogs",
+      "name": "Cog: Temple of Mila control room",
+      "when": "vanilla",
+      "steps": [
+        "033-temple-of-mila-collect-the-temple-and-open-the-sluice"
+      ]
+    },
+    {
+      "id": "cog-fear-mountain-shrine",
+      "group": "Cogs",
+      "name": "Cog: Fear Mountain Shrine",
+      "when": "vanilla",
+      "steps": [
+        "042-fear-mountain-shrine-explore-the-shrine"
+      ]
+    },
+    {
+      "id": "cog-duma-tower",
+      "group": "Cogs",
+      "name": "Cog: Duma Tower",
+      "when": "vanilla",
+      "steps": [
+        "048-duma-tower-climb-to-the-last-stairs"
+      ]
+    },
+    {
+      "id": "cog-craving-cute-gift",
+      "group": "Cogs",
+      "name": "Cog: Craving Cute gift",
+      "when": "vanilla",
+      "steps": [
+        "064-leftover-quests-finish-a-few-gears-short"
+      ]
+    },
+    {
+      "id": "item-dracoshield",
+      "group": "Unique items",
+      "name": "Dracoshield",
+      "steps": [
+        "008-zofia-gate-win-the-battle-and-take-the-dracoshield",
+        "064-leftover-quests-finish-the-unbreakable-shield"
+      ]
+    },
+    {
+      "id": "item-blessed-sword",
+      "group": "Unique items",
+      "name": "Blessed Sword",
+      "steps": [
+        "014-seabound-shrine-explore-the-shrine",
+        "021-seabound-shrine-late-explore-the-shrine"
+      ]
+    },
+    {
+      "id": "item-rion-shield",
+      "group": "Unique items",
+      "name": "Rion Shield",
+      "steps": [
+        "019-desert-stronghold-free-jesse-and-take-the-rion-shield"
+      ]
+    },
+    {
+      "id": "item-royal-sword",
+      "group": "Unique items",
+      "name": "Royal Sword",
+      "steps": [
+        "024-desaix-fortress-collect-the-royal-sword-and-the-treasury"
+      ]
+    },
+    {
+      "id": "item-lima-armlet",
+      "group": "Unique items",
+      "name": "Lima Armlet",
+      "steps": [
+        "025-hideout-return-finish-one-mans-trash-and-take-the-lima-armlet",
+        "064-leftover-quests-finish-the-two-hideout-fights"
+      ]
+    },
+    {
+      "id": "item-royal-shield",
+      "group": "Unique items",
+      "name": "Royal Shield",
+      "steps": [
+        "025-hideout-return-finish-a-royal-requiem-and-take-the-royal-shield",
+        "064-leftover-quests-finish-the-two-hideout-fights"
+      ]
+    },
+    {
+      "id": "item-blessed-lance",
+      "group": "Unique items",
+      "name": "Blessed Lance",
+      "steps": [
+        "026-sylvan-shrine-finish-goylenapped"
+      ]
+    },
+    {
+      "id": "item-beloved-zofia",
+      "group": "Unique items",
+      "name": "Beloved Zofia",
+      "steps": [
+        "033-temple-of-mila-collect-the-temple-and-open-the-sluice"
+      ]
+    },
+    {
+      "id": "item-hexlock-shield",
+      "group": "Unique items",
+      "name": "Hexlock Shield",
+      "steps": [
+        "042-fear-mountain-shrine-explore-the-shrine",
+        "064-leftover-quests-clear-fear-mountain-shrine"
+      ]
+    },
+    {
+      "id": "item-dumas-lance",
+      "group": "Unique items",
+      "name": "Duma's Lance",
+      "steps": [
+        "042-fear-mountain-shrine-explore-the-shrine",
+        "064-leftover-quests-clear-fear-mountain-shrine"
+      ]
+    },
+    {
+      "id": "item-blessed-shield",
+      "group": "Unique items",
+      "name": "Blessed Shield",
+      "steps": [
+        "042-fear-mountain-shrine-take-the-blessed-shield",
+        "064-leftover-quests-clear-fear-mountain-shrine"
+      ]
+    },
+    {
+      "id": "item-ladyblade",
+      "group": "Unique items",
+      "name": "Ladyblade",
+      "steps": [
+        "048-duma-tower-climb-to-the-last-stairs"
+      ]
+    },
+    {
+      "id": "item-gradivus",
+      "group": "Unique items",
+      "name": "Gradivus",
+      "steps": [
+        "060-duma-temple-2-take-gradivus"
+      ]
+    },
+    {
+      "id": "item-falchion",
+      "group": "Unique items",
+      "name": "Falchion",
+      "steps": [
+        "061-royal-vault-take-falchion"
+      ]
+    },
+    {
+      "id": "item-star-jacinth",
+      "group": "Unique items",
+      "name": "Star Jacinth",
+      "steps": [
+        "070-star-jacinth-make-a-star-jacinth"
+      ]
+    },
+    {
+      "id": "item-sages-shield",
+      "group": "Unique items",
+      "name": "Sage's Shield",
+      "steps": [
+        "071-thabes-1-beat-the-gate-on-b5"
+      ]
+    },
+    {
+      "id": "item-blessed-bow",
+      "group": "Unique items",
+      "name": "Blessed Bow",
+      "steps": [
+        "071-thabes-1-take-the-bow-and-purse-then-leave"
+      ]
+    },
+    {
+      "id": "item-demon-ring",
+      "group": "Unique items",
+      "name": "Demon Ring",
+      "steps": [
+        "082-the-creation-defeat-the-creation"
+      ]
+    },
+    {
+      "id": "item-speed-ring",
+      "group": "Unique items",
+      "name": "Speed Ring",
+      "steps": [
+        "042-fear-mountain-shrine-explore-the-shrine",
+        "064-leftover-quests-clear-fear-mountain-shrine"
+      ]
+    },
+    {
+      "id": "item-grimoire-ring",
+      "group": "Unique items",
+      "name": "Grimoire Ring",
+      "steps": [
+        "038-sages-hamlet-collect-the-hamlet"
+      ]
+    },
+    {
+      "id": "item-boots",
+      "group": "Unique items",
+      "name": "Boots, Thabes Labyrinth",
+      "steps": [
+        "071-thabes-1-go-down-to-b4"
+      ]
+    },
+    {
+      "id": "dlc-milas-bounty-1-to-5",
+      "group": "Extra maps",
+      "name": "Mila's Bounty 1 to 5",
+      "steps": [
+        "020-levels-1-open-the-free-gifts",
+        "067-cipher-open-the-free-gifts"
+      ]
+    },
+    {
+      "id": "dlc-cipher-legends-i",
+      "group": "Extra maps",
+      "name": "Cipher Legends I",
+      "steps": [
+        "020-levels-1-recruit-emma-and-randal-with-celica",
+        "067-cipher-clear-cipher-legends-i"
+      ]
+    },
+    {
+      "id": "dlc-cipher-legends-ii",
+      "group": "Extra maps",
+      "name": "Cipher Legends II",
+      "steps": [
+        "020-levels-1-recruit-yuzu-and-shade-with-alm",
+        "067-cipher-clear-cipher-legends-ii"
+      ]
+    },
+    {
+      "id": "dlc-band-of-bandages",
+      "group": "Extra maps",
+      "name": "Band of Bandages",
+      "steps": [
+        "068-small-maps-clear-band-of-bandages"
+      ]
+    },
+    {
+      "id": "dlc-lords-of-the-grave",
+      "group": "Extra maps",
+      "name": "Lords of the Grave",
+      "steps": [
+        "035-levels-2-level-on-lords-of-the-grave-with-celica",
+        "073-strongest-1-clear-lords-of-the-grave"
+      ]
+    },
+    {
+      "id": "dlc-battle-of-zofia-harbor",
+      "group": "Extra maps",
+      "name": "Battle of Zofia Harbor",
+      "steps": [
+        "065-deliverance-1-clear-battle-of-zofia-harbor"
+      ]
+    },
+    {
+      "id": "dlc-outpost-rescue",
+      "group": "Extra maps",
+      "name": "Outpost Rescue",
+      "steps": [
+        "065-deliverance-1-clear-outpost-rescue"
+      ]
+    },
+    {
+      "id": "dlc-flight-from-the-ruins",
+      "group": "Extra maps",
+      "name": "Flight from the Ruins",
+      "steps": [
+        "066-deliverance-2-clear-flight-from-the-ruins"
+      ]
+    },
+    {
+      "id": "dlc-siege-of-zofia-castle",
+      "group": "Extra maps",
+      "name": "Siege of Zofia Castle",
+      "steps": [
+        "066-deliverance-2-clear-siege-of-zofia-castle"
+      ]
+    },
+    {
+      "id": "dlc-wretches-and-riches",
+      "group": "Extra maps",
+      "name": "Wretches and Riches",
+      "steps": [
+        "068-small-maps-clear-wretches-and-riches"
+      ]
+    },
+    {
+      "id": "dlc-astral-temple",
+      "group": "Extra maps",
+      "name": "Astral Temple",
+      "steps": [
+        "068-small-maps-clear-the-astral-temple"
+      ]
+    },
+    {
+      "id": "dlc-inner-sanctum",
+      "group": "Extra maps",
+      "name": "Inner Sanctum",
+      "steps": [
+        "070-star-jacinth-clear-the-inner-sanctum"
+      ]
+    },
+    {
+      "id": "dlc-wealth-before-health",
+      "group": "Extra maps",
+      "name": "Wealth Before Health",
+      "steps": [
+        "072-gold-clear-wealth-before-health"
+      ]
+    },
+    {
+      "id": "dlc-hero-gear-1",
+      "group": "Extra maps",
+      "name": "Fernand's Lance and Python's Bow",
+      "steps": [
+        "065-deliverance-1-clear-battle-of-zofia-harbor",
+        "065-deliverance-1-clear-outpost-rescue"
+      ]
+    },
+    {
+      "id": "dlc-hero-gear-2",
+      "group": "Extra maps",
+      "name": "Clair's Lance, Clive's Lance and Lukas's Shield",
+      "steps": [
+        "066-deliverance-2-clear-flight-from-the-ruins",
+        "066-deliverance-2-clear-siege-of-zofia-castle"
+      ]
+    },
+    {
+      "id": "oc-conqueror",
+      "group": "Overclasses",
+      "name": "Conqueror",
+      "steps": [
+        "077-strongest-5-use-the-first-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-rigain",
+      "group": "Overclasses",
+      "name": "Rigain",
+      "steps": [
+        "077-strongest-5-use-the-first-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-yasha",
+      "group": "Overclasses",
+      "name": "Yasha",
+      "steps": [
+        "077-strongest-5-use-the-first-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-oliphantier",
+      "group": "Overclasses",
+      "name": "Oliphantier",
+      "steps": [
+        "077-strongest-5-use-the-first-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-exemplar",
+      "group": "Overclasses",
+      "name": "Exemplar",
+      "steps": [
+        "077-strongest-5-use-the-first-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-skogul",
+      "group": "Overclasses",
+      "name": "Skogul",
+      "steps": [
+        "079-strongest-7-use-the-other-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-spartan",
+      "group": "Overclasses",
+      "name": "Spartan",
+      "steps": [
+        "079-strongest-7-use-the-other-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-harrier",
+      "group": "Overclasses",
+      "name": "Harrier",
+      "steps": [
+        "079-strongest-7-use-the-other-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-enchantress",
+      "group": "Overclasses",
+      "name": "Enchantress",
+      "steps": [
+        "079-strongest-7-use-the-other-five-lost-altars"
+      ]
+    },
+    {
+      "id": "oc-guru",
+      "group": "Overclasses",
+      "name": "Guru",
+      "steps": [
+        "079-strongest-7-use-the-other-five-lost-altars"
+      ]
+    },
+    {
+      "id": "max-team",
+      "group": "Everything else",
+      "name": "Ten finished units",
+      "steps": [
+        "080-strongest-8-finish-the-ten-at-their-limits"
+      ]
+    },
+    {
+      "id": "thabes-springs",
+      "group": "Everything else",
+      "name": "Thabes springs on B3, B4, B6 and B9",
+      "steps": [
+        "071-thabes-1-go-down-to-b4",
+        "071-thabes-1-take-the-bow-and-purse-then-leave",
+        "081-thabes-2-clear-the-springs-on-b9"
+      ]
+    },
+    {
+      "id": "base-talks",
+      "group": "Everything else",
+      "name": "All base conversations",
+      "steps": [
+        "064-leftover-quests-finish-20-base-conversation-series"
+      ]
+    },
+    {
+      "id": "out-amiibo",
+      "group": "Left out",
+      "name": "The two amiibo dungeons and the amiibo fighters",
+      "excluded": "Need the physical figures"
+    },
+    {
+      "id": "out-streetpass",
+      "group": "Left out",
+      "name": "StreetPass exchanges",
+      "excluded": "Need other players nearby with a real 3DS"
+    },
+    {
+      "id": "out-promo",
+      "group": "Left out",
+      "name": "The item gift tied to a promotion code",
+      "excluded": "The code campaign is over"
+    },
+    {
+      "id": "out-supports",
+      "group": "Left out",
+      "name": "Every support conversation",
+      "excluded": "Hundreds of hours of repeats with no reward. The route reads the ones it meets"
+    },
+    {
+      "id": "out-sonya-or-deen",
+      "group": "Left out",
+      "name": "The desert leader you defeat",
+      "excluded": "Only one of the two can join in a playthrough"
+    },
+    {
+      "id": "out-gears",
+      "group": "Left out",
+      "name": "A Few Gears Short and its nine Cogs",
+      "when": "mod:lunatic",
+      "excluded": "Eight of the Cogs are not in the game with these files, so the quest cannot be finished"
+    }
+  ]
 }

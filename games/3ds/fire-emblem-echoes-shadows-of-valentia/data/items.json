@@ -1,0 +1,2225 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "item-iron-sword",
+   "name": "Iron Sword",
+   "type": "Sword",
+   "mt": 2,
+   "hit": 90,
+   "crit": 0,
+   "wt": 0,
+   "range": "1",
+   "arts": "[Wrath Strike](db:arts/art-wrath-strike) (10 fights), [Windsweep](db:arts/art-windsweep) (25 fights).",
+   "forge": [
+    "1★ 10 silver: might +1",
+    "2★ 15 silver: might +2, hit +5",
+    "3★ 25 silver: might +3, hit +5",
+    "4★ 50 silver: might +4, hit +10",
+    "5★ 100 silver: might +6, hit +20"
+   ],
+   "becomes": "[Steel Sword](db:items/item-steel-sword) at 1★ for 50 silver.",
+   "found": "**Chests**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine), area 1.\n\n**Pick up**: Pirate Throne, treasury.\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.1%.\n\n**Forged from**: [Rusted Sword](db:items/item-rusted-sword) (cleaned, 10 silver)."
+  },
+  {
+   "id": "item-steel-sword",
+   "name": "Steel Sword",
+   "type": "Sword",
+   "mt": 4,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "arts": "[Sunder](db:arts/art-sunder) (15 fights), [Crosswise Cut](db:arts/art-crosswise-cut) (20 fights).",
+   "forge": [
+    "1★ 15 silver: might +1",
+    "2★ 20 silver: might +2, hit +5",
+    "3★ 40 silver: might +4, hit +5",
+    "4★ 75 silver: might +5, hit +5, crit +5",
+    "5★ 150 silver: might +7, hit +10, crit +10"
+   ],
+   "becomes": "[Silver Sword](db:items/item-silver-sword) at 1★ for 100 silver. [Zweihänder](db:items/item-zweihander) at 2★ for 1 gold.",
+   "found": "**Pick up**: Pirate Throne, treasury; Rigel Castle, great hall.\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Iron Sword](db:items/item-iron-sword) (1★, 50 silver), [Rusted Sword](db:items/item-rusted-sword) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Pirate Throne, treasury; Rigel Castle, great hall.\n\n**Sure drop from an enemy**: [Zofia Seaway 4](db:maps/map-zofia-seaway-4).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Iron Sword](db:items/item-iron-sword) (1★, 50 silver), [Rusted Sword](db:items/item-rusted-sword) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-silver-sword",
+   "name": "Silver Sword",
+   "type": "Sword",
+   "mt": 8,
+   "hit": 90,
+   "crit": 0,
+   "wt": 2,
+   "range": "1",
+   "arts": "[Duelist Sword](db:arts/art-duelist-sword) (20 fights), [Roundhouse](db:arts/art-roundhouse) (20 fights).",
+   "forge": [
+    "1★ 20 silver: might +1",
+    "2★ 30 silver: might +1, hit +5",
+    "3★ 50 silver: might +2, hit +5",
+    "4★ 100 silver: might +2, hit +5, crit +5",
+    "5★ 200 silver: might +4, weight −1, hit +10, crit +5"
+   ],
+   "becomes": "[Brave Sword](db:items/item-brave-sword) at 1★ for 50 silver.",
+   "found": "**Chests**: [Lost Treescape](db:dungeons/dungeon-lost-treescape), woods; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B2 chest room.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Sword](db:items/item-steel-sword) (1★, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Rigel Forest](db:maps/map-rigel-forest).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Sword](db:items/item-steel-sword) (1★, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-brave-sword",
+   "name": "Brave Sword",
+   "type": "Sword",
+   "mt": 5,
+   "hit": 90,
+   "crit": 30,
+   "wt": 0,
+   "range": "1",
+   "arts": "[Penetrate](db:arts/art-penetrate) (10 fights), [Grounder](db:arts/art-grounder) (25 fights).",
+   "forge": [
+    "1★ 50 silver: might +1",
+    "2★ 100 silver: might +2, crit +5",
+    "3★ 200 silver: might +4, crit +10"
+   ],
+   "becomes": "[Shadow Sword](db:items/item-shadow-sword) for 50 silver. [Rapier](db:items/item-rapier) for 1 gold.",
+   "found": "**Chests**: [Duma Temple](db:dungeons/dungeon-duma-temple), area 2.\n\n**Sure drop from an enemy**: [Northern Desert](db:maps/map-northern-desert).\n\n**Carried on joining**: [Deen](db:units/unit-deen).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%.\n\n**Forged from**: [Silver Sword](db:items/item-silver-sword) (1★, 50 silver), [Shadow Sword](db:items/item-shadow-sword) (50 silver), [Rusted Sword](db:items/item-rusted-sword) (cleaned, 50 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Duma Temple](db:dungeons/dungeon-duma-temple), area 2.\n\n**Sure drop from an enemy**: [Mountain Graveyard](db:maps/map-mountain-graveyard); [Northern Desert](db:maps/map-northern-desert); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine).\n\n**Carried on joining**: [Deen](db:units/unit-deen).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%.\n\n**Forged from**: [Silver Sword](db:items/item-silver-sword) (1★, 50 silver), [Shadow Sword](db:items/item-shadow-sword) (50 silver), [Rusted Sword](db:items/item-rusted-sword) (cleaned, 50 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-shadow-sword",
+   "name": "Shadow Sword",
+   "type": "Sword",
+   "mt": 13,
+   "hit": 65,
+   "crit": 0,
+   "wt": 5,
+   "range": "1",
+   "effect": "Lck −10 while carried. Cursed: a hit can hurt the wielder instead. More Luck makes that rarer. A kill heals the wielder.",
+   "forge": [
+    "1★ 50 silver: might +1",
+    "2★ 80 silver: might +1, hit +5",
+    "3★ 1 gold: might +1, weight −2, hit +10"
+   ],
+   "becomes": "[Ilwoon](db:items/item-ilwoon) at 1★ for 1 gold. [Brave Sword](db:items/item-brave-sword) for 50 silver.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 4.\n\n**Sure drop from an enemy**: [Valley Approach](db:maps/map-valley-approach).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.8%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.8%.\n\n**Forged from**: [Brave Sword](db:items/item-brave-sword) (50 silver), [Rusted Sword](db:items/item-rusted-sword) (cleaned, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Valley Approach](db:maps/map-valley-approach); [Duma Tower](db:dungeons/dungeon-duma-tower).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.8%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.8%.\n\n**Forged from**: [Brave Sword](db:items/item-brave-sword) (50 silver), [Rusted Sword](db:items/item-rusted-sword) (cleaned, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-lightning-sword",
+   "name": "Lightning Sword",
+   "type": "Sword",
+   "mt": 15,
+   "hit": 80,
+   "crit": -10,
+   "wt": 3,
+   "range": "1–2",
+   "effect": "Deals magic damage, so it is measured against Resistance. Ignores the wielder's Attack: only the weapon's own might counts.",
+   "arts": "[Thunderclap](db:arts/art-thunderclap) (20 fights), [Foudroyant](db:arts/art-foudroyant) (20 fights).",
+   "forge": [
+    "1★ 1 gold: might +1",
+    "2★ 30 silver and 1 gold: might +2, weight −1, hit +5",
+    "3★ 50 silver and 1 gold: might +4, weight −1, hit +10"
+   ],
+   "found": "**Pick up**: Southern Outpost, war room.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Southern Outpost, war room.\n\n**Sure drop from an enemy**: [Mountain Graveyard](db:maps/map-mountain-graveyard); [Desert Stronghold](db:maps/map-desert-stronghold); [Duma Gate](db:maps/map-duma-gate).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+    }
+   }
+  },
+  {
+   "id": "item-blessed-sword",
+   "name": "Blessed Sword",
+   "type": "Sword",
+   "mt": 3,
+   "hit": 100,
+   "crit": 10,
+   "wt": 0,
+   "range": "1",
+   "effect": "Triple might against Terrors. Heals the holder 5 HP a turn.",
+   "forge": [
+    "1★ 30 silver: hit +5, crit +5",
+    "2★ 1 gold: might +1, hit +5, crit +5",
+    "3★ 1 gold: might +2, hit +5, crit +5"
+   ],
+   "becomes": "[Mercurius](db:items/item-mercurius) at 3★ for 5 gold.",
+   "found": "**Chests**: [Seabound Shrine](db:dungeons/dungeon-seabound-shrine), area 2.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+  },
+  {
+   "id": "item-royal-sword",
+   "name": "Royal Sword",
+   "type": "Sword",
+   "mt": 6,
+   "hit": 90,
+   "crit": 10,
+   "wt": 1,
+   "range": "1",
+   "effect": "Heals the holder 5 HP a turn.",
+   "arts": "[Subdue](db:arts/art-subdue) (5 fights), [Double Lion](db:arts/art-double-lion) (20 fights), [Scendscale](db:arts/art-scendscale) (50 fights).",
+   "forge": [
+    "1★ 1 gold: might +1",
+    "2★ 50 silver and 1 gold: might +2, hit +5",
+    "3★ 150 silver and 1 gold: might +4, hit +10, crit +5"
+   ],
+   "found": "**Quests and gifts**: Desaix's Fortress war room, chest. Only Alm can use it. Gone once Rigel Castle is won."
+  },
+  {
+   "id": "item-falchion",
+   "name": "Falchion",
+   "firstSeen": "061-royal-vault",
+   "type": "Sword",
+   "mt": 10,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "effect": "Can finish the last boss. Triple might against Terrors. Heals the holder 5 HP a turn.",
+   "arts": "[Scendscale](db:arts/art-scendscale) (50 fights).",
+   "forge": [
+    "1★ 2 gold: might +2, hit +20"
+   ],
+   "found": "**Quests and gifts**: Royal Vault, after the third hall."
+  },
+  {
+   "id": "item-astra",
+   "name": "Astra",
+   "type": "Sword",
+   "mt": 10,
+   "hit": 100,
+   "crit": 50,
+   "wt": 2,
+   "range": "1",
+   "arts": "[Astral Blade](db:arts/art-astral-blade) (30 fights).",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Rusted Sword](db:items/item-rusted-sword) (cleaned, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 12
+    }
+   }
+  },
+  {
+   "id": "item-golden-dagger",
+   "name": "Golden Dagger",
+   "type": "Sword",
+   "mt": 1,
+   "hit": 90,
+   "crit": 0,
+   "wt": 0,
+   "range": "1",
+   "arts": "[Plenitude](db:arts/art-plenitude) (10 fights), [Earth's Boon](db:arts/art-earths-boon) (25 fights).",
+   "forge": [
+    "1★ 5 silver: might +1, hit +5",
+    "2★ 5 silver: might +2, hit +5, crit +5",
+    "3★ 10 silver: might +3, hit +10, crit +10"
+   ],
+   "becomes": "[Beloved Zofia](db:items/item-beloved-zofia) at 2★ for 1 gold.",
+   "found": "**Carried on joining**: [Celica](db:units/unit-celica)."
+  },
+  {
+   "id": "item-zweihander",
+   "name": "Zweihänder",
+   "type": "Sword",
+   "mt": 8,
+   "hit": 70,
+   "crit": 10,
+   "wt": 3,
+   "range": "1",
+   "arts": "[Sunder](db:arts/art-sunder) (15 fights), [Penetrate](db:arts/art-penetrate) (10 fights), [Tigerstance](db:arts/art-tigerstance) (25 fights).",
+   "forge": [
+    "1★ 50 silver: might +1, hit +5",
+    "2★ 1 gold: might +3, hit +5, crit +5",
+    "3★ 150 silver and 1 gold: might +5, weight −1, hit +15, crit +5"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Sword](db:items/item-steel-sword) (2★, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Lost Treescape](db:dungeons/dungeon-lost-treescape), woods.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Sword](db:items/item-steel-sword) (2★, 1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-ladyblade",
+   "name": "Ladyblade",
+   "type": "Sword",
+   "mt": 6,
+   "hit": 85,
+   "crit": 5,
+   "wt": 1,
+   "range": "1",
+   "effect": "Double damage when a woman uses it.",
+   "arts": "[Hexblade](db:arts/art-hexblade) (15 fights), [Flamberge](db:arts/art-flamberge) (20 fights).",
+   "forge": [
+    "1★ 50 silver: might +1, hit +5",
+    "2★ 1 gold: might +2, hit +5, crit +5",
+    "3★ 150 silver and 1 gold: might +4, weight −1, hit +10, crit +5"
+   ],
+   "found": "**Chests**: [Duma Tower](db:dungeons/dungeon-duma-tower), floor 1.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+  },
+  {
+   "id": "item-mercurius",
+   "name": "Mercurius",
+   "type": "Sword",
+   "mt": 11,
+   "hit": 80,
+   "crit": 0,
+   "wt": 2,
+   "range": "1",
+   "effect": "Heals the holder 5 HP a turn.",
+   "forge": [
+    "1★ 2 gold: might +1, weight −1, hit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Blessed Sword](db:items/item-blessed-sword) (3★, 5 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "hit": 85,
+     "effect": "Avoid +5. Heals the holder 5 HP a turn.",
+     "forge": [
+      "1★ 2 gold: might +4, weight −1, hit +20, crit +20"
+     ],
+     "found": "**Sure drop from an enemy**: [Grieth's Citadel](db:maps/map-grieths-citadel); [Nuibaba's Abode](db:maps/map-nuibabas-abode).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Blessed Sword](db:items/item-blessed-sword) (3★, 5 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-beloved-zofia",
+   "name": "Beloved Zofia",
+   "type": "Sword",
+   "mt": 6,
+   "hit": 85,
+   "crit": 10,
+   "wt": 1,
+   "range": "1",
+   "effect": "Heals the holder 5 HP a turn.",
+   "arts": "[Subdue](db:arts/art-subdue) (5 fights), [Swap](db:arts/art-swap) (5 fights), [Ragnarok Ω](db:arts/art-ragnarok) (25 fights).",
+   "forge": [
+    "1★ 3 gold: might +4, weight −1, hit +10, crit +5"
+   ],
+   "found": "**Forged from**: [Golden Dagger](db:items/item-golden-dagger) (2★, 1 gold)."
+  },
+  {
+   "id": "item-ilwoon",
+   "name": "Ilwoon",
+   "type": "Sword",
+   "mt": 10,
+   "hit": 70,
+   "crit": 15,
+   "wt": 4,
+   "range": "1",
+   "arts": "[Wrath Strike](db:arts/art-wrath-strike) (10 fights), [Lunge](db:arts/art-lunge) (10 fights), [Death Blow](db:arts/art-death-blow) (20 fights).",
+   "forge": [
+    "1★ 50 silver: might +1",
+    "2★ 100 silver and 1 gold: might +2, weight −1",
+    "3★ 150 silver and 1 gold: might +3, weight −2, crit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Shadow Sword](db:items/item-shadow-sword) (1★, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 4.\n\n**Sure drop from an enemy**: [Northern Desert](db:maps/map-northern-desert).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Shadow Sword](db:items/item-shadow-sword) (1★, 1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-rapier",
+   "name": "Rapier",
+   "type": "Sword",
+   "mt": 3,
+   "hit": 90,
+   "crit": 5,
+   "wt": 1,
+   "range": "1",
+   "effect": "Triple might against mounted units. Triple might against armoured units.",
+   "arts": "[Subdue](db:arts/art-subdue) (5 fights), [Shadow Gambit](db:arts/art-shadow-gambit) (15 fights), [Destreza](db:arts/art-destreza) (20 fights).",
+   "forge": [
+    "1★ 80 silver: might +1, hit +5",
+    "2★ 50 silver and 1 gold: might +2, weight −1, hit +5, crit +5",
+    "3★ 100 silver and 1 gold: might +3, weight −1, hit +10, crit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Brave Sword](db:items/item-brave-sword) (1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Zofian Coast](db:maps/map-zofian-coast).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Brave Sword](db:items/item-brave-sword) (1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-iron-lance",
+   "name": "Iron Lance",
+   "type": "Lance",
+   "mt": 2,
+   "hit": 90,
+   "crit": 0,
+   "wt": 0,
+   "range": "1",
+   "arts": "[Hit and Run](db:arts/art-hit-and-run) (20 fights), [Longearche](db:arts/art-longearche) (20 fights).",
+   "forge": [
+    "1★ 10 silver: might +1",
+    "2★ 15 silver: might +2, hit +5",
+    "3★ 25 silver: might +3, hit +5",
+    "4★ 50 silver: might +4, hit +10",
+    "5★ 100 silver: might +6, hit +20"
+   ],
+   "becomes": "[Steel Lance](db:items/item-steel-lance) at 1★ for 50 silver.",
+   "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), area 1.\n\n**Pick up**: Southern Outpost, entrance.\n\n**Sure drop from an enemy**: [The Border](db:maps/map-border).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.1%.\n\n**Forged from**: [Rusted Lance](db:items/item-rusted-lance) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Southern Outpost, entrance.\n\n**Sure drop from an enemy**: [Zofia Gate](db:maps/map-zofia-gate); [Northern Zofia](db:maps/map-northern-zofia); [Rigel Plains](db:maps/map-rigel-plains).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.1%.\n\n**Forged from**: [Rusted Lance](db:items/item-rusted-lance) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-steel-lance",
+   "name": "Steel Lance",
+   "type": "Lance",
+   "mt": 4,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "arts": "[Armorcrush](db:arts/art-armorcrush) (15 fights), [Tempest Lance](db:arts/art-tempest-lance) (20 fights).",
+   "forge": [
+    "1★ 15 silver: might +1",
+    "2★ 20 silver: might +2, hit +5",
+    "3★ 40 silver: might +4, hit +5",
+    "4★ 75 silver: might +5, hit +5, crit +5",
+    "5★ 150 silver: might +7, hit +10, crit +10"
+   ],
+   "becomes": "[Silver Lance](db:items/item-silver-lance) at 1★ for 100 silver. [Javelin](db:items/item-javelin) at 2★ for 100 silver.",
+   "found": "**Pick up**: Zofia Castle, great hall; Desaix's Fortress, entrance; Desert Stronghold, entrance; Rigel Castle, great hall; Furia Harbor, entrance.\n\n**Carried on joining**: [Clive](db:units/unit-clive).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Iron Lance](db:items/item-iron-lance) (1★, 50 silver), [Rusted Lance](db:items/item-rusted-lance) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Zofia Castle, great hall; Desaix's Fortress, entrance; Desert Stronghold, entrance; Rigel Castle, great hall; Furia Harbor, entrance.\n\n**Sure drop from an enemy**: [Southern Zofia 1](db:maps/map-southern-zofia-1); [Zofia Gate](db:maps/map-zofia-gate); [Zofia Forest 2](db:maps/map-zofia-forest-2).\n\n**Carried on joining**: [Clive](db:units/unit-clive).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Iron Lance](db:items/item-iron-lance) (1★, 50 silver), [Rusted Lance](db:items/item-rusted-lance) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-silver-lance",
+   "name": "Silver Lance",
+   "type": "Lance",
+   "mt": 8,
+   "hit": 90,
+   "crit": 0,
+   "wt": 2,
+   "range": "1",
+   "arts": "[Mistdancer](db:arts/art-mistdancer) (20 fights), [Overrun](db:arts/art-overrun) (20 fights).",
+   "forge": [
+    "1★ 20 silver: might +1",
+    "2★ 30 silver: might +1, hit +5",
+    "3★ 50 silver: might +2, hit +5",
+    "4★ 100 silver: might +2, hit +5, crit +5",
+    "5★ 200 silver: might +4, weight −1, hit +10, crit +5"
+   ],
+   "found": "**Chests**: [Lost Treescape](db:dungeons/dungeon-lost-treescape), woods.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Lance](db:items/item-steel-lance) (1★, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Zofia Forest 2](db:maps/map-zofia-forest-2); [The Border](db:maps/map-border); [Rigel Plains](db:maps/map-rigel-plains); [Rigel Falls](db:maps/map-rigel-falls); [Lost Treescape](db:dungeons/dungeon-lost-treescape).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Lance](db:items/item-steel-lance) (1★, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-javelin",
+   "name": "Javelin",
+   "type": "Lance",
+   "mt": 3,
+   "hit": 70,
+   "crit": 0,
+   "wt": 2,
+   "range": "1–2",
+   "forge": [
+    "1★ 40 silver: might +1, hit +5",
+    "2★ 100 silver: might +3, hit +10",
+    "3★ 50 silver and 1 gold: might +5, weight −1, hit +15, crit +5"
+   ],
+   "becomes": "[Saunion](db:items/item-saunion) at 1★ for 1 gold.",
+   "found": "**Pick up**: Grieth's Citadel, cell 1.\n\n**Carried on joining**: [Palla](db:units/unit-palla).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.8%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.8%.\n\n**Forged from**: [Steel Lance](db:items/item-steel-lance) (2★, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Grieth's Citadel, cell 1.\n\n**Sure drop from an enemy**: [Northern Zofia](db:maps/map-northern-zofia); [Desaix's Fortress](db:maps/map-desaixs-fortress); [The Border](db:maps/map-border); [Fear Mountain](db:maps/map-fear-mountain).\n\n**Carried on joining**: [Palla](db:units/unit-palla).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.8%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.8%.\n\n**Forged from**: [Steel Lance](db:items/item-steel-lance) (2★, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-ridersbane",
+   "name": "Ridersbane",
+   "type": "Lance",
+   "mt": 4,
+   "hit": 80,
+   "crit": 0,
+   "wt": 2,
+   "range": "1",
+   "effect": "Triple might against mounted units.",
+   "forge": [
+    "1★ 50 silver: might +1, hit +5",
+    "2★ 1 gold: might +3, hit +5, crit +5",
+    "3★ 80 silver and 1 gold: might +5, weight −1, hit +5, crit +10"
+   ],
+   "becomes": "[Rhomphaia](db:items/item-rhomphaia) at 1★ for 1 gold.",
+   "found": "**Pick up**: Zofia Castle, treasury.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), area 1.\n\n**Pick up**: Zofia Castle, treasury.\n\n**Sure drop from an enemy**: [Fear Mountain](db:maps/map-fear-mountain).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+    }
+   }
+  },
+  {
+   "id": "item-blessed-lance",
+   "name": "Blessed Lance",
+   "type": "Lance",
+   "mt": 3,
+   "hit": 90,
+   "crit": 10,
+   "wt": 0,
+   "range": "1",
+   "effect": "Triple might against Terrors. Heals the holder 5 HP a turn.",
+   "forge": [
+    "1★ 30 silver: hit +5, crit +5",
+    "2★ 1 gold: might +1, hit +5, crit +5",
+    "3★ 1 gold: might +2, hit +5, crit +5"
+   ],
+   "becomes": "[Gradivus](db:items/item-gradivus) at 3★ for 5 gold.",
+   "found": "**Carried on joining**: [Conrad](db:units/unit-conrad).\n\n**Quests and gifts**: Goylenapped, Forest Village.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+  },
+  {
+   "id": "item-gradivus",
+   "name": "Gradivus",
+   "type": "Lance",
+   "mt": 12,
+   "hit": 100,
+   "crit": 0,
+   "wt": 5,
+   "range": "1–2",
+   "effect": "Heals the holder 5 HP a turn.",
+   "forge": [
+    "1★ 2 gold: might +1, weight −1, hit +10"
+   ],
+   "found": "**Chests**: [Duma Temple](db:dungeons/dungeon-duma-temple), area 13.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Blessed Lance](db:items/item-blessed-lance) (3★, 5 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Duma Temple](db:dungeons/dungeon-duma-temple), area 13.\n\n**Sure drop from an enemy**: [Swamps of Duma](db:maps/map-swamps-of-duma); [Fear Mountain](db:maps/map-fear-mountain); [Rigel Falls](db:maps/map-rigel-falls).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Blessed Lance](db:items/item-blessed-lance) (3★, 5 gold), [Trident](db:items/item-trident) (3★, 5 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-sol",
+   "name": "Sol",
+   "type": "Lance",
+   "mt": 15,
+   "hit": 80,
+   "crit": 0,
+   "wt": 4,
+   "range": "1",
+   "arts": "[Solar Thrust](db:arts/art-solar-thrust) (30 fights).",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Rusted Lance](db:items/item-rusted-lance) (cleaned, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 20,
+     "crit": 10,
+     "effect": "Triple might against armoured units."
+    }
+   }
+  },
+  {
+   "id": "item-dumas-lance",
+   "name": "Duma's Lance",
+   "type": "Lance",
+   "mt": 6,
+   "hit": 80,
+   "crit": 10,
+   "wt": 3,
+   "range": "1",
+   "arts": "[Vendetta](db:arts/art-vendetta) (20 fights).",
+   "forge": [
+    "1★ 50 silver: might +1, hit +5",
+    "2★ 1 gold: might +2, weight −1, hit +5",
+    "3★ 100 silver and 1 gold: might +4, weight −2, hit +15, crit +5"
+   ],
+   "found": "**Quests and gifts**: Fear Mountain Shrine, area 1: beat the idol."
+  },
+  {
+   "id": "item-emperor-lance",
+   "name": "Emperor Lance",
+   "type": "Lance",
+   "mt": 7,
+   "hit": 85,
+   "crit": 0,
+   "wt": 4,
+   "range": "1",
+   "arts": "[Subdue](db:arts/art-subdue) (5 fights), [Shove](db:arts/art-shove) (10 fights), [Leonine Poise](db:arts/art-leonine-poise) (25 fights).",
+   "forge": [
+    "1★ 50 silver: might +1, hit +5",
+    "2★ 1 gold: might +2, weight −1, hit +5",
+    "3★ 100 silver and 1 gold: might +5, weight −1, hit +5, crit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 17,
+     "hit": 100,
+     "crit": 25,
+     "wt": 6,
+     "effect": "HP +12, Atk +2, Skl +2, Spd +2, Lck +2, Def +2, Res +2 while carried."
+    }
+   }
+  },
+  {
+   "id": "item-kriemhild",
+   "name": "Kriemhild",
+   "firstSeen": "059-duma-temple",
+   "type": "Lance",
+   "mt": 10,
+   "hit": 85,
+   "crit": 0,
+   "wt": 2,
+   "range": "1–3",
+   "effect": "Def +5, Res +5 while carried. Halves damage from bows and magic. Halves magic damage. Only enemies carry it.",
+   "found": "Not for you: it never drops.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 16,
+     "hit": 95,
+     "crit": 15,
+     "effect": "Def +10, Res +10 while carried. Enemy crit chance −15. Halves damage from bows and magic. Halves magic damage.",
+     "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation)."
+    }
+   }
+  },
+  {
+   "id": "item-rhomphaia",
+   "name": "Rhomphaia",
+   "type": "Lance",
+   "mt": 5,
+   "hit": 80,
+   "crit": 10,
+   "wt": 3,
+   "range": "1",
+   "arts": "[Armorcrush](db:arts/art-armorcrush) (15 fights), [Knightkneeler](db:arts/art-knightkneeler) (15 fights), [Dragonhaze](db:arts/art-dragonhaze) (20 fights).",
+   "forge": [
+    "1★ 50 silver: might +1, hit +5",
+    "2★ 50 silver and 1 gold: might +3, weight −1, hit +5",
+    "3★ 100 silver and 2 gold: might +6, weight −1, hit +10, crit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Ridersbane](db:items/item-ridersbane) (1★, 1 gold)."
+  },
+  {
+   "id": "item-saunion",
+   "name": "Saunion",
+   "type": "Lance",
+   "mt": 6,
+   "hit": 70,
+   "crit": 0,
+   "wt": 4,
+   "range": "2–3",
+   "arts": "[Swap](db:arts/art-swap) (5 fights), [Defensive](db:arts/art-defensive) (15 fights), [Archballista](db:arts/art-archballista) (25 fights).",
+   "forge": [
+    "1★ 100 silver: might +1, hit +5",
+    "2★ 50 silver and 1 gold: might +2, weight −1, hit +5",
+    "3★ 150 silver and 1 gold: might +4, weight −1, hit +10, crit +5"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Javelin](db:items/item-javelin) (1★, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Lost Treescape](db:dungeons/dungeon-lost-treescape), woods.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Javelin](db:items/item-javelin) (1★, 1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-splitting-axe",
+   "name": "Splitting Axe",
+   "type": "Axe",
+   "mt": 1,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "found": "**Pick up**: Ram Village, Mycen's house; Desert Stronghold, war room.\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 8,
+     "hit": 100,
+     "wt": 3,
+     "found": "**Pick up**: Ram Village, Mycen's house; Desert Stronghold, war room.\n\n**Sure drop from an enemy**: [Pirate Throne](db:maps/map-pirate-throne); [Zofian Coast](db:maps/map-zofian-coast); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%."
+    }
+   }
+  },
+  {
+   "id": "item-devil-axe",
+   "name": "Devil Axe",
+   "type": "Axe",
+   "mt": 15,
+   "hit": 70,
+   "crit": 5,
+   "wt": 5,
+   "range": "1",
+   "effect": "Cursed: a hit can hurt the wielder instead. More Luck makes that rarer. A kill heals the wielder.",
+   "found": "**Pick up**: Grieth's Citadel, entrance.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Rusted Axe](db:items/item-rusted-axe) (cleaned, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 20,
+     "crit": 20,
+     "effect": "Avoid +5. Cursed: a hit can hurt the wielder instead. More Luck makes that rarer. A kill heals the wielder.",
+     "found": "**Pick up**: Grieth's Citadel, entrance.\n\n**Sure drop from an enemy**: [Archanea Seaway 2](db:maps/map-archanea-seaway-2); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Rusted Axe](db:items/item-rusted-axe) (cleaned, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-iron-bow",
+   "name": "Iron Bow",
+   "type": "Bow",
+   "mt": 2,
+   "hit": 75,
+   "crit": 0,
+   "wt": 2,
+   "range": "1–3",
+   "effect": "Triple might against fliers.",
+   "arts": "[Curved Shot](db:arts/art-curved-shot) (15 fights).",
+   "forge": [
+    "1★ 10 silver: might +1",
+    "2★ 15 silver: might +2, hit +5",
+    "3★ 25 silver: might +3, hit +10",
+    "4★ 50 silver: might +4, hit +10",
+    "5★ 100 silver: might +5, hit +20"
+   ],
+   "becomes": "[Steel Bow](db:items/item-steel-bow) at 1★ for 50 silver.",
+   "found": "**Chests**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout), area 1.\n\n**Carried on joining**: [Leon](db:units/unit-leon).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.1%.\n\n**Forged from**: [Rusted Bow](db:items/item-rusted-bow) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout), area 1.\n\n**Sure drop from an enemy**: [Pirate Throne](db:maps/map-pirate-throne).\n\n**Carried on joining**: [Leon](db:units/unit-leon).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.1%.\n\n**Forged from**: [Rusted Bow](db:items/item-rusted-bow) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-steel-bow",
+   "name": "Steel Bow",
+   "type": "Bow",
+   "mt": 3,
+   "hit": 65,
+   "crit": 0,
+   "wt": 3,
+   "range": "1–3",
+   "effect": "Triple might against fliers.",
+   "arts": "[Heavy Draw](db:arts/art-heavy-draw) (20 fights).",
+   "forge": [
+    "1★ 15 silver: might +1, hit +5",
+    "2★ 20 silver: might +2, hit +5",
+    "3★ 40 silver: might +3, hit +5, crit +5",
+    "4★ 75 silver: might +4, hit +5, crit +5",
+    "5★ 150 silver: might +5, hit +10, crit +10"
+   ],
+   "becomes": "[Silver Bow](db:items/item-silver-bow) at 1★ for 100 silver. [Longbow](db:items/item-longbow) at 2★ for 1 gold.",
+   "found": "**Pick up**: Desert Stronghold, war room; Rigel Castle, great hall.\n\n**Sure drop from an enemy**: [Southern Outpost](db:maps/map-southern-outpost).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Iron Bow](db:items/item-iron-bow) (1★, 50 silver), [Rusted Bow](db:items/item-rusted-bow) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Desert Stronghold, war room; Rigel Castle, great hall.\n\n**Sure drop from an enemy**: [Southern Outpost](db:maps/map-southern-outpost); [Desert Stronghold](db:maps/map-desert-stronghold); [Grieth's Citadel](db:maps/map-grieths-citadel).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Iron Bow](db:items/item-iron-bow) (1★, 50 silver), [Rusted Bow](db:items/item-rusted-bow) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-silver-bow",
+   "name": "Silver Bow",
+   "type": "Bow",
+   "mt": 5,
+   "hit": 70,
+   "crit": 0,
+   "wt": 4,
+   "range": "1–3",
+   "effect": "Triple might against fliers.",
+   "arts": "[Ward Arrow](db:arts/art-ward-arrow) (25 fights).",
+   "forge": [
+    "1★ 15 silver: might +1",
+    "2★ 20 silver: might +1, hit +5",
+    "3★ 40 silver: might +2, hit +5",
+    "4★ 75 silver: might +2, hit +5, crit +5",
+    "5★ 150 silver: might +3, weight −1, hit +10, crit +5"
+   ],
+   "becomes": "[Killer Bow](db:items/item-killer-bow) at 1★ for 100 silver. [Radiant Bow](db:items/item-radiant-bow) at 2★ for 1 gold.",
+   "found": "**Chests**: [Lost Treescape](db:dungeons/dungeon-lost-treescape), woods.\n\n**Sure drop from an enemy**: [The Last Bastion](db:maps/map-last-bastion).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Bow](db:items/item-steel-bow) (1★, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Bow](db:items/item-steel-bow) (1★, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-blessed-bow",
+   "name": "Blessed Bow",
+   "type": "Bow",
+   "mt": 3,
+   "hit": 80,
+   "crit": 10,
+   "wt": 2,
+   "range": "1–3",
+   "effect": "Triple might against fliers. Triple might against Terrors. Heals the holder 5 HP a turn.",
+   "forge": [
+    "1★ 30 silver: hit +5, crit +5",
+    "2★ 1 gold: might +1, hit +5, crit +5",
+    "3★ 1 gold: might +2, hit +5, crit +5"
+   ],
+   "becomes": "[Parthia](db:items/item-parthia) at 3★ for 5 gold.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B6 chest room."
+  },
+  {
+   "id": "item-luna",
+   "name": "Luna",
+   "type": "Bow",
+   "mt": 10,
+   "hit": 85,
+   "crit": 0,
+   "wt": 5,
+   "range": "1–3",
+   "effect": "Triple might against fliers.",
+   "arts": "[Lunar Flash](db:arts/art-lunar-flash) (30 fights).",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Rusted Bow](db:items/item-rusted-bow) (cleaned, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 16,
+     "hit": 125,
+     "crit": 25
+    }
+   }
+  },
+  {
+   "id": "item-parthia",
+   "name": "Parthia",
+   "type": "Bow",
+   "mt": 8,
+   "hit": 75,
+   "crit": 0,
+   "wt": 6,
+   "range": "1–3",
+   "effect": "Triple might against fliers. Heals the holder 5 HP a turn.",
+   "arts": "[Trance Shot](db:arts/art-trance-shot) (30 fights).",
+   "forge": [
+    "1★ 3 gold: might +1, weight −2, hit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Blessed Bow](db:items/item-blessed-bow) (3★, 5 gold)."
+  },
+  {
+   "id": "item-longbow",
+   "name": "Longbow",
+   "type": "Bow",
+   "mt": 2,
+   "hit": 70,
+   "crit": 0,
+   "wt": 4,
+   "range": "2–4",
+   "effect": "Triple might against fliers.",
+   "arts": "[Encloser](db:arts/art-encloser) (20 fights).",
+   "forge": [
+    "1★ 100 silver: might +1, hit +5",
+    "2★ 50 silver and 1 gold: might +2, weight −1, hit +10",
+    "3★ 150 silver and 1 gold: might +4, weight −1, hit +20"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Bow](db:items/item-steel-bow) (2★, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Nuibaba's Abode](db:maps/map-nuibabas-abode).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.\n\n**Forged from**: [Steel Bow](db:items/item-steel-bow) (2★, 1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-killer-bow",
+   "name": "Killer Bow",
+   "type": "Bow",
+   "mt": 4,
+   "hit": 80,
+   "crit": 20,
+   "wt": 4,
+   "range": "1–3",
+   "effect": "Triple might against fliers.",
+   "arts": "[Hunter's Volley](db:arts/art-hunters-volley) (20 fights).",
+   "forge": [
+    "1★ 100 silver: might +1, hit +5",
+    "2★ 50 silver and 1 gold: might +3, weight −1, hit +5, crit +5",
+    "3★ 150 silver and 1 gold: might +5, weight −2, hit +10, crit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Silver Bow](db:items/item-silver-bow) (1★, 100 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Temple of Mila](db:maps/map-temple-of-mila); [Forest Northside](db:maps/map-forest-northside); [Rigel Plains](db:maps/map-rigel-plains).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Silver Bow](db:items/item-silver-bow) (1★, 100 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-radiant-bow",
+   "name": "Radiant Bow",
+   "type": "Bow",
+   "mt": 1,
+   "hit": 75,
+   "crit": 0,
+   "wt": 3,
+   "range": "1–2",
+   "effect": "Deals magic damage, so it is measured against Resistance. Triple might against fliers.",
+   "arts": "[Celestial Bow](db:arts/art-celestial-bow) (20 fights).",
+   "forge": [
+    "1★ 50 silver and 1 gold: might +1, hit +5",
+    "2★ 80 silver and 1 gold: might +3, weight −1, hit +5, crit +5",
+    "3★ 200 silver and 1 gold: might +5, weight −2, hit +10, crit +10"
+   ],
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Silver Bow](db:items/item-silver-bow) (2★, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Lost Treescape](db:dungeons/dungeon-lost-treescape), woods; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B2 chest room.\n\n**Sure drop from an enemy**: [Fear Mountain](db:maps/map-fear-mountain); [Rigel Falls](db:maps/map-rigel-falls).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Silver Bow](db:items/item-silver-bow) (2★, 1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-rusted-sword",
+   "name": "Rusted Sword",
+   "type": "Sword",
+   "effect": "Useless until a smithy cleans it. What it turns into is fixed for each copy.",
+   "becomes": "**[Iron Sword](db:items/item-iron-sword)** for 10 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Sword](db:items/item-steel-sword)** for 10 silver. Pick up: Southern Outpost, war room. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 2.2%.\n\n**[Shadow Sword](db:items/item-shadow-sword)** for 100 silver. Random drop: [Titan](db:classes/class-titan) 0.45%, [Lich](db:classes/class-lich) 0.18%.\n\n**[Brave Sword](db:items/item-brave-sword)** for 50 silver. Random drop: [Witch](db:classes/class-witch) 0.04 to 0.4%, [Vestal](db:classes/class-vestal) 0.2%. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 0.62%.\n\n**[Astra](db:items/item-astra)** for 1 gold. Random drop: [Garuda](db:classes/class-garuda) 0.05%, [Deathgoyle](db:classes/class-deathgoyle) 0.02%, [Gargoyle](db:classes/class-gargoyle) 0.01%. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.26%.\n\n**[Venin Sword](db:items/item-venin-sword)** for 20 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 3.4%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 2.6%.",
+   "variants": {
+    "mod:lunatic": {
+     "becomes": "**[Iron Sword](db:items/item-iron-sword)** for 10 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Sword](db:items/item-steel-sword)** for 10 silver. Pick up: Southern Outpost, war room. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 2.2%.\n\n**[Shadow Sword](db:items/item-shadow-sword)** for 100 silver. Random drop: [Titan](db:classes/class-titan) 0.45%, [Lich](db:classes/class-lich) 0.18%.\n\n**[Brave Sword](db:items/item-brave-sword)** for 50 silver. Random drop: [Witch](db:classes/class-witch) 0.04 to 0.4%, [Vestal](db:classes/class-vestal) 0.2%. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 0.62%.\n\n**[Astra](db:items/item-astra)** for 1 gold. Random drop: [Garuda](db:classes/class-garuda) 0.25%, [Deathgoyle](db:classes/class-deathgoyle) 0.1%, [Gargoyle](db:classes/class-gargoyle) 0.05%. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.26%.\n\n**[Venin Sword](db:items/item-venin-sword)** for 20 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 3.4%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 2.6%."
+    }
+   }
+  },
+  {
+   "id": "item-rusted-lance",
+   "name": "Rusted Lance",
+   "type": "Lance",
+   "effect": "Useless until a smithy cleans it. What it turns into is fixed for each copy.",
+   "becomes": "**[Iron Lance](db:items/item-iron-lance)** for 10 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Lance](db:items/item-steel-lance)** for 10 silver. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 2.2%.\n\n**[Sol](db:items/item-sol)** for 1 gold. Random drop: [Balor](db:classes/class-balor) 0.2%, [Mogall](db:classes/class-mogall) 0.04 to 0.08%. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.26%.\n\n**[Venin Lance](db:items/item-venin-lance)** for 20 silver. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 2.6%.",
+   "variants": {
+    "mod:lunatic": {
+     "becomes": "**[Iron Lance](db:items/item-iron-lance)** for 10 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Lance](db:items/item-steel-lance)** for 10 silver. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 2.2%.\n\n**[Sol](db:items/item-sol)** for 1 gold. Random drop: [Balor](db:classes/class-balor) 1%, [Mogall](db:classes/class-mogall) 0.2 to 0.4%. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.26%.\n\n**[Venin Lance](db:items/item-venin-lance)** for 20 silver. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 2.6%."
+    }
+   }
+  },
+  {
+   "id": "item-rusted-bow",
+   "name": "Rusted Bow",
+   "type": "Bow",
+   "effect": "Useless until a smithy cleans it. What it turns into is fixed for each copy.",
+   "becomes": "**[Iron Bow](db:items/item-iron-bow)** for 10 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Bow](db:items/item-steel-bow)** for 10 silver. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 2.2%.\n\n**[Luna](db:items/item-luna)** for 1 gold. Random drop: [Guardian](db:classes/class-guardian) 1.3%, [Fiend](db:classes/class-fiend) 0.2%. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.26%.\n\n**[Venin Bow](db:items/item-venin-bow)** for 20 silver. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 2.6%.",
+   "variants": {
+    "mod:lunatic": {
+     "becomes": "**[Iron Bow](db:items/item-iron-bow)** for 10 silver. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Bow](db:items/item-steel-bow)** for 10 silver. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 2.2%.\n\n**[Luna](db:items/item-luna)** for 1 gold. Random drop: [Guardian](db:classes/class-guardian) 6.3%, [Fiend](db:classes/class-fiend) 1.8%. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.26%.\n\n**[Venin Bow](db:items/item-venin-bow)** for 20 silver. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 2.6%."
+    }
+   }
+  },
+  {
+   "id": "item-rusted-shield",
+   "name": "Rusted Shield",
+   "type": "Shield",
+   "effect": "Useless until a smithy cleans it. What it turns into is fixed for each copy.",
+   "becomes": "**[Iron Shield](db:items/item-iron-shield)** for 10 silver. Pick up: Pirate Throne, treasury. Breakables, chance each: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%.\n\n**[Steel Shield](db:items/item-steel-shield)** for 10 silver. Pick up: Southern Outpost, entrance. Random drop: [Dracul](db:classes/class-dracul) 1.3%, [Revenant](db:classes/class-revenant) 0.25 to 0.5%. Breakables, chance each: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 3.8%.\n\n**[Dracoshield](db:items/item-dracoshield)** for 1 gold. Chests: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B9 chest room. Random drop: [Fafnir](db:classes/class-fafnir) 0.2%, [Necrodragon](db:classes/class-necrodragon) 0.04%."
+  },
+  {
+   "id": "item-rusted-axe",
+   "name": "Rusted Axe",
+   "type": "Axe",
+   "effect": "Useless until a smithy cleans it. What it turns into is fixed for each copy.",
+   "becomes": "**[Devil Axe](db:items/item-devil-axe)** for 100 silver.",
+   "variants": {
+    "mod:lunatic": {
+     "becomes": "**[Devil Axe](db:items/item-devil-axe)** for 100 silver. Random drop: [Deimos](db:classes/class-deimos) 4%."
+    }
+   }
+  },
+  {
+   "id": "item-rusted-ring",
+   "name": "Rusted Ring",
+   "type": "Ring",
+   "effect": "Useless until a smithy cleans it. What it turns into is fixed for each copy.",
+   "becomes": "**[Angel Ring](db:items/item-angel-ring)** for 50 silver. Random drop: [Brigand](db:classes/class-brigand) 0.01 to 0.05%.\n\n**[Demon Ring](db:items/item-demon-ring)** for 50 silver. Quests and gifts: Thabes Labyrinth, last hall: reward for the win.\n\n**[Mage Ring](db:items/item-mage-ring)** for 50 silver. Breakables, chance each: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 0.46%."
+  },
+  {
+   "id": "item-leather-shield",
+   "name": "Leather Shield",
+   "type": "Shield",
+   "effect": "Def +3 while carried.",
+   "arts": "[Swap](db:arts/art-swap) (5 fights).",
+   "found": "**Sure drop from an enemy**: [Ram Valley](db:maps/map-ram-valley); [Zofia Seaway 2](db:maps/map-zofia-seaway-2).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.1%."
+  },
+  {
+   "id": "item-iron-shield",
+   "name": "Iron Shield",
+   "type": "Shield",
+   "wt": 1,
+   "effect": "Def +4 while carried.",
+   "arts": "[Shove](db:arts/art-shove) (10 fights).",
+   "found": "**Pick up**: Zofia Castle, great hall.\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%.\n\n**Forged from**: [Rusted Shield](db:items/item-rusted-shield) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Zofia Castle, great hall.\n\n**Sure drop from an enemy**: [Southern Desert](db:maps/map-southern-desert).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%.\n\n**Forged from**: [Rusted Shield](db:items/item-rusted-shield) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-steel-shield",
+   "name": "Steel Shield",
+   "type": "Shield",
+   "wt": 2,
+   "effect": "Def +5 while carried.",
+   "arts": "[Defensive](db:arts/art-defensive) (15 fights).",
+   "found": "**Pick up**: Furia Harbor, square.\n\n**Sure drop from an enemy**: [Rigel Falls](db:maps/map-rigel-falls).\n\n**Carried on joining**: [Sonya](db:units/unit-sonya).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Rusted Shield](db:items/item-rusted-shield) (cleaned, 10 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Furia Harbor, square.\n\n**Carried on joining**: [Sonya](db:units/unit-sonya).\n\n**Breakables, chance each**: [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 5.6%.\n\n**Forged from**: [Rusted Shield](db:items/item-rusted-shield) (cleaned, 10 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-rion-shield",
+   "name": "Rion Shield",
+   "type": "Shield",
+   "wt": 3,
+   "effect": "Atk +2, Def +2, Res +2 while carried. Also for Taken Treasure: Desaix's Vault, Zofia Castle.",
+   "arts": "[Shove](db:arts/art-shove) (10 fights), [Defensive](db:arts/art-defensive) (15 fights).",
+   "found": "**Pick up**: Desert Stronghold, war room."
+  },
+  {
+   "id": "item-fugue-shield",
+   "name": "Fugue Shield",
+   "type": "Shield",
+   "wt": 1,
+   "effect": "Def +2, Res +2 while carried. Also for Taken Treasure: Grieth's Vault, Zofia Harbor.",
+   "arts": "[Swap](db:arts/art-swap) (5 fights), [Coral Cover](db:arts/art-coral-cover) (15 fights).",
+   "found": "**Pick up**: Grieth's Citadel, war room."
+  },
+  {
+   "id": "item-silver-shield",
+   "name": "Silver Shield",
+   "type": "Shield",
+   "wt": 3,
+   "effect": "Def +7 while carried.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6.\n\n**Sure drop from an enemy**: [Southern Desert](db:maps/map-southern-desert); [Rigel Plains](db:maps/map-rigel-plains); [Rigel Falls](db:maps/map-rigel-falls); [Archanea Seaway 4](db:maps/map-archanea-seaway-4); [Duma Temple](db:dungeons/dungeon-duma-temple).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+    }
+   }
+  },
+  {
+   "id": "item-blessed-shield",
+   "name": "Blessed Shield",
+   "type": "Shield",
+   "effect": "Halves damage from Terrors. Heals the holder 5 HP a turn.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6."
+  },
+  {
+   "id": "item-dracoshield",
+   "name": "Dracoshield",
+   "type": "Shield",
+   "wt": 10,
+   "effect": "Def +13, Res +13 while carried. Heals the holder 5 HP a turn.",
+   "found": "**Sure drop from an enemy**: [Zofia Gate](db:maps/map-zofia-gate); [Swamps of Duma](db:maps/map-swamps-of-duma).\n\n**Quests and gifts**: The Unbreakable Shield, Rigelian Village: 4 Dragon Scales each, repeatable.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Rusted Shield](db:items/item-rusted-shield) (cleaned, 1 gold).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Zofia Gate](db:maps/map-zofia-gate); [Swamps of Duma](db:maps/map-swamps-of-duma); [Thabes Labyrinth, last hall](db:maps/map-the-creation); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Quests and gifts**: The Unbreakable Shield, Rigelian Village: 4 Dragon Scales each, repeatable.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.13%.\n\n**Forged from**: [Rusted Shield](db:items/item-rusted-shield) (cleaned, 1 gold)."
+    }
+   }
+  },
+  {
+   "id": "item-hexlock-shield",
+   "name": "Hexlock Shield",
+   "type": "Shield",
+   "wt": 3,
+   "effect": "Res +7 while carried. Halves magic damage.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%."
+  },
+  {
+   "id": "item-emperor-shield",
+   "name": "Emperor Shield",
+   "type": "Shield",
+   "wt": 4,
+   "effect": "Def +4 while carried.",
+   "arts": "[Swap](db:arts/art-swap) (5 fights), [Shove](db:arts/art-shove) (10 fights), [Defensive](db:arts/art-defensive) (15 fights).",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+  },
+  {
+   "id": "item-royal-shield",
+   "name": "Royal Shield",
+   "type": "Shield",
+   "wt": 2,
+   "effect": "Def +3, Res +3 while carried. Also for A Royal Requiem, Zofia Castle.",
+   "arts": "[Earth's Kiss](db:arts/art-earths-kiss) (25 fights).",
+   "found": "**Sure drop from an enemy**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout).\n\n**Quests and gifts**: Deliverance Hideout: sure drop from the Guardian that A Royal Requiem adds."
+  },
+  {
+   "id": "item-silver-platter",
+   "name": "Silver Platter",
+   "type": "Shield",
+   "effect": "For The Clumsy Cleric, Temple of Mila.",
+   "found": "**Pick up**: Temple of Mila, basement landing."
+  },
+  {
+   "id": "item-blessed-ring",
+   "name": "Blessed Ring",
+   "type": "Ring",
+   "effect": "Heals the holder 5 HP a turn.",
+   "found": "**Sure drop from an enemy**: [Beast Hunt (Seabound Shrine)](db:maps/map-beast-hunt); [Forest Crossroads](db:maps/map-forest-crossroads).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Beast Hunt (Seabound Shrine)](db:maps/map-beast-hunt).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+    }
+   }
+  },
+  {
+   "id": "item-angel-ring",
+   "name": "Angel Ring",
+   "type": "Ring",
+   "effect": "Lck +20 while carried. Heals the holder 5 HP a turn.",
+   "found": "**Sure drop from an enemy**: [Rigel Castle](db:maps/map-rigel-castle).\n\n**Carried on joining**: [Catria](db:units/unit-catria).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Rusted Ring](db:items/item-rusted-ring) (cleaned, 50 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Forest Crossroads](db:maps/map-forest-crossroads); [Nuibaba's Abode](db:maps/map-nuibabas-abode); [Thabes Labyrinth, last hall](db:maps/map-the-creation); [Duma Tower](db:dungeons/dungeon-duma-tower); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Carried on joining**: [Catria](db:units/unit-catria).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Rusted Ring](db:items/item-rusted-ring) (cleaned, 50 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-speed-ring",
+   "name": "Speed Ring",
+   "type": "Ring",
+   "effect": "Spd +10, Mov +1 while carried. Heals the holder 5 HP a turn.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 6.\n\n**Sure drop from an enemy**: [Thabes Labyrinth, B9 springs](db:maps/map-thabes-b9-springs); [Duma Tower](db:dungeons/dungeon-duma-tower); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%."
+    }
+   }
+  },
+  {
+   "id": "item-mage-ring",
+   "name": "Mage Ring",
+   "type": "Ring",
+   "effect": "Black magic range +2. Heals the holder 5 HP a turn.",
+   "found": "**Chests**: [Temple of Mila](db:dungeons/dungeon-temple-of-mila), basement, once the water is drained.\n\n**Sure drop from an enemy**: [Nuibaba's Abode](db:maps/map-nuibabas-abode).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Rusted Ring](db:items/item-rusted-ring) (cleaned, 50 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Temple of Mila](db:dungeons/dungeon-temple-of-mila), basement, once the water is drained.\n\n**Sure drop from an enemy**: [Temple of Mila](db:maps/map-temple-of-mila); [Duma Gate](db:maps/map-duma-gate); [Nuibaba's Abode](db:maps/map-nuibabas-abode); [Thabes Labyrinth, last hall](db:maps/map-the-creation); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.\n\n**Forged from**: [Rusted Ring](db:items/item-rusted-ring) (cleaned, 50 silver)."
+    }
+   }
+  },
+  {
+   "id": "item-prayer-ring",
+   "name": "Prayer Ring",
+   "type": "Ring",
+   "effect": "Chance to survive a killing hit, equal to twice Luck. Heals the holder 5 HP a turn.",
+   "found": "**Sure drop from an enemy**: [Duma Temple, Berkut](db:maps/map-berkut).\n\n**Carried on joining**: [Delthea](db:units/unit-delthea).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Sure drop from an enemy**: [Duma Temple, Berkut](db:maps/map-berkut); [Thabes Labyrinth, last hall](db:maps/map-the-creation); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Carried on joining**: [Delthea](db:units/unit-delthea).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+    }
+   }
+  },
+  {
+   "id": "item-grimoire-ring",
+   "name": "Grimoire Ring",
+   "type": "Ring",
+   "effect": "Magic might +5.",
+   "found": "**Pick up**: Sage's Hamlet, hall.\n\n**Quests and gifts**: Do You Ear What I Ear?, Sage's Hamlet (give 3 Gargoyle Ears).\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 4%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Sage's Hamlet, hall.\n\n**Sure drop from an enemy**: [Sluice Gate](db:maps/map-sluice-gate).\n\n**Quests and gifts**: Do You Ear What I Ear?, Sage's Hamlet (give 3 Gargoyle Ears).\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 4%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 0.78%."
+    }
+   }
+  },
+  {
+   "id": "item-coral-ring",
+   "name": "Coral Ring",
+   "type": "Ring",
+   "effect": "Res +4 while carried. Heals the holder 5 HP a turn.",
+   "arts": "[Coral Cover](db:arts/art-coral-cover) (15 fights).",
+   "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), back room.\n\n**Sure drop from an enemy**: [The Border](db:maps/map-border).\n\n**Quests and gifts**: A Bargain Bauble, Desaix's Fortress (30 silver marks).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), back room.\n\n**Sure drop from an enemy**: [Desert Stronghold](db:maps/map-desert-stronghold); [The Border](db:maps/map-border).\n\n**Quests and gifts**: A Bargain Bauble, Desaix's Fortress (30 silver marks).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+    }
+   }
+  },
+  {
+   "id": "item-animus-ring",
+   "name": "Animus Ring",
+   "type": "Ring",
+   "effect": "Can strike back at any distance. Heals the holder 5 HP a turn. Only enemies carry it.",
+   "found": "Not for you: it never drops."
+  },
+  {
+   "id": "item-demon-ring",
+   "name": "Demon Ring",
+   "type": "Ring",
+   "effect": "Atk +5, Skl +5, Def −5, Res −5 while carried. Changes which stats go up on level-up.",
+   "found": "**Forged from**: [Rusted Ring](db:items/item-rusted-ring) (cleaned, 50 silver)."
+  },
+  {
+   "id": "item-keepsake-ring",
+   "name": "Keepsake Ring",
+   "type": "Ring",
+   "effect": "Skl +5, Lck +5, Res +5 while carried. Heals the holder 5 HP a turn.",
+   "found": "**Quests and gifts**: Duma Temple: reward for the Berkut battle."
+  },
+  {
+   "id": "item-handmade-doll",
+   "name": "Handmade Doll",
+   "type": "Other",
+   "effect": "For The Prisoner's Whereabouts, Forest Village.",
+   "found": "**Pick up**: [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine), area 1.\n\n**Quests and gifts**: Sylvan Shrine area 1, while The Prisoner's Whereabouts is open."
+  },
+  {
+   "id": "item-gossamer-hair",
+   "name": "Gossamer Hair",
+   "type": "Other",
+   "effect": "For Ethereal Fishing Line, Zofia Harbor.",
+   "found": "**Sure drop from an enemy**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine).\n\n**Random drop**: [Duma's Apostle](db:classes/class-dumas-apostle) 5%."
+  },
+  {
+   "id": "item-dragon-scale",
+   "name": "Dragon Scale",
+   "type": "Other",
+   "effect": "Def +2, Res +2 while carried. Four of them make a Dracoshield in The Unbreakable Shield, Rigelian Village.",
+   "found": "**Pick up**: Temple of Mila, Mila's chamber.\n\n**Sure drop from an enemy**: [Dolth Keep](db:maps/map-dolth-keep); [Archanea Seaway 4](db:maps/map-archanea-seaway-4).\n\n**Quests and gifts**: A random gift, once, from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Temple of Mila, Mila's chamber.\n\n**Sure drop from an enemy**: [Mire Boneyard](db:maps/map-mire-boneyard); [Archanea Seaway 4](db:maps/map-archanea-seaway-4); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Quests and gifts**: A random gift, once, from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+    }
+   }
+  },
+  {
+   "id": "item-lima-armlet",
+   "name": "Lima Armlet",
+   "type": "Other",
+   "effect": "For One Man's Trash..., Zofia Castle.",
+   "found": "**Sure drop from an enemy**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout).\n\n**Quests and gifts**: Deliverance Hideout: sure drop from the Entombed that One Man's Trash... adds."
+  },
+  {
+   "id": "item-a-sons-journal",
+   "name": "A Son's Journal",
+   "type": "Other",
+   "effect": "For In Search of a Son, Mountain Village.",
+   "found": "**Pick up**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), area 1.\n\n**Quests and gifts**: Dragon Shrine area 1, while In Search of a Son is open."
+  },
+  {
+   "id": "item-bear-carving",
+   "name": "Bear Carving",
+   "type": "Other",
+   "effect": "A keepsake with no use.",
+   "found": "**Quests and gifts**: Chopped!, Mountain Village (give an axe)."
+  },
+  {
+   "id": "item-mila-carving",
+   "name": "Mila Carving",
+   "type": "Other",
+   "effect": "Lck +5 while carried.",
+   "found": "**Pick up**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine), area 1.\n\n**Quests and gifts**: Thieves' Shrine floor, after The Sommelier and a second talk. The Prisoner's Whereabouts, Forest Village."
+  },
+  {
+   "id": "item-duma-carving",
+   "name": "Duma Carving",
+   "type": "Other",
+   "effect": "Skl +5 while carried.",
+   "found": "**Sure drop from an enemy**: [Mountain Graveyard](db:maps/map-mountain-graveyard)."
+  },
+  {
+   "id": "item-coral-fragment",
+   "name": "Coral Fragment",
+   "type": "Other",
+   "effect": "Res +1 while carried. Sells for 10 silver each in Corraling Coral, Zofia Harbor.",
+   "found": "**Pick up**: Zofia Harbor, entrance.\n\n**Breakables, chance each**: [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): grass 17%, barrels 12%, pots 12%, crates 8.7%."
+  },
+  {
+   "id": "item-black-pearl",
+   "name": "Black Pearl",
+   "type": "Other",
+   "effect": "Part of the price of a Star Jacinth.",
+   "found": "**Pick up**: Zofia Castle, treasury; Zofia Harbor, pier.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+  },
+  {
+   "id": "item-gargoyle-ear",
+   "name": "Gargoyle Ear",
+   "type": "Other",
+   "effect": "Three of them for Do You Ear What I Ear?, Sage's Hamlet.",
+   "found": "**Random drop**: [Gargoyle](db:classes/class-gargoyle) 5%, [Deathgoyle](db:classes/class-deathgoyle) 5%."
+  },
+  {
+   "id": "item-bonewalker-oil",
+   "name": "Bonewalker Oil",
+   "type": "Other",
+   "effect": "For It's Oil Right, Sluice Gate.",
+   "found": "**Sure drop from an enemy**: [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine).\n\n**Random drop**: [Bonewalker](db:classes/class-bonewalker) 3%."
+  },
+  {
+   "id": "item-red-tricorn",
+   "name": "Red Tricorn",
+   "type": "Keepsake",
+   "effect": "For Memories of a Father, Desert Stronghold.",
+   "found": "**Sure drop from an enemy**: [Mountain Graveyard](db:maps/map-mountain-graveyard).\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+  },
+  {
+   "id": "item-dubious-mask",
+   "name": "Dubious Mask",
+   "type": "Keepsake",
+   "effect": "A keepsake with no use in battle.",
+   "found": "**Pick up**: Nuibaba's Abode, cell 2.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+  },
+  {
+   "id": "item-ale",
+   "name": "Ale",
+   "type": "Food",
+   "effect": "Taste: bitter. Alcohol: only offered at an idol, never eaten.",
+   "found": "**Pick up**: Southern Outpost, war room; Novis Greatport, tavern; Pirate Throne, entrance; Zofia Harbor, tavern ×2; Grieth's Citadel, war room ×2; Furia Harbor, square.\n\n**Breakables, chance each**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): barrels 49%; [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 14%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): barrels 12%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 9.1%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): barrels 4.4%; and other places at lower odds."
+  },
+  {
+   "id": "item-leftover-ale",
+   "name": "Leftover Ale",
+   "type": "Food",
+   "effect": "Taste: bitter. Alcohol: only offered at an idol, never eaten.",
+   "found": "**Pick up**: Southern Outpost, prison; Novis Greatport, tavern ×2; Pirate Throne, entrance ×3.\n\n**Breakables, chance each**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): barrels 49%; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): barrels 17%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 15%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): barrels 2.2%."
+  },
+  {
+   "id": "item-soup",
+   "name": "Soup",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 20 fatigue. Taste: plain.",
+   "found": "**Quests and gifts**: A random gift from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 14%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 9.1%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%."
+  },
+  {
+   "id": "item-cold-soup",
+   "name": "Cold Soup",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Pick up**: Southern Outpost, war room; Zofia Harbor, tavern.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 15%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): barrels 12%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Southern Outpost, war room; Zofia Harbor, tavern.\n\n**Sure drop from an enemy**: [Duma Temple](db:dungeons/dungeon-duma-temple).\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 15%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): barrels 12%."
+    }
+   }
+  },
+  {
+   "id": "item-wine",
+   "name": "Wine",
+   "type": "Food",
+   "effect": "Taste: bitter. Alcohol: only offered at an idol, never eaten.",
+   "found": "**Pick up**: Southern Outpost, entrance; Southern Outpost, war room; Zofia Castle, treasury; Novis Priory, entrance; Novis Greatport, tavern ×2; Zofia Harbor, tavern; Desaix's Fortress, prison; Sage's Hamlet, hall; Rigelian Village, house 1 ×2.\n\n**Sure drop from an enemy**: [Zofia Seaway 2](db:maps/map-zofia-seaway-2).\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 21%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): crates 18%, barrels 9.1%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 18%; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): barrels 17%; and other places at lower odds."
+  },
+  {
+   "id": "item-garlic",
+   "name": "Garlic",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 30 fatigue. Taste: delicacy.",
+   "found": "**Pick up**: Novis Greatport, tavern; Rigelian Village, house 1.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 25%; [Duma Temple](db:dungeons/dungeon-duma-temple): crates 14%, pots 9.1%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): crates 11%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 9.1%; and other places at lower odds."
+  },
+  {
+   "id": "item-ram-wine",
+   "name": "Ram Wine",
+   "type": "Food",
+   "effect": "Taste: sweet. Alcohol: only offered at an idol, never eaten.",
+   "found": "**Pick up**: Zofia Castle, treasury; Pirate Throne, treasury; Desaix's Fortress, war room; Grieth's Citadel, war room.\n\n**Sure drop from an enemy**: [Thieves' Shrine (boss battle)](db:maps/map-thieves-shrine); [Dolth Keep](db:maps/map-dolth-keep).\n\n**Quests and gifts**: A random gift from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 15%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 9.5%; [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 2.9%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.7%."
+  },
+  {
+   "id": "item-drinking-water",
+   "name": "Drinking Water",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Pick up**: Ram Village, square; Southern Outpost, entrance; Forest Village, square; Forest Village, smithy; Sluice Gate, control room; Mountain Village, smithy; Mountain Village, square; Desert Stronghold, entrance ×2; Grieth's Citadel, entrance; Grieth's Citadel, cell 2; Sage's Hamlet, smithy; Nuibaba's Abode, cell 1; Rigelian Village, smithy; Rigelian Village, house 2; and 1 more.\n\n**Sure drop from an enemy**: [Desert Stronghold](db:maps/map-desert-stronghold).\n\n**Carried on joining**: [Boey](db:units/unit-boey).\n\n**Quests and gifts**: A random gift from Craving Cute, Forest Village.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 19%; [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 18%; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): barrels 17%; [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 14%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): barrels 9.1%; and other places at lower odds."
+  },
+  {
+   "id": "item-duma-moss",
+   "name": "Duma Moss",
+   "type": "Food",
+   "effect": "Heals 30 HP.",
+   "found": "**Pick up**: [Duma Tower](db:dungeons/dungeon-duma-tower), statue room; [Secret Shrine](db:dungeons/dungeon-secret-shrine), statue room; [Duma Temple](db:dungeons/dungeon-duma-temple), statue room.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 0.63%, pots 0.26%."
+  },
+  {
+   "id": "item-herring",
+   "name": "Herring",
+   "type": "Food",
+   "effect": "Heals 20 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Pick up**: Novis Greatport, pier ×2; Zofia Harbor, entrance; Zofia Harbor, pier; Furia Harbor, entrance.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 15%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): pots 5.9%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.8%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.8%."
+  },
+  {
+   "id": "item-dagon-fillet",
+   "name": "Dagon Fillet",
+   "type": "Food",
+   "effect": "Heals 40 HP. Takes off 20 fatigue. Taste: delicacy.",
+   "found": "**Pick up**: Furia Harbor, entrance.\n\n**Sure drop from an enemy**: [Archanea Seaway 6](db:maps/map-archanea-seaway-6); [Seabound Shrine](db:dungeons/dungeon-seabound-shrine) (rare group); [Dragon Shrine](db:dungeons/dungeon-dragon-shrine) (rare group).\n\n**Quests and gifts**: Ethereal Fishing Line, Zofia Harbor (give Gossamer Hair), repeatable.\n\n**Random drop**: [Dagon](db:classes/class-dagon) 5%.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 8%, pots 7.8%, barrels 3.7%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+  },
+  {
+   "id": "item-yogurt",
+   "name": "Yogurt",
+   "type": "Food",
+   "effect": "Heals 20 HP. Takes off 10 fatigue. Taste: rich.",
+   "found": "**Pick up**: Desert Stronghold, war room; Grieth's Citadel, war room.\n\n**Quests and gifts**: A random gift from Craving Cute, Forest Village.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): barrels 31%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): crates 18%; [Duma Temple](db:dungeons/dungeon-duma-temple): pots 18%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 18%, pots 14%; and other places at lower odds."
+  },
+  {
+   "id": "item-medicinal-syrup",
+   "name": "Medicinal Syrup",
+   "type": "Food",
+   "effect": "Heals 40 HP. Takes off 40 fatigue. Taste: bitter.",
+   "found": "**Pick up**: Nuibaba's Abode, entrance.\n\n**Quests and gifts**: The Grand Duke of Dairy, Zofia Castle (give Blue Cheese). Secret Menu, Novis Greatport: 3 Mana Herbs each, no limit.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 8.3%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+  },
+  {
+   "id": "item-orange",
+   "name": "Orange",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Pick up**: Ram Village, Mycen's house ×2; Zofia Castle, balcony ×2; Zofia Harbor, entrance; Forest Village, entrance; Forest Village, house 1; Mountain Village, square; Mountain Village, house.\n\n**Carried on joining**: [Faye](db:units/unit-faye).\n\n**Breakables, chance each**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): crates 42%; [Duma Temple](db:dungeons/dungeon-duma-temple): crates 14%, pots 9.1%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 6.9%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; and other places at lower odds."
+  },
+  {
+   "id": "item-exotic-spice",
+   "name": "Exotic Spice",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 50 fatigue. Taste: delicacy.",
+   "found": "**Pick up**: Desaix's Fortress, war room.\n\n**Quests and gifts**: The Grand Duke of Dairy, Zofia Castle (give Pegasus Cheese). A Fishy Request, Zofia Harbor (give a Dagon Fillet).\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 0.76%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Desaix's Fortress, war room.\n\n**Sure drop from an enemy**: [The Last Bastion](db:maps/map-last-bastion).\n\n**Quests and gifts**: The Grand Duke of Dairy, Zofia Castle (give Pegasus Cheese). A Fishy Request, Zofia Harbor (give a Dagon Fillet).\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 0.76%."
+    }
+   }
+  },
+  {
+   "id": "item-sausage",
+   "name": "Sausage",
+   "type": "Food",
+   "effect": "Heals 30 HP. Takes off 20 fatigue. Taste: meat.",
+   "found": "**Pick up**: Novis Greatport, tavern.\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): crates 38%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 12%, pots 9.5%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 8%; [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 5.9%; and other places at lower odds."
+  },
+  {
+   "id": "item-dried-shieldfish",
+   "name": "Dried Shieldfish",
+   "type": "Food",
+   "effect": "Heals 30 HP. Takes off 20 fatigue. Taste: delicacy.",
+   "found": "**Pick up**: Novis Greatport, entrance; Novis Greatport, tavern.\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 15%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 14%; [Duma Temple](db:dungeons/dungeon-duma-temple): pots 9.1%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 7.7%, barrels 7.7%; and other places at lower odds."
+  },
+  {
+   "id": "item-carrot",
+   "name": "Carrot",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: coarse.",
+   "found": "**Pick up**: Ram Village, square.\n\n**Carried on joining**: [Tobin](db:units/unit-tobin).\n\n**Breakables, chance each**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): crates 42%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 17%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): pots 9.1%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 9.1%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 2.6%; and other places at lower odds."
+  },
+  {
+   "id": "item-butter",
+   "name": "Butter",
+   "type": "Food",
+   "effect": "Heals 20 HP. Takes off 10 fatigue. Taste: rich.",
+   "found": "**Pick up**: Novis Priory, entrance.\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): crates 29%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 18%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 12%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): crates 9.1%; [Duma Tower](db:dungeons/dungeon-duma-tower): crates 6.2%; and other places at lower odds."
+  },
+  {
+   "id": "item-honey",
+   "name": "Honey",
+   "type": "Food",
+   "effect": "Heals 30 HP. Takes off 20 fatigue. Taste: sweet.",
+   "found": "**Pick up**: Desaix's Fortress, entrance; Temple of Mila, entrance; [Temple of Mila](db:dungeons/dungeon-temple-of-mila), statue room.\n\n**Sure drop from an enemy**: [Forest Crossroads](db:maps/map-forest-crossroads).\n\n**Quests and gifts**: The Grand Duke of Dairy, Zofia Castle (give Holey Cheese). A random gift from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 43%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 12%, pots 9.5%; [Duma Tower](db:dungeons/dungeon-duma-tower): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; and other places at lower odds.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Desaix's Fortress, entrance; Temple of Mila, entrance; [Temple of Mila](db:dungeons/dungeon-temple-of-mila), statue room.\n\n**Quests and gifts**: The Grand Duke of Dairy, Zofia Castle (give Holey Cheese). A random gift from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 43%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 12%, pots 9.5%; [Duma Tower](db:dungeons/dungeon-duma-tower): pots 5.6%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; and other places at lower odds."
+    }
+   }
+  },
+  {
+   "id": "item-ham",
+   "name": "Ham",
+   "type": "Food",
+   "effect": "Heals 30 HP. Takes off 20 fatigue. Taste: meat.",
+   "found": "**Pick up**: Pirate Throne, entrance; Grieth's Citadel, war room.\n\n**Sure drop from an enemy**: [Archanea Seaway 2](db:maps/map-archanea-seaway-2).\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 14%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 12%, pots 9.5%; [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 7%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; and other places at lower odds.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Pirate Throne, entrance; Grieth's Citadel, war room.\n\n**Breakables, chance each**: [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 14%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 12%, pots 9.5%; [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 7%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.3%; and other places at lower odds."
+    }
+   }
+  },
+  {
+   "id": "item-bread",
+   "name": "Bread",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Pick up**: Sluice Gate, control room.\n\n**Sure drop from an enemy**: [Zofia Seaway 1](db:maps/map-zofia-seaway-1); [Northern Zofia](db:maps/map-northern-zofia).\n\n**Carried on joining**: [Kliff](db:units/unit-kliff).\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 18%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 17%; [Duma Temple](db:dungeons/dungeon-duma-temple): crates 14%; [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): crates 13%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 7.4%; and other places at lower odds.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Sluice Gate, control room.\n\n**Sure drop from an enemy**: [Zofia Seaway 1](db:maps/map-zofia-seaway-1).\n\n**Carried on joining**: [Kliff](db:units/unit-kliff).\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): barrels 18%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 17%; [Duma Temple](db:dungeons/dungeon-duma-temple): crates 14%; [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): crates 13%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 7.4%; and other places at lower odds."
+    }
+   }
+  },
+  {
+   "id": "item-leftover-bread",
+   "name": "Leftover Bread",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Sure drop from an enemy**: [Battle of Zofia Harbor](db:maps/map-battle-of-zofia-harbor) (add-on).\n\n**Quests and gifts**: A random gift from Craving Cute, Forest Village. What is left after eating Bread.\n\n**Breakables, chance each**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): crates 33%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 23%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): pots 12%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): crates 5.6%."
+  },
+  {
+   "id": "item-bread-piece",
+   "name": "Bread Piece",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: plain.",
+   "found": "**Quests and gifts**: What is left after eating Leftover Bread.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 7.2%; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): pots 4.3%."
+  },
+  {
+   "id": "item-hard-bread",
+   "name": "Hard Bread",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: coarse.",
+   "found": "**Pick up**: Ram Village, entrance; Southern Outpost, prison ×2; Desert Stronghold, prison.\n\n**Breakables, chance each**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): crates 33%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 28%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): crates 17%; [Duma Temple](db:dungeons/dungeon-duma-temple): crates 14%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): pots 5.9%."
+  },
+  {
+   "id": "item-dried-meat",
+   "name": "Dried Meat",
+   "type": "Food",
+   "effect": "Heals 20 HP. Takes off 10 fatigue. Taste: meat.",
+   "found": "**Pick up**: Pirate Throne, entrance; Desert Stronghold, war room; Desert Stronghold, prison.\n\n**Sure drop from an enemy**: [Pirate Throne](db:maps/map-pirate-throne); [Zofian Coast](db:maps/map-zofian-coast).\n\n**Quests and gifts**: A random gift from Craving Cute, Forest Village.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 18%; [Duma Temple](db:dungeons/dungeon-duma-temple): pots 18%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 15%, pots 14%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): crates 14%; and other places at lower odds.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Pirate Throne, entrance; Desert Stronghold, war room; Desert Stronghold, prison.\n\n**Quests and gifts**: A random gift from Craving Cute, Forest Village.\n\n**Breakables, chance each**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 18%; [Duma Temple](db:dungeons/dungeon-duma-temple): pots 18%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 15%, pots 14%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): crates 14%; and other places at lower odds."
+    }
+   }
+  },
+  {
+   "id": "item-raw-meat",
+   "name": "Raw Meat",
+   "type": "Food",
+   "effect": "Heals 20 HP. Takes off 20 fatigue. Taste: meat.",
+   "found": "**Breakables, chance each**: [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): crates 29%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 18%, crates 16%; [Duma Temple](db:dungeons/dungeon-duma-temple): pots 18%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 18%; and other places at lower odds."
+  },
+  {
+   "id": "item-mana-herbs",
+   "name": "Mana Herbs",
+   "type": "Food",
+   "effect": "Heals 20 HP. Takes off 10 fatigue. Taste: coarse.",
+   "found": "**Pick up**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine), statue room; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout), statue room; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine), statue room; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine), statue room; Sluice Gate, entrance; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), statue room; [Lost Treescape](db:dungeons/dungeon-lost-treescape), statue room; [Duma Tower](db:dungeons/dungeon-duma-tower), statue room; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), statue room; [Secret Shrine](db:dungeons/dungeon-secret-shrine), statue room; [Duma Temple](db:dungeons/dungeon-duma-temple), statue room.\n\n**Sure drop from an enemy**: [Rigel Falls](db:maps/map-rigel-falls); [Rigel Castle](db:maps/map-rigel-castle).\n\n**Carried on joining**: [Luthier](db:units/unit-luthier).\n\n**Random drop**: [Arcanist](db:classes/class-arcanist) 10%.\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): pots 31%, crates 27%; [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 25%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 24%, pots 18%; and other places at lower odds.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine), statue room; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout), statue room; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine), statue room; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine), statue room; Sluice Gate, entrance; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), statue room; [Lost Treescape](db:dungeons/dungeon-lost-treescape), statue room; [Duma Tower](db:dungeons/dungeon-duma-tower), statue room; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), statue room; [Secret Shrine](db:dungeons/dungeon-secret-shrine), statue room; [Duma Temple](db:dungeons/dungeon-duma-temple), statue room.\n\n**Sure drop from an enemy**: [Rigel Castle](db:maps/map-rigel-castle).\n\n**Carried on joining**: [Luthier](db:units/unit-luthier).\n\n**Random drop**: [Arcanist](db:classes/class-arcanist) 10%.\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): pots 31%, crates 27%; [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 25%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 24%, pots 18%; and other places at lower odds."
+    }
+   }
+  },
+  {
+   "id": "item-flour",
+   "name": "Flour",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: coarse.",
+   "found": "**Pick up**: Ram Village, entrance; Ram Village, square; Novis Priory, entrance; Novis Greatport, entrance ×2; Forest Village, square; Mountain Village, square; Desert Stronghold, war room; Rigelian Village, entrance.\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): crates 27%, pots 20%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 15%; [Duma Temple](db:dungeons/dungeon-duma-temple): barrels 13%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): crates 11%; and other places at lower odds."
+  },
+  {
+   "id": "item-holey-cheese",
+   "name": "Holey Cheese",
+   "type": "Food",
+   "effect": "Heals 10 HP. Takes off 10 fatigue. Taste: rich.",
+   "found": "**Pick up**: Southern Outpost, prison; Novis Greatport, tavern.\n\n**Carried on joining**: [Genny](db:units/unit-genny).\n\n**Quests and gifts**: Peace for the Departed, Novis Priory.\n\n**Breakables, chance each**: [Duma Tower](db:dungeons/dungeon-duma-tower): pots 22%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 16%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): pots 12%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): pots 9.1%; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 9.1%; and other places at lower odds."
+  },
+  {
+   "id": "item-blue-cheese",
+   "name": "Blue Cheese",
+   "type": "Food",
+   "effect": "Heals 40 HP. Takes off 20 fatigue. Taste: delicacy.",
+   "found": "**Pick up**: Zofia Castle, treasury; Nuibaba's Abode, cell 1.\n\n**Quests and gifts**: The Sommelier, Ram Village (give Ram Wine). A random gift from Craving Cute, Forest Village.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 9.6%, pots 9.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 0.66%."
+  },
+  {
+   "id": "item-sweet-cookie",
+   "name": "Sweet Cookie",
+   "type": "Food",
+   "effect": "Heals 30 HP. Takes off 20 fatigue. Taste: sweet.",
+   "found": "**Pick up**: Sage's Hamlet, hall.\n\n**Carried on joining**: [Mae](db:units/unit-mae).\n\n**Quests and gifts**: Sweet Treats, Zofia Harbor: Flour, Butter and Honey. A random gift from It's Oil Right, Sluice Gate.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): barrels 12%, pots 10%, crates 9.6%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): pots 9.1%; [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 1.6%; and other places at lower odds."
+  },
+  {
+   "id": "item-pegasus-cheese",
+   "name": "Pegasus Cheese",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. Spd +2 for good. Taste: rich.",
+   "found": "**Pick up**: Desaix's Fortress, war room; Grieth's Citadel, war room.\n\n**Sure drop from an enemy**: [Rigel Forest](db:maps/map-rigel-forest).\n\n**Quests and gifts**: Taken Treasure: Desaix's Vault, Zofia Castle (give the Rion Shield). A Dried Delicacy, Mountain Village (give Dried Shieldfish).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Desaix's Fortress, war room; Grieth's Citadel, war room.\n\n**Sure drop from an enemy**: [Rigel Forest](db:maps/map-rigel-forest); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Quests and gifts**: Taken Treasure: Desaix's Vault, Zofia Castle (give the Rion Shield). A Dried Delicacy, Mountain Village (give Dried Shieldfish)."
+    }
+   }
+  },
+  {
+   "id": "item-nectar",
+   "name": "Nectar",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. Lck +2 for good. Taste: sweet.",
+   "found": "**Chests**: [Secret Shrine](db:dungeons/dungeon-secret-shrine), back room.\n\n**Quests and gifts**: The Clumsy Cleric, Temple of Mila (give the Silver Platter). The Dram of the Gods, Sage's Hamlet, after the main story, repeatable.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Secret Shrine](db:dungeons/dungeon-secret-shrine), back room.\n\n**Sure drop from an enemy**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Quests and gifts**: The Clumsy Cleric, Temple of Mila (give the Silver Platter). The Dram of the Gods, Sage's Hamlet, after the main story, repeatable."
+    }
+   }
+  },
+  {
+   "id": "item-fruit-of-life",
+   "name": "Fruit of Life",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. HP +2 for good. Taste: sweet.",
+   "found": "**Sure drop from an enemy**: [Zofia Seaway 3](db:maps/map-zofia-seaway-3).\n\n**Quests and gifts**: The Wages of Sin, Ram Village. A random gift, once each, from Craving Cute (Forest Village) and It's Oil Right (Sluice Gate)."
+  },
+  {
+   "id": "item-ambrosia",
+   "name": "Ambrosia",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. Def +2 for good. Taste: rich.",
+   "found": "**Chests**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B9 chest room (second branch).\n\n**Pick up**: Sage's Hamlet, sage's house.\n\n**Sure drop from an enemy**: [Rigel Falls](db:maps/map-rigel-falls).\n\n**Quests and gifts**: A Dazzling Delicacy, Rigelian Village: Yogurt, Duma Moss and Orange, repeatable."
+  },
+  {
+   "id": "item-golden-apple",
+   "name": "Golden Apple",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. Gives 100 experience. Taste: sweet.",
+   "found": "**Pick up**: Pirate Throne, treasury.\n\n**Quests and gifts**: Taken Treasure: Grieth's Vault, Zofia Harbor (give the Fugue Shield)."
+  },
+  {
+   "id": "item-soma",
+   "name": "Soma",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. Atk +2 for good. Taste: sweet.",
+   "found": "**Pick up**: Sage's Hamlet, sage's house.\n\n**Sure drop from an enemy**: [Fear Mountain](db:maps/map-fear-mountain).",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Pick up**: Sage's Hamlet, sage's house.\n\n**Sure drop from an enemy**: [Fear Mountain](db:maps/map-fear-mountain); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth)."
+    }
+   }
+  },
+  {
+   "id": "item-nethergranate",
+   "name": "Nethergranate",
+   "type": "Food",
+   "effect": "Takes off 40 fatigue. Skl +2 for good. Taste: delicacy.",
+   "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), area 1.\n\n**Pick up**: Nuibaba's Abode, entrance.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), area 1.\n\n**Pick up**: Nuibaba's Abode, entrance.\n\n**Sure drop from an enemy**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth)."
+    }
+   }
+  },
+  {
+   "id": "item-gold-mark",
+   "name": "Gold Mark",
+   "type": "Money",
+   "effect": "Pays for forging rare weapons.",
+   "found": "**Chests**: [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine), area 2; [Secret Shrine](db:dungeons/dungeon-secret-shrine), back room; [Duma Temple](db:dungeons/dungeon-duma-temple), area 4.\n\n**Sure drop from an enemy**: [Grieth's Citadel](db:maps/map-grieths-citadel); [Dead Man's Mire](db:maps/map-dead-mans-mire); [Duma Gate](db:maps/map-duma-gate); [Nuibaba's Abode](db:maps/map-nuibabas-abode); [Rigel Plains](db:maps/map-rigel-plains); [Archanea Seaway 6](db:maps/map-archanea-seaway-6).\n\n**Quests and gifts**: Faraway Frontiers, Furia Harbor: 3 marks.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): grass 17%, barrels 0.83%, crates 0.63%, pots 0.47%; [Lost Treescape](db:dungeons/dungeon-lost-treescape): grass 0.4%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), back room; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine), area 2; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 4; [Duma Temple](db:dungeons/dungeon-duma-temple), area 4.\n\n**Pick up**: Novis Priory, entrance; Pirate Throne, treasury; Desaix's Fortress, war room; Temple of Mila, entrance; Temple of Mila, control room.\n\n**Sure drop from an enemy**: [Grieth's Citadel](db:maps/map-grieths-citadel); [Temple of Mila](db:maps/map-temple-of-mila); [Mire Boneyard](db:maps/map-mire-boneyard); [Duma Gate](db:maps/map-duma-gate); [Rigel Plains](db:maps/map-rigel-plains); [Archanea Seaway 6](db:maps/map-archanea-seaway-6); [Secret Shrine](db:dungeons/dungeon-secret-shrine).\n\n**Quests and gifts**: Faraway Frontiers, Furia Harbor: 3 marks.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): grass 17%, barrels 0.83%, crates 0.63%, pots 0.47%; [Lost Treescape](db:dungeons/dungeon-lost-treescape): grass 0.4%."
+    }
+   }
+  },
+  {
+   "id": "item-gold-purse",
+   "name": "Gold Purse",
+   "type": "Money",
+   "effect": "5 gold marks.",
+   "found": "**Chests**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B7 chest room.\n\n**Quests and gifts**: Mila's Bounty, add-on gift 3.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Secret Shrine](db:dungeons/dungeon-secret-shrine), back room; [Duma Tower](db:dungeons/dungeon-duma-tower), floor 2; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B7 chest room.\n\n**Sure drop from an enemy**: [Dead Man's Mire](db:maps/map-dead-mans-mire); [Nuibaba's Abode](db:maps/map-nuibabas-abode).\n\n**Quests and gifts**: Mila's Bounty, add-on gift 3."
+    }
+   }
+  },
+  {
+   "id": "item-silver-mark",
+   "name": "Silver Mark",
+   "type": "Money",
+   "effect": "Pays for forging.",
+   "found": "**Pick up**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine), area 1.\n\n**Quests and gifts**: Many quests pay in silver marks.\n\n**Breakables, chance each**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine): grass 100%; [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout): grass 100%; [Seabound Shrine](db:dungeons/dungeon-seabound-shrine): grass 100%; [Dragon Shrine](db:dungeons/dungeon-dragon-shrine): grass 100%; [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine): barrels 100%; and other places at lower odds."
+  },
+  {
+   "id": "item-silver-purse",
+   "name": "Silver Purse",
+   "type": "Money",
+   "effect": "20 silver marks.",
+   "found": "**Chests**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout), area 1.\n\n**Sure drop from an enemy**: [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine) (rare group); [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout) (rare group); [Seabound Shrine](db:dungeons/dungeon-seabound-shrine) (rare group); [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine) (rare group); [Dragon Shrine](db:dungeons/dungeon-dragon-shrine) (rare group); [Lost Treescape](db:dungeons/dungeon-lost-treescape) (rare group); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine) (rare group); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine); [Duma Tower](db:dungeons/dungeon-duma-tower) (rare group); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth); [Wretches and Riches](db:maps/map-wretches-and-riches) (add-on); [Wealth Before Health](db:maps/map-wealth-before-health) (add-on).\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 18%, crates 18%, barrels 15%; [Duma Tower](db:dungeons/dungeon-duma-tower): pots 13%, crates 13%.",
+   "variants": {
+    "mod:lunatic": {
+     "effect": "HP −4 while carried. 20 silver marks.",
+     "found": "**Chests**: [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout), area 1.\n\n**Sure drop from an enemy**: [Mountain Graveyard](db:maps/map-mountain-graveyard); [Mire Boneyard](db:maps/map-mire-boneyard); [Thieves' Shrine](db:dungeons/dungeon-thieves-shrine) (rare group); [Deliverance Hideout](db:dungeons/dungeon-deliverance-hideout) (rare group); [Seabound Shrine](db:dungeons/dungeon-seabound-shrine) (rare group); [Sylvan Shrine](db:dungeons/dungeon-sylvan-shrine) (rare group); [Dragon Shrine](db:dungeons/dungeon-dragon-shrine) (rare group); [Lost Treescape](db:dungeons/dungeon-lost-treescape) (rare group); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine) (rare group); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine); [Duma Tower](db:dungeons/dungeon-duma-tower) (rare group); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth); and 2 more.\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 18%, crates 18%, barrels 15%; [Duma Tower](db:dungeons/dungeon-duma-tower): pots 13%, crates 13%."
+    }
+   }
+  },
+  {
+   "id": "item-silver-purse-plus",
+   "name": "Silver Purse+",
+   "type": "Money",
+   "effect": "50 silver marks.",
+   "found": "**Chests**: [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 1.\n\n**Sure drop from an enemy**: [Forest Northside](db:maps/map-forest-northside); [Archanea Seaway 2](db:maps/map-archanea-seaway-2); [Lost Treescape](db:dungeons/dungeon-lost-treescape) (rare group); [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine) (rare group); [Secret Shrine](db:dungeons/dungeon-secret-shrine) (rare group); [Duma Tower](db:dungeons/dungeon-duma-tower) (rare group); [Duma Tower](db:dungeons/dungeon-duma-tower); [Duma Temple](db:dungeons/dungeon-duma-temple) (rare group); [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth); [Wretches and Riches](db:maps/map-wretches-and-riches) (add-on); [Wealth Before Health](db:maps/map-wealth-before-health) (add-on).\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): pots 17%, barrels 17%, crates 15%; [Duma Tower](db:dungeons/dungeon-duma-tower): crates 5%; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine): crates 4%."
+  },
+  {
+   "id": "item-silver-purse-plus-plus",
+   "name": "Silver Purse++",
+   "type": "Money",
+   "effect": "100 silver marks.",
+   "found": "**Chests**: [Duma Tower](db:dungeons/dungeon-duma-tower), floor 1.\n\n**Pick up**: Desaix's Fortress, war room; Grieth's Citadel, entrance.\n\n**Sure drop from an enemy**: [Sluice Gate](db:maps/map-sluice-gate); [Rigel Falls](db:maps/map-rigel-falls); [Archanea Seaway 6](db:maps/map-archanea-seaway-6).\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 6.4%, pots 5.2%, barrels 4.1%.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Duma Tower](db:dungeons/dungeon-duma-tower), floor 1.\n\n**Pick up**: Desaix's Fortress, war room; Grieth's Citadel, entrance.\n\n**Sure drop from an enemy**: [Grieth's Citadel](db:maps/map-grieths-citadel); [Sluice Gate](db:maps/map-sluice-gate); [Rigel Falls](db:maps/map-rigel-falls); [Archanea Seaway 6](db:maps/map-archanea-seaway-6); [Secret Shrine](db:dungeons/dungeon-secret-shrine).\n\n**Breakables, chance each**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth): crates 6.4%, pots 5.2%, barrels 4.1%."
+    }
+   }
+  },
+  {
+   "id": "item-cell-key",
+   "name": "Cell Key",
+   "type": "Other",
+   "effect": "Opens the cell in Desert Stronghold.",
+   "found": "**Sure drop from an enemy**: [Desert Stronghold](db:maps/map-desert-stronghold)."
+  },
+  {
+   "id": "item-memory-prism",
+   "name": "Memory Prism",
+   "type": "Key item",
+   "effect": "Opens a short memory scene. No use in battle.",
+   "found": "**Pick up**: [Seabound Shrine](db:dungeons/dungeon-seabound-shrine), statue room; Duma Temple, passage; [Duma Temple](db:dungeons/dungeon-duma-temple), area 3; Rigel Castle, giant door; Sage's Hamlet, sage's house; Grieth's Citadel, entrance; Rigelian Village, entrance; Zofia Castle, balcony; Forest Village, house 2; [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B10 gate."
+  },
+  {
+   "id": "item-cog",
+   "name": "Cog",
+   "type": "Key item",
+   "effect": "Nine of them finish A Few Gears Short at Novis Priory.",
+   "found": "**Chests**: [Dragon Shrine](db:dungeons/dungeon-dragon-shrine), back room; [Fear Mountain Shrine](db:dungeons/dungeon-fear-mountain-shrine), area 4; [Duma Tower](db:dungeons/dungeon-duma-tower), floor 2.\n\n**Pick up**: Novis Priory, entrance; Pirate Throne, treasury; Desaix's Fortress, war room; Temple of Mila, entrance; Temple of Mila, control room.\n\n**Quests and gifts**: A random gift, once, from Craving Cute, Forest Village.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Quests and gifts**: A random gift, once, from Craving Cute, Forest Village."
+    }
+   }
+  },
+  {
+   "id": "item-milas-turnwheel",
+   "name": "Mila's Turnwheel",
+   "type": "Key item",
+   "effect": "A story item. It replays Memory Prisms.",
+   "found": "**Quests and gifts**: Alm: Thieves' Shrine, from Silque. Celica: Novis Priory statue."
+  },
+  {
+   "id": "item-venin-sword",
+   "name": "Venin Sword",
+   "type": "Sword",
+   "mt": 1,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "effect": "Poisons on a hit.",
+   "found": "**Forged from**: [Rusted Sword](db:items/item-rusted-sword) (cleaned, 20 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 10,
+     "hit": 100,
+     "crit": 25
+    }
+   }
+  },
+  {
+   "id": "item-venin-lance",
+   "name": "Venin Lance",
+   "type": "Lance",
+   "mt": 1,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "effect": "Poisons on a hit.",
+   "found": "**Forged from**: [Rusted Lance](db:items/item-rusted-lance) (cleaned, 20 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 13,
+     "hit": 95,
+     "crit": 20
+    }
+   }
+  },
+  {
+   "id": "item-venin-bow",
+   "name": "Venin Bow",
+   "type": "Bow",
+   "mt": 1,
+   "hit": 60,
+   "crit": 0,
+   "wt": 1,
+   "range": "1–3",
+   "effect": "Poisons on a hit.",
+   "found": "**Forged from**: [Rusted Bow](db:items/item-rusted-bow) (cleaned, 20 silver).",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 12,
+     "hit": 80,
+     "crit": 10
+    }
+   }
+  },
+  {
+   "id": "item-venin-axe",
+   "name": "Venin Axe",
+   "type": "Axe",
+   "mt": 1,
+   "hit": 80,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "effect": "Poisons on a hit. Only enemies carry it.",
+   "found": "Not for you: it never drops.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 15,
+     "crit": 40,
+     "effect": "Poisons on a hit.",
+     "found": "**Sure drop from an enemy**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth)."
+    }
+   }
+  },
+  {
+   "id": "item-sages-shield",
+   "name": "Sage's Shield",
+   "firstSeen": "071-thabes-1",
+   "type": "Shield",
+   "wt": 2,
+   "effect": "Def +5, Res +5 while carried. Heals the holder 5 HP a turn.",
+   "found": "**Quests and gifts**: Thabes Labyrinth, B5 gate: on the altar behind the guards."
+  },
+  {
+   "id": "item-boots",
+   "name": "Boots",
+   "type": "Other",
+   "effect": "Mov +1 for good. One use.",
+   "found": "**Chests**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B4 chest room.\n\n**Quests and gifts**: Mila's Bounty, add-on gift 1.",
+   "variants": {
+    "mod:lunatic": {
+     "found": "**Chests**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth), B4 chest room.\n\n**Sure drop from an enemy**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).\n\n**Quests and gifts**: Mila's Bounty, add-on gift 1."
+    }
+   }
+  },
+  {
+   "id": "item-aquarius-shard",
+   "name": "Aquarius Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Atk +15%, Skl +15%, Spd +10%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-pisces-shard",
+   "name": "Pisces Shard",
+   "type": "Other",
+   "effect": "Growths while carried: HP +10%, Lck +10%, Def +10%, Res +2%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-aries-shard",
+   "name": "Aries Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Lck +40%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-taurus-shard",
+   "name": "Taurus Shard",
+   "type": "Other",
+   "effect": "Growths while carried: HP +5%, Atk +5%, Skl +5%, Spd +5%, Lck +5%, Def +5%, Res +2%.",
+   "found": "**Quests and gifts**: Mila's Bounty, add-on gift 3.\n\n**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-gemini-shard",
+   "name": "Gemini Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Atk +25%, Skl −5%, Def +20%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-cancer-shard",
+   "name": "Cancer Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Atk −10%, Def +50%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-leo-shard",
+   "name": "Leo Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Atk +50%, Def −10%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-virgo-shard",
+   "name": "Virgo Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Atk +10%, Skl +10%, Def −10%, Res +5%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-libra-shard",
+   "name": "Libra Shard",
+   "type": "Other",
+   "effect": "Growths while carried: HP −10%, Atk +5%, Skl +5%, Spd +40%, Lck +10%, Res −2%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-scorpio-shard",
+   "name": "Scorpio Shard",
+   "type": "Other",
+   "effect": "Growths while carried: Atk +20%, Skl +20%, Spd +10%, Lck −10%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-sagittarius-shard",
+   "name": "Sagittarius Shard",
+   "type": "Other",
+   "effect": "Growths while carried: HP −10%, Skl +40%, Spd +10%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-capricorn-shard",
+   "name": "Capricorn Shard",
+   "type": "Other",
+   "effect": "Growths while carried: HP +20%, Atk +15%, Skl +5%, Spd −10%, Def +10%.",
+   "found": "**Breakables, chance each**: [Inner Sanctum](db:dungeons/dungeon-inner-sanctum) (add-on): pots 2.6%; [Astral Temple](db:dungeons/dungeon-astral-temple) (add-on): pots 1.6%."
+  },
+  {
+   "id": "item-star-jacinth",
+   "name": "Star Jacinth",
+   "firstSeen": "070-star-jacinth",
+   "type": "Other",
+   "effect": "Growths while carried: HP +30%, Atk +30%, Skl +30%, Spd +30%, Lck +30%, Def +30%, Res +5%. Carry it while levelling.",
+   "found": "**Quests and gifts**: The hermit at the Inner Sanctum entrance: all 12 Astral Shards and a Black Pearl. Repeatable."
+  },
+  {
+   "id": "item-fernands-lance",
+   "name": "Fernand's Lance",
+   "firstSeen": "065-deliverance-1",
+   "type": "Lance",
+   "mt": 3,
+   "hit": 90,
+   "crit": 0,
+   "wt": 1,
+   "range": "1",
+   "arts": "[Longearche](db:arts/art-longearche) (20 fights), [Penetrate](db:arts/art-penetrate) (10 fights), [Windsweep](db:arts/art-windsweep) (25 fights).",
+   "forge": [
+    "1★ 30 silver: might +1",
+    "2★ 70 silver: might +2",
+    "3★ 120 silver: might +2, crit +5",
+    "4★ 1 gold: might +3, crit +5",
+    "5★ 2 gold: might +6, crit +15"
+   ],
+   "found": "**Quests and gifts**: Battle of Zofia Harbor (add-on map): all five of your units survive.",
+   "variants": {
+    "mod:lunatic": {
+     "mt": 6,
+     "crit": 5,
+     "arts": "[Longearche](db:arts/art-longearche) (20 fights), [Subdue](db:arts/art-subdue) (5 fights), [Death Blow](db:arts/art-death-blow) (20 fights).",
+     "forge": [
+      "1★ 50 silver: might +1",
+      "2★ 100 silver: might +2, hit +5, crit +5",
+      "3★ 50 silver: might +3, hit +10, crit +10",
+      "4★ 150 silver: might +4, hit +20, crit +15",
+      "5★ 25 silver and 1 gold: might +6, hit +30, crit +20"
+     ],
+     "found": "**Sure drop from an enemy**: [Duma Temple, Berkut](db:maps/map-berkut).\n\n**Quests and gifts**: Battle of Zofia Harbor (add-on map): all five of your units survive.",
+     "effect": "Avoid +5. Enemy crit chance −5."
+    }
+   }
+  },
+  {
+   "id": "item-pythons-bow",
+   "name": "Python's Bow",
+   "firstSeen": "065-deliverance-1",
+   "type": "Bow",
+   "mt": 2,
+   "hit": 80,
+   "crit": 0,
+   "wt": 3,
+   "range": "2–3",
+   "effect": "Triple might against fliers.",
+   "arts": "[Curved Shot](db:arts/art-curved-shot) (15 fights), [Heavy Draw](db:arts/art-heavy-draw) (20 fights), [Encloser](db:arts/art-encloser) (20 fights).",
+   "forge": [
+    "1★ 40 silver: might +1",
+    "2★ 90 silver: might +2",
+    "3★ 150 silver: might +3, crit +5",
+    "4★ 2 gold: might +5, crit +10",
+    "5★ 2 gold: might +7, crit +20"
+   ],
+   "found": "**Quests and gifts**: Outpost Rescue (add-on map): save all three soldiers."
+  },
+  {
+   "id": "item-clairs-lance",
+   "name": "Clair's Lance",
+   "firstSeen": "066-deliverance-2",
+   "type": "Lance",
+   "mt": 2,
+   "hit": 90,
+   "crit": 0,
+   "wt": 0,
+   "range": "1",
+   "effect": "Res +5 while carried. Triple might against Terrors.",
+   "arts": "[Mistdancer](db:arts/art-mistdancer) (20 fights).",
+   "forge": [
+    "1★ 1 gold: might +1",
+    "2★ 1 gold: might +2",
+    "3★ 1 gold: might +3",
+    "4★ 2 gold: might +5, weight −1, hit +10"
+   ],
+   "found": "**Quests and gifts**: Flight from the Ruins (add-on map)."
+  },
+  {
+   "id": "item-clives-lance",
+   "name": "Clive's Lance",
+   "firstSeen": "066-deliverance-2",
+   "type": "Lance",
+   "mt": 5,
+   "hit": 80,
+   "crit": 0,
+   "wt": 2,
+   "range": "1",
+   "arts": "[Wrath Strike](db:arts/art-wrath-strike) (10 fights), [Armorcrush](db:arts/art-armorcrush) (15 fights), [Lunge](db:arts/art-lunge) (10 fights).",
+   "forge": [
+    "1★ 50 silver: might +1",
+    "2★ 120 silver: might +2",
+    "3★ 200 silver: might +3",
+    "4★ 1 gold: might +4",
+    "5★ 2 gold: might +5, hit +5",
+    "6★ 3 gold: might +8, hit +10"
+   ],
+   "found": "**Quests and gifts**: Siege of Zofia Castle (add-on map): all seven survive."
+  },
+  {
+   "id": "item-lukass-shield",
+   "name": "Lukas's Shield",
+   "firstSeen": "066-deliverance-2",
+   "type": "Shield",
+   "wt": 3,
+   "effect": "Def +5 while carried.",
+   "arts": "[Swap](db:arts/art-swap) (5 fights), [Shove](db:arts/art-shove) (10 fights), [Defensive](db:arts/art-defensive) (15 fights).",
+   "found": "**Quests and gifts**: Siege of Zofia Castle (add-on map): all seven survive."
+  },
+  {
+   "id": "item-trainees-lance",
+   "name": "Trainee's Lance",
+   "type": "Lance",
+   "mt": 2,
+   "hit": 100,
+   "crit": 0,
+   "wt": 0,
+   "range": "1",
+   "arts": "[Solo Triangle Atk.](db:arts/art-solo-triangle-atk) (20 fights).",
+   "forge": [
+    "1★ 20 silver: might +1",
+    "2★ 50 silver: might +2",
+    "3★ 90 silver: might +2, hit +10",
+    "4★ 140 silver: might +3, hit +10",
+    "5★ 1 gold: might +6, hit +20"
+   ],
+   "found": "**Carried on joining**: [Emma](db:units/unit-emma)."
+  },
+  {
+   "id": "item-wayward-lance",
+   "name": "Wayward Lance",
+   "type": "Lance",
+   "mt": 3,
+   "hit": 70,
+   "crit": 20,
+   "wt": 2,
+   "range": "1",
+   "arts": "[Heaven or Hell](db:arts/art-heaven-or-hell) (20 fights).",
+   "forge": [
+    "1★ 30 silver: might +1",
+    "2★ 70 silver: might +2",
+    "3★ 120 silver: might +3",
+    "4★ 180 silver: might +4",
+    "5★ 2 gold: might +7, weight −1, crit +10"
+   ],
+   "found": "**Carried on joining**: [Randal](db:units/unit-randal)."
+  },
+  {
+   "id": "item-warriors-sword",
+   "name": "Warrior's Sword",
+   "type": "Sword",
+   "mt": 6,
+   "hit": 80,
+   "crit": 20,
+   "wt": 2,
+   "range": "1",
+   "arts": "[Armor Disruptor](db:arts/art-armor-disruptor) (15 fights).",
+   "forge": [
+    "1★ 30 silver: might +1",
+    "2★ 70 silver: might +1, hit +5",
+    "3★ 120 silver: might +2, hit +5",
+    "4★ 2 gold: might +4, hit +20"
+   ],
+   "found": "**Carried on joining**: [Yuzu](db:units/unit-yuzu)."
+  },
+  {
+   "id": "item-pitchfork",
+   "name": "Pitchfork",
+   "type": "Other",
+   "effect": "One use. Turns anyone except Alm and Celica back into a Villager, so they can pick a new class line.",
+   "found": "**Quests and gifts**: Mila's Bounty, add-on gifts 2, 4 and 5: three in total."
+  },
+  {
+   "id": "item-talisman",
+   "name": "Talisman",
+   "type": "Other",
+   "effect": "Res +3 for good. One use.",
+   "found": "**Quests and gifts**: Mila's Bounty, add-on gift 5."
+  },
+  {
+   "id": "item-glaive",
+   "name": "Glaive",
+   "type": "Lance",
+   "mt": 18,
+   "hit": 80,
+   "crit": 25,
+   "wt": 3,
+   "range": "1",
+   "effect": "Lck +7 while carried. Triple might against mounted units. Triple might against fliers. Can stun the target on a hit. Heals the holder 5 HP a turn.",
+   "arts": "[Destreza](db:arts/art-destreza) (20 fights), [Archballista](db:arts/art-archballista) (25 fights).",
+   "forge": [
+    "1★ 100 silver: might +1, hit +5",
+    "2★ 75 silver and 1 gold: might +3, hit +15",
+    "3★ 125 silver and 2 gold: might +3, weight −1, hit +20, crit +5"
+   ],
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-golden-shortbow",
+   "name": "Golden Shortbow",
+   "type": "Bow",
+   "mt": 25,
+   "hit": 60,
+   "crit": 50,
+   "wt": 8,
+   "range": "1–2",
+   "effect": "Res +10 while carried. Triple might against fliers. Heals the holder 5 HP a turn.",
+   "arts": "[Ward Arrow](db:arts/art-ward-arrow) (25 fights).",
+   "forge": [
+    "1★ 75 silver and 1 gold: might +2, weight −1, hit +5, crit +5",
+    "2★ 100 silver and 2 gold: might +4, weight −4, hit −5, crit +15"
+   ],
+   "found": "**Random drop**: [Bow Knight](db:classes/class-bow-knight) 0.1 to 0.3%.",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-golden-sword",
+   "name": "Golden Sword",
+   "type": "Sword",
+   "mt": 9,
+   "hit": 85,
+   "crit": 40,
+   "wt": 0,
+   "range": "1",
+   "effect": "Lck +5, Res +5 while carried.",
+   "arts": "[Mistdancer](db:arts/art-mistdancer) (20 fights), [Hexblade](db:arts/art-hexblade) (15 fights).",
+   "forge": [
+    "1★ 50 silver: hit +10",
+    "2★ 125 silver: might +1, hit +15, crit +5",
+    "3★ 200 silver: might +2, hit +25, crit +10"
+   ],
+   "found": "**Random drop**: [Dread Fighter](db:classes/class-dread-fighter) 0.1 to 0.3%.",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-tizona",
+   "name": "Tizona",
+   "type": "Sword",
+   "mt": 22,
+   "hit": 65,
+   "crit": 40,
+   "wt": 6,
+   "range": "1",
+   "effect": "Can finish the last boss.",
+   "arts": "[Double Lion](db:arts/art-double-lion) (20 fights), [Windsweep](db:arts/art-windsweep) (25 fights).",
+   "forge": [
+    "1★ 100 silver and 2 gold: might +2, weight −2, hit +5"
+   ],
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-ancient-blade",
+   "name": "Ancient Blade",
+   "type": "Sword",
+   "mt": 14,
+   "hit": 80,
+   "crit": 15,
+   "wt": 4,
+   "range": "1",
+   "effect": "Atk +3, Skl +10, Res +7 while carried.",
+   "arts": "[Duelist Sword](db:arts/art-duelist-sword) (20 fights), [Roundhouse](db:arts/art-roundhouse) (20 fights).",
+   "forge": [
+    "1★ 100 silver: might +1, hit +5, crit +5",
+    "2★ 75 silver and 1 gold: might +3, weight −2, hit +10, crit +15"
+   ],
+   "found": "**Random drop**: [Bonewalker](db:classes/class-bonewalker), 0.1 to 0.2%.",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-dumas-shield",
+   "name": "Duma's Shield",
+   "type": "Shield",
+   "wt": 5,
+   "effect": "Atk +4, Def +2 while carried.",
+   "arts": "[Pavise](db:arts/art-pavise) (20 fights).",
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth](db:dungeons/dungeon-thabes-labyrinth).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-milas-ring",
+   "name": "Mila's Ring",
+   "type": "Ring",
+   "effect": "Critical hits never land on the wearer. Heals the holder 5 HP a turn.",
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-trebuchet",
+   "name": "Trebuchet",
+   "type": "Bow",
+   "mt": 11,
+   "hit": 85,
+   "crit": 20,
+   "wt": 8,
+   "range": "1–5",
+   "effect": "Skl +10 while carried. Triple might against fliers. Heals the holder 5 HP a turn.",
+   "arts": "[Hailstorm](db:arts/art-hailstorm) (4 fights).",
+   "forge": [
+    "1★ 3 gold: might +1, weight −2, hit +10"
+   ],
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-trident",
+   "name": "Trident",
+   "type": "Lance",
+   "mt": 17,
+   "hit": 85,
+   "crit": 15,
+   "wt": 6,
+   "range": "1",
+   "arts": "[Leonine Poise](db:arts/art-leonine-poise) (25 fights).",
+   "forge": [
+    "1★ 2 gold: might +2, weight −3, hit +10, crit +5"
+   ],
+   "becomes": "[Gradivus](db:items/item-gradivus) at 3★ for 5 gold.",
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-the-end",
+   "name": "The End",
+   "type": "Other",
+   "effect": "Def +5, Res +5 while carried.",
+   "found": "**Sure drop from an enemy**: [Thabes Labyrinth, last hall](db:maps/map-the-creation).",
+   "when": "mod:lunatic"
+  },
+  {
+   "id": "item-great-axe",
+   "name": "Great Axe",
+   "type": "Axe",
+   "mt": 50,
+   "hit": 85,
+   "crit": 30,
+   "wt": 3,
+   "range": "1",
+   "effect": "Only enemies carry it.",
+   "found": "Not for you: it never drops.",
+   "when": "mod:lunatic"
+  }
+ ]
+}

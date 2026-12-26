@@ -15,7 +15,7 @@ Read from the owner's own files on 2026-12-25. Tools and dumps are private in `s
 
 | ID | Data | Check | Result |
 |---|---|---|---|
-| DAT-10 | Enemy placement, levels and stats on Hard | Wiki Hard tables | 769 of 809 enemies match exactly. The rest are monsters summoned during battle, wiki tabs with the wrong label, and a few values one point apart |
+| DAT-10 | Enemy placement, levels and stats on Hard | Wiki Hard tables | 797 of 843 enemies match exactly (769 of 809 before the last pages were added). The rest are monsters summoned during battle, wiki tabs with the wrong label, and a few values one point apart |
 | DAT-11 | Character base stats, growths and caps | Serenes Forest | 151 rows match, none differ |
 | DAT-12 | Class base stats | Serenes Forest | All 49 base-game classes match. The ten DLC classes come from DAT-03 and are listed separately |
 | DAT-13 | Weapons, magic, shields and rings | Serenes Forest | 153 of 156 rows match. Three rusted or cursed items differ only in how the site lays them out |

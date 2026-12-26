@@ -68,6 +68,8 @@ Maps with ten places: Alm, Lukas, Gray, Python, Silque, Faye, Mathilda, Clive or
 | Duma Temple experience 2 | Alm 2 |
 | Thabes: B3, B4, B6, B9 | Alm first, Celica second |
 
+Mod only, four drinks each: Dragon Shrine Defence: Celica 2, Saber 2. Fear Mountain Skill: Alm 2, Python 2. Secret Shrine Luck: Alm 4.
+
 Resurrection springs are never used.
 
 ## Permanent food and boosters
@@ -108,17 +110,19 @@ Quests and Gourmand come first: one of each food must be eaten once.
 | Steel Shield (Sonya) | joins with it | Valbar |
 | Ladyblade | Duma Tower | Celica only after Ragnarok Omega is learned |
 
+**With the mod** both Ridersbanes become Rhomphaias +3 (035, 043/055): no second Ridersbane star before that. The ten for Duma Temple have Zeke or Forsyth (whoever knows Knightkneeler) instead of Clive; Mathilda is a Skogul and Alm a Conqueror from 058, Lukas a Spartan. The idol and treasure room of Fear Mountain Shrine wait until after the training pages of Act 6 (080 sends the player to 064). Until then: no Hexlock Shield, Blessed Shield, Blessed Bow, Speed Ring, Duma's Lance or Skill spring. Two Rhomphaias +3 (250 silver, 4 gold each) carry Rigel Castle.
+
 ## Gold and silver
 
 - 30 gold must be held at once for one accolade, in Act 6. Before the ending spend at most: Beloved Zofia 1, Ridersbane 2, Royal Sword 1. Original: sell one Exotic Spice only if short in Act 6.
 - Silver, Alm: keep 30 for Alessio's ring; Ridersbane +1 (50); Steel Bow for Python (from Outpost drop) then Silver Bow (15 + 100), Killer Bow (15 + 100) by Act 4.
 - Silver, Celica: dagger, Leon's bow to Silver (15 + 100) and Killer Bow (15 + 100) by the hamlet; Saber's sword.
-- **Five Steel Lances** for The Merchant of Death: leave the one in Zofia Castle's Great Hall for Celica, Citadel entrance, any drops; make the rest from Iron Lances (10 silver, then 50). Alm's Forest Village parcel fills a gap.
+- **Five Steel Lances** for The Merchant of Death: leave the one in Zofia Castle's Great Hall for Celica, Desert Stronghold (not the Citadel entrance), any drops; make the rest from Iron Lances (10 silver, then 50). Alm's Forest Village parcel fills a gap.
 
 ## Parcels
 
-- Celica, Mountain Village: Rion Shield. Hamlet, three: the two Dragon Scales; Hexlock Shield back (original) or Mage Ring stays.
-- Alm, Forest Village: Steel Lance if Celica is short, else Blessed Ring. Nuibaba's Abode, three: Hexlock Shield (original), Duma's Lance for Palla, a spare healing ring.
+- Celica, Mountain Village: Rion Shield. Hamlet, up to three: Hexlock Shield back (original); the Mage Ring stays. Dragon Scales need no parcel: The Unbreakable Shield finishes in Act 6 (exactly four scales: temple, Dolth or the mod's Boneyard dragon, It's Oil Right gift, Archanea Seaway 4).
+- Alm, Forest Village: **a Steel Lance, both setups** (phase 023; collected in 028/029). Nuibaba's Abode, three: Hexlock Shield (original), Duma's Lance for Palla, a spare healing ring.
 
 ## Levels to expect
 
@@ -126,7 +130,7 @@ Original: `stages-*.md`, "Party on arrival". Mod: `mods.md` section 13. They are
 
 ## Final battle
 
-Three Nosferatu users: Silque, Tatiana, Genny (Faye fourth). Alm holds Falchion. Celica holds Beloved Zofia or the Ladyblade.
+Only Clerics and Saints learn Nosferatu (Mae and Delthea do NOT get it as Priestesses: their Priestess list has Recover, Seraphim, Silence or Rewarp). It does Attack minus 20 to Duma (mod: minus 35), so healers barely scratch him. **Alm finishes him alone:** 28 Attack in the original, 40 or more with the mod. Alm holds Falchion. Celica holds Beloved Zofia or the Ladyblade.
 
 ## The final ten (Act 6)
 

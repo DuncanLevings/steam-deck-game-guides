@@ -292,7 +292,8 @@
    "priority": "required",
    "flags": "missable, original only",
    "items": [
-    "item-dracoshield"
+    "item-dracoshield",
+    "acc-zofias-champion"
    ]
   },
   {
@@ -301,7 +302,8 @@
    "priority": "required",
    "flags": "mod only",
    "items": [
-    "item-dracoshield"
+    "item-dracoshield",
+    "acc-zofias-champion"
    ]
   }
  ],
@@ -391,9 +393,7 @@
    "kind": "collect",
    "priority": "required",
    "flags": "",
-   "items": [
-    "q-14-secret-menu"
-   ]
+   "items": []
   },
   {
    "id": "011-seaways-1-clear-seaway-1",
@@ -530,9 +530,7 @@
    "kind": "boss",
    "priority": "required",
    "flags": "",
-   "items": [
-    "acc-zofias-champion"
-   ]
+   "items": []
   },
   {
    "id": "016-zofia-harbor-last-check-before-act-3",
@@ -940,6 +938,13 @@
    "priority": "required",
    "flags": "missable, whole phase vanilla",
    "items": []
+  },
+  {
+   "id": "028-desert-north-collect-alms-parcel",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "added",
+   "items": []
   }
  ],
  "029-desert-south": [
@@ -949,9 +954,23 @@
    "priority": "required",
    "flags": "missable, whole phase mod:lunatic",
    "items": []
+  },
+  {
+   "id": "029-desert-south-collect-alms-parcel",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "added",
+   "items": []
   }
  ],
  "030-grieths-citadel": [
+  {
+   "id": "030-grieths-citadel-level-before-grieth",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "mod only",
+   "items": []
+  },
   {
    "id": "030-grieths-citadel-prepare-with-atlas-already-spoken-to",
    "kind": "prep",
@@ -1011,7 +1030,6 @@
    "flags": "",
    "items": [
     "q-25-taken-treasure-grieths-vault",
-    "q-04-sweet-treats",
     "q-29-memories-of-a-father",
     "q-33-the-stolen-icon"
    ]
@@ -1077,8 +1095,15 @@
    "kind": "collect",
    "priority": "required",
    "flags": "",
+   "items": []
+  },
+  {
+   "id": "033-temple-of-mila-finish-sweet-treats",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
    "items": [
-    "q-31-mythic-medicine"
+    "q-04-sweet-treats"
    ]
   }
  ],
@@ -1538,7 +1563,8 @@
    "flags": "",
    "items": [
     "acc-renowned-knight",
-    "acc-renowned-general"
+    "acc-renowned-general",
+    "acc-armistice"
    ]
   },
   {
@@ -1566,7 +1592,6 @@
    "priority": "required",
    "flags": "missable",
    "items": [
-    "q-15-the-unbreakable-shield",
     "q-17-a-dazzling-delicacy"
    ]
   },
@@ -1687,7 +1712,6 @@
    "priority": "required",
    "flags": "",
    "items": [
-    "acc-armistice",
     "acc-humanitys-genesis",
     "acc-cherisher-of-life",
     "acc-valentias-conqueror",
@@ -1777,6 +1801,32 @@
    "items": [
     "acc-unbreakable-bonds"
    ]
+  },
+  {
+   "id": "064-leftover-quests-finish-the-unbreakable-shield",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "added",
+   "items": [
+    "q-15-the-unbreakable-shield"
+   ]
+  },
+  {
+   "id": "064-leftover-quests-finish-secret-menu-and-mythic-medicine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "added",
+   "items": [
+    "q-14-secret-menu",
+    "q-31-mythic-medicine"
+   ]
+  },
+  {
+   "id": "064-leftover-quests-clear-fear-mountain-shrine",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "mod only",
+   "items": []
   }
  ],
  "065-deliverance-1": [

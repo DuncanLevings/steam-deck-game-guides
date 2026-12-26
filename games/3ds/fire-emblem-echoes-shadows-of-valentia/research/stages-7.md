@@ -340,7 +340,7 @@ Leave Knights and Barons **out** of the south-east. The swamp costs them two ste
 | Upheaval | All | 8 to 18 to **everybody**, never kills [W][G] | - | He glows at the start of our turn, it strikes at the start of the next enemy phase. He does nothing else then [W] |
 
 - **Movement** [D script]. He stands still and only strikes and summons. The script checks him at the start of each enemy phase: once his HP is below the full 200 he starts to walk at the nearest unit, 3 tiles a turn. **So nobody touches Duma until everything else is dead or far away.**
-- He gets back 5 HP a turn. **At 52 HP or less on Hard he also gets back 40 at the start of the enemy phase** [W], [G] says much the same. Not checked in the code.
+- He gets back 5 HP a turn. If he starts his turn below 20 HP he gets back 40 instead (code-answers 13; two guides say 52, which is the limit for other weapons).
 - His HP bar shows question marks above 52.
 - No status works on him: Medusa, Silence, Encloser and the like are useless.
 - **The last 52 HP fall only to Falchion or Nosferatu** (they have Deicide) [D][W]. Everyone else does nothing.

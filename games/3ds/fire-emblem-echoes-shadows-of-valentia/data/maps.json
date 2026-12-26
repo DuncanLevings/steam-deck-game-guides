@@ -1,0 +1,1358 @@
+{
+ "id": "maps",
+ "entries": [
+  {
+   "id": "map-prologue",
+   "name": "Prologue",
+   "firstSeen": "001-prologue",
+   "win": "Defeat every enemy.",
+   "lose": "Alm or Celica falls.",
+   "bring": "Seven fixed units: Alm, Celica, Gray, Tobin, Kliff, Faye and Mycen.",
+   "enemies": "5 in all: [Cavalier](db:classes/class-cavalier) ×2 (Lv 1), [Soldier](db:classes/class-soldier) ×2 (Lv 1), [Paladin](db:classes/class-paladin) (Lv 1).",
+   "bosses": "**Slayde** ([Paladin](db:classes/class-paladin)) Lv 1: HP 28 · Atk 10 · Skl 4 · Spd 7 · Lck 0 · Def 7 · Res 5.",
+   "reinforcements": "None.",
+   "terrain": "Graves give +60 avoid.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "5 in all: [Cavalier](db:classes/class-cavalier) ×2 (Lv 15), [Soldier](db:classes/class-soldier) ×2 (Lv 15), [Paladin](db:classes/class-paladin) (Lv 20).",
+     "bosses": "**Slayde** ([Paladin](db:classes/class-paladin)) Lv 20: HP 52 · Atk 25 · Skl 18 · Spd 21 · Lck 18 · Def 21 · Res 15."
+    }
+   }
+  },
+  {
+   "id": "map-ram-woods",
+   "name": "Ram Woods",
+   "firstSeen": "002-ram-woods",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 5.",
+   "enemies": "6 in all: [Brigand](db:classes/class-brigand) ×6 (Lv 1).",
+   "reinforcements": "None.",
+   "terrain": "Forest gives cover. A supplies tile on your side heals.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "6 in all: [Brigand](db:classes/class-brigand) ×6 (Lv 3)."
+    }
+   }
+  },
+  {
+   "id": "map-fleecers-forest",
+   "name": "Fleecer's Forest",
+   "firstSeen": "002-ram-woods",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 9.",
+   "enemies": "8 in all: [Brigand](db:classes/class-brigand) ×7 (Lv 1–3), [Archer](db:classes/class-archer) (Lv 1).",
+   "bosses": "**Brigand** Lv 3: HP 28 · Atk 8 · Skl 2 · Spd 3 · Lck 0 · Def 3 · Res 0.",
+   "reinforcements": "None.",
+   "terrain": "Forest with two supplies tiles that heal.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "8 in all: [Brigand](db:classes/class-brigand) ×7 (Lv 3–9), [Archer](db:classes/class-archer) (Lv 3).",
+     "bosses": "**Brigand** Lv 9: HP 36 · Atk 11 · Skl 4 · Spd 6 · Lck 2 · Def 5 · Res 2."
+    }
+   }
+  },
+  {
+   "id": "map-thieves-shrine",
+   "name": "Thieves' Shrine (boss battle)",
+   "firstSeen": "003-thieves-shrine",
+   "win": "Defeat the boss.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 5.",
+   "enemies": "7 in all: [Brigand](db:classes/class-brigand) ×6 (Lv 1–6), [Archer](db:classes/class-archer) (Lv 3).",
+   "bosses": "**Brigand Boss** ([Brigand](db:classes/class-brigand)) Lv 6: HP 34 · Atk 10 · Skl 3 · Spd 4 · Lck 0 · Def 4 · Res 0. [Ram Wine](db:items/item-ram-wine) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Ram Wine](db:items/item-ram-wine) (Brigand Boss).",
+   "terrain": "Rocks split the hall into lanes.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. All enemies return.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "7 in all: [Brigand](db:classes/class-brigand) ×6 (Lv 4–13), [Archer](db:classes/class-archer) (Lv 6).",
+     "bosses": "**Brigand Boss** ([Brigand](db:classes/class-brigand)) Lv 13: HP 42 · Atk 13 · Skl 6 · Spd 7 · Lck 4 · Def 7 · Res 6. [Ram Wine](db:items/item-ram-wine) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-ram-valley",
+   "name": "Ram Valley",
+   "firstSeen": "004-ram-valley",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 6.",
+   "enemies": "11 in all: [Brigand](db:classes/class-brigand) ×8 (Lv 1–6), [Archer](db:classes/class-archer) ×2 (Lv 1–3), [Mercenary](db:classes/class-mercenary) (Lv 6).",
+   "bosses": "**Brigand** Lv 6: HP 32 · Atk 9 · Skl 3 · Spd 4 · Lck 0 · Def 4 · Res 1.",
+   "reinforcements": "None.",
+   "sure": "[Leather Shield](db:items/item-leather-shield) (Mercenary).",
+   "terrain": "One road through the mountains. Few units can fight at once.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "12 in all: [Brigand](db:classes/class-brigand) ×9 (Lv 3–10), [Archer](db:classes/class-archer) ×2 (Lv 4–7), [Mercenary](db:classes/class-mercenary) (Lv 12).",
+     "bosses": "**Brigand** Lv 10: HP 37 · Atk 11 · Skl 5 · Spd 6 · Lck 2 · Def 6 · Res 2."
+    }
+   }
+  },
+  {
+   "id": "map-southern-outpost",
+   "name": "Southern Outpost",
+   "firstSeen": "005-southern-outpost",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 6.",
+   "enemies": "8 in all: [Soldier](db:classes/class-soldier) ×6 (Lv 2–5), [Archer](db:classes/class-archer) ×2 (Lv 3).",
+   "bosses": "**Soldier** Lv 5: HP 31 · Atk 12 · Skl 3 · Spd 5 · Lck 0 · Def 7 · Res 0.",
+   "reinforcements": "None.",
+   "sure": "[Steel Bow](db:items/item-steel-bow) (Archer).",
+   "terrain": "Fort floor gives 20 avoid. One corridor leads in.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "8 in all: [Soldier](db:classes/class-soldier) ×6 (Lv 4–10), [Archer](db:classes/class-archer) ×2 (Lv 5–6).",
+     "bosses": "None."
+    }
+   }
+  },
+  {
+   "id": "map-southern-zofia-1",
+   "name": "Southern Zofia 1",
+   "firstSeen": "006-southern-zofia",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 7.",
+   "enemies": "10 in all: [Soldier](db:classes/class-soldier) ×7 (Lv 2–6), [Cavalier](db:classes/class-cavalier) ×2 (Lv 2), [Archer](db:classes/class-archer) (Lv 3).",
+   "bosses": "**Soldier** Lv 6: HP 32 · Atk 13 · Skl 4 · Spd 6 · Lck 0 · Def 8 · Res 0.",
+   "reinforcements": "None.",
+   "terrain": "Open plain. Healing tiles sit walled in at the sides.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Soldier](db:classes/class-soldier) ×7 (Lv 6–13), [Cavalier](db:classes/class-cavalier) ×2 (Lv 7), [Archer](db:classes/class-archer) (Lv 8).",
+     "bosses": "**Soldier** Lv 13: HP 41 · Atk 18 · Skl 7 · Spd 7 · Lck 6 · Def 13 · Res 4. [Steel Lance](db:items/item-steel-lance) (sure drop).",
+     "sure": "[Steel Lance](db:items/item-steel-lance) (Soldier)."
+    }
+   }
+  },
+  {
+   "id": "map-southern-zofia-2",
+   "name": "Southern Zofia 2",
+   "firstSeen": "006-southern-zofia",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 7.",
+   "enemies": "8 in all: [Cavalier](db:classes/class-cavalier) ×8 (Lv 2–6).",
+   "bosses": "**Cavalier** Lv 6: HP 30 · Atk 12 · Skl 6 · Spd 8 · Lck 0 · Def 8 · Res 2.",
+   "reinforcements": "None.",
+   "terrain": "A river with one bridge.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "8 in all: [Cavalier](db:classes/class-cavalier) ×8 (Lv 7–14).",
+     "bosses": "**Cavalier** Lv 14: HP 40 · Atk 16 · Skl 10 · Spd 12 · Lck 11 · Def 12 · Res 7. [Iron Lance](db:items/item-iron-lance)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-gate",
+   "name": "Zofia Gate",
+   "firstSeen": "008-zofia-gate",
+   "win": "Defeat every enemy. It also ends when a boss has left and nobody else remains.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 10.",
+   "enemies": "19 in all: [Archer](db:classes/class-archer) ×8 (Lv 3–5), [Cavalier](db:classes/class-cavalier) ×6 (Lv 5), [Baron](db:classes/class-baron) (Lv 5), [Arcanist](db:classes/class-arcanist) (Lv 3), [Knight](db:classes/class-knight) (Lv 3), [Soldier](db:classes/class-soldier) (Lv 5), [Paladin](db:classes/class-paladin) (Lv 3).",
+   "bosses": "**Desaix** ([Baron](db:classes/class-baron)) Lv 5: HP 47 · Atk 24 · Skl 8 · Spd 5 · Lck 0 · Def 20 · Res 7. [Dracoshield](db:items/item-dracoshield) (sure drop).\n\n**Slayde** ([Paladin](db:classes/class-paladin)) Lv 3: HP 30 · Atk 13 · Skl 6 · Spd 9 · Lck 0 · Def 9 · Res 5.",
+   "reinforcements": "Slayde's group stands on the map from turn 1. If Slayde dies, Desaix leaves and takes the Dracoshield with him.",
+   "sure": "[Dracoshield](db:items/item-dracoshield) (Desaix).",
+   "terrain": "A river with two bridges. The west door opens only from the inside.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "19 in all: [Archer](db:classes/class-archer) ×8 (Lv 9–15), [Cavalier](db:classes/class-cavalier) ×6 (Lv 16), [Baron](db:classes/class-baron) (Lv 9), [Arcanist](db:classes/class-arcanist) (Lv 8), [Knight](db:classes/class-knight) (Lv 8), [Soldier](db:classes/class-soldier) (Lv 13), [Paladin](db:classes/class-paladin) (Lv 11).",
+     "bosses": "**Desaix** ([Baron](db:classes/class-baron)) Lv 9: HP 52 · Atk 37 · Skl 20 · Spd 13 · Lck 17 · Def 34 · Res 17. [Dracoshield](db:items/item-dracoshield) (sure drop).\n\n**Slayde** ([Paladin](db:classes/class-paladin)) Lv 11: HP 40 · Atk 20 · Skl 13 · Spd 16 · Lck 18 · Def 16 · Res 13. [Iron Lance](db:items/item-iron-lance) (sure drop).",
+     "sure": "[Dracoshield](db:items/item-dracoshield) (Desaix), [Steel Lance](db:items/item-steel-lance) (Knight), [Iron Lance](db:items/item-iron-lance) (Slayde)."
+    }
+   }
+  },
+  {
+   "id": "map-novis-cemetery",
+   "name": "Novis Cemetery",
+   "firstSeen": "010-novis",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 3.",
+   "enemies": "9 in all: [Revenant](db:classes/class-revenant) ×9 (Lv 1–5).",
+   "reinforcements": "None.",
+   "random": "[Rusted Shield](db:items/item-rusted-shield) (Steel Shield) from Revenant 0.25%.",
+   "terrain": "Graves give +60 avoid, forest +40. This battle can be fought again.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Revenant](db:classes/class-revenant) ×9 (Lv 4–8)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-seaway-1",
+   "name": "Zofia Seaway 1",
+   "firstSeen": "011-seaways-1",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 4.",
+   "enemies": "8 in all: [Brigand](db:classes/class-brigand) ×8 (Lv 1–3).",
+   "bosses": "**Brigand** Lv 3: HP 28 · Atk 8 · Skl 2 · Spd 3 · Lck 0 · Def 3 · Res 0. [Bread](db:items/item-bread) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Bread](db:items/item-bread) (Brigand).",
+   "terrain": "Two ships joined by a bridge one tile wide.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "8 in all: [Brigand](db:classes/class-brigand) ×8 (Lv 3–7).",
+     "bosses": "**Brigand** Lv 7: HP 33 · Atk 10 · Skl 3 · Spd 5 · Lck 2 · Def 4 · Res 2. [Bread](db:items/item-bread) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-seaway-2",
+   "name": "Zofia Seaway 2",
+   "firstSeen": "011-seaways-1",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 4.",
+   "enemies": "11 in all: [Brigand](db:classes/class-brigand) ×9 (Lv 1–5), [Mercenary](db:classes/class-mercenary) (Lv 5), [Archer](db:classes/class-archer) (Lv 1).",
+   "bosses": "**Brigand** Lv 5: HP 31 · Atk 9 · Skl 3 · Spd 4 · Lck 0 · Def 4 · Res 0. [Wine](db:items/item-wine) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Wine](db:items/item-wine) (Brigand), [Leather Shield](db:items/item-leather-shield) (Mercenary).",
+   "terrain": "Two ships joined by two bridges.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "11 in all: [Brigand](db:classes/class-brigand) ×9 (Lv 4–10), [Mercenary](db:classes/class-mercenary) (Lv 10), [Archer](db:classes/class-archer) (Lv 3).",
+     "bosses": "**Brigand** Lv 10: HP 37 · Atk 11 · Skl 5 · Spd 6 · Lck 2 · Def 6 · Res 2. [Wine](db:items/item-wine) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-pirate-throne",
+   "name": "Pirate Throne",
+   "firstSeen": "012-pirate-throne",
+   "win": "Defeat Barth.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 4.",
+   "enemies": "14 in all: [Brigand](db:classes/class-brigand) ×13 (Lv 1–15), [Archer](db:classes/class-archer) (Lv 1).",
+   "bosses": "**Barth** ([Brigand](db:classes/class-brigand)) Lv 15: HP 43 · Atk 13 · Skl 7 · Spd 8 · Lck 0 · Def 8 · Res 1. [Dried Meat](db:items/item-dried-meat) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Dried Meat](db:items/item-dried-meat) (Barth).",
+   "terrain": "[Valbar](db:units/unit-valbar), [Kamui](db:units/unit-kamui) and [Leon](db:units/unit-leon) fight as green allies. Each must live to join.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "14 in all: [Brigand](db:classes/class-brigand) ×13 (Lv 7–20), [Archer](db:classes/class-archer) (Lv 5).",
+     "bosses": "**Barth** ([Brigand](db:classes/class-brigand)) Lv 20: HP 49 · Atk 16 · Skl 9 · Spd 11 · Lck 4 · Def 10 · Res 5. [Splitting Axe](db:items/item-splitting-axe) (sure drop).",
+     "sure": "[Splitting Axe](db:items/item-splitting-axe) (Barth), [Iron Bow](db:items/item-iron-bow) (Archer)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-seaway-3",
+   "name": "Zofia Seaway 3",
+   "firstSeen": "013-seaway-3",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 7.",
+   "enemies": "1 in all: [Cantor](db:classes/class-cantor) (Lv 5).",
+   "bosses": "**Cantor** Lv 5: HP 36 · Atk 14 · Skl 10 · Spd 9 · Lck 0 · Def 8 · Res 9. [Fruit of Life](db:items/item-fruit-of-life) (sure drop).",
+   "reinforcements": "The Cantor calls Revenants. They vanish when he dies.",
+   "sure": "[Fruit of Life](db:items/item-fruit-of-life) (Cantor).",
+   "terrain": "Two ships. A healing tile helps the Cantor.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "1 in all: [Cantor](db:classes/class-cantor) (Lv 12).",
+     "bosses": "**Cantor** Lv 12: HP 45 · Atk 19 · Skl 12 · Spd 10 · Lck 7 · Def 9 · Res 15. [Fruit of Life](db:items/item-fruit-of-life) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-beast-hunt",
+   "name": "Beast Hunt (Seabound Shrine)",
+   "firstSeen": "013-seaway-3",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 7.",
+   "enemies": "2 in all: [Necrodragon](db:classes/class-necrodragon) ×2 (Lv 3).",
+   "bosses": "**Necrodragon** Lv 3: HP 42 · Atk 16 · Skl 2 · Spd 6 · Lck 0 · Def 13 · Res 12. [Blessed Ring](db:items/item-blessed-ring) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Blessed Ring](db:items/item-blessed-ring) (Necrodragon).",
+   "terrain": "Optional battle beside the shrine.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "2 in all: [Necrodragon](db:classes/class-necrodragon) ×2 (Lv 6–8).",
+     "bosses": "**Necrodragon** Lv 8: HP 48 · Atk 20 · Skl 4 · Spd 8 · Lck 7 · Def 17 · Res 15. [Blessed Ring](db:items/item-blessed-ring) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-seaway-4",
+   "name": "Zofia Seaway 4",
+   "firstSeen": "015-seaways-4",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 7.",
+   "enemies": "10 in all: [Mercenary](db:classes/class-mercenary) ×4 (Lv 3–7), [Brigand](db:classes/class-brigand) ×4 (Lv 3), [Archer](db:classes/class-archer) ×2 (Lv 3).",
+   "bosses": "**Mercenary** Lv 7: HP 31 · Atk 11 · Skl 11 · Spd 13 · Lck 0 · Def 7 · Res 1. [Iron Sword](db:items/item-iron-sword).",
+   "reinforcements": "None.",
+   "terrain": "Two ships joined by one bridge.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Mercenary](db:classes/class-mercenary) ×4 (Lv 13–20), [Brigand](db:classes/class-brigand) ×4 (Lv 18), [Archer](db:classes/class-archer) ×2 (Lv 15).",
+     "bosses": "**Mercenary** Lv 20: HP 47 · Atk 16 · Skl 20 · Spd 22 · Lck 12 · Def 12 · Res 10. [Steel Sword](db:items/item-steel-sword) (sure drop).",
+     "sure": "[Steel Sword](db:items/item-steel-sword) (Mercenary)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-seaway-5",
+   "name": "Zofia Seaway 5",
+   "firstSeen": "015-seaways-4",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 7.",
+   "enemies": "7 in all: [Arcanist](db:classes/class-arcanist) ×7 (Lv 1–5).",
+   "bosses": "**Arcanist** Lv 5: HP 32 · Atk 10 · Skl 5 · Spd 6 · Lck 0 · Def 7 · Res 8.",
+   "reinforcements": "None.",
+   "terrain": "Two ships joined by two bridges.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "7 in all: [Arcanist](db:classes/class-arcanist) ×7 (Lv 7–10).",
+     "bosses": "**Arcanist** Lv 10: HP 37 · Atk 13 · Skl 8 · Spd 8 · Lck 6 · Def 10 · Res 12."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-castle",
+   "name": "Zofia Castle",
+   "firstSeen": "016-zofia-harbor",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Only Celica and Saber. The Masked Knight helps as a green ally. There is no preparation screen.",
+   "enemies": "5 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 3), [Cantor](db:classes/class-cantor) (Lv 3).",
+   "reinforcements": "None.",
+   "terrain": "A river with two bridges.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "5 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 12), [Cantor](db:classes/class-cantor) (Lv 17)."
+    }
+   }
+  },
+  {
+   "id": "map-zofian-coast",
+   "name": "Zofian Coast",
+   "firstSeen": "017-zofian-coast",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 7. Four more if you own the add-on units.",
+   "enemies": "18 in all: [Brigand](db:classes/class-brigand) ×15 (Lv 5–15), [Mercenary](db:classes/class-mercenary) ×2 (Lv 5–7), [Archer](db:classes/class-archer) (Lv 7).",
+   "bosses": "**Garth** ([Brigand](db:classes/class-brigand)) Lv 15: HP 43 · Atk 13 · Skl 7 · Spd 8 · Lck 0 · Def 8 · Res 1. [Dried Meat](db:items/item-dried-meat) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Dried Meat](db:items/item-dried-meat) (Garth).",
+   "terrain": "Rivers split the beach. [Palla](db:units/unit-palla) and [Catria](db:units/unit-catria) fight as green allies. Both must live to join.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "18 in all: [Brigand](db:classes/class-brigand) ×15 (Lv 16–32), [Mercenary](db:classes/class-mercenary) ×2 (Lv 17), [Archer](db:classes/class-archer) (Lv 14).",
+     "bosses": "**Garth** ([Brigand](db:classes/class-brigand)) Lv 32: HP 52 · Atk 21 · Skl 13 · Spd 16 · Lck 6 · Def 14 · Res 8. [Splitting Axe](db:items/item-splitting-axe) (sure drop).",
+     "sure": "[Splitting Axe](db:items/item-splitting-axe) (Garth), [Rapier](db:items/item-rapier) (Mercenary)."
+    }
+   }
+  },
+  {
+   "id": "map-mountain-graveyard",
+   "name": "Mountain Graveyard",
+   "firstSeen": "018-mountain-village",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 9. Four more if you own the add-on units.",
+   "enemies": "One of 5 groups, picked at random.\n\n**Group 1**: 7 in all. [Revenant](db:classes/class-revenant) ×7 (Lv 8–12).\n\n**Group 2**: 10 in all. [Revenant](db:classes/class-revenant) ×7 (Lv 8–12), [Entombed](db:classes/class-entombed) ×3 (Lv 1).\n\n**Group 3**: 10 in all. [Bonewalker](db:classes/class-bonewalker) ×10 (Lv 10).\n\n**Group 4**: 10 in all. [Bonewalker](db:classes/class-bonewalker) ×5 (Lv 10), [Revenant](db:classes/class-revenant) ×3 (Lv 12), [Gargoyle](db:classes/class-gargoyle) ×2 (Lv 5).\n\n**Group 5**: 10 in all. [Gargoyle](db:classes/class-gargoyle) ×7 (Lv 3), [Bonewalker](db:classes/class-bonewalker) ×3 (Lv 5).",
+   "reinforcements": "None.",
+   "sure": "[Red Tricorn](db:items/item-red-tricorn) (Revenant), [Duma Carving](db:items/item-duma-carving) (Revenant).",
+   "quest": "Revenant Lv 1, drops [Red Tricorn](db:items/item-red-tricorn). Revenant Lv 1, drops [Duma Carving](db:items/item-duma-carving).",
+   "random": "[Bonewalker Oil](db:items/item-bonewalker-oil) from Bonewalker 3%; [Rusted Shield](db:items/item-rusted-shield) (Steel Shield) from Revenant 0.5%; [Rusted Shield](db:items/item-rusted-shield) (Steel Shield) from Revenant 0.25%.",
+   "terrain": "Graves give +60 avoid. This battle can be fought again.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "One of 5 groups, picked at random.\n\n**Group 1**: 7 in all. [Revenant](db:classes/class-revenant) ×7 (Lv 27).\n\n**Group 2**: 10 in all. [Revenant](db:classes/class-revenant) ×7 (Lv 27), [Entombed](db:classes/class-entombed) ×3 (Lv 20).\n\n**Group 3**: 10 in all. [Bonewalker](db:classes/class-bonewalker) ×10 (Lv 20).\n\n**Group 4**: 10 in all. [Bonewalker](db:classes/class-bonewalker) ×5 (Lv 25), [Revenant](db:classes/class-revenant) ×3 (Lv 36), [Gargoyle](db:classes/class-gargoyle) ×2 (Lv 26).\n\n**Group 5**: 10 in all. [Gargoyle](db:classes/class-gargoyle) ×7 (Lv 22), [Bonewalker](db:classes/class-bonewalker) ×3 (Lv 21).",
+     "sure": "[Silver Purse](db:items/item-silver-purse) (Entombed) ×2, [Lightning Sword](db:items/item-lightning-sword) (Bonewalker), [Brave Sword](db:items/item-brave-sword) (Bonewalker), [Red Tricorn](db:items/item-red-tricorn) (Revenant), [Duma Carving](db:items/item-duma-carving) (Revenant).",
+     "quest": "Revenant Lv 40, drops [Red Tricorn](db:items/item-red-tricorn). Revenant Lv 40, drops [Duma Carving](db:items/item-duma-carving)."
+    }
+   }
+  },
+  {
+   "id": "map-desert-stronghold",
+   "name": "Desert Stronghold",
+   "firstSeen": "019-desert-stronghold",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 10. Four more if you own the add-on units.",
+   "enemies": "16 in all: [Archer](db:classes/class-archer) ×8 (Lv 7), [Mercenary](db:classes/class-mercenary) ×4 (Lv 8), [Sniper](db:classes/class-sniper) ×2 (Lv 3–6), [Arcanist](db:classes/class-arcanist) ×2 (Lv 8).",
+   "bosses": "**Wolff** ([Sniper](db:classes/class-sniper)) Lv 6: HP 36 · Atk 15 · Skl 9 · Spd 8 · Lck 0 · Def 8 · Res 2. [Steel Bow](db:items/item-steel-bow).",
+   "reinforcements": "None.",
+   "sure": "[Drinking Water](db:items/item-drinking-water) (Mercenary), [Cell Key](db:items/item-cell-key) (Mercenary).",
+   "terrain": "Sand slows riders most. Fliers cross it freely. One stair leads up.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "16 in all: [Archer](db:classes/class-archer) ×8 (Lv 20), [Mercenary](db:classes/class-mercenary) ×4 (Lv 20), [Sniper](db:classes/class-sniper) ×2 (Lv 10–15), [Arcanist](db:classes/class-arcanist) ×2 (Lv 23).",
+     "bosses": "**Wolff** ([Sniper](db:classes/class-sniper)) Lv 15: HP 47 · Atk 23 · Skl 25 · Spd 14 · Lck 17 · Def 14 · Res 10. [Steel Bow](db:items/item-steel-bow) (sure drop).",
+     "sure": "[Steel Bow](db:items/item-steel-bow) (Wolff), [Lightning Sword](db:items/item-lightning-sword) (Mercenary), [Drinking Water](db:items/item-drinking-water) (Mercenary), [Cell Key](db:items/item-cell-key) (Mercenary), [Coral Ring](db:items/item-coral-ring) (Arcanist)."
+    }
+   }
+  },
+  {
+   "id": "map-northern-desert",
+   "name": "Northern Desert",
+   "firstSeen": "028-desert-north",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 10. Four more if you own the add-on units.",
+   "enemies": "10 in all: [Mercenary](db:classes/class-mercenary) ×7 (Lv 10–12), [Myrmidon](db:classes/class-myrmidon) ×3 (Lv 5–12).",
+   "bosses": "**Deen** ([Myrmidon](db:classes/class-myrmidon)) Lv 12: HP 38 · Atk 17 · Skl 21 · Spd 21 · Lck 6 · Def 11 · Res 4. [Brave Sword](db:items/item-brave-sword) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Brave Sword](db:items/item-brave-sword) (Deen).",
+   "terrain": "Open sand. Winning here closes Southern Desert, and with it Sonya.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Myrmidon](db:classes/class-myrmidon) ×8 (Lv 19–20), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 14–15).",
+     "bosses": "**Deen** ([Myrmidon](db:classes/class-myrmidon)) Lv 20: HP 52 · Atk 31 · Skl 39 · Spd 36 · Lck 19 · Def 26 · Res 24. [Brave Sword](db:items/item-brave-sword) (sure drop).",
+     "sure": "[Brave Sword](db:items/item-brave-sword) (Deen), [Ilwoon](db:items/item-ilwoon) (Dread Fighter)."
+    }
+   }
+  },
+  {
+   "id": "map-southern-desert",
+   "name": "Southern Desert",
+   "firstSeen": "029-desert-south",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 11. Four more if you own the add-on units.",
+   "enemies": "10 in all: [Witch](db:classes/class-witch) ×9 (Lv 5–7), [Mage](db:classes/class-mage) (Lv 10).",
+   "bosses": "**Sonya** ([Mage](db:classes/class-mage)) Lv 10: HP 30 · Atk 16 · Skl 14 · Spd 15 · Lck 4 · Def 8 · Res 14. [Steel Shield](db:items/item-steel-shield).",
+   "reinforcements": "None.",
+   "terrain": "Open sand. Winning here closes Northern Desert, and with it Deen.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Witch](db:classes/class-witch) ×9 (Lv 12–20), [Mage](db:classes/class-mage) (Lv 20).",
+     "bosses": "**Sonya** ([Mage](db:classes/class-mage)) Lv 20: HP 42 · Atk 22 · Skl 19 · Spd 21 · Lck 13 · Def 13 · Res 23. [Silver Shield](db:items/item-silver-shield) (sure drop).",
+     "sure": "[Silver Shield](db:items/item-silver-shield) (Sonya), [Iron Shield](db:items/item-iron-shield) (Witch)."
+    }
+   }
+  },
+  {
+   "id": "map-grieths-citadel",
+   "name": "Grieth's Citadel",
+   "firstSeen": "030-grieths-citadel",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Up to 20 units.",
+   "enemies": "20 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 5), [Myrmidon](db:classes/class-myrmidon) ×4 (Lv 3–5), [Sniper](db:classes/class-sniper) ×3 (Lv 3–5), [Witch](db:classes/class-witch) ×3 (Lv 5), [Mercenary](db:classes/class-mercenary) ×2 (Lv 7), [Brigand](db:classes/class-brigand) ×2 (Lv 10), [Dread Fighter](db:classes/class-dread-fighter) (Lv 5), [Cantor](db:classes/class-cantor) (Lv 5).",
+   "bosses": "**Grieth** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 5: HP 39 · Atk 17 · Skl 18 · Spd 20 · Lck 0 · Def 12 · Res 6. [Gold Mark](db:items/item-gold-mark) (sure drop).",
+   "reinforcements": "A Cantor calls Bonewalkers for as long as he lives.",
+   "sure": "[Gold Mark](db:items/item-gold-mark) (Grieth).",
+   "terrain": "A walled fort in the sand.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 17–24), [Myrmidon](db:classes/class-myrmidon) ×4 (Lv 20), [Sniper](db:classes/class-sniper) ×3 (Lv 16), [Witch](db:classes/class-witch) ×3 (Lv 19), [Mercenary](db:classes/class-mercenary) ×2 (Lv 20), [Brigand](db:classes/class-brigand) ×2 (Lv 35), [Dread Fighter](db:classes/class-dread-fighter) (Lv 13), [Cantor](db:classes/class-cantor) (Lv 24).",
+     "bosses": "**Grieth** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 13: HP 47 · Atk 30 · Skl 33 · Spd 33 · Lck 27 · Def 25 · Res 26. [Mercurius](db:items/item-mercurius) (sure drop).",
+     "sure": "[Mercurius](db:items/item-mercurius) (Grieth), [Gold Mark](db:items/item-gold-mark) (Cantor), [Silver Purse++](db:items/item-silver-purse-plus-plus) (Arcanist), [Steel Bow](db:items/item-steel-bow) (Sniper)."
+    }
+   }
+  },
+  {
+   "id": "map-valley-approach",
+   "name": "Valley Approach",
+   "firstSeen": "032-dragon-shrine",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 13. Four more if you own the add-on units.",
+   "enemies": "9 in all: [Myrmidon](db:classes/class-myrmidon) ×2 (Lv 5–12), [Mercenary](db:classes/class-mercenary) ×2 (Lv 7), [Witch](db:classes/class-witch) ×2 (Lv 7), [Arcanist](db:classes/class-arcanist) ×2 (Lv 5), [Archer](db:classes/class-archer) (Lv 7).",
+   "bosses": "**Blake** ([Myrmidon](db:classes/class-myrmidon)) Lv 12: HP 40 · Atk 17 · Skl 17 · Spd 20 · Lck 0 · Def 11 · Res 6. [Shadow Sword](db:items/item-shadow-sword) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Shadow Sword](db:items/item-shadow-sword) (Blake).",
+   "terrain": "A narrow valley. Witches can appear next to anyone from turn 1.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Myrmidon](db:classes/class-myrmidon) ×2 (Lv 19–20), [Mercenary](db:classes/class-mercenary) ×2 (Lv 20), [Witch](db:classes/class-witch) ×2 (Lv 24), [Arcanist](db:classes/class-arcanist) ×2 (Lv 24), [Archer](db:classes/class-archer) (Lv 20).",
+     "bosses": "**Blake** ([Myrmidon](db:classes/class-myrmidon)) Lv 20: HP 52 · Atk 26 · Skl 28 · Spd 29 · Lck 24 · Def 25 · Res 24. [Shadow Sword](db:items/item-shadow-sword) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-temple-of-mila",
+   "name": "Temple of Mila",
+   "firstSeen": "033-temple-of-mila",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 13. Four more if you own the add-on units.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×6 (Lv 12), [Sniper](db:classes/class-sniper) ×3 (Lv 5), [Cantor](db:classes/class-cantor) (Lv 15).",
+   "bosses": "**Mikhail** ([Cantor](db:classes/class-cantor)) Lv 15: HP 47 · Atk 19 · Skl 14 · Spd 14 · Lck 0 · Def 12 · Res 9.",
+   "reinforcements": "Mikhail calls Gargoyles, which fly over the wall.",
+   "terrain": "Walls protect the boss. Healing tiles stand beside him.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×6 (Lv 25–35), [Sniper](db:classes/class-sniper) ×3 (Lv 20), [Cantor](db:classes/class-cantor) (Lv 30).",
+     "bosses": "**Mikhail** ([Cantor](db:classes/class-cantor)) Lv 30: HP 52 · Atk 29 · Skl 20 · Spd 16 · Lck 13 · Def 15 · Res 24. [Mage Ring](db:items/item-mage-ring) (sure drop).",
+     "sure": "[Mage Ring](db:items/item-mage-ring) (Mikhail), [Killer Bow](db:items/item-killer-bow) (Sniper), [Gold Mark](db:items/item-gold-mark) (Arcanist)."
+    }
+   }
+  },
+  {
+   "id": "map-northern-zofia",
+   "name": "Northern Zofia",
+   "firstSeen": "022-northern-zofia",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 10.",
+   "enemies": "15 in all: [Cavalier](db:classes/class-cavalier) ×4 (Lv 3–7), [Knight](db:classes/class-knight) ×3 (Lv 3–8), [Soldier](db:classes/class-soldier) ×3 (Lv 5), [Witch](db:classes/class-witch) ×2 (Lv 3), [Archer](db:classes/class-archer) ×2 (Lv 3), [Arcanist](db:classes/class-arcanist) (Lv 3).",
+   "bosses": "**Zakson** ([Knight](db:classes/class-knight)) Lv 8: HP 42 · Atk 20 · Skl 6 · Spd 5 · Lck 0 · Def 16 · Res 1. [Javelin](db:items/item-javelin).\n\n**Fernand** ([Cavalier](db:classes/class-cavalier)) Lv 7: HP 27 · Atk 11 · Skl 8 · Spd 8 · Lck 2 · Def 7 · Res 5. [Bread](db:items/item-bread) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Bread](db:items/item-bread) (Fernand).",
+   "terrain": "A river with one bridge.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "15 in all: [Cavalier](db:classes/class-cavalier) ×4 (Lv 12–20), [Knight](db:classes/class-knight) ×3 (Lv 7–13), [Soldier](db:classes/class-soldier) ×3 (Lv 13–14), [Witch](db:classes/class-witch) ×2 (Lv 12), [Archer](db:classes/class-archer) ×2 (Lv 9), [Arcanist](db:classes/class-arcanist) (Lv 12).",
+     "bosses": "**Zakson** ([Knight](db:classes/class-knight)) Lv 13: HP 49 · Atk 29 · Skl 11 · Spd 7 · Lck 15 · Def 25 · Res 8. [Javelin](db:items/item-javelin) (sure drop).\n\n**Fernand** ([Cavalier](db:classes/class-cavalier)) Lv 20: HP 45 · Atk 19 · Skl 16 · Spd 16 · Lck 10 · Def 15 · Res 13. [Fernand's Lance](db:items/item-fernands-lance).",
+     "sure": "[Javelin](db:items/item-javelin) (Zakson), [Iron Lance](db:items/item-iron-lance) (Soldier)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-forest-1",
+   "name": "Zofia Forest 1",
+   "firstSeen": "022-northern-zofia",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 10.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×10 (Lv 3–10).",
+   "bosses": "**Arcanist** Lv 10: HP 37 · Atk 12 · Skl 8 · Spd 8 · Lck 0 · Def 9 · Res 8.",
+   "reinforcements": "None.",
+   "terrain": "Thick forest gives high avoid. Magic ignores it.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×10 (Lv 8–19).",
+     "bosses": "**Arcanist** Lv 19: HP 46 · Atk 18 · Skl 12 · Spd 12 · Lck 8 · Def 14 · Res 15. [Mage Ring](db:items/item-mage-ring)."
+    }
+   }
+  },
+  {
+   "id": "map-forest-crossroads",
+   "name": "Forest Crossroads",
+   "firstSeen": "023-forest-village",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 10, starting in two groups.",
+   "enemies": "3 in all: [Paladin](db:classes/class-paladin) ×2 (Lv 3–7), [Cavalier](db:classes/class-cavalier) (Lv 10).",
+   "bosses": "**Fernand** ([Cavalier](db:classes/class-cavalier)) Lv 10: HP 30 · Atk 13 · Skl 9 · Spd 9 · Lck 2 · Def 8 · Res 5. [Honey](db:items/item-honey) (sure drop).\n\n**Berkut** ([Paladin](db:classes/class-paladin)) Lv 7: HP 39 · Atk 17 · Skl 10 · Spd 12 · Lck 5 · Def 13 · Res 5. [Blessed Ring](db:items/item-blessed-ring) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Honey](db:items/item-honey) (Fernand), [Blessed Ring](db:items/item-blessed-ring) (Berkut).",
+   "terrain": "Forest village crossroads.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "3 in all: [Paladin](db:classes/class-paladin) ×2 (Lv 15–20), [Cavalier](db:classes/class-cavalier) (Lv 20).",
+     "bosses": "**Fernand** ([Cavalier](db:classes/class-cavalier)) Lv 20: HP 42 · Atk 21 · Skl 17 · Spd 17 · Lck 22 · Def 18 · Res 12. [Fernand's Lance](db:items/item-fernands-lance).\n\n**Berkut** ([Paladin](db:classes/class-paladin)) Lv 20: HP 52 · Atk 28 · Skl 21 · Spd 23 · Lck 19 · Def 24 · Res 14. [Angel Ring](db:items/item-angel-ring) (sure drop).",
+     "sure": "[Angel Ring](db:items/item-angel-ring) (Berkut)."
+    }
+   }
+  },
+  {
+   "id": "map-desaixs-fortress",
+   "name": "Desaix's Fortress",
+   "firstSeen": "024-desaix-fortress",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 11.",
+   "enemies": "10 in all: [Knight](db:classes/class-knight) ×4 (Lv 3), [Archer](db:classes/class-archer) ×3 (Lv 1–7), [Baron](db:classes/class-baron) (Lv 5), [Witch](db:classes/class-witch) (Lv 8), [Cantor](db:classes/class-cantor) (Lv 4).",
+   "bosses": "**Desaix** ([Baron](db:classes/class-baron)) Lv 5: HP 47 · Atk 24 · Skl 8 · Spd 5 · Lck 0 · Def 20 · Res 7. [Javelin](db:items/item-javelin).",
+   "reinforcements": "A Cantor calls Revenants.",
+   "terrain": "A corridor one tile wide. [Mathilda](db:units/unit-mathilda) is a green ally in a closed cell. She must live to join.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Knight](db:classes/class-knight) ×4 (Lv 12), [Archer](db:classes/class-archer) ×3 (Lv 10–16), [Baron](db:classes/class-baron) (Lv 10), [Witch](db:classes/class-witch) (Lv 18), [Cantor](db:classes/class-cantor) (Lv 17).",
+     "bosses": "**Desaix** ([Baron](db:classes/class-baron)) Lv 10: HP 52 · Atk 34 · Skl 26 · Spd 13 · Lck 22 · Def 37 · Res 18. [Javelin](db:items/item-javelin) (sure drop).",
+     "sure": "[Javelin](db:items/item-javelin) (Desaix)."
+    }
+   }
+  },
+  {
+   "id": "map-zofia-forest-2",
+   "name": "Zofia Forest 2",
+   "firstSeen": "026-sylvan-shrine",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 12, starting in two groups.",
+   "enemies": "20 in all: [Cavalier](db:classes/class-cavalier) ×18 (Lv 5–7), [Paladin](db:classes/class-paladin) ×2 (Lv 5–10).",
+   "bosses": "**Lawson** ([Paladin](db:classes/class-paladin)) Lv 10: HP 41 · Atk 17 · Skl 10 · Spd 13 · Lck 0 · Def 13 · Res 6.",
+   "reinforcements": "None.",
+   "terrain": "Forest around a small fort.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Cavalier](db:classes/class-cavalier) ×18 (Lv 20), [Paladin](db:classes/class-paladin) ×2 (Lv 14–20).",
+     "bosses": "**Lawson** ([Paladin](db:classes/class-paladin)) Lv 20: HP 52 · Atk 25 · Skl 21 · Spd 25 · Lck 27 · Def 23 · Res 23. [Silver Lance](db:items/item-silver-lance) (sure drop).",
+     "sure": "[Silver Lance](db:items/item-silver-lance) (Lawson), [Steel Lance](db:items/item-steel-lance) (Cavalier)."
+    }
+   }
+  },
+  {
+   "id": "map-forest-northside",
+   "name": "Forest Northside",
+   "firstSeen": "027-sluice-gate",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 13.",
+   "enemies": "10 in all: [Archer](db:classes/class-archer) ×4 (Lv 8), [Sniper](db:classes/class-sniper) ×3 (Lv 5–7), [Witch](db:classes/class-witch) ×2 (Lv 5), [Bow Knight](db:classes/class-bow-knight) (Lv 3).",
+   "bosses": "**Gazelle** ([Bow Knight](db:classes/class-bow-knight)) Lv 3: HP 42 · Atk 17 · Skl 9 · Spd 9 · Lck 0 · Def 11 · Res 6. [Silver Purse+](db:items/item-silver-purse-plus) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Silver Purse+](db:items/item-silver-purse-plus) (Gazelle).",
+   "terrain": "A river with one bridge.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Sniper](db:classes/class-sniper) ×6 (Lv 20), [Witch](db:classes/class-witch) ×2 (Lv 22–24), [Bow Knight](db:classes/class-bow-knight) (Lv 18).",
+     "bosses": "**Gazelle** ([Bow Knight](db:classes/class-bow-knight)) Lv 18: HP 52 · Atk 35 · Skl 40 · Spd 23 · Lck 29 · Def 25 · Res 18. [Killer Bow](db:items/item-killer-bow) (sure drop).",
+     "sure": "[Killer Bow](db:items/item-killer-bow) (Gazelle), [Silver Purse+](db:items/item-silver-purse-plus) (Witch)."
+    }
+   }
+  },
+  {
+   "id": "map-sluice-gate",
+   "name": "Sluice Gate",
+   "firstSeen": "027-sluice-gate",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 13.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×9 (Lv 10–16), [Mage](db:classes/class-mage) (Lv 5).",
+   "bosses": "**Tatarrah** ([Arcanist](db:classes/class-arcanist)) Lv 16: HP 43 · Atk 15 · Skl 11 · Spd 11 · Lck 0 · Def 12 · Res 8. [Silver Purse++](db:items/item-silver-purse-plus-plus) (sure drop).\n\n**Delthea** ([Mage](db:classes/class-mage)) Lv 5: HP 27 · Atk 12 · Skl 14 · Spd 10 · Lck 5 · Def 6 · Res 14.",
+   "reinforcements": "None.",
+   "sure": "[Silver Purse++](db:items/item-silver-purse-plus-plus) (Tatarrah).",
+   "terrain": "A long causeway over water. Do not kill [Delthea](db:units/unit-delthea). Kill Tatarrah and she is freed.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×9 (Lv 17–29), [Mage](db:classes/class-mage) (Lv 15).",
+     "bosses": "**Tatarrah** ([Arcanist](db:classes/class-arcanist)) Lv 29: HP 52 · Atk 23 · Skl 17 · Spd 17 · Lck 11 · Def 19 · Res 19. [Silver Purse++](db:items/item-silver-purse-plus-plus) (sure drop).\n\n**Delthea** ([Mage](db:classes/class-mage)) Lv 15: HP 39 · Atk 18 · Skl 19 · Spd 16 · Lck 15 · Def 11 · Res 22. [Grimoire Ring](db:items/item-grimoire-ring) (sure drop).",
+     "sure": "[Silver Purse++](db:items/item-silver-purse-plus-plus) (Tatarrah), [Grimoire Ring](db:items/item-grimoire-ring) (Delthea)."
+    }
+   }
+  },
+  {
+   "id": "map-dead-mans-mire",
+   "name": "Dead Man's Mire",
+   "firstSeen": "036-dead-mans-mire",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 14. Four more if you own the add-on units.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 8–12), [Cantor](db:classes/class-cantor) ×3 (Lv 5–10), [Sniper](db:classes/class-sniper) ×2 (Lv 5), [Dread Fighter](db:classes/class-dread-fighter) (Lv 5).",
+   "bosses": "**Garcia** ([Cantor](db:classes/class-cantor)) Lv 10: HP 42 · Atk 17 · Skl 12 · Spd 12 · Lck 0 · Def 10 · Res 9. [Gold Mark](db:items/item-gold-mark) (sure drop).",
+   "reinforcements": "Garcia and two other Cantors call Terrors.",
+   "sure": "[Gold Mark](db:items/item-gold-mark) (Garcia).",
+   "terrain": "Swamp deals 5 damage a turn.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 19–25), [Cantor](db:classes/class-cantor) ×3 (Lv 23–33), [Bow Knight](db:classes/class-bow-knight) ×2 (Lv 16), [Dread Fighter](db:classes/class-dread-fighter) (Lv 17).",
+     "bosses": "**Garcia** ([Cantor](db:classes/class-cantor)) Lv 33: HP 52 · Atk 31 · Skl 21 · Spd 17 · Lck 14 · Def 16 · Res 25. [Mage Ring](db:items/item-mage-ring).",
+     "sure": "[Gold Purse](db:items/item-gold-purse) (Cantor)."
+    }
+   }
+  },
+  {
+   "id": "map-mire-boneyard",
+   "name": "Mire Boneyard",
+   "firstSeen": "036-dead-mans-mire",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Up to 16 units.",
+   "enemies": "One of 5 groups, picked at random.\n\n**Group 1**: 10 in all. [Gargoyle](db:classes/class-gargoyle) ×10 (Lv 10).\n\n**Group 2**: 10 in all. [Gargoyle](db:classes/class-gargoyle) ×7 (Lv 7–10), [Bonewalker](db:classes/class-bonewalker) ×3 (Lv 12).\n\n**Group 3**: 10 in all. [Bonewalker](db:classes/class-bonewalker) ×10 (Lv 10).\n\n**Group 4**: 8 in all. [Entombed](db:classes/class-entombed) ×8 (Lv 1).\n\n**Group 5**: 5 in all. [Necrodragon](db:classes/class-necrodragon) ×5 (Lv 5).",
+   "reinforcements": "None.",
+   "random": "[Gargoyle Ear](db:items/item-gargoyle-ear) from Gargoyle 5%; [Bonewalker Oil](db:items/item-bonewalker-oil) from Bonewalker 3%.",
+   "terrain": "Swamp and graves. This battle can be fought again.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "One of 5 groups, picked at random.\n\n**Group 1**: 10 in all. [Gargoyle](db:classes/class-gargoyle) ×10 (Lv 43).\n\n**Group 2**: 10 in all. [Gargoyle](db:classes/class-gargoyle) ×7 (Lv 44–47), [Bonewalker](db:classes/class-bonewalker) ×3 (Lv 36).\n\n**Group 3**: 10 in all. [Bonewalker](db:classes/class-bonewalker) ×10 (Lv 29–37).\n\n**Group 4**: 8 in all. [Entombed](db:classes/class-entombed) ×8 (Lv 29–33).\n\n**Group 5**: 5 in all. [Necrodragon](db:classes/class-necrodragon) ×5 (Lv 35).",
+     "sure": "[Silver Purse](db:items/item-silver-purse) (Gargoyle) ×3, [Gold Mark](db:items/item-gold-mark) (Entombed), [Silver Purse](db:items/item-silver-purse) (Entombed), [Dragon Scale](db:items/item-dragon-scale) (Necrodragon), [Silver Purse](db:items/item-silver-purse) (Necrodragon)."
+    }
+   }
+  },
+  {
+   "id": "map-dolth-keep",
+   "name": "Dolth Keep",
+   "firstSeen": "037-dolth-keep",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 14. Four more if you own the add-on units.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 6–10), [Sniper](db:classes/class-sniper) ×3 (Lv 6), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 3–5), [Cantor](db:classes/class-cantor) (Lv 18).",
+   "bosses": "**Dolth** ([Cantor](db:classes/class-cantor)) Lv 18: HP 51 · Atk 21 · Skl 15 · Spd 16 · Lck 0 · Def 13 · Res 9. [Dragon Scale](db:items/item-dragon-scale) (sure drop).",
+   "reinforcements": "Dolth calls Necrodragons.",
+   "sure": "[Dragon Scale](db:items/item-dragon-scale) (Dolth), [Ram Wine](db:items/item-ram-wine) (Dread Fighter).",
+   "terrain": "Swamp around a keep with one door.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 23–29), [Bow Knight](db:classes/class-bow-knight) ×3 (Lv 19), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 19–20), [Cantor](db:classes/class-cantor) (Lv 40).",
+     "bosses": "**Dolth** ([Cantor](db:classes/class-cantor)) Lv 40: HP 52 · Atk 35 · Skl 24 · Spd 19 · Lck 16 · Def 18 · Res 29. [Dracoshield](db:items/item-dracoshield).",
+     "sure": "[Ram Wine](db:items/item-ram-wine) (Dread Fighter)."
+    }
+   }
+  },
+  {
+   "id": "map-duma-gate",
+   "name": "Duma Gate",
+   "firstSeen": "046-parcels",
+   "win": "Defeat every enemy.",
+   "lose": "Celica falls.",
+   "bring": "Celica and up to 15. Four more if you own the add-on units.",
+   "enemies": "20 in all: [Witch](db:classes/class-witch) ×9 (Lv 7), [Dread Fighter](db:classes/class-dread-fighter) ×5 (Lv 5–8), [Arcanist](db:classes/class-arcanist) ×3 (Lv 14–28), [Fiend](db:classes/class-fiend) ×2 (Lv 5), [Cantor](db:classes/class-cantor) (Lv 12).",
+   "bosses": "**Jamil** ([Arcanist](db:classes/class-arcanist)) Lv 28: HP 52 · Atk 20 · Skl 17 · Spd 16 · Lck 0 · Def 17 · Res 8. [Gold Mark](db:items/item-gold-mark) (sure drop).",
+   "reinforcements": "A Cantor calls Gargoyles.",
+   "sure": "[Gold Mark](db:items/item-gold-mark) (Jamil).",
+   "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 0.2%.",
+   "terrain": "Two gates in a wall.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Witch](db:classes/class-witch) ×9 (Lv 22), [Dread Fighter](db:classes/class-dread-fighter) ×5 (Lv 20), [Arcanist](db:classes/class-arcanist) ×3 (Lv 31–48), [Fiend](db:classes/class-fiend) ×2 (Lv 29), [Cantor](db:classes/class-cantor) (Lv 28).",
+     "bosses": "**Jamil** ([Arcanist](db:classes/class-arcanist)) Lv 48: HP 52 · Atk 34 · Skl 27 · Spd 25 · Lck 17 · Def 29 · Res 27. [Mage Ring](db:items/item-mage-ring) (sure drop).",
+     "sure": "[Mage Ring](db:items/item-mage-ring) (Jamil), [Gold Mark](db:items/item-gold-mark) (Cantor), [Lightning Sword](db:items/item-lightning-sword) (Dread Fighter).",
+     "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 1.8%."
+    }
+   }
+  },
+  {
+   "id": "map-swamps-of-duma",
+   "name": "Swamps of Duma",
+   "firstSeen": "047-swamps-of-duma",
+   "win": "Defeat every enemy. Jedah leaves by himself on turn 6.",
+   "lose": "Celica falls.",
+   "bring": "1 to 16 units, in two groups.",
+   "enemies": "7 in all: [Fiend](db:classes/class-fiend) ×5 (Lv 8), [Cantor](db:classes/class-cantor) (Lv 20), [Mogall](db:classes/class-mogall) (Lv 8).",
+   "bosses": "**Jedah** ([Cantor](db:classes/class-cantor)) Lv 20: HP 52 · Atk 23 · Skl 17 · Spd 16 · Lck 0 · Def 16 · Res 12. [Dracoshield](db:items/item-dracoshield) (sure drop).",
+   "reinforcements": "Jedah calls Mogalls. They leave with him.",
+   "sure": "[Dracoshield](db:items/item-dracoshield) (Jedah).",
+   "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 0.2%.",
+   "terrain": "Swamp deals 5 damage a turn. Only every fourth round of combat hurts Jedah.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "7 in all: [Fiend](db:classes/class-fiend) ×5 (Lv 32), [Cantor](db:classes/class-cantor) (Lv 36), [Mogall](db:classes/class-mogall) (Lv 32).",
+     "bosses": "**Jedah** ([Cantor](db:classes/class-cantor)) Lv 36: HP 52 · Atk 40 · Skl 41 · Spd 40 · Lck 25 · Def 40 · Res 41. [Dracoshield](db:items/item-dracoshield) (sure drop).",
+     "sure": "[Dracoshield](db:items/item-dracoshield) (Jedah), [Gradivus](db:items/item-gradivus) (Fiend).",
+     "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 1.8%; [Rusted Lance](db:items/item-rusted-lance) (Sol) from Mogall 0.4%."
+    }
+   }
+  },
+  {
+   "id": "map-border",
+   "name": "The Border",
+   "firstSeen": "039-border",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 14 units.",
+   "enemies": "20 in all: [Paladin](db:classes/class-paladin) ×6 (Lv 5–8), [Knight](db:classes/class-knight) ×6 (Lv 10), [Arcanist](db:classes/class-arcanist) ×5 (Lv 8–10), [Sniper](db:classes/class-sniper) ×2 (Lv 10), [Gold Knight](db:classes/class-gold-knight) (Lv 7).",
+   "bosses": "**Berkut** ([Gold Knight](db:classes/class-gold-knight)) Lv 7: HP 47 · Atk 21 · Skl 10 · Spd 15 · Lck 0 · Def 16 · Res 7. [Coral Ring](db:items/item-coral-ring) (sure drop).\n\n**Fernand** ([Paladin](db:classes/class-paladin)) Lv 8: HP 38 · Atk 16 · Skl 9 · Spd 11 · Lck 5 · Def 12 · Res 5. [Iron Lance](db:items/item-iron-lance) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Coral Ring](db:items/item-coral-ring) (Berkut), [Iron Lance](db:items/item-iron-lance) (Fernand).",
+   "terrain": "A fortified gate.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Paladin](db:classes/class-paladin) ×6 (Lv 20), [Knight](db:classes/class-knight) ×6 (Lv 20), [Arcanist](db:classes/class-arcanist) ×5 (Lv 19–23), [Sniper](db:classes/class-sniper) ×2 (Lv 20), [Gold Knight](db:classes/class-gold-knight) (Lv 20).",
+     "bosses": "**Berkut** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 41 · Skl 31 · Spd 36 · Lck 39 · Def 37 · Res 28. [Silver Lance](db:items/item-silver-lance) (sure drop).\n\n**Fernand** ([Paladin](db:classes/class-paladin)) Lv 20: HP 52 · Atk 29 · Skl 22 · Spd 24 · Lck 21 · Def 25 · Res 16. [Fernand's Lance](db:items/item-fernands-lance).",
+     "sure": "[Silver Lance](db:items/item-silver-lance) (Berkut), [Javelin](db:items/item-javelin) (Paladin), [Coral Ring](db:items/item-coral-ring) (Arcanist)."
+    }
+   }
+  },
+  {
+   "id": "map-rigel-forest",
+   "name": "Rigel Forest",
+   "firstSeen": "040-rigel-forest",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 14 units.",
+   "enemies": "10 in all: [Witch](db:classes/class-witch) ×6 (Lv 7–10), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 3–7), [Myrmidon](db:classes/class-myrmidon) ×2 (Lv 7).",
+   "bosses": "**Xaizor** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 7: HP 41 · Atk 18 · Skl 19 · Spd 21 · Lck 0 · Def 13 · Res 6. [Pegasus Cheese](db:items/item-pegasus-cheese) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Pegasus Cheese](db:items/item-pegasus-cheese) (Xaizor).",
+   "terrain": "Thick forest. Witches can appear next to anyone from turn 1.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Witch](db:classes/class-witch) ×6 (Lv 17–21), [Dread Fighter](db:classes/class-dread-fighter) ×4 (Lv 16–20).",
+     "bosses": "**Xaizor** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 20: HP 52 · Atk 39 · Skl 41 · Spd 42 · Lck 21 · Def 34 · Res 35. [Pegasus Cheese](db:items/item-pegasus-cheese) (sure drop).",
+     "sure": "[Pegasus Cheese](db:items/item-pegasus-cheese) (Xaizor), [Silver Sword](db:items/item-silver-sword) (Dread Fighter)."
+    }
+   }
+  },
+  {
+   "id": "map-fear-mountain",
+   "name": "Fear Mountain",
+   "firstSeen": "041-fear-mountain",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 14 units.",
+   "enemies": "15 in all: [Baron](db:classes/class-baron) ×4 (Lv 1–5), [Sniper](db:classes/class-sniper) ×4 (Lv 7), [Knight](db:classes/class-knight) ×4 (Lv 10), [Paladin](db:classes/class-paladin) ×2 (Lv 7), [Witch](db:classes/class-witch) (Lv 15).",
+   "bosses": "**Marla** ([Witch](db:classes/class-witch)) Lv 15: HP 33 · Atk 17 · Skl 16 · Spd 12 · Lck 0 · Def 8 · Res 14. [Soma](db:items/item-soma) (sure drop).",
+   "reinforcements": "Marla calls Witches.",
+   "sure": "[Soma](db:items/item-soma) (Marla).",
+   "terrain": "A narrow valley.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "15 in all: [Baron](db:classes/class-baron) ×4 (Lv 10–14), [Sniper](db:classes/class-sniper) ×4 (Lv 20), [Knight](db:classes/class-knight) ×4 (Lv 20), [Paladin](db:classes/class-paladin) ×2 (Lv 20), [Witch](db:classes/class-witch) (Lv 31).",
+     "bosses": "**Marla** ([Witch](db:classes/class-witch)) Lv 31: HP 46 · Atk 27 · Skl 20 · Spd 26 · Lck 20 · Def 13 · Res 37. [Soma](db:items/item-soma) (sure drop).",
+     "sure": "[Soma](db:items/item-soma) (Marla), [Gradivus](db:items/item-gradivus) (Baron), [Javelin](db:items/item-javelin) (Baron), [Radiant Bow](db:items/item-radiant-bow) (Sniper), [Ridersbane](db:items/item-ridersbane) (Paladin)."
+    }
+   }
+  },
+  {
+   "id": "map-nuibabas-abode",
+   "name": "Nuibaba's Abode",
+   "firstSeen": "044-nuibabas-abode",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 14 units.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 12), [Dread Fighter](db:classes/class-dread-fighter) ×3 (Lv 5), [Witch](db:classes/class-witch) (Lv 28), [Cantor](db:classes/class-cantor) (Lv 15), [Bow Knight](db:classes/class-bow-knight) (Lv 5).",
+   "bosses": "**Nuibaba** ([Witch](db:classes/class-witch)) Lv 28: HP 44 · Atk 24 · Skl 19 · Spd 16 · Lck 0 · Def 12 · Res 14. [Mage Ring](db:items/item-mage-ring) (sure drop).",
+   "reinforcements": "A Cantor calls Gargoyles.",
+   "sure": "[Mage Ring](db:items/item-mage-ring) (Nuibaba), [Gold Mark](db:items/item-gold-mark) (Cantor).",
+   "terrain": "A manor with wide stairs in the south.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "11 in all: [Arcanist](db:classes/class-arcanist) ×4 (Lv 27), [Dread Fighter](db:classes/class-dread-fighter) ×3 (Lv 20), [Bow Knight](db:classes/class-bow-knight) ×2 (Lv 20), [Witch](db:classes/class-witch) (Lv 50), [Cantor](db:classes/class-cantor) (Lv 40).",
+     "bosses": "**Nuibaba** ([Witch](db:classes/class-witch)) Lv 50: HP 52 · Atk 32 · Skl 24 · Spd 37 · Lck 32 · Def 22 · Res 40. [Mage Ring](db:items/item-mage-ring) (sure drop).",
+     "sure": "[Mage Ring](db:items/item-mage-ring) (Nuibaba), [Gold Purse](db:items/item-gold-purse) (Cantor), [Angel Ring](db:items/item-angel-ring) (Arcanist), [Longbow](db:items/item-longbow) (Bow Knight), [Mercurius](db:items/item-mercurius) (Dread Fighter)."
+    }
+   }
+  },
+  {
+   "id": "map-rigel-plains",
+   "name": "Rigel Plains",
+   "firstSeen": "045-rigel-plains",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 15 units.",
+   "enemies": "20 in all: [Paladin](db:classes/class-paladin) ×9 (Lv 3–5), [Bow Knight](db:classes/class-bow-knight) ×5 (Lv 3–5), [Gold Knight](db:classes/class-gold-knight) ×4 (Lv 3–10), [Arcanist](db:classes/class-arcanist) ×2 (Lv 10).",
+   "bosses": "**Jerome** ([Gold Knight](db:classes/class-gold-knight)) Lv 10: HP 51 · Atk 23 · Skl 12 · Spd 17 · Lck 0 · Def 18 · Res 7. [Gold Mark](db:items/item-gold-mark) (sure drop).\n\n**Zeke** ([Gold Knight](db:classes/class-gold-knight)) Lv 7: HP 47 · Atk 21 · Skl 10 · Spd 15 · Lck 0 · Def 16 · Res 7.",
+   "reinforcements": "[Zeke](db:units/unit-zeke)'s group stands on the map from the start. If [Tatiana](db:units/unit-tatiana) is free, it changes sides at the start of turn 1.",
+   "sure": "[Gold Mark](db:items/item-gold-mark) (Jerome).",
+   "terrain": "A river with one bridge.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Paladin](db:classes/class-paladin) ×9 (Lv 20), [Bow Knight](db:classes/class-bow-knight) ×5 (Lv 18–20), [Gold Knight](db:classes/class-gold-knight) ×4 (Lv 16–20), [Arcanist](db:classes/class-arcanist) ×2 (Lv 25).",
+     "bosses": "**Jerome** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 42 · Skl 34 · Spd 34 · Lck 39 · Def 37 · Res 37. [Silver Lance](db:items/item-silver-lance) (sure drop).\n\n**Zeke** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 40 · Skl 31 · Spd 36 · Lck 40 · Def 37 · Res 21. [Iron Lance](db:items/item-iron-lance) (sure drop).",
+     "sure": "[Silver Lance](db:items/item-silver-lance) (Jerome), [Gold Mark](db:items/item-gold-mark) (Jerome), [Killer Bow](db:items/item-killer-bow) (Bow Knight), [Silver Lance](db:items/item-silver-lance) (Gold Knight), [Silver Shield](db:items/item-silver-shield) (Arcanist), [Iron Lance](db:items/item-iron-lance) (Zeke)."
+    }
+   }
+  },
+  {
+   "id": "map-dragons-maw",
+   "name": "Dragon's Maw",
+   "firstSeen": "049-dragon-farm-1",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Your army.",
+   "enemies": "5 in all: [Necrodragon](db:classes/class-necrodragon) ×5 (Lv 5–7).",
+   "bosses": "**Necrodragon** Lv 7: HP 47 · Atk 18 · Skl 3 · Spd 7 · Lck 0 · Def 15 · Res 13.",
+   "reinforcements": "None.",
+   "terrain": "Lava field. The dragons above stand on the map. Those of the farm walk about in the crater. The battle only appears in Act 4, if Alm arrives before Celica reaches the top of Duma Tower.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "5 in all: [Necrodragon](db:classes/class-necrodragon) ×5 (Lv 22).",
+     "bosses": "**Necrodragon** Lv 22: HP 65 · Atk 31 · Skl 10 · Spd 14 · Lck 13 · Def 26 · Res 21."
+    }
+   }
+  },
+  {
+   "id": "map-rigel-falls",
+   "name": "Rigel Falls",
+   "firstSeen": "052-rigel-falls",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 16 units in two teams.",
+   "enemies": "20 in all: [Bow Knight](db:classes/class-bow-knight) ×6 (Lv 3), [Arcanist](db:classes/class-arcanist) ×5 (Lv 10–12), [Gold Knight](db:classes/class-gold-knight) ×4 (Lv 4), [Baron](db:classes/class-baron) ×3 (Lv 3–15), [Witch](db:classes/class-witch) (Lv 15), [Cantor](db:classes/class-cantor) (Lv 8).",
+   "bosses": "**Magnus** ([Baron](db:classes/class-baron)) Lv 15: HP 52 · Atk 29 · Skl 13 · Spd 8 · Lck 0 · Def 25 · Res 7. [Silver Purse++](db:items/item-silver-purse-plus-plus) (sure drop).\n\n**Hestia** ([Witch](db:classes/class-witch)) Lv 15: HP 33 · Atk 17 · Skl 16 · Spd 12 · Lck 0 · Def 8 · Res 14. [Ambrosia](db:items/item-ambrosia) (sure drop).",
+   "reinforcements": "A Witch calls Witches and a Cantor calls Gargoyles until they die.",
+   "sure": "[Silver Purse++](db:items/item-silver-purse-plus-plus) (Magnus), [Ambrosia](db:items/item-ambrosia) (Hestia), [Mana Herbs](db:items/item-mana-herbs) (Arcanist) ×2, [Steel Shield](db:items/item-steel-shield) (Arcanist).",
+   "random": "[Mana Herbs](db:items/item-mana-herbs) from Arcanist 10%.",
+   "terrain": "Water splits the map into a north and a south side.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Bow Knight](db:classes/class-bow-knight) ×6 (Lv 20), [Arcanist](db:classes/class-arcanist) ×5 (Lv 25–36), [Gold Knight](db:classes/class-gold-knight) ×4 (Lv 20), [Baron](db:classes/class-baron) ×3 (Lv 20), [Witch](db:classes/class-witch) (Lv 50), [Cantor](db:classes/class-cantor) (Lv 28).",
+     "bosses": "**Magnus** ([Baron](db:classes/class-baron)) Lv 20: HP 52 · Atk 44 · Skl 36 · Spd 21 · Lck 29 · Def 42 · Res 26. [Gradivus](db:items/item-gradivus) (sure drop).\n\n**Hestia** ([Witch](db:classes/class-witch)) Lv 50: HP 52 · Atk 37 · Skl 24 · Spd 37 · Lck 28 · Def 19 · Res 40. [Ambrosia](db:items/item-ambrosia) (sure drop).",
+     "sure": "[Gradivus](db:items/item-gradivus) (Magnus), [Ambrosia](db:items/item-ambrosia) (Hestia), [Silver Purse++](db:items/item-silver-purse-plus-plus) (Cantor), [Silver Lance](db:items/item-silver-lance) (Baron) ×2, [Silver Shield](db:items/item-silver-shield) (Arcanist), [Radiant Bow](db:items/item-radiant-bow) (Bow Knight)."
+    }
+   }
+  },
+  {
+   "id": "map-last-bastion",
+   "name": "The Last Bastion",
+   "firstSeen": "054-last-bastion",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Up to 16 units.",
+   "enemies": "20 in all: [Bow Knight](db:classes/class-bow-knight) ×10 (Lv 3–15), [Arcanist](db:classes/class-arcanist) ×5 (Lv 13), [Baron](db:classes/class-baron) ×4 (Lv 4), [Gold Knight](db:classes/class-gold-knight) (Lv 8).",
+   "bosses": "**Mueller** ([Bow Knight](db:classes/class-bow-knight)) Lv 15: HP 52 · Atk 23 · Skl 15 · Spd 12 · Lck 0 · Def 14 · Res 6. [Silver Bow](db:items/item-silver-bow) (sure drop).\n\n**Slayde** ([Gold Knight](db:classes/class-gold-knight)) Lv 8: HP 48 · Atk 22 · Skl 11 · Spd 16 · Lck 0 · Def 17 · Res 7. [Iron Lance](db:items/item-iron-lance).",
+   "reinforcements": "None.",
+   "sure": "[Silver Bow](db:items/item-silver-bow) (Mueller).",
+   "terrain": "Four lanes under walls lined with archers.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Bow Knight](db:classes/class-bow-knight) ×10 (Lv 20), [Arcanist](db:classes/class-arcanist) ×5 (Lv 33), [Baron](db:classes/class-baron) ×4 (Lv 20), [Gold Knight](db:classes/class-gold-knight) (Lv 20).",
+     "bosses": "**Mueller** ([Bow Knight](db:classes/class-bow-knight)) Lv 20: HP 52 · Atk 37 · Skl 43 · Spd 29 · Lck 31 · Def 29 · Res 25. [Trebuchet](db:items/item-trebuchet).\n\n**Slayde** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 42 · Skl 39 · Spd 40 · Lck 38 · Def 41 · Res 40. [Trident](db:items/item-trident).",
+     "sure": "[Exotic Spice](db:items/item-exotic-spice) (Slayde)."
+    }
+   }
+  },
+  {
+   "id": "map-rigel-castle",
+   "name": "Rigel Castle",
+   "firstSeen": "056-rigel-castle",
+   "win": "Defeat Rudolf.",
+   "lose": "Alm falls.",
+   "bring": "Up to 16 units.",
+   "enemies": "20 in all: [Bow Knight](db:classes/class-bow-knight) ×8 (Lv 8), [Gold Knight](db:classes/class-gold-knight) ×5 (Lv 7–20), [Baron](db:classes/class-baron) ×4 (Lv 8–10), [Arcanist](db:classes/class-arcanist) ×3 (Lv 15).",
+   "bosses": "**Rudolf** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 30 · Skl 26 · Spd 24 · Lck 13 · Def 25 · Res 16. [Angel Ring](db:items/item-angel-ring) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Angel Ring](db:items/item-angel-ring) (Rudolf), [Mana Herbs](db:items/item-mana-herbs) (Arcanist) ×3.",
+   "random": "[Mana Herbs](db:items/item-mana-herbs) from Arcanist 10%.",
+   "terrain": "A long hall. The whole army wakes at once.",
+   "note": "Rudolf never strikes Alm.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Bow Knight](db:classes/class-bow-knight) ×8 (Lv 20), [Gold Knight](db:classes/class-gold-knight) ×5 (Lv 20), [Baron](db:classes/class-baron) ×4 (Lv 20), [Arcanist](db:classes/class-arcanist) ×3 (Lv 38).",
+     "bosses": "**Rudolf** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 43 · Skl 42 · Spd 39 · Lck 41 · Def 42 · Res 40. [Emperor Lance](db:items/item-emperor-lance).",
+     "sure": "[Mana Herbs](db:items/item-mana-herbs) (Arcanist) ×3.",
+     "note": "Rudolf does strike Alm."
+    }
+   }
+  },
+  {
+   "id": "map-berkut",
+   "name": "Duma Temple, Berkut",
+   "firstSeen": "059-duma-temple",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm and up to 9.",
+   "enemies": "11 in all: [Arcanist](db:classes/class-arcanist) ×3 (Lv 17–20), [Fiend](db:classes/class-fiend) ×3 (Lv 10), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 10), [Gold Knight](db:classes/class-gold-knight) (Lv 20), [Witch](db:classes/class-witch) (Lv 19), [Mogall](db:classes/class-mogall) (Lv 10).",
+   "bosses": "**Berkut** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 27 · Skl 17 · Spd 16 · Lck 0 · Def 19 · Res 8. [Kriemhild](db:items/item-kriemhild).\n\n**Rinea** ([Witch](db:classes/class-witch)) Lv 19: HP 42 · Atk 25 · Skl 18 · Spd 17 · Lck 0 · Def 12 · Res 18. [Prayer Ring](db:items/item-prayer-ring) (sure drop).",
+   "reinforcements": "Rinea calls Witches.",
+   "sure": "[Prayer Ring](db:items/item-prayer-ring) (Rinea).",
+   "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 0.2%.",
+   "terrain": "A closed hall.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "11 in all: [Arcanist](db:classes/class-arcanist) ×3 (Lv 45–47), [Fiend](db:classes/class-fiend) ×3 (Lv 34), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 20), [Gold Knight](db:classes/class-gold-knight) (Lv 20), [Witch](db:classes/class-witch) (Lv 27), [Mogall](db:classes/class-mogall) (Lv 52).",
+     "bosses": "**Berkut** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 45 · Skl 42 · Spd 36 · Lck 24 · Def 45 · Res 42. [Kriemhild](db:items/item-kriemhild).\n\n**Rinea** ([Witch](db:classes/class-witch)) Lv 27: HP 52 · Atk 40 · Skl 28 · Spd 39 · Lck 45 · Def 30 · Res 49. [Prayer Ring](db:items/item-prayer-ring) (sure drop).",
+     "sure": "[Prayer Ring](db:items/item-prayer-ring) (Rinea), [Fernand's Lance](db:items/item-fernands-lance) (Fiend).",
+     "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 1.8%; [Rusted Lance](db:items/item-rusted-lance) (Sol) from Mogall 0.2%; [Golden Sword](db:items/item-golden-sword) from Dread Fighter 0.1%."
+    }
+   }
+  },
+  {
+   "id": "map-royal-vault-1",
+   "name": "Royal Vault, first hall",
+   "firstSeen": "061-royal-vault",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm alone.",
+   "enemies": "9 in all: [Bonewalker](db:classes/class-bonewalker) ×6 (Lv 20), [Lich](db:classes/class-lich) ×3 (Lv 12–18).",
+   "reinforcements": "None.",
+   "random": "[Bonewalker Oil](db:items/item-bonewalker-oil) from Bonewalker 3%; [Rusted Sword](db:items/item-rusted-sword) (Shadow Sword) from Lich 0.18%.",
+   "terrain": "Walls vanish on turn 3.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Bonewalker](db:classes/class-bonewalker) ×6 (Lv 38), [Lich](db:classes/class-lich) ×3 (Lv 42–51)."
+    }
+   }
+  },
+  {
+   "id": "map-royal-vault-2",
+   "name": "Royal Vault, second hall",
+   "firstSeen": "061-royal-vault",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm alone.",
+   "enemies": "9 in all: [Gargoyle](db:classes/class-gargoyle) ×5 (Lv 25), [Deathgoyle](db:classes/class-deathgoyle) ×4 (Lv 15).",
+   "reinforcements": "None.",
+   "terrain": "The healing tiles move every turn.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Gargoyle](db:classes/class-gargoyle) ×5 (Lv 52), [Deathgoyle](db:classes/class-deathgoyle) ×4 (Lv 64).",
+     "random": "[Rusted Sword](db:items/item-rusted-sword) (Astra) from Deathgoyle 0.1%."
+    }
+   }
+  },
+  {
+   "id": "map-royal-vault-3",
+   "name": "Royal Vault, third hall",
+   "firstSeen": "061-royal-vault",
+   "win": "Defeat every enemy.",
+   "lose": "Alm falls.",
+   "bring": "Alm alone.",
+   "enemies": "5 in all: [White Dragon](db:classes/class-white-dragon) ×2 (Lv 7), [Necrodragon](db:classes/class-necrodragon) ×2 (Lv 18), [Arcanist](db:classes/class-arcanist) (Lv 18).",
+   "reinforcements": "None.",
+   "terrain": "Walls vanish on turn 3.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "5 in all: [White Dragon](db:classes/class-white-dragon) ×2 (Lv 50), [Necrodragon](db:classes/class-necrodragon) ×2 (Lv 48), [Arcanist](db:classes/class-arcanist) (Lv 48)."
+    }
+   }
+  },
+  {
+   "id": "map-final-battle",
+   "name": "The final battle",
+   "firstSeen": "062-final-battle",
+   "win": "Defeat Duma. Below 52 HP only the Falchion and Nosferatu can still hurt him.",
+   "lose": "Alm or Celica falls.",
+   "bring": "20 units: 10 from each army.",
+   "enemies": "20 in all: [Mogall](db:classes/class-mogall) ×10 (Lv 8), [Bow Knight](db:classes/class-bow-knight) ×2 (Lv 15), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 15), [Witch](db:classes/class-witch) ×2 (Lv 20), [Fell God](db:classes/class-fell-god) (Lv 40), [Cantor](db:classes/class-cantor) (Lv 25), [Arcanist](db:classes/class-arcanist) (Lv 25), [Gold Knight](db:classes/class-gold-knight) (Lv 15).",
+   "bosses": "**Duma** ([Fell God](db:classes/class-fell-god)) Lv 40: HP 200 · Atk 32 · Skl 15 · Spd 10 · Lck 0 · Def 20 · Res 20.\n\n**Jedah** ([Cantor](db:classes/class-cantor)) Lv 25: HP 52 · Atk 26 · Skl 19 · Spd 19 · Lck 0 · Def 18 · Res 12. [Animus Ring](db:items/item-animus-ring).\n\n**Aurum** ([Bow Knight](db:classes/class-bow-knight)) Lv 15: HP 52 · Atk 23 · Skl 15 · Spd 12 · Lck 0 · Def 14 · Res 6. [Silver Bow](db:items/item-silver-bow).\n\n**Gharn** ([Arcanist](db:classes/class-arcanist)) Lv 25: HP 52 · Atk 19 · Skl 15 · Spd 15 · Lck 0 · Def 16 · Res 8. [Silver Shield](db:items/item-silver-shield).\n\n**Argentum** ([Bow Knight](db:classes/class-bow-knight)) Lv 15: HP 52 · Atk 23 · Skl 15 · Spd 12 · Lck 0 · Def 14 · Res 6. [Silver Bow](db:items/item-silver-bow).\n\n**Cerberus** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 15: HP 52 · Atk 22 · Skl 23 · Spd 25 · Lck 0 · Def 15 · Res 6. [Silver Sword](db:items/item-silver-sword).\n\n**Hades** ([Gold Knight](db:classes/class-gold-knight)) Lv 15: HP 52 · Atk 25 · Skl 14 · Spd 19 · Lck 0 · Def 20 · Res 7. [Silver Lance](db:items/item-silver-lance).\n\n**Naberius** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 15: HP 52 · Atk 22 · Skl 23 · Spd 25 · Lck 0 · Def 15 · Res 6. [Silver Sword](db:items/item-silver-sword).\n\n**Marla** ([Witch](db:classes/class-witch)) Lv 20: HP 37 · Atk 20 · Skl 17 · Spd 14 · Lck 0 · Def 10 · Res 14. [Grimoire Ring](db:items/item-grimoire-ring).\n\n**Hestia** ([Witch](db:classes/class-witch)) Lv 20: HP 37 · Atk 20 · Skl 17 · Spd 14 · Lck 0 · Def 10 · Res 14. [Grimoire Ring](db:items/item-grimoire-ring).",
+   "reinforcements": "Jedah, Duma, Marla and Hestia call more enemies.",
+   "terrain": "Swamp in the middle deals damage.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "20 in all: [Mogall](db:classes/class-mogall) ×10 (Lv 53), [Bow Knight](db:classes/class-bow-knight) ×2 (Lv 20), [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 20), [Witch](db:classes/class-witch) ×2 (Lv 50), [Fell God](db:classes/class-fell-god) (Lv 69), [Cantor](db:classes/class-cantor) (Lv 45), [Arcanist](db:classes/class-arcanist) (Lv 55), [Gold Knight](db:classes/class-gold-knight) (Lv 20).",
+     "bosses": "**Duma** ([Fell God](db:classes/class-fell-god)) Lv 69: HP 250 · Atk 42 · Skl 45 · Spd 25 · Lck 20 · Def 35 · Res 35. [Mila's Ring](db:items/item-milas-ring).\n\n**Jedah** ([Cantor](db:classes/class-cantor)) Lv 45: HP 52 · Atk 40 · Skl 41 · Spd 40 · Lck 28 · Def 40 · Res 41. [Animus Ring](db:items/item-animus-ring).\n\n**Aurum** ([Bow Knight](db:classes/class-bow-knight)) Lv 20: HP 52 · Atk 41 · Skl 43 · Spd 32 · Lck 34 · Def 38 · Res 31. [Luna](db:items/item-luna).\n\n**Gharn** ([Arcanist](db:classes/class-arcanist)) Lv 55: HP 52 · Atk 38 · Skl 30 · Spd 28 · Lck 19 · Def 32 · Res 30. [Dracoshield](db:items/item-dracoshield).\n\n**Argentum** ([Bow Knight](db:classes/class-bow-knight)) Lv 20: HP 52 · Atk 42 · Skl 41 · Spd 38 · Lck 31 · Def 38 · Res 34. [Luna](db:items/item-luna).\n\n**Cerberus** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 20: HP 52 · Atk 39 · Skl 41 · Spd 42 · Lck 35 · Def 35 · Res 36. [Astra](db:items/item-astra).\n\n**Hades** ([Gold Knight](db:classes/class-gold-knight)) Lv 20: HP 52 · Atk 42 · Skl 39 · Spd 36 · Lck 35 · Def 39 · Res 34. [Sol](db:items/item-sol).\n\n**Naberius** ([Dread Fighter](db:classes/class-dread-fighter)) Lv 20: HP 52 · Atk 40 · Skl 43 · Spd 41 · Lck 33 · Def 35 · Res 39. [Astra](db:items/item-astra).\n\n**Marla** ([Witch](db:classes/class-witch)) Lv 50: HP 52 · Atk 37 · Skl 24 · Spd 37 · Lck 28 · Def 19 · Res 40. [Mage Ring](db:items/item-mage-ring).\n\n**Hestia** ([Witch](db:classes/class-witch)) Lv 50: HP 52 · Atk 37 · Skl 24 · Spd 37 · Lck 28 · Def 19 · Res 40. [Mage Ring](db:items/item-mage-ring).",
+     "random": "[Rusted Lance](db:items/item-rusted-lance) (Sol) from Mogall 0.2%."
+    }
+   }
+  },
+  {
+   "id": "map-archanea-seaway-2",
+   "name": "Archanea Seaway 2",
+   "firstSeen": "063-furia-harbor",
+   "win": "Defeat every enemy.",
+   "lose": "Your leader falls.",
+   "bring": "1 to 10 units.",
+   "enemies": "12 in all: [Brigand](db:classes/class-brigand) ×5 (Lv 32–40), [Sniper](db:classes/class-sniper) ×2 (Lv 17), [Baron](db:classes/class-baron) ×2 (Lv 10), [Gold Knight](db:classes/class-gold-knight) ×2 (Lv 12), [Dread Fighter](db:classes/class-dread-fighter) (Lv 12).",
+   "bosses": "**Brigand** Lv 40: HP 52 · Atk 25 · Skl 17 · Spd 20 · Lck 0 · Def 18 · Res 4. [Devil Axe](db:items/item-devil-axe).",
+   "reinforcements": "None.",
+   "sure": "[Ham](db:items/item-ham) (Brigand), [Silver Purse+](db:items/item-silver-purse-plus) (Brigand).",
+   "terrain": "Two ships.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "12 in all: [Brigand](db:classes/class-brigand) ×5 (Lv 59–65), [Bow Knight](db:classes/class-bow-knight) ×2 (Lv 20), [Baron](db:classes/class-baron) ×2 (Lv 20), [Gold Knight](db:classes/class-gold-knight) ×2 (Lv 20), [Dread Fighter](db:classes/class-dread-fighter) (Lv 20).",
+     "bosses": "**Brigand** Lv 65: HP 52 · Atk 36 · Skl 27 · Spd 31 · Lck 11 · Def 28 · Res 16. [Devil Axe](db:items/item-devil-axe) (sure drop).",
+     "sure": "[Devil Axe](db:items/item-devil-axe) (Brigand), [Silver Purse+](db:items/item-silver-purse-plus) (Brigand)."
+    }
+   }
+  },
+  {
+   "id": "map-archanea-seaway-4",
+   "name": "Archanea Seaway 4",
+   "firstSeen": "063-furia-harbor",
+   "win": "Defeat every enemy.",
+   "lose": "Your leader falls.",
+   "bring": "1 to 10 units.",
+   "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×5 (Lv 22–28), [Mogall](db:classes/class-mogall) ×2 (Lv 12), [Fiend](db:classes/class-fiend) ×2 (Lv 17), [Cantor](db:classes/class-cantor) (Lv 17).",
+   "bosses": "**Arcanist** Lv 28: HP 52 · Atk 20 · Skl 17 · Spd 16 · Lck 0 · Def 17 · Res 8. [Dragon Scale](db:items/item-dragon-scale) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Dragon Scale](db:items/item-dragon-scale) (Arcanist).",
+   "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 0.2%.",
+   "terrain": "Two ships.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "10 in all: [Arcanist](db:classes/class-arcanist) ×5 (Lv 37–47), [Mogall](db:classes/class-mogall) ×2 (Lv 62), [Fiend](db:classes/class-fiend) ×2 (Lv 42), [Cantor](db:classes/class-cantor) (Lv 42).",
+     "bosses": "**Arcanist** Lv 47: HP 52 · Atk 33 · Skl 26 · Spd 25 · Lck 17 · Def 28 · Res 26. [Dragon Scale](db:items/item-dragon-scale) (sure drop).",
+     "sure": "[Dragon Scale](db:items/item-dragon-scale) (Arcanist), [Silver Shield](db:items/item-silver-shield) (Cantor).",
+     "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Fiend 1.8%; [Rusted Lance](db:items/item-rusted-lance) (Sol) from Mogall 0.2%."
+    }
+   }
+  },
+  {
+   "id": "map-archanea-seaway-6",
+   "name": "Archanea Seaway 6",
+   "firstSeen": "063-furia-harbor",
+   "win": "Defeat every enemy.",
+   "lose": "Your leader falls.",
+   "bring": "1 to 10 units.",
+   "enemies": "12 in all: [Deathgoyle](db:classes/class-deathgoyle) ×5 (Lv 13), [Dagon](db:classes/class-dagon) ×3 (Lv 7), [Gargoyle](db:classes/class-gargoyle) ×3 (Lv 24), [Mogall](db:classes/class-mogall) (Lv 12).",
+   "reinforcements": "They come at the end of turns 2, 3 and 4. [Gargoyle](db:classes/class-gargoyle) ×5 (Lv 28), [White Dragon](db:classes/class-white-dragon) ×3 (Lv 9), [Pegasus Knight](db:classes/class-pegasus-knight) ×3 (Lv 20), [Falcon Knight](db:classes/class-falcon-knight) (Lv 14).",
+   "sure": "[Gold Mark](db:items/item-gold-mark) (Dagon), [Dagon Fillet](db:items/item-dagon-fillet) (Dagon), [Silver Purse++](db:items/item-silver-purse-plus-plus) (White Dragon).",
+   "random": "[Dagon Fillet](db:items/item-dagon-fillet) from Dagon 5%; [Gargoyle Ear](db:items/item-gargoyle-ear) from Gargoyle 5%.",
+   "terrain": "Two ships.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Defeated enemies stay defeated.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "12 in all: [Deathgoyle](db:classes/class-deathgoyle) ×5 (Lv 69), [Dagon](db:classes/class-dagon) ×3 (Lv 22), [Gargoyle](db:classes/class-gargoyle) ×3 (Lv 58), [Mogall](db:classes/class-mogall) (Lv 54).",
+     "reinforcements": "They come at the end of turns 2, 3 and 4. [Gargoyle](db:classes/class-gargoyle) ×5 (Lv 61), [White Dragon](db:classes/class-white-dragon) ×3 (Lv 52–54), [Pegasus Knight](db:classes/class-pegasus-knight) ×3 (Lv 20), [Falcon Knight](db:classes/class-falcon-knight) (Lv 20).",
+     "random": "[Dagon Fillet](db:items/item-dagon-fillet) from Dagon 5%; [Gargoyle Ear](db:items/item-gargoyle-ear) from Gargoyle 5%; [Rusted Lance](db:items/item-rusted-lance) (Sol) from Mogall 0.4%; [Rusted Sword](db:items/item-rusted-sword) (Astra) from Deathgoyle 0.1%."
+    }
+   }
+  },
+  {
+   "id": "map-thabes-b5-gate",
+   "name": "Thabes Labyrinth, B5 gate",
+   "firstSeen": "071-thabes-1",
+   "win": "Defeat every enemy.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 10 units.",
+   "enemies": "9 in all: [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 20), [Baron](db:classes/class-baron) ×2 (Lv 20), [Fire Dragon](db:classes/class-fire-dragon) (Lv 5), [Bow Knight](db:classes/class-bow-knight) (Lv 17), [Gold Knight](db:classes/class-gold-knight) (Lv 17), [Cantor](db:classes/class-cantor) (Lv 27), [Priestess](db:classes/class-priestess) (Lv 18).",
+   "bosses": "**Fire Dragon** Lv 5: HP 50 · Atk 21 · Skl 18 · Spd 11 · Lck 0 · Def 27 · Res 19.",
+   "reinforcements": "None.",
+   "terrain": "A hall in front of the altar. The guards return on every trip.",
+   "retreat": "Yes, from turn 3 on, before any of your units has acted. Expect all enemies to return.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Dread Fighter](db:classes/class-dread-fighter) ×2 (Lv 20), [Baron](db:classes/class-baron) ×2 (Lv 20), [Fire Dragon](db:classes/class-fire-dragon) (Lv 40), [Bow Knight](db:classes/class-bow-knight) (Lv 20), [Gold Knight](db:classes/class-gold-knight) (Lv 20), [Cantor](db:classes/class-cantor) (Lv 92), [Priestess](db:classes/class-priestess) (Lv 20).",
+     "bosses": "**Fire Dragon** Lv 40: HP 52 · Atk 41 · Skl 29 · Spd 19 · Lck 36 · Def 52 · Res 34. [Dracoshield](db:items/item-dracoshield).",
+     "random": "[Golden Sword](db:items/item-golden-sword) from Dread Fighter 0.1%; [Golden Shortbow](db:items/item-golden-shortbow) from Bow Knight 0.1%."
+    }
+   }
+  },
+  {
+   "id": "map-thabes-b9-springs",
+   "name": "Thabes Labyrinth, B9 springs",
+   "firstSeen": "081-thabes-2",
+   "win": "Defeat every enemy.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 10 units.",
+   "enemies": "9 in all: [Dagon](db:classes/class-dagon) ×4 (Lv 14), [Fire Dragon](db:classes/class-fire-dragon) ×3 (Lv 14), [Deimos](db:classes/class-deimos) ×2 (Lv 9).",
+   "reinforcements": "None.",
+   "random": "[Dagon Fillet](db:items/item-dagon-fillet) from Dagon 5%.",
+   "terrain": "Optional battle that guards two springs.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "9 in all: [Dagon](db:classes/class-dagon) ×4 (Lv 73), [Fire Dragon](db:classes/class-fire-dragon) ×3 (Lv 64), [Deimos](db:classes/class-deimos) ×2 (Lv 99).",
+     "random": "[Dagon Fillet](db:items/item-dagon-fillet) from Dagon 5%; [Rusted Axe](db:items/item-rusted-axe) (Devil Axe) from Deimos 4%.",
+     "sure": "[Speed Ring](db:items/item-speed-ring) (Deimos)."
+    }
+   }
+  },
+  {
+   "id": "map-the-creation",
+   "name": "Thabes Labyrinth, last hall",
+   "firstSeen": "082-the-creation",
+   "win": "Defeat the boss.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 10 units.",
+   "enemies": "7 in all: [Fell Dragon](db:classes/class-fell-dragon) (Lv 24), [Cantor](db:classes/class-cantor) (Lv 4), [Dread Fighter](db:classes/class-dread-fighter) (Lv 4), [Deimos](db:classes/class-deimos) (Lv 13), [Sage](db:classes/class-sage) (Lv 4), [Guardian](db:classes/class-guardian) (Lv 23), [Priestess](db:classes/class-priestess) (Lv 4).",
+   "bosses": "**The Creation** ([Fell Dragon](db:classes/class-fell-dragon)) Lv 24: HP 185 · Atk 22 · Skl 22 · Spd 22 · Lck 0 · Def 17 · Res 15.",
+   "reinforcements": "They never stop. With 0 to 6 guards left two arrive a turn, with 7 one, with 8 or more none. [Arcanist](db:classes/class-arcanist) (Lv 8), [Villager](db:classes/class-villager) (Lv 13), [Garuda](db:classes/class-garuda) (Lv 23), [Gold Knight](db:classes/class-gold-knight) (Lv 4), [Fafnir](db:classes/class-fafnir) (Lv 23), [Bow Knight](db:classes/class-bow-knight) (Lv 4), [Titan](db:classes/class-titan) (Lv 23), [Vestal](db:classes/class-vestal) (Lv 18), [Falcon Knight](db:classes/class-falcon-knight) (Lv 4), [Baron](db:classes/class-baron) (Lv 4), [Dagon](db:classes/class-dagon) (Lv 13), [Fire Dragon](db:classes/class-fire-dragon) (Lv 13).",
+   "random": "[Dagon Fillet](db:items/item-dagon-fillet) from Dagon 5%; [Rusted Bow](db:items/item-rusted-bow) (Luna) from Guardian 1.3%; [Rusted Sword](db:items/item-rusted-sword) (Shadow Sword) from Titan 0.45%; [Rusted Shield](db:items/item-rusted-shield) (Dracoshield) from Fafnir 0.2%; [Rusted Sword](db:items/item-rusted-sword) (Brave Sword) from Vestal 0.2%.",
+   "terrain": "A closed hall. Healing tiles help the boss too.",
+   "retreat": "No. The command is switched off here.",
+   "variants": {
+    "mod:lunatic": {
+     "enemies": "7 in all: [Fell Dragon](db:classes/class-fell-dragon) (Lv 99), [Cantor](db:classes/class-cantor) (Lv 99), [Dread Fighter](db:classes/class-dread-fighter) (Lv 20), [Deimos](db:classes/class-deimos) (Lv 99), [Sage](db:classes/class-sage) (Lv 20), [Guardian](db:classes/class-guardian) (Lv 99), [Priestess](db:classes/class-priestess) (Lv 20).",
+     "bosses": "**The Creation** ([Fell Dragon](db:classes/class-fell-dragon)) Lv 99: HP 250 · Atk 50 · Skl 50 · Spd 50 · Lck 50 · Def 50 · Res 50. [The End](db:items/item-the-end) (sure drop).",
+     "reinforcements": "They never stop. With 0 to 6 guards left two arrive a turn, with 7 one, with 8 or more none. [Arcanist](db:classes/class-arcanist) (Lv 99), [Villager](db:classes/class-villager) (Lv 20), [Garuda](db:classes/class-garuda) (Lv 99), [Gold Knight](db:classes/class-gold-knight) (Lv 20), [Fafnir](db:classes/class-fafnir) (Lv 99), [Bow Knight](db:classes/class-bow-knight) (Lv 20), [Titan](db:classes/class-titan) (Lv 99), [Vestal](db:classes/class-vestal) (Lv 99), [Falcon Knight](db:classes/class-falcon-knight) (Lv 20), [Baron](db:classes/class-baron) (Lv 20), [Dagon](db:classes/class-dagon) (Lv 99), [Fire Dragon](db:classes/class-fire-dragon) (Lv 99).",
+     "random": "[Rusted Bow](db:items/item-rusted-bow) (Luna) from Guardian 6.3%; [Dagon Fillet](db:items/item-dagon-fillet) from Dagon 5%; [Rusted Axe](db:items/item-rusted-axe) (Devil Axe) from Deimos 4%; [Rusted Sword](db:items/item-rusted-sword) (Shadow Sword) from Titan 0.45%; [Golden Sword](db:items/item-golden-sword) from Dread Fighter 0.3%; [Golden Shortbow](db:items/item-golden-shortbow) from Bow Knight 0.3%; [Rusted Sword](db:items/item-rusted-sword) (Astra) from Garuda 0.25%; [Rusted Shield](db:items/item-rusted-shield) (Dracoshield) from Fafnir 0.2%; and 1 more.",
+     "sure": "[The End](db:items/item-the-end) (The Creation), [Dracoshield](db:items/item-dracoshield) (Cantor), [Tizona](db:items/item-tizona) (Dread Fighter), [Mage Ring](db:items/item-mage-ring) (Deimos), [Prayer Ring](db:items/item-prayer-ring) (Sage), [Dracoshield](db:items/item-dracoshield) (Guardian), [Angel Ring](db:items/item-angel-ring) (Priestess), [Kriemhild](db:items/item-kriemhild) (Gold Knight), [Trebuchet](db:items/item-trebuchet) (Bow Knight), [Prayer Ring](db:items/item-prayer-ring) (Vestal), [Glaive](db:items/item-glaive) (Falcon Knight), [Trident](db:items/item-trident) (Baron), [Mila's Ring](db:items/item-milas-ring) (Dagon)."
+    }
+   }
+  },
+  {
+   "id": "map-wretches-and-riches",
+   "name": "Wretches and Riches",
+   "firstSeen": "068-small-maps",
+   "win": "Defeat every enemy. All of them run from you.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 10 units.",
+   "enemies": "10 in all: [Sniper](db:classes/class-sniper) ×2 (Lv 1–3), [Arcanist](db:classes/class-arcanist) ×2 (Lv 3), [Brigand](db:classes/class-brigand) ×2 (Lv 1–9), [Mercenary](db:classes/class-mercenary) (Lv 1), [Soldier](db:classes/class-soldier) (Lv 1), [Archer](db:classes/class-archer) (Lv 3), [Knight](db:classes/class-knight) (Lv 1).",
+   "bosses": "**Brigand** Lv 9: HP 36 · Atk 11 · Skl 4 · Spd 6 · Lck 0 · Def 5 · Res 1. [Silver Purse+](db:items/item-silver-purse-plus) (sure drop).",
+   "reinforcements": "None.",
+   "sure": "[Silver Purse+](db:items/item-silver-purse-plus) (Sniper), [Silver Purse+](db:items/item-silver-purse-plus) (Arcanist), [Silver Purse](db:items/item-silver-purse) (Mercenary), [Silver Purse](db:items/item-silver-purse) (Soldier), [Silver Purse](db:items/item-silver-purse) (Archer), [Silver Purse](db:items/item-silver-purse) (Arcanist), [Silver Purse](db:items/item-silver-purse) (Sniper), [Silver Purse](db:items/item-silver-purse) (Knight), [Silver Purse](db:items/item-silver-purse) (Brigand), [Silver Purse+](db:items/item-silver-purse-plus) (Brigand).",
+   "terrain": "Catch them before they escape.",
+   "variants": {
+    "mod:lunatic": {
+     "bosses": "**Brigand** Lv 9: HP 36 · Atk 11 · Skl 4 · Spd 6 · Lck 2 · Def 5 · Res 2. [Silver Purse+](db:items/item-silver-purse-plus) (sure drop)."
+    }
+   }
+  },
+  {
+   "id": "map-band-of-bandages",
+   "name": "Band of Bandages",
+   "firstSeen": "068-small-maps",
+   "win": "Defeat every enemy. All of them run from you.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 8 units.",
+   "enemies": "6 in all: [Entombed](db:classes/class-entombed) ×3 (Lv 1–5), [Revenant](db:classes/class-revenant) ×3 (Lv 1–7).",
+   "reinforcements": "None.",
+   "random": "[Rusted Shield](db:items/item-rusted-shield) (Steel Shield) from Revenant 0.25%.",
+   "terrain": "The Entombed give a lot of experience.",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "020-levels-1"
+    }
+   }
+  },
+  {
+   "id": "map-wealth-before-health",
+   "name": "Wealth Before Health",
+   "firstSeen": "072-gold",
+   "win": "Survive the waves and defeat every enemy.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 12 units.",
+   "enemies": "7 in all: [Paladin](db:classes/class-paladin) ×2 (Lv 12), [Soldier](db:classes/class-soldier) ×2 (Lv 12–20), [Gold Knight](db:classes/class-gold-knight) (Lv 5), [Arcanist](db:classes/class-arcanist) (Lv 14), [Sniper](db:classes/class-sniper) (Lv 12).",
+   "bosses": "**Soldier** Lv 20: HP 49 · Atk 20 · Skl 11 · Spd 13 · Lck 0 · Def 15 · Res 0. [Silver Purse+](db:items/item-silver-purse-plus) (sure drop).",
+   "reinforcements": "A new wave comes each enemy turn before turn 8 while fewer than 8 enemies remain. [Dread Fighter](db:classes/class-dread-fighter) ×8 (Lv 3–12), [Witch](db:classes/class-witch) ×6 (Lv 3–8), [Gold Knight](db:classes/class-gold-knight) ×5 (Lv 3–14), [Myrmidon](db:classes/class-myrmidon) ×4 (Lv 12), [Baron](db:classes/class-baron) ×4 (Lv 6–15), [Pegasus Knight](db:classes/class-pegasus-knight) ×4 (Lv 10–14), [Knight](db:classes/class-knight) ×3 (Lv 12–13), [Arcanist](db:classes/class-arcanist) ×3 (Lv 11–22), [Falcon Knight](db:classes/class-falcon-knight) ×3 (Lv 9–10), [Sage](db:classes/class-sage) ×2 (Lv 15–16), [Mage](db:classes/class-mage) ×2 (Lv 11–12), [Priestess](db:classes/class-priestess) ×2 (Lv 16–18), [Bow Knight](db:classes/class-bow-knight) ×2 (Lv 7–15), [Paladin](db:classes/class-paladin) ×2 (Lv 11–12), [Saint](db:classes/class-saint) ×2 (Lv 20).",
+   "sure": "[Silver Purse+](db:items/item-silver-purse-plus) (Soldier), [Silver Purse+](db:items/item-silver-purse-plus) (Dread Fighter) ×4, [Silver Purse](db:items/item-silver-purse) (Myrmidon) ×2, [Silver Purse](db:items/item-silver-purse) (Dread Fighter) ×2, [Silver Purse+](db:items/item-silver-purse-plus) (Sage) ×2, [Silver Purse](db:items/item-silver-purse) (Mage), [Silver Purse+](db:items/item-silver-purse-plus) (Priestess) ×2, [Silver Purse](db:items/item-silver-purse) (Witch) ×4, [Silver Purse+](db:items/item-silver-purse-plus) (Baron), [Silver Purse](db:items/item-silver-purse) (Baron) ×2, [Silver Purse+](db:items/item-silver-purse-plus) (Arcanist), [Silver Purse](db:items/item-silver-purse) (Arcanist), [Silver Purse+](db:items/item-silver-purse-plus) (Bow Knight), [Silver Purse](db:items/item-silver-purse) (Gold Knight), [Silver Purse+](db:items/item-silver-purse-plus) (Gold Knight) ×3, [Silver Purse](db:items/item-silver-purse) (Pegasus Knight), [Silver Purse](db:items/item-silver-purse) (Paladin), [Silver Purse+](db:items/item-silver-purse-plus) (Saint) ×2, [Silver Purse](db:items/item-silver-purse) (Falcon Knight) ×3, [Silver Purse](db:items/item-silver-purse) (Bow Knight).",
+   "terrain": "Purses drop as you go. Gold Marks: 9% from wave 5, 19% from wave 7.",
+   "variants": {
+    "mod:lunatic": {
+     "bosses": "**Soldier** Lv 20: HP 50 · Atk 23 · Skl 11 · Spd 9 · Lck 9 · Def 18 · Res 6. [Silver Purse+](db:items/item-silver-purse-plus) (sure drop).",
+     "random": "[Golden Sword](db:items/item-golden-sword) from Dread Fighter 0.1%; [Golden Shortbow](db:items/item-golden-shortbow) from Bow Knight 0.1%."
+    }
+   }
+  },
+  {
+   "id": "map-lords-of-the-grave",
+   "name": "Lords of the Grave",
+   "firstSeen": "073-strongest-1",
+   "win": "Leave by the exit tile when you have had enough.",
+   "lose": "Your leader falls.",
+   "bring": "Up to 12 units.",
+   "enemies": "5 in all: [Tomb Lord](db:classes/class-tomb-lord) ×5 (Lv 1–3).",
+   "reinforcements": "More arrive without end. [Tomb Lord](db:classes/class-tomb-lord) ×9 (Lv 1–6).",
+   "terrain": "Tomb Lords give very high experience and hit very hard.",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "030-grieths-citadel"
+    }
+   }
+  },
+  {
+   "id": "map-battle-of-zofia-harbor",
+   "name": "Battle of Zofia Harbor",
+   "firstSeen": "065-deliverance-1",
+   "win": "Defeat every enemy.",
+   "lose": "Clive or Fernand falls.",
+   "bring": "Fixed: Clive, Fernand, two Cavaliers and a Soldier.",
+   "enemies": "12 in all: [Brigand](db:classes/class-brigand) ×7 (Lv 1–3), [Mercenary](db:classes/class-mercenary) ×2 (Lv 1–8), [Mage](db:classes/class-mage) ×2 (Lv 1), [Archer](db:classes/class-archer) (Lv 1).",
+   "bosses": "**Jarth** ([Mercenary](db:classes/class-mercenary)) Lv 8: HP 34 · Atk 10 · Skl 4 · Spd 5 · Lck 0 · Def 5 · Res 1. [Dried Meat](db:items/item-dried-meat).",
+   "reinforcements": "[Brigand](db:classes/class-brigand) ×2 (Lv 3), [Mercenary](db:classes/class-mercenary) (Lv 1), [Archer](db:classes/class-archer) (Lv 1), [Mage](db:classes/class-mage) (Lv 1).",
+   "sure": "[Leftover Bread](db:items/item-leftover-bread) (Brigand).",
+   "terrain": "All five alive at the end: Fernand's Lance.",
+   "variants": {
+    "mod:lunatic": {
+     "bosses": "**Jarth** ([Mercenary](db:classes/class-mercenary)) Lv 8: HP 34 · Atk 10 · Skl 4 · Spd 5 · Lck 2 · Def 5 · Res 1. [Dried Meat](db:items/item-dried-meat)."
+    }
+   }
+  },
+  {
+   "id": "map-outpost-rescue",
+   "name": "Outpost Rescue",
+   "firstSeen": "065-deliverance-1",
+   "win": "Talk to the three green soldiers, then escape.",
+   "lose": "Any of your heroes falls.",
+   "bring": "Fixed: Lukas, Forsyth and Python.",
+   "enemies": "7 in all: [Brigand](db:classes/class-brigand) ×4 (Lv 1–5), [Archer](db:classes/class-archer) ×2 (Lv 1), [Mercenary](db:classes/class-mercenary) (Lv 1).",
+   "bosses": "**Brigand** Lv 5: HP 31 · Atk 9 · Skl 3 · Spd 4 · Lck 0 · Def 4 · Res 0.",
+   "reinforcements": "[Mercenary](db:classes/class-mercenary) ×2 (Lv 2), [Brigand](db:classes/class-brigand) ×2 (Lv 1–3), [Knight](db:classes/class-knight) (Lv 1), [Cavalier](db:classes/class-cavalier) (Lv 1).",
+   "terrain": "All three soldiers saved: Python's Bow.",
+   "variants": {
+    "mod:lunatic": {
+     "bosses": "**Brigand** Lv 5: HP 31 · Atk 9 · Skl 3 · Spd 4 · Lck 2 · Def 4 · Res 1."
+    }
+   }
+  },
+  {
+   "id": "map-flight-from-the-ruins",
+   "name": "Flight from the Ruins",
+   "firstSeen": "066-deliverance-2",
+   "win": "Escape.",
+   "lose": "Mathilda or Clair falls.",
+   "bring": "Fixed: Mathilda and Clair.",
+   "enemies": "20 in all: [Arcanist](db:classes/class-arcanist) ×9 (Lv 3–10), [Bonewalker](db:classes/class-bonewalker) ×6 (Lv 5), [Revenant](db:classes/class-revenant) ×5 (Lv 5).",
+   "bosses": "**Arcanist** Lv 10: HP 32 · Atk 16 · Skl 10 · Spd 14 · Lck 0 · Def 5 · Res 14.",
+   "reinforcements": "[Bonewalker](db:classes/class-bonewalker) ×4 (Lv 5), [Revenant](db:classes/class-revenant) (Lv 5), [Necrodragon](db:classes/class-necrodragon) (Lv 10).",
+   "terrain": "The win gives Clair's Lance.",
+   "variants": {
+    "mod:lunatic": {
+     "bosses": "**Arcanist** Lv 10: HP 32 · Atk 16 · Skl 10 · Spd 14 · Lck 3 · Def 5 · Res 14."
+    }
+   }
+  },
+  {
+   "id": "map-siege-of-zofia-castle",
+   "name": "Siege of Zofia Castle",
+   "firstSeen": "066-deliverance-2",
+   "win": "Hold until the start of turn 10, or defeat every enemy.",
+   "lose": "Clive falls.",
+   "bring": "Fixed: seven units of the Deliverance.",
+   "enemies": "15 in all: [Cavalier](db:classes/class-cavalier) ×8 (Lv 2), [Soldier](db:classes/class-soldier) ×4 (Lv 3), [Paladin](db:classes/class-paladin) (Lv 3), [Mage](db:classes/class-mage) (Lv 2), [Archer](db:classes/class-archer) (Lv 4).",
+   "bosses": "**Slayde** ([Paladin](db:classes/class-paladin)) Lv 3: HP 30 · Atk 13 · Skl 6 · Spd 9 · Lck 0 · Def 9 · Res 5.",
+   "reinforcements": "Waves arrive from turn 4 to turn 8. [Cavalier](db:classes/class-cavalier) ×7 (Lv 3), [Archer](db:classes/class-archer) ×4 (Lv 4–5), [Mage](db:classes/class-mage) ×4 (Lv 2).",
+   "terrain": "All seven alive at the end: Clive's Lance and Lukas's Shield.",
+   "variants": {
+    "mod:lunatic": {
+     "bosses": "**Slayde** ([Paladin](db:classes/class-paladin)) Lv 3: HP 30 · Atk 14 · Skl 7 · Spd 10 · Lck 12 · Def 10 · Res 9."
+    }
+   }
+  },
+  {
+   "id": "map-cipher-legends-i",
+   "name": "Cipher Legends I",
+   "firstSeen": "067-cipher",
+   "win": "Defeat every enemy.",
+   "lose": "Emma, Randal or your leader falls.",
+   "bring": "Up to 10 units.",
+   "enemies": "12 in all: [Mage](db:classes/class-mage) ×5 (Lv 3–5), [Brigand](db:classes/class-brigand) ×3 (Lv 7), [Archer](db:classes/class-archer) ×2 (Lv 6), [Sniper](db:classes/class-sniper) (Lv 3), [Knight](db:classes/class-knight) (Lv 3).",
+   "reinforcements": "They come on turns 3, 5 and 6. [Cavalier](db:classes/class-cavalier) ×8 (Lv 6–7), [Mage](db:classes/class-mage) ×3 (Lv 6), [Paladin](db:classes/class-paladin) (Lv 3).",
+   "terrain": "Emma and Randal fight as green allies and join after the win.",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "020-levels-1"
+    }
+   }
+  },
+  {
+   "id": "map-cipher-legends-ii",
+   "name": "Cipher Legends II",
+   "firstSeen": "067-cipher",
+   "win": "Talk to Shade when she is at about half HP, then defeat every enemy.",
+   "lose": "Yuzu, Shade or your leader falls.",
+   "bring": "Up to 10 units.",
+   "enemies": "11 in all: [Bonewalker](db:classes/class-bonewalker) ×5 (Lv 5), [Arcanist](db:classes/class-arcanist) ×2 (Lv 7), [Revenant](db:classes/class-revenant) ×2 (Lv 5–7), [Saint](db:classes/class-saint) (Lv 3), [Gargoyle](db:classes/class-gargoyle) (Lv 3).",
+   "bosses": "**Shade** ([Saint](db:classes/class-saint)) Lv 3: HP 30 · Atk 12 · Skl 11 · Spd 11 · Lck 7 · Def 8 · Res 13.",
+   "reinforcements": "More arrive during the battle. [Bonewalker](db:classes/class-bonewalker) ×4 (Lv 5), [Witch](db:classes/class-witch) ×2 (Lv 1), [Arcanist](db:classes/class-arcanist) ×2 (Lv 7).",
+   "random": "[Bonewalker Oil](db:items/item-bonewalker-oil) from Bonewalker 3%; [Rusted Shield](db:items/item-rusted-shield) (Steel Shield) from Revenant 0.25%.",
+   "terrain": "Shade starts as an enemy. Do not kill her.",
+   "variants": {
+    "mod:lunatic": {
+     "firstSeen": "020-levels-1"
+    }
+   }
+  }
+ ]
+}

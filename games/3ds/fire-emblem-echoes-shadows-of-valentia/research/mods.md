@@ -67,7 +67,7 @@ Gain factors, original to mod: Fighter 5 to 7, Hero 2 to 5, Cavalier 6 to 8, Pal
 | Dagon, Fire Dragon | Immune to ailments |
 | Arcanist, Cantor | +10 magic hit |
 
-- **Duma's class skill** has two changed values (damage rate 100 to 120, defence pierce 0 to 10). Whether the 120 is damage dealt or damage taken is **not settled**. Plan for the worse case, dealt.
+- **Duma's class skill** has two changed values (damage rate 100 to 120, defence pierce 0 to 10). **The 120 is damage taken, not dealt:** the same fields hold 50 in skills that halve the damage their holder takes. The code also reads them only for skills it names, and this one isn't among them, so it probably does nothing (code-answers 17).
 
 ### Random drops
 
@@ -430,7 +430,7 @@ Alm counts from Fighter 20. Others promote at the lowest level allowed.
 - Mila's Ring stops our critical hits and heals him. Attack speed 17, so 18 or more doubles him.
 - Falchion is Mt 10. Alm at 29 Str does **4** a hit, or 18 with Scendscale (+14, costs 16 HP). At 41 Str it is 16 and 30.
 - Below 52 HP only Falchion, Nosferatu and other marked weapons hurt him. At 29 Str that is **three** Scendscales, at 41 Str **two**.
-- His beam is Atk 52. Alm with 5 Res takes 47 and he now aims at Alm. If the class skill adds 20% to damage dealt, that is 56 and **a kill from full HP**. Give Alm a Dracoshield (+13 Def and Res, weight 10, so he stops doubling).
+- His beam is Atk 52. Alm with 5 Res takes 47 and he now aims at Alm. The class skill adds nothing to it (code-answers 17). Give Alm a Dracoshield (+13 Def and Res, weight 10, so he stops doubling).
 - Everyone else must bring him from 250 to 52: 198 damage. At 50 Atk that is 15 a hit, 14 hits or 7 doubles.
 
 ### The Creation (250 HP, all 50)

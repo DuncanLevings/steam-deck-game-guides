@@ -6,8 +6,8 @@
   "platform": "3ds",
   "edition": "Nintendo 3DS original",
   "cover": "media/cover.jpg",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "084-wrap-up",
   "goal": "full-100",
   "device": {
     "runsVia": "Azahar",
@@ -144,5 +144,485 @@
   "permadeath": {
     "enabled": true,
     "policy": "zero-loss"
-  }
+  },
+  "databases": [
+    {
+      "id": "units",
+      "title": "Characters",
+      "file": "data/units.json",
+      "summaryFields": [
+        "cls",
+        "joins"
+      ],
+      "searchFields": [
+        "army",
+        "foods"
+      ],
+      "fields": [
+        {
+          "key": "army",
+          "label": "Army",
+          "kind": "text"
+        },
+        {
+          "key": "joins",
+          "label": "How they join",
+          "kind": "text"
+        },
+        {
+          "key": "cls",
+          "label": "Class and level on joining",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Stats on joining",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Chance to gain each stat per level",
+          "kind": "text"
+        },
+        {
+          "key": "limits",
+          "label": "Stat limits",
+          "kind": "text"
+        },
+        {
+          "key": "classes",
+          "label": "Classes they can take",
+          "kind": "text"
+        },
+        {
+          "key": "spells",
+          "label": "Spells and when",
+          "kind": "text"
+        },
+        {
+          "key": "foods",
+          "label": "Favourite food",
+          "kind": "text"
+        },
+        {
+          "key": "fatigue",
+          "label": "Fatigue limit",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Bonds with",
+          "kind": "text"
+        },
+        {
+          "key": "gear",
+          "label": "Carries on joining",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "who",
+        "skills"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Stage",
+          "kind": "enum"
+        },
+        {
+          "key": "weapons",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "mov",
+          "label": "Move",
+          "kind": "number"
+        },
+        {
+          "key": "from",
+          "label": "Reached from",
+          "kind": "text"
+        },
+        {
+          "key": "next",
+          "label": "Leads to",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Lowest stats in this class",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Special abilities",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Stat limits",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Level-up changes",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Who can be one",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "arts",
+        "found"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "mt",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Crit",
+          "kind": "number"
+        },
+        {
+          "key": "wt",
+          "label": "Weight",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "arts",
+          "label": "Arts learned from it",
+          "kind": "text"
+        },
+        {
+          "key": "forge",
+          "label": "Forging, total gain at each star",
+          "kind": "list"
+        },
+        {
+          "key": "becomes",
+          "label": "Becomes",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "Where to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "title": "Combat arts",
+      "file": "data/arts.json",
+      "summaryFields": [
+        "kind",
+        "effect"
+      ],
+      "searchFields": [
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "cost",
+          "label": "HP cost",
+          "kind": "number"
+        },
+        {
+          "key": "mt",
+          "label": "Might",
+          "kind": "text"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "text"
+        },
+        {
+          "key": "crit",
+          "label": "Crit",
+          "kind": "text"
+        },
+        {
+          "key": "avoid",
+          "label": "Avoid",
+          "kind": "text"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "Learned from",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "title": "Magic",
+      "file": "data/magic.json",
+      "summaryFields": [
+        "kind",
+        "effect"
+      ],
+      "searchFields": [
+        "who"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "cost",
+          "label": "HP cost",
+          "kind": "number"
+        },
+        {
+          "key": "mt",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Crit",
+          "kind": "number"
+        },
+        {
+          "key": "wt",
+          "label": "Weight",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Who learns it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Battles",
+      "file": "data/maps.json",
+      "summaryFields": [
+        "win",
+        "bring"
+      ],
+      "searchFields": [
+        "bosses",
+        "sure"
+      ],
+      "fields": [
+        {
+          "key": "win",
+          "label": "Win",
+          "kind": "text"
+        },
+        {
+          "key": "lose",
+          "label": "Lose if",
+          "kind": "text"
+        },
+        {
+          "key": "bring",
+          "label": "You can bring",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "bosses",
+          "label": "Leaders",
+          "kind": "text"
+        },
+        {
+          "key": "reinforcements",
+          "label": "Reinforcements",
+          "kind": "text"
+        },
+        {
+          "key": "quest",
+          "label": "Extra enemies while a quest is open",
+          "kind": "text"
+        },
+        {
+          "key": "sure",
+          "label": "Sure drops",
+          "kind": "text"
+        },
+        {
+          "key": "random",
+          "label": "Random drops",
+          "kind": "text"
+        },
+        {
+          "key": "terrain",
+          "label": "Good to know",
+          "kind": "text"
+        },
+        {
+          "key": "note",
+          "label": "Also",
+          "kind": "text"
+        },
+        {
+          "key": "retreat",
+          "label": "Retreat",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "dungeons",
+      "title": "Dungeons",
+      "file": "data/dungeons.json",
+      "summaryFields": [
+        "chests",
+        "springs"
+      ],
+      "searchFields": [
+        "pickups",
+        "enemies"
+      ],
+      "fields": [
+        {
+          "key": "chests",
+          "label": "Chests",
+          "kind": "text"
+        },
+        {
+          "key": "pickups",
+          "label": "Other pickups",
+          "kind": "text"
+        },
+        {
+          "key": "springs",
+          "label": "Springs",
+          "kind": "text"
+        },
+        {
+          "key": "statue",
+          "label": "Mila Idol",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies",
+          "kind": "text"
+        },
+        {
+          "key": "idol",
+          "label": "The idol fight",
+          "kind": "text"
+        },
+        {
+          "key": "quest",
+          "label": "Groups while a quest is open",
+          "kind": "text"
+        },
+        {
+          "key": "rare",
+          "label": "Rare groups",
+          "kind": "text"
+        },
+        {
+          "key": "sure",
+          "label": "Sure drops",
+          "kind": "text"
+        },
+        {
+          "key": "random",
+          "label": "Random drops",
+          "kind": "text"
+        },
+        {
+          "key": "pots",
+          "label": "Pots, crates, barrels and grass",
+          "kind": "text"
+        },
+        {
+          "key": "other",
+          "label": "Also",
+          "kind": "text"
+        }
+      ]
+    }
+  ]
 }

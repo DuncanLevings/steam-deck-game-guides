@@ -1,0 +1,929 @@
+{
+ "id": "classes",
+ "entries": [
+  {
+   "id": "class-villager",
+   "name": "Villager",
+   "tier": "First",
+   "weapons": "Sword",
+   "mov": 4,
+   "from": "[Dread Fighter](db:classes/class-dread-fighter) Lv 10.",
+   "next": "At Lv 3: [Cavalier](db:classes/class-cavalier), [Soldier](db:classes/class-soldier) (men), [Mercenary](db:classes/class-mercenary) (men), [Archer](db:classes/class-archer) (men), [Mage](db:classes/class-mage), [Pegasus Knight](db:classes/class-pegasus-knight) (women), [Cleric](db:classes/class-cleric) (women).",
+   "bases": "HP 26 · Atk 7 · Skl 1 · Spd 2 · Lck 0 · Def 2 · Res 0",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Faye](db:units/unit-faye), [Atlas](db:units/unit-atlas). Anyone else except Alm and Celica with a [Pitchfork](db:items/item-pitchfork). A [Dread Fighter](db:classes/class-dread-fighter) at Lv 10 can return to it freely."
+  },
+  {
+   "id": "class-cavalier",
+   "name": "Cavalier",
+   "tier": "First",
+   "weapons": "Lance",
+   "mov": 7,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "At Lv 7: [Paladin](db:classes/class-paladin).",
+   "bases": "HP 24 · Atk 9 · Skl 3 · Spd 5 · Lck 0 · Def 5 · Res 2",
+   "skills": "Counts as mounted.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Faye](db:units/unit-faye), [Clive](db:units/unit-clive), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "Men: HP 24 · Atk 9 · Skl 3 · Spd 5 · Lck 4 · Def 5 · Res 3. Women: HP 24 · Atk 9 · Skl 3 · Spd 5 · Lck 0 · Def 5 · Res 2"
+    }
+   }
+  },
+  {
+   "id": "class-paladin",
+   "name": "Paladin",
+   "tier": "Second",
+   "weapons": "Lance",
+   "mov": 8,
+   "from": "[Cavalier](db:classes/class-cavalier) Lv 7.",
+   "next": "At Lv 10: [Gold Knight](db:classes/class-gold-knight).",
+   "bases": "HP 28 · Atk 12 · Skl 5 · Spd 8 · Lck 0 · Def 8 · Res 5",
+   "skills": "Counts as mounted.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Faye](db:units/unit-faye), [Clive](db:units/unit-clive), [Mathilda](db:units/unit-mathilda), [Atlas](db:units/unit-atlas), [Conrad](db:units/unit-conrad), [Randal](db:units/unit-randal).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "Men: HP 28 · Atk 12 · Skl 5 · Spd 8 · Lck 10 · Def 8 · Res 8. Women: HP 28 · Atk 12 · Skl 5 · Spd 8 · Lck 0 · Def 8 · Res 5"
+    }
+   }
+  },
+  {
+   "id": "class-gold-knight",
+   "name": "Gold Knight",
+   "tier": "Final",
+   "weapons": "Lance",
+   "mov": 9,
+   "from": "[Paladin](db:classes/class-paladin) Lv 10.",
+   "bases": "HP 40 · Atk 18 · Skl 7 · Spd 12 · Lck 0 · Def 13 · Res 6",
+   "skills": "Counts as mounted.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Faye](db:units/unit-faye), [Clive](db:units/unit-clive), [Mathilda](db:units/unit-mathilda), [Zeke](db:units/unit-zeke), [Mycen](db:units/unit-mycen), [Atlas](db:units/unit-atlas), [Conrad](db:units/unit-conrad), [Randal](db:units/unit-randal).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "Men: HP 40 · Atk 18 · Skl 7 · Spd 15 · Lck 16 · Def 15 · Res 24. Women: HP 40 · Atk 18 · Skl 7 · Spd 12 · Lck 0 · Def 13 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-soldier",
+   "name": "Soldier",
+   "tier": "First",
+   "weapons": "Lance",
+   "mov": 4,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "At Lv 7: [Knight](db:classes/class-knight).",
+   "bases": "HP 26 · Atk 10 · Skl 1 · Spd 3 · Lck 0 · Def 5 · Res 0",
+   "growths": "While in this class: HP +5%, Atk +5%, Spd −10%, Lck −5%, Def +5%.",
+   "who": "[Lukas](db:units/unit-lukas), [Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Forsyth](db:units/unit-forsyth), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 26 · Atk 10 · Skl 1 · Spd 3 · Lck 1 · Def 5 · Res 2"
+    }
+   }
+  },
+  {
+   "id": "class-knight",
+   "name": "Knight",
+   "tier": "Second",
+   "weapons": "Lance",
+   "mov": 4,
+   "from": "[Soldier](db:classes/class-soldier) Lv 7.",
+   "next": "At Lv 10: [Baron](db:classes/class-baron).",
+   "bases": "HP 34 · Atk 16 · Skl 2 · Spd 2 · Lck 0 · Def 12 · Res 1",
+   "skills": "Counts as armoured.",
+   "growths": "While in this class: HP +5%, Atk +5%, Spd −10%, Lck −5%, Def +5%.",
+   "who": "[Lukas](db:units/unit-lukas), [Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Forsyth](db:units/unit-forsyth), [Valbar](db:units/unit-valbar), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 34 · Atk 16 · Skl 2 · Spd 2 · Lck 8 · Def 12 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-baron",
+   "name": "Baron",
+   "tier": "Final",
+   "weapons": "Lance",
+   "mov": 4,
+   "from": "[Knight](db:classes/class-knight) Lv 10.",
+   "bases": "HP 40 · Atk 22 · Skl 6 · Spd 4 · Lck 0 · Def 18 · Res 7",
+   "skills": "Counts as armoured. Half damage from bows.",
+   "growths": "While in this class: HP +5%, Atk +5%, Spd −10%, Lck −5%, Def +5%.",
+   "who": "[Lukas](db:units/unit-lukas), [Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Forsyth](db:units/unit-forsyth), [Valbar](db:units/unit-valbar), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 40 · Atk 22 · Skl 10 · Spd 4 · Lck 12 · Def 18 · Res 7"
+    }
+   }
+  },
+  {
+   "id": "class-fiend",
+   "name": "Fiend",
+   "firstSeen": "037-dolth-keep",
+   "tier": "Enemy",
+   "weapons": "Lance",
+   "mov": 4,
+   "bases": "HP 40 · Atk 22 · Skl 5 · Spd 3 · Lck 0 · Def 19 · Res 10",
+   "skills": "Counts as armoured. Strong Terror: Expel fails on it. Half damage from bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 40 · Atk 22 · Skl 13 · Spd 10 · Lck 20 · Def 23 · Res 12",
+     "skills": "Counts as armoured. Strong Terror: Expel fails on it. Half damage from bows. No damage from terrain. Half damage from swords."
+    }
+   }
+  },
+  {
+   "id": "class-brigand",
+   "name": "Brigand",
+   "tier": "Enemy",
+   "weapons": "Axe",
+   "mov": 4,
+   "bases": "HP 26 · Atk 7 · Skl 1 · Spd 2 · Lck 0 · Def 2 · Res 0",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 26 · Atk 7 · Skl 1 · Spd 2 · Lck 1 · Def 2 · Res 0"
+    }
+   }
+  },
+  {
+   "id": "class-mercenary",
+   "name": "Mercenary",
+   "tier": "First",
+   "weapons": "Sword",
+   "mov": 4,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "At Lv 7: [Myrmidon](db:classes/class-myrmidon).",
+   "bases": "HP 24 · Atk 8 · Skl 8 · Spd 10 · Lck 0 · Def 4 · Res 1",
+   "growths": "While in this class: Atk −5%, Skl +5%, Spd +5%, Def −5%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Saber](db:units/unit-saber), [Kamui](db:units/unit-kamui), [Atlas](db:units/unit-atlas), [Jesse](db:units/unit-jesse).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 24 · Atk 8 · Skl 8 · Spd 10 · Lck 2 · Def 4 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-myrmidon",
+   "name": "Myrmidon",
+   "tier": "Second",
+   "weapons": "Sword",
+   "mov": 5,
+   "from": "[Mercenary](db:classes/class-mercenary) Lv 7.",
+   "next": "At Lv 10: [Dread Fighter](db:classes/class-dread-fighter).",
+   "bases": "HP 30 · Atk 11 · Skl 11 · Spd 14 · Lck 0 · Def 7 · Res 6",
+   "growths": "While in this class: Atk −5%, Skl +5%, Spd +5%, Def −5%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Saber](db:units/unit-saber), [Kamui](db:units/unit-kamui), [Atlas](db:units/unit-atlas), [Jesse](db:units/unit-jesse), [Deen](db:units/unit-deen).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 30 · Atk 11 · Skl 11 · Spd 14 · Lck 6 · Def 7 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-dread-fighter",
+   "name": "Dread Fighter",
+   "tier": "Final",
+   "weapons": "Sword",
+   "mov": 7,
+   "from": "[Myrmidon](db:classes/class-myrmidon) Lv 10.",
+   "next": "At Lv 10: [Villager](db:classes/class-villager).",
+   "bases": "HP 36 · Atk 15 · Skl 16 · Spd 18 · Lck 0 · Def 11 · Res 6",
+   "skills": "Resistance +5. Half damage from magic. Cursed weapons backfire less often.",
+   "growths": "While in this class: Atk −5%, Skl +5%, Spd +5%, Def −5%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Saber](db:units/unit-saber), [Kamui](db:units/unit-kamui), [Atlas](db:units/unit-atlas), [Jesse](db:units/unit-jesse), [Deen](db:units/unit-deen).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 36 · Atk 15 · Skl 18 · Spd 18 · Lck 15 · Def 11 · Res 11"
+    }
+   }
+  },
+  {
+   "id": "class-archer",
+   "name": "Archer",
+   "tier": "First",
+   "weapons": "Bow",
+   "mov": 4,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "At Lv 7: [Sniper](db:classes/class-sniper).",
+   "bases": "HP 24 · Atk 9 · Skl 1 · Spd 2 · Lck 0 · Def 3 · Res 0",
+   "skills": "Bow range +1.",
+   "growths": "While in this class: HP −5%, Skl +10%, Spd −5%, Def −5%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Python](db:units/unit-python), [Leon](db:units/unit-leon), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 24 · Atk 9 · Skl 4 · Spd 2 · Lck 3 · Def 3 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-sniper",
+   "name": "Sniper",
+   "tier": "Second",
+   "weapons": "Bow",
+   "mov": 5,
+   "from": "[Archer](db:classes/class-archer) Lv 7.",
+   "next": "At Lv 10: [Bow Knight](db:classes/class-bow-knight).",
+   "bases": "HP 30 · Atk 12 · Skl 6 · Spd 6 · Lck 0 · Def 6 · Res 2",
+   "skills": "Bow range +2.",
+   "growths": "While in this class: HP −5%, Skl +10%, Spd −5%, Def −5%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Python](db:units/unit-python), [Leon](db:units/unit-leon), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 30 · Atk 12 · Skl 10 · Spd 6 · Lck 6 · Def 6 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-bow-knight",
+   "name": "Bow Knight",
+   "tier": "Final",
+   "weapons": "Bow",
+   "mov": 8,
+   "from": "[Sniper](db:classes/class-sniper) Lv 10.",
+   "bases": "HP 40 · Atk 16 · Skl 8 · Spd 8 · Lck 0 · Def 10 · Res 6",
+   "skills": "Counts as mounted. Bow range +2.",
+   "growths": "While in this class: HP −5%, Skl +10%, Spd −5%, Def −5%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Python](db:units/unit-python), [Leon](db:units/unit-leon), [Atlas](db:units/unit-atlas).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 40 · Atk 16 · Skl 19 · Spd 8 · Lck 12 · Def 10 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-fighter",
+   "name": "Fighter",
+   "tier": "First",
+   "weapons": "Sword",
+   "mov": 5,
+   "next": "[Hero](db:classes/class-hero), by the story in Act 4 at Mila's Idol. No level needed.",
+   "bases": "HP 28 · Atk 10 · Skl 7 · Spd 6 · Lck 7 · Def 6 · Res 4",
+   "who": "[Alm](db:units/unit-alm)."
+  },
+  {
+   "id": "class-hero",
+   "name": "Hero",
+   "tier": "Final",
+   "weapons": "Sword, bow",
+   "mov": 5,
+   "from": "[Fighter](db:classes/class-fighter).",
+   "bases": "HP 36 · Atk 16 · Skl 14 · Spd 14 · Lck 10 · Def 10 · Res 4",
+   "who": "[Alm](db:units/unit-alm)."
+  },
+  {
+   "id": "class-mage",
+   "name": "Mage",
+   "tier": "First",
+   "weapons": "Black magic",
+   "mov": 4,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "Men at Lv 12: [Sage](db:classes/class-sage). Women at Lv 14: [Priestess](db:classes/class-priestess).",
+   "bases": "Men: HP 28 · Atk 8 · Skl 3 · Spd 4 · Lck 0 · Def 5 · Res 8. Women: HP 20 · Atk 9 · Skl 1 · Spd 7 · Lck 5 · Def 2 · Res 10",
+   "growths": "While in this class: men Atk +5%, Skl +5%, Def −10%; women HP −10%, Atk +5%, Skl −5%, Spd +5%, Def −5%, Res +1%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Faye](db:units/unit-faye), [Luthier](db:units/unit-luthier), [Delthea](db:units/unit-delthea), [Mae](db:units/unit-mae), [Boey](db:units/unit-boey), [Atlas](db:units/unit-atlas), [Sonya](db:units/unit-sonya).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "Men: HP 28 · Atk 8 · Skl 3 · Spd 4 · Lck 5 · Def 5 · Res 8. Women: HP 20 · Atk 9 · Skl 1 · Spd 7 · Lck 7 · Def 2 · Res 10"
+    }
+   }
+  },
+  {
+   "id": "class-sage",
+   "name": "Sage",
+   "tier": "Final",
+   "weapons": "Black magic, white magic",
+   "mov": 4,
+   "from": "[Mage](db:classes/class-mage) Lv 12.",
+   "bases": "HP 32 · Atk 12 · Skl 8 · Spd 7 · Lck 0 · Def 6 · Res 9",
+   "skills": "Black magic hit +10.",
+   "growths": "While in this class: Atk +5%, Skl +5%, Def −10%.",
+   "who": "[Gray](db:units/unit-gray), [Tobin](db:units/unit-tobin), [Kliff](db:units/unit-kliff), [Luthier](db:units/unit-luthier), [Boey](db:units/unit-boey), [Atlas](db:units/unit-atlas), [Nomah](db:units/unit-nomah).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 32 · Atk 12 · Skl 8 · Spd 7 · Lck 8 · Def 6 · Res 9"
+    }
+   }
+  },
+  {
+   "id": "class-pegasus-knight",
+   "name": "Pegasus Knight",
+   "tier": "First",
+   "weapons": "Lance",
+   "mov": 7,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "At Lv 12: [Falcon Knight](db:classes/class-falcon-knight).",
+   "bases": "HP 20 · Atk 8 · Skl 4 · Spd 7 · Lck 6 · Def 4 · Res 6",
+   "skills": "Flies over all terrain. Weak to bows. No damage from terrain.",
+   "growths": "While in this class: HP −5%, Atk −5%, Spd +5%, Lck +5%, Def −5%.",
+   "who": "[Faye](db:units/unit-faye), [Clair](db:units/unit-clair), [Palla](db:units/unit-palla), [Catria](db:units/unit-catria), [Est](db:units/unit-est)."
+  },
+  {
+   "id": "class-falcon-knight",
+   "name": "Falcon Knight",
+   "tier": "Final",
+   "weapons": "Lance",
+   "mov": 8,
+   "from": "[Pegasus Knight](db:classes/class-pegasus-knight) Lv 12.",
+   "bases": "HP 34 · Atk 10 · Skl 7 · Spd 12 · Lck 0 · Def 10 · Res 12",
+   "skills": "Flies over all terrain. Weak to bows. Attack +10 against Terrors. No damage from terrain.",
+   "growths": "While in this class: HP −5%, Atk −5%, Spd +5%, Lck +5%, Def −5%.",
+   "who": "[Faye](db:units/unit-faye), [Clair](db:units/unit-clair), [Palla](db:units/unit-palla), [Catria](db:units/unit-catria), [Est](db:units/unit-est), [Emma](db:units/unit-emma).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 34 · Atk 10 · Skl 7 · Spd 12 · Lck 12 · Def 10 · Res 15"
+    }
+   }
+  },
+  {
+   "id": "class-cleric",
+   "name": "Cleric",
+   "tier": "First",
+   "weapons": "Black magic, white magic",
+   "mov": 4,
+   "from": "[Villager](db:classes/class-villager) Lv 3.",
+   "next": "At Lv 12: [Saint](db:classes/class-saint).",
+   "bases": "HP 18 · Atk 7 · Skl 2 · Spd 4 · Lck 4 · Def 1 · Res 10",
+   "growths": "While in this class: HP −10%, Lck +5%, Def −10%, Res +2%.",
+   "who": "[Faye](db:units/unit-faye), [Silque](db:units/unit-silque), [Genny](db:units/unit-genny)."
+  },
+  {
+   "id": "class-saint",
+   "name": "Saint",
+   "tier": "Final",
+   "weapons": "Black magic, white magic",
+   "mov": 5,
+   "from": "[Cleric](db:classes/class-cleric) Lv 12.",
+   "bases": "HP 30 · Atk 10 · Skl 7 · Spd 8 · Lck 0 · Def 5 · Res 8",
+   "skills": "Heals neighbours 5 HP a turn. No damage from terrain.",
+   "growths": "While in this class: HP −10%, Lck +5%, Def −10%, Res +2%.",
+   "who": "[Faye](db:units/unit-faye), [Silque](db:units/unit-silque), [Tatiana](db:units/unit-tatiana), [Genny](db:units/unit-genny), [Shade](db:units/unit-shade)."
+  },
+  {
+   "id": "class-priestess",
+   "name": "Priestess",
+   "tier": "Final",
+   "weapons": "Sword, black magic, white magic",
+   "mov": 4,
+   "from": "[Mage](db:classes/class-mage) Lv 14.",
+   "next": "[Celica](db:units/unit-celica) becomes [Princess](db:classes/class-princess) by the story at the end of Act 3.",
+   "bases": "As a promotion: HP 32 · Atk 12 · Skl 8 · Spd 9 · Lck 0 · Def 6 · Res 6. Celica's own starting class: HP 24 · Atk 5 · Skl 1 · Spd 1 · Lck 0 · Def 1 · Res 0",
+   "growths": "While in this class: HP −10%, Atk +5%, Skl −5%, Spd +5%, Def −5%, Res +1%.",
+   "who": "[Faye](db:units/unit-faye), [Delthea](db:units/unit-delthea), [Celica](db:units/unit-celica), [Mae](db:units/unit-mae), [Sonya](db:units/unit-sonya), [Yuzu](db:units/unit-yuzu).",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "As a promotion: HP 32 · Atk 12 · Skl 8 · Spd 9 · Lck 12 · Def 6 · Res 6. Celica's own starting class: HP 24 · Atk 5 · Skl 1 · Spd 1 · Lck 0 · Def 1 · Res 0"
+    }
+   }
+  },
+  {
+   "id": "class-princess",
+   "name": "Princess",
+   "tier": "Final",
+   "weapons": "Sword, black magic, white magic",
+   "mov": 4,
+   "from": "[Priestess](db:classes/class-priestess).",
+   "bases": "HP 32 · Atk 13 · Skl 10 · Spd 12 · Lck 0 · Def 6 · Res 8",
+   "who": "[Celica](db:units/unit-celica)."
+  },
+  {
+   "id": "class-arcanist",
+   "name": "Arcanist",
+   "tier": "Enemy",
+   "weapons": "Black magic, white magic",
+   "mov": 4,
+   "bases": "HP 28 · Atk 8 · Skl 3 · Spd 4 · Lck 0 · Def 5 · Res 8",
+   "skills": "No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 28 · Atk 8 · Skl 3 · Spd 4 · Lck 3 · Def 5 · Res 8",
+     "skills": "Black magic hit +10. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-cantor",
+   "name": "Cantor",
+   "tier": "Enemy",
+   "weapons": "Black magic, white magic",
+   "mov": 4,
+   "bases": "HP 32 · Atk 12 · Skl 8 · Spd 7 · Lck 0 · Def 6 · Res 9",
+   "skills": "Heals itself 5 HP a turn. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 32 · Atk 12 · Skl 8 · Spd 7 · Lck 4 · Def 6 · Res 9",
+     "skills": "Heals itself 5 HP a turn. Black magic hit +10. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-witch",
+   "name": "Witch",
+   "tier": "Enemy",
+   "weapons": "Black magic, white magic",
+   "mov": 4,
+   "bases": "HP 22 · Atk 10 · Skl 12 · Spd 8 · Lck 0 · Def 4 · Res 14",
+   "skills": "No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 22 · Atk 10 · Skl 12 · Spd 8 · Lck 6 · Def 4 · Res 14"
+    }
+   }
+  },
+  {
+   "id": "class-revenant",
+   "name": "Revenant",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 4,
+   "bases": "HP 36 · Atk 5 · Skl 1 · Spd 1 · Lck 0 · Def 1 · Res 0",
+   "skills": "Terror. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 36 · Atk 5 · Skl 2 · Spd 1 · Lck 0 · Def 1 · Res 0"
+    }
+   }
+  },
+  {
+   "id": "class-entombed",
+   "name": "Entombed",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 6,
+   "bases": "HP 18 · Atk 18 · Skl 9 · Spd 8 · Lck 12 · Def 3 · Res 8",
+   "skills": "Terror. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 18 · Atk 22 · Skl 12 · Spd 10 · Lck 17 · Def 3 · Res 8",
+     "skills": "Terror. Attacks twice. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-bonewalker",
+   "name": "Bonewalker",
+   "tier": "Enemy",
+   "weapons": "Sword, claws, breath or other natural weapons",
+   "mov": 5,
+   "bases": "HP 30 · Atk 10 · Skl 1 · Spd 2 · Lck 0 · Def 8 · Res 3",
+   "skills": "Terror. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 30 · Atk 10 · Skl 4 · Spd 2 · Lck 2 · Def 8 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-lich",
+   "name": "Lich",
+   "firstSeen": "048-duma-tower",
+   "tier": "Enemy",
+   "weapons": "Sword, claws, breath or other natural weapons",
+   "mov": 5,
+   "bases": "HP 38 · Atk 18 · Skl 5 · Spd 3 · Lck 0 · Def 15 · Res 6",
+   "skills": "Strong Terror: Expel fails on it. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 38 · Atk 18 · Skl 5 · Spd 3 · Lck 11 · Def 15 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-gargoyle",
+   "name": "Gargoyle",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 7,
+   "bases": "HP 26 · Atk 8 · Skl 3 · Spd 9 · Lck 0 · Def 7 · Res 7",
+   "skills": "Terror. Flies over all terrain. Weak to bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 26 · Atk 8 · Skl 3 · Spd 9 · Lck 6 · Def 7 · Res 7"
+    }
+   }
+  },
+  {
+   "id": "class-deathgoyle",
+   "name": "Deathgoyle",
+   "firstSeen": "048-duma-tower",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 7,
+   "bases": "HP 34 · Atk 15 · Skl 11 · Spd 16 · Lck 0 · Def 10 · Res 10",
+   "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 34 · Atk 15 · Skl 11 · Spd 16 · Lck 23 · Def 10 · Res 10",
+     "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. Attacks twice. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-necrodragon",
+   "name": "Necrodragon",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 8,
+   "bases": "HP 40 · Atk 15 · Skl 1 · Spd 5 · Lck 0 · Def 12 · Res 12",
+   "skills": "Terror. Flies over all terrain. Weak to bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 40 · Atk 15 · Skl 1 · Spd 5 · Lck 4 · Def 12 · Res 12"
+    }
+   }
+  },
+  {
+   "id": "class-white-dragon",
+   "name": "White Dragon",
+   "firstSeen": "048-duma-tower",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 8,
+   "bases": "HP 40 · Atk 24 · Skl 8 · Spd 12 · Lck 0 · Def 20 · Res 17",
+   "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 40 · Atk 24 · Skl 8 · Spd 12 · Lck 14 · Def 20 · Res 17"
+    }
+   }
+  },
+  {
+   "id": "class-mogall",
+   "name": "Mogall",
+   "firstSeen": "047-swamps-of-duma",
+   "tier": "Enemy",
+   "weapons": "White magic, claws, breath or other natural weapons",
+   "mov": 3,
+   "bases": "HP 32 · Atk 15 · Skl 10 · Spd 18 · Lck 0 · Def 8 · Res 4",
+   "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. May split into two when hit. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 32 · Atk 15 · Skl 10 · Spd 18 · Lck 21 · Def 8 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-fell-god",
+   "name": "Fell God",
+   "firstSeen": "062-final-battle",
+   "tier": "Enemy",
+   "weapons": "Black magic, white magic, claws, breath or other natural weapons",
+   "mov": 2,
+   "bases": "HP 182 · Atk 11 · Skl 1 · Spd 1 · Lck 0 · Def 11 · Res 20",
+   "skills": "A god: only a few attacks can finish it. Heals itself each turn. No damage from terrain. Immune to poison and stun.",
+   "who": "Enemies only."
+  },
+  {
+   "id": "class-dumas-apostle",
+   "name": "Duma's Apostle",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 8,
+   "bases": "HP 48 · Atk 17 · Skl 1 · Spd 3 · Lck 0 · Def 14 · Res 10",
+   "skills": "Flies over all terrain. Weak to bows. No damage from terrain. Immune to poison and stun.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 48 · Atk 17 · Skl 1 · Spd 3 · Lck 9 · Def 14 · Res 10"
+    }
+   }
+  },
+  {
+   "id": "class-dracul",
+   "name": "Dracul",
+   "tier": "Rare enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 5,
+   "bases": "HP 44 · Atk 18 · Skl 10 · Spd 10 · Lck 0 · Def 2 · Res 2",
+   "skills": "Strong Terror: Expel fails on it. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 44 · Atk 18 · Skl 10 · Spd 10 · Lck 10 · Def 2 · Res 2"
+    }
+   }
+  },
+  {
+   "id": "class-titan",
+   "name": "Titan",
+   "tier": "Rare enemy",
+   "weapons": "Axe",
+   "mov": 6,
+   "bases": "HP 40 · Atk 20 · Skl 8 · Spd 4 · Lck 0 · Def 16 · Res 8",
+   "skills": "Strong Terror: Expel fails on it. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 40 · Atk 20 · Skl 8 · Spd 4 · Lck 15 · Def 16 · Res 8",
+     "skills": "Strong Terror: Expel fails on it. Half damage from lances. Half damage from bows. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-garuda",
+   "name": "Garuda",
+   "tier": "Rare enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 8,
+   "bases": "HP 38 · Atk 16 · Skl 12 · Spd 17 · Lck 0 · Def 12 · Res 8",
+   "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 38 · Atk 16 · Skl 12 · Spd 17 · Lck 14 · Def 12 · Res 10",
+     "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. Attacks twice. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-guardian",
+   "name": "Guardian",
+   "tier": "Rare enemy",
+   "weapons": "Lance",
+   "mov": 5,
+   "bases": "HP 40 · Atk 24 · Skl 5 · Spd 3 · Lck 0 · Def 20 · Res 7",
+   "skills": "Strong Terror: Expel fails on it. Counts as armoured. Half damage from bows. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 52 · Atk 24 · Skl 14 · Spd 10 · Lck 17 · Def 20 · Res 12",
+     "skills": "Strong Terror: Expel fails on it. Counts as armoured. Half damage from bows. No damage from terrain. Half damage from swords."
+    }
+   }
+  },
+  {
+   "id": "class-vestal",
+   "name": "Vestal",
+   "firstSeen": "082-the-creation",
+   "tier": "Rare enemy",
+   "weapons": "Black magic, white magic",
+   "mov": 5,
+   "bases": "HP 34 · Atk 16 · Skl 13 · Spd 12 · Lck 0 · Def 9 · Res 16",
+   "skills": "No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 34 · Atk 16 · Skl 13 · Spd 12 · Lck 27 · Def 9 · Res 16"
+    }
+   }
+  },
+  {
+   "id": "class-fafnir",
+   "name": "Fafnir",
+   "firstSeen": "043-levels-3",
+   "tier": "Rare enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 9,
+   "bases": "HP 46 · Atk 26 · Skl 10 · Spd 12 · Lck 0 · Def 18 · Res 14",
+   "skills": "Strong Terror: Expel fails on it. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 46 · Atk 26 · Skl 10 · Spd 12 · Lck 13 · Def 18 · Res 14"
+    }
+   }
+  },
+  {
+   "id": "class-dagon",
+   "name": "Dagon",
+   "firstSeen": "063-furia-harbor",
+   "tier": "Rare enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 3,
+   "bases": "HP 32 · Atk 18 · Skl 10 · Spd 8 · Lck 0 · Def 23 · Res 18",
+   "skills": "Dragon. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "mov": 4,
+     "bases": "HP 52 · Atk 18 · Skl 10 · Spd 8 · Lck 17 · Def 23 · Res 18",
+     "skills": "Dragon. Immune to poison and stun. Half damage from bows. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-balor",
+   "name": "Balor",
+   "firstSeen": "059-duma-temple",
+   "tier": "Rare enemy",
+   "weapons": "White magic, claws, breath or other natural weapons",
+   "mov": 3,
+   "bases": "HP 46 · Atk 20 · Skl 14 · Spd 19 · Lck 0 · Def 13 · Res 8",
+   "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. May split into two when hit. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 46 · Atk 20 · Skl 14 · Spd 19 · Lck 25 · Def 13 · Res 8",
+     "skills": "Strong Terror: Expel fails on it. Flies over all terrain. Weak to bows. May split into two when hit. No damage from terrain. Attacks twice."
+    }
+   }
+  },
+  {
+   "id": "class-deimos",
+   "name": "Deimos",
+   "firstSeen": "071-thabes-1",
+   "tier": "Enemy",
+   "weapons": "Axe, black magic, claws, breath or other natural weapons",
+   "mov": 6,
+   "bases": "HP 65 · Atk 25 · Skl 18 · Spd 10 · Lck 0 · Def 25 · Res 16",
+   "skills": "Strong Terror: Expel fails on it. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 52 · Atk 15 · Skl 18 · Spd 10 · Lck 19 · Def 23 · Res 16",
+     "skills": "Strong Terror: Expel fails on it. Half damage from lances. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-fire-dragon",
+   "name": "Fire Dragon",
+   "firstSeen": "071-thabes-1",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 4,
+   "bases": "HP 50 · Atk 20 · Skl 17 · Spd 11 · Lck 0 · Def 26 · Res 18",
+   "skills": "Dragon. No damage from terrain.",
+   "who": "Enemies only.",
+   "variants": {
+    "mod:lunatic": {
+     "bases": "HP 52 · Atk 20 · Skl 17 · Spd 11 · Lck 22 · Def 26 · Res 18",
+     "skills": "Dragon. Half damage from swords. Half damage from bows. Immune to poison and stun. No damage from terrain."
+    }
+   }
+  },
+  {
+   "id": "class-fell-dragon",
+   "name": "Fell Dragon",
+   "firstSeen": "082-the-creation",
+   "tier": "Enemy",
+   "weapons": "Black magic, white magic, claws, breath or other natural weapons",
+   "mov": 2,
+   "bases": "HP 150 · Atk 12 · Skl 3 · Spd 2 · Lck 0 · Def 11 · Res 20",
+   "skills": "Heals itself each turn. Takes half damage from everything. No damage from terrain. A god-like dragon. Immune to poison and stun.",
+   "who": "Enemies only."
+  },
+  {
+   "id": "class-tomb-lord",
+   "name": "Tomb Lord",
+   "firstSeen": "073-strongest-1",
+   "tier": "Enemy",
+   "weapons": "Claws, breath or other natural weapons",
+   "mov": 5,
+   "bases": "HP 36 · Atk 27 · Skl 10 · Spd 12 · Lck 7 · Def 15 · Res 12",
+   "skills": "Terror. Gives very high experience. No damage from terrain.",
+   "who": "Enemies only."
+  },
+  {
+   "id": "class-skogul",
+   "name": "Skogul",
+   "firstSeen": "079-strongest-7",
+   "tier": "Overclass",
+   "weapons": "Lance",
+   "mov": 10,
+   "from": "[Gold Knight](db:classes/class-gold-knight) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 46 · Atk 22 · Skl 10 · Spd 15 · Lck 0 · Def 16 · Res 9",
+   "skills": "Counts as mounted.",
+   "caps": "Adds to the unit's own stat limits: Atk +2, Skl +1, Spd +1, Lck +2, Def +2.",
+   "growths": "While in this class: Atk +5%, Skl +5%, Spd +5%.",
+   "who": "Anyone who reached [Gold Knight](db:classes/class-gold-knight)."
+  },
+  {
+   "id": "class-spartan",
+   "name": "Spartan",
+   "firstSeen": "079-strongest-7",
+   "tier": "Overclass",
+   "weapons": "Lance",
+   "mov": 4,
+   "from": "[Baron](db:classes/class-baron) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 46 · Atk 26 · Skl 8 · Spd 6 · Lck 0 · Def 22 · Res 8",
+   "skills": "Counts as armoured. Half damage from bows. Can guard fully against attacks.",
+   "caps": "Adds to the unit's own stat limits: Atk +5, Def +5.",
+   "growths": "While in this class: HP +10%, Atk +5%, Spd −5%, Lck −5%, Def +10%.",
+   "who": "Anyone who reached [Baron](db:classes/class-baron)."
+  },
+  {
+   "id": "class-harrier",
+   "name": "Harrier",
+   "firstSeen": "079-strongest-7",
+   "tier": "Overclass",
+   "weapons": "Lance, black magic",
+   "mov": 8,
+   "from": "[Falcon Knight](db:classes/class-falcon-knight) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 38 · Atk 13 · Skl 10 · Spd 14 · Lck 0 · Def 12 · Res 14",
+   "skills": "Flies over all terrain. Weak to bows. Attack +10 against Terrors. No damage from terrain. Learns [Fire](db:magic/spell-fire).",
+   "caps": "Adds to the unit's own stat limits: Skl +1, Spd +1, Lck +2, Res +2.",
+   "growths": "While in this class: HP −5%, Atk −5%, Skl +5%, Spd +5%, Lck +5%, Res +1%.",
+   "who": "Anyone who reached [Falcon Knight](db:classes/class-falcon-knight)."
+  },
+  {
+   "id": "class-enchantress",
+   "name": "Enchantress",
+   "firstSeen": "079-strongest-7",
+   "tier": "Overclass",
+   "weapons": "Sword, black magic, white magic",
+   "mov": 4,
+   "from": "[Priestess](db:classes/class-priestess) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 36 · Atk 14 · Skl 10 · Spd 11 · Lck 0 · Def 8 · Res 8",
+   "skills": "Learns [Mire](db:magic/spell-mire) and [Death](db:magic/spell-death).",
+   "caps": "Adds to the unit's own stat limits: Atk +3, Spd +1, Lck +2, Res +3.",
+   "growths": "While in this class: HP −5%, Atk +5%, Skl −5%, Spd +5%, Def −5%, Res +3%.",
+   "who": "Anyone who reached [Priestess](db:classes/class-priestess)."
+  },
+  {
+   "id": "class-exemplar",
+   "name": "Exemplar",
+   "firstSeen": "077-strongest-5",
+   "tier": "Overclass",
+   "weapons": "Black magic, white magic",
+   "mov": 5,
+   "from": "[Saint](db:classes/class-saint) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 35 · Atk 12 · Skl 9 · Spd 10 · Lck 0 · Def 6 · Res 10",
+   "skills": "Heals neighbours 5 HP a turn. No damage from terrain. Learns M Shield and Rest.",
+   "caps": "Adds to the unit's own stat limits: Atk +1, Lck +2, Res +5.",
+   "growths": "While in this class: HP −5%, Lck +5%, Def −5%, Res +3%.",
+   "who": "Anyone who reached [Saint](db:classes/class-saint)."
+  },
+  {
+   "id": "class-yasha",
+   "name": "Yasha",
+   "firstSeen": "077-strongest-5",
+   "tier": "Overclass",
+   "weapons": "Sword",
+   "mov": 7,
+   "from": "[Dread Fighter](db:classes/class-dread-fighter) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 40 · Atk 18 · Skl 20 · Spd 22 · Lck 0 · Def 14 · Res 9",
+   "skills": "Resistance +5. Half damage from magic. Cursed weapons backfire less often. Its attacks can spread poison.",
+   "caps": "Adds to the unit's own stat limits: Atk +1, Skl +4, Spd +4, Res +1.",
+   "growths": "While in this class: Atk +5%, Skl +5%, Spd +5%.",
+   "who": "Anyone who reached [Dread Fighter](db:classes/class-dread-fighter)."
+  },
+  {
+   "id": "class-oliphantier",
+   "name": "Oliphantier",
+   "firstSeen": "077-strongest-5",
+   "tier": "Overclass",
+   "weapons": "Bow",
+   "mov": 7,
+   "from": "[Bow Knight](db:classes/class-bow-knight) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 43 · Atk 18 · Skl 10 · Spd 10 · Lck 0 · Def 12 · Res 7",
+   "skills": "Counts as mounted. Bow range +3.",
+   "caps": "Adds to the unit's own stat limits: Atk +1, Skl +2, Spd +1.",
+   "growths": "While in this class: Atk +5%, Skl +10%, Spd −5%, Def −5%.",
+   "who": "Anyone who reached [Bow Knight](db:classes/class-bow-knight)."
+  },
+  {
+   "id": "class-guru",
+   "name": "Guru",
+   "firstSeen": "079-strongest-7",
+   "tier": "Overclass",
+   "weapons": "Black magic, white magic",
+   "mov": 4,
+   "from": "[Sage](db:classes/class-sage) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 37 · Atk 15 · Skl 11 · Spd 10 · Lck 0 · Def 9 · Res 12",
+   "skills": "Black magic hit +10. Learns a stronger [Invoke](db:magic/spell-invoke).",
+   "caps": "Adds to the unit's own stat limits: Atk +1, Skl +2, Spd +1, Lck +1, Res +1.",
+   "growths": "While in this class: Atk +10%, Skl +5%, Lck +5%, Def −5%.",
+   "who": "Anyone who reached [Sage](db:classes/class-sage)."
+  },
+  {
+   "id": "class-rigain",
+   "name": "Rigain",
+   "firstSeen": "077-strongest-5",
+   "tier": "Overclass",
+   "weapons": "Sword, black magic, white magic",
+   "mov": 4,
+   "from": "[Princess](db:classes/class-princess) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 38 · Atk 16 · Skl 12 · Spd 16 · Lck 0 · Def 10 · Res 12",
+   "skills": "Learns [Aura](db:magic/spell-aura).",
+   "caps": "Adds to the unit's own stat limits: Atk +2, Skl +2, Spd +2, Lck +5, Def +2, Res +2.",
+   "growths": "While in this class: Skl +5%, Spd +5%, Lck +5%, Res +3%.",
+   "who": "[Celica](db:units/unit-celica)."
+  },
+  {
+   "id": "class-conqueror",
+   "name": "Conqueror",
+   "firstSeen": "077-strongest-5",
+   "tier": "Overclass",
+   "weapons": "Sword, bow",
+   "mov": 5,
+   "from": "[Hero](db:classes/class-hero) at Lv 20, at a Lost Altar (add-on content).",
+   "bases": "HP 42 · Atk 20 · Skl 17 · Spd 16 · Lck 10 · Def 10 · Res 6",
+   "skills": "Bow range +1.",
+   "caps": "Adds to the unit's own stat limits: Atk +4, Skl +3, Spd +1, Lck +5, Def +2.",
+   "growths": "While in this class: HP +5%, Atk +5%, Def +5%, Res +3%.",
+   "who": "[Alm](db:units/unit-alm)."
+  }
+ ]
+}
