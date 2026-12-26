@@ -1,5 +1,7 @@
 # Route plan — The Minish Cap (Stage 3 skeleton)
 
+**Approved by the owner 2026-12-25.** Reborn difficulty: Wind if a Stage 4 check of the patched ROM clears the options-reset bug, otherwise Water.
+
 Stage 3, 2026-12-25. Awaiting owner approval. Inputs: `gate.md` (approved 2026-12-25), `stages.md`, `missables.md`, `coverage.md` and `../coverage.json`, `systems.md`, `rates.md`, `endgame.md`, `difficulty.md`, `data.md`, `reconcile.md`, `mods.md`, `device-compat.md`. Phase stubs are in `../phases/` (planned steps in a comment in each), handbook stubs in `../handbook/`. Fusion numbers below are game ids (`fusion-NNN` in `coverage.json`), not the K numbers in `coverage.md`.
 
 ## Principles used
