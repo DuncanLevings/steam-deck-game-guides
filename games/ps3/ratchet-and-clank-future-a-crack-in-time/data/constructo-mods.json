@@ -1,0 +1,236 @@
+{
+  "id": "constructo-mods",
+  "entries": [
+    {
+      "id": "part-pistol-barrel-blast",
+      "name": "Blast Chamber",
+      "firstSeen": "02-quantos",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Chamber",
+      "effect": "Blast rounds that knock enemies back",
+      "stats": "+25% damage, more knockback",
+      "where": "Quantos: moving platforms on the way to the third child",
+      "route": "[Step](step:02-quantos-children)"
+    },
+    {
+      "id": "part-pistol-barrel-beam",
+      "name": "Beam Chamber",
+      "firstSeen": "04-phylax-sector",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Chamber",
+      "effect": "Beam rounds with longer reach",
+      "stats": "+15% damage, +25% range",
+      "where": "Kill all 50 enemies on Phylax Tau",
+      "route": "[Step](step:04-phylax-sector-sigma-tau)"
+    },
+    {
+      "id": "part-pistol-stock-charge",
+      "name": "Charge Trigger",
+      "firstSeen": "06-torren-iv",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Trigger",
+      "effect": "Hold to charge a stronger shot",
+      "stats": "+20% damage, +25% ammo",
+      "where": "Molonoth Fields: follow the bolt trail past the vendor bridge",
+      "route": "[Step](step:06-torren-iv-pass)"
+    },
+    {
+      "id": "part-bomb-glove-mine",
+      "name": "Proximity Trigger",
+      "firstSeen": "07-terachnos",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Trigger",
+      "effect": "Bombs sit as mines until an enemy comes near",
+      "stats": "+15% damage, +20% fire rate, +20% blast area",
+      "where": "Axiom City: end of the rotating Swingshot platforms",
+      "route": "[Step](step:07-terachnos-bus-depot)"
+    },
+    {
+      "id": "part-bomb-type-pillar",
+      "name": "Skyburst Payload",
+      "firstSeen": "07-terachnos",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Payload",
+      "effect": "Tight upward blast",
+      "stats": "+25% damage, +20% range, −50% blast area",
+      "where": "Axiom City: side room after the first Pollyx fight",
+      "route": "[Step](step:07-terachnos-pollyx)"
+    },
+    {
+      "id": "part-bomb-glove-grenade",
+      "name": "Timed Trigger",
+      "firstSeen": "08-vela-sector",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Trigger",
+      "effect": "Bombs thrown as timed grenades",
+      "stats": "+25% damage, +30% fire rate, +40% range",
+      "where": "Kill all 60 enemies on Vela Sigma",
+      "route": "[Step](step:08-vela-sector-sigma-tau)"
+    },
+    {
+      "id": "part-pistol-stock-rapid",
+      "name": "Rapid Fire Trigger",
+      "firstSeen": "10-lumos",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Trigger",
+      "effect": "Rapid fire",
+      "stats": "−20% damage, +66% fire rate, +50% ammo",
+      "where": "Krell Canyon: throw a battery bot into the socket beside the vendor",
+      "route": "[Step](step:10-lumos-odin)"
+    },
+    {
+      "id": "part-shotgun-barrel-slugs",
+      "name": "Slug Chamber",
+      "firstSeen": "10-lumos",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Chamber",
+      "effect": "Heavy slugs instead of pellets",
+      "stats": "+30% damage, −20% fire rate, −30% blast area, −20% projectiles",
+      "where": "Krell Canyon: opening beside the first nectar plant in the caves",
+      "route": "[Step](step:10-lumos-vogal)"
+    },
+    {
+      "id": "part-pistol-clip-explosive",
+      "name": "Impactor Upgrade",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Upgrade",
+      "effect": "Explosive rounds",
+      "stats": "+20% damage, −20% fire rate, more knockback",
+      "where": "Battleplex: first win of The Art of Negotiation",
+      "route": "[Step](step:11-battleplex-bronze-silver-silver)"
+    },
+    {
+      "id": "part-bomb-effect-shrapnel",
+      "name": "Shrapnel Upgrade",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Upgrade",
+      "effect": "Blasts throw shrapnel",
+      "stats": "+10% damage, extra fragments",
+      "where": "Battleplex: first win of Return to Sender",
+      "route": "[Step](step:11-battleplex-bronze-silver-bronze)"
+    },
+    {
+      "id": "part-shotgun-clip-taser",
+      "name": "Galvanic Upgrade",
+      "firstSeen": "12-battleplex-gold",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Upgrade",
+      "effect": "Shocking rounds",
+      "stats": "No stat change",
+      "where": "Battleplex: first win of Agorian Roulette",
+      "route": "[Step](step:12-battleplex-gold-gold)"
+    },
+    {
+      "id": "part-shotgun-barrel-flechettes",
+      "name": "Lance Chamber",
+      "firstSeen": "13-zanifar",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Chamber",
+      "effect": "Flechettes: longer reach, more projectiles",
+      "stats": "+25% ammo, +25% range, +20% projectiles, no knockback",
+      "where": "Zanifar: bolt trail behind the crane after oiling the crank",
+      "route": "[Step](step:13-zanifar-outpost)"
+    },
+    {
+      "id": "part-shotgun-stock-wide",
+      "name": "Double Barrel",
+      "firstSeen": "15-korthos-sector",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Barrel",
+      "effect": "Wide spread",
+      "stats": "+20% damage",
+      "where": "Kill all 25 enemies on Korthos Omega",
+      "route": "[Step](step:15-korthos-sector-kill-moons)"
+    },
+    {
+      "id": "part-shotgun-stock-narrow",
+      "name": "Choke Barrel",
+      "firstSeen": "15-korthos-sector",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Barrel",
+      "effect": "Narrow spread",
+      "stats": "+20% damage, more knockback",
+      "where": "Kill all 25 enemies on Korthos Tau",
+      "route": "[Step](step:15-korthos-sector-kill-moons)"
+    },
+    {
+      "id": "part-bomb-type-shockwave",
+      "name": "Shockwave Payload",
+      "firstSeen": "15-korthos-sector",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Payload",
+      "effect": "Wide shockwave blast",
+      "stats": "−20% damage, +20% range, +25% blast area",
+      "where": "Kill all 25 enemies on Korthos Sigma",
+      "route": "[Step](step:15-korthos-sector-kill-moons)"
+    },
+    {
+      "id": "part-pistol-clip-hot-shot",
+      "name": "Scorcher Upgrade",
+      "firstSeen": "17-vapedia",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Upgrade",
+      "effect": "Burning rounds",
+      "stats": "+20% damage, no knockback",
+      "where": "Vapedia: jump the gap outside after the room of enemies",
+      "route": "[Step](step:17-vapedia-rooms)"
+    },
+    {
+      "id": "part-shotgun-clip-bombs",
+      "name": "Detonator Upgrade",
+      "firstSeen": "18-battleplex-raritanium",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Upgrade",
+      "effect": "Exploding rounds",
+      "stats": "+20% damage",
+      "where": "Battleplex: first win of The Exterminator",
+      "route": "[Step](step:18-battleplex-raritanium-raritanium)"
+    },
+    {
+      "id": "part-shotgun-clip-piercing",
+      "name": "Perforator Upgrade",
+      "firstSeen": "19-bernilius-sector",
+      "weapon": "[Constructo Shotgun](db:weapons/wpn-custom-shotgun)",
+      "slot": "Upgrade",
+      "effect": "Piercing rounds",
+      "stats": "No stat change",
+      "where": "Kill all 40 enemies on Bernilius Sigma",
+      "route": "[Step](step:19-bernilius-sector-kill-moons)"
+    },
+    {
+      "id": "part-bomb-effect-lava",
+      "name": "Toxic Upgrade",
+      "firstSeen": "19-bernilius-sector",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Upgrade",
+      "effect": "Blasts leave a damaging pool",
+      "stats": "+10% damage, −10% projectiles",
+      "where": "Kill all 30 enemies on Bernilius Tau",
+      "route": "[Step](step:19-bernilius-sector-kill-moons)"
+    },
+    {
+      "id": "part-pistol-clip-ricochet",
+      "name": "Ricochet Upgrade",
+      "firstSeen": "20-nefarious-station",
+      "weapon": "[Constructo Pistol](db:weapons/wpn-custom-pistol)",
+      "slot": "Upgrade",
+      "effect": "Rounds that ricochet",
+      "stats": "+20% damage",
+      "where": "Nefarious Station: behind the rocks left of the armour vendor",
+      "route": "[Step](step:20-nefarious-station-arrive)"
+    },
+    {
+      "id": "part-bomb-effect-bomblets",
+      "name": "Barrage Upgrade",
+      "firstSeen": "22-corvus-sector",
+      "weapon": "[Constructo Bomb](db:weapons/wpn-custom-bomb)",
+      "slot": "Upgrade",
+      "effect": "Blasts scatter bomblets",
+      "stats": "+10% damage",
+      "where": "Kill all 40 enemies on Corvus Tau",
+      "route": "[Step](step:22-corvus-sector-kill-moons)"
+    }
+  ]
+}

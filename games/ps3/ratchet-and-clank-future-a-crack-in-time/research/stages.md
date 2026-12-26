@@ -187,6 +187,7 @@ Each entry: opens / missions (story; *optional*) / bosses / collectibles with ga
 - Unlocks: Battleplex return (§D), Bernilius ships, the Nefarious barrier (21 Z).
 
 ### ST-20 Agorian Battleplex, Raritanium Cup (optional)
+- **Unlock (settled, phase 13-19 writer, 2026-12-26):** the Raritanium Cup needs the **Gold Cup done plus the Bernilius Sector entered once**. Entering Korthos after Bernilius has been entered sets `Arena_Visit2` and Mac calls with the optional Return to the Battleplex mission (Lua SPACE_SECTOR_3/functions.lua:2225-2233 `f_arena2_unlock`); the Raritanium challenges are added on landing only with `Arena_Visit2` and the Gold Cup done (AGORIAN_ARENA main.lua:9-15, arena_chal_gold_5.lua:153). Vapedia itself is not a condition. This supersedes the next line where they differ.
 - Opens: the optional "return to the Battleplex" mission is added once Vapedia is done and either a Bernilius moon is finished, 15 minutes pass in Bernilius, or another sector is entered (Lua SPACE_SECTOR_4/functions.lua:1236-1295, space.lua:113-119; SPACE_SECTOR_3/functions.lua:2225-2233). IGN 115: fly into Korthos and wait for the call. S002 L1518 also requires Gold first (not visible in the scripts read; C-ST7).
 - Prizes in §D (Z, HP7, Mod, Treasure Mapper, Chimp-o-Matic).
 
@@ -326,7 +327,7 @@ Weapon-gated global SPs: Shock Therapy (Mag-Net + Tesla), Friend of Fred (Rift I
 | C-ST4 | S002 prices for Zurkon 4k, Groovitron 15k, Buzz Blades 30k, Mag-Net 40k | These are the four ToD-save discount weapons (`facts.md` WH033); data and IGN give 6k, 22k, 48k, 74k. Data wins; the discount is a separate note |
 | C-ST5 | CryoMine price: IGN 080 45,000 vs data and S002 41,000 | Data wins (41,000) |
 | C-ST6 | Bernilius space boss name (S002 L1899 vs data/IGN "Carina") | Data and IGN 110 win: Valkyrie Carina |
-| C-ST7 | Raritanium prerequisite: S002 says Gold cup + Vapedia; IGN says after Vapedia; scripts show the Vapedia condition only | Vapedia condition settled by data; whether Gold must be done is unverified in the scripts read (arena scripts not walked). Both walkthroughs reach it with Gold done, so the route does Gold first; no risk |
+| C-ST7 | Raritanium prerequisite: S002 says Gold cup + Vapedia; IGN says after Vapedia | **Settled** from the arena and Korthos scripts: Gold Cup done plus the Bernilius Sector entered once (see ST-20). Vapedia is not itself a condition |
 | C-ST8 | Where gear is bought: S002 table vs body (OmniSoaker/Hoverboots swapped in its gadget table; Sonic Eruptor, Ectoflux and Groovitron placed differently) | Data sale-open rows and IGN agree: Hoverboots Molonoth, OmniSoaker Krell, Eruptor Zolar, Ectoflux Axiom, Groovitron Battleplex |
 | C-ST9 | Tombli access: IGN 079 wrench vs S002 Ship Tether | Data gate is the Tether (12 Z) |
 | C-ST10 | Armour names per row (`data.md` §6 left open) | IGN 047/075/123 and S002 L604-612: LVL2 Ectoflux 10,000 (Axiom), LVL3 Thermaflux 50,000 (Battleplex), LVL4 Hyperflux 250,000 (Gimlick), starting Holoflux. Settled |
@@ -338,7 +339,7 @@ Weapon-gated global SPs: Shock Therapy (Mag-Net + Tesla), Friend of Fred (Rift I
 
 ## I. Gaps
 
-- Arena scripts were not walked for the Gold → Raritanium dependency (C-ST7) or for repeat-prize amounts.
+- Arena scripts were walked in Stage 4 for the Gold → Raritanium dependency (C-ST7, settled); repeat-prize amounts come from the executable (`confirm-code.md` §3).
 - Whether GC1 can be fully replayed with the Outta Time timer volumes armed on a return is not shown in the scripts read (`missables.md` M3).
 - Holo-guise, Heli-pack and Time Bomb handover points come from walkthroughs only (no script mapping attempted).
 - EBOOT-only items remain as in `data.md` §12 (difficulty trophies, Challenge Mode rules, GC B-D entry triggers).

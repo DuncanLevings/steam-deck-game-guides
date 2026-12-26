@@ -1,0 +1,87 @@
+{
+  "id": "aphelion-upgrades",
+  "entries": [
+    {
+      "id": "aphelion-thrust500",
+      "name": "Thrustmaster 500",
+      "firstSeen": "04-phylax-sector",
+      "zoni": 6,
+      "effect": "Speed boost",
+      "route": "[Step](step:04-phylax-sector-depot)"
+    },
+    {
+      "id": "aphelion-harmshields",
+      "name": "Harmonic Plating",
+      "firstSeen": "07-terachnos",
+      "zoni": 9,
+      "effect": "Tougher hull",
+      "notes": "Ship health 100 → 200",
+      "route": "[Step](step:07-terachnos-buy)"
+    },
+    {
+      "id": "aphelion-spctether",
+      "name": "Ship Tether",
+      "firstSeen": "08-vela-sector",
+      "zoni": 12,
+      "effect": "Towing line",
+      "route": "[Step](step:08-vela-sector-de)"
+    },
+    {
+      "id": "aphelion-kindemo",
+      "name": "Kinetic Demolishers",
+      "firstSeen": "08-vela-sector",
+      "zoni": 15,
+      "effect": "Stronger blasters",
+      "route": "[Step](step:08-vela-sector-de)"
+    },
+    {
+      "id": "aphelion-plsmatorp",
+      "name": "Plasma Torpedoes",
+      "firstSeen": "10-lumos",
+      "zoni": 18,
+      "effect": "Lock-on missiles",
+      "route": "[Step](step:10-lumos-odin)"
+    },
+    {
+      "id": "aphelion-qreflector",
+      "name": "Quantum Reflector",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "zoni": 21,
+      "effect": "Deflecting shield",
+      "route": "[Step](step:11-battleplex-bronze-silver-bronze-final)"
+    },
+    {
+      "id": "aphelion-ipshields",
+      "name": "Polarity Plating",
+      "firstSeen": "13-zanifar",
+      "zoni": 24,
+      "effect": "Toughest hull",
+      "notes": "Ship health 200 → 300",
+      "route": "[Step](step:13-zanifar-past)"
+    },
+    {
+      "id": "aphelion-prtncutters",
+      "name": "Proton Cutters",
+      "firstSeen": "15-korthos-sector",
+      "zoni": 27,
+      "effect": "Beam blaster",
+      "route": "[Step](step:15-korthos-sector-moons)"
+    },
+    {
+      "id": "aphelion-swrmrockets",
+      "name": "Swarm Rockets",
+      "firstSeen": "17-vapedia",
+      "zoni": 30,
+      "effect": "Rocket swarm",
+      "route": "[Step](step:17-vapedia-citadel)"
+    },
+    {
+      "id": "aphelion-xothruster",
+      "name": "Xulian Overthruster",
+      "firstSeen": "19-bernilius-sector",
+      "zoni": 35,
+      "effect": "Faster boost",
+      "route": "[Step](step:19-bernilius-sector-moons)"
+    }
+  ]
+}

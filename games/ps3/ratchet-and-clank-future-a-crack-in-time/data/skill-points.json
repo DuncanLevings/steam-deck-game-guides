@@ -1,0 +1,420 @@
+{
+  "id": "skill-points",
+  "entries": [
+    {
+      "id": "skill-boomerang",
+      "name": "Wrenchmaster",
+      "firstSeen": "02-quantos",
+      "points": 10,
+      "menu": "Anywhere",
+      "condition": "Kill 3 enemies with one wrench throw",
+      "route": "[Step](step:02-quantos-forest)"
+    },
+    {
+      "id": "skill-behind-you",
+      "name": "Round Trip",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "points": 15,
+      "menu": "Anywhere",
+      "condition": "Kill with the Spiral of Death as the spiral comes back",
+      "route": "[Step](step:11-battleplex-bronze-silver-round-trip)"
+    },
+    {
+      "id": "skill-trigger-happy",
+      "name": "The Simple Art of Armageddon",
+      "firstSeen": "23-nefarious-showdown",
+      "points": 15,
+      "menu": "Anywhere",
+      "condition": "15 kills with the RYNO V on one trigger hold",
+      "route": "[Step](step:23-nefarious-showdown-ryno)"
+    },
+    {
+      "id": "skill-sniper",
+      "name": "Longshot",
+      "firstSeen": "10-lumos",
+      "points": 20,
+      "menu": "Anywhere",
+      "condition": "Hit 30 weak spots with the Plasma Striker",
+      "route": "[Step](step:10-lumos-tanks)"
+    },
+    {
+      "id": "skill-timing-is-everything",
+      "name": "Sonic Assassin",
+      "firstSeen": "27-skill-points-and-arcade",
+      "points": 20,
+      "menu": "Anywhere",
+      "condition": "50 perfectly timed Sonic Eruptor shots",
+      "route": "[Step](step:27-skill-points-and-arcade-sweep)"
+    },
+    {
+      "id": "skill-the-dance-of-death",
+      "name": "Party Crasher",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "points": 30,
+      "menu": "Anywhere",
+      "condition": "Kill 50 dancing enemies",
+      "route": "[Step](step:11-battleplex-bronze-silver-silver)"
+    },
+    {
+      "id": "skill-ramming-speed",
+      "name": "Head Like a Rock",
+      "firstSeen": "08-vela-sector",
+      "points": 10,
+      "menu": "Anywhere",
+      "condition": "Smash 100 crates while boosting on Hoverboots",
+      "notes": "The in-game description says 100 crates; a designer table holds 25, so it may pop sooner. Aim for 100",
+      "route": "[Step](step:08-vela-sector-head-like-a-rock)"
+    },
+    {
+      "id": "skill-your-fired",
+      "name": "You're Fired",
+      "firstSeen": "13-zanifar",
+      "points": 10,
+      "menu": "Anywhere",
+      "condition": "Keep an oil fire burning for 30 seconds",
+      "route": "[Step](step:13-zanifar-outpost)"
+    },
+    {
+      "id": "skill-i-can-dodge-bullets",
+      "name": "Orvus' Son",
+      "firstSeen": "27-skill-points-and-arcade",
+      "points": 15,
+      "menu": "Anywhere",
+      "condition": "Catch 250 projectiles with Time Bombs",
+      "route": "[Step](step:27-skill-points-and-arcade-sweep)"
+    },
+    {
+      "id": "skill-chill-out",
+      "name": "Subzero Hero",
+      "firstSeen": "13-zanifar",
+      "points": 20,
+      "menu": "Anywhere",
+      "condition": "Have 4 enemies frozen at once with the CryoMine Glove",
+      "route": "[Step](step:13-zanifar-cryomine)"
+    },
+    {
+      "id": "skill-custodian-of-time",
+      "name": "Custodian of Time",
+      "firstSeen": "24-great-clock-bonus",
+      "points": 30,
+      "menu": "Anywhere",
+      "condition": "Repair 50 objects in the Great Clock",
+      "route": "[Step](step:24-great-clock-bonus-mnemonic)"
+    },
+    {
+      "id": "skill-master-of-time",
+      "name": "Master of Time",
+      "firstSeen": "09-great-clock-sector-three",
+      "points": 40,
+      "menu": "Anywhere",
+      "condition": "Get through round 30 of the planet time repair game",
+      "route": "[Step](step:09-great-clock-sector-three-fix-time)"
+    },
+    {
+      "id": "skill-dance-monkey-dance",
+      "name": "Dance, Monkey, Dance",
+      "firstSeen": "18-battleplex-raritanium",
+      "points": 40,
+      "menu": "Anywhere",
+      "condition": "Have 8 monkeys dancing at once",
+      "route": "[Step](step:18-battleplex-raritanium-overkill)"
+    },
+    {
+      "id": "skill-call-me-ace",
+      "name": "Ace Pilot",
+      "firstSeen": "19-bernilius-sector",
+      "points": 40,
+      "menu": "Anywhere",
+      "condition": "Destroy 20 fighters without taking a hit",
+      "route": "[Step](step:19-bernilius-sector-missions)"
+    },
+    {
+      "id": "skill-magic-bullet",
+      "name": "Magic Bullet",
+      "firstSeen": "07-terachnos",
+      "points": 10,
+      "menu": "Anywhere",
+      "condition": "Kill 2 enemies with one bullet",
+      "route": "[Step](step:07-terachnos-pollyx)"
+    },
+    {
+      "id": "skill-shock-therapy",
+      "name": "Shock Therapy",
+      "firstSeen": "17-vapedia",
+      "points": 15,
+      "menu": "Anywhere",
+      "condition": "Finish a Mag-Netted enemy with Tesla Spikes",
+      "route": "[Step](step:17-vapedia-magnet)"
+    },
+    {
+      "id": "skill-sorry-i-was-aiming-for-him",
+      "name": "Regifter",
+      "firstSeen": "09-great-clock-sector-three",
+      "points": 25,
+      "menu": "Anywhere",
+      "condition": "Kill 2 enemies with one of Clank's deflections",
+      "route": "[Step](step:09-great-clock-sector-three-fix-time)"
+    },
+    {
+      "id": "skill-party-crasher",
+      "name": "Friend of Fred",
+      "firstSeen": "20-nefarious-station",
+      "points": 25,
+      "menu": "Anywhere",
+      "condition": "Kill 10 enemies with one Rift Inducer shot",
+      "route": "[Step](step:20-nefarious-station-qwark)"
+    },
+    {
+      "id": "skill-i-know-kung-fu",
+      "name": "Air Lombax",
+      "firstSeen": "21-morklon",
+      "points": 30,
+      "menu": "Anywhere",
+      "condition": "Kill 50 enemies while airborne",
+      "route": "[Step](step:21-morklon-past)"
+    },
+    {
+      "id": "skill-sttttrike",
+      "name": "Champion Bowler",
+      "firstSeen": "06-torren-iv",
+      "points": 30,
+      "menu": "Anywhere",
+      "condition": "Kill 10 enemies with one Dynamo ball",
+      "route": "[Step](step:06-torren-iv-dynamo)"
+    },
+    {
+      "id": "skill-dropship-down",
+      "name": "Negative, Ghostrider!",
+      "firstSeen": "07-terachnos",
+      "points": 40,
+      "menu": "Anywhere",
+      "condition": "Shoot down 5 dropships before they unload",
+      "route": "[Step](step:07-terachnos-plaza)"
+    },
+    {
+      "id": "skill-fungicide",
+      "name": "Cold Killer",
+      "firstSeen": "02-quantos",
+      "points": 15,
+      "menu": "Quantos",
+      "condition": "Quantos: kill 100 Zyphoids",
+      "route": "[Step](step:02-quantos-children)"
+    },
+    {
+      "id": "skill-vandalism",
+      "name": "Terrible Tourist",
+      "firstSeen": "02-quantos",
+      "points": 15,
+      "menu": "Quantos",
+      "condition": "Quantos: break everything breakable in the Fongoid village",
+      "route": "[Step](step:02-quantos-village)"
+    },
+    {
+      "id": "skill-interception",
+      "name": "Interception!",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "points": 15,
+      "menu": "Battleplex",
+      "condition": "Battleplex: catch an Agorian bomb in mid-air",
+      "route": "[Step](step:11-battleplex-bronze-silver-bronze)"
+    },
+    {
+      "id": "skill-noobs60seconds",
+      "name": "Impatient Champion",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "points": 20,
+      "menu": "Battleplex",
+      "condition": "Battleplex: beat Gone in 60 Seconds in under 45 seconds",
+      "route": "[Step](step:11-battleplex-bronze-silver-impatient)"
+    },
+    {
+      "id": "skill-hoverboot-ninja",
+      "name": "Lifted and Gifted",
+      "firstSeen": "12-battleplex-gold",
+      "points": 35,
+      "menu": "Battleplex",
+      "condition": "Battleplex: clear a challenge without leaving Hoverboots",
+      "route": "[Step](step:12-battleplex-gold-gold)"
+    },
+    {
+      "id": "skill-master-blaster",
+      "name": "Master Blaster",
+      "firstSeen": "27-skill-points-and-arcade",
+      "points": 30,
+      "menu": "Battleplex",
+      "condition": "Arcade: keep the blaster hot for 60 seconds, then finish the game",
+      "route": "[Step](step:27-skill-points-and-arcade-arcade)"
+    },
+    {
+      "id": "skill-wrench-hercules",
+      "name": "Praetorian Guard",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "points": 40,
+      "menu": "Battleplex",
+      "condition": "Battleplex: kill the Hydra Tank with only the wrench",
+      "route": "[Step](step:11-battleplex-bronze-silver-praetorian)"
+    },
+    {
+      "id": "skill-untouchable",
+      "name": "Flawless",
+      "firstSeen": "18-battleplex-raritanium",
+      "points": 55,
+      "menu": "Battleplex",
+      "condition": "Battleplex: beat Overkill without being hit",
+      "route": "[Step](step:18-battleplex-raritanium-overkill)"
+    },
+    {
+      "id": "skill-pest-control",
+      "name": "Pest Control",
+      "firstSeen": "20-nefarious-station",
+      "points": 15,
+      "menu": "Nefarious Station",
+      "condition": "Nefarious Station: clear the outer Teratropes using only Hyper-strikes",
+      "route": "[Step](step:20-nefarious-station-arrive)"
+    },
+    {
+      "id": "skill-bug-bait",
+      "name": "Bug Bait",
+      "firstSeen": "10-lumos",
+      "points": 15,
+      "menu": "Lumos",
+      "condition": "Krell Canyon: get bitten by every Tetramite swarm in one life",
+      "route": "[Step](step:10-lumos-sweep)"
+    },
+    {
+      "id": "skill-treasure-hunter",
+      "name": "Treasure Hunter",
+      "firstSeen": "10-lumos",
+      "points": 20,
+      "menu": "Lumos",
+      "condition": "Krell Canyon: break every camo crate",
+      "route": "[Step](step:10-lumos-camo-crates)"
+    },
+    {
+      "id": "skill-terachnoid-rave",
+      "name": "Terachnoid Rave",
+      "firstSeen": "12-battleplex-gold",
+      "points": 20,
+      "menu": "Axiom City",
+      "condition": "Axiom City: get 12 Terachnoids dancing (needs the Groovitron)",
+      "route": "[Step](step:12-battleplex-gold-rave)"
+    },
+    {
+      "id": "skill-baggage-handler",
+      "name": "Baggage Handler",
+      "firstSeen": "07-terachnos",
+      "points": 25,
+      "menu": "Axiom City",
+      "condition": "Axiom City: destroy all the luggage",
+      "route": "[Step](step:07-terachnos-spaceport)"
+    },
+    {
+      "id": "skill-spring-cleaning",
+      "name": "Spring Cleaning",
+      "firstSeen": "06-torren-iv",
+      "points": 25,
+      "menu": "Torren IV",
+      "condition": "Molonoth Fields: blow up every junk pile",
+      "route": "[Step](step:06-torren-iv-fields)"
+    },
+    {
+      "id": "skill-hoverboot-pro",
+      "name": "Son of Kaden",
+      "firstSeen": "06-torren-iv",
+      "points": 35,
+      "menu": "Torren IV",
+      "condition": "Molonoth Fields: run the Hoverboot course within 45 seconds",
+      "route": "[Step](step:06-torren-iv-hoverboots)"
+    },
+    {
+      "id": "skill-comet-chaser",
+      "name": "Chasing Tail",
+      "firstSeen": "08-vela-sector",
+      "points": 15,
+      "menu": "Vela sector",
+      "condition": "Vela: fly in the comet's tail for 15 seconds",
+      "route": "[Step](step:08-vela-sector-missions)"
+    },
+    {
+      "id": "skill-grave-robber",
+      "name": "No Respect for the Dead",
+      "firstSeen": "08-vela-sector",
+      "points": 20,
+      "menu": "Vela sector",
+      "condition": "Vela: destroy every wreck in the ship graveyard",
+      "route": "[Step](step:08-vela-sector-missions)"
+    },
+    {
+      "id": "skill-hit-and-run",
+      "name": "Hit and Run",
+      "firstSeen": "19-bernilius-sector",
+      "points": 25,
+      "menu": "Bernilius sector",
+      "condition": "Bernilius: ram 10 enemies with the Quantum Reflector",
+      "route": "[Step](step:19-bernilius-sector-missions)"
+    },
+    {
+      "id": "skill-thug-for-less",
+      "name": "The Samaritan",
+      "firstSeen": "15-korthos-sector",
+      "points": 20,
+      "menu": "Korthos sector",
+      "condition": "Korthos: complete all the space missions there",
+      "route": "[Step](step:15-korthos-sector-missions-2)"
+    },
+    {
+      "id": "skill-i-think-im-gonna-be-sick",
+      "name": "I Think I'm Gonna Be Sick",
+      "firstSeen": "03-vorselon-warship",
+      "points": 5,
+      "menu": "Phylax sector",
+      "condition": "Space: 5 U-turns within 20 seconds (listed under Phylax)",
+      "route": "[Step](step:03-vorselon-warship-dogfight)"
+    },
+    {
+      "id": "skill-too-close-missiles",
+      "name": "Stockpiler",
+      "firstSeen": "03-vorselon-warship",
+      "points": 25,
+      "menu": "Phylax sector",
+      "condition": "Space: destroy 20 fighters in a row without missiles (listed under Phylax)",
+      "route": "[Step](step:03-vorselon-warship-dogfight)"
+    },
+    {
+      "id": "skill-temporal-pacifism",
+      "name": "Temporal Pacifism",
+      "firstSeen": "05-great-clock-sector-two",
+      "points": 10,
+      "menu": "Great Clock",
+      "condition": "Great Clock 2: pass the third recording puzzle without hurting a Teratrope",
+      "route": "[Step](step:05-great-clock-sector-two-puzzles)"
+    },
+    {
+      "id": "skill-braniac",
+      "name": "Brainiac",
+      "firstSeen": "16-great-clock-sector-four",
+      "points": 15,
+      "menu": "Great Clock",
+      "condition": "Great Clock 4: solve the last recording puzzle within 40 seconds",
+      "route": "[Step](step:16-great-clock-sector-four-iota)"
+    },
+    {
+      "id": "skill-fun-with-physics",
+      "name": "What Goes Up...",
+      "firstSeen": "05-great-clock-sector-two",
+      "points": 15,
+      "menu": "Great Clock",
+      "condition": "Great Clock: hold a crate in the air for 3 seconds with a Time Bomb",
+      "route": "[Step](step:05-great-clock-sector-two-puzzles)"
+    },
+    {
+      "id": "skill-outta-time",
+      "name": "Outta Time",
+      "firstSeen": "01-great-clock-sector-one",
+      "points": 20,
+      "menu": "Great Clock",
+      "condition": "Great Clock 1: get through the sector within 300 seconds",
+      "route": "[Step](step:01-great-clock-sector-one-caretaker)"
+    }
+  ]
+}

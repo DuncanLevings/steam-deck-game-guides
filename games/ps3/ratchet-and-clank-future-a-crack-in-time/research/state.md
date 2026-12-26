@@ -21,3 +21,7 @@
 - Pastes P-DEV-01..03 folded into `device-compat.md`; P01 closed (page not found).
 - **Gate passed 2026-12-26** on the owner's answers (update 01.20, Hardcore for Challenge Mode, no earlier saves, no patches).
 - Stage 3 skeleton drafted: `skeleton.md`, 42 phases, 48h55m, all 314 ids placed. Phase and handbook stubs generated; `game.json` lists set. Awaiting owner approval.
+- **Stage 4 written 2026-12-26:** 42 phases, 166 steps, 14 handbook topics, 7 databases generated from the disc data (`acit_gen_dbs.cjs`) and linked (`acit_link_dbs.cjs`). Coverage 314/314 mapped (`sync_coverage.cjs`), Captain Ratchet skin excluded.
+- Route changes made during writing: anomaly bolts moved to part 12 (Libra attacks on arrival); the race to Sector Five opens part 24; Orvus' Son ticks in the 27 sweep; farm parts 35–40 run in a second Challenge Mode started at the first Challenge Mode's credits (story enemies don't return on a warped-back save; respawn decode in confirm-code.md).
+- **Stage 5 done 2026-12-26:** checklist review (28 fixes applied), final to-confirm pass (open items are Deck-only plus Brainiac on a return visit, `to-confirm.md`), audit (`audit.md`), validator clean, Deck preview at 1280×712 with 17 px and 28 px root font: no horizontal overflow on hub, route, progress, handbook and database lists, 42 revealed phases, 14 topics and sample cards. Status complete.
+- **Do not rerun `source-notes/tools/skeleton/gen.cjs`**: it would overwrite the written phases with stubs.

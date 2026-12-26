@@ -1,0 +1,123 @@
+{
+  "id": "hero-levels",
+  "entries": [
+    {
+      "id": "hero-level-1",
+      "name": "Level 1",
+      "xp": 0,
+      "health": 10,
+      "notes": "Where you start."
+    },
+    {
+      "id": "hero-level-2",
+      "name": "Level 2",
+      "xp": 2000,
+      "health": 12
+    },
+    {
+      "id": "hero-level-3",
+      "name": "Level 3",
+      "xp": 4000,
+      "health": 15
+    },
+    {
+      "id": "hero-level-4",
+      "name": "Level 4",
+      "xp": 8000,
+      "health": 19
+    },
+    {
+      "id": "hero-level-5",
+      "name": "Level 5",
+      "xp": 12000,
+      "health": 24
+    },
+    {
+      "id": "hero-level-6",
+      "name": "Level 6",
+      "xp": 20000,
+      "health": 30
+    },
+    {
+      "id": "hero-level-7",
+      "name": "Level 7",
+      "xp": 28000,
+      "health": 37
+    },
+    {
+      "id": "hero-level-8",
+      "name": "Level 8",
+      "xp": 44000,
+      "health": 45
+    },
+    {
+      "id": "hero-level-9",
+      "name": "Level 9",
+      "xp": 60000,
+      "health": 54
+    },
+    {
+      "id": "hero-level-10",
+      "name": "Level 10",
+      "xp": 92000,
+      "health": 64
+    },
+    {
+      "id": "hero-level-11",
+      "name": "Level 11",
+      "xp": 124000,
+      "health": 75
+    },
+    {
+      "id": "hero-level-12",
+      "name": "Level 12",
+      "xp": 188000,
+      "health": 87
+    },
+    {
+      "id": "hero-level-13",
+      "name": "Level 13",
+      "xp": 252000,
+      "health": 100,
+      "notes": "The designers' ceiling for one story run; the rest come in Challenge Mode."
+    },
+    {
+      "id": "hero-level-14",
+      "name": "Level 14",
+      "xp": 375000,
+      "health": 114
+    },
+    {
+      "id": "hero-level-15",
+      "name": "Level 15",
+      "xp": 500000,
+      "health": 129
+    },
+    {
+      "id": "hero-level-16",
+      "name": "Level 16",
+      "xp": 625000,
+      "health": 145
+    },
+    {
+      "id": "hero-level-17",
+      "name": "Level 17",
+      "xp": 750000,
+      "health": 162
+    },
+    {
+      "id": "hero-level-18",
+      "name": "Level 18",
+      "xp": 875000,
+      "health": 180
+    },
+    {
+      "id": "hero-level-19",
+      "name": "Level 19",
+      "xp": 1000000,
+      "health": 199,
+      "notes": "The cap. XP keeps counting, levels stop.",
+      "route": "[Step](step:40-cm-farm-6-farm)"
+    }
+  ]
+}

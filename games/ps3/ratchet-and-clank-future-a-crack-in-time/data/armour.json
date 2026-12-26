@@ -1,0 +1,38 @@
+{
+  "id": "armour",
+  "entries": [
+    {
+      "id": "armor-lvl1",
+      "name": "Holoflux Armor",
+      "damageTaken": "Full damage",
+      "got": "Worn from the start"
+    },
+    {
+      "id": "armor-lvl2",
+      "name": "Ectoflux Armor",
+      "firstSeen": "07-terachnos",
+      "damageTaken": "85% of normal (15% less)",
+      "price": 10000,
+      "got": "Armour vendor, from Axiom City on",
+      "route": "[Step](step:07-terachnos-buy)"
+    },
+    {
+      "id": "armor-lvl3",
+      "name": "Thermaflux Armor",
+      "firstSeen": "11-battleplex-bronze-silver",
+      "damageTaken": "70% of normal (30% less)",
+      "price": 50000,
+      "got": "Armour vendor, from the Battleplex on",
+      "route": "[Step](step:11-battleplex-bronze-silver-buy)"
+    },
+    {
+      "id": "armor-lvl4",
+      "name": "Hyperflux Armor",
+      "firstSeen": "21-morklon",
+      "damageTaken": "50% of normal (50% less)",
+      "price": 250000,
+      "got": "Armour vendor, from Morklon on",
+      "route": "[Step](step:21-morklon-hyperflux)"
+    }
+  ]
+}

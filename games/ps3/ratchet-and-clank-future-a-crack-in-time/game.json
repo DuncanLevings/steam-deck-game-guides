@@ -5,8 +5,8 @@
   "series": "ratchet-and-clank",
   "platform": "ps3",
   "edition": "PS3 disc, USA BCUS98124, with update 01.20",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "41-platinum",
   "goal": "full-100",
   "device": {
     "runsVia": "RPCS3",
@@ -81,5 +81,338 @@
     "12-skill-points",
     "13-difficulty-and-challenge-mode",
     "14-post-game"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "got",
+        "xpToL5"
+      ],
+      "searchFields": [
+        "name",
+        "names",
+        "got"
+      ],
+      "fields": [
+        {
+          "key": "got",
+          "label": "How to get",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "todSave",
+          "label": "Discount",
+          "kind": "text"
+        },
+        {
+          "key": "names",
+          "label": "Upgraded names",
+          "kind": "text"
+        },
+        {
+          "key": "xpToL5",
+          "label": "Weapon XP to level 5",
+          "kind": "number"
+        },
+        {
+          "key": "xpToL10",
+          "label": "Weapon XP to level 10",
+          "kind": "number"
+        },
+        {
+          "key": "damage",
+          "label": "Damage",
+          "kind": "text"
+        },
+        {
+          "key": "extra",
+          "label": "Also",
+          "kind": "text"
+        },
+        {
+          "key": "ammo",
+          "label": "Ammo",
+          "kind": "text"
+        },
+        {
+          "key": "ammoPrice",
+          "label": "Bolts per ammo unit",
+          "kind": "number"
+        },
+        {
+          "key": "levelUps",
+          "label": "Level-ups raise",
+          "kind": "text"
+        },
+        {
+          "key": "omegaPrice",
+          "label": "Omega price (Challenge Mode)",
+          "kind": "number"
+        },
+        {
+          "key": "preferred",
+          "label": "Counts for Preferred Customer",
+          "kind": "bool"
+        },
+        {
+          "key": "route",
+          "label": "First held",
+          "kind": "text"
+        },
+        {
+          "key": "maxed",
+          "label": "Level 5 step",
+          "kind": "text"
+        },
+        {
+          "key": "omega",
+          "label": "Omega step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "constructo-mods",
+      "title": "Constructo mods",
+      "file": "data/constructo-mods.json",
+      "summaryFields": [
+        "weapon",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "weapon",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Weapon",
+          "kind": "text"
+        },
+        {
+          "key": "slot",
+          "label": "Slot",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stat changes",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "armour",
+      "title": "Armour",
+      "file": "data/armour.json",
+      "summaryFields": [
+        "damageTaken",
+        "price"
+      ],
+      "searchFields": [
+        "name"
+      ],
+      "fields": [
+        {
+          "key": "damageTaken",
+          "label": "Damage taken",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "got",
+          "label": "How to get",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "aphelion-upgrades",
+      "title": "Aphelion upgrades",
+      "file": "data/aphelion-upgrades.json",
+      "summaryFields": [
+        "zoni",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "zoni",
+          "label": "Zoni needed",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skill-points",
+      "title": "Skill points",
+      "file": "data/skill-points.json",
+      "summaryFields": [
+        "points",
+        "condition"
+      ],
+      "searchFields": [
+        "name",
+        "condition",
+        "menu"
+      ],
+      "fields": [
+        {
+          "key": "points",
+          "label": "Points",
+          "kind": "number"
+        },
+        {
+          "key": "menu",
+          "label": "Listed under",
+          "kind": "enum"
+        },
+        {
+          "key": "condition",
+          "label": "How",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "hero-levels",
+      "title": "Hero levels",
+      "file": "data/hero-levels.json",
+      "summaryFields": [
+        "xp",
+        "health"
+      ],
+      "searchFields": [
+        "name"
+      ],
+      "fields": [
+        {
+          "key": "xp",
+          "label": "Hero XP",
+          "kind": "number"
+        },
+        {
+          "key": "health",
+          "label": "Health (nanotech)",
+          "kind": "number"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "unlocks",
+      "title": "Skins and cheats",
+      "file": "data/unlocks.json",
+      "summaryFields": [
+        "type",
+        "how"
+      ],
+      "searchFields": [
+        "name",
+        "type"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "How",
+          "kind": "text"
+        },
+        {
+          "key": "goldBolts",
+          "label": "Gold bolts",
+          "kind": "number"
+        },
+        {
+          "key": "skillPoints",
+          "label": "Skill points",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Step",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
