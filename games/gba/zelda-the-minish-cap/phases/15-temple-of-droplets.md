@@ -2,7 +2,7 @@
 id: "15-temple-of-droplets"
 title: "Temple of Droplets"
 spoilerTitle: "The fourth dungeon"
-summary: "The fourth dungeon, entered small through Lake Hylia's ice: sunlight levers, the Big Blue ChuChu, the Flame Lantern, the Big Octorok, the Water Element and the fourth Heart Container."
+summary: "The fourth dungeon, entered small through Lake Hylia's ice: sunlight levers, a mini-boss guarding the Flame Lantern, the boss, the Water Element and the fourth Heart Container."
 est: "90m"
 ---
 
@@ -151,7 +151,7 @@ Done when: you're through the maze's locked door.
 5. **Nine torches:** light all nine with the Lantern before the first ones go out. Work in straight rows or columns. The left door opens.
 6. Dive under the rollers going south, beat or dodge the beetles and go right. Step on the floor switch in the corner: a **red warp tile** appears. The big arrow on the floor points at the north wall: bomb it and go up.
 7. **Two Madderpillars** in a dark room full of cobwebs: keep the Lantern lit, burn the cobwebs and beat them one at a time as before. Go right, then north, run across the ice and climb the stairs.
-8. Go down a room and right a room: you're back above the Element hall at the second big lever. Split into a column of copies and push it. The sunlight melts the ice, and a **giant Octorok** frees itself, swallows the Element and drops to the room below.
+8. Go down a room and right a room: you're back above the Element hall at the second big lever. Split into a column of copies and push it. The sunlight melts the ice, and :spoiler[a **giant Octorok** frees itself, swallows the Element and drops to the room below].
 
 :::plan
 1. **Block room:** push the big block at the top left; push the block on the right down; from the left split tiles push the left block down one square; then make a column of copies and push the top block aside.
@@ -159,7 +159,7 @@ Done when: you're through the maze's locked door.
 3. **Room with five blocks:** only the top-right block is out of line: push it up one square.
 :::
 
-Done when: the Octorok has taken the Element and gone below.
+Done when: the Element's ice has melted and the cutscene has ended.
 ::::
 
 :::step{#15-temple-of-droplets-side-chests kind=collect priority=optional est=6m at="Back through the flooded half"}

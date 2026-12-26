@@ -62,19 +62,20 @@ Fusion rewards, shapes and chances are otherwise unchanged (see [Kinstones and f
 
 ## The shield trade and the library
 
-- **Biggoron trades the Mirror Shield before the ending.** As released, he only accepts your Small Shield after the credits and makes you wait a long while. Here the trade opens as soon as he is awake and the wait is almost nothing. The route collects the shield right after the fusion that wakes him, instead of after the credits.
-- **The library never closes.** The guard who shuts it when the Four Sword is made is gone, so nothing there has a deadline (see [What changes at the Four Sword](hb:16-checklist-and-missables#what-changes-at-the-four-sword)).
+- :spoiler[**Biggoron trades the Mirror Shield before the ending.** As released, he only accepts your Small Shield after the credits and makes you wait a long while. Here the trade opens as soon as he is awake and the wait is almost nothing. The route collects the shield right after the fusion that wakes him, instead of after the credits.]
+- **The library never closes.** :spoiler[The guard who shuts it when the Four Sword is made is gone], so nothing there has a deadline (see [What changes at the Four Sword](hb:16-checklist-and-missables#what-changes-at-the-four-sword)).
 
 ## Rupee Likes and Like Likes
 
 - **Rupee Likes** (enemies disguised as a Rupee) now always bite exactly ten times when they catch you. If you have no Rupees left, they take your Small Shield, then a quarter heart per bite. Avoid them: on Wind every bite after the shield costs a full heart.
-- **Like Likes can no longer swallow the Mirror Shield.** They can still take the Small Shield.
+- **Like Likes can no longer swallow the :spoiler[Mirror Shield].** They can still take the Small Shield.
 
 ## Text and names
 
 - The script is the US wording with small changes: only a few dozen messages differ, mostly shortened hints.
-- **The Light Arrows are called the Bow of Light**, on the item screen and when you receive them. The guide's steps say Light Arrows; it's the same item.
+- :spoiler[**The Light Arrows are called the Bow of Light**, on the item screen and when you receive them. The guide's steps say Light Arrows; it's the same item.]
 - The tool can also build French, German, Spanish or Italian text; the guide assumes English.
+- A few other small edits (one Goron's punching spot, a map tile that updates late in the story) change nothing on the route.
 
 ## Saves
 

@@ -5,7 +5,7 @@ summary: "One step into Castor Wilds starts the Boots errand: Syrup's Wake-Up Mu
 est: "60m"
 ---
 
-One step into Castor Wilds starts the Boots errand: Syrup's Wake-Up Mushroom and Rem's Pegasus Boots. Then the Dash Attack, Talon's key to Lake Hylia, the Minish Woods Great Fairy's wallet and two Pieces of Heart.
+No dungeon: a loop from Castor Wilds through town, the ranch, Lake Hylia and the Minish Woods ends with the Pegasus Boots. Keep at least 60 Rupees for the mushroom that wakes the shoemaker.
 
 ::area[Castor Wilds and Hyrule Town]{ends="you leave town by the east gate"}
 
@@ -22,12 +22,14 @@ Done when: you've set foot in Castor Wilds and you're heading back to town.
 
 :::step{#07-pegasus-boots-and-lake-hylia-rem-minish kind=story priority=required est=4m learn="hb:09-shrinking-and-minish-portals#minish-portals" at="Rem's shoe shop"}
 ### Ask the shoemaker's Minish about the Boots
+Keep at least **60 Rupees** from here on: the item that wakes Rem costs that much.
+
 1. Enter **Rem's shoe shop**, the building with a shoe sign just west of the town square. **Rem** has dozed off at his bench.
 2. Stand on the glowing pot by the left wall and shrink.
 3. Climb onto the bench and talk to the **Minish** there: they finished a pair of **Pegasus Boots** while Rem slept, but only he can finish them, and only something from **Syrup's hut** in the Minish Woods will wake him. Your map now marks the hut.
 4. Use the pot again to grow back, and leave town by the **east gate** towards Lon Lon Ranch.
 
-Done when: Syrup's hut is marked on your map. Keep at least **60 Rupees** for the mushroom.
+Done when: Syrup's hut is marked on your map.
 :::
 
 ::area[Lon Lon Ranch and Lake Hylia]{ends="you walk south from Lake Hylia into the Minish Woods"}
@@ -91,14 +93,14 @@ Done when: you have the Piece of Heart.
 Done when: you have the Wake-Up Mushroom.
 :::
 
-::::step{#07-pegasus-boots-and-lake-hylia-eenie-and-meenie kind=collect priority=optional est=5m collects="fusion-041,fusion-098" requires="07-pegasus-boots-and-lake-hylia-goron" ifSkipped="The Goron Cave stays shut, so the rest of the Goron quest (fourth bottle, Mirror Shield) is blocked until you do it." at="Eastern Hills farm"}
+::::step{#07-pegasus-boots-and-lake-hylia-eenie-and-meenie kind=collect priority=optional est=5m collects="fusion-041,fusion-098" requires="07-pegasus-boots-and-lake-hylia-goron" ifSkipped="The Goron Cave stays shut, so the rest of the Goron quest (fourth bottle, Mirror Shield) is blocked until you do it, and Meenie's Crenel Wall chest never appears." affects="20-cape-sweep-and-the-goron-cave-goron-cave,14-mount-crenel-revisited-beanstalk" at="Eastern Hills farm"}
 ### Fuse with the farmers Eenie and Meenie
 1. Leave the Minish Woods north into the **Eastern Hills**. Two farmers work the field on the west side.
 2. **Eenie** is the one nearer the top of the field. Fuse a **blue squarish** piece with him: the ranch Goron gains the strength to break into the **Goron Cave**.
 3. **Meenie**, the other farmer, takes a **green square-tooth** piece: a chest appears on a ledge of the **Crenel Wall**. It holds a blue Kinstone piece; open it next time you're on Mt. Crenel.
 
 :::variant{when="mod:reborn"}
-This patch is built on the European release, where cancelling Eenie's fusion and leaving the area can lock the Goron quest for good. Once you open his fusion, finish it: don't cancel and don't leave mid-way.
+This patch is built on the European release, where cancelling Eenie's fusion and leaving the area is reported to lock the Goron quest for good. The patch may carry the US fix, but play safe: once you open his fusion, finish it, and don't cancel or leave mid-way.
 :::
 
 Fusion cards: [041](db:kinstone-fusions/fusion-041) · [098](db:kinstone-fusions/fusion-098)

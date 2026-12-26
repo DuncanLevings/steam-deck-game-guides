@@ -117,7 +117,7 @@ Done when: the cutscene shows Biggoron awake.
 Done when: you have the dig-cave Piece of Heart.
 :::
 
-::::step{#22-four-sword-and-last-fusions-reborn-shield kind=collect priority=recommended est=8m when="mod:reborn" collects="item-mirror-shield" learn="hb:03-reborn-changes#the-shield-trade-and-the-library,hb:08-items-and-equipment#shields" at="The Veil Falls summit" requires="22-four-sword-and-last-fusions-biggoron-fusion" verify="The shield trade's early start is read from Minish Cap Reborn's source code, not yet seen in the patched game. To be confirmed while playing." verifyWhen="mod:reborn"}
+::::step{#22-four-sword-and-last-fusions-reborn-shield kind=collect priority=recommended est=8m when="mod:reborn" collects="item-mirror-shield" learn="hb:03-reborn-changes#the-shield-trade-and-the-library,hb:08-items-and-equipment#shields" at="The Veil Falls summit" requires="22-four-sword-and-last-fusions-biggoron-fusion"}
 ### Trade the Small Shield to Biggoron for the Mirror Shield
 On this version Biggoron takes your shield as soon as he's awake, and chews it only for a moment.
 
@@ -125,8 +125,6 @@ On this version Biggoron takes your shield as soon as he's awake, and chews it o
 2. Talk to **Biggoron** and agree to let him taste your shield. He swallows the **Small Shield**.
 3. Walk off the summit screen and come straight back, then talk to him again: he gives you the **Mirror Shield**.
 4. Equip it in the item menu.
-
-If he only talks and never asks for the shield, the trade waits until after the credits: then talk to him, give the shield, spend about 10 minutes elsewhere and come back.
 
 Done when: the Mirror Shield is equipped.
 ::::
@@ -138,7 +136,7 @@ Done when: the Mirror Shield is equipped.
 1. Open the guide's checklist (Kinstone Fusions) and look for unticked fusions. Most leftovers are **shared** ones: any fuser with a thought bubble you haven't used can offer them. Fickle fusers show their bubble only some of the time, so walk out and back in to re-roll.
 2. Fuse each one and collect what it opens (map marker). Four things they open are on the checklist; check them off as they appear:
    - **Castle Garden east fountain** drains (fusion 024): walk down its steps for a **[Piece of Heart](db:pieces-of-heart/poh-garden-fountains-east-f148)**, unless you already took it in phase 12.
-   - **Golden Rope** in the **Eastern Hills** (fusion 085), **golden Rope** in the **Castle Garden** (fusion 060) and **golden Octorok** in the **Minish Woods** (fusion 086). Kill each with the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back); each pays a large Rupee prize.
+   - **Golden Rope** in the **Eastern Hills** (fusion 085), **golden Rope** in the **Castle Garden** (fusion 060) and **golden Octorok** in the **Minish Woods** (fusion 086). Kill each with the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back); each pays **100 Rupees**.
 3. When all 100 are done, warp to **South Hyrule Field** and talk to **Tingle** in the east of the field (talk twice if he just chats). He swaps your Kinstone bag for the **Tingle Trophy**.
 
 From here on, grass and enemies stop dropping Kinstone pieces.

@@ -180,7 +180,7 @@ Done when: you're outside the boulder cave with the blue piece.
 Done when: Melari has the broken blade.
 :::
 
-:::step{#04-mount-crenel-golden-tektite-fusion kind=collect priority=optional est=2m collects="fusion-059" grants="A golden Tektite on Mt. Crenel worth 100 Rupees, and the Golden Tektite figurine made available" learn="hb:12-rupees-shops-and-minigames#golden-enemies" at="South-east room of the mines"}
+:::step{#04-mount-crenel-golden-tektite-fusion kind=collect priority=optional est=2m collects="fusion-059" affects="06-white-sword-and-the-first-infusion-golden-tektite" ifSkipped="No golden Tektite on the way down in phase 06; fuse with him on any later visit to the mines and hunt it then." grants="A golden Tektite on Mt. Crenel worth 100 Rupees, and the Golden Tektite figurine made available" learn="hb:12-rupees-shops-and-minigames#golden-enemies" at="South-east room of the mines"}
 ### Fuse with the Minish in the south-east room
 1. A Minish in the south-east room of the mines shows a bubble: he wants a **green** half.
 2. If you hold the match, fuse. A golden Tektite now roams the middle of Mt. Crenel; you'll pass it on the way down in a later phase.

@@ -2,7 +2,7 @@
 id: "02-deepwood-shrine"
 title: "Deepwood Shrine"
 spoilerTitle: "The first dungeon"
-summary: "The first dungeon: the Gust Jar from Madderpillar, the Big Green ChuChu, the Earth Element and the first Heart Container, with both of the shrine's Pieces of Heart."
+summary: "The first dungeon: the Gust Jar from the mini-boss, the boss, the Earth Element and the first Heart Container, with both of the shrine's Pieces of Heart."
 est: "60m"
 ---
 
@@ -22,7 +22,7 @@ On **Wind**, pots don't give hearts either: the only refill here is the Heart Co
 :::
 
 :::variant{when="mod:definitive-edition"}
-On **Hero**, enemies drop no hearts, so the pots by the boss door are your main refill. Fight only what blocks the way, and save before Madderpillar and before the boss. Your sword hits weaker, so fights take longer.
+On **Hero**, don't count on hearts from enemies, grass or pots: the Heart Container at the very end is the one sure refill. Fight only what blocks the way, and save before Madderpillar and before the boss. Your sword hits weaker, so fights take longer.
 :::
 
 Done when: you're ready to go in.
@@ -81,7 +81,15 @@ Done when: you have the Compass and the mini-boss door is open.
 2. Run round to the tail and slash the heart until it closes.
 3. When it turns red, stop attacking and dodge until it calms down.
 4. Repeat nose, then tail. It takes about 16 hits on the heart in all.
-5. If your hearts run out, reset (**R3**) and load your save.
+5. If your hearts run out, reset (**R3**, or **A + B + Select + Start**) and load the save you made at its door.
+
+:::variant{when="mod:reborn"}
+On **Wind**, each slash on the heart does a quarter of its damage, so expect many more rounds of nose-then-tail, and every hit from the body costs four times as much. Take only two or three slashes per opening and get clear before it moves again.
+:::
+
+:::variant{when="mod:definitive-edition"}
+On **Hero**, your slashes are weaker, so expect extra rounds, and each hit from the body costs three times as much. Take two or three slashes per opening, then get clear.
+:::
 ::::
 
 1. A big chest appears: open it for the **Gust Jar**. Put it on a button (**Start** → item screen).
@@ -166,10 +174,14 @@ Done when: you've saved at the boss door with as many hearts as you can get.
 2. Hold the Gust Jar on its base: the jelly shrinks, it wobbles and topples over.
 3. Run to its head and slash as many times as you can before it gets up.
 4. Repeat. A few knockdowns finish it.
-5. If your hearts run out, reset (**R3**) and load the save from the boss door.
+5. If your hearts run out, reset (**R3**, or **A + B + Select + Start**) and load the save from the boss door.
 
 :::variant{when="mod:reborn"}
 On **Wind**, its pots give no hearts and your slashes do a quarter of their damage, so expect several more knockdowns. Don't get greedy: back off as soon as it starts to right itself.
+:::
+
+:::variant{when="mod:definitive-edition"}
+On **Hero**, your slashes are weaker, so expect a few more knockdowns, and a landing on you costs three times as much. Back off as soon as it starts to right itself.
 :::
 ::::
 

@@ -34,7 +34,7 @@ There are **136 figurines**: people, enemies, bosses and places. Each one only j
 
 Every figurine with the condition that adds it to the pool: [Figurines](db:figurines). The list fills in when you reach the figurine phases after the credits.
 
-**One reported glitch:** players report that drawing when Carlov says there is nothing new for you can glitch a figurine and block the full set. If he says that, stop drawing.
+**Never draw when Carlov says he has nothing new.** The shown chance is then 0%, but the hidden minimum (below) still applies, and a "win" with nothing left to win marks a random figurine as owned without adding it to your count. The count then stays one short of 136 and the Carlov Medal can never be earned. Nothing is written until you save, so if it happens, soft reset (A + B + Select + Start) without saving and load. On the route he only says it if a figurine's unlock was missed: check the gallery for the gap instead.
 
 ## The real odds
 

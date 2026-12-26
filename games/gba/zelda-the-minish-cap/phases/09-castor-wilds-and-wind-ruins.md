@@ -5,7 +5,7 @@ summary: "Dash across the swamp for the Bow and three Gold Kinstones, open the W
 est: "60m"
 ---
 
-Dash across the swamp for the Bow and three Gold Kinstones, open the Wind Ruins at the statues and cross to the Fortress, taking the grave-room and Minish-cave Pieces of Heart.
+Three Gold Kinstones hidden round the swamp open the way south to the third dungeon. Keep the Boots on a button the whole time: walking in the mud is a crawl.
 
 ::area[Castor Wilds]{ends="you walk south into the Wind Ruins"}
 
@@ -15,7 +15,7 @@ Castor Wilds needs three **Gold Kinstones**; the swamp can only be crossed at a 
 
 1. Put the **Boots** and the sword on your buttons. From the entrance, dash west, then south, to solid ground. **Ropes** (snakes) charge when they see you move; two slashes each.
 2. Go north-west to a cave. Take the stairs down, clear the Ropes and go through the door on the left.
-3. Walk towards the chest: the doors seal, the chest vanishes and a **Darknut** (armoured knight) appears. Beating it brings the chest back.
+3. **Save** before you walk towards the chest, and have a fairy in a bottle if you can. Then walk to it: the doors seal, the chest vanishes and a **Darknut** (armoured knight) appears. Beating it brings the chest back.
 
 ::::threats
 - Wide, heavy sword swings that come fast once it's close.
@@ -26,12 +26,16 @@ Castor Wilds needs three **Gold Kinstones**; the swamp can only be crossed at a 
 1. Keep out of reach and let it swing first.
 2. Right after a swing, dash through it with the **Boots** (Dash Attack) or step in and slash its back, then back off.
 3. Four hits beat it. A bomb stuns it too, for one free hit.
-4. If it goes badly, the bottled fairy revives you; otherwise soft reset (A+B+Select+Start) and load your last save.
-::::
+4. If it goes badly, the bottled fairy revives you; otherwise soft reset (**A + B + Select + Start**, or **R3**) and load the save you made before the chest.
 
 :::variant{when="mod:definitive-edition"}
-On Hero its hits do triple damage and your sword is weaker: rely on the Dash Attack through it, plus a bomb for a free hit, and keep the fairy bottled.
+On **Hero** its hits do triple damage and your sword is weaker: rely on the Dash Attack through it, plus a bomb for a free hit (bombs keep full damage), and keep the fairy bottled.
 :::
+
+:::variant{when="mod:reborn"}
+On **Wind** your hits do a quarter of their damage and each swing that lands costs four times as much. Expect many more openings: one Dash Attack or one back slash per swing, then back off. Bombs help, but they're cut to a quarter too.
+:::
+::::
 
 4. Open the chest: the first **Gold Kinstone**. Leave by the stairs.
 
@@ -71,11 +75,11 @@ Done when: you have the Piece of Heart.
 :::
 
 :::step{#09-castor-wilds-and-wind-ruins-wind-crest kind=collect priority=recommended est=3m collects="windcrest-castor-wilds" learn="hb:13-getting-around#wind-crests-and-the-ocarina" at="South end of the swamp"}
-### Touch the Castor Wilds Wind Crest
+### Register the Castor Wilds Wind Crest
 Once you have the Ocarina (next dungeon), you can fly back here.
 
 1. From the grave, dash east across the swamp. On land, push the small boulder north into its hole (a shortcut).
-2. Walk to the south end of this area. A small stone with a music note stands on the grass: touch it to register the **Wind Crest**.
+2. Walk to the south end of this area. A small stone marker stands on the grass: face it and press **A** to register the **Wind Crest**.
 
 Done when: the Wind Crest is registered.
 :::

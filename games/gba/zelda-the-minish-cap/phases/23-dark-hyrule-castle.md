@@ -93,6 +93,15 @@ Done when: you've reached the room with the Black Darknut.
 1. Circle it and strike its side or back as it turns. A **Remote Bomb** stuns it for a few free hits.
 2. When it raises its sword for a big swing, back off or hop over its head with **Roc's Cape** (tap the button, don't glide) and hit it from behind.
 3. When it falls, a blue warp tile appears, and more Darknuts now wait in the rooms nearby.
+4. If your hearts run out, soft reset (**A + B + Select + Start**), load your save and take the red warp back.
+:::
+
+:::variant{when="mod:definitive-edition"}
+On Hero its big swing costs three times as much and your sword does two points less, so the fight runs longer. Bombs keep their full damage: stun it with **Remote Bombs** as often as you can, and drink a charm at the start (charms last five minutes here).
+:::
+
+:::variant{when="mod:reborn"}
+On this guide's difficulty its swings cost four times as much and every hit you land does a quarter, so expect a long fight. Drink **Nayru's charm** as you walk in (it cancels the extra damage for about a minute of play), never trade blows, and only strike after a Cape hop or a bomb stun.
 :::
 
 Done when: the Black Darknut is down and the blue warp tile is there.
@@ -131,7 +140,7 @@ Done when: you hold four tower keys.
 Done when: you have the Big Key.
 :::
 
-:::step{#23-dark-hyrule-castle-restock kind=prep priority=recommended est=5m learn="hb:05-hearts-and-healing#fairies-and-fountains,hb:02-basics#saving-and-where-you-restart" at="Back at the entrance"}
+::::step{#23-dark-hyrule-castle-restock kind=prep priority=recommended est=5m learn="hb:05-hearts-and-healing#fairies-and-fountains,hb:02-basics#saving-and-where-you-restart" at="Back at the entrance"}
 ### Restock and save before the Big Key door
 1. Step on the blue warp tile: it takes you to the entrance.
 2. Refill: the room south of the entrance has fairies, bombs and arrows. Or take the staircase left of the entrance down, walk to where the Dungeon Map chest was and jump off the ledge to the north: the pots on the left hide fairies.
@@ -139,8 +148,12 @@ Done when: you have the Big Key.
 4. **Save.** From here the run to the end is timed.
 5. Step on the red warp tile and open the **Big Key** door.
 
-Done when: your bottles are full, you've saved and the Big Key door is open.
+:::variant{when="mod:reborn"}
+On this guide's difficulty the pots and the fairy room give no hearts or fairies. If your bottles are low, walk out through the castle's south exit, warp to the **Minish Woods** and buy red potions from **Syrup**, then walk back in and take the red warp.
 :::
+
+Done when: your bottles are full, you've saved and the Big Key door is open.
+::::
 
 ::area[The run to the top]{ends="you climb the stairs to the throne room"}
 
@@ -165,6 +178,10 @@ Walking up the hall, Vaati's voice starts a three-minute limit. The castle bell 
 
 :::variant{when="mod:definitive-edition"}
 On Hero, a fairy heals 12 hearts, so use them freely here, and drink the Nayru charm in the hall before the walkway: five minutes covers the whole run.
+:::
+
+:::variant{when="mod:reborn"}
+On this guide's difficulty the last room is the most dangerous fight in the castle: three Darknuts hitting four times as hard, and your hits do a quarter. Drink **Nayru's charm** only as you step into the last room (it lasts about a minute of play, and the clock keeps running), spend bombs freely, and drink a potion as soon as you drop below half your hearts.
 :::
 
 Done when: you've climbed the stairs past the Darknuts.

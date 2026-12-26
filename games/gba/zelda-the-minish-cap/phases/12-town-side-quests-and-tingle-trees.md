@@ -51,17 +51,21 @@ Fusion cards: [027](db:kinstone-fusions/fusion-027) · [011](db:kinstone-fusions
 Done when: both fusions are done and Nayru and Din (or Farore) have moved in.
 :::
 
-:::step{#12-town-side-quests-and-tingle-trees-librari kind=collect priority=recommended est=4m collects="fusion-084" learn="hb:16-checklist-and-missables#what-changes-at-the-four-sword" at="Librari's room in the library"}
+::::step{#12-town-side-quests-and-tingle-trees-librari kind=collect priority=recommended est=4m collects="fusion-084" affects="13-lake-and-waterway-heart-pieces-ruins-sweep" ifSkipped="No golden Octorok in the Wind Ruins in phase 13. Librari can still be fused with later, at Lake Hylia once the library has closed." learn="hb:16-checklist-and-missables#what-changes-at-the-four-sword" at="Librari's room in the library"}
 ### Fuse with Librari before the library closes
-The library shuts for good once the Four Sword is made, much later. Librari can still be found elsewhere then, but doing it now is simplest.
+The library shuts for good once the Four Sword is made, much later. Librari can still be fused with at Lake Hylia then, but doing it now is simplest.
 
 1. In the library, go out of the second-floor door, shrink on the jar and come back in.
 2. Climb the books to **Librari** and fuse a **green slant** piece. A golden Octorok appears in the **Wind Ruins** (you hunt it in phase 13).
 
+:::variant{when="mod:reborn"}
+With this patch the library never closes, so Librari stays here for the whole game. Doing it now is still simplest.
+:::
+
 Fusion cards: [084](db:kinstone-fusions/fusion-084)
 
 Done when: the fusion is done.
-:::
+::::
 
 :::step{#12-town-side-quests-and-tingle-trees-mama kind=collect priority=optional est=2m collects="fusion-052" at="Mama's Cafe"}
 ### Fuse with Mama in the cafe
@@ -84,7 +88,7 @@ Done when: you've checked the town for bubbles and your bag has a few pieces of 
 
 ::area[Lake Hylia and South Hyrule Field]{ends="you walk east into the Minish Woods"}
 
-:::step{#12-town-side-quests-and-tingle-trees-lake-fusions kind=collect priority=recommended est=4m collects="fusion-017,fusion-069" at="Lake Hylia Wind Crest"}
+:::step{#12-town-side-quests-and-tingle-trees-lake-fusions kind=collect priority=recommended est=4m collects="fusion-017,fusion-069" affects="12-town-side-quests-and-tingle-trees-western-wood" ifSkipped="The Western Wood hollow tree stays shut, so its Piece of Heart waits until you fuse with the lake Minish." at="Lake Hylia Wind Crest"}
 ### Fuse with the lake Minish and David Jr.
 1. Warp to **Lake Hylia**. Shrink on the stump and enter the Minish house by the crest. Fuse a **red jagged** piece with the Minish: a hollow tree opens in the **Western Wood** with a Piece of Heart inside.
 2. Grow back. **David Jr.** stands by the boat dock south-east of Stockwell's house. Fuse a **green square-tooth** piece: a chest with **200 Mysterious Shells** appears on the Minish path to Melari's mine (you open it in phase 14).
@@ -108,7 +112,7 @@ Done when: both fusions are done.
 
 ::area[Minish Woods and the Eastern Hills]{ends="you warp to Hyrule Town for Trilby Highlands"}
 
-:::step{#12-town-side-quests-and-tingle-trees-scrub-tree kind=collect priority=optional est=4m collects="fusion-061,fusion-091" requires="09-castor-wilds-and-wind-ruins-business-scrub" at="Minish Woods, the Scrub's tree"}
+:::step{#12-town-side-quests-and-tingle-trees-scrub-tree kind=collect priority=optional est=4m collects="fusion-061,fusion-091" requires="09-castor-wilds-and-wind-ruins-business-scrub" affects="12-town-side-quests-and-tingle-trees-western-wood,13-lake-and-waterway-heart-pieces-castor-lily-pads" ifSkipped="No golden Octorok in the Western Wood and no red-piece crack in Castor Wilds until you come back and fuse." at="Minish Woods, the Scrub's tree"}
 ### Fuse twice with the Scrub in the Minish Woods tree
 1. Walk east into the **Minish Woods** to the tree the Castor Wilds Scrub's fusion opened (marked on your map). A **Business Scrub** inside sells Kinstone pieces.
 2. Fuse a **green triangle-wedge** piece: a **golden Octorok** appears in the **Western Wood** (later this phase).
@@ -131,7 +135,7 @@ Fusion cards: [046](db:kinstone-fusions/fusion-046)
 Done when: you have the Piece of Heart.
 :::
 
-:::step{#12-town-side-quests-and-tingle-trees-eastern-hills-wall kind=collect priority=optional est=3m collects="fusion-042" at="Eenie and Meenie's farm"}
+:::step{#12-town-side-quests-and-tingle-trees-eastern-hills-wall kind=collect priority=optional est=3m collects="fusion-042" affects="20-cape-sweep-and-the-goron-cave-goron-wall,20-cape-sweep-and-the-goron-cave-goron-cave" ifSkipped="The Goron Cave stays one Goron short, so the fourth bottle and, later, Biggoron's shield wait until you come back and fuse here." at="Eenie and Meenie's farm"}
 ### Fuse with the Mysterious Wall under the farm
 1. In the north of the Eastern Hills, inside **Eenie and Meenie's** field, dig into the soft wall with the **Mole Mitts**.
 2. Two red Rupees lie inside; a **Rupee Like** hides under one, so pick them up warily.
@@ -144,7 +148,7 @@ Done when: the fusion is done.
 
 ::area[Trilby Highlands]{ends="you walk north-east into North Hyrule Field"}
 
-:::step{#12-town-side-quests-and-tingle-trees-knuckle kind=collect priority=recommended est=6m collects="fusion-038,fusion-077" at="North-west of the highlands"}
+:::step{#12-town-side-quests-and-tingle-trees-knuckle kind=collect priority=recommended est=6m collects="fusion-038,fusion-077" affects="12-town-side-quests-and-tingle-trees-magical-boomerang,20-cape-sweep-and-the-goron-cave-goron-wall,20-cape-sweep-and-the-goron-cave-goron-cave" ifSkipped="The fourth North Field tree stays shut, so no Magical Boomerang, and the Goron Cave stays one Goron short (no fourth bottle) until you come back." at="North-west of the highlands"}
 ### Dig through to Knuckle and the third Goron wall
 1. Warp to **Hyrule Town** and leave by the west gate. At the north-west of this screen is a small cave with a soft-earth entrance: dig in.
 2. Dig through: two chests hold **Kinstone pieces**.
@@ -170,7 +174,7 @@ Done when: the fusion is done and both caves are visited.
 
 ::area[North Hyrule Field and the Castle Garden]{ends="you head for the Western Wood"}
 
-:::step{#12-town-side-quests-and-tingle-trees-magical-boomerang kind=collect priority=recommended est=8m collects="item-magic-boomerang" requires="08-boots-side-quests-tingle,08-boots-side-quests-ankle,08-boots-side-quests-david-jr" learn="hb:08-items-and-equipment#boomerangs" at="The four open trees"}
+:::step{#12-town-side-quests-and-tingle-trees-magical-boomerang kind=collect priority=recommended est=8m collects="item-magic-boomerang" requires="08-boots-side-quests-tingle,08-boots-side-quests-ankle,08-boots-side-quests-david-jr,12-town-side-quests-and-tingle-trees-knuckle" learn="hb:08-items-and-equipment#boomerangs" at="The four open trees"}
 ### Light the four tree rooms for the Magical Boomerang
 1. Walk into **North Hyrule Field**. Four trees now have open trunks.
 2. Enter each. Every room below has a switch that lights its torch, and a chest: three hold **Kinstone pieces**, one **200 Mysterious Shells**. Press the switch and open the chest in all four.
@@ -201,11 +205,11 @@ Fusion cards: [076](db:kinstone-fusions/fusion-076)
 Done when: the garden fusion is done, and you have the fountain's Piece of Heart (or you know it's still waiting).
 :::
 
-::area[Western Wood]{ends="the phase ends"}
+::area[Western Wood]{ends="you leave the Western Wood"}
 
 :::step{#12-town-side-quests-and-tingle-trees-western-wood kind=collect priority=recommended est=8m collects="poh-tree-interiors-western-woods-heart-piece-f152,fusion-036,golden-i" at="Western Wood"}
 ### Sweep the Western Wood: tree, beanstalk and a golden Octorok
-1. Walk south from Trilby Highlands into the **Western Wood**. On the left side of the clearing a hollow tree is now open: the **[Piece of Heart](db:pieces-of-heart/poh-tree-interiors-western-woods-heart-piece-f152)** is inside.
+1. Warp to **Hyrule Town**, leave by the west gate into **Trilby Highlands** and keep west past Percy's pond into the **Western Wood**. On the left side of the clearing a hollow tree is now open: the **[Piece of Heart](db:pieces-of-heart/poh-tree-interiors-western-woods-heart-piece-f152)** is inside.
 2. The **golden Octorok** roams here now. Beat it for a large Rupee reward.
 3. Dig up the earth under the tree the garden Minish raised: **Rupees**.
 4. In the far south, shrink on the stump and fuse a **blue squarish** piece with the **Minish** in the house to the north: a beanstalk sprouts to the west. Grow back (a Moblin attacks) and climb it: a **Kinstone piece** and lots of Rupees.

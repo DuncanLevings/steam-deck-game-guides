@@ -5,7 +5,7 @@ summary: "With the Flippers: Waveblade's piece and the Peril Beam, two Lake Hyli
 est: "75m"
 ---
 
-With the Flippers: Waveblade's piece and the Peril Beam, two Lake Hylia pieces, three Minish-size water caves, the Castor Wilds cave piece and the lily-pad fusions, then the Wind Ruins beanstalk and golden Octorok.
+The second half of the sweep: the Flippers open seven Pieces of Heart across the lake, the woods and the swamp. It ends in the Wind Ruins with a bigger quiver and a golden Octorok.
 
 ::area[Lake Hylia]{ends="you warp to the Minish Woods"}
 

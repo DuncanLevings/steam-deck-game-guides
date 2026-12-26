@@ -2,7 +2,7 @@
 id: "05-cave-of-flames"
 title: "Cave of Flames"
 spoilerTitle: "The second dungeon"
-summary: "The second dungeon: mine carts, the Cane of Pacci, Gleerok, the Fire Element and the second Heart Container, with the cart-room Piece of Heart."
+summary: "The second dungeon: mine carts, the Cane of Pacci, the boss, the Fire Element and the second Heart Container, with the cart-room Piece of Heart."
 est: "70m"
 ---
 
@@ -23,7 +23,7 @@ On **Wind**, pots and grass give no hearts. Your refills are the Heart Container
 :::
 
 :::variant{when="mod:definitive-edition"}
-On **Hero**, enemies drop no hearts; the pots by the boss's hole are the last refill. Your bottled fairy heals 12 hearts, a full refill at this point. Save after each key and before the boss.
+On **Hero**, don't count on hearts from enemies or pots. Your bottled fairy heals 12 hearts, a full refill at this point. Save after each key and before the boss.
 :::
 
 Done when: you're ready to go in.
@@ -152,10 +152,14 @@ Done when: your hearts are full, a fairy is bottled and you've saved.
 3. Run straight along the neck onto its back and slash the yellow jewel as fast as you can.
 4. When it starts to sink, get off at once and hug the wall while the rocks fall. Never stand in front of it when it breathes in.
 5. Repeat. In later rounds, slash the flames on the floor for hearts.
-6. If your hearts run out, the bottled fairy revives you. If it goes badly after that, reset (**R3**) and load your save: the red warp pad brings you back to the boss door.
+6. If your hearts run out, the bottled fairy revives you. If it goes badly after that, reset (**R3**, or **A + B + Select + Start**) and load the save you made by the hole: the red warp pad brings you back to the boss door.
 
 :::variant{when="mod:reborn"}
 On **Wind**, each slash does a quarter of the damage, so you'll need many more rounds. The flames give no hearts here; your only refill is the fairy.
+:::
+
+:::variant{when="mod:definitive-edition"}
+On **Hero**, your slashes on the jewel are weaker, so expect extra rounds, and every fireball costs three times as much. Don't count on the flames for hearts; the bottled fairy heals 12.
 :::
 ::::
 

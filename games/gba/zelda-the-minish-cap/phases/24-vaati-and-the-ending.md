@@ -56,12 +56,21 @@ Done when: the first form is defeated.
 2. When all four are red, split on the floor tiles in the same layout as the four eyes, walk up to him and hit all four eyes at once.
 3. With the eyes broken, hit his body as many times as you can.
 4. Slash the spiked rocks when they land: they often drop arrows and hearts. Repeat until he bursts.
+5. If your hearts run out, soft reset (**A + B + Select + Start**) and load the save from before the Big Key door.
+:::
+
+:::variant{when="mod:definitive-edition"}
+On Hero, the electric balls and falling stones cost three times as much, but **arrows keep their full damage**, so the orbs take no more shots than usual; only the sword hits on his body are weaker. A charm lasts five minutes here: drink it at the start of this form.
+:::
+
+:::variant{when="mod:reborn"}
+On this guide's difficulty the spiked rocks drop no hearts, so potions are your only healing. Drink **Nayru's charm** at the start of this form; it lasts about a minute of play, so use the time to open the eyes and keep a second charm or a potion for the body hits.
 :::
 
 Done when: the second form is defeated.
 ::::
 
-:::step{#24-vaati-and-the-ending-free-zelda kind=story priority=required est=5m learn="hb:07-sword-techniques#swiftblade-s-lessons" at="The altar, then the escape"}
+::::step{#24-vaati-and-the-ending-free-zelda kind=story priority=required est=5m learn="hb:07-sword-techniques#swiftblade-s-lessons" at="The altar, then the escape"}
 ### Free Zelda and restock on the way out
 1. Walk up to Zelda's statue and wait until Ezlo has finished talking (the altar ignores you before that).
 2. Charge the sword and release a **Spin Attack** beside her: the stone cracks and she's free.
@@ -69,10 +78,14 @@ Done when: the second form is defeated.
 4. Before going north into the courtyard, step into the room to the south: pots there hold hearts, bombs and arrows, and fairies to refill your bottles. This is the last restock.
 5. Set the sword and the **Cane of Pacci** on your buttons, then go north.
 
-Done when: your hearts and bottles are full and you've stepped into the courtyard.
+:::variant{when="mod:reborn"}
+On this guide's difficulty these pots give no hearts or fairies, only bombs and arrows. The potions and fairies already in your bottles are all the healing you have for the last form.
 :::
 
-::area[The courtyard]{ends="the credits roll"}
+Done when: your hearts and bottles are full and you've stepped into the courtyard.
+::::
+
+::area[The courtyard]{ends="the game has saved after the credits"}
 
 ::::step{#24-vaati-and-the-ending-final-form kind=boss priority=required est=10m learn="hb:15-bosses#the-final-fights,hb:08-items-and-equipment#cane-of-pacci,hb:09-shrinking-and-minish-portals#minish-portals" at="In front of the Elemental Sanctuary"}
 ### Defeat :spoiler[Vaati's Wrath]
@@ -94,6 +107,10 @@ Done when: your hearts and bottles are full and you've stepped into the courtyar
 
 :::variant{when="mod:definitive-edition"}
 On Hero, an electric ball hurts three times as much. Your charms last five minutes here: drink one as the arms phase starts.
+:::
+
+:::variant{when="mod:reborn"}
+On this guide's difficulty an electric ball costs four times as much and every slash on an eye or his body does a quarter, so each window needs many more hits. The arms are the safe part: save **Nayru's charm** for when both arms are gone and the eyes start firing, and drink a potion before you drop below half your hearts.
 :::
 
 Done when: Vaati is defeated and the ending begins.

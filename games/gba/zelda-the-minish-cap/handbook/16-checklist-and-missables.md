@@ -44,7 +44,7 @@ The route collects everything that opens here before the final dungeon.
 After the ending and the credits, the game asks to **save**. Say yes: that save is your post-game file, and everything below needs it.
 
 - **Six more figurines** join Carlov's machine (131 to 136), so the **Carlov Medal** becomes possible. The guide draws all 136 here (see [When to draw](hb:11-figurines-and-shells#when-to-draw)).
-- **Herb's Music House** then wants all 136 figurines instead of 130, and its phonograph gains music: 52 tracks instead of 28.
+- **Herb's Music House** still checks only figurines 1 to 130 (some written guides say 136 after the credits; the game's code says otherwise), and its phonograph gains music: 52 tracks instead of 28.
 - :spoiler[**Biggoron** trades the **Mirror Shield**: give him your Small Shield, do something else for a while, then come back.]
 - Anything you haven't collected is still there.
 - **The restart point stops updating**: a cleared file always reloads at the same place, wherever you save.
@@ -76,5 +76,9 @@ The three biggest groups have their own lists, each entry linked to its step: [P
 **Joy Butterflies** come from the three oracles' fusions and each permanently speeds something up: :spoiler[Din's makes arrows faster, Nayru's swimming and Farore's digging].
 
 **The strongest state** at the end: 20 hearts, the Four Sword with all 11 techniques, a 999 wallet, 99 bombs and 99 arrows, four bottles, the Mirror Shield, the Magical Boomerang, the Light Arrows and Remote Bombs (swappable), and both completion marks.
+
+:::variant{when="mod:definitive-edition"}
+The biggest wallet here holds 9,999 Rupees instead of 999, and Mysterious Shells cap at 9,999.
+:::
 
 **Not counted, but in the route:** the phonograph's music, the Picolytes, the frozen chest of 100 shells, and Rupee and shell chests.

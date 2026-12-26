@@ -25,7 +25,7 @@ From 100 figurines the rest costs only about 180 shells here, so you'll rarely n
 :::
 
 :::variant{when="mod:definitive-edition"}
-Stockwell sells 300 shells for 200 Rupees here, and the rest of the set costs only about 130 from 100 figurines. One purchase is plenty if you need any.
+Stockwell sells 300 shells for 200 Rupees here, and the rest of the set costs only about 125 from 100 figurines. One purchase is plenty if you need any.
 :::
 
 Done when: you hold 450 shells or more (or as many as your Rupees allow).

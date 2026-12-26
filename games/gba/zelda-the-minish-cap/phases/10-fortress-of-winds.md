@@ -2,7 +2,7 @@
 id: "10-fortress-of-winds"
 title: "Fortress of Winds"
 spoilerTitle: "The third dungeon"
-summary: "The third dungeon: Mole Mitts, the Darknut and the Wizzrobes, Mazaal, the third Heart Container and the Ocarina of Wind, with the fortress's Piece of Heart."
+summary: "The third dungeon: Mole Mitts, a Darknut and the Wizzrobes, the boss, the third Heart Container and the Ocarina of Wind, with the fortress's Piece of Heart."
 est: "85m"
 ---
 
@@ -25,7 +25,7 @@ On Hero, damage taken is tripled and enemies drop no hearts. Fill both spare bot
 :::
 
 :::variant{when="mod:reborn"}
-On the harder difficulty levels nothing drops hearts or fairies, Sparks included. Arrive with fairies already bottled from fountains, and treat every hit as costly.
+On **Wind** nothing drops hearts or fairies, Sparks included. Arrive with fairies already bottled from fountains, and treat every hit as costly.
 :::
 
 Done when: you have arrows, bombs and at least one bottle free or holding a fairy.
@@ -64,7 +64,8 @@ Done when: you have the Map and the left door is open.
 :::::step{#10-fortress-of-winds-darknut kind=boss priority=required est=6m learn="hb:15-bosses#darknuts" at="Past the eye bridge"}
 ### Beat the red Darknut
 1. Ride the moving platform north, dodging the blocks in its path. Go left; a **Wallmaster** may drop here.
-2. Shoot the two eye switches: a bridge extends over the pit. Cross and go left, then try to go down: a red **Darknut** blocks the way.
+2. **Prep:** a fairy bottled, bombs, and the Boots on a button. Save before you cross: a reload puts you at the entrance, with every door and chest you've opened still open.
+3. Shoot the two eye switches: a bridge extends over the pit. Cross and go left, then try to go down: a red **Darknut** blocks the way.
 
 ::::threats
 - The same knight as in Castor Wilds, a little tougher: fast, wide sword swings and armour that blocks hits from the front.
@@ -74,12 +75,16 @@ Done when: you have the Map and the left door is open.
 1. Stay out of reach and let it swing.
 2. After each swing, Dash Attack through it with the Boots or slash its back. A bomb stuns it for a free hit.
 3. Keep backing off between hits; use a bottled fairy if needed.
-4. If it goes badly, soft reset and load your save: you restart at the entrance, with doors and chests you've opened still open.
-::::
+4. If it goes badly, soft reset (**A + B + Select + Start**, or **R3**) and load the save from before the bridge; walk back through the opened doors.
 
 :::variant{when="mod:definitive-edition"}
-On Hero, bombs keep their full damage: open with a bomb each time it closes in, then hit it while stunned.
+On **Hero**, bombs keep their full damage: open with a bomb each time it closes in, then hit it while stunned.
 :::
+
+:::variant{when="mod:reborn"}
+On **Wind**, expect four times as many hits and treat every swing as deadly. Take one hit per opening and back right off.
+:::
+::::
 
 Done when: the Darknut is beaten and a blue warp appears.
 :::::
@@ -178,12 +183,16 @@ Done when: your hearts are full, you have plenty of arrows and you've saved.
 3. Run to a corner of the room and shrink on the **Minish portal** there. Walk into the head through its mouth and slash the eye pillar inside until a pincer carries you out.
 4. Grow back at a corner portal and repeat. On the second visit inside, the pillar is buried: dig with the **Mole Mitts** until it shows, then slash it.
 5. Third round: stay off to one side of the head to avoid the beam, knock both hands down again and destroy the pillar a last time.
-6. If you run out of hearts after the fairy, soft reset and load the save from the boss door step; the red warp takes you back.
-::::
+6. If you run out of hearts after the fairy, soft reset (**A + B + Select + Start**, or **R3**) and load the save from the boss door step; the red warp takes you back.
 
 :::variant{when="mod:definitive-edition"}
-On Hero, the hands' eyes take arrows at full damage but the slashes are weaker: expect more hits per hand, and back off whenever a fist rises.
+On **Hero**, arrows keep full damage but the slashes are weaker: expect more slashes per hand eye and per pillar visit, and back off whenever a fist rises.
 :::
+
+:::variant{when="mod:reborn"}
+On **Wind**, every slash does a quarter of its damage, so each hand and each pillar visit takes far longer, and a fist slam costs four times as much. Keep a fairy for the third round, and leave a hand the moment it starts to rise.
+:::
+::::
 
 Done when: :spoiler[Mazaal] is destroyed.
 :::::

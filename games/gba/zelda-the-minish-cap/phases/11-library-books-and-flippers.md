@@ -5,7 +5,7 @@ summary: "Ocarina warps open up the map. A Minish at Lake Hylia sends you to the
 est: "75m"
 ---
 
-Ocarina warps open up the map. A Minish at Lake Hylia sends you to the library: three overdue books, the Power Bracelets on the way, a trial and the Flippers.
+No dungeon: three overdue library books, each hidden in a different house, stand between you and the Flippers. Keep a bottle free for river water; two fires need putting out.
 
 ::area[Lake Hylia]{ends="you fly to Hyrule Town"}
 
@@ -28,7 +28,7 @@ Done when: you know how to warp; you use it in the next step.
 Done when: the Minish has told you about Librari.
 :::
 
-::area[Hyrule Town]{ends="you leave town for Lake Hylia"}
+::area[Hyrule Town]{ends="you warp to Lake Hylia"}
 
 :::step{#11-library-books-and-flippers-library kind=story priority=required est=4m at="The library, north-west of town"}
 ### Find out which books are overdue
@@ -96,7 +96,7 @@ Done when: the lake cabin is marked on your map.
 Done when: you're out of the cave by the cabin.
 :::
 
-:::step{#11-library-books-and-flippers-goron-wall kind=collect priority=optional est=2m collects="fusion-037" learn="hb:10-kinstones-and-fusions#who-offers-a-fusion" at="Inside the same cave, north-east corner"}
+:::step{#11-library-books-and-flippers-goron-wall kind=collect priority=optional est=2m collects="fusion-037" affects="20-cape-sweep-and-the-goron-cave-goron-wall,20-cape-sweep-and-the-goron-cave-goron-cave" ifSkipped="The Goron Cave stays one Goron short, so the fourth bottle and, later, Biggoron's shield wait until you come back and fuse here." learn="hb:10-kinstones-and-fusions#who-offers-a-fusion" at="Inside the same cave, north-east corner"}
 ### Fuse with the Mysterious Wall for the second Goron
 1. Before leaving the cave, dig to its north-east corner: a **Mysterious Wall** carries half a Kinstone.
 2. Fuse a **blue S-curve** piece with it. A cutscene shows a second Goron arriving at the Goron Cave to help dig.
@@ -118,7 +118,7 @@ Done when: the fusion is done.
 Done when: you have the third book.
 :::
 
-::area[Library and the Minish caves]{ends="you climb back out of the Minish caves"}
+::area[Library and the Minish caves]{ends="you leave the fountain cave"}
 
 :::step{#11-library-books-and-flippers-flippers kind=story priority=required est=10m collects="item-flippers" learn="hb:08-items-and-equipment#flippers-grip-ring-and-power-bracelets" at="Library to Librari's trial"}
 ### Return the last book, visit Librari and win the Flippers

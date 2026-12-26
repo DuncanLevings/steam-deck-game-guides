@@ -39,7 +39,7 @@ Done when: the sword holds three Elements and you can split into three.
 1. From the castle gate, go west through **North Hyrule Field** to the **Royal Valley** entrance in the north-west. The valley is always night: only a circle round Link is lit. Keep the **Flame Lantern** lit to see further.
 2. Go down the steps. Put a **bomb** between the two wooden posts standing close together: a cave entrance opens. Go in.
 3. The **Great Fairy** asks five questions. Answer **No, No, Yes, No, No**, in that order.
-4. She raises your quiver to **99 arrows**. If your arrows drop to zero instead, a reply was wrong: soft reset and load.
+4. She raises your quiver to **99 arrows**. If your arrows drop to zero instead, a reply was wrong: soft reset (**A + B + Select + Start**) and load the save you made before going in.
 
 Done when: your quiver holds 99 arrows.
 ::::
@@ -155,13 +155,18 @@ Fusion cards: [066](db:kinstone-fusions/fusion-066) · [058](db:kinstone-fusions
 Done when: both Gina fusions are done and the grave's chest is open.
 :::
 
-:::step{#16-royal-valley-and-royal-crypt-wood-shells kind=collect priority=optional est=4m at="Signpost wood, on the way out"}
+::::step{#16-royal-valley-and-royal-crypt-wood-shells kind=collect priority=optional est=4m at="Signpost wood, on the way out"}
 ### Take Dampé's shortcut for 200 shells
 Not tracked, but shells feed the figurine draw after the credits.
 
 1. Talk to **Dampé** once more: he describes a hidden path through the wood but leaves out the last turn.
-2. Enter the wood from the graveyard side and leave each screen **west, west, west, north, north, north**: a chest with **200 Mysterious Shells** waits there.
-3. Go **north** once more to come out by the graveyard. Then play the Ocarina and warp to **Hyrule Town**.
+2. Enter the wood from the graveyard side and follow the hidden path (below) to a chest with **200 Mysterious Shells**.
+3. Come out by the graveyard, then play the Ocarina and warp to **Hyrule Town**.
+
+:::plan
+1. Leave each screen **west, west, west, north, north, north**: the chest waits on the last screen.
+2. Go **north** once more to come out by the graveyard.
+:::
 
 Done when: the chest is open and you've warped to Hyrule Town.
-:::
+::::

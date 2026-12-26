@@ -58,7 +58,7 @@ He sells **Picolyte**, a drink that changes what drops from grass, pots and enem
 
 - **200 Rupees** each, poured into an **empty bottle**. You can only carry one of each colour at a time.
 - **Red**, **green** and **white** are on sale from the start. **Blue**, **yellow** and **orange** appear after errands for a Minish who grows the ingredients.
-- What each colour boosts: **red** hearts, **green** Mysterious Shells, **white** Kinstone pieces. One source gives **orange** fairies, **yellow** Rupees and **blue** other items; those three are unchecked against the game's data. To be confirmed while playing.
+- What each colour boosts: **red** hearts; **orange** fairies; **yellow** red (20) Rupees only, and green and blue Rupee drops stop while it lasts; **green** Mysterious Shells; **blue** bombs and arrows, once you have the Bomb Bag or the Bow; **white** Kinstone pieces, mostly green.
 
 Only **White Picolyte** matters for the route: it is the fast way to top up Kinstone pieces (see [Farming pieces](hb:10-kinstones-and-fusions#farming-pieces)). The others are optional.
 

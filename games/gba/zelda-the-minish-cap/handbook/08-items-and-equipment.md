@@ -97,6 +97,10 @@ From the third dungeon. Play it outside to call a bird that carries you to any *
 - :spoiler[**Mirror Shield**: a trade with Biggoron, the giant Goron, after the ending. It also reflects beams back at whoever fired them.]
 - **Like Likes** can swallow your shield. Killing the Like Like while it still holds the shield gets it back; if it's lost, Stockwell sells a new **Small Shield for 40 Rupees**.
 
+:::variant{when="mod:reborn"}
+:spoiler[**The Mirror Shield trade opens before the ending** with the enhancement on, as soon as Biggoron is awake, and the wait is almost nothing.] Like Likes can no longer swallow the Mirror Shield. See [The shield trade and the library](hb:03-reborn-changes#the-shield-trade-and-the-library).
+:::
+
 ## Flippers, Grip Ring and Power Bracelets
 
 These work all the time once owned:

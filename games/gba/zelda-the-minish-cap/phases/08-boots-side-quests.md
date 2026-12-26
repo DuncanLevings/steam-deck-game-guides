@@ -5,7 +5,7 @@ summary: "The errands the Boots open: the Boomerang, the third wallet, two more 
 est: "85m"
 ---
 
-The errands the Boots open: the Boomerang, the third wallet, two more bottles, Gregal's rescue through the Stranger's warp and the first three Tingle trees. Gregal's rescue is the one thing here that can be lost for good.
+No dungeon: a loop of errands the Boots open, from Hyrule Town out to Lake Hylia and Trilby Highlands. Gregal's rescue is the one thing here that can be lost for good, so don't skip it.
 
 ::area[Hyrule Town]{ends="you leave town for South Hyrule Field"}
 
@@ -23,9 +23,9 @@ Rate: about a minute and a half per round, including retries.
 Done when: you've won round 9. Round 10 needs the Flippers (phase 12).
 :::
 
-:::step{#08-boots-side-quests-hagen kind=collect priority=recommended est=4m collects="fusion-030" learn="hb:10-kinstones-and-fusions#who-offers-a-fusion" at="Mayor Hagen's house"}
+:::step{#08-boots-side-quests-hagen kind=collect priority=recommended est=4m collects="fusion-030" affects="08-boots-side-quests-ranch-wallet" ifSkipped="The ranch pool stays full, so the 999-Rupee wallet under it waits until you fuse with him." learn="hb:10-kinstones-and-fusions#who-offers-a-fusion" at="Mayor Hagen's house"}
 ### Fuse with Mayor Hagen to drain the ranch pool
-1. **Mayor Hagen's house** is the yellow-roofed house north-east of the square, east of the big bell. Go down the steps beside it and the ladder below. In the small cave, past the Keese, a chest holds a **red long-tooth** Kinstone piece: the shape he wants.
+1. **Mayor Hagen's house** is the yellow-roofed house north-east of the square, east of the big bell. He wants a **red long-tooth** piece: the one from the chest under his house in phase 03. If you skipped that chest, leave the house by its east door, climb down the ladder and open it now (past the Keese).
 2. Enter the house and fuse with **Mayor Hagen**. A cutscene shows the pool beside Talon's house at Lon Lon Ranch drying up to reveal stairs. You collect the reward later this phase.
 
 Fusion cards: [030](db:kinstone-fusions/fusion-030)
@@ -37,7 +37,7 @@ Done when: the fusion is done.
 ### Buy the Boomerang at Stockwell's
 It stuns many enemies and kills Sparks, which always leave a fairy. It also has to be bought before the shop offers its bigger bomb bag.
 
-1. Enter **Stockwell's shop**, the blue-roofed shop near the square. The **Boomerang** sits on the shelf because you bought the Big Wallet here earlier.
+1. Enter **Stockwell's shop**, the building with the giant Rupee on its roof. The **Boomerang** sits on the shelf because you bought the Big Wallet here earlier.
 2. Pick it up and pay **300 Rupees**. If you're short, play a few more Cucco rounds or cut grass, then come back.
 3. Put it on a button when you need it: hold the button down while throwing to send it further.
 
@@ -48,7 +48,7 @@ A player reported the Boomerang vanishing from this shop with the patch. The pat
 Done when: you own the Boomerang.
 ::::
 
-:::step{#08-boots-side-quests-postman-and-candy kind=collect priority=optional est=5m collects="fusion-044,fusion-034" at="Town square and the inn"}
+:::step{#08-boots-side-quests-postman-and-candy kind=collect priority=optional est=5m collects="fusion-044,fusion-034" affects="12-town-side-quests-and-tingle-trees-trilby-caves" ifSkipped="Without Candy's fusion there's no pond platform in Trilby Highlands, so phase 12's dig cave and fairy fountain behind it stay shut until you fuse." at="Town square and the inn"}
 ### Fuse with the Postman and Candy
 1. The **Postman** runs laps round the square. Stand in his path so he stops, then fuse a **blue squarish** piece with him. Next time you enter the post office, **Marcy** sells the swordsman newsletter (200 Rupees an issue; you don't need it).
 2. **Candy**, the girl with pigtails, is on the second floor of the inn in the east of town (sometimes outside the shop east of the square). Fuse a **blue squarish** piece: a grass platform rises in a Trilby Highlands pond, used in phase 12.
@@ -71,7 +71,7 @@ Done when: you have the Piece of Heart.
 
 :::step{#08-boots-side-quests-dog-food kind=collect priority=recommended est=6m at="Mama's Cafe and Stockwell's counter"}
 ### Pick up the dog food from behind Stockwell's counter
-The start of the second bottle; you deliver it at Lake Hylia later this phase.
+The start of your third bottle; you deliver it at Lake Hylia later this phase.
 
 1. Enter **Mama's Cafe**, north of Swiftblade's dojo. Push the big shelf at the north wall left to uncover a tiny staircase, flip the pot in the bottom-right corner with the **Cane of Pacci** and shrink on it.
 2. Climb the little steps and go through the hole to the rafters. Leave by the door on the right and cross the beam bridge into the shop's rafters.
@@ -110,7 +110,7 @@ Fusion cards: [022](db:kinstone-fusions/fusion-022) · [082](db:kinstone-fusions
 Done when: you've opened the Eastern Hills chest.
 :::
 
-:::step{#08-boots-side-quests-tingle kind=collect priority=optional est=4m collects="fusion-089" ifSkipped="Tingle's brothers never appear, so the four North Field trees and the Magical Boomerang are out of reach." affects="08-boots-side-quests-ankle,08-boots-side-quests-david-jr" at="East ledge of South Hyrule Field"}
+:::step{#08-boots-side-quests-tingle kind=collect priority=optional est=4m collects="fusion-089" ifSkipped="Tingle's brothers never appear, so the four North Field trees and the Magical Boomerang are out of reach." affects="08-boots-side-quests-ankle,08-boots-side-quests-david-jr,12-town-side-quests-and-tingle-trees-knuckle,12-town-side-quests-and-tingle-trees-magical-boomerang" at="East ledge of South Hyrule Field"}
 ### Fuse with Tingle, then talk to him again
 1. Use the **Cane of Pacci** hole to reach the high ledge east of Link's house, where **Tingle** stands.
 2. Fuse a **green slant** piece: a tree opens in **North Hyrule Field**.

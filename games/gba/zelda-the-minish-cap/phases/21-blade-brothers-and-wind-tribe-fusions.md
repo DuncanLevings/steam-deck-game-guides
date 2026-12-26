@@ -94,9 +94,9 @@ Done when: both brothers have fused.
 
 ::area[Cloud Tops]{ends="you warp down to Veil Falls"}
 
-:::step{#21-blade-brothers-and-wind-tribe-fusions-wind-tribe kind=collect priority=optional est=10m collects="fusion-019,fusion-097,fusion-073,fusion-072,fusion-092,fusion-093,fusion-074" learn="hb:10-kinstones-and-fusions#tracking-fusions-on-the-map" at="Home of the Wind Tribe, floor by floor" grants="Gale's waterfall Piece of Heart, two golden enemies, four chests and a Rupee dig spot" ifSkipped="Seven fusions short of the Tingle Trophy; skipping Gale's loses the Veil Falls waterfall Piece of Heart and skipping Hailey's or Flurris's first loses a golden enemy." affects="21-blade-brothers-and-wind-tribe-fusions-gale-heart-piece,21-blade-brothers-and-wind-tribe-fusions-veil-falls-plateau"}
+:::step{#21-blade-brothers-and-wind-tribe-fusions-wind-tribe kind=collect priority=optional est=10m collects="fusion-019,fusion-097,fusion-073,fusion-072,fusion-092,fusion-093,fusion-074" learn="hb:10-kinstones-and-fusions#tracking-fusions-on-the-map" at="House of the Wind Tribe, floor by floor" grants="Gale's waterfall Piece of Heart, two golden enemies, four chests and a Rupee dig spot" ifSkipped="Seven fusions short of the Tingle Trophy; skipping Gale's loses the Veil Falls waterfall Piece of Heart and skipping Hailey's or Flurris's first loses a golden enemy." affects="21-blade-brothers-and-wind-tribe-fusions-gale-heart-piece,21-blade-brothers-and-wind-tribe-fusions-veil-falls-plateau"}
 ### Fuse with the Wind Tribe, floor by floor
-Warp to the **Cloud Tops**: the Wind Crest stands in front of the **Home of the Wind Tribe**. Go in and work upwards.
+Warp to the **Cloud Tops**: the Wind Crest stands in front of the **House of the Wind Tribe**. Go in and work upwards.
 
 1. **Ground floor: Gale.** Red triangle. The Veil Falls waterfall opens onto a Piece of Heart.
 2. **Next floor: Caprice.** Green slant. A chest with a blue piece appears among the boulders on the Veil Falls plateau.
@@ -133,7 +133,7 @@ Done when: the Tektite is dead and the chest is open.
 Done when: you have the Piece of Heart.
 :::
 
-::area[Lon Lon Ranch and lower Veil Falls]{ends="you warp to the Royal Valley"}
+::area[Lon Lon Ranch and lower Veil Falls]{ends="you head for the Royal Valley"}
 
 :::step{#21-blade-brothers-and-wind-tribe-fusions-splitblade kind=collect priority=recommended est=7m collects="skill-fast-split" learn="hb:07-sword-techniques#the-three-upgrades,hb:06-swords-elements-and-clones#making-copies" at="Splitblade's dojo" requires="21-blade-brothers-and-wind-tribe-fusions-grimblade"}
 ### Learn the faster split charge from Splitblade
@@ -149,7 +149,7 @@ Done when: Splitblade says your split charge is faster.
 
 :::step{#21-blade-brothers-and-wind-tribe-fusions-siroc-chests kind=collect priority=optional est=6m at="The graveyard" requires="21-blade-brothers-and-wind-tribe-fusions-wind-tribe" grants="Two red pieces"}
 ### Open Siroc's two graveyard chests
-1. Walk into the **Royal Valley** through the Lost Woods, the same way as in phase 16, and on to the graveyard.
+1. Play the Ocarina and warp to **Hyrule Town** (the valley has no Wind Crest). Go out the north gate and west through **North Hyrule Field** to the **Royal Valley**, then through the signpost wood with the same exits as in phase 16 to the graveyard.
 2. The two new chests stand at the graveyard's north-west and north-east. Each holds a red piece.
 
 Done when: both chests are open.

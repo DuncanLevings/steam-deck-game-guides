@@ -2,7 +2,7 @@
 id: "19-palace-of-winds"
 title: "Palace of Winds"
 spoilerTitle: "The fifth dungeon"
-summary: "The fifth dungeon: Roc's Cape after the Wizzrobes, the Red Darknut, the Gyorg Pair, the Wind Element and the fifth Heart Container, with the cloud-jump Piece of Heart and five kinstone chests."
+summary: "The fifth dungeon: Roc's Cape after the Wizzrobes, a mini-boss, the boss, the Wind Element and the fifth Heart Container, with the cloud-jump Piece of Heart and five Kinstone chests."
 est: "90m"
 ---
 
@@ -176,7 +176,7 @@ Done when: you're standing before the vortex with full hearts.
 
 ::::step{#19-palace-of-winds-boss kind=boss priority=required est=9m collects="item-wind-element,hc-palace-of-winds" learn="hb:15-bosses#gyorg-pair,hb:14-dungeons#heart-containers" at="Boss vortex"}
 ### Defeat the :spoiler[Gyorg Pair]
-**Prep:** full hearts, fairy bottled, charm ready, sword and Cape on the two buttons. Step into the vortex.
+**Prep:** full hearts, fairy bottled, charm ready, sword and Cape on the two buttons, saved at the big door (a reload starts you at the entrance; the red warp brings you back to the fourth floor). Step into the vortex.
 
 :::threats
 - You fight standing on the backs of two giant flying rays, one **red** and one **blue**, switching between them with the Cape when they pass.
@@ -190,7 +190,7 @@ Done when: you're standing before the vortex with full hearts.
 2. When the blue one flies alongside, Cape-jump across.
 3. **On the blue one:** slash the eye as it opens, then jump straight away with the Cape to clear the tail swipe. After several hits, jump back to the red one.
 4. Repeat. The red one turns on its side in later rounds; the method is the same. Slash or avoid the small green rays: they sometimes drop hearts.
-5. About four rounds on the red one and three on the blue one end it. If your hearts run out, soft reset and load.
+5. About four rounds on the red one and three on the blue one end it. If your hearts run out, soft reset (**A + B + Select + Start**), load your save and take the red warp back up.
 :::
 
 1. The **Wind Element** is yours automatically.

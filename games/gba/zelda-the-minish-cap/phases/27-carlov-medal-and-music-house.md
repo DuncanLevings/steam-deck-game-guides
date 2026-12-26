@@ -13,7 +13,7 @@ The slowest stretch of the figurine run, then the rewards: the Carlov Medal, the
 ### Optional: Draw the last figurines for the Carlov Medal
 Same loop: bet 1 shell, pull the lever, repeat. The shown chance falls to 1%, but the real chance never drops below 6%, so each new figurine takes about 15 draws on average.
 
-**Never draw when Carlov says he has nothing new.** The shown chance is then 0%, but the hidden minimum still applies, and a "win" with nothing left to win marks a random figurine as owned without counting it. The count then stays one short of 136 for good and the Medal can never be earned. In this route he only says it if a figurine's unlock was missed earlier: stop drawing and check the gallery for the gap (the handbook lists what unlocks each). If a draw ever goes wrong like this, soft reset (A+B+Select+Start) without saving and load your save.
+**Never draw when Carlov says he has nothing new.** The shown chance is then 0%, but the hidden minimum still applies, and a "win" with nothing left to win marks a random figurine as owned without counting it. The count then stays one short of 136 for good and the Medal can never be earned. In this route he only says it if a figurine's unlock was missed earlier: stop drawing and check the gallery for the gap (the handbook lists what unlocks each). If a draw ever goes wrong like this, soft reset (**A + B + Select + Start**) without saving and load your last save. Save after every few new figurines, so a reset never costs more than a handful of draws.
 
 **Rate:** about 165 draws for the last ten, one every 15 to 20 seconds. Keep 30 or more shells in hand and top up at Stockwell's if you run low.
 
@@ -34,17 +34,21 @@ Done when: you hold the Carlov Medal.
 
 ::area[Herb's Music House]{ends="the phase ends"}
 
-:::step{#27-carlov-medal-and-music-house-music-house kind=collect priority=recommended est=6m collects="poh-house-interiors3-figurine-house-f180" learn="hb:11-figurines-and-shells#herb-s-music-house" at="Herb, by Mama's Cafe"}
+::::step{#27-carlov-medal-and-music-house-music-house kind=collect priority=recommended est=6m collects="poh-house-interiors3-figurine-house-f180" learn="hb:11-figurines-and-shells#herb-s-music-house" at="Herb, by Mama's Cafe"}
 ### Open Herb's Music House for the last Piece of Heart
 Herb opens his house once you own every figurine numbered 1 to 130, before or after the credits; you hold all 136 by now.
 
-1. **Herb** sits at the tables by **Mama's Cafe**, just north of Swiftblade's dojo. Talk to him twice: the first time he only introduces himself.
+1. **Herb** sits at the tables by **Mama's Cafe**, just north-east of Swiftblade's dojo. Talk to him twice: the first time he only introduces himself.
 2. His house is just north of where he sits, with a robot on the roof. Go in by the east door, which is now open.
 3. Take the **[Piece of Heart](db:pieces-of-heart/poh-house-interiors3-figurine-house-f180)** from the pedestal: your 20th heart.
 4. Open the three chests: 200 Rupees each. Spend some Rupees first if your wallet is close to 999, or the extra is lost.
 
-Done when: you have the Piece of Heart.
+:::variant{when="mod:definitive-edition"}
+The biggest wallet holds 9,999 here, so the chests' Rupees are only lost if you're within 600 of that.
 :::
+
+Done when: you have the Piece of Heart.
+::::
 
 :::step{#27-carlov-medal-and-music-house-phonograph kind=info priority=optional est=5m at="Inside the Music House"}
 ### Optional: Play the phonograph
@@ -56,7 +60,7 @@ The phonograph is the game's sound test. After the credits it holds 52 tracks; i
 Done when: you've listened to what you want.
 :::
 
-:::step{#27-carlov-medal-and-music-house-strongest-state kind=info priority=recommended est=5m learn="hb:16-checklist-and-missables#the-100-checklist" at="Anywhere"}
+::::step{#27-carlov-medal-and-music-house-strongest-state kind=info priority=recommended est=5m learn="hb:16-checklist-and-missables#the-100-checklist" at="Anywhere"}
 ### Check the file is at full strength
 Open the pause menu's quest screen and items, and the guide's checklist. A finished file has:
 
@@ -66,5 +70,9 @@ Open the pause menu's quest screen and items, and the guide's checklist. A finis
 4. **Mirror Shield**, **Magical Boomerang**, **Light Arrows**, Remote Bombs available from Belari, and all three Joy Butterflies.
 5. The **Tingle Trophy** and the **Carlov Medal**.
 
-Done when: everything above is in your inventory, or you know which step to go back to for what's missing.
+:::variant{when="mod:definitive-edition"}
+The biggest wallet holds **9,999** here instead of 999.
 :::
+
+Done when: everything above is in your inventory, or you know which step to go back to for what's missing.
+::::

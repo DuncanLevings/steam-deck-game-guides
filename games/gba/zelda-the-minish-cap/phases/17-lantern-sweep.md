@@ -14,9 +14,9 @@ A loop through Hyrule Town, the Minish Woods and the Wind Ruins to collect what 
 Simon only opens his simulation once the fourth dungeon is done.
 
 1. Go to **Simon's** house in the middle of town. Top up your hearts first: what you lose inside carries back out.
-2. Pay **10 Rupees** and lie down in the bed.
+2. Save first. Then pay **10 Rupees** and lie down in the bed.
 3. You wake in an arena full of monsters. Beat every one; keep moving and use the Spin Attack when they bunch up. The Sword Beam helps while your hearts are full.
-4. When the last one falls you get the **[Piece of Heart](db:pieces-of-heart/poh-town-simulation)**. If your hearts run out, soft reset and load.
+4. When the last one falls you get the **[Piece of Heart](db:pieces-of-heart/poh-town-simulation)**. If your hearts run out, soft reset (**A + B + Select + Start**) and load the save you made before lying down.
 
 Done when: you have Simon's Piece of Heart.
 :::
@@ -33,7 +33,7 @@ Not tracked, but shells feed the figurine draw after the credits.
 Done when: both chests are open.
 :::
 
-:::step{#17-lantern-sweep-oracles kind=collect priority=optional est=6m when="mod:reborn" collects="fusion-016,fusion-025,fusion-032" learn="hb:10-kinstones-and-fusions#who-offers-a-fusion,hb:05-hearts-and-healing#charms" grants="Three Joy Butterflies, caught later this phase: faster digging, swimming and arrows" ifSkipped="No Joy Butterflies; the three butterfly steps below can't be done." affects="17-lantern-sweep-butterfly-swim,17-lantern-sweep-butterfly-dig,17-lantern-sweep-butterfly-arrows"}
+:::step{#17-lantern-sweep-oracles kind=collect priority=optional est=6m when="mod:reborn" collects="fusion-016,fusion-025,fusion-032" learn="hb:10-kinstones-and-fusions#who-offers-a-fusion,hb:05-hearts-and-healing#charms" grants="Three Joy Butterflies, caught later this phase: faster digging, swimming and arrows" ifSkipped="No Joy Butterflies; the three butterfly steps below can't be done." affects="17-lantern-sweep-butterfly-swim,17-lantern-sweep-butterfly-dig,17-lantern-sweep-butterfly-arrows" at="The inn and the oracles' houses"}
 ### Fuse with Din, Nayru and Farore
 The three oracles already offer their second fusions at this point.
 
@@ -69,24 +69,35 @@ Done when: the game says you can swim faster.
 
 ::area[Minish Woods]{ends="you warp to Castor Wilds"}
 
+:::step{#17-lantern-sweep-woods-fusion-chest kind=collect priority=optional est=3m at="West edge of the Minish Woods" grants="A blue Kinstone piece (s-curve) for a later blue fusion"}
+### Open the Mountain Minish chest in the west woods
+1. Warp to the **Minish Woods** with the Ocarina and open the map: the chest from the west-door Mountain Minish fusion (phase 14) is marked on the **far west edge** of the **Minish Woods**, a little south of the middle.
+2. Walk there and open it: a **blue Kinstone piece** (s-curve), then walk back to the Wind Crest.
+
+Fusion card: [056](db:kinstone-fusions/fusion-056)
+
+Done when: the chest is open.
+:::
+
 :::step{#17-lantern-sweep-remote-bombs kind=collect priority=recommended est=8m collects="fusion-028,fusion-010,item-remote-bombs" learn="hb:08-items-and-equipment#bombs" at="Minish Village"}
 ### Fuse with Gentari and Belari for Remote Bombs
-1. From the Minish Woods Wind Crest, shrink on the stump beside it and walk to the **Minish Village**.
+1. Play the Ocarina and warp to the **Minish Woods** if you aren't there already. Shrink on the stump beside the Wind Crest and walk to the **Minish Village**.
 2. In the Elder's house, fuse a **red long-tooth** piece with **Gentari**, the village elder: Belari can now finish his invention.
 3. Go to **Belari's** house and fuse a **red jagged** piece: a chest appears in the **Wind Ruins**.
 4. Talk to Belari again. He offers to swap your bombs for **Remote Bombs**: accept. Place one with its button and press again to set it off; only one can be out at a time.
 5. You can swap back to normal bombs with him whenever you like. The rest of the route works with either.
+6. Grow back at the stump, then play the Ocarina and warp to **Castor Wilds**.
 
 Fusion cards: [028](db:kinstone-fusions/fusion-028) · [010](db:kinstone-fusions/fusion-010)
 
-Done when: you have the Remote Bombs and Belari's chest is on the map.
+Done when: you have the Remote Bombs and you've warped to Castor Wilds.
 :::
 
 ::area[Castor Wilds and the Wind Ruins]{ends="you leave the Western Wood"}
 
 :::step{#17-lantern-sweep-butterfly-dig kind=collect priority=optional est=3m when="mod:reborn" collects="butterfly-dig" requires="17-lantern-sweep-oracles" grants="Faster digging for good" at="Castor Wilds Wind Crest"}
 ### Catch Farore's Joy Butterfly
-1. Warp to **Castor Wilds**. The butterfly hovers over the grass near the Wind Crest.
+1. At the **Castor Wilds** Wind Crest, the butterfly hovers over the grass nearby.
 2. Run into it.
 
 Done when: the game says you can dig faster.

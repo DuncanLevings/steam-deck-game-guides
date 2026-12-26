@@ -19,7 +19,7 @@ No dungeon here: pick up the reforged sword, carry it to the Sanctuary in Hyrule
 Done when: the White Sword is on a button and Link is full size outside the mines.
 :::
 
-::::step{#06-white-sword-and-the-first-infusion-golden-tektite kind=collect priority=optional est=4m collects="golden-b" learn="hb:12-rupees-shops-and-minigames#golden-enemies" at="Middle of Mt. Crenel, on the way down"}
+::::step{#06-white-sword-and-the-first-infusion-golden-tektite kind=collect priority=optional est=4m collects="golden-b" requires="04-mount-crenel-golden-tektite-fusion" learn="hb:12-rupees-shops-and-minigames#golden-enemies" at="Middle of Mt. Crenel, on the way down"}
 ### Optional: Kill the golden Tektite on the way down
 Only there if you fused with the Minish in the mines' south-east room.
 

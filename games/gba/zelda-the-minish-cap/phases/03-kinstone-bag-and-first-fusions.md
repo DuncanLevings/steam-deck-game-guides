@@ -5,9 +5,9 @@ summary: "Back through the village to Hyrule Town: Bombs from Belari, the Kinsto
 est: "70m"
 ---
 
-From the village back to Hyrule Town, then out toward Mt. Crenel. Bombs, the Kinstone Bag and the Spin Attack are the essentials; touch every Wind Crest you pass, because they become warp points later.
+From the village back to Hyrule Town, then out toward Mt. Crenel. Bombs, the Kinstone Bag and the Spin Attack are the essentials; press A on every Wind Crest you pass, because they become warp points later.
 
-::area[Minish Village and the Minish Woods]{ends="you bomb your way out of the woods"}
+::area[Minish Village and the Minish Woods]{ends="you cross the narrow bridge west"}
 
 :::step{#03-kinstone-bag-and-first-fusions-elder kind=story priority=required est=3m at="Minish Village"}
 ### Report to the Elder
@@ -95,7 +95,7 @@ Done when: you have the Spin Attack scroll.
 ### Buy the Big Wallet
 Your wallet holds only 100 Rupees, and anything over that is lost.
 
-1. **Stockwell's shop** is the house with the giant Rupee on its roof, in the south of town.
+1. **Stockwell's shop** is the house with the giant Rupee on its roof, at the south end of town (red roof).
 2. Pick up the **Big Wallet** and pay **80 Rupees**. It raises the limit to 300.
 3. If you're short, win Anju's first Cucco round (next step) and come back.
 4. Stockwell now puts a **Boomerang** on the shelf for 300 Rupees. You'll buy it in a later phase.
@@ -121,7 +121,7 @@ Rate: about 3–4 minutes a round with a retry or two. The later rounds need bet
 Done when: you've won round 3 (or decided to stop; you can carry on later).
 :::
 
-:::step{#03-kinstone-bag-and-first-fusions-dusty-stall kind=collect priority=optional est=1m at="Town square"}
+:::step{#03-kinstone-bag-and-first-fusions-dusty-stall kind=collect priority=optional est=1m ifSkipped="The merchant never sets up and his figurine stays out of Carlov's draws until you clean the rug; it can be done on any later visit to town." at="Town square"}
 ### Clear the dust off the old prize stall
 1. In the town square, where Zelda won your shield, the south-east rug is covered in dust.
 2. Suck it all up with the Gust Jar. A merchant sets up shop there later, and his figurine at Carlov's only becomes available once this is done.
@@ -137,7 +137,7 @@ Done when: the rug is clean.
 Done when: the town's stone is a wind symbol.
 :::
 
-:::step{#03-kinstone-bag-and-first-fusions-hagen-red-piece kind=collect priority=optional est=3m learn="hb:10-kinstones-and-fusions#what-a-fusion-does" at="Mayor Hagen's house, north-east"}
+:::step{#03-kinstone-bag-and-first-fusions-hagen-red-piece kind=collect priority=optional est=3m affects="08-boots-side-quests-hagen" ifSkipped="Phase 08 opens this chest on its way to fusing with Mayor Hagen, so skipping it only moves the detour there." learn="hb:10-kinstones-and-fusions#what-a-fusion-does" at="Mayor Hagen's house, north-east"}
 ### Take the red Kinstone piece under Mayor Hagen's house
 1. Enter **Mayor Hagen's** house in the north-east of town and leave by its east door.
 2. Climb down the ladder outside and open the chest: a **red Kinstone piece**.

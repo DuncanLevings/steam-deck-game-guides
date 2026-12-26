@@ -42,7 +42,7 @@ Done when: the Scrub has fled and the road is clear.
 
 :::step{#01-picori-festival-and-minish-woods-castle kind=story priority=required est=6m collects="item-smith-sword" at="Hyrule Castle"}
 ### Watch the ceremony and take the sword
-1. **Minister Potho** lets you into the castle courtyard. Watch the ceremony: the champion shatters the Picori Blade and turns Zelda to stone.
+1. **Minister Potho** lets you into the castle courtyard. Watch the ceremony: :spoiler[the champion shatters the Picori Blade and turns Zelda to stone].
 2. You wake in a castle bed. Walk left to the throne room and talk to **King Daltus**. He hands you the **Broken Picori Blade**, and you receive **Smith's Sword** and the **Map of Hyrule**.
 3. Put the sword on a button if it isn't already (**Start** → item screen). Hold the shield on the other.
 4. Leave by the south door, down through the castle garden and out the south gate.
@@ -68,8 +68,8 @@ Done when: you're inside the Minish Woods.
 
 :::step{#01-picori-festival-and-minish-woods-woods-heart-piece kind=collect priority=recommended est=4m collects="poh-minish-woods-main-f60" learn="hb:05-hearts-and-healing#pieces-of-heart" at="Before you answer the cry for help"}
 ### Take the Piece of Heart west of the cry for help
-1. Follow the path east through the woods, over the narrow bridge and south. **Green ChuChus** take two slashes. You'll also see a Piece of Heart on a ledge to the north that you can't reach yet; ignore it.
-2. Once you've explored that stretch, a cry for help comes from back near the bridge. Before answering it, walk **west** (left) along the woods path to a **[Piece of Heart](db:pieces-of-heart/poh-minish-woods-main-f60)** on the ground, and take it. It's reachable at full size.
+1. Follow the path east through the woods, over the narrow bridge and south. **Green ChuChus** take two slashes. A Piece of Heart on a ledge to the north is out of reach for now; ignore it.
+2. Partway along, a cry for help stops you. Before answering it, walk **west** (left) of the spot where the cry came from to a **[Piece of Heart](db:pieces-of-heart/poh-minish-woods-main-f60)** on the ground, and take it. It's reachable at full size.
 
 Done when: you hold 1 of 4 Pieces of Heart.
 :::
@@ -99,7 +99,7 @@ Done when: the view zooms in and you're in Minish Village.
 :::step{#01-picori-festival-and-minish-woods-jabber-nut kind=story priority=required est=5m collects="item-jabber-nut" learn="hb:09-shrinking-and-minish-portals#talking-to-the-minish" at="Festari's abbey and the barrel house"}
 ### Eat the Jabber Nut
 1. Enter the big **blue-roofed** building in the north-east of the village. **Festari**, the only Minish who speaks your language, sends you for a **Jabber Nut** in the barrel house.
-2. Go to the barrel-shaped house on the east side of the village. Cross the little bridge onto its roof and climb down the hatch.
+2. Go to the barrel-shaped house in the south-east of the village. Cross the little bridge onto its roof and climb down the hatch.
 3. Inside, push the crate in your way aside and walk to the Jabber Nut. Link eats it.
 
 Done when: Link has eaten the Jabber Nut and the Minish make sense.

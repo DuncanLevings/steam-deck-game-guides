@@ -11,11 +11,11 @@ One warp back to Mt. Crenel picks up everything the Mole Mitts and the two-Eleme
 
 :::step{#14-mount-crenel-revisited-golden-tektite kind=collect priority=optional est=5m collects="golden-g" learn="hb:13-getting-around#wind-crests-and-the-ocarina,hb:12-rupees-shops-and-minigames#golden-enemies" at="On arrival"}
 ### Beat the golden Tektite and open David Jr.'s chest
-1. Open the map, play the **Ocarina of Wind** and fly to the **Mt. Crenel** Wind Crest. It stands just below the Cave of Flames entrance, outside the west door of **Melari's Mines**.
-2. The **golden Tektite** from Tingle's fusion in phase 12 hops about near the crest. It takes many more hits than a normal one: wait for it to land, then strike. Use the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back). It pays a large Rupee prize.
-3. Stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. On the Minish path towards the mines, open the chest from **David Jr.'s** fusion: **200 Mysterious Shells**.
-4. If you never did those two fusions in phase 12, skip this step.
+Skip this step if you didn't do Tingle's and David Jr.'s fusions in phase 12.
 
+1. Open the map, play the **Ocarina of Wind** and fly to the **Mt. Crenel** Wind Crest. It stands just below the Cave of Flames entrance, outside the west door of **Melari's Mines**.
+2. The **golden Tektite** from Tingle's fusion in phase 12 hops about near the crest. It takes many more hits than a normal one: wait for it to land, then strike. Use the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back). It pays at least **100 Rupees**.
+3. Stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. On the Minish path towards the mines, open the chest from **David Jr.'s** fusion: **200 Mysterious Shells**.
 Done when: the golden Tektite is beaten and the chest is open.
 :::
 
@@ -25,7 +25,7 @@ Each gives a chest with a blue Kinstone piece; two of the chests are on this mou
 
 1. You're at the **Mt. Crenel** Wind Crest, outside the west door of **Melari's Mines**.
 2. If you're full size, stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. Go through the mines' west door.
-3. The **Mountain Minish** standing by the west door takes a **green triangle-wedge** piece: a chest appears in the south-west of the **Minish Woods**. Open it whenever you pass that way.
+3. The **Mountain Minish** standing by the west door takes a **green triangle-wedge** piece: a chest appears on the west edge of the **Minish Woods** (you open it in phase 17).
 4. The Mountain Minish by the **east door** takes a **green square-tooth** piece: a chest appears on the rainy Minish path on the summit (you open it later in this phase).
 5. The **left-most Minish swinging a pickaxe** takes a **green slant** piece: a chest appears on the hot-spring Minish path at Mt. Crenel Base (also this phase).
 6. These three always offer. If you're short of a shape, leave that one: the offer waits until you come back.
