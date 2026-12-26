@@ -12,7 +12,7 @@
   "device": {
     "runsVia": "Cemu (EmuDeck)",
     "compat": "unknown",
-    "notes": "USA dump pending; revision, update and Deck setup settled in Stage 2.",
+    "notes": "USA v81 dump. Recommended: Cemu 2.6 via EmuDeck, Steam Input gyro to right stick. Not yet tested on the Deck.",
     "verified": false
   },
   "difficulty": {
@@ -26,7 +26,7 @@
     {
       "id": "screen-mirroring",
       "name": "Screen Mirroring",
-      "summary": "Mirrors the picture in Cemu, undoing Hero Mode's flipped world.",
+      "summary": "Flips the picture, maps and controls back, undoing Hero Mode's mirrored world.",
       "url": "https://github.com/cemu-project/cemu_graphic_packs/tree/master/src/TwilightPrincessHD",
       "changes": [
         "visual"

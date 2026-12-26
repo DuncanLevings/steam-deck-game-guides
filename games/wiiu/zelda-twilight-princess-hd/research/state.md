@@ -2,16 +2,17 @@
 
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
-- Scope / edition / patch / active mods: Wii U, USA release; revision and update read from the dump in Stage 2. Hero Mode from a new file, no amiibo (Cave of Shadows and amiibo extras excluded). Screen Mirroring as an in-app toggle, owner plays with it off. Runtime: Cemu via EmuDeck (draft, decided at the gate). New game, full 100%. See ../intake.md.
-- Current stage: Stage 1 intake complete 2026-12-26; Stage 2 not started.
+- Scope / edition / patch / active mods: Wii U, USA `WUP-P-AZAE`, game code v81 (data.md DATA-001). Hero Mode from a new file, no amiibo (Cave of Shadows and amiibo extras excluded). Screen Mirroring as an in-app toggle, owner plays with it off. Runtime recommended at the gate: Cemu 2.6 via EmuDeck (device-compat.md). New game, full 100%. See ../intake.md.
+- Current stage: Stage 2 complete 2026-12-26; research gate written (gate.md: 14 of 15 ticked, relay requests R01–R04 open), awaiting owner approval.
 - Last updated: 2026-12-26
-- Completed: Stage 0 scaffold (research files, data/, media/); intake (../intake.md); cover (media/cover.webp, 213×300, 19 KB).
-- Current task: none (stopped at the intake checkpoint).
-- Relevant research files / claim IDs: none yet.
-- Open gaps and consequences: owner's USA dump not yet in `D:\Steam Deck Game Files\WiiU\`; Stage 2's data pass (data.md) waits on it, written sources fill in meanwhile. What Screen Mirroring flips and its revision match; Hero Mode availability at file creation; Miiverse stamp status offline.
-- Sources or private captures unavailable: none checked yet (Wind Waker HD found Zelda Dungeon, StrategyWiki, Zelda Universe, Game8, GameSpot and Neoseeker blocked; expect the same).
-- Next bounded investigation: Stage 2 per guide-authoring.md, modelled on The Minish Cap (parallel research agents, separate manifest fragments merged by the main session) and Wind Waker HD (Wii U, Cemu, ZArchive reader for the dump).
-- Search/time budget and stopping condition: set at Stage 2 start.
-- Gate / owner checkpoint status: intake passed 2026-12-26.
+- Completed: data.md (DATA-001 to DATA-007, from the owner's v81 dump; validated against the TPR randomizer's vanilla table); stages.md (four walkthroughs S001–S004); missables.md; systems.md; difficulty.md; endgame.md; rates.md; coverage.md and ../coverage.json (253 items, amiibo items excluded); device-compat.md; mods.md; reconcile.md (RC-00 to RC-16, data-settled conflicts); source-manifest.md (merged from source-notes/manifest-*.md: D00–D02, S001–S004, S050–S058, S100–S112, S200–S208); relay/requests.md; source registry updated.
+- Current task: none (stopped at the research gate).
+- Relevant research files / claim IDs: gate.md lists them per gate line.
+- Open gaps and consequences: gate.md → Open gaps (Magic Armor drain in HD, Kakariko Gorge cavern turns, female ant house, grotto entrance mapping, Sky Cannon save softlock, Ooccoo letter triggers, Screen Mirroring on a brand-new Hero file as an on-device check).
+- Directions: walkthroughs S001, S003, S004, S050–S052 use GameCube = HD Normal orientation and must be flipped for Hero Mode; Wii-orientation text matches Hero Mode as written (mods.md).
+- Sources or private captures unavailable: Zelda Dungeon, zeldawiki.wiki, Prima eGuide, zelda.fandom.com, GameFAQs, StrategyWiki, Neoseeker, GameRevolution, Siliconera (403). Gamer Guides and IGN have no usable TPHD walkthrough (404).
+- Next bounded investigation: Stage 3 route skeleton after gate approval; relay responses folded in if the owner runs R01–R04.
+- Search/time budget and stopping condition: Stage 2 budget spent.
+- Gate / owner checkpoint status: intake passed 2026-12-26; research gate pending owner approval.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
