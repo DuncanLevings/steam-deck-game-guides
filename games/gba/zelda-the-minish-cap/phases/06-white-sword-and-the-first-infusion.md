@@ -72,7 +72,7 @@ Done when: you've been inside Carlov's hut.
 ### Bomb the rock in North Hyrule Field for a Piece of Heart
 1. Leave town by the north exit.
 2. In the north-west part of **North Hyrule Field**, west of the castle drawbridge, a small rock sits by itself. Bomb it: a ladder is underneath.
-3. Climb down, follow the stairs and take the **Piece of Heart**.
+3. Climb down, follow the stairs and take the **[Piece of Heart](db:pieces-of-heart/poh-caves-heart-piece-hallway-f123)**.
 
 Done when: you hold 1 of 4 Pieces of Heart.
 :::
@@ -94,7 +94,7 @@ Done when: the door out of the Sanctuary is open.
 ### Find the hidden ladder in the Castle Garden
 1. Leave through the castle and step out into **Hyrule Castle Garden**. A long scene plays as **Vaati** confronts you and Ezlo tells his story; nothing to do but watch.
 2. Go to the south-east part of the garden and cut the grass there to uncover a **hidden ladder**.
-3. Climb down and follow the cave past the **Keese** to the **Piece of Heart** at the end. Take it and climb back out.
+3. Climb down and follow the cave past the **Keese** to the **[Piece of Heart](db:pieces-of-heart/poh-dojos-grimblade-f131)** at the end. Take it and climb back out.
 
 Done when: you hold 2 of 4 Pieces of Heart.
 :::

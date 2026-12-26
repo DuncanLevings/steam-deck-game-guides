@@ -28,7 +28,7 @@ On **Hero**, enemies drop no hearts, so the pots by the boss door are your main 
 Done when: you're ready to go in.
 ::::
 
-:::step{#02-deepwood-shrine-first-key-and-barrel kind=story priority=required est=8m at="Entrance to the barrel room"}
+:::step{#02-deepwood-shrine-first-key-and-barrel kind=story priority=required est=7m at="Entrance to the barrel room"}
 ### Take the first key and free the barrel
 1. **Entrance:** cobwebs block the side doors. Push the statue in front of the north doorway to the left and go north.
 2. **Torch room:** **Sluggulas** drop from the ceiling (two slashes each). Step on all four floor switches beside the torches: a chest appears with **Small Key 1**. Open the locked door north.
@@ -40,7 +40,7 @@ Done when: you're ready to go in.
 Done when: both ends of the barrel are free and it can turn.
 :::
 
-:::step{#02-deepwood-shrine-map-and-second-key kind=story priority=required est=8m at="West wing"}
+:::step{#02-deepwood-shrine-map-and-second-key kind=story priority=required est=7m at="West wing"}
 ### Roll the barrel west for the Map and the second key
 1. Step into the barrel and walk up its inner wall: it turns as you walk. Turn it until the exit faces the bottom-left, step out and go west.
 2. A red **Mulldozer** charges at you: sidestep and hit it three times.
@@ -52,7 +52,7 @@ Done when: both ends of the barrel are free and it can turn.
 Done when: you have the Dungeon Map and Small Key 2.
 :::
 
-:::step{#02-deepwood-shrine-east-wing kind=story priority=required est=8m at="East wing to the mini-boss door"}
+:::step{#02-deepwood-shrine-east-wing kind=story priority=required est=6m at="East wing to the mini-boss door"}
 ### Clear the east wing for the third key and the Compass
 1. Back in the barrel room, turn the barrel until its exit faces the top-right. Step out and open the locked door with Small Key 2.
 2. Use the mushroom on the right to fling yourself onto the platform in the middle of the water: judge the pull so you land on it. Step on the switch on the left to extend a bridge, then use the second mushroom to reach the south end. Go right.
@@ -93,7 +93,7 @@ Done when: you have the Gust Jar.
 :::step{#02-deepwood-shrine-heart-piece-south-web kind=collect priority=recommended est=2m collects="poh-deepwood-shrine-map-f82" at="South of the mini-boss room"}
 ### Take the Piece of Heart behind the south web
 1. In Madderpillar's room, suck the cobweb off the south door with the Gust Jar and go through.
-2. Walk down the sandy passage to the **Piece of Heart** and take it.
+2. Walk down the sandy passage to the **[Piece of Heart](db:pieces-of-heart/poh-deepwood-shrine-map-f82)** and take it.
 
 Done when: you hold 3 of 4 Pieces of Heart.
 :::
@@ -134,7 +134,7 @@ Done when: you have the Big Key and you're back in the entrance room.
 ### Warp to the ledge for the second Piece of Heart
 ::skipnote[The blue pad is dark until its switch is found: go back to the sand room east of Madderpillar's room, suck up the dust and step on the switch it hides, then come back.]{of=02-deepwood-shrine-sand-chests}
 
-1. In the entrance room, step on the **blue warp pad**. It drops you on a ledge in the sand room you couldn't reach before: take the **Piece of Heart**. With four pieces, Link gains a heart.
+1. In the entrance room, step on the **blue warp pad**. It drops you on a ledge in the sand room you couldn't reach before: take the **[Piece of Heart](db:pieces-of-heart/poh-deepwood-shrine-blue-portal-f79)**. With four pieces, Link gains a heart.
 2. Step back on the blue pad to return.
 3. Suck the cobwebs off the north-west corner of the entrance room, take the stairs down, push the lone block aside and open the chest: **20 Rupees**. Come back up.
 
@@ -179,7 +179,7 @@ Done when: the ChuChu bursts.
 :::step{#02-deepwood-shrine-earth-element kind=story priority=required est=2m collects="item-earth-element,hc-deepwood-shrine" learn="hb:06-swords-elements-and-clones#the-elements" at="After the boss"}
 ### Take the Earth Element and the Heart Container
 1. The **Earth Element** floats down; take it.
-2. Take the **Heart Container**: it adds a heart and refills them all.
+2. Take the **[Heart Container](db:pieces-of-heart/hc-deepwood-shrine)**: it adds a heart and refills them all.
 3. Step on the green warp pad to leave the shrine.
 
 Done when: you have the Earth Element, Link has 5 hearts, and you're outside the shrine.

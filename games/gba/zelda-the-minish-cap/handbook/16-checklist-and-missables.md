@@ -71,6 +71,8 @@ The guide tracks **364 items**. Every one maps to a step in the route; nothing i
 | Golden enemies | 9 |
 | Completion marks (Tingle Trophy, Carlov Medal) | 2 |
 
+The three biggest groups have their own lists, each entry linked to its step: [Pieces of Heart and Heart Containers](db:pieces-of-heart), [Kinstone fusions](db:kinstone-fusions) and [Figurines](db:figurines).
+
 **Joy Butterflies** come from the three oracles' fusions and each permanently speeds something up: :spoiler[Din's makes arrows faster, Nayru's swimming and Farore's digging].
 
 **The strongest state** at the end: 20 hearts, the Four Sword with all 11 techniques, a 999 wallet, 99 bombs and 99 arrows, four bottles, the Mirror Shield, the Magical Boomerang, the Light Arrows and Remote Bombs (swappable), and both completion marks.

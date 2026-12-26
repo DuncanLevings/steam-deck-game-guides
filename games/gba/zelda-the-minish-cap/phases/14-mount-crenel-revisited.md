@@ -25,10 +25,12 @@ Each gives a chest with a blue Kinstone piece; two of the chests are on this mou
 
 1. You're at the **Mt. Crenel** Wind Crest, outside the west door of **Melari's Mines**.
 2. If you're full size, stand on the sparkling Minish portal stone beside the crest and press **R** to shrink. Go through the mines' west door.
-3. The **Mountain Minish** standing by the west door takes a **green triangle** piece: a chest appears in the south-west of the **Minish Woods**. Open it whenever you pass that way.
+3. The **Mountain Minish** standing by the west door takes a **green triangle-wedge** piece: a chest appears in the south-west of the **Minish Woods**. Open it whenever you pass that way.
 4. The Mountain Minish by the **east door** takes a **green square-tooth** piece: a chest appears on the rainy Minish path on the summit (you open it later in this phase).
 5. The **left-most Minish swinging a pickaxe** takes a **green slant** piece: a chest appears on the hot-spring Minish path at Mt. Crenel Base (also this phase).
 6. These three always offer. If you're short of a shape, leave that one: the offer waits until you come back.
+
+Fusion cards: [056](db:kinstone-fusions/fusion-056) · [067](db:kinstone-fusions/fusion-067) · [079](db:kinstone-fusions/fusion-079)
 
 Done when: all three Mountain Minish fusions are done.
 :::
@@ -36,8 +38,10 @@ Done when: all three Mountain Minish fusions are done.
 :::step{#14-mount-crenel-revisited-melari kind=collect priority=recommended est=4m collects="fusion-026" affects="14-mount-crenel-revisited-beanstalk" ifSkipped="No beanstalk grows on the summit, so its Piece of Heart and 160 Rupees wait until you fuse with Melari." at="Bottom floor of the mines"}
 ### Fuse with Melari for the summit beanstalk
 1. Take the stairs down to the bottom floor. **Melari** works at his anvil in the south-west room.
-2. Fuse a **red triangle** piece with him. A cutscene shows a beanstalk sprouting on the summit of Mt. Crenel.
+2. Fuse a **red triangle-wedge** piece with him. A cutscene shows a beanstalk sprouting on the summit of Mt. Crenel.
 3. Leave the mines by the west door and press **R** on the portal stone to grow back to full size.
+
+Fusion cards: [026](db:kinstone-fusions/fusion-026)
 
 Done when: the beanstalk cutscene has played and you're full size outside the mines.
 :::
@@ -49,7 +53,7 @@ Done when: the beanstalk cutscene has played and you're full size outside the mi
 1. Jump down off the ledges below the Wind Crest to the lower slopes and go west to **Crenel Wall**, the rough red cliff you climbed with the **Grip Ring** in phase 04.
 2. Climb it to the top. Boulders roll down at intervals: wait on a ledge until one has passed, then climb. If you fused with **Meenie** in phase 07, his chest sits on a ledge of this wall (the map marks it): open it on the way for a **blue Kinstone piece**.
 3. The top is the rainy summit. The new beanstalk grows near the top-left of this area; **Spiny Beetles** walk the ledges on the way, so roll past them or wait for a gap.
-4. Climb the beanstalk to a cloud ringed by **eight red Rupees** (160 in all) and a pedestal with a **Piece of Heart**. Take everything, then climb back down.
+4. Climb the beanstalk to a cloud ringed by **eight red Rupees** (160 in all) and a pedestal with a **[Piece of Heart](db:pieces-of-heart/poh-beanstalks-mount-crenel-f131)**. Take everything, then climb back down.
 
 Done when: you have the beanstalk's Piece of Heart.
 :::
@@ -59,7 +63,7 @@ Done when: you have the beanstalk's Piece of Heart.
 1. On the summit, go west and climb down the ladder. The **Crenel Hermit's** doorway is on the right at the bottom.
 2. Close by is a wall of soft brown earth. Set the **Mole Mitts** to a button and dig into it.
 3. Inside, dig through the sand. An enemy here drops bombs: keep moving and don't dig next to a lit bomb.
-4. The **Piece of Heart** sits on a pedestal in the **top-left** part of the cave.
+4. The **[Piece of Heart](db:pieces-of-heart/poh-crenel-dig-cave-main-f69)** sits on a pedestal in the **top-left** part of the cave.
 
 Done when: you have the Mole Mitts cave's Piece of Heart.
 :::
@@ -69,6 +73,8 @@ Done when: you have the Mole Mitts cave's Piece of Heart.
 1. Dig across to the **top-right** corner of the same cave. The **Mysterious Wall** is there; if you can't see its symbol, dig out the earth below it.
 2. Fuse the piece it asks for: **blue squarish** if you did the three walls in phase 12. A cutscene shows another Goron joining the dig in the Goron Cave at Lon Lon Ranch.
 3. Dig back out to the ladder area.
+
+Fusion cards: [043](db:kinstone-fusions/fusion-043)
 
 Done when: the Goron cutscene has played.
 :::
@@ -104,6 +110,8 @@ Done when: the chest is open and you're on your way down to Mt. Crenel Base.
 3. Go to the ledge above the ladder cave where you found the hot-spring water. Shrink at the stone beside the cracked rock and follow the Minish path east towards the spring.
 4. The chest from the pickaxe Minish fusion is on this path: a **blue Kinstone piece**. Go back and grow.
 
+Fusion cards: [099](db:kinstone-fusions/fusion-099)
+
 Done when: the Forest Minish fusion is done and both chests are open.
 :::
 
@@ -122,7 +130,7 @@ Done when: your spare bottles hold fairies.
 ### Win Grayblade's Piece of Heart and the Roll Attack
 1. Go to the east end of Mt. Crenel Base and climb the rough walls (Grip Ring) up the cliffs to a cave.
 2. The cave has glowing **split tiles** and two coloured switches. Charge the sword on the tiles until you split into two, then walk both Links onto the switches at the same time: the blocks sink. Go north into the dojo.
-3. Take the **Piece of Heart** from the pedestal and open the **two chests**: 50 Rupees each.
+3. Take the **[Piece of Heart](db:pieces-of-heart/poh-dojos-grayblade-f128)** from the pedestal and open the **two chests**: 50 Rupees each.
 4. Talk to **Grayblade** and accept his lesson. He calls out when to roll: roll with **R** and press the sword's button before the roll ends. That's the **Roll Attack**, and you get its **Tiger Scroll**.
 5. He also offers a red fusion that opens a dojo in Castor Wilds. The guide does it in phase 21 with the other two sword upgrades; if you have a spare **red jagged** piece, fusing now is fine and saves the climb later. It still counts on phase 21's [Grayblade and Waveblade step](step:21-blade-brothers-and-wind-tribe-fusions-grayblade-waveblade): tick that step there once Waveblade has fused too.
 6. Play the Ocarina and warp to the **Lake Hylia** Wind Crest for the next phase.

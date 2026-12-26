@@ -63,6 +63,8 @@ Done when: the graveyard gate is open.
 1. Just left of the graveyard gate floats a pink-hatted ghost, **Spookter**. Talk to him once; then he offers a fusion.
 2. Fuse a **blue S-curve** piece: a cutscene shows the treasure-chest game in Hyrule Town getting a new, harder level. That's all this one does.
 
+Fusion cards: [049](db:kinstone-fusions/fusion-049)
+
 Done when: the first Spookter fusion is done.
 :::
 
@@ -70,7 +72,7 @@ Done when: the first Spookter fusion is done.
 ### Find the Piece of Heart under the north-west grave
 1. In the **north-west** part of the graveyard, push the tombstone that moves: a stairway leads down to a small cave.
 2. Inside are three coloured floor pads and split tiles. Split into three and stand one Link on each pad at the same time (below). The way opens.
-3. Take the **Piece of Heart**.
+3. Take the **[Piece of Heart](db:pieces-of-heart/poh-royal-valley-graves-heart-piece-f93)**.
 
 :::plan
 1. Stand on a split tile in line with the pads, charge until Link flashes a second time and let go: the copies appear beside you.
@@ -126,13 +128,17 @@ Done when: you hold Gustaf's Gold Kinstone and you're back in the valley.
 1. Find **Spookter** in the graveyard again. If he shows no bubble, leave the screen and come back.
 2. Fuse a **blue squarish** piece. A cutscene shows his brother leaving Hyrule Town, which unblocks the door of **Anju's** henhouse. Nothing tracked is behind it; the Cucco game itself is played at her pen outdoors and never needed this.
 
+Fusion cards: [040](db:kinstone-fusions/fusion-040)
+
 Done when: the second Spookter fusion is done.
 :::
 
 :::step{#16-royal-valley-and-royal-crypt-dampe kind=collect priority=optional est=6m collects="fusion-048,fusion-065" at="Dampé's house"}
 ### Fuse twice with Dampé
 1. Go into **Dampé's** house and fuse a **blue S-curve** piece. A grave in the **north-east** of the graveyard opens.
-2. Leave the house and go back in. His next fusion takes a **green triangle** piece and opens a crack with a Kinstone piece in the **Wind Ruins**; phase 17 picks it up.
+2. Leave the house and go back in. His next fusion takes a **green triangle-wedge** piece and opens a crack with a Kinstone piece in the **Wind Ruins**; phase 17 picks it up.
+
+Fusion cards: [048](db:kinstone-fusions/fusion-048) · [065](db:kinstone-fusions/fusion-065)
 
 Done when: both Dampé fusions are done.
 :::
@@ -140,9 +146,11 @@ Done when: both Dampé fusions are done.
 :::step{#16-royal-valley-and-royal-crypt-gina kind=collect priority=optional est=8m collects="fusion-066,fusion-058" requires="16-royal-valley-and-royal-crypt-dampe" at="North-east grave"}
 ### Open Gina's grave and fuse with her twice
 1. Go down the stairs of the open grave in the north-east of the graveyard. The chest at the end holds **100 Mysterious Shells**.
-2. The pink ghost girl **Gina** is here. Fuse a **green triangle** piece: a waterfall in **Hyrule Town** opens a cave (phase 17 collects it).
-3. Go up the stairs and come back down. Fuse another **green triangle** piece: a fallen log in the **Western Wood** stands up as a tree with a chest on top (also phase 17).
+2. The pink ghost girl **Gina** is here. Fuse a **green triangle-wedge** piece: a waterfall in **Hyrule Town** opens a cave (phase 17 collects it).
+3. Go up the stairs and come back down. Fuse another **green triangle-wedge** piece: a fallen log in the **Western Wood** stands up as a tree with a chest on top (also phase 17).
 4. After that she offers shared fusions now and then; take any you have pieces for.
+
+Fusion cards: [066](db:kinstone-fusions/fusion-066) · [058](db:kinstone-fusions/fusion-058)
 
 Done when: both Gina fusions are done and the grave's chest is open.
 :::

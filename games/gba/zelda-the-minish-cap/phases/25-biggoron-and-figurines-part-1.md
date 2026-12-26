@@ -64,6 +64,8 @@ Why one shell: the machine secretly raises low chances to a minimum (15% until y
 Draws roll three times and keep the best: expect about 115 draws for the first 100.
 :::
 
+Every figurine, with when it joins the draw: [Figurines](db:figurines).
+
 Done when: Carlov's chance with one shell shows **26% or less** (that means you own 100 or more).
 ::::
 

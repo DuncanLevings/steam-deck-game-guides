@@ -121,7 +121,7 @@ Done when: both chests are open.
 2. Pull the bar on the left and go down. Beat the Spiny Beetle and dig to the golden chest (**red Kinstone piece**). Climb the ladder: more Sparks, another beetle and a chest (**red Kinstone piece**). Go up.
 3. Go left past the flying skulls. Beat the awake Armos, then use the two outer floor tiles to make a copy, walk both through the passage and press both switches. Go up and shrink at the small rock.
 4. Walk into the dormant Armos and hit its switch, grow back at the rock, push the block aside and beat the Armos. Pull the bar: a **Small Key** falls through the floor.
-5. **Before dropping**, shrink again at the rock and fall through the hole at Minish size. Go through the small hole on the right, grow at the rock there and take the **Piece of Heart**.
+5. **Before dropping**, shrink again at the rock and fall through the hole at Minish size. Go through the small hole on the right, grow at the rock there and take the **[Piece of Heart](db:pieces-of-heart/poh-fortress-of-winds-heart-piece-f71)**.
 6. Push the block at the bottom left of that room down, go back to the entrance hall, then up into the room below the bar and take the **Small Key**.
 
 Done when: you have the Piece of Heart and the second Small Key.
@@ -190,7 +190,7 @@ Done when: :spoiler[Mazaal] is destroyed.
 
 :::step{#10-fortress-of-winds-ocarina kind=story priority=required est=3m collects="hc-fortress-of-winds,item-ocarina,windcrest-lake-hylia" learn="hb:13-getting-around#wind-crests-and-the-ocarina" at="Boss room and the tablet"}
 ### Take the Heart Container and the Ocarina of Wind
-1. Take the **Heart Container**: one more heart, all refilled.
+1. Take the **[Heart Container](db:pieces-of-heart/hc-fortress-of-winds)**: one more heart, all refilled.
 2. There's no Element here. Walk up the steps behind the boss and read the stone tablet.
 3. A bird drops the **Ocarina of Wind**: pick it up. It flies you to any Wind Crest you've touched, and the **Lake Hylia** crest is registered for you now.
 4. You're carried outside the fortress.

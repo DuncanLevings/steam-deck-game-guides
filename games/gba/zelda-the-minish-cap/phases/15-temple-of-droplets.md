@@ -3,7 +3,7 @@ id: "15-temple-of-droplets"
 title: "Temple of Droplets"
 spoilerTitle: "The fourth dungeon"
 summary: "The fourth dungeon, entered small through Lake Hylia's ice: sunlight levers, the Big Blue ChuChu, the Flame Lantern, the Big Octorok, the Water Element and the fourth Heart Container."
-est: "85m"
+est: "90m"
 ---
 
 The fourth dungeon, played at Minish size on slippery ice. Sunlight from the roof levers melts the ice that holds keys, chests and finally the Water Element.
@@ -69,7 +69,7 @@ Done when: you have the Dungeon Map.
 Done when: the locked door past the climbing wall is open.
 :::
 
-::::step{#15-temple-of-droplets-compass kind=story priority=required est=10m learn="hb:15-bosses#madderpillar-and-big-green-chuchu" at="Lily pad ride and the ice Madderpillar"}
+::::step{#15-temple-of-droplets-compass kind=story priority=required est=9m learn="hb:15-bosses#madderpillar-and-big-green-chuchu" at="Lily pad ride and the ice Madderpillar"}
 ### Ride the lily pad and beat the Madderpillar for the Compass
 1. Go down a room and step on the switch to lower the barrier. Jump onto the **lily pad** in the water.
 2. Use the **Gust Jar** while standing on the pad to move it. Ride it up a room, right a room and down a room, and take it over the big waterfall.
@@ -91,7 +91,7 @@ Done when: the locked door past the climbing wall is open.
 Done when: you have the Compass.
 ::::
 
-::::step{#15-temple-of-droplets-sunlight-lever kind=story priority=required est=12m learn="hb:06-swords-elements-and-clones#making-copies" at="Ice field to the second key chest"}
+::::step{#15-temple-of-droplets-sunlight-lever kind=story priority=required est=11m learn="hb:06-swords-elements-and-clones#making-copies" at="Ice field to the second key chest"}
 ### Open the blue warp, pull the big lever and melt out the third key
 1. Back on the lily pad, ride left a room and take the channel north. Step on the switch on the ice to lower the barrier and follow the channel round to another barrier on the left.
 2. Clear the flying Pestos and beetles first. The chest just north holds **50 Rupees**. Then push one of the six ice blocks onto the floor switch to lower the barrier (solution below). Ride the pad to the north-east corner and go through the door.
@@ -131,7 +131,7 @@ Done when: you're through the locked door with the third key used.
 Done when: you have the Flame Lantern.
 ::::
 
-:::step{#15-temple-of-droplets-lantern-maze kind=story priority=required est=12m at="Dark rooms and the lantern maze"}
+:::step{#15-temple-of-droplets-lantern-maze kind=story priority=required est=11m at="Dark rooms and the lantern maze"}
 ### Light your way through the dark maze for the fourth key
 1. Go back up a room and melt the ice blocks to the left with the Lantern. Go down the stairs: melt the frozen chest there for **100 Rupees**.
 2. Melt the blocks, go right into the dark room and beat the three pincer beetles. Lighting the fire pits with the Lantern helps you see them. The east door opens.
@@ -142,7 +142,7 @@ Done when: you have the Flame Lantern.
 Done when: you're through the maze's locked door.
 :::
 
-::::step{#15-temple-of-droplets-element-lever kind=story priority=required est=14m at="Fire rooms, block puzzles and the second big lever"}
+::::step{#15-temple-of-droplets-element-lever kind=story priority=required est=12m at="Fire rooms, block puzzles and the second big lever"}
 ### Reach the second big lever and free the Element
 1. Run through the next room without touching the **Winder**, the fire that circles the walls: it sets you alight. Go left, cross the ice past the Pestos, go up and follow the passage left into the room with heavy blocks.
 2. **Block room:** move the blocks with copies made on the split tiles until the way north is clear (solution below).
@@ -203,7 +203,7 @@ Done when: your hearts are full and you've saved.
 :::
 
 1. The **Water Element** floats down to you.
-2. Take the **Heart Container**: one more heart and a full refill.
+2. Take the **[Heart Container](db:pieces-of-heart/hc-temple-of-droplets)**: one more heart and a full refill.
 3. Step into the green warp to leave. Outside, a ghost appears on the shore and marks a place on your map.
 
 Done when: you have the Water Element and the Heart Container and you're back at Lake Hylia.

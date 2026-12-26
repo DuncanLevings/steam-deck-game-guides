@@ -32,6 +32,8 @@ Carlov runs the figurine shop in Hyrule Town, reachable once the Cave of Flames 
 
 There are **136 figurines**: people, enemies, bosses and places. Each one only joins the machine's pool once a condition is met: most open as the story moves on (after each dungeon, for example), and **11 need something optional** first, such as a fusion, a golden enemy or finishing a side quest. The route meets all 11 before the ending. **130** can be won before the credits; the last **6** only enter the pool after the ending, on a file saved after the credits.
 
+Every figurine with the condition that adds it to the pool: [Figurines](db:figurines). The list fills in when you reach the figurine phases after the credits.
+
 **One reported glitch:** players report that drawing when Carlov says there is nothing new for you can glitch a figurine and block the full set. If he says that, stop drawing.
 
 ## The real odds

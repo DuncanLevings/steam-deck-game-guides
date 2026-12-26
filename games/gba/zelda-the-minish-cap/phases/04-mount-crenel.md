@@ -54,7 +54,7 @@ Done when: you've landed on the west cliff top.
 ### Bomb the three-chest cave for a Piece of Heart
 1. Walk west past the ladder, then north into the next area.
 2. Bomb the wall between the two tree stumps and go in.
-3. Bomb the three rocks to uncover three chests: left, a **blue Kinstone piece**; right, **50 Rupees**; north, a **Piece of Heart**.
+3. Bomb the three rocks to uncover three chests: left, a **blue Kinstone piece**; right, **50 Rupees**; north, a **[Piece of Heart](db:pieces-of-heart/poh-crenel-caves-water-heart-piece-f64)**.
 
 Done when: you hold 2 of 4 Pieces of Heart.
 :::
@@ -76,7 +76,7 @@ Done when: you're at the top of the beanstalk and the bottle is empty.
 ### Take the fairy-spring Piece of Heart and bottle a fairy
 1. At the top of the vine, go west and climb the ladder to the north wall: the red, rough rock face is the **Crenel Wall**.
 2. Just east of where the wall starts, a stretch of cliff has a rock on each side. Bomb between the rocks and go in.
-3. Take the **Piece of Heart** beside the spring.
+3. Take the **[Piece of Heart](db:pieces-of-heart/poh-crenel-caves-fairy-fountain-f125)** beside the spring.
 4. Use the bottle next to a fairy to catch it. A bottled fairy revives you once if your hearts run out.
 
 Done when: you hold 3 of 4 Pieces of Heart and a fairy is in the bottle.
@@ -155,7 +155,7 @@ On **Wind**, one raindrop can take most of your hearts. Cross the tunnel in shor
 Done when: you're down the ladder below the boulder slope.
 :::::
 
-:::::step{#04-mount-crenel-block-caves kind=story priority=required est=10m at="The three block caves"}
+:::::step{#04-mount-crenel-block-caves kind=story priority=required est=9m at="The three block caves"}
 ### Work through the block caves
 1. **Block cave:** beat the Helmasaurs, then push blocks along their grooves to open the way. The early pushes can't go wrong; the five blocks at the end need care (see the help below). Leave by the far exit.
 2. **Bridge cave** (next door on the right): from the north side of the mushroom, suck the pots across the gap away with the Gust Jar. Pull the mushroom south and fling across. Go down the stairs.
@@ -185,6 +185,8 @@ Done when: Melari has the broken blade.
 1. A Minish in the south-east room of the mines shows a bubble: he wants a **green** half.
 2. If you hold the match, fuse. A golden Tektite now roams the middle of Mt. Crenel; you'll pass it on the way down in a later phase.
 3. If you don't have the match, leave it: you're back here after the next dungeon.
+
+Fusion cards: [059](db:kinstone-fusions/fusion-059)
 
 Done when: the fusion is done, or you've checked and don't have the piece yet.
 :::

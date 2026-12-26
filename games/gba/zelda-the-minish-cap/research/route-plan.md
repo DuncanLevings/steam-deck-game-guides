@@ -33,10 +33,10 @@ Stage 3, 2026-12-25. Awaiting owner approval. Inputs: `gate.md` (approved 2026-1
 | 12 | 12-town-side-quests-and-tingle-trees | Town side quests and the Tingle trees | 90m | Magical Boomerang, Stockwell's quiver and bomb bag, oracles housed (Nayru, Din), Goron walls 042/038, fusion 100, 3 PoH, golden enemy i | Library fusion 084 (MI-005: recoverable, done here anyway) |
 | 13 | 13-lake-and-waterway-heart-pieces | Lake and waterway Pieces of Heart | 75m | Peril Beam, 7 PoH, lily-pad fusions, fusion 023 (Wind Ruins beanstalk quiver), fusion-100 chest, golden enemy a | — |
 | 14 | 14-mount-crenel-revisited | Mount Crenel revisited | 65m | Roll Attack, 3 PoH, 7 fusions incl. Goron wall 043, golden enemy g, David Jr.'s and Meenie's chests | — |
-| 15 | 15-temple-of-droplets | Temple of Droplets | 85m | Flame Lantern, Water Element, HC 4 | — |
+| 15 | 15-temple-of-droplets | Temple of Droplets | 90m | Flame Lantern, Water Element, HC 4 | — |
 | 16 | 16-royal-valley-and-royal-crypt | Royal Valley and the Royal Crypt | 90m | Sword Beam (Grimblade), White Sword (3 Elements), quiver 99, PoH, Gustaf's Gold Kinstone, six graveyard fusions (Spookter, Dampé, Gina) | — |
 | 17 | 17-lantern-sweep | The Lantern sweep | 60m | Remote Bombs, bomb bag 99, Simon's PoH, graveyard fusion chests; with Reborn, the oracle fusions and Joy Butterflies | — |
-| 18 | 18-veil-falls-and-cloud-tops | Veil Falls and the Cloud Tops | 80m | 6 gold fusions, 2 Wind Crests, 2 PoH (f171, f161), Light Arrows | **Last chance for Gregal** before the whirlwind ride (MI-001, ST-141) |
+| 18 | 18-veil-falls-and-cloud-tops | Veil Falls and the Cloud Tops | 90m | 6 gold fusions, 2 Wind Crests, 2 PoH (f171, f161), Light Arrows | **Last chance for Gregal** before the whirlwind ride (MI-001, ST-141) |
 | 19 | 19-palace-of-winds | Palace of Winds | 90m | Roc's Cape, Wind Element, HC 5, PoH | — |
 | 20 | 20-cape-sweep-and-the-goron-cave | The Cape sweep and the Goron Cave | 70m | Down Thrust, 4 PoH (incl. Lake Hylia f8), Goron wall 047, sixth Goron, bottle 4 | — |
 | 21 | 21-blade-brothers-and-wind-tribe-fusions | The Blade Brothers and the Wind Tribe fusions | 75m | 3 Joy Butterflies, 14 fusions, golden enemies c, f, 3 sword upgrades, Great Spin, PoH | — |
@@ -47,7 +47,7 @@ Stage 3, 2026-12-25. Awaiting owner approval. Inputs: `gate.md` (approved 2026-1
 | 26 | 26-figurines-part-2 | Figurines, part 2 | 60m | figurines to 125 | — |
 | 27 | 27-carlov-medal-and-music-house | The Carlov Medal and the Music House | 75m | figurines to 136, Carlov Medal, last PoH, phonograph; strongest-state check | — |
 
-**Total: 1,970 minutes, about 33 hours** (32.3 h without setup). Final Stage 4 placements, 2026-12-25 merge: the Crenel golden Tektite and David Jr.'s chest moved 12 → 14; f148 and golden d/e/h sit on 22's last-fusions step; Grimblade and the graveyard fusions moved 17 → 16.
+**Total: 1,985 minutes, about 33 hours** (32.6 h without setup). Stage 4 data pass: 15 and 18 raised to 90m, step budgets trimmed so required and recommended steps fit every phase. Final Stage 4 placements, 2026-12-25 merge: the Crenel golden Tektite and David Jr.'s chest moved 12 → 14; f148 and golden d/e/h sit on 22's last-fusions step; Grimblade and the graveyard fusions moved 17 → 16.
 
 Figurine phase split from the decoded odds at pool 136 (one shell per try): 1–100 about 181 draws, 101–125 about 163, 126–136 about 177; at 15–20 s per draw (RT-004) that is 45–60 minutes each.
 

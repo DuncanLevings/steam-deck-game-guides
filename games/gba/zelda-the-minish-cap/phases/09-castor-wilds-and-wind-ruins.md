@@ -44,6 +44,8 @@ Done when: you hold one Gold Kinstone.
 2. Enter the cave on the north side. The **Business Scrub** inside sells arrows; you have no Bow yet, so say no.
 3. Fuse a **blue squarish** piece with him: a tree in the **Minish Woods** opens, with another Scrub inside.
 
+Fusion cards: [039](db:kinstone-fusions/fusion-039)
+
 Done when: the fusion is done.
 :::
 
@@ -63,7 +65,7 @@ Done when: you have the Bow.
 1. Dash back across the swamp. The one-eyed stone statue nearby now glows: it's an **Eyegore**. Shoot its eye: it wakes and hops at you. Three more arrows to the eye break it.
 2. Climb the vine behind it, jump into the **whirlwind** and drift south-west. Land and walk south to a gravestone among bushes.
 3. Cut the bushes and push the gravestone **up**: stairs lead down to a dojo.
-4. Take the **Piece of Heart** inside. The swordsman here, **Swiftblade the First**, only teaches someone who has all seven other techniques; you come back much later.
+4. Take the **[Piece of Heart](db:pieces-of-heart/poh-dojos-swiftblade-f127)** inside. The swordsman here, **Swiftblade the First**, only teaches someone who has all seven other techniques; you come back much later.
 
 Done when: you have the Piece of Heart.
 :::
@@ -102,6 +104,8 @@ Done when: you hold three Gold Kinstones.
 2. Fuse a **Gold Kinstone** with each: the game offers the matching one each time.
 3. After the third, the big boulder in the corner crumbles. Walk south into the **Wind Ruins**.
 
+Fusion cards: [006](db:kinstone-fusions/fusion-006) · [007](db:kinstone-fusions/fusion-007) · [008](db:kinstone-fusions/fusion-008)
+
 Done when: the boulder is gone.
 :::
 
@@ -122,7 +126,7 @@ Done when: you're at the second tree stump.
 ### Climb down the middle vine for a Piece of Heart
 1. Shrink on the second stump. Go back left a screen and climb down the tiny vines.
 2. Of the three vines, take the **middle** one and enter the small cave at its foot.
-3. Red **Pestos** (flying, they drop things) guard the short path round the pits. Take the **Piece of Heart** at the end and walk back out.
+3. Red **Pestos** (flying, they drop things) guard the short path round the pits. Take the **[Piece of Heart](db:pieces-of-heart/poh-minish-caves-ruins-f126)** at the end and walk back out.
 4. Back at the stump, enter the Armos nearby and hit its switch, then grow back, beat it and push the small boulder into its hole. Go down a screen.
 
 Done when: you have the Piece of Heart.

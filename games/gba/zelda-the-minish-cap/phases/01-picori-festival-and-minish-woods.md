@@ -69,7 +69,7 @@ Done when: you're inside the Minish Woods.
 :::step{#01-picori-festival-and-minish-woods-woods-heart-piece kind=collect priority=recommended est=4m collects="poh-minish-woods-main-f60" learn="hb:05-hearts-and-healing#pieces-of-heart" at="Before you answer the cry for help"}
 ### Take the Piece of Heart west of the cry for help
 1. Follow the path east through the woods, over the narrow bridge and south. **Green ChuChus** take two slashes. You'll also see a Piece of Heart on a ledge to the north that you can't reach yet; ignore it.
-2. Once you've explored that stretch, a cry for help comes from back near the bridge. Before answering it, walk **west** (left) along the woods path to a **Piece of Heart** on the ground, and take it. It's reachable at full size.
+2. Once you've explored that stretch, a cry for help comes from back near the bridge. Before answering it, walk **west** (left) along the woods path to a **[Piece of Heart](db:pieces-of-heart/poh-minish-woods-main-f60)** on the ground, and take it. It's reachable at full size.
 
 Done when: you hold 1 of 4 Pieces of Heart.
 :::
@@ -108,7 +108,7 @@ Done when: Link has eaten the Jabber Nut and the Minish make sense.
 :::step{#01-picori-festival-and-minish-woods-village-heart-piece kind=collect priority=recommended est=3m collects="poh-minish-village-side-house-f194" at="East edge of the village"}
 ### Take the Piece of Heart on the side walkway
 1. In the north-east corner of the village, just right of the water by Festari's abbey, a wooden walkway leads east through the trees.
-2. Follow it one screen east to the **Piece of Heart** and take it.
+2. Follow it one screen east to the **[Piece of Heart](db:pieces-of-heart/poh-minish-village-side-house-f194)** and take it.
 
 Done when: you hold 2 of 4 Pieces of Heart.
 :::

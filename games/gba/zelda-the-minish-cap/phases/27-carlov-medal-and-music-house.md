@@ -27,6 +27,8 @@ With three rolls per draw, expect about 60 draws for the last ten.
 
 When the 136th figurine is in the case, Carlov hands you the **Carlov Medal**. It takes the place of your shell count, and shells stop appearing from now on.
 
+Every figurine, with when it joins the draw: [Figurines](db:figurines).
+
 Done when: you hold the Carlov Medal.
 ::::
 
@@ -38,7 +40,7 @@ Herb opens his house once you own every figurine numbered 1 to 130, before or af
 
 1. **Herb** sits at the tables by **Mama's Cafe**, just north of Swiftblade's dojo. Talk to him twice: the first time he only introduces himself.
 2. His house is just north of where he sits, with a robot on the roof. Go in by the east door, which is now open.
-3. Take the **Piece of Heart** from the pedestal: your 20th heart.
+3. Take the **[Piece of Heart](db:pieces-of-heart/poh-house-interiors3-figurine-house-f180)** from the pedestal: your 20th heart.
 4. Open the three chests: 200 Rupees each. Spend some Rupees first if your wallet is close to 999, or the extra is lost.
 
 Done when: you have the Piece of Heart.

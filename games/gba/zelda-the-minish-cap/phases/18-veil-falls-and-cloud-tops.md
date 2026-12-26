@@ -2,7 +2,7 @@
 id: "18-veil-falls-and-cloud-tops"
 title: "Veil Falls and the Cloud Tops"
 summary: "Gregal's last chance, then two Veil Falls Pieces of Heart and Gustaf's Gold Kinstone at the Source of the Flow. Climb to the great whirlwind, fuse the five Mysterious Clouds and reach the House of the Wind Tribe, where a rescued Gregal gives the Light Arrows."
-est: "80m"
+est: "90m"
 ---
 
 Gustaf's Gold Kinstone opens the way up Veil Falls to a whirlwind that lifts Link into the sky. Up there, five Gold Kinstone fusions with the Mysterious Clouds open the road to the Wind Tribe's house. Check Gregal first: after the whirlwind ride, his reward can be lost.
@@ -26,7 +26,7 @@ Done when: the ghost is gone from Gregal's bed.
 1. Go to **Lon Lon Ranch**. In its far **north-west** corner is a small hole in the ground: use the **Cane of Pacci** on it and stand on it to be shot up to the ledge above.
 2. Walk north into **Veil Falls**.
 3. Climb the stairs beside the lake. Follow the ledge along the water past the cave mouth (a dojo that opens later) to the tip of the little peninsula.
-4. The **Piece of Heart** sits on a stone tile there.
+4. The **[Piece of Heart](db:pieces-of-heart/poh-veil-falls-main-f171)** sits on a stone tile there.
 5. The cave with soft earth up the crystal path holds two chests (50 Rupees, 50 Mysterious Shells) if you want them: dig along the strip with the **Mole Mitts**.
 
 Done when: you have the lakeside Piece of Heart.
@@ -36,7 +36,7 @@ Done when: you have the lakeside Piece of Heart.
 ### Swim to the dock for the second Piece of Heart
 1. Go back down through Lon Lon Ranch, round into **North Hyrule Field** and head for Veil Falls from the field's north-east side.
 2. Two rocks block the path by the water. Blow them up with **bombs** and walk on until the Veil Falls name appears.
-3. Climb down the ladder into the water and swim **north** to the small wooden dock. Climb on and take the **Piece of Heart**.
+3. Climb down the ladder into the water and swim **north** to the small wooden dock. Climb on and take the **[Piece of Heart](db:pieces-of-heart/poh-veil-falls-main-f161)**.
 
 Done when: you have the dock's Piece of Heart.
 :::
@@ -47,12 +47,14 @@ Done when: you have the dock's Piece of Heart.
 2. Face the door and press **L**. Fit **King Gustaf's Gold Kinstone** into it. The door opens.
 3. Set the **Flame Lantern** to a button before you go in: the passage is dark.
 
+Fusion cards: [009](db:kinstone-fusions/fusion-009)
+
 Done when: the Source of the Flow is open.
 :::
 
 ::area[Source of the Flow and the climb]{ends="you ride the great whirlwind"}
 
-:::step{#18-veil-falls-and-cloud-tops-dark-passage kind=story priority=required est=10m learn="hb:08-items-and-equipment#gust-jar" at="Inside the falls"}
+:::step{#18-veil-falls-and-cloud-tops-dark-passage kind=story priority=required est=9m learn="hb:08-items-and-equipment#gust-jar" at="Inside the falls"}
 ### Light your way up through the falls
 1. Keep the Lantern lit. Climb the stairs on the right. A **flaming skull** floats about here: suck it in with the **Gust Jar** or stun it with the Boomerang, then hit it.
 2. Put a **bomb** at the top-right of this room, between the two stones: a hidden passage opens. The chest inside holds **Mysterious Shells**.
@@ -101,7 +103,7 @@ Done when: the whirlwind has carried you up to the Cloud Tops.
 Done when: the first Mysterious Cloud is fused.
 ::::
 
-::::step{#18-veil-falls-and-cloud-tops-middle-clouds kind=story priority=required est=14m learn="hb:08-items-and-equipment#boomerangs" at="The middle and west islands"}
+::::step{#18-veil-falls-and-cloud-tops-middle-clouds kind=story priority=required est=12m learn="hb:08-items-and-equipment#boomerangs" at="The middle and west islands"}
 ### Collect the next three Gold pieces and fuse two clouds
 **Lakitus** ride small clouds and throw lightning; stun one with the Boomerang or suck its cloud away with the Gust Jar, then hit it.
 
@@ -130,6 +132,8 @@ Done when: three clouds are fused and you hold the fourth Gold piece.
 :::
 
 1. All five pinwheels turn, the big cloud breaks up and a **vortex** appears. Step into it.
+
+Fusion cards: [001](db:kinstone-fusions/fusion-001) · [002](db:kinstone-fusions/fusion-002) · [003](db:kinstone-fusions/fusion-003) · [004](db:kinstone-fusions/fusion-004) · [005](db:kinstone-fusions/fusion-005)
 
 Done when: all five Mysterious Clouds are fused and the vortex has lifted you to the Wind Tribe's house.
 ::::

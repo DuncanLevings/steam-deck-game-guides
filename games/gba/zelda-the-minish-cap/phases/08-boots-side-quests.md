@@ -28,6 +28,8 @@ Done when: you've won round 9. Round 10 needs the Flippers (phase 12).
 1. **Mayor Hagen's house** is the yellow-roofed house north-east of the square, east of the big bell. Go down the steps beside it and the ladder below. In the small cave, past the Keese, a chest holds a **red long-tooth** Kinstone piece: the shape he wants.
 2. Enter the house and fuse with **Mayor Hagen**. A cutscene shows the pool beside Talon's house at Lon Lon Ranch drying up to reveal stairs. You collect the reward later this phase.
 
+Fusion cards: [030](db:kinstone-fusions/fusion-030)
+
 Done when: the fusion is done.
 :::
 
@@ -51,6 +53,8 @@ Done when: you own the Boomerang.
 1. The **Postman** runs laps round the square. Stand in his path so he stops, then fuse a **blue squarish** piece with him. Next time you enter the post office, **Marcy** sells the swordsman newsletter (200 Rupees an issue; you don't need it).
 2. **Candy**, the girl with pigtails, is on the second floor of the inn in the east of town (sometimes outside the shop east of the square). Fuse a **blue squarish** piece: a grass platform rises in a Trilby Highlands pond, used in phase 12.
 
+Fusion cards: [044](db:kinstone-fusions/fusion-044) · [034](db:kinstone-fusions/fusion-034)
+
 Done when: both fusions are done.
 :::
 
@@ -59,7 +63,7 @@ Done when: both fusions are done.
 1. Enter **Romio's house**, the purple-roofed house in the east of town with a dog inside. Flip the pot with the **Cane of Pacci**, stand on it and shrink. Leave by the small gap at the bottom left.
 2. East of the purple house is a blue-roofed one. Go straight north from it to some steps: tiny vines grow just right of them. Climb the vines.
 3. Walk round to the back of the big yellow building on the right, the inn. Walk between the small flowers at its back wall into a hidden Minish passage.
-4. Grow back at the pot inside and take the **Piece of Heart**. Shrink again on the same pot to leave.
+4. Grow back at the pot inside and take the **[Piece of Heart](db:pieces-of-heart/poh-house-interiors1-inn-minish-heart-piece-f184)**. Shrink again on the same pot to leave.
 5. While you're small: the **bakery** (red roof, east of the square) has a Minish entrance in a flower patch. Inside, go behind the baker on the right, climb the little steps and take the Minish hole on the left to a chest with **100 Rupees**. Grow back at Romio's pot.
 
 Done when: you have the Piece of Heart.
@@ -87,6 +91,8 @@ Done when: you're carrying the Bottle of Dog Food.
 5. Once it's gone, talk to Gregal: he gives you **100 Mysterious Shells**. That's all for now; he has more for you on a later visit.
 6. Go back down and step on the warp to return to South Hyrule Field.
 
+Fusion cards: [015](db:kinstone-fusions/fusion-015)
+
 Done when: the ghost is gone and Gregal has thanked you.
 :::
 
@@ -99,6 +105,8 @@ Done when: the ghost is gone and Gregal has thanked you.
 3. Walk east into the Eastern Hills and open the golden chest where your map marks it: an **Empty Bottle**, your second bottle.
 4. Catch a fairy in it when you next see one: a bottled fairy revives you once if your hearts run out.
 
+Fusion cards: [022](db:kinstone-fusions/fusion-022) · [082](db:kinstone-fusions/fusion-082)
+
 Done when: you've opened the Eastern Hills chest.
 :::
 
@@ -107,6 +115,8 @@ Done when: you've opened the Eastern Hills chest.
 1. Use the **Cane of Pacci** hole to reach the high ledge east of Link's house, where **Tingle** stands.
 2. Fuse a **green slant** piece: a tree opens in **North Hyrule Field**.
 3. **Talk to him again** afterwards. Without that talk his brothers don't appear anywhere.
+
+Fusion cards: [089](db:kinstone-fusions/fusion-089)
 
 Done when: you've fused with Tingle and spoken to him once more.
 :::
@@ -131,6 +141,8 @@ Done when: your wallet holds 999.
 2. Make a copy on the glowing tiles, push the block with both Links and climb the ladder.
 3. **Ankle**, Tingle's brother in pink, sits on the ledge above. Fuse a **green triangle-wedge** piece: a second North Field tree opens.
 
+Fusion cards: [064](db:kinstone-fusions/fusion-064)
+
 Done when: the fusion is done. If Ankle isn't there, go back and talk to Tingle again.
 :::
 
@@ -141,6 +153,8 @@ Done when: the fusion is done. If Ankle isn't there, go back and talk to Tingle 
 3. Shrink at the portal inside the house and talk to Fifi: fuse a **green slant** piece. A chest appears on a Minish path near Mayor Hagen's lake cabin (a blue Kinstone piece; you pass it in phase 11).
 4. Grow back before you leave.
 
+Fusion cards: [081](db:kinstone-fusions/fusion-081)
+
 Done when: the bottle is empty and the fusion is done.
 :::
 
@@ -148,6 +162,8 @@ Done when: the bottle is empty and the fusion is done.
 ### Fuse with David Jr. by the lake
 1. Just south-east of Stockwell's house, by the boat dock, stands **David Jr.**, dressed in white like Tingle.
 2. Fuse a **green slant** piece: a third North Field tree opens. The last one needs a brother you can only reach with a later item (phase 12).
+
+Fusion cards: [090](db:kinstone-fusions/fusion-090)
 
 Done when: the fusion is done.
 :::
@@ -159,6 +175,8 @@ Done when: the fusion is done.
 1. Walk west out of town into **Trilby Highlands**. Open the chest from Smith's second fusion where the map marks it: a **red Kinstone piece**.
 2. In the south-west of the highlands, enter the hollow tree where **Percy**, a poet in a blue cap, is staying (the tiny house from phase 06, reached by shrinking on the stump by the pond).
 3. Fuse a **red long-tooth** piece: a fallen tree in the **Western Wood** stands back up, opening the way to his house. Nothing there needs doing now.
+
+Fusion cards: [033](db:kinstone-fusions/fusion-033)
 
 Done when: the fusion is done.
 :::

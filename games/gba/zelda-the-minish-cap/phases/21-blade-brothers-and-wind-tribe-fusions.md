@@ -53,6 +53,8 @@ The three oracles each have a second fusion that opened after the Royal Crypt. P
    - **Nayru** (blue hair): red triangle. A butterfly appears in the **Royal Valley**.
    - **Din** (red hair): red long. A butterfly appears at the **Wind Ruins**.
 
+Fusion cards: [016](db:kinstone-fusions/fusion-016) · [025](db:kinstone-fusions/fusion-025) · [032](db:kinstone-fusions/fusion-032)
+
 Done when: all three oracles have fused and three new butterfly markers show on the map.
 :::
 
@@ -63,6 +65,8 @@ Done when: all three oracles have fused and three new butterfly markers show on 
 1. Talk to her. She shows her offer only 30% of the time: if there's no thought bubble, walk out of the school and back in to roll again.
 2. Fuse. A chest appears in **Trilby Highlands**; you'll open it at the end of this phase.
 
+Fusion cards: [094](db:kinstone-fusions/fusion-094)
+
 Done when: Tina has fused.
 :::
 
@@ -70,6 +74,8 @@ Done when: Tina has fused.
 ### Fuse with Grimblade in the Castle Garden
 1. Walk north out of town into **Hyrule Castle Garden** and take the ladder in its south-east corner down to **Grimblade's** dojo.
 2. Fuse a red long piece. A waterfall at **Veil Falls** opens onto **Splitblade's** dojo.
+
+Fusion cards: [029](db:kinstone-fusions/fusion-029)
 
 Done when: Grimblade has fused.
 :::
@@ -80,6 +86,8 @@ Done when: Grimblade has fused.
 ### Fuse with Grayblade and Waveblade
 1. Warp to **Mt. Crenel** and walk to **Grayblade's** dojo, where you learned the Roll Attack. Fuse a red jagged piece: a waterfall in north-east **Castor Wilds** opens onto **Scarblade's** dojo. If you already fused with him at the end of phase 14, skip this climb.
 2. Warp to **Lake Hylia** and climb into **Waveblade's** dojo, the tree in the south-west of the lake where you learned the Peril Beam. Fuse a red triangle piece: a waterfall in **North Hyrule Field** opens onto **Greatblade's** dojo.
+
+Fusion cards: [012](db:kinstone-fusions/fusion-012) · [021](db:kinstone-fusions/fusion-021)
 
 Done when: both brothers have fused.
 :::
@@ -98,6 +106,8 @@ Warp to the **Cloud Tops**: the Wind Crest stands in front of the **Home of the 
    - Hailey: green square. A **golden Tektite** appears at Veil Falls.
 
 Walk out of the house before playing the Ocarina: it doesn't work indoors.
+
+Fusion cards: [019](db:kinstone-fusions/fusion-019) · [097](db:kinstone-fusions/fusion-097) · [073](db:kinstone-fusions/fusion-073) · [072](db:kinstone-fusions/fusion-072) · [092](db:kinstone-fusions/fusion-092) · [093](db:kinstone-fusions/fusion-093) · [074](db:kinstone-fusions/fusion-074)
 
 Done when: all seven Wind Tribe fusions are done.
 :::
@@ -118,7 +128,7 @@ Done when: the Tektite is dead and the chest is open.
 ### Swim behind Gale's waterfall for a Piece of Heart
 1. From the plateau, take the cave up the cliff, go down its stairs and out at the bottom to the water.
 2. Swim into the waterfall (it opened with Gale's fusion; the map marker shows it, at the far north-west of Veil Falls).
-3. Take the **Piece of Heart** from the ledge inside. A chest nearby holds 50 Mysterious Shells.
+3. Take the **[Piece of Heart](db:pieces-of-heart/poh-veil-falls-caves-heart-piece-f92)** from the ledge inside. A chest nearby holds 50 Mysterious Shells.
 
 Done when: you have the Piece of Heart.
 :::

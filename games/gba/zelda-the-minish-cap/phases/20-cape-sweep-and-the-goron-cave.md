@@ -21,7 +21,7 @@ Done when: you have the Down Thrust scroll.
 :::step{#20-cape-sweep-and-the-goron-cave-bell kind=collect priority=recommended est=3m collects="poh-town-bell" at="The town bell"}
 ### Ring the town bell for a Piece of Heart
 1. The town bell hangs high in an arch over the main street. Stand right underneath it.
-2. Jump with the Cape and hold the button to rise into it: the bell rings and a **Piece of Heart** drops. Pick it up.
+2. Jump with the Cape and hold the button to rise into it: the bell rings and a **[Piece of Heart](db:pieces-of-heart/poh-town-bell)** drops. Pick it up.
 3. Play the Ocarina and warp to **Lake Hylia**.
 
 Done when: you have the bell's Piece of Heart.
@@ -36,13 +36,15 @@ Done when: you have the bell's Piece of Heart.
 3. The **Forest Minish** inside takes a **blue squarish** piece: a beanstalk grows at the north end of the lake.
 4. Go back to the stump and grow.
 
+Fusion cards: [035](db:kinstone-fusions/fusion-035)
+
 Done when: the beanstalk cutscene has played.
 :::
 
 :::step{#20-cape-sweep-and-the-goron-cave-island-heart kind=collect priority=recommended est=4m collects="poh-lake-hylia-main-f8" learn="hb:08-items-and-equipment#roc-s-cape" at="Middle of the lake"}
 ### Glide to the island Piece of Heart
 1. Go to the middle of the lake, where **David Jr.**, one of Tingle's brothers, stands.
-2. The **Piece of Heart** sits on a small island just to the right. Run, jump with the Cape and hold the button to glide across. Take it.
+2. The **[Piece of Heart](db:pieces-of-heart/poh-lake-hylia-main-f8)** sits on a small island just to the right. Run, jump with the Cape and hold the button to glide across. Take it.
 3. If you fall in, swim back and try again.
 
 Done when: you have the island's Piece of Heart.
@@ -55,13 +57,15 @@ Done when: you have the island's Piece of Heart.
 3. Dig west. Beat the small burrowing worm and dig a little north: the last **Mysterious Wall**.
 4. Fuse a **blue S-curve** piece. A cutscene shows the last Goron joining the dig at **Lon Lon Ranch**: the rocks in the Goron Cave are cleared.
 
+Fusion cards: [047](db:kinstone-fusions/fusion-047)
+
 Done when: the sixth Goron cutscene has played.
 ::::
 
 :::step{#20-cape-sweep-and-the-goron-cave-ranch-heart kind=collect priority=recommended est=5m collects="poh-hyrule-field-lon-lon-ranch-f126" at="Dig cave, west exit"}
 ### Dig west to the Lon Lon field Piece of Heart
 1. Go back to the cave entrance and dig straight **west**. Follow the passage to an exit on the south side.
-2. You come out in the field by **Lon Lon Ranch**. The **Piece of Heart** is right outside. Take it and go back in.
+2. You come out in the field by **Lon Lon Ranch**. The **[Piece of Heart](db:pieces-of-heart/poh-hyrule-field-lon-lon-ranch-f126)** is right outside. Take it and go back in.
 
 Done when: you have the ranch field's Piece of Heart.
 :::
@@ -71,7 +75,7 @@ Done when: you have the ranch field's Piece of Heart.
 1. In the cave, dig along the north side: three chests hold a **blue** and a **red Kinstone piece** and, at the far right, **50 Mysterious Shells**.
 2. From the entrance, dig to the right. Near the far right wall is a chest with a **red Kinstone piece**. Climb the ladder beside it to go outside.
 3. Walk left and climb down the next ladder back into the cave. Dig to another ladder and climb out: you're on the ledge at the north of the lake where the beanstalk grew.
-4. Climb the beanstalk. At the top: chests with **200 Rupees** and **200 Mysterious Shells**, and the **Piece of Heart**.
+4. Climb the beanstalk. At the top: chests with **200 Rupees** and **200 Mysterious Shells**, and the **[Piece of Heart](db:pieces-of-heart/poh-beanstalks-lake-hylia-f132)**.
 5. Play the Ocarina and warp to **Hyrule Town**.
 
 Done when: you have the beanstalk's Piece of Heart.

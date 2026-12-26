@@ -72,7 +72,7 @@ Done when: the track lever has switched and you're back by the cart.
 1. Ride the cart again: on the new track it stops at a door on the left. Shield up: two Spiked Beetles wait inside. Flip and kill them, then take the north door.
 2. Blades slide along this room's sides: walk through between passes. An empty hole in the floor just throws you back out.
 3. The cart here is upside down, so cross the rail bridge on foot (Keese fly about).
-4. Lift the pots by the south wall and bomb the cracked wall between them. Take the **Piece of Heart** in the hidden room.
+4. Lift the pots by the south wall and bomb the cracked wall between them. Take the **[Piece of Heart](db:pieces-of-heart/poh-cave-of-flames-cart-west-f60)** in the hidden room.
 
 Done when: Link has 6 full hearts.
 :::
@@ -165,7 +165,7 @@ Done when: Gleerok falls.
 :::step{#05-cave-of-flames-fire-element kind=story priority=required est=2m collects="item-fire-element,hc-cave-of-flames" learn="hb:06-swords-elements-and-clones#the-elements" at="After the boss"}
 ### Take the Fire Element and the Heart Container
 1. The lava hardens and the **Fire Element** drifts down; take it.
-2. Walk north and take the **Heart Container**.
+2. Walk north and take the **[Heart Container](db:pieces-of-heart/hc-cave-of-flames)**.
 3. Step on the green warp pad to leave the cave.
 
 Done when: you have the Fire Element, Link has 7 hearts, and you're outside the cave.

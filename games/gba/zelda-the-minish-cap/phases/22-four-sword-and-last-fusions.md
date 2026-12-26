@@ -62,7 +62,7 @@ Done when: you're outside the castle with the Dungeon Map.
 1. Go into the **school** just right of the town's Wind Crest and through to the classroom on the right.
 2. Flip the pot with the **Cane of Pacci** and use it to shrink. Leave through the small hole on the right.
 3. Walk north along the Minish path past the **Scissors Beetles**. At the top, split into four on the flashing tiles and push the big block together.
-4. Take the **Piece of Heart** behind it and open the chests there (red pieces). Go back to the classroom pot to grow.
+4. Take the **[Piece of Heart](db:pieces-of-heart/poh-minish-paths-hyrule-town-f126)** behind it and open the chests there (red pieces). Go back to the classroom pot to grow.
 5. While you're in the school, check **Tina**: she sometimes has a green piece for you.
 
 Done when: you have the Piece of Heart.
@@ -77,6 +77,8 @@ Done when: you have the Piece of Heart.
 3. His offers come in order: first a **shared** fusion if any of those 18 are still open, then a red long piece (a platform rises at **Veil Falls**), then a red jagged piece (a crack opens by the **Lake Hylia** Wind Crest).
 4. After each fusion, leave the house and come back in for the next offer.
 
+Fusion cards: [031](db:kinstone-fusions/fusion-031) · [018](db:kinstone-fusions/fusion-018)
+
 Done when: he has fused the red long and red jagged pieces.
 :::
 
@@ -86,7 +88,7 @@ Done when: he has fused the red long and red jagged pieces.
 ### Reach Librari for the sixth Heart Container
 1. Warp to **Lake Hylia**, shrink on the stump by the Wind Crest and drop into the new crack at the south-west edge of the platform.
 2. In the cave, blow the dust away with the **Gust Jar** to uncover pits. Hide in a pit as each spiked roller passes; use **Roc's Cape** for the gaps.
-3. Climb the stairs at the far end into the Minish house. **Librari** gives you a **Heart Container**.
+3. Climb the stairs at the far end into the Minish house. **Librari** gives you a **[Heart Container](db:pieces-of-heart/hc-librari)**.
 4. If you never did his fusion, he offers it here (a green slant piece): fuse it, tick [Librari's fusion](step:12-town-side-quests-and-tingle-trees-librari), then beat the golden Octorok in the Wind Ruins (as in [the ruins sweep](step:13-lake-and-waterway-heart-pieces-ruins-sweep)) before the credits.
 5. To leave, step off the edge of the crack's ledge into the water and swim to the stump above Mayor Hagen's cabin to grow.
 
@@ -100,6 +102,8 @@ Done when: you have the Heart Container.
 1. Walk west from Lake Hylia into **Lon Lon Ranch** and climb to the **Goron Cave**.
 2. Fuse a red jagged piece with the Goron at the right end of the row. Biggoron wakes at the top of Veil Falls.
 
+Fusion cards: [014](db:kinstone-fusions/fusion-014)
+
 Done when: the cutscene shows Biggoron awake.
 :::
 
@@ -108,7 +112,7 @@ Done when: the cutscene shows Biggoron awake.
 1. Warp to **Hyrule Town**, go north into **North Hyrule Field** and take the north-east exit to **Veil Falls** (the Wind Crest drops you on the far side).
 2. Take the ladder down into the water and swim north. You took the wooden dock's Piece of Heart in phase 18; if you skipped it, take it now and tick [that step](step:18-veil-falls-and-cloud-tops-dock-heart).
 3. The new platform is just east of the dock, below a cave. Climb onto it and dig in with the **Mole Mitts**.
-4. Dig straight up to the **Piece of Heart**. Digging on north and then east leads to a chest with 50 Mysterious Shells (a Spark on the way turns into a fairy if you hit it with the Boomerang).
+4. Dig straight up to the **[Piece of Heart](db:pieces-of-heart/poh-veil-falls-dig-cave-main-f77)**. Digging on north and then east leads to a chest with 50 Mysterious Shells (a Spark on the way turns into a fairy if you hit it with the Boomerang).
 
 Done when: you have the dig-cave Piece of Heart.
 :::
@@ -133,11 +137,13 @@ Done when: the Mirror Shield is equipped.
 ### Finish the last fusions and claim the Tingle Trophy
 1. Open the guide's checklist (Kinstone Fusions) and look for unticked fusions. Most leftovers are **shared** ones: any fuser with a thought bubble you haven't used can offer them. Fickle fusers show their bubble only some of the time, so walk out and back in to re-roll.
 2. Fuse each one and collect what it opens (map marker). Four things they open are on the checklist; check them off as they appear:
-   - **Castle Garden east fountain** drains (fusion 024): walk down its steps for a **Piece of Heart**, unless you already took it in phase 12.
+   - **Castle Garden east fountain** drains (fusion 024): walk down its steps for a **[Piece of Heart](db:pieces-of-heart/poh-garden-fountains-east-f148)**, unless you already took it in phase 12.
    - **Golden Rope** in the **Eastern Hills** (fusion 085), **golden Rope** in the **Castle Garden** (fusion 060) and **golden Octorok** in the **Minish Woods** (fusion 086). Kill each with the sword, not the Gust Jar (a Gust Jar kill doesn't count and it comes back); each pays a large Rupee prize.
 3. When all 100 are done, warp to **South Hyrule Field** and talk to **Tingle** in the east of the field (talk twice if he just chats). He swaps your Kinstone bag for the **Tingle Trophy**.
 
 From here on, grass and enemies stop dropping Kinstone pieces.
+
+Fusion cards: [024](db:kinstone-fusions/fusion-024) · [045](db:kinstone-fusions/fusion-045) · [053](db:kinstone-fusions/fusion-053) · [054](db:kinstone-fusions/fusion-054) · [055](db:kinstone-fusions/fusion-055) · [057](db:kinstone-fusions/fusion-057) · [060](db:kinstone-fusions/fusion-060) · [068](db:kinstone-fusions/fusion-068) · [070](db:kinstone-fusions/fusion-070) · [071](db:kinstone-fusions/fusion-071) · [078](db:kinstone-fusions/fusion-078) · [080](db:kinstone-fusions/fusion-080) · [083](db:kinstone-fusions/fusion-083) · [085](db:kinstone-fusions/fusion-085) · [086](db:kinstone-fusions/fusion-086) · [088](db:kinstone-fusions/fusion-088) · [095](db:kinstone-fusions/fusion-095) · [096](db:kinstone-fusions/fusion-096)
 
 Done when: you hold the Tingle Trophy, the east fountain's Piece of Heart and the three golden enemies are done.
 :::

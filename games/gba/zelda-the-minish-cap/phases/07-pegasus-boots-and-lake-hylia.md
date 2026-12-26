@@ -65,6 +65,8 @@ The first link in the Goron quest, which ends with the fourth bottle and the Mir
 2. A **Goron** is digging at a rock wall in the south-west corner. Fuse with him: he wants a **blue S-curve** piece.
 3. A cutscene shows a **Goron Merchant** setting up a stall in Hyrule Town.
 
+Fusion cards: [051](db:kinstone-fusions/fusion-051)
+
 Done when: the fusion is done and the Goron is still digging.
 :::
 
@@ -75,7 +77,7 @@ Done when: the fusion is done and the Goron is still digging.
 The piece you saw across the water at the start of the game.
 
 1. From Lake Hylia, walk south into the **Minish Woods**.
-2. Follow the path down to the small pond with a wooden jetty. The **Piece of Heart** sits on the island: walk out and take it.
+2. Follow the path down to the small pond with a wooden jetty. The **[Piece of Heart](db:pieces-of-heart/poh-minish-woods-main-f61)** sits on the island: walk out and take it.
 
 Done when: you have the Piece of Heart.
 :::
@@ -98,6 +100,8 @@ Done when: you have the Wake-Up Mushroom.
 :::variant{when="mod:reborn"}
 This patch is built on the European release, where cancelling Eenie's fusion and leaving the area can lock the Goron quest for good. Once you open his fusion, finish it: don't cancel and don't leave mid-way.
 :::
+
+Fusion cards: [041](db:kinstone-fusions/fusion-041) · [098](db:kinstone-fusions/fusion-098)
 
 Done when: both fusions are done.
 ::::
@@ -144,7 +148,7 @@ Done when: the Dash Attack is in your scrolls.
 1. Walk through Talon's house into the pasture and go to the north end, by the cows. One tree there glints.
 2. Dash into it with the **Boots**: its leaves fall and it becomes a stump.
 3. Shrink on the stump, walk right and take the narrow Minish-size passage north.
-4. A **Moldworm** and some blue **Pestos** (they drop rocks) live along the path; beat them or slip past. The **Piece of Heart** waits at the north end.
+4. A **Moldworm** and some blue **Pestos** (they drop rocks) live along the path; beat them or slip past. The **[Piece of Heart](db:pieces-of-heart/poh-minish-paths-lon-lon-ranch-f186)** waits at the north end.
 5. Grow back at the stump and walk back into Hyrule Town for the Boots side quests.
 
 Done when: you have the Piece of Heart.

@@ -17,6 +17,8 @@ A **Kinstone** is a medallion broken in two. You carry halves in the **Kinstone 
 
 There are **100 fusions**. Every one counts for 100%, and the last ones only open after the Four Sword. Many Pieces of Heart, a bottle, wallet and bag upgrades, three sword upgrades and the Magical Boomerang sit behind fusions.
 
+Every fusion with its piece, its partner, what it does and the step that makes it: [Kinstone fusions](db:kinstone-fusions).
+
 ## Pieces: colours and shapes
 
 Pieces come in four colours, and each colour in a few shapes. Only a piece of the right colour **and** shape fits.

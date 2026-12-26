@@ -66,7 +66,7 @@ Use version 1.4 and only its US patch. An IPS patch doesn't check what it's appl
 Done when: `Minish Cap DE.gba` boots to the title screen (and, for the patched file, its SHA-1 matches).
 :::
 
-:::step{#00-setup-save-lockdown kind=prep priority=required est=8m}
+:::step{#00-setup-save-lockdown kind=prep priority=required est=5m}
 ### Lock out save states, rewind and replays
 Progress lives only in the game's own saves. This step removes every shortcut around them.
 

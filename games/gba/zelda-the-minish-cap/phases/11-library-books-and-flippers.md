@@ -101,6 +101,8 @@ Done when: you're out of the cave by the cabin.
 1. Before leaving the cave, dig to its north-east corner: a **Mysterious Wall** carries half a Kinstone.
 2. Fuse a **blue S-curve** piece with it. A cutscene shows a second Goron arriving at the Goron Cave to help dig.
 
+Fusion cards: [037](db:kinstone-fusions/fusion-037)
+
 Done when: the fusion is done.
 :::
 
@@ -134,7 +136,7 @@ Done when: you have the Flippers.
 ### Swim back for the Piece of Heart in the fountain cave
 1. Swim down the waterway for several screens until you can climb out, then take the small steps up to the top of the library and grow at the jar.
 2. Go back to the carpenter's house in the south-west, shrink on its pot and repeat the route from the Power Bracelets: the small hole north, Dr. Left's fireplace, the yellow building, the cat maze and the small cave right of the fountain.
-3. In the cave's first room, swim left across the water and take the **Piece of Heart**.
+3. In the cave's first room, swim left across the water and take the **[Piece of Heart](db:pieces-of-heart/poh-hyrule-town-minish-caves-entrance-f195)**.
 4. Walk out and grow back at the carpenter's pot.
 
 Done when: you have the Piece of Heart.

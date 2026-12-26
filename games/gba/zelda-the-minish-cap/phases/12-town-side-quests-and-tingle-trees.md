@@ -15,7 +15,7 @@ The first half of the big sweep before the fourth dungeon: Anju's last Cucco rou
 2. **Round 10:** 3 Cuccos in 55 seconds. One lands across the river: swim to it with the **Flippers**, then throw or carry it back.
 3. Sword off, Boots on, as before. A lost round repeats.
 
-Done when: Anju hands over the **Piece of Heart**.
+Done when: Anju hands over the **[Piece of Heart](db:pieces-of-heart/poh-cucco-game)**.
 :::
 
 :::step{#12-town-side-quests-and-tingle-trees-dig-cave kind=collect priority=optional est=5m at="The building site south of the mayor's house"}
@@ -46,6 +46,8 @@ Done when: you've bought both.
 4. **Bremor**, the head carpenter, now stands near the post office in the north-west. Fuse a **red jagged** piece with him.
 5. Go in and out of any building twice: the new house goes up. Talk to Gorman again and say yes, then talk to **Din** (red hair) at the inn: she takes the new house and gives **Din's charm** (double damage dealt). Prefer safety to speed? Pick **Farore** (green hair) instead.
 
+Fusion cards: [027](db:kinstone-fusions/fusion-027) · [011](db:kinstone-fusions/fusion-011)
+
 Done when: both fusions are done and Nayru and Din (or Farore) have moved in.
 :::
 
@@ -56,6 +58,8 @@ The library shuts for good once the Four Sword is made, much later. Librari can 
 1. In the library, go out of the second-floor door, shrink on the jar and come back in.
 2. Climb the books to **Librari** and fuse a **green slant** piece. A golden Octorok appears in the **Wind Ruins** (you hunt it in phase 13).
 
+Fusion cards: [084](db:kinstone-fusions/fusion-084)
+
 Done when: the fusion is done.
 :::
 
@@ -63,6 +67,8 @@ Done when: the fusion is done.
 ### Fuse with Mama in the cafe
 1. In **Mama's Cafe**, fuse a **green triangle-wedge** piece with **Mama**, the red-haired woman.
 2. A platform rises at Lake Hylia by a cave you can't use yet. Nothing more to do now.
+
+Fusion cards: [052](db:kinstone-fusions/fusion-052)
 
 Done when: the fusion is done.
 :::
@@ -83,6 +89,8 @@ Done when: you've checked the town for bubbles and your bag has a few pieces of 
 1. Warp to **Lake Hylia**. Shrink on the stump and enter the Minish house by the crest. Fuse a **red jagged** piece with the Minish: a hollow tree opens in the **Western Wood** with a Piece of Heart inside.
 2. Grow back. **David Jr.** stands by the boat dock south-east of Stockwell's house. Fuse a **green square-tooth** piece: a chest with **200 Mysterious Shells** appears on the Minish path to Melari's mine (you open it in phase 14).
 
+Fusion cards: [017](db:kinstone-fusions/fusion-017) · [069](db:kinstone-fusions/fusion-069)
+
 Done when: both fusions are done.
 :::
 
@@ -92,6 +100,8 @@ Done when: both fusions are done.
 2. Go to the south-west corner of the field and dash into the lone tree with the **Boots**: it becomes a stump. Shrink and enter the little house to the north.
 3. Fuse a **red triangle-wedge** piece with the **Minish**: **Syrup** starts brewing a **red potion** (refills 20 hearts, 150 Rupees at her hut). Bottled red potions are your best healing for the dungeons ahead.
 4. Grow back at the stump.
+
+Fusion cards: [013](db:kinstone-fusions/fusion-013) · [020](db:kinstone-fusions/fusion-020)
 
 Done when: both fusions are done.
 :::
@@ -104,6 +114,8 @@ Done when: both fusions are done.
 2. Fuse a **green triangle-wedge** piece: a **golden Octorok** appears in the **Western Wood** (later this phase).
 3. Leave and come back in if no new bubble shows, then fuse a **green slant** piece: a crack with a red piece opens in **Castor Wilds** (phase 13).
 
+Fusion cards: [061](db:kinstone-fusions/fusion-061) · [091](db:kinstone-fusions/fusion-091)
+
 Done when: both fusions are done.
 :::
 
@@ -111,8 +123,10 @@ Done when: both fusions are done.
 ### Grow the Eastern Hills beanstalk for a Piece of Heart
 1. Go north into the **Eastern Hills** to its south-west corner. Pull the springy mushroom with the **Gust Jar** to fling yourself over the gap, then shrink on the stump beside it.
 2. Enter the Minish house and fuse a **blue S-curve** piece with the **Minish**: a beanstalk sprouts on the cliff to the north.
-3. Grow back and climb it. On top: the **Piece of Heart**, a chest with **200 Rupees** and one with **200 Mysterious Shells**.
+3. Grow back and climb it. On top: the **[Piece of Heart](db:pieces-of-heart/poh-beanstalks-eastern-hills-f136)**, a chest with **200 Rupees** and one with **200 Mysterious Shells**.
 4. Optional: the small cave in the cliff below the stump has a chest with **20 shells**.
+
+Fusion cards: [046](db:kinstone-fusions/fusion-046)
 
 Done when: you have the Piece of Heart.
 :::
@@ -122,6 +136,8 @@ Done when: you have the Piece of Heart.
 1. In the north of the Eastern Hills, inside **Eenie and Meenie's** field, dig into the soft wall with the **Mole Mitts**.
 2. Two red Rupees lie inside; a **Rupee Like** hides under one, so pick them up warily.
 3. At the top right, fuse a blue piece with the **Mysterious Wall**: another Goron joins the dig. The wall wants whatever shape the next Goron fusion needs (a **blue squarish** piece if this is your second wall).
+
+Fusion cards: [042](db:kinstone-fusions/fusion-042)
 
 Done when: the fusion is done.
 :::
@@ -135,6 +151,8 @@ Done when: the fusion is done.
 3. Right of the ladder is a **Mysterious Wall**: fuse a blue piece (a **blue S-curve** if this is your third wall). Another Goron joins.
 4. Climb the ladder. **Knuckle**, the last Tingle brother, dressed in blue, waits up here. Fuse a **green square-tooth** piece: the fourth North Field tree opens.
 
+Fusion cards: [038](db:kinstone-fusions/fusion-038) · [077](db:kinstone-fusions/fusion-077)
+
 Done when: both fusions are done.
 :::
 
@@ -144,6 +162,8 @@ Done when: both fusions are done.
 2. Grow back and visit that cave for its Rupees.
 3. South-east of Knuckle, the platform from Candy's fusion stands in the pond: swim to it and dig into the cave behind. The chest holds a **Kinstone piece**; deeper in, a ladder leads down to a **fairy fountain**. Fill your bottles.
 4. Cut the tall grass here for pieces; it's the place for a White Picolyte.
+
+Fusion cards: [063](db:kinstone-fusions/fusion-063)
 
 Done when: the fusion is done and both caves are visited.
 :::
@@ -165,6 +185,8 @@ Done when: you have the Magical Boomerang.
 1. In the east of **North Hyrule Field**, shrink and drop into the crack where a **Minish** lives.
 2. Fuse a **green slant** piece: a chest with **200 Mysterious Shells** appears in the **Wind Ruins** (phase 13).
 
+Fusion cards: [100](db:kinstone-fusions/fusion-100)
+
 Done when: the fusion is done.
 :::
 
@@ -174,6 +196,8 @@ Done when: the fusion is done.
 2. Grow back. In the north-east of the garden is the **east fountain**. If it has drained (a shared fusion), walk down the steps and take the **Piece of Heart**.
 3. If it's still full, nobody has offered that fusion yet: keep fusing shared offers wherever you go. The piece is checked off on phase 22's [last-fusions step](step:22-four-sword-and-last-fusions-tingle-trophy), so tick it there whenever you take it.
 
+Fusion cards: [076](db:kinstone-fusions/fusion-076)
+
 Done when: the garden fusion is done, and you have the fountain's Piece of Heart (or you know it's still waiting).
 :::
 
@@ -181,10 +205,12 @@ Done when: the garden fusion is done, and you have the fountain's Piece of Heart
 
 :::step{#12-town-side-quests-and-tingle-trees-western-wood kind=collect priority=recommended est=8m collects="poh-tree-interiors-western-woods-heart-piece-f152,fusion-036,golden-i" at="Western Wood"}
 ### Sweep the Western Wood: tree, beanstalk and a golden Octorok
-1. Walk south from Trilby Highlands into the **Western Wood**. On the left side of the clearing a hollow tree is now open: the **Piece of Heart** is inside.
+1. Walk south from Trilby Highlands into the **Western Wood**. On the left side of the clearing a hollow tree is now open: the **[Piece of Heart](db:pieces-of-heart/poh-tree-interiors-western-woods-heart-piece-f152)** is inside.
 2. The **golden Octorok** roams here now. Beat it for a large Rupee reward.
 3. Dig up the earth under the tree the garden Minish raised: **Rupees**.
 4. In the far south, shrink on the stump and fuse a **blue squarish** piece with the **Minish** in the house to the north: a beanstalk sprouts to the west. Grow back (a Moblin attacks) and climb it: a **Kinstone piece** and lots of Rupees.
+
+Fusion cards: [036](db:kinstone-fusions/fusion-036)
 
 Done when: you have the Piece of Heart, the golden Octorok is beaten and the beanstalk is climbed.
 :::

@@ -16,7 +16,7 @@ Simon only opens his simulation once the fourth dungeon is done.
 1. Go to **Simon's** house in the middle of town. Top up your hearts first: what you lose inside carries back out.
 2. Pay **10 Rupees** and lie down in the bed.
 3. You wake in an arena full of monsters. Beat every one; keep moving and use the Spin Attack when they bunch up. The Sword Beam helps while your hearts are full.
-4. When the last one falls you get the **Piece of Heart**. If your hearts run out, soft reset and load.
+4. When the last one falls you get the **[Piece of Heart](db:pieces-of-heart/poh-town-simulation)**. If your hearts run out, soft reset and load.
 
 Done when: you have Simon's Piece of Heart.
 :::
@@ -43,6 +43,8 @@ The three oracles already offer their second fusions at this point.
    - **Nayru** (blue hair): red triangle. A butterfly appears in the **Royal Valley**.
    - **Din** (red hair): red long. A butterfly appears at the **Wind Ruins**.
 3. The oracle without a house also gives you a charm, so fill an empty bottle from her if you have one.
+
+Fusion cards: [016](db:kinstone-fusions/fusion-016) · [025](db:kinstone-fusions/fusion-025) · [032](db:kinstone-fusions/fusion-032)
 
 Done when: all three oracles have fused.
 :::
@@ -74,6 +76,8 @@ Done when: the game says you can swim faster.
 3. Go to **Belari's** house and fuse a **red jagged** piece: a chest appears in the **Wind Ruins**.
 4. Talk to Belari again. He offers to swap your bombs for **Remote Bombs**: accept. Place one with its button and press again to set it off; only one can be out at a time.
 5. You can swap back to normal bombs with him whenever you like. The rest of the route works with either.
+
+Fusion cards: [028](db:kinstone-fusions/fusion-028) · [010](db:kinstone-fusions/fusion-010)
 
 Done when: you have the Remote Bombs and Belari's chest is on the map.
 :::

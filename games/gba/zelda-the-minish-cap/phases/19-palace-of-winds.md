@@ -28,7 +28,7 @@ The fifth dungeon floats above the Wind Tribe's house. Roc's Cape comes early an
 Done when: you've saved at the palace entrance.
 ::::
 
-:::step{#19-palace-of-winds-crystal-bridges kind=story priority=required est=10m learn="hb:08-items-and-equipment#bombs" at="First floors"}
+:::step{#19-palace-of-winds-crystal-bridges kind=story priority=required est=8m learn="hb:08-items-and-equipment#bombs" at="First floors"}
 ### Cross the crystal bridges to the Wizzrobe room
 1. Go up a screen and beat the Peahats. Hitting a **crystal switch** extends some bridges and pulls back others. Hit them and cross three bridges.
 2. Push the block on the left of the platform **south** off the edge. Now hit the far crystal with the **Boomerang** or an arrow to extend the north bridge.
@@ -40,7 +40,7 @@ Done when: you've saved at the palace entrance.
 Done when: you're in the room above the last bridge.
 :::
 
-::::step{#19-palace-of-winds-rocs-cape kind=story priority=required est=6m collects="item-rocs-cape" learn="hb:08-items-and-equipment#roc-s-cape" at="Wizzrobe room"}
+::::step{#19-palace-of-winds-rocs-cape kind=story priority=required est=5m collects="item-rocs-cape" learn="hb:08-items-and-equipment#roc-s-cape" at="Wizzrobe room"}
 ### Beat the Wizzrobe waves for Roc's Cape
 :::threats
 - Green **Wizzrobes** pop in, fire a fireball in a straight line, and vanish.
@@ -66,7 +66,7 @@ Done when: you have Roc's Cape.
 Done when: the chest is open.
 :::
 
-::::step{#19-palace-of-winds-first-key kind=story priority=required est=14m learn="hb:06-swords-elements-and-clones#making-copies,hb:08-items-and-equipment#cane-of-pacci" at="Cloud stairs to the pot puzzle"}
+::::step{#19-palace-of-winds-first-key kind=story priority=required est=9m learn="hb:06-swords-elements-and-clones#making-copies,hb:08-items-and-equipment#cane-of-pacci" at="Cloud stairs to the pot puzzle"}
 ### Climb to the pot puzzle and earn the first key
 1. Jump up the clouds with the Cape to the next level. Cape-jump right across the platforms past the Bombarossas, push the blocks aside and split into copies to hit the four switches at the bottom (below).
 2. **Spiked Beetles** appear: flip them with the **Cane of Pacci**, then hit them. Go right.
@@ -78,7 +78,7 @@ Done when: the chest is open.
 8. Grow at the portal a screen north. Go back down a screen and hit the switch on the left with the Boomerang or an arrow: a **Small Key** drops and the door opens.
 
 :::plan
-1. **Four switches:** stand on the tiles to make copies, then line up just above the three gaps between the switches and slash: each of your three Links strikes the two switches either side of its gap, so all four are hit at once.
+1. **Four switches:** split into three on the bottom row of tiles, walk down and stand one Link in each of the three gaps between the switches, just above them. Slash, or release a charged spin: each Link reaches the switches either side of its gap, so all four go down at once.
 2. **Three switches:** charge on the top-left tile and let the copies form on the bottom-left and bottom-right tiles, then slash together.
 3. **Pots:** push the first pot down off the ledge, then the next one to the left. From then on, push pots up or down where you can rather than left, until the pots match the picture on the floor.
 :::
@@ -86,7 +86,7 @@ Done when: the chest is open.
 Done when: you hold the first Small Key.
 ::::
 
-:::step{#19-palace-of-winds-cloud-jumps kind=story priority=required est=10m at="Locked door to the Moblin archers"}
+:::step{#19-palace-of-winds-cloud-jumps kind=story priority=required est=8m at="Locked door to the Moblin archers"}
 ### Glide across the gaps to the cloud-jump room
 1. Cape across the gap, go down a screen and back left, and open the locked door with the key. Jump up the clouds to the next level.
 2. Go left. Cross the bridge between fan gusts, Cape the gap, push one block left and one right, and carry on right over the spikes.
@@ -98,7 +98,7 @@ Done when: you hold the first Small Key.
 Done when: the blue Kinstone chest is open and you've climbed past it.
 :::
 
-:::step{#19-palace-of-winds-big-key kind=story priority=required est=12m learn="hb:14-dungeons#keys-map-and-compass" at="Upper level"}
+:::step{#19-palace-of-winds-big-key kind=story priority=required est=9m learn="hb:14-dungeons#keys-map-and-compass" at="Upper level"}
 ### Fight through to the Big Key
 1. Some skulls here turn into Stalfos as you get close. Go down a screen. Two **ball-and-chain soldiers**: jump over each with the Cape and hit it from behind. When both fall, a **Small Key** appears. Go west.
 2. Ignore the chest for now. In the room to the left, lift the three outer pots at the bottom left and push the fourth onto a switch, then split into copies for the other three switches. The door opens.
@@ -109,7 +109,7 @@ Done when: the blue Kinstone chest is open and you've climbed past it.
 Done when: you have the Big Key.
 :::
 
-::::step{#19-palace-of-winds-red-darknut kind=boss priority=required est=6m learn="hb:15-bosses#darknuts" at="Sky platform"}
+::::step{#19-palace-of-winds-red-darknut kind=boss priority=required est=5m learn="hb:15-bosses#darknuts" at="Sky platform"}
 ### Defeat the :spoiler[Red Darknut]
 **Prep:** go down a screen, right a screen and open the big door to the south with the Big Key. Break the skulls for hearts and save if you like (a reload puts you at the entrance). The arrow on the floor points south: jump off.
 
@@ -129,7 +129,7 @@ Done when: you have the Big Key.
 Done when: the Darknut is beaten and you're through the north door.
 ::::
 
-:::step{#19-palace-of-winds-compass-keys kind=story priority=required est=12m learn="hb:08-items-and-equipment#flame-lantern" at="Dark hall and the four-switch room"}
+:::step{#19-palace-of-winds-compass-keys kind=story priority=required est=9m learn="hb:08-items-and-equipment#flame-lantern" at="Dark hall and the four-switch room"}
 ### Collect the Compass and two more keys
 1. Light the **Flame Lantern**: this area is dark. Climb the steps on the right to a big chest: the **Compass**. Go down the staircase on the left.
 2. Go up a screen and right a screen. Drop down the hole in the middle: you land on the higher platform below. The chest holds a **Small Key**. Climb the left stairs again.
@@ -140,18 +140,18 @@ Done when: the Darknut is beaten and you're through the north door.
 Done when: you're past the whirlwinds with a key to spare.
 :::
 
-:::step{#19-palace-of-winds-map-and-heart kind=collect priority=recommended est=12m collects="poh-palace-of-winds-cloud-jumps-f128" at="Up the stairs to 4F"}
+:::step{#19-palace-of-winds-map-and-heart kind=collect priority=recommended est=9m collects="poh-palace-of-winds-cloud-jumps-f128" at="Up the stairs to 4F"}
 ### Take the Map and reach the cloud-jump Piece of Heart
 1. Go up the staircase. Optional: go left a screen and drop down the hole. Beat the two Wizzrobes: a chest appears with a **red Kinstone piece**. Come back up.
 2. Go up a screen and left a screen. Beat the **three Fire Wizzrobes**: the big chest holds the **Dungeon Map**.
 3. Go left, beat the **Floormasters** (hands that grab you and drag you back), pull the lever and climb the stairs to the fourth floor.
-4. On the left side, push the blocks down into the gap and jump across. Go up two screens to the **Piece of Heart** you saw from the archers' room. Take it.
+4. On the left side, push the blocks down into the gap and jump across. Go up two screens to the **[Piece of Heart](db:pieces-of-heart/poh-palace-of-winds-cloud-jumps-f128)** you saw from the archers' room. Take it.
 5. Go back down two screens, drop down the hole on the left and climb back up to the fourth floor.
 
 Done when: you have the Palace's Piece of Heart.
 :::
 
-:::step{#19-palace-of-winds-last-key kind=story priority=required est=12m at="Fourth floor, east side"}
+:::step{#19-palace-of-winds-last-key kind=story priority=required est=9m at="Fourth floor, east side"}
 ### Light the red warp and get the last key
 1. On the right, hit the **Bombarossa** with a projectile while it's next to the cracked blocks: the blast breaks them. Jump the gap.
 2. Light the two torches in the top-right corner: a **red warp tile** appears, linking to the entrance.
@@ -163,7 +163,7 @@ Done when: you have the Palace's Piece of Heart.
 Done when: the last locked door is open.
 :::
 
-:::step{#19-palace-of-winds-maze kind=story priority=required est=8m at="Maze to the boss door"}
+:::step{#19-palace-of-winds-maze kind=story priority=required est=7m at="Maze to the boss door"}
 ### Cross the maze to the boss door
 1. The chest in the middle of the maze holds a **blue Kinstone piece**: push the block just below it to the right to reach it.
 2. The skulls at the top middle hide hearts and a **fairy**: catch it in a bottle if one is empty.
@@ -174,7 +174,7 @@ Done when: the last locked door is open.
 Done when: you're standing before the vortex with full hearts.
 :::
 
-::::step{#19-palace-of-winds-boss kind=boss priority=required est=12m collects="item-wind-element,hc-palace-of-winds" learn="hb:15-bosses#gyorg-pair,hb:14-dungeons#heart-containers" at="Boss vortex"}
+::::step{#19-palace-of-winds-boss kind=boss priority=required est=9m collects="item-wind-element,hc-palace-of-winds" learn="hb:15-bosses#gyorg-pair,hb:14-dungeons#heart-containers" at="Boss vortex"}
 ### Defeat the :spoiler[Gyorg Pair]
 **Prep:** full hearts, fairy bottled, charm ready, sword and Cape on the two buttons. Step into the vortex.
 
@@ -194,7 +194,7 @@ Done when: you're standing before the vortex with full hearts.
 :::
 
 1. The **Wind Element** is yours automatically.
-2. Take the **Heart Container** on the right, then step into the green warp to return to the Wind Tribe's house.
+2. Take the **[Heart Container](db:pieces-of-heart/hc-palace-of-winds)** on the right, then step into the green warp to return to the Wind Tribe's house.
 
 Done when: you have the Wind Element and the Heart Container.
 ::::

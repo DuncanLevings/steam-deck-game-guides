@@ -45,5 +45,7 @@ The hidden minimum here is 27% until 110, then 18%: about 125 draws for this str
 With three rolls per draw, expect about 70 draws for this stretch.
 :::
 
+Every figurine, with when it joins the draw: [Figurines](db:figurines).
+
 Done when: Carlov's chance with one shell shows **7% or less** (126 or more owned).
 ::::

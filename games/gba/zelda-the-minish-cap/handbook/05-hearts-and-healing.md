@@ -22,6 +22,8 @@ Pieces are hidden everywhere: in caves, at the top of beanstalks, inside Minish-
 
 The guide takes each piece in the first phase where you have everything it needs. A few need specific fusions first, and one (at Herb's Music House) needs the full figurine collection (see [Herb's Music House](hb:11-figurines-and-shells#herb-s-music-house)).
 
+All 44 pieces and the 6 Heart Containers, each with the step that takes it: [Pieces of Heart and Heart Containers](db:pieces-of-heart).
+
 ## Damage
 
 - **Most enemies take a quarter heart per hit.** A few hit harder: Eyegores, falling boulders and some of the final boss's attacks take half a heart. Bosses and special attacks vary.

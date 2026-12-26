@@ -64,13 +64,15 @@ Done when: the stone by Link's house is a wind symbol.
 
 Every fusion opens something somewhere. From now on, fuse with anyone who shows a bubble if you have the matching half.
 
+Fusion cards: [050](db:kinstone-fusions/fusion-050)
+
 Done when: the fusion scene has played.
 :::
 
 :::step{#03-kinstone-bag-and-first-fusions-tree-heart-piece kind=collect priority=recommended est=4m collects="poh-tree-interiors-heart-piece-f151" at="South-east South Hyrule Field"}
 ### Take the Piece of Heart in the hollow tree
 1. Walk back south out of town into South Hyrule Field and head for its south-east part.
-2. The hollow tree the fusion opened has an entrance now. Go in and take the **Piece of Heart**.
+2. The hollow tree the fusion opened has an entrance now. Go in and take the **[Piece of Heart](db:pieces-of-heart/poh-tree-interiors-heart-piece-f151)**.
 3. Walk back north into town.
 
 Done when: you hold 1 of 4 Pieces of Heart (5 full hearts).

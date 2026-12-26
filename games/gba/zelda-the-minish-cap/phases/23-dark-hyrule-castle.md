@@ -28,7 +28,7 @@ Done when: all four bottles are full and you're at the castle entrance.
 
 ::area[Dark Hyrule Castle]{ends="you go through the Big Key door"}
 
-::::step{#23-dark-hyrule-castle-west-wing kind=story priority=required est=10m learn="hb:06-swords-elements-and-clones#making-copies" at="West wing"}
+::::step{#23-dark-hyrule-castle-west-wing kind=story priority=required est=9m learn="hb:06-swords-elements-and-clones#making-copies" at="West wing"}
 ### Clear the west wing for a Small Key
 Three four-Link rooms in a row: a shooting-statue gate, a blue-tile floor and a moving blade trap. The tile floor resets from a switch on its left if you go wrong.
 
@@ -62,7 +62,7 @@ Climb the staircase on the right of the entrance and unlock the door: it leads d
 Done when: you've gone down the stairs under the throne.
 ::::
 
-::::step{#23-dark-hyrule-castle-outer-walls kind=story priority=required est=12m learn="hb:08-items-and-equipment#roc-s-cape" at="The outer walls"}
+::::step{#23-dark-hyrule-castle-outer-walls kind=story priority=required est=10m learn="hb:08-items-and-equipment#roc-s-cape" at="The outer walls"}
 ### Cross the outer walls to the Black Darknut
 A long stretch outside along the walls on whirlwinds, then back inside past two Ball-and-Chain Soldiers and a moving platform.
 

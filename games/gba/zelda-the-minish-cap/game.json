@@ -97,5 +97,139 @@
     "14-dungeons",
     "15-bosses",
     "16-checklist-and-missables"
+  ],
+  "databases": [
+    {
+      "id": "pieces-of-heart",
+      "title": "Pieces of Heart and Heart Containers",
+      "file": "data/pieces-of-heart.json",
+      "summaryFields": [
+        "type",
+        "area"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "how"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Where",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "Spot",
+          "kind": "text"
+        },
+        {
+          "key": "fusion",
+          "label": "Opened by",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "kinstone-fusions",
+      "title": "Kinstone fusions",
+      "file": "data/kinstone-fusions.json",
+      "summaryFields": [
+        "piece",
+        "kind"
+      ],
+      "searchFields": [
+        "name",
+        "partner",
+        "reward",
+        "piece"
+      ],
+      "fields": [
+        {
+          "key": "piece",
+          "label": "Piece to fuse",
+          "kind": "enum"
+        },
+        {
+          "key": "source",
+          "label": "Offered by",
+          "kind": "enum"
+        },
+        {
+          "key": "partner",
+          "label": "Partner",
+          "kind": "text"
+        },
+        {
+          "key": "kind",
+          "label": "Result",
+          "kind": "enum"
+        },
+        {
+          "key": "reward",
+          "label": "What happens",
+          "kind": "text"
+        },
+        {
+          "key": "chest",
+          "label": "Chest holds",
+          "kind": "text"
+        },
+        {
+          "key": "room",
+          "label": "Room in the game data",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "figurines",
+      "title": "Figurines",
+      "file": "data/figurines.json",
+      "summaryFields": [
+        "number"
+      ],
+      "searchFields": [
+        "name",
+        "number"
+      ],
+      "fields": [
+        {
+          "key": "number",
+          "label": "Figurine number",
+          "kind": "text"
+        },
+        {
+          "key": "pool",
+          "label": "When it joins the draw",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Draw it",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
