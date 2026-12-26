@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "dark-souls-prepare-to-die-edition",
+  "title": "Dark Souls: Prepare to Die Edition",
+  "series": "dark-souls",
+  "platform": "pc",
+  "edition": "Steam, Artorias of the Abyss included",
+  "status": "complete",
+  "writtenThrough": "51-the-dark-soul",
+  "goal": "full-100",
+  "cover": "media/cover.jpg",
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "unknown",
+    "notes": "Valve rates it Unsupported and ProtonDB rates it Gold. Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "As shipped (no difficulty menu)",
+    "notes": "The route runs into the third playthrough, which 100% needs."
+  },
+  "theme": {
+    "family": "dark-souls"
+  },
+  "mods": [
+    {
+      "id": "dsfix",
+      "name": "DSfix",
+      "url": "https://www.nexusmods.com/darksouls/mods/19",
+      "summary": "Sharper rendering and better effects.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "hd-fonts",
+      "name": "High-Res UI and Subtitle Fonts",
+      "url": "https://www.nexusmods.com/darksouls/mods/21",
+      "summary": "Sharper text on a small screen.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "health-bars",
+      "name": "Highly Visible Health Bars",
+      "url": "https://www.nexusmods.com/darksouls/mods/40",
+      "summary": "Clearer enemy health bars.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "deck-prompts",
+      "name": "Steam Deck button prompts",
+      "url": "https://www.nexusmods.com/darksouls/mods/1930",
+      "summary": "On-screen buttons that match the Deck.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "fps-unlock",
+      "name": "DS1 FPS Unlock",
+      "url": "https://github.com/zofrea1/DS1-FPS-Unlock-PTDE-Remastered",
+      "summary": "Optional 60 fps, with fixes for the physics that depend on 30 fps.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-asylum",
+    "02-firelink",
+    "03-undead-burg",
+    "04-undead-parish",
+    "05-darkroot-garden",
+    "06-lower-burg",
+    "07-depths",
+    "08-asylum-return",
+    "09-blighttown",
+    "10-quelaag",
+    "11-forest-hunt",
+    "12-sens-fortress",
+    "13-anor-londo-1",
+    "14-anor-londo-2",
+    "15-painted-world",
+    "16-ornstein-smough",
+    "17-new-londo",
+    "18-four-kings",
+    "19-catacombs",
+    "20-tomb-of-giants",
+    "21-nito",
+    "22-ash-lake",
+    "23-souvenirs-1",
+    "24-dukes-archives",
+    "25-seath",
+    "26-souvenirs-2",
+    "27-demon-ruins",
+    "28-lost-izalith",
+    "29-spell-shopping",
+    "30-royal-wood",
+    "31-township",
+    "32-manus",
+    "33-kalameet",
+    "34-kiln-knights",
+    "35-smithing-1",
+    "36-smithing-2",
+    "37-boss-weapons-1",
+    "38-gwyn-1",
+    "39-ng1-bells",
+    "40-ng1-forest",
+    "41-ng1-swamp",
+    "42-ng1-anor-londo",
+    "43-ng1-nito",
+    "44-ng1-kings-seath",
+    "45-ng1-izalith",
+    "46-boss-weapons-2",
+    "47-gwyn-2",
+    "48-ng2-sif",
+    "49-ng2-golem",
+    "50-knights-honor",
+    "51-the-dark-soul"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-stats",
+    "04-weight-poise",
+    "05-humanity",
+    "06-upgrades",
+    "07-boss-weapons",
+    "08-magic",
+    "09-covenants",
+    "10-characters",
+    "11-status-elements",
+    "12-farming",
+    "13-three-runs"
+  ],
+  "databases": [
+    {
+      "id": "rare-weapons",
+      "title": "Knight's Honor weapons",
+      "file": "data/rare-weapons.json",
+      "summaryFields": [
+        "kind",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to use it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "spells",
+      "title": "Spells",
+      "file": "data/spells.json",
+      "summaryFields": [
+        "school",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "school",
+        "effect",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to cast it",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Casts per slot",
+          "kind": "number"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Rings",
+      "file": "data/rings.json",
+      "summaryFields": [
+        "effect",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "weak",
+        "health"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist",
+        "health",
+        "health2",
+        "souls"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Lowest elemental defence",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Resists",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first run",
+          "kind": "text"
+        },
+        {
+          "key": "health2",
+          "label": "Health, second run",
+          "kind": "text"
+        },
+        {
+          "key": "souls",
+          "label": "Souls, first run",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "Hollow": "Not human: your normal state after dying. You can't call helpers.",
+    "Backstab": "A strong attack from right behind an enemy.",
+    "Parry": "Knocking an attack aside with your shield just before it lands, then stabbing.",
+    "Kindle": "Spending 1 Humanity so a bonfire gives more drinks.",
+    "Ember": "A tool that teaches a smith a new kind of upgrade.",
+    "Poise": "How much you can be hit before you stagger."
+  },
+  "characters": {
+    "builds": [
+      "knight-of-astora",
+      "crystal-sorcerer"
+    ]
+  }
+}

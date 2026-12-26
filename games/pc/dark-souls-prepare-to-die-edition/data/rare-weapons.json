@@ -1,0 +1,616 @@
+{
+ "id": "rare-weapons",
+ "entries": [
+  {
+   "id": "rare-104000",
+   "name": "Priscilla's Dagger",
+   "firstSeen": "15-painted-world",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Dagger",
+   "from": "Cut Priscilla's tail, Painted World",
+   "needs": "Str 6, Dex 20",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:15-painted-world-priscilla)"
+  },
+  {
+   "id": "rare-208000",
+   "name": "Silver Knight Straight Sword",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Straight sword",
+   "from": "2% from sword Silver Knights, Anor Londo",
+   "needs": "Str 16, Dex 22",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-knights)"
+  },
+  {
+   "id": "rare-209000",
+   "name": "Astora's Straight Sword",
+   "firstSeen": "10-quelaag",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Straight sword",
+   "from": "By the Undead Dragon, Valley of Drakes",
+   "needs": "Str 10, Dex 10, Fai 14",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:10-quelaag-nest)"
+  },
+  {
+   "id": "rare-211000",
+   "name": "Drake Sword",
+   "firstSeen": "03-undead-burg",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Straight sword",
+   "from": "Shoot the bridge dragon's tail, Undead Burg",
+   "needs": "Str 16, Dex 10",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:03-undead-burg-drake)"
+  },
+  {
+   "id": "rare-306000",
+   "name": "Stone Greatsword",
+   "firstSeen": "30-royal-wood",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Greatsword",
+   "from": "2% from stone knights in Darkroot, or Shiva for 15,000 souls",
+   "needs": "Str 40, Dex 10",
+   "weight": 18,
+   "notes": "[Where it is on the route](step:30-royal-wood-stone)"
+  },
+  {
+   "id": "rare-307000",
+   "name": "Greatsword of Artorias (True)",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatsword",
+   "from": "Forge: Soul of Sif with a broken sword or hilt",
+   "needs": "Str 24, Dex 18, Int 20, Fai 20",
+   "weight": 10,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-309000",
+   "name": "Moonlight Greatsword",
+   "firstSeen": "25-seath",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatsword",
+   "from": "Cut Seath's tail, Crystal Cave",
+   "needs": "Str 16, Dex 10, Int 28",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:25-seath-boss)"
+  },
+  {
+   "id": "rare-310000",
+   "name": "Black Knight Sword",
+   "firstSeen": "34-kiln-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Greatsword",
+   "from": "20% from sword Black Knights",
+   "needs": "Str 20, Dex 18",
+   "weight": 8,
+   "notes": "[Where it is on the route](step:34-kiln-knights-farm)"
+  },
+  {
+   "id": "rare-311000",
+   "name": "Greatsword of Artorias (Cursed)",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatsword",
+   "from": "Forge: Soul of Sif with an ordinary sword",
+   "needs": "Str 24, Dex 18, Int 18, Fai 18",
+   "weight": 10,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-314000",
+   "name": "Great Lord Greatsword",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatsword",
+   "from": "Forge: Soul of Gwyn with an ordinary sword",
+   "needs": "Str 20, Dex 10",
+   "weight": 8,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-354000",
+   "name": "Dragon Greatsword",
+   "firstSeen": "22-ash-lake",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Ultra greatsword",
+   "from": "Cut the Stone Dragon's tail, Ash Lake",
+   "needs": "Str 50, Dex 10",
+   "weight": 24,
+   "notes": "[Where it is on the route](step:22-ash-lake-dragon)"
+  },
+  {
+   "id": "rare-355000",
+   "name": "Black Knight Greatsword",
+   "firstSeen": "34-kiln-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Ultra greatsword",
+   "from": "20% from greatsword Black Knights",
+   "needs": "Str 32, Dex 18",
+   "weight": 14,
+   "notes": "[Where it is on the route](step:34-kiln-knights-farm)"
+  },
+  {
+   "id": "rare-406000",
+   "name": "Quelaag's Furysword",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Curved sword",
+   "from": "Forge: Soul of Quelaag with a curved sword",
+   "needs": "Str 11, Dex 13",
+   "weight": 3.5,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-453000",
+   "name": "Gravelord Sword",
+   "firstSeen": "19-catacombs",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Curved greatsword",
+   "from": "Gift for joining the Gravelord Servants",
+   "needs": "Str 24, Dex 13",
+   "weight": 10,
+   "notes": "[Where it is on the route](step:19-catacombs-gravelord)"
+  },
+  {
+   "id": "rare-503000",
+   "name": "Chaos Blade",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Katana",
+   "from": "Forge: Soul of Quelaag with a katana",
+   "needs": "Str 16, Dex 14",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-603000",
+   "name": "Velka's Rapier",
+   "firstSeen": "15-painted-world",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Thrusting sword",
+   "from": "Behind the boards on the annex route, Painted World",
+   "needs": "Str 8, Dex 16, Int 16",
+   "weight": 2,
+   "notes": "[Where it is on the route](step:15-painted-world-annex)"
+  },
+  {
+   "id": "rare-702000",
+   "name": "Crescent Axe",
+   "firstSeen": "21-nito",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Axe",
+   "from": "Patches at Firelink, 10,000 souls",
+   "needs": "Str 18, Dex 12, Fai 16",
+   "weight": 7,
+   "notes": "[Where it is on the route](step:21-nito-patches)"
+  },
+  {
+   "id": "rare-704000",
+   "name": "Golem Axe",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Axe",
+   "from": "Forge: Core of an Iron Golem with an axe",
+   "needs": "Str 36, Dex 8",
+   "weight": 16,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-752000",
+   "name": "Dragon King Greataxe",
+   "firstSeen": "07-depths",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greataxe",
+   "from": "Cut the Gaping Dragon's tail, the Depths",
+   "needs": "Str 50, Dex 8",
+   "weight": 24,
+   "notes": "[Where it is on the route](step:07-depths-gaping)"
+  },
+  {
+   "id": "rare-753000",
+   "name": "Black Knight Greataxe",
+   "firstSeen": "34-kiln-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Greataxe",
+   "from": "20% from axe Black Knights",
+   "needs": "Str 36, Dex 18",
+   "weight": 16,
+   "notes": "[Where it is on the route](step:34-kiln-knights-farm)"
+  },
+  {
+   "id": "rare-851000",
+   "name": "Grant",
+   "firstSeen": "20-tomb-of-giants",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Great hammer",
+   "from": "Beat Leeroy, Tomb of the Giants",
+   "needs": "Str 50, Fai 30",
+   "weight": 24,
+   "notes": "[Where it is on the route](step:20-tomb-of-giants-leeroy)"
+  },
+  {
+   "id": "rare-854000",
+   "name": "Dragon Tooth",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Great hammer",
+   "from": "Hidden Havel room, Anor Londo",
+   "needs": "Str 40",
+   "weight": 18,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-havel)"
+  },
+  {
+   "id": "rare-856000",
+   "name": "Smough's Hammer",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Great hammer",
+   "from": "Forge: Soul of Smough with a hammer",
+   "needs": "Str 58",
+   "weight": 28,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-903000",
+   "name": "Dragon Bone Fist",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Fist weapon",
+   "from": "Forge: Core of an Iron Golem with a Caestus or Claw",
+   "needs": "Str 20",
+   "weight": 8,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-904000",
+   "name": "Dark Hand",
+   "firstSeen": "18-four-kings",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Fist weapon",
+   "from": "Gift for joining the Darkwraiths",
+   "needs": "None",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:18-four-kings-kaathe)"
+  },
+  {
+   "id": "rare-1004000",
+   "name": "Channeler's Trident",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Spear",
+   "from": "1% from Channelers, best at the Duke's Archives",
+   "needs": "Str 16, Dex 16, Int 24",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:24-dukes-archives-trident)"
+  },
+  {
+   "id": "rare-1006000",
+   "name": "Silver Knight Spear",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Spear",
+   "from": "2% from spear Silver Knights, Anor Londo",
+   "needs": "Str 16, Dex 22",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-knights)"
+  },
+  {
+   "id": "rare-1051000",
+   "name": "Dragonslayer Spear",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Spear",
+   "from": "Forge: Soul of Ornstein with a spear",
+   "needs": "Str 24, Dex 24",
+   "weight": 10,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-1052000",
+   "name": "Moonlight Butterfly Horn",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Spear",
+   "from": "Forge: Soul of the Moonlight Butterfly with a spear",
+   "needs": "Str 12, Int 14",
+   "weight": 4,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-1101000",
+   "name": "Giant's Halberd",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Halberd",
+   "from": "Giant Blacksmith, 5,000 souls",
+   "needs": "Str 36, Dex 12",
+   "weight": 16,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-smith)"
+  },
+  {
+   "id": "rare-1105000",
+   "name": "Black Knight Halberd",
+   "firstSeen": "34-kiln-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Halberd",
+   "from": "20% from halberd Black Knights",
+   "needs": "Str 32, Dex 18",
+   "weight": 14,
+   "notes": "[Where it is on the route](step:34-kiln-knights-farm)"
+  },
+  {
+   "id": "rare-1151000",
+   "name": "Lifehunt Scythe",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Scythe",
+   "from": "Forge: Soul of Priscilla with a halberd, scythe or whip",
+   "needs": "Str 16, Dex 14",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-1203000",
+   "name": "Dragonslayer Greatbow",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Bow",
+   "from": "Out of the broken window, Anor Londo",
+   "needs": "Str 30, Dex 20",
+   "weight": 10,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-greatbow)"
+  },
+  {
+   "id": "rare-1205000",
+   "name": "Darkmoon Bow",
+   "firstSeen": "37-boss-weapons-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Bow",
+   "from": "Forge: Soul of Gwyndolin with a bow",
+   "needs": "Str 10, Dex 16, Fai 16",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:37-boss-weapons-1-forge)"
+  },
+  {
+   "id": "rare-1304000",
+   "name": "Tin Darkmoon Catalyst",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Catalyst",
+   "from": "Forge: Soul of Gwyndolin with a catalyst",
+   "needs": "Str 4, Fai 16",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-1411000",
+   "name": "Crystal Ring Shield",
+   "firstSeen": "46-boss-weapons-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Shield",
+   "from": "Forge: Soul of the Moonlight Butterfly with a shield",
+   "needs": "Str 10",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:46-boss-weapons-2-forge)"
+  },
+  {
+   "id": "rare-1456000",
+   "name": "Crest Shield",
+   "firstSeen": "08-asylum-return",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Beat Oscar on the return to the Undead Asylum",
+   "needs": "Str 10",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:08-asylum-return-oscar)"
+  },
+  {
+   "id": "rare-1457000",
+   "name": "Dragon Crest Shield",
+   "firstSeen": "10-quelaag",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "By the Undead Dragon, Valley of Drakes",
+   "needs": "Str 10",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:10-quelaag-nest)"
+  },
+  {
+   "id": "rare-1473000",
+   "name": "Silver Knight Shield",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Shield",
+   "from": "1% from any Silver Knight, Anor Londo",
+   "needs": "Str 14",
+   "weight": 5,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-knights)"
+  },
+  {
+   "id": "rare-1474000",
+   "name": "Black Knight Shield",
+   "firstSeen": "34-kiln-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Shield",
+   "from": "5% from any Black Knight",
+   "needs": "Str 16",
+   "weight": 6,
+   "notes": "[Where it is on the route](step:34-kiln-knights-farm)"
+  },
+  {
+   "id": "rare-1503000",
+   "name": "Stone Greatshield",
+   "firstSeen": "30-royal-wood",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Greatshield",
+   "from": "2% from stone knights in Darkroot",
+   "needs": "Str 38",
+   "weight": 20,
+   "notes": "[Where it is on the route](step:30-royal-wood-stone)"
+  },
+  {
+   "id": "rare-1505000",
+   "name": "Havel's Greatshield",
+   "firstSeen": "14-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatshield",
+   "from": "Hidden Havel room, Anor Londo",
+   "needs": "Str 50",
+   "weight": 26,
+   "notes": "[Where it is on the route](step:14-anor-londo-2-havel)"
+  },
+  {
+   "id": "rare-1507000",
+   "name": "Greatshield of Artorias",
+   "firstSeen": "50-knights-honor",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatshield",
+   "from": "Forge: Soul of Sif with a shield",
+   "needs": "Str 34",
+   "weight": 16,
+   "notes": "[Where it is on the route](step:50-knights-honor-forge)"
+  },
+  {
+   "id": "rare-9000000",
+   "name": "Effigy Shield",
+   "firstSeen": "20-tomb-of-giants",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Dead end past a hound, Tomb of the Giants",
+   "needs": "Str 10, Fai 16",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:20-tomb-of-giants-serpent-ring)"
+  },
+  {
+   "id": "rare-9001000",
+   "name": "Sanctus",
+   "firstSeen": "20-tomb-of-giants",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Beat Leeroy, Tomb of the Giants",
+   "needs": "Str 10, Fai 18",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:20-tomb-of-giants-leeroy)"
+  },
+  {
+   "id": "rare-9002000",
+   "name": "Bloodshield",
+   "firstSeen": "15-painted-world",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "On the dragon's bridge, Painted World",
+   "needs": "Str 10",
+   "weight": 3,
+   "notes": "[Where it is on the route](step:15-painted-world-upper)"
+  },
+  {
+   "id": "rare-9003000",
+   "name": "Black Iron Greatshield",
+   "firstSeen": "13-anor-londo-1",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "By the painting on the cathedral floor, Anor Londo",
+   "needs": "Str 34",
+   "weight": 16,
+   "notes": "[Where it is on the route](step:13-anor-londo-1-hall)"
+  }
+ ]
+}

@@ -1,0 +1,1070 @@
+{
+ "id": "spells",
+ "entries": [
+  {
+   "id": "spell-3000",
+   "name": "Soul Arrow",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A basic homing bolt",
+   "from": "Griggs, 1,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 30,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3010",
+   "name": "Great Soul Arrow",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Soul Arrow",
+   "from": "Griggs, 6,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 20,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3020",
+   "name": "Heavy Soul Arrow",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Slower to cast, hits harder and can stagger",
+   "from": "Griggs, 2,000 souls",
+   "needs": "Intelligence 12",
+   "uses": 12,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3030",
+   "name": "Great Heavy Soul Arrow",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "The strongest plain arrow, still slow",
+   "from": "Griggs, 8,000 souls",
+   "needs": "Intelligence 16",
+   "uses": 8,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3040",
+   "name": "Homing Soulmass",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Up to five orbs that wait by you, then chase the enemy",
+   "from": "Logan, or Griggs once Logan has left, 20,000 souls",
+   "needs": "Intelligence 18",
+   "uses": 10,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3050",
+   "name": "Homing Crystal Soulmass",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Homing Soulmass",
+   "from": "Logan at the Duke's Archives, 30,000 souls",
+   "needs": "Intelligence 24",
+   "uses": 10,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:24-dukes-archives-logan)"
+  },
+  {
+   "id": "spell-3060",
+   "name": "Soul Spear",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A heavy bolt that goes through targets",
+   "from": "Logan, or Griggs once Logan has left, 40,000 souls",
+   "needs": "Intelligence 36",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3070",
+   "name": "Crystal Soul Spear",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Soul Spear",
+   "from": "Logan at the Duke's Archives, 50,000 souls",
+   "needs": "Intelligence 44",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:24-dukes-archives-logan)"
+  },
+  {
+   "id": "spell-3100",
+   "name": "Magic Weapon",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Adds magic damage to your right-hand weapon for a while",
+   "from": "Griggs, 3,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 5,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3110",
+   "name": "Great Magic Weapon",
+   "firstSeen": "13-anor-londo-1",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Magic Weapon",
+   "from": "On the cathedral floor in Anor Londo, under the chandelier",
+   "needs": "Intelligence 15",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:13-anor-londo-1-hall)"
+  },
+  {
+   "id": "spell-3120",
+   "name": "Crystal Magic Weapon",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "The strongest magic weapon buff",
+   "from": "Logan at the Duke's Archives, 20,000 souls",
+   "needs": "Intelligence 25",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:24-dukes-archives-logan)"
+  },
+  {
+   "id": "spell-3300",
+   "name": "Magic Shield",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Your left-hand shield loses less stamina when it blocks",
+   "from": "Griggs, 3,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 5,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3310",
+   "name": "Strong Magic Shield",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Magic Shield",
+   "from": "Chest reached by the turning stairs, Duke's Archives",
+   "needs": "Intelligence 15",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:24-dukes-archives-stairs)"
+  },
+  {
+   "id": "spell-3400",
+   "name": "Hidden Weapon",
+   "firstSeen": "11-forest-hunt",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Makes your right-hand weapon invisible",
+   "from": "Dusk or Elizabeth, 2,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:11-forest-hunt-spells)"
+  },
+  {
+   "id": "spell-3410",
+   "name": "Hidden Body",
+   "firstSeen": "11-forest-hunt",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Makes you hard to see",
+   "from": "Dusk or Elizabeth, 2,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:11-forest-hunt-spells)"
+  },
+  {
+   "id": "spell-3500",
+   "name": "Cast Light",
+   "firstSeen": "11-forest-hunt",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A light that follows you",
+   "from": "Dusk or Elizabeth, 1,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:11-forest-hunt-spells)"
+  },
+  {
+   "id": "spell-3510",
+   "name": "Hush",
+   "firstSeen": "12-sens-fortress",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Your movement makes no sound",
+   "from": "Room off the planks in Sen's Fortress",
+   "needs": "Intelligence 15",
+   "uses": 6,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:12-sens-fortress-stairs)"
+  },
+  {
+   "id": "spell-3520",
+   "name": "Aural Decoy",
+   "firstSeen": "29-spell-shopping",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A distant noise that lures enemies",
+   "from": "Griggs, 1,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 20,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:29-spell-shopping-griggs)"
+  },
+  {
+   "id": "spell-3530",
+   "name": "Repair",
+   "firstSeen": "11-forest-hunt",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Repairs the gear you are wearing",
+   "from": "Dusk or Elizabeth, 10,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:11-forest-hunt-spells)"
+  },
+  {
+   "id": "spell-3540",
+   "name": "Fall Control",
+   "firstSeen": "29-spell-shopping",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "No damage or noise from falls that would not kill you",
+   "from": "Griggs, 1,500 souls",
+   "needs": "Intelligence 15",
+   "uses": 10,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:29-spell-shopping-griggs)"
+  },
+  {
+   "id": "spell-3550",
+   "name": "Chameleon",
+   "firstSeen": "11-forest-hunt",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Turns you into a piece of scenery",
+   "from": "Dusk or Elizabeth, 3,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 11,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:11-forest-hunt-spells)"
+  },
+  {
+   "id": "spell-3600",
+   "name": "Resist Curse",
+   "firstSeen": "17-new-londo",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Lowers curse build-up; does not cure a curse",
+   "from": "Ingward in New Londo, 5,000 souls",
+   "needs": "Intelligence 16",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:17-new-londo-ingward)"
+  },
+  {
+   "id": "spell-3610",
+   "name": "Remedy",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Clears poison and toxic, and lowers bleed build-up",
+   "from": "Platforms by the lift in Blighttown's swamp",
+   "needs": "Intelligence 16",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:09-blighttown-lift)"
+  },
+  {
+   "id": "spell-3700",
+   "name": "White Dragon Breath",
+   "firstSeen": "25-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A line of crystal along the ground",
+   "from": "Logan, once he turns hostile at the Duke's Archives",
+   "needs": "Intelligence 50",
+   "uses": 20,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:25-seath-logan)"
+  },
+  {
+   "id": "spell-3710",
+   "name": "Dark Orb",
+   "firstSeen": "31-township",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A dark bolt, mostly physical damage",
+   "from": "Chest in the sorcerers' basement, Oolacile Township",
+   "needs": "Intelligence 16",
+   "uses": 12,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:31-township-orb)"
+  },
+  {
+   "id": "spell-3720",
+   "name": "Dark Bead",
+   "firstSeen": "32-manus",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A close-range spray of dark orbs",
+   "from": "Corpse near the start of the Chasm",
+   "needs": "Intelligence 16",
+   "uses": 6,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:32-manus-bead)"
+  },
+  {
+   "id": "spell-3730",
+   "name": "Dark Fog",
+   "firstSeen": "31-township",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A cloud that poisons",
+   "from": "Hanging corpse in Oolacile Township",
+   "needs": "Intelligence 18",
+   "uses": 2,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:31-township-fog)"
+  },
+  {
+   "id": "spell-3740",
+   "name": "Pursuers",
+   "firstSeen": "32-manus",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Slow dark orbs that chase hard",
+   "from": "Trade the Soul of Manus to Snuggly",
+   "needs": "Intelligence 32",
+   "uses": 3,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:32-manus-pursuers)"
+  },
+  {
+   "id": "spell-4000",
+   "name": "Fireball",
+   "firstSeen": "07-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A thrown fireball",
+   "from": "Laurentius or Quelana, 800 souls",
+   "needs": "None",
+   "uses": 8,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:07-depths-upgrade)"
+  },
+  {
+   "id": "spell-4010",
+   "name": "Fire Orb",
+   "firstSeen": "29-spell-shopping",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A bigger fireball",
+   "from": "Laurentius or Quelana, 8,000 souls",
+   "needs": "None",
+   "uses": 6,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:29-spell-shopping-tempest)"
+  },
+  {
+   "id": "spell-4020",
+   "name": "Great Fireball",
+   "firstSeen": "27-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "The biggest plain fireball",
+   "from": "Quelana, 20,000 souls",
+   "needs": "None",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:27-demon-ruins-quelana)"
+  },
+  {
+   "id": "spell-4030",
+   "name": "Firestorm",
+   "firstSeen": "27-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Random pillars of fire around you",
+   "from": "Quelana, 30,000 souls",
+   "needs": "None",
+   "uses": 20,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:27-demon-ruins-quelana)"
+  },
+  {
+   "id": "spell-4040",
+   "name": "Fire Tempest",
+   "firstSeen": "29-spell-shopping",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stronger Firestorm",
+   "from": "Gift from Quelana after the Bed of Chaos",
+   "needs": "None",
+   "uses": 20,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:29-spell-shopping-tempest)"
+  },
+  {
+   "id": "spell-4050",
+   "name": "Fire Surge",
+   "firstSeen": "15-painted-world",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stream of fire you can walk with",
+   "from": "Bloated Undead in the Painted World's tunnels",
+   "needs": "None",
+   "uses": 80,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:15-painted-world-tunnels)"
+  },
+  {
+   "id": "spell-4060",
+   "name": "Fire Whip",
+   "firstSeen": "27-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A sweeping whip of fire",
+   "from": "Quelana, 10,000 souls",
+   "needs": "None",
+   "uses": 80,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:27-demon-ruins-quelana)"
+  },
+  {
+   "id": "spell-4100",
+   "name": "Combustion",
+   "firstSeen": "07-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A burst of fire at arm's length",
+   "from": "Laurentius or Quelana, 500 souls",
+   "needs": "None",
+   "uses": 16,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:07-depths-upgrade)"
+  },
+  {
+   "id": "spell-4110",
+   "name": "Great Combustion",
+   "firstSeen": "27-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stronger Combustion",
+   "from": "Quelana, 5,000 souls",
+   "needs": "None",
+   "uses": 8,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:27-demon-ruins-quelana)"
+  },
+  {
+   "id": "spell-4200",
+   "name": "Poison Mist",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A cloud that poisons",
+   "from": "Behind the swamp's outer wall in Blighttown, or Eingyi for 10,000 souls",
+   "needs": "None",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:09-blighttown-sweep)"
+  },
+  {
+   "id": "spell-4210",
+   "name": "Toxic Mist",
+   "firstSeen": "10-quelaag",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A cloud that causes toxic",
+   "from": "Eingyi, 25,000 souls, once you carry an egg",
+   "needs": "None",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:10-quelaag-mist)"
+  },
+  {
+   "id": "spell-4220",
+   "name": "Acid Surge",
+   "firstSeen": "15-painted-world",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A cloud that eats weapon and armour durability",
+   "from": "Corpse field in the Painted World",
+   "needs": "None",
+   "uses": 2,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:15-painted-world-jeremiah)"
+  },
+  {
+   "id": "spell-4300",
+   "name": "Iron Flesh",
+   "firstSeen": "07-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Large defence boost, but you cannot run or roll",
+   "from": "Laurentius, 2,000 souls",
+   "needs": "None",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:07-depths-upgrade)"
+  },
+  {
+   "id": "spell-4310",
+   "name": "Flash Sweat",
+   "firstSeen": "07-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Cuts fire damage for a while",
+   "from": "Laurentius, 2,000 souls",
+   "needs": "None",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:07-depths-upgrade)"
+  },
+  {
+   "id": "spell-4360",
+   "name": "Undead Rapport",
+   "firstSeen": "27-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Turns some hollows to your side for a while",
+   "from": "Quelana, 10,000 souls",
+   "needs": "None",
+   "uses": 7,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:27-demon-ruins-quelana)"
+  },
+  {
+   "id": "spell-4400",
+   "name": "Power Within",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "More damage dealt while your health drains",
+   "from": "By the parasitic wall hugger in Blighttown",
+   "needs": "None",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:09-blighttown-power)"
+  },
+  {
+   "id": "spell-4500",
+   "name": "Great Chaos Fireball",
+   "firstSeen": "10-quelaag",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A huge fireball that leaves lava",
+   "from": "Gift for joining the Chaos Servants",
+   "needs": "None",
+   "uses": 4,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:10-quelaag-covenant)"
+  },
+  {
+   "id": "spell-4510",
+   "name": "Chaos Storm",
+   "firstSeen": "27-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Pillars of fire that leave lava",
+   "from": "Gift for offering 30 Humanity to the Chaos Servants",
+   "needs": "None",
+   "uses": 20,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:27-demon-ruins-solaire)"
+  },
+  {
+   "id": "spell-4520",
+   "name": "Chaos Fire Whip",
+   "firstSeen": "28-lost-izalith",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A fire whip that leaves lava",
+   "from": "Chest past the boss fog in Lost Izalith",
+   "needs": "None",
+   "uses": 80,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:28-lost-izalith-whip)"
+  },
+  {
+   "id": "spell-4530",
+   "name": "Black Flame",
+   "firstSeen": "32-manus",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A dark burst that breaks blocks",
+   "from": "Side path in the Chasm of the Abyss",
+   "needs": "None",
+   "uses": 8,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:32-manus-flame)"
+  },
+  {
+   "id": "spell-5000",
+   "name": "Heal",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A small heal",
+   "from": "Rhea, 1,000 souls, or Petrus, 4,000",
+   "needs": "Faith 12",
+   "uses": 5,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5010",
+   "name": "Great Heal",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A large heal",
+   "from": "Rhea only, 10,000 souls",
+   "needs": "Faith 24",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5020",
+   "name": "Great Heal Excerpt",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "One large heal, for less Faith",
+   "from": "Rhea, 2,000 souls, or Petrus, 10,000",
+   "needs": "Faith 14",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5030",
+   "name": "Soothing Sunlight",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A large heal for you and nearby allies",
+   "from": "Crying Pisaca in the Duke's Archives",
+   "needs": "Faith 48",
+   "uses": 3,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:24-dukes-archives-pisaca)"
+  },
+  {
+   "id": "spell-5040",
+   "name": "Replenishment",
+   "firstSeen": "20-tomb-of-giants",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Slow healing over time",
+   "from": "Gift from Rhea in the Tomb of the Giants",
+   "needs": "Faith 16",
+   "uses": 2,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:20-tomb-of-giants-rhea)"
+  },
+  {
+   "id": "spell-5050",
+   "name": "Bountiful Sunlight",
+   "firstSeen": "24-dukes-archives",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Slow healing for you and nearby allies",
+   "from": "Crying Pisaca in the Duke's Archives",
+   "needs": "Faith 36",
+   "uses": 2,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:24-dukes-archives-pisaca)"
+  },
+  {
+   "id": "spell-5100",
+   "name": "Gravelord Sword Dance",
+   "firstSeen": "19-catacombs",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Bone swords rise around you",
+   "from": "Gift for joining the Gravelord Servants",
+   "needs": "None",
+   "uses": 40,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:19-catacombs-gravelord)"
+  },
+  {
+   "id": "spell-5110",
+   "name": "Gravelord Greatsword Dance",
+   "firstSeen": "43-ng1-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A stronger Sword Dance",
+   "from": "Gift for offering ten Eyes of Death to Nito",
+   "needs": "None",
+   "uses": 40,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:43-ng1-nito-offer)"
+  },
+  {
+   "id": "spell-5210",
+   "name": "Homeward",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Returns you to your last bonfire",
+   "from": "Rhea, 1,000 souls, or Petrus, 8,000",
+   "needs": "Faith 18",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5300",
+   "name": "Force",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A shockwave that pushes; no damage",
+   "from": "Rhea, 1,000 souls, or Petrus, 4,000",
+   "needs": "Faith 12",
+   "uses": 21,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5310",
+   "name": "Wrath of the Gods",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A powerful shockwave around you",
+   "from": "Rhea only, 10,000 souls",
+   "needs": "Faith 28",
+   "uses": 3,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5320",
+   "name": "Emit Force",
+   "firstSeen": "16-ornstein-smough",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A shockwave you can throw",
+   "from": "Gift from Siegmeyer at Firelink Shrine",
+   "needs": "Faith 18",
+   "uses": 6,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:16-ornstein-smough-siegmeyer)"
+  },
+  {
+   "id": "spell-5400",
+   "name": "Seek Guidance",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Shows more online messages; no use offline",
+   "from": "Rhea, 500 souls, or Petrus, 2,000",
+   "needs": "Faith 12",
+   "uses": 5,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5500",
+   "name": "Lightning Spear",
+   "firstSeen": "29-spell-shopping",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A thrown bolt of lightning",
+   "from": "Gift for joining the Warriors of Sunlight",
+   "needs": "Faith 20",
+   "uses": 10,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:29-spell-shopping-sunlight)"
+  },
+  {
+   "id": "spell-5510",
+   "name": "Great Lightning Spear",
+   "firstSeen": "51-the-dark-soul",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A stronger Lightning Spear",
+   "from": "Gift for offering ten Sunlight Medals",
+   "needs": "Faith 30",
+   "uses": 10,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:51-the-dark-soul-offer)"
+  },
+  {
+   "id": "spell-5520",
+   "name": "Sunlight Spear",
+   "firstSeen": "51-the-dark-soul",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "The strongest lightning bolt",
+   "from": "Offer the Soul of Gwyn at the Sunlight Altar, after 10 Sunlight Medals",
+   "needs": "Faith 50",
+   "uses": 5,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:51-the-dark-soul-offer)"
+  },
+  {
+   "id": "spell-5600",
+   "name": "Magic Barrier",
+   "firstSeen": "21-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Raises magic defence for a while",
+   "from": "Rhea only, 6,000 souls",
+   "needs": "Faith 14",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:21-nito-rhea)"
+  },
+  {
+   "id": "spell-5610",
+   "name": "Great Magic Barrier",
+   "firstSeen": "22-ash-lake",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A stronger Magic Barrier",
+   "from": "Inside the big tree at Ash Lake",
+   "needs": "Faith 24",
+   "uses": 2,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:22-ash-lake-barrier)"
+  },
+  {
+   "id": "spell-5700",
+   "name": "Karmic Justice",
+   "firstSeen": "29-spell-shopping",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Answers a run of hits with a shockwave",
+   "from": "Oswald, 40,000 souls",
+   "needs": "Faith 20",
+   "uses": 4,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:29-spell-shopping-oswald)"
+  },
+  {
+   "id": "spell-5800",
+   "name": "Tranquil Walk of Peace",
+   "firstSeen": "19-catacombs",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Slows everything near you",
+   "from": "Behind a breakable wall in the Catacombs",
+   "needs": "Faith 18",
+   "uses": 5,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:19-catacombs-ring)"
+  },
+  {
+   "id": "spell-5810",
+   "name": "Vow of Silence",
+   "firstSeen": "15-painted-world",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Stops spells near you",
+   "from": "Top of the annex tower, Painted World",
+   "needs": "Faith 30",
+   "uses": 2,
+   "slots": 2,
+   "notes": "[Where it is on the route](step:15-painted-world-annex)"
+  },
+  {
+   "id": "spell-5900",
+   "name": "Sunlight Blade",
+   "firstSeen": "26-souvenirs-2",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Adds strong lightning to your right-hand weapon",
+   "from": "Chest beyond Gwyndolin's chamber",
+   "needs": "Faith 30",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:26-souvenirs-2-chest)"
+  },
+  {
+   "id": "spell-5910",
+   "name": "Darkmoon Blade",
+   "firstSeen": "26-souvenirs-2",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Adds strong magic to your right-hand weapon",
+   "from": "Gift for offering ten Souvenirs of Reprisal",
+   "needs": "Faith 30",
+   "uses": 1,
+   "slots": 1,
+   "notes": "[Where it is on the route](step:26-souvenirs-2-blade)"
+  }
+ ]
+}
