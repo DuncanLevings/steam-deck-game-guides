@@ -1,0 +1,6 @@
+# Research state — Pokémon Photonic Sun
+
+- 2026-12-26 · Placeholder created from the [guide slate](../../../../docs/research/pokemon-guide-slate.md). No research done. Owner intake is pending.
+- Choose the Rebalanced or Standard version.
+- Coverage, route ordering, time estimates and Steam Deck compatibility remain open.
+- [Intake](../intake.md) · [Sources](../sources.md)

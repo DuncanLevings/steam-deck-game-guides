@@ -4,7 +4,7 @@
   "title": "Ratchet & Clank Future: A Crack in Time",
   "series": "ratchet-and-clank",
   "platform": "ps3",
-  "edition": "PS3 original",
+  "edition": "PS3 disc, USA BCUS98124, with update 01.20",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -14,28 +14,72 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Hard for the story, Hardcore for Challenge Mode",
+    "notes": "Hard is the hardest setting at a new game. Hardcore unlocks after the first clear and is used for the Challenge Mode run."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "rpcs3-framerate-unlock",
-      "name": "RPCS3 frame-rate unlock",
-      "summary": "Optional frame-rate patch showcased by RPCS3. Sustained performance on Deck needs testing.",
-      "url": "https://www.youtube.com/watch?v=MXHfGzEDzI",
-      "changes": [
-        "qol"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "cover": "media/cover.jpg",
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-great-clock-sector-one",
+    "02-quantos",
+    "03-vorselon-warship",
+    "04-phylax-sector",
+    "05-great-clock-sector-two",
+    "06-torren-iv",
+    "07-terachnos",
+    "08-vela-sector",
+    "09-great-clock-sector-three",
+    "10-lumos",
+    "11-battleplex-bronze-silver",
+    "12-battleplex-gold",
+    "13-zanifar",
+    "14-vorselon-rescue",
+    "15-korthos-sector",
+    "16-great-clock-sector-four",
+    "17-vapedia",
+    "18-battleplex-raritanium",
+    "19-bernilius-sector",
+    "20-nefarious-station",
+    "21-morklon",
+    "22-corvus-sector",
+    "23-nefarious-showdown",
+    "24-great-clock-bonus",
+    "25-orvus-chamber",
+    "26-vorselon-and-museum",
+    "27-skill-points-and-arcade",
+    "28-cm-quantos",
+    "29-cm-phylax-torren",
+    "30-cm-terachnos-lumos",
+    "31-cm-battleplex",
+    "32-cm-zanifar-korthos",
+    "33-cm-vapedia-morklon",
+    "34-cm-finale",
+    "35-cm-farm-1",
+    "36-cm-farm-2",
+    "37-cm-farm-3",
+    "38-cm-farm-4",
+    "39-cm-farm-5",
+    "40-cm-farm-6",
+    "41-platinum"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-health-and-armour",
+    "04-weapons",
+    "05-constructo",
+    "06-gadgets",
+    "07-clank",
+    "08-aphelion",
+    "09-collectibles",
+    "10-ryno",
+    "11-battleplex",
+    "12-skill-points",
+    "13-difficulty-and-challenge-mode",
+    "14-post-game"
   ]
 }

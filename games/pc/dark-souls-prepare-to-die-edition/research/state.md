@@ -7,3 +7,5 @@
 - Files: data.md, device-compat.md, mods.md, stages.md, systems.md, missables.md, difficulty.md, rates.md, endgame.md, route-plan.md, build-candidates.md, phase-notes/, build-notes/
 - Open: only Deck and mod tests, which need the owner's Deck (to-confirm.md); 16 soul pickups without an exact place (gate.md)
 - Next: separate version packs for Daughters of Ash and Prepare to Die Again, then Dark Souls II, then Dark Souls III
+
+- **To add (owner, 2026-12-26):** three more builds, shared by every Dark Souls 1 version: Lord's Blade, Heir of Izalith, Dragonbreaker. Runeblade is exclusive to Daughters of Ash. Gear for this version: ../../dark-souls-daughters-of-ash/research/builds.md

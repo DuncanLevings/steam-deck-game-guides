@@ -1,0 +1,2186 @@
+{
+ "00-setup": [
+  {
+   "id": "00-setup-switch-between-the-game-and-this-guide",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-add-the-game-and-update-to-azahar",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-install-the-extra-maps-and-check-that-they-show",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-set-the-two-screens-and-the-swap-button",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-set-the-picture-and-lock-out-save-states",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-add-the-mod-files",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "mod only",
+   "items": []
+  },
+  {
+   "id": "00-setup-practise-a-save-and-a-soft-reset",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-test-the-first-battle",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "00-setup-learn-how-to-keep-the-turn-count",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "original only",
+   "items": []
+  }
+ ],
+ "001-prologue": [
+  {
+   "id": "001-prologue-start-the-file-on-hard-and-classic",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "001-prologue-win-the-first-battle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-maiden-victory",
+    "char-alm"
+   ]
+  },
+  {
+   "id": "001-prologue-collect-everything-in-ram-village",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "001-prologue-take-all-four-friends-and-lukas",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-lukas",
+    "char-gray",
+    "char-tobin",
+    "char-kliff",
+    "char-faye"
+   ]
+  },
+  {
+   "id": "001-prologue-accept-the-village-quests",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "002-ram-woods": [
+  {
+   "id": "002-ram-woods-clear-ram-woods",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-terrain-pro"
+   ]
+  },
+  {
+   "id": "002-ram-woods-read-the-first-base-conversations",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "002-ram-woods-clear-fleecers-forest",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "002-ram-woods-retreat-once-on-purpose",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-strategic-retreat"
+   ]
+  }
+ ],
+ "003-thieves-shrine": [
+  {
+   "id": "003-thieves-shrine-explore-the-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "003-thieves-shrine-beat-the-boss",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "003-thieves-shrine-talk-to-silque",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-silque"
+   ]
+  },
+  {
+   "id": "003-thieves-shrine-change-the-villagers-classes",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "003-thieves-shrine-use-the-springs",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "003-thieves-shrine-finish-the-sommelier",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-02-the-sommelier"
+   ]
+  }
+ ],
+ "004-ram-valley": [
+  {
+   "id": "004-ram-valley-clear-ram-valley",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "004-ram-valley-learn-the-first-combat-arts",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-combat-artist"
+   ]
+  }
+ ],
+ "005-southern-outpost": [
+  {
+   "id": "005-southern-outpost-clear-the-outpost",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "005-southern-outpost-collect-the-lightning-sword-and-free-clair",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-clair"
+   ]
+  }
+ ],
+ "006-southern-zofia": [
+  {
+   "id": "006-southern-zofia-clear-southern-zofia-1",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "006-southern-zofia-read-the-second-base-conversations",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "006-southern-zofia-clear-southern-zofia-2",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "007-deliverance-hideout": [
+  {
+   "id": "007-deliverance-hideout-meet-the-deliverance",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-clive",
+    "char-forsyth",
+    "char-python"
+   ]
+  },
+  {
+   "id": "007-deliverance-hideout-collect-items-and-use-the-springs",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "007-deliverance-hideout-change-classes-for-the-gate",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "008-zofia-gate": [
+  {
+   "id": "008-zofia-gate-prepare-for-the-gate",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "008-zofia-gate-win-the-battle-and-take-the-dracoshield",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable, original only",
+   "items": [
+    "item-dracoshield"
+   ]
+  },
+  {
+   "id": "008-zofia-gate-win-the-battle-against-slayde",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "mod only",
+   "items": [
+    "item-dracoshield"
+   ]
+  }
+ ],
+ "009-zofia-castle": [
+  {
+   "id": "009-zofia-castle-collect-the-castle-leave-the-steel-lance",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "009-zofia-castle-finish-the-wages-of-sin",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-21-the-wages-of-sin"
+   ]
+  },
+  {
+   "id": "009-zofia-castle-last-check-before-act-2",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "010-novis": [
+  {
+   "id": "010-novis-take-mae-boey-and-genny",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-celica",
+    "char-mae",
+    "char-boey",
+    "char-genny"
+   ]
+  },
+  {
+   "id": "010-novis-accept-peace-for-the-departed",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "010-novis-collect-the-priory-and-use-its-springs",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "cog-novis-priory"
+   ]
+  },
+  {
+   "id": "010-novis-clear-novis-cemetery",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "010-novis-finish-peace-for-the-departed",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-22-peace-for-the-departed"
+   ]
+  }
+ ],
+ "011-seaways-1": [
+  {
+   "id": "011-seaways-1-hire-saber",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-saber"
+   ]
+  },
+  {
+   "id": "011-seaways-1-make-a-medicinal-syrup",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-14-secret-menu"
+   ]
+  },
+  {
+   "id": "011-seaways-1-clear-seaway-1",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "011-seaways-1-clear-seaway-2",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "012-pirate-throne": [
+  {
+   "id": "012-pirate-throne-win-with-all-three-allies-alive",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "012-pirate-throne-ask-all-three-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-valbar",
+    "char-kamui",
+    "char-leon"
+   ]
+  },
+  {
+   "id": "012-pirate-throne-collect-the-hideout",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "cog-pirate-throne"
+   ]
+  }
+ ],
+ "013-seaway-3": [
+  {
+   "id": "013-seaway-3-clear-seaway-3",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "013-seaway-3-win-the-beast-hunt",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-shrine-keeper"
+   ]
+  }
+ ],
+ "014-seabound-shrine": [
+  {
+   "id": "014-seabound-shrine-explore-the-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": [
+    "item-blessed-sword",
+    "prism-01"
+   ]
+  },
+  {
+   "id": "014-seabound-shrine-collect-coral-fragments",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": []
+  },
+  {
+   "id": "014-seabound-shrine-finish-the-famished-fisherman",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": [
+    "q-35-the-famished-fisherman"
+   ]
+  },
+  {
+   "id": "014-seabound-shrine-use-the-springs-and-change-classes",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": []
+  }
+ ],
+ "015-seaways-4": [
+  {
+   "id": "015-seaways-4-clear-seaway-4",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "015-seaways-4-clear-seaway-5",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "016-zofia-harbor": [
+  {
+   "id": "016-zofia-harbor-collect-the-harbor",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "016-zofia-harbor-finish-corraling-coral",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable, original only",
+   "items": [
+    "q-11-corraling-coral"
+   ]
+  },
+  {
+   "id": "016-zofia-harbor-win-at-zofia-castle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-zofias-champion"
+   ]
+  },
+  {
+   "id": "016-zofia-harbor-last-check-before-act-3",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "017-zofian-coast": [
+  {
+   "id": "017-zofian-coast-win-with-both-sisters-alive",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "017-zofian-coast-ask-palla-and-catria-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-palla",
+    "char-catria"
+   ]
+  },
+  {
+   "id": "017-zofian-coast-hand-in-the-coral-if-it-is-still-open",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable, original only",
+   "items": []
+  }
+ ],
+ "018-mountain-village": [
+  {
+   "id": "018-mountain-village-clear-mountain-graveyard",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "018-mountain-village-ask-atlas-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-atlas"
+   ]
+  },
+  {
+   "id": "018-mountain-village-finish-a-dried-delicacy-and-chopped",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-05-a-dried-delicacy",
+    "q-32-chopped"
+   ]
+  },
+  {
+   "id": "018-mountain-village-accept-in-search-of-a-son",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "018-mountain-village-forge-one-weapon",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-craftsmanship"
+   ]
+  }
+ ],
+ "019-desert-stronghold": [
+  {
+   "id": "019-desert-stronghold-win-the-battle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "019-desert-stronghold-free-jesse-and-take-the-rion-shield",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-jesse",
+    "item-rion-shield"
+   ]
+  },
+  {
+   "id": "019-desert-stronghold-start-memories-of-a-father",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "019-desert-stronghold-send-the-rion-shield-to-alm",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "020-levels-1": [
+  {
+   "id": "020-levels-1-open-the-free-gifts",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "dlc-milas-bounty-1-to-5"
+   ]
+  },
+  {
+   "id": "020-levels-1-recruit-emma-and-randal-with-celica",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "char-emma",
+    "char-randal",
+    "dlc-cipher-legends-i"
+   ]
+  },
+  {
+   "id": "020-levels-1-recruit-yuzu-and-shade-with-alm",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "char-yuzu",
+    "char-shade",
+    "dlc-cipher-legends-ii"
+   ]
+  },
+  {
+   "id": "020-levels-1-level-on-band-of-bandages",
+   "kind": "grind",
+   "priority": "recommended",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "dlc-band-of-bandages"
+   ]
+  },
+  {
+   "id": "020-levels-1-move-everyone-to-the-second-class",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "021-seabound-shrine-late": [
+  {
+   "id": "021-seabound-shrine-late-explore-the-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "item-blessed-sword",
+    "prism-01"
+   ]
+  },
+  {
+   "id": "021-seabound-shrine-late-collect-five-coral-fragments-and-finish-corraling-coral",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable, whole phase mod:lunatic",
+   "items": [
+    "q-11-corraling-coral"
+   ]
+  },
+  {
+   "id": "021-seabound-shrine-late-finish-the-famished-fisherman",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "q-35-the-famished-fisherman"
+   ]
+  },
+  {
+   "id": "021-seabound-shrine-late-use-the-springs-and-change-classes",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "022-northern-zofia": [
+  {
+   "id": "022-northern-zofia-collect-memory-prism-8-and-the-castle-quests",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-08",
+    "q-24-taken-treasure-desaixs-vault"
+   ]
+  },
+  {
+   "id": "022-northern-zofia-clear-northern-zofia",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "022-northern-zofia-clear-zofia-forest-1",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "023-forest-village": [
+  {
+   "id": "023-forest-village-clear-forest-crossroads",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "023-forest-village-ask-luthier-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-luthier"
+   ]
+  },
+  {
+   "id": "023-forest-village-collect-the-village-and-forge",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-09"
+   ]
+  },
+  {
+   "id": "023-forest-village-accept-goylenapped",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "024-desaix-fortress": [
+  {
+   "id": "024-desaix-fortress-win-with-mathilda-alive",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "024-desaix-fortress-ask-mathilda-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-mathilda"
+   ]
+  },
+  {
+   "id": "024-desaix-fortress-collect-the-royal-sword-and-the-treasury",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "item-royal-sword",
+    "cog-desaixs-fortress"
+   ]
+  },
+  {
+   "id": "024-desaix-fortress-buy-the-ring-from-alessio",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "q-12-a-bargain-bauble"
+   ]
+  }
+ ],
+ "025-hideout-return": [
+  {
+   "id": "025-hideout-return-finish-one-mans-trash-and-take-the-lima-armlet",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-16-one-mans-trash",
+    "item-lima-armlet"
+   ]
+  },
+  {
+   "id": "025-hideout-return-finish-a-royal-requiem-and-take-the-royal-shield",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-20-a-royal-requiem",
+    "item-royal-shield"
+   ]
+  },
+  {
+   "id": "025-hideout-return-finish-grand-duke-of-dairy",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-03-grand-duke-of-dairy"
+   ]
+  }
+ ],
+ "026-sylvan-shrine": [
+  {
+   "id": "026-sylvan-shrine-clear-zofia-forest-2",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "026-sylvan-shrine-explore-sylvan-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "026-sylvan-shrine-finish-goylenapped",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-26-goylenapped",
+    "item-blessed-lance"
+   ]
+  },
+  {
+   "id": "026-sylvan-shrine-read-the-note-in-the-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "026-sylvan-shrine-trade-for-gifts-with-the-girl",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-30-craving-cute"
+   ]
+  }
+ ],
+ "027-sluice-gate": [
+  {
+   "id": "027-sluice-gate-clear-forest-northside",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "027-sluice-gate-win-without-defeating-delthea",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "027-sluice-gate-ask-delthea-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-delthea"
+   ]
+  },
+  {
+   "id": "027-sluice-gate-leave-the-keeper-alone-for-now",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "028-desert-north": [
+  {
+   "id": "028-desert-north-win-against-deen",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable, whole phase vanilla",
+   "items": []
+  }
+ ],
+ "029-desert-south": [
+  {
+   "id": "029-desert-south-win-against-sonya",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable, whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "030-grieths-citadel": [
+  {
+   "id": "030-grieths-citadel-prepare-with-atlas-already-spoken-to",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "030-grieths-citadel-win-the-battle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "031-citadel-interior": [
+  {
+   "id": "031-citadel-interior-see-atlass-scene-free-est-open-irmas-cell",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-est"
+   ]
+  },
+  {
+   "id": "031-citadel-interior-recruit-the-desert-leader-who-remains",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-sonya-or-deen"
+   ]
+  },
+  {
+   "id": "031-citadel-interior-collect-the-citadel",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-06"
+   ]
+  },
+  {
+   "id": "031-citadel-interior-finish-the-merchant-of-death",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "q-13-the-merchant-of-death"
+   ]
+  },
+  {
+   "id": "031-citadel-interior-finish-grieths-vault-sweet-treats-and-the-graveyard-quests",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-25-taken-treasure-grieths-vault",
+    "q-04-sweet-treats",
+    "q-29-memories-of-a-father",
+    "q-33-the-stolen-icon"
+   ]
+  }
+ ],
+ "032-dragon-shrine": [
+  {
+   "id": "032-dragon-shrine-clear-valley-approach",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "032-dragon-shrine-explore-dragon-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "cog-dragon-shrine"
+   ]
+  },
+  {
+   "id": "032-dragon-shrine-finish-in-search-of-a-son",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-28-in-search-of-a-son"
+   ]
+  },
+  {
+   "id": "032-dragon-shrine-change-classes",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "033-temple-of-mila": [
+  {
+   "id": "033-temple-of-mila-win-the-battle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-temple-liberator"
+   ]
+  },
+  {
+   "id": "033-temple-of-mila-collect-the-temple-and-open-the-sluice",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "cog-temple-of-mila-entrance",
+    "cog-temple-of-mila-control-room",
+    "item-beloved-zofia"
+   ]
+  },
+  {
+   "id": "033-temple-of-mila-finish-mythic-medicine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-31-mythic-medicine"
+   ]
+  }
+ ],
+ "034-act-3-sweep": [
+  {
+   "id": "034-act-3-sweep-check-the-closing-list",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "034-act-3-sweep-catch-up-with-one-run-of-band-of-bandages",
+   "kind": "grind",
+   "priority": "optional",
+   "flags": "original only",
+   "items": []
+  },
+  {
+   "id": "034-act-3-sweep-write-down-the-turn-count",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "original only",
+   "items": []
+  },
+  {
+   "id": "034-act-3-sweep-talk-to-the-keeper",
+   "kind": "story",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "035-levels-2": [
+  {
+   "id": "035-levels-2-level-on-lords-of-the-grave-with-celica",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": [
+    "dlc-lords-of-the-grave"
+   ]
+  },
+  {
+   "id": "035-levels-2-level-on-lords-of-the-grave-with-alm",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "036-dead-mans-mire": [
+  {
+   "id": "036-dead-mans-mire-ask-nomah-to-join-and-collect-the-basement",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-nomah"
+   ]
+  },
+  {
+   "id": "036-dead-mans-mire-finish-the-clumsy-cleric",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-19-the-clumsy-cleric"
+   ]
+  },
+  {
+   "id": "036-dead-mans-mire-clear-dead-mans-mire",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "037-dolth-keep": [
+  {
+   "id": "037-dolth-keep-clear-mire-boneyard",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "037-dolth-keep-win-at-dolth-keep",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-conrad"
+   ]
+  },
+  {
+   "id": "037-dolth-keep-cross-the-keep",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "038-sages-hamlet": [
+  {
+   "id": "038-sages-hamlet-cross-lost-treescape",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "038-sages-hamlet-meet-halcyon",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "038-sages-hamlet-collect-the-hamlet",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-05"
+   ]
+  },
+  {
+   "id": "038-sages-hamlet-start-do-you-ear-what-i-ear",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "039-border": [
+  {
+   "id": "039-border-win-at-the-border",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "040-rigel-forest": [
+  {
+   "id": "040-rigel-forest-clear-rigel-forest",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "041-fear-mountain": [
+  {
+   "id": "041-fear-mountain-clear-fear-mountain",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "042-fear-mountain-shrine": [
+  {
+   "id": "042-fear-mountain-shrine-explore-the-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "cog-fear-mountain-shrine",
+    "item-hexlock-shield",
+    "item-dumas-lance"
+   ]
+  },
+  {
+   "id": "042-fear-mountain-shrine-take-the-blessed-shield",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "item-blessed-shield"
+   ]
+  },
+  {
+   "id": "042-fear-mountain-shrine-change-alm-to-hero-and-the-others-too",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "043-levels-3": [
+  {
+   "id": "043-levels-3-level-alms-army",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  },
+  {
+   "id": "043-levels-3-level-celicas-army",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "044-nuibabas-abode": [
+  {
+   "id": "044-nuibabas-abode-win-against-nuibaba",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "044-nuibabas-abode-ask-tatiana-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-tatiana"
+   ]
+  },
+  {
+   "id": "044-nuibabas-abode-collect-the-abode",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "045-rigel-plains": [
+  {
+   "id": "045-rigel-plains-win-with-zeke-alive",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "045-rigel-plains-ask-zeke-to-join",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "char-zeke"
+   ]
+  },
+  {
+   "id": "045-rigel-plains-collect-the-village",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-07"
+   ]
+  },
+  {
+   "id": "045-rigel-plains-finish-the-prisoners-whereabouts",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-27-the-prisoners-whereabouts"
+   ]
+  }
+ ],
+ "046-parcels": [
+  {
+   "id": "046-parcels-send-every-parcel",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "046-parcels-win-at-duma-gate",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "047-swamps-of-duma": [
+  {
+   "id": "047-swamps-of-duma-survive-against-jedah",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "047-swamps-of-duma-beat-jedah-by-turn-5",
+   "kind": "boss",
+   "priority": "optional",
+   "flags": "missable, original only",
+   "items": []
+  }
+ ],
+ "048-duma-tower": [
+  {
+   "id": "048-duma-tower-climb-to-the-last-stairs",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "cog-duma-tower",
+    "item-ladyblade"
+   ]
+  },
+  {
+   "id": "048-duma-tower-use-the-triangle-attack",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-triangle-attacker"
+   ]
+  },
+  {
+   "id": "048-duma-tower-use-ragnarok-omega",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-mila-incarnate"
+   ]
+  },
+  {
+   "id": "048-duma-tower-check-celicas-closing-list",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "049-dragon-farm-1": [
+  {
+   "id": "049-dragon-farm-1-copy-the-save-to-a-second-slot",
+   "kind": "prep",
+   "priority": "optional",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "049-dragon-farm-1-win-six-battles-at-dragons-maw",
+   "kind": "grind",
+   "priority": "optional",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "050-dragon-farm-2": [
+  {
+   "id": "050-dragon-farm-2-win-six-more-battles",
+   "kind": "grind",
+   "priority": "optional",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "051-dragon-farm-3": [
+  {
+   "id": "051-dragon-farm-3-reach-300-dragons",
+   "kind": "grind",
+   "priority": "optional",
+   "flags": "missable",
+   "items": [
+    "acc-dragonslayer"
+   ]
+  },
+  {
+   "id": "051-dragon-farm-3-go-back-to-the-main-file",
+   "kind": "prep",
+   "priority": "optional",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "052-rigel-falls": [
+  {
+   "id": "052-rigel-falls-take-the-roof-with-celica",
+   "kind": "story",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "052-rigel-falls-walk-through-dragons-maw",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "052-rigel-falls-clear-rigel-falls",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "053-secret-shrine": [
+  {
+   "id": "053-secret-shrine-explore-the-shrine",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "053-secret-shrine-use-the-springs-and-change-classes",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "054-last-bastion": [
+  {
+   "id": "054-last-bastion-check-that-the-merchant-of-death-is-done",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "054-last-bastion-win-the-battle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "055-levels-4": [
+  {
+   "id": "055-levels-4-bring-three-lance-users-to-30-attack",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  },
+  {
+   "id": "055-levels-4-bring-alm-to-level-20",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "056-rigel-castle": [
+  {
+   "id": "056-rigel-castle-win-at-rigel-castle",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-renowned-knight",
+    "acc-renowned-general"
+   ]
+  },
+  {
+   "id": "056-rigel-castle-collect-the-castle",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "char-mycen",
+    "prism-04"
+   ]
+  }
+ ],
+ "057-before-the-temple": [
+  {
+   "id": "057-before-the-temple-read-the-last-base-conversations",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "057-before-the-temple-finish-the-unbreakable-shield-and-a-dazzling-delicacy",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "missable",
+   "items": [
+    "q-15-the-unbreakable-shield",
+    "q-17-a-dazzling-delicacy"
+   ]
+  },
+  {
+   "id": "057-before-the-temple-collect-food-and-gear-for-the-temple",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  },
+  {
+   "id": "057-before-the-temple-compare-the-turn-count-with-400",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "original only",
+   "items": []
+  },
+  {
+   "id": "057-before-the-temple-save-in-a-slot-of-its-own",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "missable",
+   "items": []
+  }
+ ],
+ "058-levels-5": [
+  {
+   "id": "058-levels-5-bring-the-team-to-level-20",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "whole phase mod:lunatic",
+   "items": []
+  }
+ ],
+ "059-duma-temple": [
+  {
+   "id": "059-duma-temple-reach-berkuts-hall",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-02"
+   ]
+  },
+  {
+   "id": "059-duma-temple-win-against-berkut",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "059-duma-temple-collect-the-hall",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-03"
+   ]
+  }
+ ],
+ "060-duma-temple-2": [
+  {
+   "id": "060-duma-temple-2-take-gradivus",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "item-gradivus"
+   ]
+  },
+  {
+   "id": "060-duma-temple-2-use-the-springs-statue-and-shortcut",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "061-royal-vault": [
+  {
+   "id": "061-royal-vault-win-three-battles-with-alm",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "061-royal-vault-take-falchion",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "item-falchion"
+   ]
+  },
+  {
+   "id": "061-royal-vault-use-scendscale",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-duma-incarnate"
+   ]
+  }
+ ],
+ "062-final-battle": [
+  {
+   "id": "062-final-battle-prepare-both-armies",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "062-final-battle-defeat-duma",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-armistice",
+    "acc-humanitys-genesis",
+    "acc-cherisher-of-life",
+    "acc-valentias-conqueror",
+    "acc-fire-emblem",
+    "acc-blitzkrieg"
+   ]
+  },
+  {
+   "id": "062-final-battle-save-after-the-ending",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "063-furia-harbor": [
+  {
+   "id": "063-furia-harbor-accept-faraway-frontiers",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "063-furia-harbor-clear-the-three-archanea-seaways",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "063-furia-harbor-reach-furia-harbor",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-40-faraway-frontiers"
+   ]
+  }
+ ],
+ "064-leftover-quests": [
+  {
+   "id": "064-leftover-quests-finish-a-few-gears-short",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "original only",
+   "items": [
+    "q-09-a-few-gears-short",
+    "cog-craving-cute-gift"
+   ]
+  },
+  {
+   "id": "064-leftover-quests-finish-the-fishing-quests",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-36-ethereal-fishing-line",
+    "q-06-a-fishy-request"
+   ]
+  },
+  {
+   "id": "064-leftover-quests-finish-the-gargoyle-ear-oil-and-nectar-quests",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "q-23-do-you-ear-what-i-ear",
+    "q-10-its-oil-right",
+    "q-07-the-dram-of-the-gods"
+   ]
+  },
+  {
+   "id": "064-leftover-quests-eat-30-different-foods",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-gourmand"
+   ]
+  },
+  {
+   "id": "064-leftover-quests-finish-20-base-conversation-series",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-unbreakable-bonds"
+   ]
+  }
+ ],
+ "065-deliverance-1": [
+  {
+   "id": "065-deliverance-1-clear-battle-of-zofia-harbor",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-battle-of-zofia-harbor",
+    "prism-11",
+    "prism-12"
+   ]
+  },
+  {
+   "id": "065-deliverance-1-clear-outpost-rescue",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-outpost-rescue"
+   ]
+  }
+ ],
+ "066-deliverance-2": [
+  {
+   "id": "066-deliverance-2-clear-flight-from-the-ruins",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-flight-from-the-ruins",
+    "prism-13"
+   ]
+  },
+  {
+   "id": "066-deliverance-2-clear-siege-of-zofia-castle",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-siege-of-zofia-castle"
+   ]
+  }
+ ],
+ "067-cipher": [
+  {
+   "id": "067-cipher-open-the-free-gifts",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": [
+    "dlc-milas-bounty-1-to-5"
+   ]
+  },
+  {
+   "id": "067-cipher-clear-cipher-legends-i",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": [
+    "char-emma",
+    "char-randal",
+    "dlc-cipher-legends-i"
+   ]
+  },
+  {
+   "id": "067-cipher-clear-cipher-legends-ii",
+   "kind": "recruit",
+   "priority": "required",
+   "flags": "whole phase vanilla",
+   "items": [
+    "char-yuzu",
+    "char-shade",
+    "dlc-cipher-legends-ii"
+   ]
+  }
+ ],
+ "068-small-maps": [
+  {
+   "id": "068-small-maps-clear-band-of-bandages",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-band-of-bandages"
+   ]
+  },
+  {
+   "id": "068-small-maps-clear-wretches-and-riches",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-wretches-and-riches"
+   ]
+  },
+  {
+   "id": "068-small-maps-clear-the-astral-temple",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-astral-temple"
+   ]
+  }
+ ],
+ "069-undertaker": [
+  {
+   "id": "069-undertaker-reach-300-undead",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-undertaker"
+   ]
+  },
+  {
+   "id": "069-undertaker-reach-500-and-2000-combats",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-seasoned-hero",
+    "acc-indomitable-army"
+   ]
+  }
+ ],
+ "070-star-jacinth": [
+  {
+   "id": "070-star-jacinth-clear-the-inner-sanctum",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-inner-sanctum"
+   ]
+  },
+  {
+   "id": "070-star-jacinth-collect-the-shards",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "070-star-jacinth-make-a-star-jacinth",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "item-star-jacinth"
+   ]
+  }
+ ],
+ "071-thabes-1": [
+  {
+   "id": "071-thabes-1-go-down-to-b4",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "071-thabes-1-beat-the-gate-on-b5",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "item-sages-shield"
+   ]
+  },
+  {
+   "id": "071-thabes-1-take-the-bow-and-purse-then-leave",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "item-blessed-bow"
+   ]
+  }
+ ],
+ "072-gold": [
+  {
+   "id": "072-gold-clear-wealth-before-health",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "dlc-wealth-before-health"
+   ]
+  },
+  {
+   "id": "072-gold-hold-30-gold",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-gold-fiend"
+   ]
+  },
+  {
+   "id": "072-gold-make-mercurius-and-parthia",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-archaneas-regalia"
+   ]
+  },
+  {
+   "id": "072-gold-check-renown-rank-10",
+   "kind": "info",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-renowned-conqueror"
+   ]
+  }
+ ],
+ "073-strongest-1": [
+  {
+   "id": "073-strongest-1-pick-the-final-ten",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "073-strongest-1-clear-lords-of-the-grave",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "original only",
+   "items": [
+    "dlc-lords-of-the-grave"
+   ]
+  },
+  {
+   "id": "073-strongest-1-loop-the-first-dread-fighters",
+   "kind": "grind",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "073-strongest-1-get-one-level-up-with-five-stats",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-meteoric-rise"
+   ]
+  }
+ ],
+ "074-strongest-2": [
+  {
+   "id": "074-strongest-2-raise-the-next-units",
+   "kind": "grind",
+   "priority": "recommended",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "075-strongest-3": [
+  {
+   "id": "075-strongest-3-raise-the-next-units",
+   "kind": "grind",
+   "priority": "recommended",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "076-strongest-4": [
+  {
+   "id": "076-strongest-4-raise-the-next-units",
+   "kind": "grind",
+   "priority": "recommended",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "077-strongest-5": [
+  {
+   "id": "077-strongest-5-use-the-first-five-lost-altars",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "oc-conqueror",
+    "oc-rigain",
+    "oc-yasha",
+    "oc-oliphantier",
+    "oc-exemplar"
+   ]
+  }
+ ],
+ "078-strongest-6": [
+  {
+   "id": "078-strongest-6-raise-the-next-units",
+   "kind": "grind",
+   "priority": "recommended",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "079-strongest-7": [
+  {
+   "id": "079-strongest-7-use-the-other-five-lost-altars",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "oc-skogul",
+    "oc-spartan",
+    "oc-harrier",
+    "oc-enchantress",
+    "oc-guru"
+   ]
+  }
+ ],
+ "080-strongest-8": [
+  {
+   "id": "080-strongest-8-finish-the-ten-at-their-limits",
+   "kind": "grind",
+   "priority": "recommended",
+   "flags": "",
+   "items": [
+    "max-team"
+   ]
+  }
+ ],
+ "081-thabes-2": [
+  {
+   "id": "081-thabes-2-pack-for-the-long-trip",
+   "kind": "prep",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "081-thabes-2-go-down-to-b9",
+   "kind": "story",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  }
+ ],
+ "082-the-creation": [
+  {
+   "id": "082-the-creation-defeat-the-creation",
+   "kind": "boss",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-thrum-of-despair",
+    "item-demon-ring"
+   ]
+  },
+  {
+   "id": "082-the-creation-pick-up-the-last-memory-prism",
+   "kind": "collect",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "prism-10"
+   ]
+  }
+ ],
+ "083-mystery-relics": [
+  {
+   "id": "083-mystery-relics-break-the-sanctum-pots-until-you-hold-all-three",
+   "kind": "grind",
+   "priority": "optional",
+   "flags": "",
+   "items": [
+    "acc-mystery-relics"
+   ]
+  }
+ ],
+ "084-wrap-up": [
+  {
+   "id": "084-wrap-up-use-the-turnwheel-once-if-you-havent",
+   "kind": "unlock",
+   "priority": "required",
+   "flags": "",
+   "items": [
+    "acc-wheel-of-time"
+   ]
+  },
+  {
+   "id": "084-wrap-up-check-the-whole-100-list",
+   "kind": "info",
+   "priority": "required",
+   "flags": "",
+   "items": []
+  },
+  {
+   "id": "084-wrap-up-earn-blitzkrieg-on-a-short-second-file",
+   "kind": "achievement",
+   "priority": "optional",
+   "flags": "",
+   "items": [
+    "acc-blitzkrieg"
+   ]
+  }
+ ]
+}

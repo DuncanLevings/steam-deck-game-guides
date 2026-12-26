@@ -1,4 +1,2174 @@
 {
-  "achievements": [],
-  "collectibles": []
+ "achievements": [
+  {
+   "id": "t-the-lombax-triumphant",
+   "name": "The Lombax Triumphant",
+   "desc": "Earn every other trophy (Platinum)",
+   "steps": []
+  },
+  {
+   "id": "t-it-belongs-in-a-museum",
+   "name": "It Belongs in a Museum",
+   "desc": "Recover the Zoni Vessel on Quantos (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-rude-awakening",
+   "name": "Rude Awakening",
+   "desc": "Finish the first Great Clock sector as Clank (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-junior-caretaker",
+   "name": "Junior Caretaker",
+   "desc": "Beat the Brainwave Scrambler boss in the Great Clock (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-senior-caretaker",
+   "name": "Senior Caretaker",
+   "desc": "Fix the time damage left by Nefarious (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-time-keeper",
+   "name": "Time Keeper",
+   "desc": "Open the way into the Orvus Chamber (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-88-mph",
+   "name": "88 MPH",
+   "desc": "Win the final fight against Azimuth (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-leave-no-lombax-behind",
+   "name": "Leave no Lombax Behind",
+   "desc": "Free Azimuth from Vorselon (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-the-generals-pupil",
+   "name": "The General's Pupil",
+   "desc": "Pass the Hoverboot training (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-savior-of-axiom-city",
+   "name": "Savior of Axiom City",
+   "desc": "Blow up the VX-99 in Axiom City (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-apogee-explorer",
+   "name": "Apogee Explorer",
+   "desc": "Reach the Obsidian Eye on Lumos (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-paradox-hero",
+   "name": "Paradox Hero",
+   "desc": "Face Nefarious in the past on Zanifar (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-somebody-call-for-backup",
+   "name": "Somebody Call For Backup?",
+   "desc": "Save Gimlick Valley from the Agorians (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-just-like-old-times",
+   "name": "Just Like Old Times",
+   "desc": "Get Ratchet and Clank back together (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-party-crasher",
+   "name": "Party Crasher",
+   "desc": "Wipe out Nefarious's fleet (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-revenge-of-the-squishy",
+   "name": "Revenge of the Squishy",
+   "desc": "Beat Dr. Nefarious (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-insomniac",
+   "name": "Insomniac",
+   "desc": "Set foot in the Insomniac Museum (post-game) (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-my-blaster-runs-really-really-hot",
+   "name": "My Blaster Runs Really, Really Hot",
+   "desc": "Reach 10,000 points in the Battleplex arcade game (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-q-force-cadet",
+   "name": "Q-Force Cadet",
+   "desc": "Finish the story on Casual or harder (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-bronze-champion",
+   "name": "Bronze Champion",
+   "desc": "Win the Bronze Cup at the Battleplex (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-silver-champion",
+   "name": "Silver Champion",
+   "desc": "Win the Silver Cup at the Battleplex (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-gold-champion",
+   "name": "Gold Champion",
+   "desc": "Win the Gold Cup at the Battleplex (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-raritanium-champion",
+   "name": "Raritanium Champion",
+   "desc": "Win the Raritanium Cup at the Battleplex (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-fastoon-warrior",
+   "name": "Fastoon Warrior",
+   "desc": "Raise any one weapon to level 5 (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-for-a-rainy-day",
+   "name": "For a Rainy Day",
+   "desc": "Collect 10,000 bolts in total (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-greed-is-good",
+   "name": "Greed is Good",
+   "desc": "Collect 50,000 bolts in total (Bronze)",
+   "steps": []
+  },
+  {
+   "id": "t-q-force-hero",
+   "name": "Q-Force Hero",
+   "desc": "Finish the story on Medium or harder (Silver)",
+   "steps": []
+  },
+  {
+   "id": "t-zoni-collector",
+   "name": "Zoni Collector",
+   "desc": "Rescue all 40 Zoni (Silver)",
+   "steps": []
+  },
+  {
+   "id": "t-bolt-collector",
+   "name": "Bolt Collector",
+   "desc": "Find all 40 gold bolts (Silver)",
+   "steps": []
+  },
+  {
+   "id": "t-the-gunsmith",
+   "name": "The Gunsmith",
+   "desc": "Find every Constructo mod (Silver)",
+   "steps": []
+  },
+  {
+   "id": "t-the-samaritan",
+   "name": "The Samaritan",
+   "desc": "Complete all the space missions (Silver)",
+   "steps": []
+  },
+  {
+   "id": "t-retirement-fund",
+   "name": "Retirement Fund",
+   "desc": "Collect 250,000 bolts in total (Silver)",
+   "steps": []
+  },
+  {
+   "id": "t-terraklon-assassin",
+   "name": "Terraklon Assassin",
+   "desc": "Beat Lord Vorselon for good (40 Zoni, after the credits) (Gold)",
+   "steps": []
+  },
+  {
+   "id": "t-preferred-customer",
+   "name": "Preferred Customer",
+   "desc": "Own every GrummelNet weapon (Gold)",
+   "steps": []
+  },
+  {
+   "id": "t-thrifty",
+   "name": "Thrifty",
+   "desc": "Collect 1,000,000 bolts in total (Gold)",
+   "steps": []
+  },
+  {
+   "id": "t-q-force-champion",
+   "name": "Q-Force Champion",
+   "desc": "Finish the story on Hard (Gold)",
+   "steps": []
+  },
+  {
+   "id": "t-glutton-for-punishment",
+   "name": "Glutton for Punishment",
+   "desc": "Finish a Challenge Mode run (Gold)",
+   "steps": []
+  }
+ ],
+ "collectibles": [
+  {
+   "id": "gb-gc1-1",
+   "group": "Gold Bolts",
+   "name": "Great Clock 1 Gold Bolt",
+   "desc": "Raised ledge in the Jasindu planet room; needs the time repair skill, so come back late",
+   "steps": []
+  },
+  {
+   "id": "gb-zolar-1",
+   "group": "Gold Bolts",
+   "name": "Quantos Gold Bolt 1",
+   "desc": "Ledge behind the hover pad near the start; needs Hoverboots",
+   "steps": []
+  },
+  {
+   "id": "gb-zolar-2",
+   "group": "Gold Bolts",
+   "name": "Quantos Gold Bolt 2",
+   "desc": "Trail behind the crate ledge near the second child",
+   "steps": []
+  },
+  {
+   "id": "gb-zolar-3",
+   "group": "Gold Bolts",
+   "name": "Quantos Gold Bolt 3",
+   "desc": "Ledge beside the elder's stairs",
+   "steps": []
+  },
+  {
+   "id": "gb-zolar-4",
+   "group": "Gold Bolts",
+   "name": "Quantos Gold Bolt 4",
+   "desc": "Past the repaired ship, over a log",
+   "steps": []
+  },
+  {
+   "id": "gb-phylax-1",
+   "group": "Gold Bolts",
+   "name": "Phylax Gold Bolt 1",
+   "desc": "Arrow-marked crater on Phylax Alpha",
+   "steps": []
+  },
+  {
+   "id": "gb-phylax-2",
+   "group": "Gold Bolts",
+   "name": "Phylax Gold Bolt 2",
+   "desc": "Kill all 50 enemies on Phylax Sigma",
+   "steps": []
+  },
+  {
+   "id": "gb-gc2-1",
+   "group": "Gold Bolts",
+   "name": "Great Clock 2 Gold Bolt 1",
+   "desc": "Right of the wall before the hanging steps",
+   "steps": []
+  },
+  {
+   "id": "gb-gc2-2",
+   "group": "Gold Bolts",
+   "name": "Great Clock 2 Gold Bolt 2",
+   "desc": "Bonus puzzle at the Mnemonic Station; a late return",
+   "steps": []
+  },
+  {
+   "id": "gb-vela-1",
+   "group": "Gold Bolts",
+   "name": "Vela Gold Bolt 1",
+   "desc": "Fork path on Vela Alpha; needs Hoverboots",
+   "steps": []
+  },
+  {
+   "id": "gb-vela-2",
+   "group": "Gold Bolts",
+   "name": "Vela Gold Bolt 2",
+   "desc": "Glide to the distant hut on Vela Beta; needs Hoverboots",
+   "steps": []
+  },
+  {
+   "id": "gb-vela-3",
+   "group": "Gold Bolts",
+   "name": "Vela Gold Bolt 3",
+   "desc": "Crater on Vela Gamma; needs Hoverboots",
+   "steps": []
+  },
+  {
+   "id": "gb-vela-4",
+   "group": "Gold Bolts",
+   "name": "Vela Gold Bolt 4",
+   "desc": "Kill all 50 enemies on Vela Tau",
+   "steps": []
+  },
+  {
+   "id": "gb-molonoth-1",
+   "group": "Gold Bolts",
+   "name": "Molonoth Fields Gold Bolt 1",
+   "desc": "Crystal area by the ship; needs the time repair from Great Clock 3",
+   "steps": []
+  },
+  {
+   "id": "gb-molonoth-2",
+   "group": "Gold Bolts",
+   "name": "Molonoth Fields Gold Bolt 2",
+   "desc": "Below the rails of the Hoverboot course",
+   "steps": []
+  },
+  {
+   "id": "gb-molonoth-3",
+   "group": "Gold Bolts",
+   "name": "Molonoth Fields Gold Bolt 3",
+   "desc": "Among the flame-rimmed saucer on the Hoverboot course",
+   "steps": []
+  },
+  {
+   "id": "gb-axiom-1",
+   "group": "Gold Bolts",
+   "name": "Axiom City Gold Bolt 1",
+   "desc": "High ledge in Pollyx Industries after the boss",
+   "steps": []
+  },
+  {
+   "id": "gb-axiom-2",
+   "group": "Gold Bolts",
+   "name": "Axiom City Gold Bolt 2",
+   "desc": "Neurox Plaza fountain; needs the time repair from Great Clock 3",
+   "steps": []
+  },
+  {
+   "id": "gb-gc3-1",
+   "group": "Gold Bolts",
+   "name": "Great Clock 3 Gold Bolt 1",
+   "desc": "Object you repair after the second time puzzle",
+   "steps": []
+  },
+  {
+   "id": "gb-gc3-2",
+   "group": "Gold Bolts",
+   "name": "Great Clock 3 Gold Bolt 2",
+   "desc": "Bonus puzzle at the Mnemonic Station; a late return",
+   "steps": []
+  },
+  {
+   "id": "gb-krell-1",
+   "group": "Gold Bolts",
+   "name": "Krell Canyon Gold Bolt 1",
+   "desc": "Isolated platform reached by a kick pad and ramps (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "gb-krell-2",
+   "group": "Gold Bolts",
+   "name": "Krell Canyon Gold Bolt 2",
+   "desc": "Right fork of the grind rail above the hill (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "gb-krell-3",
+   "group": "Gold Bolts",
+   "name": "Krell Canyon Gold Bolt 3",
+   "desc": "Ledge seen from the first mine track bridge (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "gb-krell-4",
+   "group": "Gold Bolts",
+   "name": "Krell Canyon Gold Bolt 4",
+   "desc": "Behind tentacles near the stream; throw nectar at them (OmniSoaker)",
+   "steps": []
+  },
+  {
+   "id": "gb-krell-5",
+   "group": "Gold Bolts",
+   "name": "Krell Canyon Gold Bolt 5",
+   "desc": "Top of the waterfall; water the Hydroplant (OmniSoaker)",
+   "steps": []
+  },
+  {
+   "id": "gb-battleplex-1",
+   "group": "Gold Bolts",
+   "name": "Battleplex Gold Bolt 1",
+   "desc": "First win of Gone in 60 Seconds (Silver Cup)",
+   "steps": []
+  },
+  {
+   "id": "gb-battleplex-2",
+   "group": "Gold Bolts",
+   "name": "Battleplex Gold Bolt 2",
+   "desc": "First win of Untouchable (Gold Cup)",
+   "steps": []
+  },
+  {
+   "id": "gb-tombli-1",
+   "group": "Gold Bolts",
+   "name": "Tombli Outpost Gold Bolt",
+   "desc": "Drilling rig ledge after the vine grind and kick pad launch (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "gb-korthos-1",
+   "group": "Gold Bolts",
+   "name": "Korthos Gold Bolt",
+   "desc": "Crater among Hoverboot ramps on Korthos Alpha",
+   "steps": []
+  },
+  {
+   "id": "gb-gc4-1",
+   "group": "Gold Bolts",
+   "name": "Great Clock 4 Gold Bolt 1",
+   "desc": "Inside the split wheel near the start",
+   "steps": []
+  },
+  {
+   "id": "gb-gc4-2",
+   "group": "Gold Bolts",
+   "name": "Great Clock 4 Gold Bolt 2",
+   "desc": "Fastoon hologram time game after the last puzzle",
+   "steps": []
+  },
+  {
+   "id": "gb-gc4-3",
+   "group": "Gold Bolts",
+   "name": "Great Clock 4 Gold Bolt 3",
+   "desc": "Bonus puzzle at the Mnemonic Station; a late return",
+   "steps": []
+  },
+  {
+   "id": "gb-vapedia-1",
+   "group": "Gold Bolts",
+   "name": "Vapedia Gold Bolt 1",
+   "desc": "From the oiled crank, kick off the first pad only, then climb the far platforms",
+   "steps": []
+  },
+  {
+   "id": "gb-vapedia-2",
+   "group": "Gold Bolts",
+   "name": "Vapedia Gold Bolt 2",
+   "desc": "From the oiled crank, use all the kick pads, then Swingshot left",
+   "steps": []
+  },
+  {
+   "id": "gb-vapedia-3",
+   "group": "Gold Bolts",
+   "name": "Vapedia Gold Bolt 3",
+   "desc": "Behind the closed door off the battery bot room",
+   "steps": []
+  },
+  {
+   "id": "gb-gimlick-1",
+   "group": "Gold Bolts",
+   "name": "Gimlick Valley Gold Bolt",
+   "desc": "Rocky stairs across the water, after Argos is beaten (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "gb-bernilius-1",
+   "group": "Gold Bolts",
+   "name": "Bernilius Gold Bolt 1",
+   "desc": "Lone platform below the moving platforms on Bernilius Alpha (glide)",
+   "steps": []
+  },
+  {
+   "id": "gb-bernilius-2",
+   "group": "Gold Bolts",
+   "name": "Bernilius Gold Bolt 2",
+   "desc": "Isolated platform off the jump pad chain on Bernilius Gamma (glide)",
+   "steps": []
+  },
+  {
+   "id": "gb-corvus-1",
+   "group": "Gold Bolts",
+   "name": "Corvus Gold Bolt 1",
+   "desc": "Lone walkway over the lava late in the Corvus Beta course",
+   "steps": []
+  },
+  {
+   "id": "gb-corvus-2",
+   "group": "Gold Bolts",
+   "name": "Corvus Gold Bolt 2",
+   "desc": "Kill all 35 Agorians on Corvus Sigma",
+   "steps": []
+  },
+  {
+   "id": "zoni-zolar-1",
+   "group": "Zoni",
+   "name": "Quantos Zoni 1",
+   "desc": "On the temple trail",
+   "steps": []
+  },
+  {
+   "id": "zoni-zolar-2",
+   "group": "Zoni",
+   "name": "Quantos Zoni 2",
+   "desc": "Inside the Temple of Zahn",
+   "steps": []
+  },
+  {
+   "id": "zoni-zolar-3",
+   "group": "Zoni",
+   "name": "Quantos Zoni 3",
+   "desc": "In the village armoury",
+   "steps": []
+  },
+  {
+   "id": "zoni-phylax-1",
+   "group": "Zoni",
+   "name": "Phylax Zoni 1",
+   "desc": "Crank the gear on the round building, Phylax Alpha",
+   "steps": []
+  },
+  {
+   "id": "zoni-phylax-2",
+   "group": "Zoni",
+   "name": "Phylax Zoni 2",
+   "desc": "End of the platform chain on Phylax Beta (Swingshot)",
+   "steps": []
+  },
+  {
+   "id": "zoni-phylax-3",
+   "group": "Zoni",
+   "name": "Phylax Zoni 3",
+   "desc": "Lava course on Phylax Gamma",
+   "steps": []
+  },
+  {
+   "id": "zoni-vela-1",
+   "group": "Zoni",
+   "name": "Vela Zoni 1",
+   "desc": "Fork path on Vela Alpha (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-vela-2",
+   "group": "Zoni",
+   "name": "Vela Zoni 2",
+   "desc": "Distant hut on Vela Beta (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-vela-3",
+   "group": "Zoni",
+   "name": "Vela Zoni 3",
+   "desc": "Chase the fleeing Zoni on Vela Gamma (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-vela-4",
+   "group": "Zoni",
+   "name": "Vela Zoni 4",
+   "desc": "Fire course on Vela Delta",
+   "steps": []
+  },
+  {
+   "id": "zoni-vela-5",
+   "group": "Zoni",
+   "name": "Vela Zoni 5",
+   "desc": "Battery bot and Swingshot course on Vela Epsilon (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-molonoth-1",
+   "group": "Zoni",
+   "name": "Molonoth Fields Zoni 1",
+   "desc": "Over the ledge by the guardian head",
+   "steps": []
+  },
+  {
+   "id": "zoni-molonoth-2",
+   "group": "Zoni",
+   "name": "Molonoth Fields Zoni 2",
+   "desc": "Catch the one that flies off at the Hoverboot course finish",
+   "steps": []
+  },
+  {
+   "id": "zoni-axiom-1",
+   "group": "Zoni",
+   "name": "Axiom City Zoni 1",
+   "desc": "Flying one near the start, along the Swingshot chain",
+   "steps": []
+  },
+  {
+   "id": "zoni-axiom-2",
+   "group": "Zoni",
+   "name": "Axiom City Zoni 2",
+   "desc": "Hiding in a crate among the spaceport shelves",
+   "steps": []
+  },
+  {
+   "id": "zoni-axiom-3",
+   "group": "Zoni",
+   "name": "Axiom City Zoni 3",
+   "desc": "Barred cell; carry a battery bot through the transport tube",
+   "steps": []
+  },
+  {
+   "id": "zoni-krell-1",
+   "group": "Zoni",
+   "name": "Krell Canyon Zoni 1",
+   "desc": "Follow it up the hill and along the grind rails (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-krell-2",
+   "group": "Zoni",
+   "name": "Krell Canyon Zoni 2",
+   "desc": "Lone platform below the cliff right of the ship",
+   "steps": []
+  },
+  {
+   "id": "zoni-krell-3",
+   "group": "Zoni",
+   "name": "Krell Canyon Zoni 3",
+   "desc": "End of the ramp reached by the kick pad (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-krell-4",
+   "group": "Zoni",
+   "name": "Krell Canyon Zoni 4",
+   "desc": "Behind nectar-opened tentacles in the Vogal Caves",
+   "steps": []
+  },
+  {
+   "id": "zoni-battleplex-1",
+   "group": "Zoni",
+   "name": "Battleplex Zoni 1",
+   "desc": "First win of Armageddon Outta Here (Bronze Cup)",
+   "steps": []
+  },
+  {
+   "id": "zoni-battleplex-2",
+   "group": "Zoni",
+   "name": "Battleplex Zoni 2",
+   "desc": "First win of Fun With Fusion Turrets (Silver Cup)",
+   "steps": []
+  },
+  {
+   "id": "zoni-battleplex-3",
+   "group": "Zoni",
+   "name": "Battleplex Zoni 3",
+   "desc": "First win of Endangered Species (Gold Cup)",
+   "steps": []
+  },
+  {
+   "id": "zoni-battleplex-4",
+   "group": "Zoni",
+   "name": "Battleplex Zoni 4",
+   "desc": "First win of Fire Proof (Raritanium Cup)",
+   "steps": []
+  },
+  {
+   "id": "zoni-tombli-1",
+   "group": "Zoni",
+   "name": "Tombli Outpost Zoni 1",
+   "desc": "Chase past the stranded Fongoid",
+   "steps": []
+  },
+  {
+   "id": "zoni-tombli-2",
+   "group": "Zoni",
+   "name": "Tombli Outpost Zoni 2",
+   "desc": "Tower base beside the door",
+   "steps": []
+  },
+  {
+   "id": "zoni-korthos-1",
+   "group": "Zoni",
+   "name": "Korthos Zoni 1",
+   "desc": "Chase it on Korthos Alpha (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-korthos-2",
+   "group": "Zoni",
+   "name": "Korthos Zoni 2",
+   "desc": "Barrier and jump pad course on Korthos Beta",
+   "steps": []
+  },
+  {
+   "id": "zoni-korthos-3",
+   "group": "Zoni",
+   "name": "Korthos Zoni 3",
+   "desc": "Vanishing platforms on Korthos Delta (Hoverboots)",
+   "steps": []
+  },
+  {
+   "id": "zoni-korthos-4",
+   "group": "Zoni",
+   "name": "Korthos Zoni 4",
+   "desc": "Cool the hot platforms on Korthos Gamma (OmniSoaker)",
+   "steps": []
+  },
+  {
+   "id": "zoni-vapedia-1",
+   "group": "Zoni",
+   "name": "Vapedia Zoni 1",
+   "desc": "Beside the first rusty hover bolt",
+   "steps": []
+  },
+  {
+   "id": "zoni-vapedia-2",
+   "group": "Zoni",
+   "name": "Vapedia Zoni 2",
+   "desc": "On the lift in the round training room",
+   "steps": []
+  },
+  {
+   "id": "zoni-nefarious-1",
+   "group": "Zoni",
+   "name": "Nefarious Station Zoni",
+   "desc": "Oil the rusty bolt, then chase it out of the cyclone",
+   "steps": []
+  },
+  {
+   "id": "zoni-gimlick-1",
+   "group": "Zoni",
+   "name": "Gimlick Valley Zoni",
+   "desc": "Around the dam after Argos is beaten; take it before boarding the ship",
+   "steps": []
+  },
+  {
+   "id": "zoni-bernilius-1",
+   "group": "Zoni",
+   "name": "Bernilius Zoni 1",
+   "desc": "Glide from the moving platforms and oil a spring on Bernilius Alpha",
+   "steps": []
+  },
+  {
+   "id": "zoni-bernilius-2",
+   "group": "Zoni",
+   "name": "Bernilius Zoni 2",
+   "desc": "Teleporter chain on Bernilius Beta",
+   "steps": []
+  },
+  {
+   "id": "zoni-bernilius-3",
+   "group": "Zoni",
+   "name": "Bernilius Zoni 3",
+   "desc": "Chain of platforms and jump pads on Bernilius Gamma",
+   "steps": []
+  },
+  {
+   "id": "zoni-bernilius-4",
+   "group": "Zoni",
+   "name": "Bernilius Zoni 4",
+   "desc": "Vanishing blocks on Bernilius Delta",
+   "steps": []
+  },
+  {
+   "id": "zoni-corvus-1",
+   "group": "Zoni",
+   "name": "Corvus Zoni 1",
+   "desc": "Long course on Corvus Alpha",
+   "steps": []
+  },
+  {
+   "id": "zoni-corvus-2",
+   "group": "Zoni",
+   "name": "Corvus Zoni 2",
+   "desc": "Water, ice and oil course on Corvus Beta",
+   "steps": []
+  },
+  {
+   "id": "sp-wrenchmaster",
+   "group": "Skill Points",
+   "name": "Wrenchmaster",
+   "desc": "Kill 3 enemies with one wrench throw (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-round-trip",
+   "group": "Skill Points",
+   "name": "Round Trip",
+   "desc": "Kill with the Spiral of Death as the spiral comes back (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-the-simple-art-of-armageddon",
+   "group": "Skill Points",
+   "name": "The Simple Art of Armageddon",
+   "desc": "15 kills with the RYNO V on one trigger hold (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-longshot",
+   "group": "Skill Points",
+   "name": "Longshot",
+   "desc": "Hit 30 weak spots with the Plasma Striker (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-sonic-assassin",
+   "group": "Skill Points",
+   "name": "Sonic Assassin",
+   "desc": "50 perfectly timed Sonic Eruptor shots (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-party-crasher",
+   "group": "Skill Points",
+   "name": "Party Crasher",
+   "desc": "Kill 50 dancing enemies (30 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-head-like-a-rock",
+   "group": "Skill Points",
+   "name": "Head Like a Rock",
+   "desc": "Smash 100 crates while boosting on Hoverboots (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-youre-fired",
+   "group": "Skill Points",
+   "name": "You're Fired",
+   "desc": "Keep an oil fire burning for 30 seconds (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-orvus-son",
+   "group": "Skill Points",
+   "name": "Orvus' Son",
+   "desc": "Catch 250 projectiles with Time Bombs (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-subzero-hero",
+   "group": "Skill Points",
+   "name": "Subzero Hero",
+   "desc": "Have 4 enemies frozen at once with the CryoMine Glove (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-custodian-of-time",
+   "group": "Skill Points",
+   "name": "Custodian of Time",
+   "desc": "Repair 50 objects in the Great Clock (30 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-master-of-time",
+   "group": "Skill Points",
+   "name": "Master of Time",
+   "desc": "Get through round 30 of the planet time repair game (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-dance-monkey-dance",
+   "group": "Skill Points",
+   "name": "Dance, Monkey, Dance",
+   "desc": "Have 8 monkeys dancing at once (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-ace-pilot",
+   "group": "Skill Points",
+   "name": "Ace Pilot",
+   "desc": "Destroy 20 fighters without taking a hit (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-magic-bullet",
+   "group": "Skill Points",
+   "name": "Magic Bullet",
+   "desc": "Kill 2 enemies with one bullet (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-shock-therapy",
+   "group": "Skill Points",
+   "name": "Shock Therapy",
+   "desc": "Finish a Mag-Netted enemy with Tesla Spikes (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-regifter",
+   "group": "Skill Points",
+   "name": "Regifter",
+   "desc": "Kill 2 enemies with one of Clank's deflections (25 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-friend-of-fred",
+   "group": "Skill Points",
+   "name": "Friend of Fred",
+   "desc": "Kill 10 enemies with one Rift Inducer shot (25 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-air-lombax",
+   "group": "Skill Points",
+   "name": "Air Lombax",
+   "desc": "Kill 50 enemies while airborne (30 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-champion-bowler",
+   "group": "Skill Points",
+   "name": "Champion Bowler",
+   "desc": "Kill 10 enemies with one Dynamo ball (30 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-negative-ghostrider",
+   "group": "Skill Points",
+   "name": "Negative, Ghostrider!",
+   "desc": "Shoot down 5 dropships before they unload (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-cold-killer",
+   "group": "Skill Points",
+   "name": "Cold Killer",
+   "desc": "Quantos: kill 100 Zyphoids (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-terrible-tourist",
+   "group": "Skill Points",
+   "name": "Terrible Tourist",
+   "desc": "Quantos: break everything breakable in the Fongoid village (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-i-think-im-gonna-be-sick",
+   "group": "Skill Points",
+   "name": "I Think I'm Gonna Be Sick",
+   "desc": "Space: 5 U-turns within 20 seconds (listed under Phylax) (5 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-stockpiler",
+   "group": "Skill Points",
+   "name": "Stockpiler",
+   "desc": "Space: destroy 20 fighters in a row without missiles (listed under Phylax) (25 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-spring-cleaning",
+   "group": "Skill Points",
+   "name": "Spring Cleaning",
+   "desc": "Molonoth Fields: blow up every junk pile (25 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-son-of-kaden",
+   "group": "Skill Points",
+   "name": "Son of Kaden",
+   "desc": "Molonoth Fields: run the Hoverboot course within 45 seconds (35 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-terachnoid-rave",
+   "group": "Skill Points",
+   "name": "Terachnoid Rave",
+   "desc": "Axiom City: get 12 Terachnoids dancing (needs the Groovitron) (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-baggage-handler",
+   "group": "Skill Points",
+   "name": "Baggage Handler",
+   "desc": "Axiom City: destroy all the luggage (25 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-chasing-tail",
+   "group": "Skill Points",
+   "name": "Chasing Tail",
+   "desc": "Vela: fly in the comet's tail for 15 seconds (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-no-respect-for-the-dead",
+   "group": "Skill Points",
+   "name": "No Respect for the Dead",
+   "desc": "Vela: destroy every wreck in the ship graveyard (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-bug-bait",
+   "group": "Skill Points",
+   "name": "Bug Bait",
+   "desc": "Krell Canyon: get bitten by every Tetramite swarm in one life (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-treasure-hunter",
+   "group": "Skill Points",
+   "name": "Treasure Hunter",
+   "desc": "Krell Canyon: break every camo crate (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-interception",
+   "group": "Skill Points",
+   "name": "Interception!",
+   "desc": "Battleplex: catch an Agorian bomb in mid-air (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-impatient-champion",
+   "group": "Skill Points",
+   "name": "Impatient Champion",
+   "desc": "Battleplex: beat Gone in 60 Seconds in under 45 seconds (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-lifted-and-gifted",
+   "group": "Skill Points",
+   "name": "Lifted and Gifted",
+   "desc": "Battleplex: clear a challenge without leaving Hoverboots (35 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-master-blaster",
+   "group": "Skill Points",
+   "name": "Master Blaster",
+   "desc": "Arcade: keep the blaster hot for 60 seconds, then finish the game (30 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-praetorian-guard",
+   "group": "Skill Points",
+   "name": "Praetorian Guard",
+   "desc": "Battleplex: kill the Hydra Tank with only the wrench (40 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-flawless",
+   "group": "Skill Points",
+   "name": "Flawless",
+   "desc": "Battleplex: beat Overkill without being hit (55 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-the-samaritan",
+   "group": "Skill Points",
+   "name": "The Samaritan",
+   "desc": "Korthos: complete all the space missions there (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-pest-control",
+   "group": "Skill Points",
+   "name": "Pest Control",
+   "desc": "Nefarious Station: clear the outer Teratropes using only Hyper-strikes (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-hit-and-run",
+   "group": "Skill Points",
+   "name": "Hit and Run",
+   "desc": "Bernilius: ram 10 enemies with the Quantum Reflector (25 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-temporal-pacifism",
+   "group": "Skill Points",
+   "name": "Temporal Pacifism",
+   "desc": "Great Clock 2: pass the third recording puzzle without hurting a Teratrope (10 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-brainiac",
+   "group": "Skill Points",
+   "name": "Brainiac",
+   "desc": "Great Clock 4: solve the last recording puzzle within 40 seconds (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-what-goes-up",
+   "group": "Skill Points",
+   "name": "What Goes Up...",
+   "desc": "Great Clock: hold a crate in the air for 3 seconds with a Time Bomb (15 pts)",
+   "steps": []
+  },
+  {
+   "id": "sp-outta-time",
+   "group": "Skill Points",
+   "name": "Outta Time",
+   "desc": "Great Clock 1: get through the sector within 300 seconds (20 pts)",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-vorselon",
+   "group": "RYNO V Holo-plans",
+   "name": "Vorselon's Ship holo-plan",
+   "desc": "First visit: on the main path in the central hub corridor",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-molonoth",
+   "group": "RYNO V Holo-plans",
+   "name": "Molonoth Fields holo-plan",
+   "desc": "Oil the rusty spring by the Hollow and launch; needs the OmniSoaker",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-axiom",
+   "group": "RYNO V Holo-plans",
+   "name": "Axiom City holo-plan",
+   "desc": "Spaceport crate platforms behind the lowered barriers",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-krell",
+   "group": "RYNO V Holo-plans",
+   "name": "Krell Canyon holo-plan",
+   "desc": "Battery bot room at the end of the Hoverboot rail route",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-battleplex-bronze",
+   "group": "RYNO V Holo-plans",
+   "name": "Battleplex Bronze holo-plan",
+   "desc": "First win of Death From Above",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-battleplex-raritanium",
+   "group": "RYNO V Holo-plans",
+   "name": "Battleplex Raritanium holo-plan",
+   "desc": "First win of Toxic Engagement",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-tombli",
+   "group": "RYNO V Holo-plans",
+   "name": "Tombli Outpost holo-plan",
+   "desc": "Platform right of the tower doors; long glide",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-vapedia",
+   "group": "RYNO V Holo-plans",
+   "name": "Vapedia holo-plan",
+   "desc": "Outside, behind the support past the battery bot room door",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-gimlick",
+   "group": "RYNO V Holo-plans",
+   "name": "Gimlick Valley holo-plan",
+   "desc": "Water the Hydroplant after beating Argos, then search by the water feature",
+   "steps": []
+  },
+  {
+   "id": "ryno-plan-nefarious",
+   "group": "RYNO V Holo-plans",
+   "name": "Nefarious Station holo-plan",
+   "desc": "Second visit: bolt trail behind the boulders before the exit warp",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-blast-chamber",
+   "group": "Constructo Mods",
+   "name": "Pistol: Blast Chamber",
+   "desc": "Quantos: moving platforms on the way to the third child",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-beam-chamber",
+   "group": "Constructo Mods",
+   "name": "Pistol: Beam Chamber",
+   "desc": "Kill all 50 enemies on Phylax Tau",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-charge-trigger",
+   "group": "Constructo Mods",
+   "name": "Pistol: Charge Trigger",
+   "desc": "Molonoth Fields: follow the bolt trail past the vendor bridge",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-proximity-trigger",
+   "group": "Constructo Mods",
+   "name": "Bomb: Proximity Trigger",
+   "desc": "Axiom City: end of the rotating Swingshot platforms",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-skyburst-payload",
+   "group": "Constructo Mods",
+   "name": "Bomb: Skyburst Payload",
+   "desc": "Axiom City: side room after the first Pollyx fight",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-timed-trigger",
+   "group": "Constructo Mods",
+   "name": "Bomb: Timed Trigger",
+   "desc": "Kill all 60 enemies on Vela Sigma",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-rapid-fire-trigger",
+   "group": "Constructo Mods",
+   "name": "Pistol: Rapid Fire Trigger",
+   "desc": "Krell Canyon: throw a battery bot into the socket beside the vendor",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-slug-chamber",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Slug Chamber",
+   "desc": "Krell Canyon: opening beside the first nectar plant in the caves",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-shrapnel-upgrade",
+   "group": "Constructo Mods",
+   "name": "Bomb: Shrapnel Upgrade",
+   "desc": "Battleplex: first win of Return to Sender",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-impactor-upgrade",
+   "group": "Constructo Mods",
+   "name": "Pistol: Impactor Upgrade",
+   "desc": "Battleplex: first win of The Art of Negotiation",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-galvanic-upgrade",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Galvanic Upgrade",
+   "desc": "Battleplex: first win of Agorian Roulette",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-lance-chamber",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Lance Chamber",
+   "desc": "Zanifar: bolt trail behind the crane after oiling the crank",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-double-barrel",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Double Barrel",
+   "desc": "Kill all 25 enemies on Korthos Omega",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-shockwave-payload",
+   "group": "Constructo Mods",
+   "name": "Bomb: Shockwave Payload",
+   "desc": "Kill all 25 enemies on Korthos Sigma",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-choke-barrel",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Choke Barrel",
+   "desc": "Kill all 25 enemies on Korthos Tau",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-scorcher-upgrade",
+   "group": "Constructo Mods",
+   "name": "Pistol: Scorcher Upgrade",
+   "desc": "Vapedia: jump the gap outside after the room of enemies",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-detonator-upgrade",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Detonator Upgrade",
+   "desc": "Battleplex: first win of The Exterminator",
+   "steps": []
+  },
+  {
+   "id": "mod-pistol-ricochet-upgrade",
+   "group": "Constructo Mods",
+   "name": "Pistol: Ricochet Upgrade",
+   "desc": "Nefarious Station: behind the rocks left of the armour vendor",
+   "steps": []
+  },
+  {
+   "id": "mod-shotgun-perforator-upgrade",
+   "group": "Constructo Mods",
+   "name": "Shotgun: Perforator Upgrade",
+   "desc": "Kill all 40 enemies on Bernilius Sigma",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-toxic-upgrade",
+   "group": "Constructo Mods",
+   "name": "Bomb: Toxic Upgrade",
+   "desc": "Kill all 30 enemies on Bernilius Tau",
+   "steps": []
+  },
+  {
+   "id": "mod-bomb-barrage-upgrade",
+   "group": "Constructo Mods",
+   "name": "Bomb: Barrage Upgrade",
+   "desc": "Kill all 40 enemies on Corvus Tau",
+   "steps": []
+  },
+  {
+   "id": "wpn-omniwrench",
+   "group": "Weapons",
+   "name": "Omniwrench",
+   "desc": "Owned from the start; it has no levels",
+   "steps": []
+  },
+  {
+   "id": "wpn-constructo-pistol",
+   "group": "Weapons",
+   "name": "Constructo Pistol",
+   "desc": "Owned from the start",
+   "steps": []
+  },
+  {
+   "id": "wpn-constructo-bomb",
+   "group": "Weapons",
+   "name": "Constructo Bomb",
+   "desc": "Buy for 1,000 bolts from Quantos on",
+   "steps": []
+  },
+  {
+   "id": "wpn-sonic-eruptor",
+   "group": "Weapons",
+   "name": "Sonic Eruptor",
+   "desc": "Buy for 4,000 bolts from Quantos on",
+   "steps": []
+  },
+  {
+   "id": "wpn-mr-zurkon",
+   "group": "Weapons",
+   "name": "Mr. Zurkon",
+   "desc": "Buy for 6,000 bolts from Vorselon's ship on",
+   "steps": []
+  },
+  {
+   "id": "wpn-dynamo-of-doom",
+   "group": "Weapons",
+   "name": "Dynamo of Doom",
+   "desc": "Buy for 16,000 bolts from Molonoth Fields on",
+   "steps": []
+  },
+  {
+   "id": "wpn-tesla-spikes",
+   "group": "Weapons",
+   "name": "Tesla Spikes",
+   "desc": "Buy for 19,000 bolts from Axiom City on",
+   "steps": []
+  },
+  {
+   "id": "wpn-groovitron-glove",
+   "group": "Weapons",
+   "name": "Groovitron Glove",
+   "desc": "Buy for 22,000 bolts from the Battleplex on",
+   "steps": []
+  },
+  {
+   "id": "wpn-plasma-striker",
+   "group": "Weapons",
+   "name": "Plasma Striker",
+   "desc": "Buy for 33,000 bolts from Krell Canyon on",
+   "steps": []
+  },
+  {
+   "id": "wpn-cryomine-glove",
+   "group": "Weapons",
+   "name": "CryoMine Glove",
+   "desc": "Buy for 41,000 bolts from Tombli Outpost on",
+   "steps": []
+  },
+  {
+   "id": "wpn-buzz-blades",
+   "group": "Weapons",
+   "name": "Buzz Blades",
+   "desc": "Buy for 48,000 bolts from the second Vorselon ship visit",
+   "steps": []
+  },
+  {
+   "id": "wpn-mag-net-launcher",
+   "group": "Weapons",
+   "name": "Mag-Net Launcher",
+   "desc": "Buy for 74,000 bolts from Vapedia on",
+   "steps": []
+  },
+  {
+   "id": "wpn-rift-inducer-5000",
+   "group": "Weapons",
+   "name": "Rift Inducer 5000",
+   "desc": "Buy for 91,000 bolts from Nefarious Station on",
+   "steps": []
+  },
+  {
+   "id": "wpn-negotiator",
+   "group": "Weapons",
+   "name": "Negotiator",
+   "desc": "Bronze Cup prize",
+   "steps": []
+  },
+  {
+   "id": "wpn-spiral-of-death",
+   "group": "Weapons",
+   "name": "Spiral of Death",
+   "desc": "Silver Cup prize",
+   "steps": []
+  },
+  {
+   "id": "wpn-constructo-shotgun",
+   "group": "Weapons",
+   "name": "Constructo Shotgun",
+   "desc": "Gold Cup prize",
+   "steps": []
+  },
+  {
+   "id": "wpn-chimp-o-matic",
+   "group": "Weapons",
+   "name": "Chimp-o-Matic",
+   "desc": "Raritanium Cup prize",
+   "steps": []
+  },
+  {
+   "id": "wpn-ryno-v",
+   "group": "Weapons",
+   "name": "RYNO V",
+   "desc": "Built by the Smuggler in Axiom City once you hold all 10 holo-plans",
+   "steps": []
+  },
+  {
+   "id": "wpn5-constructo-pistol",
+   "group": "Weapons at level 5",
+   "name": "Mega Constructo Pistol",
+   "desc": "Use the Constructo Pistol until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-constructo-bomb",
+   "group": "Weapons at level 5",
+   "name": "Mega Constructo Bomb",
+   "desc": "Use the Constructo Bomb until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-sonic-eruptor",
+   "group": "Weapons at level 5",
+   "name": "Super Sonic Eruptor",
+   "desc": "Use the Sonic Eruptor until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-mr-zurkon",
+   "group": "Weapons at level 5",
+   "name": "Zurkon the Destroyer",
+   "desc": "Use the Mr. Zurkon until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-dynamo-of-doom",
+   "group": "Weapons at level 5",
+   "name": "Dynamo of Devastation",
+   "desc": "Use the Dynamo of Doom until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-tesla-spikes",
+   "group": "Weapons at level 5",
+   "name": "Storm Spikes",
+   "desc": "Use the Tesla Spikes until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-groovitron-glove",
+   "group": "Weapons at level 5",
+   "name": "Groovibomb Glove",
+   "desc": "Use the Groovitron Glove until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-plasma-striker",
+   "group": "Weapons at level 5",
+   "name": "Plasma Slayer",
+   "desc": "Use the Plasma Striker until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-cryomine-glove",
+   "group": "Weapons at level 5",
+   "name": "Blizzard Mine Glove",
+   "desc": "Use the CryoMine Glove until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-buzz-blades",
+   "group": "Weapons at level 5",
+   "name": "Doom Blades",
+   "desc": "Use the Buzz Blades until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-mag-net-launcher",
+   "group": "Weapons at level 5",
+   "name": "Mag-Net Cannon",
+   "desc": "Use the Mag-Net Launcher until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-rift-inducer-5000",
+   "group": "Weapons at level 5",
+   "name": "Rift Ripper 5000",
+   "desc": "Use the Rift Inducer 5000 until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-negotiator",
+   "group": "Weapons at level 5",
+   "name": "Judicator",
+   "desc": "Use the Negotiator until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-spiral-of-death",
+   "group": "Weapons at level 5",
+   "name": "Spiral of Carnage",
+   "desc": "Use the Spiral of Death until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-constructo-shotgun",
+   "group": "Weapons at level 5",
+   "name": "Mega Constructo Shotgun",
+   "desc": "Use the Constructo Shotgun until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-chimp-o-matic",
+   "group": "Weapons at level 5",
+   "name": "Chimpositron",
+   "desc": "Use the Chimp-o-Matic until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "wpn5-ryno-v",
+   "group": "Weapons at level 5",
+   "name": "Mega RYNO V",
+   "desc": "Use the RYNO V until it reaches level 5",
+   "steps": []
+  },
+  {
+   "id": "omega-constructo-pistol",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Constructo Pistol",
+   "desc": "Challenge Mode: buy the Omega Constructo Pistol (96,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-constructo-bomb",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Constructo Bomb",
+   "desc": "Challenge Mode: buy the Omega Constructo Bomb (104,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-sonic-eruptor",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Super Sonic Eruptor",
+   "desc": "Challenge Mode: buy the Omega Sonic Eruptor (122,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-mr-zurkon",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Zurkon the Destroyer",
+   "desc": "Challenge Mode: buy the Omega Mr. Zurkon (147,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-dynamo-of-doom",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Dynamo of Devastation",
+   "desc": "Challenge Mode: buy the Omega Dynamo of Doom (171,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-tesla-spikes",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Storm Spikes",
+   "desc": "Challenge Mode: buy the Omega Tesla Spikes (205,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-groovitron-glove",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Groovibomb Glove",
+   "desc": "Challenge Mode: buy the Omega Groovitron Glove (249,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-plasma-striker",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Plasma Slayer",
+   "desc": "Challenge Mode: buy the Omega Plasma Striker (233,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-cryomine-glove",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Blizzard Mine Glove",
+   "desc": "Challenge Mode: buy the Omega CryoMine Glove (287,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-buzz-blades",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Doom Blades",
+   "desc": "Challenge Mode: buy the Omega Buzz Blades (312,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-mag-net-launcher",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Mag-Net Cannon",
+   "desc": "Challenge Mode: buy the Omega Mag-Net Launcher (402,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-rift-inducer-5000",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Rift Ripper 5000",
+   "desc": "Challenge Mode: buy the Omega Rift Inducer 5000 (499,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-negotiator",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Judicator",
+   "desc": "Challenge Mode: buy the Omega Negotiator (244,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-spiral-of-death",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Spiral of Carnage",
+   "desc": "Challenge Mode: buy the Omega Spiral of Death (278,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-constructo-shotgun",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Constructo Shotgun",
+   "desc": "Challenge Mode: buy the Omega Constructo Shotgun (255,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-chimp-o-matic",
+   "group": "Omega weapons at level 10",
+   "name": "Omega Chimpositron",
+   "desc": "Challenge Mode: buy the Omega Chimp-o-Matic (501,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "omega-ryno-v",
+   "group": "Omega weapons at level 10",
+   "name": "Omega RYNO V",
+   "desc": "Challenge Mode: buy the Omega RYNO V (1,000,000 bolts) and level it to 10",
+   "steps": []
+  },
+  {
+   "id": "arm-ectoflux",
+   "group": "Armour",
+   "name": "Ectoflux Armor",
+   "desc": "Armour vendor: 10,000 bolts, from Axiom City on",
+   "steps": []
+  },
+  {
+   "id": "arm-thermaflux",
+   "group": "Armour",
+   "name": "Thermaflux Armor",
+   "desc": "Armour vendor: 50,000 bolts, from the Battleplex on",
+   "steps": []
+  },
+  {
+   "id": "arm-hyperflux",
+   "group": "Armour",
+   "name": "Hyperflux Armor",
+   "desc": "Armour vendor: 250,000 bolts, from Gimlick Valley on",
+   "steps": []
+  },
+  {
+   "id": "ship-thrustmaster-500",
+   "group": "Aphelion Upgrades",
+   "name": "Thrustmaster 500",
+   "desc": "Given at 6 Zoni: speed boost",
+   "steps": []
+  },
+  {
+   "id": "ship-harmonic-plating",
+   "group": "Aphelion Upgrades",
+   "name": "Harmonic Plating",
+   "desc": "Given at 9 Zoni: tougher hull",
+   "steps": []
+  },
+  {
+   "id": "ship-ship-tether",
+   "group": "Aphelion Upgrades",
+   "name": "Ship Tether",
+   "desc": "Given at 12 Zoni: towing line",
+   "steps": []
+  },
+  {
+   "id": "ship-kinetic-demolishers",
+   "group": "Aphelion Upgrades",
+   "name": "Kinetic Demolishers",
+   "desc": "Given at 15 Zoni: stronger blasters",
+   "steps": []
+  },
+  {
+   "id": "ship-plasma-torpedoes",
+   "group": "Aphelion Upgrades",
+   "name": "Plasma Torpedoes",
+   "desc": "Given at 18 Zoni: lock-on missiles",
+   "steps": []
+  },
+  {
+   "id": "ship-quantum-reflector",
+   "group": "Aphelion Upgrades",
+   "name": "Quantum Reflector",
+   "desc": "Given at 21 Zoni: deflecting shield",
+   "steps": []
+  },
+  {
+   "id": "ship-polarity-plating",
+   "group": "Aphelion Upgrades",
+   "name": "Polarity Plating",
+   "desc": "Given at 24 Zoni: toughest hull",
+   "steps": []
+  },
+  {
+   "id": "ship-proton-cutters",
+   "group": "Aphelion Upgrades",
+   "name": "Proton Cutters",
+   "desc": "Given at 27 Zoni: beam blaster",
+   "steps": []
+  },
+  {
+   "id": "ship-swarm-rockets",
+   "group": "Aphelion Upgrades",
+   "name": "Swarm Rockets",
+   "desc": "Given at 30 Zoni: rocket swarm",
+   "steps": []
+  },
+  {
+   "id": "ship-xulian-overthruster",
+   "group": "Aphelion Upgrades",
+   "name": "Xulian Overthruster",
+   "desc": "Given at 35 Zoni: faster boost",
+   "steps": []
+  },
+  {
+   "id": "arena-bronze-1",
+   "group": "Battleplex Challenges",
+   "name": "Welcoming Party",
+   "desc": "Bronze Cup 1: bolts only; 1,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-bronze-2",
+   "group": "Battleplex Challenges",
+   "name": "Armageddon Outta Here",
+   "desc": "Bronze Cup 2: a Zoni; 2,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-bronze-3",
+   "group": "Battleplex Challenges",
+   "name": "Return to Sender",
+   "desc": "Bronze Cup 3: a Constructo mod; 2,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-bronze-4",
+   "group": "Battleplex Challenges",
+   "name": "Death From Above",
+   "desc": "Bronze Cup 4: a holo-plan; 3,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-bronze-5",
+   "group": "Battleplex Challenges",
+   "name": "Bros Before Foes",
+   "desc": "Bronze Cup 5: the Negotiator and the security card; 3,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-silver-1",
+   "group": "Battleplex Challenges",
+   "name": "Gone in 60 Seconds",
+   "desc": "Silver Cup 1: a gold bolt; 4,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-silver-2",
+   "group": "Battleplex Challenges",
+   "name": "Fun With Fusion Turrets",
+   "desc": "Silver Cup 2: a Zoni; 4,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-silver-3",
+   "group": "Battleplex Challenges",
+   "name": "The Art of Negotiation",
+   "desc": "Silver Cup 3: a Constructo mod; 5,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-silver-4",
+   "group": "Battleplex Challenges",
+   "name": "Name Your Poison",
+   "desc": "Silver Cup 4: the Box Basher 2000; 5,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-silver-5",
+   "group": "Battleplex Challenges",
+   "name": "Triumvirate of Terror",
+   "desc": "Silver Cup 5: the Spiral of Death; 6,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-gold-1",
+   "group": "Battleplex Challenges",
+   "name": "Untouchable",
+   "desc": "Gold Cup 1: a gold bolt; 6,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-gold-2",
+   "group": "Battleplex Challenges",
+   "name": "Endangered Species",
+   "desc": "Gold Cup 2: a Zoni; 7,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-gold-3",
+   "group": "Battleplex Challenges",
+   "name": "The Quick and the Dead",
+   "desc": "Gold Cup 3: the Armor Magnetizer; 8,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-gold-4",
+   "group": "Battleplex Challenges",
+   "name": "Agorian Roulette",
+   "desc": "Gold Cup 4: a Constructo mod; 8,500 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-gold-5",
+   "group": "Battleplex Challenges",
+   "name": "Double Jeopardy",
+   "desc": "Gold Cup 5: the Constructo Shotgun; 9,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-raritanium-1",
+   "group": "Battleplex Challenges",
+   "name": "Fire Proof",
+   "desc": "Raritanium Cup 1: a Zoni; 5,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-raritanium-2",
+   "group": "Battleplex Challenges",
+   "name": "Toxic Engagement",
+   "desc": "Raritanium Cup 2: a holo-plan; 10,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-raritanium-3",
+   "group": "Battleplex Challenges",
+   "name": "The Exterminator",
+   "desc": "Raritanium Cup 3: a Constructo mod; 15,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-raritanium-4",
+   "group": "Battleplex Challenges",
+   "name": "Battery Bots on the Battlefield",
+   "desc": "Raritanium Cup 4: the Treasure Mapper; 20,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "arena-raritanium-5",
+   "group": "Battleplex Challenges",
+   "name": "Overkill",
+   "desc": "Raritanium Cup 5: the Chimp-o-Matic; 25,000 bolts on first win",
+   "steps": []
+  },
+  {
+   "id": "mission-phylax-smuggler-fighter-attack",
+   "group": "Space Missions",
+   "name": "Phylax: Smuggler fighter attack",
+   "desc": "Smuggler: down the fighters, then the Nefarious ship",
+   "steps": []
+  },
+  {
+   "id": "mission-phylax-irradiated-asteroids",
+   "group": "Space Missions",
+   "name": "Phylax: Irradiated asteroids",
+   "desc": "Phylax Depot: shoot the irradiated asteroids",
+   "steps": []
+  },
+  {
+   "id": "mission-phylax-stranded-terachnoid",
+   "group": "Space Missions",
+   "name": "Phylax: Stranded Terachnoid",
+   "desc": "Tow the stranded ship to the depot; needs the Ship Tether",
+   "steps": []
+  },
+  {
+   "id": "mission-vela-vullard-tow",
+   "group": "Space Missions",
+   "name": "Vela: Vullard tow",
+   "desc": "Vela Depot: tow the Vullard ship through an ambush",
+   "steps": []
+  },
+  {
+   "id": "mission-vela-comet-sample",
+   "group": "Space Missions",
+   "name": "Vela: Comet sample",
+   "desc": "Vela Depot: take a comet core sample; needs Harmonic Plating and the Ship Tether",
+   "steps": []
+  },
+  {
+   "id": "mission-vela-orions-junk",
+   "group": "Space Missions",
+   "name": "Vela: Orion's junk",
+   "desc": "Orion's ship: tow 3 pieces of junk; needs the Ship Tether",
+   "steps": []
+  },
+  {
+   "id": "mission-korthos-agorian-escort",
+   "group": "Space Missions",
+   "name": "Korthos: Agorian escort",
+   "desc": "Escort the Agorian champion to the Battleplex",
+   "steps": []
+  },
+  {
+   "id": "mission-korthos-junk-hauler-tow",
+   "group": "Space Missions",
+   "name": "Korthos: Junk hauler tow",
+   "desc": "Tow the Vullard junk hauler",
+   "steps": []
+  },
+  {
+   "id": "mission-korthos-omnigasket-delivery",
+   "group": "Space Missions",
+   "name": "Korthos: OmniGasket delivery",
+   "desc": "Korthos Depot: fetch the gasket from Korthos Beta",
+   "steps": []
+  },
+  {
+   "id": "mission-korthos-destroy-the-holo-boards",
+   "group": "Space Missions",
+   "name": "Korthos: Destroy the holo-boards",
+   "desc": "Korthos Alpha: destroy 3 holo-boards",
+   "steps": []
+  },
+  {
+   "id": "mission-korthos-return-the-holo-boards",
+   "group": "Space Missions",
+   "name": "Korthos: Return the holo-boards",
+   "desc": "Korthos Depot: tow the boards back",
+   "steps": []
+  },
+  {
+   "id": "mission-korthos-set-up-the-holo-boards",
+   "group": "Space Missions",
+   "name": "Korthos: Set up the holo-boards",
+   "desc": "Korthos Alpha: set the boards up",
+   "steps": []
+  },
+  {
+   "id": "mission-bernilius-spy-satellites",
+   "group": "Space Missions",
+   "name": "Bernilius: Spy satellites",
+   "desc": "Smuggler: deal with the spy satellites, after Carina",
+   "steps": []
+  },
+  {
+   "id": "mission-bernilius-terachnoid-convoy",
+   "group": "Space Missions",
+   "name": "Bernilius: Terachnoid convoy",
+   "desc": "Protect the convoy, after Carina",
+   "steps": []
+  },
+  {
+   "id": "mission-corvus-warlock-escort",
+   "group": "Space Missions",
+   "name": "Corvus: Warlock escort",
+   "desc": "Escort the Warlock to Snookiebear",
+   "steps": []
+  },
+  {
+   "id": "mission-corvus-depot-clean-up",
+   "group": "Space Missions",
+   "name": "Corvus: Depot clean-up",
+   "desc": "Corvus Depot: destroy 50 ships",
+   "steps": []
+  },
+  {
+   "id": "skin-mustachio-furioso",
+   "group": "Skins",
+   "name": "Mustachio Furioso",
+   "desc": "Unlocks at 9 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-agorian-warrior",
+   "group": "Skins",
+   "name": "Agorian Warrior",
+   "desc": "Unlocks at 16 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-dan-johnson",
+   "group": "Skins",
+   "name": "Dan Johnson",
+   "desc": "Unlocks at 24 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-alister-azimuth",
+   "group": "Skins",
+   "name": "Alister Azimuth",
+   "desc": "Unlocks at 32 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-dr-nefarious",
+   "group": "Skins",
+   "name": "Dr. Nefarious",
+   "desc": "Unlocks at 40 gold bolts",
+   "steps": []
+  },
+  {
+   "id": "skin-captain-ratchet",
+   "group": "Skins",
+   "name": "Captain Ratchet",
+   "desc": "Needs your own Quest for Booty save data",
+   "excluded": "Needs a Quest for Booty save on the same system, and this playthrough starts with no earlier saves"
+  },
+  {
+   "id": "skin-bancho-ratchet",
+   "group": "Skins",
+   "name": "Bancho Ratchet",
+   "desc": "Needs a button code entered from the pause menu",
+   "steps": []
+  },
+  {
+   "id": "skin-hot-rod",
+   "group": "Skins",
+   "name": "Hot Rod",
+   "desc": "Ship look, not a Ratchet skin: pre-order code, also offered by the Customize Aphelion cheat",
+   "steps": []
+  },
+  {
+   "id": "cheat-customize-aphelion",
+   "group": "Cheats",
+   "name": "Customize Aphelion",
+   "desc": "Unlocks at 100 skill points: ship looks",
+   "steps": []
+  },
+  {
+   "id": "cheat-cryomine-glove-ultra",
+   "group": "Cheats",
+   "name": "CryoMine Glove Ultra",
+   "desc": "Unlocks at 250 skill points: new glove look",
+   "steps": []
+  },
+  {
+   "id": "cheat-altered-arsenal",
+   "group": "Cheats",
+   "name": "Altered Arsenal",
+   "desc": "Unlocks at 400 skill points: weapon sizes",
+   "steps": []
+  },
+  {
+   "id": "cheat-rainbow-trails",
+   "group": "Cheats",
+   "name": "Rainbow Trails",
+   "desc": "Unlocks at 550 skill points: coloured projectiles",
+   "steps": []
+  },
+  {
+   "id": "cheat-wrench-replacements",
+   "group": "Cheats",
+   "name": "Wrench Replacements",
+   "desc": "Unlocks at 700 skill points: other wrench models",
+   "steps": []
+  },
+  {
+   "id": "cheat-time-distortion",
+   "group": "Cheats",
+   "name": "Time Distortion",
+   "desc": "Unlocks at 850 skill points: game speed",
+   "steps": []
+  },
+  {
+   "id": "cheat-mirrored-levels",
+   "group": "Cheats",
+   "name": "Mirrored Levels",
+   "desc": "Unlocks at 1,000 skill points: mirrored world",
+   "steps": []
+  },
+  {
+   "id": "prog-story-hard",
+   "group": "Progress",
+   "name": "Story complete on Hard",
+   "desc": "Beat Azimuth with the difficulty on Hard",
+   "steps": []
+  },
+  {
+   "id": "prog-vorselon",
+   "group": "Progress",
+   "name": "Vorselon defeated",
+   "desc": "Post-game fight in Corvus with all 40 Zoni",
+   "steps": []
+  },
+  {
+   "id": "prog-museum",
+   "group": "Progress",
+   "name": "Insomniac Museum visited",
+   "desc": "Opens after the last Vorselon fight",
+   "steps": []
+  },
+  {
+   "id": "prog-challenge-mode",
+   "group": "Progress",
+   "name": "Challenge Mode complete",
+   "desc": "Finish the story again in Challenge Mode",
+   "steps": []
+  },
+  {
+   "id": "prog-hero-max-level",
+   "group": "Progress",
+   "name": "Hero level 19",
+   "desc": "Level cap: 199 health at 1,000,000 XP",
+   "steps": []
+  }
+ ]
 }
