@@ -4,19 +4,20 @@
   "title": "Portal: Blue Portals",
   "series": "portal",
   "platform": "pc",
-  "edition": "Mod for the Steam version",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "Mod for the Steam version, Blue Portals 2014 (1.8.0)",
+  "status": "complete",
+  "writtenThrough": "13-bonus-ruby",
   "goal": "full-100",
+  "cover": "media/cover.jpg",
   "device": {
     "runsVia": "Steam on the Steam Deck",
     "compat": "unknown",
-    "notes": "Not researched yet.",
+    "notes": "No report of this mod on a Steam Deck was found. Setup starts with a launch test.",
     "verified": false
   },
   "difficulty": {
-    "setting": "Not researched yet",
-    "notes": "Research starts once the mod is installed."
+    "setting": "No difficulty menu",
+    "notes": "The mod switches difficulty off."
   },
   "theme": {
     "family": "portal"
@@ -30,10 +31,36 @@
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-chambers-00-02",
+    "02-chambers-03-04",
+    "03-chamber-05",
+    "04-chamber-06",
+    "05-chamber-07",
+    "06-chamber-08",
+    "07-chamber-09",
+    "08-chamber-10",
+    "09-extended-00-04",
+    "10-extended-05-06",
+    "11-extended-07-09",
+    "12-bonus-short",
+    "13-bonus-ruby"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-one-blue-portal",
+    "03-flinging",
+    "04-cubes",
+    "05-magnets",
+    "06-water",
+    "07-timers",
+    "08-fire-and-ice",
+    "09-light",
+    "10-wind",
+    "11-turrets",
+    "12-laser-cube",
+    "13-echo-gun",
+    "14-extras"
   ],
   "databases": [],
   "glossary": {}

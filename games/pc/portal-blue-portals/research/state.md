@@ -1,11 +1,12 @@
 # Research state
 
 - Scope: ../intake.md
-- Current stage: Stage 1. The owner downloaded `BluePortals2014.7z` on 2026-12-24. It installs to `Steam/steamapps/sourcemods` and needs Portal installed. Maps: `bp_00-01` to `bp_11`, eight two-portal maps (`bp_both-m1` to `m8`) and three bonus maps
-- Last updated: 2026-12-24
+- Current stage: complete, not yet played through. Fact-checked in three parts (05 to 07 also against a second video), reviewed end to end, app-checked at 1280x712
+- Last updated: 2026-12-25
 - Known so far:
-  - Chambers 00 to 10, extended play 01 to 09, 3 bonus maps and new cube types (Portal Wiki)
-  - The Portal Wiki has walkthroughs for chambers 00 to 02 only, so the maps must supply the rest
-  - No Steam Deck reports looked up yet
-- Next: Read its maps with the tools in ../../portal/research/source-notes/tools
-- Related: ../../portal
+  - 11 campaign chambers, the ending, 8 Extended Play maps and 3 bonus maps, all solved in source-notes/solve
+  - No achievements. Checklist: 32 items in ../coverage.json (maps, secret room, eight radios)
+  - The mod files are kept in source-notes/game; the owner's archive is `D:/Steam Deck Game Files/PC/Portal/BluePortals2014.7z`, checked identical
+- Next: owner playtest
+- Outstanding: to-confirm.md
+- Related: ../../portal, ../../portal-rexaura

@@ -1,4 +1,261 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "chamber-00",
+      "group": "Main campaign",
+      "name": "Test chamber 00",
+      "steps": [
+        "01-chambers-00-02-chamber-00"
+      ]
+    },
+    {
+      "id": "chamber-01",
+      "group": "Main campaign",
+      "name": "Test chamber 01",
+      "steps": [
+        "01-chambers-00-02-chamber-01"
+      ]
+    },
+    {
+      "id": "chamber-02",
+      "group": "Main campaign",
+      "name": "Test chamber 02",
+      "steps": [
+        "01-chambers-00-02-chamber-02b"
+      ]
+    },
+    {
+      "id": "chamber-03",
+      "group": "Main campaign",
+      "name": "Test chamber 03",
+      "steps": [
+        "02-chambers-03-04-chamber-03c"
+      ]
+    },
+    {
+      "id": "chamber-04",
+      "group": "Main campaign",
+      "name": "Test chamber 04",
+      "steps": [
+        "02-chambers-03-04-chamber-04b"
+      ]
+    },
+    {
+      "id": "chamber-05",
+      "group": "Main campaign",
+      "name": "Test chamber 05",
+      "steps": [
+        "03-chamber-05-exit"
+      ]
+    },
+    {
+      "id": "chamber-06",
+      "group": "Main campaign",
+      "name": "Test chamber 06",
+      "steps": [
+        "04-chamber-06-exit"
+      ]
+    },
+    {
+      "id": "chamber-07",
+      "group": "Main campaign",
+      "name": "Test chamber 07",
+      "steps": [
+        "05-chamber-07-room-4"
+      ]
+    },
+    {
+      "id": "chamber-08",
+      "group": "Main campaign",
+      "name": "Test chamber 08",
+      "steps": [
+        "06-chamber-08-exit"
+      ]
+    },
+    {
+      "id": "chamber-09",
+      "group": "Main campaign",
+      "name": "Test chamber 09",
+      "steps": [
+        "07-chamber-09-water-cube"
+      ]
+    },
+    {
+      "id": "chamber-10",
+      "group": "Main campaign",
+      "name": "Test chamber 10",
+      "steps": [
+        "08-chamber-10-room-5"
+      ]
+    },
+    {
+      "id": "ending",
+      "group": "Main campaign",
+      "name": "The ending",
+      "steps": [
+        "08-chamber-10-ending"
+      ]
+    },
+    {
+      "id": "extended-00-01",
+      "group": "Extended Play",
+      "name": "Chambers 00 and 01",
+      "steps": [
+        "09-extended-00-04-m01"
+      ]
+    },
+    {
+      "id": "extended-02-03",
+      "group": "Extended Play",
+      "name": "Chambers 02 and 03",
+      "steps": [
+        "09-extended-00-04-m03"
+      ]
+    },
+    {
+      "id": "extended-04",
+      "group": "Extended Play",
+      "name": "Chamber 04",
+      "steps": [
+        "09-extended-00-04-m04"
+      ]
+    },
+    {
+      "id": "extended-05",
+      "group": "Extended Play",
+      "name": "Chamber 05",
+      "steps": [
+        "10-extended-05-06-m05b"
+      ]
+    },
+    {
+      "id": "extended-06",
+      "group": "Extended Play",
+      "name": "Chamber 06",
+      "steps": [
+        "10-extended-05-06-m06"
+      ]
+    },
+    {
+      "id": "extended-07",
+      "group": "Extended Play",
+      "name": "Chamber 07",
+      "steps": [
+        "11-extended-07-09-m07"
+      ]
+    },
+    {
+      "id": "extended-08",
+      "group": "Extended Play",
+      "name": "Chamber 08",
+      "steps": [
+        "11-extended-07-09-m08b"
+      ]
+    },
+    {
+      "id": "extended-09",
+      "group": "Extended Play",
+      "name": "Chamber 09",
+      "steps": [
+        "11-extended-07-09-m09b"
+      ]
+    },
+    {
+      "id": "bonus-twitwi",
+      "group": "Bonus maps",
+      "name": "Twitwi's Entry",
+      "steps": [
+        "12-bonus-short-twitwi"
+      ]
+    },
+    {
+      "id": "bonus-ruby",
+      "group": "Bonus maps",
+      "name": "RubyCarbuncIe's Entry",
+      "steps": [
+        "13-bonus-ruby-magnets"
+      ]
+    },
+    {
+      "id": "bonus-conversion-cubed",
+      "group": "Bonus maps",
+      "name": "Conversion Cubed",
+      "steps": [
+        "12-bonus-short-cubed-orange"
+      ]
+    },
+    {
+      "id": "secret-room",
+      "group": "Hidden things",
+      "name": "Secret room, chamber 10",
+      "steps": [
+        "08-chamber-10-secret"
+      ]
+    },
+    {
+      "id": "radio-02",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 02",
+      "steps": [
+        "01-chambers-00-02-radio"
+      ]
+    },
+    {
+      "id": "radio-03",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 03",
+      "steps": [
+        "02-chambers-03-04-radio-03"
+      ]
+    },
+    {
+      "id": "radio-04",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 04",
+      "steps": [
+        "02-chambers-03-04-radio-04"
+      ]
+    },
+    {
+      "id": "radio-05",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 05",
+      "steps": [
+        "03-chamber-05-radio"
+      ]
+    },
+    {
+      "id": "radio-06",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 06",
+      "steps": [
+        "04-chamber-06-radio"
+      ]
+    },
+    {
+      "id": "radio-08",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 08",
+      "steps": [
+        "06-chamber-08-radio"
+      ]
+    },
+    {
+      "id": "radio-09",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 09",
+      "steps": [
+        "07-chamber-09-radio"
+      ]
+    },
+    {
+      "id": "radio-10",
+      "group": "Hidden things",
+      "name": "Hidden radio, chamber 10",
+      "steps": [
+        "08-chamber-10-secret"
+      ]
+    }
+  ]
 }
