@@ -1,0 +1,2157 @@
+{
+ "id": "skills",
+ "entries": [
+  {
+   "id": "skill-aching-blood",
+   "name": "Aching Blood",
+   "firstSeen": "022-conquest-chapter-8",
+   "type": "Personal",
+   "effect": "Critical rate rises by 10.",
+   "rate": "With a forged weapon whose name has 12 letters or more",
+   "learn": "Personal skill of [Odin](db:units/unit-odin), never passed on",
+   "who": "[Odin](db:units/unit-odin)"
+  },
+  {
+   "id": "skill-aegis",
+   "name": "Aegis",
+   "type": "Chance",
+   "effect": "Halves a hit from bows, tomes, scrolls, daggers, shuriken, dragonstones, breath and rocks.",
+   "rate": "Skill, in %",
+   "learn": "[Paladin](db:classes/class-paladin) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-aether",
+   "name": "Aether",
+   "type": "Chance",
+   "effect": "Two hits in a row: the first heals like Sol, the second pierces like Luna.",
+   "rate": "Skill ÷ 2, in %",
+   "learn": "[Vanguard](db:classes/class-vanguard) Lv 25, [Great Lord](db:classes/class-great-lord) Lv 25, Skill book: [Aether](db:items/item-aether)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-aggressor",
+   "name": "Aggressor",
+   "type": "Attack",
+   "effect": "Deals 7 more damage.",
+   "rate": "When starting a fight",
+   "learn": "[Dread Fighter](db:classes/class-dread-fighter) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-air-superiority",
+   "name": "Air Superiority",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 30.",
+   "rate": "Against fliers",
+   "learn": "[Kinshi Knight](db:classes/class-kinshi-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-amaterasu",
+   "name": "Amaterasu",
+   "type": "Healing",
+   "effect": "Allies within 2 spaces heal 20% of maximum HP at the start of the turn.",
+   "rate": "Every turn",
+   "learn": "[Kinshi Knight](db:classes/class-kinshi-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-aptitude",
+   "name": "Aptitude",
+   "type": "Experience",
+   "effect": "Every growth rate rises by 10 points.",
+   "rate": "At each level up",
+   "learn": "[Villager](db:classes/class-villager) Lv 1",
+   "who": "[Mozu](db:units/unit-mozu)"
+  },
+  {
+   "id": "skill-armor-shield",
+   "name": "Armor Shield",
+   "type": "Defence",
+   "effect": "Weapons against armour deal no bonus damage.",
+   "rate": "Always",
+   "learn": "Skill book: [Armor Shield](db:items/item-armor-shield)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-armored-blow",
+   "name": "Armored Blow",
+   "type": "Attack",
+   "effect": "Takes 10 less physical damage.",
+   "rate": "When starting a fight",
+   "learn": "[Great Knight](db:classes/class-great-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-astra",
+   "name": "Astra",
+   "type": "Chance",
+   "effect": "Five hits in a row at half damage each.",
+   "rate": "Skill ÷ 2, in %",
+   "learn": "[Swordmaster](db:classes/class-swordmaster) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-awakening",
+   "name": "Awakening",
+   "type": "Attack",
+   "effect": "Hit, Avoid, critical rate and Dodge rise by 30.",
+   "rate": "At half HP or less",
+   "learn": "[Great Lord](db:classes/class-great-lord) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-axebreaker",
+   "name": "Axebreaker",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 50.",
+   "rate": "Against axes and clubs",
+   "learn": "[Hero](db:classes/class-hero) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-axefaire",
+   "name": "Axefaire",
+   "type": "Attack",
+   "effect": "Deals 5 more damage with axes and clubs.",
+   "rate": "Always",
+   "learn": "[Berserker](db:classes/class-berserker) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-beast-shield",
+   "name": "Beast Shield",
+   "type": "Defence",
+   "effect": "Weapons against beasts and mounted units deal no bonus damage.",
+   "rate": "Always",
+   "learn": "Skill book: [Beast Shield](db:items/item-beast-shield)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-beastbane",
+   "name": "Beastbane",
+   "type": "Attack",
+   "effect": "A transformed Kitsune or Wolfskin deals bonus damage to beasts and mounted units.",
+   "rate": "Always, while transformed",
+   "learn": "[Wolfskin](db:classes/class-wolfskin) Lv 10, [Kitsune](db:classes/class-kitsune) Lv 10",
+   "who": "[Kaden](db:units/unit-kaden), [Keaton](db:units/unit-keaton)"
+  },
+  {
+   "id": "skill-better-odds",
+   "name": "Better Odds",
+   "type": "Healing",
+   "effect": "Heals 40% of maximum HP at the start of the turn.",
+   "rate": "Odd turns",
+   "learn": "[Wolfssegner](db:classes/class-wolfssegner) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-bibliophile",
+   "name": "Bibliophile",
+   "firstSeen": "071-paralogue-20",
+   "type": "Personal",
+   "effect": "Critical rate rises by 10.",
+   "rate": "While carrying three or more tomes or scrolls",
+   "learn": "Personal skill of [Ophelia](db:units/unit-ophelia), never passed on",
+   "who": "[Ophelia](db:units/unit-ophelia)"
+  },
+  {
+   "id": "skill-bloodthirst",
+   "name": "Bloodthirst",
+   "firstSeen": "032-conquest-chapter-12",
+   "type": "Personal",
+   "effect": "Strength, Magic, Skill and Speed rise by 4 for one turn.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Personal skill of [Peri](db:units/unit-peri), never passed on",
+   "who": "[Peri](db:units/unit-peri)"
+  },
+  {
+   "id": "skill-bold-stance",
+   "name": "Bold Stance",
+   "type": "Command",
+   "effect": "In a pair, the partner attacks alongside instead of blocking hits.",
+   "rate": "While leading a pair",
+   "learn": "Skill book: [Bold Stance](db:items/item-bold-stance)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-born-steward",
+   "name": "Born Steward",
+   "firstSeen": "027-paralogue-4",
+   "type": "Personal",
+   "effect": "Hit and Avoid rise by 20, deals 2 more damage and takes 2 less.",
+   "rate": "In battles at the castle",
+   "learn": "Personal skill of [Dwyer](db:units/unit-dwyer), never passed on",
+   "who": "[Dwyer](db:units/unit-dwyer)"
+  },
+  {
+   "id": "skill-bowbreaker",
+   "name": "Bowbreaker",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 50.",
+   "rate": "Against bows and yumi",
+   "learn": "[Sorcerer](db:classes/class-sorcerer) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-bowfaire",
+   "name": "Bowfaire",
+   "type": "Attack",
+   "effect": "Deals 5 more damage with bows and yumi.",
+   "rate": "Always",
+   "learn": "[Sniper](db:classes/class-sniper) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-bushido",
+   "name": "Bushido",
+   "firstSeen": "047-birthright-chapter-13",
+   "type": "Personal",
+   "effect": "Critical rate rises by 10, deals 2 more damage and takes 2 less.",
+   "rate": "When supported by someone of the same or a lower level",
+   "learn": "Personal skill of [Ryoma](db:units/unit-ryoma), never passed on",
+   "who": "[Ryoma](db:units/unit-ryoma)"
+  },
+  {
+   "id": "skill-calm",
+   "name": "Calm",
+   "firstSeen": "052-paralogue-11",
+   "type": "Personal",
+   "effect": "Gains 4 Skill and 4 Resistance for one turn.",
+   "rate": "After choosing Wait",
+   "learn": "Personal skill of [Hisame](db:units/unit-hisame), never passed on",
+   "who": "[Hisame](db:units/unit-hisame)"
+  },
+  {
+   "id": "skill-camaraderie",
+   "name": "Camaraderie",
+   "type": "Healing",
+   "effect": "Heals 10% of maximum HP at the start of the turn.",
+   "rate": "When an ally is within 2 spaces",
+   "learn": "[Sky Knight](db:classes/class-sky-knight) Lv 10",
+   "who": "[Reina](db:units/unit-reina)"
+  },
+  {
+   "id": "skill-capture",
+   "name": "Capture",
+   "firstSeen": "004-birthright-chapter-7",
+   "type": "Personal",
+   "effect": "Can take a beaten enemy prisoner. Needs a Prison in the castle.",
+   "rate": "Choose Capture when attacking",
+   "learn": "Personal skill of [Orochi](db:units/unit-orochi), never passed on",
+   "who": "[Orochi](db:units/unit-orochi)"
+  },
+  {
+   "id": "skill-certain-blow",
+   "name": "Certain Blow",
+   "type": "Attack",
+   "effect": "Hit rate rises by 40.",
+   "rate": "When starting a fight",
+   "learn": "[Sniper](db:classes/class-sniper) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-charm",
+   "name": "Charm",
+   "type": "Aura",
+   "effect": "Allies within 2 spaces deal 2 more damage.",
+   "rate": "Always",
+   "learn": "[Lodestar](db:classes/class-lodestar) Lv 10, [Great Lord](db:classes/class-great-lord) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-chivalry",
+   "name": "Chivalry",
+   "firstSeen": "070-conquest-chapter-16",
+   "type": "Personal",
+   "effect": "Deals 2 more damage and takes 2 less.",
+   "rate": "Against enemies at full HP",
+   "learn": "Personal skill of [Xander](db:units/unit-xander), never passed on",
+   "who": "[Xander](db:units/unit-xander)"
+  },
+  {
+   "id": "skill-clarity",
+   "name": "Clarity",
+   "type": "Healing",
+   "effect": "Stat losses wear off twice as fast.",
+   "rate": "Always",
+   "learn": "[Dread Fighter](db:classes/class-dread-fighter) Lv 25",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-collector",
+   "name": "Collector",
+   "firstSeen": "062-conquest-chapter-14",
+   "type": "Personal",
+   "effect": "Hands you three gems or ingredients.",
+   "rate": "Luck, in %, turns 1 to 7",
+   "learn": "Personal skill of [Keaton](db:units/unit-keaton), never passed on",
+   "who": "[Keaton](db:units/unit-keaton)"
+  },
+  {
+   "id": "skill-competitive",
+   "name": "Competitive",
+   "firstSeen": "019-birthright-chapter-10",
+   "type": "Personal",
+   "effect": "Critical rate rises by 10, deals 3 more damage and takes 1 less.",
+   "rate": "When supported by someone of the same or a higher level",
+   "learn": "Personal skill of [Takumi](db:units/unit-takumi), never passed on",
+   "who": "[Takumi](db:units/unit-takumi)"
+  },
+  {
+   "id": "skill-counter",
+   "name": "Counter",
+   "type": "Defence",
+   "effect": "An enemy that attacks from the next space takes the same damage it deals.",
+   "rate": "When attacked from the next space",
+   "learn": "[Oni Chieftain](db:classes/class-oni-chieftain) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-countercurse",
+   "name": "Countercurse",
+   "firstSeen": "024-conquest-chapter-9",
+   "type": "Personal",
+   "effect": "The attacker takes half the damage it deals.",
+   "rate": "When attacked with magic",
+   "learn": "Personal skill of [Nyx](db:units/unit-nyx), never passed on",
+   "who": "[Nyx](db:units/unit-nyx)"
+  },
+  {
+   "id": "skill-countermagic",
+   "name": "Countermagic",
+   "type": "Defence",
+   "effect": "An enemy that attacks with magic takes the same damage it deals.",
+   "rate": "When attacked with magic",
+   "learn": "[Great Master](db:classes/class-great-master) Lv 15, [Priestess](db:classes/class-priestess) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dancing-blade",
+   "name": "Dancing Blade",
+   "type": "Stat bonus",
+   "effect": "Speed rises by 3, Defence drops by 1.",
+   "rate": "Always",
+   "learn": "[Lodestar](db:classes/class-lodestar) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-darting-blow",
+   "name": "Darting Blow",
+   "type": "Attack",
+   "effect": "Counts as 5 faster when a second attack is decided.",
+   "rate": "When starting a fight",
+   "learn": "[Sky Knight](db:classes/class-sky-knight) Lv 1",
+   "who": "[Subaki](db:units/unit-subaki), [Hinoka](db:units/unit-hinoka), [Reina](db:units/unit-reina)"
+  },
+  {
+   "id": "skill-daydream",
+   "name": "Daydream",
+   "firstSeen": "068-paralogue-22",
+   "type": "Personal",
+   "effect": "Deals 2 more damage and takes 2 less.",
+   "rate": "Next to two men who are paired up",
+   "learn": "Personal skill of [Nina](db:units/unit-nina), never passed on",
+   "who": "[Nina](db:units/unit-nina)"
+  },
+  {
+   "id": "skill-death-blow",
+   "name": "Death Blow",
+   "type": "Attack",
+   "effect": "Critical rate rises by 20.",
+   "rate": "When starting a fight",
+   "learn": "[Oni Chieftain](db:classes/class-oni-chieftain) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-defender",
+   "name": "Defender",
+   "type": "Stat bonus",
+   "effect": "All stats except HP rise by 1.",
+   "rate": "While leading a pair",
+   "learn": "[Paladin](db:classes/class-paladin) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-defense-plus-2",
+   "name": "Defense +2",
+   "type": "Stat bonus",
+   "effect": "Defence rises by 2.",
+   "rate": "Always",
+   "learn": "[Knight](db:classes/class-knight) Lv 1",
+   "who": "[Effie](db:units/unit-effie), [Benny](db:units/unit-benny)"
+  },
+  {
+   "id": "skill-defensetaker",
+   "name": "Defensetaker",
+   "type": "Attack",
+   "effect": "Defence rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Skill book: [Defensetaker](db:items/item-defensetaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-demoiselle",
+   "name": "Demoiselle",
+   "type": "Aura",
+   "effect": "Men within 2 spaces on your side take 2 less damage.",
+   "rate": "Always",
+   "learn": "[Troubadour](db:classes/class-troubadour) Lv 10",
+   "who": "[Felicia](db:units/unit-felicia), [Flora](db:units/unit-flora)"
+  },
+  {
+   "id": "skill-devoted-partner",
+   "name": "Devoted Partner",
+   "firstSeen": "001-opening-1",
+   "type": "Personal",
+   "effect": "Corrin deals 2 more damage and takes 2 less.",
+   "rate": "While supporting Corrin",
+   "learn": "Personal skill of [Felicia](db:units/unit-felicia), never passed on",
+   "who": "[Felicia](db:units/unit-felicia)"
+  },
+  {
+   "id": "skill-divine-retribution",
+   "name": "Divine Retribution",
+   "firstSeen": "013-birthright-chapter-8",
+   "type": "Personal",
+   "effect": "An enemy that hits from the next space takes half the damage it deals.",
+   "rate": "With no weapon equipped",
+   "learn": "Personal skill of [Azama](db:units/unit-azama), never passed on",
+   "who": "[Azama](db:units/unit-azama)"
+  },
+  {
+   "id": "skill-divine-shield",
+   "name": "Divine Shield",
+   "type": "Enemy only",
+   "effect": "Halves damage taken. Safe from Lethality, poison and skills that return damage.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-draconic-heir",
+   "name": "Draconic Heir",
+   "firstSeen": "026-paralogue-2",
+   "type": "Personal",
+   "effect": "Heals 15% of maximum HP at the start of the turn.",
+   "rate": "With a Dragonstone equipped",
+   "learn": "Personal skill of [Kana](db:units/unit-kana), never passed on",
+   "who": "[Kana](db:units/unit-kana)"
+  },
+  {
+   "id": "skill-draconic-hex",
+   "name": "Draconic Hex",
+   "type": "After battle",
+   "effect": "The enemy fought loses 4 from every stat except HP. The loss shrinks by 1 a turn.",
+   "rate": "After any battle",
+   "learn": "[Nohr Noble](db:classes/class-nohr-noble) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dragon-fang",
+   "name": "Dragon Fang",
+   "type": "Chance",
+   "effect": "The hit gains half of the unit's attack as extra damage.",
+   "rate": "Skill × 0.75, in %",
+   "learn": "[Nohr Princess](db:classes/class-nohr-princess-prince) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dragon-ward",
+   "name": "Dragon Ward",
+   "type": "Chance",
+   "effect": "Halves a hit on an ally standing next to this unit.",
+   "rate": "Half of that ally's Luck, in %",
+   "learn": "[Hoshido Noble](db:classes/class-hoshido-noble) Lv 5",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rate": "Twice that ally's Luck, in %"
+    }
+   }
+  },
+  {
+   "id": "skill-dragonskin",
+   "name": "Dragonskin",
+   "type": "Enemy only",
+   "effect": "Halves damage taken and the chance of critical hits and attack skills against it. Safe from Lethality, poison and skills that return damage.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dual-guardsman",
+   "name": "Dual Guardsman",
+   "type": "Defence",
+   "effect": "Fills the pair's block gauge faster.",
+   "rate": "While in the back of a pair",
+   "learn": "[Lodestar](db:classes/class-lodestar) Lv 25",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-dual-striker",
+   "name": "Dual Striker",
+   "type": "Aura",
+   "effect": "The ally this unit supports deals 3 more damage.",
+   "rate": "While supporting",
+   "learn": "[Great Lord](db:classes/class-great-lord) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-duelists-blow",
+   "name": "Duelist's Blow",
+   "type": "Attack",
+   "effect": "Avoid rises by 30.",
+   "rate": "When starting a fight",
+   "learn": "[Samurai](db:classes/class-samurai) Lv 1",
+   "who": "[Hana](db:units/unit-hana), [Hinata](db:units/unit-hinata), [Ryoma](db:units/unit-ryoma), [Fuga](db:units/unit-fuga)"
+  },
+  {
+   "id": "skill-elbow-room",
+   "name": "Elbow Room",
+   "type": "Attack",
+   "effect": "Deals 3 more damage.",
+   "rate": "On open ground without a terrain effect",
+   "learn": "[Cavalier](db:classes/class-cavalier) Lv 1",
+   "who": "[Gunter](db:units/unit-gunter), [Silas](db:units/unit-silas), [Peri](db:units/unit-peri), [Xander](db:units/unit-xander)"
+  },
+  {
+   "id": "skill-evasive-partner",
+   "name": "Evasive Partner",
+   "firstSeen": "001-opening-1",
+   "type": "Personal",
+   "effect": "Corrin has 15 more Avoid and takes 3 less damage.",
+   "rate": "While supporting Corrin",
+   "learn": "Personal skill of [Jakob](db:units/unit-jakob), never passed on",
+   "who": "[Jakob](db:units/unit-jakob)"
+  },
+  {
+   "id": "skill-even-better",
+   "name": "Even Better",
+   "type": "Healing",
+   "effect": "Heals 40% of maximum HP at the start of the turn.",
+   "rate": "Even turns",
+   "learn": "[Nine-Tails](db:classes/class-nine-tails) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-even-keel",
+   "name": "Even Keel",
+   "type": "Defence",
+   "effect": "Takes 4 less magic damage.",
+   "rate": "On even turns",
+   "learn": "[Dread Fighter](db:classes/class-dread-fighter) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-evenhanded",
+   "name": "Evenhanded",
+   "type": "Attack",
+   "effect": "Deals 4 more damage.",
+   "rate": "On even turns",
+   "learn": "[Kitsune](db:classes/class-kitsune) Lv 1",
+   "who": "[Kaden](db:units/unit-kaden)"
+  },
+  {
+   "id": "skill-fancy-footwork",
+   "name": "Fancy Footwork",
+   "firstSeen": "032-conquest-chapter-12",
+   "type": "Personal",
+   "effect": "Rally: allies within 2 spaces gain 1 Strength and 1 Speed for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "Personal skill of [Laslow](db:units/unit-laslow), never passed on",
+   "who": "[Laslow](db:units/unit-laslow)"
+  },
+  {
+   "id": "skill-fearsome-blow",
+   "name": "Fearsome Blow",
+   "firstSeen": "004-birthright-chapter-7",
+   "type": "Personal",
+   "effect": "Enemies next to this unit lose 20% of maximum HP.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Personal skill of [Hana](db:units/unit-hana), never passed on",
+   "who": "[Hana](db:units/unit-hana)"
+  },
+  {
+   "id": "skill-fierce-counter",
+   "name": "Fierce Counter",
+   "firstSeen": "075-paralogue-16",
+   "type": "Personal",
+   "effect": "Deals 2 more damage.",
+   "rate": "When attacked by a man",
+   "learn": "Personal skill of [Forrest](db:units/unit-forrest), never passed on",
+   "who": "[Forrest](db:units/unit-forrest)"
+  },
+  {
+   "id": "skill-fierce-mien",
+   "name": "Fierce Mien",
+   "firstSeen": "057-conquest-chapter-13",
+   "type": "Personal",
+   "effect": "Enemies within 2 spaces lose 10 Avoid.",
+   "rate": "Always",
+   "learn": "Personal skill of [Benny](db:units/unit-benny), never passed on",
+   "who": "[Benny](db:units/unit-benny)"
+  },
+  {
+   "id": "skill-fierce-rival",
+   "name": "Fierce Rival",
+   "firstSeen": "030-conquest-chapter-10",
+   "type": "Personal",
+   "effect": "When the ally he supports lands a critical hit, his own hit is critical too.",
+   "rate": "While supporting",
+   "learn": "Personal skill of [Selena](db:units/unit-selena), never passed on",
+   "who": "[Selena](db:units/unit-selena)"
+  },
+  {
+   "id": "skill-fiery-blood",
+   "name": "Fiery Blood",
+   "firstSeen": "002-opening-2",
+   "type": "Personal",
+   "effect": "Deals 4 more damage.",
+   "rate": "Below full HP",
+   "learn": "Personal skill of [Rinkah](db:units/unit-rinkah), never passed on",
+   "who": "[Rinkah](db:units/unit-rinkah)"
+  },
+  {
+   "id": "skill-forager",
+   "name": "Forager",
+   "firstSeen": "012-paralogue-1",
+   "type": "Personal",
+   "effect": "Heals 20% of maximum HP at the start of the turn.",
+   "rate": "On mountains, woods, wasteland or fields",
+   "learn": "Personal skill of [Mozu](db:units/unit-mozu), never passed on",
+   "who": "[Mozu](db:units/unit-mozu)"
+  },
+  {
+   "id": "skill-forceful-partner",
+   "name": "Forceful Partner",
+   "firstSeen": "001-opening-1",
+   "type": "Personal",
+   "effect": "Corrin has 15 more hit rate and deals 3 more damage.",
+   "rate": "While supporting Corrin",
+   "learn": "Personal skill of [Gunter](db:units/unit-gunter), never passed on",
+   "who": "[Gunter](db:units/unit-gunter)"
+  },
+  {
+   "id": "skill-foreign-princess",
+   "name": "Foreign Princess",
+   "type": "Aura",
+   "effect": "Units of a visiting army within 2 spaces deal 2 less and take 2 more damage. Only matters in castle battles.",
+   "rate": "Castle battles",
+   "learn": "[Songstress](db:classes/class-songstress) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-fortunate-son",
+   "name": "Fortunate Son",
+   "firstSeen": "055-paralogue-19",
+   "type": "Personal",
+   "effect": "Allies within 2 spaces gain 15 Dodge. The unit itself gains 5.",
+   "rate": "Always",
+   "learn": "Personal skill of [Percy](db:units/unit-percy), never passed on",
+   "who": "[Percy](db:units/unit-percy)"
+  },
+  {
+   "id": "skill-future-sight",
+   "name": "Future Sight",
+   "type": "Experience",
+   "effect": "Doubles the experience for the kill.",
+   "rate": "Luck, in %, after starting a fight and killing the enemy",
+   "learn": "[Diviner](db:classes/class-diviner) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-galeforce",
+   "name": "Galeforce",
+   "type": "Movement",
+   "effect": "The unit gets a second action.",
+   "rate": "Once a turn, after starting a fight alone and killing the enemy",
+   "learn": "[Dark Falcon](db:classes/class-dark-falcon) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-gallant",
+   "name": "Gallant",
+   "firstSeen": "076-paralogue-15",
+   "type": "Personal",
+   "effect": "The woman he supports deals 2 more damage.",
+   "rate": "While supporting a woman",
+   "learn": "Personal skill of [Siegbert](db:units/unit-siegbert), never passed on",
+   "who": "[Siegbert](db:units/unit-siegbert)"
+  },
+  {
+   "id": "skill-gamble",
+   "name": "Gamble",
+   "type": "Attack",
+   "effect": "Critical rate rises by 10, hit rate drops by 10.",
+   "rate": "Always",
+   "learn": "[Fighter](db:classes/class-fighter) Lv 10",
+   "who": "[Charlotte](db:units/unit-charlotte)"
+  },
+  {
+   "id": "skill-gentilhomme",
+   "name": "Gentilhomme",
+   "type": "Aura",
+   "effect": "Women within 2 spaces on your side take 2 less damage.",
+   "rate": "Always",
+   "learn": "[Troubadour](db:classes/class-troubadour) Lv 10",
+   "who": "[Jakob](db:units/unit-jakob)"
+  },
+  {
+   "id": "skill-golembane",
+   "name": "Golembane",
+   "type": "Attack",
+   "effect": "Deals bonus damage to puppets, Automatons and Stoneborn.",
+   "rate": "Always",
+   "learn": "[Mechanist](db:classes/class-mechanist) Lv 5",
+   "who": "[Yukimura](db:units/unit-yukimura)"
+  },
+  {
+   "id": "skill-good-fortune",
+   "name": "Good Fortune",
+   "type": "Healing",
+   "effect": "Heals 20% of maximum HP at the start of the turn.",
+   "rate": "Luck, in %",
+   "learn": "[Mercenary](db:classes/class-mercenary) Lv 1",
+   "who": "[Selena](db:units/unit-selena), [Laslow](db:units/unit-laslow)"
+  },
+  {
+   "id": "skill-goody-basket",
+   "name": "Goody Basket",
+   "firstSeen": "072-paralogue-18",
+   "type": "Personal",
+   "effect": "Heals 10 HP at the start of the turn.",
+   "rate": "Luck, in %",
+   "learn": "Personal skill of [Velouria](db:units/unit-velouria), never passed on",
+   "who": "[Velouria](db:units/unit-velouria)"
+  },
+  {
+   "id": "skill-grisly-wound",
+   "name": "Grisly Wound",
+   "type": "After battle",
+   "effect": "The enemy loses 20% of maximum HP. Cannot kill.",
+   "rate": "After any fight",
+   "learn": "[Wolfssegner](db:classes/class-wolfssegner) Lv 15, [Nine-Tails](db:classes/class-nine-tails) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-guarded-bravery",
+   "name": "Guarded Bravery",
+   "firstSeen": "069-paralogue-17",
+   "type": "Personal",
+   "effect": "Takes 2 less damage when supported, 2 more when not.",
+   "rate": "In every fight",
+   "learn": "Personal skill of [Ignatius](db:units/unit-ignatius), never passed on",
+   "who": "[Ignatius](db:units/unit-ignatius)"
+  },
+  {
+   "id": "skill-haiku",
+   "name": "Haiku",
+   "firstSeen": "061-paralogue-12",
+   "type": "Personal",
+   "effect": "The unit heals 7 HP and the allies directly above and below heal 5 each.",
+   "rate": "Starting a turn between two allies in a vertical line",
+   "learn": "Personal skill of [Mitama](db:units/unit-mitama), never passed on",
+   "who": "[Mitama](db:units/unit-mitama)"
+  },
+  {
+   "id": "skill-healing-descant",
+   "name": "Healing Descant",
+   "firstSeen": "002-opening-2",
+   "type": "Personal",
+   "effect": "Allies within 2 spaces heal 10% of maximum HP at the start of the turn.",
+   "rate": "Every turn",
+   "learn": "Personal skill of [Azura](db:units/unit-azura), never passed on",
+   "who": "[Azura](db:units/unit-azura)"
+  },
+  {
+   "id": "skill-heartseeker",
+   "name": "Heartseeker",
+   "type": "Aura",
+   "effect": "Enemies on the next space lose 20 Avoid.",
+   "rate": "Always",
+   "learn": "[Dark Mage](db:classes/class-dark-mage) Lv 1",
+   "who": "[Odin](db:units/unit-odin), [Nyx](db:units/unit-nyx), [Leo](db:units/unit-leo)"
+  },
+  {
+   "id": "skill-heavy-blade",
+   "name": "Heavy Blade",
+   "type": "Stat bonus",
+   "effect": "Strength rises by 3, Speed drops by 1.",
+   "rate": "Always",
+   "learn": "[Vanguard](db:classes/class-vanguard) Lv 1, Skill book: [Heavy Blade](db:items/item-heavy-blade)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-highwayman",
+   "name": "Highwayman",
+   "firstSeen": "089-birthright-chapter-22",
+   "type": "Personal",
+   "effect": "The enemy loses 3 Strength and 3 Speed. The loss shrinks by 1 a turn.",
+   "rate": "After attacking a foe that cannot hit back",
+   "learn": "Personal skill of [Shura](db:units/unit-shura), never passed on",
+   "who": "[Shura](db:units/unit-shura)"
+  },
+  {
+   "id": "skill-hit-avo-plus-10",
+   "name": "Hit/Avo +10",
+   "type": "Enemy only",
+   "effect": "Hit and Avoid rise by 10.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-hit-avo-plus-20",
+   "name": "Hit/Avo +20",
+   "type": "Enemy only",
+   "effect": "Hit and Avoid rise by 20.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-hoshidan-unity",
+   "name": "Hoshidan Unity",
+   "type": "Attack",
+   "effect": "The unit's chance skills go off 10 points more often.",
+   "rate": "Always",
+   "learn": "[Hoshido Noble](db:classes/class-hoshido-noble) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-hp-plus-5",
+   "name": "HP +5",
+   "type": "Stat bonus",
+   "effect": "Maximum HP rises by 5.",
+   "rate": "Always",
+   "learn": "[Fighter](db:classes/class-fighter) Lv 1",
+   "who": "[Arthur](db:units/unit-arthur), [Charlotte](db:units/unit-charlotte)"
+  },
+  {
+   "id": "skill-icy-blood",
+   "name": "Icy Blood",
+   "firstSeen": "098-conquest-chapter-18",
+   "type": "Personal",
+   "effect": "The attacker takes half the damage and loses 3 Skill and 3 Speed.",
+   "rate": "When wounded and attacked from 2 or more spaces away",
+   "learn": "Personal skill of [Flora](db:units/unit-flora), never passed on",
+   "who": "[Flora](db:units/unit-flora)"
+  },
+  {
+   "id": "skill-ignis",
+   "name": "Ignis",
+   "type": "Chance",
+   "effect": "Adds half of Magic to a physical hit, or half of Strength to a magic hit.",
+   "rate": "Skill, in %",
+   "learn": "[Grandmaster](db:classes/class-grandmaster) Lv 25",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-immobilize",
+   "name": "Immobilize",
+   "type": "Enemy only",
+   "effect": "A unit it hits cannot move and loses 20 Avoid for one turn.",
+   "rate": "On every hit",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-immune-status",
+   "name": "Immune Status",
+   "type": "Enemy only",
+   "effect": "Stat losses, poison and status staves do nothing to it.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-in-extremis",
+   "name": "In Extremis",
+   "firstSeen": "047-birthright-chapter-13",
+   "type": "Personal",
+   "effect": "Critical rate rises by 30.",
+   "rate": "At a quarter of HP or less",
+   "learn": "Personal skill of [Scarlet](db:units/unit-scarlet), never passed on",
+   "who": "[Scarlet](db:units/unit-scarlet)"
+  },
+  {
+   "id": "skill-inevitable-end",
+   "name": "Inevitable End",
+   "type": "Enemy only",
+   "effect": "Stat losses it causes add up instead of replacing each other.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-inspiration",
+   "name": "Inspiration",
+   "type": "Aura",
+   "effect": "Allies within 2 spaces deal 2 more and take 2 less damage.",
+   "rate": "Always",
+   "learn": "[Strategist](db:classes/class-strategist) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-inspiring-song",
+   "name": "Inspiring Song",
+   "type": "Command",
+   "effect": "A song by this unit also gives the ally 3 Skill, 3 Speed and 3 Luck for one turn.",
+   "rate": "Whenever the unit sings",
+   "learn": "[Songstress](db:classes/class-songstress) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-iron-will",
+   "name": "Iron Will",
+   "type": "Defence",
+   "effect": "Takes 4 less magic damage.",
+   "rate": "When attacked",
+   "learn": "[Dread Fighter](db:classes/class-dread-fighter) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-kidnap",
+   "name": "Kidnap",
+   "firstSeen": "022-conquest-chapter-8",
+   "type": "Personal",
+   "effect": "Can take a beaten enemy prisoner. Needs a Prison in the castle.",
+   "rate": "Choose Capture when attacking",
+   "learn": "Personal skill of [Niles](db:units/unit-niles), never passed on",
+   "who": "[Niles](db:units/unit-niles)"
+  },
+  {
+   "id": "skill-lancebreaker",
+   "name": "Lancebreaker",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 50.",
+   "rate": "Against lances and naginatas",
+   "learn": "[Blacksmith](db:classes/class-blacksmith) Lv 15",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "learn": "[Wyvern Lord](db:classes/class-wyvern-lord) Lv 15"
+    }
+   }
+  },
+  {
+   "id": "skill-lancefaire",
+   "name": "Lancefaire",
+   "type": "Attack",
+   "effect": "Deals 5 more damage with lances and naginatas.",
+   "rate": "Always",
+   "learn": "[Spear Master](db:classes/class-spear-master) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lethality",
+   "name": "Lethality",
+   "type": "Chance",
+   "effect": "Kills the enemy outright, as long as the hit would do at least 1 damage.",
+   "rate": "Skill ÷ 4, in %",
+   "learn": "[Master Ninja](db:classes/class-master-ninja) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-life-and-death",
+   "name": "Life and Death",
+   "type": "Attack",
+   "effect": "Deals 10 more damage and takes 10 more damage.",
+   "rate": "In every fight",
+   "learn": "[Master of Arms](db:classes/class-master-of-arms) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lifetaker",
+   "name": "Lifetaker",
+   "type": "Healing",
+   "effect": "Heals half of maximum HP.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "[Dark Knight](db:classes/class-dark-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lilys-poise",
+   "name": "Lily's Poise",
+   "firstSeen": "006-conquest-chapter-7",
+   "type": "Personal",
+   "effect": "Allies on the next space deal 1 more damage and take 3 less.",
+   "rate": "Always",
+   "learn": "Personal skill of [Elise](db:units/unit-elise), never passed on",
+   "who": "[Elise](db:units/unit-elise)"
+  },
+  {
+   "id": "skill-live-to-serve",
+   "name": "Live to Serve",
+   "type": "Healing",
+   "effect": "The unit heals itself by the same amount as the ally it heals with a staff or rod.",
+   "rate": "Every staff heal",
+   "learn": "[Butler](db:classes/class-butler) Lv 5, [Maid](db:classes/class-maid) Lv 5",
+   "who": "[Flora](db:units/unit-flora)"
+  },
+  {
+   "id": "skill-locktouch",
+   "name": "Locktouch",
+   "type": "Command",
+   "effect": "Opens doors and chests without a key.",
+   "rate": "Always",
+   "learn": "[Outlaw](db:classes/class-outlaw) Lv 1, [Ninja](db:classes/class-ninja) Lv 1",
+   "who": "[Kaze](db:units/unit-kaze), [Saizo](db:units/unit-saizo), [Kagero](db:units/unit-kagero), [Shura](db:units/unit-shura), [Niles](db:units/unit-niles), [Anna](db:units/unit-anna)"
+  },
+  {
+   "id": "skill-luck-plus-4",
+   "name": "Luck +4",
+   "type": "Stat bonus",
+   "effect": "Luck rises by 4.",
+   "rate": "Always",
+   "learn": "[Songstress](db:classes/class-songstress) Lv 1",
+   "who": "[Azura](db:units/unit-azura)"
+  },
+  {
+   "id": "skill-lucktaker",
+   "name": "Lucktaker",
+   "type": "Attack",
+   "effect": "Luck rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Skill book: [Lucktaker](db:items/item-lucktaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lucky-charm",
+   "name": "Lucky Charm",
+   "firstSeen": "063-paralogue-6",
+   "type": "Personal",
+   "effect": "The unit's own Luck-based skills go off 20 points more often.",
+   "rate": "Always",
+   "learn": "Personal skill of [Midori](db:units/unit-midori), never passed on",
+   "who": "[Midori](db:units/unit-midori)"
+  },
+  {
+   "id": "skill-lucky-seven",
+   "name": "Lucky Seven",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 20.",
+   "rate": "Turns 1 to 7",
+   "learn": "[Adventurer](db:classes/class-adventurer) Lv 5",
+   "who": "[Shura](db:units/unit-shura)"
+  },
+  {
+   "id": "skill-luna",
+   "name": "Luna",
+   "type": "Chance",
+   "effect": "The hit ignores half of the enemy's Defence or Resistance.",
+   "rate": "Skill, in %",
+   "learn": "[Great Knight](db:classes/class-great-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-lunge",
+   "name": "Lunge",
+   "type": "Command",
+   "effect": "Attacks, then trades places with the enemy.",
+   "rate": "When attacking an enemy on the next space",
+   "learn": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 10",
+   "who": "[Scarlet](db:units/unit-scarlet), [Camilla](db:units/unit-camilla)"
+  },
+  {
+   "id": "skill-magic-plus-2",
+   "name": "Magic +2",
+   "type": "Stat bonus",
+   "effect": "Magic rises by 2.",
+   "rate": "Always",
+   "learn": "[Diviner](db:classes/class-diviner) Lv 1",
+   "who": "[Orochi](db:units/unit-orochi), [Hayato](db:units/unit-hayato)"
+  },
+  {
+   "id": "skill-magictaker",
+   "name": "Magictaker",
+   "type": "Attack",
+   "effect": "Magic rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Skill book: [Magictaker](db:items/item-magictaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-make-a-killing",
+   "name": "Make a Killing",
+   "firstSeen": "018-anna-on-the-run",
+   "type": "Personal",
+   "effect": "Hands you gold.",
+   "rate": "Luck, in %, after starting a fight and killing the enemy",
+   "learn": "Personal skill of [Anna](db:units/unit-anna), never passed on",
+   "who": "[Anna](db:units/unit-anna)"
+  },
+  {
+   "id": "skill-malefic-aura",
+   "name": "Malefic Aura",
+   "type": "Aura",
+   "effect": "Enemies within 2 spaces take 2 more damage from magic.",
+   "rate": "Always",
+   "learn": "[Dark Mage](db:classes/class-dark-mage) Lv 10",
+   "who": "[Leo](db:units/unit-leo)"
+  },
+  {
+   "id": "skill-miracle",
+   "name": "Miracle",
+   "type": "Chance",
+   "effect": "The unit stays at 1 HP when a hit would kill it. Does nothing at 1 HP.",
+   "rate": "Luck, in %",
+   "learn": "[Monk](db:classes/class-monk) Lv 1, [Shrine Maiden](db:classes/class-shrine-maiden) Lv 1",
+   "who": "[Sakura](db:units/unit-sakura), [Azama](db:units/unit-azama), [Izana](db:units/unit-izana)"
+  },
+  {
+   "id": "skill-miraculous-save",
+   "name": "Miraculous Save",
+   "firstSeen": "002-opening-2",
+   "type": "Personal",
+   "effect": "The ally this unit supports stays at 1 HP when a hit would kill them. Does nothing at 1 HP.",
+   "rate": "That ally's Luck, in %",
+   "learn": "Personal skill of [Kaze](db:units/unit-kaze), never passed on",
+   "who": "[Kaze](db:units/unit-kaze)"
+  },
+  {
+   "id": "skill-mischievous",
+   "name": "Mischievous",
+   "firstSeen": "058-paralogue-5",
+   "type": "Personal",
+   "effect": "The enemy loses 3 Defence and may lose clothing.",
+   "rate": "After a fight this unit started",
+   "learn": "Personal skill of [Sophie](db:units/unit-sophie), never passed on",
+   "who": "[Sophie](db:units/unit-sophie)"
+  },
+  {
+   "id": "skill-misfortunate",
+   "name": "Misfortunate",
+   "firstSeen": "006-conquest-chapter-7",
+   "type": "Personal",
+   "effect": "Enemies within 2 spaces lose 15 Dodge. The unit itself loses 5.",
+   "rate": "Always",
+   "learn": "Personal skill of [Arthur](db:units/unit-arthur), never passed on",
+   "who": "[Arthur](db:units/unit-arthur)"
+  },
+  {
+   "id": "skill-morbid-celebration",
+   "name": "Morbid Celebration",
+   "firstSeen": "028-birthright-chapter-11",
+   "type": "Personal",
+   "effect": "Heals 20% of maximum HP.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Personal skill of [Reina](db:units/unit-reina), never passed on",
+   "who": "[Reina](db:units/unit-reina)"
+  },
+  {
+   "id": "skill-movement-plus-1",
+   "name": "Movement +1",
+   "type": "Movement",
+   "effect": "One more space of movement.",
+   "rate": "Always",
+   "learn": "[Outlaw](db:classes/class-outlaw) Lv 10",
+   "who": "[Shura](db:units/unit-shura), [Anna](db:units/unit-anna)"
+  },
+  {
+   "id": "skill-natural-cover",
+   "name": "Natural Cover",
+   "type": "Defence",
+   "effect": "Takes 3 less damage.",
+   "rate": "On terrain that has an effect",
+   "learn": "[Knight](db:classes/class-knight) Lv 10",
+   "who": "[Benny](db:units/unit-benny)"
+  },
+  {
+   "id": "skill-nobility",
+   "name": "Nobility",
+   "type": "Experience",
+   "effect": "Experience rises by 20%.",
+   "rate": "Always",
+   "learn": "[Nohr Princess](db:classes/class-nohr-princess-prince) Lv 1",
+   "who": "[Corrin](db:units/unit-corrin)"
+  },
+  {
+   "id": "skill-noble-cause",
+   "name": "Noble Cause",
+   "firstSeen": "077-paralogue-7",
+   "type": "Personal",
+   "effect": "Deals 3 more damage but takes 1 more.",
+   "rate": "When supported by a wounded ally",
+   "learn": "Personal skill of [Shiro](db:units/unit-shiro), never passed on",
+   "who": "[Shiro](db:units/unit-shiro)"
+  },
+  {
+   "id": "skill-nohr-enmity",
+   "name": "Nohr Enmity",
+   "firstSeen": "017-birthright-chapter-9",
+   "type": "Personal",
+   "effect": "Deals 3 more damage.",
+   "rate": "Against Nohrian enemies",
+   "learn": "Personal skill of [Oboro](db:units/unit-oboro), never passed on",
+   "who": "[Oboro](db:units/unit-oboro)"
+  },
+  {
+   "id": "skill-nohrian-trust",
+   "name": "Nohrian Trust",
+   "type": "Attack",
+   "effect": "The unit can also set off the chance skills of the partner supporting it.",
+   "rate": "While supported",
+   "learn": "[Nohr Noble](db:classes/class-nohr-noble) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-odd-shaped",
+   "name": "Odd Shaped",
+   "type": "Attack",
+   "effect": "Deals 4 more damage.",
+   "rate": "On odd turns",
+   "learn": "[Wolfskin](db:classes/class-wolfskin) Lv 1",
+   "who": "[Keaton](db:units/unit-keaton)"
+  },
+  {
+   "id": "skill-opportunist",
+   "name": "Opportunist",
+   "firstSeen": "030-conquest-chapter-10",
+   "type": "Personal",
+   "effect": "Deals 4 more damage.",
+   "rate": "When attacking a foe that cannot hit back",
+   "learn": "Personal skill of [Beruka](db:units/unit-beruka), never passed on",
+   "who": "[Beruka](db:units/unit-beruka)"
+  },
+  {
+   "id": "skill-opportunity-shot",
+   "name": "Opportunity Shot",
+   "type": "Chance",
+   "effect": "A Ballistician fires at one enemy in range by itself.",
+   "rate": "Skill, in %",
+   "learn": "[Ballistician](db:classes/class-ballistician) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-optimist",
+   "name": "Optimist",
+   "firstSeen": "046-paralogue-8",
+   "type": "Personal",
+   "effect": "Gains 4 Speed and 8 Luck for one turn.",
+   "rate": "After choosing Wait",
+   "learn": "Personal skill of [Kiragi](db:units/unit-kiragi), never passed on",
+   "who": "[Kiragi](db:units/unit-kiragi)"
+  },
+  {
+   "id": "skill-optimistic",
+   "name": "Optimistic",
+   "firstSeen": "013-birthright-chapter-8",
+   "type": "Personal",
+   "effect": "Heals half as much again.",
+   "rate": "When healed with a staff or rod",
+   "learn": "Personal skill of [Setsuna](db:units/unit-setsuna), never passed on",
+   "who": "[Setsuna](db:units/unit-setsuna)"
+  },
+  {
+   "id": "skill-paragon",
+   "name": "Paragon",
+   "type": "Experience",
+   "effect": "Doubles experience.",
+   "rate": "Always",
+   "learn": "Skill book: [Paragon](db:items/item-paragon)",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "who": "[Mozu](db:units/unit-mozu)"
+    }
+   }
+  },
+  {
+   "id": "skill-pass",
+   "name": "Pass",
+   "type": "Movement",
+   "effect": "The unit walks through enemies.",
+   "rate": "Always",
+   "learn": "[Adventurer](db:classes/class-adventurer) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-pavise",
+   "name": "Pavise",
+   "type": "Chance",
+   "effect": "Halves a hit from swords, lances, axes and their Hoshidan versions, beaststones, fists and saws.",
+   "rate": "Skill, in %",
+   "learn": "[General](db:classes/class-general) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-peacebringer",
+   "name": "Peacebringer",
+   "firstSeen": "081-birthright-chapter-18",
+   "type": "Personal",
+   "effect": "Allies and enemies within 2 spaces all deal 2 less damage.",
+   "rate": "Always",
+   "learn": "Personal skill of [Izana](db:units/unit-izana), never passed on",
+   "who": "[Izana](db:units/unit-izana)"
+  },
+  {
+   "id": "skill-perfect-pitch",
+   "name": "Perfect Pitch",
+   "firstSeen": "034-paralogue-3",
+   "type": "Personal",
+   "effect": "Rally: allies within 2 spaces with less HP than this unit heal 10%.",
+   "rate": "Uses the unit's action",
+   "learn": "Personal skill of [Shigure](db:units/unit-shigure), never passed on",
+   "who": "[Shigure](db:units/unit-shigure)"
+  },
+  {
+   "id": "skill-perfectionist",
+   "name": "Perfectionist",
+   "firstSeen": "004-birthright-chapter-7",
+   "type": "Personal",
+   "effect": "Hit and Avoid rise by 15.",
+   "rate": "At full HP",
+   "learn": "Personal skill of [Subaki](db:units/unit-subaki), never passed on",
+   "who": "[Subaki](db:units/unit-subaki)"
+  },
+  {
+   "id": "skill-perspicacious",
+   "name": "Perspicacious",
+   "firstSeen": "089-birthright-chapter-22",
+   "type": "Personal",
+   "effect": "Every ally on the map has 5 more hit rate.",
+   "rate": "Always",
+   "learn": "Personal skill of [Yukimura](db:units/unit-yukimura), never passed on",
+   "who": "[Yukimura](db:units/unit-yukimura)"
+  },
+  {
+   "id": "skill-playthings",
+   "name": "Playthings",
+   "firstSeen": "056-paralogue-10",
+   "type": "Personal",
+   "effect": "Enemies on the next space lose 5 HP at the start of your turn.",
+   "rate": "Every turn",
+   "learn": "Personal skill of [Selkie](db:units/unit-selkie), never passed on",
+   "who": "[Selkie](db:units/unit-selkie)"
+  },
+  {
+   "id": "skill-point-blank",
+   "name": "Point Blank",
+   "type": "Attack",
+   "effect": "Bows and yumi can also hit the next space.",
+   "rate": "Always",
+   "learn": "Skill book: [Point Blank](db:items/item-point-blank)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-poison-strike",
+   "name": "Poison Strike",
+   "type": "After battle",
+   "effect": "The enemy loses 20% of maximum HP. Cannot kill.",
+   "rate": "After a fight this unit started",
+   "learn": "[Ninja](db:classes/class-ninja) Lv 10",
+   "who": "[Kagero](db:units/unit-kagero)"
+  },
+  {
+   "id": "skill-potent-potion",
+   "name": "Potent Potion",
+   "type": "Healing",
+   "effect": "Healing items and tonics work half as strongly again for this unit.",
+   "rate": "Whenever one is used",
+   "learn": "[Apothecary](db:classes/class-apothecary) Lv 1",
+   "who": "[Yukimura](db:units/unit-yukimura)"
+  },
+  {
+   "id": "skill-pragmatic",
+   "name": "Pragmatic",
+   "firstSeen": "062-conquest-chapter-14",
+   "type": "Personal",
+   "effect": "Deals 3 more damage and takes 1 less.",
+   "rate": "Against wounded enemies",
+   "learn": "Personal skill of [Leo](db:units/unit-leo), never passed on",
+   "who": "[Leo](db:units/unit-leo)"
+  },
+  {
+   "id": "skill-pride",
+   "name": "Pride",
+   "firstSeen": "013-birthright-chapter-8",
+   "type": "Personal",
+   "effect": "Deals 4 more damage.",
+   "rate": "Against a foe of the same or a higher level; a promoted class counts as 20 levels more",
+   "learn": "Personal skill of [Hayato](db:units/unit-hayato), never passed on",
+   "who": "[Hayato](db:units/unit-hayato)"
+  },
+  {
+   "id": "skill-prodigy",
+   "name": "Prodigy",
+   "firstSeen": "036-paralogue-13",
+   "type": "Personal",
+   "effect": "Deals 4 more damage.",
+   "rate": "Against a foe whose Strength or Magic beats the unit's own higher one",
+   "learn": "Personal skill of [Caeldori](db:units/unit-caeldori), never passed on",
+   "who": "[Caeldori](db:units/unit-caeldori)"
+  },
+  {
+   "id": "skill-profiteer",
+   "name": "Profiteer",
+   "type": "Chance",
+   "effect": "Hands you a gold bar at the start of the turn.",
+   "rate": "Luck, in %, turns 1 to 7",
+   "learn": "[Merchant](db:classes/class-merchant) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-puissance",
+   "name": "Puissance",
+   "firstSeen": "006-conquest-chapter-7",
+   "type": "Personal",
+   "effect": "Deals 3 more damage.",
+   "rate": "When her Strength is at least 5 above the enemy's",
+   "learn": "Personal skill of [Effie](db:units/unit-effie), never passed on",
+   "who": "[Effie](db:units/unit-effie)"
+  },
+  {
+   "id": "skill-pyrotechnics",
+   "name": "Pyrotechnics",
+   "firstSeen": "004-birthright-chapter-7",
+   "type": "Personal",
+   "effect": "He and every enemy within 2 spaces lose 20% of maximum HP.",
+   "rate": "After starting a fight with half HP or less left",
+   "learn": "Personal skill of [Saizo](db:units/unit-saizo), never passed on",
+   "who": "[Saizo](db:units/unit-saizo)"
+  },
+  {
+   "id": "skill-quick-draw",
+   "name": "Quick Draw",
+   "type": "Attack",
+   "effect": "Deals 4 more damage.",
+   "rate": "When starting a fight",
+   "learn": "[Archer](db:classes/class-archer) Lv 10",
+   "who": "[Takumi](db:units/unit-takumi)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "who": "[Takumi](db:units/unit-takumi), [Fuga](db:units/unit-fuga)"
+    }
+   }
+  },
+  {
+   "id": "skill-quick-salve",
+   "name": "Quick Salve",
+   "type": "Command",
+   "effect": "The unit can still act after using a healing item or a tonic.",
+   "rate": "Whenever one is used",
+   "learn": "[Apothecary](db:classes/class-apothecary) Lv 10",
+   "who": "[Yukimura](db:units/unit-yukimura)"
+  },
+  {
+   "id": "skill-quiet-strength",
+   "name": "Quiet Strength",
+   "firstSeen": "002-opening-2",
+   "type": "Personal",
+   "effect": "Allies within 2 spaces take 2 less damage.",
+   "rate": "Always",
+   "learn": "Personal skill of [Sakura](db:units/unit-sakura), never passed on",
+   "who": "[Sakura](db:units/unit-sakura)"
+  },
+  {
+   "id": "skill-quixotic",
+   "name": "Quixotic",
+   "type": "Attack",
+   "effect": "Hit rate rises by 30 and chance skills go off 15 points more often, for both sides.",
+   "rate": "In every fight",
+   "learn": "[Basara](db:classes/class-basara) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-defense",
+   "name": "Rally Defense",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 4 Defence for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Wyvern Lord](db:classes/class-wyvern-lord) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-luck",
+   "name": "Rally Luck",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 8 Luck for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Monk](db:classes/class-monk) Lv 10, [Shrine Maiden](db:classes/class-shrine-maiden) Lv 10",
+   "who": "[Izana](db:units/unit-izana)"
+  },
+  {
+   "id": "skill-rally-magic",
+   "name": "Rally Magic",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 4 Magic for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Onmyoji](db:classes/class-onmyoji) Lv 5",
+   "who": "[Izana](db:units/unit-izana)"
+  },
+  {
+   "id": "skill-rally-movement",
+   "name": "Rally Movement",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces can move 1 space further for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Dark Falcon](db:classes/class-dark-falcon) Lv 25",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-resistance",
+   "name": "Rally Resistance",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 4 Resistance for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Strategist](db:classes/class-strategist) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-skill",
+   "name": "Rally Skill",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 4 Skill for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Bow Knight](db:classes/class-bow-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-spectrum",
+   "name": "Rally Spectrum",
+   "type": "Rally",
+   "effect": "Allies within 4 spaces gain 2 in every stat except HP for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Grandmaster](db:classes/class-grandmaster) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-speed",
+   "name": "Rally Speed",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 4 Speed for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Falcon Knight](db:classes/class-falcon-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rally-strength",
+   "name": "Rally Strength",
+   "type": "Rally",
+   "effect": "Allies within 2 spaces gain 4 Strength for one turn.",
+   "rate": "Uses the unit's action",
+   "learn": "[Berserker](db:classes/class-berserker) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rallying-cry",
+   "name": "Rallying Cry",
+   "firstSeen": "013-birthright-chapter-8",
+   "type": "Personal",
+   "effect": "Allies within 2 spaces deal 2 more damage.",
+   "rate": "Always",
+   "learn": "Personal skill of [Hinoka](db:units/unit-hinoka), never passed on",
+   "who": "[Hinoka](db:units/unit-hinoka)"
+  },
+  {
+   "id": "skill-reciprocity",
+   "name": "Reciprocity",
+   "firstSeen": "037-birthright-chapter-12",
+   "type": "Personal",
+   "effect": "The healer regains half of the HP they restore to this unit.",
+   "rate": "When healed with a staff or rod",
+   "learn": "Personal skill of [Kaden](db:units/unit-kaden), never passed on",
+   "who": "[Kaden](db:units/unit-kaden)"
+  },
+  {
+   "id": "skill-relief",
+   "name": "Relief",
+   "type": "Healing",
+   "effect": "Heals 20% of maximum HP at the start of the turn.",
+   "rate": "When nobody is within 2 spaces",
+   "learn": "[Dark Falcon](db:classes/class-dark-falcon) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rend-heaven",
+   "name": "Rend Heaven",
+   "type": "Chance",
+   "effect": "Adds half of the enemy's Strength or Magic to the damage.",
+   "rate": "Skill × 1.5, in %",
+   "learn": "[Basara](db:classes/class-basara) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-renewal",
+   "name": "Renewal",
+   "type": "Healing",
+   "effect": "Heals 30% of maximum HP at the start of the turn.",
+   "rate": "Every turn",
+   "learn": "[Great Master](db:classes/class-great-master) Lv 5, [Priestess](db:classes/class-priestess) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-replicate",
+   "name": "Replicate",
+   "type": "Command",
+   "effect": "Makes a copy of the unit that acts on its own turn. Both share one HP bar.",
+   "rate": "Once a map",
+   "learn": "[Mechanist](db:classes/class-mechanist) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-resist-status",
+   "name": "Resist Status",
+   "type": "Enemy only",
+   "effect": "Halves stat losses, poison damage and the hit rate of staves used on it.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-resistance-plus-2",
+   "name": "Resistance +2",
+   "type": "Stat bonus",
+   "effect": "Resistance rises by 2.",
+   "rate": "Always",
+   "learn": "[Troubadour](db:classes/class-troubadour) Lv 1",
+   "who": "[Felicia](db:units/unit-felicia), [Jakob](db:units/unit-jakob), [Elise](db:units/unit-elise), [Flora](db:units/unit-flora)"
+  },
+  {
+   "id": "skill-resistancetaker",
+   "name": "Resistancetaker",
+   "type": "Attack",
+   "effect": "Resistance rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Skill book: [Resistancetaker](db:items/item-resistancetaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-rifled-barrel",
+   "name": "Rifled Barrel",
+   "type": "Attack",
+   "effect": "The Cannon command can aim at the next space and covers a wider area.",
+   "rate": "Every Cannon shot",
+   "learn": "[Ballistician](db:classes/class-ballistician) Lv 25",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-roses-thorns",
+   "name": "Rose's Thorns",
+   "firstSeen": "030-conquest-chapter-10",
+   "type": "Personal",
+   "effect": "Allies on the next space deal 3 more damage and take 1 less.",
+   "rate": "Always",
+   "learn": "Personal skill of [Camilla](db:units/unit-camilla), never passed on",
+   "who": "[Camilla](db:units/unit-camilla)"
+  },
+  {
+   "id": "skill-salvage-blow",
+   "name": "Salvage Blow",
+   "type": "Chance",
+   "effect": "Hands you an iron or brass weapon.",
+   "rate": "Luck, in %, after starting a fight and killing the enemy",
+   "learn": "[Blacksmith](db:classes/class-blacksmith) Lv 5",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rate": "Skill, in %, after starting a fight and killing the enemy"
+    }
+   }
+  },
+  {
+   "id": "skill-savage-blow",
+   "name": "Savage Blow",
+   "type": "After battle",
+   "effect": "Other enemies within 2 spaces lose 20% of maximum HP. Cannot kill.",
+   "rate": "After a fight this unit started",
+   "learn": "[Malig Knight](db:classes/class-malig-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-seal-defense",
+   "name": "Seal Defense",
+   "type": "After battle",
+   "effect": "The enemy fought loses 6 Defence. The loss shrinks by 1 a turn.",
+   "rate": "After any battle",
+   "learn": "[Spear Fighter](db:classes/class-spear-fighter) Lv 1",
+   "who": "[Oboro](db:units/unit-oboro)"
+  },
+  {
+   "id": "skill-seal-magic",
+   "name": "Seal Magic",
+   "type": "After battle",
+   "effect": "The enemy fought loses 6 Magic. The loss shrinks by 1 a turn.",
+   "rate": "After any battle",
+   "learn": "[Dark Knight](db:classes/class-dark-knight) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-seal-resistance",
+   "name": "Seal Resistance",
+   "type": "After battle",
+   "effect": "The enemy fought loses 6 Resistance. The loss shrinks by 1 a turn.",
+   "rate": "After any battle",
+   "learn": "[Oni Savage](db:classes/class-oni-savage) Lv 1",
+   "who": "[Rinkah](db:units/unit-rinkah)"
+  },
+  {
+   "id": "skill-seal-speed",
+   "name": "Seal Speed",
+   "type": "After battle",
+   "effect": "The enemy fought loses 6 Speed. The loss shrinks by 1 a turn.",
+   "rate": "After any battle",
+   "learn": "[Spear Master](db:classes/class-spear-master) Lv 5",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "who": "[Flora](db:units/unit-flora)"
+    }
+   }
+  },
+  {
+   "id": "skill-seal-strength",
+   "name": "Seal Strength",
+   "type": "After battle",
+   "effect": "The enemy fought loses 6 Strength. The loss shrinks by 1 a turn.",
+   "rate": "After any battle",
+   "learn": "[Master of Arms](db:classes/class-master-of-arms) Lv 5",
+   "who": "[Fuga](db:units/unit-fuga)"
+  },
+  {
+   "id": "skill-self-destruct",
+   "name": "Self-Destruct",
+   "type": "Enemy only",
+   "effect": "Below half HP it blows itself up and hurts everyone hostile within 2 spaces.",
+   "rate": "Below half HP",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-shadowgift",
+   "name": "Shadowgift",
+   "type": "Command",
+   "effect": "A tome user outside the Dark Mage line can use dark tomes such as Nosferatu.",
+   "rate": "Always",
+   "learn": "[Witch](db:classes/class-witch) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-shelter",
+   "name": "Shelter",
+   "type": "Command",
+   "effect": "Pulls an ally from the next space into a pair with this unit as the lead.",
+   "rate": "Uses the unit's action",
+   "learn": "[Cavalier](db:classes/class-cavalier) Lv 10",
+   "who": "[Gunter](db:units/unit-gunter), [Peri](db:units/unit-peri), [Xander](db:units/unit-xander)"
+  },
+  {
+   "id": "skill-shove",
+   "name": "Shove",
+   "type": "Command",
+   "effect": "Pushes an ally on the next space 1 space away.",
+   "rate": "Uses the unit's action",
+   "learn": "[Oni Savage](db:classes/class-oni-savage) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-shuriken-mastery",
+   "name": "Shuriken Mastery",
+   "firstSeen": "019-birthright-chapter-10",
+   "type": "Personal",
+   "effect": "The attacker takes half the damage and the same stat losses.",
+   "rate": "When hit by a dagger or shuriken",
+   "learn": "Personal skill of [Kagero](db:units/unit-kagero), never passed on",
+   "who": "[Kagero](db:units/unit-kagero)"
+  },
+  {
+   "id": "skill-shurikenbreaker",
+   "name": "Shurikenbreaker",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 50.",
+   "rate": "Against daggers and shuriken",
+   "learn": "[Bow Knight](db:classes/class-bow-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-shurikenfaire",
+   "name": "Shurikenfaire",
+   "type": "Attack",
+   "effect": "Deals 5 more damage with daggers and shuriken.",
+   "rate": "Always",
+   "learn": "[Master Ninja](db:classes/class-master-ninja) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-sisterhood",
+   "name": "Sisterhood",
+   "firstSeen": "066-paralogue-21",
+   "type": "Personal",
+   "effect": "Deals 2 more damage and takes 2 less.",
+   "rate": "When supported by a woman",
+   "learn": "Personal skill of [Soleil](db:units/unit-soleil), never passed on",
+   "who": "[Soleil](db:units/unit-soleil)"
+  },
+  {
+   "id": "skill-skill-plus-2",
+   "name": "Skill +2",
+   "type": "Stat bonus",
+   "effect": "Skill rises by 2.",
+   "rate": "Always",
+   "learn": "[Archer](db:classes/class-archer) Lv 1",
+   "who": "[Setsuna](db:units/unit-setsuna), [Takumi](db:units/unit-takumi)"
+  },
+  {
+   "id": "skill-skilltaker",
+   "name": "Skilltaker",
+   "type": "Attack",
+   "effect": "Skill rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "Skill book: [Skilltaker](db:items/item-skilltaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-sol",
+   "name": "Sol",
+   "type": "Chance",
+   "effect": "Heals the unit by half the damage of the hit.",
+   "rate": "Skill, in %",
+   "learn": "[Hero](db:classes/class-hero) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-solidarity",
+   "name": "Solidarity",
+   "type": "Aura",
+   "effect": "Allies on the next space gain 10 critical rate and 10 Dodge.",
+   "rate": "Always",
+   "learn": "[Grandmaster](db:classes/class-grandmaster) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-speed-plus-2",
+   "name": "Speed +2",
+   "type": "Stat bonus",
+   "effect": "Speed rises by 2.",
+   "rate": "Always",
+   "learn": "[Dark Falcon](db:classes/class-dark-falcon) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-speedtaker",
+   "name": "Speedtaker",
+   "type": "Attack",
+   "effect": "Speed rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "[Lodestar](db:classes/class-lodestar) Lv 35, Skill book: [Speedtaker](db:items/item-speedtaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-spendthrift",
+   "name": "Spendthrift",
+   "type": "Attack",
+   "effect": "Spends one gold bar to deal 10 more damage and take 10 less.",
+   "rate": "When starting a fight with a bar carried",
+   "learn": "[Merchant](db:classes/class-merchant) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-staff-savant",
+   "name": "Staff Savant",
+   "type": "Enemy only",
+   "effect": "Its staves never run out and reach at least 10 spaces.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-strength-plus-2",
+   "name": "Strength +2",
+   "type": "Stat bonus",
+   "effect": "Strength rises by 2.",
+   "rate": "Always",
+   "learn": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 1",
+   "who": "[Scarlet](db:units/unit-scarlet), [Camilla](db:units/unit-camilla), [Beruka](db:units/unit-beruka)"
+  },
+  {
+   "id": "skill-strengthtaker",
+   "name": "Strengthtaker",
+   "type": "Attack",
+   "effect": "Strength rises by 2 for each kill, up to 10, until the map ends. Two different Takers do not add up.",
+   "rate": "After starting a fight and killing the enemy",
+   "learn": "[Vanguard](db:classes/class-vanguard) Lv 35, Skill book: [Strengthtaker](db:items/item-strengthtaker)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-strong-riposte",
+   "name": "Strong Riposte",
+   "type": "Defence",
+   "effect": "Deals 3 more damage when hitting back.",
+   "rate": "When attacked",
+   "learn": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "who": "[Selena](db:units/unit-selena), [Laslow](db:units/unit-laslow)"
+  },
+  {
+   "id": "skill-supportive",
+   "name": "Supportive",
+   "firstSeen": "001-opening-1",
+   "type": "Personal",
+   "effect": "An ally she supports with rank C or better has 10 more hit rate, deals 2 more damage and takes 2 less.",
+   "rate": "While Corrin is the partner in a pair",
+   "learn": "Personal skill of [Corrin](db:units/unit-corrin), never passed on",
+   "who": "[Corrin](db:units/unit-corrin)"
+  },
+  {
+   "id": "skill-surefooted",
+   "name": "Surefooted",
+   "type": "Movement",
+   "effect": "A Ballistician moves 1 space further and pays 1 movement for any ground it can cross.",
+   "rate": "Always",
+   "learn": "[Ballistician](db:classes/class-ballistician) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-survey",
+   "name": "Survey",
+   "type": "Attack",
+   "effect": "The Cannon command has 10 more hit rate.",
+   "rate": "Every Cannon shot",
+   "learn": "[Ballistician](db:classes/class-ballistician) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-swap",
+   "name": "Swap",
+   "type": "Command",
+   "effect": "Trades places with an ally on the next space.",
+   "rate": "Uses the unit's action",
+   "learn": "[Spear Fighter](db:classes/class-spear-fighter) Lv 10",
+   "who": "[Oboro](db:units/unit-oboro)"
+  },
+  {
+   "id": "skill-sweet-tooth",
+   "name": "Sweet Tooth",
+   "firstSeen": "048-paralogue-9",
+   "type": "Personal",
+   "effect": "Heals 4 HP.",
+   "rate": "After choosing Wait",
+   "learn": "Personal skill of [Asugi](db:units/unit-asugi), never passed on",
+   "who": "[Asugi](db:units/unit-asugi)"
+  },
+  {
+   "id": "skill-swordbreaker",
+   "name": "Swordbreaker",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 50.",
+   "rate": "Against swords and katanas",
+   "learn": "[Wyvern Lord](db:classes/class-wyvern-lord) Lv 15",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "learn": "[Blacksmith](db:classes/class-blacksmith) Lv 15"
+    }
+   }
+  },
+  {
+   "id": "skill-swordfaire",
+   "name": "Swordfaire",
+   "type": "Attack",
+   "effect": "Deals 5 more damage with swords and katanas.",
+   "rate": "Always",
+   "learn": "[Swordmaster](db:classes/class-swordmaster) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-tactical-advice",
+   "name": "Tactical Advice",
+   "type": "Aura",
+   "effect": "The ally this unit supports has 10 more hit rate.",
+   "rate": "While supporting",
+   "learn": "[Grandmaster](db:classes/class-grandmaster) Lv 1",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-tomebreaker",
+   "name": "Tomebreaker",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 50.",
+   "rate": "Against tomes and scrolls",
+   "learn": "[Butler](db:classes/class-butler) Lv 15, [Maid](db:classes/class-maid) Lv 15",
+   "who": "Nobody",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "who": "[Flora](db:units/unit-flora)"
+    }
+   }
+  },
+  {
+   "id": "skill-tomefaire",
+   "name": "Tomefaire",
+   "type": "Attack",
+   "effect": "Deals 5 more damage with tomes and scrolls.",
+   "rate": "Always",
+   "learn": "[Onmyoji](db:classes/class-onmyoji) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-toxic-brew",
+   "name": "Toxic Brew",
+   "type": "Chance",
+   "effect": "An enemy it attacks cannot move and loses 20 Avoid for one turn.",
+   "rate": "Skill × 1.5, in %",
+   "learn": "[Witch](db:classes/class-witch) Lv 35",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-trample",
+   "name": "Trample",
+   "type": "Attack",
+   "effect": "Deals 5 more damage to foes that are not mounted.",
+   "rate": "In every fight",
+   "learn": "[Malig Knight](db:classes/class-malig-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-triple-threat",
+   "name": "Triple Threat",
+   "firstSeen": "017-birthright-chapter-9",
+   "type": "Personal",
+   "effect": "The enemy takes half the damage of its own hit.",
+   "rate": "When a sword, lance or axe hit leaves the unit at half HP or less",
+   "learn": "Personal skill of [Hinata](db:units/unit-hinata), never passed on",
+   "who": "[Hinata](db:units/unit-hinata)"
+  },
+  {
+   "id": "skill-underdog",
+   "name": "Underdog",
+   "type": "Attack",
+   "effect": "Hit and Avoid rise by 15.",
+   "rate": "Against a higher level foe; a promoted class counts as 20 levels more",
+   "learn": "[Villager](db:classes/class-villager) Lv 10",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-unmask",
+   "name": "Unmask",
+   "firstSeen": "057-conquest-chapter-13",
+   "type": "Personal",
+   "effect": "Deals 4 more damage and gains 20 critical rate.",
+   "rate": "Against women",
+   "learn": "Personal skill of [Charlotte](db:units/unit-charlotte), never passed on",
+   "who": "[Charlotte](db:units/unit-charlotte)"
+  },
+  {
+   "id": "skill-vantage",
+   "name": "Vantage",
+   "type": "Defence",
+   "effect": "The unit hits first even when the enemy starts the fight.",
+   "rate": "At half HP or less",
+   "learn": "[Samurai](db:classes/class-samurai) Lv 10",
+   "who": "[Hinata](db:units/unit-hinata), [Ryoma](db:units/unit-ryoma), [Fuga](db:units/unit-fuga)"
+  },
+  {
+   "id": "skill-vendetta",
+   "name": "Vendetta",
+   "firstSeen": "043-paralogue-14",
+   "type": "Personal",
+   "effect": "Deals 4 more damage.",
+   "rate": "Attacking an enemy the unit already fought on this map",
+   "learn": "Personal skill of [Rhajat](db:units/unit-rhajat), never passed on",
+   "who": "[Rhajat](db:units/unit-rhajat)"
+  },
+  {
+   "id": "skill-vengeance",
+   "name": "Vengeance",
+   "type": "Chance",
+   "effect": "Adds half of the HP the unit has lost to the damage.",
+   "rate": "Skill × 1.5, in %",
+   "learn": "[Sorcerer](db:classes/class-sorcerer) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-veteran-intuition",
+   "name": "Veteran Intuition",
+   "type": "Defence",
+   "effect": "Dodge rises by 15, so critical hits land less often.",
+   "rate": "Always",
+   "learn": "[Vanguard](db:classes/class-vanguard) Lv 10, Skill book: [Veteran Intuition](db:items/item-veteran-intuition)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-voice-of-peace",
+   "name": "Voice of Peace",
+   "type": "Aura",
+   "effect": "Enemies within 2 spaces deal 2 less physical damage.",
+   "rate": "Always",
+   "learn": "[Songstress](db:classes/class-songstress) Lv 25",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-void-curse",
+   "name": "Void Curse",
+   "type": "Enemy only",
+   "effect": "Fighting or killing this unit gives no experience.",
+   "rate": "Always",
+   "learn": "Enemies only",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-vow-of-friendship",
+   "name": "Vow of Friendship",
+   "firstSeen": "004-birthright-chapter-7",
+   "type": "Personal",
+   "effect": "Deals 3 more damage and takes 3 less.",
+   "rate": "While Corrin has half HP or less",
+   "learn": "Personal skill of [Silas](db:units/unit-silas), never passed on",
+   "who": "[Silas](db:units/unit-silas)"
+  },
+  {
+   "id": "skill-warding-blow",
+   "name": "Warding Blow",
+   "type": "Attack",
+   "effect": "Takes 20 less magic damage.",
+   "rate": "When starting a fight",
+   "learn": "[Falcon Knight](db:classes/class-falcon-knight) Lv 15",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-warp",
+   "name": "Warp",
+   "type": "Movement",
+   "effect": "Jumps to a space next to an ally, then can still act.",
+   "rate": "Uses the unit's movement",
+   "learn": "[Witch](db:classes/class-witch) Lv 25, Skill book: [Warp](db:items/item-warp)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-wary-fighter",
+   "name": "Wary Fighter",
+   "type": "Defence",
+   "effect": "Neither side can attack twice.",
+   "rate": "In every fight",
+   "learn": "[General](db:classes/class-general) Lv 5",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-wind-disciple",
+   "name": "Wind Disciple",
+   "firstSeen": "107-revelation-chapter-18",
+   "type": "Personal",
+   "effect": "Hit and Avoid rise by 10.",
+   "rate": "Below full HP",
+   "learn": "Personal skill of [Fuga](db:units/unit-fuga), never passed on",
+   "who": "[Fuga](db:units/unit-fuga)"
+  },
+  {
+   "id": "skill-winged-shield",
+   "name": "Winged Shield",
+   "type": "Defence",
+   "effect": "Bows and other weapons against fliers deal no bonus damage. The unit also gains from terrain.",
+   "rate": "Always",
+   "learn": "Skill book: [Winged Shield](db:items/item-winged-shield)",
+   "who": "Nobody"
+  },
+  {
+   "id": "skill-witchs-brew",
+   "name": "Witch's Brew",
+   "type": "Chance",
+   "effect": "Hands you a healing item or tonic at the end of the unit's action.",
+   "rate": "Luck, in %, turns 1 to 7",
+   "learn": "[Witch](db:classes/class-witch) Lv 10",
+   "who": "Nobody"
+  }
+ ]
+}

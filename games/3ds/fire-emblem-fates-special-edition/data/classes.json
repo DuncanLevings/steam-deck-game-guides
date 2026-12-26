@@ -1,0 +1,1398 @@
+{
+ "id": "classes",
+ "entries": [
+  {
+   "id": "class-apothecary",
+   "name": "Apothecary",
+   "tier": "Base",
+   "weapons": "Bow B",
+   "mov": 5,
+   "skills": "[Potent Potion](db:skills/skill-potent-potion) Lv 1, [Quick Salve](db:skills/skill-quick-salve) Lv 10",
+   "promotes": "[Merchant](db:classes/class-merchant), [Mechanist](db:classes/class-mechanist)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 45 · Str 24 · Mag 15 · Skl 19 · Spd 19 · Lck 21 · Def 23 · Res 20",
+   "pair": "Str +3 · Def +2 · Res +1",
+   "bases": "HP 18 · Str 6 · Mag 0 · Skl 4 · Spd 4 · Lck 2 · Def 6 · Res 2",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 10% · Spd 10% · Lck 5% · Def 10% · Res 5%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-archer",
+   "name": "Archer",
+   "tier": "Base",
+   "weapons": "Bow B",
+   "mov": 5,
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2) Lv 1, [Quick Draw](db:skills/skill-quick-draw) Lv 10",
+   "promotes": "[Sniper](db:classes/class-sniper), [Kinshi Knight](db:classes/class-kinshi-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 40 · Str 21 · Mag 15 · Skl 23 · Spd 21 · Lck 20 · Def 20 · Res 17",
+   "pair": "Str +2 · Skl +2 · Spd +2",
+   "bases": "HP 17 · Str 5 · Mag 0 · Skl 7 · Spd 5 · Lck 2 · Def 4 · Res 1",
+   "growths": "HP 10% · Str 15% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 10% · Res 0%",
+   "who": "On joining: [Setsuna](db:units/unit-setsuna), [Takumi](db:units/unit-takumi)"
+  },
+  {
+   "id": "class-cavalier",
+   "name": "Cavalier",
+   "tier": "Base",
+   "weapons": "Sword B, Lance B",
+   "mov": 7,
+   "skills": "[Elbow Room](db:skills/skill-elbow-room) Lv 1, [Shelter](db:skills/skill-shelter) Lv 10",
+   "promotes": "[Paladin](db:classes/class-paladin), [Great Knight](db:classes/class-great-knight)",
+   "from": "No class",
+   "weak": "Beasts and mounts",
+   "caps": "HP 40 · Str 22 · Mag 15 · Skl 21 · Spd 20 · Lck 24 · Def 22 · Res 21",
+   "pair": "Str +2 · Def +2 · Res +2",
+   "bases": "HP 17 · Str 6 · Mag 0 · Skl 5 · Spd 5 · Lck 3 · Def 5 · Res 3",
+   "growths": "HP 10% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 5%",
+   "who": "On joining: [Silas](db:units/unit-silas), [Peri](db:units/unit-peri)"
+  },
+  {
+   "id": "class-dark-mage",
+   "name": "Dark Mage",
+   "tier": "Base",
+   "weapons": "Tome B",
+   "mov": 5,
+   "skills": "[Heartseeker](db:skills/skill-heartseeker) Lv 1, [Malefic Aura](db:skills/skill-malefic-aura) Lv 10",
+   "promotes": "[Sorcerer](db:classes/class-sorcerer), [Dark Knight](db:classes/class-dark-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 19 · Mag 24 · Skl 16 · Spd 19 · Lck 18 · Def 19 · Res 22",
+   "pair": "Mag +3 · Res +3",
+   "bases": "HP 16 · Str 0 · Mag 6 · Skl 3 · Spd 3 · Lck 1 · Def 3 · Res 5",
+   "growths": "HP 0% · Str 10% · Mag 20% · Skl 0% · Spd 10% · Lck 0% · Def 5% · Res 10%",
+   "who": "On joining: [Odin](db:units/unit-odin), [Nyx](db:units/unit-nyx)"
+  },
+  {
+   "id": "class-diviner",
+   "name": "Diviner",
+   "tier": "Base",
+   "weapons": "Tome B",
+   "mov": 5,
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2) Lv 1, [Future Sight](db:skills/skill-future-sight) Lv 10",
+   "promotes": "[Onmyoji](db:classes/class-onmyoji), [Basara](db:classes/class-basara)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 17 · Mag 22 · Skl 20 · Spd 23 · Lck 19 · Def 16 · Res 20",
+   "pair": "Mag +3 · Spd +3",
+   "bases": "HP 15 · Str 0 · Mag 4 · Skl 5 · Spd 6 · Lck 1 · Def 1 · Res 3",
+   "growths": "HP 0% · Str 5% · Mag 15% · Skl 10% · Spd 15% · Lck 5% · Def 0% · Res 10%",
+   "who": "On joining: [Orochi](db:units/unit-orochi), [Hayato](db:units/unit-hayato)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Mag +3 · Skl +3"
+    }
+   }
+  },
+  {
+   "id": "class-fighter",
+   "name": "Fighter",
+   "tier": "Base",
+   "weapons": "Axe B",
+   "mov": 5,
+   "skills": "[HP +5](db:skills/skill-hp-plus-5) Lv 1, [Gamble](db:skills/skill-gamble) Lv 10",
+   "promotes": "[Berserker](db:classes/class-berserker), [Hero](db:classes/class-hero)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 45 · Str 25 · Mag 15 · Skl 23 · Spd 22 · Lck 21 · Def 19 · Res 18",
+   "pair": "Str +4 · Spd +2",
+   "bases": "HP 19 · Str 7 · Mag 0 · Skl 6 · Spd 6 · Lck 2 · Def 4 · Res 1",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 5% · Res 0%",
+   "who": "On joining: [Arthur](db:units/unit-arthur), [Charlotte](db:units/unit-charlotte)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +3 · Skl +3"
+    }
+   }
+  },
+  {
+   "id": "class-kitsune",
+   "name": "Kitsune",
+   "tier": "Base",
+   "weapons": "Beaststone B",
+   "mov": 5,
+   "skills": "[Evenhanded](db:skills/skill-evenhanded) Lv 1, [Beastbane](db:skills/skill-beastbane) Lv 10",
+   "promotes": "[Nine-Tails](db:classes/class-nine-tails)",
+   "from": "No class",
+   "weak": "Beasts and mounts",
+   "caps": "HP 40 · Str 20 · Mag 18 · Skl 23 · Spd 24 · Lck 24 · Def 18 · Res 23",
+   "pair": "Spd +4 · Lck +2",
+   "bases": "HP 16 · Str 5 · Mag 1 · Skl 6 · Spd 8 · Lck 4 · Def 1 · Res 4",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 15% · Spd 20% · Lck 10% · Def 0% · Res 20%",
+   "who": "On joining: [Kaden](db:units/unit-kaden)"
+  },
+  {
+   "id": "class-knight",
+   "name": "Knight",
+   "tier": "Base",
+   "weapons": "Lance B",
+   "mov": 4,
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2) Lv 1, [Natural Cover](db:skills/skill-natural-cover) Lv 10",
+   "promotes": "[General](db:classes/class-general), [Great Knight](db:classes/class-great-knight)",
+   "from": "No class",
+   "weak": "Armour",
+   "caps": "HP 45 · Str 24 · Mag 15 · Skl 22 · Spd 17 · Lck 22 · Def 26 · Res 18",
+   "pair": "Str +2 · Def +4",
+   "bases": "HP 19 · Str 8 · Mag 0 · Skl 5 · Spd 3 · Lck 3 · Def 8 · Res 1",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 15% · Spd 5% · Lck 10% · Def 20% · Res 0%",
+   "who": "On joining: [Effie](db:units/unit-effie), [Benny](db:units/unit-benny)"
+  },
+  {
+   "id": "class-mercenary",
+   "name": "Mercenary",
+   "tier": "Base",
+   "weapons": "Sword B",
+   "mov": 5,
+   "skills": "[Good Fortune](db:skills/skill-good-fortune) Lv 1, [Strong Riposte](db:skills/skill-strong-riposte) Lv 10",
+   "promotes": "[Hero](db:classes/class-hero), [Bow Knight](db:classes/class-bow-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 40 · Str 22 · Mag 15 · Skl 24 · Spd 22 · Lck 20 · Def 21 · Res 19",
+   "pair": "Skl +2 · Spd +3 · Def +1",
+   "bases": "HP 17 · Str 5 · Mag 0 · Skl 7 · Spd 6 · Lck 2 · Def 5 · Res 2",
+   "growths": "HP 10% · Str 15% · Mag 0% · Skl 20% · Spd 15% · Lck 5% · Def 10% · Res 5%",
+   "who": "On joining: [Selena](db:units/unit-selena), [Laslow](db:units/unit-laslow)"
+  },
+  {
+   "id": "class-monk",
+   "name": "Monk",
+   "tier": "Base",
+   "weapons": "Staff B",
+   "mov": 5,
+   "skills": "[Miracle](db:skills/skill-miracle) Lv 1, [Rally Luck](db:skills/skill-rally-luck) Lv 10",
+   "promotes": "[Great Master](db:classes/class-great-master), [Onmyoji](db:classes/class-onmyoji)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 18 · Mag 21 · Skl 20 · Spd 22 · Lck 23 · Def 17 · Res 24",
+   "pair": "Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 16 · Str 0 · Mag 3 · Skl 5 · Spd 5 · Lck 4 · Def 2 · Res 5",
+   "growths": "HP 0% · Str 5% · Mag 10% · Skl 10% · Spd 15% · Lck 15% · Def 0% · Res 20%",
+   "who": "Men only. On joining: [Azama](db:units/unit-azama)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 16 · Str 0 · Mag 5 · Skl 5 · Spd 5 · Lck 4 · Def 2 · Res 5"
+    }
+   }
+  },
+  {
+   "id": "class-ninja",
+   "name": "Ninja",
+   "tier": "Base",
+   "weapons": "Dagger B",
+   "mov": 5,
+   "skills": "[Locktouch](db:skills/skill-locktouch) Lv 1, [Poison Strike](db:skills/skill-poison-strike) Lv 10",
+   "promotes": "[Master Ninja](db:classes/class-master-ninja), [Mechanist](db:classes/class-mechanist)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 17 · Mag 15 · Skl 25 · Spd 25 · Lck 18 · Def 19 · Res 20",
+   "pair": "HP +1 · Skl +1 · Spd +3",
+   "bases": "HP 16 · Str 3 · Mag 0 · Skl 8 · Spd 8 · Lck 1 · Def 3 · Res 3",
+   "growths": "HP 5% · Str 5% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 15%",
+   "who": "On joining: [Kaze](db:units/unit-kaze), [Saizo](db:units/unit-saizo), [Kagero](db:units/unit-kagero)"
+  },
+  {
+   "id": "class-nohr-princess-prince",
+   "name": "Nohr Princess / Prince",
+   "tier": "Base",
+   "weapons": "Sword B, Dragonstone B",
+   "mov": 5,
+   "skills": "[Nobility](db:skills/skill-nobility) Lv 1, [Dragon Fang](db:skills/skill-dragon-fang) Lv 10",
+   "promotes": "[Nohr Noble](db:classes/class-nohr-noble), [Hoshido Noble](db:classes/class-hoshido-noble)",
+   "from": "No class",
+   "weak": "Dragons",
+   "caps": "HP 40 · Str 23 · Mag 17 · Skl 19 · Spd 21 · Lck 22 · Def 21 · Res 19",
+   "pair": "Str +2 · Skl +1 · Spd +1 · Lck +2",
+   "bases": "HP 17 · Str 7 · Mag 3 · Skl 4 · Spd 5 · Lck 2 · Def 5 · Res 2",
+   "growths": "HP 15% · Str 15% · Mag 10% · Skl 10% · Spd 10% · Lck 10% · Def 10% · Res 5%",
+   "who": "Corrin and Kana",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "caps": "HP 40 · Str 23 · Mag 17 · Skl 19 · Spd 23 · Lck 22 · Def 21 · Res 19",
+     "pair": "Str +1 · Mag +1 · Skl +1 · Spd +1 · Lck +1 · Def +1 · Res +1",
+     "bases": "HP 17 · Str 7 · Mag 5 · Skl 4 · Spd 5 · Lck 2 · Def 5 · Res 3",
+     "growths": "HP 15% · Str 15% · Mag 10% · Skl 10% · Spd 10% · Lck 10% · Def 10% · Res 10%"
+    }
+   }
+  },
+  {
+   "id": "class-oni-savage",
+   "name": "Oni Savage",
+   "tier": "Base",
+   "weapons": "Axe B",
+   "mov": 5,
+   "skills": "[Seal Resistance](db:skills/skill-seal-resistance) Lv 1, [Shove](db:skills/skill-shove) Lv 10",
+   "promotes": "[Oni Chieftain](db:classes/class-oni-chieftain), [Blacksmith](db:classes/class-blacksmith)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 45 · Str 24 · Mag 19 · Skl 16 · Spd 20 · Lck 17 · Def 23 · Res 18",
+   "pair": "Str +4 · Def +2",
+   "bases": "HP 18 · Str 6 · Mag 1 · Skl 2 · Spd 5 · Lck 0 · Def 7 · Res 1",
+   "growths": "HP 20% · Str 20% · Mag 10% · Skl 0% · Spd 10% · Lck 0% · Def 20% · Res 0%",
+   "who": "On joining: [Rinkah](db:units/unit-rinkah)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +2 · Mag +2 · Def +2"
+    }
+   }
+  },
+  {
+   "id": "class-outlaw",
+   "name": "Outlaw",
+   "tier": "Base",
+   "weapons": "Bow B",
+   "mov": 5,
+   "skills": "[Locktouch](db:skills/skill-locktouch) Lv 1, [Movement +1](db:skills/skill-movement-plus-1) Lv 10",
+   "promotes": "[Adventurer](db:classes/class-adventurer), [Bow Knight](db:classes/class-bow-knight)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 19 · Mag 18 · Skl 20 · Spd 24 · Lck 18 · Def 17 · Res 22",
+   "pair": "HP +1 · Spd +2 · Res +2",
+   "bases": "HP 16 · Str 3 · Mag 1 · Skl 4 · Spd 8 · Lck 1 · Def 2 · Res 4",
+   "growths": "HP 0% · Str 10% · Mag 5% · Skl 10% · Spd 20% · Lck 0% · Def 0% · Res 20%",
+   "who": "On joining: [Niles](db:units/unit-niles), [Anna](db:units/unit-anna)"
+  },
+  {
+   "id": "class-samurai",
+   "name": "Samurai",
+   "tier": "Base",
+   "weapons": "Sword B",
+   "mov": 5,
+   "skills": "[Duelist's Blow](db:skills/skill-duelists-blow) Lv 1, [Vantage](db:skills/skill-vantage) Lv 10",
+   "promotes": "[Swordmaster](db:classes/class-swordmaster), [Master of Arms](db:classes/class-master-of-arms)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 40 · Str 20 · Mag 16 · Skl 23 · Spd 25 · Lck 24 · Def 18 · Res 20",
+   "pair": "Spd +4 · Lck +2",
+   "bases": "HP 17 · Str 4 · Mag 0 · Skl 5 · Spd 8 · Lck 3 · Def 3 · Res 3",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 15% · Spd 20% · Lck 15% · Def 0% · Res 10%",
+   "who": "On joining: [Hana](db:units/unit-hana), [Hinata](db:units/unit-hinata)"
+  },
+  {
+   "id": "class-shrine-maiden",
+   "name": "Shrine Maiden",
+   "tier": "Base",
+   "weapons": "Staff B",
+   "mov": 5,
+   "skills": "[Miracle](db:skills/skill-miracle) Lv 1, [Rally Luck](db:skills/skill-rally-luck) Lv 10",
+   "promotes": "[Priestess](db:classes/class-priestess), [Onmyoji](db:classes/class-onmyoji)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 18 · Mag 21 · Skl 20 · Spd 22 · Lck 23 · Def 17 · Res 24",
+   "pair": "Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 16 · Str 0 · Mag 3 · Skl 5 · Spd 5 · Lck 4 · Def 2 · Res 5",
+   "growths": "HP 0% · Str 5% · Mag 10% · Skl 10% · Spd 15% · Lck 15% · Def 0% · Res 20%",
+   "who": "Women only. On joining: [Sakura](db:units/unit-sakura)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 16 · Str 0 · Mag 5 · Skl 5 · Spd 5 · Lck 4 · Def 2 · Res 5"
+    }
+   }
+  },
+  {
+   "id": "class-sky-knight",
+   "name": "Sky Knight",
+   "tier": "Base",
+   "weapons": "Lance B",
+   "mov": 7,
+   "skills": "[Darting Blow](db:skills/skill-darting-blow) Lv 1, [Camaraderie](db:skills/skill-camaraderie) Lv 10",
+   "promotes": "[Falcon Knight](db:classes/class-falcon-knight), [Kinshi Knight](db:classes/class-kinshi-knight)",
+   "from": "No class",
+   "weak": "Fliers, beasts and mounts",
+   "caps": "HP 35 · Str 19 · Mag 16 · Skl 21 · Spd 23 · Lck 25 · Def 18 · Res 25",
+   "pair": "Spd +3 · Res +3",
+   "bases": "HP 16 · Str 3 · Mag 0 · Skl 5 · Spd 7 · Lck 4 · Def 2 · Res 6",
+   "growths": "HP 0% · Str 10% · Mag 0% · Skl 10% · Spd 15% · Lck 20% · Def 0% · Res 20%",
+   "who": "On joining: [Subaki](db:units/unit-subaki), [Hinoka](db:units/unit-hinoka)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "growths": "HP 0% · Str 10% · Mag 5% · Skl 10% · Spd 15% · Lck 20% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-spear-fighter",
+   "name": "Spear Fighter",
+   "tier": "Base",
+   "weapons": "Lance B",
+   "mov": 5,
+   "skills": "[Seal Defense](db:skills/skill-seal-defense) Lv 1, [Swap](db:skills/skill-swap) Lv 10",
+   "promotes": "[Spear Master](db:classes/class-spear-master), [Basara](db:classes/class-basara)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 40 · Str 22 · Mag 15 · Skl 23 · Spd 22 · Lck 21 · Def 22 · Res 21",
+   "pair": "Str +2 · Skl +2 · Spd +2",
+   "bases": "HP 17 · Str 6 · Mag 0 · Skl 6 · Spd 6 · Lck 2 · Def 5 · Res 2",
+   "growths": "HP 15% · Str 15% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 10% · Res 5%",
+   "who": "On joining: [Oboro](db:units/unit-oboro)"
+  },
+  {
+   "id": "class-troubadour",
+   "name": "Troubadour",
+   "tier": "Base",
+   "weapons": "Staff B",
+   "mov": 7,
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2) Lv 1, [Gentilhomme](db:skills/skill-gentilhomme) Lv 10 (men), [Demoiselle](db:skills/skill-demoiselle) Lv 10 (women)",
+   "promotes": "[Strategist](db:classes/class-strategist), [Butler](db:classes/class-butler), [Maid](db:classes/class-maid)",
+   "from": "No class",
+   "weak": "Beasts and mounts",
+   "caps": "HP 35 · Str 16 · Mag 19 · Skl 24 · Spd 20 · Lck 23 · Def 16 · Res 21",
+   "pair": "Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 15 · Str 0 · Mag 3 · Skl 7 · Spd 5 · Lck 4 · Def 1 · Res 4",
+   "growths": "HP 0% · Str 0% · Mag 10% · Skl 20% · Spd 10% · Lck 15% · Def 0% · Res 15%",
+   "who": "On joining: [Elise](db:units/unit-elise)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 15 · Str 0 · Mag 4 · Skl 7 · Spd 5 · Lck 4 · Def 1 · Res 4"
+    }
+   }
+  },
+  {
+   "id": "class-villager",
+   "name": "Villager",
+   "tier": "Base",
+   "weapons": "Lance C",
+   "mov": 5,
+   "skills": "[Aptitude](db:skills/skill-aptitude) Lv 1, [Underdog](db:skills/skill-underdog) Lv 10",
+   "promotes": "[Merchant](db:classes/class-merchant), [Master of Arms](db:classes/class-master-of-arms)",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 35 · Str 19 · Mag 15 · Skl 19 · Spd 19 · Lck 22 · Def 18 · Res 15",
+   "pair": "Skl +3 · Lck +3",
+   "bases": "HP 17 · Str 5 · Mag 0 · Skl 4 · Spd 5 · Lck 3 · Def 4 · Res 0",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 10% · Spd 10% · Lck 20% · Def 10% · Res 0%",
+   "who": "On joining: [Mozu](db:units/unit-mozu)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Lance B"
+    }
+   }
+  },
+  {
+   "id": "class-wolfskin",
+   "name": "Wolfskin",
+   "tier": "Base",
+   "weapons": "Beaststone B",
+   "mov": 5,
+   "skills": "[Odd Shaped](db:skills/skill-odd-shaped) Lv 1, [Beastbane](db:skills/skill-beastbane) Lv 10",
+   "promotes": "[Wolfssegner](db:classes/class-wolfssegner)",
+   "from": "No class",
+   "weak": "Beasts and mounts",
+   "caps": "HP 45 · Str 24 · Mag 15 · Skl 18 · Spd 22 · Lck 17 · Def 21 · Res 15",
+   "pair": "Str +3 · Spd +3",
+   "bases": "HP 19 · Str 8 · Mag 0 · Skl 4 · Spd 6 · Lck 0 · Def 4 · Res 0",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 5% · Spd 15% · Lck 5% · Def 10% · Res 0%",
+   "who": "On joining: [Keaton](db:units/unit-keaton)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +3 · Lck +2 · Def +1"
+    }
+   }
+  },
+  {
+   "id": "class-wyvern-rider",
+   "name": "Wyvern Rider",
+   "tier": "Base",
+   "weapons": "Axe B",
+   "mov": 7,
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2) Lv 1, [Lunge](db:skills/skill-lunge) Lv 10",
+   "promotes": "[Wyvern Lord](db:classes/class-wyvern-lord), [Malig Knight](db:classes/class-malig-knight)",
+   "from": "No class",
+   "weak": "Fliers, dragons",
+   "caps": "HP 40 · Str 22 · Mag 17 · Skl 21 · Spd 20 · Lck 19 · Def 24 · Res 15",
+   "pair": "Str +3 · Def +3",
+   "bases": "HP 17 · Str 6 · Mag 0 · Skl 5 · Spd 4 · Lck 2 · Def 7 · Res 0",
+   "growths": "HP 10% · Str 15% · Mag 5% · Skl 10% · Spd 10% · Lck 5% · Def 20% · Res 0%",
+   "who": "On joining: [Beruka](db:units/unit-beruka)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +2 · Skl +2 · Def +2"
+    }
+   }
+  },
+  {
+   "id": "class-adventurer",
+   "name": "Adventurer",
+   "tier": "Promoted",
+   "weapons": "Bow A, Staff B",
+   "mov": 6,
+   "skills": "[Lucky Seven](db:skills/skill-lucky-seven) Lv 5, [Pass](db:skills/skill-pass) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Outlaw](db:classes/class-outlaw)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 27 · Mag 31 · Skl 27 · Spd 34 · Lck 27 · Def 25 · Res 34",
+   "pair": "HP +1 · Spd +4 · Res +2",
+   "bases": "HP 17 · Str 4 · Mag 6 · Skl 6 · Spd 10 · Lck 2 · Def 3 · Res 8",
+   "growths": "HP 0% · Str 5% · Mag 15% · Skl 5% · Spd 20% · Lck 0% · Def 0% · Res 20%",
+   "who": "On joining: [Shura](db:units/unit-shura)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 17 · Str 6 · Mag 6 · Skl 6 · Spd 10 · Lck 2 · Def 3 · Res 8",
+     "growths": "HP 0% · Str 10% · Mag 10% · Skl 5% · Spd 20% · Lck 0% · Def 0% · Res 20%"
+    }
+   }
+  },
+  {
+   "id": "class-basara",
+   "name": "Basara",
+   "tier": "Promoted",
+   "weapons": "Lance A, Tome B",
+   "mov": 6,
+   "skills": "[Rend Heaven](db:skills/skill-rend-heaven) Lv 5, [Quixotic](db:skills/skill-quixotic) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Spear Fighter](db:classes/class-spear-fighter), [Diviner](db:classes/class-diviner)",
+   "weak": "Nothing",
+   "caps": "HP 65 · Str 31 · Mag 30 · Skl 30 · Spd 31 · Lck 35 · Def 30 · Res 32",
+   "pair": "Lck +5 · Res +3",
+   "bases": "HP 20 · Str 7 · Mag 5 · Skl 7 · Spd 7 · Lck 5 · Def 7 · Res 6",
+   "growths": "HP 20% · Str 10% · Mag 10% · Skl 10% · Spd 10% · Lck 15% · Def 5% · Res 10%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Lance A, Tome A",
+     "pair": "Str +2 · Mag +2 · Lck +5 · Res +3"
+    }
+   }
+  },
+  {
+   "id": "class-berserker",
+   "name": "Berserker",
+   "tier": "Promoted",
+   "weapons": "Axe S",
+   "mov": 6,
+   "skills": "[Rally Strength](db:skills/skill-rally-strength) Lv 5, [Axefaire](db:skills/skill-axefaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Fighter](db:classes/class-fighter)",
+   "weak": "Nothing",
+   "caps": "HP 70 · Str 40 · Mag 25 · Skl 32 · Spd 33 · Lck 25 · Def 27 · Res 25",
+   "pair": "Str +5 · Spd +3",
+   "bases": "HP 24 · Str 12 · Mag 0 · Skl 8 · Spd 9 · Lck 0 · Def 5 · Res 0",
+   "growths": "HP 30% · Str 25% · Mag 0% · Skl 15% · Spd 15% · Lck 0% · Def 0% · Res 0%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +4 · Skl +4"
+    }
+   }
+  },
+  {
+   "id": "class-blacksmith",
+   "name": "Blacksmith",
+   "tier": "Promoted",
+   "weapons": "Sword B, Axe A",
+   "mov": 6,
+   "skills": "[Salvage Blow](db:skills/skill-salvage-blow) Lv 5, [Lancebreaker](db:skills/skill-lancebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Oni Savage](db:classes/class-oni-savage)",
+   "weak": "Nothing",
+   "caps": "HP 65 · Str 33 · Mag 25 · Skl 32 · Spd 31 · Lck 30 · Def 32 · Res 27",
+   "pair": "Str +3 · Skl +2 · Def +3",
+   "bases": "HP 21 · Str 8 · Mag 0 · Skl 9 · Spd 8 · Lck 3 · Def 8 · Res 2",
+   "growths": "HP 20% · Str 15% · Mag 0% · Skl 15% · Spd 10% · Lck 5% · Def 15% · Res 0%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Sword B, Axe A, Bow B",
+     "skills": "[Salvage Blow](db:skills/skill-salvage-blow) Lv 5, [Swordbreaker](db:skills/skill-swordbreaker) Lv 15"
+    }
+   }
+  },
+  {
+   "id": "class-bow-knight",
+   "name": "Bow Knight",
+   "tier": "Promoted",
+   "weapons": "Sword B, Bow A",
+   "mov": 8,
+   "skills": "[Rally Skill](db:skills/skill-rally-skill) Lv 5, [Shurikenbreaker](db:skills/skill-shurikenbreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Mercenary](db:classes/class-mercenary), [Outlaw](db:classes/class-outlaw)",
+   "weak": "Beasts and mounts",
+   "caps": "HP 55 · Str 29 · Mag 25 · Skl 32 · Spd 33 · Lck 30 · Def 27 · Res 32",
+   "pair": "HP +1 · Skl +3 · Spd +3",
+   "bases": "HP 18 · Str 6 · Mag 0 · Skl 8 · Spd 9 · Lck 3 · Def 5 · Res 6",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 15% · Spd 15% · Lck 10% · Def 0% · Res 10%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Sword A, Bow A"
+    }
+   }
+  },
+  {
+   "id": "class-butler",
+   "name": "Butler",
+   "tier": "Promoted",
+   "weapons": "Dagger B, Staff S",
+   "mov": 6,
+   "skills": "[Live to Serve](db:skills/skill-live-to-serve) Lv 5, [Tomebreaker](db:skills/skill-tomebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Troubadour](db:classes/class-troubadour)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 28 · Mag 31 · Skl 33 · Spd 33 · Lck 32 · Def 29 · Res 29",
+   "pair": "Mag +2 · Spd +3 · Lck +3",
+   "bases": "HP 18 · Str 4 · Mag 5 · Skl 9 · Spd 8 · Lck 4 · Def 5 · Res 4",
+   "growths": "HP 0% · Str 10% · Mag 10% · Skl 15% · Spd 15% · Lck 10% · Def 5% · Res 10%",
+   "who": "Men only. On joining: [Jakob](db:units/unit-jakob)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 18 · Str 5 · Mag 8 · Skl 9 · Spd 8 · Lck 4 · Def 5 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-dark-knight",
+   "name": "Dark Knight",
+   "tier": "Promoted",
+   "weapons": "Sword B, Tome A",
+   "mov": 8,
+   "skills": "[Seal Magic](db:skills/skill-seal-magic) Lv 5, [Lifetaker](db:skills/skill-lifetaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Dark Mage](db:classes/class-dark-mage)",
+   "weak": "Beasts and mounts",
+   "caps": "HP 55 · Str 32 · Mag 31 · Skl 28 · Spd 27 · Lck 31 · Def 34 · Res 30",
+   "pair": "HP +1 · Mag +3 · Def +3",
+   "bases": "HP 19 · Str 8 · Mag 6 · Skl 6 · Spd 5 · Lck 3 · Def 8 · Res 6",
+   "growths": "HP 15% · Str 20% · Mag 10% · Skl 5% · Spd 5% · Lck 5% · Def 15% · Res 5%",
+   "who": "On joining: [Leo](db:units/unit-leo)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "HP +1 · Mag +2 · Skl +2 · Def +2"
+    }
+   }
+  },
+  {
+   "id": "class-falcon-knight",
+   "name": "Falcon Knight",
+   "tier": "Promoted",
+   "weapons": "Lance A, Staff B",
+   "mov": 8,
+   "skills": "[Rally Speed](db:skills/skill-rally-speed) Lv 5, [Warding Blow](db:skills/skill-warding-blow) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Sky Knight](db:classes/class-sky-knight)",
+   "weak": "Fliers, beasts and mounts",
+   "caps": "HP 55 · Str 28 · Mag 27 · Skl 30 · Spd 34 · Lck 35 · Def 27 · Res 35",
+   "pair": "HP +1 · Spd +3 · Res +3",
+   "bases": "HP 18 · Str 5 · Mag 4 · Skl 6 · Spd 10 · Lck 5 · Def 5 · Res 9",
+   "growths": "HP 0% · Str 10% · Mag 10% · Skl 10% · Spd 15% · Lck 20% · Def 0% · Res 20%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-general",
+   "name": "General",
+   "tier": "Promoted",
+   "weapons": "Lance A, Axe B",
+   "mov": 5,
+   "skills": "[Wary Fighter](db:skills/skill-wary-fighter) Lv 5, [Pavise](db:skills/skill-pavise) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Knight](db:classes/class-knight)",
+   "weak": "Armour",
+   "caps": "HP 70 · Str 38 · Mag 25 · Skl 32 · Spd 25 · Lck 32 · Def 40 · Res 30",
+   "pair": "Str +3 · Def +5",
+   "bases": "HP 22 · Str 11 · Mag 0 · Skl 7 · Spd 3 · Lck 4 · Def 12 · Res 3",
+   "growths": "HP 25% · Str 20% · Mag 0% · Skl 15% · Spd 0% · Lck 10% · Def 20% · Res 5%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-great-knight",
+   "name": "Great Knight",
+   "tier": "Promoted",
+   "weapons": "Sword B, Lance A, Axe B",
+   "mov": 7,
+   "skills": "[Luna](db:skills/skill-luna) Lv 5, [Armored Blow](db:skills/skill-armored-blow) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Cavalier](db:classes/class-cavalier), [Knight](db:classes/class-knight)",
+   "weak": "Beasts and mounts, armour",
+   "caps": "HP 65 · Str 35 · Mag 25 · Skl 29 · Spd 27 · Lck 28 · Def 37 · Res 28",
+   "pair": "HP +1 · Str +2 · Def +4",
+   "bases": "HP 21 · Str 10 · Mag 0 · Skl 6 · Spd 6 · Lck 3 · Def 10 · Res 2",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 10% · Spd 5% · Lck 5% · Def 20% · Res 0%",
+   "who": "On joining: [Gunter](db:units/unit-gunter)"
+  },
+  {
+   "id": "class-great-master",
+   "name": "Great Master",
+   "tier": "Promoted",
+   "weapons": "Lance B, Staff A",
+   "mov": 6,
+   "skills": "[Renewal](db:skills/skill-renewal) Lv 5, [Countermagic](db:skills/skill-countermagic) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Monk](db:classes/class-monk)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 32 · Mag 30 · Skl 31 · Spd 33 · Lck 32 · Def 28 · Res 32",
+   "pair": "Mag +3 · Lck +2 · Res +3",
+   "bases": "HP 19 · Str 8 · Mag 6 · Skl 6 · Spd 8 · Lck 5 · Def 6 · Res 7",
+   "growths": "HP 10% · Str 15% · Mag 5% · Skl 5% · Spd 15% · Lck 15% · Def 10% · Res 10%",
+   "who": "Men only. Nobody on joining"
+  },
+  {
+   "id": "class-hero",
+   "name": "Hero",
+   "tier": "Promoted",
+   "weapons": "Sword A, Axe B",
+   "mov": 6,
+   "skills": "[Sol](db:skills/skill-sol) Lv 5, [Axebreaker](db:skills/skill-axebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Fighter](db:classes/class-fighter), [Mercenary](db:classes/class-mercenary)",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 32 · Mag 25 · Skl 35 · Spd 32 · Lck 31 · Def 30 · Res 27",
+   "pair": "Skl +3 · Spd +3 · Def +2",
+   "bases": "HP 20 · Str 8 · Mag 0 · Skl 10 · Spd 8 · Lck 3 · Def 7 · Res 2",
+   "growths": "HP 20% · Str 15% · Mag 0% · Skl 20% · Spd 15% · Lck 5% · Def 10% · Res 0%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Sword A, Axe A"
+    }
+   }
+  },
+  {
+   "id": "class-hoshido-noble",
+   "name": "Hoshido Noble",
+   "tier": "Promoted",
+   "weapons": "Sword A, Staff B, Dragonstone A",
+   "mov": 6,
+   "skills": "[Dragon Ward](db:skills/skill-dragon-ward) Lv 5, [Hoshidan Unity](db:skills/skill-hoshidan-unity) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Nohr Princess](db:classes/class-nohr-princess-prince)",
+   "weak": "Dragons",
+   "caps": "HP 60 · Str 34 · Mag 28 · Skl 29 · Spd 30 · Lck 33 · Def 31 · Res 28",
+   "pair": "Str +2 · Skl +1 · Spd +1 · Lck +2 · Def +2",
+   "bases": "HP 19 · Str 10 · Mag 4 · Skl 5 · Spd 6 · Lck 4 · Def 7 · Res 3",
+   "growths": "HP 15% · Str 15% · Mag 10% · Skl 10% · Spd 10% · Lck 10% · Def 15% · Res 0%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Sword A, Staff B, Dragonstone S",
+     "caps": "HP 60 · Str 34 · Mag 30 · Skl 31 · Spd 32 · Lck 33 · Def 34 · Res 30",
+     "pair": "Str +2 · Mag +2 · Skl +2 · Spd +2 · Lck +2 · Def +2 · Res +2",
+     "bases": "HP 19 · Str 10 · Mag 6 · Skl 6 · Spd 7 · Lck 4 · Def 8 · Res 5",
+     "growths": "HP 15% · Str 15% · Mag 10% · Skl 10% · Spd 10% · Lck 10% · Def 15% · Res 5%"
+    }
+   }
+  },
+  {
+   "id": "class-kinshi-knight",
+   "name": "Kinshi Knight",
+   "tier": "Promoted",
+   "weapons": "Lance B, Bow A",
+   "mov": 8,
+   "skills": "[Air Superiority](db:skills/skill-air-superiority) Lv 5, [Amaterasu](db:skills/skill-amaterasu) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Sky Knight](db:classes/class-sky-knight), [Archer](db:classes/class-archer)",
+   "weak": "Fliers, beasts and mounts",
+   "caps": "HP 50 · Str 27 · Mag 26 · Skl 33 · Spd 31 · Lck 34 · Def 25 · Res 31",
+   "pair": "HP +1 · Skl +2 · Spd +2 · Lck +2",
+   "bases": "HP 17 · Str 4 · Mag 1 · Skl 9 · Spd 8 · Lck 5 · Def 4 · Res 7",
+   "growths": "HP 0% · Str 5% · Mag 0% · Skl 15% · Spd 15% · Lck 15% · Def 0% · Res 15%",
+   "who": "On joining: [Reina](db:units/unit-reina)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Lance A, Bow A"
+    }
+   }
+  },
+  {
+   "id": "class-maid",
+   "name": "Maid",
+   "tier": "Promoted",
+   "weapons": "Dagger B, Staff S",
+   "mov": 6,
+   "skills": "[Live to Serve](db:skills/skill-live-to-serve) Lv 5, [Tomebreaker](db:skills/skill-tomebreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Troubadour](db:classes/class-troubadour)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 28 · Mag 31 · Skl 33 · Spd 33 · Lck 32 · Def 29 · Res 29",
+   "pair": "Mag +2 · Spd +3 · Lck +3",
+   "bases": "HP 18 · Str 4 · Mag 5 · Skl 9 · Spd 8 · Lck 4 · Def 5 · Res 4",
+   "growths": "HP 0% · Str 10% · Mag 10% · Skl 15% · Spd 15% · Lck 10% · Def 5% · Res 10%",
+   "who": "Women only. On joining: [Felicia](db:units/unit-felicia), [Flora](db:units/unit-flora)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 18 · Str 5 · Mag 8 · Skl 9 · Spd 8 · Lck 4 · Def 5 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-malig-knight",
+   "name": "Malig Knight",
+   "tier": "Promoted",
+   "weapons": "Axe A, Tome B",
+   "mov": 8,
+   "skills": "[Savage Blow](db:skills/skill-savage-blow) Lv 5, [Trample](db:skills/skill-trample) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Wyvern Rider](db:classes/class-wyvern-rider)",
+   "weak": "Fliers, dragons",
+   "caps": "HP 55 · Str 31 · Mag 30 · Skl 28 · Spd 27 · Lck 25 · Def 31 · Res 31",
+   "pair": "HP +1 · Mag +2 · Def +2 · Res +2",
+   "bases": "HP 18 · Str 7 · Mag 6 · Skl 6 · Spd 5 · Lck 0 · Def 8 · Res 6",
+   "growths": "HP 0% · Str 15% · Mag 15% · Skl 10% · Spd 5% · Lck 0% · Def 10% · Res 15%",
+   "who": "On joining: [Camilla](db:units/unit-camilla)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weak": "Fliers, dragons, monsters"
+    }
+   }
+  },
+  {
+   "id": "class-master-ninja",
+   "name": "Master Ninja",
+   "tier": "Promoted",
+   "weapons": "Sword B, Dagger S",
+   "mov": 6,
+   "skills": "[Lethality](db:skills/skill-lethality) Lv 5, [Shurikenfaire](db:skills/skill-shurikenfaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Ninja](db:classes/class-ninja)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 27 · Mag 25 · Skl 35 · Spd 35 · Lck 28 · Def 26 · Res 34",
+   "pair": "HP +1 · Skl +2 · Spd +4",
+   "bases": "HP 17 · Str 5 · Mag 0 · Skl 10 · Spd 11 · Lck 2 · Def 4 · Res 8",
+   "growths": "HP 5% · Str 5% · Mag 0% · Skl 20% · Spd 20% · Lck 0% · Def 5% · Res 20%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-master-of-arms",
+   "name": "Master of Arms",
+   "tier": "Promoted",
+   "weapons": "Sword A, Lance B, Axe B",
+   "mov": 6,
+   "skills": "[Seal Strength](db:skills/skill-seal-strength) Lv 5, [Life and Death](db:skills/skill-life-and-death) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Samurai](db:classes/class-samurai), [Villager](db:classes/class-villager)",
+   "weak": "Nothing",
+   "caps": "HP 65 · Str 33 · Mag 25 · Skl 30 · Spd 30 · Lck 31 · Def 31 · Res 28",
+   "pair": "Str +2 · Skl +2 · Spd +2 · Def +2",
+   "bases": "HP 20 · Str 8 · Mag 0 · Skl 6 · Spd 9 · Lck 3 · Def 7 · Res 3",
+   "growths": "HP 20% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 10% · Def 10% · Res 0%",
+   "who": "On joining: [Fuga](db:units/unit-fuga)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Sword A, Lance A, Axe B"
+    }
+   }
+  },
+  {
+   "id": "class-mechanist",
+   "name": "Mechanist",
+   "tier": "Promoted",
+   "weapons": "Dagger A, Bow B",
+   "mov": 7,
+   "skills": "[Golembane](db:skills/skill-golembane) Lv 5, [Replicate](db:skills/skill-replicate) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Ninja](db:classes/class-ninja), [Apothecary](db:classes/class-apothecary)",
+   "weak": "Puppets and machines",
+   "caps": "HP 60 · Str 30 · Mag 25 · Skl 33 · Spd 30 · Lck 30 · Def 31 · Res 31",
+   "pair": "Str +2 · Skl +2 · Def +2 · Res +2",
+   "bases": "HP 18 · Str 7 · Mag 0 · Skl 9 · Spd 7 · Lck 2 · Def 6 · Res 6",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 15% · Spd 10% · Lck 5% · Def 5% · Res 15%",
+   "who": "On joining: [Yukimura](db:units/unit-yukimura)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Dagger A, Bow A"
+    }
+   }
+  },
+  {
+   "id": "class-merchant",
+   "name": "Merchant",
+   "tier": "Promoted",
+   "weapons": "Lance B, Bow A",
+   "mov": 6,
+   "skills": "[Profiteer](db:skills/skill-profiteer) Lv 5, [Spendthrift](db:skills/skill-spendthrift) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Apothecary](db:classes/class-apothecary), [Villager](db:classes/class-villager)",
+   "weak": "Nothing",
+   "caps": "HP 65 · Str 33 · Mag 25 · Skl 29 · Spd 28 · Lck 32 · Def 33 · Res 30",
+   "pair": "Str +3 · Def +3 · Res +2",
+   "bases": "HP 20 · Str 8 · Mag 0 · Skl 6 · Spd 5 · Lck 4 · Def 8 · Res 5",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 10% · Spd 5% · Lck 15% · Def 10% · Res 5%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Lance A, Bow A"
+    }
+   }
+  },
+  {
+   "id": "class-nine-tails",
+   "name": "Nine-Tails",
+   "tier": "Promoted",
+   "weapons": "Beaststone S",
+   "mov": 6,
+   "skills": "[Even Better](db:skills/skill-even-better) Lv 5, [Grisly Wound](db:skills/skill-grisly-wound) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Kitsune](db:classes/class-kitsune)",
+   "weak": "Beasts and mounts",
+   "caps": "HP 55 · Str 29 · Mag 29 · Skl 33 · Spd 34 · Lck 33 · Def 27 · Res 34",
+   "pair": "Spd +5 · Lck +3",
+   "bases": "HP 19 · Str 6 · Mag 2 · Skl 9 · Spd 10 · Lck 5 · Def 2 · Res 8",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 15% · Spd 20% · Lck 10% · Def 0% · Res 20%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-nohr-noble",
+   "name": "Nohr Noble",
+   "tier": "Promoted",
+   "weapons": "Sword A, Tome B, Dragonstone A",
+   "mov": 6,
+   "skills": "[Draconic Hex](db:skills/skill-draconic-hex) Lv 5, [Nohrian Trust](db:skills/skill-nohrian-trust) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Nohr Princess](db:classes/class-nohr-princess-prince)",
+   "weak": "Dragons",
+   "caps": "HP 60 · Str 32 · Mag 31 · Skl 28 · Spd 32 · Lck 27 · Def 29 · Res 32",
+   "pair": "Str +2 · Mag +2 · Skl +1 · Spd +1 · Res +2",
+   "bases": "HP 18 · Str 8 · Mag 6 · Skl 4 · Spd 7 · Lck 2 · Def 6 · Res 6",
+   "growths": "HP 15% · Str 10% · Mag 15% · Skl 5% · Spd 15% · Lck 5% · Def 5% · Res 15%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Sword A, Tome B, Dragonstone S",
+     "caps": "HP 60 · Str 32 · Mag 32 · Skl 30 · Spd 34 · Lck 27 · Def 32 · Res 32",
+     "pair": "Str +2 · Mag +2 · Skl +2 · Spd +2 · Lck +2 · Def +2 · Res +2",
+     "bases": "HP 18 · Str 8 · Mag 8 · Skl 5 · Spd 8 · Lck 2 · Def 7 · Res 8",
+     "growths": "HP 15% · Str 10% · Mag 15% · Skl 5% · Spd 15% · Lck 5% · Def 10% · Res 15%"
+    }
+   }
+  },
+  {
+   "id": "class-oni-chieftain",
+   "name": "Oni Chieftain",
+   "tier": "Promoted",
+   "weapons": "Axe A, Tome B",
+   "mov": 6,
+   "skills": "[Death Blow](db:skills/skill-death-blow) Lv 5, [Counter](db:skills/skill-counter) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Oni Savage](db:classes/class-oni-savage)",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 34 · Mag 28 · Skl 25 · Spd 30 · Lck 25 · Def 36 · Res 31",
+   "pair": "Str +4 · Def +4",
+   "bases": "HP 19 · Str 9 · Mag 5 · Skl 2 · Spd 7 · Lck 0 · Def 10 · Res 5",
+   "growths": "HP 10% · Str 20% · Mag 15% · Skl 0% · Spd 10% · Lck 0% · Def 20% · Res 5%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +3 · Mag +2 · Def +3"
+    }
+   }
+  },
+  {
+   "id": "class-onmyoji",
+   "name": "Onmyoji",
+   "tier": "Promoted",
+   "weapons": "Tome A, Staff B",
+   "mov": 6,
+   "skills": "[Rally Magic](db:skills/skill-rally-magic) Lv 5, [Tomefaire](db:skills/skill-tomefaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Diviner](db:classes/class-diviner), [Monk](db:classes/class-monk), [Shrine Maiden](db:classes/class-shrine-maiden)",
+   "weak": "Nothing",
+   "caps": "HP 45 · Str 25 · Mag 33 · Skl 31 · Spd 32 · Lck 27 · Def 25 · Res 31",
+   "pair": "Mag +4 · Spd +4",
+   "bases": "HP 16 · Str 0 · Mag 7 · Skl 6 · Spd 7 · Lck 2 · Def 3 · Res 6",
+   "growths": "HP 0% · Str 0% · Mag 20% · Skl 10% · Spd 15% · Lck 0% · Def 0% · Res 15%",
+   "who": "On joining: [Izana](db:units/unit-izana)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Tome A, Staff A",
+     "pair": "Mag +4 · Skl +4",
+     "bases": "HP 16 · Str 0 · Mag 8 · Skl 8 · Spd 8 · Lck 2 · Def 3 · Res 6"
+    }
+   }
+  },
+  {
+   "id": "class-paladin",
+   "name": "Paladin",
+   "tier": "Promoted",
+   "weapons": "Sword A, Lance A",
+   "mov": 8,
+   "skills": "[Defender](db:skills/skill-defender) Lv 5, [Aegis](db:skills/skill-aegis) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Cavalier](db:classes/class-cavalier)",
+   "weak": "Beasts and mounts",
+   "caps": "HP 60 · Str 31 · Mag 26 · Skl 30 · Spd 30 · Lck 32 · Def 32 · Res 32",
+   "pair": "HP +1 · Str +2 · Def +2 · Res +2",
+   "bases": "HP 19 · Str 8 · Mag 1 · Skl 7 · Spd 7 · Lck 4 · Def 7 · Res 6",
+   "growths": "HP 10% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 10%",
+   "who": "On joining: [Xander](db:units/unit-xander)"
+  },
+  {
+   "id": "class-priestess",
+   "name": "Priestess",
+   "tier": "Promoted",
+   "weapons": "Bow B, Staff A",
+   "mov": 6,
+   "skills": "[Renewal](db:skills/skill-renewal) Lv 5, [Countermagic](db:skills/skill-countermagic) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Shrine Maiden](db:classes/class-shrine-maiden)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 29 · Mag 32 · Skl 30 · Spd 33 · Lck 34 · Def 26 · Res 34",
+   "pair": "Mag +3 · Lck +2 · Res +3",
+   "bases": "HP 19 · Str 6 · Mag 7 · Skl 6 · Spd 9 · Lck 5 · Def 5 · Res 8",
+   "growths": "HP 10% · Str 10% · Mag 10% · Skl 5% · Spd 15% · Lck 15% · Def 0% · Res 20%",
+   "who": "Women only. Nobody on joining"
+  },
+  {
+   "id": "class-sniper",
+   "name": "Sniper",
+   "tier": "Promoted",
+   "weapons": "Bow S",
+   "mov": 6,
+   "skills": "[Certain Blow](db:skills/skill-certain-blow) Lv 5, [Bowfaire](db:skills/skill-bowfaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Archer](db:classes/class-archer)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 31 · Mag 25 · Skl 35 · Spd 33 · Lck 30 · Def 31 · Res 28",
+   "pair": "Str +2 · Skl +3 · Spd +3",
+   "bases": "HP 19 · Str 7 · Mag 0 · Skl 10 · Spd 9 · Lck 3 · Def 6 · Res 2",
+   "growths": "HP 10% · Str 15% · Mag 0% · Skl 20% · Spd 15% · Lck 5% · Def 10% · Res 0%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-sorcerer",
+   "name": "Sorcerer",
+   "tier": "Promoted",
+   "weapons": "Tome S",
+   "mov": 6,
+   "skills": "[Vengeance](db:skills/skill-vengeance) Lv 5, [Bowbreaker](db:skills/skill-bowbreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Dark Mage](db:classes/class-dark-mage)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 25 · Mag 35 · Skl 26 · Spd 29 · Lck 26 · Def 29 · Res 33",
+   "pair": "Mag +5 · Res +3",
+   "bases": "HP 17 · Str 0 · Mag 9 · Skl 4 · Spd 6 · Lck 1 · Def 5 · Res 8",
+   "growths": "HP 0% · Str 0% · Mag 25% · Skl 0% · Spd 10% · Lck 0% · Def 5% · Res 15%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-spear-master",
+   "name": "Spear Master",
+   "tier": "Promoted",
+   "weapons": "Lance S",
+   "mov": 6,
+   "skills": "[Seal Speed](db:skills/skill-seal-speed) Lv 5, [Lancefaire](db:skills/skill-lancefaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Spear Fighter](db:classes/class-spear-fighter)",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 34 · Mag 25 · Skl 33 · Spd 32 · Lck 29 · Def 30 · Res 29",
+   "pair": "Str +3 · Skl +3 · Spd +2",
+   "bases": "HP 18 · Str 9 · Mag 0 · Skl 8 · Spd 8 · Lck 3 · Def 7 · Res 3",
+   "growths": "HP 15% · Str 15% · Mag 0% · Skl 15% · Spd 15% · Lck 5% · Def 10% · Res 5%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-strategist",
+   "name": "Strategist",
+   "tier": "Promoted",
+   "weapons": "Tome B, Staff A",
+   "mov": 8,
+   "skills": "[Rally Resistance](db:skills/skill-rally-resistance) Lv 5, [Inspiration](db:skills/skill-inspiration) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Troubadour](db:classes/class-troubadour)",
+   "weak": "Beasts and mounts",
+   "caps": "HP 45 · Str 25 · Mag 33 · Skl 28 · Spd 31 · Lck 33 · Def 25 · Res 32",
+   "pair": "HP +1 · Mag +2 · Lck +2 · Res +2",
+   "bases": "HP 16 · Str 0 · Mag 7 · Skl 6 · Spd 7 · Lck 5 · Def 2 · Res 7",
+   "growths": "HP 0% · Str 0% · Mag 15% · Skl 5% · Spd 10% · Lck 20% · Def 0% · Res 15%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 16 · Str 0 · Mag 7 · Skl 8 · Spd 7 · Lck 5 · Def 2 · Res 7"
+    }
+   }
+  },
+  {
+   "id": "class-swordmaster",
+   "name": "Swordmaster",
+   "tier": "Promoted",
+   "weapons": "Sword S",
+   "mov": 6,
+   "skills": "[Astra](db:skills/skill-astra) Lv 5, [Swordfaire](db:skills/skill-swordfaire) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Samurai](db:classes/class-samurai)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 30 · Mag 28 · Skl 32 · Spd 35 · Lck 33 · Def 27 · Res 31",
+   "pair": "Spd +5 · Lck +3",
+   "bases": "HP 18 · Str 6 · Mag 2 · Skl 7 · Spd 11 · Lck 4 · Def 5 · Res 5",
+   "growths": "HP 10% · Str 10% · Mag 5% · Skl 15% · Spd 20% · Lck 15% · Def 0% · Res 10%",
+   "who": "On joining: [Ryoma](db:units/unit-ryoma)"
+  },
+  {
+   "id": "class-wolfssegner",
+   "name": "Wolfssegner",
+   "tier": "Promoted",
+   "weapons": "Beaststone S",
+   "mov": 6,
+   "skills": "[Better Odds](db:skills/skill-better-odds) Lv 5, [Grisly Wound](db:skills/skill-grisly-wound) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Wolfskin](db:classes/class-wolfskin)",
+   "weak": "Beasts and mounts",
+   "caps": "HP 65 · Str 36 · Mag 25 · Skl 29 · Spd 31 · Lck 26 · Def 32 · Res 26",
+   "pair": "Str +4 · Spd +4",
+   "bases": "HP 22 · Str 11 · Mag 0 · Skl 6 · Spd 7 · Lck 1 · Def 7 · Res 1",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 5% · Spd 15% · Lck 5% · Def 10% · Res 0%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +4 · Lck +2 · Def +2"
+    }
+   }
+  },
+  {
+   "id": "class-wyvern-lord",
+   "name": "Wyvern Lord",
+   "tier": "Promoted",
+   "weapons": "Lance B, Axe A",
+   "mov": 8,
+   "skills": "[Rally Defense](db:skills/skill-rally-defense) Lv 5, [Swordbreaker](db:skills/skill-swordbreaker) Lv 15",
+   "promotes": "Nothing",
+   "from": "[Wyvern Rider](db:classes/class-wyvern-rider)",
+   "weak": "Fliers, dragons",
+   "caps": "HP 60 · Str 33 · Mag 25 · Skl 33 · Spd 29 · Lck 28 · Def 35 · Res 26",
+   "pair": "HP +1 · Str +3 · Def +3",
+   "bases": "HP 19 · Str 8 · Mag 0 · Skl 9 · Spd 6 · Lck 3 · Def 10 · Res 1",
+   "growths": "HP 10% · Str 15% · Mag 0% · Skl 15% · Spd 10% · Lck 5% · Def 20% · Res 0%",
+   "who": "On joining: [Scarlet](db:units/unit-scarlet)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "skills": "[Rally Defense](db:skills/skill-rally-defense) Lv 5, [Lancebreaker](db:skills/skill-lancebreaker) Lv 15",
+     "pair": "HP +1 · Str +2 · Skl +2 · Def +2"
+    }
+   }
+  },
+  {
+   "id": "class-ballistician",
+   "name": "Ballistician",
+   "tier": "Special",
+   "weapons": "Bow B",
+   "mov": 4,
+   "skills": "[Survey](db:skills/skill-survey) Lv 1, [Opportunity Shot](db:skills/skill-opportunity-shot) Lv 10, [Rifled Barrel](db:skills/skill-rifled-barrel) Lv 25, [Surefooted](db:skills/skill-surefooted) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with a [Sighting Lens](db:items/item-sighting-lens)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 39 · Mag 25 · Skl 31 · Spd 25 · Lck 32 · Def 27 · Res 26",
+   "pair": "Str +3 · Skl +1 · Lck +2 · Def +1 · Res +1",
+   "bases": "HP 18 · Str 10 · Mag 0 · Skl 7 · Spd 2 · Lck 4 · Def 3 · Res 1",
+   "growths": "HP 5% · Str 25% · Mag 0% · Skl 15% · Spd 0% · Lck 10% · Def 5% · Res 5%",
+   "who": "Men only. Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Bow S",
+     "mov": 5
+    }
+   }
+  },
+  {
+   "id": "class-dark-falcon",
+   "name": "Dark Falcon",
+   "tier": "Special",
+   "weapons": "Lance B, Tome A",
+   "mov": 8,
+   "skills": "[Speed +2](db:skills/skill-speed-plus-2) Lv 1, [Relief](db:skills/skill-relief) Lv 10, [Rally Movement](db:skills/skill-rally-movement) Lv 25, [Galeforce](db:skills/skill-galeforce) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with an [Ebon Wing](db:items/item-ebon-wing)",
+   "weak": "Fliers, beasts and mounts",
+   "caps": "HP 45 · Str 27 · Mag 32 · Skl 28 · Spd 33 · Lck 32 · Def 26 · Res 34",
+   "pair": "HP +1 · Mag +3 · Spd +3",
+   "bases": "HP 17 · Str 4 · Mag 7 · Skl 5 · Spd 9 · Lck 4 · Def 3 · Res 9",
+   "growths": "HP 0% · Str 10% · Mag 15% · Skl 5% · Spd 15% · Lck 15% · Def 0% · Res 20%",
+   "who": "Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "HP +1 · Mag +2 · Spd +2 · Res +2"
+    }
+   }
+  },
+  {
+   "id": "class-dread-fighter",
+   "name": "Dread Fighter",
+   "tier": "Special",
+   "weapons": "Sword A, Axe B, Dagger B",
+   "mov": 6,
+   "skills": "[Even Keel](db:skills/skill-even-keel) Lv 1, [Iron Will](db:skills/skill-iron-will) Lv 10, [Clarity](db:skills/skill-clarity) Lv 25, [Aggressor](db:skills/skill-aggressor) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with a [Dread Scroll](db:items/item-dread-scroll)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 32 · Mag 28 · Skl 29 · Spd 31 · Lck 26 · Def 29 · Res 34",
+   "pair": "Str +2 · Spd +2 · Res +4",
+   "bases": "HP 19 · Str 8 · Mag 3 · Skl 6 · Spd 8 · Lck 1 · Def 6 · Res 9",
+   "growths": "HP 15% · Str 15% · Mag 5% · Skl 5% · Spd 15% · Lck 0% · Def 5% · Res 20%",
+   "who": "Nobody on joining"
+  },
+  {
+   "id": "class-grandmaster",
+   "name": "Grandmaster",
+   "tier": "Special",
+   "weapons": "Sword B, Tome A",
+   "mov": 6,
+   "skills": "[Tactical Advice](db:skills/skill-tactical-advice) Lv 1, [Solidarity](db:skills/skill-solidarity) Lv 10, [Ignis](db:skills/skill-ignis) Lv 25, [Rally Spectrum](db:skills/skill-rally-spectrum) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with a [Fell Brand](db:items/item-fell-brand)",
+   "weak": "Nothing",
+   "caps": "HP 55 · Str 31 · Mag 33 · Skl 33 · Spd 29 · Lck 26 · Def 28 · Res 33",
+   "pair": "Str +2 · Mag +2 · Skl +2 · Spd +2",
+   "bases": "HP 18 · Str 7 · Mag 6 · Skl 8 · Spd 7 · Lck 2 · Def 6 · Res 8",
+   "growths": "HP 10% · Str 15% · Mag 15% · Skl 15% · Spd 5% · Lck 0% · Def 5% · Res 15%",
+   "who": "Men only. Nobody on joining"
+  },
+  {
+   "id": "class-great-lord",
+   "name": "Great Lord",
+   "tier": "Special",
+   "weapons": "Sword A, Lance B",
+   "mov": 6,
+   "skills": "[Dual Striker](db:skills/skill-dual-striker) Lv 1, [Charm](db:skills/skill-charm) Lv 10, [Aether](db:skills/skill-aether) Lv 25, [Awakening](db:skills/skill-awakening) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with an [Exalt's Brand](db:items/item-exalts-brand)",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 30 · Mag 25 · Skl 32 · Spd 34 · Lck 35 · Def 29 · Res 31",
+   "pair": "Spd +4 · Lck +4",
+   "bases": "HP 18 · Str 8 · Mag 1 · Skl 8 · Spd 9 · Lck 5 · Def 7 · Res 3",
+   "growths": "HP 15% · Str 15% · Mag 0% · Skl 10% · Spd 10% · Lck 15% · Def 10% · Res 5%",
+   "who": "Women only. Nobody on joining"
+  },
+  {
+   "id": "class-lodestar",
+   "name": "Lodestar",
+   "tier": "Special",
+   "weapons": "Sword S",
+   "mov": 6,
+   "skills": "[Dancing Blade](db:skills/skill-dancing-blade) Lv 1, [Charm](db:skills/skill-charm) Lv 10, [Dual Guardsman](db:skills/skill-dual-guardsman) Lv 25, [Speedtaker](db:skills/skill-speedtaker) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with a [Hero's Brand](db:items/item-heros-brand)",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 29 · Mag 26 · Skl 35 · Spd 33 · Lck 40 · Def 30 · Res 29",
+   "pair": "Str +2 · Spd +3 · Lck +3",
+   "bases": "HP 19 · Str 7 · Mag 0 · Skl 10 · Spd 9 · Lck 7 · Def 7 · Res 2",
+   "growths": "HP 15% · Str 10% · Mag 0% · Skl 20% · Spd 10% · Lck 25% · Def 5% · Res 5%",
+   "who": "Men only. Nobody on joining"
+  },
+  {
+   "id": "class-songstress",
+   "name": "Songstress",
+   "tier": "Special",
+   "weapons": "Lance C",
+   "mov": 5,
+   "skills": "[Luck +4](db:skills/skill-luck-plus-4) Lv 1, [Inspiring Song](db:skills/skill-inspiring-song) Lv 10, [Voice of Peace](db:skills/skill-voice-of-peace) Lv 25, [Foreign Princess](db:skills/skill-foreign-princess) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 45 · Str 28 · Mag 27 · Skl 31 · Spd 31 · Lck 35 · Def 27 · Res 28",
+   "pair": "Skl +2 · Spd +2 · Lck +4",
+   "bases": "HP 16 · Str 3 · Mag 0 · Skl 6 · Spd 5 · Lck 3 · Def 2 · Res 3",
+   "growths": "HP 0% · Str 10% · Mag 0% · Skl 20% · Spd 20% · Lck 20% · Def 0% · Res 0%",
+   "who": "Women only. On joining: [Azura](db:units/unit-azura)",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "weapons": "Lance S"
+    }
+   }
+  },
+  {
+   "id": "class-vanguard",
+   "name": "Vanguard",
+   "tier": "Special",
+   "weapons": "Sword A, Axe B",
+   "mov": 6,
+   "skills": "[Heavy Blade](db:skills/skill-heavy-blade) Lv 1, [Veteran Intuition](db:skills/skill-veteran-intuition) Lv 10, [Aether](db:skills/skill-aether) Lv 25, [Strengthtaker](db:skills/skill-strengthtaker) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with a [Vanguard Brand](db:items/item-vanguard-brand)",
+   "weak": "Nothing",
+   "caps": "HP 65 · Str 36 · Mag 25 · Skl 29 · Spd 30 · Lck 30 · Def 32 · Res 27",
+   "pair": "Str +5 · Def +3",
+   "bases": "HP 21 · Str 10 · Mag 0 · Skl 6 · Spd 7 · Lck 3 · Def 9 · Res 1",
+   "growths": "HP 20% · Str 20% · Mag 0% · Skl 5% · Spd 5% · Lck 10% · Def 15% · Res 0%",
+   "who": "Men only. Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Str +3 · Skl +2 · Def +3"
+    }
+   }
+  },
+  {
+   "id": "class-witch",
+   "name": "Witch",
+   "tier": "Special",
+   "weapons": "Tome S",
+   "mov": 6,
+   "skills": "[Shadowgift](db:skills/skill-shadowgift) Lv 1, [Witch's Brew](db:skills/skill-witchs-brew) Lv 10, [Warp](db:skills/skill-warp) Lv 25, [Toxic Brew](db:skills/skill-toxic-brew) Lv 35",
+   "promotes": "Nothing: levels up to 40 in one tier",
+   "from": "Any class, with a [Witch's Mark](db:items/item-witchs-mark)",
+   "weak": "Nothing",
+   "caps": "HP 50 · Str 25 · Mag 36 · Skl 27 · Spd 34 · Lck 28 · Def 26 · Res 29",
+   "pair": "Mag +5 · Spd +3",
+   "bases": "HP 17 · Str 0 · Mag 10 · Skl 5 · Spd 9 · Lck 3 · Def 4 · Res 5",
+   "growths": "HP 5% · Str 0% · Mag 25% · Skl 5% · Spd 20% · Lck 5% · Def 0% · Res 10%",
+   "who": "Women only. Nobody on joining",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "pair": "Mag +3 · Skl +2 · Spd +3"
+    }
+   }
+  },
+  {
+   "id": "class-astral-dragon",
+   "name": "Astral Dragon",
+   "firstSeen": "113-revelation-chapter-24",
+   "tier": "Enemy only",
+   "weapons": "Staff A, Dragonstone A",
+   "mov": 6,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Dragons",
+   "caps": "HP 60 · Str 28 · Mag 35 · Skl 29 · Spd 33 · Lck 35 · Def 30 · Res 35",
+   "pair": "None",
+   "bases": "HP 18 · Str 4 · Mag 9 · Skl 5 · Spd 6 · Lck 4 · Def 5 · Res 8",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-automaton",
+   "name": "Automaton",
+   "tier": "Enemy only",
+   "weapons": "Bow A, Own attack A",
+   "mov": 5,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Puppets and machines",
+   "caps": "HP 60 · Str 28 · Mag 25 · Skl 34 · Spd 33 · Lck 20 · Def 29 · Res 33",
+   "pair": "Skl +2 · Spd +2 · Def +2 · Res +2",
+   "bases": "HP 16 · Str 5 · Mag 0 · Skl 8 · Spd 7 · Lck 0 · Def 4 · Res 6",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-blight-dragon",
+   "name": "Blight Dragon",
+   "firstSeen": "119-birthright-endgame",
+   "tier": "Enemy only",
+   "weapons": "Dragonstone S",
+   "mov": 6,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 40 · Spd 40 · Lck 40 · Def 40 · Res 40",
+   "pair": "None",
+   "bases": "HP 18 · Str 8 · Mag 6 · Skl 4 · Spd 7 · Lck 2 · Def 6 · Res 6",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-empty-vessel",
+   "name": "Empty Vessel",
+   "firstSeen": "121-conquest-chapter-27",
+   "tier": "Enemy only",
+   "weapons": "Axe S",
+   "mov": 6,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 40 · Spd 40 · Lck 40 · Def 40 · Res 40",
+   "pair": "None",
+   "bases": "HP 19 · Str 7 · Mag 0 · Skl 10 · Spd 9 · Lck 3 · Def 6 · Res 2",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-faceless",
+   "name": "Faceless",
+   "tier": "Enemy only",
+   "weapons": "Own attack A",
+   "mov": 5,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Monsters",
+   "caps": "HP 70 · Str 30 · Mag 27 · Skl 29 · Spd 31 · Lck 25 · Def 36 · Res 32",
+   "pair": "Str +2 · Spd +2 · Def +2 · Res +2",
+   "bases": "HP 18 · Str 5 · Mag 2 · Skl 5 · Spd 6 · Lck 0 · Def 6 · Res 5",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-feral-dragon",
+   "name": "Feral Dragon",
+   "firstSeen": "002-opening-2",
+   "tier": "Enemy only",
+   "weapons": "Dragonstone B",
+   "mov": 5,
+   "skills": "[Nobility](db:skills/skill-nobility) Lv 1, [Dragon Fang](db:skills/skill-dragon-fang) Lv 10",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Dragons",
+   "caps": "HP 60 · Str 32 · Mag 31 · Skl 28 · Spd 32 · Lck 27 · Def 29 · Res 32",
+   "pair": "Str +2 · Spd +2 · Def +2",
+   "bases": "HP 17 · Str 25 · Mag 20 · Skl 20 · Spd 14 · Lck 18 · Def 19 · Res 12",
+   "growths": "HP 15% · Str 15% · Mag 10% · Skl 10% · Spd 10% · Lck 10% · Def 10% · Res 5%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-lancer",
+   "name": "Lancer",
+   "tier": "Enemy only",
+   "weapons": "Lance B",
+   "mov": 5,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 60 · Str 31 · Mag 25 · Skl 29 · Spd 29 · Lck 30 · Def 31 · Res 29",
+   "pair": "Str +3 · Skl +1 · Spd +1 · Def +3",
+   "bases": "HP 17 · Str 5 · Mag 0 · Skl 5 · Spd 5 · Lck 2 · Def 5 · Res 2",
+   "growths": "HP 10% · Str 10% · Mag 0% · Skl 10% · Spd 10% · Lck 5% · Def 10% · Res 10%",
+   "who": "Nohrian soldiers"
+  },
+  {
+   "id": "class-nohrian-king",
+   "name": "Nohrian King",
+   "firstSeen": "118-birthright-chapter-27",
+   "tier": "Enemy only",
+   "weapons": "Axe S",
+   "mov": 6,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 40 · Spd 40 · Lck 40 · Def 40 · Res 40",
+   "pair": "None",
+   "bases": "HP 18 · Str 8 · Mag 6 · Skl 4 · Spd 7 · Lck 2 · Def 6 · Res 6",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-silent-dragon",
+   "name": "Silent Dragon",
+   "firstSeen": "124-revelation-chapter-27",
+   "tier": "Enemy only",
+   "weapons": "Dragonstone S",
+   "mov": 6,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Nothing",
+   "caps": "HP 80 · Str 40 · Mag 40 · Skl 40 · Spd 40 · Lck 40 · Def 40 · Res 40",
+   "pair": "None",
+   "bases": "HP 21 · Str 10 · Mag 0 · Skl 6 · Spd 6 · Lck 3 · Def 10 · Res 2",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  },
+  {
+   "id": "class-stoneborn",
+   "name": "Stoneborn",
+   "tier": "Enemy only",
+   "weapons": "Own attack A",
+   "mov": 4,
+   "skills": "None of its own",
+   "promotes": "Nothing",
+   "from": "No class",
+   "weak": "Monsters, puppets and machines",
+   "caps": "HP 70 · Str 40 · Mag 25 · Skl 25 · Spd 25 · Lck 20 · Def 40 · Res 28",
+   "pair": "Str +4 · Def +4",
+   "bases": "HP 20 · Str 8 · Mag 0 · Skl 4 · Spd 3 · Lck 0 · Def 8 · Res 3",
+   "growths": "HP 0% · Str 0% · Mag 0% · Skl 0% · Spd 0% · Lck 0% · Def 0% · Res 0%",
+   "who": "Enemies"
+  }
+ ]
+}

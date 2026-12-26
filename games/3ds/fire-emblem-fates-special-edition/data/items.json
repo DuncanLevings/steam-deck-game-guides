@@ -1,0 +1,5892 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "item-bronze-sword",
+   "name": "Bronze Sword",
+   "type": "Sword",
+   "rank": "E",
+   "might": 4,
+   "hit": 100,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-sword",
+   "name": "Iron Sword",
+   "type": "Sword",
+   "rank": "D",
+   "might": 6,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Nothing special",
+   "found": "Revelation 10",
+   "sold": "Dusk Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-steel-sword",
+   "name": "Steel Sword",
+   "type": "Sword",
+   "rank": "C",
+   "might": 9,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 7, 17, 19",
+   "sold": "Dusk Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Revelation 7"
+    }
+   }
+  },
+  {
+   "id": "item-silver-sword",
+   "name": "Silver Sword",
+   "type": "Sword",
+   "rank": "B",
+   "might": 12,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 14",
+   "sold": "Dusk Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-brave-sword",
+   "name": "Brave Sword",
+   "type": "Sword",
+   "rank": "A",
+   "might": 6,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Defence −4, Resistance −4 while equipped. Hits twice when attacking.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 21; Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-armorslayer",
+   "name": "Armorslayer",
+   "type": "Sword",
+   "rank": "D",
+   "might": 9,
+   "hit": 95,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,500, sells for 850",
+   "effect": "Triple might against armour. Weaker against anything else.",
+   "found": "Birthright 7; Conquest 12; Revelation 7",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 7; Revelation 7"
+    }
+   }
+  },
+  {
+   "id": "item-wyrmslayer",
+   "name": "Wyrmslayer",
+   "type": "Sword",
+   "rank": "D",
+   "might": 9,
+   "hit": 95,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,500, sells for 850",
+   "effect": "Triple might against dragons. Weaker against anything else.",
+   "found": "Birthright 24; Revelation 8",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 24; Revelation 8; Paralogue 2"
+    }
+   }
+  },
+  {
+   "id": "item-killing-edge",
+   "name": "Killing Edge",
+   "type": "Sword",
+   "rank": "C",
+   "might": 6,
+   "hit": 85,
+   "crit": 25,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Avoid −10. Critical hits deal four times the damage instead of three.",
+   "found": "Revelation 7, 19",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 17; Revelation 7"
+    }
+   }
+  },
+  {
+   "id": "item-levin-sword",
+   "name": "Levin Sword",
+   "type": "Sword",
+   "rank": "C",
+   "might": 11,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,300, sells for 1,100",
+   "effect": "Uses Magic and is met by Resistance. Avoid −20. No critical hits or attack skills.",
+   "found": "Revelation 14",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 11; Revelation 14"
+    }
+   }
+  },
+  {
+   "id": "item-siegfried",
+   "name": "Siegfried",
+   "firstSeen": "070-conquest-chapter-16",
+   "type": "Sword",
+   "rank": "Any",
+   "might": 11,
+   "hit": 80,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Xander can use it. Defence +4 while carried. Dodge +10.",
+   "found": "Comes with Xander",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-bottle",
+   "name": "Bottle",
+   "type": "Sword",
+   "rank": "E",
+   "might": 1,
+   "hit": 110,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Avoid +10. Dodge +10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold"
+    }
+   }
+  },
+  {
+   "id": "item-umbrella",
+   "name": "Umbrella",
+   "type": "Sword",
+   "rank": "D",
+   "might": 1,
+   "hit": 85,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-nohrian-blade",
+   "name": "Nohrian Blade",
+   "type": "Sword",
+   "rank": "D",
+   "might": 5,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +3 while equipped. Avoid −10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,200, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-leos-iceblade",
+   "name": "Leo's Iceblade",
+   "type": "Sword",
+   "rank": "B",
+   "might": 14,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Uses Magic and is met by Resistance. Avoid −20. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "range": "1 to 2",
+     "price": "6,000, cannot be sold",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-selenas-blade",
+   "name": "Selena's Blade",
+   "type": "Sword",
+   "rank": "C",
+   "might": 7,
+   "hit": 90,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Dodge −5. Counts as 3 slower for your second attack.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "B",
+     "might": 6,
+     "hit": 100,
+     "crit": 0,
+     "price": "5,000, cannot be sold",
+     "effect": "Triple might against beasts and mounts and armour. Weaker against anything else. Dodge −10.",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-laslows-blade",
+   "name": "Laslow's Blade",
+   "type": "Sword",
+   "rank": "C",
+   "might": 8,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +3, Defence −3, Resistance −3 while equipped.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,500, cannot be sold",
+     "effect": "Speed +3, Defence −3, Resistance −3 while equipped. Avoid +10.",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-ganglari",
+   "name": "Ganglari",
+   "firstSeen": "001-opening-1",
+   "type": "Sword",
+   "rank": "Any",
+   "might": 16,
+   "hit": 90,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Dodge +5. After a fight the user loses 20% of maximum HP.",
+   "found": "Story, Chapters 2 to 5",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "6,000, cannot be sold",
+     "found": "Story, Chapters 2 to 5. Nohrian castle floor, at random after battles",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-falchion",
+   "name": "Falchion",
+   "type": "Sword",
+   "rank": "E",
+   "might": 13,
+   "hit": 85,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against dragons. Dodge +10. Use it to heal 10 HP.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-ragnell",
+   "name": "Ragnell",
+   "type": "Sword",
+   "rank": "E",
+   "might": 13,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +3 while equipped. Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-parallel-falchion",
+   "name": "Parallel Falchion",
+   "type": "Sword",
+   "rank": "E",
+   "might": 11,
+   "hit": 85,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against dragons. Avoid +10. Use it to heal 10 HP. Counts as 3 faster for your second attack.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-marths-spatha",
+   "name": "Marth's Spatha",
+   "type": "Sword",
+   "rank": "C",
+   "might": 9,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 500",
+   "effect": "Dodge +10.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-ikes-backup",
+   "name": "Ike's Backup",
+   "type": "Sword",
+   "rank": "C",
+   "might": 10,
+   "hit": 70,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 500",
+   "effect": "Defence +3 while equipped. Avoid −10. Counts as 3 slower for your second attack.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-lucinas-estoc",
+   "name": "Lucina's Estoc",
+   "type": "Sword",
+   "rank": "C",
+   "might": 7,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 500",
+   "effect": "Counts as 3 faster for your second attack.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-brass-katana",
+   "name": "Brass Katana",
+   "type": "Katana",
+   "rank": "E",
+   "might": 4,
+   "hit": 100,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-katana",
+   "name": "Iron Katana",
+   "type": "Katana",
+   "rank": "D",
+   "might": 6,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-steel-katana",
+   "name": "Steel Katana",
+   "type": "Katana",
+   "rank": "C",
+   "might": 9,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 19",
+   "sold": "Dawn Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-katana",
+   "name": "Silver Katana",
+   "type": "Katana",
+   "rank": "B",
+   "might": 12,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 19; Revelation 22",
+   "sold": "Dawn Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "Speed +1, Defence −1, Resistance −1 while equipped. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-venge-katana",
+   "name": "Venge Katana",
+   "type": "Katana",
+   "rank": "A",
+   "might": 9,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid −20. Double might when hitting back.",
+   "found": "Birthright 21; Revelation 25",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-kodachi",
+   "name": "Kodachi",
+   "type": "Katana",
+   "rank": "D",
+   "might": 5,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,800, sells for 650",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. No critical hits, attack skills or second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Birthright 10; Conquest 12",
+   "sold": "Dawn Armory, level 1: 2 in stock, 5 at level 2, 10 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 12"
+    }
+   }
+  },
+  {
+   "id": "item-wakizashi",
+   "name": "Wakizashi",
+   "type": "Katana",
+   "rank": "B",
+   "might": 10,
+   "hit": 75,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,500, sells for 1,500",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid −10. No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Birthright 14; Revelation 20",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Revelation 20"
+    }
+   }
+  },
+  {
+   "id": "item-axe-splitter",
+   "name": "Axe Splitter",
+   "type": "Katana",
+   "rank": "D",
+   "might": 7,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,400, sells for 1,150",
+   "effect": "Triple might against axes and clubs. Weaker against anything else. Speed +1, Defence −1, Resistance −1 while equipped. Avoid −10.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+  },
+  {
+   "id": "item-dual-katana",
+   "name": "Dual Katana",
+   "type": "Katana",
+   "rank": "C",
+   "might": 8,
+   "hit": 75,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Turns weapon advantage around and doubles it.",
+   "found": "Revelation 9",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 12; Revelation 9"
+    }
+   }
+  },
+  {
+   "id": "item-practice-katana",
+   "name": "Practice Katana",
+   "type": "Katana",
+   "rank": "C",
+   "might": 6,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,700, sells for 900",
+   "effect": "Speed +5, Defence −1, Resistance −1 while equipped.",
+   "found": "Birthright 13; Revelation 19",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13; Paralogue 11"
+    }
+   }
+  },
+  {
+   "id": "item-spirit-katana",
+   "name": "Spirit Katana",
+   "type": "Katana",
+   "rank": "C",
+   "might": 5,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,200, sells for 800",
+   "effect": "Triple might against monsters. Speed +1, Defence −4, Resistance −4 while equipped. Heals the user by 10 HP each turn.",
+   "found": "Birthright 17; Revelation 15",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 9,
+     "hit": 90,
+     "effect": "Triple might against monsters. Weaker against anything else. Speed +1, Defence −4, Resistance −4 while equipped. Heals the user by 10 HP each turn.",
+     "found": "Revelation 15"
+    }
+   }
+  },
+  {
+   "id": "item-hagakure-blade",
+   "name": "Hagakure Blade",
+   "type": "Katana",
+   "rank": "S",
+   "might": 18,
+   "hit": 95,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Sells for 5,000",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid +20. After a fight Strength is halved until the user attacks again.",
+   "found": "Birthright 25; Revelation 25",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "found": "Birthright 26; Conquest 23; Revelation 25"
+    }
+   }
+  },
+  {
+   "id": "item-yato",
+   "name": "Yato",
+   "firstSeen": "002-opening-2",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 8,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped.",
+   "found": "Story, end of Chapter 5",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-noble-yato",
+   "name": "Noble Yato",
+   "firstSeen": "083-birthright-chapter-19",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 11,
+   "hit": 85,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped. Strength +2, Speed +2 while carried. Avoid +10.",
+   "found": "Story, end of Birthright Chapter 19",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-blazing-yato",
+   "name": "Blazing Yato",
+   "firstSeen": "118-birthright-chapter-27",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 16,
+   "hit": 85,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped. Strength +4, Speed +4 while carried. Avoid +10. Dodge +10.",
+   "found": "Story, start of Birthright Chapter 27",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-grim-yato",
+   "name": "Grim Yato",
+   "firstSeen": "062-conquest-chapter-14",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 11,
+   "hit": 85,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped. Defence +2, Resistance +2 while carried. Avoid +10.",
+   "found": "Story, end of Conquest Chapter 14",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-shadow-yato",
+   "name": "Shadow Yato",
+   "firstSeen": "121-conquest-chapter-27",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 16,
+   "hit": 85,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped. Defence +4, Resistance +4 while carried. Avoid +10. Dodge +10.",
+   "found": "Story, start of Conquest Chapter 27",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-alpha-yato",
+   "name": "Alpha Yato",
+   "firstSeen": "045-revelation-chapter-15",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 11,
+   "hit": 85,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped. Strength +2, Speed +2, Defence +2, Resistance +2 while carried. Avoid +10.",
+   "found": "Story, end of Revelation Chapter 15",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-omega-yato",
+   "name": "Omega Yato",
+   "firstSeen": "124-revelation-chapter-27",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 16,
+   "hit": 85,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Corrin can use it. Speed +1, Defence −1, Resistance −1 while equipped. Strength +4, Speed +4, Defence +4, Resistance +4 while carried. Avoid +10. Dodge +10.",
+   "found": "Story, start of Revelation Chapter 27",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-raijinto",
+   "name": "Raijinto",
+   "firstSeen": "047-birthright-chapter-13",
+   "type": "Katana",
+   "rank": "Any",
+   "might": 11,
+   "hit": 80,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Ryoma can use it. Speed +1, Defence −1, Resistance −1 while equipped. Strength +4 while carried. Avoid +10.",
+   "found": "Comes with Ryoma",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-daikon-radish",
+   "name": "Daikon Radish",
+   "type": "Katana",
+   "rank": "E",
+   "might": 1,
+   "hit": 110,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid +10. Dodge +10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-parasol",
+   "name": "Parasol",
+   "type": "Katana",
+   "rank": "D",
+   "might": 1,
+   "hit": 85,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-raider-katana",
+   "name": "Raider Katana",
+   "type": "Katana",
+   "rank": "E",
+   "might": 5,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Counts as 3 faster for your second attack. With weapon advantage it breaks the enemy's armour, which only changes looks.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-sunrise-katana",
+   "name": "Sunrise Katana",
+   "type": "Katana",
+   "rank": "D",
+   "might": 3,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid +20.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,200, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-takumis-shinai",
+   "name": "Takumi's Shinai",
+   "type": "Katana",
+   "rank": "C",
+   "might": 2,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −3, Resistance −3 while equipped. Avoid −10. No second attack. Cannot kill: the enemy keeps 1 HP.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 8,
+     "hit": 90,
+     "price": "3,500, cannot be sold",
+     "effect": "Triple might against swords and katanas. Weaker against anything else. Speed +1, Defence −1, Resistance −1 while equipped. Avoid −10.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hanas-katana",
+   "name": "Hana's Katana",
+   "type": "Katana",
+   "rank": "C",
+   "might": 6,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid −10. Double might when hitting back. No second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "4,000, cannot be sold",
+     "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Avoid −10. Double might when hitting back.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hinatas-katana",
+   "name": "Hinata's Katana",
+   "type": "Katana",
+   "rank": "B",
+   "might": 9,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Defence −3, Resistance −3 while equipped. Double might when attacking. No second attack. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 7,
+     "price": "3,500, cannot be sold",
+     "effect": "Speed +1, Defence −1, Resistance −1 while equipped. Double might when attacking. No second attack.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bronze-lance",
+   "name": "Bronze Lance",
+   "type": "Lance",
+   "rank": "E",
+   "might": 5,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-lance",
+   "name": "Iron Lance",
+   "type": "Lance",
+   "rank": "D",
+   "might": 7,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Nothing special",
+   "found": "Revelation 10",
+   "sold": "Dusk Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-steel-lance",
+   "name": "Steel Lance",
+   "type": "Lance",
+   "rank": "C",
+   "might": 10,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 10, 17",
+   "sold": "Dusk Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-lance",
+   "name": "Silver Lance",
+   "type": "Lance",
+   "rank": "B",
+   "might": 14,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 21",
+   "sold": "Dusk Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Birthright 14"
+    }
+   }
+  },
+  {
+   "id": "item-brave-lance",
+   "name": "Brave Lance",
+   "type": "Lance",
+   "rank": "A",
+   "might": 7,
+   "hit": 65,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Defence −4, Resistance −4 while equipped. Hits twice when attacking.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 24; Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-javelin",
+   "name": "Javelin",
+   "type": "Lance",
+   "rank": "D",
+   "might": 6,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,800, sells for 650",
+   "effect": "No critical hits, attack skills or second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Revelation 10",
+   "sold": "Dusk Armory, level 1: 2 in stock, 5 at level 2, 10 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-spear",
+   "name": "Spear",
+   "type": "Lance",
+   "rank": "B",
+   "might": 12,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,500, sells for 1,500",
+   "effect": "Avoid −10. No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Revelation 15",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 14"
+    }
+   }
+  },
+  {
+   "id": "item-beast-killer",
+   "name": "Beast Killer",
+   "type": "Lance",
+   "rank": "D",
+   "might": 10,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,500, sells for 850",
+   "effect": "Triple might against beasts and mounts. Weaker against anything else.",
+   "found": "Birthright 14; Revelation 19",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 14; Revelation 14"
+    }
+   }
+  },
+  {
+   "id": "item-killer-lance",
+   "name": "Killer Lance",
+   "type": "Lance",
+   "rank": "C",
+   "might": 7,
+   "hit": 75,
+   "crit": 25,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Avoid −10. Critical hits deal four times the damage instead of three.",
+   "found": "Revelation 8",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13; Revelation 8"
+    }
+   }
+  },
+  {
+   "id": "item-blessed-lance",
+   "name": "Blessed Lance",
+   "type": "Lance",
+   "rank": "C",
+   "might": 6,
+   "hit": 70,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,200, sells for 800",
+   "effect": "Triple might against monsters. Defence −3, Resistance −3 while equipped. Heals the user by 10 HP each turn.",
+   "found": "Conquest 13",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 10,
+     "hit": 80,
+     "effect": "Triple might against monsters. Weaker against anything else. Defence −3, Resistance −3 while equipped. Heals the user by 10 HP each turn.",
+     "found": "Birthright 16"
+    }
+   }
+  },
+  {
+   "id": "item-broom",
+   "name": "Broom",
+   "type": "Lance",
+   "rank": "E",
+   "might": 2,
+   "hit": 100,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Avoid +10. Dodge +10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-stick",
+   "name": "Stick",
+   "type": "Lance",
+   "rank": "D",
+   "might": 5,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +3 while equipped.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "900, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hexlock-spear",
+   "name": "Hexlock Spear",
+   "type": "Lance",
+   "rank": "C",
+   "might": 1,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Resistance +8 while equipped.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,200, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-xanders-lance",
+   "name": "Xander's Lance",
+   "type": "Lance",
+   "rank": "B",
+   "might": 12,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +2, Resistance +2 while equipped. No critical hits or attack skills. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn. After attacking, enemies within 2 spaces gain 4 Strength.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 10,
+     "price": "6,000, cannot be sold",
+     "effect": "Skill +2, Resistance +2 while equipped. No critical hits or attack skills. After attacking, enemies within 2 spaces gain 4 Strength.",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-effies-lance",
+   "name": "Effie's Lance",
+   "type": "Lance",
+   "rank": "C",
+   "might": 16,
+   "hit": 65,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Counts as 5 slower for your second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "3,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-peris-lance",
+   "name": "Peri's Lance",
+   "type": "Lance",
+   "rank": "D",
+   "might": 2,
+   "hit": 75,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-cherished-lance",
+   "name": "Cherished Lance",
+   "type": "Lance",
+   "rank": "Any",
+   "might": 6,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Azura can use it. Avoid +10. Dodge +10. Heals the user by 5 HP each turn.",
+   "found": "Conquest 9. Comes with Azura",
+   "sold": "Not sold",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-brass-naginata",
+   "name": "Brass Naginata",
+   "type": "Naginata",
+   "rank": "E",
+   "might": 4,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Defence +1, Resistance +1 while equipped. Dodge +10. No critical hits or attack skills.",
+   "found": "Conquest 9",
+   "sold": "Dawn Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-iron-naginata",
+   "name": "Iron Naginata",
+   "type": "Naginata",
+   "rank": "D",
+   "might": 6,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Defence +1, Resistance +1 while equipped.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-steel-naginata",
+   "name": "Steel Naginata",
+   "type": "Naginata",
+   "rank": "C",
+   "might": 9,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Defence +1, Resistance +1 while equipped. Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 18",
+   "sold": "Dawn Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-naginata",
+   "name": "Silver Naginata",
+   "type": "Naginata",
+   "rank": "B",
+   "might": 13,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Defence +1, Resistance +1 while equipped. Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 14; Revelation 20",
+   "sold": "Dawn Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "Defence +1, Resistance +1 while equipped. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-venge-naginata",
+   "name": "Venge Naginata",
+   "type": "Naginata",
+   "rank": "A",
+   "might": 9,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Defence +1, Resistance +1 while equipped. Avoid −20. Double might when hitting back.",
+   "found": "Birthright 24; Conquest 26; Revelation 25",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 26"
+    }
+   }
+  },
+  {
+   "id": "item-swordcatcher",
+   "name": "Swordcatcher",
+   "type": "Naginata",
+   "rank": "D",
+   "might": 7,
+   "hit": 65,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,400, sells for 1,150",
+   "effect": "Triple might against swords and katanas. Weaker against anything else. Defence +1, Resistance +1 while equipped. Avoid −10.",
+   "found": "Revelation 23",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-dual-naginata",
+   "name": "Dual Naginata",
+   "type": "Naginata",
+   "rank": "C",
+   "might": 8,
+   "hit": 65,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Defence +1, Resistance +1 while equipped. Turns weapon advantage around and doubles it.",
+   "found": "Revelation 19",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 9"
+    }
+   }
+  },
+  {
+   "id": "item-guard-naginata",
+   "name": "Guard Naginata",
+   "type": "Naginata",
+   "rank": "C",
+   "might": 5,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,700, sells for 900",
+   "effect": "Defence +5, Resistance +5 while equipped. Avoid −10.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+  },
+  {
+   "id": "item-bolt-naginata",
+   "name": "Bolt Naginata",
+   "type": "Naginata",
+   "rank": "C",
+   "might": 11,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,300, sells for 1,100",
+   "effect": "Uses Magic and is met by Resistance. Defence +1, Resistance +1 while equipped. Avoid −20. No critical hits or attack skills.",
+   "found": "Birthright 19; Revelation 19",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 19; Conquest 14"
+    }
+   }
+  },
+  {
+   "id": "item-waterwheel",
+   "name": "Waterwheel",
+   "type": "Naginata",
+   "rank": "S",
+   "might": 19,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Sells for 5,000",
+   "effect": "Defence +5, Resistance +5 while equipped. Dodge +20. After a fight Strength is halved until the user attacks again.",
+   "found": "Birthright 25; Revelation 20",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "found": "Birthright 25; Conquest 23; Revelation 20"
+    }
+   }
+  },
+  {
+   "id": "item-bamboo-pole",
+   "name": "Bamboo Pole",
+   "type": "Naginata",
+   "rank": "E",
+   "might": 1,
+   "hit": 100,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +1, Resistance +1 while equipped. Avoid +10. Dodge +10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-pine-branch",
+   "name": "Pine Branch",
+   "type": "Naginata",
+   "rank": "D",
+   "might": 11,
+   "hit": 55,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +1, Resistance +1 while equipped. Avoid −10. Counts as 3 slower for your second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "900, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-raider-naginata",
+   "name": "Raider Naginata",
+   "type": "Naginata",
+   "rank": "E",
+   "might": 5,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +1, Resistance +1 while equipped. Counts as 3 faster for your second attack. With weapon advantage it breaks the enemy's armour, which only changes looks.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bold-naginata",
+   "name": "Bold Naginata",
+   "type": "Naginata",
+   "rank": "C",
+   "might": 15,
+   "hit": 100,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence −5, Resistance −5 while equipped. No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "3,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hinokas-spear",
+   "name": "Hinoka's Spear",
+   "type": "Naginata",
+   "rank": "C",
+   "might": 8,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence −1, Resistance −1 while equipped. Avoid +10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 9,
+     "hit": 85,
+     "price": "4,000, cannot be sold",
+     "effect": "Triple might against fliers. Weaker against anything else. Defence +1, Resistance +1 while equipped.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-subakis-pike",
+   "name": "Subaki's Pike",
+   "type": "Naginata",
+   "rank": "D",
+   "might": 4,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +1, Resistance +1 while equipped. Double might if the user's Skill is higher than the enemy's.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-oboros-spear",
+   "name": "Oboro's Spear",
+   "type": "Naginata",
+   "rank": "B",
+   "might": 14,
+   "hit": 75,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +1, Resistance +1 while equipped. Avoid −5. Counts as 3 slower for your second attack. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 7,
+     "hit": 80,
+     "crit": 0,
+     "price": "5,000, cannot be sold",
+     "effect": "Weaker against anything else. Defence +1, Resistance +1 while equipped.",
+     "sold": "Dawn Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-bronze-axe",
+   "name": "Bronze Axe",
+   "type": "Axe",
+   "rank": "E",
+   "might": 6,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-axe",
+   "name": "Iron Axe",
+   "type": "Axe",
+   "rank": "D",
+   "might": 8,
+   "hit": 70,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Nothing special",
+   "found": "Revelation 10",
+   "sold": "Dusk Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-steel-axe",
+   "name": "Steel Axe",
+   "type": "Axe",
+   "rank": "C",
+   "might": 12,
+   "hit": 65,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 18, 19",
+   "sold": "Dusk Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-axe",
+   "name": "Silver Axe",
+   "type": "Axe",
+   "rank": "B",
+   "might": 16,
+   "hit": 70,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 20",
+   "sold": "Dusk Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-brave-axe",
+   "name": "Brave Axe",
+   "type": "Axe",
+   "rank": "A",
+   "might": 8,
+   "hit": 55,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Defence −4, Resistance −4 while equipped. Hits twice when attacking.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 22; Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-hand-axe",
+   "name": "Hand Axe",
+   "type": "Axe",
+   "rank": "D",
+   "might": 7,
+   "hit": 65,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,800, sells for 650",
+   "effect": "No critical hits, attack skills or second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Revelation 10, 13",
+   "sold": "Dusk Armory, level 1: 2 in stock, 5 at level 2, 10 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-tomahawk",
+   "name": "Tomahawk",
+   "type": "Axe",
+   "rank": "B",
+   "might": 14,
+   "hit": 55,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,500, sells for 1,500",
+   "effect": "Avoid −10. No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Revelation 16",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Paralogue 7"
+    }
+   }
+  },
+  {
+   "id": "item-hammer",
+   "name": "Hammer",
+   "type": "Axe",
+   "rank": "D",
+   "might": 12,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,500, sells for 850",
+   "effect": "Triple might against armour. Weaker against anything else.",
+   "found": "Birthright 12; Revelation 19",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 12"
+    }
+   }
+  },
+  {
+   "id": "item-bolt-axe",
+   "name": "Bolt Axe",
+   "type": "Axe",
+   "rank": "C",
+   "might": 14,
+   "hit": 65,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,300, sells for 1,100",
+   "effect": "Uses Magic and is met by Resistance. Avoid −20. No critical hits or attack skills.",
+   "found": "Birthright 14; Revelation 19",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 14; Revelation 15"
+    }
+   }
+  },
+  {
+   "id": "item-killer-axe",
+   "name": "Killer Axe",
+   "type": "Axe",
+   "rank": "C",
+   "might": 8,
+   "hit": 65,
+   "crit": 25,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Avoid −10. Critical hits deal four times the damage instead of three.",
+   "found": "Revelation 19",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-aurgelmir",
+   "name": "Aurgelmir",
+   "type": "Axe",
+   "rank": "S",
+   "might": 22,
+   "hit": 75,
+   "crit": 15,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Sells for 5,000",
+   "effect": "After a fight Strength is halved until the user attacks again.",
+   "found": "Conquest 26; Revelation 21",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "found": "Birthright 24; Conquest 26; Revelation 21"
+    }
+   }
+  },
+  {
+   "id": "item-frying-pan",
+   "name": "Frying Pan",
+   "type": "Axe",
+   "rank": "E",
+   "might": 3,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Avoid +10. Dodge +10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bone-axe",
+   "name": "Bone Axe",
+   "type": "Axe",
+   "rank": "D",
+   "might": 9,
+   "hit": 60,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Resistance +3 while equipped.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "900, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-raider-axe",
+   "name": "Raider Axe",
+   "type": "Axe",
+   "rank": "E",
+   "might": 7,
+   "hit": 65,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Counts as 3 faster for your second attack. With weapon advantage it breaks the enemy's armour, which only changes looks.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-berserkers-axe",
+   "name": "Berserker's Axe",
+   "type": "Axe",
+   "rank": "C",
+   "might": 17,
+   "hit": 90,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "After a fight the user loses 30% of maximum HP.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "6,000, cannot be sold",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-camillas-axe",
+   "name": "Camilla's Axe",
+   "type": "Axe",
+   "rank": "B",
+   "might": 12,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Women only. Resistance +2 while equipped. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 11,
+     "price": "4,500, cannot be sold",
+     "effect": "Women only. Triple might against dragons. Weaker against anything else. Resistance +2 while equipped.",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-arthurs-axe",
+   "name": "Arthur's Axe",
+   "type": "Axe",
+   "rank": "D",
+   "might": 10,
+   "hit": 65,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Men only. Defence +2 while equipped.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 12,
+     "hit": 75,
+     "price": "4,500, cannot be sold",
+     "effect": "Men only. Triple might against monsters. Weaker against anything else. Defence +2 while equipped.",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-berukas-axe",
+   "name": "Beruka's Axe",
+   "type": "Axe",
+   "rank": "C",
+   "might": 13,
+   "hit": 60,
+   "crit": 30,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Dodge −20. Critical hits deal four times the damage instead of three. Enemies count as 5 faster for their second attack.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "3,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-brass-club",
+   "name": "Brass Club",
+   "type": "Club",
+   "rank": "E",
+   "might": 5,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-club",
+   "name": "Iron Club",
+   "type": "Club",
+   "rank": "D",
+   "might": 6,
+   "hit": 75,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Nothing special",
+   "found": "Birthright 8; Revelation 9",
+   "sold": "Dawn Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Revelation 9"
+    }
+   }
+  },
+  {
+   "id": "item-steel-club",
+   "name": "Steel Club",
+   "type": "Club",
+   "rank": "C",
+   "might": 10,
+   "hit": 70,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Birthright 13; Revelation 19",
+   "sold": "Dawn Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-club",
+   "name": "Silver Club",
+   "type": "Club",
+   "rank": "B",
+   "might": 14,
+   "hit": 75,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 19; Revelation 24, 25",
+   "sold": "Dawn Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-venge-club",
+   "name": "Venge Club",
+   "type": "Club",
+   "rank": "A",
+   "might": 10,
+   "hit": 75,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Avoid −20. Double might when hitting back.",
+   "found": "Birthright 22",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-throwing-club",
+   "name": "Throwing Club",
+   "type": "Club",
+   "rank": "D",
+   "might": 6,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,800, sells for 650",
+   "effect": "No critical hits, attack skills or second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Birthright 11",
+   "sold": "Dawn Armory, level 1: 2 in stock, 5 at level 2, 10 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-battering-club",
+   "name": "Battering Club",
+   "type": "Club",
+   "rank": "B",
+   "might": 12,
+   "hit": 60,
+   "crit": 5,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,500, sells for 1,500",
+   "effect": "No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+  },
+  {
+   "id": "item-pike-ruin-club",
+   "name": "Pike-Ruin Club",
+   "type": "Club",
+   "rank": "D",
+   "might": 10,
+   "hit": 60,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,400, sells for 1,150",
+   "effect": "Triple might against lances and naginatas. Weaker against anything else. Avoid −10.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+  },
+  {
+   "id": "item-dual-club",
+   "name": "Dual Club",
+   "type": "Club",
+   "rank": "C",
+   "might": 9,
+   "hit": 60,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Turns weapon advantage around and doubles it.",
+   "found": "Conquest 10; Revelation 19",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13; Conquest 10"
+    }
+   }
+  },
+  {
+   "id": "item-great-club",
+   "name": "Great Club",
+   "type": "Club",
+   "rank": "C",
+   "might": 6,
+   "hit": 45,
+   "crit": 55,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "1,900, sells for 750",
+   "effect": "Avoid −5. Dodge −5. Critical hits deal four times the damage instead of three.",
+   "found": "Birthright 16",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+  },
+  {
+   "id": "item-carp-streamer",
+   "name": "Carp Streamer",
+   "type": "Club",
+   "rank": "E",
+   "might": 1,
+   "hit": 95,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Avoid +10. Dodge +10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hoe",
+   "name": "Hoe",
+   "type": "Club",
+   "rank": "D",
+   "might": 5,
+   "hit": 70,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Ignores the enemy's terrain bonus.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "900, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-adamant-club",
+   "name": "Adamant Club",
+   "type": "Club",
+   "rank": "C",
+   "might": 3,
+   "hit": 80,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +4 while equipped.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,200, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-rinkahs-club",
+   "name": "Rinkah's Club",
+   "type": "Club",
+   "rank": "C",
+   "might": 8,
+   "hit": 75,
+   "crit": 15,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Dodge −5. Counts as 3 slower for your second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-ryomas-club",
+   "name": "Ryoma's Club",
+   "type": "Club",
+   "rank": "D",
+   "might": 16,
+   "hit": 55,
+   "crit": 15,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed −5 while equipped. Avoid −10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 5,
+     "hit": 70,
+     "crit": 5,
+     "price": "1,500, cannot be sold",
+     "effect": "Double might if the user's Skill is higher than the enemy's.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-fugas-club",
+   "name": "Fuga's Club",
+   "type": "Club",
+   "rank": "B",
+   "might": 13,
+   "hit": 80,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +3, Defence −3, Resistance −3 while equipped. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "D",
+     "might": 3,
+     "hit": 65,
+     "crit": 10,
+     "range": "1 to 2",
+     "price": "2,000, cannot be sold",
+     "effect": "Avoid +5. No second attack.",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bronze-dagger",
+   "name": "Bronze Dagger",
+   "type": "Dagger",
+   "rank": "E",
+   "might": 2,
+   "hit": 100,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Dodge +10. A hit takes 1 Skill, 1 Speed, 2 Defence, 2 Resistance, back at 1 a turn. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-dagger",
+   "name": "Iron Dagger",
+   "type": "Dagger",
+   "rank": "D",
+   "might": 4,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "A hit takes 2 Magic, 3 Defence, 3 Resistance, back at 1 a turn.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-steel-dagger",
+   "name": "Steel Dagger",
+   "type": "Dagger",
+   "rank": "C",
+   "might": 7,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Avoid −5. A hit takes 3 Strength, 4 Defence, 4 Resistance, back at 1 a turn. Counts as 3 slower for your second attack.",
+   "found": "Revelation 8, 12",
+   "sold": "Dusk Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Revelation 8"
+    }
+   }
+  },
+  {
+   "id": "item-silver-dagger",
+   "name": "Silver Dagger",
+   "type": "Dagger",
+   "rank": "B",
+   "might": 10,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Dodge −5. A hit takes 4 from Speed, Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 22",
+   "sold": "Dusk Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "A hit takes 4 from Speed, Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-soldiers-knife",
+   "name": "Soldier's Knife",
+   "type": "Dagger",
+   "rank": "A",
+   "might": 4,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Hits twice when attacking. A hit takes 2 Strength, 2 Magic, 2 Skill, 2 Speed, 2 Luck, 5 Defence, 5 Resistance, back at 1 a turn. After a fight Strength is halved until the user attacks again.",
+   "found": "Revelation 19",
+   "sold": "Dusk Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 20"
+    }
+   }
+  },
+  {
+   "id": "item-fruit-knife",
+   "name": "Fruit Knife",
+   "type": "Dagger",
+   "rank": "D",
+   "might": 4,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,800, sells for 700",
+   "effect": "A hit takes 2 Skill, 3 Defence, 3 Resistance, back at 1 a turn. Use it to heal 10 HP.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2"
+  },
+  {
+   "id": "item-hunters-knife",
+   "name": "Hunter's Knife",
+   "type": "Dagger",
+   "rank": "D",
+   "might": 7,
+   "hit": 95,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,500, sells for 850",
+   "effect": "Triple might against beasts and mounts. Weaker against anything else. A hit takes 2 Luck, 3 Defence, 3 Resistance, back at 1 a turn.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 17"
+    }
+   }
+  },
+  {
+   "id": "item-kris-knife",
+   "name": "Kris Knife",
+   "type": "Dagger",
+   "rank": "C",
+   "might": 3,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,200, sells for 800",
+   "effect": "Triple might against monsters. Defence −3, Resistance −3 while equipped. A hit takes 3 Magic, 4 Defence, 4 Resistance, back at 1 a turn. Heals the user by 10 HP each turn.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 7,
+     "hit": 90,
+     "effect": "Triple might against monsters. Weaker against anything else. Defence −3, Resistance −3 while equipped. A hit takes 3 Magic, 4 Defence, 4 Resistance, back at 1 a turn. Heals the user by 10 HP each turn."
+    }
+   }
+  },
+  {
+   "id": "item-quill-pen",
+   "name": "Quill Pen",
+   "type": "Dagger",
+   "rank": "E",
+   "might": 1,
+   "hit": 110,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Avoid +10. Dodge +10. A hit takes 1 from Defence and Resistance, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-stale-bread",
+   "name": "Stale Bread",
+   "type": "Dagger",
+   "rank": "D",
+   "might": 3,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "A hit takes 3 from Defence and Resistance, back at 1 a turn. Heals the user by 20% of maximum HP after a fight they started.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,200, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-raider-knife",
+   "name": "Raider Knife",
+   "type": "Dagger",
+   "rank": "E",
+   "might": 3,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "A hit takes 2 from Luck, Defence and Resistance, back at 1 a turn. Counts as 3 faster for your second attack. With weapon advantage it breaks the enemy's armour, which only changes looks.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-votive-candle",
+   "name": "Votive Candle",
+   "type": "Dagger",
+   "rank": "D",
+   "might": 5,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "A hit takes 1 Strength, 1 Magic, 3 Defence, 3 Resistance, back at 1 a turn. Can save the user from a killing hit, Luck in %.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,200, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-sacrificial-knife",
+   "name": "Sacrificial Knife",
+   "type": "Dagger",
+   "rank": "C",
+   "might": 11,
+   "hit": 110,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "A hit takes 8 Luck, 5 Defence, 5 Resistance, back at 1 a turn. After a fight the user loses 30% of maximum HP.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "6,000, cannot be sold",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-felicias-plate",
+   "name": "Felicia's Plate",
+   "type": "Dagger",
+   "rank": "C",
+   "might": 4,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Uses Magic and is met by Resistance. Avoid −10. A hit takes 3 Strength, 4 Defence, 4 Resistance, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "4,000, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-jakobs-tray",
+   "name": "Jakob's Tray",
+   "type": "Dagger",
+   "rank": "B",
+   "might": 8,
+   "hit": 100,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Defence +4 while equipped. Avoid −5. A hit takes 4 from Skill, Luck, Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 4,
+     "hit": 85,
+     "crit": 0,
+     "price": "6,000, cannot be sold",
+     "effect": "A hit takes 4 from Strength, Defence and Resistance, back at 1 a turn. After attacking, allies within 2 spaces gain 4 Defence.",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-pebble",
+   "name": "Pebble",
+   "type": "Dagger",
+   "rank": "E",
+   "might": 1,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "A hit takes 4 from Strength, Speed, Defence and Resistance, back at 1 a turn. No critical hits, attack skills or second attack.",
+   "found": "Paid map Before Awakening",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-brass-shuriken",
+   "name": "Brass Shuriken",
+   "type": "Shuriken",
+   "rank": "E",
+   "might": 2,
+   "hit": 95,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Speed +2 while equipped. Dodge +10. A hit takes 1 Skill, 1 Speed, 2 Defence, 2 Resistance, back at 1 a turn. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Avoid +5. Dodge +10. A hit takes 1 Skill, 1 Speed, 2 Defence, 2 Resistance, back at 1 a turn. No critical hits or attack skills."
+    }
+   }
+  },
+  {
+   "id": "item-iron-shuriken",
+   "name": "Iron Shuriken",
+   "type": "Shuriken",
+   "rank": "D",
+   "might": 4,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Speed +2 while equipped. A hit takes 2 Magic, 3 Defence, 3 Resistance, back at 1 a turn.",
+   "found": "Revelation 10",
+   "sold": "Dawn Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Avoid +5. A hit takes 2 Magic, 3 Defence, 3 Resistance, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-steel-shuriken",
+   "name": "Steel Shuriken",
+   "type": "Shuriken",
+   "rank": "C",
+   "might": 7,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Speed +2 while equipped. Avoid −5. A hit takes 3 Strength, 4 Defence, 4 Resistance, back at 1 a turn. Counts as 3 slower for your second attack.",
+   "found": "Revelation 11",
+   "sold": "Dawn Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "effect": "A hit takes 3 Strength, 4 Defence, 4 Resistance, back at 1 a turn. Counts as 3 slower for your second attack.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-shuriken",
+   "name": "Silver Shuriken",
+   "type": "Shuriken",
+   "rank": "B",
+   "might": 10,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Speed +2 while equipped. Dodge −5. A hit takes 4 from Speed, Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 17, 22; Revelation 23",
+   "sold": "Dawn Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "Avoid +5. A hit takes 4 from Speed, Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-spys-shuriken",
+   "name": "Spy's Shuriken",
+   "type": "Shuriken",
+   "rank": "A",
+   "might": 1,
+   "hit": 70,
+   "crit": 0,
+   "range": "3",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Speed +2 while equipped. Avoid −20. A hit takes 2 Strength, 2 Magic, 2 Skill, 2 Speed, 2 Luck, 5 Defence, 5 Resistance, back at 1 a turn. No second attack.",
+   "found": "Birthright 20; Conquest 26; Revelation 24",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Avoid −15. A hit takes 2 Strength, 2 Magic, 2 Skill, 2 Speed, 2 Luck, 5 Defence, 5 Resistance, back at 1 a turn. No second attack.",
+     "found": "Conquest 26; Revelation 24"
+    }
+   }
+  },
+  {
+   "id": "item-dual-shuriken",
+   "name": "Dual Shuriken",
+   "type": "Shuriken",
+   "rank": "C",
+   "might": 6,
+   "hit": 70,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Speed +2 while equipped. Turns weapon advantage around and doubles it. A hit takes 2 Strength, 2 Magic, 4 Defence, 4 Resistance, back at 1 a turn.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Avoid +5. Turns weapon advantage around and doubles it. A hit takes 2 Strength, 2 Magic, 4 Defence, 4 Resistance, back at 1 a turn.",
+     "found": "Conquest 17"
+    }
+   }
+  },
+  {
+   "id": "item-sting-shuriken",
+   "name": "Sting Shuriken",
+   "type": "Shuriken",
+   "rank": "D",
+   "might": 7,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,500, sells for 850",
+   "effect": "Triple might against armour. Weaker against anything else. Speed +2 while equipped. A hit takes 3 from Skill, Defence and Resistance, back at 1 a turn.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Triple might against armour. Weaker against anything else. Avoid +5. A hit takes 3 from Skill, Defence and Resistance, back at 1 a turn."
+    }
+   }
+  },
+  {
+   "id": "item-barb-shuriken",
+   "name": "Barb Shuriken",
+   "type": "Shuriken",
+   "rank": "C",
+   "might": 4,
+   "hit": 80,
+   "crit": 25,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Speed +2 while equipped. Avoid −10. A hit takes 4 from Luck, Defence and Resistance, back at 1 a turn. Critical hits deal four times the damage instead of three.",
+   "found": "Revelation 21",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Avoid −5. A hit takes 4 from Luck, Defence and Resistance, back at 1 a turn. Critical hits deal four times the damage instead of three."
+    }
+   }
+  },
+  {
+   "id": "item-flame-shuriken",
+   "name": "Flame Shuriken",
+   "type": "Shuriken",
+   "rank": "C",
+   "might": 9,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,300, sells for 1,100",
+   "effect": "Uses Magic and is met by Resistance. Speed +2 while equipped. Avoid −20. A hit takes 4 from Magic, Defence and Resistance, back at 1 a turn. No critical hits or attack skills.",
+   "found": "Birthright 19; Conquest 12; Revelation 24",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Uses Magic and is met by Resistance. Avoid −15. A hit takes 4 from Magic, Defence and Resistance, back at 1 a turn. No critical hits or attack skills.",
+     "found": "Birthright 19; Conquest 12; Revelation 11"
+    }
+   }
+  },
+  {
+   "id": "item-chakram",
+   "name": "Chakram",
+   "type": "Shuriken",
+   "rank": "S",
+   "might": 11,
+   "hit": 95,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Sells for 5,000",
+   "effect": "Speed +2, Defence −5, Resistance −5 while equipped. Avoid −10. A hit takes 6 from Strength, Magic, Defence and Resistance, back at 1 a turn. Counts as 5 faster for your second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Birthright 24; Revelation 23",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "effect": "Defence −5, Resistance −5 while equipped. Avoid −5. A hit takes 6 from Strength, Magic, Defence and Resistance, back at 1 a turn. Counts as 5 faster for your second attack. Enemies count as 5 faster for their second attack.",
+     "found": "Birthright 26; Conquest 25; Revelation 23"
+    }
+   }
+  },
+  {
+   "id": "item-chopstick",
+   "name": "Chopstick",
+   "type": "Shuriken",
+   "rank": "E",
+   "might": 1,
+   "hit": 105,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +2 while equipped. Avoid +10. Dodge +10. A hit takes 1 from Defence and Resistance, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "effect": "Avoid +15. Dodge +10. A hit takes 1 from Defence and Resistance, back at 1 a turn.",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hair-pin",
+   "name": "Hair Pin",
+   "type": "Shuriken",
+   "rank": "D",
+   "might": 5,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Women only. Speed +2 while equipped. A hit takes 2 Strength, 3 Defence, 3 Resistance, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,200, cannot be sold",
+     "effect": "Women only. Avoid +5. A hit takes 2 Strength, 3 Defence, 3 Resistance, back at 1 a turn.",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-caltrop",
+   "name": "Caltrop",
+   "type": "Shuriken",
+   "rank": "B",
+   "might": 5,
+   "hit": 95,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +2 while equipped. A hit takes 8 from Speed, Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "4,500, cannot be sold",
+     "effect": "Avoid +5. A hit takes 8 from Speed, Defence and Resistance, back at 1 a turn.",
+     "sold": "Dawn Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-kazes-needle",
+   "name": "Kaze's Needle",
+   "type": "Shuriken",
+   "rank": "C",
+   "might": 3,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +2 while equipped. A hit takes 4 from Speed, Defence and Resistance, back at 1 a turn. After attacking, allies within 2 spaces gain 4 Speed.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "B",
+     "price": "4,000, cannot be sold",
+     "effect": "Avoid +5. A hit takes 4 from Speed, Defence and Resistance, back at 1 a turn. After attacking, allies within 2 spaces gain 4 Speed.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-saizos-star",
+   "name": "Saizo's Star",
+   "type": "Shuriken",
+   "rank": "C",
+   "might": 3,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +2 while equipped. A hit takes 4 from Strength, Defence and Resistance, back at 1 a turn. After attacking, allies within 2 spaces gain 4 Strength.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "B",
+     "price": "4,000, cannot be sold",
+     "effect": "Avoid +5. A hit takes 4 from Strength, Defence and Resistance, back at 1 a turn. After attacking, allies within 2 spaces gain 4 Strength.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-kageros-dart",
+   "name": "Kagero's Dart",
+   "type": "Shuriken",
+   "rank": "D",
+   "might": 1,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +2 while equipped. Avoid +20. A hit takes 5 Skill, 3 Defence, 3 Resistance, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,200, cannot be sold",
+     "effect": "Avoid +25. A hit takes 5 Skill, 3 Defence, 3 Resistance, back at 1 a turn.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bronze-bow",
+   "name": "Bronze Bow",
+   "type": "Bow",
+   "rank": "E",
+   "might": 6,
+   "hit": 90,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Triple might against fliers. Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-bow",
+   "name": "Iron Bow",
+   "type": "Bow",
+   "rank": "D",
+   "might": 8,
+   "hit": 80,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Triple might against fliers.",
+   "found": "Revelation 10",
+   "sold": "Dusk Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-steel-bow",
+   "name": "Steel Bow",
+   "type": "Bow",
+   "rank": "C",
+   "might": 11,
+   "hit": 75,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Triple might against fliers. Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 18",
+   "sold": "Dusk Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-bow",
+   "name": "Silver Bow",
+   "type": "Bow",
+   "rank": "B",
+   "might": 15,
+   "hit": 80,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Triple might against fliers. Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "Triple might against fliers. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Paralogue 9"
+    }
+   }
+  },
+  {
+   "id": "item-crescent-bow",
+   "name": "Crescent Bow",
+   "type": "Bow",
+   "rank": "A",
+   "might": 8,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Triple might against fliers. Hits twice when attacking. After a fight Strength is halved until the user attacks again.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 23; Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-mini-bow",
+   "name": "Mini Bow",
+   "type": "Bow",
+   "rank": "D",
+   "might": 7,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,400, sells for 840",
+   "effect": "Triple might against fliers. Avoid −10.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13"
+    }
+   }
+  },
+  {
+   "id": "item-killer-bow",
+   "name": "Killer Bow",
+   "type": "Bow",
+   "rank": "C",
+   "might": 7,
+   "hit": 75,
+   "crit": 25,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Triple might against fliers. Avoid −10. Critical hits deal four times the damage instead of three.",
+   "found": "Revelation 16",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+  },
+  {
+   "id": "item-blessed-bow",
+   "name": "Blessed Bow",
+   "type": "Bow",
+   "rank": "C",
+   "might": 7,
+   "hit": 70,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "2,200, sells for 800",
+   "effect": "Triple might against fliers and monsters. Defence −3, Resistance −3 while equipped. Heals the user by 10 HP each turn.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 11,
+     "hit": 80,
+     "effect": "Triple might against monsters. Weaker against anything else. Defence −3, Resistance −3 while equipped. Heals the user by 10 HP each turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-shining-bow",
+   "name": "Shining Bow",
+   "type": "Bow",
+   "rank": "C",
+   "might": 13,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,300, sells for 1,100",
+   "effect": "Triple might against fliers. Uses Magic and is met by Resistance. Avoid −20. No critical hits or attack skills.",
+   "found": "Revelation 21; Paralogue 22",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 18; Revelation 21; Paralogue 22"
+    }
+   }
+  },
+  {
+   "id": "item-rubber-bow",
+   "name": "Rubber Bow",
+   "type": "Bow",
+   "rank": "E",
+   "might": 3,
+   "hit": 100,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Avoid +10. Dodge +10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold"
+    }
+   }
+  },
+  {
+   "id": "item-violin-bow",
+   "name": "Violin Bow",
+   "type": "Bow",
+   "rank": "D",
+   "might": 6,
+   "hit": 75,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. After attacking, allies within 2 spaces gain 4 Skill.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 7,
+     "hit": 80,
+     "price": "1,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-cupid-bow",
+   "name": "Cupid Bow",
+   "type": "Bow",
+   "rank": "E",
+   "might": 1,
+   "hit": 100,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Heals the enemy by 20% of maximum HP after a fight.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 9,
+     "hit": 90,
+     "price": "2,200, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-hunters-bow",
+   "name": "Hunter's Bow",
+   "type": "Bow",
+   "rank": "C",
+   "might": 6,
+   "hit": 85,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against beasts and mounts. Weaker against anything else. Avoid −10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "D",
+     "might": 11,
+     "price": "2,500, cannot be sold",
+     "effect": "Triple might against beasts and mounts. Weaker against anything else."
+    }
+   }
+  },
+  {
+   "id": "item-annas-bow",
+   "name": "Anna's Bow",
+   "type": "Bow",
+   "rank": "B",
+   "might": 8,
+   "hit": 120,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Luck +5 while equipped. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 12,
+     "price": "5,000, cannot be sold",
+     "effect": "Triple might against fliers. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn. After attacking, allies within 2 spaces gain 4 Luck.",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-niless-bow",
+   "name": "Niles's Bow",
+   "type": "Bow",
+   "rank": "C",
+   "might": 4,
+   "hit": 75,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Defence −2, Resistance −2 while equipped. Avoid −10. No second attack. Cannot kill: the enemy keeps 1 HP.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "D",
+     "might": 7,
+     "price": "2,500, cannot be sold",
+     "effect": "Triple might against fliers. Heals the enemy by 20% of maximum HP after a fight.",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-brass-yumi",
+   "name": "Brass Yumi",
+   "type": "Yumi",
+   "rank": "E",
+   "might": 7,
+   "hit": 80,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-iron-yumi",
+   "name": "Iron Yumi",
+   "type": "Yumi",
+   "rank": "D",
+   "might": 9,
+   "hit": 70,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Triple might against fliers. Resistance +2 while equipped.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-steel-yumi",
+   "name": "Steel Yumi",
+   "type": "Yumi",
+   "rank": "C",
+   "might": 12,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Birthright 13; Revelation 19",
+   "sold": "Dawn Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-silver-yumi",
+   "name": "Silver Yumi",
+   "type": "Yumi",
+   "rank": "B",
+   "might": 16,
+   "hit": 70,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Dodge −5. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 18, 21; Revelation 23",
+   "sold": "Dawn Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "Triple might against fliers. Resistance +2 while equipped. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-spys-yumi",
+   "name": "Spy's Yumi",
+   "type": "Yumi",
+   "rank": "A",
+   "might": 5,
+   "hit": 55,
+   "crit": 0,
+   "range": "3",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Avoid −20. No second attack.",
+   "found": "Conquest 26; Revelation 23",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 26; Revelation 22"
+    }
+   }
+  },
+  {
+   "id": "item-dual-yumi",
+   "name": "Dual Yumi",
+   "type": "Yumi",
+   "rank": "C",
+   "might": 11,
+   "hit": 55,
+   "crit": 5,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Turns weapon advantage around and doubles it.",
+   "found": "Revelation 19",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 11"
+    }
+   }
+  },
+  {
+   "id": "item-illusory-yumi",
+   "name": "Illusory Yumi",
+   "type": "Yumi",
+   "rank": "C",
+   "might": 8,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "2,700, sells for 900",
+   "effect": "Triple might against fliers. Resistance +10 while equipped. Avoid −10.",
+   "found": "Birthright 11; Revelation 19",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 11"
+    }
+   }
+  },
+  {
+   "id": "item-surefire-yumi",
+   "name": "Surefire Yumi",
+   "type": "Yumi",
+   "rank": "B",
+   "might": 10,
+   "hit": 120,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "4,300, sells for 1,400",
+   "effect": "Triple might against fliers. Defence −4, Resistance −2 while equipped. Avoid −30.",
+   "found": "Birthright 17; Revelation 24",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "hit": 150
+    }
+   }
+  },
+  {
+   "id": "item-pursuer",
+   "name": "Pursuer",
+   "type": "Yumi",
+   "rank": "S",
+   "might": 22,
+   "hit": 80,
+   "crit": 10,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Sells for 5,000",
+   "effect": "Triple might against fliers. Defence −5, Resistance −3 while equipped. Avoid −10. Counts as 5 faster for your second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Birthright 25; Revelation 24",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "found": "Birthright 25; Conquest 24; Revelation 24"
+    }
+   }
+  },
+  {
+   "id": "item-fujin-yumi",
+   "name": "Fujin Yumi",
+   "firstSeen": "019-birthright-chapter-10",
+   "type": "Yumi",
+   "rank": "Any",
+   "might": 14,
+   "hit": 70,
+   "crit": 5,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Takumi can use it. Triple might against fliers. Resistance +2 while equipped. Avoid +10. Terrain does not slow the user.",
+   "found": "Comes with Takumi",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-bamboo-yumi",
+   "name": "Bamboo Yumi",
+   "type": "Yumi",
+   "rank": "E",
+   "might": 4,
+   "hit": 90,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Avoid +10. Dodge +10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-harp-yumi",
+   "name": "Harp Yumi",
+   "type": "Yumi",
+   "rank": "D",
+   "might": 6,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. After attacking, allies within 2 spaces gain 4 Resistance.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 8,
+     "hit": 70,
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-raider-yumi",
+   "name": "Raider Yumi",
+   "type": "Yumi",
+   "rank": "E",
+   "might": 6,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Counts as 3 faster for your second attack. With weapon advantage it breaks the enemy's armour, which only changes looks.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-spellbane-yumi",
+   "name": "Spellbane Yumi",
+   "type": "Yumi",
+   "rank": "C",
+   "might": 5,
+   "hit": 60,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Triple might against tomes and scrolls. Weaker against anything else. Defence −4, Resistance +2 while equipped. Avoid −10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 8,
+     "price": "3,000, cannot be sold",
+     "effect": "Triple might against fliers. Triple might against tomes and scrolls. Weaker against anything else. Resistance +2 while equipped. Turns weapon advantage around and doubles it.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-sidelong-yumi",
+   "name": "Sidelong Yumi",
+   "type": "Yumi",
+   "rank": "C",
+   "might": 3,
+   "hit": 65,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. Avoid −10. No second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "D",
+     "might": 4,
+     "crit": 5,
+     "price": "2,000, cannot be sold",
+     "effect": "Triple might against fliers. Resistance +2 while equipped. Avoid +5. No second attack. Enemies count as 5 faster for their second attack.",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-mikotos-yumi",
+   "name": "Mikoto's Yumi",
+   "type": "Yumi",
+   "rank": "B",
+   "might": 13,
+   "hit": 65,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Defence −2, Resistance +2 while equipped. Heals the user by 5 HP each turn. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 12,
+     "range": "1 to 2",
+     "price": "4,000, cannot be sold",
+     "effect": "Triple might against fliers. Uses Magic and is met by Resistance. Resistance +2 while equipped. Avoid −10.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-setsunas-yumi",
+   "name": "Setsuna's Yumi",
+   "type": "Yumi",
+   "rank": "D",
+   "might": 7,
+   "hit": 55,
+   "crit": 0,
+   "range": "2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against fliers. Resistance +2 while equipped. A hit takes 4 from Skill, Defence and Resistance, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 8,
+     "hit": 65,
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-fire",
+   "name": "Fire",
+   "type": "Tome",
+   "rank": "E",
+   "might": 3,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dusk Armory, level 1: no limit"
+  },
+  {
+   "id": "item-thunder",
+   "name": "Thunder",
+   "type": "Tome",
+   "rank": "D",
+   "might": 5,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Nothing special",
+   "found": "Revelation 12, 19",
+   "sold": "Dusk Armory, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-fimbulvetr",
+   "name": "Fimbulvetr",
+   "type": "Tome",
+   "rank": "C",
+   "might": 8,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Revelation 17",
+   "sold": "Dusk Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-ragnarok",
+   "name": "Ragnarok",
+   "type": "Tome",
+   "rank": "B",
+   "might": 11,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Dodge −5. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 19, 23",
+   "sold": "Dusk Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-ginnungagap",
+   "name": "Ginnungagap",
+   "type": "Tome",
+   "rank": "A",
+   "might": 15,
+   "hit": 65,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "After a fight Magic is halved until the user attacks again.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-lightning",
+   "name": "Lightning",
+   "type": "Tome",
+   "rank": "C",
+   "might": 1,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,400, sells for 1,150",
+   "effect": "Hits twice when attacking. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Revelation 24; Paralogue 20",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 17; Paralogue 20"
+    }
+   }
+  },
+  {
+   "id": "item-mjolnir",
+   "name": "Mjölnir",
+   "type": "Tome",
+   "rank": "C",
+   "might": 5,
+   "hit": 75,
+   "crit": 25,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Avoid −10. Critical hits deal four times the damage instead of three.",
+   "found": "Revelation 10",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 18; Revelation 10"
+    }
+   }
+  },
+  {
+   "id": "item-nosferatu",
+   "name": "Nosferatu",
+   "type": "Tome",
+   "rank": "D",
+   "might": 7,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Only for [Dark Mage](db:classes/class-dark-mage) and [Sorcerer](db:classes/class-sorcerer). Avoid −20. Heals the user by half the damage dealt. No critical hits, attack skills or second attack.",
+   "found": "Revelation 26",
+   "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-excalibur",
+   "name": "Excalibur",
+   "type": "Tome",
+   "rank": "S",
+   "might": 12,
+   "hit": 90,
+   "crit": 25,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Sells for 5,000",
+   "effect": "Triple might against fliers. Defence −5, Resistance −5 while equipped. Avoid −10. Counts as 5 faster for your second attack. Enemies count as 5 faster for their second attack.",
+   "found": "Conquest 26; Revelation 22",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "found": "Birthright 25; Conquest 26; Revelation 22"
+    }
+   }
+  },
+  {
+   "id": "item-brynhildr",
+   "name": "Brynhildr",
+   "firstSeen": "062-conquest-chapter-14",
+   "type": "Tome",
+   "rank": "Any",
+   "might": 10,
+   "hit": 80,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Leo can use it. Dodge +10. Can halve magic damage taken, Skill in %.",
+   "found": "Comes with Leo",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Only Leo can use it. Men only. Dodge +10. Can halve magic damage taken, Skill in %."
+    }
+   }
+  },
+  {
+   "id": "item-ember",
+   "name": "Ember",
+   "type": "Tome",
+   "rank": "E",
+   "might": 1,
+   "hit": 100,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Avoid +10. Dodge +10.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-missiletainn",
+   "name": "Missiletainn",
+   "firstSeen": "071-paralogue-20",
+   "type": "Tome",
+   "rank": "Any",
+   "might": 9,
+   "hit": 70,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Only Ophelia can use it. Skill +1, Resistance +1 while equipped.",
+   "found": "Paralogue 20",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-disrobing-gale",
+   "name": "Disrobing Gale",
+   "type": "Tome",
+   "rank": "E",
+   "might": 4,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Counts as 3 faster for your second attack. With weapon advantage it breaks the enemy's armour, which only changes looks.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-speed-thunder",
+   "name": "Speed Thunder",
+   "type": "Tome",
+   "rank": "C",
+   "might": 9,
+   "hit": 70,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "After attacking, enemies within 2 spaces gain 4 Speed.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "hit": 75,
+     "crit": 25,
+     "price": "3,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-moonlight",
+   "name": "Moonlight",
+   "type": "Tome",
+   "rank": "D",
+   "might": 4,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals the user by 20% of maximum HP after a fight they started.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,200, cannot be sold",
+     "sold": "Dusk Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-iagos-tome",
+   "name": "Iago's Tome",
+   "type": "Tome",
+   "rank": "B",
+   "might": 7,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "A hit takes 4 from Defence and Resistance, back at 1 a turn. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 5,
+     "crit": 5,
+     "price": "4,500, cannot be sold",
+     "effect": "A hit takes 4 from Strength, Magic, Skill, Speed, Luck, Defence and Resistance, back at 1 a turn. No second attack.",
+     "sold": "Dusk Armory, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-odins-grimoire",
+   "name": "Odin's Grimoire",
+   "type": "Tome",
+   "rank": "C",
+   "might": 9,
+   "hit": 65,
+   "crit": 20,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Dodge −20. Critical hits deal four times the damage instead of three. No second attack.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "3,500, cannot be sold",
+     "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-thoron",
+   "name": "Thoron",
+   "type": "Tome",
+   "rank": "E",
+   "might": 12,
+   "hit": 70,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Resistance +3 while equipped. Dodge +5.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-robins-primer",
+   "name": "Robin's Primer",
+   "type": "Tome",
+   "rank": "C",
+   "might": 7,
+   "hit": 65,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 500",
+   "effect": "Resistance +3 while equipped. Avoid −10.",
+   "found": "Only through the hero battles, which need the matching figure",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-fenrir",
+   "name": "Fenrir",
+   "type": "Tome",
+   "rank": "C",
+   "might": 10,
+   "hit": 80,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "3,400, sells for 1,150",
+   "effect": "Only for [Dark Mage](db:classes/class-dark-mage) and [Sorcerer](db:classes/class-sorcerer). Triple might against tomes and scrolls. Weaker against anything else. Avoid −10.",
+   "found": "Birthright 16; Paralogue 20",
+   "sold": "Dusk Armory, level 2: 1 in stock, 2 at level 3",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-mire",
+   "name": "Mire",
+   "type": "Tome",
+   "rank": "A",
+   "might": 3,
+   "hit": 65,
+   "crit": 5,
+   "range": "1 to 3",
+   "uses": "Never wears out",
+   "price": "Sells for 2,000",
+   "effect": "Only for [Dark Mage](db:classes/class-dark-mage) and [Sorcerer](db:classes/class-sorcerer). Avoid −20. No second attack.",
+   "found": "Birthright 22; Conquest 26; Revelation 23",
+   "sold": "Not sold",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-rat-spirit",
+   "name": "Rat Spirit",
+   "type": "Scroll",
+   "rank": "E",
+   "might": 3,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "500, sells for 250",
+   "effect": "Skill +1 while equipped. Dodge +10. No critical hits or attack skills.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-ox-spirit",
+   "name": "Ox Spirit",
+   "type": "Scroll",
+   "rank": "D",
+   "might": 5,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,000, sells for 500",
+   "effect": "Defence +1 while equipped.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: no limit"
+  },
+  {
+   "id": "item-tiger-spirit",
+   "name": "Tiger Spirit",
+   "type": "Scroll",
+   "rank": "C",
+   "might": 8,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,000, sells for 750",
+   "effect": "Speed +1 while equipped. Avoid −5. Counts as 3 slower for your second attack.",
+   "found": "Birthright 16; Revelation 15, 18",
+   "sold": "Dawn Armory, level 1: 1 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-rabbit-spirit",
+   "name": "Rabbit Spirit",
+   "type": "Scroll",
+   "rank": "B",
+   "might": 11,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,000",
+   "effect": "Resistance +1 while equipped. Dodge −5. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 19; Revelation 18",
+   "sold": "Dawn Armory, level 2: 1 in stock, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "effect": "Resistance +1 while equipped. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-dragon-spirit",
+   "name": "Dragon Spirit",
+   "type": "Scroll",
+   "rank": "A",
+   "might": 11,
+   "hit": 85,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Triple might against dragons. Skill +1, Defence +1 while equipped. After a fight Magic is halved until the user attacks again.",
+   "found": "Birthright 22; Revelation 22",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-calamity-gate",
+   "name": "Calamity Gate",
+   "type": "Scroll",
+   "rank": "C",
+   "might": 7,
+   "hit": 70,
+   "crit": 5,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "4,000, sells for 1,250",
+   "effect": "Speed +1, Defence +1 while equipped. Turns weapon advantage around and doubles it.",
+   "found": "Revelation 26; Paralogue 20",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 13"
+    }
+   }
+  },
+  {
+   "id": "item-snake-spirit",
+   "name": "Snake Spirit",
+   "type": "Scroll",
+   "rank": "A",
+   "might": 5,
+   "hit": 60,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Speed +1, Resistance +1 while equipped. Hits twice when attacking. After a fight Magic is halved until the user attacks again.",
+   "found": "Birthright 11; Revelation 23",
+   "sold": "Dawn Armory, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-horse-spirit",
+   "name": "Horse Spirit",
+   "type": "Scroll",
+   "rank": "D",
+   "might": 4,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,100, sells for 780",
+   "effect": "Skill +3, Speed +3, Defence +3, Resistance +3 while equipped.",
+   "found": "Birthright 18; Paralogue 20",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 1,
+     "hit": 60,
+     "price": "2,800, sells for 900",
+     "found": "Conquest 20"
+    }
+   }
+  },
+  {
+   "id": "item-sheep-spirit",
+   "name": "Sheep Spirit",
+   "type": "Scroll",
+   "rank": "D",
+   "might": 5,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "1,800, sells for 700",
+   "effect": "Defence +1, Resistance +1 while equipped. Use it to heal 10 HP.",
+   "found": "Birthright 17",
+   "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-paper",
+   "name": "Paper",
+   "type": "Scroll",
+   "rank": "E",
+   "might": 1,
+   "hit": 95,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1 while equipped. Avoid +10. Dodge +10.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-malevolent-text",
+   "name": "Malevolent Text",
+   "type": "Scroll",
+   "rank": "D",
+   "might": 10,
+   "hit": 50,
+   "crit": 10,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +1 while equipped. Avoid −10. Counts as 3 slower for your second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,200, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-monkey-spirit",
+   "name": "Monkey Spirit",
+   "type": "Scroll",
+   "rank": "D",
+   "might": 4,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +1, Speed +1, Luck −4, Resistance +2 while equipped.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "900, cannot be sold",
+     "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bird-spirit",
+   "name": "Bird Spirit",
+   "type": "Scroll",
+   "rank": "C",
+   "might": 5,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Speed +1, Luck +1, Defence −4 while equipped. Avoid +15.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-ink-painting",
+   "name": "Ink Painting",
+   "type": "Scroll",
+   "rank": "B",
+   "might": 9,
+   "hit": 90,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +1, Luck +1 while equipped. Avoid −20. Double might when hitting back. No second attack. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C",
+     "might": 6,
+     "hit": 80,
+     "price": "4,000, cannot be sold",
+     "effect": "Skill +1, Luck +1 while equipped. Avoid −20. Double might when hitting back. No second attack.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-izanas-scroll",
+   "name": "Izana's Scroll",
+   "type": "Scroll",
+   "rank": "C",
+   "might": 5,
+   "hit": 85,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +1, Defence −2, Resistance −1 while equipped. Double might when attacking. No second attack.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "might": 6,
+     "price": "4,500, cannot be sold",
+     "effect": "Skill +1 while equipped. Double might when attacking. No second attack.",
+     "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-boar-spirit",
+   "name": "Boar Spirit",
+   "type": "Scroll",
+   "rank": "D",
+   "might": 3,
+   "hit": 70,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,100, sells for 700",
+   "effect": "Defence +1, Resistance +1 while equipped. Dodge +20. Enemies count as 5 slower for their second attack.",
+   "found": "Shops only",
+   "sold": "Dawn Armory, level 1: 1 in stock, 2 at level 2, 4 at level 3",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-dog-spirit",
+   "name": "Dog Spirit",
+   "type": "Scroll",
+   "rank": "C",
+   "might": 8,
+   "hit": 75,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "2,200, sells for 800",
+   "effect": "Triple might against monsters. Weaker against anything else. Luck +2, Defence −3, Resistance −3 while equipped. Heals the user by 10 HP each turn.",
+   "found": "Paralogue 20",
+   "sold": "Dawn Armory, level 2: 1 in stock, 2 at level 3",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-heal",
+   "name": "Heal",
+   "type": "Staff",
+   "rank": "E",
+   "range": "1",
+   "uses": "20",
+   "price": "500, sells for 250",
+   "effect": "Heals one ally by 10 HP plus a share of Magic.",
+   "found": "Revelation 10, 11",
+   "sold": "Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-mend",
+   "name": "Mend",
+   "type": "Staff",
+   "rank": "D",
+   "range": "1",
+   "uses": "15",
+   "price": "1,000, sells for 500",
+   "effect": "Heals one ally by 20 HP plus a share of Magic.",
+   "found": "Revelation 7, 10, 13, 16, 17, 18, 19; Paralogue 21",
+   "sold": "Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Revelation 7; Paralogue 21"
+    }
+   }
+  },
+  {
+   "id": "item-physic",
+   "name": "Physic",
+   "type": "Staff",
+   "rank": "C",
+   "range": "1 to 7",
+   "uses": "5",
+   "price": "3,000, sells for 1,000",
+   "effect": "Heals one ally by 7 HP plus a share of Magic.",
+   "found": "Revelation 9, 14; Paralogue 21",
+   "sold": "Staff Store, level 2: 3 in stock, 5 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "10",
+     "effect": "Heals one ally by 10 HP plus a share of Magic.",
+     "found": "Revelation 9; Paralogue 21"
+    }
+   }
+  },
+  {
+   "id": "item-recover",
+   "name": "Recover",
+   "type": "Staff",
+   "rank": "B",
+   "range": "1",
+   "uses": "5",
+   "price": "3,000, sells for 1,000",
+   "effect": "Heals one ally by 35 HP plus a share of Magic.",
+   "found": "Revelation 22",
+   "sold": "Staff Store, level 2: 3 in stock, 5 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-fortify",
+   "name": "Fortify",
+   "type": "Staff",
+   "rank": "A",
+   "range": "1 to 7",
+   "uses": "2",
+   "price": "5,000, sells for 2,000",
+   "effect": "Heals every ally in range by 7 HP plus a share of Magic.",
+   "found": "Revelation 26",
+   "sold": "Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "5",
+     "price": "4,000, sells for 2,000",
+     "effect": "Heals every ally in range by 10 HP plus a share of Magic.",
+     "found": "Revelation 22"
+    }
+   }
+  },
+  {
+   "id": "item-freeze",
+   "name": "Freeze",
+   "type": "Staff",
+   "rank": "D",
+   "range": "1 to 7",
+   "uses": "4",
+   "price": "1,800, sells for 700",
+   "effect": "The enemy cannot move and loses 20 Avoid for one turn. Base hit rate 80.",
+   "found": "Shops only",
+   "sold": "Staff Store, level 1: 1 in stock, 2 at level 2, 3 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 9; Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-enfeeble",
+   "name": "Enfeeble",
+   "type": "Staff",
+   "rank": "C",
+   "range": "1 to 7",
+   "uses": "4",
+   "price": "2,500, sells for 1,000",
+   "effect": "The enemy loses 4 from every stat except HP. The loss shrinks by 1 a turn. Base hit rate 80.",
+   "found": "Conquest 11; Revelation 24",
+   "sold": "Staff Store, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 19"
+    }
+   }
+  },
+  {
+   "id": "item-entrap",
+   "name": "Entrap",
+   "type": "Staff",
+   "rank": "B",
+   "range": "1 to 7",
+   "uses": "2",
+   "price": "4,200, sells for 1,700",
+   "effect": "Pulls an enemy to your side. Base hit rate 60.",
+   "found": "Shops only",
+   "sold": "Staff Store, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 19"
+    }
+   }
+  },
+  {
+   "id": "item-bifrost",
+   "name": "Bifröst",
+   "type": "Staff",
+   "rank": "S",
+   "uses": "1",
+   "price": "Sells for 5,000",
+   "effect": "Brings back the ally who fell last on this map.",
+   "found": "Conquest 26; Revelation 26",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "Cannot be bought or sold",
+     "found": "Birthright 23; Conquest 26; Revelation 26"
+    }
+   }
+  },
+  {
+   "id": "item-candy-cane",
+   "name": "Candy Cane",
+   "type": "Staff",
+   "rank": "E",
+   "range": "1",
+   "uses": "5",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 10 HP plus a share of Magic. Also heals the user by 5 HP.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "700, cannot be sold",
+     "sold": "Staff Store, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-mushroom-staff",
+   "name": "Mushroom Staff",
+   "type": "Staff",
+   "rank": "E",
+   "range": "1",
+   "uses": "5",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 15 HP plus a share of Magic. The user gains 2 Resistance for the map.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,200, cannot be sold",
+     "sold": "Staff Store, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bouquet-staff",
+   "name": "Bouquet Staff",
+   "type": "Staff",
+   "rank": "D",
+   "range": "1",
+   "uses": "3",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 20 HP plus a share of Magic. The target gains 4 Luck for the map.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,800, cannot be sold",
+     "sold": "Staff Store, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-elises-staff",
+   "name": "Elise's Staff",
+   "type": "Staff",
+   "rank": "C",
+   "range": "1 to 5",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 10 HP plus a share of Magic.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "5",
+     "price": "2,500, cannot be sold",
+     "sold": "Staff Store, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-liliths-staff",
+   "name": "Lilith's Staff",
+   "type": "Staff",
+   "rank": "B",
+   "range": "1 to 5",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals every ally in range by 7 HP plus a share of Magic.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "5",
+     "price": "3,500, cannot be sold",
+     "sold": "Staff Store, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-bloom-festal",
+   "name": "Bloom Festal",
+   "type": "Rod",
+   "rank": "E",
+   "range": "1 to 2",
+   "uses": "20",
+   "price": "500, sells for 250",
+   "effect": "Heals one ally by 7 HP plus a share of Magic.",
+   "found": "Birthright 8, 10, 19, 20, 22; Revelation 10",
+   "sold": "Rod Shop, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Shops only"
+    }
+   }
+  },
+  {
+   "id": "item-sun-festal",
+   "name": "Sun Festal",
+   "type": "Rod",
+   "rank": "D",
+   "range": "1 to 2",
+   "uses": "15",
+   "price": "1,000, sells for 500",
+   "effect": "Heals one ally by 14 HP plus a share of Magic.",
+   "found": "Birthright 8, 10, 11, 17, 21, 23, 25, 26; Revelation 9, 10, 11, 13, 18, 20",
+   "sold": "Rod Shop, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 17"
+    }
+   }
+  },
+  {
+   "id": "item-wane-festal",
+   "name": "Wane Festal",
+   "type": "Rod",
+   "rank": "C",
+   "range": "1 to 10",
+   "uses": "5",
+   "price": "3,000, sells for 1,000",
+   "effect": "Heals one ally by 2 HP plus a share of Magic.",
+   "found": "Birthright 13, 19; Revelation 14",
+   "sold": "Rod Shop, level 2: 3 in stock, 5 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "10",
+     "effect": "Heals one ally by 7 HP plus a share of Magic.",
+     "found": "Birthright 13; Revelation 14; Paralogue 8"
+    }
+   }
+  },
+  {
+   "id": "item-moon-festal",
+   "name": "Moon Festal",
+   "type": "Rod",
+   "rank": "B",
+   "range": "1 to 2",
+   "uses": "5",
+   "price": "3,000, sells for 1,000",
+   "effect": "Heals one ally by 25 HP plus a share of Magic.",
+   "found": "Birthright 23; Revelation 25",
+   "sold": "Rod Shop, level 2: 3 in stock, 5 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "found": "Birthright 23"
+    }
+   }
+  },
+  {
+   "id": "item-great-festal",
+   "name": "Great Festal",
+   "type": "Rod",
+   "rank": "A",
+   "range": "1 to 10",
+   "uses": "2",
+   "price": "5,000, sells for 2,000",
+   "effect": "Heals every ally in range by 2 HP plus a share of Magic.",
+   "found": "Birthright 25; Revelation 25",
+   "sold": "Rod Shop, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "5",
+     "price": "4,000, sells for 2,000",
+     "effect": "Heals every ally in range by 7 HP plus a share of Magic."
+    }
+   }
+  },
+  {
+   "id": "item-rescue",
+   "name": "Rescue",
+   "type": "Rod",
+   "rank": "E",
+   "range": "1 to 10",
+   "uses": "2",
+   "price": "3,800, sells for 1,500",
+   "effect": "Brings a distant ally to your side.",
+   "found": "Birthright 10; Conquest 9, 20; Revelation 7, 26",
+   "sold": "Rod Shop, level 1: 1 in stock, 2 at level 2, 3 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "C"
+    }
+   }
+  },
+  {
+   "id": "item-silence",
+   "name": "Silence",
+   "type": "Rod",
+   "rank": "C",
+   "range": "1 to 10",
+   "uses": "4",
+   "price": "2,400, sells for 900",
+   "effect": "The enemy cannot use magic or staves for one turn. Base hit rate 70.",
+   "found": "Birthright 16; Conquest 25",
+   "sold": "Rod Shop, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 16; Conquest 25; Revelation 24"
+    }
+   }
+  },
+  {
+   "id": "item-hexing-rod",
+   "name": "Hexing Rod",
+   "type": "Rod",
+   "rank": "B",
+   "range": "1 to 10",
+   "uses": "3",
+   "price": "3,000, sells for 1,200",
+   "effect": "Halves the enemy's maximum HP for the whole map. Base hit rate 50.",
+   "found": "Birthright 19",
+   "sold": "Rod Shop, level 2: 1 in stock, 2 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 24"
+    }
+   }
+  },
+  {
+   "id": "item-lantern",
+   "name": "Lantern",
+   "type": "Rod",
+   "rank": "E",
+   "range": "1 to 3",
+   "uses": "5",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 7 HP plus a share of Magic.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "900, cannot be sold",
+     "sold": "Rod Shop, level 1: 1 in stock, 2 at level 2, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-dumpling-rod",
+   "name": "Dumpling Rod",
+   "type": "Rod",
+   "rank": "D",
+   "range": "1 to 2",
+   "uses": "3",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 10 HP plus a share of Magic. Use it to heal yourself by 10 HP.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,200, cannot be sold",
+     "sold": "Rod Shop, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-bamboo-branch",
+   "name": "Bamboo Branch",
+   "type": "Rod",
+   "rank": "C",
+   "range": "1 to 2",
+   "uses": "3",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 15 HP plus a share of Magic. Allies within 2 spaces gain 8 Luck for one turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, cannot be sold",
+     "sold": "Rod Shop, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-sakuras-rod",
+   "name": "Sakura's Rod",
+   "type": "Rod",
+   "rank": "E",
+   "range": "1 to 2",
+   "uses": "10",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 7 HP plus a share of Magic.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "rank": "D",
+     "range": "1 to 5",
+     "price": "2,500, cannot be sold",
+     "sold": "Rod Shop, level 2: 1 in stock, 2 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-purification-rod",
+   "name": "Purification Rod",
+   "type": "Rod",
+   "rank": "B",
+   "range": "1 to 2",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals one ally by 30 HP plus a share of Magic.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "uses": "5",
+     "price": "3,500, cannot be sold",
+     "sold": "Rod Shop, level 3: 1 in stock"
+    }
+   }
+  },
+  {
+   "id": "item-dragonstone",
+   "name": "Dragonstone",
+   "type": "Dragonstone",
+   "rank": "E",
+   "might": 14,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, cannot be sold",
+   "effect": "Uses Magic and is met by Resistance. Skill −3, Speed −2, Defence +4, Resistance +3 while equipped. Avoid −10. Dodge +10. No second attack.",
+   "found": "Chapter 5. Corrin gets one at the end of Chapter 5",
+   "sold": "Rod Shop, level 3: no limit. Staff Store, level 3: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Uses Magic and is met by Resistance. Skill −3, Speed −2, Defence +4, Resistance +3 while equipped. Avoid −10. Dodge +10."
+    }
+   }
+  },
+  {
+   "id": "item-dragonstone-plus",
+   "name": "Dragonstone+",
+   "type": "Dragonstone",
+   "rank": "C",
+   "might": 25,
+   "hit": 75,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Uses Magic and is met by Resistance. Skill −5, Speed −4, Defence +9, Resistance +7 while equipped. Avoid −10. Dodge +10. No second attack. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn.",
+   "found": "Birthright 23; Conquest 20; Revelation 20",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "effect": "Uses Magic and is met by Resistance. Skill −5, Speed −4, Defence +9, Resistance +7 while equipped. Avoid −10. Dodge +10. After a fight the user loses 2 Magic and 2 Skill, back at 1 a turn."
+    }
+   }
+  },
+  {
+   "id": "item-divinestone",
+   "name": "Divinestone",
+   "firstSeen": "117-birthright-invasion-3",
+   "type": "Dragonstone",
+   "rank": "S",
+   "might": 18,
+   "hit": 80,
+   "crit": 0,
+   "range": "1 to 2",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Triple might against dragons. Uses Magic and is met by Resistance. Skill −3, Speed −3, Defence +4, Resistance +5 while equipped. Avoid −10. Dodge +10. After a fight Magic is halved until the user attacks again.",
+   "found": "Birthright invasion 3; Conquest invasion 3; Revelation invasion 3",
+   "sold": "Not sold",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-beaststone",
+   "name": "Beaststone",
+   "type": "Beaststone",
+   "rank": "E",
+   "might": 6,
+   "hit": 90,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "2,000, cannot be sold",
+   "effect": "Skill +5, Speed +3, Defence −2 while equipped. Avoid +10. Dodge +10.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 3: no limit. Staff Store, level 3: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,000, sells for 500",
+     "sold": "Rod Shop, level 2: no limit. Staff Store, level 2: no limit"
+    }
+   }
+  },
+  {
+   "id": "item-beastrune",
+   "name": "Beastrune",
+   "type": "Beaststone",
+   "rank": "C",
+   "might": 9,
+   "hit": 80,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill −2, Speed −1, Defence +4, Resistance +5 while equipped. Dodge +10.",
+   "found": "Birthright 15; Revelation 22. Comes with Keaton",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "1,500, sells for 750",
+     "found": "Birthright 15; Revelation 13",
+     "sold": "Rod Shop, level 2: 1 in stock, no limit at level 3. Staff Store, level 2: 1 in stock, no limit at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-beaststone-plus",
+   "name": "Beaststone+",
+   "type": "Beaststone",
+   "rank": "B",
+   "might": 12,
+   "hit": 90,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +8, Speed +6, Defence −5, Resistance −3 while equipped. Avoid +10. Dodge +10. After a fight the user loses 2 Strength and 2 Skill, back at 1 a turn.",
+   "found": "Conquest 19; Revelation 26; Paralogue 18. Comes with Shura",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "2,000, sells for 1,000",
+     "found": "Birthright 19; Conquest 19; Revelation 17; Paralogues 10, 18",
+     "sold": "Rod Shop, level 3: no limit. Staff Store, level 3: no limit"
+    }
+   }
+  },
+  {
+   "id": "item-beastshard",
+   "name": "Beastshard",
+   "type": "Beaststone",
+   "rank": "C",
+   "might": 10,
+   "hit": 95,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Triple might against dragons. Weaker against anything else. Skill +4, Speed +2, Defence −3 while equipped. Avoid +5. Dodge +10.",
+   "found": "Birthright 17",
+   "sold": "Rod Shop, level 3: 2 in stock. Staff Store, level 3: 2 in stock",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-beastcrystal",
+   "name": "Beastcrystal",
+   "type": "Beaststone",
+   "rank": "C",
+   "might": 12,
+   "hit": 85,
+   "crit": 0,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "3,000, sells for 1,000",
+   "effect": "Triple might against armour. Weaker against anything else. Skill −2, Speed −2, Defence +3, Resistance +3 while equipped. Dodge +10.",
+   "found": "Conquest 19; Revelation 20",
+   "sold": "Rod Shop, level 3: 2 in stock. Staff Store, level 3: 2 in stock",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-beastjewel",
+   "name": "Beastjewel",
+   "type": "Beaststone",
+   "rank": "A",
+   "might": 7,
+   "hit": 75,
+   "crit": 5,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "8,000, sells for 2,000",
+   "effect": "Skill +3, Speed +3, Defence −5, Resistance −5 while equipped. Avoid +5. Dodge +10. Hits twice when attacking.",
+   "found": "Birthright 21; Conquest 21; Revelation 22",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-beastcore",
+   "name": "Beastcore",
+   "type": "Beaststone",
+   "rank": "S",
+   "might": 17,
+   "hit": 90,
+   "crit": 10,
+   "range": "1",
+   "uses": "Never wears out",
+   "price": "Cannot be bought or sold",
+   "effect": "Skill +3, Speed +3, Defence +3, Resistance +3 while equipped. Avoid +10. Dodge +10. After a fight Strength is halved until the user attacks again.",
+   "found": "Birthright 26; Conquest 25; Revelation 26",
+   "sold": "Not sold",
+   "when": "mod:abyssal-bloodline"
+  },
+  {
+   "id": "item-vulnerary",
+   "name": "Vulnerary",
+   "type": "Healing",
+   "uses": "3",
+   "price": "300, sells for 100",
+   "effect": "Heals the user by 10 HP.",
+   "found": "Conquest 15; Revelation 7, 9, 10; Paralogues 15, 21",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Conquest 15; Revelation 7; Paralogues 15, 21"
+    }
+   }
+  },
+  {
+   "id": "item-concoction",
+   "name": "Concoction",
+   "type": "Healing",
+   "uses": "2",
+   "price": "600, sells for 200",
+   "effect": "Heals the user by 20 HP.",
+   "found": "Chapter 4; Revelation 10",
+   "sold": "Rod Shop, level 1: 3 in stock, no limit at level 2. Staff Store, level 1: 3 in stock, no limit at level 2",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Chapter 4; Birthright 11"
+    }
+   }
+  },
+  {
+   "id": "item-elixir",
+   "name": "Elixir",
+   "type": "Healing",
+   "uses": "1",
+   "price": "900, sells for 300",
+   "effect": "Heals the user by 40 HP.",
+   "found": "Birthright 17; Conquest 10; Revelation 10",
+   "sold": "Rod Shop, level 2: 1 in stock, 3 at level 3. Staff Store, level 2: 1 in stock, 3 at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 17"
+    }
+   }
+  },
+  {
+   "id": "item-azuras-salve",
+   "name": "Azura's Salve",
+   "type": "Healing",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals allies on the next spaces by 10 HP.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-gunters-potion",
+   "name": "Gunter's Potion",
+   "type": "Healing",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals the user by 25 HP.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-hp-tonic",
+   "name": "HP Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "HP +5 for one map.",
+   "found": "Chapter 5",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "250, sells for 80"
+    }
+   }
+  },
+  {
+   "id": "item-strength-tonic",
+   "name": "Strength Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Strength +2 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "250, sells for 80"
+    }
+   }
+  },
+  {
+   "id": "item-magic-tonic",
+   "name": "Magic Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Magic +2 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "250, sells for 80"
+    }
+   }
+  },
+  {
+   "id": "item-skill-tonic",
+   "name": "Skill Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Skill +2 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit"
+  },
+  {
+   "id": "item-speed-tonic",
+   "name": "Speed Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Speed +2 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "250, sells for 80"
+    }
+   }
+  },
+  {
+   "id": "item-luck-tonic",
+   "name": "Luck Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Luck +4 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit"
+  },
+  {
+   "id": "item-defense-tonic",
+   "name": "Defense Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Defence +2 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "250, sells for 80"
+    }
+   }
+  },
+  {
+   "id": "item-resistance-tonic",
+   "name": "Resistance Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "150, sells for 50",
+   "effect": "Resistance +2 for one map.",
+   "found": "Shops only",
+   "sold": "Rod Shop, level 1: no limit. Staff Store, level 1: no limit"
+  },
+  {
+   "id": "item-asugis-confect",
+   "name": "Asugi's Confect",
+   "firstSeen": "048-paralogue-9",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Heals 10 HP and gives 2 Strength, 2 Skill and 2 Speed for one map.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-rainbow-tonic",
+   "name": "Rainbow Tonic",
+   "type": "Tonic",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Luck +4 and every other stat except HP +2 for one map.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-seraph-robe",
+   "name": "Seraph Robe",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises maximum HP by 5 for good.",
+   "found": "Birthright 7, 20; Conquest 14, 26; Revelation 10. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 7, 20; Conquest 14, 26; Revelation 10, 21. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-energy-drop",
+   "name": "Energy Drop",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Strength by 2 for good.",
+   "found": "Birthright 18; Conquest 18; Conquest invasion 3; Revelation 10; Paralogue 5. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 18; Conquest 18; Conquest invasion 3; Revelation 10, 25; Paralogue 5. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-spirit-dust",
+   "name": "Spirit Dust",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Magic by 2 for good.",
+   "found": "Birthright 13, 15; Conquest 11, 15, 22; Revelation 10; Paralogue 20. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13, 15; Conquest 11, 15, 22; Revelation 10, 23; Paralogue 20. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-secret-book",
+   "name": "Secret Book",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Skill by 2 for good.",
+   "found": "Birthright 8, 15; Conquest 12, 20; Revelation 10. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 8, 15; Conquest 12, 20; Revelation 10, 20. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-speedwing",
+   "name": "Speedwing",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Speed by 2 for good.",
+   "found": "Birthright 9, 15; Conquest 15, 17, 24; Revelation 10. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 9, 15; Conquest 15, 17, 24; Revelation 10, 24. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-goddess-icon",
+   "name": "Goddess Icon",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Luck by 4 for good.",
+   "found": "Chapter 4; Birthright 16, 20; Conquest 15, 23; Conquest invasion 1; Revelation 10; Paralogue 22. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Chapter 4; Birthright 16, 20; Conquest 15, 23; Conquest invasion 1; Revelation 10, 22; Paralogue 22. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-dracoshield",
+   "name": "Dracoshield",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Defence by 2 for good.",
+   "found": "Birthright 12, 22; Conquest 10, 25; Revelation 10; Paralogue 21. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 12, 22, 26; Conquest 10, 25; Revelation 10, 26; Paralogue 21. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-talisman",
+   "name": "Talisman",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "10,000, sells for 1,000",
+   "effect": "Raises Resistance by 2 for good.",
+   "found": "Birthright 13, 23; Conquest 8, 19; Revelation 10; Paralogue 4. Paid map Royal Royale",
+   "sold": "Rod Shop, level 3: 1 in stock. Staff Store, level 3: 1 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13, 23; Conquest 8, 21; Revelation 10, 18; Paralogue 4. Paid map Royal Royale"
+    }
+   }
+  },
+  {
+   "id": "item-dragon-herbs",
+   "name": "Dragon Herbs",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "Sells for 1,000",
+   "effect": "Raises every stat except HP by 1 for good.",
+   "found": "Paralogue 6. Two as path bonuses in the castle",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-boots",
+   "name": "Boots",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "Sells for 1,000",
+   "effect": "Raises movement by 1 for good.",
+   "found": "Birthright 20, 25; Conquest 16, 23; Revelation 21, 24. Paid gift, one in each campaign. Two as path bonuses in the castle",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-arms-scroll",
+   "name": "Arms Scroll",
+   "type": "Stat booster",
+   "uses": "1",
+   "price": "5,000, sells for 1,000",
+   "effect": "Raises every weapon rank the unit can use by one step.",
+   "found": "Birthright 11, 16; Conquest 13, 21; Revelation 10, 21. Paid map Anna on the Run",
+   "sold": "Rod Shop, level 3: 2 in stock. Staff Store, level 3: 2 in stock",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 11, 16; Conquest 10, 13; Revelation 10, 21, 24. Paid map Anna on the Run"
+    }
+   }
+  },
+  {
+   "id": "item-master-seal",
+   "name": "Master Seal",
+   "type": "Class item",
+   "uses": "1",
+   "price": "2,000, sells for 500",
+   "effect": "Promotes a base class unit of level 10 or higher.",
+   "found": "Birthright 9, 11, 15, 17, 19, 20, 21; Conquest 10, 13, 16, 17, 18; Conquest invasion 2; Revelation 10, 11, 12, 14, 20, 21, 24. Paid map Museum Melee, at random",
+   "sold": "Rod Shop, level 1: 2 in stock, 7 at level 2, no limit at level 3. Staff Store, level 1: 2 in stock, 7 at level 2, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 9, 11, 15, 17; Conquest 10, 13, 16, 17, 18; Conquest invasion 2; Revelation 10, 11, 12, 14. Paid map Museum Melee, at random"
+    }
+   }
+  },
+  {
+   "id": "item-heart-seal",
+   "name": "Heart Seal",
+   "type": "Class item",
+   "uses": "1",
+   "price": "2,000, sells for 500",
+   "effect": "Changes class within the unit's own class set. The level stays.",
+   "found": "Birthright 13; Conquest 9, 16; Revelation 9, 10, 19. Paid map Museum Melee, at random",
+   "sold": "Rod Shop, level 1: 1 in stock, 3 at level 2, no limit at level 3. Staff Store, level 1: 1 in stock, 3 at level 2, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 13, 20; Conquest 16; Paralogue 3. Paid map Museum Melee, at random"
+    }
+   }
+  },
+  {
+   "id": "item-partner-seal",
+   "name": "Partner Seal",
+   "type": "Class item",
+   "uses": "1",
+   "price": "2,000, sells for 500",
+   "effect": "Changes to a class of the husband or wife. Needs an S support; the level stays.",
+   "found": "Paralogues 5, 15, 22. Paid map Museum Melee, at random",
+   "sold": "Rod Shop, level 1: 1 in stock, 3 at level 2, no limit at level 3. Staff Store, level 1: 1 in stock, 3 at level 2, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Paralogues 4, 5, 13, 15, 22. Paid map Museum Melee, at random"
+    }
+   }
+  },
+  {
+   "id": "item-friendship-seal",
+   "name": "Friendship Seal",
+   "type": "Class item",
+   "uses": "1",
+   "price": "2,000, sells for 500",
+   "effect": "Changes to a class of the best friend. Needs an A+ support; the level stays.",
+   "found": "Revelation 19; Paralogues 4, 17, 21. Paid map Museum Melee, at random",
+   "sold": "Rod Shop, level 1: 1 in stock, 3 at level 2, no limit at level 3. Staff Store, level 1: 1 in stock, 3 at level 2, no limit at level 3",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Paralogues 2, 17, 21. Paid map Museum Melee, at random"
+    }
+   }
+  },
+  {
+   "id": "item-eternal-seal",
+   "name": "Eternal Seal",
+   "type": "Class item",
+   "uses": "1",
+   "price": "12,000, sells for 1,000",
+   "effect": "Raises the level cap by 5. Only at the cap of a promoted or special class; can be repeated.",
+   "found": "Paid map Museum Melee, at random",
+   "sold": "Rod Shop, level 3: no limit. Staff Store, level 3: no limit",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "5,000, sells for 1,200"
+    }
+   }
+  },
+  {
+   "id": "item-dread-scroll",
+   "name": "Dread Scroll",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Dread Fighter](db:classes/class-dread-fighter) from any class.",
+   "found": "Paid map Royal Royale. Two as path bonuses in the castle",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-ebon-wing",
+   "name": "Ebon Wing",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Dark Falcon](db:classes/class-dark-falcon) from any class.",
+   "found": "Paid map Royal Royale. Two as path bonuses in the castle",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-offspring-seal",
+   "name": "Offspring Seal",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Promotes a child at once, at a level that follows the story. Comes with a child recruited after Chapter 18.",
+   "found": "Carried by children recruited after Chapter 18",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-sighting-lens",
+   "name": "Sighting Lens",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Ballistician](db:classes/class-ballistician) from any class. Men only.",
+   "found": "Paid map Ballistician Blitz. Or as the paid gift, one choice in each campaign",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-witchs-mark",
+   "name": "Witch's Mark",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Witch](db:classes/class-witch) from any class. Women only.",
+   "found": "Paid map Witches' Trial. Or as the paid gift, one choice in each campaign",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-exalts-brand",
+   "name": "Exalt's Brand",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Great Lord](db:classes/class-great-lord) from any class. Women only.",
+   "found": "Paid map Before Awakening",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "5,000, cannot be sold",
+     "sold": "Rod Shop, level 2: 1 in stock, 3 at level 3. Staff Store, level 2: 1 in stock, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-heros-brand",
+   "name": "Hero's Brand",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Lodestar](db:classes/class-lodestar) from any class. Men only.",
+   "found": "Paid map Before Awakening",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "5,000, cannot be sold",
+     "sold": "Rod Shop, level 2: 1 in stock, 3 at level 3. Staff Store, level 2: 1 in stock, 3 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-fell-brand",
+   "name": "Fell Brand",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Grandmaster](db:classes/class-grandmaster) from any class. Men only.",
+   "found": "Paid map Hidden Truths 1",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-first-blood",
+   "name": "First Blood",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "The user can use Dragon Veins from then on.",
+   "found": "Paid map Hidden Truths 2",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-vanguard-brand",
+   "name": "Vanguard Brand",
+   "type": "Class item",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Changes the unit to [Vanguard](db:classes/class-vanguard) from any class. Men only.",
+   "found": "Paid map Vanguard Dawn",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-paragon",
+   "name": "Paragon",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Paragon](db:skills/skill-paragon).",
+   "found": "Paid gift, one in each campaign",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-armor-shield",
+   "name": "Armor Shield",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Armor Shield](db:skills/skill-armor-shield).",
+   "found": "On no map. Only in a bonus list whose conditions are not known",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-beast-shield",
+   "name": "Beast Shield",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Beast Shield](db:skills/skill-beast-shield).",
+   "found": "On no map. Only in a bonus list whose conditions are not known",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-winged-shield",
+   "name": "Winged Shield",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Winged Shield](db:skills/skill-winged-shield).",
+   "found": "On no map. Only in a bonus list whose conditions are not known",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-point-blank",
+   "name": "Point Blank",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Point Blank](db:skills/skill-point-blank).",
+   "found": "Paid map Heirs of Fate 6",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-bold-stance",
+   "name": "Bold Stance",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Bold Stance](db:skills/skill-bold-stance).",
+   "found": "On no map. Only in a bonus list whose conditions are not known",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-strengthtaker",
+   "name": "Strengthtaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Strengthtaker](db:skills/skill-strengthtaker).",
+   "found": "Paid map Heirs of Fate 3",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-magictaker",
+   "name": "Magictaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Magictaker](db:skills/skill-magictaker).",
+   "found": "Paid map Heirs of Fate 2",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-skilltaker",
+   "name": "Skilltaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Skilltaker](db:skills/skill-skilltaker).",
+   "found": "Paid map Heirs of Fate 1",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-speedtaker",
+   "name": "Speedtaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Speedtaker](db:skills/skill-speedtaker).",
+   "found": "Paid map Heirs of Fate 5",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-lucktaker",
+   "name": "Lucktaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Lucktaker](db:skills/skill-lucktaker).",
+   "found": "Paid map Heirs of Fate 1",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-defensetaker",
+   "name": "Defensetaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Defensetaker](db:skills/skill-defensetaker).",
+   "found": "Paid map Heirs of Fate 4",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-resistancetaker",
+   "name": "Resistancetaker",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Resistancetaker](db:skills/skill-resistancetaker).",
+   "found": "Paid map Heirs of Fate 5",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-heavy-blade",
+   "name": "Heavy Blade",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Heavy Blade](db:skills/skill-heavy-blade).",
+   "found": "Paid map Vanguard Dawn",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-aether",
+   "name": "Aether",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Aether](db:skills/skill-aether).",
+   "found": "Paid map Vanguard Dawn",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-veteran-intuition",
+   "name": "Veteran Intuition",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Veteran Intuition](db:skills/skill-veteran-intuition).",
+   "found": "Paid map Vanguard Dawn",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-warp",
+   "name": "Warp",
+   "type": "Skill book",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Teaches [Warp](db:skills/skill-warp).",
+   "found": "Paid map Witches' Trial",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-seed-of-trust",
+   "name": "Seed of Trust",
+   "type": "Support",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Adds one support point to a paired couple, outside the limit for a map.",
+   "found": "Hoshidan or Nohrian castle floor, at random after battles",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "price": "500, cannot be sold",
+     "sold": "Rod Shop, level 1: 3 in stock, 5 at level 2, 10 at level 3. Staff Store, level 1: 3 in stock, 5 at level 2, 10 at level 3"
+    }
+   }
+  },
+  {
+   "id": "item-allegro-harp",
+   "name": "Allegro Harp",
+   "type": "Instrument",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Allies within 2 spaces gain 4 Speed for one turn.",
+   "found": "Nohrian castle floor, at random after battles",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-shell-horn",
+   "name": "Shell Horn",
+   "type": "Instrument",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Allies within 2 spaces gain 4 Defence for one turn.",
+   "found": "Hoshidan castle floor, at random after battles",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-door-key",
+   "name": "Door Key",
+   "type": "Other",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Opens one door.",
+   "found": "Birthright 9, 16; Conquest 12; Revelation 24; Paralogues 9, 16, 22",
+   "sold": "Not sold",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "found": "Birthright 9, 16, 26; Conquest 12; Revelation 24; Paralogues 9, 16, 22"
+    }
+   }
+  },
+  {
+   "id": "item-chest-key",
+   "name": "Chest Key",
+   "type": "Other",
+   "uses": "1",
+   "price": "Cannot be bought or sold",
+   "effect": "Opens one chest.",
+   "found": "Birthright 9, 16, 19, 25; Conquest 14, 20; Revelation 7, 8, 9, 15, 20, 21, 22",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-gold-bar",
+   "name": "Gold Bar",
+   "type": "Other",
+   "uses": "Never wears out",
+   "price": "Sells for 300",
+   "effect": "Sells for 300 gold. Also feeds Spendthrift.",
+   "found": "Conquest 22",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-battle-seal",
+   "name": "Battle Seal",
+   "type": "Other",
+   "uses": "Never wears out",
+   "price": "Sells for 10,000",
+   "effect": "Strength, Magic, Skill and Speed +2 while carried.",
+   "found": "Only as an online bonus",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-visitation-seal",
+   "name": "Visitation Seal",
+   "type": "Other",
+   "uses": "Never wears out",
+   "price": "Sells for 10,000",
+   "effect": "Luck, Defence and Resistance +2 while carried.",
+   "found": "Only as an online bonus",
+   "sold": "Not sold"
+  },
+  {
+   "id": "item-master-emblem",
+   "name": "Master Emblem",
+   "type": "Other",
+   "uses": "Never wears out",
+   "price": "Sells for 10,000",
+   "effect": "Every stat except HP +1 while carried.",
+   "found": "Only as an online bonus",
+   "sold": "Not sold"
+  }
+ ]
+}

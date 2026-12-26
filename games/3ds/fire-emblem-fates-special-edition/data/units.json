@@ -1,0 +1,1951 @@
+{
+ "id": "units",
+ "entries": [
+  {
+   "id": "unit-corrin",
+   "name": "Corrin",
+   "firstSeen": "001-opening-1",
+   "joins": "**Opening:** [Chapter 1](db:maps/map-chapter-1). From the start",
+   "cls": "[Nohr Princess](db:classes/class-nohr-princess-prince) Lv 1",
+   "bases": "HP 19 · Str 7 · Mag 4 · Skl 7 · Spd 6 · Lck 5 · Def 6 · Res 2 before the boon and bane",
+   "growths": "HP 60% · Str 60% · Mag 40% · Skl 50% · Spd 55% · Lck 55% · Def 45% · Res 30% before the boon and bane",
+   "limits": "From the boon and bane",
+   "ranks": "Sword E, Stone D",
+   "skills": "[Nobility](db:skills/skill-nobility)",
+   "personal": "[Supportive](db:skills/skill-supportive): An ally she supports with rank C or better has 10 more hit rate, deals 2 more damage and takes 2 less (while Corrin is the partner in a pair)",
+   "classes": "[Nohr Princess](db:classes/class-nohr-princess-prince) line, and the Talent chosen at the start with a [Heart Seal](db:items/item-heart-seal)",
+   "partners": "As a woman, **fast:** [Gunter](db:units/unit-gunter), [Jakob](db:units/unit-jakob), [Takumi](db:units/unit-takumi), [Xander](db:units/unit-xander), [Ryoma](db:units/unit-ryoma), [Leo](db:units/unit-leo). **Medium:** [Azama](db:units/unit-azama), [Shura](db:units/unit-shura), [Izana](db:units/unit-izana), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Fuga](db:units/unit-fuga), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Yukimura](db:units/unit-yukimura), [Laslow](db:units/unit-laslow). The sons of the group too, and one of the daughters. As a man, the women in the same way",
+   "friends": "Corrin can build an A support with nearly everyone. Fast: [Elise](db:units/unit-elise), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia)",
+   "family": "Child: :spoiler[[Kana](db:units/unit-kana)], with any partner",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 19 · Str 7 · Mag 6 · Skl 7 · Spd 6 · Lck 5 · Def 6 · Res 3 before the boon and bane",
+     "growths": "HP 60% · Str 60% · Mag 40% · Skl 50% · Spd 55% · Lck 55% · Def 45% · Res 35% before the boon and bane",
+     "partners": "As a woman, **fast:** [Gunter](db:units/unit-gunter), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Takumi](db:units/unit-takumi), [Xander](db:units/unit-xander), [Ryoma](db:units/unit-ryoma), [Leo](db:units/unit-leo). **Medium:** [Azama](db:units/unit-azama), [Shura](db:units/unit-shura), [Izana](db:units/unit-izana), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Fuga](db:units/unit-fuga), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Yukimura](db:units/unit-yukimura), [Laslow](db:units/unit-laslow). The sons of the group too, and one of the daughters. As a man, the women in the same way",
+     "friends": "Corrin can build an A support with nearly everyone. Fast: [Elise](db:units/unit-elise), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia), [Flora](db:units/unit-flora)"
+    }
+   }
+  },
+  {
+   "id": "unit-gunter",
+   "name": "Gunter",
+   "firstSeen": "001-opening-1",
+   "joins": "**Opening:** [Chapter 2](db:maps/map-chapter-2). From the start, leaves after Chapter 3. **Conquest:** [Chapter 15](db:maps/map-conquest-chapter-15). From the start. **Revelation:** [Chapter 7](db:maps/map-revelation-chapter-7). Automatically. Leaves for good before Chapter 26",
+   "cls": "**Opening, Revelation:** [Great Knight](db:classes/class-great-knight) Lv 3. **Conquest:** [Great Knight](db:classes/class-great-knight) Lv 10",
+   "bases": "**Opening, Revelation:** HP 24 · Str 10 · Mag 0 · Skl 15 · Spd 8 · Lck 9 · Def 10 · Res 4. **Conquest:** HP 34 · Str 17 · Mag 0 · Skl 24 · Spd 10 · Lck 13 · Def 20 · Res 6",
+   "growths": "HP 35% · Str 25% · Mag 0% · Skl 15% · Spd 5% · Lck 20% · Def 25% · Res 5%",
+   "limits": "Str +2 · Skl +1 · Spd −2 · Def +2 · Res −2",
+   "ranks": "**Opening, Revelation:** Sword D, Lance C, Axe D. **Conquest:** Sword D, Lance B, Axe C",
+   "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter), [Luna](db:skills/skill-luna) (Conquest)",
+   "personal": "[Forceful Partner](db:skills/skill-forceful-partner): Corrin has 15 more hit rate and deals 3 more damage (while supporting Corrin)",
+   "gear": "**Opening:** [Iron Lance](db:items/item-iron-lance). **Conquest:** [Steel Lance](db:items/item-steel-lance), [Steel Axe](db:items/item-steel-axe), [Javelin](db:items/item-javelin), [Vulnerary](db:items/item-vulnerary). **Revelation:** [Steel Lance](db:items/item-steel-lance), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Great Knight](db:classes/class-great-knight), [Cavalier](db:classes/class-cavalier). [Heart Seal](db:items/item-heart-seal): [Mercenary](db:classes/class-mercenary), [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f). No supports in Revelation",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Jakob](db:units/unit-jakob)",
+   "family": "No child of his own. With Corrin as his wife: :spoiler[[Kana](db:units/unit-kana)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Opening:** [Chapter 2](db:maps/map-chapter-2). From the start, leaves after Chapter 3. **Conquest:** [Chapter 15](db:maps/map-conquest-chapter-15). From the start. **Revelation:** [Chapter 7](db:maps/map-revelation-chapter-7). Automatically. Can build supports. Leaves for good before Chapter 26",
+     "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f)"
+    }
+   }
+  },
+  {
+   "id": "unit-felicia",
+   "name": "Felicia",
+   "firstSeen": "001-opening-1",
+   "joins": "**Opening:** [Chapter 2](db:maps/map-chapter-2). Automatically with a male Corrin, leaves after Chapter 3. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Automatically with a male Corrin; after Chapter 15 with a female one. **Conquest:** [Chapter 6](db:maps/map-conquest-chapter-6). Turn 1 with a male Corrin; in the castle after Chapter 15 with a female one. **Revelation:** [Chapter 6](db:maps/map-revelation-chapter-6). Turn 1 with a male Corrin; in the castle after Chapter 15 with a female one",
+   "cls": "[Maid](db:classes/class-maid) Lv 1. Lv 13 when joining second, around Chapter 16",
+   "bases": "HP 19 · Str 5 · Mag 9 · Skl 10 · Spd 10 · Lck 12 · Def 5 · Res 9",
+   "growths": "HP 40% · Str 20% · Mag 45% · Skl 45% · Spd 55% · Lck 65% · Def 20% · Res 45%",
+   "limits": "Str −2 · Mag +2 · Spd +1 · Def −1 · Res +1",
+   "ranks": "Dagger D, Staff D",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Demoiselle](db:skills/skill-demoiselle)",
+   "personal": "[Devoted Partner](db:skills/skill-devoted-partner): Corrin deals 2 more damage and takes 2 less (while supporting Corrin)",
+   "gear": "[Iron Dagger](db:items/item-iron-dagger), [Heal](db:items/item-heal)",
+   "classes": "[Maid](db:classes/class-maid), [Troubadour](db:classes/class-troubadour). [Heart Seal](db:items/item-heart-seal): [Mercenary](db:classes/class-mercenary)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Jakob](db:units/unit-jakob). **Medium:** [Azama](db:units/unit-azama), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma), [Leo](db:units/unit-leo)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Flora](db:units/unit-flora). **Medium:** [Hana](db:units/unit-hana), [Peri](db:units/unit-peri)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 19 · Str 6 · Mag 12 · Skl 10 · Spd 11 · Lck 12 · Def 5 · Res 10",
+     "growths": "HP 40% · Str 20% · Mag 45% · Skl 45% · Spd 60% · Lck 65% · Def 20% · Res 45%"
+    }
+   }
+  },
+  {
+   "id": "unit-jakob",
+   "name": "Jakob",
+   "firstSeen": "001-opening-1",
+   "joins": "**Opening:** [Chapter 2](db:maps/map-chapter-2). Automatically with a female Corrin, leaves after Chapter 3. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Automatically with a female Corrin; after Chapter 15 with a male one. **Conquest:** [Chapter 6](db:maps/map-conquest-chapter-6). Turn 1 with a female Corrin; in the castle after Chapter 15 with a male one. **Revelation:** [Chapter 6](db:maps/map-revelation-chapter-6). Turn 1 with a female Corrin; in the castle after Chapter 15 with a male one",
+   "cls": "[Butler](db:classes/class-butler) Lv 1. Lv 13 when joining second, around Chapter 16",
+   "bases": "HP 21 · Str 8 · Mag 6 · Skl 12 · Spd 9 · Lck 10 · Def 7 · Res 6",
+   "growths": "HP 50% · Str 40% · Mag 25% · Skl 55% · Spd 50% · Lck 55% · Def 30% · Res 35%",
+   "limits": "Str +2 · Mag −2 · Skl +2 · Lck −1 · Res −1",
+   "ranks": "Dagger D, Staff D",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Gentilhomme](db:skills/skill-gentilhomme)",
+   "personal": "[Evasive Partner](db:skills/skill-evasive-partner): Corrin has 15 more Avoid and takes 3 less damage (while supporting Corrin)",
+   "gear": "[Iron Dagger](db:items/item-iron-dagger), [Heal](db:items/item-heal)",
+   "classes": "[Butler](db:classes/class-butler), [Troubadour](db:classes/class-troubadour). [Heart Seal](db:items/item-heart-seal): [Cavalier](db:classes/class-cavalier)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Felicia](db:units/unit-felicia). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Gunter](db:units/unit-gunter). **Medium:** [Silas](db:units/unit-silas), [Takumi](db:units/unit-takumi)",
+   "family": "Child: :spoiler[[Dwyer](db:units/unit-dwyer)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 21 · Str 9 · Mag 8 · Skl 12 · Spd 9 · Lck 10 · Def 7 · Res 7",
+     "classes": "[Butler](db:classes/class-butler), [Troubadour](db:classes/class-troubadour). [Heart Seal](db:items/item-heart-seal): [Outlaw](db:classes/class-outlaw)",
+     "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Felicia](db:units/unit-felicia). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena), [Flora](db:units/unit-flora)"
+    }
+   }
+  },
+  {
+   "id": "unit-kaze",
+   "name": "Kaze",
+   "firstSeen": "002-opening-2",
+   "joins": "**Opening:** [Chapter 4](db:maps/map-chapter-4). From the start. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Stays with you. Lost after Chapter 15 without an A support with Corrin. **Conquest:** [Chapter 11](db:maps/map-conquest-chapter-11). Automatically at the end. **Revelation:** [Chapter 8](db:maps/map-revelation-chapter-8). Automatically",
+   "cls": "**Opening, Birthright, Revelation:** [Ninja](db:classes/class-ninja) Lv 3. **Conquest:** [Ninja](db:classes/class-ninja) Lv 9",
+   "bases": "**Opening, Birthright, Revelation:** HP 19 · Str 7 · Mag 0 · Skl 9 · Spd 12 · Lck 4 · Def 5 · Res 10. **Conquest:** HP 22 · Str 9 · Mag 0 · Skl 12 · Spd 16 · Lck 6 · Def 7 · Res 13",
+   "growths": "HP 60% · Str 45% · Mag 0% · Skl 65% · Spd 85% · Lck 20% · Def 25% · Res 50%",
+   "limits": "Str −2 · Skl +2 · Spd +3 · Lck −2 · Def −1 · Res +1",
+   "ranks": "**Opening, Birthright, Revelation:** Dagger D. **Conquest:** Dagger C",
+   "skills": "[Locktouch](db:skills/skill-locktouch)",
+   "personal": "[Miraculous Save](db:skills/skill-miraculous-save): The ally this unit supports stays at 1 HP when a hit would kill them. Does nothing at 1 HP (That ally's Luck, in %)",
+   "gear": "**Opening:** [Iron Shuriken](db:items/item-iron-shuriken), [Vulnerary](db:items/item-vulnerary). **Birthright, Revelation:** [Iron Shuriken](db:items/item-iron-shuriken). **Conquest:** [Steel Shuriken](db:items/item-steel-shuriken)",
+   "classes": "[Ninja](db:classes/class-ninja), [Master Ninja](db:classes/class-master-ninja). [Heart Seal](db:items/item-heart-seal): [Samurai](db:classes/class-samurai)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)",
+   "friends": "**Fast:** [Saizo](db:units/unit-saizo). **Medium:** [Corrin](db:units/unit-corrin) (m), [Silas](db:units/unit-silas), [Xander](db:units/unit-xander)",
+   "family": "Child: :spoiler[[Midori](db:units/unit-midori)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Opening:** [Chapter 4](db:maps/map-chapter-4). From the start. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Stays with you. Lost after Chapter 15 without a C support with Corrin. **Conquest:** [Chapter 11](db:maps/map-conquest-chapter-11). Automatically at the end. **Revelation:** [Chapter 8](db:maps/map-revelation-chapter-8). Automatically",
+     "cls": "**Opening, Birthright:** [Ninja](db:classes/class-ninja) Lv 3. **Conquest:** [Ninja](db:classes/class-ninja) Lv 9. **Revelation:** [Ninja](db:classes/class-ninja) Lv 6",
+     "bases": "**Opening, Birthright:** HP 19 · Str 7 · Mag 0 · Skl 9 · Spd 12 · Lck 4 · Def 5 · Res 10. **Conquest:** HP 23 · Str 10 · Mag 0 · Skl 12 · Spd 17 · Lck 6 · Def 7 · Res 13. **Revelation:** HP 21 · Str 8 · Mag 0 · Skl 11 · Spd 15 · Lck 5 · Def 6 · Res 12",
+     "skills": "[Locktouch](db:skills/skill-locktouch), [Duelist's Blow](db:skills/skill-duelists-blow) (Revelation)",
+     "friends": "**Fast:** [Saizo](db:units/unit-saizo). **Medium:** [Corrin](db:units/unit-corrin) (m), [Silas](db:units/unit-silas), [Xander](db:units/unit-xander), [Ryoma](db:units/unit-ryoma)"
+    }
+   }
+  },
+  {
+   "id": "unit-rinkah",
+   "name": "Rinkah",
+   "firstSeen": "002-opening-2",
+   "joins": "**Opening:** [Chapter 4](db:maps/map-chapter-4). From the start. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Stays with you. **Revelation:** [Chapter 9](db:maps/map-revelation-chapter-9). Turn 1",
+   "cls": "[Oni Savage](db:classes/class-oni-savage) Lv 4",
+   "bases": "HP 20 · Str 8 · Mag 2 · Skl 6 · Spd 8 · Lck 5 · Def 10 · Res 3",
+   "growths": "HP 40% · Str 45% · Mag 25% · Skl 50% · Spd 55% · Lck 35% · Def 65% · Res 20%",
+   "limits": "Str −1 · Skl −2 · Spd +1 · Def +2",
+   "ranks": "Axe E",
+   "skills": "[Seal Resistance](db:skills/skill-seal-resistance)",
+   "personal": "[Fiery Blood](db:skills/skill-fiery-blood): Deals 4 more damage (below full HP)",
+   "gear": "[Brass Club](db:items/item-brass-club)",
+   "classes": "[Oni Savage](db:classes/class-oni-savage), [Oni Chieftain](db:classes/class-oni-chieftain). [Heart Seal](db:items/item-heart-seal): [Ninja](db:classes/class-ninja)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Ryoma](db:units/unit-ryoma)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Charlotte](db:units/unit-charlotte)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Opening:** [Chapter 4](db:maps/map-chapter-4). From the start. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Stays with you. **Conquest:** [Chapter 11](db:maps/map-conquest-chapter-11). Automatically at the end. **Revelation:** [Chapter 9](db:maps/map-revelation-chapter-9). Turn 1",
+     "cls": "**Opening, Birthright:** [Oni Savage](db:classes/class-oni-savage) Lv 4. **Conquest:** [Oni Savage](db:classes/class-oni-savage) Lv 10. **Revelation:** [Oni Savage](db:classes/class-oni-savage) Lv 7",
+     "bases": "**Opening, Birthright:** HP 21 · Str 9 · Mag 2 · Skl 8 · Spd 8 · Lck 5 · Def 11 · Res 3. **Conquest:** HP 26 · Str 14 · Mag 4 · Skl 11 · Spd 13 · Lck 7 · Def 15 · Res 4. **Revelation:** HP 23 · Str 11 · Mag 3 · Skl 10 · Spd 10 · Lck 6 · Def 13 · Res 4",
+     "growths": "HP 50% · Str 50% · Mag 25% · Skl 50% · Spd 55% · Lck 35% · Def 65% · Res 20%",
+     "limits": "Str −1 · Skl +2 · Spd +1 · Lck −2 · Def +2 · Res −2",
+     "ranks": "Axe D",
+     "skills": "[Seal Resistance](db:skills/skill-seal-resistance), [Shove](db:skills/skill-shove) (Conquest), [Vantage](db:skills/skill-vantage) (Revelation)",
+     "gear": "**Opening, Revelation:** [Brass Club](db:items/item-brass-club), [Throwing Club](db:items/item-throwing-club). **Birthright:** [Brass Club](db:items/item-brass-club). **Conquest:** [Steel Club](db:items/item-steel-club), [Throwing Club](db:items/item-throwing-club)"
+    }
+   }
+  },
+  {
+   "id": "unit-sakura",
+   "name": "Sakura",
+   "firstSeen": "002-opening-2",
+   "joins": "**Opening:** [Chapter 5](db:maps/map-chapter-5). From the start. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Stays with you. **Revelation:** [Chapter 8](db:maps/map-revelation-chapter-8). Automatically",
+   "cls": "**Opening, Birthright:** [Shrine Maiden](db:classes/class-shrine-maiden) Lv 1. **Revelation:** [Shrine Maiden](db:classes/class-shrine-maiden) Lv 4",
+   "bases": "**Opening, Birthright:** HP 16 · Str 3 · Mag 6 · Skl 5 · Spd 7 · Lck 9 · Def 5 · Res 7. **Revelation:** HP 19 · Str 4 · Mag 8 · Skl 6 · Spd 10 · Lck 11 · Def 7 · Res 8",
+   "growths": "HP 45% · Str 35% · Mag 60% · Skl 50% · Spd 55% · Lck 70% · Def 30% · Res 40%",
+   "limits": "Mag +2 · Skl −1 · Spd +1 · Def −1",
+   "ranks": "**Opening, Birthright:** Staff E. **Revelation:** Staff D",
+   "skills": "[Miracle](db:skills/skill-miracle)",
+   "personal": "[Quiet Strength](db:skills/skill-quiet-strength): Allies within 2 spaces take 2 less damage",
+   "gear": "[Bloom Festal](db:items/item-bloom-festal)",
+   "classes": "[Shrine Maiden](db:classes/class-shrine-maiden), [Priestess](db:classes/class-priestess). [Heart Seal](db:items/item-heart-seal): [Sky Knight](db:classes/class-sky-knight)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Subaki](db:units/unit-subaki). **Medium:** [Azama](db:units/unit-azama), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Hayato](db:units/unit-hayato), [Kaden](db:units/unit-kaden), [Hinata](db:units/unit-hinata), [Xander](db:units/unit-xander), [Leo](db:units/unit-leo)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Hana](db:units/unit-hana), [Takumi](db:units/unit-takumi), [Ryoma](db:units/unit-ryoma). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Hinoka](db:units/unit-hinoka)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Opening, Birthright:** [Shrine Maiden](db:classes/class-shrine-maiden) Lv 4. **Revelation:** [Shrine Maiden](db:classes/class-shrine-maiden) Lv 6",
+     "bases": "**Opening, Birthright:** HP 19 · Str 4 · Mag 10 · Skl 6 · Spd 10 · Lck 11 · Def 7 · Res 8. **Revelation:** HP 20 · Str 5 · Mag 11 · Skl 7 · Spd 11 · Lck 12 · Def 8 · Res 9",
+     "skills": "[Miracle](db:skills/skill-miracle), [Live to Serve](db:skills/skill-live-to-serve) (Revelation)",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Hana](db:units/unit-hana), [Takumi](db:units/unit-takumi), [Hinoka](db:units/unit-hinoka), [Ryoma](db:units/unit-ryoma). **Medium:** [Elise](db:units/unit-elise), [Camilla](db:units/unit-camilla)"
+    }
+   }
+  },
+  {
+   "id": "unit-azura",
+   "name": "Azura",
+   "firstSeen": "002-opening-2",
+   "joins": "**Opening:** [Chapter 5](db:maps/map-chapter-5). From the start. **Birthright:** [Chapter 6](db:maps/map-birthright-chapter-6). Stays with you. **Conquest:** [Chapter 9](db:maps/map-conquest-chapter-9). From the start. **Revelation:** [Chapter 6](db:maps/map-revelation-chapter-6). Stays with you",
+   "cls": "[Songstress](db:classes/class-songstress) Lv 1",
+   "bases": "HP 16 · Str 5 · Mag 2 · Skl 8 · Spd 8 · Lck 6 · Def 4 · Res 7",
+   "growths": "HP 25% · Str 60% · Mag 25% · Skl 80% · Spd 80% · Lck 60% · Def 15% · Res 35%",
+   "limits": "Skl +1 · Spd +3 · Def −3",
+   "ranks": "Lance E",
+   "skills": "[Luck +4](db:skills/skill-luck-plus-4)",
+   "personal": "[Healing Descant](db:skills/skill-healing-descant): Allies within 2 spaces heal 10% of maximum HP at the start of the turn",
+   "gear": "**Opening:** [Brass Naginata](db:items/item-brass-naginata). **Birthright:** [Bronze Lance](db:items/item-bronze-lance). **Conquest:** [Vulnerary](db:items/item-vulnerary), [Chest Key](db:items/item-chest-key). **Revelation:** [Bronze Lance](db:items/item-bronze-lance), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Songstress](db:classes/class-songstress). [Heart Seal](db:items/item-heart-seal): [Sky Knight](db:classes/class-sky-knight)",
+   "partners": "**Medium:** [Azama](db:units/unit-azama), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma), [Leo](db:units/unit-leo)",
+   "friends": "**Medium:** [Elise](db:units/unit-elise), [Sakura](db:units/unit-sakura), [Hinoka](db:units/unit-hinoka)",
+   "family": "Child: :spoiler[[Shigure](db:units/unit-shigure)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "**Opening:** [Cherished Lance](db:items/item-cherished-lance). **Birthright:** [Brass Naginata](db:items/item-brass-naginata). **Conquest:** [Vulnerary](db:items/item-vulnerary), [Chest Key](db:items/item-chest-key). **Revelation:** [Cherished Lance](db:items/item-cherished-lance), [Vulnerary](db:items/item-vulnerary)",
+     "friends": "**Fast:** [Sakura](db:units/unit-sakura). **Medium:** [Elise](db:units/unit-elise), [Hinoka](db:units/unit-hinoka), [Camilla](db:units/unit-camilla), [Shura](db:units/unit-shura)"
+    }
+   }
+  },
+  {
+   "id": "unit-hana",
+   "name": "Hana",
+   "firstSeen": "004-birthright-chapter-7",
+   "joins": "**Birthright:** [Chapter 7](db:maps/map-birthright-chapter-7). From the start. **Revelation:** [Chapter 8](db:maps/map-revelation-chapter-8). Automatically",
+   "cls": "[Samurai](db:classes/class-samurai) Lv 4",
+   "bases": "HP 20 · Str 7 · Mag 0 · Skl 9 · Spd 11 · Lck 5 · Def 6 · Res 9",
+   "growths": "HP 35% · Str 65% · Mag 10% · Skl 60% · Spd 75% · Lck 40% · Def 20% · Res 40%",
+   "limits": "Str +1 · Skl +1 · Spd +2 · Lck −1 · Def −3 · Res +1",
+   "ranks": "Sword D",
+   "skills": "[Duelist's Blow](db:skills/skill-duelists-blow)",
+   "personal": "[Fearsome Blow](db:skills/skill-fearsome-blow): Enemies next to this unit lose 20% of maximum HP (after starting a fight and killing the enemy)",
+   "gear": "[Iron Katana](db:items/item-iron-katana)",
+   "classes": "[Samurai](db:classes/class-samurai), [Swordmaster](db:classes/class-swordmaster). [Heart Seal](db:items/item-heart-seal): [Shrine Maiden](db:classes/class-shrine-maiden)",
+   "partners": "**Fast:** [Subaki](db:units/unit-subaki). **Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Kaden](db:units/unit-kaden), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma)",
+   "friends": "**Fast:** [Sakura](db:units/unit-sakura). **Medium:** [Corrin](db:units/unit-corrin) (f), [Effie](db:units/unit-effie), [Setsuna](db:units/unit-setsuna), [Felicia](db:units/unit-felicia)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Samurai](db:classes/class-samurai) Lv 4. **Revelation:** [Samurai](db:classes/class-samurai) Lv 7",
+     "bases": "**Birthright:** HP 21 · Str 7 · Mag 0 · Skl 9 · Spd 11 · Lck 5 · Def 7 · Res 9. **Revelation:** HP 22 · Str 13 · Mag 0 · Skl 13 · Spd 16 · Lck 6 · Def 7 · Res 10",
+     "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Death Blow](db:skills/skill-death-blow) (Revelation)",
+     "gear": "**Birthright:** [Iron Katana](db:items/item-iron-katana), [Kodachi](db:items/item-kodachi). **Revelation:** [Iron Katana](db:items/item-iron-katana)"
+    }
+   }
+  },
+  {
+   "id": "unit-subaki",
+   "name": "Subaki",
+   "firstSeen": "004-birthright-chapter-7",
+   "joins": "**Birthright:** [Chapter 7](db:maps/map-birthright-chapter-7). From the start. **Revelation:** [Chapter 8](db:maps/map-revelation-chapter-8). Automatically",
+   "cls": "[Sky Knight](db:classes/class-sky-knight) Lv 5",
+   "bases": "HP 22 · Str 8 · Mag 0 · Skl 13 · Spd 10 · Lck 7 · Def 9 · Res 10",
+   "growths": "HP 55% · Str 40% · Mag 20% · Skl 60% · Spd 35% · Lck 45% · Def 45% · Res 25%",
+   "limits": "Str −1 · Skl +2 · Spd −2 · Lck −1 · Def +3 · Res −1",
+   "ranks": "Lance D",
+   "skills": "[Darting Blow](db:skills/skill-darting-blow)",
+   "personal": "[Perfectionist](db:skills/skill-perfectionist): Hit and Avoid rise by 15 (at full HP)",
+   "gear": "[Iron Naginata](db:items/item-iron-naginata)",
+   "classes": "[Sky Knight](db:classes/class-sky-knight), [Falcon Knight](db:classes/class-falcon-knight). [Heart Seal](db:items/item-heart-seal): [Samurai](db:classes/class-samurai)",
+   "partners": "**Fast:** [Hana](db:units/unit-hana), [Sakura](db:units/unit-sakura). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Saizo](db:units/unit-saizo), [Niles](db:units/unit-niles), [Hinata](db:units/unit-hinata)",
+   "family": "Child: :spoiler[[Caeldori](db:units/unit-caeldori)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Sky Knight](db:classes/class-sky-knight) Lv 5. **Revelation:** [Sky Knight](db:classes/class-sky-knight) Lv 8",
+     "bases": "**Birthright:** HP 22 · Str 8 · Mag 0 · Skl 13 · Spd 12 · Lck 7 · Def 9 · Res 10. **Revelation:** HP 24 · Str 11 · Mag 1 · Skl 15 · Spd 13 · Lck 8 · Def 12 · Res 11",
+     "growths": "HP 55% · Str 50% · Mag 25% · Skl 60% · Spd 35% · Lck 45% · Def 50% · Res 25%",
+     "skills": "[Darting Blow](db:skills/skill-darting-blow), [Rend Heaven](db:skills/skill-rend-heaven) (Revelation)"
+    }
+   }
+  },
+  {
+   "id": "unit-silas",
+   "name": "Silas",
+   "firstSeen": "004-birthright-chapter-7",
+   "joins": "**Birthright:** [Chapter 7](db:maps/map-birthright-chapter-7). Automatically at the end. **Conquest:** [Chapter 7](db:maps/map-conquest-chapter-7). Turn 3. **Revelation:** [Chapter 14](db:maps/map-revelation-chapter-14). Beat him, then he joins at the end",
+   "cls": "**Birthright, Conquest:** [Cavalier](db:classes/class-cavalier) Lv 6. **Revelation:** [Cavalier](db:classes/class-cavalier) Lv 18",
+   "bases": "**Birthright, Conquest:** HP 22 · Str 11 · Mag 0 · Skl 9 · Spd 8 · Lck 7 · Def 10 · Res 5. **Revelation:** HP 39 · Str 19 · Mag 3 · Skl 16 · Spd 12 · Lck 11 · Def 19 · Res 14",
+   "growths": "HP 50% · Str 60% · Mag 5% · Skl 60% · Spd 50% · Lck 55% · Def 50% · Res 30%",
+   "limits": "Str +1 · Skl +2 · Lck −1 · Res −1",
+   "ranks": "**Birthright:** Sword C, Lance D. **Conquest:** Sword D, Lance E. **Revelation:** Sword B, Lance B",
+   "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter) (Revelation)",
+   "personal": "[Vow of Friendship](db:skills/skill-vow-of-friendship): Deals 3 more damage and takes 3 less (while Corrin has half HP or less)",
+   "gear": "**Birthright:** [Steel Sword](db:items/item-steel-sword), [Javelin](db:items/item-javelin). **Conquest:** [Iron Sword](db:items/item-iron-sword), [Bronze Lance](db:items/item-bronze-lance). **Revelation:** [Javelin](db:items/item-javelin)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Paladin](db:classes/class-paladin). [Heart Seal](db:items/item-heart-seal): [Mercenary](db:classes/class-mercenary)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Ryoma](db:units/unit-ryoma)",
+   "family": "Child: :spoiler[[Sophie](db:units/unit-sophie)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "**Birthright, Conquest:** HP 22 · Str 11 · Mag 0 · Skl 9 · Spd 8 · Lck 7 · Def 10 · Res 5. **Revelation:** HP 32 · Str 19 · Mag 3 · Skl 16 · Spd 15 · Lck 11 · Def 19 · Res 14",
+     "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter) (Revelation), [Inspiration](db:skills/skill-inspiration) (Revelation)",
+     "gear": "**Birthright:** [Steel Sword](db:items/item-steel-sword), [Javelin](db:items/item-javelin). **Conquest:** [Iron Sword](db:items/item-iron-sword), [Bronze Lance](db:items/item-bronze-lance). **Revelation:** [Silver Sword](db:items/item-silver-sword), [Javelin](db:items/item-javelin)",
+     "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena), [Scarlet](db:units/unit-scarlet)",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m). **Medium:** [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Ryoma](db:units/unit-ryoma), [Xander](db:units/unit-xander)"
+    }
+   }
+  },
+  {
+   "id": "unit-saizo",
+   "name": "Saizo",
+   "firstSeen": "004-birthright-chapter-7",
+   "joins": "**Birthright:** [Chapter 7](db:maps/map-birthright-chapter-7). Automatically at the end. **Revelation:** [Chapter 11](db:maps/map-revelation-chapter-11). Corrin talks to him. Can be missed",
+   "cls": "**Birthright:** [Ninja](db:classes/class-ninja) Lv 7. **Revelation:** [Ninja](db:classes/class-ninja) Lv 9",
+   "bases": "**Birthright:** HP 23 · Str 11 · Mag 3 · Skl 14 · Spd 11 · Lck 9 · Def 9 · Res 7. **Revelation:** HP 23 · Str 11 · Mag 3 · Skl 15 · Spd 12 · Lck 9 · Def 9 · Res 8",
+   "growths": "HP 45% · Str 55% · Mag 45% · Skl 80% · Spd 50% · Lck 55% · Def 50% · Res 25%",
+   "limits": "Str +1 · Skl +3 · Spd −2 · Def +1 · Res −2",
+   "ranks": "Dagger C",
+   "skills": "[Locktouch](db:skills/skill-locktouch)",
+   "personal": "[Pyrotechnics](db:skills/skill-pyrotechnics): He and every enemy within 2 spaces lose 20% of maximum HP (after starting a fight with half HP or less left)",
+   "gear": "**Birthright:** [Steel Shuriken](db:items/item-steel-shuriken), [Brass Shuriken](db:items/item-brass-shuriken). **Revelation:** [Steel Shuriken](db:items/item-steel-shuriken), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Ninja](db:classes/class-ninja), [Master Ninja](db:classes/class-master-ninja). [Heart Seal](db:items/item-heart-seal): [Samurai](db:classes/class-samurai)",
+   "partners": "**Fast:** [Kagero](db:units/unit-kagero). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Hana](db:units/unit-hana), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "friends": "**Fast:** [Kaze](db:units/unit-kaze), [Ryoma](db:units/unit-ryoma). **Medium:** [Corrin](db:units/unit-corrin) (m), [Subaki](db:units/unit-subaki), [Laslow](db:units/unit-laslow)",
+   "family": "Child: :spoiler[[Asugi](db:units/unit-asugi)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Ninja](db:classes/class-ninja) Lv 7. **Revelation:** [Ninja](db:classes/class-ninja) Lv 11",
+     "bases": "**Birthright:** HP 23 · Str 11 · Mag 3 · Skl 14 · Spd 12 · Lck 9 · Def 9 · Res 7. **Revelation:** HP 25 · Str 13 · Mag 5 · Skl 17 · Spd 13 · Lck 11 · Def 11 · Res 8",
+     "skills": "[Locktouch](db:skills/skill-locktouch), [Poison Strike](db:skills/skill-poison-strike) (Revelation), [Rally Skill](db:skills/skill-rally-skill) (Revelation)"
+    }
+   }
+  },
+  {
+   "id": "unit-orochi",
+   "name": "Orochi",
+   "firstSeen": "004-birthright-chapter-7",
+   "joins": "**Birthright:** [Chapter 7](db:maps/map-birthright-chapter-7). Automatically at the end. **Revelation:** [Chapter 11](db:maps/map-revelation-chapter-11). Joins with Saizo. Can be missed",
+   "cls": "**Birthright:** [Diviner](db:classes/class-diviner) Lv 5. **Revelation:** [Diviner](db:classes/class-diviner) Lv 7",
+   "bases": "**Birthright:** HP 20 · Str 0 · Mag 9 · Skl 11 · Spd 7 · Lck 6 · Def 5 · Res 10. **Revelation:** HP 20 · Str 1 · Mag 10 · Skl 12 · Spd 7 · Lck 6 · Def 5 · Res 10",
+   "growths": "HP 35% · Str 10% · Mag 80% · Skl 60% · Spd 30% · Lck 40% · Def 25% · Res 55%",
+   "limits": "Mag +3 · Skl +2 · Spd −2 · Lck −1 · Def −2 · Res +1",
+   "ranks": "Tome D",
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2)",
+   "personal": "[Capture](db:skills/skill-capture): Can take a beaten enemy prisoner. Needs a Prison in the castle (choose Capture when attacking)",
+   "gear": "**Birthright:** [Rat Spirit](db:items/item-rat-spirit). **Revelation:** [Ox Spirit](db:items/item-ox-spirit), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Diviner](db:classes/class-diviner), [Onmyoji](db:classes/class-onmyoji). [Heart Seal](db:items/item-heart-seal): [Apothecary](db:classes/class-apothecary)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Hinata](db:units/unit-hinata), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma), [Odin](db:units/unit-odin)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Oboro](db:units/unit-oboro), [Kagero](db:units/unit-kagero), [Nyx](db:units/unit-nyx), [Rinkah](db:units/unit-rinkah)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Diviner](db:classes/class-diviner) Lv 5. **Revelation:** [Diviner](db:classes/class-diviner) Lv 10",
+     "bases": "**Birthright:** HP 20 · Str 0 · Mag 10 · Skl 11 · Spd 8 · Lck 8 · Def 5 · Res 10. **Revelation:** HP 22 · Str 1 · Mag 14 · Skl 14 · Spd 9 · Lck 10 · Def 6 · Res 13",
+     "growths": "HP 35% · Str 10% · Mag 80% · Skl 60% · Spd 40% · Lck 50% · Def 25% · Res 55%",
+     "skills": "[Magic +2](db:skills/skill-magic-plus-2), [Future Sight](db:skills/skill-future-sight) (Revelation), [Malefic Aura](db:skills/skill-malefic-aura) (Revelation)",
+     "gear": "**Birthright:** [Rat Spirit](db:items/item-rat-spirit). **Revelation:** [Tiger Spirit](db:items/item-tiger-spirit), [Vulnerary](db:items/item-vulnerary)",
+     "friends": "**Fast:** [Kagero](db:units/unit-kagero). **Medium:** [Corrin](db:units/unit-corrin) (f), [Oboro](db:units/unit-oboro), [Nyx](db:units/unit-nyx), [Rinkah](db:units/unit-rinkah), [Reina](db:units/unit-reina)"
+    }
+   }
+  },
+  {
+   "id": "unit-mozu",
+   "name": "Mozu",
+   "firstSeen": "012-paralogue-1",
+   "joins": "**All campaigns:** [Paralogue 1](db:maps/map-paralogue-1). Corrin talks to her, or she is alive at the end",
+   "cls": "[Villager](db:classes/class-villager) Lv 1",
+   "bases": "HP 16 · Str 6 · Mag 0 · Skl 5 · Spd 7 · Lck 3 · Def 4 · Res 1",
+   "growths": "HP 40% · Str 50% · Mag 5% · Skl 60% · Spd 65% · Lck 65% · Def 45% · Res 30%",
+   "limits": "Skl +1 · Spd +1 · Lck +1 · Res −2",
+   "ranks": "Lance E",
+   "skills": "[Aptitude](db:skills/skill-aptitude)",
+   "personal": "[Forager](db:skills/skill-forager): Heals 20% of maximum HP at the start of the turn (on mountains, woods, wasteland or fields)",
+   "gear": "[Brass Naginata](db:items/item-brass-naginata), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Villager](db:classes/class-villager), [Merchant](db:classes/class-merchant). [Heart Seal](db:items/item-heart-seal): [Archer](db:classes/class-archer)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma), [Leo](db:units/unit-leo)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Nyx](db:units/unit-nyx)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "skills": "[Paragon](db:skills/skill-paragon), [Aptitude](db:skills/skill-aptitude)",
+     "gear": "[Brass Naginata](db:items/item-brass-naginata), [Vulnerary](db:items/item-vulnerary), [Heart Seal](db:items/item-heart-seal)"
+    }
+   }
+  },
+  {
+   "id": "unit-hinoka",
+   "name": "Hinoka",
+   "firstSeen": "013-birthright-chapter-8",
+   "joins": "**Birthright:** [Chapter 8](db:maps/map-birthright-chapter-8). Corrin talks to her, or she is alive at the end. **Revelation:** [Chapter 16](db:maps/map-revelation-chapter-16). From the start",
+   "cls": "**Birthright:** [Sky Knight](db:classes/class-sky-knight) Lv 8. **Revelation:** [Sky Knight](db:classes/class-sky-knight) Lv 17",
+   "bases": "**Birthright:** HP 23 · Str 9 · Mag 4 · Skl 13 · Spd 16 · Lck 12 · Def 9 · Res 15. **Revelation:** HP 24 · Str 14 · Mag 5 · Skl 18 · Spd 23 · Lck 16 · Def 12 · Res 23",
+   "growths": "HP 45% · Str 55% · Mag 15% · Skl 50% · Spd 60% · Lck 60% · Def 35% · Res 60%",
+   "limits": "Str +1 · Mag −1 · Skl −1 · Spd +1 · Def −1 · Res +2",
+   "ranks": "**Birthright:** Lance C. **Revelation:** Lance B",
+   "skills": "[Darting Blow](db:skills/skill-darting-blow), [Camaraderie](db:skills/skill-camaraderie) (Revelation)",
+   "personal": "[Rallying Cry](db:skills/skill-rallying-cry): Allies within 2 spaces deal 2 more damage",
+   "gear": "[Guard Naginata](db:items/item-guard-naginata)",
+   "classes": "[Sky Knight](db:classes/class-sky-knight), [Falcon Knight](db:classes/class-falcon-knight). [Heart Seal](db:items/item-heart-seal): [Spear Fighter](db:classes/class-spear-fighter)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama). **Medium:** [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Hinata](db:units/unit-hinata), [Xander](db:units/unit-xander), [Leo](db:units/unit-leo)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Setsuna](db:units/unit-setsuna), [Ryoma](db:units/unit-ryoma). **Medium:** [Azura](db:units/unit-azura), [Camilla](db:units/unit-camilla), [Sakura](db:units/unit-sakura), [Takumi](db:units/unit-takumi)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Sky Knight](db:classes/class-sky-knight) Lv 8. **Revelation:** [Falcon Knight](db:classes/class-falcon-knight) Lv 3",
+     "bases": "**Birthright:** HP 23 · Str 9 · Mag 4 · Skl 13 · Spd 16 · Lck 12 · Def 9 · Res 15. **Revelation:** HP 31 · Str 19 · Mag 11 · Skl 21 · Spd 27 · Lck 21 · Def 17 · Res 26",
+     "growths": "HP 45% · Str 55% · Mag 20% · Skl 50% · Spd 60% · Lck 60% · Def 35% · Res 60%",
+     "skills": "[Darting Blow](db:skills/skill-darting-blow), [Camaraderie](db:skills/skill-camaraderie) (Revelation), [Sol](db:skills/skill-sol) (Revelation)",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Sakura](db:units/unit-sakura), [Setsuna](db:units/unit-setsuna), [Takumi](db:units/unit-takumi), [Ryoma](db:units/unit-ryoma). **Medium:** [Azura](db:units/unit-azura), [Camilla](db:units/unit-camilla), [Scarlet](db:units/unit-scarlet), [Elise](db:units/unit-elise)"
+    }
+   }
+  },
+  {
+   "id": "unit-azama",
+   "name": "Azama",
+   "firstSeen": "013-birthright-chapter-8",
+   "joins": "**Birthright:** [Chapter 8](db:maps/map-birthright-chapter-8). Automatically if alive at the end. **Revelation:** [Chapter 16](db:maps/map-revelation-chapter-16). From the start",
+   "cls": "**Birthright:** [Monk](db:classes/class-monk) Lv 7. **Revelation:** [Monk](db:classes/class-monk) Lv 13",
+   "bases": "**Birthright:** HP 24 · Str 9 · Mag 7 · Skl 9 · Spd 10 · Lck 12 · Def 10 · Res 8. **Revelation:** HP 28 · Str 10 · Mag 8 · Skl 11 · Spd 13 · Lck 16 · Def 14 · Res 10",
+   "growths": "HP 55% · Str 55% · Mag 30% · Skl 50% · Spd 60% · Lck 55% · Def 40% · Res 40%",
+   "limits": "Str +2 · Mag −3 · Spd +1 · Def +1",
+   "ranks": "Staff D",
+   "skills": "[Miracle](db:skills/skill-miracle), [Rally Luck](db:skills/skill-rally-luck) (Revelation)",
+   "personal": "[Divine Retribution](db:skills/skill-divine-retribution): An enemy that hits from the next space takes half the damage it deals (with no weapon equipped)",
+   "gear": "**Birthright:** [Sun Festal](db:items/item-sun-festal). **Revelation:** [Bloom Festal](db:items/item-bloom-festal), [Sun Festal](db:items/item-sun-festal)",
+   "classes": "[Monk](db:classes/class-monk), [Great Master](db:classes/class-great-master). [Heart Seal](db:items/item-heart-seal): [Apothecary](db:classes/class-apothecary)",
+   "partners": "**Fast:** [Setsuna](db:units/unit-setsuna), [Hinoka](db:units/unit-hinoka). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Sakura](db:units/unit-sakura), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur)",
+   "family": "Child: :spoiler[[Mitama](db:units/unit-mitama)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Monk](db:classes/class-monk) Lv 7. **Revelation:** [Great Master](db:classes/class-great-master) Lv 1",
+     "bases": "**Birthright:** HP 24 · Str 9 · Mag 9 · Skl 9 · Spd 10 · Lck 12 · Def 10 · Res 8. **Revelation:** HP 34 · Str 22 · Mag 13 · Skl 16 · Spd 21 · Lck 21 · Def 19 · Res 15",
+     "skills": "[Miracle](db:skills/skill-miracle), [Rally Luck](db:skills/skill-rally-luck) (Revelation), [Counter](db:skills/skill-counter) (Revelation)",
+     "gear": "**Birthright:** [Sun Festal](db:items/item-sun-festal). **Revelation:** [Iron Naginata](db:items/item-iron-naginata), [Bloom Festal](db:items/item-bloom-festal), [Sun Festal](db:items/item-sun-festal)"
+    }
+   }
+  },
+  {
+   "id": "unit-setsuna",
+   "name": "Setsuna",
+   "firstSeen": "013-birthright-chapter-8",
+   "joins": "**Birthright:** [Chapter 8](db:maps/map-birthright-chapter-8). Automatically if alive at the end. **Revelation:** [Chapter 16](db:maps/map-revelation-chapter-16). From the start",
+   "cls": "**Birthright:** [Archer](db:classes/class-archer) Lv 3. **Revelation:** [Archer](db:classes/class-archer) Lv 11",
+   "bases": "**Birthright:** HP 19 · Str 8 · Mag 0 · Skl 9 · Spd 10 · Lck 6 · Def 5 · Res 3. **Revelation:** HP 25 · Str 12 · Mag 0 · Skl 15 · Spd 17 · Lck 11 · Def 8 · Res 10",
+   "growths": "HP 40% · Str 35% · Mag 0% · Skl 45% · Spd 75% · Lck 35% · Def 25% · Res 40%",
+   "limits": "Skl +1 · Spd +3 · Lck −1 · Def −1 · Res −1",
+   "ranks": "Bow D",
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2), [Quick Draw](db:skills/skill-quick-draw) (Revelation)",
+   "personal": "[Optimistic](db:skills/skill-optimistic): Heals half as much again (when healed with a staff or rod)",
+   "gear": "**Birthright:** [Iron Yumi](db:items/item-iron-yumi). **Revelation:** [Steel Yumi](db:items/item-steel-yumi)",
+   "classes": "[Archer](db:classes/class-archer), [Sniper](db:classes/class-sniper). [Heart Seal](db:items/item-heart-seal): [Ninja](db:classes/class-ninja)",
+   "partners": "**Fast:** [Azama](db:units/unit-azama). **Medium:** [Corrin](db:units/unit-corrin) (m), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Ryoma](db:units/unit-ryoma)",
+   "friends": "**Fast:** [Hinoka](db:units/unit-hinoka). **Medium:** [Corrin](db:units/unit-corrin) (f), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Selena](db:units/unit-selena)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Archer](db:classes/class-archer) Lv 6. **Revelation:** [Sniper](db:classes/class-sniper) Lv 1",
+     "bases": "**Birthright:** HP 23 · Str 10 · Mag 0 · Skl 12 · Spd 14 · Lck 7 · Def 5 · Res 7. **Revelation:** HP 30 · Str 19 · Mag 0 · Skl 20 · Spd 26 · Lck 13 · Def 11 · Res 16",
+     "growths": "HP 50% · Str 50% · Mag 0% · Skl 45% · Spd 75% · Lck 35% · Def 25% · Res 55%",
+     "skills": "[Skill +2](db:skills/skill-skill-plus-2), [Quick Draw](db:skills/skill-quick-draw) (Revelation), [Seal Strength](db:skills/skill-seal-strength) (Revelation)"
+    }
+   }
+  },
+  {
+   "id": "unit-hayato",
+   "name": "Hayato",
+   "firstSeen": "013-birthright-chapter-8",
+   "joins": "**Birthright:** [Chapter 8](db:maps/map-birthright-chapter-8). Automatically at the end. **Revelation:** [Chapter 9](db:maps/map-revelation-chapter-9). Automatically",
+   "cls": "**Birthright:** [Diviner](db:classes/class-diviner) Lv 1. **Revelation:** [Diviner](db:classes/class-diviner) Lv 9",
+   "bases": "**Birthright:** HP 16 · Str 1 · Mag 4 · Skl 5 · Spd 7 · Lck 8 · Def 4 · Res 5. **Revelation:** HP 22 · Str 2 · Mag 9 · Skl 9 · Spd 13 · Lck 11 · Def 5 · Res 7",
+   "growths": "HP 50% · Str 35% · Mag 55% · Skl 40% · Spd 60% · Lck 65% · Def 40% · Res 30%",
+   "limits": "Mag +1 · Skl −1 · Spd +2 · Lck +1 · Def −1 · Res −1",
+   "ranks": "Tome E",
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2)",
+   "personal": "[Pride](db:skills/skill-pride): Deals 4 more damage (against a foe of the same or a higher level; a promoted class counts as 20 levels more)",
+   "gear": "[Ox Spirit](db:items/item-ox-spirit)",
+   "classes": "[Diviner](db:classes/class-diviner), [Onmyoji](db:classes/class-onmyoji). [Heart Seal](db:items/item-heart-seal): [Oni Savage](db:classes/class-oni-savage)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Sakura](db:units/unit-sakura), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Kaden](db:units/unit-kaden), [Fuga](db:units/unit-fuga), [Benny](db:units/unit-benny)",
+   "family": "Child: :spoiler[[Rhajat](db:units/unit-rhajat)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "[Diviner](db:classes/class-diviner) Lv 9",
+     "bases": "HP 22 · Str 2 · Mag 9 · Skl 9 · Spd 13 · Lck 11 · Def 5 · Res 7",
+     "ranks": "Tome D",
+     "friends": "**Fast:** [Fuga](db:units/unit-fuga). **Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Kaden](db:units/unit-kaden), [Benny](db:units/unit-benny)"
+    }
+   }
+  },
+  {
+   "id": "unit-oboro",
+   "name": "Oboro",
+   "firstSeen": "017-birthright-chapter-9",
+   "joins": "**Birthright:** [Chapter 9](db:maps/map-birthright-chapter-9). Corrin talks to her, or she is alive at the end. **Revelation:** [Chapter 10](db:maps/map-revelation-chapter-10). Automatically",
+   "cls": "[Spear Fighter](db:classes/class-spear-fighter) Lv 10",
+   "bases": "HP 25 · Str 13 · Mag 0 · Skl 11 · Spd 12 · Lck 11 · Def 13 · Res 8",
+   "growths": "HP 45% · Str 55% · Mag 20% · Skl 55% · Spd 55% · Lck 45% · Def 50% · Res 35%",
+   "limits": "Str +1 · Mag −1 · Skl +1 · Spd +1 · Lck −1 · Def +1 · Res −1",
+   "ranks": "Lance C",
+   "skills": "[Seal Defense](db:skills/skill-seal-defense), [Swap](db:skills/skill-swap)",
+   "personal": "[Nohr Enmity](db:skills/skill-nohr-enmity): Deals 3 more damage (against Nohrian enemies)",
+   "gear": "**Birthright:** [Steel Naginata](db:items/item-steel-naginata). **Revelation:** [Iron Naginata](db:items/item-iron-naginata)",
+   "classes": "[Spear Fighter](db:classes/class-spear-fighter), [Spear Master](db:classes/class-spear-master). [Heart Seal](db:items/item-heart-seal): [Apothecary](db:classes/class-apothecary)",
+   "partners": "**Fast:** [Takumi](db:units/unit-takumi), [Hinata](db:units/unit-hinata). **Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Benny](db:units/unit-benny), [Ryoma](db:units/unit-ryoma)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Orochi](db:units/unit-orochi), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "family": "The child belongs to the man she marries"
+  },
+  {
+   "id": "unit-hinata",
+   "name": "Hinata",
+   "firstSeen": "017-birthright-chapter-9",
+   "joins": "**Birthright:** [Chapter 9](db:maps/map-birthright-chapter-9). Corrin talks to him, or he is alive at the end. **Revelation:** [Chapter 10](db:maps/map-revelation-chapter-10). Automatically",
+   "cls": "[Samurai](db:classes/class-samurai) Lv 10",
+   "bases": "HP 26 · Str 11 · Mag 0 · Skl 9 · Spd 14 · Lck 10 · Def 12 · Res 4",
+   "growths": "HP 65% · Str 45% · Mag 0% · Skl 40% · Spd 35% · Lck 60% · Def 45% · Res 25%",
+   "limits": "Str +1 · Skl −1 · Spd −2 · Def +2",
+   "ranks": "Sword C",
+   "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Vantage](db:skills/skill-vantage)",
+   "personal": "[Triple Threat](db:skills/skill-triple-threat): The enemy takes half the damage of its own hit (when a sword, lance or axe hit leaves the unit at half HP or less)",
+   "gear": "**Birthright:** [Steel Katana](db:items/item-steel-katana). **Revelation:** [Iron Katana](db:items/item-iron-katana)",
+   "classes": "[Samurai](db:classes/class-samurai), [Swordmaster](db:classes/class-swordmaster). [Heart Seal](db:items/item-heart-seal): [Oni Savage](db:classes/class-oni-savage)",
+   "partners": "**Fast:** [Oboro](db:units/unit-oboro). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Sakura](db:units/unit-sakura), [Setsuna](db:units/unit-setsuna), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena), [Peri](db:units/unit-peri)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Takumi](db:units/unit-takumi), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden)",
+   "family": "Child: :spoiler[[Hisame](db:units/unit-hisame)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 26 · Str 13 · Mag 0 · Skl 12 · Spd 14 · Lck 10 · Def 12 · Res 4",
+     "growths": "HP 65% · Str 55% · Mag 0% · Skl 40% · Spd 35% · Lck 60% · Def 45% · Res 25%",
+     "friends": "**Fast:** [Takumi](db:units/unit-takumi). **Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden)"
+    }
+   }
+  },
+  {
+   "id": "unit-anna",
+   "name": "Anna",
+   "firstSeen": "018-anna-on-the-run",
+   "joins": "**All campaigns:** [Anna on the Run](db:maps/map-anna-on-the-run). First clear of this paid map with Anna alive",
+   "cls": "[Outlaw](db:classes/class-outlaw) Lv 10",
+   "bases": "HP 23 · Str 9 · Mag 11 · Skl 10 · Spd 14 · Lck 15 · Def 6 · Res 15",
+   "growths": "HP 35% · Str 40% · Mag 60% · Skl 40% · Spd 60% · Lck 70% · Def 20% · Res 65%",
+   "limits": "Str −1 · Mag +1 · Spd −1 · Lck +2 · Def −2 · Res +2",
+   "ranks": "Bow C",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1)",
+   "personal": "[Make a Killing](db:skills/skill-make-a-killing): Hands you gold (Luck, in %, after starting a fight and killing the enemy)",
+   "classes": "[Outlaw](db:classes/class-outlaw), [Adventurer](db:classes/class-adventurer). [Heart Seal](db:items/item-heart-seal): [Troubadour](db:classes/class-troubadour), [Apothecary](db:classes/class-apothecary)",
+   "partners": "Unclear: sources differ on whether a male Corrin can marry her",
+   "friends": "[Corrin](db:units/unit-corrin) only",
+   "family": "No child"
+  },
+  {
+   "id": "unit-takumi",
+   "name": "Takumi",
+   "firstSeen": "019-birthright-chapter-10",
+   "joins": "**Birthright:** [Chapter 10](db:maps/map-birthright-chapter-10). Azura talks to him, or automatically at the end. **Revelation:** [Chapter 10](db:maps/map-revelation-chapter-10). Automatically",
+   "cls": "[Archer](db:classes/class-archer) Lv 11",
+   "bases": "HP 26 · Str 13 · Mag 0 · Skl 17 · Spd 11 · Lck 13 · Def 10 · Res 4",
+   "growths": "HP 60% · Str 50% · Mag 0% · Skl 75% · Spd 55% · Lck 50% · Def 45% · Res 20%",
+   "limits": "Str +1 · Skl +3 · Spd −2 · Lck +1 · Res −2",
+   "ranks": "Bow C",
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2), [Quick Draw](db:skills/skill-quick-draw)",
+   "personal": "[Competitive](db:skills/skill-competitive): Critical rate rises by 10, deals 3 more damage and takes 1 less (when supported by someone of the same or a higher level)",
+   "gear": "**Birthright:** [Fujin Yumi](db:items/item-fujin-yumi). **Revelation:** [Fujin Yumi](db:items/item-fujin-yumi), [Iron Yumi](db:items/item-iron-yumi)",
+   "classes": "[Archer](db:classes/class-archer), [Sniper](db:classes/class-sniper). [Heart Seal](db:items/item-heart-seal): [Spear Fighter](db:classes/class-spear-fighter)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Oboro](db:units/unit-oboro). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Setsuna](db:units/unit-setsuna), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Sakura](db:units/unit-sakura), [Ryoma](db:units/unit-ryoma). **Medium:** [Jakob](db:units/unit-jakob), [Hinata](db:units/unit-hinata), [Hinoka](db:units/unit-hinoka), [Leo](db:units/unit-leo)",
+   "family": "Child: :spoiler[[Kiragi](db:units/unit-kiragi)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 26 · Str 13 · Mag 0 · Skl 17 · Spd 13 · Lck 13 · Def 10 · Res 4",
+     "growths": "HP 60% · Str 60% · Mag 0% · Skl 75% · Spd 55% · Lck 50% · Def 45% · Res 20%",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Sakura](db:units/unit-sakura), [Hinata](db:units/unit-hinata), [Hinoka](db:units/unit-hinoka), [Ryoma](db:units/unit-ryoma). **Medium:** [Jakob](db:units/unit-jakob), [Leo](db:units/unit-leo), [Xander](db:units/unit-xander)"
+    }
+   }
+  },
+  {
+   "id": "unit-kagero",
+   "name": "Kagero",
+   "firstSeen": "019-birthright-chapter-10",
+   "joins": "**Birthright:** [Chapter 10](db:maps/map-birthright-chapter-10). Automatically at the end. **Revelation:** [Chapter 11](db:maps/map-revelation-chapter-11). Automatically",
+   "cls": "[Ninja](db:classes/class-ninja) Lv 10",
+   "bases": "HP 22 · Str 15 · Mag 0 · Skl 10 · Spd 12 · Lck 7 · Def 9 · Res 10",
+   "growths": "HP 35% · Str 70% · Mag 0% · Skl 40% · Spd 70% · Lck 30% · Def 30% · Res 55%",
+   "limits": "Str +3 · Skl −1 · Spd −1 · Def −1 · Res +1",
+   "ranks": "Dagger C",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Poison Strike](db:skills/skill-poison-strike)",
+   "personal": "[Shuriken Mastery](db:skills/skill-shuriken-mastery): The attacker takes half the damage and the same stat losses (when hit by a dagger or shuriken)",
+   "gear": "[Sting Shuriken](db:items/item-sting-shuriken), [Energy Drop](db:items/item-energy-drop)",
+   "classes": "[Ninja](db:classes/class-ninja), [Master Ninja](db:classes/class-master-ninja). [Heart Seal](db:items/item-heart-seal): [Diviner](db:classes/class-diviner)",
+   "partners": "**Fast:** [Saizo](db:units/unit-saizo), [Ryoma](db:units/unit-ryoma). **Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Takumi](db:units/unit-takumi), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Orochi](db:units/unit-orochi), [Setsuna](db:units/unit-setsuna), [Peri](db:units/unit-peri), [Rinkah](db:units/unit-rinkah)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Ninja](db:classes/class-ninja) Lv 10. **Revelation:** [Ninja](db:classes/class-ninja) Lv 12",
+     "bases": "**Birthright:** HP 22 · Str 15 · Mag 0 · Skl 10 · Spd 14 · Lck 7 · Def 9 · Res 10. **Revelation:** HP 23 · Str 16 · Mag 0 · Skl 11 · Spd 15 · Lck 8 · Def 10 · Res 11",
+     "skills": "[Locktouch](db:skills/skill-locktouch), [Poison Strike](db:skills/skill-poison-strike), [Lunge](db:skills/skill-lunge) (Revelation)",
+     "friends": "**Fast:** [Orochi](db:units/unit-orochi). **Medium:** [Corrin](db:units/unit-corrin) (f), [Setsuna](db:units/unit-setsuna), [Peri](db:units/unit-peri), [Rinkah](db:units/unit-rinkah)"
+    }
+   }
+  },
+  {
+   "id": "unit-kana",
+   "name": "Kana",
+   "firstSeen": "026-paralogue-2",
+   "joins": "[Paralogue 2](db:maps/map-paralogue-2), opened by the marriage of [Corrin](db:units/unit-corrin). All campaigns",
+   "cls": "[Nohr Prince](db:classes/class-nohr-princess-prince) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 24 · Str 10 · Mag 9 · Skl 12 · Spd 13 · Lck 11 · Def 10 · Res 7 before the parents' share",
+   "growths": "HP 45% · Str 50% · Mag 40% · Skl 50% · Spd 55% · Lck 55% · Def 35% · Res 30% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Sword D, Stone D",
+   "skills": "[Nobility](db:skills/skill-nobility), [Dragon Fang](db:skills/skill-dragon-fang)",
+   "personal": "[Draconic Heir](db:skills/skill-draconic-heir): Heals 15% of maximum HP at the start of the turn (with a Dragonstone equipped)",
+   "gear": "[Dragonstone](db:items/item-dragonstone)",
+   "classes": "[Nohr Prince](db:classes/class-nohr-princess-prince), [Nohr Noble](db:classes/class-nohr-noble), plus one class line from each parent",
+   "partners": "**Medium:** [Ignatius](db:units/unit-ignatius), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "Nobody",
+   "family": "Child of [Corrin](db:units/unit-corrin). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 24 · Str 10 · Mag 11 · Skl 12 · Spd 13 · Lck 11 · Def 10 · Res 8 before the parents' share",
+     "growths": "HP 45% · Str 50% · Mag 40% · Skl 50% · Spd 55% · Lck 55% · Def 45% · Res 35% with the first class; the parents change it"
+    }
+   }
+  },
+  {
+   "id": "unit-lloyd",
+   "name": "Lloyd",
+   "firstSeen": "026-paralogue-2",
+   "joins": "Capture in [Paralogue 2](db:maps/map-paralogue-2) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Berserker](db:classes/class-berserker) Lv 1",
+   "bases": "HP 38 · Str 23 · Mag 0 · Skl 16 · Spd 18 · Lck 3 · Def 14 · Res 5",
+   "growths": "HP 115% · Str 85% · Mag 5% · Skl 50% · Spd 45% · Lck 35% · Def 15% · Res 10%",
+   "limits": "Str +2 · Mag −1 · Skl +2 · Spd −3",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[HP +5](db:skills/skill-hp-plus-5), [Gamble](db:skills/skill-gamble)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Berserker](db:classes/class-berserker), [Fighter](db:classes/class-fighter)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "skills": "[Armored Blow](db:skills/skill-armored-blow), [Warding Blow](db:skills/skill-warding-blow)"
+    }
+   }
+  },
+  {
+   "id": "unit-llewelyn",
+   "name": "Llewelyn",
+   "firstSeen": "026-paralogue-2",
+   "joins": "Capture in [Paralogue 2](db:maps/map-paralogue-2) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Berserker](db:classes/class-berserker) Lv 1",
+   "bases": "HP 38 · Str 23 · Mag 0 · Skl 16 · Spd 18 · Lck 3 · Def 14 · Res 5",
+   "growths": "HP 115% · Str 70% · Mag 5% · Skl 40% · Spd 60% · Lck 35% · Def 25% · Res 5%",
+   "limits": "Str +1 · Mag −1 · Skl −3 · Spd +2 · Def +3 · Res −2",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[HP +5](db:skills/skill-hp-plus-5), [Gamble](db:skills/skill-gamble)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Berserker](db:classes/class-berserker), [Fighter](db:classes/class-fighter)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "skills": "[Counter](db:skills/skill-counter), [Countermagic](db:skills/skill-countermagic)"
+    }
+   }
+  },
+  {
+   "id": "unit-dwyer",
+   "name": "Dwyer",
+   "firstSeen": "027-paralogue-4",
+   "joins": "[Paralogue 4](db:maps/map-paralogue-4), opened by the marriage of [Jakob](db:units/unit-jakob). All campaigns",
+   "cls": "[Troubadour](db:classes/class-troubadour) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 7 · Mag 10 · Skl 9 · Spd 11 · Lck 8 · Def 7 · Res 11 before the parents' share",
+   "growths": "HP 45% · Str 45% · Mag 40% · Skl 40% · Spd 40% · Lck 45% · Def 30% · Res 50% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Staff D",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Gentilhomme](db:skills/skill-gentilhomme)",
+   "personal": "[Born Steward](db:skills/skill-born-steward): Hit and Avoid rise by 20, deals 2 more damage and takes 2 less (in battles at the castle)",
+   "gear": "[Mend](db:items/item-mend), [Sun Festal](db:items/item-sun-festal), [Physic](db:items/item-physic)",
+   "classes": "[Troubadour](db:classes/class-troubadour), [Butler](db:classes/class-butler), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Percy](db:units/unit-percy)",
+   "family": "Child of [Jakob](db:units/unit-jakob). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 23 · Str 7 · Mag 11 · Skl 9 · Spd 11 · Lck 8 · Def 7 · Res 11 before the parents' share"
+    }
+   }
+  },
+  {
+   "id": "unit-reina",
+   "name": "Reina",
+   "firstSeen": "028-birthright-chapter-11",
+   "joins": "**Birthright:** [Chapter 11](db:maps/map-birthright-chapter-11). Corrin talks to her, or she is alive at the end. **Revelation:** [Chapter 11](db:maps/map-revelation-chapter-11). Joins with Saizo. Can be missed",
+   "cls": "[Kinshi Knight](db:classes/class-kinshi-knight) Lv 1",
+   "bases": "HP 28 · Str 18 · Mag 4 · Skl 16 · Spd 21 · Lck 15 · Def 10 · Res 13",
+   "growths": "HP 40% · Str 50% · Mag 5% · Skl 35% · Spd 60% · Lck 25% · Def 20% · Res 25%",
+   "limits": "Str +2 · Spd +2 · Lck −1 · Def −2 · Res −1",
+   "ranks": "Lance C, Bow D",
+   "skills": "[Darting Blow](db:skills/skill-darting-blow), [Camaraderie](db:skills/skill-camaraderie)",
+   "personal": "[Morbid Celebration](db:skills/skill-morbid-celebration): Heals 20% of maximum HP (after starting a fight and killing the enemy)",
+   "gear": "**Birthright:** [Iron Yumi](db:items/item-iron-yumi), [Steel Naginata](db:items/item-steel-naginata). **Revelation:** [Iron Naginata](db:items/item-iron-naginata), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Kinshi Knight](db:classes/class-kinshi-knight), [Sky Knight](db:classes/class-sky-knight). [Heart Seal](db:items/item-heart-seal): [Diviner](db:classes/class-diviner), [Ninja](db:classes/class-ninja)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 28 · Str 17 · Mag 4 · Skl 14 · Spd 20 · Lck 15 · Def 10 · Res 13",
+     "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Orochi](db:units/unit-orochi)"
+    }
+   }
+  },
+  {
+   "id": "unit-shigure",
+   "name": "Shigure",
+   "firstSeen": "034-paralogue-3",
+   "joins": "[Paralogue 3](db:maps/map-paralogue-3), opened by the marriage of [Azura](db:units/unit-azura). All campaigns",
+   "cls": "[Sky Knight](db:classes/class-sky-knight) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 25 · Str 9 · Mag 1 · Skl 12 · Spd 14 · Lck 9 · Def 10 · Res 13 before the parents' share",
+   "growths": "HP 35% · Str 55% · Mag 5% · Skl 55% · Spd 50% · Lck 45% · Def 35% · Res 45% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Lance D",
+   "skills": "[Darting Blow](db:skills/skill-darting-blow), [Camaraderie](db:skills/skill-camaraderie)",
+   "personal": "[Perfect Pitch](db:skills/skill-perfect-pitch): Rally: allies within 2 spaces with less HP than this unit heal 10% (uses the unit's action)",
+   "gear": "[Iron Naginata](db:items/item-iron-naginata)",
+   "classes": "[Sky Knight](db:classes/class-sky-knight), [Falcon Knight](db:classes/class-falcon-knight), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest)",
+   "family": "Child of [Azura](db:units/unit-azura). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "growths": "HP 35% · Str 55% · Mag 10% · Skl 55% · Spd 50% · Lck 45% · Def 35% · Res 45% with the first class; the parents change it",
+     "gear": "[Iron Naginata](db:items/item-iron-naginata), [Blessed Lance](db:items/item-blessed-lance)",
+     "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Kana](db:units/unit-kana) (m)"
+    }
+   }
+  },
+  {
+   "id": "unit-caeldori",
+   "name": "Caeldori",
+   "firstSeen": "036-paralogue-13",
+   "joins": "[Paralogue 13](db:maps/map-paralogue-13), opened by the marriage of [Subaki](db:units/unit-subaki). Birthright and Revelation",
+   "cls": "[Sky Knight](db:classes/class-sky-knight) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 24 · Str 11 · Mag 3 · Skl 10 · Spd 13 · Lck 13 · Def 7 · Res 12 before the parents' share",
+   "growths": "HP 55% · Str 45% · Mag 15% · Skl 50% · Spd 55% · Lck 65% · Def 35% · Res 40% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Lance D",
+   "skills": "[Darting Blow](db:skills/skill-darting-blow), [Camaraderie](db:skills/skill-camaraderie)",
+   "personal": "[Prodigy](db:skills/skill-prodigy): Deals 4 more damage (against a foe whose Strength or Magic beats the unit's own higher one)",
+   "gear": "[Swordcatcher](db:items/item-swordcatcher), [Iron Naginata](db:items/item-iron-naginata)",
+   "classes": "[Sky Knight](db:classes/class-sky-knight), [Falcon Knight](db:classes/class-falcon-knight), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Rhajat](db:units/unit-rhajat), [Sophie](db:units/unit-sophie), [Mitama](db:units/unit-mitama)",
+   "family": "Child of [Subaki](db:units/unit-subaki). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "growths": "HP 55% · Str 45% · Mag 20% · Skl 50% · Spd 55% · Lck 65% · Def 35% · Res 40% with the first class; the parents change it"
+    }
+   }
+  },
+  {
+   "id": "unit-kaden",
+   "name": "Kaden",
+   "firstSeen": "037-birthright-chapter-12",
+   "joins": "**Birthright:** [Chapter 12](db:maps/map-birthright-chapter-12). From the start. **Revelation:** [Chapter 13](db:maps/map-revelation-chapter-13). From the start",
+   "cls": "[Kitsune](db:classes/class-kitsune) Lv 14",
+   "bases": "HP 30 · Str 15 · Mag 1 · Skl 12 · Spd 19 · Lck 14 · Def 9 · Res 14",
+   "growths": "HP 55% · Str 50% · Mag 10% · Skl 40% · Spd 65% · Lck 60% · Def 35% · Res 60%",
+   "limits": "Str +1 · Skl −3 · Spd +2 · Lck +1 · Def −2 · Res +2",
+   "ranks": "Stone C",
+   "skills": "[Evenhanded](db:skills/skill-evenhanded), [Beastbane](db:skills/skill-beastbane)",
+   "personal": "[Reciprocity](db:skills/skill-reciprocity): The healer regains half of the HP they restore to this unit (when healed with a staff or rod)",
+   "gear": "[Beaststone](db:items/item-beaststone)",
+   "classes": "[Kitsune](db:classes/class-kitsune), [Nine-Tails](db:classes/class-nine-tails). [Heart Seal](db:items/item-heart-seal): [Diviner](db:classes/class-diviner)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Hana](db:units/unit-hana), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Hayato](db:units/unit-hayato), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton)",
+   "family": "Child: :spoiler[[Selkie](db:units/unit-selkie)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "classes": "[Kitsune](db:classes/class-kitsune), [Nine-Tails](db:classes/class-nine-tails). [Heart Seal](db:items/item-heart-seal): [Fighter](db:classes/class-fighter)"
+    }
+   }
+  },
+  {
+   "id": "unit-rhajat",
+   "name": "Rhajat",
+   "firstSeen": "043-paralogue-14",
+   "joins": "[Paralogue 14](db:maps/map-paralogue-14), opened by the marriage of [Hayato](db:units/unit-hayato). Birthright and Revelation",
+   "cls": "[Diviner](db:classes/class-diviner) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 1 · Mag 14 · Skl 5 · Spd 13 · Lck 7 · Def 6 · Res 15 before the parents' share",
+   "growths": "HP 40% · Str 20% · Mag 75% · Skl 20% · Spd 65% · Lck 35% · Def 25% · Res 45% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Tome D",
+   "skills": "[Magic +2](db:skills/skill-magic-plus-2), [Future Sight](db:skills/skill-future-sight)",
+   "personal": "[Vendetta](db:skills/skill-vendetta): Deals 4 more damage (attacking an enemy the unit already fought on this map)",
+   "gear": "[Ox Spirit](db:items/item-ox-spirit)",
+   "classes": "[Diviner](db:classes/class-diviner), [Onmyoji](db:classes/class-onmyoji), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Corrin](db:units/unit-corrin) (m), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Ophelia](db:units/unit-ophelia), [Selkie](db:units/unit-selkie), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama)",
+   "family": "Child of [Hayato](db:units/unit-hayato). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Ox Spirit](db:items/item-ox-spirit), [Dog Spirit](db:items/item-dog-spirit), [Fenrir](db:items/item-fenrir)"
+    }
+   }
+  },
+  {
+   "id": "unit-kiragi",
+   "name": "Kiragi",
+   "firstSeen": "046-paralogue-8",
+   "joins": "[Paralogue 8](db:maps/map-paralogue-8), opened by the marriage of [Takumi](db:units/unit-takumi). Birthright and Revelation",
+   "cls": "[Archer](db:classes/class-archer) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 24 · Str 11 · Mag 0 · Skl 12 · Spd 11 · Lck 10 · Def 8 · Res 2 before the parents' share",
+   "growths": "HP 55% · Str 55% · Mag 0% · Skl 60% · Spd 65% · Lck 50% · Def 50% · Res 15% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Bow D",
+   "skills": "[Skill +2](db:skills/skill-skill-plus-2), [Quick Draw](db:skills/skill-quick-draw)",
+   "personal": "[Optimist](db:skills/skill-optimist): Gains 4 Speed and 8 Luck for one turn (after choosing Wait)",
+   "gear": "[Iron Yumi](db:items/item-iron-yumi), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Archer](db:classes/class-archer), [Sniper](db:classes/class-sniper), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Shiro](db:units/unit-shiro), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest)",
+   "family": "Child of [Takumi](db:units/unit-takumi). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Iron Yumi](db:items/item-iron-yumi), [Mini Bow](db:items/item-mini-bow), [Vulnerary](db:items/item-vulnerary)"
+    }
+   }
+  },
+  {
+   "id": "unit-ryoma",
+   "name": "Ryoma",
+   "firstSeen": "047-birthright-chapter-13",
+   "joins": "**Birthright:** [Chapter 13](db:maps/map-birthright-chapter-13). Automatically at the end. **Revelation:** [Chapter 16](db:maps/map-revelation-chapter-16). From the start",
+   "cls": "[Swordmaster](db:classes/class-swordmaster) Lv 4",
+   "bases": "HP 36 · Str 20 · Mag 2 · Skl 18 · Spd 24 · Lck 20 · Def 16 · Res 13",
+   "growths": "HP 60% · Str 55% · Mag 5% · Skl 65% · Spd 65% · Lck 55% · Def 35% · Res 35%",
+   "limits": "Str +1 · Skl +2 · Spd +1 · Lck +1 · Def −2 · Res −2",
+   "ranks": "Sword B",
+   "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Vantage](db:skills/skill-vantage)",
+   "personal": "[Bushido](db:skills/skill-bushido): Critical rate rises by 10, deals 2 more damage and takes 2 less (when supported by someone of the same or a lower level)",
+   "gear": "**Birthright:** [Raijinto](db:items/item-raijinto), [Sun Festal](db:items/item-sun-festal). **Revelation:** [Raijinto](db:items/item-raijinto), [Master Seal](db:items/item-master-seal)",
+   "classes": "[Swordmaster](db:classes/class-swordmaster), [Samurai](db:classes/class-samurai). [Heart Seal](db:items/item-heart-seal): [Sky Knight](db:classes/class-sky-knight)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Kagero](db:units/unit-kagero). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Setsuna](db:units/unit-setsuna), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Saizo](db:units/unit-saizo), [Sakura](db:units/unit-sakura), [Takumi](db:units/unit-takumi), [Hinoka](db:units/unit-hinoka). **Medium:** [Silas](db:units/unit-silas), [Xander](db:units/unit-xander)",
+   "family": "Child: :spoiler[[Shiro](db:units/unit-shiro)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Swordmaster](db:classes/class-swordmaster) Lv 1. **Revelation:** [Swordmaster](db:classes/class-swordmaster) Lv 4",
+     "bases": "**Birthright:** HP 31 · Str 17 · Mag 2 · Skl 17 · Spd 20 · Lck 16 · Def 13 · Res 10. **Revelation:** HP 34 · Str 19 · Mag 2 · Skl 18 · Spd 24 · Lck 18 · Def 14 · Res 12",
+     "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Vantage](db:skills/skill-vantage), [Shelter](db:skills/skill-shelter) (Revelation)",
+     "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Kagero](db:units/unit-kagero). **Medium:** [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Oboro](db:units/unit-oboro), [Orochi](db:units/unit-orochi), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Setsuna](db:units/unit-setsuna), [Felicia](db:units/unit-felicia), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Scarlet](db:units/unit-scarlet)",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Saizo](db:units/unit-saizo), [Sakura](db:units/unit-sakura), [Takumi](db:units/unit-takumi), [Hinoka](db:units/unit-hinoka). **Medium:** [Silas](db:units/unit-silas), [Xander](db:units/unit-xander), [Kaze](db:units/unit-kaze), [Leo](db:units/unit-leo), [Fuga](db:units/unit-fuga)"
+    }
+   }
+  },
+  {
+   "id": "unit-scarlet",
+   "name": "Scarlet",
+   "firstSeen": "047-birthright-chapter-13",
+   "joins": "**Birthright:** [Chapter 13](db:maps/map-birthright-chapter-13). Automatically at the end. **Revelation:** [Chapter 16](db:maps/map-revelation-chapter-16). From the start. Leaves for good in Chapter 18",
+   "cls": "**Birthright:** [Wyvern Lord](db:classes/class-wyvern-lord) Lv 1. **Revelation:** [Wyvern Lord](db:classes/class-wyvern-lord) Lv 3",
+   "bases": "**Birthright:** HP 30 · Str 23 · Mag 4 · Skl 17 · Spd 19 · Lck 14 · Def 22 · Res 6. **Revelation:** HP 32 · Str 22 · Mag 4 · Skl 18 · Spd 19 · Lck 14 · Def 23 · Res 7",
+   "growths": "HP 40% · Str 60% · Mag 20% · Skl 55% · Spd 60% · Lck 45% · Def 45% · Res 20%",
+   "limits": "Str +2 · Spd +1 · Lck −1 · Def +1 · Res −2",
+   "ranks": "Lance D, Axe C",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Lunge](db:skills/skill-lunge)",
+   "personal": "[In Extremis](db:skills/skill-in-extremis): Critical rate rises by 30 (at a quarter of HP or less)",
+   "gear": "**Birthright:** [Killer Axe](db:items/item-killer-axe). **Revelation:** [Killer Axe](db:items/item-killer-axe), [Hand Axe](db:items/item-hand-axe)",
+   "classes": "[Wyvern Lord](db:classes/class-wyvern-lord), [Wyvern Rider](db:classes/class-wyvern-rider). [Heart Seal](db:items/item-heart-seal): [Outlaw](db:classes/class-outlaw), [Knight](db:classes/class-knight)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Birthright:** [Chapter 13](db:maps/map-birthright-chapter-13). Automatically at the end. **Revelation:** [Chapter 16](db:maps/map-revelation-chapter-16). From the start. Leaves in Chapter 18 unless she has gained a level",
+     "cls": "[Wyvern Lord](db:classes/class-wyvern-lord) Lv 1",
+     "bases": "HP 30 · Str 23 · Mag 4 · Skl 17 · Spd 19 · Lck 14 · Def 22 · Res 6",
+     "classes": "[Wyvern Lord](db:classes/class-wyvern-lord), [Wyvern Rider](db:classes/class-wyvern-rider). [Heart Seal](db:items/item-heart-seal): [Fighter](db:classes/class-fighter), [Knight](db:classes/class-knight)",
+     "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ryoma](db:units/unit-ryoma), [Silas](db:units/unit-silas)",
+     "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Hinoka](db:units/unit-hinoka)"
+    }
+   }
+  },
+  {
+   "id": "unit-asugi",
+   "name": "Asugi",
+   "firstSeen": "048-paralogue-9",
+   "joins": "[Paralogue 9](db:maps/map-paralogue-9), opened by the marriage of [Saizo](db:units/unit-saizo). Birthright and Revelation",
+   "cls": "[Ninja](db:classes/class-ninja) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 22 · Str 10 · Mag 4 · Skl 15 · Spd 14 · Lck 10 · Def 7 · Res 12 before the parents' share",
+   "growths": "HP 45% · Str 50% · Mag 50% · Skl 75% · Spd 65% · Lck 50% · Def 35% · Res 35% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Dagger D",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Poison Strike](db:skills/skill-poison-strike)",
+   "personal": "[Sweet Tooth](db:skills/skill-sweet-tooth): Heals 4 HP (after choosing Wait)",
+   "gear": "[Iron Shuriken](db:items/item-iron-shuriken)",
+   "classes": "[Ninja](db:classes/class-ninja), [Master Ninja](db:classes/class-master-ninja), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Shiro](db:units/unit-shiro), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame)",
+   "family": "Child of [Saizo](db:units/unit-saizo). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Iron Shuriken](db:items/item-iron-shuriken), [Barb Shuriken](db:items/item-barb-shuriken)"
+    }
+   }
+  },
+  {
+   "id": "unit-funke",
+   "name": "Funke",
+   "firstSeen": "048-paralogue-9",
+   "joins": "Capture in [Paralogue 9](db:maps/map-paralogue-9) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Adventurer](db:classes/class-adventurer) Lv 2",
+   "bases": "HP 38 · Str 12 · Mag 6 · Skl 16 · Spd 13 · Lck 12 · Def 12 · Res 12",
+   "growths": "HP 30% · Str 30% · Mag 30% · Skl 30% · Spd 55% · Lck 25% · Def 25% · Res 50%",
+   "limits": "Str −1 · Mag +1 · Skl +2 · Spd +2 · Lck −2 · Def −2 · Res +1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "None",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Adventurer](db:classes/class-adventurer), [Outlaw](db:classes/class-outlaw)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 38 · Str 17 · Mag 6 · Skl 16 · Spd 19 · Lck 12 · Def 12 · Res 12",
+     "growths": "HP 30% · Str 35% · Mag 25% · Skl 30% · Spd 55% · Lck 25% · Def 25% · Res 50%",
+     "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Seal Strength](db:skills/skill-seal-strength), [Savage Blow](db:skills/skill-savage-blow)"
+    }
+   }
+  },
+  {
+   "id": "unit-hisame",
+   "name": "Hisame",
+   "firstSeen": "052-paralogue-11",
+   "joins": "[Paralogue 11](db:maps/map-paralogue-11), opened by the marriage of [Hinata](db:units/unit-hinata). Birthright and Revelation",
+   "cls": "[Samurai](db:classes/class-samurai) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 10 · Mag 1 · Skl 12 · Spd 13 · Lck 7 · Def 8 · Res 7 before the parents' share",
+   "growths": "HP 60% · Str 50% · Mag 0% · Skl 55% · Spd 60% · Lck 40% · Def 30% · Res 30% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Sword D",
+   "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Vantage](db:skills/skill-vantage)",
+   "personal": "[Calm](db:skills/skill-calm): Gains 4 Skill and 4 Resistance for one turn (after choosing Wait)",
+   "gear": "[Iron Katana](db:items/item-iron-katana)",
+   "classes": "[Samurai](db:classes/class-samurai), [Swordmaster](db:classes/class-swordmaster), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Percy](db:units/unit-percy)",
+   "family": "Child of [Hinata](db:units/unit-hinata). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Iron Katana](db:items/item-iron-katana), [Spirit Katana](db:items/item-spirit-katana)"
+    }
+   }
+  },
+  {
+   "id": "unit-daniela",
+   "name": "Daniela",
+   "firstSeen": "053-birthright-chapter-14",
+   "joins": "Capture in [Birthright Chapter 14](db:maps/map-birthright-chapter-14) with [Orochi](db:units/unit-orochi), then win over in the Prison",
+   "cls": "[Strategist](db:classes/class-strategist) Lv 6",
+   "bases": "HP 38 · Str 5 · Mag 14 · Skl 17 · Spd 16 · Lck 23 · Def 14 · Res 15",
+   "growths": "HP 35% · Str 10% · Mag 70% · Skl 35% · Spd 55% · Lck 45% · Def 15% · Res 50%",
+   "limits": "Mag +1 · Skl +1 · Lck −1 · Def −1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Savage Blow](db:skills/skill-savage-blow)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Strategist](db:classes/class-strategist), [Troubadour](db:classes/class-troubadour)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 38 · Str 5 · Mag 21 · Skl 20 · Spd 21 · Lck 23 · Def 14 · Res 15",
+     "skills": "[Savage Blow](db:skills/skill-savage-blow), [Malefic Aura](db:skills/skill-malefic-aura), [Heartseeker](db:skills/skill-heartseeker)"
+    }
+   }
+  },
+  {
+   "id": "unit-selkie",
+   "name": "Selkie",
+   "firstSeen": "056-paralogue-10",
+   "joins": "[Paralogue 10](db:maps/map-paralogue-10), opened by the marriage of [Kaden](db:units/unit-kaden). Birthright and Revelation",
+   "cls": "[Kitsune](db:classes/class-kitsune) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 9 · Mag 4 · Skl 12 · Spd 15 · Lck 14 · Def 7 · Res 15 before the parents' share",
+   "growths": "HP 45% · Str 40% · Mag 15% · Skl 50% · Spd 75% · Lck 70% · Def 30% · Res 70% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Stone D",
+   "skills": "[Evenhanded](db:skills/skill-evenhanded), [Beastbane](db:skills/skill-beastbane)",
+   "personal": "[Playthings](db:skills/skill-playthings): Enemies on the next space lose 5 HP at the start of your turn",
+   "gear": "[Beaststone](db:items/item-beaststone), [Concoction](db:items/item-concoction)",
+   "classes": "[Kitsune](db:classes/class-kitsune), [Nine-Tails](db:classes/class-nine-tails), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Kana](db:units/unit-kana) (f), [Rhajat](db:units/unit-rhajat), [Velouria](db:units/unit-velouria), [Midori](db:units/unit-midori)",
+   "family": "Child of [Kaden](db:units/unit-kaden). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 23 · Str 11 · Mag 4 · Skl 12 · Spd 15 · Lck 14 · Def 7 · Res 15 before the parents' share",
+     "growths": "HP 45% · Str 45% · Mag 15% · Skl 50% · Spd 75% · Lck 70% · Def 30% · Res 70% with the first class; the parents change it",
+     "gear": "[Beaststone](db:items/item-beaststone), [Beastrune](db:items/item-beastrune), [Concoction](db:items/item-concoction)"
+    }
+   }
+  },
+  {
+   "id": "unit-daichi",
+   "name": "Daichi",
+   "firstSeen": "056-paralogue-10",
+   "joins": "Capture in [Paralogue 10](db:maps/map-paralogue-10) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Basara](db:classes/class-basara) Lv 2",
+   "bases": "HP 42 · Str 13 · Mag 5 · Skl 15 · Spd 10 · Lck 0 · Def 12 · Res 10",
+   "growths": "HP 65% · Str 45% · Mag 45% · Skl 45% · Spd 35% · Lck 30% · Def 50% · Res 35%",
+   "limits": "Str +1 · Mag +2 · Skl +2 · Spd −1 · Lck −1 · Def −1 · Res −2",
+   "ranks": "Not recorded for prisoners",
+   "skills": "None",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Basara](db:classes/class-basara), [Spear Fighter](db:classes/class-spear-fighter)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 42 · Str 17 · Mag 13 · Skl 15 · Spd 16 · Lck 5 · Def 15 · Res 13",
+     "skills": "[Poison Strike](db:skills/skill-poison-strike), [Heartseeker](db:skills/skill-heartseeker), [Odd Shaped](db:skills/skill-odd-shaped)"
+    }
+   }
+  },
+  {
+   "id": "unit-sophie",
+   "name": "Sophie",
+   "firstSeen": "058-paralogue-5",
+   "joins": "[Paralogue 5](db:maps/map-paralogue-5), opened by the marriage of [Silas](db:units/unit-silas). All campaigns",
+   "cls": "[Cavalier](db:classes/class-cavalier) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 25 · Str 12 · Mag 2 · Skl 12 · Spd 11 · Lck 10 · Def 9 · Res 9 before the parents' share",
+   "growths": "HP 45% · Str 50% · Mag 10% · Skl 65% · Spd 60% · Lck 50% · Def 35% · Res 40% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Sword D, Lance D",
+   "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter)",
+   "personal": "[Mischievous](db:skills/skill-mischievous): The enemy loses 3 Defence and may lose clothing (after a fight this unit started)",
+   "gear": "[Iron Lance](db:items/item-iron-lance), [Iron Sword](db:items/item-iron-sword), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Paladin](db:classes/class-paladin), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Soleil](db:units/unit-soleil), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori)",
+   "family": "Child of [Silas](db:units/unit-silas). The other parent is whoever you choose"
+  },
+  {
+   "id": "unit-nichol",
+   "name": "Nichol",
+   "firstSeen": "058-paralogue-5",
+   "joins": "Capture in [Paralogue 5](db:maps/map-paralogue-5) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Malig Knight](db:classes/class-malig-knight) Lv 5",
+   "bases": "HP 36 · Str 20 · Mag 13 · Skl 16 · Spd 17 · Lck 11 · Def 18 · Res 15",
+   "growths": "HP 35% · Str 60% · Mag 35% · Skl 55% · Spd 50% · Lck 15% · Def 45% · Res 35%",
+   "limits": "Str +1 · Mag −1 · Skl +1 · Lck −1 · Def +1 · Res −1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Lunge](db:skills/skill-lunge)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Malig Knight](db:classes/class-malig-knight), [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Savage Blow](db:skills/skill-savage-blow), [Gamble](db:skills/skill-gamble)"
+    }
+   }
+  },
+  {
+   "id": "unit-mitama",
+   "name": "Mitama",
+   "firstSeen": "061-paralogue-12",
+   "joins": "[Paralogue 12](db:maps/map-paralogue-12), opened by the marriage of [Azama](db:units/unit-azama). Birthright and Revelation",
+   "cls": "[Shrine Maiden](db:classes/class-shrine-maiden) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 22 · Str 7 · Mag 9 · Skl 11 · Spd 13 · Lck 14 · Def 5 · Res 10 before the parents' share",
+   "growths": "HP 45% · Str 45% · Mag 45% · Skl 55% · Spd 65% · Lck 65% · Def 30% · Res 40% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Staff D",
+   "skills": "[Miracle](db:skills/skill-miracle), [Rally Luck](db:skills/skill-rally-luck)",
+   "personal": "[Haiku](db:skills/skill-haiku): The unit heals 7 HP and the allies directly above and below heal 5 each (starting a turn between two allies in a vertical line)",
+   "gear": "[Wane Festal](db:items/item-wane-festal)",
+   "classes": "[Shrine Maiden](db:classes/class-shrine-maiden), [Priestess](db:classes/class-priestess), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Kana](db:units/unit-kana) (f), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Caeldori](db:units/unit-caeldori)",
+   "family": "Child of [Azama](db:units/unit-azama). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 22 · Str 7 · Mag 11 · Skl 11 · Spd 13 · Lck 14 · Def 5 · Res 10 before the parents' share",
+     "gear": "[Wane Festal](db:items/item-wane-festal), [Enfeeble](db:items/item-enfeeble)"
+    }
+   }
+  },
+  {
+   "id": "unit-midori",
+   "name": "Midori",
+   "firstSeen": "063-paralogue-6",
+   "joins": "[Paralogue 6](db:maps/map-paralogue-6), opened by the marriage of [Kaze](db:units/unit-kaze). All campaigns",
+   "cls": "[Apothecary](db:classes/class-apothecary) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 26 · Str 12 · Mag 2 · Skl 14 · Spd 8 · Lck 12 · Def 10 · Res 4 before the parents' share",
+   "growths": "HP 65% · Str 55% · Mag 5% · Skl 65% · Spd 45% · Lck 55% · Def 40% · Res 25% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Bow D",
+   "skills": "[Potent Potion](db:skills/skill-potent-potion), [Quick Salve](db:skills/skill-quick-salve)",
+   "personal": "[Lucky Charm](db:skills/skill-lucky-charm): The unit's own Luck-based skills go off 20 points more often",
+   "gear": "[Iron Yumi](db:items/item-iron-yumi)",
+   "classes": "[Apothecary](db:classes/class-apothecary), [Merchant](db:classes/class-merchant), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie)",
+   "family": "Child of [Kaze](db:units/unit-kaze). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 26 · Str 12 · Mag 2 · Skl 14 · Spd 10 · Lck 12 · Def 10 · Res 4 before the parents' share",
+     "growths": "HP 65% · Str 55% · Mag 5% · Skl 65% · Spd 50% · Lck 55% · Def 40% · Res 25% with the first class; the parents change it"
+    }
+   }
+  },
+  {
+   "id": "unit-candace",
+   "name": "Candace",
+   "firstSeen": "063-paralogue-6",
+   "joins": "Capture in [Paralogue 6](db:maps/map-paralogue-6) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Adventurer](db:classes/class-adventurer) Lv 3",
+   "bases": "HP 32 · Str 19 · Mag 9 · Skl 16 · Spd 13 · Lck 11 · Def 13 · Res 15",
+   "growths": "HP 45% · Str 25% · Mag 35% · Skl 25% · Spd 45% · Lck 55% · Def 35% · Res 55%",
+   "limits": "Mag +1 · Skl −2 · Spd −2 · Lck +2 · Def +1 · Res +1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "None",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Adventurer](db:classes/class-adventurer), [Outlaw](db:classes/class-outlaw)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 32 · Str 20 · Mag 9 · Skl 16 · Spd 17 · Lck 11 · Def 13 · Res 15",
+     "growths": "HP 45% · Str 30% · Mag 30% · Skl 25% · Spd 45% · Lck 55% · Def 35% · Res 55%",
+     "skills": "[Pass](db:skills/skill-pass), [Darting Blow](db:skills/skill-darting-blow), [Counter](db:skills/skill-counter)"
+    }
+   }
+  },
+  {
+   "id": "unit-shiro",
+   "name": "Shiro",
+   "firstSeen": "077-paralogue-7",
+   "joins": "[Paralogue 7](db:maps/map-paralogue-7), opened by the marriage of [Ryoma](db:units/unit-ryoma). Birthright and Revelation",
+   "cls": "[Spear Fighter](db:classes/class-spear-fighter) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 25 · Str 13 · Mag 0 · Skl 11 · Spd 9 · Lck 8 · Def 13 · Res 7 before the parents' share",
+   "growths": "HP 65% · Str 65% · Mag 0% · Skl 55% · Spd 50% · Lck 40% · Def 55% · Res 35% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Lance D",
+   "skills": "[Seal Defense](db:skills/skill-seal-defense), [Swap](db:skills/skill-swap)",
+   "personal": "[Noble Cause](db:skills/skill-noble-cause): Deals 3 more damage but takes 1 more (when supported by a wounded ally)",
+   "gear": "[Iron Naginata](db:items/item-iron-naginata), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Spear Fighter](db:classes/class-spear-fighter), [Spear Master](db:classes/class-spear-master), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Sophie](db:units/unit-sophie), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Siegbert](db:units/unit-siegbert)",
+   "family": "Child of [Ryoma](db:units/unit-ryoma). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Iron Naginata](db:items/item-iron-naginata), [Guard Naginata](db:items/item-guard-naginata), [Vulnerary](db:items/item-vulnerary)"
+    }
+   }
+  },
+  {
+   "id": "unit-tarba",
+   "name": "Tarba",
+   "firstSeen": "077-paralogue-7",
+   "joins": "Capture in [Paralogue 7](db:maps/map-paralogue-7) with [Orochi](db:units/unit-orochi) or [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Berserker](db:classes/class-berserker) Lv 2",
+   "bases": "HP 49 · Str 20 · Mag 0 · Skl 17 · Spd 12 · Lck 5 · Def 11 · Res 6",
+   "growths": "HP 85% · Str 70% · Mag 5% · Skl 60% · Spd 60% · Lck 35% · Def 25% · Res 10%",
+   "limits": "Str +1 · Mag −1 · Skl +1 · Spd +1 · Lck −1 · Res −1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "None",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Berserker](db:classes/class-berserker), [Fighter](db:classes/class-fighter)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 49 · Str 20 · Mag 0 · Skl 17 · Spd 15 · Lck 5 · Def 11 · Res 6",
+     "skills": "[Seal Speed](db:skills/skill-seal-speed), [Lunge](db:skills/skill-lunge), [Death Blow](db:skills/skill-death-blow)"
+    }
+   }
+  },
+  {
+   "id": "unit-izana",
+   "name": "Izana",
+   "firstSeen": "081-birthright-chapter-18",
+   "joins": "**Birthright:** In the castle after Chapter 18, with a level 3 Hot Spring. **Conquest:** In the castle after Chapter 22, with a level 3 Hot Spring",
+   "cls": "[Onmyoji](db:classes/class-onmyoji) Lv 5",
+   "bases": "HP 31 · Str 8 · Mag 23 · Skl 25 · Spd 18 · Lck 17 · Def 14 · Res 24",
+   "growths": "HP 45% · Str 15% · Mag 55% · Skl 65% · Spd 45% · Lck 45% · Def 35% · Res 50%",
+   "limits": "Mag +1 · Skl +1 · Spd −2 · Res +1",
+   "ranks": "Tome B, Staff C",
+   "skills": "[Miracle](db:skills/skill-miracle), [Rally Luck](db:skills/skill-rally-luck), [Rally Magic](db:skills/skill-rally-magic)",
+   "personal": "[Peacebringer](db:skills/skill-peacebringer): Allies and enemies within 2 spaces all deal 2 less damage",
+   "classes": "[Onmyoji](db:classes/class-onmyoji), [Monk](db:classes/class-monk). [Heart Seal](db:items/item-heart-seal): [Samurai](db:classes/class-samurai), [Apothecary](db:classes/class-apothecary)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m)",
+   "family": "No child of his own. With Corrin as his wife: :spoiler[[Kana](db:units/unit-kana)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Birthright:** Automatically after Chapter 18. **Conquest:** Automatically after Chapter 21. **Revelation:** [Chapter 15](db:maps/map-revelation-chapter-15). Seize Chapter 10 by turn 25, then talk to him in Chapter 15",
+     "gear": "[Calamity Gate](db:items/item-calamity-gate), [Sun Festal](db:items/item-sun-festal)"
+    }
+   }
+  },
+  {
+   "id": "unit-shura",
+   "name": "Shura",
+   "firstSeen": "089-birthright-chapter-22",
+   "joins": "**Birthright:** [Chapter 22](db:maps/map-birthright-chapter-22). Automatically. **Conquest:** [Chapter 16](db:maps/map-conquest-chapter-16). Spare him at the end instead of taking the Boots. **Revelation:** [Chapter 15](db:maps/map-revelation-chapter-15). Appears at the end of turn 1; Corrin must talk to him",
+   "cls": "**Birthright, Revelation:** [Adventurer](db:classes/class-adventurer) Lv 10. **Conquest:** [Adventurer](db:classes/class-adventurer) Lv 2",
+   "bases": "**Birthright, Revelation:** HP 34 · Str 20 · Mag 11 · Skl 23 · Spd 27 · Lck 15 · Def 14 · Res 24. **Conquest:** HP 31 · Str 18 · Mag 10 · Skl 21 · Spd 24 · Lck 13 · Def 13 · Res 21",
+   "growths": "HP 30% · Str 30% · Mag 25% · Skl 25% · Spd 55% · Lck 30% · Def 15% · Res 55%",
+   "limits": "Str −1 · Skl −1 · Spd +3 · Lck −1 · Def −2 · Res +2",
+   "ranks": "Bow B, Staff C",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1), [Lucky Seven](db:skills/skill-lucky-seven)",
+   "personal": "[Highwayman](db:skills/skill-highwayman): The enemy loses 3 Strength and 3 Speed. The loss shrinks by 1 a turn (after attacking a foe that cannot hit back)",
+   "gear": "**Birthright:** [Spy's Yumi](db:items/item-spys-yumi), [Beaststone+](db:items/item-beaststone-plus). **Conquest:** [Killer Bow](db:items/item-killer-bow), [Mend](db:items/item-mend). **Revelation:** [Steel Bow](db:items/item-steel-bow), [Heal](db:items/item-heal)",
+   "classes": "[Adventurer](db:classes/class-adventurer), [Outlaw](db:classes/class-outlaw). [Heart Seal](db:items/item-heart-seal): [Ninja](db:classes/class-ninja), [Fighter](db:classes/class-fighter)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m)",
+   "family": "No child of his own. With Corrin as his wife: :spoiler[[Kana](db:units/unit-kana)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Birthright:** [Adventurer](db:classes/class-adventurer) Lv 10. **Conquest, Revelation:** [Adventurer](db:classes/class-adventurer) Lv 2",
+     "bases": "**Birthright:** HP 34 · Str 22 · Mag 11 · Skl 23 · Spd 27 · Lck 15 · Def 14 · Res 24. **Conquest, Revelation:** HP 31 · Str 20 · Mag 10 · Skl 21 · Spd 24 · Lck 13 · Def 13 · Res 21",
+     "growths": "HP 30% · Str 35% · Mag 20% · Skl 25% · Spd 55% · Lck 30% · Def 15% · Res 55%",
+     "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1), [Lucky Seven](db:skills/skill-lucky-seven), [Seal Defense](db:skills/skill-seal-defense) (Revelation)",
+     "gear": "**Birthright:** [Spy's Yumi](db:items/item-spys-yumi), [Killer Bow](db:items/item-killer-bow). **Conquest:** [Killer Bow](db:items/item-killer-bow), [Mend](db:items/item-mend). **Revelation:** [Steel Bow](db:items/item-steel-bow), [Heal](db:items/item-heal)",
+     "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azura](db:units/unit-azura)"
+    }
+   }
+  },
+  {
+   "id": "unit-yukimura",
+   "name": "Yukimura",
+   "firstSeen": "089-birthright-chapter-22",
+   "joins": "**Birthright:** In the castle after Chapter 22, with a level 3 Puppet",
+   "cls": "[Mechanist](db:classes/class-mechanist) Lv 10",
+   "bases": "HP 38 · Str 25 · Mag 3 · Skl 29 · Spd 23 · Lck 18 · Def 21 · Res 22",
+   "growths": "HP 35% · Str 35% · Mag 5% · Skl 55% · Spd 25% · Lck 35% · Def 30% · Res 45%",
+   "limits": "Str −1 · Skl +3 · Spd −1 · Def −1",
+   "ranks": "Dagger B, Bow B",
+   "skills": "[Potent Potion](db:skills/skill-potent-potion), [Quick Salve](db:skills/skill-quick-salve), [Golembane](db:skills/skill-golembane)",
+   "personal": "[Perspicacious](db:skills/skill-perspicacious): Every ally on the map has 5 more hit rate",
+   "classes": "[Mechanist](db:classes/class-mechanist), [Apothecary](db:classes/class-apothecary). [Heart Seal](db:items/item-heart-seal): [Samurai](db:classes/class-samurai), [Monk](db:classes/class-monk)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m)",
+   "family": "No child of his own. With Corrin as his wife: :spoiler[[Kana](db:units/unit-kana)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Birthright:** Automatically after Chapter 22"
+    }
+   }
+  },
+  {
+   "id": "unit-elise",
+   "name": "Elise",
+   "firstSeen": "006-conquest-chapter-7",
+   "joins": "**Conquest:** [Chapter 7](db:maps/map-conquest-chapter-7). Turn 3. **Revelation:** [Chapter 14](db:maps/map-revelation-chapter-14). Turn 1",
+   "cls": "**Conquest:** [Troubadour](db:classes/class-troubadour) Lv 5. **Revelation:** [Troubadour](db:classes/class-troubadour) Lv 7",
+   "bases": "**Conquest:** HP 19 · Str 2 · Mag 11 · Skl 5 · Spd 10 · Lck 14 · Def 4 · Res 11. **Revelation:** HP 20 · Str 2 · Mag 13 · Skl 7 · Spd 11 · Lck 16 · Def 4 · Res 13",
+   "growths": "HP 30% · Str 5% · Mag 75% · Skl 45% · Spd 65% · Lck 85% · Def 15% · Res 55%",
+   "limits": "Str −1 · Mag +3 · Skl −2 · Spd +1 · Lck +1 · Def −3 · Res +1",
+   "ranks": "Staff D",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2)",
+   "personal": "[Lily's Poise](db:skills/skill-lilys-poise): Allies on the next space deal 1 more damage and take 3 less",
+   "gear": "**Conquest:** [Heal](db:items/item-heal), [Freeze](db:items/item-freeze). **Revelation:** [Heal](db:items/item-heal), [Mend](db:items/item-mend)",
+   "classes": "[Troubadour](db:classes/class-troubadour), [Strategist](db:classes/class-strategist). [Heart Seal](db:items/item-heart-seal): [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Arthur](db:units/unit-arthur). **Medium:** [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Takumi](db:units/unit-takumi), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Effie](db:units/unit-effie), [Camilla](db:units/unit-camilla), [Xander](db:units/unit-xander), [Leo](db:units/unit-leo). **Medium:** [Azura](db:units/unit-azura), [Sakura](db:units/unit-sakura)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Troubadour](db:classes/class-troubadour) Lv 5. **Revelation:** [Troubadour](db:classes/class-troubadour) Lv 14",
+     "bases": "**Conquest:** HP 19 · Str 2 · Mag 12 · Skl 5 · Spd 10 · Lck 14 · Def 4 · Res 11. **Revelation:** HP 22 · Str 2 · Mag 18 · Skl 10 · Spd 16 · Lck 22 · Def 5 · Res 17",
+     "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Demoiselle](db:skills/skill-demoiselle) (Revelation), [Rally Luck](db:skills/skill-rally-luck) (Revelation)",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Effie](db:units/unit-effie), [Camilla](db:units/unit-camilla), [Xander](db:units/unit-xander), [Leo](db:units/unit-leo). **Medium:** [Azura](db:units/unit-azura), [Sakura](db:units/unit-sakura), [Hinoka](db:units/unit-hinoka)"
+    }
+   }
+  },
+  {
+   "id": "unit-arthur",
+   "name": "Arthur",
+   "firstSeen": "006-conquest-chapter-7",
+   "joins": "**Conquest:** [Chapter 7](db:maps/map-conquest-chapter-7). Turn 4, so the map must last that long. **Revelation:** [Chapter 14](db:maps/map-revelation-chapter-14). Turn 1",
+   "cls": "**Conquest:** [Fighter](db:classes/class-fighter) Lv 7. **Revelation:** [Fighter](db:classes/class-fighter) Lv 9",
+   "bases": "**Conquest:** HP 24 · Str 12 · Mag 0 · Skl 9 · Spd 8 · Lck 1 · Def 9 · Res 4. **Revelation:** HP 26 · Str 13 · Mag 0 · Skl 10 · Spd 9 · Lck 1 · Def 9 · Res 4",
+   "growths": "HP 70% · Str 65% · Mag 0% · Skl 70% · Spd 50% · Lck 10% · Def 50% · Res 20%",
+   "limits": "Str +1 · Skl +3 · Lck −3 · Def +1 · Res −1",
+   "ranks": "Axe D",
+   "skills": "[HP +5](db:skills/skill-hp-plus-5)",
+   "personal": "[Misfortunate](db:skills/skill-misfortunate): Enemies within 2 spaces lose 15 Dodge. The unit itself loses 5",
+   "gear": "**Conquest:** [Iron Axe](db:items/item-iron-axe), [Hand Axe](db:items/item-hand-axe). **Revelation:** [Iron Axe](db:items/item-iron-axe)",
+   "classes": "[Fighter](db:classes/class-fighter), [Hero](db:classes/class-hero). [Heart Seal](db:items/item-heart-seal): [Cavalier](db:classes/class-cavalier)",
+   "partners": "**Fast:** [Elise](db:units/unit-elise), [Effie](db:units/unit-effie). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Kagero](db:units/unit-kagero), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Selena](db:units/unit-selena)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Niles](db:units/unit-niles), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny)",
+   "family": "Child: :spoiler[[Percy](db:units/unit-percy)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Fighter](db:classes/class-fighter) Lv 7. **Revelation:** [Fighter](db:classes/class-fighter) Lv 15",
+     "bases": "**Conquest:** HP 24 · Str 12 · Mag 0 · Skl 11 · Spd 9 · Lck 2 · Def 10 · Res 4. **Revelation:** HP 30 · Str 17 · Mag 0 · Skl 17 · Spd 13 · Lck 4 · Def 14 · Res 6",
+     "skills": "[HP +5](db:skills/skill-hp-plus-5), [Gamble](db:skills/skill-gamble) (Revelation), [Defender](db:skills/skill-defender) (Revelation)"
+    }
+   }
+  },
+  {
+   "id": "unit-effie",
+   "name": "Effie",
+   "firstSeen": "006-conquest-chapter-7",
+   "joins": "**Conquest:** [Chapter 7](db:maps/map-conquest-chapter-7). Turn 4, so the map must last that long. **Revelation:** [Chapter 14](db:maps/map-revelation-chapter-14). Turn 1",
+   "cls": "**Conquest:** [Knight](db:classes/class-knight) Lv 6. **Revelation:** [Knight](db:classes/class-knight) Lv 8",
+   "bases": "**Conquest:** HP 23 · Str 13 · Mag 0 · Skl 8 · Spd 5 · Lck 10 · Def 12 · Res 4. **Revelation:** HP 24 · Str 14 · Mag 0 · Skl 9 · Spd 5 · Lck 11 · Def 13 · Res 4",
+   "growths": "HP 55% · Str 80% · Mag 0% · Skl 50% · Spd 55% · Lck 60% · Def 55% · Res 30%",
+   "limits": "Str +3 · Skl −1 · Spd +1 · Def −1 · Res −1",
+   "ranks": "Lance D",
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2)",
+   "personal": "[Puissance](db:skills/skill-puissance): Deals 3 more damage (when her Strength is at least 5 above the enemy's)",
+   "gear": "[Iron Lance](db:items/item-iron-lance)",
+   "classes": "[Knight](db:classes/class-knight), [General](db:classes/class-general). [Heart Seal](db:items/item-heart-seal): [Troubadour](db:classes/class-troubadour)",
+   "partners": "**Fast:** [Arthur](db:units/unit-arthur). **Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Hayato](db:units/unit-hayato), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo)",
+   "friends": "**Fast:** [Elise](db:units/unit-elise). **Medium:** [Corrin](db:units/unit-corrin) (f), [Hana](db:units/unit-hana), [Nyx](db:units/unit-nyx), [Mozu](db:units/unit-mozu)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Knight](db:classes/class-knight) Lv 6. **Revelation:** [Knight](db:classes/class-knight) Lv 14",
+     "bases": "**Conquest:** HP 23 · Str 13 · Mag 0 · Skl 8 · Spd 5 · Lck 10 · Def 12 · Res 4. **Revelation:** HP 27 · Str 19 · Mag 0 · Skl 12 · Spd 9 · Lck 15 · Def 17 · Res 6",
+     "skills": "[Defense +2](db:skills/skill-defense-plus-2), [Natural Cover](db:skills/skill-natural-cover) (Revelation), [Shove](db:skills/skill-shove) (Revelation)"
+    }
+   }
+  },
+  {
+   "id": "unit-odin",
+   "name": "Odin",
+   "firstSeen": "022-conquest-chapter-8",
+   "joins": "**Conquest:** [Chapter 8](db:maps/map-conquest-chapter-8). Turn 2. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Turn 3",
+   "cls": "**Conquest:** [Dark Mage](db:classes/class-dark-mage) Lv 5. **Revelation:** [Dark Mage](db:classes/class-dark-mage) Lv 12",
+   "bases": "**Conquest:** HP 21 · Str 5 · Mag 8 · Skl 10 · Spd 7 · Lck 9 · Def 6 · Res 7. **Revelation:** HP 24 · Str 8 · Mag 12 · Skl 12 · Spd 10 · Lck 12 · Def 7 · Res 10",
+   "growths": "HP 55% · Str 45% · Mag 50% · Skl 55% · Spd 45% · Lck 60% · Def 45% · Res 30%",
+   "limits": "Mag +1 · Skl +1 · Spd −1 · Lck +1 · Res −1",
+   "ranks": "Tome D",
+   "skills": "[Heartseeker](db:skills/skill-heartseeker), [Malefic Aura](db:skills/skill-malefic-aura) (Revelation)",
+   "personal": "[Aching Blood](db:skills/skill-aching-blood): Critical rate rises by 10 (with a forged weapon whose name has 12 letters or more)",
+   "gear": "**Conquest:** [Thunder](db:items/item-thunder), [Vulnerary](db:items/item-vulnerary). **Revelation:** [Thunder](db:items/item-thunder)",
+   "classes": "[Dark Mage](db:classes/class-dark-mage), [Sorcerer](db:classes/class-sorcerer). [Heart Seal](db:items/item-heart-seal): [Samurai](db:classes/class-samurai)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Selena](db:units/unit-selena)",
+   "friends": "**Fast:** [Niles](db:units/unit-niles), [Leo](db:units/unit-leo). **Medium:** [Corrin](db:units/unit-corrin) (m), [Hinata](db:units/unit-hinata), [Laslow](db:units/unit-laslow)",
+   "family": "Child: :spoiler[[Ophelia](db:units/unit-ophelia)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Dark Mage](db:classes/class-dark-mage) Lv 5. **Revelation:** [Sorcerer](db:classes/class-sorcerer) Lv 1",
+     "bases": "**Conquest:** HP 21 · Str 5 · Mag 8 · Skl 10 · Spd 7 · Lck 9 · Def 6 · Res 7. **Revelation:** HP 30 · Str 12 · Mag 19 · Skl 18 · Spd 17 · Lck 18 · Def 15 · Res 15",
+     "skills": "[Heartseeker](db:skills/skill-heartseeker), [Malefic Aura](db:skills/skill-malefic-aura) (Revelation), [Astra](db:skills/skill-astra) (Revelation)",
+     "gear": "**Conquest:** [Thunder](db:items/item-thunder), [Vulnerary](db:items/item-vulnerary). **Revelation:** [Fimbulvetr](db:items/item-fimbulvetr)",
+     "partners": "**Fast:** [Selena](db:units/unit-selena). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Orochi](db:units/unit-orochi), [Kagero](db:units/unit-kagero), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu)",
+     "friends": "**Fast:** [Niles](db:units/unit-niles), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo). **Medium:** [Corrin](db:units/unit-corrin) (m), [Hinata](db:units/unit-hinata)"
+    }
+   }
+  },
+  {
+   "id": "unit-niles",
+   "name": "Niles",
+   "firstSeen": "022-conquest-chapter-8",
+   "joins": "**Conquest:** [Chapter 8](db:maps/map-conquest-chapter-8). Turn 2. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Turn 3",
+   "cls": "**Conquest:** [Outlaw](db:classes/class-outlaw) Lv 8. **Revelation:** [Outlaw](db:classes/class-outlaw) Lv 14",
+   "bases": "**Conquest:** HP 22 · Str 9 · Mag 5 · Skl 9 · Spd 15 · Lck 6 · Def 7 · Res 12. **Revelation:** HP 24 · Str 11 · Mag 6 · Skl 11 · Spd 17 · Lck 7 · Def 10 · Res 16",
+   "growths": "HP 40% · Str 45% · Mag 25% · Skl 50% · Spd 70% · Lck 30% · Def 30% · Res 60%",
+   "limits": "Str −2 · Skl −1 · Spd +3 · Res +1",
+   "ranks": "Bow D",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1) (Revelation)",
+   "personal": "[Kidnap](db:skills/skill-kidnap): Can take a beaten enemy prisoner. Needs a Prison in the castle (choose Capture when attacking)",
+   "gear": "**Conquest:** [Iron Bow](db:items/item-iron-bow). **Revelation:** [Steel Bow](db:items/item-steel-bow), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Outlaw](db:classes/class-outlaw), [Adventurer](db:classes/class-adventurer). [Heart Seal](db:items/item-heart-seal): [Dark Mage](db:classes/class-dark-mage)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Corrin](db:units/unit-corrin) (m), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Setsuna](db:units/unit-setsuna), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Selena](db:units/unit-selena)",
+   "friends": "**Fast:** [Odin](db:units/unit-odin), [Leo](db:units/unit-leo). **Medium:** [Subaki](db:units/unit-subaki), [Arthur](db:units/unit-arthur)",
+   "family": "Child: :spoiler[[Nina](db:units/unit-nina)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Outlaw](db:classes/class-outlaw) Lv 8. **Revelation:** [Adventurer](db:classes/class-adventurer) Lv 1",
+     "bases": "**Conquest:** HP 22 · Str 9 · Mag 5 · Skl 9 · Spd 15 · Lck 6 · Def 7 · Res 12. **Revelation:** HP 28 · Str 17 · Mag 13 · Skl 17 · Spd 25 · Lck 11 · Def 12 · Res 23",
+     "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1) (Revelation), [Grisly Wound](db:skills/skill-grisly-wound) (Revelation)",
+     "gear": "**Conquest:** [Iron Bow](db:items/item-iron-bow). **Revelation:** [Steel Bow](db:items/item-steel-bow), [Mend](db:items/item-mend), [Vulnerary](db:items/item-vulnerary)"
+    }
+   }
+  },
+  {
+   "id": "unit-nyx",
+   "name": "Nyx",
+   "firstSeen": "024-conquest-chapter-9",
+   "joins": "**Conquest:** [Chapter 9](db:maps/map-conquest-chapter-9). Corrin must talk to her. Can be missed. **Revelation:** [Chapter 15](db:maps/map-revelation-chapter-15). Turn 3; Corrin must talk to her. Can be missed",
+   "cls": "[Dark Mage](db:classes/class-dark-mage) Lv 9",
+   "bases": "HP 20 · Str 1 · Mag 12 · Skl 5 · Spd 11 · Lck 3 · Def 4 · Res 8",
+   "growths": "HP 30% · Str 15% · Mag 70% · Skl 35% · Spd 60% · Lck 20% · Def 20% · Res 40%",
+   "limits": "Mag +3 · Skl −2 · Spd +2 · Lck −1 · Def −2 · Res +1",
+   "ranks": "Tome C",
+   "skills": "[Heartseeker](db:skills/skill-heartseeker)",
+   "personal": "[Countercurse](db:skills/skill-countercurse): The attacker takes half the damage it deals (when attacked with magic)",
+   "gear": "**Conquest:** [Fire](db:items/item-fire), [Fimbulvetr](db:items/item-fimbulvetr). **Revelation:** [Fire](db:items/item-fire)",
+   "classes": "[Dark Mage](db:classes/class-dark-mage), [Sorcerer](db:classes/class-sorcerer). [Heart Seal](db:items/item-heart-seal): [Outlaw](db:classes/class-outlaw)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Hayato](db:units/unit-hayato), [Subaki](db:units/unit-subaki), [Arthur](db:units/unit-arthur), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Effie](db:units/unit-effie), [Orochi](db:units/unit-orochi), [Charlotte](db:units/unit-charlotte), [Mozu](db:units/unit-mozu)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Birthright:** [Chapter 15](db:maps/map-birthright-chapter-15). Turn 2; Corrin must talk to her. Can be missed. **Conquest:** [Chapter 9](db:maps/map-conquest-chapter-9). Corrin must talk to her. Can be missed. **Revelation:** [Chapter 15](db:maps/map-revelation-chapter-15). Turn 3; Corrin must talk to her. Can be missed",
+     "cls": "**Birthright, Revelation:** [Dark Mage](db:classes/class-dark-mage) Lv 18. **Conquest:** [Dark Mage](db:classes/class-dark-mage) Lv 9",
+     "bases": "**Birthright, Revelation:** HP 25 · Str 3 · Mag 19 · Skl 12 · Spd 18 · Lck 6 · Def 7 · Res 13. **Conquest:** HP 20 · Str 1 · Mag 12 · Skl 8 · Spd 12 · Lck 3 · Def 4 · Res 8",
+     "growths": "HP 30% · Str 15% · Mag 70% · Skl 45% · Spd 60% · Lck 20% · Def 20% · Res 40%",
+     "skills": "[Heartseeker](db:skills/skill-heartseeker), [Malefic Aura](db:skills/skill-malefic-aura) (Birthright), [Malefic Aura](db:skills/skill-malefic-aura) (Revelation), [Countermagic](db:skills/skill-countermagic) (Revelation)",
+     "gear": "**Birthright:** [Thunder](db:items/item-thunder), [Nosferatu](db:items/item-nosferatu). **Conquest:** [Fire](db:items/item-fire), [Fimbulvetr](db:items/item-fimbulvetr). **Revelation:** [Fire](db:items/item-fire)"
+    }
+   }
+  },
+  {
+   "id": "unit-haitaka",
+   "name": "Haitaka",
+   "firstSeen": "024-conquest-chapter-9",
+   "joins": "Capture in [Conquest Chapter 9](db:maps/map-conquest-chapter-9) with [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Spear Fighter](db:classes/class-spear-fighter) Lv 10",
+   "bases": "HP 31 · Str 15 · Mag 0 · Skl 16 · Spd 13 · Lck 7 · Def 11 · Res 6",
+   "growths": "HP 55% · Str 65% · Mag 5% · Skl 60% · Spd 60% · Lck 20% · Def 45% · Res 35%",
+   "limits": "Str +1 · Skl +2 · Spd +2 · Lck −2 · Def −2",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Seal Defense](db:skills/skill-seal-defense), [Rally Defense](db:skills/skill-rally-defense), [Strong Riposte](db:skills/skill-strong-riposte)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Spear Fighter](db:classes/class-spear-fighter), [Spear Master](db:classes/class-spear-master)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child"
+  },
+  {
+   "id": "unit-selena",
+   "name": "Selena",
+   "firstSeen": "030-conquest-chapter-10",
+   "joins": "**Conquest:** [Chapter 10](db:maps/map-conquest-chapter-10). Turn 3. **Revelation:** [Chapter 12](db:maps/map-revelation-chapter-12). Automatically at the end",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "bases": "HP 24 · Str 12 · Mag 3 · Skl 12 · Spd 15 · Lck 9 · Def 11 · Res 8",
+   "growths": "HP 50% · Str 45% · Mag 5% · Skl 45% · Spd 60% · Lck 35% · Def 55% · Res 35%",
+   "limits": "Str −1 · Skl −1 · Spd +2 · Def +1",
+   "ranks": "Sword D",
+   "skills": "[Good Fortune](db:skills/skill-good-fortune), [Strong Riposte](db:skills/skill-strong-riposte)",
+   "personal": "[Fierce Rival](db:skills/skill-fierce-rival): When the ally he supports lands a critical hit, his own hit is critical too (while supporting)",
+   "gear": "**Conquest:** [Iron Sword](db:items/item-iron-sword), [Bronze Sword](db:items/item-bronze-sword), [Vulnerary](db:items/item-vulnerary). **Revelation:** [Iron Sword](db:items/item-iron-sword)",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Bow Knight](db:classes/class-bow-knight). [Heart Seal](db:items/item-heart-seal): [Sky Knight](db:classes/class-sky-knight)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Subaki](db:units/unit-subaki), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo)",
+   "friends": "**Fast:** [Camilla](db:units/unit-camilla), [Beruka](db:units/unit-beruka). **Medium:** [Corrin](db:units/unit-corrin) (f), [Setsuna](db:units/unit-setsuna), [Peri](db:units/unit-peri)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Mercenary](db:classes/class-mercenary) Lv 10. **Revelation:** [Mercenary](db:classes/class-mercenary) Lv 13",
+     "bases": "**Conquest:** HP 24 · Str 12 · Mag 3 · Skl 12 · Spd 15 · Lck 9 · Def 11 · Res 8. **Revelation:** HP 26 · Str 13 · Mag 4 · Skl 13 · Spd 17 · Lck 10 · Def 13 · Res 9",
+     "skills": "[Good Fortune](db:skills/skill-good-fortune), [Strong Riposte](db:skills/skill-strong-riposte), [Luna](db:skills/skill-luna) (Revelation)",
+     "partners": "**Fast:** [Odin](db:units/unit-odin), [Laslow](db:units/unit-laslow). **Medium:** [Corrin](db:units/unit-corrin) (m), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Subaki](db:units/unit-subaki), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Leo](db:units/unit-leo)"
+    }
+   }
+  },
+  {
+   "id": "unit-beruka",
+   "name": "Beruka",
+   "firstSeen": "030-conquest-chapter-10",
+   "joins": "**Conquest:** [Chapter 10](db:maps/map-conquest-chapter-10). Turn 3. **Revelation:** [Chapter 12](db:maps/map-revelation-chapter-12). Automatically at the end",
+   "cls": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 9",
+   "bases": "HP 23 · Str 13 · Mag 0 · Skl 14 · Spd 9 · Lck 10 · Def 14 · Res 7",
+   "growths": "HP 55% · Str 45% · Mag 15% · Skl 65% · Spd 40% · Lck 50% · Def 60% · Res 25%",
+   "limits": "Str −1 · Skl +2 · Spd −2 · Def +2 · Res −1",
+   "ranks": "Axe D",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2)",
+   "personal": "[Opportunist](db:skills/skill-opportunist): Deals 4 more damage (when attacking a foe that cannot hit back)",
+   "gear": "[Iron Axe](db:items/item-iron-axe)",
+   "classes": "[Wyvern Rider](db:classes/class-wyvern-rider), [Wyvern Lord](db:classes/class-wyvern-lord). [Heart Seal](db:items/item-heart-seal): [Fighter](db:classes/class-fighter)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Azama](db:units/unit-azama), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Arthur](db:units/unit-arthur), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo)",
+   "friends": "**Fast:** [Camilla](db:units/unit-camilla), [Selena](db:units/unit-selena). **Medium:** [Corrin](db:units/unit-corrin) (f), [Oboro](db:units/unit-oboro), [Charlotte](db:units/unit-charlotte)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Wyvern Rider](db:classes/class-wyvern-rider) Lv 9. **Revelation:** [Wyvern Rider](db:classes/class-wyvern-rider) Lv 12",
+     "bases": "**Conquest:** HP 23 · Str 13 · Mag 0 · Skl 14 · Spd 9 · Lck 10 · Def 14 · Res 7. **Revelation:** HP 25 · Str 14 · Mag 1 · Skl 16 · Spd 10 · Lck 12 · Def 16 · Res 8",
+     "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Lunge](db:skills/skill-lunge) (Revelation), [Certain Blow](db:skills/skill-certain-blow) (Revelation)"
+    }
+   }
+  },
+  {
+   "id": "unit-camilla",
+   "name": "Camilla",
+   "firstSeen": "030-conquest-chapter-10",
+   "joins": "**Conquest:** [Chapter 10](db:maps/map-conquest-chapter-10). Turn 3. **Revelation:** [Chapter 12](db:maps/map-revelation-chapter-12). Automatically at the end",
+   "cls": "[Malig Knight](db:classes/class-malig-knight) Lv 1",
+   "bases": "HP 30 · Str 19 · Mag 11 · Skl 15 · Spd 19 · Lck 12 · Def 18 · Res 15",
+   "growths": "HP 40% · Str 65% · Mag 40% · Skl 60% · Spd 60% · Lck 25% · Def 45% · Res 60%",
+   "limits": "Str +1 · Mag −1 · Skl +1 · Spd +1 · Lck −2 · Def +1",
+   "ranks": "Axe C, Tome D",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Lunge](db:skills/skill-lunge)",
+   "personal": "[Rose's Thorns](db:skills/skill-roses-thorns): Allies on the next space deal 3 more damage and take 1 less",
+   "gear": "**Conquest:** [Steel Axe](db:items/item-steel-axe), [Thunder](db:items/item-thunder). **Revelation:** [Steel Axe](db:items/item-steel-axe), [Hand Axe](db:items/item-hand-axe)",
+   "classes": "[Malig Knight](db:classes/class-malig-knight), [Wyvern Rider](db:classes/class-wyvern-rider). [Heart Seal](db:items/item-heart-seal): [Dark Mage](db:classes/class-dark-mage)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (m). **Medium:** [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Takumi](db:units/unit-takumi), [Arthur](db:units/unit-arthur), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Elise](db:units/unit-elise), [Beruka](db:units/unit-beruka), [Xander](db:units/unit-xander), [Selena](db:units/unit-selena), [Leo](db:units/unit-leo). **Medium:** [Hinoka](db:units/unit-hinoka)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Elise](db:units/unit-elise), [Beruka](db:units/unit-beruka), [Xander](db:units/unit-xander), [Selena](db:units/unit-selena), [Leo](db:units/unit-leo). **Medium:** [Hinoka](db:units/unit-hinoka), [Azura](db:units/unit-azura), [Sakura](db:units/unit-sakura)"
+    }
+   }
+  },
+  {
+   "id": "unit-laslow",
+   "name": "Laslow",
+   "firstSeen": "032-conquest-chapter-12",
+   "joins": "**Conquest:** [Chapter 12](db:maps/map-conquest-chapter-12). From the start. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Turn 3",
+   "cls": "**Conquest:** [Mercenary](db:classes/class-mercenary) Lv 12. **Revelation:** [Mercenary](db:classes/class-mercenary) Lv 16",
+   "bases": "**Conquest:** HP 28 · Str 15 · Mag 0 · Skl 16 · Spd 13 · Lck 14 · Def 10 · Res 7. **Revelation:** HP 30 · Str 17 · Mag 0 · Skl 19 · Spd 16 · Lck 16 · Def 12 · Res 8",
+   "growths": "HP 60% · Str 60% · Mag 0% · Skl 65% · Spd 45% · Lck 60% · Def 45% · Res 30%",
+   "limits": "Str +1 · Skl +2 · Spd −1 · Lck +1 · Def −1 · Res −1",
+   "ranks": "Sword C",
+   "skills": "[Good Fortune](db:skills/skill-good-fortune), [Strong Riposte](db:skills/skill-strong-riposte)",
+   "personal": "[Fancy Footwork](db:skills/skill-fancy-footwork): Rally: allies within 2 spaces gain 1 Strength and 1 Speed for one turn (uses the unit's action)",
+   "gear": "[Steel Sword](db:items/item-steel-sword), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Hero](db:classes/class-hero). [Heart Seal](db:items/item-heart-seal): [Ninja](db:classes/class-ninja)",
+   "partners": "**Fast:** [Peri](db:units/unit-peri). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Orochi](db:units/unit-orochi), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Selena](db:units/unit-selena)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Keaton](db:units/unit-keaton), [Xander](db:units/unit-xander)",
+   "family": "Child: :spoiler[[Soleil](db:units/unit-soleil)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Mercenary](db:classes/class-mercenary) Lv 12. **Revelation:** [Hero](db:classes/class-hero) Lv 1",
+     "bases": "**Conquest:** HP 28 · Str 15 · Mag 0 · Skl 16 · Spd 13 · Lck 14 · Def 10 · Res 7. **Revelation:** HP 36 · Str 23 · Mag 0 · Skl 24 · Spd 19 · Lck 20 · Def 16 · Res 9",
+     "skills": "[Good Fortune](db:skills/skill-good-fortune), [Strong Riposte](db:skills/skill-strong-riposte), [Rally Resistance](db:skills/skill-rally-resistance) (Revelation)",
+     "gear": "**Conquest:** [Steel Sword](db:items/item-steel-sword), [Vulnerary](db:items/item-vulnerary). **Revelation:** [Steel Sword](db:items/item-steel-sword), [Iron Axe](db:items/item-iron-axe), [Vulnerary](db:items/item-vulnerary)",
+     "classes": "[Mercenary](db:classes/class-mercenary), [Hero](db:classes/class-hero). [Heart Seal](db:items/item-heart-seal): [Spear Fighter](db:classes/class-spear-fighter)",
+     "partners": "**Fast:** [Peri](db:units/unit-peri), [Selena](db:units/unit-selena). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Orochi](db:units/unit-orochi), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu)",
+     "friends": "**Fast:** [Odin](db:units/unit-odin), [Xander](db:units/unit-xander). **Medium:** [Corrin](db:units/unit-corrin) (m), [Saizo](db:units/unit-saizo), [Keaton](db:units/unit-keaton)"
+    }
+   }
+  },
+  {
+   "id": "unit-peri",
+   "name": "Peri",
+   "firstSeen": "032-conquest-chapter-12",
+   "joins": "**Conquest:** [Chapter 12](db:maps/map-conquest-chapter-12). From the start. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Turn 3",
+   "cls": "**Conquest:** [Cavalier](db:classes/class-cavalier) Lv 10. **Revelation:** [Cavalier](db:classes/class-cavalier) Lv 16",
+   "bases": "**Conquest:** HP 25 · Str 13 · Mag 0 · Skl 9 · Spd 13 · Lck 9 · Def 10 · Res 10. **Revelation:** HP 27 · Str 16 · Mag 0 · Skl 10 · Spd 15 · Lck 12 · Def 12 · Res 11",
+   "growths": "HP 40% · Str 65% · Mag 5% · Skl 40% · Spd 60% · Lck 50% · Def 35% · Res 50%",
+   "limits": "Str +1 · Skl −1 · Spd +1 · Def −2 · Res +2",
+   "ranks": "Sword D, Lance C",
+   "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter)",
+   "personal": "[Bloodthirst](db:skills/skill-bloodthirst): Strength, Magic, Skill and Speed rise by 4 for one turn (after starting a fight and killing the enemy)",
+   "gear": "**Conquest:** [Steel Lance](db:items/item-steel-lance), [Iron Sword](db:items/item-iron-sword). **Revelation:** [Javelin](db:items/item-javelin), [Steel Lance](db:items/item-steel-lance), [Iron Sword](db:items/item-iron-sword)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Great Knight](db:classes/class-great-knight). [Heart Seal](db:items/item-heart-seal): [Dark Mage](db:classes/class-dark-mage)",
+   "partners": "**Fast:** [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow). **Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Hinata](db:units/unit-hinata), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Leo](db:units/unit-leo)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Kagero](db:units/unit-kagero), [Charlotte](db:units/unit-charlotte), [Felicia](db:units/unit-felicia), [Selena](db:units/unit-selena)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Cavalier](db:classes/class-cavalier) Lv 10. **Revelation:** [Great Knight](db:classes/class-great-knight) Lv 1",
+     "bases": "**Conquest:** HP 25 · Str 13 · Mag 6 · Skl 9 · Spd 13 · Lck 9 · Def 10 · Res 14. **Revelation:** HP 33 · Str 24 · Mag 9 · Skl 14 · Spd 20 · Lck 14 · Def 19 · Res 18",
+     "growths": "HP 40% · Str 65% · Mag 35% · Skl 40% · Spd 60% · Lck 50% · Def 35% · Res 50%",
+     "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter), [Lifetaker](db:skills/skill-lifetaker) (Revelation)",
+     "gear": "**Conquest:** [Steel Lance](db:items/item-steel-lance), [Iron Sword](db:items/item-iron-sword). **Revelation:** [Bolt Naginata](db:items/item-bolt-naginata), [Steel Lance](db:items/item-steel-lance), [Iron Sword](db:items/item-iron-sword)"
+    }
+   }
+  },
+  {
+   "id": "unit-percy",
+   "name": "Percy",
+   "firstSeen": "055-paralogue-19",
+   "joins": "[Paralogue 19](db:maps/map-paralogue-19), opened by the marriage of [Arthur](db:units/unit-arthur). Conquest and Revelation",
+   "cls": "[Wyvern Rider](db:classes/class-wyvern-rider) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 10 · Mag 0 · Skl 11 · Spd 10 · Lck 17 · Def 15 · Res 4 before the parents' share",
+   "growths": "HP 40% · Str 45% · Mag 10% · Skl 55% · Spd 50% · Lck 80% · Def 75% · Res 15% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Axe D",
+   "skills": "[Strength +2](db:skills/skill-strength-plus-2), [Lunge](db:skills/skill-lunge)",
+   "personal": "[Fortunate Son](db:skills/skill-fortunate-son): Allies within 2 spaces gain 15 Dodge. The unit itself gains 5",
+   "gear": "[Hand Axe](db:items/item-hand-axe), [Iron Axe](db:items/item-iron-axe)",
+   "classes": "[Wyvern Rider](db:classes/class-wyvern-rider), [Wyvern Lord](db:classes/class-wyvern-lord), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame)",
+   "family": "Child of [Arthur](db:units/unit-arthur). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Hand Axe](db:items/item-hand-axe), [Iron Axe](db:items/item-iron-axe), [Hammer](db:items/item-hammer)"
+    }
+   }
+  },
+  {
+   "id": "unit-benny",
+   "name": "Benny",
+   "firstSeen": "057-conquest-chapter-13",
+   "joins": "**Conquest:** [Chapter 13](db:maps/map-conquest-chapter-13). Turn 3. **Revelation:** [Chapter 14](db:maps/map-revelation-chapter-14). Elise must talk to him before Silas falls. Can be missed",
+   "cls": "[Knight](db:classes/class-knight) Lv 15",
+   "bases": "HP 31 · Str 15 · Mag 0 · Skl 15 · Spd 6 · Lck 12 · Def 19 · Res 10",
+   "growths": "HP 70% · Str 60% · Mag 0% · Skl 65% · Spd 15% · Lck 45% · Def 75% · Res 45%",
+   "limits": "Spd −3 · Def +3 · Res +1",
+   "ranks": "Lance C",
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2), [Natural Cover](db:skills/skill-natural-cover)",
+   "personal": "[Fierce Mien](db:skills/skill-fierce-mien): Enemies within 2 spaces lose 10 Avoid",
+   "gear": "**Conquest:** [Steel Lance](db:items/item-steel-lance). **Revelation:** [Iron Lance](db:items/item-iron-lance)",
+   "classes": "[Knight](db:classes/class-knight), [General](db:classes/class-general). [Heart Seal](db:items/item-heart-seal): [Fighter](db:classes/class-fighter)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Hayato](db:units/unit-hayato), [Arthur](db:units/unit-arthur), [Keaton](db:units/unit-keaton)",
+   "family": "Child: :spoiler[[Ignatius](db:units/unit-ignatius)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Knight](db:classes/class-knight) Lv 12. **Revelation:** [Knight](db:classes/class-knight) Lv 17",
+     "bases": "**Conquest:** HP 31 · Str 15 · Mag 0 · Skl 15 · Spd 6 · Lck 12 · Def 19 · Res 10. **Revelation:** HP 34 · Str 17 · Mag 0 · Skl 18 · Spd 7 · Lck 14 · Def 22 · Res 14",
+     "skills": "[Defense +2](db:skills/skill-defense-plus-2), [Natural Cover](db:skills/skill-natural-cover), [Aegis](db:skills/skill-aegis) (Revelation)",
+     "gear": "[Steel Lance](db:items/item-steel-lance)",
+     "partners": "**Fast:** [Charlotte](db:units/unit-charlotte). **Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Oboro](db:units/unit-oboro), [Camilla](db:units/unit-camilla), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)"
+    }
+   }
+  },
+  {
+   "id": "unit-charlotte",
+   "name": "Charlotte",
+   "firstSeen": "057-conquest-chapter-13",
+   "joins": "**Conquest:** [Chapter 13](db:maps/map-conquest-chapter-13). Turn 3. **Revelation:** [Chapter 14](db:maps/map-revelation-chapter-14). Elise must talk to her before Silas falls. Can be missed",
+   "cls": "[Fighter](db:classes/class-fighter) Lv 10",
+   "bases": "HP 28 · Str 15 · Mag 0 · Skl 10 · Spd 13 · Lck 9 · Def 8 · Res 2",
+   "growths": "HP 85% · Str 75% · Mag 0% · Skl 50% · Spd 65% · Lck 50% · Def 25% · Res 5%",
+   "limits": "Str +3 · Spd +2 · Def −2 · Res −2",
+   "ranks": "Axe C",
+   "skills": "[HP +5](db:skills/skill-hp-plus-5), [Gamble](db:skills/skill-gamble)",
+   "personal": "[Unmask](db:skills/skill-unmask): Deals 4 more damage and gains 20 critical rate (against women)",
+   "gear": "[Steel Axe](db:items/item-steel-axe)",
+   "classes": "[Fighter](db:classes/class-fighter), [Berserker](db:classes/class-berserker). [Heart Seal](db:items/item-heart-seal): [Troubadour](db:classes/class-troubadour)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Keaton](db:units/unit-keaton), [Benny](db:units/unit-benny), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Beruka](db:units/unit-beruka), [Rinkah](db:units/unit-rinkah)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "cls": "**Conquest:** [Fighter](db:classes/class-fighter) Lv 12. **Revelation:** [Fighter](db:classes/class-fighter) Lv 16",
+     "bases": "**Conquest:** HP 30 · Str 17 · Mag 0 · Skl 11 · Spd 14 · Lck 10 · Def 9 · Res 2. **Revelation:** HP 33 · Str 20 · Mag 0 · Skl 13 · Spd 17 · Lck 12 · Def 10 · Res 3",
+     "skills": "[HP +5](db:skills/skill-hp-plus-5), [Gamble](db:skills/skill-gamble), [Spendthrift](db:skills/skill-spendthrift) (Revelation)",
+     "partners": "**Fast:** [Benny](db:units/unit-benny). **Medium:** [Corrin](db:units/unit-corrin) (m), [Odin](db:units/unit-odin), [Saizo](db:units/unit-saizo), [Silas](db:units/unit-silas), [Jakob](db:units/unit-jakob), [Kaze](db:units/unit-kaze), [Niles](db:units/unit-niles), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Keaton](db:units/unit-keaton), [Xander](db:units/unit-xander), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo)"
+    }
+   }
+  },
+  {
+   "id": "unit-leo",
+   "name": "Leo",
+   "firstSeen": "062-conquest-chapter-14",
+   "joins": "**Conquest:** [Chapter 14](db:maps/map-conquest-chapter-14). From the start. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Turn 2",
+   "cls": "[Dark Knight](db:classes/class-dark-knight) Lv 2",
+   "bases": "HP 34 · Str 14 · Mag 20 · Skl 14 · Spd 15 · Lck 15 · Def 16 · Res 20",
+   "growths": "HP 60% · Str 45% · Mag 65% · Skl 40% · Spd 50% · Lck 50% · Def 45% · Res 50%",
+   "limits": "Str −2 · Mag +2 · Spd −2 · Res +2",
+   "ranks": "Sword D, Tome C",
+   "skills": "[Heartseeker](db:skills/skill-heartseeker), [Malefic Aura](db:skills/skill-malefic-aura)",
+   "personal": "[Pragmatic](db:skills/skill-pragmatic): Deals 3 more damage and takes 1 less (against wounded enemies)",
+   "gear": "**Conquest:** [Brynhildr](db:items/item-brynhildr), [Iron Sword](db:items/item-iron-sword). **Revelation:** [Brynhildr](db:items/item-brynhildr)",
+   "classes": "[Dark Knight](db:classes/class-dark-knight), [Dark Mage](db:classes/class-dark-mage). [Heart Seal](db:items/item-heart-seal): [Troubadour](db:classes/class-troubadour)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f). **Medium:** [Azura](db:units/unit-azura), [Effie](db:units/unit-effie), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Selena](db:units/unit-selena)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Elise](db:units/unit-elise), [Odin](db:units/unit-odin), [Camilla](db:units/unit-camilla), [Niles](db:units/unit-niles), [Xander](db:units/unit-xander). **Medium:** [Takumi](db:units/unit-takumi)",
+   "family": "Child: :spoiler[[Forrest](db:units/unit-forrest)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Elise](db:units/unit-elise), [Odin](db:units/unit-odin), [Camilla](db:units/unit-camilla), [Niles](db:units/unit-niles), [Xander](db:units/unit-xander). **Medium:** [Takumi](db:units/unit-takumi), [Ryoma](db:units/unit-ryoma)"
+    }
+   }
+  },
+  {
+   "id": "unit-keaton",
+   "name": "Keaton",
+   "firstSeen": "062-conquest-chapter-14",
+   "joins": "**Conquest:** [Chapter 14](db:maps/map-conquest-chapter-14). Corrin talks to him. Can fall before that. **Revelation:** [Chapter 13](db:maps/map-revelation-chapter-13). From the start",
+   "cls": "[Wolfskin](db:classes/class-wolfskin) Lv 15",
+   "bases": "HP 35 · Str 19 · Mag 0 · Skl 10 · Spd 13 · Lck 9 · Def 16 · Res 7",
+   "growths": "HP 80% · Str 80% · Mag 0% · Skl 25% · Spd 50% · Lck 35% · Def 60% · Res 25%",
+   "limits": "Str +3 · Skl −2 · Spd −1 · Def +2 · Res −1",
+   "ranks": "Stone C",
+   "skills": "[Odd Shaped](db:skills/skill-odd-shaped), [Beastbane](db:skills/skill-beastbane)",
+   "personal": "[Collector](db:skills/skill-collector): Hands you three gems or ingredients (Luck, in %, turns 1 to 7)",
+   "gear": "**Conquest:** [Beaststone](db:items/item-beaststone), [Beastrune](db:items/item-beastrune). **Revelation:** [Beaststone](db:items/item-beaststone)",
+   "classes": "[Wolfskin](db:classes/class-wolfskin), [Wolfssegner](db:classes/class-wolfssegner). [Heart Seal](db:items/item-heart-seal): [Fighter](db:classes/class-fighter)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Azura](db:units/unit-azura), [Elise](db:units/unit-elise), [Effie](db:units/unit-effie), [Hana](db:units/unit-hana), [Camilla](db:units/unit-camilla), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Peri](db:units/unit-peri), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Rinkah](db:units/unit-rinkah), [Selena](db:units/unit-selena)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Kaden](db:units/unit-kaden), [Arthur](db:units/unit-arthur), [Laslow](db:units/unit-laslow), [Benny](db:units/unit-benny)",
+   "family": "Child: :spoiler[[Velouria](db:units/unit-velouria)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "classes": "[Wolfskin](db:classes/class-wolfskin), [Wolfssegner](db:classes/class-wolfssegner). [Heart Seal](db:items/item-heart-seal): [Spear Fighter](db:classes/class-spear-fighter)"
+    }
+   }
+  },
+  {
+   "id": "unit-kumagera",
+   "name": "Kumagera",
+   "firstSeen": "062-conquest-chapter-14",
+   "joins": "Capture in [Conquest Chapter 14](db:maps/map-conquest-chapter-14) with [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Oni Chieftain](db:classes/class-oni-chieftain) Lv 1",
+   "bases": "HP 38 · Str 23 · Mag 14 · Skl 13 · Spd 14 · Lck 5 · Def 21 · Res 13",
+   "growths": "HP 75% · Str 75% · Mag 25% · Skl 45% · Spd 30% · Lck 15% · Def 65% · Res 15%",
+   "limits": "Str +1 · Skl +1 · Lck −1 · Def +1 · Res −1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Countermagic](db:skills/skill-countermagic), [Darting Blow](db:skills/skill-darting-blow), [Certain Blow](db:skills/skill-certain-blow)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Oni Chieftain](db:classes/class-oni-chieftain), [Oni Savage](db:classes/class-oni-savage)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child"
+  },
+  {
+   "id": "unit-soleil",
+   "name": "Soleil",
+   "firstSeen": "066-paralogue-21",
+   "joins": "[Paralogue 21](db:maps/map-paralogue-21), opened by the marriage of [Laslow](db:units/unit-laslow). Conquest and Revelation",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 12 · Mag 1 · Skl 10 · Spd 12 · Lck 9 · Def 10 · Res 8 before the parents' share",
+   "growths": "HP 35% · Str 75% · Mag 0% · Skl 55% · Spd 50% · Lck 50% · Def 45% · Res 45% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Sword D",
+   "skills": "[Good Fortune](db:skills/skill-good-fortune), [Strong Riposte](db:skills/skill-strong-riposte)",
+   "personal": "[Sisterhood](db:skills/skill-sisterhood): Deals 2 more damage and takes 2 less (when supported by a woman)",
+   "gear": "[Iron Sword](db:items/item-iron-sword), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Hero](db:classes/class-hero), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Mitama](db:units/unit-mitama), [Sophie](db:units/unit-sophie)",
+   "family": "Child of [Laslow](db:units/unit-laslow). The other parent is whoever you choose"
+  },
+  {
+   "id": "unit-zhara",
+   "name": "Zhara",
+   "firstSeen": "066-paralogue-21",
+   "joins": "Capture in [Paralogue 21](db:maps/map-paralogue-21) with [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Mercenary](db:classes/class-mercenary) Lv 10",
+   "bases": "HP 32 · Str 13 · Mag 0 · Skl 16 · Spd 12 · Lck 8 · Def 11 · Res 7",
+   "growths": "HP 50% · Str 50% · Mag 10% · Skl 55% · Spd 50% · Lck 65% · Def 45% · Res 35%",
+   "limits": "Str −2 · Mag +2 · Skl −2 · Spd +1 · Lck +3 · Def −3 · Res +1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Pass](db:skills/skill-pass), [Countermagic](db:skills/skill-countermagic), [Sol](db:skills/skill-sol)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Mercenary](db:classes/class-mercenary), [Hero](db:classes/class-hero)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child"
+  },
+  {
+   "id": "unit-nina",
+   "name": "Nina",
+   "firstSeen": "068-paralogue-22",
+   "joins": "[Paralogue 22](db:maps/map-paralogue-22), opened by the marriage of [Niles](db:units/unit-niles). Conquest and Revelation",
+   "cls": "[Outlaw](db:classes/class-outlaw) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 21 · Str 11 · Mag 6 · Skl 9 · Spd 13 · Lck 12 · Def 5 · Res 14 before the parents' share",
+   "growths": "HP 30% · Str 55% · Mag 35% · Skl 45% · Spd 60% · Lck 50% · Def 25% · Res 65% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Bow D",
+   "skills": "[Locktouch](db:skills/skill-locktouch), [Movement +1](db:skills/skill-movement-plus-1)",
+   "personal": "[Daydream](db:skills/skill-daydream): Deals 2 more damage and takes 2 less (next to two men who are paired up)",
+   "gear": "[Iron Bow](db:items/item-iron-bow)",
+   "classes": "[Outlaw](db:classes/class-outlaw), [Adventurer](db:classes/class-adventurer), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Asugi](db:units/unit-asugi), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Soleil](db:units/unit-soleil), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori)",
+   "family": "Child of [Niles](db:units/unit-niles). The other parent is whoever you choose"
+  },
+  {
+   "id": "unit-ignatius",
+   "name": "Ignatius",
+   "firstSeen": "069-paralogue-17",
+   "joins": "[Paralogue 17](db:maps/map-paralogue-17), opened by the marriage of [Benny](db:units/unit-benny). Conquest and Revelation",
+   "cls": "[Knight](db:classes/class-knight) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 27 · Str 15 · Mag 0 · Skl 11 · Spd 7 · Lck 10 · Def 14 · Res 8 before the parents' share",
+   "growths": "HP 60% · Str 70% · Mag 0% · Skl 55% · Spd 35% · Lck 65% · Def 65% · Res 35% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Lance D",
+   "skills": "[Defense +2](db:skills/skill-defense-plus-2), [Natural Cover](db:skills/skill-natural-cover)",
+   "personal": "[Guarded Bravery](db:skills/skill-guarded-bravery): Takes 2 less damage when supported, 2 more when not (in every fight)",
+   "gear": "[Iron Lance](db:items/item-iron-lance), [Javelin](db:items/item-javelin), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Knight](db:classes/class-knight), [General](db:classes/class-general), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Asugi](db:units/unit-asugi), [Siegbert](db:units/unit-siegbert), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "family": "Child of [Benny](db:units/unit-benny). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Iron Lance](db:items/item-iron-lance), [Javelin](db:items/item-javelin), [Guard Naginata](db:items/item-guard-naginata), [Vulnerary](db:items/item-vulnerary)"
+    }
+   }
+  },
+  {
+   "id": "unit-xander",
+   "name": "Xander",
+   "firstSeen": "070-conquest-chapter-16",
+   "joins": "**Conquest:** [Chapter 16](db:maps/map-conquest-chapter-16). From the start. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Turn 2",
+   "cls": "[Paladin](db:classes/class-paladin) Lv 4",
+   "bases": "HP 38 · Str 23 · Mag 4 · Skl 18 · Spd 15 · Lck 20 · Def 23 · Res 11",
+   "growths": "HP 55% · Str 65% · Mag 5% · Skl 50% · Spd 45% · Lck 75% · Def 50% · Res 25%",
+   "limits": "Str +2 · Mag −1 · Skl −1 · Spd −1 · Lck +2 · Def +1 · Res −2",
+   "ranks": "Sword B, Lance D",
+   "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter)",
+   "personal": "[Chivalry](db:skills/skill-chivalry): Deals 2 more damage and takes 2 less (against enemies at full HP)",
+   "gear": "[Siegfried](db:items/item-siegfried)",
+   "classes": "[Paladin](db:classes/class-paladin), [Cavalier](db:classes/class-cavalier). [Heart Seal](db:items/item-heart-seal): [Wyvern Rider](db:classes/class-wyvern-rider)",
+   "partners": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Peri](db:units/unit-peri). **Medium:** [Azura](db:units/unit-azura), [Effie](db:units/unit-effie), [Sakura](db:units/unit-sakura), [Charlotte](db:units/unit-charlotte), [Nyx](db:units/unit-nyx), [Hinoka](db:units/unit-hinoka), [Felicia](db:units/unit-felicia), [Beruka](db:units/unit-beruka), [Mozu](db:units/unit-mozu), [Selena](db:units/unit-selena)",
+   "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Elise](db:units/unit-elise), [Camilla](db:units/unit-camilla), [Leo](db:units/unit-leo). **Medium:** [Kaze](db:units/unit-kaze), [Laslow](db:units/unit-laslow), [Ryoma](db:units/unit-ryoma)",
+   "family": "Child: :spoiler[[Siegbert](db:units/unit-siegbert)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (m), [Elise](db:units/unit-elise), [Camilla](db:units/unit-camilla), [Laslow](db:units/unit-laslow), [Leo](db:units/unit-leo). **Medium:** [Kaze](db:units/unit-kaze), [Ryoma](db:units/unit-ryoma), [Silas](db:units/unit-silas), [Takumi](db:units/unit-takumi)"
+    }
+   }
+  },
+  {
+   "id": "unit-ophelia",
+   "name": "Ophelia",
+   "firstSeen": "071-paralogue-20",
+   "joins": "[Paralogue 20](db:maps/map-paralogue-20), opened by the marriage of [Odin](db:units/unit-odin). Conquest and Revelation",
+   "cls": "[Dark Mage](db:classes/class-dark-mage) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 3 · Mag 12 · Skl 9 · Spd 10 · Lck 13 · Def 5 · Res 10 before the parents' share",
+   "growths": "HP 45% · Str 25% · Mag 65% · Skl 40% · Spd 55% · Lck 65% · Def 25% · Res 40% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Tome D",
+   "skills": "[Heartseeker](db:skills/skill-heartseeker), [Malefic Aura](db:skills/skill-malefic-aura)",
+   "personal": "[Bibliophile](db:skills/skill-bibliophile): Critical rate rises by 10 (while carrying three or more tomes or scrolls)",
+   "gear": "[Thunder](db:items/item-thunder), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Dark Mage](db:classes/class-dark-mage), [Sorcerer](db:classes/class-sorcerer), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Shigure](db:units/unit-shigure), [Shiro](db:units/unit-shiro), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Midori](db:units/unit-midori)",
+   "family": "Child of [Odin](db:units/unit-odin). The other parent is whoever you choose"
+  },
+  {
+   "id": "unit-senno",
+   "name": "Senno",
+   "firstSeen": "071-paralogue-20",
+   "joins": "Capture in [Paralogue 20](db:maps/map-paralogue-20) with [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Apothecary](db:classes/class-apothecary) Lv 12",
+   "bases": "HP 34 · Str 11 · Mag 0 · Skl 12 · Spd 12 · Lck 12 · Def 11 · Res 9",
+   "growths": "HP 65% · Str 60% · Mag 20% · Skl 60% · Spd 40% · Lck 30% · Def 50% · Res 30%",
+   "limits": "Str −2 · Mag +2 · Spd +1 · Lck +1 · Def −3 · Res +1",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Potent Potion](db:skills/skill-potent-potion), [Lucky Seven](db:skills/skill-lucky-seven), [Seal Magic](db:skills/skill-seal-magic)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Apothecary](db:classes/class-apothecary), [Merchant](db:classes/class-merchant)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child"
+  },
+  {
+   "id": "unit-velouria",
+   "name": "Velouria",
+   "firstSeen": "072-paralogue-18",
+   "joins": "[Paralogue 18](db:maps/map-paralogue-18), opened by the marriage of [Keaton](db:units/unit-keaton). Conquest and Revelation",
+   "cls": "[Wolfskin](db:classes/class-wolfskin) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 26 · Str 14 · Mag 0 · Skl 10 · Spd 12 · Lck 11 · Def 13 · Res 8 before the parents' share",
+   "growths": "HP 70% · Str 70% · Mag 0% · Skl 45% · Spd 55% · Lck 40% · Def 55% · Res 30% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Stone D",
+   "skills": "[Odd Shaped](db:skills/skill-odd-shaped), [Beastbane](db:skills/skill-beastbane)",
+   "personal": "[Goody Basket](db:skills/skill-goody-basket): Heals 10 HP at the start of the turn (Luck, in %)",
+   "gear": "[Beaststone](db:items/item-beaststone), [Beastrune](db:items/item-beastrune), [Vulnerary](db:items/item-vulnerary)",
+   "classes": "[Wolfskin](db:classes/class-wolfskin), [Wolfssegner](db:classes/class-wolfssegner), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Kiragi](db:units/unit-kiragi), [Shigure](db:units/unit-shigure), [Siegbert](db:units/unit-siegbert), [Dwyer](db:units/unit-dwyer), [Hisame](db:units/unit-hisame), [Forrest](db:units/unit-forrest), [Percy](db:units/unit-percy)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Sophie](db:units/unit-sophie)",
+   "family": "Child of [Keaton](db:units/unit-keaton). The other parent is whoever you choose"
+  },
+  {
+   "id": "unit-forrest",
+   "name": "Forrest",
+   "firstSeen": "075-paralogue-16",
+   "joins": "[Paralogue 16](db:maps/map-paralogue-16), opened by the marriage of [Leo](db:units/unit-leo). Conquest and Revelation",
+   "cls": "[Troubadour](db:classes/class-troubadour) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 23 · Str 5 · Mag 12 · Skl 8 · Spd 9 · Lck 9 · Def 7 · Res 17 before the parents' share",
+   "growths": "HP 55% · Str 15% · Mag 75% · Skl 40% · Spd 45% · Lck 40% · Def 25% · Res 70% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Staff D",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Gentilhomme](db:skills/skill-gentilhomme)",
+   "personal": "[Fierce Counter](db:skills/skill-fierce-counter): Deals 2 more damage (when attacked by a man)",
+   "classes": "[Troubadour](db:classes/class-troubadour), [Strategist](db:classes/class-strategist), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Selkie](db:units/unit-selkie), [Rhajat](db:units/unit-rhajat), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kiragi](db:units/unit-kiragi), [Shigure](db:units/unit-shigure), [Siegbert](db:units/unit-siegbert)",
+   "family": "Child of [Leo](db:units/unit-leo). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "bases": "HP 23 · Str 5 · Mag 13 · Skl 8 · Spd 9 · Lck 9 · Def 7 · Res 17 before the parents' share",
+     "gear": "[Recover](db:items/item-recover)"
+    }
+   }
+  },
+  {
+   "id": "unit-gazak",
+   "name": "Gazak",
+   "firstSeen": "075-paralogue-16",
+   "joins": "Capture in [Paralogue 16](db:maps/map-paralogue-16) with [Niles](db:units/unit-niles), then win over in the Prison",
+   "cls": "[Fighter](db:classes/class-fighter) Lv 12",
+   "bases": "HP 34 · Str 18 · Mag 0 · Skl 16 · Spd 14 · Lck 9 · Def 12 · Res 7",
+   "growths": "HP 95% · Str 60% · Mag 5% · Skl 40% · Spd 40% · Lck 20% · Def 70% · Res 15%",
+   "limits": "Str +1 · Mag −1 · Skl −2 · Spd −2 · Lck −2 · Def +3 · Res +3",
+   "ranks": "Not recorded for prisoners",
+   "skills": "[Pavise](db:skills/skill-pavise), [Certain Blow](db:skills/skill-certain-blow), [Good Fortune](db:skills/skill-good-fortune)",
+   "personal": "None",
+   "gear": "Nothing",
+   "classes": "[Fighter](db:classes/class-fighter), [Berserker](db:classes/class-berserker)",
+   "partners": "Nobody: prisoners have no supports",
+   "family": "No child"
+  },
+  {
+   "id": "unit-siegbert",
+   "name": "Siegbert",
+   "firstSeen": "076-paralogue-15",
+   "joins": "[Paralogue 15](db:maps/map-paralogue-15), opened by the marriage of [Xander](db:units/unit-xander). Conquest and Revelation",
+   "cls": "[Cavalier](db:classes/class-cavalier) Lv 10; Lv 14 after Chapter 13, Lv 20 after Chapter 17. With an [Offspring Seal](db:items/item-offspring-seal) from Chapter 18 on",
+   "bases": "HP 24 · Str 11 · Mag 2 · Skl 12 · Spd 11 · Lck 10 · Def 11 · Res 6 before the parents' share",
+   "growths": "HP 50% · Str 60% · Mag 5% · Skl 55% · Spd 55% · Lck 60% · Def 45% · Res 25% with the first class; the parents change it",
+   "limits": "From the parents",
+   "ranks": "Sword D, Lance D",
+   "skills": "[Elbow Room](db:skills/skill-elbow-room), [Shelter](db:skills/skill-shelter)",
+   "personal": "[Gallant](db:skills/skill-gallant): The woman he supports deals 2 more damage (while supporting a woman)",
+   "gear": "[Iron Sword](db:items/item-iron-sword), [Iron Lance](db:items/item-iron-lance), [Javelin](db:items/item-javelin), [Concoction](db:items/item-concoction)",
+   "classes": "[Cavalier](db:classes/class-cavalier), [Paladin](db:classes/class-paladin), plus one class line from each parent",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f), [Nina](db:units/unit-nina), [Ophelia](db:units/unit-ophelia), [Kana](db:units/unit-kana) (f), [Soleil](db:units/unit-soleil), [Sophie](db:units/unit-sophie), [Velouria](db:units/unit-velouria), [Caeldori](db:units/unit-caeldori), [Mitama](db:units/unit-mitama), [Midori](db:units/unit-midori)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Ignatius](db:units/unit-ignatius), [Kana](db:units/unit-kana) (m), [Shiro](db:units/unit-shiro), [Forrest](db:units/unit-forrest)",
+   "family": "Child of [Xander](db:units/unit-xander). The other parent is whoever you choose",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "gear": "[Iron Sword](db:items/item-iron-sword), [Armorslayer](db:items/item-armorslayer), [Iron Lance](db:items/item-iron-lance), [Javelin](db:items/item-javelin), [Concoction](db:items/item-concoction)"
+    }
+   }
+  },
+  {
+   "id": "unit-flora",
+   "name": "Flora",
+   "firstSeen": "098-conquest-chapter-18",
+   "joins": "**Conquest:** In the castle after Chapter 18, with a level 3 Ballista, Launcher or Fire Orb. **Revelation:** In the castle after Chapter 22, with a level 3 Ballista, Launcher or Fire Orb",
+   "cls": "[Maid](db:classes/class-maid) Lv 5",
+   "bases": "HP 29 · Str 18 · Mag 16 · Skl 25 · Spd 15 · Lck 11 · Def 14 · Res 23",
+   "growths": "HP 35% · Str 50% · Mag 30% · Skl 60% · Spd 45% · Lck 45% · Def 35% · Res 40%",
+   "limits": "Str +1 · Mag −1 · Skl +2 · Lck −1 · Def +1 · Res −1",
+   "ranks": "Dagger C, Staff B",
+   "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Demoiselle](db:skills/skill-demoiselle), [Live to Serve](db:skills/skill-live-to-serve)",
+   "personal": "[Icy Blood](db:skills/skill-icy-blood): The attacker takes half the damage and loses 3 Skill and 3 Speed (when wounded and attacked from 2 or more spaces away)",
+   "classes": "[Maid](db:classes/class-maid), [Troubadour](db:classes/class-troubadour). [Heart Seal](db:items/item-heart-seal): [Dark Mage](db:classes/class-dark-mage), [Mercenary](db:classes/class-mercenary)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (m)",
+   "friends": "**Fast:** [Felicia](db:units/unit-felicia). **Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "family": "The child belongs to the man she marries",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Conquest:** Automatically after Chapter 18. **Revelation:** [Chapter 17](db:maps/map-revelation-chapter-17). Automatically",
+     "cls": "[Maid](db:classes/class-maid) Lv 25",
+     "bases": "HP 29 · Str 19 · Mag 21 · Skl 25 · Spd 20 · Lck 11 · Def 14 · Res 25",
+     "skills": "[Resistance +2](db:skills/skill-resistance-plus-2), [Demoiselle](db:skills/skill-demoiselle), [Live to Serve](db:skills/skill-live-to-serve), [Tomebreaker](db:skills/skill-tomebreaker), [Seal Speed](db:skills/skill-seal-speed)",
+     "partners": "**Fast:** [Corrin](db:units/unit-corrin) (m). **Medium:** [Jakob](db:units/unit-jakob)",
+     "friends": "**Fast:** [Corrin](db:units/unit-corrin) (f), [Felicia](db:units/unit-felicia)"
+    }
+   }
+  },
+  {
+   "id": "unit-fuga",
+   "name": "Fuga",
+   "firstSeen": "107-revelation-chapter-18",
+   "joins": "**Revelation:** In the castle after Chapter 18, with a level 3 Hot Spring",
+   "cls": "[Master of Arms](db:classes/class-master-of-arms) Lv 10",
+   "bases": "HP 41 · Str 29 · Mag 0 · Skl 27 · Spd 25 · Lck 18 · Def 29 · Res 15",
+   "growths": "HP 40% · Str 35% · Mag 0% · Skl 25% · Spd 15% · Lck 30% · Def 20% · Res 10%",
+   "limits": "Str +2 · Mag −1 · Skl +1 · Lck −1 · Def +2 · Res −2",
+   "ranks": "Sword B, Lance C, Axe C",
+   "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Vantage](db:skills/skill-vantage), [Seal Strength](db:skills/skill-seal-strength)",
+   "personal": "[Wind Disciple](db:skills/skill-wind-disciple): Hit and Avoid rise by 10 (below full HP)",
+   "classes": "[Master of Arms](db:classes/class-master-of-arms), [Samurai](db:classes/class-samurai). [Heart Seal](db:items/item-heart-seal): [Oni Savage](db:classes/class-oni-savage), [Monk](db:classes/class-monk)",
+   "partners": "**Medium:** [Corrin](db:units/unit-corrin) (f)",
+   "friends": "**Medium:** [Corrin](db:units/unit-corrin) (m), [Hayato](db:units/unit-hayato)",
+   "family": "No child of his own. With Corrin as his wife: :spoiler[[Kana](db:units/unit-kana)]",
+   "variants": {
+    "mod:abyssal-bloodline": {
+     "joins": "**Revelation:** [Chapter 23](db:maps/map-revelation-chapter-23). Automatically",
+     "skills": "[Duelist's Blow](db:skills/skill-duelists-blow), [Vantage](db:skills/skill-vantage), [Seal Strength](db:skills/skill-seal-strength), [Quick Draw](db:skills/skill-quick-draw)",
+     "friends": "**Fast:** [Hayato](db:units/unit-hayato). **Medium:** [Corrin](db:units/unit-corrin) (m), [Ryoma](db:units/unit-ryoma)"
+    }
+   }
+  }
+ ]
+}

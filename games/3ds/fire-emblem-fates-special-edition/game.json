@@ -3,13 +3,14 @@
   "id": "fire-emblem-fates-special-edition",
   "title": "Fire Emblem Fates: Special Edition",
   "series": "fire-emblem",
+  "cover": "media/cover.jpg",
   "platform": "3ds",
   "edition": "Nintendo 3DS Special Edition",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "126-wrap-up",
   "goal": "full-100",
   "device": {
-    "runsVia": "Azahar or Haiku under Proton",
+    "runsVia": "Azahar",
     "compat": "unknown",
     "verified": false
   },
@@ -21,18 +22,549 @@
       "id": "abyssal-bloodline",
       "name": "Abyssal Bloodline",
       "version": "1.2.1",
-      "summary": "Optional challenge patch with public play reports for Birthright and Conquest. Revelation coverage needs verification.",
-      "url": "https://feuniverse.us/t/what-are-your-favorite-gameplay-or-story-romhacks-of-fe-fates/35050",
+      "summary": "Optional overhaul with harder maps on all three campaigns.",
+      "url": "https://gamebanana.com/mods/458120",
       "changes": [
-        "difficulty"
+        "difficulty",
+        "rebalance"
       ],
       "deviceCompat": "unknown"
     }
   ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "001-opening-1",
+    "002-opening-2",
+    "003-birthright-chapter-6",
+    "004-birthright-chapter-7",
+    "005-conquest-chapter-6",
+    "006-conquest-chapter-7",
+    "007-revelation-chapter-6",
+    "008-revelation-chapter-7",
+    "009-supplies-1",
+    "010-revelation-chapter-8",
+    "011-revelation-invasion-1",
+    "012-paralogue-1",
+    "013-birthright-chapter-8",
+    "014-birthright-invasion-1",
+    "015-before-awakening",
+    "016-hidden-truths-1",
+    "017-birthright-chapter-9",
+    "018-anna-on-the-run",
+    "019-birthright-chapter-10",
+    "020-ballistician-blitz",
+    "021-hidden-truths-2",
+    "022-conquest-chapter-8",
+    "023-conquest-invasion-1",
+    "024-conquest-chapter-9",
+    "025-revelation-chapter-9",
+    "026-paralogue-2",
+    "027-paralogue-4",
+    "028-birthright-chapter-11",
+    "029-vanguard-dawn",
+    "030-conquest-chapter-10",
+    "031-conquest-chapter-11",
+    "032-conquest-chapter-12",
+    "033-revelation-chapter-10",
+    "034-paralogue-3",
+    "035-supplies-2",
+    "036-paralogue-13",
+    "037-birthright-chapter-12",
+    "038-witches-trial",
+    "039-museum-melee",
+    "040-revelation-chapter-11",
+    "041-revelation-chapter-12",
+    "042-revelation-chapter-13",
+    "043-paralogue-14",
+    "044-revelation-chapter-14",
+    "045-revelation-chapter-15",
+    "046-paralogue-8",
+    "047-birthright-chapter-13",
+    "048-paralogue-9",
+    "049-revelation-chapter-16",
+    "050-revelation-chapter-17",
+    "051-revelation-invasion-2",
+    "052-paralogue-11",
+    "053-birthright-chapter-14",
+    "054-beach-brawl",
+    "055-paralogue-19",
+    "056-paralogue-10",
+    "057-conquest-chapter-13",
+    "058-paralogue-5",
+    "059-birthright-chapter-15",
+    "060-royal-royale-1",
+    "061-paralogue-12",
+    "062-conquest-chapter-14",
+    "063-paralogue-6",
+    "064-birthright-chapter-16",
+    "065-royal-royale-2",
+    "066-paralogue-21",
+    "067-conquest-chapter-15",
+    "068-paralogue-22",
+    "069-paralogue-17",
+    "070-conquest-chapter-16",
+    "071-paralogue-20",
+    "072-paralogue-18",
+    "073-conquest-chapter-17",
+    "074-conquest-invasion-2",
+    "075-paralogue-16",
+    "076-paralogue-15",
+    "077-paralogue-7",
+    "078-birthright-chapter-17",
+    "079-birthright-invasion-2",
+    "080-supplies-3",
+    "081-birthright-chapter-18",
+    "082-heirs-of-fate-1",
+    "083-birthright-chapter-19",
+    "084-royal-royale-3",
+    "085-birthright-chapter-20",
+    "086-heirs-of-fate-2",
+    "087-birthright-chapter-21",
+    "088-heirs-of-fate-3",
+    "089-birthright-chapter-22",
+    "090-royal-royale-4",
+    "091-birthright-chapter-23",
+    "092-heirs-of-fate-4",
+    "093-birthright-chapter-24",
+    "094-heirs-of-fate-5",
+    "095-birthright-chapter-25",
+    "096-heirs-of-fate-6",
+    "097-birthright-chapter-26",
+    "098-conquest-chapter-18",
+    "099-conquest-chapter-19",
+    "100-conquest-chapter-20",
+    "101-conquest-chapter-21",
+    "102-conquest-chapter-22",
+    "103-conquest-chapter-23",
+    "104-conquest-chapter-24",
+    "105-conquest-chapter-25",
+    "106-conquest-chapter-26",
+    "107-revelation-chapter-18",
+    "108-revelation-chapter-19",
+    "109-revelation-chapter-20",
+    "110-revelation-chapter-21",
+    "111-revelation-chapter-22",
+    "112-revelation-chapter-23",
+    "113-revelation-chapter-24",
+    "114-revelation-chapter-25",
+    "115-revelation-chapter-26",
+    "116-supplies-4",
+    "117-birthright-invasion-3",
+    "118-birthright-chapter-27",
+    "119-birthright-endgame",
+    "120-conquest-invasion-3",
+    "121-conquest-chapter-27",
+    "122-conquest-endgame",
+    "123-revelation-invasion-3",
+    "124-revelation-chapter-27",
+    "125-revelation-endgame",
+    "126-wrap-up"
   ],
   "handbook": [
+    "02-basics",
+    "03-changes",
+    "04-three-campaigns",
+    "05-lunatic",
+    "06-corrin",
+    "07-stances",
+    "08-classes",
+    "09-skills",
+    "10-supports",
+    "11-children",
+    "12-castle",
+    "13-money",
+    "14-prisoners",
+    "15-extra-maps",
+    "16-birthright-team",
+    "17-conquest-team",
+    "18-revelation-team",
+    "19-checklist",
     "01-links"
-  ]
+  ],
+  "difficulty": {
+    "setting": "Lunatic Classic",
+    "notes": "The hardest mode, on all three campaigns. Owner rule on top: nobody dies (zero-loss)."
+  },
+  "permadeath": {
+    "enabled": true,
+    "policy": "zero-loss"
+  },
+  "characters": {
+    "passes": [
+      {
+        "id": "birthright",
+        "label": "Birthright"
+      },
+      {
+        "id": "conquest",
+        "label": "Conquest"
+      },
+      {
+        "id": "revelation",
+        "label": "Revelation"
+      }
+    ]
+  },
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "cls",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "cls",
+        "joins",
+        "skills",
+        "classes"
+      ],
+      "fields": [
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "cls",
+          "label": "Class and level",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Stats on joining, Lunatic",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates, class included",
+          "kind": "text"
+        },
+        {
+          "key": "limits",
+          "label": "Changes to class limits",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Skills on joining",
+          "kind": "text"
+        },
+        {
+          "key": "personal",
+          "label": "Personal skill",
+          "kind": "text"
+        },
+        {
+          "key": "gear",
+          "label": "Brings",
+          "kind": "text"
+        },
+        {
+          "key": "classes",
+          "label": "Can change class to",
+          "kind": "text"
+        },
+        {
+          "key": "partners",
+          "label": "Can marry, by support speed",
+          "kind": "text"
+        },
+        {
+          "key": "friends",
+          "label": "Friends only",
+          "kind": "text"
+        },
+        {
+          "key": "family",
+          "label": "Family",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "weapons",
+        "skills",
+        "who"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "enum"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "mov",
+          "label": "Move",
+          "kind": "number"
+        },
+        {
+          "key": "skills",
+          "label": "Skills",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "Promotes from",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Takes bonus damage from weapons against",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Stat limits",
+          "kind": "text"
+        },
+        {
+          "key": "pair",
+          "label": "Bonus to a partner",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Who",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "effect",
+        "rate"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "learn"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "rate",
+          "label": "When or how often",
+          "kind": "text"
+        },
+        {
+          "key": "learn",
+          "label": "Learned from",
+          "kind": "text"
+        },
+        {
+          "key": "who",
+          "label": "Units who join with it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "found"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank needed",
+          "kind": "text"
+        },
+        {
+          "key": "might",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Critical",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "Where to find it",
+          "kind": "text"
+        },
+        {
+          "key": "sold",
+          "label": "Sold in shops",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps",
+      "file": "data/maps.json",
+      "summaryFields": [
+        "kind",
+        "win"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "enemies",
+        "drops",
+        "chests",
+        "reward"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "win",
+          "label": "To win",
+          "kind": "text"
+        },
+        {
+          "key": "lose",
+          "label": "You lose if",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Units you can bring",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Opens",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Bosses, Lunatic",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "watch",
+          "label": "Dangerous weapons",
+          "kind": "text"
+        },
+        {
+          "key": "later",
+          "label": "Reinforcements, Lunatic",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "chests",
+          "label": "Chests and visits",
+          "kind": "text"
+        },
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "HP": "Hit points: at 0 the unit is gone for good",
+    "EXP": "Experience: 100 points make a level",
+    "DLC": "The extra maps at the Dragon's Gate",
+    "S": "The highest support rank: marriage"
+  }
 }
