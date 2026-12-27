@@ -33,7 +33,7 @@ Done when: you own two bomb bags.
 ::::step{#15-zoras-river-and-fishing-hole-male-dragonfly kind=collect priority=recommended est=4m collects="bug-dragonfly-male" learn="hb:11-golden-bugs#finding-and-catching-bugs" at="Hill by the boxes"}
 ### Catch the male Golden Dragonfly
 1. Leave the throne room, go back down to the pool and climb out at its **west** end.
-2. The **male Golden Dragonfly** hovers round some boxes on the grassy hill there. Pull him in with the **Gale Boomerang**.
+2. The **[male Golden Dragonfly](db:golden-bugs/golden-dragonfly-male)** hovers round some boxes on the grassy hill there. Pull him in with the **Gale Boomerang**.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring off, climb out at the pool's **east** end.
@@ -48,7 +48,7 @@ Done when: you hold the male Golden Dragonfly.
 ### Hook the Piece of Heart on the Fishing Hole rock
 1. Jump into the domain's pool and swim with the current down to **Upper Zora's River**. At the area's north end, a door leads to **Hena's Fishing Hole**.
 2. In Hena's hut, pay **20 Rupees** for the rowboat (go alone if she offers to guide).
-3. Row straight ahead and look up at the big rock: a **Piece of Heart** sits on a ledge.
+3. Row straight ahead and look up at the big rock: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-29)** sits on a ledge.
 4. Row close, take out the rod, point it straight at the heart and cast. A clean cast hooks it; reel it in.
 5. Talk to Hena to end the trip.
 
@@ -67,7 +67,7 @@ Done when: you own three bottles.
 
 :::step{#15-zoras-river-and-fishing-hole-female-dragonfly kind=collect priority=recommended est=3m collects="bug-dragonfly-female" learn="hb:11-golden-bugs#finding-and-catching-bugs" at="Beside Iza's boat house"}
 ### Catch the female Golden Dragonfly
-1. Walk over to **Iza** at her boat house. The **female Golden Dragonfly** floats over the water right next to her.
+1. Walk over to **Iza** at her boat house. The **[female Golden Dragonfly](db:golden-bugs/golden-dragonfly-female)** floats over the water right next to her.
 2. Pull her in with the Gale Boomerang.
 
 Done when: you hold both Golden Dragonflies.

@@ -99,7 +99,7 @@ Done when: you're standing outside Snowpeak Ruins.
 ::::step{#26-road-to-snowpeak-spiral-hill-poe kind=collect priority=recommended est=6m collects="poe-45" learn="hb:10-poe-souls#counting-what-s-left" at="Outside the ruins"}
 ### Take the Poe on the spiral hill
 1. Don't go in yet. Turn round and cross the bridge.
-2. A snowy mound spirals up on the **right**: climb it as the wolf. A **Poe** floats at the top; kill it.
+2. A snowy mound spirals up on the **right**: climb it as the wolf. A **[Poe](db:poe-souls/poe-soul-45)** floats at the top; kill it.
 3. Check the map's Poe counter for Snowpeak. One Poe sealed in ice in the summit cave waits for phase 28; any other one left is the trees' night Poe.
 4. Cross back, climb the steps and go in.
 

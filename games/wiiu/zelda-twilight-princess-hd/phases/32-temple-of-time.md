@@ -58,7 +58,7 @@ Done when: you have the Dungeon Map and you're in the round room.
 1. Fight the Lizalfos and climb the steps that ring the room. At a gap, ride the **Spinner** along the wall track across it, then keep climbing.
 2. Ignore the locked door at the north end for now. The middle platform has two spiked bars sweeping round in opposite directions: follow the outer one round and step off onto the side platform. Lift the **small statue** there and carry it to the two switches at the south end; set it on one.
 3. Step onto the middle platform and push the **wedge** sticking out of it: one way sinks the platform to the bottom, the other raises it. Sink it, take the small statue at the bottom (ignore the Baby Gohma), rise one level, and set it on the second switch. Run onto the platform that rises nearby and ride it up to the south door.
-4. The door seals and two **Armos** attack; Back Slice them. Chests appear: a **Small Key** and the **Hylian letter L** stamp.
+4. The door seals and two **Armos** attack; Back Slice them. Chests appear: a **Small Key** and the **[Hylian letter L](db:stamps/stamp-letter-l)** stamp.
 5. Go back to the round room, cross past the spinning spikes to the north door and unlock it.
 
 Done when: you have stamp L and you've opened the north door.
@@ -114,8 +114,8 @@ Done when: the statue has been sent through the second bell.
 2. Drop a level, kill the Gohma and climb to the north side. Bring two of the three small statues off the wall with the Rod and toss them onto the far scale. Step off: the scales balance.
 3. Walk the big statue on, down the steps and under the next bell.
 4. Climb up and step on the scale; your side stays high. **Clawshot** the target in the middle of the ceiling and drop onto the central structure.
-5. Ride the **Spinner** up the wall track and jump off at the top. Turn into a wolf: a **Poe** waits here. Beat it, bite the soul.
-6. The chest beside it holds the **Hylian letter T** stamp. Take the nearby door.
+5. Ride the **Spinner** up the wall track and jump off at the top. Turn into a wolf: a **[Poe](db:poe-souls/poe-soul-52)** waits here. Beat it, bite the soul.
+6. The chest beside it holds the **[Hylian letter T](db:stamps/stamp-letter-t)** stamp. Take the nearby door.
 
 Done when: you have this Poe Soul and stamp T.
 :::
@@ -133,11 +133,11 @@ Done when: you have the Big Key.
 :::step{#32-temple-of-time-heart-pieces kind=collect priority=recommended est=12m collects="poh-39,poh-40" learn="hb:08-items-and-upgrades#hearts" at="Barrier room and the Gohma room"}
 ### Take both Pieces of Heart
 1. Drop past the scales and go through the lower door. Downstairs, the big statue waits behind a fence: take control, walk it until it stops at the wall, let go.
-2. Stand in the small floor circle and shoot the crystal to red. Walk on, take control of the statue again and set it on the middle switch: the electric barrier goes off. The chest in the corner holds a **Piece of Heart**.
+2. Stand in the small floor circle and shoot the crystal to red. Walk on, take control of the statue again and set it on the middle switch: the electric barrier goes off. The chest in the corner holds a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-39)**.
 3. Take control again and ignore the crystal: smash the sliding wall with the hammer instead. Walk it through the corridor, breaking walls and dead Beamos, and leave it on the floor symbol. Take the door out of the area.
 4. Back in the round room, repeat the platform routine: sink, take a small statue, rise one level, set it on the first switch, set the second on the other, and ride the rising platform to the south door.
 5. **Gohma room:** kill every Gohma. Two raised side walkways each have a switch. On one, a small statue already stands: take control and walk it onto its switch. Throw a small statue from the middle of the room up onto the other walkway, take control and walk it onto that switch.
-6. A chest appears with the second **Piece of Heart**. Go back to the round room.
+6. A chest appears with the second **[Piece of Heart](db:pieces-of-heart/piece-of-heart-40)**. Go back to the round room.
 
 Done when: you have both Pieces of Heart from this temple.
 :::
@@ -148,7 +148,7 @@ Gates, walls and spikes the statue doesn't smash on its way down stay standing f
 
 1. Push the wedge to raise the middle platform to the top. Walk the statue onto it, then push the wedge the other way twice to reach the bottom.
 2. Kill all the Baby Gohma in the pit (the hammer is easiest): the electric fence at the side goes away.
-3. Walk the statue past where the fence was to the golden gate at the end and smash it. Turn into a wolf: the **Poe** is behind it. Beat it and change back.
+3. Walk the statue past where the fence was to the golden gate at the end and smash it. Turn into a wolf: the **[Poe](db:poe-souls/poe-soul-53)** is behind it. Beat it and change back.
 4. Take the statue to the north end, smash the gate, and put it under the bell.
 5. Go through the next door and down; Clawshot the ceiling target over the gate, beat the Armos, walk the statue down the steps, smash the gate and send it through the last bell. Go through the north door: you're back in the entrance hall.
 
@@ -185,7 +185,7 @@ Done when: a fairy is bottled, your quiver is full and you've saved.
 5. If your hearts run out with the fairy used, choose **Return to Title** and load the boss-door save.
 :::
 
-1. Take the **Heart Container** and watch the scene.
+1. Take the **[Heart Container](db:pieces-of-heart/heart-container-armogohma)** and watch the scene.
 
 Done when: you have the Heart Container.
 ::::
@@ -194,8 +194,8 @@ Done when: you have the Heart Container.
 ### Move the hall's two owl statues before leaving
 The Rod works only in this ancient hall for now. Outside it goes dead until much later.
 
-1. You stand in the old hall at the top of the stairs. Walk down and go to the south-west corner (on your right as you face south): an **owl statue** blocks an alcove. Aim the Rod at it, walk it aside, and open the chest behind: a **Piece of Heart**.
-2. Cross to the south-east corner and move the second owl statue the same way. A **Poe** floats behind it: beat it as a wolf.
+1. You stand in the old hall at the top of the stairs. Walk down and go to the south-west corner (on your right as you face south): an **owl statue** blocks an alcove. Aim the Rod at it, walk it aside, and open the chest behind: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-32)**.
+2. Cross to the south-east corner and move the second owl statue the same way. A **[Poe](db:poe-souls/poe-soul-54)** floats behind it: beat it as a wolf.
 3. Climb the stairs and leave. Outside, Ooccoo tells you the Rod has lost its power; she flies off.
 
 :::variant{when="mod:screen-mirroring"}

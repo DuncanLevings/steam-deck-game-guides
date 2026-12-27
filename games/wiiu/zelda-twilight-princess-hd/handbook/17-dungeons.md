@@ -15,6 +15,8 @@ A **dungeon** is a building or cave of locked doors, puzzles and enemies, with a
 - **A new item** partway through, usually from a chest behind a mini-boss. The rest of the dungeon is built around it, and the boss needs it.
 - **A Heart Container** from the boss, then a short scene and the way out.
 
+Every chest in the nine dungeons, what it holds and where the route opens it: [Dungeon chests](db:dungeon-chests). Their place names use Hero Mode directions.
+
 | Dungeon | Item | Collectibles to take |
 |---|---|---|
 | Forest Temple | Gale Boomerang | 2 Pieces of Heart; stamps A, N; Ooccoo (see below) |
@@ -22,7 +24,7 @@ A **dungeon** is a building or cave of locked doors, puzzles and enemies, with a
 | Lakebed Temple | Clawshot | 2 Pieces of Heart; stamps K, Y |
 | Arbiter's Grounds | Spinner | 2 Pieces of Heart; 4 Poes; stamps D, Surprised Midna |
 | Snowpeak Ruins | Ball and Chain | 2 Pieces of Heart; 3 Poes; stamps B, Q |
-| Temple of Time | Dominion Rod | 3 Pieces of Heart; 3 Poes; stamps L, T; the last Golden Bug nearby |
+| Temple of Time | Dominion Rod | 2 Pieces of Heart; 2 Poes; stamps L, T. Nearby: 1 more Piece of Heart and Poe at the Owl Statues, the last Golden Bug |
 | City in the Sky | Double Clawshots | 2 Pieces of Heart; 2 Poes; stamps G, Z, Ooccoo |
 | :spoiler[Palace of Twilight] | :spoiler[the light-charged sword] | :spoiler[2 Pieces of Heart; stamps Zant, Angry Midna] |
 | :spoiler[Hyrule Castle] | — | :spoiler[stamps Happy Zelda, Sad Zelda] |

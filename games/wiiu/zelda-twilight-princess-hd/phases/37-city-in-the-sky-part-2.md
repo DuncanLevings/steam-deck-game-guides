@@ -17,7 +17,7 @@ The Double Clawshots open the rest of the city and its extras. Every extra here 
 3. **Falling pillars:** walk to the far end and hook the ceiling target furthest north. Lower yourself and zigzag from pillar to pillar toward the south-west corner: each pillar drops once you grab its target, so fire at the next straight away. Let the last one fall and land on the small platform.
 4. Pull yourself north into the next room. Hook the right-hand target on the far wall to spot a chest, Clawshot the grate and drop: beat the Deku Babas, take the **arrows**. Hook the other target, then the grate, to land in the middle. Crawl through the small hole to the north and drop to the platform on the west side.
 5. Shoot the two dangling Deku Babas. Hang from the grate where one was, lower yourself and hit the crystal switch to the north with your other Clawshot: a gate along the south wall opens. Climb the grates and targets to a safe platform.
-6. Jump across the blocks to the big chest in the middle of the room: the **Ooccoo** stamp. The chest in the north-west corner holds **bombs** (two Tile Worms lurk there). Take the north door.
+6. Jump across the blocks to the big chest in the middle of the room: the **[Ooccoo](db:stamps/stamp-ooccoo)** stamp. The chest in the north-west corner holds **bombs** (two Tile Worms lurk there). Take the north door.
 
 :::variant{when="mod:screen-mirroring"}
 With the picture flipped back, swap every east and west and every left and right in this step: the pillars zigzag to the south-east corner, you hook the left-hand target, drop to the east platform, and the bomb chest is in the north-east corner.
@@ -30,7 +30,7 @@ Done when: you have the Ooccoo stamp.
 ### Climb the Big Baba tower for a Piece of Heart
 1. A **Big Baba** and three Deku Babas wait here. Kill the small ones, then cut the Big Baba's head down and throw a bomb into it if it keeps coming back.
 2. Clawshot the target at the east end: its pillar starts to fall, so swing at once to the ivy on the north side. Climb anticlockwise along the narrow ledges, shooting the Deku Baba and Keese in the way. A small chest holds **arrows**.
-3. Where the ledge is too thin to stand on, hang from it and shuffle across. Shoot the dangling Deku Baba and finish it, then open the chest: a **Piece of Heart**.
+3. Where the ledge is too thin to stand on, hang from it and shuffle across. Shoot the dangling Deku Baba and finish it, then open the chest: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-42)**.
 4. Shuffle back. Hook the target on a pillar, quickly fire at a second pillar, then at the ivy to the north. Hook the middle target and lower yourself to a safe platform. Beat the **Dinolfos** and take the south door outside.
 
 :::variant{when="mod:screen-mirroring"}
@@ -43,10 +43,10 @@ Done when: you have this Piece of Heart and you're outside.
 ::::step{#37-city-in-the-sky-part-2-garden kind=collect priority=recommended est=12m collects="poe-56,stamp-letter-g,poh-43" learn="hb:10-poe-souls#how-poes-work" at="Peahat garden"}
 ### Ride the Peahats to the island Poe, stamp G and a Piece of Heart
 1. Beat the Deku Babas. Hook the **Peahat** roaming the sky: it carries you south. Switch to a second one heading south and let go once you're past the wall. A chest behind the grass to the east holds a **Red Rupee**.
-2. Grab another Peahat while it moves south, then the one hovering still beside a round island, and drop onto the island. Turn into a wolf: a **Poe** floats here. Beat it.
-3. As Link, open the island's chest: the **Hylian letter G** stamp.
+2. Grab another Peahat while it moves south, then the one hovering still beside a round island, and drop onto the island. Turn into a wolf: a **[Poe](db:poe-souls/poe-soul-56)** floats here. Beat it.
+3. As Link, open the island's chest: the **[Hylian letter G](db:stamps/stamp-letter-g)** stamp.
 4. Hook the still Peahat again, wait for the moving one and switch to it as it heads north. Where a wall has a gap too narrow for you, lower yourself so only the chain passes through. Ride on north, lower yourself through a second hole, drop and beat two Deku Babas; the chest holds **bombs**. Ride a Peahat north again to the high platform and take its door.
-5. You're high above the smashed bridge at the garden's north-east corner. Swing west along the Peahats, but turn off south-east before the end and cross to the far south-east area. Take the door there: you come out on a high ledge, and its chest holds a **Piece of Heart**.
+5. You're high above the smashed bridge at the garden's north-east corner. Swing west along the Peahats, but turn off south-east before the end and cross to the far south-east area. Take the door there: you come out on a high ledge, and its chest holds a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-43)**.
 6. Go back out, cross on the Peahats to the garden's west side and drop to the door that leads in just north of the hub.
 
 :::variant{when="mod:screen-mirroring"}
@@ -60,8 +60,8 @@ Done when: you have the island Poe, stamp G and this Piece of Heart.
 ### Cross the tightropes as a wolf for a Poe and stamp Z
 1. Beat the two Dinolfos if you like. In the north-east corner, Clawshot the ivy and climb to a platform. Shoot the **Kargaroks** perched nearby first: a hit on a tightrope knocks you off.
 2. Turn into a wolf and cross the tightrope, then as Link walk clockwise round the platform. Shoot the two **Walltulas** on the ivy, climb it and drop to a chest with a **Red Rupee**.
-3. As a wolf, cross two more tightropes to the **Poe** on the east side of the tall red building and beat it.
-4. As Link, open the chest there: the **Hylian letter Z** stamp.
+3. As a wolf, cross two more tightropes to the **[Poe](db:poe-souls/poe-soul-57)** on the east side of the tall red building and beat it.
+4. As Link, open the chest there: the **[Hylian letter Z](db:stamps/stamp-letter-z)** stamp.
 5. Jump down to get back to the corner ivy, climb it again, cross the tightropes as a wolf the other way round, and change back before the door after the third rope.
 
 :::variant{when="mod:screen-mirroring"}
@@ -114,7 +114,7 @@ Done when: two bottles hold heals, the Clawshots and boots are on buttons, and y
 5. If your hearts run out with the fairy used, choose **Return to Title** and load the save.
 :::
 
-1. Take the **Heart Container**. Midna sends you to the cannon near the entrance.
+1. Take the **[Heart Container](db:pieces-of-heart/heart-container-argorok)**. Midna sends you to the cannon near the entrance.
 2. Walk behind the cannon and Clawshot the target on its back: it fires you down to Lake Hylia. It works both ways from now on.
 
 Done when: you have the Heart Container and you're back at Lake Hylia.

@@ -31,7 +31,7 @@ Done when: Purlo hands you the **Giant Quiver** (100 arrows), or you've decided 
 ### Drop down the hole south of town for stamp V
 1. Leave by the south gate, go down all three flights of stairs and head east to the big hole in the ground you couldn't cross before.
 2. On its far east side is a Clawshot target. Hook it, then drop from target to target down the shaft, always firing the next Clawshot before letting go.
-3. A chest on a ledge partway down holds Rupees; the chest at the very bottom holds the **Hylian letter V** stamp.
+3. A chest on a ledge partway down holds Rupees; the chest at the very bottom holds the **[Hylian letter V](db:stamps/stamp-letter-v)** stamp.
 4. Warp out with Midna when you're done.
 
 :::variant{when="mod:screen-mirroring"}
@@ -47,7 +47,7 @@ Done when: you have stamp V.
 ### Take the Kakariko Gorge Piece of Heart
 1. Warp to **Kakariko Gorge** and walk to its north-east part: the tall rock pillars where you once knocked a Heart Piece off the top with the Gale Boomerang.
 2. One pillar has a Clawshot target. Hang from it and fire your other Clawshot at the target on the east wall, then at the ivy.
-3. Climb the ivy and walk round to the far side of the pillar: the chest holds a **Piece of Heart**.
+3. Climb the ivy and walk round to the far side of the pillar: the chest holds a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-09)**.
 
 :::variant{when="mod:screen-mirroring"}
 With the picture flipped back, the pillars are in the gorge's north-west part, and the second target is on the west wall.

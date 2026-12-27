@@ -17,7 +17,7 @@ The game is free and a crash just sends you back to the lake, so retry as often 
 1. Warp to **Lake Hylia** and become the wolf: **Plumm** the bird only talks to wolves. She perches near **Fyer**'s cannon, between the bridges, and sometimes at the west end of the lake.
 2. Howl at the **Hawk Grass** beside her (high, low, high, low). A **Kargarok** carries you up the lake and along Zora's River.
 3. Fly into fruit balloons. Watermelons score 1, oranges 3, strawberries 10. Each fruit of the same kind in a row doubles in value, up to ten in a row; a different fruit resets the chain.
-4. Chase long runs of **strawberries** and skip other fruit between them. Score at least **10,000** by the end of the flight for the **Piece of Heart**.
+4. Chase long runs of **strawberries** and skip other fruit between them. Score at least **10,000** by the end of the flight for the **[Piece of Heart](db:pieces-of-heart/piece-of-heart-26)**.
 5. Hitting a wall ends the run.
 
 Done when: you have the Piece of Heart from Plumm.
@@ -32,7 +32,7 @@ With the mirroring off, Plumm's other perch is at the east end of the lake.
 1. Go into **Lanayru Spring** (the spirit's cave by the lake). Turn left and walk round the edge to the vines.
 2. Clawshot up the vines and take the doorway on the south side.
 3. Open the two small chests (bombs and 5 Rupees).
-4. Light both torches with the **Lantern**: a big chest appears with a **Piece of Heart**.
+4. Light both torches with the **Lantern**: a big chest appears with a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-23)**.
 
 Done when: you have the Lanayru Spring Piece of Heart.
 
@@ -58,7 +58,7 @@ With the mirroring off, the ladder is on the south-west cliffs.
 ### Dig into the Toadpoli grotto for stamp S
 1. On the same cliff path, before the cavern entrance, tufts of grass ring a bare patch. Dig in as the wolf.
 2. **Water Toadpoli** spit rocks: knock them back with the **Shield Attack**, or shoot them with the bow.
-3. When all are beaten, a chest appears: stamp **S**.
+3. When all are beaten, a chest appears: stamp **[S](db:stamps/stamp-letter-s)**.
 
 Done when: you have stamp S.
 :::
@@ -71,9 +71,9 @@ A long run of dark rooms. Bring plenty of bombs and arrows, a full **Lantern**, 
 2. Each room has two or three boulders: bomb every one. Behind each is either a chest or the way on. Expect over 130 Rupees from the chests.
 3. Halfway and at the very end, a beam of light warps you back to the entrance. Don't step into the halfway light.
 4. **Room 3, room 8 and room 11** each hold a **Poe**: defeat them as the wolf.
-5. **Room 5:** light its two torches as Link: a chest appears with stamp **J**.
-6. **Room 10:** a chest holds stamp **Treasure Chest**.
-7. **Room 11:** light its two torches: the chest holds a **Piece of Heart**. Then step into the light to leave.
+5. **Room 5:** light its two torches as Link: a chest appears with stamp **[J](db:stamps/stamp-letter-j)**.
+6. **Room 10:** a chest holds stamp **[Treasure Chest](db:stamps/stamp-treasure-chest)**.
+7. **Room 11:** light its two torches: the chest holds a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-24)**. Then step into the light to leave.
 
 Done when: you have the cavern's three Poe Souls, stamps J and Treasure Chest and the Piece of Heart.
 

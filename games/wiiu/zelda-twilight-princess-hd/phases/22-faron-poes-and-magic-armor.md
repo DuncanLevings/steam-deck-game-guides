@@ -30,7 +30,7 @@ With the mirroring off, the fog is to the east and the jumps lead into its south
 1. Warp to **Ordon Spring** and go to **Ordon Ranch**. Enter the goat barn as the wolf.
 2. Use your senses: a dig spot shows inside the barn. Dig in.
 3. Beat the **rats** and the **Chu**. If it's a **Rare Chu**, scoop its jelly into a free bottle: it works like Great Fairy's Tears.
-4. Break the pots for Rupees, then light the three torches with the **Lantern**: a chest appears with stamp **Happy Link**.
+4. Break the pots for Rupees, then light the three torches with the **Lantern**: a chest appears with stamp **[Happy Link](db:stamps/stamp-happy-link)**.
 
 Done when: you have the Happy Link stamp.
 :::
@@ -42,7 +42,7 @@ Done when: you have the Happy Link stamp.
 1. Leave Faron Woods into the field north of it, Faron's part of Hyrule Field.
 2. In the field's south-west corner, a small rise by the wall has tufts of grass round a bare patch. Dig in as the wolf.
 3. Beat the **Deku Babas**, rats and other small enemies.
-4. Among the crates, open the big chest: stamp **Wolf Link**.
+4. Among the crates, open the big chest: stamp **[Wolf Link](db:stamps/stamp-wolf-link)**.
 
 Done when: you have the Wolf Link stamp.
 
@@ -108,7 +108,7 @@ With the mirroring off, the shop is in the south-east corner of the square.
 
 :::step{#22-faron-poes-and-magic-armor-malo-stamp kind=collect priority=recommended est=2m collects="stamp-malo-mart" learn="hb:12-stamps#where-they-are" at="Castle Town Malo Mart"}
 ### Buy the Malo Mart stamp
-1. In the same shop, buy stamp **Malo Mart** for **50 Rupees**.
+1. In the same shop, buy stamp **[Malo Mart](db:stamps/stamp-malo-mart)** for **50 Rupees**.
 2. The shop also sells arrows, bombs, Water Bombs and potions; top up for the desert if you have Rupees to spare.
 
 Done when: you have the Malo Mart stamp.

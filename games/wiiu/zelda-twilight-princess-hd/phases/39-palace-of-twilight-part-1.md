@@ -84,7 +84,7 @@ Done when: you have the Compass and small key 2.
 ::::step{#39-palace-of-twilight-part-1-angry-midna-stamp kind=collect priority=recommended est=4m collects="stamp-angry-midna" learn="hb:12-stamps#where-they-are" at="The fog room, before its north door"}
 ### Take the Angry Midna stamp
 1. As Link, Clawshot the target on the **west** wall, then the ceiling target, and drop down.
-2. Run south, kill the two Twilit Deku Babas there and open the chest: the **Angry Midna** stamp.
+2. Run south, kill the two Twilit Deku Babas there and open the chest: the **[Angry Midna](db:stamps/stamp-angry-midna)** stamp.
 3. Clawshot the target on the north wall, drop, and unlock the far north door with key 2.
 
 :::variant{when="mod:screen-mirroring"}
@@ -136,7 +136,7 @@ Done when: you're through the door into the room with the waterfall of black fog
 ### Clear the dark waterfall for the Piece of Heart
 1. Drop down and kill the shadow Deku Babas.
 2. On the **east** side of this room, a passage is sealed by a waterfall of black fog. Carry the Sol up to it: the fog vanishes.
-3. Put the Sol down, Clawshot the target on the wall behind and open the chest: a **Piece of Heart**.
+3. Put the Sol down, Clawshot the target on the wall behind and open the chest: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-44)**.
 4. Drop down and pick the Sol up again.
 
 :::variant{when="mod:screen-mirroring"}

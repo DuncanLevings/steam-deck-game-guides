@@ -54,7 +54,7 @@ Done when: all the masks are gone and a chest has appeared on a high ledge.
 :::step{#40-palace-of-twilight-part-2-zant-stamp kind=collect priority=recommended est=5m collects="stamp-zant" learn="hb:12-stamps#where-they-are" at="The fog room's upper ledges"}
 ### Open the four upper chests for the Zant stamp
 1. Clawshot the wall target at the north side of the fog, then the ceiling target.
-2. Use the wall targets to reach all **four chests** on the upper level. Between them: the **Zant** stamp, the **Dungeon Map**, **small key 4** and 50 Rupees.
+2. Use the wall targets to reach all **four chests** on the upper level. Between them: the **[Zant](db:stamps/stamp-zant)** stamp, the **Dungeon Map**, **small key 4** and 50 Rupees.
 3. Take the key to the locked door at the north end.
 
 Done when: the Zant stamp, the Map and key 4 are yours and the door is open.
@@ -86,7 +86,7 @@ Done when: you're through the door with the Sol into the room with the dark crys
 ::::step{#40-palace-of-twilight-part-2-heart-piece kind=collect priority=recommended est=6m collects="poh-45" learn="hb:08-items-and-upgrades#hearts" at="The light-platform room"}
 ### Ride the light platform to the Piece of Heart
 1. Run ahead and drop into the black fog. The Sol lights a crystal at the north end, and two platforms light up.
-2. Stand on the **west** platform: it lifts you to a high alcove. Watch for the hand behind you. Jump to the chest: a **Piece of Heart**.
+2. Stand on the **west** platform: it lifts you to a high alcove. Watch for the hand behind you. Jump to the chest: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-45)**.
 3. Drop back to the floor with the Sol and return to the crystal. The other platform leads to a chest with 50 Rupees (optional).
 4. Let a platform lift you higher again and hop across the moving platforms with the Sol held overhead. The Sol lights two crystal switches; ride the new platform to the south door. Outside, step onto the square platform back to the courtyard.
 
@@ -204,7 +204,7 @@ Done when: you have saved with full bottles and the boss door is open.
 7. On a Game Over: **Return to Title** and load the boss-door save. You start back in the palace; walk back to the boss door.
 ::::
 
-Done when: Zant falls and you've picked up the **Heart Container** beside his throne.
+Done when: Zant falls and you've picked up the **[Heart Container](db:pieces-of-heart/heart-container-zant)** beside his throne.
 :::::
 
 :::step{#40-palace-of-twilight-part-2-leave kind=story priority=required est=4m learn="hb:06-wolf-form-and-senses#midna-jumps-and-warping" at="After the fight"}

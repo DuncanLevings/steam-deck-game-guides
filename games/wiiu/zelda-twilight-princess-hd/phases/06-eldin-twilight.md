@@ -22,7 +22,7 @@ Done when: you're in Hyrule Field with your bottles stocked as far as your Rupee
 :::step{#06-eldin-twilight-heart-piece kind=collect priority=recommended est=3m collects="poh-06" learn="hb:08-items-and-upgrades#hearts" at="The first fork"}
 ### Pull down the Piece of Heart from the tree by the bridge
 1. Follow the dirt road north until it splits: one branch bends away, the other crosses a stone bridge.
-2. A tree at the split has a **Piece of Heart** in its branches. Target it with the **Gale Boomerang**: it flies to you.
+2. A tree at the split has a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-06)** in its branches. Target it with the **Gale Boomerang**: it flies to you.
 
 Done when: you have this Piece of Heart.
 :::

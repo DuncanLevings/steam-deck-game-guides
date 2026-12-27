@@ -30,7 +30,7 @@ Done when: floor 29 is clear.
 
 :::step{#42-cave-of-ordeals-floors-26-to-50-stamp-30 kind=collect priority=optional est=2m collects="stamp-happy-midna" learn="hb:12-stamps#where-they-are" at="Floor 30"}
 ### Optional: Take the Happy Midna stamp
-1. Open the chest beside the Great Fairy: the **Happy Midna** stamp.
+1. Open the chest beside the Great Fairy: the **[Happy Midna](db:stamps/stamp-happy-midna)** stamp.
 2. Talk to her (Eldin Spring gets fairies) and **decline** the way out.
 
 Done when: the stamp is yours and you're on floor 31.
@@ -89,7 +89,7 @@ Done when: floor 39 is clear.
 
 :::step{#42-cave-of-ordeals-floors-26-to-50-stamp-40 kind=collect priority=optional est=2m collects="stamp-heart-container" at="Floor 40"}
 ### Optional: Take the Heart Container stamp
-1. Open the chest beside the Great Fairy: the **Heart Container** stamp.
+1. Open the chest beside the Great Fairy: the **[Heart Container](db:stamps/stamp-heart-container)** stamp.
 2. Talk to her (Lanayru Spring gets fairies) and **decline** the way out.
 
 Done when: the stamp is yours and you're on floor 41.
@@ -165,7 +165,7 @@ Done when: all three Darknuts are down.
 
 :::step{#42-cave-of-ordeals-floors-26-to-50-stamp-50 kind=collect priority=optional est=2m collects="stamp-fairy" at="After floor 49"}
 ### Optional: Take the Fairy stamp before talking to the Great Fairy
-1. Look for a chest on the way down from floor 49 and in the last Great Fairy's room on floor 50. Open it: the **Fairy** stamp.
+1. Look for a chest on the way down from floor 49 and in the last Great Fairy's room on floor 50. Open it: the **[Fairy](db:stamps/stamp-fairy)** stamp.
 2. Open it **before** you talk to her, because she sends you to the surface.
 
 Done when: the Fairy stamp is yours.

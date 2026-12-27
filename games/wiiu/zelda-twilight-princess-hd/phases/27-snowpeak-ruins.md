@@ -25,7 +25,7 @@ Done when: you're ready to explore.
 
 ::::step{#27-snowpeak-ruins-yeta-and-soup kind=collect priority=recommended est=5m collects="poe-46" learn="hb:10-poe-souls#how-poes-work" at="Entrance hall and kitchen"}
 ### Take the hall Poe, the map and the first soup
-1. Run straight ahead into the entrance hall: a **Poe** floats in the middle. Kill it as the wolf.
+1. Run straight ahead into the entrance hall: a **[Poe](db:poe-souls/poe-soul-46)** floats in the middle. Kill it as the wolf.
 2. Ignore the **north-east** door. Go through the middle door and talk to **Yeta**: she gives you the **Dungeon Map** and marks a spot for the key.
 3. Take the **west** door into the kitchen. Climb up to Yeto's pot and scoop **Simple Soup** into empty bottles.
 4. In the south of the kitchen a pot shakes: lift it and **Ooccoo** hops out.
@@ -67,7 +67,7 @@ Done when: Yeto has the pumpkin and your bottles hold Good Soup.
 2. Carry the **cannonball** to the cannon at the north end, drop it in, then a **bomb**: the shot breaks the ice in a corner. Its chest holds bombs.
 3. Load the ball again, turn the cannon (push or pull it from the side) and fire again to blast the ice towards the **south** door. Go through.
 4. **Plank room:** knock down the **Ice Keese**, shoot the Mini Freezards with arrows, and jump to the slippery platforms. Slide with care so you don't shoot off the edge.
-5. The chest in the middle holds the **stamp for the Hylian letter B**; the one in the far corner holds the **Compass**.
+5. The chest in the middle holds the **[stamp for the Hylian letter B](db:stamps/stamp-letter-b)**; the one in the far corner holds the **Compass**.
 6. Clawshot the target in the north to get back to the door, then head back to the courtyard.
 
 ::::plan
@@ -122,8 +122,8 @@ Done when: you have the Ball and Chain.
 ### Get the cheese, the best soup, stamp Q and a statue Poe
 1. Smash the ice in the next room with the Ball and Chain and open the chest: **Ordon Goat Cheese**. (A statue on the side hides a Bubble with an orange Rupee, if you want it.)
 2. Take the cheese to Yeta, then to Yeto: the soup becomes **Superb Soup** (8 hearts). Pour out old soup and refill every bottle. Yeta marks a spot on the second floor.
-3. Go through the south door to the entrance hall. Two chests on the map sit behind soldier statues, one each side. Hit each statue twice with the Ball and Chain. The **east** chest holds the **stamp for the Hylian letter Q**; the west one 10 Rupees.
-4. Smash the middle statue on the **left** wall: a **Poe** comes out. Kill it as the wolf.
+3. Go through the south door to the entrance hall. Two chests on the map sit behind soldier statues, one each side. Hit each statue twice with the Ball and Chain. The **east** chest holds the **[stamp for the Hylian letter Q](db:stamps/stamp-letter-q)**; the west one 10 Rupees.
+4. Smash the middle statue on the **left** wall: a **[Poe](db:poe-souls/poe-soul-47)** comes out. Kill it as the wolf.
 5. Talk to Yeta again.
 
 :::variant{when="mod:screen-mirroring"}
@@ -138,9 +138,9 @@ Done when: you have Superb Soup bottled, stamp Q and this Poe.
 1. Take the newly opened **east** door, then the north door. Push the block forward to reach the cannonballs, put one on the seesaw by the door, go back and pull the lever to drop it. Smash the ice to the north.
 2. A **Freezard** breathes frost down the spiral ramp. When it faces up the ramp, hit it twice with the Ball and Chain through the gap in its cage. Beat the next one the same way and climb to the top.
 3. Take the **left-hand** door at the top. One swing kills the **Chilfos** on your **right**. Smash the ice on the **left** wall: a Clawshot target. From the gap in the middle, swing the Ball and Chain at the **chandelier** to set it swaying, jump on and across to the chest: **Small Key**.
-4. Go back to the previous room and walk to its south end, where the floor is uneven. Smash it with the Ball and Chain, drop in and open the chest: **Piece of Heart**. Clawshot the target above to climb out.
+4. Go back to the previous room and walk to its south end, where the floor is uneven. Smash it with the Ball and Chain, drop in and open the chest: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-38)**. Clawshot the target above to climb out.
 5. Unlock the door at the **west** end. Smash the ice block for another target, rock the chandelier, jump on and kill the Chilfos across (or bomb-arrow it first).
-6. To the south hangs a line of platforms. Wait for yours to stop swinging, hit the next one with the Ball and Chain, jump on, and repeat; Ice Keese fly over the next two. From the last one, jump to the ledge: **Piece of Heart**.
+6. To the south hangs a line of platforms. Wait for yours to stop swinging, hit the next one with the Ball and Chain, jump on, and repeat; Ice Keese fly over the next two. From the last one, jump to the ledge: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-37)**.
 7. Drop down, climb the stairs on the **left** and Clawshot back up to the second floor.
 
 :::variant{when="mod:screen-mirroring"}
@@ -152,7 +152,7 @@ Done when: you have both Pieces of Heart and you're back on the second floor.
 
 :::::step{#27-snowpeak-ruins-balcony-and-blocks kind=collect priority=recommended est=8m collects="poe-48" learn="hb:05-mirrored-directions#puzzles-with-fixed-pushes" at="Balcony room and block room"}
 ### Take the balcony Poe and solve the block room again
-1. Rock the hanging platform again and jump to the **west** balcony. Go in, smash the Mini Freezards, then the ice on the **west** side: a **Poe** hides there. Kill it as the wolf. Go through the north door.
+1. Rock the hanging platform again and jump to the **west** balcony. Go in, smash the Mini Freezards, then the ice on the **west** side: a **[Poe](db:poe-souls/poe-soul-48)** hides there. Kill it as the wolf. Go through the north door.
 2. Push the block on the **west** side to make a shortcut to the second floor, then drop to the first floor: you're back in the block room.
 3. Smash the ice in the middle and round the frozen block. Now push the three blocks so one ends on the switch: the order is in the plan. The upstairs door opens.
 
@@ -220,7 +220,7 @@ Done when: you have the Bedroom Key, full bottles of Superb Soup and a fresh sav
 6. If your hearts run out: **Return to Title**, load, and walk back up.
 ::::
 
-1. You receive the **Mirror Shard**. Take the **Heart Container** that appears.
+1. You receive the **Mirror Shard**. Take the **[Heart Container](db:pieces-of-heart/heart-container-blizzeta)** that appears.
 2. Leave the bedroom; Midna can warp you out.
 
 Done when: you have the Heart Container and the Mirror Shard.

@@ -1,0 +1,1775 @@
+{
+ "id": "dungeon-chests",
+ "entries": [
+  {
+   "id": "chest-dmn05-r00-20",
+   "name": "Forest Temple: Central hanging from web",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "0",
+   "route": "[Cut down the Compass](step:05-forest-temple-compass)"
+  },
+  {
+   "id": "chest-dmn05-r00-37",
+   "name": "Forest Temple: Central behind stairs",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "0",
+   "route": "One of: [Free the third and fourth monkeys](step:05-forest-temple-third-and-fourth); [Cut down the Compass](step:05-forest-temple-compass)"
+  },
+  {
+   "id": "chest-dmn05-r00-39",
+   "name": "Forest Temple: Central north",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "0",
+   "route": "[Free the first monkey and take the Dungeon Map](step:05-forest-temple-map)"
+  },
+  {
+   "id": "chest-dmn05-r01-26",
+   "name": "Forest Temple: West water cave",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "[Hylian letter A stamp](db:stamps/stamp-letter-a)",
+   "type": "Stamp",
+   "room": "1",
+   "route": "[Swim to the alcove for stamp A](step:05-forest-temple-stamp-a)"
+  },
+  {
+   "id": "chest-dmn05-r01-38",
+   "name": "Forest Temple: Big Key",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "1",
+   "route": "[Hit the four fans in order for the Big Key](step:05-forest-temple-big-key)"
+  },
+  {
+   "id": "chest-dmn05-r02-09",
+   "name": "Forest Temple: Second monkey under bridge",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "2",
+   "route": "One of: [Free the first monkey and take the Dungeon Map](step:05-forest-temple-map); [Take the first key and free the second monkey](step:05-forest-temple-second-monkey)"
+  },
+  {
+   "id": "chest-dmn05-r03-31",
+   "name": "Forest Temple: East Deku Like",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "[Piece of Heart 4](db:pieces-of-heart/piece-of-heart-04)",
+   "type": "Piece of Heart",
+   "room": "3",
+   "route": "[Bomb the Deku Like below for the first Piece of Heart](step:05-forest-temple-heart-piece-1)"
+  },
+  {
+   "id": "chest-dmn05-r05-19",
+   "name": "Forest Temple: East Tile Worm behind stairs",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "[Piece of Heart 5](db:pieces-of-heart/piece-of-heart-05)",
+   "type": "Piece of Heart",
+   "room": "5",
+   "route": "[Blow out the torches for the second Piece of Heart](step:05-forest-temple-heart-piece-2)"
+  },
+  {
+   "id": "chest-dmn05-r05-24",
+   "name": "Forest Temple: East Tile Worm room vines",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "5",
+   "route": "One of: [Free the third and fourth monkeys](step:05-forest-temple-third-and-fourth); [Cut down the Compass](step:05-forest-temple-compass)"
+  },
+  {
+   "id": "chest-dmn05-r05-25",
+   "name": "Forest Temple: Totem pole",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "5",
+   "route": "One of: [Take the first key and free the second monkey](step:05-forest-temple-second-monkey); [Free the third and fourth monkeys](step:05-forest-temple-third-and-fourth); [Free the sixth monkey and take the last key](step:05-forest-temple-sixth-monkey)"
+  },
+  {
+   "id": "chest-dmn05-r09-04",
+   "name": "Forest Temple: Windless bridge",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "9",
+   "route": "One of: [Take the first key and free the second monkey](step:05-forest-temple-second-monkey); [Free the third and fourth monkeys](step:05-forest-temple-third-and-fourth); [Free the sixth monkey and take the last key](step:05-forest-temple-sixth-monkey)"
+  },
+  {
+   "id": "chest-dmn05-r10-02",
+   "name": "Forest Temple: North Deku Like",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "10",
+   "route": "One of: [Take the first key and free the second monkey](step:05-forest-temple-second-monkey); [Free the third and fourth monkeys](step:05-forest-temple-third-and-fourth); [Free the sixth monkey and take the last key](step:05-forest-temple-sixth-monkey)"
+  },
+  {
+   "id": "chest-dmn05-r11-01",
+   "name": "Forest Temple: West Tile Worm",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "[Hylian letter N stamp](db:stamps/stamp-letter-n)",
+   "type": "Stamp",
+   "room": "11",
+   "route": "[Open the chest past the gate for stamp N](step:05-forest-temple-stamp-n)"
+  },
+  {
+   "id": "chest-dmn05-r22-07",
+   "name": "Forest Temple: Entrance vines",
+   "firstSeen": "05-forest-temple",
+   "dungeon": "Forest Temple",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "22",
+   "route": "One of: [Free the first monkey and take the Dungeon Map](step:05-forest-temple-map); [Take the first key and free the second monkey](step:05-forest-temple-second-monkey)"
+  },
+  {
+   "id": "chest-dmn04-r01-27",
+   "name": "Goron Mines: Entrance",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "1",
+   "route": "One of: [Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder); [Ride the cranes and fetch the second Small Key](step:09-goron-mines-cranes-and-key)"
+  },
+  {
+   "id": "chest-dmn04-r03-11",
+   "name": "Goron Mines: Main magnet room bottom",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "3",
+   "route": "One of: [Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder); [Ride the cranes and fetch the second Small Key](step:09-goron-mines-cranes-and-key); [Cross the courtyard to the second elder](step:09-goron-mines-second-elder)"
+  },
+  {
+   "id": "chest-dmn04-r03-30",
+   "name": "Goron Mines: Main magnet room top",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "3",
+   "route": "One of: [Disable the Beamos for the Compass and the last shard](step:09-goron-mines-third-elder); [Head back through the mine with the bow](step:09-goron-mines-return-trip)"
+  },
+  {
+   "id": "chest-dmn04-r04-20",
+   "name": "Goron Mines: Magnet maze",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "[Piece of Heart 21](db:pieces-of-heart/piece-of-heart-21)",
+   "type": "Piece of Heart",
+   "room": "4",
+   "route": "[Take the Piece of Heart from the magnetic ceiling room](step:09-goron-mines-ceiling-heart)"
+  },
+  {
+   "id": "chest-dmn04-r06-09",
+   "name": "Goron Mines: After crystal switch room magnet wall",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "[Piece of Heart 22](db:pieces-of-heart/piece-of-heart-22)",
+   "type": "Piece of Heart",
+   "room": "6",
+   "route": "[Take the Piece of Heart in the two-Beamos room](step:09-goron-mines-beamos-heart)"
+  },
+  {
+   "id": "chest-dmn04-r06-16",
+   "name": "Goron Mines: Crystal switch room underwater",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "6",
+   "route": "One of: [Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder); [Ride the cranes and fetch the second Small Key](step:09-goron-mines-cranes-and-key); [Cross the courtyard to the second elder](step:09-goron-mines-second-elder)"
+  },
+  {
+   "id": "chest-dmn04-r06-28",
+   "name": "Goron Mines: Crystal switch room small",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "6",
+   "route": "One of: [Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder); [Ride the cranes and fetch the second Small Key](step:09-goron-mines-cranes-and-key)"
+  },
+  {
+   "id": "chest-dmn04-r07-14",
+   "name": "Goron Mines: Outside Clawshot",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "dungeon": "Goron Mines",
+   "contents": "[Hylian letter U stamp](db:stamps/stamp-letter-u)",
+   "type": "Stamp",
+   "room": "7",
+   "route": "[Clawshot up to stamp U in the Goron Mines](step:20-eldin-poes-and-malo-mart-stamp-u)"
+  },
+  {
+   "id": "chest-dmn04-r07-15",
+   "name": "Goron Mines: Outside Beamos",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "7",
+   "route": "One of: [Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder); [Ride the cranes and fetch the second Small Key](step:09-goron-mines-cranes-and-key); [Cross the courtyard to the second elder](step:09-goron-mines-second-elder)"
+  },
+  {
+   "id": "chest-dmn04-r07-21",
+   "name": "Goron Mines: Outside underwater",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "[Hylian letter H stamp](db:stamps/stamp-letter-h)",
+   "type": "Stamp",
+   "room": "7",
+   "route": "[Open the underwater stamp chest in the courtyard](step:09-goron-mines-stamp-h)"
+  },
+  {
+   "id": "chest-dmn04-r09-13",
+   "name": "Goron Mines: Before Dangoro",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "9",
+   "route": "[Cross the courtyard to the second elder](step:09-goron-mines-second-elder)"
+  },
+  {
+   "id": "chest-dmn04-r11-06",
+   "name": "Goron Mines: Dangoro",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Hero's Bow",
+   "type": "Key item",
+   "room": "11",
+   "route": "One of: [Beat :spoiler[Dangoro] and take the Hero's Bow](step:09-goron-mines-dangoro); [Prepare for the boss](step:09-goron-mines-boss-prep)"
+  },
+  {
+   "id": "chest-dmn04-r11-12",
+   "name": "Goron Mines: Beamos room",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "11",
+   "route": "[Disable the Beamos for the Compass and the last shard](step:09-goron-mines-third-elder)"
+  },
+  {
+   "id": "chest-dmn04-r14-17",
+   "name": "Goron Mines: Gor Amato",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "14",
+   "route": "[Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder)"
+  },
+  {
+   "id": "chest-dmn04-r14-24",
+   "name": "Goron Mines: Gor Amato small",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "14",
+   "route": "One of: [Reach the first elder: key shard, Small Key and the Dungeon Map](step:09-goron-mines-first-elder); [Ride the cranes and fetch the second Small Key](step:09-goron-mines-cranes-and-key)"
+  },
+  {
+   "id": "chest-dmn04-r16-26",
+   "name": "Goron Mines: Gor Liggs",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "16",
+   "route": "One of: [Disable the Beamos for the Compass and the last shard](step:09-goron-mines-third-elder); [Head back through the mine with the bow](step:09-goron-mines-return-trip)"
+  },
+  {
+   "id": "chest-dmn04-r17-25",
+   "name": "Goron Mines: Gor Ebizo",
+   "firstSeen": "09-goron-mines",
+   "dungeon": "Goron Mines",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "17",
+   "route": "[Cross the courtyard to the second elder](step:09-goron-mines-second-elder)"
+  },
+  {
+   "id": "chest-dmn01-r00-28",
+   "name": "Lakebed Temple: Lobby right",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Arrows (20)",
+   "type": "Ammo",
+   "room": "0",
+   "route": "One of: [Cross the entrance rooms to the central hall](step:17-lakebed-temple-entrance-rooms); [Learn the staircase, take Ooccoo and the Dungeon Map](step:17-lakebed-temple-central-hall)"
+  },
+  {
+   "id": "chest-dmn01-r00-29",
+   "name": "Lakebed Temple: Lobby rear",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (10)",
+   "type": "Ammo",
+   "room": "0",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r01-03",
+   "name": "Lakebed Temple: Stalactite room",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (10)",
+   "type": "Ammo",
+   "room": "1",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r03-01",
+   "name": "Lakebed Temple: Central room small",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Arrows (20)",
+   "type": "Ammo",
+   "room": "3",
+   "route": "One of: [Cross the entrance rooms to the central hall](step:17-lakebed-temple-entrance-rooms); [Learn the staircase, take Ooccoo and the Dungeon Map](step:17-lakebed-temple-central-hall)"
+  },
+  {
+   "id": "chest-dmn01-r03-05",
+   "name": "Lakebed Temple: Chandelier",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "[Piece of Heart 27](db:pieces-of-heart/piece-of-heart-27)",
+   "type": "Piece of Heart",
+   "room": "3",
+   "route": "[Take the Piece of Heart on the chandelier](step:17-lakebed-temple-chandelier)"
+  },
+  {
+   "id": "chest-dmn01-r03-16",
+   "name": "Lakebed Temple: Central room spire",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "[Hylian letter K stamp](db:stamps/stamp-letter-k)",
+   "type": "Stamp",
+   "room": "3",
+   "route": "[Sink below the boss door for stamp K](step:17-lakebed-temple-stamp-k)"
+  },
+  {
+   "id": "chest-dmn01-r03-17",
+   "name": "Lakebed Temple: Central room",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "3",
+   "route": "[Learn the staircase, take Ooccoo and the Dungeon Map](step:17-lakebed-temple-central-hall)"
+  },
+  {
+   "id": "chest-dmn01-r05-18",
+   "name": "Lakebed Temple: Underwater maze small",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (5)",
+   "type": "Ammo",
+   "room": "5",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r06-12",
+   "name": "Lakebed Temple: Big Key",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "6",
+   "route": "One of: [Swim the underwater maze to the Big Key](step:17-lakebed-temple-big-key); [Prepare for the boss](step:17-lakebed-temple-boss-prep)"
+  },
+  {
+   "id": "chest-dmn01-r07-10",
+   "name": "Lakebed Temple: West second floor southwest",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "7",
+   "route": "One of: [Take the first Small Key in the lower west wing](step:17-lakebed-temple-first-key); [Open the west reservoir's two water gates](step:17-lakebed-temple-west-reservoir); [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key)"
+  },
+  {
+   "id": "chest-dmn01-r07-24",
+   "name": "Lakebed Temple: West second floor southeast",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (5)",
+   "type": "Ammo",
+   "room": "7",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r08-06",
+   "name": "Lakebed Temple: West lower waterwheel stalactite",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "8",
+   "route": "One of: [Take the first Small Key in the lower west wing](step:17-lakebed-temple-first-key); [Open the west reservoir's two water gates](step:17-lakebed-temple-west-reservoir); [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key)"
+  },
+  {
+   "id": "chest-dmn01-r08-08",
+   "name": "Lakebed Temple: West lower waterwheel bridge",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "[Piece of Heart 28](db:pieces-of-heart/piece-of-heart-28)",
+   "type": "Piece of Heart",
+   "room": "8",
+   "route": "[Take the Piece of Heart behind the switch gate](step:17-lakebed-temple-bridge-heart)"
+  },
+  {
+   "id": "chest-dmn01-r09-02",
+   "name": "Lakebed Temple: Before Deku Toad alcove",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "9",
+   "route": "One of: [Take the first Small Key in the lower west wing](step:17-lakebed-temple-first-key); [Open the west reservoir's two water gates](step:17-lakebed-temple-west-reservoir); [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key)"
+  },
+  {
+   "id": "chest-dmn01-r09-14",
+   "name": "Lakebed Temple: Before Deku Toad underwater left",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (5)",
+   "type": "Ammo",
+   "room": "9",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r09-15",
+   "name": "Lakebed Temple: Before Deku Toad underwater right",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "9",
+   "route": "One of: [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key); [Swim the underwater maze to the Big Key](step:17-lakebed-temple-big-key)"
+  },
+  {
+   "id": "chest-dmn01-r10-11",
+   "name": "Lakebed Temple: West water supply Clawshot",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "[Hylian letter Y stamp](db:stamps/stamp-letter-y)",
+   "type": "Stamp",
+   "room": "10",
+   "route": "[Climb back up for stamp Y](step:17-lakebed-temple-stamp-y)"
+  },
+  {
+   "id": "chest-dmn01-r10-27",
+   "name": "Lakebed Temple: West water supply small",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (10)",
+   "type": "Ammo",
+   "room": "10",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r11-07",
+   "name": "Lakebed Temple: East second floor southwest",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "11",
+   "route": "One of: [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key); [Swim the underwater maze to the Big Key](step:17-lakebed-temple-big-key)"
+  },
+  {
+   "id": "chest-dmn01-r11-13",
+   "name": "Lakebed Temple: East second floor northwest",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (20)",
+   "type": "Ammo",
+   "room": "11",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r11-25",
+   "name": "Lakebed Temple: East second floor southeast underwater",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "11",
+   "route": "One of: [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key); [Swim the underwater maze to the Big Key](step:17-lakebed-temple-big-key)"
+  },
+  {
+   "id": "chest-dmn01-r12-19",
+   "name": "Lakebed Temple: East second floor central small",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "12",
+   "route": "One of: [Ride the turning platforms for the third key](step:17-lakebed-temple-third-key); [Swim the underwater maze to the Big Key](step:17-lakebed-temple-big-key)"
+  },
+  {
+   "id": "chest-dmn01-r12-30",
+   "name": "Lakebed Temple: East lower small",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (10)",
+   "type": "Ammo",
+   "room": "12",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01-r13-20",
+   "name": "Lakebed Temple: East water supply",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "13",
+   "route": "[Open the east reservoir and take the Compass](step:17-lakebed-temple-east-reservoir)"
+  },
+  {
+   "id": "chest-dmn01-r13-21",
+   "name": "Lakebed Temple: East water supply small",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Water Bombs (10)",
+   "type": "Ammo",
+   "room": "13",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn01b-r51-00",
+   "name": "Lakebed Temple: Deku Toad",
+   "firstSeen": "17-lakebed-temple",
+   "dungeon": "Lakebed Temple",
+   "contents": "Clawshot",
+   "type": "Key item",
+   "room": "51 (mini-boss stage D_MN01B)",
+   "route": "One of: [Defeat the Deku Toad and win the Clawshot](step:17-lakebed-temple-deku-toad); [Prepare for the boss](step:17-lakebed-temple-boss-prep); [Defeat :spoiler[Morpheel]](step:17-lakebed-temple-morpheel)"
+  },
+  {
+   "id": "chest-dmn10-r00-23",
+   "name": "Arbiter's Grounds: Entrance",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "0",
+   "route": "One of: [Cross the sand rooms to the central chamber](step:24-arbiters-grounds-entrance-halls); [Turn the pillar room for a key and the second Poe](step:24-arbiters-grounds-pillar-room); [Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing); [Go down the shaft for the last key, then past the spike rooms](step:24-arbiters-grounds-shaft-and-ooccoo)"
+  },
+  {
+   "id": "chest-dmn10-r02-18",
+   "name": "Arbiter's Grounds: Torch room east",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "2",
+   "route": "[Kill the first Poe, then take the Map and a Piece of Heart](step:24-arbiters-grounds-first-poe)"
+  },
+  {
+   "id": "chest-dmn10-r02-19",
+   "name": "Arbiter's Grounds: Torch room west",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "[Piece of Heart 34](db:pieces-of-heart/piece-of-heart-34)",
+   "type": "Piece of Heart",
+   "room": "2",
+   "route": "[Kill the first Poe, then take the Map and a Piece of Heart](step:24-arbiters-grounds-first-poe)"
+  },
+  {
+   "id": "chest-dmn10-r04-04",
+   "name": "Arbiter's Grounds: West upper turnable",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "4",
+   "route": "[Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing)"
+  },
+  {
+   "id": "chest-dmn10-r04-05",
+   "name": "Arbiter's Grounds: West upper turnable ReDead",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "4",
+   "route": "One of: [Cross the sand rooms to the central chamber](step:24-arbiters-grounds-entrance-halls); [Turn the pillar room for a key and the second Poe](step:24-arbiters-grounds-pillar-room); [Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing); [Go down the shaft for the last key, then past the spike rooms](step:24-arbiters-grounds-shaft-and-ooccoo)"
+  },
+  {
+   "id": "chest-dmn10-r06-03",
+   "name": "Arbiter's Grounds: East chandelier",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "[Surprised Midna stamp](db:stamps/stamp-surprised-midna)",
+   "type": "Stamp",
+   "room": "6",
+   "route": "[Ride the chandelier for the Surprised Midna stamp](step:24-arbiters-grounds-midna-stamp)"
+  },
+  {
+   "id": "chest-dmn10-r06-25",
+   "name": "Arbiter's Grounds: East small behind block",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "6",
+   "route": "One of: [Ride the chandelier for the Surprised Midna stamp](step:24-arbiters-grounds-midna-stamp); [Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r07-16",
+   "name": "Arbiter's Grounds: East Stalfos northwest",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Bombs (5)",
+   "type": "Ammo",
+   "room": "7",
+   "route": "One of: [Beat the Stalfos, solve the torches and kill the last Poe](step:24-arbiters-grounds-fourth-poe); [Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r07-17",
+   "name": "Arbiter's Grounds: East Stalfos east",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Bombs (5)",
+   "type": "Ammo",
+   "room": "7",
+   "route": "One of: [Beat the Stalfos, solve the torches and kill the last Poe](step:24-arbiters-grounds-fourth-poe); [Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r09-20",
+   "name": "Arbiter's Grounds: Big Key",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "9",
+   "route": "[Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r13-26",
+   "name": "Arbiter's Grounds: Spinner room Stalfos alcove",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "[Piece of Heart 35](db:pieces-of-heart/piece-of-heart-35)",
+   "type": "Piece of Heart",
+   "room": "13",
+   "route": "[Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r13-27",
+   "name": "Arbiter's Grounds: Spinner room second small",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "13",
+   "route": "One of: [Ride the chandelier for the Surprised Midna stamp](step:24-arbiters-grounds-midna-stamp); [Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r13-28",
+   "name": "Arbiter's Grounds: Spinner room first small",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Bombs (10)",
+   "type": "Ammo",
+   "room": "13",
+   "route": "One of: [Beat the Stalfos, solve the torches and kill the last Poe](step:24-arbiters-grounds-fourth-poe); [Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r13-29",
+   "name": "Arbiter's Grounds: Spinner room lower central small",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "13",
+   "route": "[Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r13-30",
+   "name": "Arbiter's Grounds: Spinner room lower north",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "[Hylian letter D stamp](db:stamps/stamp-letter-d)",
+   "type": "Stamp",
+   "room": "13",
+   "route": "[Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "chest-dmn10-r14-21",
+   "name": "Arbiter's Grounds: Ghoul Rat room",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "14",
+   "route": "One of: [Cross the sand rooms to the central chamber](step:24-arbiters-grounds-entrance-halls); [Turn the pillar room for a key and the second Poe](step:24-arbiters-grounds-pillar-room); [Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing); [Go down the shaft for the last key, then past the spike rooms](step:24-arbiters-grounds-shaft-and-ooccoo)"
+  },
+  {
+   "id": "chest-dmn10-r15-06",
+   "name": "Arbiter's Grounds: West lower turnable ReDead",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "15",
+   "route": "One of: [Cross the sand rooms to the central chamber](step:24-arbiters-grounds-entrance-halls); [Turn the pillar room for a key and the second Poe](step:24-arbiters-grounds-pillar-room); [Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing); [Go down the shaft for the last key, then past the spike rooms](step:24-arbiters-grounds-shaft-and-ooccoo)"
+  },
+  {
+   "id": "chest-dmn10-r16-24",
+   "name": "Arbiter's Grounds: North turning room",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "16",
+   "route": "One of: [Cross the sand rooms to the central chamber](step:24-arbiters-grounds-entrance-halls); [Turn the pillar room for a key and the second Poe](step:24-arbiters-grounds-pillar-room); [Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing); [Go down the shaft for the last key, then past the spike rooms](step:24-arbiters-grounds-shaft-and-ooccoo)"
+  },
+  {
+   "id": "chest-dmn10b-r51-11",
+   "name": "Arbiter's Grounds: Death Sword",
+   "firstSeen": "24-arbiters-grounds",
+   "dungeon": "Arbiter's Grounds",
+   "contents": "Spinner",
+   "type": "Key item",
+   "room": "51 (mini-boss stage D_MN10B)",
+   "route": "[Beat :spoiler[Death Sword] for the Spinner](step:24-arbiters-grounds-death-sword)"
+  },
+  {
+   "id": "chest-dmn11-r00-21",
+   "name": "Snowpeak Ruins: Lobby chandelier",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "[Piece of Heart 37](db:pieces-of-heart/piece-of-heart-37)",
+   "type": "Piece of Heart",
+   "room": "0",
+   "route": "[Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts)"
+  },
+  {
+   "id": "chest-dmn11-r00-22",
+   "name": "Snowpeak Ruins: Lobby west armor",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "0",
+   "route": "[Get the cheese, the best soup, stamp Q and a statue Poe](step:27-snowpeak-ruins-cheese-and-foyer)"
+  },
+  {
+   "id": "chest-dmn11-r00-23",
+   "name": "Snowpeak Ruins: Lobby east armor",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "[Hylian letter Q stamp](db:stamps/stamp-letter-q)",
+   "type": "Stamp",
+   "room": "0",
+   "route": "[Get the cheese, the best soup, stamp Q and a statue Poe](step:27-snowpeak-ruins-cheese-and-foyer)"
+  },
+  {
+   "id": "chest-dmn11-r04-03",
+   "name": "Snowpeak Ruins: Courtyard central",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Bombs (5)",
+   "type": "Ammo",
+   "room": "4",
+   "route": "One of: [Fire the cannon for the Compass and stamp B](step:27-snowpeak-ruins-compass); [Dig up the second key and blast the courtyard Freezard](step:27-snowpeak-ruins-courtyard-cannon)"
+  },
+  {
+   "id": "chest-dmn11-r04-13",
+   "name": "Snowpeak Ruins: East courtyard buried",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "4",
+   "route": "One of: [Solve the block room and find the Ordon Pumpkin](step:27-snowpeak-ruins-pumpkin); [Dig up the second key and blast the courtyard Freezard](step:27-snowpeak-ruins-courtyard-cannon); [Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts); [Cross the upper courtyard for the last Small Key](step:27-snowpeak-ruins-fourth-key)"
+  },
+  {
+   "id": "chest-dmn11-r04-14",
+   "name": "Snowpeak Ruins: West courtyard",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "4",
+   "route": "One of: [Solve the block room and find the Ordon Pumpkin](step:27-snowpeak-ruins-pumpkin); [Dig up the second key and blast the courtyard Freezard](step:27-snowpeak-ruins-courtyard-cannon); [Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts); [Cross the upper courtyard for the last Small Key](step:27-snowpeak-ruins-fourth-key)"
+  },
+  {
+   "id": "chest-dmn11-r04-15",
+   "name": "Snowpeak Ruins: West courtyard buried",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "4",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn11-r05-10",
+   "name": "Snowpeak Ruins: Ordon pumpkin",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Ordon Pumpkin",
+   "type": "Key item",
+   "room": "5",
+   "route": "[Solve the block room and find the Ordon Pumpkin](step:27-snowpeak-ruins-pumpkin)"
+  },
+  {
+   "id": "chest-dmn11-r05-18",
+   "name": "Snowpeak Ruins: Northwest chandelier",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "5",
+   "route": "One of: [Solve the block room and find the Ordon Pumpkin](step:27-snowpeak-ruins-pumpkin); [Dig up the second key and blast the courtyard Freezard](step:27-snowpeak-ruins-courtyard-cannon); [Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts); [Cross the upper courtyard for the last Small Key](step:27-snowpeak-ruins-fourth-key)"
+  },
+  {
+   "id": "chest-dmn11-r07-25",
+   "name": "Snowpeak Ruins: Broken floor",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "[Piece of Heart 38](db:pieces-of-heart/piece-of-heart-38)",
+   "type": "Piece of Heart",
+   "room": "7",
+   "route": "[Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts)"
+  },
+  {
+   "id": "chest-dmn11-r08-01",
+   "name": "Snowpeak Ruins: Wooden beam central",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "[Hylian letter B stamp](db:stamps/stamp-letter-b)",
+   "type": "Stamp",
+   "room": "8",
+   "route": "[Fire the cannon for the Compass and stamp B](step:27-snowpeak-ruins-compass)"
+  },
+  {
+   "id": "chest-dmn11-r08-02",
+   "name": "Snowpeak Ruins: Wooden beam northeast",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "8",
+   "route": "[Fire the cannon for the Compass and stamp B](step:27-snowpeak-ruins-compass)"
+  },
+  {
+   "id": "chest-dmn11-r08-07",
+   "name": "Snowpeak Ruins: Wooden beam chandelier",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "8",
+   "route": "One of: [Solve the block room and find the Ordon Pumpkin](step:27-snowpeak-ruins-pumpkin); [Dig up the second key and blast the courtyard Freezard](step:27-snowpeak-ruins-courtyard-cannon); [Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts); [Cross the upper courtyard for the last Small Key](step:27-snowpeak-ruins-fourth-key)"
+  },
+  {
+   "id": "chest-dmn11-r09-19",
+   "name": "Snowpeak Ruins: East cannon room corner",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Bombs (5)",
+   "type": "Ammo",
+   "room": "9",
+   "route": "One of: [Fire the cannon for the Compass and stamp B](step:27-snowpeak-ruins-compass); [Dig up the second key and blast the courtyard Freezard](step:27-snowpeak-ruins-courtyard-cannon)"
+  },
+  {
+   "id": "chest-dmn11-r09-20",
+   "name": "Snowpeak Ruins: East cannon room central",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "9",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn11-r11-11",
+   "name": "Snowpeak Ruins: Chapel",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Bedroom Key",
+   "type": "Big Key",
+   "room": "11",
+   "route": "One of: [Get ready for Hero Mode damage](step:27-snowpeak-ruins-prep); [Cannon the last Freezard and win the Bedroom Key](step:27-snowpeak-ruins-bedroom-key); [Defeat :spoiler[Blizzeta]](step:27-snowpeak-ruins-blizzeta)"
+  },
+  {
+   "id": "chest-dmn11b-r51-06",
+   "name": "Snowpeak Ruins: After Darkhammer",
+   "firstSeen": "27-snowpeak-ruins",
+   "dungeon": "Snowpeak Ruins",
+   "contents": "Ordon Goat Cheese",
+   "type": "Key item",
+   "room": "51 (mini-boss stage D_MN11B)",
+   "route": "[Get the cheese, the best soup, stamp Q and a statue Poe](step:27-snowpeak-ruins-cheese-and-foyer)"
+  },
+  {
+   "id": "chest-dmn06-r00-41",
+   "name": "Temple of Time: Lobby lantern",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "0",
+   "route": "One of: [Raise the platform and take the first key](step:32-temple-of-time-first-key); [Take the second key and stamp L](step:32-temple-of-time-stamp-l); [Climb to the mini-boss for the Compass and third key](step:32-temple-of-time-climb)"
+  },
+  {
+   "id": "chest-dmn06-r01-01",
+   "name": "Temple of Time: First staircase Armos",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "1",
+   "route": "[Clear the stairs for the Dungeon Map](step:32-temple-of-time-map)"
+  },
+  {
+   "id": "chest-dmn06-r01-02",
+   "name": "Temple of Time: First staircase Gohma gate",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Arrows (30)",
+   "type": "Ammo",
+   "room": "1",
+   "route": "[Clear the stairs for the Dungeon Map](step:32-temple-of-time-map)"
+  },
+  {
+   "id": "chest-dmn06-r01-45",
+   "name": "Temple of Time: First staircase window",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "1",
+   "route": "One of: [Clear the stairs for the Dungeon Map](step:32-temple-of-time-map); [Weigh down four switches for the Big Key](step:32-temple-of-time-big-key)"
+  },
+  {
+   "id": "chest-dmn06-r03-04",
+   "name": "Temple of Time: Armos antechamber west",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "3",
+   "route": "One of: [Raise the platform and take the first key](step:32-temple-of-time-first-key); [Take the second key and stamp L](step:32-temple-of-time-stamp-l); [Climb to the mini-boss for the Compass and third key](step:32-temple-of-time-climb)"
+  },
+  {
+   "id": "chest-dmn06-r03-05",
+   "name": "Temple of Time: Armos antechamber Statue",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "[Piece of Heart 40](db:pieces-of-heart/piece-of-heart-40)",
+   "type": "Piece of Heart",
+   "room": "3",
+   "route": "[Take both Pieces of Heart](step:32-temple-of-time-heart-pieces)"
+  },
+  {
+   "id": "chest-dmn06-r03-46",
+   "name": "Temple of Time: Armos antechamber north",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "[Hylian letter L stamp](db:stamps/stamp-letter-l)",
+   "type": "Stamp",
+   "room": "3",
+   "route": "[Take the second key and stamp L](step:32-temple-of-time-stamp-l)"
+  },
+  {
+   "id": "chest-dmn06-r04-06",
+   "name": "Temple of Time: Moving wall Beamos room",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "4",
+   "route": "[Climb to the mini-boss for the Compass and third key](step:32-temple-of-time-climb)"
+  },
+  {
+   "id": "chest-dmn06-r04-12",
+   "name": "Temple of Time: Moving wall Dinalfos room",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "[Piece of Heart 39](db:pieces-of-heart/piece-of-heart-39)",
+   "type": "Piece of Heart",
+   "room": "4",
+   "route": "[Take both Pieces of Heart](step:32-temple-of-time-heart-pieces)"
+  },
+  {
+   "id": "chest-dmn06-r05-44",
+   "name": "Temple of Time: Scales Gohma",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "5",
+   "route": "[Climb to the mini-boss for the Compass and third key](step:32-temple-of-time-climb)"
+  },
+  {
+   "id": "chest-dmn06-r05-47",
+   "name": "Temple of Time: Scales upper",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "[Hylian letter T stamp](db:stamps/stamp-letter-t)",
+   "type": "Stamp",
+   "room": "5",
+   "route": "[Balance the scales, then take the Poe and stamp T](step:32-temple-of-time-poe-and-stamp-t)"
+  },
+  {
+   "id": "chest-dmn06-r06-08",
+   "name": "Temple of Time: Big Key",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "6",
+   "route": "[Weigh down four switches for the Big Key](step:32-temple-of-time-big-key)"
+  },
+  {
+   "id": "chest-dmn06-r06-48",
+   "name": "Temple of Time: Floor switch puzzle room upper",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "6",
+   "route": "One of: [Clear the stairs for the Dungeon Map](step:32-temple-of-time-map); [Weigh down four switches for the Big Key](step:32-temple-of-time-big-key)"
+  },
+  {
+   "id": "chest-dmn06-r07-09",
+   "name": "Temple of Time: Guillotine",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "7",
+   "route": "One of: [Raise the platform and take the first key](step:32-temple-of-time-first-key); [Take the second key and stamp L](step:32-temple-of-time-stamp-l); [Climb to the mini-boss for the Compass and third key](step:32-temple-of-time-climb)"
+  },
+  {
+   "id": "chest-dmn06-r07-43",
+   "name": "Temple of Time: Before Darknut",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "7",
+   "route": "[Climb to the mini-boss for the Compass and third key](step:32-temple-of-time-climb)"
+  },
+  {
+   "id": "chest-dmn06b-r51-00",
+   "name": "Temple of Time: Darknut",
+   "firstSeen": "32-temple-of-time",
+   "dungeon": "Temple of Time",
+   "contents": "Dominion Rod",
+   "type": "Key item",
+   "room": "51 (mini-boss stage D_MN06B)",
+   "route": "One of: [Beat the :spoiler[Darknut] for the Dominion Rod](step:32-temple-of-time-darknut); [Take control of the statue and walk it down](step:32-temple-of-time-statue-down); [Defeat :spoiler[Armogohma]](step:32-temple-of-time-boss)"
+  },
+  {
+   "id": "chest-dmn07-r00-03",
+   "name": "City in the Sky: Underwater east",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Water Bombs (20)",
+   "type": "Ammo",
+   "room": "0",
+   "route": "[Search the pool and meet Ooccoo at the shop](step:36-city-in-the-sky-part-1-pool-and-shop)"
+  },
+  {
+   "id": "chest-dmn07-r00-27",
+   "name": "City in the Sky: Underwater west",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "0",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn07-r02-13",
+   "name": "City in the Sky: Big Key",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "2",
+   "route": "[Take the Big Key and climb to the boss door](step:37-city-in-the-sky-part-2-big-key)"
+  },
+  {
+   "id": "chest-dmn07-r02-14",
+   "name": "City in the Sky: Below Big Key",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "2",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn07-r04-04",
+   "name": "City in the Sky: West wing lower level",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "4",
+   "route": "[Climb the tower to the Compass](step:36-city-in-the-sky-part-1-compass)"
+  },
+  {
+   "id": "chest-dmn07-r05-02",
+   "name": "City in the Sky: West first wing after fans",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "5",
+   "route": "[Spin out the second bridge and find the Dungeon Map](step:36-city-in-the-sky-part-1-map)"
+  },
+  {
+   "id": "chest-dmn07-r07-18",
+   "name": "City in the Sky: West wing after Dinalfos alcove",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "7",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn07-r07-19",
+   "name": "City in the Sky: West Tile Worm small",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "7",
+   "route": "[Ride the updrafts and drop down the tower](step:36-city-in-the-sky-part-1-wind-rooms)"
+  },
+  {
+   "id": "chest-dmn07-r07-26",
+   "name": "City in the Sky: West wing after Dinalfos ledge",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "7",
+   "route": "One of: [Ride the updrafts and drop down the tower](step:36-city-in-the-sky-part-1-wind-rooms); [Take the Big Key and climb to the boss door](step:37-city-in-the-sky-part-2-big-key)"
+  },
+  {
+   "id": "chest-dmn07-r10-05",
+   "name": "City in the Sky: East wing first",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "10",
+   "route": "[Glide with the Oocca and take the Small Key](step:36-city-in-the-sky-part-1-small-key)"
+  },
+  {
+   "id": "chest-dmn07-r10-20",
+   "name": "City in the Sky: East wing Tile Worm",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Bombs (10)",
+   "type": "Ammo",
+   "room": "10",
+   "route": "One of: [Search the pool and meet Ooccoo at the shop](step:36-city-in-the-sky-part-1-pool-and-shop); [Swing back to the first wing for the Ooccoo stamp](step:37-city-in-the-sky-part-2-stamp-ooccoo); [Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "chest-dmn07-r10-21",
+   "name": "City in the Sky: East wing Baba balcony",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "Arrows (20)",
+   "type": "Ammo",
+   "room": "10",
+   "route": "One of: [Swing back to the first wing for the Ooccoo stamp](step:37-city-in-the-sky-part-2-stamp-ooccoo); [Climb the Big Baba tower for a Piece of Heart](step:37-city-in-the-sky-part-2-heart-piece-tower)"
+  },
+  {
+   "id": "chest-dmn07-r10-22",
+   "name": "City in the Sky: East wing narrow ledge",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "[Ooccoo stamp](db:stamps/stamp-ooccoo)",
+   "type": "Stamp",
+   "room": "10",
+   "route": "[Swing back to the first wing for the Ooccoo stamp](step:37-city-in-the-sky-part-2-stamp-ooccoo)"
+  },
+  {
+   "id": "chest-dmn07-r11-06",
+   "name": "City in the Sky: Baba tower alcove",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "[Piece of Heart 42](db:pieces-of-heart/piece-of-heart-42)",
+   "type": "Piece of Heart",
+   "room": "11",
+   "route": "[Climb the Big Baba tower for a Piece of Heart](step:37-city-in-the-sky-part-2-heart-piece-tower)"
+  },
+  {
+   "id": "chest-dmn07-r11-07",
+   "name": "City in the Sky: Baba tower top small",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "11",
+   "route": "[Ride the updrafts and drop down the tower](step:36-city-in-the-sky-part-1-wind-rooms)"
+  },
+  {
+   "id": "chest-dmn07-r11-23",
+   "name": "City in the Sky: Baba tower, narrow ledge (holds 20 arrows in HD; the GameCube table lists a Red Rupee, data.md C-01)",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "Arrows (20)",
+   "type": "Ammo",
+   "room": "11",
+   "route": "One of: [Swing back to the first wing for the Ooccoo stamp](step:37-city-in-the-sky-part-2-stamp-ooccoo); [Climb the Big Baba tower for a Piece of Heart](step:37-city-in-the-sky-part-2-heart-piece-tower)"
+  },
+  {
+   "id": "chest-dmn07-r12-09",
+   "name": "City in the Sky: East garden ledge",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "[Piece of Heart 43](db:pieces-of-heart/piece-of-heart-43)",
+   "type": "Piece of Heart",
+   "room": "12",
+   "route": "[Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "chest-dmn07-r12-11",
+   "name": "City in the Sky: East garden lower",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Bombs (5)",
+   "type": "Ammo",
+   "room": "12",
+   "route": "One of: [Search the pool and meet Ooccoo at the shop](step:36-city-in-the-sky-part-1-pool-and-shop); [Swing back to the first wing for the Ooccoo stamp](step:37-city-in-the-sky-part-2-stamp-ooccoo); [Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "chest-dmn07-r12-15",
+   "name": "City in the Sky: East garden corner",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "12",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn07-r12-25",
+   "name": "City in the Sky: East garden lone island",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "[Hylian letter G stamp](db:stamps/stamp-letter-g)",
+   "type": "Stamp",
+   "room": "12",
+   "route": "[Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "chest-dmn07-r13-12",
+   "name": "City in the Sky: Central outside Poe island",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "dungeon": "City in the Sky",
+   "contents": "[Hylian letter Z stamp](db:stamps/stamp-letter-z)",
+   "type": "Stamp",
+   "room": "13",
+   "route": "[Cross the tightropes as a wolf for a Poe and stamp Z](step:37-city-in-the-sky-part-2-tightropes)"
+  },
+  {
+   "id": "chest-dmn07-r13-24",
+   "name": "City in the Sky: Central outside ledge",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "13",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn07-r14-17",
+   "name": "City in the Sky: Behind north fan",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "14",
+   "route": "One of: [Ride the updrafts and drop down the tower](step:36-city-in-the-sky-part-1-wind-rooms); [Take the Big Key and climb to the boss door](step:37-city-in-the-sky-part-2-big-key)"
+  },
+  {
+   "id": "chest-dmn07b-r51-00",
+   "name": "City in the Sky: Aeralfos",
+   "firstSeen": "36-city-in-the-sky-part-1",
+   "dungeon": "City in the Sky",
+   "contents": "Second Clawshot (Double Clawshots)",
+   "type": "Key item",
+   "room": "51 (mini-boss stage D_MN07B)",
+   "route": "One of: [Beat :spoiler[Aeralfos] for the Double Clawshots](step:36-city-in-the-sky-part-1-aeralfos); [Prepare for the boss](step:37-city-in-the-sky-part-2-boss-prep)"
+  },
+  {
+   "id": "chest-dmn08-r01-04",
+   "name": "Palace of Twilight: East wing first room central",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "1",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn08-r01-30",
+   "name": "Palace of Twilight: East wing behind wall of Darkness",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "[Piece of Heart 44](db:pieces-of-heart/piece-of-heart-44)",
+   "type": "Piece of Heart",
+   "room": "1",
+   "route": "[Clear the dark waterfall for the Piece of Heart](step:39-palace-of-twilight-part-1-heart-piece)"
+  },
+  {
+   "id": "chest-dmn08-r02-03",
+   "name": "Palace of Twilight: East wing second room lower south",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "2",
+   "route": "[Clear the fog room for the Compass and key 2](step:39-palace-of-twilight-part-1-fog-room)"
+  },
+  {
+   "id": "chest-dmn08-r02-05",
+   "name": "Palace of Twilight: East wing second room central",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "2",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn08-r02-25",
+   "name": "Palace of Twilight: East wing second room southwest",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "[Angry Midna stamp](db:stamps/stamp-angry-midna)",
+   "type": "Stamp",
+   "room": "2",
+   "route": "[Take the Angry Midna stamp](step:39-palace-of-twilight-part-1-angry-midna-stamp)"
+  },
+  {
+   "id": "chest-dmn08-r04-00",
+   "name": "Palace of Twilight: West wing first room west alcove",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "[Piece of Heart 45](db:pieces-of-heart/piece-of-heart-45)",
+   "type": "Piece of Heart",
+   "room": "4",
+   "route": "[Ride the light platform to the Piece of Heart](step:40-palace-of-twilight-part-2-heart-piece)"
+  },
+  {
+   "id": "chest-dmn08-r04-06",
+   "name": "Palace of Twilight: West wing first room Zant's head",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "4",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn08-r04-27",
+   "name": "Palace of Twilight: West wing first room east alcove",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "4",
+   "route": "One of: [Ride the lit block and take key 3](step:40-palace-of-twilight-part-2-platform-room); [Open the four upper chests for the Zant stamp](step:40-palace-of-twilight-part-2-zant-stamp); [Ride the light platform to the Piece of Heart](step:40-palace-of-twilight-part-2-heart-piece)"
+  },
+  {
+   "id": "chest-dmn08-r04-36",
+   "name": "Palace of Twilight: West wing first room north small",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "4",
+   "route": "One of: [Ride the lit block and take key 3](step:40-palace-of-twilight-part-2-platform-room); [Open the four upper chests for the Zant stamp](step:40-palace-of-twilight-part-2-zant-stamp); [Ride the light platform to the Piece of Heart](step:40-palace-of-twilight-part-2-heart-piece)"
+  },
+  {
+   "id": "chest-dmn08-r05-07",
+   "name": "Palace of Twilight: West wing second room southwest",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "5",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn08-r05-28",
+   "name": "Palace of Twilight: West wing second room northwest",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "5",
+   "route": "One of: [Ride the lit block and take key 3](step:40-palace-of-twilight-part-2-platform-room); [Open the four upper chests for the Zant stamp](step:40-palace-of-twilight-part-2-zant-stamp); [Ride the light platform to the Piece of Heart](step:40-palace-of-twilight-part-2-heart-piece)"
+  },
+  {
+   "id": "chest-dmn08-r05-29",
+   "name": "Palace of Twilight: West wing second room northeast",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "[Zant stamp](db:stamps/stamp-zant)",
+   "type": "Stamp",
+   "room": "5",
+   "route": "[Open the four upper chests for the Zant stamp](step:40-palace-of-twilight-part-2-zant-stamp)"
+  },
+  {
+   "id": "chest-dmn08-r05-33",
+   "name": "Palace of Twilight: West wing second room southeast",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "5",
+   "route": "[Open the four upper chests for the Zant stamp](step:40-palace-of-twilight-part-2-zant-stamp)"
+  },
+  {
+   "id": "chest-dmn08-r07-22",
+   "name": "Palace of Twilight: Central first room",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "7",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn08-r08-26",
+   "name": "Palace of Twilight: Central tower",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "8",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn08-r11-23",
+   "name": "Palace of Twilight: Big Key",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "dungeon": "Palace of Twilight",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "11",
+   "route": "[Clear the balcony for key 6 and the Big Key](step:40-palace-of-twilight-part-2-big-key)"
+  },
+  {
+   "id": "chest-dmn08-r11-24",
+   "name": "Palace of Twilight: Central outdoor",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "dungeon": "Palace of Twilight",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "11",
+   "route": "Not tied to one step: the dungeon's route takes every Small Key in order"
+  },
+  {
+   "id": "chest-dmn09-r01-02",
+   "name": "Hyrule Castle: Main hall southeast",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "1",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn09-r01-08",
+   "name": "Hyrule Castle: Main hall northwest",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Compass",
+   "type": "Map or Compass",
+   "room": "1",
+   "route": "[Take the Compass and beat the first Darknut](step:45-hyrule-castle-entrance-hall)"
+  },
+  {
+   "id": "chest-dmn09-r01-13",
+   "name": "Hyrule Castle: Main hall northeast",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Silver Rupee (200)",
+   "type": "Rupees",
+   "room": "1",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn09-r02-25",
+   "name": "Hyrule Castle: Lantern staircase",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "2",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn09-r08-15",
+   "name": "Hyrule Castle: Treasure room first",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Orange Rupee (100)",
+   "type": "Rupees",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-16",
+   "name": "Hyrule Castle: Treasure room second small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "[Happy Zelda stamp](db:stamps/stamp-happy-zelda)",
+   "type": "Stamp",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-17",
+   "name": "Hyrule Castle: Treasure room third",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Silver Rupee (200)",
+   "type": "Rupees",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-18",
+   "name": "Hyrule Castle: Treasure room fourth",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Bomblings (10)",
+   "type": "Ammo",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-19",
+   "name": "Hyrule Castle: Treasure room fifth",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Purple Rupee (50)",
+   "type": "Rupees",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-21",
+   "name": "Hyrule Castle: Treasure room third small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Bombs (20)",
+   "type": "Ammo",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-22",
+   "name": "Hyrule Castle: Treasure room fifth small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Water Bombs (20)",
+   "type": "Ammo",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-23",
+   "name": "Hyrule Castle: Treasure room fourth small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Arrows (20)",
+   "type": "Ammo",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-26",
+   "name": "Hyrule Castle: Treasure room sixth small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-27",
+   "name": "Hyrule Castle: Treasure room seventh small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Yellow Rupee (10)",
+   "type": "Rupees",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-28",
+   "name": "Hyrule Castle: Treasure room eighth small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Blue Rupee (5)",
+   "type": "Rupees",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-29",
+   "name": "Hyrule Castle: Treasure room, one of the small chests",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Slingshot seeds",
+   "type": "Ammo",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r08-35",
+   "name": "Hyrule Castle: Treasure room first small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Arrows (30)",
+   "type": "Ammo",
+   "room": "8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "chest-dmn09-r09-07",
+   "name": "Hyrule Castle: Graveyard Owl Statue",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "9",
+   "route": "One of: [Fight through the east garden and take :spoiler[King Bulblin]'s key](step:45-hyrule-castle-king-bulblin); [Dig into the graveyard for the second key](step:45-hyrule-castle-graveyard); [Take the quick route to the balcony, the Big Key and key 3](step:45-hyrule-castle-big-key)"
+  },
+  {
+   "id": "chest-dmn09-r09-30",
+   "name": "Hyrule Castle: Graveyard grave switch room left",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Orange Rupee (100)",
+   "type": "Rupees",
+   "room": "9",
+   "route": "[Dig into the graveyard for the second key](step:45-hyrule-castle-graveyard)"
+  },
+  {
+   "id": "chest-dmn09-r09-33",
+   "name": "Hyrule Castle: Graveyard grave switch room front right",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Green Rupee (1)",
+   "type": "Rupees",
+   "room": "9",
+   "route": "Not tied to one step: open it as you pass"
+  },
+  {
+   "id": "chest-dmn09-r09-34",
+   "name": "Hyrule Castle: Graveyard grave switch room back right",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "9",
+   "route": "[Fight through the east garden and take :spoiler[King Bulblin]'s key](step:45-hyrule-castle-king-bulblin)"
+  },
+  {
+   "id": "chest-dmn09-r13-05",
+   "name": "Hyrule Castle: East courtyard central small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "13",
+   "route": "[Fight through the east garden and take :spoiler[King Bulblin]'s key](step:45-hyrule-castle-king-bulblin)"
+  },
+  {
+   "id": "chest-dmn09-r13-09",
+   "name": "Hyrule Castle: East courtyard north small",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Red Rupee (20)",
+   "type": "Rupees",
+   "room": "13",
+   "route": "[Fight through the east garden and take :spoiler[King Bulblin]'s key](step:45-hyrule-castle-king-bulblin)"
+  },
+  {
+   "id": "chest-dmn09-r14-04",
+   "name": "Hyrule Castle: West wing boomerang puzzle",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Dungeon Map",
+   "type": "Map or Compass",
+   "room": "14",
+   "route": "[Cross the west garden and solve the windmill gate](step:45-hyrule-castle-map)"
+  },
+  {
+   "id": "chest-dmn09-r14-11",
+   "name": "Hyrule Castle: West wing balcony",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "[Sad Zelda stamp](db:stamps/stamp-sad-zelda)",
+   "type": "Stamp",
+   "room": "14",
+   "route": "[Open the battlement chest for the Sad Zelda stamp](step:45-hyrule-castle-sad-zelda-stamp)"
+  },
+  {
+   "id": "chest-dmn09-r15-00",
+   "name": "Hyrule Castle: Big Key",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Big Key",
+   "type": "Big Key",
+   "room": "15",
+   "route": "[Take the quick route to the balcony, the Big Key and key 3](step:45-hyrule-castle-big-key)"
+  },
+  {
+   "id": "chest-dmn09-r15-01",
+   "name": "Hyrule Castle: Southwest balcony tower",
+   "firstSeen": "45-hyrule-castle",
+   "dungeon": "Hyrule Castle",
+   "contents": "Small Key",
+   "type": "Small Key",
+   "room": "15",
+   "route": "One of: [Fight through the east garden and take :spoiler[King Bulblin]'s key](step:45-hyrule-castle-king-bulblin); [Dig into the graveyard for the second key](step:45-hyrule-castle-graveyard); [Take the quick route to the balcony, the Big Key and key 3](step:45-hyrule-castle-big-key)"
+  }
+ ]
+}

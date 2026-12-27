@@ -1,0 +1,245 @@
+{
+ "id": "golden-bugs",
+ "entries": [
+  {
+   "id": "golden-beetle-female",
+   "name": "Golden Beetle (female)",
+   "firstSeen": "06-eldin-twilight",
+   "species": "Beetle",
+   "sex": "Female",
+   "area": "Hyrule Field (Faron)",
+   "found": "Stage F_SP121, room 6",
+   "route": "[Catch the two Golden Beetles](step:06-eldin-twilight-beetles)"
+  },
+  {
+   "id": "golden-beetle-male",
+   "name": "Golden Beetle (male)",
+   "firstSeen": "06-eldin-twilight",
+   "species": "Beetle",
+   "sex": "Male",
+   "area": "Hyrule Field (Faron)",
+   "found": "Stage F_SP121, room 6",
+   "route": "[Catch the two Golden Beetles](step:06-eldin-twilight-beetles)"
+  },
+  {
+   "id": "golden-pill-bug-female",
+   "name": "Golden Pill Bug (female)",
+   "firstSeen": "07-ordon-and-the-iron-boots",
+   "species": "Pill Bug",
+   "sex": "Female",
+   "area": "Kakariko Gorge",
+   "found": "Stage F_SP121, room 3",
+   "route": "[Catch the two Golden Pill Bugs](step:07-ordon-and-the-iron-boots-pill-bugs)"
+  },
+  {
+   "id": "golden-pill-bug-male",
+   "name": "Golden Pill Bug (male)",
+   "firstSeen": "07-ordon-and-the-iron-boots",
+   "species": "Pill Bug",
+   "sex": "Male",
+   "area": "Kakariko Gorge",
+   "found": "Stage F_SP121, room 3",
+   "route": "[Catch the two Golden Pill Bugs](step:07-ordon-and-the-iron-boots-pill-bugs)"
+  },
+  {
+   "id": "golden-ant-male",
+   "name": "Golden Ant (male)",
+   "firstSeen": "08-death-mountain",
+   "species": "Ant",
+   "sex": "Male",
+   "area": "Kakariko Graveyard",
+   "found": "Stage F_SP111, room 0",
+   "route": "[Catch the male ant and take the graveyard Rupees](step:08-death-mountain-graveyard)"
+  },
+  {
+   "id": "golden-ant-female",
+   "name": "Golden Ant (female)",
+   "firstSeen": "08-death-mountain",
+   "species": "Ant",
+   "sex": "Female",
+   "area": "Kakariko Village, inside a house",
+   "found": "Stage R_SP109, room 6",
+   "route": "[Catch the female ant in the open boarded-up house](step:08-death-mountain-female-ant)"
+  },
+  {
+   "id": "golden-grasshopper-male",
+   "name": "Golden Grasshopper (male)",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "species": "Grasshopper",
+   "sex": "Male",
+   "area": "Hyrule Field (Eldin), the field north of Kakariko",
+   "found": "Stage F_SP121, room 0",
+   "route": "[Catch both Golden Grasshoppers](step:11-eldin-sweep-with-bombs-grasshoppers)"
+  },
+  {
+   "id": "golden-grasshopper-female",
+   "name": "Golden Grasshopper (female)",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "species": "Grasshopper",
+   "sex": "Female",
+   "area": "Hyrule Field (Eldin), the field north of Kakariko",
+   "found": "Stage F_SP121, room 0",
+   "route": "[Catch both Golden Grasshoppers](step:11-eldin-sweep-with-bombs-grasshoppers)"
+  },
+  {
+   "id": "golden-phasmid-male",
+   "name": "Golden Phasmid (male)",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "species": "Phasmid",
+   "sex": "Male",
+   "area": "Hyrule Field (Eldin), the field north of Kakariko",
+   "found": "Stage F_SP121, room 0",
+   "route": "[Catch both Golden Phasmids at the Bridge of Eldin](step:11-eldin-sweep-with-bombs-phasmids)"
+  },
+  {
+   "id": "golden-phasmid-female",
+   "name": "Golden Phasmid (female)",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "species": "Phasmid",
+   "sex": "Female",
+   "area": "Hyrule Field (Eldin), the field north of Kakariko",
+   "found": "Stage F_SP121, room 0",
+   "route": "[Catch both Golden Phasmids at the Bridge of Eldin](step:11-eldin-sweep-with-bombs-phasmids)"
+  },
+  {
+   "id": "golden-dragonfly-male",
+   "name": "Golden Dragonfly (male)",
+   "firstSeen": "15-zoras-river-and-fishing-hole",
+   "species": "Dragonfly",
+   "sex": "Male",
+   "area": "Zora's Domain",
+   "found": "Stage F_SP113, room 1",
+   "route": "[Catch the male Golden Dragonfly](step:15-zoras-river-and-fishing-hole-male-dragonfly)"
+  },
+  {
+   "id": "golden-dragonfly-female",
+   "name": "Golden Dragonfly (female)",
+   "firstSeen": "15-zoras-river-and-fishing-hole",
+   "species": "Dragonfly",
+   "sex": "Female",
+   "area": "Upper Zora's River",
+   "found": "Stage F_SP126, room 0",
+   "route": "[Catch the female Golden Dragonfly](step:15-zoras-river-and-fishing-hole-female-dragonfly)"
+  },
+  {
+   "id": "golden-mantis-female",
+   "name": "Golden Mantis (female)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Mantis",
+   "sex": "Female",
+   "area": "Great Bridge of Hylia field",
+   "found": "Stage F_SP121, room 13",
+   "route": "[Catch the Golden Mantis pair at the Great Bridge](step:16-lake-hylia-and-lanayru-field-mantis-pair)"
+  },
+  {
+   "id": "golden-mantis-male",
+   "name": "Golden Mantis (male)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Mantis",
+   "sex": "Male",
+   "area": "Great Bridge of Hylia field",
+   "found": "Stage F_SP121, room 13",
+   "route": "[Catch the Golden Mantis pair at the Great Bridge](step:16-lake-hylia-and-lanayru-field-mantis-pair)"
+  },
+  {
+   "id": "golden-butterfly-male",
+   "name": "Golden Butterfly (male)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Butterfly",
+   "sex": "Male",
+   "area": "Outside Castle Town, east side (Hero Mode)",
+   "found": "Stage F_SP122, room 8",
+   "route": "[Catch the male Golden Butterfly](step:16-lake-hylia-and-lanayru-field-male-butterfly)"
+  },
+  {
+   "id": "golden-stag-beetle-female",
+   "name": "Golden Stag Beetle (female)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Stag Beetle",
+   "sex": "Female",
+   "area": "Hyrule Field (Lanayru), north field",
+   "found": "Stage F_SP121, room 10",
+   "route": "[Take both Stag Beetles and stamp F in North Hyrule Field](step:16-lake-hylia-and-lanayru-field-north-field)"
+  },
+  {
+   "id": "golden-stag-beetle-male",
+   "name": "Golden Stag Beetle (male)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Stag Beetle",
+   "sex": "Male",
+   "area": "Hyrule Field (Lanayru), north field",
+   "found": "Stage F_SP121, room 10",
+   "route": "[Take both Stag Beetles and stamp F in North Hyrule Field](step:16-lake-hylia-and-lanayru-field-north-field)"
+  },
+  {
+   "id": "golden-ladybug-male",
+   "name": "Golden Ladybug (male)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Ladybug",
+   "sex": "Male",
+   "area": "Outside Castle Town, south side",
+   "found": "Stage F_SP122, room 16",
+   "route": "[Catch the Golden Ladybug pair south of Castle Town](step:16-lake-hylia-and-lanayru-field-ladybug-pair)"
+  },
+  {
+   "id": "golden-ladybug-female",
+   "name": "Golden Ladybug (female)",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "species": "Ladybug",
+   "sex": "Female",
+   "area": "Outside Castle Town, south side",
+   "found": "Stage F_SP122, room 16",
+   "route": "[Catch the Golden Ladybug pair south of Castle Town](step:16-lake-hylia-and-lanayru-field-ladybug-pair)"
+  },
+  {
+   "id": "golden-snail-male",
+   "name": "Golden Snail (male)",
+   "firstSeen": "18-zant-and-the-master-sword",
+   "species": "Snail",
+   "sex": "Male",
+   "area": "Sacred Grove, the Master Sword clearing side",
+   "found": "Stage F_SP117, room 1",
+   "route": "[Catch the male Golden Snail](step:18-zant-and-the-master-sword-male-snail)"
+  },
+  {
+   "id": "golden-butterfly-female",
+   "name": "Golden Butterfly (female)",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "species": "Butterfly",
+   "sex": "Female",
+   "area": "Outside Castle Town, east side (Hero Mode)",
+   "found": "Stage F_SP122, room 8",
+   "route": "[Catch the female Golden Butterfly](step:19-castle-town-after-the-sword-female-butterfly)"
+  },
+  {
+   "id": "golden-dayfly-male",
+   "name": "Golden Dayfly (male)",
+   "firstSeen": "23-gerudo-desert",
+   "species": "Dayfly",
+   "sex": "Male",
+   "area": "Gerudo Desert",
+   "found": "Stage F_SP124, room 0",
+   "route": "[Catch both Golden Dayflies](step:23-gerudo-desert-dayflies)"
+  },
+  {
+   "id": "golden-dayfly-female",
+   "name": "Golden Dayfly (female)",
+   "firstSeen": "23-gerudo-desert",
+   "species": "Dayfly",
+   "sex": "Female",
+   "area": "Gerudo Desert",
+   "found": "Stage F_SP124, room 0",
+   "route": "[Catch both Golden Dayflies](step:23-gerudo-desert-dayflies)"
+  },
+  {
+   "id": "golden-snail-female",
+   "name": "Golden Snail (female)",
+   "firstSeen": "31-sacred-grove-return",
+   "species": "Snail",
+   "sex": "Female",
+   "area": "Sacred Grove, the temple ruins side",
+   "found": "Stage F_SP117, room 2",
+   "route": "[Catch the female Golden Snail](step:31-sacred-grove-return-female-snail)"
+  }
+ ]
+}

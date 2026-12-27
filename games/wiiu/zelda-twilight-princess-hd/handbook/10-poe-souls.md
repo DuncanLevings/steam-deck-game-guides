@@ -69,4 +69,6 @@ Where they are, in the route's order:
 - **2** in :spoiler[the City in the Sky].
 - **3** in the optional Cave of Ordeals, on floors 17, 33 and 44.
 
+Each Poe, whether it waits for night and the step that takes it: [Poe Souls](db:poe-souls).
+
 Each step that takes a Poe says which one it is and when it appears. If the total doesn't match the route's count after a sweep, walk the areas with the Ghost Lantern out before moving on.

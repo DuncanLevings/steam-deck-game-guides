@@ -27,7 +27,7 @@ Done when: six owl statues are marked on your map.
 1. Warp to **Kakariko Gorge**, call **Epona** and ride to the red flag at the north end of the map. Climb onto the ledge.
 2. The owl statue stands in a niche between raised grassy ledges. Pull it off its base with the Rod and step into the glow.
 3. Two gaps cut the wall beside it. Walk the statue into the middle of the first gap, hop across on its head to the higher ledge, then carry it on with the Rod to the second gap and cross again.
-4. The chest there holds the **Hylian letter E** stamp.
+4. The chest there holds the **[Hylian letter E](db:stamps/stamp-letter-e)** stamp.
 
 Done when: you have the first Sky character and stamp E.
 :::
@@ -37,7 +37,7 @@ Done when: you have the first Sky character and stamp E.
 1. Warp to the **Bridge of Eldin**. Shoot the **Bulblin archer** at the bridge's north end.
 2. The statue stands on the raised section of wall beside the bridge's north end. Pull it off and step into the glow.
 3. Walk the statue south along the bridge (another archer waits there) and drop it into the gap at the broken south end, in front of the ladder up the tower.
-4. Stand on it, climb the ladder, beat the archer at the top and open the chest: a **Piece of Heart**.
+4. Stand on it, climb the ladder, beat the archer at the top and open the chest: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-12)**.
 
 Done when: you have the second character and this Piece of Heart.
 :::
@@ -47,7 +47,7 @@ Done when: you have the second character and this Piece of Heart.
 1. Warp to **South Faron Woods** and go to **Coro's** lantern shop. Take the side path north-east of it, blocked by a boulder: smash it with the **Ball and Chain** or a bomb.
 2. Move the statue beyond it off its base and step into the glow.
 3. Push the statue into the round dip in the middle of the clearing. Turn into a wolf, climb the rock and use the statue's head as a step.
-4. Midna now offers a chain of jumps: follow her seven jumps west over the purple fog to a chest with a **Piece of Heart**.
+4. Midna now offers a chain of jumps: follow her seven jumps west over the purple fog to a chest with a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-03)**.
 
 :::variant{when="mod:screen-mirroring"}
 With the picture flipped back, the side path is north-west of Coro's shop and Midna's jumps lead east.

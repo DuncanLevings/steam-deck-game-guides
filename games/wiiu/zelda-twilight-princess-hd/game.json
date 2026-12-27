@@ -103,5 +103,207 @@
     "17-dungeons",
     "18-bosses",
     "19-checklist-and-missables"
+  ],
+  "databases": [
+    {
+      "id": "pieces-of-heart",
+      "title": "Pieces of Heart and Heart Containers",
+      "file": "data/pieces-of-heart.json",
+      "summaryFields": [
+        "type",
+        "area"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "how"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Where",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "poe-souls",
+      "title": "Poe Souls",
+      "file": "data/poe-souls.json",
+      "summaryFields": [
+        "area",
+        "time"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "spot"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Where",
+          "kind": "enum"
+        },
+        {
+          "key": "spot",
+          "label": "Spot",
+          "kind": "text"
+        },
+        {
+          "key": "time",
+          "label": "When it appears",
+          "kind": "enum"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "golden-bugs",
+      "title": "Golden Bugs",
+      "file": "data/golden-bugs.json",
+      "summaryFields": [
+        "sex",
+        "area"
+      ],
+      "searchFields": [
+        "name",
+        "species",
+        "area"
+      ],
+      "fields": [
+        {
+          "key": "species",
+          "label": "Species",
+          "kind": "enum"
+        },
+        {
+          "key": "sex",
+          "label": "Sex",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Where",
+          "kind": "enum"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "stamps",
+      "title": "Miiverse stamps",
+      "file": "data/stamps.json",
+      "summaryFields": [
+        "kind",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Set",
+          "kind": "enum"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "found",
+          "label": "What the game data shows",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "dungeon-chests",
+      "title": "Dungeon chests",
+      "file": "data/dungeon-chests.json",
+      "summaryFields": [
+        "contents",
+        "type"
+      ],
+      "searchFields": [
+        "name",
+        "dungeon",
+        "contents",
+        "type"
+      ],
+      "fields": [
+        {
+          "key": "dungeon",
+          "label": "Dungeon",
+          "kind": "enum"
+        },
+        {
+          "key": "contents",
+          "label": "Contents",
+          "kind": "text"
+        },
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "room",
+          "label": "Room number in the game data",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

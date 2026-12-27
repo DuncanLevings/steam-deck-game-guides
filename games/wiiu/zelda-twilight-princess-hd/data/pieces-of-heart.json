@@ -1,0 +1,535 @@
+{
+ "id": "pieces-of-heart",
+ "entries": [
+  {
+   "id": "piece-of-heart-01",
+   "name": "Piece of Heart 1",
+   "firstSeen": "07-ordon-and-the-iron-boots",
+   "type": "Piece of Heart",
+   "area": "Ordon Village",
+   "how": "Ordon Ranch goat herding",
+   "found": "Reward for herding the goats at Ordon Ranch (a scripted reward, not a placed item)",
+   "route": "[Herd Fado's goats for a Piece of Heart](step:07-ordon-and-the-iron-boots-goats)"
+  },
+  {
+   "id": "piece-of-heart-02",
+   "name": "Piece of Heart 2",
+   "firstSeen": "02-faron-woods-rescue",
+   "type": "Piece of Heart",
+   "area": "Faron Woods",
+   "how": "Torch cave off the big clearing (lantern chest)",
+   "found": "In a chest: stage F_SP108, room 14",
+   "route": "[Take the key and the Piece of Heart from the torch cave](step:02-faron-woods-rescue-heart-piece)"
+  },
+  {
+   "id": "piece-of-heart-03",
+   "name": "Piece of Heart 3",
+   "firstSeen": "35-owl-statues-and-sky-cannon",
+   "type": "Piece of Heart",
+   "area": "Faron Woods",
+   "how": "Owl Statue near Coro's shop",
+   "found": "In a chest: stage F_SP108, room 5",
+   "route": "[Faron Woods: third character and a Piece of Heart](step:35-owl-statues-and-sky-cannon-faron)"
+  },
+  {
+   "id": "piece-of-heart-04",
+   "name": "Piece of Heart 4",
+   "firstSeen": "05-forest-temple",
+   "type": "Piece of Heart",
+   "area": "Forest Temple",
+   "how": "Chest hidden behind a Deku Like",
+   "found": "In a chest: stage D_MN05, room 3",
+   "route": "[Bomb the Deku Like below for the first Piece of Heart](step:05-forest-temple-heart-piece-1)"
+  },
+  {
+   "id": "piece-of-heart-05",
+   "name": "Piece of Heart 5",
+   "firstSeen": "05-forest-temple",
+   "type": "Piece of Heart",
+   "area": "Forest Temple",
+   "how": "Tile Worm room with four torches",
+   "found": "In a chest: stage D_MN05, room 5",
+   "route": "[Blow out the torches for the second Piece of Heart](step:05-forest-temple-heart-piece-2)"
+  },
+  {
+   "id": "piece-of-heart-06",
+   "name": "Piece of Heart 6",
+   "firstSeen": "06-eldin-twilight",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Faron)",
+   "how": "Tree beside the first stone bridge",
+   "found": "Lying in the open (not in a chest): stage F_SP121, room 6",
+   "route": "[Pull down the Piece of Heart from the tree by the bridge](step:06-eldin-twilight-heart-piece)"
+  },
+  {
+   "id": "piece-of-heart-07",
+   "name": "Piece of Heart 7",
+   "firstSeen": "07-ordon-and-the-iron-boots",
+   "type": "Piece of Heart",
+   "area": "Kakariko Gorge",
+   "how": "Heart on the large rock formation south of Kakariko",
+   "found": "Lying in the open (not in a chest): stage F_SP121, room 3",
+   "route": "[Pull the Piece of Heart off the rock spire](step:07-ordon-and-the-iron-boots-gorge-heart-piece)"
+  },
+  {
+   "id": "piece-of-heart-08",
+   "name": "Piece of Heart 8",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "type": "Piece of Heart",
+   "area": "Kakariko Gorge",
+   "how": "Lantern Cavern (lantern chest)",
+   "found": "In a chest: stage D_SB02, room 0",
+   "route": "[Clear the Kakariko Gorge Lantern Cavern](step:20-eldin-poes-and-malo-mart-gorge-cavern)"
+  },
+  {
+   "id": "piece-of-heart-09",
+   "name": "Piece of Heart 9",
+   "firstSeen": "38-double-clawshot-sweep",
+   "type": "Piece of Heart",
+   "area": "Kakariko Gorge",
+   "how": "Rock out in the abyss (Double Clawshots)",
+   "found": "In a chest: stage F_SP121, room 3",
+   "route": "[Take the Kakariko Gorge Piece of Heart](step:38-double-clawshot-sweep-gorge-heart)"
+  },
+  {
+   "id": "piece-of-heart-10",
+   "name": "Piece of Heart 10",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Eldin)",
+   "how": "Cliff chest north of Kakariko",
+   "found": "In a chest: stage F_SP121, room 0",
+   "route": "[Climb the cliff path for the field's Piece of Heart](step:11-eldin-sweep-with-bombs-field-heart)"
+  },
+  {
+   "id": "piece-of-heart-11",
+   "name": "Piece of Heart 11",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Eldin)",
+   "how": "Magnetic cave north of the Bridge of Eldin",
+   "found": "In a chest: stage D_SB04, room 10",
+   "route": "[Ride the magnet cave north of the Bridge of Eldin](step:20-eldin-poes-and-malo-mart-magnet-cave)"
+  },
+  {
+   "id": "piece-of-heart-12",
+   "name": "Piece of Heart 12",
+   "firstSeen": "35-owl-statues-and-sky-cannon",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Eldin)",
+   "how": "Owl Statue tower at the Bridge of Eldin",
+   "found": "In a chest: stage F_SP121, room 0",
+   "route": "[Bridge of Eldin: second character and a Piece of Heart](step:35-owl-statues-and-sky-cannon-bridge-of-eldin)"
+  },
+  {
+   "id": "piece-of-heart-13",
+   "name": "Piece of Heart 13",
+   "firstSeen": "25-spinner-sweep",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Eldin)",
+   "how": "Stalfos grotto above the Spinner track north of the Bridge of Eldin",
+   "found": "In a chest: stage D_SB06, room 1",
+   "route": "[Clear the Stalfos grotto above the Spinner track](step:25-spinner-sweep-stalfos-grotto)"
+  },
+  {
+   "id": "piece-of-heart-14",
+   "name": "Piece of Heart 14",
+   "firstSeen": "25-spinner-sweep",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Lanayru)",
+   "how": "Spinner rails north of the Great Bridge of Hylia",
+   "found": "In a chest: stage F_SP121, room 11",
+   "route": "[Ride the cliff rails for a Piece of Heart](step:25-spinner-sweep-rail-heart)"
+  },
+  {
+   "id": "piece-of-heart-15",
+   "name": "Piece of Heart 15",
+   "firstSeen": "28-sled-races-and-jump-strike",
+   "type": "Piece of Heart",
+   "area": "Hyrule Field (Lanayru)",
+   "how": "Ice-block cave north of Castle Town",
+   "found": "In a chest: stage D_SB00, room 0",
+   "route": "[Solve the ice-block cave for a Piece of Heart](step:28-sled-races-and-jump-strike-ice-block-cave)"
+  },
+  {
+   "id": "piece-of-heart-16",
+   "name": "Piece of Heart 16",
+   "firstSeen": "10-king-bulblin-and-kakariko",
+   "type": "Piece of Heart",
+   "area": "Kakariko Village",
+   "how": "Talo's watchtower archery",
+   "found": "Reward from Talo's archery game on the watchtower (a scripted reward, not a placed item)",
+   "route": "[Win Talo's archery game for a Piece of Heart](step:10-king-bulblin-and-kakariko-archery)"
+  },
+  {
+   "id": "piece-of-heart-17",
+   "name": "Piece of Heart 17",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Kakariko Village",
+   "how": "Chest at the bottom of the spring",
+   "found": "In a chest: stage F_SP109, room 0",
+   "route": "[Sink to the chest at the bottom of the spring](step:11-eldin-sweep-with-bombs-spring-heart)"
+  },
+  {
+   "id": "piece-of-heart-18",
+   "name": "Piece of Heart 18",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Kakariko Village",
+   "how": "Heart on the slope above the spring",
+   "found": "Lying in the open (not in a chest): stage F_SP109, room 0",
+   "route": "[Blast open the cliff above the spring for a Piece of Heart](step:11-eldin-sweep-with-bombs-cliff-heart)"
+  },
+  {
+   "id": "piece-of-heart-19",
+   "name": "Piece of Heart 19",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "type": "Piece of Heart",
+   "area": "Castle Town",
+   "how": "Hot Spring Water delivery",
+   "found": "Reward for delivering hot spring water (a scripted reward, not a placed item)",
+   "route": "[Carry hot springwater to the Goron for a Piece of Heart](step:20-eldin-poes-and-malo-mart-hot-springwater)"
+  },
+  {
+   "id": "piece-of-heart-20",
+   "name": "Piece of Heart 20",
+   "firstSeen": "11-eldin-sweep-with-bombs",
+   "type": "Piece of Heart",
+   "area": "Death Mountain",
+   "how": "Ledge cave on the trail",
+   "found": "In a chest: stage F_SP110, room 0",
+   "route": "[Take the Piece of Heart in the trail's ledge cave](step:11-eldin-sweep-with-bombs-trail-heart)"
+  },
+  {
+   "id": "piece-of-heart-21",
+   "name": "Piece of Heart 21",
+   "firstSeen": "09-goron-mines",
+   "type": "Piece of Heart",
+   "area": "Goron Mines",
+   "how": "Magnetic ceiling chest",
+   "found": "In a chest: stage D_MN04, room 4",
+   "route": "[Take the Piece of Heart from the magnetic ceiling room](step:09-goron-mines-ceiling-heart)"
+  },
+  {
+   "id": "piece-of-heart-22",
+   "name": "Piece of Heart 22",
+   "firstSeen": "09-goron-mines",
+   "type": "Piece of Heart",
+   "area": "Goron Mines",
+   "how": "Room with the two Beamos",
+   "found": "In a chest: stage D_MN04, room 6",
+   "route": "[Take the Piece of Heart in the two-Beamos room](step:09-goron-mines-beamos-heart)"
+  },
+  {
+   "id": "piece-of-heart-23",
+   "name": "Piece of Heart 23",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "type": "Piece of Heart",
+   "area": "Lake Hylia",
+   "how": "Lanayru Spring torch chest",
+   "found": "In a chest: stage F_SP115, room 1",
+   "route": "[Light the torches in Lanayru Spring for a Piece of Heart](step:21-lake-hylia-and-zora-poes-lanayru-spring)"
+  },
+  {
+   "id": "piece-of-heart-24",
+   "name": "Piece of Heart 24",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "type": "Piece of Heart",
+   "area": "Lake Hylia",
+   "how": "Cave south of the Howling Stone",
+   "found": "In a chest: stage D_SB03, room 0",
+   "route": "[Clear the Lake Hylia Lantern Cavern](step:21-lake-hylia-and-zora-poes-lantern-cavern)"
+  },
+  {
+   "id": "piece-of-heart-25",
+   "name": "Piece of Heart 25",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "type": "Piece of Heart",
+   "area": "Lake Hylia",
+   "how": "Falbi's Flight-By-Fowl island",
+   "found": "In a chest: stage F_SP115, room 0",
+   "route": "[Fly to the Isle of Riches for a Heart Piece and the Cucco stamp](step:16-lake-hylia-and-lanayru-field-flight-by-fowl)"
+  },
+  {
+   "id": "piece-of-heart-26",
+   "name": "Piece of Heart 26",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "type": "Piece of Heart",
+   "area": "Lake Hylia",
+   "how": "Plumm's fruit game",
+   "found": "Reward from Plumm's fruit-popping game (a scripted reward, not a placed item)",
+   "route": "[Score 10,000 in Plumm's fruit game for a Piece of Heart](step:21-lake-hylia-and-zora-poes-plumm)"
+  },
+  {
+   "id": "piece-of-heart-27",
+   "name": "Piece of Heart 27",
+   "firstSeen": "17-lakebed-temple",
+   "type": "Piece of Heart",
+   "area": "Lakebed Temple",
+   "how": "Chandelier in the main hall",
+   "found": "In a chest: stage D_MN01, room 3",
+   "route": "[Take the Piece of Heart on the chandelier](step:17-lakebed-temple-chandelier)"
+  },
+  {
+   "id": "piece-of-heart-28",
+   "name": "Piece of Heart 28",
+   "firstSeen": "17-lakebed-temple",
+   "type": "Piece of Heart",
+   "area": "Lakebed Temple",
+   "how": "Bridge room with the switch and gate",
+   "found": "In a chest: stage D_MN01, room 8",
+   "route": "[Take the Piece of Heart behind the switch gate](step:17-lakebed-temple-bridge-heart)"
+  },
+  {
+   "id": "piece-of-heart-29",
+   "name": "Piece of Heart 29",
+   "firstSeen": "15-zoras-river-and-fishing-hole",
+   "type": "Piece of Heart",
+   "area": "Hena's Fishing Hole",
+   "how": "Heart on the big rock",
+   "found": "Lying in the open (not in a chest): stage F_SP127, room 0",
+   "route": "[Hook the Piece of Heart on the Fishing Hole rock](step:15-zoras-river-and-fishing-hole-heart-piece)"
+  },
+  {
+   "id": "piece-of-heart-30",
+   "name": "Piece of Heart 30",
+   "firstSeen": "44-final-sweep",
+   "type": "Piece of Heart",
+   "area": "Castle Town",
+   "how": "Charlo's donation box",
+   "found": "Reward from Charlo's donation box (a scripted reward, not a placed item)",
+   "route": "[Donate 1,000 Rupees to Charlo for a Piece of Heart](step:44-final-sweep-charlo)"
+  },
+  {
+   "id": "piece-of-heart-31",
+   "name": "Piece of Heart 31",
+   "firstSeen": "18-zant-and-the-master-sword",
+   "type": "Piece of Heart",
+   "area": "Sacred Grove",
+   "how": "Underground chamber beneath the boulder",
+   "found": "In a chest: stage D_SB06, room 1",
+   "route": "[Take the boulder Poe and the Piece of Heart under it](step:18-zant-and-the-master-sword-boulder-poe)"
+  },
+  {
+   "id": "piece-of-heart-32",
+   "name": "Piece of Heart 32",
+   "firstSeen": "32-temple-of-time",
+   "type": "Piece of Heart",
+   "area": "Temple of Time entrance",
+   "how": "Owl Statue at the foot of the stairs",
+   "found": "In a chest: stage F_SP117, room 2",
+   "route": "[Move the hall's two owl statues before leaving](step:32-temple-of-time-owl-statues)"
+  },
+  {
+   "id": "piece-of-heart-33",
+   "name": "Piece of Heart 33",
+   "firstSeen": "23-gerudo-desert",
+   "type": "Piece of Heart",
+   "area": "Gerudo Desert",
+   "how": "Roast Bullbo at the Bulblin Camp",
+   "found": "Reward for the roasted boar at the Bulblin camp (a scripted reward, not a placed item)",
+   "route": "[Cut the roast Bullbo for a Piece of Heart](step:23-gerudo-desert-roast-heart)"
+  },
+  {
+   "id": "piece-of-heart-34",
+   "name": "Piece of Heart 34",
+   "firstSeen": "24-arbiters-grounds",
+   "type": "Piece of Heart",
+   "area": "Arbiter's Grounds",
+   "how": "Clawshot target in the Poe chamber",
+   "found": "In a chest: stage D_MN10, room 2",
+   "route": "[Kill the first Poe, then take the Map and a Piece of Heart](step:24-arbiters-grounds-first-poe)"
+  },
+  {
+   "id": "piece-of-heart-35",
+   "name": "Piece of Heart 35",
+   "firstSeen": "24-arbiters-grounds",
+   "type": "Piece of Heart",
+   "area": "Arbiter's Grounds",
+   "how": "Multi-level rail room",
+   "found": "In a chest: stage D_MN10, room 13",
+   "route": "[Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "piece-of-heart-36",
+   "name": "Piece of Heart 36",
+   "firstSeen": "28-sled-races-and-jump-strike",
+   "type": "Piece of Heart",
+   "area": "Snowpeak Mountain",
+   "how": "Yeto and Yeta sled races",
+   "found": "Reward for winning the sled race (a scripted reward, not a placed item)",
+   "route": "[Win both sled races for a Piece of Heart](step:28-sled-races-and-jump-strike-sled-races)"
+  },
+  {
+   "id": "piece-of-heart-37",
+   "name": "Piece of Heart 37",
+   "firstSeen": "27-snowpeak-ruins",
+   "type": "Piece of Heart",
+   "area": "Snowpeak Ruins",
+   "how": "Swinging chandeliers on the second floor",
+   "found": "In a chest: stage D_MN11, room 0",
+   "route": "[Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts)"
+  },
+  {
+   "id": "piece-of-heart-38",
+   "name": "Piece of Heart 38",
+   "firstSeen": "27-snowpeak-ruins",
+   "type": "Piece of Heart",
+   "area": "Snowpeak Ruins",
+   "how": "Cracked floor above the Freezard cages",
+   "found": "In a chest: stage D_MN11, room 7",
+   "route": "[Climb the spiral ramp and take both Pieces of Heart](step:27-snowpeak-ruins-hearts)"
+  },
+  {
+   "id": "piece-of-heart-39",
+   "name": "Piece of Heart 39",
+   "firstSeen": "32-temple-of-time",
+   "type": "Piece of Heart",
+   "area": "Temple of Time",
+   "how": "Electric barrier room (statue on the switch)",
+   "found": "In a chest: stage D_MN06, room 4",
+   "route": "[Take both Pieces of Heart](step:32-temple-of-time-heart-pieces)"
+  },
+  {
+   "id": "piece-of-heart-40",
+   "name": "Piece of Heart 40",
+   "firstSeen": "32-temple-of-time",
+   "type": "Piece of Heart",
+   "area": "Temple of Time",
+   "how": "Two statues on the rails (floor five)",
+   "found": "In a chest: stage D_MN06, room 3",
+   "route": "[Take both Pieces of Heart](step:32-temple-of-time-heart-pieces)"
+  },
+  {
+   "id": "piece-of-heart-41",
+   "name": "Piece of Heart 41",
+   "firstSeen": "34-hidden-village-and-sky-book",
+   "type": "Piece of Heart",
+   "area": "Hidden Village",
+   "how": "Twenty cats for the Cucco Leader",
+   "found": "Lying in the open (not in a chest): stage F_SP128, room 0",
+   "route": "[Talk to all 20 cats for a Piece of Heart](step:34-hidden-village-and-sky-book-cats)"
+  },
+  {
+   "id": "piece-of-heart-42",
+   "name": "Piece of Heart 42",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "type": "Piece of Heart",
+   "area": "City in the Sky",
+   "how": "Circular room with the big plant",
+   "found": "In a chest: stage D_MN07, room 11",
+   "route": "[Climb the Big Baba tower for a Piece of Heart](step:37-city-in-the-sky-part-2-heart-piece-tower)"
+  },
+  {
+   "id": "piece-of-heart-43",
+   "name": "Piece of Heart 43",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "type": "Piece of Heart",
+   "area": "City in the Sky",
+   "how": "Peahat chain on the outer tower",
+   "found": "In a chest: stage D_MN07, room 12",
+   "route": "[Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "piece-of-heart-44",
+   "name": "Piece of Heart 44",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "type": "Piece of Heart",
+   "area": "Palace of Twilight",
+   "how": "Darkfall room in the first wing",
+   "found": "In a chest: stage D_MN08, room 1",
+   "route": "[Clear the dark waterfall for the Piece of Heart](step:39-palace-of-twilight-part-1-heart-piece)"
+  },
+  {
+   "id": "piece-of-heart-45",
+   "name": "Piece of Heart 45",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "type": "Piece of Heart",
+   "area": "Palace of Twilight",
+   "how": "Light platforms in the second wing",
+   "found": "In a chest: stage D_MN08, room 4",
+   "route": "[Ride the light platform to the Piece of Heart](step:40-palace-of-twilight-part-2-heart-piece)"
+  },
+  {
+   "id": "heart-container-diababa",
+   "name": "Heart Container: Diababa",
+   "firstSeen": "05-forest-temple",
+   "type": "Heart Container",
+   "area": "Forest Temple",
+   "how": "Appears when Diababa is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Diababa]](step:05-forest-temple-diababa)"
+  },
+  {
+   "id": "heart-container-fyrus",
+   "name": "Heart Container: Fyrus",
+   "firstSeen": "09-goron-mines",
+   "type": "Heart Container",
+   "area": "Goron Mines",
+   "how": "Appears when Fyrus is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Fyrus]](step:09-goron-mines-boss)"
+  },
+  {
+   "id": "heart-container-morpheel",
+   "name": "Heart Container: Morpheel",
+   "firstSeen": "17-lakebed-temple",
+   "type": "Heart Container",
+   "area": "Lakebed Temple",
+   "how": "Appears when Morpheel is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Morpheel]](step:17-lakebed-temple-morpheel)"
+  },
+  {
+   "id": "heart-container-stallord",
+   "name": "Heart Container: Stallord",
+   "firstSeen": "24-arbiters-grounds",
+   "type": "Heart Container",
+   "area": "Arbiter's Grounds",
+   "how": "Appears when Stallord is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Stallord]](step:24-arbiters-grounds-stallord)"
+  },
+  {
+   "id": "heart-container-blizzeta",
+   "name": "Heart Container: Blizzeta",
+   "firstSeen": "27-snowpeak-ruins",
+   "type": "Heart Container",
+   "area": "Snowpeak Ruins",
+   "how": "Appears when Blizzeta is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Blizzeta]](step:27-snowpeak-ruins-blizzeta)"
+  },
+  {
+   "id": "heart-container-armogohma",
+   "name": "Heart Container: Armogohma",
+   "firstSeen": "32-temple-of-time",
+   "type": "Heart Container",
+   "area": "Temple of Time",
+   "how": "Appears when Armogohma is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Armogohma]](step:32-temple-of-time-boss)"
+  },
+  {
+   "id": "heart-container-argorok",
+   "name": "Heart Container: Argorok",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "type": "Heart Container",
+   "area": "City in the Sky",
+   "how": "Appears when Argorok is beaten",
+   "found": "Spawned by the boss when it dies (not a placed item)",
+   "route": "[Defeat :spoiler[Argorok]](step:37-city-in-the-sky-part-2-boss)"
+  },
+  {
+   "id": "heart-container-zant",
+   "name": "Heart Container: Zant",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "type": "Heart Container",
+   "area": "Palace of Twilight",
+   "how": "Appears when Zant is beaten",
+   "found": "Placed in the boss arena: stage D_MN08A, room 10",
+   "route": "[Defeat :spoiler[Zant]](step:40-palace-of-twilight-part-2-zant)"
+  }
+ ]
+}

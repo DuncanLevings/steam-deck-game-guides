@@ -35,7 +35,7 @@ Done when: you're out in North Faron Woods.
 ### Take the key and the Piece of Heart from the torch cave
 1. **Bokoblins** patrol this clearing. Beat them one at a time, then enter the small cave in its corner (marked on your map).
 2. Beat the two Keese and the Bokoblin inside and open the small chest: a **Small Key**.
-3. Light the two unlit torches at the back with the Lantern. A big chest appears on the ledge above: a **Piece of Heart**.
+3. Light the two unlit torches at the back with the Lantern. A big chest appears on the ledge above: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-02)**.
 
 Done when: you have the Small Key and the Piece of Heart.
 :::

@@ -1,0 +1,605 @@
+{
+ "id": "poe-souls",
+ "entries": [
+  {
+   "id": "poe-soul-01",
+   "name": "Poe Soul 1",
+   "firstSeen": "18-zant-and-the-master-sword",
+   "area": "Jovani's House (Castle Town)",
+   "spot": "Poe above the gold pile in Jovani's house",
+   "time": "Any hour",
+   "found": "Stage R_SP160, room 5",
+   "route": "[Defeat the Poe in Jovani's house](step:18-zant-and-the-master-sword-jovani-poe)"
+  },
+  {
+   "id": "poe-soul-02",
+   "name": "Poe Soul 2",
+   "firstSeen": "18-zant-and-the-master-sword",
+   "area": "Sacred Grove",
+   "spot": "Under the boulder in the Skull Kid arena",
+   "time": "Any hour",
+   "found": "Stage F_SP117, room 3",
+   "route": "[Take the boulder Poe and the Piece of Heart under it](step:18-zant-and-the-master-sword-boulder-poe)"
+  },
+  {
+   "id": "poe-soul-03",
+   "name": "Poe Soul 3",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia Cavern",
+   "spot": "First lantern room",
+   "time": "Any hour",
+   "found": "Stage D_SB03, room 0",
+   "route": "[Clear the Lake Hylia Lantern Cavern](step:21-lake-hylia-and-zora-poes-lantern-cavern)"
+  },
+  {
+   "id": "poe-soul-04",
+   "name": "Poe Soul 4",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia Cavern",
+   "spot": "Second lantern room",
+   "time": "Any hour",
+   "found": "Stage D_SB03, room 0",
+   "route": "[Clear the Lake Hylia Lantern Cavern](step:21-lake-hylia-and-zora-poes-lantern-cavern)"
+  },
+  {
+   "id": "poe-soul-05",
+   "name": "Poe Soul 5",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia Cavern",
+   "spot": "Final room",
+   "time": "Any hour",
+   "found": "Stage D_SB03, room 0",
+   "route": "[Clear the Lake Hylia Lantern Cavern](step:21-lake-hylia-and-zora-poes-lantern-cavern)"
+  },
+  {
+   "id": "poe-soul-06",
+   "name": "Poe Soul 6",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia",
+   "spot": "Foot of the tall tower",
+   "time": "Night only",
+   "found": "Stage F_SP115, room 0",
+   "route": "[Take the three Poes around the lake](step:21-lake-hylia-and-zora-poes-lake-poes)"
+  },
+  {
+   "id": "poe-soul-07",
+   "name": "Poe Soul 7",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia",
+   "spot": "Southern shore",
+   "time": "Night only",
+   "found": "Stage F_SP115, room 0",
+   "route": "[Take the three Poes around the lake](step:21-lake-hylia-and-zora-poes-lake-poes)"
+  },
+  {
+   "id": "poe-soul-08",
+   "name": "Poe Soul 8",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia",
+   "spot": "Small western island",
+   "time": "Night only",
+   "found": "Stage F_SP115, room 0",
+   "route": "[Take the three Poes around the lake](step:21-lake-hylia-and-zora-poes-lake-poes)"
+  },
+  {
+   "id": "poe-soul-09",
+   "name": "Poe Soul 9",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia",
+   "spot": "Platform under the Flight-By-Fowl start",
+   "time": "Night only",
+   "found": "Stage F_SP115, room 0",
+   "route": "[Glide to the two Flight-by-Fowl Poes](step:21-lake-hylia-and-zora-poes-fowl-poes)"
+  },
+  {
+   "id": "poe-soul-10",
+   "name": "Poe Soul 10",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Lake Hylia",
+   "spot": "Isle of Riches",
+   "time": "Night only",
+   "found": "Stage F_SP115, room 0",
+   "route": "[Glide to the two Flight-by-Fowl Poes](step:21-lake-hylia-and-zora-poes-fowl-poes)"
+  },
+  {
+   "id": "poe-soul-11",
+   "name": "Poe Soul 11",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Upper Zora's River",
+   "spot": "Island at the river fork",
+   "time": "Night only",
+   "found": "Stage F_SP126, room 0",
+   "route": "[Take the Upper Zora's River Poe](step:21-lake-hylia-and-zora-poes-upper-river-poe)"
+  },
+  {
+   "id": "poe-soul-12",
+   "name": "Poe Soul 12",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Zora's Domain",
+   "spot": "Path behind the big waterfall",
+   "time": "Night only",
+   "found": "Stage F_SP113, room 1",
+   "route": "[Take Zora's Domain's two Poes](step:21-lake-hylia-and-zora-poes-zora-poes)"
+  },
+  {
+   "id": "poe-soul-13",
+   "name": "Poe Soul 13",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "area": "Zora's Domain",
+   "spot": "Ledge above the west side",
+   "time": "Night only",
+   "found": "Stage F_SP113, room 1",
+   "route": "[Take Zora's Domain's two Poes](step:21-lake-hylia-and-zora-poes-zora-poes)"
+  },
+  {
+   "id": "poe-soul-14",
+   "name": "Poe Soul 14",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Kakariko Graveyard",
+   "spot": "First tombstone",
+   "time": "Night only",
+   "found": "Stage F_SP111, room 0",
+   "route": "[Take the two graveyard Poes](step:20-eldin-poes-and-malo-mart-graveyard-poes)"
+  },
+  {
+   "id": "poe-soul-15",
+   "name": "Poe Soul 15",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Kakariko Graveyard",
+   "spot": "Middle of the graveyard",
+   "time": "Night only",
+   "found": "Stage F_SP111, room 0",
+   "route": "[Take the two graveyard Poes](step:20-eldin-poes-and-malo-mart-graveyard-poes)"
+  },
+  {
+   "id": "poe-soul-16",
+   "name": "Poe Soul 16",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Kakariko Village",
+   "spot": "Ruined storehouse above Barnes Bombs",
+   "time": "Night only",
+   "found": "Stage F_SP109, room 0",
+   "route": "[Take Kakariko's two night Poes](step:20-eldin-poes-and-malo-mart-kakariko-poes)"
+  },
+  {
+   "id": "poe-soul-17",
+   "name": "Poe Soul 17",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Kakariko Village",
+   "spot": "Beside the lookout tower",
+   "time": "Night only",
+   "found": "Stage F_SP109, room 0",
+   "route": "[Take Kakariko's two night Poes](step:20-eldin-poes-and-malo-mart-kakariko-poes)"
+  },
+  {
+   "id": "poe-soul-18",
+   "name": "Poe Soul 18",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Death Mountain",
+   "spot": "Ledge reached by Goron launch",
+   "time": "Night only",
+   "found": "Stage F_SP110, room 0",
+   "route": "[Take the Death Mountain trail Poe](step:20-eldin-poes-and-malo-mart-death-mountain-poe)"
+  },
+  {
+   "id": "poe-soul-19",
+   "name": "Poe Soul 19",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Kakariko Gorge",
+   "spot": "Deepest room of the cavern",
+   "time": "Any hour",
+   "found": "Stage D_SB02, room 0",
+   "route": "[Clear the Kakariko Gorge Lantern Cavern](step:20-eldin-poes-and-malo-mart-gorge-cavern)"
+  },
+  {
+   "id": "poe-soul-20",
+   "name": "Poe Soul 20",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "area": "Kakariko Gorge",
+   "spot": "Raised platform in the middle",
+   "time": "Night only",
+   "found": "Stage F_SP121, room 3",
+   "route": "[Wait for night and take the gorge ledge Poe](step:20-eldin-poes-and-malo-mart-gorge-poe)"
+  },
+  {
+   "id": "poe-soul-21",
+   "name": "Poe Soul 21",
+   "firstSeen": "22-faron-poes-and-magic-armor",
+   "area": "Hyrule Field",
+   "spot": "Middle of the Faron-province field",
+   "time": "Night only",
+   "found": "Stage F_SP121, room 6",
+   "route": "[Wait for night and take Faron's field Poe](step:22-faron-poes-and-magic-armor-field-poe)"
+  },
+  {
+   "id": "poe-soul-22",
+   "name": "Poe Soul 22",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Ledge north of the Great Bridge of Hylia",
+   "time": "Night only",
+   "found": "Stage F_SP121, room 13",
+   "route": "[Climb the cliff by the Great Bridge for a Poe and stamp M](step:19-castle-town-after-the-sword-bridge-cliff-poe)"
+  },
+  {
+   "id": "poe-soul-23",
+   "name": "Poe Soul 23",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Ruins in the south of the east field",
+   "time": "Night only",
+   "found": "Stage F_SP122, room 8",
+   "route": "[Take the Poe in the amphitheater ruins](step:19-castle-town-after-the-sword-amphitheater-poe)"
+  },
+  {
+   "id": "poe-soul-24",
+   "name": "Poe Soul 24",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Stairs south of Castle Town",
+   "time": "Night only",
+   "found": "Stage F_SP122, room 16",
+   "route": "[Take the Poe by the south gate's stairs](step:19-castle-town-after-the-sword-south-gate-poe)"
+  },
+  {
+   "id": "poe-soul-25",
+   "name": "Poe Soul 25",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Bridge outside Castle Town's west exit",
+   "time": "Night only",
+   "found": "Stage F_SP122, room 17",
+   "route": "[Take the Poe on the bridge outside the Eldin gate](step:19-castle-town-after-the-sword-eldin-gate-poe)"
+  },
+  {
+   "id": "poe-soul-26",
+   "name": "Poe Soul 26",
+   "firstSeen": "22-faron-poes-and-magic-armor",
+   "area": "Faron Woods",
+   "spot": "Round clearing in the fog",
+   "time": "Any hour",
+   "found": "Stage F_SP108, room 5",
+   "route": "[Take the Poe on the great tree in the Faron fog](step:22-faron-poes-and-magic-armor-mist-poe)"
+  },
+  {
+   "id": "poe-soul-27",
+   "name": "Poe Soul 27",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Grotto in the north field (first)",
+   "time": "Any hour",
+   "found": "Stage D_SB05, room 0",
+   "route": "[Take the two Poes in the three-tree grotto](step:19-castle-town-after-the-sword-poe-grotto)"
+  },
+  {
+   "id": "poe-soul-28",
+   "name": "Poe Soul 28",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Grotto in the north field (second)",
+   "time": "Any hour",
+   "found": "Stage D_SB05, room 0",
+   "route": "[Take the two Poes in the three-tree grotto](step:19-castle-town-after-the-sword-poe-grotto)"
+  },
+  {
+   "id": "poe-soul-29",
+   "name": "Poe Soul 29",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "area": "Hyrule Field",
+   "spot": "Bridge in the middle of the north field",
+   "time": "Night only",
+   "found": "Stage F_SP121, room 10",
+   "route": "[Wait for night and take the bridge Poe](step:19-castle-town-after-the-sword-bridge-poe)"
+  },
+  {
+   "id": "poe-soul-30",
+   "name": "Poe Soul 30",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Gerudo Desert",
+   "spot": "Rock platform south of the entrance",
+   "time": "Night only",
+   "found": "Stage F_SP124, room 0",
+   "route": "[Take the first desert Poe and the dig cavern](step:23-gerudo-desert-south-poe-and-cavern)"
+  },
+  {
+   "id": "poe-soul-31",
+   "name": "Poe Soul 31",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Gerudo Desert",
+   "spot": "Skull circle",
+   "time": "Night only",
+   "found": "Stage F_SP124, room 0",
+   "route": "[Take the skull ledge Poes and the Sad Midna stamp](step:23-gerudo-desert-north-ledge-poes)"
+  },
+  {
+   "id": "poe-soul-32",
+   "name": "Poe Soul 32",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Gerudo Desert",
+   "spot": "Skull cavern, first Poe",
+   "time": "Any hour",
+   "found": "Stage D_SB07, room 2",
+   "route": "[Take the skull ledge Poes and the Sad Midna stamp](step:23-gerudo-desert-north-ledge-poes)"
+  },
+  {
+   "id": "poe-soul-33",
+   "name": "Poe Soul 33",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Gerudo Desert",
+   "spot": "Skull cavern, second Poe",
+   "time": "Any hour",
+   "found": "Stage D_SB07, room 2",
+   "route": "[Take the skull ledge Poes and the Sad Midna stamp](step:23-gerudo-desert-north-ledge-poes)"
+  },
+  {
+   "id": "poe-soul-34",
+   "name": "Poe Soul 34",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Gerudo Desert",
+   "spot": "Gerudo Mesa",
+   "time": "Night only",
+   "found": "Stage F_SP124, room 0",
+   "route": "[Warp the bridge piece home and take stamp R](step:23-gerudo-desert-bridge-piece)"
+  },
+  {
+   "id": "poe-soul-35",
+   "name": "Poe Soul 35",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Gerudo Desert",
+   "spot": "Path before the Bulblin Camp",
+   "time": "Night only",
+   "found": "Stage F_SP124, room 0",
+   "route": "[Learn the Mortal Draw and take the path Poe](step:23-gerudo-desert-mortal-draw)"
+  },
+  {
+   "id": "poe-soul-36",
+   "name": "Poe Soul 36",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Bulblin Camp",
+   "spot": "Where you fought King Bulblin",
+   "time": "Night only",
+   "found": "Stage F_SP118, room 1",
+   "route": "[Take the camp and forecourt Poes](step:23-gerudo-desert-last-two-poes)"
+  },
+  {
+   "id": "poe-soul-37",
+   "name": "Poe Soul 37",
+   "firstSeen": "23-gerudo-desert",
+   "area": "Outside Arbiter's Grounds",
+   "spot": "Side corridor beside the door",
+   "time": "Night only",
+   "found": "Stage F_SP118, room 3",
+   "route": "[Take the camp and forecourt Poes](step:23-gerudo-desert-last-two-poes)"
+  },
+  {
+   "id": "poe-soul-38",
+   "name": "Poe Soul 38",
+   "firstSeen": "24-arbiters-grounds",
+   "area": "Arbiter's Grounds",
+   "spot": "Central chamber",
+   "time": "Any hour (one of the four dungeon Poes)",
+   "found": "Stage D_MN10, room 2",
+   "route": "[Kill the first Poe, then take the Map and a Piece of Heart](step:24-arbiters-grounds-first-poe)"
+  },
+  {
+   "id": "poe-soul-39",
+   "name": "Poe Soul 39",
+   "firstSeen": "24-arbiters-grounds",
+   "area": "Arbiter's Grounds",
+   "spot": "Pillar room",
+   "time": "Any hour (one of the four dungeon Poes)",
+   "found": "Stage D_MN10, room 3",
+   "route": "[Turn the pillar room for a key and the second Poe](step:24-arbiters-grounds-pillar-room)"
+  },
+  {
+   "id": "poe-soul-40",
+   "name": "Poe Soul 40",
+   "firstSeen": "24-arbiters-grounds",
+   "area": "Arbiter's Grounds",
+   "spot": "Room of Stalkin and ReDead Knights",
+   "time": "Any hour (one of the four dungeon Poes)",
+   "found": "Stage D_MN10, room 5",
+   "route": "[Take the Compass, two keys and the third Poe](step:24-arbiters-grounds-chandelier-wing)"
+  },
+  {
+   "id": "poe-soul-41",
+   "name": "Poe Soul 41",
+   "firstSeen": "24-arbiters-grounds",
+   "area": "Arbiter's Grounds",
+   "spot": "Last Poe of the dungeon",
+   "time": "Any hour (one of the four dungeon Poes)",
+   "found": "Stage D_MN10, room 8",
+   "route": "[Beat the Stalfos, solve the torches and kill the last Poe](step:24-arbiters-grounds-fourth-poe)"
+  },
+  {
+   "id": "poe-soul-42",
+   "name": "Poe Soul 42",
+   "firstSeen": "26-road-to-snowpeak",
+   "area": "Snowpeak Mountain",
+   "spot": "Between the two big rocks",
+   "time": "Any hour",
+   "found": "Stage F_SP114, room 0",
+   "route": "[Follow the scent and take the mountain Poes](step:26-road-to-snowpeak-mountain-poes)"
+  },
+  {
+   "id": "poe-soul-43",
+   "name": "Poe Soul 43",
+   "firstSeen": "26-road-to-snowpeak",
+   "area": "Snowpeak Mountain",
+   "spot": "Beside the lone tree",
+   "time": "Any hour",
+   "found": "Stage F_SP114, room 0",
+   "route": "[Follow the scent and take the mountain Poes](step:26-road-to-snowpeak-mountain-poes)"
+  },
+  {
+   "id": "poe-soul-44",
+   "name": "Poe Soul 44",
+   "firstSeen": "26-road-to-snowpeak",
+   "area": "Snowpeak Mountain",
+   "spot": "First tree after the fork",
+   "time": "Night only",
+   "found": "Stage F_SP114, room 0",
+   "route": "[Follow the scent and take the mountain Poes](step:26-road-to-snowpeak-mountain-poes)"
+  },
+  {
+   "id": "poe-soul-45",
+   "name": "Poe Soul 45",
+   "firstSeen": "26-road-to-snowpeak",
+   "area": "Snowpeak Mountain",
+   "spot": "Hill outside the ruins",
+   "time": "Any hour",
+   "found": "Stage F_SP114, room 1",
+   "route": "[Take the Poe on the spiral hill](step:26-road-to-snowpeak-spiral-hill-poe)"
+  },
+  {
+   "id": "poe-soul-46",
+   "name": "Poe Soul 46",
+   "firstSeen": "27-snowpeak-ruins",
+   "area": "Snowpeak Ruins",
+   "spot": "First room",
+   "time": "Any hour",
+   "found": "Stage D_MN11, room 0",
+   "route": "[Take the hall Poe, the map and the first soup](step:27-snowpeak-ruins-yeta-and-soup)"
+  },
+  {
+   "id": "poe-soul-47",
+   "name": "Poe Soul 47",
+   "firstSeen": "27-snowpeak-ruins",
+   "area": "Snowpeak Ruins",
+   "spot": "Armored statue in the first room",
+   "time": "Any hour",
+   "found": "Stage D_MN11, room 0",
+   "route": "[Get the cheese, the best soup, stamp Q and a statue Poe](step:27-snowpeak-ruins-cheese-and-foyer)"
+  },
+  {
+   "id": "poe-soul-48",
+   "name": "Poe Soul 48",
+   "firstSeen": "27-snowpeak-ruins",
+   "area": "Snowpeak Ruins",
+   "spot": "Ice wall above the kitchen",
+   "time": "Any hour",
+   "found": "Stage D_MN11, room 6",
+   "route": "[Take the balcony Poe and solve the block room again](step:27-snowpeak-ruins-balcony-and-blocks)"
+  },
+  {
+   "id": "poe-soul-49",
+   "name": "Poe Soul 49",
+   "firstSeen": "28-sled-races-and-jump-strike",
+   "area": "Snowpeak Top",
+   "spot": "Ice block in the summit cave",
+   "time": "Any hour",
+   "found": "Stage F_SP114, room 2",
+   "route": "[Take the Poe in the summit cave](step:28-sled-races-and-jump-strike-summit-cave-poe)"
+  },
+  {
+   "id": "poe-soul-50",
+   "name": "Poe Soul 50",
+   "firstSeen": "31-sacred-grove-return",
+   "area": "Sacred Grove",
+   "spot": "Behind the waterfall",
+   "time": "Night only",
+   "found": "Stage F_SP117, room 3",
+   "route": "[Chase the Skull Kid again and take the waterfall Poe](step:31-sacred-grove-return-skull-kid)"
+  },
+  {
+   "id": "poe-soul-51",
+   "name": "Poe Soul 51",
+   "firstSeen": "31-sacred-grove-return",
+   "area": "Sacred Grove",
+   "spot": "Pedestal of Time area",
+   "time": "Night only",
+   "found": "Stage F_SP117, room 1",
+   "route": "[Beat the Poe at the empty pedestal](step:31-sacred-grove-return-pedestal-poe)"
+  },
+  {
+   "id": "poe-soul-52",
+   "name": "Poe Soul 52",
+   "firstSeen": "32-temple-of-time",
+   "area": "Temple of Time",
+   "spot": "Seventh floor, high southern platform",
+   "time": "Any hour",
+   "found": "Stage D_MN06, room 5",
+   "route": "[Balance the scales, then take the Poe and stamp T](step:32-temple-of-time-poe-and-stamp-t)"
+  },
+  {
+   "id": "poe-soul-53",
+   "name": "Poe Soul 53",
+   "firstSeen": "32-temple-of-time",
+   "area": "Temple of Time",
+   "spot": "Third floor, behind the gate",
+   "time": "Any hour",
+   "found": "Stage D_MN06, room 2",
+   "route": "[Ride the statue down and smash the gate to the Poe](step:32-temple-of-time-gate-poe)"
+  },
+  {
+   "id": "poe-soul-54",
+   "name": "Poe Soul 54",
+   "firstSeen": "32-temple-of-time",
+   "area": "Sacred Grove (Past)",
+   "spot": "Owl Statue beside the stairs",
+   "time": "Any hour",
+   "found": "Stage F_SP117, room 2",
+   "route": "[Move the hall's two owl statues before leaving](step:32-temple-of-time-owl-statues)"
+  },
+  {
+   "id": "poe-soul-55",
+   "name": "Poe Soul 55",
+   "firstSeen": "34-hidden-village-and-sky-book",
+   "area": "Hidden Village",
+   "spot": "Balcony",
+   "time": "Night only",
+   "found": "Stage F_SP128, room 0",
+   "route": "[Take the balcony Poe at night](step:34-hidden-village-and-sky-book-poe)"
+  },
+  {
+   "id": "poe-soul-56",
+   "name": "Poe Soul 56",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "area": "City in the Sky",
+   "spot": "Peahat room island",
+   "time": "Any hour",
+   "found": "Stage D_MN07, room 12",
+   "route": "[Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "poe-soul-57",
+   "name": "Poe Soul 57",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "area": "City in the Sky",
+   "spot": "Platform above the main room",
+   "time": "Any hour",
+   "found": "Stage D_MN07, room 13",
+   "route": "[Cross the tightropes as a wolf for a Poe and stamp Z](step:37-city-in-the-sky-part-2-tightropes)"
+  },
+  {
+   "id": "poe-soul-58",
+   "name": "Poe Soul 58",
+   "firstSeen": "41-cave-of-ordeals-floors-1-to-25",
+   "area": "Cave of Ordeals",
+   "spot": "Floor 17",
+   "time": "Any hour",
+   "found": "Stage D_SB01, room 16",
+   "route": "[Optional: Take the Poe Soul on floor 17](step:41-cave-of-ordeals-floors-1-to-25-poe-17)"
+  },
+  {
+   "id": "poe-soul-59",
+   "name": "Poe Soul 59",
+   "firstSeen": "42-cave-of-ordeals-floors-26-to-50",
+   "area": "Cave of Ordeals",
+   "spot": "Floor 33",
+   "time": "Any hour",
+   "found": "Stage D_SB01, room 32",
+   "route": "[Optional: Take the Poe Soul on floor 33](step:42-cave-of-ordeals-floors-26-to-50-poe-33)"
+  },
+  {
+   "id": "poe-soul-60",
+   "name": "Poe Soul 60",
+   "firstSeen": "42-cave-of-ordeals-floors-26-to-50",
+   "area": "Cave of Ordeals",
+   "spot": "Floor 44",
+   "time": "Any hour",
+   "found": "Stage D_SB01, room 43",
+   "route": "[Optional: Take the Poe Soul on floor 44](step:42-cave-of-ordeals-floors-26-to-50-poe-44)"
+  }
+ ]
+}

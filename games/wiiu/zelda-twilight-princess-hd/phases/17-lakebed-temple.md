@@ -140,7 +140,7 @@ Done when: you have the Clawshot.
 1. In the platform room, Clawshot a Helmasaur's shell to pull it off, then finish it: the quickest kill from now on.
 2. Leave by the south door, Clawshot the target on the wall to a higher ledge, then the ceiling target by the door, and cross the bridge to the central hall.
 3. Climb the stairs and look up at the big chandelier. Clawshot any of the four red targets above it and let go to drop onto it.
-4. Open the chest in the middle: **Piece of Heart**. Drop back to the stairs.
+4. Open the chest in the middle: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-27)**. Drop back to the stairs.
 
 Done when: you have the chandelier Piece of Heart.
 :::
@@ -181,7 +181,7 @@ Done when: you have the Big Key.
 1. From the gear room, Clawshot back up, cross to the door and return over the bridge to the central hall; the water has risen again.
 2. Clawshot the vines over the barrier, go to the west side of the lower floor and jump to the handle. The water now flows down to the lower west wing: take that door.
 3. Cross the bridge and go through the door ahead. With the high water a bridge reaches south: cross it and beat the **Tektites**.
-4. Stand on the floor switch: a gate opens. Stay on it and Clawshot the target on the far wall behind the gate. Open the chest: **Piece of Heart**.
+4. Stand on the floor switch: a gate opens. Stay on it and Clawshot the target on the far wall behind the gate. Open the chest: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-28)**.
 5. The gate shuts behind you: Clawshot the ceiling target to get out, and go back to the central hall.
 
 Done when: you have the second Piece of Heart.
@@ -195,7 +195,7 @@ With the mirroring off, the handle and the lower wing are on the east side.
 ### Climb back up for stamp Y
 1. Go back to the west wing's spiral ramp, the first reservoir you opened.
 2. Climb it in the **Iron Boots** against the current, Clawshotting across where gaps open.
-3. Near the top, find the target behind the large chest you couldn't reach the first time (past a small waterfall). Clawshot to it and drop to the chest: stamp **Y**.
+3. Near the top, find the target behind the large chest you couldn't reach the first time (past a small waterfall). Clawshot to it and drop to the chest: stamp **[Y](db:stamps/stamp-letter-y)**.
 4. Slide back down and return to the central hall.
 
 Done when: you have stamp Y.
@@ -209,7 +209,7 @@ With the mirroring off, this ramp is in the east wing.
 ### Sink below the boss door for stamp K
 1. Drop into the central hall's water and put on the **Iron Boots**.
 2. Just below the level of the boss door, a round ledge circles the middle tower. Walk round it in the boots.
-3. Open the chest on it: stamp **K**.
+3. Open the chest on it: stamp **[K](db:stamps/stamp-letter-k)**.
 
 Done when: you have stamp K.
 :::
@@ -243,7 +243,7 @@ Done when: a fairy is bottled, your other bottles hold healing and you've saved.
 6. Your bottled fairy revives you once. If it goes badly after that, **Return to Title** and load the save from the boss door step.
 ::::
 
-1. Take the **Heart Container**.
+1. Take the **[Heart Container](db:pieces-of-heart/heart-container-morpheel)**.
 2. Talk to Midna to leave. A long scene follows; the next phase starts where it ends.
 
 Done when: you have the Heart Container and the scene has played.

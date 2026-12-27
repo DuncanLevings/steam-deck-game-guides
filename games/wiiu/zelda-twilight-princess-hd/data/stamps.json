@@ -1,0 +1,455 @@
+{
+ "id": "stamps",
+ "entries": [
+  {
+   "id": "stamp-letter-a",
+   "name": "Hylian letter A stamp",
+   "firstSeen": "05-forest-temple",
+   "kind": "Hylian letter",
+   "where": "Forest Temple",
+   "found": "In a chest: stage D_MN05, room 1",
+   "route": "[Swim to the alcove for stamp A](step:05-forest-temple-stamp-a)"
+  },
+  {
+   "id": "stamp-letter-n",
+   "name": "Hylian letter N stamp",
+   "firstSeen": "05-forest-temple",
+   "kind": "Hylian letter",
+   "where": "Forest Temple",
+   "found": "In a chest: stage D_MN05, room 11",
+   "route": "[Open the chest past the gate for stamp N](step:05-forest-temple-stamp-n)"
+  },
+  {
+   "id": "stamp-letter-h",
+   "name": "Hylian letter H stamp",
+   "firstSeen": "09-goron-mines",
+   "kind": "Hylian letter",
+   "where": "Goron Mines, underwater chest outside",
+   "found": "In a chest: stage D_MN04, room 7",
+   "route": "[Open the underwater stamp chest in the courtyard](step:09-goron-mines-stamp-h)"
+  },
+  {
+   "id": "stamp-letter-w",
+   "name": "Hylian letter W stamp",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "kind": "Hylian letter",
+   "where": "Lake Hylia",
+   "found": "In a chest: stage F_SP115, room 0",
+   "route": "[Dive for stamp W at the south end of the lake](step:16-lake-hylia-and-lanayru-field-stamp-w)"
+  },
+  {
+   "id": "stamp-cucco",
+   "name": "Cucco stamp",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "kind": "Character",
+   "where": "Lake Hylia, Flight-by-Fowl chest",
+   "found": "In a chest: stage F_SP115, room 0",
+   "route": "[Fly to the Isle of Riches for a Heart Piece and the Cucco stamp](step:16-lake-hylia-and-lanayru-field-flight-by-fowl)"
+  },
+  {
+   "id": "stamp-letter-f",
+   "name": "Hylian letter F stamp",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "kind": "Hylian letter",
+   "where": "Lanayru Field, underwater chest behind the gate",
+   "found": "In a chest: stage F_SP121, room 10",
+   "route": "[Take both Stag Beetles and stamp F in North Hyrule Field](step:16-lake-hylia-and-lanayru-field-north-field)"
+  },
+  {
+   "id": "stamp-agitha",
+   "name": "Agitha stamp",
+   "firstSeen": "16-lake-hylia-and-lanayru-field",
+   "kind": "Character",
+   "where": "Agitha, after 12 Golden Bugs",
+   "found": "A gift from Agitha for Golden Bugs (not a placed item)",
+   "route": "[Hand Agitha your bugs for her stamp](step:16-lake-hylia-and-lanayru-field-agitha-stamp)"
+  },
+  {
+   "id": "stamp-letter-y",
+   "name": "Hylian letter Y stamp",
+   "firstSeen": "17-lakebed-temple",
+   "kind": "Hylian letter",
+   "where": "Lakebed Temple, Clawshot chest",
+   "found": "In a chest: stage D_MN01, room 10",
+   "route": "[Climb back up for stamp Y](step:17-lakebed-temple-stamp-y)"
+  },
+  {
+   "id": "stamp-letter-k",
+   "name": "Hylian letter K stamp",
+   "firstSeen": "17-lakebed-temple",
+   "kind": "Hylian letter",
+   "where": "Lakebed Temple, central spire chest",
+   "found": "In a chest: stage D_MN01, room 3",
+   "route": "[Sink below the boss door for stamp K](step:17-lakebed-temple-stamp-k)"
+  },
+  {
+   "id": "stamp-angry-link",
+   "name": "Angry Link stamp",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "kind": "Link",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB05, room 0 (grotto layer 0)",
+   "route": "[Dig into the pillar grotto for the Angry Link stamp](step:19-castle-town-after-the-sword-angry-link)"
+  },
+  {
+   "id": "stamp-letter-p",
+   "name": "Hylian letter P stamp",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "kind": "Hylian letter",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB08, room 3 (grotto layer 3)",
+   "route": "[Dig into the river grotto for stamp P](step:19-castle-town-after-the-sword-stamp-p)"
+  },
+  {
+   "id": "stamp-letter-i",
+   "name": "Hylian letter I stamp",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "kind": "Hylian letter",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB07, room 2 (grotto layer 3)",
+   "route": "[Dig into the Chu grotto for stamp I](step:19-castle-town-after-the-sword-stamp-i)"
+  },
+  {
+   "id": "stamp-letter-m",
+   "name": "Hylian letter M stamp",
+   "firstSeen": "19-castle-town-after-the-sword",
+   "kind": "Hylian letter",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB08, room 3 (grotto layer 0)",
+   "route": "[Climb the cliff by the Great Bridge for a Poe and stamp M](step:19-castle-town-after-the-sword-bridge-cliff-poe)"
+  },
+  {
+   "id": "stamp-piece-of-heart",
+   "name": "Piece of Heart stamp",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "kind": "Item",
+   "where": "Bridge of Eldin magnet cavern (lantern chest)",
+   "found": "In a chest: stage D_SB04, room 10",
+   "route": "[Ride the magnet cave north of the Bridge of Eldin](step:20-eldin-poes-and-malo-mart-magnet-cave)"
+  },
+  {
+   "id": "stamp-letter-c",
+   "name": "Hylian letter C stamp",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "kind": "Hylian letter",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB05, room 0 (grotto layer 1)",
+   "route": "[Dig into the Bomskit grotto for stamp C](step:20-eldin-poes-and-malo-mart-stamp-c)"
+  },
+  {
+   "id": "stamp-sad-link",
+   "name": "Sad Link stamp",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "kind": "Link",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB09, room 4 (grotto layer 3)",
+   "route": "[Dig into the Bombfish grotto for the Sad Link stamp](step:20-eldin-poes-and-malo-mart-sad-link)"
+  },
+  {
+   "id": "stamp-letter-u",
+   "name": "Hylian letter U stamp",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "kind": "Hylian letter",
+   "where": "Goron Mines, Clawshot chest outside",
+   "found": "In a chest: stage D_MN04, room 7",
+   "route": "[Clawshot up to stamp U in the Goron Mines](step:20-eldin-poes-and-malo-mart-stamp-u)"
+  },
+  {
+   "id": "stamp-letter-o",
+   "name": "Hylian letter O stamp",
+   "firstSeen": "20-eldin-poes-and-malo-mart",
+   "kind": "Hylian letter",
+   "where": "Kakariko Gorge Lantern Cavern",
+   "found": "In a chest: stage D_SB02, room 0",
+   "route": "[Clear the Kakariko Gorge Lantern Cavern](step:20-eldin-poes-and-malo-mart-gorge-cavern)"
+  },
+  {
+   "id": "stamp-letter-s",
+   "name": "Hylian letter S stamp",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "kind": "Hylian letter",
+   "where": "Lake Hylia grotto",
+   "found": "In a chest: stage D_SB09, room 4 (grotto layer 2)",
+   "route": "[Dig into the Toadpoli grotto for stamp S](step:21-lake-hylia-and-zora-poes-stamp-s)"
+  },
+  {
+   "id": "stamp-letter-j",
+   "name": "Hylian letter J stamp",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "kind": "Hylian letter",
+   "where": "Lake Hylia Lantern Cavern",
+   "found": "In a chest: stage D_SB03, room 0",
+   "route": "[Clear the Lake Hylia Lantern Cavern](step:21-lake-hylia-and-zora-poes-lantern-cavern)"
+  },
+  {
+   "id": "stamp-treasure-chest",
+   "name": "Treasure Chest stamp",
+   "firstSeen": "21-lake-hylia-and-zora-poes",
+   "kind": "Item",
+   "where": "Lake Hylia Lantern Cavern",
+   "found": "In a chest: stage D_SB03, room 0",
+   "route": "[Clear the Lake Hylia Lantern Cavern](step:21-lake-hylia-and-zora-poes-lantern-cavern)"
+  },
+  {
+   "id": "stamp-happy-link",
+   "name": "Happy Link stamp",
+   "firstSeen": "22-faron-poes-and-magic-armor",
+   "kind": "Link",
+   "where": "Grotto (Ordon Ranch)",
+   "found": "In a chest: stage D_SB05, room 0 (grotto layer 2)",
+   "route": "[Dig in the Ordon Ranch barn for the Happy Link stamp](step:22-faron-poes-and-magic-armor-happy-link)"
+  },
+  {
+   "id": "stamp-wolf-link",
+   "name": "Wolf Link stamp",
+   "firstSeen": "22-faron-poes-and-magic-armor",
+   "kind": "Link",
+   "where": "Hyrule Field grotto",
+   "found": "In a chest: stage D_SB06, room 1 (grotto layer 1)",
+   "route": "[Dig into the crate grotto for the Wolf Link stamp](step:22-faron-poes-and-magic-armor-wolf-link)"
+  },
+  {
+   "id": "stamp-malo-mart",
+   "name": "Malo Mart stamp",
+   "firstSeen": "22-faron-poes-and-magic-armor",
+   "kind": "Item",
+   "where": "Buy at the Castle Town Malo Mart (50 Rupees)",
+   "found": "Bought at the Castle Town Malo Mart (not a placed item)",
+   "route": "[Buy the Malo Mart stamp](step:22-faron-poes-and-magic-armor-malo-stamp)"
+  },
+  {
+   "id": "stamp-letter-r",
+   "name": "Hylian letter R stamp",
+   "firstSeen": "23-gerudo-desert",
+   "kind": "Hylian letter",
+   "where": "Gerudo Desert canyon chest",
+   "found": "In a chest: stage F_SP124, room 0",
+   "route": "[Warp the bridge piece home and take stamp R](step:23-gerudo-desert-bridge-piece)"
+  },
+  {
+   "id": "stamp-sad-midna",
+   "name": "Sad Midna stamp",
+   "firstSeen": "23-gerudo-desert",
+   "kind": "Midna",
+   "where": "Gerudo Desert rock grotto",
+   "found": "In a chest: stage D_SB07, room 2 (grotto layer 0)",
+   "route": "[Take the skull ledge Poes and the Sad Midna stamp](step:23-gerudo-desert-north-ledge-poes)"
+  },
+  {
+   "id": "stamp-surprised-midna",
+   "name": "Surprised Midna stamp",
+   "firstSeen": "24-arbiters-grounds",
+   "kind": "Midna",
+   "where": "Arbiter's Grounds",
+   "found": "In a chest: stage D_MN10, room 6",
+   "route": "[Ride the chandelier for the Surprised Midna stamp](step:24-arbiters-grounds-midna-stamp)"
+  },
+  {
+   "id": "stamp-letter-d",
+   "name": "Hylian letter D stamp",
+   "firstSeen": "24-arbiters-grounds",
+   "kind": "Hylian letter",
+   "where": "Arbiter's Grounds",
+   "found": "In a chest: stage D_MN10, room 13",
+   "route": "[Ride the rail room for a Piece of Heart, stamp D and the Big Key](step:24-arbiters-grounds-rail-room)"
+  },
+  {
+   "id": "stamp-surprised-zelda",
+   "name": "Surprised Zelda stamp",
+   "firstSeen": "25-spinner-sweep",
+   "kind": "Zelda",
+   "where": "South of Castle Town, tightrope chest",
+   "found": "In a chest: stage F_SP122, room 16",
+   "route": "[Ride the rail for the Surprised Zelda stamp](step:25-spinner-sweep-surprised-zelda)"
+  },
+  {
+   "id": "stamp-letter-b",
+   "name": "Hylian letter B stamp",
+   "firstSeen": "27-snowpeak-ruins",
+   "kind": "Hylian letter",
+   "where": "Snowpeak Ruins",
+   "found": "In a chest: stage D_MN11, room 8",
+   "route": "[Fire the cannon for the Compass and stamp B](step:27-snowpeak-ruins-compass)"
+  },
+  {
+   "id": "stamp-letter-q",
+   "name": "Hylian letter Q stamp",
+   "firstSeen": "27-snowpeak-ruins",
+   "kind": "Hylian letter",
+   "where": "Snowpeak Ruins",
+   "found": "In a chest: stage D_MN11, room 0",
+   "route": "[Get the cheese, the best soup, stamp Q and a statue Poe](step:27-snowpeak-ruins-cheese-and-foyer)"
+  },
+  {
+   "id": "stamp-letter-x",
+   "name": "Hylian letter X stamp",
+   "firstSeen": "31-sacred-grove-return",
+   "kind": "Hylian letter",
+   "where": "Sacred Grove, Spinner chest",
+   "found": "In a chest: stage F_SP117, room 3",
+   "route": "[Ride the Spinner track to stamp X](step:31-sacred-grove-return-stamp-x)"
+  },
+  {
+   "id": "stamp-letter-l",
+   "name": "Hylian letter L stamp",
+   "firstSeen": "32-temple-of-time",
+   "kind": "Hylian letter",
+   "where": "Temple of Time",
+   "found": "In a chest: stage D_MN06, room 3",
+   "route": "[Take the second key and stamp L](step:32-temple-of-time-stamp-l)"
+  },
+  {
+   "id": "stamp-letter-t",
+   "name": "Hylian letter T stamp",
+   "firstSeen": "32-temple-of-time",
+   "kind": "Hylian letter",
+   "where": "Temple of Time",
+   "found": "In a chest: stage D_MN06, room 5",
+   "route": "[Balance the scales, then take the Poe and stamp T](step:32-temple-of-time-poe-and-stamp-t)"
+  },
+  {
+   "id": "stamp-letter-e",
+   "name": "Hylian letter E stamp",
+   "firstSeen": "35-owl-statues-and-sky-cannon",
+   "kind": "Hylian letter",
+   "where": "Kakariko Gorge, Owl Statue chest (Dominion Rod)",
+   "found": "In a chest: stage F_SP121, room 3",
+   "route": "[Kakariko Gorge: first character and stamp E](step:35-owl-statues-and-sky-cannon-gorge)"
+  },
+  {
+   "id": "stamp-ooccoo",
+   "name": "Ooccoo stamp",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "kind": "Character",
+   "where": "City in the Sky",
+   "found": "In a chest: stage D_MN07, room 10",
+   "route": "[Swing back to the first wing for the Ooccoo stamp](step:37-city-in-the-sky-part-2-stamp-ooccoo)"
+  },
+  {
+   "id": "stamp-letter-g",
+   "name": "Hylian letter G stamp",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "kind": "Hylian letter",
+   "where": "City in the Sky",
+   "found": "In a chest: stage D_MN07, room 12",
+   "route": "[Ride the Peahats to the island Poe, stamp G and a Piece of Heart](step:37-city-in-the-sky-part-2-garden)"
+  },
+  {
+   "id": "stamp-letter-z",
+   "name": "Hylian letter Z stamp",
+   "firstSeen": "37-city-in-the-sky-part-2",
+   "kind": "Hylian letter",
+   "where": "City in the Sky",
+   "found": "In a chest: stage D_MN07, room 13",
+   "route": "[Cross the tightropes as a wolf for a Poe and stamp Z](step:37-city-in-the-sky-part-2-tightropes)"
+  },
+  {
+   "id": "stamp-letter-v",
+   "name": "Hylian letter V stamp",
+   "firstSeen": "38-double-clawshot-sweep",
+   "kind": "Hylian letter",
+   "where": "South of Castle Town, fountain chest",
+   "found": "In a chest: stage F_SP122, room 16",
+   "route": "[Drop down the hole south of town for stamp V](step:38-double-clawshot-sweep-stamp-v)"
+  },
+  {
+   "id": "stamp-angry-midna",
+   "name": "Angry Midna stamp",
+   "firstSeen": "39-palace-of-twilight-part-1",
+   "kind": "Midna",
+   "where": "Palace of Twilight",
+   "found": "In a chest: stage D_MN08, room 2",
+   "route": "[Take the Angry Midna stamp](step:39-palace-of-twilight-part-1-angry-midna-stamp)"
+  },
+  {
+   "id": "stamp-zant",
+   "name": "Zant stamp",
+   "firstSeen": "40-palace-of-twilight-part-2",
+   "kind": "Character",
+   "where": "Palace of Twilight",
+   "found": "In a chest: stage D_MN08, room 5",
+   "route": "[Open the four upper chests for the Zant stamp](step:40-palace-of-twilight-part-2-zant-stamp)"
+  },
+  {
+   "id": "stamp-surprised-link",
+   "name": "Surprised Link stamp",
+   "firstSeen": "41-cave-of-ordeals-floors-1-to-25",
+   "kind": "Link",
+   "where": "Cave of Ordeals floor 10",
+   "found": "In a chest: stage D_SB01, room 9",
+   "route": "[Optional: Take the Surprised Link stamp](step:41-cave-of-ordeals-floors-1-to-25-stamp-10)"
+  },
+  {
+   "id": "stamp-angry-zelda",
+   "name": "Angry Zelda stamp",
+   "firstSeen": "41-cave-of-ordeals-floors-1-to-25",
+   "kind": "Zelda",
+   "where": "Cave of Ordeals floor 20",
+   "found": "In a chest: stage D_SB01, room 19",
+   "route": "[Optional: Take the Angry Zelda stamp](step:41-cave-of-ordeals-floors-1-to-25-stamp-20)"
+  },
+  {
+   "id": "stamp-happy-midna",
+   "name": "Happy Midna stamp",
+   "firstSeen": "42-cave-of-ordeals-floors-26-to-50",
+   "kind": "Midna",
+   "where": "Cave of Ordeals floor 30",
+   "found": "In a chest: stage D_SB01, room 29",
+   "route": "[Optional: Take the Happy Midna stamp](step:42-cave-of-ordeals-floors-26-to-50-stamp-30)"
+  },
+  {
+   "id": "stamp-heart-container",
+   "name": "Heart Container stamp",
+   "firstSeen": "42-cave-of-ordeals-floors-26-to-50",
+   "kind": "Item",
+   "where": "Cave of Ordeals floor 40",
+   "found": "In a chest: stage D_SB01, room 39",
+   "route": "[Optional: Take the Heart Container stamp](step:42-cave-of-ordeals-floors-26-to-50-stamp-40)"
+  },
+  {
+   "id": "stamp-fairy",
+   "name": "Fairy stamp",
+   "firstSeen": "42-cave-of-ordeals-floors-26-to-50",
+   "kind": "Character",
+   "where": "Cave of Ordeals floor 50",
+   "found": "In a chest: stage D_SB01, room 49",
+   "route": "[Optional: Take the Fairy stamp before talking to the Great Fairy](step:42-cave-of-ordeals-floors-26-to-50-stamp-50)"
+  },
+  {
+   "id": "stamp-rupee",
+   "name": "Rupee stamp",
+   "firstSeen": "44-final-sweep",
+   "kind": "Item",
+   "where": "Gengle, after all 60 Poe Souls",
+   "found": "Given by Gengle once all 60 Poe Souls are in (not a placed item)",
+   "route": "[Free Jovani with 60 Poes and take the Rupee stamp](step:44-final-sweep-jovani)"
+  },
+  {
+   "id": "stamp-sad-zelda",
+   "name": "Sad Zelda stamp",
+   "firstSeen": "45-hyrule-castle",
+   "kind": "Zelda",
+   "where": "Hyrule Castle balcony chest",
+   "found": "In a chest: stage D_MN09, room 14",
+   "route": "[Open the battlement chest for the Sad Zelda stamp](step:45-hyrule-castle-sad-zelda-stamp)"
+  },
+  {
+   "id": "stamp-happy-zelda",
+   "name": "Happy Zelda stamp",
+   "firstSeen": "45-hyrule-castle",
+   "kind": "Zelda",
+   "where": "Hyrule Castle treasure room",
+   "found": "In a chest: stage D_MN09, room 8",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  },
+  {
+   "id": "stamp-twili-midna",
+   "name": "Twili Midna stamp",
+   "firstSeen": "45-hyrule-castle",
+   "kind": "Midna",
+   "where": "Automatic once the other 49 are held",
+   "found": "Given automatically once the other 49 are held (not a placed item)",
+   "route": "[Open the treasure room for the Happy Zelda stamp](step:45-hyrule-castle-treasure-room)"
+  }
+ ]
+}

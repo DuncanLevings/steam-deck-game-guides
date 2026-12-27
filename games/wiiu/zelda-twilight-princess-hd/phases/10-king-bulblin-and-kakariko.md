@@ -31,7 +31,7 @@ Done when: you own a bomb bag and can fire bomb arrows.
 5. For the far post, draw the bow fully and aim a little above it: the arrow drops over distance. Fine-tune with the gyro.
 6. If you miss, talk to Talo again to retry; it costs nothing.
 
-Done when: Malo has given you the **Piece of Heart**.
+Done when: Malo has given you the **[Piece of Heart](db:pieces-of-heart/piece-of-heart-16)**.
 ::::
 
 :::step{#10-king-bulblin-and-kakariko-hawkeye kind=collect priority=optional est=3m collects="item-hawkeye" learn="hb:08-items-and-upgrades#tools-and-gear" requires="10-king-bulblin-and-kakariko-archery" ifSkipped="No Hawkeye: you lose the zoomed sight for long bow shots. It stays on sale, and nothing in the route needs it." at="Malo Mart"}

@@ -15,7 +15,7 @@ Do this before Jovani: his and Gengle's payouts are lost if your wallet is full.
 
 1. Warp to **Castle Town**. **Charlo**, an old man collecting donations, stands just inside the **east** gate, a little north of the STAR Game tent.
 2. Talk to him and give **50 Rupees**. Repeat. He never tells you the total.
-3. Any donations made earlier in the game count toward the 1,000. At 1,000 in all he hands you a **Piece of Heart** and accepts nothing more.
+3. Any donations made earlier in the game count toward the 1,000. At 1,000 in all he hands you a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-30)** and accepts nothing more.
 
 :::variant{when="mod:screen-mirroring"}
 With the picture flipped back, Charlo stands inside the **west** gate.
@@ -31,7 +31,7 @@ Done when: Charlo has given you the Piece of Heart.
 1. Check the Poe Soul count on the **Collection screen**: it must read **60**. If not, see [Counting what's left](hb:10-poe-souls#counting-what-s-left); the map shows how many remain in each area.
 2. Go into **Jovani's house** the same way as for his 20-Poe reward. Hand over the souls: the curse lifts. He rewards you with 200 Rupees.
 3. Go to **Telma's Bar** and talk to Jovani there.
-4. Go back to his house and talk to his cat, **Gengle**: 200 Rupees and the **Rupee** stamp.
+4. Go back to his house and talk to his cat, **Gengle**: 200 Rupees and the **[Rupee](db:stamps/stamp-rupee)** stamp.
 5. Gengle pays 200 again on each later visit to Castle Town. Use it to top up before the castle.
 
 ::skipnote[With fewer than 60 Poes, Jovani stays cursed: no Rupee stamp, no Gengle income, and the Twili Midna stamp can't come later.]{of=41-cave-of-ordeals-floors-1-to-25-prep}

@@ -16,7 +16,7 @@ Short field trips that the Spinner opens, before the road to Snowpeak. Finish ne
 2. Just past a **small wooden bridge**, get off your horse and look along the rock face on the north side: toothed **Spinner rails**. Attach and ride them down to a small circle of grass.
 3. Turn into the wolf, use senses and dig at the glowing spot to drop into a grotto.
 4. Three **Stalfos** wait. Back in Link's form, knock each to pieces with the sword or a shield bash, then put a **bomb** (or bomb arrow) on the bones before they rebuild. A chest here holds spare **bombs** if you run low.
-5. When all three are gone, a second chest appears: **Piece of Heart**. Climb out.
+5. When all three are gone, a second chest appears: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-13)**. Climb out.
 
 Done when: you have the grotto's Piece of Heart.
 :::
@@ -28,7 +28,7 @@ Done when: you have the grotto's Piece of Heart.
 1. Warp to **Castle Town**, walk through and leave by the **south gate**. Cross the bridge and take the **first** set of steps down (not the second set by the fountain).
 2. Two stone pillars with a thin arch between them stand here. Clawshot the target on the far side of the pillar on your **right** as you arrive.
 3. Drop down instead of climbing up: Spinner rails run below. Attach and ride.
-4. About halfway along, hop off onto the ledge by the fountain area: its chest holds the **Surprised Zelda stamp**.
+4. About halfway along, hop off onto the ledge by the fountain area: its chest holds the **[Surprised Zelda stamp](db:stamps/stamp-surprised-zelda)**.
 5. The other chest down here, deep in the hole by the fountain, is stamp V: it needs the Double Clawshots much later (phase 38). Leave it.
 
 :::variant{when="mod:screen-mirroring"}
@@ -45,7 +45,7 @@ Done when: you have the Surprised Zelda stamp.
 1. From Castle Town, leave by the gate that leads towards **Lake Hylia** and the **Great Bridge of Hylia** (the **east** gate here).
 2. Where the road forks, turn **north** onto the short stretch that links the Great Bridge to the north part of Hyrule Field. Blow up any boulders in the way with **bombs**.
 3. At the north end of that stretch, look along the cliff wall: **Spinner rails**. Attach and ride **south**. Where a rail ends, hop across the gap to catch the next one (press the Spinner's button just before the end).
-4. A chest waits on a ledge at the end of the track: **Piece of Heart**.
+4. A chest waits on a ledge at the end of the track: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-14)**.
 5. If you fall, walk back to the start of the rails and try again; nothing is lost.
 
 :::variant{when="mod:screen-mirroring"}

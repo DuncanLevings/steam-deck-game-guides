@@ -71,7 +71,7 @@ Done when: you have the Dungeon Map.
 :::step{#45-hyrule-castle-sad-zelda-stamp kind=collect priority=recommended est=3m collects="stamp-sad-zelda" learn="hb:12-stamps#where-they-are" missable="Take it on the way in: no source confirms the castle can be entered again after the ending." at="The map room"}
 ### Open the battlement chest for the Sad Zelda stamp
 1. Beside the map chest, climb the tall ladder to the wall's upper level.
-2. Follow the battlement to its end and open the small chest: the **Sad Zelda** stamp.
+2. Follow the battlement to its end and open the small chest: the **[Sad Zelda](db:stamps/stamp-sad-zelda)** stamp.
 3. Climb back down to the map room.
 
 Done when: the Sad Zelda stamp is in the stamp list.
@@ -168,8 +168,8 @@ Done when: the Darknut is down and the boss door and a smaller locked side door 
 :::step{#45-hyrule-castle-treasure-room kind=collect priority=recommended est=6m collects="stamp-happy-zelda,stamp-twili-midna" learn="hb:12-stamps#the-last-stamp" missable="Take it now: no source confirms the castle can be entered again after the ending." at="Beside the boss door"}
 ### Open the treasure room for the Happy Zelda stamp
 1. Unlock the smaller side door beside the boss door with your last small key.
-2. Open **every chest**: Rupees up to 200, bombs, arrows and other supplies, and in one of the small chests the **Happy Zelda** stamp.
-3. If that was your 49th stamp, the **Twili Midna** stamp arrives straight after. Check the stamp list shows **50**.
+2. Open **every chest**: Rupees up to 200, bombs, arrows and other supplies, and in one of the small chests the **[Happy Zelda](db:stamps/stamp-happy-zelda)** stamp.
+3. If that was your 49th stamp, the **[Twili Midna](db:stamps/stamp-twili-midna)** stamp arrives straight after. Check the stamp list shows **50**.
 4. Fill up on what the chests give, then step back out to the landing. **Don't open the boss door yet.**
 
 Done when: the stamp list shows all 50, or only gaps you've chosen to leave.

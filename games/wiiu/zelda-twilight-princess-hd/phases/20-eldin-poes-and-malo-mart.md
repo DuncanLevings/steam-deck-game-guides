@@ -41,7 +41,7 @@ Done when: the bridge donation is complete.
 2. You start in Hyrule Field near the **Bridge of Eldin** carrying a barrel. Walk along the southern edge of the field towards Castle Town. Don't run or roll.
 3. **Bulblin archers** shoot at you. Keep moving and keep your distance: a hit breaks the barrel, and you go back to Gor Liggs for another.
 4. At the bridge outside Castle Town's Eldin gate, lock on to the Goron lying there and throw the barrel at him.
-5. He rolls off to Kakariko and back and drops a **Piece of Heart** on the bridge as he passes. Pick it up.
+5. He rolls off to Kakariko and back and drops a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-19)** on the bridge as he passes. Pick it up.
 6. The Castle Town shop now costs 200: you pay that in phase 22, with the money for the armor.
 
 Done when: you have the Piece of Heart.
@@ -52,8 +52,8 @@ Done when: you have the Piece of Heart.
 1. From the rebuilt bridge, go through the field to the north end of the **Bridge of Eldin** (its middle is still missing, so you can't cross it).
 2. North of the bridge, Clawshot the target on the north-west rock wall and go round the corner into the cave.
 3. Inside, follow the path and jump off the ledges. On each magnetic panel, put on the **Iron Boots** to cling to it, then take them off to carry on.
-4. At the bottom, light both torches with the **Lantern**: a chest appears with stamp **Piece of Heart**.
-5. Open the chest at the very end: a real **Piece of Heart**.
+4. At the bottom, light both torches with the **Lantern**: a chest appears with stamp **[Piece of Heart](db:stamps/stamp-piece-of-heart)**.
+5. Open the chest at the very end: a real **[Piece of Heart](db:pieces-of-heart/piece-of-heart-11)**.
 
 Done when: you have the Piece of Heart stamp and the Piece of Heart.
 
@@ -69,7 +69,7 @@ With the mirroring off, the Clawshot target is on the north-east wall.
 1. Warp to **Kakariko Village** and take the road north into the field south of the Bridge of Eldin.
 2. Find the large pool in the field's south-east. Just north of it, a patch of bare brown earth is a grotto: use your senses as the wolf and dig in.
 3. Inside are **Bomskits**: shoot them with the bow from a distance.
-4. As Link, light the torches with the Lantern: a chest appears with stamp **C**.
+4. As Link, light the torches with the Lantern: a chest appears with stamp **[C](db:stamps/stamp-letter-c)**.
 
 Done when: you have stamp C.
 
@@ -82,7 +82,7 @@ With the mirroring off, the pool is in the field's south-west.
 ### Dig into the Bombfish grotto for the Sad Link stamp
 1. Go to the south end of the Bridge of Eldin. East of the big stone arch there, another patch of bare earth is a grotto: dig in as the wolf.
 2. A pool full of **Bombfish** lies across the cave. Put on the **Zora Armor** and swim across, keeping clear of the fish.
-3. Open the chest on the far side: stamp **Sad Link**.
+3. Open the chest on the far side: stamp **[Sad Link](db:stamps/stamp-sad-link)**.
 
 Done when: you have the Sad Link stamp.
 
@@ -97,7 +97,7 @@ With the mirroring off, the dig spot is west of the arch.
 ### Clawshot up to stamp U in the Goron Mines
 1. Warp to **Death Mountain** and go into the **Goron Mines**.
 2. Cross the main room on the magnetic cranes as before, and go to the big open-air room where the **Bulblin archers** were.
-3. In its north-west corner, Clawshot the grating high on the wall. Climb up and open the chest: stamp **U**.
+3. In its north-west corner, Clawshot the grating high on the wall. Climb up and open the chest: stamp **[U](db:stamps/stamp-letter-u)**.
 4. Leave the mines the way you came.
 
 Done when: you have stamp U.
@@ -117,7 +117,7 @@ Cave Poes appear at any hour. Fill the **Lantern** first; the cave is dark and f
 2. Burn the webs with the Lantern as you go.
 3. **To the Poe:** turn left, left, right, right. It floats in one of the deepest rooms: defeat it as the wolf.
 4. **To the Piece of Heart:** turn left, left, right, left. Light the torches there as Link to open the chest.
-5. Open every other chest you pass: one holds stamp **O**, another 50 Rupees.
+5. Open every other chest you pass: one holds stamp **[O](db:stamps/stamp-letter-o)**, another 50 Rupees.
 6. If you hit a dead end, go back one junction and take the other branch; the cave is small.
 
 Done when: you have the Piece of Heart, the cave's Poe Soul and stamp O.

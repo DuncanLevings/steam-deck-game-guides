@@ -25,6 +25,8 @@ None can be lost: every chest stays until opened. The one caution is Hyrule Cast
 
 The route opens each chest the first time you can reach it. By area:
 
+All 50 as cards, with the step that takes each: [Miiverse stamps](db:stamps).
+
 **Dungeons (19), two in most:**
 
 | Dungeon | Stamps |

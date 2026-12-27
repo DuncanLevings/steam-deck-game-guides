@@ -33,7 +33,7 @@ Done when: the Golden Wolf has howled with you and Castle Town has a new wolf ma
 
 1. As a wolf, talk to the **Cucco** in the Howling Stone's yard: he challenges you to talk to all 20 stray cats.
 2. Each cat tells you its number, so the order doesn't matter.
-3. When all 20 have spoken, return to the Cucco, then pick up the **Piece of Heart** waiting in front of Impaz's house.
+3. When all 20 have spoken, return to the Cucco, then pick up the **[Piece of Heart](db:pieces-of-heart/piece-of-heart-41)** waiting in front of Impaz's house.
 
 ::::plan
 1. **Entrance:** two on and beside the crates, two more a little way down the main street, one wandering near the start.
@@ -64,7 +64,7 @@ Done when: you have the Ancient Sky Book.
 ### Take the balcony Poe at night
 1. The Poe is out only at night. If it's daytime, walk out of the village, wait in the field by the Bridge of Eldin until dark, and walk back in.
 2. Go to the building in the village's north-west corner and **Clawshot** up its side onto the awning at the north end.
-3. Turn into a wolf and beat the **Poe** there.
+3. Turn into a wolf and beat the **[Poe](db:poe-souls/poe-soul-55)** there.
 4. Walk out of the village.
 
 :::variant{when="mod:screen-mirroring"}

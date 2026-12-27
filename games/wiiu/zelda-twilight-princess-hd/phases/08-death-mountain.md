@@ -45,7 +45,7 @@ The Rupees here help pay for the shield.
 
 1. Go to the **Kakariko Graveyard** (the area beyond the village marked on your map; you reached it through the cellar as a wolf).
 2. Push the two gravestones that shift when you push them: one hides a **Yellow Rupee**.
-3. Walk to the back corner of the graveyard by the **two trees**. A golden glint at the foot of a tree is the **male Golden Ant**: walk up and press **A**, or pull it in with the **Gale Boomerang**.
+3. Walk to the back corner of the graveyard by the **two trees**. A golden glint at the foot of a tree is the **[male Golden Ant](db:golden-bugs/golden-ant-male)**: walk up and press **A**, or pull it in with the **Gale Boomerang**.
 4. Under the trees are two unlit torches. Light both with the **Lantern**: a chest appears with a **Purple Rupee** (50).
 5. Optional: **Guay** birds circle above the trees. Pull them down with the boomerang and slash them for a few Rupees.
 
@@ -59,7 +59,7 @@ Done when: you hold the male Golden Ant and the torch chest is open.
 :::step{#08-death-mountain-female-ant kind=collect priority=recommended est=4m collects="bug-ant-female" learn="hb:11-golden-bugs#finding-and-catching-bugs" at="The boarded-up houses"}
 ### Catch the female ant in the open boarded-up house
 1. Back in the village, walk along the boarded-up houses on the main street and try their doors. Only one opens.
-2. The **female Golden Ant** crawls across the middle of its floor. Pick her up with **A**.
+2. The **[female Golden Ant](db:golden-bugs/golden-ant-female)** crawls across the middle of its floor. Pick her up with **A**.
 3. Optional: in the **Elde Inn**, a chest under the ground-floor stairs holds a **Red Rupee** (20).
 
 Done when: you hold both Golden Ants. Keep them: Agitha in Castle Town pays for every bug later, and her first reward is the bigger wallet.

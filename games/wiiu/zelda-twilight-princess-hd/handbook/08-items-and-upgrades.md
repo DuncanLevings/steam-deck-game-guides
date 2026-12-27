@@ -79,3 +79,5 @@ Link starts with **3 hearts** and can reach **20**:
 - **45 Pieces of Heart**: every 5 make one more heart, so 9 hearts in all. They sit in chests, caves and hidden ledges, or are minigame and side-quest prizes.
 
 In Hero Mode every heart is a little more room for mistakes, so the route takes each piece as soon as the item it needs is in hand. Madame Fanadi, a fortune teller in Castle Town, hints at a missing piece for a small fee if you lose track.
+
+Every piece and container, where it is and the step that takes it: [Pieces of Heart and Heart Containers](db:pieces-of-heart).

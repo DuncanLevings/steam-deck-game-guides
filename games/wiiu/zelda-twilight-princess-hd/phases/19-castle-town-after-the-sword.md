@@ -44,7 +44,7 @@ Done when: you have the Big Quiver (60 arrows).
 ::::step{#19-castle-town-after-the-sword-female-butterfly kind=collect priority=recommended est=6m collects="bug-butterfly-female" learn="hb:11-golden-bugs#finding-and-catching-bugs" at="High ledge on the north cliff"}
 ### Catch the female Golden Butterfly
 1. Leave Castle Town by the gate that faces the Great Bridge of Hylia: the field with the ruined amphitheater.
-2. On the cliff along the north-east edge of this field, Clawshot the vines up to the high ledge. The **female Golden Butterfly** flutters there.
+2. On the cliff along the north-east edge of this field, Clawshot the vines up to the high ledge. The **[female Golden Butterfly](db:golden-bugs/golden-butterfly-female)** flutters there.
 3. Pull her in with the **Gale Boomerang**.
 4. Hand her to **Agitha** when you next pass her castle: she pays 100 as the second of the pair.
 
@@ -60,7 +60,7 @@ With the mirroring off, the ledge is on the north-west cliff.
 1. Near the butterfly's ledge, a rock pillar covered in vines is topped by a ring of stones. Clawshot up the vines.
 2. Become the wolf and dig in the middle of the ring.
 3. Inside, **Helmasaurs** wait. As Link, Clawshot each one's shell off, then finish it.
-4. When all are beaten, a chest appears: stamp **Angry Link**. Leave through the light.
+4. When all are beaten, a chest appears: stamp **[Angry Link](db:stamps/stamp-angry-link)**. Leave through the light.
 
 Done when: you have the Angry Link stamp.
 :::
@@ -82,7 +82,7 @@ Done when: you have both grotto Poe Souls.
 ### Dig into the river grotto for stamp P
 1. Follow the river north to the cave mouth it flows out of. On its east bank is a ring of grass with a bare patch in the middle.
 2. Dig in as the wolf. Beat the **Skulltulas** (breaking the wooden fences as needed).
-3. As Link, light the three torches with the **Lantern**: a chest appears with stamp **P**.
+3. As Link, light the three torches with the **Lantern**: a chest appears with stamp **[P](db:stamps/stamp-letter-p)**.
 
 Done when: you have stamp P.
 
@@ -94,7 +94,7 @@ With the mirroring off, the grass ring is on the river's west bank.
 ::::step{#19-castle-town-after-the-sword-stamp-i kind=collect priority=recommended est=5m collects="stamp-letter-i" at="South-west of the bridge"}
 ### Dig into the Chu grotto for stamp I
 1. Go to the stone bridge in the middle of the field. South-west of it is another ring of grass round a bare patch.
-2. Dig in as the wolf and beat every **Chu** inside. A chest appears: stamp **I**.
+2. Dig in as the wolf and beat every **Chu** inside. A chest appears: stamp **[I](db:stamps/stamp-letter-i)**.
 
 Done when: you have stamp I.
 
@@ -128,8 +128,8 @@ Done when: you have the amphitheater Poe Soul.
 1. Follow the road south towards the Great Bridge of Hylia. Just south of the main bridge, by the small wooden bridge, boulders sit high on the cliff.
 2. Shoot them with **Bomb Arrows**: Clawshot targets appear behind them. Clawshot the lowest and work along the targets to the high ledge.
 3. Open the chest on the way (50 Rupees) if your wallet has room.
-4. At night a **Poe** floats on the ledge: defeat it as the wolf.
-5. A ring of grass on the same ledge is a grotto: dig in. Take the **Zora Armor** off first, since it takes extra damage from fire and ice. Beat every enemy inside to make the chest appear: stamp **M**.
+4. At night a **[Poe](db:poe-souls/poe-soul-22)** floats on the ledge: defeat it as the wolf.
+5. A ring of grass on the same ledge is a grotto: dig in. Take the **Zora Armor** off first, since it takes extra damage from fire and ice. Beat every enemy inside to make the chest appear: stamp **[M](db:stamps/stamp-letter-m)**.
 
 Done when: you have the ledge Poe Soul and stamp M.
 :::

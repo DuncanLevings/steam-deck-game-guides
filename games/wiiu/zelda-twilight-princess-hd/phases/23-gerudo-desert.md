@@ -27,7 +27,7 @@ Done when: you've landed in the desert.
 The open desert's Poes come out only at **night**. If it's daytime, take the Dayflies and the bridge piece first (next steps) and come back here after dark.
 
 1. **Moldorms** burst from the sand everywhere: keep moving, or pull one out with the **Clawshot** and cut it. They never run out, so don't farm them.
-2. From where you land, head to the **south-west corner**: three skulls lie on a small rocky rise. At night a **Poe** floats above them. Turn into the wolf, use your senses, and bite it when it glows (see [How Poes work](hb:10-poe-souls#how-poes-work)).
+2. From where you land, head to the **south-west corner**: three skulls lie on a small rocky rise. At night a **[Poe](db:poe-souls/poe-soul-30)** floats above them. Turn into the wolf, use your senses, and bite it when it glows (see [How Poes work](hb:10-poe-souls#how-poes-work)).
 3. Use senses again by the skulls: dig at the sparkling spot and drop in. Kill every **Skulltula** in the cavern and a chest appears: **orange Rupee** (100). Climb out.
 
 :::variant{when="mod:screen-mirroring"}
@@ -39,8 +39,8 @@ Done when: you have this Poe's soul and the cavern chest is open.
 
 :::step{#23-gerudo-desert-dayflies kind=collect priority=recommended est=6m collects="bug-dayfly-male,bug-dayfly-female" learn="hb:11-golden-bugs#finding-and-catching-bugs" at="Across the south half"}
 ### Catch both Golden Dayflies
-1. Cross the south half away from the skull corner, keeping near the middle of the south edge. Near a **large boulder**, on its north side, a golden bug flutters low over the sand: the **male Golden Dayfly**. If it drifts off, a **Gale Boomerang** throw pulls it to you.
-2. Keep going the same way. You pass a raised set of platforms with a chest and an odd statue on top (you can't reach it yet). Just north of them are **two long trenches** in the sand. Drop into the **northern** one: the **female Golden Dayfly** floats halfway along. More Moldorms live in here, so grab it and climb out.
+1. Cross the south half away from the skull corner, keeping near the middle of the south edge. Near a **large boulder**, on its north side, a golden bug flutters low over the sand: the **[male Golden Dayfly](db:golden-bugs/golden-dayfly-male)**. If it drifts off, a **Gale Boomerang** throw pulls it to you.
+2. Keep going the same way. You pass a raised set of platforms with a chest and an odd statue on top (you can't reach it yet). Just north of them are **two long trenches** in the sand. Drop into the **northern** one: the **[female Golden Dayfly](db:golden-bugs/golden-dayfly-female)** floats halfway along. More Moldorms live in here, so grab it and climb out.
 
 Done when: both Dayflies are in your Collection screen.
 :::
@@ -51,9 +51,9 @@ The bridge piece repairs the **Bridge of Eldin** and opens the **Cave of Ordeals
 
 1. Go to the far **south-east corner** of the desert. A tree grows on a low ledge: **Clawshot** it, then aim up at the **Peahat** (flying plant) hovering above and Clawshot that too. Let go over the high ledge.
 2. A wall of twilight rises and three **Shadow Beasts** drop in. Hurt them all, then finish the last two together with Midna's charged circle attack (hold **B** as the wolf, release) so neither revives the other. The spot becomes a warp point (**Gerudo Mesa**).
-3. A huge stone block stands here: the missing piece of the bridge. At night a **Poe** floats behind it; kill it as the wolf.
+3. A huge stone block stands here: the missing piece of the bridge. At night a **[Poe](db:poe-souls/poe-soul-34)** floats behind it; kill it as the wolf.
 4. Walk up to the block and talk to **Midna**: she warps it home. The hole it leaves is the Cave of Ordeals.
-5. Drop off the ledge on its **north** side. A chest sits alone on a rock out in the sand to the north; a Peahat hovers near it. Clawshot the Peahat and drop onto the rock: the chest holds the **stamp for the Hylian letter R**.
+5. Drop off the ledge on its **north** side. A chest sits alone on a rock out in the sand to the north; a Peahat hovers near it. Clawshot the Peahat and drop onto the rock: the chest holds the **[stamp for the Hylian letter R](db:stamps/stamp-letter-r)**.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring turned off, the bridge ledge is in the **south-west corner**, and stamp R's rock is in the west of the desert.
@@ -71,7 +71,7 @@ Done when: the bridge piece is gone, you have this Poe and stamp R.
 3. Go to the **north-west corner** of this basin: a dead tree on the cliff. Clawshot it and walk onto the ledge. At night a **Poe** floats above three skulls in a ring; kill it as the wolf.
 4. Dig between the skulls and drop in. A **Poe** waits right in front of you: kill it.
 5. Back in Link's form, blow up the boulders in the cave with **bombs**. A second **Poe** comes out of the rocks: kill it as the wolf.
-6. Light the cave's **three torches** with the **Lantern**: a chest appears with the **Sad Midna stamp**. Climb out.
+6. Light the cave's **three torches** with the **Lantern**: a chest appears with the **[Sad Midna stamp](db:stamps/stamp-sad-midna)**. Climb out.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring turned off, the dead tree and skull ledge are in the **north-east corner**.
@@ -88,7 +88,7 @@ The Golden Wolf is here only if you howled at the **Lake Hylia Howling Stone** i
 2. A short branch to the **left** ends at a chest with arrows. The **Golden Wolf** waits along the branch to the **right**: walk up to him.
 3. The Hero's Shade first checks the **Helm Splitter**: shield-bash him (**ZL** target, then the shield attack), then press **A** to vault over his head.
 4. He teaches the **Mortal Draw**: put your sword away, don't hold the target button, stand right next to an enemy and press **A** when the prompt appears. It hits very hard but leaves you open, so step away if the enemy is still standing.
-5. Back in the desert, carry on past where the wolf stood. Three **Leevers** pop out of the sand: kill them. At night a **Poe** waits at the end of this path; kill it as the wolf.
+5. Back in the desert, carry on past where the wolf stood. Three **Leevers** pop out of the sand: kill them. At night a **[Poe](db:poe-souls/poe-soul-35)** waits at the end of this path; kill it as the wolf.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring turned off, the arrow chest branch is on the **right** and the Golden Wolf on the **left**.
@@ -114,7 +114,7 @@ Done when: you're holding the camp's Small Key, standing by the roast.
 :::step{#23-gerudo-desert-roast-heart kind=collect priority=recommended est=2m collects="poh-33" missable="Take it before you open the camp's locked gate. The camp burns after the fight there; whether the roast can still be cut afterwards is unknown." verify="Whether the roast Heart Piece is still there after King Bulblin's fight is unknown. Taking it first covers both cases. To be confirmed while playing." learn="hb:19-checklist-and-missables#missables-and-deadlines" at="By the roast"}
 ### Cut the roast Bullbo for a Piece of Heart
 1. Slash the roasting **Bullbo** over and over with your sword. The fire goes out and the meat falls apart.
-2. When it's torn up, a **Piece of Heart** is left behind. Pick it up.
+2. When it's torn up, a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-33)** is left behind. Pick it up.
 
 Done when: you have the roast's Piece of Heart.
 :::

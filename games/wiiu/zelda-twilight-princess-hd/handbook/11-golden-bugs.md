@@ -44,6 +44,8 @@ Directions below are for **Hero Mode as you play it** (the world is mirrored com
 With the mirroring turned off, swap **east and west** everywhere in this list.
 :::
 
+The same 24 as cards, each with its step: [Golden Bugs](db:golden-bugs).
+
 **Faron's field** (the field just north of Faron Woods). Route: phase 6.
 
 - **Beetle, male**: on a tree south of the pond, usually the first tree you pass going north from Faron Woods.

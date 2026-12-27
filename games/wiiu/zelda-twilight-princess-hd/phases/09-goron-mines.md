@@ -49,7 +49,7 @@ Done when: you've warped out with Ooccoo and come back with Ooccoo Jr. Her lette
 ### Take the Piece of Heart from the magnetic ceiling room
 1. Leave by the upper door. Cross the next room in the boots (you can still swing the sword; a fire slug is in the way) and take them off at the door.
 2. In the next room, step on the floor switch in the boots: you're pulled up onto the ceiling.
-3. Walk across the ceiling to the corner above the small isolated platform with a chest. Stand right over it and take the boots off: you drop beside it. **Piece of Heart**.
+3. Walk across the ceiling to the corner above the small isolated platform with a chest. Stand right over it and take the boots off: you drop beside it. **[Piece of Heart](db:pieces-of-heart/piece-of-heart-21)**.
 4. Put the boots back on to go up to the ceiling again, then walk the long way to the far door (two torches burn beneath it), drop down and go through.
 
 Done when: you have this room's Piece of Heart and you're through the far door.
@@ -72,7 +72,7 @@ Done when: you hold the second Small Key and you're past the timed gate.
 :::step{#09-goron-mines-beamos-heart kind=collect priority=recommended est=5m collects="poh-22" at="Room with two Beamos"}
 ### Take the Piece of Heart in the two-Beamos room
 1. Two **Beamos** statues fire beams when they see you; you can't hurt them yet. Keep away from their eyes.
-2. Boots on, walk up the magnetic wall at the side of the room and across to the corner with a chest. Drop beside it: **Piece of Heart**.
+2. Boots on, walk up the magnetic wall at the side of the room and across to the corner with a chest. Drop beside it: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-22)**.
 3. Climb the wall again, this time towards the far end, and slash the rope: a bridge drops.
 4. Drop down and open the locked door with the second Small Key.
 
@@ -135,7 +135,7 @@ Done when: you're back outside in the courtyard with the archers.
 :::step{#09-goron-mines-stamp-h kind=collect priority=recommended est=5m collects="stamp-letter-h" learn="hb:12-stamps#where-they-are" at="Courtyard, second visit"}
 ### Open the underwater stamp chest in the courtyard
 1. Shoot the archers from a distance with the bow, then shoot the Beamos you passed earlier and pull it aside to open its door.
-2. The Compass shows a chest marker in the water. Drop in at that end, sink in the boots, cut the boards and open it: the **Hylian letter H** stamp.
+2. The Compass shows a chest marker in the water. Drop in at that end, sink in the boots, cut the boards and open it: the **[Hylian letter H](db:stamps/stamp-letter-h)** stamp.
 3. A second chest sits on the highest walkway in the courtyard's corner. It needs a later item: leave it.
 
 Done when: you have the H stamp.
@@ -180,7 +180,7 @@ Done when: hearts are full or a fairy is bottled, and you've saved.
 6. If your hearts run out, the bottled fairy revives you. After that, choose **Return to Title** and load the save from the boss door.
 ::::
 
-1. Take the **Heart Container**: it adds a heart and refills them all.
+1. Take the **[Heart Container](db:pieces-of-heart/heart-container-fyrus)**: it adds a heart and refills them all.
 2. Midna takes the second **Fused Shadow** and warps you out.
 
 Done when: you have the Heart Container and you've left the mines.

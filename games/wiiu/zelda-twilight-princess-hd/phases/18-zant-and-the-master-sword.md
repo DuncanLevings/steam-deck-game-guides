@@ -25,7 +25,7 @@ Done when: you've dropped into the room beyond the rafters.
 
 :::step{#18-zant-and-the-master-sword-jovani-poe kind=collect priority=recommended est=5m collects="poe-01" learn="hb:10-poe-souls#how-poes-work" at="Jovani's house"}
 ### Defeat the Poe in Jovani's house
-1. A lantern floats in the room with nobody holding it. Use your **senses** to see the **Poe**.
+1. A lantern floats in the room with nobody holding it. Use your **senses** to see the **[Poe](db:poe-souls/poe-soul-01)**.
 2. Lock on and jump at it until it falls, then press the prompt to tear out its soul: your first **Poe Soul**.
 3. Talk to **Jovani**, the man frozen in gold with his cat stuck to his head. He asks for Poe Souls; the first reward comes at 20. Your total shows on the Collection screen.
 4. Jovani opens the way down: drop into the opening he shows you.
@@ -135,7 +135,7 @@ Done when: you hold the Master Sword.
 ::::step{#18-zant-and-the-master-sword-male-snail kind=collect priority=recommended est=4m collects="bug-snail-male" learn="hb:11-golden-bugs#finding-and-catching-bugs" at="Guardian room"}
 ### Catch the male Golden Snail
 1. As Link, go back down to the guardian room. Of the two openings ahead, take the right one.
-2. Turn round and look up: under the ruined stairway, a glint on the ceiling is the **male Golden Snail**.
+2. Turn round and look up: under the ruined stairway, a glint on the ceiling is the **[male Golden Snail](db:golden-bugs/golden-snail-male)**.
 3. Pull him down with the **Gale Boomerang** or **Clawshot** and pick him up. The female is out of reach until much later.
 
 Done when: you hold the male Golden Snail.
@@ -148,9 +148,9 @@ With the mirroring off, take the left opening.
 :::step{#18-zant-and-the-master-sword-boulder-poe kind=collect priority=recommended est=10m collects="poe-02,poh-31" learn="hb:10-poe-souls#night-and-day" at="Skull Kid's arena"}
 ### Take the boulder Poe and the Piece of Heart under it
 1. Go back to the round arena where you fought Skull Kid and blow up the big boulder in the middle with a bomb.
-2. A **Poe** appears. Unlike most outdoor Poes it's there by day. Become the wolf, use your senses and defeat it: Poe Soul 2.
+2. A **Poe** appears. Unlike most outdoor Poes it's there by day. Become the wolf, use your senses and defeat it: [Poe Soul 2](db:poe-souls/poe-soul-02).
 3. Still a wolf, dig on the soft ground where the boulder stood. You drop into a room of **Deku Babas**.
-4. Beat them all, including the one hanging from the ceiling (knock it down with the Gale Boomerang as Link). A chest appears: **Piece of Heart**.
+4. Beat them all, including the one hanging from the ceiling (knock it down with the Gale Boomerang as Link). A chest appears: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-31)**.
 5. The ruins past the pedestal lead to a sealed door: nothing to do there yet. Warp out (as the wolf, call Midna and choose a portal).
 
 Done when: you have Poe Soul 2 and the Piece of Heart.

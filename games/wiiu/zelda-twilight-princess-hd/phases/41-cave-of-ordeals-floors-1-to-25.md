@@ -45,7 +45,7 @@ Done when: floor 9 is clear and you drop to floor 10.
 
 :::step{#41-cave-of-ordeals-floors-1-to-25-stamp-10 kind=collect priority=optional est=2m collects="stamp-surprised-link" learn="hb:12-stamps#where-they-are" at="Floor 10"}
 ### Optional: Take the Surprised Link stamp
-1. Open the chest beside the **Great Fairy**: the **Surprised Link** stamp.
+1. Open the chest beside the **Great Fairy**: the **[Surprised Link](db:stamps/stamp-surprised-link)** stamp.
 2. Talk to her: she releases fairies into Ordon Spring and offers to send you up. **Decline** and drop on.
 
 Done when: the stamp is yours and you're on floor 11.
@@ -99,7 +99,7 @@ Done when: floor 19 is clear.
 
 :::step{#41-cave-of-ordeals-floors-1-to-25-stamp-20 kind=collect priority=optional est=2m collects="stamp-angry-zelda" at="Floor 20"}
 ### Optional: Take the Angry Zelda stamp
-1. Open the chest beside the Great Fairy: the **Angry Zelda** stamp.
+1. Open the chest beside the Great Fairy: the **[Angry Zelda](db:stamps/stamp-angry-zelda)** stamp.
 2. Talk to her (Faron Spring gets fairies) and **decline** the way out.
 
 Done when: the stamp is yours and you're on floor 21.

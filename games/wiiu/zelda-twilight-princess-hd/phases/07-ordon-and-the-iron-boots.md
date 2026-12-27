@@ -44,7 +44,7 @@ Done when: both Golden Pill Bugs are in your Collection.
 :::step{#07-ordon-and-the-iron-boots-gorge-heart-piece kind=collect priority=recommended est=4m collects="poh-07" learn="hb:08-items-and-upgrades#hearts" at="The gorge overlook"}
 ### Pull the Piece of Heart off the rock spire
 1. From the bridge, ride toward Hyrule Field. Before the gorge ends, a slope leads up to a fenced overlook above the drop.
-2. A tall rock spire stands in the gorge below, with a **Piece of Heart** floating on top. Target it with the **Gale Boomerang**.
+2. A tall rock spire stands in the gorge below, with a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-07)** floating on top. Target it with the **Gale Boomerang**.
 3. With the torch cave, both Forest Temple pieces and the field tree piece, this is your **fifth** piece: a new heart.
 
 Done when: you have this Piece of Heart.
@@ -76,7 +76,7 @@ Done when: you have the Iron Boots.
 ### Herd Fado's goats for a Piece of Heart
 1. Ride to **Ordon Ranch**. Talk to **Fado** once, then again while mounted on Epona (blow the Horse Grass if she isn't with you).
 2. Agree to herd: all **20 goats** into the barn within **3 minutes**. Whoop from the side away from the barn and push in short bursts.
-3. Fast and clean: Fado gives you a **Piece of Heart**.
+3. Fast and clean: Fado gives you a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-01)**.
 
 Done when: you have Fado's Piece of Heart.
 :::

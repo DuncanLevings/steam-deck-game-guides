@@ -48,7 +48,7 @@ The waterfall Poe sits on your path during the chase: don't skip it.
 
 :::plan
 1. Follow his lantern straight on, then into the side path where the glow went. He perches on a raised ledge: climb up and slash him once.
-2. Carry on through the next opening into the **waterfall** area. A second lantern floats up behind the falls: that's a **Poe**. Walk behind the waterfall, climb onto the ledge, turn into **Wolf Link**, use senses and beat it, then bite the soul.
+2. Carry on through the next opening into the **waterfall** area. A second lantern floats up behind the falls: that's a **[Poe](db:poe-souls/poe-soul-50)**. Walk behind the waterfall, climb onto the ledge, turn into **Wolf Link**, use senses and beat it, then bite the soul.
 3. Drop down and follow his light into the big central area. Two unlit torches stand here: light both with the Lantern for a chest with **30 bombs**.
 4. Next he stands on a platform over water, out of sword reach: shoot him with the bow.
 5. He leads you back round to the waterfalls at the entrance. Take the new path between the two small falls and follow his light until you hear his horn in the big room of stumps. Climb the stumps, look up into the treetops and shoot him down.
@@ -65,7 +65,7 @@ Done when: the Skull Kid lets you through and Poe Soul 50 is yours.
 2. Walk to the middle. At night a Poe circles the empty **pedestal**. As Wolf Link, use senses and beat it.
 3. If there's no lantern, it's daytime: carry on and come back to this spot at night from the grove's portal, which opens in the next step.
 
-Done when: you have Poe Soul 51 (or you've noted to come back at night).
+Done when: you have [Poe Soul 51](db:poe-souls/poe-soul-51) (or you've noted to come back at night).
 :::
 
 ::::step{#31-sacred-grove-return-open-the-door kind=story priority=required est=5m at="Pedestal and Shadow Beasts"}
@@ -89,7 +89,7 @@ Done when: the twilight wall is gone and the grove portal is open.
 :::step{#31-sacred-grove-return-female-snail kind=collect priority=recommended est=3m collects="bug-snail-female" learn="hb:11-golden-bugs#finding-and-catching-bugs,hb:11-golden-bugs#agitha-s-rewards" at="Inside the old temple hall"}
 ### Catch the female Golden Snail
 1. Climb the block you pushed down, walk to the door that's now free at the south end and go through. The ruins change into a whole, ancient hall: the Temple of Time in the past.
-2. Walk down the stairs and turn round at the bottom toward the wall beside them: the **Female Snail** clings there. Pull it in with the Gale Boomerang if it's out of reach.
+2. Walk down the stairs and turn round at the bottom toward the wall beside them: the **[Female Snail](db:golden-bugs/golden-snail-female)** clings there. Pull it in with the Gale Boomerang if it's out of reach.
 3. With it you hold all 24 Golden Bugs. You'll hand them to **Agitha** for the **Giant Wallet** on your next Castle Town visit, after the dungeon.
 4. Walk back up and out the way you came.
 
@@ -100,7 +100,7 @@ Done when: the Female Snail is in your bug collection.
 ### Ride the Spinner track to stamp X
 1. From the ruins, go back up the block and head into the stone arena where you fought the Skull Kid on your first visit.
 2. Past the ruined walls, a long wall of vines climbs a cliff. **Clawshot** the vines and climb to the top: a **Spinner** track starts there.
-3. Ride it round the arena to the chest at its end: the **Hylian letter X** stamp.
+3. Ride it round the arena to the chest at its end: the **[Hylian letter X](db:stamps/stamp-letter-x)** stamp.
 4. Drop back down and return to the ruins. If you still need the pedestal Poe, wait here until night (or come back to the grove portal at night later).
 
 Done when: you have stamp X.

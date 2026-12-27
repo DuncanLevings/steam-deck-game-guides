@@ -82,7 +82,7 @@ Done when: four monkeys are free and you hold a Small Key.
 ### Bomb the Deku Like below for the first Piece of Heart
 1. Back in the stair room, climb up past another Bombling and carry its bomb to the edge of the gap above the ground floor.
 2. Drop it onto the **Deku Like** waiting at the bottom. When it explodes, jump down and enter the small room it guarded.
-3. Open the chest: a **Piece of Heart**.
+3. Open the chest: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-04)**.
 4. Return to the hub.
 
 Done when: you have this Piece of Heart.
@@ -128,7 +128,7 @@ Done when: five monkeys are free.
 ### Blow out the torches for the second Piece of Heart
 1. Go back to the Tile Worm room (where the third monkey was). Flip the Tile Worms out of the floor with the boomerang and kill them.
 2. Cross, then target all **four torches** with the boomerang in one throw to blow them out. The staircase lowers.
-3. Open the chest that was under it: a **Piece of Heart**.
+3. Open the chest that was under it: a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-05)**.
 
 Done when: you have the second Piece of Heart from this temple.
 :::
@@ -167,7 +167,7 @@ Done when: you have the Big Key.
 ::::step{#05-forest-temple-stamp-a kind=collect priority=recommended est=3m collects="stamp-letter-a" learn="hb:12-stamps#what-stamps-are" at="Water room, the corner alcove"}
 ### Swim to the alcove for stamp A
 1. Still in the water room, jump into the water in the same **south-west** corner.
-2. Swim through the small opening in the wall to an alcove with a chest: the **A** stamp.
+2. Swim through the small opening in the wall to an alcove with a chest: the **[A](db:stamps/stamp-letter-a)** stamp.
 3. Climb out and leave by the room's north door with the Big Key, cross the wind bridge and go through the door on the far side.
 
 :::variant{when="mod:screen-mirroring"}
@@ -208,7 +208,7 @@ Done when: seven monkeys are free.
 ::::step{#05-forest-temple-stamp-n kind=collect priority=recommended est=3m collects="stamp-letter-n" at="Beyond the seventh monkey's gate"}
 ### Open the chest past the gate for stamp N
 1. Turn round and knock down the hanging Deku Baba with the boomerang.
-2. Walk along the path and jump the gap to the chest on the **left**: the **N** stamp.
+2. Walk along the path and jump the gap to the chest on the **left**: the **[N](db:stamps/stamp-letter-n)** stamp.
 
 :::variant{when="mod:screen-mirroring"}
 With Screen Mirroring on, the chest is on the **right**.
@@ -260,7 +260,7 @@ Done when: you hold a bottled fairy or a Red Potion, and you've saved.
 5. Low on hearts: drink the potion. If your hearts run out after the fairy is used: **Return to Title** and load the save from the boss door.
 :::
 
-1. Take the **Heart Container**: one more heart, and all hearts refilled.
+1. Take the **[Heart Container](db:pieces-of-heart/heart-container-diababa)**: one more heart, and all hearts refilled.
 2. Talk to Midna to leave. You come out in the woods by Trill's shop. Leaving now is safe for Ooccoo's letter: the boss is beaten.
 
 Done when: you have the Heart Container and you're outside by Trill's shop.

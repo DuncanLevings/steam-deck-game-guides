@@ -14,7 +14,7 @@ Snowpeak's leftovers and the sixth Hidden Skill. The ice-block puzzle has its pu
 ### Take the Poe in the summit cave
 1. Warp to **Snowpeak Top**. Head **west** to the cave you passed on the climb (beside the lone tree) and go in from the top.
 2. Drop down through it, knocking down the **Ice Keese** on the way (bow or Gale Boomerang).
-3. At the far **west** end, two blocks of ice stand on either side. Smash both with the **Ball and Chain**: one hides a **Poe**. Kill it as the wolf.
+3. At the far **west** end, two blocks of ice stand on either side. Smash both with the **Ball and Chain**: one hides a **[Poe](db:poe-souls/poe-soul-49)**. Kill it as the wolf.
 4. Light the two torches nearby with the **Lantern**: a chest with an **orange Rupee** (100). Leave the cave.
 
 :::variant{when="mod:screen-mirroring"}
@@ -31,7 +31,7 @@ Free, and you can retry as often as you like.
 1. At **Snowpeak Top**, walk to the tree where **Yeto** and **Yeta** stand. Talk to **Yeto** and agree to a race down to the mansion.
 2. Hold forward the whole way and don't bump him: contact knocks you off and costs seconds. Beat him.
 3. Warp back to the summit and talk to **Yeta**. She runs the same course much faster and takes a shortcut, so you must too. It may take a few tries.
-4. Beat her: **Piece of Heart**.
+4. Beat her: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-36)**.
 
 ::::plan
 About two thirds of the way down, the course splits and a branch goes off to the **left**: that's the shortcut. Take it every time against Yeta and keep a clean line through it.
@@ -62,7 +62,7 @@ Three rooms of sliding-block puzzles; blocks slide until they hit something. If 
 2. At the next fork, the north branch goes to Zora's Domain: take the **left** one instead. A little way on, a boulder blocks an opening in the **right-hand** wall. Blow it up with a **bomb** and go in.
 3. Smash the ice straight ahead with the **Ball and Chain**.
 4. Solve the three rooms; each switch opens the way on.
-5. Go through the north passage and open the chest: **Piece of Heart**.
+5. Go through the north passage and open the chest: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-15)**.
 
 ::::plan
 **Room 1:**
