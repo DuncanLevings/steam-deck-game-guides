@@ -1,0 +1,569 @@
+{
+ "id": "rare-weapons",
+ "entries": [
+  {
+   "id": "rare-211000",
+   "name": "Drake Sword",
+   "firstSeen": "04-parish",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Straight sword",
+   "from": "Shoot the bridge drake's tail, Undead Burg",
+   "needs": "Str 10, Dex 16",
+   "weight": 6
+  },
+  {
+   "id": "rare-209000",
+   "name": "Astora's Straight Sword",
+   "firstSeen": "06-darkroot",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Straight sword",
+   "from": "Corpse in Darkroot Garden",
+   "needs": "Str 10, Dex 10, Fai 14",
+   "weight": 3
+  },
+  {
+   "id": "rare-1503000",
+   "name": "Stone Greatshield",
+   "firstSeen": "06-darkroot",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatshield",
+   "from": "Corpse in Darkroot Basin",
+   "needs": "Str 38",
+   "weight": 20
+  },
+  {
+   "id": "rare-354000",
+   "name": "Dragon Greatsword",
+   "firstSeen": "11-ash-lake",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Ultra greatsword",
+   "from": "Cut the Stone Dragon's tail, Ash Lake",
+   "needs": "Str 40, Dex 10",
+   "weight": 22
+  },
+  {
+   "id": "rare-752000",
+   "name": "Dragon King Greataxe",
+   "firstSeen": "14-gaping-dragon",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greataxe",
+   "from": "Cut the Gaping Dragon's tail",
+   "needs": "Str 35",
+   "weight": 22
+  },
+  {
+   "id": "rare-1457000",
+   "name": "Dragon Crest Shield",
+   "firstSeen": "15-valley",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Corpse by the Valley of Drakes",
+   "needs": "Str 10",
+   "weight": 3
+  },
+  {
+   "id": "rare-1456000",
+   "name": "Crest Shield",
+   "firstSeen": "16-asylum-return",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Corpse in the Undead Asylum",
+   "needs": "Str 10",
+   "weight": 3
+  },
+  {
+   "id": "rare-1052000",
+   "name": "Moonlight Butterfly Horn",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Spear",
+   "from": "Forge: Soul of the Moonlight Butterfly with a spear",
+   "needs": "Str 12, Int 14",
+   "weight": 4
+  },
+  {
+   "id": "rare-406000",
+   "name": "Quelaag's Furysword",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Curved sword",
+   "from": "Forge: Soul of Quelaag with a curved sword",
+   "needs": "Str 9, Dex 13",
+   "weight": 2.5
+  },
+  {
+   "id": "rare-704000",
+   "name": "Golem Axe",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Axe",
+   "from": "Forge: Core of an Iron Golem with an axe",
+   "needs": "Str 30, Dex 8",
+   "weight": 13
+  },
+  {
+   "id": "rare-1203000",
+   "name": "Dragonslayer Greatbow",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Bow",
+   "from": "Chest in Anor Londo",
+   "needs": "Str 30, Dex 20",
+   "weight": 10
+  },
+  {
+   "id": "rare-9003000",
+   "name": "Black Iron Greatshield",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Beat Tarkus, Anor Londo",
+   "needs": "Str 34",
+   "weight": 16
+  },
+  {
+   "id": "rare-208000",
+   "name": "Silv. Knight Str. Sword",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Straight sword",
+   "from": "Corpse in Anor Londo, or 2% from sword Silver Knights",
+   "needs": "Str 12, Dex 10, Fai 8",
+   "weight": 6
+  },
+  {
+   "id": "rare-1101000",
+   "name": "Giant's Halberd",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Halberd",
+   "from": "Giant Blacksmith, 5,000 souls",
+   "needs": "Str 36, Dex 12",
+   "weight": 16
+  },
+  {
+   "id": "rare-1006000",
+   "name": "Silver Knight Spear",
+   "firstSeen": "21-silver-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Spear",
+   "from": "2% from spear Silver Knights, Anor Londo",
+   "needs": "Str 10, Dex 22, Fai 15",
+   "weight": 6
+  },
+  {
+   "id": "rare-1473000",
+   "name": "Silver Knight Shield",
+   "firstSeen": "21-silver-knights",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Shield",
+   "from": "1% from any Silver Knight, Anor Londo or the Duke's Archives",
+   "needs": "Str 14",
+   "weight": 5
+  },
+  {
+   "id": "rare-856000",
+   "name": "Smough's Hammer",
+   "firstSeen": "22-cathedral",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Great hammer",
+   "from": "Forge: Soul of Smough with a hammer",
+   "needs": "Str 36",
+   "weight": 24
+  },
+  {
+   "id": "rare-603000",
+   "name": "Velka's Rapier",
+   "firstSeen": "23-painted-world-1",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Thrusting sword",
+   "from": "Corpse in the Painted World",
+   "needs": "Str 8, Dex 16, Int 16",
+   "weight": 2
+  },
+  {
+   "id": "rare-104000",
+   "name": "Priscilla's Dagger",
+   "firstSeen": "24-painted-world-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Dagger",
+   "from": "Cut Priscilla's tail",
+   "needs": "Str 6, Dex 20",
+   "weight": 1
+  },
+  {
+   "id": "rare-1151000",
+   "name": "Lifehunt Scythe",
+   "firstSeen": "24-painted-world-2",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Scythe",
+   "from": "Forge: Soul of Priscilla with a halberd, scythe or whip",
+   "needs": "Str 16, Dex 14",
+   "weight": 6
+  },
+  {
+   "id": "rare-306000",
+   "name": "Stone Greatsword",
+   "firstSeen": "26-sif",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatsword",
+   "from": "Shiva, 15,000 souls, or 3% from stone knights",
+   "needs": "Str 32, Int 15",
+   "weight": 18
+  },
+  {
+   "id": "rare-1507000",
+   "name": "Greatshield of Artorias",
+   "firstSeen": "28-dark-sun",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatshield",
+   "from": "Forge: Soul of Sif with a shield",
+   "needs": "Str 34",
+   "weight": 16
+  },
+  {
+   "id": "rare-1205000",
+   "name": "Darkmoon Bow",
+   "firstSeen": "28-dark-sun",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Bow",
+   "from": "Forge: Soul of Gwyndolin with a bow",
+   "needs": "Str 7, Dex 12, Fai 20",
+   "weight": 2
+  },
+  {
+   "id": "rare-904000",
+   "name": "Dark Hand",
+   "firstSeen": "29-four-kings",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Fist weapon",
+   "from": "Gift for joining the Darkwraiths",
+   "needs": "None",
+   "weight": 0.5
+  },
+  {
+   "id": "rare-453000",
+   "name": "Gravelord Sword",
+   "firstSeen": "30-catacombs",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Curved greatsword",
+   "from": "Gift for joining the Gravelord Servants",
+   "needs": "Str 24, Dex 13",
+   "weight": 10
+  },
+  {
+   "id": "rare-851000",
+   "name": "Grant",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Great hammer",
+   "from": "Beat Leeroy, Tomb of the Giants",
+   "needs": "Str 35, Fai 30",
+   "weight": 24
+  },
+  {
+   "id": "rare-9001000",
+   "name": "Sanctus",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Beat Leeroy, Tomb of the Giants",
+   "needs": "Str 10, Fai 18",
+   "weight": 3
+  },
+  {
+   "id": "rare-9000000",
+   "name": "Effigy Shield",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Corpse in the Tomb of the Giants",
+   "needs": "Str 10, Fai 16",
+   "weight": 3
+  },
+  {
+   "id": "rare-9002000",
+   "name": "Bloodshield",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Shield",
+   "from": "Corpse in the Tomb of the Giants",
+   "needs": "Str 10",
+   "weight": 3
+  },
+  {
+   "id": "rare-1004000",
+   "name": "Channeler's Trident",
+   "firstSeen": "39-archives",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Spear",
+   "from": "Corpse in the Duke's Archives",
+   "needs": "Str 16, Dex 16, Int 24",
+   "weight": 6
+  },
+  {
+   "id": "rare-309000",
+   "name": "Moonlight Greatsword",
+   "firstSeen": "40-seath",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatsword",
+   "from": "Cut Seath's tail, Crystal Cave",
+   "needs": "Str 16, Dex 10, Int 28",
+   "weight": 6
+  },
+  {
+   "id": "rare-702000",
+   "name": "Crescent Axe",
+   "firstSeen": "41-nito",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Axe",
+   "from": "Patches, 10,000 souls",
+   "needs": "Str 18, Dex 12, Fai 16",
+   "weight": 7
+  },
+  {
+   "id": "rare-1105000",
+   "name": "Black Knight Halberd",
+   "firstSeen": "43-izalith",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Halberd",
+   "from": "Corpse in Lost Izalith",
+   "needs": "Str 20, Dex 32",
+   "weight": 15
+  },
+  {
+   "id": "rare-854000",
+   "name": "Dragon Tooth",
+   "firstSeen": "44-ash-lake-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Great hammer",
+   "from": "Beat Havel, Ash Lake",
+   "needs": "Str 35",
+   "weight": 18
+  },
+  {
+   "id": "rare-1505000",
+   "name": "Havel's Greatshield",
+   "firstSeen": "44-ash-lake-2",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatshield",
+   "from": "Beat Havel, Ash Lake",
+   "needs": "Str 50",
+   "weight": 26
+  },
+  {
+   "id": "rare-311000",
+   "name": "Cursed Greatsword of Artorias",
+   "firstSeen": "46-smithing-1",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatsword",
+   "from": "Forge: Soul of Artorias with an ordinary sword",
+   "needs": "Str 20, Dex 20",
+   "weight": 10
+  },
+  {
+   "id": "rare-310000",
+   "name": "Black Knight Sword",
+   "firstSeen": "45-kiln-farm",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greatsword",
+   "from": "20% from sword Black Knights",
+   "needs": "Str 22, Dex 15",
+   "weight": 8
+  },
+  {
+   "id": "rare-355000",
+   "name": "Black Knight Greatsword",
+   "firstSeen": "45-kiln-farm",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Ultra greatsword",
+   "from": "20% from greatsword Black Knights",
+   "needs": "Str 32, Dex 15",
+   "weight": 15
+  },
+  {
+   "id": "rare-753000",
+   "name": "Black Knight Greataxe",
+   "firstSeen": "45-kiln-farm",
+   "tags": [
+    "fixed"
+   ],
+   "kind": "Greataxe",
+   "from": "20% from greataxe Black Knights",
+   "needs": "Str 36, Dex 22",
+   "weight": 16
+  },
+  {
+   "id": "rare-1474000",
+   "name": "Black Knight Shield",
+   "firstSeen": "45-kiln-farm",
+   "tags": [
+    "random drop"
+   ],
+   "kind": "Shield",
+   "from": "5% from any Black Knight",
+   "needs": "Str 16",
+   "weight": 6
+  },
+  {
+   "id": "rare-1411000",
+   "name": "Crystal Ring Shield",
+   "firstSeen": "56-r2-anor-londo",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Shield",
+   "from": "Forge: Soul of the Moonlight Butterfly with a shield",
+   "needs": "Str 10",
+   "weight": 3
+  },
+  {
+   "id": "rare-307000",
+   "name": "Greatsword of Artorias",
+   "firstSeen": "56-r2-anor-londo",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatsword",
+   "from": "Forge: Soul of Sif with a broken sword or hilt",
+   "needs": "Str 24, Dex 16, Int 10",
+   "weight": 10
+  },
+  {
+   "id": "rare-503000",
+   "name": "Chaos Blade",
+   "firstSeen": "56-r2-anor-londo",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Katana",
+   "from": "Forge: Soul of Quelaag with a katana",
+   "needs": "Str 16, Dex 14",
+   "weight": 6
+  },
+  {
+   "id": "rare-903000",
+   "name": "Dragon Bone Fist",
+   "firstSeen": "56-r2-anor-londo",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Fist weapon",
+   "from": "Forge: Core of an Iron Golem with a fist weapon",
+   "needs": "Str 20",
+   "weight": 8
+  },
+  {
+   "id": "rare-1051000",
+   "name": "Dragonslayer Spear",
+   "firstSeen": "56-r2-anor-londo",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Spear",
+   "from": "Forge: Soul of Ornstein with a spear",
+   "needs": "Str 12, Dex 24, Fai 12",
+   "weight": 10
+  },
+  {
+   "id": "rare-1304000",
+   "name": "Tin Darkmoon Catalyst",
+   "firstSeen": "61-r2-kings",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Catalyst",
+   "from": "Forge: Soul of Gwyndolin with a catalyst",
+   "needs": "Str 4, Fai 16",
+   "weight": 1
+  },
+  {
+   "id": "rare-314000",
+   "name": "Great Lord Greatsword",
+   "firstSeen": "65-r2-end",
+   "tags": [
+    "boss soul"
+   ],
+   "kind": "Greatsword",
+   "from": "Forge: Soul of Gwyn with an ordinary sword",
+   "needs": "Str 18, Dex 10, Fai 10",
+   "weight": 8
+  }
+ ]
+}

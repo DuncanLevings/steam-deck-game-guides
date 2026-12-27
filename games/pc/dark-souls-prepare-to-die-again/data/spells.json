@@ -1,0 +1,1430 @@
+{
+ "id": "spells",
+ "entries": [
+  {
+   "id": "spell-3000",
+   "name": "Soul Arrow",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A basic homing bolt",
+   "from": "Griggs, 1,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 30,
+   "slots": 1
+  },
+  {
+   "id": "spell-3010",
+   "name": "Great Soul Arrow",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Soul Arrow",
+   "from": "Griggs, 6,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 20,
+   "slots": 1
+  },
+  {
+   "id": "spell-3020",
+   "name": "Heavy Soul Arrow",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Slower to cast, hits harder and can stagger",
+   "from": "Griggs, 2,000 souls",
+   "needs": "Intelligence 12",
+   "uses": 12,
+   "slots": 1
+  },
+  {
+   "id": "spell-3030",
+   "name": "Great Heavy Soul Arrow",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "The strongest plain arrow, still slow",
+   "from": "Griggs, 8,000 souls",
+   "needs": "Intelligence 16",
+   "uses": 8,
+   "slots": 1
+  },
+  {
+   "id": "spell-3040",
+   "name": "Homing Soulmass",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Up to five orbs that wait by you, then chase the enemy",
+   "from": "Griggs or Logan, 20,000 souls",
+   "needs": "Intelligence 18",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-3050",
+   "name": "Homing Crystal Soulmass",
+   "firstSeen": "41-nito",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Homing Soulmass",
+   "from": "Logan at the Duke's Archives, 30,000 souls",
+   "needs": "Intelligence 24",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-3060",
+   "name": "Soul Spear",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A heavy bolt that goes through targets",
+   "from": "Griggs or Logan, 40,000 souls",
+   "needs": "Intelligence 30",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-3070",
+   "name": "Crystal Soul Spear",
+   "firstSeen": "41-nito",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Soul Spear",
+   "from": "Logan at the Duke's Archives, 50,000 souls",
+   "needs": "Intelligence 38",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-3100",
+   "name": "Magic Weapon",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Adds magic damage to your right-hand weapon for a while",
+   "from": "Griggs, 3,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-3110",
+   "name": "Great Magic Weapon",
+   "firstSeen": "17-sens-1",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Magic Weapon",
+   "from": "Ledge below a drop in Sen's Fortress",
+   "needs": "Intelligence 15",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3120",
+   "name": "Crystal Magic Weapon",
+   "firstSeen": "41-nito",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "The strongest magic weapon buff",
+   "from": "Logan at the Duke's Archives, 20,000 souls",
+   "needs": "Intelligence 25",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3300",
+   "name": "Magic Shield",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Your left-hand shield loses less stamina when it blocks",
+   "from": "Griggs, 3,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-3310",
+   "name": "Strong Magic Shield",
+   "firstSeen": "40-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A stronger Magic Shield",
+   "from": "Guarded by a crystal golem, Duke's Archives",
+   "needs": "Intelligence 15",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3400",
+   "name": "Hidden Weapon",
+   "firstSeen": "32-oolacile",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Makes your right-hand weapon invisible",
+   "from": "Dusk or Elizabeth, 2,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3410",
+   "name": "Hidden Body",
+   "firstSeen": "32-oolacile",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Makes you hard to see",
+   "from": "Dusk or Elizabeth, 2,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3500",
+   "name": "Cast Light",
+   "firstSeen": "32-oolacile",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A light that follows you",
+   "from": "Dusk or Elizabeth, 1,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3510",
+   "name": "Hush",
+   "firstSeen": "17-sens-1",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Your movement makes no sound",
+   "from": "Room with a door in Sen's Fortress",
+   "needs": "Intelligence 15",
+   "uses": 6,
+   "slots": 1
+  },
+  {
+   "id": "spell-3520",
+   "name": "Aural Decoy",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A distant noise that lures enemies",
+   "from": "Griggs, 1,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 20,
+   "slots": 1
+  },
+  {
+   "id": "spell-3530",
+   "name": "Repair",
+   "firstSeen": "32-oolacile",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Repairs the gear you are wearing",
+   "from": "Dusk or Elizabeth, 10,000 souls",
+   "needs": "Intelligence 14",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-3540",
+   "name": "Fall Control",
+   "firstSeen": "07-lower-burg",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "No damage or noise from falls that would not kill you",
+   "from": "Griggs, 1,500 souls",
+   "needs": "Intelligence 15",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-3550",
+   "name": "Chameleon",
+   "firstSeen": "32-oolacile",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Turns you into a piece of scenery",
+   "from": "Dusk or Elizabeth, 3,000 souls",
+   "needs": "Intelligence 12",
+   "uses": 11,
+   "slots": 1
+  },
+  {
+   "id": "spell-3600",
+   "name": "Resist Curse",
+   "firstSeen": "27-new-londo",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Lowers curse build-up; does not cure a curse",
+   "from": "Ingward in New Londo, 5,000 souls",
+   "needs": "Intelligence 13",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-3610",
+   "name": "Remedy",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Clears poison and toxic, and lowers bleed build-up",
+   "from": "Chest up the lift in Blighttown",
+   "needs": "Intelligence 13",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-3700",
+   "name": "White Dragon Breath",
+   "firstSeen": "48-collections",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A line of crystal along the ground",
+   "from": "Beat Logan once he has gone hollow",
+   "needs": "Intelligence 36",
+   "uses": 22,
+   "slots": 2
+  },
+  {
+   "id": "spell-3710",
+   "name": "Poverty",
+   "firstSeen": "34-township",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A strong dark bolt that costs 1,000 souls per cast",
+   "from": "Chest above a caster, Oolacile Township",
+   "needs": "Intelligence 20",
+   "uses": 16,
+   "slots": 1
+  },
+  {
+   "id": "spell-3720",
+   "name": "Dark Bead",
+   "firstSeen": "34-township",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A close-range spray of dark orbs, slower than in the original",
+   "from": "Dropped in Oolacile Township",
+   "needs": "Intelligence 24",
+   "uses": 6,
+   "slots": 1
+  },
+  {
+   "id": "spell-3730",
+   "name": "Suffocate",
+   "firstSeen": "35-manus",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A dark cloud that poisons; now a pyromancy",
+   "from": "Cliff in the Chasm of the Abyss",
+   "needs": "Faith 24",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-3740",
+   "name": "Pursuers",
+   "firstSeen": "35-manus",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Slow dark orbs that chase hard",
+   "from": "Beat Manus",
+   "needs": "Intelligence 32",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-4000",
+   "name": "Fireball",
+   "firstSeen": "08-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A thrown fireball",
+   "from": "Laurentius or Quelana, 800 souls",
+   "needs": "Intelligence 6, Faith 6",
+   "uses": 8,
+   "slots": 1
+  },
+  {
+   "id": "spell-4010",
+   "name": "Fire Orb",
+   "firstSeen": "08-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A bigger fireball",
+   "from": "Laurentius or Quelana, 8,000 souls",
+   "needs": "Intelligence 8, Faith 8",
+   "uses": 6,
+   "slots": 1
+  },
+  {
+   "id": "spell-4020",
+   "name": "Great Fireball",
+   "firstSeen": "13-ceaseless",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "The biggest plain fireball",
+   "from": "Quelana, 20,000 souls",
+   "needs": "Intelligence 12, Faith 12",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-4030",
+   "name": "Firestorm",
+   "firstSeen": "13-ceaseless",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Random pillars of fire around you",
+   "from": "Quelana, 30,000 souls",
+   "needs": "Intelligence 18",
+   "uses": 20,
+   "slots": 1
+  },
+  {
+   "id": "spell-4040",
+   "name": "Fire Tempest",
+   "firstSeen": "44-ash-lake-2",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stronger Firestorm",
+   "from": "Gift from Quelana after the Bed of Chaos",
+   "needs": "Intelligence 24",
+   "uses": 20,
+   "slots": 1
+  },
+  {
+   "id": "spell-4050",
+   "name": "Fire Surge",
+   "firstSeen": "23-painted-world-1",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stream of fire you can walk with",
+   "from": "Dropped in the Painted World",
+   "needs": "Intelligence 14",
+   "uses": 80,
+   "slots": 1
+  },
+  {
+   "id": "spell-4060",
+   "name": "Fire Whip",
+   "firstSeen": "13-ceaseless",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A sweeping whip of fire",
+   "from": "Quelana, 10,000 souls",
+   "needs": "Intelligence 14, Faith 8",
+   "uses": 80,
+   "slots": 1
+  },
+  {
+   "id": "spell-4100",
+   "name": "Combustion",
+   "firstSeen": "08-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A burst of fire at arm's length",
+   "from": "Laurentius or Quelana, 500 souls",
+   "needs": "Intelligence 10, Faith 10",
+   "uses": 16,
+   "slots": 1
+  },
+  {
+   "id": "spell-4110",
+   "name": "Great Combustion",
+   "firstSeen": "13-ceaseless",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stronger Combustion",
+   "from": "Quelana, 5,000 souls",
+   "needs": "Intelligence 14, Faith 14",
+   "uses": 8,
+   "slots": 1
+  },
+  {
+   "id": "spell-4200",
+   "name": "Poison Mist",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A cloud that poisons",
+   "from": "Corpse in Blighttown's swamp, or Eingyi for 10,000 souls",
+   "needs": "Faith 10",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-4210",
+   "name": "Toxic Mist",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A cloud that causes toxic",
+   "from": "Corpse up a ramp in Blighttown, or Eingyi for 25,000 souls",
+   "needs": "Faith 15",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-4220",
+   "name": "Acid Surge",
+   "firstSeen": "11-ash-lake",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A cloud that eats weapon and armour durability",
+   "from": "Corpse in the Great Hollow",
+   "needs": "Faith 13",
+   "uses": 2,
+   "slots": 1
+  },
+  {
+   "id": "spell-4300",
+   "name": "Iron Flesh",
+   "firstSeen": "08-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Large defence boost, but you cannot run or roll",
+   "from": "Laurentius, 2,000 souls",
+   "needs": "Intelligence 11",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-4310",
+   "name": "Flash Sweat",
+   "firstSeen": "08-depths",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Cuts fire damage to a fifth for 15 seconds",
+   "from": "Laurentius, 2,000 souls",
+   "needs": "Faith 6",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-4360",
+   "name": "Undead Rapport",
+   "firstSeen": "13-ceaseless",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Turns some hollows to your side for a while",
+   "from": "Quelana, 10,000 souls",
+   "needs": "Intelligence 10",
+   "uses": 7,
+   "slots": 1
+  },
+  {
+   "id": "spell-4400",
+   "name": "Power Within",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "More damage dealt while your health drains",
+   "from": "Under the giant parasite in Blighttown",
+   "needs": "Faith 11",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-4500",
+   "name": "Great Chaos Fireball",
+   "firstSeen": "12-quelaag",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A huge fireball that leaves lava",
+   "from": "Gift for joining the Chaos Servants",
+   "needs": "None",
+   "uses": 4,
+   "slots": 2
+  },
+  {
+   "id": "spell-4510",
+   "name": "Chaos Storm",
+   "firstSeen": "42-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Pillars of fire that leave lava",
+   "from": "Gift for offering 30 Humanity to the Chaos Servants",
+   "needs": "None",
+   "uses": 20,
+   "slots": 2
+  },
+  {
+   "id": "spell-4520",
+   "name": "Chaos Fire Whip",
+   "firstSeen": "43-izalith",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A fire whip that leaves lava",
+   "from": "Chest in Lost Izalith",
+   "needs": "None",
+   "uses": 80,
+   "slots": 2
+  },
+  {
+   "id": "spell-4530",
+   "name": "Black Flame",
+   "firstSeen": "33-artorias",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A dark burst that breaks blocks",
+   "from": "Chest by the water, Royal Wood",
+   "needs": "Intelligence 18, Faith 18",
+   "uses": 8,
+   "slots": 2
+  },
+  {
+   "id": "spell-5000",
+   "name": "Heal",
+   "firstSeen": "02-firelink",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A small heal",
+   "from": "Rhea, 1,000 souls, or Petrus, 4,000",
+   "needs": "Faith 10",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-5010",
+   "name": "Great Heal",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A large heal",
+   "from": "Rhea only, 10,000 souls",
+   "needs": "Faith 24",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-5020",
+   "name": "Great Heal Excerpt",
+   "firstSeen": "02-firelink",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "One large heal, for less Faith",
+   "from": "Rhea, 2,000 souls, or Petrus, 10,000",
+   "needs": "Faith 14",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-5030",
+   "name": "Soothing Sunlight",
+   "firstSeen": "39-archives",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A large heal for you and nearby allies",
+   "from": "Crying Pisaca in the Duke's Archives",
+   "needs": "Faith 48",
+   "uses": 3,
+   "slots": 2
+  },
+  {
+   "id": "spell-5040",
+   "name": "Replenishment",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Slow healing over time",
+   "from": "Gift from Rhea in the Tomb of the Giants",
+   "needs": "Faith 16",
+   "uses": 2,
+   "slots": 1
+  },
+  {
+   "id": "spell-5050",
+   "name": "Bountiful Sunlight",
+   "firstSeen": "39-archives",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Slow healing for you and nearby allies",
+   "from": "Crying Pisaca in the Duke's Archives",
+   "needs": "Faith 36",
+   "uses": 2,
+   "slots": 2
+  },
+  {
+   "id": "spell-5100",
+   "name": "Gravelord Sword Dance",
+   "firstSeen": "30-catacombs",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Bone swords rise around you",
+   "from": "Gift for joining the Gravelord Servants",
+   "needs": "None",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-5110",
+   "name": "Gravelord Greatsword Dance",
+   "firstSeen": "30-catacombs",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A stronger Sword Dance",
+   "from": "Gift for offering ten Eyes of Death to Nito",
+   "needs": "None",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-5200",
+   "name": "Escape Death",
+   "firstSeen": "23-painted-world-1",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Die once without losing souls or Humanity",
+   "from": "First building in the Painted World",
+   "needs": "Faith 45",
+   "uses": 1,
+   "slots": 2
+  },
+  {
+   "id": "spell-5210",
+   "name": "Homeward",
+   "firstSeen": "02-firelink",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Returns you to your last bonfire",
+   "from": "Rhea, 1,000 souls, or Petrus, 8,000",
+   "needs": "Faith 22",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-5300",
+   "name": "Force",
+   "firstSeen": "02-firelink",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A shockwave that pushes; no damage",
+   "from": "Rhea, 1,000 souls, or Petrus, 4,000",
+   "needs": "Faith 12",
+   "uses": 21,
+   "slots": 1
+  },
+  {
+   "id": "spell-5310",
+   "name": "Wrath of the Gods",
+   "firstSeen": "30-catacombs",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A powerful shockwave around you",
+   "from": "Behind a false wall in the Catacombs, or Rhea for 10,000 souls",
+   "needs": "Faith 28",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-5320",
+   "name": "Emit Force",
+   "firstSeen": "03-upper-burg",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A shockwave you can throw",
+   "from": "Keep the bridge knight alive when the Taurus Demon dies, or Siegmeyer at Firelink",
+   "needs": "Faith 18",
+   "uses": 6,
+   "slots": 1
+  },
+  {
+   "id": "spell-5400",
+   "name": "Seek Guidance",
+   "firstSeen": "02-firelink",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Shows more online messages; no use offline",
+   "from": "Rhea, 500 souls, or Petrus, 2,000",
+   "needs": "Faith 12",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-5500",
+   "name": "Lightning Spear",
+   "firstSeen": "05-first-bell",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A thrown bolt of lightning",
+   "from": "Gift for joining the Warriors of Sunlight",
+   "needs": "Faith 20",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-5510",
+   "name": "Great Lightning Spear",
+   "firstSeen": "48-collections",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A stronger Lightning Spear",
+   "from": "Gift for offering ten Sunlight Medals",
+   "needs": "Faith 30",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-5520",
+   "name": "Sunlight Spear",
+   "firstSeen": "50-dream-gwyn",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "The strongest lightning bolt",
+   "from": "Offer the Soul of Gwyn at the Sunlight Altar, after 10 Sunlight Medals",
+   "needs": "Faith 40",
+   "uses": 5,
+   "slots": 2
+  },
+  {
+   "id": "spell-5600",
+   "name": "Magic Barrier",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Raises magic defence for a while",
+   "from": "Rhea only, 6,000 souls",
+   "needs": "Faith 14",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-5610",
+   "name": "Great Magic Barrier",
+   "firstSeen": "11-ash-lake",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A stronger Magic Barrier",
+   "from": "Inside the big tree at Ash Lake",
+   "needs": "Faith 24",
+   "uses": 2,
+   "slots": 1
+  },
+  {
+   "id": "spell-5700",
+   "name": "Karmic Justice",
+   "firstSeen": "05-first-bell",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Answers a run of hits with a shockwave",
+   "from": "Oswald, 40,000 souls",
+   "needs": "Faith 20",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-5800",
+   "name": "Tranquil Walk of Peace",
+   "firstSeen": "23-painted-world-1",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Slows everything near you",
+   "from": "Below the second building, Painted World",
+   "needs": "Faith 18",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-5810",
+   "name": "Vow of Silence",
+   "firstSeen": "23-painted-world-1",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Stops spells near you",
+   "from": "Top of the annex tower, Painted World",
+   "needs": "Faith 30",
+   "uses": 2,
+   "slots": 2
+  },
+  {
+   "id": "spell-5900",
+   "name": "Sunlight Blade",
+   "firstSeen": "28-dark-sun",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Adds strong lightning to your right-hand weapon",
+   "from": "Chest beyond Gwyndolin's hall",
+   "needs": "Faith 30",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-5910",
+   "name": "Darkmoon Blade",
+   "firstSeen": "25-darkmoon",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Adds strong magic to your right-hand weapon",
+   "from": "Gift for offering ten Souvenirs of Reprisal",
+   "needs": "Faith 30",
+   "uses": 1,
+   "slots": 1
+  },
+  {
+   "id": "spell-5920",
+   "name": "Festering Weapon",
+   "firstSeen": "09-blighttown",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Your weapon poisons for 60 seconds",
+   "from": "Corpse on the way down Blighttown",
+   "needs": "Intelligence 16",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-5930",
+   "name": "Ire of Flames",
+   "firstSeen": "42-demon-ruins",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Bursts of fire around you",
+   "from": "Corpse near Ceaseless Discharge",
+   "needs": "Intelligence 10, Faith 20",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-5940",
+   "name": "Soothe",
+   "firstSeen": "11-ash-lake",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Enemies ignore you for 15 seconds",
+   "from": "By the giant skull, Ash Lake",
+   "needs": "Faith 22",
+   "uses": 2,
+   "slots": 2
+  },
+  {
+   "id": "spell-5950",
+   "name": "Time Distortion",
+   "firstSeen": "31-tomb",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Enemies near you move at less than half speed for 12 seconds",
+   "from": "Tomb of the Giants, where a bonfire used to be",
+   "needs": "Faith 35",
+   "uses": 3,
+   "slots": 2
+  },
+  {
+   "id": "spell-5960",
+   "name": "Holy Weapon",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Adds physical damage to your weapon for 60 seconds, and hits heal a little",
+   "from": "Corpse past a knight in Anor Londo",
+   "needs": "Faith 14",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-5970",
+   "name": "Death's Feast",
+   "firstSeen": "41-nito",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A dark swarm that causes heavy bleeding",
+   "from": "Last corpse before Nito",
+   "needs": "Faith 18",
+   "uses": 12,
+   "slots": 1
+  },
+  {
+   "id": "spell-5980",
+   "name": "Sacred Oath",
+   "firstSeen": "23-painted-world-1",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "20% more damage and 30% more defence for 40 seconds",
+   "from": "Corpse near the first gate, Painted World",
+   "needs": "Faith 30",
+   "uses": 3,
+   "slots": 2
+  },
+  {
+   "id": "spell-5990",
+   "name": "Weight of the Void",
+   "firstSeen": "34-township",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Five heavy physical blasts; costs some of your health",
+   "from": "Upstairs chest, Oolacile Township",
+   "needs": "Intelligence 30",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-6000",
+   "name": "Slumbering Flame",
+   "firstSeen": "10-swamp",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A fire trap that waits for 20 seconds",
+   "from": "Wall opposite the old swamp bonfire, Blighttown",
+   "needs": "Intelligence 16, Faith 10",
+   "uses": 20,
+   "slots": 1
+  },
+  {
+   "id": "spell-6010",
+   "name": "Bursting Fire",
+   "firstSeen": "43-izalith",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Three blasts of fire in a row",
+   "from": "Corpse in Lost Izalith",
+   "needs": "Intelligence 18, Faith 12",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-6020",
+   "name": "Bouncing Soul Orb",
+   "firstSeen": "17-sens-1",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Four orbs that bounce at the enemy",
+   "from": "Behind the bonfire, Sen's Fortress",
+   "needs": "Intelligence 15",
+   "uses": 15,
+   "slots": 1
+  },
+  {
+   "id": "spell-6030",
+   "name": "Soul Stake",
+   "firstSeen": "15-valley",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Five magic stakes at close range",
+   "from": "Upper New Londo",
+   "needs": "Intelligence 20",
+   "uses": 8,
+   "slots": 2
+  },
+  {
+   "id": "spell-6050",
+   "name": "Congregation",
+   "firstSeen": "16-asylum-return",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Calls an ally for 20 seconds; who comes depends on the area",
+   "from": "Your old cell, on the return to the Undead Asylum",
+   "needs": "Faith 18",
+   "uses": 4,
+   "slots": 2
+  },
+  {
+   "id": "spell-6060",
+   "name": "Meltdown",
+   "firstSeen": "43-izalith",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "One very strong blast of fire",
+   "from": "Corpse deep in Lost Izalith",
+   "needs": "Intelligence 25, Faith 25",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-6070",
+   "name": "Crackling Storm",
+   "firstSeen": "20-anor-londo-2",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "Many small lightning strikes around you",
+   "from": "Dropped in Anor Londo",
+   "needs": "Faith 32",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-6080",
+   "name": "Searing Flux",
+   "firstSeen": "36-kalameet",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A stream of physical and fire damage that costs health",
+   "from": "Beat Kalameet",
+   "needs": "Intelligence 24",
+   "uses": 20,
+   "slots": 1
+  },
+  {
+   "id": "spell-6090",
+   "name": "Homing Bolt",
+   "firstSeen": "56-r2-anor-londo",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A lightning bolt that chases",
+   "from": "Beat Ornstein last, run 2 or later",
+   "needs": "Faith 25",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-6100",
+   "name": "Moonlight Cascade",
+   "firstSeen": "52-r2-darkroot",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Five falling bolts of moonlight",
+   "from": "Beat the Moonlight Butterfly, run 2 or later",
+   "needs": "Intelligence 28",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-6230",
+   "name": "Moonlight Soulmass",
+   "firstSeen": "61-r2-kings",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Waiting orbs of moonlight that hit very hard",
+   "from": "Beat Gwyndolin, run 2 or later",
+   "needs": "Intelligence 42",
+   "uses": 5,
+   "slots": 1
+  },
+  {
+   "id": "spell-6120",
+   "name": "King's Wrath",
+   "firstSeen": "61-r2-kings",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A slow magic wave that lasts a long time",
+   "from": "Beat the Four Kings, run 2 or later",
+   "needs": "Intelligence 38",
+   "uses": 4,
+   "slots": 1
+  },
+  {
+   "id": "spell-6130",
+   "name": "Fairy Dust",
+   "firstSeen": "57-r2-painted",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Five small bursts of magic",
+   "from": "Beat Priscilla, run 2 or later",
+   "needs": "Intelligence 32",
+   "uses": 8,
+   "slots": 1
+  },
+  {
+   "id": "spell-6140",
+   "name": "Quelaag's Fury",
+   "firstSeen": "12-quelaag",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Adds strong fire to your weapon for 60 seconds",
+   "from": "Beat Quelaag",
+   "needs": "Intelligence 12, Faith 12",
+   "uses": 3,
+   "slots": 1
+  },
+  {
+   "id": "spell-6150",
+   "name": "Chaos Combustion",
+   "firstSeen": "54-r2-fire",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A burst of fire that leaves lava",
+   "from": "Beat Ceaseless Discharge, run 2 or later",
+   "needs": "None",
+   "uses": 4,
+   "slots": 2
+  },
+  {
+   "id": "spell-6160",
+   "name": "Gravelord's Flame",
+   "firstSeen": "60-r2-tomb",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A heavy fire blast cast with a talisman",
+   "from": "Beat Pinwheel, run 2 or later",
+   "needs": "Faith 38",
+   "uses": 8,
+   "slots": 1
+  },
+  {
+   "id": "spell-6170",
+   "name": "Dark Hail",
+   "firstSeen": "59-r2-oolacile-2",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "Twenty dark shards, half physical and half magic",
+   "from": "Beat Manus, run 2 or later",
+   "needs": "Intelligence 35",
+   "uses": 3,
+   "slots": 2
+  },
+  {
+   "id": "spell-6180",
+   "name": "Black Dragon's Tempest",
+   "firstSeen": "59-r2-oolacile-2",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "Three blasts of physical and magic damage",
+   "from": "Beat Kalameet, run 2 or later",
+   "needs": "Intelligence 25, Faith 25",
+   "uses": 2,
+   "slots": 2
+  },
+  {
+   "id": "spell-6190",
+   "name": "Crystalline Outburst",
+   "firstSeen": "62-r2-seath",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A field of crystal spikes",
+   "from": "Beat Seath, run 2 or later",
+   "needs": "Intelligence 40",
+   "uses": 10,
+   "slots": 1
+  },
+  {
+   "id": "spell-6200",
+   "name": "Endless Arrow",
+   "firstSeen": "55-r2-sens",
+   "tags": [
+    "sorcery"
+   ],
+   "school": "Sorcery",
+   "effect": "A soul arrow with no cast limit",
+   "from": "Sen's Fortress, run 2 or later",
+   "needs": "Intelligence 30",
+   "slots": 2
+  },
+  {
+   "id": "spell-6210",
+   "name": "Endless Fireball",
+   "firstSeen": "54-r2-fire",
+   "tags": [
+    "pyromancy"
+   ],
+   "school": "Pyromancy",
+   "effect": "A fireball with no cast limit",
+   "from": "Quelana, 10,000 souls, run 2 or later",
+   "needs": "Intelligence 15, Faith 15",
+   "slots": 2
+  },
+  {
+   "id": "spell-6220",
+   "name": "Endless Lightning Spear",
+   "firstSeen": "54-r2-fire",
+   "tags": [
+    "miracle"
+   ],
+   "school": "Miracle",
+   "effect": "A lightning spear with no cast limit",
+   "from": "Ash Lake, run 2 or later",
+   "needs": "Faith 25",
+   "slots": 2
+  }
+ ]
+}

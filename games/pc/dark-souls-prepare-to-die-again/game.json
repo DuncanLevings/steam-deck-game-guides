@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "dark-souls-prepare-to-die-again",
+  "title": "Dark Souls: Prepare to Die Again",
+  "series": "dark-souls",
+  "platform": "pc",
+  "edition": "Prepare to Die Edition (Steam) with Prepare to Die Again 9.4.2 (Of Ash and Dust)",
+  "status": "complete",
+  "writtenThrough": "77-r4-rings",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "unknown",
+    "notes": "Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu: New Game Plus cycles as 100% needs",
+    "notes": ""
+  },
+  "theme": {
+    "family": "dark-souls"
+  },
+  "variant": {
+    "of": "dark-souls",
+    "ofTitle": "Dark Souls",
+    "label": "Prepare to Die Again",
+    "summary": "A remix overhaul: moved bonfires, enemies and items, restored quests and new dream bosses.",
+    "order": 2
+  },
+  "mods": [
+    {
+      "id": "dsfix",
+      "name": "DSfix",
+      "url": "https://www.nexusmods.com/darksouls/mods/19",
+      "summary": "Sharper rendering and better effects.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "hd-fonts",
+      "name": "High-Res UI and Subtitle Fonts",
+      "url": "https://www.nexusmods.com/darksouls/mods/21",
+      "summary": "Sharper text on a small screen.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "health-bars",
+      "name": "Highly Visible Health Bars",
+      "url": "https://www.nexusmods.com/darksouls/mods/40",
+      "summary": "Clearer enemy health bars.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "deck-prompts",
+      "name": "Steam Deck button prompts",
+      "url": "https://www.nexusmods.com/darksouls/mods/1930",
+      "summary": "On-screen buttons that match the Deck.",
+      "changes": [
+        "qol"
+      ],
+      "requires": [
+        "dsfix"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-asylum",
+    "02-firelink",
+    "03-upper-burg",
+    "04-parish",
+    "05-first-bell",
+    "06-darkroot",
+    "07-lower-burg",
+    "08-depths",
+    "09-blighttown",
+    "10-swamp",
+    "11-ash-lake",
+    "12-quelaag",
+    "13-ceaseless",
+    "14-gaping-dragon",
+    "15-valley",
+    "16-asylum-return",
+    "17-sens-1",
+    "18-sens-2",
+    "19-anor-londo",
+    "20-anor-londo-2",
+    "21-silver-knights",
+    "22-cathedral",
+    "23-painted-world-1",
+    "24-painted-world-2",
+    "25-darkmoon",
+    "26-sif",
+    "27-new-londo",
+    "28-dark-sun",
+    "29-four-kings",
+    "30-catacombs",
+    "31-tomb",
+    "32-oolacile",
+    "33-artorias",
+    "34-township",
+    "35-manus",
+    "36-kalameet",
+    "37-dream-manus",
+    "38-swamp-return",
+    "39-archives",
+    "40-seath",
+    "41-nito",
+    "42-demon-ruins",
+    "43-izalith",
+    "44-ash-lake-2",
+    "45-kiln-farm",
+    "46-smithing-1",
+    "47-smithing-2",
+    "48-collections",
+    "49-gwyn",
+    "50-dream-gwyn",
+    "51-r2-bell",
+    "52-r2-darkroot",
+    "53-r2-depths",
+    "54-r2-fire",
+    "55-r2-sens",
+    "56-r2-anor-londo",
+    "57-r2-painted",
+    "58-r2-oolacile-1",
+    "59-r2-oolacile-2",
+    "60-r2-tomb",
+    "61-r2-kings",
+    "62-r2-seath",
+    "63-r2-izalith",
+    "64-r2-nito",
+    "65-r2-end",
+    "66-r3-bell",
+    "67-r3-lake",
+    "68-r3-sens",
+    "69-r3-dark-city",
+    "70-r3-painted",
+    "71-r3-oolacile",
+    "72-r3-archives",
+    "73-r3-lords-1",
+    "74-r3-lords-2",
+    "75-r3-lords-3",
+    "76-r3-gwyn",
+    "77-r4-rings"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-mod-changes",
+    "03-combat",
+    "04-stats",
+    "05-weight-poise",
+    "06-hazards",
+    "07-travel",
+    "08-upgrades",
+    "09-boss-souls",
+    "10-magic",
+    "11-covenants",
+    "12-characters",
+    "13-dreams",
+    "14-farming",
+    "15-runs"
+  ],
+  "databases": [
+    {
+      "id": "rare-weapons",
+      "title": "Knight's Honor weapons",
+      "file": "data/rare-weapons.json",
+      "summaryFields": [
+        "kind",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to use it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "spells",
+      "title": "Spells",
+      "file": "data/spells.json",
+      "summaryFields": [
+        "school",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "school",
+        "effect",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to cast it",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Casts per slot",
+          "kind": "number"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Rings",
+      "file": "data/rings.json",
+      "summaryFields": [
+        "effect",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "weak",
+        "health"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist",
+        "health",
+        "health2",
+        "souls"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Lowest defence",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Resists",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first run",
+          "kind": "text"
+        },
+        {
+          "key": "health2",
+          "label": "Health, second run",
+          "kind": "text"
+        },
+        {
+          "key": "souls",
+          "label": "Souls, first run",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "characters": {
+    "builds": ["abyss-knight", "knight-of-astora", "crystal-sorcerer", "lords-blade", "heir-of-izalith", "dragonbreaker"]
+  }
+}

@@ -1,0 +1,2590 @@
+{
+  "achievements": [
+    {
+      "id": "ach-enkindle",
+      "name": "Enkindle",
+      "desc": "Light a bonfire",
+      "steps": [
+        "01-asylum-cell"
+      ]
+    },
+    {
+      "id": "ach-estus-flask",
+      "name": "Estus Flask",
+      "desc": "Get the Estus Flask",
+      "steps": [
+        "01-asylum-estus"
+      ]
+    },
+    {
+      "id": "ach-reach-lordran",
+      "name": "Reach Lordran",
+      "desc": "Arrive in Lordran",
+      "steps": [
+        "01-asylum-leave"
+      ]
+    },
+    {
+      "id": "ach-way-of-white",
+      "name": "Way of White",
+      "desc": "Find this covenant",
+      "steps": [
+        "02-firelink-petrus"
+      ]
+    },
+    {
+      "id": "ach-ring-the-bell-undead-church",
+      "name": "Ring the Bell (Undead Church)",
+      "desc": "Ring the first bell",
+      "steps": [
+        "05-first-bell-ring"
+      ]
+    },
+    {
+      "id": "ach-warrior-of-sunlight",
+      "name": "Warrior of Sunlight",
+      "desc": "Find this covenant",
+      "steps": [
+        "05-first-bell-sunlight"
+      ]
+    },
+    {
+      "id": "ach-path-of-the-dragon",
+      "name": "Path of the Dragon",
+      "desc": "Find this covenant",
+      "steps": [
+        "11-ash-lake-dragon"
+      ]
+    },
+    {
+      "id": "ach-ring-the-bell-quelaags-domain",
+      "name": "Ring the Bell (Quelaag's Domain)",
+      "desc": "Ring the second bell",
+      "steps": [
+        "12-quelaag-bell"
+      ]
+    },
+    {
+      "id": "ach-chaos-servant",
+      "name": "Chaos Servant",
+      "desc": "Find this covenant",
+      "steps": [
+        "12-quelaag-join"
+      ]
+    },
+    {
+      "id": "ach-reach-anor-londo",
+      "name": "Reach Anor Londo",
+      "desc": "Arrive in Anor Londo",
+      "steps": [
+        "18-sens-2-ride"
+      ]
+    },
+    {
+      "id": "ach-lordvessel",
+      "name": "Lordvessel",
+      "desc": "Get the Lordvessel",
+      "steps": [
+        "22-cathedral-princess"
+      ]
+    },
+    {
+      "id": "ach-princesss-guard",
+      "name": "Princess's Guard",
+      "desc": "Find this covenant",
+      "steps": [
+        "22-cathedral-princess"
+      ]
+    },
+    {
+      "id": "ach-defeat-crossbreed-priscilla",
+      "name": "Defeat Crossbreed Priscilla",
+      "desc": "Beat Priscilla",
+      "steps": [
+        "24-painted-world-2-priscilla"
+      ]
+    },
+    {
+      "id": "ach-blade-of-the-darkmoon",
+      "name": "Blade of the Darkmoon",
+      "desc": "Find this covenant",
+      "steps": [
+        "25-darkmoon-join"
+      ]
+    },
+    {
+      "id": "ach-forest-hunter",
+      "name": "Forest Hunter",
+      "desc": "Find this covenant",
+      "steps": [
+        "26-sif-join"
+      ]
+    },
+    {
+      "id": "ach-art-of-abysswalking",
+      "name": "Art of Abysswalking",
+      "desc": "Get the Covenant of Artorias",
+      "steps": [
+        "26-sif-sif"
+      ]
+    },
+    {
+      "id": "ach-defeat-the-dark-sun-gwyndolin",
+      "name": "Defeat the Dark Sun Gwyndolin",
+      "desc": "Beat Gwyndolin",
+      "steps": [
+        "28-dark-sun-gwyndolin"
+      ]
+    },
+    {
+      "id": "ach-defeat-the-four-kings",
+      "name": "Defeat the Four Kings",
+      "desc": "Beat the Four Kings",
+      "steps": [
+        "29-four-kings-boss"
+      ]
+    },
+    {
+      "id": "ach-darkwraith",
+      "name": "Darkwraith",
+      "desc": "Find this covenant",
+      "steps": [
+        "29-four-kings-darkwraith"
+      ]
+    },
+    {
+      "id": "ach-rite-of-kindling",
+      "name": "Rite of Kindling",
+      "desc": "Get the Rite of Kindling",
+      "steps": [
+        "30-catacombs-kindling"
+      ]
+    },
+    {
+      "id": "ach-gravelord-servant",
+      "name": "Gravelord Servant",
+      "desc": "Find this covenant",
+      "steps": [
+        "30-catacombs-join"
+      ]
+    },
+    {
+      "id": "ach-defeat-seath-the-scaleless",
+      "name": "Defeat Seath the Scaleless",
+      "desc": "Kill Seath",
+      "steps": [
+        "40-seath-boss"
+      ]
+    },
+    {
+      "id": "ach-defeat-gravelord-nito",
+      "name": "Defeat Gravelord Nito",
+      "desc": "Beat Nito",
+      "steps": [
+        "41-nito-boss"
+      ]
+    },
+    {
+      "id": "ach-defeat-bed-of-chaos",
+      "name": "Defeat Bed of Chaos",
+      "desc": "Beat the Bed of Chaos",
+      "steps": [
+        "43-izalith-bed"
+      ]
+    },
+    {
+      "id": "ach-strongest-weapon",
+      "name": "Strongest Weapon",
+      "desc": "Finish a normal weapon at +15",
+      "steps": [
+        "46-smithing-1-strongest"
+      ]
+    },
+    {
+      "id": "ach-raw-weapon",
+      "name": "Raw Weapon",
+      "desc": "Finish a Raw weapon",
+      "steps": [
+        "46-smithing-1-raw"
+      ]
+    },
+    {
+      "id": "ach-crystal-weapon",
+      "name": "Crystal Weapon",
+      "desc": "Finish a Crystal weapon",
+      "steps": [
+        "46-smithing-1-crystal"
+      ]
+    },
+    {
+      "id": "ach-lightning-weapon",
+      "name": "Lightning Weapon",
+      "desc": "Finish a Lightning weapon",
+      "steps": [
+        "46-smithing-1-lightning"
+      ]
+    },
+    {
+      "id": "ach-magic-weapon-upgrade",
+      "name": "Magic Weapon (upgrade)",
+      "desc": "Finish a Magic weapon",
+      "steps": [
+        "46-smithing-1-magic"
+      ]
+    },
+    {
+      "id": "ach-enchanted-weapon",
+      "name": "Enchanted Weapon",
+      "desc": "Finish an Enchanted weapon",
+      "steps": [
+        "47-smithing-2-enchanted"
+      ]
+    },
+    {
+      "id": "ach-divine-weapon",
+      "name": "Divine Weapon",
+      "desc": "Finish a Divine weapon",
+      "steps": [
+        "47-smithing-2-divine"
+      ]
+    },
+    {
+      "id": "ach-occult-weapon",
+      "name": "Occult Weapon",
+      "desc": "Finish an Occult weapon",
+      "steps": [
+        "47-smithing-2-occult"
+      ]
+    },
+    {
+      "id": "ach-fire-weapon",
+      "name": "Fire Weapon",
+      "desc": "Finish a Fire weapon",
+      "steps": [
+        "47-smithing-2-fire"
+      ]
+    },
+    {
+      "id": "ach-chaos-weapon",
+      "name": "Chaos Weapon",
+      "desc": "Finish a Chaos weapon",
+      "steps": [
+        "47-smithing-2-chaos"
+      ]
+    },
+    {
+      "id": "ach-wisdom-of-a-sage",
+      "name": "Wisdom of a Sage",
+      "desc": "Own every counted sorcery",
+      "steps": [
+        "48-collections-sorceries"
+      ]
+    },
+    {
+      "id": "ach-bond-of-a-pyromancer",
+      "name": "Bond of a Pyromancer",
+      "desc": "Own every counted pyromancy",
+      "steps": [
+        "48-collections-pyromancies"
+      ]
+    },
+    {
+      "id": "ach-to-link-the-fire",
+      "name": "To Link the Fire",
+      "desc": "See the first ending",
+      "steps": [
+        "49-gwyn-link"
+      ]
+    },
+    {
+      "id": "ach-prayer-of-a-maiden",
+      "name": "Prayer of a Maiden",
+      "desc": "Own every counted miracle",
+      "steps": [
+        "50-dream-gwyn-spear"
+      ]
+    },
+    {
+      "id": "ach-dark-lord",
+      "name": "Dark Lord",
+      "desc": "See the other ending",
+      "steps": [
+        "65-r2-end-leave"
+      ]
+    },
+    {
+      "id": "ach-knights-honor",
+      "name": "Knight's Honor",
+      "desc": "Own every rare weapon",
+      "steps": [
+        "65-r2-end-honor"
+      ]
+    },
+    {
+      "id": "ach-the-dark-soul",
+      "name": "The Dark Soul",
+      "desc": "Earn every other achievement",
+      "steps": [
+        "65-r2-end-dark-soul"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "bosses-asylum-demon",
+      "group": "Bosses",
+      "name": "Asylum Demon",
+      "steps": [
+        "01-asylum-demon"
+      ]
+    },
+    {
+      "id": "spell-5000",
+      "group": "Miracles",
+      "name": "Heal",
+      "steps": [
+        "02-firelink-miracles"
+      ]
+    },
+    {
+      "id": "spell-5020",
+      "group": "Miracles",
+      "name": "Great Heal Excerpt",
+      "steps": [
+        "02-firelink-miracles"
+      ]
+    },
+    {
+      "id": "spell-5210",
+      "group": "Miracles",
+      "name": "Homeward",
+      "steps": [
+        "02-firelink-miracles"
+      ]
+    },
+    {
+      "id": "spell-5300",
+      "group": "Miracles",
+      "name": "Force",
+      "steps": [
+        "02-firelink-miracles"
+      ]
+    },
+    {
+      "id": "spell-5400",
+      "group": "Miracles",
+      "name": "Seek Guidance",
+      "steps": [
+        "02-firelink-miracles"
+      ]
+    },
+    {
+      "id": "ring-126",
+      "group": "Rings",
+      "name": "Ring of Sacrifice",
+      "steps": [
+        "02-firelink-aqueduct"
+      ]
+    },
+    {
+      "id": "bosses-taurus-demon",
+      "group": "Bosses",
+      "name": "Taurus Demon",
+      "steps": [
+        "03-upper-burg-taurus"
+      ]
+    },
+    {
+      "id": "spell-5320",
+      "group": "Miracles",
+      "name": "Emit Force",
+      "steps": [
+        "03-upper-burg-taurus"
+      ]
+    },
+    {
+      "id": "ring-147",
+      "group": "Rings",
+      "name": "Blue Tearstone Ring",
+      "steps": [
+        "03-upper-burg-tearstone"
+      ]
+    },
+    {
+      "id": "rare-211000",
+      "group": "Rare weapons",
+      "name": "Drake Sword",
+      "steps": [
+        "04-parish-drake"
+      ]
+    },
+    {
+      "id": "embers-divine-ember",
+      "group": "Embers",
+      "name": "Divine Ember",
+      "steps": [
+        "04-parish-ember"
+      ]
+    },
+    {
+      "id": "bosses-bell-gargoyles",
+      "group": "Bosses",
+      "name": "Bell Gargoyles",
+      "steps": [
+        "05-first-bell-gargoyles"
+      ]
+    },
+    {
+      "id": "spell-5500",
+      "group": "Miracles",
+      "name": "Lightning Spear",
+      "steps": [
+        "05-first-bell-sunlight"
+      ]
+    },
+    {
+      "id": "ring-109",
+      "group": "Rings",
+      "name": "Bloodbite Ring",
+      "steps": [
+        "05-first-bell-oswald"
+      ]
+    },
+    {
+      "id": "spell-5700",
+      "group": "Miracles",
+      "name": "Karmic Justice",
+      "steps": [
+        "05-first-bell-oswald"
+      ]
+    },
+    {
+      "id": "bosses-moonlight-butterfly",
+      "group": "Bosses",
+      "name": "Moonlight Butterfly",
+      "steps": [
+        "06-darkroot-butterfly"
+      ]
+    },
+    {
+      "id": "rare-209000",
+      "group": "Rare weapons",
+      "name": "Astora's Straight Sword",
+      "steps": [
+        "06-darkroot-astora"
+      ]
+    },
+    {
+      "id": "embers-enchanted-ember",
+      "group": "Embers",
+      "name": "Enchanted Ember",
+      "steps": [
+        "06-darkroot-tower"
+      ]
+    },
+    {
+      "id": "ring-146",
+      "group": "Rings",
+      "name": "Wolf Ring",
+      "steps": [
+        "06-darkroot-wolf"
+      ]
+    },
+    {
+      "id": "rare-1503000",
+      "group": "Rare weapons",
+      "name": "Stone Greatshield",
+      "steps": [
+        "06-darkroot-stone-shield"
+      ]
+    },
+    {
+      "id": "ring-112",
+      "group": "Rings",
+      "name": "Ring of the Untouchable",
+      "steps": [
+        "06-darkroot-untouchable"
+      ]
+    },
+    {
+      "id": "bosses-capra-demon",
+      "group": "Bosses",
+      "name": "Capra Demon",
+      "steps": [
+        "07-lower-burg-capra"
+      ]
+    },
+    {
+      "id": "spell-3000",
+      "group": "Sorceries",
+      "name": "Soul Arrow",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3010",
+      "group": "Sorceries",
+      "name": "Great Soul Arrow",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3020",
+      "group": "Sorceries",
+      "name": "Heavy Soul Arrow",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3030",
+      "group": "Sorceries",
+      "name": "Great Heavy Soul Arrow",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3100",
+      "group": "Sorceries",
+      "name": "Magic Weapon",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3300",
+      "group": "Sorceries",
+      "name": "Magic Shield",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3040",
+      "group": "Sorceries",
+      "name": "Homing Soulmass",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3060",
+      "group": "Sorceries",
+      "name": "Soul Spear",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3520",
+      "group": "Sorceries",
+      "name": "Aural Decoy",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "spell-3540",
+      "group": "Sorceries",
+      "name": "Fall Control",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "ring-115",
+      "group": "Rings",
+      "name": "Bellowing Dragoncrest Ring",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "ring-141",
+      "group": "Rings",
+      "name": "Lingering Dragoncrest Ring",
+      "steps": [
+        "07-lower-burg-stock"
+      ]
+    },
+    {
+      "id": "embers-large-ember",
+      "group": "Embers",
+      "name": "Large Ember",
+      "steps": [
+        "08-depths-ember"
+      ]
+    },
+    {
+      "id": "ring-113",
+      "group": "Rings",
+      "name": "Cursebite Ring",
+      "steps": [
+        "08-depths-cursebite"
+      ]
+    },
+    {
+      "id": "spell-4000",
+      "group": "Pyromancies",
+      "name": "Fireball",
+      "steps": [
+        "08-depths-pyromancy"
+      ]
+    },
+    {
+      "id": "spell-4010",
+      "group": "Pyromancies",
+      "name": "Fire Orb",
+      "steps": [
+        "08-depths-pyromancy"
+      ]
+    },
+    {
+      "id": "spell-4100",
+      "group": "Pyromancies",
+      "name": "Combustion",
+      "steps": [
+        "08-depths-pyromancy"
+      ]
+    },
+    {
+      "id": "spell-4300",
+      "group": "Pyromancies",
+      "name": "Iron Flesh",
+      "steps": [
+        "08-depths-pyromancy"
+      ]
+    },
+    {
+      "id": "spell-4310",
+      "group": "Pyromancies",
+      "name": "Flash Sweat",
+      "steps": [
+        "08-depths-pyromancy"
+      ]
+    },
+    {
+      "id": "spell-4400",
+      "group": "Pyromancies",
+      "name": "Power Within",
+      "steps": [
+        "09-blighttown-power-within"
+      ]
+    },
+    {
+      "id": "spell-3610",
+      "group": "Sorceries",
+      "name": "Remedy",
+      "steps": [
+        "09-blighttown-remedy"
+      ]
+    },
+    {
+      "id": "spell-5920",
+      "group": "Sorceries",
+      "name": "Festering Weapon",
+      "steps": [
+        "09-blighttown-festering"
+      ]
+    },
+    {
+      "id": "spell-4200",
+      "group": "Pyromancies",
+      "name": "Poison Mist",
+      "steps": [
+        "09-blighttown-poison-mist"
+      ]
+    },
+    {
+      "id": "spell-4210",
+      "group": "Pyromancies",
+      "name": "Toxic Mist",
+      "steps": [
+        "09-blighttown-coin"
+      ]
+    },
+    {
+      "id": "ring-110",
+      "group": "Rings",
+      "name": "Poisonbite Ring",
+      "steps": [
+        "10-swamp-ring"
+      ]
+    },
+    {
+      "id": "spell-6000",
+      "group": "Pyromancies",
+      "name": "Slumbering Flame",
+      "steps": [
+        "10-swamp-flame"
+      ]
+    },
+    {
+      "id": "rare-354000",
+      "group": "Rare weapons",
+      "name": "Dragon Greatsword",
+      "steps": [
+        "11-ash-lake-tail"
+      ]
+    },
+    {
+      "id": "ring-122",
+      "group": "Rings",
+      "name": "Covetous Silver Serpent Ring",
+      "steps": [
+        "11-ash-lake-serpent-ring"
+      ]
+    },
+    {
+      "id": "ring-105",
+      "group": "Rings",
+      "name": "Flame Stoneplate Ring",
+      "steps": [
+        "11-ash-lake-flame-ring"
+      ]
+    },
+    {
+      "id": "ring-125",
+      "group": "Rings",
+      "name": "Rusted Iron Ring",
+      "steps": [
+        "11-ash-lake-iron-ring"
+      ]
+    },
+    {
+      "id": "spell-5940",
+      "group": "Miracles",
+      "name": "Soothe",
+      "steps": [
+        "11-ash-lake-soothe"
+      ]
+    },
+    {
+      "id": "spell-4220",
+      "group": "Pyromancies",
+      "name": "Acid Surge",
+      "steps": [
+        "11-ash-lake-descend"
+      ]
+    },
+    {
+      "id": "spell-5610",
+      "group": "Miracles",
+      "name": "Great Magic Barrier",
+      "steps": [
+        "11-ash-lake-barrier"
+      ]
+    },
+    {
+      "id": "bosses-quelaag-and-quelea",
+      "group": "Bosses",
+      "name": "Quelaag and Quelea",
+      "steps": [
+        "12-quelaag-boss"
+      ]
+    },
+    {
+      "id": "spell-4500",
+      "group": "Pyromancies",
+      "name": "Great Chaos Fireball",
+      "steps": [
+        "12-quelaag-join"
+      ]
+    },
+    {
+      "id": "spell-6140",
+      "group": "Pyromancies",
+      "name": "Quelaag's Fury",
+      "steps": [
+        "12-quelaag-boss"
+      ]
+    },
+    {
+      "id": "bosses-ceaseless-discharge",
+      "group": "Bosses",
+      "name": "Ceaseless Discharge",
+      "steps": [
+        "13-ceaseless-boss"
+      ]
+    },
+    {
+      "id": "quests-quelanas-story",
+      "group": "Quests",
+      "name": "Quelana's story",
+      "steps": [
+        "13-ceaseless-quelana"
+      ]
+    },
+    {
+      "id": "spell-4020",
+      "group": "Pyromancies",
+      "name": "Great Fireball",
+      "steps": [
+        "13-ceaseless-quelana"
+      ]
+    },
+    {
+      "id": "spell-4030",
+      "group": "Pyromancies",
+      "name": "Firestorm",
+      "steps": [
+        "13-ceaseless-quelana"
+      ]
+    },
+    {
+      "id": "spell-4060",
+      "group": "Pyromancies",
+      "name": "Fire Whip",
+      "steps": [
+        "13-ceaseless-quelana"
+      ]
+    },
+    {
+      "id": "spell-4110",
+      "group": "Pyromancies",
+      "name": "Great Combustion",
+      "steps": [
+        "13-ceaseless-quelana"
+      ]
+    },
+    {
+      "id": "spell-4360",
+      "group": "Pyromancies",
+      "name": "Undead Rapport",
+      "steps": [
+        "13-ceaseless-quelana"
+      ]
+    },
+    {
+      "id": "ring-100",
+      "group": "Rings",
+      "name": "Havel's Ring",
+      "steps": [
+        "14-gaping-dragon-havel"
+      ]
+    },
+    {
+      "id": "bosses-gaping-dragon",
+      "group": "Bosses",
+      "name": "Gaping Dragon",
+      "steps": [
+        "14-gaping-dragon-boss"
+      ]
+    },
+    {
+      "id": "rare-752000",
+      "group": "Rare weapons",
+      "name": "Dragon King Greataxe",
+      "steps": [
+        "14-gaping-dragon-boss"
+      ]
+    },
+    {
+      "id": "ring-163",
+      "group": "Rings",
+      "name": "Ring of Starvation",
+      "steps": [
+        "14-gaping-dragon-boss"
+      ]
+    },
+    {
+      "id": "rare-1457000",
+      "group": "Rare weapons",
+      "name": "Dragon Crest Shield",
+      "steps": [
+        "15-valley-undead-dragon"
+      ]
+    },
+    {
+      "id": "spell-6030",
+      "group": "Sorceries",
+      "name": "Soul Stake",
+      "steps": [
+        "15-valley-soul-stake"
+      ]
+    },
+    {
+      "id": "unique-items-oil-stick",
+      "group": "Unique items",
+      "name": "Oil Stick",
+      "steps": [
+        "15-valley-oil-stick"
+      ]
+    },
+    {
+      "id": "ring-158",
+      "group": "Rings",
+      "name": "Eye of Madness",
+      "steps": [
+        "15-valley-eye-ring"
+      ]
+    },
+    {
+      "id": "ring-127",
+      "group": "Rings",
+      "name": "Rare Ring of Sacrifice",
+      "steps": [
+        "15-valley-undead-dragon"
+      ]
+    },
+    {
+      "id": "bosses-stray-demon",
+      "group": "Bosses",
+      "name": "Stray Demon",
+      "steps": [
+        "16-asylum-return-stray"
+      ]
+    },
+    {
+      "id": "rare-1456000",
+      "group": "Rare weapons",
+      "name": "Crest Shield",
+      "steps": [
+        "16-asylum-return-cells"
+      ]
+    },
+    {
+      "id": "spell-6050",
+      "group": "Miracles",
+      "name": "Congregation",
+      "steps": [
+        "16-asylum-return-cells"
+      ]
+    },
+    {
+      "id": "ring-149",
+      "group": "Rings",
+      "name": "Darkmoon Seance Ring",
+      "steps": [
+        "17-sens-1-seance"
+      ]
+    },
+    {
+      "id": "ring-152",
+      "group": "Rings",
+      "name": "Ring of the Knight King",
+      "steps": [
+        "17-sens-1-knight-king"
+      ]
+    },
+    {
+      "id": "ring-120",
+      "group": "Rings",
+      "name": "Ring of Steel Protection",
+      "steps": [
+        "17-sens-1-steel"
+      ]
+    },
+    {
+      "id": "ring-107",
+      "group": "Rings",
+      "name": "Spell Stoneplate Ring",
+      "steps": [
+        "17-sens-1-spell-ring"
+      ]
+    },
+    {
+      "id": "ring-121",
+      "group": "Rings",
+      "name": "Covetous Gold Serpent Ring",
+      "steps": [
+        "18-sens-2-gold-ring"
+      ]
+    },
+    {
+      "id": "spell-3110",
+      "group": "Sorceries",
+      "name": "Great Magic Weapon",
+      "steps": [
+        "17-sens-1-hush"
+      ]
+    },
+    {
+      "id": "spell-6020",
+      "group": "Sorceries",
+      "name": "Bouncing Soul Orb",
+      "steps": [
+        "17-sens-1-bonfire"
+      ]
+    },
+    {
+      "id": "spell-3510",
+      "group": "Sorceries",
+      "name": "Hush",
+      "steps": [
+        "17-sens-1-hush"
+      ]
+    },
+    {
+      "id": "bosses-iron-golem",
+      "group": "Bosses",
+      "name": "Iron Golem",
+      "steps": [
+        "18-sens-2-golem"
+      ]
+    },
+    {
+      "id": "rare-1052000",
+      "group": "Rare weapons",
+      "name": "Moonlight Butterfly Horn",
+      "steps": [
+        "20-anor-londo-2-forge"
+      ]
+    },
+    {
+      "id": "rare-406000",
+      "group": "Rare weapons",
+      "name": "Quelaag's Furysword",
+      "steps": [
+        "20-anor-londo-2-forge"
+      ]
+    },
+    {
+      "id": "rare-704000",
+      "group": "Rare weapons",
+      "name": "Golem Axe",
+      "steps": [
+        "20-anor-londo-2-forge"
+      ]
+    },
+    {
+      "id": "rare-1203000",
+      "group": "Rare weapons",
+      "name": "Dragonslayer Greatbow",
+      "steps": [
+        "20-anor-londo-2-greatbow"
+      ]
+    },
+    {
+      "id": "rare-9003000",
+      "group": "Rare weapons",
+      "name": "Black Iron Greatshield",
+      "steps": [
+        "20-anor-londo-2-tarkus"
+      ]
+    },
+    {
+      "id": "rare-208000",
+      "group": "Rare weapons",
+      "name": "Silv. Knight Str. Sword",
+      "steps": [
+        "20-anor-londo-2-sword"
+      ]
+    },
+    {
+      "id": "rare-1101000",
+      "group": "Rare weapons",
+      "name": "Giant's Halberd",
+      "steps": [
+        "20-anor-londo-2-smith"
+      ]
+    },
+    {
+      "id": "ring-119",
+      "group": "Rings",
+      "name": "Hawk Ring",
+      "steps": [
+        "20-anor-londo-2-smith"
+      ]
+    },
+    {
+      "id": "ring-111",
+      "group": "Rings",
+      "name": "Life Ring",
+      "steps": [
+        "20-anor-londo-2-siegmeyer"
+      ]
+    },
+    {
+      "id": "ring-123",
+      "group": "Rings",
+      "name": "Slumbering Dragoncrest Ring",
+      "steps": [
+        "19-anor-londo-hall"
+      ]
+    },
+    {
+      "id": "ring-148",
+      "group": "Rings",
+      "name": "Ring of the Sun's Firstborn",
+      "steps": [
+        "19-anor-londo-tower"
+      ]
+    },
+    {
+      "id": "spell-5960",
+      "group": "Miracles",
+      "name": "Holy Weapon",
+      "steps": [
+        "20-anor-londo-2-upper"
+      ]
+    },
+    {
+      "id": "spell-6070",
+      "group": "Miracles",
+      "name": "Crackling Storm",
+      "steps": [
+        "20-anor-londo-2-fireplace"
+      ]
+    },
+    {
+      "id": "rare-1006000",
+      "group": "Rare weapons",
+      "name": "Silver Knight Spear",
+      "steps": [
+        "21-silver-knights-farm"
+      ]
+    },
+    {
+      "id": "rare-1473000",
+      "group": "Rare weapons",
+      "name": "Silver Knight Shield",
+      "steps": [
+        "21-silver-knights-farm"
+      ]
+    },
+    {
+      "id": "bosses-ornstein-and-smough-smough-last",
+      "group": "Bosses",
+      "name": "Ornstein and Smough (Smough last)",
+      "steps": [
+        "22-cathedral-pair"
+      ]
+    },
+    {
+      "id": "ring-130",
+      "group": "Rings",
+      "name": "Ring of the Sun Princess",
+      "steps": [
+        "22-cathedral-princess"
+      ]
+    },
+    {
+      "id": "rare-856000",
+      "group": "Rare weapons",
+      "name": "Smough's Hammer",
+      "steps": [
+        "22-cathedral-hammer"
+      ]
+    },
+    {
+      "id": "spell-5800",
+      "group": "Miracles",
+      "name": "Tranquil Walk of Peace",
+      "steps": [
+        "23-painted-world-1-second"
+      ]
+    },
+    {
+      "id": "spell-5810",
+      "group": "Miracles",
+      "name": "Vow of Silence",
+      "steps": [
+        "23-painted-world-1-annex"
+      ]
+    },
+    {
+      "id": "spell-5200",
+      "group": "Miracles",
+      "name": "Escape Death",
+      "steps": [
+        "23-painted-world-1-first"
+      ]
+    },
+    {
+      "id": "spell-5980",
+      "group": "Miracles",
+      "name": "Sacred Oath",
+      "steps": [
+        "23-painted-world-1-jeremiah"
+      ]
+    },
+    {
+      "id": "spell-4050",
+      "group": "Pyromancies",
+      "name": "Fire Surge",
+      "steps": [
+        "23-painted-world-1-second"
+      ]
+    },
+    {
+      "id": "ring-156",
+      "group": "Rings",
+      "name": "Golden-Feather Ring",
+      "steps": [
+        "23-painted-world-1-tower"
+      ]
+    },
+    {
+      "id": "ring-160",
+      "group": "Rings",
+      "name": "Elder Twin Ring",
+      "steps": [
+        "24-painted-world-2-twins"
+      ]
+    },
+    {
+      "id": "ring-161",
+      "group": "Rings",
+      "name": "Junior Twin Ring",
+      "steps": [
+        "24-painted-world-2-twins"
+      ]
+    },
+    {
+      "id": "embers-dark-ember",
+      "group": "Embers",
+      "name": "Dark Ember",
+      "steps": [
+        "23-painted-world-1-annex"
+      ]
+    },
+    {
+      "id": "rare-603000",
+      "group": "Rare weapons",
+      "name": "Velka's Rapier",
+      "steps": [
+        "23-painted-world-1-annex"
+      ]
+    },
+    {
+      "id": "bosses-crossbreed-priscilla",
+      "group": "Bosses",
+      "name": "Crossbreed Priscilla",
+      "steps": [
+        "24-painted-world-2-priscilla"
+      ]
+    },
+    {
+      "id": "rare-104000",
+      "group": "Rare weapons",
+      "name": "Priscilla's Dagger",
+      "steps": [
+        "24-painted-world-2-priscilla"
+      ]
+    },
+    {
+      "id": "rare-1151000",
+      "group": "Rare weapons",
+      "name": "Lifehunt Scythe",
+      "steps": [
+        "24-painted-world-2-scythe"
+      ]
+    },
+    {
+      "id": "bosses-lifehunt-beast-dream",
+      "group": "Bosses",
+      "name": "Lifehunt Beast (dream)",
+      "steps": [
+        "24-painted-world-2-dream"
+      ]
+    },
+    {
+      "id": "spell-5910",
+      "group": "Miracles",
+      "name": "Darkmoon Blade",
+      "steps": [
+        "25-darkmoon-offer"
+      ]
+    },
+    {
+      "id": "ring-102",
+      "group": "Rings",
+      "name": "Darkmoon Blade Covenant Ring",
+      "steps": [
+        "25-darkmoon-join"
+      ]
+    },
+    {
+      "id": "ring-143",
+      "group": "Rings",
+      "name": "Ring of Favor and Protection",
+      "steps": [
+        "25-darkmoon-lautrec"
+      ]
+    },
+    {
+      "id": "quests-lautrecs-story",
+      "group": "Quests",
+      "name": "Lautrec's story",
+      "steps": [
+        "25-darkmoon-lautrec"
+      ]
+    },
+    {
+      "id": "bosses-sif",
+      "group": "Bosses",
+      "name": "Sif",
+      "steps": [
+        "26-sif-sif"
+      ]
+    },
+    {
+      "id": "quests-oscar-in-darkroot",
+      "group": "Quests",
+      "name": "Oscar in Darkroot",
+      "steps": [
+        "26-sif-oscar"
+      ]
+    },
+    {
+      "id": "ring-103",
+      "group": "Rings",
+      "name": "Cat Covenant Ring",
+      "steps": [
+        "26-sif-join"
+      ]
+    },
+    {
+      "id": "ring-124",
+      "group": "Rings",
+      "name": "Ring of Fog",
+      "steps": [
+        "26-sif-fog"
+      ]
+    },
+    {
+      "id": "ring-117",
+      "group": "Rings",
+      "name": "Hornet Ring",
+      "steps": [
+        "26-sif-sif"
+      ]
+    },
+    {
+      "id": "ring-104",
+      "group": "Rings",
+      "name": "Cloranthy Ring",
+      "steps": [
+        "06-darkroot-bonfire"
+      ]
+    },
+    {
+      "id": "ring-128",
+      "group": "Rings",
+      "name": "Dark Wood Grain Ring",
+      "steps": [
+        "26-sif-guard"
+      ]
+    },
+    {
+      "id": "ring-145",
+      "group": "Rings",
+      "name": "East Wood Grain Ring",
+      "steps": [
+        "26-sif-stock"
+      ]
+    },
+    {
+      "id": "ring-142",
+      "group": "Rings",
+      "name": "Ring of the Evil Eye",
+      "steps": [
+        "06-darkroot-astora"
+      ]
+    },
+    {
+      "id": "ring-138",
+      "group": "Rings",
+      "name": "Covenant of Artorias",
+      "steps": [
+        "26-sif-sif"
+      ]
+    },
+    {
+      "id": "rare-306000",
+      "group": "Rare weapons",
+      "name": "Stone Greatsword",
+      "steps": [
+        "26-sif-stock"
+      ]
+    },
+    {
+      "id": "embers-very-large-ember",
+      "group": "Embers",
+      "name": "Very Large Ember",
+      "steps": [
+        "27-new-londo-ember"
+      ]
+    },
+    {
+      "id": "ring-159",
+      "group": "Rings",
+      "name": "Onyx Abyss Ring",
+      "steps": [
+        "27-new-londo-ring"
+      ]
+    },
+    {
+      "id": "spell-3600",
+      "group": "Sorceries",
+      "name": "Resist Curse",
+      "steps": [
+        "27-new-londo-ingward"
+      ]
+    },
+    {
+      "id": "ring-162",
+      "group": "Rings",
+      "name": "Ring of the Cursed",
+      "steps": [
+        "27-new-londo-ingward"
+      ]
+    },
+    {
+      "id": "unique-items-dark-estus-flask",
+      "group": "Unique items",
+      "name": "Dark Estus Flask",
+      "steps": [
+        "27-new-londo-flask"
+      ]
+    },
+    {
+      "id": "rare-1507000",
+      "group": "Rare weapons",
+      "name": "Greatshield of Artorias",
+      "steps": [
+        "28-dark-sun-forge"
+      ]
+    },
+    {
+      "id": "bosses-remembrance-trio-dream",
+      "group": "Bosses",
+      "name": "Remembrance trio (dream)",
+      "steps": [
+        "28-dark-sun-trio"
+      ]
+    },
+    {
+      "id": "bosses-prince-of-illusions-dream",
+      "group": "Bosses",
+      "name": "Prince of Illusions (dream)",
+      "steps": [
+        "28-dark-sun-prince"
+      ]
+    },
+    {
+      "id": "bosses-dark-sun-gwyndolin",
+      "group": "Bosses",
+      "name": "Dark Sun Gwyndolin",
+      "steps": [
+        "28-dark-sun-gwyndolin"
+      ]
+    },
+    {
+      "id": "spell-5900",
+      "group": "Miracles",
+      "name": "Sunlight Blade",
+      "steps": [
+        "28-dark-sun-chest"
+      ]
+    },
+    {
+      "id": "rare-1205000",
+      "group": "Rare weapons",
+      "name": "Darkmoon Bow",
+      "steps": [
+        "28-dark-sun-forge"
+      ]
+    },
+    {
+      "id": "bosses-four-kings",
+      "group": "Bosses",
+      "name": "Four Kings",
+      "steps": [
+        "29-four-kings-boss"
+      ]
+    },
+    {
+      "id": "unique-items-new-londo-reaver",
+      "group": "Unique items",
+      "name": "New Londo Reaver",
+      "steps": [
+        "29-four-kings-visit"
+      ]
+    },
+    {
+      "id": "rare-904000",
+      "group": "Rare weapons",
+      "name": "Dark Hand",
+      "steps": [
+        "29-four-kings-darkwraith"
+      ]
+    },
+    {
+      "id": "bosses-pinwheel",
+      "group": "Bosses",
+      "name": "Pinwheel",
+      "steps": [
+        "30-catacombs-pinwheel"
+      ]
+    },
+    {
+      "id": "rare-453000",
+      "group": "Rare weapons",
+      "name": "Gravelord Sword",
+      "steps": [
+        "30-catacombs-join"
+      ]
+    },
+    {
+      "id": "spell-5100",
+      "group": "Miracles",
+      "name": "Gravelord Sword Dance",
+      "steps": [
+        "30-catacombs-join"
+      ]
+    },
+    {
+      "id": "spell-5110",
+      "group": "Miracles",
+      "name": "Gravelord Greatsword Dance",
+      "steps": [
+        "30-catacombs-offer"
+      ]
+    },
+    {
+      "id": "ring-101",
+      "group": "Rings",
+      "name": "Red Tearstone Ring",
+      "steps": [
+        "30-catacombs-red-tearstone"
+      ]
+    },
+    {
+      "id": "ring-151",
+      "group": "Rings",
+      "name": "Red-Blossom Ring",
+      "steps": [
+        "30-catacombs-spiral"
+      ]
+    },
+    {
+      "id": "spell-5310",
+      "group": "Miracles",
+      "name": "Wrath of the Gods",
+      "steps": [
+        "30-catacombs-wrath"
+      ]
+    },
+    {
+      "id": "quests-rheas-story",
+      "group": "Quests",
+      "name": "Rhea's story",
+      "steps": [
+        "31-tomb-rhea"
+      ]
+    },
+    {
+      "id": "spell-5040",
+      "group": "Miracles",
+      "name": "Replenishment",
+      "steps": [
+        "31-tomb-rescue"
+      ]
+    },
+    {
+      "id": "spell-5010",
+      "group": "Miracles",
+      "name": "Great Heal",
+      "steps": [
+        "31-tomb-rhea"
+      ]
+    },
+    {
+      "id": "spell-5600",
+      "group": "Miracles",
+      "name": "Magic Barrier",
+      "steps": [
+        "31-tomb-rhea"
+      ]
+    },
+    {
+      "id": "rare-851000",
+      "group": "Rare weapons",
+      "name": "Grant",
+      "steps": [
+        "31-tomb-leeroy"
+      ]
+    },
+    {
+      "id": "rare-9001000",
+      "group": "Rare weapons",
+      "name": "Sanctus",
+      "steps": [
+        "31-tomb-leeroy"
+      ]
+    },
+    {
+      "id": "rare-9000000",
+      "group": "Rare weapons",
+      "name": "Effigy Shield",
+      "steps": [
+        "31-tomb-knight"
+      ]
+    },
+    {
+      "id": "rare-9002000",
+      "group": "Rare weapons",
+      "name": "Bloodshield",
+      "steps": [
+        "31-tomb-bloodshield"
+      ]
+    },
+    {
+      "id": "embers-large-divine-ember",
+      "group": "Embers",
+      "name": "Large Divine Ember",
+      "steps": [
+        "31-tomb-ember"
+      ]
+    },
+    {
+      "id": "ring-106",
+      "group": "Rings",
+      "name": "Thunder Stoneplate Ring",
+      "steps": [
+        "31-tomb-thunder"
+      ]
+    },
+    {
+      "id": "ring-154",
+      "group": "Rings",
+      "name": "Red-blue Tearstone Ring",
+      "steps": [
+        "31-tomb-pit-ring"
+      ]
+    },
+    {
+      "id": "spell-5950",
+      "group": "Miracles",
+      "name": "Time Distortion",
+      "steps": [
+        "31-tomb-time"
+      ]
+    },
+    {
+      "id": "quests-dusks-story",
+      "group": "Quests",
+      "name": "Dusk's story",
+      "steps": [
+        "32-oolacile-dusk"
+      ]
+    },
+    {
+      "id": "bosses-sanctuary-guardian",
+      "group": "Bosses",
+      "name": "Sanctuary Guardian",
+      "steps": [
+        "32-oolacile-guardian"
+      ]
+    },
+    {
+      "id": "spell-3400",
+      "group": "Sorceries",
+      "name": "Hidden Weapon",
+      "steps": [
+        "32-oolacile-dusk"
+      ]
+    },
+    {
+      "id": "spell-3410",
+      "group": "Sorceries",
+      "name": "Hidden Body",
+      "steps": [
+        "32-oolacile-dusk"
+      ]
+    },
+    {
+      "id": "spell-3500",
+      "group": "Sorceries",
+      "name": "Cast Light",
+      "steps": [
+        "32-oolacile-dusk"
+      ]
+    },
+    {
+      "id": "spell-3530",
+      "group": "Sorceries",
+      "name": "Repair",
+      "steps": [
+        "32-oolacile-dusk"
+      ]
+    },
+    {
+      "id": "spell-3550",
+      "group": "Sorceries",
+      "name": "Chameleon",
+      "steps": [
+        "32-oolacile-dusk"
+      ]
+    },
+    {
+      "id": "ring-116",
+      "group": "Rings",
+      "name": "Dusk Crown Ring",
+      "steps": [
+        "32-oolacile-hydra"
+      ]
+    },
+    {
+      "id": "bosses-knight-artorias",
+      "group": "Bosses",
+      "name": "Knight Artorias",
+      "steps": [
+        "33-artorias-boss"
+      ]
+    },
+    {
+      "id": "ring-155",
+      "group": "Rings",
+      "name": "Ring of Ignorance",
+      "steps": [
+        "33-artorias-ring"
+      ]
+    },
+    {
+      "id": "spell-4530",
+      "group": "Pyromancies",
+      "name": "Black Flame",
+      "steps": [
+        "33-artorias-pool"
+      ]
+    },
+    {
+      "id": "spell-3720",
+      "group": "Sorceries",
+      "name": "Dark Bead",
+      "steps": [
+        "34-township-mimic"
+      ]
+    },
+    {
+      "id": "spell-5990",
+      "group": "Sorceries",
+      "name": "Weight of the Void",
+      "steps": [
+        "34-township-weight"
+      ]
+    },
+    {
+      "id": "spell-3710",
+      "group": "Sorceries",
+      "name": "Poverty",
+      "steps": [
+        "34-township-poverty"
+      ]
+    },
+    {
+      "id": "bosses-manus",
+      "group": "Bosses",
+      "name": "Manus",
+      "steps": [
+        "35-manus-boss"
+      ]
+    },
+    {
+      "id": "spell-3740",
+      "group": "Sorceries",
+      "name": "Pursuers",
+      "steps": [
+        "35-manus-boss"
+      ]
+    },
+    {
+      "id": "spell-3730",
+      "group": "Pyromancies",
+      "name": "Suffocate",
+      "steps": [
+        "35-manus-suffocate"
+      ]
+    },
+    {
+      "id": "bosses-black-dragon-kalameet",
+      "group": "Bosses",
+      "name": "Black Dragon Kalameet",
+      "steps": [
+        "36-kalameet-boss"
+      ]
+    },
+    {
+      "id": "ring-150",
+      "group": "Rings",
+      "name": "Calamity Ring",
+      "steps": [
+        "36-kalameet-boss"
+      ]
+    },
+    {
+      "id": "spell-6080",
+      "group": "Pyromancies",
+      "name": "Searing Flux",
+      "steps": [
+        "36-kalameet-boss"
+      ]
+    },
+    {
+      "id": "bosses-primeval-man-and-consumed-abysswalker-dream",
+      "group": "Bosses",
+      "name": "Primeval Man and Consumed Abysswalker (dream)",
+      "steps": [
+        "37-dream-manus-fight"
+      ]
+    },
+    {
+      "id": "ring-108",
+      "group": "Rings",
+      "name": "Speckled Stoneplate Ring",
+      "steps": [
+        "68-r3-sens-siegmeyer"
+      ]
+    },
+    {
+      "id": "embers-crystal-ember",
+      "group": "Embers",
+      "name": "Crystal Ember",
+      "steps": [
+        "39-archives-extra-key"
+      ]
+    },
+    {
+      "id": "embers-large-magic-ember",
+      "group": "Embers",
+      "name": "Large Magic Ember",
+      "steps": [
+        "41-nito-ember"
+      ]
+    },
+    {
+      "id": "rare-1004000",
+      "group": "Rare weapons",
+      "name": "Channeler's Trident",
+      "steps": [
+        "39-archives-trident"
+      ]
+    },
+    {
+      "id": "spell-3310",
+      "group": "Sorceries",
+      "name": "Strong Magic Shield",
+      "steps": [
+        "40-seath-garden"
+      ]
+    },
+    {
+      "id": "spell-5030",
+      "group": "Miracles",
+      "name": "Soothing Sunlight",
+      "steps": [
+        "39-archives-crying"
+      ]
+    },
+    {
+      "id": "spell-5050",
+      "group": "Miracles",
+      "name": "Bountiful Sunlight",
+      "steps": [
+        "39-archives-crying"
+      ]
+    },
+    {
+      "id": "ring-114",
+      "group": "Rings",
+      "name": "White Seance Ring",
+      "steps": [
+        "39-archives-seance"
+      ]
+    },
+    {
+      "id": "ring-153",
+      "group": "Rings",
+      "name": "Fragile Crystal Ring",
+      "steps": [
+        "40-seath-garden"
+      ]
+    },
+    {
+      "id": "bosses-grisial-of-zena",
+      "group": "Bosses",
+      "name": "Grisial of Zena",
+      "steps": [
+        "40-seath-grisial"
+      ]
+    },
+    {
+      "id": "bosses-seath",
+      "group": "Bosses",
+      "name": "Seath",
+      "steps": [
+        "40-seath-boss"
+      ]
+    },
+    {
+      "id": "rare-309000",
+      "group": "Rare weapons",
+      "name": "Moonlight Greatsword",
+      "steps": [
+        "40-seath-boss"
+      ]
+    },
+    {
+      "id": "spell-3050",
+      "group": "Sorceries",
+      "name": "Homing Crystal Soulmass",
+      "steps": [
+        "41-nito-logan-shop"
+      ]
+    },
+    {
+      "id": "spell-3070",
+      "group": "Sorceries",
+      "name": "Crystal Soul Spear",
+      "steps": [
+        "41-nito-logan-shop"
+      ]
+    },
+    {
+      "id": "spell-3120",
+      "group": "Sorceries",
+      "name": "Crystal Magic Weapon",
+      "steps": [
+        "41-nito-logan-shop"
+      ]
+    },
+    {
+      "id": "bosses-gravelord-nito",
+      "group": "Bosses",
+      "name": "Gravelord Nito",
+      "steps": [
+        "41-nito-boss"
+      ]
+    },
+    {
+      "id": "spell-5970",
+      "group": "Miracles",
+      "name": "Death's Feast",
+      "steps": [
+        "41-nito-cavern"
+      ]
+    },
+    {
+      "id": "rare-702000",
+      "group": "Rare weapons",
+      "name": "Crescent Axe",
+      "steps": [
+        "41-nito-patches"
+      ]
+    },
+    {
+      "id": "bosses-demon-firesage",
+      "group": "Bosses",
+      "name": "Demon Firesage",
+      "steps": [
+        "42-demon-ruins-firesage"
+      ]
+    },
+    {
+      "id": "bosses-centipede-demon",
+      "group": "Bosses",
+      "name": "Centipede Demon",
+      "steps": [
+        "42-demon-ruins-centipede"
+      ]
+    },
+    {
+      "id": "ring-139",
+      "group": "Rings",
+      "name": "Orange Charred Ring",
+      "steps": [
+        "42-demon-ruins-centipede"
+      ]
+    },
+    {
+      "id": "ring-157",
+      "group": "Rings",
+      "name": "Soulfire Ring",
+      "steps": [
+        "42-demon-ruins-soulfire"
+      ]
+    },
+    {
+      "id": "ring-137",
+      "group": "Rings",
+      "name": "Old Witch's Ring",
+      "steps": [
+        "42-demon-ruins-witch"
+      ]
+    },
+    {
+      "id": "embers-large-flame-ember",
+      "group": "Embers",
+      "name": "Large Flame Ember",
+      "steps": [
+        "42-demon-ruins-large-ember"
+      ]
+    },
+    {
+      "id": "embers-chaos-flame-ember",
+      "group": "Embers",
+      "name": "Chaos Flame Ember",
+      "steps": [
+        "42-demon-ruins-chaos-ember"
+      ]
+    },
+    {
+      "id": "spell-5930",
+      "group": "Pyromancies",
+      "name": "Ire of Flames",
+      "steps": [
+        "42-demon-ruins-enter"
+      ]
+    },
+    {
+      "id": "spell-4510",
+      "group": "Pyromancies",
+      "name": "Chaos Storm",
+      "steps": [
+        "42-demon-ruins-humanity"
+      ]
+    },
+    {
+      "id": "bosses-bed-of-chaos",
+      "group": "Bosses",
+      "name": "Bed of Chaos",
+      "steps": [
+        "43-izalith-bed"
+      ]
+    },
+    {
+      "id": "quests-solaires-story",
+      "group": "Quests",
+      "name": "Solaire's story",
+      "steps": [
+        "43-izalith-solaire"
+      ]
+    },
+    {
+      "id": "spell-4520",
+      "group": "Pyromancies",
+      "name": "Chaos Fire Whip",
+      "steps": [
+        "43-izalith-whip"
+      ]
+    },
+    {
+      "id": "spell-4040",
+      "group": "Pyromancies",
+      "name": "Fire Tempest",
+      "steps": [
+        "44-ash-lake-2-quelana"
+      ]
+    },
+    {
+      "id": "spell-6010",
+      "group": "Pyromancies",
+      "name": "Bursting Fire",
+      "steps": [
+        "43-izalith-city"
+      ]
+    },
+    {
+      "id": "spell-6060",
+      "group": "Pyromancies",
+      "name": "Meltdown",
+      "steps": [
+        "43-izalith-bed"
+      ]
+    },
+    {
+      "id": "rare-1105000",
+      "group": "Rare weapons",
+      "name": "Black Knight Halberd",
+      "steps": [
+        "43-izalith-halberd"
+      ]
+    },
+    {
+      "id": "quests-siegmeyers-story",
+      "group": "Quests",
+      "name": "Siegmeyer's story",
+      "steps": [
+        "44-ash-lake-2-siegmeyer"
+      ]
+    },
+    {
+      "id": "rare-854000",
+      "group": "Rare weapons",
+      "name": "Dragon Tooth",
+      "steps": [
+        "44-ash-lake-2-havel"
+      ]
+    },
+    {
+      "id": "rare-1505000",
+      "group": "Rare weapons",
+      "name": "Havel's Greatshield",
+      "steps": [
+        "44-ash-lake-2-havel"
+      ]
+    },
+    {
+      "id": "unique-items-dragon-torso-stone",
+      "group": "Unique items",
+      "name": "Dragon Torso Stone",
+      "steps": [
+        "44-ash-lake-2-blood"
+      ]
+    },
+    {
+      "id": "rare-311000",
+      "group": "Rare weapons",
+      "name": "Cursed Greatsword of Artorias",
+      "steps": [
+        "46-smithing-1-cursed-sword"
+      ]
+    },
+    {
+      "id": "spell-5510",
+      "group": "Miracles",
+      "name": "Great Lightning Spear",
+      "steps": [
+        "48-collections-medals"
+      ]
+    },
+    {
+      "id": "spell-3700",
+      "group": "Sorceries",
+      "name": "White Dragon Breath",
+      "steps": [
+        "48-collections-logan-end"
+      ]
+    },
+    {
+      "id": "unique-items-ember-of-valor",
+      "group": "Unique items",
+      "name": "Ember of Valor",
+      "steps": [
+        "44-ash-lake-2-knights"
+      ]
+    },
+    {
+      "id": "quests-logans-story",
+      "group": "Quests",
+      "name": "Logan's story",
+      "steps": [
+        "48-collections-logan-end"
+      ]
+    },
+    {
+      "id": "rare-310000",
+      "group": "Rare weapons",
+      "name": "Black Knight Sword",
+      "steps": [
+        "45-kiln-farm-knights"
+      ]
+    },
+    {
+      "id": "rare-355000",
+      "group": "Rare weapons",
+      "name": "Black Knight Greatsword",
+      "steps": [
+        "45-kiln-farm-knights"
+      ]
+    },
+    {
+      "id": "rare-753000",
+      "group": "Rare weapons",
+      "name": "Black Knight Greataxe",
+      "steps": [
+        "45-kiln-farm-knights"
+      ]
+    },
+    {
+      "id": "rare-1474000",
+      "group": "Rare weapons",
+      "name": "Black Knight Shield",
+      "steps": [
+        "45-kiln-farm-knights"
+      ]
+    },
+    {
+      "id": "bosses-gwyn",
+      "group": "Bosses",
+      "name": "Gwyn",
+      "steps": [
+        "49-gwyn-boss"
+      ]
+    },
+    {
+      "id": "quests-oscar-at-the-kiln",
+      "group": "Quests",
+      "name": "Oscar at the Kiln",
+      "steps": [
+        "49-gwyn-oscar"
+      ]
+    },
+    {
+      "id": "bosses-gwyns-four-stage-dream",
+      "group": "Bosses",
+      "name": "Gwyn's four-stage dream",
+      "steps": [
+        "50-dream-gwyn-boss"
+      ]
+    },
+    {
+      "id": "spell-5520",
+      "group": "Miracles",
+      "name": "Sunlight Spear",
+      "steps": [
+        "50-dream-gwyn-spear"
+      ]
+    },
+    {
+      "id": "ring-173",
+      "group": "Rings",
+      "name": "Bloodbite Ring+1",
+      "steps": [
+        "51-r2-bell-gargoyles"
+      ]
+    },
+    {
+      "id": "spell-6100",
+      "group": "Sorceries",
+      "name": "Moonlight Cascade",
+      "steps": [
+        "52-r2-darkroot-butterfly"
+      ]
+    },
+    {
+      "id": "ring-164",
+      "group": "Rings",
+      "name": "Life Ring+1",
+      "steps": [
+        "52-r2-darkroot-oscar-again"
+      ]
+    },
+    {
+      "id": "ring-175",
+      "group": "Rings",
+      "name": "Cursebite Ring+1",
+      "steps": [
+        "53-r2-depths-rat"
+      ]
+    },
+    {
+      "id": "ring-176",
+      "group": "Rings",
+      "name": "Covetous Silver Serpent Ring+1",
+      "steps": [
+        "53-r2-depths-silver"
+      ]
+    },
+    {
+      "id": "ring-174",
+      "group": "Rings",
+      "name": "Poisonbite Ring+1",
+      "steps": [
+        "53-r2-depths-poisonbite"
+      ]
+    },
+    {
+      "id": "spell-6220",
+      "group": "Miracles",
+      "name": "Endless Lightning Spear",
+      "steps": [
+        "54-r2-fire-spear"
+      ]
+    },
+    {
+      "id": "spell-6210",
+      "group": "Pyromancies",
+      "name": "Endless Fireball",
+      "steps": [
+        "54-r2-fire-quelana"
+      ]
+    },
+    {
+      "id": "spell-6150",
+      "group": "Pyromancies",
+      "name": "Chaos Combustion",
+      "steps": [
+        "54-r2-fire-ceaseless"
+      ]
+    },
+    {
+      "id": "spell-6200",
+      "group": "Sorceries",
+      "name": "Endless Arrow",
+      "steps": [
+        "55-r2-sens-arrow"
+      ]
+    },
+    {
+      "id": "ring-170",
+      "group": "Rings",
+      "name": "Ring of Steel Protection+1",
+      "steps": [
+        "55-r2-sens-steel"
+      ]
+    },
+    {
+      "id": "rare-1411000",
+      "group": "Rare weapons",
+      "name": "Crystal Ring Shield",
+      "steps": [
+        "56-r2-anor-londo-forge"
+      ]
+    },
+    {
+      "id": "rare-307000",
+      "group": "Rare weapons",
+      "name": "Greatsword of Artorias",
+      "steps": [
+        "56-r2-anor-londo-forge"
+      ]
+    },
+    {
+      "id": "rare-503000",
+      "group": "Rare weapons",
+      "name": "Chaos Blade",
+      "steps": [
+        "56-r2-anor-londo-forge"
+      ]
+    },
+    {
+      "id": "rare-903000",
+      "group": "Rare weapons",
+      "name": "Dragon Bone Fist",
+      "steps": [
+        "56-r2-anor-londo-forge"
+      ]
+    },
+    {
+      "id": "bosses-ornstein-and-smough-ornstein-last",
+      "group": "Bosses",
+      "name": "Ornstein and Smough (Ornstein last)",
+      "steps": [
+        "56-r2-anor-londo-pair"
+      ]
+    },
+    {
+      "id": "ring-144",
+      "group": "Rings",
+      "name": "Leo Ring",
+      "steps": [
+        "56-r2-anor-londo-pair"
+      ]
+    },
+    {
+      "id": "spell-6090",
+      "group": "Miracles",
+      "name": "Homing Bolt",
+      "steps": [
+        "56-r2-anor-londo-pair"
+      ]
+    },
+    {
+      "id": "rare-1051000",
+      "group": "Rare weapons",
+      "name": "Dragonslayer Spear",
+      "steps": [
+        "56-r2-anor-londo-forge"
+      ]
+    },
+    {
+      "id": "spell-6130",
+      "group": "Sorceries",
+      "name": "Fairy Dust",
+      "steps": [
+        "57-r2-painted-priscilla"
+      ]
+    },
+    {
+      "id": "spell-6170",
+      "group": "Sorceries",
+      "name": "Dark Hail",
+      "steps": [
+        "59-r2-oolacile-2-manus"
+      ]
+    },
+    {
+      "id": "spell-6180",
+      "group": "Pyromancies",
+      "name": "Black Dragon's Tempest",
+      "steps": [
+        "59-r2-oolacile-2-kalameet"
+      ]
+    },
+    {
+      "id": "spell-6160",
+      "group": "Miracles",
+      "name": "Gravelord's Flame",
+      "steps": [
+        "60-r2-tomb-pinwheel"
+      ]
+    },
+    {
+      "id": "ring-179",
+      "group": "Rings",
+      "name": "White Seance Ring+1",
+      "steps": [
+        "60-r2-tomb-ring"
+      ]
+    },
+    {
+      "id": "ring-167",
+      "group": "Rings",
+      "name": "Chloranthy Ring+1",
+      "steps": [
+        "60-r2-tomb-taron"
+      ]
+    },
+    {
+      "id": "spell-6230",
+      "group": "Sorceries",
+      "name": "Moonlight Soulmass",
+      "steps": [
+        "61-r2-kings-gwyndolin"
+      ]
+    },
+    {
+      "id": "rare-1304000",
+      "group": "Rare weapons",
+      "name": "Tin Darkmoon Catalyst",
+      "steps": [
+        "61-r2-kings-forge"
+      ]
+    },
+    {
+      "id": "spell-6120",
+      "group": "Sorceries",
+      "name": "King's Wrath",
+      "steps": [
+        "61-r2-kings-boss"
+      ]
+    },
+    {
+      "id": "spell-6190",
+      "group": "Sorceries",
+      "name": "Crystalline Outburst",
+      "steps": [
+        "62-r2-seath-boss"
+      ]
+    },
+    {
+      "id": "bosses-firesages-salaman-and-carmina",
+      "group": "Bosses",
+      "name": "Firesages Salaman and Carmina",
+      "steps": [
+        "63-r2-izalith-sisters"
+      ]
+    },
+    {
+      "id": "rare-314000",
+      "group": "Rare weapons",
+      "name": "Great Lord Greatsword",
+      "steps": [
+        "65-r2-end-forge"
+      ]
+    },
+    {
+      "id": "ring-171",
+      "group": "Rings",
+      "name": "Ring of Steel Protection+2",
+      "steps": [
+        "66-r3-bell-steel-ring"
+      ]
+    },
+    {
+      "id": "ring-168",
+      "group": "Rings",
+      "name": "Chloranthy Ring+2",
+      "steps": [
+        "67-r3-lake-basin"
+      ]
+    },
+    {
+      "id": "bosses-voracious-executioner-smough",
+      "group": "Bosses",
+      "name": "Voracious Executioner Smough",
+      "steps": [
+        "69-r3-dark-city-smough"
+      ]
+    },
+    {
+      "id": "ring-165",
+      "group": "Rings",
+      "name": "Life Ring+2",
+      "steps": [
+        "70-r3-painted-ring"
+      ]
+    },
+    {
+      "id": "ring-177",
+      "group": "Rings",
+      "name": "Covetous Silver Serpent Ring+2",
+      "steps": [
+        "71-r3-oolacile-ring"
+      ]
+    },
+    {
+      "id": "ring-180",
+      "group": "Rings",
+      "name": "White Seance Ring+2",
+      "steps": [
+        "72-r3-archives-ring"
+      ]
+    },
+    {
+      "id": "unique-items-caithas-reward",
+      "group": "Unique items",
+      "name": "Caitha's reward",
+      "steps": [
+        "76-r3-gwyn-ending"
+      ]
+    },
+    {
+      "id": "ring-166",
+      "group": "Rings",
+      "name": "Life Ring+3",
+      "steps": [
+        "77-r4-rings-first"
+      ]
+    },
+    {
+      "id": "ring-169",
+      "group": "Rings",
+      "name": "Chloranthy Ring+3",
+      "steps": [
+        "77-r4-rings-rest"
+      ]
+    },
+    {
+      "id": "ring-172",
+      "group": "Rings",
+      "name": "Ring of Steel Protection+3",
+      "steps": [
+        "77-r4-rings-rest"
+      ]
+    },
+    {
+      "id": "ring-178",
+      "group": "Rings",
+      "name": "Covetous Silver Serpent Ring+3",
+      "steps": [
+        "77-r4-rings-first"
+      ]
+    },
+    {
+      "id": "ring-181",
+      "group": "Rings",
+      "name": "White Seance Ring+3",
+      "steps": [
+        "77-r4-rings-rest"
+      ]
+    }
+  ]
+}
