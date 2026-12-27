@@ -18,7 +18,7 @@ Original summary, Stage 2, 2026-12-26, stages agent. Written from the private li
 
 ## Main path at a glance
 
-- **ST-001 (M)** Order: Ordon (3 days) -> Twilight prison, Zelda, Ordon sword and shield -> Faron Twilight -> Forest Temple -> Eldin Twilight -> Iron Boots -> Goron Mines -> King Bulblin and Colin -> Lanayru Twilight -> wagon escort, Zora Armor -> Lakebed Temple -> Master Sword -> Gerudo Desert -> Arbiter's Grounds -> Snowpeak -> Snowpeak Ruins -> Sacred Grove again -> Temple of Time -> Ilia's memory, Hidden Village, Sky Book -> City in the Sky -> Palace of Twilight -> Hyrule Castle -> Ganondorf. [S001 chapter order; S003 s1-s26; S002 page order; S004 route chapter order]
+- **ST-001 (M)** Order: Ordon (3 days) -> Twilight prison, Zelda, Ordon sword and shield -> Faron Twilight -> Forest Temple -> Eldin Twilight -> Iron Boots -> King Bulblin and Colin -> Death Mountain -> Goron Mines -> Lanayru Twilight -> wagon escort, Zora Armor -> Lakebed Temple -> Master Sword -> Gerudo Desert -> Arbiter's Grounds -> Snowpeak -> Snowpeak Ruins -> Sacred Grove again -> Temple of Time -> Ilia's memory, Hidden Village, Sky Book -> City in the Sky -> Palace of Twilight -> Hyrule Castle -> Ganondorf. [S001 chapter order; S003 s1-s26; S002 page order; S004 route chapter order]
 - **ST-002 (M)** Story-forced items: Wooden Sword (lost on day 3), Ordon Sword and Shield, Hero's Clothes, Gale Boomerang, Iron Boots, Hero's Bow, bombs, Zora Armor, Water Bombs, Clawshot, Master Sword and Shadow Crystal, Auru's Memo, Spinner, Ashei's Sketch, Coral Earring, Ball and Chain, Dominion Rod, Horse Call, Ancient Sky Book, Double Clawshots. [S001; S003 s4-s23; S004 route chapters]
 - **ST-003 (M)** Areas that close or change: see `missables.md`. The final battle sequence is the only point of no return found, and the game hands back a save from before it. [S001 hyrule-castle-and-ganondorf-battle; S004 castle (no free post-game)]
 
@@ -79,7 +79,7 @@ Original summary, Stage 2, 2026-12-26, stages agent. Written from the private li
 
 ## 8. King Bulblin, Kakariko shops, side collectibles
 
-- **ST-080 (M)** King Bulblin carries off Colin: chase on Epona, then joust him off the Bridge of Eldin. [S001 twilight-kakariko-village; S003 s11; S002 death-mountain; S004 kakariko]
+- **ST-080 (M)** King Bulblin carries off Colin: chase on Epona, then joust him off the Bridge of Eldin. Happens as Link rides back into Kakariko with the Iron Boots, before the Death Mountain climb (Stage 4 correction: S001 death-mountain, S002 death-mountain and S004 kakariko-village-and-eldin-province all put it before the mines; ST-001 had it after.) [S001 twilight-kakariko-village; S003 s11; S002 death-mountain; S004 kakariko]
 - **ST-081 (M)** Malo Mart and Barnes' bomb shop open. Bombs are needed to clear the rocks toward Lanayru. S001: bomb bag with 30 bombs 120 Rupees. [S001 twilight-lanayru-province; S003 s11-s12; S004 kakariko, zora-domain (Bomb Bag 1, 120)]
 - **ST-082 (O)** Hylian Shield 200 (the wooden shield burns). Talo's archery game gives Heart Piece #16 and unlocks the Hawkeye (100). [S001 twilight-lanayru-province; S003 s11; S002 death-mountain (shield); S004 kakariko]
 - **ST-083 (O)** Heart Pieces #8, #10, #17, #18, #20; HD stamp Hylian O (Kakariko Gorge cavern); Female/Male Grasshopper, Male/Female Phasmid; Yellow Chu Jelly. [S001 twilight-lanayru-province checklist; S004 zora-domain, stamps, bugs (hearts, stamp O, grasshoppers, stick insects; not the jelly)]
