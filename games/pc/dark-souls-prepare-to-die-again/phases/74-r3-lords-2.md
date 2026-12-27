@@ -8,7 +8,7 @@ est: 55m
 
 Still optional. You go down through the Catacombs to the lord at the very bottom.
 
-::area[The Catacombs]{ends="Optional: Beat :spoiler[Pinwheel]"}
+::area[The Catacombs]{ends="Optional: Beat Pinwheel"}
 
 :::step{#74-r3-lords-2-catacombs kind=story priority=optional est=15m at="From Firelink's graveyard to the bottom of the pit" ifSkipped="Your third run stays unfinished. You miss the contract's reward and the +3 rings of the fourth run. The main route is already complete."}
 ### Optional: Run down the Catacombs
@@ -43,7 +43,7 @@ Drink before you climb down, and bring your strongest quick weapon.
 Done when: it's dead.
 ::::
 
-::area[The dark tomb]{ends="Optional: Beat :spoiler[Gravelord Nito]"}
+::area[The dark tomb]{ends="Optional: Beat Gravelord Nito"}
 
 :::step{#74-r3-lords-2-tomb kind=story priority=optional est=20m at="Tomb of the Giants" ifSkipped="Your third run stays unfinished. You miss the contract's reward and the +3 rings of the fourth run. The main route is already complete."}
 ### Optional: Walk through the dark

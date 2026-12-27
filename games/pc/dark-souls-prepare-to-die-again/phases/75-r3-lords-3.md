@@ -8,7 +8,7 @@ est: 80m
 
 The last Lord Soul lies behind the lava. Four fights stand on the road to it.
 
-::area[The demon ruins]{ends="Optional: Beat :spoiler[Salaman and Carmina]"}
+::area[The demon ruins]{ends="Optional: Beat Salaman and Carmina"}
 
 ::::step{#75-r3-lords-3-ceaseless kind=boss priority=optional est=20m at="Below the second bell" learn="hb:06-hazards#what-to-wear-where" ifSkipped="Your third run stays unfinished. You miss the contract's reward and the +3 rings of the fourth run. The main route is already complete."}
 ### Optional: Beat :spoiler[Ceaseless Discharge]
@@ -70,7 +70,7 @@ Pick up the **Orange Charred Ring** that lies in the cavern. It was taken from y
 Done when: both are dead and you have the **Orange Charred Ring**.
 ::::
 
-::area[Lost Izalith]{ends="Optional: Beat the :spoiler[Bed of Chaos]"}
+::area[Lost Izalith]{ends="Optional: Beat the Bed of Chaos"}
 
 :::step{#75-r3-lords-3-izalith kind=story priority=optional est=15m at="From the lava lake to the last bonfire" ifSkipped="Your third run stays unfinished. You miss the contract's reward and the +3 rings of the fourth run. The main route is already complete."}
 ### Optional: Cross Lost Izalith

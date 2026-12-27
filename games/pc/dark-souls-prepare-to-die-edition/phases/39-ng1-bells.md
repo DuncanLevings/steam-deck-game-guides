@@ -33,7 +33,7 @@ Keep the **Soul of Gwyn**. It becomes a sword later in this run.
 Done when: you know your numbers.
 :::
 
-::area[The first bell]{ends="Beat the :spoiler[Bell Gargoyles] and ring the bell"}
+::area[The first bell]{ends="Beat the Bell Gargoyles and ring the bell"}
 
 ::::step{#39-ng1-bells-taurus kind=boss priority=required est=15m at="Undead Burg" requires="39-ng1-bells-asylum"}
 ### Beat the :spoiler[Taurus Demon]

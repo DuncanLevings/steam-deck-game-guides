@@ -25,7 +25,7 @@ If you're human, a knight may invade you in the city. Stay hollow to avoid him.
 Done when: you've rested at the foot of the great stairs.
 :::
 
-::area[The lights go out]{ends="Beat :spoiler[Dark Sun Gwyndolin]"}
+::area[The lights go out]{ends="Beat Dark Sun Gwyndolin"}
 
 ::::step{#69-r3-dark-city-gwyndolin kind=boss priority=required est=15m at="Behind the statue in the tomb, below the turning tower" missable="Kill him before the two guardians of the great hall, or you miss a boss."}
 ### Beat :spoiler[Dark Sun Gwyndolin]

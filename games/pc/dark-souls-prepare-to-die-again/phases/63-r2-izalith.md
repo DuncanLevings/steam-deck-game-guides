@@ -40,7 +40,7 @@ Done when: you've rested in the Demon Ruins.
 Done when: he's dead. Start the **lift** beyond him. It leads straight back to the bonfire of Quelaag's sister.
 ::::
 
-::area[The lava cavern]{ends="Beat the :spoiler[two sisters]"}
+::area[The lava cavern]{ends="Beat the two sisters"}
 
 ::::step{#63-r2-izalith-sisters kind=boss priority=required est=18m collects="bosses-firesages-salaman-and-carmina" at="Root below the bottom bonfire"}
 ### Beat the :spoiler[two sisters]

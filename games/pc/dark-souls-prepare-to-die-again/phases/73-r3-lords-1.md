@@ -8,7 +8,7 @@ est: 85m
 
 This phase is optional, like everything after it. To finish the run you need four great souls, and two of them are close to where you stopped. Save every soul you earn from here on.
 
-::area[The white dragon]{ends="Optional: Beat :spoiler[Seath the Scaleless]"}
+::area[The white dragon]{ends="Optional: Beat Seath the Scaleless"}
 
 :::step{#73-r3-lords-1-prison kind=story priority=optional est=25m at="From the Archives bonfire to the garden" ifSkipped="Your third run stays unfinished. You miss the contract's reward and the +3 rings of the fourth run. The main route is already complete."}
 ### Optional: Escape the Archives prison
@@ -55,7 +55,7 @@ Use **fire or lightning**. Magic hardly hurts it. Wear what resists **curse** an
 Done when: it's dead and you're back at Firelink.
 ::::
 
-::area[The drowned city]{ends="Optional: Beat :spoiler[the Four Kings]"}
+::area[The drowned city]{ends="Optional: Beat the Four Kings"}
 
 :::step{#73-r3-lords-1-abyss kind=prep priority=optional est=3m at="Firelink Shrine" ifSkipped="Your third run stays unfinished. You miss the contract's reward and the +3 rings of the fourth run. The main route is already complete."}
 ### Optional: Pack something against the Abyss

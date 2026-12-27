@@ -32,7 +32,7 @@ You need the **Broken Pendant**. It lies in a chest in the garden clearing befor
 Done when: you've rested in the Sanctuary Garden.
 :::
 
-::area[The garden and the wood]{ends="Beat :spoiler[Knight Artorias]"}
+::area[The garden and the wood]{ends="Beat Knight Artorias"}
 
 ::::step{#71-r3-oolacile-guardian kind=boss priority=required est=12m at="The pond past the garden bonfire"}
 ### Beat the :spoiler[Sanctuary Guardian]

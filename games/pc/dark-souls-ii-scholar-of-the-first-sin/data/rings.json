@@ -1,0 +1,1067 @@
+{
+ "id": "rings",
+ "entries": [
+  {
+   "id": "ring-life-ring",
+   "name": "Life Ring",
+   "firstSeen": "03-forest-1",
+   "notes": "[Where it is on the route](step:03-forest-1-ballista)",
+   "effect": "More maximum health",
+   "from": "Chest in the Forest of Fallen Giants, or a starting gift",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-life-ring-plus-1",
+   "name": "Life Ring+1",
+   "firstSeen": "19-iron-keep-1",
+   "notes": "[Where it is on the route](step:19-iron-keep-1-life-ring)",
+   "effect": "More health than the plain ring",
+   "from": "Chest up a ladder, Iron Keep",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-life-ring-plus-2",
+   "name": "Life Ring+2",
+   "firstSeen": "34-amana",
+   "notes": "[Where it is on the route](step:34-amana-ogre-ring)",
+   "effect": "More health than +1",
+   "from": "Corpse in an ogre's cave, Shrine of Amana",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-life-ring-plus-3",
+   "name": "Life Ring+3",
+   "firstSeen": "46-brume-idols",
+   "notes": "[Where it is on the route](step:46-brume-idols-life)",
+   "effect": "More health than +2",
+   "from": "Chest in the upper part of Brume Tower",
+   "weight": 1.2
+  },
+  {
+   "id": "ring-chloranthy-ring",
+   "name": "Chloranthy Ring",
+   "firstSeen": "03-forest-1",
+   "notes": "[Where it is on the route](step:03-forest-1-ballista)",
+   "effect": "Stamina comes back faster",
+   "from": "Chest behind a lockstone wall, Forest of Fallen Giants",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-chloranthy-ring-plus-1",
+   "name": "Chloranthy Ring+1",
+   "firstSeen": "23-shaded-ruins",
+   "notes": "[Where it is on the route](step:23-shaded-ruins-rings)",
+   "effect": "Faster stamina recovery than the plain ring",
+   "from": "Chest up a ramp in the fog, Shaded Woods",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-chloranthy-ring-plus-2",
+   "name": "Chloranthy Ring+2",
+   "firstSeen": "63-r2-copse",
+   "notes": "[Where it is on the route](step:63-r2-copse-chariot)",
+   "effect": "Faster stamina recovery than +1",
+   "from": "Executioner's Chariot, from the second playthrough",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-royal-soldiers-ring",
+   "name": "Royal Soldier's Ring",
+   "firstSeen": "06-wharf",
+   "notes": "[Where it is on the route](step:06-wharf-branch)",
+   "effect": "You can carry more weight",
+   "from": "Chest in a cave, No-man's Wharf",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-royal-soldiers-ring-plus-1",
+   "name": "Royal Soldier's Ring+1",
+   "firstSeen": "32-castle-1",
+   "notes": "[Where it is on the route](step:32-castle-1-statue-hall)",
+   "effect": "Carry more than with the plain ring",
+   "from": "Soul-door room in Drangleic Castle",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-royal-soldiers-ring-plus-2",
+   "name": "Royal Soldier's Ring+2",
+   "firstSeen": "69-r2-crypt",
+   "notes": "[Where it is on the route](step:69-r2-crypt-velstadt)",
+   "effect": "Carry more than with +1",
+   "from": "Velstadt, from the second playthrough",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-first-dragon-ring",
+   "name": "First Dragon Ring",
+   "firstSeen": "83-champion-rings",
+   "notes": "[Where it is on the route](step:83-champion-rings-offer)",
+   "effect": "More health, stamina and carrying weight",
+   "from": "Company of Champions, second rank, 25 Awestones",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-second-dragon-ring",
+   "name": "Second Dragon Ring",
+   "firstSeen": "27-tseldora-2",
+   "notes": "[Where it is on the route](step:27-tseldora-2-tark)",
+   "effect": "The same three bonuses, stronger than the First",
+   "from": "Manscorpion Tark in Shaded Ruins, after Freja",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-third-dragon-ring",
+   "name": "Third Dragon Ring",
+   "firstSeen": "38-dragon-shrine",
+   "notes": "[Where it is on the route](step:38-dragon-shrine-ring)",
+   "effect": "The strongest of the three dragon rings",
+   "from": "Chest in the Dragon Shrine",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-steel-protection",
+   "name": "Ring of Steel Protection",
+   "firstSeen": "73-r3-coast",
+   "notes": "[Where it is on the route](step:73-r3-coast-ring)",
+   "effect": "Less damage from physical hits",
+   "from": "Saulden in Majula, once you have died 100 times",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-steel-protection-plus-1",
+   "name": "Ring of Steel Protection+1",
+   "firstSeen": "18-earthen-peak",
+   "notes": "[Where it is on the route](step:18-earthen-peak-lucatiel)",
+   "effect": "Stronger than the plain ring",
+   "from": "Lucatiel, at her third talk in Earthen Peak",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-ring-of-steel-protection-plus-2",
+   "name": "Ring of Steel Protection+2",
+   "firstSeen": "68-r2-castle",
+   "notes": "[Where it is on the route](step:68-r2-castle-mirror)",
+   "effect": "Stronger than +1",
+   "from": "Looking Glass Knight, from the second playthrough",
+   "weight": 2
+  },
+  {
+   "id": "ring-spell-quartz-ring",
+   "name": "Spell Quartz Ring",
+   "firstSeen": "08-town-1",
+   "notes": "[Where it is on the route](step:08-town-1-carhillion)",
+   "effect": "Less damage from magic",
+   "from": "Carhillion at No-man's Wharf, 2,000 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-spell-quartz-ring-plus-1",
+   "name": "Spell Quartz Ring+1",
+   "firstSeen": "18-earthen-peak",
+   "notes": "[Where it is on the route](step:18-earthen-peak-quartz)",
+   "effect": "Stronger than the plain ring",
+   "from": "Behind a false wall, Earthen Peak",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-spell-quartz-ring-plus-2",
+   "name": "Spell Quartz Ring+2",
+   "firstSeen": "33-castle-2",
+   "notes": "[Where it is on the route](step:33-castle-2-chest)",
+   "effect": "Stronger than +1",
+   "from": "Chest in King's Passage, Drangleic Castle",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-spell-quartz-ring-plus-3",
+   "name": "Spell Quartz Ring+3",
+   "firstSeen": "47-brume-2",
+   "notes": "[Where it is on the route](step:47-brume-2-rings)",
+   "effect": "Stronger than +2",
+   "from": "Round room in Brume Tower",
+   "weight": 1
+  },
+  {
+   "id": "ring-flame-quartz-ring",
+   "name": "Flame Quartz Ring",
+   "firstSeen": "24-rosabeth",
+   "notes": "[Where it is on the route](step:24-rosabeth-shop)",
+   "effect": "Less damage from fire",
+   "from": "Rosabeth in Majula, 2,000 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-flame-quartz-ring-plus-1",
+   "name": "Flame Quartz Ring+1",
+   "firstSeen": "21-town-2",
+   "notes": "[Where it is on the route](step:21-town-2-pit-loot)",
+   "effect": "Stronger than the plain ring",
+   "from": "Chest in the salamander pit, Forest of Fallen Giants",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-flame-quartz-ring-plus-2",
+   "name": "Flame Quartz Ring+2",
+   "firstSeen": "38-dragon-shrine",
+   "notes": "[Where it is on the route](step:38-dragon-shrine-dragons)",
+   "effect": "Stronger than +1",
+   "from": "One of the dragons in the Dragon Aerie",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-flame-quartz-ring-plus-3",
+   "name": "Flame Quartz Ring+3",
+   "firstSeen": "46-brume-1",
+   "notes": "[Where it is on the route](step:46-brume-1-furnace)",
+   "effect": "Stronger than +2",
+   "from": "Beside an Ashen Idol in Brume Tower",
+   "weight": 1
+  },
+  {
+   "id": "ring-thunder-quartz-ring",
+   "name": "Thunder Quartz Ring",
+   "firstSeen": "24-rosabeth",
+   "notes": "[Where it is on the route](step:24-rosabeth-shop)",
+   "effect": "Less damage from lightning",
+   "from": "Rosabeth in Majula, 2,000 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-thunder-quartz-ring-plus-1",
+   "name": "Thunder Quartz Ring+1",
+   "firstSeen": "20-iron-keep-2",
+   "notes": "[Where it is on the route](step:20-iron-keep-2-belfry)",
+   "effect": "Stronger than the plain ring",
+   "from": "Chest behind a lockstone door near Belfry Sol",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-thunder-quartz-ring-plus-2",
+   "name": "Thunder Quartz Ring+2",
+   "firstSeen": "42-borrowed-stats",
+   "notes": "[Where it is on the route](step:42-borrowed-stats-shop)",
+   "effect": "Stronger than +1",
+   "from": "Navlaan in Aldia's Keep, once freed, 8,400 souls",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-thunder-quartz-ring-plus-3",
+   "name": "Thunder Quartz Ring+3",
+   "firstSeen": "43-shulva-1",
+   "notes": "[Where it is on the route](step:43-shulva-1-thunder)",
+   "effect": "Stronger than +2",
+   "from": "On a platform raised by a switch, Shulva",
+   "weight": 1
+  },
+  {
+   "id": "ring-dark-quartz-ring",
+   "name": "Dark Quartz Ring",
+   "firstSeen": "24-rosabeth",
+   "notes": "[Where it is on the route](step:24-rosabeth-shop)",
+   "effect": "Less damage from dark",
+   "from": "Rosabeth in Majula, 2,000 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-dark-quartz-ring-plus-1",
+   "name": "Dark Quartz Ring+1",
+   "firstSeen": "27-tseldora-2",
+   "notes": "[Where it is on the route](step:27-tseldora-2-duke)",
+   "effect": "Stronger than the plain ring",
+   "from": "The hollow duke in Tseldora's library",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-dark-quartz-ring-plus-2",
+   "name": "Dark Quartz Ring+2",
+   "firstSeen": "36-captive",
+   "notes": "[Where it is on the route](step:36-captive-witches)",
+   "effect": "Stronger than +1",
+   "from": "Black-robed witches in the Undead Crypt, 2% drop",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-dark-quartz-ring-plus-3",
+   "name": "Dark Quartz Ring+3",
+   "firstSeen": "43-shulva-1",
+   "notes": "[Where it is on the route](step:43-shulva-1-darkquartz)",
+   "effect": "Stronger than +2",
+   "from": "On a rooftop in Shulva",
+   "weight": 1
+  },
+  {
+   "id": "ring-poisonbite-ring",
+   "name": "Poisonbite Ring",
+   "firstSeen": "18-earthen-peak",
+   "notes": "[Where it is on the route](step:18-earthen-peak-poisonbite)",
+   "effect": "Harder to poison",
+   "from": "Chest behind a lockstone wall, Harvest Valley; or Cromwell, 5,500 souls",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-poisonbite-ring-plus-1",
+   "name": "Poisonbite Ring+1",
+   "firstSeen": "43-shulva-1",
+   "notes": "[Where it is on the route](step:43-shulva-1-poisonbite)",
+   "effect": "Stronger than the plain ring",
+   "from": "On a rooftop in Shulva",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-bloodbite-ring",
+   "name": "Bloodbite Ring",
+   "firstSeen": "27-tseldora-2",
+   "notes": "[Where it is on the route](step:27-tseldora-2-bloodbite)",
+   "effect": "Harder to make you bleed",
+   "from": "Cromwell in Tseldora, 7,000 souls",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-bloodbite-ring-plus-1",
+   "name": "Bloodbite Ring+1",
+   "firstSeen": "44-shulva-2",
+   "notes": "[Where it is on the route](step:44-shulva-2-rings)",
+   "effect": "Stronger than the plain ring",
+   "from": "Chest in the Dragon's Sanctum, Shulva",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-bracing-knuckle-ring",
+   "name": "Bracing Knuckle Ring",
+   "firstSeen": "11-bastille-2",
+   "notes": "[Where it is on the route](step:11-bastille-2-tower)",
+   "effect": "Your gear wears down more slowly",
+   "from": "Corpse near Straid's cell, Lost Bastille",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-bracing-knuckle-ring-plus-1",
+   "name": "Bracing Knuckle Ring+1",
+   "firstSeen": "32-castle-1",
+   "notes": "[Where it is on the route](step:32-castle-1-wellager)",
+   "effect": "Slower wear than the plain ring",
+   "from": "Wellager in Drangleic Castle, 9,000 souls",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-bracing-knuckle-ring-plus-2",
+   "name": "Bracing Knuckle Ring+2",
+   "firstSeen": "35-crypt",
+   "notes": "[Where it is on the route](step:35-crypt-statues)",
+   "effect": "Slower wear than +1",
+   "from": "Corpse behind statues in the Undead Crypt",
+   "weight": 1
+  },
+  {
+   "id": "ring-cursebite-ring",
+   "name": "Cursebite Ring",
+   "firstSeen": "21-town-2",
+   "notes": "[Where it is on the route](step:21-town-2-magerold)",
+   "effect": "Harder to curse",
+   "from": "Magerold in Iron Keep or Cromwell, 9,000 souls",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-ash-knuckle-ring",
+   "name": "Ash Knuckle Ring",
+   "firstSeen": "28-grave-of-saints",
+   "notes": "[Where it is on the route](step:28-grave-of-saints-coffins)",
+   "effect": "Harder to turn to stone",
+   "from": "Chest across a gap, Grave of Saints",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-dispelling-ring",
+   "name": "Dispelling Ring",
+   "firstSeen": "37-aldias-keep",
+   "notes": "[Where it is on the route](step:37-aldias-keep-navlaan)",
+   "effect": "Less damage from magic, fire, lightning and dark",
+   "from": "Navlaan in Aldia's Keep, for the Ladder Miniature",
+   "weight": 1
+  },
+  {
+   "id": "ring-dispelling-ring-plus-1",
+   "name": "Dispelling Ring+1",
+   "firstSeen": "46-brume-idols",
+   "notes": "[Where it is on the route](step:46-brume-idols-wedges)",
+   "effect": "Stronger than the plain ring, but far heavier",
+   "from": "Behind a wall you blow open, Brume Tower",
+   "weight": 4
+  },
+  {
+   "id": "ring-ring-of-resistance",
+   "name": "Ring of Resistance",
+   "firstSeen": "42-borrowed-stats",
+   "notes": "[Where it is on the route](step:42-borrowed-stats-cromwell)",
+   "effect": "Resists poison, bleeding, curse and stone",
+   "from": "Cromwell in Tseldora, with 35 Faith",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-ring-of-resistance-plus-1",
+   "name": "Ring of Resistance+1",
+   "firstSeen": "50-eleum-souls",
+   "notes": "[Where it is on the route](step:50-eleum-souls-resistance)",
+   "effect": "Stronger than the plain ring",
+   "from": "Balcony in Frozen Eleum Loyce",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-ring-of-blades",
+   "name": "Ring of Blades",
+   "firstSeen": "09-pursuer",
+   "notes": "[Where it is on the route](step:09-pursuer-boss)",
+   "effect": "More physical damage",
+   "from": "The Pursuer, Forest of Fallen Giants",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-blades-plus-1",
+   "name": "Ring of Blades+1",
+   "firstSeen": "19-iron-keep-1",
+   "notes": "[Where it is on the route](step:19-iron-keep-1-pursuer)",
+   "effect": "More damage than the plain ring",
+   "from": "The Pursuer in Iron Keep",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-ring-of-blades-plus-2",
+   "name": "Ring of Blades+2",
+   "firstSeen": "68-r2-castle",
+   "notes": "[Where it is on the route](step:68-r2-castle-pursuers)",
+   "effect": "More damage than +1",
+   "from": "Two Pursuers in Drangleic Castle, from the second playthrough",
+   "weight": 2
+  },
+  {
+   "id": "ring-ring-of-knowledge",
+   "name": "Ring of Knowledge",
+   "firstSeen": "57-smithing",
+   "notes": "[Where it is on the route](step:57-smithing-straid)",
+   "effect": "Raises Intelligence",
+   "from": "Straid in the Lost Bastille, 28,000 souls",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-ring-of-prayer",
+   "name": "Ring of Prayer",
+   "firstSeen": "56-licia",
+   "notes": "[Where it is on the route](step:56-licia-stock)",
+   "effect": "Raises Faith",
+   "from": "Licia, 28,000 souls",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-stone-ring",
+   "name": "Stone Ring",
+   "firstSeen": "59-before-ng",
+   "notes": "[Where it is on the route](step:59-before-ng-stone)",
+   "effect": "Your hits stagger enemies more easily",
+   "from": "One of the ogres in Things Betwixt",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-red-tearstone-ring",
+   "name": "Red Tearstone Ring",
+   "firstSeen": "22-shaded-woods",
+   "notes": "[Where it is on the route](step:22-shaded-woods-tearstone)",
+   "effect": "More damage while your health is low",
+   "from": "In the water by the ogre, Shaded Woods",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-blue-tearstone-ring",
+   "name": "Blue Tearstone Ring",
+   "firstSeen": "12-belfry-luna",
+   "notes": "[Where it is on the route](step:12-belfry-luna-tearstone)",
+   "effect": "Less damage taken while your health is low",
+   "from": "Chest below a hole in the floor, Lost Bastille",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-giants",
+   "name": "Ring of Giants",
+   "firstSeen": "06-wharf",
+   "notes": "[Where it is on the route](step:06-wharf-gavlan)",
+   "effect": "Harder to stagger",
+   "from": "Gavlan: 5,000 souls at the Wharf, dearer later",
+   "weight": 2
+  },
+  {
+   "id": "ring-ring-of-giants-plus-1",
+   "name": "Ring of Giants+1",
+   "firstSeen": "30-black-gulch",
+   "notes": "[Where it is on the route](step:30-black-gulch-lift)",
+   "effect": "Harder still to stagger",
+   "from": "Chest in Black Gulch",
+   "weight": 3
+  },
+  {
+   "id": "ring-ring-of-giants-plus-2",
+   "name": "Ring of Giants+2",
+   "firstSeen": "71-r2-giant-lord",
+   "notes": "[Where it is on the route](step:71-r2-giant-lord-boss)",
+   "effect": "The hardest to stagger of the three",
+   "from": "Giant Lord, from the second playthrough",
+   "weight": 5
+  },
+  {
+   "id": "ring-old-leo-ring",
+   "name": "Old Leo Ring",
+   "firstSeen": "07-cathedral",
+   "notes": "[Where it is on the route](step:07-cathedral-dragonslayer)",
+   "effect": "Stronger thrusts that catch an enemy mid-attack",
+   "from": "Old Dragonslayer, Cathedral of Blue",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-ring-of-soul-protection",
+   "name": "Ring of Soul Protection",
+   "firstSeen": "29-gutter",
+   "notes": "[Where it is on the route](step:29-gutter-ring)",
+   "effect": "Lose nothing on one death, then it breaks",
+   "from": "Chest across a ledge, the Gutter",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-life-protection",
+   "name": "Ring of Life Protection",
+   "firstSeen": "42-borrowed-stats",
+   "notes": "[Where it is on the route](step:42-borrowed-stats-felkin)",
+   "effect": "Lose nothing on one death, then it breaks",
+   "from": "Felkin in Huntsman's Copse, 6,000 souls",
+   "weight": 1
+  },
+  {
+   "id": "ring-lingering-dragoncrest-ring",
+   "name": "Lingering Dragoncrest Ring",
+   "firstSeen": "11-bastille-2",
+   "notes": "[Where it is on the route](step:11-bastille-2-shop)",
+   "effect": "Timed spells last longer",
+   "from": "Straid in the Lost Bastille, 2,500 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-lingering-dragoncrest-ring-plus-1",
+   "name": "Lingering Dragoncrest Ring+1",
+   "firstSeen": "59-before-ng",
+   "notes": "[Where it is on the route](step:59-before-ng-lingering)",
+   "effect": "Longer than the plain ring",
+   "from": "Desert Sorceresses in Earthen Peak and Drangleic Castle, 1% drop",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-clear-bluestone-ring",
+   "name": "Clear Bluestone Ring",
+   "firstSeen": "08-town-1",
+   "notes": "[Where it is on the route](step:08-town-1-carhillion)",
+   "effect": "Faster casting",
+   "from": "Carhillion at No-man's Wharf, 2,000 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-clear-bluestone-ring-plus-1",
+   "name": "Clear Bluestone Ring+1",
+   "firstSeen": "23-shaded-ruins",
+   "notes": "[Where it is on the route](step:23-shaded-ruins-rings)",
+   "effect": "Faster casting than the plain ring",
+   "from": "Chest in the foggy part of Shaded Woods",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-clear-bluestone-ring-plus-2",
+   "name": "Clear Bluestone Ring+2",
+   "firstSeen": "63-r2-copse",
+   "notes": "[Where it is on the route](step:63-r2-copse-lords)",
+   "effect": "Faster casting than +1",
+   "from": "Skeleton Lords, from the second playthrough",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-northern-ritual-band",
+   "name": "Northern Ritual Band",
+   "firstSeen": "13-sinners-rise",
+   "notes": "[Where it is on the route](step:13-sinners-rise-water)",
+   "effect": "10% more casts, less health",
+   "from": "Corpse behind a door, Sinners' Rise",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-northern-ritual-band-plus-1",
+   "name": "Northern Ritual Band+1",
+   "firstSeen": "42-borrowed-stats",
+   "notes": "[Where it is on the route](step:42-borrowed-stats-majula)",
+   "effect": "20% more casts, less health",
+   "from": "Carhillion, with 30 Intelligence",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-northern-ritual-band-plus-2",
+   "name": "Northern Ritual Band+2",
+   "firstSeen": "37-aldias-keep",
+   "notes": "[Where it is on the route](step:37-aldias-keep-mirrors)",
+   "effect": "30% more casts, less health",
+   "from": "Corpse near a pillar, Aldia's Keep",
+   "weight": 1
+  },
+  {
+   "id": "ring-southern-ritual-band",
+   "name": "Southern Ritual Band",
+   "firstSeen": "12-belfry-luna",
+   "notes": "[Where it is on the route](step:12-belfry-luna-band)",
+   "effect": "One more spell slot",
+   "from": "Chest below the gargoyles, Belfry Luna",
+   "weight": 1
+  },
+  {
+   "id": "ring-southern-ritual-band-plus-1",
+   "name": "Southern Ritual Band+1",
+   "firstSeen": "26-tseldora-1",
+   "notes": "[Where it is on the route](step:26-tseldora-1-ritual)",
+   "effect": "Two more spell slots",
+   "from": "Behind a jump in Tseldora",
+   "weight": 1.2
+  },
+  {
+   "id": "ring-southern-ritual-band-plus-2",
+   "name": "Southern Ritual Band+2",
+   "firstSeen": "66-r2-woods",
+   "notes": "[Where it is on the route](step:66-r2-woods-najka)",
+   "effect": "Three more spell slots",
+   "from": "Najka, from the second playthrough",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring",
+   "name": "Covetous Gold Serpent Ring",
+   "firstSeen": "19-iron-keep-1",
+   "notes": "[Where it is on the route](step:19-iron-keep-1-gold-ring)",
+   "effect": "Enemies drop items more often",
+   "from": "Corpse on a hanging pot's rim, Iron Keep",
+   "weight": 1
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring-plus-1",
+   "name": "Covetous Gold Serpent Ring+1",
+   "firstSeen": "21-town-2",
+   "notes": "[Where it is on the route](step:21-town-2-magerold)",
+   "effect": "Better drop chance than the plain ring",
+   "from": "Magerold, after you spend 10,000 souls with him",
+   "weight": 1.2
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring-plus-2",
+   "name": "Covetous Gold Serpent Ring+2",
+   "firstSeen": "61-r2-wharf",
+   "notes": "[Where it is on the route](step:61-r2-wharf-gargoyles)",
+   "effect": "Better drop chance than +1",
+   "from": "Belfry Gargoyles, from the second playthrough",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring",
+   "name": "Covetous Silver Serpent Ring",
+   "firstSeen": "10-bastille-1",
+   "notes": "[Where it is on the route](step:10-bastille-1-chest)",
+   "effect": "More souls from enemies",
+   "from": "Chest below a drop, Lost Bastille",
+   "weight": 1
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring-plus-1",
+   "name": "Covetous Silver Serpent Ring+1",
+   "firstSeen": "21-town-2",
+   "notes": "[Where it is on the route](step:21-town-2-melentia)",
+   "effect": "More souls than the plain ring",
+   "from": "Melentia, after you spend 10,000 souls with her",
+   "weight": 1.2
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring-plus-2",
+   "name": "Covetous Silver Serpent Ring+2",
+   "firstSeen": "64-r2-peak",
+   "notes": "[Where it is on the route](step:64-r2-peak-mytha)",
+   "effect": "More souls than +1",
+   "from": "Mytha, from the second playthrough",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye",
+   "name": "Ring of the Evil Eye",
+   "firstSeen": "36-captive",
+   "notes": "[Where it is on the route](step:36-captive-cat)",
+   "effect": "A little health back for every kill",
+   "from": "Shalquoir in Majula, 4,500 souls",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye-plus-1",
+   "name": "Ring of the Evil Eye+1",
+   "firstSeen": "28-grave-of-saints",
+   "notes": "[Where it is on the route](step:28-grave-of-saints-deep-ring)",
+   "effect": "More health per kill than the plain ring",
+   "from": "Ledge in the Majula pit",
+   "weight": 1.2
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye-plus-2",
+   "name": "Ring of the Evil Eye+2",
+   "firstSeen": "72-r2-throne",
+   "notes": "[Where it is on the route](step:72-r2-throne-guards)",
+   "effect": "More health per kill than +1",
+   "from": "Throne Watcher and Defender, from the second playthrough",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-ring-of-restoration",
+   "name": "Ring of Restoration",
+   "firstSeen": "04-forest-2",
+   "notes": "[Where it is on the route](step:04-forest-2-restoration)",
+   "effect": "Health comes back very slowly",
+   "from": "Behind a locked door, Forest of Fallen Giants",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-binding",
+   "name": "Ring of Binding",
+   "firstSeen": "05-heide",
+   "notes": "[Where it is on the route](step:05-heide-binding)",
+   "effect": "Hollowing never takes more than a quarter of your health",
+   "from": "Chest after the Dragonrider, Heide's Tower of Flame",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-silvercat-ring",
+   "name": "Silvercat Ring",
+   "firstSeen": "57-smithing",
+   "notes": "[Where it is on the route](step:57-smithing-cat)",
+   "effect": "Falls hurt less",
+   "from": "Shalquoir in Majula, 13,400 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-redeye-ring",
+   "name": "Redeye Ring",
+   "firstSeen": "57-smithing",
+   "notes": "[Where it is on the route](step:57-smithing-cat)",
+   "effect": "Enemies notice you more easily",
+   "from": "Shalquoir in Majula, 6,700 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-gowers-ring-of-protection",
+   "name": "Gower's Ring of Protection",
+   "firstSeen": "32-castle-1",
+   "notes": "[Where it is on the route](step:32-castle-1-horse)",
+   "effect": "Less damage from hits to your back",
+   "from": "The chariot in King's Passage, Drangleic Castle",
+   "weight": 10
+  },
+  {
+   "id": "ring-name-engraved-ring",
+   "name": "Name-engraved Ring",
+   "firstSeen": "57-smithing",
+   "notes": "[Where it is on the route](step:57-smithing-cat)",
+   "effect": "Online: links you with players who chose the same god",
+   "from": "Shalquoir in Majula, 5,500 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-slumbering-dragoncrest-ring",
+   "name": "Slumbering Dragoncrest Ring",
+   "firstSeen": "84-rat-tails",
+   "notes": "[Where it is on the route](step:84-rat-tails-offer)",
+   "effect": "You make no sound",
+   "from": "Rat King covenant, top rank, 35 Rat Tails",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-hawk-ring",
+   "name": "Hawk Ring",
+   "firstSeen": "21-town-2",
+   "notes": "[Where it is on the route](step:21-town-2-pit-loot)",
+   "effect": "Arrows fly further",
+   "from": "Salamander pit, Forest of Fallen Giants",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-old-sun-ring",
+   "name": "Old Sun Ring",
+   "firstSeen": "23-shaded-ruins",
+   "notes": "[Where it is on the route](step:23-shaded-ruins-rings)",
+   "effect": "After enough damage taken, you explode and hurt enemies",
+   "from": "Chest in the foggy part of Shaded Woods",
+   "weight": 3
+  },
+  {
+   "id": "ring-kings-ring",
+   "name": "King's Ring",
+   "firstSeen": "35-crypt",
+   "notes": "[Where it is on the route](step:35-crypt-kings-ring)",
+   "effect": "Opens the King's doors while worn",
+   "from": "Behind Vendrick, Undead Crypt",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-ring-of-the-dead",
+   "name": "Ring of the Dead",
+   "firstSeen": "36-captive",
+   "notes": "[Where it is on the route](step:36-captive-free)",
+   "effect": "You look human even while hollow",
+   "from": "The captive singer in Drangleic Castle, once freed",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-ring-of-thorns",
+   "name": "Ring of Thorns",
+   "firstSeen": "18-earthen-peak",
+   "notes": "[Where it is on the route](step:18-earthen-peak-pate)",
+   "effect": "Hurts enemies when they hit you",
+   "from": "Mild-mannered Pate",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-ring-of-thorns-plus-1",
+   "name": "Ring of Thorns+1",
+   "firstSeen": "35-crypt",
+   "notes": "[Where it is on the route](step:35-crypt-agdayne)",
+   "effect": "Hurts attackers more than the plain ring",
+   "from": "Agdayne in the Undead Crypt, 9,000 souls",
+   "weight": 0.8
+  },
+  {
+   "id": "ring-delicate-string",
+   "name": "Delicate String",
+   "firstSeen": "31-exiles",
+   "notes": "[Where it is on the route](step:31-exiles-brotherhood)",
+   "effect": "Online: makes you easier to invade",
+   "from": "Titchy Gren in Undead Purgatory, 20,000 souls",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-white-ring",
+   "name": "White Ring",
+   "firstSeen": "59-before-ng",
+   "notes": "[Where it is on the route](step:59-before-ng-nest)",
+   "effect": "You look like a phantom",
+   "from": "Trade stones at the nest in Things Betwixt, small chance",
+   "weight": 1
+  },
+  {
+   "id": "ring-ring-of-whispers",
+   "name": "Ring of Whispers",
+   "firstSeen": "23-shaded-ruins",
+   "notes": "[Where it is on the route](step:23-shaded-ruins-whispers)",
+   "effect": "Hear hidden enemies, and talk to Tark",
+   "from": "Shalquoir in Majula, 5,800 souls",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-crest-of-the-rat",
+   "name": "Crest of the Rat",
+   "firstSeen": "28-grave-of-saints",
+   "notes": "[Where it is on the route](step:28-grave-of-saints-rat-king)",
+   "effect": "Online: draws players into the Rat King's grounds",
+   "from": "Join the Rat King after a rat boss",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-bell-keepers-seal",
+   "name": "Bell Keeper's Seal",
+   "firstSeen": "12-belfry-luna",
+   "notes": "[Where it is on the route](step:12-belfry-luna-join)",
+   "effect": "Online: calls you to defend the bell towers",
+   "from": "Join the Bell Keepers at Belfry Luna",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-guardians-seal",
+   "name": "Guardian's Seal",
+   "firstSeen": "31-exiles",
+   "notes": "[Where it is on the route](step:31-exiles-sentinels)",
+   "effect": "Online: calls you to help invaded players",
+   "from": "Join the Blue Sentinels at the Cathedral of Blue",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-crest-of-blood",
+   "name": "Crest of Blood",
+   "firstSeen": "31-exiles",
+   "notes": "[Where it is on the route](step:31-exiles-brotherhood)",
+   "effect": "Covenant ring of the Brotherhood of Blood",
+   "from": "Join through Titchy Gren, Undead Purgatory",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-blue-seal",
+   "name": "Blue Seal",
+   "firstSeen": "02-majula",
+   "notes": "[Where it is on the route](step:02-majula-saulden)",
+   "effect": "Slightly more health; online, brings help when invaded",
+   "from": "Join the Way of Blue through Saulden, Majula",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-abyss-seal",
+   "name": "Abyss Seal",
+   "firstSeen": "33-castle-2",
+   "notes": "[Where it is on the route](step:33-castle-2-grandahl)",
+   "effect": "Stronger hexes, but each one costs health",
+   "from": "Join the Pilgrims of Dark through Grandahl",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-vanquishers-seal",
+   "name": "Vanquisher's Seal",
+   "firstSeen": "83-champion-rings",
+   "notes": "[Where it is on the route](step:83-champion-rings-offer)",
+   "effect": "Your bare fists hit much harder",
+   "from": "Company of Champions, top rank, 50 Awestones",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-sun-seal",
+   "name": "Sun Seal",
+   "firstSeen": "17-harvest-valley",
+   "notes": "[Where it is on the route](step:17-harvest-valley-altar)",
+   "effect": "Slightly stronger attack miracles",
+   "from": "Join the Heirs of the Sun, Harvest Valley",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-ancient-dragon-seal",
+   "name": "Ancient Dragon Seal",
+   "firstSeen": "40-memories",
+   "notes": "[Where it is on the route](step:40-memories-remnants)",
+   "effect": "Estus heals slightly more",
+   "from": "Join the Dragon Remnants with the Petrified Egg",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-simpletons-ring",
+   "name": "Simpleton's Ring",
+   "firstSeen": "46-brume-idols",
+   "notes": "[Where it is on the route](step:46-brume-idols-simpleton)",
+   "effect": "You can't be seen while rolling",
+   "from": "Behind a door in Brume Tower",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-strength-ring",
+   "name": "Strength Ring",
+   "firstSeen": "47-brume-2",
+   "notes": "[Where it is on the route](step:47-brume-2-strength)",
+   "effect": "Raises Strength",
+   "from": "Chest on a high bridge, Brume Tower",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-dexterity-ring",
+   "name": "Dexterity Ring",
+   "firstSeen": "46-brume-1",
+   "notes": "[Where it is on the route](step:46-brume-1-dance)",
+   "effect": "Raises Dexterity",
+   "from": "Below the stairs on the left, Brume Tower",
+   "weight": 1.5
+  },
+  {
+   "id": "ring-ivory-warrior-ring",
+   "name": "Ivory Warrior Ring",
+   "firstSeen": "50-eleum-2",
+   "notes": "[Where it is on the route](step:50-eleum-2-warrior)",
+   "effect": "Your hits drain far more enemy stamina",
+   "from": "The frost-covered demon, Frozen Eleum Loyce",
+   "weight": 5
+  },
+  {
+   "id": "ring-sorcery-clutch-ring",
+   "name": "Sorcery Clutch Ring",
+   "firstSeen": "47-brume-2",
+   "notes": "[Where it is on the route](step:47-brume-2-lowest)",
+   "effect": "More magic damage, less physical defence",
+   "from": "Chest near the Iron Passage, Brume Tower",
+   "weight": 2
+  },
+  {
+   "id": "ring-lightning-clutch-ring",
+   "name": "Lightning Clutch Ring",
+   "firstSeen": "43-shulva-sanctum",
+   "notes": "[Where it is on the route](step:43-shulva-sanctum-door)",
+   "effect": "More lightning damage, less physical defence",
+   "from": "Chest guarded by priestesses, Shulva",
+   "weight": 2
+  },
+  {
+   "id": "ring-fire-clutch-ring",
+   "name": "Fire Clutch Ring",
+   "firstSeen": "50-eleum-souls",
+   "notes": "[Where it is on the route](step:50-eleum-souls-fireclutch)",
+   "effect": "More fire damage, less physical defence",
+   "from": "Chest up a staircase, Frozen Eleum Loyce",
+   "weight": 2
+  },
+  {
+   "id": "ring-dark-clutch-ring",
+   "name": "Dark Clutch Ring",
+   "firstSeen": "50-eleum-2",
+   "notes": "[Where it is on the route](step:50-eleum-2-darkclutch)",
+   "effect": "More dark damage, less physical defence",
+   "from": "Below a broken roof, Frozen Eleum Loyce",
+   "weight": 2
+  },
+  {
+   "id": "ring-baneful-bird-ring",
+   "name": "Baneful Bird Ring",
+   "firstSeen": "46-brume-idols",
+   "notes": "[Where it is on the route](step:46-brume-idols-baneful)",
+   "effect": "Blocking costs less stamina",
+   "from": "Beside the lift in Brume Tower",
+   "weight": 2
+  },
+  {
+   "id": "ring-flynns-ring",
+   "name": "Flynn's Ring",
+   "firstSeen": "43-shulva-sanctum",
+   "notes": "[Where it is on the route](step:43-shulva-sanctum-flynn)",
+   "effect": "More physical damage the lower your load limit",
+   "from": "Chest up a ladder in the Dragon's Sanctum, Shulva",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-ring-of-the-embedded",
+   "name": "Ring of the Embedded",
+   "firstSeen": "49-eleum-1",
+   "notes": "[Where it is on the route](step:49-eleum-1-embedded)",
+   "effect": "Several bonuses, but you take more damage",
+   "from": "Snowdrift by the tree, Frozen Eleum Loyce",
+   "weight": 2
+  },
+  {
+   "id": "ring-ring-of-the-living",
+   "name": "Ring of the Living",
+   "firstSeen": "52-frigid",
+   "notes": "[Where it is on the route](step:52-frigid-ring)",
+   "effect": "You look human while you are a phantom",
+   "from": "Corpse on a cliff ledge, Frozen Eleum Loyce",
+   "weight": 0.2
+  },
+  {
+   "id": "ring-yorghs-ring",
+   "name": "Yorgh's Ring",
+   "firstSeen": "44-shulva-2",
+   "notes": "[Where it is on the route](step:44-shulva-2-crown)",
+   "effect": "Sometimes turns spells aside",
+   "from": "Corpse near Sinh, Dragon's Rest",
+   "weight": 0.5
+  },
+  {
+   "id": "ring-agape-ring",
+   "name": "Agape Ring",
+   "firstSeen": "57-smithing",
+   "notes": "[Where it is on the route](step:57-smithing-straid)",
+   "effect": "Takes in the souls you would gain",
+   "from": "Straid in the Lost Bastille, 5,000 souls, after his talks",
+   "weight": 0.2
+  }
+ ]
+}

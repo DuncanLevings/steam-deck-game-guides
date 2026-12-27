@@ -8,7 +8,7 @@ est: 40m
 
 One climb, straight to the roof. Its guardian opens the way to the city.
 
-::area[Sen's Fortress]{ends="Beat the :spoiler[Iron Golem]"}
+::area[Sen's Fortress]{ends="Beat the Iron Golem"}
 
 :::step{#68-r3-sens-seance kind=collect priority=required est=15m at="Top of the first boulder stairs, Sen's Fortress"}
 ### Check for the Darkmoon Seance Ring

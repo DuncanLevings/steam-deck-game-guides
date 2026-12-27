@@ -1,0 +1,565 @@
+{
+ "id": "boss-weapons",
+ "entries": [
+  {
+   "id": "boss-mythas-bent-blade",
+   "name": "Mytha's Bent Blade",
+   "firstSeen": "18-earthen-peak",
+   "notes": "[Where it is on the route](step:18-earthen-peak-trades)",
+   "kind": "Dagger",
+   "from": "Give Straid Mytha's soul and 1,500 souls",
+   "needs": "Str 5, Dex 20",
+   "weight": 0.5
+  },
+  {
+   "id": "boss-fume-sword",
+   "name": "Fume Sword",
+   "firstSeen": "47-brume-2",
+   "notes": "[Where it is on the route](step:47-brume-2-sword)",
+   "kind": "Straight sword",
+   "from": "Give Ornifex the Fume Knight's soul and 8,000 souls",
+   "needs": "Str 15, Dex 22",
+   "weight": 3
+  },
+  {
+   "id": "boss-ivory-straight-sword",
+   "name": "Ivory Straight Sword",
+   "firstSeen": "49-eleum-1",
+   "notes": "[Where it is on the route](step:49-eleum-1-trade)",
+   "kind": "Straight sword",
+   "from": "Give Ornifex Aava's soul and 8,000 souls",
+   "needs": "Str 6, Dex 40",
+   "weight": 0.5
+  },
+  {
+   "id": "boss-spiders-silk",
+   "name": "Spider's Silk",
+   "firstSeen": "27-tseldora-2",
+   "notes": "[Where it is on the route](step:27-tseldora-2-silk)",
+   "kind": "Thrusting sword",
+   "from": "Give Ornifex Freja's soul and 1,500 souls",
+   "needs": "Str 5, Dex 20",
+   "weight": 0.5
+  },
+  {
+   "id": "boss-warped-sword",
+   "name": "Warped Sword",
+   "firstSeen": "11-bastille-2",
+   "notes": "[Where it is on the route](step:11-bastille-2-trades)",
+   "kind": "Curved sword",
+   "from": "Give Straid the Flexile Sentry's soul and 1,500 souls",
+   "needs": "Str 15, Dex 25",
+   "weight": 3.5
+  },
+  {
+   "id": "boss-eleum-loyce",
+   "name": "Eleum Loyce",
+   "firstSeen": "51-eleum-3",
+   "notes": "[Where it is on the route](step:51-eleum-3-trade)",
+   "kind": "Curved sword",
+   "from": "Give Ornifex Alsanna's soul and 12,000 souls",
+   "needs": "Str 18, Dex 27, Fai 11",
+   "weight": 3.5
+  },
+  {
+   "id": "boss-spider-fang",
+   "name": "Spider Fang",
+   "firstSeen": "66-r2-woods",
+   "notes": "[Where it is on the route](step:66-r2-woods-trades)",
+   "kind": "Curved sword",
+   "from": "Give Ornifex Freja's soul and 1,500 souls",
+   "needs": "Str 10, Dex 25",
+   "weight": 2
+  },
+  {
+   "id": "boss-chaos-blade",
+   "name": "Chaos Blade",
+   "firstSeen": "77-r3-woods",
+   "notes": "[Where it is on the route](step:77-r3-woods-trade)",
+   "kind": "Katana",
+   "from": "From the second playthrough: give Ornifex the Lost Sinner's older soul and 10,000 souls",
+   "needs": "Str 12, Dex 25",
+   "weight": 6
+  },
+  {
+   "id": "boss-bewitched-alonne-sword",
+   "name": "Bewitched Alonne Sword",
+   "firstSeen": "48-brume-3",
+   "notes": "[Where it is on the route](step:48-brume-3-trade)",
+   "kind": "Katana",
+   "from": "Give Ornifex Sir Alonne's soul and 18,000 souls",
+   "needs": "Str 22, Dex 30",
+   "weight": 9
+  },
+  {
+   "id": "boss-thorned-greatsword",
+   "name": "Thorned Greatsword",
+   "firstSeen": "33-castle-2",
+   "notes": "[Where it is on the route](step:33-castle-2-trade)",
+   "kind": "Greatsword",
+   "from": "Give Ornifex the Looking Glass Knight's soul and 3,000 souls",
+   "needs": "Str 20, Dex 15, Fai 14",
+   "weight": 8
+  },
+  {
+   "id": "boss-moonlight-greatsword",
+   "name": "Moonlight Greatsword",
+   "firstSeen": "77-r3-woods",
+   "notes": "[Where it is on the route](step:77-r3-woods-moonlight)",
+   "kind": "Greatsword",
+   "from": "From the second playthrough: give Ornifex Freja's older soul and 10,000 souls",
+   "needs": "Str 18, Dex 18, Int 18",
+   "weight": 8
+  },
+  {
+   "id": "boss-rulers-sword",
+   "name": "Ruler's Sword",
+   "firstSeen": "55-dragon-and-king",
+   "notes": "[Where it is on the route](step:55-dragon-and-king-rulers)",
+   "kind": "Greatsword",
+   "from": "Give Ornifex the Soul of the King and 10,000 souls",
+   "needs": "Str 20, Dex 20, Int 16, Fai 16",
+   "weight": 8
+  },
+  {
+   "id": "boss-defender-greatsword",
+   "name": "Defender Greatsword",
+   "firstSeen": "39-throne-guards",
+   "notes": "[Where it is on the route](step:39-throne-guards-swords)",
+   "kind": "Greatsword",
+   "from": "Give Ornifex the Throne Defender's soul and 3,000 souls",
+   "needs": "Str 20, Dex 12, Fai 15",
+   "weight": 12
+  },
+  {
+   "id": "boss-watcher-greatsword",
+   "name": "Watcher Greatsword",
+   "firstSeen": "39-throne-guards",
+   "notes": "[Where it is on the route](step:39-throne-guards-swords)",
+   "kind": "Greatsword",
+   "from": "Give Ornifex the Throne Watcher's soul and 3,000 souls",
+   "needs": "Str 18, Dex 16, Int 15",
+   "weight": 7
+  },
+  {
+   "id": "boss-loyce-greatsword",
+   "name": "Loyce Greatsword",
+   "firstSeen": "52-frigid",
+   "notes": "[Where it is on the route](step:52-frigid-trade)",
+   "kind": "Greatsword",
+   "from": "Give Ornifex Lud's soul and 3,000 souls",
+   "needs": "Str 25, Dex 28",
+   "weight": 8
+  },
+  {
+   "id": "boss-butchers-knife",
+   "name": "Butcher's Knife",
+   "firstSeen": "30-black-gulch",
+   "notes": "[Where it is on the route](step:30-black-gulch-ornifex)",
+   "kind": "Axe",
+   "from": "Give Ornifex the Rotten's soul and 5,000 souls",
+   "needs": "Str 25, Dex 8",
+   "weight": 16
+  },
+  {
+   "id": "boss-giant-stone-axe",
+   "name": "Giant Stone Axe",
+   "firstSeen": "11-bastille-2",
+   "notes": "[Where it is on the route](step:11-bastille-2-trades)",
+   "kind": "Greataxe",
+   "from": "Give Straid the Last Giant's soul and 1,500 souls",
+   "needs": "Str 45, Dex 8",
+   "weight": 25
+  },
+  {
+   "id": "boss-barbed-club",
+   "name": "Barbed Club",
+   "firstSeen": "61-r2-wharf",
+   "notes": "[Where it is on the route](step:61-r2-wharf-trades)",
+   "kind": "Hammer",
+   "from": "Give Straid the Flexile Sentry's soul and 1,500 souls",
+   "needs": "Str 20, Dex 18",
+   "weight": 5
+  },
+  {
+   "id": "boss-iron-king-hammer",
+   "name": "Iron King Hammer",
+   "firstSeen": "26-tseldora-1",
+   "notes": "[Where it is on the route](step:26-tseldora-1-ornifex)",
+   "kind": "Great hammer",
+   "from": "Give Ornifex the Old Iron King's soul and 5,000 souls",
+   "needs": "Str 50, Dex 8",
+   "weight": 24
+  },
+  {
+   "id": "boss-sacred-chime-hammer",
+   "name": "Sacred Chime Hammer",
+   "firstSeen": "69-r2-crypt",
+   "notes": "[Where it is on the route](step:69-r2-crypt-trades)",
+   "kind": "Great hammer",
+   "from": "Give Ornifex Velstadt's soul and 3,000 souls",
+   "needs": "Str 40, Dex 12, Int 12, Fai 12",
+   "weight": 22
+  },
+  {
+   "id": "boss-spitfire-spear",
+   "name": "Spitfire Spear",
+   "firstSeen": "37-aldias-keep",
+   "notes": "[Where it is on the route](step:37-aldias-keep-spear)",
+   "kind": "Spear",
+   "from": "Give Ornifex the Guardian Dragon's soul and 1,500 souls",
+   "needs": "Str 10, Dex 18",
+   "weight": 10
+  },
+  {
+   "id": "boss-yorghs-spear",
+   "name": "Yorgh's Spear",
+   "firstSeen": "44-shulva-2",
+   "notes": "[Where it is on the route](step:44-shulva-2-trade)",
+   "kind": "Spear",
+   "from": "Give Ornifex Sinh's soul and 14,000 souls",
+   "needs": "Str 30, Dex 25",
+   "weight": 19
+  },
+  {
+   "id": "boss-gargoyle-bident",
+   "name": "Gargoyle Bident",
+   "firstSeen": "12-belfry-luna",
+   "notes": "[Where it is on the route](step:12-belfry-luna-bident)",
+   "kind": "Spear",
+   "from": "Give Straid the Belfry Gargoyles' soul and 1,500 souls",
+   "needs": "Str 22, Dex 15",
+   "weight": 12
+  },
+  {
+   "id": "boss-dragonslayer-spear",
+   "name": "Dragonslayer Spear",
+   "firstSeen": "26-tseldora-1",
+   "notes": "[Where it is on the route](step:26-tseldora-1-ornifex)",
+   "kind": "Spear",
+   "from": "Give Ornifex the Old Dragonslayer's soul and 1,500 souls",
+   "needs": "Str 16, Dex 25, Fai 14",
+   "weight": 10
+  },
+  {
+   "id": "boss-chariot-lance",
+   "name": "Chariot Lance",
+   "firstSeen": "15-purgatory",
+   "notes": "[Where it is on the route](step:15-purgatory-lance)",
+   "kind": "Lance",
+   "from": "Give Straid the Executioner's Chariot's soul and 1,500 souls",
+   "needs": "Str 30, Dex 18",
+   "weight": 16
+  },
+  {
+   "id": "boss-bone-scythe",
+   "name": "Bone Scythe",
+   "firstSeen": "18-earthen-peak",
+   "notes": "[Where it is on the route](step:18-earthen-peak-trades)",
+   "kind": "Reaper (scythe)",
+   "from": "Give Straid the Covetous Demon's soul and 1,500 souls",
+   "needs": "Str 28, Dex 20",
+   "weight": 10
+  },
+  {
+   "id": "boss-scythe-of-want",
+   "name": "Scythe of Want",
+   "firstSeen": "58-throne",
+   "notes": "[Where it is on the route](step:58-throne-scythe)",
+   "kind": "Reaper (scythe)",
+   "from": "Give Ornifex Nashandra's soul and 10,000 souls",
+   "needs": "Str 14, Dex 20, Int 18, Fai 18",
+   "weight": 12
+  },
+  {
+   "id": "boss-dragonriders-halberd",
+   "name": "Dragonrider's Halberd",
+   "firstSeen": "11-bastille-2",
+   "notes": "[Where it is on the route](step:11-bastille-2-trades)",
+   "kind": "Halberd",
+   "from": "Give Straid a Dragonrider's soul and 1,500 souls",
+   "needs": "Str 18, Dex 17",
+   "weight": 12
+  },
+  {
+   "id": "boss-roaring-halberd",
+   "name": "Roaring Halberd",
+   "firstSeen": "16-skeleton-lords",
+   "notes": "[Where it is on the route](step:16-skeleton-lords-halberd)",
+   "kind": "Halberd",
+   "from": "Give Straid the Skeleton Lords' soul and 1,500 souls",
+   "needs": "Str 16, Dex 12, Int 12, Fai 12",
+   "weight": 16
+  },
+  {
+   "id": "boss-wrathful-axe",
+   "name": "Wrathful Axe",
+   "firstSeen": "44-shulva-2",
+   "notes": "[Where it is on the route](step:44-shulva-2-trade)",
+   "kind": "Halberd",
+   "from": "Give Ornifex Elana's soul and 24,000 souls",
+   "needs": "Str 20, Dex 22, Fai 28",
+   "weight": 15
+  },
+  {
+   "id": "boss-spotted-whip",
+   "name": "Spotted Whip",
+   "firstSeen": "34-amana",
+   "notes": "[Where it is on the route](step:34-amana-whip)",
+   "kind": "Whip",
+   "from": "Give Straid the Demon of Song's soul and 1,500 souls",
+   "needs": "Str 9, Dex 25",
+   "weight": 2
+  },
+  {
+   "id": "boss-chime-of-want",
+   "name": "Chime of Want",
+   "firstSeen": "72-r2-throne",
+   "notes": "[Where it is on the route](step:72-r2-throne-trades)",
+   "kind": "Sacred chime (casting tool)",
+   "from": "Give Ornifex Nashandra's soul and 10,000 souls",
+   "needs": "Int 15, Fai 40",
+   "weight": 0.5
+  },
+  {
+   "id": "boss-chime-of-screams",
+   "name": "Chime of Screams",
+   "firstSeen": "71-r2-tower-depths",
+   "notes": "[Where it is on the route](step:71-r2-tower-depths-trade)",
+   "kind": "Sacred chime (casting tool)",
+   "from": "Give Ornifex Nadalia's complete soul and 20,000 souls",
+   "needs": "Fai 26",
+   "weight": 0.5
+  },
+  {
+   "id": "boss-dragonrider-bow",
+   "name": "Dragonrider Bow",
+   "firstSeen": "32-castle-1",
+   "notes": "[Where it is on the route](step:32-castle-1-bow)",
+   "kind": "Bow",
+   "from": "Give Straid a Dragonrider's soul and 1,500 souls",
+   "needs": "Str 20, Dex 18",
+   "weight": 3
+  },
+  {
+   "id": "boss-bow-of-want",
+   "name": "Bow of Want",
+   "firstSeen": "72-r2-throne",
+   "notes": "[Where it is on the route](step:72-r2-throne-trades)",
+   "kind": "Bow",
+   "from": "Give Ornifex Nashandra's soul and 10,000 souls",
+   "needs": "Str 9, Dex 20, Fai 18",
+   "weight": 2
+  },
+  {
+   "id": "boss-dragonslayer-greatbow",
+   "name": "Dragonslayer Greatbow",
+   "firstSeen": "77-r3-woods",
+   "notes": "[Where it is on the route](step:77-r3-woods-trade)",
+   "kind": "Greatbow",
+   "from": "From the second playthrough: give Ornifex the Old Iron King's older soul and 10,000 souls",
+   "needs": "Str 30, Dex 20",
+   "weight": 10
+  },
+  {
+   "id": "boss-shield-crossbow",
+   "name": "Shield Crossbow",
+   "firstSeen": "63-r2-copse",
+   "notes": "[Where it is on the route](step:63-r2-copse-crossbow)",
+   "kind": "Crossbow",
+   "from": "Give Straid the Executioner's Chariot's soul and 1,500 souls",
+   "needs": "Str 19, Dex 10",
+   "weight": 8
+  },
+  {
+   "id": "boss-arced-sword",
+   "name": "Arced Sword",
+   "firstSeen": "73-r3-coast",
+   "notes": "[Where it is on the route](step:73-r3-coast-arced)",
+   "kind": "Curved greatsword",
+   "from": "Give Straid the Flexile Sentry's soul and 1,500 souls",
+   "needs": "Str 26, Dex 16",
+   "weight": 14
+  },
+  {
+   "id": "boss-curved-dragon-greatsword",
+   "name": "Curved Dragon Greatsword",
+   "firstSeen": "55-dragon-and-king",
+   "notes": "[Where it is on the route](step:55-dragon-and-king-dragon-memory)",
+   "kind": "Curved greatsword",
+   "from": "Give Ornifex the Ancient Dragon's soul and 1,500 souls",
+   "needs": "Str 30, Dex 18",
+   "weight": 18
+  },
+  {
+   "id": "boss-smelter-sword",
+   "name": "Smelter Sword",
+   "firstSeen": "19-iron-keep-1",
+   "notes": "[Where it is on the route](step:19-iron-keep-1-sword)",
+   "kind": "Ultra greatsword",
+   "from": "Give Straid a Smelter Demon's soul and 1,500 souls",
+   "needs": "Str 40, Dex 10",
+   "weight": 22
+  },
+  {
+   "id": "boss-aged-smelter-sword",
+   "name": "Aged Smelter Sword",
+   "firstSeen": "48-brume-3",
+   "notes": "[Where it is on the route](step:48-brume-3-trade)",
+   "kind": "Ultra greatsword",
+   "from": "Give Ornifex a Smelter Demon's soul and 1,500 souls, once the blue one is beaten",
+   "needs": "Str 40, Dex 10",
+   "weight": 22
+  },
+  {
+   "id": "boss-drakewing-ultra-greatsword",
+   "name": "Drakewing Ultra Greatsword",
+   "firstSeen": "70-r2-aldia",
+   "notes": "[Where it is on the route](step:70-r2-aldia-sword)",
+   "kind": "Ultra greatsword",
+   "from": "Give Ornifex the Guardian Dragon's soul and 1,500 souls",
+   "needs": "Str 20, Dex 18",
+   "weight": 12
+  },
+  {
+   "id": "boss-kings-ultra-greatsword",
+   "name": "King's Ultra Greatsword",
+   "firstSeen": "69-r2-crypt",
+   "notes": "[Where it is on the route](step:69-r2-crypt-trades)",
+   "kind": "Ultra greatsword",
+   "from": "Give Ornifex the Soul of the King and 10,000 souls",
+   "needs": "Str 50, Dex 10",
+   "weight": 28
+  },
+  {
+   "id": "boss-fume-ultra-greatsword",
+   "name": "Fume Ultra Greatsword",
+   "firstSeen": "59-before-ng",
+   "notes": "[Where it is on the route](step:59-before-ng-fume-sword)",
+   "kind": "Ultra greatsword",
+   "from": "Give Ornifex the Fume Knight's soul and 25,000 souls",
+   "needs": "Str 40, Dex 30",
+   "weight": 28
+  },
+  {
+   "id": "boss-ivory-king-ultra-greatsword",
+   "name": "Ivory King Ultra Greatsword",
+   "firstSeen": "51-eleum-3",
+   "notes": "[Where it is on the route](step:51-eleum-3-trade)",
+   "kind": "Ultra greatsword",
+   "from": "Give Ornifex the Ivory King's soul and 5,000 souls",
+   "needs": "Str 30, Dex 30, Int 8",
+   "weight": 14
+  },
+  {
+   "id": "boss-pursuers-ultra-greatsword",
+   "name": "Pursuer's Ultra Greatsword",
+   "firstSeen": "11-bastille-2",
+   "notes": "[Where it is on the route](step:11-bastille-2-trades)",
+   "kind": "Ultra greatsword",
+   "from": "Give Straid the Pursuer's soul and 1,500 souls",
+   "needs": "Str 30, Dex 18",
+   "weight": 18
+  },
+  {
+   "id": "boss-crypt-blacksword",
+   "name": "Crypt Blacksword",
+   "firstSeen": "78-r3-gutter",
+   "notes": "[Where it is on the route](step:78-r3-gutter-trade)",
+   "kind": "Ultra greatsword",
+   "from": "From the second playthrough: give Ornifex the Rotten's older soul and 10,000 souls",
+   "needs": "Str 40, Dex 10, Int 12, Fai 12",
+   "weight": 24
+  },
+  {
+   "id": "boss-lost-sinners-sword",
+   "name": "Lost Sinner's Sword",
+   "firstSeen": "30-black-gulch",
+   "notes": "[Where it is on the route](step:30-black-gulch-ornifex)",
+   "kind": "Ultra greatsword",
+   "from": "Give Ornifex the Lost Sinner's soul and 5,000 souls",
+   "needs": "Str 24, Dex 18",
+   "weight": 12
+  },
+  {
+   "id": "boss-dragonrider-twinblade",
+   "name": "Dragonrider Twinblade",
+   "firstSeen": "61-r2-wharf",
+   "notes": "[Where it is on the route](step:61-r2-wharf-trades)",
+   "kind": "Twinblade",
+   "from": "Give Straid a Dragonrider's soul and 1,500 souls",
+   "needs": "Str 20, Dex 22",
+   "weight": 18
+  },
+  {
+   "id": "boss-watchers-shield",
+   "name": "Watcher's Shield",
+   "firstSeen": "72-r2-throne",
+   "notes": "[Where it is on the route](step:72-r2-throne-shields)",
+   "kind": "Shield",
+   "from": "Give Ornifex the Throne Watcher's soul and 3,000 souls",
+   "needs": "Str 8, Dex 11",
+   "weight": 3
+  },
+  {
+   "id": "boss-kings-shield",
+   "name": "King's Shield",
+   "firstSeen": "82-r3-king",
+   "notes": "[Where it is on the route](step:82-r3-king-shield)",
+   "kind": "Shield",
+   "from": "Give Ornifex the Soul of the King and 10,000 souls",
+   "needs": "Str 16",
+   "weight": 5
+  },
+  {
+   "id": "boss-loyce-shield",
+   "name": "Loyce Shield",
+   "firstSeen": "52-frigid",
+   "notes": "[Where it is on the route](step:52-frigid-trade)",
+   "kind": "Shield",
+   "from": "Give Ornifex Zallen's soul and 1,200 souls",
+   "needs": "Str 12, Dex 15",
+   "weight": 4.5
+  },
+  {
+   "id": "boss-defenders-shield",
+   "name": "Defender's Shield",
+   "firstSeen": "72-r2-throne",
+   "notes": "[Where it is on the route](step:72-r2-throne-shields)",
+   "kind": "Shield",
+   "from": "Give Ornifex the Throne Defender's soul and 3,000 souls",
+   "needs": "Str 15",
+   "weight": 5
+  },
+  {
+   "id": "boss-kings-mirror",
+   "name": "King's Mirror",
+   "firstSeen": "68-r2-castle",
+   "notes": "[Where it is on the route](step:68-r2-castle-trades)",
+   "kind": "Greatshield",
+   "from": "Give Ornifex the Looking Glass Knight's soul and 3,000 souls",
+   "needs": "Str 35",
+   "weight": 14.5
+  },
+  {
+   "id": "boss-dragonrider-greatshield",
+   "name": "Dragonrider Greatshield",
+   "firstSeen": "68-r2-castle",
+   "notes": "[Where it is on the route](step:68-r2-castle-trades)",
+   "kind": "Greatshield",
+   "from": "Give Straid a Dragonrider's soul and 1,500 souls",
+   "needs": "Str 35",
+   "weight": 13.5
+  },
+  {
+   "id": "boss-pursuers-greatshield",
+   "name": "Pursuer's Greatshield",
+   "firstSeen": "61-r2-wharf",
+   "notes": "[Where it is on the route](step:61-r2-wharf-trades)",
+   "kind": "Greatshield",
+   "from": "Give Straid the Pursuer's soul and 1,500 souls",
+   "needs": "Str 38",
+   "weight": 16
+  }
+ ]
+}
