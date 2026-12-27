@@ -1,0 +1,185 @@
+{
+ "id": "armour",
+ "entries": [
+  {
+   "id": "set-adventurer",
+   "name": "Adventurer set",
+   "bonus": "Breakable objects drop loot 10% / 20% / 35% more often. Also 20% more scrap.",
+   "armour": "31, or 362 at +20",
+   "weight": 14,
+   "pieces": "Adventurer Goggles: armour 4, weight 2. Adventurer Tunic: armour 16, weight 8. Adventurer Leggings: armour 11, weight 4.",
+   "resistance": "Fire 4, bleed 5, root 6, radiation 5, corrosive 4, shock 6, frost 6.",
+   "source": "You start with the body and legs. The goggles need 5 bosses in one Survival run, or 50 Glowing Fragments and 1,000 scrap from Rigs. [Adventurer Goggles](step:23-survival-1-beat-five-bosses-run) [Adventurer Tunic, Adventurer Leggings](step:01-ward-13-reach-ward-13)"
+  },
+  {
+   "id": "set-akari",
+   "name": "Akari set",
+   "bonus": "After a perfect dodge: 7.5% / 15% / 30% faster fire rate, melee, reload and dodge for 20 seconds. The safe part of a dodge is also longer.",
+   "armour": "38, or 376 at +20",
+   "weight": 20,
+   "pieces": "Akari Mask: armour 9, weight 4. Akari Garb: armour 18, weight 10. Akari Leggings: armour 11, weight 6.",
+   "resistance": "Fire -4, bleed 5, root -6, radiation 6, corrosive 4, shock -2, frost 3.",
+   "source": "Behind the three doors of the Vault of the Herald on Rhom. [Route step](step:29-rhom-dungeons-vault-herald)"
+  },
+  {
+   "id": "set-bandit",
+   "name": "Bandit set",
+   "bonus": "A hit has a 10% / 20% / 35% chance to give the bullet back. Also 25% more ammo from pickups.",
+   "armour": "35, or 370 at +20",
+   "weight": 17,
+   "pieces": "Bandit's Mask: armour 6, weight 3. Bandit Jacket: armour 17, weight 9. Bandit Trousers: armour 12, weight 5.",
+   "resistance": "Fire -6, bleed 6, root 2, radiation -2, corrosive 4, shock -4, frost 3.",
+   "source": "Give Brabus the Pocket Watch on Earth. [Route step](step:27-earth-sites-trade-watch-brabus)"
+  },
+  {
+   "id": "set-carapace",
+   "name": "Carapace set",
+   "bonus": "After 15 seconds unhurt you take 7.5% / 15% / 25% less damage, and each hit wears it down. Also 5% more damage per piece.",
+   "armour": "73, or 446 at +20",
+   "weight": 65,
+   "pieces": "Carapace Great Helm: armour 16, weight 14. Carapace Shell: armour 35, weight 31. Carapace Greaves: armour 22, weight 20.",
+   "resistance": "Fire -5, bleed 2, root 7, radiation -7, corrosive 14, shock -6, frost 7.",
+   "source": "Trade Hardened Carapaces and 3,000 scrap in all to Mar'Gosh on Corsus while infected. [Route step](step:32-corsus-dungeons-trade-margosh)"
+  },
+  {
+   "id": "set-cultist",
+   "name": "Cultist set",
+   "bonus": "Mods last 30% / 60% / 100% longer. Also gives a little mod power all the time.",
+   "armour": "43, or 386 at +20",
+   "weight": 22,
+   "pieces": "Cultist Hat: armour 7, weight 3. Cultist Duster: armour 23, weight 12. Cultist Britches: armour 13, weight 7.",
+   "resistance": "Fire 3, bleed 8, root -4, radiation -6, corrosive -3, shock 6, frost 2.",
+   "source": "Your starting kit. [Route step](step:01-ward-13-choose-ex-cultist-kit)"
+  },
+  {
+   "id": "set-drifter",
+   "name": "Drifter set",
+   "bonus": "Sprinting, dodging and sliding stack 1.5% / 3% / 5% gun and melee damage, up to 5 times for 10 seconds. Also 15 more stamina a second.",
+   "armour": "52, or 404 at +20",
+   "weight": 32,
+   "pieces": "Drifter's Mask: armour 14, weight 8. Drifter's Overcoat: armour 25, weight 15. Drifter's Trousers: armour 13, weight 9.",
+   "resistance": "Fire 7, bleed -6, root 4, radiation -4, corrosive -5, shock 8, frost 5.",
+   "source": "Coat and trousers in the Founder's Hideout. The mask is a random find on Earth. [Drifter's Mask](step:27-earth-sites-find-drifter-mask) [Drifter's Overcoat, Drifter's Trousers](step:02-earth-1-search-founder-hideout)"
+  },
+  {
+   "id": "set-elder",
+   "name": "Elder set",
+   "bonus": "Using the Dragon Heart gives 7.5% / 15% / 30% more damage for 30 seconds. Also a 25% chance not to spend the charge.",
+   "armour": "41, or 382 at +20",
+   "weight": 21,
+   "pieces": "Elder Headdress: armour 12, weight 6. Elder Raiment: armour 17, weight 9. Elder Leggings: armour 12, weight 6.",
+   "resistance": "Fire 6, bleed -3, root -4, radiation -7, corrosive 7, shock 6, frost 1.",
+   "source": "Win the siege at the Martyr's Sanctuary on Yaesha. [Route step](step:35-yaesha-dungeons-martyr-sanctuary)"
+  },
+  {
+   "id": "set-hunter",
+   "name": "Hunter set",
+   "bonus": "5% / 10% / 20% more gun and weak spot damage. Also 20% less spread.",
+   "armour": "42, or 384 at +20",
+   "weight": 21,
+   "pieces": "Hunter Shroud: armour 9, weight 4. Hunter Trenchcoat: armour 21, weight 11. Hunter Pants: armour 12, weight 6.",
+   "resistance": "Fire -3, bleed 4, root -3, radiation 7, corrosive 6, shock -7, frost 2.",
+   "source": "Rigs sells all three for 1,000 scrap. [Route step](step:13-restock-buy-starting-kits)"
+  },
+  {
+   "id": "set-labyrinth",
+   "name": "Labyrinth set",
+   "bonus": "15% / 30% / 50% more mod damage. Also returns 10% of a mod's power when you use it.",
+   "armour": "58, or 416 at +20",
+   "weight": 49,
+   "pieces": "Labyrinth Helm: armour 15, weight 12. Labyrinth Armor: armour 27, weight 23. Labyrinth Greaves: armour 16, weight 14.",
+   "resistance": "Fire 7, bleed -7, root 11, radiation -1, corrosive 8, shock -10, frost 1.",
+   "source": "Use a third Cryptolith Sigil. [Route step](step:33-cryptolith-third-sigil)"
+  },
+  {
+   "id": "set-leto",
+   "name": "Leto's set",
+   "bonus": "1 piece: actions cost 25% less stamina. 2 pieces: less stagger. 3 pieces: 10% less damage taken, and 10% less again for each 10% of health missing, up to 5 times.",
+   "armour": "101, or 502 at +20",
+   "weight": 90,
+   "pieces": "Leto's Helmet: armour 20, weight 17. Leto's Armor: armour 51, weight 46. Leto's Leggings: armour 30, weight 27.",
+   "resistance": "Fire 10, bleed 10, root 10, radiation 10, corrosive 10, shock 10, frost 10.",
+   "source": "Solve the computer puzzle in Leto's Lab on Earth. [Route step](step:25-earth-dungeons-leto-lab)"
+  },
+  {
+   "id": "set-osseous",
+   "name": "Osseous set",
+   "bonus": "Hitting the same enemy builds up to 10% / 20% / 35% more damage, which fades. Also 5% faster melee and fire rate.",
+   "armour": "56, or 412 at +20",
+   "weight": 38,
+   "pieces": "Osseous Helm: armour 13, weight 10. Osseous Husk: armour 27, weight 19. Osseous Kilt: armour 16, weight 9.",
+   "resistance": "Fire 5, bleed 8, root 4, radiation 10, corrosive -7, shock -7, frost -4.",
+   "source": "Buy it from Wud on Rhom for 3,500 scrap, once you have heard all his secrets. [Route step](step:30-rhom-sites-buy-merchant-stock-secrets)"
+  },
+  {
+   "id": "set-radiant",
+   "name": "Radiant set",
+   "bonus": "Critical hits stack 0.75% / 1.5% / 3% critical hit chance and critical damage, up to 10 times for 3 seconds. Also 15% less recoil.",
+   "armour": "69, or 438 at +20",
+   "weight": 59,
+   "pieces": "Radiant Visage: armour 14, weight 12. Radiant Protector: armour 33, weight 29. Radiant Greaves: armour 22, weight 18.",
+   "resistance": "Fire 7, bleed 4, root -4, radiation -1, corrosive -13, shock 10, frost 9.",
+   "source": "The Stuck Merchant on Yaesha sells body and legs for 3,600 scrap. The helm is in her shrine. [Radiant Visage](step:36-yaesha-sites-open-guardian-shrine) [Radiant Protector, Radiant Greaves](step:36-yaesha-sites-buy-armour-spear)"
+  },
+  {
+   "id": "set-scavenger",
+   "name": "Scavenger set",
+   "bonus": "Scrap, iron and ammo pickups stack 0.5% / 1% / 2% more gun and melee damage and less damage taken, up to 10 times for 30 seconds. Also pulls pickups from 6 metres.",
+   "armour": "59, or 418 at +20",
+   "weight": 50,
+   "pieces": "Scavenger Helmet: armour 14, weight 13. Scavenger Armor: armour 29, weight 22. Scavenger Boots: armour 16, weight 15.",
+   "resistance": "Fire 7, bleed 7, root 7, radiation 8, corrosive -7, shock -7, frost -6.",
+   "source": "Win the fight in Judgement's Spear on Reisum. [Route step](step:38-reisum-small-magir-test)"
+  },
+  {
+   "id": "set-scrapper",
+   "name": "Scrapper set",
+   "bonus": "7.5% / 15% / 30% more damage to enemies within 5 metres. Also 15% less damage from them.",
+   "armour": "57, or 414 at +20",
+   "weight": 41,
+   "pieces": "Scrapper Helmet: armour 15, weight 12. Scrapper Bodyplate: armour 28, weight 20. Scrapper Workboots: armour 14, weight 9.",
+   "resistance": "Fire 2, bleed 11, root 7, radiation -1, corrosive -8, shock -8, frost 6.",
+   "source": "Rigs sells all three for 1,000 scrap. [Route step](step:13-restock-buy-starting-kits)"
+  },
+  {
+   "id": "set-slayer",
+   "name": "Slayer set",
+   "bonus": "After a reload the next hit deals 7.5% / 15% / 30% more, if it lands within 10 seconds. Also 10% faster reloads.",
+   "armour": "53, or 406 at +20",
+   "weight": 34,
+   "pieces": "Slayer Mask: armour 12, weight 9. Slayer Mantle: armour 26, weight 15. Slayer Boots: armour 15, weight 10.",
+   "resistance": "Fire -6, bleed 5, root 7, radiation -6, corrosive 9, shock -6, frost 6.",
+   "source": ":spoiler[Give the Guardian's Heart to the Iskal Queen on Corsus.] [Route step](step:09-corsus-2-give-heart-queen)"
+  },
+  {
+   "id": "set-twisted",
+   "name": "Twisted set",
+   "bonus": "At full health, 0.75% / 1.5% / 3% more melee and mod damage stacks every 3 seconds, up to 10 times. A hit removes one. Also 0.33 health a second.",
+   "armour": "57, or 414 at +20",
+   "weight": 47,
+   "pieces": "Twisted Hood: armour 11, weight 8. Twisted Cage: armour 28, weight 25. Twisted Tassets: armour 18, weight 14. Or for the head, Twisted Mask: armour 8, weight 5, root resistance 36 and every other resistance -6.",
+   "resistance": "Fire -15, bleed 7, root 14, radiation -2, corrosive 6, shock -1, frost 0.",
+   "source": "Craft it at The Gallows on Earth after the siege, for 10 Lumenite and 2,000 scrap. The Twisted Mask comes from the merchant in Junk Town and counts as the head piece. [Route step](step:26-earth-small-root-shrine) [Twisted Mask](step:26-earth-small-junk-town-twisted-mask)"
+  },
+  {
+   "id": "set-void",
+   "name": "Void set",
+   "bonus": "After 5 seconds unhurt you deal 7.5% / 15% / 25% more damage. When you are hit, it becomes the same amount of damage reduction for 5 seconds. Also 25% faster walking while aiming.",
+   "armour": "70, or 440 at +20",
+   "weight": 63,
+   "pieces": "Void Skull: armour 15, weight 13. Void Carapace: armour 34, weight 31. Void Greaves: armour 21, weight 19.",
+   "resistance": "Fire 6, bleed 7, root 7, radiation 10, corrosive -12, shock -5, frost -1.",
+   "source": "Craft it at the Monolith on Rhom for 15 Lumenite and 2,500 scrap. [Route step](step:30-rhom-sites-monolith)"
+  },
+  {
+   "id": "set-warlord",
+   "name": "Warlord set",
+   "bonus": "The Dragon Heart no longer heals. For 30 seconds you deal 10% / 25% / 35% more gun and melee damage and steal 1% / 2% / 3.5% health, while your own health drains. Kills heal 5%.",
+   "armour": "71, or 442 at +20",
+   "weight": 64,
+   "pieces": "Warlord Skull: armour 16, weight 14. Warlord Armor: armour 34, weight 31. Warlord Boots: armour 21, weight 19.",
+   "resistance": "Fire -5, bleed 5, root -11, radiation -3, corrosive 6, shock 6, frost 14.",
+   "source": "Look at the armour near Sebum's ship on Reisum before you give him the tusk. [Route step](step:38-reisum-small-look-armour-deal-sebum)"
+  }
+ ]
+}

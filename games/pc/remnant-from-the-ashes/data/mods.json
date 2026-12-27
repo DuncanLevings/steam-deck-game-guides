@@ -1,0 +1,244 @@
+{
+ "id": "mods",
+ "entries": [
+  {
+   "id": "mod-beckon",
+   "name": "Beckon",
+   "effect": "Summons a floating skull for 60 seconds, two at most. Each shot deals 40 damage, 120 on a fully upgraded gun.",
+   "power": "274.5 a charge",
+   "charges": 2,
+   "material": "Sentinel Shard, 5 Lumenite, 500 scrap",
+   "source": "Raze, a Rhom dungeon boss. McCabe makes the mod. [Route step](step:29-rhom-dungeons-raze)"
+  },
+  {
+   "id": "mod-blink-token",
+   "name": "Blink Token",
+   "effect": "Teleports you up to 13 metres. The blast deals 210 shock damage within 3 metres, 630 on a fully upgraded gun.",
+   "power": "274.5 a charge",
+   "charges": 3,
+   "material": "Blink Spear Shard, 5 Lumenite, 500 scrap",
+   "source": "Onslaught, a Yaesha dungeon boss. McCabe makes the mod. [Route step](step:35-yaesha-dungeons-onslaught)"
+  },
+  {
+   "id": "mod-blizzard",
+   "name": "Blizzard",
+   "effect": "A cloud rolls 30 metres forward for 8 seconds and rains icicles. Each deals 30 frost damage within 2 metres and builds frostbite.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Glacial Scepter, 5 Lumenite, 500 scrap",
+   "source": "Ikro, a Reisum dungeon boss. McCabe makes the mod. [Route step](step:37-reisum-dungeons-ikro)"
+  },
+  {
+   "id": "mod-breath-of-the-desert",
+   "name": "Breath of the Desert",
+   "effect": "Seven seeking shots with a 20 metre reach. Each deals 30 radiation damage, 90 on a fully upgraded gun.",
+   "power": "419.5 a charge",
+   "charges": 3,
+   "material": "Radioactive Skull, 5 Lumenite, 500 scrap",
+   "source": "Scourge, a Rhom dungeon boss. McCabe makes the mod. [Route step](step:29-rhom-dungeons-scourge)"
+  },
+  {
+   "id": "mod-cold-spear",
+   "name": "Cold Spear",
+   "effect": "Throws a spear that bursts for 50 frost damage within 3.5 metres, 150 on a fully upgraded gun, and adds 3 frostbite stacks. A direct hit freezes.",
+   "power": "550 a charge",
+   "charges": 2,
+   "material": "Jackal's Ivory, 5 Lumenite, 500 scrap",
+   "source": "Erfor, a Reisum dungeon boss. McCabe makes the mod. [Route step](step:37-reisum-dungeons-erfor)"
+  },
+  {
+   "id": "mod-corrosive-aura",
+   "name": "Corrosive Aura",
+   "effect": "A 5 metre aura moves with you for 30 seconds and corrodes enemies inside. Each stack lowers their defence by 5%. The game file allows 6 stacks, but the last patch notes say 5.",
+   "power": "550 a charge",
+   "charges": 1,
+   "material": "Slime Vessel, 5 Lumenite, 500 scrap",
+   "source": "Canker, a Corsus dungeon boss. McCabe makes the mod. [Route step](step:32-corsus-dungeons-canker)"
+  },
+  {
+   "id": "mod-explosive-shot",
+   "name": "Explosive Shot",
+   "effect": "An explosive round for 240 damage within 4 metres, 720 on a fully upgraded gun.",
+   "power": "550 a charge",
+   "charges": 3,
+   "material": "Shrapnel Shard, 5 Lumenite, 500 scrap",
+   "source": "Brabus, an Earth dungeon boss. Trading him the watch instead gives no shard. McCabe makes the mod. [Route step](step:25-earth-dungeons-brabus)"
+  },
+  {
+   "id": "mod-fan-of-knives",
+   "name": "Fan Of Knives",
+   "effect": "Seven knives for 20 damage each, 60 on a fully upgraded gun. They cause bleeding: 200 damage over 20 seconds, 600 on a fully upgraded gun.",
+   "power": "550 a charge",
+   "charges": 2,
+   "material": "Silver Fragment, 5 Lumenite, 500 scrap",
+   "source": "Tian, a Reisum dungeon boss. McCabe makes the mod. [Route step](step:37-reisum-dungeons-tian)"
+  },
+  {
+   "id": "mod-flicker-cloak",
+   "name": "Flicker Cloak",
+   "effect": "A shield that absorbs half your health in damage, all of it on a fully upgraded gun. Lasts 15 seconds and stops you staggering. 10 second wait before it can be used again.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Displacement Crystal, 5 Lumenite, 500 scrap",
+   "source": "Splitter and Riphide, an Earth dungeon boss. McCabe makes the mod. [Route step](step:25-earth-dungeons-splitter-riphide)"
+  },
+  {
+   "id": "mod-frozen-mist",
+   "name": "Frozen Mist",
+   "effect": "A shot that leaves a 3 metre freezing cloud for 10 seconds. It deals 10 frost damage, 30 on a fully upgraded gun, and a direct hit adds 3 frostbite stacks.",
+   "power": "550 a charge",
+   "charges": 3,
+   "material": "Obryk's Bracelet, 5 Lumenite, 500 scrap",
+   "source": "Obryk, a Reisum dungeon boss. McCabe makes the mod. [Route step](step:37-reisum-dungeons-obryk)"
+  },
+  {
+   "id": "mod-hot-shot",
+   "name": "Hot Shot",
+   "effect": "For 15 seconds your bullets deal 15% extra damage as fire and can set enemies burning for 100 damage over 10 seconds.",
+   "power": "500 a charge",
+   "charges": 1,
+   "source": "McCabe sells it for 750 scrap. [Route step](step:13-restock-buy-mccabe-mods)"
+  },
+  {
+   "id": "mod-howlers-immunity",
+   "name": "Howler's Immunity",
+   "effect": "You take 15% less damage for 30 seconds, 25% less on a fully upgraded gun. Elemental resistance rises by the same number.",
+   "power": "750 a charge",
+   "charges": 1,
+   "material": "Hound Choker, 5 Lumenite, 500 scrap",
+   "source": "Maul, a Rhom dungeon boss. McCabe makes the mod. [Route step](step:29-rhom-dungeons-maul)"
+  },
+  {
+   "id": "mod-hunters-mark",
+   "name": "Hunter's Mark",
+   "effect": "Outlines every enemy within 35 metres for 30 seconds. You are 10% more likely to land a critical hit on them, 20% on a fully upgraded gun.",
+   "power": "500 a charge",
+   "charges": 1,
+   "source": "McCabe sells it for 750 scrap. [Route step](step:13-restock-buy-mccabe-mods)"
+  },
+  {
+   "id": "mod-iron-sentinel",
+   "name": "Iron Sentinel",
+   "effect": "Sets up a turret for 30 seconds, two at most. It fires 5 shots a second for 5 damage each, 15 on a fully upgraded gun.",
+   "power": "550 a charge",
+   "charges": 2,
+   "material": "Ancient Core, 5 Lumenite, 500 scrap",
+   "source": "The Ancient Construct on Rhom, woken after Maul is dead. McCabe makes the mod. [Route step](step:30-rhom-sites-wake-ancient-construct)"
+  },
+  {
+   "id": "mod-mantle-of-thorns",
+   "name": "Mantle of Thorns",
+   "effect": "For 60 seconds you take 20% less melee damage, 35% less on a fully upgraded gun, and stagger less. Attackers take back 120% of their melee damage, 240% on a fully upgraded gun.",
+   "power": "550 a charge",
+   "charges": 1,
+   "material": "Flesh Barb, 5 Lumenite, 500 scrap",
+   "source": "Gorefist, an Earth dungeon boss. McCabe makes the mod. [Route step](step:25-earth-dungeons-gorefist)"
+  },
+  {
+   "id": "mod-menders-aura",
+   "name": "Mender's Aura",
+   "effect": "A healing circle, 2.3 metres wide from its centre, that restores 10 health a second for 10 seconds, 20 seconds on a fully upgraded gun.",
+   "power": "1650 a charge",
+   "charges": 2,
+   "source": "Comes with the Ex-Cultist kit. McCabe sells it for 750 scrap. [Route step](step:01-ward-13-choose-ex-cultist-kit)"
+  },
+  {
+   "id": "mod-rattle-weed",
+   "name": "Rattle Weed",
+   "effect": "Throws out a decoy with 200 health. Enemies within 10 metres, 15 on a fully upgraded gun, attack it for 10 seconds. Strong enemies ignore it.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Shadewood, 5 Lumenite, 500 scrap",
+   "source": "Shroud, an Earth dungeon boss. McCabe makes the mod. [Route step](step:25-earth-dungeons-shroud)"
+  },
+  {
+   "id": "mod-rift-walker",
+   "name": "Rift Walker",
+   "effect": "For 2.8 seconds nothing can hurt you and you move 30% faster. A copy stays behind to draw enemies, then explodes for 250 damage within 5.5 metres, 750 on a fully upgraded gun. 15 second wait before it can be used again.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Luminous Gland, 5 Lumenite, 500 scrap",
+   "source": "Dream Eater, a Corsus dungeon boss. McCabe makes the mod. [Route step](step:32-corsus-dungeons-dream-eater)"
+  },
+  {
+   "id": "mod-seed-caller",
+   "name": "Seed Caller",
+   "effect": "Summons a root creature for 30 seconds, two at most. Its hits deal 50 damage, 150 on a fully upgraded gun.",
+   "power": "274.5 a charge",
+   "charges": 2,
+   "material": "Hollow Seed, 5 Lumenite, 500 scrap",
+   "source": "Mangler, an Earth dungeon boss. McCabe makes the mod. [Route step](step:25-earth-dungeons-mangler)"
+  },
+  {
+   "id": "mod-seeker",
+   "name": "Seeker",
+   "effect": "Summons a beetle that runs at an enemy and explodes for 160 corrosive damage within 4 metres, 480 on a fully upgraded gun. Three at most. In the unmodded game it doesn't gain your elemental or critical hit bonuses.",
+   "power": "274.5 a charge",
+   "charges": 3,
+   "material": "Iskal Husk, 5 Lumenite, 500 scrap",
+   "source": ":spoiler[The Iskal Queen, after a stalactite falls on her]. McCabe makes the mod. [Route step](step:31-corsus-bosses-iskal-queen-stalactite)"
+  },
+  {
+   "id": "mod-song-of-swords",
+   "name": "Song of Swords",
+   "effect": "You deal 10% more damage for 30 seconds, 20% more on a fully upgraded gun. Summons gain the same.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Kin Caller's Bell, 5 Lumenite, 500 scrap",
+   "source": "Warden, a Yaesha dungeon boss. McCabe makes the mod. [Route step](step:35-yaesha-dungeons-warden)"
+  },
+  {
+   "id": "mod-stormcaller",
+   "name": "Stormcaller",
+   "effect": "A storm around you for 12 seconds. Lightning deals 40 shock damage within 35 metres, 120 on a fully upgraded gun, and you take 50% less damage. Press RB again to end it.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Storm Crystal, 5 Lumenite, 500 scrap",
+   "source": "Stormcaller, a Yaesha dungeon boss. McCabe makes the mod. [Route step](step:35-yaesha-dungeons-stormcaller)"
+  },
+  {
+   "id": "mod-swarm",
+   "name": "Swarm",
+   "effect": "Insects chase enemies within 20 metres for 15 seconds and bite for 5 corrosive damage each time, 15 on a fully upgraded gun.",
+   "power": "750 a charge",
+   "charges": 1,
+   "material": "Swarm Tusk, 5 Lumenite, 500 scrap",
+   "source": "The Thrall, a Corsus dungeon boss. McCabe makes the mod. [Route step](step:32-corsus-dungeons-thrall)"
+  },
+  {
+   "id": "mod-unstable-quills",
+   "name": "Unstable Quills",
+   "effect": "Fires 12 quills that stick. Press RB again to burst them for 15 corrosive damage each within 2.5 metres, 45 on a fully upgraded gun. Shoot the target until they glow first and the burst doubles.",
+   "power": "550 a charge",
+   "charges": 3,
+   "material": "Barbed Sinew, 5 Lumenite, 500 scrap",
+   "source": "Barbed Terror, a Corsus dungeon boss. McCabe makes the mod. [Route step](step:32-corsus-dungeons-barbed-terror)"
+  },
+  {
+   "id": "mod-veil-of-the-black-tear",
+   "name": "Veil of the Black Tear",
+   "effect": "A 5 metre bubble that stops enemy shots for 10 seconds, 15 on a fully upgraded gun. You can shoot out of it.",
+   "power": "1100 a charge",
+   "charges": 1,
+   "material": "Black Tear, 5 Lumenite, 500 scrap",
+   "source": "Shade and Shatter, a Rhom dungeon boss. McCabe makes the mod. [Route step](step:29-rhom-dungeons-shade-shatter)"
+  },
+  {
+   "id": "mod-very-good-boy",
+   "name": "Very Good Boy",
+   "effect": "Summons a hound for 60 seconds. Its bites deal 80 damage, 240 on a fully upgraded gun. Pet it with X for 5% more.",
+   "power": "275 a charge",
+   "charges": 1,
+   "source": "Pet the friendly hound near Wud on Rhom. [Route step](step:30-rhom-sites-pet-friendly-hound)"
+  },
+  {
+   "id": "mod-wildfire-shot",
+   "name": "Wildfire Shot",
+   "effect": "A fireball for 25 damage within 2 metres, 75 on a fully upgraded gun. It sets enemies burning for 100 damage over 10 seconds, up to 3 times over.",
+   "power": "274.5 a charge",
+   "charges": 2,
+   "material": "Zephyr's Conduit, 5 Lumenite, 500 scrap",
+   "source": "Scald and Sear, a Yaesha dungeon boss. McCabe makes the mod. [Route step](step:35-yaesha-dungeons-scald-sear)"
+  }
+ ]
+}
