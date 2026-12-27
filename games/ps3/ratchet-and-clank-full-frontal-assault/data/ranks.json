@@ -1,0 +1,51 @@
+{
+  "id": "ranks",
+  "entries": [
+    {
+      "id": "recruit",
+      "name": "Recruit",
+      "medals": 0,
+      "perks": "Starting rank"
+    },
+    {
+      "id": "cadet",
+      "name": "Cadet",
+      "medals": 1,
+      "perks": "Enhanced Hyper-Strike. Korgon gains a weapon node (Thundersmack)",
+      "skillPoint": "[QForce Cadet](db:skill-points/sp-cadet)",
+      "route": "[Step](step:01-korgon-refinery-thresholds-reached)"
+    },
+    {
+      "id": "officer",
+      "name": "Officer",
+      "medals": 3,
+      "perks": "Fast and Swarmer Hoverboots. Extra weapon nodes on Korgon, Balkai and the Harvester",
+      "skillPoint": "[QForce Officer](db:skill-points/sp-officer)",
+      "route": "[Step](step:02-hidden-city-of-balkai-thresholds-reached)"
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "medals": 5,
+      "perks": "Health regeneration and the armoured skins. More weapon nodes in earlier levels",
+      "skillPoint": "[QForce Hero](db:skill-points/sp-hero)",
+      "route": "[Step](step:03-plasma-harvester-thresholds-reached)"
+    },
+    {
+      "id": "legend",
+      "name": "Legend",
+      "medals": 9,
+      "perks": "Box Breaker",
+      "skillPoint": "[QForce Legend](db:skill-points/sp-legend)",
+      "route": "[Step](step:05-zurgos-lair-thresholds-reached)"
+    },
+    {
+      "id": "master",
+      "name": "Master",
+      "medals": 13,
+      "perks": "Super Fast Hoverboot",
+      "skillPoint": "[QForce Master](db:skill-points/sp-master)",
+      "route": "[Step](step:09-snow-storm-and-purchases-thresholds-reached)"
+    }
+  ]
+}

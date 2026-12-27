@@ -1,0 +1,111 @@
+{
+  "id": "enemies",
+  "entries": [
+    {
+      "id": "grungoid",
+      "name": "Grungoid",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Waves and bases from Korgon Refinery onward; elites in the last two levels",
+      "notes": "A few hits from one can destroy a generator. Health not decoded"
+    },
+    {
+      "id": "anthropod",
+      "name": "Anthropod",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery only",
+      "hp": 1,
+      "notes": "Health is matched to the beetle rows of the game table; to be confirmed while playing"
+    },
+    {
+      "id": "grungoid-turret",
+      "name": "Grungoid turret",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Enemy positions, first seen on Korgon Refinery",
+      "hp": 15,
+      "elite": "Larger versions 25 and 30",
+      "freeze": 4,
+      "notes": "Health is matched to the Grungarian turret rows of the game table; to be confirmed while playing"
+    },
+    {
+      "id": "grungarian-brawler",
+      "name": "Grungarian Brawler",
+      "firstSeen": "01-korgon-refinery",
+      "where": "All four base levels; elites in the last two levels",
+      "hp": 18,
+      "elite": "Elite 36",
+      "freeze": 15,
+      "notes": "Elite freeze value 20. Keep them off you with the Pyro Blaster. Melee kills count for [Save Ammo, Smack a Fool](db:skill-points/sp-fisticuffs)"
+    },
+    {
+      "id": "missile-minion",
+      "name": "Missile Minion",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery, Balkai and the Plasma Harvester",
+      "hp": 200,
+      "elite": "Other variants in the table: 300, 375, 90",
+      "notes": "Which variant is which is not settled"
+    },
+    {
+      "id": "grungarian-soldier",
+      "name": "Grungarian Soldier",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "where": "From Hidden City of Balkai",
+      "hp": 20,
+      "elite": "Stronger versions 28 and 35",
+      "notes": "Weakest while reloading. Health is matched to the shooter rows of the game table; to be confirmed while playing"
+    },
+    {
+      "id": "grungarian-demolitionist",
+      "name": "Grungarian Demolitionist",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "where": "From Hidden City of Balkai; elites in the last two levels",
+      "hp": 24,
+      "elite": "Stronger versions 42 and 34",
+      "freeze": 15,
+      "notes": "Goes for turrets first. Health is matched to the mortar rows of the game table; to be confirmed while playing"
+    },
+    {
+      "id": "grungarian-bomber",
+      "name": "Grungarian Bomber",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "where": "From Hidden City of Balkai (a mini-boss there)",
+      "notes": "Flies, so mines do nothing to it. A Doppelbanger can buy time. Health not decoded on its own"
+    },
+    {
+      "id": "wrecking-drone",
+      "name": "Grungarian Wrecking Drone",
+      "firstSeen": "03-plasma-harvester",
+      "where": "The Plasma Harvester and Zurgo's Lair",
+      "hp": 17.5,
+      "freeze": 25,
+      "notes": "Kill it next to other enemies"
+    },
+    {
+      "id": "grungarian-tank",
+      "name": "Grungarian Tank",
+      "firstSeen": "03-plasma-harvester",
+      "where": "Plasma Harvester, the Snow Storm and Balkai final assaults",
+      "hp": 600,
+      "elite": "Elite 1,000",
+      "freeze": 600,
+      "notes": "Warmonger Turrets are the best answer; a dancing tank pauses its arrival countdown"
+    },
+    {
+      "id": "grungoth",
+      "name": "Grungoth",
+      "firstSeen": "04-balkai-snow-storm",
+      "where": "The Snow Storm only",
+      "hp": 300,
+      "freeze": 400,
+      "notes": "Health is matched to the yeti row of the game table; to be confirmed while playing"
+    },
+    {
+      "id": "stuart-zurgo",
+      "name": "Stuart Zurgo",
+      "firstSeen": "05-zurgos-lair",
+      "where": "The final fight in Zurgo's Lair",
+      "hp": 3500,
+      "notes": "The level script sets this health, overriding the table value"
+    }
+  ]
+}

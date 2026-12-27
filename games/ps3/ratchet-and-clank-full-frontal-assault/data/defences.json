@@ -1,0 +1,143 @@
+{
+  "id": "defences",
+  "entries": [
+    {
+      "id": "fusion-turret",
+      "name": "Fusion Turret",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "type": "Turret",
+      "price": 2000,
+      "health": 40,
+      "unlocked": "Sold from Hidden City of Balkai; also on Korgon once two levels are done",
+      "effect": "2 damage a shot, 2 shots a second, range 35, 10-shot clip, 5 s reload",
+      "skillPoints": "[First buy](db:skill-points/sp-fusion-turret-consumer), [25 bought](db:skill-points/sp-fusion-turret-hoarder)",
+      "route": "[Step](step:02-hidden-city-of-balkai-buy-fusion-turret-plasma)"
+    },
+    {
+      "id": "pyro-turret",
+      "name": "Pyro Turret",
+      "firstSeen": "01-korgon-refinery",
+      "type": "Turret",
+      "price": 1250,
+      "health": 40,
+      "unlocked": "Sold from the first Korgon Refinery visit",
+      "effect": "1.5 damage a second, range 12, 3 s reload",
+      "skillPoints": "[First buy](db:skill-points/sp-pyro-turret-consumer), [25 bought](db:skill-points/sp-pyro-turret-hoarder)",
+      "route": "[Step](step:01-korgon-refinery-korgon-first-weapons-tutorial)"
+    },
+    {
+      "id": "warmonger-turret",
+      "name": "Warmonger Turret",
+      "firstSeen": "03-plasma-harvester",
+      "type": "Turret",
+      "price": 3000,
+      "health": 40,
+      "unlocked": "Sold from the Plasma Harvester; also on Korgon once three levels are done",
+      "effect": "12 damage a rocket, range 40, 4-rocket clip, 5 s reload",
+      "skillPoints": "[First buy](db:skill-points/sp-warmonger-turret-consumer), [25 bought](db:skill-points/sp-warmonger-turret-hoarder)",
+      "route": "[Step](step:03-plasma-harvester-buy-warmonger-turret-groovitron)"
+    },
+    {
+      "id": "cryo-turret",
+      "name": "Cryo Turret",
+      "firstSeen": "04-balkai-snow-storm",
+      "type": "Turret",
+      "price": 3500,
+      "health": 40,
+      "unlocked": "Sold from the Snow Storm; replays of earlier levels get it after that",
+      "effect": "Freezes: 12 freeze damage a shot, range 25, 4-shot clip, 4 s reload",
+      "skillPoints": "[First buy](db:skill-points/sp-cryo-turret-consumer), [25 bought](db:skill-points/sp-cryo-turret-hoarder)",
+      "route": "[Step](step:04-balkai-snow-storm-buy-cryo-turret-transmorpher)"
+    },
+    {
+      "id": "chrono-mine",
+      "name": "Chrono Mine",
+      "firstSeen": "01-korgon-refinery",
+      "type": "Mine",
+      "price": 300,
+      "unlocked": "Sold from the first Korgon Refinery visit",
+      "effect": "Slows enemies to 25% speed for 6 s",
+      "skillPoints": "[First buy](db:skill-points/sp-chrono-mine-consumer), [25 bought](db:skill-points/sp-chrono-mine-hoarder)",
+      "route": "[Step](step:01-korgon-refinery-korgon-first-weapons-tutorial)"
+    },
+    {
+      "id": "plasma-mine",
+      "name": "Plasma Mine",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "type": "Mine",
+      "price": 300,
+      "unlocked": "Sold from Hidden City of Balkai; also on Korgon once two levels are done",
+      "effect": "15 damage: most on the blast, the rest over 6 s",
+      "skillPoints": "[First buy](db:skill-points/sp-plasma-mine-consumer), [25 bought](db:skill-points/sp-plasma-mine-hoarder)",
+      "route": "[Step](step:02-hidden-city-of-balkai-buy-fusion-turret-plasma)"
+    },
+    {
+      "id": "transmorpher-mine",
+      "name": "Transmorpher Mine",
+      "firstSeen": "04-balkai-snow-storm",
+      "type": "Mine",
+      "price": 500,
+      "unlocked": "Sold from the Snow Storm; replays of earlier levels get it after that",
+      "effect": "Turns enemies into bunnies (250 damage value); rearms after 6 s",
+      "skillPoints": "[First buy](db:skill-points/sp-transmorpher-mine-consumer), [25 bought](db:skill-points/sp-transmorpher-mine-hoarder)",
+      "route": "[Step](step:04-balkai-snow-storm-buy-cryo-turret-transmorpher)"
+    },
+    {
+      "id": "groovitron-mine",
+      "name": "Groovitron Mine",
+      "firstSeen": "03-plasma-harvester",
+      "type": "Mine",
+      "price": 500,
+      "unlocked": "Sold from the Plasma Harvester; also on Korgon once three levels are done",
+      "effect": "Makes enemies in range dance for 12 s",
+      "skillPoints": "[First buy](db:skill-points/sp-groove-mine-consumer), [25 bought](db:skill-points/sp-groove-mine-hoarder)",
+      "route": "[Step](step:03-plasma-harvester-buy-warmonger-turret-groovitron)"
+    },
+    {
+      "id": "light-versa-barrier",
+      "name": "Light Versa-Barrier",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "type": "Barrier",
+      "price": 600,
+      "health": 150,
+      "unlocked": "Sold from Hidden City of Balkai (Korgon has no barrier spots on a first visit)",
+      "effect": "Stalls ground troops; also called the Standard Barrier",
+      "skillPoints": "[First buy](db:skill-points/sp-light-versa-barrier-consumer), [25 bought](db:skill-points/sp-light-versa-barrier-hoarder)",
+      "route": "[Step](step:02-hidden-city-of-balkai-buy-fusion-turret-plasma)"
+    },
+    {
+      "id": "heavy-versa-barrier",
+      "name": "Heavy Versa-Barrier",
+      "firstSeen": "03-plasma-harvester",
+      "type": "Barrier",
+      "price": 1000,
+      "health": 250,
+      "unlocked": "Sold from the Plasma Harvester",
+      "effect": "A tougher barrier; also called the Heavy Barrier",
+      "skillPoints": "[First buy](db:skill-points/sp-heavy-versa-barrier-consumer), [25 bought](db:skill-points/sp-heavy-versa-barrier-hoarder)",
+      "route": "[Step](step:03-plasma-harvester-buy-warmonger-turret-groovitron)"
+    },
+    {
+      "id": "shock-versa-barrier",
+      "name": "Shock Versa-Barrier",
+      "firstSeen": "04-balkai-snow-storm",
+      "type": "Barrier",
+      "price": 2000,
+      "health": 250,
+      "unlocked": "Sold from the Snow Storm; replays of earlier levels get it after that",
+      "effect": "Also called the Electro Barrier: 1 contact damage and a 20-damage burst (radius 15) when destroyed",
+      "skillPoints": "[First buy](db:skill-points/sp-shock-versa-barrier-consumer), [25 bought](db:skill-points/sp-shock-versa-barrier-hoarder)",
+      "route": "[Step](step:04-balkai-snow-storm-buy-cryo-turret-transmorpher)"
+    },
+    {
+      "id": "plasma-barrier",
+      "name": "Plasma Barrier",
+      "type": "Barrier",
+      "price": 2500,
+      "health": 250,
+      "unlocked": "Not sold in any campaign level (competitive mode only)",
+      "effect": "6 contact damage to enemies, 5 to heroes",
+      "skillPoints": "None"
+    }
+  ]
+}

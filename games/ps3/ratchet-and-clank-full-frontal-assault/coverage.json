@@ -1,4 +1,2193 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "t-the-collector",
+      "name": "The Collector",
+      "desc": "Earn every other trophy, online ones included (Platinum)",
+      "steps": [],
+      "excluded": "Needs the excluded online trophies"
+    },
+    {
+      "id": "t-lets-set-up-camp",
+      "name": "Let's Set up Camp",
+      "desc": "Get through the opening on the Phoenix II and restart the Q-Force (story) (Bronze)",
+      "steps": [
+        "01-korgon-refinery-phoenix-ii-pick-hero"
+      ]
+    },
+    {
+      "id": "t-smorgasbord-of-destruction",
+      "name": "Smorgasbord of Destruction",
+      "desc": "In one level, buy at least one of each of the four turret types (Bronze)",
+      "steps": [
+        "04-balkai-snow-storm-buy-cryo-turret-transmorpher"
+      ]
+    },
+    {
+      "id": "t-hoverboot-madness",
+      "name": "Hoverboot Madness",
+      "desc": "Korgon Refinery: hoverboot across to the major weapon node without landing on the moving platforms (Bronze)",
+      "steps": [
+        "01-korgon-refinery-key-node-bolt-crank"
+      ]
+    },
+    {
+      "id": "t-variety-is-the-spice-of-life",
+      "name": "Variety is the Spice of Life",
+      "desc": "Use each weapon at least once (Bronze)",
+      "steps": [
+        "03-plasma-harvester-weapon-used-least-once"
+      ]
+    },
+    {
+      "id": "t-qforce-activate",
+      "name": "QForce, Activate!",
+      "desc": "Play in co-op (split screen works offline) (Bronze)",
+      "steps": [
+        "05-zurgos-lair-play-co-op-split"
+      ]
+    },
+    {
+      "id": "t-hero-academy",
+      "name": "Hero Academy",
+      "desc": "Play one ranked match (Bronze)",
+      "steps": [],
+      "excluded": "Needs a ranked online match; online play is out of scope"
+    },
+    {
+      "id": "t-custom-job",
+      "name": "Custom Job",
+      "desc": "Play one custom competitive match (Bronze)",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "t-fear-does-not-exist",
+      "name": "Fear Does Not Exist…",
+      "desc": "Play 5 competitive matches (Bronze)",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "t-no-tank-you",
+      "name": "No Tank You",
+      "desc": "Destroy a tank before it gets to your base (Silver)",
+      "steps": [
+        "03-plasma-harvester-timed-tanks-kill-one"
+      ]
+    },
+    {
+      "id": "t-zurgos-revenge",
+      "name": "Zurgo's Revenge",
+      "desc": "Restore the three planetary defence centres and see the scene that follows (story) (Silver)",
+      "steps": [
+        "03-plasma-harvester-phoenix-ii-bridge-scene"
+      ]
+    },
+    {
+      "id": "t-rack-em-and-hack-em",
+      "name": "Rack 'em and Hack 'em",
+      "desc": "Collect every bonus segment on five hacking puzzles in a row (Silver)",
+      "steps": [
+        "02-hidden-city-of-balkai-hacker-puzzles-white-segment"
+      ]
+    },
+    {
+      "id": "t-intergalactic-dance-party",
+      "name": "Intergalactic Dance Party",
+      "desc": "Make at least one of every enemy type dance with the Groovitron (Silver)",
+      "steps": [
+        "06-korgon-defenseless-groovitron-anthropods-missile-minion"
+      ]
+    },
+    {
+      "id": "t-a-night-at-the-mansion",
+      "name": "A Night at the Mansion",
+      "desc": "Have 8 enemies turned into bunnies dancing at the same moment (Silver)",
+      "steps": [
+        "07-target-times-korgon-balkai-korgon-transmorpher-mines-crowd"
+      ]
+    },
+    {
+      "id": "t-crushed-ice",
+      "name": "Crushed Ice",
+      "desc": "Shatter 25 frozen enemies, counted across all levels (Silver)",
+      "steps": [
+        "02-hidden-city-of-balkai-shatter-frozen-enemies-cryoshot"
+      ]
+    },
+    {
+      "id": "t-ironmadman",
+      "name": "Ironmadman",
+      "desc": "Across all play: hoverboot 112 miles, run 26.2 miles and glide 2.4 miles (Gold)",
+      "steps": [
+        "14-ironmadman-2-run-no-boots-26"
+      ]
+    },
+    {
+      "id": "t-qforce-master",
+      "name": "QForce Master",
+      "desc": "Reach the rank of Master ([ranks](db:ranks/master)) (Silver)",
+      "steps": [
+        "09-snow-storm-and-purchases-thresholds-reached"
+      ]
+    },
+    {
+      "id": "t-defenseless",
+      "name": "Defenseless",
+      "desc": "Finish any level except the final one without buying a single defence (Gold)",
+      "steps": [
+        "06-korgon-defenseless-major-assault-without-defences"
+      ]
+    },
+    {
+      "id": "t-peace-through-ridiculous-firepower",
+      "name": "Peace through Ridiculous Firepower",
+      "desc": "Deal the final blow to 10 tanks, counted across all levels (Gold)",
+      "steps": [
+        "08-proteus-crates-target-time-killing-blow-timed-tanks"
+      ]
+    },
+    {
+      "id": "t-save-ammo-smack-a-fool",
+      "name": "Save Ammo, Smack a Fool",
+      "desc": "Finish off 50 Brawlers with your melee weapon (Gold)",
+      "steps": [
+        "07-target-times-korgon-balkai-brawler-melee-kills-50"
+      ]
+    },
+    {
+      "id": "t-ready-for-armageddon",
+      "name": "Ready for Armageddon",
+      "desc": "Get every weapon to V3 (Gold)",
+      "steps": [
+        "11-weapons-to-v3-11-weapons-v3"
+      ]
+    },
+    {
+      "id": "t-back-to-the-basement",
+      "name": "Back to the Basement",
+      "desc": "Finish the campaign (awarded with update 01.04 or later) (Gold)",
+      "steps": [
+        "05-zurgos-lair-stuart-zurgo-qwark-mech"
+      ]
+    },
+    {
+      "id": "t-over-the-top",
+      "name": "Over the Top",
+      "desc": "Beat any three of the five Insomniac Challenge times (Gold)",
+      "steps": [
+        "17-insomniac-zurgo-lair-under-8-26"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "sp-q-force",
+      "group": "Skill Points",
+      "name": "Let's Set up Camp",
+      "desc": "Get through the opening on the Phoenix II and restart the Q-Force (story)",
+      "steps": [
+        "01-korgon-refinery-phoenix-ii-pick-hero"
+      ]
+    },
+    {
+      "id": "sp-base-defender",
+      "group": "Skill Points",
+      "name": "Defenseless",
+      "desc": "Finish any level except the final one without buying a single defence",
+      "steps": [
+        "06-korgon-defenseless-major-assault-without-defences"
+      ]
+    },
+    {
+      "id": "sp-build-or-die",
+      "group": "Skill Points",
+      "name": "Smorgasbord of Destruction",
+      "desc": "In one level, buy at least one of each of the four turret types",
+      "steps": [
+        "04-balkai-snow-storm-buy-cryo-turret-transmorpher"
+      ]
+    },
+    {
+      "id": "sp-no-tank-you",
+      "group": "Skill Points",
+      "name": "No Tank You",
+      "desc": "Destroy a tank before it gets to your base",
+      "steps": [
+        "03-plasma-harvester-timed-tanks-kill-one"
+      ]
+    },
+    {
+      "id": "sp-tank-killer",
+      "group": "Skill Points",
+      "name": "Peace through Ridiculous Firepower (trophy file)",
+      "desc": "Deal the final blow to 10 tanks, counted across all levels",
+      "steps": [
+        "08-proteus-crates-target-time-killing-blow-timed-tanks"
+      ]
+    },
+    {
+      "id": "sp-hoverjump",
+      "group": "Skill Points",
+      "name": "Hoverboot Madness",
+      "desc": "Korgon Refinery: hoverboot across to the major weapon node without landing on the moving platforms",
+      "steps": [
+        "01-korgon-refinery-key-node-bolt-crank"
+      ]
+    },
+    {
+      "id": "sp-revenge-of-the-nerd",
+      "group": "Skill Points",
+      "name": "Zurgo's Revenge",
+      "desc": "Restore the three planetary defence centres and see the scene that follows (story)",
+      "steps": [
+        "03-plasma-harvester-phoenix-ii-bridge-scene"
+      ]
+    },
+    {
+      "id": "sp-expert-hacker",
+      "group": "Skill Points",
+      "name": "Rack 'em and Hack 'em",
+      "desc": "Collect every bonus segment on five hacking puzzles in a row",
+      "steps": [
+        "02-hidden-city-of-balkai-hacker-puzzles-white-segment"
+      ]
+    },
+    {
+      "id": "sp-dance-instructor",
+      "group": "Skill Points",
+      "name": "Intergalactic Dance Party",
+      "desc": "Make at least one of every enemy type dance with the Groovitron",
+      "steps": [
+        "06-korgon-defenseless-groovitron-anthropods-missile-minion"
+      ]
+    },
+    {
+      "id": "sp-a-night-at-the-mansion",
+      "group": "Skill Points",
+      "name": "A Night at the Mansion",
+      "desc": "Have 8 enemies turned into bunnies dancing at the same moment",
+      "steps": [
+        "07-target-times-korgon-balkai-korgon-transmorpher-mines-crowd"
+      ]
+    },
+    {
+      "id": "sp-fisticuffs",
+      "group": "Skill Points",
+      "name": "Save Ammo, Smack a Fool",
+      "desc": "Finish off 50 Brawlers with your melee weapon",
+      "steps": [
+        "07-target-times-korgon-balkai-brawler-melee-kills-50"
+      ]
+    },
+    {
+      "id": "sp-ice-cube-maker",
+      "group": "Skill Points",
+      "name": "Crushed Ice",
+      "desc": "Shatter 25 frozen enemies, counted across all levels",
+      "steps": [
+        "02-hidden-city-of-balkai-shatter-frozen-enemies-cryoshot"
+      ]
+    },
+    {
+      "id": "sp-ironmadman",
+      "group": "Skill Points",
+      "name": "Iron Mad Man",
+      "desc": "Across all play: hoverboot 112 miles, run 26.2 miles and glide 2.4 miles",
+      "steps": [
+        "14-ironmadman-2-run-no-boots-26"
+      ]
+    },
+    {
+      "id": "sp-weapons-aficionado",
+      "group": "Skill Points",
+      "name": "Variety is the Spice of Life",
+      "desc": "Use each weapon at least once",
+      "steps": [
+        "03-plasma-harvester-weapon-used-least-once"
+      ]
+    },
+    {
+      "id": "sp-covering-ground",
+      "group": "Skill Points",
+      "name": "Beats Walking v1",
+      "desc": "Cover 10 miles on hoverboots",
+      "steps": [
+        "04-balkai-snow-storm-check-hoverboot-stat"
+      ]
+    },
+    {
+      "id": "sp-fast-traveler",
+      "group": "Skill Points",
+      "name": "Beats Walking v2",
+      "desc": "Cover 50 miles on hoverboots",
+      "steps": [
+        "10-ironmadman-1-boost-laps-korgon"
+      ]
+    },
+    {
+      "id": "sp-hoverboot-pro",
+      "group": "Skill Points",
+      "name": "Beats Walking v3",
+      "desc": "Cover 100 miles on hoverboots",
+      "steps": [
+        "10-ironmadman-1-keep-going-100-miles"
+      ]
+    },
+    {
+      "id": "sp-x-minute-mile",
+      "group": "Skill Points",
+      "name": "The Dash",
+      "desc": "Run 1 mile on foot",
+      "steps": [
+        "01-korgon-refinery-check-run-glide-stats"
+      ]
+    },
+    {
+      "id": "sp-5k-run-walk",
+      "group": "Skill Points",
+      "name": "The Sprint",
+      "desc": "Run 3.1 miles (5 km) on foot",
+      "steps": [
+        "03-plasma-harvester-check-run-glide-stats"
+      ]
+    },
+    {
+      "id": "sp-half-marathon",
+      "group": "Skill Points",
+      "name": "The Marathon",
+      "desc": "Run 26.2 miles on foot",
+      "steps": [
+        "14-ironmadman-2-run-no-boots-26"
+      ]
+    },
+    {
+      "id": "sp-hang-time",
+      "group": "Skill Points",
+      "name": "Hang Time v1",
+      "desc": "Glide 100 metres in total",
+      "steps": [
+        "01-korgon-refinery-check-run-glide-stats"
+      ]
+    },
+    {
+      "id": "sp-serious-time",
+      "group": "Skill Points",
+      "name": "Hang Time v2",
+      "desc": "Glide a quarter of a mile in total",
+      "steps": [
+        "03-plasma-harvester-check-run-glide-stats"
+      ]
+    },
+    {
+      "id": "sp-frequent-flyer",
+      "group": "Skill Points",
+      "name": "Hang Time v3",
+      "desc": "Glide 1 mile in total",
+      "steps": [
+        "14-ironmadman-2-glide-ramps-ledges-1"
+      ]
+    },
+    {
+      "id": "sp-acid-immortal",
+      "group": "Skill Points",
+      "name": "The Savior of Markazia",
+      "desc": "Korgon Refinery: capture every weapon node your rank has opened and finish the level without dying",
+      "steps": [
+        "01-korgon-refinery-take-off-complete-saved"
+      ]
+    },
+    {
+      "id": "sp-jungle-immortal",
+      "group": "Skill Points",
+      "name": "The Savior of Ebaro",
+      "desc": "Balkai: capture every weapon node your rank has opened and finish the level without dying",
+      "steps": [
+        "02-hidden-city-of-balkai-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-plasma-immortal",
+      "group": "Skill Points",
+      "name": "The Savior of Proteus VII",
+      "desc": "the Plasma Harvester: capture every weapon node your rank has opened and finish the level without dying",
+      "steps": [
+        "03-plasma-harvester-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-jungle-chaos-immortal",
+      "group": "Skill Points",
+      "name": "The Savior of Ebaro v2",
+      "desc": "the Snow Storm: capture every weapon node your rank has opened and finish the level without dying",
+      "steps": [
+        "04-balkai-snow-storm-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-acid-hero",
+      "group": "Skill Points",
+      "name": "Protector of Markazia",
+      "desc": "Finish Korgon Refinery with all six generators alive",
+      "steps": [
+        "01-korgon-refinery-take-off-complete-saved"
+      ]
+    },
+    {
+      "id": "sp-jungle-hero",
+      "group": "Skill Points",
+      "name": "Protector of Ebaro",
+      "desc": "Finish Balkai with all six generators alive",
+      "steps": [
+        "02-hidden-city-of-balkai-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-plasma-hero",
+      "group": "Skill Points",
+      "name": "Protector of Proteus VII",
+      "desc": "Finish the Plasma Harvester with all six generators alive",
+      "steps": [
+        "03-plasma-harvester-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-jungle-super-hero",
+      "group": "Skill Points",
+      "name": "Protector of Ebaro v2",
+      "desc": "Finish the Snow Storm with all six generators alive",
+      "steps": [
+        "04-balkai-snow-storm-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-crawl",
+      "group": "Skill Points",
+      "name": "Learner's Permit",
+      "desc": "Pick up your first weapon",
+      "steps": [
+        "01-korgon-refinery-korgon-first-weapons-tutorial"
+      ]
+    },
+    {
+      "id": "sp-walk",
+      "group": "Skill Points",
+      "name": "Heavy Hitter",
+      "desc": "Pick up your first major weapon",
+      "steps": [
+        "01-korgon-refinery-key-node-bolt-crank"
+      ]
+    },
+    {
+      "id": "sp-run",
+      "group": "Skill Points",
+      "name": "In Case of Zombie Attack…",
+      "desc": "Own all of the weapons within a single level",
+      "steps": [
+        "01-korgon-refinery-gold-bolts-4-5"
+      ]
+    },
+    {
+      "id": "sp-upgraded",
+      "group": "Skill Points",
+      "name": "For Close Encounters",
+      "desc": "Get any one weapon to V3",
+      "steps": [
+        "02-hidden-city-of-balkai-first-weapon-v3"
+      ]
+    },
+    {
+      "id": "sp-half-way-mark",
+      "group": "Skill Points",
+      "name": "Getting Serious",
+      "desc": "Get half of the weapons to V3",
+      "steps": [
+        "07-target-times-korgon-balkai-six-weapons-v3"
+      ]
+    },
+    {
+      "id": "sp-hi-5",
+      "group": "Skill Points",
+      "name": "Ready for Armageddon",
+      "desc": "Get every weapon to V3",
+      "steps": [
+        "11-weapons-to-v3-11-weapons-v3"
+      ]
+    },
+    {
+      "id": "sp-combuster",
+      "group": "Skill Points",
+      "name": "Combustible v1",
+      "desc": "Defeat 50 enemies with the Combuster",
+      "steps": [
+        "01-korgon-refinery-pdc-4-wave-major"
+      ]
+    },
+    {
+      "id": "sp-combuster-pro",
+      "group": "Skill Points",
+      "name": "Combustible v2",
+      "desc": "Defeat 100 enemies with the Combuster",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-combuster-expert",
+      "group": "Skill Points",
+      "name": "Combustible v3",
+      "desc": "Defeat 500 enemies with the Combuster",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-warmonger",
+      "group": "Skill Points",
+      "name": "Warmonger v1",
+      "desc": "Defeat 50 enemies with the Warmonger",
+      "steps": [
+        "03-plasma-harvester-key-nodes-pdc-6"
+      ]
+    },
+    {
+      "id": "sp-warmonger-pro",
+      "group": "Skill Points",
+      "name": "Warmonger v2",
+      "desc": "Defeat 100 enemies with the Warmonger",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-warmonger-expert",
+      "group": "Skill Points",
+      "name": "Warmonger v3",
+      "desc": "Defeat 250 enemies with the Warmonger",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-plasmabomb-launcher",
+      "group": "Skill Points",
+      "name": "Plasmabombed v1",
+      "desc": "Defeat 50 enemies with the Plasmabomb Launcher",
+      "steps": [
+        "03-plasma-harvester-key-nodes-pdc-6"
+      ]
+    },
+    {
+      "id": "sp-plasmabomb-launcher-pro",
+      "group": "Skill Points",
+      "name": "Plasmabombed v2",
+      "desc": "Defeat 100 enemies with the Plasmabomb Launcher",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-plasmabomb-launcher-expert",
+      "group": "Skill Points",
+      "name": "Plasmabombed v3",
+      "desc": "Defeat 250 enemies with the Plasmabomb Launcher",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-pyrociter",
+      "group": "Skill Points",
+      "name": "Feel the Burn v1",
+      "desc": "Defeat 50 enemies with the Pyro Blaster",
+      "steps": [
+        "01-korgon-refinery-pdc-4-wave-major"
+      ]
+    },
+    {
+      "id": "sp-pyrociter-pro",
+      "group": "Skill Points",
+      "name": "Feel the Burn v2",
+      "desc": "Defeat 100 enemies with the Pyro Blaster",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-pyrociter-expert",
+      "group": "Skill Points",
+      "name": "Feel the Burn v3",
+      "desc": "Defeat 250 enemies with the Pyro Blaster",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-thundersmack-glove",
+      "group": "Skill Points",
+      "name": "Thundersmacked v1",
+      "desc": "Defeat 50 enemies with the Thundersmack",
+      "steps": [
+        "03-plasma-harvester-key-nodes-pdc-6"
+      ]
+    },
+    {
+      "id": "sp-thundersmack-glove-pro",
+      "group": "Skill Points",
+      "name": "Thundersmacked v2",
+      "desc": "Defeat 100 enemies with the Thundersmack",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-thundersmack-glove-expert",
+      "group": "Skill Points",
+      "name": "Thundersmacked v3",
+      "desc": "Defeat 250 enemies with the Thundersmack",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-doppelbanger",
+      "group": "Skill Points",
+      "name": "The Decoy v1",
+      "desc": "Defeat 50 enemies with the Doppelbanger",
+      "steps": [
+        "02-hidden-city-of-balkai-7-wave-major-assault"
+      ]
+    },
+    {
+      "id": "sp-doppelbanger-pro",
+      "group": "Skill Points",
+      "name": "The Decoy v2",
+      "desc": "Defeat 100 enemies with the Doppelbanger",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-doppelbanger-expert",
+      "group": "Skill Points",
+      "name": "The Decoy v3",
+      "desc": "Defeat 250 enemies with the Doppelbanger",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-mr-zurkon",
+      "group": "Skill Points",
+      "name": "The Smack Talker v1",
+      "desc": "Defeat 50 enemies with Mr. Zurkon",
+      "steps": [
+        "03-plasma-harvester-key-nodes-pdc-6"
+      ]
+    },
+    {
+      "id": "sp-mr-zurkon-pro",
+      "group": "Skill Points",
+      "name": "The Smack Talker v2",
+      "desc": "Defeat 100 enemies with Mr. Zurkon",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-mr-zurkon-expert",
+      "group": "Skill Points",
+      "name": "The Smack Talker v3",
+      "desc": "Defeat 250 enemies with Mr. Zurkon",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-cryoshot",
+      "group": "Skill Points",
+      "name": "The Big Chill v1",
+      "desc": "Defeat 50 enemies with the Cryoshot",
+      "steps": [
+        "02-hidden-city-of-balkai-7-wave-major-assault"
+      ]
+    },
+    {
+      "id": "sp-cryoshot-pro",
+      "group": "Skill Points",
+      "name": "The Big Chill v2",
+      "desc": "Defeat 100 enemies with the Cryoshot",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-cryoshot-expert",
+      "group": "Skill Points",
+      "name": "The Big Chill v3",
+      "desc": "Defeat 250 enemies with the Cryoshot",
+      "steps": [
+        "12-kill-tiers-weapons-250-kills-combuster"
+      ]
+    },
+    {
+      "id": "sp-groovitron",
+      "group": "Skill Points",
+      "name": "Grungarian Disco v1",
+      "desc": "Make 25 enemies dance with the Groovitron or Groovitron Mine",
+      "steps": [
+        "03-plasma-harvester-start-dance-list-groovitron"
+      ]
+    },
+    {
+      "id": "sp-groovitron-pro",
+      "group": "Skill Points",
+      "name": "Grungarian Disco v2",
+      "desc": "Make 50 enemies dance with the Groovitron or Groovitron Mine",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-groovitron-expert",
+      "group": "Skill Points",
+      "name": "Grungarian Disco v3",
+      "desc": "Make 100 enemies dance with the Groovitron or Groovitron Mine",
+      "steps": [
+        "12-kill-tiers-melee-250-dancers-100"
+      ]
+    },
+    {
+      "id": "sp-fusion-turret",
+      "group": "Skill Points",
+      "name": "Fusion Fanatic v1",
+      "desc": "Defeat 25 enemies with Fusion Turrets",
+      "steps": [
+        "02-hidden-city-of-balkai-7-wave-major-assault"
+      ]
+    },
+    {
+      "id": "sp-fusion-turret-pro",
+      "group": "Skill Points",
+      "name": "Fusion Fanatic v2",
+      "desc": "Defeat 50 enemies with Fusion Turrets",
+      "steps": [
+        "08-proteus-crates-target-time-turret-kill-counts"
+      ]
+    },
+    {
+      "id": "sp-fusion-turret-expert",
+      "group": "Skill Points",
+      "name": "Fusion Fanatic v3",
+      "desc": "Defeat 100 enemies with Fusion Turrets",
+      "steps": [
+        "12-kill-tiers-each-turret-100-kills"
+      ]
+    },
+    {
+      "id": "sp-pyro-turret",
+      "group": "Skill Points",
+      "name": "Pyro v1",
+      "desc": "Defeat 25 enemies with Pyro Turrets",
+      "steps": [
+        "01-korgon-refinery-pdc-4-wave-major"
+      ]
+    },
+    {
+      "id": "sp-pyro-turret-pro",
+      "group": "Skill Points",
+      "name": "Pyro v2",
+      "desc": "Defeat 50 enemies with Pyro Turrets",
+      "steps": [
+        "08-proteus-crates-target-time-turret-kill-counts"
+      ]
+    },
+    {
+      "id": "sp-pyro-turret-expert",
+      "group": "Skill Points",
+      "name": "Pyro v3",
+      "desc": "Defeat 100 enemies with Pyro Turrets",
+      "steps": [
+        "12-kill-tiers-each-turret-100-kills"
+      ]
+    },
+    {
+      "id": "sp-warmonger-turret",
+      "group": "Skill Points",
+      "name": "Overkill v1",
+      "desc": "Defeat 25 enemies with Warmonger Turrets",
+      "steps": [
+        "03-plasma-harvester-key-nodes-pdc-6"
+      ]
+    },
+    {
+      "id": "sp-warmonger-turret-pro",
+      "group": "Skill Points",
+      "name": "Overkill v2",
+      "desc": "Defeat 50 enemies with Warmonger Turrets",
+      "steps": [
+        "09-snow-storm-and-purchases-turret-kill-counts"
+      ]
+    },
+    {
+      "id": "sp-warmonger-turret-expert",
+      "group": "Skill Points",
+      "name": "Overkill v3",
+      "desc": "Defeat 100 enemies with Warmonger Turrets",
+      "steps": [
+        "12-kill-tiers-each-turret-100-kills"
+      ]
+    },
+    {
+      "id": "sp-cryo-turret",
+      "group": "Skill Points",
+      "name": "Cold Shoulder v1",
+      "desc": "Freeze 25 enemies with Cryo Turrets",
+      "steps": [
+        "04-balkai-snow-storm-6-wave-major-assault"
+      ]
+    },
+    {
+      "id": "sp-cryo-turret-pro",
+      "group": "Skill Points",
+      "name": "Cold Shoulder v2",
+      "desc": "Freeze 50 enemies with Cryo Turrets",
+      "steps": [
+        "09-snow-storm-and-purchases-turret-kill-counts"
+      ]
+    },
+    {
+      "id": "sp-cryo-turret-expert",
+      "group": "Skill Points",
+      "name": "Cold Shoulder v3",
+      "desc": "Freeze 100 enemies with Cryo Turrets",
+      "steps": [
+        "12-kill-tiers-each-turret-100-kills"
+      ]
+    },
+    {
+      "id": "sp-melee",
+      "group": "Skill Points",
+      "name": "Unarmed and Dangerous v1",
+      "desc": "Defeat 50 enemies with melee hits",
+      "steps": [
+        "02-hidden-city-of-balkai-7-wave-major-assault"
+      ]
+    },
+    {
+      "id": "sp-melee-pro",
+      "group": "Skill Points",
+      "name": "Unarmed and Dangerous v2",
+      "desc": "Defeat 100 enemies with melee hits",
+      "steps": [
+        "11-weapons-to-v3-kill-counts-second-tier"
+      ]
+    },
+    {
+      "id": "sp-melee-expert",
+      "group": "Skill Points",
+      "name": "Unarmed and Dangerous v3",
+      "desc": "Defeat 250 enemies with melee hits",
+      "steps": [
+        "12-kill-tiers-melee-250-dancers-100"
+      ]
+    },
+    {
+      "id": "sp-acid-refinery-pre-gold",
+      "group": "Skill Points",
+      "name": "Speed Run Novice: Markazia",
+      "desc": "Finish Korgon Refinery in 9:45 or less",
+      "steps": [
+        "16-insomniac-korgon-balkai-korgon-under-7-43"
+      ]
+    },
+    {
+      "id": "sp-acid-refinery-pre-silver",
+      "group": "Skill Points",
+      "name": "Speed Run Expert: Markazia",
+      "desc": "Finish Korgon Refinery in 13:30 or less",
+      "steps": [
+        "16-insomniac-korgon-balkai-korgon-under-7-43"
+      ]
+    },
+    {
+      "id": "sp-acid-refinery-pre-bronze",
+      "group": "Skill Points",
+      "name": "Speed Run Olympian: Markazia",
+      "desc": "Finish Korgon Refinery in 21:00 or less",
+      "steps": [
+        "07-target-times-korgon-balkai-korgon-take-off-under"
+      ]
+    },
+    {
+      "id": "sp-jungle-ruins-pre-gold",
+      "group": "Skill Points",
+      "name": "Speed Run Novice: Ebaro",
+      "desc": "Finish Balkai in 14:45 or less",
+      "steps": [
+        "16-insomniac-korgon-balkai-balkai-under-12-54"
+      ]
+    },
+    {
+      "id": "sp-jungle-ruins-pre-silver",
+      "group": "Skill Points",
+      "name": "Speed Run Expert: Ebaro",
+      "desc": "Finish Balkai in 18:30 or less",
+      "steps": [
+        "16-insomniac-korgon-balkai-balkai-under-12-54"
+      ]
+    },
+    {
+      "id": "sp-jungle-ruins-pre-bronze",
+      "group": "Skill Points",
+      "name": "Speed Run Olympian: Ebaro",
+      "desc": "Finish Balkai in 28:00 or less",
+      "steps": [
+        "07-target-times-korgon-balkai-balkai-take-off-under"
+      ]
+    },
+    {
+      "id": "sp-plasma-harvester-pre-gold",
+      "group": "Skill Points",
+      "name": "Speed Run Novice: Proteus VII",
+      "desc": "Finish the Plasma Harvester in 22:45 or less",
+      "steps": [
+        "18-insomniac-proteus-proteus-vii-under-20"
+      ]
+    },
+    {
+      "id": "sp-plasma-harvester-pre-silver",
+      "group": "Skill Points",
+      "name": "Speed Run Expert: Proteus VII",
+      "desc": "Finish the Plasma Harvester in 27:30 or less",
+      "steps": [
+        "18-insomniac-proteus-proteus-vii-under-20"
+      ]
+    },
+    {
+      "id": "sp-plasma-harvester-pre-bronze",
+      "group": "Skill Points",
+      "name": "Speed Run Olympian: Proteus VII",
+      "desc": "Finish the Plasma Harvester in 41:00 or less",
+      "steps": [
+        "08-proteus-crates-target-time-take-off-under-41"
+      ]
+    },
+    {
+      "id": "sp-jungle-ruins-chaos-gold",
+      "group": "Skill Points",
+      "name": "Speed Run Novice: Ebaro Snow Storm",
+      "desc": "Finish the Snow Storm in 22:30 or less",
+      "steps": [
+        "19-insomniac-snow-storm-snow-storm-under-19"
+      ]
+    },
+    {
+      "id": "sp-jungle-ruins-chaos-silver",
+      "group": "Skill Points",
+      "name": "Speed Run Expert: Ebaro Snow Storm",
+      "desc": "Finish the Snow Storm in 27:30 or less",
+      "steps": [
+        "19-insomniac-snow-storm-snow-storm-under-19"
+      ]
+    },
+    {
+      "id": "sp-jungle-ruins-chaos-bronze",
+      "group": "Skill Points",
+      "name": "Speed Run Olympian: Ebaro Snow Storm",
+      "desc": "Finish the Snow Storm in 36:00 or less",
+      "steps": [
+        "09-snow-storm-and-purchases-snow-storm-take-off"
+      ]
+    },
+    {
+      "id": "sp-the-buddy-system",
+      "group": "Skill Points",
+      "name": "QForce, Activate!",
+      "desc": "Play in co-op (split screen works offline)",
+      "steps": [
+        "05-zurgos-lair-play-co-op-split"
+      ]
+    },
+    {
+      "id": "sp-join-the-fray",
+      "group": "Skill Points",
+      "name": "Hero Academy",
+      "desc": "Play one ranked match",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-pvp-experimenter",
+      "group": "Skill Points",
+      "name": "Custom Job",
+      "desc": "Play one custom competitive match",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-experienced",
+      "group": "Skill Points",
+      "name": "Fear Does Not Exist…",
+      "desc": "Play 5 competitive matches",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-galactic-hero",
+      "group": "Skill Points",
+      "name": "Back to the Basement",
+      "desc": "Finish the campaign (awarded with update 01.04 or later)",
+      "steps": [
+        "05-zurgos-lair-stuart-zurgo-qwark-mech"
+      ]
+    },
+    {
+      "id": "sp-acid-crate-hater",
+      "group": "Skill Points",
+      "name": "Crate Hater: Markazia",
+      "desc": "Break every crate in Korgon Refinery (218 on a first play, 210 on a replay)",
+      "steps": [
+        "06-korgon-defenseless-crate-210-replay-tutorial"
+      ]
+    },
+    {
+      "id": "sp-jungle-crate-hater",
+      "group": "Skill Points",
+      "name": "Crate Hater: Ebaro",
+      "desc": "Break every crate in Balkai (264)",
+      "steps": [
+        "02-hidden-city-of-balkai-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-plasma-crate-hater",
+      "group": "Skill Points",
+      "name": "Crate Hater: Proteus VII",
+      "desc": "Break every crate in the Plasma Harvester (518 below Officer, 504 at Officer, 490 at Hero or higher)",
+      "steps": [
+        "08-proteus-crates-target-time-crate-490-hero-or"
+      ]
+    },
+    {
+      "id": "sp-crate-hater-pro",
+      "group": "Skill Points",
+      "name": "Crate Hater: Ebaro Snow Storm",
+      "desc": "Break every crate in the Snow Storm (178)",
+      "steps": [
+        "04-balkai-snow-storm-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "sp-fusion-turret-consumer",
+      "group": "Skill Points",
+      "name": "The Start of a Beautiful Friendship",
+      "desc": "Buy your first Fusion Turret",
+      "steps": [
+        "02-hidden-city-of-balkai-buy-fusion-turret-plasma"
+      ]
+    },
+    {
+      "id": "sp-pyro-turret-consumer",
+      "group": "Skill Points",
+      "name": "Bring the Heat",
+      "desc": "Buy your first Pyro Turret",
+      "steps": [
+        "01-korgon-refinery-korgon-first-weapons-tutorial"
+      ]
+    },
+    {
+      "id": "sp-warmonger-turret-consumer",
+      "group": "Skill Points",
+      "name": "Fortified",
+      "desc": "Buy your first Warmonger Turret",
+      "steps": [
+        "03-plasma-harvester-buy-warmonger-turret-groovitron"
+      ]
+    },
+    {
+      "id": "sp-cryo-turret-consumer",
+      "group": "Skill Points",
+      "name": "Chilled to Perfection",
+      "desc": "Buy your first Cryo Turret",
+      "steps": [
+        "04-balkai-snow-storm-buy-cryo-turret-transmorpher"
+      ]
+    },
+    {
+      "id": "sp-plasma-mine-consumer",
+      "group": "Skill Points",
+      "name": "Everything Matters",
+      "desc": "Buy your first Plasma Mine",
+      "steps": [
+        "02-hidden-city-of-balkai-buy-fusion-turret-plasma"
+      ]
+    },
+    {
+      "id": "sp-chrono-mine-consumer",
+      "group": "Skill Points",
+      "name": "Just in Time",
+      "desc": "Buy your first Chrono Mine",
+      "steps": [
+        "01-korgon-refinery-korgon-first-weapons-tutorial"
+      ]
+    },
+    {
+      "id": "sp-transmorpher-mine-consumer",
+      "group": "Skill Points",
+      "name": "To Make Bunnies With",
+      "desc": "Buy your first Transmorpher Mine",
+      "steps": [
+        "04-balkai-snow-storm-buy-cryo-turret-transmorpher"
+      ]
+    },
+    {
+      "id": "sp-groove-mine-consumer",
+      "group": "Skill Points",
+      "name": "Bring in the Funk… and then Shoot it.",
+      "desc": "Buy your first Groovitron Mine",
+      "steps": [
+        "03-plasma-harvester-buy-warmonger-turret-groovitron"
+      ]
+    },
+    {
+      "id": "sp-light-versa-barrier-consumer",
+      "group": "Skill Points",
+      "name": "Home Protection v1",
+      "desc": "Buy your first Light Versa-Barrier",
+      "steps": [
+        "02-hidden-city-of-balkai-buy-fusion-turret-plasma"
+      ]
+    },
+    {
+      "id": "sp-heavy-versa-barrier-consumer",
+      "group": "Skill Points",
+      "name": "Home Protection v2",
+      "desc": "Buy your first Heavy Versa-Barrier",
+      "steps": [
+        "03-plasma-harvester-buy-warmonger-turret-groovitron"
+      ]
+    },
+    {
+      "id": "sp-shock-versa-barrier-consumer",
+      "group": "Skill Points",
+      "name": "Home Protection v3",
+      "desc": "Buy your first Shock Versa-Barrier",
+      "steps": [
+        "04-balkai-snow-storm-buy-cryo-turret-transmorpher"
+      ]
+    },
+    {
+      "id": "sp-fusion-turret-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Fusion Turrets",
+      "desc": "Buy 25 Fusion Turrets in total",
+      "steps": [
+        "12-kill-tiers-turret-purchase-tiers"
+      ]
+    },
+    {
+      "id": "sp-pyro-turret-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Pyro Turrets",
+      "desc": "Buy 25 Pyro Turrets in total",
+      "steps": [
+        "12-kill-tiers-turret-purchase-tiers"
+      ]
+    },
+    {
+      "id": "sp-warmonger-turret-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Warmonger Turrets",
+      "desc": "Buy 25 Warmonger Turrets in total",
+      "steps": [
+        "12-kill-tiers-turret-purchase-tiers"
+      ]
+    },
+    {
+      "id": "sp-cryo-turret-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Cryo Turrets",
+      "desc": "Buy 25 Cryo Turrets in total",
+      "steps": [
+        "12-kill-tiers-turret-purchase-tiers"
+      ]
+    },
+    {
+      "id": "sp-plasma-mine-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Plasma Mines",
+      "desc": "Buy 25 Plasma Mines in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-chrono-mine-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Chrono Mines",
+      "desc": "Buy 25 Chrono Mines in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-transmorpher-mine-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Transmorpher Mines",
+      "desc": "Buy 25 Transmorpher Mines in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-groove-mine-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Groove Mines",
+      "desc": "Buy 25 Groovitron Mines in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-light-versa-barrier-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Light Versa-Barriers",
+      "desc": "Buy 25 Light Versa-Barriers in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-heavy-versa-barrier-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Heavy Versa-Barriers",
+      "desc": "Buy 25 Heavy Versa-Barriers in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-shock-versa-barrier-hoarder",
+      "group": "Skill Points",
+      "name": "They Were on Sale: Shock Versa-Barriers",
+      "desc": "Buy 25 Shock Versa-Barriers in total",
+      "steps": [
+        "09-snow-storm-and-purchases-untimed-replay-buy-sell"
+      ]
+    },
+    {
+      "id": "sp-tanks-a-lot",
+      "group": "Skill Points",
+      "name": "Heavy Artillery",
+      "desc": "Competitive: send four tanks in the same invasion",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-solid-player",
+      "group": "Skill Points",
+      "name": "Mad Skills",
+      "desc": "Win 5 competitive matches",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-on-your-way",
+      "group": "Skill Points",
+      "name": "Fear Me",
+      "desc": "Win 10 competitive matches",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-stuff-a-lane",
+      "group": "Skill Points",
+      "name": "Calling in Backup",
+      "desc": "Competitive: fill one lane with four different squad types in a single invasion",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-cadet",
+      "group": "Skill Points",
+      "name": "QForce Cadet",
+      "desc": "Reach the rank of Cadet ([ranks](db:ranks/cadet))",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "sp-officer",
+      "group": "Skill Points",
+      "name": "QForce Officer",
+      "desc": "Reach the rank of Officer ([ranks](db:ranks/officer))",
+      "steps": [
+        "02-hidden-city-of-balkai-thresholds-reached"
+      ]
+    },
+    {
+      "id": "sp-hero",
+      "group": "Skill Points",
+      "name": "QForce Hero",
+      "desc": "Reach the rank of Hero ([ranks](db:ranks/hero))",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "sp-legend",
+      "group": "Skill Points",
+      "name": "QForce Legend",
+      "desc": "Reach the rank of Legend ([ranks](db:ranks/legend))",
+      "steps": [
+        "05-zurgos-lair-thresholds-reached"
+      ]
+    },
+    {
+      "id": "sp-master",
+      "group": "Skill Points",
+      "name": "QForce Master",
+      "desc": "Reach the rank of Master ([ranks](db:ranks/master))",
+      "steps": [
+        "09-snow-storm-and-purchases-thresholds-reached"
+      ]
+    },
+    {
+      "id": "sp-7-in-1",
+      "group": "Skill Points",
+      "name": "Addicted to Destruction",
+      "desc": "Finish 7 competitive matches in one sitting",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "sp-untouchable",
+      "group": "Skill Points",
+      "name": "The Bully",
+      "desc": "Beat Zurgo without being hit at any point in the fight",
+      "steps": [
+        "17-insomniac-zurgo-zurgo-without-taking-damage"
+      ]
+    },
+    {
+      "id": "sp-dev-time-destroyer-acid-pre",
+      "group": "Skill Points",
+      "name": "The Insomniac Challenge: Markazia",
+      "desc": "Finish Korgon Refinery in 7:43 or less",
+      "steps": [
+        "16-insomniac-korgon-balkai-korgon-under-7-43"
+      ]
+    },
+    {
+      "id": "sp-dev-time-destroyer-jungle-pre",
+      "group": "Skill Points",
+      "name": "The Insomniac Challenge: Ebaro",
+      "desc": "Finish Balkai in 12:54 or less",
+      "steps": [
+        "16-insomniac-korgon-balkai-balkai-under-12-54"
+      ]
+    },
+    {
+      "id": "sp-dev-time-destroyer-plasma-pre",
+      "group": "Skill Points",
+      "name": "The Insomniac Challenge: Proteus VII",
+      "desc": "Finish the Plasma Harvester in 20:31 or less",
+      "steps": [
+        "18-insomniac-proteus-proteus-vii-under-20"
+      ]
+    },
+    {
+      "id": "sp-dev-time-destroyer-jungle-chaos",
+      "group": "Skill Points",
+      "name": "The Insomniac Challenge: Ebaro Snow Storm",
+      "desc": "Finish the Snow Storm in 19:28 or less",
+      "steps": [
+        "19-insomniac-snow-storm-snow-storm-under-19"
+      ]
+    },
+    {
+      "id": "sp-dev-time-destroyer-zurgo-boss",
+      "group": "Skill Points",
+      "name": "The Insomniac Challenge: Stuart Zurgo",
+      "desc": "Finish the Zurgo fight in 8:26 or less",
+      "steps": [
+        "17-insomniac-zurgo-lair-under-8-26"
+      ]
+    },
+    {
+      "id": "sp-dev-time-obliterator",
+      "group": "Skill Points",
+      "name": "Over the Top",
+      "desc": "Beat any three of the five Insomniac Challenge times",
+      "steps": [
+        "17-insomniac-zurgo-lair-under-8-26"
+      ]
+    },
+    {
+      "id": "sp-platinum-finish",
+      "group": "Skill Points",
+      "name": "The Collector",
+      "desc": "Earn every other trophy, online ones included",
+      "steps": [],
+      "excluded": "Competitive (PvP) mode, which the owner excludes as online play"
+    },
+    {
+      "id": "gb-korgon-1",
+      "group": "Gold Bolts",
+      "name": "Korgon Refinery Gold Bolt 1",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-gold-bolts-1-3"
+      ]
+    },
+    {
+      "id": "gb-korgon-2",
+      "group": "Gold Bolts",
+      "name": "Korgon Refinery Gold Bolt 2",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-gold-bolts-1-3"
+      ]
+    },
+    {
+      "id": "gb-korgon-3",
+      "group": "Gold Bolts",
+      "name": "Korgon Refinery Gold Bolt 3",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-gold-bolts-1-3"
+      ]
+    },
+    {
+      "id": "gb-korgon-4",
+      "group": "Gold Bolts",
+      "name": "Korgon Refinery Gold Bolt 4",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-gold-bolts-4-5"
+      ]
+    },
+    {
+      "id": "gb-korgon-5",
+      "group": "Gold Bolts",
+      "name": "Korgon Refinery Gold Bolt 5",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-gold-bolts-4-5"
+      ]
+    },
+    {
+      "id": "gb-balkai-1",
+      "group": "Gold Bolts",
+      "name": "Hidden City of Balkai Gold Bolt 1",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-west-side-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-balkai-2",
+      "group": "Gold Bolts",
+      "name": "Hidden City of Balkai Gold Bolt 2",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-west-side-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-balkai-3",
+      "group": "Gold Bolts",
+      "name": "Hidden City of Balkai Gold Bolt 3",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-centre-east-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-balkai-4",
+      "group": "Gold Bolts",
+      "name": "Hidden City of Balkai Gold Bolt 4",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-centre-east-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-balkai-5",
+      "group": "Gold Bolts",
+      "name": "Hidden City of Balkai Gold Bolt 5",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-swingshot-node-gold-bolt"
+      ]
+    },
+    {
+      "id": "gb-harvester-1",
+      "group": "Gold Bolts",
+      "name": "GrummelNet Plasma Harvester Gold Bolt 1",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-north-gold-bolts-1"
+      ]
+    },
+    {
+      "id": "gb-harvester-2",
+      "group": "Gold Bolts",
+      "name": "GrummelNet Plasma Harvester Gold Bolt 2",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-north-gold-bolts-1"
+      ]
+    },
+    {
+      "id": "gb-harvester-3",
+      "group": "Gold Bolts",
+      "name": "GrummelNet Plasma Harvester Gold Bolt 3",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-docks-swingshot-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-harvester-4",
+      "group": "Gold Bolts",
+      "name": "GrummelNet Plasma Harvester Gold Bolt 4",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-docks-swingshot-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-harvester-5",
+      "group": "Gold Bolts",
+      "name": "GrummelNet Plasma Harvester Gold Bolt 5",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-docks-swingshot-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-snowstorm-1",
+      "group": "Gold Bolts",
+      "name": "Balkai Snow Storm Gold Bolt 1",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-weather-beacons-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-snowstorm-2",
+      "group": "Gold Bolts",
+      "name": "Balkai Snow Storm Gold Bolt 2",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-weather-beacons-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-snowstorm-3",
+      "group": "Gold Bolts",
+      "name": "Balkai Snow Storm Gold Bolt 3",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-weather-beacons-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-snowstorm-4",
+      "group": "Gold Bolts",
+      "name": "Balkai Snow Storm Gold Bolt 4",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-weather-beacons-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-snowstorm-5",
+      "group": "Gold Bolts",
+      "name": "Balkai Snow Storm Gold Bolt 5",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-weather-beacons-gold-bolts"
+      ]
+    },
+    {
+      "id": "medal-korgon-complete",
+      "group": "Medals",
+      "name": "Korgon Refinery: Complete",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-take-off-complete-saved"
+      ]
+    },
+    {
+      "id": "medal-korgon-time",
+      "group": "Medals",
+      "name": "Korgon Refinery: Target Time",
+      "desc": "",
+      "steps": [
+        "07-target-times-korgon-balkai-korgon-take-off-under"
+      ]
+    },
+    {
+      "id": "medal-korgon-generators",
+      "group": "Medals",
+      "name": "Korgon Refinery: Saved All Generators",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-take-off-complete-saved"
+      ]
+    },
+    {
+      "id": "medal-balkai-complete",
+      "group": "Medals",
+      "name": "Hidden City of Balkai: Complete",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "medal-balkai-time",
+      "group": "Medals",
+      "name": "Hidden City of Balkai: Target Time",
+      "desc": "",
+      "steps": [
+        "07-target-times-korgon-balkai-balkai-take-off-under"
+      ]
+    },
+    {
+      "id": "medal-balkai-generators",
+      "group": "Medals",
+      "name": "Hidden City of Balkai: Saved All Generators",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "medal-harvester-complete",
+      "group": "Medals",
+      "name": "GrummelNet Plasma Harvester: Complete",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "medal-harvester-time",
+      "group": "Medals",
+      "name": "GrummelNet Plasma Harvester: Target Time",
+      "desc": "",
+      "steps": [
+        "08-proteus-crates-target-time-take-off-under-41"
+      ]
+    },
+    {
+      "id": "medal-harvester-generators",
+      "group": "Medals",
+      "name": "GrummelNet Plasma Harvester: Saved All Generators",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "medal-snowstorm-complete",
+      "group": "Medals",
+      "name": "Balkai Snow Storm: Complete",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "medal-snowstorm-time",
+      "group": "Medals",
+      "name": "Balkai Snow Storm: Target Time",
+      "desc": "",
+      "steps": [
+        "09-snow-storm-and-purchases-snow-storm-take-off"
+      ]
+    },
+    {
+      "id": "medal-snowstorm-generators",
+      "group": "Medals",
+      "name": "Balkai Snow Storm: Saved All Generators",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-take-off-medals-savior"
+      ]
+    },
+    {
+      "id": "medal-lair-complete",
+      "group": "Medals",
+      "name": "Zurgo's Lair of Doom: Complete",
+      "desc": "",
+      "steps": [
+        "05-zurgos-lair-stuart-zurgo-qwark-mech"
+      ]
+    },
+    {
+      "id": "rank-cadet",
+      "group": "Ranks",
+      "name": "Cadet rank",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "rank-officer",
+      "group": "Ranks",
+      "name": "Officer rank",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-thresholds-reached"
+      ]
+    },
+    {
+      "id": "rank-hero",
+      "group": "Ranks",
+      "name": "Hero rank",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "rank-legend",
+      "group": "Ranks",
+      "name": "Legend rank",
+      "desc": "",
+      "steps": [
+        "05-zurgos-lair-thresholds-reached"
+      ]
+    },
+    {
+      "id": "rank-master",
+      "group": "Ranks",
+      "name": "Master rank",
+      "desc": "",
+      "steps": [
+        "09-snow-storm-and-purchases-thresholds-reached"
+      ]
+    },
+    {
+      "id": "v5-combuster",
+      "group": "Weapons at V5",
+      "name": "Combuster at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "13-v5-farm-1-groovitron-pyro-blaster-thundersmack"
+      ]
+    },
+    {
+      "id": "v5-cryoshot",
+      "group": "Weapons at V5",
+      "name": "Cryoshot at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "15-v5-farm-2-cryoshot-buzz-blades-plasmabomb"
+      ]
+    },
+    {
+      "id": "v5-doppelbanger",
+      "group": "Weapons at V5",
+      "name": "Doppelbanger at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "13-v5-farm-1-groovitron-pyro-blaster-thundersmack"
+      ]
+    },
+    {
+      "id": "v5-pyro-blaster",
+      "group": "Weapons at V5",
+      "name": "Pyro Blaster at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "13-v5-farm-1-groovitron-pyro-blaster-thundersmack"
+      ]
+    },
+    {
+      "id": "v5-plasmabomb-launcher",
+      "group": "Weapons at V5",
+      "name": "Plasmabomb Launcher at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "15-v5-farm-2-cryoshot-buzz-blades-plasmabomb"
+      ]
+    },
+    {
+      "id": "v5-warmonger",
+      "group": "Weapons at V5",
+      "name": "Warmonger at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "15-v5-farm-2-sonic-eruptor-30-250"
+      ]
+    },
+    {
+      "id": "v5-sonic-eruptor",
+      "group": "Weapons at V5",
+      "name": "Sonic Eruptor at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "15-v5-farm-2-sonic-eruptor-30-250"
+      ]
+    },
+    {
+      "id": "v5-thundersmack",
+      "group": "Weapons at V5",
+      "name": "Thundersmack at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "13-v5-farm-1-groovitron-pyro-blaster-thundersmack"
+      ]
+    },
+    {
+      "id": "v5-mr-zurkon",
+      "group": "Weapons at V5",
+      "name": "Mr. Zurkon at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "13-v5-farm-1-groovitron-pyro-blaster-thundersmack"
+      ]
+    },
+    {
+      "id": "v5-buzz-blades",
+      "group": "Weapons at V5",
+      "name": "Buzz Blades at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "15-v5-farm-2-cryoshot-buzz-blades-plasmabomb"
+      ]
+    },
+    {
+      "id": "v5-groovitron",
+      "group": "Weapons at V5",
+      "name": "Groovitron at V5",
+      "desc": "Strongest state since patch 1.02; V3 is the trophy target",
+      "steps": [
+        "13-v5-farm-1-groovitron-pyro-blaster-thundersmack"
+      ]
+    },
+    {
+      "id": "skin-armored-ratchet",
+      "group": "Skins",
+      "name": "Armored Ratchet",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-armored-clank",
+      "group": "Skins",
+      "name": "Armored Clank",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-armored-qwark",
+      "group": "Skins",
+      "name": "Armored Qwark",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-demolitionist",
+      "group": "Skins",
+      "name": "Demolitionist",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-cronk",
+      "group": "Skins",
+      "name": "Cronk",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-soldier",
+      "group": "Skins",
+      "name": "Soldier",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-zephyr",
+      "group": "Skins",
+      "name": "Zephyr",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-brawler",
+      "group": "Skins",
+      "name": "Brawler",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-snowman",
+      "group": "Skins",
+      "name": "Snowman",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-young-zurgo",
+      "group": "Skins",
+      "name": "Young Zurgo",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-thresholds-reached"
+      ]
+    },
+    {
+      "id": "skin-zurgo",
+      "group": "Skins",
+      "name": "Zurgo",
+      "desc": "",
+      "steps": [
+        "05-zurgos-lair-stuart-zurgo-qwark-mech"
+      ]
+    },
+    {
+      "id": "skin-dan-johnson",
+      "group": "Skins",
+      "name": "Dan Johnson",
+      "desc": "",
+      "steps": [
+        "05-zurgos-lair-stuart-zurgo-qwark-mech"
+      ]
+    },
+    {
+      "id": "unlock-005",
+      "group": "Unlockables",
+      "name": "Unlockable at 5 skill points",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-010",
+      "group": "Unlockables",
+      "name": "Unlockable at 10 skill points",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-015",
+      "group": "Unlockables",
+      "name": "Unlockable at 15 skill points",
+      "desc": "",
+      "steps": [
+        "01-korgon-refinery-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-020",
+      "group": "Unlockables",
+      "name": "Unlockable at 20 skill points",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-025",
+      "group": "Unlockables",
+      "name": "Unlockable at 25 skill points",
+      "desc": "",
+      "steps": [
+        "02-hidden-city-of-balkai-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-030",
+      "group": "Unlockables",
+      "name": "Unlockable at 30 skill points",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-035",
+      "group": "Unlockables",
+      "name": "Unlockable at 35 skill points",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-040",
+      "group": "Unlockables",
+      "name": "Unlockable at 40 skill points",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-045",
+      "group": "Unlockables",
+      "name": "Unlockable at 45 skill points",
+      "desc": "",
+      "steps": [
+        "03-plasma-harvester-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-050",
+      "group": "Unlockables",
+      "name": "Unlockable at 50 skill points",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-055",
+      "group": "Unlockables",
+      "name": "Unlockable at 55 skill points",
+      "desc": "",
+      "steps": [
+        "04-balkai-snow-storm-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-060",
+      "group": "Unlockables",
+      "name": "Unlockable at 60 skill points",
+      "desc": "",
+      "steps": [
+        "06-korgon-defenseless-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-065",
+      "group": "Unlockables",
+      "name": "Unlockable at 65 skill points",
+      "desc": "",
+      "steps": [
+        "07-target-times-korgon-balkai-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-070",
+      "group": "Unlockables",
+      "name": "Unlockable at 70 skill points",
+      "desc": "",
+      "steps": [
+        "08-proteus-crates-target-time-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-075",
+      "group": "Unlockables",
+      "name": "Unlockable at 75 skill points",
+      "desc": "",
+      "steps": [
+        "09-snow-storm-and-purchases-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-080",
+      "group": "Unlockables",
+      "name": "Unlockable at 80 skill points",
+      "desc": "",
+      "steps": [
+        "09-snow-storm-and-purchases-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-085",
+      "group": "Unlockables",
+      "name": "Unlockable at 85 skill points",
+      "desc": "",
+      "steps": [
+        "09-snow-storm-and-purchases-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-090",
+      "group": "Unlockables",
+      "name": "Unlockable at 90 skill points",
+      "desc": "",
+      "steps": [
+        "11-weapons-to-v3-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-095",
+      "group": "Unlockables",
+      "name": "Unlockable at 95 skill points",
+      "desc": "",
+      "steps": [
+        "11-weapons-to-v3-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-100",
+      "group": "Unlockables",
+      "name": "Unlockable at 100 skill points",
+      "desc": "",
+      "steps": [
+        "12-kill-tiers-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-105",
+      "group": "Unlockables",
+      "name": "Unlockable at 105 skill points",
+      "desc": "",
+      "steps": [
+        "12-kill-tiers-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-110",
+      "group": "Unlockables",
+      "name": "Unlockable at 110 skill points",
+      "desc": "",
+      "steps": [
+        "12-kill-tiers-thresholds-reached"
+      ]
+    },
+    {
+      "id": "unlock-115",
+      "group": "Unlockables",
+      "name": "Unlockable at 115 skill points",
+      "desc": "",
+      "steps": [
+        "14-ironmadman-2-thresholds-reached"
+      ]
+    }
+  ]
 }

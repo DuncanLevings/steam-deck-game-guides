@@ -1,0 +1,109 @@
+{
+  "id": "medals",
+  "entries": [
+    {
+      "id": "medal-korgon-complete",
+      "name": "Korgon Refinery: Complete",
+      "firstSeen": "01-korgon-refinery",
+      "level": "Korgon Refinery",
+      "condition": "Finish the level",
+      "route": "[Step](step:01-korgon-refinery-take-off-complete-saved)"
+    },
+    {
+      "id": "medal-korgon-time",
+      "name": "Korgon Refinery: Target Time",
+      "firstSeen": "01-korgon-refinery",
+      "level": "Korgon Refinery",
+      "condition": "Finish in 21:00 or less (also earns the bronze speed run skill point)",
+      "route": "[Step](step:07-target-times-korgon-balkai-korgon-take-off-under)"
+    },
+    {
+      "id": "medal-korgon-generators",
+      "name": "Korgon Refinery: All Generators",
+      "firstSeen": "01-korgon-refinery",
+      "level": "Korgon Refinery",
+      "condition": "All six generators alive at take-off, with no full base loss at any point in the run",
+      "route": "[Step](step:01-korgon-refinery-take-off-complete-saved)"
+    },
+    {
+      "id": "medal-balkai-complete",
+      "name": "Balkai: Complete",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "level": "Balkai",
+      "condition": "Finish the level",
+      "route": "[Step](step:02-hidden-city-of-balkai-take-off-medals-savior)"
+    },
+    {
+      "id": "medal-balkai-time",
+      "name": "Balkai: Target Time",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "level": "Balkai",
+      "condition": "Finish in 28:00 or less (also earns the bronze speed run skill point)",
+      "route": "[Step](step:07-target-times-korgon-balkai-balkai-take-off-under)"
+    },
+    {
+      "id": "medal-balkai-generators",
+      "name": "Balkai: All Generators",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "level": "Balkai",
+      "condition": "All six generators alive at take-off, with no full base loss at any point in the run",
+      "route": "[Step](step:02-hidden-city-of-balkai-take-off-medals-savior)"
+    },
+    {
+      "id": "medal-harvester-complete",
+      "name": "Plasma Harvester: Complete",
+      "firstSeen": "03-plasma-harvester",
+      "level": "Plasma Harvester",
+      "condition": "Finish the level",
+      "route": "[Step](step:03-plasma-harvester-take-off-medals-savior)"
+    },
+    {
+      "id": "medal-harvester-time",
+      "name": "Plasma Harvester: Target Time",
+      "firstSeen": "03-plasma-harvester",
+      "level": "Plasma Harvester",
+      "condition": "Finish in 41:00 or less (also earns the bronze speed run skill point)",
+      "route": "[Step](step:08-proteus-crates-target-time-take-off-under-41)"
+    },
+    {
+      "id": "medal-harvester-generators",
+      "name": "Plasma Harvester: All Generators",
+      "firstSeen": "03-plasma-harvester",
+      "level": "Plasma Harvester",
+      "condition": "All six generators alive at take-off, with no full base loss at any point in the run",
+      "route": "[Step](step:03-plasma-harvester-take-off-medals-savior)"
+    },
+    {
+      "id": "medal-snowstorm-complete",
+      "name": "Snow Storm: Complete",
+      "firstSeen": "04-balkai-snow-storm",
+      "level": "Snow Storm",
+      "condition": "Finish the level",
+      "route": "[Step](step:04-balkai-snow-storm-take-off-medals-savior)"
+    },
+    {
+      "id": "medal-snowstorm-time",
+      "name": "Snow Storm: Target Time",
+      "firstSeen": "04-balkai-snow-storm",
+      "level": "Snow Storm",
+      "condition": "Finish in 36:00 or less (also earns the bronze speed run skill point)",
+      "route": "[Step](step:09-snow-storm-and-purchases-snow-storm-take-off)"
+    },
+    {
+      "id": "medal-snowstorm-generators",
+      "name": "Snow Storm: All Generators",
+      "firstSeen": "04-balkai-snow-storm",
+      "level": "Snow Storm",
+      "condition": "All six generators alive at take-off, with no full base loss at any point in the run",
+      "route": "[Step](step:04-balkai-snow-storm-take-off-medals-savior)"
+    },
+    {
+      "id": "medal-lair-complete",
+      "name": "Zurgo's Lair: Complete",
+      "firstSeen": "05-zurgos-lair",
+      "level": "Zurgo's Lair",
+      "condition": "Beat Zurgo; this level has no other medals",
+      "route": "[Step](step:05-zurgos-lair-stuart-zurgo-qwark-mech)"
+    }
+  ]
+}

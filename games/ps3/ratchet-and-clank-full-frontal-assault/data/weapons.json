@@ -1,0 +1,137 @@
+{
+  "id": "weapons",
+  "entries": [
+    {
+      "id": "combuster",
+      "name": "Combuster",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery weapon pods",
+      "v3": "V3 is the Alpha Combuster",
+      "xp": "V2 594, V3 3,000, V4 9,000, V5 15,000",
+      "damage": "V1 to V5. Damage a shot: 1.5 / 1.75 / 1.75 / 2 / 3",
+      "ammo": "Max ammo V1 to V5: 40 / 50 / 60 / 70 / 80",
+      "extra": "Shots a second: 4 / 4 / 4 / 5 / 5",
+      "route": "[Step](step:13-v5-farm-1-groovitron-pyro-blaster-thundersmack)"
+    },
+    {
+      "id": "cryoshot",
+      "name": "Cryoshot",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery weapon pods",
+      "v3": "V3 is the Alpha Cryoshot",
+      "xp": "V2 900, V3 3,600, V4 10,800, V5 20,000",
+      "damage": "V1 to V5. Freeze damage a second: 5 / 8 / 12 / 15 / 20",
+      "ammo": "Max ammo V1 to V5: 15 / 20 / 25 / 30 / 30",
+      "extra": "From V3, shattering a frozen enemy hurts those nearby for 5",
+      "route": "[Step](step:15-v5-farm-2-cryoshot-buzz-blades-plasmabomb)"
+    },
+    {
+      "id": "doppelbanger",
+      "name": "Doppelbanger",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery weapon pods; on Proteus VII an extra node appears at Hero rank",
+      "v3": "V3 is the Alpha Doppelbanger",
+      "xp": "V2 540, V3 3,645, V4 7,290, V5 15,000",
+      "damage": "V1 to V5. Decoy damage a shot: 1 / 1.8 / 2.7 / 3.5 / 4; damage cap per decoy: 30 / 54 / 81 / 105 / 630",
+      "ammo": "Max ammo V1 to V5: 1 / 2 / 3 / 4 / 6",
+      "extra": "Decoy health: 7.5 / 7.5 / 10 / 13 / 16; decoy fire rate: 0.6 / 0.6 / 0.6 / 0.8 / 1; blast radius from V3: 6",
+      "route": "[Step](step:13-v5-farm-1-groovitron-pyro-blaster-thundersmack)"
+    },
+    {
+      "id": "pyro-blaster",
+      "name": "Pyro Blaster",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery weapon pods",
+      "v3": "V3 is the Alpha Pyro Blaster",
+      "xp": "V2 324, V3 945, V4 2,160, V5 4,960",
+      "damage": "V1 to V5. Flame damage: 6 / 7 / 8 / 9 / 10; burn damage a second: 0 / 1 / 1 / 2 / 3",
+      "ammo": "Max ammo V1 to V5: 20 / 25 / 30 / 35 / 50",
+      "extra": "Burn lasts 6 s from V3; flame range: 15 / 18 / 20 / 20 / 20",
+      "route": "[Step](step:13-v5-farm-1-groovitron-pyro-blaster-thundersmack)"
+    },
+    {
+      "id": "warmonger",
+      "name": "Warmonger",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery major weapon node (pick this or the other major weapon)",
+      "v3": "V3 is the Alpha Warmonger",
+      "xp": "V2 4,050, V3 14,178, V4 25,000, V5 40,000",
+      "damage": "V1 to V5. Splash damage: 10 / 14 / 18 / 22 / 25; direct hit: 20 / 24 / 28 / 30 / 35",
+      "ammo": "Max ammo V1 to V5: 5 / 6 / 10 / 10 / 10",
+      "extra": "Blast radius: 6 / 6 / 10 / 10 / 10",
+      "route": "[Step](step:15-v5-farm-2-sonic-eruptor-30-250)"
+    },
+    {
+      "id": "plasmabomb-launcher",
+      "name": "Plasmabomb Launcher",
+      "firstSeen": "01-korgon-refinery",
+      "where": "Korgon Refinery major weapon node (pick this or the other major weapon)",
+      "v3": "V3 is the Alpha Plasmabomb",
+      "xp": "V2 1,800, V3 5,400, V4 12,600, V5 20,000",
+      "damage": "V1 to V5. Blast damage: 10 / 12 / 14 / 16 / 18; bomblet damage: 0 / 0 / 2 / 3 / 4",
+      "ammo": "Max ammo V1 to V5: 10 / 12 / 14 / 16 / 18",
+      "extra": "Blast radius: 8 / 8 / 10 / 10 / 12",
+      "route": "[Step](step:15-v5-farm-2-cryoshot-buzz-blades-plasmabomb)"
+    },
+    {
+      "id": "sonic-eruptor",
+      "name": "Sonic Eruptor",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "where": "Hidden City of Balkai weapon pods; on Korgon an extra node appears at Hero rank",
+      "v3": "V3 is the Alpha Sonic Eruptor",
+      "xp": "V2 3,375, V3 10,125, V4 20,250, V5 30,250",
+      "damage": "V1 to V5. Minimum damage: 10 / 12 / 12 / 14 / 18; gunk damage from V3 (stacks): 6 / 7 / 8",
+      "ammo": "Max ammo V1 to V5: 15 / 15 / 20 / 20 / 20",
+      "extra": "Range: 15 / 18 / 21 / 24 / 24; cone width: 12 / 14 / 16 / 16 / 18",
+      "route": "[Step](step:15-v5-farm-2-sonic-eruptor-30-250)"
+    },
+    {
+      "id": "thundersmack",
+      "name": "Thundersmack",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "where": "Hidden City of Balkai weapon pods; on Korgon an extra node appears at Cadet rank, on Proteus VII at Officer",
+      "v3": "V3 is the Alpha Thundersmack",
+      "xp": "V2 946, V3 2,835, V4 6,751, V5 8,730",
+      "damage": "V1 to V5. Lightning damage: 3 / 4 / 5 / 6 / 8",
+      "ammo": "Max ammo V1 to V5: 1 / 2 / 3 / 4 / 5",
+      "extra": "Cloud lasts (s): 15 / 18.3 / 21.7 / 25 / 30",
+      "route": "[Step](step:13-v5-farm-1-groovitron-pyro-blaster-thundersmack)"
+    },
+    {
+      "id": "mr-zurkon",
+      "name": "Mr. Zurkon",
+      "firstSeen": "02-hidden-city-of-balkai",
+      "where": "Hidden City of Balkai weapon pods; on Korgon an extra node appears at Officer rank",
+      "v3": "V3 is the Alpha Zurkon",
+      "xp": "V2 540, V3 2,700, V4 5,400, V5 9,700",
+      "damage": "V1 to V5. Damage a shot: 2 / 4 / 4 / 5 / 6; shots a second: 2 / 2 / 3 / 4 / 5; shots per summon: 30 / 38 / 47 / 55 / 55",
+      "ammo": "Max ammo V1 to V5: 4 / 4 / 4 / 5 / 5",
+      "extra": "Health: 25 / 30 / 35 / 45 / 50; mini-nuke from V3: 20 / 30 / 40",
+      "route": "[Step](step:13-v5-farm-1-groovitron-pyro-blaster-thundersmack)"
+    },
+    {
+      "id": "buzz-blades",
+      "name": "Buzz Blades",
+      "firstSeen": "03-plasma-harvester",
+      "where": "GrummelNet Plasma Harvester weapon pods",
+      "v3": "V3 is the Alpha Buzz Blades",
+      "xp": "V2 1,620, V3 5,063, V4 12,150, V5 16,000",
+      "damage": "V1 to V5. Damage a hit: 4 / 5 / 6 / 7 / 8; blast damage from V3: 2 / 3 / 4",
+      "ammo": "Max ammo V1 to V5: 30 / 35 / 40 / 45 / 50",
+      "extra": "Bounces: 1 / 2 / 3 / 4 / 5; shots a second: 3 / 3 / 3 / 4 / 4",
+      "route": "[Step](step:15-v5-farm-2-cryoshot-buzz-blades-plasmabomb)"
+    },
+    {
+      "id": "groovitron",
+      "name": "Groovitron",
+      "firstSeen": "03-plasma-harvester",
+      "where": "GrummelNet Plasma Harvester weapon pods",
+      "v3": "V3 is the Alpha Groovitron Glove",
+      "xp": "V2 200, V3 1,000, V4 1,800, V5 2,600",
+      "damage": "V1 to V5. Dance lasts (s): 10 / 10 / 15 / 20 / 20; dance radius: 10 / 10 / 10 / 10 / 12",
+      "ammo": "Max ammo V1 to V5: 1 / 2 / 2 / 3 / 4",
+      "extra": "From V3 the drop also hurts for 10",
+      "route": "[Step](step:13-v5-farm-1-groovitron-pyro-blaster-thundersmack)"
+    }
+  ]
+}

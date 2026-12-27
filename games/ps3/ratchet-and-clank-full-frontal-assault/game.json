@@ -4,9 +4,9 @@
   "title": "Ratchet & Clank: Full Frontal Assault",
   "series": "ratchet-and-clank",
   "platform": "ps3",
-  "edition": "PS3 original (QForce in PAL regions)",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "PS3 disc, USA BCUS98380, with updates 01.04 and 01.05",
+  "status": "complete",
+  "writtenThrough": "20-final-check",
   "goal": "full-100",
   "device": {
     "runsVia": "RPCS3",
@@ -14,28 +14,298 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Hard",
+    "notes": "The 01.05 lobby offers Normal and Hard; Hard is the maximum and no trophy depends on difficulty."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "q-mod",
-      "name": "Q-Mod",
-      "summary": "Changes campaign and multiplayer content. The project documents installation on a modified PS3. RPCS3 compatibility is unconfirmed.",
-      "url": "https://github.com/FFA-Modding/q-mod",
-      "changes": [
-        "new-content"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-korgon-refinery",
+    "02-hidden-city-of-balkai",
+    "03-plasma-harvester",
+    "04-balkai-snow-storm",
+    "05-zurgos-lair",
+    "06-korgon-defenseless",
+    "07-target-times-korgon-balkai",
+    "08-proteus-crates-target-time",
+    "09-snow-storm-and-purchases",
+    "10-ironmadman-1",
+    "11-weapons-to-v3",
+    "12-kill-tiers",
+    "13-v5-farm-1",
+    "14-ironmadman-2",
+    "15-v5-farm-2",
+    "16-insomniac-korgon-balkai",
+    "17-insomniac-zurgo",
+    "18-insomniac-proteus",
+    "19-insomniac-snow-storm",
+    "20-final-check"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-bases-and-defences",
+    "04-pods-and-nodes",
+    "05-weapons",
+    "06-medals-and-ranks",
+    "07-skill-points",
+    "08-unlocks",
+    "09-enemies",
+    "10-coop",
+    "11-post-game"
+  ],
+  "cover": "media/cover.jpg",
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "where",
+        "v3"
+      ],
+      "searchFields": [
+        "name",
+        "v3",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "First offered",
+          "kind": "text"
+        },
+        {
+          "key": "v3",
+          "label": "Upgraded name",
+          "kind": "text"
+        },
+        {
+          "key": "xp",
+          "label": "Total XP needed",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Damage",
+          "kind": "text"
+        },
+        {
+          "key": "ammo",
+          "label": "Ammo",
+          "kind": "text"
+        },
+        {
+          "key": "extra",
+          "label": "Also",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "defences",
+      "title": "Base defences",
+      "file": "data/defences.json",
+      "summaryFields": [
+        "type",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "number"
+        },
+        {
+          "key": "unlocked",
+          "label": "Unlocked",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "skillPoints",
+          "label": "Skill points",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skill-points",
+      "title": "Skill points",
+      "file": "data/skill-points.json",
+      "summaryFields": [
+        "group",
+        "condition"
+      ],
+      "searchFields": [
+        "name",
+        "condition",
+        "group"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "condition",
+          "label": "How to earn",
+          "kind": "text"
+        },
+        {
+          "key": "scope",
+          "label": "Scope",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Note",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "where",
+        "hp"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "hp",
+          "label": "Health",
+          "kind": "number"
+        },
+        {
+          "key": "elite",
+          "label": "Elite or other versions",
+          "kind": "text"
+        },
+        {
+          "key": "freeze",
+          "label": "Freeze value",
+          "kind": "number"
+        },
+        {
+          "key": "notes",
+          "label": "Note",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "ranks",
+      "title": "QForce ranks",
+      "file": "data/ranks.json",
+      "summaryFields": [
+        "medals",
+        "perks"
+      ],
+      "searchFields": [
+        "name",
+        "perks"
+      ],
+      "fields": [
+        {
+          "key": "medals",
+          "label": "Medals needed",
+          "kind": "number"
+        },
+        {
+          "key": "perks",
+          "label": "Unlocks",
+          "kind": "text"
+        },
+        {
+          "key": "skillPoint",
+          "label": "Skill point",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "medals",
+      "title": "Medals",
+      "file": "data/medals.json",
+      "summaryFields": [
+        "condition"
+      ],
+      "searchFields": [
+        "name",
+        "condition",
+        "level"
+      ],
+      "fields": [
+        {
+          "key": "level",
+          "label": "Level",
+          "kind": "enum"
+        },
+        {
+          "key": "condition",
+          "label": "How to earn",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }
