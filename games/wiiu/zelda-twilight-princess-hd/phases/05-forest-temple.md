@@ -2,7 +2,7 @@
 id: "05-forest-temple"
 title: "Forest Temple"
 spoilerTitle: "The first dungeon"
-summary: "The first dungeon in Hero Mode: free the monkeys, beat Ook for the Gale Boomerang, take two Heart Pieces and two stamps, and keep Ooccoo for her first letter."
+summary: "The first dungeon in Hero Mode: free the monkeys, beat the mini-boss for the Gale Boomerang, take two Heart Pieces and two stamps, and keep Ooccoo for her first letter."
 est: "90m"
 ---
 
@@ -101,7 +101,7 @@ Done when: you have this Piece of Heart.
 1. Kill the Baba Serpents first.
 2. Watch the pillar Ook stands on. As soon as the boomerang leaves his hand, **roll into the base of his pillar**. He wobbles and his own boomerang knocks him down.
 3. Run in and slash until he gets up, then repeat. Later, roll sooner.
-4. If your hearts run out: **Return to Title** and load your save.
+4. If your hearts run out: **Return to Title** and load the save from before the monkey rope (or your last save if you skipped it).
 :::
 
 1. The creature on Ook's back flees and he leaves the **Gale Boomerang**. Put it on a button.
@@ -225,7 +225,7 @@ Done when: the N stamp is in your Stamps list.
 4. Climb the vines back up and make your way back to the monkey hub.
 
 :::variant{when="mod:screen-mirroring"}
-With Screen Mirroring on, the right hole is on your **right** as you come in.
+With Screen Mirroring on, that hole is on your **right** as you come in.
 :::
 
 Done when: all eight monkeys are free.

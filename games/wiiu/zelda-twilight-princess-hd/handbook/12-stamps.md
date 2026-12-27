@@ -47,7 +47,7 @@ All 50 as cards, with the step that takes each: [Miiverse stamps](db:stamps).
 - **Bridge of Eldin**: the **Piece of Heart** stamp, in the magnetic cave north of the bridge (Clawshot and Iron Boots; light the two torches beside the Heart Piece chest).
 - **Lake Hylia**: **W**, and the **Cucco** stamp in a Flight-by-Fowl chest on the Isle of Riches (see [Flight-by-Fowl and Plumm](hb:15-rollgoal-and-minigames#flight-by-fowl-and-plumm)). The long **Lantern Cavern** near the Howling Stone holds **J** (light both torches in its middle room) and the **Treasure Chest** stamp (behind a bombable rock near the end).
 - **Field north of Castle Town**: **F**, in an underwater chest behind a gate.
-- **Field south of Castle Town**: **V**, in the chest by the fountain (needs the Double Clawshots, phase 38); **Surprised Zelda**, at the end of a tightrope (Spinner and Clawshot, phase 25).
+- **Field south of Castle Town**: **V**, in the chest at the bottom of the deep hole near the fountain (drop down it from Clawshot target to target, so it needs the Double Clawshots, phase 38); **Surprised Zelda**, on a ledge by the fountain area along a Spinner track (Spinner and Clawshot, phase 25).
 - **Gerudo Desert**: **R**, in a canyon chest.
 - **Sacred Grove**: **X**, reached with the Spinner (phase 31).
 - **Cave of Ordeals**: **Surprised Link** (floor 10), **Angry Zelda** (20), **Happy Midna** (30), **Heart Container** (40) and **Fairy** (50). Each chest sits by the Great Fairy; open it before you jump on. See [Cave of Ordeals](hb:16-cave-of-ordeals#how-the-cave-works).
@@ -73,7 +73,7 @@ Inside, a grotto is one room of enemies. **Defeat them all**, and in some also *
 | **Wolf Link** | A small hill in Faron's field |
 | **Sad Midna** | Gerudo Desert, between three skulls on a raised area (Clawshot to an old tree); break the rocks, then light three torches |
 
-The route places each grotto in its region (phases 19 to 25) and catches any left in phase 25. Two grottos share the field north of Castle Town, so make sure each one's chest opened.
+The route places each grotto in its region (phases 19 to 23) and checks for any left in phase 25. Two grottos share the field north of Castle Town, so make sure each one's chest opened.
 
 ## The last stamp
 

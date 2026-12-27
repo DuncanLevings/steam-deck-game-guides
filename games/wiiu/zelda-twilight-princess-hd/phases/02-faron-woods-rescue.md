@@ -42,6 +42,8 @@ Done when: you have the Small Key and the Piece of Heart.
 
 ::::step{#02-faron-woods-rescue-talo kind=story priority=required est=8m at="Past the locked gate"}
 ### Free Talo and the monkey
+Save before you open the gate (**D-pad Down** → **Save Game**). A reload may start you back at the entrance of North Faron Woods; the map marks where.
+
 1. Open the locked gate across the clearing with the Small Key and go through, beating the Bokoblins on the way.
 2. A bird named **Trill** runs an unattended shop here; you need nothing yet. Past it, climb the small ramp and drop down behind the tall grass to a chest with another **Yellow Rupee**.
 3. At the end of the path Talo and the monkey are locked in a cage. Beat the Bokoblins around it, then slash the cage open.
@@ -53,7 +55,7 @@ Done when: you have the Small Key and the Piece of Heart.
 :::plan
 1. Lure one Bokoblin back down the path, target it (**ZL**), let it swing first, then hit back.
 2. If your hearts are low, drink Sera's milk (put the bottle on a button first).
-3. If your hearts run out: **Return to Title** and load your last save.
+3. If your hearts run out: **Return to Title** and load the save from the locked gate.
 :::
 
 Done when: Talo and the monkey are free and the scene ends.

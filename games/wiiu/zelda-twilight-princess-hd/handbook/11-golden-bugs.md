@@ -63,12 +63,17 @@ The same 24 as cards, each with its step: [Golden Bugs](db:golden-bugs).
 
 **Eldin's field** (north of Kakariko) **and the Bridge of Eldin.** Route: phase 11.
 
-- **Grasshopper, male**: on rocky ground just north-west of the path into Kakariko.
-- **Grasshopper, female**: near the north-east corner of the same field. Easier at night.
+- **Grasshopper, male**: on the ground just east of a low rock wall in the open field (the map shows the wall as a short line).
+- **Grasshopper, female**: in the open in the field's north-east part, well away from the Kakariko road. Easier at night.
 - **Phasmid, male**: inside the arch at the south end of the Bridge of Eldin. Pull it in.
-- **Phasmid, female**: high on the rock wall just east of the north end of the Bridge of Eldin. Pull it in.
+- **Phasmid, female**: high on the raised rock wall just past the north end of the Bridge of Eldin. Pull it in.
 
-**Lanayru: the Great Bridge of Hylia, Castle Town's fields and Zora's River.** Route: phase 16, except where noted.
+**Zora's Domain and Upper Zora's River.** Route: phase 15.
+
+- **Dragonfly, male**: in Zora's Domain, on the grassy hill with some boxes beside the pool below the throne room, at the pool's west end.
+- **Dragonfly, female**: over the water beside Iza's boat house on Upper Zora's River. The boomerang is easiest.
+
+**Lanayru: the Great Bridge of Hylia and Castle Town's fields.** Route: phase 16, except where noted.
 
 - **Mantis, male**: just inside the north arch of the Great Bridge of Hylia. Pull it in.
 - **Mantis, female**: on the rock wall inside the huge hollow tree trunk south of the bridge. She may flutter down if disturbed.
@@ -76,17 +81,15 @@ The same 24 as cards, each with its step: [Golden Bugs](db:golden-bugs).
 - **Butterfly, female**: high on a rock wall along the northern edge of the same field. Needs the **Clawshot** (phase 19).
 - **Stag Beetle, male**: in the field north of Castle Town, on a tree at its west end, guarded by Guays. Clear them, then use the boomerang.
 - **Stag Beetle, female**: above a cracked wall in the rocky hills in the middle of the same field's north side. Pull her in.
-- **Ladybug, male**: in the field south of Castle Town, on a stone column on its east side, guarded by Guays and Deku Babas.
+- **Ladybug, male**: in the field south of Castle Town, on a tall stone pillar on its west side, guarded by Guays and Deku Babas.
 - **Ladybug, female**: on a tree in the planter between the first and second flights of steps up to Castle Town's south gate. She flies off if you walk up, so pull her in from a distance.
-- **Dragonfly, male**: in the tall grass a short climb from the shore at the foot of Zora's River, by the rocks shaped like a mother and child.
-- **Dragonfly, female**: around the floating dock outside Iza's boat-rental cabin on Upper Zora's River. The boomerang is easiest.
 
 **Gerudo Desert.** Route: phase 23.
 
-- **Dayfly, male**: in the southern part of the desert, a short walk south of a crescent-shaped rock platform that has a small chest of arrows.
-- **Dayfly, female**: further across, near the ruins with an Owl Statue. Three parallel trenches run just north of the ruins; she clings to the wall of the middle one.
+- **Dayfly, male**: in the southern half of the desert, near the middle of its south edge, fluttering low over the sand on the north side of a large boulder.
+- **Dayfly, female**: further on the same way, past a raised set of platforms with a chest and an odd statue on top. Just north of them are two long trenches: she floats halfway along the northern one, among Moldorms.
 
 **The Sacred Grove.**
 
-- **Snail, male**: under the broken stone staircase in the grove's ruined temple area. Route: phase 18, your first visit.
-- **Snail, female**: in the past version of the Temple of Time, in the entrance hall below the stairs. She appears only **after Snowpeak Ruins** and is the last bug you can get. Route: phase 31; all 24 go to Agitha in phase 33.
+- **Snail, male**: in the room with the guardian statues, on the ceiling under the ruined stairway. Route: phase 18, your first visit.
+- **Snail, female**: :spoiler[in the Temple of Time as it was in the past, on the wall beside the stairs of its entrance hall.] She appears only **after Snowpeak Ruins** and is the last bug you can get. Route: phase 31; all 24 go to Agitha in phase 33.

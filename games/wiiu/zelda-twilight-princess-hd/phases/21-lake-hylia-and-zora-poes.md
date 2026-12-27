@@ -41,7 +41,7 @@ With the mirroring off, turn right inside the spring.
 :::
 ::::
 
-::::step{#21-lake-hylia-and-zora-poes-howling-stone kind=unlock priority=recommended est=3m learn="hb:06-wolf-form-and-senses#howling-and-howling-stones" at="South-east cliff"}
+::::step{#21-lake-hylia-and-zora-poes-howling-stone kind=unlock priority=recommended est=3m ifSkipped="No Golden Wolf in the desert, so the Mortal Draw and every later Hidden Skill wait; the stone can be used any time later." affects="23-gerudo-desert-mortal-draw" learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="South-east cliff"}
 ### Howl at the Lake Hylia Howling Stone
 1. Climb the ladder up the cliffs at the south-east of the lake, by the stone watchtower.
 2. The **Howling Stone** stands on the cliff just past the top. Howl its tune back as the wolf, then again with the **Golden Wolf**.

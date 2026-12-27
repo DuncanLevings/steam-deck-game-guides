@@ -9,7 +9,7 @@ The last checks before Hyrule Castle. After the credits the game hands back a sa
 
 ::area[Castle Town]{ends="you leave Castle Town"}
 
-::::step{#44-final-sweep-charlo kind=collect priority=recommended est=8m collects="poh-30" learn="hb:09-rupees-and-magic-armor#what-to-buy-and-when,hb:08-items-and-upgrades#hearts" at="East road, first"}
+::::step{#44-final-sweep-charlo kind=collect priority=recommended est=8m collects="poh-30" learn="hb:09-rupees-and-magic-armor#what-to-buy-and-when,hb:08-items-and-upgrades#hearts" at="Inside the town gate, first"}
 ### Donate 1,000 Rupees to Charlo for a Piece of Heart
 Do this before Jovani: his and Gengle's payouts are lost if your wallet is full.
 
@@ -21,7 +21,7 @@ Do this before Jovani: his and Gengle's payouts are lost if your wallet is full.
 With the picture flipped back, Charlo stands inside the **west** gate.
 :::
 
-::skipnote[Without Rollgoal's full wallet, the 1,000 comes from what you carry plus Gengle's 200 per Castle Town visit (after the next step): pay Charlo what you can now and finish after a few Gengle visits.]{of=43-rollgoal-boards-37-to-64-board-64}
+::skipnote[Without Rollgoal's full wallet, the 1,000 comes from what you carry plus Gengle's up to 200 per Castle Town visit (after the next step): pay Charlo what you can now and finish after a few Gengle visits.]{of=43-rollgoal-boards-37-to-64-board-64}
 
 Done when: Charlo has given you the Piece of Heart.
 ::::
@@ -29,10 +29,10 @@ Done when: Charlo has given you the Piece of Heart.
 :::step{#44-final-sweep-jovani kind=collect priority=recommended est=10m collects="stamp-rupee" learn="hb:10-poe-souls#jovani-s-rewards,hb:10-poe-souls#counting-what-s-left" at="After Charlo"}
 ### Free Jovani with 60 Poes and take the Rupee stamp
 1. Check the Poe Soul count on the **Collection screen**: it must read **60**. If not, see [Counting what's left](hb:10-poe-souls#counting-what-s-left); the map shows how many remain in each area.
-2. Go into **Jovani's house** the same way as for his 20-Poe reward. Hand over the souls: the curse lifts. He rewards you with 200 Rupees.
+2. Go into **Jovani's house** the same way as for his 20-Poe reward. Hand over the souls: the curse lifts.
 3. Go to **Telma's Bar** and talk to Jovani there.
-4. Go back to his house and talk to his cat, **Gengle**: 200 Rupees and the **[Rupee](db:stamps/stamp-rupee)** stamp.
-5. Gengle pays 200 again on each later visit to Castle Town. Use it to top up before the castle.
+4. Go back to his house and talk to his cat, **Gengle**: up to 200 Rupees and the **[Rupee](db:stamps/stamp-rupee)** stamp.
+5. Gengle pays up to 200 again on each later visit to Castle Town. Use it to top up before the castle.
 
 ::skipnote[With fewer than 60 Poes, Jovani stays cursed: no Rupee stamp, no Gengle income, and the Twili Midna stamp can't come later.]{of=41-cave-of-ordeals-floors-1-to-25-prep}
 
@@ -44,7 +44,7 @@ Done when: the Rupee stamp is in the stamp list.
 1. Open the **Collection screen** (D-pad down) → **Letters** and count them. You should have **16**.
 2. All 16 arrive by the end of City in the Sky. If one is missing, match it against these triggers:
    - **The Postman** (how mail works): after the Forest Temple boss.
-   - **Ooccoo**, two letters: the Forest Temple and Goron Mines rules. These are lost for good if missed.
+   - **Ooccoo**, two letters: one for taking her through the Forest Temple without warping, one for a warp with her in any dungeon from Goron Mines to the Temple of Time. These are lost for good if missed.
    - **Kakariko Goods**: after the first King Bulblin fight.
    - **Barnes**, three letters: after the first bomb bag; after Ralis is saved (Water Bombs); after the Arbiter's Grounds boss (Bomblings).
    - **Lanayru Tourism**: once Lanayru has its light back.
@@ -62,7 +62,7 @@ Done when: 16 letters are listed, or the only gaps are Ooccoo letters lost earli
 
 :::step{#44-final-sweep-strongest-state kind=info priority=recommended est=15m learn="hb:19-checklist-and-missables#what-100-covers,hb:19-checklist-and-missables#the-point-of-no-return,hb:08-items-and-upgrades#wallets-quivers-and-bomb-bags" at="Before the castle"}
 ### Check every list and the strongest state
-Nothing after this phase but the castle and the finale, and a save from after the credits can't collect anything. Check now:
+Nothing after this phase but the castle and the finale, so close every gap now:
 
 1. **Hearts:** 20 full hearts (45 Pieces, 8 Containers).
 2. **Gear:** light-charged Master Sword, Hylian Shield, Magic Armor, Zora Armor, every dungeon item, Hawkeye, Horse Call, Ghost Lantern.

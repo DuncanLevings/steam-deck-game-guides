@@ -15,7 +15,7 @@ Optional, and one unbroken run: leaving or failing restarts at floor 1. This pha
 3. Fill the **Giant Wallet** as far as you can, ideally 2,000, for the **Magic Armor**. Wear it only on the hardest floors (38, 46, 48, 49): it drains Rupees every second.
 4. Wear the **Hero's Clothes**, not the Zora Armor (fire and ice floors), and carry the **Hylian Shield**.
 5. Check you own the **Spinner**, **Ball and Chain**, **Dominion Rod**, **Double Clawshots**, **Lantern** with oil, and the **Gale Boomerang**: floors 11, 21, 31 and 41 can't be left without the first four.
-6. Warp to the **Gerudo Mesa** (the desert plateau where the bridge section was). Save there (**Save Game**). Don't save again until the run is over: a failed run goes back to this save.
+6. Warp to the **Gerudo Mesa** (the desert plateau where the bridge section was). Save there (**Save Game**). Don't save again until the run is over. If your hearts run out anywhere in the cave, choose **Return to Title** at Game Over and load this save: the run starts again from floor 1.
 
 Done when: you're on the mesa, fully stocked, with a fresh save.
 :::

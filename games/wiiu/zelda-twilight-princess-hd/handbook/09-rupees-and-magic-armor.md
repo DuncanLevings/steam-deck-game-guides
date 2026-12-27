@@ -57,7 +57,7 @@ The purchases that matter, in route order:
 | **Charlo's donations** (a Piece of Heart at 1,000 in total) | 1,000 |
 | **A repair fee** later in the story | 300 |
 
-Add potions, arrows, bombs, oil and minigame fees as you go. The one-off total is a little over 3,200 Rupees before Charlo and the late repair, spread across the whole game.
+Add potions, arrows, bombs, oil and minigame fees as you go. The one-off total is about 2,400 Rupees before Charlo and the late repair, and about 3,700 with them, spread across the whole game.
 
 **Rules of thumb:** never let a purchase leave you unable to refill bottles before a dungeon; save before buying anything large, so a mistake can be reloaded; and once Magic Armor is yours, keep a Rupee reserve for it (below).
 

@@ -15,14 +15,15 @@ The final dungeon. Its two stamp chests may not be reachable again after the end
 1. Put the **Gale Boomerang**, **Hero's Bow** and **Double Clawshots** on item buttons. You'll also need the **Dominion Rod**, **Spinner**, **Lantern** with oil and wolf form.
 2. Walk out of Castle Town's **north** gate. A scene plays: Midna breaks the barrier around the castle.
 3. When the rain starts, push the doors open and walk into the courtyard.
+4. Anywhere in the castle, if your hearts run out, choose **Return to Title** at Game Over and load your last save. Never pick **Retry** to keep going from a failed attempt.
 
 Done when: you stand in the castle courtyard.
 :::
 
 ::area[The courtyard]{ends="you unlock the castle's front doors"}
 
-:::::step{#45-hyrule-castle-king-bulblin kind=boss priority=required est=12m learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills,hb:03-saving-and-resets#retrying-a-fight" at="The east garden"}
-### Fight through the east garden and take :spoiler[King Bulblin]'s key
+:::::step{#45-hyrule-castle-king-bulblin kind=boss priority=required est=12m learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills,hb:03-saving-and-resets#retrying-a-fight" at="The first garden"}
+### Fight through the first garden and take :spoiler[King Bulblin]'s key
 **Prep:** full hearts. Follow the stone path toward the **north-east** from the entrance.
 
 ::::variant{when="mod:screen-mirroring"}
@@ -45,8 +46,8 @@ With the picture flipped back, this garden is to the **north-west**.
 Done when: you have small key 1 and you're back by the courtyard entrance.
 :::::
 
-:::::step{#45-hyrule-castle-map kind=story priority=required est=12m learn="hb:17-dungeons#keys-map-and-compass" at="The west garden"}
-### Cross the west garden and solve the windmill gate
+:::::step{#45-hyrule-castle-map kind=story priority=required est=12m learn="hb:17-dungeons#keys-map-and-compass" at="The windmill garden"}
+### Cross the windmill garden and solve its gate
 1. Follow the path toward the **north-west**. A barrier forms: defeat the Bokoblins and go through the door.
 
 ::::threats

@@ -21,7 +21,7 @@ Link fights in real time. **B** swings the sword; press it repeatedly for a comb
 
 **Shields.** The first two shields are **wooden and burn** when fire hits them, and a burnt shield is gone. The **Hylian Shield**, bought in Kakariko Village, never burns: buy it as soon as it's sold.
 
-**Ending Blow.** When an enemy is knocked flat, a prompt appears: press the button it shows and Link plunges his sword down to finish it. It's the first Hidden Skill and you get it automatically. Use it on every downed enemy that allows it.
+**Ending Blow.** When an enemy is knocked flat, a prompt appears: press the button it shows and Link plunges his sword down to finish it. It's the first Hidden Skill, taught on the path to the first dungeon (phase 4). Use it on every downed enemy that allows it.
 
 ## Targeting and dodging
 
@@ -39,7 +39,7 @@ The camera can also be swung with the right stick, and the **Options** menu has 
 
 ## The seven Hidden Skills
 
-The **Hidden Skills** are sword techniques taught by a mysterious **Golden Wolf**. Apart from the first, each is earned the same way:
+The **Hidden Skills** are sword techniques taught by a mysterious **Golden Wolf**, who becomes an armored ghost, the **Hero's Shade**, for each lesson. The first wolf simply blocks the path to the first dungeon and teaches the Ending Blow. Each one after that is earned the same way:
 
 1. As the wolf, howl the tune at a **Howling Stone** (see [Howling](hb:06-wolf-form-and-senses#howling-and-howling-stones)).
 2. A Golden Wolf answers and later appears somewhere in Hyrule, marked on your map with a wolf icon.
@@ -49,7 +49,7 @@ The **Hidden Skills** are sword techniques taught by a mysterious **Golden Wolf*
 
 | # | Skill | Use |
 |---|---|---|
-| 1 | **Ending Blow** | Finish a downed enemy. Automatic. |
+| 1 | **Ending Blow** | Finish a downed enemy. |
 | 2 | **Shield Attack** | Knock a shield or guard aside, opening the enemy up. |
 | 3 | **Back Slice** | Hop round an enemy and strike its back. Beats guards and armored fronts. |
 | 4 | **Helm Splitter** | Right after a Shield Attack, vault over the enemy and strike its head. |

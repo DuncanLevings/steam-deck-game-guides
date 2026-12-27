@@ -12,10 +12,10 @@ Restore light to Faron: 12 tears in HD, then the Hero's Clothes. Buy Coro's bott
 
 ::::step{#04-faron-twilight-shadow-beasts kind=boss priority=required est=6m learn="hb:06-wolf-form-and-senses#midna-jumps-and-warping" at="On entering the woods"}
 ### Defeat the three Shadow Beasts together
-**Prep:** none needed. A wall of Twilight drops round you as you walk north into the woods.
+**Prep:** nothing to buy. If you haven't saved since the Shadow Beast at Ordon Spring, that save is your retry point.
 
 :::threats
-- Three **Shadow Beasts**. When only two are left, killing one alone makes the other scream and bring it back.
+- A wall of Twilight drops round you as you walk north into the woods, and three **Shadow Beasts** fall in. When only two are left, killing one alone makes the other scream and bring it back.
 - Each claw costs double in Hero Mode.
 :::
 
@@ -23,7 +23,7 @@ Restore light to Faron: 12 tears in HD, then the Hero's Clothes. Buy Coro's bott
 1. Bite down the first one on its own.
 2. For the last two, hold **B**: Midna draws a dark circle round Link. Move until both beasts are inside it, then let go. Link leaps from one to the other and finishes both at once.
 3. Every later group of Shadow Beasts works the same way. Each group you clear leaves a **portal** Midna can warp to.
-4. If your hearts run out: **Return to Title** and load your save.
+4. If your hearts run out: **Return to Title** and load your last save (the one from the Ordon Spring fight if you haven't saved since).
 :::
 
 Done when: the wall of Twilight drops.

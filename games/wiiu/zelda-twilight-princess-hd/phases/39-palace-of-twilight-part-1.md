@@ -17,6 +17,7 @@ Hero Mode doubles every hit, and the palace's shadow enemies come in packs.
 3. Carry Rupees for the **Magic Armor**: at least 500, more if you can. It turns hits into Rupee loss and drains Rupees while worn, so switch it on for the two Phantom fights rather than wearing it all the way.
 4. Put the **Clawshot** (or **Double Clawshots**) and the **Hero's Bow** on item buttons. Both get used constantly in the wings.
 5. Save on the **Collection screen** (D-pad down) → **Save Game**.
+6. Anywhere in the palace, if your hearts run out, choose **Return to Title** at Game Over and load your last save. Never pick **Retry** to keep going from a failed attempt.
 
 Done when: four bottles are full, ammo is full, and you have saved.
 :::
@@ -148,7 +149,7 @@ Done when: the Piece of Heart is yours and you're carrying the Sol again.
 
 :::step{#39-palace-of-twilight-part-1-place-sol kind=story priority=required est=3m at="Back to the courtyard"}
 ### Place the first Sol
-1. Carry the Sol to the south end through the Keese, Babas and vermin, and leave by the north door at the far end.
+1. Keep the Sol held up and push on through the last room: Keese, shadow Babas and vermin come at you on the way. The door at the end opens onto the courtyard.
 2. Outside, each Twili the Sol passes turns back into a person. Walk it past the others too.
 3. On the round platform in the middle of the courtyard, set the Sol in one of the two slots. A block on the other side lights up; Midna says a second Sol is needed.
 4. Save now (**Save Game**). A load may not start you in this exact spot.

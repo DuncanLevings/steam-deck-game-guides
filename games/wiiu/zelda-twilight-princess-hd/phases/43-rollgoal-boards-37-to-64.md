@@ -10,7 +10,7 @@ Optional. The last board fills the wallet, so play it with the Giant Wallet low:
 
 ::area[Hena's hut]{ends="you leave Hena's hut"}
 
-:::step{#43-rollgoal-boards-37-to-64-boards-37-63 kind=grind priority=optional est=50m learn="hb:15-rollgoal-and-minigames#rollgoal" grants="Progress to the final board; each clear pays 10 Rupees for a 5-Rupee play" at="Boards 37 to 63"}
+:::step{#43-rollgoal-boards-37-to-64-boards-37-63 kind=grind priority=optional est=50m learn="hb:15-rollgoal-and-minigames#rollgoal" grants="Progress to the final board; each clear pays 10 Rupees for a 5-Rupee play" ifSkipped="Board 64 and its wallet prize stay locked, and Rollgoal stays off the list. Nothing else changes." affects="43-rollgoal-boards-37-to-64-board-64" at="Boards 37 to 63"}
 ### Optional: Clear Rollgoal boards 37 to 63
 1. Warp to **Upper Zora's River** and walk up to **Hena's Fishing Hole**. Go into her hut.
 2. Look at the game board by the door in first-person view to play. Each try costs **5 Rupees**; a clear pays **10**.
@@ -18,6 +18,8 @@ Optional. The last board fills the wallet, so play it with the Giant Wallet low:
 4. Tilt the board with the **left stick**; the right stick turns the camera. Gyro is mapped to the right stick, so hold the Deck still.
 5. Short taps work on tight bends; rock the ball to build speed up small slopes. Rolling over a gap is caught and the try is void.
 6. Stop after board 63. The final prize tops the wallet up to 2,000, so the less it holds now, the more you gain. After the cave's Magic Armor floors it is usually low already.
+
+::skipnote[You stopped before board 36 in phase 30: start from the next board the hut loads, which may be well before 37; the same rules apply.]{of=30-rollgoal-boards-9-to-36-boards}
 
 Done when: Hena offers **the final level** (board 64).
 :::

@@ -11,7 +11,7 @@ summary: "Rollgoal's 64 boards and the other minigames: prizes, costs and how to
 - **Cost and pay**: 5 Rupees a try; a cleared board pays 10. So it pays for itself as long as you win more than half your tries.
 - **How you play**: tilt the board to roll the ball along the paths into the goal before the timer runs out. Falling off the edge loses the try.
 - **No cheating**: Hena watches. Bouncing the ball over a gap instead of following the path counts as a foul and costs you another try's fee.
-- **64 boards** in all: eight layouts, then seven harder sets that reuse them with less time on the clock (some mirrored in this version). Clearing a board opens the next.
+- **64 boards** in all: eight layouts, then seven harder sets that reuse them with less time on the clock (some mirrored in this version). Clearing a board opens the next, which loads when you step out of the hut and come back in.
 - **Prizes**: after board **8**, the **Frog Lure** (see [The Frog and Sinking Lures](hb:14-fishing#the-frog-and-sinking-lures)). After board **64**, Hena **fills your wallet to the top**, and from then on you can play any board free.
 
 **Getting the most from board 64.** The prize is whatever room is left in your wallet, so it's worth up to 2,000 Rupees with the **Giant Wallet** and an empty purse. The route plays boards 1 to 8 in phase 29, 9 to 36 in phase 30, and the last ones in phase 43, after the Giant Wallet; arrive at the last board with little money. Those Rupees then go to Charlo's donation box (below).
@@ -58,7 +58,7 @@ Two flying games at **Lake Hylia**, both opening with Lanayru's light.
 
 - Steer down onto the **Isle of Riches**, a tower of platforms in the middle of the lake, each with a chest.
 - The **Piece of Heart** is on the second platform from the top: the highest small one that **doesn't spin**.
-- The **Cucco stamp** is in another of the chests; the rest hold Rupees.
+- The **Cucco stamp** is in the chest on the third platform from the top; the rest hold Rupees.
 - Hit the **weather vane** on Falbi's roof with the Gale Boomerang before jumping to stop the top platform spinning. Tapping the **Iron Boots** on and off drops you faster onto a lower platform.
 - At night a **Poe** floats on one of the lower platforms (see [How Poes work](hb:10-poe-souls#how-poes-work)).
 - Route: phase 16, then again at night in phase 21 for the Poe.
@@ -79,7 +79,7 @@ Two flying games at **Lake Hylia**, both opening with Lanayru's light.
 - **Talo's archery** (Kakariko's watchtower, phase 10): shoot the targets Talo sets for a **Piece of Heart**; winning also puts the **Hawkeye** on sale (100 Rupees), a telescope that zooms the bow's aim.
 - **Hot springwater delivery** (phase 20): carry a barrel of hot springwater to the Goron by Castle Town for a **Piece of Heart**, and the second Malo Mart donation drops from 2,000 to 200. The water cools after a while and the barrel breaks if dropped or hit; either way, go back and fill it again. See [Malo Mart donations](hb:09-rupees-and-magic-armor#malo-mart-donations).
 - **Snowboard race** (Snowpeak, phase 28): after Snowpeak Ruins, race **Yeto** down the mountain, then his wife **Yeta**, who is much faster. Beating Yeta gives a **Piece of Heart**. Cut across the tree tops by the ramp at the start of the wood, and take the high icy ledge just after the trees for the long shortcut.
-- **The Hidden Village cats** (phase 34): as Wolf Link, find the **Cucco Leader** in the big building and talk to all **20 cats** in the village, then pick up the **Piece of Heart** he leaves before you go. Entering Impaz's house or howling at the village's Howling Stone restarts the count.
+- **The Hidden Village cats** (phase 34): as Wolf Link, talk to the **Cucco Leader** in the Howling Stone's yard, talk to all **20 cats** in the village, then go back to him and pick up the **Piece of Heart** that appears in front of Impaz's house before you leave. Entering Impaz's house or howling at the village's Howling Stone restarts the count.
 - **Charlo's donations** (Castle Town, phase 44): give Charlo **1,000 Rupees** in total, in instalments over any number of visits, for a **Piece of Heart**. Once 1,000 is in he takes no more.
 - **The fortune teller** (Castle Town): for 10 Rupees, ask Madame Fanadi about love and she shows where a missing Piece of Heart is. Handy for a final check.
 - **Sumo** (Ordon, then Death Mountain): part of the story. Grab and push your opponent out of the ring; the Iron Boots make you heavy enough to hold your ground.

@@ -2,7 +2,7 @@
 id: "18-zant-and-the-master-sword"
 title: "Zant and the Master Sword"
 spoilerTitle: "After the third dungeon"
-summary: "Cursed into a wolf, reach Zelda through Telma's rafters and the sewers, then win the Master Sword in the Sacred Grove with two Poes, a Heart Piece and a bug."
+summary: "A wolf chapter through Telma's rafters, the sewers and the castle roofs, then win the Master Sword in the Sacred Grove with two Poes, a Heart Piece and a bug."
 est: "90m"
 ---
 
@@ -67,7 +67,7 @@ With the mirroring off, the ramp is on the left.
 :::
 ::::
 
-:::step{#18-zant-and-the-master-sword-howling-stone kind=unlock priority=recommended est=3m learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="After the tightropes"}
+:::step{#18-zant-and-the-master-sword-howling-stone kind=unlock priority=recommended est=3m ifSkipped="No Golden Wolf outside Castle Town, so the Helm Splitter and every later Hidden Skill wait; the stone can be used any time later." affects="19-castle-town-after-the-sword-helm-splitter" learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="After the tightropes"}
 ### Howl at the Howling Stone for the next Hidden Skill
 1. The **Howling Stone** stands just past the tightropes. Listen to its tune and howl it back.
 2. In the misty realm, howl it again with the **Golden Wolf**.
@@ -80,10 +80,11 @@ Done when: the new wolf marker is on your map.
 
 :::::step{#18-zant-and-the-master-sword-skull-kid kind=boss priority=required est=15m at="Through the grove to the arena"}
 ### Chase and defeat :spoiler[Skull Kid]
-**Prep:** none needed; Puppets keep coming, so keep moving. At the grove entrance, a stone with a Triforce mark plays a tune: howl it back to open the way. A charged spin clears Puppets when you need a breather. His horn gets louder as you get closer.
+**Prep:** at the grove entrance, save (**D-pad Down** → **Save Game**). A stone with a Triforce mark there plays a tune: howl it back to open the way.
 
 ::::threats
-- Endless groups of **Puppets**, more after each hit you land on him.
+- Endless groups of **Puppets**, more after each hit you land on him. A charged spin clears a group when you need a breather.
+- His horn gets louder as you get closer: follow the sound.
 - He warps away when you come near, and won't call more Puppets while four are still up.
 ::::
 
@@ -93,14 +94,14 @@ Done when: the new wolf marker is on your map.
 3. **Third hit:** a new opening appears in the first area. Go through, climb the ledges you passed earlier, cross the high platform and bite him. An archway opens: drop down and go through.
 4. **Arena:** he calls Puppets and warps away when you approach. Kill a few; while he's calling more and playing his horn, he's open: attack him. The fewer Puppets left, the faster he reacts. After the first hit he calls up to six, after the second up to eight.
 5. The third hit in the arena sends him off and opens the way on.
-6. If Link falls without a fairy, **Return to Title** and load your last save.
+6. If Link falls without a fairy, **Return to Title** and load the save from the grove entrance.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring off, both turns in the chase are to the left.
 :::
 ::::
 
-Done when: Skull Kid has fled the arena and the passage is open.
+Done when: the boss has fled the arena and the passage is open.
 
 :::::
 
@@ -147,7 +148,7 @@ With the mirroring off, take the left opening.
 
 :::step{#18-zant-and-the-master-sword-boulder-poe kind=collect priority=recommended est=10m collects="poe-02,poh-31" learn="hb:10-poe-souls#night-and-day" at="Skull Kid's arena"}
 ### Take the boulder Poe and the Piece of Heart under it
-1. Go back to the round arena where you fought Skull Kid and blow up the big boulder in the middle with a bomb.
+1. Go back to the round arena where you fought :spoiler[Skull Kid] and blow up the big boulder in the middle with a bomb.
 2. A **Poe** appears. Unlike most outdoor Poes it's there by day. Become the wolf, use your senses and defeat it: [Poe Soul 2](db:poe-souls/poe-soul-02).
 3. Still a wolf, dig on the soft ground where the boulder stood. You drop into a room of **Deku Babas**.
 4. Beat them all, including the one hanging from the ceiling (knock it down with the Gale Boomerang as Link). A chest appears: **[Piece of Heart](db:pieces-of-heart/piece-of-heart-31)**.

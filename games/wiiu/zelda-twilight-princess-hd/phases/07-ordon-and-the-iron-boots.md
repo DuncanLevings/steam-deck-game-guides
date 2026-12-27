@@ -52,7 +52,7 @@ Done when: you have this Piece of Heart.
 
 ::area[Ordon]{ends="you ride back toward Kakariko"}
 
-:::step{#07-ordon-and-the-iron-boots-shield-attack kind=unlock priority=recommended est=5m collects="skill-shield-attack" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Ordon Spring"}
+:::step{#07-ordon-and-the-iron-boots-shield-attack kind=unlock priority=recommended est=5m collects="skill-shield-attack" requires="06-eldin-twilight-howling-stone" ifSkipped="No Shield Attack, and the Back Slice and every later Hidden Skill wait until you learn it; the golden wolf stays at the spring." affects="14-escort-and-zora-armor-back-slice" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Ordon Spring"}
 ### Learn the Shield Attack at Ordon Spring
 1. Ride through Hyrule Field to Faron Woods and on toward Ordon. Before the village, turn off to **Ordon Spring** (past the hanging bridge).
 2. The golden wolf you called on Death Mountain waits there. Walk up to it as Link: it takes you to the **Hero's Shade**.
@@ -76,7 +76,7 @@ Done when: you have the Iron Boots.
 ### Herd Fado's goats for a Piece of Heart
 1. Ride to **Ordon Ranch**. Talk to **Fado** once, then again while mounted on Epona (blow the Horse Grass if she isn't with you).
 2. Agree to herd: all **20 goats** into the barn within **3 minutes**. Whoop from the side away from the barn and push in short bursts.
-3. Fast and clean: Fado gives you a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-01)**.
+3. Pen all 20 before the timer runs out and Fado gives you a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-01)**.
 
 Done when: you have Fado's Piece of Heart.
 :::

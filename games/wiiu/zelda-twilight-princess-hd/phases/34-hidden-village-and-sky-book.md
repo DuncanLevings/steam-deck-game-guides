@@ -10,7 +10,7 @@ Back to the Hidden Village as a wolf for its stone, its cats and Impaz's book. P
 
 ::area[Hidden Village]{ends="you walk back out of the village"}
 
-::::step{#34-hidden-village-and-sky-book-howling-stone kind=unlock priority=recommended est=8m learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="On arrival"}
+::::step{#34-hidden-village-and-sky-book-howling-stone kind=unlock priority=recommended est=8m ifSkipped="No Golden Wolf in Castle Town, so no Great Spin until you come back and howl here." affects="35-owl-statues-and-sky-cannon-great-spin" learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="On arrival"}
 ### Howl at the village stone for the last Hidden Skill
 Howl here before starting the cat hunt: howling during the hunt resets its count.
 

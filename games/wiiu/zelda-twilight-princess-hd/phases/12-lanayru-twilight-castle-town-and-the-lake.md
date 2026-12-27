@@ -46,7 +46,7 @@ Done when: you've landed in Lake Hylia.
 
 :::::step{#12-lanayru-twilight-castle-town-and-the-lake-kargarok kind=boss priority=required est=12m learn="hb:06-wolf-form-and-senses#wolf-controls" at="Lake bed and Zora's River"}
 ### Beat the shadow bird's rider and fly up Zora's River
-**Prep:** this is a wolf fight with no healing on the way; if your hearts run out, choose **Return to Title** and load. Talk to the spirits around the lake first if you like, then approach the **Shadow Bulblin** near the clown in the strange outfit.
+**Prep:** this is a wolf fight with no healing on the way. Save on the lake bed first (**D-pad Down** → **Save Game**). Talk to the spirits around the lake first if you like, then approach the **Shadow Bulblin** near the clown in the strange outfit.
 
 ::::threats
 - The rider calls a giant shadow bird and shoots arrows from its back.
@@ -59,6 +59,7 @@ Done when: you've landed in Lake Hylia.
 2. When the bird swoops low, target it (**ZL**), jump onto it and bite repeatedly until you're thrown off. Do it **twice** and the rider falls; finish him on the ground.
 3. Midna takes over the bird. Steer it up **Zora's River**: stay high and in the middle, and use the dash (**A**) only on open stretches, never near walls or falling rocks.
 4. Fly towards the bright light at the top.
+5. If your hearts run out, in the fight or the flight: **Return to Title** and load the save from the lake bed.
 ::::
 
 Done when: the bird drops you at **Upper Zora's River**.

@@ -68,9 +68,9 @@ Your first catch adds the **Fish Journal** to the Collection screen. It logs six
 | **Ordon Catfish** | Ordon Village's stream; Hena's pond around the rock arch |
 | **Hylian Pike** | Hena's pond, the rivers, Lake Hylia |
 | **Reekfish** | Only in Zora's Domain, in the pool at the foot of the waterfall; needs the Coral Earring (story, phase 26) |
-| **Hylian Loach** | A small one turns up on the bobber rod in a few out-of-the-way waters; one walkthrough names the hidden water near the Zora tomb behind Kakariko's graveyard |
+| **Hylian Loach** | A small one bites on the bobber rod in a few out-of-the-way waters; the route uses the pond by the Zora grave at the back of Kakariko's graveyard |
 
-The journal is optional and has no prize. Route: the story catches the Greengill (phase 1) and the Reekfish (phase 26); the rest are phase 29. Skipping them costs nothing else.
+The journal is optional and has no prize. Route: the Reekfish comes with the story (phase 26), and phase 29 logs the young Hylian Loach in Kakariko Graveyard's pond and any of the other four still blank. Skipping them costs nothing else.
 
 ## The Frog and Sinking Lures
 

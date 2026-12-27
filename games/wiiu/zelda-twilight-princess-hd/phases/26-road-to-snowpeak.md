@@ -70,7 +70,7 @@ With the mirroring turned off: the trail heads north-west, the lone tree is to t
 Done when: you have these three Poes (the trees' one only appears at night; if you came by day, come back for it from the summit warp after dark).
 ::::
 
-::::step{#26-road-to-snowpeak-howling-stone kind=unlock priority=recommended est=8m learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Above the blizzard"}
+::::step{#26-road-to-snowpeak-howling-stone kind=unlock priority=recommended est=8m ifSkipped="No Golden Wolf in Kakariko Graveyard, so no Jump Strike and no Great Spin until you come back and howl here." affects="28-sled-races-and-jump-strike-jump-strike" learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Above the blizzard"}
 ### Howl at the Snowpeak Howling Stone and reach the summit
 1. Follow the scent to a wall of snow where it seems to end. Charge into it as the wolf: the snow slides down into a ramp. Climb it.
 2. The scent bends to the **right** towards a **Howling Stone** (turn senses off to see it better). Stand at it as the wolf and howl the tune back. The Golden Wolf now waits in **Kakariko Graveyard** (phase 28 takes the skill).

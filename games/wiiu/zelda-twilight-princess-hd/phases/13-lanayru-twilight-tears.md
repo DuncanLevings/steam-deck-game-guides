@@ -88,7 +88,7 @@ Done when: the vessel holds eleven tears and the twelfth dot shows at the lake.
 
 :::::step{#13-lanayru-twilight-tears-bloat kind=boss priority=required est=10m at="The twelfth dot"}
 ### Defeat the giant Twilight insect over the lake
-**Prep:** warp to Lake Hylia and swim to the dot. Save first if your hearts are low (a reload starts you near the lake's portal). Have your senses ready: you need them to see it.
+**Prep:** warp to Lake Hylia and swim to the dot. Save first (a reload starts you near the lake's portal). Have your senses ready: you need them to see it.
 
 ::::threats
 - It hovers over the water and swoops at you, wrapped in an electric charge: touching it while charged hurts badly in Hero Mode.
@@ -100,7 +100,7 @@ Done when: the vessel holds eleven tears and the twelfth dot shows at the lake.
 2. When it lowers and the electric glow goes out, jump at it and bite.
 3. When it splashes down, jump to another platform or into the water so it doesn't surface under you.
 4. After three hits it rolls onto its back. Jump onto it, hold **B** to spread Midna's energy field over all its legs, and let go: Link strikes every leg at once.
-5. If your hearts run out, choose **Return to Title**, load and warp back here.
+5. If your hearts run out, choose **Return to Title**, load the save you made before the fight and warp back here.
 ::::
 
 1. Pick up **tear 12**. The vessel is full and Lanayru's light makes Link human again.

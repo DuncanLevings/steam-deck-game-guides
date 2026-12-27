@@ -93,11 +93,11 @@ Done when: the Sky Book holds all six characters.
 
 ::area[Castle Town]{ends="you warp to Kakariko for the cannon"}
 
-:::step{#35-owl-statues-and-sky-cannon-great-spin kind=unlock priority=recommended est=6m collects="skill-great-spin,letter-15" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Town gate and the north end"}
+:::step{#35-owl-statues-and-sky-cannon-great-spin kind=unlock priority=recommended est=6m collects="skill-great-spin,letter-15" requires="28-sled-races-and-jump-strike-jump-strike,34-hidden-village-and-sky-book-howling-stone" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Town gate and the north end"}
 ### Take Shad's letter and learn the Great Spin
 1. Warp to **Castle Town** and walk toward the gate: the **Postman** brings a letter from **Shad**. If he doesn't, one statue's circle was missed: check the map for an unmoved statue.
-2. Turn into a wolf and go to the north end of town, up the steps past the door, to the **Golden Wolf** mark. You're pulled into the misty arena.
-3. The warrior asks to see the **Jump Strike**: target him, hold the attack button until the blade flashes, then let go.
+2. Stay in human form (the Golden Wolf only meets Link, as at every other skill) and head for the **Golden Wolf** mark on your map of Castle Town. Walk up to the wolf: the Hero's Shade takes over.
+3. He first wants the **Jump Strike**: target him (**ZL**), hold **A** until the sword charges, then release.
 4. He teaches the **Great Spin**: a spin attack that also throws a beam, but only when your hearts are full. In Hero Mode that means right after healing.
 
 Done when: you've learned the Great Spin and read Shad's letter.

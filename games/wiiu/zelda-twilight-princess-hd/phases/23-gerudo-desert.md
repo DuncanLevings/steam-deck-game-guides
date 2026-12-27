@@ -45,7 +45,7 @@ Done when: you have this Poe's soul and the cavern chest is open.
 Done when: both Dayflies are in your Collection screen.
 :::
 
-::::step{#23-gerudo-desert-bridge-piece kind=unlock priority=recommended est=10m collects="poe-34,stamp-letter-r" learn="hb:16-cave-of-ordeals#how-the-cave-works,hb:12-stamps#where-they-are" at="The far corner ledge"}
+::::step{#23-gerudo-desert-bridge-piece kind=unlock priority=recommended est=10m collects="poe-34,stamp-letter-r" ifSkipped="No Gerudo Mesa warp point and no Cave of Ordeals until you come back for the bridge piece; the desert owl statue later is a long walk instead of a warp." affects="35-owl-statues-and-sky-cannon-desert,41-cave-of-ordeals-floors-1-to-25-prep" learn="hb:16-cave-of-ordeals#how-the-cave-works,hb:12-stamps#where-they-are" at="The far corner ledge"}
 ### Warp the bridge piece home and take stamp R
 The bridge piece repairs the **Bridge of Eldin** and opens the **Cave of Ordeals** for phase 41. Leave the cave itself alone for now.
 
@@ -80,7 +80,7 @@ With the mirroring turned off, the dead tree and skull ledge are in the **north-
 Done when: you have all three Poes from this ledge and cave, and the Sad Midna stamp.
 ::::
 
-::::step{#23-gerudo-desert-mortal-draw kind=unlock priority=recommended est=8m collects="skill-mortal-draw,poe-35" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="North path"}
+::::step{#23-gerudo-desert-mortal-draw kind=unlock priority=recommended est=8m collects="skill-mortal-draw,poe-35" ifSkipped="No Mortal Draw, and the Jump Strike and Great Spin wait until you learn it; the Golden Wolf stays here." affects="28-sled-races-and-jump-strike-jump-strike" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="North path"}
 ### Learn the Mortal Draw and take the path Poe
 The Golden Wolf is here only if you howled at the **Lake Hylia Howling Stone** in phase 21. If he's missing, warp to Lake Hylia, howl at that stone (up the ladder by Auru's tower) and come back by the Gerudo Mesa warp.
 

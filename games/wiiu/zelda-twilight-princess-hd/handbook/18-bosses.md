@@ -21,7 +21,7 @@ The **Forest Temple** boss: a giant three-headed plant rising from a pool of poi
 - **Bring**: the Gale Boomerang, full hearts, a fairy if you have a bottle free.
 - **Weak point**: :spoiler[the main head's eye, exposed once a bomb goes off in its mouth.]
 - **Side heads**: :spoiler[Bomblings (walking bombs) sit on logs in the pool. Target a Bombling with the boomerang, then target a head: the boomerang carries the bomb into its mouth. One bomb each for the two side heads.]
-- **Main head**: :spoiler[the logs sink, and Ook the baboon swings in holding Bomblings. Boomerang a bomb from him into the main head's mouth, then slash the eye on its stalk while it's down. Two rounds finish it.]
+- **Main head**: :spoiler[the logs sink, and Ook the baboon swings in holding Bomblings. Boomerang a bomb from him into the main head's mouth, then slash the eye on its tongue while it's down. Repeat until it falls.]
 - **Dangers**: :spoiler[lunging bites, and purple poison spray in the second phase. Stay back from the heads unless one is down, and keep moving.]
 
 ## Fyrus
@@ -94,7 +94,7 @@ The **City in the Sky** boss: an armored dragon, fought on a windy rooftop ringe
 - **Bring**: :spoiler[four full bottles (Tears first), full arrows, the Ball and Chain, and the Magic Armor with a full wallet if you have it.]
 - **Part 1**: :spoiler[a possessed Zelda throws energy balls. Hit them back with your sword (an empty bottle swing works too), step out of the glowing mark on the floor, and dodge her lunges.]
 - **Part 2**: :spoiler[a giant beast charges and warps through portals. Stop a charge with an arrow to its forehead or the Ball and Chain. As the wolf, grab and flip it, then attack its exposed belly.]
-- **Part 3**: :spoiler[a chase on horseback across Hyrule Field. Zelda fires Light Arrows; keep Epona out of his sword's reach, line up for her shot, and when an arrow hits, close in and spin attack. Three times.]
+- **Part 3**: :spoiler[a chase on horseback across Hyrule Field. Zelda fires Light Arrows; lock on and stay close behind him while dodging his sword, and when one of her arrows stuns him, ride alongside and slash. Several hits knock him off his horse.]
 - **Part 4**: :spoiler[a sword duel. When a button prompt appears, press and tap it to win the clash. Circle behind when he blocks; finish with the Ending Blow when he falls.]
 
 The point of no return is in [The point of no return](hb:19-checklist-and-missables#the-point-of-no-return).

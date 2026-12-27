@@ -2,7 +2,7 @@
 id: "25-spinner-sweep"
 title: "Spinner sweep"
 spoilerTitle: "A field sweep"
-summary: "Ride the Spinner tracks in Hyrule Field for two Heart Pieces and the tightrope stamp, and clear any grotto stamps left."
+summary: "Ride the Spinner tracks in Hyrule Field for two Heart Pieces and the Surprised Zelda stamp, and clear any grotto stamps left."
 est: "60m"
 ---
 

@@ -39,7 +39,7 @@ Senses darken the screen, so turn them on to search and off to travel. When a st
 
 The wolf can **howl**. Two kinds of place answer:
 
-- **Howling Stones**: carved stones scattered across Hyrule. Stand beside one and it plays a short tune. Repeat it by howling high, middle or low notes in the same order; the game shows the notes as bars on screen and which control raises and lowers the pitch. A correct howl calls a **Golden Wolf**, who later teaches Link a sword technique (see [The seven Hidden Skills](hb:07-combat-and-hidden-skills#the-seven-hidden-skills)). One special stone, deep in a forest, opens a path instead of teaching anything.
+- **Howling Stones**: carved stones scattered across Hyrule. Stand beside one and it plays a short tune. Repeat it by howling high, middle or low notes in the same order; the game shows the notes as bars on screen and which control raises and lowers the pitch. After a correct pass the scene moves to a misty cliff top, where you howl the whole tune once more together with a **Golden Wolf**. That wolf then waits somewhere in Hyrule to teach Link a sword technique (see [The seven Hidden Skills](hb:07-combat-and-hidden-skills#the-seven-hidden-skills)). One special stone, deep in a forest, opens a path instead of teaching anything.
 - **Grass whistles**: reeds that Link blows as a human to call his horse or a hawk.
 
 You can howl at the stones in any order, but the skills they lead to always come in a fixed order.

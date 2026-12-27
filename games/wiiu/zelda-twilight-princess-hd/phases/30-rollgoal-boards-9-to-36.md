@@ -10,7 +10,7 @@ Optional and only for the full list. Each cleared board pays a little more than 
 
 ::area[Hena's hut]{ends="you leave Hena's Fishing Hole"}
 
-:::step{#30-rollgoal-boards-9-to-36-boards kind=grind priority=optional est=60m grants="Rollgoal boards 9 to 36 cleared, towards all 64, and a few Rupees." ifSkipped="Boards 37 to 64 in phase 43 start from wherever you stopped, so the full set takes longer there. Nothing else changes." requires="29-fishing-journal-and-lures-frog-lure" learn="hb:15-rollgoal-and-minigames#rollgoal" at="The Rollgoal board"}
+:::step{#30-rollgoal-boards-9-to-36-boards kind=grind priority=optional est=60m grants="Rollgoal boards 9 to 36 cleared, towards all 64, and a few Rupees." ifSkipped="Boards 37 to 64 in phase 43 start from wherever you stopped, so the full set takes longer there. Nothing else changes." requires="29-fishing-journal-and-lures-frog-lure" affects="43-rollgoal-boards-37-to-64-boards-37-63" learn="hb:15-rollgoal-and-minigames#rollgoal" at="The Rollgoal board"}
 ### Optional: clear Rollgoal boards 9 to 36
 The 64 boards are the same eight courses played eight times. Each new set of eight is mirrored and has **20 seconds less** on the clock than the set before.
 

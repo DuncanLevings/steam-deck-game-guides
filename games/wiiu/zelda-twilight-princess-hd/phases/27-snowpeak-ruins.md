@@ -133,7 +133,7 @@ With the mirroring turned off, stamp Q is behind the west statue and the Poe sta
 Done when: you have Superb Soup bottled, stamp Q and this Poe.
 ::::
 
-::::step{#27-snowpeak-ruins-hearts kind=collect priority=recommended est=12m collects="poh-38,poh-37" learn="hb:08-items-and-upgrades#hearts" at="East wing, second floor"}
+::::step{#27-snowpeak-ruins-hearts kind=collect priority=recommended est=12m collects="poh-38,poh-37" learn="hb:08-items-and-upgrades#hearts" at="Spiral-ramp wing, second floor"}
 ### Climb the spiral ramp and take both Pieces of Heart
 1. Take the newly opened **east** door, then the north door. Push the block forward to reach the cannonballs, put one on the seesaw by the door, go back and pull the lever to drop it. Smash the ice to the north.
 2. A **Freezard** breathes frost down the spiral ramp. When it faces up the ramp, hit it twice with the Ball and Chain through the gap in its cage. Beat the next one the same way and climb to the top.
@@ -213,7 +213,7 @@ Done when: you have the Bedroom Key, full bottles of Superb Soup and a fresh sav
 
 ::::plan
 1. **Part one:** target the ice and hit it with the **Ball and Chain** again and again. Ignore the Mini Freezards unless one is in your way. She bursts out and floats up.
-2. **Part two:** watch the reflection in the ice above her: it shows which spike falls next. Roll away from it.
+2. **Part two:** the camera tilts so you can watch the spikes reflected in the icy floor: that shows which one falls next. Roll away from it.
 3. After the last spike falls, smash as many spikes on the floor as you can: each gap is a way out later.
 4. When she rings you with spikes, roll out through a gap; when she lands in the middle, hit her with the Ball and Chain.
 5. Three hits like this end it. Drink soup whenever you drop below about a third of your hearts.

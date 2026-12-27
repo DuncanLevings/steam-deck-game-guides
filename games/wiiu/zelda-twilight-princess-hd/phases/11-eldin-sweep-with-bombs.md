@@ -8,7 +8,7 @@ est: "55m"
 
 A short sweep while you are in Eldin: Heart Pieces that need bombs or arrows, and four bugs for Agitha. Do the bridge bugs now: the next phase begins by breaking the Bridge of Eldin.
 
-::area[Eldin Spring]{ends="you leave Kakariko by the north gate"}
+::area[Eldin Spring]{ends="you head up the Death Mountain trail"}
 
 :::step{#11-eldin-sweep-with-bombs-cliff-heart kind=collect priority=recommended est=5m collects="poh-18" learn="hb:08-items-and-upgrades#hearts" at="Above the spring"}
 ### Blast open the cliff above the spring for a Piece of Heart

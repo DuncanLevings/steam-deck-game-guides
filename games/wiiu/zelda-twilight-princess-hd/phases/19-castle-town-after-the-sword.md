@@ -10,7 +10,7 @@ The first of four sweeps the Master Sword opens. Do Castle Town and the grottos 
 
 ::area[Castle Town by day]{ends="you leave Castle Town for the field"}
 
-:::step{#19-castle-town-after-the-sword-helm-splitter kind=unlock priority=recommended est=6m collects="skill-helm-splitter" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Outside the south gate"}
+:::step{#19-castle-town-after-the-sword-helm-splitter kind=unlock priority=recommended est=6m collects="skill-helm-splitter" requires="18-zant-and-the-master-sword-howling-stone" ifSkipped="No Helm Splitter, and the Mortal Draw and every later Hidden Skill wait until you learn it; the Golden Wolf stays here." affects="23-gerudo-desert-mortal-draw" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Outside the south gate"}
 ### Learn the Helm Splitter from the Golden Wolf
 1. Warp to **Castle Town** and leave by the **south gate** as Link.
 2. The **Golden Wolf** waits beside the stone steps below the gate, where the wolf marker is on your map. Walk up to him.

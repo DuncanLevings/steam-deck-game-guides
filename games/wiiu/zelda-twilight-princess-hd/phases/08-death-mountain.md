@@ -2,7 +2,7 @@
 id: "08-death-mountain"
 title: "King Bulblin, Kakariko and Death Mountain"
 spoilerTitle: "The mountain"
-summary: "Chase King Bulblin and joust him off the Bridge of Eldin, buy the Hylian Shield and catch both ants in Kakariko, then climb Death Mountain and beat Gor Coron."
+summary: "Win the chase and the joust on the Bridge of Eldin, buy the Hylian Shield and catch both ants in Kakariko, then climb Death Mountain and win the sumo match at the summit."
 est: "65m"
 ---
 
@@ -25,7 +25,7 @@ Kakariko comes under attack the moment you ride back in with the Iron Boots. Aft
 2. Don't chase from straight behind. Cut across the inside of his turns, spur (**A**) only to close the last gap, and swing (**B**) as you draw level. Slash any boar rider that gets in your way.
 3. After several hits he flees to the bridge. Ride at him along the **right-hand side** of the bridge, then swerve **left** just before he reaches you and swing as he passes on your sword side.
 4. Two or three clean hits knock him off the bridge.
-5. If your hearts run out, choose **Return to Title** and load your last save, then ride back into Kakariko: the attack plays again.
+5. If your hearts run out, choose **Return to Title** and load the save you made in Ordon at the end of the last phase, then ride back into Kakariko: the attack plays again.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring off, ride along the **left-hand side** and swerve **right** at the last moment.
@@ -77,7 +77,7 @@ The wooden **Ordon Shield** catches fire and is destroyed for good if a flame or
 Done when: the Hylian Shield is equipped (or you've decided to climb with the Ordon Shield and keep it away from fire).
 :::
 
-::area[Death Mountain]{ends="Gor Coron opens the way into the mines"}
+::area[Death Mountain]{ends="the Goron elder opens the way into the mines"}
 
 :::step{#08-death-mountain-climb kind=story priority=required est=15m learn="hb:08-items-and-upgrades#tools-and-gear,hb:07-combat-and-hidden-skills#sword-and-shield-basics" at="The trail to the summit"}
 ### Climb Death Mountain with the Iron Boots
@@ -93,7 +93,7 @@ Done when: you're inside the Goron hall at the summit.
 :::
 
 :::::step{#08-death-mountain-gor-coron kind=boss priority=required est=6m at="Goron hall"}
-### Beat Gor Coron at sumo
+### Beat :spoiler[Gor Coron] at sumo
 **Prep:** have the **Iron Boots** on before you talk to him. Losing costs nothing: you can simply challenge him again. The match is the same game Mayor Bo taught you.
 
 ::::threats

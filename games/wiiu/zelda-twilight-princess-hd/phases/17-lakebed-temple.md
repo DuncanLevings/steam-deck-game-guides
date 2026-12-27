@@ -2,7 +2,7 @@
 id: "17-lakebed-temple"
 title: "Lakebed Temple"
 spoilerTitle: "The third dungeon"
-summary: "Route the water through the temple, beat the Deku Toad for the Clawshot, take two Heart Pieces and two stamps, then defeat Morpheel."
+summary: "Route the water through the temple, beat the mini-boss for the Clawshot, take two Heart Pieces and two stamps, then defeat the boss."
 est: "110m"
 ---
 
@@ -112,7 +112,7 @@ With the mirroring off, the lower door in step 1 is on the east side.
 ::::
 
 :::::step{#17-lakebed-temple-deku-toad kind=boss priority=required est=8m collects="item-clawshot" learn="hb:07-combat-and-hidden-skills#targeting-and-dodging" at="Mini-boss room"}
-### Defeat the Deku Toad and win the Clawshot
+### Defeat :spoiler[the Deku Toad] and win the Clawshot
 **Prep:** save first if you like (a reload starts you at the temple entrance, and the hall's water stays as you left it). Have the bow with **Bomb Arrows** and full hearts. The door locks behind you.
 
 ::::threats

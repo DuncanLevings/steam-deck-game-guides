@@ -100,7 +100,7 @@ Done when: you have the ice-block cave's Piece of Heart.
 
 ::area[Kakariko Graveyard]{ends="the Hero's Shade sends you back"}
 
-:::step{#28-sled-races-and-jump-strike-jump-strike kind=unlock priority=recommended est=6m collects="skill-jump-strike" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Graveyard"}
+:::step{#28-sled-races-and-jump-strike-jump-strike kind=unlock priority=recommended est=6m collects="skill-jump-strike" requires="23-gerudo-desert-mortal-draw,26-road-to-snowpeak-howling-stone" ifSkipped="No Jump Strike, and the Great Spin waits until you learn it; the Golden Wolf stays in the graveyard." affects="35-owl-statues-and-sky-cannon-great-spin" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Graveyard"}
 ### Learn the Jump Strike in Kakariko Graveyard
 The Golden Wolf is here because you howled at the Snowpeak stone in phase 26.
 

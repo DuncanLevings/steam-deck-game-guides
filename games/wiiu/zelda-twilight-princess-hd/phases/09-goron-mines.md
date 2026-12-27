@@ -2,7 +2,7 @@
 id: "09-goron-mines"
 title: "Goron Mines"
 spoilerTitle: "The second dungeon"
-summary: "Magnet walls, the three elders' key shards and the Hero's Bow; use Ooccoo once for her second letter, then defeat Fyrus."
+summary: "Magnet walls, the three elders' key shards and the Hero's Bow; use Ooccoo once for her second letter, then defeat the boss."
 est: "95m"
 ---
 
@@ -102,9 +102,9 @@ Done when: you have Key Shard 2 and you're at the door to the round platform.
 
 ::::plan
 1. Fight without the boots so you can move. When he raises both arms to slam, slash his belly, then step back before the fists land.
-2. When he curls into a ball and rolls, put the boots on and stand near the platform's edge with your back to the middle. Grab him with **A** as he arrives and throw him: he lands in the lava.
+2. When he curls into a ball and rolls, put the boots on and face him. Grab him with **A** (hold it) as he arrives and throw him into the lava. Some throws land back on the platform: keep at it. If his weight tips the platform, keep the boots on so you don't slide off.
 3. Boots off and repeat. **Three throws** and he gives up.
-4. If your hearts run out, choose **Return to Title**, load, and walk back from the entrance.
+4. If your hearts run out, choose **Return to Title**, load the save from before the door (or your last one), and walk back from the entrance.
 ::::
 
 1. The platform rises and the doors open. The chest in the next room holds the **Hero's Bow** (30 arrows). Put it on a button.
@@ -163,7 +163,7 @@ Done when: hearts are full or a fairy is bottled, and you've saved.
 
 :::::step{#09-goron-mines-boss kind=boss priority=required est=8m collects="hc-fyrus" learn="hb:18-bosses#fyrus" at="Boss chamber"}
 ### Defeat :spoiler[Fyrus]
-**Prep:** saved at the boss door, bow and boots on buttons, a fairy in a bottle. The boss's weak spot is too far to lock on to, so you'll aim by hand (stick or gyro).
+**Prep:** saved at the boss door, bow and boots on buttons, a fairy in a bottle.
 
 ::::threats
 - The chained giant swings his shackles in wide arcs.
@@ -172,7 +172,7 @@ Done when: hearts are full or a fairy is bottled, and you've saved.
 ::::
 
 ::::plan
-1. Keep your distance. When the gem on his forehead glows, shoot it with an arrow: he staggers, blinded.
+1. Keep your distance. When the gem on his forehead glows, shoot it with an arrow: he staggers, blinded. It's too far to lock on to, so aim by hand (stick or gyro).
 2. Run to his feet, put on the **Iron Boots**, grab one of the chains trailing from his legs and pull back against him until he topples.
 3. Boots off, run to his head and slash the gem until he gets up.
 4. Repeat **three times**. Get behind a pillar when the fire comes; don't try to aim while he swings.

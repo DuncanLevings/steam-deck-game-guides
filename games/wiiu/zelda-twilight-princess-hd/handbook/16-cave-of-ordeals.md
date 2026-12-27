@@ -15,7 +15,7 @@ The **Cave of Ordeals** is an optional fighting challenge under the Gerudo Mesa 
 - **Floor 50**: the last Great Fairy fills an empty bottle with **Great Fairy's Tears**, and there's a last stamp chest.
 - **Three Poes** live on floors 17, 33 and 44. They appear at any hour.
 
-It's one long sitting: budget about **2½ hours** in Hero Mode. The route does it in phases 41 and 42, after the Palace of Twilight, so you have every item, the strongest sword and nearly all your hearts.
+It's one long sitting: budget about **2½ hours** in Hero Mode. The route does it in phases 41 and 42, after :spoiler[the Palace of Twilight], so you have every item, the strongest sword and nearly all your hearts.
 
 **What it gives:** five stamps (see [Where they are](hb:12-stamps#where-they-are)), the last three Poe Souls, fairies in all four springs, and refillable Tears. **If you skip it**, those five stamps and three Poes are lost, and with them the 60-Poe reward, the Rupee stamp and Twili Midna.
 

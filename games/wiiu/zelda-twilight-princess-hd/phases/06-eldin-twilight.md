@@ -64,7 +64,8 @@ Done when: you're a wolf in Kakariko Gorge.
 1. Just ahead lies the wooden sword you lent Talo. Sniff it with your senses (**X**): the children's scent now shows as a trail whenever your senses are on.
 2. Follow it down the gorge. **Three Shadow Beasts** block the road: beat the one apart from the others first, then the last two in Midna's circle (hold **B**, gather them, let go).
 3. The bridge ahead is missing a section. Open the map and have Midna warp you to the portal in **North Faron Woods**: the upright bridge you saw there is beside you. Talk to Midna, warp back to the gorge, and she drops it into place.
-4. Cross and follow the scent to the gate at the end of the gorge. Dig under it beside the gate and go on into **Kakariko Village**.
+4. If your hearts run out: **Return to Title** and load the save from the wall of Twilight.
+5. Cross and follow the scent to the gate at the end of the gorge. Dig under it beside the gate and go on into **Kakariko Village**.
 
 :::threats
 - The Shadow Beasts: each claw costs double, and the pair revive each other if killed apart.
@@ -107,7 +108,7 @@ With Screen Mirroring on, the soft-roof row is on the **south-east** side of the
 Done when: the Vessel shows 9 Tears.
 ::::
 
-::area[Death Mountain trail]{ends="Eldin restores the light"}
+::area[Death Mountain trail]{ends="Renado points you to Mayor Bo"}
 
 :::step{#06-eldin-twilight-tear-10 kind=story priority=required est=6m at="The geyser field"}
 ### Climb to the geyser field for Tear 10
@@ -118,7 +119,7 @@ Done when: the Vessel shows 9 Tears.
 Done when: the Vessel shows 10 Tears.
 :::
 
-:::step{#06-eldin-twilight-howling-stone kind=unlock priority=recommended est=4m learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="The geyser field"}
+:::step{#06-eldin-twilight-howling-stone kind=unlock priority=recommended est=4m ifSkipped="No golden wolf at Ordon Spring, so the Shield Attack and every later Hidden Skill wait; the stone can be used any time later." affects="07-ordon-and-the-iron-boots-shield-attack" learn="hb:06-wolf-form-and-senses#howling-and-howling-stones,hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="The geyser field"}
 ### Howl at the Howling Stone
 This calls a golden wolf to **Ordon Spring**, who teaches the second Hidden Skill once you're human. The skills come in a fixed order, so skipping this holds up every later one.
 
@@ -133,7 +134,8 @@ Done when: you've howled the tune twice and the golden wolf scene has played.
 ### Beat the four Shadow Beasts and collect Tears 11 and 12
 1. On the open ground ahead, **four Shadow Beasts** attack. One stands alone behind a maze of force fields: kill that one first, then the other three as close together as you can, using Midna's circle.
 2. **Tear 11:** use your senses in this arena. If the insect clings to a fence, dash into the fence to knock it loose.
-3. **Tear 12:** next to Tear 11, follow Midna's jump from the small ledge to the platform above. Wait for the steam geysers to die down before each move, climb the narrow ramp, jump with Midna again and drop down the far side to the last insect.
+3. Save once the beasts are gone (**D-pad Down** → **Save Game**). If your hearts run out in the fight: **Return to Title** and load your last save (the one from the wall of Twilight if you made no other).
+4. **Tear 12:** next to Tear 11, follow Midna's jump from the small ledge to the platform above. Wait for the steam geysers to die down before each move, climb the narrow ramp, jump with Midna again and drop down the far side to the last insect.
 
 :::threats
 - Four Shadow Beasts at once; in Hero Mode two or three claws empty three hearts.

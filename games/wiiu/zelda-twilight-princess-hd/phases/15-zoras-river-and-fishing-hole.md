@@ -94,7 +94,7 @@ Done when: you own three bomb bags.
 3. Save (**D-pad Down** → **Save Game**) outside Iza's door, so a poor run costs nothing but a reload.
 4. Pay Iza **20 Rupees** for the **Rapid Ride**. Shoot the pots hanging along the river with **bomb arrows**: yellow pots score 1, red pots 2. Every bump into a wall or rock costs 1.
 5. Row as little as possible and spend your attention on aiming. Take every red pot.
-6. Under 25 at the end, choose **Return to Title**, load and try again.
+6. Under 25 at the end: pay Iza again, or hold **L5** to quit, relaunch and load the save from outside her door to get the 20 Rupees back. If your hearts run out on the river: **Return to Title** and load that save.
 
 Rate: 20 Rupees per run; a failed run costs only that and a reload.
 Done when: you finish a run with 25 points or more and Iza gives you the **Giant Bomb Bag**.

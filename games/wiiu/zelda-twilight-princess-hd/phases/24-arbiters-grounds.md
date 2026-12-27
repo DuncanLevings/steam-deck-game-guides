@@ -154,7 +154,7 @@ Done when: you've saved outside the mini-boss door.
 2. Stay to the side of the sword. After a swing his body glows purple: target and pounce, and keep biting to tear him out of his cloak.
 3. Turn back into Link. Shoot him with the **Hero's Bow** while he darts about. When he swoops close, slash him out of the air: he drops to the floor. Hack at him while he's down.
 4. If he fades out of sight again, go back to the wolf and repeat from step 2. A few rounds break the sword.
-5. If your hearts run out: **Return to Title** and load the save outside the door.
+5. If your hearts run out: **Return to Title** and load the save you made outside the door. You restart at the dungeon entrance, with every door you opened still open: walk back to the mini-boss room.
 ::::
 
 1. Go through the opened gate and open the chest: the **Spinner**. Put it on a button.

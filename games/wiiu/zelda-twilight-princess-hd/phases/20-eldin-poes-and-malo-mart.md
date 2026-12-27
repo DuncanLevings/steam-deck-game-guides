@@ -109,23 +109,26 @@ With the mirroring off, the grating is in the north-east corner.
 
 ::area[Kakariko Gorge]{ends="you leave Kakariko Gorge at night"}
 
-::::step{#20-eldin-poes-and-malo-mart-gorge-cavern kind=collect priority=recommended est=12m collects="poh-08,poe-19,stamp-letter-o" learn="hb:10-poe-souls#how-poes-work" verify="The turn sequences come from walkthroughs written for the other orientation and flipped here, and what counts as a turn isn't defined. Checked: the game data puts the Heart Piece, the Poe and stamp O in the cave's one room, but holds no path. Untried: a walkthrough written for the mirrored layout. To be confirmed while playing." at="Cave in the gorge's south wall"}
+:::::step{#20-eldin-poes-and-malo-mart-gorge-cavern kind=collect priority=recommended est=12m collects="poh-08,poe-19,stamp-letter-o" learn="hb:10-poe-souls#how-poes-work" verify="The turn sequences come from walkthroughs written for the other orientation and flipped here, and what counts as a turn isn't defined. Checked: the game data puts the Heart Piece, the Poe and stamp O in the cave's one room, but holds no path. Untried: a walkthrough written for the mirrored layout. To be confirmed while playing." at="Cave in the gorge's south wall"}
 ### Clear the Kakariko Gorge Lantern Cavern
 Cave Poes appear at any hour. Fill the **Lantern** first; the cave is dark and full of webs.
 
 1. Warp to **Kakariko Gorge**. Bomb the boulder in the gorge's south wall, south of the big bridge, and go in.
-2. Burn the webs with the Lantern as you go.
-3. **To the Poe:** turn left, left, right, right. It floats in one of the deepest rooms: defeat it as the wolf.
-4. **To the Piece of Heart:** turn left, left, right, left. Light the torches there as Link to open the chest.
-5. Open every other chest you pass: one holds stamp **[O](db:stamps/stamp-letter-o)**, another 50 Rupees.
-6. If you hit a dead end, go back one junction and take the other branch; the cave is small.
+2. Burn the webs with the Lantern as you go. The Poe floats in one of the deepest rooms: defeat it as the wolf. The Piece of Heart's chest opens when you light the torches beside it as Link.
+3. Open every other chest you pass: one holds stamp **[O](db:stamps/stamp-letter-o)**, another 50 Rupees.
+4. If you hit a dead end, go back one junction and take the other branch; the cave is small.
 
-Done when: you have the Piece of Heart, the cave's Poe Soul and stamp O.
+::::plan
+1. **To the Poe:** turn left, left, right, right.
+2. **To the Piece of Heart:** turn left, left, right, left.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring off, the Poe is right, right, left, left and the Piece of Heart is right, right, left, right.
 :::
 ::::
+
+Done when: you have the Piece of Heart, the cave's Poe Soul and stamp O.
+:::::
 
 ::::step{#20-eldin-poes-and-malo-mart-gorge-poe kind=collect priority=recommended est=8m collects="poe-20" learn="hb:10-poe-souls#night-and-day" at="Ledge by the bridge, after dark"}
 ### Wait for night and take the gorge ledge Poe
