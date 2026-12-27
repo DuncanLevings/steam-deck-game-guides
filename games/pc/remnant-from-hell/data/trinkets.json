@@ -1,0 +1,866 @@
+{
+ "id": "trinkets",
+ "entries": [
+  {
+   "id": "trk-abrasive-amulet",
+   "name": "Abrasive Amulet",
+   "type": "Amulet",
+   "effect": "Corrosion builds twice as fast on enemies. Charged melee hits cause it too.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-aggressors-bane",
+   "name": "Aggressor's Bane",
+   "type": "Ring",
+   "effect": "You take 15% less damage. Enemies go for you from much farther away, more than in the base game.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-alchemists-jewel",
+   "name": "Alchemist's Jewel",
+   "type": "Ring",
+   "effect": "Armour counts for 50% more. Adds 25 weight.",
+   "source": "Random find in rural Earth. [Route step](step:19-homestead-collect-farmland-rings-amulet)"
+  },
+  {
+   "id": "trk-amber-moonstone",
+   "name": "Amber Moonstone",
+   "type": "Ring",
+   "effect": "Below half health you take 25% less damage and can't get a status.",
+   "source": "Return the Janitor's Watch to Clementine. [Route step](step:43-reisum-sites-return-janitor-watch)"
+  },
+  {
+   "id": "trk-amulet-of-epicaricacy",
+   "name": "Amulet of Epicaricacy",
+   "type": "Amulet",
+   "effect": "15% more mod power from hits. 30% more on top when the enemy has a status.",
+   "source": "Random drop from the red beetles on Corsus. [Route step](step:34-corsus-dungeons-hunt-red-beetles)"
+  },
+  {
+   "id": "trk-backbreaker-ring",
+   "name": "Backbreaker Ring",
+   "type": "Ring",
+   "effect": "Melee hits from behind deal 30% more.",
+   "source": "Random find in rural Earth. [Route step](step:19-homestead-collect-farmland-rings-amulet)"
+  },
+  {
+   "id": "trk-band-of-castor",
+   "name": "Band of Castor",
+   "type": "Ring",
+   "effect": "20% faster melee, 20% slower fire rate. With [Band of Pollux](db:trinkets/trk-band-of-pollux) on as well: 10% more melee damage, 15% faster dodge and 25 less weight.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-band-of-discord",
+   "name": "Band of Discord",
+   "type": "Ring",
+   "effect": "Healing items are used 25% faster. The Dragon Heart also restores 12.5 health a second for 10 seconds.",
+   "source": "Sebum sells it for 400 scrap on Reisum. [Route step](step:42-reisum-small-look-armour-deal-sebum)"
+  },
+  {
+   "id": "trk-band-of-pollux",
+   "name": "Band of Pollux",
+   "type": "Ring",
+   "effect": "20% more melee damage, 20% less gun damage. With [Band of Castor](db:trinkets/trk-band-of-castor) on as well: 10% more melee damage, 15% faster dodge and 25 less weight.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-band-of-strength",
+   "name": "Band Of Strength",
+   "type": "Ring",
+   "effect": "Charged melee hits add 5% melee damage for 10 seconds, up to 4 times.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-black-cat-band",
+   "name": "Black Cat Band",
+   "type": "Ring",
+   "effect": "A hit that would kill you leaves you at 1 health and moving 25% faster for 10 seconds. Works once every 2 minutes.",
+   "source": "Beat every Survival dungeon boss twice, or pay Whispers 200 Glowing Fragments and 20,000 scrap. [Route step](step:45-survival-totals-beat-every-boss-twice)"
+  },
+  {
+   "id": "trk-black-rose",
+   "name": "Black Rose",
+   "type": "Amulet",
+   "effect": "More damage to enemies with a status. Each different status on them adds more.",
+   "source": "100 Survival bosses in total. [Route step](step:45-survival-totals-beat-25-50-75)"
+  },
+  {
+   "id": "trk-blessed-necklace",
+   "name": "Blessed Necklace",
+   "type": "Amulet",
+   "effect": "After a Dragon Heart you take 30% less damage for 12 seconds.",
+   "source": "Free the Krall child, then visit its mother. [Route step](step:43-reisum-sites-free-krall-child)"
+  },
+  {
+   "id": "trk-blood-font",
+   "name": "Blood Font",
+   "type": "Ring",
+   "effect": "Restores 0.33 health a second. All healing is 15% stronger.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-bloodletters-insignia",
+   "name": "Bloodletter's Insignia",
+   "type": "Ring",
+   "effect": "Heals you for 10% of the bleeding damage you cause.",
+   "source": "On a body near the end of Magir's Dirge. [Route step](step:42-reisum-small-magir-dirge-no-alarm)"
+  },
+  {
+   "id": "trk-braided-thorns",
+   "name": "Braided Thorns",
+   "type": "Ring",
+   "effect": "10% more critical hit chance, and 10% more for 10 seconds after a kill.",
+   "source": "Marrow Pass: break both hearts, then kill the cultist. Talk to him first for the Root Circlet. [Route step](step:26-earth-small-cult-root-breaking-hearts)"
+  },
+  {
+   "id": "trk-bright-steel-ring",
+   "name": "Bright Steel Ring",
+   "type": "Ring",
+   "effect": "You keep the light, fast dodge whatever your armour weighs.",
+   "source": "Beat every Survival world boss twice, or pay Whispers 250 Glowing Fragments and 25,000 scrap. [Route step](step:45-survival-totals-beat-every-boss-twice)"
+  },
+  {
+   "id": "trk-brutal-mark",
+   "name": "Brutal Mark",
+   "type": "Amulet",
+   "effect": "Once worn for 20 seconds, you deal 30% more damage to enemies below half health.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-burden-of-the-devoted",
+   "name": "Burden of the Devoted",
+   "type": "Ring",
+   "effect": "You deal 15% less damage. Half your healing also reaches teammates, so it does nothing good alone.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-burden-of-the-follower",
+   "name": "Burden of the Follower",
+   "type": "Ring",
+   "effect": "Twice the mod power from hits, but 35% slower fire rate.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-burden-of-the-gambler",
+   "name": "Burden of the Gambler",
+   "type": "Ring",
+   "effect": "15% more critical hit chance and 25% more critical damage, but no weak spot bonus.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-burden-of-the-reckless",
+   "name": "Burden of the Reckless",
+   "type": "Ring",
+   "effect": "The Dragon Heart no longer heals. A perfect dodge restores 5% of your health a second for 5 seconds.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-burden-of-the-warlord",
+   "name": "Burden of the Warlord",
+   "type": "Ring",
+   "effect": "15% more damage, but guns reach half as far.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-butchers-fetish",
+   "name": "Butcher's Fetish",
+   "type": "Amulet",
+   "effect": "After a charged melee hit: 15% more critical hit chance and 25% more critical damage for 10 seconds.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-celerity-stone",
+   "name": "Celerity Stone",
+   "type": "Ring",
+   "effect": "Healing items are used 45% faster. After one, 10% faster fire rate and 75% faster weapon changes for 15 seconds.",
+   "source": "End of the Forgotten Undercroft on Yaesha. [Route step](step:38-yaesha-dungeons-chase-blink-thief)"
+  },
+  {
+   "id": "trk-charcoal-necklace",
+   "name": "Charcoal Necklace",
+   "type": "Amulet",
+   "effect": "15% more fire damage, 50% more burning damage. Burning stacks 3 higher, and at the limit it all explodes.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-cleansing-jewel",
+   "name": "Cleansing Jewel",
+   "type": "Amulet",
+   "effect": "The Dragon Heart removes every status. Statuses build up on you half as fast.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-compulsion-loop",
+   "name": "Compulsion Loop",
+   "type": "Ring",
+   "effect": "For 7 seconds after a kill: 20% faster movement, 15% faster fire rate, 10% faster melee.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-daredevils-charm",
+   "name": "Daredevil's Charm",
+   "type": "Amulet",
+   "effect": "30% more damage for each empty armour slot. You take 15% more damage.",
+   "source": "75 Survival bosses in total. [Route step](step:45-survival-totals-beat-25-50-75)"
+  },
+  {
+   "id": "trk-deceivers-band",
+   "name": "Deceiver's Band",
+   "type": "Ring",
+   "effect": "After a slide: 10% more critical hit chance and 15% faster movement for 15 seconds.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-devouring-loop",
+   "name": "Devouring Loop",
+   "type": "Ring",
+   "effect": "Critical hits have a 5% chance to deal four times the damage.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-driftstone",
+   "name": "Driftstone",
+   "type": "Amulet",
+   "effect": "15% more frost damage, 10% more from frost mods. Frostbite builds twice as fast. A slide sends out a frost wave for 50 damage and 4 frostbite stacks.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-evokers-seal",
+   "name": "Evoker's Seal",
+   "type": "Ring",
+   "effect": "Using a mod gives back 15% of its power.",
+   "source": "Magir's Dirge: destroy the totems without alerting anyone. [Route step](step:42-reisum-small-magir-dirge-no-alarm)"
+  },
+  {
+   "id": "trk-ezlans-band",
+   "name": "Ezlan's Band",
+   "type": "Ring",
+   "effect": "25 more health and 0.24 health a second.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-five-fingered-ring",
+   "name": "Five Fingered Ring",
+   "type": "Ring",
+   "effect": "Bare fists: 50% more damage, 20% more critical hit chance, 25% more critical damage.",
+   "source": "Random find in rural Earth. [Route step](step:19-homestead-collect-farmland-rings-amulet)"
+  },
+  {
+   "id": "trk-galenic-charm",
+   "name": "Galenic Charm",
+   "type": "Amulet",
+   "effect": "25% more damage from mods and summons.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-gift-of-the-iskal",
+   "name": "Gift of the Iskal",
+   "type": "Ring",
+   "effect": "Gives 5 mod power a second. Healing is 15% weaker.",
+   "source": "Kill Mar'Gosh instead of trading. [Route step](step:34-corsus-dungeons-kill-margosh)"
+  },
+  {
+   "id": "trk-gravity-stone",
+   "name": "Gravity Stone",
+   "type": "Ring",
+   "effect": "20% more damage while at least two enemies are close to you.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-grim-coil",
+   "name": "Grim Coil",
+   "type": "Ring",
+   "effect": "Empty 40% of a magazine's worth of damage, then reload: 7% more damage for 20 seconds, up to 3 times.",
+   "source": "The Graveyard Elf on Corsus sells it for 400 scrap. [Route step](step:35-cryptolith-help-graveyard-elf)"
+  },
+  {
+   "id": "trk-guardians-ring",
+   "name": "Guardian's Ring",
+   "type": "Ring",
+   "effect": "You take 20% less melee damage.",
+   "source": "On the Stuck Merchant's body, after her shrine is opened. [Route step](step:39-yaesha-sites-open-guardian-shrine)"
+  },
+  {
+   "id": "trk-gunslingers-charm",
+   "name": "Gunslinger's Charm",
+   "type": "Amulet",
+   "effect": "15% faster fire rate, 20% faster reloads.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-gunslingers-ring",
+   "name": "Gunslinger's Ring",
+   "type": "Ring",
+   "effect": "75% faster weapon changes, 25% more ammo carried, 10% faster reloads, 15% less recoil.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-hangmans-memento",
+   "name": "Hangman's Memento",
+   "type": "Amulet",
+   "effect": "50% more weak spot damage for 15 seconds after a kill.",
+   "source": "Survive the barn siege in rural Earth. [Route step](step:14-rural-survive-barn-siege-rolled)"
+  },
+  {
+   "id": "trk-heart-of-darkness",
+   "name": "Heart of Darkness",
+   "type": "Amulet",
+   "effect": "For 30 seconds after a Dragon Heart you deal 20% more damage and take 50% more.",
+   "source": "In the Fetid Pools on Corsus. [Route step](step:34-corsus-dungeons-fetid-pools)"
+  },
+  {
+   "id": "trk-heart-of-the-wolf",
+   "name": "Heart of the Wolf",
+   "type": "Ring",
+   "effect": "25 more stamina, 10% faster movement.",
+   "source": "Bell song at the Pan Flautist on Yaesha. [Route step](step:39-yaesha-sites-play-flautist-song)"
+  },
+  {
+   "id": "trk-heartseeker",
+   "name": "Heartseeker",
+   "type": "Ring",
+   "effect": "Always a critical hit on an enemy that hasn't noticed you, with 20% more critical damage.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-hunters-band",
+   "name": "Hunter's Band",
+   "type": "Ring",
+   "effect": "20% more weak spot damage, 10% more gun damage.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-hunters-halo",
+   "name": "Hunter's Halo",
+   "type": "Ring",
+   "effect": "35% more ammo from pickups. After an ammo pickup you take 10% less damage for 15 seconds.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-iskal-hunter-band",
+   "name": "Iskal Hunter Band",
+   "type": "Ring",
+   "effect": "Guns spread 30% less and keep full damage 6 metres farther.",
+   "source": "Random drop from the red beetles on Corsus. [Route step](step:34-corsus-dungeons-hunt-red-beetles)"
+  },
+  {
+   "id": "trk-jewel-of-the-black-sun",
+   "name": "Jewel of the Black Sun",
+   "type": "Ring",
+   "effect": "A gun kill adds 7% gun damage for 20 seconds, up to 3 times.",
+   "source": "Wud, the Wasteland Merchant on Rhom, sells it for 400 scrap. [Route step](step:31-rhom-sites-buy-merchant-stock-secrets)"
+  },
+  {
+   "id": "trk-juggernaut-band",
+   "name": "Juggernaut Band",
+   "type": "Ring",
+   "effect": "After sprinting for 1 second: 10% less damage taken, 15% faster movement, less stagger, but the slowest dodge.",
+   "source": "Magir's Dirge: alert some of the Emin, not all. [Route step](step:42-reisum-small-magir-dirge-some-alarmed)"
+  },
+  {
+   "id": "trk-keepers-ring",
+   "name": "Keeper's Ring",
+   "type": "Ring",
+   "effect": "20 more resistance to every element.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-leech-ember",
+   "name": "Leech Ember",
+   "type": "Ring",
+   "effect": "Melee hits heal you for 5% of their base damage.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-letos-amulet",
+   "name": "Leto's Amulet",
+   "type": "Amulet",
+   "effect": "Armour weighs 40% less. Actions cost 15% less stamina.",
+   "source": "Secret room behind a wall in Sunken Passage or The Hidden Sanctum. [Route step](step:25-earth-dungeons-penitent-wall)"
+  },
+  {
+   "id": "trk-loop-of-prosperity",
+   "name": "Loop of Prosperity",
+   "type": "Ring",
+   "effect": "Twice as much iron from pickups.",
+   "source": "25 Survival bosses in total. [Route step](step:45-survival-totals-beat-25-50-75)"
+  },
+  {
+   "id": "trk-menders-charm",
+   "name": "Mender's Charm",
+   "type": "Amulet",
+   "effect": "All healing is 50% stronger.",
+   "source": "Wud, the Wasteland Merchant on Rhom, sells it for 400 scrap. [Route step](step:31-rhom-sites-buy-merchant-stock-secrets)"
+  },
+  {
+   "id": "trk-mothers-ring",
+   "name": "Mother's Ring",
+   "type": "Ring",
+   "effect": "You take 20% less damage from shots.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-pearl-of-luminescence",
+   "name": "Pearl of Luminescence",
+   "type": "Ring",
+   "effect": "70% chance to double the Lumenite an enemy drops.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-pillar-of-stone",
+   "name": "Pillar of Stone",
+   "type": "Ring",
+   "effect": "75% less sway, 40% less recoil, and you walk 50% faster while aiming.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-pocket-watch",
+   "name": "Pocket Watch",
+   "type": "Amulet",
+   "effect": "Actions cost 20% less stamina, and stamina comes back 20 a second faster. Brabus takes it as a gift instead of fighting, and then you no longer have it.",
+   "source": "Listen to all of Mud Tooth's stories on Earth. [Route step](step:27-earth-sites-get-second-watch)"
+  },
+  {
+   "id": "trk-polished-whetstone",
+   "name": "Polished Whetstone",
+   "type": "Amulet",
+   "effect": "Against bleeding enemies: 15% more critical hit chance, 35% more critical damage.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-prismatic-diamond-ring",
+   "name": "Prismatic Diamond Ring",
+   "type": "Ring",
+   "effect": "12% more damage with every element.",
+   "source": "Grave of the Elders on Reisum. [Route step](step:42-reisum-small-grave-elders)"
+  },
+  {
+   "id": "trk-radioactive-ember",
+   "name": "Radioactive Ember",
+   "type": "Amulet",
+   "effect": "15% more radiation damage. Basic melee weapons deal radiation damage.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-razorstone",
+   "name": "Razorstone",
+   "type": "Ring",
+   "effect": "Charged melee hits cause bleeding: 200 damage over 20 seconds.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-razorwire-necklace",
+   "name": "Razorwire Necklace",
+   "type": "Amulet",
+   "effect": "50% more bleeding damage. 15% more gun and melee damage to bleeding enemies.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-restriction-cord",
+   "name": "Restriction Cord",
+   "type": "Ring",
+   "effect": "You take 15% less damage but can't heal above half health.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-ring-of-elusion",
+   "name": "Ring of Elusion",
+   "type": "Ring",
+   "effect": "A perfect dodge returns 50 stamina and makes actions free for 10 seconds.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-ring-of-evasion",
+   "name": "Ring of Evasion",
+   "type": "Ring",
+   "effect": "The safe part of a dodge is a little longer, and dodges are 10% faster.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-ring-of-flawless-beauty",
+   "name": "Ring of Flawless Beauty",
+   "type": "Ring",
+   "effect": "40% more weak spot damage from guns, but 20% less when you miss the weak spot.",
+   "source": "Acquire 250 pieces of equipment in Survival. [Route step](step:45-survival-totals-acquire-250-pieces-equipment)"
+  },
+  {
+   "id": "trk-ring-of-honor",
+   "name": "Ring of Honor",
+   "type": "Ring",
+   "effect": "15 more health, 15 more stamina, 15 less weight.",
+   "source": "Ward Prime: shoot the lock through the gap at the top of the dead-end stairs. [Route step](step:15-ward-prime-1-shoot-lock-dead-end)"
+  },
+  {
+   "id": "trk-ring-of-shadows",
+   "name": "Ring of Shadows",
+   "type": "Ring",
+   "effect": "Enemies notice you from 25% less far. 15% more damage to enemies that haven't noticed you.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-ring-of-synergy",
+   "name": "Ring of Synergy",
+   "type": "Ring",
+   "effect": "Faster revives and a stronger teamwork bonus. No use alone.",
+   "source": "Sebum sells it for 400 scrap on Reisum. [Route step](step:42-reisum-small-look-armour-deal-sebum)"
+  },
+  {
+   "id": "trk-ring-of-the-admiral",
+   "name": "Ring of the Admiral",
+   "type": "Ring",
+   "effect": "15% more damage, but you can't heal above 14% health. Own it for the list.",
+   "source": "Reggie sells it for 2 scrap. [Route step](step:13-restock-buy-reggie-ring)"
+  },
+  {
+   "id": "trk-ring-of-the-mantis",
+   "name": "Ring of the Mantis",
+   "type": "Ring",
+   "effect": "Stand still for 1 second: 15% faster fire rate, 20% more critical damage.",
+   "source": "Random drop from the red beetles on Corsus. [Route step](step:34-corsus-dungeons-hunt-red-beetles)"
+  },
+  {
+   "id": "trk-ring-of-the-unclean",
+   "name": "Ring of the Unclean",
+   "type": "Ring",
+   "effect": "Bare fists hit about twice as hard. So does the heavy dodge flop, by much more.",
+   "source": "Help the Iskal Queen infect the Graveyard Elf. [Route step](step:35-cryptolith-help-queen-infect)"
+  },
+  {
+   "id": "trk-rock-of-anguish",
+   "name": "Rock of Anguish",
+   "type": "Amulet",
+   "effect": "For every quarter of your health missing: 10% faster movement, 15% faster reloads.",
+   "source": "Random find on Corsus. [Route step](step:52-hunt-corsus-corsus-rings-amulets)"
+  },
+  {
+   "id": "trk-root-circlet",
+   "name": "Root Circlet",
+   "type": "Ring",
+   "effect": "15% faster melee.",
+   "source": "Marrow Pass: talk to the cultist before you break any heart. [Route step](step:26-earth-small-cult-root-leaving-hearts)"
+  },
+  {
+   "id": "trk-rusted-amulet",
+   "name": "Rusted Amulet",
+   "type": "Amulet",
+   "effect": "Actions cost 80% less stamina, but it adds 25 weight. Dipped in the Fetid Pools' acid it turns into a key.",
+   "source": "In the Fetid Pools on Corsus. [Route step](step:34-corsus-dungeons-fetid-pools)"
+  },
+  {
+   "id": "trk-sagestone",
+   "name": "Sagestone",
+   "type": "Ring",
+   "effect": "30% more experience.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-scavengers-bauble",
+   "name": "Scavenger's Bauble",
+   "type": "Amulet",
+   "effect": "50% more scrap.",
+   "source": "Bell puzzle in the Doe Shrine on Yaesha. [Route step](step:38-yaesha-dungeons-doe-shrine)"
+  },
+  {
+   "id": "trk-scavengers-ring",
+   "name": "Scavenger's Ring",
+   "type": "Ring",
+   "effect": "Scrap, iron and ammo pickups heal 5% and add 10% gun and melee damage for 30 seconds. Pulls pickups from 6 metres.",
+   "source": "The Krall Mother on Reisum sells it for 400 scrap. [Route step](step:43-reisum-sites-free-krall-child)"
+  },
+  {
+   "id": "trk-serpents-fang",
+   "name": "Serpent's Fang",
+   "type": "Ring",
+   "effect": "20% more damage with charged melee hits.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-soul-anchor",
+   "name": "Soul Anchor",
+   "type": "Amulet",
+   "effect": "Summons last twice as long. 6.25% more gun and melee damage per summon.",
+   "source": "Win the siege at The Radiant Tomb on Yaesha. [Route step](step:38-yaesha-dungeons-radiant-tomb)"
+  },
+  {
+   "id": "trk-soul-ember",
+   "name": "Soul Ember",
+   "type": "Ring",
+   "effect": "Summons have 60% less health but explode when they die: 150 damage, plus 15 per weapon level, within 4 metres. Summons that explode anyway deal 25% more.",
+   "source": "Destroy every hive in the Circlet Hatchery. [Route step](step:34-corsus-dungeons-circlet-hatchery-no-wisps)"
+  },
+  {
+   "id": "trk-soul-link",
+   "name": "Soul Link",
+   "type": "Ring",
+   "effect": "Summons heal you for 10% of the damage they deal.",
+   "source": "The cave under the Cryptolith on Rhom. [Route step](step:31-rhom-sites-cave-under-cryptolith)"
+  },
+  {
+   "id": "trk-spirit-stone",
+   "name": "Spirit Stone",
+   "type": "Ring",
+   "effect": "25% more mod power from hits, 10% more mod and summon damage.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-stalkers-brand",
+   "name": "Stalker's Brand",
+   "type": "Amulet",
+   "effect": "Crouching marks every enemy within 35 metres. While crouched: 20% faster, and enemies notice you from half as far. Quieter guns. Killing a marked enemy gives 10% faster reloads for 5 seconds.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-stockpile-circlet",
+   "name": "Stockpile Circlet",
+   "type": "Ring",
+   "effect": "Carry 50% more ammo.",
+   "source": "Random find on Earth. [Route step](step:50-hunt-earth-earth-rings-amulets)"
+  },
+  {
+   "id": "trk-stone-of-balance",
+   "name": "Stone of Balance",
+   "type": "Ring",
+   "effect": "12% more gun and melee damage.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-storm-amulet",
+   "name": "Storm Amulet",
+   "type": "Amulet",
+   "effect": "15% more shock damage, and 10% more from shock mods.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-swashbucklers-signet",
+   "name": "Swashbuckler's Signet",
+   "type": "Ring",
+   "effect": "Stores a charge every 20 seconds, up to 5. A charged melee hit spends one, reloads your guns and returns 20% of their ammo.",
+   "source": "Creeper's Peepers on Reisum: kill only the Emin with the false eye. [Route step](step:42-reisum-small-creeper-peepers)"
+  },
+  {
+   "id": "trk-talisman-of-animosity",
+   "name": "Tragic Emblem",
+   "type": "Amulet",
+   "effect": "A weak spot hit adds 20% to all damage for 10 seconds.",
+   "source": "Random find on Rhom. [Route step](step:51-hunt-rhom-rhom-rings-amulets)"
+  },
+  {
+   "id": "trk-talisman-of-perseverance",
+   "name": "Talisman of Perseverance",
+   "type": "Amulet",
+   "effect": "Each kill adds 1% experience, up to 50%, until you die, rest or take it off.",
+   "source": "50 Survival bosses in total. [Route step](step:45-survival-totals-beat-25-50-75)"
+  },
+  {
+   "id": "trk-terror-margin",
+   "name": "Terror Margin",
+   "type": "Amulet",
+   "effect": "20% more melee damage at full health. Melee hits return 1.5% of base damage as health, and 1.5% more for each 25% missing.",
+   "source": "Random find in rural Earth. [Route step](step:19-homestead-collect-farmland-rings-amulet)"
+  },
+  {
+   "id": "trk-twisted-idol",
+   "name": "Twisted Idol",
+   "type": "Amulet",
+   "effect": "Armour counts for 30% more, and you carry 15 less weight.",
+   "source": "Kill the Wailing Tree. [Route step](step:27-earth-sites-kill-wailing-tree)"
+  },
+  {
+   "id": "trk-vanguard-ring",
+   "name": "Vanguard Ring",
+   "type": "Ring",
+   "effect": "Charged melee hits lower damage taken by 4% and add 50% stagger for 15 seconds, up to 5 times. Enemies go for you more.",
+   "source": "The Homestead basement in rural Earth. [Route step](step:19-homestead-open-homestead-basement)"
+  },
+  {
+   "id": "trk-vengeance-idol",
+   "name": "Vengeance Idol",
+   "type": "Amulet",
+   "effect": "30% more damage while below half health.",
+   "source": "Random find on Yaesha. [Route step](step:53-hunt-yaesha-yaesha-rings-amulets)"
+  },
+  {
+   "id": "trk-volatile-gem",
+   "name": "Volatile Gem",
+   "type": "Ring",
+   "effect": "The Dragon Heart explodes for 350 damage within 6.5 metres. 15% chance not to spend the charge.",
+   "source": "Random find on Reisum. [Route step](step:54-hunt-reisum-reisum-rings-amulets)"
+  },
+  {
+   "id": "trk-vulcans-detonator",
+   "name": "Vulcan's Detonator",
+   "type": "Amulet",
+   "effect": "25% more explosion damage, and explosions set enemies burning for 100 damage over 10 seconds.",
+   "source": "Magir's Dirge: alert all of the Emin. [Route step](step:42-reisum-small-magir-dirge-alarmed)"
+  },
+  {
+   "id": "trk-white-rose",
+   "name": "White Rose",
+   "type": "Amulet",
+   "effect": "40% more damage for each empty gun slot.",
+   "source": "Beat every Survival boss twice, or pay Whispers 300 Glowing Fragments and 30,000 scrap. [Route step](step:45-survival-totals-beat-every-boss-twice)"
+  },
+  {
+   "id": "trk-blood-oath",
+   "name": "Blood Oath",
+   "type": "Amulet",
+   "effect": "A gun kill puts 6% of your ammo reserve into the magazine.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-cryogen-blast",
+   "name": "Cryogen Blast",
+   "type": "Amulet",
+   "effect": "Your explosions add frost damage over 5 seconds and build frostbite.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:05-rhom-1-buy-cryogen-blast)"
+  },
+  {
+   "id": "trk-frenetic-shard",
+   "name": "Frenetic Shard",
+   "type": "Amulet",
+   "effect": "Healing items are used 20% faster. A Dragon Heart gives 35% more critical hit chance and critical damage for 10 seconds.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-jade-mirror",
+   "name": "Jade Mirror",
+   "type": "Amulet",
+   "effect": "Replaces your dodge with a fast backstep that throws damage back. 80% less armour, twice the stamina cost.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-locket-of-the-empress",
+   "name": "Locket of the Empress",
+   "type": "Amulet",
+   "effect": "Charged melee hits add 9 resistance to every element for 15 seconds, up to 5 times.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-martyrs-oath",
+   "name": "Martyr's Oath",
+   "type": "Amulet",
+   "effect": "50% faster fire rate and melee while below half health.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-peltiers-transfer",
+   "name": "Peltier's Transfer",
+   "type": "Amulet",
+   "effect": "20% more fire damage to frozen enemies, 20% more frost damage to burning ones.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-petrified-bone",
+   "name": "Petrified Bone",
+   "type": "Amulet",
+   "effect": "20% more Rot damage, and 3% of it comes back as health.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-riposte-relic",
+   "name": "Riposte Relic",
+   "type": "Amulet",
+   "effect": "20% faster dodge. A perfect dodge gives 30% more damage and melee speed for 2 seconds.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-sharpshooters-idol",
+   "name": "Sharpshooter's Idol",
+   "type": "Amulet",
+   "effect": "7% more gun damage for 4 seconds after a reload, up to 3 times.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-spinal-tap",
+   "name": "Spinal Tap",
+   "type": "Amulet",
+   "effect": "10% more critical hit chance. Each critical hit with a gun trades 2% of the chance for 5% critical damage, until a shot fails to crit.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-traitors-necklet",
+   "name": "Traitor's Necklet",
+   "type": "Amulet",
+   "effect": "For each 20% of health missing: 25% chance not to spend a Dragon Heart, and healing items are used 10% faster.",
+   "source": "Ward 13, third booth: 6 Dark Slivers and 500 scrap. [Route step](step:49-sliver-shop-amulets)"
+  },
+  {
+   "id": "trk-bogos-ring",
+   "name": "Bogo's Ring",
+   "type": "Ring",
+   "effect": "A gun hit has a 10% chance to give your other gun 5% of its ammo.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-burden-of-the-lucid-dreamer",
+   "name": "Burden of the Lucid Dreamer",
+   "type": "Ring",
+   "effect": "15% more critical hit chance, but nothing crits. Your critical chance and damage become ordinary extra damage instead.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-charred-circlet",
+   "name": "Charred Circlet",
+   "type": "Ring",
+   "effect": "Charged melee hits set the target burning for 100 damage over 10 seconds.",
+   "source": "The Charred Bough, from Singe killed with broken wings, plus 4 Dark Slivers and 350 scrap at the third booth in Ward 13. [Route step](step:24-earth-bosses-singe-wings-broken)"
+  },
+  {
+   "id": "trk-disturbed-tear",
+   "name": "Disturbed Tear",
+   "type": "Ring",
+   "effect": "Your radiation damage makes enemies deal 3% less for 15 seconds, up to 5 times.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-outlaws-sigil",
+   "name": "Outlaw's Sigil",
+   "type": "Ring",
+   "effect": "10% faster reloads for 12 seconds after a reload, up to 3 times.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-oxide-charm",
+   "name": "Oxide Charm",
+   "type": "Ring",
+   "effect": "Hits on armoured spots stagger three times as hard.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-parry-pearl",
+   "name": "Parry Pearl",
+   "type": "Ring",
+   "effect": "A perfect dodge sets off a blast for 150 damage within 3 metres.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-phasic-amber",
+   "name": "Phasic Amber",
+   "type": "Ring",
+   "effect": "A kill gives a shield that stops one hit, for 15 seconds. 30 second wait before the next.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-ring-of-the-traveler",
+   "name": "Ring of the Traveler",
+   "type": "Ring",
+   "effect": "15% faster movement. Stamina returns a quarter faster while fewer than two enemies are within 20 metres.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-spirit-conduit",
+   "name": "Spirit Conduit",
+   "type": "Ring",
+   "effect": "Mods and summons last 25% longer, your statuses on enemies 50% longer.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  },
+  {
+   "id": "trk-vyxworm-heart",
+   "name": "Vyxworm Heart",
+   "type": "Ring",
+   "effect": "Reload after dealing three quarters of a magazine's damage: for 4 seconds, 35% chance not to spend a Dragon Heart.",
+   "source": "Ward 13, third booth: 4 Dark Slivers and 350 scrap. [Route step](step:49-sliver-shop-rings)"
+  }
+ ]
+}

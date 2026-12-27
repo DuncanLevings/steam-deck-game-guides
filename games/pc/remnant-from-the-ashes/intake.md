@@ -3,7 +3,7 @@
 Scaffolded 2026-12-26. Owner answered 2026-12-26 ("Both DLCs, all suggested").
 
 - **Edition / version / DLC:** PC, Steam (app 617290), build 6801717 (Steam's target build for the owner's download). Both DLCs owned: Swamps of Corsus (1245150) and Subject 2923 (1344680)
-- **Mods (agreed 2026-12-26):** Explorer Better Stamina, Extremely Larger Loot Beams, Remove Checkpoint Flashbang, No Intro Fix, Trait Max Level Cap 60 and Extra Ring and Amulet Slots, with Auto Loot as an optional extra. Each is a switch, so the guide also works unmodded. Remnant: From Hell will be its own version pack later (`remnant-from-the-ashes--from-hell`), after this guide. See research/mods.md
+- **Mods (agreed 2026-12-26):** Explorer Better Stamina, Extremely Larger Loot Beams, Remove Checkpoint Flashbang, No Intro Fix, Trait Max Level Cap 60 and Extra Ring and Amulet Slots, with Auto Loot as an optional extra. Each is a switch, so the guide also works unmodded. Remnant: From Hell will be its own version pack later (`remnant-from-hell`), after this guide. See research/mods.md
 - **Already tested on the Steam Deck?:** no answer needed; agent researches compatibility
 - **Difficulty:** each part on the hardest setting the game allows at that point, ending on Apocalypse. Check in Stage 2 whether a new character can choose it straight away
 - **Permadeath policy:** n/a (Hardcore never played)

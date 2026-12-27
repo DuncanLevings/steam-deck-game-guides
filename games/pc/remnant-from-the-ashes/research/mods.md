@@ -97,4 +97,4 @@ From its release notes (S164) and page.
 - The team describes it as a challenge for seasoned players and advises against combining it with mods from others.
 - A From Hell guide needs its 331 MB file decoded. That is a download, so ask the owner first.
 
-Decision (owner, 2026-12-26): its own version pack, `remnant-from-the-ashes--from-hell`, after the base guide.
+Decision (owner, 2026-12-26): its own version pack, `remnant-from-hell`, after the base guide.

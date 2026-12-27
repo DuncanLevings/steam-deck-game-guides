@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "id": "remnant-from-hell",
+  "title": "Remnant: From Hell",
+  "series": "remnant",
+  "platform": "pc",
+  "edition": "Steam, all DLC, with Remnant: From Hell 1.2.4.2",
+  "status": "complete",
+  "writtenThrough": "55-strongest",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "unknown",
+    "notes": "Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hell",
+    "notes": "The hardest setting, added by this version. It replaces Normal in the list."
+  },
+  "theme": {
+    "family": "remnant"
+  },
+  "variant": {
+    "of": "remnant-from-the-ashes",
+    "ofTitle": "Remnant: From the Ashes",
+    "label": "From Hell",
+    "summary": "A harder overhaul with the new Hell difficulty, roaming bosses, reworked fights and about 50 new items.",
+    "order": 1
+  },
+  "mods": [
+    {
+      "id": "better-stamina",
+      "name": "Explorer - Better Stamina Mod",
+      "aliases": [
+        "Explorer - Better Stamina",
+        "Explorer Better Stamina"
+      ],
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/136",
+      "summary": "Sprinting costs no stamina while no enemy is near or chasing you.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author"
+    },
+    {
+      "id": "loot-beams",
+      "name": "Extremely Larger Loot Beams (Seriously)",
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/235",
+      "summary": "Tall beams on rings, amulets, trait books and Simulacrum, seen through walls.",
+      "changes": [
+        "qol",
+        "visual"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author",
+      "aliases": [
+        "Extremely Larger Loot Beams"
+      ]
+    },
+    {
+      "id": "no-flashbang",
+      "name": "Remove Checkpoint Flashbang",
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/200",
+      "summary": "Removes the white flash at checkpoints.",
+      "changes": [
+        "qol",
+        "visual"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author"
+    },
+    {
+      "id": "no-intro",
+      "name": "No Intro - Fix Main Menu and Character Creation",
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/204",
+      "summary": "Skips the start-up videos.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author",
+      "aliases": [
+        "No Intro Fix"
+      ]
+    },
+    {
+      "id": "auto-loot",
+      "name": "UE4SS Auto Loot Drop Item",
+      "aliases": [
+        "Auto Loot Drop Item",
+        "AutoLoot",
+        "Auto Loot"
+      ],
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/195",
+      "summary": "Picks up dropped scrap, iron and ammunition for you. Needs a script loader.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author"
+    },
+    {
+      "id": "trait-cap-60",
+      "name": "Trait Max Level Cap 60",
+      "aliases": [
+        "Trait Cap 60"
+      ],
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/57",
+      "summary": "Every trait can be raised to 60 instead of 20.",
+      "changes": [
+        "rebalance"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author"
+    },
+    {
+      "id": "extra-slots",
+      "name": "Extra Ring and Amulet Slots",
+      "url": "https://www.nexusmods.com/remnantfromtheashes/mods/239",
+      "summary": "Adds a third ring slot and a second amulet slot.",
+      "changes": [
+        "rebalance"
+      ],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the author"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-ward-13",
+    "02-earth-1",
+    "03-earth-2",
+    "04-earth-boss",
+    "05-rhom-1",
+    "06-rhom-2",
+    "07-undying-king",
+    "08-corsus-1",
+    "09-corsus-2",
+    "10-yaesha-1",
+    "11-yaesha-2",
+    "12-ward-17",
+    "13-restock",
+    "14-rural",
+    "15-ward-prime-1",
+    "16-reisum-1",
+    "17-reisum-2",
+    "18-harsgaard",
+    "19-homestead",
+    "20-second-earth",
+    "21-second-rhom",
+    "22-second-corsus",
+    "23-survival-1",
+    "24-earth-bosses",
+    "25-earth-dungeons",
+    "26-earth-small",
+    "27-earth-sites",
+    "28-earth-challengers",
+    "29-rhom-bosses",
+    "30-rhom-dungeons",
+    "31-rhom-sites",
+    "32-rhom-challengers",
+    "33-corsus-bosses",
+    "34-corsus-dungeons",
+    "35-cryptolith",
+    "36-corsus-challengers",
+    "37-yaesha-bosses",
+    "38-yaesha-dungeons",
+    "39-yaesha-sites",
+    "40-yaesha-challengers",
+    "41-reisum-dungeons",
+    "42-reisum-small",
+    "43-reisum-sites",
+    "44-survival-2",
+    "45-survival-totals",
+    "46-skins",
+    "47-combat-traits",
+    "48-full-upgrades",
+    "49-sliver-shop",
+    "50-hunt-earth",
+    "51-hunt-rhom",
+    "52-hunt-corsus",
+    "53-hunt-yaesha",
+    "54-hunt-reisum",
+    "55-strongest"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-from-hell-changes",
+    "03-combat",
+    "04-healing",
+    "05-hell",
+    "06-zone-levels",
+    "07-upgrading",
+    "08-traits",
+    "09-armour",
+    "10-mods",
+    "11-statuses",
+    "12-rings-amulets",
+    "13-boss-weapons",
+    "14-challengers",
+    "15-dark-sliver",
+    "16-world-rolls",
+    "17-adventure",
+    "18-survival",
+    "19-materials",
+    "20-ward-13",
+    "21-saves",
+    "22-builds",
+    "23-links"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "type",
+        "damage"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "mod"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Damage",
+          "kind": "text"
+        },
+        {
+          "key": "magazine",
+          "label": "Magazine",
+          "kind": "text"
+        },
+        {
+          "key": "rate",
+          "label": "Fire rate",
+          "kind": "text"
+        },
+        {
+          "key": "range",
+          "label": "Best range",
+          "kind": "text"
+        },
+        {
+          "key": "crit",
+          "label": "Critical hit",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weak spot bonus",
+          "kind": "text"
+        },
+        {
+          "key": "mod",
+          "label": "Mod",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Good to know",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "mods",
+      "title": "Weapon mods",
+      "file": "data/mods.json",
+      "summaryFields": [
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "material"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "power",
+          "label": "Mod power",
+          "kind": "text"
+        },
+        {
+          "key": "charges",
+          "label": "Charges held",
+          "kind": "number"
+        },
+        {
+          "key": "material",
+          "label": "Cost to make",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "armour",
+      "title": "Armour sets",
+      "file": "data/armour.json",
+      "summaryFields": [
+        "armour",
+        "weight"
+      ],
+      "searchFields": [
+        "name",
+        "bonus",
+        "pieces"
+      ],
+      "fields": [
+        {
+          "key": "bonus",
+          "label": "Bonus with 1 / 2 / 3 pieces",
+          "kind": "text"
+        },
+        {
+          "key": "armour",
+          "label": "Armour, full set",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight, full set",
+          "kind": "number"
+        },
+        {
+          "key": "pieces",
+          "label": "Pieces",
+          "kind": "text"
+        },
+        {
+          "key": "resistance",
+          "label": "Resistances, full set",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "trinkets",
+      "title": "Rings and amulets",
+      "file": "data/trinkets.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "traits",
+      "title": "Traits",
+      "file": "data/traits.json",
+      "summaryFields": [
+        "max"
+      ],
+      "searchFields": [
+        "name",
+        "max"
+      ],
+      "fields": [
+        {
+          "key": "max",
+          "label": "At level 20",
+          "kind": "text"
+        },
+        {
+          "key": "level",
+          "label": "Each level",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "How to unlock it",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "characters": {
+    "builds": [
+      "bullet-hose",
+      "blight-mage",
+      "goresword-brawler",
+      "frost-knight"
+    ]
+  }
+}
