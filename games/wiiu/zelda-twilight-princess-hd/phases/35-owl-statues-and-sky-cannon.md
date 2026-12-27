@@ -2,11 +2,11 @@
 id: "35-owl-statues-and-sky-cannon"
 title: "The six Owl Statues and the Sky Cannon"
 spoilerTitle: "Six statues"
-summary: "Restore the six Sky characters with the powered Rod, taking two Heart Pieces and stamp E, learn the Great Spin, then send the cannon to Lake Hylia without saving on the way."
+summary: "Restore the six Sky characters with the powered Rod, taking two Heart Pieces and stamp E, learn the Great Spin, then send the cannon to Lake Hylia."
 est: "80m"
 ---
 
-Six statues across Hyrule, each with a prize, then a quick stop in Castle Town. From Renado's basement until the cannon has left Kakariko, don't save.
+Six statues across Hyrule, each with a prize, then a quick stop in Castle Town.
 
 ::area[Kakariko Village, the book]{ends="you warp to the first statue"}
 
@@ -96,7 +96,7 @@ Done when: the Sky Book holds all six characters.
 :::step{#35-owl-statues-and-sky-cannon-great-spin kind=unlock priority=recommended est=6m collects="skill-great-spin,letter-15" requires="28-sled-races-and-jump-strike-jump-strike,34-hidden-village-and-sky-book-howling-stone" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="Town gate and the north end"}
 ### Take Shad's letter and learn the Great Spin
 1. Warp to **Castle Town** and walk toward the gate: the **Postman** brings a letter from **Shad**. If he doesn't, one statue's circle was missed: check the map for an unmoved statue.
-2. Stay in human form (the Golden Wolf only meets Link, as at every other skill) and head for the **Golden Wolf** mark on your map of Castle Town. Walk up to the wolf: the Hero's Shade takes over.
+2. Stay in human form (the Golden Wolf only meets Link, as at every other skill) and head for the **Golden Wolf** mark on your map of Castle Town: from the central square, take the north road toward the castle; he waits partway along it. Walk up to the wolf: the Hero's Shade takes over.
 3. He first wants the **Jump Strike**: target him (**ZL**), hold **A** until the sword charges, then release.
 4. He teaches the **Great Spin**: a spin attack that also throws a beam, but only when your hearts are full. In Hero Mode that means right after healing.
 
@@ -105,14 +105,14 @@ Done when: you've learned the Great Spin and read Shad's letter.
 
 ::area[Kakariko Village, the cannon]{ends="Midna warps the cannon away"}
 
-:::step{#35-owl-statues-and-sky-cannon-cannon kind=story priority=required est=8m verify="Some original releases are reported to trap the file if it was saved during the cannon part under Renado's sanctuary; no source says whether HD fixed it. The rule here is not to save from entering the basement with the full book until the cannon has gone. To be confirmed while playing." learn="hb:03-saving-and-resets#saving" at="Renado's basement"}
-### Send the Sky Cannon to Lake Hylia without saving
-Save now, before going down (**Save Game** on the Collection screen). Then don't save again until the cannon has left Kakariko.
+:::step{#35-owl-statues-and-sky-cannon-cannon kind=story priority=required est=8m learn="hb:03-saving-and-resets#saving" at="Renado's basement"}
+### Send the Sky Cannon to Lake Hylia
+Save now, before going down (**Save Game** on the Collection screen). Older guides warn against saving down here: that fault was in the first US Wii print. In this version a save in the cannon chamber is safe; a load puts you back beside the cannon with Shad there.
 
 1. Warp to **Kakariko Village**, drop into the basement and show **Shad** the completed **Sky Book**. He reads the word; the symbol on the basement statue fades and Shad walks off.
 2. Pull the statue aside with the Rod and follow the passage down to a chamber holding an old **cannon**. Shad comes back, amazed.
 3. Talk to **Midna**: she won't warp it while Shad watches. Talk to Shad until he leaves, then ask Midna again and send the cannon to **Lake Hylia**.
-4. If anything goes wrong before the warp, quit (hold **L5**), relaunch and load the save you made before going down.
+4. If anything goes wrong before the warp, quit (hold **L5**), relaunch and load your last save.
 
 Done when: Midna has warped the cannon away.
 :::
@@ -121,7 +121,7 @@ Done when: Midna has warped the cannon away.
 
 :::step{#35-owl-statues-and-sky-cannon-fyer kind=story priority=required est=6m learn="hb:09-rupees-and-magic-armor#what-to-buy-and-when,hb:13-letters-and-ooccoo#ooccoo-s-warp" at="Fyer's cannon platform"}
 ### Pay Fyer 300 Rupees and fire into the sky
-1. Warp to **Lake Hylia** and save now: the cannon is gone from Kakariko, so saving is safe again.
+1. Warp to **Lake Hylia** and save now.
 2. Talk to **Fyer** beside the old cannon. He offers to repair it for **300 Rupees** in advance: pay him. The three Orange Rupee chests from the statues cover it.
 3. Before you go up, fill your bottles if any are empty: the next dungeon opens with an Oocca shop, but stock anything you'll want for a long dungeon.
 4. When the repair is done, **Clawshot** the target on the back of the cannon. Ooccoo jumps in, and the cannon fires you up to the next dungeon.

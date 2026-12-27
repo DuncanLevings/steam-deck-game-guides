@@ -17,7 +17,7 @@ The **Cave of Ordeals** is an optional fighting challenge under the Gerudo Mesa 
 
 It's one long sitting: budget about **2½ hours** in Hero Mode. The route does it in phases 41 and 42, after :spoiler[the Palace of Twilight], so you have every item, the strongest sword and nearly all your hearts.
 
-**What it gives:** five stamps (see [Where they are](hb:12-stamps#where-they-are)), the last three Poe Souls, fairies in all four springs, and refillable Tears. **If you skip it**, those five stamps and three Poes are lost, and with them the 60-Poe reward, the Rupee stamp and Twili Midna.
+**What it gives:** five stamps (see [Where they are](hb:12-stamps#where-they-are)), the last three Poe Souls, fairies in all four springs, and refillable Tears. **If you skip it**, those five stamps and three Poes are lost, and with them the 60-Poe reward, the Rupee stamp and the 50th stamp.
 
 ## Item gates
 
@@ -39,12 +39,12 @@ Hero Mode doubles every hit and nothing drops hearts, so the cave is a test of s
 - **Hearts**: about 17 or more. The route arrives with nearly 20.
 - **Four bottles**: a blue potion, fairies, and Tears if you have them. **Keep one bottle empty for floor 50**, or drink one before the last Great Fairy: without an empty bottle you get no Tears.
 - **Full bombs and arrows**, ideally the Giant Bomb Bag and Giant Quiver. Bomb arrows do a lot of the work.
-- **The Magic Armor with a full Giant Wallet.** While you wear it, hits cost Rupees instead of hearts, but it drains Rupees all the time. Put it on for the hard floors (35 to 39 and 45 to 49) and take it off between them. How much a hit costs in Hero Mode isn't confirmed, so keep a reserve. See [Magic Armor](hb:09-rupees-and-magic-armor#magic-armor).
+- **The Magic Armor with a full Giant Wallet.** While you wear it, hits cost Rupees instead of hearts, but it drains Rupees all the time. Put it on for the hard floors (35 to 39 and 45 to 49) and take it off between them. Each hit costs 10 Rupees per quarter heart after Hero Mode's doubling (80 for a one-heart hit), plus about 160 a minute of drain, so keep a reserve. See [Magic Armor](hb:09-rupees-and-magic-armor#magic-armor).
 - **Hidden Skills**: the **Mortal Draw** and **Back Slice** for the Darknuts, and the **Great Spin** (see [The seven Hidden Skills](hb:07-combat-and-hidden-skills#the-seven-hidden-skills)).
 - **The Lantern with oil** for one dark floor.
 - **Save before you go in.** If the run fails, load that save and start again from floor 1.
 
-Some floors have hearts or Rupees buried in them (Wolf Link's senses show them). Hearts may not appear in Hero Mode, so don't count on them.
+Some floors have hearts or Rupees buried in them (Wolf Link's senses show them). In Hero Mode the buried hearts never come out (floors 3, 7, 18, 22, 27, 34 and 45); the buried Rupees on floors 14 and 39 still do.
 
 **Without the Magic Armor**, floors 46 to 49 are much harder: spend bottles early rather than late, and take on one enemy at a time.
 

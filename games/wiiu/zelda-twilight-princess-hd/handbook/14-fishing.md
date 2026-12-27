@@ -81,7 +81,7 @@ Two extra lures for the lure rod. Neither is counted by the game; both are on th
 **The Sinking Lure.** It sinks straight down and almost every fish takes it, which is why Hena bans it. To fish it up:
 
 1. Own the **Coral Earring**.
-2. With the **lure rod**, catch a **Hyrule Bass**, an **Ordon Catfish** and a **Hylian Pike** in the pond, so each is in Hena's tank. The game's code also seems to want each of these above a small minimum size, so if the lure never appears, land a bigger one of each.
+2. With the **lure rod**, catch a **Hyrule Bass**, an **Ordon Catfish** and a **Hylian Pike** in the pond, **two of each**. The first catch of a kind only registers it; on the second the game asks what to do with the fish, and picking the first choice records its size. Each recorded size must be at least 10 cm, which the game shows as **4 inches**.
 3. Rent the canoe **alone**, then go ashore and cast the **bobber rod** close to the cliff wall at one of two spots. It may take several casts.
 
 :::variant{when="!mod:screen-mirroring"}

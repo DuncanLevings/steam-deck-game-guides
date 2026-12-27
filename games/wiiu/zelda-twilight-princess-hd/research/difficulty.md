@@ -14,10 +14,10 @@ Stage 2, 2026-12-26 (systems agent). Claim IDs are permanent. Sources in `source
 ## Damage and healing that shape the route
 
 - **DF-010** With no heart drops, healing comes from bottles, fairies, spirit springs, Ordon and Kakariko hot springwater, Yeto's soup in Snowpeak Ruins (2, 4, then 8 hearts), and save-and-reload only as retry, not healing. [S050 bottle-locations, walkthrough; S051 bottles]
-- **DF-011** Buried hearts in the Cave of Ordeals: whether they exist in Hero Mode is **unconfirmed**; plan as if they do not. **data**
+- **DF-011** Buried hearts in the Cave of Ordeals: whether they exist in Hero Mode is **unconfirmed**; plan as if they do not. **data** Settled (final pass): they don't. The dig-spot actor `Digpl` skips a heart when the save's Hero flag is set (Zelda.rpx 0x02700EC4), and the item-table path spawns no heart in Hero Mode (0x02AD0D54, 0x02AD0E84). Cave dig spots: hearts in D_SB01 rooms 2, 17, 26, 33, triple hearts in rooms 6, 21, 44; Rupees in rooms 13 and 38 are unaffected. Fairies (item 30) are not covered by the heart check, so fairy pots still work [D00].
 - **DF-012** Plumm, jars and pots that drop hearts in Normal give nothing useful for health in Hero Mode (follows from DF-003; **data** for pots that drop fairies).
 - **DF-013** Great Spin needs full health, so in Hero Mode it is only reliable right after healing. [S050 howling-stones; S051 hidden-skills]
-- **DF-014** Magic Armor stops all heart loss while rupees remain, at double rupee cost unconfirmed for Hero Mode. **data** Partly settled (GameCube code): 10 Rupees per damage unit per hit; whether HD Hero Mode doubles it is not checked (systems.md SY-153, relay R01). Settled: neither wiki says anything about Hero Mode or doubling [R01A; R01B]; still unconfirmed, plan with a reserve.
+- **DF-014** Magic Armor stops all heart loss while rupees remain, at double rupee cost unconfirmed for Hero Mode. **data** Partly settled (GameCube code): 10 Rupees per damage unit per hit; whether HD Hero Mode doubles it is not checked (systems.md SY-153, relay R01). Settled: neither wiki says anything about Hero Mode or doubling [R01A; R01B]; still unconfirmed, plan with a reserve. Settled (final pass): Hero Mode doubles the damage before the Rupee cost is worked out, so a hit costs twice the Rupees (to-confirm.md Resolved → 22-faron-poes-and-magic-armor-magic-armor).
 
 ## Resource plan
 

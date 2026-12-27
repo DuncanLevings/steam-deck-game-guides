@@ -85,7 +85,7 @@ Done when: you have the Compass and small key 2.
 ::::step{#39-palace-of-twilight-part-1-angry-midna-stamp kind=collect priority=recommended est=4m collects="stamp-angry-midna" learn="hb:12-stamps#where-they-are" at="The fog room, before its north door"}
 ### Take the Angry Midna stamp
 1. As Link, Clawshot the target on the **west** wall, then the ceiling target, and drop down.
-2. Run south, kill the two Twilit Deku Babas there and open the chest: the **[Angry Midna](db:stamps/stamp-angry-midna)** stamp.
+2. Run south, kill the two Twilit Deku Babas there and open the chest: the **[Angry Midna](db:stamps/stamp-angry-midna)** stamp. This chest stands on the high ledge right above the corner where the Compass chest sits on the floor, so it's a different chest from the Compass one.
 3. Clawshot the target on the north wall, drop, and unlock the far north door with key 2.
 
 :::variant{when="mod:screen-mirroring"}
@@ -152,7 +152,7 @@ Done when: the Piece of Heart is yours and you're carrying the Sol again.
 1. Keep the Sol held up and push on through the last room: Keese, shadow Babas and vermin come at you on the way. The door at the end opens onto the courtyard.
 2. Outside, each Twili the Sol passes turns back into a person. Walk it past the others too.
 3. On the round platform in the middle of the courtyard, set the Sol in one of the two slots. A block on the other side lights up; Midna says a second Sol is needed.
-4. Save now (**Save Game**). A load may not start you in this exact spot.
+4. Save now (**Save Game**). A load starts you at the entrance end of the courtyard, a short walk from here.
 
 Done when: the first Sol sits in its slot and you have saved.
 :::

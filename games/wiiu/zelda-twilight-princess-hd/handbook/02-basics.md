@@ -21,6 +21,8 @@ The guide names buttons the way the game does, with the **Wii U GamePad names**.
 | **ZR** | With a target locked, the **Shield Attack** once you've learned it. |
 | Right stick | Camera, and aiming for the slingshot, boomerang and bow. |
 | D-pad Down | The **Collection** screen (see below). |
+| D-pad Up | The full map on the TV picture. |
+| Right stick, pressed in | First-person view: look around from Link's eyes. |
 
 Moves done while targeting (ZL held) are in [Combat](hb:07-combat-and-hidden-skills#sword-and-shield-basics).
 
@@ -56,7 +58,7 @@ A good habit: keep the current dungeon's item on one button, a bottle with a hea
 
 **The mini-map** sits in a corner of the TV picture. It shows the area around Link, with the yellow arrow as Link. Each dungeon has its own **Dungeon Map**, which fills in the whole layout, and **Compass**, which marks the chests.
 
-**The full map** shows the whole province you're in, or every floor of a dungeon. It opens on the TV with the map button the game shows when you pick up your first map, and the GamePad picture always has it. Rooms you've visited are green; the yellow arrow is you. In a dungeon, push the stick to change floors. The HD map also marks Horse Grass, minigames, side quests and **your last save point**, and once Poe hunting starts it shows how many Poes are left in each area.
+**The full map** shows the whole province you're in, or every floor of a dungeon. It opens on the TV with **D-pad Up**, and the GamePad picture always has it. Rooms you've visited are green; the yellow arrow is you. In a dungeon, push the stick to change floors. The HD map also marks Horse Grass, minigames, side quests and **your last save point**, and once Poe hunting starts it shows how many Poes are left in each area.
 
 **The Collection screen** (D-pad Down) is the menu for everything that isn't a button item:
 

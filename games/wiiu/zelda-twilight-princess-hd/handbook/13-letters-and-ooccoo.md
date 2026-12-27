@@ -70,20 +70,20 @@ A third letter, signed by her son, comes after :spoiler[the City in the Sky] on 
 
 ## The 16 letters
 
-Senders are from the game's own letter list; what triggers each comes from one walkthrough, so treat the "after" as a rough guide. All but Ooccoo's first two arrive on their own.
+Senders and triggers are from the game's own letter list: each letter waits on one story flag, and the walkthroughs agree. All but Ooccoo's two arrive on their own.
 
 | From | Usually arrives after |
 |---|---|
 | The Postman | The Forest Temple: his own note on how deliveries work |
 | Ooccoo (first) | The Forest Temple, **only if** you never warped out with her there |
-| Kakariko Goods | Your first fight with :spoiler[King Bulblin]: a shop notice from Kakariko |
+| Kakariko Goods | Your first fight with :spoiler[King Bulblin], once Colin is carried back to Kakariko: a shop notice from Kakariko |
 | Ooccoo (second) | A dungeon where you warped out and back with her, Goron Mines to Temple of Time |
-| Barnes (first) | Buying your first bomb bag: how to make bomb arrows |
-| Barnes (second) | Lanayru's light returns: Water Bombs are coming |
+| Barnes Bombs | Buying your first bomb bag: how to make bomb arrows |
+| Barnes (first) | Lanayru's light returns: Water Bombs are coming |
 | Lanayru Tourism | Lanayru's light returns: Lake Hylia's attractions |
 | Telma | :spoiler[The Master Sword] |
-| Barnes Bombs | :spoiler[The Arbiter's Grounds boss]: Bomblings for sale |
-| Malo Mart | Paying for the Castle Town branch: it's open |
+| Barnes (second) | :spoiler[The Arbiter's Grounds boss]: Bomblings for sale |
+| Malo Mart | The Castle Town branch opening: it's open |
 | Agitha | At least one Golden Bug given, and :spoiler[the Snowpeak Ruins boss] beaten |
 | Yeta | :spoiler[The Snowpeak Ruins boss]: an invitation to race |
 | Renado | :spoiler[The Temple of Time boss] |

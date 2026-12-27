@@ -2,7 +2,7 @@
 id: "45-hyrule-castle"
 title: "Hyrule Castle"
 spoilerTitle: "The last dungeon"
-summary: "Break into the castle, take both Zelda stamps on the way in (and Twili Midna with them), and climb to the throne-room door."
+summary: "Break into the castle, take both Zelda stamps on the way in (and the 50th stamp with them), and climb to the throne-room door."
 est: "90m"
 ---
 
@@ -78,7 +78,7 @@ Done when: you have the Dungeon Map.
 Done when: the Sad Zelda stamp is in the stamp list.
 :::
 
-:::::step{#45-hyrule-castle-graveyard kind=story priority=recommended est=15m learn="hb:06-wolf-form-and-senses#senses-and-digging" ifSkipped="Without this key the treasure room stays shut, so the Happy Zelda and Twili Midna stamps are lost." affects="45-hyrule-castle-treasure-room" at="The hidden graveyard"}
+:::::step{#45-hyrule-castle-graveyard kind=story priority=recommended est=15m learn="hb:06-wolf-form-and-senses#senses-and-digging" ifSkipped="Without this key the treasure room stays shut, so the Happy Zelda stamp and the 50th stamp are lost." affects="45-hyrule-castle-treasure-room" at="The hidden graveyard"}
 ### Dig into the graveyard for the second key
 This key opens the treasure room beside the boss door, where the Happy Zelda stamp is. Keep all three keys in mind: three locked doors need them, so any key opens any of them.
 
@@ -170,7 +170,7 @@ Done when: the Darknut is down and the boss door and a smaller locked side door 
 ### Open the treasure room for the Happy Zelda stamp
 1. Unlock the smaller side door beside the boss door with your last small key.
 2. Open **every chest**: Rupees up to 200, bombs, arrows and other supplies, and in one of the small chests the **[Happy Zelda](db:stamps/stamp-happy-zelda)** stamp.
-3. If that was your 49th stamp, the **[Twili Midna](db:stamps/stamp-twili-midna)** stamp arrives straight after. Check the stamp list shows **50**.
+3. If that was your 49th stamp, the **[50th stamp](db:stamps/stamp-twili-midna)** (:spoiler[Twili Midna]) arrives straight after. Check the stamp list shows **50**.
 4. Fill up on what the chests give, then step back out to the landing. **Don't open the boss door yet.**
 
 Done when: the stamp list shows all 50, or only gaps you've chosen to leave.

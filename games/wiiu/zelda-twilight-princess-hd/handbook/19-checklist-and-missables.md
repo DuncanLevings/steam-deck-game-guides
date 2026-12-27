@@ -30,8 +30,8 @@ The Wii U version has no achievements and no completion percentage. The game's o
 **Optional grinds** are all skippable, and the route adapts if you skip one: Golden Bugs, Poe Souls past 20, the Malo Mart donations and Magic Armor, STAR Games and Rapid Ride, Flight-by-Fowl and Plumm, the Fish Journal and lures, Rollgoal, the Cave of Ordeals and Charlo. Each step says what you lose. The biggest knock-ons:
 
 - **No bugs**: the wallet stays at 500, so the Magic Armor (598) is out of reach.
-- **No Cave of Ordeals**: five stamps and three Poes go, so the 60-Poe reward and Twili Midna go with them.
-- **Not all 60 Poes**: no Rupee stamp, no Gengle income, no Twili Midna.
+- **No Cave of Ordeals**: five stamps and three Poes go, so the 60-Poe reward and the 50th stamp go with them.
+- **Not all 60 Poes**: no Rupee stamp, no Gengle income, no 50th stamp.
 
 ## What is excluded
 
@@ -50,7 +50,6 @@ The Wii U version has no achievements and no completion percentage. The game's o
 | **Hero Mode** | Chosen when the file is made; can't be changed | phase 0 |
 | **Ooccoo's first letter** | Never warp out with her in the Forest Temple | phase 5 |
 | **Ooccoo's second letter** | One warp out and back with her, Goron Mines to Temple of Time | phase 9 (fallback 32) |
-| **Roast boar Piece of Heart** | Taken before the Bulblin Camp gate; nobody has confirmed whether it stays later | phase 23 |
 | :spoiler[**Hyrule Castle's two stamps**] | :spoiler[On the way in; a return after the ending isn't confirmed] | phase 45 |
 | **Everything else** | Before the final battle | phase 44 |
 
@@ -64,7 +63,7 @@ Details: [Ooccoo's two letters](hb:13-letters-and-ooccoo#ooccoo-s-two-letters). 
 - **Cave of Ordeals**: any exit restarts at floor 1. Bring an empty bottle to floor 50.
 - **Hidden Village**: its big fight resets if you leave; the cat count resets if you enter Impaz's house or howl at its stone; pick up the cats' Piece of Heart before you go. You can't warp out from inside.
 - **Telma's wagon escort** restarts if it burns too long; the hot springwater barrel must be refilled if it breaks or cools.
-- **The Sky Cannon**: one walkthrough warns that saving at the wrong moment in Renado's basement once could trap a file in some original prints. Nothing confirms it for this version. **Don't save from the moment you bring the finished Sky Book to the basement until the cannon has left Kakariko.** To be confirmed while playing. Route: phase 35.
+- **The Sky Cannon**: older guides warn that saving in Renado's basement during the cannon part can trap a file. That fault was in the first US Wii print only; this version puts Shad back beside the cannon when you load, so saving there is safe. Route: phase 35.
 
 **Things that only cost you something:**
 

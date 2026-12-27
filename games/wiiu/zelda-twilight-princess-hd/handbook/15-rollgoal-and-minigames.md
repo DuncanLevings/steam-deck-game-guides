@@ -71,7 +71,7 @@ Two flying games at **Lake Hylia**, both opening with Lanayru's light.
 - **10,000 points** wins a **Piece of Heart**. After that, a new best pays 100 Rupees, and a near-perfect run (61,454) pays 200.
 - Sources disagree on when she'll play, so the route goes after the Master Sword, with Lanayru restored (phase 21).
 
-**If you skip them**: two Pieces of Heart, the Cucco stamp, a Poe, and Twili Midna with them.
+**If you skip them**: two Pieces of Heart, the Cucco stamp, a Poe, and the 50th stamp (:spoiler[Twili Midna]) with them.
 
 ## Other games
 

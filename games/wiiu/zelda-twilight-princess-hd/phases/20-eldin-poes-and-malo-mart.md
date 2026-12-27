@@ -109,7 +109,7 @@ With the mirroring off, the grating is in the north-east corner.
 
 ::area[Kakariko Gorge]{ends="you leave Kakariko Gorge at night"}
 
-:::::step{#20-eldin-poes-and-malo-mart-gorge-cavern kind=collect priority=recommended est=12m collects="poh-08,poe-19,stamp-letter-o" learn="hb:10-poe-souls#how-poes-work" verify="The turn sequences come from walkthroughs written for the other orientation and flipped here, and what counts as a turn isn't defined. Checked: the game data puts the Heart Piece, the Poe and stamp O in the cave's one room, but holds no path. Untried: a walkthrough written for the mirrored layout. To be confirmed while playing." at="Cave in the gorge's south wall"}
+:::::step{#20-eldin-poes-and-malo-mart-gorge-cavern kind=collect priority=recommended est=12m collects="poh-08,poe-19,stamp-letter-o" learn="hb:10-poe-souls#how-poes-work" at="Cave in the gorge's south wall"}
 ### Clear the Kakariko Gorge Lantern Cavern
 Cave Poes appear at any hour. Fill the **Lantern** first; the cave is dark and full of webs.
 
@@ -119,11 +119,14 @@ Cave Poes appear at any hour. Fill the **Lantern** first; the cave is dark and f
 4. If you hit a dead end, go back one junction and take the other branch; the cave is small.
 
 ::::plan
+A turn is each place where you choose a way. The first two are side tunnels leaving the passage you're in (going straight on there leads to stamp O and a dead-end room).
+
 1. **To the Poe:** turn left, left, right, right.
 2. **To the Piece of Heart:** turn left, left, right, left.
+3. **To stamp O:** go straight past the first side tunnel, then left at the fork.
 
 :::variant{when="mod:screen-mirroring"}
-With the mirroring off, the Poe is right, right, left, left and the Piece of Heart is right, right, left, right.
+With the mirroring off, the Poe is right, right, left, left, the Piece of Heart is right, right, left, right, and stamp O is straight on, then right.
 :::
 ::::
 

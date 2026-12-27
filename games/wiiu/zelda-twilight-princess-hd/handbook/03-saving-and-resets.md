@@ -29,6 +29,12 @@ A save doesn't record Link's exact position. It records a **return point** for t
 
 What does stay exactly as it was: chests opened, keys found, switches pressed, items, Rupees, bottles and hearts. Only Link's position moves. Steps that end with a save tell you where you'll land when it matters, for example "a reload puts you at the dungeon entrance".
 
+How the game picks the spot: markers placed in each area keep rewriting the return point while you're there. So:
+
+- **In a dungeon**, a load starts you at its entrance. A few dungeons move that point deeper once you've made enough progress.
+- **In the Bulblin Camp**, a load starts you at the camp's entrance from the desert, until you've walked onto the path beyond the camp.
+- **Areas with no marker** keep the last return point you had, so a load starts you wherever that was.
+
 Plan around it in dungeons: save after the long parts, not only at the door, so a reload costs you a walk and not a puzzle.
 
 ## Resetting and quitting

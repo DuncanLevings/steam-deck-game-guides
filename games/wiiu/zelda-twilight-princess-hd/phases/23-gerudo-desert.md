@@ -80,7 +80,7 @@ With the mirroring turned off, the dead tree and skull ledge are in the **north-
 Done when: you have all three Poes from this ledge and cave, and the Sad Midna stamp.
 ::::
 
-::::step{#23-gerudo-desert-mortal-draw kind=unlock priority=recommended est=8m collects="skill-mortal-draw,poe-35" ifSkipped="No Mortal Draw, and the Jump Strike and Great Spin wait until you learn it; the Golden Wolf stays here." affects="28-sled-races-and-jump-strike-jump-strike" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="North path"}
+::::step{#23-gerudo-desert-mortal-draw kind=unlock priority=recommended est=8m collects="skill-mortal-draw,poe-35" requires="19-castle-town-after-the-sword-helm-splitter,21-lake-hylia-and-zora-poes-howling-stone" ifSkipped="No Mortal Draw, and the Jump Strike and Great Spin wait until you learn it; the Golden Wolf stays here." affects="28-sled-races-and-jump-strike-jump-strike" learn="hb:07-combat-and-hidden-skills#the-seven-hidden-skills" at="North path"}
 ### Learn the Mortal Draw and take the path Poe
 The Golden Wolf is here only if you howled at the **Lake Hylia Howling Stone** in phase 21. If he's missing, warp to Lake Hylia, howl at that stone (up the ladder by Auru's tower) and come back by the Gerudo Mesa warp.
 
@@ -111,10 +111,10 @@ With the mirroring turned off, the roast is in the **north-east corner**, and th
 Done when: you're holding the camp's Small Key, standing by the roast.
 ::::
 
-:::step{#23-gerudo-desert-roast-heart kind=collect priority=recommended est=2m collects="poh-33" missable="Take it before you open the camp's locked gate. The camp burns after the fight there; whether the roast can still be cut afterwards is unknown." verify="Whether the roast Heart Piece is still there after King Bulblin's fight is unknown. Taking it first covers both cases. To be confirmed while playing." learn="hb:19-checklist-and-missables#missables-and-deadlines" at="By the roast"}
+:::step{#23-gerudo-desert-roast-heart kind=collect priority=recommended est=2m collects="poh-33" learn="hb:08-items-and-upgrades#hearts" at="By the roast"}
 ### Cut the roast Bullbo for a Piece of Heart
 1. Slash the roasting **Bullbo** over and over with your sword. The fire goes out and the meat falls apart.
-2. When it's torn up, a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-33)** is left behind. Pick it up.
+2. When it's torn up, a **[Piece of Heart](db:pieces-of-heart/piece-of-heart-33)** is left behind. Pick it up. Take it now while you're here; if you miss it, the roast stays in the camp after the fight and the Piece of Heart comes back if it was left lying.
 
 Done when: you have the roast's Piece of Heart.
 :::
@@ -123,7 +123,7 @@ Done when: you have the roast's Piece of Heart.
 ### Defeat :spoiler[King Bulblin] on foot
 **Prep:** full hearts (drink a Red Potion if you're down), the Blue Potion and Tears in bottles, Hero's Bow and bombs on buttons. Open **Collection → Save Game** before the gate. If you have Rupees to spare, put on the **Magic Armor** now and take it off after the fight: it drains Rupees all the while you wear it.
 
-If your hearts run out, choose **Return to Title** at Game Over and load the save, then walk back to the gate. Don't choose Retry.
+If your hearts run out, choose **Return to Title** at Game Over and load the save. A load starts you at the camp's entrance from the desert; walk back to the gate. Don't choose Retry.
 
 :::::threats
 - One huge sword. A clean hit costs about **six hearts** in Hero Mode.

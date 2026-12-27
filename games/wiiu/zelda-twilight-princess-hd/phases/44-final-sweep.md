@@ -34,7 +34,7 @@ Done when: Charlo has given you the Piece of Heart.
 4. Go back to his house and talk to his cat, **Gengle**: up to 200 Rupees and the **[Rupee](db:stamps/stamp-rupee)** stamp.
 5. Gengle pays up to 200 again on each later visit to Castle Town. Use it to top up before the castle.
 
-::skipnote[With fewer than 60 Poes, Jovani stays cursed: no Rupee stamp, no Gengle income, and the Twili Midna stamp can't come later.]{of=41-cave-of-ordeals-floors-1-to-25-prep}
+::skipnote[With fewer than 60 Poes, Jovani stays cursed: no Rupee stamp, no Gengle income, and the 50th stamp can't come later.]{of=41-cave-of-ordeals-floors-1-to-25-prep}
 
 Done when: the Rupee stamp is in the stamp list.
 :::
@@ -45,8 +45,8 @@ Done when: the Rupee stamp is in the stamp list.
 2. All 16 arrive by the end of City in the Sky. If one is missing, match it against these triggers:
    - **The Postman** (how mail works): after the Forest Temple boss.
    - **Ooccoo**, two letters: one for taking her through the Forest Temple without warping, one for a warp with her in any dungeon from Goron Mines to the Temple of Time. These are lost for good if missed.
-   - **Kakariko Goods**: after the first King Bulblin fight.
-   - **Barnes**, three letters: after the first bomb bag; after Ralis is saved (Water Bombs); after the Arbiter's Grounds boss (Bomblings).
+   - **Kakariko Goods**: after the first King Bulblin fight, when Colin is brought back to Kakariko.
+   - **Barnes**, three letters: after you buy the first bomb bag; once Lanayru has its light back (Water Bombs); after the Arbiter's Grounds boss (Bomblings).
    - **Lanayru Tourism**: once Lanayru has its light back.
    - **Telma**: after the Master Sword.
    - **Malo Mart**: when the Castle Town branch opens.
@@ -54,7 +54,7 @@ Done when: the Rupee stamp is in the stamp list.
    - **Yeta**: after the Snowpeak Ruins boss.
    - **Renado**: after the Temple of Time boss.
    - **Purlo** and **Jr.** (Ooccoo's son): after the City in the Sky boss.
-   - **Shad**: after all six Sky characters are restored.
+   - **Shad**: when the sixth owl statue completes the Sky Book.
 3. The postman only finds you outdoors. For a late letter, ride or walk across Hyrule Field for a few minutes.
 
 Done when: 16 letters are listed, or the only gaps are Ooccoo letters lost earlier.

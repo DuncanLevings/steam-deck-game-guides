@@ -7,7 +7,7 @@ Research pass 2026-12-26 (batch 23–30), library and game data only.
 - Torch puzzle: S001 front then far left (GC) → far right in Hero; S004 says the outer back torch on the mirrored side. Put in `:::plan` with the variant.
 - Shaft lever: S001 clockwise twice (GC) → anticlockwise twice; fallback "turn the other way" kept in the step.
 - "A save made in a dungeon reloads at its entrance": general game behaviour, not stated in the library (see To confirm). Handbook 03 owns the rule.
-- Hero Mode: no fairies are available before the Cave of Ordeals springs (zc bottle-locations), so prep relies on Tears, Blue and Red Potions.
+- Hero Mode: corrected at the final pass. The data has a fairy pot here: `carry05` with item 30 (fairy) in D_MN10 room 9, the Big Key room (all-actors.json; the HD heart check skips only items 0 and 31, so fairies still come out in Hero Mode). The zc bottle-locations claim of no fairies before the Cave of Ordeals is wrong (Lakebed rooms 3 and 7 and Temple of Time room 8 have fairy pots too). Prep still leans on Tears and potions; step 7 of the rail-room step points at the fairy.
 
 ## Coverage mapping
 

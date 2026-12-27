@@ -37,10 +37,10 @@ Done when: the Fish Journal shows all six species.
 ::::step{#29-fishing-journal-and-lures-sinking-lure kind=grind priority=optional est=15m collects="lure-sinking" grants="The Sinking Lure, which draws almost any fish." ifSkipped="No Sinking Lure. Nothing else changes." learn="hb:14-fishing#the-frog-and-sinking-lures,hb:14-fishing#hena-s-fishing-hole" missable="If Hena is guiding you when you use the Sinking Lure, she takes it away and the trip ends. Always rent the canoe alone." at="Canoe, then the shore"}
 ### Optional: catch three lure fish, then fish up the Sinking Lure
 1. In **Hena's hut**, rent the lure rod and canoe **alone** (20 Rupees, no time limit). Never pay for Hena as your guide.
-2. From the canoe, catch a **Hyrule Bass**, an **Ordon Catfish** and a **Hylian Pike** with the lure rod. Wiggle the lure a few times, rest, wiggle again; when a fish bites, set the hook, keep reeling, ease off while it leaps, and press the land buttons when told. The Popper Lure suits catfish (around the rock arch in the middle), the Spinner Lure suits pike.
-3. Each should now stand in Hena's tank. Paddle back and get out of the canoe.
+2. From the canoe, catch a **Hyrule Bass**, an **Ordon Catfish** and a **Hylian Pike** with the lure rod, **two of each**: the first catch of a kind only registers it, with no size kept. On each second catch the game asks what to do with the fish: pick the **first choice** so its size is recorded. Each must be at least **4 inches**. Wiggle the lure a few times, rest, wiggle again; when a fish bites, set the hook, keep reeling, ease off while it leaps, and press the land buttons when told. The Popper Lure suits catfish (around the rock arch in the middle), the Spinner Lure suits pike.
+3. Paddle back and get out of the canoe.
 4. With your own **Fishing Rod** (the bobber), cast close to the cliff wall at the **highest point of the west bank**, or at the **east end of the south bank**. It may take several casts before the **Sinking Lure** comes up.
-5. If it never appears, land a bigger bass, catfish and pike with the lure rod and try again.
+5. If it never appears, one of the three sizes wasn't recorded: catch that kind again with the lure rod, pick the first choice, and try again.
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring turned off, the two spots are the **highest point of the east bank** and the **west end of the south bank**.

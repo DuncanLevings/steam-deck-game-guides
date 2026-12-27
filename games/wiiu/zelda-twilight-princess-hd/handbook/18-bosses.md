@@ -57,7 +57,7 @@ The **Snowpeak Ruins** boss, in a frozen bedroom.
 
 - **Bring**: the Ball and Chain, soup in a bottle, a fairy.
 - **First phase**: :spoiler[a big lump of ice slides around the room. Hit it with the Ball and Chain to chip off layers. Each hit speeds it up and throws out a ring of small ice creatures.]
-- **Second phase**: :spoiler[it rises and drops huge ice spikes. Watch their shadows on the floor, smash the spikes with the Ball and Chain, and hit the boss itself when it lands. Three hits.]
+- **Second phase**: :spoiler[it rises and drops huge ice spikes. Watch their reflections in the icy floor to see where each will land, smash the spikes with the Ball and Chain, and hit the boss itself when it lands. Three hits.]
 - **Dangers**: :spoiler[the falling spikes and being rammed. In Hero Mode nothing here gives hearts back.]
 
 ## Armogohma

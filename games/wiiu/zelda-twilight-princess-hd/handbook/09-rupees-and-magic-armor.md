@@ -78,11 +78,9 @@ The **Magic Armor** is a suit you change into on the Collection screen. While it
 
 It has three costs:
 
-- **A drain while worn**, even when nothing hits you. The game's code for the original drains about 2 to 3 Rupees a second; one wiki says 2 a second, another 1. The drain pauses during cutscenes.
-- **A charge per hit** instead of hearts, larger for harder hits. The original's code charges 10 Rupees per point of damage the hit would have dealt; one wiki says 12 a hit. Budget on the high side.
+- **A drain while worn**, even when nothing hits you: 1 Rupee every 11 frames, about **2.7 Rupees a second** (about 160 a minute). This version's code is the same as the original's here. The drain pauses during cutscenes.
+- **A charge per hit** instead of hearts: **10 Rupees per quarter heart** the hit would have taken, counted **after** Hero Mode doubles it. So a hit worth one heart in Normal Mode costs **80 Rupees** in Hero Mode, and a two-heart hit 160.
 - **At 0 Rupees it goes dead**: it loses its colour, blocks nothing, and becomes as heavy as the Iron Boots. Link moves slowly, sinks in water, can't ride Epona, and is thrown off if the money runs out while riding.
-
-Whether HD changes the drain, and whether Hero Mode doubles the Rupee cost of a hit, isn't confirmed by any source. To be confirmed while playing.
 
 **How to use it:**
 

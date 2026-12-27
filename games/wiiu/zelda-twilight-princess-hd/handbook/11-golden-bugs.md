@@ -34,7 +34,7 @@ Over all 24 she pays about **1,650 Rupees** besides the two wallets.
 
 **Don't overflow.** Rupees she pays that don't fit in your wallet are **lost**. Before a big hand-in, spend down or check you have room for 100 per pair.
 
-**If you skip the bugs**, the wallet stays at 500. The Magic Armor is then out of reach (598 won't fit), the Agitha stamp is lost, and the Twili Midna stamp (all other 49) with it.
+**If you skip the bugs**, the wallet stays at 500. The Magic Armor is then out of reach (598 won't fit), the Agitha stamp is lost, and the stamp for holding all the other 49 (:spoiler[Twili Midna]) with it.
 
 ## The 24 bugs
 

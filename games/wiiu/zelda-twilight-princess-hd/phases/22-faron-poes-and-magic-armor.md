@@ -90,14 +90,14 @@ Done when: you hold at least 848 Rupees.
 Done when: the Castle Town shop donation is complete.
 :::
 
-::::step{#22-faron-poes-and-magic-armor-magic-armor kind=collect priority=recommended est=6m collects="item-magic-armor,letter-09" requires="22-faron-poes-and-magic-armor-donate-shop" learn="hb:09-rupees-and-magic-armor#magic-armor,hb:08-items-and-upgrades#shields-and-armor" verify="How fast the armor drains Rupees in this version, and what a hit costs in Hero Mode. Checked: the GameCube game's code (about 1 Rupee every 11 frames worn, 10 Rupees per unit of damage) and two wikis (1 or 2 Rupees a second, 12 per attack), none for HD or Hero Mode. Untried: the HD code and timing it in play. To be confirmed while playing." at="Castle Town Malo Mart"}
+::::step{#22-faron-poes-and-magic-armor-magic-armor kind=collect priority=recommended est=6m collects="item-magic-armor,letter-09" requires="22-faron-poes-and-magic-armor-donate-shop" learn="hb:09-rupees-and-magic-armor#magic-armor,hb:08-items-and-upgrades#shields-and-armor" at="Castle Town Malo Mart"}
 ### Buy the Magic Armor
 1. Warp to **Castle Town**. As you arrive, the **Postman** brings a letter saying the new Malo Mart is open.
 2. The new **Malo Mart** stands in the south-west corner of the central square, where the expensive shop was.
 3. Buy the **Magic Armor** for **598 Rupees**.
 4. **How it works:** while you have Rupees, a hit takes Rupees instead of hearts, and the armor slowly spends Rupees just by being worn. At 0 Rupees it turns as heavy as the Iron Boots: Link sinks in water and can't ride Epona.
-5. **Planning figures:** about 2 to 3 Rupees a second while worn and 10 to 12 Rupees per unit of damage. Hero Mode may double the hit cost.
-6. Wear it only for hard fights, keep a reserve of a few hundred Rupees, and switch back to your usual clothes as soon as the fight ends. If it drains much faster than these figures, save it for bosses only.
+5. **What it costs:** about **2.7 Rupees a second** while worn (160 a minute), and **10 Rupees per quarter heart** of each hit after Hero Mode's doubling: a hit worth one heart in Normal Mode costs **80 Rupees** here.
+6. Wear it only for hard fights, keep a reserve of a few hundred Rupees, and switch back to your usual clothes as soon as the fight ends.
 
 Done when: you own the Magic Armor.
 

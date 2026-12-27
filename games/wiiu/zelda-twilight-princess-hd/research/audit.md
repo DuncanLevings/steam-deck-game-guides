@@ -22,6 +22,8 @@
 - **Left out of `dungeon-chests` (3 records):** a Green Rupee chest in Goron Mines room 3 (layer 7) and a Blue Rupee chest in room 13 (layer 5), story-layer records with no randomizer location; and the layer-13 copy of the Palace of Twilight west-wing Compass chest (the routed one is in layer 14). None is routed or counted.
 - The City in the Sky Baba tower ledge chest holds 20 arrows in HD (data.md C-01); its entry says so.
 
+Re-run at the Stage 5 final pass (2026-12-26) after its edits: same checks and counts, 0 findings.
+
 ## Counts
 
 | Check | Checked | Findings |

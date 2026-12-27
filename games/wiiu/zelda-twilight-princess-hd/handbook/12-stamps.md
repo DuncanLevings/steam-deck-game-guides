@@ -1,7 +1,7 @@
 ---
 id: "12-stamps"
 title: "Stamps"
-summary: "The 50 HD stamps: where they hide, which need a later item, and the Twili Midna stamp."
+summary: "The 50 HD stamps: where they hide, which need a later item, and the 50th stamp."
 ---
 
 ## What stamps are
@@ -14,10 +14,10 @@ The 50 are:
 - four item pictures: **Rupee, Treasure Chest, Piece of Heart, Heart Container**;
 - five **Link** faces (happy, angry, sad, surprised, and Wolf Link);
 - four **Midna** faces and four **Zelda** faces;
-- **Ooccoo, Zant, Agitha, Malo Mart, Cucco, Fairy**;
-- **Twili Midna**, the reward for the other 49.
+- **Ooccoo**, :spoiler[**Zant**], **Agitha, Malo Mart, Cucco, Fairy**;
+- :spoiler[Twili Midna], the reward for the other 49.
 
-**46 come from treasure chests.** Most of those chests held Rupees in the original release, so an older guide that says "Rupees here" may be pointing at a stamp. The other four are rewards: Agitha's (12 Golden Bugs), Malo Mart's (bought for 50 Rupees), the Rupee stamp (from Gengle after all 60 Poe Souls) and Twili Midna.
+**46 come from treasure chests.** Most of those chests held Rupees in the original release, so an older guide that says "Rupees here" may be pointing at a stamp. The other four are rewards: Agitha's (12 Golden Bugs), Malo Mart's (bought for 50 Rupees), the Rupee stamp (from Gengle after all 60 Poe Souls) and the 50th stamp (:spoiler[Twili Midna]).
 
 None can be lost: every chest stays until opened. The one caution is Hyrule Castle, below.
 
@@ -51,7 +51,7 @@ All 50 as cards, with the step that takes each: [Miiverse stamps](db:stamps).
 - **Gerudo Desert**: **R**, in a canyon chest.
 - **Sacred Grove**: **X**, reached with the Spinner (phase 31).
 - **Cave of Ordeals**: **Surprised Link** (floor 10), **Angry Zelda** (20), **Happy Midna** (30), **Heart Container** (40) and **Fairy** (50). Each chest sits by the Great Fairy; open it before you jump on. See [Cave of Ordeals](hb:16-cave-of-ordeals#how-the-cave-works).
-- **Rewards**: **Agitha** (phase 16), **Malo Mart** (phase 22), **Rupee** (phase 44), **Twili Midna** (below).
+- **Rewards**: **Agitha** (phase 16), **Malo Mart** (phase 22), **Rupee** (phase 44), the **50th stamp** (below).
 - **Grottos**: 10 more, next section.
 
 ## Grottos
@@ -77,10 +77,10 @@ The route places each grotto in its region (phases 19 to 23) and checks for any 
 
 ## The last stamp
 
-**Twili Midna** isn't in a chest. It's given automatically the moment you hold the other 49.
+The 50th stamp, :spoiler[Twili Midna], isn't in a chest. It's given automatically the moment you hold the other 49.
 
-In the route the last of those 49 is a :spoiler[Hyrule Castle] stamp (phase 45), so Twili Midna arrives there. Those two castle chests are opened **on the way in**: nobody has confirmed that you can come back into the castle after the ending, so they're treated as missable.
+In the route the last of those 49 is a :spoiler[Hyrule Castle] stamp (phase 45), so the 50th stamp arrives there. Those two castle chests are opened **on the way in**: nobody has confirmed that you can come back into the castle after the ending, so they're treated as missable.
 
-**What can block it**: every reward stamp counts. Skipping the Golden Bugs (Agitha), the Malo Mart donations (its stamp), the full 60 Poe Souls (Rupee) or the Cave of Ordeals (five stamps) means no Twili Midna.
+**What can block it**: every reward stamp counts. Skipping the Golden Bugs (Agitha), the Malo Mart donations (its stamp), the full 60 Poe Souls (Rupee) or the Cave of Ordeals (five stamps) means no 50th stamp.
 
 **Checking your count**: the Collection screen shows each stamp you hold. The route checks the count before the final dungeon (phases 38 and 44).

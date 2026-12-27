@@ -8,7 +8,7 @@ est: "75m"
 
 Optional, and one unbroken run: leaving or failing restarts at floor 1. This phase and the next are one sitting split for the guide; prepare once, at the start of this one.
 
-:::step{#41-cave-of-ordeals-floors-1-to-25-prep kind=prep priority=optional est=15m learn="hb:16-cave-of-ordeals#what-to-bring,hb:16-cave-of-ordeals#how-the-cave-works,hb:09-rupees-and-magic-armor#magic-armor" grants="Access to three Poe Souls, five stamps and the Great Fairy's Tears" ifSkipped="Without the cave you miss Poe Souls 58 to 60 (so no Rupee stamp from Gengle), five stamps (so no Twili Midna stamp) and the refillable Tears." affects="44-final-sweep-jovani,45-hyrule-castle-treasure-room"}
+:::step{#41-cave-of-ordeals-floors-1-to-25-prep kind=prep priority=optional est=15m learn="hb:16-cave-of-ordeals#what-to-bring,hb:16-cave-of-ordeals#how-the-cave-works,hb:09-rupees-and-magic-armor#magic-armor" grants="Access to three Poe Souls, five stamps and the Great Fairy's Tears" ifSkipped="Without the cave you miss Poe Souls 58 to 60 (so no Rupee stamp from Gengle), five stamps (so no 50th stamp) and the refillable Tears." affects="44-final-sweep-jovani,45-hyrule-castle-treasure-room"}
 ### Optional: Stock up for the Cave of Ordeals
 1. Fill **four bottles**: Great Fairy's Tears if you still hold them, then **Blue Potions** (Castle Town Malo Mart), or fairies. One bottle must be **empty by floor 50**: the Great Fairy's Tears go only into an empty bottle.
 2. Fill the quiver (100) and all three bomb bags. You need **Bomb Arrows** (bow and bombs combined) all the way down.
@@ -37,7 +37,7 @@ The cave entrance is down the steps right beside the mesa's warp point. Each flo
 2. Floor 3: knock the hanging Baba Serpents down with the **Gale Boomerang**. Floor 4: the **Ball and Chain** kills Skulltulas.
 3. Floor 7: hit the Dodongos' tails with a Back Slice or the Mortal Draw.
 4. Floor 9: shoot the archers, then Helm Splitter the Lizalfos.
-5. Buried hearts are listed for some floors, but Hero Mode may not give them: don't count on them.
+5. Other guides list buried hearts on some floors. In Hero Mode digging there gives nothing, so don't spend time on them.
 ::::
 
 Done when: floor 9 is clear and you drop to floor 10.

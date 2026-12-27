@@ -171,13 +171,13 @@ Done when: you have the Spinner.
 4. Ride the north rail past the rotating spike, hop rail to rail and drop back to the low corner. If you end up circling, stop, step off and go the other way.
 5. In the **north-west**, beat two Stalfos and open the chest: **[stamp for the Hylian letter D](db:stamps/stamp-letter-d)**.
 6. In the **north-east**, two rails run side by side with spike wheels. Start on the **right** rail, hop across when a wheel comes, and keep switching. Falls are common: just ride back and retry.
-7. The door beyond leads to the big chest: **Big Key**.
+7. The door beyond leads to the big chest: **Big Key**. Break the big pots in this room: one holds a **fairy**. Catch it if a bottle is free (empty one by drinking a potion first if you're hurt).
 
 :::variant{when="mod:screen-mirroring"}
 With the mirroring turned off: ride the right wall first, the small chests are on the right, ride west then east for the Piece of Heart, stamp D is north-east, and the twin rails are north-west, starting on the left rail.
 :::
 
-Done when: you have the Piece of Heart, stamp D and the Big Key.
+Done when: you have the Piece of Heart, stamp D, the Big Key and, if a bottle was free, the fairy.
 ::::
 
 ::::step{#24-arbiters-grounds-boss-door kind=story priority=required est=5m at="Back to the centre"}
