@@ -1,0 +1,365 @@
+{
+  "id": "skill-points",
+  "entries": [
+    {
+      "id": "sp-master-of-the-netherverse-alpha",
+      "name": "Master of the Netherverse - Alpha",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 1: Introduction](db:netherverse/nv-1)",
+      "condition": "Finish the segment with no more than 5 gravity changes",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-master-of-the-netherverse-beta",
+      "name": "Master of the Netherverse - Beta",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 2: Path to the Orphanage](db:netherverse/nv-2)",
+      "condition": "Finish the segment with no more than 10 gravity changes",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-master-of-the-netherverse-gamma",
+      "name": "Master of the Netherverse - Gamma",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 3: The Caves to Vendra](db:netherverse/nv-3)",
+      "condition": "Finish the segment with no more than 6 gravity changes",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-master-of-the-netherverse-delta",
+      "name": "Master of the Netherverse - Delta",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "group": "Netherverse",
+      "where": "[Segment 4: SkyTrain Station](db:netherverse/nv-4)",
+      "condition": "Finish the segment with no more than 25 gravity changes",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segment-4-gravity)"
+    },
+    {
+      "id": "sp-master-of-the-netherverse-epsilon",
+      "name": "Master of the Netherverse - Epsilon",
+      "firstSeen": "14-mr-eye",
+      "group": "Netherverse",
+      "where": "[Segment 5: Saving Vendra Part I](db:netherverse/nv-5)",
+      "condition": "Finish the segment with no more than 10 gravity changes",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-5-6)"
+    },
+    {
+      "id": "sp-master-of-the-netherverse-zeta",
+      "name": "Master of the Netherverse - Zeta",
+      "firstSeen": "14-mr-eye",
+      "group": "Netherverse",
+      "where": "[Segment 6: Saving Vendra Part II](db:netherverse/nv-6)",
+      "condition": "Finish the segment with no more than 20 gravity changes",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-5-6)"
+    },
+    {
+      "id": "sp-clock-blockers-alpha",
+      "name": "Clock Blockers - Alpha",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 1: Introduction](db:netherverse/nv-1)",
+      "condition": "Finish the segment within 0:33",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-clock-blockers-beta",
+      "name": "Clock Blockers - Beta",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 2: Path to the Orphanage](db:netherverse/nv-2)",
+      "condition": "Finish the segment within 0:42",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-clock-blockers-gamma",
+      "name": "Clock Blockers - Gamma",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 3: The Caves to Vendra](db:netherverse/nv-3)",
+      "condition": "Finish the segment within 0:37",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-clock-blockers-delta",
+      "name": "Clock Blockers - Delta",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "group": "Netherverse",
+      "where": "[Segment 4: SkyTrain Station](db:netherverse/nv-4)",
+      "condition": "Finish the segment within 1:25",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segment-4-gravity)"
+    },
+    {
+      "id": "sp-clock-blockers-epsilon",
+      "name": "Clock Blockers - Epsilon",
+      "firstSeen": "14-mr-eye",
+      "group": "Netherverse",
+      "where": "[Segment 5: Saving Vendra Part I](db:netherverse/nv-5)",
+      "condition": "Finish the segment within 1:18",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-5-6)"
+    },
+    {
+      "id": "sp-clock-blockers-zeta",
+      "name": "Clock Blockers - Zeta",
+      "firstSeen": "14-mr-eye",
+      "group": "Netherverse",
+      "where": "[Segment 6: Saving Vendra Part II](db:netherverse/nv-6)",
+      "condition": "Finish the segment within 1:13",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-5-6)"
+    },
+    {
+      "id": "sp-untouchable-robot-alpha",
+      "name": "Untouchable Robot - Alpha",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 1: Introduction](db:netherverse/nv-1)",
+      "condition": "Finish the segment without taking damage",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-untouchable-robot-beta",
+      "name": "Untouchable Robot - Beta",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 2: Path to the Orphanage](db:netherverse/nv-2)",
+      "condition": "Finish the segment without taking damage",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-untouchable-robot-gamma",
+      "name": "Untouchable Robot - Gamma",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Netherverse",
+      "where": "[Segment 3: The Caves to Vendra](db:netherverse/nv-3)",
+      "condition": "Finish the segment without taking damage",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-1-3)"
+    },
+    {
+      "id": "sp-untouchable-robot-delta",
+      "name": "Untouchable Robot - Delta",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "group": "Netherverse",
+      "where": "[Segment 4: SkyTrain Station](db:netherverse/nv-4)",
+      "condition": "Finish the segment without taking damage",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segment-4-gravity)"
+    },
+    {
+      "id": "sp-untouchable-robot-epsilon",
+      "name": "Untouchable Robot - Epsilon",
+      "firstSeen": "14-mr-eye",
+      "group": "Netherverse",
+      "where": "[Segment 5: Saving Vendra Part I](db:netherverse/nv-5)",
+      "condition": "Finish the segment without taking damage",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-5-6)"
+    },
+    {
+      "id": "sp-untouchable-robot-zeta",
+      "name": "Untouchable Robot - Zeta",
+      "firstSeen": "14-mr-eye",
+      "group": "Netherverse",
+      "where": "[Segment 6: Saving Vendra Part II](db:netherverse/nv-6)",
+      "condition": "Finish the segment without taking damage",
+      "route": "[Step](step:23-cm-netherverse-skill-points-replay-segments-5-6)"
+    },
+    {
+      "id": "sp-assassin-of-leisure",
+      "name": "Assassin of Leisure",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Yerek",
+      "where": "Yerek, grav streams near serathoid nests",
+      "condition": "Kill 25 enemies while riding a Grav Tether stream",
+      "route": "[Step](step:11-thram-vault-and-yerek-ramp-kill-25-enemies-grav-stream)"
+    },
+    {
+      "id": "sp-drop-zone",
+      "name": "Drop Zone",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Yerek",
+      "where": "Yerek, grav streams",
+      "condition": "Carry an enemy over a gap in a Grav Tether stream, then switch the stream off",
+      "route": "[Step](step:11-thram-vault-and-yerek-ramp-kill-25-enemies-grav-stream)"
+    },
+    {
+      "id": "sp-for-cronk-and-zephyr",
+      "name": "For Cronk and Zephyr",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "group": "Any planet",
+      "where": "Silox Neftin fight, or the Gold Cup Prog Bot",
+      "condition": "Win the fight without taking damage",
+      "route": "[Step](step:09-kragg-gold-cup-beat-prog-bot-without)"
+    },
+    {
+      "id": "sp-galactic-marksman",
+      "name": "Galactic Marksman",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "group": "Any planet",
+      "where": "Any group of enemies (Thram serathoids, Iron Lombax)",
+      "condition": "Kill 3 enemies with one upgraded Plasma Striker shot",
+      "route": "[Step](step:19-cm-platinum-cup-hit-3-enemies-one)"
+    },
+    {
+      "id": "sp-tis-the-season",
+      "name": "Tis the Season!",
+      "firstSeen": "04-kragg-bronze-cup",
+      "group": "Any planet",
+      "where": "Anywhere with enough enemies",
+      "condition": "Have 10 Winterizer presents out at once",
+      "route": "[Step](step:20-cm-igliak-open-deck-halls-catch)"
+    },
+    {
+      "id": "sp-death-defying",
+      "name": "Death Defying",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "group": "Any planet",
+      "where": "Silox or Thram water",
+      "condition": "Hover with the jetpack under 5 m above water for 10 seconds",
+      "route": "[Step](step:05-silox-relay-and-pumps-hover-low-over-water)"
+    },
+    {
+      "id": "sp-keep-on-moving",
+      "name": "Keep on Moving",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "group": "Any planet",
+      "where": "Anywhere; finishable once you have Hoverboots",
+      "condition": "Perform every one of Ratchet's moves, a hoverboot ramp jump included",
+      "route": "[Step](step:11-thram-vault-and-yerek-ramp-use-eight-moves-including)"
+    },
+    {
+      "id": "sp-party-crasher",
+      "name": "Party Crasher",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "group": "Yerek",
+      "where": "Yerek, first area before Meero City Center",
+      "condition": "Smash all the tables, chairs and bowls (47)",
+      "route": "[Step](step:02-yerek-ruins-and-outpost-smash-table-chair-pot)"
+    },
+    {
+      "id": "sp-droppin-dropships",
+      "name": "Droppin' Dropships",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "group": "Yerek",
+      "where": "Yerek, Thugs-4-Less outpost (first visit)",
+      "condition": "Shoot down a Thug dropship",
+      "route": "[Step](step:02-yerek-ruins-and-outpost-destroy-dropship-outpost-turret)"
+    },
+    {
+      "id": "sp-knock-em-back",
+      "name": "Knock 'Em Back",
+      "firstSeen": "09-kragg-gold-cup",
+      "group": "Kragg",
+      "where": "Kragg, Precision Shooter (Gold Cup)",
+      "condition": "Wrench 5 Blade Balls into the Mangler; tries add up",
+      "route": "[Step](step:09-kragg-gold-cup-win-precision-shooter-wrenching)"
+    },
+    {
+      "id": "sp-the-champion-of-doom-canyon",
+      "name": "The Champion of Doom Canyon",
+      "firstSeen": "09-kragg-gold-cup",
+      "group": "Kragg",
+      "where": "Kragg, Doom Canyon (Gold Cup)",
+      "condition": "Finish in 60 seconds or less (the Legend time limit, so any Legend win counts)",
+      "route": "[Step](step:09-kragg-gold-cup-win-doom-canyon-inside)"
+    },
+    {
+      "id": "sp-voltanoid-ninja",
+      "name": "Voltanoid Ninja",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "group": "Any planet",
+      "where": "Yerek Voltanoid, or the Bronze Cup Blazebot",
+      "condition": "Kill it using only the Omniwrench",
+      "route": "[Step](step:03-yerek-caverns-and-orphanage-beat-voltanoid-only-wrench)"
+    },
+    {
+      "id": "sp-snowman-city",
+      "name": "Snowman City",
+      "firstSeen": "07-kragg-silver-cup",
+      "group": "Kragg",
+      "where": "Kragg, Zero Hour Blitz (Silver Cup)",
+      "condition": "Win it using only the Winterizer",
+      "route": "[Step](step:07-kragg-silver-cup-win-zero-hour-blitz)"
+    },
+    {
+      "id": "sp-vote-gumblebrick",
+      "name": "Vote Gumblebrick",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "group": "Silox",
+      "where": "Silox, start of the jetpack area after the relay station",
+      "condition": "Destroy both gold statues",
+      "route": "[Step](step:05-silox-relay-and-pumps-destroy-both-gold-gumblebrick)"
+    },
+    {
+      "id": "sp-vandal",
+      "name": "Vandal",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "group": "Silox",
+      "where": "Silox, before the Neftin fight",
+      "condition": "Break all 41 breakable windows",
+      "route": "[Step](step:06-silox-sewers-and-neftin-finish-windows-before-neftin)"
+    },
+    {
+      "id": "sp-running-on-empty",
+      "name": "Running on Empty",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "group": "Silox",
+      "where": "Silox, the sewer escape",
+      "condition": "Escape without refuelling the jetpack",
+      "route": "[Step](step:06-silox-sewers-and-neftin-escape-sewer-flood-without)"
+    },
+    {
+      "id": "sp-ramping-up",
+      "name": "Ramping up",
+      "firstSeen": "08-thram-hoverboots-and-hideout",
+      "group": "Thram",
+      "where": "Thram",
+      "condition": "Hoverboot off all 41 ramps",
+      "route": "[Step](step:11-thram-vault-and-yerek-ramp-use-hoverboot-ramp-thram)"
+    },
+    {
+      "id": "sp-jetpack-maverick",
+      "name": "Jetpack Maverick",
+      "firstSeen": "10-thram-fuel-station-and-islands",
+      "group": "Thram",
+      "where": "Thram, needs the fuel station",
+      "condition": "Fly under 15 of the root arches",
+      "route": "[Step](step:10-thram-fuel-station-and-islands-fly-under-15-root)"
+    },
+    {
+      "id": "sp-eye-for-an-eye",
+      "name": "Eye for an Eye",
+      "firstSeen": "14-mr-eye",
+      "group": "Igliak",
+      "where": "Igliak, Mr. Eye",
+      "condition": "Beat him using only Nether weapons: Netherbeast and Nether Blades",
+      "route": "[Step](step:15-post-credits-clean-up-beat-mr-eye-only)"
+    },
+    {
+      "id": "sp-dead-like-disco",
+      "name": "Dead like Disco",
+      "firstSeen": "12-igliak-museum",
+      "group": "Igliak",
+      "where": "Igliak museum, Groovitron room",
+      "condition": "Clear the room in under 45 seconds",
+      "route": "[Step](step:12-igliak-museum-clear-groovitron-room-inside)"
+    },
+    {
+      "id": "sp-glass-ball-buster",
+      "name": "Glass Ball Buster",
+      "firstSeen": "13-igliak-city-and-ryno",
+      "group": "Igliak",
+      "where": "Igliak city",
+      "condition": "Break all the glass bulbs hanging from the trees",
+      "route": "[Step](step:13-igliak-city-and-ryno-break-glass-bulb-trees)"
+    },
+    {
+      "id": "sp-dont-try-this-at-home",
+      "name": "Don't Try This at Home",
+      "firstSeen": "13-igliak-city-and-ryno",
+      "group": "Igliak",
+      "where": "Igliak freeway",
+      "condition": "Ride it without being hit by a car",
+      "route": "[Step](step:13-igliak-city-and-ryno-ride-freeway-without-car)"
+    }
+  ]
+}

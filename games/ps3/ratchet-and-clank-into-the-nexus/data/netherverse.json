@@ -1,0 +1,77 @@
+{
+  "id": "netherverse",
+  "entries": [
+    {
+      "id": "nv-1",
+      "name": "Segment 1: Introduction",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "planet": "Yerek",
+      "where": "Rift Cracker, Azeril Caverns",
+      "gravity": 5,
+      "time": "0:33",
+      "skillPoints": "[Master](db:skill-points/sp-master-of-the-netherverse-alpha), [Clock Blockers](db:skill-points/sp-clock-blockers-alpha), [Untouchable Robot](db:skill-points/sp-untouchable-robot-alpha)",
+      "reward": "1,000 bolts (4,000 in Challenge Mode)",
+      "route": "[Step](step:03-yerek-caverns-and-orphanage-take-rift-cracker-clear)"
+    },
+    {
+      "id": "nv-2",
+      "name": "Segment 2: Path to the Orphanage",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "planet": "Yerek",
+      "where": "Path to the orphanage",
+      "gravity": 10,
+      "time": "0:42",
+      "skillPoints": "[Master](db:skill-points/sp-master-of-the-netherverse-beta), [Clock Blockers](db:skill-points/sp-clock-blockers-beta), [Untouchable Robot](db:skill-points/sp-untouchable-robot-beta)",
+      "reward": "1,000 bolts (4,000 in Challenge Mode)",
+      "route": "[Step](step:03-yerek-caverns-and-orphanage-take-rift-cracker-clear)"
+    },
+    {
+      "id": "nv-3",
+      "name": "Segment 3: The Caves to Vendra",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "planet": "Yerek",
+      "where": "Caves to Vendra",
+      "gravity": 6,
+      "time": "0:37",
+      "skillPoints": "[Master](db:skill-points/sp-master-of-the-netherverse-gamma), [Clock Blockers](db:skill-points/sp-clock-blockers-gamma), [Untouchable Robot](db:skill-points/sp-untouchable-robot-gamma)",
+      "reward": "1,000 bolts (4,000 in Challenge Mode)",
+      "route": "[Step](step:03-yerek-caverns-and-orphanage-find-vendra-neftin-clear)"
+    },
+    {
+      "id": "nv-4",
+      "name": "Segment 4: SkyTrain Station",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "planet": "Silox",
+      "where": "The train at the sky train station",
+      "gravity": 25,
+      "time": "1:25",
+      "skillPoints": "[Master](db:skill-points/sp-master-of-the-netherverse-delta), [Clock Blockers](db:skill-points/sp-clock-blockers-delta), [Untouchable Robot](db:skill-points/sp-untouchable-robot-delta)",
+      "reward": "1,000 bolts (4,000 in Challenge Mode)",
+      "route": "[Step](step:06-silox-sewers-and-neftin-clear-netherverse-segment-4)"
+    },
+    {
+      "id": "nv-5",
+      "name": "Segment 5: Saving Vendra Part I",
+      "firstSeen": "14-mr-eye",
+      "planet": "Igliak",
+      "where": "During the Mr. Eye fight",
+      "gravity": 10,
+      "time": "1:18",
+      "skillPoints": "[Master](db:skill-points/sp-master-of-the-netherverse-epsilon), [Clock Blockers](db:skill-points/sp-clock-blockers-epsilon), [Untouchable Robot](db:skill-points/sp-untouchable-robot-epsilon)",
+      "reward": "1,000 bolts (4,000 in Challenge Mode)",
+      "route": "[Step](step:14-mr-eye-clear-netherverse-segments-5)"
+    },
+    {
+      "id": "nv-6",
+      "name": "Segment 6: Saving Vendra Part II",
+      "firstSeen": "14-mr-eye",
+      "planet": "Igliak",
+      "where": "During the Mr. Eye fight",
+      "gravity": 20,
+      "time": "1:13",
+      "skillPoints": "[Master](db:skill-points/sp-master-of-the-netherverse-zeta), [Clock Blockers](db:skill-points/sp-clock-blockers-zeta), [Untouchable Robot](db:skill-points/sp-untouchable-robot-zeta)",
+      "reward": "1,000 bolts (4,000 in Challenge Mode)",
+      "route": "[Step](step:14-mr-eye-clear-netherverse-segments-5)"
+    }
+  ]
+}

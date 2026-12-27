@@ -1,0 +1,113 @@
+{
+  "id": "gold-bolts",
+  "entries": [
+    {
+      "id": "gb-yerek-1",
+      "name": "Yerek: outpost ledge",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "planet": "Yerek",
+      "location": "Ledge on the Thugs-4-Less outpost path",
+      "needs": "First visit",
+      "route": "[Step](step:02-yerek-ruins-and-outpost-take-outpost-gold-bolts)"
+    },
+    {
+      "id": "gb-yerek-2",
+      "name": "Yerek: outpost grav target",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "planet": "Yerek",
+      "location": "Outpost path, up a grav stream after the turret clears the way",
+      "needs": "Grav Tether",
+      "route": "[Step](step:02-yerek-ruins-and-outpost-take-outpost-gold-bolts)"
+    },
+    {
+      "id": "gb-yerek-3",
+      "name": "Yerek: orphanage ramp",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "planet": "Yerek",
+      "location": "Playground ramp by the orphanage",
+      "needs": "Return with Hoverboots",
+      "route": "[Step](step:11-thram-vault-and-yerek-ramp-fly-yerek-take-orphanage)"
+    },
+    {
+      "id": "gb-kragg-gargathon-hunter",
+      "name": "Kragg: Gargathon Hunter prize",
+      "firstSeen": "07-kragg-silver-cup",
+      "planet": "Kragg",
+      "location": "[Gargathon Hunter](db:arena/arena-gargathon-hunter) first prize (Silver Cup)",
+      "needs": "Win the challenge",
+      "route": "[Step](step:07-kragg-silver-cup-beat-rabid-gargathon-scare)"
+    },
+    {
+      "id": "gb-kragg-doom-canyon",
+      "name": "Kragg: Doom Canyon prize",
+      "firstSeen": "09-kragg-gold-cup",
+      "planet": "Kragg",
+      "location": "[Doom Canyon](db:arena/arena-doom-canyon) first prize (Gold Cup)",
+      "needs": "Win the challenge",
+      "route": "[Step](step:09-kragg-gold-cup-win-doom-canyon-inside)"
+    },
+    {
+      "id": "gb-silox-1",
+      "name": "Silox: above the waterworks door",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "planet": "Silox",
+      "location": "Above the big white door before the waterworks; break two screens to show the grav targets",
+      "needs": "Grav Tether",
+      "route": "[Step](step:05-silox-relay-and-pumps-take-gold-bolt-above)"
+    },
+    {
+      "id": "gb-silox-2",
+      "name": "Silox: pump area",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "planet": "Silox",
+      "location": "North-east of the open pump area",
+      "needs": "Jetpack",
+      "route": "[Step](step:05-silox-relay-and-pumps-power-three-pumps-take)"
+    },
+    {
+      "id": "gb-silox-3",
+      "name": "Silox: pipeline crates",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "planet": "Silox",
+      "location": "Pipeline, behind armoured crates that only the turret breaks",
+      "needs": "Turret",
+      "route": "[Step](step:06-silox-sewers-and-neftin-break-armoured-crates-turret)"
+    },
+    {
+      "id": "gb-thram-1",
+      "name": "Thram: tower by the Smuggler's ship",
+      "firstSeen": "10-thram-fuel-station-and-islands",
+      "planet": "Thram",
+      "location": "Top of the tower by the Smuggler's ship",
+      "needs": "Jetpack fuel station",
+      "route": "[Step](step:10-thram-fuel-station-and-islands-jetpack-both-thram-gold)"
+    },
+    {
+      "id": "gb-thram-2",
+      "name": "Thram: giant root",
+      "firstSeen": "10-thram-fuel-station-and-islands",
+      "planet": "Thram",
+      "location": "Top of a giant arched root near the start",
+      "needs": "Jetpack fuel station",
+      "route": "[Step](step:10-thram-fuel-station-and-islands-jetpack-both-thram-gold)"
+    },
+    {
+      "id": "gb-igliak-1",
+      "name": "Igliak: city walkway",
+      "firstSeen": "13-igliak-city-and-ryno",
+      "planet": "Igliak",
+      "location": "City walkway reached by Swingshot",
+      "needs": "Swingshot",
+      "route": "[Step](step:13-igliak-city-and-ryno-take-both-city-gold)"
+    },
+    {
+      "id": "gb-igliak-2",
+      "name": "Igliak: north-east tower walkway",
+      "firstSeen": "13-igliak-city-and-ryno",
+      "planet": "Igliak",
+      "location": "Circular walkway of the far north-east tower: hoverboot ramps, then glide",
+      "needs": "Hoverboots",
+      "route": "[Step](step:13-igliak-city-and-ryno-take-both-city-gold)"
+    }
+  ]
+}

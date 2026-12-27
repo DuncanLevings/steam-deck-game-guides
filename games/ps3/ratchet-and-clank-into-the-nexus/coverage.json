@@ -1,4 +1,1574 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "t-the-pride-of-fastoon",
+      "name": "The Pride of Fastoon",
+      "desc": "Earn every other trophy (Platinum)",
+      "steps": [
+        "27-final-check-earn-pride-fastoon"
+      ]
+    },
+    {
+      "id": "t-leap-for-your-life",
+      "name": "Leap for Your Life",
+      "desc": "Grav-leap onto the Thug ship at the end of Nebulox Seven (Bronze)",
+      "steps": [
+        "01-nebulox-seven-grav-leap-onto-thug"
+      ]
+    },
+    {
+      "id": "t-sweet-justice",
+      "name": "Sweet Justice",
+      "desc": "Defeat Neftin Prog on Silox (Bronze)",
+      "steps": [
+        "06-silox-sewers-and-neftin-beat-neftin-scare-him"
+      ]
+    },
+    {
+      "id": "t-shaky-truce",
+      "name": "Shaky Truce",
+      "desc": "Reach Neftin's hideout on Thram and team up with him (Bronze)",
+      "steps": [
+        "08-thram-hoverboots-and-hideout-reach-neftins-hideout"
+      ]
+    },
+    {
+      "id": "t-cross-the-streams",
+      "name": "Cross the Streams",
+      "desc": "Defeat Mr. Eye, the Nether leader (Bronze)",
+      "steps": [
+        "14-mr-eye-beat-mr-eye"
+      ]
+    },
+    {
+      "id": "t-a-walk-in-the-park",
+      "name": "A Walk in the Park",
+      "desc": "Beat the game on Cadet or higher (Bronze)",
+      "steps": [
+        "14-mr-eye-beat-mr-eye"
+      ]
+    },
+    {
+      "id": "t-the-adventurer",
+      "name": "The Adventurer",
+      "desc": "Beat the game on Hero or higher (Silver)",
+      "steps": [
+        "14-mr-eye-beat-mr-eye"
+      ]
+    },
+    {
+      "id": "t-the-legend",
+      "name": "The Legend",
+      "desc": "Beat the game on Legend without ever lowering the difficulty (Gold)",
+      "steps": [
+        "14-mr-eye-beat-mr-eye"
+      ]
+    },
+    {
+      "id": "t-the-show-off",
+      "name": "The Show Off",
+      "desc": "Beat the game in Challenge Mode (Gold)",
+      "steps": [
+        "21-cm-mr-eye-beat-mr-eye-challenge"
+      ]
+    },
+    {
+      "id": "t-thug-life",
+      "name": "Thug Life",
+      "desc": "Win the Destructapalooza Bronze Cup (Bronze)",
+      "steps": [
+        "04-kragg-bronze-cup-beat-blazebot-scare-it"
+      ]
+    },
+    {
+      "id": "t-thug-rookie",
+      "name": "Thug Rookie",
+      "desc": "Win the Destructapalooza Silver Cup (Silver)",
+      "steps": [
+        "07-kragg-silver-cup-beat-rabid-gargathon-scare"
+      ]
+    },
+    {
+      "id": "t-thug-champion",
+      "name": "Thug Champion",
+      "desc": "Win the Destructapalooza Gold Cup (Gold)",
+      "steps": [
+        "09-kragg-gold-cup-beat-prog-bot-without"
+      ]
+    },
+    {
+      "id": "t-vault-cracker",
+      "name": "Vault Cracker",
+      "desc": "Open the vault on Thram with all six keys (Gold)",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-open-vault-free-plumber"
+      ]
+    },
+    {
+      "id": "t-in-case-of-zombies",
+      "name": "In Case of Zombies...",
+      "desc": "Buy all nine vendor weapons (Gold)",
+      "steps": [
+        "12-igliak-museum-buy-terachnoid-armour-netherbeast"
+      ]
+    },
+    {
+      "id": "t-armored-and-dangerous",
+      "name": "Armored and Dangerous",
+      "desc": "Buy the Thug, Terachnoid and Nether armour (Silver)",
+      "steps": [
+        "20-cm-igliak-buy-nether-armour"
+      ]
+    },
+    {
+      "id": "t-going-commando",
+      "name": "Going Commando",
+      "desc": "Raise one weapon to level 6 (Silver)",
+      "steps": [
+        "18-cm-thram-level-omniblaster-v6"
+      ]
+    },
+    {
+      "id": "t-up-your-arsenal",
+      "name": "Up Your Arsenal",
+      "desc": "Raise all 12 weapons, RYNO VII included, to level 6 (Gold)",
+      "steps": [
+        "26-cm-farm-4-optional-level-netherbeast-ryno"
+      ]
+    },
+    {
+      "id": "t-gold-rush",
+      "name": "Gold Rush",
+      "desc": "Collect all 12 gold bolts (Gold)",
+      "steps": [
+        "13-igliak-city-and-ryno-take-both-city-gold"
+      ]
+    },
+    {
+      "id": "t-greed",
+      "name": "Greed",
+      "desc": "Collect 1,000,000 bolts in total (Silver)",
+      "steps": [
+        "17-cm-kragg-and-silox-tick-greed-when-it"
+      ]
+    },
+    {
+      "id": "t-your-worst-nightmare",
+      "name": "Your Worst Nightmare",
+      "desc": "Scare every enemy type at least once with the Nightmare Box (Silver)",
+      "steps": [
+        "14-mr-eye-scare-mr-eye-nightmare"
+      ]
+    },
+    {
+      "id": "t-precious-metal",
+      "name": "Precious Metal",
+      "desc": "Collect 200 raritanium in total (Bronze)",
+      "steps": [
+        "16-cm-nebulox-and-yerek-tick-precious-metal-when"
+      ]
+    },
+    {
+      "id": "t-exterminator",
+      "name": "Exterminator",
+      "desc": "Win Pest Control using only the Omniwrench (Bronze)",
+      "steps": [
+        "04-kragg-bronze-cup-win-pest-control-only"
+      ]
+    },
+    {
+      "id": "t-into-the-nether-region",
+      "name": "Into the Nether Region",
+      "desc": "Finish all six Netherverse segments (Silver)",
+      "steps": [
+        "14-mr-eye-clear-netherverse-segments-5"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "gb-yerek-1",
+      "group": "Gold bolts",
+      "name": "Yerek: outpost ledge",
+      "desc": "First visit, Thugs-4-Less outpost path",
+      "steps": [
+        "02-yerek-ruins-and-outpost-take-outpost-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-yerek-2",
+      "group": "Gold bolts",
+      "name": "Yerek: outpost grav target",
+      "desc": "First visit; turret clears the way, Grav Tether up",
+      "steps": [
+        "02-yerek-ruins-and-outpost-take-outpost-gold-bolts"
+      ]
+    },
+    {
+      "id": "gb-yerek-3",
+      "group": "Gold bolts",
+      "name": "Yerek: orphanage ramp",
+      "desc": "Return with the Hoverboots",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-fly-yerek-take-orphanage"
+      ]
+    },
+    {
+      "id": "gb-kragg-gargathon-hunter",
+      "group": "Gold bolts",
+      "name": "Kragg: Gargathon Hunter prize",
+      "desc": "Silver Cup boss challenge",
+      "steps": [
+        "07-kragg-silver-cup-beat-rabid-gargathon-scare"
+      ]
+    },
+    {
+      "id": "gb-kragg-doom-canyon",
+      "group": "Gold bolts",
+      "name": "Kragg: Doom Canyon prize",
+      "desc": "Gold Cup hoverboot course",
+      "steps": [
+        "09-kragg-gold-cup-win-doom-canyon-inside"
+      ]
+    },
+    {
+      "id": "gb-silox-1",
+      "group": "Gold bolts",
+      "name": "Silox: above the waterworks door",
+      "desc": "Relay station route; grav targets",
+      "steps": [
+        "05-silox-relay-and-pumps-take-gold-bolt-above"
+      ]
+    },
+    {
+      "id": "gb-silox-2",
+      "group": "Gold bolts",
+      "name": "Silox: pump area",
+      "desc": "Open pump area; Jetpack",
+      "steps": [
+        "05-silox-relay-and-pumps-power-three-pumps-take"
+      ]
+    },
+    {
+      "id": "gb-silox-3",
+      "group": "Gold bolts",
+      "name": "Silox: pipeline crates",
+      "desc": "Armoured crates broken with the turret",
+      "steps": [
+        "06-silox-sewers-and-neftin-break-armoured-crates-turret"
+      ]
+    },
+    {
+      "id": "gb-thram-1",
+      "group": "Gold bolts",
+      "name": "Thram: tower by the Smuggler's ship",
+      "desc": "Needs jetpack fuel",
+      "steps": [
+        "10-thram-fuel-station-and-islands-jetpack-both-thram-gold"
+      ]
+    },
+    {
+      "id": "gb-thram-2",
+      "group": "Gold bolts",
+      "name": "Thram: giant root",
+      "desc": "Needs jetpack fuel",
+      "steps": [
+        "10-thram-fuel-station-and-islands-jetpack-both-thram-gold"
+      ]
+    },
+    {
+      "id": "gb-igliak-1",
+      "group": "Gold bolts",
+      "name": "Igliak: city walkway",
+      "desc": "Swingshot up to a walkway",
+      "steps": [
+        "13-igliak-city-and-ryno-take-both-city-gold"
+      ]
+    },
+    {
+      "id": "gb-igliak-2",
+      "group": "Gold bolts",
+      "name": "Igliak: north-east tower walkway",
+      "desc": "Hoverboot ramps and a glide",
+      "steps": [
+        "13-igliak-city-and-ryno-take-both-city-gold"
+      ]
+    },
+    {
+      "id": "rp-nebulox",
+      "group": "RYNO VII holo-plans",
+      "name": "Nebulox Seven",
+      "desc": "On the main path",
+      "steps": [
+        "01-nebulox-seven-pick-up-ryno-vii"
+      ]
+    },
+    {
+      "id": "rp-yerek",
+      "group": "RYNO VII holo-plans",
+      "name": "Yerek: Azeril Caverns",
+      "desc": "Top of the climb, timed grav stream",
+      "steps": [
+        "03-yerek-caverns-and-orphanage-ride-timed-grav-stream"
+      ]
+    },
+    {
+      "id": "rp-kragg",
+      "group": "RYNO VII holo-plans",
+      "name": "Kragg: Return of the Mangler prize",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-win-return-mangler-holo"
+      ]
+    },
+    {
+      "id": "rp-silox-1",
+      "group": "RYNO VII holo-plans",
+      "name": "Silox: train station",
+      "desc": "Behind the vendors",
+      "steps": [
+        "05-silox-relay-and-pumps-take-holo-plan-behind"
+      ]
+    },
+    {
+      "id": "rp-silox-2",
+      "group": "RYNO VII holo-plans",
+      "name": "Silox: sewer catwalk",
+      "desc": "Between two ceiling pipes; Jetpack",
+      "steps": [
+        "06-silox-sewers-and-neftin-jetpack-sewer-catwalk-holo"
+      ]
+    },
+    {
+      "id": "rp-thram-1",
+      "group": "RYNO VII holo-plans",
+      "name": "Thram: north-east island",
+      "desc": "Crevice under the plateaus; Jetpack",
+      "steps": [
+        "10-thram-fuel-station-and-islands-jetpack-both-island-holo"
+      ]
+    },
+    {
+      "id": "rp-thram-2",
+      "group": "RYNO VII holo-plans",
+      "name": "Thram: southern island",
+      "desc": "Under the roots; Jetpack",
+      "steps": [
+        "10-thram-fuel-station-and-islands-jetpack-both-island-holo"
+      ]
+    },
+    {
+      "id": "rp-igliak-1",
+      "group": "RYNO VII holo-plans",
+      "name": "Igliak: museum",
+      "desc": "From the troglosaur head to a balcony",
+      "steps": [
+        "12-igliak-museum-climb-troglosaur-museum-holo"
+      ]
+    },
+    {
+      "id": "rp-igliak-2",
+      "group": "RYNO VII holo-plans",
+      "name": "Igliak: city",
+      "desc": "Ovoid building by a hoverboot ramp",
+      "steps": [
+        "13-igliak-city-and-ryno-take-holo-plan-ovoid"
+      ]
+    },
+    {
+      "id": "sp-master-of-the-netherverse-alpha",
+      "group": "Skill points",
+      "name": "Master of the Netherverse - Alpha",
+      "desc": "Netherverse segment 1 with at most 5 gravity changes",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-master-of-the-netherverse-beta",
+      "group": "Skill points",
+      "name": "Master of the Netherverse - Beta",
+      "desc": "Netherverse segment 2 with at most 10 gravity changes",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-master-of-the-netherverse-gamma",
+      "group": "Skill points",
+      "name": "Master of the Netherverse - Gamma",
+      "desc": "Netherverse segment 3 with at most 6 gravity changes",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-master-of-the-netherverse-delta",
+      "group": "Skill points",
+      "name": "Master of the Netherverse - Delta",
+      "desc": "Netherverse segment 4 with at most 25 gravity changes",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segment-4-gravity"
+      ]
+    },
+    {
+      "id": "sp-master-of-the-netherverse-epsilon",
+      "group": "Skill points",
+      "name": "Master of the Netherverse - Epsilon",
+      "desc": "Netherverse segment 5 with at most 10 gravity changes",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-5-6"
+      ]
+    },
+    {
+      "id": "sp-master-of-the-netherverse-zeta",
+      "group": "Skill points",
+      "name": "Master of the Netherverse - Zeta",
+      "desc": "Netherverse segment 6 with at most 20 gravity changes",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-5-6"
+      ]
+    },
+    {
+      "id": "sp-clock-blockers-alpha",
+      "group": "Skill points",
+      "name": "Clock Blockers - Alpha",
+      "desc": "Netherverse segment 1 within 0:33",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-clock-blockers-beta",
+      "group": "Skill points",
+      "name": "Clock Blockers - Beta",
+      "desc": "Netherverse segment 2 within 0:42",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-clock-blockers-gamma",
+      "group": "Skill points",
+      "name": "Clock Blockers - Gamma",
+      "desc": "Netherverse segment 3 within 0:37",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-clock-blockers-delta",
+      "group": "Skill points",
+      "name": "Clock Blockers - Delta",
+      "desc": "Netherverse segment 4 within 1:25",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segment-4-gravity"
+      ]
+    },
+    {
+      "id": "sp-clock-blockers-epsilon",
+      "group": "Skill points",
+      "name": "Clock Blockers - Epsilon",
+      "desc": "Netherverse segment 5 within 1:18",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-5-6"
+      ]
+    },
+    {
+      "id": "sp-clock-blockers-zeta",
+      "group": "Skill points",
+      "name": "Clock Blockers - Zeta",
+      "desc": "Netherverse segment 6 within 1:13",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-5-6"
+      ]
+    },
+    {
+      "id": "sp-untouchable-robot-alpha",
+      "group": "Skill points",
+      "name": "Untouchable Robot - Alpha",
+      "desc": "Netherverse segment 1 without taking damage",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-untouchable-robot-beta",
+      "group": "Skill points",
+      "name": "Untouchable Robot - Beta",
+      "desc": "Netherverse segment 2 without taking damage",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-untouchable-robot-gamma",
+      "group": "Skill points",
+      "name": "Untouchable Robot - Gamma",
+      "desc": "Netherverse segment 3 without taking damage",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-1-3"
+      ]
+    },
+    {
+      "id": "sp-untouchable-robot-delta",
+      "group": "Skill points",
+      "name": "Untouchable Robot - Delta",
+      "desc": "Netherverse segment 4 without taking damage",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segment-4-gravity"
+      ]
+    },
+    {
+      "id": "sp-untouchable-robot-epsilon",
+      "group": "Skill points",
+      "name": "Untouchable Robot - Epsilon",
+      "desc": "Netherverse segment 5 without taking damage",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-5-6"
+      ]
+    },
+    {
+      "id": "sp-untouchable-robot-zeta",
+      "group": "Skill points",
+      "name": "Untouchable Robot - Zeta",
+      "desc": "Netherverse segment 6 without taking damage",
+      "steps": [
+        "23-cm-netherverse-skill-points-replay-segments-5-6"
+      ]
+    },
+    {
+      "id": "sp-assassin-of-leisure",
+      "group": "Skill points",
+      "name": "Assassin of Leisure",
+      "desc": "Defeat 25 enemies from inside a Grav Tether stream (Yerek)",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-kill-25-enemies-grav-stream"
+      ]
+    },
+    {
+      "id": "sp-drop-zone",
+      "group": "Skill points",
+      "name": "Drop Zone",
+      "desc": "Drop a tethered enemy by cutting its stream over a gap (Yerek)",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-kill-25-enemies-grav-stream"
+      ]
+    },
+    {
+      "id": "sp-party-crasher",
+      "group": "Skill points",
+      "name": "Party Crasher",
+      "desc": "Smash every table, chair and pot set in Yerek's first area",
+      "steps": [
+        "02-yerek-ruins-and-outpost-smash-table-chair-pot"
+      ]
+    },
+    {
+      "id": "sp-droppin-dropships",
+      "group": "Skill points",
+      "name": "Droppin' Dropships",
+      "desc": "Destroy a Thug dropship (Yerek, first visit)",
+      "steps": [
+        "02-yerek-ruins-and-outpost-destroy-dropship-outpost-turret"
+      ]
+    },
+    {
+      "id": "sp-knock-em-back",
+      "group": "Skill points",
+      "name": "Knock 'Em Back",
+      "desc": "Wrench 5 Blade Balls into the Mangler in Precision Shooter",
+      "steps": [
+        "09-kragg-gold-cup-win-precision-shooter-wrenching"
+      ]
+    },
+    {
+      "id": "sp-the-champion-of-doom-canyon",
+      "group": "Skill points",
+      "name": "The Champion of Doom Canyon",
+      "desc": "Finish Doom Canyon in under 60 seconds",
+      "steps": [
+        "09-kragg-gold-cup-win-doom-canyon-inside"
+      ]
+    },
+    {
+      "id": "sp-snowman-city",
+      "group": "Skill points",
+      "name": "Snowman City",
+      "desc": "Win Zero Hour Blitz using only the Winterizer",
+      "steps": [
+        "07-kragg-silver-cup-win-zero-hour-blitz"
+      ]
+    },
+    {
+      "id": "sp-vote-gumblebrick",
+      "group": "Skill points",
+      "name": "Vote Gumblebrick",
+      "desc": "Destroy both gold statues at the Silox jetpack area",
+      "steps": [
+        "05-silox-relay-and-pumps-destroy-both-gold-gumblebrick"
+      ]
+    },
+    {
+      "id": "sp-vandal",
+      "group": "Skill points",
+      "name": "Vandal",
+      "desc": "Break every breakable window on Silox before the Neftin fight",
+      "steps": [
+        "06-silox-sewers-and-neftin-finish-windows-before-neftin"
+      ]
+    },
+    {
+      "id": "sp-running-on-empty",
+      "group": "Skill points",
+      "name": "Running on Empty",
+      "desc": "Escape the Silox sewer without refuelling the jetpack",
+      "steps": [
+        "06-silox-sewers-and-neftin-escape-sewer-flood-without"
+      ]
+    },
+    {
+      "id": "sp-ramping-up",
+      "group": "Skill points",
+      "name": "Ramping up",
+      "desc": "Hoverboot off every ramp on Thram",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-use-hoverboot-ramp-thram"
+      ]
+    },
+    {
+      "id": "sp-jetpack-maverick",
+      "group": "Skill points",
+      "name": "Jetpack Maverick",
+      "desc": "Fly under 15 of Thram's root arches",
+      "steps": [
+        "10-thram-fuel-station-and-islands-fly-under-15-root"
+      ]
+    },
+    {
+      "id": "sp-eye-for-an-eye",
+      "group": "Skill points",
+      "name": "Eye for an Eye",
+      "desc": "Beat Mr. Eye using only the Netherbeast and Nether Blades",
+      "steps": [
+        "15-post-credits-clean-up-beat-mr-eye-only"
+      ]
+    },
+    {
+      "id": "sp-dead-like-disco",
+      "group": "Skill points",
+      "name": "Dead like Disco",
+      "desc": "Clear the Groovitron room in under 45 seconds",
+      "steps": [
+        "12-igliak-museum-clear-groovitron-room-inside"
+      ]
+    },
+    {
+      "id": "sp-glass-ball-buster",
+      "group": "Skill points",
+      "name": "Glass Ball Buster",
+      "desc": "Break every glass bulb on Igliak's trees",
+      "steps": [
+        "13-igliak-city-and-ryno-break-glass-bulb-trees"
+      ]
+    },
+    {
+      "id": "sp-dont-try-this-at-home",
+      "group": "Skill points",
+      "name": "Don't Try This at Home",
+      "desc": "Ride the Igliak freeway without a car hit",
+      "steps": [
+        "13-igliak-city-and-ryno-ride-freeway-without-car"
+      ]
+    },
+    {
+      "id": "sp-for-cronk-and-zephyr",
+      "group": "Skill points",
+      "name": "For Cronk and Zephyr",
+      "desc": "Beat Neftin Prog or the Prog Bot without taking damage",
+      "steps": [
+        "09-kragg-gold-cup-beat-prog-bot-without"
+      ]
+    },
+    {
+      "id": "sp-galactic-marksman",
+      "group": "Skill points",
+      "name": "Galactic Marksman",
+      "desc": "Kill 3 enemies with one Plasma Slayer shot",
+      "steps": [
+        "19-cm-platinum-cup-hit-3-enemies-one"
+      ]
+    },
+    {
+      "id": "sp-tis-the-season",
+      "group": "Skill points",
+      "name": "Tis the Season!",
+      "desc": "Have 10 Winterizer presents out at once",
+      "steps": [
+        "20-cm-igliak-open-deck-halls-catch"
+      ]
+    },
+    {
+      "id": "sp-death-defying",
+      "group": "Skill points",
+      "name": "Death Defying",
+      "desc": "Hover low over water with the jetpack for 10 seconds",
+      "steps": [
+        "05-silox-relay-and-pumps-hover-low-over-water"
+      ]
+    },
+    {
+      "id": "sp-keep-on-moving",
+      "group": "Skill points",
+      "name": "Keep on Moving",
+      "desc": "Use every move once, hoverboot ramp jump included",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-use-eight-moves-including"
+      ]
+    },
+    {
+      "id": "sp-voltanoid-ninja",
+      "group": "Skill points",
+      "name": "Voltanoid Ninja",
+      "desc": "Kill the Voltanoid or the Blazebot with the wrench only",
+      "steps": [
+        "03-yerek-caverns-and-orphanage-beat-voltanoid-only-wrench"
+      ]
+    },
+    {
+      "id": "w-omniblaster",
+      "group": "Weapons",
+      "name": "Omniblaster",
+      "desc": "Starting weapon",
+      "steps": [
+        "01-nebulox-seven-take-omniblaster-fusion-grenade"
+      ]
+    },
+    {
+      "id": "w-fusion-grenade",
+      "group": "Weapons",
+      "name": "Fusion Grenade",
+      "desc": "Given on Nebulox Seven",
+      "steps": [
+        "01-nebulox-seven-restore-power-stop-thugs"
+      ]
+    },
+    {
+      "id": "w-temporal-repulsor",
+      "group": "Weapons",
+      "name": "Temporal Repulsor",
+      "desc": "Yerek, 10,000 bolts",
+      "steps": [
+        "02-yerek-ruins-and-outpost-buy-nightmare-box-meero"
+      ]
+    },
+    {
+      "id": "w-nightmare-box",
+      "group": "Weapons",
+      "name": "Nightmare Box",
+      "desc": "Yerek, 15,000 bolts",
+      "steps": [
+        "02-yerek-ruins-and-outpost-buy-nightmare-box-meero"
+      ]
+    },
+    {
+      "id": "w-winterizer",
+      "group": "Weapons",
+      "name": "Winterizer",
+      "desc": "Kragg, 30,000 bolts",
+      "steps": [
+        "07-kragg-silver-cup-buy-winterizer-mr-zurkon"
+      ]
+    },
+    {
+      "id": "w-mr-zurkon",
+      "group": "Weapons",
+      "name": "Mr. Zurkon",
+      "desc": "Kragg, 20,000 bolts",
+      "steps": [
+        "07-kragg-silver-cup-buy-winterizer-mr-zurkon"
+      ]
+    },
+    {
+      "id": "w-plasma-striker",
+      "group": "Weapons",
+      "name": "Plasma Striker",
+      "desc": "Silox, 45,000 bolts",
+      "steps": [
+        "06-silox-sewers-and-neftin-buy-plasma-striker"
+      ]
+    },
+    {
+      "id": "w-nether-blades",
+      "group": "Weapons",
+      "name": "Nether Blades",
+      "desc": "Silox, 16,000 bolts",
+      "steps": [
+        "05-silox-relay-and-pumps-buy-nether-blades"
+      ]
+    },
+    {
+      "id": "w-vortex-grenade",
+      "group": "Weapons",
+      "name": "Vortex Grenade",
+      "desc": "Thram, 75,000 bolts",
+      "steps": [
+        "10-thram-fuel-station-and-islands-buy-vortex-grenade-warmonger"
+      ]
+    },
+    {
+      "id": "w-warmonger",
+      "group": "Weapons",
+      "name": "Warmonger",
+      "desc": "Thram, 70,000 bolts",
+      "steps": [
+        "10-thram-fuel-station-and-islands-buy-vortex-grenade-warmonger"
+      ]
+    },
+    {
+      "id": "w-netherbeast",
+      "group": "Weapons",
+      "name": "Netherbeast",
+      "desc": "Igliak, 85,000 bolts",
+      "steps": [
+        "12-igliak-museum-buy-terachnoid-armour-netherbeast"
+      ]
+    },
+    {
+      "id": "w-ryno-vii",
+      "group": "Weapons",
+      "name": "RYNO VII",
+      "desc": "Built by the Plumber from the 9 holo-plans",
+      "steps": [
+        "13-igliak-city-and-ryno-take-teleporter-ship-have"
+      ]
+    },
+    {
+      "id": "omega-omniblaster",
+      "group": "Omega weapons",
+      "name": "Omega Omniblaster",
+      "desc": "Challenge Mode, weapon at level 3: 40,000 bolts and 1 gold bolt",
+      "steps": [
+        "16-cm-nebulox-and-yerek-buy-omega-omniblaster-omega"
+      ]
+    },
+    {
+      "id": "omega-fusion-grenade",
+      "group": "Omega weapons",
+      "name": "Omega Fusion Grenade",
+      "desc": "Challenge Mode, weapon at level 3: 50,000 bolts and 1 gold bolt",
+      "steps": [
+        "16-cm-nebulox-and-yerek-buy-omega-omniblaster-omega"
+      ]
+    },
+    {
+      "id": "omega-temporal-repulsor",
+      "group": "Omega weapons",
+      "name": "Omega Temporal Repulsor",
+      "desc": "Challenge Mode, weapon at level 3: 60,000 bolts and 1 gold bolt",
+      "steps": [
+        "17-cm-kragg-and-silox-buy-omega-temporal-repulsor"
+      ]
+    },
+    {
+      "id": "omega-nightmare-box",
+      "group": "Omega weapons",
+      "name": "Omega Nightmare Box",
+      "desc": "Challenge Mode, weapon at level 3: 90,000 bolts and 1 gold bolt",
+      "steps": [
+        "17-cm-kragg-and-silox-buy-omega-temporal-repulsor"
+      ]
+    },
+    {
+      "id": "omega-winterizer",
+      "group": "Omega weapons",
+      "name": "Omega Winterizer",
+      "desc": "Challenge Mode, weapon at level 3: 180,000 bolts and 1 gold bolt",
+      "steps": [
+        "22-cm-farm-1-optional-buy-omega-winterizer"
+      ]
+    },
+    {
+      "id": "omega-mr-zurkon",
+      "group": "Omega weapons",
+      "name": "Omega Mr. Zurkon",
+      "desc": "Challenge Mode, weapon at level 3: 150,000 bolts and 1 gold bolt",
+      "steps": [
+        "18-cm-thram-buy-omega-nether-blades"
+      ]
+    },
+    {
+      "id": "omega-plasma-striker",
+      "group": "Omega weapons",
+      "name": "Omega Plasma Striker",
+      "desc": "Challenge Mode, weapon at level 3: 300,000 bolts and 1 gold bolt",
+      "steps": [
+        "22-cm-farm-1-optional-buy-omega-winterizer"
+      ]
+    },
+    {
+      "id": "omega-nether-blades",
+      "group": "Omega weapons",
+      "name": "Omega Nether Blades",
+      "desc": "Challenge Mode, weapon at level 3: 120,000 bolts and 1 gold bolt",
+      "steps": [
+        "18-cm-thram-buy-omega-nether-blades"
+      ]
+    },
+    {
+      "id": "omega-vortex-grenade",
+      "group": "Omega weapons",
+      "name": "Omega Vortex Grenade",
+      "desc": "Challenge Mode, weapon at level 3: 420,000 bolts and 1 gold bolt",
+      "steps": [
+        "24-cm-farm-2-optional-buy-omega-warmonger"
+      ]
+    },
+    {
+      "id": "omega-warmonger",
+      "group": "Omega weapons",
+      "name": "Omega Warmonger",
+      "desc": "Challenge Mode, weapon at level 3: 360,000 bolts and 1 gold bolt",
+      "steps": [
+        "24-cm-farm-2-optional-buy-omega-warmonger"
+      ]
+    },
+    {
+      "id": "omega-netherbeast",
+      "group": "Omega weapons",
+      "name": "Omega Netherbeast",
+      "desc": "Challenge Mode, weapon at level 3: 480,000 bolts and 1 gold bolt",
+      "steps": [
+        "25-cm-farm-3-optional-buy-omega-netherbeast"
+      ]
+    },
+    {
+      "id": "omega-ryno-vii",
+      "group": "Omega weapons",
+      "name": "Omega RYNO VII",
+      "desc": "Challenge Mode, weapon at level 3: 1,000,000 bolts and 1 gold bolt",
+      "steps": [
+        "26-cm-farm-4-optional-buy-omega-ryno"
+      ]
+    },
+    {
+      "id": "v6-omniblaster",
+      "group": "Weapons at level 6",
+      "name": "Omniblaster at level 6",
+      "desc": "",
+      "steps": [
+        "18-cm-thram-level-omniblaster-v6"
+      ]
+    },
+    {
+      "id": "v6-fusion-grenade",
+      "group": "Weapons at level 6",
+      "name": "Fusion Grenade at level 6",
+      "desc": "",
+      "steps": [
+        "22-cm-farm-1-optional-level-fusion-grenade"
+      ]
+    },
+    {
+      "id": "v6-temporal-repulsor",
+      "group": "Weapons at level 6",
+      "name": "Temporal Repulsor at level 6",
+      "desc": "",
+      "steps": [
+        "22-cm-farm-1-optional-level-fusion-grenade"
+      ]
+    },
+    {
+      "id": "v6-nightmare-box",
+      "group": "Weapons at level 6",
+      "name": "Nightmare Box at level 6",
+      "desc": "",
+      "steps": [
+        "22-cm-farm-1-optional-level-fusion-grenade"
+      ]
+    },
+    {
+      "id": "v6-winterizer",
+      "group": "Weapons at level 6",
+      "name": "Winterizer at level 6",
+      "desc": "",
+      "steps": [
+        "24-cm-farm-2-optional-level-nether-blades"
+      ]
+    },
+    {
+      "id": "v6-mr-zurkon",
+      "group": "Weapons at level 6",
+      "name": "Mr. Zurkon at level 6",
+      "desc": "",
+      "steps": [
+        "24-cm-farm-2-optional-level-nether-blades"
+      ]
+    },
+    {
+      "id": "v6-plasma-striker",
+      "group": "Weapons at level 6",
+      "name": "Plasma Striker at level 6",
+      "desc": "",
+      "steps": [
+        "25-cm-farm-3-optional-level-plasma-striker"
+      ]
+    },
+    {
+      "id": "v6-nether-blades",
+      "group": "Weapons at level 6",
+      "name": "Nether Blades at level 6",
+      "desc": "",
+      "steps": [
+        "24-cm-farm-2-optional-level-nether-blades"
+      ]
+    },
+    {
+      "id": "v6-vortex-grenade",
+      "group": "Weapons at level 6",
+      "name": "Vortex Grenade at level 6",
+      "desc": "",
+      "steps": [
+        "25-cm-farm-3-optional-level-plasma-striker"
+      ]
+    },
+    {
+      "id": "v6-warmonger",
+      "group": "Weapons at level 6",
+      "name": "Warmonger at level 6",
+      "desc": "",
+      "steps": [
+        "25-cm-farm-3-optional-level-plasma-striker"
+      ]
+    },
+    {
+      "id": "v6-netherbeast",
+      "group": "Weapons at level 6",
+      "name": "Netherbeast at level 6",
+      "desc": "",
+      "steps": [
+        "26-cm-farm-4-optional-level-netherbeast-ryno"
+      ]
+    },
+    {
+      "id": "v6-ryno-vii",
+      "group": "Weapons at level 6",
+      "name": "RYNO VII at level 6",
+      "desc": "",
+      "steps": [
+        "26-cm-farm-4-optional-level-netherbeast-ryno"
+      ]
+    },
+    {
+      "id": "grid-omniblaster",
+      "group": "Raritanium upgrades",
+      "name": "Omniblaster: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "22-cm-farm-1-optional-fill-omniblaster-fusion"
+      ]
+    },
+    {
+      "id": "grid-fusion-grenade",
+      "group": "Raritanium upgrades",
+      "name": "Fusion Grenade: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "22-cm-farm-1-optional-fill-omniblaster-fusion"
+      ]
+    },
+    {
+      "id": "grid-temporal-repulsor",
+      "group": "Raritanium upgrades",
+      "name": "Temporal Repulsor: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "22-cm-farm-1-optional-fill-omniblaster-fusion"
+      ]
+    },
+    {
+      "id": "grid-nightmare-box",
+      "group": "Raritanium upgrades",
+      "name": "Nightmare Box: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "22-cm-farm-1-optional-fill-omniblaster-fusion"
+      ]
+    },
+    {
+      "id": "grid-winterizer",
+      "group": "Raritanium upgrades",
+      "name": "Winterizer: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "24-cm-farm-2-optional-fill-nether-blades"
+      ]
+    },
+    {
+      "id": "grid-mr-zurkon",
+      "group": "Raritanium upgrades",
+      "name": "Mr. Zurkon: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "24-cm-farm-2-optional-fill-nether-blades"
+      ]
+    },
+    {
+      "id": "grid-plasma-striker",
+      "group": "Raritanium upgrades",
+      "name": "Plasma Striker: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "25-cm-farm-3-optional-fill-plasma-striker"
+      ]
+    },
+    {
+      "id": "grid-nether-blades",
+      "group": "Raritanium upgrades",
+      "name": "Nether Blades: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "24-cm-farm-2-optional-fill-nether-blades"
+      ]
+    },
+    {
+      "id": "grid-vortex-grenade",
+      "group": "Raritanium upgrades",
+      "name": "Vortex Grenade: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "25-cm-farm-3-optional-fill-plasma-striker"
+      ]
+    },
+    {
+      "id": "grid-warmonger",
+      "group": "Raritanium upgrades",
+      "name": "Warmonger: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "25-cm-farm-3-optional-fill-plasma-striker"
+      ]
+    },
+    {
+      "id": "grid-netherbeast",
+      "group": "Raritanium upgrades",
+      "name": "Netherbeast: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "26-cm-farm-4-optional-fill-netherbeast-ryno"
+      ]
+    },
+    {
+      "id": "grid-ryno-vii",
+      "group": "Raritanium upgrades",
+      "name": "RYNO VII: every upgrade cell",
+      "desc": "Strongest state",
+      "steps": [
+        "26-cm-farm-4-optional-fill-netherbeast-ryno"
+      ]
+    },
+    {
+      "id": "armor-thug",
+      "group": "Armour",
+      "name": "Thug Armor",
+      "desc": "Kragg, 10,000 bolts; 20% less damage",
+      "steps": [
+        "04-kragg-bronze-cup-buy-thug-armour"
+      ]
+    },
+    {
+      "id": "armor-terachnoid",
+      "group": "Armour",
+      "name": "Terachnoid Armor",
+      "desc": "Igliak, 70,000 bolts; 35% less damage",
+      "steps": [
+        "12-igliak-museum-buy-terachnoid-armour-netherbeast"
+      ]
+    },
+    {
+      "id": "armor-nether",
+      "group": "Armour",
+      "name": "Nether Armor",
+      "desc": "Challenge Mode, 1,500,000 bolts; 50% less damage",
+      "steps": [
+        "20-cm-igliak-buy-nether-armour"
+      ]
+    },
+    {
+      "id": "armor-volcanox",
+      "group": "Armour",
+      "name": "Volcanox Armor",
+      "desc": "Pre-order bonus",
+      "excluded": "Pre-order code item; it cannot be bought or earned in the game"
+    },
+    {
+      "id": "arena-introductory-beating",
+      "group": "Destructapalooza",
+      "name": "Introductory Beating",
+      "desc": "Bronze Cup",
+      "steps": [
+        "04-kragg-bronze-cup-win-introductory-beating-mangled"
+      ]
+    },
+    {
+      "id": "arena-mangled",
+      "group": "Destructapalooza",
+      "name": "Mangled",
+      "desc": "Bronze Cup",
+      "steps": [
+        "04-kragg-bronze-cup-win-introductory-beating-mangled"
+      ]
+    },
+    {
+      "id": "arena-pest-control",
+      "group": "Destructapalooza",
+      "name": "Pest Control",
+      "desc": "Bronze Cup",
+      "steps": [
+        "04-kragg-bronze-cup-win-pest-control-only"
+      ]
+    },
+    {
+      "id": "arena-blazebot-battle",
+      "group": "Destructapalooza",
+      "name": "Blazebot Battle",
+      "desc": "Bronze Cup",
+      "steps": [
+        "04-kragg-bronze-cup-beat-blazebot-scare-it"
+      ]
+    },
+    {
+      "id": "arena-to-the-skies",
+      "group": "Destructapalooza",
+      "name": "To the Skies",
+      "desc": "Silver Cup",
+      "steps": [
+        "07-kragg-silver-cup-win-skies-put-through"
+      ]
+    },
+    {
+      "id": "arena-put-through-the-grinder",
+      "group": "Destructapalooza",
+      "name": "Put through the Grinder",
+      "desc": "Silver Cup",
+      "steps": [
+        "07-kragg-silver-cup-win-skies-put-through"
+      ]
+    },
+    {
+      "id": "arena-like-a-flying-lombax",
+      "group": "Destructapalooza",
+      "name": "Like a Flying Lombax",
+      "desc": "Silver Cup",
+      "steps": [
+        "07-kragg-silver-cup-win-skies-put-through"
+      ]
+    },
+    {
+      "id": "arena-zero-hour-blitz",
+      "group": "Destructapalooza",
+      "name": "Zero Hour Blitz",
+      "desc": "Silver Cup",
+      "steps": [
+        "07-kragg-silver-cup-win-zero-hour-blitz"
+      ]
+    },
+    {
+      "id": "arena-gargathon-hunter",
+      "group": "Destructapalooza",
+      "name": "Gargathon Hunter",
+      "desc": "Silver Cup",
+      "steps": [
+        "07-kragg-silver-cup-beat-rabid-gargathon-scare"
+      ]
+    },
+    {
+      "id": "arena-doom-canyon",
+      "group": "Destructapalooza",
+      "name": "Doom Canyon",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-win-doom-canyon-inside"
+      ]
+    },
+    {
+      "id": "arena-precision-shooter",
+      "group": "Destructapalooza",
+      "name": "Precision Shooter",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-win-precision-shooter-wrenching"
+      ]
+    },
+    {
+      "id": "arena-revenge-of-the-thugs",
+      "group": "Destructapalooza",
+      "name": "Revenge of the Thugs",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-win-revenge-thugs-wrench"
+      ]
+    },
+    {
+      "id": "arena-wrench-o-rama",
+      "group": "Destructapalooza",
+      "name": "Wrench-o-Rama",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-win-revenge-thugs-wrench"
+      ]
+    },
+    {
+      "id": "arena-return-of-the-mangler",
+      "group": "Destructapalooza",
+      "name": "Return of the Mangler",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-win-return-mangler-holo"
+      ]
+    },
+    {
+      "id": "arena-the-bigger-they-are",
+      "group": "Destructapalooza",
+      "name": "The Bigger They Are",
+      "desc": "Gold Cup",
+      "steps": [
+        "09-kragg-gold-cup-beat-prog-bot-without"
+      ]
+    },
+    {
+      "id": "arena-lightning-rounds",
+      "group": "Destructapalooza",
+      "name": "Lightning Rounds",
+      "desc": "Platinum Cup (Challenge Mode)",
+      "steps": [
+        "19-cm-platinum-cup-win-lightning-rounds-cracking"
+      ]
+    },
+    {
+      "id": "arena-stay-frosty",
+      "group": "Destructapalooza",
+      "name": "Stay Frosty",
+      "desc": "Platinum Cup (Challenge Mode)",
+      "steps": [
+        "19-cm-platinum-cup-win-stay-frosty-kill"
+      ]
+    },
+    {
+      "id": "arena-cracking-time",
+      "group": "Destructapalooza",
+      "name": "Cracking Time",
+      "desc": "Platinum Cup (Challenge Mode)",
+      "steps": [
+        "19-cm-platinum-cup-win-lightning-rounds-cracking"
+      ]
+    },
+    {
+      "id": "arena-kill-shot",
+      "group": "Destructapalooza",
+      "name": "Kill Shot",
+      "desc": "Platinum Cup (Challenge Mode)",
+      "steps": [
+        "19-cm-platinum-cup-win-stay-frosty-kill"
+      ]
+    },
+    {
+      "id": "arena-iron-lombax",
+      "group": "Destructapalooza",
+      "name": "Iron Lombax",
+      "desc": "Platinum Cup (Challenge Mode)",
+      "steps": [
+        "19-cm-platinum-cup-win-iron-lombax"
+      ]
+    },
+    {
+      "id": "cup-bronze",
+      "group": "Destructapalooza",
+      "name": "Bronze Cup won",
+      "desc": "",
+      "steps": [
+        "04-kragg-bronze-cup-beat-blazebot-scare-it"
+      ]
+    },
+    {
+      "id": "cup-silver",
+      "group": "Destructapalooza",
+      "name": "Silver Cup won",
+      "desc": "",
+      "steps": [
+        "07-kragg-silver-cup-beat-rabid-gargathon-scare"
+      ]
+    },
+    {
+      "id": "cup-gold",
+      "group": "Destructapalooza",
+      "name": "Gold Cup won",
+      "desc": "",
+      "steps": [
+        "09-kragg-gold-cup-beat-prog-bot-without"
+      ]
+    },
+    {
+      "id": "cup-platinum",
+      "group": "Destructapalooza",
+      "name": "Platinum Cup won",
+      "desc": "Challenge Mode only",
+      "steps": [
+        "19-cm-platinum-cup-win-iron-lombax"
+      ]
+    },
+    {
+      "id": "nv-1",
+      "group": "Netherverse",
+      "name": "Segment 1: Introduction",
+      "desc": "Yerek",
+      "steps": [
+        "03-yerek-caverns-and-orphanage-take-rift-cracker-clear"
+      ]
+    },
+    {
+      "id": "nv-2",
+      "group": "Netherverse",
+      "name": "Segment 2: Path to the Orphanage",
+      "desc": "Yerek",
+      "steps": [
+        "03-yerek-caverns-and-orphanage-take-rift-cracker-clear"
+      ]
+    },
+    {
+      "id": "nv-3",
+      "group": "Netherverse",
+      "name": "Segment 3: The Caves to Vendra",
+      "desc": "Yerek",
+      "steps": [
+        "03-yerek-caverns-and-orphanage-find-vendra-neftin-clear"
+      ]
+    },
+    {
+      "id": "nv-4",
+      "group": "Netherverse",
+      "name": "Segment 4: SkyTrain Station",
+      "desc": "Silox",
+      "steps": [
+        "06-silox-sewers-and-neftin-clear-netherverse-segment-4"
+      ]
+    },
+    {
+      "id": "nv-5",
+      "group": "Netherverse",
+      "name": "Segment 5: Saving Vendra Part I",
+      "desc": "Igliak, during Mr. Eye",
+      "steps": [
+        "14-mr-eye-clear-netherverse-segments-5"
+      ]
+    },
+    {
+      "id": "nv-6",
+      "group": "Netherverse",
+      "name": "Segment 6: Saving Vendra Part II",
+      "desc": "Igliak, during Mr. Eye",
+      "steps": [
+        "14-mr-eye-clear-netherverse-segments-5"
+      ]
+    },
+    {
+      "id": "vault-key-1",
+      "group": "Thram",
+      "name": "Vault key 1",
+      "desc": "Two lie in the open; three come from satellites",
+      "steps": [
+        "08-thram-hoverboots-and-hideout-ride-hoverboot-ramps-battery"
+      ]
+    },
+    {
+      "id": "vault-key-2",
+      "group": "Thram",
+      "name": "Vault key 2",
+      "desc": "Two lie in the open; three come from satellites",
+      "steps": [
+        "10-thram-fuel-station-and-islands-pick-up-two-vault"
+      ]
+    },
+    {
+      "id": "vault-key-3",
+      "group": "Thram",
+      "name": "Vault key 3",
+      "desc": "Two lie in the open; three come from satellites",
+      "steps": [
+        "10-thram-fuel-station-and-islands-pick-up-two-vault"
+      ]
+    },
+    {
+      "id": "vault-key-4",
+      "group": "Thram",
+      "name": "Vault key 4",
+      "desc": "Two lie in the open; three come from satellites",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-raise-remaining-satellites-their"
+      ]
+    },
+    {
+      "id": "vault-key-5",
+      "group": "Thram",
+      "name": "Vault key 5",
+      "desc": "Two lie in the open; three come from satellites",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-raise-remaining-satellites-their"
+      ]
+    },
+    {
+      "id": "vault-key-6",
+      "group": "Thram",
+      "name": "Vault key 6",
+      "desc": "The Smuggler's, for all 100 horns",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-trade-100-horns-last"
+      ]
+    },
+    {
+      "id": "horns-10",
+      "group": "Thram",
+      "name": "10 horns: Hoverboots",
+      "desc": "Smuggler trade",
+      "steps": [
+        "08-thram-hoverboots-and-hideout-collect-10-horns-trade"
+      ]
+    },
+    {
+      "id": "horns-40",
+      "group": "Thram",
+      "name": "40 horns: jetpack fuel station",
+      "desc": "Smuggler trade, 30 more",
+      "steps": [
+        "10-thram-fuel-station-and-islands-collect-horns-40-restore"
+      ]
+    },
+    {
+      "id": "horns-100",
+      "group": "Thram",
+      "name": "All 100 horns traded",
+      "desc": "20 gargathons and 40 fossils",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-trade-100-horns-last"
+      ]
+    },
+    {
+      "id": "smugglers-parrot",
+      "group": "Thram",
+      "name": "Smuggler's parrot",
+      "desc": "5,000 bolts",
+      "steps": [
+        "11-thram-vault-and-yerek-ramp-find-smugglers-parrot"
+      ]
+    },
+    {
+      "id": "hero-level-20",
+      "group": "Hero",
+      "name": "Hero level 20",
+      "desc": "200 maximum health",
+      "steps": [
+        "26-cm-farm-4-optional-reach-hero-level"
+      ]
+    }
+  ]
 }

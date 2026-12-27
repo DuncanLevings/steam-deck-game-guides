@@ -1,0 +1,86 @@
+{
+  "id": "holo-plans",
+  "entries": [
+    {
+      "id": "rp-nebulox",
+      "name": "Nebulox Seven",
+      "firstSeen": "01-nebulox-seven",
+      "planet": "Nebulox Seven",
+      "location": "On the main path before the airlock",
+      "needs": "Nothing",
+      "route": "[Step](step:01-nebulox-seven-pick-up-ryno-vii)"
+    },
+    {
+      "id": "rp-yerek",
+      "name": "Yerek: Azeril Caverns",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "planet": "Yerek",
+      "location": "Azeril Caverns, top of the platform climb, through a timed grav stream",
+      "needs": "Grav Tether",
+      "route": "[Step](step:03-yerek-caverns-and-orphanage-ride-timed-grav-stream)"
+    },
+    {
+      "id": "rp-kragg",
+      "name": "Kragg: Return of the Mangler prize",
+      "firstSeen": "09-kragg-gold-cup",
+      "planet": "Kragg",
+      "location": "[Return of the Mangler](db:arena/arena-return-of-the-mangler) first prize (Gold Cup)",
+      "needs": "Win the challenge",
+      "route": "[Step](step:09-kragg-gold-cup-win-return-mangler-holo)"
+    },
+    {
+      "id": "rp-silox-1",
+      "name": "Silox: train station",
+      "firstSeen": "05-silox-relay-and-pumps",
+      "planet": "Silox",
+      "location": "Train station, behind the vendors",
+      "needs": "Nothing",
+      "route": "[Step](step:05-silox-relay-and-pumps-take-holo-plan-behind)"
+    },
+    {
+      "id": "rp-silox-2",
+      "name": "Silox: sewer catwalk",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "planet": "Silox",
+      "location": "Sewer escape, catwalk between two ceiling pipes",
+      "needs": "Jetpack",
+      "route": "[Step](step:06-silox-sewers-and-neftin-jetpack-sewer-catwalk-holo)"
+    },
+    {
+      "id": "rp-thram-1",
+      "name": "Thram: north-east island",
+      "firstSeen": "10-thram-fuel-station-and-islands",
+      "planet": "Thram",
+      "location": "North-east island, crevice under the plateaus",
+      "needs": "Jetpack",
+      "route": "[Step](step:10-thram-fuel-station-and-islands-jetpack-both-island-holo)"
+    },
+    {
+      "id": "rp-thram-2",
+      "name": "Thram: southern island",
+      "firstSeen": "10-thram-fuel-station-and-islands",
+      "planet": "Thram",
+      "location": "Far southern island, under the roots",
+      "needs": "Jetpack",
+      "route": "[Step](step:10-thram-fuel-station-and-islands-jetpack-both-island-holo)"
+    },
+    {
+      "id": "rp-igliak-1",
+      "name": "Igliak: museum",
+      "firstSeen": "12-igliak-museum",
+      "planet": "Igliak",
+      "location": "Museum: from the troglosaur's head to a balcony",
+      "needs": "Nothing extra",
+      "route": "[Step](step:12-igliak-museum-climb-troglosaur-museum-holo)"
+    },
+    {
+      "id": "rp-igliak-2",
+      "name": "Igliak: city",
+      "firstSeen": "13-igliak-city-and-ryno",
+      "planet": "Igliak",
+      "location": "City: egg-shaped building to the right of a hoverboot ramp",
+      "needs": "Hoverboots",
+      "route": "[Step](step:13-igliak-city-and-ryno-take-holo-plan-ovoid)"
+    }
+  ]
+}

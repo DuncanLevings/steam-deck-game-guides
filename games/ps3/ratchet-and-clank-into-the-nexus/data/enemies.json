@@ -1,0 +1,161 @@
+{
+  "id": "enemies",
+  "entries": [
+    {
+      "id": "thug-shooter",
+      "name": "Thug Shooter",
+      "firstSeen": "01-nebulox-seven",
+      "nightmare": "Counts",
+      "where": "Nebulox Seven onwards; Yerek, Kragg, Silox, Igliak",
+      "hp": "3 / 5 / 9",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "thug-brawler",
+      "name": "Thug Brawler",
+      "firstSeen": "01-nebulox-seven",
+      "nightmare": "Counts",
+      "where": "Nebulox Seven onwards; Yerek, Kragg, Silox, Igliak",
+      "hp": "4 / 6 / 8",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "blade-ball",
+      "name": "Blade Ball",
+      "firstSeen": "01-nebulox-seven",
+      "nightmare": "Counts",
+      "where": "Nebulox Seven, Yerek, Kragg, Igliak",
+      "hp": "0.45 / 0.45",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "thug-grenadier",
+      "name": "Thug Grenadier",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "nightmare": "Counts",
+      "where": "Yerek and Silox",
+      "hp": "12 / 20",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "creepy-crawler",
+      "name": "Creepy Crawler",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "nightmare": "Counts",
+      "where": "Serathoids: Yerek, Silox, Thram; Kragg arena waves",
+      "hp": "0.45 / 0.45",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "shadow-shooter",
+      "name": "Shadow Shooter",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "nightmare": "Counts",
+      "where": "Ranged, boomerang-throwing Netherbeasts: the Yerek escape, Silox, Igliak",
+      "hp": "12 / 18",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "nether-wraith",
+      "name": "Nether Wraith",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "nightmare": "Counts",
+      "where": "The Netherbrutes: Silox (jetpack area, then the way back after Neftin), Igliak museum and gift shop",
+      "hp": "54 / 96",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "voltanoid",
+      "name": "Voltanoid",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "nightmare": "Counts",
+      "where": "Yerek boss; again as the Bronze Cup Blazebot",
+      "hp": "60 / 200",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "neftin-prog",
+      "name": "Neftin Prog",
+      "firstSeen": "06-silox-sewers-and-neftin",
+      "nightmare": "Counts",
+      "where": "Silox boss; the Gold Cup Prog Bot is the same class",
+      "hp": "400 / 450",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "winged-demon",
+      "name": "Winged Demon (gargathon)",
+      "firstSeen": "07-kragg-silver-cup",
+      "nightmare": "Counts",
+      "where": "Silver Cup rabid gargathon; Thram gargathons",
+      "hp": "105 / 250",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "sinister-sapper",
+      "name": "Sinister Sapper",
+      "firstSeen": "08-thram-hoverboots-and-hideout",
+      "nightmare": "Counts",
+      "where": "The bursting blekkos (burrowing, exploding): Thram",
+      "hp": "5",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "mr-eye",
+      "name": "Mr. Eye",
+      "firstSeen": "14-mr-eye",
+      "nightmare": "Counts",
+      "where": "Final boss on Igliak (one fight per run)",
+      "hp": "2,200",
+      "route": "[Step](step:14-mr-eye-scare-mr-eye-nightmare)"
+    },
+    {
+      "id": "thug-fighter",
+      "name": "Thug Fighter",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "nightmare": "Does not count",
+      "where": "Thug ranks",
+      "hp": "175"
+    },
+    {
+      "id": "crawler-egg",
+      "name": "Crawler Egg",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "nightmare": "Does not count",
+      "where": "Nests",
+      "hp": "5"
+    },
+    {
+      "id": "rift-swarmer",
+      "name": "Rift Swarmer",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "nightmare": "Does not count",
+      "where": "Nether swarms",
+      "hp": "1"
+    },
+    {
+      "id": "wasp-minion",
+      "name": "Wasp Minion",
+      "firstSeen": "02-yerek-ruins-and-outpost",
+      "nightmare": "Does not count",
+      "where": "Small flyers",
+      "hp": "10"
+    },
+    {
+      "id": "shadow-brawler",
+      "name": "Shadow Brawler",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "nightmare": "Does not count",
+      "where": "Nether type",
+      "hp": "30"
+    },
+    {
+      "id": "shadow-mortar",
+      "name": "Shadow Mortar",
+      "firstSeen": "03-yerek-caverns-and-orphanage",
+      "nightmare": "Does not count",
+      "where": "Nether type",
+      "hp": "24"
+    }
+  ]
+}

@@ -3,39 +3,443 @@
   "id": "ratchet-and-clank-into-the-nexus",
   "title": "Ratchet & Clank: Into the Nexus",
   "series": "ratchet-and-clank",
+  "cover": "media/cover.jpg",
   "platform": "ps3",
-  "edition": "PS3 original (Nexus in PAL regions)",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "PS3 disc, USA (BCUS99245)",
+  "status": "complete",
+  "writtenThrough": "27-final-check",
   "goal": "full-100",
   "device": {
-    "runsVia": "RPCS3",
+    "runsVia": "RPCS3 on the PC, streamed to the Deck (Sunshine + Moonlight)",
     "compat": "playable",
+    "notes": "Deck-native RPCS3 gives 15-30 fps, so the owner streams from the PC with the Unlock FPS patch on; details in 00-setup",
     "verified": false
   },
   "difficulty": {
-    "setting": "Highest available",
-    "notes": "Confirm the available difficulty settings for this edition during research."
+    "setting": "Legend",
+    "notes": "Story on Legend (the hardest named setting; it gives all three difficulty trophies), then Challenge Mode on Legend, which adds its own ULTRA layer."
   },
   "theme": {
     "family": "ratchet-and-clank"
   },
-  "mods": [
-    {
-      "id": "rpcs3-60-fps",
-      "name": "RPCS3 60 FPS patch",
-      "summary": "Raises the frame-rate target. Player reports describe high hardware demands.",
-      "url": "https://www.reddit.com/r/RatchetAndClank/comments/1fzkais/",
-      "changes": [
-        "qol"
-      ],
-      "deviceCompat": "unknown"
-    }
-  ],
+  "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-nebulox-seven",
+    "02-yerek-ruins-and-outpost",
+    "03-yerek-caverns-and-orphanage",
+    "04-kragg-bronze-cup",
+    "05-silox-relay-and-pumps",
+    "06-silox-sewers-and-neftin",
+    "07-kragg-silver-cup",
+    "08-thram-hoverboots-and-hideout",
+    "09-kragg-gold-cup",
+    "10-thram-fuel-station-and-islands",
+    "11-thram-vault-and-yerek-ramp",
+    "12-igliak-museum",
+    "13-igliak-city-and-ryno",
+    "14-mr-eye",
+    "15-post-credits-clean-up",
+    "16-cm-nebulox-and-yerek",
+    "17-cm-kragg-and-silox",
+    "18-cm-thram",
+    "19-cm-platinum-cup",
+    "20-cm-igliak",
+    "21-cm-mr-eye",
+    "22-cm-farm-1",
+    "23-cm-netherverse-skill-points",
+    "24-cm-farm-2",
+    "25-cm-farm-3",
+    "26-cm-farm-4",
+    "27-final-check"
   ],
   "handbook": [
-    "01-links"
+    "01-links",
+    "02-basics",
+    "03-health-and-armour",
+    "04-weapons",
+    "05-raritanium",
+    "06-gadgets",
+    "07-netherverse",
+    "08-destructapalooza",
+    "09-thram",
+    "10-collectibles",
+    "11-nightmare-box",
+    "12-difficulty-and-challenge-mode",
+    "13-post-game"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "where",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "omegaName",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Get it",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "omegaName",
+          "label": "Omega name",
+          "kind": "text"
+        },
+        {
+          "key": "omegaPrice",
+          "label": "Omega price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "omegaCost",
+          "label": "Omega cost",
+          "kind": "text"
+        },
+        {
+          "key": "xp",
+          "label": "Weapon XP",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Damage",
+          "kind": "text"
+        },
+        {
+          "key": "ammo",
+          "label": "Ammo",
+          "kind": "text"
+        },
+        {
+          "key": "grid",
+          "label": "Raritanium grid",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        },
+        {
+          "key": "omegaRoute",
+          "label": "Omega step",
+          "kind": "text"
+        },
+        {
+          "key": "v6Route",
+          "label": "V6 step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "armour",
+      "title": "Armour",
+      "file": "data/armour.json",
+      "summaryFields": [
+        "reduction",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "where",
+          "label": "Get it",
+          "kind": "text"
+        },
+        {
+          "key": "reduction",
+          "label": "Protection",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price (bolts)",
+          "kind": "number"
+        },
+        {
+          "key": "notes",
+          "label": "Note",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skill-points",
+      "title": "Skill points",
+      "file": "data/skill-points.json",
+      "summaryFields": [
+        "group",
+        "condition"
+      ],
+      "searchFields": [
+        "name",
+        "condition",
+        "group",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Planet",
+          "kind": "enum"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "condition",
+          "label": "How to earn",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "gold-bolts",
+      "title": "Gold bolts",
+      "file": "data/gold-bolts.json",
+      "summaryFields": [
+        "planet",
+        "location"
+      ],
+      "searchFields": [
+        "name",
+        "planet",
+        "location"
+      ],
+      "fields": [
+        {
+          "key": "planet",
+          "label": "Planet",
+          "kind": "enum"
+        },
+        {
+          "key": "location",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Needs",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "holo-plans",
+      "title": "RYNO VII holo-plans",
+      "file": "data/holo-plans.json",
+      "summaryFields": [
+        "planet",
+        "location"
+      ],
+      "searchFields": [
+        "name",
+        "planet",
+        "location"
+      ],
+      "fields": [
+        {
+          "key": "planet",
+          "label": "Planet",
+          "kind": "enum"
+        },
+        {
+          "key": "location",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Needs",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "arena",
+      "title": "Destructapalooza",
+      "file": "data/arena.json",
+      "summaryFields": [
+        "cup",
+        "goal"
+      ],
+      "searchFields": [
+        "name",
+        "cup",
+        "goal"
+      ],
+      "fields": [
+        {
+          "key": "cup",
+          "label": "Cup",
+          "kind": "enum"
+        },
+        {
+          "key": "goal",
+          "label": "Goal",
+          "kind": "text"
+        },
+        {
+          "key": "target",
+          "label": "Target on Legend",
+          "kind": "text"
+        },
+        {
+          "key": "firstPrize",
+          "label": "First prize (story)",
+          "kind": "text"
+        },
+        {
+          "key": "cmFirstPrize",
+          "label": "First prize (Challenge Mode)",
+          "kind": "text"
+        },
+        {
+          "key": "repeatPrize",
+          "label": "Repeat prize",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Note",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "netherverse",
+      "title": "Netherverse segments",
+      "file": "data/netherverse.json",
+      "summaryFields": [
+        "planet",
+        "time"
+      ],
+      "searchFields": [
+        "name",
+        "planet",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "planet",
+          "label": "Planet",
+          "kind": "enum"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "gravity",
+          "label": "Max gravity changes",
+          "kind": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time limit",
+          "kind": "text"
+        },
+        {
+          "key": "skillPoints",
+          "label": "Skill points",
+          "kind": "text"
+        },
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies and the Nightmare Box",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "nightmare",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "nightmare",
+          "label": "Your Worst Nightmare",
+          "kind": "enum"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "hp",
+          "label": "Base HP (by variant)",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Note",
+          "kind": "text"
+        },
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    }
   ]
 }

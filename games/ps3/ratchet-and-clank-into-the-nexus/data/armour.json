@@ -1,0 +1,49 @@
+{
+  "id": "armour",
+  "entries": [
+    {
+      "id": "nebulox",
+      "name": "Nebulox Armor",
+      "firstSeen": "01-nebulox-seven",
+      "where": "Starting armour",
+      "reduction": "None"
+    },
+    {
+      "id": "thug",
+      "name": "Thug Armor",
+      "firstSeen": "04-kragg-bronze-cup",
+      "where": "Vendor, from Kragg",
+      "reduction": "20% less damage",
+      "price": 10000,
+      "notes": "Needed for Armored and Dangerous",
+      "route": "[Step](step:04-kragg-bronze-cup-buy-thug-armour)"
+    },
+    {
+      "id": "terachnoid",
+      "name": "Terachnoid Armor",
+      "firstSeen": "12-igliak-museum",
+      "where": "Vendor, from Igliak",
+      "reduction": "35% less damage",
+      "price": 70000,
+      "notes": "Needed for Armored and Dangerous",
+      "route": "[Step](step:12-igliak-museum-buy-terachnoid-armour-netherbeast)"
+    },
+    {
+      "id": "nether",
+      "name": "Nether Armor",
+      "firstSeen": "04-kragg-bronze-cup",
+      "where": "Challenge Mode vendor (shown as a teaser from Kragg)",
+      "reduction": "50% less damage",
+      "price": 1500000,
+      "notes": "Needed for Armored and Dangerous",
+      "route": "[Step](step:20-cm-igliak-buy-nether-armour)"
+    },
+    {
+      "id": "volcanox",
+      "name": "Volcanox Armor",
+      "where": "Pre-order bonus only",
+      "reduction": "5% less damage",
+      "notes": "Cannot be bought or earned in play, and is not needed for Armored and Dangerous. Outside the 100% scope"
+    }
+  ]
+}
