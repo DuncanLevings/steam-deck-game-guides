@@ -13,7 +13,7 @@ Four new quest maps, started at **0 stars** through the **Carnage Guide**, not t
 
 ::::step{#049-carnage-line-1-blood-parch at="First: Blood Parch" kind=boss priority=required est=15m}
 ### Clear C. Blood Parch
-Turn in each quest before accepting the next; none of these four maps has a One Time Bonus. The sources recommend mastery and extract preparation before pushing the Carnage chain, so don't assume the preliminary growth checkpoint already supplied the final training cap. If the first fight is beyond the team, mark it **Later** and continue the planned mastery/equipment work, then return.
+Turn in each quest before accepting the next. These four maps have no One Time Bonus. If the first fight is beyond the team, mark it **Later**, start [subclass mastery](step:051-class-master-1-supplies) and return with stronger attackers.
 
 **Prep:** finish the [Carnage unlock](step:045-carnage-dimension-overture), accept **C. Blood Parch** at the **Quest Shop**, heal and save in your main slot. Bring main attackers, healer and elemental ranged damage. Enter **Carnage Guide → Blood Parch → Carnage Stage** at 0 stars.
 

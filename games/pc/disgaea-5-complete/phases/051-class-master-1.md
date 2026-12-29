@@ -70,14 +70,18 @@ Done when: Eclipse Power is learned and equipped on the intended CD5E attacker.
 :::
 
 ::::step{#051-class-master-1-growth at="Then, one attacker at a time" kind=grind priority=required est=30m learn="hb:09-reincarnation,hb:14-prisoners-extracts" verify="The mastery/growth method is sourced; the mod's cap behaviour and component accounting need observation. To be confirmed while playing" verifyWhen="!vanilla"}
-### Finish the post-mastery growth targets
-1. At the **Squad Shop**, max **Elite Four to level 9** before the final growth runs. It needs **5,000,000 total squad EXP**. Feed fully interrogated prisoners from the established Capture Skill 3 Bear route, at a strength you can reliably capture. At0SP each prisoner gives three times its level; keep checking the squad level. This setup may take more than one session.
-2. Keep one fully trained carry available. For each mastered attacker, earn the displayed **Genius Reincarnation** cost and reincarnate at the Assembly, retaining its intended final class/rank. Record its naked level 1 stats and point allocation.
-3. Equip **Raised Flag secondary**, available **Statistician 900** and combat gear; put the trainee in **maxed Elite Four**. Set **EXP 1000%** and use [the Final Trial loop](step:046-first-9999-level) to return to 9999. Elite Four cuts earned EXP to a quarter, so use the actual level display, not a promised number of clears.
-4. Record naked Lv9999 stats with known extract/Shard/Chara World gains separated in your log. Restore combat gear and rotate the Raised Flag to the next attacker. Repeat for all five.
-5. Complete any deferred preliminary growth checks, then proceed to the 10M extract phase. Do not run identical extra lives expecting the old growth stats to accumulate.
+### Reincarnate and level in maxed Elite Four
+Full subclass mastery raises the attacker's starting stats. At squad level 9, **Elite Four adds +100% stat growth to each level gained while enrolled**.
+
+1. At the **Squad Shop**, max **Elite Four to level 9**. It needs **5,000,000 total squad EXP**. Use [Capture Skill 3](hb:14-prisoners-extracts#interrogation-and-extracts) on the Bears in the repeat **Carnage Martial Training → Fourth Trial** at a star setting you can capture reliably. Interrogate the prisoners to **0 SP** and feed them to Elite Four for three times their level in squad EXP.
+2. Keep one trained carry battle-ready. For each fully mastered attacker, earn the displayed **Genius Reincarnation** Mana, move them into **Elite Four**, then reincarnate at the **Strategy Assembly** in their intended final class and rank. Reincarnate from their current level. Record their level 1 stats without gear and where you spent the bonus points.
+3. Confirm the trainee is in **Elite Four** at **level 1**. Equip **Raised Flag** in the secondary slot for **Secret Trainer's +10% level-up growth**. Collect it from [the Index quest chain](step:041-carnage-key-research-rewards) if needed. For monster units, equip available stat-growth Evilities instead.
+4. **Keep the trainee in Elite Four for the entire climb from level 1 to 9999**, including battles where your carry earns their EXP. Set **Cheat Shop EXP to 1000%**, use [the Final Trial loop](step:046-first-9999-level) and equip your best **Statistician** stack on the unit taking the kills.
+5. At **level 9999**, record the attacker's stats without gear and account for any earlier Extract, Shard or Chara World gains separately. Return them to their usual squad and combat gear, then rotate Raised Flag to the next attacker. Repeat for all five.
 
 :::variant{when="!mod:classic-enhanced"}
+Elite Four cuts directly earned EXP to a quarter. If the trainee clears slowly, have them pass **Hog All EXP!** at the **Strategy Assembly** for **50 Mana**, then let your strongest attacker clear the next battle with the Statistician stack. Check the trainee's level gain after one clear before repeating.
+
 The practical target is **10M level-up contribution per combat stat** after full mastery and the prepared growth life. If the observed component falls short, record mastery, class/rank, growth bonuses and the shortfall for confirmation; do not conceal the difference inside equipment or extracts.
 :::
 
