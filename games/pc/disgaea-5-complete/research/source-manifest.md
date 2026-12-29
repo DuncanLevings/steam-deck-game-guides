@@ -345,3 +345,7 @@ The inventory records presence only. See file preambles for historical reviewed 
 - [S95] Five Steam threads (see sources.md). Status: summary-level reads, not captured verbatim. The First Trial's EXP panel is +50% in one thread and +100% in others; steps say "EXP bonus panel".
 - [S11b] re-fetch blocked (HTTP 402); the 2026-12-07 note stands. GameFAQs threads 72622789 and 72630318 blocked (HTTP 403): answered via relay R23.
 - [S96] Relay R23 response, all three threads read in full by the relay assistant. Folded into 008 and handbook 13.
+
+## Owner training play test (2026-12-28)
+
+- [S97] Owner's live progress report in chat: normal Final Trial at 20 stars versus Carnage First Trial at 1 star, around level 6000; Carnage Final Trial at 1 star still had its first-clear Slusts. Observations and limitations recorded in phase-notes/046-first-9999.md. Used with existing S10 and S11b evidence to revise the map order; no new external fetch.

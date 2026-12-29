@@ -30,7 +30,7 @@ Done when: Elite Four's level is recorded, Raised Flag is available, EXP is conf
 1. List the **five attackers** chosen in post-game setup. Start with those behind the current carry. Do not reincarnate all five at once.
 2. For each unit, check whether it has already completed a growth life since its last meaningful mastery gain. The carry's recorded [phase 046 cycles](step:046-first-9999-stat-checks) can satisfy that unit; do not repeat an unchanged life merely to tick this step.
 3. For a unit needing a new life, earn the displayed **Genius Reincarnation** Mana, then reincarnate at the **Strategy Assembly**. Keep its intended class/rank and put bonus points into its role stat. Record class mastery and level 1 stats before levelling.
-4. Equip **Raised Flag secondary**, the best combat gear and available Statistician stack; put the trainee in **Elite Four**. Use the [Final Trial loop](step:046-first-9999-level), starting at a star setting it can actually clear. Buff and build Archer combos before the trainee's finishing attack. If Carnage boards resist its damage, use normal Final Trial or Fourth Trial until it can handle them.
+4. Equip **Raised Flag secondary**, the best combat gear and available Statistician stack; put the trainee in **Elite Four**. Use the [training progression](step:046-first-9999-level): choose the fastest reliable map for this trainee, starting with normal Final Trial or Fourth Trial if needed. Test Carnage First Trial and eventually Carnage Final Trial when damage permits; use buffs and Archer combos only when they improve the clear.
 5. Continue to **Lv9999**. Heal, record its naked stats and restore combat gear/squad when done. Rotate the flag to the next trainee. Keep a trained attacker available throughout.
 
 :::variant{when="mod:overlord-v3"}
@@ -46,7 +46,7 @@ Done when: all five attackers are Lv9999, each has a recorded current-mastery gr
 ### Give the five supports one growth life each
 1. List your **five support units** and retain their assigned role skills/Evilities. Use **Genius** when reincarnating so learned skill/mastery levels are retained; keep one trained damage dealer available.
 2. One at a time, earn the displayed Mana and reincarnate a support that has not already had its current-mastery growth life. Keep its intended class/rank, equip the **Raised Flag secondary** and available EXP gear, then place it in **Elite Four**.
-3. Use the same Final Trial progression as the attackers. Give the trainee the finishing blow after buffs/combos when it can meet the board's full-HP damage threshold. Train on normal Final Trial or Fourth Trial while Carnage targets are out of reach; do not assume chip damage or merely standing on the map grants the kill EXP.
+3. Use the same training progression as the attackers. Give the trainee the finishing blow, using buffs/combos if needed. Prefer the fastest reliable map for its damage; do not assume chip damage to a Lucky Board or merely standing on the map grants the kill EXP.
 4. Stop at **Lv9999**, record HP and stats, then restore that unit's role equipment/Evilities/squad. Repeat until all five are trained. Skip an unchanged duplicate life if a support already satisfies these conditions.
 5. Save at base. Keep the observations for the later mastery/build phases; do not compare the supports against an invented minimum HP target.
 

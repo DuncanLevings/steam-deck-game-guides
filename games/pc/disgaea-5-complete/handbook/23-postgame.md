@@ -33,6 +33,7 @@ Each scenario cleared adds Cheat Points: +100, +100, +100 and +150, for **1,000 
 
 - After the Carnage area, the **Carnage Dimension Guide** sends you to Carnage versions of every story map. Enemies there have stats in the millions.
 - **Carnage gear** (Rank 40, the best items) drops only from Carnage enemies and Carnage Item Worlds. The Cheat Shop's **More Carnage Gear** toggle, unlocked at the end of the Carnage quest line, makes enemies carry more of it.
+- **Training:** unlocking Carnage does not mean its Final Trial is immediately farmable. Keep using normal Final Trial at the highest fast-clearing star setting; try Carnage First Trial when it beats that rate. Carnage Final Trial can still have its first-clear Slusts before the repeat Lucky Boards. Switch maps only when the whole clear is faster for the EXP gained ([training progression](step:046-first-9999-level)).
 - The **Carnage quest line** is 16 quests, one per Carnage story area, ending with **King of Carnage**: the hardest story fight in the game. You must turn in each quest before the next one appears.
 - The Carnage area and the quest line each give a unit an extra **Unique Evility** slot through a killing blow on their last boss.
 

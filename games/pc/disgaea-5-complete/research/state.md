@@ -6,7 +6,11 @@ Updated 2026-12-08. Bootstrapped from existing research notes and sources.md bec
 
 Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 25 verify flags stay open for play-time confirmation (to-confirm.md; 2026-12-17 count after the data retrofit).
 
-## Latest batch: Lv 99 trick and class ranks (2026-12-22)
+## Latest batch: first Lv9999 training progression (2026-12-28)
+
+Owner play test corrected the Carnage training jump: normal Final Trial at 20 stars was faster than Carnage First Trial at 1 star around Lv6000, and Carnage Final Trial's first-clear enemies were not feasible. Phase 046 now starts with normal Final Trial and switches only for faster reliable EXP/min; phase 047 and handbook 23 follow the same progression. Details and limits in phase-notes/046-first-9999.md.
+
+## Earlier batch: Lv 99 trick and class ranks (2026-12-22)
 
 Owner ruling 2026-12-22: the Lv 99 trick is **allowed and routed** (supersedes the 2026-12-06 exclusion). Growth blocks 1–3, 026, 031, 034 and handbook 05/13/29 rewritten; star-level formula in difficulty.md. Class targets moved later: Rank 2 in block 1, Rank 3 in block 2, Rank 4 in block 3 or the post-game. New steps 008-growth-1-lv99, 015-growth-2-knights, 015-growth-2-first-seats; 008-growth-1-seats deprecated. team-plan.md's draft tables predate this; handbook 29 is current. Relay R23 answered [S96]: 4-3 merge step 008-growth-1-merge added. No relay open.
 
