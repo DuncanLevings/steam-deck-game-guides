@@ -2,57 +2,67 @@
 id: 051-class-master-1
 title: "Class Master, round 1"
 spoilerTitle: "Class Master, round 1"
-summary: "Master the five attackers' subclasses, then finish their prepared growth runs."
+summary: "Master your attackers' subclasses in high-rank Carnage Item World, then do their final growth runs."
 est: 90m
 ---
 
 This phase comes **before Extracts to 10M**; work through it in saved sessions. Full mastery means **six filled stars**, not merely unlocking the sixth rank with five.
 
-::area[At the base]{ends="you enter the Carnage Eclair"}
+::area[At the base]{ends="you enter Carnage Item World"}
 
-::::step{#051-class-master-1-supplies at="On arrival" kind=prep priority=required est=10m learn="hb:05-classes#subclasses,hb:16-chara-world"}
-### Prepare Geo Blast, Carnage Eclair and exits
-1. At the **Squad Shop**, staff the **Alchemy Squad** and strengthen it with fully interrogated surplus prisoners until its recipes include **Carnage Eclair**. Maxing it takes **90,000 squad EXP** and speeds later production; each prisoner at 0 SP gives triple its level in squad EXP.
-2. At the **Alchemist**, select **Carnage Eclair** for production. Complete ordinary battles while it is made, collect one, then change production to **Mr. Gency Exit** and build a supply. Keep the Eclair for Item World entry, not consumption.
-3. Give the first attacker **Geo Blast**. If it lacks the skill, take the rotating **My Technique** quest at the Quest Shop, hand in one spare gun (buy the cheapest at **Weapon Shop → Guns** if needed), then use the rewarded **Geo Blast Secret Scroll** on that attacker. Do not hand in your Megaphone. If the quest is not offered, complete a normal battle and check the rotated list again.
-4. To teach the other attackers without waiting for repeated quest offers, enter the first learner's **Demon Chara World**, reach Goal and choose **Skill Secret Scroll → Geo Blast**. Use each resulting scroll on the next trainee; repeat for those missing it. Budget the displayed entry Mana.
-5. Set a subclass needing mastery at the **Strategy Assembly → Change Subclass**.
-6. Equip combat gear, carry at least one **Mr. Gency Exit**, heal and save. Set **Enemy Strength 20 stars** for the Eclair symbol method; this targets high-level objects.
+::::step{#051-class-master-1-supplies at="On arrival" kind=prep priority=required est=10m learn="hb:05-classes#subclasses,hb:08-squads,hb:16-chara-world"}
+### Gather supplies and teach the object-killing tools
+1. At the **Squad Shop**, staff the **Alchemy Squad**. If you need a starting item, strengthen the squad with fully interrogated surplus prisoners until its recipes include **Carnage Eclair**. Maxing it takes **90,000 squad EXP** and speeds later production.
+2. At the **Alchemist**, make one **Carnage Eclair** if needed, then produce **Mr. Gency Exits**. Keep the Carnage item for Item World entry.
+3. Set **Enemy Strength to 20 stars** for high-level Item World objects. Carry **Mr. Gency Exits**, heal and save.
+4. Start with a unit who already knows **Geo Blast**, such as your Sage. If nobody has it, turn in a spare gun for **My Technique** at the **Quest Shop** and use the **Geo Blast Secret Scroll**. Buy a cheap gun at the **Weapon Shop** if needed. If the quest is absent, finish a normal battle and check again.
+5. **Share Geo Blast in batches:** make the user captain of **Skill Training Squad** and add the learners. Have each learner cast the borrowed **Geo Blast** on Geo Symbols until that learner's skill reaches **level 1**, then rotate in the next group. If you need it immediately on one unit, take a permanent user through **Demon Chara World**, choose **Skill Secret Scroll → Geo Blast** at Goal, and use one scroll per recipient.
 
 :::variant{when="!mod:classic-enhanced"}
-Buy and equip **Workshop Intern** at the **Skill Shop** (**300 Mana**, **1 slot**, **+10% class proficiency**) on each trainee, unless a stronger class-proficiency Evility is already owned.
+1. **Give both tools to the humanoids who will kill objects:** start with the lead attacker and any other Magichange carriers or tower leaders, then cover the remaining solo trainees. Teach any humanoid supports you want to train in spare slots. Monsters that will only Magichange get their proficiency through the carrier.
+2. For the first **Trash Pickup**, recruit [Raspberyl](step:003-dlc-scenarios-1-field-trip) if needed and buy it on her at the **Skill Shop** for **500 Mana**. Clear **Demon Chara World** with a unit who already knows Trash Pickup and select **Transfer Evility → Trash Pickup** at Goal. Repeat for **one scroll per recipient**. Use each scroll on its intended unit and equip the Evility in **one common slot**.
+3. Check that each object killer has **Geo Blast** in **Special** and **Trash Pickup** equipped before the run. Keep learners in the Skill Training Squad until their borrowed Geo Blast reaches **level 1**. At the **Strategy Assembly → Change Subclass**, give each trainee an unfinished subclass. Equip **Workshop Intern** (**300 Mana**, **1 slot**, **+10% class proficiency**) if they lack a stronger boost.
+4. If you still have most subclasses ahead of you and only have the Eclair, make **Shroom** the first subclass you train on a **Lv 9999** unit. Once five filled stars open rank 6, buy and equip **Eryngi Fluid** for **5,000 Mana**. Let that unit take survivable, nonzero damage in a **Carnage battle** until it produces **Carnage Mushroom Soup**, then clear the map and save. Switch to the Soup's **rank 39 Item World** at **20 stars** for higher class proficiency per kill. Keep the Soup for [the Arcadia search](step:052-trapezohedron-search). If only a few subclasses remain, finish in the Eclair.
+5. For a group of monster trainees, use **Magichange** ten times in battle and pass **Use Dual Magichange!** at the **Strategy Assembly** for **2,000 Mana**. This fits two monsters onto one weapon. If the carrier already has **Double Bladed**, use both weapon slots to fit up to four. Use a single monster if the others are already finished or the bill is still locked.
 :::
 
-:::variant{when="!mod:overlord-v3"}
-Chara World entry Mana rises with every run.
+:::variant{when="mod:overlord-v3"}
+For faster **Trash Pickup** copies, go to **Skill Shop → Convert Evility**. Select a unit who knows it, unequip it on that unit, then highlight it and use **Create Scroll**. Confirm the displayed Mana cost and make one copy per recipient. If Create Scroll fails, use **Transfer Evility** at the Chara World Goal.
 :::
 
 :::variant{when="mod:classic-enhanced"}
-Lower class-proficiency boosts are removed. Skip the Workshop Intern purchase; use any retained boost actually owned. The pilot below decides whether Geo-symbol class gains remain usable under this patch.
+Give the first trainee **Geo Blast** for the symbol test below. If it works, share the skill with the other trainees using the steps above. Use any class-proficiency boosts you already have.
 :::
 
-Done when: the Eclair, Gency supply, Geo Blast and first unmastered subclass are ready.
+Done when: you have a Carnage item, Gency Exits and the first group's object-killing setup ready to use. Finish teaching the remaining groups before their runs.
 ::::
 
-::area[Carnage Eclair runs]{ends="every subclass is mastered"}
+::area[Carnage Item World runs]{ends="every subclass is mastered"}
 
-::::step{#051-class-master-1-master at="Throughout, one subclass at a time" kind=grind priority=required est=50m learn="hb:10-item-world#floors-and-exits" verify="The method is sourced; the CD5E Geo-symbol class-proficiency pilot is untested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
+::::step{#051-class-master-1-master at="Throughout the mastery runs" kind=grind priority=required est=50m learn="hb:02-battle,hb:10-item-world#floors-and-exits" verify="The CD5E Geo-symbol class-proficiency pilot is untested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Master every subclass on all five attackers
-1. At the **Item Worlder**, enter **Carnage Eclair** with the trainee's unmastered subclass selected. Find a **Geo Symbol**, move into Geo Blast range and destroy it with **Geo Blast**. Keep the rest of the team out of unnecessary combat with high-star enemies.
-2. Check the trainee's class-progress display. Continue destroying symbols until that subclass has **six filled stars/full mastery**. Reports often need one or two symbols, but the display decides completion; do not switch merely because rank 6 became available.
-3. Use **Mr. Gency Exit** to bank progress. Heal at base, choose the next unmastered subclass at the Assembly, then re-enter the same Eclair. Replenish Gency items through Alchemy between sessions. If no symbol is present, progress safely toward the next floor; do not reload to reroll a layout.
-4. Repeat for **every available subclass**, including **Kunoichi, Sorcerer and Celestial Hostess** from Complete's DLC. If a family is still locked, finish its earlier class-unlock quest before claiming full mastery. Check the subclass list itself rather than assuming progress on one unit mastered all five.
-5. Repeat the complete subclass sweep on the other **four attackers**. Keep a per-unit checklist; do not reincarnate the only trained carry until another attacker can carry battles.
+
+:::variant{when="!mod:classic-enhanced"}
+**Default to solo symbol kills for humanoids and Magichange for monsters.** Use a tower when several humanoids still need early stars and one tower run saves time overall. The sixth star needs **16 times** the proficiency of the fifth, and each tower member gets only a share.
+
+1. At the **Item Worlder**, enter your highest-rank **Carnage item** at **20 stars**. Pick a reachable **Geo Symbol** for the best gain. **Trash Pickup** also works on other attackable non-enemy objects, including **Item Symbols**, **treasure chests** and **Level Spheres**. Keep **one deployment slot free** for a separate Gency user.
+2. **Monster trainees:** Select an unfinished subclass on each monster at the Assembly. In the Item World, deploy them next to a humanoid and choose **Magichange** on each monster. Have the humanoid destroy the symbol with **Geo Blast** or an attack with **Trash Pickup**. Each attached monster copies the carrier's proficiency gain into its own subclass. Keep the carrier out of the tower when you want the full gain per monster.
+3. **Humanoid trainees:** Use **Geo Blast** solo on a Geo Symbol, or attack it solo with **Trash Pickup**. If two symbols are safely reachable, you can send a different trainee to each before using Gency. Check the number beside the stars on the **Class tab** for remaining proficiency. Keep the subclass selected until all **six stars** fill.
+4. **Tower runs:** Build from the top down using **Lift** and put your **Trash Pickup** attacker at the bottom. Use **Attack** from the bottom unit to destroy a reachable object. Attach monster trainees before stacking, or put one monster at the top. If you already have **Prinny Instructor** stacked in a squad, use that squad for your trainees with **Prinny Hat** or an actual Prinny. If the tower still leaves everyone needing the same number of solo kills, skip it on the next pass.
+5. Bring out the spare unit and use **Mr. Gency Exit** before the enemy turn. At base, switch completed subclasses and repeat. Fill spare spots with supports working on [their role subclasses](step:054-class-master-2-supports). When no safe target is reachable, take a safe Skip Gate or use Gency.
+:::
 
 :::variant{when="mod:classic-enhanced"}
-Before committing to the loop, record the class meter, destroy **one** symbol, then compare. Geo-symbol ordinary EXP/HL is removed; the saved notes do not settle class proficiency. If the meter does not gain, leave with Gency, lower Enemy Strength and earn class proficiency by **killing actual enemies** on the established Fourth/Final Trial. Choose the highest setting the trainee reliably clears, switch subclass after full mastery and repeat. Do not continue burning exits on symbols without a demonstrated gain. Record this result for the guide.
+1. Select an unfinished subclass at the **Strategy Assembly**. Record its class meter, enter the **Carnage Eclair** and destroy one **Geo Symbol** with **Geo Blast**. Compare the meter before repeating. Ordinary EXP and HL from symbols are removed, and class proficiency still needs a play test.
+2. If the meter moves, keep destroying symbols and use **Mr. Gency Exit** to return to base when the subclass reaches **six filled stars**.
+3. If the meter stays flat, leave with Gency. Switch to enemy kills on **Fourth Trial** or **Final Trial** at a setting each trainee can reliably clear. Switch their subclass after six filled stars and repeat. Record which method worked.
 :::
 
 :::variant{when="mod:overlord-v3"}
 Check the actual subclass list for imported additions. Only master entries that exist there; Majin, Android and Battle Suit being recruitable does not establish separate six-rank subclass families. Record any additional entries you see.
 :::
 
-If a high-star run is lost, follow [lost-battle recovery](hb:21-saves-and-retries#after-a-lost-battle). Use ordinary lower-strength enemy kills while improving gear if the object route is unsafe; a failed attack is not permission to reload.
+Check all five attackers' subclass lists, including **Kunoichi, Sorcerer and Celestial Hostess**. Finish earlier unlock quests for missing class families. If the object route is unsafe, train on ordinary trial enemies at a setting the team can clear. For a lost battle, follow [lost-battle recovery](hb:21-saves-and-retries#after-a-lost-battle).
 
 Done when: all five attackers show full mastery for every unlocked subclass, with no known class family left locked or unchecked. Save at base.
 ::::

@@ -13,8 +13,8 @@ Full **six-star mastery** gives an individual unit its growth/learning benefits.
 ::::step{#054-class-master-2-supports at="First: the supports" kind=grind priority=required est=65m learn="hb:05-classes#subclasses,hb:07-evilities"}
 ### Master the supports' role subclasses
 1. List the **five supports** you plan to keep. For each, mark existing mastery in **Celestial Host**, **Chimera**, **Slumber Cat** and **Pirate**. These supply access to Angel Song, Evil Eye, Softening Aura and Explorer respectively; do not train an already-complete family again.
-2. Use [the prepared mastery loop](step:051-class-master-1-master): select the first missing subclass at the **Strategy Assembly**, enter the retained **Carnage Eclair**, destroy symbols with **Geo Blast**, confirm progress and leave with **Gency** before switching class.
-3. Continue each chosen family to **six filled stars**. Repeat for the other supports, banking progress at the base. Keep a trained carry available; do not reincarnate the whole support team during this task.
+2. Use [the mastery method from round 1](step:051-class-master-1-master). At the **Strategy Assembly**, assign each support one of their unfinished role subclasses before entering. Count any families already mastered alongside the attackers.
+3. Check each support's current subclass after the run. Switch it when it reaches **six filled stars** and repeat until their role list is complete. Keep everyone at their current level and save at base between sessions.
 4. If your intended group-item user still lacks **Maid** mastery needed for **Licensed Caregiver**, include that family as well.
 5. Record the unlocked role options in each support's notes. **Learning, equipping and making room for them is the separate Support Build phase**, not an automatic benefit of filling mastery stars. Keep the current functioning role setup until then.
 
@@ -22,7 +22,9 @@ Full **six-star mastery** gives an individual unit its growth/learning benefits.
 Licensed Caregiver is kept, but how it's learned changes. Use the recorded **Geo-symbol proficiency pilot** from phase 051. If symbols gave no class progress, use actual enemy kills on a manageable Fourth/Final Trial setting and switch subclass after full mastery. Generic Evilities are redistributed into Chara World tiers, so do not assume the vanilla shop now sells every named passive. The upcoming CD5E Support Build supplies the appropriate alternatives.
 :::
 
-Rate: the 20–45-minute reports cover a prepared unit mastering every subclass. They do not measure these specific remaining families, or new scrolls and supplies.
+:::variant{when="!mod:classic-enhanced"}
+Use [the sharing setup from round 1](step:051-class-master-1-supplies) to teach **Geo Blast** and **Trash Pickup** to any humanoid supports who will kill objects. **Magichange monster supports** onto a humanoid who can kill a Geo Symbol. The monsters copy the carrier's class proficiency for their own selected subclasses. Use a tower for a group with several early stars still missing, and keep a unit free to use **Mr. Gency Exit**.
+:::
 
 Done when: each support has full mastery in its listed role families, the group-item user's Maid prerequisite is satisfied where applicable, and current combat/support setups are restored. Save at base.
 ::::
