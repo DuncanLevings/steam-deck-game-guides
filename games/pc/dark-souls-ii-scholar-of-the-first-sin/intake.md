@@ -17,4 +17,4 @@ Started 2026-12-26. "Carried over" answers come from the Dark Souls 1 guides.
 - **Exploit policy:** standard
 - **Prior experience:** context only; the handbook teaches from scratch
 - **Starting point:** new game
-- **Cover art:** none yet
+- **Cover art:** media/cover.jpg (owner, 2026-12-27)
