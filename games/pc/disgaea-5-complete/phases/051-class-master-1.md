@@ -84,29 +84,29 @@ Done when: Eclipse Power is learned and equipped on the intended CD5E attacker.
 
 ::::step{#051-class-master-1-growth at="Then, one attacker at a time" kind=grind priority=required est=30m learn="hb:09-reincarnation,hb:14-prisoners-extracts" verify="The mastery/growth method is sourced; the mod's cap behaviour and component accounting need observation. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Reincarnate and level in maxed Elite Four
-Full subclass mastery raises the attacker's starting stats. At squad level 9, **Elite Four adds +100% stat growth to each level gained while enrolled**.
+Plan **one Genius reincarnation and one level 1–9999 climb per attacker**, after full subclass mastery and with Elite Four at squad level 9. Reincarnation resets level-up stats, so repeating the same setup gives roughly the same result. Revisit a run only if you can fix something, such as missing mastery or growth bonuses.
 
 1. At the **Squad Shop**, max **Elite Four to level 9**. It needs **5,000,000 total squad EXP**. Pick the prisoner farm you can clear reliably.
    - **If the Bears are too strong**, start in a **lower-rank Carnage item's Item World**, such as your Carnage Eclair, at **0 stars**. Try [Capture Skill 3](hb:14-prisoners-extracts#capturing) on ordinary enemies you can weaken or beat. Clear a manageable floor, then bank the run with **Mr. Gency Exit**. Raise stars or item rank only while captures and clears stay quick. Check the prisoners' actual levels before repeating.
    - **If you can clear the Asagi map**, try **Carnage Guide → The Phantom Copies → Double Fake** at **0 stars**. Give your area attacker a strong main weapon and **Megaphone** in the secondary slot. Defeat the copies with area attacks to make some surrender, then kill the boss. Try **1 star** only when you can still clear quickly.
    - **If you can handle the Bears**, use **Capture Skill 3** on the nine-Bear group in the repeat **Carnage Martial Training → Fourth Trial**. Start at **0 stars** and raise the setting while captures stay reliable.
    - At the **Interrogation Room**, reduce the prisoners to **0 SP**, then spend them at **Squad Shop → Strengthen Squad → Elite Four**. Each fully interrogated prisoner gives **three times its level** in squad EXP. A level 9999 prisoner gives **29,997** points, so **167** cover the whole requirement from zero. Compare points per minute and repeat until the squad shows **level 9**.
-2. Keep one trained carry battle-ready. For each fully mastered attacker, earn the displayed **Genius Reincarnation** Mana, move them into **Elite Four**, then reincarnate at the **Strategy Assembly** in their intended final class and rank. Reincarnate from their current level. Record their level 1 stats without gear and where you spent the bonus points.
-3. Confirm the trainee is in **Elite Four** at **level 1**. Equip **Raised Flag** in the secondary slot for **Secret Trainer's +10% level-up growth**. Collect it from [the Index quest chain](step:041-carnage-key-research-rewards) if needed. For monster units, equip available stat-growth Evilities instead.
+2. Keep one trained carry battle-ready. For each fully mastered attacker, earn the displayed **Genius Reincarnation** Mana, move them into **Elite Four**, then reincarnate once at the **Strategy Assembly** in their intended final class and rank. Reincarnate from their current level and record where you spent the bonus points.
+3. At **level 1**, with bonus points spent and the trainee in **Elite Four**, record **ATK, DEF, INT, RES, HIT and SPD** at base with gear and Evilities that boost displayed stats removed. Restore your training setup before any level gains. Put **Raised Flag** in the secondary slot for the entire climb. Its **Secret Trainer adds +10 percentage points** to level-up growth even with maxed Elite Four's **+100%**. Collect it from [the Index quest chain](step:041-carnage-key-research-rewards) if needed. For monster units, equip available stat-growth Evilities instead.
 4. **Keep the trainee in Elite Four for the entire climb from level 1 to 9999**, including battles where your carry earns their EXP. Set **Cheat Shop EXP to 1000%**, use [the Final Trial loop](step:046-first-9999-level) and equip your best **Statistician** stack on the unit taking the kills.
-5. At **level 9999**, record the attacker's stats without gear and account for any earlier Extract, Shard or Chara World gains separately. Return them to their usual squad and combat gear, then rotate Raised Flag to the next attacker. Repeat for all five.
+5. At **level 9999**, while still in Elite Four, read the same six stats at base with the same gear and Evilities removed. Subtract each **Lv1** reading from its **Lv9999** reading to get the gain from this climb. This difference excludes the Lv1 starting stats. Earlier permanent bonuses cancel out if their values stay fixed, so apply Extracts, Shards and Chara World stat rewards after this check and avoid Eclipse Power stat gains during the climb. Restore the attacker's usual squad and combat setup, then pass Raised Flag to the next attacker.
 
 :::variant{when="!mod:classic-enhanced"}
 For the Double Fake farm, use **Land Decimator** on a Sage with **Megaphone** in the secondary slot if the Sage can kill the copies quickly.
 
 Elite Four cuts directly earned EXP to a quarter. If the trainee clears slowly, have them pass **Hog All EXP!** at the **Strategy Assembly** for **50 Mana**, then let your strongest attacker clear the next battle with the Statistician stack. Check the trainee's level gain after one clear before repeating.
 
-The practical target is **10M level-up contribution per combat stat** after full mastery and the prepared growth life. If the observed component falls short, record mastery, class/rank, growth bonuses and the shortfall for confirmation; do not conceal the difference inside equipment or extracts.
+The practical target is **about 10M from leveling per combat stat** after full mastery and this run. Allow for the starting stats when comparing your recorded gain to the target. If the gain is materially short, record the subclass mastery, class/rank, growth bonuses and both readings before deciding whether anything needs correcting.
 :::
 
 :::variant{when="mod:classic-enhanced"}
 Use **500k level-up contribution per combat stat**, completing the target carried from 048. Keep its separate **2M extract pool** out of the comparison.
 :::
 
-Done when: each of the five fully mastered attackers has completed its prepared Genius→Lv9999 life, the relevant growth target is recorded or any observed shortfall is explicitly flagged, and normal combat gear is restored.
+Done when: each of the five fully mastered attackers has reincarnated once with this setup, reached Lv9999 in Elite Four, and recorded their six level-up gains and any shortfall. Restore normal combat gear.
 ::::
