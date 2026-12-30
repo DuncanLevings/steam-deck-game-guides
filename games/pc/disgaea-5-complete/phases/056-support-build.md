@@ -1,9 +1,9 @@
 ---
 id: 056-support-build
-title: "Support build"
-spoilerTitle: "Support build"
-summary: "Equip the support passives, slot unlocks and role skills for the later Carnage fights."
-est: 75m
+title: "Support and attacker builds"
+spoilerTitle: "Support and attacker builds"
+summary: "Equip attacker loadouts, support passives and role skills for the later Carnage fights."
+est: 95m
 ---
 
 Keep your five attackers and five trained supports. Mastering a class unlocks learning options; it does not equip a passive or turn every unit into a Maid. Work in saved sessions if bill Mana, boss finishers or Chara World offerings take longer than the 75m allocation.
@@ -18,6 +18,40 @@ Keep your five attackers and five trained supports. Mastering a class unlocks le
 4. Heal and save between finishers. If a support cannot finish the boss safely, train/improve its gear using the existing loop before returning; do not claim a slot from another unit's kill.
 
 Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
+:::
+
+::::step{#056-support-build-attackers at="After opening the Unique slots" kind=prep priority=required est=15m learn="hb:24-endgame-builds#damage-builds,hb:07-evilities#learning-and-converting"}
+### Equip your attackers for their roles
+1. Open **Skill Shop → Learn Evility** on each attacker. Use their subclass mastery to buy the picks below, then equip them in the **Evility** menu. Start with one acquired Unique per attacker. Add the second pick if the unit has another slot.
+
+:::variant{when="!mod:classic-enhanced"}
+2. Start with **[Heavy Stance](db:evilities/evility-1224)** (4 Common slots, +30% stats) and **[Purgatory](db:evilities/evility-1222)** (4 slots, +50% critical damage) on each attacker. Leave Heavy Stance off anyone you need to lift. Use Purgatory when crits are reliable. For repeat clears or a hard fight, [cook a curry](hb:15-curry#homemade-curry) with **100 Thimbles** as other ingredients for 100% crit rate.
+3. Pick the **Unique** loadout for the attacks you actually use. Each of the listed class Uniques costs **10,000 Mana** once the subclass is fully mastered.
+   - **Sage, stationary map clear:** keep native **Mass Blaster**. Add **[Twin Heads](db:evilities/evility-2200)** (Twin Dragon) first and cast **Land Decimator** without moving to attack twice. Add **[Magic Bundle](db:evilities/evility-1030)** (Magician) if there is another slot and you can afford the extra SP. For the Asagi farm, keep **Megaphone** in the secondary slot.
+   - **Killia, mobile melee:** add **[Assault Attack](db:evilities/evility-1020)** (Valkyrie) and move before attacking. Use **[Bushido](db:evilities/evility-1140)** (Lady Samurai) as the second pick for single-target fights, or first when the map gives you little room to move.
+   - **Usalia, group damage:** keep **[Precious People](db:evilities/evility-71)** active once learned and position allies next to her. Add **[Mass Blaster](db:evilities/evility-1210)** (Sage) for attacks that catch several enemies. For a single target, swap that slot to **Bushido**.
+   - **Metallia or Pram, spell damage:** add **Magic Bundle**, then **Mass Blaster** for groups or **Bushido** for one target. Bring **Magic Boost** support. Keep Metallia available for capture when she is in Revenge Mode.
+4. Use remaining Common slots for **Softening Aura** if the attacker stands inside allied attacks or **Explorer** for Item World trips. For a damage-only preset, add **[Magical Boost](db:evilities/evility-4054)** from *Demon Lord Chara World* on casters, or **[Desperation](db:evilities/evility-2123)** (Felynn, 4 slots) on a unit that can finish safely before taking hits. Once other bonuses already put your attack stat at its cap, swap out Heavy Stance for damage or utility.
+:::
+
+:::variant{when="mod:classic-enhanced"}
+2. Start with the unit's native Unique Evility. Use the Sage's **Wormhole** for groups, **Killia** for melee and your **INT casters** for spell damage. Use extra Unique slots for compatible damage picks the Skill Shop actually offers on that unit.
+3. At **Overlord Chara World**, look for **[Heavy Stance](db:evilities/evility-1224)** (2 slots, +10% stats) and **[Purgatory](db:evilities/evility-1222)** (2 slots, +40% critical damage). Use Purgatory on attackers who crit often. For casters, **[Magical Boost](db:evilities/evility-4054)** (2 slots) comes from **Demon Lord Chara World**. Save a preset with your current Evilities and slot in those rewards as you get them.
+:::
+
+Use **Save Evility Settings** to store each combat preset before putting training or Item World passives back on.
+
+Done when: each attacker has a saved preset with its role's damage picks and a combat-appropriate Common setup that fits its current slots.
+::::
+
+:::step{#056-support-build-android at="With the attacker presets" kind=prep priority=recommended est=5m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits,hb:06-stats#the-stats"}
+### Set up Android as a gun attacker
+1. Keep the gun equipped. In **Skill Shop → Learn Evility**, buy **[Firepower Mode](db:evilities/evility-20012)** for **10,000 Mana** and equip it in the extra Unique slot from **[Modular Body](db:evilities/evility-20010)**. It gives **+50% attack power** at **−2 Move**. Prioritize **HIT and SPD** for gun attacks and use her already learned skills.
+2. With another acquired Unique slot, add **[Acceleration Shot](db:evilities/evility-1200)** (Pirate, **10,000 Mana**) and shoot from farther away when the attack's range allows it. Add **Bushido** if another slot is open and you mostly shoot one target at a time.
+3. Start with **Heavy Stance + Purgatory** (8 Common slots total) when crits are reliable. If you regularly use normal shots, add **[Sniping](db:evilities/evility-1122)** (Gunner rank 3, 3 slots) for **+2 normal gun range**. For skill damage on safe clears, add **Desperation** instead if you can take the defensive penalty. This preset uses no Magichange or Gun Mastery 100 unlock.
+4. Save it as her team preset. Swap Firepower Mode for **[Nanite Shell](db:evilities/evility-20013)** if she needs to survive incoming hits, or **[One-Woman Army](db:evilities/evility-20011)** for a separate solo preset where she's the only ally on the field. Test the team preset with the same gun attack on an easy map and check both damage and reach.
+
+Done when: if Android is on your team, her saved gun preset has Firepower Mode, and you have confirmed she can reach and damage her intended targets.
 :::
 
 ::::step{#056-support-build-passives at="Then" kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
