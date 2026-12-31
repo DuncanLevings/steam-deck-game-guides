@@ -1,0 +1,3062 @@
+{
+ "id": "upgrades",
+ "entries": [
+  {
+   "id": "domewavemeter",
+   "name": "Hostile Proximity Meter",
+   "for": "Dome",
+   "cost": "2 iron",
+   "effect": "Shows how long until the next wave",
+   "needs": "Sword Dome or Artillery Dome or Tesla Dome"
+  },
+  {
+   "id": "domewavewarner",
+   "name": "Adaptive Wave Warner",
+   "for": "Dome",
+   "cost": "1 water",
+   "effect": "Warns you when it's time to head back",
+   "needs": "Hostile Proximity Meter"
+  },
+  {
+   "id": "domewavepathtodome",
+   "name": "Exit Route",
+   "for": "Dome",
+   "cost": "1 water",
+   "effect": "Points the way home",
+   "needs": "Adaptive Wave Warner"
+  },
+  {
+   "id": "domehealthmeter",
+   "name": "Health Meter",
+   "for": "Dome",
+   "cost": "1 iron",
+   "effect": "Shows dome health; opens Cobalt Repair",
+   "needs": "Sword Dome or Artillery Dome or Tesla Dome"
+  },
+  {
+   "id": "domesandrepair",
+   "name": "Cobalt Repair",
+   "for": "Dome",
+   "cost": "1 cobalt",
+   "effect": "Health repaired: 120 · Share of maximum health repaired too: 10%",
+   "repeat": "Yes",
+   "needs": "Health Meter"
+  },
+  {
+   "id": "dome1health1",
+   "name": "Health 1 (Laser Dome)",
+   "for": "Dome",
+   "cost": "5 iron",
+   "effect": "Dome health: +300",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "dome1health2",
+   "name": "Health 2 (Laser Dome)",
+   "for": "Dome",
+   "cost": "10 iron",
+   "effect": "Dome health: +300",
+   "needs": "Health 1 (Laser Dome)"
+  },
+  {
+   "id": "dome2health1",
+   "name": "Health 1 (Sword Dome)",
+   "for": "Dome",
+   "cost": "6 iron",
+   "effect": "Dome health: +400",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "dome2health2",
+   "name": "Health 2 (Sword Dome)",
+   "for": "Dome",
+   "cost": "12 iron",
+   "effect": "Dome health: +400",
+   "needs": "Health 1 (Sword Dome)"
+  },
+  {
+   "id": "dome3health1",
+   "name": "Health 1 (Artillery Dome)",
+   "for": "Dome",
+   "cost": "6 iron",
+   "effect": "Dome health: +400",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "dome3health2",
+   "name": "Health 2 (Artillery Dome)",
+   "for": "Dome",
+   "cost": "14 iron",
+   "effect": "Dome health: +400",
+   "needs": "Health 1 (Artillery Dome)"
+  },
+  {
+   "id": "dome4health1",
+   "name": "Health 1 (Tesla Dome)",
+   "for": "Dome",
+   "cost": "6 iron",
+   "effect": "Dome health: +300",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "dome4health2",
+   "name": "Health 2 (Tesla Dome)",
+   "for": "Dome",
+   "cost": "14 iron",
+   "effect": "Dome health: +300",
+   "needs": "Health 1 (Tesla Dome)"
+  },
+  {
+   "id": "domesupplementmeleedamagereduction1",
+   "name": "Dome Hull Hardening",
+   "for": "Dome",
+   "cost": "Supplement (from a core)",
+   "effect": "Melee damage blocked: +25%",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "domesupplementmeleedamagereduction2",
+   "name": "Intense Hardening",
+   "for": "Dome",
+   "cost": "5 cobalt",
+   "effect": "Melee damage blocked: +20%",
+   "needs": "Dome Hull Hardening"
+  },
+  {
+   "id": "domesupplementelectrifiedsurface1",
+   "name": "Electrified Hull 1",
+   "for": "Dome",
+   "cost": "Supplement (from a core)",
+   "effect": "Damage returned to melee attackers: 10",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "domesupplementelectrifiedsurface2",
+   "name": "Electrified Hull 2",
+   "for": "Dome",
+   "cost": "5 cobalt",
+   "effect": "Damage returned to melee attackers: 24",
+   "needs": "Electrified Hull 1"
+  },
+  {
+   "id": "domesupplementcombatrepair1",
+   "name": "Combat Repair",
+   "for": "Dome",
+   "cost": "Supplement (from a core)",
+   "effect": "Damage taken before it triggers: 400 · Health repaired in combat: 200",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "domesupplementcombatrepair2",
+   "name": "Thorough Combat Repair",
+   "for": "Dome",
+   "cost": "4 cobalt",
+   "effect": "Health repaired in combat: 360",
+   "needs": "Combat Repair",
+   "blocks": "Quick Combat Repair"
+  },
+  {
+   "id": "domesupplementcombatrepair3",
+   "name": "Quick Combat Repair",
+   "for": "Dome",
+   "cost": "4 cobalt",
+   "effect": "Damage taken before it triggers: 200",
+   "needs": "Combat Repair",
+   "blocks": "Thorough Combat Repair"
+  },
+  {
+   "id": "domesupplementprojectiledamagereduction1",
+   "name": "Dome Hull Deflection",
+   "for": "Dome",
+   "cost": "Supplement (from a core)",
+   "effect": "Projectile damage blocked: +25%",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "domesupplementprojectiledamagereduction2",
+   "name": "Improved Deflection",
+   "for": "Dome",
+   "cost": "5 cobalt",
+   "effect": "Projectile damage blocked: +20%",
+   "needs": "Dome Hull Deflection"
+  },
+  {
+   "id": "domesupplementresurrection1",
+   "name": "Dome Resurrection",
+   "for": "Dome",
+   "cost": "Supplement (from a core)",
+   "effect": "Invulnerable after a revival: 20 s · Dome revivals: 1",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "domesupplementresurrection2",
+   "name": "One More Time",
+   "for": "Dome",
+   "cost": "15 iron",
+   "effect": "Invulnerable after a revival: 30 s · Dome revivals: +1",
+   "needs": "Dome Resurrection"
+  },
+  {
+   "id": "domesupplementscraprepair1",
+   "name": "Scrap Repair",
+   "for": "Dome",
+   "cost": "Supplement, then 3 iron",
+   "effect": "Health repaired: 150 · Dome health: −75",
+   "repeat": "Yes",
+   "needs": "Cobalt Repair"
+  },
+  {
+   "id": "domesupplementscraprepair2",
+   "name": "Restoration",
+   "for": "Dome",
+   "cost": "5 water",
+   "effect": "Gives back the maximum health lost to Scrap Repair",
+   "needs": "Scrap Repair"
+  },
+  {
+   "id": "domeresourcecounters",
+   "name": "Inventory Management",
+   "for": "Dome",
+   "cost": "1 water",
+   "effect": "Stored cobalt repairs the dome in combat",
+   "needs": "Sword Dome or Artillery Dome or Tesla Dome"
+  },
+  {
+   "id": "domewavecount",
+   "name": "Cycle Counter",
+   "for": "Dome",
+   "cost": "1 water",
+   "effect": "Shows the cycle number",
+   "needs": "Inventory Management"
+  },
+  {
+   "id": "keeper1powerdrill",
+   "name": "Power Drill",
+   "for": "Engineer",
+   "cost": "Supplement (from a core)",
+   "effect": "Drill strength factor on hard rock: 1.8"
+  },
+  {
+   "id": "drill1",
+   "name": "Drill Strength 1",
+   "for": "Engineer",
+   "cost": "4 iron",
+   "effect": "Drill strength: +5"
+  },
+  {
+   "id": "drill2",
+   "name": "Drill Strength 2",
+   "for": "Engineer",
+   "cost": "8 iron",
+   "effect": "Drill strength: +11",
+   "needs": "Drill Strength 1"
+  },
+  {
+   "id": "drill3",
+   "name": "Drill Strength 3",
+   "for": "Engineer",
+   "cost": "14 iron",
+   "effect": "Drill strength: +28",
+   "needs": "Drill Strength 2"
+  },
+  {
+   "id": "drill4",
+   "name": "Drill Strength 4",
+   "for": "Engineer",
+   "cost": "22 iron",
+   "effect": "Drill strength: +56",
+   "repeat": "Yes",
+   "needs": "Drill Strength 3"
+  },
+  {
+   "id": "jetpackspeed1",
+   "name": "Speed 1",
+   "for": "Engineer",
+   "cost": "4 iron",
+   "effect": "Top speed: +18"
+  },
+  {
+   "id": "jetpackspeed2",
+   "name": "Speed 2",
+   "for": "Engineer",
+   "cost": "8 iron",
+   "effect": "Top speed: +20",
+   "needs": "Speed 1"
+  },
+  {
+   "id": "jetpackspeed3",
+   "name": "Speed 3",
+   "for": "Engineer",
+   "cost": "12 iron",
+   "effect": "Top speed: +22",
+   "needs": "Speed 2"
+  },
+  {
+   "id": "jetpackspeed4",
+   "name": "Speed 4",
+   "for": "Engineer",
+   "cost": "18 iron",
+   "effect": "Top speed: +24",
+   "needs": "Speed 3"
+  },
+  {
+   "id": "jetpackstrength1",
+   "name": "Carry Strength 1",
+   "for": "Engineer",
+   "cost": "4 iron",
+   "effect": "Speed lost per carried item: 2.15"
+  },
+  {
+   "id": "jetpackstrength2",
+   "name": "Carry Strength 2",
+   "for": "Engineer",
+   "cost": "8 iron",
+   "effect": "Speed lost per carried item: 0.9",
+   "needs": "Carry Strength 1"
+  },
+  {
+   "id": "jetpackstrength3",
+   "name": "Carry Strength 3",
+   "for": "Engineer",
+   "cost": "12 iron",
+   "effect": "Speed lost per carried item: 0.42",
+   "needs": "Carry Strength 2"
+  },
+  {
+   "id": "jetpackstrength4",
+   "name": "Carry Strength 4",
+   "for": "Engineer",
+   "cost": "20 iron",
+   "effect": "Speed lost per carried item: 0.17",
+   "needs": "Carry Strength 3"
+  },
+  {
+   "id": "keeperonewayteleporter",
+   "name": "One Way Teleporter",
+   "for": "Engineer",
+   "cost": "Supplement (from a core)",
+   "effect": "Teleports you home on a cooldown"
+  },
+  {
+   "id": "keeper2movement1",
+   "name": "Gravitational Movement 1",
+   "for": "Assessor",
+   "cost": "4 iron",
+   "effect": "Top speed: 90"
+  },
+  {
+   "id": "keeper2movement2",
+   "name": "Gravitational Movement 2",
+   "for": "Assessor",
+   "cost": "8 iron",
+   "effect": "Top speed: 120",
+   "needs": "Gravitational Movement 1"
+  },
+  {
+   "id": "keeper2movement3",
+   "name": "Gravitational Movement 3",
+   "for": "Assessor",
+   "cost": "14 iron",
+   "effect": "Top speed: 160",
+   "needs": "Gravitational Movement 2"
+  },
+  {
+   "id": "keeper2movement4",
+   "name": "Full Torque",
+   "for": "Assessor",
+   "cost": "20 iron",
+   "effect": "Top speed: 180",
+   "needs": "Gravitational Movement 3"
+  },
+  {
+   "id": "keeper2pinballdamage1",
+   "name": "Kinetic Spheres 1",
+   "for": "Assessor",
+   "cost": "4 iron",
+   "effect": "Sphere damage: 4.5 · Sphere reload: +2 s"
+  },
+  {
+   "id": "keeper2pinballdamage2",
+   "name": "Kinetic Spheres 2",
+   "for": "Assessor",
+   "cost": "8 iron",
+   "effect": "Sphere damage: 14 · Sphere reload: +2 s",
+   "needs": "Kinetic Spheres 1"
+  },
+  {
+   "id": "keeper2pinballdamage3",
+   "name": "Kinetic Spheres 3",
+   "for": "Assessor",
+   "cost": "14 iron",
+   "effect": "Sphere damage: 30 · Sphere reload: +2 s",
+   "needs": "Kinetic Spheres 2"
+  },
+  {
+   "id": "keeper2pinballdamage4",
+   "name": "Kinetic Spheres 4",
+   "for": "Assessor",
+   "cost": "28 iron",
+   "effect": "Sphere damage: ×2.5",
+   "repeat": "Yes",
+   "needs": "Kinetic Spheres 3"
+  },
+  {
+   "id": "keeper2bundle1",
+   "name": "Center Marker",
+   "for": "Assessor",
+   "cost": "4 iron",
+   "effect": "Bundle lifetime: 30 s · Marks the centre shaft"
+  },
+  {
+   "id": "keeper2bundle2",
+   "name": "Bundle Guidance",
+   "for": "Assessor",
+   "cost": "6 iron",
+   "effect": "Steers bundles near the shaft · Bundle lifetime: 45 s · Bundle speed: 40",
+   "needs": "Center Marker"
+  },
+  {
+   "id": "keeper2bundle3",
+   "name": "Gravity Center",
+   "for": "Assessor",
+   "cost": "12 iron",
+   "effect": "Stops bundles in the centre shaft · Bundle speed: 50 · Bundle lifetime: 80 s",
+   "needs": "Bundle Guidance"
+  },
+  {
+   "id": "keeper2bundle4",
+   "name": "Powerful Bundle",
+   "for": "Assessor",
+   "cost": "18 iron",
+   "effect": "Bundle speed: 80 · Bundle lifetime: 300 s",
+   "needs": "Gravity Center"
+  },
+  {
+   "id": "keeper2pinballmorespheres1",
+   "name": "Sphere Supply",
+   "for": "Assessor",
+   "cost": "2 iron",
+   "effect": "Spheres: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "keeper2pinballspherelifetime",
+   "name": "Sphere Lifetime",
+   "for": "Assessor",
+   "cost": "4 iron",
+   "effect": "Sphere lifetime: +2 s",
+   "repeat": "Yes",
+   "needs": "Sphere Supply"
+  },
+  {
+   "id": "keeper2pinballreflect",
+   "name": "Reflection Field",
+   "for": "Assessor",
+   "cost": "6 iron",
+   "effect": "Field that bounces spheres back · Extra damage on the hit after a reflection: 40% · Action cooldown: 18 s · Field duration: 16 s",
+   "needs": "Sphere Lifetime",
+   "blocks": "Split Spheres, Explode Spheres"
+  },
+  {
+   "id": "keeper2pinballreflect2",
+   "name": "Improved Reflection",
+   "for": "Assessor",
+   "cost": "16 iron",
+   "effect": "Extra damage on the hit after a reflection: 80% · Action cooldown: 12 s · Field duration: 24 s",
+   "needs": "Reflection Field"
+  },
+  {
+   "id": "keeper2pinballexplode",
+   "name": "Explode Spheres",
+   "for": "Assessor",
+   "cost": "6 iron",
+   "effect": "Blows up your spheres in the mine · Explosion radius in blocks: 1.8 · Action cooldown: 20 s",
+   "needs": "Sphere Lifetime",
+   "blocks": "Split Spheres, Reflection Field"
+  },
+  {
+   "id": "keeper2pinballexplode2",
+   "name": "Improved Explosion",
+   "for": "Assessor",
+   "cost": "16 iron",
+   "effect": "Explosion radius in blocks: 2.5 · Action cooldown: 14 s",
+   "needs": "Explode Spheres"
+  },
+  {
+   "id": "keeper2pinballsplit",
+   "name": "Split Spheres",
+   "for": "Assessor",
+   "cost": "6 iron",
+   "effect": "Splits spheres that reach you · Action cooldown: 9 s · Lifetime kept by split spheres: 70%",
+   "needs": "Sphere Lifetime",
+   "blocks": "Explode Spheres, Reflection Field"
+  },
+  {
+   "id": "keeper2pinballsplit2",
+   "name": "Improved Split",
+   "for": "Assessor",
+   "cost": "16 iron",
+   "effect": "Action cooldown: 6.5 s · Lifetime kept by split spheres: 90%",
+   "needs": "Split Spheres"
+  },
+  {
+   "id": "keeper2rotationalmining1",
+   "name": "Compression Mining 1",
+   "for": "Assessor",
+   "cost": "6 iron",
+   "effect": "Close-range mining damage: 0.65 · Rock hardness still counting at close range: 40%"
+  },
+  {
+   "id": "keeper2rotationalmining2",
+   "name": "Compression Mining 2",
+   "for": "Assessor",
+   "cost": "20 iron",
+   "effect": "Close-range mining damage: 1.2 · Rock hardness still counting at close range: 10%",
+   "needs": "Compression Mining 1"
+  },
+  {
+   "id": "keeper2pinballdestroyadjacenttiles",
+   "name": "Cascading Impact",
+   "for": "Assessor",
+   "cost": "Supplement (from a core)",
+   "effect": "Spheres also break the blocks next to the one they hit"
+  },
+  {
+   "id": "keeper3carrylimit1",
+   "name": "Carry Capacity 1",
+   "for": "Infiltrator",
+   "cost": "3 iron",
+   "effect": "Carrier capacity: +1"
+  },
+  {
+   "id": "keeper3carrylimit2",
+   "name": "Carry Capacity 2",
+   "for": "Infiltrator",
+   "cost": "6 iron",
+   "effect": "Carrier capacity: +2",
+   "needs": "Carry Capacity 1"
+  },
+  {
+   "id": "keeper3carrylimit3",
+   "name": "Carry Capacity 3",
+   "for": "Infiltrator",
+   "cost": "14 iron",
+   "effect": "Carrier capacity: +4",
+   "needs": "Carry Capacity 2"
+  },
+  {
+   "id": "keeper3rocketcarrier",
+   "name": "Rocket Carrier",
+   "for": "Infiltrator",
+   "cost": "Supplement (from a core)",
+   "effect": "The carrier flies by itself",
+   "needs": "Carry Capacity 3"
+  },
+  {
+   "id": "keeper3doublejump",
+   "name": "Double Jump",
+   "for": "Infiltrator",
+   "cost": "2 iron",
+   "effect": "Jumps: 2 · Air control: 20%"
+  },
+  {
+   "id": "keeper3slidecontrol",
+   "name": "Slide Control",
+   "for": "Infiltrator",
+   "cost": "4 iron",
+   "effect": "Slide control: 100% · Air control: 45%",
+   "needs": "Double Jump"
+  },
+  {
+   "id": "keeper3quadjump",
+   "name": "Multi Jump",
+   "for": "Infiltrator",
+   "cost": "6 iron",
+   "effect": "Jumps: 4 · Air control: 60%",
+   "needs": "Slide Control"
+  },
+  {
+   "id": "keeper3aerialmastery",
+   "name": "Aerial Mastery",
+   "for": "Infiltrator",
+   "cost": "8 iron",
+   "effect": "Jump strength gained per jump: 0.5 · Air control: 100%",
+   "needs": "Multi Jump"
+  },
+  {
+   "id": "keeper3kunaidamage4",
+   "name": "Kunai Impact",
+   "for": "Infiltrator",
+   "cost": "8 iron",
+   "effect": "Kunai damage: ×3.6 · Kunai weakness against hard rock: −10%",
+   "repeat": "Yes"
+  },
+  {
+   "id": "keeper3kunaicooldown1",
+   "name": "Fast Throw",
+   "for": "Infiltrator",
+   "cost": "8 iron",
+   "effect": "Kunai cooldown: −0.25 s",
+   "needs": "Kunai Impact"
+  },
+  {
+   "id": "keeper3kunaicooldown2",
+   "name": "Rapid Throw",
+   "for": "Infiltrator",
+   "cost": "16 iron",
+   "effect": "Kunai cooldown: −0.2 s",
+   "needs": "Fast Throw"
+  },
+  {
+   "id": "keeper3kunaicooldown3",
+   "name": "A Thousand Kunai",
+   "for": "Infiltrator",
+   "cost": "28 iron",
+   "effect": "Kunai cooldown: −0.15 s",
+   "needs": "Rapid Throw"
+  },
+  {
+   "id": "keeper3kunaibounce1",
+   "name": "Trajectory Assist",
+   "for": "Infiltrator",
+   "cost": "6 iron",
+   "effect": "Shows where a throw lands · Sonar range in blocks: 1"
+  },
+  {
+   "id": "keeper3kunaibounce2",
+   "name": "Deep Resonance",
+   "for": "Infiltrator",
+   "cost": "10 iron",
+   "effect": "Sonar range in blocks: 2",
+   "needs": "Trajectory Assist"
+  },
+  {
+   "id": "keeper3shuriken1",
+   "name": "Shuriken",
+   "for": "Infiltrator",
+   "cost": "6 iron",
+   "effect": "Adds a large exploding shuriken · Shuriken cooldown: 15 s · Shuriken radius in blocks: 1.5"
+  },
+  {
+   "id": "keeper3shuriken2",
+   "name": "Swift Shuriken",
+   "for": "Infiltrator",
+   "cost": "12 iron",
+   "effect": "Shuriken cooldown: −5 s",
+   "needs": "Shuriken"
+  },
+  {
+   "id": "keeper3shurikencooldown1",
+   "name": "Rapid Shuriken",
+   "for": "Infiltrator",
+   "cost": "20 iron",
+   "effect": "Shuriken cooldown: −4 s",
+   "needs": "Swift Shuriken",
+   "blocks": "Strong Shuriken"
+  },
+  {
+   "id": "keeper3shurikencooldown2",
+   "name": "Incessant Shuriken",
+   "for": "Infiltrator",
+   "cost": "28 iron",
+   "effect": "Shuriken cooldown: −3 s",
+   "needs": "Rapid Shuriken"
+  },
+  {
+   "id": "keeper3shurikenstrength1",
+   "name": "Strong Shuriken",
+   "for": "Infiltrator",
+   "cost": "20 iron",
+   "effect": "Shuriken radius in blocks: 2.7 · Shuriken cooldown: +1 s",
+   "needs": "Swift Shuriken",
+   "blocks": "Rapid Shuriken"
+  },
+  {
+   "id": "keeper3shurikenstrength2",
+   "name": "Massive Shuriken",
+   "for": "Infiltrator",
+   "cost": "28 iron",
+   "effect": "Shuriken radius in blocks: 3.1 · Shuriken cooldown: +1 s",
+   "needs": "Strong Shuriken"
+  },
+  {
+   "id": "keeper4speed1",
+   "name": "Move Speed 1",
+   "for": "Beastmaster",
+   "cost": "4 iron",
+   "effect": "Move speed: 165"
+  },
+  {
+   "id": "keeper4speed2",
+   "name": "Move Speed 2",
+   "for": "Beastmaster",
+   "cost": "8 iron",
+   "effect": "Move speed: 200",
+   "needs": "Move Speed 1"
+  },
+  {
+   "id": "keeper4speed3",
+   "name": "Move Speed 3",
+   "for": "Beastmaster",
+   "cost": "20 iron",
+   "effect": "Move speed: 265",
+   "needs": "Move Speed 2"
+  },
+  {
+   "id": "keeper4extraresource",
+   "name": "Diligent Catgoblins",
+   "for": "Beastmaster",
+   "cost": "Supplement (from a core)",
+   "effect": "Chance of an extra resource: 25%",
+   "needs": "Move Speed 3"
+  },
+  {
+   "id": "keeper4ramping1",
+   "name": "Momentum",
+   "for": "Beastmaster",
+   "cost": "4 iron",
+   "effect": "Punch strength: 5 · Punches to reach full speed: 10 · Fastest punch: 0.33 s · Slowest punch: −0.02 s · Speed kept between blocks: 30%",
+   "blocks": "Frenzy, Agility"
+  },
+  {
+   "id": "keeper4ramping2",
+   "name": "Momentum 2",
+   "for": "Beastmaster",
+   "cost": "8 iron",
+   "effect": "Punch strength: 12 · Punches to reach full speed: 20 · Fastest punch: 0.24 s · Slowest punch: −0.02 s · Speed kept between blocks: 45%",
+   "needs": "Momentum"
+  },
+  {
+   "id": "keeper4ramping3",
+   "name": "Momentum 3",
+   "for": "Beastmaster",
+   "cost": "16 iron",
+   "effect": "Punch strength: 30 · Punches to reach full speed: 30 · Fastest punch: 0.18 s · Slowest punch: −0.02 s · Speed kept between blocks: 65%",
+   "needs": "Momentum 2"
+  },
+  {
+   "id": "keeper4ramping4",
+   "name": "Momentum 4",
+   "for": "Beastmaster",
+   "cost": "26 iron",
+   "effect": "Punch strength: 75 · Punches to reach full speed: 40 · Fastest punch: 0.13 s · Slowest punch: −0.02 s · Speed kept between blocks: 80%",
+   "repeat": "Yes",
+   "needs": "Momentum 3"
+  },
+  {
+   "id": "keeper4flexible1",
+   "name": "Agility",
+   "for": "Beastmaster",
+   "cost": "4 iron",
+   "effect": "Punch strength: 5 · Punches to reach full speed: 6 · Slowest punch: 0.42 s · Fastest punch: 0.36 s",
+   "blocks": "Frenzy, Momentum"
+  },
+  {
+   "id": "keeper4flexible2",
+   "name": "Agility 2",
+   "for": "Beastmaster",
+   "cost": "8 iron",
+   "effect": "Punch strength: 12 · Slowest punch: 0.36 s · Fastest punch: 0.34 s",
+   "needs": "Agility"
+  },
+  {
+   "id": "keeper4flexible3",
+   "name": "Agility 3",
+   "for": "Beastmaster",
+   "cost": "16 iron",
+   "effect": "Punch strength: 30 · Slowest punch: 0.3 s · Fastest punch: 0.3 s",
+   "needs": "Agility 2"
+  },
+  {
+   "id": "keeper4flexible4",
+   "name": "Agility 4",
+   "for": "Beastmaster",
+   "cost": "26 iron",
+   "effect": "Punch strength: 75 · Slowest punch: 0.3 s · Fastest punch: 0.25 s",
+   "repeat": "Yes",
+   "needs": "Agility 3"
+  },
+  {
+   "id": "keeper4punch1",
+   "name": "Frenzy",
+   "for": "Beastmaster",
+   "cost": "4 iron",
+   "effect": "Changing direction loses the built-up speed · Punch strength: 5 · Punches to reach full speed: 16 · Fastest punch: 0.26 s",
+   "blocks": "Agility, Momentum"
+  },
+  {
+   "id": "keeper4punch2",
+   "name": "Frenzy 2",
+   "for": "Beastmaster",
+   "cost": "8 iron",
+   "effect": "Punch strength: 12 · Punches to reach full speed: 26 · Fastest punch: 0.19 s",
+   "needs": "Frenzy"
+  },
+  {
+   "id": "keeper4punch3",
+   "name": "Frenzy 3",
+   "for": "Beastmaster",
+   "cost": "16 iron",
+   "effect": "Punch strength: 30 · Punches to reach full speed: 36 · Fastest punch: 0.14 s",
+   "needs": "Frenzy 2"
+  },
+  {
+   "id": "keeper4punch4",
+   "name": "Frenzy 4",
+   "for": "Beastmaster",
+   "cost": "26 iron",
+   "effect": "Punch strength: 75 · Punches to reach full speed: 45 · Slowest punch: 0.52 s · Fastest punch: 0.1 s",
+   "repeat": "Yes",
+   "needs": "Frenzy 3"
+  },
+  {
+   "id": "keeper4catgoblinamount",
+   "name": "Expanded Brood",
+   "for": "Beastmaster",
+   "cost": "2 iron",
+   "effect": "Catgoblins: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "keeper4catgoblindig1",
+   "name": "Catgoblin Digging",
+   "for": "Beastmaster",
+   "cost": "6 iron",
+   "effect": "Catgoblin digging speed: 1",
+   "needs": "Expanded Brood"
+  },
+  {
+   "id": "keeper4catgoblindig2",
+   "name": "Efficient Digging",
+   "for": "Beastmaster",
+   "cost": "10 iron",
+   "effect": "Catgoblin digging speed: 4",
+   "needs": "Catgoblin Digging"
+  },
+  {
+   "id": "keeper4catgoblinsleeptime",
+   "name": "Caffeine Pills",
+   "for": "Beastmaster",
+   "cost": "24 iron",
+   "effect": "Catgoblin nap: 3 s",
+   "needs": "Efficient Digging"
+  },
+  {
+   "id": "keeper4squad1",
+   "name": "Tunnel Squad",
+   "for": "Beastmaster",
+   "cost": "4 iron",
+   "effect": "Tunnel squads: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "keeper4autospawnminers",
+   "name": "Eager Squad",
+   "for": "Beastmaster",
+   "cost": "5 iron",
+   "effect": "Squads start digging by themselves",
+   "needs": "Tunnel Squad"
+  },
+  {
+   "id": "keeper4squad2",
+   "name": "Large Squad",
+   "for": "Beastmaster",
+   "cost": "10 iron",
+   "effect": "Catgoblins per squad: 4 · Squad duration: 20 s",
+   "needs": "Eager Squad"
+  },
+  {
+   "id": "keeper4squad3",
+   "name": "Massive Squad",
+   "for": "Beastmaster",
+   "cost": "15 iron",
+   "effect": "Catgoblins per squad: 5 · Squad duration: 24 s",
+   "needs": "Large Squad"
+  },
+  {
+   "id": "laserstrength1",
+   "name": "Power 1",
+   "for": "Laser",
+   "cost": "6 iron",
+   "effect": "Damage per second: 30 · Stun strength: +0.1 · Move speed kept while firing: 38%"
+  },
+  {
+   "id": "laserstrength2",
+   "name": "Power 2",
+   "for": "Laser",
+   "cost": "12 iron",
+   "effect": "Damage per second: 55 · Stun strength: +0.1 · Move speed kept while firing: 24%",
+   "needs": "Power 1"
+  },
+  {
+   "id": "laserstrength3",
+   "name": "Power 3",
+   "for": "Laser",
+   "cost": "20 iron",
+   "effect": "Damage per second: 110 · Stun strength: +0.2 · Move speed kept while firing: 15% · Laser move speed: −0.02",
+   "needs": "Power 2"
+  },
+  {
+   "id": "laserstrength4",
+   "name": "Power 4",
+   "for": "Laser",
+   "cost": "32 iron",
+   "effect": "Damage per second: 210 · Stun strength: +0.3 · Move speed kept while firing: 5% · Laser move speed: −0.04",
+   "needs": "Power 3"
+  },
+  {
+   "id": "doublelaser",
+   "name": "Double Laser",
+   "for": "Laser",
+   "cost": "Supplement (from a core)",
+   "effect": "Move speed kept while firing: +10% · Laser move speed: +0.04",
+   "needs": "Power 3"
+  },
+  {
+   "id": "laserhitprojectiles",
+   "name": "Dissolve Projectiles",
+   "for": "Laser",
+   "cost": "24 iron",
+   "effect": "The beam destroys energy projectiles",
+   "needs": "Power 2"
+  },
+  {
+   "id": "laseraimline",
+   "name": "Laser Sight",
+   "for": "Laser",
+   "cost": "4 iron",
+   "effect": "Shows an aim line"
+  },
+  {
+   "id": "lasermove1",
+   "name": "Move Speed 1",
+   "for": "Laser",
+   "cost": "6 iron",
+   "effect": "Laser move speed: +0.1"
+  },
+  {
+   "id": "laserbend",
+   "name": "Swivel Head Laser",
+   "for": "Laser",
+   "cost": "16 iron",
+   "effect": "Automatic aim, in degrees: 6",
+   "needs": "Move Speed 1"
+  },
+  {
+   "id": "lasermove2",
+   "name": "Move Speed 2",
+   "for": "Laser",
+   "cost": "10 iron",
+   "effect": "Laser move speed: +0.15",
+   "needs": "Move Speed 1"
+  },
+  {
+   "id": "lasermove3",
+   "name": "Move Speed 3",
+   "for": "Laser",
+   "cost": "20 iron",
+   "effect": "Laser move speed: +0.2",
+   "needs": "Move Speed 2"
+  },
+  {
+   "id": "swordblade1",
+   "name": "Slice Improvement",
+   "for": "Sword",
+   "cost": "6 iron",
+   "effect": "Slice damage: +15 · Swing acceleration: +0.4"
+  },
+  {
+   "id": "swordlargeblade1",
+   "name": "Heavy Blade 1",
+   "for": "Sword",
+   "cost": "12 iron",
+   "effect": "Slice damage: +50 · Stab damage: +10",
+   "needs": "Slice Improvement",
+   "blocks": "Long Blade 1"
+  },
+  {
+   "id": "swordlargeblade2",
+   "name": "Heavy Blade 2",
+   "for": "Sword",
+   "cost": "20 iron",
+   "effect": "Slice damage: +80 · Stab damage: +10 · Swing acceleration: −0.25",
+   "needs": "Heavy Blade 1"
+  },
+  {
+   "id": "swordlargeblade3",
+   "name": "Heavy Blade 3",
+   "for": "Sword",
+   "cost": "30 iron",
+   "effect": "Slice damage: +500 · Stab damage: +20 · Swing acceleration: −0.25",
+   "needs": "Heavy Blade 2"
+  },
+  {
+   "id": "swordlongblade1",
+   "name": "Long Blade 1",
+   "for": "Sword",
+   "cost": "12 iron",
+   "effect": "Swing acceleration: +0.4 · Slice damage: +15 · Stab damage: +5",
+   "needs": "Slice Improvement",
+   "blocks": "Heavy Blade 1"
+  },
+  {
+   "id": "swordlongblade2",
+   "name": "Long Blade 2",
+   "for": "Sword",
+   "cost": "20 iron",
+   "effect": "Swing acceleration: +0.3 · Stab damage: +10 · Slice damage: +15",
+   "needs": "Long Blade 1"
+  },
+  {
+   "id": "swordelectrified",
+   "name": "Electrified Blade",
+   "for": "Sword",
+   "cost": "30 iron",
+   "effect": "Slice damage: +15 · Electric damage: 10 · Stab damage: +10",
+   "needs": "Long Blade 2"
+  },
+  {
+   "id": "swordaimline",
+   "name": "Aim Line",
+   "for": "Sword",
+   "cost": "3 iron",
+   "effect": "Shows where the stab goes"
+  },
+  {
+   "id": "swordextendlong1",
+   "name": "Long Stab 1",
+   "for": "Sword",
+   "cost": "5 iron",
+   "effect": "Stab damage: +40 · Stab range: +1000 · Stab cooldown: +0.5 s",
+   "blocks": "Fast Stab 1"
+  },
+  {
+   "id": "swordextendlong2",
+   "name": "Long Stab 2",
+   "for": "Sword",
+   "cost": "10 iron",
+   "effect": "Stab damage: +100 · Stab range: +1500 · Stab cooldown: +0.5 s",
+   "needs": "Long Stab 1"
+  },
+  {
+   "id": "swordextendlong3",
+   "name": "Long Stab 3",
+   "for": "Sword",
+   "cost": "20 iron",
+   "effect": "The stab keeps going through targets · Stab range: +2000 · Stab cooldown: +0.5 s",
+   "needs": "Long Stab 2"
+  },
+  {
+   "id": "swordstabexplode",
+   "name": "Stab Bomb Delivery",
+   "for": "Sword",
+   "cost": "Supplement (from a core)",
+   "effect": "Bomb damage on the stab: 200 · Stab cooldown: +1 s",
+   "needs": "Long Stab 3 or Javelin"
+  },
+  {
+   "id": "swordstabfast1",
+   "name": "Fast Stab 1",
+   "for": "Sword",
+   "cost": "5 iron",
+   "effect": "Stab cooldown: −1 s · Stab damage: +15",
+   "blocks": "Long Stab 1"
+  },
+  {
+   "id": "swordstabfast2",
+   "name": "Fast Stab 2",
+   "for": "Sword",
+   "cost": "10 iron",
+   "effect": "Stab cooldown: −0.8 s · Stab damage: +30",
+   "needs": "Fast Stab 1"
+  },
+  {
+   "id": "swordstabshoot",
+   "name": "Javelin",
+   "for": "Sword",
+   "cost": "20 iron",
+   "effect": "The stab becomes a thrown javelin · Stab damage: +70",
+   "needs": "Fast Stab 2"
+  },
+  {
+   "id": "swordreflection1",
+   "name": "Reflection 1",
+   "for": "Sword",
+   "cost": "6 iron",
+   "effect": "Shield pad size: +1 · The pad reflects energy projectiles"
+  },
+  {
+   "id": "swordreflection2",
+   "name": "Reflection 2",
+   "for": "Sword",
+   "cost": "8 iron",
+   "effect": "Shield pad size: +1",
+   "needs": "Reflection 1"
+  },
+  {
+   "id": "swordreflection3",
+   "name": "Reflection 3",
+   "for": "Sword",
+   "cost": "14 iron",
+   "effect": "Shield pad size: +1",
+   "needs": "Reflection 2"
+  },
+  {
+   "id": "swordfastreflection",
+   "name": "Accelerated Reflection",
+   "for": "Sword",
+   "cost": "8 iron",
+   "effect": "Speed factor of reflected shots: 3",
+   "needs": "Reflection 1"
+  },
+  {
+   "id": "swordexplosivereflection",
+   "name": "Explosive Reflection",
+   "for": "Sword",
+   "cost": "16 iron",
+   "effect": "Reflected shots explode",
+   "needs": "Accelerated Reflection"
+  },
+  {
+   "id": "artillerydirecthit1",
+   "name": "Monster Buster 1",
+   "for": "Artillery",
+   "cost": "6 iron",
+   "effect": "Shell damage: 60 · Damage on a direct hit: ×2",
+   "blocks": "Volatile Explosives 1"
+  },
+  {
+   "id": "artillerydirecthit2",
+   "name": "Monster Buster 2",
+   "for": "Artillery",
+   "cost": "12 iron",
+   "effect": "Shell damage: 100 · Shell reload: −0.25 s · Damage on a direct hit: ×3",
+   "needs": "Monster Buster 1"
+  },
+  {
+   "id": "artillerydirecthit3",
+   "name": "Monster Buster 3",
+   "for": "Artillery",
+   "cost": "20 iron",
+   "effect": "Shell damage: 150 · Shell reload: −0.25 s · Damage on a direct hit: ×4",
+   "needs": "Monster Buster 2"
+  },
+  {
+   "id": "artillerydirecthit4",
+   "name": "Monster Buster 4",
+   "for": "Artillery",
+   "cost": "30 iron",
+   "effect": "Shell damage: 220 · Damage on a direct hit: ×6",
+   "needs": "Monster Buster 3",
+   "blocks": "Quadruple Shell, Swift Reload"
+  },
+  {
+   "id": "artillerygrenadefastreload",
+   "name": "Swift Reload",
+   "for": "Artillery",
+   "cost": "30 iron",
+   "effect": "Shell reload: ×0.5",
+   "needs": "Volatile Explosives 2 or Monster Buster 3",
+   "blocks": "Quadruple Shell, Monster Buster 4"
+  },
+  {
+   "id": "artilleryrotation1",
+   "name": "Wide Rotation",
+   "for": "Artillery",
+   "cost": "12 iron",
+   "effect": "Rotation limit, in degrees: 40",
+   "needs": "Double Shell or Monster Buster 2"
+  },
+  {
+   "id": "artilleryrotation2",
+   "name": "Fast Rotation",
+   "for": "Artillery",
+   "cost": "8 iron",
+   "effect": "Rotation speed: +0.35",
+   "needs": "Volatile Explosives 1 or Monster Buster 1"
+  },
+  {
+   "id": "artillerysplash1",
+   "name": "Volatile Explosives 1",
+   "for": "Artillery",
+   "cost": "6 iron",
+   "effect": "Shell damage: 50 · Explosion radius: 80",
+   "blocks": "Monster Buster 1"
+  },
+  {
+   "id": "artillerysplash2",
+   "name": "Double Shell",
+   "for": "Artillery",
+   "cost": "12 iron",
+   "effect": "Shells per shot: +1 · Damage on a direct hit: ×1.4 · Explosion radius: 100 · Shell reload: +0.5 s",
+   "needs": "Volatile Explosives 1"
+  },
+  {
+   "id": "artillerysplash3",
+   "name": "Volatile Explosives 2",
+   "for": "Artillery",
+   "cost": "20 iron",
+   "effect": "Explosion radius: 120 · Shell damage: 80",
+   "needs": "Double Shell"
+  },
+  {
+   "id": "artillerysplash4",
+   "name": "Quadruple Shell",
+   "for": "Artillery",
+   "cost": "30 iron",
+   "effect": "Shells per shot: +2 · Damage on a direct hit: ×1.2 · Shell damage: 100 · Explosion radius: 140 · Shell reload: +0.5 s",
+   "needs": "Volatile Explosives 2",
+   "blocks": "Monster Buster 4, Swift Reload"
+  },
+  {
+   "id": "artilleryshotstun",
+   "name": "Deafening Blast",
+   "for": "Artillery",
+   "cost": "Supplement (from a core)",
+   "effect": "Firing the mortar stuns nearby monsters"
+  },
+  {
+   "id": "artillerymachinegun1",
+   "name": "Improved Anti-Air Gun",
+   "for": "Artillery",
+   "cost": "4 iron",
+   "effect": "Shows an aim line · Time between bullets: 0.125 s"
+  },
+  {
+   "id": "artillerymachinegun2",
+   "name": "Fast Fire 1",
+   "for": "Artillery",
+   "cost": "8 iron",
+   "effect": "Time between bullets: 0.095 s",
+   "needs": "Improved Anti-Air Gun"
+  },
+  {
+   "id": "artillerymachinegun3",
+   "name": "Fast Fire 2",
+   "for": "Artillery",
+   "cost": "14 iron",
+   "effect": "Time between bullets: 0.07 s",
+   "needs": "Fast Fire 1",
+   "blocks": "Homing Rockets 1"
+  },
+  {
+   "id": "artillerydoublemachinegun",
+   "name": "Double Barrel",
+   "for": "Artillery",
+   "cost": "26 iron",
+   "effect": "Time between bullets: 0.05 s · Anti-air barrels: 2",
+   "needs": "Fast Fire 2"
+  },
+  {
+   "id": "artillerymachinegunhoming1",
+   "name": "Homing Rockets 1",
+   "for": "Artillery",
+   "cost": "14 iron",
+   "effect": "Bullet damage: 10 · Time between bullets: 0.4 s · Anti-air shots home in",
+   "needs": "Fast Fire 1",
+   "blocks": "Fast Fire 2"
+  },
+  {
+   "id": "artillerymachinegunhoming2",
+   "name": "Homing Rockets 2",
+   "for": "Artillery",
+   "cost": "26 iron",
+   "effect": "Bullet damage: 20",
+   "needs": "Homing Rockets 1"
+  },
+  {
+   "id": "teslaspeed1",
+   "name": "Reticle Speed 1",
+   "for": "Tesla",
+   "cost": "4 iron",
+   "effect": "Reticle speed: 200"
+  },
+  {
+   "id": "teslaspeed2",
+   "name": "Reticle Speed 2",
+   "for": "Tesla",
+   "cost": "6 iron",
+   "effect": "Reticle speed: 260",
+   "needs": "Reticle Speed 1"
+  },
+  {
+   "id": "teslaspeed3",
+   "name": "Reticle Speed 3",
+   "for": "Tesla",
+   "cost": "12 iron",
+   "effect": "Reticle speed: 330",
+   "needs": "Reticle Speed 2"
+  },
+  {
+   "id": "teslaspeed4",
+   "name": "Reticle Speed 4",
+   "for": "Tesla",
+   "cost": "20 iron",
+   "effect": "Reticle speed: 410",
+   "needs": "Reticle Speed 3"
+  },
+  {
+   "id": "teslapower1",
+   "name": "Shot Power 1",
+   "for": "Tesla",
+   "cost": "6 iron",
+   "effect": "Shot damage: 50"
+  },
+  {
+   "id": "teslapower2",
+   "name": "Shot Power 2",
+   "for": "Tesla",
+   "cost": "12 iron",
+   "effect": "Shot damage: 80",
+   "needs": "Shot Power 1"
+  },
+  {
+   "id": "teslapower3",
+   "name": "Shot Power 3",
+   "for": "Tesla",
+   "cost": "18 iron",
+   "effect": "Shot damage: 115",
+   "needs": "Shot Power 2"
+  },
+  {
+   "id": "teslapower4",
+   "name": "Shot Power 4",
+   "for": "Tesla",
+   "cost": "26 iron",
+   "effect": "Shot damage: 155",
+   "needs": "Shot Power 3"
+  },
+  {
+   "id": "teslatiming1",
+   "name": "Perfect Timing",
+   "for": "Tesla",
+   "cost": "Supplement (from a core)",
+   "effect": "Timing window: 0.2 s · Damage when timed right: ×2",
+   "needs": "Shot Power 2"
+  },
+  {
+   "id": "teslaquickshot",
+   "name": "Quick Shot",
+   "for": "Tesla",
+   "cost": "4 iron",
+   "effect": "Quick shot strength: 50%"
+  },
+  {
+   "id": "teslaquickshot2",
+   "name": "Powered Quick Shot",
+   "for": "Tesla",
+   "cost": "12 iron",
+   "effect": "Quick shot strength: 100%",
+   "needs": "Quick Shot"
+  },
+  {
+   "id": "teslaautoaim",
+   "name": "Auto Aim",
+   "for": "Tesla",
+   "cost": "4 iron",
+   "effect": "The reticle pulls towards monsters"
+  },
+  {
+   "id": "teslaorbs",
+   "name": "Electro Orb",
+   "for": "Tesla",
+   "cost": "4 iron",
+   "effect": "Orb damage: 25 · Orb lifetime: 6 s · Orb stun strength: 0.9"
+  },
+  {
+   "id": "teslapersistance1",
+   "name": "Persistent Orbs 1",
+   "for": "Tesla",
+   "cost": "6 iron",
+   "effect": "Orb lifetime: +2 s",
+   "needs": "Electro Orb"
+  },
+  {
+   "id": "teslapersistance2",
+   "name": "Persistent Orbs 2",
+   "for": "Tesla",
+   "cost": "8 iron",
+   "effect": "Orb lifetime: +2 s",
+   "needs": "Persistent Orbs 1"
+  },
+  {
+   "id": "teslapersistance3",
+   "name": "Persistent Orbs 3",
+   "for": "Tesla",
+   "cost": "10 iron",
+   "effect": "Orb lifetime: +2 s",
+   "needs": "Persistent Orbs 2"
+  },
+  {
+   "id": "teslaorbdamage",
+   "name": "Superconductivity",
+   "for": "Tesla",
+   "cost": "12 iron",
+   "effect": "Orb damage: 60",
+   "needs": "Persistent Orbs 2"
+  },
+  {
+   "id": "teslaorbstun",
+   "name": "Depth Effect",
+   "for": "Tesla",
+   "cost": "10 iron",
+   "effect": "Orb stun strength: 1.8",
+   "needs": "Persistent Orbs 1"
+  },
+  {
+   "id": "teslanurture",
+   "name": "Nurture Electro Orbs",
+   "for": "Tesla",
+   "cost": "6 iron",
+   "effect": "Shooting an orb feeds it",
+   "needs": "Electro Orb"
+  },
+  {
+   "id": "shieldstrength1",
+   "name": "Strength 1",
+   "for": "Shield",
+   "cost": "4 iron + 2 water",
+   "effect": "Shield strength: 70"
+  },
+  {
+   "id": "shieldstrength2",
+   "name": "Strength 2",
+   "for": "Shield",
+   "cost": "6 iron + 3 water",
+   "effect": "Shield strength: 100",
+   "needs": "Strength 1"
+  },
+  {
+   "id": "shieldstrength3",
+   "name": "Strength 3",
+   "for": "Shield",
+   "cost": "10 iron + 4 water",
+   "effect": "Shield strength: 140",
+   "needs": "Strength 2"
+  },
+  {
+   "id": "shieldbattleelectroblast",
+   "name": "Electro Blast",
+   "for": "Shield",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Ability duration: 4 s · Electric damage per second: 30 · Blast stun strength: 3 · Uses per battle: 1",
+   "blocks": "Invulnerability, Reflection"
+  },
+  {
+   "id": "shieldbattlelongerafterdepletion",
+   "name": "Depletion Boost",
+   "for": "Shield",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Extra time when the shield is empty: 2 s · Ability duration: 7 s · Electric damage per second: 40",
+   "needs": "Electro Blast"
+  },
+  {
+   "id": "shieldbattleblastdamage",
+   "name": "Deadly Blast",
+   "for": "Shield",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Electric damage per second: 80 · Extra time when the shield is empty: 3 s · Blast stun strength: 10 · Uses per battle: 2",
+   "needs": "Depletion Boost"
+  },
+  {
+   "id": "shieldbattleinvulnerable",
+   "name": "Invulnerability",
+   "for": "Shield",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Makes the dome invulnerable for a moment · Ability duration: 4 s · Uses per battle: 1",
+   "blocks": "Electro Blast, Reflection"
+  },
+  {
+   "id": "shieldbattleactivateondepletion",
+   "name": "Activate on Depletion",
+   "for": "Shield",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Triggers by itself when the shield runs out",
+   "needs": "Invulnerability"
+  },
+  {
+   "id": "shieldbattledestructionprevention",
+   "name": "Last Stand",
+   "for": "Shield",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Extra time when the dome would fall: 15 s",
+   "needs": "Activate on Depletion"
+  },
+  {
+   "id": "shieldbattlereflect",
+   "name": "Reflection",
+   "for": "Shield",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Throws shots back · Ability duration: 5 s · Uses per battle: 1",
+   "blocks": "Electro Blast, Invulnerability"
+  },
+  {
+   "id": "shieldbattlereflectshortuses",
+   "name": "Timed Reflection",
+   "for": "Shield",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Uses per battle: 2 · Ability duration: 6 s",
+   "needs": "Reflection"
+  },
+  {
+   "id": "shieldbattlereflectspeed",
+   "name": "Accelerated Reflection",
+   "for": "Shield",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Uses per battle: 3 · Ability duration: 7 s",
+   "needs": "Timed Reflection"
+  },
+  {
+   "id": "shieldovercharge",
+   "name": "Overcharge Shield",
+   "for": "Shield",
+   "cost": "2 iron",
+   "effect": "Overcharge strength: 60"
+  },
+  {
+   "id": "shieldoverchargestrength1",
+   "name": "Overcharge Shield Strength 1",
+   "for": "Shield",
+   "cost": "6 iron",
+   "effect": "Overcharge strength: 100",
+   "needs": "Overcharge Shield"
+  },
+  {
+   "id": "shieldoverchargestrength2",
+   "name": "Overcharge Shield Strength 2",
+   "for": "Shield",
+   "cost": "14 iron",
+   "effect": "Overcharge strength: 180",
+   "needs": "Overcharge Shield Strength 1"
+  },
+  {
+   "id": "repellentdelay1",
+   "name": "Delay 1",
+   "for": "Repellent",
+   "cost": "4 iron + 2 water",
+   "effect": "Wave delay: 0.32 of a cycle · Production time: 1.2 of a cycle"
+  },
+  {
+   "id": "repellentdelay2",
+   "name": "Delay 2",
+   "for": "Repellent",
+   "cost": "8 iron + 3 water",
+   "effect": "Wave delay: 0.4 of a cycle · Production time: 1 of a cycle",
+   "needs": "Delay 1"
+  },
+  {
+   "id": "repellentdelay3",
+   "name": "Delay 3",
+   "for": "Repellent",
+   "cost": "15 iron + 4 water",
+   "effect": "Wave delay: 0.5 of a cycle · Production time: 0.9 of a cycle",
+   "needs": "Delay 2"
+  },
+  {
+   "id": "repellentbattlehealthreduction",
+   "name": "Wither",
+   "for": "Repellent",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Uses per battle: 1 · Ability duration: 6 s · Extra damage taken by monsters: 50%",
+   "blocks": "Debilitate"
+  },
+  {
+   "id": "repellentbattlelongerhealthreduction",
+   "name": "Intense Withering",
+   "for": "Repellent",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Extra damage taken by monsters: 100%",
+   "needs": "Wither"
+  },
+  {
+   "id": "repellentbattledamageovertime",
+   "name": "Toxic Fumes",
+   "for": "Repellent",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Extra damage taken by monsters: 200% · Damage per second to monsters: 1",
+   "needs": "Intense Withering"
+  },
+  {
+   "id": "repellentbattleslowdown",
+   "name": "Debilitate",
+   "for": "Repellent",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Uses per battle: 1 · Ability duration: 8 s · Monster slowdown: 50%",
+   "blocks": "Wither"
+  },
+  {
+   "id": "repellentbattlestrongerslowdown1",
+   "name": "Stagnation",
+   "for": "Repellent",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Ability duration: 12 s · Monster slowdown: 60%",
+   "needs": "Debilitate",
+   "blocks": "Paralysis"
+  },
+  {
+   "id": "repellentbattlestrongerslowdown2",
+   "name": "Strong Stagnation",
+   "for": "Repellent",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Ability duration: 16 s · Monster slowdown: 70%",
+   "needs": "Stagnation"
+  },
+  {
+   "id": "repellentbattleslowdownstun1",
+   "name": "Paralysis",
+   "for": "Repellent",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Ability duration: 2 s · Monster slowdown: 100% · Uses per battle: 2",
+   "needs": "Debilitate",
+   "blocks": "Stagnation"
+  },
+  {
+   "id": "repellentbattleslowdownstun2",
+   "name": "Strong Paralysis",
+   "for": "Repellent",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Ability duration: 3 s · Uses per battle: 3",
+   "needs": "Paralysis"
+  },
+  {
+   "id": "repellentovercharge",
+   "name": "Overcharge Repellent",
+   "for": "Repellent",
+   "cost": "2 iron",
+   "effect": "Longer ability when overcharged: 30%"
+  },
+  {
+   "id": "repellentoverchargeduration1",
+   "name": "Improved Overcharge",
+   "for": "Repellent",
+   "cost": "6 iron",
+   "effect": "Longer ability when overcharged: 50%",
+   "needs": "Overcharge Repellent"
+  },
+  {
+   "id": "repellentoverchargeduration2",
+   "name": "Intense Overcharge",
+   "for": "Repellent",
+   "cost": "14 iron",
+   "effect": "Longer ability when overcharged: 75%",
+   "needs": "Improved Overcharge"
+  },
+  {
+   "id": "orchardduration1",
+   "name": "Fruit 1",
+   "for": "Orchard",
+   "cost": "4 iron + 2 water",
+   "effect": "Fruit duration: +0.15 of a cycle · Move speed from fruit: +15 · Mining strength from fruit: +10% · Growth time: 1.3 of a cycle"
+  },
+  {
+   "id": "orchardduration2",
+   "name": "Fruit 2",
+   "for": "Orchard",
+   "cost": "8 iron + 3 water",
+   "effect": "Fruit duration: +0.2 of a cycle · Move speed from fruit: +25 · Mining strength from fruit: +15% · Growth time: 1.1 of a cycle",
+   "needs": "Fruit 1"
+  },
+  {
+   "id": "orchardduration3",
+   "name": "Fruit 3",
+   "for": "Orchard",
+   "cost": "15 iron + 4 water",
+   "effect": "Fruit duration: +0.3 of a cycle · Move speed from fruit: +40 · Mining strength from fruit: +20% · Growth time: 0.9 of a cycle",
+   "needs": "Fruit 2"
+  },
+  {
+   "id": "orchardbattlerooting",
+   "name": "Snare Roots",
+   "for": "Orchard",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Roots: 4 · Use per battle: 1 · Root hold time: 8 s",
+   "blocks": "Vine Canopy"
+  },
+  {
+   "id": "orchardbattlerootingexplosion",
+   "name": "Explosive Prey",
+   "for": "Orchard",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Roots: 6 · Root explosion damage: 100 · Root hold time: 14 s",
+   "needs": "Snare Roots"
+  },
+  {
+   "id": "orchardbattlerootingmore",
+   "name": "Strong Roots",
+   "for": "Orchard",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Roots: 8 · Root hold time: 20 s · Root explosion damage: 160",
+   "needs": "Explosive Prey"
+  },
+  {
+   "id": "orchardbattleshield",
+   "name": "Vine Canopy",
+   "for": "Orchard",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Canopy layers: 1 · Use per battle: 1 · Health per layer: 50",
+   "blocks": "Snare Roots"
+  },
+  {
+   "id": "orchardbattleshieldsecondlayer",
+   "name": "Double Layer Canopy",
+   "for": "Orchard",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Canopy layers: 2 · Health per layer: 80",
+   "needs": "Vine Canopy"
+  },
+  {
+   "id": "orchardbattleshieldstrong",
+   "name": "Durable Canopy",
+   "for": "Orchard",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Health per layer: 130",
+   "needs": "Double Layer Canopy"
+  },
+  {
+   "id": "orchardovercharge",
+   "name": "Overcharge Orchard",
+   "for": "Orchard",
+   "cost": "2 iron",
+   "effect": "Stronger ability when overcharged: 30%"
+  },
+  {
+   "id": "orchardovercharge2",
+   "name": "Improved Overcharge",
+   "for": "Orchard",
+   "cost": "6 iron",
+   "effect": "Extra ability use when overcharged: 1 · Stronger ability when overcharged: 50%",
+   "needs": "Overcharge Orchard"
+  },
+  {
+   "id": "orchardovercharge3",
+   "name": "Intense Overcharge",
+   "for": "Orchard",
+   "cost": "14 iron",
+   "effect": "Stronger ability when overcharged: 80%",
+   "needs": "Improved Overcharge"
+  },
+  {
+   "id": "droneyarddrones",
+   "name": "Transport Drone",
+   "for": "Droneyard",
+   "cost": "0 iron + 1 water",
+   "effect": "Transport drones: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "droneyarddronespeed1",
+   "name": "Drone Speed",
+   "for": "Droneyard",
+   "cost": "3 iron + 1 water",
+   "effect": "Drone speed: +10",
+   "repeat": "Yes",
+   "needs": "Transport Drone"
+  },
+  {
+   "id": "droneyardbattlegrid",
+   "name": "Battle Grid",
+   "for": "Droneyard",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Battle drones: 6 · Shots per drone: 10 · Spawn time: 5 s",
+   "blocks": "Parasitic Drones"
+  },
+  {
+   "id": "droneyardbattlegridquick1",
+   "name": "Quick Drones",
+   "for": "Droneyard",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Battle drones: 8 · Spawn time: 3 s",
+   "needs": "Battle Grid",
+   "blocks": "Long Lasting Drones"
+  },
+  {
+   "id": "droneyardbattlegridquick2",
+   "name": "Instant Drones",
+   "for": "Droneyard",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Battle drones: 12 · Spawn time: 1 s",
+   "needs": "Quick Drones"
+  },
+  {
+   "id": "droneyardbattlegridlong1",
+   "name": "Long Lasting Drones",
+   "for": "Droneyard",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Battle drones: 10 · Shots per drone: 16",
+   "needs": "Battle Grid",
+   "blocks": "Quick Drones"
+  },
+  {
+   "id": "droneyardbattlegridlong2",
+   "name": "Drone Horde",
+   "for": "Droneyard",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Battle drones: 18 · Shots per drone: 32",
+   "needs": "Long Lasting Drones"
+  },
+  {
+   "id": "droneyardparasites",
+   "name": "Parasitic Drones",
+   "for": "Droneyard",
+   "cost": "4 iron + 1 cobalt",
+   "effect": "Battle drones: 4 · Effect of parasitic drones: 30% · Uses per battle: 1",
+   "blocks": "Battle Grid"
+  },
+  {
+   "id": "droneyardparasites2",
+   "name": "Parasitic Drones 2",
+   "for": "Droneyard",
+   "cost": "8 iron + 1 cobalt",
+   "effect": "Battle drones: 6 · Effect of parasitic drones: 40% · Uses per battle: 2",
+   "needs": "Parasitic Drones"
+  },
+  {
+   "id": "droneyardparasites3",
+   "name": "Parasitic Drones 3",
+   "for": "Droneyard",
+   "cost": "15 iron + 1 cobalt",
+   "effect": "Battle drones: 10 · Effect of parasitic drones: 50% · Uses per battle: 3",
+   "needs": "Parasitic Drones 2"
+  },
+  {
+   "id": "droneyardovercharge1",
+   "name": "Overcharge Droneyard",
+   "for": "Droneyard",
+   "cost": "2 iron",
+   "effect": "More battle drones when overcharged: 30%"
+  },
+  {
+   "id": "droneyardovercharge2",
+   "name": "Improved Overcharge",
+   "for": "Droneyard",
+   "cost": "6 iron",
+   "effect": "Stronger battle drones when overcharged: 40%",
+   "needs": "Overcharge Droneyard"
+  },
+  {
+   "id": "droneyardovercharge3",
+   "name": "Extensive Overcharge",
+   "for": "Droneyard",
+   "cost": "14 iron",
+   "effect": "More battle drones when overcharged: 70%",
+   "needs": "Improved Overcharge"
+  },
+  {
+   "id": "furnaceironfiring",
+   "name": "Iron Fuel",
+   "for": "Furnace",
+   "cost": "1 water",
+   "effect": "Wave delay per iron: 10 s · Iron held: 4 · Iron burn time: 1 of a cycle"
+  },
+  {
+   "id": "furnacestrongironfiring",
+   "name": "Enhanced Iron Fuel",
+   "for": "Furnace",
+   "cost": "3 water",
+   "effect": "Wave delay per iron: 15 s",
+   "needs": "Iron Fuel",
+   "blocks": "Durable Iron Fuel"
+  },
+  {
+   "id": "furnacelastingironfiring",
+   "name": "Durable Iron Fuel",
+   "for": "Furnace",
+   "cost": "3 water",
+   "effect": "Iron burn time: 4 of a cycle",
+   "needs": "Iron Fuel",
+   "blocks": "Enhanced Iron Fuel"
+  },
+  {
+   "id": "furnacebasedelay",
+   "name": "Dazing Fumes",
+   "for": "Furnace",
+   "cost": "4 iron + 3 water",
+   "effect": "Constant wave delay: 20 s"
+  },
+  {
+   "id": "furnaceslowdown",
+   "name": "Numbing Fumes",
+   "for": "Furnace",
+   "cost": "Supplement (from a core)",
+   "effect": "Monster move speed: ×0.7",
+   "needs": "Dazing Fumes"
+  },
+  {
+   "id": "furnacewaterfiring",
+   "name": "Water Fuel",
+   "for": "Furnace",
+   "cost": "4 iron",
+   "effect": "Water held: 4 · Water burn time: 2 of a cycle · Wave delay per water: 12 s"
+  },
+  {
+   "id": "furnacestrongwaterfiring",
+   "name": "Enhanced Water Fuel",
+   "for": "Furnace",
+   "cost": "10 iron",
+   "effect": "Wave delay per water: 24 s",
+   "needs": "Water Fuel",
+   "blocks": "Durable Water Fuel"
+  },
+  {
+   "id": "furnacelastingwaterfiring",
+   "name": "Durable Water Fuel",
+   "for": "Furnace",
+   "cost": "10 iron",
+   "effect": "Water burn time: 5 of a cycle",
+   "needs": "Water Fuel",
+   "blocks": "Enhanced Water Fuel"
+  },
+  {
+   "id": "extractorquickextraction",
+   "name": "Quick Worms",
+   "for": "Iron Worms",
+   "cost": "4 iron + 3 water",
+   "effect": "Extraction time: 0.12 s",
+   "blocks": "Diligent Worms"
+  },
+  {
+   "id": "extractordoublebuild",
+   "name": "Double Worm",
+   "for": "Iron Worms",
+   "cost": "10 iron + 4 water",
+   "effect": "Worms per batch: 2",
+   "needs": "Quick Worms"
+  },
+  {
+   "id": "extractordestruction",
+   "name": "Lair Implosion",
+   "for": "Iron Worms",
+   "cost": "Supplement (from a core)",
+   "effect": "The worm clears the deposit when done",
+   "needs": "Double Worm or Meticulous Worms"
+  },
+  {
+   "id": "extractorresources1",
+   "name": "Diligent Worms",
+   "for": "Iron Worms",
+   "cost": "4 iron + 3 water",
+   "effect": "Extra iron per deposit block: +1 · Extraction time: +4 s",
+   "blocks": "Quick Worms"
+  },
+  {
+   "id": "extractorresources2",
+   "name": "Meticulous Worms",
+   "for": "Iron Worms",
+   "cost": "10 iron + 4 water",
+   "effect": "Extra iron per deposit block: +1 · Extraction time: +6 s",
+   "needs": "Diligent Worms"
+  },
+  {
+   "id": "stunlaserduration1",
+   "name": "Firing Stamina 1",
+   "for": "Stun Laser",
+   "cost": "1 iron + 1 water",
+   "effect": "Fire time: 6 s · Cooldown: 2 s"
+  },
+  {
+   "id": "stunlaserduration2",
+   "name": "Firing Stamina 2",
+   "for": "Stun Laser",
+   "cost": "3 iron + 1 water",
+   "effect": "Fire time: 10 s · Cooldown: 1 s",
+   "needs": "Firing Stamina 1"
+  },
+  {
+   "id": "stunlaserduration3",
+   "name": "Firing Stamina 3",
+   "for": "Stun Laser",
+   "cost": "5 iron + 2 water",
+   "effect": "Fire time: 20 s · Cooldown: 0.5 s",
+   "needs": "Firing Stamina 2"
+  },
+  {
+   "id": "stunlaserarea",
+   "name": "Area Stun",
+   "for": "Stun Laser",
+   "cost": "Supplement (from a core)",
+   "effect": "Area stun radius: 75 · Area damage per monster and second: 3",
+   "needs": "Firing Stamina 3"
+  },
+  {
+   "id": "stunlaserstun1",
+   "name": "Stun Strength 1",
+   "for": "Stun Laser",
+   "cost": "1 iron + 2 water",
+   "effect": "Stun strength: 3",
+   "needs": "Firing Stamina 1"
+  },
+  {
+   "id": "stunlaserstun2",
+   "name": "Stun Strength 2",
+   "for": "Stun Laser",
+   "cost": "3 iron + 2 water",
+   "effect": "Stun strength: 6",
+   "needs": "Stun Strength 1"
+  },
+  {
+   "id": "stunlaserautonomy1",
+   "name": "Autonomy",
+   "for": "Stun Laser",
+   "cost": "1 water",
+   "effect": "Works without you in the dome"
+  },
+  {
+   "id": "stunlaserspeed1",
+   "name": "Speed 1",
+   "for": "Stun Laser",
+   "cost": "5 iron + 1 water",
+   "effect": "Tracking speed: +0.35"
+  },
+  {
+   "id": "stunlaserspeed2",
+   "name": "Speed 2",
+   "for": "Stun Laser",
+   "cost": "5 iron + 2 water",
+   "effect": "Tracking speed: +0.75 · Keeps tracking while cooling down",
+   "needs": "Speed 1"
+  },
+  {
+   "id": "autocannonimproved",
+   "name": "Improved Auto Cannon",
+   "for": "Auto Cannon",
+   "cost": "4 iron + 2 water",
+   "effect": "Bullet damage: 7 · Time between shots: 1.5 s · Turning speed: +0.15"
+  },
+  {
+   "id": "autocannonrateoffire1",
+   "name": "Machine Gun 1",
+   "for": "Auto Cannon",
+   "cost": "5 iron + 2 water",
+   "effect": "Time between shots: 1 s",
+   "needs": "Improved Auto Cannon",
+   "blocks": "Heavy Bullets"
+  },
+  {
+   "id": "autocannonrateoffire2",
+   "name": "Machine Gun 2",
+   "for": "Auto Cannon",
+   "cost": "8 iron + 3 water",
+   "effect": "Time between shots: 0.5 s",
+   "needs": "Machine Gun 1"
+  },
+  {
+   "id": "autocannonrateoffire3",
+   "name": "Machine Gun 3",
+   "for": "Auto Cannon",
+   "cost": "12 iron + 3 water",
+   "effect": "Time between shots: 0.25 s",
+   "needs": "Machine Gun 2"
+  },
+  {
+   "id": "autocannondamage1",
+   "name": "Heavy Bullets",
+   "for": "Auto Cannon",
+   "cost": "6 iron + 2 water",
+   "effect": "Bullet damage: 20",
+   "needs": "Improved Auto Cannon",
+   "blocks": "Machine Gun 1"
+  },
+  {
+   "id": "autocannonshotgun1",
+   "name": "Shotgun 1",
+   "for": "Auto Cannon",
+   "cost": "10 iron + 3 water",
+   "effect": "Bullets per shot: 3 · Time between shots: 2.5 s",
+   "needs": "Heavy Bullets"
+  },
+  {
+   "id": "autocannonshotgun2",
+   "name": "Shotgun 2",
+   "for": "Auto Cannon",
+   "cost": "14 iron + 4 water",
+   "effect": "Bullets per shot: 6 · Time between shots: 3.3 s",
+   "needs": "Shotgun 1"
+  },
+  {
+   "id": "autocannonspeed1",
+   "name": "Speedup",
+   "for": "Auto Cannon",
+   "cost": "3 iron + 1 water",
+   "effect": "Turning speed: +0.4"
+  },
+  {
+   "id": "autocannonautonomy",
+   "name": "Autonomy",
+   "for": "Auto Cannon",
+   "cost": "2 water",
+   "effect": "Works without you in the dome",
+   "needs": "Speedup"
+  },
+  {
+   "id": "autocannondoublefirerate",
+   "name": "Fast Firing Cannon",
+   "for": "Auto Cannon",
+   "cost": "Supplement (from a core)",
+   "effect": "Rate of fire: ×1.8",
+   "needs": "Autonomy"
+  },
+  {
+   "id": "spireburst",
+   "name": "Burst Fire",
+   "for": "Spire",
+   "cost": "3 iron + 2 water",
+   "effect": "Recharge: 6 s · Shots before it recharges: 3",
+   "blocks": "Sustained Fire"
+  },
+  {
+   "id": "spirecapacity",
+   "name": "Capacity",
+   "for": "Spire",
+   "cost": "0 iron + 2 water",
+   "effect": "Shots before it recharges: +1",
+   "repeat": "Yes",
+   "needs": "Burst Fire"
+  },
+  {
+   "id": "spiresplit1",
+   "name": "Projectile Split",
+   "for": "Spire",
+   "cost": "5 iron + 2 water",
+   "effect": "Destroyed shots split into counter-shots",
+   "needs": "Burst Fire or Sustained Fire",
+   "blocks": "Energy Trap"
+  },
+  {
+   "id": "spiresplit2",
+   "name": "Fast Split",
+   "for": "Spire",
+   "cost": "8 iron + 3 water",
+   "effect": "Split shots fly in every direction",
+   "needs": "Projectile Split"
+  },
+  {
+   "id": "spiresplit3",
+   "name": "Ground Split",
+   "for": "Spire",
+   "cost": "8 iron + 3 water",
+   "effect": "Upgrades the split shots further",
+   "needs": "Projectile Split"
+  },
+  {
+   "id": "spirestuntrap1",
+   "name": "Energy Trap",
+   "for": "Spire",
+   "cost": "5 iron + 2 water",
+   "effect": "Leaves an energy trap where it hits · Trap radius: 25 · Trap duration: 4 s",
+   "needs": "Burst Fire or Sustained Fire",
+   "blocks": "Projectile Split"
+  },
+  {
+   "id": "spirestuntrap2",
+   "name": "Catalyst Trap",
+   "for": "Spire",
+   "cost": "8 iron + 3 water",
+   "effect": "Trap radius: +8 · Trap duration: +2 s",
+   "needs": "Energy Trap"
+  },
+  {
+   "id": "spirestuntrap3",
+   "name": "Monster Trap",
+   "for": "Spire",
+   "cost": "8 iron + 3 water",
+   "effect": "Trap radius: +8 · Trap duration: +2 s · The trap stuns monsters",
+   "needs": "Energy Trap"
+  },
+  {
+   "id": "spiresustain",
+   "name": "Sustained Fire",
+   "for": "Spire",
+   "cost": "3 iron + 2 water",
+   "effect": "Recharge: 1.5 s",
+   "blocks": "Burst Fire"
+  },
+  {
+   "id": "spirespeedup",
+   "name": "Improved Cooling",
+   "for": "Spire",
+   "cost": "2 water",
+   "effect": "Recharge: −0.18 s",
+   "repeat": "Yes",
+   "needs": "Sustained Fire"
+  },
+  {
+   "id": "spireautonomy1",
+   "name": "Autonomy",
+   "for": "Spire",
+   "cost": "2 water",
+   "effect": "Works without you in the dome"
+  },
+  {
+   "id": "spireprojectileslowdown",
+   "name": "Projectile Slowdown",
+   "for": "Spire",
+   "cost": "Supplement (from a core)",
+   "effect": "Monster projectile speed: −0.4"
+  },
+  {
+   "id": "blastminingblast1",
+   "name": "Blast 1",
+   "for": "Blast Mining",
+   "cost": "2 iron + 2 water",
+   "effect": "Blast radius in blocks: 3.35 · Production time: +0.1 of a cycle"
+  },
+  {
+   "id": "blastminingblast2",
+   "name": "Blast 2",
+   "for": "Blast Mining",
+   "cost": "5 iron + 3 water",
+   "effect": "Blast radius in blocks: 4.25 · Production time: +0.1 of a cycle",
+   "needs": "Blast 1"
+  },
+  {
+   "id": "blastminingblast3",
+   "name": "Blast 3",
+   "for": "Blast Mining",
+   "cost": "10 iron + 5 water",
+   "effect": "Blast radius in blocks: 5.25 · Production time: +0.1 of a cycle",
+   "needs": "Blast 2"
+  },
+  {
+   "id": "blastminingtriple",
+   "name": "Triple Charges",
+   "for": "Blast Mining",
+   "cost": "Supplement (from a core)",
+   "effect": "Blast radius in blocks: −1 · Charges per batch: 3",
+   "needs": "Blast 3"
+  },
+  {
+   "id": "blastminingproductiontime1",
+   "name": "Production Time",
+   "for": "Blast Mining",
+   "cost": "5 iron + 3 water",
+   "effect": "Production time: −0.6 of a cycle",
+   "needs": "Blast 1"
+  },
+  {
+   "id": "blastminingstickycharge",
+   "name": "Sticky Directional Charges",
+   "for": "Blast Mining",
+   "cost": "2 iron + 2 water",
+   "effect": "Charges stick to rock",
+   "blocks": "Impact Detonation"
+  },
+  {
+   "id": "blastminingimpactdetonation",
+   "name": "Impact Detonation",
+   "for": "Blast Mining",
+   "cost": "2 iron + 2 water",
+   "effect": "Charges explode on impact",
+   "blocks": "Sticky Directional Charges"
+  },
+  {
+   "id": "probecharges",
+   "name": "Probe Charges",
+   "for": "Probe",
+   "cost": "1 iron + 2 water",
+   "effect": "Charges: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "proberange1",
+   "name": "Medium Range",
+   "for": "Probe",
+   "cost": "2 iron + 2 water",
+   "effect": "Range in blocks: +2",
+   "needs": "Probe Charges"
+  },
+  {
+   "id": "proberange2",
+   "name": "Long Range",
+   "for": "Probe",
+   "cost": "4 iron + 2 water",
+   "effect": "Range in blocks: +2",
+   "needs": "Medium Range"
+  },
+  {
+   "id": "proberange3",
+   "name": "Very Long Range",
+   "for": "Probe",
+   "cost": "8 iron + 2 water",
+   "effect": "Range in blocks: +2",
+   "needs": "Long Range"
+  },
+  {
+   "id": "probelongmarker1",
+   "name": "Marker Memory",
+   "for": "Probe",
+   "cost": "1 water",
+   "effect": "Marker time: 120 s",
+   "blocks": "Reveal Resources"
+  },
+  {
+   "id": "probedetectchambers",
+   "name": "Detect Chambers",
+   "for": "Probe",
+   "cost": "2 iron + 1 water",
+   "effect": "Shows caves and chambers",
+   "needs": "Marker Memory"
+  },
+  {
+   "id": "probelongmarker2",
+   "name": "Enduring Markers",
+   "for": "Probe",
+   "cost": "2 iron + 1 water",
+   "effect": "Marker time: 800 s",
+   "needs": "Marker Memory"
+  },
+  {
+   "id": "probepermanentrevealresources",
+   "name": "Reveal Resources",
+   "for": "Probe",
+   "cost": "3 iron + 1 water",
+   "effect": "Range in blocks: −1 · Found resources stay visible",
+   "blocks": "Marker Memory"
+  },
+  {
+   "id": "probepermanentrevealtiles",
+   "name": "Reveal Rock",
+   "for": "Probe",
+   "cost": "3 iron + 3 water",
+   "effect": "Range in blocks: −1 · Scanned rock stays visible",
+   "needs": "Reveal Resources"
+  },
+  {
+   "id": "proberechargeafterbattle",
+   "name": "Stationless Probe",
+   "for": "Probe",
+   "cost": "Supplement (from a core)",
+   "effect": "Recharges by itself · Recharge time: 0.2 of a cycle"
+  },
+  {
+   "id": "teleporterteleportduration1",
+   "name": "Teleport Duration 1",
+   "for": "Teleporter",
+   "cost": "2 iron + 1 water",
+   "effect": "Teleport time: −3 s"
+  },
+  {
+   "id": "teleporterteleportduration2",
+   "name": "Teleport Duration 2",
+   "for": "Teleporter",
+   "cost": "5 iron + 1 water",
+   "effect": "Teleport time: −2 s",
+   "needs": "Teleport Duration 1"
+  },
+  {
+   "id": "teleporterteleportresourcesback",
+   "name": "Teleport Resources",
+   "for": "Teleporter",
+   "cost": "Supplement (from a core)",
+   "effect": "Sends resources home · Time between resources: 3.8 s",
+   "needs": "Teleport Duration 2"
+  },
+  {
+   "id": "teleporterteleportitems",
+   "name": "Teleport Items",
+   "for": "Teleporter",
+   "cost": "2 water",
+   "effect": "Carried items come with you",
+   "needs": "Teleport Duration 1"
+  },
+  {
+   "id": "teleporterlightweight",
+   "name": "Lightweight Portal",
+   "for": "Teleporter",
+   "cost": "1 iron + 1 water",
+   "effect": "Speed lost while carrying the portal: 4%"
+  },
+  {
+   "id": "liftorbs",
+   "name": "Additional Orbs",
+   "for": "Lift",
+   "cost": "1 iron + 1 water",
+   "effect": "Orbs: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "liftspeed1",
+   "name": "Speed",
+   "for": "Lift",
+   "cost": "5 iron + 3 water",
+   "effect": "Orb speed: +20",
+   "needs": "Additional Orbs"
+  },
+  {
+   "id": "liftcapacity1",
+   "name": "Capacity",
+   "for": "Lift",
+   "cost": "6 iron + 3 water",
+   "effect": "Resources per orb: 5",
+   "needs": "Speed"
+  },
+  {
+   "id": "liftcarrykeeper1",
+   "name": "Keeper Lift 1",
+   "for": "Lift",
+   "cost": "2 iron + 2 water",
+   "effect": "Upward speed in the shaft: 30"
+  },
+  {
+   "id": "liftcarrykeeper2",
+   "name": "Keeper Lift 2",
+   "for": "Lift",
+   "cost": "5 iron + 3 water",
+   "effect": "Upward speed in the shaft: 70",
+   "needs": "Keeper Lift 1"
+  },
+  {
+   "id": "liftorbless",
+   "name": "Gravitational Lift",
+   "for": "Lift",
+   "cost": "Supplement (from a core)",
+   "effect": "Resources float up without orbs",
+   "needs": "Keeper Lift 2"
+  },
+  {
+   "id": "condenserspeed1",
+   "name": "Production Speed 1",
+   "for": "Condenser",
+   "cost": "4 iron + 1 water",
+   "effect": "Production time: 1.2 of a cycle"
+  },
+  {
+   "id": "condenserspeed2",
+   "name": "Production Speed 2",
+   "for": "Condenser",
+   "cost": "8 iron + 2 water",
+   "effect": "Production time: 0.8 of a cycle",
+   "needs": "Production Speed 1",
+   "blocks": "Auto Collection"
+  },
+  {
+   "id": "condenserdoublestorage",
+   "name": "Double Storage",
+   "for": "Condenser",
+   "cost": "6 iron + 1 water",
+   "effect": "Water stored: 2",
+   "needs": "Production Speed 2"
+  },
+  {
+   "id": "condenserautocollect",
+   "name": "Auto Collection",
+   "for": "Condenser",
+   "cost": "6 iron + 1 water",
+   "effect": "Collects by itself",
+   "needs": "Production Speed 1",
+   "blocks": "Production Speed 2"
+  },
+  {
+   "id": "condenserautoovercharge",
+   "name": "Auto Overcharge",
+   "for": "Condenser",
+   "cost": "Supplement (from a core)",
+   "effect": "Overcharges by itself"
+  },
+  {
+   "id": "prospectionmeterrange1",
+   "name": "Range 1",
+   "for": "Prospecting Meter",
+   "cost": "2 iron + 2 water",
+   "effect": "Range in blocks: +3"
+  },
+  {
+   "id": "prospectionmeterrange2",
+   "name": "Range 2",
+   "for": "Prospecting Meter",
+   "cost": "6 iron + 3 water",
+   "effect": "Range in blocks: +4",
+   "needs": "Range 1"
+  },
+  {
+   "id": "prospectionmeterscandelay1",
+   "name": "Improved Scan Speed",
+   "for": "Prospecting Meter",
+   "cost": "2 water",
+   "effect": "Time between scans: 0.4 s",
+   "needs": "Range 1"
+  },
+  {
+   "id": "prospectionmeterwater1",
+   "name": "Water Meter",
+   "for": "Prospecting Meter",
+   "cost": "6 iron",
+   "effect": "Also finds water"
+  },
+  {
+   "id": "prospectionmetergadget",
+   "name": "High Performance Meter",
+   "for": "Prospecting Meter",
+   "cost": "Supplement (from a core)",
+   "effect": "Also finds gadgets · Range in blocks: +6",
+   "needs": "Water Meter or Cobalt Meter"
+  },
+  {
+   "id": "prospectionmetersand1",
+   "name": "Cobalt Meter",
+   "for": "Prospecting Meter",
+   "cost": "3 iron + 3 water",
+   "effect": "Also finds cobalt"
+  },
+  {
+   "id": "suitblastermaxcharge",
+   "name": "More Charges",
+   "for": "Suit Blaster",
+   "cost": "2 iron + 2 water",
+   "effect": "Maximum charges: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "suitblasterradius1",
+   "name": "Explosion Radius 1",
+   "for": "Suit Blaster",
+   "cost": "1 iron + 1 water",
+   "effect": "Blast radius in blocks: 2",
+   "needs": "More Charges"
+  },
+  {
+   "id": "suitblasterradius2",
+   "name": "Explosion Radius 2",
+   "for": "Suit Blaster",
+   "cost": "4 iron + 2 water",
+   "effect": "Blast radius in blocks: 2.5",
+   "needs": "Explosion Radius 1"
+  },
+  {
+   "id": "suitblasterspeed1",
+   "name": "Charge Speed 1",
+   "for": "Suit Blaster",
+   "cost": "2 iron + 2 water",
+   "effect": "Charges per cycle: 2.5"
+  },
+  {
+   "id": "suitblasterspeed2",
+   "name": "Charge Speed 2",
+   "for": "Suit Blaster",
+   "cost": "5 iron + 3 water",
+   "effect": "Charges per cycle: 4",
+   "needs": "Charge Speed 1"
+  },
+  {
+   "id": "suitblasterdirectional",
+   "name": "Directional Charge",
+   "for": "Suit Blaster",
+   "cost": "Supplement (from a core)",
+   "effect": "You choose the blast direction",
+   "needs": "Charge Speed 2"
+  },
+  {
+   "id": "drillsides",
+   "name": "Side Driller",
+   "for": "Drilling Rig",
+   "cost": "2 iron + 2 water",
+   "effect": "Side drillers: +1"
+  },
+  {
+   "id": "drillsidespeed1",
+   "name": "Drill Speed 1",
+   "for": "Drilling Rig",
+   "cost": "4 iron + 2 water",
+   "effect": "Time per side block: 2.5 s",
+   "needs": "Side Driller"
+  },
+  {
+   "id": "drillsidespeed2",
+   "name": "Drill Speed 2",
+   "for": "Drilling Rig",
+   "cost": "8 iron + 2 water",
+   "effect": "Time per side block: 1.3 s",
+   "needs": "Drill Speed 1"
+  },
+  {
+   "id": "drilladditionalsides",
+   "name": "Additional Side Driller",
+   "for": "Drilling Rig",
+   "cost": "Supplement (from a core)",
+   "effect": "Side drillers: +3",
+   "needs": "Drill Speed 2"
+  },
+  {
+   "id": "drillsidepull",
+   "name": "Mineral Transportation",
+   "for": "Drilling Rig",
+   "cost": "4 iron + 2 water",
+   "effect": "Carries resources up the shaft",
+   "needs": "Drill Speed 1"
+  },
+  {
+   "id": "drillmagnetic",
+   "name": "Magnetic Casings",
+   "for": "Drilling Rig",
+   "cost": "2 iron + 2 water",
+   "effect": "The shaft pulls resources in",
+   "needs": "Side Driller"
+  },
+  {
+   "id": "drillwidetunnel",
+   "name": "Wide Tunnel",
+   "for": "Drilling Rig",
+   "cost": "2 iron + 1 water",
+   "effect": "Digs a wider tunnel"
+  },
+  {
+   "id": "chainsawdamage1",
+   "name": "Saw Size 1",
+   "for": "Buzz Saw",
+   "cost": "2 iron + 1 water",
+   "effect": "Damage per second: 20"
+  },
+  {
+   "id": "chainsawdamage2",
+   "name": "Saw Size 2",
+   "for": "Buzz Saw",
+   "cost": "4 iron + 2 water",
+   "effect": "Damage per second: 40",
+   "needs": "Saw Size 1"
+  },
+  {
+   "id": "chainsawdamage3",
+   "name": "Saw Size 3",
+   "for": "Buzz Saw",
+   "cost": "8 iron + 3 water",
+   "effect": "Damage per second: 80",
+   "needs": "Saw Size 2"
+  },
+  {
+   "id": "chainsawdouble",
+   "name": "Double Buzz Saw",
+   "for": "Buzz Saw",
+   "cost": "Supplement (from a core)",
+   "effect": "Adds a second saw",
+   "needs": "Saw Size 3"
+  },
+  {
+   "id": "chainsawspeed1",
+   "name": "Saw Speed",
+   "for": "Buzz Saw",
+   "cost": "3 iron + 1 water",
+   "effect": "Saw speed: +0.3"
+  },
+  {
+   "id": "chainsawautonomy",
+   "name": "Autonomy",
+   "for": "Buzz Saw",
+   "cost": "2 water",
+   "effect": "Works without you in the dome",
+   "needs": "Saw Speed"
+  },
+  {
+   "id": "domearmorhealth1",
+   "name": "Armor Durability 1",
+   "for": "Dome Armor",
+   "cost": "2 iron + 2 water",
+   "effect": "Dome health: +100"
+  },
+  {
+   "id": "domearmorhealth2",
+   "name": "Armor Durability 2",
+   "for": "Dome Armor",
+   "cost": "6 iron + 2 water",
+   "effect": "Dome health: +100",
+   "needs": "Armor Durability 1"
+  },
+  {
+   "id": "domearmorpulse",
+   "name": "Reactive Pulse",
+   "for": "Dome Armor",
+   "cost": "Supplement (from a core)",
+   "effect": "Damage taken before a pulse: 200 · Pulse stun: 4 s",
+   "needs": "Armor Durability 2"
+  },
+  {
+   "id": "domearmormelee1",
+   "name": "Melee Armor 1",
+   "for": "Dome Armor",
+   "cost": "2 iron + 2 water",
+   "effect": "Melee damage blocked: +15%"
+  },
+  {
+   "id": "domearmormelee2",
+   "name": "Melee Armor 2",
+   "for": "Dome Armor",
+   "cost": "6 iron + 3 water",
+   "effect": "Melee damage blocked: +15%",
+   "needs": "Melee Armor 1"
+  },
+  {
+   "id": "domearmorprojectile1",
+   "name": "Projectile Armor 1",
+   "for": "Dome Armor",
+   "cost": "2 iron + 2 water",
+   "effect": "Projectile damage blocked: +15%"
+  },
+  {
+   "id": "domearmorprojectile2",
+   "name": "Projectile Armor 2",
+   "for": "Dome Armor",
+   "cost": "6 iron + 3 water",
+   "effect": "Projectile damage blocked: +15%",
+   "needs": "Projectile Armor 1"
+  },
+  {
+   "id": "drillbotstrength1",
+   "name": "Strength 1",
+   "for": "Drillbert",
+   "cost": "1 iron + 1 water",
+   "effect": "Drill strength: +1"
+  },
+  {
+   "id": "drillbotstrength2",
+   "name": "Strength 2",
+   "for": "Drillbert",
+   "cost": "3 iron + 2 water",
+   "effect": "Drill strength: +3",
+   "needs": "Strength 1"
+  },
+  {
+   "id": "drillbotstrength3",
+   "name": "Strength 3",
+   "for": "Drillbert",
+   "cost": "5 iron + 3 water",
+   "effect": "Drill strength: +9",
+   "needs": "Strength 2"
+  },
+  {
+   "id": "drillbotduplicate",
+   "name": "Sibling",
+   "for": "Drillbert",
+   "cost": "4 water",
+   "effect": "Extra Drillbert: +1",
+   "needs": "Strength 3 or Seeking Treat or Taurine Addition"
+  },
+  {
+   "id": "drillbotduo",
+   "name": "Brave Friends",
+   "for": "Drillbert",
+   "cost": "Supplement (from a core)",
+   "effect": "Drillberts no longer fear monsters · Extra Drillbert: +2 · Drill strength: +6",
+   "needs": "Strength 3"
+  },
+  {
+   "id": "drillbotduplicate2",
+   "name": "Another Drillbert",
+   "for": "Drillbert",
+   "cost": "4 iron + 1 water",
+   "effect": "Extra Drillbert: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "drillbotbuff1",
+   "name": "Treats",
+   "for": "Drillbert",
+   "cost": "1 water",
+   "effect": "Treat growth time: 0.7 of a cycle · Energised speed: ×1.4 · Energised hits per treat: 100"
+  },
+  {
+   "id": "drillbotbuffstrength1",
+   "name": "Nutritious Treats",
+   "for": "Drillbert",
+   "cost": "2 water",
+   "effect": "Energised hits per treat: 150 · Energised speed: ×1.8",
+   "needs": "Treats"
+  },
+  {
+   "id": "drillbotbuffstrength2",
+   "name": "Taurine Addition",
+   "for": "Drillbert",
+   "cost": "4 iron + 2 water",
+   "effect": "Extra hits per treat: 400",
+   "needs": "Nutritious Treats"
+  },
+  {
+   "id": "drillbotbuffguidance",
+   "name": "Seeking Treat",
+   "for": "Drillbert",
+   "cost": "1 iron + 1 water",
+   "effect": "Treats steer Drillbert to resources",
+   "needs": "Nutritious Treats"
+  },
+  {
+   "id": "drillbotsleepless",
+   "name": "Basic Conditioning",
+   "for": "Drillbert",
+   "cost": "2 iron + 1 water",
+   "effect": "Hits before a nap: 300"
+  },
+  {
+   "id": "drillbotturnaround",
+   "name": "Advanced Conditioning",
+   "for": "Drillbert",
+   "cost": "2 iron + 2 water",
+   "effect": "Turns around at hard rock",
+   "needs": "Basic Conditioning"
+  },
+  {
+   "id": "converterirontocobalt",
+   "name": "Cobalt Conversion",
+   "for": "Resource Converter",
+   "cost": "3 water",
+   "effect": "Iron needed to make 1 cobalt: 12 · Iron made from 1 cobalt: 6"
+  },
+  {
+   "id": "converterefficientcobalt",
+   "name": "Efficient Cobalt Conversion",
+   "for": "Resource Converter",
+   "cost": "4 iron + 4 water",
+   "effect": "Iron needed to make 1 cobalt: 8 · Iron made from 1 cobalt: 10",
+   "needs": "Cobalt Conversion"
+  },
+  {
+   "id": "converterironduplication",
+   "name": "Iron Refinement",
+   "for": "Resource Converter",
+   "cost": "Supplement (from a core)",
+   "effect": "Iron made from 1 iron: 8",
+   "needs": "Efficient Cobalt Conversion"
+  },
+  {
+   "id": "converterefficientwater",
+   "name": "Efficient Water Conversion",
+   "for": "Resource Converter",
+   "cost": "3 iron + 2 water",
+   "effect": "Iron made from 1 water: 5 · Iron needed to make 1 water: 2"
+  },
+  {
+   "id": "converterefficientwaterlong",
+   "name": "Intensive Treatment",
+   "for": "Resource Converter",
+   "cost": "8 iron",
+   "effect": "Iron made from 1 water: 8 · Iron needed to make 1 water: 0.5",
+   "needs": "Efficient Water Conversion",
+   "blocks": "Swift Treatment"
+  },
+  {
+   "id": "converterefficientwatershort",
+   "name": "Swift Treatment",
+   "for": "Resource Converter",
+   "cost": "8 iron",
+   "effect": "Halves the time of water conversions",
+   "needs": "Efficient Water Conversion",
+   "blocks": "Intensive Treatment"
+  },
+  {
+   "id": "converterqueue",
+   "name": "Automated Conversion",
+   "for": "Resource Converter",
+   "cost": "2 iron + 3 water",
+   "effect": "Repeats conversions by itself"
+  },
+  {
+   "id": "stationextensionresolution",
+   "name": "High-Res Display",
+   "for": "Underground Station",
+   "cost": "2 iron + 2 water",
+   "effect": "Picture sharpness: ×1"
+  },
+  {
+   "id": "stationextensionrevealdistance1",
+   "name": "Close Rock Scan",
+   "for": "Underground Station",
+   "cost": "1 iron + 1 water",
+   "effect": "Blocks shown around the station: 3"
+  },
+  {
+   "id": "stationextensionrevealdistance2",
+   "name": "Rock Scan",
+   "for": "Underground Station",
+   "cost": "2 iron + 2 water",
+   "effect": "Blocks shown around the station: 7",
+   "needs": "Close Rock Scan"
+  },
+  {
+   "id": "stationextensionupgrades",
+   "name": "Remote Upgrades",
+   "for": "Underground Station",
+   "cost": "1 iron + 2 water",
+   "effect": "Buy upgrades from the mine"
+  },
+  {
+   "id": "stationextensionminimap",
+   "name": "Cartography",
+   "for": "Underground Station",
+   "cost": "Supplement (from a core)",
+   "effect": "Shows a map of the mine",
+   "needs": "Remote Upgrades"
+  },
+  {
+   "id": "mushroomfarmspeed1",
+   "name": "Mushroom Speed 1",
+   "for": "Mushroom Farm",
+   "cost": "2 iron + 2 water",
+   "effect": "Move speed from a mushroom: 30 · Speed boost: 14 s"
+  },
+  {
+   "id": "mushroomfarmspeed2",
+   "name": "Mushroom Speed 2",
+   "for": "Mushroom Farm",
+   "cost": "5 iron + 3 water",
+   "effect": "Move speed from a mushroom: 45 · Speed boost: 16 s",
+   "needs": "Mushroom Speed 1"
+  },
+  {
+   "id": "mushroomstack",
+   "name": "Stacked Mushrooms",
+   "for": "Mushroom Farm",
+   "cost": "Supplement (from a core)",
+   "effect": "Mushroom boosts stack",
+   "needs": "Mushroom Speed 2"
+  },
+  {
+   "id": "mushroomfarmautopickup",
+   "name": "Quick Bite",
+   "for": "Mushroom Farm",
+   "cost": "4 iron + 2 water",
+   "effect": "Mushrooms are eaten as you pass",
+   "needs": "Mushroom Mining 1 or Mushroom Speed 1"
+  },
+  {
+   "id": "mushroomfarmquickgrowth",
+   "name": "Fast Growth",
+   "for": "Mushroom Farm",
+   "cost": "4 iron + 1 water",
+   "effect": "Growth time: 0.9 of a cycle"
+  },
+  {
+   "id": "mushroomfarmdrill1",
+   "name": "Mushroom Mining 1",
+   "for": "Mushroom Farm",
+   "cost": "2 iron + 2 water",
+   "effect": "Mining strength from a mushroom: 30% · Mining boost: 8 s"
+  },
+  {
+   "id": "mushroomfarmdrill2",
+   "name": "Mushroom Mining 2",
+   "for": "Mushroom Farm",
+   "cost": "5 iron + 3 water",
+   "effect": "Mining strength from a mushroom: 50% · Mining boost: 16 s",
+   "needs": "Mushroom Mining 1"
+  },
+  {
+   "id": "resourcepackercount1",
+   "name": "Bundle Size 1",
+   "for": "Resource Packer",
+   "cost": "2 iron + 2 water",
+   "effect": "Resources per bundle: +2"
+  },
+  {
+   "id": "resourcepackercount2",
+   "name": "Bundle Size 2",
+   "for": "Resource Packer",
+   "cost": "6 iron + 3 water",
+   "effect": "Resources per bundle: +4",
+   "needs": "Bundle Size 1"
+  },
+  {
+   "id": "resourcepackercharges",
+   "name": "Charges",
+   "for": "Resource Packer",
+   "cost": "4 iron + 1 water",
+   "effect": "Charges: +1",
+   "repeat": "Yes"
+  },
+  {
+   "id": "resourcepackerquickcharge",
+   "name": "Quick Charge",
+   "for": "Resource Packer",
+   "cost": "5 iron + 2 water",
+   "effect": "Recharge: ×0.68",
+   "needs": "Charges"
+  },
+  {
+   "id": "resourcepackerconstant",
+   "name": "Masterful Packing",
+   "for": "Resource Packer",
+   "cost": "Supplement (from a core)",
+   "effect": "Recharge: ×0.11 · Resources per bundle: +2",
+   "needs": "Quick Charge"
+  },
+  {
+   "id": "shockwavedamage1",
+   "name": "Shockwave Damage 1",
+   "for": "Shockwave Hammer",
+   "cost": "4 iron + 2 water",
+   "effect": "Damage: +20 · Cooldown: +3 s"
+  },
+  {
+   "id": "shockwavedamage2",
+   "name": "Shockwave Damage 2",
+   "for": "Shockwave Hammer",
+   "cost": "8 iron + 3 water",
+   "effect": "Damage: +30 · Cooldown: +3 s",
+   "needs": "Shockwave Damage 1"
+  },
+  {
+   "id": "shockwavebig",
+   "name": "Deadly Wave",
+   "for": "Shockwave Hammer",
+   "cost": "Supplement (from a core)",
+   "effect": "Extra damage: 150% · Stun strength: +1 · Cooldown: +8 s",
+   "needs": "Shockwave Damage 2"
+  },
+  {
+   "id": "shockwavestun1",
+   "name": "Shockwave Stun 1",
+   "for": "Shockwave Hammer",
+   "cost": "2 iron + 2 water",
+   "effect": "Stun strength: +1 · Stun duration: +1 s · Cooldown: +1 s"
+  },
+  {
+   "id": "shockwavestun2",
+   "name": "Shockwave Stun 2",
+   "for": "Shockwave Hammer",
+   "cost": "5 iron + 3 water",
+   "effect": "Stun strength: +1 · Stun duration: +1 s · Cooldown: +1 s",
+   "needs": "Shockwave Stun 1"
+  },
+  {
+   "id": "rocketlauncherrockets1",
+   "name": "Barrage 1",
+   "for": "Missile Launcher",
+   "cost": "1 iron + 2 water",
+   "effect": "Missiles per launch: 3"
+  },
+  {
+   "id": "rocketlauncherrockets2",
+   "name": "Barrage 2",
+   "for": "Missile Launcher",
+   "cost": "4 iron + 3 water",
+   "effect": "Missiles per launch: 6",
+   "needs": "Barrage 1"
+  },
+  {
+   "id": "rocketlauncherrockets3",
+   "name": "Barrage 3",
+   "for": "Missile Launcher",
+   "cost": "10 iron + 4 water",
+   "effect": "Missiles per launch: 10",
+   "needs": "Barrage 2"
+  },
+  {
+   "id": "rocketlauncherdamage1",
+   "name": "Improved Missiles",
+   "for": "Missile Launcher",
+   "cost": "4 iron + 3 water",
+   "effect": "Damage per missile: 110"
+  },
+  {
+   "id": "rocketlauncherdamage2",
+   "name": "Deadly Missiles",
+   "for": "Missile Launcher",
+   "cost": "10 iron + 4 water",
+   "effect": "Damage per missile: 250",
+   "needs": "Improved Missiles"
+  },
+  {
+   "id": "rocketlauncherrestock",
+   "name": "Restock Missiles",
+   "for": "Missile Launcher",
+   "cost": "Supplement (from a core)",
+   "effect": "Restock: 15 s",
+   "needs": "Deadly Missiles"
+  }
+ ]
+}

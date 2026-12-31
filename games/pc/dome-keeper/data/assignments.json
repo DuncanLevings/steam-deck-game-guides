@@ -1,0 +1,255 @@
+{
+ "id": "assignments",
+ "entries": [
+  {
+   "id": "showdown",
+   "name": "Showdown",
+   "opens": 0,
+   "goal": "Survive 20 cycles, then one fixed final wave",
+   "challenge": "Final wave strength 8,000 (3,000 on Regular). No relic. Normal waves stay tiny.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Packer](db:gadgets/resourcepacker), [Underground Station](db:gadgets/stationextension), [Dome Armor](db:gadgets/domearmor), [Spire](db:gadgets/spire)",
+   "step": "[Play it](step:04-showdown-iron-showdown-goal)"
+  },
+  {
+   "id": "ironcontribution",
+   "name": "Iron Contribution",
+   "opens": 0,
+   "goal": "Deliver 200 iron before the time runs out",
+   "challenge": "25 minutes (30 on Regular). No monsters at all.",
+   "extra": 1,
+   "loadout": "Engineer, any dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Packer](db:gadgets/resourcepacker), [Lift](db:gadgets/lift), [Teleporter](db:gadgets/teleporter)",
+   "step": "[Play it](step:04-showdown-iron-iron-goal)"
+  },
+  {
+   "id": "unpredictable",
+   "name": "Broken Comms",
+   "opens": 0,
+   "goal": "Bring the relic home",
+   "challenge": "Waves 1.8 times as strong and 20% sooner. No proximity meter, and no extra gadget to start with.",
+   "extra": 0,
+   "loadout": "Engineer, Laser Dome, [Shield](db:gadgets/shield). Gadgets: [Teleporter](db:gadgets/teleporter), [Underground Station](db:gadgets/stationextension), [Dome Armor](db:gadgets/domearmor)",
+   "step": "[Play it](step:05-broken-comms-goal)"
+  },
+  {
+   "id": "minorvision",
+   "name": "Darkness",
+   "opens": 1,
+   "goal": "Bring the relic home",
+   "challenge": "Waves 1.8 times as strong. You only see a small circle around yourself.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Underground Station](db:gadgets/stationextension), [Probe](db:gadgets/probe), [Prospecting Meter](db:gadgets/prospectionmeter), [Lift](db:gadgets/lift)",
+   "step": "[Play it](step:06-darkness-goal)"
+  },
+  {
+   "id": "maze",
+   "name": "Maze",
+   "opens": 0,
+   "goal": "Bring the relic home",
+   "challenge": "Waves twice as strong. The mine is made of corridors and walls you cannot dig.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Teleporter](db:gadgets/teleporter), [Drilling Rig](db:gadgets/drill), [Lift](db:gadgets/lift), [Underground Station](db:gadgets/stationextension)",
+   "step": "[Play it](step:07-maze-goal)"
+  },
+  {
+   "id": "inversegravity",
+   "name": "Upside Down",
+   "opens": 0,
+   "goal": "Bring the relic home",
+   "challenge": "Waves 2.2 times as strong. Loose things fall up, towards the dome.",
+   "extra": 0,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Spire](db:gadgets/spire), [Shockwave Hammer](db:gadgets/shockwave), [Resource Packer](db:gadgets/resourcepacker)",
+   "step": "[Play it](step:08-upside-down-goal)"
+  },
+  {
+   "id": "projectilehell",
+   "name": "Projectile Hell",
+   "opens": 2,
+   "goal": "Bring the relic home",
+   "challenge": "Only monsters that shoot, at three times the strength. The final wave multiplier is 3 instead of 4.5.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Shield](db:gadgets/shield). Gadgets: [Spire](db:gadgets/spire), [Dome Armor](db:gadgets/domearmor), [Shockwave Hammer](db:gadgets/shockwave)",
+   "step": "[Play it](step:10-projectile-hell-goal)"
+  },
+  {
+   "id": "denseiron",
+   "name": "Dense Iron",
+   "opens": 3,
+   "goal": "Bring the relic home",
+   "challenge": "Iron blocks have 400 extra health (120 on Regular) but hold three times the iron. Waves three times as strong, final multiplier 3.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Orchard](db:gadgets/orchard). Gadgets: [Iron Worms](db:gadgets/extractor), [Suit Blaster](db:gadgets/suitblaster), [Blast Mining](db:gadgets/blastmining), [Drillbert](db:gadgets/drillbot)",
+   "step": "[Play it](step:11-dense-iron-goal)"
+  },
+  {
+   "id": "bigmapsparseresources",
+   "name": "Barren Lands",
+   "opens": 4,
+   "goal": "Bring the relic home",
+   "challenge": "Waves twice as strong. The map has about 8,000 blocks of soft rock and little in it.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Prospecting Meter](db:gadgets/prospectionmeter), [Probe](db:gadgets/probe), [Teleporter](db:gadgets/teleporter), [Underground Station](db:gadgets/stationextension)",
+   "step": "[Play it](step:12-barren-lands-goal)"
+  },
+  {
+   "id": "weapondefect",
+   "name": "Defective Weapon",
+   "opens": 5,
+   "goal": "Bring the relic home",
+   "challenge": "Your main weapon does not work. Monsters have half health, waves are 1.5 times as strong.",
+   "extra": 2,
+   "loadout": "Engineer, Artillery Dome, [Shield](db:gadgets/shield). Gadgets: [Shockwave Hammer](db:gadgets/shockwave), [Auto Cannon](db:gadgets/autocannon), [Buzz Saw](db:gadgets/chainsaw), [Teleporter](db:gadgets/teleporter), [Spire](db:gadgets/spire), [Missile Launcher](db:gadgets/rocketlauncher)",
+   "step": "[Play it](step:13-defective-weapon-goal)"
+  },
+  {
+   "id": "treefarm",
+   "name": "Tree Farm",
+   "opens": 6,
+   "goal": "Bring the relic home",
+   "challenge": "Waves 1.5 times as strong. Few resources, but up to three seed caves in every layer.",
+   "extra": 1,
+   "loadout": "Beastmaster, Laser Dome, [Orchard](db:gadgets/orchard). Gadgets: [Resource Converter](db:gadgets/converter), [Underground Station](db:gadgets/stationextension), [Teleporter](db:gadgets/teleporter)",
+   "step": "[Play it](step:14-tree-farm-goal)"
+  },
+  {
+   "id": "heavyhitters",
+   "name": "Heavy Hitters",
+   "opens": 7,
+   "goal": "Bring the relic home",
+   "challenge": "Only monsters that fight up close, at 2.6 times the strength. Final multiplier 3.",
+   "extra": 1,
+   "loadout": "Engineer, Sword Dome, else the Tesla or Laser Dome, [Shield](db:gadgets/shield). Gadgets: [Shockwave Hammer](db:gadgets/shockwave), [Buzz Saw](db:gadgets/chainsaw), [Teleporter](db:gadgets/teleporter), [Dome Armor](db:gadgets/domearmor)",
+   "step": "[Play it](step:15-heavy-hitters-goal)"
+  },
+  {
+   "id": "superhardrockwithholes",
+   "name": "Swiss Cheese",
+   "opens": 8,
+   "goal": "Bring the relic home",
+   "challenge": "Waves twice as strong. Very hard rock, full of natural caves.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Orchard](db:gadgets/orchard). Gadgets: [Suit Blaster](db:gadgets/suitblaster), [Blast Mining](db:gadgets/blastmining), [Underground Station](db:gadgets/stationextension), [Drillbert](db:gadgets/drillbot)",
+   "step": "[Play it](step:16-swiss-cheese-goal)"
+  },
+  {
+   "id": "weakcarry",
+   "name": "Logistical Problem",
+   "opens": 9,
+   "goal": "Bring the relic home",
+   "challenge": "No carry upgrades at all. Waves three times as strong, final multiplier 3. The hardest base-game assignment.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Packer](db:gadgets/resourcepacker), [Lift](db:gadgets/lift), [Teleporter](db:gadgets/teleporter)",
+   "step": "[Play it](step:17-logistical-problem-goal)"
+  },
+  {
+   "id": "weakwalls",
+   "name": "High Risk",
+   "opens": 10,
+   "goal": "Bring the relic home",
+   "challenge": "Your dome takes 4 times the damage and monsters have 30% of their health. Waves twice as strong.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Shield](db:gadgets/shield). Gadgets: [Shockwave Hammer](db:gadgets/shockwave), [Auto Cannon](db:gadgets/autocannon), [Spire](db:gadgets/spire), [Underground Station](db:gadgets/stationextension)",
+   "step": "[Play it](step:18-high-risk-goal)"
+  },
+  {
+   "id": "acidrain",
+   "name": "Acid Rain",
+   "opens": 11,
+   "goal": "Bring the relic home",
+   "challenge": "The dome loses 300 health a minute (190 on Regular). No monsters, no weapon and no final wave.",
+   "extra": 1,
+   "loadout": "Infiltrator, Artillery Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Packer](db:gadgets/resourcepacker), [Teleporter](db:gadgets/teleporter), [Condenser](db:gadgets/condenser)",
+   "step": "[Play it](step:23-acid-rain-goal)"
+  },
+  {
+   "id": "monstermasses",
+   "name": "Monster Masses",
+   "opens": 12,
+   "goal": "Bring the relic home",
+   "challenge": "Only small monsters, three times as strong a wave with almost no pause between them. Final multiplier 3.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, else the Tesla Dome, [Shield](db:gadgets/shield). Gadgets: [Shockwave Hammer](db:gadgets/shockwave), [Buzz Saw](db:gadgets/chainsaw), [Auto Cannon](db:gadgets/autocannon)",
+   "step": "[Play it](step:24-monster-masses-goal)"
+  },
+  {
+   "id": "rareiron",
+   "name": "Iron Shortage",
+   "opens": 13,
+   "goal": "Bring the relic home",
+   "challenge": "Very little iron on the map. Waves twice as strong.",
+   "extra": 2,
+   "loadout": "Engineer, Laser Dome, [Shield](db:gadgets/shield). Gadgets: [Resource Converter](db:gadgets/converter), [Prospecting Meter](db:gadgets/prospectionmeter), [Iron Worms](db:gadgets/extractor), [Probe](db:gadgets/probe)",
+   "step": "[Play it](step:25-iron-shortage-goal)"
+  },
+  {
+   "id": "weakmining",
+   "name": "Mining Problem",
+   "opens": 14,
+   "goal": "Bring the relic home",
+   "challenge": "No drill upgrades at all. Waves twice as strong.",
+   "extra": 2,
+   "loadout": "Engineer, Laser Dome, [Orchard](db:gadgets/orchard). Gadgets: [Suit Blaster](db:gadgets/suitblaster), [Blast Mining](db:gadgets/blastmining), [Drilling Rig](db:gadgets/drill), [Drillbert](db:gadgets/drillbot), [Iron Worms](db:gadgets/extractor)",
+   "step": "[Play it](step:26-mining-problem-goal)"
+  },
+  {
+   "id": "cobaltcontribution",
+   "name": "Cobalt Contribution",
+   "opens": 15,
+   "goal": "Deliver 20 cobalt in time",
+   "challenge": "18 cycles (20 on Regular). Waves twice as strong.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Packer](db:gadgets/resourcepacker), [Underground Station](db:gadgets/stationextension), [Prospecting Meter](db:gadgets/prospectionmeter), [Resource Converter](db:gadgets/converter)",
+   "step": "[Play it](step:27-cobalt-contribution-goal)"
+  },
+  {
+   "id": "harmfuliron",
+   "name": "Hazardous Iron",
+   "opens": 16,
+   "goal": "Bring the relic home",
+   "challenge": "Every single iron that enters the dome costs 40 health (30 on Regular). Waves have normal strength.",
+   "extra": 1,
+   "loadout": "Engineer, Artillery Dome, [Shield](db:gadgets/shield). Gadgets: [Prospecting Meter](db:gadgets/prospectionmeter), [Teleporter](db:gadgets/teleporter), [Underground Station](db:gadgets/stationextension), [Dome Armor](db:gadgets/domearmor)",
+   "step": "[Play it](step:28-hazardous-iron-goal)"
+  },
+  {
+   "id": "emergency",
+   "name": "Emergency",
+   "opens": 17,
+   "goal": "Make six deliveries on time",
+   "challenge": "Waves 1.8 times as strong. The deliveries are the same as on Regular.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Converter](db:gadgets/converter), [Resource Packer](db:gadgets/resourcepacker), [Condenser](db:gadgets/condenser)",
+   "step": "[Play it](step:29-emergency-goal)"
+  },
+  {
+   "id": "instagip",
+   "name": "Brutal Monsters",
+   "opens": 18,
+   "goal": "Bring the relic home",
+   "challenge": "Monsters deal 12 times the damage (10 on Regular). Waves 1.3 times as strong.",
+   "extra": 1,
+   "loadout": "Engineer, Laser Dome, else the Tesla Dome, [Repellent](db:gadgets/repellent). Gadgets: [Furnace](db:gadgets/furnace), [Stun Laser](db:gadgets/stunlaser), [Spire](db:gadgets/spire), [Underground Station](db:gadgets/stationextension)",
+   "step": "[Play it](step:30-brutal-monsters-goal)"
+  },
+  {
+   "id": "logistics",
+   "name": "Logistical Nightmare",
+   "opens": 19,
+   "goal": "Deliver 400 water before the time runs out",
+   "challenge": "25 minutes (30 on Regular). No monsters. Water deposits are five times as rich.",
+   "extra": 1,
+   "loadout": "Engineer, any dome, [Droneyard](db:gadgets/droneyard). Gadgets: [Resource Packer](db:gadgets/resourcepacker), [Lift](db:gadgets/lift), [Resource Converter](db:gadgets/converter), [Condenser](db:gadgets/condenser)",
+   "step": "[Play it](step:31-logistical-nightmare-goal)"
+  },
+  {
+   "id": "megacreeps",
+   "name": "Survival of the Fittest",
+   "opens": 20,
+   "goal": "Bring the relic home",
+   "challenge": "Only the largest monsters, 3.2 times as strong, with 110 seconds between waves (160 on Regular).",
+   "extra": 1,
+   "loadout": "Engineer, Artillery Dome, else the Laser Dome, [Repellent](db:gadgets/repellent). Gadgets: [Shockwave Hammer](db:gadgets/shockwave), [Stun Laser](db:gadgets/stunlaser), [Dome Armor](db:gadgets/domearmor), [Spire](db:gadgets/spire)",
+   "step": "[Play it](step:32-survival-goal)"
+  }
+ ]
+}

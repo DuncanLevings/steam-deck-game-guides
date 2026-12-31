@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "dome-keeper",
+  "title": "Dome Keeper",
+  "series": "dome-keeper",
+  "platform": "pc",
+  "edition": "Steam 5.0.8.25 (build 26045717), all DLC",
+  "cover": "media/cover.webp",
+  "status": "complete",
+  "writtenThrough": "40-last-unlocks",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on SteamOS (native Linux build)",
+    "compat": "unknown",
+    "notes": "Deck Verified, but some Deck players report crashes or falling frame rates since version 5. Test before a long run.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "You asked for it, and Challenge conditions on every Guild Assignment",
+    "notes": "Brutal until You asked for it unlocks. Easier settings only as a fallback, or where a target does not depend on difficulty."
+  },
+  "theme": {
+    "family": "dome-keeper"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-first-win",
+    "02-medium-map",
+    "03-large-map",
+    "04-showdown-iron",
+    "05-broken-comms",
+    "06-darkness",
+    "07-maze",
+    "08-upside-down",
+    "09-first-prestige",
+    "10-projectile-hell",
+    "11-dense-iron",
+    "12-barren-lands",
+    "13-defective-weapon",
+    "14-tree-farm",
+    "15-heavy-hitters",
+    "16-swiss-cheese",
+    "17-logistical-problem",
+    "18-high-risk",
+    "19-assessor",
+    "20-infiltrator",
+    "21-beastmaster",
+    "22-pets",
+    "23-acid-rain",
+    "24-monster-masses",
+    "25-iron-shortage",
+    "26-mining-problem",
+    "27-cobalt-contribution",
+    "28-hazardous-iron",
+    "29-emergency",
+    "30-brutal-monsters",
+    "31-logistical-nightmare",
+    "32-survival",
+    "33-prestige-miner",
+    "34-prestige-provocation",
+    "35-prestige-endless",
+    "36-huge-map",
+    "37-you-asked-for-it",
+    "38-gadget-goals",
+    "39-achievements",
+    "40-last-unlocks"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-run-plan",
+    "03-mining",
+    "04-keepers",
+    "05-domes",
+    "06-primary-gadgets",
+    "07-gadgets",
+    "08-caves",
+    "09-monsters",
+    "10-assignments",
+    "11-prestige",
+    "12-unlocks",
+    "13-goals",
+    "14-steam-deck"
+  ],
+  "databases": [
+    {
+      "id": "upgrades",
+      "title": "Upgrades",
+      "file": "data/upgrades.json",
+      "summaryFields": [
+        "for",
+        "cost"
+      ],
+      "searchFields": [
+        "name",
+        "for",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "for",
+          "label": "Belongs to",
+          "kind": "enum"
+        },
+        {
+          "key": "cost",
+          "label": "Cost",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Needs first",
+          "kind": "text"
+        },
+        {
+          "key": "blocks",
+          "label": "Blocks",
+          "kind": "text"
+        },
+        {
+          "key": "repeat",
+          "label": "Can be bought again",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "gadgets",
+      "title": "Gadgets",
+      "file": "data/gadgets.json",
+      "summaryFields": [
+        "role",
+        "slot"
+      ],
+      "searchFields": [
+        "name",
+        "role",
+        "slot",
+        "does"
+      ],
+      "fields": [
+        {
+          "key": "role",
+          "label": "Role",
+          "kind": "enum"
+        },
+        {
+          "key": "slot",
+          "label": "Slot",
+          "kind": "text"
+        },
+        {
+          "key": "does",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "start",
+          "label": "Starting values",
+          "kind": "text"
+        },
+        {
+          "key": "upgrades",
+          "label": "Upgrades",
+          "kind": "text"
+        },
+        {
+          "key": "supplement",
+          "label": "Supplement",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "monsters",
+      "title": "Monsters",
+      "file": "data/monsters.json",
+      "summaryFields": [
+        "attack",
+        "health"
+      ],
+      "searchFields": [
+        "name",
+        "attack",
+        "worlds"
+      ],
+      "fields": [
+        {
+          "key": "attack",
+          "label": "Attack",
+          "kind": "enum"
+        },
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "number"
+        },
+        {
+          "key": "damage",
+          "label": "Damage",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "Appears from wave strength",
+          "kind": "number"
+        },
+        {
+          "key": "weight",
+          "label": "Share of wave strength each uses",
+          "kind": "number"
+        },
+        {
+          "key": "worlds",
+          "label": "Worlds",
+          "kind": "text"
+        },
+        {
+          "key": "tip",
+          "label": "How to handle it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "assignments",
+      "title": "Guild Assignments",
+      "file": "data/assignments.json",
+      "summaryFields": [
+        "opens",
+        "challenge"
+      ],
+      "searchFields": [
+        "name",
+        "challenge",
+        "goal"
+      ],
+      "fields": [
+        {
+          "key": "opens",
+          "label": "Opens at badges",
+          "kind": "number"
+        },
+        {
+          "key": "goal",
+          "label": "Goal",
+          "kind": "text"
+        },
+        {
+          "key": "challenge",
+          "label": "Challenge rules",
+          "kind": "text"
+        },
+        {
+          "key": "extra",
+          "label": "Extra starter gadgets",
+          "kind": "number"
+        },
+        {
+          "key": "loadout",
+          "label": "Loadout",
+          "kind": "text"
+        },
+        {
+          "key": "step",
+          "label": "In the route",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "title": "Guild rewards",
+      "file": "data/rewards.json",
+      "summaryFields": [
+        "order",
+        "cost"
+      ],
+      "searchFields": [
+        "name",
+        "does"
+      ],
+      "fields": [
+        {
+          "key": "order",
+          "label": "Buy as number",
+          "kind": "number"
+        },
+        {
+          "key": "cost",
+          "label": "Badges",
+          "kind": "number"
+        },
+        {
+          "key": "does",
+          "label": "What it does",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

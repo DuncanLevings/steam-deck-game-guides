@@ -1,0 +1,261 @@
+{
+ "id": "gadgets",
+ "entries": [
+  {
+   "id": "shield",
+   "name": "Shield",
+   "role": "Defence",
+   "slot": "Starter gadget",
+   "does": "Absorbs damage, then refills between waves.",
+   "start": "Shield strength: 40",
+   "upgrades": "[Strength 1](db:upgrades/shieldstrength1), [Strength 2](db:upgrades/shieldstrength2), [Strength 3](db:upgrades/shieldstrength3), [Electro Blast](db:upgrades/shieldbattleelectroblast), [Depletion Boost](db:upgrades/shieldbattlelongerafterdepletion), [Deadly Blast](db:upgrades/shieldbattleblastdamage), [Invulnerability](db:upgrades/shieldbattleinvulnerable), [Activate on Depletion](db:upgrades/shieldbattleactivateondepletion), [Last Stand](db:upgrades/shieldbattledestructionprevention), [Reflection](db:upgrades/shieldbattlereflect), [Timed Reflection](db:upgrades/shieldbattlereflectshortuses), [Accelerated Reflection](db:upgrades/shieldbattlereflectspeed), [Overcharge Shield](db:upgrades/shieldovercharge), [Overcharge Shield Strength 1](db:upgrades/shieldoverchargestrength1), [Overcharge Shield Strength 2](db:upgrades/shieldoverchargestrength2)"
+  },
+  {
+   "id": "repellent",
+   "name": "Repellent",
+   "role": "Defence",
+   "slot": "Starter gadget",
+   "does": "Delays the next wave when you trigger it.",
+   "start": "Wave delay: 0.25 of a cycle · Production time: 1.5 of a cycle",
+   "upgrades": "[Delay 1](db:upgrades/repellentdelay1), [Delay 2](db:upgrades/repellentdelay2), [Delay 3](db:upgrades/repellentdelay3), [Wither](db:upgrades/repellentbattlehealthreduction), [Intense Withering](db:upgrades/repellentbattlelongerhealthreduction), [Toxic Fumes](db:upgrades/repellentbattledamageovertime), [Debilitate](db:upgrades/repellentbattleslowdown), [Stagnation](db:upgrades/repellentbattlestrongerslowdown1), [Strong Stagnation](db:upgrades/repellentbattlestrongerslowdown2), [Paralysis](db:upgrades/repellentbattleslowdownstun1), [Strong Paralysis](db:upgrades/repellentbattleslowdownstun2), [Overcharge Repellent](db:upgrades/repellentovercharge), [Improved Overcharge](db:upgrades/repellentoverchargeduration1), [Intense Overcharge](db:upgrades/repellentoverchargeduration2)"
+  },
+  {
+   "id": "orchard",
+   "name": "Orchard",
+   "role": "Mining",
+   "slot": "Starter gadget",
+   "does": "Its fruit makes you faster and stronger for part of a cycle.",
+   "start": "Fruit duration: 0.3 of a cycle · Move speed from fruit: 25 · Mining strength from fruit: 20% · Growth time: 1.5 of a cycle",
+   "upgrades": "[Fruit 1](db:upgrades/orchardduration1), [Fruit 2](db:upgrades/orchardduration2), [Fruit 3](db:upgrades/orchardduration3), [Snare Roots](db:upgrades/orchardbattlerooting), [Explosive Prey](db:upgrades/orchardbattlerootingexplosion), [Strong Roots](db:upgrades/orchardbattlerootingmore), [Vine Canopy](db:upgrades/orchardbattleshield), [Double Layer Canopy](db:upgrades/orchardbattleshieldsecondlayer), [Durable Canopy](db:upgrades/orchardbattleshieldstrong), [Overcharge Orchard](db:upgrades/orchardovercharge), [Improved Overcharge](db:upgrades/orchardovercharge2), [Intense Overcharge](db:upgrades/orchardovercharge3)"
+  },
+  {
+   "id": "droneyard",
+   "name": "Droneyard",
+   "role": "Carrying",
+   "slot": "Starter gadget",
+   "does": "Drones carry loose resources home.",
+   "start": "Drone speed: 40 · Transport drones: 1",
+   "upgrades": "[Transport Drone](db:upgrades/droneyarddrones), [Drone Speed](db:upgrades/droneyarddronespeed1), [Battle Grid](db:upgrades/droneyardbattlegrid), [Quick Drones](db:upgrades/droneyardbattlegridquick1), [Instant Drones](db:upgrades/droneyardbattlegridquick2), [Long Lasting Drones](db:upgrades/droneyardbattlegridlong1), [Drone Horde](db:upgrades/droneyardbattlegridlong2), [Parasitic Drones](db:upgrades/droneyardparasites), [Parasitic Drones 2](db:upgrades/droneyardparasites2), [Parasitic Drones 3](db:upgrades/droneyardparasites3), [Overcharge Droneyard](db:upgrades/droneyardovercharge1), [Improved Overcharge](db:upgrades/droneyardovercharge2), [Extensive Overcharge](db:upgrades/droneyardovercharge3)"
+  },
+  {
+   "id": "furnace",
+   "name": "Furnace",
+   "role": "Defence",
+   "slot": "Cellar, Dome backside",
+   "does": "Burns iron or water to delay waves. Good with the Repellent.",
+   "start": "Iron held: 2 · Iron burn time: 2 of a cycle · Wave delay per iron: 6 s · Constant wave delay: 10 s",
+   "supplement": "[Numbing Fumes](db:upgrades/furnaceslowdown)",
+   "upgrades": "[Iron Fuel](db:upgrades/furnaceironfiring), [Enhanced Iron Fuel](db:upgrades/furnacestrongironfiring), [Durable Iron Fuel](db:upgrades/furnacelastingironfiring), [Dazing Fumes](db:upgrades/furnacebasedelay), [Water Fuel](db:upgrades/furnacewaterfiring), [Enhanced Water Fuel](db:upgrades/furnacestrongwaterfiring), [Durable Water Fuel](db:upgrades/furnacelastingwaterfiring)"
+  },
+  {
+   "id": "extractor",
+   "name": "Iron Worms",
+   "role": "Mining",
+   "slot": "Cellar",
+   "does": "Grows worms. Drop one on an iron deposit and it digs it out with extra iron.",
+   "start": "Time to grow a worm: 0.85 of a cycle · Extra iron per deposit block: 1 · Extraction time: 2 s · Worms per batch: 1",
+   "supplement": "[Lair Implosion](db:upgrades/extractordestruction)",
+   "upgrades": "[Quick Worms](db:upgrades/extractorquickextraction), [Double Worm](db:upgrades/extractordoublebuild), [Diligent Worms](db:upgrades/extractorresources1), [Meticulous Worms](db:upgrades/extractorresources2)"
+  },
+  {
+   "id": "stunlaser",
+   "name": "Stun Laser",
+   "role": "Defence",
+   "slot": "Dome surface",
+   "does": "Holds monsters still. It deals no damage without Area Stun.",
+   "start": "Fire time: 3 s · Cooldown: 4 s · Tracking speed: 0.5 · Stun strength: 1.8",
+   "supplement": "[Area Stun](db:upgrades/stunlaserarea)",
+   "upgrades": "[Firing Stamina 1](db:upgrades/stunlaserduration1), [Firing Stamina 2](db:upgrades/stunlaserduration2), [Firing Stamina 3](db:upgrades/stunlaserduration3), [Stun Strength 1](db:upgrades/stunlaserstun1), [Stun Strength 2](db:upgrades/stunlaserstun2), [Autonomy](db:upgrades/stunlaserautonomy1), [Speed 1](db:upgrades/stunlaserspeed1), [Speed 2](db:upgrades/stunlaserspeed2)"
+  },
+  {
+   "id": "autocannon",
+   "name": "Auto Cannon",
+   "role": "Defence",
+   "slot": "Dome surface",
+   "does": "Shoots by itself while you fight.",
+   "start": "Bullet damage: 4 · Turning speed: 0.45 · Time between shots: 2 s · Rate of fire: ×1",
+   "supplement": "[Fast Firing Cannon](db:upgrades/autocannondoublefirerate)",
+   "upgrades": "[Improved Auto Cannon](db:upgrades/autocannonimproved), [Machine Gun 1](db:upgrades/autocannonrateoffire1), [Machine Gun 2](db:upgrades/autocannonrateoffire2), [Machine Gun 3](db:upgrades/autocannonrateoffire3), [Heavy Bullets](db:upgrades/autocannondamage1), [Shotgun 1](db:upgrades/autocannonshotgun1), [Shotgun 2](db:upgrades/autocannonshotgun2), [Speedup](db:upgrades/autocannonspeed1), [Autonomy](db:upgrades/autocannonautonomy)"
+  },
+  {
+   "id": "spire",
+   "name": "Spire",
+   "role": "Defence",
+   "slot": "Dome backside",
+   "does": "Shoots projectiles down.",
+   "start": "Shots before it recharges: 1 · Recharge: 5 s",
+   "supplement": "[Projectile Slowdown](db:upgrades/spireprojectileslowdown)",
+   "upgrades": "[Burst Fire](db:upgrades/spireburst), [Capacity](db:upgrades/spirecapacity), [Projectile Split](db:upgrades/spiresplit1), [Fast Split](db:upgrades/spiresplit2), [Ground Split](db:upgrades/spiresplit3), [Energy Trap](db:upgrades/spirestuntrap1), [Catalyst Trap](db:upgrades/spirestuntrap2), [Monster Trap](db:upgrades/spirestuntrap3), [Sustained Fire](db:upgrades/spiresustain), [Improved Cooling](db:upgrades/spirespeedup), [Autonomy](db:upgrades/spireautonomy1)"
+  },
+  {
+   "id": "blastmining",
+   "name": "Blast Mining",
+   "role": "Mining",
+   "slot": "Cellar",
+   "does": "Makes charges that blow open rock.",
+   "start": "Production time: 1 of a cycle · Blast radius in blocks: 2.7 · Charges per batch: 1",
+   "supplement": "[Triple Charges](db:upgrades/blastminingtriple)",
+   "upgrades": "[Blast 1](db:upgrades/blastminingblast1), [Blast 2](db:upgrades/blastminingblast2), [Blast 3](db:upgrades/blastminingblast3), [Production Time](db:upgrades/blastminingproductiontime1), [Sticky Directional Charges](db:upgrades/blastminingstickycharge), [Impact Detonation](db:upgrades/blastminingimpactdetonation)"
+  },
+  {
+   "id": "probe",
+   "name": "Probe",
+   "role": "Scouting",
+   "slot": "Cellar, Keeper suit",
+   "does": "Sends a pulse that marks resources.",
+   "start": "Charges: 1 · Range in blocks: 4 · Marker time: 10 s",
+   "supplement": "[Stationless Probe](db:upgrades/proberechargeafterbattle)",
+   "upgrades": "[Probe Charges](db:upgrades/probecharges), [Medium Range](db:upgrades/proberange1), [Long Range](db:upgrades/proberange2), [Very Long Range](db:upgrades/proberange3), [Marker Memory](db:upgrades/probelongmarker1), [Detect Chambers](db:upgrades/probedetectchambers), [Enduring Markers](db:upgrades/probelongmarker2), [Reveal Resources](db:upgrades/probepermanentrevealresources), [Reveal Rock](db:upgrades/probepermanentrevealtiles)"
+  },
+  {
+   "id": "teleporter",
+   "name": "Teleporter",
+   "role": "Carrying",
+   "slot": "Cellar",
+   "does": "A portal you place anywhere, with a station under the dome.",
+   "start": "Speed lost while carrying the portal: 28% · Teleport time: 6 s",
+   "supplement": "[Teleport Resources](db:upgrades/teleporterteleportresourcesback)",
+   "upgrades": "[Teleport Duration 1](db:upgrades/teleporterteleportduration1), [Teleport Duration 2](db:upgrades/teleporterteleportduration2), [Teleport Items](db:upgrades/teleporterteleportitems), [Lightweight Portal](db:upgrades/teleporterlightweight)"
+  },
+  {
+   "id": "lift",
+   "name": "Lift",
+   "role": "Carrying",
+   "slot": "Mineshaft",
+   "does": "Orbs carry resources up the main shaft.",
+   "start": "Orbs: 4 · Orb speed: 20 · Resources per orb: 3",
+   "supplement": "[Gravitational Lift](db:upgrades/liftorbless)",
+   "upgrades": "[Additional Orbs](db:upgrades/liftorbs), [Speed](db:upgrades/liftspeed1), [Capacity](db:upgrades/liftcapacity1), [Keeper Lift 1](db:upgrades/liftcarrykeeper1), [Keeper Lift 2](db:upgrades/liftcarrykeeper2)"
+  },
+  {
+   "id": "condenser",
+   "name": "Condenser",
+   "role": "Economy",
+   "slot": "Cellar",
+   "does": "Makes water. Its water can be taken from the cellar.",
+   "start": "Water stored: 1 · Production time: 1.8 of a cycle",
+   "supplement": "[Auto Overcharge](db:upgrades/condenserautoovercharge)",
+   "upgrades": "[Production Speed 1](db:upgrades/condenserspeed1), [Production Speed 2](db:upgrades/condenserspeed2), [Double Storage](db:upgrades/condenserdoublestorage), [Auto Collection](db:upgrades/condenserautocollect)"
+  },
+  {
+   "id": "prospectionmeter",
+   "name": "Prospecting Meter",
+   "role": "Scouting",
+   "slot": "Keeper suit",
+   "does": "Shows how far the nearest resource is.",
+   "start": "Finds iron · Range in blocks: 5 · Time between scans: 1.8 s",
+   "supplement": "[High Performance Meter](db:upgrades/prospectionmetergadget)",
+   "upgrades": "[Range 1](db:upgrades/prospectionmeterrange1), [Range 2](db:upgrades/prospectionmeterrange2), [Improved Scan Speed](db:upgrades/prospectionmeterscandelay1), [Water Meter](db:upgrades/prospectionmeterwater1), [Cobalt Meter](db:upgrades/prospectionmetersand1)"
+  },
+  {
+   "id": "suitblaster",
+   "name": "Suit Blaster",
+   "role": "Mining",
+   "slot": "Keeper suit",
+   "does": "Blasts the rock around you.",
+   "start": "Charges per cycle: 1.5 · Maximum charges: 1 · Blast radius in blocks: 1.5",
+   "supplement": "[Directional Charge](db:upgrades/suitblasterdirectional)",
+   "upgrades": "[More Charges](db:upgrades/suitblastermaxcharge), [Explosion Radius 1](db:upgrades/suitblasterradius1), [Explosion Radius 2](db:upgrades/suitblasterradius2), [Charge Speed 1](db:upgrades/suitblasterspeed1), [Charge Speed 2](db:upgrades/suitblasterspeed2)"
+  },
+  {
+   "id": "drill",
+   "name": "Drilling Rig",
+   "role": "Mining",
+   "slot": "Mineshaft",
+   "does": "Digs a central shaft downwards by itself.",
+   "start": "Time per side block: 4 s",
+   "supplement": "[Additional Side Driller](db:upgrades/drilladditionalsides)",
+   "upgrades": "[Side Driller](db:upgrades/drillsides), [Drill Speed 1](db:upgrades/drillsidespeed1), [Drill Speed 2](db:upgrades/drillsidespeed2), [Mineral Transportation](db:upgrades/drillsidepull), [Magnetic Casings](db:upgrades/drillmagnetic), [Wide Tunnel](db:upgrades/drillwidetunnel)"
+  },
+  {
+   "id": "chainsaw",
+   "name": "Buzz Saw",
+   "role": "Defence",
+   "slot": "Dome surface",
+   "does": "A saw that cuts monsters touching the dome.",
+   "start": "Saw speed: 0.3 · Damage per second: 10",
+   "supplement": "[Double Buzz Saw](db:upgrades/chainsawdouble)",
+   "upgrades": "[Saw Size 1](db:upgrades/chainsawdamage1), [Saw Size 2](db:upgrades/chainsawdamage2), [Saw Size 3](db:upgrades/chainsawdamage3), [Saw Speed](db:upgrades/chainsawspeed1), [Autonomy](db:upgrades/chainsawautonomy)"
+  },
+  {
+   "id": "domearmor",
+   "name": "Dome Armor",
+   "role": "Defence",
+   "slot": "Dome surface",
+   "does": "More health and less damage taken.",
+   "start": "Dome health: +100",
+   "supplement": "[Reactive Pulse](db:upgrades/domearmorpulse)",
+   "upgrades": "[Armor Durability 1](db:upgrades/domearmorhealth1), [Armor Durability 2](db:upgrades/domearmorhealth2), [Melee Armor 1](db:upgrades/domearmormelee1), [Melee Armor 2](db:upgrades/domearmormelee2), [Projectile Armor 1](db:upgrades/domearmorprojectile1), [Projectile Armor 2](db:upgrades/domearmorprojectile2)"
+  },
+  {
+   "id": "drillbot",
+   "name": "Drillbert",
+   "role": "Mining",
+   "slot": "Cellar",
+   "does": "A pet digger. Feed it treats and wake it when it naps.",
+   "start": "Hits before a nap: 200 · Drill strength: 0.8 · Energised speed: ×1 · Extra Drillbert: 1",
+   "supplement": "[Brave Friends](db:upgrades/drillbotduo)",
+   "upgrades": "[Strength 1](db:upgrades/drillbotstrength1), [Strength 2](db:upgrades/drillbotstrength2), [Strength 3](db:upgrades/drillbotstrength3), [Sibling](db:upgrades/drillbotduplicate), [Another Drillbert](db:upgrades/drillbotduplicate2), [Treats](db:upgrades/drillbotbuff1), [Nutritious Treats](db:upgrades/drillbotbuffstrength1), [Taurine Addition](db:upgrades/drillbotbuffstrength2), [Seeking Treat](db:upgrades/drillbotbuffguidance), [Basic Conditioning](db:upgrades/drillbotsleepless), [Advanced Conditioning](db:upgrades/drillbotturnaround)"
+  },
+  {
+   "id": "converter",
+   "name": "Resource Converter",
+   "role": "Economy",
+   "slot": "Cellar",
+   "does": "Turns water or cobalt into iron, and iron into either.",
+   "start": "Iron made from 1 water: 3 · Iron needed to make 1 water: 4",
+   "supplement": "[Iron Refinement](db:upgrades/converterironduplication)",
+   "upgrades": "[Cobalt Conversion](db:upgrades/converterirontocobalt), [Efficient Cobalt Conversion](db:upgrades/converterefficientcobalt), [Efficient Water Conversion](db:upgrades/converterefficientwater), [Intensive Treatment](db:upgrades/converterefficientwaterlong), [Swift Treatment](db:upgrades/converterefficientwatershort), [Automated Conversion](db:upgrades/converterqueue)"
+  },
+  {
+   "id": "stationextension",
+   "name": "Underground Station",
+   "role": "Travel",
+   "slot": "Mineshaft",
+   "does": "A station in the mine: fight and buy without going home.",
+   "start": "Picture sharpness: ×0.5",
+   "supplement": "[Cartography](db:upgrades/stationextensionminimap)",
+   "upgrades": "[High-Res Display](db:upgrades/stationextensionresolution), [Close Rock Scan](db:upgrades/stationextensionrevealdistance1), [Rock Scan](db:upgrades/stationextensionrevealdistance2), [Remote Upgrades](db:upgrades/stationextensionupgrades)"
+  },
+  {
+   "id": "mushroomfarm",
+   "name": "Mushroom Farm",
+   "role": "Mining",
+   "slot": "Cellar",
+   "does": "Spores to plant in the mine; mushrooms give speed and mining strength.",
+   "start": "Move speed from a mushroom: 20 · Speed boost: 10 s · Growth time: 1.5 of a cycle",
+   "supplement": "[Stacked Mushrooms](db:upgrades/mushroomstack)",
+   "upgrades": "[Mushroom Speed 1](db:upgrades/mushroomfarmspeed1), [Mushroom Speed 2](db:upgrades/mushroomfarmspeed2), [Quick Bite](db:upgrades/mushroomfarmautopickup), [Fast Growth](db:upgrades/mushroomfarmquickgrowth), [Mushroom Mining 1](db:upgrades/mushroomfarmdrill1), [Mushroom Mining 2](db:upgrades/mushroomfarmdrill2)"
+  },
+  {
+   "id": "resourcepacker",
+   "name": "Resource Packer",
+   "role": "Carrying",
+   "slot": "Keeper suit",
+   "does": "Squeezes loose resources into one light bundle.",
+   "start": "Resources per bundle: 4 · Charges: 2 · Recharge: 30 s",
+   "supplement": "[Masterful Packing](db:upgrades/resourcepackerconstant)",
+   "upgrades": "[Bundle Size 1](db:upgrades/resourcepackercount1), [Bundle Size 2](db:upgrades/resourcepackercount2), [Charges](db:upgrades/resourcepackercharges), [Quick Charge](db:upgrades/resourcepackerquickcharge)"
+  },
+  {
+   "id": "shockwave",
+   "name": "Shockwave Hammer",
+   "role": "Defence",
+   "slot": "Dome surface, Active gadget",
+   "does": "Two hammers hit everything near the dome. You trigger it.",
+   "start": "Cooldown: 8 s · Damage: 5 · Stun strength: 0.5 · Stun duration: 0.5 s",
+   "supplement": "[Deadly Wave](db:upgrades/shockwavebig)",
+   "upgrades": "[Shockwave Damage 1](db:upgrades/shockwavedamage1), [Shockwave Damage 2](db:upgrades/shockwavedamage2), [Shockwave Stun 1](db:upgrades/shockwavestun1), [Shockwave Stun 2](db:upgrades/shockwavestun2)"
+  },
+  {
+   "id": "rocketlauncher",
+   "name": "Missile Launcher",
+   "role": "Defence",
+   "slot": "Dome backside, Active gadget",
+   "does": "A volley of seeking missiles. You trigger it.",
+   "start": "Missiles per launch: 1 · Damage per missile: 50",
+   "supplement": "[Restock Missiles](db:upgrades/rocketlauncherrestock)",
+   "upgrades": "[Barrage 1](db:upgrades/rocketlauncherrockets1), [Barrage 2](db:upgrades/rocketlauncherrockets2), [Barrage 3](db:upgrades/rocketlauncherrockets3), [Improved Missiles](db:upgrades/rocketlauncherdamage1), [Deadly Missiles](db:upgrades/rocketlauncherdamage2)"
+  }
+ ]
+}
