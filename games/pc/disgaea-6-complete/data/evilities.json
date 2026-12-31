@@ -186,7 +186,7 @@
    "id": "evility-25",
    "name": "Mermaid Chord",
    "type": "Common",
-   "effect": "+25% water damage per adjacent ally",
+   "effect": "+25% ice damage per adjacent ally",
    "learnedBy": "[Melodia](db:characters/char-40)",
    "points": 3,
    "mana": 100
@@ -1707,7 +1707,7 @@
    "id": "evility-211",
    "name": "Freezer",
    "type": "Innocent",
-   "effect": "Attacks gain water",
+   "effect": "Attacks gain ice",
    "learnedBy": "Unique Innocent"
   },
   {
@@ -1980,7 +1980,7 @@
    "id": "evility-250",
    "name": "Watersport Athlete",
    "type": "Innocent",
-   "effect": "+20% water element damage",
+   "effect": "+20% ice element damage",
    "learnedBy": "Unique Innocent"
   },
   {
@@ -2131,7 +2131,7 @@
    "id": "evility-269",
    "name": "Cool Body",
    "type": "Common",
-   "effect": "+25% water resistance",
+   "effect": "+25% ice resistance",
    "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 2000
@@ -2158,7 +2158,7 @@
    "id": "evility-272",
    "name": "Kill with Water",
    "type": "Common",
-   "effect": "Everyone else on the map loses 15% water resistance",
+   "effect": "Everyone else on the map loses 15% ice resistance",
    "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 5,
    "mana": 5000
@@ -2185,7 +2185,7 @@
    "id": "evility-275",
    "name": "Water Management",
    "type": "Common",
-   "effect": "Nullifies water damage",
+   "effect": "Nullifies ice damage",
    "learnedBy": "Super Reincarnation (random)",
    "points": 6,
    "mana": 10000
@@ -2230,7 +2230,7 @@
    "id": "evility-280",
    "name": "Cold Blessing",
    "type": "Common",
-   "effect": "+10% water element damage",
+   "effect": "+10% ice element damage",
    "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
@@ -2239,7 +2239,7 @@
    "id": "evility-281",
    "name": "Snow Blessing",
    "type": "Common",
-   "effect": "+20% water element damage",
+   "effect": "+20% ice element damage",
    "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 10000
@@ -2248,7 +2248,7 @@
    "id": "evility-282",
    "name": "Blizzard Blessing",
    "type": "Common",
-   "effect": "+30% water element damage",
+   "effect": "+30% ice element damage",
    "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 3,
    "mana": 20000
@@ -2257,7 +2257,7 @@
    "id": "evility-283",
    "name": "Icic-Hell Blessing",
    "type": "Common",
-   "effect": "+40% water element damage",
+   "effect": "+40% ice element damage",
    "learnedBy": "Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 4,
    "mana": 50000
@@ -4124,7 +4124,7 @@
    "id": "evility-538",
    "name": "Frigid Rose",
    "type": "Common",
-   "effect": "+20% water damage dealt, -20% water damage taken",
+   "effect": "+20% ice damage dealt, -20% ice damage taken",
    "learnedBy": "[Rozalin](db:characters/char-510)",
    "points": 3,
    "mana": 1000

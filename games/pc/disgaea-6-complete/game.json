@@ -5,7 +5,7 @@
   "series": "disgaea",
   "platform": "pc",
   "edition": "Steam, includes all DLC",
-  "status": "in-progress",
+  "status": "complete",
   "cover": "media/cover.jpg",
   "writtenThrough": "51-second-playthrough",
   "goal": "full-100",
@@ -55,21 +55,21 @@
     "28-juice-255",
     "29-carnage-levels-2",
     "30-carnage-stages",
-    "31-carnage-gear",
     "33-rakshasa-open",
     "34-rakshasa-levels-1",
     "35-rakshasa-levels-2",
-    "32-baal-2",
     "36-martial-finale",
+    "31-carnage-gear",
     "37-class-mastery-1",
     "38-class-mastery-2",
+    "49-strongest-1",
+    "42-rakshasa-1-4",
+    "43-rakshasa-5",
+    "32-baal-2",
+    "45-d-merits",
     "39-rank-40-1",
     "40-rank-40-2",
     "41-innocents",
-    "42-rakshasa-1-4",
-    "43-rakshasa-5",
-    "45-d-merits",
-    "49-strongest-1",
     "50-strongest-2",
     "44-baal-3",
     "46-hospital-quests",
@@ -415,6 +415,16 @@
         {
           "key": "replay",
           "label": "On replays",
+          "kind": "text"
+        },
+        {
+          "key": "geo",
+          "label": "Geo Symbols (first visit)",
+          "kind": "text"
+        },
+        {
+          "key": "bonus",
+          "label": "One Time Bonus",
           "kind": "text"
         },
         {

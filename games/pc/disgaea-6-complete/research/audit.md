@@ -1,6 +1,6 @@
 # Audit — Disgaea 6 Complete
 
-2026-12-30.
+Last run 2026-12-31, after the full rewrite.
 
 | Check | Result |
 |---|---|
@@ -10,8 +10,12 @@
 | Third fact-check, rewritten endgame | 18 findings, all acted on |
 | Final review, late phases and route order | 11 findings, all acted on: top class ranks, Karma for Stat Limit Break, relevelling after class mastery, Statistician farm, 16× before 32× |
 | Route walk, Episode 5 to 20-star Baal | 12 findings, all acted on: D-Merits before the final climb, gear and mastery before the 0-star fight, growth Evilities collected on Carnage, early sets, teachers' levels, backup team details |
+| Full rewrite, three independent route reviews (setup to Episode 9, Episode 10 to Carnage, Rakshasa to the end) | All findings the data or a source supports were fixed |
+| Evility point costs in the text against the data | 388 figures, 0 wrong |
+| Database links | 1,490, all resolve; 19 labels differ from the entry name, all on purpose |
+| Published step IDs | 357 old IDs, none missing |
 | Coverage | 46 achievements and every listed collectible mapped |
-| App at 1280 × 712, largest font | 89 pages, 322 steps: no overflow, no errors; repeated after the fixes |
+| App at 1280 × 712 and 1280 × 800, 28 px font | 79 pages each: no overflow, no empty page, no console errors |
 
 ## Main corrections
 - The first Baal bill needs the postlude cleared (notice row 1506): phase moved behind the postlude in `game.json`; its ID keeps the number 23 because step IDs are permanent.
@@ -30,15 +34,21 @@
 - Equip Unique Evility counts once per unit; all D-Merits give one more slot.
 - Evility sources: shop grade, reincarnation pool, quests and One Time Bonuses decoded.
 
+## Third pass (full rewrite)
+- Post-story order: exploding party, class mastery and growth climb before the Rakshasa stages; gear after them.
+- Stat Limit Break is sold only after Rakshasa V: the Witch's second climb moved to phase 43.
+- Aptitude to 255 costs about 1,040,000 Karma a stat, not a few hundred: every buying list redone.
+- One item stat stops at about 1 trillion; gear in total is capped until the final superboss falls.
+- Earlier line "Unique Innocents can't be moved" is now an open item (menu entry exists).
+
+- Raised drops: excluded at first, allowed by the owner on 2026-12-31. Steps 50 and 52 and handbook 15 use it; prices follow the points formula (K16), which reproduces M33's 11.7 million for an Epic Mushroom Soup.
+
 ## Not settled
-- No clear of Carnage Baal at level 9,999,999 found, and no form-by-form report of one at any level. The Witch plan there is carried over from the Rakshasa clear.
-- Geo notes for Carnage III to V and Martial trials 5 and 6 rest on one player's written descriptions.
-- Stealing rank 39 Rakshasa gear from Baal or his helpers: no report found.
-- A player report of a Rakshasa Barefoot X: not found; the rule comes from the emblem case and the item ranks.
-- Whether the 50% item collection quest counts rarities.
-- Whether Super Reincarnation offers the element page as creation does; the steps have a fallback.
-- The Witch's INT target for Baal at 20 stars is scaled from the 0-star clear.
-- Story and levelling sets are chosen from the data; no player reported these exact lists.
-- Level of gear on the DLC bosses at 20 stars (one source).
-- No video was watched. Four auto-generated transcripts were read.
+Facts are in `to-confirm.md`. Judgement calls:
+- 12 trillion INT for Baal at 20 stars is scaled from the 0-star clear; that plan has not been reported by a player.
+- The hit-chain plan for 20 stars comes from a video description.
+- Carnage Baal: wins are documented, a form-by-form account isn't. The turn plan is ours.
+- Martial trials 5 and 6 and Carnage III to V rest on one or two players' descriptions.
+- Early, story and levelling Evility sets are our picks from the data.
+- Phase times are budgets. No video was watched; captions and descriptions were read.
 - Nothing has been played on a Steam Deck.
