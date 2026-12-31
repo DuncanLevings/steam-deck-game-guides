@@ -6,224 +6,224 @@ For story stages it is the Normal enemy level at 0 stars (checked against a walk
 
 ## Prologue (area 999 in the data)
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 101 | Pre-Darkest Assembly | 1–9999 | Armor Knight ×5, Dragon ×2, Horseman ×2, Zed, Prinny, Samurai |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 101 | Pre-Darkest Assembly | 999–9999 | Armor Knight ×5, Dragon ×2, Horseman ×2, Zed, Samurai | Prinny |
 
 ## Prinny World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 102 | Outset Wasteland | 1 | Warrior ×3 |
-| 103 | Wasteland Cliff | 35 | Warrior ×2, Martial Artist |
-| 104 | Scorched Plains | 50 | Warrior ×2, Martial Artist ×3 |
-| 105 | Fissure Hill | 99 | God of Destruction, Prinny ×5 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 102 | Outset Wasteland | 1 | Warrior ×3 |  |
+| 103 | Wasteland Cliff | 35 | Warrior ×2, Martial Artist |  |
+| 104 | Scorched Plains | 50 | Warrior ×2, Martial Artist | Martial Artist ×2 |
+| 105 | Fissure Hill | 99 | God of Destruction | Prinny ×5 |
 
 ## Human World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 201 | Throne Room | 50 | Warrior ×3, Gunner ×2 |
-| 202 | Castle Town | 120 | Thief ×3, Gunner, Warrior ×2 |
-| 203 | Rich Man's Plaza | 200 | Hero Yarmada ×2 |
-| 204 | Bourgeois Aqueduct | 170–200 | Hero Yarmada, Gunner ×2, Thief ×2, Warrior ×2 |
-| 205 | Open Market | 250 | God of Destruction, Gunner ×5 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 201 | Throne Room | 50 | Warrior ×3, Gunner ×2 |  |
+| 202 | Castle Town | 120 | Thief ×3, Gunner, Warrior ×2 |  |
+| 203 | Rich Man's Plaza | 200 | Hero Yarmada |  |
+| 204 | Bourgeois Aqueduct | 170–200 | Hero Yarmada, Gunner ×2, Thief ×2, Warrior ×2 | Gunner ×2, Thief ×2, Warrior ×2 |
+| 205 | Open Market | 250 | God of Destruction | Gunner ×5 |
 
 ## Musical World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 301 | Sunbeam Ruins | 170 | Warrior ×3, Gunner ×3, Undead ×3 |
-| 302 | Wellspring Slope | 200 | Undead ×4, Witch ×4, Winged Warrior ×2 |
-| 303 | Castella Forest | 250 | Undead ×8, Gunner, Clergy, Warrior ×3 |
-| 304 | Floating Archipelago | 330 | Magic Knight ×6, Witch ×4 |
-| 305 | Mt. Vernal | 350 | God of Destruction, Undead ×6, Winged Warrior ×3 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 301 | Sunbeam Ruins | 170 | Warrior ×3, Gunner ×3, Undead ×3 |  |
+| 302 | Wellspring Slope | 200 | Undead ×4, Witch ×4, Winged Warrior ×2 |  |
+| 303 | Castella Forest | 250 | Undead ×5, Gunner, Clergy, Warrior ×3 | Undead ×3 |
+| 304 | Floating Archipelago | 330 | Magic Knight ×6, Witch ×4 |  |
+| 305 | Mt. Vernal | 350 | God of Destruction | Undead ×6, Winged Warrior ×3 |
 
 ## TV World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 401 | Research Facility | 250 | Martial Artist ×6, Ninja ×4, Gunner ×5 |
-| 402 | Central Hallway | 300 | Thief ×4, Prinny ×4, Ninja ×8 |
-| 403 | Control Room | 380 | Winged Warrior ×4, Prinny ×10, Ninja ×4, Pincer Shell ×2 |
-| 404 | Warp Station | 425 | Nameless Underling, Prinny ×7, Ninja, Archer ×2 |
-| 405 | Command Room | 450 | Ninja ×6, God of Destruction |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 401 | Research Facility | 250 | Martial Artist ×3, Ninja ×4, Gunner ×2; then Martial Artist ×3 when 1 or fewer are left | Gunner ×3 |
+| 402 | Central Hallway | 300 | Thief ×4, Prinny ×4, Ninja ×8 |  |
+| 403 | Control Room | 380 | Winged Warrior ×4, Prinny ×2, Pincer Shell ×2; then Prinny ×4 when 4 or fewer are left; then Ninja ×4, Prinny ×4 when 4 or fewer are left | Winged Warrior ×4, Prinny ×2, Pincer Shell ×2 |
+| 404 | Warp Station | 425 | Nameless Underling, Prinny ×5, Ninja; then Archer ×2, Prinny ×2 when 1 or fewer are left | Prinny ×5, Ninja |
+| 405 | Command Room | 450 | God of Destruction | Ninja ×6 |
 
 ## Magic School
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 501 | Enchanted Gateway | 300 | Sea Angel ×3, Winged Warrior ×2 |
-| 502 | Common Area | 380 | Succubus ×14, Winged Warrior ×3 |
-| 503 | Library | 470 | Succubus ×8, Winged Warrior ×2, Sea Angel ×4 |
-| 504 | Dining Hall | 525 | Evil Eye ×3, Succubus ×2, Winged Warrior ×4, Sea Angel, Prinny ×6 |
-| 505 | Lecture Hall | 555 | Sea Angel ×6, God of Destruction, Succubus |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 501 | Enchanted Gateway | 300 | Sea Angel ×3, Winged Warrior ×2 |  |
+| 502 | Common Area | 380 | Succubus ×6, Winged Warrior ×3; then Succubus ×4 when none is left | Succubus ×4 |
+| 503 | Library | 470 | Succubus ×8, Winged Warrior ×2, Sea Angel ×4 |  |
+| 504 | Dining Hall | 525 | Evil Eye ×3, Succubus ×2, Winged Warrior ×4, Sea Angel, Prinny ×6 |  |
+| 505 | Lecture Hall | 555 | God of Destruction | Sea Angel ×6, Succubus |
 
 ## Neo-Human World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 601 | Influx | 450 | Armor Knight ×4, Gunner ×3, Archer ×2, Ninja ×3 |
-| 602 | Castle Corridor | 550 | Armor Knight ×4, Archer ×2, Ninja ×7 |
-| 603 | Storage Area | 700 | Armor Knight ×5, Warrior ×4, Archer ×4 |
-| 604 | Royal Chamber | 850 | Hero Yarmada, Armor Knight ×4, Witch ×2, Archer ×2, Clergy, Thief ×3 |
-| 605 | Royal Chamber II | 1000 | God of Destruction, EXP Man |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 601 | Influx | 450 | Armor Knight ×3, Gunner ×3; then Archer ×2, Ninja ×3, Armor Knight when 2 or fewer are left |  |
+| 602 | Castle Corridor | 550 | Armor Knight ×4, Archer ×2, Ninja ×7 |  |
+| 603 | Storage Area | 700 | Armor Knight ×3, Warrior ×2, Archer ×2; then Armor Knight ×2, Archer ×2, Warrior ×2 when none is left |  |
+| 604 | Royal Chamber | 850 | Hero Yarmada, Armor Knight ×4, Witch ×2, Archer ×2, Clergy | Thief ×3 |
+| 605 | Royal Chamber II | 1000 | God of Destruction | EXP Man |
 
 ## Musical World II
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 701 | Happiness Hills | 777 | Undead ×3, Warrior ×5, Gunner ×2 |
-| 702 | Brooklet Bluffs | 855 | Undead ×7, Winged Warrior ×4, Evil Eye ×4 |
-| 703 | Sing-Song Square | 1000 | Horseman ×6, Undead ×5, Naive, Ninja ×4 |
-| 704 | Skydream Street | 1200 | Naive, Horseman ×10, Ninja ×2, Warrior ×3 |
-| 705 | Fairy-Tale Fields | 1400 | Horseman ×8, God of Destruction |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 701 | Happiness Hills | 777 | Undead ×3, Warrior ×5, Gunner ×2 |  |
+| 702 | Brooklet Bluffs | 855 | Undead ×4, Winged Warrior ×2, Evil Eye ×4; then Winged Warrior ×2, Undead ×3 when 3 or fewer are left |  |
+| 703 | Sing-Song Square | 1000 | Horseman ×3, Undead ×5, Naive, Ninja ×4 | Horseman ×3 |
+| 704 | Skydream Street | 1200 | Naive, Horseman ×7, Ninja ×2, Warrior ×3 | Horseman ×3 |
+| 705 | Fairy-Tale Fields | 1400 | God of Destruction | Horseman ×8 |
 
 ## TV-to-Movie World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 801 | Prism Street | 1200 | Samurai ×3, Pincer Shell ×4, Martial Artist ×4, Archer ×4 |
-| 802 | Stairs of Courage | 1300 | Mecha Girl ×4, Gunner ×8, Ruffian Red, Psychic |
-| 803 | Shipping Yard | 1450 | Ninja ×7, Psychic ×6 |
-| 804 | Evil HQ | 1700–1800 | Ruffian Red, Samurai ×4 |
-| 805 | Evil Rooftop Port | 1800–2000 | God of Destruction, Martial Artist |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 801 | Prism Street | 1200 | Samurai ×3, Pincer Shell ×2, Martial Artist ×4; then Archer ×4, Pincer Shell ×2 when none is left |  |
+| 802 | Stairs of Courage | 1300 | Ruffian Red, Mecha Girl ×2, Gunner ×3; then Mecha Girl ×2, Gunner ×5 when 1 or fewer are left | Mecha Girl ×2, Gunner ×3, Psychic |
+| 803 | Shipping Yard | 1450 | Ninja ×3, Psychic ×2; then Psychic ×2, Ninja ×2 on turn 2, or when none is left; then Psychic ×2, Ninja ×2 when 6 or fewer are left |  |
+| 804 | Evil HQ | 1700–1800 | Ruffian Red, Samurai ×4 | Samurai ×4 |
+| 805 | Evil Rooftop Port | 1800 | God of Destruction | Martial Artist |
 
 ## Magic School (Past)
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 901 | Elemental Trinity | 1500 | Succubus ×6, Evil Eye ×6 |
-| 902 | Wisdom Way | 1600 | Sea Angel ×4, Succubus ×2, Pincer Shell, Evil Eye ×6 |
-| 903 | Exam Room | 2000–2350 | Great Dragon, Sea Angel ×5 |
-| 904 | Exam Room II | 2100–2444 | Succubus ×4, Great Dragon |
-| 905 | Exam Room III | 2200 | God of Destruction, Witch ×5 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 901 | Elemental Trinity | 1500 | Succubus ×6, Evil Eye ×2; then Evil Eye ×4 when 2 or fewer are left | Succubus ×6, Evil Eye ×2 |
+| 902 | Wisdom Way | 1600 | Sea Angel ×4, Succubus ×2, Pincer Shell; then Evil Eye ×6 when 2 or fewer are left | Sea Angel ×4, Succubus ×2, Pincer Shell |
+| 903 | Exam Room | 2000 | Great Dragon | Sea Angel ×5 |
+| 904 | Exam Room II | 2100 | Great Dragon | Succubus ×4 |
+| 905 | Exam Room III | 2200 | God of Destruction | Witch ×5 |
 
 ## Zed's World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 1001 | Accursed Acreage | 1–500 | Armor Knight ×2, Psychic ×3, Martial Artist ×3, Zed |
-| 1002 | Time-Worn Tomb | 1600–2000 | Magic Knight ×4, Samurai ×3, Horseman ×3 |
-| 1003 | Banquet of the Dead | 2200 | Clergy ×2, Dragon ×6, Evil Eye ×2 |
-| 1004 | Lost Souls Ridge | 2000–2400 | Dragon ×2, Samurai ×2, Martial Artist ×11, Witch ×2, Psychic ×2 |
-| 1005 | Dawn of Rebirth | 2600–3000 | Undead ×8, God of Destruction |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 1001 | Accursed Acreage | 1–500 | Armor Knight ×2, Psychic ×3, Martial Artist ×3, Zed |  |
+| 1002 | Time-Worn Tomb | 1600–2000 | Magic Knight ×4, Samurai ×3, Horseman ×3 |  |
+| 1003 | Banquet of the Dead | 2200 | Clergy ×2, Dragon ×6, Evil Eye ×2 |  |
+| 1004 | Lost Souls Ridge | 2000–2400 | Dragon, Samurai ×2, Martial Artist ×4; then Witch ×2, Martial Artist ×3 when none is left; then Martial Artist ×2, Psychic ×2 when none is left; then Dragon, Martial Artist ×2 when none is left |  |
+| 1005 | Dawn of Rebirth | 3000 | God of Destruction | Undead ×8 |
 
 ## Overlord's Keep
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 2101 | Darkest Assembly | 2250 | Warrior ×4, Archer ×3, Witch ×3, Psychic ×2, Mecha Girl, Winged Warrior ×2, Succubus ×2, Horseman, Evil Eye ×2 |
-| 2102 | Darkest Assembly II | 2350 | Horseman ×3, Armor Knight ×8, Undead ×4 |
-| 2103 | Grand Staircase | 2000–2500 | Undead ×5, Horseman ×7, Magic Knight ×3 |
-| 2104 | Gallery of Purgatory | 1600 | Magic Knight, Evil Eye, Gunner, Psychic, Undead ×2 |
-| 2105 | Griffon Chamber | 2000–3200 | God of Destruction, Mana Man, EXP Man, HL Man |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 2101 | Darkest Assembly | 2250 | Warrior ×4, Archer ×3; then Witch ×3, Psychic ×2, Mecha Girl when 4 or fewer are left; then Winged Warrior ×2, Succubus ×2, Horseman, Evil Eye ×2 when 4 or fewer are left |  |
+| 2102 | Darkest Assembly II | 2350 | Horseman ×3, Armor Knight ×2, Undead ×4 | Armor Knight ×6 |
+| 2103 | Grand Staircase | 2000–2500 | Undead ×5, Horseman ×3; then Horseman ×4, Magic Knight ×3 when 3 or fewer are left |  |
+| 2104 | Gallery of Purgatory | 1600 | Magic Knight, Evil Eye, Gunner, Psychic, Undead ×2 |  |
+| 2105 | Griffon Chamber | 3200 | God of Destruction | Mana Man, EXP Man, HL Man |
 
 ## Icefield World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 2201 | Demon Freezer | 2750 | Sea Angel ×3, Pincer Shell ×3, Archer ×3, Samurai ×3 |
-| 2202 | Ice Hell Unleashed | 2850 | Evil Eye ×11, Pincer Shell, Sea Angel ×2, Psychic ×2 |
-| 2203 | Silver Crossing | 3000 | Clergy, Pincer Shell ×4, Gunner ×7 |
-| 2204 | Winter Wind | 3200 | Naive, Ruffian Red, Sea Angel ×5, Pincer Shell ×2, Ninja ×3 |
-| 2205 | Biting Rime | 3200–3400 | God of Destruction, Pincer Shell ×10 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 2201 | Demon Freezer | 2750 | Sea Angel ×3, Pincer Shell ×3; then Archer ×3, Samurai ×3 when none is left | Sea Angel ×3, Pincer Shell ×3 |
+| 2202 | Ice Hell Unleashed | 2850 | Evil Eye ×11, Pincer Shell, Sea Angel ×2, Psychic ×2 |  |
+| 2203 | Silver Crossing | 3000 | Clergy, Pincer Shell ×2, Gunner ×3; then Pincer Shell ×2, Gunner ×4 when 1 or fewer are left |  |
+| 2204 | Winter Wind | 3200 | Naive, Ruffian Red, Sea Angel ×5, Pincer Shell ×2, Ninja ×3 | Sea Angel ×5, Pincer Shell ×2, Ninja ×3 |
+| 2205 | Biting Rime | 3400 | God of Destruction | Pincer Shell ×10 |
 
 ## Zed's World Again
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 2301 | Rancorous Ridge | 3200 | Martial Artist ×7, Archer ×6 |
-| 2302 | Spreading Fear | 3300 | God of Destruction, Samurai ×5 |
-| 2303 | Miasmic Marsh | 3500 | God of Destruction, Witch ×10 |
-| 2304 | Miasmic Marsh II | 3700 | Warrior ×5, God of Destruction |
-| 2305 | Fool's Coffin | 3900 | God of Destruction, Magic Knight ×3 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 2301 | Rancorous Ridge | 3200 | Martial Artist ×7, Archer ×6 |  |
+| 2302 | Spreading Fear | 3300 | God of Destruction | Samurai ×5 |
+| 2303 | Miasmic Marsh | 3500 | God of Destruction | Witch ×10 |
+| 2304 | Miasmic Marsh II | 3700 | God of Destruction | Warrior ×5 |
+| 2305 | Fool's Coffin | 3900 | God of Destruction | Magic Knight ×3 |
 
 ## Peaceful World
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 2401 | Ten's Fringe | 3700 | Winged Warrior ×4, Horseman ×2, Evil Eye ×4 |
-| 2402 | Hei's Backstreet | 3800 | Winged Warrior ×6, Undead ×10 |
-| 2403 | Mizuchi's Passing | 4000 | Dragon ×4, Sea Angel ×5 |
-| 2404 | Anne's Plaza | 4200 | God of Destruction ×3, Warrior ×3 |
-| 2405 | Bell of Blessing | 4400 | God of Destruction ×5, Samurai ×5 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 2401 | Ten's Fringe | 3700 | Winged Warrior ×4, Horseman ×2, Evil Eye ×4 |  |
+| 2402 | Hei's Backstreet | 3800 | Undead ×6, Winged Warrior ×3; then Winged Warrior ×3, Undead ×4 when 3 or fewer are left | Undead ×6, Winged Warrior ×3 |
+| 2403 | Mizuchi's Passing | 4000 | Dragon ×4, Sea Angel ×5 |  |
+| 2404 | Anne's Plaza | 4200 | God of Destruction ×3 | Warrior ×3 |
+| 2405 | Bell of Blessing | 4400 | God of Destruction ×5 | Samurai ×5 |
 
 ## Re:Overlord's Keep
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 2501 | Infernal Sentries | 4200 | Witch ×2, Armor Knight, Undead ×6 |
-| 2502 | Double Trouble | 4300 | God of Destruction ×2, Armor Knight ×4 |
-| 2503 | Path to Imbalance | 4500 | God of Destruction ×3, Witch ×3 |
-| 2504 | Demonic Chamber | 4700 | God of Destruction ×2, Martial Artist ×3, Zed of Destruction |
-| 2505 | Expanse of Solitude | 4000–9999 | S. Misual of Destruction ×2, God of Destruction ×4 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 2501 | Infernal Sentries | 4200 | Witch ×2, Armor Knight, Undead ×6 |  |
+| 2502 | Double Trouble | 4300 | God of Destruction ×2 | Armor Knight ×4 |
+| 2503 | Path to Imbalance | 4500 | God of Destruction ×3 | Witch ×3 |
+| 2504 | Demonic Chamber | 4700 | God of Destruction ×2, Zed of Destruction | Martial Artist ×3 |
+| 2505 | Expanse of Solitude | 4000–5000 | S. Misual of Destruction, God of Destruction ×2 |  |
 
 ## Battlegrounds
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 3101 | Shozuka Plains | 6000–15998 | Prinny ×23 |
-| 3102 | Ancient Town | 6500 | Prinny ×6, Flonne, Dragon |
-| 3103 | Hill Fortress | 7000 | Etna, Prinny ×8 |
-| 3104 | Harvana | 7500 | Laharl, Prinny ×7 |
-| 3105 | Ancient Town II | 8000 | Prinny ×7, Etna, Flonne |
-| 3106 | Hill Fortress II | 8500 | Prinny ×8, Etna, Laharl |
-| 3107 | Harvana II | 9000 | Prinny ×7, Flonne, Laharl |
-| 3108 | Shozuka Plains II | 9999 | Prinny ×7, Flonne, Laharl, Etna |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 3101 | Shozuka Plains | 6000–15998 | Prinny ×8; then Prinny ×8 when 2 or fewer are left; then Prinny ×7 when 3 or fewer are left |  |
+| 3102 | Ancient Town | 6500 | Prinny ×6, Flonne, Dragon |  |
+| 3103 | Hill Fortress | 7000 | Etna, Prinny ×8 |  |
+| 3104 | Harvana | 7500 | Laharl, Prinny ×7 |  |
+| 3105 | Ancient Town II | 8000 | Prinny ×7, Etna, Flonne |  |
+| 3106 | Hill Fortress II | 8500 | Prinny ×8, Etna, Laharl |  |
+| 3107 | Harvana II | 9000 | Prinny ×7, Flonne, Laharl |  |
+| 3108 | Shozuka Plains II | 9999 | Prinny ×7, Flonne, Laharl, Etna |  |
 
 ## Dimensional Signpost
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 4101 | Final Battlefield | 1 | Adell |
-| 4102 | Zenon's Dead Dreams | 1 | Rozalin |
-| 4103 | Overlord's Recital | 1 | Girl Laharl |
-| 4104 | Root of Reincarnation | 1 | Asagi |
-| 4201 | Re-Education Camp | 1 | Valvatorez |
-| 4202 | Pursuit of Truth | 1 | Mao |
-| 4203 | Backache Relief Zone | 1 | Raspberyl |
-| 4204 | Prinny World Frontier | 1 | Pleinair |
-| 4301 | World Domination | 1 | Fuka |
-| 4302 | Final Boss-to-Be | 1 | Desco |
-| 4303 | Culinary Overlord | 1 | Killia |
-| 4304 | Sweet Curry Supreme | 1 | Usalia |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 4101 | Final Battlefield | 1 | Adell |  |
+| 4102 | Zenon's Dead Dreams | 1 | Rozalin |  |
+| 4103 | Overlord's Recital | 1 | Girl Laharl |  |
+| 4104 | Root of Reincarnation | 1 | Asagi |  |
+| 4201 | Re-Education Camp | 1 | Valvatorez |  |
+| 4202 | Pursuit of Truth | 1 | Mao |  |
+| 4203 | Backache Relief Zone | 1 | Raspberyl |  |
+| 4204 | Prinny World Frontier | 1 | Pleinair |  |
+| 4301 | World Domination | 1 | Fuka |  |
+| 4302 | Final Boss-to-Be | 1 | Desco |  |
+| 4303 | Culinary Overlord | 1 | Killia |  |
+| 4304 | Sweet Curry Supreme | 1 | Usalia |  |
 
 ## Transcender's Dim.
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 4305 | Edge of Reincarnation | 9999 | Baal |
-| 4306 | Edge of Reincarnation | 9999 | Super Underling ×6, Baal |
-| 4307 | Edge of Reincarnation | 20000 | Baal |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 4305 | Edge of Reincarnation | 9999 | Baal; form 2: Super Underling ×6, Baal |  |
+| 4306 | Edge of Reincarnation | 20000 | Baal; form 2: Baal, Super Underling ×6; form 3: Baal, Super Underling ×5 |  |
+| 4307 | Edge of Reincarnation | 10000 | Baal; form 2: Baal, Super Underling ×6; form 3: Baal, Super Underling ×5; form 4: Baal, Super Underling ×4 |  |
 
 ## Martial Dimension
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 11001 | First Trial | 3000 | Witch ×5, Ninja ×5, Magic Knight ×3 |
-| 11002 | Second Trial | 9999 | Prinny ×3, Sea Angel ×4, Dragon ×2, Winged Warrior ×3, Evil Eye ×7, Succubus ×2 |
-| 11003 | Third Trial | 80–100 | Pincer Shell ×4, Samurai ×4, Witch |
-| 11004 | Fourth Trial | 2000 | Witch ×2, Martial Artist ×8, Psychic ×12, Mecha Girl ×3 |
-| 11005 | Fifth Trial | 3000 | Clergy ×10, Samurai ×9 |
-| 11006 | Final Trial | 2000–6666 | Mecha Girl ×2, Pincer Shell, Evil Eye ×4, Psychic ×4, EXP Duke, HL Baron ×4 |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 11001 | First Trial | 3000 | Witch ×5, Ninja ×5 | Magic Knight ×3 |
+| 11002 | Second Trial | 9999 | Prinny ×3, Dragon; then Sea Angel ×4 when 1 or fewer are left; then Winged Warrior ×3 when 1 or fewer are left; then Evil Eye ×3 when 1 or fewer are left; then Succubus ×2 when 1 or fewer are left | Dragon, Evil Eye ×4 |
+| 11003 | Third Trial | 80–100 | Pincer Shell ×3, Samurai ×4, Witch | Pincer Shell |
+| 11004 | Fourth Trial | 2000 | Witch ×2, Martial Artist ×4, Mecha Girl ×3; then Martial Artist ×4 when 3 or fewer are left; then Psychic ×6 when 3 or fewer are left | Psychic ×6 |
+| 11005 | Fifth Trial | 3000 | Clergy ×5; then Clergy ×5 when none is left | Samurai ×9 |
+| 11006 | Final Trial | 6666 | Mecha Girl ×2, Pincer Shell, Evil Eye ×4, Psychic ×4 | EXP Duke, HL Baron ×4 |
 
 ## Carnage Dimension
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 11101 | Carnage I | 600 | Warrior, Martial Artist, Witch, Gunner, Archer, Samurai, Psychic, Magic Knight |
-| 11102 | Carnage II | 1000 | Warrior ×6, Archer, Succubus ×6 |
-| 11103 | Carnage III | 2000 | Gunner ×2, Armor Knight, Succubus ×2, Martial Artist ×4, Samurai ×5 |
-| 11104 | Carnage IV | 5000 | Gunner ×2, Archer ×8, Pincer Shell, Armor Knight ×4 |
-| 11105 | Carnage V | 10000 | Mecha Girl ×4, Winged Warrior, Succubus ×4, Psychic ×4, Draconic Demon Lord |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 11101 | Carnage I | 600 | Warrior, Martial Artist, Witch, Gunner, Archer, Samurai, Psychic, Magic Knight |  |
+| 11102 | Carnage II | 1000 | Warrior ×6, Archer, Succubus ×2; then Succubus ×4 when 1 or fewer are left |  |
+| 11103 | Carnage III | 2000 | Gunner ×2, Armor Knight, Succubus ×2, Martial Artist ×4, Samurai ×5 |  |
+| 11104 | Carnage IV | 5000 | Gunner ×2, Archer ×4, Pincer Shell; then Archer ×4, Armor Knight ×4 when none is left |  |
+| 11105 | Carnage V | 10000 | Mecha Girl ×4; then Winged Warrior, Succubus ×4, Psychic ×4, Draconic Demon Lord when none is left |  |
 
 ## Rakshasa Dimension
 
-| Stage | Name | Base level | Units placed on the map |
-|---|---|---|---|
-| 11201 | Rakshasa I | 1250 | Undead ×12, Winged Warrior ×12 |
-| 11202 | Rakshasa II | 4000 | Samurai ×4, Magic Knight ×4, Horseman ×2, Clergy ×2 |
-| 11203 | Rakshasa III | 6666 | Witch ×2, Warrior ×4, Sea Angel ×4, Mecha Girl ×4 |
-| 11204 | Rakshasa IV | 8333 | Archer ×2, Evil Eye ×2, Horseman, Witch ×2, Succubus ×2, Dragon, Magic Knight ×2, Psychic ×2, Pincer Shell |
-| 11205 | Rakshasa V | 10000 | Twinmoon Knight ×2, Helix Huntsman, Incarnation of Ruin, Paranormal Prince, Magic Marksman, Divine Malocchio, Queen of Depravity, Scion of Spirits, Bloodbath Priestess |
+| Stage | Name | Base level | Units placed on the map | On replays |
+|---|---|---|---|---|
+| 11201 | Rakshasa I | 1250 | Undead ×4, Winged Warrior ×4; then Winged Warrior ×4, Undead ×4 when 2 or fewer are left; then Undead ×4, Winged Warrior ×4 when 2 or fewer are left |  |
+| 11202 | Rakshasa II | 4000 | Samurai ×4, Magic Knight ×4, Clergy ×2; then Horseman ×2 when 8 or fewer are left |  |
+| 11203 | Rakshasa III | 6666 | Witch ×2, Warrior ×4; then Sea Angel ×4, Mecha Girl ×4 when none is left |  |
+| 11204 | Rakshasa IV | 8333 | Archer ×2, Evil Eye ×2, Horseman; then Witch ×2, Succubus ×2, Dragon when none is left; then Magic Knight ×2, Psychic ×2, Pincer Shell when none is left |  |
+| 11205 | Rakshasa V | 10000 | Twinmoon Knight ×2, Helix Huntsman, Incarnation of Ruin, Paranormal Prince, Magic Marksman, Divine Malocchio, Queen of Depravity, Scion of Spirits, Bloodbath Priestess |  |

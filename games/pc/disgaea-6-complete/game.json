@@ -47,19 +47,19 @@
     "20-act-2-5",
     "21-after-story",
     "22-class-cleanup",
-    "23-baal-1",
     "24-postlude-1",
     "25-postlude-2",
+    "23-baal-1",
     "26-carnage-open",
     "27-carnage-levels-1",
     "28-juice-255",
     "29-carnage-levels-2",
     "30-carnage-stages",
     "31-carnage-gear",
-    "32-baal-2",
     "33-rakshasa-open",
     "34-rakshasa-levels-1",
     "35-rakshasa-levels-2",
+    "32-baal-2",
     "36-martial-finale",
     "37-class-mastery-1",
     "38-class-mastery-2",
@@ -407,12 +407,93 @@
         },
         {
           "key": "units",
-          "label": "Units on the map",
+          "label": "Units, by wave",
+          "kind": "text"
+        },
+        {
+          "key": "replay",
+          "label": "On replays",
           "kind": "text"
         },
         {
           "key": "obtained",
           "label": "Guide step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "quests",
+      "title": "Quest checklist",
+      "file": "data/quests.json",
+      "checklist": true,
+      "summaryFields": [
+        "need",
+        "closes"
+      ],
+      "searchFields": [
+        "name",
+        "need",
+        "group",
+        "reward",
+        "closes"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "need",
+          "label": "Task",
+          "kind": "text"
+        },
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        },
+        {
+          "key": "opens",
+          "label": "Opens when",
+          "kind": "text"
+        },
+        {
+          "key": "closes",
+          "label": "Gone for good",
+          "kind": "text"
+        },
+        {
+          "key": "repeat",
+          "label": "Repeatable",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Item checklist",
+      "file": "data/items.json",
+      "checklist": true,
+      "summaryFields": [
+        "group",
+        "source"
+      ],
+      "searchFields": [
+        "name",
+        "group",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "source",
+          "label": "Known sources",
           "kind": "text"
         }
       ]

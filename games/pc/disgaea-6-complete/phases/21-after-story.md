@@ -31,11 +31,23 @@ Done when: all three have appeared.
 
 :::step{#21-after-story-bonuses kind=collect priority=required at="Dimension Guide" achievement=bonus-master missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge}
 ### Finish the 50 One Time Bonuses
-1. Go through Episodes 1 to 10 on the **Dimension Guide** and note stages whose bonus is still available.
-2. Equip [Handicap](db:evilities/evility-323) on all but one unit if you’ve found it.
-3. Fill the gauge on each, then finish with the unit that has no Handicap.
+1. Skip this if **Bonus Master** has appeared.
+2. Go through Episodes 1 to 10 and Act 2 on the **Dimension Guide**. Act 1 has **49** bonuses and Act 2 has **25**.
+3. Pick any stages whose bonus is still available until you reach 50.
+4. Got a scroll of [Handicap](db:evilities/evility-323)? The quest [Special Skill-grimage](db:quests/quest-3200) gives one at 50% Special Skill collection. Equip it on all but one unit.
+5. Fill the gauge on each, then finish with the unit that has no Handicap.
 
 Done when: Bonus Master has appeared.
+:::
+
+:::step{#21-after-story-farm kind=prep priority=required at="At the Innocent Farm" learn=hb:16-innocents#breeding}
+### Start the Statistician farm
+1. Skip this if two subdued **Statisticians** are already in the farm.
+2. Find two in your items. Subdue them in the Item World.
+3. Put both in the **Innocent Farm**. Each time you pass, keep the two strongest there and move the rest into gear.
+4. Raise the **Innocent Farm** squad with stored EXP when you have spare.
+
+Done when: two subdued Statisticians are in the farm.
 :::
 
 ::area[Levels to 9,999]{ends="your ten are level 9,999"}
@@ -45,7 +57,7 @@ Done when: Bonus Master has appeared.
 1. Repeat **13-5** until one attacker kills the boss in a single hit.
 2. Move to **14-5**. Put [Magic Collection](db:evilities/evility-98) on the Witch for SP.
 3. Claim every level D-Merit as you pass it.
-4. When the Witch reaches **6,000**, buy **Elemental Burst**. Do the same for the Mecha Girl’s **Full Strike** (she needs her sixth rank).
+4. When the Witch reaches **6,000**, buy **Elemental Burst**. Do the same for the Mecha Girl’s **Full Strike**.
 5. Leave it on auto-repeat with the game on screen, plugged in.
 
 Done when: all ten are level 9,999.
@@ -82,7 +94,8 @@ Done when: Gimme a Trophy! has appeared.
 :::step{#21-after-story-martial kind=unlock priority=required at="At the Dark Assembly"}
 ### Open and clear Martial trials 1 and 2
 1. Pass **Train in the Martial Dimension!** if you haven’t, then **Train More in the Martial Dimension!** (5,000 Mana).
-2. Clear both trials from the Dimension Guide.
+2. Clear the first from the Dimension Guide on auto.
+3. Play the second by hand: it’s split into islands, so throw units across. It has five waves at level 9,999.
 
 Done when: trials 1 and 2 are cleared.
 :::

@@ -14,7 +14,7 @@ The smaller records, and another round for the last items.
 ### Fill the skill record
 1. Buy every Special for each class and character.
 2. Use each once if the record asks for it.
-3. Boss skills count when you see them. Replay boss stages with **Back to Square One** for any that are missing.
+3. Enemy skills count when you watch them, so turn skill animations **on**. Replay boss stages with **Back to Square One** for any that are missing.
 
 Done when: the skill record has no gaps you can still fill.
 :::
@@ -31,5 +31,15 @@ Done when: you’ve checked them.
 ### Finish the item record
 1. Carry on with [last phase’s](step:47-records-1-drops) method for the types still open.
 
-Done when: the item record is full, or only luck is left.
+Done when: you’ve held every item once, or only luck is left.
+:::
+
+:::step{#48-records-2-rarity kind=grind priority=optional at="Item Worlder and Research, over many evenings" est=90m learn=hb:25-records#rarities grants="100% on the item record itself, which also counts each rarity" ifSkipped="The record stays below 100%. No achievement needs it"}
+### Optional: Fill all four rarities of every item
+1. The record counts each item as **Common**, **Rare**, **Legendary** and **Epic**. That’s about 5,000 entries.
+2. Level a batch of missing items to **20** with research squads.
+3. At the **Item Worlder**, buy **Increase Rarity** with Item Points until each is Epic.
+4. Two players have reached 100%. One needed about two weeks for the Carnage and Rakshasa items alone.
+
+Done when: the record shows 100%, or you’ve had enough.
 :::

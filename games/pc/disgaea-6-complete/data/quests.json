@@ -1,0 +1,3764 @@
+{
+ "id": "quests",
+ "entries": [
+  {
+   "id": "quest-309",
+   "name": "Steeling to Steal",
+   "need": "Create a Martial Artist",
+   "reward": "Thief class",
+   "group": "Class",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-310",
+   "name": "On the Hunt",
+   "need": "Class Proficiency: Warrior rank 1 and Clergy rank 1",
+   "reward": "Archer class",
+   "group": "Class",
+   "opens": "Thief is unlocked"
+  },
+  {
+   "id": "quest-311",
+   "name": "Picking a Partner",
+   "need": "Class Proficiency: Warrior rank 1 and Clergy rank 1",
+   "reward": "Gunner class",
+   "group": "Class",
+   "opens": "Thief is unlocked"
+  },
+  {
+   "id": "quest-312",
+   "name": "Ninja Nite",
+   "need": "Class Proficiency: Thief rank 1 and Martial Artist rank 2",
+   "reward": "Ninja class",
+   "group": "Class",
+   "opens": "Thief is unlocked"
+  },
+  {
+   "id": "quest-313",
+   "name": "Worthy of Guarding",
+   "need": "Class Proficiency: Warrior rank 2 and Martial Artist rank 2",
+   "reward": "Armor Knight class",
+   "group": "Class",
+   "opens": "Thief is unlocked"
+  },
+  {
+   "id": "quest-314",
+   "name": "Loyal Blade",
+   "need": "Class Proficiency: Archer rank 1 and Warrior rank 2",
+   "reward": "Samurai class",
+   "group": "Class",
+   "opens": "Archer is unlocked"
+  },
+  {
+   "id": "quest-400",
+   "name": "Magical Warrior",
+   "need": "Class Proficiency: Warrior rank 2 and Witch rank 2",
+   "reward": "Magic Knight class",
+   "group": "Class",
+   "opens": "Thief is unlocked"
+  },
+  {
+   "id": "quest-401",
+   "name": "Psychic Squadron",
+   "need": "Class Proficiency: Clergy rank 2 and Witch rank 2",
+   "reward": "Psychic class",
+   "group": "Class",
+   "opens": "Thief is unlocked"
+  },
+  {
+   "id": "quest-402",
+   "name": "Robot Army",
+   "need": "Class Proficiency: Gunner rank 2 and Armor Knight rank 2",
+   "reward": "Mecha Girl class",
+   "group": "Class",
+   "opens": "Gunner is unlocked, and Armor Knight is unlocked"
+  },
+  {
+   "id": "quest-1001",
+   "name": "Help a Guy Out!",
+   "need": "Hand over 1 item",
+   "reward": "100 Mana",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1043",
+   "name": "Gimme A Snack",
+   "need": "Hand over 1 ABC Gum",
+   "reward": "100 EXP",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1044",
+   "name": "Force of Habit",
+   "need": "Hand over 1 Mint Gum",
+   "reward": "450 EXP",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1053",
+   "name": "Gimme A Taste",
+   "need": "Hand over 1 Opened Soda",
+   "reward": "10 Mana",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1054",
+   "name": "A Little Thirsty",
+   "need": "Hand over 1 Unopened Soda",
+   "reward": "45 Mana",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1063",
+   "name": "Sardine Soup",
+   "need": "Hand over 1 Sardine",
+   "reward": "300 HL",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1064",
+   "name": "Against Appearances",
+   "need": "Hand over 1 Caterpillar Egg",
+   "reward": "1,350 HL",
+   "group": "Items",
+   "opens": "From the start",
+   "closes": "When Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1074",
+   "name": "Fairy Dust",
+   "need": "Hand over 1 Fairy Dust",
+   "reward": "500 Mana",
+   "group": "Items",
+   "opens": "From the start",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1090",
+   "name": "Training Trial",
+   "need": "Defeat 3 Warrior enemies",
+   "reward": "Evility scroll: [Vanguard](db:evilities/evility-77)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1091",
+   "name": "Aboard the Training Train",
+   "need": "Defeat 10 Warrior enemies",
+   "reward": "Evility scroll: [Power Axe](db:evilities/evility-78)",
+   "group": "Defeat",
+   "opens": "[Training Trial](db:quests/quest-1090) is done"
+  },
+  {
+   "id": "quest-1092",
+   "name": "Test of Strength",
+   "need": "Defeat 100 Warrior enemies",
+   "reward": "Evility scroll: [Warrior Killer](db:evilities/evility-436)",
+   "group": "Defeat",
+   "opens": "[Aboard the Training Train](db:quests/quest-1091) is done"
+  },
+  {
+   "id": "quest-1093",
+   "name": "Fists of Fury",
+   "need": "Defeat 3 Martial Artist enemies",
+   "reward": "Evility scroll: [Grappler](db:evilities/evility-83)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1094",
+   "name": "Weapon Power",
+   "need": "Defeat 10 Martial Artist enemies",
+   "reward": "Evility scroll: [Retribution](db:evilities/evility-84)",
+   "group": "Defeat",
+   "opens": "[Fists of Fury](db:quests/quest-1093) is done"
+  },
+  {
+   "id": "quest-1095",
+   "name": "Fists Vs. Weapons",
+   "need": "Defeat 100 Martial Artist enemies",
+   "reward": "Evility scroll: [Martial Nemesis](db:evilities/evility-437)",
+   "group": "Defeat",
+   "opens": "[Weapon Power](db:quests/quest-1094) is done"
+  },
+  {
+   "id": "quest-1096",
+   "name": "Horrendous Healer",
+   "need": "Defeat 3 Clergy enemies",
+   "reward": "Evility scroll: [Healing Plus](db:evilities/evility-89)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1097",
+   "name": "Horribly Horrendous Healer",
+   "need": "Defeat 10 Clergy enemies",
+   "reward": "Evility scroll: [Staff Rebellion](db:evilities/evility-90)",
+   "group": "Defeat",
+   "opens": "[Horrendous Healer](db:quests/quest-1096) is done"
+  },
+  {
+   "id": "quest-1098",
+   "name": "Beware of Clergy",
+   "need": "Defeat 100 Clergy enemies",
+   "reward": "Evility scroll: [Temple Burner](db:evilities/evility-438)",
+   "group": "Defeat",
+   "opens": "[Horribly Horrendous Healer](db:quests/quest-1097) is done"
+  },
+  {
+   "id": "quest-1099",
+   "name": "Magical Misunderstanding",
+   "need": "Defeat 3 Witch enemies",
+   "reward": "Evility scroll: [Caster](db:evilities/evility-95)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1100",
+   "name": "What's Magic?",
+   "need": "Defeat 10 Witch enemies",
+   "reward": "Evility scroll: [Expand](db:evilities/evility-96)",
+   "group": "Defeat",
+   "opens": "[Magical Misunderstanding](db:quests/quest-1099) is done"
+  },
+  {
+   "id": "quest-1101",
+   "name": "Mystery Magic",
+   "need": "Defeat 100 Witch enemies",
+   "reward": "Evility scroll: [Witch Hunter](db:evilities/evility-439)",
+   "group": "Defeat",
+   "opens": "[What's Magic?](db:quests/quest-1100) is done"
+  },
+  {
+   "id": "quest-1102",
+   "name": "Stolen Treasure",
+   "need": "Defeat 3 Thief enemies",
+   "reward": "Evility scroll: [Quickfooted](db:evilities/evility-101)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1103",
+   "name": "Thief-Hunting Thief",
+   "need": "Defeat 10 Thief enemies",
+   "reward": "Evility scroll: [Double Up](db:evilities/evility-102)",
+   "group": "Defeat",
+   "opens": "[Stolen Treasure](db:quests/quest-1102) is done"
+  },
+  {
+   "id": "quest-1104",
+   "name": "Thief Hunt",
+   "need": "Defeat 100 Thief enemies",
+   "reward": "Evility scroll: [Private Detective](db:evilities/evility-440)",
+   "group": "Defeat",
+   "opens": "[Thief-Hunting Thief](db:quests/quest-1103) is done"
+  },
+  {
+   "id": "quest-1105",
+   "name": "Funny Stares",
+   "need": "Defeat 3 Archer enemies",
+   "reward": "Evility scroll: [Crack Shot](db:evilities/evility-107)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1106",
+   "name": "Stall Support",
+   "need": "Defeat 10 Archer enemies",
+   "reward": "Evility scroll: [Bow Range](db:evilities/evility-108)",
+   "group": "Defeat",
+   "opens": "[Funny Stares](db:quests/quest-1105) is done"
+  },
+  {
+   "id": "quest-1107",
+   "name": "The Distance Between Us",
+   "need": "Defeat 100 Archer enemies",
+   "reward": "Evility scroll: [Arch-Enemy](db:evilities/evility-441)",
+   "group": "Defeat",
+   "opens": "[Stall Support](db:quests/quest-1106) is done"
+  },
+  {
+   "id": "quest-1108",
+   "name": "Gunner Hunt",
+   "need": "Defeat 3 Gunner enemies",
+   "reward": "Evility scroll: [Hawk Eye](db:evilities/evility-113)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1109",
+   "name": "Range Removal",
+   "need": "Defeat 10 Gunner enemies",
+   "reward": "Evility scroll: [Sniping](db:evilities/evility-114)",
+   "group": "Defeat",
+   "opens": "[Gunner Hunt](db:quests/quest-1108) is done"
+  },
+  {
+   "id": "quest-1110",
+   "name": "Quality Control",
+   "need": "Defeat 100 Gunner enemies",
+   "reward": "Evility scroll: [Deputy Sheriff](db:evilities/evility-442)",
+   "group": "Defeat",
+   "opens": "[Range Removal](db:quests/quest-1109) is done"
+  },
+  {
+   "id": "quest-1111",
+   "name": "Ninja Hunter",
+   "need": "Defeat 3 Ninja enemies",
+   "reward": "Evility scroll: [Sharp Eye](db:evilities/evility-119)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1112",
+   "name": "Ninja Nerd",
+   "need": "Defeat 10 Ninja enemies",
+   "reward": "Evility scroll: [Sasuke](db:evilities/evility-120)",
+   "group": "Defeat",
+   "opens": "[Ninja Hunter](db:quests/quest-1111) is done"
+  },
+  {
+   "id": "quest-1113",
+   "name": "Rebel-B-Gone",
+   "need": "Defeat 100 Ninja enemies",
+   "reward": "Evility scroll: [Counterninja](db:evilities/evility-443)",
+   "group": "Defeat",
+   "opens": "[Ninja Nerd](db:quests/quest-1112) is done"
+  },
+  {
+   "id": "quest-1114",
+   "name": "Help Me",
+   "need": "Defeat 3 Armor Knight enemies",
+   "reward": "Evility scroll: [Synch Guard](db:evilities/evility-125)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1115",
+   "name": "More Help",
+   "need": "Defeat 10 Armor Knight enemies",
+   "reward": "Evility scroll: [Advance Guard](db:evilities/evility-126)",
+   "group": "Defeat",
+   "opens": "[Help Me](db:quests/quest-1114) is done"
+  },
+  {
+   "id": "quest-1116",
+   "name": "Strong Two",
+   "need": "Defeat 100 Armor Knight enemies",
+   "reward": "Evility scroll: [Knight Vanquisher](db:evilities/evility-444)",
+   "group": "Defeat",
+   "opens": "[More Help](db:quests/quest-1115) is done"
+  },
+  {
+   "id": "quest-1117",
+   "name": "Samurai Secrets",
+   "need": "Defeat 3 Samurai enemies",
+   "reward": "Evility scroll: [Mind's Eye](db:evilities/evility-131)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1118",
+   "name": "Skill of the Samurai",
+   "need": "Defeat 10 Samurai enemies",
+   "reward": "Evility scroll: [Head-to-Head](db:evilities/evility-132)",
+   "group": "Defeat",
+   "opens": "[Samurai Secrets](db:quests/quest-1117) is done"
+  },
+  {
+   "id": "quest-1119",
+   "name": "Alright! Time for War!",
+   "need": "Defeat 100 Samurai enemies",
+   "reward": "Evility scroll: [Samurai Subduer](db:evilities/evility-445)",
+   "group": "Defeat",
+   "opens": "[Skill of the Samurai](db:quests/quest-1118) is done"
+  },
+  {
+   "id": "quest-1120",
+   "name": "Fair Square",
+   "need": "Defeat 3 Magic Knight enemies",
+   "reward": "Evility scroll: [Elemental Rise](db:evilities/evility-137)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1121",
+   "name": "The Way of the Sword",
+   "need": "Defeat 10 Magic Knight enemies",
+   "reward": "Evility scroll: [Mana Blade](db:evilities/evility-138)",
+   "group": "Defeat",
+   "opens": "[Fair Square](db:quests/quest-1120) is done"
+  },
+  {
+   "id": "quest-1122",
+   "name": "Sword Heresy",
+   "need": "Defeat 100 Magic Knight enemies",
+   "reward": "Evility scroll: [Magic Sword Sealer](db:evilities/evility-446)",
+   "group": "Defeat",
+   "opens": "[The Way of the Sword](db:quests/quest-1121) is done"
+  },
+  {
+   "id": "quest-1123",
+   "name": "All About Me",
+   "need": "Defeat 3 Psychic enemies",
+   "reward": "Evility scroll: [Psychokinesis](db:evilities/evility-143)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1124",
+   "name": "Small Fry Slayer",
+   "need": "Defeat 10 Psychic enemies",
+   "reward": "Evility scroll: [Shock Wave](db:evilities/evility-144)",
+   "group": "Defeat",
+   "opens": "[All About Me](db:quests/quest-1123) is done"
+  },
+  {
+   "id": "quest-1125",
+   "name": "Vanquish the Vermin",
+   "need": "Defeat 100 Psychic enemies",
+   "reward": "Evility scroll: [Illusion Breaker](db:evilities/evility-447)",
+   "group": "Defeat",
+   "opens": "[Small Fry Slayer](db:quests/quest-1124) is done"
+  },
+  {
+   "id": "quest-1126",
+   "name": "Desire the Ultimate",
+   "need": "Defeat 3 Mecha Girl enemies",
+   "reward": "Evility scroll: [Zone Control](db:evilities/evility-149)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1127",
+   "name": "Strive for the Ultimate",
+   "need": "Defeat 10 Mecha Girl enemies",
+   "reward": "Evility scroll: [Three Laws](db:evilities/evility-150)",
+   "group": "Defeat",
+   "opens": "[Desire the Ultimate](db:quests/quest-1126) is done"
+  },
+  {
+   "id": "quest-1128",
+   "name": "Reach the Ultimate",
+   "need": "Defeat 100 Mecha Girl enemies",
+   "reward": "Evility scroll: [High-Grade Oxidizer](db:evilities/evility-448)",
+   "group": "Defeat",
+   "opens": "[Strive for the Ultimate](db:quests/quest-1127) is done"
+  },
+  {
+   "id": "quest-1129",
+   "name": "Firework Fancy",
+   "need": "Defeat 3 Prinny",
+   "reward": "Evility scroll: [Defensive Line](db:evilities/evility-156)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1130",
+   "name": "Sardine Salt",
+   "need": "Defeat 10 Prinny",
+   "reward": "Evility scroll: [Defensive Line](db:evilities/evility-156)",
+   "group": "Defeat",
+   "opens": "[Firework Fancy](db:quests/quest-1129) is done"
+  },
+  {
+   "id": "quest-1131",
+   "name": "Festival of Sardines",
+   "need": "Defeat 100 Prinny",
+   "reward": "Evility scroll: [Prinny Poacher](db:evilities/evility-449)",
+   "group": "Defeat",
+   "opens": "[Sardine Salt](db:quests/quest-1130) is done"
+  },
+  {
+   "id": "quest-1132",
+   "name": "Angel's Truth",
+   "need": "Defeat 3 Sea Angel enemies",
+   "reward": "Evility scroll: [Happy Song](db:evilities/evility-161)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1133",
+   "name": "Doubting Angels",
+   "need": "Defeat 10 Sea Angel enemies",
+   "reward": "Evility scroll: [Fortune Song](db:evilities/evility-162)",
+   "group": "Defeat",
+   "opens": "[Angel's Truth](db:quests/quest-1132) is done"
+  },
+  {
+   "id": "quest-1134",
+   "name": "Angel Among Angels",
+   "need": "Defeat 100 Sea Angel enemies",
+   "reward": "Evility scroll: [Sea Angel Collector](db:evilities/evility-450)",
+   "group": "Defeat",
+   "opens": "[Doubting Angels](db:quests/quest-1133) is done"
+  },
+  {
+   "id": "quest-1135",
+   "name": "Pest Control",
+   "need": "Defeat 3 Winged Warrior enemies",
+   "reward": "Evility scroll: [Poison Powder](db:evilities/evility-167)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1136",
+   "name": "Exterminator",
+   "need": "Defeat 10 Winged Warrior enemies",
+   "reward": "Evility scroll: [Sleep Powder](db:evilities/evility-168)",
+   "group": "Defeat",
+   "opens": "[Pest Control](db:quests/quest-1135) is done"
+  },
+  {
+   "id": "quest-1137",
+   "name": "No Forgiveness",
+   "need": "Defeat 100 Winged Warrior enemies",
+   "reward": "Evility scroll: [Exterminator](db:evilities/evility-451)",
+   "group": "Defeat",
+   "opens": "[Exterminator](db:quests/quest-1136) is done"
+  },
+  {
+   "id": "quest-1138",
+   "name": "King of the Undead",
+   "need": "Defeat 3 Undead enemies",
+   "reward": "Evility scroll: [Plague Spewer](db:evilities/evility-173)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1139",
+   "name": "Fight More",
+   "need": "Defeat 10 Undead enemies",
+   "reward": "Evility scroll: [Poison Chance](db:evilities/evility-174)",
+   "group": "Defeat",
+   "opens": "[King of the Undead](db:quests/quest-1138) is done"
+  },
+  {
+   "id": "quest-1140",
+   "name": "Strength of Kings",
+   "need": "Defeat 100 Undead enemies",
+   "reward": "Evility scroll: [Sacrament](db:evilities/evility-452)",
+   "group": "Defeat",
+   "opens": "[Fight More](db:quests/quest-1139) is done"
+  },
+  {
+   "id": "quest-1141",
+   "name": "Draconic Dressing-down",
+   "need": "Defeat 3 Dragon enemies",
+   "reward": "Evility scroll: [Dragon's Hoard](db:evilities/evility-179)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1142",
+   "name": "Scaled-Down",
+   "need": "Defeat 10 Dragon enemies",
+   "reward": "Evility scroll: [Dragonscales](db:evilities/evility-180)",
+   "group": "Defeat",
+   "opens": "[Draconic Dressing-down](db:quests/quest-1141) is done"
+  },
+  {
+   "id": "quest-1143",
+   "name": "Challenge Accepted",
+   "need": "Defeat 100 Dragon enemies",
+   "reward": "Evility scroll: [Dragon Slayer](db:evilities/evility-453)",
+   "group": "Defeat",
+   "opens": "[Scaled-Down](db:quests/quest-1142) is done"
+  },
+  {
+   "id": "quest-1144",
+   "name": "Succubi Supremacy",
+   "need": "Defeat 3 Succubus enemies",
+   "reward": "Evility scroll: [Temptation](db:evilities/evility-185)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1145",
+   "name": "Trouncing Troublemakers",
+   "need": "Defeat 10 Succubus enemies",
+   "reward": "Evility scroll: [Punishing Punisher](db:evilities/evility-186)",
+   "group": "Defeat",
+   "opens": "[Succubi Supremacy](db:quests/quest-1144) is done"
+  },
+  {
+   "id": "quest-1146",
+   "name": "I Dream of Succubi",
+   "need": "Defeat 100 Succubus enemies",
+   "reward": "Evility scroll: [Womanizer](db:evilities/evility-454)",
+   "group": "Defeat",
+   "opens": "[Trouncing Troublemakers](db:quests/quest-1145) is done"
+  },
+  {
+   "id": "quest-1147",
+   "name": "The Horsemen",
+   "need": "Defeat 3 Horseman enemies",
+   "reward": "Evility scroll: [Death Fang](db:evilities/evility-191)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1148",
+   "name": "I'll Show You Fear",
+   "need": "Defeat 10 Horseman enemies",
+   "reward": "Evility scroll: [Blood Insanity](db:evilities/evility-192)",
+   "group": "Defeat",
+   "opens": "[The Horsemen](db:quests/quest-1147) is done"
+  },
+  {
+   "id": "quest-1149",
+   "name": "On Our Honor",
+   "need": "Defeat 100 Horseman enemies",
+   "reward": "Evility scroll: [Glue Factory](db:evilities/evility-455)",
+   "group": "Defeat",
+   "opens": "[I'll Show You Fear](db:quests/quest-1148) is done"
+  },
+  {
+   "id": "quest-1150",
+   "name": "What's a Lucky Board?",
+   "need": "Defeat 3 Lucky Board enemies",
+   "reward": "10,000 HL",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1151",
+   "name": "Lucky Board Limbo",
+   "need": "Defeat 10 Lucky Board enemies",
+   "reward": "100,000 HL",
+   "group": "Defeat",
+   "opens": "[What's a Lucky Board?](db:quests/quest-1150) is done"
+  },
+  {
+   "id": "quest-1152",
+   "name": "Not So Bad...",
+   "need": "Defeat 100 Lucky Board enemies",
+   "reward": "1,000,000 HL",
+   "group": "Defeat",
+   "opens": "[Lucky Board Limbo](db:quests/quest-1151) is done"
+  },
+  {
+   "id": "quest-1153",
+   "name": "Food Frenzy",
+   "need": "Defeat 3 Evil Eye enemies",
+   "reward": "Evility scroll: [Longhorn](db:evilities/evility-198)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1154",
+   "name": "Buffet Bargain",
+   "need": "Defeat 10 Evil Eye enemies",
+   "reward": "Evility scroll: [Petrifying Gaze](db:evilities/evility-199)",
+   "group": "Defeat",
+   "opens": "[Food Frenzy](db:quests/quest-1153) is done"
+  },
+  {
+   "id": "quest-1155",
+   "name": "Ultimate Food Fair",
+   "need": "Defeat 100 Evil Eye enemies",
+   "reward": "Evility scroll: [Sukiyaki Caterer](db:evilities/evility-456)",
+   "group": "Defeat",
+   "opens": "[Buffet Bargain](db:quests/quest-1154) is done"
+  },
+  {
+   "id": "quest-1156",
+   "name": "Hot Pot For One",
+   "need": "Defeat 3 Pincer Shell enemies",
+   "reward": "Evility scroll: [Herculean Pincers](db:evilities/evility-204)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1157",
+   "name": "Hot Pot, Round 2",
+   "need": "Defeat 10 Pincer Shell enemies",
+   "reward": "Evility scroll: [Crabwalk](db:evilities/evility-205)",
+   "group": "Defeat",
+   "opens": "[Hot Pot For One](db:quests/quest-1156) is done"
+  },
+  {
+   "id": "quest-1158",
+   "name": "The Ultimate Hot Pot",
+   "need": "Defeat 100 Pincer Shell enemies",
+   "reward": "Evility scroll: [Crab Hot Pot Caterer](db:evilities/evility-457)",
+   "group": "Defeat",
+   "opens": "[Hot Pot, Round 2](db:quests/quest-1157) is done"
+  },
+  {
+   "id": "quest-1159",
+   "name": "Full-Fledged Demon Quest",
+   "need": "Defeat 30 enemies",
+   "reward": "Evility scroll: [Ambush](db:evilities/evility-298)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1160",
+   "name": "No Babies Allowed",
+   "need": "Defeat 300 enemies",
+   "reward": "Evility scroll: [Unstable Power](db:evilities/evility-302)",
+   "group": "Defeat",
+   "opens": "[Full-Fledged Demon Quest](db:quests/quest-1159) is done"
+  },
+  {
+   "id": "quest-1161",
+   "name": "Apprentice Milestone",
+   "need": "Defeat 1,000 enemies",
+   "reward": "Evility scroll: [Opportunist](db:evilities/evility-295)",
+   "group": "Defeat",
+   "opens": "[No Babies Allowed](db:quests/quest-1160) is done"
+  },
+  {
+   "id": "quest-1162",
+   "name": "Ruby Impulse",
+   "need": "Destroy 5 red Geo Symbols",
+   "reward": "Evility scroll: [Red Power](db:evilities/evility-306)",
+   "group": "Geo",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1163",
+   "name": "Azure Potential",
+   "need": "Destroy 5 blue Geo Symbols",
+   "reward": "Evility scroll: [Blue Power](db:evilities/evility-307)",
+   "group": "Geo",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1164",
+   "name": "Golden Stress",
+   "need": "Destroy 5 yellow Geo Symbols",
+   "reward": "Evility scroll: [Yellow Power](db:evilities/evility-308)",
+   "group": "Geo",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1165",
+   "name": "Verdant Strength",
+   "need": "Destroy 5 green Geo Symbols",
+   "reward": "Evility scroll: [Green Power](db:evilities/evility-309)",
+   "group": "Geo",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1166",
+   "name": "Amethyst Energy",
+   "need": "Destroy 5 purple Geo Symbols",
+   "reward": "Evility scroll: [Purple Power](db:evilities/evility-310)",
+   "group": "Geo",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1167",
+   "name": "Cyan Will",
+   "need": "Destroy 5 cyan Geo Symbols",
+   "reward": "Evility scroll: [Aqua Power](db:evilities/evility-311)",
+   "group": "Geo",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1168",
+   "name": "Come On Strong",
+   "need": "A character with 50,000 ATK",
+   "reward": "Evility scroll: [Mean Guy](db:evilities/evility-346)",
+   "group": "Stats",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1169",
+   "name": "Come On Stronger",
+   "need": "A character with 100,000 ATK",
+   "reward": "Evility scroll: [Extreme Mean Guy](db:evilities/evility-347)",
+   "group": "Stats",
+   "opens": "[Come On Strong](db:quests/quest-1168) is done"
+  },
+  {
+   "id": "quest-1170",
+   "name": "Come On Strongest",
+   "need": "A character with 500,000 ATK",
+   "reward": "Evility scroll: [Intense Mean Guy](db:evilities/evility-348)",
+   "group": "Stats",
+   "opens": "[Come On Stronger](db:quests/quest-1169) is done"
+  },
+  {
+   "id": "quest-1171",
+   "name": "Come On Superstrongest",
+   "need": "A character with 2,000,000 ATK",
+   "reward": "Evility scroll: [Super Mean Guy](db:evilities/evility-349)",
+   "group": "Stats",
+   "opens": "[Come On Strongest](db:quests/quest-1170) is done"
+  },
+  {
+   "id": "quest-1172",
+   "name": "Come On Uberstrongest",
+   "need": "A character with 10,000,000 ATK",
+   "reward": "Evility scroll: [Ultimate Mean Guy](db:evilities/evility-350)",
+   "group": "Stats",
+   "opens": "[Come On Superstrongest](db:quests/quest-1171) is done"
+  },
+  {
+   "id": "quest-1173",
+   "name": "Die Hard",
+   "need": "A character with 50,000 DEF",
+   "reward": "Evility scroll: [Dense Guy](db:evilities/evility-351)",
+   "group": "Stats",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1174",
+   "name": "Die Harder",
+   "need": "A character with 100,000 DEF",
+   "reward": "Evility scroll: [Extreme Dense Guy](db:evilities/evility-352)",
+   "group": "Stats",
+   "opens": "[Die Hard](db:quests/quest-1173) is done"
+  },
+  {
+   "id": "quest-1175",
+   "name": "Hard to Please",
+   "need": "A character with 500,000 DEF",
+   "reward": "Evility scroll: [Intense Dense Guy](db:evilities/evility-353)",
+   "group": "Stats",
+   "opens": "[Die Harder](db:quests/quest-1174) is done"
+  },
+  {
+   "id": "quest-1176",
+   "name": "Duel to the DEF",
+   "need": "A character with 2,000,000 DEF",
+   "reward": "Evility scroll: [Super Dense Guy](db:evilities/evility-354)",
+   "group": "Stats",
+   "opens": "[Hard to Please](db:quests/quest-1175) is done"
+  },
+  {
+   "id": "quest-1177",
+   "name": "You Are Number One!",
+   "need": "A character with 10,000,000 DEF",
+   "reward": "Evility scroll: [Ultimate Dense Guy](db:evilities/evility-355)",
+   "group": "Stats",
+   "opens": "[Duel to the DEF](db:quests/quest-1176) is done"
+  },
+  {
+   "id": "quest-1178",
+   "name": "Study Buddy Wanted!",
+   "need": "A character with 50,000 INT",
+   "reward": "Evility scroll: [Smart Guy](db:evilities/evility-356)",
+   "group": "Stats",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1179",
+   "name": "Study Buddy (Still) Wanted!",
+   "need": "A character with 100,000 INT",
+   "reward": "Evility scroll: [Extreme Smart Guy](db:evilities/evility-357)",
+   "group": "Stats",
+   "opens": "[Study Buddy Wanted!](db:quests/quest-1178) is done"
+  },
+  {
+   "id": "quest-1180",
+   "name": "Group Study Session!",
+   "need": "A character with 500,000 INT",
+   "reward": "Evility scroll: [Intense Smart Guy](db:evilities/evility-358)",
+   "group": "Stats",
+   "opens": "[Study Buddy (Still) Wanted!](db:quests/quest-1179) is done"
+  },
+  {
+   "id": "quest-1181",
+   "name": "Just A Bit More",
+   "need": "A character with 2,000,000 INT",
+   "reward": "Evility scroll: [Super Smart Guy](db:evilities/evility-359)",
+   "group": "Stats",
+   "opens": "[Group Study Session!](db:quests/quest-1180) is done"
+  },
+  {
+   "id": "quest-1182",
+   "name": "Study Buddies Forever?",
+   "need": "A character with 10,000,000 INT",
+   "reward": "Evility scroll: [Ultimate Smart Guy](db:evilities/evility-360)",
+   "group": "Stats",
+   "opens": "[Just A Bit More](db:quests/quest-1181) is done"
+  },
+  {
+   "id": "quest-1183",
+   "name": "Lay it on Thick",
+   "need": "A character with 50,000 RES",
+   "reward": "Evility scroll: [Wise Guy](db:evilities/evility-361)",
+   "group": "Stats",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1184",
+   "name": "What is RES?",
+   "need": "A character with 100,000 RES",
+   "reward": "Evility scroll: [Extreme Wise Guy](db:evilities/evility-362)",
+   "group": "Stats",
+   "opens": "[Lay it on Thick](db:quests/quest-1183) is done"
+  },
+  {
+   "id": "quest-1185",
+   "name": "RES and Magic Defense",
+   "need": "A character with 500,000 RES",
+   "reward": "Evility scroll: [Intense Wise Guy](db:evilities/evility-363)",
+   "group": "Stats",
+   "opens": "[What is RES?](db:quests/quest-1184) is done"
+  },
+  {
+   "id": "quest-1186",
+   "name": "Made For Each Other",
+   "need": "A character with 2,000,000 RES",
+   "reward": "Evility scroll: [Super Wise Guy](db:evilities/evility-364)",
+   "group": "Stats",
+   "opens": "[RES and Magic Defense](db:quests/quest-1185) is done"
+  },
+  {
+   "id": "quest-1187",
+   "name": "Falling Head Over Heels",
+   "need": "A character with 10,000,000 RES",
+   "reward": "Evility scroll: [Ultimate Wise Guy](db:evilities/evility-365)",
+   "group": "Stats",
+   "opens": "[Made For Each Other](db:quests/quest-1186) is done"
+  },
+  {
+   "id": "quest-1188",
+   "name": "Seeking a Successor",
+   "need": "A character with 50,000 HIT",
+   "reward": "Evility scroll: [Agile Guy](db:evilities/evility-366)",
+   "group": "Stats",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1189",
+   "name": "What is HIT?",
+   "need": "A character with 100,000 HIT",
+   "reward": "Evility scroll: [Extreme Agile Guy](db:evilities/evility-367)",
+   "group": "Stats",
+   "opens": "[Seeking a Successor](db:quests/quest-1188) is done"
+  },
+  {
+   "id": "quest-1190",
+   "name": "HIT Your Stride",
+   "need": "A character with 500,000 HIT",
+   "reward": "Evility scroll: [Intense Agile Guy](db:evilities/evility-368)",
+   "group": "Stats",
+   "opens": "[What is HIT?](db:quests/quest-1189) is done"
+  },
+  {
+   "id": "quest-1191",
+   "name": "HIT the Big Time",
+   "need": "A character with 2,000,000 HIT",
+   "reward": "Evility scroll: [Super Agile Guy](db:evilities/evility-369)",
+   "group": "Stats",
+   "opens": "[HIT Your Stride](db:quests/quest-1190) is done"
+  },
+  {
+   "id": "quest-1192",
+   "name": "The Final Exam",
+   "need": "A character with 10,000,000 HIT",
+   "reward": "Evility scroll: [Ultimate Agile Guy](db:evilities/evility-370)",
+   "group": "Stats",
+   "opens": "[HIT the Big Time](db:quests/quest-1191) is done"
+  },
+  {
+   "id": "quest-1193",
+   "name": "SPD Demon",
+   "need": "A character with 50,000 SPD",
+   "reward": "Evility scroll: [Fast Guy](db:evilities/evility-371)",
+   "group": "Stats",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1194",
+   "name": "SPD Racing",
+   "need": "A character with 100,000 SPD",
+   "reward": "Evility scroll: [Extreme Fast Guy](db:evilities/evility-372)",
+   "group": "Stats",
+   "opens": "[SPD Demon](db:quests/quest-1193) is done"
+  },
+  {
+   "id": "quest-1195",
+   "name": "Up to SPD",
+   "need": "A character with 500,000 SPD",
+   "reward": "Evility scroll: [Intense Fast Guy](db:evilities/evility-373)",
+   "group": "Stats",
+   "opens": "[SPD Racing](db:quests/quest-1194) is done"
+  },
+  {
+   "id": "quest-1196",
+   "name": "Need for SPD",
+   "need": "A character with 2,000,000 SPD",
+   "reward": "Evility scroll: [Super Fast Guy](db:evilities/evility-374)",
+   "group": "Stats",
+   "opens": "[Up to SPD](db:quests/quest-1195) is done"
+  },
+  {
+   "id": "quest-1197",
+   "name": "SPD Up Showdown",
+   "need": "A character with 10,000,000 SPD",
+   "reward": "Evility scroll: [Ultimate Fast Guy](db:evilities/evility-375)",
+   "group": "Stats",
+   "opens": "[Need for SPD](db:quests/quest-1196) is done"
+  },
+  {
+   "id": "quest-1198",
+   "name": "Fist and Foremost",
+   "need": "Fist Mastery 10",
+   "reward": "Evility scroll: [Fist Tutor](db:evilities/evility-393)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-1199",
+   "name": "The Second Step",
+   "need": "Fist Mastery 20",
+   "reward": "Evility scroll: [Fist Coach](db:evilities/evility-394)",
+   "group": "Mastery",
+   "opens": "[Fist and Foremost](db:quests/quest-1198) is done"
+  },
+  {
+   "id": "quest-1200",
+   "name": "Fist Pumping",
+   "need": "Fist Mastery 30",
+   "reward": "Evility scroll: [Fist Master](db:evilities/evility-395)",
+   "group": "Mastery",
+   "opens": "[The Second Step](db:quests/quest-1199) is done"
+  },
+  {
+   "id": "quest-1201",
+   "name": "Fist Raised High",
+   "need": "Fist Mastery 60",
+   "reward": "Evility scroll: [Fist Guru](db:evilities/evility-396)",
+   "group": "Mastery",
+   "opens": "[Fist Pumping](db:quests/quest-1200) is done"
+  },
+  {
+   "id": "quest-1202",
+   "name": "The Ultimate Fist",
+   "need": "Fist Mastery 100",
+   "reward": "[1,000 Ounce Gloves](db:items/item-1056)",
+   "group": "Mastery",
+   "opens": "[Fist Raised High](db:quests/quest-1201) is done"
+  },
+  {
+   "id": "quest-1203",
+   "name": "To Aspiring Swordwielders",
+   "need": "Sword Mastery 10",
+   "reward": "Evility scroll: [Sword Tutor](db:evilities/evility-397)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2000",
+   "name": "To the Next Level",
+   "need": "Sword Mastery 20",
+   "reward": "Evility scroll: [Sword Coach](db:evilities/evility-398)",
+   "group": "Mastery",
+   "opens": "[To Aspiring Swordwielders](db:quests/quest-1203) is done"
+  },
+  {
+   "id": "quest-2001",
+   "name": "To a New Dimension",
+   "need": "Sword Mastery 30",
+   "reward": "Evility scroll: [Sword Master](db:evilities/evility-399)",
+   "group": "Mastery",
+   "opens": "[To the Next Level](db:quests/quest-2000) is done"
+  },
+  {
+   "id": "quest-2002",
+   "name": "To Those Who Fight",
+   "need": "Sword Mastery 60",
+   "reward": "Evility scroll: [Sword Guru](db:evilities/evility-400)",
+   "group": "Mastery",
+   "opens": "[To a New Dimension](db:quests/quest-2001) is done"
+  },
+  {
+   "id": "quest-2003",
+   "name": "Fight Me, My Rival",
+   "need": "Sword Mastery 100",
+   "reward": "[Sword Saint's Sheath](db:items/item-1057)",
+   "group": "Mastery",
+   "opens": "[To Those Who Fight](db:quests/quest-2002) is done"
+  },
+  {
+   "id": "quest-2004",
+   "name": "Spear Wielders Wanted",
+   "need": "Spear Mastery 10",
+   "reward": "Evility scroll: [Spear Tutor](db:evilities/evility-401)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2005",
+   "name": "Shaking Spears",
+   "need": "Spear Mastery 20",
+   "reward": "Evility scroll: [Spear Coach](db:evilities/evility-402)",
+   "group": "Mastery",
+   "opens": "[Spear Wielders Wanted](db:quests/quest-2004) is done"
+  },
+  {
+   "id": "quest-2006",
+   "name": "Spear-it Spirit",
+   "need": "Spear Mastery 30",
+   "reward": "Evility scroll: [Spear Master](db:evilities/evility-403)",
+   "group": "Mastery",
+   "opens": "[Shaking Spears](db:quests/quest-2005) is done"
+  },
+  {
+   "id": "quest-2007",
+   "name": "The Way of the Spear",
+   "need": "Spear Mastery 60",
+   "reward": "Evility scroll: [Spear Guru](db:evilities/evility-404)",
+   "group": "Mastery",
+   "opens": "[Spear-it Spirit](db:quests/quest-2006) is done"
+  },
+  {
+   "id": "quest-2008",
+   "name": "Master Lancer",
+   "need": "Spear Mastery 100",
+   "reward": "[Work Gloves](db:items/item-1058)",
+   "group": "Mastery",
+   "opens": "[The Way of the Spear](db:quests/quest-2007) is done"
+  },
+  {
+   "id": "quest-2009",
+   "name": "Archers, Assemble!",
+   "need": "Bow Mastery 10",
+   "reward": "Evility scroll: [Bow Tutor](db:evilities/evility-405)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2100",
+   "name": "The Best Part About Bows",
+   "need": "Bow Mastery 20",
+   "reward": "Evility scroll: [Bow Coach](db:evilities/evility-406)",
+   "group": "Mastery",
+   "opens": "[Archers, Assemble!](db:quests/quest-2009) is done"
+  },
+  {
+   "id": "quest-2101",
+   "name": "Always Adapt",
+   "need": "Bow Mastery 30",
+   "reward": "Evility scroll: [Bow Master](db:evilities/evility-407)",
+   "group": "Mastery",
+   "opens": "[The Best Part About Bows](db:quests/quest-2100) is done"
+  },
+  {
+   "id": "quest-2102",
+   "name": "Long Way to Go",
+   "need": "Bow Mastery 60",
+   "reward": "Evility scroll: [Bow Guru](db:evilities/evility-408)",
+   "group": "Mastery",
+   "opens": "[Always Adapt](db:quests/quest-2101) is done"
+  },
+  {
+   "id": "quest-2200",
+   "name": "Thanks to You",
+   "need": "Bow Mastery 100",
+   "reward": "[Rabbit's Foot](db:items/item-1059)",
+   "group": "Mastery",
+   "opens": "[Long Way to Go](db:quests/quest-2102) is done"
+  },
+  {
+   "id": "quest-2201",
+   "name": "Ready? Draw!",
+   "need": "Gun Mastery 10",
+   "reward": "Evility scroll: [Gun Tutor](db:evilities/evility-409)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2202",
+   "name": "Gushing 'Bout Guns",
+   "need": "Gun Mastery 20",
+   "reward": "Evility scroll: [Gun Coach](db:evilities/evility-410)",
+   "group": "Mastery",
+   "opens": "[Ready? Draw!](db:quests/quest-2201) is done"
+  },
+  {
+   "id": "quest-2203",
+   "name": "Two of a Kind",
+   "need": "Gun Mastery 30",
+   "reward": "Evility scroll: [Gun Master](db:evilities/evility-411)",
+   "group": "Mastery",
+   "opens": "[Gushing 'Bout Guns](db:quests/quest-2202) is done"
+  },
+  {
+   "id": "quest-2204",
+   "name": "Not Long Now...",
+   "need": "Gun Mastery 60",
+   "reward": "Evility scroll: [Gun Guru](db:evilities/evility-412)",
+   "group": "Mastery",
+   "opens": "[Two of a Kind](db:quests/quest-2203) is done"
+  },
+  {
+   "id": "quest-2205",
+   "name": "Mano a Mano",
+   "need": "Gun Mastery 100",
+   "reward": "[Lucky Bullet](db:items/item-1060)",
+   "group": "Mastery",
+   "opens": "[Not Long Now...](db:quests/quest-2204) is done"
+  },
+  {
+   "id": "quest-2206",
+   "name": "Wannabe Warrior Training",
+   "need": "Axe Mastery 10",
+   "reward": "Evility scroll: [Axe Tutor](db:evilities/evility-417)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2207",
+   "name": "Novice Warrior Training",
+   "need": "Axe Mastery 20",
+   "reward": "Evility scroll: [Axe Coach](db:evilities/evility-418)",
+   "group": "Mastery",
+   "opens": "[Wannabe Warrior Training](db:quests/quest-2206) is done"
+  },
+  {
+   "id": "quest-2208",
+   "name": "Standard Warrior Training",
+   "need": "Axe Mastery 30",
+   "reward": "Evility scroll: [Axe Master](db:evilities/evility-419)",
+   "group": "Mastery",
+   "opens": "[Novice Warrior Training](db:quests/quest-2207) is done"
+  },
+  {
+   "id": "quest-2209",
+   "name": "Expert Warrior Training",
+   "need": "Axe Mastery 60",
+   "reward": "Evility scroll: [Axe Guru](db:evilities/evility-420)",
+   "group": "Mastery",
+   "opens": "[Standard Warrior Training](db:quests/quest-2208) is done"
+  },
+  {
+   "id": "quest-2210",
+   "name": "Ultimate Warrior Training",
+   "need": "Axe Mastery 100",
+   "reward": "[Hand Wraps](db:items/item-1061)",
+   "group": "Mastery",
+   "opens": "[Expert Warrior Training](db:quests/quest-2209) is done"
+  },
+  {
+   "id": "quest-2211",
+   "name": "Staffing Issues",
+   "need": "Staff Mastery 10",
+   "reward": "Evility scroll: [Staff Tutor](db:evilities/evility-413)",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2212",
+   "name": "Sticking Together",
+   "need": "Staff Mastery 20",
+   "reward": "Evility scroll: [Staff Coach](db:evilities/evility-414)",
+   "group": "Mastery",
+   "opens": "[Staffing Issues](db:quests/quest-2211) is done"
+  },
+  {
+   "id": "quest-2213",
+   "name": "Raising the Staves",
+   "need": "Staff Mastery 30",
+   "reward": "Evility scroll: [Staff Master](db:evilities/evility-415)",
+   "group": "Mastery",
+   "opens": "[Sticking Together](db:quests/quest-2212) is done"
+  },
+  {
+   "id": "quest-2214",
+   "name": "Magic IS Interesting",
+   "need": "Staff Mastery 60",
+   "reward": "Evility scroll: [Staff Guru](db:evilities/evility-416)",
+   "group": "Mastery",
+   "opens": "[Raising the Staves](db:quests/quest-2213) is done"
+  },
+  {
+   "id": "quest-2300",
+   "name": "Magical Marvel",
+   "need": "Staff Mastery 100",
+   "reward": "[Philosopher's Stone](db:items/item-1062)",
+   "group": "Mastery",
+   "opens": "[Magic IS Interesting](db:quests/quest-2214) is done"
+  },
+  {
+   "id": "quest-2301",
+   "name": "Keep Your Guard Up",
+   "need": "Armor Mastery 10",
+   "reward": "1,000 DEF Extracts",
+   "group": "Mastery",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-2302",
+   "name": "Know Your Limitations",
+   "need": "Armor Mastery 20",
+   "reward": "Evility scroll: [Armor Coach](db:evilities/evility-421)",
+   "group": "Mastery",
+   "opens": "[Keep Your Guard Up](db:quests/quest-2301) is done"
+  },
+  {
+   "id": "quest-2303",
+   "name": "Endless Possibilities",
+   "need": "Armor Mastery 30",
+   "reward": "Evility scroll: [Armor Master](db:evilities/evility-422)",
+   "group": "Mastery",
+   "opens": "[Know Your Limitations](db:quests/quest-2302) is done"
+  },
+  {
+   "id": "quest-2304",
+   "name": "Armor IS a Weapon",
+   "need": "Armor Mastery 60",
+   "reward": "Evility scroll: [Armor Guru](db:evilities/evility-423)",
+   "group": "Mastery",
+   "opens": "[Endless Possibilities](db:quests/quest-2303) is done"
+  },
+  {
+   "id": "quest-2305",
+   "name": "Defense is the Best Offense",
+   "need": "Armor Mastery 100",
+   "reward": "[Battle Aura](db:items/item-1063)",
+   "group": "Mastery",
+   "opens": "[Armor IS a Weapon](db:quests/quest-2304) is done"
+  },
+  {
+   "id": "quest-3002",
+   "name": "The Item Collector",
+   "need": "Item collection at 10%",
+   "reward": "50,000 EXP",
+   "group": "Records",
+   "opens": "the Record Shop is open"
+  },
+  {
+   "id": "quest-3003",
+   "name": "Happy Hoarding",
+   "need": "Item collection at 25%",
+   "reward": "5,000,000 EXP",
+   "group": "Records",
+   "opens": "[The Item Collector](db:quests/quest-3002) is done"
+  },
+  {
+   "id": "quest-3100",
+   "name": "Complete Collection",
+   "need": "Item collection at 50%",
+   "reward": "500,000,000 EXP",
+   "group": "Records",
+   "opens": "[Happy Hoarding](db:quests/quest-3003) is done"
+  },
+  {
+   "id": "quest-3101",
+   "name": "Special Skill Search",
+   "need": "Special Skill collection at 10%",
+   "reward": "Evility scroll: [Magic Bias](db:evilities/evility-313)",
+   "group": "Records",
+   "opens": "the Record Shop is open"
+  },
+  {
+   "id": "quest-3102",
+   "name": "Special Skill Check",
+   "need": "Special Skill collection at 25%",
+   "reward": "Evility scroll: [Enemy Lure](db:evilities/evility-321)",
+   "group": "Records",
+   "opens": "[Special Skill Search](db:quests/quest-3101) is done"
+  },
+  {
+   "id": "quest-3200",
+   "name": "Special Skill-grimage",
+   "need": "Special Skill collection at 50%",
+   "reward": "Evility scroll: [Handicap](db:evilities/evility-323)",
+   "group": "Records",
+   "opens": "[Special Skill Check](db:quests/quest-3102) is done"
+  },
+  {
+   "id": "quest-3201",
+   "name": "Skilled in Action",
+   "need": "Raise a Special to level 10 by using it",
+   "reward": "5,000 Mana",
+   "group": "Skills",
+   "opens": "the Skill Shop is open"
+  },
+  {
+   "id": "quest-3202",
+   "name": "Skilling Spree",
+   "need": "Raise a Special to level 20 by using it",
+   "reward": "10,000 Mana",
+   "group": "Skills",
+   "opens": "[Skilled in Action](db:quests/quest-3201) is done"
+  },
+  {
+   "id": "quest-3203",
+   "name": "Skill or be Skilled",
+   "need": "Raise a Special to level 40 by using it",
+   "reward": "25,000 Mana",
+   "group": "Skills",
+   "opens": "[Skilling Spree](db:quests/quest-3202) is done"
+  },
+  {
+   "id": "quest-3204",
+   "name": "My Skills and Me",
+   "need": "Raise a Special to level 80 by using it",
+   "reward": "50,000 Mana",
+   "group": "Skills",
+   "opens": "[Skill or be Skilled](db:quests/quest-3203) is done"
+  },
+  {
+   "id": "quest-3205",
+   "name": "License to Skill",
+   "need": "Raise a Special to level 99 by using it",
+   "reward": "100,000 Mana",
+   "group": "Skills",
+   "opens": "[My Skills and Me](db:quests/quest-3204) is done"
+  },
+  {
+   "id": "quest-3209",
+   "name": "A HL Saved...",
+   "need": "Hold 100,000 HL",
+   "reward": "[Angel Cake](db:items/item-2701) (Legendary)",
+   "group": "HL",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-3210",
+   "name": "The Almighty HL",
+   "need": "Hold 1,000,000 HL",
+   "reward": "[Gold Bar](db:items/item-2702) (Legendary)",
+   "group": "HL",
+   "opens": "[A HL Saved...](db:quests/quest-3209) is done"
+  },
+  {
+   "id": "quest-3211",
+   "name": "Feel Like a Million HL",
+   "need": "Hold 100,000,000 HL",
+   "reward": "Evility scroll: [Life Insurance](db:evilities/evility-432)",
+   "group": "HL",
+   "opens": "[The Almighty HL](db:quests/quest-3210) is done"
+  },
+  {
+   "id": "quest-3300",
+   "name": "Finding Your Colors",
+   "need": "Change a character’s colors once",
+   "reward": "Evility scroll: [Alter Sound System](db:evilities/evility-433)",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-3302",
+   "name": "Seeking Sparring Mate",
+   "need": "Class Proficiency: Martial Artist rank 2",
+   "reward": "Special scroll: Wind",
+   "group": "Class",
+   "opens": "the bill “Train with a Martial Artist!” has passed"
+  },
+  {
+   "id": "quest-3303",
+   "name": "Looking for an Assistant",
+   "need": "Class Proficiency: Clergy rank 2",
+   "reward": "Special scroll: Heal",
+   "group": "Class",
+   "opens": "the bill “Get Healing from a Clergy!” has passed"
+  },
+  {
+   "id": "quest-3304",
+   "name": "Recruiting Lab Associate",
+   "need": "Class Proficiency: Witch rank 2",
+   "reward": "Special scroll: Ice",
+   "group": "Class",
+   "opens": "the bill “Play with a Witch!” has passed"
+  },
+  {
+   "id": "quest-3305",
+   "name": "Recruiting Security Testers",
+   "need": "Class Proficiency: Thief rank 2",
+   "reward": "Special scroll: Star",
+   "group": "Class",
+   "opens": "the bill “Get My Heart Stolen by a Thief!” has passed"
+  },
+  {
+   "id": "quest-3306",
+   "name": "Hunters Wanted",
+   "need": "Class Proficiency: Archer rank 2",
+   "reward": "Special scroll: Mega Fire",
+   "group": "Class",
+   "opens": "the bill “Get Pierced by an Archer!” has passed"
+  },
+  {
+   "id": "quest-3307",
+   "name": "Need a New Partner",
+   "need": "Class Proficiency: Gunner rank 2",
+   "reward": "Special scroll: Mega Wind",
+   "group": "Class",
+   "opens": "the bill “Get Targeted by a Gunner!” has passed"
+  },
+  {
+   "id": "quest-3308",
+   "name": "Assistant Instructor Needed",
+   "need": "Class Proficiency: Ninja rank 2",
+   "reward": "Special scroll: Mega Heal",
+   "group": "Class",
+   "opens": "the bill “Rendezvous with a Ninja!” has passed"
+  },
+  {
+   "id": "quest-3400",
+   "name": "Seeking Security Guards",
+   "need": "Class Proficiency: Armor Knight rank 2",
+   "reward": "Special scroll: Mega Ice",
+   "group": "Class",
+   "opens": "the bill “Get Protected by an Armor Knight!” has passed"
+  },
+  {
+   "id": "quest-3401",
+   "name": "Fleet-foot Lack",
+   "need": "Class Proficiency: Samurai rank 2",
+   "reward": "Special scroll: Mega Star",
+   "group": "Class",
+   "opens": "the bill “Duel to the Death with a Samurai!” has passed"
+  },
+  {
+   "id": "quest-3402",
+   "name": "Matchless Medicine",
+   "need": "Class Proficiency: Magic Knight rank 2",
+   "reward": "Special scroll: Giga Fire",
+   "group": "Class",
+   "opens": "the bill “Fraternize with a Magic Knight!” has passed"
+  },
+  {
+   "id": "quest-3403",
+   "name": "Battle Rondo",
+   "need": "Class Proficiency: Psychic rank 2",
+   "reward": "Special scroll: Giga Wind",
+   "group": "Class",
+   "opens": "the bill “Form an Alliance with a Psychic!” has passed"
+  },
+  {
+   "id": "quest-3500",
+   "name": "Data Collection Request",
+   "need": "Class Proficiency: Mecha Girl rank 2",
+   "reward": "Special scroll: Giga Ice",
+   "group": "Class",
+   "opens": "the bill “Spend Time with a Mecha Girl!” has passed"
+  },
+  {
+   "id": "quest-3501",
+   "name": "Gather Companions",
+   "need": "Create 3 characters",
+   "reward": "1,000 EXP",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-4000",
+   "name": "Make it Raiiin",
+   "need": "Create 5 characters",
+   "reward": "10,000 EXP",
+   "group": "Assembly",
+   "opens": "[Gather Companions](db:quests/quest-3501) is done"
+  },
+  {
+   "id": "quest-4001",
+   "name": "Ranger Recruitment",
+   "need": "Create 10 characters",
+   "reward": "100,000 EXP",
+   "group": "Assembly",
+   "opens": "[Make it Raiiin](db:quests/quest-4000) is done"
+  },
+  {
+   "id": "quest-4002",
+   "name": "Finding Your True Colors",
+   "need": "Change a character’s colors 2 times",
+   "reward": "1,000 EXP",
+   "group": "Assembly",
+   "opens": "[Finding Your Colors](db:quests/quest-3300) is done"
+  },
+  {
+   "id": "quest-4003",
+   "name": "Finding Your Truer Colors",
+   "need": "Change a character’s colors 3 times",
+   "reward": "2,000 EXP",
+   "group": "Assembly",
+   "opens": "[Finding Your True Colors](db:quests/quest-4002) is done"
+  },
+  {
+   "id": "quest-4100",
+   "name": "Finding Your Truest Colors",
+   "need": "Change a character’s colors 4 times",
+   "reward": "3,000 EXP",
+   "group": "Assembly",
+   "opens": "[Finding Your Truer Colors](db:quests/quest-4003) is done"
+  },
+  {
+   "id": "quest-5400",
+   "name": "Swig it Down",
+   "need": "Use the Juice Bar 10 times",
+   "reward": "100 of every Extract",
+   "group": "Juice Bar",
+   "opens": "the Juice Bar is open"
+  },
+  {
+   "id": "quest-5401",
+   "name": "Gulp it Down",
+   "need": "Use the Juice Bar 30 times",
+   "reward": "5,000 of every Extract",
+   "group": "Juice Bar",
+   "opens": "[Swig it Down](db:quests/quest-5400) is done"
+  },
+  {
+   "id": "quest-5402",
+   "name": "Chug it Down",
+   "need": "Use the Juice Bar 50 times",
+   "reward": "50,000 of every Extract",
+   "group": "Juice Bar",
+   "opens": "[Gulp it Down](db:quests/quest-5401) is done"
+  },
+  {
+   "id": "quest-5500",
+   "name": "Cirrhosis, Here I Come!",
+   "need": "Use the Juice Bar 100 times",
+   "reward": "1,000,000 of every Extract",
+   "group": "Juice Bar",
+   "opens": "[Chug it Down](db:quests/quest-5402) is done"
+  },
+  {
+   "id": "quest-5501",
+   "name": "Go Super Reincarnate!",
+   "need": "Super Reincarnate once",
+   "reward": "[Premium Crab Brains](db:items/item-2703) (Legendary)",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-5502",
+   "name": "Super-Duper Reincarnate!",
+   "need": "Super Reincarnate 10 times",
+   "reward": "5 × [Diver-25](db:items/item-2813) (Legendary)",
+   "group": "Assembly",
+   "opens": "[Go Super Reincarnate!](db:quests/quest-5501) is done"
+  },
+  {
+   "id": "quest-6000",
+   "name": "Super-Ultra Reincarnate!",
+   "need": "Super Reincarnate 100 times",
+   "reward": "5 × [Diver-50](db:items/item-2814) (Legendary)",
+   "group": "Assembly",
+   "opens": "[Super-Duper Reincarnate!](db:quests/quest-5502) is done"
+  },
+  {
+   "id": "quest-6001",
+   "name": "Super Reincarnation's End",
+   "need": "Super Reincarnate 1,000 times",
+   "reward": "5 × [Diver-100](db:items/item-2815) (Legendary)",
+   "group": "Assembly",
+   "opens": "[Super-Ultra Reincarnate!](db:quests/quest-6000) is done"
+  },
+  {
+   "id": "quest-6102",
+   "name": "Give it Another Run",
+   "need": "Repeat stages on auto 10 times",
+   "reward": "10,000 HL",
+   "group": "Auto-battle",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-6103",
+   "name": "Round and Round",
+   "need": "Repeat stages on auto 100 times",
+   "reward": "100,000 HL",
+   "group": "Auto-battle",
+   "opens": "[Give it Another Run](db:quests/quest-6102) is done"
+  },
+  {
+   "id": "quest-6104",
+   "name": "Run, Run, Run",
+   "need": "Repeat stages on auto 1,000 times",
+   "reward": "1,000,000 HL",
+   "group": "Auto-battle",
+   "opens": "[Round and Round](db:quests/quest-6103) is done"
+  },
+  {
+   "id": "quest-6105",
+   "name": "Stage Run Speedster",
+   "need": "Repeat stages on auto 10,000 times",
+   "reward": "Evility scroll: [Taste of Victory](db:evilities/evility-312)",
+   "group": "Auto-battle",
+   "opens": "[Run, Run, Run](db:quests/quest-6104) is done"
+  },
+  {
+   "id": "quest-6200",
+   "name": "Be D-Monic",
+   "need": "Earn 1 D-Merit Points",
+   "reward": "666 HL",
+   "group": "D-Merits",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-6201",
+   "name": "Be D-Vilish",
+   "need": "Earn 10 D-Merit Points",
+   "reward": "66,666 HL",
+   "group": "D-Merits",
+   "opens": "[Be D-Monic](db:quests/quest-6200) is done"
+  },
+  {
+   "id": "quest-6202",
+   "name": "Be D-Spicable",
+   "need": "Earn 50 D-Merit Points",
+   "reward": "6,666,666 HL",
+   "group": "D-Merits",
+   "opens": "[Be D-Vilish](db:quests/quest-6201) is done"
+  },
+  {
+   "id": "quest-6300",
+   "name": "Be D-Abolical",
+   "need": "Earn 100 D-Merit Points",
+   "reward": "666,666,666 HL",
+   "group": "D-Merits",
+   "opens": "[Be D-Spicable](db:quests/quest-6202) is done"
+  },
+  {
+   "id": "quest-6301",
+   "name": "Map Tidying",
+   "need": "Defeat 10 stage objects",
+   "reward": "[Premium Crab Brains](db:items/item-2703) (Legendary)",
+   "group": "Defeat",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-6302",
+   "name": "Map Cleanup",
+   "need": "Defeat 100 stage objects",
+   "reward": "10,000 HL",
+   "group": "Defeat",
+   "opens": "[Map Tidying](db:quests/quest-6301) is done"
+  },
+  {
+   "id": "quest-6303",
+   "name": "Map Purgation",
+   "need": "Defeat 500 stage objects",
+   "reward": "50,000 HL",
+   "group": "Defeat",
+   "opens": "[Map Cleanup](db:quests/quest-6302) is done"
+  },
+  {
+   "id": "quest-6304",
+   "name": "Map Enlightenment",
+   "need": "Defeat 1,000 stage objects",
+   "reward": "100,000 HL",
+   "group": "Defeat",
+   "opens": "[Map Purgation](db:quests/quest-6303) is done"
+  },
+  {
+   "id": "quest-7102",
+   "name": "Innocent Roundup",
+   "need": "Subdue 10 Innocents",
+   "reward": "Evility scroll: [Bonus Boost](db:evilities/evility-332)",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-7103",
+   "name": "Innocent Rustle-Up",
+   "need": "Subdue 50 Innocents",
+   "reward": "Evility scroll: [Geo Heal](db:evilities/evility-326)",
+   "group": "Item World",
+   "opens": "[Innocent Roundup](db:quests/quest-7102) is done",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7200",
+   "name": "What a Steal!",
+   "need": "Steal something",
+   "reward": "1,000 EXP",
+   "group": "Items",
+   "opens": "From the start",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7201",
+   "name": "Enhance If You Want To",
+   "need": "Hand over 1 item, level 10 or more",
+   "reward": "10,000 EXP",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-7202",
+   "name": "Enhancing Machine",
+   "need": "Hand over 5 items, level 10 or more",
+   "reward": "20,000 EXP",
+   "group": "Items",
+   "opens": "[Enhance If You Want To](db:quests/quest-7201) is done",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7203",
+   "name": "Go Hard",
+   "need": "Hand over 1 Rare or better item",
+   "reward": "30,000 EXP",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-7204",
+   "name": "Go Harder",
+   "need": "Hand over 1 Legendary or better item",
+   "reward": "40,000 EXP",
+   "group": "Items",
+   "opens": "[Go Hard](db:quests/quest-7203) is done"
+  },
+  {
+   "id": "quest-7205",
+   "name": "Epic Epicurean",
+   "need": "Hand over 1 Epic item",
+   "reward": "Evility scroll: [Gambler](db:evilities/evility-300)",
+   "group": "Items",
+   "opens": "[Go Harder](db:quests/quest-7204) is done"
+  },
+  {
+   "id": "quest-7311",
+   "name": "Take 'Em Down!",
+   "need": "Defeat 3,000 enemies",
+   "reward": "Evility scroll: [Counter Knowledge](db:evilities/evility-335)",
+   "group": "Defeat",
+   "opens": "[No Babies Allowed](db:quests/quest-1160) is done"
+  },
+  {
+   "id": "quest-7312",
+   "name": "Mr. Gency Preparedness",
+   "need": "Hand over 1 Mr. Gency Exit",
+   "reward": "[Diver-5](db:items/item-2811)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-7313",
+   "name": "Mr. Gency Responder",
+   "need": "Hand over 1 Mr. Gency Exit",
+   "reward": "[Diver-10](db:items/item-2812)",
+   "group": "Items",
+   "opens": "[Mr. Gency Preparedness](db:quests/quest-7312) is done"
+  },
+  {
+   "id": "quest-7400",
+   "name": "In Case of Mr. Gency",
+   "need": "Hand over 3 Mr. Gency Exit",
+   "reward": "[Diver-25](db:items/item-2813)",
+   "group": "Items",
+   "opens": "[Mr. Gency Responder](db:quests/quest-7313) is done"
+  },
+  {
+   "id": "quest-7401",
+   "name": "State of Mr. Gency",
+   "need": "Hand over 10 Mr. Gency Exit",
+   "reward": "[Diver-50](db:items/item-2814)",
+   "group": "Items",
+   "opens": "[In Case of Mr. Gency](db:quests/quest-7400) is done"
+  },
+  {
+   "id": "quest-7402",
+   "name": "AUTOMATED BATTLE",
+   "need": "Win 10 battles on auto",
+   "reward": "Special scroll: Star",
+   "group": "Auto-battle",
+   "opens": "you can edit D.I."
+  },
+  {
+   "id": "quest-7403",
+   "name": "ADVANCED PROCESSES",
+   "need": "Win 100 battles on auto",
+   "reward": "Special scroll: Mega Star",
+   "group": "Auto-battle",
+   "opens": "[AUTOMATED BATTLE](db:quests/quest-7402) is done"
+  },
+  {
+   "id": "quest-7404",
+   "name": "Regarding Repeat Efficiency",
+   "need": "Win 1,000 battles on auto",
+   "reward": "Special scroll: Giga Star",
+   "group": "Auto-battle",
+   "opens": "[ADVANCED PROCESSES](db:quests/quest-7403) is done"
+  },
+  {
+   "id": "quest-7405",
+   "name": "BeYoNd AuToMaTiOn",
+   "need": "Win 10,000 battles on auto",
+   "reward": "Special scroll: Omega Star",
+   "group": "Auto-battle",
+   "opens": "[Regarding Repeat Efficiency](db:quests/quest-7404) is done"
+  },
+  {
+   "id": "quest-7406",
+   "name": "To a Nearby World",
+   "need": "Clear 10 floors of an Item World",
+   "reward": "100 Mana",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-7407",
+   "name": "Quality Assurance",
+   "need": "Clear 20 floors of an Item World",
+   "reward": "500 Mana",
+   "group": "Item World",
+   "opens": "[To a Nearby World](db:quests/quest-7406) is done"
+  },
+  {
+   "id": "quest-7408",
+   "name": "True Worth",
+   "need": "Clear 50 floors of an Item World",
+   "reward": "1,000 Mana",
+   "group": "Item World",
+   "opens": "[Quality Assurance](db:quests/quest-7407) is done"
+  },
+  {
+   "id": "quest-7409",
+   "name": "True Adventure",
+   "need": "Clear 100 floors of an Item World",
+   "reward": "2,000 Mana",
+   "group": "Item World",
+   "opens": "[True Worth](db:quests/quest-7408) is done"
+  },
+  {
+   "id": "quest-8002",
+   "name": "Malevolent Domain 1",
+   "need": "Find the Gatekeeper Remover once in the Item World",
+   "reward": "[Mr. Gency Exit](db:items/item-2801) (Rare)",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8100",
+   "name": "Malevolent Domain 2",
+   "need": "Find the Gatekeeper Remover 3 times in the Item World",
+   "reward": "5 × [Mr. Gency Exit](db:items/item-2801) (Rare)",
+   "group": "Item World",
+   "opens": "[Malevolent Domain 1](db:quests/quest-8002) is done"
+  },
+  {
+   "id": "quest-8101",
+   "name": "Malevolent Domain 3",
+   "need": "Find the Gatekeeper Remover 5 times in the Item World",
+   "reward": "10 × [Mr. Gency Exit](db:items/item-2801) (Rare)",
+   "group": "Item World",
+   "opens": "[Malevolent Domain 2](db:quests/quest-8100) is done"
+  },
+  {
+   "id": "quest-8200",
+   "name": "Ah! My Item God!",
+   "need": "Find the Towertop Item God once in the Item World",
+   "reward": "1,000 Mana",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8201",
+   "name": "So Help Me Item God",
+   "need": "Find the Towertop Item God 3 times in the Item World",
+   "reward": "10,000 Mana",
+   "group": "Item World",
+   "opens": "[Ah! My Item God!](db:quests/quest-8200) is done"
+  },
+  {
+   "id": "quest-8202",
+   "name": "In Item God We Trust",
+   "need": "Find the Towertop Item God 5 times in the Item World",
+   "reward": "100,000 Mana",
+   "group": "Item World",
+   "opens": "[So Help Me Item God](db:quests/quest-8201) is done"
+  },
+  {
+   "id": "quest-8203",
+   "name": "Uncharted Treasure Hunt",
+   "need": "Find the Chest Room once in the Item World",
+   "reward": "10,000 HL",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8204",
+   "name": "Slowly but Treasure-ly",
+   "need": "Find the Chest Room 3 times in the Item World",
+   "reward": "100,000 HL",
+   "group": "Item World",
+   "opens": "[Uncharted Treasure Hunt](db:quests/quest-8203) is done"
+  },
+  {
+   "id": "quest-8300",
+   "name": "Treasure Trove Trawling",
+   "need": "Find the Chest Room 5 times in the Item World",
+   "reward": "1,000,000 HL",
+   "group": "Item World",
+   "opens": "[Slowly but Treasure-ly](db:quests/quest-8204) is done"
+  },
+  {
+   "id": "quest-8301",
+   "name": "The Masked Inspector",
+   "need": "Find the Item Worlder (Thief) room once in the Item World",
+   "reward": "Special scroll: Fire",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8302",
+   "name": "The Masked Inspector 2",
+   "need": "Find the Item Worlder (Thief) room 3 times in the Item World",
+   "reward": "Special scroll: Mega Fire",
+   "group": "Item World",
+   "opens": "[The Masked Inspector](db:quests/quest-8301) is done"
+  },
+  {
+   "id": "quest-8303",
+   "name": "The Masked Inspector 3",
+   "need": "Find the Item Worlder (Thief) room 5 times in the Item World",
+   "reward": "Special scroll: Giga Fire",
+   "group": "Item World",
+   "opens": "[The Masked Inspector 2](db:quests/quest-8302) is done"
+  },
+  {
+   "id": "quest-8304",
+   "name": "Corporate Espionage",
+   "need": "Find the Department Store once in the Item World",
+   "reward": "Special scroll: Wind",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8305",
+   "name": "Corporate Espionage 2",
+   "need": "Find the Department Store 3 times in the Item World",
+   "reward": "Special scroll: Mega Wind",
+   "group": "Item World",
+   "opens": "[Corporate Espionage](db:quests/quest-8304) is done"
+  },
+  {
+   "id": "quest-8306",
+   "name": "Corporate Espionage 3",
+   "need": "Find the Department Store 5 times in the Item World",
+   "reward": "Special scroll: Giga Wind",
+   "group": "Item World",
+   "opens": "[Corporate Espionage 2](db:quests/quest-8305) is done"
+  },
+  {
+   "id": "quest-8400",
+   "name": "Self-Self Care",
+   "need": "Find the Clone Room once in the Item World",
+   "reward": "Special scroll: Ice",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8401",
+   "name": "Soul Searching",
+   "need": "Find the Clone Room 3 times in the Item World",
+   "reward": "Special scroll: Mega Ice",
+   "group": "Item World",
+   "opens": "[Self-Self Care](db:quests/quest-8400) is done"
+  },
+  {
+   "id": "quest-8402",
+   "name": "Oh, the Demonity!",
+   "need": "Find the Clone Room 5 times in the Item World",
+   "reward": "Special scroll: Giga Ice",
+   "group": "Item World",
+   "opens": "[Soul Searching](db:quests/quest-8401) is done"
+  },
+  {
+   "id": "quest-8403",
+   "name": "A Duelist's Origins",
+   "need": "Find the Duel Room once in the Item World",
+   "reward": "Special scroll: Heal",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8404",
+   "name": "A Duelist's Resolve",
+   "need": "Find the Duel Room 3 times in the Item World",
+   "reward": "Special scroll: Mega Heal",
+   "group": "Item World",
+   "opens": "[A Duelist's Origins](db:quests/quest-8403) is done"
+  },
+  {
+   "id": "quest-8405",
+   "name": "A Duelist's Pride",
+   "need": "Find the Duel Room 5 times in the Item World",
+   "reward": "Special scroll: Giga Heal",
+   "group": "Item World",
+   "opens": "[A Duelist's Resolve](db:quests/quest-8404) is done"
+  },
+  {
+   "id": "quest-8406",
+   "name": "Double Payback!",
+   "need": "Find the Bank Room once in the Item World",
+   "reward": "[Speakers](db:items/item-2755)",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8407",
+   "name": "Quadruple Payback!",
+   "need": "Find the Bank Room 3 times in the Item World",
+   "reward": "[Angel Cake](db:items/item-2701)",
+   "group": "Item World",
+   "opens": "[Double Payback!](db:quests/quest-8406) is done"
+  },
+  {
+   "id": "quest-8409",
+   "name": "Octuple Payback!",
+   "need": "Find the Bank Room 5 times in the Item World",
+   "reward": "[Gold Bar](db:items/item-2702)",
+   "group": "Item World",
+   "opens": "[Quadruple Payback!](db:quests/quest-8407) is done"
+  },
+  {
+   "id": "quest-8410",
+   "name": "Seeking Savory Signboard",
+   "need": "Find the Board Room once in the Item World",
+   "reward": "1,000 EXP",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8411",
+   "name": "Seeking Stylish Signboard",
+   "need": "Find the Board Room 3 times in the Item World",
+   "reward": "10,000 EXP",
+   "group": "Item World",
+   "opens": "[Seeking Savory Signboard](db:quests/quest-8410) is done"
+  },
+  {
+   "id": "quest-8412",
+   "name": "I Saw the Signboard",
+   "need": "Find the Board Room 5 times in the Item World",
+   "reward": "100,000 EXP",
+   "group": "Item World",
+   "opens": "[Seeking Stylish Signboard](db:quests/quest-8411) is done"
+  },
+  {
+   "id": "quest-8413",
+   "name": "A Frontliner's Foundations",
+   "need": "Hand over 10,000 HP Extracts",
+   "reward": "20,000 SP Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8414",
+   "name": "A Servant's Essentials",
+   "need": "Hand over 10,000 SP Extracts",
+   "reward": "20,000 HP Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8415",
+   "name": "A Lancer's Linchpin",
+   "need": "Hand over 10,000 ATK Extracts",
+   "reward": "20,000 DEF Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8416",
+   "name": "A Defender's Dogma",
+   "need": "Hand over 10,000 DEF Extracts",
+   "reward": "20,000 ATK Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8417",
+   "name": "A Mage's Makings",
+   "need": "Hand over 10,000 INT Extracts",
+   "reward": "20,000 RES Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8418",
+   "name": "A Healer's Highlight",
+   "need": "Hand over 10,000 RES Extracts",
+   "reward": "20,000 INT Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8419",
+   "name": "An Attacker's Accordance",
+   "need": "Hand over 10,000 HIT Extracts",
+   "reward": "20,000 SPD Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8420",
+   "name": "A Diverter's Distinction",
+   "need": "Hand over 10,000 SPD Extracts",
+   "reward": "20,000 HIT Extracts",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8421",
+   "name": "No Cam-pain, No Gain",
+   "need": "Hand over 1 Angel Cake",
+   "reward": "3 × [Bomb](db:items/item-2751)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8422",
+   "name": "Pre-fight Insurance",
+   "need": "Hand over 1 Gold Bar",
+   "reward": "3 × [Hard Liquor](db:items/item-2753)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8423",
+   "name": "Schmoozing it Up",
+   "need": "Hand over 1 Premium Crab Brains",
+   "reward": "3 × [Angel Cake](db:items/item-2701)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8424",
+   "name": "Bureaucratic Hazing",
+   "need": "Hand over 3 Bomb",
+   "reward": "3 × [Chloroform](db:items/item-2754)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8425",
+   "name": "Declaration of Indigestion",
+   "need": "Hand over 3 Medicine",
+   "reward": "3 × [Hard Liquor](db:items/item-2753)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8426",
+   "name": "Point of Disorder",
+   "need": "Hand over 3 Hard Liquor",
+   "reward": "[Gold Bar](db:items/item-2702)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8427",
+   "name": "Sleeper Agent",
+   "need": "Hand over 1 Chloroform",
+   "reward": "3 × [Speakers](db:items/item-2755)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8428",
+   "name": "Last Resort",
+   "need": "Hand over 1 Speakers",
+   "reward": "3 × [Angel Cake](db:items/item-2701)",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-8429",
+   "name": "Help...Wanted(?)",
+   "need": "Create 1 Psychic",
+   "reward": "10,000 EXP",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-8430",
+   "name": "Help Wanted Again(?)",
+   "need": "Create 1 Mecha Girl",
+   "reward": "10,000 EXP",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-8431",
+   "name": "More Help Wanted(?)",
+   "need": "Create 1 Evil Eye",
+   "reward": "10,000 EXP",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-8432",
+   "name": "Even More Help Wanted(?)",
+   "need": "Create 1 Pincer Shell",
+   "reward": "10,000 EXP",
+   "group": "Assembly",
+   "opens": "the Dark Assembly is open"
+  },
+  {
+   "id": "quest-8434",
+   "name": "Item World Research",
+   "need": "Send 5 research squads",
+   "reward": "Evility scroll: [Archeologist](db:evilities/evility-424)",
+   "group": "Research",
+   "opens": "research is open"
+  },
+  {
+   "id": "quest-8435",
+   "name": "Item World Inquiry",
+   "need": "Send 10 research squads",
+   "reward": "Evility scroll: [Invader](db:evilities/evility-425)",
+   "group": "Research",
+   "opens": "[Item World Research](db:quests/quest-8434) is done"
+  },
+  {
+   "id": "quest-8436",
+   "name": "Item World Expedition",
+   "need": "Send 25 research squads",
+   "reward": "Evility scroll: [Auto Recovery](db:evilities/evility-328)",
+   "group": "Research",
+   "opens": "[Item World Inquiry](db:quests/quest-8435) is done"
+  },
+  {
+   "id": "quest-8510",
+   "name": "Tracking Tasty Hot Pots",
+   "need": "Find the Hot Pot Master Room once in the Item World",
+   "reward": "5 × [Superb Beef Tongue](db:items/item-2704)",
+   "group": "Item World",
+   "opens": "the Item Worlder is open"
+  },
+  {
+   "id": "quest-8511",
+   "name": "Seeking Supreme Hot Pots",
+   "need": "Find the Hot Pot Master Room 3 times in the Item World",
+   "reward": "5 × [Premium Crab Brains](db:items/item-2703)",
+   "group": "Item World",
+   "opens": "[Tracking Tasty Hot Pots](db:quests/quest-8510) is done"
+  },
+  {
+   "id": "quest-8512",
+   "name": "Pursuing Primo Hot Pots",
+   "need": "Find the Hot Pot Master Room 5 times in the Item World",
+   "reward": "5 × [Premium Crab Brains](db:items/item-2703), 5 × [Superb Beef Tongue](db:items/item-2704)",
+   "group": "Item World",
+   "opens": "[Seeking Supreme Hot Pots](db:quests/quest-8511) is done"
+  },
+  {
+   "id": "quest-10101",
+   "name": "Change of Clothes",
+   "need": "Hand over 1 Wrinkly Clothes",
+   "reward": "100 of every Extract",
+   "group": "Items",
+   "opens": "From the start"
+  },
+  {
+   "id": "quest-10102",
+   "name": "Let Them Stew",
+   "need": "Hand over 1 Pot Lid",
+   "reward": "200 of every Extract",
+   "group": "Items",
+   "opens": "[Change of Clothes](db:quests/quest-10101) is done"
+  },
+  {
+   "id": "quest-10103",
+   "name": "En Vogue 1",
+   "need": "Hand over 1 Thin Cape",
+   "reward": "300 of every Extract",
+   "group": "Items",
+   "opens": "[Let Them Stew](db:quests/quest-10102) is done"
+  },
+  {
+   "id": "quest-10104",
+   "name": "En Vogue 2",
+   "need": "Hand over 1 Cotton Bandana",
+   "reward": "400 of every Extract",
+   "group": "Items",
+   "opens": "[En Vogue 1](db:quests/quest-10103) is done"
+  },
+  {
+   "id": "quest-10105",
+   "name": "Festive Fella",
+   "need": "Hand over 1 Festival Clothes",
+   "reward": "500 of every Extract",
+   "group": "Items",
+   "opens": "[En Vogue 2](db:quests/quest-10104) is done"
+  },
+  {
+   "id": "quest-10200",
+   "name": "First-Fight Follies",
+   "need": "Hand over 1 Light Shield",
+   "reward": "600 of every Extract",
+   "group": "Items",
+   "opens": "[Festive Fella](db:quests/quest-10105) is done"
+  },
+  {
+   "id": "quest-10201",
+   "name": "What the Maiden Lost",
+   "need": "Hand over 1 Maiden's Chihaya",
+   "reward": "900 of every Extract",
+   "group": "Items",
+   "opens": "[First-Fight Follies](db:quests/quest-10200) is done"
+  },
+  {
+   "id": "quest-10202",
+   "name": "Looking for Lifelines",
+   "need": "Hand over 1 Life Jacket",
+   "reward": "800 of every Extract",
+   "group": "Items",
+   "opens": "[What the Maiden Lost](db:quests/quest-10201) is done"
+  },
+  {
+   "id": "quest-10203",
+   "name": "Marksman's Hallmark",
+   "need": "Hand over 1 Top Hat",
+   "reward": "700 of every Extract",
+   "group": "Items",
+   "opens": "[Looking for Lifelines](db:quests/quest-10202) is done"
+  },
+  {
+   "id": "quest-10300",
+   "name": "Army Aficionado",
+   "need": "Hand over 1 Camo-Clothes",
+   "reward": "1,000 of every Extract",
+   "group": "Items",
+   "opens": "[Marksman's Hallmark](db:quests/quest-10203) is done"
+  },
+  {
+   "id": "quest-10301",
+   "name": "Every Witch Way",
+   "need": "Hand over 1 Magical Vest",
+   "reward": "1,100 of every Extract",
+   "group": "Items",
+   "opens": "[Army Aficionado](db:quests/quest-10300) is done"
+  },
+  {
+   "id": "quest-10302",
+   "name": "First-Fight Foibles",
+   "need": "Hand over 1 Round Shield",
+   "reward": "1,200 of every Extract",
+   "group": "Items",
+   "opens": "[Every Witch Way](db:quests/quest-10301) is done"
+  },
+  {
+   "id": "quest-10303",
+   "name": "The Happiest Place in Hades",
+   "need": "Hand over 1 Mascot Costume",
+   "reward": "1,300 of every Extract",
+   "group": "Items",
+   "opens": "[First-Fight Foibles](db:quests/quest-10302) is done"
+  },
+  {
+   "id": "quest-10304",
+   "name": "Beach Bombshell",
+   "need": "Hand over 1 Bikini Armor",
+   "reward": "1,400 of every Extract",
+   "group": "Items",
+   "opens": "[The Happiest Place in Hades](db:quests/quest-10303) is done"
+  },
+  {
+   "id": "quest-10305",
+   "name": "Beneath the Mask",
+   "need": "Hand over 1 Iron Mask",
+   "reward": "1,500 of every Extract",
+   "group": "Items",
+   "opens": "[Beach Bombshell](db:quests/quest-10304) is done"
+  },
+  {
+   "id": "quest-10400",
+   "name": "Freshman Item Freak",
+   "need": "Hand over 1 Chain Mail",
+   "reward": "1,800 of every Extract",
+   "group": "Items",
+   "opens": "[Beneath the Mask](db:quests/quest-10305) is done"
+  },
+  {
+   "id": "quest-10401",
+   "name": "Male Power Fantasy",
+   "need": "Hand over 1 Power Suit",
+   "reward": "2,000 of every Extract",
+   "group": "Items",
+   "opens": "[Freshman Item Freak](db:quests/quest-10400) is done"
+  },
+  {
+   "id": "quest-10402",
+   "name": "Sophomore Item Freak",
+   "need": "Hand over 1 Shell Shield",
+   "reward": "2,200 of every Extract",
+   "group": "Items",
+   "opens": "[Male Power Fantasy](db:quests/quest-10401) is done"
+  },
+  {
+   "id": "quest-10403",
+   "name": "Ninja's First Day",
+   "need": "Hand over 1 Ninja Clothes",
+   "reward": "1,500 of every Extract",
+   "group": "Items",
+   "opens": "[Sophomore Item Freak](db:quests/quest-10402) is done"
+  },
+  {
+   "id": "quest-10404",
+   "name": "Combat Chic",
+   "need": "Hand over 1 Dress Armor",
+   "reward": "1,700 of every Extract",
+   "group": "Items",
+   "opens": "[Ninja's First Day](db:quests/quest-10403) is done"
+  },
+  {
+   "id": "quest-10405",
+   "name": "(Witch) Hats Off",
+   "need": "Hand over 1 Witch's Hat",
+   "reward": "1,900 of every Extract",
+   "group": "Items",
+   "opens": "[Combat Chic](db:quests/quest-10404) is done"
+  },
+  {
+   "id": "quest-10406",
+   "name": "Cool with a Capital C",
+   "need": "Hand over 1 Dandy Gown",
+   "reward": "2,100 of every Extract",
+   "group": "Items",
+   "opens": "[(Witch) Hats Off](db:quests/quest-10405) is done"
+  },
+  {
+   "id": "quest-10407",
+   "name": "Junior Item Freak 1",
+   "need": "Hand over 1 Scale Mail",
+   "reward": "2,400 of every Extract",
+   "group": "Items",
+   "opens": "[Cool with a Capital C](db:quests/quest-10406) is done"
+  },
+  {
+   "id": "quest-10408",
+   "name": "Junior Item Freak 2",
+   "need": "Hand over 1 Duralumin Shield",
+   "reward": "2,600 of every Extract",
+   "group": "Items",
+   "opens": "[Junior Item Freak 1](db:quests/quest-10407) is done"
+  },
+  {
+   "id": "quest-10500",
+   "name": "Junior Item Freak 3",
+   "need": "Hand over 1 Brigandine",
+   "reward": "2,800 of every Extract",
+   "group": "Items",
+   "opens": "[Junior Item Freak 2](db:quests/quest-10408) is done"
+  },
+  {
+   "id": "quest-10501",
+   "name": "Revenge Served Fresh",
+   "need": "Hand over 1 Revenge Cloth",
+   "reward": "2,300 of every Extract",
+   "group": "Items",
+   "opens": "[Junior Item Freak 3](db:quests/quest-10500) is done"
+  },
+  {
+   "id": "quest-10502",
+   "name": "Royal Blunder",
+   "need": "Hand over 1 Imperial Crown",
+   "reward": "2,500 of every Extract",
+   "group": "Items",
+   "opens": "[Revenge Served Fresh](db:quests/quest-10501) is done"
+  },
+  {
+   "id": "quest-10503",
+   "name": "Aggressive Attire",
+   "need": "Hand over 1 Passion Vest",
+   "reward": "2,700 of every Extract",
+   "group": "Items",
+   "opens": "[Royal Blunder](db:quests/quest-10502) is done"
+  },
+  {
+   "id": "quest-10504",
+   "name": "Samurai Raiments",
+   "need": "Hand over 1 Samurai Armor",
+   "reward": "3,000 of every Extract",
+   "group": "Items",
+   "opens": "[Aggressive Attire](db:quests/quest-10503) is done"
+  },
+  {
+   "id": "quest-10505",
+   "name": "Senior Item Freak 1",
+   "need": "Hand over 1 Spartan Shield",
+   "reward": "3,200 of every Extract",
+   "group": "Items",
+   "opens": "[Samurai Raiments](db:quests/quest-10504) is done"
+  },
+  {
+   "id": "quest-10506",
+   "name": "Urgent Ranger Crisis!",
+   "need": "Hand over 1 Hero Suit",
+   "reward": "2,900 of every Extract",
+   "group": "Items",
+   "opens": "[Senior Item Freak 1](db:quests/quest-10505) is done"
+  },
+  {
+   "id": "quest-10507",
+   "name": "Armature Optimization",
+   "need": "Hand over 1 Valkyrie Dress",
+   "reward": "3,100 of every Extract",
+   "group": "Items",
+   "opens": "[Urgent Ranger Crisis!](db:quests/quest-10506) is done"
+  },
+  {
+   "id": "quest-10508",
+   "name": "Senior Item Freak 2",
+   "need": "Hand over 1 Hildegrim",
+   "reward": "3,300 of every Extract",
+   "group": "Items",
+   "opens": "[Armature Optimization](db:quests/quest-10507) is done"
+  },
+  {
+   "id": "quest-10509",
+   "name": "Find the Fabled Armor",
+   "need": "Hand over 1 Hachiryu Armor",
+   "reward": "3,400 of every Extract",
+   "group": "Items",
+   "opens": "[Senior Item Freak 2](db:quests/quest-10508) is done"
+  },
+  {
+   "id": "quest-10510",
+   "name": "Senior Item Freak 3",
+   "need": "Hand over 1 Orichalcum Shield",
+   "reward": "3,600 of every Extract",
+   "group": "Items",
+   "opens": "[Find the Fabled Armor](db:quests/quest-10509) is done"
+  },
+  {
+   "id": "quest-10511",
+   "name": "As Befits an Overlord 1",
+   "need": "Hand over 1 Overlord Armor",
+   "reward": "3,500 of every Extract",
+   "group": "Items",
+   "opens": "[Senior Item Freak 3](db:quests/quest-10510) is done"
+  },
+  {
+   "id": "quest-10512",
+   "name": "Senior Item Freak 4",
+   "need": "Hand over 1 Alloy Robosuit",
+   "reward": "3,700 of every Extract",
+   "group": "Items",
+   "opens": "[As Befits an Overlord 1](db:quests/quest-10511) is done"
+  },
+  {
+   "id": "quest-10513",
+   "name": "As Befits an Overlord 2",
+   "need": "Hand over 1 Hades Helm",
+   "reward": "3,900 of every Extract",
+   "group": "Items",
+   "opens": "[Senior Item Freak 4](db:quests/quest-10512) is done"
+  },
+  {
+   "id": "quest-10514",
+   "name": "The TRUE Ultimate Shield",
+   "need": "Hand over 1 Aegis Shield",
+   "reward": "3,800 of every Extract",
+   "group": "Items",
+   "opens": "[As Befits an Overlord 2](db:quests/quest-10513) is done"
+  },
+  {
+   "id": "quest-1002",
+   "name": "Pretty Plea",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 1 Common Orb",
+   "reward": "1,000 HL",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1012",
+   "name": "A New Model",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 1 Glasses",
+   "reward": "1,000 HL",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1022",
+   "name": "Muscles for Beginners",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 1 Brawny Muscle",
+   "reward": "1,000 HL",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1032",
+   "name": "Noble Prayer",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 3 Imperial Seal",
+   "reward": "[Dark Rosary](db:items/item-1602) (Legendary)",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1045",
+   "name": "Sweet, Sweet Power",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 1 Hard Candy",
+   "reward": "1,250 EXP",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 4 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1055",
+   "name": "After-Bath Craving",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 1 Cafe au Lait",
+   "reward": "125 Mana",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 4 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1065",
+   "name": "Charred Sacrifice",
+   "firstSeen": "03-episode-2",
+   "need": "Hand over 1 Charred Newt",
+   "reward": "3,750 HL",
+   "group": "Items",
+   "opens": "Episode 1 is clear",
+   "closes": "When Episode 4 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-405",
+   "name": "Hungry, Hungry Zombie",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Charred Newt",
+   "reward": "Undead class",
+   "group": "Items",
+   "opens": "Episode 3 is clear"
+  },
+  {
+   "id": "quest-1003",
+   "name": "Proof of Power",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Psycho Orb",
+   "reward": "4,500 HL",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 7 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1013",
+   "name": "Crime Calls",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Magnifying Glass",
+   "reward": "4,500 HL",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 7 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1023",
+   "name": "Muscle Newbie",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Kung-Fu Muscle",
+   "reward": "4,500 HL",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 7 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1033",
+   "name": "Dark Prayer",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 3 Dark Rosary",
+   "reward": "[Devil Ring](db:items/item-1603) (Legendary)",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 7 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1046",
+   "name": "Fan of Fluff",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Cotton Candy",
+   "reward": "2,750 EXP",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 6 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1056",
+   "name": "Sticky Finger Cravings",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Yam Starch",
+   "reward": "275 Mana",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 6 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1066",
+   "name": "Bloodthirst",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Chicken Blood",
+   "reward": "8,250 HL",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "closes": "When Episode 6 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1075",
+   "name": "Burger on the Brain",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Hamburger",
+   "reward": "5,000 EXP",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1080",
+   "name": "Mom's Home-Cooked Meal",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Miso Soup",
+   "reward": "500 Mana",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1085",
+   "name": "Convenience Curry",
+   "firstSeen": "06-episode-4",
+   "need": "Hand over 1 Chicken Curry",
+   "reward": "15,000 HL",
+   "group": "Items",
+   "opens": "Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7000",
+   "name": "Becoming Stronger",
+   "firstSeen": "06-episode-4",
+   "need": "Class Proficiency: Undead rank 2",
+   "reward": "Evility scroll: [Plague Spewer](db:evilities/evility-173)",
+   "group": "Class",
+   "opens": "Undead is unlocked"
+  },
+  {
+   "id": "quest-404",
+   "name": "No Normal Bug!",
+   "firstSeen": "07-episode-5",
+   "need": "Defeat 5 Archer enemies",
+   "reward": "Winged Warrior class",
+   "group": "Defeat",
+   "opens": "Episode 4 is clear"
+  },
+  {
+   "id": "quest-6505",
+   "name": "Flying to New Heights",
+   "firstSeen": "07-episode-5",
+   "need": "Class Proficiency: Winged Warrior rank 2",
+   "reward": "Evility scroll: [Poison Powder](db:evilities/evility-167)",
+   "group": "Class",
+   "opens": "Winged Warrior is unlocked"
+  },
+  {
+   "id": "quest-403",
+   "name": "Living Conditions",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 Rare or better Consumable item",
+   "reward": "Sea Angel class",
+   "group": "Items",
+   "opens": "Episode 5 is clear"
+  },
+  {
+   "id": "quest-1004",
+   "name": "Demonic Proof",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 Dark Orb",
+   "reward": "12,500 HL",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1014",
+   "name": "It Finally Happened",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 Nerd Glasses",
+   "reward": "12,500 HL",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1024",
+   "name": "Meager Muscle",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 Spirit Muscle",
+   "reward": "12,500 HL",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1034",
+   "name": "Ring Ding-dong",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 3 Devil Ring",
+   "reward": "[Sophia's Mirror](db:items/item-1605) (Legendary)",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1047",
+   "name": "Fish Dessert",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 Taiyaki",
+   "reward": "6,000 EXP",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 8 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1057",
+   "name": "BBQ-raving",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 BBQ Sauce",
+   "reward": "600 Mana",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 8 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1067",
+   "name": "Kidney Kam",
+   "firstSeen": "09-episode-6",
+   "need": "Hand over 1 Snake Kidney",
+   "reward": "18,000 HL",
+   "group": "Items",
+   "opens": "Episode 5 is clear",
+   "closes": "When Episode 8 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-6504",
+   "name": "Floating Forward",
+   "firstSeen": "09-episode-6",
+   "need": "Class Proficiency: Sea Angel rank 2",
+   "reward": "Evility scroll: [Happy Song](db:evilities/evility-161)",
+   "group": "Class",
+   "opens": "Sea Angel is unlocked"
+  },
+  {
+   "id": "quest-500",
+   "name": "Seductive Demon",
+   "firstSeen": "10-episode-7",
+   "need": "Hand over 1 Emblem",
+   "reward": "Succubus class",
+   "group": "Items",
+   "opens": "Episode 6 is clear"
+  },
+  {
+   "id": "quest-1076",
+   "name": "Noodle Noggin",
+   "firstSeen": "10-episode-7",
+   "need": "Hand over 1 Ramen",
+   "reward": "20,000 EXP",
+   "group": "Items",
+   "opens": "Episode 6 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1081",
+   "name": "Cream of Clione",
+   "firstSeen": "10-episode-7",
+   "need": "Hand over 1 Cream of Corn Soup",
+   "reward": "2,000 Mana",
+   "group": "Items",
+   "opens": "Episode 6 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1086",
+   "name": "Pork Power Curry",
+   "firstSeen": "10-episode-7",
+   "need": "Hand over 1 Pork Curry",
+   "reward": "60,000 HL",
+   "group": "Items",
+   "opens": "Episode 6 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7002",
+   "name": "A Suitable Succubus",
+   "firstSeen": "10-episode-7",
+   "need": "Class Proficiency: Succubus rank 2",
+   "reward": "Evility scroll: [Temptation](db:evilities/evility-185)",
+   "group": "Class",
+   "opens": "Succubus is unlocked"
+  },
+  {
+   "id": "quest-502",
+   "name": "Evil Eye Elite",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Legendary or better Glasses",
+   "reward": "Evil Eye class",
+   "group": "Items",
+   "opens": "Episode 7 is clear"
+  },
+  {
+   "id": "quest-1005",
+   "name": "Bloody Sigil",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Bloody Orb",
+   "reward": "27,500 HL",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Act 2, Episode 1 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1015",
+   "name": "What's the Joke?",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Plastic Nose",
+   "reward": "27,500 HL",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Act 2, Episode 1 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1025",
+   "name": "Mid-Tier Muscles",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Fight Muscle",
+   "reward": "27,500 HL",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Act 2, Episode 1 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1035",
+   "name": "Fluff My Futon",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 3 Feather Token",
+   "reward": "[Falcon Shoes](db:items/item-1204) (Legendary)",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Act 2, Episode 1 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1048",
+   "name": "Bittersweet",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Chocolate",
+   "reward": "12,000 EXP",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Episode 10 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1058",
+   "name": "Yolky Cravings",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Egg Yolk",
+   "reward": "1,200 Mana",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Episode 10 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1068",
+   "name": "Syntactic Snack",
+   "firstSeen": "11-episode-8",
+   "need": "Hand over 1 Yummy Kimchee",
+   "reward": "36,000 HL",
+   "group": "Items",
+   "opens": "Episode 7 is clear",
+   "closes": "When Episode 10 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7100",
+   "name": "Low Steaks, High Reward",
+   "firstSeen": "11-episode-8",
+   "need": "Class Proficiency: Evil Eye rank 2",
+   "reward": "Evility scroll: [Longhorn](db:evilities/evility-198)",
+   "group": "Class",
+   "opens": "Evil Eye is unlocked"
+  },
+  {
+   "id": "quest-406",
+   "name": "Treasure & Dragons",
+   "firstSeen": "12-episode-9",
+   "need": "Hand over 1 Emblem",
+   "reward": "Dragon class",
+   "group": "Items",
+   "opens": "Episode 8 is clear"
+  },
+  {
+   "id": "quest-7001",
+   "name": "Becoming the Strongest",
+   "firstSeen": "12-episode-9",
+   "need": "Class Proficiency: Dragon rank 2",
+   "reward": "Evility scroll: [Dragon's Hoard](db:evilities/evility-179)",
+   "group": "Class",
+   "opens": "Dragon is unlocked"
+  },
+  {
+   "id": "quest-503",
+   "name": "Pincer Shells United",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Premium Crab Brains",
+   "reward": "Pincer Shell class",
+   "group": "Items",
+   "opens": "Episode 9 is clear"
+  },
+  {
+   "id": "quest-1006",
+   "name": "Star-Crossed Siblings",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Astral Orb",
+   "reward": "60,000 HL",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1016",
+   "name": "Tohne it Down",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Opera Glasses",
+   "reward": "60,000 HL",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1026",
+   "name": "Main Muscle",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Ace Muscle",
+   "reward": "60,000 HL",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1036",
+   "name": "Mirror, Mirror",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 3 Sophia's Mirror",
+   "reward": "[Pravda Pendant](db:items/item-1606) (Legendary)",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1049",
+   "name": "Fuming Flan",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Flan",
+   "reward": "20,000 EXP",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1059",
+   "name": "Crave the Burn",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Protein Shake",
+   "reward": "2,000 Mana",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1069",
+   "name": "Frog Balm",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Frog Sweat",
+   "reward": "60,000 HL",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "closes": "When Act 2, Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1077",
+   "name": "Hot Pot Hero",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Sukiyaki",
+   "reward": "80,000 EXP",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1082",
+   "name": "Chowder Challenge",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Chicken Soup",
+   "reward": "8,000 Mana",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1087",
+   "name": "First-Class Curry",
+   "firstSeen": "14-episode-10",
+   "need": "Hand over 1 Beef Curry",
+   "reward": "240,000 HL",
+   "group": "Items",
+   "opens": "Episode 9 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-7101",
+   "name": "One Shell of a Crab",
+   "firstSeen": "14-episode-10",
+   "need": "Class Proficiency: Pincer Shell rank 2",
+   "reward": "Evility scroll: [Herculean Pincers](db:evilities/evility-204)",
+   "group": "Class",
+   "opens": "Pincer Shell is unlocked"
+  },
+  {
+   "id": "quest-501",
+   "name": "Promised Spear",
+   "firstSeen": "15-act-2-1",
+   "need": "Show 1 Legendary or better Spear",
+   "reward": "Horseman class",
+   "group": "Items",
+   "opens": "Episode 10 is clear"
+  },
+  {
+   "id": "quest-7003",
+   "name": "In Pursuit of Truth",
+   "firstSeen": "15-act-2-1",
+   "need": "Class Proficiency: Horseman rank 2",
+   "reward": "Evility scroll: [Death Fang](db:evilities/evility-191)",
+   "group": "Class",
+   "opens": "Horseman is unlocked"
+  },
+  {
+   "id": "quest-1007",
+   "name": "Meaning of the Moon",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 2 Lunar Orb",
+   "reward": "Evility scroll: [Hyper Guy](db:evilities/evility-341)",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1017",
+   "name": "Completely in the Dark",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 2 Nightvision",
+   "reward": "Evility scroll: [Study Lover](db:evilities/evility-376)",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1027",
+   "name": "Musclemania",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 2 Victory Muscle",
+   "reward": "Evility scroll: [Tough Guy](db:evilities/evility-336)",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1037",
+   "name": "Choker",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 3 Pravda Pendant",
+   "reward": "[Royal Ring](db:items/item-1607) (Legendary)",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1050",
+   "name": "Two-Track Mind",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 1 Eclair",
+   "reward": "30,000 EXP",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 4 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1060",
+   "name": "Bloody Craving",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 1 Bloody Mary",
+   "reward": "3,000 Mana",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 4 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1070",
+   "name": "Marketing Magnate",
+   "firstSeen": "16-act-2-2",
+   "need": "Hand over 1 Immortal Pill",
+   "reward": "84,000 HL",
+   "group": "Items",
+   "opens": "Act 2, Episode 1 is clear",
+   "closes": "When Act 2, Episode 4 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1078",
+   "name": "Sushi Expert",
+   "firstSeen": "17-act-2-3",
+   "need": "Hand over 1 Sushi",
+   "reward": "200,000 EXP",
+   "group": "Items",
+   "opens": "Act 2, Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1083",
+   "name": "Seafood Showdown",
+   "firstSeen": "17-act-2-3",
+   "need": "Hand over 1 Bouillabaisse",
+   "reward": "20,000 Mana",
+   "group": "Items",
+   "opens": "Act 2, Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1088",
+   "name": "Spicy Challenge",
+   "firstSeen": "17-act-2-3",
+   "need": "Hand over 1 Spicy Curry",
+   "reward": "600,000 HL",
+   "group": "Items",
+   "opens": "Act 2, Episode 2 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1008",
+   "name": "I Wanna Be Number One!",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 4 Royal Orb",
+   "reward": "Evility scroll: [Extreme Hyper Guy](db:evilities/evility-342)",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1018",
+   "name": "Prism-Colored Glasses",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 4 Crosshair",
+   "reward": "Evility scroll: [Study Whiz](db:evilities/evility-377)",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1028",
+   "name": "Miss Muscle",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 4 Dream Muscle",
+   "reward": "Evility scroll: [Extreme Tough Guy](db:evilities/evility-337)",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1038",
+   "name": "Together Forever",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 3 Royal Ring",
+   "reward": "[Testament](db:items/item-1608) (Legendary)",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1051",
+   "name": "Longing for Sweetness",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 1 Shortcake",
+   "reward": "50,000 EXP",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1061",
+   "name": "High Tolerance Craving",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 1 Sake",
+   "reward": "5,000 Mana",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1071",
+   "name": "The Final Medicine",
+   "firstSeen": "18-act-2-4",
+   "need": "Hand over 1 Soma",
+   "reward": "100,000 HL",
+   "group": "Items",
+   "opens": "Act 2, Episode 3 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1009",
+   "name": "By the Power Vested in Me",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 6 Holy Orb",
+   "reward": "Evility scroll: [Intense Hyper Guy](db:evilities/evility-343)",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1010",
+   "name": "Orb of Chaos",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 8 Chaos Orb",
+   "reward": "Evility scroll: [Super Hyper Guy](db:evilities/evility-344)",
+   "group": "Items",
+   "opens": "[By the Power Vested in Me](db:quests/quest-1009) is done",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1011",
+   "name": "Orblingual",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 10 Universal Orb",
+   "reward": "Evility scroll: [Ultimate Hyper Guy](db:evilities/evility-345)",
+   "group": "Items",
+   "opens": "[Orb of Chaos](db:quests/quest-1010) is done",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1019",
+   "name": "Future Sight",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 6 Foresight",
+   "reward": "Evility scroll: [Study Nerd](db:evilities/evility-378)",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-1020",
+   "name": "Gazing Upon Destiny",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 8 Destiny Lens",
+   "reward": "Evility scroll: [Study Maniac](db:evilities/evility-379)",
+   "group": "Items",
+   "opens": "[Future Sight](db:quests/quest-1019) is done"
+  },
+  {
+   "id": "quest-1021",
+   "name": "Potential Convert",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 10 Providence",
+   "reward": "Evility scroll: [Genius Studier](db:evilities/evility-380)",
+   "group": "Items",
+   "opens": "[Gazing Upon Destiny](db:quests/quest-1020) is done"
+  },
+  {
+   "id": "quest-1029",
+   "name": "World-Class Muscle",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 6 World Muscle",
+   "reward": "Evility scroll: [Intense Tough Guy](db:evilities/evility-338)",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-1030",
+   "name": "Muscle Star",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 8 Star Muscle",
+   "reward": "Evility scroll: [Super Tough Guy](db:evilities/evility-339)",
+   "group": "Items",
+   "opens": "[World-Class Muscle](db:quests/quest-1029) is done"
+  },
+  {
+   "id": "quest-1031",
+   "name": "Muscle Master",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 10 Cosmo Muscle",
+   "reward": "Evility scroll: [Ultimate Tough Guy](db:evilities/evility-340)",
+   "group": "Items",
+   "opens": "[Muscle Star](db:quests/quest-1030) is done"
+  },
+  {
+   "id": "quest-1039",
+   "name": "Divine Sign",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 3 Testament",
+   "reward": "[Exodus](db:items/item-1609) (Legendary)",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-1040",
+   "name": "Banner of Freedom",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 3 Exodus",
+   "reward": "[Arcadia](db:items/item-1610) (Legendary)",
+   "group": "Items",
+   "opens": "[Divine Sign](db:quests/quest-1039) is done"
+  },
+  {
+   "id": "quest-1041",
+   "name": "The Good Life",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 3 Arcadia",
+   "reward": "Evility scroll: [Overlord Training](db:evilities/evility-381)",
+   "group": "Items",
+   "opens": "[Banner of Freedom](db:quests/quest-1040) is done"
+  },
+  {
+   "id": "quest-1052",
+   "name": "Sweet Perfection",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Sundae",
+   "reward": "100,000 EXP",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1062",
+   "name": "Soupy Craving",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Mushroom Soup",
+   "reward": "10,000 Mana",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1072",
+   "name": "Ultimate Medication",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Elixir",
+   "reward": "500,000 HL",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1079",
+   "name": "Summer Meal",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Eel and Rice",
+   "reward": "500,000 EXP",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1084",
+   "name": "Mom's Homemade Stew",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Mom's Special Stew",
+   "reward": "50,000 Mana",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-1089",
+   "name": "Ultimate Curry",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Delightful Curry",
+   "reward": "1,500,000 HL",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear",
+   "repeat": "Yes"
+  },
+  {
+   "id": "quest-8513",
+   "name": "Tips on Fire",
+   "firstSeen": "21-after-story",
+   "need": "Defeat 5 Witch enemies of level 8,000 or more",
+   "reward": "Special scroll: Omega Fire",
+   "group": "Defeat",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-8514",
+   "name": "Tips on Wind",
+   "firstSeen": "21-after-story",
+   "need": "Defeat 20 enemies of level 8,000 or more",
+   "reward": "Special scroll: Omega Wind",
+   "group": "Defeat",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-8515",
+   "name": "Tips on Water",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 1 Orb, level 20 or more",
+   "reward": "Special scroll: Omega Ice",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-8516",
+   "name": "Tips on Star",
+   "firstSeen": "21-after-story",
+   "need": "Hand over 20 Legendary or better items",
+   "reward": "Special scroll: Omega Star",
+   "group": "Items",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-8517",
+   "name": "The Edge of Prinnydom",
+   "firstSeen": "21-after-story",
+   "need": "Raise a Dragon to level 500,000",
+   "reward": "Special scroll: Omega Heal",
+   "group": "Levels",
+   "opens": "Act 2, Episode 5 is clear"
+  },
+  {
+   "id": "quest-7500",
+   "name": "The True Beyond",
+   "firstSeen": "26-carnage-open",
+   "need": "Clear 10 floors of a Carnage Item World",
+   "reward": "10,000 Mana",
+   "group": "Item World",
+   "opens": "Carnage is open, and [True Adventure](db:quests/quest-7409) is done"
+  },
+  {
+   "id": "quest-7501",
+   "name": "Hidden Depths",
+   "firstSeen": "26-carnage-open",
+   "need": "Clear 20 floors of a Carnage Item World",
+   "reward": "20,000 Mana",
+   "group": "Item World",
+   "opens": "[The True Beyond](db:quests/quest-7500) is done"
+  },
+  {
+   "id": "quest-7502",
+   "name": "Carnage Challenge",
+   "firstSeen": "26-carnage-open",
+   "need": "Clear 50 floors of a Carnage Item World",
+   "reward": "30,000 Mana",
+   "group": "Item World",
+   "opens": "[Hidden Depths](db:quests/quest-7501) is done"
+  },
+  {
+   "id": "quest-7503",
+   "name": "World Without End",
+   "firstSeen": "26-carnage-open",
+   "need": "Clear 100 floors of a Carnage Item World",
+   "reward": "40,000 Mana",
+   "group": "Item World",
+   "opens": "[Carnage Challenge](db:quests/quest-7502) is done"
+  },
+  {
+   "id": "quest-7504",
+   "name": "Bizarre Adventures",
+   "firstSeen": "33-rakshasa-open",
+   "need": "Clear 10 floors of a Rakshasa Item World",
+   "reward": "100,000 Mana",
+   "group": "Item World",
+   "opens": "Rakshasa is open, and [World Without End](db:quests/quest-7503) is done"
+  },
+  {
+   "id": "quest-7600",
+   "name": "Edge of the World",
+   "firstSeen": "33-rakshasa-open",
+   "need": "Clear 20 floors of a Rakshasa Item World",
+   "reward": "150,000 Mana",
+   "group": "Item World",
+   "opens": "[Bizarre Adventures](db:quests/quest-7504) is done"
+  },
+  {
+   "id": "quest-8000",
+   "name": "Overlordly Request 1",
+   "firstSeen": "33-rakshasa-open",
+   "need": "Clear 50 floors of a Rakshasa Item World",
+   "reward": "200,000 Mana",
+   "group": "Item World",
+   "opens": "[Edge of the World](db:quests/quest-7600) is done"
+  },
+  {
+   "id": "quest-8001",
+   "name": "Overlordly Request 2",
+   "firstSeen": "33-rakshasa-open",
+   "need": "Clear 100 floors of a Rakshasa Item World",
+   "reward": "250,000 Mana",
+   "group": "Item World",
+   "opens": "[Overlordly Request 1](db:quests/quest-8000) is done"
+  },
+  {
+   "id": "quest-8518",
+   "name": "Prinnies' Final Frontier",
+   "firstSeen": "33-rakshasa-open",
+   "need": "Raise a Dragon to level 99,990,000",
+   "reward": "Special scroll: Tera Heal",
+   "group": "Levels",
+   "opens": "Rakshasa is open, and [The Edge of Prinnydom](db:quests/quest-8517) is done"
+  }
+ ]
+}

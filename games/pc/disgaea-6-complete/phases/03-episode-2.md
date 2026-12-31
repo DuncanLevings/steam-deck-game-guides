@@ -117,6 +117,21 @@ Done when: the Armor Knight is in your ten.
 Done when: all five are watched.
 :::
 
+:::step{#03-episode-2-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 2-5" missable="Before you clear 2-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **2-5**. They pay little, so don’t go out of your way.
+
+1. **1 × item**: [Help a Guy Out!](db:quests/quest-1001), for 100 Mana
+2. **1 × ABC Gum**: [Gimme A Snack](db:quests/quest-1043), for 100 EXP
+3. **1 × Mint Gum**: [Force of Habit](db:quests/quest-1044), for 450 EXP
+4. **1 × Opened Soda**: [Gimme A Taste](db:quests/quest-1053), for 10 Mana
+5. **1 × Unopened Soda**: [A Little Thirsty](db:quests/quest-1054), for 45 Mana
+6. **1 × Sardine**: [Sardine Soup](db:quests/quest-1063), for 300 HL
+7. **1 × Caterpillar Egg**: [Against Appearances](db:quests/quest-1064), for 1,350 HL
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Open Market]{ends="you clear 2-5"}
 
 ::::step{#03-episode-2-map-2-5 kind=boss priority=required at="At 2-5" achievement=hero-worship}
@@ -140,6 +155,8 @@ Done when: 2-5 is cleared.
 
 :::step{#03-episode-2-bonus-2-1 kind=collect priority=required at="Replay 2-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 2-1
+**On a replay:** Warrior ×3, Gunner ×2.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Kill all but one, then hit that one weakly until **9**.
 
@@ -148,6 +165,8 @@ Done when: the Dimension Guide shows the bonus on 2-1 as taken.
 
 :::step{#03-episode-2-bonus-2-2 kind=collect priority=required at="Replay 2-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 2-2
+**On a replay:** Thief ×3, Gunner, Warrior ×2.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Kill the Thieves and Gunner. Fill the gauge on a Warrior.
 
@@ -156,6 +175,8 @@ Done when: the Dimension Guide shows the bonus on 2-2 as taken.
 
 :::step{#03-episode-2-bonus-2-3 kind=collect priority=required at="Replay 2-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 2-3
+**On a replay:** Hero Yarmada.
+
 1. Break the green symbol, then the clear one: the full chain fills most of the gauge.
 2. Yarmada’s revivals give you the hits for the rest.
 
@@ -164,14 +185,18 @@ Done when: the Dimension Guide shows the bonus on 2-3 as taken.
 
 :::step{#03-episode-2-bonus-2-4 kind=collect priority=required at="Replay 2-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 2-4
+**On a replay:** Gunner ×2, Thief ×2, Warrior ×2.
+
 1. Break the blue and green symbols by the start instead of using them.
-2. Use Yarmada’s revivals to reach **9**.
+2. Yarmada isn’t here, so save a Warrior and hit it weakly until **9**.
 
 Done when: the Dimension Guide shows the bonus on 2-4 as taken.
 :::
 
 :::step{#03-episode-2-bonus-2-5 kind=collect priority=required at="Replay 2-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 2-5
+**On a replay:** Gunner ×5.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Kill all but one Gunner and hit it weakly.
 

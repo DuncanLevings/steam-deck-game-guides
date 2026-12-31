@@ -55,6 +55,8 @@ export interface DbDef {
   file: string;
   summaryFields?: string[];
   searchFields?: string[];
+  /** Entries can be ticked off (quests to finish, items to record); ticks are per game. */
+  checklist?: boolean;
   fields: DbField[];
 }
 

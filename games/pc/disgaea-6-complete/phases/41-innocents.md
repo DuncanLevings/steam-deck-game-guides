@@ -23,16 +23,21 @@ Done when: newborns arrive subdued.
 ### Breed the Innocents you need
 1. Buy missing kinds at the **Item Worlder** with Item Points.
 2. Breed two at a time and combine the young. Empty the farm before it reaches 10.
-3. You need: **Statistician** 900 for ten units, **Professional** 1,000, **Freezer** and **Cryophile** for the Witch, and **Witch Doctor**, **Drainer** and **Alchemist** at 100 for the Mecha Girl.
+3. You need: **Statistician** 900 for ten units, **Professional** 1,000, **Cryophile** 100 for the Witch, and **Witch Doctor**, **Drainer** and **Alchemist** at 100 for the Mecha Girl.
 4. Fill every other slot with the stat your unit uses.
 
 Done when: the [final builds](hb:24-final-builds) have their Innocents.
 :::
 
-:::step{#41-innocents-unique kind=collect priority=recommended at="Item God floors" learn=hb:16-innocents#unique-innocents}
+:::step{#41-innocents-unique kind=collect priority=required at="Item God floors" learn=hb:16-innocents#unique-innocents}
 ### Collect unique Innocents
-1. Kill Item Gods on floors 100, 200 and so on during your dives. Each can leave a unique Innocent.
-2. Put **Combo Maker** or **Secret Trainer** on the Witch if you find one.
+1. Every **Item God** you defeat (floors 100, 200 and so on) leaves one of **51** unique Innocents in the item you’re in. You can’t move it to another.
+2. The Witch’s staff needs **Freezer**, which turns Elemental Burst into a water attack. Work in the staff she’ll keep.
+3. Bring plenty of **Mr. Gency Exits**, one per try. Go to a floor ending in **00**, with auto-battle off.
+4. Defeat the **Item God**. Before you take the gate, use a Mr. Gency Exit.
+5. Check the staff’s Innocents at the **Item Worlder**. No Freezer? Enter again: you’re back on the same floor, and so is the Item God.
+6. Expect about 50 kills if all 51 are equally likely. Split it over several evenings and go on with the route meanwhile.
+7. Switching between the ones you’ve won is free.
 
-Done when: you have at least one on a final weapon.
+Done when: the Witch’s staff has **Freezer**.
 :::

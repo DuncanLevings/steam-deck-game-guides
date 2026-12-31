@@ -15,12 +15,20 @@ Your team is healed for free when you return to the base. The Hospital counts th
 
 ## Quests
 
-The **Quest Shop** opens after 2-1. There's no limit on accepted quests, so accept everything each time you pass.
+The **Quest Shop** opens after 2-1. The [quest checklist](db:quests) lists all 440: tick them off as you go. There's no limit on accepted quests, so accept everything each time you pass.
 
 - **Green** quests happen once and unlock things, including 17 classes.
 - **White** quests repeat.
 - Kill quests count only from the moment you accept them.
 - Don't sell odd items at once. Class quests ask for a **Charred Newt**, **Emblems**, **Glasses**, a **Spear** and **Premium Crab Brains**.
+
+## Quests that leave
+
+49 of the repeating deliveries are only in the shop for part of the story. Each one leaves when a certain episode ends. The guide has a step for them before each of those episodes ends.
+
+- Most pay a little HL, EXP or Mana.
+- **Meaning of the Moon**, **Completely in the Dark** and **Musclemania** each teach an Evility. They're open during Act 2, Episodes 2 to 5. The Skill Shop sells the same three later, so missing them costs only Mana.
+- Everything else in the list stays until you do it.
 
 ## Common mistakes
 

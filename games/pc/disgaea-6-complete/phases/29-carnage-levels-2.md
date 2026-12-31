@@ -15,7 +15,7 @@ The same ladder, ending on the five-boss stage.
 ### Climb to Carnage 14-5
 1. Repeat **9-5** until the ten are near level 1,000,000.
 2. Move to **13-5** (1,950,000), then **14-5** (2,200,000).
-3. Claim the level D-Merits at **500,000** and **1,000,000**: the Karma limit rises to 1,000,000,000.
+3. Claim the level D-Merits at **500,000** and **1,000,000**: the Karma limit rises to 1,000,000,000. Now claim the held **Juice Bar** D-Merits too.
 
 Done when: you clear Carnage 14-5 on auto-battle.
 :::
@@ -24,7 +24,7 @@ Done when: you clear Carnage 14-5 on auto-battle.
 ### Reach level 9,999,999
 1. Raise Enemy Strength as your damage grows.
 2. Buy **Damage Dealt Up EX1** and **EX2** at your next reincarnation (100,000 and 1,000,000 Karma).
-3. Give every unit a **Statistician** at 900. Your farm should have several by now.
+3. Give every unit the best **Statistician** your farm has. The cap is 900.
 4. Leave it on auto-repeat with the game on screen, plugged in.
 
 Done when: your attackers are level 9,999,999.

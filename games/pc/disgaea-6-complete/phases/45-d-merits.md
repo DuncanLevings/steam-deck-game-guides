@@ -46,8 +46,8 @@ Done when: the Damage taken and Fighting groups are done.
 
 :::step{#45-d-merits-mastery kind=collect priority=required at="At the Juice Bar" collects=d-merits-zed}
 ### Max Zed’s Weapon Mastery
-1. Raise all eight types, armor included, to **100** and claim the weapons.
-2. Claim the last one. All 104 teach Zed an extra Evility.
+1. Raise all eight types, armor included, to **100**. Claim the seven weapons and the **Hades Helm**.
+2. Claim the last one. All 104 teach Zed [Infernal Corrosion](db:evilities/evility-526). Two guides also report one more Unique slot.
 
 Done when: his list shows 104 of 104.
 :::

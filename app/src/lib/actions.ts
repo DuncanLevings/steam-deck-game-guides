@@ -51,6 +51,18 @@ export function togglePlanItem(gameId: string, kind: 'bracket' | 'goal' | 'keep'
   showToast(prev ? 'Reset' : kind === 'keep' ? 'Marked kept' : LABEL.done, 'Undo', () => set(prev));
 }
 
+/** Where a checklist database's tick is stored among the game's kept items. */
+export const entryTickId = (key: string) => `db:${key}`;
+
+/** Ticks or unticks an entry of a checklist database (per game), with undo. */
+export function toggleEntryTick(gameId: string, key: string) {
+  const id = entryTickId(key);
+  const prev = getProgress(gameId).kept[id]?.status ?? null;
+  setKept(gameId, id, prev ? null : 'done');
+  haptic(prev ? 10 : 18);
+  showToast(prev ? 'Reset' : LABEL.done, 'Undo', () => setKept(gameId, id, prev));
+}
+
 export const stepPath = (m: GameManifest, s: StepMeta) => `/g/${m.id}/p/${s.phase}/s/${s.id}`;
 
 export async function copyLink(path: string) {

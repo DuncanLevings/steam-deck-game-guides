@@ -17,7 +17,7 @@ The **Squad Shop** opens after 2-3. A squad gives a bonus to its members or to e
 | Juice Bar | Stores more EXP and Mana |
 | Innocent Farm | Breeds Innocents; level 8 births arrive subdued |
 | Research Support | More and faster research squads |
-| Dark Assembly | Members vote yes |
+| Dark Assembly | Members become Senators; at level 9 they always vote yes |
 | Prinny | Members count as Prinnies for buffs |
 
 ## How they unlock
@@ -33,10 +33,11 @@ The **Squad Shop** opens after 2-3. A squad gives a bonus to its members or to e
 - **Defense Outpost**: 30 characters.
 - **Item Adventure**: 100 Item World floors.
 - **Innocent Farm** and **Research Support**: with the Item World and research.
-- **Overlord's Guard**, **Ability** and **Flatty**: from Act 2 on.
+- **Overlord's Guard**: after 11-3.
+- **Ability** and **Flatty**: after the story and its postlude.
 
 ## Using it effectively
 
 - Level the **Juice Bar Squad** first: it helps pay for the others.
 - **Life Support** levels 2 and 4 give a double and a triple jump at the base.
-- **Overlord's Guard** cuts EXP to a quarter but adds up to 150% stat growth. Use it only for the last climb to the level cap.
+- **Overlord's Guard** cuts EXP to a quarter but adds 50% stat growth, rising to 150% at squad level 9. It holds four units. Use it only for the last climb to the level cap.

@@ -14,7 +14,7 @@ summary: "Let the game fight for you, repeat stages, and write your own orders."
 
 - Auto uses the first ten units on your list, or the group you mark as its default. You can save **ten groups**.
 - A unit reads its D.I. from the top and does the first thing that's possible.
-- Editing D.I. opens with the bill **I Wanna Use Demonic Intelligence!** at the start of Episode 3 (100 Mana). Five more bills add commands.
+- Editing D.I. opens with the bill **I Wanna Use Demonic Intelligence!** by Episode 3 (100 Mana). Five more bills add commands.
 - Higher speeds are bills too: 4×, 8×, 16×, 32× and Skip All. Turn each one on in **Settings** after it passes.
 
 ## Three useful order sets

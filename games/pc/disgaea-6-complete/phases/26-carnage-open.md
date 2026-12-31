@@ -30,9 +30,10 @@ Done when: EXP is at its new maximum.
 :::step{#26-carnage-open-limit kind=prep priority=required at="At the Dark Assembly" achievement=guess-whos-back-again learn=hb:09-reincarnation#what-to-buy}
 ### Lift the level cap on your ten
 1. Claim the level D-Merits up to **9,999**, so the Karma limit is 10,000,000.
-2. Give each unit **5,100 Mana** and Super Reincarnate it as **Genius**.
-3. Mark **Lv Limit Break 1** (20,000 Karma) with **X**.
-4. Buy **Capability Limit - Carnage** (100,000) when a unit has the Karma: the Item World and Juice Bar D-Merits pay for it.
+2. Give each unit **5,100 Mana** and at least **7,600 extra Karma**: 50 Item World kills (101,100) or 70 Juice Bar uses (61,600).
+3. Super Reincarnate it as **Genius**.
+4. Mark **Lv Limit Break 1** (20,000 Karma) with **X**.
+5. Buy **Capability Limit - Carnage** (100,000) when a unit has the Karma: the Item World and Juice Bar D-Merits pay for it.
 
 Done when: all ten can pass level 9,999, and Guess Who’s Back Again has appeared.
 :::

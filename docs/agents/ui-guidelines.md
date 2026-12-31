@@ -64,6 +64,7 @@ Show little at once and reveal on demand. Every gesture has a **visible alternat
 | Long-press (~450 ms, with haptic tick) | Step header | Action sheet: Done · Skip · Reset · Add note · Copy link |
 | Swipe left (past threshold) | Step header | Mark done (with undo toast). A natural right-thumb flick |
 | Swipe right (past threshold) | Step header | Skip (with undo toast) |
+| Tap | Check circle of a checklist database's entry | Tick / undo (with undo toast) |
 | Long-press | Database card | Pin to the game's quick list · Copy link |
 | Tap | Spoiler span | Reveal (remembered) |
 | Tap | "Show threats" / "Show full plan" in a boss step | Open that help tier (remembered). Plan's button only appears once threats is open |

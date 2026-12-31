@@ -12,7 +12,7 @@ Started 2026-12-30. Disgaea 5 Complete can be a reference for some things. **Con
 - **100% scope:** all 46 achievements, all 7 recorded endings, every class rank, every recruitable character including DLC, all D-Merits, all quests, the Hospital prizes, the in-game records, and the strongest-state targets.
 - **Replayable, build-driven:** no.
 - **Grind types to de-prioritise:** none.
-- **Exploit policy:** standard. Also left out: Bieko's move bonus counting the whole base panel, levelling one item to raise later copies, and re-entering a floor to steal the Item God's item again.
+- **Exploit policy:** standard. Also left out: Bieko's move bonus counting the whole base panel, levelling one item to raise later copies, and re-entering a floor to steal the Item God's item again. Re-entering to defeat him again for unique Innocents is allowed (owner, 2026-12-31).
 - **Team:** 5 attackers and 5 supports, all at the top level with every class mastered.
 - **Aptitude:** stops at 2,000.
 - **D-Merits:** all 104 on one unit.

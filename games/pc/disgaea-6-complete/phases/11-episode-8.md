@@ -81,6 +81,17 @@ Done when: 8-4 is cleared.
 Done when: all five are watched.
 :::
 
+:::step{#11-episode-8-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 8-5" missable="Before you clear 8-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **8-5**. They pay little, so don’t go out of your way.
+
+1. **1 × Taiyaki**: [Fish Dessert](db:quests/quest-1047), for 6,000 EXP
+2. **1 × BBQ Sauce**: [BBQ-raving](db:quests/quest-1057), for 600 Mana
+3. **1 × Snake Kidney**: [Kidney Kam](db:quests/quest-1067), for 18,000 HL
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Evil Rooftop Port]{ends="you clear 8-5"}
 
 ::::step{#11-episode-8-map-8-5 kind=boss priority=required at="At 8-5" achievement=justice-spinoff}
@@ -105,38 +116,48 @@ Done when: 8-5 is cleared.
 
 :::step{#11-episode-8-bonus-8-1 kind=collect priority=required at="Replay 8-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 8-1
+**On a replay:** Samurai ×3, Pincer Shell ×2, Martial Artist ×4; then Archer ×4, Pincer Shell ×2 when none is left. Wait for the last wave before you save an enemy for the gauge.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one crab: it survives many weak hits.
+2. Leave one enemy alive and hit it weakly.
 
 Done when: the Dimension Guide shows the bonus on 8-1 as taken.
 :::
 
 :::step{#11-episode-8-bonus-8-2 kind=collect priority=required at="Replay 8-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 8-2
+**On a replay:** Mecha Girl ×2, Gunner ×3, Psychic.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Gunner behind the containers.
+2. Leave one enemy and hit it weakly.
 
 Done when: the Dimension Guide shows the bonus on 8-2 as taken.
 :::
 
 :::step{#11-episode-8-bonus-8-3 kind=collect priority=required at="Replay 8-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 8-3
+**On a replay:** Ninja ×3, Psychic ×2; then Psychic ×2, Ninja ×2 on turn 2, or when none is left; then Psychic ×2, Ninja ×2 when 6 or fewer are left. Wait for the last wave before you save an enemy for the gauge.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Ninja on the upper level.
+2. Leave one enemy and hit it weakly.
 
 Done when: the Dimension Guide shows the bonus on 8-3 as taken.
 :::
 
 :::step{#11-episode-8-bonus-8-4 kind=collect priority=required at="Replay 8-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 8-4
+**On a replay:** Samurai ×4.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Samurai and hit it weakly from behind.
+2. Leave one enemy and hit it weakly from behind.
 
 Done when: the Dimension Guide shows the bonus on 8-4 as taken.
 :::
 
 :::step{#11-episode-8-bonus-8-5 kind=collect priority=required at="Replay 8-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 8-5
+**On a replay:** Martial Artist.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Fill the gauge on the last enemy.
 

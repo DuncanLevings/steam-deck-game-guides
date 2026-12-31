@@ -64,7 +64,7 @@ Done when: **Laharl**, **Etna** and **Flonne** have joined.
 
 :::step{#25-postlude-2-combo kind=achievement priority=required at="Any easy stage with several enemies" achievement=combo-sampler learn=hb:02-battle}
 ### Make the 20-hit combo
-1. Buy [Hasty Rush](db:evilities/evility-55) for **Laharl** and make scrolls. It doubles each unit’s first attack on a stage.
+1. Buy [Hasty Rush](db:evilities/evility-57) for **Laharl** and make scrolls. It doubles each unit’s first attack on a stage.
 2. Put it on ten units, with [Handicap](db:evilities/evility-323) if you have it so nothing dies early.
 3. On a stage with tough enemies, queue an attack for all ten, then **Execute**.
 4. No achievement? Do ordinary combos until you’ve made 20.

@@ -55,4 +55,10 @@ Ten enemies. Eight take damage only from attacks and can't be thrown; nine are i
 
 ## Open
 
-- Baal's attack areas.
+- Sword Rain's placement distance.
+- A Carnage Baal clear at level 9,999,999.
+
+## Carnage Baal clears
+
+- F01: one unit, level 99,999,999, about 600 billion stats, after opening Rakshasa and buying Lv Limit Break 2.
+- F11: 20 stars, about 1.7 trillion before buffs.

@@ -31,4 +31,8 @@ Combine subdued Innocents of one kind to add their values.
 
 ## Unique Innocents
 
-Each gives an Evility-like effect. They come from defeating Item Gods and from some Mystery Rooms. An item can use one at a time.
+Each gives an Evility-like effect. They come from defeating Item Gods and from some Mystery Rooms. There are 51, and which one you get is random.
+
+- It stays in the item you won it in. You can't move it to another, so farm inside the item that needs it.
+- An item uses one at a time. Switch for free at the Item Worlder.
+- **To repeat a kill**: defeat the Item God, leave with a **Mr. Gency Exit** before the gate, then enter the item again. You return to the same floor and he's back.

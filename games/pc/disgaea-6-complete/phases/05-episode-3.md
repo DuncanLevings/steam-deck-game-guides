@@ -25,7 +25,7 @@ Done when: the achievement has appeared.
 :::step{#05-episode-3-research kind=unlock priority=required at="At the Research facility" learn=hb:17-research}
 ### Send your first research squad
 1. Create a few cheap generic units if you have none to spare.
-2. Pick your best weapon as the target and send them.
+2. Pick a good item you aren’t using as the target and send them.
 3. Choose one focus: **Enhance Item**.
 4. Send a new squad whenever you pass. You need **100** in all.
 
@@ -120,14 +120,18 @@ Done when: 3-5 is cleared.
 
 :::step{#05-episode-3-bonus-3-1 kind=collect priority=required at="Replay 3-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 3-1
+**On a replay:** Warrior ×3, Gunner ×3, Undead ×3.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Zombie and hit it weakly.
+2. Leave one enemy and hit it weakly.
 
 Done when: the Dimension Guide shows the bonus on 3-1 as taken.
 :::
 
 :::step{#05-episode-3-bonus-3-2 kind=collect priority=required at="Replay 3-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 3-2
+**On a replay:** Undead ×4, Witch ×4, Winged Warrior ×2.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Kill the Witches, then fill the gauge on a Zombie.
 
@@ -136,14 +140,17 @@ Done when: the Dimension Guide shows the bonus on 3-2 as taken.
 
 :::step{#05-episode-3-bonus-3-3 kind=collect priority=required at="Replay 3-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 3-3
-1. Only three Zombies are here on a replay.
-2. Break the symbols by the bridge while they live, then finish the gauge on the last one.
+**On a replay:** Undead ×3.
+
+1. Break the symbols by the bridge while they live, then finish the gauge on the last one.
 
 Done when: the Dimension Guide shows the bonus on 3-3 as taken.
 :::
 
 :::step{#05-episode-3-bonus-3-4 kind=collect priority=required at="Replay 3-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 3-4
+**On a replay:** Magic Knight ×6, Witch ×4.
+
 1. Break the symbols while the Witches live. Keep your own units off the panels.
 2. Fill the rest on the last Witch, standing on green.
 
@@ -152,6 +159,8 @@ Done when: the Dimension Guide shows the bonus on 3-4 as taken.
 
 :::step{#05-episode-3-bonus-3-5 kind=collect priority=required at="Replay 3-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 3-5
+**On a replay:** Undead ×6, Winged Warrior ×3.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Fill the gauge on the last enemy.
 

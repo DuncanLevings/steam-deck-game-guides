@@ -56,3 +56,14 @@ Steam app 1749750, build 9145810. SHA-1 (first 16).
 - Enemy Strength formula (constants in `gamedefine` 292-300).
 - What a new cycle keeps (the executable does it, `GameLapSaveData`). One FAQ says characters and items stay [E13].
 - Item World Research counters, act (special skill) table.
+
+## Completion pass, 2026-12-30
+
+- **D6-17** `quest`: 440 quests, 359 once and 81 repeating. 49 repeating deliveries close when a story episode ends; no one-time quest closes.
+- **D6-18** `item`: 515 normal, 413 Carnage (+10,000) and 413 Rakshasa (+20,000) items. Column 41: 1 random, 2 no lottery, 3 rank 40, 4 and 5 single source, 6 DLC.
+- **D6-19** Map unit column 39: 0 always, 1 first visit only, 2 replays only. Column 40: wave. Exact triggers come from the stage scripts (`stages.cjs` RULE).
+- **D6-20** `stage`, fourth column from the end: tier (0 Normal, 1 Carnage, 2 Rakshasa). Enemy gear follows the tier (G-12, G-13).
+- **D6-21** `evility` columns 8 to 10: sold to everyone, shop grade opened by a level D-Merit, Super Reincarnation pool. The pool reading fits every name checked but isn't labelled in the data.
+- **D6-22** One Time Bonuses on Carnage I to V and Rakshasa I to V each give one Evility scroll.
+- **D6-23** Baal: forms 1 to 3 end when Baal falls. In the last Rakshasa form the elites must fall too (F02, F08, F10). Grand Sword covers 5 by 4 panels in front of him.
+- **D6-24** Stat caps (`gamedefine`): PARAM_VALUE_MAX 999,999,999,999; PARAM_VALUE_MAX_2 99,999,999,999,999; HP and SP 10^20 - 1, then 10^22 - 1; one item stat 999,999,999,999, then 9,999,999,999,999 after Rakshasa Baal; Extract bonus 500,000,000,000 per stat. Stat Limit Break (`karma` 17) says it adds one digit; F02 shows about 24 trillion, which needs two.

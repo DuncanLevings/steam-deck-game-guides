@@ -118,6 +118,8 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
 }
 ```
 
+`"checklist": true` on a database gives every entry a check circle, a done count and **Hide done**: for lists the player works through, such as quests or an item record. Ticks are per game and keyed on the entry id, which is why entry ids are permanent. Coverage still maps to steps: link the list from the step that finishes it.
+
 Field kinds: `text` (Markdown allowed), `number`, `enum`, `bool`, `ref` (id or array of ids in another database), `list` (array of strings).
 
 ## Versions vs mods

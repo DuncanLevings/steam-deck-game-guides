@@ -10,6 +10,7 @@ import { evalWhen } from '../lib/when';
 import { updateProgress, type GameProgress } from '../lib/store';
 import { useGestures } from '../lib/gestures';
 import { navigate } from '../lib/router';
+import { entryTickId, toggleEntryTick } from '../lib/actions';
 import { showToast } from '../lib/ui';
 
 const PAGE_SIZE = 60;
@@ -22,6 +23,8 @@ function togglePin(gameId: string, key: string) {
   });
   showToast(pinned ? 'Pinned to Data' : 'Unpinned');
 }
+
+const isTicked = (prog: GameProgress, key: string) => prog.kept[entryTickId(key)]?.status === 'done';
 
 function visibleEntries(m: GameManifest, prog: GameProgress, entries: DbEntry[]) {
   return entries.filter((e) => evalWhen(e.when, prog.terms) && gateOpen(m, prog, entryGate(e, prog.terms)));
@@ -71,6 +74,7 @@ export function DbList({ m, prog, db }: GameViewProps & { db: string }) {
   const res = useAsync(() => loadDb(m.id, db), [m.id, db]);
   const [q, setQ] = useState('');
   const [limit, setLimit] = useState(PAGE_SIZE);
+  const [hideDone, setHideDone] = useState(false);
   if (!def) return <GamePage m={m} prog={prog} title="Data" back={`/g/${m.id}/db`}><p>Unknown database.</p></GamePage>;
 
   const all = res.data ? res.data.entries.filter((e) => evalWhen(e.when, prog.terms)) : [];
@@ -78,7 +82,14 @@ export function DbList({ m, prog, db }: GameViewProps & { db: string }) {
   const hidden = all.length - shown.length;
   const needle = q.trim().toLowerCase();
   const fields = def.searchFields ?? ['name'];
-  const filtered = needle ? shown.filter((e) => fields.some((f) => fieldText(e, f).toLowerCase().includes(needle))) : shown;
+  // Every word must appear somewhere, so "rakshasa fist" finds entries that hold the two words apart.
+  const words = needle.split(/\s+/).filter(Boolean);
+  const matching = words.length ? shown.filter((e) => {
+    const text = fields.map((f) => fieldText(e, f)).join(' ').toLowerCase();
+    return words.every((w) => text.includes(w));
+  }) : shown;
+  const ticked = (e: DbEntry) => isTicked(prog, `${def.id}/${e.id}`);
+  const filtered = def.checklist && hideDone ? matching.filter((e) => !ticked(e)) : matching;
 
   return (
     <GamePage m={m} prog={prog} title={def.title} back={`/g/${m.id}/db`} fab>
@@ -86,6 +97,12 @@ export function DbList({ m, prog, db }: GameViewProps & { db: string }) {
       {res.error && <ErrorView error={res.error} />}
       {!res.data ? !res.error && <Loading /> : (
         <>
+          {def.checklist && (
+            <div class="checklist-bar">
+              <span>{matching.filter(ticked).length} of {matching.length} done{needle && ' in this filter'}</span>
+              <button class="btn quiet" aria-pressed={hideDone} onClick={() => setHideDone(!hideDone)}>{hideDone ? 'Show done' : 'Hide done'}</button>
+            </div>
+          )}
           <ul class="card-list">
             {filtered.slice(0, limit).map((e) => <EntryRow key={e.id} m={m} prog={prog} def={def} e={resolveEntry(e, prog.terms)} />)}
           </ul>
@@ -103,13 +120,23 @@ function EntryRow({ m, prog, def, e }: GameViewProps & { def: DbDef; e: DbEntry 
     onTap: () => navigate(`/g/${m.id}/db/${key}`),
     onLongPress: () => togglePin(m.id, key),
   });
-  return (
-    <li class="entry-row" role="link" tabIndex={0} {...handlers} onKeyDown={(ev) => ev.key === 'Enter' && navigate(`/g/${m.id}/db/${key}`)}>
+  const done = !!def.checklist && isTicked(prog, key);
+  const row = (
+    <div class="entry-row" role="link" tabIndex={0} {...handlers} onKeyDown={(ev) => ev.key === 'Enter' && navigate(`/g/${m.id}/db/${key}`)}>
       <span class="entry-row-name">{prog.pinned.includes(key) && <Icon name="pin" size={14} />} {e.name}</span>
       {(def.summaryFields ?? []).map((f) => {
         const text = fieldText(e, f).replace(/<[^>]+>/g, '');
         return text ? <span key={f} class="entry-row-field">{text}</span> : null;
       })}
+    </div>
+  );
+  if (!def.checklist) return <li>{row}</li>;
+  return (
+    <li class={`tick-row ${done ? 'is-done' : ''}`}>
+      <button class="check" aria-pressed={done} aria-label={`${done ? 'Undo done' : 'Mark done'}: ${e.name}`} onClick={() => toggleEntryTick(m.id, key)}>
+        {done && <Icon name="check" />}
+      </button>
+      {row}
     </li>
   );
 }
@@ -126,6 +153,11 @@ export function DbEntryView({ m, prog, db, entry }: GameViewProps & { db: string
       {!res.data ? <Loading /> : !def || !e ? <p>Entry not found.</p> : locked ? <p><Icon name="lock" size={15} /> This entry unlocks later.</p> : (
         <>
           <EntryCard m={m} prog={prog} def={def} entry={e} />
+          {def.checklist && (
+            <button class="btn" aria-pressed={isTicked(prog, key)} onClick={() => toggleEntryTick(m.id, key)}>
+              <Icon name="check" size={16} /> {isTicked(prog, key) ? 'Undo done' : 'Mark done'}
+            </button>
+          )}{' '}
           <button class="btn" onClick={() => togglePin(m.id, key)}>
             <Icon name="pin" size={16} /> {prog.pinned.includes(key) ? 'Unpin' : 'Pin'}
           </button>

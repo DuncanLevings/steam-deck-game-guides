@@ -2,7 +2,7 @@
 id: 07-episode-5
 title: "Episode 5: Magic School"
 spoilerTitle: "Episode 5"
-summary: "A new mage, and the fifth unlockable monster class."
+summary: "A new mage, and a new monster class."
 est: 75m
 recommendedLevel: "300 to 555"
 ---
@@ -14,7 +14,7 @@ Five stages built around Geo Panels. A second mage for your final team joins at 
 :::step{#07-episode-5-winged kind=unlock priority=required at="At the Quest Shop" collects=class-winged-warrior}
 ### Unlock the Winged Warrior
 1. Accept **No Normal Bug!** first. Earlier kills don’t count.
-2. Replay [4-4](db:stages/stage-404) and defeat its **Archers** until you have five.
+2. Replay [4-4](db:stages/stage-404) and defeat its **Archers** until you have five. If none are there, try 6-1 to 6-3 when you reach them.
 3. Report the quest.
 
 Done when: the Winged Warrior is unlocked.
@@ -76,6 +76,18 @@ Done when: 5-4 is cleared.
 Done when: all five are watched.
 :::
 
+:::step{#07-episode-5-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 5-5" missable="Before you clear 5-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **5-5**. They pay little, so don’t go out of your way.
+
+1. **1 × Common Orb**: [Pretty Plea](db:quests/quest-1002), for 1,000 HL
+2. **1 × Glasses**: [A New Model](db:quests/quest-1012), for 1,000 HL
+3. **1 × Brawny Muscle**: [Muscles for Beginners](db:quests/quest-1022), for 1,000 HL
+4. **3 × Imperial Seal**: [Noble Prayer](db:quests/quest-1032), for [Dark Rosary](db:items/item-1602) (Legendary)
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Lecture Hall]{ends="you clear 5-5"}
 
 ::::step{#07-episode-5-map-5-5 kind=boss priority=required at="At 5-5" achievement=magical-girl-hours collects=character-majolene}
@@ -108,6 +120,8 @@ Done when: she’s in the ten with a staff.
 
 :::step{#07-episode-5-bonus-5-1 kind=collect priority=required at="Replay 5-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 5-1
+**On a replay:** Sea Angel ×3, Winged Warrior ×2.
+
 1. Break the five red symbols one by one, not all at once.
 2. Fill the rest with weak hits before the panels finish the last enemy.
 
@@ -116,6 +130,8 @@ Done when: the Dimension Guide shows the bonus on 5-1 as taken.
 
 :::step{#07-episode-5-bonus-5-2 kind=collect priority=required at="Replay 5-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 5-2
+**On a replay:** Succubus ×4.
+
 1. Break **red**, then the **clear** symbol: that removes every panel.
 2. Fill the rest on the last enemy.
 
@@ -124,6 +140,8 @@ Done when: the Dimension Guide shows the bonus on 5-2 as taken.
 
 :::step{#07-episode-5-bonus-5-3 kind=collect priority=required at="Replay 5-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 5-3
+**On a replay:** Succubus ×8, Winged Warrior ×2, Sea Angel ×4.
+
 1. Break **yellow**, then **clear**.
 2. Fill the rest on the last enemy.
 
@@ -132,6 +150,8 @@ Done when: the Dimension Guide shows the bonus on 5-3 as taken.
 
 :::step{#07-episode-5-bonus-5-4 kind=collect priority=required at="Replay 5-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 5-4
+**On a replay:** Evil Eye ×3, Succubus ×2, Winged Warrior ×4, Sea Angel, Prinny ×6.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Leave one enemy off the Invincible panels and hit it weakly.
 
@@ -140,6 +160,8 @@ Done when: the Dimension Guide shows the bonus on 5-4 as taken.
 
 :::step{#07-episode-5-bonus-5-5 kind=collect priority=required at="Replay 5-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 5-5
+**On a replay:** Sea Angel ×6, Succubus.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Fill the gauge on the last enemy.
 

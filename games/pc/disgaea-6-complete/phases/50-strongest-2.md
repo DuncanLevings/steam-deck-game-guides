@@ -13,7 +13,7 @@ The supports, then permanent stats from the Juice Bar.
 
 :::step{#50-strongest-2-supports kind=grind priority=required at="14-5 on Rakshasa" est=55m learn=hb:11-squads}
 ### Give the supports their final levels
-1. 30 reincarnations each, aptitudes at **2,000**, **Overlord’s Guard**, then level **99,999,999**.
+1. 30 reincarnations each, aptitudes at **2,000**, **Overlord’s Guard** four at a time, then level **99,999,999**.
 2. Priority: **HP, DEF and RES** for the Armor Knight, **HIT and SPD** for the Thief.
 
 Done when: the five are done.

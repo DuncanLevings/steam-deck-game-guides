@@ -557,7 +557,7 @@
    "name": "Vanguard",
    "type": "Common",
    "effect": "+5% HP, ATK and DEF",
-   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "learnedBy": "[Warrior](db:classes/class-1011), Quest: [Training Trial](db:quests/quest-1090)",
    "points": 1,
    "mana": 100
   },
@@ -566,7 +566,7 @@
    "name": "Power Axe",
    "type": "Common",
    "effect": "+10% damage with an axe",
-   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "learnedBy": "[Warrior](db:classes/class-1011), Quest: [Aboard the Training Train](db:quests/quest-1091)",
    "points": 2,
    "mana": 250
   },
@@ -609,7 +609,7 @@
    "name": "Grappler",
    "type": "Common",
    "effect": "-50% damage taken from counter-attacks",
-   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "learnedBy": "[Martial Artist](db:classes/class-1021), Quest: [Fists of Fury](db:quests/quest-1093)",
    "points": 2,
    "mana": 100
   },
@@ -618,7 +618,7 @@
    "name": "Retribution",
    "type": "Common",
    "effect": "+2 counter-attacks",
-   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "learnedBy": "[Martial Artist](db:classes/class-1021), Quest: [Weapon Power](db:quests/quest-1094)",
    "points": 3,
    "mana": 250
   },
@@ -661,7 +661,7 @@
    "name": "Healing Plus",
    "type": "Common",
    "effect": "+30% healing from healing Specials",
-   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "learnedBy": "[Clergy](db:classes/class-1031), Quest: [Horrendous Healer](db:quests/quest-1096)",
    "points": 3,
    "mana": 100
   },
@@ -670,7 +670,7 @@
    "name": "Staff Rebellion",
    "type": "Common",
    "effect": "With a staff, normal attack damage is based on RES",
-   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "learnedBy": "[Clergy](db:classes/class-1031), Quest: [Horribly Horrendous Healer](db:quests/quest-1097)",
    "points": 3,
    "mana": 250
   },
@@ -713,7 +713,7 @@
    "name": "Caster",
    "type": "Common",
    "effect": "+5% SP, INT and RES",
-   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041), Quest: [Magical Misunderstanding](db:quests/quest-1099)",
    "points": 1,
    "mana": 100
   },
@@ -722,7 +722,7 @@
    "name": "Expand",
    "type": "Common",
    "effect": "+1% spell area",
-   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041), Quest: [What's Magic?](db:quests/quest-1100)",
    "points": 2,
    "mana": 250
   },
@@ -765,7 +765,7 @@
    "name": "Quickfooted",
    "type": "Common",
    "effect": "+1 movement, +10% SPD",
-   "learnedBy": "[Thief](db:classes/class-1051)",
+   "learnedBy": "[Thief](db:classes/class-1051), Quest: [Stolen Treasure](db:quests/quest-1102)",
    "points": 2,
    "mana": 100
   },
@@ -774,7 +774,7 @@
    "name": "Double Up",
    "type": "Common",
    "effect": "Half of normal attacks land twice",
-   "learnedBy": "[Thief](db:classes/class-1051)",
+   "learnedBy": "[Thief](db:classes/class-1051), Quest: [Thief-Hunting Thief](db:quests/quest-1103)",
    "points": 3,
    "mana": 250
   },
@@ -817,7 +817,7 @@
    "name": "Crack Shot",
    "type": "Common",
    "effect": "+5% ATK, HIT and SPD",
-   "learnedBy": "[Archer](db:classes/class-1061)",
+   "learnedBy": "[Archer](db:classes/class-1061), Quest: [Funny Stares](db:quests/quest-1105)",
    "points": 1,
    "mana": 100
   },
@@ -826,7 +826,7 @@
    "name": "Bow Range",
    "type": "Common",
    "effect": "+1 panel attack range with a bow",
-   "learnedBy": "[Archer](db:classes/class-1061)",
+   "learnedBy": "[Archer](db:classes/class-1061), Quest: [Stall Support](db:quests/quest-1106)",
    "points": 3,
    "mana": 250
   },
@@ -869,7 +869,7 @@
    "name": "Hawk Eye",
    "type": "Common",
    "effect": "Never misses from more than 3 panels away",
-   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "learnedBy": "[Gunner](db:classes/class-1071), Quest: [Gunner Hunt](db:quests/quest-1108)",
    "points": 3,
    "mana": 100
   },
@@ -878,7 +878,7 @@
    "name": "Sniping",
    "type": "Common",
    "effect": "+2 panels attack range with a gun",
-   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "learnedBy": "[Gunner](db:classes/class-1071), Quest: [Range Removal](db:quests/quest-1109)",
    "points": 3,
    "mana": 250
   },
@@ -921,7 +921,7 @@
    "name": "Sharp Eye",
    "type": "Common",
    "effect": "+5% critical rate",
-   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "learnedBy": "[Ninja](db:classes/class-1081), Quest: [Ninja Hunter](db:quests/quest-1111)",
    "points": 2,
    "mana": 100
   },
@@ -930,7 +930,7 @@
    "name": "Sasuke",
    "type": "Common",
    "effect": "+1 movement, +30 jump power",
-   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "learnedBy": "[Ninja](db:classes/class-1081), Quest: [Ninja Nerd](db:quests/quest-1112)",
    "points": 3,
    "mana": 250
   },
@@ -973,7 +973,7 @@
    "name": "Synch Guard",
    "type": "Common",
    "effect": "While defending, adjacent allies take 10% less damage",
-   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "learnedBy": "[Armor Knight](db:classes/class-1091), Quest: [Help Me](db:quests/quest-1114)",
    "points": 3,
    "mana": 100
   },
@@ -982,7 +982,7 @@
    "name": "Advance Guard",
    "type": "Common",
    "effect": "While defending, -50% damage taken",
-   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "learnedBy": "[Armor Knight](db:classes/class-1091), Quest: [More Help](db:quests/quest-1115)",
    "points": 4,
    "mana": 250
   },
@@ -1025,7 +1025,7 @@
    "name": "Mind's Eye",
    "type": "Common",
    "effect": "Nullifies attack revisions from side or rear attacks",
-   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "learnedBy": "[Samurai](db:classes/class-1101), Quest: [Samurai Secrets](db:quests/quest-1117)",
    "points": 3,
    "mana": 100
   },
@@ -1034,7 +1034,7 @@
    "name": "Head-to-Head",
    "type": "Common",
    "effect": "+30% damage when attacking from the front",
-   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "learnedBy": "[Samurai](db:classes/class-1101), Quest: [Skill of the Samurai](db:quests/quest-1118)",
    "points": 3,
    "mana": 250
   },
@@ -1077,7 +1077,7 @@
    "name": "Elemental Rise",
    "type": "Common",
    "effect": "+10% resistance to all elements except star",
-   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "learnedBy": "[Magic Knight](db:classes/class-1111), Quest: [Fair Square](db:quests/quest-1120)",
    "points": 2,
    "mana": 100
   },
@@ -1086,7 +1086,7 @@
    "name": "Mana Blade",
    "type": "Common",
    "effect": "Sword attacks add 4% of INT to attack power",
-   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "learnedBy": "[Magic Knight](db:classes/class-1111), Quest: [The Way of the Sword](db:quests/quest-1121)",
    "points": 2,
    "mana": 250
   },
@@ -1129,7 +1129,7 @@
    "name": "Psychokinesis",
    "type": "Common",
    "effect": "+1 lift range",
-   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121), Quest: [All About Me](db:quests/quest-1123)",
    "points": 1,
    "mana": 100
   },
@@ -1138,7 +1138,7 @@
    "name": "Shock Wave",
    "type": "Common",
    "effect": "Normal attacks knock targets back 1 panel",
-   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121), Quest: [Small Fry Slayer](db:quests/quest-1124)",
    "points": 2,
    "mana": 250
   },
@@ -1181,7 +1181,7 @@
    "name": "Zone Control",
    "type": "Common",
    "effect": "+10% accuracy per unit targeted by the attack",
-   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131), Quest: [Desire the Ultimate](db:quests/quest-1126)",
    "points": 4,
    "mana": 100
   },
@@ -1190,7 +1190,7 @@
    "name": "Three Laws",
    "type": "Common",
    "effect": "Its attacks never hit allies",
-   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131), Quest: [Strive for the Ultimate](db:quests/quest-1127)",
    "points": 3,
    "mana": 250
   },
@@ -1242,7 +1242,7 @@
    "name": "Defensive Line",
    "type": "Common",
    "effect": "+3% all weapon resistances per adjacent ally, max 20%",
-   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011), Quest: [Firework Fancy](db:quests/quest-1129), Quest: [Sardine Salt](db:quests/quest-1130)",
    "points": 2,
    "mana": 250
   },
@@ -1285,7 +1285,7 @@
    "name": "Happy Song",
    "type": "Common",
    "effect": "+30% EXP to all allies on the map",
-   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "learnedBy": "[Sea Angel](db:classes/class-2021), Quest: [Angel's Truth](db:quests/quest-1132), Quest: [Floating Forward](db:quests/quest-6504)",
    "points": 5,
    "mana": 100
   },
@@ -1294,7 +1294,7 @@
    "name": "Fortune Song",
    "type": "Common",
    "effect": "More Mana to all allies on the map",
-   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "learnedBy": "[Sea Angel](db:classes/class-2021), Quest: [Doubting Angels](db:quests/quest-1133)",
    "points": 5,
    "mana": 250
   },
@@ -1337,7 +1337,7 @@
    "name": "Poison Powder",
    "type": "Common",
    "effect": "50% chance to Poison on normal attacks",
-   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031), Quest: [Pest Control](db:quests/quest-1135), Quest: [Flying to New Heights](db:quests/quest-6505)",
    "points": 2,
    "mana": 100
   },
@@ -1346,7 +1346,7 @@
    "name": "Sleep Powder",
    "type": "Common",
    "effect": "50% chance to inflict Sleep on normal attacks",
-   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031), Quest: [Exterminator](db:quests/quest-1136)",
    "points": 2,
    "mana": 250
   },
@@ -1389,7 +1389,7 @@
    "name": "Plague Spewer",
    "type": "Common",
    "effect": "Attacks have +20% chance to inflict ailments and stat drops",
-   "learnedBy": "[Undead](db:classes/class-2041)",
+   "learnedBy": "[Undead](db:classes/class-2041), Quest: [King of the Undead](db:quests/quest-1138), Quest: [Becoming Stronger](db:quests/quest-7000)",
    "points": 2,
    "mana": 100
   },
@@ -1398,7 +1398,7 @@
    "name": "Poison Chance",
    "type": "Common",
    "effect": "+100% damage to poisoned units",
-   "learnedBy": "[Undead](db:classes/class-2041)",
+   "learnedBy": "[Undead](db:classes/class-2041), Quest: [Fight More](db:quests/quest-1139)",
    "points": 3,
    "mana": 250
   },
@@ -1441,7 +1441,7 @@
    "name": "Dragon's Hoard",
    "type": "Common",
    "effect": "+10% stats with an Emblem equipped",
-   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "learnedBy": "[Dragon](db:classes/class-2051), Quest: [Draconic Dressing-down](db:quests/quest-1141), Quest: [Becoming the Strongest](db:quests/quest-7001)",
    "points": 2,
    "mana": 100
   },
@@ -1450,7 +1450,7 @@
    "name": "Dragonscales",
    "type": "Common",
    "effect": "+100% defense power while HP is above 90%",
-   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "learnedBy": "[Dragon](db:classes/class-2051), Quest: [Scaled-Down](db:quests/quest-1142)",
    "points": 4,
    "mana": 250
   },
@@ -1493,7 +1493,7 @@
    "name": "Temptation",
    "type": "Common",
    "effect": "50% chance to Charm on normal attacks",
-   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061), Quest: [Succubi Supremacy](db:quests/quest-1144), Quest: [A Suitable Succubus](db:quests/quest-7002)",
    "points": 2,
    "mana": 100
   },
@@ -1502,7 +1502,7 @@
    "name": "Punishing Punisher",
    "type": "Common",
    "effect": "+100% damage to charmed units",
-   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061), Quest: [Trouncing Troublemakers](db:quests/quest-1145)",
    "points": 3,
    "mana": 250
   },
@@ -1545,7 +1545,7 @@
    "name": "Death Fang",
    "type": "Common",
    "effect": "More damage to paralyzed targets",
-   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "learnedBy": "[Horseman](db:classes/class-2071), Quest: [The Horsemen](db:quests/quest-1147), Quest: [In Pursuit of Truth](db:quests/quest-7003)",
    "points": 3,
    "mana": 100
   },
@@ -1554,7 +1554,7 @@
    "name": "Blood Insanity",
    "type": "Common",
    "effect": "+50% damage against units below 50% HP",
-   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "learnedBy": "[Horseman](db:classes/class-2071), Quest: [I'll Show You Fear](db:quests/quest-1148)",
    "points": 4,
    "mana": 250
   },
@@ -1597,7 +1597,7 @@
    "name": "Longhorn",
    "type": "Common",
    "effect": "30% chance of +100% damage on normal attacks",
-   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091), Quest: [Food Frenzy](db:quests/quest-1153), Quest: [Low Steaks, High Reward](db:quests/quest-7100)",
    "points": 2,
    "mana": 250
   },
@@ -1606,7 +1606,7 @@
    "name": "Petrifying Gaze",
    "type": "Common",
    "effect": "50% chance to Paralyze on normal attacks",
-   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091), Quest: [Buffet Bargain](db:quests/quest-1154)",
    "points": 2,
    "mana": 100
   },
@@ -1649,7 +1649,7 @@
    "name": "Herculean Pincers",
    "type": "Common",
    "effect": "Stats cannot fall below 95%",
-   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101), Quest: [Hot Pot For One](db:quests/quest-1156), Quest: [One Shell of a Crab](db:quests/quest-7101)",
    "points": 3,
    "mana": 100
   },
@@ -1658,7 +1658,7 @@
    "name": "Crabwalk",
    "type": "Common",
    "effect": "30% chance to evade attacks from the front",
-   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101), Quest: [Hot Pot, Round 2](db:quests/quest-1157)",
    "points": 2,
    "mana": 250
   },
@@ -1973,7 +1973,7 @@
    "id": "evility-249",
    "name": "Balanced Dieter",
    "type": "Innocent",
-   "effect": "All elemental and weapon resistances become NaN",
+   "effect": "All elemental and weapon resistances become 0",
    "learnedBy": "Unique Innocent"
   },
   {
@@ -2051,6 +2051,7 @@
    "name": "Poison Vaccine",
    "type": "Common",
    "effect": "Immune to Poison",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 200
   },
@@ -2059,6 +2060,7 @@
    "name": "Paralysis Vaccine",
    "type": "Common",
    "effect": "Immune to Paralysis",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 200
   },
@@ -2067,6 +2069,7 @@
    "name": "Sleep Vaccine",
    "type": "Common",
    "effect": "Immune to Sleep",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 200
   },
@@ -2075,6 +2078,7 @@
    "name": "Weaken Vaccine",
    "type": "Common",
    "effect": "Immune to Weaken",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 200
   },
@@ -2083,6 +2087,7 @@
    "name": "Forget Vaccine",
    "type": "Common",
    "effect": "Immune to Amnesia",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 200
   },
@@ -2091,6 +2096,7 @@
    "name": "Charm Vaccine",
    "type": "Common",
    "effect": "Immune to Charm",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 200
   },
@@ -2099,6 +2105,7 @@
    "name": "Vaccine",
    "type": "Common",
    "effect": "-50% chance of being afflicted with ailments",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 1000
   },
@@ -2107,6 +2114,7 @@
    "name": "Fire Body",
    "type": "Common",
    "effect": "+25% fire resistance",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 2000
   },
@@ -2115,6 +2123,7 @@
    "name": "Windy Body",
    "type": "Common",
    "effect": "+25% wind resistance",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 2000
   },
@@ -2123,6 +2132,7 @@
    "name": "Cool Body",
    "type": "Common",
    "effect": "+25% water resistance",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 2000
   },
@@ -2131,6 +2141,7 @@
    "name": "Kill with Fire",
    "type": "Common",
    "effect": "-15% fire resistance for other units on the map",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 5,
    "mana": 5000
   },
@@ -2139,6 +2150,7 @@
    "name": "Kill with Wind",
    "type": "Common",
    "effect": "-15% wind resistance for other units on the map",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 5,
    "mana": 5000
   },
@@ -2147,6 +2159,7 @@
    "name": "Kill with Water",
    "type": "Common",
    "effect": "Everyone else on the map loses 15% water resistance",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 5,
    "mana": 5000
   },
@@ -2155,6 +2168,7 @@
    "name": "Fire Management",
    "type": "Common",
    "effect": "Nullifies fire damage",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 6,
    "mana": 10000
   },
@@ -2163,6 +2177,7 @@
    "name": "Wind Management",
    "type": "Common",
    "effect": "Nullifies wind damage",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 6,
    "mana": 10000
   },
@@ -2171,6 +2186,7 @@
    "name": "Water Management",
    "type": "Common",
    "effect": "Nullifies water damage",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 6,
    "mana": 10000
   },
@@ -2179,6 +2195,7 @@
    "name": "Fire Blessing",
    "type": "Common",
    "effect": "+10% fire element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2187,6 +2204,7 @@
    "name": "Flame Blessing",
    "type": "Common",
    "effect": "+20% fire element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 10000
   },
@@ -2195,6 +2213,7 @@
    "name": "Lava Blessing",
    "type": "Common",
    "effect": "+30% fire element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 3,
    "mana": 20000
   },
@@ -2203,6 +2222,7 @@
    "name": "Scorching Blessing",
    "type": "Common",
    "effect": "+40% fire element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 4,
    "mana": 50000
   },
@@ -2211,6 +2231,7 @@
    "name": "Cold Blessing",
    "type": "Common",
    "effect": "+10% water element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2219,6 +2240,7 @@
    "name": "Snow Blessing",
    "type": "Common",
    "effect": "+20% water element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 10000
   },
@@ -2227,6 +2249,7 @@
    "name": "Blizzard Blessing",
    "type": "Common",
    "effect": "+30% water element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 3,
    "mana": 20000
   },
@@ -2235,6 +2258,7 @@
    "name": "Icic-Hell Blessing",
    "type": "Common",
    "effect": "+40% water element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 4,
    "mana": 50000
   },
@@ -2243,6 +2267,7 @@
    "name": "Wind Blessing",
    "type": "Common",
    "effect": "+10% wind element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2251,6 +2276,7 @@
    "name": "Gale Blessing",
    "type": "Common",
    "effect": "+20% wind element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 10000
   },
@@ -2259,6 +2285,7 @@
    "name": "Storm Blessing",
    "type": "Common",
    "effect": "+30% wind element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 3,
    "mana": 20000
   },
@@ -2267,6 +2294,7 @@
    "name": "Hurricane Blessing",
    "type": "Common",
    "effect": "+40% wind element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 4,
    "mana": 50000
   },
@@ -2275,6 +2303,7 @@
    "name": "Star Blessing",
    "type": "Common",
    "effect": "+10% star element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2283,6 +2312,7 @@
    "name": "Meteor Blessing",
    "type": "Common",
    "effect": "+20% star element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 10000
   },
@@ -2291,6 +2321,7 @@
    "name": "Comet Blessing",
    "type": "Common",
    "effect": "+30% star element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 3,
    "mana": 20000
   },
@@ -2299,6 +2330,7 @@
    "name": "Stellar Blessing",
    "type": "Common",
    "effect": "+40% star element damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 4,
    "mana": 50000
   },
@@ -2307,6 +2339,7 @@
    "name": "Power Shot",
    "type": "Common",
    "effect": "+10% attack power on normal attacks",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2315,6 +2348,7 @@
    "name": "Piercing Shot",
    "type": "Common",
    "effect": "Normal attacks hit everything on the way to the target",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2323,6 +2357,7 @@
    "name": "Mana Scarcity",
    "type": "Common",
    "effect": "Less Mana earned, more attack",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2331,6 +2366,7 @@
    "name": "Opportunist",
    "type": "Common",
    "effect": "+20% damage on turns divisible by 2",
+   "learnedBy": "Quest: [Apprentice Milestone](db:quests/quest-1161), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2339,6 +2375,7 @@
    "name": "Power Booster",
    "type": "Common",
    "effect": "+15% Unique Skill damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2347,6 +2384,7 @@
    "name": "Magic Booster",
    "type": "Common",
    "effect": "+15% spell damage",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2355,6 +2393,7 @@
    "name": "Ambush",
    "type": "Common",
    "effect": "+20% attack power on the turn dispatched",
+   "learnedBy": "Quest: [Full-Fledged Demon Quest](db:quests/quest-1159), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2363,6 +2402,7 @@
    "name": "No Critical",
    "type": "Common",
    "effect": "+10% attack power, but no critical hits",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2371,6 +2411,7 @@
    "name": "Gambler",
    "type": "Common",
    "effect": "+100% critical damage, but 50% chance of 0 damage",
+   "learnedBy": "Quest: [Epic Epicurean](db:quests/quest-7205), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2379,6 +2420,7 @@
    "name": "Bad Trip",
    "type": "Common",
    "effect": "10% chance to inflict Poison, Sleep and Paralysis on normal attacks",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 5000
   },
@@ -2387,6 +2429,7 @@
    "name": "Unstable Power",
    "type": "Common",
    "effect": "+50% stats, then -20% stats every turn",
+   "learnedBy": "Quest: [No Babies Allowed](db:quests/quest-1160), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2395,6 +2438,7 @@
    "name": "Convert Force",
    "type": "Common",
    "effect": "All elemental resistances to -50%, +25% stats",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2403,6 +2447,7 @@
    "name": "Power of Bowls",
    "type": "Common",
    "effect": "+5% stats per remaining Evility cost",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2411,6 +2456,7 @@
    "name": "Counter Contemptor",
    "type": "Common",
    "effect": "Never counter-attacks, +1% stats",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 5000
   },
@@ -2419,6 +2465,7 @@
    "name": "Red Power",
    "type": "Common",
    "effect": "+20% stats on a red Geo Panel",
+   "learnedBy": "Quest: [Ruby Impulse](db:quests/quest-1162), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2427,6 +2474,7 @@
    "name": "Blue Power",
    "type": "Common",
    "effect": "+20% stats on a blue Geo Panel",
+   "learnedBy": "Quest: [Azure Potential](db:quests/quest-1163), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2435,6 +2483,7 @@
    "name": "Yellow Power",
    "type": "Common",
    "effect": "+20% stats on a yellow Geo Panel",
+   "learnedBy": "Quest: [Golden Stress](db:quests/quest-1164), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2443,6 +2492,7 @@
    "name": "Green Power",
    "type": "Common",
    "effect": "+20% stats on a green Geo Panel",
+   "learnedBy": "Quest: [Verdant Strength](db:quests/quest-1165), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2451,6 +2501,7 @@
    "name": "Purple Power",
    "type": "Common",
    "effect": "+20% stats on a purple Geo Panel",
+   "learnedBy": "Quest: [Amethyst Energy](db:quests/quest-1166), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2459,6 +2510,7 @@
    "name": "Aqua Power",
    "type": "Common",
    "effect": "+20% stats on an aqua Geo Panel",
+   "learnedBy": "Quest: [Cyan Will](db:quests/quest-1167), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2467,6 +2519,7 @@
    "name": "Taste of Victory",
    "type": "Common",
    "effect": "+1% stats per prior clear of the current stage, max 100%",
+   "learnedBy": "Quest: [Stage Run Speedster](db:quests/quest-6105), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2475,6 +2528,7 @@
    "name": "Magic Bias",
    "type": "Common",
    "effect": "-50% Max HP, +100% Max SP",
+   "learnedBy": "Quest: [Special Skill Search](db:quests/quest-3101), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2483,6 +2537,7 @@
    "name": "Revitalizing Power",
    "type": "Common",
    "effect": "+25% effect from healing Specials on self",
+   "learnedBy": "One Time Bonus: [5-1](db:stages/stage-501), Skill Shop, any unit",
    "points": 1,
    "mana": 5000
   },
@@ -2491,6 +2546,7 @@
    "name": "Improved Recovery",
    "type": "Common",
    "effect": "+50% effect from healing Specials on self",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2499,6 +2555,7 @@
    "name": "Medical Expertise",
    "type": "Common",
    "effect": "+100% effect from healing Specials on self",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 3,
    "mana": 5000
   },
@@ -2507,6 +2564,7 @@
    "name": "Treatment Testing",
    "type": "Common",
    "effect": "+200% effect from healing Specials on self",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 4,
    "mana": 5000
   },
@@ -2515,6 +2573,7 @@
    "name": "Too Flat to Hit",
    "type": "Common",
    "effect": "+10% evasion if the unit is a flat-chested female",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 5000
   },
@@ -2523,6 +2582,7 @@
    "name": "Eagle Eye",
    "type": "Common",
    "effect": "+10% accuracy",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2531,6 +2591,7 @@
    "name": "Safety",
    "type": "Common",
    "effect": "Attacks received are never critical",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 3,
    "mana": 5000
   },
@@ -2539,6 +2600,7 @@
    "name": "Enemy Lure",
    "type": "Common",
    "effect": "Enemies are more likely to target this unit",
+   "learnedBy": "Quest: [Special Skill Check](db:quests/quest-3102), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 3,
    "mana": 5000
   },
@@ -2547,6 +2609,7 @@
    "name": "Assassin's Soul",
    "type": "Common",
    "effect": "Ignores the target's evasion Evilities",
+   "learnedBy": "One Time Bonus: [Rakshasa II](db:stages/stage-11202), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2555,6 +2618,7 @@
    "name": "Handicap",
    "type": "Common",
    "effect": "Lower-level targets survive with 1 HP",
+   "learnedBy": "Quest: [Special Skill-grimage](db:quests/quest-3200), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2563,6 +2627,7 @@
    "name": "Magical Mini Craft",
    "type": "Common",
    "effect": "Slightly lower stats, but it flies",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 5000
   },
@@ -2570,7 +2635,8 @@
    "id": "evility-325",
    "name": "Normal Soul",
    "type": "Common",
-   "effect": "All elemental and weapon resistances become NaN",
+   "effect": "All elemental and weapon resistances become 0",
+   "learnedBy": "One Time Bonus: [Rakshasa I](db:stages/stage-11201), Super Reincarnation (random)",
    "points": 2,
    "mana": 5000
   },
@@ -2579,6 +2645,7 @@
    "name": "Geo Heal",
    "type": "Common",
    "effect": "Reverses damage from Geo Effects and Geo Chains",
+   "learnedBy": "Quest: [Innocent Rustle-Up](db:quests/quest-7103), Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 3,
    "mana": 5000
   },
@@ -2587,6 +2654,7 @@
    "name": "Stalker Style",
    "type": "Common",
    "effect": "Lucky Board movement becomes 1",
+   "learnedBy": "One Time Bonus: [12-5](db:stages/stage-2205), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2595,6 +2663,7 @@
    "name": "Auto Recovery",
    "type": "Common",
    "effect": "5% HP back every turn",
+   "learnedBy": "One Time Bonus: [Carnage II](db:stages/stage-11102), Quest: [Item World Expedition](db:quests/quest-8436), Super Reincarnation (random)",
    "points": 2,
    "mana": 5000
   },
@@ -2603,6 +2672,7 @@
    "name": "Gourmet",
    "type": "Common",
    "effect": "+100% effect from recovery items used on this unit",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2611,6 +2681,7 @@
    "name": "Hidden Blessing",
    "type": "Common",
    "effect": "Recover 10% HP when attacked from behind",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2619,6 +2690,7 @@
    "name": "Treasure Hunter",
    "type": "Common",
    "effect": "Can move again after breaking a treasure chest",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2627,6 +2699,7 @@
    "name": "Bonus Boost",
    "type": "Common",
    "effect": "+10% Bonus Gauge gain",
+   "learnedBy": "One Time Bonus: [12-4](db:stages/stage-2204), Quest: [Innocent Roundup](db:quests/quest-7102), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2635,6 +2708,7 @@
    "name": "Image Change",
    "type": "Common",
    "effect": "Swaps HP with SP and ATK with INT",
+   "learnedBy": "One Time Bonus: [Carnage I](db:stages/stage-11101), Super Reincarnation (random)",
    "points": 2,
    "mana": 5000
   },
@@ -2643,6 +2717,7 @@
    "name": "Seal of Betrayal",
    "type": "Common",
    "effect": "Deathblows ally units",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2651,6 +2726,7 @@
    "name": "Counter Knowledge",
    "type": "Common",
    "effect": "+1 counterattack",
+   "learnedBy": "Quest: [Take 'Em Down!](db:quests/quest-7311), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -2659,6 +2735,7 @@
    "name": "Tough Guy",
    "type": "Common",
    "effect": "+10% HP growth rate",
+   "learnedBy": "Quest: [Musclemania](db:quests/quest-1027), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2667,6 +2744,7 @@
    "name": "Extreme Tough Guy",
    "type": "Common",
    "effect": "+20% HP growth rate",
+   "learnedBy": "Quest: [Miss Muscle](db:quests/quest-1028), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2675,6 +2753,7 @@
    "name": "Intense Tough Guy",
    "type": "Common",
    "effect": "+40% HP growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 1](db:stages/stage-3101), Quest: [World-Class Muscle](db:quests/quest-1029), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2683,6 +2762,7 @@
    "name": "Super Tough Guy",
    "type": "Common",
    "effect": "+80% HP growth rate",
+   "learnedBy": "Quest: [Muscle Star](db:quests/quest-1030), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2691,6 +2771,7 @@
    "name": "Ultimate Tough Guy",
    "type": "Common",
    "effect": "+100% HP growth rate",
+   "learnedBy": "Quest: [Muscle Master](db:quests/quest-1031), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2699,6 +2780,7 @@
    "name": "Hyper Guy",
    "type": "Common",
    "effect": "+10% SP growth rate",
+   "learnedBy": "Quest: [Meaning of the Moon](db:quests/quest-1007), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2707,6 +2789,7 @@
    "name": "Extreme Hyper Guy",
    "type": "Common",
    "effect": "+20% SP growth rate",
+   "learnedBy": "Quest: [I Wanna Be Number One!](db:quests/quest-1008), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2715,6 +2798,7 @@
    "name": "Intense Hyper Guy",
    "type": "Common",
    "effect": "+40% SP growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 2](db:stages/stage-3102), Quest: [By the Power Vested in Me](db:quests/quest-1009), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2723,6 +2807,7 @@
    "name": "Super Hyper Guy",
    "type": "Common",
    "effect": "+80% SP growth rate",
+   "learnedBy": "Quest: [Orb of Chaos](db:quests/quest-1010), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2731,6 +2816,7 @@
    "name": "Ultimate Hyper Guy",
    "type": "Common",
    "effect": "+100% SP growth rate",
+   "learnedBy": "Quest: [Orblingual](db:quests/quest-1011), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2739,6 +2825,7 @@
    "name": "Mean Guy",
    "type": "Common",
    "effect": "+10% ATK growth rate",
+   "learnedBy": "Quest: [Come On Strong](db:quests/quest-1168), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2747,6 +2834,7 @@
    "name": "Extreme Mean Guy",
    "type": "Common",
    "effect": "+20% ATK growth rate",
+   "learnedBy": "Quest: [Come On Stronger](db:quests/quest-1169), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2755,6 +2843,7 @@
    "name": "Intense Mean Guy",
    "type": "Common",
    "effect": "+40% ATK growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 3](db:stages/stage-3103), Quest: [Come On Strongest](db:quests/quest-1170), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2763,6 +2852,7 @@
    "name": "Super Mean Guy",
    "type": "Common",
    "effect": "+80% ATK growth rate",
+   "learnedBy": "Quest: [Come On Superstrongest](db:quests/quest-1171), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2771,6 +2861,7 @@
    "name": "Ultimate Mean Guy",
    "type": "Common",
    "effect": "+100% ATK growth rate",
+   "learnedBy": "Quest: [Come On Uberstrongest](db:quests/quest-1172), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2779,6 +2870,7 @@
    "name": "Dense Guy",
    "type": "Common",
    "effect": "+10% DEF growth rate",
+   "learnedBy": "Quest: [Die Hard](db:quests/quest-1173), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2787,6 +2879,7 @@
    "name": "Extreme Dense Guy",
    "type": "Common",
    "effect": "+20% DEF growth rate",
+   "learnedBy": "Quest: [Die Harder](db:quests/quest-1174), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2795,6 +2888,7 @@
    "name": "Intense Dense Guy",
    "type": "Common",
    "effect": "+40% DEF growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 4](db:stages/stage-3104), Quest: [Hard to Please](db:quests/quest-1175), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2803,6 +2897,7 @@
    "name": "Super Dense Guy",
    "type": "Common",
    "effect": "+80% DEF growth rate",
+   "learnedBy": "Quest: [Duel to the DEF](db:quests/quest-1176), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2811,6 +2906,7 @@
    "name": "Ultimate Dense Guy",
    "type": "Common",
    "effect": "+100% DEF growth rate",
+   "learnedBy": "Quest: [You Are Number One!](db:quests/quest-1177), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2819,6 +2915,7 @@
    "name": "Smart Guy",
    "type": "Common",
    "effect": "+10% INT growth rate",
+   "learnedBy": "Quest: [Study Buddy Wanted!](db:quests/quest-1178), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2827,6 +2924,7 @@
    "name": "Extreme Smart Guy",
    "type": "Common",
    "effect": "+20% INT growth rate",
+   "learnedBy": "Quest: [Study Buddy (Still) Wanted!](db:quests/quest-1179), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2835,6 +2933,7 @@
    "name": "Intense Smart Guy",
    "type": "Common",
    "effect": "+40% INT growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 5](db:stages/stage-3105), Quest: [Group Study Session!](db:quests/quest-1180), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2843,6 +2942,7 @@
    "name": "Super Smart Guy",
    "type": "Common",
    "effect": "+80% INT growth rate",
+   "learnedBy": "Quest: [Just A Bit More](db:quests/quest-1181), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2851,6 +2951,7 @@
    "name": "Ultimate Smart Guy",
    "type": "Common",
    "effect": "+100% INT growth rate",
+   "learnedBy": "Quest: [Study Buddies Forever?](db:quests/quest-1182), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2859,6 +2960,7 @@
    "name": "Wise Guy",
    "type": "Common",
    "effect": "+10% RES growth rate",
+   "learnedBy": "Quest: [Lay it on Thick](db:quests/quest-1183), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2867,6 +2969,7 @@
    "name": "Extreme Wise Guy",
    "type": "Common",
    "effect": "+20% RES growth rate",
+   "learnedBy": "Quest: [What is RES?](db:quests/quest-1184), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2875,6 +2978,7 @@
    "name": "Intense Wise Guy",
    "type": "Common",
    "effect": "+40% RES growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 6](db:stages/stage-3106), Quest: [RES and Magic Defense](db:quests/quest-1185), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2883,6 +2987,7 @@
    "name": "Super Wise Guy",
    "type": "Common",
    "effect": "+80% RES growth rate",
+   "learnedBy": "Quest: [Made For Each Other](db:quests/quest-1186), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2891,6 +2996,7 @@
    "name": "Ultimate Wise Guy",
    "type": "Common",
    "effect": "+100% RES growth rate",
+   "learnedBy": "Quest: [Falling Head Over Heels](db:quests/quest-1187), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2899,6 +3005,7 @@
    "name": "Agile Guy",
    "type": "Common",
    "effect": "+10% HIT growth rate",
+   "learnedBy": "Quest: [Seeking a Successor](db:quests/quest-1188), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2907,6 +3014,7 @@
    "name": "Extreme Agile Guy",
    "type": "Common",
    "effect": "+20% HIT growth rate",
+   "learnedBy": "Quest: [What is HIT?](db:quests/quest-1189), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2915,6 +3023,7 @@
    "name": "Intense Agile Guy",
    "type": "Common",
    "effect": "+40% HIT growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 7](db:stages/stage-3107), Quest: [HIT Your Stride](db:quests/quest-1190), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2923,6 +3032,7 @@
    "name": "Super Agile Guy",
    "type": "Common",
    "effect": "+80% HIT growth rate",
+   "learnedBy": "Quest: [HIT the Big Time](db:quests/quest-1191), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2931,6 +3041,7 @@
    "name": "Ultimate Agile Guy",
    "type": "Common",
    "effect": "+100% HIT growth rate",
+   "learnedBy": "Quest: [The Final Exam](db:quests/quest-1192), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2939,6 +3050,7 @@
    "name": "Fast Guy",
    "type": "Common",
    "effect": "+10% SPD growth rate",
+   "learnedBy": "Quest: [SPD Demon](db:quests/quest-1193), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2947,6 +3059,7 @@
    "name": "Extreme Fast Guy",
    "type": "Common",
    "effect": "+20% SPD growth rate",
+   "learnedBy": "Quest: [SPD Racing](db:quests/quest-1194), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2955,6 +3068,7 @@
    "name": "Intense Fast Guy",
    "type": "Common",
    "effect": "+40% SPD growth rate",
+   "learnedBy": "One Time Bonus: [postlude stage 8](db:stages/stage-3108), Quest: [Up to SPD](db:quests/quest-1195), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -2963,6 +3077,7 @@
    "name": "Super Fast Guy",
    "type": "Common",
    "effect": "+80% SPD growth rate",
+   "learnedBy": "Quest: [Need for SPD](db:quests/quest-1196), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -2971,6 +3086,7 @@
    "name": "Ultimate Fast Guy",
    "type": "Common",
    "effect": "+100% SPD growth rate",
+   "learnedBy": "Quest: [SPD Up Showdown](db:quests/quest-1197), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -2979,6 +3095,7 @@
    "name": "Study Lover",
    "type": "Common",
    "effect": "+10% EXP",
+   "learnedBy": "Quest: [Completely in the Dark](db:quests/quest-1017), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -2987,6 +3104,7 @@
    "name": "Study Whiz",
    "type": "Common",
    "effect": "+20% EXP",
+   "learnedBy": "Quest: [Prism-Colored Glasses](db:quests/quest-1018), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -2995,6 +3113,7 @@
    "name": "Study Nerd",
    "type": "Common",
    "effect": "+40% EXP",
+   "learnedBy": "Quest: [Future Sight](db:quests/quest-1019), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3003,6 +3122,7 @@
    "name": "Study Maniac",
    "type": "Common",
    "effect": "+80% EXP",
+   "learnedBy": "One Time Bonus: [Carnage V](db:stages/stage-11105), Quest: [Gazing Upon Destiny](db:quests/quest-1020), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3011,6 +3131,7 @@
    "name": "Genius Studier",
    "type": "Common",
    "effect": "+100% EXP",
+   "learnedBy": "One Time Bonus: [Rakshasa V](db:stages/stage-11205), Quest: [Potential Convert](db:quests/quest-1021), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -3019,6 +3140,7 @@
    "name": "Overlord Training",
    "type": "Common",
    "effect": "-50% stats, +50% EXP",
+   "learnedBy": "Quest: [The Good Life](db:quests/quest-1041), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3027,6 +3149,7 @@
    "name": "Precocious Secret",
    "type": "Common",
    "effect": "+20% EXP below Lv 1,000",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 5000
   },
@@ -3035,6 +3158,7 @@
    "name": "Mana Lover",
    "type": "Common",
    "effect": "+50% Mana gain",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3043,6 +3167,7 @@
    "name": "Mana Maniac",
    "type": "Common",
    "effect": "+100% Mana gain",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3051,6 +3176,7 @@
    "name": "Mana Collector",
    "type": "Common",
    "effect": "+200% Mana gain",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3059,6 +3185,7 @@
    "name": "Pro Mana Collector",
    "type": "Common",
    "effect": "+300% Mana gain",
+   "learnedBy": "One Time Bonus: [Carnage IV](db:stages/stage-11104), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3067,6 +3194,7 @@
    "name": "Mana Master",
    "type": "Common",
    "effect": "+500% Mana gain",
+   "learnedBy": "One Time Bonus: [Rakshasa IV](db:stages/stage-11204), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -3075,6 +3203,7 @@
    "name": "Workshop Intern",
    "type": "Common",
    "effect": "+10% Class Proficiency gain",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3083,6 +3212,7 @@
    "name": "Career Trainee",
    "type": "Common",
    "effect": "+20% Class Proficiency gain",
+   "learnedBy": "Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3091,6 +3221,7 @@
    "name": "Class Changer",
    "type": "Common",
    "effect": "+40% Class Proficiency gain",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3099,6 +3230,7 @@
    "name": "Pro Class Changer",
    "type": "Common",
    "effect": "+80% Class Proficiency gain",
+   "learnedBy": "One Time Bonus: [Carnage III](db:stages/stage-11103), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3107,6 +3239,7 @@
    "name": "Career Master",
    "type": "Common",
    "effect": "+100% Class Proficiency gain",
+   "learnedBy": "One Time Bonus: [Rakshasa III](db:stages/stage-11203), Super Reincarnation (random)",
    "points": 5,
    "mana": 5000
   },
@@ -3115,6 +3248,7 @@
    "name": "Fist Tutor",
    "type": "Common",
    "effect": "Fist Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [Fist and Foremost](db:quests/quest-1198), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3123,6 +3257,7 @@
    "name": "Fist Coach",
    "type": "Common",
    "effect": "Fist Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [The Second Step](db:quests/quest-1199), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3131,6 +3266,7 @@
    "name": "Fist Master",
    "type": "Common",
    "effect": "Fist Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Fist Pumping](db:quests/quest-1200), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3139,6 +3275,7 @@
    "name": "Fist Guru",
    "type": "Common",
    "effect": "Fist Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [Fist Raised High](db:quests/quest-1201), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3147,6 +3284,7 @@
    "name": "Sword Tutor",
    "type": "Common",
    "effect": "Sword Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [To Aspiring Swordwielders](db:quests/quest-1203), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3155,6 +3293,7 @@
    "name": "Sword Coach",
    "type": "Common",
    "effect": "Sword Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [To the Next Level](db:quests/quest-2000), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3163,6 +3302,7 @@
    "name": "Sword Master",
    "type": "Common",
    "effect": "Sword Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [To a New Dimension](db:quests/quest-2001), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3171,6 +3311,7 @@
    "name": "Sword Guru",
    "type": "Common",
    "effect": "Sword Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [To Those Who Fight](db:quests/quest-2002), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3179,6 +3320,7 @@
    "name": "Spear Tutor",
    "type": "Common",
    "effect": "Spear Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [Spear Wielders Wanted](db:quests/quest-2004), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3187,6 +3329,7 @@
    "name": "Spear Coach",
    "type": "Common",
    "effect": "Spear Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [Shaking Spears](db:quests/quest-2005), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3195,6 +3338,7 @@
    "name": "Spear Master",
    "type": "Common",
    "effect": "Spear Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Spear-it Spirit](db:quests/quest-2006), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3203,6 +3347,7 @@
    "name": "Spear Guru",
    "type": "Common",
    "effect": "Spear Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [The Way of the Spear](db:quests/quest-2007), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3211,6 +3356,7 @@
    "name": "Bow Tutor",
    "type": "Common",
    "effect": "Bow Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [Archers, Assemble!](db:quests/quest-2009), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3219,6 +3365,7 @@
    "name": "Bow Coach",
    "type": "Common",
    "effect": "Bow Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [The Best Part About Bows](db:quests/quest-2100), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3227,6 +3374,7 @@
    "name": "Bow Master",
    "type": "Common",
    "effect": "Bow Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Always Adapt](db:quests/quest-2101), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3235,6 +3383,7 @@
    "name": "Bow Guru",
    "type": "Common",
    "effect": "Bow Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [Long Way to Go](db:quests/quest-2102), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3243,6 +3392,7 @@
    "name": "Gun Tutor",
    "type": "Common",
    "effect": "Gun Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [Ready? Draw!](db:quests/quest-2201), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3251,6 +3401,7 @@
    "name": "Gun Coach",
    "type": "Common",
    "effect": "Gun Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [Gushing 'Bout Guns](db:quests/quest-2202), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3259,6 +3410,7 @@
    "name": "Gun Master",
    "type": "Common",
    "effect": "Gun Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Two of a Kind](db:quests/quest-2203), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3267,6 +3419,7 @@
    "name": "Gun Guru",
    "type": "Common",
    "effect": "Gun Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [Not Long Now...](db:quests/quest-2204), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3275,6 +3428,7 @@
    "name": "Staff Tutor",
    "type": "Common",
    "effect": "Staff Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [Staffing Issues](db:quests/quest-2211), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3283,6 +3437,7 @@
    "name": "Staff Coach",
    "type": "Common",
    "effect": "Staff Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [Sticking Together](db:quests/quest-2212), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3291,6 +3446,7 @@
    "name": "Staff Master",
    "type": "Common",
    "effect": "Staff Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Raising the Staves](db:quests/quest-2213), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3299,6 +3455,7 @@
    "name": "Staff Guru",
    "type": "Common",
    "effect": "Staff Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [Magic IS Interesting](db:quests/quest-2214), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3307,6 +3464,7 @@
    "name": "Axe Tutor",
    "type": "Common",
    "effect": "Axe Weapon Mastery grade becomes C",
+   "learnedBy": "Quest: [Wannabe Warrior Training](db:quests/quest-2206), Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3315,6 +3473,7 @@
    "name": "Axe Coach",
    "type": "Common",
    "effect": "Axe Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [Novice Warrior Training](db:quests/quest-2207), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3323,6 +3482,7 @@
    "name": "Axe Master",
    "type": "Common",
    "effect": "Axe Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Standard Warrior Training](db:quests/quest-2208), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3331,6 +3491,7 @@
    "name": "Axe Guru",
    "type": "Common",
    "effect": "Axe Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [Expert Warrior Training](db:quests/quest-2209), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3339,6 +3500,7 @@
    "name": "Armor Coach",
    "type": "Common",
    "effect": "Armor Weapon Mastery grade becomes B",
+   "learnedBy": "Quest: [Know Your Limitations](db:quests/quest-2302), Skill Shop, any unit, after the Lv 5,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3347,6 +3509,7 @@
    "name": "Armor Master",
    "type": "Common",
    "effect": "Armor Weapon Mastery grade becomes A",
+   "learnedBy": "Quest: [Endless Possibilities](db:quests/quest-2303), Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3355,6 +3518,7 @@
    "name": "Armor Guru",
    "type": "Common",
    "effect": "Armor Weapon Mastery grade becomes S",
+   "learnedBy": "Quest: [Armor IS a Weapon](db:quests/quest-2304), Super Reincarnation (random)",
    "points": 4,
    "mana": 5000
   },
@@ -3363,6 +3527,7 @@
    "name": "Archeologist",
    "type": "Common",
    "effect": "Rare items are easier to find when researching Item Worlds",
+   "learnedBy": "Quest: [Item World Research](db:quests/quest-8434), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3371,6 +3536,7 @@
    "name": "Invader",
    "type": "Common",
    "effect": "+50% stats when researching Item Worlds",
+   "learnedBy": "Quest: [Item World Inquiry](db:quests/quest-8435), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3379,6 +3545,7 @@
    "name": "Number Padding",
    "type": "Common",
    "effect": "Defeating a quest target counts 1 extra",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3387,6 +3554,7 @@
    "name": "Gender Bender",
    "type": "Common",
    "effect": "Counts as the other gender",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3395,6 +3563,7 @@
    "name": "Super Jump",
    "type": "Common",
    "effect": "Higher jump when controlling this unit in the Base",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 5000
   },
@@ -3403,6 +3572,7 @@
    "name": "Board Killer",
    "type": "Common",
    "effect": "+50% attack power against Lucky Boards",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3411,6 +3581,7 @@
    "name": "Gum Eater",
    "type": "Common",
    "effect": "+10000% Mint Gum recovery; it won't turn into ABC Gum",
+   "learnedBy": "Skill Shop, any unit",
    "points": 1,
    "mana": 5000
   },
@@ -3419,6 +3590,7 @@
    "name": "Damage Reward",
    "type": "Common",
    "effect": "Earns HL from damage dealt",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 3,
    "mana": 5000
   },
@@ -3427,6 +3599,7 @@
    "name": "Life Insurance",
    "type": "Common",
    "effect": "Gain HL when defeated",
+   "learnedBy": "Quest: [Feel Like a Million HL](db:quests/quest-3211), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3435,6 +3608,7 @@
    "name": "Alter Sound System",
    "type": "Common",
    "effect": "System sounds use this unit's voice while you control them in the Base",
+   "learnedBy": "Quest: [Finding Your Colors](db:quests/quest-3300), Skill Shop, any unit",
    "points": 1,
    "mana": 5000
   },
@@ -3443,6 +3617,7 @@
    "name": "Unity",
    "type": "Common",
    "effect": "Team attack rate becomes 100%",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 2,
    "mana": 5000
   },
@@ -3451,6 +3626,7 @@
    "name": "Aggression",
    "type": "Common",
    "effect": "+75% attack power on normal attacks",
+   "learnedBy": "Skill Shop, any unit, after the Lv 1,000 D-Merit",
    "points": 3,
    "mana": 5000
   },
@@ -3459,6 +3635,7 @@
    "name": "Warrior Killer",
    "type": "Common",
    "effect": "+50% damage against Warriors",
+   "learnedBy": "Quest: [Test of Strength](db:quests/quest-1092), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3467,6 +3644,7 @@
    "name": "Martial Nemesis",
    "type": "Common",
    "effect": "+50% damage against Martial Artists",
+   "learnedBy": "Quest: [Fists Vs. Weapons](db:quests/quest-1095), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3475,6 +3653,7 @@
    "name": "Temple Burner",
    "type": "Common",
    "effect": "+50% damage against Clergies",
+   "learnedBy": "Quest: [Beware of Clergy](db:quests/quest-1098), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3483,6 +3662,7 @@
    "name": "Witch Hunter",
    "type": "Common",
    "effect": "+50% damage against Witches",
+   "learnedBy": "Quest: [Mystery Magic](db:quests/quest-1101), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3491,6 +3671,7 @@
    "name": "Private Detective",
    "type": "Common",
    "effect": "+50% damage against Thieves",
+   "learnedBy": "Quest: [Thief Hunt](db:quests/quest-1104), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3499,6 +3680,7 @@
    "name": "Arch-Enemy",
    "type": "Common",
    "effect": "+50% damage against Archers",
+   "learnedBy": "Quest: [The Distance Between Us](db:quests/quest-1107), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3507,6 +3689,7 @@
    "name": "Deputy Sheriff",
    "type": "Common",
    "effect": "+50% damage against Gunners",
+   "learnedBy": "Quest: [Quality Control](db:quests/quest-1110), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3515,6 +3698,7 @@
    "name": "Counterninja",
    "type": "Common",
    "effect": "+50% damage against Ninjas",
+   "learnedBy": "Quest: [Rebel-B-Gone](db:quests/quest-1113), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3523,6 +3707,7 @@
    "name": "Knight Vanquisher",
    "type": "Common",
    "effect": "+50% damage against Armor Knights",
+   "learnedBy": "Quest: [Strong Two](db:quests/quest-1116), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3531,6 +3716,7 @@
    "name": "Samurai Subduer",
    "type": "Common",
    "effect": "+50% damage against Samurai",
+   "learnedBy": "Quest: [Alright! Time for War!](db:quests/quest-1119), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3539,6 +3725,7 @@
    "name": "Magic Sword Sealer",
    "type": "Common",
    "effect": "+50% damage against Magic Knights",
+   "learnedBy": "Quest: [Sword Heresy](db:quests/quest-1122), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3547,6 +3734,7 @@
    "name": "Illusion Breaker",
    "type": "Common",
    "effect": "+50% damage against Psychics",
+   "learnedBy": "Quest: [Vanquish the Vermin](db:quests/quest-1125), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3555,6 +3743,7 @@
    "name": "High-Grade Oxidizer",
    "type": "Common",
    "effect": "+50% damage against Mecha Girls",
+   "learnedBy": "Quest: [Reach the Ultimate](db:quests/quest-1128), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3563,6 +3752,7 @@
    "name": "Prinny Poacher",
    "type": "Common",
    "effect": "+50% damage against Prinnies",
+   "learnedBy": "Quest: [Festival of Sardines](db:quests/quest-1131), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3571,6 +3761,7 @@
    "name": "Sea Angel Collector",
    "type": "Common",
    "effect": "+50% damage against Sea Angels",
+   "learnedBy": "Quest: [Angel Among Angels](db:quests/quest-1134), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3579,6 +3770,7 @@
    "name": "Exterminator",
    "type": "Common",
    "effect": "+50% damage against Winged Warriors",
+   "learnedBy": "Quest: [No Forgiveness](db:quests/quest-1137), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3587,6 +3779,7 @@
    "name": "Sacrament",
    "type": "Common",
    "effect": "+50% damage against the Undead",
+   "learnedBy": "Quest: [Strength of Kings](db:quests/quest-1140), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3595,6 +3788,7 @@
    "name": "Dragon Slayer",
    "type": "Common",
    "effect": "+50% damage against Dragons",
+   "learnedBy": "Quest: [Challenge Accepted](db:quests/quest-1143), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3603,6 +3797,7 @@
    "name": "Womanizer",
    "type": "Common",
    "effect": "+50% damage against Succubi",
+   "learnedBy": "Quest: [I Dream of Succubi](db:quests/quest-1146), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3611,6 +3806,7 @@
    "name": "Glue Factory",
    "type": "Common",
    "effect": "+50% damage against Horsemen",
+   "learnedBy": "Quest: [On Our Honor](db:quests/quest-1149), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3619,6 +3815,7 @@
    "name": "Sukiyaki Caterer",
    "type": "Common",
    "effect": "+50% damage against Evil Eyes",
+   "learnedBy": "Quest: [Ultimate Food Fair](db:quests/quest-1155), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3627,6 +3824,7 @@
    "name": "Crab Hot Pot Caterer",
    "type": "Common",
    "effect": "+50% damage against Pincer Shells",
+   "learnedBy": "Quest: [The Ultimate Hot Pot](db:quests/quest-1158), Skill Shop, any unit, after the Lv 9,999 D-Merit",
    "points": 1,
    "mana": 5000
   },
@@ -3635,6 +3833,7 @@
    "name": "Board Freak",
    "type": "Common",
    "effect": "+100% bonus from defeating Lucky Boards",
+   "learnedBy": "One Time Bonus: [13-1](db:stages/stage-2301), Super Reincarnation (random)",
    "points": 1,
    "mana": 5000
   },
@@ -3643,6 +3842,7 @@
    "name": "Buxom Bulwark",
    "type": "Common",
    "effect": "+30% defense power if the unit is bodaciously busty",
+   "learnedBy": "Skill Shop, any unit, after the Lv 350 D-Merit",
    "points": 2,
    "mana": 100
   },
@@ -3651,6 +3851,7 @@
    "name": "Knuckle Guard",
    "type": "Common",
    "effect": "+20% fist resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },
@@ -3659,6 +3860,7 @@
    "name": "Sword Guard",
    "type": "Common",
    "effect": "+20% sword resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },
@@ -3667,6 +3869,7 @@
    "name": "Lance Guard",
    "type": "Common",
    "effect": "+20% spear resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },
@@ -3675,6 +3878,7 @@
    "name": "Arrow Guard",
    "type": "Common",
    "effect": "+20% bow resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },
@@ -3683,6 +3887,7 @@
    "name": "Rifle Guard",
    "type": "Common",
    "effect": "+20% gun resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },
@@ -3691,6 +3896,7 @@
    "name": "Axe Guard",
    "type": "Common",
    "effect": "+20% axe resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },
@@ -3699,6 +3905,7 @@
    "name": "Staff Guard",
    "type": "Common",
    "effect": "+20% staff resistance",
+   "learnedBy": "Super Reincarnation (random)",
    "points": 2,
    "mana": 100
   },

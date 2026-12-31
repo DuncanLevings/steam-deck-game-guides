@@ -12,7 +12,7 @@ The guide trains one team of ten for the whole game. Rewards are shared, so ten 
 
 **Attackers**
 
-- **Witch**: your main damage at the end. Her [Elemental Burst](db:classes/class-1041) comes at level 6,000.
+- **Witch**: your main damage at the end. Her [Elemental Burst](db:classes/class-1041) comes at level 6,000. After the story she becomes a **Galaxy Mage**.
 - **Mecha Girl**: **Full Strike** at level 6,000 covers almost any map.
 - **Zed**: gains damage with every reincarnation.
 - **:spoiler[Majolene]**: a second mage with a strong single-target bonus.

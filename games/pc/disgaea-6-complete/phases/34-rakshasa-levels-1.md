@@ -22,7 +22,7 @@ Done when: you clear Rakshasa 14-5.
 
 :::step{#34-rakshasa-levels-1-karma kind=grind priority=required at="14-5 on Rakshasa" est=45m learn=hb:09-reincarnation#what-to-buy}
 ### Reincarnate at level 50,000,000
-1. Repeat 14-5 to about level **50,000,000**. That pays about **62,500,000 Karma**.
+1. Repeat 14-5 to about level **50,000,000**. That pays about **62,500,000 Karma**. The next purchase takes **two rounds**.
 2. Claim the level D-Merits first to raise the Karma limit.
 3. Buy **Capability Limit - Rakshasa** (100,000,000), then your attack stat up to **2,000**.
 4. Next: **HIT**, **SPD**, then the rest. Then the supports.
@@ -33,7 +33,8 @@ Done when: the attackers’ main stat has aptitude 2,000.
 :::step{#34-rakshasa-levels-1-speed kind=unlock priority=required at="At the Dark Assembly"}
 ### Buy 32× speed
 1. Put the Cheat Shop into **Mana** for one long run.
-2. Pass **Break Past the Speed Limit!** (300,000,000) and turn it on in **Settings**.
+2. Pass **Speed Things up to the Limit!** (50,000,000) first if you haven’t: the next bill appears only after it.
+3. Pass **Break Past the Speed Limit!** (300,000,000) and turn it on in **Settings**.
 
 Done when: 32× is on.
 :::

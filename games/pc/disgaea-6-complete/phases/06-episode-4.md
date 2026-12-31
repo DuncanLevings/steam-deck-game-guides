@@ -85,6 +85,17 @@ Done when: 4-4 is cleared.
 Done when: all five are watched.
 :::
 
+:::step{#06-episode-4-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 4-5" missable="Before you clear 4-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **4-5**. They pay little, so don’t go out of your way.
+
+1. **1 × Hard Candy**: [Sweet, Sweet Power](db:quests/quest-1045), for 1,250 EXP
+2. **1 × Cafe au Lait**: [After-Bath Craving](db:quests/quest-1055), for 125 Mana
+3. **1 × Charred Newt**: [Charred Sacrifice](db:quests/quest-1065), for 3,750 HL. The **Undead** class quest needs one first
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Command Room]{ends="you clear 4-5"}
 
 ::::step{#06-episode-4-map-4-5 kind=boss priority=required at="At 4-5" achievement=justice-defined}
@@ -109,6 +120,8 @@ Done when: 4-5 is cleared.
 
 :::step{#06-episode-4-bonus-4-1 kind=collect priority=required at="Replay 4-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 4-1
+**On a replay:** Gunner ×3.
+
 1. Break the enemy symbol by the high ledge, then the two on the right ledge.
 2. Fill the rest on the last enemy.
 
@@ -117,7 +130,9 @@ Done when: the Dimension Guide shows the bonus on 4-1 as taken.
 
 :::step{#06-episode-4-bonus-4-2 kind=collect priority=required at="Replay 4-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 4-2
-1. Reinforcements give you plenty of kills. Let them come for three turns.
+**On a replay:** Thief ×4, Prinny ×4, Ninja ×8.
+
+1. The Ninjas give you plenty of kills. Let them come for three turns.
 2. Fill the rest on the last one.
 
 Done when: the Dimension Guide shows the bonus on 4-2 as taken.
@@ -125,6 +140,8 @@ Done when: the Dimension Guide shows the bonus on 4-2 as taken.
 
 :::step{#06-episode-4-bonus-4-3 kind=collect priority=required at="Replay 4-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 4-3
+**On a replay:** Winged Warrior ×4, Prinny ×2, Pincer Shell ×2.
+
 1. Use the crabs: they survive many weak hits.
 
 Done when: the Dimension Guide shows the bonus on 4-3 as taken.
@@ -132,16 +149,20 @@ Done when: the Dimension Guide shows the bonus on 4-3 as taken.
 
 :::step{#06-episode-4-bonus-4-4 kind=collect priority=required at="Replay 4-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 4-4
+**On a replay:** Prinny ×5, Ninja.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Kill down to one enemy near the boss, then use weak hits.
+2. Kill all but one Prinny, then use weak hits.
 
 Done when: the Dimension Guide shows the bonus on 4-4 as taken.
 :::
 
 :::step{#06-episode-4-bonus-4-5 kind=collect priority=required at="Replay 4-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 4-5
+**On a replay:** Ninja ×6.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Ninja and hit it with weak units.
+2. Leave one enemy and hit it with weak units.
 
 Done when: the Dimension Guide shows the bonus on 4-5 as taken.
 :::

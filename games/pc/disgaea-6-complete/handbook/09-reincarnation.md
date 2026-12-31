@@ -18,7 +18,7 @@ This is the main way to get stronger. Most other systems exist to make each roun
 - You keep skills, Evilities, Weapon Mastery, Class Proficiency and Evility points.
 - You get one random Evility that only reincarnation gives.
 - The quality you choose costs Mana and scales the Karma. **Genius** gives 125%, about 1.25 Karma per level. Always choose Genius; have about **5,100 Mana** ready.
-- Karma points put into a stat raise its **aptitude**, which multiplies what each level gives. The cap is 255, then 500 and 2,000 in the later tiers.
+- Karma points put into a stat raise its **aptitude**, which multiplies what each level gives. The cap is 255, then 500 and 2,000 in the later tiers. A last step to 4,000 exists, but this guide stops at 2,000.
 - Mark an ability with **X** before you confirm, or it isn't bought.
 
 ## Karma limit
@@ -55,3 +55,14 @@ Damage Dealt Up **EX1 to EX4** give +100% each. They open after single hits of 1
 - Karma follows your level, so several quick rounds pay as much as one long one.
 - Restart a level 1 unit on [2-3](db:stages/stage-203) or give it stored EXP at the Juice Bar.
 - [Infinite Reincarnation](db:evilities/evility-480) gives +1% stats per reincarnation, up to 30%.
+
+## Stat caps
+
+| What | Cap |
+|---|---|
+| ATK, DEF, INT, RES, HIT, SPD | 999,999,999,999 (just under 1 trillion) |
+| The same, after Stat Limit Break | Up to 99,999,999,999,999 (just under 100 trillion) |
+| HP and SP | About 100 quintillion |
+| One stat on one item | 999,999,999,999, or ten times that once the final superboss is beaten |
+
+**Stat Limit Break** costs 500,000,000 Karma and opens after Rakshasa V. Its description promises one extra digit, but the game's own limit has room for two. If a stat stops again just under 10 trillion, look for the purchase a second time.

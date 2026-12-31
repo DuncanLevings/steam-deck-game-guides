@@ -11,7 +11,7 @@ Climb through the boss stages on Carnage, one step at a time.
 
 ::area[Carnage boss stages]{ends="your ten reach 100,000"}
 
-:::step{#27-carnage-levels-1-ladder kind=grind priority=required at="1-5 upward on Carnage" est=60m learn=hb:23-tiers}
+:::step{#27-carnage-levels-1-ladder kind=grind priority=required at="1-4 upward on Carnage" est=60m learn=hb:23-tiers}
 ### Climb the Carnage boss stages
 1. Press **RB** on the stage list for the Carnage version. Set Enemy Strength to **0**.
 2. Beat **1-4** (level 49,500), then **2-5** (125,000), **3-5** (175,000) and so on.

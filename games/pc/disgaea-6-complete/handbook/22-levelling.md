@@ -21,7 +21,7 @@ firstSeen: 03-episode-2
 | Episode 9 on | 9-3 for EXP, 9-4 for Mana |
 | Act 2 | 11-5 Griffon Chamber: EXP, HL and Mana |
 | After the story | 13-5, then 14-5, with Back to Square One **on** |
-| Later tiers | Boss stages from 1-5 upward, then 14-5 |
+| Later tiers | Boss stages from 1-4 upward, then 14-5 |
 
 **6-5, 9-3, 9-4 and 11-5** use their replay versions, so keep Back to Square One **off** there.
 

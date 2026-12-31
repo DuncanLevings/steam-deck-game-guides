@@ -20,10 +20,20 @@ All read 2026-12-30. NS = Switch version, JP = Japanese.
 - [S12] Steam guide on Demonic Intelligence — https://steamcommunity.com/sharedfiles/filedetails/?id=2835253823 — used for: order sets
 - [S13] Patch notes (NS) — https://benoitren.be/switchpatchnotes/disgaea6.html — used for: what was fixed
 - [S14] Steam Deck and PC reports: Valve's Deck report, ProtonDB https://www.protondb.com/app/1749750, Steam Deck HQ https://steamdeckhq.com/game-reviews/disgaea-6/, PCGamingWiki https://www.pcgamingwiki.com/wiki/Disgaea_6_Complete — used for: setup
+- [S15] WinksontheWeekend, Carnage and Rakshasa unlock and Rakshasa Baal (auto-transcripts read, not watched) — https://www.youtube.com/watch?v=0khrBKW6Sx4 and https://www.youtube.com/watch?v=hdnPDgomQPQ — used for: Carnage Baal order, Dimension stages
+- [S16] AT GAMES parts 50 to 53 (JP, descriptions only) — https://www.youtube.com/watch?v=sjBEg7MGH2c — used for: Geo notes on the Dimension stages and Martial trials
+- [S17] XenoID, Backs Gaming Channel and Primalliquid (descriptions and transcripts) — https://www.youtube.com/watch?v=N7ZIDSSCYRc, https://www.youtube.com/watch?v=M8BBVo9dxKg, https://www.youtube.com/watch?v=ghfgXhWNIPI — used for: last form of Baal, Rakshasa V on auto
+- [S18] inviso87's Data Shop+ spreadsheet (NS) — https://docs.google.com/spreadsheets/d/1WWpgn5jFhVivCvEdIMY3qMJGjhj7wV1A2OrexNUHzxA — used for: item record, one-source items, unique Innocents
+- [S19] GameFAQs item collection threads (NS) — https://gamefaqs.gamespot.com/boards/300979-disgaea-6-defiance-of-destiny/79653647 and /81155196 — used for: rarities in the item record
 
 The full list of smaller sources is in `research/source-manifest.md` and `research/device-compat.md`.
 
 ## Conflicts & open questions
+- Carnage Baal: the two clears with stated stats were at level 99,999,999, so the guide places the fight after that cap. The Witch plan is carried over from the Rakshasa clear.
+- Carnage III to V and Martial trials 5 and 6: the Geo notes come from one player's descriptions (AT GAMES, parts 50 and 52).
+- Divers: two players reached floor 100 with them and got the prize, one guide says never. The guide clears every floor so the item is level 80 or more.
+- Barefoot X from a Rakshasa Vernier Thruster: rule taken from the emblem case and the item ranks; no player report for shoes.
+- Super Reincarnation as the source of unsold Evilities: fits the game data and two guides; the data isn't labelled.
 - Item World Scholar: S3 says a research trip counts when it starts. No second source. The step has a fallback.
 - Postlude battle 8: sources disagree on whether Flonne or Etna goes first. The guide goes for whichever can die in one turn.
 - Enemy Strength per star: about 21% in one derivation, 24% in another. The guide says roughly a fifth.

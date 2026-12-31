@@ -117,7 +117,9 @@ Done when: 1-4 is cleared.
 
 :::step{#01-episode-1-bonus-1-1 kind=collect priority=required at="Replay 1-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 1-1
-1. Pass **Charge the Bonus Gauge!** first (next step’s tip covers it).
+**On a replay:** Warrior ×3.
+
+1. Pass **Charge the Bonus Gauge!** first (the Dark Assembly step above opened it).
 2. Leave one enemy alive and hit it with your weakest units until the gauge shows **9**.
 
 Done when: the Dimension Guide shows the bonus on 1-1 as taken.
@@ -125,6 +127,8 @@ Done when: the Dimension Guide shows the bonus on 1-1 as taken.
 
 :::step{#01-episode-1-bonus-1-2 kind=collect priority=required at="Replay 1-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 1-2
+**On a replay:** Warrior ×2, Martial Artist.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Save the last enemy for weak hits until the gauge shows **9**.
 
@@ -133,7 +137,9 @@ Done when: the Dimension Guide shows the bonus on 1-2 as taken.
 
 :::step{#01-episode-1-bonus-1-3 kind=collect priority=required at="Replay 1-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 1-3
-1. The symbols are all blue on a replay, with two enemies.
+**On a replay:** Martial Artist ×2.
+
+1. The symbols are all blue.
 2. Break the symbols while both enemies live, then fill the rest with weak hits.
 
 Done when: the Dimension Guide shows the bonus on 1-3 as taken.
@@ -141,8 +147,9 @@ Done when: the Dimension Guide shows the bonus on 1-3 as taken.
 
 :::step{#01-episode-1-bonus-1-4 kind=collect priority=required at="Replay 1-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 1-4
-1. Five Prinnies replace the boss on a replay.
-2. Kill four, then fill the gauge on the last one.
+**On a replay:** Prinny ×5.
+
+1. Kill four Prinnies, then fill the gauge on the last one.
 
 Done when: the Dimension Guide shows the bonus on 1-4 as taken.
 :::

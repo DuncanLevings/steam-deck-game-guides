@@ -19,6 +19,6 @@ Each character has its own list of **104 D-Merits**. Open **Characters → Statu
 ## Goals
 
 - **D-Merit Badge** needs more than half on one character: **53** of 104.
-- All 104 on one character teaches an extra Evility. The guide does this once, on Zed.
+- All 104 on one character teaches it [Infernal Corrosion](db:evilities/evility-526). Two guides also report one more Unique Evility slot. The guide does this once, on Zed.
 
 The whole list is in the [D-Merit database](db:d-merits).

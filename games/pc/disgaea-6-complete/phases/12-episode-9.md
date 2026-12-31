@@ -83,6 +83,18 @@ Done when: 9-4 is cleared.
 Done when: all five are watched.
 :::
 
+:::step{#12-episode-9-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 9-5" missable="Before you clear 9-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **9-5**. They pay little, so don’t go out of your way.
+
+1. **1 × Dark Orb**: [Demonic Proof](db:quests/quest-1004), for 12,500 HL
+2. **1 × Nerd Glasses**: [It Finally Happened](db:quests/quest-1014), for 12,500 HL
+3. **1 × Spirit Muscle**: [Meager Muscle](db:quests/quest-1024), for 12,500 HL
+4. **3 × Devil Ring**: [Ring Ding-dong](db:quests/quest-1034), for [Sophia's Mirror](db:items/item-1605) (Legendary)
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Exam Room III]{ends="you clear 9-5"}
 
 ::::step{#12-episode-9-map-9-5 kind=boss priority=required at="At 9-5" achievement=back-to-school}
@@ -108,6 +120,8 @@ Done when: 9-5 is cleared.
 
 :::step{#12-episode-9-bonus-9-1 kind=collect priority=required at="Replay 9-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 9-1
+**On a replay:** Succubus ×6, Evil Eye ×2.
+
 1. Leave one enemy alive and break the colored symbols, then the clear one.
 2. Fill the rest with weak hits.
 
@@ -116,6 +130,8 @@ Done when: the Dimension Guide shows the bonus on 9-1 as taken.
 
 :::step{#12-episode-9-bonus-9-2 kind=collect priority=required at="Replay 9-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 9-2
+**On a replay:** Sea Angel ×4, Succubus ×2, Pincer Shell.
+
 1. Break the **cyan** symbol at the top of the stairs, then the clear one.
 2. Fill the rest on the last enemy.
 
@@ -124,15 +140,18 @@ Done when: the Dimension Guide shows the bonus on 9-2 as taken.
 
 :::step{#12-episode-9-bonus-9-3 kind=collect priority=required at="Replay 9-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 9-3
-1. Five weak enemies stand close together on a replay.
-2. Pass **Charge the Bonus Gauge!**
-3. Kill four and fill the gauge on the fifth.
+**On a replay:** Sea Angel ×5.
+
+1. Pass **Charge the Bonus Gauge!**
+2. They stand close together. Kill four and fill the gauge on the fifth.
 
 Done when: the Dimension Guide shows the bonus on 9-3 as taken.
 :::
 
 :::step{#12-episode-9-bonus-9-4 kind=collect priority=required at="Replay 9-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 9-4
+**On a replay:** Succubus ×4.
+
 1. The same setup as 9-3, but with Mana.
 2. Pass **Charge the Bonus Gauge!**
 3. Kill all but one, then use weak hits.
@@ -142,8 +161,10 @@ Done when: the Dimension Guide shows the bonus on 9-4 as taken.
 
 :::step{#12-episode-9-bonus-9-5 kind=collect priority=required at="Replay 9-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 9-5
+**On a replay:** Witch ×5.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Witch and hit her with weak physical attacks.
+2. Leave one enemy and hit it weakly.
 
 Done when: the Dimension Guide shows the bonus on 9-5 as taken.
 :::

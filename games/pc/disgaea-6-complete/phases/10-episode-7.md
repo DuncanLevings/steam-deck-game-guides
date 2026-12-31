@@ -85,6 +85,18 @@ Done when: 7-4 is cleared.
 Done when: all five are watched.
 :::
 
+:::step{#10-episode-7-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 7-5" missable="Before you clear 7-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **7-5**. They pay little, so don’t go out of your way.
+
+1. **1 × Psycho Orb**: [Proof of Power](db:quests/quest-1003), for 4,500 HL
+2. **1 × Magnifying Glass**: [Crime Calls](db:quests/quest-1013), for 4,500 HL
+3. **1 × Kung-Fu Muscle**: [Muscle Newbie](db:quests/quest-1023), for 4,500 HL
+4. **3 × Dark Rosary**: [Dark Prayer](db:quests/quest-1033), for [Devil Ring](db:items/item-1603) (Legendary)
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Fairy-Tale Fields]{ends="you clear 7-5"}
 
 ::::step{#10-episode-7-map-7-5 kind=boss priority=required at="At 7-5" achievement=upstaged-understudy}
@@ -110,6 +122,8 @@ Done when: 7-5 is cleared.
 
 :::step{#10-episode-7-bonus-7-1 kind=collect priority=required at="Replay 7-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 7-1
+**On a replay:** Undead ×3, Warrior ×5, Gunner ×2.
+
 1. The Move symbols won’t chain. Break the **clear** symbol at the top.
 2. Fill the rest on the last enemy.
 
@@ -118,6 +132,8 @@ Done when: the Dimension Guide shows the bonus on 7-1 as taken.
 
 :::step{#10-episode-7-bonus-7-2 kind=collect priority=required at="Replay 7-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 7-2
+**On a replay:** Undead ×4, Winged Warrior ×2, Evil Eye ×4; then Winged Warrior ×2, Undead ×3 when 3 or fewer are left. Wait for the last wave before you save an enemy for the gauge.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Zombies keep coming for a while: use them.
 
@@ -126,6 +142,8 @@ Done when: the Dimension Guide shows the bonus on 7-2 as taken.
 
 :::step{#10-episode-7-bonus-7-3 kind=collect priority=required at="Replay 7-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 7-3
+**On a replay:** Horseman ×3.
+
 1. Leave one enemy alive and break the clear symbol at the far end.
 2. Fill the rest with weak hits.
 
@@ -134,6 +152,8 @@ Done when: the Dimension Guide shows the bonus on 7-3 as taken.
 
 :::step{#10-episode-7-bonus-7-4 kind=collect priority=required at="Replay 7-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 7-4
+**On a replay:** Horseman ×3.
+
 1. Throw the symbol beside the base panel onto a panel and break it.
 2. Finish on the last Horseman.
 
@@ -142,6 +162,8 @@ Done when: the Dimension Guide shows the bonus on 7-4 as taken.
 
 :::step{#10-episode-7-bonus-7-5 kind=collect priority=required at="Replay 7-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 7-5
+**On a replay:** Horseman ×8.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Fill the gauge on the last enemy.
 

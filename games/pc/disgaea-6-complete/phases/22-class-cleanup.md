@@ -33,15 +33,29 @@ Done when: you can pay for the next step’s ranks, or the time is up.
 1. Choose **Zed**, then **Class Proficiency**.
 2. Raise each class to **5 stars**: that unlocks its sixth rank.
 3. Take his first class to **6 stars** and claim its D-Merits for up to **+295% EXP**.
-4. Do the Mecha Girl’s own class to 6 stars too, then make her a **War Lady** through Super Reincarnation.
+4. Do the Mecha Girl’s own class to 6 stars too.
 
 Done when: Class Master has appeared. If it hasn’t, it can wait until the three postlude characters join.
 :::
 
+:::step{#22-class-cleanup-top-ranks kind=prep priority=required at="At the Dark Assembly, then 14-5" learn=hb:13-classes}
+### Reincarnate five units into their top rank
+1. A top rank has about **twice** the base stats of the first. Super Reincarnate each unit as **Genius** and choose the rank there.
+2. **Witch**: **Galaxy Mage**. On the element page, choose **water**: she then learns **Tera Ice** at level 20,000.
+3. **Mecha Girl**: **War Lady**.
+4. **Clergy**, **Thief** and **Armor Knight**: the last rank on the list.
+5. No element page? Look at which spells she learns. You’ll match the supports to that element later.
+6. Level the five back to **9,999** on **14-5**.
+
+Done when: all five have their top rank and are level 9,999.
+:::
+
 :::step{#22-class-cleanup-unique-slot kind=unlock priority=required at="At the Dark Assembly" learn=hb:14-evilities}
 ### Pass Equip Unique Evility
-1. Pass **Equip Unique Evility** (100,000 Mana).
-2. Raise **Sea Angel** to 6 stars on your ten when HL allows, and equip **Lovely Song**. Each copy adds 3% stats to everyone.
+1. A unit needs one class at **6 stars** first. Raise **Sea Angel** on each of your ten as HL allows.
+2. Pass **Equip Unique Evility** (100,000 Mana) with each unit that has one. It counts once per unit.
+3. Equip **Lovely Song**, the Sea Angel’s Unique. Each copy adds 3% stats to everyone.
+4. A unit gets one more slot by claiming all of its own D-Merits. That’s the limit.
 
-Done when: the bill has passed.
+Done when: Zed and the Mecha Girl have a second Unique slot. The rest follow as HL allows.
 :::

@@ -26,6 +26,8 @@ Full lists with URLs are in the capture files. IDs are stable.
 
 | P01 | PSNProfiles trophy guide by DesmaBR, Complete, 2022, https://psnprofiles.com/guide/14849-disgaea-6-complete-trophy-guide | raw/psnprofiles-trophy-guide.md | Pasted by the owner; read in full |
 | P02 | "Rakshasa Baal Easy Clear Guide", https://imgur.com/a/NDbYMY6 | raw/imgur-baal-rakshasa.md, raw/baal-rakshasa/ | Ten screenshots and text from the owner; its videos were not seen |
+| F01–F19 | Baal, Dimension stages, Martial trials: YouTube pages. Transcripts read for F01, F02, F10, F12; the rest are titles and descriptions | agent-f-fights.md | No video watched |
+| H01–H22 | Rank 39 and 40 gear, item record, unique Innocents: GameFAQs threads, inviso87's spreadsheet, Japanese blogs, game data | agent-g-gear.md | Mostly the original Switch version |
 
 ## Missing
 

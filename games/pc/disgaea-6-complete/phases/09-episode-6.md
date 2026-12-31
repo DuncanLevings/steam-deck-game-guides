@@ -85,6 +85,17 @@ Done when: 6-4 is cleared.
 Done when: all five are watched.
 :::
 
+:::step{#09-episode-6-closing-quests kind=collect priority=recommended at="At the Quest Shop, before 6-5" missable="Before you clear 6-5, when these quests leave the shop" learn=hb:08-hospital-quests#quests-that-leave}
+### Hand in the quests that are about to go
+These deliveries leave the Quest Shop when you clear **6-5**. They pay little, so don’t go out of your way.
+
+1. **1 × Cotton Candy**: [Fan of Fluff](db:quests/quest-1046), for 2,750 EXP
+2. **1 × Yam Starch**: [Sticky Finger Cravings](db:quests/quest-1056), for 275 Mana
+3. **1 × Chicken Blood**: [Bloodthirst](db:quests/quest-1066), for 8,250 HL
+
+Done when: you’ve handed in what you have.
+:::
+
 ::area[Royal Chamber II]{ends="you clear 6-5"}
 
 ::::step{#09-episode-6-map-6-5 kind=boss priority=required at="At 6-5" achievement=what-makes-a-hero}
@@ -109,6 +120,8 @@ Done when: 6-5 is cleared.
 
 :::step{#09-episode-6-bonus-6-1 kind=collect priority=required at="Replay 6-1" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 6-1
+**On a replay:** Armor Knight ×3, Gunner ×3; then Archer ×2, Ninja ×3, Armor Knight when 2 or fewer are left. Wait for the last wave before you save an enemy for the gauge.
+
 1. Pass **Charge the Bonus Gauge!**
 2. Leave one enemy below the ledge and hit it weakly.
 
@@ -117,6 +130,8 @@ Done when: the Dimension Guide shows the bonus on 6-1 as taken.
 
 :::step{#09-episode-6-bonus-6-2 kind=collect priority=required at="Replay 6-2" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 6-2
+**On a replay:** Armor Knight ×4, Archer ×2, Ninja ×7.
+
 1. Let the arriving Ninjas feed the gauge for a few turns.
 2. Finish on the last one.
 
@@ -125,14 +140,18 @@ Done when: the Dimension Guide shows the bonus on 6-2 as taken.
 
 :::step{#09-episode-6-bonus-6-3 kind=collect priority=required at="Replay 6-3" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 6-3
+**On a replay:** Armor Knight ×3, Warrior ×2, Archer ×2; then Armor Knight ×2, Archer ×2, Warrior ×2 when none is left. Wait for the last wave before you save an enemy for the gauge.
+
 1. Pass **Charge the Bonus Gauge!**
-2. Leave one Warrior and hit it weakly.
+2. Leave one enemy and hit it weakly.
 
 Done when: the Dimension Guide shows the bonus on 6-3 as taken.
 :::
 
 :::step{#09-episode-6-bonus-6-4 kind=collect priority=required at="Replay 6-4" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 6-4
+**On a replay:** Thief ×3.
+
 1. Leave one enemy alive, then break the symbols: clearing every panel fills most of the gauge.
 2. Finish with weak hits.
 
@@ -141,7 +160,9 @@ Done when: the Dimension Guide shows the bonus on 6-4 as taken.
 
 :::step{#09-episode-6-bonus-6-5 kind=collect priority=required at="Replay 6-5" missable="Before you start a second playthrough at the Time Traveling Shop" learn=hb:04-bonus-gauge#using-it-effectively achievement=bonus-master}
 ### Take the One Time Bonus on 6-5
-1. The replay has one **EXP board**, which dies in one big hit.
+**On a replay:** EXP Man.
+
+1. The **EXP Man** is a board that dies in one big hit.
 2. Pass **Charge the Bonus Gauge!**
 3. Use weak units on it until **9**, then break it.
 
