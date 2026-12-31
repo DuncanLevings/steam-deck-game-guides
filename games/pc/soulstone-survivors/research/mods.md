@@ -1,6 +1,6 @@
 # Mods
 
-Checked 2026-12-31 for 1.5.3.2. Searched: all four Nexus entries, GitHub, Thunderstore, mod.io title page (official, cosmetic skins). Not read: Reddit, the mod.io list. Nothing was downloaded or run. Choice pending with the owner.
+Checked 2026-12-31 for 1.5.3.2. Searched: all four Nexus entries, GitHub, Thunderstore, mod.io title page (official, cosmetic skins). Not read: Reddit, the mod.io list. Nothing was downloaded or run. Owner's choice, 2026-12-31: no mods.
 
 | Mod | What it does | State | Verdict |
 |---|---|---|---|

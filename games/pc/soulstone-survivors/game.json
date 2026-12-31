@@ -5,29 +5,389 @@
   "series": "soulstone-survivors",
   "platform": "pc",
   "edition": "Steam 1.5d2 (1.5.3.2, build 23712095)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "65-last-totals",
   "goal": "full-100",
   "device": {
-    "runsVia": "Steam on SteamOS",
+    "runsVia": "Steam on SteamOS, Linux version",
     "compat": "unknown",
     "notes": "Rated Playable by Valve: small text and non-Deck button icons. Untested on the owner's Deck.",
     "verified": false
   },
   "difficulty": {
-    "setting": "REPLACE hardest available setting",
-    "notes": ""
+    "setting": "Every map cleared with every curse on (intensity 62)",
+    "notes": "Curses are the difficulty setting. Farming and unlock runs use fewer."
   },
   "theme": {
-    "family": "default"
+    "family": "soulstone-survivors"
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-scorching-valley",
+    "02-caves",
+    "03-grove",
+    "04-wastelands",
+    "05-dungeon",
+    "06-curses-1-2",
+    "07-endless",
+    "08-overlord",
+    "09-soulstones-1",
+    "10-central-tree",
+    "11-curse-3",
+    "12-curse-4",
+    "13-speed",
+    "14-curse-6-a",
+    "15-curse-6-b",
+    "16-hidden-1",
+    "17-hidden-2",
+    "18-ritual-sin",
+    "19-ritual-hate",
+    "20-sigils-1-2",
+    "21-sigil-3",
+    "22-farm-samurai",
+    "23-farm-weaver-legion",
+    "24-sigil-4",
+    "25-sigil-5",
+    "26-ritual-heresy",
+    "27-char-samurai",
+    "28-char-arcane-weaver",
+    "29-char-legionnaire",
+    "30-soulstones-2",
+    "31-char-barbarian",
+    "32-char-pyromancer",
+    "33-char-hound-master",
+    "34-soulstones-3",
+    "35-top-valley",
+    "36-char-sentinel",
+    "37-char-spellblade",
+    "38-char-assassin",
+    "39-soulstones-4",
+    "40-artifact-10",
+    "41-char-elementalist",
+    "42-char-necromancer",
+    "43-char-beastmaster",
+    "44-soulstones-5",
+    "45-top-caves",
+    "46-char-monkey-king",
+    "47-char-death-knight",
+    "48-char-myrmidon",
+    "49-soulstones-6",
+    "50-artifact-30",
+    "51-char-chaoswalker",
+    "52-char-demon-hunter",
+    "53-char-cursed-captain",
+    "54-soulstones-7",
+    "55-top-grove",
+    "56-char-shaman",
+    "57-char-machinist",
+    "58-char-paladin",
+    "59-soulstones-8",
+    "60-top-wastelands",
+    "61-char-engineer",
+    "62-blacksmith",
+    "63-top-dungeon",
+    "64-artifact-60",
+    "65-last-totals"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-levelling",
+    "03-damage",
+    "04-lords",
+    "05-skill-trees",
+    "06-runes",
+    "07-curses",
+    "08-endless-overlord",
+    "09-cathedral",
+    "10-titan-hunt",
+    "11-weapons",
+    "12-hidden-quests",
+    "13-farming",
+    "14-builds"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "characters",
+      "title": "Characters",
+      "file": "data/characters.json",
+      "summaryFields": [
+        "types",
+        "unlock"
+      ],
+      "searchFields": [
+        "name",
+        "types",
+        "personal"
+      ],
+      "fields": [
+        {
+          "key": "types",
+          "label": "Skill types",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "Unlock",
+          "kind": "text"
+        },
+        {
+          "key": "personal",
+          "label": "Personal skills",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "list",
+          "ref": "weapons"
+        },
+        {
+          "key": "treeRunes",
+          "label": "Tree runes",
+          "kind": "text"
+        }
+      ],
+      "checklist": true
+    },
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "type",
+        "cost"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "cost"
+      ],
+      "fields": [
+        {
+          "key": "character",
+          "label": "Character",
+          "kind": "ref",
+          "ref": "characters"
+        },
+        {
+          "key": "slot",
+          "label": "Weapon number",
+          "kind": "number"
+        },
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "skill",
+          "label": "Basic skill",
+          "kind": "ref",
+          "ref": "skills"
+        },
+        {
+          "key": "special",
+          "label": "Special skill",
+          "kind": "ref",
+          "ref": "skills"
+        },
+        {
+          "key": "prestige",
+          "label": "Prestige needed",
+          "kind": "number"
+        },
+        {
+          "key": "cost",
+          "label": "Cost",
+          "kind": "text"
+        },
+        {
+          "key": "gives",
+          "label": "Crafting unlocks",
+          "kind": "text"
+        },
+        {
+          "key": "artifact",
+          "label": "Artifact power",
+          "kind": "text"
+        },
+        {
+          "key": "lordParts",
+          "label": "Possible Lord parts",
+          "kind": "text"
+        }
+      ],
+      "checklist": true
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "types",
+        "source"
+      ],
+      "searchFields": [
+        "name",
+        "types",
+        "source",
+        "applies",
+        "builds",
+        "traits"
+      ],
+      "fields": [
+        {
+          "key": "types",
+          "label": "Types",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Who gets it",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "Unlocked by",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Base damage",
+          "kind": "number"
+        },
+        {
+          "key": "cooldown",
+          "label": "Cooldown (seconds)",
+          "kind": "number"
+        },
+        {
+          "key": "applies",
+          "label": "Applies",
+          "kind": "text"
+        },
+        {
+          "key": "builds",
+          "label": "Builds",
+          "kind": "text"
+        },
+        {
+          "key": "traits",
+          "label": "Traits",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "runes",
+      "title": "Runes",
+      "file": "data/runes.json",
+      "summaryFields": [
+        "effect",
+        "power"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "get"
+      ],
+      "fields": [
+        {
+          "key": "slot",
+          "label": "Slot",
+          "kind": "text"
+        },
+        {
+          "key": "power",
+          "label": "Runic Power",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "get",
+          "label": "How to get it",
+          "kind": "text"
+        }
+      ],
+      "checklist": true
+    },
+    {
+      "id": "curses",
+      "title": "Curses",
+      "file": "data/curses.json",
+      "summaryFields": [
+        "tiers",
+        "intensity"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "tiers",
+          "label": "Tiers",
+          "kind": "text"
+        },
+        {
+          "key": "intensity",
+          "label": "Intensity each",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "tip",
+          "label": "Advice",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Lords and Titans",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "kind",
+        "suits"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "suits",
+        "gives"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "suits",
+          "label": "Suits",
+          "kind": "text"
+        },
+        {
+          "key": "gives",
+          "label": "Gives",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

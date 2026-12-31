@@ -1,0 +1,5151 @@
+{
+ "id": "skills",
+ "entries": [
+  {
+   "id": "abyssal-fissure",
+   "name": "Abyssal Fissure",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Myrmidon's Wail of the Reefs, basic skill",
+   "damage": 370,
+   "cooldown": 1.5,
+   "builds": "Colossal, Form"
+  },
+  {
+   "id": "acid-rain",
+   "name": "Acid Rain",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Shared pool",
+   "unlock": "1,000 elites",
+   "cooldown": 4,
+   "applies": "Poison"
+  },
+  {
+   "id": "ammo-box",
+   "name": "Ammo Box",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Engineer only",
+   "unlock": "Engineer prestige 20",
+   "cooldown": 10,
+   "builds": "Ammunition"
+  },
+  {
+   "id": "ammo-overload",
+   "name": "Ammo Overload",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Demon Hunter's Hellfire Cannon, special skill",
+   "unlock": "Demon Hunter weapon 2",
+   "damage": 50,
+   "cooldown": 2,
+   "builds": "Ammunition"
+  },
+  {
+   "id": "ancestral-empowerment",
+   "name": "Ancestral Empowerment",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Shaman's Starweaver’s Tail, special skill",
+   "unlock": "Shaman weapon 2",
+   "cooldown": 10,
+   "builds": "Radiance"
+  },
+  {
+   "id": "anvil-slam",
+   "name": "Anvil Slam",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Blacksmith's Hephaestus' Hammer, basic skill",
+   "damage": 350,
+   "cooldown": 2
+  },
+  {
+   "id": "arcane-assault",
+   "name": "Arcane Assault",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane",
+    "Thrust"
+   ],
+   "types": "Arcane, Thrust",
+   "source": "Spellblade only",
+   "unlock": "Spellblade prestige 5",
+   "damage": 400,
+   "cooldown": 4,
+   "applies": "Fragility",
+   "builds": "Radiance"
+  },
+  {
+   "id": "arcane-beam",
+   "name": "Arcane Beam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Shared pool",
+   "unlock": "250 elites",
+   "damage": 230,
+   "cooldown": 8,
+   "applies": "Brittle"
+  },
+  {
+   "id": "arcane-blade",
+   "name": "Arcane Blade",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Arcane",
+    "Swing"
+   ],
+   "types": "Arcane, Swing",
+   "source": "Spellblade only",
+   "unlock": "Spellblade prestige 50",
+   "damage": 850,
+   "cooldown": 5,
+   "builds": "Finesse, Radiance"
+  },
+  {
+   "id": "arcane-conjuration",
+   "name": "Arcane Conjuration",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Arcane Weaver only",
+   "unlock": "Arcane Weaver prestige 50",
+   "damage": 240,
+   "cooldown": 9,
+   "applies": "Brittle",
+   "builds": "Radiance"
+  },
+  {
+   "id": "arcane-disc",
+   "name": "Arcane Disc",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Shared pool",
+   "damage": 670,
+   "cooldown": 3.3,
+   "builds": "Radiance",
+   "traits": "Piercing"
+  },
+  {
+   "id": "arcane-explosion",
+   "name": "Arcane Explosion",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Arcane Weaver's Arcane Staff, special skill",
+   "unlock": "Unlock: Arcane Weaver",
+   "damage": 300,
+   "cooldown": 6,
+   "applies": "Brittle",
+   "builds": "Radiance"
+  },
+  {
+   "id": "arcane-mace",
+   "name": "Arcane Mace",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Arcane",
+    "Slam"
+   ],
+   "types": "Arcane, Slam",
+   "source": "Paladin's Arcane Scepter of Light, special skill",
+   "unlock": "Paladin weapon 3",
+   "damage": 700,
+   "cooldown": 4.3,
+   "builds": "Radiance"
+  },
+  {
+   "id": "arcane-missiles",
+   "name": "Arcane Missiles",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Arcane Weaver's Arcane Staff, basic skill",
+   "damage": 80,
+   "cooldown": 0.6,
+   "applies": "Brittle",
+   "builds": "Radiance"
+  },
+  {
+   "id": "arcane-orb",
+   "name": "Arcane Orb",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Arcane Weaver only",
+   "unlock": "Arcane Weaver prestige 20",
+   "damage": 360,
+   "cooldown": 5,
+   "builds": "Finesse, Radiance"
+  },
+  {
+   "id": "arcane-overload",
+   "name": "Arcane Overload",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane",
+    "Swing"
+   ],
+   "types": "Arcane, Swing",
+   "source": "Spellblade's Silver Spellblade, special skill",
+   "unlock": "Unlock: Spellblade",
+   "damage": 420,
+   "cooldown": 8,
+   "builds": "Radiance"
+  },
+  {
+   "id": "arcane-power",
+   "name": "Arcane Power",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Shared pool",
+   "unlock": "Level 50",
+   "cooldown": 30
+  },
+  {
+   "id": "arcane-pulse",
+   "name": "Arcane Pulse",
+   "firstSeen": "48-char-myrmidon",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Myrmidon's Melody of the Drowned, special skill",
+   "unlock": "Myrmidon weapon 5",
+   "damage": 250,
+   "cooldown": 8,
+   "applies": "Brittle"
+  },
+  {
+   "id": "arcane-reaping",
+   "name": "Arcane Reaping",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Arcane",
+    "Swing"
+   ],
+   "types": "Arcane, Swing",
+   "source": "Shaman's Starweaver’s Tail, basic skill",
+   "damage": 140,
+   "cooldown": 1.1
+  },
+  {
+   "id": "arcane-rift",
+   "name": "Arcane Rift",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Spellblade only",
+   "unlock": "Spellblade prestige 20",
+   "damage": 75,
+   "cooldown": 10,
+   "applies": "Fragility"
+  },
+  {
+   "id": "arcane-shield",
+   "name": "Arcane Shield",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Arcane Weaver only",
+   "unlock": "Arcane Weaver prestige 5",
+   "cooldown": 30
+  },
+  {
+   "id": "arcane-slash",
+   "name": "Arcane Slash",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane",
+    "Swing"
+   ],
+   "types": "Arcane, Swing",
+   "source": "Spellblade's Silver Spellblade, basic skill",
+   "damage": 170,
+   "cooldown": 1.1,
+   "builds": "Finesse, Radiance"
+  },
+  {
+   "id": "arcane-sparks",
+   "name": "Arcane Sparks",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Shared pool",
+   "damage": 530,
+   "cooldown": 4.7,
+   "builds": "Radiance",
+   "traits": "Piercing"
+  },
+  {
+   "id": "arcane-storm",
+   "name": "Arcane Storm",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Pyromancer's Emberweaver, special skill",
+   "unlock": "Pyromancer weapon 5",
+   "cooldown": 8,
+   "applies": "Fragility"
+  },
+  {
+   "id": "arctic-assault",
+   "name": "Arctic Assault",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Ice",
+    "Thrust"
+   ],
+   "types": "Ice, Thrust",
+   "source": "Spellblade's Icelord's Blade, basic skill",
+   "damage": 400,
+   "cooldown": 1.5,
+   "applies": "Disoriented",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "arctic-shot",
+   "name": "Arctic Shot",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Sentinel's Soulfrost, special skill",
+   "unlock": "Sentinel weapon 5",
+   "cooldown": 8,
+   "applies": "Slow"
+  },
+  {
+   "id": "armor-shatter",
+   "name": "Armor Shatter",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Shared pool",
+   "damage": 330,
+   "cooldown": 4,
+   "applies": "Shattered",
+   "builds": "Prowess"
+  },
+  {
+   "id": "avalanche",
+   "name": "Avalanche",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "unlock": "Bumble, intensity 13",
+   "damage": 700,
+   "cooldown": 5,
+   "applies": "Fragility, Slow"
+  },
+  {
+   "id": "backstab",
+   "name": "Backstab",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Assassin's Curved Daggers, special skill",
+   "unlock": "Assassin weapon 2",
+   "damage": 500,
+   "cooldown": 3,
+   "builds": "Finesse, Haste",
+   "traits": "Ambush"
+  },
+  {
+   "id": "summon-battle-moose",
+   "name": "Battle Moose",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Nature",
+    "Slam"
+   ],
+   "types": "Nature, Slam",
+   "source": "Beastmaster only",
+   "unlock": "Beastmaster prestige 20",
+   "damage": 285,
+   "cooldown": 40,
+   "applies": "Stun",
+   "traits": "Taunt"
+  },
+  {
+   "id": "battle-shout",
+   "name": "Battle Shout",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Barbarian's Blades of Damnation, special skill",
+   "unlock": "Barbarian weapon 5",
+   "damage": 400,
+   "cooldown": 4,
+   "applies": "Exposed",
+   "builds": "Form"
+  },
+  {
+   "id": "beacon-of-light",
+   "name": "Beacon of Light",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Paladin only",
+   "unlock": "Paladin prestige 5",
+   "damage": 120,
+   "cooldown": 8,
+   "applies": "Exposed",
+   "builds": "Purity"
+  },
+  {
+   "id": "bear-trap",
+   "name": "Bear Trap",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Hound Master only",
+   "unlock": "Hound Master prestige 20",
+   "damage": 360,
+   "cooldown": 3,
+   "applies": "Bleed, Weakness"
+  },
+  {
+   "id": "bestial-wrath",
+   "name": "Bestial Wrath",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Beastmaster only",
+   "unlock": "Beastmaster prestige 50",
+   "cooldown": 20
+  },
+  {
+   "id": "blacksmiths-surge",
+   "name": "Blacksmith’s Surge",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Electric",
+    "Slam"
+   ],
+   "types": "Electric, Slam",
+   "source": "Blacksmith's Hephaestus' Hammer, special skill",
+   "unlock": "Unlock: Blacksmith",
+   "cooldown": 8
+  },
+  {
+   "id": "blade-impale",
+   "name": "Blade Impale",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Samurai's Executioner's Burden, special skill",
+   "unlock": "Samurai weapon 3",
+   "damage": 500,
+   "cooldown": 6
+  },
+  {
+   "id": "bladed-chakram",
+   "name": "Bladed Chakram",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "damage": 550,
+   "cooldown": 4,
+   "builds": "Aptitude",
+   "traits": "Piercing"
+  },
+  {
+   "id": "blades-of-light",
+   "name": "Blades of Light",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy",
+    "Swing"
+   ],
+   "types": "Holy, Swing",
+   "source": "Paladin's Sacred Warhammer, basic skill",
+   "damage": 290,
+   "cooldown": 1.3,
+   "builds": "Prowess, Purity"
+  },
+  {
+   "id": "bladestorm",
+   "name": "Bladestorm",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Shared pool",
+   "unlock": "200 Lords",
+   "damage": 40,
+   "cooldown": 10
+  },
+  {
+   "id": "blazehound-shot",
+   "name": "Blazehound Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Hound Master's Vulcan’s Howl, basic skill",
+   "damage": 300,
+   "cooldown": 1.4
+  },
+  {
+   "id": "blazing-ray",
+   "name": "Blazing Ray",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Machinist's Coremelter GTX Ti, basic skill",
+   "damage": 100,
+   "cooldown": 10,
+   "applies": "Burn"
+  },
+  {
+   "id": "blizzard",
+   "name": "Blizzard",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "unlock": "300 Lords",
+   "damage": 130,
+   "cooldown": 7,
+   "applies": "Slow"
+  },
+  {
+   "id": "bloodlust",
+   "name": "Bloodlust",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Shared pool",
+   "unlock": "50,000 enemies",
+   "cooldown": 30
+  },
+  {
+   "id": "bloody-saw",
+   "name": "Bloody Saw",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Shared pool",
+   "unlock": "Level 25",
+   "damage": 110,
+   "cooldown": 5,
+   "applies": "Bleed",
+   "builds": "Finesse"
+  },
+  {
+   "id": "body-slam",
+   "name": "Body Slam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Shared pool",
+   "damage": 450,
+   "cooldown": 5,
+   "builds": "Prowess"
+  },
+  {
+   "id": "bolt-barrage",
+   "name": "Bolt Barrage",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Hound Master's Dragonfire Scattergun, basic skill",
+   "damage": 100,
+   "cooldown": 2,
+   "builds": "Aptitude"
+  },
+  {
+   "id": "bomb-barrage",
+   "name": "Bomb Barrage",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Shared pool",
+   "damage": 330,
+   "cooldown": 4,
+   "applies": "Bleed"
+  },
+  {
+   "id": "bombardment",
+   "name": "Bombardment",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Hound Master's Rusted Blaster, special skill",
+   "unlock": "Unlock: Hound Master",
+   "damage": 500,
+   "cooldown": 6,
+   "applies": "Bleed"
+  },
+  {
+   "id": "bone-pillar",
+   "name": "Bone Pillar",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Necromancer's Frozen Wraith, special skill",
+   "unlock": "Necromancer weapon 5",
+   "cooldown": 10,
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "brutal-slam",
+   "name": "Brutal Slam",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Beastmaster's Bonecrusher, basic skill",
+   "damage": 560,
+   "cooldown": 3,
+   "builds": "Prowess"
+  },
+  {
+   "id": "buckshot",
+   "name": "Buckshot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Hound Master's Riflemen's Vengeance, basic skill",
+   "damage": 280,
+   "cooldown": 1.8,
+   "builds": "Ammunition",
+   "traits": "Brutal"
+  },
+  {
+   "id": "summon-ballista",
+   "name": "Build Ballista",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "unlock": "Curse I: The Scorching Valley",
+   "damage": 170,
+   "cooldown": 15,
+   "traits": "Piercing"
+  },
+  {
+   "id": "bull-charge",
+   "name": "Bull Charge",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shaman only",
+   "unlock": "Shaman prestige 5",
+   "damage": 315,
+   "cooldown": 1.2,
+   "builds": "Ancestry"
+  },
+  {
+   "id": "burst-of-lead",
+   "name": "Burst of Lead",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Engineer's Ammo Devourer, basic skill",
+   "damage": 130,
+   "cooldown": 6,
+   "applies": "Dazed",
+   "builds": "Aptitude",
+   "traits": "Brutal"
+  },
+  {
+   "id": "call-lightning",
+   "name": "Call Lightning",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Elementalist's Scepter of Thunder, special skill",
+   "unlock": "Unlock: Elementalist",
+   "damage": 180,
+   "cooldown": 8,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "camors-arrow",
+   "name": "Camor's Arrow",
+   "firstSeen": "16-hidden-1",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "unlock": "Camor's Pylons, intensity 13",
+   "damage": 1200,
+   "cooldown": 4,
+   "applies": "Fragility, Stun"
+  },
+  {
+   "id": "cannon-barrage",
+   "name": "Cannon Barrage",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Cursed Captain's Admiral’s Might, basic skill",
+   "damage": 180,
+   "cooldown": 2
+  },
+  {
+   "id": "carnage",
+   "name": "Carnage",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Death Knight's Last Sentence, special skill",
+   "unlock": "Death Knight weapon 3",
+   "damage": 140,
+   "cooldown": 5.8,
+   "builds": "Bulwark, Finesse"
+  },
+  {
+   "id": "carrion-crows",
+   "name": "Carrion Crows",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Necromancer's Grimtalon's Scourge, special skill",
+   "unlock": "Necromancer weapon 4",
+   "cooldown": 2.5,
+   "applies": "Disarray",
+   "traits": "CrossCast"
+  },
+  {
+   "id": "summon-cave-bear",
+   "name": "Cave Bear",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Nature",
+    "Slam"
+   ],
+   "types": "Nature, Slam",
+   "source": "Beastmaster's Bonecrusher, special skill",
+   "unlock": "Beastmaster weapon 3",
+   "damage": 200,
+   "cooldown": 60,
+   "traits": "Taunt"
+  },
+  {
+   "id": "celestial-retribution",
+   "name": "Celestial Retribution",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Arcane Weaver's Benedictio, Staff of Dawn, special skill",
+   "unlock": "Arcane Weaver weapon 3",
+   "damage": 200,
+   "cooldown": 6,
+   "applies": "Exposed",
+   "builds": "Purity"
+  },
+  {
+   "id": "chain-lightning",
+   "name": "Chain Lightning",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Shared pool",
+   "damage": 460,
+   "cooldown": 4,
+   "applies": "Distracted",
+   "builds": "Electrified"
+  },
+  {
+   "id": "chaos-bolt",
+   "name": "Chaos Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Shared pool",
+   "cooldown": 5,
+   "traits": "CrossCast, Precise"
+  },
+  {
+   "id": "chaos-eruption",
+   "name": "Chaos Eruption",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Pyromancer's Shard of Chaos, special skill",
+   "unlock": "Pyromancer weapon 3",
+   "damage": 40,
+   "cooldown": 5,
+   "applies": "Burn",
+   "traits": "CrossCast"
+  },
+  {
+   "id": "summon-chaos-golem",
+   "name": "Chaos Golem",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Shared pool",
+   "cooldown": 60,
+   "applies": "Disarray",
+   "traits": "Taunt"
+  },
+  {
+   "id": "chaos-totem",
+   "name": "Chaos Totem",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Chaoswalker only",
+   "unlock": "Chaoswalker prestige 20",
+   "cooldown": 15,
+   "applies": "Disarray"
+  },
+  {
+   "id": "chaos-wave",
+   "name": "Chaos Wave",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Chaoswalker only",
+   "unlock": "Chaoswalker prestige 5",
+   "cooldown": 3,
+   "traits": "Brutal, CrossCast"
+  },
+  {
+   "id": "chaotic-explosion",
+   "name": "Chaotic Explosion",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Shared pool",
+   "cooldown": 5,
+   "traits": "CrossCast, Impactful"
+  },
+  {
+   "id": "chaotic-inferno",
+   "name": "Chaotic Inferno",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Pyromancer's Shard of Chaos, basic skill",
+   "cooldown": 8,
+   "applies": "Disarray"
+  },
+  {
+   "id": "chaotic-missile",
+   "name": "Chaotic Missile",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Chaoswalker's Skull of Draxiz, basic skill",
+   "cooldown": 1.5,
+   "traits": "CrossCast, Piercing"
+  },
+  {
+   "id": "chaotic-onslaught",
+   "name": "Chaotic Onslaught",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Legionnaire's Crimson Bastion, basic skill",
+   "cooldown": 6,
+   "applies": "Disarray"
+  },
+  {
+   "id": "chaotic-surge",
+   "name": "Chaotic Surge",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Demon Hunter only",
+   "unlock": "Demon Hunter prestige 50",
+   "cooldown": 17,
+   "applies": "Disarray"
+  },
+  {
+   "id": "chaotic-swirl",
+   "name": "Chaotic Swirl",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Arcane Weaver's Pandemonium, Spire of Chaos, special skill",
+   "unlock": "Arcane Weaver weapon 5",
+   "cooldown": 5
+  },
+  {
+   "id": "chromatic-bolt",
+   "name": "Chromatic Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane",
+    "Chaos",
+    "Ice",
+    "Nature",
+    "Fire",
+    "Electric",
+    "Shadow",
+    "Holy",
+    "Projectile",
+    "Bomb",
+    "Blast",
+    "Earth"
+   ],
+   "types": "Arcane, Chaos, Ice, Nature, Fire, Electric, Shadow, Holy, Projectile, Bomb, Blast, Earth",
+   "source": "Shared pool",
+   "unlock": "14 characters",
+   "damage": 270,
+   "cooldown": 5.5,
+   "applies": "a random damaging effect"
+  },
+  {
+   "id": "chromatic-slash",
+   "name": "Chromatic Slash",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Arcane",
+    "Chaos",
+    "Ice",
+    "Nature",
+    "Fire",
+    "Electric",
+    "Shadow",
+    "Holy",
+    "Swing",
+    "Thrust",
+    "Slam",
+    "Earth"
+   ],
+   "types": "Arcane, Chaos, Ice, Nature, Fire, Electric, Shadow, Holy, Swing, Thrust, Slam, Earth",
+   "source": "Shared pool",
+   "unlock": "22 characters",
+   "damage": 325,
+   "cooldown": 3
+  },
+  {
+   "id": "cleansing-strike",
+   "name": "Cleansing Strike",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Holy",
+    "Swing"
+   ],
+   "types": "Holy, Swing",
+   "source": "Shaman's Luminarch's Sacred Lash, basic skill",
+   "damage": 280,
+   "cooldown": 1,
+   "builds": "Ancestry, Purity"
+  },
+  {
+   "id": "cluster-bomb",
+   "name": "Cluster Bomb",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Sentinel's Siege Recurve Bow, special skill",
+   "unlock": "Sentinel weapon 2",
+   "damage": 830,
+   "cooldown": 5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "cobra-totem",
+   "name": "Cobra Totem",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Shaman only",
+   "unlock": "Shaman prestige 20",
+   "damage": 100,
+   "cooldown": 7,
+   "applies": "Poison, Weakness"
+  },
+  {
+   "id": "coercion",
+   "name": "Coercion",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Samurai's Chaotic Oath, basic skill",
+   "cooldown": 3
+  },
+  {
+   "id": "combustion",
+   "name": "Combustion",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Shared pool",
+   "cooldown": 7,
+   "applies": "Burn"
+  },
+  {
+   "id": "conflagrate",
+   "name": "Conflagrate",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Pyromancer only",
+   "unlock": "Pyromancer prestige 50",
+   "damage": 500,
+   "cooldown": 8,
+   "applies": "Burn"
+  },
+  {
+   "id": "contagion",
+   "name": "Contagion",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Death Knight only",
+   "unlock": "Death Knight prestige 20",
+   "damage": 200,
+   "cooldown": 7,
+   "applies": "Poison"
+  },
+  {
+   "id": "contaminated-cut",
+   "name": "Contaminated Cut",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Elementalist's Scepter of Nature, basic skill",
+   "damage": 300,
+   "cooldown": 4,
+   "applies": "Poison"
+  },
+  {
+   "id": "corpse-rain",
+   "name": "Corpse Rain",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Death Knight's Bone Collector, special skill",
+   "unlock": "Death Knight weapon 5",
+   "damage": 700,
+   "cooldown": 8,
+   "applies": "Shattered"
+  },
+  {
+   "id": "corrosion",
+   "name": "Corrosion",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Chaoswalker's Artifact of Corruption, special skill",
+   "unlock": "Chaoswalker weapon 2",
+   "damage": 200,
+   "cooldown": 8,
+   "applies": "Poison"
+  },
+  {
+   "id": "corrosive-spear",
+   "name": "Corrosive Spear",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Legionnaire's Fang of Vipernus, basic skill",
+   "damage": 300,
+   "cooldown": 1.4,
+   "applies": "Poison",
+   "builds": "Vigor"
+  },
+  {
+   "id": "crushing-darkness",
+   "name": "Crushing Darkness",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Chaoswalker's Voidwalker's Echo, special skill",
+   "unlock": "Chaoswalker weapon 5",
+   "damage": 400,
+   "cooldown": 8
+  },
+  {
+   "id": "crystal-shard",
+   "name": "Crystal Shard",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Machinist's Soulcore MK-V, special skill",
+   "unlock": "Unlock: Machinist",
+   "damage": 400,
+   "cooldown": 1.8
+  },
+  {
+   "id": "cursed-rune",
+   "name": "Cursed Rune",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Demon Hunter's Bonereaper, special skill",
+   "unlock": "Demon Hunter weapon 4",
+   "damage": 110,
+   "cooldown": 5.5,
+   "applies": "Doom"
+  },
+  {
+   "id": "cursed-shot",
+   "name": "Cursed Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Cursed Captain's Wrath of the Old Gods, basic skill",
+   "damage": 360,
+   "cooldown": 3,
+   "builds": "Aptitude"
+  },
+  {
+   "id": "cyclone-shot",
+   "name": "Cyclone Shot",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Hound Master's Dragonfire Scattergun, special skill",
+   "unlock": "Hound Master weapon 4",
+   "damage": 170,
+   "cooldown": 3,
+   "builds": "Aptitude"
+  },
+  {
+   "id": "dark-swarm",
+   "name": "Dark Swarm",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Pyromancer's Damnatus, Spire of Shadows, basic skill",
+   "cooldown": 3,
+   "applies": "Disoriented, Doom"
+  },
+  {
+   "id": "death-claw",
+   "name": "Death Claw",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Shared pool",
+   "unlock": "Curse II: The Caves of Dhal Zhog",
+   "cooldown": 5,
+   "traits": "CrossCast"
+  },
+  {
+   "id": "death-vortex",
+   "name": "Death Vortex",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Shared pool",
+   "unlock": "Win under 12 minutes",
+   "cooldown": 8,
+   "applies": "Doom"
+  },
+  {
+   "id": "death-and-decay",
+   "name": "Death and Decay",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Chaoswalker's Voidwalker's Echo, basic skill",
+   "cooldown": 7
+  },
+  {
+   "id": "debilitating-bomb",
+   "name": "Debilitating Bomb",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Assassin's Grenadier's Mark, basic skill",
+   "damage": 420,
+   "cooldown": 1.5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "demolish",
+   "name": "Demolish",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Barbarian's Skullbreaker, special skill",
+   "unlock": "Barbarian weapon 2",
+   "damage": 420,
+   "cooldown": 7,
+   "builds": "Colossal",
+   "traits": "Brutal"
+  },
+  {
+   "id": "demonic-breath",
+   "name": "Demonic Breath",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Demon Hunter only",
+   "unlock": "Demon Hunter prestige 5",
+   "cooldown": 4,
+   "applies": "Stun, Disarray"
+  },
+  {
+   "id": "disruptive-slam",
+   "name": "Disruptive Slam",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Legionnaire's Crimson Bastion, special skill",
+   "unlock": "Legionnaire weapon 5",
+   "cooldown": 4
+  },
+  {
+   "id": "double-slash",
+   "name": "Double Slash",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Shared pool",
+   "damage": 440,
+   "cooldown": 1.4,
+   "applies": "Debilitated",
+   "builds": "Bulwark, Finesse"
+  },
+  {
+   "id": "dreadful-grenade",
+   "name": "Dreadful Grenade",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Demon Hunter's Demonic Launcher, special skill",
+   "unlock": "Demon Hunter weapon 3",
+   "cooldown": 10
+  },
+  {
+   "id": "drilling-rig",
+   "name": "Drilling Rig",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Engineer's Seismic Cannon, special skill",
+   "unlock": "Engineer weapon 5",
+   "damage": 850,
+   "cooldown": 10,
+   "applies": "Brittle",
+   "builds": "Colossal"
+  },
+  {
+   "id": "ezmechanical-spider",
+   "name": "EZ Mechanical Spider",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Engineer's EZ Robot Launcher XT-1, special skill",
+   "unlock": "Engineer weapon 2",
+   "damage": 130,
+   "cooldown": 30,
+   "applies": "Shattered",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "ezsentry",
+   "name": "EZ Sentry",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Engineer's EZ Robot Launcher XT-1, basic skill",
+   "damage": 100,
+   "cooldown": 8,
+   "applies": "Bleed",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "earth-bolt",
+   "name": "Earth Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shared pool",
+   "damage": 400,
+   "cooldown": 1.3,
+   "builds": "Colossal"
+  },
+  {
+   "id": "earth-shield",
+   "name": "Earth Shield",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shared pool",
+   "unlock": "Curse II: The Scorching Valley",
+   "damage": 500,
+   "cooldown": 12,
+   "builds": "Resilience"
+  },
+  {
+   "id": "earth-shot",
+   "name": "Earth Shot",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Engineer's Seismic Cannon, basic skill",
+   "damage": 150,
+   "cooldown": 1.8,
+   "builds": "Colossal"
+  },
+  {
+   "id": "earthbreaker",
+   "name": "Earthbreaker",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shaman's Tharuun's Lasher, basic skill",
+   "damage": 350,
+   "cooldown": 1.4,
+   "builds": "Colossal"
+  },
+  {
+   "id": "earthquake",
+   "name": "Earthquake",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shared pool",
+   "damage": 230,
+   "cooldown": 10,
+   "applies": "Brittle",
+   "builds": "Colossal"
+  },
+  {
+   "id": "echoing-rupture",
+   "name": "Echoing Rupture",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Samurai's Executioner's Burden, basic skill",
+   "damage": 150,
+   "cooldown": 2
+  },
+  {
+   "id": "egg-shooter",
+   "name": "Egg Shooter",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "unlock": "Ruanok, intensity 0",
+   "damage": 250,
+   "cooldown": 7,
+   "applies": "Dazed"
+  },
+  {
+   "id": "eldritch-grasp",
+   "name": "Eldritch Grasp",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Cursed Captain only",
+   "unlock": "Cursed Captain prestige 50",
+   "damage": 180,
+   "cooldown": 2,
+   "builds": "Cursed"
+  },
+  {
+   "id": "electric-strike",
+   "name": "Electric Strike",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Monkey King only",
+   "unlock": "Monkey King prestige 5",
+   "damage": 200,
+   "cooldown": 1.7,
+   "builds": "Electrified"
+  },
+  {
+   "id": "ember-discharge",
+   "name": "Ember Discharge",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Machinist's Coremelter GTX Ti, special skill",
+   "unlock": "Machinist weapon 3",
+   "cooldown": 6
+  },
+  {
+   "id": "energizer",
+   "name": "Energizer",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Engineer's Volt Cannon, basic skill",
+   "unlock": "Engineer weapon 3",
+   "damage": 220,
+   "cooldown": 1,
+   "builds": "Electrified"
+  },
+  {
+   "id": "eviscerate",
+   "name": "Eviscerate",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Assassin's Worn Daggers, special skill",
+   "unlock": "Unlock: Assassin",
+   "damage": 580,
+   "cooldown": 2,
+   "applies": "Bleed",
+   "builds": "Form, Haste",
+   "traits": "Ambush"
+  },
+  {
+   "id": "expansive-throw",
+   "name": "Expansive Throw",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Monkey King only",
+   "unlock": "Monkey King prestige 50",
+   "damage": 150,
+   "cooldown": 1.6,
+   "builds": "Prowess"
+  },
+  {
+   "id": "explosive-arrows",
+   "name": "Explosive Arrows",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Sentinel's Siege Recurve Bow, basic skill",
+   "damage": 100,
+   "cooldown": 1.1,
+   "applies": "Bleed",
+   "traits": "Devastating"
+  },
+  {
+   "id": "explosive-shot",
+   "name": "Explosive Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Shared pool",
+   "damage": 650,
+   "cooldown": 5,
+   "applies": "Shattered",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "explosive-trap",
+   "name": "Explosive Trap",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Shared pool",
+   "damage": 600,
+   "cooldown": 3,
+   "applies": "Bleed, Disoriented"
+  },
+  {
+   "id": "fan-of-arrows",
+   "name": "Fan of Arrows",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Demon Hunter's Soul Curser, special skill",
+   "unlock": "Demon Hunter weapon 5",
+   "damage": 190,
+   "cooldown": 6
+  },
+  {
+   "id": "fan-of-bombs",
+   "name": "Fan of Bombs",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Swing",
+    "Bomb"
+   ],
+   "types": "Swing, Bomb",
+   "source": "Assassin's Grenadier's Mark, special skill",
+   "unlock": "Assassin weapon 3",
+   "damage": 380,
+   "cooldown": 6,
+   "applies": "Bleed, Fragility",
+   "builds": "Finesse"
+  },
+  {
+   "id": "festering-strike",
+   "name": "Festering Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature",
+    "Swing"
+   ],
+   "types": "Nature, Swing",
+   "source": "Death Knight's Greatsword of Corruption, basic skill",
+   "damage": 125,
+   "cooldown": 1.6,
+   "applies": "Poison, Weakness"
+  },
+  {
+   "id": "fiery-blades",
+   "name": "Fiery Blades",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire",
+    "Swing"
+   ],
+   "types": "Fire, Swing",
+   "source": "Spellblade's Scorching Edge, special skill",
+   "unlock": "Spellblade weapon 4",
+   "damage": 70,
+   "cooldown": 15,
+   "applies": "Burn"
+  },
+  {
+   "id": "fiery-missiles",
+   "name": "Fiery Missiles",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Arcane Weaver's Ignis, Greatstaff of Despair, basic skill",
+   "damage": 5,
+   "cooldown": 0.7,
+   "applies": "Burn"
+  },
+  {
+   "id": "fire-bolt",
+   "name": "Fire Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Shared pool",
+   "damage": 300,
+   "cooldown": 2,
+   "applies": "Burn, Weakness"
+  },
+  {
+   "id": "fire-pillar",
+   "name": "Fire Pillar",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Arcane Weaver's Ignis, Greatstaff of Despair, special skill",
+   "unlock": "Arcane Weaver weapon 2",
+   "damage": 500,
+   "cooldown": 5,
+   "applies": "Burn, Weakness"
+  },
+  {
+   "id": "fire-slash",
+   "name": "Fire Slash",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Pyromancer's Firestarter, basic skill",
+   "damage": 100,
+   "cooldown": 1.6,
+   "applies": "Burn",
+   "builds": "Haste"
+  },
+  {
+   "id": "fire-walk",
+   "name": "Fire Walk",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Pyromancer's Firestarter, special skill",
+   "unlock": "Unlock: Pyromancer",
+   "cooldown": 12,
+   "applies": "Burn"
+  },
+  {
+   "id": "fire-wall",
+   "name": "Fire Wall",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Pyromancer only",
+   "unlock": "Pyromancer prestige 5",
+   "cooldown": 8,
+   "applies": "Burn, Weakness"
+  },
+  {
+   "id": "firestorm",
+   "name": "Firestorm",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire",
+    "Swing"
+   ],
+   "types": "Fire, Swing",
+   "source": "Spellblade's Scorching Edge, basic skill",
+   "damage": 60,
+   "cooldown": 7,
+   "applies": "Burn",
+   "builds": "Haste"
+  },
+  {
+   "id": "fissure-strike",
+   "name": "Fissure Strike",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Paladin's Dawnbreaker's Mace, basic skill",
+   "damage": 200,
+   "cooldown": 2.7,
+   "builds": "Prowess, Resilience"
+  },
+  {
+   "id": "flame-syphon",
+   "name": "Flame Syphon",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Machinist only",
+   "unlock": "Machinist prestige 5",
+   "damage": 50,
+   "cooldown": 5
+  },
+  {
+   "id": "flame-wave",
+   "name": "Flame Wave",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Shared pool",
+   "unlock": "Level 40",
+   "damage": 280,
+   "cooldown": 4,
+   "applies": "Burn, Shattered"
+  },
+  {
+   "id": "flamethrower",
+   "name": "Flamethrower",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Shared pool",
+   "unlock": "1,500 elites",
+   "cooldown": 7,
+   "applies": "Burn"
+  },
+  {
+   "id": "flaming-spiral",
+   "name": "Flaming Spiral",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Fire",
+    "Swing"
+   ],
+   "types": "Fire, Swing",
+   "source": "Shaman's Maldrakar's Flamelash, basic skill",
+   "damage": 120,
+   "cooldown": 1.7
+  },
+  {
+   "id": "fleet-strike",
+   "name": "Fleet Strike",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Cursed Captain's Admiral’s Might, special skill",
+   "unlock": "Cursed Captain weapon 3",
+   "damage": 150,
+   "cooldown": 4.5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "flesh-impale",
+   "name": "Flesh Impale",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Barbarian's Blades of Damnation, basic skill",
+   "damage": 280,
+   "cooldown": 1.4
+  },
+  {
+   "id": "flurry",
+   "name": "Flurry",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Shared pool",
+   "damage": 100,
+   "cooldown": 8,
+   "applies": "Bleed",
+   "builds": "Form"
+  },
+  {
+   "id": "fractured-volley",
+   "name": "Fractured Volley",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Arcane Weaver's Pandemonium, Spire of Chaos, basic skill",
+   "cooldown": 0.6
+  },
+  {
+   "id": "fracturing-blow",
+   "name": "Fracturing Blow",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Monkey King's Might of the Mountains, basic skill",
+   "damage": 140,
+   "cooldown": 1.5,
+   "builds": "Colossal"
+  },
+  {
+   "id": "frag-shot",
+   "name": "Frag Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "damage": 170,
+   "cooldown": 5,
+   "applies": "Dazed",
+   "builds": "Aptitude"
+  },
+  {
+   "id": "freezing-blow",
+   "name": "Freezing Blow",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Ice",
+    "Blast"
+   ],
+   "types": "Ice, Blast",
+   "source": "Elementalist's Scepter of Frost, special skill",
+   "unlock": "Elementalist weapon 2",
+   "damage": 615,
+   "cooldown": 2.6,
+   "applies": "Slow",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "frenzied-bunnies",
+   "name": "Frenzied Bunnies",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Shared pool",
+   "unlock": "Ruanok, intensity 24",
+   "cooldown": 4,
+   "applies": "Disarray"
+  },
+  {
+   "id": "frost-aura",
+   "name": "Frost Aura",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Machinist's Hailstorm SUB-0, basic skill",
+   "cooldown": 6,
+   "applies": "Slow"
+  },
+  {
+   "id": "frost-beam",
+   "name": "Frost Beam",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Arcane Weaver's Glacies, Rod of Eternal Ice, basic skill",
+   "damage": 230,
+   "cooldown": 3,
+   "applies": "Slow",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "frost-bolt",
+   "name": "Frost Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "damage": 360,
+   "cooldown": 0.9,
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "frost-strike",
+   "name": "Frost Strike",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Ice",
+    "Swing"
+   ],
+   "types": "Ice, Swing",
+   "source": "Death Knight's Wintersorrow, basic skill",
+   "damage": 250,
+   "cooldown": 1.4,
+   "applies": "Fragility",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "frost-totem",
+   "name": "Frost Totem",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "unlock": "Curse IV: The Frozen Wastelands",
+   "damage": 130,
+   "cooldown": 8,
+   "applies": "Slow"
+  },
+  {
+   "id": "frozen-blade",
+   "name": "Frozen Blade",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Ice",
+    "Swing"
+   ],
+   "types": "Ice, Swing",
+   "source": "Spellblade's Icelord's Blade, special skill",
+   "unlock": "Spellblade weapon 3",
+   "damage": 450,
+   "cooldown": 5,
+   "builds": "Icy Veins",
+   "traits": "Devastating"
+  },
+  {
+   "id": "frozen-salvo",
+   "name": "Frozen Salvo",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Sentinel's Soulfrost, basic skill",
+   "damage": 120,
+   "cooldown": 1.8,
+   "applies": "Slow"
+  },
+  {
+   "id": "frozen-shard",
+   "name": "Frozen Shard",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Myrmidon's Song of the Sirens, special skill",
+   "unlock": "Unlock: Myrmidon",
+   "damage": 900,
+   "cooldown": 3.5,
+   "applies": "Slow",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "frozen-warhammer",
+   "name": "Frozen Warhammer",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Ice",
+    "Slam"
+   ],
+   "types": "Ice, Slam",
+   "source": "Elementalist only",
+   "unlock": "Elementalist prestige 20",
+   "damage": 610,
+   "cooldown": 4,
+   "applies": "Slow",
+   "builds": "Icy Veins, Prowess"
+  },
+  {
+   "id": "fury-of-the-depths",
+   "name": "Fury of the Depths",
+   "firstSeen": "48-char-myrmidon",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Myrmidon's Wail of the Reefs, special skill",
+   "unlock": "Myrmidon weapon 4",
+   "damage": 250,
+   "cooldown": 6,
+   "builds": "Resilience"
+  },
+  {
+   "id": "gathering-shadows",
+   "name": "Gathering Shadows",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Pyromancer's Damnatus, Spire of Shadows, special skill",
+   "unlock": "Pyromancer weapon 4",
+   "cooldown": 8,
+   "applies": "Doom"
+  },
+  {
+   "id": "geomagnetic-pulse",
+   "name": "Geomagnetic Pulse",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Elementalist's Scepter of Earth, basic skill",
+   "damage": 350,
+   "cooldown": 3,
+   "builds": "Colossal"
+  },
+  {
+   "id": "ghostly-burst",
+   "name": "Ghostly Burst",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Cursed Captain's Wrath of the Old Gods, special skill",
+   "unlock": "Cursed Captain weapon 4",
+   "damage": 100,
+   "cooldown": 6.5
+  },
+  {
+   "id": "glacial-affinity",
+   "name": "Glacial Affinity",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Death Knight's Wintersorrow, special skill",
+   "unlock": "Death Knight weapon 4",
+   "cooldown": 30,
+   "applies": "Slow"
+  },
+  {
+   "id": "glacial-trident",
+   "name": "Glacial Trident",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice",
+    "Thrust"
+   ],
+   "types": "Ice, Thrust",
+   "source": "Myrmidon's Song of the Sirens, basic skill",
+   "damage": 260,
+   "cooldown": 2.5,
+   "applies": "Slow",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "glacier",
+   "name": "Glacier",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "damage": 450,
+   "cooldown": 3,
+   "applies": "Disoriented, Slow"
+  },
+  {
+   "id": "gods-rebuke",
+   "name": "God's Rebuke",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Paladin's Golden Lion's Crusher, special skill",
+   "unlock": "Paladin weapon 5",
+   "damage": 350,
+   "cooldown": 5
+  },
+  {
+   "id": "ground-break",
+   "name": "Ground Break",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Shared pool",
+   "damage": 670,
+   "cooldown": 4,
+   "builds": "Prowess",
+   "traits": "Piercing"
+  },
+  {
+   "id": "ground-slam",
+   "name": "Ground Slam",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Barbarian's Bloodgod's Legacy, special skill",
+   "unlock": "Barbarian weapon 4",
+   "damage": 420,
+   "cooldown": 3,
+   "applies": "Bleed",
+   "builds": "Prowess"
+  },
+  {
+   "id": "guided-missiles",
+   "name": "Guided Missiles",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Engineer's Ammo Devourer, special skill",
+   "unlock": "Unlock: Engineer",
+   "damage": 420,
+   "cooldown": 4,
+   "builds": "Aptitude",
+   "traits": "Impactful"
+  },
+  {
+   "id": "gunpowder-burst",
+   "name": "Gunpowder Burst",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Cursed Captain's Iron Tide, special skill",
+   "unlock": "Unlock: Cursed Captain",
+   "damage": 600,
+   "builds": "Ammunition"
+  },
+  {
+   "id": "gunpowder-strike",
+   "name": "Gunpowder Strike",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Monkey King's Trickster's Boomstick, basic skill",
+   "damage": 160,
+   "cooldown": 1.2,
+   "applies": "Bleed, Weakness"
+  },
+  {
+   "id": "hammer-of-justice",
+   "name": "Hammer of Justice",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Holy",
+    "Swing"
+   ],
+   "types": "Holy, Swing",
+   "source": "Paladin's Harbinger of Justice, special skill",
+   "unlock": "Paladin weapon 2",
+   "damage": 240,
+   "cooldown": 1.8,
+   "builds": "Finesse, Purity",
+   "traits": "Piercing"
+  },
+  {
+   "id": "hammer-of-wrath",
+   "name": "Hammer of Wrath",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Electric",
+    "Slam"
+   ],
+   "types": "Electric, Slam",
+   "source": "Paladin's Golden Lion's Crusher, basic skill",
+   "damage": 200,
+   "cooldown": 2
+  },
+  {
+   "id": "heartbreak-orbs",
+   "name": "Heartbreak Orbs",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "unlock": "Camor's Pylons, intensity 0",
+   "damage": 345,
+   "cooldown": 4,
+   "builds": "Aptitude",
+   "traits": "Precise"
+  },
+  {
+   "id": "heartrending-strike",
+   "name": "Heartrending Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Shared pool",
+   "unlock": "Camor's Pylons, intensity 24",
+   "damage": 230,
+   "cooldown": 1.7,
+   "applies": "Fragility",
+   "builds": "Bulwark, Finesse"
+  },
+  {
+   "id": "heat-explosion",
+   "name": "Heat Explosion",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Elementalist's Scepter of Flame, special skill",
+   "unlock": "Elementalist weapon 3",
+   "cooldown": 7,
+   "applies": "Burn"
+  },
+  {
+   "id": "heavy-artillery",
+   "name": "Heavy Artillery",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Engineer only",
+   "unlock": "Engineer prestige 5",
+   "damage": 180,
+   "cooldown": 12,
+   "applies": "Bleed, Weakness",
+   "traits": "Impactful"
+  },
+  {
+   "id": "heavy-strike",
+   "name": "Heavy Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Barbarian's Bloodgod's Legacy, basic skill",
+   "damage": 170,
+   "cooldown": 1.7,
+   "applies": "Bleed",
+   "builds": "Prowess, Resilience"
+  },
+  {
+   "id": "hellspawn-grenade",
+   "name": "Hellspawn Grenade",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Demon Hunter's Demonic Launcher, basic skill",
+   "damage": 550,
+   "cooldown": 1.7
+  },
+  {
+   "id": "heroic-strike",
+   "name": "Heroic Strike",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Paladin's Harbinger of Justice, basic skill",
+   "damage": 550,
+   "cooldown": 2.1,
+   "builds": "Finesse, Purity"
+  },
+  {
+   "id": "high-voltage",
+   "name": "High Voltage",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Machinist only",
+   "unlock": "Machinist prestige 50",
+   "damage": 225,
+   "cooldown": 6
+  },
+  {
+   "id": "holy-beam",
+   "name": "Holy Beam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shared pool",
+   "damage": 400,
+   "cooldown": 2,
+   "builds": "Purity, Prowess"
+  },
+  {
+   "id": "holy-fire",
+   "name": "Holy Fire",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Paladin's Sacred Warhammer, special skill",
+   "unlock": "Unlock: Paladin",
+   "damage": 310,
+   "cooldown": 4,
+   "builds": "Purity"
+  },
+  {
+   "id": "holy-frenzy",
+   "name": "Holy Frenzy",
+   "firstSeen": "48-char-myrmidon",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Myrmidon's Hymn of the Depths, special skill",
+   "unlock": "Myrmidon weapon 3",
+   "damage": 180,
+   "cooldown": 8,
+   "applies": "Dazed",
+   "builds": "Purity"
+  },
+  {
+   "id": "summon-ice-fiend",
+   "name": "Ice Fiend",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Necromancer's Frozen Wraith, basic skill",
+   "damage": 250,
+   "cooldown": 20,
+   "applies": "Slow"
+  },
+  {
+   "id": "ice-resonance",
+   "name": "Ice Resonance",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Machinist only",
+   "unlock": "Machinist prestige 20",
+   "damage": 800,
+   "cooldown": 7
+  },
+  {
+   "id": "ice-shield",
+   "name": "Ice Shield",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Arcane Weaver's Glacies, Rod of Eternal Ice, special skill",
+   "unlock": "Arcane Weaver weapon 4",
+   "damage": 580,
+   "cooldown": 8,
+   "applies": "Fragility, Slow"
+  },
+  {
+   "id": "ice-vortex",
+   "name": "Ice Vortex",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "damage": 820,
+   "cooldown": 4,
+   "applies": "Slow"
+  },
+  {
+   "id": "ignition-spiral",
+   "name": "Ignition Spiral",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Samurai's Last Ember, special skill",
+   "unlock": "Samurai weapon 4",
+   "damage": 275,
+   "cooldown": 3
+  },
+  {
+   "id": "immortals-blessing",
+   "name": "Immortal's Blessing",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Monkey King's Celestial Staff, special skill",
+   "unlock": "Monkey King weapon 5",
+   "damage": 1000,
+   "applies": "Exposed",
+   "builds": "Purity"
+  },
+  {
+   "id": "incandescent-totem",
+   "name": "Incandescent Totem",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shaman's Luminarch's Sacred Lash, special skill",
+   "unlock": "Shaman weapon 5",
+   "damage": 130,
+   "cooldown": 10
+  },
+  {
+   "id": "incinerating-spear",
+   "name": "Incinerating Spear",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Legionnaire's Vulcan's Impaler, special skill",
+   "unlock": "Legionnaire weapon 4",
+   "damage": 340,
+   "cooldown": 1.5,
+   "applies": "Burn",
+   "builds": "Form"
+  },
+  {
+   "id": "incisive-strike",
+   "name": "Incisive Strike",
+   "firstSeen": "48-char-myrmidon",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Myrmidon's Chant of the Claws, special skill",
+   "unlock": "Myrmidon weapon 2",
+   "damage": 410,
+   "cooldown": 4,
+   "traits": "Piercing"
+  },
+  {
+   "id": "infected-shot",
+   "name": "Infected Shot",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Chaoswalker's Artifact of Corruption, basic skill",
+   "damage": 60,
+   "cooldown": 0.6,
+   "applies": "Poison"
+  },
+  {
+   "id": "intimidating-shout",
+   "name": "Intimidating Shout",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Legionnaire only",
+   "unlock": "Legionnaire prestige 5",
+   "damage": 480,
+   "cooldown": 6,
+   "applies": "Distracted"
+  },
+  {
+   "id": "jaw-storm",
+   "name": "Jawstorm",
+   "firstSeen": "48-char-myrmidon",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Myrmidon only",
+   "unlock": "Myrmidon prestige 50",
+   "damage": 80,
+   "cooldown": 8,
+   "applies": "Fragility",
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "jupiters-spear",
+   "name": "Jupiter's Spear",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Electric",
+    "Thrust"
+   ],
+   "types": "Electric, Thrust",
+   "source": "Legionnaire's Jupiter's Reach, basic skill",
+   "damage": 120,
+   "cooldown": 3,
+   "applies": "Distracted",
+   "builds": "Electrified"
+  },
+  {
+   "id": "krakens-rum",
+   "name": "Kraken's Rum",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Cursed Captain only",
+   "unlock": "Cursed Captain prestige 20",
+   "cooldown": 20,
+   "applies": "Fragility"
+  },
+  {
+   "id": "last-stand",
+   "name": "Last Stand",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Samurai only",
+   "unlock": "Samurai prestige 5",
+   "cooldown": 6
+  },
+  {
+   "id": "lava-howl",
+   "name": "Lava Howl",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Hound Master's Vulcan’s Howl, special skill",
+   "unlock": "Hound Master weapon 5",
+   "damage": 550,
+   "cooldown": 5
+  },
+  {
+   "id": "lava-shield",
+   "name": "Lava Shield",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Elementalist only",
+   "unlock": "Elementalist prestige 5",
+   "damage": 450,
+   "cooldown": 6,
+   "applies": "Burn, Shattered"
+  },
+  {
+   "id": "lethal-blade",
+   "name": "Lethal Blade",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Death Knight's Greatsword of Corruption, special skill",
+   "unlock": "Death Knight weapon 2",
+   "damage": 300,
+   "cooldown": 5,
+   "applies": "Poison"
+  },
+  {
+   "id": "light-beam",
+   "name": "Light Beam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shared pool",
+   "unlock": "500 elites",
+   "damage": 140,
+   "cooldown": 8,
+   "applies": "Exposed"
+  },
+  {
+   "id": "lightning-beam",
+   "name": "Lightning Beam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Elementalist's Scepter of Thunder, basic skill",
+   "damage": 135,
+   "cooldown": 5.5,
+   "applies": "Dazed"
+  },
+  {
+   "id": "lightning-bolt",
+   "name": "Lightning Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Shared pool",
+   "damage": 310,
+   "cooldown": 5,
+   "builds": "Electrified",
+   "traits": "Devastating"
+  },
+  {
+   "id": "lightning-coil",
+   "name": "Lightning Coil",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Machinist's Electrotaser RX, special skill",
+   "unlock": "Machinist weapon 4",
+   "damage": 300,
+   "cooldown": 6,
+   "builds": "Electrified"
+  },
+  {
+   "id": "lightning-field",
+   "name": "Lightning Field",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Pyromancer's Stormcaller, basic skill",
+   "damage": 90,
+   "cooldown": 8,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "lightning-shield",
+   "name": "Lightning Shield",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Machinist's Electrotaser RX, basic skill",
+   "damage": 450,
+   "cooldown": 4
+  },
+  {
+   "id": "lightning-surge",
+   "name": "Lightning Surge",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Shared pool",
+   "unlock": "Level 55",
+   "cooldown": 17,
+   "applies": "Dazed"
+  },
+  {
+   "id": "living-weapons",
+   "name": "Living Weapons",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shared pool",
+   "unlock": "Curse III: The Scorching Valley",
+   "damage": 120,
+   "cooldown": 15,
+   "applies": "Dazed"
+  },
+  {
+   "id": "madness-shot",
+   "name": "Madness Shot",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Demon Hunter's Bloodbane Crossbow, special skill",
+   "unlock": "Unlock: Demon Hunter",
+   "cooldown": 3,
+   "applies": "Disarray"
+  },
+  {
+   "id": "magic-missiles",
+   "name": "Magic Missiles",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Shared pool",
+   "damage": 180,
+   "cooldown": 7,
+   "applies": "Fragility"
+  },
+  {
+   "id": "manifestations-of-chaos",
+   "name": "Manifestations of Chaos",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Chaoswalker only",
+   "unlock": "Chaoswalker prestige 50",
+   "damage": 15,
+   "cooldown": 6.5,
+   "applies": "Disarray",
+   "traits": "CrossCast"
+  },
+  {
+   "id": "massive-slam",
+   "name": "Massive Slam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Monkey King's Immortal's Staff, basic skill",
+   "damage": 200,
+   "cooldown": 1.5,
+   "applies": "Shattered",
+   "builds": "Prowess"
+  },
+  {
+   "id": "meteor",
+   "name": "Meteor",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Shared pool",
+   "damage": 700,
+   "cooldown": 3,
+   "applies": "Burn, Stun"
+  },
+  {
+   "id": "meteor-shower",
+   "name": "Meteor Shower",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Pyromancer only",
+   "unlock": "Pyromancer prestige 20",
+   "damage": 150,
+   "cooldown": 6,
+   "applies": "Burn"
+  },
+  {
+   "id": "might",
+   "name": "Might",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shared pool",
+   "cooldown": 25
+  },
+  {
+   "id": "mine-field",
+   "name": "Mine Field",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Shared pool",
+   "unlock": "Endless cycle 1",
+   "damage": 280,
+   "cooldown": 12.5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "molten-fang",
+   "name": "Molten Fang",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Samurai's Last Ember, basic skill",
+   "damage": 140,
+   "cooldown": 1.4
+  },
+  {
+   "id": "mortar-shot",
+   "name": "Mortar Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Hound Master's Rusted Blaster, basic skill",
+   "damage": 170,
+   "cooldown": 1.5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "murder-of-crows",
+   "name": "Murder of Crows",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Necromancer's Grimtalon's Scourge, basic skill",
+   "cooldown": 3.3,
+   "traits": "CrossCast"
+  },
+  {
+   "id": "napalm-blast",
+   "name": "Napalm Blast",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Shared pool",
+   "unlock": "Win under 20 minutes",
+   "damage": 800,
+   "cooldown": 5,
+   "applies": "Shattered",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "nightfang",
+   "name": "Nightfang",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Shadow",
+    "Thrust"
+   ],
+   "types": "Shadow, Thrust",
+   "source": "Samurai's Shadowfang, special skill",
+   "unlock": "Samurai weapon 2",
+   "damage": 450,
+   "cooldown": 4
+  },
+  {
+   "id": "nimbus-lightning",
+   "name": "Nimbus Lightning",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Monkey King's Cloudseeker, special skill",
+   "unlock": "Monkey King weapon 2",
+   "damage": 350,
+   "cooldown": 6,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "noxious-shot",
+   "name": "Noxious Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Sentinel's Noxious Longbow, basic skill",
+   "damage": 35,
+   "cooldown": 2,
+   "applies": "Poison",
+   "builds": "Aptitude"
+  },
+  {
+   "id": "obliterate",
+   "name": "Obliterate",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow",
+    "Swing"
+   ],
+   "types": "Shadow, Swing",
+   "source": "Death Knight's Unholy Claymore, basic skill",
+   "damage": 100,
+   "cooldown": 1.7,
+   "applies": "Doom",
+   "builds": "Finesse"
+  },
+  {
+   "id": "oblivion-arrow",
+   "name": "Oblivion Arrow",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Demon Hunter's Soul Curser, basic skill",
+   "damage": 360,
+   "cooldown": 1.1,
+   "builds": "Aptitude"
+  },
+  {
+   "id": "obscure-arrow",
+   "name": "Obscure Arrow",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Shadow",
+    "Projectile"
+   ],
+   "types": "Shadow, Projectile",
+   "source": "Sentinel's Misery's End, basic skill",
+   "damage": 220,
+   "cooldown": 2,
+   "applies": "Doom",
+   "builds": "Aptitude"
+  },
+  {
+   "id": "on-guard",
+   "name": "On Guard",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Shared pool",
+   "unlock": "Curse III: The Caves of Dhal Zhog",
+   "damage": 170,
+   "cooldown": 2,
+   "applies": "Exposed",
+   "builds": "Bulwark, Form"
+  },
+  {
+   "id": "orbs-of-destruction",
+   "name": "Orbs of Destruction",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Chaoswalker's Flamewalker's Spire, basic skill",
+   "damage": 350,
+   "cooldown": 3.5,
+   "applies": "Burn"
+  },
+  {
+   "id": "outbreak",
+   "name": "Outbreak",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Elementalist's Scepter of Nature, special skill",
+   "unlock": "Elementalist weapon 4",
+   "damage": 250,
+   "cooldown": 7,
+   "applies": "Poison"
+  },
+  {
+   "id": "overcharged-blast",
+   "name": "Overcharged Blast",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Electric",
+    "Blast"
+   ],
+   "types": "Electric, Blast",
+   "source": "Pyromancer's Stormcaller, special skill",
+   "unlock": "Pyromancer weapon 2",
+   "damage": 500,
+   "cooldown": 4,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "path-of-decay",
+   "name": "Path of Decay",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Death Knight only",
+   "unlock": "Death Knight prestige 50",
+   "cooldown": 12,
+   "applies": "Poison"
+  },
+  {
+   "id": "penance",
+   "name": "Penance",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Paladin only",
+   "unlock": "Paladin prestige 20",
+   "damage": 380,
+   "cooldown": 4,
+   "applies": "Dazed",
+   "builds": "Purity"
+  },
+  {
+   "id": "pesticide-burst",
+   "name": "Pesticide Burst",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Hound Master's Toxin Cannon, basic skill",
+   "cooldown": 7,
+   "applies": "Poison"
+  },
+  {
+   "id": "pestilence",
+   "name": "Pestilence",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Shared pool",
+   "unlock": "Curse II: The Whispering Grove",
+   "damage": 410,
+   "cooldown": 6,
+   "applies": "Poison"
+  },
+  {
+   "id": "piercing-flames",
+   "name": "Piercing Flames",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Legionnaire's Vulcan's Impaler, basic skill",
+   "damage": 400,
+   "cooldown": 1.3,
+   "applies": "Burn, Shattered"
+  },
+  {
+   "id": "piercing-shout",
+   "name": "Piercing Shout",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Barbarian only",
+   "unlock": "Barbarian prestige 5",
+   "damage": 450,
+   "cooldown": 5,
+   "applies": "Shattered"
+  },
+  {
+   "id": "piercing-tempest",
+   "name": "Piercing Tempest",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Spellblade's Runeforged Greatsword, basic skill",
+   "damage": 140,
+   "cooldown": 1.4
+  },
+  {
+   "id": "summon-plague-rats",
+   "name": "Plague Rats",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Necromancer's Noxious Reaper, basic skill",
+   "damage": 160,
+   "cooldown": 10,
+   "applies": "Poison, Weakness"
+  },
+  {
+   "id": "summon-plague-viper",
+   "name": "Plague Viper",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Beastmaster's Wild Cleaver, special skill",
+   "unlock": "Unlock: Beastmaster",
+   "damage": 200,
+   "cooldown": 20,
+   "applies": "Poison, Weakness"
+  },
+  {
+   "id": "plunder-shot",
+   "name": "Plunder Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Cursed Captain's Iron Tide, basic skill",
+   "damage": 280,
+   "cooldown": 2,
+   "builds": "Ammunition"
+  },
+  {
+   "id": "poison-bolt",
+   "name": "Poison Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Shared pool",
+   "cooldown": 3.5,
+   "applies": "Poison"
+  },
+  {
+   "id": "poison-cloud",
+   "name": "Poison Cloud",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Shared pool",
+   "cooldown": 8,
+   "applies": "Poison, Weakness"
+  },
+  {
+   "id": "poison-puddle",
+   "name": "Poison Puddle",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Shared pool",
+   "damage": 100,
+   "cooldown": 4,
+   "applies": "Debilitated, Poison"
+  },
+  {
+   "id": "poisonous-thorn",
+   "name": "Poisonous Thorn",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Nature",
+    "Thrust"
+   ],
+   "types": "Nature, Thrust",
+   "source": "Shaman's Spinevine Whip, special skill",
+   "unlock": "Unlock: Shaman",
+   "damage": 375,
+   "cooldown": 4
+  },
+  {
+   "id": "portable-nuke",
+   "name": "Portable Nuke",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Engineer only",
+   "unlock": "Engineer prestige 50",
+   "damage": 3100,
+   "cooldown": 5,
+   "applies": "Disoriented, Stun",
+   "traits": "Devastating"
+  },
+  {
+   "id": "powder-keg",
+   "name": "Powder Keg",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Cursed Captain only",
+   "unlock": "Cursed Captain prestige 5",
+   "damage": 1000,
+   "cooldown": 7,
+   "applies": "Stun"
+  },
+  {
+   "id": "power-blast",
+   "name": "Power Blast",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Hound Master's Riflemen's Vengeance, special skill",
+   "unlock": "Hound Master weapon 2",
+   "damage": 720,
+   "cooldown": 5,
+   "builds": "Ammunition",
+   "traits": "Devastating"
+  },
+  {
+   "id": "power-conductor",
+   "name": "Power Conductor",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Shared pool",
+   "unlock": "Curse III: The Frozen Wastelands",
+   "damage": 300,
+   "cooldown": 8,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "power-generator",
+   "name": "Power Generator",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Engineer's Volt Cannon, special skill",
+   "damage": 230,
+   "cooldown": 5,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "precision-wave",
+   "name": "Precision Wave",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Myrmidon only",
+   "unlock": "Myrmidon prestige 20",
+   "cooldown": 25
+  },
+  {
+   "id": "purging-slam",
+   "name": "Purging Slam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature",
+    "Slam"
+   ],
+   "types": "Nature, Slam",
+   "source": "Legionnaire's Fang of Vipernus, special skill",
+   "unlock": "Legionnaire weapon 3",
+   "damage": 550,
+   "cooldown": 5,
+   "applies": "Poison",
+   "builds": "Vigor"
+  },
+  {
+   "id": "putrefy",
+   "name": "Putrefy",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Necromancer's Noxious Reaper, special skill",
+   "unlock": "Necromancer weapon 3",
+   "cooldown": 6.5,
+   "applies": "Poison"
+  },
+  {
+   "id": "summon-putrid-hounds",
+   "name": "Putrid Hounds",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Necromancer only",
+   "unlock": "Necromancer prestige 50",
+   "damage": 120,
+   "cooldown": 30,
+   "applies": "Poison"
+  },
+  {
+   "id": "qtbombuddy1000",
+   "name": "QT Bombuddy 1000",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Engineer's Bomb Launcher QT-22, basic skill",
+   "damage": 300,
+   "cooldown": 4.5,
+   "applies": "Bleed",
+   "traits": "Impactful"
+  },
+  {
+   "id": "qtland-surprise",
+   "name": "QT Land Surprise",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Engineer's Bomb Launcher QT-22, special skill",
+   "unlock": "Engineer weapon 4",
+   "damage": 280,
+   "cooldown": 6,
+   "applies": "Bleed"
+  },
+  {
+   "id": "quick-strike",
+   "name": "Quick Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Shared pool",
+   "damage": 190,
+   "cooldown": 2,
+   "builds": "Form, Haste"
+  },
+  {
+   "id": "quickblast",
+   "name": "Quickblast",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Demon Hunter's Hellfire Cannon, basic skill",
+   "damage": 300,
+   "cooldown": 1.2,
+   "builds": "Ammunition"
+  },
+  {
+   "id": "quicksand",
+   "name": "Quicksand",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shaman's Tharuun's Lasher, special skill",
+   "unlock": "Shaman weapon 4",
+   "damage": 50,
+   "cooldown": 8
+  },
+  {
+   "id": "summon-radiant-clones",
+   "name": "Radiant Clones",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Monkey King's Celestial Staff, basic skill",
+   "damage": 250,
+   "cooldown": 15,
+   "applies": "Exposed"
+  },
+  {
+   "id": "radiant-light",
+   "name": "Radiant Light",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Paladin's Arcane Scepter of Light, basic skill",
+   "damage": 95,
+   "cooldown": 8.5,
+   "builds": "Prowess, Radiance"
+  },
+  {
+   "id": "rain-of-arrows",
+   "name": "Rain of Arrows",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Sentinel's Huntress Bow, special skill",
+   "unlock": "Unlock: Sentinel",
+   "damage": 115,
+   "cooldown": 8,
+   "builds": "Aptitude"
+  },
+  {
+   "id": "rapid-barrage",
+   "name": "Rapid Barrage",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Shared pool",
+   "unlock": "Curse II: The Dungeon of Despair",
+   "damage": 80,
+   "cooldown": 9,
+   "builds": "Ammunition"
+  },
+  {
+   "id": "ravaging-strike",
+   "name": "Ravaging Strike",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Death Knight's Last Sentence, basic skill",
+   "damage": 440,
+   "cooldown": 1.4,
+   "builds": "Bulwark, Finesse"
+  },
+  {
+   "id": "ravenous-cut",
+   "name": "Ravenous Cut",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Samurai's Veilpiercer, special skill",
+   "unlock": "Unlock: Samurai",
+   "damage": 310,
+   "cooldown": 3,
+   "applies": "Condemned"
+  },
+  {
+   "id": "ray-of-doom",
+   "name": "Ray of Doom",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Death Knight's Unholy Claymore, special skill",
+   "unlock": "Unlock: Death Knight",
+   "cooldown": 10,
+   "applies": "Doom"
+  },
+  {
+   "id": "ray-of-fire",
+   "name": "Ray of Fire",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Elementalist's Scepter of Flame, basic skill",
+   "cooldown": 7,
+   "applies": "Burn",
+   "builds": "Haste"
+  },
+  {
+   "id": "reap",
+   "name": "Reap",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow",
+    "Swing"
+   ],
+   "types": "Shadow, Swing",
+   "source": "Assassin's Edge of Doom, special skill",
+   "unlock": "Assassin weapon 4",
+   "cooldown": 5,
+   "applies": "Doom",
+   "traits": "Ambush"
+  },
+  {
+   "id": "reckoning",
+   "name": "Reckoning",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Samurai's Chaotic Oath, special skill",
+   "unlock": "Samurai weapon 5",
+   "damage": 60,
+   "cooldown": 5
+  },
+  {
+   "id": "resonant-slam",
+   "name": "Resonant Slam",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Shared pool",
+   "unlock": "75,000 enemies",
+   "damage": 450,
+   "cooldown": 4,
+   "builds": "Prowess, Resilience",
+   "traits": "Brutal"
+  },
+  {
+   "id": "resonating-crystals",
+   "name": "Resonating Crystals",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Machinist's Soulcore MK-V, basic skill",
+   "damage": 55,
+   "cooldown": 6,
+   "applies": "Brittle"
+  },
+  {
+   "id": "ricochet-shot",
+   "name": "Ricochet Shot",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Sentinel only",
+   "unlock": "Sentinel prestige 50",
+   "damage": 200,
+   "cooldown": 4,
+   "builds": "Aptitude",
+   "traits": "Piercing"
+  },
+  {
+   "id": "rift-fang",
+   "name": "Rift Fang",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Assassin's Warblades of Ozzinath, special skill",
+   "unlock": "Assassin weapon 5",
+   "damage": 700,
+   "cooldown": 5,
+   "applies": "Weakness"
+  },
+  {
+   "id": "ripple-of-light",
+   "name": "Ripple of Light",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Chaoswalker's Azramiel's Blessing, basic skill",
+   "damage": 145,
+   "cooldown": 2.8,
+   "builds": "Purity",
+   "traits": "Brutal"
+  },
+  {
+   "id": "riptide-sword",
+   "name": "Riptide Sword",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Cursed Captain's Sea Warden, special skill",
+   "unlock": "Cursed Captain weapon 5",
+   "damage": 450,
+   "cooldown": 4,
+   "builds": "Finesse, Cursed"
+  },
+  {
+   "id": "rock-crushing",
+   "name": "Rock Crushing",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Monkey King's Might of the Mountains, special skill",
+   "unlock": "Monkey King weapon 4",
+   "damage": 480,
+   "cooldown": 3,
+   "builds": "Colossal, Resilience"
+  },
+  {
+   "id": "rolling-boulder",
+   "name": "Rolling Boulder",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shared pool",
+   "unlock": "150 Lords",
+   "damage": 180,
+   "cooldown": 6,
+   "applies": "Stun"
+  },
+  {
+   "id": "runic-ember",
+   "name": "Runic Ember",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Pyromancer's Emberweaver, basic skill",
+   "damage": 250,
+   "cooldown": 2,
+   "builds": "Radiance"
+  },
+  {
+   "id": "rupture",
+   "name": "Rupture",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Assassin only",
+   "unlock": "Assassin prestige 5",
+   "damage": 880,
+   "cooldown": 5,
+   "applies": "Stun",
+   "builds": "Form"
+  },
+  {
+   "id": "ruthlessness",
+   "name": "Ruthlessness",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Samurai only",
+   "unlock": "Samurai prestige 50",
+   "cooldown": 30
+  },
+  {
+   "id": "sacred-orb",
+   "name": "Sacred Orb",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Arcane Weaver's Benedictio, Staff of Dawn, basic skill",
+   "damage": 240,
+   "cooldown": 1.5,
+   "applies": "Exposed",
+   "builds": "Purity"
+  },
+  {
+   "id": "sanctified-orb",
+   "name": "Sanctified Orb",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Chaoswalker's Azramiel's Blessing, special skill",
+   "unlock": "Chaoswalker weapon 4",
+   "damage": 520,
+   "cooldown": 6,
+   "applies": "Dazed",
+   "builds": "Purity"
+  },
+  {
+   "id": "sanctified-throw",
+   "name": "Sanctified Throw",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Myrmidon's Hymn of the Depths, basic skill",
+   "damage": 40,
+   "cooldown": 2,
+   "applies": "Dazed",
+   "builds": "Purity",
+   "traits": "Devastating"
+  },
+  {
+   "id": "savage-strike",
+   "name": "Savage Strike",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Barbarian only",
+   "unlock": "Barbarian prestige 50",
+   "damage": 2900,
+   "cooldown": 5,
+   "builds": "Finesse"
+  },
+  {
+   "id": "scent-of-blood",
+   "name": "Scent of Blood",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Barbarian only",
+   "unlock": "Barbarian prestige 20",
+   "cooldown": 38,
+   "builds": "Finesse"
+  },
+  {
+   "id": "scorching-katana",
+   "name": "Scorching Katana",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Samurai only",
+   "unlock": "Samurai prestige 20",
+   "damage": 280,
+   "cooldown": 5
+  },
+  {
+   "id": "scourge-strike",
+   "name": "Scourge Strike",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Death Knight's Bone Collector, basic skill",
+   "damage": 250,
+   "cooldown": 3,
+   "applies": "Shattered",
+   "builds": "Resilience"
+  },
+  {
+   "id": "sea-current",
+   "name": "Sea Current",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Myrmidon only",
+   "unlock": "Myrmidon prestige 5",
+   "damage": 550,
+   "cooldown": 5.5,
+   "applies": "Slow",
+   "builds": "Icy Veins",
+   "traits": "Brutal"
+  },
+  {
+   "id": "seeker-blades",
+   "name": "Seeker Blades",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Spellblade's Runeforged Greatsword, special skill",
+   "unlock": "Spellblade weapon 5",
+   "cooldown": 3
+  },
+  {
+   "id": "seismic-shock",
+   "name": "Seismic Shock",
+   "firstSeen": "05-dungeon",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Shared pool",
+   "unlock": "Level 60",
+   "damage": 2500,
+   "cooldown": 3.8,
+   "builds": "Prowess, Resilience"
+  },
+  {
+   "id": "severe-cold",
+   "name": "Severe Cold",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Elementalist's Scepter of Frost, basic skill",
+   "damage": 310,
+   "cooldown": 2.5,
+   "applies": "Disoriented, Slow"
+  },
+  {
+   "id": "shadow-bolt",
+   "name": "Shadow Bolt",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Shared pool",
+   "cooldown": 7,
+   "applies": "Doom",
+   "builds": "Aptitude"
+  },
+  {
+   "id": "shadow-grasp",
+   "name": "Shadow Grasp",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Shadow",
+    "Swing"
+   ],
+   "types": "Shadow, Swing",
+   "source": "Death Knight only",
+   "unlock": "Death Knight prestige 5",
+   "damage": 300,
+   "cooldown": 9,
+   "applies": "Doom"
+  },
+  {
+   "id": "shadow-nova",
+   "name": "Shadow Nova",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Necromancer's Wooden Scythe, special skill",
+   "unlock": "Unlock: Necromancer",
+   "cooldown": 8,
+   "applies": "Doom"
+  },
+  {
+   "id": "shadow-orb",
+   "name": "Shadow Orb",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Shared pool",
+   "unlock": "100,000 enemies",
+   "damage": 300,
+   "cooldown": 8,
+   "applies": "Disoriented, Doom"
+  },
+  {
+   "id": "shadow-slice",
+   "name": "Shadow Slice",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Samurai's Shadowfang, basic skill",
+   "cooldown": 1.2
+  },
+  {
+   "id": "shadow-spikes",
+   "name": "Shadow Spikes",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Shared pool",
+   "damage": 600,
+   "cooldown": 3,
+   "applies": "Doom"
+  },
+  {
+   "id": "shadow-spiral",
+   "name": "Shadow Spiral",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Demon Hunter's Bonereaper, basic skill",
+   "damage": 470,
+   "cooldown": 1.7
+  },
+  {
+   "id": "shadow-stab",
+   "name": "Shadow Stab",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow",
+    "Thrust"
+   ],
+   "types": "Shadow, Thrust",
+   "source": "Assassin's Edge of Doom, basic skill",
+   "damage": 130,
+   "cooldown": 1.5,
+   "applies": "Doom",
+   "builds": "Form",
+   "traits": "Ambush"
+  },
+  {
+   "id": "shadow-step",
+   "name": "Shadow Step",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Assassin only",
+   "unlock": "Assassin prestige 55",
+   "damage": 850,
+   "cooldown": 6,
+   "applies": "Doom"
+  },
+  {
+   "id": "sharktooth",
+   "name": "Sharktooth",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Cursed Captain's Jaws of the Abyss, basic skill",
+   "damage": 460,
+   "cooldown": 1.5,
+   "builds": "Form"
+  },
+  {
+   "id": "sharp-spear",
+   "name": "Sharp Spear",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Shared pool",
+   "damage": 350,
+   "cooldown": 2.5,
+   "builds": "Form, Haste",
+   "traits": "Piercing"
+  },
+  {
+   "id": "shattered-crystal",
+   "name": "Shattered Crystal",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Machinist's Hailstorm SUB-0, special skill",
+   "unlock": "Machinist weapon 5",
+   "damage": 250,
+   "cooldown": 1.5,
+   "builds": "Icy Veins"
+  },
+  {
+   "id": "shield-bash",
+   "name": "Shield Bash",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Legionnaire's Light Spear, special skill",
+   "unlock": "Unlock: Legionnaire",
+   "damage": 560,
+   "cooldown": 2.5,
+   "builds": "Form"
+  },
+  {
+   "id": "shield-wall",
+   "name": "Shield Wall",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Legionnaire only",
+   "unlock": "Legionnaire prestige 20",
+   "cooldown": 30
+  },
+  {
+   "id": "shiver-of-sharks",
+   "name": "Shiver of Sharks",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Cursed Captain's Jaws of the Abyss, special skill",
+   "unlock": "Cursed Captain weapon 2",
+   "damage": 120,
+   "cooldown": 12
+  },
+  {
+   "id": "shockwave",
+   "name": "Shockwave",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Barbarian's Skullbreaker, basic skill",
+   "damage": 200,
+   "cooldown": 2,
+   "builds": "Colossal, Resilience"
+  },
+  {
+   "id": "shockwave-totem",
+   "name": "Shockwave Totem",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shared pool",
+   "damage": 450,
+   "cooldown": 10,
+   "applies": "Dazed"
+  },
+  {
+   "id": "shoot",
+   "name": "Shoot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Sentinel's Huntress Bow, basic skill",
+   "damage": 100,
+   "cooldown": 0.7,
+   "builds": "Aptitude"
+  },
+  {
+   "id": "shrapnel-bomb",
+   "name": "Shrapnel Bomb",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Shared pool",
+   "damage": 200,
+   "cooldown": 6,
+   "applies": "Bleed"
+  },
+  {
+   "id": "shrapnel-mine",
+   "name": "Shrapnel Mine",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Hound Master only",
+   "unlock": "Hound Master prestige 50",
+   "cooldown": 5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "shrapnel-shot",
+   "name": "Shrapnel Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Shared pool",
+   "damage": 300,
+   "cooldown": 8,
+   "applies": "Bleed",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "shrapnel-spiral",
+   "name": "Shrapnel Spiral",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Machinist's M249 HSG .50, special skill",
+   "unlock": "Machinist weapon 2",
+   "damage": 375,
+   "cooldown": 6,
+   "applies": "Shattered"
+  },
+  {
+   "id": "singularity-piercer",
+   "name": "Singularity Piercer",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Myrmidon's Melody of the Drowned, basic skill",
+   "damage": 140,
+   "cooldown": 1.5,
+   "traits": "Brutal"
+  },
+  {
+   "id": "sinister-strike",
+   "name": "Sinister Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Assassin's Worn Daggers, basic skill",
+   "damage": 350,
+   "cooldown": 1,
+   "applies": "Bleed",
+   "builds": "Form, Haste",
+   "traits": "Ambush"
+  },
+  {
+   "id": "summon-skeletal-archer",
+   "name": "Skeletal Archers",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Necromancer only",
+   "unlock": "Necromancer prestige 20",
+   "damage": 190,
+   "cooldown": 30
+  },
+  {
+   "id": "summon-skeletal-mage",
+   "name": "Skeletal Mage",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Necromancer only",
+   "unlock": "Necromancer prestige 5",
+   "damage": 300,
+   "cooldown": 20,
+   "applies": "Doom"
+  },
+  {
+   "id": "summon-skeletal-warrior",
+   "name": "Skeletal Warriors",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Necromancer's Wooden Scythe, basic skill",
+   "damage": 135,
+   "cooldown": 20,
+   "applies": "Crippled"
+  },
+  {
+   "id": "slash",
+   "name": "Slash",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Spellblade's Arcane Scimitar, basic skill",
+   "damage": 110,
+   "cooldown": 1,
+   "builds": "Bulwark, Finesse"
+  },
+  {
+   "id": "slice-and-dice",
+   "name": "Slice and Dice",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Samurai's Veilpiercer, basic skill",
+   "damage": 120,
+   "cooldown": 1.4,
+   "builds": "Finesse"
+  },
+  {
+   "id": "smite",
+   "name": "Smite",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Holy"
+   ],
+   "types": "Holy",
+   "source": "Shared pool",
+   "damage": 780,
+   "cooldown": 5.5,
+   "builds": "Purity"
+  },
+  {
+   "id": "smoke-bomb",
+   "name": "Smoke Bomb",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow",
+    "Bomb"
+   ],
+   "types": "Shadow, Bomb",
+   "source": "Assassin only",
+   "unlock": "Assassin prestige 20",
+   "cooldown": 10,
+   "applies": "Disoriented",
+   "traits": "Ambush"
+  },
+  {
+   "id": "sniper-shot",
+   "name": "Sniper Shot",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Sentinel only",
+   "unlock": "Sentinel prestige 20",
+   "damage": 950,
+   "cooldown": 5,
+   "traits": "Devastating, Precise"
+  },
+  {
+   "id": "soul-release",
+   "name": "Soul Release",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Necromancer's Guardian of Souls, special skill",
+   "unlock": "Necromancer weapon 2",
+   "damage": 330,
+   "cooldown": 1.8,
+   "builds": "Radiance",
+   "traits": "Piercing"
+  },
+  {
+   "id": "spear-trap",
+   "name": "Spear Trap",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Shared pool",
+   "unlock": "Curse I: The Caves of Dhal Zhog",
+   "damage": 280,
+   "cooldown": 7,
+   "applies": "Exposed",
+   "builds": "Form"
+  },
+  {
+   "id": "spectral-guardian",
+   "name": "Spectral Guardian",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Arcane"
+   ],
+   "types": "Arcane",
+   "source": "Necromancer's Guardian of Souls, basic skill",
+   "damage": 600,
+   "cooldown": 0.9,
+   "builds": "Radiance"
+  },
+  {
+   "id": "spider-cocoon",
+   "name": "Spider Cocoon",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Beastmaster's Widow's Embrace, basic skill",
+   "cooldown": 5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "summon-spider-queen",
+   "name": "Spider Queen",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Beastmaster's Widow's Embrace, special skill",
+   "unlock": "Beastmaster weapon 4",
+   "damage": 200,
+   "cooldown": 30,
+   "applies": "Bleed, Weakness"
+  },
+  {
+   "id": "spinning-staff",
+   "name": "Spinning Staff",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Monkey King's Immortal's Staff, special skill",
+   "unlock": "Unlock: Monkey King",
+   "damage": 130,
+   "cooldown": 4,
+   "applies": "Shattered",
+   "builds": "Prowess"
+  },
+  {
+   "id": "splash",
+   "name": "Splash",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Cursed Captain's Sea Warden, basic skill",
+   "damage": 220,
+   "cooldown": 1.2,
+   "applies": "Fragility"
+  },
+  {
+   "id": "split-shot",
+   "name": "Split Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Sentinel only",
+   "unlock": "Sentinel prestige 5",
+   "damage": 400,
+   "cooldown": 6,
+   "applies": "Dazed",
+   "builds": "Aptitude"
+  },
+  {
+   "id": "spread-shot",
+   "name": "Spread Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "unlock": "Curse I: The Frozen Wastelands",
+   "damage": 210,
+   "cooldown": 1.1,
+   "applies": "Dazed",
+   "builds": "Aptitude"
+  },
+  {
+   "id": "staggering-blow",
+   "name": "Staggering Blow",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Paladin's Dawnbreaker's Mace, special skill",
+   "unlock": "Paladin weapon 4",
+   "damage": 500,
+   "cooldown": 3.2,
+   "builds": "Prowess"
+  },
+  {
+   "id": "stone-spiral",
+   "name": "Stone Spiral",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Shaman only",
+   "unlock": "Shaman prestige 50",
+   "damage": 350,
+   "cooldown": 10
+  },
+  {
+   "id": "storm-of-arrows",
+   "name": "Storm of Arrows",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Shared pool",
+   "unlock": "Win under 9 minutes",
+   "damage": 120,
+   "cooldown": 8.5
+  },
+  {
+   "id": "storm-of-spears",
+   "name": "Storm of Spears",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Legionnaire only",
+   "unlock": "Legionnaire prestige 50",
+   "damage": 100,
+   "cooldown": 13,
+   "builds": "Form"
+  },
+  {
+   "id": "subdue",
+   "name": "Subdue",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Shared pool",
+   "damage": 150,
+   "cooldown": 2.5,
+   "builds": "Finesse"
+  },
+  {
+   "id": "suction-bomb",
+   "name": "Suction Bomb",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Shared pool",
+   "unlock": "Win under 15 minutes",
+   "damage": 450,
+   "cooldown": 2,
+   "applies": "Bleed"
+  },
+  {
+   "id": "sugar-rush",
+   "name": "Sugar Rush",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Shared pool",
+   "unlock": "Ruanok, intensity 13",
+   "cooldown": 20
+  },
+  {
+   "id": "summon-assassin-enclave",
+   "name": "Summon Assassin Enclave",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Assassin only",
+   "unlock": "Assassin prestige 50",
+   "damage": 150,
+   "cooldown": 20,
+   "applies": "Bleed"
+  },
+  {
+   "id": "summon-helper-elves",
+   "name": "Summon Helper Elves",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Ice"
+   ],
+   "types": "Ice",
+   "source": "Shared pool",
+   "unlock": "Bumble, intensity 24",
+   "damage": 200,
+   "cooldown": 30,
+   "applies": "Slow"
+  },
+  {
+   "id": "summon-infantry",
+   "name": "Summon Infantry",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Legionnaire's Jupiter's Reach, special skill",
+   "unlock": "Legionnaire weapon 2",
+   "damage": 85,
+   "cooldown": 45,
+   "applies": "Dazed"
+  },
+  {
+   "id": "summon-lava-tyrant",
+   "name": "Summon Lava Tyrant",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Beastmaster's Ancestral Flame, special skill",
+   "unlock": "Beastmaster weapon 5",
+   "damage": 600,
+   "cooldown": 20,
+   "applies": "Burn"
+  },
+  {
+   "id": "summon-pyrodactil",
+   "name": "Summon Pyrodactil",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Beastmaster's Ancestral Flame, basic skill",
+   "damage": 160,
+   "cooldown": 15,
+   "applies": "Burn"
+  },
+  {
+   "id": "surprise-gift",
+   "name": "Surprise Gift",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Shared pool",
+   "unlock": "Bumble, intensity 0",
+   "damage": 220,
+   "cooldown": 7.5,
+   "applies": "Bleed, Weakness"
+  },
+  {
+   "id": "summon-swamp-boar",
+   "name": "Swamp Boar",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Nature",
+    "Swing"
+   ],
+   "types": "Nature, Swing",
+   "source": "Beastmaster's Nature's Fury, special skill",
+   "unlock": "Beastmaster weapon 2",
+   "damage": 300,
+   "cooldown": 18,
+   "applies": "Fragility"
+  },
+  {
+   "id": "tectonic-impact",
+   "name": "Tectonic Impact",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Earth"
+   ],
+   "types": "Earth",
+   "source": "Elementalist's Scepter of Earth, special skill",
+   "unlock": "Elementalist weapon 5",
+   "damage": 750,
+   "cooldown": 3,
+   "applies": "Brittle",
+   "builds": "Colossal"
+  },
+  {
+   "id": "tempestuous-slash",
+   "name": "Tempestuous Slash",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Monkey King's Cloudseeker, basic skill",
+   "damage": 240,
+   "cooldown": 1.5,
+   "builds": "Electrified, Form"
+  },
+  {
+   "id": "templars-verdict",
+   "name": "Templar's Verdict",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Holy",
+    "Swing"
+   ],
+   "types": "Holy, Swing",
+   "source": "Paladin only",
+   "unlock": "Paladin prestige 50",
+   "damage": 480,
+   "cooldown": 4.7,
+   "builds": "Purity",
+   "traits": "Devastating"
+  },
+  {
+   "id": "threshing-blast",
+   "name": "Threshing Blast",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Hound Master's Toxin Cannon, special skill",
+   "unlock": "Hound Master weapon 3",
+   "damage": 360,
+   "cooldown": 5,
+   "applies": "Poison",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "throw-axe",
+   "name": "Throw Axe",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Barbarian's Barbaric Cleavers, special skill",
+   "unlock": "Level 5",
+   "damage": 470,
+   "cooldown": 5,
+   "builds": "Finesse",
+   "traits": "Piercing"
+  },
+  {
+   "id": "thrust",
+   "name": "Thrust",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Legionnaire's Light Spear, basic skill",
+   "damage": 320,
+   "cooldown": 1.5,
+   "builds": "Form, Resilience"
+  },
+  {
+   "id": "thunder-clap",
+   "name": "Thunder Clap",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Electric",
+    "Slam"
+   ],
+   "types": "Electric, Slam",
+   "source": "Barbarian's Tempest Battle Axes, special skill",
+   "unlock": "Barbarian weapon 3",
+   "damage": 600,
+   "cooldown": 5,
+   "builds": "Electrified, Prowess",
+   "traits": "Brutal"
+  },
+  {
+   "id": "thunder-strike",
+   "name": "Thunder Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Shared pool",
+   "damage": 750,
+   "cooldown": 4,
+   "applies": "Stun",
+   "builds": "Electrified"
+  },
+  {
+   "id": "thundering-slash",
+   "name": "Thundering Slash",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric",
+    "Swing"
+   ],
+   "types": "Electric, Swing",
+   "source": "Barbarian's Tempest Battle Axes, basic skill",
+   "damage": 300,
+   "cooldown": 1.8,
+   "applies": "Dazed",
+   "builds": "Electrified"
+  },
+  {
+   "id": "tidal-thrust",
+   "name": "Tidal Thrust",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Thrust"
+   ],
+   "types": "Thrust",
+   "source": "Myrmidon's Chant of the Claws, basic skill",
+   "damage": 330,
+   "cooldown": 1.5,
+   "builds": "Form"
+  },
+  {
+   "id": "titans-cleaver",
+   "name": "Titan's Cleaver",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Shared pool",
+   "damage": 350,
+   "cooldown": 4,
+   "builds": "Finesse"
+  },
+  {
+   "id": "tornado",
+   "name": "Tornado",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Electric"
+   ],
+   "types": "Electric",
+   "source": "Elementalist only",
+   "unlock": "Elementalist prestige 50",
+   "damage": 120,
+   "cooldown": 7,
+   "builds": "Electrified",
+   "traits": "Devastating"
+  },
+  {
+   "id": "trickster-decoy",
+   "name": "Trickster Decoy",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Monkey King's Trickster's Boomstick, special skill",
+   "unlock": "Monkey King weapon 3",
+   "damage": 550,
+   "cooldown": 5.5,
+   "applies": "Bleed"
+  },
+  {
+   "id": "twin-daggers",
+   "name": "Twin Daggers",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Assassin's Curved Daggers, basic skill",
+   "damage": 120,
+   "cooldown": 1.2,
+   "applies": "Bleed",
+   "builds": "Finesse, Haste",
+   "traits": "Ambush"
+  },
+  {
+   "id": "twin-impact",
+   "name": "Twin Impact",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Projectile"
+   ],
+   "types": "Projectile",
+   "source": "Demon Hunter only",
+   "unlock": "Demon Hunter prestige 20",
+   "damage": 700,
+   "cooldown": 4
+  },
+  {
+   "id": "unchained-chaos",
+   "name": "Unchained Chaos",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Chaoswalker's Skull of Draxiz, special skill",
+   "unlock": "Unlock: Chaoswalker",
+   "cooldown": 4,
+   "applies": "Disarray",
+   "traits": "CrossCast"
+  },
+  {
+   "id": "uncontrolled-arrows",
+   "name": "Uncontrolled Arrows",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Chaos"
+   ],
+   "types": "Chaos",
+   "source": "Demon Hunter's Bloodbane Crossbow, basic skill",
+   "cooldown": 1.5,
+   "applies": "Disarray",
+   "traits": "CrossCast"
+  },
+  {
+   "id": "unstable-reactor",
+   "name": "Unstable Reactor",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Machinist's M249 HSG .50, basic skill",
+   "cooldown": 9
+  },
+  {
+   "id": "uppercut",
+   "name": "Uppercut",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Spellblade's Arcane Scimitar, special skill",
+   "unlock": "Spellblade weapon 2",
+   "damage": 200,
+   "cooldown": 4,
+   "applies": "Stun",
+   "builds": "Finesse"
+  },
+  {
+   "id": "venomous-strike",
+   "name": "Venomous Strike",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature",
+    "Swing"
+   ],
+   "types": "Nature, Swing",
+   "source": "Beastmaster's Wild Cleaver, basic skill",
+   "damage": 235,
+   "cooldown": 1.8,
+   "applies": "Poison",
+   "builds": "Finesse"
+  },
+  {
+   "id": "venomous-volley",
+   "name": "Venomous Volley",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Sentinel's Noxious Longbow, special skill",
+   "unlock": "Sentinel weapon 4",
+   "cooldown": 2.7,
+   "applies": "Poison, Weakness"
+  },
+  {
+   "id": "vine-whip",
+   "name": "Vine Whip",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature",
+    "Swing"
+   ],
+   "types": "Nature, Swing",
+   "source": "Shaman's Spinevine Whip, basic skill",
+   "cooldown": 1.4
+  },
+  {
+   "id": "vipers-pounce",
+   "name": "Viper's Pounce",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Nature"
+   ],
+   "types": "Nature",
+   "source": "Assassin's Warblades of Ozzinath, basic skill",
+   "damage": 150,
+   "cooldown": 1.4
+  },
+  {
+   "id": "void",
+   "name": "Void",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Shadow"
+   ],
+   "types": "Shadow",
+   "source": "Shared pool",
+   "cooldown": 14,
+   "applies": "Doom"
+  },
+  {
+   "id": "void-trap",
+   "name": "Void Trap",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Shadow",
+    "Bomb"
+   ],
+   "types": "Shadow, Bomb",
+   "source": "Sentinel's Misery's End, special skill",
+   "unlock": "Sentinel weapon 3",
+   "damage": 470,
+   "cooldown": 5,
+   "applies": "Doom, Weakness"
+  },
+  {
+   "id": "volcanic-effigy",
+   "name": "Volcanic Effigy",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Shaman's Maldrakar's Flamelash, special skill",
+   "unlock": "Shaman weapon 3",
+   "damage": 50,
+   "cooldown": 8,
+   "applies": "Burn"
+  },
+  {
+   "id": "volcano-eruption",
+   "name": "Volcano Eruption",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Fire"
+   ],
+   "types": "Fire",
+   "source": "Chaoswalker's Flamewalker's Spire, special skill",
+   "unlock": "Chaoswalker weapon 3",
+   "damage": 180,
+   "cooldown": 12,
+   "applies": "Burn"
+  },
+  {
+   "id": "summon-war-tiger",
+   "name": "War Tiger",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Nature",
+    "Swing"
+   ],
+   "types": "Nature, Swing",
+   "source": "Beastmaster only",
+   "unlock": "Beastmaster prestige 5",
+   "damage": 175,
+   "cooldown": 20,
+   "applies": "Bleed"
+  },
+  {
+   "id": "weakening-grenade",
+   "name": "Weakening Grenade",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Bomb"
+   ],
+   "types": "Bomb",
+   "source": "Hound Master only",
+   "unlock": "Hound Master prestige 5",
+   "damage": 600,
+   "cooldown": 5,
+   "applies": "Bleed, Disoriented",
+   "traits": "Impactful"
+  },
+  {
+   "id": "weakening-shot",
+   "name": "Weakening Shot",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Blast"
+   ],
+   "types": "Blast",
+   "source": "Shared pool",
+   "damage": 720,
+   "cooldown": 5,
+   "applies": "Exposed",
+   "builds": "Ammunition"
+  },
+  {
+   "id": "whirling-defense",
+   "name": "Whirling Defense",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Slam"
+   ],
+   "types": "Slam",
+   "source": "Monkey King only",
+   "unlock": "Monkey King prestige 20",
+   "damage": 90,
+   "cooldown": 8,
+   "builds": "Prowess, Resilience",
+   "traits": "Brutal"
+  },
+  {
+   "id": "whirlwind",
+   "name": "Whirlwind",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Swing"
+   ],
+   "types": "Swing",
+   "source": "Barbarian's Barbaric Cleavers, basic skill",
+   "damage": 230,
+   "cooldown": 1.4,
+   "builds": "Bulwark, Finesse"
+  },
+  {
+   "id": "wild-strike",
+   "name": "Wild Strike",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Nature",
+    "Swing"
+   ],
+   "types": "Nature, Swing",
+   "source": "Beastmaster's Nature's Fury, basic skill",
+   "damage": 230,
+   "cooldown": 1.5,
+   "builds": "Finesse"
+  }
+ ]
+}

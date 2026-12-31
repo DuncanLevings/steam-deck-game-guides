@@ -1,0 +1,257 @@
+{
+ "id": "bosses",
+ "entries": [
+  {
+   "id": "alexi",
+   "name": "Alexi, the Plague Bearer",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Eye of Pestillence, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "colummeth",
+   "name": "Colummeth, the Incarnation of Ice",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Fragment of Ice, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "gammuth",
+   "name": "Gammuth, the Incarnation of Fire",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Fragment of Fire, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "allaxiz",
+   "name": "Allaxiz, the Chaos Bringer",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Horn of Chaos, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "aelfraed",
+   "name": "Aelfraed, the Fallen King",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Helmet of Corruption, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "tiaggro",
+   "name": "Tiaggro, the Eternal Guardian",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Eternal Core, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "keythaiz",
+   "name": "Keythaiz, the Prophetess",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Lord"
+   ],
+   "kind": "Lord",
+   "where": "Any map; picked at random",
+   "gives": "Scales of Prophecy, needed to raise some weapons to Artifact"
+  },
+  {
+   "id": "ruanok",
+   "name": "Ruanok, the Broodlord",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Hidden"
+   ],
+   "kind": "Hidden boss",
+   "where": "The Caves of Dhal Zhog, through the kobold's portal",
+   "gives": "Three achievements"
+  },
+  {
+   "id": "bumble",
+   "name": "Bumble, the Abominable",
+   "firstSeen": "17-hidden-2",
+   "tags": [
+    "Hidden"
+   ],
+   "kind": "Hidden boss",
+   "where": "The Frozen Wastelands, through the extra portal",
+   "gives": "Three achievements"
+  },
+  {
+   "id": "mhthaeus",
+   "name": "Mh'thaeus, the Heretic",
+   "firstSeen": "18-ritual-sin",
+   "tags": [
+    "Cathedral"
+   ],
+   "kind": "Final boss",
+   "where": "The Unholy Cathedral, after four challenges",
+   "gives": "Completes the ritual"
+  },
+  {
+   "id": "hecthoor",
+   "name": "Hecthoor, the Frost Titan",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Critical damage, Swing, Ice",
+   "gives": "Instant Poison damage; more critical damage per buff; Swing hits build damage; Ice hits harder per negative effect; Icy Veins gives Ammunition"
+  },
+  {
+   "id": "underson",
+   "name": "Underson, the Bone Tyrant",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Cast frequency, close range, Aptitude, Doom",
+   "gives": "Cast frequency and area; damage at close range; damage per Aptitude stack or per summon; bigger Doom explosions; stronger tentacles"
+  },
+  {
+   "id": "aynixle",
+   "name": "Aynixle, the Glacial Watcher",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Multicast, Slow, Thrust, summons",
+   "gives": "Speed and multicast; Icy Veins from walking; damage per Slow stack; stronger Precise trait; cast frequency per summon; more Bleed ticks"
+  },
+  {
+   "id": "faydum",
+   "name": "Faydum, the Skullcrusher",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Ammunition, Burn, Bleed, Slam",
+   "gives": "Health, cast frequency and multicast; Ammunition gives more casts; faster Burn; instant Bleed damage; Slam hits build damage"
+  },
+  {
+   "id": "fellipox",
+   "name": "Fellipox, the Fungal Abomination",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Health, long range, Nature, Bulwark",
+   "gives": "Health and damage; critical chance at long range; double Aptitude; damage per Bulwark stack; Nature hits build cast frequency; stronger Impactful trait"
+  },
+  {
+   "id": "midorahk",
+   "name": "Midorahk, the Golden Burglar",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Cast frequency, critical damage, Fire",
+   "gives": "Cast frequency and critical damage; Aptitude on critical hits; Radiance from Exposed; double Resilience; stronger Piercing trait; wider Poison spread"
+  },
+  {
+   "id": "aruanak",
+   "name": "Aruanak, the Broodmother",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Critical chance, Doom, Poison, Thrust",
+   "gives": "Critical chance and speed; extra Doom ticks; Dazed from Poison; Disoriented from Disarray; Thrust hits build multicast; Ambush always works"
+  },
+  {
+   "id": "mhyzahet",
+   "name": "Mhyzahet, Terror of the Sands",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Armour, Bleed, artifact power",
+   "gives": "Armour and block; Exposed on hit; double artifact power charge; damage per Bleed stack; faster Poison; Fragility from Weakness; sandstorms from Colossal"
+  },
+  {
+   "id": "valkage-vyvolt",
+   "name": "Valkage & Vyvolt",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Health, area, Chaotic, Devastating",
+   "gives": "Health and area; Electrified from casting; Brittle from Slow; Purity from Chaotic; stronger Devastating trait; cheaper Ammunition"
+  },
+  {
+   "id": "brokenth",
+   "name": "Bro'Kenth, the Player",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Titan",
+   "where": "Titan Hunt",
+   "suits": "Damage, close range, Burn, Prowess",
+   "gives": "Damage and cast frequency for less speed; huge critical damage at close range; exploding Burn; double Prowess; stronger Purity and Brutal trait"
+  },
+  {
+   "id": "corrupted-hunters",
+   "name": "Corrupted Void Hunters",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Elite hunters",
+   "where": "Titan Hunt, and any map with Overwhelming Corruption",
+   "gives": "In Titan Hunt, one big stat boost, often with a cost: cast frequency, damage, multicast, critical chance, critical damage, area or health"
+  },
+  {
+   "id": "void-king",
+   "name": "The Void King",
+   "firstSeen": "25-sigil-5",
+   "tags": [
+    "Titan"
+   ],
+   "kind": "Final boss",
+   "where": "Titan Hunt sigil V",
+   "gives": "The last sigil. Hunting on after him offers his powers, such as Wound on critical hits"
+  }
+ ]
+}

@@ -1,0 +1,2091 @@
+{
+ "id": "weapons",
+ "entries": [
+  {
+   "id": "barbarian-01",
+   "name": "Barbaric Cleavers",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Barbarian",
+    "Swing"
+   ],
+   "character": "barbarian",
+   "slot": 1,
+   "type": "Swing",
+   "skill": "whirlwind",
+   "special": "throw-axe",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Warcry: a shout that damages a cone and gives you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi)"
+  },
+  {
+   "id": "barbarian-02",
+   "name": "Skullbreaker",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Barbarian",
+    "Earth"
+   ],
+   "character": "barbarian",
+   "slot": 2,
+   "type": "Earth",
+   "skill": "shockwave",
+   "special": "demolish",
+   "prestige": 10,
+   "cost": "10,000 Minor, 600 Iron, 2 Emerald",
+   "artifact": "Warcry: a shout that damages a cone and gives you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz), Fragment of Fire (Gammuth), Eye of Pestillence (Alexi)",
+   "gives": "Demolish (skill)"
+  },
+  {
+   "id": "barbarian-03",
+   "name": "Tempest Battle Axes",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Barbarian",
+    "Electric"
+   ],
+   "character": "barbarian",
+   "slot": 3,
+   "type": "Electric",
+   "skill": "thundering-slash",
+   "special": "thunder-clap",
+   "prestige": 40,
+   "cost": "30,000 Minor, 1,200 Tin, 10 Topaz, 4 Quartz, 60 Platinum",
+   "artifact": "Warcry: a shout that damages a cone and gives you a buff",
+   "lordParts": "Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed), Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth)",
+   "gives": "Thunder Clap (skill)"
+  },
+  {
+   "id": "barbarian-04",
+   "name": "Bloodgod's Legacy",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Barbarian",
+    "Slam"
+   ],
+   "character": "barbarian",
+   "slot": 4,
+   "type": "Slam",
+   "skill": "heavy-strike",
+   "special": "ground-slam",
+   "prestige": 70,
+   "cost": "50,000 Minor, 700 Copper, 18 Emerald, 70 Titanium, 70 Meteorite",
+   "artifact": "Warcry: a shout that damages a cone and gives you a buff",
+   "lordParts": "Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Eye of Pestillence (Alexi)",
+   "gives": "Ground Slam (skill)"
+  },
+  {
+   "id": "barbarian-05",
+   "name": "Blades of Damnation",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Barbarian",
+    "Thrust"
+   ],
+   "character": "barbarian",
+   "slot": 5,
+   "type": "Thrust",
+   "skill": "flesh-impale",
+   "special": "battle-shout",
+   "prestige": 100,
+   "cost": "80,000 Minor, 900 Silver, 21 Emerald, 80 Titanium, 80 Obsidian, 2 Tourmaline",
+   "artifact": "Warcry: a shout that damages a cone and gives you a buff",
+   "lordParts": "Eye of Pestillence (Alexi), Scales of Prophecy (Keythaiz), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro)",
+   "gives": "Battle Shout (skill)"
+  },
+  {
+   "id": "pyromancer-01",
+   "name": "Pyromancer's Firestarter",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Pyromancer",
+    "Fire"
+   ],
+   "character": "pyromancer",
+   "slot": 1,
+   "type": "Fire",
+   "skill": "fire-slash",
+   "special": "fire-walk",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Phoenix Rebirth: circling phoenixes",
+   "lordParts": "Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)"
+  },
+  {
+   "id": "pyromancer-02",
+   "name": "Stormcaller",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Pyromancer",
+    "Electric"
+   ],
+   "character": "pyromancer",
+   "slot": 2,
+   "type": "Electric",
+   "skill": "lightning-field",
+   "special": "overcharged-blast",
+   "prestige": 10,
+   "cost": "10,000 Minor, 600 Copper, 2 Topaz",
+   "artifact": "Phoenix Rebirth: circling phoenixes",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Fragment of Ice (Colummeth), Eternal Core (Tiaggro)",
+   "gives": "Overcharged Blast (skill)"
+  },
+  {
+   "id": "pyromancer-03",
+   "name": "Shard of Chaos",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Pyromancer",
+    "Chaos"
+   ],
+   "character": "pyromancer",
+   "slot": 3,
+   "type": "Chaos",
+   "skill": "chaotic-inferno",
+   "special": "chaos-eruption",
+   "prestige": 40,
+   "cost": "30,000 Minor, 800 Silver, 400 Gold, 12 Ruby, 60 Cobalt",
+   "artifact": "Phoenix Rebirth: circling phoenixes",
+   "lordParts": "Horn of Chaos (Allaxiz), Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth), Eye of Pestillence (Alexi)",
+   "gives": "Chaos Eruption (skill)"
+  },
+  {
+   "id": "pyromancer-04",
+   "name": "Damnatus, Spire of Shadows",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Pyromancer",
+    "Shadow"
+   ],
+   "character": "pyromancer",
+   "slot": 4,
+   "type": "Shadow",
+   "skill": "dark-swarm",
+   "special": "gathering-shadows",
+   "prestige": 70,
+   "cost": "50,000 Minor, 700 Iron, 18 Sapphire, 35 Cobalt, 35 Palladium, 70 Obsidian",
+   "artifact": "Phoenix Rebirth: circling phoenixes",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Fragment of Fire (Gammuth)",
+   "gives": "Gathering Shadows (skill)"
+  },
+  {
+   "id": "pyromancer-05",
+   "name": "Emberweaver",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Pyromancer",
+    "Arcane"
+   ],
+   "character": "pyromancer",
+   "slot": 5,
+   "type": "Arcane",
+   "skill": "runic-ember",
+   "special": "arcane-storm",
+   "prestige": 100,
+   "cost": "80,000 Minor, 850 Iron, 22 Sapphire, 85 Mithril, 75 Meteorite, 2 Amber",
+   "artifact": "Phoenix Rebirth: circling phoenixes",
+   "lordParts": "Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Fragment of Fire (Gammuth)",
+   "gives": "Arcane Storm (skill)"
+  },
+  {
+   "id": "hound-master-01",
+   "name": "Rusted Blaster",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Hound Master",
+    "Bomb"
+   ],
+   "character": "hound-master",
+   "slot": 1,
+   "type": "Bomb",
+   "skill": "mortar-shot",
+   "special": "bombardment",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Feral Awakening: your hounds turn feral with better stats for a while",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz)"
+  },
+  {
+   "id": "hound-master-02",
+   "name": "Riflemen's Vengeance",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Hound Master",
+    "Blast"
+   ],
+   "character": "hound-master",
+   "slot": 2,
+   "type": "Blast",
+   "skill": "buckshot",
+   "special": "power-blast",
+   "prestige": 10,
+   "cost": "10,000 Minor, 500 Iron, 100 Copper, 1 Emerald, 1 Topaz",
+   "artifact": "Feral Awakening: your hounds turn feral with better stats for a while",
+   "lordParts": "Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro)",
+   "gives": "Power Blast (skill)"
+  },
+  {
+   "id": "hound-master-03",
+   "name": "Toxin Cannon",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Hound Master",
+    "Nature"
+   ],
+   "character": "hound-master",
+   "slot": 3,
+   "type": "Nature",
+   "skill": "pesticide-burst",
+   "special": "threshing-blast",
+   "prestige": 40,
+   "cost": "30,000 Minor, 1,200 Copper, 12 Emerald, 30 Palladium, 30 Mithril",
+   "artifact": "Feral Awakening: your hounds turn feral with better stats for a while",
+   "lordParts": "Eye of Pestillence (Alexi), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)",
+   "gives": "Threshing Blast (skill)"
+  },
+  {
+   "id": "hound-master-04",
+   "name": "Dragonfire Scattergun",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Hound Master",
+    "Projectile"
+   ],
+   "character": "hound-master",
+   "slot": 4,
+   "type": "Projectile",
+   "skill": "bolt-barrage",
+   "special": "cyclone-shot",
+   "prestige": 70,
+   "cost": "50,000 Minor, 700 Gold, 18 Quartz, 70 Platinum, 35 Adamantite, 35 Orichalcum",
+   "artifact": "Feral Awakening: your hounds turn feral with better stats for a while",
+   "lordParts": "Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Helmet of Corruption (Aelfraed)",
+   "gives": "Cyclone Shot (skill)"
+  },
+  {
+   "id": "hound-master-05",
+   "name": "Vulcan’s Howl",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Hound Master",
+    "Fire"
+   ],
+   "character": "hound-master",
+   "slot": 5,
+   "type": "Fire",
+   "skill": "blazehound-shot",
+   "special": "lava-howl",
+   "prestige": 100,
+   "cost": "80,000 Minor, 850 Gold, 21 Ruby, 80 Palladium, 80 Adamantite, 2 Diamond",
+   "artifact": "Feral Awakening: your hounds turn feral with better stats for a while",
+   "lordParts": "Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed)",
+   "gives": "Lava Howl (skill)"
+  },
+  {
+   "id": "spellbreaker-01",
+   "name": "Silver Spellblade",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Spellblade",
+    "Arcane"
+   ],
+   "character": "spellblade",
+   "slot": 1,
+   "type": "Arcane",
+   "skill": "arcane-slash",
+   "special": "arcane-overload",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Ethereal Shadow: a short-lived double that uses both weapon skills",
+   "lordParts": "Fragment of Fire (Gammuth), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed), Horn of Chaos (Allaxiz)"
+  },
+  {
+   "id": "spellbreaker-02",
+   "name": "Arcane Scimitar",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Spellblade",
+    "Swing"
+   ],
+   "character": "spellblade",
+   "slot": 2,
+   "type": "Swing",
+   "skill": "slash",
+   "special": "uppercut",
+   "prestige": 10,
+   "cost": "2 Vile (blue), 400 Iron, 200 Copper, 3 Topaz",
+   "artifact": "Ethereal Shadow: a short-lived double that uses both weapon skills",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Eye of Pestillence (Alexi), Fragment of Ice (Colummeth)",
+   "gives": "Uppercut (skill)"
+  },
+  {
+   "id": "spellbreaker-03",
+   "name": "Icelord's Blade",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Spellblade",
+    "Ice"
+   ],
+   "character": "spellblade",
+   "slot": 3,
+   "type": "Ice",
+   "skill": "arctic-assault",
+   "special": "frozen-blade",
+   "prestige": 40,
+   "cost": "5 Vile (blue), 600 Iron, 600 Silver, 10 Sapphire, 4 Emerald, 65 Palladium",
+   "artifact": "Ethereal Shadow: a short-lived double that uses both weapon skills",
+   "lordParts": "Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth)",
+   "gives": "Frozen Blade (skill)"
+  },
+  {
+   "id": "spellbreaker-04",
+   "name": "Scorching Edge",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Spellblade",
+    "Fire"
+   ],
+   "character": "spellblade",
+   "slot": 4,
+   "type": "Fire",
+   "skill": "firestorm",
+   "special": "fiery-blades",
+   "prestige": 70,
+   "cost": "8 Vile (blue), 750 Silver, 9 Ruby, 9 Emerald, 75 Cobalt, 80 Demonite",
+   "artifact": "Ethereal Shadow: a short-lived double that uses both weapon skills",
+   "lordParts": "Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth)",
+   "gives": "Fiery Blades (skill)"
+  },
+  {
+   "id": "spellbreaker-05",
+   "name": "Runeforged Greatsword",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Spellblade",
+    "Thrust"
+   ],
+   "character": "spellblade",
+   "slot": 5,
+   "type": "Thrust",
+   "skill": "piercing-tempest",
+   "special": "seeker-blades",
+   "prestige": 100,
+   "cost": "11 Vile (blue), 1,000 Copper, 20 Quartz, 75 Titanium, 85 Orichalcum, 2 Amethyst",
+   "artifact": "Ethereal Shadow: a short-lived double that uses both weapon skills",
+   "lordParts": "Eye of Pestillence (Alexi), Scales of Prophecy (Keythaiz), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro)",
+   "gives": "Seeker Blades (skill)"
+  },
+  {
+   "id": "arcane-weaver-01",
+   "name": "Arcane Staff",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Arcane Weaver",
+    "Arcane"
+   ],
+   "character": "arcane-weaver",
+   "slot": 1,
+   "type": "Arcane",
+   "skill": "arcane-missiles",
+   "special": "arcane-explosion",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Mana Beam: a crystal that links to you with a damaging beam",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)"
+  },
+  {
+   "id": "arcane-weaver-02",
+   "name": "Ignis, Greatstaff of Despair",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Arcane Weaver",
+    "Fire"
+   ],
+   "character": "arcane-weaver",
+   "slot": 2,
+   "type": "Fire",
+   "skill": "fiery-missiles",
+   "special": "fire-pillar",
+   "prestige": 10,
+   "cost": "2 Wicked (yellow), 600 Gold, 4 Ruby",
+   "artifact": "Mana Beam: a crystal that links to you with a damaging beam",
+   "lordParts": "Horn of Chaos (Allaxiz), Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi)",
+   "gives": "Fire Pillar (skill)"
+  },
+  {
+   "id": "arcane-weaver-03",
+   "name": "Benedictio, Staff of Dawn",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Arcane Weaver",
+    "Holy"
+   ],
+   "character": "arcane-weaver",
+   "slot": 3,
+   "type": "Holy",
+   "skill": "sacred-orb",
+   "special": "celestial-retribution",
+   "prestige": 40,
+   "cost": "5 Wicked (yellow), 900 Tin, 300 Copper, 14 Topaz, 70 Titanium",
+   "artifact": "Mana Beam: a crystal that links to you with a damaging beam",
+   "lordParts": "Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz)",
+   "gives": "Celestial Retribution (skill)"
+  },
+  {
+   "id": "arcane-weaver-04",
+   "name": "Glacies, Rod of Eternal Ice",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Arcane Weaver",
+    "Ice"
+   ],
+   "character": "arcane-weaver",
+   "slot": 4,
+   "type": "Ice",
+   "skill": "frost-beam",
+   "special": "ice-shield",
+   "prestige": 70,
+   "cost": "8 Wicked (yellow), 750 Iron, 20 Sapphire, 80 Titanium, 80 Adamantite",
+   "artifact": "Mana Beam: a crystal that links to you with a damaging beam",
+   "lordParts": "Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi)",
+   "gives": "Ice Shield (skill)"
+  },
+  {
+   "id": "arcane-weaver-05",
+   "name": "Pandemonium, Spire of Chaos",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Arcane Weaver",
+    "Chaos"
+   ],
+   "character": "arcane-weaver",
+   "slot": 5,
+   "type": "Chaos",
+   "skill": "fractured-volley",
+   "special": "chaotic-swirl",
+   "prestige": 100,
+   "cost": "11 Wicked (yellow), 950 Silver, 20 Topaz, 85 Platinum, 80 Demonite, 2 Aquamarine",
+   "artifact": "Mana Beam: a crystal that links to you with a damaging beam",
+   "lordParts": "Scales of Prophecy (Keythaiz), Helmet of Corruption (Aelfraed), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)",
+   "gives": "Chaotic Swirl (skill)"
+  },
+  {
+   "id": "sentinel-01",
+   "name": "Huntress Bow",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Sentinel",
+    "Projectile"
+   ],
+   "character": "sentinel",
+   "slot": 1,
+   "type": "Projectile",
+   "skill": "shoot",
+   "special": "rain-of-arrows",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Arrow Barrage: a stream of arrows where you aim",
+   "lordParts": "Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi)"
+  },
+  {
+   "id": "sentinel-02",
+   "name": "Siege Recurve Bow",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Sentinel",
+    "Bomb"
+   ],
+   "character": "sentinel",
+   "slot": 2,
+   "type": "Bomb",
+   "skill": "explosive-arrows",
+   "special": "cluster-bomb",
+   "prestige": 10,
+   "cost": "2 Hateful (green), 400 Copper, 200 Iron, 4 Emerald",
+   "artifact": "Arrow Barrage: a stream of arrows where you aim",
+   "lordParts": "Eye of Pestillence (Alexi), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)",
+   "gives": "Cluster Bomb (skill)"
+  },
+  {
+   "id": "sentinel-03",
+   "name": "Misery's End",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Sentinel",
+    "Shadow"
+   ],
+   "character": "sentinel",
+   "slot": 3,
+   "type": "Shadow",
+   "skill": "obscure-arrow",
+   "special": "void-trap",
+   "prestige": 40,
+   "cost": "5 Hateful (green), 1,200 Gold, 8 Sapphire, 6 Quartz, 35 Platinum, 35 Mithril",
+   "artifact": "Arrow Barrage: a stream of arrows where you aim",
+   "lordParts": "Eternal Core (Tiaggro), Eye of Pestillence (Alexi), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)",
+   "gives": "Void Trap (skill)"
+  },
+  {
+   "id": "sentinel-04",
+   "name": "Noxious Longbow",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Sentinel",
+    "Nature"
+   ],
+   "character": "sentinel",
+   "slot": 4,
+   "type": "Nature",
+   "skill": "noxious-shot",
+   "special": "venomous-volley",
+   "prestige": 70,
+   "cost": "8 Hateful (green), 750 Copper, 22 Quartz, 75 Mithril, 85 Orichalcum",
+   "artifact": "Arrow Barrage: a stream of arrows where you aim",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed)",
+   "gives": "Venomous Volley (skill)"
+  },
+  {
+   "id": "sentinel-05",
+   "name": "Soulfrost",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Sentinel",
+    "Ice"
+   ],
+   "character": "sentinel",
+   "slot": 5,
+   "type": "Ice",
+   "skill": "frozen-salvo",
+   "special": "arctic-shot",
+   "prestige": 100,
+   "cost": "11 Hateful (green), 1,050 Iron, 20 Sapphire, 85 Cobalt, 85 Orichalcum, 2 Amber",
+   "artifact": "Arrow Barrage: a stream of arrows where you aim",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth), Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz)",
+   "gives": "Arctic Shot (skill)"
+  },
+  {
+   "id": "paladin-01",
+   "name": "Sacred Warhammer",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Paladin",
+    "Holy"
+   ],
+   "character": "paladin",
+   "slot": 1,
+   "type": "Holy",
+   "skill": "blades-of-light",
+   "special": "holy-fire",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Blessed Hammer: circling hammers that also give you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz)"
+  },
+  {
+   "id": "paladin-02",
+   "name": "Harbinger of Justice",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Paladin",
+    "Swing"
+   ],
+   "character": "paladin",
+   "slot": 2,
+   "type": "Swing",
+   "skill": "heroic-strike",
+   "special": "hammer-of-justice",
+   "prestige": 10,
+   "cost": "50,000 Minor, 400 Gold, 200 Silver, 5 Sapphire",
+   "artifact": "Blessed Hammer: circling hammers that also give you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi), Fragment of Fire (Gammuth)",
+   "gives": "Hammer of Justice (skill)"
+  },
+  {
+   "id": "paladin-03",
+   "name": "Arcane Scepter of Light",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Paladin",
+    "Arcane"
+   ],
+   "character": "paladin",
+   "slot": 3,
+   "type": "Arcane",
+   "skill": "radiant-light",
+   "special": "arcane-mace",
+   "prestige": 40,
+   "cost": "80,000 Minor, 600 Iron, 600 Tin, 16 Emerald, 40 Titanium, 40 Cobalt",
+   "artifact": "Blessed Hammer: circling hammers that also give you a buff",
+   "lordParts": "Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi)",
+   "gives": "Arcane Mace (skill)"
+  },
+  {
+   "id": "paladin-04",
+   "name": "Dawnbreaker's Mace",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Paladin",
+    "Slam"
+   ],
+   "character": "paladin",
+   "slot": 4,
+   "type": "Slam",
+   "skill": "fissure-strike",
+   "special": "staggering-blow",
+   "prestige": 70,
+   "cost": "110,000 Minor, 800 Gold, 22 Sapphire, 85 Platinum, 40 Meteorite, 40 Demonite",
+   "artifact": "Blessed Hammer: circling hammers that also give you a buff",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz)",
+   "gives": "Staggering Blow (skill)"
+  },
+  {
+   "id": "paladin-05",
+   "name": "Golden Lion's Crusher",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Paladin",
+    "Electric"
+   ],
+   "character": "paladin",
+   "slot": 5,
+   "type": "Electric",
+   "skill": "hammer-of-wrath",
+   "special": "gods-rebuke",
+   "prestige": 100,
+   "cost": "140,000 Minor, 1,100 Tin, 25 Emerald, 80 Mithril, 90 Meteorite, 2 Amethyst",
+   "artifact": "Blessed Hammer: circling hammers that also give you a buff",
+   "lordParts": "Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth)",
+   "gives": "God's Rebuke (skill)"
+  },
+  {
+   "id": "bloodmage-01",
+   "name": "Skull of Draxiz",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Chaoswalker",
+    "Chaos"
+   ],
+   "character": "chaoswalker",
+   "slot": 1,
+   "type": "Chaos",
+   "skill": "chaotic-missile",
+   "special": "unchained-chaos",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Affliction Orbs: orbs around you that shoot nearby enemies",
+   "lordParts": "Eternal Core (Tiaggro), Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Helmet of Corruption (Aelfraed)"
+  },
+  {
+   "id": "bloodmage-02",
+   "name": "Artifact of Corruption",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Chaoswalker",
+    "Nature"
+   ],
+   "character": "chaoswalker",
+   "slot": 2,
+   "type": "Nature",
+   "skill": "infected-shot",
+   "special": "corrosion",
+   "prestige": 10,
+   "cost": "4 Corrupted (red), 600 Tin, 5 Quartz",
+   "artifact": "Affliction Orbs: orbs around you that shoot nearby enemies",
+   "lordParts": "Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro)",
+   "gives": "Corrosion (skill)"
+  },
+  {
+   "id": "bloodmage-03",
+   "name": "Flamewalker's Spire",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Chaoswalker",
+    "Fire"
+   ],
+   "character": "chaoswalker",
+   "slot": 3,
+   "type": "Fire",
+   "skill": "orbs-of-destruction",
+   "special": "volcano-eruption",
+   "prestige": 40,
+   "cost": "9 Corrupted (red), 800 Copper, 400 Silver, 10 Topaz, 6 Sapphire, 80 Platinum",
+   "artifact": "Affliction Orbs: orbs around you that shoot nearby enemies",
+   "lordParts": "Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth)",
+   "gives": "Volcano Eruption (skill)"
+  },
+  {
+   "id": "bloodmage-04",
+   "name": "Azramiel's Blessing",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Chaoswalker",
+    "Holy"
+   ],
+   "character": "chaoswalker",
+   "slot": 4,
+   "type": "Holy",
+   "skill": "ripple-of-light",
+   "special": "sanctified-orb",
+   "prestige": 70,
+   "cost": "12 Corrupted (red), 800 Silver, 22 Ruby, 90 Palladium, 85 Demonite",
+   "artifact": "Affliction Orbs: orbs around you that shoot nearby enemies",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi)",
+   "gives": "Sanctified Orb (skill)"
+  },
+  {
+   "id": "bloodmage-05",
+   "name": "Voidwalker's Echo",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Chaoswalker",
+    "Shadow"
+   ],
+   "character": "chaoswalker",
+   "slot": 5,
+   "type": "Shadow",
+   "skill": "death-and-decay",
+   "special": "crushing-darkness",
+   "prestige": 100,
+   "cost": "15 Corrupted (red), 950 Gold, 25 Quartz, 85 Titanium, 80 Obsidian, 3 Diamond",
+   "artifact": "Affliction Orbs: orbs around you that shoot nearby enemies",
+   "lordParts": "Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Eternal Core (Tiaggro), Horn of Chaos (Allaxiz)",
+   "gives": "Crushing Darkness (skill)"
+  },
+  {
+   "id": "beastmaster-01",
+   "name": "Wild Cleaver",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Beastmaster",
+    "Nature"
+   ],
+   "character": "beastmaster",
+   "slot": 1,
+   "type": "Nature",
+   "skill": "venomous-strike",
+   "special": "summon-plague-viper",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Watchful Hawk: a circling hawk",
+   "lordParts": "Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi), Scales of Prophecy (Keythaiz)"
+  },
+  {
+   "id": "beastmaster-02",
+   "name": "Nature's Fury",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Beastmaster",
+    "Swing"
+   ],
+   "character": "beastmaster",
+   "slot": 2,
+   "type": "Swing",
+   "skill": "wild-strike",
+   "special": "summon-swamp-boar",
+   "prestige": 10,
+   "cost": "4 Vile (blue), 600 Silver, 3 Sapphire, 3 Quartz",
+   "artifact": "Watchful Hawk: a circling hawk",
+   "lordParts": "Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz)",
+   "gives": "Swamp Boar (skill)"
+  },
+  {
+   "id": "beastmaster-03",
+   "name": "Bonecrusher",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Beastmaster",
+    "Slam"
+   ],
+   "character": "beastmaster",
+   "slot": 3,
+   "type": "Slam",
+   "skill": "brutal-slam",
+   "special": "summon-cave-bear",
+   "prestige": 40,
+   "cost": "9 Vile (blue), 1,200 Tin, 8 Emerald, 8 Ruby, 40 Palladium, 40 Cobalt",
+   "artifact": "Watchful Hawk: a circling hawk",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi)",
+   "gives": "Cave Bear (skill)"
+  },
+  {
+   "id": "beastmaster-04",
+   "name": "Widow's Embrace",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Beastmaster",
+    "Bomb"
+   ],
+   "character": "beastmaster",
+   "slot": 4,
+   "type": "Bomb",
+   "skill": "spider-cocoon",
+   "special": "summon-spider-queen",
+   "prestige": 70,
+   "cost": "12 Vile (blue), 800 Iron, 22 Topaz, 45 Titanium, 45 Cobalt, 85 Meteorite",
+   "artifact": "Watchful Hawk: a circling hawk",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi)",
+   "gives": "Spider Queen (skill)"
+  },
+  {
+   "id": "beastmaster-05",
+   "name": "Ancestral Flame",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Beastmaster",
+    "Fire"
+   ],
+   "character": "beastmaster",
+   "slot": 5,
+   "type": "Fire",
+   "skill": "summon-pyrodactil",
+   "special": "summon-lava-tyrant",
+   "prestige": 100,
+   "cost": "15 Vile (blue), 1,000 Silver, 30 Topaz, 75 Platinum, 85 Adamantite, 3 Aquamarine",
+   "artifact": "Watchful Hawk: a circling hawk",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz)",
+   "gives": "Summon Lava Tyrant (skill)"
+  },
+  {
+   "id": "rogue-01",
+   "name": "Worn Daggers",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Assassin",
+    "Thrust"
+   ],
+   "character": "assassin",
+   "slot": 1,
+   "type": "Thrust",
+   "skill": "sinister-strike",
+   "special": "eviscerate",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Shadow Dance: a status aura, and you can walk through enemies",
+   "lordParts": "Eye of Pestillence (Alexi), Scales of Prophecy (Keythaiz), Fragment of Fire (Gammuth), Eternal Core (Tiaggro)"
+  },
+  {
+   "id": "rogue-02",
+   "name": "Curved Daggers",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Assassin",
+    "Swing"
+   ],
+   "character": "assassin",
+   "slot": 2,
+   "type": "Swing",
+   "skill": "twin-daggers",
+   "special": "backstab",
+   "prestige": 10,
+   "cost": "4 Wicked (yellow), 400 Tin, 200 Silver, 2 Ruby, 2 Topaz, 2 Emerald",
+   "artifact": "Shadow Dance: a status aura, and you can walk through enemies",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz)",
+   "gives": "Backstab (skill)"
+  },
+  {
+   "id": "rogue-03",
+   "name": "Grenadier's Mark",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Assassin",
+    "Bomb"
+   ],
+   "character": "assassin",
+   "slot": 3,
+   "type": "Bomb",
+   "skill": "debilitating-bomb",
+   "special": "fan-of-bombs",
+   "prestige": 40,
+   "cost": "9 Wicked (yellow), 600 Iron, 600 Gold, 16 Quartz, 60 Mithril, 20 Palladium",
+   "artifact": "Shadow Dance: a status aura, and you can walk through enemies",
+   "lordParts": "Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz)",
+   "gives": "Fan of Bombs (skill)"
+  },
+  {
+   "id": "rogue-04",
+   "name": "Edge of Doom",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Assassin",
+    "Shadow"
+   ],
+   "character": "assassin",
+   "slot": 4,
+   "type": "Shadow",
+   "skill": "shadow-stab",
+   "special": "reap",
+   "prestige": 70,
+   "cost": "12 Wicked (yellow), 800 Copper, 22 Quartz, 45 Platinum, 45 Mithril, 90 Obsidian",
+   "artifact": "Shadow Dance: a status aura, and you can walk through enemies",
+   "lordParts": "Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz)",
+   "gives": "Reap (skill)"
+  },
+  {
+   "id": "rogue-05",
+   "name": "Warblades of Ozzinath",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Assassin",
+    "Nature"
+   ],
+   "character": "assassin",
+   "slot": 5,
+   "type": "Nature",
+   "skill": "vipers-pounce",
+   "special": "rift-fang",
+   "prestige": 100,
+   "cost": "15 Wicked (yellow), 1,100 Iron, 20 Sapphire, 85 Palladium, 75 Meteorite, 3 Tourmaline",
+   "artifact": "Shadow Dance: a status aura, and you can walk through enemies",
+   "lordParts": "Fragment of Fire (Gammuth), Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi)",
+   "gives": "Rift Fang (skill)"
+  },
+  {
+   "id": "elementalist-01",
+   "name": "Scepter of Thunder",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Elementalist",
+    "Electric"
+   ],
+   "character": "elementalist",
+   "slot": 1,
+   "type": "Electric",
+   "skill": "lightning-beam",
+   "special": "call-lightning",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Ball of Lightning: a travelling orb that chains lightning",
+   "lordParts": "Eternal Core (Tiaggro), Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth)"
+  },
+  {
+   "id": "elementalist-02",
+   "name": "Scepter of Frost",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Elementalist",
+    "Ice"
+   ],
+   "character": "elementalist",
+   "slot": 2,
+   "type": "Ice",
+   "skill": "severe-cold",
+   "special": "freezing-blow",
+   "prestige": 10,
+   "cost": "5 Vile (blue), 200 Tin, 200 Iron, 200 Copper, 6 Sapphire",
+   "artifact": "Ball of Lightning: a travelling orb that chains lightning",
+   "lordParts": "Fragment of Ice (Colummeth), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro)",
+   "gives": "Freezing Blow (skill)"
+  },
+  {
+   "id": "elementalist-03",
+   "name": "Scepter of Flame",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Elementalist",
+    "Fire"
+   ],
+   "character": "elementalist",
+   "slot": 3,
+   "type": "Fire",
+   "skill": "ray-of-fire",
+   "special": "heat-explosion",
+   "prestige": 40,
+   "cost": "11 Vile (blue), 900 Silver, 300 Gold, 10 Ruby, 6 Topaz, 80 Titanium",
+   "artifact": "Ball of Lightning: a travelling orb that chains lightning",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz)",
+   "gives": "Heat Explosion (skill)"
+  },
+  {
+   "id": "elementalist-04",
+   "name": "Scepter of Nature",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Elementalist",
+    "Nature"
+   ],
+   "character": "elementalist",
+   "slot": 4,
+   "type": "Nature",
+   "skill": "contaminated-cut",
+   "special": "outbreak",
+   "prestige": 70,
+   "cost": "15 Vile (blue), 850 Gold, 25 Emerald, 45 Palladium, 45 Cobalt, 90 Orichalcum",
+   "artifact": "Ball of Lightning: a travelling orb that chains lightning",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed)",
+   "gives": "Outbreak (skill)"
+  },
+  {
+   "id": "elementalist-05",
+   "name": "Scepter of Earth",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Elementalist",
+    "Earth"
+   ],
+   "character": "elementalist",
+   "slot": 5,
+   "type": "Earth",
+   "skill": "geomagnetic-pulse",
+   "special": "tectonic-impact",
+   "prestige": 100,
+   "cost": "18 Vile (blue), 1,050 Copper, 25 Ruby, 80 Cobalt, 80 Demonite, 3 Amethyst",
+   "artifact": "Ball of Lightning: a travelling orb that chains lightning",
+   "lordParts": "Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Fragment of Fire (Gammuth)",
+   "gives": "Tectonic Impact (skill)"
+  },
+  {
+   "id": "legionnaire-01",
+   "name": "Light Spear",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Legionnaire",
+    "Thrust"
+   ],
+   "character": "legionnaire",
+   "slot": 1,
+   "type": "Thrust",
+   "skill": "thrust",
+   "special": "shield-bash",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Summon Catapult: a stationary catapult",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz)"
+  },
+  {
+   "id": "legionnaire-02",
+   "name": "Jupiter's Reach",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Legionnaire",
+    "Electric"
+   ],
+   "character": "legionnaire",
+   "slot": 2,
+   "type": "Electric",
+   "skill": "jupiters-spear",
+   "special": "summon-infantry",
+   "prestige": 10,
+   "cost": "5 Wicked (yellow), 500 Gold, 100 Tin, 6 Quartz",
+   "artifact": "Summon Catapult: a stationary catapult",
+   "lordParts": "Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro)",
+   "gives": "Summon Infantry (skill)"
+  },
+  {
+   "id": "legionnaire-03",
+   "name": "Fang of Vipernus",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Legionnaire",
+    "Nature"
+   ],
+   "character": "legionnaire",
+   "slot": 3,
+   "type": "Nature",
+   "skill": "corrosive-spear",
+   "special": "purging-slam",
+   "prestige": 40,
+   "cost": "11 Wicked (yellow), 700 Iron, 500 Tin, 16 Sapphire, 60 Cobalt, 20 Mithril",
+   "artifact": "Summon Catapult: a stationary catapult",
+   "lordParts": "Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed)",
+   "gives": "Purging Slam (skill)"
+  },
+  {
+   "id": "legionnaire-04",
+   "name": "Vulcan's Impaler",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Legionnaire",
+    "Fire"
+   ],
+   "character": "legionnaire",
+   "slot": 4,
+   "type": "Fire",
+   "skill": "piercing-flames",
+   "special": "incinerating-spear",
+   "prestige": 70,
+   "cost": "15 Wicked (yellow), 850 Tin, 25 Topaz, 95 Titanium, 95 Adamantite",
+   "artifact": "Summon Catapult: a stationary catapult",
+   "lordParts": "Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed), Fragment of Ice (Colummeth), Eternal Core (Tiaggro)",
+   "gives": "Incinerating Spear (skill)"
+  },
+  {
+   "id": "legionnaire-05",
+   "name": "Crimson Bastion",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Legionnaire",
+    "Chaos"
+   ],
+   "character": "legionnaire",
+   "slot": 5,
+   "type": "Chaos",
+   "skill": "chaotic-onslaught",
+   "special": "disruptive-slam",
+   "prestige": 100,
+   "cost": "18 Wicked (yellow), 1,150 Tin, 30 Quartz, 75 Mithril, 80 Orichalcum, 3 Amber",
+   "artifact": "Summon Catapult: a stationary catapult",
+   "lordParts": "Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi), Eternal Core (Tiaggro), Fragment of Fire (Gammuth)",
+   "gives": "Disruptive Slam (skill)"
+  },
+  {
+   "id": "necromancer-01",
+   "name": "Wooden Scythe",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Necromancer",
+    "Shadow"
+   ],
+   "character": "necromancer",
+   "slot": 1,
+   "type": "Shadow",
+   "skill": "summon-skeletal-warrior",
+   "special": "shadow-nova",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Death's Owner: wraiths that hit harder the more summons you have",
+   "lordParts": "Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed)"
+  },
+  {
+   "id": "necromancer-02",
+   "name": "Guardian of Souls",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Necromancer",
+    "Arcane"
+   ],
+   "character": "necromancer",
+   "slot": 2,
+   "type": "Arcane",
+   "skill": "spectral-guardian",
+   "special": "soul-release",
+   "prestige": 10,
+   "cost": "5 Rogue (purple), 600 Silver, 200 Copper, 4 Sapphire, 4 Quartz",
+   "artifact": "Death's Owner: wraiths that hit harder the more summons you have",
+   "lordParts": "Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Fragment of Fire (Gammuth)",
+   "gives": "Soul Release (skill)"
+  },
+  {
+   "id": "necromancer-03",
+   "name": "Noxious Reaper",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Necromancer",
+    "Nature"
+   ],
+   "character": "necromancer",
+   "slot": 3,
+   "type": "Nature",
+   "skill": "summon-plague-rats",
+   "special": "putrefy",
+   "prestige": 40,
+   "cost": "11 Rogue (purple), 1,200 Gold, 6 Topaz, 6 Ruby, 6 Quartz, 90 Palladium",
+   "artifact": "Death's Owner: wraiths that hit harder the more summons you have",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth)",
+   "gives": "Putrefy (skill)"
+  },
+  {
+   "id": "necromancer-04",
+   "name": "Grimtalon's Scourge",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Necromancer",
+    "Chaos"
+   ],
+   "character": "necromancer",
+   "slot": 4,
+   "type": "Chaos",
+   "skill": "murder-of-crows",
+   "special": "carrion-crows",
+   "prestige": 70,
+   "cost": "15 Rogue (purple), 900 Silver, 25 Sapphire, 95 Platinum, 50 Obsidian, 50 Meteorite",
+   "artifact": "Death's Owner: wraiths that hit harder the more summons you have",
+   "lordParts": "Fragment of Fire (Gammuth), Eye of Pestillence (Alexi), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth)",
+   "gives": "Carrion Crows (skill)"
+  },
+  {
+   "id": "necromancer-05",
+   "name": "Frozen Wraith",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Necromancer",
+    "Ice"
+   ],
+   "character": "necromancer",
+   "slot": 5,
+   "type": "Ice",
+   "skill": "summon-ice-fiend",
+   "special": "bone-pillar",
+   "prestige": 100,
+   "cost": "18 Rogue (purple), 1,200 Silver, 30 Topaz, 75 Cobalt, 90 Adamantite, 4 Diamond",
+   "artifact": "Death's Owner: wraiths that hit harder the more summons you have",
+   "lordParts": "Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed)",
+   "gives": "Bone Pillar (skill)"
+  },
+  {
+   "id": "death-knight-01",
+   "name": "Unholy Claymore",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Death Knight",
+    "Shadow"
+   ],
+   "character": "death-knight",
+   "slot": 1,
+   "type": "Shadow",
+   "skill": "obliterate",
+   "special": "ray-of-doom",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Dragonflight: a dragon that leaves a damaging trail",
+   "lordParts": "Eternal Core (Tiaggro), Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth)"
+  },
+  {
+   "id": "death-knight-02",
+   "name": "Greatsword of Corruption",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Death Knight",
+    "Nature"
+   ],
+   "character": "death-knight",
+   "slot": 2,
+   "type": "Nature",
+   "skill": "festering-strike",
+   "special": "lethal-blade",
+   "prestige": 10,
+   "cost": "5 Hateful (green), 800 Gold, 8 Ruby",
+   "artifact": "Dragonflight: a dragon that leaves a damaging trail",
+   "lordParts": "Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi)",
+   "gives": "Lethal Blade (skill)"
+  },
+  {
+   "id": "death-knight-03",
+   "name": "Last Sentence",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Death Knight",
+    "Swing"
+   ],
+   "character": "death-knight",
+   "slot": 3,
+   "type": "Swing",
+   "skill": "ravaging-strike",
+   "special": "carnage",
+   "prestige": 40,
+   "cost": "11 Hateful (green), 600 Silver, 600 Copper, 18 Topaz, 45 Titanium, 45 Mithril",
+   "artifact": "Dragonflight: a dragon that leaves a damaging trail",
+   "lordParts": "Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro)",
+   "gives": "Carnage (skill)"
+  },
+  {
+   "id": "death-knight-04",
+   "name": "Wintersorrow",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Death Knight",
+    "Ice"
+   ],
+   "character": "death-knight",
+   "slot": 4,
+   "type": "Ice",
+   "skill": "frost-strike",
+   "special": "glacial-affinity",
+   "prestige": 70,
+   "cost": "15 Hateful (green), 900 Gold, 25 Ruby, 100 Mithril, 50 Demonite, 50 Adamantite",
+   "artifact": "Dragonflight: a dragon that leaves a damaging trail",
+   "lordParts": "Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro), Horn of Chaos (Allaxiz)",
+   "gives": "Glacial Affinity (skill)"
+  },
+  {
+   "id": "death-knight-05",
+   "name": "Bone Collector",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Death Knight",
+    "Slam"
+   ],
+   "character": "death-knight",
+   "slot": 5,
+   "type": "Slam",
+   "skill": "scourge-strike",
+   "special": "corpse-rain",
+   "prestige": 100,
+   "cost": "18 Hateful (green), 1,250 Iron, 30 Emerald, 80 Platinum, 85 Obsidian, 4 Tourmaline",
+   "artifact": "Dragonflight: a dragon that leaves a damaging trail",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Fire (Gammuth), Eternal Core (Tiaggro), Horn of Chaos (Allaxiz)",
+   "gives": "Corpse Rain (skill)"
+  },
+  {
+   "id": "monkey-king-01",
+   "name": "Immortal's Staff",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Monkey King",
+    "Slam"
+   ],
+   "character": "monkey-king",
+   "slot": 1,
+   "type": "Slam",
+   "skill": "massive-slam",
+   "special": "spinning-staff",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "King's Illusion: attacking clones that stay in place",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro)"
+  },
+  {
+   "id": "monkey-king-02",
+   "name": "Cloudseeker",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Monkey King",
+    "Electric"
+   ],
+   "character": "monkey-king",
+   "slot": 2,
+   "type": "Electric",
+   "skill": "tempestuous-slash",
+   "special": "nimbus-lightning",
+   "prestige": 10,
+   "cost": "5 Corrupted (red), 600 Iron, 1 Emerald, 1 Ruby",
+   "artifact": "King's Illusion: attacking clones that stay in place",
+   "lordParts": "Eye of Pestillence (Alexi), Fragment of Fire (Gammuth), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth)",
+   "gives": "Nimbus Lightning (skill)"
+  },
+  {
+   "id": "monkey-king-03",
+   "name": "Trickster's Boomstick",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Monkey King",
+    "Bomb"
+   ],
+   "character": "monkey-king",
+   "slot": 3,
+   "type": "Bomb",
+   "skill": "gunpowder-strike",
+   "special": "trickster-decoy",
+   "prestige": 40,
+   "cost": "11 Corrupted (red), 1,200 Tin, 10 Topaz, 4 Quartz, 60 Platinum",
+   "artifact": "King's Illusion: attacking clones that stay in place",
+   "lordParts": "Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro)",
+   "gives": "Trickster Decoy (skill)"
+  },
+  {
+   "id": "monkey-king-04",
+   "name": "Might of the Mountains",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Monkey King",
+    "Earth"
+   ],
+   "character": "monkey-king",
+   "slot": 4,
+   "type": "Earth",
+   "skill": "fracturing-blow",
+   "special": "rock-crushing",
+   "prestige": 70,
+   "cost": "15 Corrupted (red), 700 Copper, 18 Emerald, 70 Titanium, 70 Meteorite",
+   "artifact": "King's Illusion: attacking clones that stay in place",
+   "lordParts": "Eternal Core (Tiaggro), Eye of Pestillence (Alexi), Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth)",
+   "gives": "Rock Crushing (skill)"
+  },
+  {
+   "id": "monkey-king-05",
+   "name": "Celestial Staff",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Monkey King",
+    "Holy"
+   ],
+   "character": "monkey-king",
+   "slot": 5,
+   "type": "Holy",
+   "skill": "summon-radiant-clones",
+   "special": "immortals-blessing",
+   "prestige": 100,
+   "cost": "18 Corrupted (red), 1,200 Gold, 30 Ruby, 85 Palladium, 80 Meteorite, 4 Aquamarine",
+   "artifact": "King's Illusion: attacking clones that stay in place",
+   "lordParts": "Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro)",
+   "gives": "Immortal's Blessing (skill)"
+  },
+  {
+   "id": "engineer-01",
+   "name": "Ammo Devourer",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Engineer",
+    "Projectile"
+   ],
+   "character": "engineer",
+   "slot": 1,
+   "type": "Projectile",
+   "skill": "burst-of-lead",
+   "special": "guided-missiles",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Plasma Sentry: a turret at your feet",
+   "lordParts": "Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro), Eye of Pestillence (Alexi)"
+  },
+  {
+   "id": "engineer-02",
+   "name": "EZ Robot Launcher XT-1",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Engineer",
+    "Blast"
+   ],
+   "character": "engineer",
+   "slot": 2,
+   "type": "Blast",
+   "skill": "ezsentry",
+   "special": "ezmechanical-spider",
+   "prestige": 10,
+   "cost": "55,000 Minor, 300 Tin, 300 Copper, 6 Emerald",
+   "artifact": "Plasma Sentry: a turret at your feet",
+   "lordParts": "Fragment of Fire (Gammuth), Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz)",
+   "gives": "EZ Mechanical Spider (skill)"
+  },
+  {
+   "id": "engineer-03",
+   "name": "Volt Cannon",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Engineer",
+    "Electric"
+   ],
+   "character": "engineer",
+   "slot": 3,
+   "type": "Electric",
+   "skill": "energizer",
+   "special": "power-generator",
+   "prestige": 40,
+   "cost": "85,000 Minor, 700 Copper, 700 Gold, 16 Quartz, 80 Mithril",
+   "artifact": "Plasma Sentry: a turret at your feet",
+   "lordParts": "Helmet of Corruption (Aelfraed), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi)",
+   "gives": "Energizer (skill)"
+  },
+  {
+   "id": "engineer-04",
+   "name": "Bomb Launcher QT-22",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Engineer",
+    "Bomb"
+   ],
+   "character": "engineer",
+   "slot": 4,
+   "type": "Bomb",
+   "skill": "qtbombuddy1000",
+   "special": "qtland-surprise",
+   "prestige": 70,
+   "cost": "115,000 Minor, 850 Iron, 25 Topaz, 40 Palladium, 40 Cobalt, 85 Obsidian",
+   "artifact": "Plasma Sentry: a turret at your feet",
+   "lordParts": "Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth)",
+   "gives": "QT Land Surprise (skill)"
+  },
+  {
+   "id": "engineer-05",
+   "name": "Seismic Cannon",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Engineer",
+    "Earth"
+   ],
+   "character": "engineer",
+   "slot": 5,
+   "type": "Earth",
+   "skill": "earth-shot",
+   "special": "drilling-rig",
+   "prestige": 100,
+   "cost": "145,000 Minor, 1,050 Tin, 35 Quartz, 80 Titanium, 90 Orichalcum, 4 Amber",
+   "artifact": "Plasma Sentry: a turret at your feet",
+   "lordParts": "Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth)",
+   "gives": "Drilling Rig (skill)"
+  },
+  {
+   "id": "myrmidon-01",
+   "name": "Song of the Sirens",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Myrmidon",
+    "Ice"
+   ],
+   "character": "myrmidon",
+   "slot": 1,
+   "type": "Ice",
+   "skill": "glacial-trident",
+   "special": "frozen-shard",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Gillkin Servants: melee servants that spread a status effect",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Helmet of Corruption (Aelfraed)"
+  },
+  {
+   "id": "myrmidon-02",
+   "name": "Chant of the Claws",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Myrmidon",
+    "Thrust"
+   ],
+   "character": "myrmidon",
+   "slot": 2,
+   "type": "Thrust",
+   "skill": "tidal-thrust",
+   "special": "incisive-strike",
+   "prestige": 10,
+   "cost": "6 Vile (blue), 600 Silver, 6 Sapphire",
+   "artifact": "Gillkin Servants: melee servants that spread a status effect",
+   "lordParts": "Fragment of Fire (Gammuth), Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Fragment of Ice (Colummeth)",
+   "gives": "Incisive Strike (skill)"
+  },
+  {
+   "id": "myrmidon-03",
+   "name": "Hymn of the Depths",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Myrmidon",
+    "Holy"
+   ],
+   "character": "myrmidon",
+   "slot": 3,
+   "type": "Holy",
+   "skill": "sanctified-throw",
+   "special": "holy-frenzy",
+   "prestige": 40,
+   "cost": "12 Vile (blue), 1,300 Tin, 8 Ruby, 8 Quartz, 75 Cobalt",
+   "artifact": "Gillkin Servants: melee servants that spread a status effect",
+   "lordParts": "Horn of Chaos (Allaxiz), Helmet of Corruption (Aelfraed), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth)",
+   "gives": "Holy Frenzy (skill)"
+  },
+  {
+   "id": "myrmidon-04",
+   "name": "Wail of the Reefs",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Myrmidon",
+    "Earth"
+   ],
+   "character": "myrmidon",
+   "slot": 4,
+   "type": "Earth",
+   "skill": "abyssal-fissure",
+   "special": "fury-of-the-depths",
+   "prestige": 70,
+   "cost": "16 Vile (blue), 850 Iron, 25 Emerald, 80 Mithril, 90 Meteorite",
+   "artifact": "Gillkin Servants: melee servants that spread a status effect",
+   "lordParts": "Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Scales of Prophecy (Keythaiz), Helmet of Corruption (Aelfraed)",
+   "gives": "Fury of the Depths (skill)"
+  },
+  {
+   "id": "myrmidon-05",
+   "name": "Melody of the Drowned",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Myrmidon",
+    "Arcane"
+   ],
+   "character": "myrmidon",
+   "slot": 5,
+   "type": "Arcane",
+   "skill": "singularity-piercer",
+   "special": "arcane-pulse",
+   "prestige": 100,
+   "cost": "19 Vile (blue), 1,100 Copper, 40 Emerald, 90 Mithril, 80 Adamantite, 4 Diamond",
+   "artifact": "Gillkin Servants: melee servants that spread a status effect",
+   "lordParts": "Fragment of Ice (Colummeth), Fragment of Fire (Gammuth), Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro)",
+   "gives": "Arcane Pulse (skill)"
+  },
+  {
+   "id": "demon-hunter-01",
+   "name": "Bloodbane Crossbow",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Demon Hunter",
+    "Chaos"
+   ],
+   "character": "demon-hunter",
+   "slot": 1,
+   "type": "Chaos",
+   "skill": "uncontrolled-arrows",
+   "special": "madness-shot",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Demonic Portal: a stationary demon that shoots for a few seconds",
+   "lordParts": "Fragment of Fire (Gammuth), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Helmet of Corruption (Aelfraed)"
+  },
+  {
+   "id": "demon-hunter-02",
+   "name": "Hellfire Cannon",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Demon Hunter",
+    "Blast"
+   ],
+   "character": "demon-hunter",
+   "slot": 2,
+   "type": "Blast",
+   "skill": "quickblast",
+   "special": "ammo-overload",
+   "prestige": 10,
+   "cost": "6 Wicked (yellow), 500 Gold, 7 Quartz",
+   "artifact": "Demonic Portal: a stationary demon that shoots for a few seconds",
+   "lordParts": "Helmet of Corruption (Aelfraed), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro), Fragment of Fire (Gammuth)",
+   "gives": "Ammo Overload (skill)"
+  },
+  {
+   "id": "demon-hunter-03",
+   "name": "Demonic Launcher",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Demon Hunter",
+    "Bomb"
+   ],
+   "character": "demon-hunter",
+   "slot": 3,
+   "type": "Bomb",
+   "skill": "hellspawn-grenade",
+   "special": "dreadful-grenade",
+   "prestige": 40,
+   "cost": "12 Wicked (yellow), 1,200 Copper, 20 Ruby, 70 Platinum",
+   "artifact": "Demonic Portal: a stationary demon that shoots for a few seconds",
+   "lordParts": "Scales of Prophecy (Keythaiz), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro), Fragment of Fire (Gammuth)",
+   "gives": "Dreadful Grenade (skill)"
+  },
+  {
+   "id": "demon-hunter-04",
+   "name": "Bonereaper",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Demon Hunter",
+    "Shadow"
+   ],
+   "character": "demon-hunter",
+   "slot": 4,
+   "type": "Shadow",
+   "skill": "shadow-spiral",
+   "special": "cursed-rune",
+   "prestige": 70,
+   "cost": "16 Wicked (yellow), 700 Copper, 30 Emerald, 70 Titanium, 85 Demonite",
+   "artifact": "Demonic Portal: a stationary demon that shoots for a few seconds",
+   "lordParts": "Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth)",
+   "gives": "Cursed Rune (skill)"
+  },
+  {
+   "id": "demon-hunter-05",
+   "name": "Soul Curser",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Demon Hunter",
+    "Projectile"
+   ],
+   "character": "demon-hunter",
+   "slot": 5,
+   "type": "Projectile",
+   "skill": "oblivion-arrow",
+   "special": "fan-of-arrows",
+   "prestige": 100,
+   "cost": "19 Wicked (yellow), 1,200 Copper, 35 Sapphire, 85 Platinum, 85 Demonite, 4 Amethyst",
+   "artifact": "Demonic Portal: a stationary demon that shoots for a few seconds",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Eternal Core (Tiaggro), Helmet of Corruption (Aelfraed)",
+   "gives": "Fan of Arrows (skill)"
+  },
+  {
+   "id": "pirate-01",
+   "name": "Iron Tide",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Cursed Captain",
+    "Blast"
+   ],
+   "character": "cursed-captain",
+   "slot": 1,
+   "type": "Blast",
+   "skill": "plunder-shot",
+   "special": "gunpowder-burst",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Ghost Crew: ghost sailors that spread a status effect",
+   "lordParts": "Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz)"
+  },
+  {
+   "id": "pirate-02",
+   "name": "Jaws of the Abyss",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Cursed Captain",
+    "Thrust"
+   ],
+   "character": "cursed-captain",
+   "slot": 2,
+   "type": "Thrust",
+   "skill": "sharktooth",
+   "special": "shiver-of-sharks",
+   "prestige": 10,
+   "cost": "6 Hateful (green), 500 Silver, 7 Sapphire",
+   "artifact": "Ghost Crew: ghost sailors that spread a status effect",
+   "lordParts": "Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Eternal Core (Tiaggro)",
+   "gives": "Shiver of Sharks (skill)"
+  },
+  {
+   "id": "pirate-03",
+   "name": "Admiral’s Might",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Cursed Captain",
+    "Bomb"
+   ],
+   "character": "cursed-captain",
+   "slot": 3,
+   "type": "Bomb",
+   "skill": "cannon-barrage",
+   "special": "fleet-strike",
+   "prestige": 40,
+   "cost": "12 Hateful (green), 1,200 Tin, 18 Topaz, 35 Palladium, 35 Cobalt",
+   "artifact": "Ghost Crew: ghost sailors that spread a status effect",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Eye of Pestillence (Alexi), Eternal Core (Tiaggro)",
+   "gives": "Fleet Strike (skill)"
+  },
+  {
+   "id": "pirate-04",
+   "name": "Wrath of the Old Gods",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Cursed Captain",
+    "Projectile"
+   ],
+   "character": "cursed-captain",
+   "slot": 4,
+   "type": "Projectile",
+   "skill": "cursed-shot",
+   "special": "ghostly-burst",
+   "prestige": 70,
+   "cost": "16 Hateful (green), 800 Tin, 15 Sapphire, 15 Emerald, 75 Mithril, 75 Obsidian",
+   "artifact": "Ghost Crew: ghost sailors that spread a status effect",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro)",
+   "gives": "Ghostly Burst (skill)"
+  },
+  {
+   "id": "pirate-05",
+   "name": "Sea Warden",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Cursed Captain",
+    "Swing"
+   ],
+   "character": "cursed-captain",
+   "slot": 5,
+   "type": "Swing",
+   "skill": "splash",
+   "special": "riptide-sword",
+   "prestige": 100,
+   "cost": "19 Hateful (green), 1,250 Iron, 35 Topaz, 95 Palladium, 85 Obsidian, 5 Tourmaline",
+   "artifact": "Ghost Crew: ghost sailors that spread a status effect",
+   "lordParts": "Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi), Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz)",
+   "gives": "Riptide Sword (skill)"
+  },
+  {
+   "id": "shaman-01",
+   "name": "Spinevine Whip",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Shaman",
+    "Nature"
+   ],
+   "character": "shaman",
+   "slot": 1,
+   "type": "Nature",
+   "skill": "vine-whip",
+   "special": "poisonous-thorn",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Warding Totem: a totem with bouncing shots",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Fragment of Fire (Gammuth), Fragment of Ice (Colummeth)"
+  },
+  {
+   "id": "shaman-02",
+   "name": "Starweaver’s Tail",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Shaman",
+    "Arcane"
+   ],
+   "character": "shaman",
+   "slot": 2,
+   "type": "Arcane",
+   "skill": "arcane-reaping",
+   "special": "ancestral-empowerment",
+   "prestige": 10,
+   "cost": "6 Rogue (purple), 600 Tin, 6 Topaz",
+   "artifact": "Warding Totem: a totem with bouncing shots",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Helmet of Corruption (Aelfraed)",
+   "gives": "Ancestral Empowerment (skill)"
+  },
+  {
+   "id": "shaman-03",
+   "name": "Maldrakar's Flamelash",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Shaman",
+    "Fire"
+   ],
+   "character": "shaman",
+   "slot": 3,
+   "type": "Fire",
+   "skill": "flaming-spiral",
+   "special": "volcanic-effigy",
+   "prestige": 40,
+   "cost": "12 Rogue (purple), 1,300 Silver, 20 Ruby, 65 Titanium",
+   "artifact": "Warding Totem: a totem with bouncing shots",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz)",
+   "gives": "Volcanic Effigy (skill)"
+  },
+  {
+   "id": "shaman-04",
+   "name": "Tharuun's Lasher",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Shaman",
+    "Earth"
+   ],
+   "character": "shaman",
+   "slot": 4,
+   "type": "Earth",
+   "skill": "earthbreaker",
+   "special": "quicksand",
+   "prestige": 70,
+   "cost": "16 Rogue (purple), 700 Iron, 25 Quartz, 80 Palladium, 70 Orichalcum",
+   "artifact": "Warding Totem: a totem with bouncing shots",
+   "lordParts": "Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz)",
+   "gives": "Quicksand (skill)"
+  },
+  {
+   "id": "shaman-05",
+   "name": "Luminarch's Sacred Lash",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Shaman",
+    "Holy"
+   ],
+   "character": "shaman",
+   "slot": 5,
+   "type": "Holy",
+   "skill": "cleansing-strike",
+   "special": "incandescent-totem",
+   "prestige": 100,
+   "cost": "19 Rogue (purple), 1,150 Silver, 25 Quartz, 90 Cobalt, 80 Adamantite, 5 Aquamarine",
+   "artifact": "Warding Totem: a totem with bouncing shots",
+   "lordParts": "Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth), Helmet of Corruption (Aelfraed)",
+   "gives": "Incandescent Totem (skill)"
+  },
+  {
+   "id": "machinist-01",
+   "name": "Soulcore MK-V",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Machinist",
+    "Arcane"
+   ],
+   "character": "machinist",
+   "slot": 1,
+   "type": "Arcane",
+   "skill": "resonating-crystals",
+   "special": "crystal-shard",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Force Field: rotating rays that spread a status effect and give you a buff",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Eye of Pestillence (Alexi), Fragment of Ice (Colummeth)"
+  },
+  {
+   "id": "machinist-02",
+   "name": "M249 HSG .50",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Machinist",
+    "Blast"
+   ],
+   "character": "machinist",
+   "slot": 2,
+   "type": "Blast",
+   "skill": "unstable-reactor",
+   "special": "shrapnel-spiral",
+   "prestige": 10,
+   "cost": "8 Wicked (yellow), 350 Tin, 350 Copper, 8 Quartz",
+   "artifact": "Force Field: rotating rays that spread a status effect and give you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz), Fragment of Ice (Colummeth)",
+   "gives": "Shrapnel Spiral (skill)"
+  },
+  {
+   "id": "machinist-03",
+   "name": "Coremelter GTX Ti",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Machinist",
+    "Fire"
+   ],
+   "character": "machinist",
+   "slot": 3,
+   "type": "Fire",
+   "skill": "blazing-ray",
+   "special": "ember-discharge",
+   "prestige": 40,
+   "cost": "14 Wicked (yellow), 1,300 Tin, 30 Topaz, 35 Platinum, 35 Mithril",
+   "artifact": "Force Field: rotating rays that spread a status effect and give you a buff",
+   "lordParts": "Fragment of Fire (Gammuth), Scales of Prophecy (Keythaiz), Eye of Pestillence (Alexi), Eternal Core (Tiaggro)",
+   "gives": "Ember Discharge (skill)"
+  },
+  {
+   "id": "machinist-04",
+   "name": "Electrotaser RX",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Machinist",
+    "Electric"
+   ],
+   "character": "machinist",
+   "slot": 4,
+   "type": "Electric",
+   "skill": "lightning-shield",
+   "special": "lightning-coil",
+   "prestige": 70,
+   "cost": "18 Wicked (yellow), 850 Gold, 30 Ruby, 80 Palladium, 75 Demonite",
+   "artifact": "Force Field: rotating rays that spread a status effect and give you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Ice (Colummeth), Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi)",
+   "gives": "Lightning Coil (skill)"
+  },
+  {
+   "id": "machinist-05",
+   "name": "Hailstorm SUB-0",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Machinist",
+    "Ice"
+   ],
+   "character": "machinist",
+   "slot": 5,
+   "type": "Ice",
+   "skill": "frost-aura",
+   "special": "shattered-crystal",
+   "prestige": 100,
+   "cost": "150,000 Minor, 1,100 Gold, 30 Sapphire, 90 Titanium, 90 Demonite, 5 Diamond",
+   "artifact": "Force Field: rotating rays that spread a status effect and give you a buff",
+   "lordParts": "Eternal Core (Tiaggro), Fragment of Ice (Colummeth), Scales of Prophecy (Keythaiz), Horn of Chaos (Allaxiz)",
+   "gives": "Shattered Crystal (skill)"
+  },
+  {
+   "id": "samurai-01",
+   "name": "Veilpiercer",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Samurai",
+    "Swing"
+   ],
+   "character": "samurai",
+   "slot": 1,
+   "type": "Swing",
+   "skill": "slice-and-dice",
+   "special": "ravenous-cut",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Untouchable: a slashing aura that spreads a status effect",
+   "lordParts": "Eye of Pestillence (Alexi), Fragment of Ice (Colummeth), Helmet of Corruption (Aelfraed), Horn of Chaos (Allaxiz)"
+  },
+  {
+   "id": "samurai-02",
+   "name": "Shadowfang",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Samurai",
+    "Shadow"
+   ],
+   "character": "samurai",
+   "slot": 2,
+   "type": "Shadow",
+   "skill": "shadow-slice",
+   "special": "nightfang",
+   "prestige": 10,
+   "cost": "8 Corrupted (red), 350 Tin, 350 Copper, 8 Quartz",
+   "artifact": "Untouchable: a slashing aura that spreads a status effect",
+   "lordParts": "Scales of Prophecy (Keythaiz), Fragment of Ice (Colummeth), Fragment of Fire (Gammuth), Horn of Chaos (Allaxiz)",
+   "gives": "Nightfang (skill)"
+  },
+  {
+   "id": "samurai-03",
+   "name": "Executioner's Burden",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Samurai",
+    "Slam"
+   ],
+   "character": "samurai",
+   "slot": 3,
+   "type": "Slam",
+   "skill": "echoing-rupture",
+   "special": "blade-impale",
+   "prestige": 40,
+   "cost": "14 Corrupted (red), 1,300 Tin, 30 Topaz, 35 Platinum, 35 Mithril",
+   "artifact": "Untouchable: a slashing aura that spreads a status effect",
+   "lordParts": "Helmet of Corruption (Aelfraed), Eye of Pestillence (Alexi), Horn of Chaos (Allaxiz), Scales of Prophecy (Keythaiz)",
+   "gives": "Blade Impale (skill)"
+  },
+  {
+   "id": "samurai-04",
+   "name": "Last Ember",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Samurai",
+    "Fire"
+   ],
+   "character": "samurai",
+   "slot": 4,
+   "type": "Fire",
+   "skill": "molten-fang",
+   "special": "ignition-spiral",
+   "prestige": 70,
+   "cost": "18 Corrupted (red), 850 Gold, 30 Ruby, 80 Palladium, 75 Demonite",
+   "artifact": "Untouchable: a slashing aura that spreads a status effect",
+   "lordParts": "Eye of Pestillence (Alexi), Eternal Core (Tiaggro), Fragment of Fire (Gammuth), Scales of Prophecy (Keythaiz)",
+   "gives": "Ignition Spiral (skill)"
+  },
+  {
+   "id": "samurai-05",
+   "name": "Chaotic Oath",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Samurai",
+    "Chaos"
+   ],
+   "character": "samurai",
+   "slot": 5,
+   "type": "Chaos",
+   "skill": "coercion",
+   "special": "reckoning",
+   "prestige": 100,
+   "cost": "21 Corrupted (red), 1,200 Tin, 35 Emerald, 90 Mithril, 90 Meteorite, 5 Amber",
+   "artifact": "Untouchable: a slashing aura that spreads a status effect",
+   "lordParts": "Scales of Prophecy (Keythaiz), Eternal Core (Tiaggro), Horn of Chaos (Allaxiz), Fragment of Fire (Gammuth)",
+   "gives": "Reckoning (skill)"
+  },
+  {
+   "id": "blacksmith-01",
+   "name": "Hephaestus' Hammer",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Blacksmith",
+    "Slam"
+   ],
+   "character": "blacksmith",
+   "slot": 1,
+   "type": "Slam",
+   "skill": "anvil-slam",
+   "special": "blacksmiths-surge",
+   "prestige": 0,
+   "cost": "Free",
+   "artifact": "Hammerfall: a hammer drops on you, hurting enemies and boosting your summons",
+   "lordParts": "Horn of Chaos (Allaxiz), Eye of Pestillence (Alexi), Helmet of Corruption (Aelfraed), Eternal Core (Tiaggro)"
+  }
+ ]
+}

@@ -1,0 +1,1586 @@
+{
+ "id": "runes",
+ "entries": [
+  {
+   "id": "add-all-skills-of-all-characters",
+   "name": "Omnipotent",
+   "firstSeen": "10-central-tree",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Every skill you've unlocked, from every character and weapon, joins your pool.",
+   "get": "5 Runic Power"
+  },
+  {
+   "id": "add-devastating-for-all-skills",
+   "name": "Devastating Blow",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 4,
+   "effect": "Lose three skill slots. Every skill gains the Devastating trait.",
+   "get": "Cursed Captain tree, prestige 81"
+  },
+  {
+   "id": "affinity-arcane",
+   "name": "Skill Affinity: Arcane",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Arcane skills, if possible.",
+   "get": "Arcane Weaver prestige 30"
+  },
+  {
+   "id": "affinity-blast",
+   "name": "Skill Affinity: Blast",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Blast skills, if possible.",
+   "get": "Hound Master prestige 30"
+  },
+  {
+   "id": "affinity-bomb",
+   "name": "Skill Affinity: Bomb",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Bomb skills, if possible.",
+   "get": "Assassin prestige 30"
+  },
+  {
+   "id": "affinity-chaos",
+   "name": "Skill Affinity: Chaos",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Chaos skills, if possible.",
+   "get": "Chaoswalker prestige 30"
+  },
+  {
+   "id": "affinity-earth",
+   "name": "Skill Affinity: Earth",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Earth skills, if possible.",
+   "get": "Monkey King prestige 30"
+  },
+  {
+   "id": "affinity-electric",
+   "name": "Skill Affinity: Electric",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Electric skills, if possible.",
+   "get": "Elementalist prestige 30"
+  },
+  {
+   "id": "affinity-fire",
+   "name": "Skill Affinity: Fire",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Fire skills, if possible.",
+   "get": "Pyromancer prestige 30"
+  },
+  {
+   "id": "affinity-holy",
+   "name": "Skill Affinity: Holy",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Holy skills, if possible.",
+   "get": "Paladin prestige 30"
+  },
+  {
+   "id": "affinity-ice",
+   "name": "Skill Affinity: Ice",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Ice skills, if possible.",
+   "get": "Death Knight prestige 30"
+  },
+  {
+   "id": "affinity-nature",
+   "name": "Skill Affinity: Nature",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Nature skills, if possible.",
+   "get": "Beastmaster prestige 30"
+  },
+  {
+   "id": "affinity-projectile",
+   "name": "Skill Affinity: Projectile",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Projectile skills, if possible.",
+   "get": "Sentinel prestige 30"
+  },
+  {
+   "id": "affinity-shadow",
+   "name": "Skill Affinity: Shadow",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Shadow skills, if possible.",
+   "get": "Necromancer prestige 30"
+  },
+  {
+   "id": "affinity-slam",
+   "name": "Skill Affinity: Slam",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Slam skills, if possible.",
+   "get": "Barbarian prestige 30"
+  },
+  {
+   "id": "affinity-swing",
+   "name": "Skill Affinity: Swing",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Swing skills, if possible.",
+   "get": "Spellblade prestige 30"
+  },
+  {
+   "id": "affinity-thrust",
+   "name": "Skill Affinity: Thrust",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Versatility",
+    "Skill Affinity"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Your first skill offer holds only Thrust skills, if possible.",
+   "get": "Legionnaire prestige 30"
+  },
+  {
+   "id": "aptitude-on-chaotic-proc",
+   "name": "Chaotic Aptitude",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Triggering Chaotic gives 4 Aptitude.",
+   "get": "Demon Hunter tree, prestige 81"
+  },
+  {
+   "id": "banish-epic-legendary",
+   "name": "Commoner",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "No Epic or Legendary passives, but enemies give 30% more experience.",
+   "get": "Spellblade tree, prestige 61"
+  },
+  {
+   "id": "banish-guarantees-epic",
+   "name": "Prophecy",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Banishing a power-up replaces it with one of Epic rarity or better.",
+   "get": "Shaman tree, prestige 41"
+  },
+  {
+   "id": "chance-to-apply-brittle-effect",
+   "name": "Advanced Tactics",
+   "firstSeen": "57-char-machinist",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Every skill has a 20% chance to apply Brittle.",
+   "get": "Machinist tree, prestige 41"
+  },
+  {
+   "id": "chance-to-apply-random-negative-effect",
+   "name": "Misfortune's Embrace",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Every skill has a 20% chance to apply Burn, Bleed, Poison or Doom.",
+   "get": "Chaoswalker tree, prestige 61"
+  },
+  {
+   "id": "chance-to-cast-position-based-skill-after-kill",
+   "name": "Impaler",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Kills have a 20% chance to impale the spot where the enemy died.",
+   "get": "Legionnaire tree, prestige 81"
+  },
+  {
+   "id": "chance-to-cast-position-based-skill-after-kill-explosion",
+   "name": "Death Touch",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Kills have a 20% chance to explode. Counts as a source of Poison.",
+   "get": "Necromancer tree, prestige 61"
+  },
+  {
+   "id": "chance-to-kill",
+   "name": "Decapitator",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Direct hits have a 10% chance to kill enemies below 40% health, or Lords below 15%.",
+   "get": "Barbarian tree, prestige 81"
+  },
+  {
+   "id": "chance-to-not-consume-buff-icy-veins",
+   "name": "Enduring Cold",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "60% chance to keep your Icy Veins stacks when they trigger.",
+   "get": "Myrmidon tree, prestige 61"
+  },
+  {
+   "id": "change-starting-skill",
+   "name": "Unconventional Start",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Start with a skill choice and 5 rerolls instead of your weapon's basic skill.",
+   "get": "Sentinel tree, prestige 41"
+  },
+  {
+   "id": "convert-movement-into-critical-potency",
+   "name": "Swift Execution",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Half of your movement speed is added to critical damage.",
+   "get": "Samurai tree, prestige 81"
+  },
+  {
+   "id": "critical-mastery",
+   "name": "Critical Mastery",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "A quarter of your critical chance is added to critical damage.",
+   "get": "Curse III: The Whispering Grove"
+  },
+  {
+   "id": "dash-mastery",
+   "name": "Dash Mastery",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+50% dash speed, so each dash goes further.",
+   "get": "Curse II: The Frozen Wastelands"
+  },
+  {
+   "id": "drunken-effect",
+   "name": "Pirate's Rum",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "+2 damage reduction, but 10% of your attacks miss and your movement sways.",
+   "get": "Cursed Captain tree, prestige 41"
+  },
+  {
+   "id": "duplicate-skills",
+   "name": "Singular Focus",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 5,
+   "effect": "You can pick the same skill more than once. Upgrades for it go to a random copy.",
+   "get": "Curse VI: The Caves of Dhal Zhog"
+  },
+  {
+   "id": "early-game-stats-bonus",
+   "name": "Head Start",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Start with +25% damage, +10% area and +25% cast frequency. Fades to nothing by level 50.",
+   "get": "Spellblade tree, prestige 41"
+  },
+  {
+   "id": "extra-block-reduced-dash",
+   "name": "War Tank",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+50% block power, one dash fewer.",
+   "get": "Legionnaire tree, prestige 41"
+  },
+  {
+   "id": "extra-cast-frequency-bleed",
+   "name": "Pulse of Agony",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Applying Bleed has a 10% chance of +0.5% cast frequency for 10 seconds, up to 25 stacks.",
+   "get": "Hound Master tree, prestige 41"
+  },
+  {
+   "id": "extra-cast-frequency-health-missing",
+   "name": "Adrenaline",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.25% cast frequency per missing health point, up to 25%.",
+   "get": "Barbarian tree, prestige 61"
+  },
+  {
+   "id": "extra-cast-frequency-standing-still",
+   "name": "Quick Reload",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+15% cast frequency after standing still for 3 seconds. Moving cancels it.",
+   "get": "Engineer tree, prestige 61"
+  },
+  {
+   "id": "extra-crit-chance",
+   "name": "Vulnerable Target",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+50% critical chance.",
+   "get": "Hound Master tree, prestige 61"
+  },
+  {
+   "id": "extra-crit-chance-against-low-health",
+   "name": "Merciless Precision",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+100% critical chance against enemies below 30% health.",
+   "get": "Pyromancer tree, prestige 41"
+  },
+  {
+   "id": "extra-crit-damage-against-dazed",
+   "name": "Vulnerable Exploit",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.5% critical damage per Dazed or Disoriented stack on the target, up to 25%.",
+   "get": "Paladin tree, prestige 41"
+  },
+  {
+   "id": "extra-crit-potency-reduced-damage",
+   "name": "Fateful Strike",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+55% critical damage, 15% less damage.",
+   "get": "Demon Hunter tree, prestige 41"
+  },
+  {
+   "id": "extra-damage-against-burn",
+   "name": "Searing Intensity",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.5% damage per Burn or Shattered stack on the target, up to 25%.",
+   "get": "Pyromancer tree, prestige 61"
+  },
+  {
+   "id": "extra-damage-health-less-than",
+   "name": "Last Resort",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+20% damage below 30% health.",
+   "get": "Barbarian tree, prestige 41"
+  },
+  {
+   "id": "extra-damage-health-missing",
+   "name": "Recklessness",
+   "firstSeen": "39-soulstones-4",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.3% damage per missing health point, up to 30%.",
+   "get": "3,000 elites"
+  },
+  {
+   "id": "extra-damage-less-area",
+   "name": "Focus Fire",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+35% damage, 20% less area.",
+   "get": "2,000 elites"
+  },
+  {
+   "id": "extra-damage-minions",
+   "name": "Commanding Presence",
+   "firstSeen": "39-soulstones-4",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Your damage falls 20%; your summons deal 30% more.",
+   "get": "300,000 enemies"
+  },
+  {
+   "id": "extra-damage-per-different-type-of-power-up-collected",
+   "name": "Versatile Strength",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.6% damage per different power-up you own, up to 24%.",
+   "get": "Beastmaster tree, prestige 61"
+  },
+  {
+   "id": "extra-damage-per-duplicated-tag",
+   "name": "Synchrony",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+1.5% damage per type your skills share, up to 30%.",
+   "get": "Elementalist tree, prestige 41"
+  },
+  {
+   "id": "extra-damage-per-effect",
+   "name": "Executioner",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+2.5% damage per different negative effect on the target, up to 20%.",
+   "get": "Curse IV: The Dungeon of Despair"
+  },
+  {
+   "id": "extra-damage-per-level",
+   "name": "Sacrificed Growth",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.3% damage per level, up to 35%, but 10% less experience.",
+   "get": "Arcane Weaver tree, prestige 61"
+  },
+  {
+   "id": "extra-damage-per-minor-soulstone",
+   "name": "Amplified Power",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.1% damage per 500 Minor Soulstones you own, up to 25%.",
+   "get": "Hound Master tree, prestige 81"
+  },
+  {
+   "id": "extra-damage-per-skill-tag",
+   "name": "Generalist",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+80% damage when your active skills cover at least 20 different types between them.",
+   "get": "400 Lords"
+  },
+  {
+   "id": "extra-damage-reduced-health",
+   "name": "Glass Cannon",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+40% damage, 70% less health.",
+   "get": "Assassin tree, prestige 41"
+  },
+  {
+   "id": "extra-damage-standing-still",
+   "name": "Immovable Object",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+20% damage after standing still for 3 seconds. Moving cancels it.",
+   "get": "Sentinel tree, prestige 81"
+  },
+  {
+   "id": "extra-damage-while-boss-is-alive",
+   "name": "Lord's Bane",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+30% damage while a Lord is alive.",
+   "get": "Necromancer tree, prestige 41"
+  },
+  {
+   "id": "extra-damage-without-effects",
+   "name": "Purity",
+   "firstSeen": "25-sigil-5",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+30% damage, less 2% for each different negative effect on the target.",
+   "get": "200,000 enemies"
+  },
+  {
+   "id": "extra-inventory-data-death-guard",
+   "name": "Immortality",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "One extra Death Protection: a killing blow restores half your health instead.",
+   "get": "Monkey King tree, prestige 81"
+  },
+  {
+   "id": "extra-movement-speed-reduced-pushback-resistance",
+   "name": "Light Feet",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+20% movement speed, 30% less pushback resistance.",
+   "get": "Assassin tree, prestige 61"
+  },
+  {
+   "id": "extra-range",
+   "name": "Extended Reach",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+80% projectile range.",
+   "get": "Sentinel tree, prestige 61"
+  },
+  {
+   "id": "extra-runic-power-reduced-armor",
+   "name": "Demonic Pact",
+   "firstSeen": "52-char-demon-hunter",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": -2,
+   "effect": "Gives 2 Runic Power, costs 30% of your armour.",
+   "get": "Demon Hunter tree, prestige 61"
+  },
+  {
+   "id": "extra-skill-slot-reduced-damage",
+   "name": "Improved Repertory",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "One extra skill slot, 15% less damage.",
+   "get": "Necromancer tree, prestige 81"
+  },
+  {
+   "id": "extra-stats-on-ammunition-proc",
+   "name": "Armor-piercing Rounds",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+15% damage for 5 seconds each time you use up Ammunition stacks.",
+   "get": "Engineer tree, prestige 81"
+  },
+  {
+   "id": "extra-stats-on-icy-veins-proc",
+   "name": "Absolute Zero",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+15% critical damage for 5 seconds each time you use up Icy Veins stacks.",
+   "get": "Myrmidon tree, prestige 41"
+  },
+  {
+   "id": "extra-summons",
+   "name": "Extra Help",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Every summoning skill can field one more unit.",
+   "get": "Beastmaster tree, prestige 81"
+  },
+  {
+   "id": "extra-variable-damage",
+   "name": "Oscillating Power",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Damage swings between -10% and +50% over time.",
+   "get": "Death Knight tree, prestige 61"
+  },
+  {
+   "id": "fewer-skill-slot-increased-damage",
+   "name": "Focused Mind",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Two fewer skill slots, +70% damage.",
+   "get": "Monkey King tree, prestige 41"
+  },
+  {
+   "id": "gain-ammunition-on-cast-skill",
+   "name": "Extended Magazines",
+   "firstSeen": "61-char-engineer",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Each cast has a 10% chance to give 2 Ammunition.",
+   "get": "Engineer tree, prestige 41"
+  },
+  {
+   "id": "gain-cursed-per-cast-and-stats-per-tentacle",
+   "name": "Curse of the Depths",
+   "firstSeen": "53-char-cursed-captain",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Each cast has a 10% chance to give a Cursed stack. +4% critical damage per active tentacle.",
+   "get": "Cursed Captain tree, prestige 61"
+  },
+  {
+   "id": "gain-icy-veins-on-form-apply",
+   "name": "Frozen Blood",
+   "firstSeen": "48-char-myrmidon",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Gaining Form has a 5% chance to give Icy Veins too. Counts as a source of Slow.",
+   "get": "Myrmidon tree, prestige 81"
+  },
+  {
+   "id": "gain-prowess-on-cast-skill",
+   "name": "Battle Proficiency",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Each cast has a 10% chance to give Prowess.",
+   "get": "Monkey King tree, prestige 61"
+  },
+  {
+   "id": "guarantee-active-skill-for-xlevels",
+   "name": "Ready for Battle",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Your first five levels offer only active skills.",
+   "get": "Death Knight tree, prestige 41"
+  },
+  {
+   "id": "guaranteed-legendary",
+   "name": "Divine Legacy",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Every 30th level offers only Legendary power-ups, if possible.",
+   "get": "Arcane Weaver tree, prestige 81"
+  },
+  {
+   "id": "guaranteed-minimum-rarity",
+   "name": "Quality Standards",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "No Common power-ups, but only two choices per level.",
+   "get": "Death Knight tree, prestige 81"
+  },
+  {
+   "id": "inclination-arcane",
+   "name": "Skill Inclination: Arcane",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Arcane skills are offered more often.",
+   "get": "Arcane Weaver prestige 60"
+  },
+  {
+   "id": "inclination-blast",
+   "name": "Skill Inclination: Blast",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Blast skills are offered more often.",
+   "get": "Hound Master prestige 60"
+  },
+  {
+   "id": "inclination-bomb",
+   "name": "Skill Inclination: Bomb",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Bomb skills are offered more often.",
+   "get": "Assassin prestige 60"
+  },
+  {
+   "id": "inclination-chaos",
+   "name": "Skill Inclination: Chaos",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Chaos skills are offered more often.",
+   "get": "Chaoswalker prestige 60"
+  },
+  {
+   "id": "inclination-earth",
+   "name": "Skill Inclination: Earth",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Earth skills are offered more often.",
+   "get": "Monkey King prestige 60"
+  },
+  {
+   "id": "inclination-electric",
+   "name": "Skill Inclination: Electric",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Electric skills are offered more often.",
+   "get": "Elementalist prestige 60"
+  },
+  {
+   "id": "inclination-fire",
+   "name": "Skill Inclination: Fire",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Fire skills are offered more often.",
+   "get": "Pyromancer prestige 60"
+  },
+  {
+   "id": "inclination-holy",
+   "name": "Skill Inclination: Holy",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Holy skills are offered more often.",
+   "get": "Paladin prestige 60"
+  },
+  {
+   "id": "inclination-ice",
+   "name": "Skill Inclination: Ice",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Ice skills are offered more often.",
+   "get": "Death Knight prestige 60"
+  },
+  {
+   "id": "inclination-nature",
+   "name": "Skill Inclination: Nature",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Nature skills are offered more often.",
+   "get": "Beastmaster prestige 60"
+  },
+  {
+   "id": "inclination-projectile",
+   "name": "Skill Inclination: Projectile",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Projectile skills are offered more often.",
+   "get": "Sentinel prestige 60"
+  },
+  {
+   "id": "inclination-shadow",
+   "name": "Skill Inclination: Shadow",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Shadow skills are offered more often.",
+   "get": "Necromancer prestige 60"
+  },
+  {
+   "id": "inclination-slam",
+   "name": "Skill Inclination: Slam",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Slam skills are offered more often.",
+   "get": "Barbarian prestige 60"
+  },
+  {
+   "id": "inclination-swing",
+   "name": "Skill Inclination: Swing",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Swing skills are offered more often.",
+   "get": "Spellblade prestige 60"
+  },
+  {
+   "id": "inclination-thrust",
+   "name": "Skill Inclination: Thrust",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Versatility",
+    "Skill Inclination"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Thrust skills are offered more often.",
+   "get": "Legionnaire prestige 60"
+  },
+  {
+   "id": "increase-amount-prestige-gained",
+   "name": "Arduous Training",
+   "firstSeen": "22-farm-samurai",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "+40% prestige.",
+   "get": "Samurai tree, prestige 41"
+  },
+  {
+   "id": "increase-critical-potency-based-on-max-health",
+   "name": "Savage Pact",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Critical damage rises with maximum health, up to +30% at 600 health.",
+   "get": "Shaman tree, prestige 61"
+  },
+  {
+   "id": "increase-damage-but-skill-are-random",
+   "name": "Gambler",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "+10% damage, but your active skills are random and fixed.",
+   "get": "Chaoswalker tree, prestige 41"
+  },
+  {
+   "id": "increase-damage-per-summoned-unit",
+   "name": "Harmony",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+0.8% damage for you and your summons per active summon, up to 24%.",
+   "get": "Beastmaster tree, prestige 41"
+  },
+  {
+   "id": "increase-multiplicative-damage-buff-status-procs",
+   "name": "Elemental Power",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "+200% damage from Electrified, Icy Veins and Radiance.",
+   "get": "Machinist tree, prestige 81"
+  },
+  {
+   "id": "mastery-arcane",
+   "name": "Skill Mastery: Arcane",
+   "firstSeen": "28-char-arcane-weaver",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Arcane skills your character can't normally roll.",
+   "get": "Time trial: Arcane Weaver"
+  },
+  {
+   "id": "mastery-blast",
+   "name": "Skill Mastery: Blast",
+   "firstSeen": "33-char-hound-master",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Blast skills your character can't normally roll.",
+   "get": "Time trial: Hound Master"
+  },
+  {
+   "id": "mastery-bomb",
+   "name": "Skill Mastery: Bomb",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Bomb skills your character can't normally roll.",
+   "get": "Time trial: Assassin"
+  },
+  {
+   "id": "mastery-chaos",
+   "name": "Skill Mastery: Chaos",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Chaos skills your character can't normally roll.",
+   "get": "Time trial: Chaoswalker"
+  },
+  {
+   "id": "mastery-earth",
+   "name": "Skill Mastery: Earth",
+   "firstSeen": "46-char-monkey-king",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Earth skills your character can't normally roll.",
+   "get": "Time trial: Monkey King"
+  },
+  {
+   "id": "mastery-electric",
+   "name": "Skill Mastery: Electric",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Electric skills your character can't normally roll.",
+   "get": "Time trial: Elementalist"
+  },
+  {
+   "id": "mastery-fire",
+   "name": "Skill Mastery: Fire",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Fire skills your character can't normally roll.",
+   "get": "Time trial: Pyromancer"
+  },
+  {
+   "id": "mastery-holy",
+   "name": "Skill Mastery: Holy",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Holy skills your character can't normally roll.",
+   "get": "Time trial: Paladin"
+  },
+  {
+   "id": "mastery-ice",
+   "name": "Skill Mastery: Ice",
+   "firstSeen": "47-char-death-knight",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Ice skills your character can't normally roll.",
+   "get": "Time trial: Death Knight"
+  },
+  {
+   "id": "mastery-nature",
+   "name": "Skill Mastery: Nature",
+   "firstSeen": "43-char-beastmaster",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Nature skills your character can't normally roll.",
+   "get": "Time trial: Beastmaster"
+  },
+  {
+   "id": "mastery-projectile",
+   "name": "Skill Mastery: Projectile",
+   "firstSeen": "36-char-sentinel",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Projectile skills your character can't normally roll.",
+   "get": "Time trial: Sentinel"
+  },
+  {
+   "id": "mastery-shadow",
+   "name": "Skill Mastery: Shadow",
+   "firstSeen": "42-char-necromancer",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Shadow skills your character can't normally roll.",
+   "get": "Time trial: Necromancer"
+  },
+  {
+   "id": "mastery-slam",
+   "name": "Skill Mastery: Slam",
+   "firstSeen": "31-char-barbarian",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Slam skills your character can't normally roll.",
+   "get": "Time trial: Barbarian"
+  },
+  {
+   "id": "mastery-swing",
+   "name": "Skill Mastery: Swing",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Swing skills your character can't normally roll.",
+   "get": "Time trial: Spellblade"
+  },
+  {
+   "id": "mastery-thrust",
+   "name": "Skill Mastery: Thrust",
+   "firstSeen": "29-char-legionnaire",
+   "tags": [
+    "Versatility",
+    "Skill Mastery"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Add up to five Thrust skills your character can't normally roll.",
+   "get": "Time trial: Legionnaire"
+  },
+  {
+   "id": "material-collector",
+   "name": "Efficient Extraction",
+   "firstSeen": "23-farm-weaver-legion",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "+50% materials.",
+   "get": "Arcane Weaver tree, prestige 41"
+  },
+  {
+   "id": "multicast-mastery",
+   "name": "Multi Cast Mastery",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Long chains of multicasts happen more often.",
+   "get": "Curse IV: The Caves of Dhal Zhog"
+  },
+  {
+   "id": "negative-effects-deal-damage-faster",
+   "name": "Elemental Flow",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Burn, Bleed, Doom and Poison deal all their damage at once when applied, on top of their normal effect.",
+   "get": "Elementalist tree, prestige 61"
+  },
+  {
+   "id": "random-damage-to-all-skills",
+   "name": "Overwhelming Chaos",
+   "firstSeen": "51-char-chaoswalker",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Each direct hit deals between 1 damage and 220% of its normal damage.",
+   "get": "Chaoswalker tree, prestige 81"
+  },
+  {
+   "id": "recover-health-on-dash",
+   "name": "Enduring Spirit",
+   "firstSeen": "27-char-samurai",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Dashing gives back 15% of the health you lost in the last 3 seconds.",
+   "get": "Samurai tree, prestige 61"
+  },
+  {
+   "id": "reduce-buff-charge-amount-required",
+   "name": "Efficiency Focus",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "Charge effects (Radiance, Ammunition, Electrified and Icy Veins) need 4 fewer stacks.",
+   "get": "Machinist tree, prestige 61"
+  },
+  {
+   "id": "reduce-max-summon-increase-damage",
+   "name": "Sacred Offering",
+   "firstSeen": "56-char-shaman",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Every summoning skill fields one unit fewer; summons deal 30% more damage.",
+   "get": "Shaman tree, prestige 81"
+  },
+  {
+   "id": "refill-lock-reroll-per-endless-cycle",
+   "name": "Endless Refill",
+   "firstSeen": "41-char-elementalist",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Gain 5 rerolls and 5 locks each time you take a portal.",
+   "get": "Elementalist tree, prestige 81"
+  },
+  {
+   "id": "regen-per-kills",
+   "name": "Healing Flow",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Recover 15 health per 100 kills.",
+   "get": "Paladin tree, prestige 81"
+  },
+  {
+   "id": "regen-while-health-below",
+   "name": "Unwavering Persistence",
+   "firstSeen": "58-char-paladin",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Recover 10 health every 5 seconds while below 25% health.",
+   "get": "Paladin tree, prestige 61"
+  },
+  {
+   "id": "reroll-damage-rolls",
+   "name": "Controlled Chaos",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 3,
+   "effect": "Skills with random damage roll twice and keep the higher roll.",
+   "get": "Overlord cycle 1"
+  },
+  {
+   "id": "reroll-mastery",
+   "name": "Reroll Mastery",
+   "firstSeen": "30-soulstones-2",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "One extra reroll every 5 levels.",
+   "get": "500 Lords"
+  },
+  {
+   "id": "self-target-areas",
+   "name": "Center of Attention",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "+5% area. Area skills that would pick a random enemy land on you instead.",
+   "get": "8 characters"
+  },
+  {
+   "id": "set-health-to-one",
+   "name": "All or Nothing",
+   "firstSeen": "38-char-assassin",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "+25% damage, speed, critical chance and critical damage. Your health is fixed at 1.",
+   "get": "Assassin tree, prestige 81"
+  },
+  {
+   "id": "skill-type-damage-fire",
+   "name": "Adaptive Empowerment",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 2,
+   "effect": "Each Fire skill gives your non-Fire skills +15% damage.",
+   "get": "Pyromancer tree, prestige 81"
+  },
+  {
+   "id": "soulstones-to-minerals",
+   "name": "Material Harvest",
+   "firstSeen": "23-farm-weaver-legion",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Each major soulstone also gives random minerals from the current map.",
+   "get": "Legionnaire tree, prestige 61"
+  },
+  {
+   "id": "start-weapon-skill",
+   "name": "Weapon Expert",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Start with your weapon's special skill already learned.",
+   "get": "Level 70"
+  },
+  {
+   "id": "stun-immune",
+   "name": "Surefooted",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 1,
+   "effect": "15% less damage taken and much less pushback.",
+   "get": "Level 65"
+  },
+  {
+   "id": "synergies-chance",
+   "name": "Synergetic",
+   "firstSeen": "00-setup",
+   "tags": [
+    "Tenacity"
+   ],
+   "slot": "Tenacity",
+   "power": 4,
+   "effect": "Power-ups that chain one effect into another appear far more often, and trigger 50% more often.",
+   "get": "Endless cycle 3"
+  },
+  {
+   "id": "weapon-arsenal",
+   "name": "Unexpected Arsenal",
+   "firstSeen": "37-char-spellblade",
+   "tags": [
+    "Versatility"
+   ],
+   "slot": "Versatility",
+   "power": 0,
+   "effect": "Weapon skills from all of this character's crafted weapons join your pool.",
+   "get": "Spellblade tree, prestige 81"
+  }
+ ]
+}

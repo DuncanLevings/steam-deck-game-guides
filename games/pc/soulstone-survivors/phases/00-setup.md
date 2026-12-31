@@ -2,38 +2,64 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running well on the Steam Deck and set options before starting."
-est: 15m
+summary: "Install, start a clean save, and set the game up for the Deck."
+est: 30m
 ---
 
-Configure the game and device so nothing needs changing mid-run.
+Get the game running well and start on an empty save. Do this once, before the first match.
 
-<!-- Steps go in play order. Story and map phases group them under ::area lines (content-schema.md → Areas); device setup has no in-game place, so it has none. -->
+:::step{#00-setup-install kind=prep priority=required est=10m}
+### Install the Linux version
+1. In your Steam library, open **Soulstone Survivors** → gear icon → **Properties** → **Compatibility**.
+2. Leave **Force the use of a specific Steam Play compatibility tool** off. Steam then installs the Linux version.
+3. Install the game and start it once.
+4. The main menu shows the version. This guide was written for **1.5d2**.
 
-:::step{#00-setup-settings kind=prep priority=recommended est=5m}
-### Set recommended game options
-1. Open **Options**.
-2. REPLACE with concrete settings and one-line reasons.
+::callout[**Choose now, not later.** The Linux and Windows versions keep separate saves. Switching halfway starts you from nothing.]{type=warn}
 
-Done when: options match the list above.
+If menus ignore the D-pad or the game crashes often, turn the option on now, pick the newest **Proton**, and stay with it for the whole guide.
+
+Done when: the game reaches its main menu.
 :::
 
-<!-- Emulated games only (delete for native games). See guide-authoring.md → Save discipline. -->
-:::step{#00-setup-save-lockdown kind=prep priority=required est=10m}
-### Lock out save states and rewind
-1. REPLACE with the exact emulator settings: unbind every Save State / Load State / State Slot / Rewind hotkey.
-2. REPLACE: turn off rewind and auto save/load state.
-3. REPLACE: hide the save/load state entries from the emulator's menus, if it allows.
-4. REPLACE: set the menu hotkey to a combo that doesn't use Start + Select or the game's reset combo.
+:::step{#00-setup-new-save kind=prep priority=required est=5m verify="Whether your 2023 save from the PC shows up on the Deck. Steam doesn't promise it across systems, and one player saw it happen. To be confirmed while playing."}
+### Start on an empty save slot
+You have an early save from January 2023 on your PC. Keep it, but don't use it: a new slot makes the unlock order in this guide work.
 
-Done when: no button combo or menu shortcut can save or load a state.
+1. On the PC, copy the folder `%USERPROFILE%\AppData\LocalLow\Game Smithing\Soulstone Survivors` to a safe place.
+2. On the Deck, open the save slot list on the title screen.
+3. If a slot from 2023 is there, leave it alone.
+4. Choose a slot marked **Empty**.
+5. The game offers a short story introduction. Play or skip it: it changes nothing in your save.
+
+Done when: you're at the main menu on a new save with no soulstones.
 :::
 
-<!-- Emulated games only. -->
-:::step{#00-setup-reset-and-exit kind=prep priority=required est=2m}
-### Learn how to reset and quit cleanly
-1. REPLACE: the game's soft-reset combo, and the emulator's Restart path as a fallback.
-2. Always quit through the emulator's **Close Content / Quit**, never by force-closing it (Steam's Exit Game), or the last in-game save may not be written.
+:::step{#00-setup-options kind=prep priority=required est=10m learn="hb:01-basics#controls-and-screen"}
+### Set the options for the Deck
+In **Settings**:
 
-Done when: you've soft reset once to the title screen and quit cleanly once.
+1. **Graphics:** screen resolution **1280×800**, quality **Medium**, FPS limit **40** or **60**. Set the Deck's own limit in the **…** menu to match.
+2. **Graphics → Special effects visibility:** lower it to about half. Late matches fill the screen, and you must see the warning areas on the ground.
+3. **Graphics → Visual Effect Quality:** **Low**.
+4. **General → Auto Aim:** on. You can turn it off for skills you want to aim.
+5. **General → Enemy health bars:** off. Damage numbers: off. Both cost a lot of speed late in a match. Keep **Boss health bars** on.
+6. **General → Skill selection delay:** raise it a little if you pick skills by accident.
+7. **Controls:** look up the **Dash** button and move it if it feels awkward.
+
+Small text? Hold **STEAM** and press **L1** for the Deck's magnifier.
+
+Done when: Auto Aim is on, and you know your Dash button.
+:::
+
+:::step{#00-setup-pause kind=prep priority=required est=5m}
+### Practise switching to this guide
+1. Start any match.
+2. **Pause** the game first.
+3. Bring up the guide, wait ten seconds, and go back.
+4. Check that the match is still paused where you left it.
+
+Always pause before you switch. A match goes on without you otherwise.
+
+Done when: you've switched there and back without losing health.
 :::

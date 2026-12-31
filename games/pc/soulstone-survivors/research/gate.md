@@ -1,6 +1,6 @@
 # Research gate: Soulstone Survivors 1.5d2
 
-Status: **waiting for the owner.** [x] done, [~] open gap to accept.
+Status: **passed: approved by the owner on 2026-12-31, with the open gaps below accepted.** [x] done, [~] open gap to accept.
 
 - [x] **Game data** (data.md): 483 achievements, equal to Steam's count, each with its condition.
 - [~] **Sources** (source-manifest.md): no complete, current walkthrough exists. The route comes from the data, checked against 20 guides, threads and wiki pages, some read in part.
@@ -15,7 +15,7 @@ Status: **waiting for the owner.** [x] done, [~] open gap to accept.
 
 ## Decisions
 
-1. Prestige 150 in the main route (recommended) or skippable.
-2. BetterSoulstone: leave out (recommended) or offer as optional.
-3. Linux build or Proton. Recommended: Linux build, Proton if the menus or crashes bother.
-4. Cover image, any time.
+1. Prestige 150: in the main route. Later found to be forced anyway, since full trees need prestige 170.
+2. Mods: none.
+3. Linux build; Proton only if the menus or crashes bother.
+4. Cover image: still to come from the owner.

@@ -1,0 +1,201 @@
+{
+ "id": "curses",
+ "entries": [
+  {
+   "id": "lifeless-void",
+   "name": "Lifeless Void",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier I",
+    "Tier II",
+    "Tier III",
+    "Tier IV",
+    "Tier VI"
+   ],
+   "tiers": "I, II, III, IV, VI",
+   "intensity": 1,
+   "effect": "You receive 12% less healing per rank.",
+   "tip": "Safe on builds that dodge rather than heal."
+  },
+  {
+   "id": "reckless-goblins",
+   "name": "Reckless Goblins",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier I",
+    "Tier II",
+    "Tier III"
+   ],
+   "tiers": "I, II, III",
+   "intensity": 1,
+   "effect": "Explosive goblins appear earlier in the match.",
+   "tip": "Kill goblins at range. Never let one reach you."
+  },
+  {
+   "id": "captains-of-the-void",
+   "name": "Captains of the Void",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier I",
+    "Tier II",
+    "Tier V",
+    "Tier VI",
+    "Tier VII"
+   ],
+   "tiers": "I, II, V, VI, VII",
+   "intensity": 1,
+   "effect": "Elites have 10% more health and 10 more armour per rank.",
+   "tip": "Easy intensity once elites die quickly."
+  },
+  {
+   "id": "warlords-of-the-void",
+   "name": "Warlords of the Void",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier I",
+    "Tier IV",
+    "Tier VII"
+   ],
+   "tiers": "I, IV, VII",
+   "intensity": 1,
+   "effect": "Lords have 10% more health and 10 more armour per rank.",
+   "tip": "Easy intensity with strong damage on Lords."
+  },
+  {
+   "id": "revenge-of-the-void",
+   "name": "Revenge of the Void",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier I",
+    "Tier III",
+    "Tier IV",
+    "Tier VI",
+    "Tier VII"
+   ],
+   "tiers": "I, III, IV, VI, VII",
+   "intensity": 1,
+   "effect": "Each kill has a 2% chance per rank to drop a meteor near you.",
+   "tip": "Keep moving while you kill."
+  },
+  {
+   "id": "unholy-reinforcements",
+   "name": "Unholy Reinforcements",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier II",
+    "Tier III",
+    "Tier V",
+    "Tier VI",
+    "Tier VII"
+   ],
+   "tiers": "II, III, V, VI, VII",
+   "intensity": 1,
+   "effect": "Elites arrive 10% more often per rank.",
+   "tip": "Worth having for elite totals."
+  },
+  {
+   "id": "clone-army",
+   "name": "Clone Army",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier II",
+    "Tier III",
+    "Tier IV",
+    "Tier V",
+    "Tier VII"
+   ],
+   "tiers": "II, III, IV, V, VII",
+   "intensity": 2,
+   "effect": "One more elite at a time per rank. Elites gain 10% health, 5% damage and 5% cast speed.",
+   "tip": "Best curse for elite totals. Leave it off for sprints."
+  },
+  {
+   "id": "house-of-lords",
+   "name": "House of Lords",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier III",
+    "Tier IV",
+    "Tier V"
+   ],
+   "tiers": "III, IV, V",
+   "intensity": 2,
+   "effect": "One more Lord per rank, each with 5% more health.",
+   "tip": "Turn it on to farm Lords and major soulstones."
+  },
+  {
+   "id": "council-of-lords",
+   "name": "Council of Lords",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier III",
+    "Tier IV",
+    "Tier V"
+   ],
+   "tiers": "III, IV, V",
+   "intensity": 2,
+   "effect": "One more Lord on the field at the same time per rank.",
+   "tip": "Speeds up Lord farming if you can fight a group."
+  },
+  {
+   "id": "pillars-of-despair",
+   "name": "Pillars of Despair",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier IV"
+   ],
+   "tiers": "IV",
+   "intensity": 3,
+   "effect": "Pillars appear and cast at you until you destroy them.",
+   "tip": "Break each pillar at once."
+  },
+  {
+   "id": "pillars-of-protection",
+   "name": "Pillars of Protection",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier V"
+   ],
+   "tiers": "V",
+   "intensity": 3,
+   "effect": "Pillars appear. Enemies take 20% less damage for each one standing.",
+   "tip": "Clear the pillars before you fight Lords."
+  },
+  {
+   "id": "void-presence",
+   "name": "Void Presence",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier VI"
+   ],
+   "tiers": "VI",
+   "intensity": 3,
+   "effect": "An invincible shadow follows you slowly. Its attack is fatal.",
+   "tip": "Circle the map. Never stop in a corner."
+  },
+  {
+   "id": "overwhelming-corruption",
+   "name": "Overwhelming Corruption",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier VI"
+   ],
+   "tiers": "VI",
+   "intensity": 2,
+   "effect": "Corrupted Void Hunters come for your soulstones.",
+   "tip": "Kill the hunters first: they are strong and steal your drops."
+  },
+  {
+   "id": "ethereal-lords",
+   "name": "Ethereal Lords",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Tier VII"
+   ],
+   "tiers": "VII",
+   "intensity": 3,
+   "effect": "A dead Lord returns, invulnerable, until every Lord in the group has died.",
+   "tip": "Bring all the Lords low together, then finish them."
+  }
+ ]
+}

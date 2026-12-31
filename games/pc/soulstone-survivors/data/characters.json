@@ -1,0 +1,523 @@
+{
+ "id": "characters",
+ "entries": [
+  {
+   "id": "barbarian",
+   "name": "Barbarian",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Electric",
+    "Swing",
+    "Thrust",
+    "Slam",
+    "Earth"
+   ],
+   "types": "Electric, Swing, Thrust, Slam, Earth",
+   "unlock": "Open from the start",
+   "personal": "Piercing Shout, Savage Strike, Scent of Blood",
+   "weapons": [
+    "barbarian-01",
+    "barbarian-02",
+    "barbarian-03",
+    "barbarian-04",
+    "barbarian-05"
+   ],
+   "treeRunes": "Last Resort (prestige 41), Adrenaline (prestige 61), Decapitator (prestige 81)"
+  },
+  {
+   "id": "pyromancer",
+   "name": "Pyromancer",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Arcane",
+    "Chaos",
+    "Fire",
+    "Electric",
+    "Shadow"
+   ],
+   "types": "Arcane, Chaos, Fire, Electric, Shadow",
+   "unlock": "Kill a Lord on the Scorching Valley",
+   "personal": "Conflagrate, Fire Wall, Meteor Shower",
+   "weapons": [
+    "pyromancer-01",
+    "pyromancer-02",
+    "pyromancer-03",
+    "pyromancer-04",
+    "pyromancer-05"
+   ],
+   "treeRunes": "Merciless Precision (prestige 41), Searing Intensity (prestige 61), Adaptive Empowerment (prestige 81)"
+  },
+  {
+   "id": "hound-master",
+   "name": "Hound Master",
+   "firstSeen": "01-scorching-valley",
+   "tags": [
+    "Nature",
+    "Fire",
+    "Projectile",
+    "Bomb",
+    "Blast"
+   ],
+   "types": "Nature, Fire, Projectile, Bomb, Blast",
+   "unlock": "Win a match in under 25 minutes",
+   "personal": "Bear Trap, Shrapnel Mine, Weakening Grenade",
+   "weapons": [
+    "hound-master-01",
+    "hound-master-02",
+    "hound-master-03",
+    "hound-master-04",
+    "hound-master-05"
+   ],
+   "treeRunes": "Pulse of Agony (prestige 41), Vulnerable Target (prestige 61), Amplified Power (prestige 81)"
+  },
+  {
+   "id": "spellblade",
+   "name": "Spellblade",
+   "firstSeen": "03-grove",
+   "tags": [
+    "Arcane",
+    "Ice",
+    "Fire",
+    "Swing",
+    "Thrust"
+   ],
+   "types": "Arcane, Ice, Fire, Swing, Thrust",
+   "unlock": "Kill 10,000 enemies in total",
+   "personal": "Arcane Assault, Arcane Blade, Arcane Rift",
+   "weapons": [
+    "spellbreaker-01",
+    "spellbreaker-02",
+    "spellbreaker-03",
+    "spellbreaker-04",
+    "spellbreaker-05"
+   ],
+   "treeRunes": "Head Start (prestige 41), Commoner (prestige 61), Unexpected Arsenal (prestige 81)"
+  },
+  {
+   "id": "arcane-weaver",
+   "name": "Arcane Weaver",
+   "firstSeen": "04-wastelands",
+   "tags": [
+    "Arcane",
+    "Chaos",
+    "Ice",
+    "Fire",
+    "Holy"
+   ],
+   "types": "Arcane, Chaos, Ice, Fire, Holy",
+   "unlock": "Kill 50 Lords in total",
+   "personal": "Arcane Conjuration, Arcane Orb, Arcane Shield",
+   "weapons": [
+    "arcane-weaver-01",
+    "arcane-weaver-02",
+    "arcane-weaver-03",
+    "arcane-weaver-04",
+    "arcane-weaver-05"
+   ],
+   "treeRunes": "Efficient Extraction (prestige 41), Sacrificed Growth (prestige 61), Divine Legacy (prestige 81)"
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel",
+   "firstSeen": "02-caves",
+   "tags": [
+    "Ice",
+    "Nature",
+    "Shadow",
+    "Projectile",
+    "Bomb"
+   ],
+   "types": "Ice, Nature, Shadow, Projectile, Bomb",
+   "unlock": "Kill 100 elites in total",
+   "personal": "Ricochet Shot, Sniper Shot, Split Shot",
+   "weapons": [
+    "sentinel-01",
+    "sentinel-02",
+    "sentinel-03",
+    "sentinel-04",
+    "sentinel-05"
+   ],
+   "treeRunes": "Unconventional Start (prestige 41), Extended Reach (prestige 61), Immovable Object (prestige 81)"
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "firstSeen": "32-char-pyromancer",
+   "tags": [
+    "Arcane",
+    "Electric",
+    "Holy",
+    "Swing",
+    "Slam"
+   ],
+   "types": "Arcane, Electric, Holy, Swing, Slam",
+   "unlock": "Reach prestige 50 with 5 characters",
+   "personal": "Beacon of Light, Penance, Templar's Verdict",
+   "weapons": [
+    "paladin-01",
+    "paladin-02",
+    "paladin-03",
+    "paladin-04",
+    "paladin-05"
+   ],
+   "treeRunes": "Vulnerable Exploit (prestige 41), Unwavering Persistence (prestige 61), Healing Flow (prestige 81)"
+  },
+  {
+   "id": "chaoswalker",
+   "name": "Chaoswalker",
+   "firstSeen": "08-overlord",
+   "tags": [
+    "Chaos",
+    "Nature",
+    "Fire",
+    "Shadow",
+    "Holy"
+   ],
+   "types": "Chaos, Nature, Fire, Shadow, Holy",
+   "unlock": "Finish Overlord cycle 2",
+   "personal": "Chaos Totem, Chaos Wave, Manifestations of Chaos",
+   "weapons": [
+    "bloodmage-01",
+    "bloodmage-02",
+    "bloodmage-03",
+    "bloodmage-04",
+    "bloodmage-05"
+   ],
+   "treeRunes": "Gambler (prestige 41), Misfortune's Embrace (prestige 61), Overwhelming Chaos (prestige 81)"
+  },
+  {
+   "id": "beastmaster",
+   "name": "Beastmaster",
+   "firstSeen": "12-curse-4",
+   "tags": [
+    "Nature",
+    "Fire",
+    "Swing",
+    "Slam",
+    "Bomb"
+   ],
+   "types": "Nature, Fire, Swing, Slam, Bomb",
+   "unlock": "Win the Whispering Grove with curse tier IV",
+   "personal": "Bestial Wrath, Battle Moose, War Tiger",
+   "weapons": [
+    "beastmaster-01",
+    "beastmaster-02",
+    "beastmaster-03",
+    "beastmaster-04",
+    "beastmaster-05"
+   ],
+   "treeRunes": "Harmony (prestige 41), Versatile Strength (prestige 61), Extra Help (prestige 81)"
+  },
+  {
+   "id": "assassin",
+   "name": "Assassin",
+   "firstSeen": "06-curses-1-2",
+   "tags": [
+    "Nature",
+    "Shadow",
+    "Swing",
+    "Thrust",
+    "Bomb"
+   ],
+   "types": "Nature, Shadow, Swing, Thrust, Bomb",
+   "unlock": "Kill 100 Lords in total",
+   "personal": "Rupture, Shadow Step, Smoke Bomb, Summon Assassin Enclave",
+   "weapons": [
+    "rogue-01",
+    "rogue-02",
+    "rogue-03",
+    "rogue-04",
+    "rogue-05"
+   ],
+   "treeRunes": "Glass Cannon (prestige 41), Light Feet (prestige 61), All or Nothing (prestige 81)"
+  },
+  {
+   "id": "elementalist",
+   "name": "Elementalist",
+   "firstSeen": "13-speed",
+   "tags": [
+    "Ice",
+    "Nature",
+    "Fire",
+    "Electric",
+    "Earth"
+   ],
+   "types": "Ice, Nature, Fire, Electric, Earth",
+   "unlock": "Win a match in under 10 minutes",
+   "personal": "Frozen Warhammer, Lava Shield, Tornado",
+   "weapons": [
+    "elementalist-01",
+    "elementalist-02",
+    "elementalist-03",
+    "elementalist-04",
+    "elementalist-05"
+   ],
+   "treeRunes": "Synchrony (prestige 41), Elemental Flow (prestige 61), Endless Refill (prestige 81)"
+  },
+  {
+   "id": "legionnaire",
+   "name": "Legionnaire",
+   "firstSeen": "07-endless",
+   "tags": [
+    "Chaos",
+    "Nature",
+    "Fire",
+    "Electric",
+    "Thrust"
+   ],
+   "types": "Chaos, Nature, Fire, Electric, Thrust",
+   "unlock": "Finish Endless cycle 2",
+   "personal": "Intimidating Shout, Shield Wall, Storm of Spears",
+   "weapons": [
+    "legionnaire-01",
+    "legionnaire-02",
+    "legionnaire-03",
+    "legionnaire-04",
+    "legionnaire-05"
+   ],
+   "treeRunes": "War Tank (prestige 41), Material Harvest (prestige 61), Impaler (prestige 81)"
+  },
+  {
+   "id": "necromancer",
+   "name": "Necromancer",
+   "firstSeen": "11-curse-3",
+   "tags": [
+    "Arcane",
+    "Chaos",
+    "Ice",
+    "Nature",
+    "Shadow"
+   ],
+   "types": "Arcane, Chaos, Ice, Nature, Shadow",
+   "unlock": "Win the Dungeon of Despair with curse tier III",
+   "personal": "Putrid Hounds, Skeletal Archers, Skeletal Mage",
+   "weapons": [
+    "necromancer-01",
+    "necromancer-02",
+    "necromancer-03",
+    "necromancer-04",
+    "necromancer-05"
+   ],
+   "treeRunes": "Lord's Bane (prestige 41), Death Touch (prestige 61), Improved Repertory (prestige 81)"
+  },
+  {
+   "id": "death-knight",
+   "name": "Death Knight",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Ice",
+    "Nature",
+    "Shadow",
+    "Swing",
+    "Slam"
+   ],
+   "types": "Ice, Nature, Shadow, Swing, Slam",
+   "unlock": "Win the Frozen Wastelands with curse tier V",
+   "personal": "Contagion, Path of Decay, Shadow Grasp",
+   "weapons": [
+    "death-knight-01",
+    "death-knight-02",
+    "death-knight-03",
+    "death-knight-04",
+    "death-knight-05"
+   ],
+   "treeRunes": "Ready for Battle (prestige 41), Oscillating Power (prestige 61), Quality Standards (prestige 81)"
+  },
+  {
+   "id": "monkey-king",
+   "name": "Monkey King",
+   "firstSeen": "14-curse-6-a",
+   "tags": [
+    "Electric",
+    "Holy",
+    "Slam",
+    "Bomb",
+    "Earth"
+   ],
+   "types": "Electric, Holy, Slam, Bomb, Earth",
+   "unlock": "Win the Whispering Grove with curse tier VI",
+   "personal": "Electric Strike, Expansive Throw, Whirling Defense",
+   "weapons": [
+    "monkey-king-01",
+    "monkey-king-02",
+    "monkey-king-03",
+    "monkey-king-04",
+    "monkey-king-05"
+   ],
+   "treeRunes": "Focused Mind (prestige 41), Battle Proficiency (prestige 61), Immortality (prestige 81)"
+  },
+  {
+   "id": "engineer",
+   "name": "Engineer",
+   "firstSeen": "44-soulstones-5",
+   "tags": [
+    "Electric",
+    "Projectile",
+    "Bomb",
+    "Blast",
+    "Earth"
+   ],
+   "types": "Electric, Projectile, Bomb, Blast, Earth",
+   "unlock": "Kill 700 Lords in total",
+   "personal": "Ammo Box, Heavy Artillery, Portable Nuke",
+   "weapons": [
+    "engineer-01",
+    "engineer-02",
+    "engineer-03",
+    "engineer-04",
+    "engineer-05"
+   ],
+   "treeRunes": "Extended Magazines (prestige 41), Quick Reload (prestige 61), Armor-piercing Rounds (prestige 81)"
+  },
+  {
+   "id": "myrmidon",
+   "name": "Myrmidon",
+   "firstSeen": "15-curse-6-b",
+   "tags": [
+    "Arcane",
+    "Ice",
+    "Holy",
+    "Thrust",
+    "Earth"
+   ],
+   "types": "Arcane, Ice, Holy, Thrust, Earth",
+   "unlock": "Win the Frozen Wastelands with curse tier VI",
+   "personal": "Jawstorm, Precision Wave, Sea Current",
+   "weapons": [
+    "myrmidon-01",
+    "myrmidon-02",
+    "myrmidon-03",
+    "myrmidon-04",
+    "myrmidon-05"
+   ],
+   "treeRunes": "Absolute Zero (prestige 41), Enduring Cold (prestige 61), Frozen Blood (prestige 81)"
+  },
+  {
+   "id": "demon-hunter",
+   "name": "Demon Hunter",
+   "firstSeen": "19-ritual-hate",
+   "tags": [
+    "Chaos",
+    "Shadow",
+    "Projectile",
+    "Bomb",
+    "Blast"
+   ],
+   "types": "Chaos, Shadow, Projectile, Bomb, Blast",
+   "unlock": "Disrupt the Ritual of Hate",
+   "personal": "Chaotic Surge, Demonic Breath, Twin Impact",
+   "weapons": [
+    "demon-hunter-01",
+    "demon-hunter-02",
+    "demon-hunter-03",
+    "demon-hunter-04",
+    "demon-hunter-05"
+   ],
+   "treeRunes": "Fateful Strike (prestige 41), Demonic Pact (prestige 61), Chaotic Aptitude (prestige 81)"
+  },
+  {
+   "id": "cursed-captain",
+   "name": "Cursed Captain",
+   "firstSeen": "26-ritual-heresy",
+   "tags": [
+    "Swing",
+    "Thrust",
+    "Projectile",
+    "Bomb",
+    "Blast"
+   ],
+   "types": "Swing, Thrust, Projectile, Bomb, Blast",
+   "unlock": "Disrupt the Ritual of Heresy",
+   "personal": "Eldritch Grasp, Kraken's Rum, Powder Keg",
+   "weapons": [
+    "pirate-01",
+    "pirate-02",
+    "pirate-03",
+    "pirate-04",
+    "pirate-05"
+   ],
+   "treeRunes": "Pirate's Rum (prestige 41), Curse of the Depths (prestige 61), Devastating Blow (prestige 81)"
+  },
+  {
+   "id": "shaman",
+   "name": "Shaman",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Arcane",
+    "Nature",
+    "Fire",
+    "Holy",
+    "Earth"
+   ],
+   "types": "Arcane, Nature, Fire, Holy, Earth",
+   "unlock": "Light Titan Hunt sigil I",
+   "personal": "Bull Charge, Cobra Totem, Stone Spiral",
+   "weapons": [
+    "shaman-01",
+    "shaman-02",
+    "shaman-03",
+    "shaman-04",
+    "shaman-05"
+   ],
+   "treeRunes": "Prophecy (prestige 41), Savage Pact (prestige 61), Sacred Offering (prestige 81)"
+  },
+  {
+   "id": "machinist",
+   "name": "Machinist",
+   "firstSeen": "20-sigils-1-2",
+   "tags": [
+    "Arcane",
+    "Ice",
+    "Fire",
+    "Electric",
+    "Blast"
+   ],
+   "types": "Arcane, Ice, Fire, Electric, Blast",
+   "unlock": "Light Titan Hunt sigil II",
+   "personal": "Flame Syphon, High Voltage, Ice Resonance",
+   "weapons": [
+    "machinist-01",
+    "machinist-02",
+    "machinist-03",
+    "machinist-04",
+    "machinist-05"
+   ],
+   "treeRunes": "Advanced Tactics (prestige 41), Efficiency Focus (prestige 61), Elemental Power (prestige 81)"
+  },
+  {
+   "id": "samurai",
+   "name": "Samurai",
+   "firstSeen": "21-sigil-3",
+   "tags": [
+    "Chaos",
+    "Fire",
+    "Shadow",
+    "Swing",
+    "Slam"
+   ],
+   "types": "Chaos, Fire, Shadow, Swing, Slam",
+   "unlock": "Light Titan Hunt sigil III",
+   "personal": "Last Stand, Ruthlessness, Scorching Katana",
+   "weapons": [
+    "samurai-01",
+    "samurai-02",
+    "samurai-03",
+    "samurai-04",
+    "samurai-05"
+   ],
+   "treeRunes": "Arduous Training (prestige 41), Enduring Spirit (prestige 61), Swift Execution (prestige 81)"
+  },
+  {
+   "id": "blacksmith",
+   "name": "Blacksmith",
+   "firstSeen": "61-char-engineer",
+   "tags": [],
+   "types": "Its own summoned weapons",
+   "unlock": "Finish 22 character skill trees",
+   "personal": "One summon for every other character",
+   "weapons": [
+    "blacksmith-01"
+   ]
+  }
+ ]
+}
