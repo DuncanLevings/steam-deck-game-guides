@@ -22,7 +22,7 @@ You choose at levels 5, 10, 15 and 20. The statue in the **Sewers** lets you cho
 |---|---|---|
 | **Farming** | Tiller, Artisan | Machinist for money, Connoisseur for gifts |
 | **Fishing** | Fisher, Angler | Oceanologist |
-| **Foraging** | Gatherer, Botanist | Wayfarer if forage is missing |
+| **Foraging** | Gatherer, Botanist | Ranger. Wayfarer needs Tracker in place of Botanist |
 | **Mining** | Geologist, Excavator | Mineralogist: every geode gives rare finds |
 | **Combat** | Fighter, Brute | Warrior: hurts armoured monsters |
 

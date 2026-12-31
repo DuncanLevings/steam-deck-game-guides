@@ -9,7 +9,7 @@ est: 80m
 This covers Fall 17 to 20. The bus costs more than anything so far, but the desert has seeds, fish and the only iridium you can mine this year.
 ::area[Raise the money]{ends="the Vault is paid"}
 
-:::step{#21-y1-fall-the-vault-and-the-bus-money kind=grind priority=required est=30m at="Fall 17 to 20" learn="hb:05-money-crops#where-early-money-comes-from,hb:05-money-crops#how-the-market-works" grants="The bus to the desert"}
+:::step{#21-y1-fall-the-vault-and-the-bus-money kind=grind priority=required est=30m at="Fall 17 to 20" learn="hb:05-money-crops#where-early-money-comes-from,hb:05-money-crops#how-the-market-works" achievement="ach-1" grants="The bus to the desert"}
 ### Earn 42,500g for the Vault
 The Vault has four bundles: **2,500g**, **5,000g**, **10,000g** and **25,000g**. You can pay them one at a time.
 

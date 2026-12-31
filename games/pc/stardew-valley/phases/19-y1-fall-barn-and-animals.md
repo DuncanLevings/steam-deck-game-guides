@@ -53,15 +53,15 @@ Done when: no watered tile in field 1 is empty.
 :::
 
 :::step{#19-y1-fall-barn-and-animals-animals kind=prep priority=required est=10m at="When the barn stands" requires="19-y1-fall-barn-and-animals-barn" learn="hb:10-animals#which-animals-to-buy,hb:10-animals#daily-care" collects="ship-184,craft-cheese-press"}
-### Buy a cow and a goat
-1. Buy a **Cow** for 1,500g and a **Goat** for 4,000g from **Marnie**.
+### Buy a cow
+1. Buy a **Cow** for 1,500g from **Marnie**. A goat needs a bigger barn, which comes after the bus.
 2. Buy a **Milk Pail** for 1,000g.
 3. Pet and milk them every day. Better friendship gives **Large Milk**, which a bundle wants.
 4. Craft a **Cheese Press** once you have Farming level 6: **45 Wood**, **45 Stone**, **10 Hardwood** and **1 Copper Bar**.
 5. Put a chest beside it, as with the jars.
 6. Ship one **Milk**.
 
-Done when: both animals live in the barn and one Milk is shipped.
+Done when: the cow lives in the barn and one Milk is shipped.
 :::
 
 :::step{#19-y1-fall-barn-and-animals-duck kind=prep priority=recommended est=8m at="After the barn" learn="hb:10-animals#which-animals-to-buy" ifSkipped="The Animal bundle waits until winter"}

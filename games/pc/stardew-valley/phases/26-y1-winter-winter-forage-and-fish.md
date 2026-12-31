@@ -24,9 +24,10 @@ Done when: you have the Magnifying Glass.
 ### Collect the winter forage
 - **Crocus**, **Crystal Fruit** and **Holly** lie in town, forest and on the mountain. Holly is poisonous
 - **Snow Yam** and **Winter Root** hide in the ground. Hoe the spots where small worms wriggle, and any soft earth
+- **Bearberry** lies in the **Secret Woods**, on the ground or buried
 
-1. Finish the **Winter Foraging** bundle.
-2. Ship **one of each** of the five.
+1. Finish the **Winter Foraging** bundle with Snow Yam, Winter Root, Crystal Fruit, Crocus and **Bearberry**. Holly doesn't count.
+2. Ship **one of each** of the first five.
 
 Done when: the bundle is done and all five are shipped.
 :::
@@ -47,7 +48,7 @@ Done when: the bundle is done.
 ### Catch the winter fish
 - **Town, forest or lake:** Perch, Lingcod
 - **Mountain lake:** Mullet, Golden Trout until 19:00
-- **Cindersap Forest:** Piranha, Goby
+- **Cindersap Forest:** Piranha. The **Goby** bites only at the **south end of the river**, on about one cast in seven. The Training Rod can't catch it
 - **Beach:** Herring, Squid from 18:00, Halibut until 11:00 or from 19:00
 
 Done when: all nine are caught.

@@ -33,7 +33,7 @@ Done when: the field is harvested and a Mayonnaise is shipped.
 Done when: the Wizard has told you what the forest spirits want.
 :::
 
-:::step{#16-y1-summer-the-old-tractor-woods kind=story priority=required est=12m at="The same day" requires="16-y1-summer-the-old-tractor-engine" verify="These steps were read in the mod's code, not played. To be confirmed while playing"}
+:::step{#16-y1-summer-the-old-tractor-woods kind=story priority=required est=12m at="The same day" requires="16-y1-summer-the-old-tractor-engine"}
 ### Leave the engine in the Secret Woods
 1. Take a **Chest**, the engine, **20 Sap**, **5 Mixed Seeds** and one **Aquamarine**. Weeds drop Mixed Seeds. Aquamarines come from the ice floors of the Mines.
 2. Place the chest in the **Secret Woods** and put all of it inside.

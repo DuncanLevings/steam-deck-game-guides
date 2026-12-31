@@ -97,7 +97,7 @@ With Stronger Monsters and the extra health from Sword and Sorcery:
 
 - **Speed beats fighting.** Look for holes first: one drops you several floors.
 - **Bombs** open many rocks at once and finish off fallen Mummies. Only a bomb kills a Mummy for good.
-- **Staircases** skip a bad floor. 66 Stone each.
+- **Staircases** skip a bad floor. 99 Stone each.
 - **Serpents** fly through walls. Turn to them and swing as they arrive.
 - **Pepper Rex** breathes fire in a line. Stay beside it, never in front.
 - **Luck** decides how often ladders appear. Check the fortune teller, and eat lucky food when you have it.

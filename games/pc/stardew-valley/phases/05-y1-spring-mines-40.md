@@ -25,6 +25,8 @@ Done when: you have the cookbook and the Spring Crops bundle is complete.
 2. Take them and **2,000g** to **Clint**. He keeps the pickaxe for **two days**.
 3. Use those two days for the berries and for fishing.
 
+**All money gone at the Egg Festival?** Fish today and tomorrow, then hand it in.
+
 Upgrade the pickaxe before the axe. It breaks stones in the Mines with fewer swings.
 
 Done when: Clint has your pickaxe.
@@ -41,7 +43,7 @@ Done when: Clint has your pickaxe.
 Done when: 60 Salmonberries are in your chest.
 :::
 
-:::step{#05-y1-spring-mines-40-lake kind=collect priority=required est=12m at="6:00 to 19:00" collects="fish-136,fish-142,fish-700,fish-sve-tadpole,fish-702,fish-fbz-snapper"}
+:::step{#05-y1-spring-mines-40-lake kind=collect priority=required est=12m at="6:00 to 19:00" collects="fish-136,fish-142,fish-700,fish-sve-tadpole,fish-702,fish-fbz-snapper" achievement="ach-24"}
 ### Fish in the mountain lake
 Four of the five **Lake Fish** live here now.
 

@@ -14,7 +14,7 @@ This covers Summer 21 to 24. The lava floors are the hardest fights so far, but 
 ### Pack for the lava floors
 1. Buy **15 Salads** from **Gus** for 220g each, or use the food you have.
 2. Wear the **Firewalker Boots** and bring the **Templar's Blade**.
-3. Bring a stack of **66 Stone** for each **Staircase** you want. It takes you down one floor at once. You learn it at Mining level 2.
+3. Bring a stack of **99 Stone** for each **Staircase** you want. It takes you down one floor at once. You learn it at Mining level 2.
 4. Keep ten bag slots free.
 
 Done when: you have 15 pieces of food.

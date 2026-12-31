@@ -71,7 +71,7 @@ Done when: you have 5,000g and have caught a Tilefish and a Flatfish.
 Done when: the Lake Fish bundle is complete.
 :::
 
-:::step{#10-y1-summer-fish-of-the-summer-rivers kind=collect priority=optional est=15m at="Until 19:00, sunny" collects="fish-138,fish-144,fish-704,fish-fbz-atlantic-salmon" ifSkipped="Rainbow Trout and Dorado wait until next summer"}
+:::step{#10-y1-summer-fish-of-the-summer-rivers kind=collect priority=optional est=15m at="Until 19:00, sunny" collects="fish-138,fish-144,fish-704,fish-fbz-atlantic-salmon" ifSkipped="Rainbow Trout and Dorado wait until next summer" achievement="ach-27"}
 ### Optional: Catch the summer river fish
 1. In town, catch a **Rainbow Trout** in the sun, a **Pike** and an **Atlantic Salmon**.
 2. In the river in **Cindersap Forest**, catch a **Dorado**.

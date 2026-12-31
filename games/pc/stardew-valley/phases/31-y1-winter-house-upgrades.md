@@ -9,7 +9,7 @@ est: 80m
 This covers Winter 22 to 25. There are 240 dishes to cook in the end. Every one you make early saves work in Year 3.
 ::area[The house]{ends="you have a kitchen"}
 
-:::step{#31-y1-winter-house-upgrades-kitchen kind=prep priority=required est=6m at="Not on Tuesday" grants="A kitchen and a fridge"}
+:::step{#31-y1-winter-house-upgrades-kitchen kind=prep priority=required est=6m at="Not on Tuesday" achievement="ach-18" grants="A kitchen and a fridge"}
 ### Let Robin build a kitchen
 1. Bring **10,000g** and **450 Wood** to **Robin**.
 2. It takes three days. You sleep at home as usual.
@@ -27,7 +27,7 @@ There are 32 of these recipes, so make it a habit. A missed one comes back.
 Done when: you have learned this week's dish.
 :::
 
-:::step{#31-y1-winter-house-upgrades-cook kind=collect priority=required est=20m at="From the day the kitchen is ready" requires="31-y1-winter-house-upgrades-kitchen" learn="hb:11-skills#the-cooking-skill" collects="cook-fried-egg,cook-bread,cook-maki-roll"}
+:::step{#31-y1-winter-house-upgrades-cook kind=collect priority=required est=20m at="From the day the kitchen is ready" requires="31-y1-winter-house-upgrades-kitchen" learn="hb:11-skills#the-cooking-skill" collects="cook-fried-egg,cook-bread,cook-maki-roll" achievement="ach-15"}
 ### Cook your first dishes
 1. Have your **frying pan** upgraded at **Clint** to **copper** and later **steel**. It decides how many different ingredients a dish may have.
 2. Cook a **Fried Egg** and keep it for the **Chef's** bundle.

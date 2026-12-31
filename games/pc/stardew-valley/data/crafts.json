@@ -83,7 +83,7 @@
    "id": "craft-deluxe-scarecrow",
    "name": "Deluxe Scarecrow",
    "needs": "50 Wood, Iridium Ore, 40 Fiber",
-   "learn": "Mail after placing/owning all 8 rarecrows (9.5% per night)"
+   "learn": "Letter once you own all 8 Rarecrows"
   },
   {
    "id": "craft-bee-house",
@@ -94,13 +94,13 @@
   {
    "id": "craft-keg",
    "name": "Keg",
-   "needs": "20 Wood, Iron Bar, Oak Resin",
+   "needs": "30 Wood, Copper Bar, Iron Bar, Oak Resin",
    "learn": "Farming level 8"
   },
   {
    "id": "craft-cask",
    "name": "Cask",
-   "needs": "20 Wood",
+   "needs": "20 Wood, Hardwood",
    "learn": "House upgrade 3 (cellar)"
   },
   {
@@ -137,7 +137,7 @@
    "id": "craft-garden-pot",
    "name": "Garden Pot",
    "needs": "Clay, 10 Stone, Refined Quartz",
-   "learn": "Scene (Greenhouse restored, sunny)"
+   "learn": "Scene on the farm, a sunny morning after the greenhouse is repaired"
   },
   {
    "id": "craft-wood-sign",
@@ -226,7 +226,7 @@
   {
    "id": "craft-preserves-jar",
    "name": "Preserves Jar",
-   "needs": "25 Wood, 20 Stone, 4 Coal",
+   "needs": "50 Wood, 40 Stone, 8 Coal",
    "learn": "Farming level 4"
   },
   {
@@ -268,14 +268,14 @@
   {
    "id": "craft-crystalarium",
    "name": "Crystalarium",
-   "needs": "60 Stone, 3 Gold Bar, Iridium Bar, Battery Pack",
+   "needs": "99 Stone, 5 Gold Bar, 2 Iridium Bar, Battery Pack",
    "learn": "Mining level 9"
   },
   {
    "id": "craft-mini-jukebox",
    "name": "Mini-Jukebox",
    "needs": "2 Iron Bar, Battery Pack",
-   "learn": "Scene (Gus 5 hearts, sunny)"
+   "learn": "Scene with Gus at 5 hearts, sunny"
   },
   {
    "id": "craft-sprinkler",
@@ -298,20 +298,20 @@
   {
    "id": "craft-staircase",
    "name": "Staircase",
-   "needs": "66 Stone",
+   "needs": "99 Stone",
    "learn": "Mining level 2"
   },
   {
    "id": "craft-flute-block",
    "name": "Flute Block",
    "needs": "10 Wood, 2 Copper Ore, 20 Fiber",
-   "learn": "Scene (Robin 6 hearts)"
+   "learn": "Scene with Robin at 6 hearts"
   },
   {
    "id": "craft-drum-block",
    "name": "Drum Block",
    "needs": "10 Stone, 2 Copper Ore, 20 Fiber",
-   "learn": "Scene (Robin 6 hearts)"
+   "learn": "Scene with Robin at 6 hearts"
   },
   {
    "id": "craft-basic-fertilizer",
@@ -382,19 +382,19 @@
   {
    "id": "craft-cherry-bomb",
    "name": "Cherry Bomb",
-   "needs": "3 Copper Ore, Coal",
+   "needs": "4 Copper Ore, Coal",
    "learn": "Mining level 1"
   },
   {
    "id": "craft-bomb",
    "name": "Bomb",
-   "needs": "2 Iron Ore, Coal",
+   "needs": "4 Iron Ore, Coal",
    "learn": "Mining level 6"
   },
   {
    "id": "craft-mega-bomb",
    "name": "Mega Bomb",
-   "needs": "3 Gold Ore, Solar Essence, Void Essence",
+   "needs": "4 Gold Ore, Solar Essence, Void Essence",
    "learn": "Mining level 8"
   },
   {
@@ -406,13 +406,13 @@
   {
    "id": "craft-transmute-fe",
    "name": "Iron Bar",
-   "needs": "5 Copper Bar",
+   "needs": "3 Copper Bar",
    "learn": "Mining level 4"
   },
   {
    "id": "craft-transmute-au",
    "name": "Gold Bar",
-   "needs": "3 Iron Bar",
+   "needs": "2 Iron Bar",
    "learn": "Mining level 7"
   },
   {
@@ -502,7 +502,7 @@
   {
    "id": "craft-cookout-kit",
    "name": "Cookout Kit",
-   "needs": "5 Wood, 5 Fiber, Coal",
+   "needs": "15 Wood, 10 Fiber, 3 Coal",
    "learn": "Foraging level 3"
   },
   {
@@ -629,7 +629,7 @@
    "id": "craft-wild-bait",
    "name": "Wild Bait",
    "needs": "10 Fiber, 5 Bug Meat, 5 Slime",
-   "learn": "Scene (Linus 4 hearts, night, sunny)"
+   "learn": "Scene with Linus at 4 hearts, a clear night"
   },
   {
    "id": "craft-challenge-bait",
@@ -821,7 +821,7 @@
    "id": "craft-quality-bobber",
    "name": "Quality Bobber",
    "needs": "Copper Bar, 20 Sap, 5 Solar Essence",
-   "learn": "Reward for a special order (Willy,)"
+   "learn": "Willy's special order"
   },
   {
    "id": "craft-monster-musk",
@@ -874,7 +874,7 @@
   {
    "id": "craft-glowstone-ring",
    "name": "Glowstone Ring",
-   "needs": "3 Solar Essence, 4 Iron Bar",
+   "needs": "5 Solar Essence, 5 Iron Bar",
    "learn": "Mining level 4"
   },
   {
@@ -965,7 +965,7 @@
    "id": "craft-sve-marsh-tonic",
    "name": "Marsh Tonic",
    "needs": "30 Slime, 15 Swamp Essence, 10 Swamp Flower, Sugar",
-   "learn": "?"
+   "learn": "Scene with the Henchman at 4 hearts"
   },
   {
    "id": "craft-esc-scarp-warp-totem",
@@ -983,223 +983,223 @@
    "id": "craft-esc-bouquet",
    "name": "Bouquet",
    "needs": "Sweet Pea, Tulip, Blue Jazz",
-   "learn": "?"
+   "learn": "Aideen at 4 hearts, then carry a Sweet Pea, Tulip and Blue Jazz into her house"
   },
   {
    "id": "craft-rsv-warp-totem-ridgeside",
    "name": "Warp Totem Ridgeside",
    "needs": "2 Hardwood, Mountain Mistbloom, 10 Spiritual Essence",
-   "learn": "?"
+   "learn": "Aguar's geode order on the Ridgeside board"
   },
   {
    "id": "craft-sbv-mineral-grinder",
    "name": "Mineral Grinder",
    "needs": "50 Stone, 3 Iridium Bar, 5 Refined Quartz",
-   "learn": "?"
+   "learn": "Letter from Silas at 4 hearts"
   },
   {
    "id": "craft-sbv-warp-totem-sunberry",
    "name": "Warp Totem: Sunberry",
    "needs": "Hardwood, 5 Fiber, Sunberries",
-   "learn": "?"
+   "learn": "Scene on Sunberry Road after using it on 30 days"
   },
   {
    "id": "craft-sbv-alchemy-table",
    "name": "Alchemy Table",
    "needs": "60 Wood, 3 Cloth, 5 Refined Quartz",
-   "learn": "?"
+   "learn": "Letter from Diala at 4 hearts, after Aicha's and Reihana's scene"
   },
   {
    "id": "craft-sns-ancientamaranth-seed",
    "name": "Ancient Amaranth Seeds",
    "needs": "4 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 1"
   },
   {
    "id": "craft-sns-ancientepiphyticfern-seed",
    "name": "Ancient Epiphytic Fern Seeds",
    "needs": "6 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 1"
   },
   {
    "id": "craft-sns-ancientglowinghuckleberry-seed",
    "name": "Ancient Glowing Huckleberry Seed",
    "needs": "10 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 9"
   },
   {
    "id": "craft-sns-glowingpolyporemushrooms-seed",
    "name": "Ancient Glowing Polypore Mushroom Seeds",
    "needs": "6 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 2"
   },
   {
    "id": "craft-sns-ancientwildfairyrose-seed",
    "name": "Ancient Wild Fairy Rose Seeds",
    "needs": "6 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 3"
   },
   {
    "id": "craft-sns-ancientelderberry-seed",
    "name": "Ancient Elderberry Seeds",
    "needs": "6 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 4"
   },
   {
    "id": "craft-sns-ancientbottlegourd-seed",
    "name": "Ancient Bottle Gourd Seeds",
    "needs": "4 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 6"
   },
   {
    "id": "craft-sns-ancientgiantappleberry-seed",
    "name": "Ancient Giant Appleberry Seed",
    "needs": "6 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 7"
   },
   {
    "id": "craft-sns-ancientazuredetura-seed",
    "name": "Ancient Azure Detura Flower Seeds",
    "needs": "4 Druidic Essence",
-   "learn": "?"
+   "learn": "Druidics level 8"
   },
   {
    "id": "craft-sns-ancientsweettealeaves-seed",
    "name": "Ancient Sweet Tea Bush Seeds",
    "needs": "10 Druidic Essence",
-   "learn": "?"
+   "learn": "Dandelion's scene at 4 hearts"
   },
   {
    "id": "craft-sns-cloth-armor",
    "name": "Cloth Armor",
    "needs": "10 Cloth",
-   "learn": "?"
+   "learn": "Artificer level 1"
   },
   {
    "id": "craft-sns-copper-armor",
    "name": "Copper Armor",
    "needs": "10 Pure Copper Ore, Cloth Armor",
-   "learn": "?"
+   "learn": "Artificer level 3"
   },
   {
    "id": "craft-sns-iron-armor",
    "name": "Iron Armor",
    "needs": "10 Pure Iron Ore, Copper Armor",
-   "learn": "?"
+   "learn": "Artificer level 4"
   },
   {
    "id": "craft-sns-gold-armor",
    "name": "Gold Armor",
    "needs": "10 Pure Gold Ore, Iron Armor",
-   "learn": "?"
+   "learn": "Artificer level 7"
   },
   {
    "id": "craft-sns-iridium-armor",
    "name": "Iridium Armor",
    "needs": "10 Pure Iridium Ore, Gold Armor",
-   "learn": "?"
+   "learn": "Artificer level 8"
   },
   {
    "id": "craft-sns-radioactive-armor",
    "name": "Radioactive Armor",
    "needs": "10 Pure Radioactive Ore, Iridium Armor",
-   "learn": "?"
+   "learn": "Artificer level 9"
   },
   {
    "id": "craft-sns-stygium-armor",
    "name": "Stygium Armor",
    "needs": "10 Stygium Bar, Iridium Armor",
-   "learn": "?"
+   "learn": "Artificer level 9"
   },
   {
    "id": "craft-sns-elysium-armor",
    "name": "Elysium Armor",
    "needs": "Duskspire Heart, Stygium Armor",
-   "learn": "?"
+   "learn": "Artificer level 9"
   },
   {
    "id": "craft-sns-bow",
    "name": "Bow",
    "needs": "10 Hardwood",
-   "learn": "?"
+   "learn": "Artificer level 1"
   },
   {
    "id": "craft-sns-arrow",
    "name": "Arrow",
    "needs": "Wood, Stone",
-   "learn": "?"
+   "learn": "Artificer level 1"
   },
   {
    "id": "craft-sns-firestorm-arrow",
    "name": "Firestorm Arrow",
    "needs": "Arrow, 10 Torch",
-   "learn": "?"
+   "learn": "Artificer level 3"
   },
   {
    "id": "craft-sns-icicle-arrow",
    "name": "Icicle Arrow",
    "needs": "Arrow, Frozen Tear",
-   "learn": "?"
+   "learn": "Artificer level 3"
   },
   {
    "id": "craft-sns-ricochet-arrow",
    "name": "Ricochet Arrow",
    "needs": "Arrow, Clay",
-   "learn": "?"
+   "learn": "Artificer level 8"
   },
   {
    "id": "craft-sns-windwaker-arrow",
    "name": "Windwaker Arrow",
    "needs": "Arrow, Duck Feather",
-   "learn": "?"
+   "learn": "Artificer level 6"
   },
   {
    "id": "craft-sns-lightbringer-arrow",
    "name": "Lightbringer Arrow",
    "needs": "Arrow, 30 Solar Essence",
-   "learn": "?"
+   "learn": "Artificer level 9"
   },
   {
    "id": "craft-sns-bullet",
    "name": "Bullet",
    "needs": "Iron Bar",
-   "learn": "?"
+   "learn": "Grandpa's shrine with 4 candles and an Infinity weapon"
   },
   {
    "id": "craft-sns-firestorm-bullet",
    "name": "Firestorm Bullet",
    "needs": "Bullet, 10 Torch",
-   "learn": "?"
+   "learn": "After the Bullet, with the matching arrow recipe"
   },
   {
    "id": "craft-sns-icicle-bullet",
    "name": "Icicle Bullet",
    "needs": "Bullet, Frozen Tear",
-   "learn": "?"
+   "learn": "After the Bullet, with the matching arrow recipe"
   },
   {
    "id": "craft-sns-ricochet-bullet",
    "name": "Ricochet Bullet",
    "needs": "Bullet, Clay",
-   "learn": "?"
+   "learn": "After the Bullet, with the matching arrow recipe"
   },
   {
    "id": "craft-sns-windwaker-bullet",
    "name": "Windwaker Bullet",
    "needs": "Bullet, Duck Feather",
-   "learn": "?"
+   "learn": "After the Bullet, with the matching arrow recipe"
   },
   {
    "id": "craft-sns-lightbringer-bullet",
    "name": "Lightbringer Bullet",
    "needs": "Bullet, 30 Solar Essence",
-   "learn": "?"
+   "learn": "After the Bullet, with the matching arrow recipe"
   },
   {
    "id": "craft-sns-teleport-circle",
    "name": "Teleport Circle",
    "needs": "10 Water Essence, 10 Air Essence, 10 Earth Essence, 10 Fire Essence, 25 Void Essence",
-   "learn": "?"
+   "learn": "Sorcery level 4"
   },
   {
    "id": "craft-sns-farafieldsnack",
@@ -1265,7 +1265,7 @@
    "id": "craft-sns-oldfashionedfermenter",
    "name": "Old-Fashioned Fermenter",
    "needs": "15 Hardwood, Iron Bar, 30 Wood",
-   "learn": "?"
+   "learn": "Scene in the Lion's Mane after Roslin 2 hearts"
   },
   {
    "id": "craft-sns-standalone-guidebook",
@@ -1277,7 +1277,7 @@
    "id": "craft-ars-magic-altar",
    "name": "Magic Altar",
    "needs": "10 Stone, 5 Solar Essence, Amethyst",
-   "learn": "?"
+   "learn": "First magic scene in the Wizard's basement"
   },
   {
    "id": "craft-ars-rune-table",
@@ -1289,25 +1289,25 @@
    "id": "craft-ars-mana-cake",
    "name": "Mana Cake",
    "needs": "Wheat Flour, Sugar, Cerublossom",
-   "learn": "?"
+   "learn": "Letter the day after the first magic scene"
   },
   {
    "id": "craft-ars-arcane-compound",
    "name": "Arcane Compound",
    "needs": "Solar Essence, Void Essence, Stone",
-   "learn": "?"
+   "learn": "First magic scene in the Wizard's basement"
   },
   {
    "id": "craft-ars-purified-vinteum-dust",
    "name": "Purified Vinteum Dust",
    "needs": "Arcane Ash, Cerublossom, Desert Nova, Vinteum Dust",
-   "learn": "?"
+   "learn": "First magic scene in the Wizard's basement"
   },
   {
    "id": "craft-ars-blank-rune",
    "name": "Blank Rune",
    "needs": "6 Stone",
-   "learn": "?"
+   "learn": "First magic scene in the Wizard's basement"
   },
   {
    "id": "craft-ars-magic-seeds",
@@ -1319,223 +1319,223 @@
    "id": "craft-ars-earth-essence",
    "name": "Earth Essence",
    "needs": "4 Arcane Ash, Earth Essence, 2 Clay, 2 Stone",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-water-essence",
    "name": "Water Essence",
    "needs": "4 Arcane Ash, Water Essence, 2 Wakebloom, 2 any fish",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-air-essence",
    "name": "Air Essence",
    "needs": "4 Arcane Ash, Air Essence, 2 Duck Feather, 2 Tarma Root",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-fire-essence",
    "name": "Fire Essence",
    "needs": "4 Arcane Ash, Fire Essence, 2 Coal, 2 Fire Quartz",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-nature-essence",
    "name": "Nature Essence",
    "needs": "4 Arcane Ash, Nature Essence, 2 Cactus Fruit, 2 any forage",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-ice-essence",
    "name": "Ice Essence",
    "needs": "4 Arcane Ash, Ice Essence, 2 Frozen Tear, 2 Frozen Geode",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-lightning-essence",
    "name": "Lightning Essence",
    "needs": "4 Arcane Ash, Lightning Essence, 2 Dwarf Gadget, 2 Topaz",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-life-essence",
    "name": "Life Essence",
    "needs": "4 Arcane Ash, Life Essence, 2 Egg (white), 2 Apple",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-arcane-essence",
    "name": "Arcane Essence",
    "needs": "8 Arcane Ash, Arcane Essence",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-darkness-essence",
    "name": "Darkness Essence",
    "needs": "4 Arcane Ash, Darkness Essence, 2 Void Essence, 2 Bat Wing",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-lightning-essence-from-battery",
    "name": "Lightning Essence From Battery",
    "needs": "8 Arcane Ash, Battery Pack, 2 Dwarf Gadget, 2 Topaz",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-water-essence-from-fish",
    "name": "Water Essence From Fish",
    "needs": "8 Arcane Ash, any fish",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-earth-tome",
    "name": "Earth Tome",
    "needs": "10 Earth Essence, 5 Brown Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-water-tome",
    "name": "Water Tome",
    "needs": "10 Water Essence, 5 Blue Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-air-tome",
    "name": "Air Tome",
    "needs": "10 Air Essence, 5 White Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-fire-tome",
    "name": "Fire Tome",
    "needs": "10 Fire Essence, 5 Orange Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-nature-tome",
    "name": "Nature Tome",
    "needs": "10 Nature Essence, 5 Green Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-ice-tome",
    "name": "Ice Tome",
    "needs": "10 Ice Essence, 5 Light Blue Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-lightning-tome",
    "name": "Lightning Tome",
    "needs": "10 Lightning Essence, 5 Yellow Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-life-tome",
    "name": "Life Tome",
    "needs": "10 Life Essence, 5 Red Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-arcane-tome",
    "name": "Arcane Tome",
    "needs": "10 Arcane Essence, 5 Cyan Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-ars-darkness-tome",
    "name": "Darkness Tome",
    "needs": "10 Darkness Essence, 5 Black Rune",
-   "learn": "?"
+   "learn": "Second magic scene, Wizardry 3 and an essence in your bag"
   },
   {
    "id": "craft-loc-seasoning-1",
    "name": "Simple Seasoning",
    "needs": "Spring Onion, Common Mushroom",
-   "learn": "?"
+   "learn": "Letter after 10 different dishes"
   },
   {
    "id": "craft-loc-seasoning-2",
    "name": "Super Seasoning",
    "needs": "Garlic, Ginger",
-   "learn": "?"
+   "learn": "Letter after 25 different dishes"
   },
   {
    "id": "craft-vpp-prismatic-shard",
    "name": "Prismatic Shard",
    "needs": "Ruby, Topaz, Jade, Emerald, Diamond, Aquamarine, Amethyst",
-   "learn": "?"
+   "learn": "Talent: Over the Rainbow"
   },
   {
    "id": "craft-vpp-snail-tackle",
    "name": "Snail Tackle",
    "needs": "Iron Bar, Snail",
-   "learn": "?"
+   "learn": "Talent: Take It Slow"
   },
   {
    "id": "craft-vpp-large-maple-syrup",
    "name": "Maple Syrup",
    "needs": "Large Maple Syrup",
-   "learn": "?"
+   "learn": "Talent: Spring Thaw"
   },
   {
    "id": "craft-vpp-large-oak-resin",
    "name": "Oak Resin",
    "needs": "Large Oak Resin",
-   "learn": "?"
+   "learn": "Talent: Spring Thaw"
   },
   {
    "id": "craft-vpp-large-pine-tar",
    "name": "Pine Tar",
    "needs": "Large Pine Tar",
-   "learn": "?"
+   "learn": "Talent: Spring Thaw"
   },
   {
    "id": "craft-vpp-quality-sprinkler",
    "name": "Quality Sprinkler",
    "needs": "Refined Quartz, Coal, Sprinkler",
-   "learn": "?"
+   "learn": "Talent: Upcycling, Farming level 6"
   },
   {
    "id": "craft-vpp-iridium-sprinkler",
    "name": "Iridium Sprinkler",
    "needs": "Iridium Bar, Battery Pack, Quality Sprinkler",
-   "learn": "?"
+   "learn": "Talent: Upcycling, Farming level 9"
   },
   {
    "id": "craft-vpp-transmute-ir",
    "name": "Iridium Bar",
    "needs": "2 Radioactive Bar",
-   "learn": "?"
+   "learn": "Talent: Alchemic Reversal"
   },
   {
    "id": "craft-vpp-transmute-au-2",
    "name": "Gold Bar",
    "needs": "2 Iridium Bar",
-   "learn": "?"
+   "learn": "Talent: Alchemic Reversal"
   },
   {
    "id": "craft-vpp-trinket-workbench",
    "name": "Trinket Workbench",
    "needs": "50 Hardwood, 3 Iron Bar",
-   "learn": "?"
+   "learn": "Talent: Accessorise"
   },
   {
    "id": "craft-vpp-fertigator",
    "name": "Fertigator",
    "needs": "Pressure Nozzle, Enricher",
-   "learn": "?"
+   "learn": "Talent: Fertigation"
   },
   {
    "id": "craft-vpp-parrot-perch",
    "name": "Parrot Perch",
    "needs": "10 Hardwood",
-   "learn": "?"
+   "learn": "Talent: Hidden Benefits"
   },
   {
    "id": "craft-vpp-box-trough",
    "name": "Box Trough",
    "needs": "50 Wood",
-   "learn": "?"
+   "learn": "Talent: Overcrowding"
   },
   {
    "id": "craft-vpp-glowing-crystal",
@@ -1643,7 +1643,7 @@
    "id": "craft-cor-alembic",
    "name": "Alembic",
    "needs": "10 Wood, 50 Slime, 5 Copper Bar",
-   "learn": "?"
+   "learn": "Emily's special order, then her scene"
   },
   {
    "id": "craft-cor-butter-churn",
@@ -1661,13 +1661,13 @@
    "id": "craft-cor-deluxe-smoker",
    "name": "Deluxe Smoker",
    "needs": "Fish Smoker, 2 Iron Bar",
-   "learn": "?"
+   "learn": "Gus's special order"
   },
   {
    "id": "craft-cor-dehydrator",
    "name": "Dehydrator",
    "needs": "Drying Rack, 2 Clay, Fire Quartz",
-   "learn": "Pierre, 5,000g"
+   "learn": "Pierre's letter, the day after you learn the normal Dehydrator"
   },
   {
    "id": "craft-cor-drying-rack",
@@ -1685,13 +1685,13 @@
    "id": "craft-cor-wax-barrel",
    "name": "Wax Barrel",
    "needs": "5 Hardwood, 20 Fiber, 5 Beeswax",
-   "learn": "?"
+   "learn": "George's special order, from Year 2, then his scene"
   },
   {
    "id": "craft-cor-yogurt-jar",
    "name": "Yogurt Jar",
    "needs": "40 Stone, Kyanite",
-   "learn": "?"
+   "learn": "Marnie's special order, then her scene"
   },
   {
    "id": "craft-cor-vinegar-keg",
@@ -1707,7 +1707,9 @@
   },
   {
    "id": "craft-qtr-harvester",
-   "name": "Harvester attachment"
+   "name": "Harvester attachment",
+   "learn": "Known from the start. Its parts come from a quest",
+   "needs": "Broken harvester, and the parts from Jas and Vincent"
   }
  ]
 }

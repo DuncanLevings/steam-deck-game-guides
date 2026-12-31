@@ -3,7 +3,7 @@ id: 32-y1-winter-ready-for-spring
 title: "Ready for spring"
 spoilerTitle: "Winter, Year 1"
 summary: "Fill the last bundles and build the first keg shed."
-est: 75m
+est: 83m
 ---
 
 This covers Winter 26 to 28. Only things from spring and summer are missing in the Community Center now.
@@ -35,12 +35,26 @@ These are left for the first weeks of spring:
 Done when: you know the list.
 :::
 
+:::step{#32-y1-winter-ready-for-spring-stories kind=story priority=required est=8m at="Any day" learn="hb:13-regions#when-to-go"}
+### Start four slow stories
+These take many weeks, so begin now. You only need to walk in.
+
+1. **Mateo:** enter the area before the **Mines** at any time, then the **museum**. Give him a **Pumpkin** or **Honey** each week.
+2. **Kimpoi:** enter the **Bus Stop** on a sunny day before 16:00, then your farm on another day. It plays only after you have ridden Ridgeside's **cable car** once on a sunny day. Kimpoi then sells rare saplings in Ridgeside.
+3. **Sunberry Road:** take this road on as many days as you can. After **30 days** you learn a recipe there.
+4. **Crystal Cave:** climb down the **Sunberry mines** in one long trip, 15 floors, no elevator. The last cave starts a story of about 50 days.
+
+**Too hard?** The mine has monsters with up to 700 health. Leave it until you have a better sword.
+
+Done when: you have met Mateo and Kimpoi.
+:::
+
 ::area[Winter 28]{ends="Year 2 begins"}
 
 :::step{#32-y1-winter-ready-for-spring-shed kind=prep priority=required est=15m at="The last week" learn="hb:04-farm-layouts#sheds-and-machines,hb:09-machines#which-machine-for-which-item" collects="craft-keg" grants="The best steady income in the game"}
 ### Build the first keg shed
 1. Order a **Shed** from **Robin**: **15,000g** and **300 Wood**, two days. Put it in the south-west.
-2. Craft as many **Kegs** as your Oak Resin allows: 20 Wood, 1 Iron Bar and 1 Oak Resin each, from Farming level 8.
+2. Craft as many **Kegs** as your Oak Resin allows: 30 Wood, 1 Copper Bar, 1 Iron Bar and 1 Oak Resin each, from Farming level 8.
 3. Place the chest above the entrance and the kegs around it, as in the layout.
 4. Put fruit in. **Wine** sells for three times the price of the fruit.
 
@@ -49,14 +63,16 @@ Done when: you know the list.
 Done when: the shed stands and the first machines run.
 :::
 
-:::step{#32-y1-winter-ready-for-spring-pig kind=prep priority=required est=10m at="Before spring" learn="hb:10-animals#which-animals-to-buy,hb:04-farm-layouts#animals" grants="Truffles from the first day of spring"}
+:::step{#32-y1-winter-ready-for-spring-pig kind=prep priority=required est=10m at="After the shed, into early spring" learn="hb:10-animals#which-animals-to-buy,hb:04-farm-layouts#animals" grants="Truffles in spring"}
 ### Make room for a pig and a rabbit
-1. Upgrade the barn twice: **12,000g** and **25,000g**. A **pig** needs the **Deluxe Barn**. It costs 16,000g.
+Robin builds one thing at a time, two days each. This costs about 70,000g, so spread it over the first weeks of spring.
+
+1. Upgrade the barn to a **Deluxe Barn** for **25,000g**. Then buy a **pig** for 16,000g.
 2. Upgrade the coop to a **Deluxe Coop** for 20,000g and buy a **rabbit** for 8,000g. It gives the Rabbit's Foot.
 
-**Less money?** Do the barn first. The coop can wait until spring.
+**Less money?** Do the barn first, after your first spring harvest. A pig finds truffles only when there is no snow.
 
-Done when: a pig lives in the barn, or the Deluxe Barn is ordered.
+Done when: a pig lives in the barn.
 :::
 
 :::step{#32-y1-winter-ready-for-spring-ore kind=prep priority=required est=5m at="Winter 28" learn="hb:05-money-crops#where-early-money-comes-from"}

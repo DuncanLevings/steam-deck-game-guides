@@ -22,7 +22,7 @@ Done when: you have caught it.
 ### Start on the cold-water fish
 These bite in **fall and winter**, so you have a whole season more.
 
-- **Mountain lake:** Dab, Bull Trout
+- **Mountain lake:** Dab until 19:00, Bull Trout
 - **Cindersap Forest:** Crucian Carp
 - **Town:** Dace
 - **Beach:** Drums, Oarfish, Olive Flounder and **Shark**, the hard one

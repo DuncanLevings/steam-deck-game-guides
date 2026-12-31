@@ -21,7 +21,7 @@ Short of gold stars? Melon, Butternut Squash, Corn, Pumpkin and Sweet Potato cou
 Done when: Kale, Blue Jazz and Tulip are shipped and every spring crop is picked.
 :::
 
-:::step{#08-y1-spring-summer-money-fish kind=grind priority=required est=30m at="Afternoons" grants="Seed money for summer" achievement="ach-0" learn="hb:05-money-crops#how-the-market-works,hb:06-fishing#best-fish-for-money-in-spring"}
+:::step{#08-y1-spring-summer-money-fish kind=grind priority=required est=30m at="Afternoons" grants="Seed money for summer" achievement="ach-0,ach-25" learn="hb:05-money-crops#how-the-market-works,hb:06-fishing#best-fish-for-money-in-spring"}
 ### Save 8,000g for summer
 1. Fish at the **beach** every afternoon. Sell different kinds, best where the forecast is high.
 2. Sell spare gems that the museum already has.

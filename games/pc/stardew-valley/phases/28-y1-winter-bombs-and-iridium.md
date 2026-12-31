@@ -22,7 +22,7 @@ Done when: pickaxe and axe are gold.
 
 :::step{#28-y1-winter-bombs-and-iridium-bombs kind=prep priority=required est=10m at="The day before" learn="hb:07-combat#what-to-bring" collects="craft-bomb,craft-cherry-bomb"}
 ### Craft 30 bombs
-1. Craft **30 Bombs** from Iron Ore and Coal, and one **Cherry Bomb** for the list.
+1. Craft **30 Bombs** from 120 Iron Ore and 30 Coal, and one **Cherry Bomb** for the list.
 2. Pack 20 pieces of cheese or salad and five **Coffees**. Gus sells Coffee.
 
 Done when: 30 bombs are in your bag.
@@ -40,7 +40,7 @@ Done when: 30 bombs are in your bag.
 Done when: you have eleven Iridium Bars and one is shipped.
 :::
 
-:::step{#28-y1-winter-bombs-and-iridium-sprinklers kind=prep priority=required est=10m at="From Farming level 9" requires="28-y1-winter-bombs-and-iridium-cavern" learn="hb:04-farm-layouts#greenhouse" collects="craft-iridium-sprinkler,craft-lightning-rod"}
+:::step{#28-y1-winter-bombs-and-iridium-sprinklers kind=prep priority=required est=10m at="From Farming level 9" requires="28-y1-winter-bombs-and-iridium-cavern" learn="hb:04-farm-layouts#greenhouse" collects="craft-iridium-sprinkler,craft-lightning-rod" achievement="ach-21"}
 ### Craft six Iridium Sprinklers
 1. You need **Battery Packs**. Craft **five Lightning Rods** now, so that the first storm of spring fills them.
 2. An **Iridium Sprinkler** costs 1 Gold Bar, 1 Iridium Bar and 1 Battery Pack.

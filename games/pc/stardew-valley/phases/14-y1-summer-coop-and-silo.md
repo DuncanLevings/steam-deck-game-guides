@@ -63,12 +63,12 @@ Done when: the bundle is complete and one of each crop is shipped.
 
 :::step{#14-y1-summer-coop-and-silo-chickens kind=unlock priority=required est=10m at="9:00 to 16:00" learn="hb:10-animals#daily-care" collects="craft-mayonnaise-machine"}
 ### Buy two chickens
-1. Buy **two White Chickens** from **Marnie** for **800g** each. She is closed on Monday and Tuesday.
+1. Buy **White Chickens** from **Marnie** for **800g** each. The colour is random. A bundle wants a brown and a white egg, so go on until you have **one of each colour**. She is closed on Monday and Tuesday.
 2. Pet them every day. Happy chickens lay the **large eggs** a bundle wants.
 3. Put one **Hay** per chicken on the bench on rainy days.
 4. Craft a **Mayonnaise Machine** and put it in the coop, touching a chest.
 
-Done when: two chickens live in the coop.
+Done when: a white and a brown chicken live in the coop. The second colour can wait until you have the money.
 :::
 
 :::step{#14-y1-summer-coop-and-silo-garage kind=unlock priority=required est=8m at="Before 17:00" requires="13-y1-summer-first-sprinklers-tractor" grants="The place where the tractor is repaired"}

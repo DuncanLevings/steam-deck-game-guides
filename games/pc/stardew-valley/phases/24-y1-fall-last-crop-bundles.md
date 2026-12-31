@@ -40,9 +40,9 @@ Done when: both are shipped and both are in the bundle chest.
 :::step{#24-y1-fall-last-crop-bundles-bees kind=prep priority=required est=10m at="Any day" learn="hb:09-machines#bees" collects="craft-bee-house"}
 ### Set up two bee houses
 1. Craft two **Bee Houses**: **40 Wood**, **8 Coal**, **1 Iron Bar** and **1 Maple Syrup** each. The syrup comes from a **Tapper** on a maple tree.
-2. Put them on the grass near the house, close to a flower. They make **Honey** in spring, summer and fall.
+2. Put them on the grass near the house, close to a flower. They make **Honey** in spring, summer and fall, but none in winter.
 
-Two bundles and many people want Honey.
+Many people love Honey. For the Artisan bundle, buy one from **Sandy** on a Friday.
 
 Done when: both stand.
 :::
@@ -60,7 +60,8 @@ Done when: five trees have a tapper.
 1. Harvest everything that is ripe.
 2. Keep about **60 plain crops** for the jars. They keep working in winter.
 3. Keep **10,000g** for the first house upgrade.
-4. Buy iron, coal and copper from **Clint** if you need them. His prices rise in Year 2.
+4. For the greenhouse, buy about **30 Cranberry** and **10 Corn** seeds from **Pierre** today. He doesn't sell them in winter. Keep ten Parsnip seeds too, if you have some.
+5. Buy iron, coal and copper from **Clint** if you need them. His prices rise in Year 2.
 
 Done when: the fields are empty and the chest is full.
 :::

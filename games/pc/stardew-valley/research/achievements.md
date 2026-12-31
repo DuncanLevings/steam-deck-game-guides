@@ -37,14 +37,16 @@ Evidence: `Stats::checkForFriendshipAchievements`, `checkForFullHouseAchievement
 | COV-113 | Fisherman (24), Ol' Mariner (25), Master Angler (26) | 10 / 24 / all 72 fish | Seasonal and legendary fish wait a year if missed | No |
 | COV-114 | Mother Catch (27) | 100 fish in total | None | No |
 | COV-115 | Full Shipment (34) | All 154 shipping entries | Selling to a shop doesn't count, only the bin | No |
-| COV-116 | Polyculture (31) | 15 shipped of each of 28 crops (list below) | Every one through the bin. Garlic, Red Cabbage and Artichoke seeds are sold from Year 2 | No |
+| COV-116 | Polyculture (31) | 15 shipped of each of 28 crops unmodded, **33 with the mods** (lists below) | Every one through the bin. Garlic, Red Cabbage and Artichoke seeds are sold from Year 2 | No |
 | COV-117 | Monoculture (32) | 300 shipped of one crop from the list below | Only 33 crops count. Sweet Gem Berry, Pineapple, Taro and the raccoon crops don't | No |
 | COV-118 | Well-read (35) | All 19 power books read | The Queen of Sauce Cookbook and skill books don't count. Eleven books are random at the Bookseller from Year 3 | No |
 | COV-119 | Mystery Of The Stardrops (Steam only) | All 7 Stardrops | One is the museum's last reward, one needs all 72 fish, one a spouse | No |
 
 Evidence: `Stats::checkForArchaeologyAchievements`, `checkForCookingAchievements`, `checkForCraftingAchievements`, `checkForFishingAchievements`, `checkForShippingAchievements`, `checkForBooksReadAchievement`, `checkForStardropAchievement`.
 
-**Polyculture, 28 crops (COV-120, data: `Crops` `CountForPolyculture`):**
+**With the mods, 33 crops (merged `Crops` `CountForPolyculture`, code `Stats::checkForShippingAchievements`):** the list below without Coffee Bean, Blueberry, Hops and Grape, which Cornucopia removes as crops, plus nine from Sword & Sorcery: Ancient Amaranth, Epiphytic Fern, Polypore Mushroom, Wild Fairy Rose, Elderberry, Bottle Gourd, Giant Appleberry, Azure Detura and Sweet Tea Leaves.
+
+**Polyculture, 28 crops unmodded (COV-120, data: `Crops` `CountForPolyculture`):**
 
 - Spring: Parsnip, Green Bean, Cauliflower, Potato, Garlic, Kale, Rhubarb, Strawberry, Coffee Bean
 - Summer: Melon, Tomato, Blueberry, Hot Pepper, Wheat, Radish, Red Cabbage, Starfruit, Corn, Hops

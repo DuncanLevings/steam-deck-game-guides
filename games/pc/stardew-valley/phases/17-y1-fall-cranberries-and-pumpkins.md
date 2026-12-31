@@ -26,7 +26,7 @@ Look at the **price forecast** first. The levels change with every season.
 1. Buy **60 Sweet Potato** seeds for 2,700g. They give back the most for each coin.
 2. Buy **24 Pumpkin** seeds for 2,400g.
 3. Buy **one each** of **Yam**, **Eggplant**, **Bok Choy**, **Amaranth**, **Fairy Rose**, **Sunflower** and **Corn**.
-4. With money left, buy **Cranberries** at 240g each. One plant gives four harvests.
+4. With money left, buy **Cranberries** at 240g each. One plant gives five harvests.
 
 **Less money?** Buy only Sweet Potatoes. If their price level is low in the forecast, buy more Pumpkins instead.
 
@@ -46,7 +46,7 @@ Done when: all seeds are planted and watered.
 
 ::area[Fall 2 to 4]{ends="you sleep on Fall 4"}
 
-:::step{#17-y1-fall-cranberries-and-pumpkins-sprinklers kind=prep priority=required est=15m at="Any day" learn="hb:04-farm-layouts#the-field-block" grants="A first field that needs no watering"}
+:::step{#17-y1-fall-cranberries-and-pumpkins-sprinklers kind=prep priority=required est=15m at="Any day" learn="hb:04-farm-layouts#the-field-block" achievement="ach-20" grants="A first field that needs no watering"}
 ### Complete the 24 sprinklers of field 1
 1. Ride the elevator to **floors 80 to 100** and collect **50 Gold Ore**, **50 Iron Ore** and **10 Quartz**.
 2. Smelt everything and craft **ten Quality Sprinklers**.

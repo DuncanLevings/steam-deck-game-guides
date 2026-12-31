@@ -16,9 +16,11 @@ Your melons and squash are ripe on Summer 13, **two days too late**. A fish does
 
 Any **one** of these gives the best result:
 
-- A **gold star** Opah, Tilefish or Pufferfish
+- A **gold star** Opah or Tilefish
 - A **silver star** Swordfish, if you can catch one
 - A **gold star** Cauliflower you kept from Spring
+
+**Never a Pufferfish.** It is poisonous, gives the worst soup and turns the town against you.
 
 1. Stand at the end of the pier and cast at full power.
 2. Fish for **Opah** until you get one with a gold star.

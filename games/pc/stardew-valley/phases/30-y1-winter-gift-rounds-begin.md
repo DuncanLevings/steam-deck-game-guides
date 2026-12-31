@@ -42,8 +42,7 @@ Done when: you have given a gift in each of the four villages.
 :::step{#30-y1-winter-gift-rounds-begin-wizard kind=story priority=required est=10m at="Until 4 hearts" learn="hb:12-magic#the-spell-book" grants="The spell book, which teaches 29 crafts for 100%"}
 ### Reach four hearts with the Wizard
 1. Bring the **Wizard** two gifts a week. He loves **Solar Essence**, **Void Essence**, **Purple Mushrooms** and **Super Cucumbers**.
-2. His birthday is **Winter 17**.
-3. At **four hearts** he writes to you. Go into his basement the next day.
+2. At **four hearts** he writes to you. Go into his basement the next day.
 
 Done when: you have the spell book.
 :::

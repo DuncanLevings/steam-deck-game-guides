@@ -20,6 +20,13 @@ You have three evenings. Come back if one is missing.
 Done when: all four are caught.
 :::
 
+:::step{#29-y1-winter-night-market-wizard-birthday kind=story priority=required est=5m at="Winter 17, Wizard's tower" learn="hb:08-friendship#how-hearts-work" missable="Winter 17 only. A gift counts eight times on this day"}
+### Give the Wizard a birthday gift
+Bring a **Void Essence**, **Solar Essence**, **Purple Mushroom** or **Super Cucumber** before you go to the market.
+
+Done when: he has the gift.
+:::
+
 :::step{#29-y1-winter-night-market-boats kind=prep priority=recommended est=12m at="The same evenings" grants="Out-of-season seeds for the greenhouse" ifSkipped="You find the same goods elsewhere later"}
 ### Shop at the boats
 1. Look at the **Traveling Cart** boat every evening. **Red Cabbage Seeds** are due by Winter 16 at the latest. Buy them.

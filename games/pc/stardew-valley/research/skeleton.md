@@ -1,5 +1,7 @@
 # Route outline: modded Stardew Valley to 100%
 
+> Outline as approved. All parts are written; the phase files are the truth, and some names below changed.
+
 Status: **approved by the owner** (2026-12-30), without Archery.
 
 All times are **budgets**, not measurements. Basis: a 20 minute day (TimeSpeed), about 25 minutes with menus in Year 1, 17 in Years 2 and 3, 12 in Year 4 once machines and Junimos do the chores.

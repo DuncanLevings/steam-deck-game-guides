@@ -6,7 +6,7 @@ summary: "Close the Pantry and grow crops through the winter."
 est: 75m
 ---
 
-This covers Winter 1 to 4. Nothing grows outside now, so the greenhouse is worth more than any other building.
+This covers Winter 1 to 4. Nothing grows outside now, so the greenhouse is worth a lot. **The two bundles can take until the middle of winter**, because the goat has to grow up, so go on with the next parts until then.
 ::area[Winter 1 and 2]{ends="both last Pantry bundles are done"}
 
 :::step{#25-y1-winter-the-greenhouse-animal kind=collect priority=required est=8m at="When the animals like you" learn="hb:01-basics#the-community-center,hb:10-animals#daily-care" collects="bundle-4"}
@@ -32,7 +32,7 @@ You need **eight**. These are the easy ones:
 1. **Cheese** and **Goat Cheese** from the press, **Jelly** from a jar.
 2. **Butter:** craft a **Butter Churner** (25 Wood, 25 Stone, 1 Frozen Tear, 1 Iron Bar) and put milk in.
 3. **Cloth:** the Desert Trader gives one for **3 Aquamarines** on Wednesday.
-4. **Honey:** from your bee houses, or from **Sandy** on Friday.
+4. **Honey:** from **Sandy** on Friday. Your own bees sleep in winter.
 5. **Apricot** and **Orange:** from the bat cave.
 
 Done when: the bundle is done.
@@ -44,9 +44,9 @@ Done when: the bundle is done.
 ### Plant the greenhouse
 1. Go into the repaired **greenhouse**. It has 12 × 10 tiles of soil.
 2. Until you have Iridium Sprinklers, use **Quality Sprinklers** in a 3 × 3 grid.
-3. Plant **Starfruit** or **Strawberries** if you have seeds. **Sandy** sells Starfruit seeds.
-4. Fill the rest with crops that grow back. **Cranberries** and **Corn** keep giving fruit here for as long as you like.
-5. Plant **ten Parsnips** as well if five gold ones are missing for a bundle.
+3. Plant the **Cranberry** and **Corn** seeds you kept from fall. They keep giving fruit here for as long as you like.
+4. Fill the rest with **Starfruit**. **Sandy** sells the seeds all year.
+5. Plant **ten Parsnips** as well if five gold ones are missing for a bundle and you kept seeds.
 
 Leave the outer wall free. Fruit trees go there.
 
@@ -61,7 +61,7 @@ Trees take **28 days** and need the eight tiles around them free while they grow
 2. Plant them on the floor beside the soil, two free tiles apart.
 3. Add **Peach**, **Cherry**, **Apple** and the others when you have money. Every fruit is on the shipping list.
 
-The bat cave may bring a Pomegranate sooner.
+**Less money?** Buy one now and the other later in winter. The bat cave may bring a Pomegranate sooner.
 
 Done when: the two trees are planted.
 :::

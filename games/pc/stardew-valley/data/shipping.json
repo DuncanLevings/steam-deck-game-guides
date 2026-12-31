@@ -1557,7 +1557,7 @@
    "tags": [
     "all year"
    ],
-   "how": "Machine: Butter Churn, from milk"
+   "how": "Milk in a Butter Churner"
   },
   {
    "id": "ship-sve-shark-tooth",
@@ -1580,42 +1580,48 @@
    "name": "Camel Wool",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Camel, in the Premium Barn"
   },
   {
    "id": "ship-sve-yarn",
    "name": "Yarn",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Camel Wool in a Yarn Spooler"
   },
   {
    "id": "ship-sve-goose-egg",
    "name": "Goose Egg",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Goose, in the Premium Coop"
   },
   {
    "id": "ship-sve-golden-goose-egg",
    "name": "Golden Goose Egg",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Goose, 1 in 100 eggs"
   },
   {
    "id": "ship-sve-goose-mayonnaise",
    "name": "Goose Mayonnaise",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Goose Egg in a Mayonnaise Machine"
   },
   {
    "id": "ship-sve-honey-jar",
    "name": "Honey Jar",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Bear, in the Premium Barn, after 5,000,000g earned"
   },
   {
    "id": "ship-sve-swamp-flower",
@@ -1737,7 +1743,8 @@
    "name": "Frostberry Tea",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "5 Frost Berries in a Keg"
   },
   {
    "id": "ship-esc-giggle-fit",
@@ -2211,28 +2218,32 @@
    "name": "Lunar Bean Juice",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Lunar Bean in a Keg"
   },
   {
    "id": "ship-sbv-marigold-tea",
    "name": "Marigold Tea",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Marigold in a Keg"
   },
   {
    "id": "ship-sbv-alpaca-wool",
    "name": "Alpaca Wool",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Alpaca, after Iman's 8-heart order"
   },
   {
    "id": "ship-sbv-alpaca-wool-fabric",
    "name": "Alpaca Wool Fabric",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Alpaca Wool in a Loom"
   },
   {
    "id": "ship-sns-ancientamaranth",
@@ -2329,273 +2340,312 @@
    "name": "Pure Copper Ore",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "From about 1 in 7 ore nodes of that metal, from Artificer level 2"
   },
   {
    "id": "ship-sns-pure-iron-ore",
    "name": "Pure Iron Ore",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "From about 1 in 7 ore nodes of that metal, from Artificer level 2"
   },
   {
    "id": "ship-sns-pure-gold-ore",
    "name": "Pure Gold Ore",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "From about 1 in 7 ore nodes of that metal, from Artificer level 2"
   },
   {
    "id": "ship-sns-pure-iridium-ore",
    "name": "Pure Iridium Ore",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "From about 1 in 7 ore nodes of that metal, from Artificer level 2"
   },
   {
    "id": "ship-sns-pure-radioactive-ore",
    "name": "Pure Radioactive Ore",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "From radioactive nodes in the Dangerous Mines, from Artificer level 2"
   },
   {
    "id": "ship-sns-earth-essence",
    "name": "Earth Essence",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Breaking rocks, after Roslin's first scene"
   },
   {
    "id": "ship-sns-air-essence",
    "name": "Air Essence",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Flying monsters, after Roslin's first scene"
   },
   {
    "id": "ship-sns-water-essence",
    "name": "Water Essence",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Fishing, after Roslin's first scene"
   },
   {
    "id": "ship-sns-fire-essence",
    "name": "Fire Essence",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Volcano monsters, after Roslin's first scene"
   },
   {
    "id": "ship-sns-verdantpotion",
    "name": "Verdant Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-scarletpotion",
    "name": "Scarlet Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-heatherpotion",
    "name": "Heather Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-zydratepotion",
    "name": "Zydrate",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-pistachiopotion",
    "name": "Pistachio Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-dahliapotion",
    "name": "Dahlia Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-slushiepotion",
    "name": "Slushie Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-matrixpotion",
    "name": "Matrix Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-mcdougalpotion",
    "name": "McDougal Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-toirneachpotion",
    "name": "Toirneach Potion",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The Lion's Mane armory, 2,500g, 12:00 to 20:00"
   },
   {
    "id": "ship-sns-orangegingerbeer",
    "name": "Orange-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Orange and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-blueberrygingerbeer",
    "name": "Blueberry-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Blueberry and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-pineapplegingerbeer",
    "name": "Pineapple-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Pineapple and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-rhubarbgingerbeer",
    "name": "Rhubarb-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Rhubarb and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-strawberrygingerbeer",
    "name": "Strawberry-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Strawberry and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-peachgingerbeer",
    "name": "Peach-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Peach and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-ancientelderberrygingerbeer",
    "name": "Ancient Elderberry-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Ancient Elderberry and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-ancientappleberrygingerbeer",
    "name": "Ancient Appleberry-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Giant Appleberry and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-ancienthuckleberrygingerbeer",
    "name": "Ancient Huckleberry-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Glowing Huckleberry and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-ancientfruitgingerbeer",
    "name": "Ancient Fruit-Flavored Ginger Beer",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Ancient Fruit and Ginger in the Old-Fashioned Fermenter"
   },
   {
    "id": "ship-sns-mushroom1",
    "name": "Stygium-Tainted Fungus (Type A)",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-mushroom2",
    "name": "Stygium-Tainted Fungus (Type B)",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-mushroom3",
    "name": "Stygium-Tainted Fungus (Type C)",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-mushroom4",
    "name": "Stygium-Tainted Fungus (Type D)",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-taintedcrocus",
    "name": "Stygium-Tainted Crocus",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-taintedcorn",
    "name": "Stygium-Tainted Corn",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-taintedgrasses",
    "name": "Stygium-Tainted Grasses",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "On the ground in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-stygium-ore",
    "name": "Stygium Ore",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Nodes in the Deep Dark dungeon"
   },
   {
    "id": "ship-sns-stygium-bar",
    "name": "Stygium Bar",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "5 Stygium Ore in a furnace"
   },
   {
    "id": "ship-sns-duskspire-heart",
    "name": "Duskspire Heart",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "The boss of the Deep Dark dungeon, once a week"
   },
   {
    "id": "ship-ars-aum",
@@ -2785,14 +2835,16 @@
    "name": "Calico Rose",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Bush from Sandy, 1,400g. Flowers in summer"
   },
   {
    "id": "ship-cor-camellia",
    "name": "Camellia",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Bush from Pierre, 1,100g. Flowers in spring"
   },
   {
    "id": "ship-cor-carnation",
@@ -2913,7 +2965,8 @@
    "name": "Lilac",
    "tags": [
     "all year"
-   ]
+   ],
+   "how": "Bush from Pierre, 800g. Flowers in spring and summer"
   },
   {
    "id": "ship-cor-lupine",

@@ -1,4 +1,6 @@
-# Planned steps of the unwritten parts
+# Planned steps of the parts (superseded)
+
+Every part is written as of 2026-12-30. The phase files are the truth; some parts were renamed on the way.
 
 From the approved outline. Written by `tools/stubs.cjs`; each part gets its own research first.
 

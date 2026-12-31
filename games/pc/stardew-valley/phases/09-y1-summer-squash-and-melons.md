@@ -73,7 +73,7 @@ Done when: Clint has the can, or you decide to wait for sprinklers.
 You know the **Preserves Jar** from Farming level 4.
 
 1. Put a chest on the free ground right of the house, away from the shipping bin.
-2. Craft jars from **25 Wood**, **20 Stone** and **4 Coal** each. Start with two and add more as you find coal.
+2. Craft jars from **50 Wood**, **40 Stone** and **8 Coal** each. Start with two and add more as you find coal.
 3. Set them around the chest so that they touch it or each other.
 4. Until the squash is ripe, drop spare **Cucumbers** and **Grapes** into the chest.
 

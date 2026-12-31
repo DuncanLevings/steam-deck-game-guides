@@ -10,7 +10,7 @@ This covers Spring 18 to 21. You only visit and say hello. Some people and scene
 
 ::area[Spring 18 to 20: the visits]{ends="you sleep on Spring 20"}
 
-:::step{#06-y1-spring-villages-ridgeside kind=unlock priority=required est=20m at="A sunny day, 6:00 to 19:00" learn="hb:13-regions#ridgeside-village" verify="The way there was read from the map files, not walked. To be confirmed while playing"}
+:::step{#06-y1-spring-villages-ridgeside kind=unlock priority=required est=20m at="A sunny day, 6:00 to 19:00" learn="hb:13-regions#ridgeside-village"}
 ### Ride up to Ridgeside Village
 1. Water your plants, then go to the **bus stop** on a **sunny** day.
 2. Walk out at the **north** edge and take the cable car up.
@@ -22,7 +22,7 @@ Two villagers only arrive some weeks after this scene, and two more in about fou
 Done when: you have seen the opening scene.
 :::
 
-:::step{#06-y1-spring-villages-sunberry kind=unlock priority=required est=15m at="Any day" learn="hb:13-regions#sunberry-village" verify="The way there was read from the map files, not walked. To be confirmed while playing"}
+:::step{#06-y1-spring-villages-sunberry kind=unlock priority=required est=15m at="Any day" learn="hb:13-regions#sunberry-village"}
 ### Walk to Sunberry Village
 1. Leave town in the **south-east**, east of the path to the beach.
 2. Follow the road **west** into the village.
@@ -32,7 +32,7 @@ Done when: you have seen the opening scene.
 Done when: you have walked through the village.
 :::
 
-:::step{#06-y1-spring-villages-east-scarp kind=unlock priority=required est=15m at="Any day" learn="hb:13-regions#east-scarp" verify="The way there was read from the map files, not walked. To be confirmed while playing"}
+:::step{#06-y1-spring-villages-east-scarp kind=unlock priority=required est=15m at="Any day" learn="hb:13-regions#east-scarp"}
 ### Cross the bridge to East Scarp
 1. Leave town at the **east** edge, south of JojaMart.
 2. Cross the bridge and follow the road into the village.
@@ -43,7 +43,7 @@ Did you plant the **four melon seeds** from their letter? They need nine days, s
 Done when: you have been inside the inn.
 :::
 
-:::step{#06-y1-spring-villages-vineyard kind=unlock priority=recommended est=8m at="On a beach day" learn="hb:13-regions#blue-moon-vineyard" ifSkipped="You meet its owner later in town" verify="The way there was read from the map files, not walked. To be confirmed while playing"}
+:::step{#06-y1-spring-villages-vineyard kind=unlock priority=recommended est=8m at="On a beach day" learn="hb:13-regions#blue-moon-vineyard" ifSkipped="You meet its owner later in town"}
 ### See the Blue Moon Vineyard
 1. Go to the **beach** and walk out at its **west** edge, near the top.
 2. Talk to **Sophia** if she is outside.
@@ -62,14 +62,14 @@ Done when: Pam has the Parsnip.
 
 ::area[The farm]{ends="you sleep on Spring 21"}
 
-:::step{#06-y1-spring-villages-bush kind=prep priority=required est=5m at="By Spring 20" learn="hb:05-money-crops#summer-crops" verify="The bush's own text says 14 days and its data says 12. To be confirmed while playing"}
+:::step{#06-y1-spring-villages-bush kind=prep priority=required est=5m at="By Spring 20" learn="hb:05-money-crops#summer-crops"}
 ### Plant one Blueberry Sapling
 A bundle in summer wants a Blueberry. Here it grows on a bush that you buy once.
 
 1. Buy **one Blueberry Sapling** from Pierre for about **600g**.
 2. Plant it **outside** the 9 × 9 plot, close to the house. It stays there for good, so keep it off the ground of the big fields.
 
-Planted by Spring 20 it can carry berries in the first week of summer.
+It needs **12 days**. Planted by Spring 20, it carries berries in the first week of summer.
 
 Done when: the sapling is in the ground.
 :::
