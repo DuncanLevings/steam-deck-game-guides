@@ -305,7 +305,7 @@ All four need Gracia's Mirror first. Enemy health grows 10% a minute in each. [d
 ## Unconfirmed
 
 - **U1**: whether Randomazzo counts toward Eudaimonia M. The list as read leaves it out; the achievement condition is empty.
-- **U2**: whether Cappella Magna sends early Reapers. Seinanities says 5, 10 and 15 minutes, but the wave table has none and the wiki names only the Maddener.
+- **U2, settled 2026-12-30**: with the Yellow Sign and before The Ender is beaten, map events bring the Maddener at 0:10, Drowner at 5:00, Stalker at 10:00 and Trickster at 15:00 [wiki: Cappella Magna]. Rosaries kill them [G01].
 - **U3**: item positions in Whiteout, Space 54 and Mazerella, and exact distances in Gallo Tower and Cappella Magna.
 - **U4**: whether the Forbidden Scrolls are strictly required for `forbiddenbox`. The wiki also describes opening the spell menu by clicking a Yellow Sign icon seven times. Not tested on this build.
 - **U5**: every secret-character method above rests on the wiki alone.

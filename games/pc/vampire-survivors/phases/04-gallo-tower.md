@@ -80,7 +80,7 @@ If one is missing, don't farm it. Break every light source you pass in later run
 Done when: all three are ticked in Unlocks.
 :::
 
-:::step{#04-gallo-tower-peachone kind=unlock priority=required est=20m at="One more run, any stage" learn="hb:02-weapons-and-evolutions" achievement="get-peachone-to-level7,get-pentagram-to-level7,evolve-santa-water,evolve-king-bible" collects="char-camillo"}
+:::step{#04-gallo-tower-peachone kind=unlock priority=required est=20m at="One more run, any stage" learn="hb:02-weapons-and-evolutions" achievement="get-peachone-to-level7,get-pentagram-to-level7,evolve-santa-water,evolve-king-bible" collects="char-cristina,char-camillo"}
 ### Level the last early weapons
 Use **Poe** in the Dairy Plant or the Mad Forest. Two runs are fine:
 

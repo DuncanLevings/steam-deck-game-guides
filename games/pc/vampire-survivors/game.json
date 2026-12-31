@@ -5,8 +5,8 @@
   "series": "vampire-survivors",
   "platform": "pc",
   "edition": "Steam 1.17 (build 27500607), all 8 DLC released by December 2026",
-  "status": "draft",
-  "writtenThrough": "15-contra-force",
+  "status": "complete",
+  "writtenThrough": "110-the-end",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam on SteamOS (Windows version through Proton)",
@@ -139,7 +139,104 @@
     "12-polus-crew",
     "13-neo-galuga",
     "14-hectic-highway",
-    "15-contra-force"
+    "15-contra-force",
+    "16-hyper-hunt",
+    "17-gallo-tower-return",
+    "18-moongolow",
+    "19-cappella-magna",
+    "20-bones-and-bosses",
+    "21-rings-and-reaper",
+    "22-taking-stock",
+    "23-arcana-runs-1",
+    "24-arcana-runs-2",
+    "25-arcana-runs-3",
+    "26-long-runs-1",
+    "27-long-runs-2",
+    "27b-long-runs-3",
+    "28-garlic-paradise",
+    "29-light-and-dark",
+    "30-ice-age",
+    "30b-moonspell-list",
+    "31-foscari-adventure",
+    "32-meeting-adventure",
+    "33-guns-adventure",
+    "34-eudaimonia",
+    "35-whiteout",
+    "36-the-lycaeum",
+    "37-bat-dragons",
+    "38-westwoods",
+    "39-laborratory",
+    "40-the-coop",
+    "41-biggus-discus",
+    "42-emerald-disk",
+    "43-bonnie-and-formina",
+    "44-diva-and-ameya",
+    "45-siugnas-and-inverse",
+    "46-ante-chamber",
+    "47-red-moon-manor",
+    "48-lords-of-the-manor",
+    "49-bloodmoon-adventure-1",
+    "50-bloodmoon-adventure-2",
+    "51-castle-gates",
+    "52-hunters-and-swarms",
+    "53-family-line",
+    "54-four-spells",
+    "55-road-to-the-top",
+    "56-throne-room",
+    "57-castle-below",
+    "58-light-and-shadow",
+    "59-great-crowds",
+    "60-old-arms",
+    "61-full-armoury",
+    "62-castle-stocktake",
+    "63-castle-adventure-1",
+    "64-castle-adventure-2",
+    "65-castle-adventure-3",
+    "66-castle-adventure-4",
+    "67-inverse-forest",
+    "68-inverse-library",
+    "69-space-54",
+    "70-inverse-dairy",
+    "71-inverse-tower",
+    "72-room-1665",
+    "73-darkanas-1",
+    "74-darkanas-2",
+    "75-treasury",
+    "76-darkanas-3",
+    "77-last-entries",
+    "78-the-queen",
+    "79-hundred-thousand-1",
+    "80-hundred-thousand-2",
+    "81-open-counters",
+    "82-first-fortune",
+    "84-books-and-cats",
+    "85-old-forest-new-faces",
+    "86-bones-flowers-water",
+    "87-heaven-moon-edge",
+    "88-wrong-way-round",
+    "89-stairs-and-pianos",
+    "90-rooms-of-the-castle",
+    "91-four-more-rooms",
+    "92-gears-and-water",
+    "93-light-flame-friends",
+    "94-coat-and-nightmare",
+    "95-the-count-and-death",
+    "96-the-count-and-the-wolf",
+    "96b-the-last-secret",
+    "97-hard-clears-1",
+    "98-hard-clears-2",
+    "99-hard-clears-3",
+    "100-hard-clears-4",
+    "101-hard-clears-5",
+    "102-hard-clears-6",
+    "103-hard-clears-7",
+    "104-hard-clears-8",
+    "105-hard-clears-9",
+    "106-hard-clears-10",
+    "107-hard-clears-11",
+    "108-every-entry",
+    "109-every-powerup",
+    "110-the-end"
   ],
   "handbook": [
     "01-runs-and-stats",
@@ -147,8 +244,15 @@
     "03-chests-and-levels",
     "04-powerups-and-gold",
     "05-relics-and-pickups",
+    "09-stage-settings",
+    "09-arcanas",
+    "11-inverse-and-darkanas",
     "07-dlc-weapons",
+    "12-later-dlc-weapons",
+    "13-castlevania",
     "08-adventures",
+    "14-builds",
+    "10-secrets",
     "06-mods"
   ],
   "databases": [
@@ -291,6 +395,123 @@
         {
           "key": "unlock",
           "label": "How to open",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "arcanas",
+      "title": "Arcanas",
+      "file": "data/arcanas.json",
+      "summaryFields": [
+        "number",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "weapons"
+      ],
+      "fields": [
+        {
+          "key": "number",
+          "label": "Number",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Base weapons on its list",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "How to open",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "relics",
+      "title": "Relics",
+      "file": "data/relics.json",
+      "summaryFields": [
+        "does"
+      ],
+      "searchFields": [
+        "name",
+        "does",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "does",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "darkanas",
+      "title": "Darkanas",
+      "file": "data/darkanas.json",
+      "summaryFields": [
+        "number",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "unlock"
+      ],
+      "fields": [
+        {
+          "key": "number",
+          "label": "Number",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "How to open",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "secrets",
+      "title": "Secrets",
+      "file": "data/secrets.json",
+      "summaryFields": [
+        "reward"
+      ],
+      "searchFields": [
+        "name",
+        "reward",
+        "how"
+      ],
+      "fields": [
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "How",
           "kind": "text"
         }
       ]

@@ -24,6 +24,12 @@ Relics are found once and stay with you for good. They open new parts of the gam
 | Ars Gouda | The list of enemies you've defeated |
 | Randomazzo | Arcanas: strong rules you choose for a run |
 | Sorceress' Tears | Hurry: the clock runs twice as fast |
+| Magic Banger | Choose the music |
+| Glass Vizard | The Merchant visits more stages |
+| Yellow Sign | Rings and Metaglios, and marked chests |
+| Great Gospel | Limit Break |
+| Forbidden Scrolls | The Secrets menu |
+| Atlas Gate | Three more adventures |
 
 If you die after picking up a relic, you still own it.
 
@@ -34,6 +40,23 @@ A coffin holds a new character. When you come close, a **ring of enemies** appea
 - Go with at least two weapons at level 5 or 6.
 - You can walk away and come back stronger.
 - A Pentagram can clear most of the ring at once.
+
+## Rings and Metaglios
+
+Once you own the **Yellow Sign**, four new passives lie on most stages, usually one in each direction:
+
+| Item | Where | For |
+|---|---|---|
+| Silver Ring | North | Clock Lancet |
+| Gold Ring | South | Clock Lancet |
+| Metaglio Left | West | Laurel |
+| Metaglio Right | East | Laurel |
+
+- Each has a **guard** with 30,000 health that drops a Golden Egg.
+- They never come up in level-ups until you've picked them up. Then they rise to level **9**.
+- They don't need a free passive slot.
+- **Clock Lancet 7 + both rings at 9** become the **Infinite Corridor**.
+- **Laurel 7 + both Metaglios at 9** become the **Crimson Shroud**.
 
 ## Pickups
 

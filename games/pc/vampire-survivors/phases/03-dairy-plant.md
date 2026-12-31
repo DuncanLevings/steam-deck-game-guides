@@ -70,7 +70,7 @@ Done when: **Gallo Tower** is open, you have survived 20 minutes, and you have u
 Done when: the timer has passed 15:00.
 :::
 
-:::step{#03-dairy-plant-weapon-levels kind=unlock priority=required est=17m at="In your next runs" learn="hb:02-weapons-and-evolutions" achievement="get-fire-wand-to-level4,get-lightning-ring-to-level4,get-runetracer-to-level7,evolve-garlic"}
+:::step{#03-dairy-plant-weapon-levels kind=unlock priority=required est=17m at="In your next runs" learn="hb:02-weapons-and-evolutions" achievement="get-fire-wand-to-level4,get-lightning-ring-to-level4,get-runetracer-to-level7,evolve-garlic" collects="char-ciro,char-porta"}
 ### Level four weapons in one or two runs
 Take these as soon as they're offered. Two fit easily into one run:
 

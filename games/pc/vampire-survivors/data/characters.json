@@ -146,6 +146,46 @@
    "unlock": "Find and open the coffin in the Gallo Tower."
   },
   {
+   "id": "assunta",
+   "name": "Zi'Assunta Belpaese",
+   "firstSeen": "19-cappella-magna",
+   "weapon": "Vento Sacro",
+   "bonus": "+0.5% might, speed, duration and area every level. Starts with +10% curse.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Find and open the coffin in the Cappella Magna."
+  },
+  {
+   "id": "mortaccio",
+   "name": "Mortaccio",
+   "firstSeen": "20-bones-and-bosses",
+   "weapon": "Bone",
+   "bonus": "+1 projectile every 20 levels, up to +3.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat a total of 3000 Skeletons."
+  },
+  {
+   "id": "pino",
+   "name": "Gallo Valletto",
+   "firstSeen": "21-rings-and-reaper",
+   "weapon": "[Clock Lancet](db:weapons/lancet)",
+   "bonus": "Starts with an extra level. +10% growth every 5 levels, up to +50%.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain the Infinite Corridor."
+  },
+  {
+   "id": "febbra",
+   "name": "Divano Thelma",
+   "firstSeen": "21-rings-and-reaper",
+   "weapon": "[Laurel](db:weapons/laurel)",
+   "bonus": "Starts with an extra level. +1 armor every 5 levels, up to +5.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain the Crimson Shroud."
+  },
+  {
    "id": "miang",
    "name": "Miang Moonspell",
    "firstSeen": "05-mt-moonspell",
@@ -504,6 +544,1656 @@
    "health": 100,
    "price": 10000,
    "unlock": "Obtain Atmo-Torpedo."
+  },
+  {
+   "id": "eme-cats",
+   "name": "Lolo, Hiss, Meow and Purr",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "None",
+   "bonus": "Hides a cat weapon.",
+   "health": 50,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "eme-kina",
+   "name": "Kina",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "None",
+   "bonus": "Starts with two sword techs.",
+   "health": 110,
+   "price": 1000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "eme-imakoo",
+   "name": "Imakoo",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "None",
+   "bonus": "Starts with two axe techs.",
+   "health": 120,
+   "price": 1000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "eme-demon",
+   "name": "Malevolent Door Spirit",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "None",
+   "bonus": "Slow, with much more curse.",
+   "health": 177,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "exdash",
+   "name": "Exdash Exiviiq",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "[Ebony Wings](db:weapons/silf2)",
+   "bonus": "Twice the luck.",
+   "health": 77,
+   "price": 777,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "panini",
+   "name": "Toastie",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "[Peachone](db:weapons/silf)",
+   "bonus": "Starts with 1 health and twice the luck.",
+   "health": 1,
+   "price": 777,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "smith",
+   "name": "Smith IV",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "Vandalier",
+   "bonus": "Seven stats grow a little every level.",
+   "health": 7,
+   "price": 7777,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "arengijus",
+   "name": "Random",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "None",
+   "bonus": "Everything is random.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "neo",
+   "name": "Boon Marrabbio",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "Thousand Edge",
+   "bonus": "Shoots backwards.",
+   "health": 120,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "avatar",
+   "name": "Avatar Infernas",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "Flames of Misspell",
+   "bonus": "Starts with Heart of Fire. Gets faster and stronger every level, and so does curse.",
+   "health": 160,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "graziella",
+   "name": "Minnah Mannarah",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "Bloody Tear",
+   "bonus": "Her stats swing back and forth each minute.",
+   "health": 150,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "veranda",
+   "name": "Leda",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "Holy Wand",
+   "bonus": "+5 armor, +100% damage, slow.",
+   "health": 100,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "pavone",
+   "name": "Cosmo Pavone",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "None",
+   "bonus": "+1 recovery and +1% luck every level, a revival every 100. Two hidden birds.",
+   "health": 20,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "peppino",
+   "name": "Peppino",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "Soul Eater",
+   "bonus": "+2 armor, very slow.",
+   "health": 120,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "pantalone",
+   "name": "Big Trouser",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "[Candybox](db:weapons/candybox)",
+   "bonus": "+1% greed every level.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "fino",
+   "name": "missingN",
+   "firstSeen": "87-heaven-moon-edge",
+   "weapon": "None",
+   "bonus": "+1 projectile.",
+   "health": 1,
+   "price": 66666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "boros",
+   "name": "Gains Boros",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "Heaven Sword",
+   "bonus": "+2% growth every level.",
+   "health": 100,
+   "price": 666,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "dragogion",
+   "name": "Gyorunton",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "[Bracelet](db:weapons/triasso1)",
+   "bonus": "+1% curse every level. Any chest can evolve weapons.",
+   "health": 300,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "ex-sefirotto",
+   "name": "Trio Invictus",
+   "firstSeen": "88-wrong-way-round",
+   "weapon": "Vergamena",
+   "bonus": "Three characters in one.",
+   "health": 120,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "batsbatsbats",
+   "name": "Bats Bats Bats",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "Mazo Familiar",
+   "bonus": "+80 max health, +80% move speed, +2 revivals.",
+   "health": 180,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "rose",
+   "name": "Rose De Infernas",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "Fuwalafuwaloo",
+   "bonus": "+100 enemies on screen, almost no damage at first.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "torino",
+   "name": "Torino",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "None",
+   "bonus": "Changes shape at levels 16 and 36.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "scorej",
+   "name": "Scorej-Oni",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "None",
+   "bonus": "A hidden Lightning Ring every 8 levels, up to 6.",
+   "health": 108,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "gyoruntin",
+   "name": "Gyoruntin",
+   "firstSeen": "88-wrong-way-round",
+   "weapon": "NO FUTURE",
+   "bonus": "Walks through walls. +1% curse every level.",
+   "health": 130,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "ex-giocare",
+   "name": "Secretino",
+   "firstSeen": "88-wrong-way-round",
+   "weapon": "Kyra-Stones",
+   "bonus": "Plays with Survarots.",
+   "health": 100,
+   "price": 50000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "ex-baronhusker",
+   "name": "Husker",
+   "firstSeen": "88-wrong-way-round",
+   "weapon": "None",
+   "bonus": "Hidden Ebony Wings that eat corn. Food doesn't heal him.",
+   "health": 120,
+   "price": 500,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "spacedudette",
+   "name": "Space Dette",
+   "firstSeen": "88-wrong-way-round",
+   "weapon": "Photonstorm",
+   "bonus": "+40% move speed.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-mariab",
+   "name": "Young Maria Renard",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "Familiar Forge",
+   "bonus": "Can't be hurt, but vanishes at the time limit.",
+   "health": 100,
+   "price": 9000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-familiars",
+   "name": "Familiar",
+   "firstSeen": "93-light-flame-friends",
+   "weapon": "Refectio",
+   "bonus": "+20% move speed.",
+   "health": 100,
+   "price": 100,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-innocent-devils",
+   "name": "Innocent Devil",
+   "firstSeen": "93-light-flame-friends",
+   "weapon": "Svarog Statue",
+   "bonus": "+20% move speed.",
+   "health": 100,
+   "price": 100,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-cornell-bcm",
+   "name": "Blue Crescent Moon Cornell",
+   "firstSeen": "96-the-count-and-the-wolf",
+   "weapon": "Trinum Custodem",
+   "bonus": "+1% damage every level, +3 projectiles.",
+   "health": 200,
+   "price": 9000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-ferryman",
+   "name": "Ferryman",
+   "firstSeen": "92-gears-and-water",
+   "weapon": "None",
+   "bonus": "Flies. A flood strikes the lower half of the screen.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-librarian",
+   "name": "Librarian",
+   "firstSeen": "84-books-and-cats",
+   "weapon": "Rapidus Fio",
+   "bonus": "+2% move speed every level. 100 rerolls, skips and banishes, ten times the greed.",
+   "health": 100,
+   "price": 65536,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-hammer",
+   "name": "Hammer",
+   "firstSeen": "94-coat-and-nightmare",
+   "weapon": "The RPG",
+   "bonus": "+1 projectile.",
+   "health": 100,
+   "price": 9000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-wind",
+   "name": "Wind",
+   "firstSeen": "93-light-flame-friends",
+   "weapon": "Aura Blast",
+   "bonus": "+1 recovery, +20% move speed.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-hugh",
+   "name": "Hugh Baldwin",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "Valmanway",
+   "bonus": "+20 max health, +1 armor, +40% move speed.",
+   "health": 120,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-morris",
+   "name": "Morris Baldwin",
+   "firstSeen": "87-heaven-moon-edge",
+   "weapon": "Kaiser Knuckle",
+   "bonus": "+100 max health, +2 armor, +20% damage.",
+   "health": 200,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-annette",
+   "name": "Annette",
+   "firstSeen": "92-gears-and-water",
+   "weapon": "Endo Gears",
+   "bonus": "+1 recovery, -10% cooldown.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-tera",
+   "name": "Tera",
+   "firstSeen": "96b-the-last-secret",
+   "weapon": "Grand Cross",
+   "bonus": "+20% luck.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-jonathan-and-charlotte",
+   "name": "Jonathan & Charlotte",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Javelin",
+   "bonus": "+30 max health, +20% damage.",
+   "health": 130,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-charlotte-and-jonathan",
+   "name": "Charlotte & Jonathan",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Raging Fire",
+   "bonus": "+20% move speed, +40% area, +40% duration.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-stella",
+   "name": "Stella Lecarde",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Pneuma Tempestas",
+   "bonus": "+1 armor, +20% move speed, +100% greed.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-loretta",
+   "name": "Loretta Lecarde",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Cocytus",
+   "bonus": "+1 armor, +20% move speed, +100% greed.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-brauner",
+   "name": "Brauner",
+   "firstSeen": "94-coat-and-nightmare",
+   "weapon": "Ebony Diabologue",
+   "bonus": "+1 armor, +20% move speed, +100% greed.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-soleil",
+   "name": "Soleil Belmont",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Jet Black Whip",
+   "bonus": "+20 max health, +1 armor, +1 revival.",
+   "health": 120,
+   "price": 1665,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-dario",
+   "name": "Dario Bossi",
+   "firstSeen": "88-wrong-way-round",
+   "weapon": "Dominus Anger",
+   "bonus": "+40% move speed, +40% duration.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-dmitri",
+   "name": "Dmitri Blinov",
+   "firstSeen": "93-light-flame-friends",
+   "weapon": "Dominus Hatred",
+   "bonus": "+40% move speed, +40% duration.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-celia",
+   "name": "Celia Fortner",
+   "firstSeen": "93-light-flame-friends",
+   "weapon": "Luminatio",
+   "bonus": "Finds a Karma Coin every 2 levels.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-graham",
+   "name": "Graham Jones",
+   "firstSeen": "94-coat-and-nightmare",
+   "weapon": "Vol Umbra",
+   "bonus": "+1 armor, +20% move speed, +100% greed.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-genya",
+   "name": "Alucard",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "Pocket Knife",
+   "bonus": "+100 max health, +2 armor, +50% move speed.",
+   "health": 200,
+   "price": 50000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-joachim",
+   "name": "Joachim",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Rune Sword",
+   "bonus": "+1 armor, +20% move speed, +100% greed.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-walter",
+   "name": "Walter",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Nitesco",
+   "bonus": "+50 max health, +2 armor, +20% move speed, +100% greed.",
+   "health": 150,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-carmilla",
+   "name": "Carmilla",
+   "firstSeen": "94-coat-and-nightmare",
+   "weapon": "None",
+   "bonus": "+100 max health, +1 armor, +80% move speed, +20% damage, +100% greed.",
+   "health": 200,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-cavetroll",
+   "name": "Cave Troll",
+   "firstSeen": "96b-the-last-secret",
+   "weapon": "Troll Bomb",
+   "bonus": "+20% move speed.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-fleaman",
+   "name": "Fleaman",
+   "firstSeen": "96b-the-last-secret",
+   "weapon": "None",
+   "bonus": "1 health, twice the speed, never gains levels.",
+   "health": 1,
+   "price": 500,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-axearmor",
+   "name": "Axe Armor",
+   "firstSeen": "91-four-more-rooms",
+   "weapon": "[Axe](db:weapons/axe)",
+   "bonus": "+10 max health, +10% move speed, +10% damage, +10% curse.",
+   "health": 110,
+   "price": 2000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-frozenshade",
+   "name": "Frozenshade",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Icebrand",
+   "bonus": "+2 armor, +20% move speed.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-sniper",
+   "name": "Amalaric Sniper",
+   "firstSeen": "91-four-more-rooms",
+   "weapon": "Arrow of Goth",
+   "bonus": "Flies. +1% luck every level.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-stoneskull",
+   "name": "Stone Skull",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "None",
+   "bonus": "+233 max health, +3 armor, +50% greed, +50% curse.",
+   "health": 333,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-swordruler",
+   "name": "Sword Ruler",
+   "firstSeen": "93-light-flame-friends",
+   "weapon": "Sword Brothers",
+   "bonus": "A living sword fights for him.",
+   "health": 200,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-persephone",
+   "name": "Persephone",
+   "firstSeen": "87-heaven-moon-edge",
+   "weapon": "Summon Spirit Tornado",
+   "bonus": "+20% move speed.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-keremet",
+   "name": "Keremet",
+   "firstSeen": "90-rooms-of-the-castle",
+   "weapon": "Keremet Morbus",
+   "bonus": "+20 armor, and more every 20 levels.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-astarte",
+   "name": "Astarte",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "None",
+   "bonus": "+20 max health, +1 recovery, +20% move speed, +50% greed.",
+   "health": 120,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-drolta",
+   "name": "Drolta",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "Anura",
+   "bonus": "+70% duration.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-actrise",
+   "name": "Actrise",
+   "firstSeen": "89-stairs-and-pianos",
+   "weapon": "Gemma Torpor",
+   "bonus": "+20 max health, +20% move speed, +20% duration, +1 projectile, +50% greed.",
+   "health": 120,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-watermagician",
+   "name": "Atlantis Shrine Wizard",
+   "firstSeen": "86-bones-flowers-water",
+   "weapon": "Hydro Storm",
+   "bonus": "+40% move speed, +40% duration.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-succubus",
+   "name": "Succubus",
+   "firstSeen": "94-coat-and-nightmare",
+   "weapon": "Nightmare",
+   "bonus": "+80% move speed, -10% cooldown, +100% greed.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-fake-trio",
+   "name": "Fake Trio",
+   "firstSeen": "96-the-count-and-the-wolf",
+   "weapon": "[Bone](db:weapons/bone)",
+   "bonus": "+20% move speed.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-slogra-and-gaibon",
+   "name": "Slogra and Gaibon",
+   "firstSeen": "96b-the-last-secret",
+   "weapon": "Trident",
+   "bonus": "+100 max health, +1 armor, +30% damage.",
+   "health": 200,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-zephyr",
+   "name": "Zephyr",
+   "firstSeen": "96b-the-last-secret",
+   "weapon": "[Knife](db:weapons/knife)",
+   "bonus": "+50% move speed, +20% projectile speed, +2 projectiles.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-jiangshi",
+   "name": "Jiangshi",
+   "firstSeen": "85-old-forest-new-faces",
+   "weapon": "Soul Steal",
+   "bonus": "-53 max health, +1 recovery, +10% move speed, +100% greed.",
+   "health": 47,
+   "price": 10000,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-blackmore",
+   "name": "Blackmore",
+   "firstSeen": "91-four-more-rooms",
+   "weapon": "Summon Spirit",
+   "bonus": "+40% move speed, +40% duration, +100% greed.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-olrox",
+   "name": "Count Olrox",
+   "firstSeen": "87-heaven-moon-edge",
+   "weapon": "Dark Rift",
+   "bonus": "+50 max health, +1 armor, +20% move speed, +20% damage, +20% duration.",
+   "health": 150,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-malphas",
+   "name": "Malphas",
+   "firstSeen": "91-four-more-rooms",
+   "weapon": "None",
+   "bonus": "Flies.",
+   "health": 100,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-death",
+   "name": "Death",
+   "firstSeen": "92-gears-and-water",
+   "weapon": "Death Spiral",
+   "bonus": "Twice the speed, +155 max health, +20% damage.",
+   "health": 255,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-galamoth",
+   "name": "Galamoth",
+   "firstSeen": "91-four-more-rooms",
+   "weapon": "Tenebris Tonitrus",
+   "bonus": "+156 max health, +2 armor, +100% damage, +100% greed, +1 revival.",
+   "health": 256,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-elizabeth-mega",
+   "name": "Megalo Elizabeth Bartley",
+   "firstSeen": "94-coat-and-nightmare",
+   "weapon": "Belnades Spellbook",
+   "bonus": "+300 max health, +2 armor, +50% move speed, +250% damage, -20% cooldown.",
+   "health": 400,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-olrox-mega",
+   "name": "Megalo Olrox",
+   "firstSeen": "95-the-count-and-death",
+   "weapon": "Dark Rift",
+   "bonus": "+300 max health, +2 armor, +50% move speed, +250% damage, +20% duration.",
+   "health": 400,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-death-mega",
+   "name": "Megalo Death",
+   "firstSeen": "95-the-count-and-death",
+   "weapon": "Death Spiral",
+   "bonus": "+300 max health, +2 armor, +100% move speed, +250% damage, -20% cooldown.",
+   "health": 400,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-dracula-mega",
+   "name": "Megalo Dracula",
+   "firstSeen": "96-the-count-and-the-wolf",
+   "weapon": "Wine Glass",
+   "bonus": "+566 max health, +2 armor, +50% move speed, +250% damage, -20% cooldown.",
+   "health": 666,
+   "price": 16650,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "tp-chaos",
+   "name": "Chaos",
+   "firstSeen": "96b-the-last-secret",
+   "weapon": "Infinite Corridor",
+   "bonus": "More than two million health. 65,536 rerolls, skips and banishes.",
+   "health": 2097152,
+   "price": 1048576,
+   "unlock": "Not recorded"
+  },
+  {
+   "id": "cavallo",
+   "name": "Yatta Cavallo",
+   "firstSeen": "27-long-runs-2",
+   "weapon": "[Cherry Bomb](db:weapons/cherry)",
+   "bonus": "+1 projectile every 20 levels, up to +3.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat a total of 3000 Lion Heads."
+  },
+  {
+   "id": "maria",
+   "name": "Bianca Ramba",
+   "firstSeen": "27-long-runs-2",
+   "weapon": "[Carréllo](db:weapons/cart2)",
+   "bonus": "+1 projectile every 20 levels, up to +3.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat a total of 3000 Milk Elementals."
+  },
+  {
+   "id": "tatanka",
+   "name": "O'Sole Meeo",
+   "firstSeen": "27b-long-runs-3",
+   "weapon": "[Celestial Dusting](db:weapons/flower)",
+   "bonus": "+1 projectile every 20 levels, up to +3.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat a total of 3000 Dragon Shrimps."
+  },
+  {
+   "id": "ambrogio",
+   "name": "Sir Ambrojoe",
+   "firstSeen": "27b-long-runs-3",
+   "weapon": "[La Robba](db:weapons/robba)",
+   "bonus": "Starts with +10 projectiles, which wear off as he levels. Later +1 every 20 levels.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat a total of 6000 Stage Killers."
+  },
+  {
+   "id": "megamiang",
+   "name": "Megalo Miang Moonspell",
+   "firstSeen": "26-long-runs-1",
+   "weapon": "None shown",
+   "bonus": "108 banishes. Her max health always equals her current health, so healing raises it and hits lower it.",
+   "health": 120,
+   "price": 50000,
+   "unlock": "As Miang, hold the Pearl Magatama and evolve Festive Winds (max Torrona's Box)."
+  },
+  {
+   "id": "shemoonita",
+   "name": "She-Moon Eeta",
+   "firstSeen": "35-whiteout",
+   "weapon": "[Glass Fandango](db:weapons/icelance)",
+   "bonus": "+2 armor, +20% move speed. Freezes all enemies for 10 seconds when her health gets very low.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Survive 20 minutes in Whiteout."
+  },
+  {
+   "id": "ex-paracoolio",
+   "name": "Para Coolio",
+   "firstSeen": "36-the-lycaeum",
+   "weapon": "[Penshin Fatcha](db:weapons/ex-penshin)",
+   "bonus": "None shown",
+   "health": 100,
+   "price": 153,
+   "unlock": "Survive 20 minutes in The Lycaeum."
+  },
+  {
+   "id": "ex-bigtroubler",
+   "name": "Big Troubler",
+   "firstSeen": "37-bat-dragons",
+   "weapon": "[Unearthly Bolt](db:weapons/ex-flik1)",
+   "bonus": "+20% move speed, +30% greed. Each coin he picks up fires his weapon, and coins take damage in place of health.",
+   "health": 100,
+   "price": 50000,
+   "unlock": "Evolve Unearthly Bolt."
+  },
+  {
+   "id": "ex-chulareh",
+   "name": "Chula-Reh",
+   "firstSeen": "38-westwoods",
+   "weapon": "[Magi-Stone](db:weapons/ex-magistone1)",
+   "bonus": "Rolls a die every 30 seconds. 2 to 5 adds Luck, 6 gives +777% Luck for 30 seconds, 1 makes enemies tougher.",
+   "health": 100,
+   "price": 777,
+   "unlock": "Survive 20 minutes in Westwoods."
+  },
+  {
+   "id": "santa",
+   "name": "Santa Ladonna",
+   "firstSeen": "39-laborratory",
+   "weapon": "[Santa Javelin](db:weapons/santajavelin)",
+   "bonus": "+2 armor, +30% luck. Attacks very fast for three levels. Uses a Rosary when her health gets very low.",
+   "health": 100,
+   "price": 666,
+   "unlock": "Survive 20 minutes in Laborratory."
+  },
+  {
+   "id": "yolo",
+   "name": "Gazebo",
+   "firstSeen": "40-the-coop",
+   "weapon": "[Gaze of Gaea](db:weapons/ex-gaea1)",
+   "bonus": "+50% move speed. Healing 30 more than needed raises a random stat.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Survive 20 minutes in The Coop."
+  },
+  {
+   "id": "amberborne",
+   "name": "Amberborne",
+   "firstSeen": "41-biggus-discus",
+   "weapon": "[Mart-Hello](db:weapons/ex-hammer1)",
+   "bonus": "+2 armor, +50% move speed, +20 skips. Slides and bounces off everything. Being unhurtable can start again by luck.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Survive 20 minutes in Biggus Discus."
+  },
+  {
+   "id": "cannone",
+   "name": "Cannone Ladonna",
+   "firstSeen": "41-biggus-discus",
+   "weapon": "[Garneton](db:weapons/ex-cannon1)",
+   "bonus": "+40 health, +10% might, move speed, duration and curse. Stores explosions while unhurtable and sets them off each minute.",
+   "health": 140,
+   "price": 5000,
+   "unlock": "Evolve Garneton."
+  },
+  {
+   "id": "eme-rapierdual",
+   "name": "Tsunanori Mido",
+   "firstSeen": "42-emerald-disk",
+   "weapon": "[Fleuret](db:weapons/eme-rapier1), [Splashers](db:weapons/eme-dual1)",
+   "bonus": "+20% move speed, projectile speed and duration. A puppet joins him every 20 levels, up to 4.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Open Tsunanori Mido's coffin."
+  },
+  {
+   "id": "eme-pupall",
+   "name": "Kugutsu",
+   "firstSeen": "42-emerald-disk",
+   "weapon": "[Twin Dragon](db:weapons/eme-katana1)",
+   "bonus": "One extra revival. +5% experience for every tech learned.",
+   "health": 120,
+   "price": 25000,
+   "unlock": "Defeat Divine Wood Spirit, with Inverse on."
+  },
+  {
+   "id": "eme-exspear",
+   "name": "Lita Caryx",
+   "firstSeen": "42-emerald-disk",
+   "weapon": "[Glaive](db:weapons/eme-spear1)",
+   "bonus": "+100% move speed and +1 projectile.",
+   "health": 100,
+   "price": 25000,
+   "unlock": "Play Tsunanori Mido, defeat Earth Dragon, with Inverse on."
+  },
+  {
+   "id": "eme-punchkick",
+   "name": "Bonnie Blair",
+   "firstSeen": "42-emerald-disk",
+   "weapon": "[Punch](db:weapons/eme-punch1), [Kick](db:weapons/eme-kick1)",
+   "bonus": "More health, +20% move speed, and a little more damage with every tech used. Formina fights beside her.",
+   "health": 140,
+   "price": 5000,
+   "unlock": "Obtain Pursuant Blades."
+  },
+  {
+   "id": "eme-cannongun",
+   "name": "Formina Franklyn",
+   "firstSeen": "43-bonnie-and-formina",
+   "weapon": "[Saber Machine Gun](db:weapons/eme-cannon1), [Eagle Gun](db:weapons/eme-pistol1)",
+   "bonus": "+1 armor, +20% move speed, and a little more duration with every tech used. Bonnie fights beside her.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain Triangle Kick."
+  },
+  {
+   "id": "eme-exgreatsword",
+   "name": "Final Emperor",
+   "firstSeen": "43-bonnie-and-formina",
+   "weapon": "[Flamberge](db:weapons/eme-greatsword1)",
+   "bonus": "+50% damage and gold.",
+   "health": 100,
+   "price": 25000,
+   "unlock": "Play Bonnie Blair, defeat Malevolent Door Spirit (Final Emperor form), with Inverse on."
+  },
+  {
+   "id": "eme-mechkatana",
+   "name": "Diva No. 5",
+   "firstSeen": "43-bonnie-and-formina",
+   "weapon": "[Super Missile](db:weapons/eme-mech1), [Twin Dragon](db:weapons/eme-katana1)",
+   "bonus": "Several looks with different strengths. Virginia grows with every tech, Mover flies.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain Pendragon."
+  },
+  {
+   "id": "eme-magicall",
+   "name": "Ameya Aisling",
+   "firstSeen": "44-diva-and-ameya",
+   "weapon": "[Spirit Rings](db:weapons/eme-magic1)",
+   "bonus": "+5 rerolls, skips and banishes. Cats she finds raise a stat by 2%.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain Gekkabijin."
+  },
+  {
+   "id": "eme-exknife",
+   "name": "Macha Alter Ego",
+   "firstSeen": "44-diva-and-ameya",
+   "weapon": "[Khukuri](db:weapons/eme-knife1)",
+   "bonus": "Many more enemies appear. She also has hidden Rings of Calamity.",
+   "health": 100,
+   "price": 25000,
+   "unlock": "Play Ameya Aisling, defeat Iron Maiden, with Inverse on."
+  },
+  {
+   "id": "eme-swordbite",
+   "name": "Siugnas",
+   "firstSeen": "42-emerald-disk",
+   "weapon": "[Town Sword](db:weapons/eme-longsword1), [Sanguine Star](db:weapons/eme-blood1)",
+   "bonus": "+1 projectile and +20% move speed. Defeated enemies follow him, more of them with more health.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Open Siugnas's coffin."
+  },
+  {
+   "id": "eme-exaxe",
+   "name": "Dolores",
+   "firstSeen": "45-siugnas-and-inverse",
+   "weapon": "[Bullova](db:weapons/eme-axe1)",
+   "bonus": "One extra revival, +20% damage and luck.",
+   "health": 100,
+   "price": 25000,
+   "unlock": "Play Siugnas, defeat Specter of Iwanaga-hime, with Inverse on."
+  },
+  {
+   "id": "eme-mrs",
+   "name": "Mr. S",
+   "firstSeen": "45-siugnas-and-inverse",
+   "weapon": "[Intuition](db:weapons/eme-selector)",
+   "bonus": "+1 projectile every 20 levels, up to +4.",
+   "health": 100,
+   "price": 100000,
+   "unlock": "Play Diva No. 5, defeat Living Anguish, with Inverse on."
+  },
+  {
+   "id": "lem-jimbo",
+   "name": "Jimbo",
+   "firstSeen": "46-ante-chamber",
+   "weapon": "[Infernolatro](db:weapons/lem-inferno1)",
+   "bonus": "+20% move speed, duration and luck, +7 rerolls. Picks a bonus card at the start.",
+   "health": 120,
+   "price": 5000,
+   "unlock": "Open Jimbo's coffin."
+  },
+  {
+   "id": "lem-canio",
+   "name": "Canio",
+   "firstSeen": "46-ante-chamber",
+   "weapon": "[Fibonacci Spritz](db:weapons/lem-fibonacci1)",
+   "bonus": "-10% cooldown, +20% luck, +7 rerolls.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain NaneInferno."
+  },
+  {
+   "id": "lem-chicot",
+   "name": "Chicot",
+   "firstSeen": "46-ante-chamber",
+   "weapon": "[Gros Michel](db:weapons/lem-banana1)",
+   "bonus": "+20% move speed and luck. Bosses have half their health.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain Royal Flush."
+  },
+  {
+   "id": "lem-perkeo",
+   "name": "Perkeo",
+   "firstSeen": "46-ante-chamber",
+   "weapon": "[Celestial Booster](db:weapons/lem-planets1)",
+   "bonus": "+20% luck and room for 100 passives.",
+   "health": 120,
+   "price": 5000,
+   "unlock": "Obtain Cavendish."
+  },
+  {
+   "id": "malice",
+   "name": "Malice Bloodmoon",
+   "firstSeen": "47-red-moon-manor",
+   "weapon": "[Scarlet Needle](db:weapons/bmn000-scarlet1)",
+   "bonus": "+40% move speed and +50% gold.",
+   "health": 120,
+   "price": 1000,
+   "unlock": "Open Malice Bloodmoon's coffin."
+  },
+  {
+   "id": "namelessfool",
+   "name": "Nameless Fool",
+   "firstSeen": "47-red-moon-manor",
+   "weapon": "[Descent Into Misery](db:weapons/descent-misery)",
+   "bonus": "+20% move speed.",
+   "health": 100,
+   "price": 3000,
+   "unlock": "Descent Into Misery to level 9."
+  },
+  {
+   "id": "congregation",
+   "name": "Congregation",
+   "firstSeen": "47-red-moon-manor",
+   "weapon": "[Screams from the Void](db:weapons/bmn006-scream1)",
+   "bonus": "Almost three times the usual health.",
+   "health": 294,
+   "price": 5000,
+   "unlock": "Die 7 times in total as Nameless Fool."
+  },
+  {
+   "id": "calogero",
+   "name": "Calogero Bloodmoon",
+   "firstSeen": "47-red-moon-manor",
+   "weapon": "[Ashella](db:weapons/bmn004-axe1)",
+   "bonus": "+2 armor and +50% damage, but 20% slower.",
+   "health": 150,
+   "price": 3000,
+   "unlock": "Obtain the Scarlet Needle evolution."
+  },
+  {
+   "id": "ashtart",
+   "name": "Ashtart",
+   "firstSeen": "47-red-moon-manor",
+   "weapon": "[Incineration](db:weapons/bmn002-dust1)",
+   "bonus": "Skeletons join her every minute. An extra revival at low health. -20% damage.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain the Ashella evolution."
+  },
+  {
+   "id": "sargon",
+   "name": "Sargon",
+   "firstSeen": "47-red-moon-manor",
+   "weapon": "[FireFall](db:weapons/bmn010-fire1-fall), [FireBall](db:weapons/bmn011-fire2-ball), [FireWall](db:weapons/bmn012-fire3-wall)",
+   "bonus": "Starts with three weapons. Changes shape with FireStall and the Velvet Dodecahedron.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain the Incineration evolution."
+  },
+  {
+   "id": "megasargon",
+   "name": "Megalo Sargon",
+   "firstSeen": "48-lords-of-the-manor",
+   "weapon": "FireStall",
+   "bonus": "Can't be hurt. The run ends at the time limit.",
+   "health": -1,
+   "price": 100000,
+   "unlock": "As Sargon, obtain Velvet Dodecahedron + FireStall."
+  },
+  {
+   "id": "kujata",
+   "name": "In' Kujata",
+   "firstSeen": "48-lords-of-the-manor",
+   "weapon": "None",
+   "bonus": "No weapon, but a stomp that shakes the ground. Four times the usual health, +100% damage, 50% slower.",
+   "health": 400,
+   "price": 5000,
+   "unlock": "Break the Kujata statue with 108 Bocce or 108 Responsive Prayers."
+  },
+  {
+   "id": "namelesssaint",
+   "name": "Nameless Saint",
+   "firstSeen": "48-lords-of-the-manor",
+   "weapon": "108 Bocce, 108 Responsive Prayers and a healing item",
+   "bonus": "+20% luck.",
+   "health": 100,
+   "price": 3000,
+   "unlock": "Defeat Ashtart, Sargon, Congregation and Baal'Thasar in one run."
+  },
+  {
+   "id": "baalthasar",
+   "name": "Baal'Thasar",
+   "firstSeen": "48-lords-of-the-manor",
+   "weapon": "[Blacken Firmament](db:weapons/bmn008-blacken1)",
+   "bonus": "+30% damage and duration.",
+   "health": 166,
+   "price": 5000,
+   "unlock": "Defeat Baal'Thasar."
+  },
+  {
+   "id": "megabaalthasar",
+   "name": "Baal'Thamut",
+   "firstSeen": "48-lords-of-the-manor",
+   "weapon": "Damnation",
+   "bonus": "Can't be hurt. The run ends at the time limit.",
+   "health": -1,
+   "price": 100000,
+   "unlock": "As Baal'Thasar, obtain Velvet Dodecahedron + Damnation."
+  },
+  {
+   "id": "jamanjato",
+   "name": "Jaman Jato",
+   "firstSeen": "48-lords-of-the-manor",
+   "weapon": "[108 Responsive Prayers](db:weapons/prayers)",
+   "bonus": "+20% move speed. +1 projectile every 20 levels, up to +4.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat 6000 Jaman Jato (all four ordinary variants)."
+  },
+  {
+   "id": "tp-leon",
+   "name": "Leon Belmont",
+   "firstSeen": "51-castle-gates",
+   "weapon": "[Alchemy Whip](db:weapons/tp-alchemywhip1)",
+   "bonus": "A revival. Gets a hidden helper weapon at level 5, and grows stronger once Vampire Killer is equipped.",
+   "health": 120,
+   "price": 10,
+   "unlock": "Open Leon Belmont's coffin."
+  },
+  {
+   "id": "tp-sonia",
+   "name": "Sonia Belmont",
+   "firstSeen": "52-hunters-and-swarms",
+   "weapon": "[Sonic Whip](db:weapons/tp-sonicwhip1)",
+   "bonus": "Healing at full health makes her attack faster for a moment.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Collect 7 Heart Refresh."
+  },
+  {
+   "id": "tp-trevor",
+   "name": "Trevor Belmont",
+   "firstSeen": "51-castle-gates",
+   "weapon": "[Dragon Water Whip](db:weapons/tp-dragonwater1)",
+   "bonus": "Starts with the Arcana Beginning. +1 projectile every 10 levels, up to +3.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Play Leon Belmont, defeat Giant Medusa Head."
+  },
+  {
+   "id": "tp-christopher",
+   "name": "Christopher Belmont",
+   "firstSeen": "53-family-line",
+   "weapon": "[Jet Black Whip](db:weapons/tp-lemuria1)",
+   "bonus": "A revival. Greed can raise his might, area and armor.",
+   "health": 120,
+   "price": 500,
+   "unlock": "Obtain Alucard Swords."
+  },
+  {
+   "id": "tp-simon",
+   "name": "Simon Belmont",
+   "firstSeen": "53-family-line",
+   "weapon": "[Wind Whip](db:weapons/tp-windwhip1)",
+   "bonus": "A revival. Growth can raise his might, area and armor.",
+   "health": 120,
+   "price": 500,
+   "unlock": "Obtain Mormegil Tip."
+  },
+  {
+   "id": "tp-juste",
+   "name": "Juste Belmont",
+   "firstSeen": "53-family-line",
+   "weapon": "[Vibhuti Whip](db:weapons/tp-holywhip1)",
+   "bonus": "Spells he carries gain a level by themselves every 6 levels.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain Spirit Tornado Tip."
+  },
+  {
+   "id": "tp-richter",
+   "name": "Richter Belmont",
+   "firstSeen": "55-road-to-the-top",
+   "weapon": "[Platinum Whip](db:weapons/tp-platinumwhip1)",
+   "bonus": "Starts with the Arcana Divine Bloodline. The only one who can fight in the throne room.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain Sacred Beasts Tower Shield."
+  },
+  {
+   "id": "tp-julius",
+   "name": "Julius Belmont",
+   "firstSeen": "51-castle-gates",
+   "weapon": "[Vanitas Whip](db:weapons/tp-martialwhip1)",
+   "bonus": "180 health and a revival. Starts with the Arcana Heart of Fire. Low health raises his damage.",
+   "health": 180,
+   "price": 500,
+   "unlock": "Open Julius Belmont's coffin."
+  },
+  {
+   "id": "tp-grant",
+   "name": "Grant Danasty",
+   "firstSeen": "52-hunters-and-swarms",
+   "weapon": "[Curved Knife](db:weapons/tp-bwaka1)",
+   "bonus": "Fast. Being hit triggers all knives he carries.",
+   "health": 100,
+   "price": 200,
+   "unlock": "Obtain Hydrostormer Tip."
+  },
+  {
+   "id": "tp-quincy",
+   "name": "Quincy Morris",
+   "firstSeen": "56-throne-room",
+   "weapon": "[Shuriken](db:weapons/tp-shuriken1)",
+   "bonus": "Four revivals.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Cross Crasher Tip (needs Black Disk)."
+  },
+  {
+   "id": "tp-john",
+   "name": "John Morris",
+   "firstSeen": "54-four-spells",
+   "weapon": "[Iron Ball](db:weapons/tp-ironball1)",
+   "bonus": "Gets a Mirror of Truth every 5 levels, and an extra Arcana at level 10.",
+   "health": 130,
+   "price": 500,
+   "unlock": "Have collected Salamender + Cocytus + Pneuma Tempestas + Gemma Torpor (across runs)."
+  },
+  {
+   "id": "tp-jonathan",
+   "name": "Jonathan Morris",
+   "firstSeen": "54-four-spells",
+   "weapon": "[Javelin](db:weapons/tp-javelin1)",
+   "bonus": "Standing charge fires all thrown weapons at once.",
+   "health": 130,
+   "price": 500,
+   "unlock": "Obtain The RPG."
+  },
+  {
+   "id": "tp-maxim",
+   "name": "Maxim Kischine",
+   "firstSeen": "56-throne-room",
+   "weapon": "[Discus](db:weapons/tp-discus1)",
+   "bonus": "Very fast. Far more damage while he can't be hurt.",
+   "health": 140,
+   "price": 2000,
+   "unlock": "Obtain Daybreaker Tip (needs Black Disk)."
+  },
+  {
+   "id": "tp-henry",
+   "name": "Henry",
+   "firstSeen": "57-castle-below",
+   "weapon": "[Silver Revolver](db:weapons/tp-gun1)",
+   "bonus": "More area and luck, the more enemies he sees.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Rune Sword (needs Black Disk)."
+  },
+  {
+   "id": "tp-soma",
+   "name": "Soma Cruz",
+   "firstSeen": "54-four-spells",
+   "weapon": "[Hand Grenade](db:weapons/tp-rpg1)",
+   "bonus": "+1% might every level. Weapons that cost health don't hurt him. Survives one deadly hit.",
+   "health": 100,
+   "price": 1000,
+   "unlock": "Play Julius Belmont, defeat Gergoth."
+  },
+  {
+   "id": "tp-dracula",
+   "name": "Vlad Tepes Dracula",
+   "firstSeen": "56-throne-room",
+   "weapon": "[Wine Glass](db:weapons/tp-wineglass1)",
+   "bonus": "666 health, and no hit costs more than 10. +1% might every level. Weapons that cost health don't hurt him.",
+   "health": 666,
+   "price": 0,
+   "unlock": "Open Vlad Tepes Dracula's coffin (needs Black Disk)."
+  },
+  {
+   "id": "tp-charlotte",
+   "name": "Charlotte Aulin",
+   "firstSeen": "52-hunters-and-swarms",
+   "weapon": "[Raging Fire](db:weapons/tp-fire1)",
+   "bonus": "Standing charge fires all spells at once.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Collect 7 Mirror of Truth."
+  },
+  {
+   "id": "tp-sypha",
+   "name": "Sypha Belnades",
+   "firstSeen": "52-hunters-and-swarms",
+   "weapon": "[Ice Fang](db:weapons/tp-ice1)",
+   "bonus": "Starts with the Arcana Jail of Crystal.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Play Grant Danasty, defeat Gaibon + Slogra in one run."
+  },
+  {
+   "id": "tp-julia",
+   "name": "Julia Laforeze",
+   "firstSeen": "60-old-arms",
+   "weapon": "[Gale Force](db:weapons/tp-wind1)",
+   "bonus": "Starts with the Arcana Sarabande of Healing. Gets a Heart Refresh every 2 levels.",
+   "health": 108,
+   "price": 7,
+   "unlock": "Obtain Nitesco (needs Black Disk)."
+  },
+  {
+   "id": "tp-carrie",
+   "name": "Carrie Fernandez",
+   "firstSeen": "60-old-arms",
+   "weapon": "[Rock Riot](db:weapons/tp-earth1)",
+   "bonus": "Starts with +1 projectile and the Arcana Waltz of Pearls.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Obtain Trinum Custodem (needs Black Disk)."
+  },
+  {
+   "id": "tp-yoko",
+   "name": "Yoko Belnades",
+   "firstSeen": "54-four-spells",
+   "weapon": "[Fulgur](db:weapons/tp-elec1)",
+   "bonus": "Starts with the Arcana Tragic Princess. Walking triggers her lightning weapons.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Play Soma Cruz, defeat Abaddon."
+  },
+  {
+   "id": "tp-rinaldo",
+   "name": "Rinaldo Gandolfi",
+   "firstSeen": "61-full-armoury",
+   "weapon": "[Keremet Bubbles](db:weapons/tp-acid1)",
+   "bonus": "Starts with the Arcana Gemini. +50% might.",
+   "health": 120,
+   "price": 1665,
+   "unlock": "Obtain Moon Rod (needs Black Disk)."
+  },
+  {
+   "id": "tp-mina",
+   "name": "Mina Hakuba",
+   "firstSeen": "61-full-armoury",
+   "weapon": "[Refectio](db:weapons/tp-holy1)",
+   "bonus": "Starts with the Arcana Twilight Requiem.",
+   "health": 100,
+   "price": 1665,
+   "unlock": "Obtain Dark Iron Shield (needs Black Disk)."
+  },
+  {
+   "id": "tp-elizabeth",
+   "name": "Elizabeth Bartley",
+   "firstSeen": "58-light-and-shadow",
+   "weapon": "[Hex](db:weapons/tp-evil1)",
+   "bonus": "Many more enemies appear. +50% might. Weapons that cost health don't hurt her.",
+   "health": 200,
+   "price": 6665,
+   "unlock": "Obtain Vol Umbra (needs Black Disk)."
+  },
+  {
+   "id": "tp-alucard",
+   "name": "Alucard",
+   "firstSeen": "52-hunters-and-swarms",
+   "weapon": "[Alucart Sworb](db:weapons/tp-alucardsword1)",
+   "bonus": "200 health and 2 armor. Uses extra attacks when charging, levelling up and healing.",
+   "health": 200,
+   "price": 1000,
+   "unlock": "Play Trevor Belmont, defeat Doppelganger."
+  },
+  {
+   "id": "tp-reinhardt",
+   "name": "Reinhardt Schneider",
+   "firstSeen": "56-throne-room",
+   "weapon": "[Tyrfing](db:weapons/tp-slash1)",
+   "bonus": "Starts with the Arcana Slash. Stronger critical hits.",
+   "health": 140,
+   "price": 2000,
+   "unlock": "Open Reinhardt Schneider's coffin (needs Black Disk)."
+  },
+  {
+   "id": "tp-eric",
+   "name": "Eric Lecarde",
+   "firstSeen": "54-four-spells",
+   "weapon": "[Alucard Spear](db:weapons/tp-alucardspear1)",
+   "bonus": "At very low health he can't be hurt for 20 seconds and burns enemies near him.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain Long Inus."
+  },
+  {
+   "id": "tp-isaac",
+   "name": "Isaac",
+   "firstSeen": "60-old-arms",
+   "weapon": "[Trident](db:weapons/tp-chauve1)",
+   "bonus": "Gets a random helper every 10 levels, up to four.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Stamazza (needs Black Disk)."
+  },
+  {
+   "id": "tp-hector",
+   "name": "Hector",
+   "firstSeen": "52-hunters-and-swarms",
+   "weapon": "[Mace](db:weapons/tp-mace1)",
+   "bonus": "Gets a random helper every 10 levels, up to four, and is offered a Familiar Forge every 7 levels.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Collect 7 Karma Coin."
+  },
+  {
+   "id": "tp-sara",
+   "name": "Sara Trantoul",
+   "firstSeen": "56-throne-room",
+   "weapon": "[Star Flail](db:weapons/tp-starflail1)",
+   "bonus": "Recovery grows with every level.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Vampire Killer (needs Black Disk)."
+  },
+  {
+   "id": "tp-vincent",
+   "name": "Vincent Dorin",
+   "firstSeen": "61-full-armoury",
+   "weapon": "[Iron Shield](db:weapons/tp-shield1)",
+   "bonus": "Starts with the Arcana Disco of Gold. Healing at full health raises greed a little.",
+   "health": 100,
+   "price": 9000,
+   "unlock": "Have collected Keremet Morbus + Tenebris Tonitrus (across runs) (needs Black Disk)."
+  },
+  {
+   "id": "tp-mariaa",
+   "name": "Maria Renard",
+   "firstSeen": "55-road-to-the-top",
+   "weapon": "[Guardian's Targe](db:weapons/tp-sacredbeasts1)",
+   "bonus": "Gets an animal helper at level 2, then every 10 levels.",
+   "health": 100,
+   "price": 1000,
+   "unlock": "Finish a run on any stage as Shanoa and one as Juste."
+  },
+  {
+   "id": "tp-shanoa",
+   "name": "Shanoa",
+   "firstSeen": "55-road-to-the-top",
+   "weapon": "[Confodere](db:weapons/tp-confodere1)",
+   "bonus": "+1% might every level. Standing charge fires all glyphs at once.",
+   "health": 120,
+   "price": 1000,
+   "unlock": "Have collected Thunderbolt Spear + Wrecking Ball (across runs)."
+  },
+  {
+   "id": "tp-albus",
+   "name": "Albus",
+   "firstSeen": "58-light-and-shadow",
+   "weapon": "[Optical Shot](db:weapons/tp-spite1)",
+   "bonus": "More damage and faster attacks, the more enemies he sees.",
+   "health": 120,
+   "price": 2000,
+   "unlock": "Obtain Melio Confodere (needs Black Disk)."
+  },
+  {
+   "id": "tp-lisa",
+   "name": "Lisa",
+   "firstSeen": "57-castle-below",
+   "weapon": "[Luminato](db:weapons/tp-light1)",
+   "bonus": "Growth rises with every level. Starts with the Arcana Silent Old Sanctuary.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Meal Ticket (needs Black Disk)."
+  },
+  {
+   "id": "tp-shaft",
+   "name": "Shaft",
+   "firstSeen": "58-light-and-shadow",
+   "weapon": "[Umbra](db:weapons/tp-dark1)",
+   "bonus": "A revival. +1% curse every level. At very low health he can't be hurt for 20 seconds.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Vol Luminato (needs Black Disk)."
+  },
+  {
+   "id": "tp-stgermain",
+   "name": "Saint Germain",
+   "firstSeen": "60-old-arms",
+   "weapon": "[Globus](db:weapons/tp-energy1)",
+   "bonus": "The fastest walker of the group. Starts with the Arcana Out of Bounds.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Gungnir-Souris (needs Black Disk)."
+  },
+  {
+   "id": "tp-nathan",
+   "name": "Nathan Graves",
+   "firstSeen": "56-throne-room",
+   "weapon": "[Sonic Dash](db:weapons/tp-rapidus1)",
+   "bonus": "Starts with the Arcana Awake. Gets an extra Arcana at 7:00 and 14:00.",
+   "health": 120,
+   "price": 2000,
+   "unlock": "Obtain Crissaegim Tip (needs Black Disk)."
+  },
+  {
+   "id": "tp-cornell",
+   "name": "Cornell",
+   "firstSeen": "57-castle-below",
+   "weapon": "[Dextro Custos](db:weapons/tp-custos1)",
+   "bonus": "Starts with +1 projectile. Changes into a stronger form with Trinum Custodem.",
+   "health": 100,
+   "price": 2000,
+   "unlock": "Obtain Jewel Gun (needs Black Disk)."
+  },
+  {
+   "id": "tp-barlowe",
+   "name": "Barlowe",
+   "firstSeen": "59-great-crowds",
+   "weapon": "[Dominus Anger](db:weapons/tp-dominus1)",
+   "bonus": "300 health. Healing at full health raises might and curse a little.",
+   "health": 300,
+   "price": 2000,
+   "unlock": "Obtain Acerbatus (needs Black Disk)."
+  },
+  {
+   "id": "spacedude",
+   "name": "Space Dude",
+   "firstSeen": "69-space-54",
+   "weapon": "[Phas3r](db:weapons/phaser)",
+   "bonus": "+40% move speed. Sometimes fires all weapons twice, more often with more cooldown.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Survive 20 minutes in Space 54."
+  },
+  {
+   "id": "tupu",
+   "name": "Bat Robbert",
+   "firstSeen": "69-space-54",
+   "weapon": "[Pako Battiliar](db:weapons/battilia)",
+   "bonus": "+0.5 recovery, +1 armor, +20% move speed. +32 max health each time his health gets very low, up to +665.",
+   "health": 100,
+   "price": 100,
+   "unlock": "Evolve the Pako Battiliar."
+  },
+  {
+   "id": "ex-ziappunta",
+   "name": "Zi'Appunta",
+   "firstSeen": "70-inverse-dairy",
+   "weapon": "[Ammo Appalate](db:weapons/ex-ammo1)",
+   "bonus": "Finds special lights that can hold golden chests with extra weapons. Breaks lights by touch.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Evolve Ammo Appalate."
   }
  ]
 }

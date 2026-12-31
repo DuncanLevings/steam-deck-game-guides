@@ -2,11 +2,11 @@
 id: 07-moonspell-adventure
 title: "Moonspell adventure"
 spoilerTitle: "First adventure"
-summary: "Seven short chapters with their own save, for a reward of 100,000 gold."
+summary: "Seven short chapters with their own save, the first part of a 100,000 gold reward."
 est: 80m
 ---
 
-An adventure is a small game of its own, with separate gold, PowerUps and unlocks. This one is short and pays 100,000 gold at the end.
+An adventure is a small game of its own, with separate gold, PowerUps and unlocks. This one pays **100,000 gold** once its whole Unlocks list is done. You play the seven chapters now, and the guide comes back for the rest when you're stronger.
 
 ::area[Chapters 1 to 3]{ends="chapter 4 is open"}
 
@@ -96,7 +96,7 @@ Done when: **Mt. Moonspell** is open.
 
 ::area[Chapter 7]{ends="the adventure is finished"}
 
-::::step{#07-moonspell-adventure-final kind=boss priority=required est=22m at="Chapter 7, 25:00" learn="hb:08-adventures#what-counts-as-finished" collects="adventure-adv-lms-001" verify}
+::::step{#07-moonspell-adventure-final kind=boss priority=required est=22m at="Chapter 7, 25:00" learn="hb:08-adventures#what-counts-as-finished"}
 ### Beat Orochimario in the last chapter
 **Prep:** spend all the adventure's gold on PowerUps. Go for two evolved weapons before 25:00. **Menya** is the safest choice.
 
@@ -112,9 +112,7 @@ Done when: **Mt. Moonspell** is open.
 4. If you die, spend the gold and try again. It gets easier each time.
 :::
 
-Then leave the adventure and check your normal gold. The reward is **100,000**.
-
-It isn't confirmed whether the gold comes right after this chapter or only after all 18 entries in the adventure's Unlocks list. The game's data and the wiki give the amount, not the moment. No gold yet? Move on and finish the list when you like. To be confirmed while playing.
+The dragon pays **20,000 gold** inside the adventure. The big reward for your main save comes with all **18 entries** of its Unlocks list. Leave that for later, because it needs several evolutions and a run of 30 minutes.
 
 Done when: Orochimario is dead.
 ::::

@@ -559,3 +559,11 @@ All of this table is [wiki]. The Inverse places apply only with Visually Invert 
 - Whether revivals count toward the Nameless Fool's 7 deaths.
 - The 8 magic-weapon damage totals come from the wiki alone; the data row has no condition.
 - The official guide images for Bloodmoon, Operation Guns and Castlevania are icon charts. Their order was compared by eye, not icon by icon; the numbers above were readable.
+
+## Corrections from writing part 6 (2026-12-30)
+
+- Kick's partner is Pummarola, not Spellbinder.
+- Bullova evolves into the item called Falconwind in the game; the unlock text says Bilqis.
+- Emerald Diorama evolutions also need the weapon's tech learned.
+- Nameless Saint's coffin in the Bloodmoon adventure: the condition table says chapter 2, the game text chapter 3.
+- The hidden Ogre is south of The Junction (north if the map is flipped) [Steam players]. Only flying looks reach it.

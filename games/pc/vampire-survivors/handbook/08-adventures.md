@@ -29,10 +29,12 @@ All PowerUps you can buy at the start cost about 97,000 together.
 1. Spend the starting gold on **Might, Max Health, Armor and Greed** before chapter 1.
 2. Go only for the chapter's goal. You can leave as soon as the next chapter opens.
 3. Spend gold after every run. A chapter that feels impossible is often just two purchases away.
-4. A level-80 run opens the **Planar Bazaar**, a shop where the clock stands still.
+4. A **level-80** run opens the **Planar Bazaar**, a shop where the clock stands still. The Castlevania adventure asks for level **100**.
 
 ## What counts as finished
 
 The last chapter ends the story. The list of unlocks is longer: it also asks for evolutions and extra characters.
 
-Once the **whole list** is done, you can **ascend**. That resets the adventure and gives one point for +25% Luck, Growth, Gold or Curse inside it. No achievement needs that, so it's optional.
+The adventure counts as finished, and pays its reward, once the **whole list** is done.
+
+You can then **ascend**. That resets the adventure and gives one point for +25% Luck, Growth, Gold or Curse inside it. No achievement needs that, so it's optional.
