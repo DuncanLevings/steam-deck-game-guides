@@ -1,0 +1,979 @@
+{
+ "id": "stages",
+ "entries": [
+  {
+   "id": "stage-102",
+   "name": "1-1 Outset Wasteland",
+   "firstSeen": "01-episode-1",
+   "world": "Prinny World",
+   "level": "1",
+   "units": "Warrior ×3",
+   "obtained": "[Guide step](step:01-episode-1-map-1-1)"
+  },
+  {
+   "id": "stage-103",
+   "name": "1-2 Wasteland Cliff",
+   "firstSeen": "01-episode-1",
+   "world": "Prinny World",
+   "level": "35",
+   "units": "Warrior ×2, Martial Artist",
+   "obtained": "[Guide step](step:01-episode-1-map-1-2)"
+  },
+  {
+   "id": "stage-104",
+   "name": "1-3 Scorched Plains",
+   "firstSeen": "01-episode-1",
+   "world": "Prinny World",
+   "level": "50",
+   "units": "Warrior ×2, Martial Artist ×3",
+   "obtained": "[Guide step](step:01-episode-1-map-1-3)"
+  },
+  {
+   "id": "stage-105",
+   "name": "1-4 Fissure Hill",
+   "firstSeen": "01-episode-1",
+   "world": "Prinny World",
+   "level": "99",
+   "units": "God of Destruction, Prinny ×5",
+   "obtained": "[Guide step](step:01-episode-1-map-1-4)"
+  },
+  {
+   "id": "stage-201",
+   "name": "2-1 Throne Room",
+   "firstSeen": "03-episode-2",
+   "world": "Human World",
+   "level": "50",
+   "units": "Warrior ×3, Gunner ×2",
+   "obtained": "[Guide step](step:03-episode-2-map-2-1)"
+  },
+  {
+   "id": "stage-202",
+   "name": "2-2 Castle Town",
+   "firstSeen": "03-episode-2",
+   "world": "Human World",
+   "level": "120",
+   "units": "Thief ×3, Gunner, Warrior ×2",
+   "obtained": "[Guide step](step:03-episode-2-map-2-2)"
+  },
+  {
+   "id": "stage-203",
+   "name": "2-3 Rich Man's Plaza",
+   "firstSeen": "03-episode-2",
+   "world": "Human World",
+   "level": "200",
+   "units": "Hero Yarmada ×2",
+   "obtained": "[Guide step](step:03-episode-2-map-2-3)"
+  },
+  {
+   "id": "stage-204",
+   "name": "2-4 Bourgeois Aqueduct",
+   "firstSeen": "03-episode-2",
+   "world": "Human World",
+   "level": "170–200",
+   "units": "Hero Yarmada, Gunner ×2, Thief ×2, Warrior ×2",
+   "obtained": "[Guide step](step:03-episode-2-map-2-4)"
+  },
+  {
+   "id": "stage-205",
+   "name": "2-5 Open Market",
+   "firstSeen": "03-episode-2",
+   "world": "Human World",
+   "level": "250",
+   "units": "God of Destruction, Gunner ×5",
+   "obtained": "[Guide step](step:03-episode-2-map-2-5)"
+  },
+  {
+   "id": "stage-301",
+   "name": "3-1 Sunbeam Ruins",
+   "firstSeen": "05-episode-3",
+   "world": "Musical World",
+   "level": "170",
+   "units": "Warrior ×3, Gunner ×3, Undead ×3",
+   "obtained": "[Guide step](step:05-episode-3-map-3-1)"
+  },
+  {
+   "id": "stage-302",
+   "name": "3-2 Wellspring Slope",
+   "firstSeen": "05-episode-3",
+   "world": "Musical World",
+   "level": "200",
+   "units": "Undead ×4, Witch ×4, Winged Warrior ×2",
+   "obtained": "[Guide step](step:05-episode-3-map-3-2)"
+  },
+  {
+   "id": "stage-303",
+   "name": "3-3 Castella Forest",
+   "firstSeen": "05-episode-3",
+   "world": "Musical World",
+   "level": "250",
+   "units": "Undead ×8, Gunner, Clergy, Warrior ×3",
+   "obtained": "[Guide step](step:05-episode-3-map-3-3)"
+  },
+  {
+   "id": "stage-304",
+   "name": "3-4 Floating Archipelago",
+   "firstSeen": "05-episode-3",
+   "world": "Musical World",
+   "level": "330",
+   "units": "Magic Knight ×6, Witch ×4",
+   "obtained": "[Guide step](step:05-episode-3-map-3-4)"
+  },
+  {
+   "id": "stage-305",
+   "name": "3-5 Mt. Vernal",
+   "firstSeen": "05-episode-3",
+   "world": "Musical World",
+   "level": "350",
+   "units": "God of Destruction, Undead ×6, Winged Warrior ×3",
+   "obtained": "[Guide step](step:05-episode-3-map-3-5)"
+  },
+  {
+   "id": "stage-401",
+   "name": "4-1 Research Facility",
+   "firstSeen": "06-episode-4",
+   "world": "TV World",
+   "level": "250",
+   "units": "Martial Artist ×6, Ninja ×4, Gunner ×5",
+   "obtained": "[Guide step](step:06-episode-4-map-4-1)"
+  },
+  {
+   "id": "stage-402",
+   "name": "4-2 Central Hallway",
+   "firstSeen": "06-episode-4",
+   "world": "TV World",
+   "level": "300",
+   "units": "Thief ×4, Prinny ×4, Ninja ×8",
+   "obtained": "[Guide step](step:06-episode-4-map-4-2)"
+  },
+  {
+   "id": "stage-403",
+   "name": "4-3 Control Room",
+   "firstSeen": "06-episode-4",
+   "world": "TV World",
+   "level": "380",
+   "units": "Winged Warrior ×4, Prinny ×10, Ninja ×4, Pincer Shell ×2",
+   "obtained": "[Guide step](step:06-episode-4-map-4-3)"
+  },
+  {
+   "id": "stage-404",
+   "name": "4-4 Warp Station",
+   "firstSeen": "06-episode-4",
+   "world": "TV World",
+   "level": "425",
+   "units": "Nameless Underling, Prinny ×7, Ninja, Archer ×2",
+   "obtained": "[Guide step](step:06-episode-4-map-4-4)"
+  },
+  {
+   "id": "stage-405",
+   "name": "4-5 Command Room",
+   "firstSeen": "06-episode-4",
+   "world": "TV World",
+   "level": "450",
+   "units": "Ninja ×6, God of Destruction",
+   "obtained": "[Guide step](step:06-episode-4-map-4-5)"
+  },
+  {
+   "id": "stage-501",
+   "name": "5-1 Enchanted Gateway",
+   "firstSeen": "07-episode-5",
+   "world": "Magic School",
+   "level": "300",
+   "units": "Sea Angel ×3, Winged Warrior ×2",
+   "obtained": "[Guide step](step:07-episode-5-map-5-1)"
+  },
+  {
+   "id": "stage-502",
+   "name": "5-2 Common Area",
+   "firstSeen": "07-episode-5",
+   "world": "Magic School",
+   "level": "380",
+   "units": "Succubus ×14, Winged Warrior ×3",
+   "obtained": "[Guide step](step:07-episode-5-map-5-2)"
+  },
+  {
+   "id": "stage-503",
+   "name": "5-3 Library",
+   "firstSeen": "07-episode-5",
+   "world": "Magic School",
+   "level": "470",
+   "units": "Succubus ×8, Winged Warrior ×2, Sea Angel ×4",
+   "obtained": "[Guide step](step:07-episode-5-map-5-3)"
+  },
+  {
+   "id": "stage-504",
+   "name": "5-4 Dining Hall",
+   "firstSeen": "07-episode-5",
+   "world": "Magic School",
+   "level": "525",
+   "units": "Evil Eye ×3, Succubus ×2, Winged Warrior ×4, Sea Angel, Prinny ×6",
+   "obtained": "[Guide step](step:07-episode-5-map-5-4)"
+  },
+  {
+   "id": "stage-505",
+   "name": "5-5 Lecture Hall",
+   "firstSeen": "07-episode-5",
+   "world": "Magic School",
+   "level": "555",
+   "units": "Sea Angel ×6, God of Destruction, Succubus",
+   "obtained": "[Guide step](step:07-episode-5-map-5-5)"
+  },
+  {
+   "id": "stage-601",
+   "name": "6-1 Influx",
+   "firstSeen": "09-episode-6",
+   "world": "Neo-Human World",
+   "level": "450",
+   "units": "Armor Knight ×4, Gunner ×3, Archer ×2, Ninja ×3",
+   "obtained": "[Guide step](step:09-episode-6-map-6-1)"
+  },
+  {
+   "id": "stage-602",
+   "name": "6-2 Castle Corridor",
+   "firstSeen": "09-episode-6",
+   "world": "Neo-Human World",
+   "level": "550",
+   "units": "Armor Knight ×4, Archer ×2, Ninja ×7",
+   "obtained": "[Guide step](step:09-episode-6-map-6-2)"
+  },
+  {
+   "id": "stage-603",
+   "name": "6-3 Storage Area",
+   "firstSeen": "09-episode-6",
+   "world": "Neo-Human World",
+   "level": "700",
+   "units": "Armor Knight ×5, Warrior ×4, Archer ×4",
+   "obtained": "[Guide step](step:09-episode-6-map-6-3)"
+  },
+  {
+   "id": "stage-604",
+   "name": "6-4 Royal Chamber",
+   "firstSeen": "09-episode-6",
+   "world": "Neo-Human World",
+   "level": "850",
+   "units": "Hero Yarmada, Armor Knight ×4, Witch ×2, Archer ×2, Clergy, Thief ×3",
+   "obtained": "[Guide step](step:09-episode-6-map-6-4)"
+  },
+  {
+   "id": "stage-605",
+   "name": "6-5 Royal Chamber II",
+   "firstSeen": "09-episode-6",
+   "world": "Neo-Human World",
+   "level": "1,000",
+   "units": "God of Destruction, EXP Man",
+   "obtained": "[Guide step](step:09-episode-6-map-6-5)"
+  },
+  {
+   "id": "stage-701",
+   "name": "7-1 Happiness Hills",
+   "firstSeen": "10-episode-7",
+   "world": "Musical World II",
+   "level": "777",
+   "units": "Undead ×3, Warrior ×5, Gunner ×2",
+   "obtained": "[Guide step](step:10-episode-7-map-7-1)"
+  },
+  {
+   "id": "stage-702",
+   "name": "7-2 Brooklet Bluffs",
+   "firstSeen": "10-episode-7",
+   "world": "Musical World II",
+   "level": "855",
+   "units": "Undead ×7, Winged Warrior ×4, Evil Eye ×4",
+   "obtained": "[Guide step](step:10-episode-7-map-7-2)"
+  },
+  {
+   "id": "stage-703",
+   "name": "7-3 Sing-Song Square",
+   "firstSeen": "10-episode-7",
+   "world": "Musical World II",
+   "level": "1,000",
+   "units": "Horseman ×6, Undead ×5, Naive, Ninja ×4",
+   "obtained": "[Guide step](step:10-episode-7-map-7-3)"
+  },
+  {
+   "id": "stage-704",
+   "name": "7-4 Skydream Street",
+   "firstSeen": "10-episode-7",
+   "world": "Musical World II",
+   "level": "1,200",
+   "units": "Naive, Horseman ×10, Ninja ×2, Warrior ×3",
+   "obtained": "[Guide step](step:10-episode-7-map-7-4)"
+  },
+  {
+   "id": "stage-705",
+   "name": "7-5 Fairy-Tale Fields",
+   "firstSeen": "10-episode-7",
+   "world": "Musical World II",
+   "level": "1,400",
+   "units": "Horseman ×8, God of Destruction",
+   "obtained": "[Guide step](step:10-episode-7-map-7-5)"
+  },
+  {
+   "id": "stage-801",
+   "name": "8-1 Prism Street",
+   "firstSeen": "11-episode-8",
+   "world": "TV-to-Movie World",
+   "level": "1,200",
+   "units": "Samurai ×3, Pincer Shell ×4, Martial Artist ×4, Archer ×4",
+   "obtained": "[Guide step](step:11-episode-8-map-8-1)"
+  },
+  {
+   "id": "stage-802",
+   "name": "8-2 Stairs of Courage",
+   "firstSeen": "11-episode-8",
+   "world": "TV-to-Movie World",
+   "level": "1,300",
+   "units": "Mecha Girl ×4, Gunner ×8, Ruffian Red, Psychic",
+   "obtained": "[Guide step](step:11-episode-8-map-8-2)"
+  },
+  {
+   "id": "stage-803",
+   "name": "8-3 Shipping Yard",
+   "firstSeen": "11-episode-8",
+   "world": "TV-to-Movie World",
+   "level": "1,450",
+   "units": "Ninja ×7, Psychic ×6",
+   "obtained": "[Guide step](step:11-episode-8-map-8-3)"
+  },
+  {
+   "id": "stage-804",
+   "name": "8-4 Evil HQ",
+   "firstSeen": "11-episode-8",
+   "world": "TV-to-Movie World",
+   "level": "1,700–1,800",
+   "units": "Ruffian Red, Samurai ×4",
+   "obtained": "[Guide step](step:11-episode-8-map-8-4)"
+  },
+  {
+   "id": "stage-805",
+   "name": "8-5 Evil Rooftop Port",
+   "firstSeen": "11-episode-8",
+   "world": "TV-to-Movie World",
+   "level": "1,800–2,000",
+   "units": "God of Destruction, Martial Artist",
+   "obtained": "[Guide step](step:11-episode-8-map-8-5)"
+  },
+  {
+   "id": "stage-901",
+   "name": "9-1 Elemental Trinity",
+   "firstSeen": "12-episode-9",
+   "world": "Magic School (Past)",
+   "level": "1,500",
+   "units": "Succubus ×6, Evil Eye ×6",
+   "obtained": "[Guide step](step:12-episode-9-map-9-1)"
+  },
+  {
+   "id": "stage-902",
+   "name": "9-2 Wisdom Way",
+   "firstSeen": "12-episode-9",
+   "world": "Magic School (Past)",
+   "level": "1,600",
+   "units": "Sea Angel ×4, Succubus ×2, Pincer Shell, Evil Eye ×6",
+   "obtained": "[Guide step](step:12-episode-9-map-9-2)"
+  },
+  {
+   "id": "stage-903",
+   "name": "9-3 Exam Room",
+   "firstSeen": "12-episode-9",
+   "world": "Magic School (Past)",
+   "level": "2,000–2,350",
+   "units": "Great Dragon, Sea Angel ×5",
+   "obtained": "[Guide step](step:12-episode-9-map-9-3)"
+  },
+  {
+   "id": "stage-904",
+   "name": "9-4 Exam Room II",
+   "firstSeen": "12-episode-9",
+   "world": "Magic School (Past)",
+   "level": "2,100–2,444",
+   "units": "Succubus ×4, Great Dragon",
+   "obtained": "[Guide step](step:12-episode-9-map-9-4)"
+  },
+  {
+   "id": "stage-905",
+   "name": "9-5 Exam Room III",
+   "firstSeen": "12-episode-9",
+   "world": "Magic School (Past)",
+   "level": "2,200",
+   "units": "God of Destruction, Witch ×5",
+   "obtained": "[Guide step](step:12-episode-9-map-9-5)"
+  },
+  {
+   "id": "stage-1001",
+   "name": "10-1 Accursed Acreage",
+   "firstSeen": "14-episode-10",
+   "world": "Zed's World",
+   "level": "1–500",
+   "units": "Armor Knight ×2, Psychic ×3, Martial Artist ×3, Zed",
+   "obtained": "[Guide step](step:14-episode-10-map-10-1)"
+  },
+  {
+   "id": "stage-1002",
+   "name": "10-2 Time-Worn Tomb",
+   "firstSeen": "14-episode-10",
+   "world": "Zed's World",
+   "level": "1,600–2,000",
+   "units": "Magic Knight ×4, Samurai ×3, Horseman ×3",
+   "obtained": "[Guide step](step:14-episode-10-map-10-2)"
+  },
+  {
+   "id": "stage-1003",
+   "name": "10-3 Banquet of the Dead",
+   "firstSeen": "14-episode-10",
+   "world": "Zed's World",
+   "level": "2,200",
+   "units": "Clergy ×2, Dragon ×6, Evil Eye ×2",
+   "obtained": "[Guide step](step:14-episode-10-map-10-3)"
+  },
+  {
+   "id": "stage-1004",
+   "name": "10-4 Lost Souls Ridge",
+   "firstSeen": "14-episode-10",
+   "world": "Zed's World",
+   "level": "2,000–2,400",
+   "units": "Dragon ×2, Samurai ×2, Martial Artist ×11, Witch ×2, Psychic ×2",
+   "obtained": "[Guide step](step:14-episode-10-map-10-4)"
+  },
+  {
+   "id": "stage-1005",
+   "name": "10-5 Dawn of Rebirth",
+   "firstSeen": "14-episode-10",
+   "world": "Zed's World",
+   "level": "2,600–3,000",
+   "units": "Undead ×8, God of Destruction",
+   "obtained": "[Guide step](step:14-episode-10-map-10-5)"
+  },
+  {
+   "id": "stage-2101",
+   "name": "11-1 Darkest Assembly",
+   "firstSeen": "15-act-2-1",
+   "world": "Overlord's Keep",
+   "level": "2,250",
+   "units": "Warrior ×4, Archer ×3, Witch ×3, Psychic ×2, Mecha Girl, Winged Warrior ×2, Succubus ×2, Horseman, Evil Eye ×2",
+   "obtained": "[Guide step](step:15-act-2-1-map-11-1)"
+  },
+  {
+   "id": "stage-2102",
+   "name": "11-2 Darkest Assembly II",
+   "firstSeen": "15-act-2-1",
+   "world": "Overlord's Keep",
+   "level": "2,350",
+   "units": "Horseman ×3, Armor Knight ×8, Undead ×4",
+   "obtained": "[Guide step](step:15-act-2-1-map-11-2)"
+  },
+  {
+   "id": "stage-2103",
+   "name": "11-3 Grand Staircase",
+   "firstSeen": "15-act-2-1",
+   "world": "Overlord's Keep",
+   "level": "2,000–2,500",
+   "units": "Undead ×5, Horseman ×7, Magic Knight ×3",
+   "obtained": "[Guide step](step:15-act-2-1-map-11-3)"
+  },
+  {
+   "id": "stage-2104",
+   "name": "11-4 Gallery of Purgatory",
+   "firstSeen": "15-act-2-1",
+   "world": "Overlord's Keep",
+   "level": "1,600",
+   "units": "Magic Knight, Evil Eye, Gunner, Psychic, Undead ×2",
+   "obtained": "[Guide step](step:15-act-2-1-map-11-4)"
+  },
+  {
+   "id": "stage-2105",
+   "name": "11-5 Griffon Chamber",
+   "firstSeen": "15-act-2-1",
+   "world": "Overlord's Keep",
+   "level": "2,000–3,200",
+   "units": "God of Destruction, Mana Man, EXP Man, HL Man",
+   "obtained": "[Guide step](step:15-act-2-1-map-11-5)"
+  },
+  {
+   "id": "stage-2201",
+   "name": "12-1 Demon Freezer",
+   "firstSeen": "16-act-2-2",
+   "world": "Icefield World",
+   "level": "2,750",
+   "units": "Sea Angel ×3, Pincer Shell ×3, Archer ×3, Samurai ×3",
+   "obtained": "[Guide step](step:16-act-2-2-map-12-1)"
+  },
+  {
+   "id": "stage-2202",
+   "name": "12-2 Ice Hell Unleashed",
+   "firstSeen": "16-act-2-2",
+   "world": "Icefield World",
+   "level": "2,850",
+   "units": "Evil Eye ×11, Pincer Shell, Sea Angel ×2, Psychic ×2",
+   "obtained": "[Guide step](step:16-act-2-2-map-12-2)"
+  },
+  {
+   "id": "stage-2203",
+   "name": "12-3 Silver Crossing",
+   "firstSeen": "16-act-2-2",
+   "world": "Icefield World",
+   "level": "3,000",
+   "units": "Clergy, Pincer Shell ×4, Gunner ×7",
+   "obtained": "[Guide step](step:16-act-2-2-map-12-3)"
+  },
+  {
+   "id": "stage-2204",
+   "name": "12-4 Winter Wind",
+   "firstSeen": "16-act-2-2",
+   "world": "Icefield World",
+   "level": "3,200",
+   "units": "Naive, Ruffian Red, Sea Angel ×5, Pincer Shell ×2, Ninja ×3",
+   "obtained": "[Guide step](step:16-act-2-2-map-12-4)"
+  },
+  {
+   "id": "stage-2205",
+   "name": "12-5 Biting Rime",
+   "firstSeen": "16-act-2-2",
+   "world": "Icefield World",
+   "level": "3,200–3,400",
+   "units": "God of Destruction, Pincer Shell ×10",
+   "obtained": "[Guide step](step:16-act-2-2-map-12-5)"
+  },
+  {
+   "id": "stage-2301",
+   "name": "13-1 Rancorous Ridge",
+   "firstSeen": "17-act-2-3",
+   "world": "Zed's World Again",
+   "level": "3,200",
+   "units": "Martial Artist ×7, Archer ×6",
+   "obtained": "[Guide step](step:17-act-2-3-map-13-1)"
+  },
+  {
+   "id": "stage-2302",
+   "name": "13-2 Spreading Fear",
+   "firstSeen": "17-act-2-3",
+   "world": "Zed's World Again",
+   "level": "3,300",
+   "units": "God of Destruction, Samurai ×5",
+   "obtained": "[Guide step](step:17-act-2-3-map-13-2)"
+  },
+  {
+   "id": "stage-2303",
+   "name": "13-3 Miasmic Marsh",
+   "firstSeen": "17-act-2-3",
+   "world": "Zed's World Again",
+   "level": "3,500",
+   "units": "God of Destruction, Witch ×10",
+   "obtained": "[Guide step](step:17-act-2-3-map-13-3)"
+  },
+  {
+   "id": "stage-2304",
+   "name": "13-4 Miasmic Marsh II",
+   "firstSeen": "17-act-2-3",
+   "world": "Zed's World Again",
+   "level": "3,700",
+   "units": "Warrior ×5, God of Destruction",
+   "obtained": "[Guide step](step:17-act-2-3-map-13-4)"
+  },
+  {
+   "id": "stage-2305",
+   "name": "13-5 Fool's Coffin",
+   "firstSeen": "17-act-2-3",
+   "world": "Zed's World Again",
+   "level": "3,900",
+   "units": "God of Destruction, Magic Knight ×3",
+   "obtained": "[Guide step](step:17-act-2-3-map-13-5)"
+  },
+  {
+   "id": "stage-2401",
+   "name": "14-1 Ten's Fringe",
+   "firstSeen": "18-act-2-4",
+   "world": "Peaceful World",
+   "level": "3,700",
+   "units": "Winged Warrior ×4, Horseman ×2, Evil Eye ×4",
+   "obtained": "[Guide step](step:18-act-2-4-map-14-1)"
+  },
+  {
+   "id": "stage-2402",
+   "name": "14-2 Hei's Backstreet",
+   "firstSeen": "18-act-2-4",
+   "world": "Peaceful World",
+   "level": "3,800",
+   "units": "Winged Warrior ×6, Undead ×10",
+   "obtained": "[Guide step](step:18-act-2-4-map-14-2)"
+  },
+  {
+   "id": "stage-2403",
+   "name": "14-3 Mizuchi's Passing",
+   "firstSeen": "18-act-2-4",
+   "world": "Peaceful World",
+   "level": "4,000",
+   "units": "Dragon ×4, Sea Angel ×5",
+   "obtained": "[Guide step](step:18-act-2-4-map-14-3)"
+  },
+  {
+   "id": "stage-2404",
+   "name": "14-4 Anne's Plaza",
+   "firstSeen": "18-act-2-4",
+   "world": "Peaceful World",
+   "level": "4,200",
+   "units": "God of Destruction ×3, Warrior ×3",
+   "obtained": "[Guide step](step:18-act-2-4-map-14-4)"
+  },
+  {
+   "id": "stage-2405",
+   "name": "14-5 Bell of Blessing",
+   "firstSeen": "18-act-2-4",
+   "world": "Peaceful World",
+   "level": "4,400",
+   "units": "God of Destruction ×5, Samurai ×5",
+   "obtained": "[Guide step](step:18-act-2-4-map-14-5)"
+  },
+  {
+   "id": "stage-2501",
+   "name": "15-1 Infernal Sentries",
+   "firstSeen": "20-act-2-5",
+   "world": "Re:Overlord's Keep",
+   "level": "4,200",
+   "units": "Witch ×2, Armor Knight, Undead ×6",
+   "obtained": "[Guide step](step:20-act-2-5-map-15-1)"
+  },
+  {
+   "id": "stage-2502",
+   "name": "15-2 Double Trouble",
+   "firstSeen": "20-act-2-5",
+   "world": "Re:Overlord's Keep",
+   "level": "4,300",
+   "units": "God of Destruction ×2, Armor Knight ×4",
+   "obtained": "[Guide step](step:20-act-2-5-map-15-2)"
+  },
+  {
+   "id": "stage-2503",
+   "name": "15-3 Path to Imbalance",
+   "firstSeen": "20-act-2-5",
+   "world": "Re:Overlord's Keep",
+   "level": "4,500",
+   "units": "God of Destruction ×3, Witch ×3",
+   "obtained": "[Guide step](step:20-act-2-5-map-15-3)"
+  },
+  {
+   "id": "stage-2504",
+   "name": "15-4 Demonic Chamber",
+   "firstSeen": "20-act-2-5",
+   "world": "Re:Overlord's Keep",
+   "level": "4,700",
+   "units": "God of Destruction ×2, Martial Artist ×3, Zed of Destruction",
+   "obtained": "[Guide step](step:20-act-2-5-map-15-4)"
+  },
+  {
+   "id": "stage-2505",
+   "name": "15-5 Expanse of Solitude",
+   "firstSeen": "20-act-2-5",
+   "world": "Re:Overlord's Keep",
+   "level": "4,000–9,999",
+   "units": "S. Misual of Destruction ×2, God of Destruction ×4",
+   "obtained": "[Guide step](step:20-act-2-5-map-15-5)"
+  },
+  {
+   "id": "stage-3101",
+   "name": "Shozuka Plains",
+   "firstSeen": "24-postlude-1",
+   "world": "Battlegrounds",
+   "level": "6,000–15,998",
+   "units": "Prinny ×23",
+   "obtained": "[Guide step](step:24-postlude-1-map-1)"
+  },
+  {
+   "id": "stage-3102",
+   "name": "Ancient Town",
+   "firstSeen": "24-postlude-1",
+   "world": "Battlegrounds",
+   "level": "6,500",
+   "units": "Prinny ×6, Flonne, Dragon",
+   "obtained": "[Guide step](step:24-postlude-1-map-2)"
+  },
+  {
+   "id": "stage-3103",
+   "name": "Hill Fortress",
+   "firstSeen": "24-postlude-1",
+   "world": "Battlegrounds",
+   "level": "7,000",
+   "units": "Etna, Prinny ×8",
+   "obtained": "[Guide step](step:24-postlude-1-map-3)"
+  },
+  {
+   "id": "stage-3104",
+   "name": "Harvana",
+   "firstSeen": "24-postlude-1",
+   "world": "Battlegrounds",
+   "level": "7,500",
+   "units": "Laharl, Prinny ×7",
+   "obtained": "[Guide step](step:24-postlude-1-map-4)"
+  },
+  {
+   "id": "stage-3105",
+   "name": "Ancient Town II",
+   "firstSeen": "25-postlude-2",
+   "world": "Battlegrounds",
+   "level": "8,000",
+   "units": "Prinny ×7, Etna, Flonne",
+   "obtained": "[Guide step](step:25-postlude-2-map-5)"
+  },
+  {
+   "id": "stage-3106",
+   "name": "Hill Fortress II",
+   "firstSeen": "25-postlude-2",
+   "world": "Battlegrounds",
+   "level": "8,500",
+   "units": "Prinny ×8, Etna, Laharl",
+   "obtained": "[Guide step](step:25-postlude-2-map-6)"
+  },
+  {
+   "id": "stage-3107",
+   "name": "Harvana II",
+   "firstSeen": "25-postlude-2",
+   "world": "Battlegrounds",
+   "level": "9,000",
+   "units": "Prinny ×7, Flonne, Laharl",
+   "obtained": "[Guide step](step:25-postlude-2-map-7)"
+  },
+  {
+   "id": "stage-3108",
+   "name": "Shozuka Plains II",
+   "firstSeen": "25-postlude-2",
+   "world": "Battlegrounds",
+   "level": "9,999",
+   "units": "Prinny ×7, Flonne, Laharl, Etna",
+   "obtained": "[Guide step](step:25-postlude-2-map-8)"
+  },
+  {
+   "id": "stage-4101",
+   "name": "Final Battlefield",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Adell"
+  },
+  {
+   "id": "stage-4102",
+   "name": "Zenon's Dead Dreams",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Rozalin"
+  },
+  {
+   "id": "stage-4103",
+   "name": "Overlord's Recital",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Girl Laharl"
+  },
+  {
+   "id": "stage-4104",
+   "name": "Root of Reincarnation",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Asagi"
+  },
+  {
+   "id": "stage-4201",
+   "name": "Re-Education Camp",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Valvatorez"
+  },
+  {
+   "id": "stage-4202",
+   "name": "Pursuit of Truth",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Mao"
+  },
+  {
+   "id": "stage-4203",
+   "name": "Backache Relief Zone",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Raspberyl"
+  },
+  {
+   "id": "stage-4204",
+   "name": "Prinny World Frontier",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Pleinair"
+  },
+  {
+   "id": "stage-4301",
+   "name": "World Domination",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Fuka"
+  },
+  {
+   "id": "stage-4302",
+   "name": "Final Boss-to-Be",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Desco"
+  },
+  {
+   "id": "stage-4303",
+   "name": "Culinary Overlord",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Killia"
+  },
+  {
+   "id": "stage-4304",
+   "name": "Sweet Curry Supreme",
+   "world": "Dimensional Signpost",
+   "level": "Your highest level",
+   "units": "Usalia"
+  },
+  {
+   "id": "stage-4305",
+   "name": "Edge of Reincarnation",
+   "firstSeen": "23-baal-1",
+   "world": "Transcender's Dim.",
+   "level": "9,999",
+   "units": "Baal"
+  },
+  {
+   "id": "stage-4306",
+   "name": "Edge of Reincarnation",
+   "firstSeen": "32-baal-2",
+   "world": "Transcender's Dim.",
+   "level": "9,999,999",
+   "units": "Super Underling ×6, Baal"
+  },
+  {
+   "id": "stage-4307",
+   "name": "Edge of Reincarnation",
+   "firstSeen": "44-baal-3",
+   "world": "Transcender's Dim.",
+   "level": "99,999,999",
+   "units": "Baal"
+  },
+  {
+   "id": "stage-11001",
+   "name": "First Trial",
+   "firstSeen": "13-growth-2",
+   "world": "Martial Dimension",
+   "level": "3,000",
+   "units": "Witch ×5, Ninja ×5, Magic Knight ×3"
+  },
+  {
+   "id": "stage-11002",
+   "name": "Second Trial",
+   "firstSeen": "21-after-story",
+   "world": "Martial Dimension",
+   "level": "9,999",
+   "units": "Prinny ×3, Sea Angel ×4, Dragon ×2, Winged Warrior ×3, Evil Eye ×7, Succubus ×2"
+  },
+  {
+   "id": "stage-11003",
+   "name": "Third Trial",
+   "firstSeen": "30-carnage-stages",
+   "world": "Martial Dimension",
+   "level": "40,000–50,000",
+   "units": "Pincer Shell ×4, Samurai ×4, Witch"
+  },
+  {
+   "id": "stage-11004",
+   "name": "Fourth Trial",
+   "firstSeen": "30-carnage-stages",
+   "world": "Martial Dimension",
+   "level": "1,000,000",
+   "units": "Witch ×2, Martial Artist ×8, Psychic ×12, Mecha Girl ×3"
+  },
+  {
+   "id": "stage-11005",
+   "name": "Fifth Trial",
+   "firstSeen": "36-martial-finale",
+   "world": "Martial Dimension",
+   "level": "30,000,000",
+   "units": "Clergy ×10, Samurai ×9"
+  },
+  {
+   "id": "stage-11006",
+   "name": "Final Trial",
+   "firstSeen": "36-martial-finale",
+   "world": "Martial Dimension",
+   "level": "20,000,000–66,660,000",
+   "units": "Mecha Girl ×2, Pincer Shell, Evil Eye ×4, Psychic ×4, EXP Duke, HL Baron ×4"
+  },
+  {
+   "id": "stage-11101",
+   "name": "Carnage I",
+   "firstSeen": "30-carnage-stages",
+   "world": "Carnage Dimension",
+   "level": "300,000",
+   "units": "Warrior, Martial Artist, Witch, Gunner, Archer, Samurai, Psychic, Magic Knight"
+  },
+  {
+   "id": "stage-11102",
+   "name": "Carnage II",
+   "firstSeen": "30-carnage-stages",
+   "world": "Carnage Dimension",
+   "level": "500,000",
+   "units": "Warrior ×6, Archer, Succubus ×6"
+  },
+  {
+   "id": "stage-11103",
+   "name": "Carnage III",
+   "firstSeen": "30-carnage-stages",
+   "world": "Carnage Dimension",
+   "level": "1,000,000",
+   "units": "Gunner ×2, Armor Knight, Succubus ×2, Martial Artist ×4, Samurai ×5"
+  },
+  {
+   "id": "stage-11104",
+   "name": "Carnage IV",
+   "firstSeen": "30-carnage-stages",
+   "world": "Carnage Dimension",
+   "level": "2,500,000",
+   "units": "Gunner ×2, Archer ×8, Pincer Shell, Armor Knight ×4"
+  },
+  {
+   "id": "stage-11105",
+   "name": "Carnage V",
+   "firstSeen": "30-carnage-stages",
+   "world": "Carnage Dimension",
+   "level": "5,000,000",
+   "units": "Mecha Girl ×4, Winged Warrior, Succubus ×4, Psychic ×4, Draconic Demon Lord"
+  },
+  {
+   "id": "stage-11201",
+   "name": "Rakshasa I",
+   "firstSeen": "42-rakshasa-1-4",
+   "world": "Rakshasa Dimension",
+   "level": "12,500,000",
+   "units": "Undead ×12, Winged Warrior ×12"
+  },
+  {
+   "id": "stage-11202",
+   "name": "Rakshasa II",
+   "firstSeen": "42-rakshasa-1-4",
+   "world": "Rakshasa Dimension",
+   "level": "40,000,000",
+   "units": "Samurai ×4, Magic Knight ×4, Horseman ×2, Clergy ×2"
+  },
+  {
+   "id": "stage-11203",
+   "name": "Rakshasa III",
+   "firstSeen": "42-rakshasa-1-4",
+   "world": "Rakshasa Dimension",
+   "level": "66,660,000",
+   "units": "Witch ×2, Warrior ×4, Sea Angel ×4, Mecha Girl ×4"
+  },
+  {
+   "id": "stage-11204",
+   "name": "Rakshasa IV",
+   "firstSeen": "42-rakshasa-1-4",
+   "world": "Rakshasa Dimension",
+   "level": "83,330,000",
+   "units": "Archer ×2, Evil Eye ×2, Horseman, Witch ×2, Succubus ×2, Dragon, Magic Knight ×2, Psychic ×2, Pincer Shell"
+  },
+  {
+   "id": "stage-11205",
+   "name": "Rakshasa V",
+   "firstSeen": "43-rakshasa-5",
+   "world": "Rakshasa Dimension",
+   "level": "99,999,999",
+   "units": "Twinmoon Knight ×2, Helix Huntsman, Incarnation of Ruin, Paranormal Prince, Magic Marksman, Divine Malocchio, Queen of Depravity, Scion of Spirits, Bloodbath Priestess"
+  }
+ ]
+}

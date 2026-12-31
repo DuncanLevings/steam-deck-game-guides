@@ -1,0 +1,44 @@
+---
+id: 14-evilities
+title: "Evilities"
+summary: "Unique and common passives, the point limit, and which ones to buy."
+---
+
+## What it is
+
+Evilities are passive abilities. A **Unique** Evility belongs to a character or class. **Common** ones cost points to equip.
+
+## Points
+
+| Level reached | Points |
+|---|---|
+| 1 | 5 |
+| 50 | 6 |
+| 100 | 7 |
+| 300 | 8 |
+| 1,000 | 9 |
+| 2,000 | 10 |
+| 5,000 | 11 |
+| 9,999 | 12 |
+
+Mastering classes adds up to 10 more, for **22**. Reincarnating doesn't take points away.
+
+## Where they come from
+
+- The **Skill Shop**, for Mana, as class rank and level allow.
+- **Super Reincarnation**: one random Evility each time.
+- **Scrolls**: from stages, quests, or made at the Skill Shop from an Evility a unit already knows. Scrolls are how one character's Evility reaches the whole team.
+
+## How bonuses combine
+
+Bonuses of the same kind add up. Bonuses of different kinds multiply. So "more attack" plus "more damage" beats two of either. Total stat bonuses stop at +100%.
+
+## Good early buys
+
+- **EXP**: [Study Maniac](db:evilities/evility-379), [Study Nerd](db:evilities/evility-378), [Happy Song](db:evilities/evility-161), [SR Volunteer](db:evilities/evility-549).
+- **Auto-battle**: [D.I. Overclock](db:evilities/evility-556), +50% attack. It's Mao's; make scrolls for every attacker.
+- **Safety**: [Auto Recovery](db:evilities/evility-328), [Zombie Revival](db:evilities/evility-7).
+- **Movement**: [Teleport](db:evilities/evility-147).
+- **Boss damage**: [King's Dignity](db:evilities/evility-183), [Face the Formidable](db:evilities/evility-478).
+
+Search the [Evility database](db:evilities) for costs and who learns each one.

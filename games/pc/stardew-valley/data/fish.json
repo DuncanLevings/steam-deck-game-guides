@@ -1,0 +1,2788 @@
+{
+ "id": "fish",
+ "entries": [
+  {
+   "id": "fish-128",
+   "name": "Pufferfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Pirate Cove; Island west; Fable Reef; Beach (summer); Blue Moon Vineyard (summer); East Scarp village (summer); East Scarp orchard (summer)",
+   "season": "All year",
+   "time": "12:00–16:00",
+   "weather": "Dry days only",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-129",
+   "name": "Anchovy",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Beach (spring, fall); Blue Moon Vineyard (spring, summer, fall); East Scarp village (spring, fall); East Scarp orchard (spring); Hector's forest (spring); Underforge (spring)",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-130",
+   "name": "Tuna",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Pirate Cove; Island west; Fable Reef; Beach (summer, winter); Blue Moon Vineyard (summer, winter); East Scarp village (summer, winter); East Scarp orchard (summer, winter)",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-131",
+   "name": "Sardine",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach (spring, fall, winter); Blue Moon Vineyard (spring, fall, winter); East Scarp village (spring, fall, winter); East Scarp orchard (spring, summer, winter)",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-132",
+   "name": "Bream",
+   "tags": [
+    "all year"
+   ],
+   "where": "Your farm; Town river; Cindersap Forest; Blue Moon Vineyard; Far forest (west); Sunberry Village; Sunberry forest; Sunberry secret forest; Morris' property (winter); Shearwater Bridge (winter)",
+   "season": "All year",
+   "time": "18:00–2:00",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-136",
+   "name": "Largemouth Bass",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mountain lake; Adventurer's Summit; Far forest (west); Highlands; Junimo Woods (spring, summer, fall); East Scarp orchard; Fairy Pool; Sunberry mountain; Sunberry farm; Hector's forest; Underforge",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-137",
+   "name": "Smallmouth Bass",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Your farm (spring, fall); Town river (spring, fall); Cindersap Forest (spring, fall); Blue Moon Vineyard (spring, fall); Sunberry Village (spring, fall); Sunberry forest (spring, fall); Sunberry secret forest (spring, fall); East Scarp orchard (summer, fall); Hector's forest (summer, fall); Underforge (summer, fall)",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "difficulty": 28
+  },
+  {
+   "id": "fish-138",
+   "name": "Rainbow Trout",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "East Scarp deep mountains (spring); East Scarp orchard (spring, summer); Hector's forest (spring, summer); Underforge (spring, summer); Your farm (summer); Town river (summer); Mountain lake (summer); Cindersap Forest (summer); Adventurer's Summit (summer); Blue Moon Vineyard (summer); Far forest (west) (summer); Highlands (summer); Morris' property (summer); Shearwater Bridge (summer); East Scarp village (summer); Fairy Pool (summer); Sunberry Village (summer); Sunberry forest (summer); Sunberry mountain (summer); Sunberry farm (summer); Sunberry secret forest (summer)",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-139",
+   "name": "Salmon",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "East Scarp orchard (spring, summer, fall); East Scarp deep mountains (summer); Your farm (fall); Town river (fall); Cindersap Forest (fall); Blue Moon Vineyard (fall); Far forest (west) (fall); Morris' property (fall); Shearwater Bridge (fall); East Scarp village (fall); Hector's forest (fall); Underforge (fall)",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-140",
+   "name": "Walleye",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Your farm (fall); Town river (fall, winter); Mountain lake (fall, winter); Cindersap Forest (fall, winter); Adventurer's Summit (fall, winter); Blue Moon Vineyard (fall); Far forest (west) (fall); Highlands (fall, winter); Morris' property (fall); Shearwater Bridge (fall); Fairy Pool (fall, winter); Sunberry mountain (fall, winter); Sunberry farm (fall, winter)",
+   "season": "Fall, Winter",
+   "time": "12:00–2:00",
+   "weather": "Rain only",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-141",
+   "name": "Perch",
+   "tags": [
+    "spring",
+    "fall",
+    "winter"
+   ],
+   "where": "Fairy Pool (spring, fall, winter); Your farm (winter); Town river (winter); Mountain lake (winter); Cindersap Forest (winter); Adventurer's Summit (winter); Blue Moon Vineyard (winter); Highlands (winter); Morris' property (winter); Shearwater Bridge (winter); Sunberry Village (winter); Sunberry forest (winter); Sunberry mountain (winter); Sunberry farm (winter); Sunberry secret forest (winter)",
+   "season": "Spring, Fall, Winter",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-142",
+   "name": "Carp",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mountain lake (spring, summer, fall); Sewers; Mutant Bug Lair; Secret Woods; Adventurer's Summit (spring, summer, fall); Highlands (spring, fall, winter); East Scarp village; Fairy Pool (spring, summer, fall)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 15
+  },
+  {
+   "id": "fish-143",
+   "name": "Catfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Your farm (spring, fall); Town river (spring, fall, winter); Cindersap Forest (spring, fall, winter); Secret Woods; Witch's Swamp; Blue Moon Vineyard (spring, fall); Far forest (west) (spring, summer, fall); Junimo Woods (spring, summer, fall); Morris' property (spring, fall); Shearwater Bridge (spring, fall); Sunberry Village (spring, fall, winter); Sunberry forest (spring, fall, winter); Sunberry secret forest (spring, fall, winter)",
+   "season": "All year",
+   "time": "6:00–0:00",
+   "weather": "Rain only",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-144",
+   "name": "Pike",
+   "tags": [
+    "spring",
+    "summer",
+    "winter"
+   ],
+   "where": "Far forest (west) (spring, winter); Your farm (summer, winter); Town river (summer, winter); Cindersap Forest (summer, winter); Blue Moon Vineyard (summer, winter); Morris' property (summer, winter); Shearwater Bridge (summer, winter); East Scarp village (summer); Sunberry Village (summer, winter); Sunberry forest (summer, winter); Sunberry secret forest (summer, winter)",
+   "season": "Spring, Summer, Winter",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-145",
+   "name": "Sunfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Your farm (spring, summer); Town river (spring, summer); Cindersap Forest (spring, summer); Blue Moon Vineyard (spring, summer); Far forest (west) (spring); Sunberry Village (spring, summer); Sunberry forest (spring, summer); Sunberry secret forest (spring, summer)",
+   "season": "Spring, Summer",
+   "time": "6:00–19:00",
+   "weather": "Dry days only",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-146",
+   "name": "Red Mullet",
+   "tags": [
+    "summer",
+    "winter"
+   ],
+   "where": "Beach; Blue Moon Vineyard; East Scarp village; East Scarp orchard",
+   "season": "Summer, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-147",
+   "name": "Herring",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach (spring, winter); Blue Moon Vineyard (spring, winter); East Scarp village (spring, winter); East Scarp sea cave; East Scarp orchard (spring, winter)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-148",
+   "name": "Eel",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach (spring, fall); Blue Moon Vineyard (spring, fall); Fable Reef; East Scarp village (spring, fall); East Scarp orchard (spring, summer, fall); Hector's forest (summer); Underforge (summer)",
+   "season": "All year",
+   "time": "16:00–2:00",
+   "weather": "Rain only",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-149",
+   "name": "Octopus",
+   "tags": [
+    "all year"
+   ],
+   "where": "Night Market submarine; Island west; Fable Reef; Beach (summer); Blue Moon Vineyard (summer); East Scarp village (summer); East Scarp orchard (summer)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 95
+  },
+  {
+   "id": "fish-150",
+   "name": "Red Snapper",
+   "tags": [
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "where": "Beach; Blue Moon Vineyard; East Scarp village; East Scarp orchard",
+   "season": "Summer, Fall, Winter",
+   "time": "6:00–19:00",
+   "weather": "Rain only",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-151",
+   "name": "Squid",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Blue Moon Vineyard (winter); East Scarp village (winter); East Scarp orchard (winter)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-152",
+   "name": "Seaweed",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Night Market submarine; Blue Moon Vineyard; East Scarp village; East Scarp orchard",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 5
+  },
+  {
+   "id": "fish-153",
+   "name": "Green Algae",
+   "tags": [
+    "all year"
+   ],
+   "where": "Your farm; Town river; Mountain lake; Cindersap Forest; Sewers; Mutant Bug Lair; Desert pond; Witch's Swamp; Mines; Adventurer's Summit; Blue Moon Vineyard; Forbidden Maze (spring, summer, fall); Henchman's yard (spring, summer, fall); Highlands; East Scarp village; East Scarp sea cave; Deep Dark; East Scarp orchard; Fairy Pool; Sunberry Village; Sunberry forest; Sunberry mountain; Sunberry farm; Sunberry secret forest; Morris' property (winter); Shearwater Bridge (winter)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 5
+  },
+  {
+   "id": "fish-154",
+   "name": "Sea Cucumber",
+   "tags": [
+    "all year"
+   ],
+   "where": "Night Market submarine; East Scarp sea cave; East Scarp village (summer, fall, winter); Beach (fall, winter); Blue Moon Vineyard (fall, winter); East Scarp orchard (winter)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-155",
+   "name": "Super Cucumber",
+   "tags": [
+    "all year"
+   ],
+   "where": "Night Market submarine; Island south beach; Island south-east beach; Pirate Cove; Island west; Fable Reef; Beach (summer, fall); Blue Moon Vineyard (summer, fall); East Scarp village (summer, fall, winter); East Scarp orchard (summer)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-156",
+   "name": "Ghostfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mines; Diamond Cavern; Deep Dark",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-157",
+   "name": "White Algae",
+   "tags": [
+    "all year"
+   ],
+   "where": "Sewers; Mutant Bug Lair; Witch's Swamp; Mines; Forbidden Maze (spring, summer, fall); Henchman's yard (spring, summer, fall); East Scarp sea cave; Deep Dark",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 5
+  },
+  {
+   "id": "fish-158",
+   "name": "Stonefish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Highlands Cavern; Deep Dark",
+   "season": "All year",
+   "time": "Any time",
+   "level": 3,
+   "difficulty": 65
+  },
+  {
+   "id": "fish-159",
+   "name": "Crimsonfish",
+   "tags": [
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Summer",
+   "time": "Any time",
+   "level": 5,
+   "difficulty": 95,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-160",
+   "name": "Angler",
+   "tags": [
+    "fall"
+   ],
+   "where": "Town river",
+   "season": "Fall",
+   "time": "Any time",
+   "level": 3,
+   "difficulty": 85,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-161",
+   "name": "Ice Pip",
+   "tags": [
+    "all year"
+   ],
+   "where": "Diamond Cavern; East Scarp deep mountains (winter)",
+   "season": "All year",
+   "time": "Any time",
+   "level": 5,
+   "difficulty": 85
+  },
+  {
+   "id": "fish-162",
+   "name": "Lava Eel",
+   "tags": [
+    "all year"
+   ],
+   "where": "Volcano top",
+   "season": "All year",
+   "time": "Any time",
+   "level": 7,
+   "difficulty": 90
+  },
+  {
+   "id": "fish-163",
+   "name": "Legend",
+   "tags": [
+    "spring"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring",
+   "time": "Any time",
+   "level": 10,
+   "difficulty": 110,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-164",
+   "name": "Sandfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Desert pond",
+   "season": "All year",
+   "time": "6:00–20:00",
+   "difficulty": 65
+  },
+  {
+   "id": "fish-165",
+   "name": "Scorpion Carp",
+   "tags": [
+    "all year"
+   ],
+   "where": "Desert pond",
+   "season": "All year",
+   "time": "6:00–20:00",
+   "level": 4,
+   "difficulty": 90
+  },
+  {
+   "id": "fish-267",
+   "name": "Flounder",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach (spring, summer); Island south beach; Island south-east beach; Pirate Cove; Island west; Blue Moon Vineyard (spring, summer); Fable Reef; East Scarp village (spring, summer); East Scarp orchard (summer)",
+   "season": "All year",
+   "time": "6:00–20:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-269",
+   "name": "Midnight Carp",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island west; Island north; Last floor of the Sunberry mines; Mountain lake (fall, winter); Cindersap Forest (fall, winter); Adventurer's Summit (fall, winter); Highlands (fall, winter); Morris' property (fall, winter); Shearwater Bridge (fall, winter); East Scarp village (fall, winter); Fairy Pool (fall, winter)",
+   "season": "All year",
+   "time": "22:00–2:00",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-372",
+   "name": "Clam",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-682",
+   "name": "Mutant Carp",
+   "tags": [
+    "all year"
+   ],
+   "where": "Sewers",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 80,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-698",
+   "name": "Sturgeon",
+   "tags": [
+    "all year"
+   ],
+   "where": "East Scarp orchard (spring, fall); Hector's forest (spring, fall); Underforge (spring, fall); Mountain lake (summer, winter); Highlands (summer, winter); Fairy Pool (summer, winter); Sunberry mountain (summer, winter); Sunberry farm (summer, winter); Adventurer's Summit (winter)",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 78
+  },
+  {
+   "id": "fish-699",
+   "name": "Tiger Trout",
+   "tags": [
+    "all year"
+   ],
+   "where": "East Scarp deep mountains (spring, summer, fall); East Scarp orchard; Hector's forest; Underforge; Your farm (fall, winter); Town river (fall, winter); Cindersap Forest (fall, winter); Blue Moon Vineyard (fall, winter); Far forest (west) (fall); Morris' property (fall, winter); Shearwater Bridge (fall, winter); Sunberry Village (fall, winter); Sunberry forest (fall, winter); Sunberry secret forest (fall, winter)",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-700",
+   "name": "Bullhead",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mountain lake; Adventurer's Summit; Highlands; Fairy Pool (spring, summer, fall); Sunberry mountain; Sunberry farm",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 46
+  },
+  {
+   "id": "fish-701",
+   "name": "Tilapia",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island west; Island north; Beach (summer, fall); Blue Moon Vineyard (summer, fall); East Scarp village (summer, fall); East Scarp orchard (summer, fall)",
+   "season": "All year",
+   "time": "6:00–14:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-702",
+   "name": "Chub",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mountain lake; Cindersap Forest; Adventurer's Summit; Highlands; Fairy Pool; Sunberry mountain; Sunberry farm",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-704",
+   "name": "Dorado",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Far forest (west) (spring, summer, fall); Cindersap Forest (summer); Sunberry forest (summer); Sunberry secret forest (summer)",
+   "season": "Spring, Summer, Fall",
+   "time": "6:00–19:00",
+   "difficulty": 78
+  },
+  {
+   "id": "fish-705",
+   "name": "Albacore",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Beach; Blue Moon Vineyard; East Scarp village; East Scarp orchard",
+   "season": "Fall, Winter",
+   "time": "6:00–11:00, 18:00–2:00",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-706",
+   "name": "Shad",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Your farm; Town river; Cindersap Forest; Blue Moon Vineyard; Morris' property; Shearwater Bridge",
+   "season": "Spring, Summer, Fall",
+   "time": "9:00–2:00",
+   "weather": "Rain only",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-707",
+   "name": "Lingcod",
+   "tags": [
+    "winter"
+   ],
+   "where": "Your farm; Town river; Mountain lake; Cindersap Forest; Adventurer's Summit; Blue Moon Vineyard; Far forest (west); Highlands; Morris' property; Shearwater Bridge; Fairy Pool",
+   "season": "Winter",
+   "time": "Any time",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-708",
+   "name": "Halibut",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach (spring, summer, winter); Blue Moon Vineyard; East Scarp village (spring, summer, winter); East Scarp orchard (spring, summer, winter)",
+   "season": "All year",
+   "time": "6:00–11:00, 19:00–2:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-715",
+   "name": "Lobster",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-716",
+   "name": "Crayfish",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any river or lake on the mainland",
+   "season": "All year"
+  },
+  {
+   "id": "fish-717",
+   "name": "Crab",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-718",
+   "name": "Cockle",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-719",
+   "name": "Mussel",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-720",
+   "name": "Shrimp",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-721",
+   "name": "Snail",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any river or lake on the mainland",
+   "season": "All year"
+  },
+  {
+   "id": "fish-722",
+   "name": "Periwinkle",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any river or lake on the mainland",
+   "season": "All year"
+  },
+  {
+   "id": "fish-723",
+   "name": "Oyster",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: Any beach",
+   "season": "All year"
+  },
+  {
+   "id": "fish-734",
+   "name": "Woodskip",
+   "tags": [
+    "all year"
+   ],
+   "where": "Secret Woods; Junimo Woods (spring, summer, fall)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-775",
+   "name": "Glacierfish",
+   "tags": [
+    "winter"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Winter",
+   "time": "Any time",
+   "level": 7,
+   "difficulty": 100,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-795",
+   "name": "Void Salmon",
+   "tags": [
+    "all year"
+   ],
+   "where": "Witch's Swamp; Forbidden Maze (spring, summer, fall); Henchman's yard (spring, summer, fall)",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-796",
+   "name": "Slimejack",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mutant Bug Lair",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-798",
+   "name": "Midnight Squid",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Night Market submarine",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-799",
+   "name": "Spook Fish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Night Market submarine",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-800",
+   "name": "Blobfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Night Market submarine",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-836",
+   "name": "Stingray",
+   "tags": [
+    "all year"
+   ],
+   "where": "Pirate Cove; Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-837",
+   "name": "Lionfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-838",
+   "name": "Blue Discus",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island west; Island north",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-sea-jelly",
+   "name": "Sea Jelly",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Night Market submarine; Island south beach; Island south-east beach; Pirate Cove; Island west; Blue Moon Vineyard; Fable Reef",
+   "season": "All year",
+   "time": "Any time"
+  },
+  {
+   "id": "fish-cave-jelly",
+   "name": "Cave Jelly",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mines; Highlands Cavern; Diamond Cavern",
+   "season": "All year",
+   "time": "Any time"
+  },
+  {
+   "id": "fish-river-jelly",
+   "name": "River Jelly",
+   "tags": [
+    "all year"
+   ],
+   "where": "Town river; Mountain lake; Cindersap Forest; Desert pond; Secret Woods; Island west; Island north; Adventurer's Summit; Blue Moon Vineyard; Far forest (west); Highlands; Junimo Woods; Morris' property; Shearwater Bridge; Sprite Spring",
+   "season": "All year",
+   "time": "Any time"
+  },
+  {
+   "id": "fish-goby",
+   "name": "Goby",
+   "tags": [
+    "all year"
+   ],
+   "where": "Cindersap Forest",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-sve-baby-lunaloo",
+   "name": "Baby Lunaloo",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "17:00–2:00",
+   "difficulty": 15
+  },
+  {
+   "id": "fish-sve-bonefish",
+   "name": "Bonefish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Crimson Badlands",
+   "season": "All year",
+   "time": "Any time",
+   "level": 5,
+   "difficulty": 70
+  },
+  {
+   "id": "fish-sve-bull-trout",
+   "name": "Bull Trout",
+   "tags": [
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "where": "Far forest (west) (summer, winter); Mountain lake (fall, winter); Cindersap Forest (fall, winter); Adventurer's Summit (fall, winter); Highlands (fall, winter)",
+   "season": "Summer, Fall, Winter",
+   "time": "Any time",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-sve-butterfish",
+   "name": "Butterfish",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Morris' property (spring, summer, fall); Shearwater Bridge (spring, summer, fall); Far forest (west) (summer)",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "weather": "Dry days only",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-sve-clownfish",
+   "name": "Clownfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west",
+   "season": "All year",
+   "time": "10:00–17:00",
+   "level": 3,
+   "difficulty": 45
+  },
+  {
+   "id": "fish-sve-daggerfish",
+   "name": "Daggerfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-sve-dulse-seaweed",
+   "name": "Dulse Seaweed",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach; Blue Moon Vineyard; Fable Reef",
+   "season": "All year",
+   "time": "Any time"
+  },
+  {
+   "id": "fish-sve-frog",
+   "name": "Frog",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Summer",
+   "time": "18:00–2:00",
+   "weather": "Rain only",
+   "level": 5,
+   "difficulty": 70
+  },
+  {
+   "id": "fish-sve-gemfish",
+   "name": "Gemfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Highlands Cavern",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 100
+  },
+  {
+   "id": "fish-sve-goldenfish",
+   "name": "Glowfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Junimo Woods; Sprite Spring",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-sve-grass-carp",
+   "name": "Grass Carp",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Secret Woods",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-sve-king-salmon",
+   "name": "King Salmon",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Far forest (west)",
+   "season": "Spring, Summer",
+   "time": "6:00–20:00",
+   "level": 8,
+   "difficulty": 80
+  },
+  {
+   "id": "fish-sve-kittyfish",
+   "name": "Kittyfish",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Shearwater Bridge",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "level": 8,
+   "difficulty": 85
+  },
+  {
+   "id": "fish-sve-lunaloo",
+   "name": "Lunaloo",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "17:00–2:00",
+   "level": 5,
+   "difficulty": 70
+  },
+  {
+   "id": "fish-sve-meteor-carp",
+   "name": "Meteor Carp",
+   "tags": [
+    "all year"
+   ],
+   "where": "Junimo Woods; Sprite Spring",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-sve-minnow",
+   "name": "Minnow",
+   "tags": [
+    "all year"
+   ],
+   "where": "Your farm (spring, summer, fall); Town river; Mountain lake; Cindersap Forest; Adventurer's Summit (spring, summer, fall); Blue Moon Vineyard; Morris' property; Shearwater Bridge",
+   "season": "All year",
+   "time": "6:00–18:00",
+   "weather": "Dry days only",
+   "difficulty": 1
+  },
+  {
+   "id": "fish-sve-puppyfish",
+   "name": "Puppyfish",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Shearwater Bridge (spring, summer, fall); Far forest (west) (summer)",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "difficulty": 90
+  },
+  {
+   "id": "fish-sve-radioactive-bass",
+   "name": "Radioactive Bass",
+   "tags": [
+    "all year"
+   ],
+   "where": "Sewers",
+   "season": "All year",
+   "time": "Any time",
+   "level": 10,
+   "difficulty": 90
+  },
+  {
+   "id": "fish-sve-sea-sponge",
+   "name": "Sea Sponge",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-sve-seahorse",
+   "name": "Seahorse",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "8:00–17:00",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-sve-shiny-lunaloo",
+   "name": "Shiny Lunaloo",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "17:00–2:00",
+   "level": 8,
+   "difficulty": 110
+  },
+  {
+   "id": "fish-sve-snatcher-worm",
+   "name": "Snatcher Worm",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mutant Bug Lair",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-sve-starfish",
+   "name": "Starfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Beach (spring, summer, winter); Island south beach; Island south-east beach; Island west; Blue Moon Vineyard (spring, summer, winter)",
+   "season": "All year",
+   "time": "6:00–22:00",
+   "level": 5,
+   "difficulty": 75
+  },
+  {
+   "id": "fish-sve-torpedo-trout",
+   "name": "Torpedo Trout",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-sve-undeadfish",
+   "name": "Undeadfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Crimson Badlands",
+   "season": "All year",
+   "time": "Any time",
+   "level": 5,
+   "difficulty": 80
+  },
+  {
+   "id": "fish-sve-void-eel",
+   "name": "Void Eel",
+   "tags": [
+    "all year"
+   ],
+   "where": "Witch's Swamp",
+   "season": "All year",
+   "time": "Any time",
+   "level": 8,
+   "difficulty": 100
+  },
+  {
+   "id": "fish-sve-water-grub",
+   "name": "Water Grub",
+   "tags": [
+    "all year"
+   ],
+   "where": "Mutant Bug Lair",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-sve-viper-eel",
+   "name": "Viper Eel",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-sve-alligator",
+   "name": "Alligator",
+   "tags": [
+    "all year"
+   ],
+   "where": "Forbidden Maze; Henchman's yard",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-sve-shark",
+   "name": "Shark",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 110
+  },
+  {
+   "id": "fish-sve-ocean-sunfish",
+   "name": "Ocean Sunfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "weather": "Dry days only",
+   "difficulty": 90
+  },
+  {
+   "id": "fish-sve-highlands-bass",
+   "name": "Highlands Bass",
+   "tags": [
+    "all year"
+   ],
+   "where": "Highlands",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-sve-tadpole",
+   "name": "Tadpole",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 3
+  },
+  {
+   "id": "fish-sve-barred-knifejaw",
+   "name": "Barred Knifejaw",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "6:00–20:00",
+   "difficulty": 65
+  },
+  {
+   "id": "fish-sve-diamond-carp",
+   "name": "Diamond Carp",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-sve-blue-tang",
+   "name": "Blue Tang",
+   "tags": [
+    "all year"
+   ],
+   "where": "Island south beach; Island south-east beach; Island west; Fable Reef",
+   "season": "All year",
+   "time": "6:00–20:00",
+   "weather": "Dry days only",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-sve-fiber-goby",
+   "name": "Fiber Goby",
+   "tags": [
+    "all year"
+   ],
+   "where": "Highlands",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-sve-arrowhead-shark",
+   "name": "Arrowhead Shark",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 95
+  },
+  {
+   "id": "fish-sve-swamp-crab",
+   "name": "Swamp Crab",
+   "tags": [
+    "all year"
+   ],
+   "where": "Forbidden Maze; Henchman's yard",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-sve-wolf-snapper",
+   "name": "Wolf Snapper",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Shearwater Bridge",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "level": 10,
+   "difficulty": 110,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-sve-goldfish",
+   "name": "Goldfish",
+   "tags": [
+    "spring"
+   ],
+   "where": "Town river; Blue Moon Vineyard",
+   "season": "Spring",
+   "time": "10:00–17:00",
+   "weather": "Dry days only",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-sve-gar",
+   "name": "Gar",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Cindersap Forest; Far forest (west)",
+   "season": "Summer, Fall",
+   "time": "6:00–20:00",
+   "weather": "Rain only",
+   "level": 5,
+   "difficulty": 85
+  },
+  {
+   "id": "fish-sve-turretfish",
+   "name": "Turretfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fable Reef",
+   "season": "All year",
+   "time": "Any time",
+   "level": 10,
+   "difficulty": 150,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-esc-ornate-nudibranch",
+   "name": "Ornate Nudibranch",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: estidepools",
+   "season": "All year"
+  },
+  {
+   "id": "fish-esc-cerulean-nudibranch",
+   "name": "Cerulean Nudibranch",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: estidepools",
+   "season": "All year"
+  },
+  {
+   "id": "fish-esc-sea-bunny-nudibranch",
+   "name": "Sea Bunny Nudibranch",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: estidepools",
+   "season": "All year"
+  },
+  {
+   "id": "fish-esc-sunset-nudibranch",
+   "name": "Sunset Nudibranch",
+   "tags": [
+    "fall"
+   ],
+   "where": "East Scarp village; East Scarp sea cave",
+   "season": "Fall",
+   "time": "10:00–18:00",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-esc-golden-trout",
+   "name": "Golden Trout",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "East Scarp deep mountains",
+   "season": "Spring, Summer, Fall",
+   "time": "6:00–12:00",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-esc-kokanee-salmon",
+   "name": "Kokanee Salmon",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "East Scarp deep mountains",
+   "season": "Spring, Summer, Fall",
+   "time": "11:00–20:00",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-esc-king-carp",
+   "name": "King Carp",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "East Scarp deep mountains",
+   "season": "Spring, Summer, Fall",
+   "time": "10:00–18:00",
+   "level": 8,
+   "difficulty": 90
+  },
+  {
+   "id": "fish-esc-fairy-betta",
+   "name": "Fairy Betta",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "East Scarp orchard; Hector's forest; Underforge",
+   "season": "Spring, Summer, Fall",
+   "time": "6:00–20:00",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-esc-obsidian-maw",
+   "name": "Obsidian Maw",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fairy Pool",
+   "season": "All year",
+   "time": "12:00–0:00",
+   "weather": "Rain only",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-esc-slime-barbel",
+   "name": "Slime Barbel",
+   "tags": [
+    "all year"
+   ],
+   "where": "Fairy Pool",
+   "season": "All year",
+   "time": "16:00–0:00",
+   "weather": "Dry days only",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-rsv-bladetail-sturgeon",
+   "name": "Bladetail Sturgeon",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; The Ridge (summer, fall, winter); Ridge Falls (summer, fall, winter)",
+   "season": "All year",
+   "time": "12:00–16:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-caped-tree-frog",
+   "name": "Caped Tree Frog",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; The Ridge (spring, summer, fall)",
+   "season": "All year",
+   "time": "7:00–12:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-rsv-cardia-septal-jellyfish",
+   "name": "Cardia Septal Jellyfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridge Forest (spring, fall, winter)",
+   "season": "All year",
+   "time": "20:00–2:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-crimson-spiked-clam",
+   "name": "Crimson Spiked Clam",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridge Forest (spring, summer, winter)",
+   "season": "All year",
+   "time": "10:00–16:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-cutthroat-trout",
+   "name": "Cutthroat Trout",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "The Ridge; Ridge Falls; Ridge Forest; Ridgeside Village; Summit Farm",
+   "season": "Spring, Summer, Fall",
+   "time": "6:00–21:00",
+   "difficulty": 10
+  },
+  {
+   "id": "fish-rsv-deep-ridge-angler",
+   "name": "Deep Ridge Angler",
+   "tags": [
+    "winter"
+   ],
+   "where": "Ridge Forest",
+   "season": "Winter",
+   "time": "Any time",
+   "level": 7,
+   "difficulty": 100,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-rsv-fairytale-lionfish",
+   "name": "Fairytale Lionfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridge Falls (spring, summer, fall)",
+   "season": "All year",
+   "time": "11:00–20:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-fixer-eel",
+   "name": "Fixer Eel",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridgeside Village (summer, fall, winter); Summit Farm (summer, fall, winter)",
+   "season": "All year",
+   "time": "14:00–19:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-golden-rose-fin",
+   "name": "Golden Rose Fin",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridge Falls (spring, fall, winter)",
+   "season": "All year",
+   "time": "7:00–19:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-harvester-trout",
+   "name": "Harvester Trout",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridgeside Village (spring, fall, winter); Summit Farm (spring, fall, winter)",
+   "season": "All year",
+   "time": "8:00–16:00",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-rsv-lullaby-carp",
+   "name": "Lullaby Carp",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridge Falls (spring, summer, winter)",
+   "season": "All year",
+   "time": "15:00–2:00",
+   "difficulty": 69
+  },
+  {
+   "id": "fish-rsv-mountain-redbelly-dace",
+   "name": "Mountain Redbelly Dace",
+   "tags": [
+    "all year"
+   ],
+   "where": "The Ridge; Ridge Falls; Ridge Forest; Ridgeside Village; Summit Farm",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-rsv-mountain-whitefish",
+   "name": "Mountain Whitefish",
+   "tags": [
+    "all year"
+   ],
+   "where": "The Ridge",
+   "season": "All year",
+   "time": "6:00–19:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-rsv-pebble-back-crab",
+   "name": "Pebble Back Crab",
+   "tags": [
+    "all year"
+   ],
+   "where": "Ridge Pond; Ridge Forest (spring, summer, winter)",
+   "season": "All year",
+   "time": "15:00–22:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-rsv-ridge-bluegill",
+   "name": "Ridge Bluegill",
+   "tags": [
+    "spring",
+    "fall",
+    "winter"
+   ],
+   "where": "Ridge Falls; Ridge Forest",
+   "season": "Spring, Fall, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-rsv-ridgeside-bass",
+   "name": "Ridgeside Bass",
+   "tags": [
+    "all year"
+   ],
+   "where": "The Ridge; Ridge Falls; Ridge Forest; Ridgeside Village; Summit Farm",
+   "season": "All year",
+   "time": "6:00–1:00",
+   "difficulty": 10
+  },
+  {
+   "id": "fish-rsv-skulpin-fish",
+   "name": "Skulpin Fish",
+   "tags": [
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "where": "The Ridge; Ridge Falls; Ridge Forest; Ridgeside Village; Summit Farm",
+   "season": "Summer, Fall, Winter",
+   "time": "6:00–20:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-rsv-sockeye-salmon",
+   "name": "Sockeye Salmon",
+   "tags": [
+    "fall"
+   ],
+   "where": "Ridgeside Village",
+   "season": "Fall",
+   "time": "Any time",
+   "level": 7,
+   "difficulty": 100,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-rsv-waterfall-snakehead",
+   "name": "Waterfall Snakehead",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Ridge Falls",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "level": 7,
+   "difficulty": 100,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-sbv-azurean-carp",
+   "name": "Azurean Carp",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Sunberry mountain; Sunberry farm",
+   "season": "Spring, Summer, Fall",
+   "time": "Any time",
+   "difficulty": 15
+  },
+  {
+   "id": "fish-sbv-barkfish",
+   "name": "Barkfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Sunberry forest; Sunberry secret forest",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-sbv-bonbon-fish",
+   "name": "Bonbon Fish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Sunberry mountain; Sunberry farm",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-sbv-bubbly-betta",
+   "name": "Bubbly Betta",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Sunberry forest",
+   "season": "Spring, Winter",
+   "time": "Any time",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-sbv-chartreuse-tilapia",
+   "name": "Chartreuse Tilapia",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Sunberry forest; Sunberry secret forest",
+   "season": "Summer, Fall",
+   "time": "6:00–14:00",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-sbv-eeltailed-catfish",
+   "name": "Eel-tailed Catfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Sunberry forest",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "weather": "Rain only",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-sbv-emerald-snapper",
+   "name": "Emerald Snapper",
+   "tags": [
+    "summer",
+    "fall",
+    "winter"
+   ],
+   "where": "Sunberry Village",
+   "season": "Summer, Fall, Winter",
+   "time": "6:00–19:00",
+   "weather": "Rain only",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-sbv-firetail-guppy",
+   "name": "Fire-tail Guppy",
+   "tags": [
+    "fall"
+   ],
+   "where": "Sunberry Village",
+   "season": "Fall",
+   "time": "17:00–2:00",
+   "weather": "Dry days only",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-sbv-mothfish",
+   "name": "Mothfish",
+   "tags": [
+    "crab pot"
+   ],
+   "where": "Crab pot: skellady.SBVCP.freshwater",
+   "season": "All year"
+  },
+  {
+   "id": "fish-sbv-najelfish",
+   "name": "Najelfish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Sunberry mountain; Sunberry farm",
+   "season": "All year",
+   "time": "6:00–22:00",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-sbv-sea-cow",
+   "name": "Sea Cow",
+   "tags": [
+    "spring",
+    "summer",
+    "fall"
+   ],
+   "where": "Sunberry forest (spring, fall); Sunberry Village (summer)",
+   "season": "Spring, Summer, Fall",
+   "time": "6:00–18:00",
+   "level": 1,
+   "difficulty": 20
+  },
+  {
+   "id": "fish-sbv-aberrant",
+   "name": "Aberrant",
+   "tags": [
+    "all year"
+   ],
+   "where": "Last floor of the Sunberry mines",
+   "season": "All year",
+   "time": "Any time",
+   "level": 7,
+   "difficulty": 95,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-sbv-angler-jr",
+   "name": "Angler Jr.",
+   "tags": [
+    "fall"
+   ],
+   "where": "Sunberry secret forest",
+   "season": "Fall",
+   "time": "Any time",
+   "level": 5,
+   "difficulty": 85,
+   "once": "Yes, only once"
+  },
+  {
+   "id": "fish-sns-salmon-of-knowledge",
+   "name": "Salmon of Knowledge",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Druid Grove; Pocket Dimension",
+   "season": "Spring, Summer",
+   "time": "6:00–0:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-sns-fastitocalon",
+   "name": "Fastitocalon",
+   "tags": [
+    "all year"
+   ],
+   "where": "Druid Grove; Pocket Dimension",
+   "season": "All year",
+   "time": "6:00–0:00",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-sns-pallid-sailfin",
+   "name": "Pallid Sailfin",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Druid Grove; Pocket Dimension",
+   "season": "Spring, Winter",
+   "time": "6:00–0:00",
+   "weather": "Dry days only",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-sns-giant-dragonfish",
+   "name": "Giant Dragonfish",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Druid Grove; Pocket Dimension",
+   "season": "Fall, Winter",
+   "time": "6:00–0:00",
+   "weather": "Rain only",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-sns-five-lined-constellation-fish",
+   "name": "Five-Lined Constellation Fish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Druid Grove; Pocket Dimension",
+   "season": "Summer, Fall",
+   "time": "6:00–0:00",
+   "weather": "Dry days only",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-sns-goldie-the-battery-powered-fish",
+   "name": "Goldie the Battery-Powered Fish",
+   "tags": [
+    "all year"
+   ],
+   "where": "Druid Tower",
+   "season": "All year",
+   "time": "Any time",
+   "difficulty": 95
+  },
+  {
+   "id": "fish-fbz-addis-butterflyfish",
+   "name": "Addis Butterflyfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island south beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-fbz-american-lobster",
+   "name": "American Lobster",
+   "tags": [
+    "spring",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Spring, Fall",
+   "time": "6:00–18:00",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-fbz-angelfish",
+   "name": "Angelfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-fbz-atlantic-cod",
+   "name": "Atlantic Cod",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Island south-east beach",
+   "season": "Spring, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-fbz-atlantic-salmon",
+   "name": "Atlantic Salmon",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Town river",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-fbz-betta",
+   "name": "Betta",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Summer",
+   "time": "6:00–19:00",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-fbz-billfish",
+   "name": "Billfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island south-east beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 90
+  },
+  {
+   "id": "fish-fbz-bitterling",
+   "name": "Bitterling",
+   "tags": [
+    "spring",
+    "fall"
+   ],
+   "where": "Town river",
+   "season": "Spring, Fall",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-black-sea-bass",
+   "name": "Black Sea Bass",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-fbz-bluefish",
+   "name": "Bluefish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Desert pond",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-fbz-butterfish",
+   "name": "Butterfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island west",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-fbz-char",
+   "name": "Char",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island west",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 65
+  },
+  {
+   "id": "fish-fbz-clown-triggerfish",
+   "name": "Clown Triggerfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island south beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-cobia",
+   "name": "Cobia",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Desert pond",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-fbz-copper-banded-butterflyfish",
+   "name": "Copper Banded Butterflyfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island west",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-fbz-crucian-carp",
+   "name": "Crucian Carp",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "difficulty": 15
+  },
+  {
+   "id": "fish-fbz-dab",
+   "name": "Dab",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Mountain lake",
+   "season": "Fall, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-fbz-dace",
+   "name": "Dace",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Town river",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-fbz-drums",
+   "name": "Drums",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Beach",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-emperor-angelfish",
+   "name": "Emperor Angelfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island south-east beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 45
+  },
+  {
+   "id": "fish-fbz-flame-angelfish",
+   "name": "Flame Angelfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island south beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-fbz-flatfish",
+   "name": "Flatfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Summer, Fall",
+   "time": "6:00–19:00",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-fbz-frog",
+   "name": "Frog",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Spring, Summer",
+   "time": "6:00–18:00",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-fbz-goldfish",
+   "name": "Goldfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Town river",
+   "season": "Summer, Fall",
+   "time": "6:00–19:00",
+   "difficulty": 15
+  },
+  {
+   "id": "fish-fbz-gray-triggerfish",
+   "name": "Gray Triggerfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 65
+  },
+  {
+   "id": "fish-fbz-grouper",
+   "name": "Grouper",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-fbz-haddock",
+   "name": "Haddock",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island south beach",
+   "season": "Summer, Fall",
+   "time": "6:00–19:00",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-fbz-hake",
+   "name": "Hake",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Spring, Summer",
+   "time": "6:00–19:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-hammerhead-shark",
+   "name": "Hammerhead Shark",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island south beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 90
+  },
+  {
+   "id": "fish-fbz-horse-mackerel",
+   "name": "Horse Mackerel",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-fbz-jack",
+   "name": "Jack",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island west",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-fbz-king-salmon",
+   "name": "King Salmon",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 80
+  },
+  {
+   "id": "fish-fbz-koi",
+   "name": "Koi",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Town river",
+   "season": "Spring, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 15
+  },
+  {
+   "id": "fish-fbz-loach",
+   "name": "Loach",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Spring, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-mackerel",
+   "name": "Mackerel",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island south-east beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-fbz-mahi-mahi",
+   "name": "Mahi Mahi",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Island south-east beach",
+   "season": "Spring, Winter",
+   "time": "Any time",
+   "difficulty": 90
+  },
+  {
+   "id": "fish-fbz-monkfish",
+   "name": "Monkfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "6:00–18:00",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-fbz-mullet",
+   "name": "Mullet",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Winter",
+   "time": "Any time",
+   "difficulty": 60
+  },
+  {
+   "id": "fish-fbz-oarfish",
+   "name": "Oarfish",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Beach",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-fbz-olive-flounder",
+   "name": "Olive Flounder",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Beach",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-fbz-opah",
+   "name": "Opah",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-fbz-pale-chub",
+   "name": "Pale Chub",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Town river",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-parcula-clownfish",
+   "name": "Parcula Clownfish",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island south beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-fbz-piranha",
+   "name": "Piranha",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Spring, Winter",
+   "time": "Any time",
+   "difficulty": 85
+  },
+  {
+   "id": "fish-fbz-pollock",
+   "name": "Pollock",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Island west",
+   "season": "Spring, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-porgies",
+   "name": "Porgies",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Island west",
+   "season": "Spring, Winter",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-fbz-purple-sailfin-tang",
+   "name": "Purple Sailfin Tang",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island south beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 70
+  },
+  {
+   "id": "fish-fbz-ray",
+   "name": "Ray",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Spring, Summer",
+   "time": "6:00–19:00",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-fbz-california-sheephead",
+   "name": "California Sheephead",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Desert pond",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-fbz-redfish",
+   "name": "Redfish",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Island west",
+   "season": "Spring, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 50
+  },
+  {
+   "id": "fish-fbz-reticulated-dragonet",
+   "name": "Reticulated Dragonet",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-seahorse",
+   "name": "Seahorse",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 10
+  },
+  {
+   "id": "fish-fbz-shark",
+   "name": "Shark",
+   "tags": [
+    "fall",
+    "winter"
+   ],
+   "where": "Beach",
+   "season": "Fall, Winter",
+   "time": "Any time",
+   "difficulty": 90
+  },
+  {
+   "id": "fish-fbz-skate",
+   "name": "Skate",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island west",
+   "season": "Spring, Summer",
+   "time": "6:00–19:00",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-fbz-snapper",
+   "name": "Snapper",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 35
+  },
+  {
+   "id": "fish-fbz-striped-bass",
+   "name": "Striped Bass",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-surgeonfish",
+   "name": "Surgeonfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island south beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 65
+  },
+  {
+   "id": "fish-fbz-sweet-fish",
+   "name": "Sweet Fish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Town river",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-polliwog",
+   "name": "Polliwog",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Town river",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-fbz-tautog",
+   "name": "Tautog",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 25
+  },
+  {
+   "id": "fish-fbz-tilefish",
+   "name": "Tilefish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-chillipepper-rockfish",
+   "name": "Chillipepper Rockfish",
+   "tags": [
+    "spring",
+    "fall"
+   ],
+   "where": "Desert pond",
+   "season": "Spring, Fall",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-cowcod",
+   "name": "Cowcod",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-cusk",
+   "name": "Cusk",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Island north",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-flat-needlefish",
+   "name": "Needlefish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-golden-trout",
+   "name": "Golden Trout",
+   "tags": [
+    "spring",
+    "winter"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Winter",
+   "time": "6:00–19:00",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-ladyfish",
+   "name": "Ladyfish",
+   "tags": [
+    "spring",
+    "fall"
+   ],
+   "where": "Desert pond",
+   "season": "Spring, Fall",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-rainbow-runner",
+   "name": "Rainbow Runner",
+   "tags": [
+    "spring",
+    "fall"
+   ],
+   "where": "Mountain lake",
+   "season": "Spring, Fall",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-swordfish",
+   "name": "Swordfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 75
+  },
+  {
+   "id": "fish-fbz-turbot",
+   "name": "Turbot",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Mountain lake",
+   "season": "Summer, Fall",
+   "time": "6:00–19:00",
+   "difficulty": 20
+  },
+  {
+   "id": "fish-fbz-dover-sole",
+   "name": "Dover Sole",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Beach",
+   "season": "Spring, Summer",
+   "time": "6:00–19:00",
+   "difficulty": 30
+  },
+  {
+   "id": "fish-fbz-florida-gar",
+   "name": "Florida Gar",
+   "tags": [
+    "spring",
+    "summer"
+   ],
+   "where": "Cindersap Forest",
+   "season": "Spring, Summer",
+   "time": "Any time",
+   "difficulty": 65
+  },
+  {
+   "id": "fish-fbz-kelp-bass",
+   "name": "Kelp Bass",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 55
+  },
+  {
+   "id": "fish-fbz-oyster-toadfish",
+   "name": "Oyster Toadfish",
+   "tags": [
+    "spring",
+    "fall"
+   ],
+   "where": "Beach",
+   "season": "Spring, Fall",
+   "time": "6:00–19:00",
+   "difficulty": 40
+  },
+  {
+   "id": "fish-fbz-porkfish",
+   "name": "Porkfish",
+   "tags": [
+    "summer",
+    "fall"
+   ],
+   "where": "Island south beach",
+   "season": "Summer, Fall",
+   "time": "Any time",
+   "difficulty": 60
+  }
+ ]
+}

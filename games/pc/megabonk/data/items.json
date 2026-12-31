@@ -1,0 +1,945 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "battery",
+   "name": "Battery",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Attack speed +8% each",
+   "price": "5 Silver",
+   "how": "[Cooldown Tome level 5, in one run](step:03-forest-errands-cooldown-agility)"
+  },
+  {
+   "id": "borgar",
+   "name": "Borgar",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "A kill has a 2% chance to drop a burger, +1% per extra copy. It heals 8 HP plus 2 per copy, and 8% of max HP",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "boss-buster",
+   "name": "Boss Buster",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Damage to elites and bosses +15% each",
+   "price": "5 Silver",
+   "how": "[Stage boss dead under 30 s](step:03-forest-errands-fast-bosses)"
+  },
+  {
+   "id": "cactus",
+   "name": "Cactus",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "When you are hit, fires 1 spike plus 2 per copy. Each does 5 damage per copy plus your Thorns",
+   "price": "7 Silver",
+   "how": "[100 Cactus Shooters killed by thorns, over all runs](step:06-desert-tier-1-thorns)"
+  },
+  {
+   "id": "clover",
+   "name": "Clover",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Luck +10% each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "cursed-doll",
+   "name": "Cursed Doll",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Curses 2 enemies per copy. Each loses 30% of max HP a second; bosses take a small fixed hit instead",
+   "price": "5 Silver",
+   "how": "[Die 10 times, over all runs](step:03-forest-errands-buy-slots)"
+  },
+  {
+   "id": "forbidden-juice",
+   "name": "Forbidden Juice",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Crit chance +10% each",
+   "price": "5 Silver",
+   "how": "[100 critical hits, over all runs](step:02-sir-oofie-more-kills)"
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Using anything on the map calls 6 ghosts per copy for 30 s",
+   "price": "7 Silver",
+   "how": "[60 s of Final Swarm, in one run](step:17-swarm-and-shrines-six-minutes)"
+  },
+  {
+   "id": "golden-glove",
+   "name": "Golden Glove",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "15% chance per copy of 1 extra gold from a kill",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "gym-sauce",
+   "name": "Gym Sauce",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Damage +10% each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "ice-crystal",
+   "name": "Ice Crystal",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Hits can freeze for about 2.5 s: 9% chance with 1 copy, 33% with 5",
+   "price": "7 Silver",
+   "how": "[50 Frostwalker kills, over all runs](step:12-item-quests-ice-crystal)"
+  },
+  {
+   "id": "key",
+   "name": "Key",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Chance that a chest is free: 9% with 1, 17% with 2, 33% with 5, 50% with 10",
+   "price": "5 Silver",
+   "how": "[Buy 25 chests, over all runs](step:02-sir-oofie-more-kills)"
+  },
+  {
+   "id": "medkit",
+   "name": "Medkit",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "HP regen +45 per minute each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "moldy-cheese",
+   "name": "Moldy Cheese",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Hits have a 40% chance per copy to poison",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "oats",
+   "name": "Oats",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Max HP +25 each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "old-mask",
+   "name": "Old Mask",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Elite spawns +15% each",
+   "price": "7 Silver",
+   "how": "[Pick up the Old Mask on Graveyard](step:15-graveyard-snek-mask)",
+   "firstSeen": "15-graveyard"
+  },
+  {
+   "id": "skuleg",
+   "name": "Skuleg",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Difficulty +7% each",
+   "price": "7 Silver",
+   "how": "[40% Difficulty, in one run](step:09-tome-runs-2-cursed-twenty)"
+  },
+  {
+   "id": "slippery-ring",
+   "name": "Slippery Ring",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Evasion +15% each, with less gain the more you have",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "tactical-glasses",
+   "name": "Tactical Glasses",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Damage +20% each to enemies at 90% HP or more",
+   "price": "5 Silver",
+   "how": "[Miniboss dead under 25 s](step:03-forest-errands-fast-bosses)"
+  },
+  {
+   "id": "time-bracelet",
+   "name": "Time Bracelet",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "XP +8% each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "turbo-socks",
+   "name": "Turbo Socks",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Move speed +15% each",
+   "price": "5 Silver",
+   "how": "[Agility Tome level 5, in one run](step:03-forest-errands-cooldown-agility)"
+  },
+  {
+   "id": "unstable-transfusion",
+   "name": "Unstable Transfusion",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Hits have a 35% chance per copy to bloodmark",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "wrench",
+   "name": "Wrench",
+   "tags": [
+    "common"
+   ],
+   "rarity": "Common",
+   "effect": "Charge Shrines fill 4% faster and give 7.5% more per copy",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "backpack",
+   "name": "Backpack",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Projectiles +1 each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "beacon",
+   "name": "Beacon",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "2 more Charge Shrines per copy on later stages. A finished shrine leaves a healing zone",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "beer",
+   "name": "Beer",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Damage +20% each, max HP -5% each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "brass-knuckles",
+   "name": "Brass Knuckles",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Damage +25% each to enemies within 8 m, +2 m per copy",
+   "price": "9 Silver",
+   "how": "[5,000 Sword kills, over all runs](step:02-sir-oofie-more-kills)"
+  },
+  {
+   "id": "campfire",
+   "name": "Campfire",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "After 0.6 s standing still: +1,100 HP regen per minute each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "cowards-cloak",
+   "name": "Coward's cloak",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Move speed +5% each, and a burst of speed after you are hit",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "credit-card-red",
+   "name": "Credit Card (Red)",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Damage +2.5% per chest opened, each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "demon-blade",
+   "name": "Demonic Blade",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Crit chance +1% once. Crits have a 25% chance per copy to heal 1 HP",
+   "price": "9 Silver",
+   "how": "[Heal 350 HP by lifesteal, over all runs](step:27-char-vlad-lifesteal)"
+  },
+  {
+   "id": "demonic-blood",
+   "name": "Demonic Blood",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Max HP +0.5 per kill, up to +100 per copy",
+   "price": "9 Silver",
+   "how": "[400 Blood Magic procs, over all runs](step:27-char-vlad-lifesteal)"
+  },
+  {
+   "id": "echo-shard",
+   "name": "Echo Shard",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "12% chance per copy of an extra XP shard from a kill",
+   "price": "9 Silver",
+   "how": "[XP Tome level 8, in one run](step:08-tome-runs-1-xp-regen)"
+  },
+  {
+   "id": "electric-plug",
+   "name": "Electric Plug",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "When you are hit, shocks 6 enemies, 4 more per extra copy",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "feathers",
+   "name": "Feathers",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Jump height +15% and +1 jump each",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "glove-lightning",
+   "name": "Thunder Mitts",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Every 10 s, 3x damage per copy within 8 m, and a stun",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "glove-poison",
+   "name": "Moldy Gloves",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Every 8.5 s, 1.5x damage per copy within 15 m, and poison",
+   "price": "9 Silver",
+   "how": "[Microwave Moldy Cheese 3 times in a row, in one stage](step:12-item-quests-moldy-cheese)"
+  },
+  {
+   "id": "golden-shield",
+   "name": "Golden Shield",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Gold each time you are hit, more at a high level",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "golden-sneakers",
+   "name": "Golden Sneakers",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "0.1 gold per metre moved, +50% per extra copy",
+   "price": "9 Silver",
+   "how": "[Break 150 pots, over all runs](step:01-first-runs-break-pots)"
+  },
+  {
+   "id": "idle-juice",
+   "name": "Idle Juice",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Damage +4% for each second standing still, up to +100% per copy",
+   "price": "10 Silver",
+   "how": "[500 kills standing still, over all runs](step:20-forest-1-hard-afk)"
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Each hit you deal has a 25% chance per copy to cost you 1 HP",
+   "price": "14 Silver",
+   "how": "[Hold 3 Leeching Crystals, in one run](step:12-item-quests-leeching-crystals)"
+  },
+  {
+   "id": "leeching-crystal",
+   "name": "Leeching Crystal",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Max HP +50 each, HP regen -50%",
+   "price": "12 Silver",
+   "how": "[Regen Tome level 8, in one run](step:08-tome-runs-1-xp-regen)"
+  },
+  {
+   "id": "phantom-shroud",
+   "name": "Phantom Shroud",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "Evasion +5% each. After an evade, faster moves and attacks for 3 s or more",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "pumpkin",
+   "name": "Pumpkin",
+   "tags": [
+    "rare"
+   ],
+   "rarity": "Rare",
+   "effect": "8 more small and 2 more big pots per copy on later stages. Pots give 18% more per copy",
+   "price": "16 Silver",
+   "how": "[Break every pumpkin on Graveyard as Roberto](step:50-char-roberto-pumpkins)",
+   "firstSeen": "50-char-roberto"
+  },
+  {
+   "id": "beefy-ring",
+   "name": "Beefy Ring",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Max HP +10 each. Damage +0.2% per copy for each point of max HP",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "bob-dead",
+   "name": "Bob (Dead)",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Every 14 m you move calls 1 ghost per copy",
+   "price": "12 Silver",
+   "how": "[2 min of Final Swarm, in one run](step:17-swarm-and-shrines-six-minutes)"
+  },
+  {
+   "id": "bobs-lantern",
+   "name": "Bob's Light",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "A wide explosion every 42 s, 3 s sooner per extra copy",
+   "price": "16 Silver",
+   "how": "[Finish Big Bob with a lamp's explosion](step:16-spooky-steve-lamp-finish)",
+   "firstSeen": "16-spooky-steve"
+  },
+  {
+   "id": "credit-card-green",
+   "name": "Credit Card (Green)",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Luck +2% per chest opened, each; chest price +10%",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "demonic-soul",
+   "name": "Demonic Soul",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Damage +0.1% per kill, up to +100% per copy",
+   "price": "12 Silver",
+   "how": "[Level 30 as Calcium, in one run](step:11-desert-tier-2-calcium-thirty)"
+  },
+  {
+   "id": "eagle-claw",
+   "name": "Eagle Claw",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Hits can knock enemies up: 14% chance with 1 copy, 44% with 5. Airborne enemies take 66% more damage",
+   "price": "12 Silver",
+   "how": "[10,000 kills as Birdo, over all runs](step:38-char-birdo-kills)"
+  },
+  {
+   "id": "gamer-goggles",
+   "name": "Gamer Goggles",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Below half HP, crit chance rises as HP falls, up to +100% per copy",
+   "price": "12 Silver",
+   "how": "[Beat a stage boss at 10% HP or less](step:12-item-quests-low-health-boss)"
+  },
+  {
+   "id": "gasmask",
+   "name": "Gas Mask",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Each poisoned enemy adds armor and overheal, up to +40% and +25% per copy",
+   "price": "12 Silver",
+   "how": "[5,000 kills as Amog, over all runs](step:49-char-amog-kills)"
+  },
+  {
+   "id": "glove-blood",
+   "name": "Slurp Gloves",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Every 9 s, 3.15x damage per copy within 10 m. Bloodmarks, and heals you for each enemy hit",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "glove-curse",
+   "name": "Cursed Grabbies",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Hits can set off a small blast that may execute: 3% chance with 1 copy, 12% with 5. Costs 20% of max HP per copy and adds 10% Difficulty",
+   "price": "14 Silver",
+   "how": "[Cursed Tome level 10, in one run](step:09-tome-runs-2-cursed-twenty)"
+  },
+  {
+   "id": "grandmas-secret-tonic",
+   "name": "Grandma's Secret Tonic",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Crit chance +2% each. Half your crits splash half their damage around the target",
+   "price": "12 Silver",
+   "how": "[3,000 Sniper Rifle kills, over all runs](step:37-char-bush-rifle-kills)"
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Sends a hit back and makes you invulnerable for 0.5 s. Ready every 7 s, 1 s sooner per extra copy, at best 4 s",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "quins-mask",
+   "name": "Quin's Mask",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Thorns +20 each; Thorns damage has a 50% chance to splash",
+   "price": "12 Silver",
+   "how": "[Finish a stage boss with Aegis as Athena](step:25-char-athena-aegis-finish)"
+  },
+  {
+   "id": "scarf",
+   "name": "Scarf",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Damage +50% each while airborne",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "shattered-wisdom",
+   "name": "Shattered Knowledge",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "XP you pull in damages enemies on the way",
+   "price": "12 Silver",
+   "how": "[Attraction Tome level 8, in one run](step:08-tome-runs-1-magnet-attraction)"
+  },
+  {
+   "id": "slutty-cannon",
+   "name": "Slutty Cannon",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Hits can fire a rocket: 29% chance with 1 copy, 60% at most",
+   "price": "12 Silver",
+   "how": "[5,000 Slutty Rocket kills, over all runs](step:23-char-cl4nk-rocket-kills)"
+  },
+  {
+   "id": "spiky-shield",
+   "name": "Spiky Shield",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Armor +10% each, and more Thorns the more armor you have",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "toxic-barrel",
+   "name": "Toxic Barrel",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "When you are hit, 5 poison per copy to everything within 7 m or more",
+   "price": "12 Silver",
+   "how": "[2,000 poison kills, over all runs](step:12-item-quests-element-kills)"
+  },
+  {
+   "id": "rollerblades",
+   "name": "Turbo Skates",
+   "tags": [
+    "epic"
+   ],
+   "rarity": "Epic",
+   "effect": "Attack speed grows with move speed, up to +40% per copy",
+   "price": "12 Silver",
+   "how": "[Cooldown **and** Agility Tome level 5, in one run](step:03-forest-errands-cooldown-agility)"
+  },
+  {
+   "id": "anvil",
+   "name": "Anvil",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Each weapon upgrade raises 1 more stat. Limit 1",
+   "price": "21 Silver",
+   "how": "[3 challenges, over all runs](step:04-easy-challenges-no-items)"
+  },
+  {
+   "id": "bloody-cleaver",
+   "name": "Bloody Cleaver",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Hits have a 50% chance to bloodmark, and lifesteal bloodmarks too",
+   "price": "26 Silver",
+   "how": "[Level 50 as Vlad, in one run](step:27-char-vlad-level-41)"
+  },
+  {
+   "id": "bonker",
+   "name": "Big Bonk",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "2% chance of a hit for 20x damage. Each extra copy adds 1.5% and 10x",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "chonkplate",
+   "name": "Chonkplate",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Overheal +75% and lifesteal +20% each",
+   "price": "18 Silver",
+   "how": "[500 Max HP, in one run](step:09-tome-runs-2-max-hp)"
+  },
+  {
+   "id": "dragonfire",
+   "name": "Dragonfire",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Hits can breathe fire: 23% chance with 1 copy, 60% with 5",
+   "price": "18 Silver",
+   "how": "[4,000 fire kills, over all runs](step:12-item-quests-element-kills)"
+  },
+  {
+   "id": "energy-core",
+   "name": "Energy Core",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Every 4 s, 5 orbs plus 2 per copy",
+   "price": "19 Silver",
+   "how": "[Kill 2 final bosses, over all runs](step:14-desert-tier-3-final-boss)"
+  },
+  {
+   "id": "giant-fork",
+   "name": "Giant Fork",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Crit chance +15% each. 14% of crits per copy do 4 times more",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "glove-power",
+   "name": "Power Gloves",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Hits can set off a huge punch around you: 14% chance with 1 copy, 44% with 5",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "golden-ring",
+   "name": "Golden Ring",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "A rare Legendary from chests. Its effect is not known yet",
+   "price": "Free",
+   "how": "About 1 in 400 Legendary chest rolls, after 6 runs"
+  },
+  {
+   "id": "holy-book",
+   "name": "Holy Book",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Max HP +100, regen +50, overheal +25% each; heals send out damaging pulses",
+   "price": "18 Silver",
+   "how": "[Beat a stage boss with no damage taken that run](step:22-forest-1-harder-fragile)"
+  },
+  {
+   "id": "ice-cube",
+   "name": "Ice Cube",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Hits can do ice damage and freeze: 29% chance with 1 copy, 67% with 5",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "joes-dagger",
+   "name": "Joe's Dagger",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "1% chance to execute on a hit. Each execute adds 1% damage per copy. Limit 10",
+   "price": "24 Silver",
+   "how": "[10,000 Dexecutioner kills, over all runs](step:31-char-bandit-dexecutioner-kills)"
+  },
+  {
+   "id": "lightning-orb",
+   "name": "Lightning Orb",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Hits can call lightning: 26% chance with 1 copy, 61% with 5",
+   "price": "18 Silver",
+   "how": "[3,000 lightning kills, over all runs](step:12-item-quests-element-kills)"
+  },
+  {
+   "id": "overpowered-lamp",
+   "name": "Overpowered Lamp",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Items that work on hit trigger 1 more time per copy. Limit 2",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "pot",
+   "name": "Pot (stainless steel)",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Weapons can go 10 levels past the cap. Extra copies add a little less each",
+   "price": "37 Silver",
+   "how": "[Open every chest and pot in the first Graveyard crypt](step:15-graveyard-first-crypt)",
+   "firstSeen": "15-graveyard"
+  },
+  {
+   "id": "snek",
+   "name": "Snek",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "4 stacks of poison per copy on every hit",
+   "price": "35 Silver",
+   "how": "[Pick up Snek in a Graveyard crypt](step:15-graveyard-snek-mask)",
+   "firstSeen": "15-graveyard"
+  },
+  {
+   "id": "soul-harvester",
+   "name": "Soul Harvester",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Every kill releases 2 souls that hit other enemies",
+   "price": "23 Silver",
+   "how": "[6 min of Final Swarm, in one run](step:17-swarm-and-shrines-six-minutes)"
+  },
+  {
+   "id": "speed-boi",
+   "name": "Speed Boi",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Below half HP, time slows for 10 s or more and your damage doubles. Then a 10 s pause",
+   "price": "18 Silver",
+   "how": "[Beat a stage boss with 2 or more Boss Curses](step:14-desert-tier-3-two-curses)"
+  },
+  {
+   "id": "spicy-meatball",
+   "name": "Spicy Meatball",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "25% of hits explode for 65% damage. The blast grows with copies",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "sucky-magnet",
+   "name": "Sucky Magnet",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Pulls in pickups within 150 m every 15 s, faster with copies",
+   "price": "18 Silver",
+   "how": "[Charge every Charge Shrine](step:03-forest-errands-every-shrine)"
+  },
+  {
+   "id": "wizards-hat",
+   "name": "Wizard's Hat",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Tomes can go 10 levels past the cap. Extra copies add a little less each",
+   "price": "38 Silver",
+   "how": "[A weapon above level 40 as Vlad, in one run](step:27-char-vlad-level-41)"
+  },
+  {
+   "id": "za-warudo",
+   "name": "Za Warudo",
+   "tags": [
+    "legendary"
+   ],
+   "rarity": "Legendary",
+   "effect": "Saves you from death once: full HP and time stops for 15 s. The copy is used up",
+   "price": "Free",
+   "how": "Yours from the start"
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "id": "megabonk",
+  "title": "Megabonk",
+  "series": "megabonk",
+  "platform": "pc",
+  "edition": "Steam 1.0.69 (build 21750826)",
+  "status": "complete",
+  "writtenThrough": "59-finish",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on SteamOS: the native Linux build, or Proton when mods are used",
+    "compat": "unknown",
+    "notes": "Rated Verified by Valve. Late-run frame rate and mods are untested on the owner's Deck; settings are in 00-setup.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Highest tier of every map and every challenge",
+    "notes": "The game has no difficulty menu. Its levers are map tiers 1 to 3 and challenge modifiers."
+  },
+  "theme": {
+    "family": "megabonk"
+  },
+  "mods": [
+    {
+      "id": "more-shop-upgrades",
+      "name": "MoreShopUpgrades",
+      "aliases": [
+        "More Shop Upgrades",
+        "MorePots",
+        "MoreSlots"
+      ],
+      "version": "1.4.2",
+      "url": "https://thunderstore.io/c/megabonk/p/wobblegobble/MoreShopUpgrades/",
+      "summary": "New permanent shop upgrades, up to 6 weapon and 6 tome slots, flat key chances and full toggling.",
+      "changes": [
+        "rebalance",
+        "new-content",
+        "qol"
+      ],
+      "conflictsWith": [
+        "slot-expansion"
+      ],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Expected to unlock; not tested"
+    },
+    {
+      "id": "slot-expansion",
+      "name": "Tome and Weapon Slot Expansion",
+      "aliases": [
+        "TomeAndWeaponSlotExpansion",
+        "MochiFlow"
+      ],
+      "version": "1.1.0",
+      "url": "https://thunderstore.io/c/megabonk/p/MochiFlow/TomeAndWeaponSlotExpansion/",
+      "summary": "Two more weapon slots and two more tome slots in the shop, 125 Silver each.",
+      "changes": [
+        "rebalance"
+      ],
+      "conflictsWith": [
+        "more-shop-upgrades"
+      ],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Expected to unlock; not tested"
+    },
+    {
+      "id": "spawn-tracker",
+      "name": "SpawnTracker",
+      "aliases": [
+        "Spawn Tracker"
+      ],
+      "version": "0.6.0",
+      "url": "https://thunderstore.io/c/megabonk/p/Antiparty/SpawnTracker/",
+      "summary": "Shows how many chests, shrines, Moai and Shady Guys are left on the stage.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Display only"
+    },
+    {
+      "id": "quest-tracker",
+      "name": "Quest Tracker",
+      "aliases": [
+        "QuestTracker"
+      ],
+      "version": "1.3.2",
+      "url": "https://thunderstore.io/c/megabonk/p/AhmedHus21/QuestTracker/",
+      "summary": "Pins up to three quests on screen with live progress and timers.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Display only"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-first-runs",
+    "02-sir-oofie",
+    "03-forest-errands",
+    "04-easy-challenges",
+    "05-forest-tier-2",
+    "06-desert-tier-1",
+    "07-desert-challenges",
+    "08-tome-runs-1",
+    "09-tome-runs-2",
+    "10-forest-tier-3",
+    "11-desert-tier-2",
+    "12-item-quests",
+    "13-char-sir-oofie",
+    "14-desert-tier-3",
+    "15-graveyard",
+    "16-spooky-steve",
+    "17-swarm-and-shrines",
+    "18-char-megachad",
+    "19-char-fox",
+    "20-forest-1-hard",
+    "21-char-calcium",
+    "22-forest-1-harder",
+    "23-char-cl4nk",
+    "24-desert-1-harder",
+    "25-char-athena",
+    "26-forest-2-challenges",
+    "27-char-vlad",
+    "28-forest-2-harder",
+    "29-char-robinette",
+    "30-desert-2-challenges",
+    "31-char-bandit",
+    "32-char-monke",
+    "33-graveyard-speed",
+    "34-char-ninja",
+    "35-char-ogre",
+    "36-graveyard-rules",
+    "37-char-bush",
+    "38-char-birdo",
+    "39-graveyard-harder",
+    "40-char-noelle",
+    "41-char-sir-chadwell",
+    "42-forest-3-speed",
+    "43-char-spaceman",
+    "44-desert-3-speed",
+    "45-char-tony-mczoom",
+    "46-forest-3-harder",
+    "47-char-dicehead",
+    "48-desert-3-harder",
+    "49-char-amog",
+    "50-char-roberto",
+    "51-medieval-and-shady",
+    "52-farm-top-hat",
+    "53-farm-roberto",
+    "54-farm-kevin",
+    "55-farm-tony",
+    "56-farm-amog",
+    "57-farm-dicehead",
+    "58-hardest",
+    "59-finish"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-more-shop-upgrades-changes",
+    "03-stats",
+    "04-weapons",
+    "05-tomes",
+    "06-chests-and-items",
+    "07-shrines",
+    "08-movement",
+    "09-enemies-and-swarm",
+    "10-silver-and-shop",
+    "11-toggler-and-banish",
+    "12-forest",
+    "13-desert",
+    "14-graveyard",
+    "15-challenges",
+    "16-characters",
+    "17-ranks-and-skins"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "upgrades",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "price"
+      ],
+      "fields": [
+        {
+          "key": "element",
+          "label": "Damage type",
+          "kind": "enum"
+        },
+        {
+          "key": "damage",
+          "label": "Damage at level 1",
+          "kind": "number"
+        },
+        {
+          "key": "projectiles",
+          "label": "Projectiles at level 1",
+          "kind": "number"
+        },
+        {
+          "key": "cooldown",
+          "label": "Cooldown",
+          "kind": "text"
+        },
+        {
+          "key": "upgrades",
+          "label": "An upgrade raises two of",
+          "kind": "text"
+        },
+        {
+          "key": "proc",
+          "label": "On-hit item chance",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "Opens with",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "tomes",
+      "title": "Tomes",
+      "file": "data/tomes.json",
+      "summaryFields": [
+        "bonus",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "price"
+      ],
+      "fields": [
+        {
+          "key": "bonus",
+          "label": "Each Common level",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "Opens with",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "rarity",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "rarity",
+          "label": "Rarity",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "Opens with",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "Characters",
+      "file": "data/characters.json",
+      "summaryFields": [
+        "stats",
+        "price"
+      ],
+      "searchFields": [
+        "name",
+        "price"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Starts with",
+          "kind": "ref",
+          "ref": "weapons"
+        },
+        {
+          "key": "stats",
+          "label": "Starting stats",
+          "kind": "text"
+        },
+        {
+          "key": "passive",
+          "label": "Passive, per level",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "Opens with",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Enemies and bosses",
+      "file": "data/enemies.json",
+      "summaryFields": [
+        "map",
+        "kind"
+      ],
+      "searchFields": [
+        "name",
+        "kind"
+      ],
+      "fields": [
+        {
+          "key": "map",
+          "label": "Map",
+          "kind": "enum"
+        },
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "text"
+        },
+        {
+          "key": "hp",
+          "label": "Base health",
+          "kind": "text"
+        },
+        {
+          "key": "damage",
+          "label": "Base damage",
+          "kind": "text"
+        },
+        {
+          "key": "speed",
+          "label": "Base speed",
+          "kind": "number"
+        },
+        {
+          "key": "from",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "flies",
+          "label": "Flies",
+          "kind": "bool"
+        }
+      ]
+    },
+    {
+      "id": "challenges",
+      "title": "Challenges",
+      "file": "data/challenges.json",
+      "summaryFields": [
+        "rule",
+        "silver"
+      ],
+      "searchFields": [
+        "name",
+        "silver"
+      ],
+      "fields": [
+        {
+          "key": "rule",
+          "label": "Rule",
+          "kind": "text"
+        },
+        {
+          "key": "win",
+          "label": "To win",
+          "kind": "text"
+        },
+        {
+          "key": "silver",
+          "label": "Silver in the run",
+          "kind": "text"
+        },
+        {
+          "key": "after",
+          "label": "Opens after",
+          "kind": "text"
+        },
+        {
+          "key": "step",
+          "label": "Route",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "cover": "media/cover.webp"
+}

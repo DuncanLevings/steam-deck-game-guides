@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "id": "dark-souls-ii-bearer-of-the-curse-edition",
+  "title": "Dark Souls II: Bearer of the Curse Edition",
+  "series": "dark-souls",
+  "platform": "pc",
+  "edition": "Bearer of the Curse Edition on Dark Souls II: Scholar of the First Sin (Steam), all three DLC included",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "cover": "media/cover.jpg",
+  "variant": {
+    "of": "dark-souls-ii",
+    "ofTitle": "Dark Souls II",
+    "label": "Bearer of the Curse Edition",
+    "summary": "A faithful overhaul: quicker combat, enemy placement closer to the 2014 release, new shortcuts and moved items.",
+    "order": 2
+  },
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "unknown",
+    "notes": "Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "As shipped (no difficulty menu)",
+    "notes": "Joining the Company of Champions, the game's own hard mode, is a choice."
+  },
+  "theme": {
+    "family": "dark-souls"
+  },
+  "mods": [
+    {
+      "id": "lighting-engine",
+      "name": "DS2 Lighting Engine",
+      "url": "https://www.nexusmods.com/darksouls2/mods/1146",
+      "summary": "New lighting and shadows. Heavy for the Deck, and some players see blown-out light with this overhaul.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "fps-unlock",
+      "name": "DS2 FPS Unlock",
+      "url": "https://www.nexusmods.com/darksouls2/mods/1740",
+      "summary": "Fills the whole Deck screen. Not reported together with this overhaul yet.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "sprint-jump",
+      "name": "Restore Sprint to Jump",
+      "url": "https://www.nexusmods.com/darksouls2/mods/1328?tab=files",
+      "summary": "You can only jump while running, so pressing the stick by accident does nothing. Made for an older version.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-betwixt",
+    "02-majula",
+    "03-forest-1",
+    "04-mansion",
+    "05-forest-2",
+    "06-heide",
+    "07-wharf",
+    "08-town-1",
+    "09-pursuer",
+    "10-bastille-1",
+    "11-bastille-2",
+    "12-belfry-luna",
+    "13-sinners-rise",
+    "14-cathedral",
+    "15-copse-1",
+    "16-purgatory",
+    "17-skeleton-lords",
+    "18-harvest-valley",
+    "19-earthen-peak-1",
+    "20-earthen-peak-2",
+    "21-iron-keep-1",
+    "22-iron-keep-2",
+    "23-town-2",
+    "24-shaded-woods",
+    "25-shaded-ruins",
+    "26-rosabeth",
+    "27-pharros",
+    "28-tseldora-1",
+    "29-tseldora-2",
+    "30-grave-of-saints",
+    "31-rat-tails",
+    "32-gutter",
+    "33-black-gulch",
+    "34-exiles",
+    "35-castle-1",
+    "36-castle-2",
+    "37-amana",
+    "38-crypt-1",
+    "39-crypt-2",
+    "40-captive",
+    "41-aldias-keep-1",
+    "42-aldias-keep-2",
+    "43-dragon-shrine",
+    "44-throne-guards",
+    "45-memories",
+    "46-dark-chasm",
+    "47-borrowed-stats",
+    "48-shulva-1",
+    "49-shulva-sanctum",
+    "50-shulva-2",
+    "51-shulva-3",
+    "52-brume-1",
+    "53-brume-idols",
+    "54-brume-2",
+    "55-iron-passage",
+    "56-old-memory",
+    "57-eleum-1",
+    "58-eleum-2",
+    "59-eleum-souls",
+    "60-eleum-3",
+    "61-frigid",
+    "62-bell-watch",
+    "63-dragon-and-king",
+    "64-licia",
+    "65-smithing",
+    "66-throne",
+    "67-before-ng",
+    "68-r2-start",
+    "69-r2-wharf",
+    "70-r2-sinner",
+    "71-r2-copse",
+    "72-r2-peak",
+    "73-r2-keep",
+    "74-r2-woods",
+    "75-r2-medals",
+    "76-r2-gutter",
+    "77-r2-castle",
+    "78-r2-crypt",
+    "79-r2-aldia",
+    "80-r2-giant-lord",
+    "81-r2-tower",
+    "82-r2-tower-depths",
+    "83-r2-throne",
+    "84-champion-seal",
+    "85-r3-road",
+    "86-r3-king-road",
+    "87-r3-king"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-stats",
+    "04-bonfires",
+    "05-upgrades",
+    "06-magic",
+    "07-branches",
+    "08-people",
+    "09-summons",
+    "10-covenants",
+    "11-champions",
+    "12-souls",
+    "13-hazards",
+    "14-crowns",
+    "15-playthroughs",
+    "16-differences"
+  ],
+  "databases": [
+    {
+      "id": "spells",
+      "title": "Spells",
+      "file": "data/spells.json",
+      "summaryFields": [
+        "school",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "school",
+        "effect",
+        "from",
+        "needs",
+        "uses"
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to cast it",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Casts",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Rings",
+      "file": "data/rings.json",
+      "summaryFields": [
+        "effect",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "boss-weapons",
+      "title": "Boss soul weapons",
+      "file": "data/boss-weapons.json",
+      "summaryFields": [
+        "kind",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to use it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "weak",
+        "health"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist",
+        "health",
+        "health2",
+        "souls"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weakest to",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Resists",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first run",
+          "kind": "text"
+        },
+        {
+          "key": "health2",
+          "label": "Health, second run",
+          "kind": "text"
+        },
+        {
+          "key": "souls",
+          "label": "Souls, first run",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "characters": {
+    "builds": [
+      "black-blade-samurai",
+      "fist-fighter",
+      "sorcerer",
+      "lightning-rapier",
+      "strength",
+      "lightning-cleric",
+      "dark-swordsman",
+      "twin-blades"
+    ]
+  }
+}

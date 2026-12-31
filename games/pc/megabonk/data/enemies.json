@@ -1,0 +1,677 @@
+{
+ "id": "enemies",
+ "entries": [
+  {
+   "id": "bee",
+   "name": "Bee",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "10",
+   "damage": "15",
+   "speed": 6.5,
+   "flies": true
+  },
+  {
+   "id": "boomer-spider",
+   "name": "Boomer",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "18",
+   "damage": "30",
+   "speed": 6
+  },
+  {
+   "id": "cactus-shooter",
+   "name": "Cactus Shooter",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "15",
+   "damage": "30",
+   "speed": 5
+  },
+  {
+   "id": "miniboss-desert-golem",
+   "name": "Sand Golem",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "special"
+   ],
+   "map": "Desert",
+   "kind": "Miniboss",
+   "hp": "250",
+   "damage": "40",
+   "speed": 6
+  },
+  {
+   "id": "miniboss-scorpion",
+   "name": "Scorpionussy",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "special"
+   ],
+   "map": "Desert",
+   "kind": "Miniboss",
+   "hp": "250",
+   "damage": "35",
+   "speed": 7
+  },
+  {
+   "id": "mummy",
+   "name": "Mummy",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "8",
+   "damage": "13",
+   "speed": 5.5
+  },
+  {
+   "id": "mummy-ancient",
+   "name": "Ancient Mummy",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "70",
+   "damage": "40",
+   "speed": 5,
+   "from": "6 min into a stage"
+  },
+  {
+   "id": "mummy-tank",
+   "name": "Mummy Tank",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "45",
+   "damage": "30",
+   "speed": 5,
+   "from": "3 min into a stage"
+  },
+  {
+   "id": "pharaoh1",
+   "name": "Lil' Anubis",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "special"
+   ],
+   "map": "Desert",
+   "kind": "Stage 1 boss",
+   "hp": "8000",
+   "damage": "40",
+   "speed": 7
+  },
+  {
+   "id": "pharaoh2",
+   "name": "Anubruh",
+   "firstSeen": "11-desert-tier-2",
+   "tags": [
+    "special"
+   ],
+   "map": "Desert",
+   "kind": "Stage 2 boss",
+   "hp": "8000",
+   "damage": "40",
+   "speed": 7
+  },
+  {
+   "id": "pharaoh3",
+   "name": "Juge Anubis",
+   "firstSeen": "14-desert-tier-3",
+   "tags": [
+    "special"
+   ],
+   "map": "Desert",
+   "kind": "Stage 3 and final boss",
+   "hp": "8000",
+   "damage": "40",
+   "speed": 3
+  },
+  {
+   "id": "scorpion",
+   "name": "Scorpion",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "16",
+   "damage": "20",
+   "speed": 7
+  },
+  {
+   "id": "scorpion-big",
+   "name": "Big Scorpion",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "30",
+   "damage": "30",
+   "speed": 6.5,
+   "from": "3 min into a stage"
+  },
+  {
+   "id": "skeleton-armored-dusty",
+   "name": "Armored Dusty Skeleton",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "25",
+   "damage": "16",
+   "speed": 4.5,
+   "from": "1.5 min into a stage"
+  },
+  {
+   "id": "skeleton-dusty",
+   "name": "Dusty Skeleton",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "16",
+   "damage": "22",
+   "speed": 6.5
+  },
+  {
+   "id": "tumblebone",
+   "name": "Tumblebone",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "7",
+   "damage": "9",
+   "speed": 11,
+   "from": "0 min into a stage"
+  },
+  {
+   "id": "wisp",
+   "name": "Wisp",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "normal"
+   ],
+   "map": "Desert",
+   "kind": "Normal",
+   "hp": "8",
+   "damage": "13",
+   "speed": 7.5,
+   "flies": true
+  },
+  {
+   "id": "ent-stage1",
+   "name": "Lil Bark",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Stage 1 boss",
+   "hp": "9000",
+   "damage": "40",
+   "speed": 7
+  },
+  {
+   "id": "ent-stage2",
+   "name": "Chadbark",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Stage 2 boss",
+   "hp": "8000",
+   "damage": "40",
+   "speed": 7
+  },
+  {
+   "id": "ent-stage3",
+   "name": "Bark Vader",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Stage 3 and final boss",
+   "hp": "10000",
+   "damage": "22",
+   "speed": 3
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "normal"
+   ],
+   "map": "Graveyard",
+   "kind": "Normal",
+   "hp": "10",
+   "damage": "10",
+   "speed": 6,
+   "flies": true
+  },
+  {
+   "id": "ghost-greater",
+   "name": "Black Ghost",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "normal"
+   ],
+   "map": "Graveyard",
+   "kind": "Normal",
+   "hp": "20",
+   "damage": "13",
+   "speed": 7,
+   "from": "3 min into a stage",
+   "flies": true
+  },
+  {
+   "id": "ghost-purple",
+   "name": "Purple Ghost",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "normal"
+   ],
+   "map": "Graveyard",
+   "kind": "Normal",
+   "hp": "40",
+   "damage": "20",
+   "speed": 8,
+   "from": "7 min into a stage",
+   "flies": true
+  },
+  {
+   "id": "ghost-red",
+   "name": "Red Ghost",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "normal"
+   ],
+   "map": "Graveyard",
+   "kind": "Normal",
+   "hp": "100",
+   "damage": "30",
+   "speed": 10,
+   "from": "12 min into a stage",
+   "flies": true
+  },
+  {
+   "id": "ghoul",
+   "name": "Ghoul",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest and Graveyard",
+   "kind": "Normal",
+   "hp": "9",
+   "damage": "12",
+   "speed": 9
+  },
+  {
+   "id": "goblin-strong",
+   "name": "Strong Goblin",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "15",
+   "damage": "25",
+   "speed": 5.5
+  },
+  {
+   "id": "goblin-tank",
+   "name": "Goblin Tank",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "40",
+   "damage": "30",
+   "speed": 5,
+   "from": "3 min into a stage"
+  },
+  {
+   "id": "goblin-weak",
+   "name": "Goblin",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "7",
+   "damage": "15",
+   "speed": 5
+  },
+  {
+   "id": "golem",
+   "name": "Golem",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "20",
+   "damage": "20",
+   "speed": 5,
+   "from": "1.5 min into a stage"
+  },
+  {
+   "id": "ghost-grave1",
+   "name": "Jeff",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Coffin fight 1",
+   "hp": "1100",
+   "damage": "20",
+   "speed": 7,
+   "flies": true
+  },
+  {
+   "id": "ghost-grave2",
+   "name": "Mike",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Coffin fight 2",
+   "hp": "2250",
+   "damage": "25",
+   "speed": 7,
+   "flies": true
+  },
+  {
+   "id": "ghost-grave3",
+   "name": "Ted",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Coffin fight 3",
+   "hp": "5500",
+   "damage": "30",
+   "speed": 7,
+   "flies": true
+  },
+  {
+   "id": "ghost-grave4",
+   "name": "Gary",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Coffin fight 4",
+   "hp": "9000",
+   "damage": "35",
+   "speed": 7,
+   "flies": true
+  },
+  {
+   "id": "ghost-invincible",
+   "name": "Spooky Steve",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Crypt timer ghost",
+   "hp": "Beyond any normal damage",
+   "damage": "Kills on touch",
+   "speed": 6.5,
+   "flies": true
+  },
+  {
+   "id": "ghost-king-data",
+   "name": "Big Bob",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Crypt boss",
+   "hp": "500000",
+   "damage": "40",
+   "speed": 10,
+   "flies": true
+  },
+  {
+   "id": "head",
+   "name": "Head",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "normal"
+   ],
+   "map": "Graveyard",
+   "kind": "Normal",
+   "hp": "12",
+   "damage": "8",
+   "speed": 7,
+   "flies": true
+  },
+  {
+   "id": "miniboss-ghostham",
+   "name": "Ghostham the Dead",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Miniboss",
+   "hp": "320",
+   "damage": "45",
+   "speed": 6.5,
+   "flies": true
+  },
+  {
+   "id": "miniboss-skeleton-king",
+   "name": "Calcium's Dad",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "special"
+   ],
+   "map": "Graveyard",
+   "kind": "Miniboss",
+   "hp": "320",
+   "damage": "40",
+   "speed": 8
+  },
+  {
+   "id": "zombie",
+   "name": "Zombie",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "normal"
+   ],
+   "map": "Graveyard",
+   "kind": "Normal",
+   "hp": "12",
+   "damage": "20",
+   "speed": 6.5
+  },
+  {
+   "id": "miniboss-golem",
+   "name": "Stone Golem",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Miniboss",
+   "hp": "250",
+   "damage": "40",
+   "speed": 6
+  },
+  {
+   "id": "miniboss-pig",
+   "name": "Chunkham the Terrible",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Miniboss",
+   "hp": "250",
+   "damage": "40",
+   "speed": 6
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "special"
+   ],
+   "map": "Desert",
+   "kind": "Statue fight",
+   "hp": "11000",
+   "damage": "50",
+   "speed": 10
+  },
+  {
+   "id": "bush",
+   "name": "Bush",
+   "firstSeen": "03-forest-errands",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Hidden fight",
+   "hp": "10000",
+   "damage": "45",
+   "speed": 8.5
+  },
+  {
+   "id": "frog-blue",
+   "name": "Blue frog",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Runs away",
+   "hp": "1000",
+   "damage": "1",
+   "speed": 9.5
+  },
+  {
+   "id": "frog-green",
+   "name": "Green frog",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Runs away",
+   "hp": "1000",
+   "damage": "1",
+   "speed": 9
+  },
+  {
+   "id": "frog-red",
+   "name": "Red frog",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "special"
+   ],
+   "map": "Forest",
+   "kind": "Runs away",
+   "hp": "1000",
+   "damage": "1",
+   "speed": 10
+  },
+  {
+   "id": "skeleton",
+   "name": "Skeleton",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest and Graveyard",
+   "kind": "Normal",
+   "hp": "20",
+   "damage": "20",
+   "speed": 5.5
+  },
+  {
+   "id": "skeleton-armored",
+   "name": "Armored Skeleton",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest and Graveyard",
+   "kind": "Normal",
+   "hp": "30",
+   "damage": "25",
+   "speed": 4,
+   "from": "1.5 min into a stage"
+  },
+  {
+   "id": "skeleton-gold",
+   "name": "Golden Skeleton",
+   "tags": [
+    "special"
+   ],
+   "map": "Any map",
+   "kind": "Drops gold, leaves after 7 s",
+   "hp": "50",
+   "damage": "25",
+   "speed": 6
+  },
+  {
+   "id": "skeleton-xp",
+   "name": "XP Skeleton",
+   "tags": [
+    "special"
+   ],
+   "map": "Any map",
+   "kind": "Drops XP, leaves after 7 s",
+   "hp": "50",
+   "damage": "25",
+   "speed": 6
+  },
+  {
+   "id": "slime",
+   "name": "Slime",
+   "tags": [
+    "normal"
+   ],
+   "map": "Forest",
+   "kind": "Normal",
+   "hp": "6",
+   "damage": "8",
+   "speed": 6.5
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+---
+id: 19-growth-3
+title: "Growth 3"
+spoilerTitle: "Growth 3"
+summary: "Optional levels and HL before the final episode."
+est: 60m
+recommendedLevel: "5,000"
+---
+
+Optional. Get close to the level cap before the last five stages of the story.
+
+::area[Griffon Chamber replays]{ends="you go on to the last episode"}
+
+:::step{#19-growth-3-levels kind=grind priority=optional at="11-5 on auto-repeat" est=35m grants="The level cap, HL and Mana together" ifSkipped="Lower Enemy Strength to 1 star for the last episode" learn=hb:22-levelling affects="20-act-2-5-map-15-4,20-act-2-5-map-15-5"}
+### Optional: Reach the level cap on 11-5
+1. The replay has an EXP, an HL and a Mana board. Each needs one hit bigger than its HP.
+2. Give your strongest attacker [Board Killer](db:evilities/evility-429) if you have it.
+3. If you can’t break them, use 9-3 instead.
+
+Done when: the ten stop gaining levels, or the time is up.
+:::
+
+:::step{#19-growth-3-reincarnate kind=grind priority=optional at="At the Dark Assembly" est=25m grants="About 6,000 Karma on each attacker" ifSkipped="No lasting loss: you do this in earnest after the story" learn=hb:09-reincarnation}
+### Optional: Super Reincarnate the attackers
+1. Claim the level D-Merits up to **4,000** first.
+2. Reincarnate each attacker as **Genius**.
+3. Buy **Damage Dealt Up 1** and **2** (3,000 Karma), then the attack stat.
+4. Level them again on 2-3, then 11-5.
+
+Done when: your attackers are back near the cap.
+:::

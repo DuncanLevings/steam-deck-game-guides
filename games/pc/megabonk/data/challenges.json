@@ -1,0 +1,775 @@
+{
+ "id": "challenges",
+ "entries": [
+  {
+   "id": "desert1-0-hyper",
+   "name": "Desert T1: Hyper",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "XP and gold x2, but enemies grow 4 times as fast",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:07-desert-challenges-hyper-chonk)"
+  },
+  {
+   "id": "desert1-1-chonk-mode",
+   "name": "Desert T1: Chonk Mode",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Enemies twice as big with twice the health, 1.5 times the damage, a little slower",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:07-desert-challenges-hyper-chonk)"
+  },
+  {
+   "id": "desert1-2-lava",
+   "name": "Desert T1: The Floor is Lava",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Lava keeps rising over the low ground",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:07-desert-challenges-lava-swarm)"
+  },
+  {
+   "id": "desert1-3-swarm",
+   "name": "Desert T1: Swarm",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Twice the enemies, 1.5 times as fast, and 25% less XP",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:07-desert-challenges-lava-swarm)"
+  },
+  {
+   "id": "desert1-4-hard",
+   "name": "Desert T1: oh no",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:24-desert-1-harder-stronger)"
+  },
+  {
+   "id": "desert1-5-harder",
+   "name": "Desert T1: oh shit",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.75",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:24-desert-1-harder-stronger)"
+  },
+  {
+   "id": "desert1-6-hardest",
+   "name": "Desert T1: what the fuck",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:24-desert-1-harder-hardest)"
+  },
+  {
+   "id": "desert1-speedrunner",
+   "name": "Desert T1: Speedrunner",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Win before the run clock shows 6:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:07-desert-challenges-speedrunner)"
+  },
+  {
+   "id": "desert1-speedrunner-plus",
+   "name": "Desert T1: Speedrunner+",
+   "firstSeen": "06-desert-tier-1",
+   "tags": [
+    "desert",
+    "tier-1"
+   ],
+   "rule": "Win before the run clock shows 4:15, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:24-desert-1-harder-speedrunner-plus)"
+  },
+  {
+   "id": "desert2-0-hard",
+   "name": "Desert T2: oh no",
+   "firstSeen": "11-desert-tier-2",
+   "tags": [
+    "desert",
+    "tier-2"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:30-desert-2-challenges-stronger)"
+  },
+  {
+   "id": "desert2-1-harder",
+   "name": "Desert T2: oh shit",
+   "firstSeen": "11-desert-tier-2",
+   "tags": [
+    "desert",
+    "tier-2"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.75",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:30-desert-2-challenges-stronger)"
+  },
+  {
+   "id": "desert2-2-hardest",
+   "name": "Desert T2: what the fuck",
+   "firstSeen": "11-desert-tier-2",
+   "tags": [
+    "desert",
+    "tier-2"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:30-desert-2-challenges-hardest)"
+  },
+  {
+   "id": "desert2-speedrunner",
+   "name": "Desert T2: Speedrunner",
+   "firstSeen": "11-desert-tier-2",
+   "tags": [
+    "desert",
+    "tier-2"
+   ],
+   "rule": "Win before the run clock shows 14:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:30-desert-2-challenges-speedrunner)"
+  },
+  {
+   "id": "desert2-speedrunner-plus",
+   "name": "Desert T2: Speedrunner+",
+   "firstSeen": "11-desert-tier-2",
+   "tags": [
+    "desert",
+    "tier-2"
+   ],
+   "rule": "Win before the run clock shows 12:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:30-desert-2-challenges-speedrunner-plus)"
+  },
+  {
+   "id": "desert3-0-hard",
+   "name": "Desert T3: oh no",
+   "firstSeen": "14-desert-tier-3",
+   "tags": [
+    "desert",
+    "tier-3"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:48-desert-3-harder-hard)"
+  },
+  {
+   "id": "desert3-1-harder",
+   "name": "Desert T3: oh shit",
+   "firstSeen": "14-desert-tier-3",
+   "tags": [
+    "desert",
+    "tier-3"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.75",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:48-desert-3-harder-harder)"
+  },
+  {
+   "id": "desert3-2-hardest",
+   "name": "Desert T3: what the fuck",
+   "firstSeen": "14-desert-tier-3",
+   "tags": [
+    "desert",
+    "tier-3"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:58-hardest-desert)"
+  },
+  {
+   "id": "desert3-speedrunner",
+   "name": "Desert T3: Speedrunner",
+   "firstSeen": "14-desert-tier-3",
+   "tags": [
+    "desert",
+    "tier-3"
+   ],
+   "rule": "Win before the run clock shows 30:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:44-desert-3-speed-speedrunner)"
+  },
+  {
+   "id": "desert3-speedrunner-plus",
+   "name": "Desert T3: Speedrunner+",
+   "firstSeen": "14-desert-tier-3",
+   "tags": [
+    "desert",
+    "tier-3"
+   ],
+   "rule": "Win before the run clock shows 26:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:44-desert-3-speed-speedrunner-plus)"
+  },
+  {
+   "id": "forest1-afk-gaming",
+   "name": "Forest T1: AFK Gaming",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "No moving or jumping",
+   "win": "Stay alive until the Final Swarm",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:20-forest-1-hard-afk)"
+  },
+  {
+   "id": "forest1-blind",
+   "name": "Forest T1: Blind",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Thick fog",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:20-forest-1-hard-blind)"
+  },
+  {
+   "id": "forest1-fragile",
+   "name": "Forest T1: Fragile",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Any damage kills you, falls included",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.6",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:22-forest-1-harder-fragile)"
+  },
+  {
+   "id": "forest1-hard",
+   "name": "Forest T1: oh no",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:22-forest-1-harder-stronger)"
+  },
+  {
+   "id": "forest1-harder",
+   "name": "Forest T1: oh shit",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.75",
+   "after": "2 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:22-forest-1-harder-stronger)"
+  },
+  {
+   "id": "forest1-hardest",
+   "name": "Forest T1: what the fuck",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "3 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:22-forest-1-harder-hardest)"
+  },
+  {
+   "id": "forest1-inverted-controls",
+   "name": "Forest T1: Weird Controls",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Your controls are inverted",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:04-easy-challenges-weird-controls)"
+  },
+  {
+   "id": "forest1-no-items",
+   "name": "Forest T1: Sticks and stones",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "No items at all",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:04-easy-challenges-no-items)"
+  },
+  {
+   "id": "forest1-pacifist",
+   "name": "Forest T1: Pacifist",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "No weapons",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "2 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:20-forest-1-hard-pacifist)"
+  },
+  {
+   "id": "forest1-smol-boi",
+   "name": "Forest T1: Smol Boi",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Your damage, speed and size x0.8",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:04-easy-challenges-smol-turbo)"
+  },
+  {
+   "id": "forest1-speedrunner",
+   "name": "Forest T1: Speedrunner",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Win before the run clock shows 6:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:04-easy-challenges-speedrunner)"
+  },
+  {
+   "id": "forest1-speedrunner-plus",
+   "name": "Forest T1: Speedrunner+",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Win before the run clock shows 4:15, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:20-forest-1-hard-speedrunner-plus)"
+  },
+  {
+   "id": "forest1-turbo",
+   "name": "Forest T1: Turbo Mode",
+   "firstSeen": "04-easy-challenges",
+   "tags": [
+    "forest",
+    "tier-1"
+   ],
+   "rule": "Chests cost 96% less and there are twice as many, but enemies grow 5 times as fast",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:04-easy-challenges-smol-turbo)"
+  },
+  {
+   "id": "forest2-fragile",
+   "name": "Forest T2: Fragile",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "forest",
+    "tier-2"
+   ],
+   "rule": "Any damage kills you, falls included",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.6",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:28-forest-2-harder-fragile)"
+  },
+  {
+   "id": "forest2-hard",
+   "name": "Forest T2: oh no",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "forest",
+    "tier-2"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:26-forest-2-challenges-hard)"
+  },
+  {
+   "id": "forest2-harder",
+   "name": "Forest T2: oh shit",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "forest",
+    "tier-2"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.75",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:28-forest-2-harder-harder)"
+  },
+  {
+   "id": "forest2-hardest",
+   "name": "Forest T2: what the fuck",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "forest",
+    "tier-2"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:28-forest-2-harder-hardest)"
+  },
+  {
+   "id": "forest2-speedrunner",
+   "name": "Forest T2: Speedrunner",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "forest",
+    "tier-2"
+   ],
+   "rule": "Win before the run clock shows 14:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:26-forest-2-challenges-speedrunner)"
+  },
+  {
+   "id": "forest2-speedrunner-plus",
+   "name": "Forest T2: Speedrunner+",
+   "firstSeen": "05-forest-tier-2",
+   "tags": [
+    "forest",
+    "tier-2"
+   ],
+   "rule": "Win before the run clock shows 12:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:26-forest-2-challenges-speedrunner-plus)"
+  },
+  {
+   "id": "forest3-fragile",
+   "name": "Forest T3: Fragile",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "forest",
+    "tier-3"
+   ],
+   "rule": "Any damage kills you, falls included",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.6",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:59-finish-fragile)"
+  },
+  {
+   "id": "forest3-hard",
+   "name": "Forest T3: oh no",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "forest",
+    "tier-3"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:46-forest-3-harder-hard)"
+  },
+  {
+   "id": "forest3-harder",
+   "name": "Forest T3: oh shit",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "forest",
+    "tier-3"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.75",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:46-forest-3-harder-harder)"
+  },
+  {
+   "id": "forest3-hardest",
+   "name": "Forest T3: what the fuck",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "forest",
+    "tier-3"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:58-hardest-forest)"
+  },
+  {
+   "id": "forest3-speedrunner",
+   "name": "Forest T3: Speedrunner",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "forest",
+    "tier-3"
+   ],
+   "rule": "Win before the run clock shows 30:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:42-forest-3-speed-speedrunner)"
+  },
+  {
+   "id": "forest3-speedrunner-plus",
+   "name": "Forest T3: Speedrunner+",
+   "firstSeen": "10-forest-tier-3",
+   "tags": [
+    "forest",
+    "tier-3"
+   ],
+   "rule": "Win before the run clock shows 26:00, or you die",
+   "win": "Beat the last stage boss of the tier",
+   "silver": "x2",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:42-forest-3-speed-speedrunner-plus)"
+  },
+  {
+   "id": "forest1-hard-1",
+   "name": "Graveyard: oh no",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x1.25",
+   "win": "Beat the crypt boss",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:39-graveyard-harder-stronger)"
+  },
+  {
+   "id": "forest1-harder-1",
+   "name": "Graveyard: oh shit",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x1.5",
+   "win": "Beat the crypt boss",
+   "silver": "x1.75",
+   "after": "2 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:39-graveyard-harder-stronger)"
+  },
+  {
+   "id": "forest1-hardest-1",
+   "name": "Graveyard: what the fuck",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "Enemy health, damage and speed x2",
+   "win": "Beat the crypt boss",
+   "silver": "x2",
+   "after": "3 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:39-graveyard-harder-hardest)"
+  },
+  {
+   "id": "graveyard1-crypt-1",
+   "name": "Graveyard: Crypt Escape",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "A fixed crypt layout against the clock",
+   "win": "Leave the first crypt within 25 s",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:33-graveyard-speed-crypt-escape)"
+  },
+  {
+   "id": "graveyard1-crypt-2",
+   "name": "Graveyard: Crypt Escape+",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "A fixed crypt layout against the clock",
+   "win": "Leave the first crypt within 20 s",
+   "silver": "x1.5",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:33-graveyard-speed-crypt-escape)"
+  },
+  {
+   "id": "graveyard1-crypt-3",
+   "name": "Graveyard: Crypt Escape++",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "A fixed crypt layout against the clock",
+   "win": "Leave the first crypt within 15 s",
+   "silver": "x1.5",
+   "after": "2 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:33-graveyard-speed-crypt-escape)"
+  },
+  {
+   "id": "graveyard1-crypt-4",
+   "name": "Graveyard: Crypt Escape+++",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "A fixed crypt layout against the clock",
+   "win": "Leave the first crypt within 10 s",
+   "silver": "x1.5",
+   "after": "3 other challenges, and a normal clear of this tier",
+   "step": "[Go to the step](step:33-graveyard-speed-crypt-escape)"
+  },
+  {
+   "id": "graveyard1-loot-goblin",
+   "name": "Graveyard: Loot Goblin",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "No XP, so no levels",
+   "win": "Beat the crypt boss",
+   "silver": "x2",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:36-graveyard-rules-loot-goblin)"
+  },
+  {
+   "id": "graveyard1-minimalist",
+   "name": "Graveyard: Minimalist",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "One weapon and one tome. No items at all",
+   "win": "Beat the crypt boss",
+   "silver": "x2",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:36-graveyard-rules-minimalist)"
+  },
+  {
+   "id": "graveyard1-speedrunner",
+   "name": "Graveyard: Speedrunner",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "Win before the run clock shows 14:00, or you die",
+   "win": "Beat the crypt boss",
+   "silver": "x1.5",
+   "after": "A normal clear of this tier",
+   "step": "[Go to the step](step:33-graveyard-speed-speedrunner)"
+  },
+  {
+   "id": "graveyard1-speedrunner-plus",
+   "name": "Graveyard: Speedrunner+",
+   "firstSeen": "15-graveyard",
+   "tags": [
+    "graveyard",
+    "tier-1"
+   ],
+   "rule": "Win before the run clock shows 9:00, or you die",
+   "win": "Beat the crypt boss",
+   "silver": "x2",
+   "after": "1 other challenge, and a normal clear of this tier",
+   "step": "[Go to the step](step:33-graveyard-speed-speedrunner-plus)"
+  }
+ ]
+}

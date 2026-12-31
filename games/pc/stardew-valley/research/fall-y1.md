@@ -1,0 +1,15 @@
+# Fall, Year 1 (FAL)
+
+Decoded 2026-12-30 from the base game and the mod files with the guide's settings. Nothing was run in the game. Tools: `pierre.cjs`, `springq.cjs`, `modmerge.cjs`, `ftmitems.py`, `sources.cjs`.
+
+- **FAL-01** (data) Pierre in fall, seed / sale / days: Sweet Potato 45/280/12, Pumpkin 100/320/13, Cranberries 240 / 2 × 75 / 7+5, Peanut 60 / 6 × 85 / 20, Eggplant 20/60/5+5, Yam 60/160/10, Amaranth 70/150/7, Bok Choy 50/80/4, Fairy Rose 200/290/12. Sweet Potato gives the best return on the money, Pumpkin the best price per tile after it.
+- **FAL-02** (data) Last planting days: Sweet Potato Fall 16, Pumpkin 15, Yam 18, Cranberries 21, Amaranth 21, Eggplant 23, Corn 14.
+- **FAL-03** (data) Bundles that need fall: Fall Crops (Corn, Eggplant, Pumpkin, Yam, Sweet Potato), Fall Foraging (Common Mushroom, Wild Plum, Hazelnut, Blackberry, Mushroom Colony), River Fish (Catfish, Tiger Trout), Night Fishing (Walleye).
+- **FAL-04** (data) Items that only exist in spring or summer block the Community Center until Year 2: Frog (rain, from 18:00, level 5), King Salmon (far forest, level 8), Four Leaf Clover (far forest or Secret Woods). **So the Center cannot be finished in Year 1** unless all three were found in the first summer.
+- **FAL-05** (data) Mushroom Colony: far forest in fall, 6 to 12 a day; also the Junimo Woods. Poison Mushroom: Secret Woods, summer and fall.
+- **FAL-06** (data) Artisan bundle needs 8 of 11: Truffle Oil, Cloth, Goat Cheese, Cheese, Honey, Jelly, Butter, Apricot, Orange, Nectarine, Pear. The fruit bat cave supplies Apricot and Orange, so **fruit bats** are the cave choice for this route.
+- **FAL-07** (data) Stronger Monsters, health / damage: Serpent 150/35, Mummy 350/60, Iridium Bat 300/40, Big Slime 150/15, Pepper Rex 550/65, Carbon Ghost 190/60, Iridium Crab 260/40, Tiger Slime 350/40, Magma Sprite 220/30, Magma Sparker 310/25, Hot Head 250/30, Lava Lurk 220/35, Royal Serpent 600/45, Shadow Sniper 300/38, Putrid Ghost 500/65, Spider 150/25.
+- **FAL-08** (code, `LoaderQuest.cs`) Loader repair: Clint asks for shoes; Haley, Abigail, Emily, Sam or Sebastian point to Alex; Linus at 2 hearts watches the bin next to Alex's house; the shoes turn up in that bin or lie in the Mines entrance hall near the Dwarf; Sam or Sebastian lends polish; Clint takes shoes and loader and needs two days.
+- **FAL-09** (data) `merged.json` also applies edits that depend on play, such as talents. The obelisk prices in it (50,000 and 100,000g) come from the Vanilla Plus Professions talent **Monumental Discount**, and the 2,000g Fish Pond price is not Expanded's either. Without the talent the four obelisks cost 3,000,000g; with it 300,000g.
+- **FAL-10** (code, RTE-16) The Fair's wheel lands on green 73% of the time.
+- **FAL-11** (budget) Income estimate: 60 Sweet Potatoes and 24 Pumpkins at 70% of normal price give about 17,000g; pickled, roughly double. With the Skull Key quest (10,000g) and orders, the Vault's 42,500g falls between Fall 20 and early Winter.

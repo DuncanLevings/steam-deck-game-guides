@@ -1,0 +1,641 @@
+{
+ "id": "d-merits",
+ "entries": [
+  {
+   "id": "dmerit-1",
+   "name": "Reach Lv 99",
+   "group": "Level",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-2",
+   "name": "Reach Lv 250",
+   "group": "Level",
+   "reward": "Obtain 2,500 Karma"
+  },
+  {
+   "id": "dmerit-3",
+   "name": "Reach Lv 350",
+   "group": "Level",
+   "reward": "Unlock Demon-class Evilities at Skill Shop"
+  },
+  {
+   "id": "dmerit-4",
+   "name": "Reach Lv 1,000",
+   "group": "Level",
+   "reward": "Unlock Demon Lord-class Evilities at Skill Shop"
+  },
+  {
+   "id": "dmerit-5",
+   "name": "Reach Lv 2,000",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 100,000"
+  },
+  {
+   "id": "dmerit-6",
+   "name": "Reach Lv 4,000",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 1,000,000"
+  },
+  {
+   "id": "dmerit-7",
+   "name": "Reach Lv 5,000",
+   "group": "Level",
+   "reward": "Unlock Overlord-class Evilities at Skill Shop"
+  },
+  {
+   "id": "dmerit-8",
+   "name": "Reach Lv 7,500",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 10,000,000"
+  },
+  {
+   "id": "dmerit-9",
+   "name": "Reach Lv 9,999",
+   "group": "Level",
+   "reward": "Unlock Super Overlord-class Evilities at Skill Shop"
+  },
+  {
+   "id": "dmerit-10",
+   "name": "Reach Lv 500,000",
+   "firstSeen": "26-carnage-open",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 50,000,000"
+  },
+  {
+   "id": "dmerit-11",
+   "name": "Reach Lv 1,000,000",
+   "firstSeen": "26-carnage-open",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 1,000,000,000"
+  },
+  {
+   "id": "dmerit-12",
+   "name": "Reach Lv 7,000,000",
+   "firstSeen": "29-carnage-levels-2",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 10,000,000,000"
+  },
+  {
+   "id": "dmerit-13",
+   "name": "Reach Lv 10,000,000",
+   "firstSeen": "29-carnage-levels-2",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 100,000,000,000"
+  },
+  {
+   "id": "dmerit-14",
+   "name": "Reach Lv 50,000,000",
+   "firstSeen": "29-carnage-levels-2",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 500,000,000,000"
+  },
+  {
+   "id": "dmerit-15",
+   "name": "Reach Lv 99,999,999",
+   "firstSeen": "29-carnage-levels-2",
+   "group": "Level",
+   "reward": "Raise Max Karma limit to 999,999,999,999"
+  },
+  {
+   "id": "dmerit-16",
+   "name": "Super Reincarnate 10 times",
+   "group": "Super Reincarnation",
+   "reward": "Obtain 100 Karma"
+  },
+  {
+   "id": "dmerit-17",
+   "name": "Super Reincarnate 15 times",
+   "group": "Super Reincarnation",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-18",
+   "name": "Super Reincarnate 30 times",
+   "group": "Super Reincarnation",
+   "reward": "Obtain 10,000 Karma"
+  },
+  {
+   "id": "dmerit-19",
+   "name": "Super Reincarnate 50 times",
+   "group": "Super Reincarnation",
+   "reward": "Obtain 100,000 Karma"
+  },
+  {
+   "id": "dmerit-20",
+   "name": "Super Reincarnate 75 times",
+   "group": "Super Reincarnation",
+   "reward": "Obtain 1,000,000 Karma"
+  },
+  {
+   "id": "dmerit-21",
+   "name": "Super Reincarnate 100 times",
+   "group": "Super Reincarnation",
+   "reward": "Obtain 10,000,000 Karma"
+  },
+  {
+   "id": "dmerit-22",
+   "name": "Defeat an Item General",
+   "group": "Item World",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-23",
+   "name": "Defeat an Item King",
+   "group": "Item World",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-24",
+   "name": "Defeat an Item God",
+   "group": "Item World",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-25",
+   "name": "Defeat an Item God 2",
+   "firstSeen": "26-carnage-open",
+   "group": "Item World",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-26",
+   "name": "Defeat a resident of the Item World",
+   "group": "Item World",
+   "reward": "Obtain 100 Karma"
+  },
+  {
+   "id": "dmerit-27",
+   "name": "Defeat 10 residents of the Item World",
+   "group": "Item World",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-28",
+   "name": "Defeat 50 residents of the Item World",
+   "group": "Item World",
+   "reward": "Obtain 100,000 Karma"
+  },
+  {
+   "id": "dmerit-29",
+   "name": "Defeat 100 residents of the Item World",
+   "group": "Item World",
+   "reward": "Obtain 500,000 Karma"
+  },
+  {
+   "id": "dmerit-30",
+   "name": "Defeat an ally and enemy simultaneously 1 time",
+   "group": "Fighting",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-31",
+   "name": "Defeat an ally and enemy simultaneously 10 times",
+   "group": "Fighting",
+   "reward": "Obtain 10,000 Karma"
+  },
+  {
+   "id": "dmerit-32",
+   "name": "Defeat an ally and enemy simultaneously 100 times",
+   "group": "Fighting",
+   "reward": "Obtain 100,000 Karma"
+  },
+  {
+   "id": "dmerit-33",
+   "name": "Defeat 100 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 1,000 of each Extract"
+  },
+  {
+   "id": "dmerit-34",
+   "name": "Defeat 1,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 5,000 of each Extract"
+  },
+  {
+   "id": "dmerit-35",
+   "name": "Defeat 3,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 10,000 of each Extract"
+  },
+  {
+   "id": "dmerit-36",
+   "name": "Defeat 5,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 50,000 of each Extract"
+  },
+  {
+   "id": "dmerit-37",
+   "name": "Defeat 7,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 100,000 of each Extract"
+  },
+  {
+   "id": "dmerit-38",
+   "name": "Defeat 10,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 500,000 of each Extract"
+  },
+  {
+   "id": "dmerit-39",
+   "name": "Defeat 15,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 1,500,000 of each Extract"
+  },
+  {
+   "id": "dmerit-40",
+   "name": "Defeat 30,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 3,000,000 of each Extract"
+  },
+  {
+   "id": "dmerit-41",
+   "name": "Defeat 100,000 enemies",
+   "group": "Fighting",
+   "reward": "Obtain 10,000,000 of each Extract"
+  },
+  {
+   "id": "dmerit-42",
+   "name": "Raise any Weapon Mastery to 1",
+   "group": "Weapon Mastery",
+   "reward": "Increase Weapon Mastery EXP gain by 5%"
+  },
+  {
+   "id": "dmerit-43",
+   "name": "Raise any Weapon Mastery to 5",
+   "group": "Weapon Mastery",
+   "reward": "Increase Weapon Mastery EXP gain by 10%"
+  },
+  {
+   "id": "dmerit-44",
+   "name": "Raise any Weapon Mastery to 10",
+   "group": "Weapon Mastery",
+   "reward": "Increase Weapon Mastery EXP gain by 30%"
+  },
+  {
+   "id": "dmerit-45",
+   "name": "Raise any Weapon Mastery to 30",
+   "group": "Weapon Mastery",
+   "reward": "Increase Weapon Mastery EXP gain by 60%"
+  },
+  {
+   "id": "dmerit-46",
+   "name": "Raise any Weapon Mastery to 50",
+   "group": "Weapon Mastery",
+   "reward": "Increase Weapon Mastery EXP gain by 80%"
+  },
+  {
+   "id": "dmerit-47",
+   "name": "Raise any Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "Increase Weapon Mastery EXP gain by 115%"
+  },
+  {
+   "id": "dmerit-48",
+   "name": "Raise Fist Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-49",
+   "name": "Raise Sword Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-50",
+   "name": "Raise Spear Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-51",
+   "name": "Raise Bow Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-52",
+   "name": "Raise Gun Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-53",
+   "name": "Raise Axe Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-54",
+   "name": "Raise Staff Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-55",
+   "name": "Raise Armor Weapon Mastery to 100",
+   "group": "Weapon Mastery",
+   "reward": "An item"
+  },
+  {
+   "id": "dmerit-56",
+   "name": "Reach Rank 1 in any class",
+   "group": "Class rank",
+   "reward": "Increase EXP earned by 5%"
+  },
+  {
+   "id": "dmerit-57",
+   "name": "Reach Rank 2 in any class",
+   "group": "Class rank",
+   "reward": "Increase EXP earned by 10%"
+  },
+  {
+   "id": "dmerit-58",
+   "name": "Reach Rank 3 in any class",
+   "group": "Class rank",
+   "reward": "Increase EXP earned by 30%"
+  },
+  {
+   "id": "dmerit-59",
+   "name": "Reach Rank 4 in any class",
+   "group": "Class rank",
+   "reward": "Increase EXP earned by 50%"
+  },
+  {
+   "id": "dmerit-60",
+   "name": "Reach Rank 5 in any class",
+   "group": "Class rank",
+   "reward": "Increase EXP earned by 70%"
+  },
+  {
+   "id": "dmerit-61",
+   "name": "Master any class",
+   "group": "Class rank",
+   "reward": "Increase EXP earned by 130%"
+  },
+  {
+   "id": "dmerit-62",
+   "name": "Master at least 2 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-63",
+   "name": "Master at least 3 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-64",
+   "name": "Master at least 5 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-65",
+   "name": "Master at least 7 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-66",
+   "name": "Master at least 10 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-67",
+   "name": "Master at least 13 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-68",
+   "name": "Master at least 15 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-69",
+   "name": "Master at least 17 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-70",
+   "name": "Master at least 20 classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-71",
+   "name": "Master all classes",
+   "group": "Class rank",
+   "reward": "Increase Max Evility cost by 1"
+  },
+  {
+   "id": "dmerit-72",
+   "name": "Use the Juice Bar once",
+   "group": "Juice Bar",
+   "reward": "Obtain 100 Karma"
+  },
+  {
+   "id": "dmerit-73",
+   "name": "Use the Juice Bar 10 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 500 Karma"
+  },
+  {
+   "id": "dmerit-74",
+   "name": "Use the Juice Bar 30 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-75",
+   "name": "Use the Juice Bar 50 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 10,000 Karma"
+  },
+  {
+   "id": "dmerit-76",
+   "name": "Use the Juice Bar 70 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 50,000 Karma"
+  },
+  {
+   "id": "dmerit-77",
+   "name": "Use the Juice Bar 100 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 250,000 Karma"
+  },
+  {
+   "id": "dmerit-78",
+   "name": "Use the Juice Bar 125 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 500,000 Karma"
+  },
+  {
+   "id": "dmerit-79",
+   "name": "Use the Juice Bar 150 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 1,000,000 Karma"
+  },
+  {
+   "id": "dmerit-80",
+   "name": "Use the Juice Bar 200 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 5,000,000 Karma"
+  },
+  {
+   "id": "dmerit-81",
+   "name": "Use the Juice Bar 255 times",
+   "group": "Juice Bar",
+   "reward": "Obtain 10,000,000 Karma"
+  },
+  {
+   "id": "dmerit-82",
+   "name": "Deal 1,000,000 damage in a single hit",
+   "group": "Damage dealt",
+   "reward": "Obtain 1,000 of each Extract"
+  },
+  {
+   "id": "dmerit-83",
+   "name": "Deal 10,000,000 damage in a single hit",
+   "group": "Damage dealt",
+   "reward": "Unlock the Damage Dealt Up EX1 Karma purchase"
+  },
+  {
+   "id": "dmerit-84",
+   "name": "Deal 100,000,000 damage in a single hit",
+   "group": "Damage dealt",
+   "reward": "Unlock the Damage Dealt Up EX2 Karma purchase"
+  },
+  {
+   "id": "dmerit-85",
+   "name": "Deal 10,000,000,000 damage in a single hit",
+   "firstSeen": "26-carnage-open",
+   "group": "Damage dealt",
+   "reward": "Unlock the Damage Dealt Up EX3 Karma purchase"
+  },
+  {
+   "id": "dmerit-86",
+   "name": "Deal 1,000,000,000,000 damage in a single hit",
+   "firstSeen": "26-carnage-open",
+   "group": "Damage dealt",
+   "reward": "Unlock the Damage Dealt Up EX4 Karma purchase"
+  },
+  {
+   "id": "dmerit-87",
+   "name": "Take 10,000 damage in a single hit",
+   "group": "Damage taken",
+   "reward": "Obtain 100 Karma"
+  },
+  {
+   "id": "dmerit-88",
+   "name": "Take 100,000 damage in a single hit",
+   "group": "Damage taken",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-89",
+   "name": "Take 1,000,000 damage in a single hit",
+   "group": "Damage taken",
+   "reward": "Obtain 5,000 Karma"
+  },
+  {
+   "id": "dmerit-90",
+   "name": "Take 10,000,000 damage in a single hit",
+   "group": "Damage taken",
+   "reward": "Obtain 10,000 Karma"
+  },
+  {
+   "id": "dmerit-91",
+   "name": "Take 100,000,000 damage in a single hit",
+   "group": "Damage taken",
+   "reward": "Obtain 30,000 Karma"
+  },
+  {
+   "id": "dmerit-92",
+   "name": "Take 10,000,000,000 damage in a single hit",
+   "firstSeen": "26-carnage-open",
+   "group": "Damage taken",
+   "reward": "Obtain 100,000 Karma"
+  },
+  {
+   "id": "dmerit-93",
+   "name": "Take 1,000,000,000,000 damage in a single hit",
+   "firstSeen": "26-carnage-open",
+   "group": "Damage taken",
+   "reward": "Obtain 500,000 Karma"
+  },
+  {
+   "id": "dmerit-94",
+   "name": "Raise any stat over 1,000",
+   "group": "Stats",
+   "reward": "Obtain 100 of each Extract"
+  },
+  {
+   "id": "dmerit-95",
+   "name": "Raise any stat over 10,000",
+   "group": "Stats",
+   "reward": "Obtain 1,000 of each Extract"
+  },
+  {
+   "id": "dmerit-96",
+   "name": "Raise any stat over 100,000",
+   "group": "Stats",
+   "reward": "Obtain 10,000 of each Extract"
+  },
+  {
+   "id": "dmerit-97",
+   "name": "Raise any stat over 1,000,000",
+   "group": "Stats",
+   "reward": "Obtain 100,000 of each Extract"
+  },
+  {
+   "id": "dmerit-98",
+   "name": "Raise any stat over 10,000,000",
+   "group": "Stats",
+   "reward": "Obtain 1,000,000 of each Extract"
+  },
+  {
+   "id": "dmerit-99",
+   "name": "Raise any stat over 100,000,000",
+   "group": "Stats",
+   "reward": "Obtain 5,000,000 of each Extract"
+  },
+  {
+   "id": "dmerit-100",
+   "name": "Raise any stat over 1,000,000,000",
+   "group": "Stats",
+   "reward": "Obtain 10,000,000 of each Extract"
+  },
+  {
+   "id": "dmerit-101",
+   "name": "Raise any stat over 10,000,000,000",
+   "firstSeen": "26-carnage-open",
+   "group": "Stats",
+   "reward": "Obtain 50,000,000 of each Extract"
+  },
+  {
+   "id": "dmerit-102",
+   "name": "Clear any stage in the Martial Dimension once",
+   "group": "Martial Dimension",
+   "reward": "Obtain 1,000 Karma"
+  },
+  {
+   "id": "dmerit-103",
+   "name": "Clear any stage in the Martial Dimension 10 times",
+   "group": "Martial Dimension",
+   "reward": "Obtain 10,000 Karma"
+  },
+  {
+   "id": "dmerit-104",
+   "name": "Clear any stage in the Martial Dimension 100 times",
+   "group": "Martial Dimension",
+   "reward": "Obtain 100,000 Karma"
+  }
+ ]
+}

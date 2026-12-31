@@ -1,0 +1,439 @@
+{
+ "id": "weapons",
+ "entries": [
+  {
+   "id": "aegis",
+   "name": "Aegis",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 10,
+   "projectiles": 2,
+   "cooldown": "1.5 s",
+   "upgrades": "size +15%, damage +2, knockback +25%, projectiles +1",
+   "price": "9 Silver",
+   "how": "[Block 500 damage with armor as Sir Oofie, over all runs](step:02-sir-oofie-sword-kills)"
+  },
+  {
+   "id": "aura",
+   "name": "Aura",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 6,
+   "cooldown": "0.3 s",
+   "upgrades": "size +14%, damage +1.4",
+   "proc": "x0.7",
+   "price": "9 Silver",
+   "how": "[No damage for 2 minutes](step:01-first-runs-two-minutes-untouched)"
+  },
+  {
+   "id": "axe",
+   "name": "Axe",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 6,
+   "projectiles": 2,
+   "cooldown": "1.4 s",
+   "upgrades": "size +10%, damage +1.5, projectiles +1, duration +10%",
+   "proc": "x0.7",
+   "price": "9 Silver",
+   "how": "[2,000 Sword kills, over all runs](step:02-sir-oofie-sword-kills)"
+  },
+  {
+   "id": "bananarang",
+   "name": "Bananarang",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 9,
+   "projectiles": 1,
+   "cooldown": "0.8 s",
+   "upgrades": "size +14%, damage +2, projectiles +1, projectile speed +10%",
+   "price": "9 Silver",
+   "how": "[Pick up the hidden banana](step:03-forest-errands-banana)"
+  },
+  {
+   "id": "black-hole",
+   "name": "Black Hole",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 4.5,
+   "projectiles": 1,
+   "cooldown": "1 s",
+   "upgrades": "damage +1.25, projectiles +1, size +13%, duration +12%",
+   "proc": "x0.7",
+   "price": "23 Silver",
+   "how": "[Knockback Tome level 10, in one run](step:08-tome-runs-1-knockback-precision)"
+  },
+  {
+   "id": "blood-magic",
+   "name": "Blood Magic",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 9,
+   "projectiles": 1,
+   "cooldown": "1.5 s",
+   "upgrades": "size +15%, damage +1.5, projectiles +1",
+   "price": "23 Silver",
+   "how": "[Bloody Tome level 12, in one run](step:09-tome-runs-2-bloody-luck)"
+  },
+  {
+   "id": "bone",
+   "name": "Bone",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 11,
+   "projectiles": 1,
+   "cooldown": "0.4 s",
+   "upgrades": "damage +2.5, projectiles +1, projectile speed +0.2, bounces +1, crit chance +12%, crit damage +25%",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "bow",
+   "name": "Bow",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 9,
+   "projectiles": 1,
+   "cooldown": "0.92 s",
+   "upgrades": "projectile speed +20%, damage +1.75, projectiles +1, size +15%, crit chance +8%, crit damage +18%",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "chunkers",
+   "name": "Chunkers",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 12,
+   "projectiles": 3,
+   "cooldown": "1.5 s",
+   "upgrades": "size +20%, damage +3, knockback +25%, projectiles +1, projectile speed +0.35",
+   "proc": "x0.8",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "corrupt-sword",
+   "name": "Corrupted Sword",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 12,
+   "projectiles": 1,
+   "cooldown": "0.8 s",
+   "upgrades": "size +15%, damage +2, projectiles +1, projectile speed +4",
+   "proc": "x0.8",
+   "price": "37 Silver",
+   "how": "[Cursed Tome level 20 within 10 minutes, in one run](step:09-tome-runs-2-cursed-twenty)"
+  },
+  {
+   "id": "dexecutioner",
+   "name": "Dexecutioner",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 9,
+   "projectiles": 1,
+   "cooldown": "0.8 s",
+   "upgrades": "size +20%, damage +2, projectiles +1, crit chance +5%",
+   "price": "21 Silver",
+   "how": "[12,500 Sword kills, over all runs](step:13-char-sir-oofie-sword-kills)"
+  },
+  {
+   "id": "dice",
+   "name": "Dice",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "projectiles": 1,
+   "cooldown": "0.5 s",
+   "upgrades": "projectile speed +0.2, damage +2, projectiles +1, size +15%, crit chance +10%, crit damage +20%",
+   "price": "33 Silver",
+   "how": "[Luck Tome level 12, in one run](step:09-tome-runs-2-bloody-luck)"
+  },
+  {
+   "id": "dragons-breath",
+   "name": "Dragon's Breath",
+   "tags": [
+    "fire"
+   ],
+   "element": "Fire",
+   "damage": 16,
+   "cooldown": "2 s",
+   "upgrades": "size +15%, damage +4, duration +20%",
+   "proc": "x0.7",
+   "price": "32 Silver",
+   "how": "[1,000 Wisps as Fox, over all runs](step:19-char-fox-wisps)"
+  },
+  {
+   "id": "fire-staff",
+   "name": "Firestaff",
+   "tags": [
+    "fire"
+   ],
+   "element": "Fire",
+   "damage": 10,
+   "projectiles": 1,
+   "cooldown": "0.5 s",
+   "upgrades": "projectile speed +20%, damage +2.5, projectiles +1, size +16%",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "flamewalker",
+   "name": "Flamewalker",
+   "tags": [
+    "fire"
+   ],
+   "element": "Fire",
+   "damage": 5,
+   "projectiles": 1,
+   "cooldown": "Constant",
+   "upgrades": "size +15%, damage +2, projectiles +1, duration +12%",
+   "proc": "x0.8",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "frostwalker",
+   "name": "Frostwalker",
+   "tags": [
+    "ice"
+   ],
+   "element": "Ice",
+   "damage": 9,
+   "cooldown": "1.25 s",
+   "upgrades": "size +10%, damage +2, duration +12%",
+   "proc": "x0.9",
+   "price": "18 Silver",
+   "how": "[Freeze 1,000 enemies with Ice Cube, over all runs](step:12-item-quests-ice-cube)"
+  },
+  {
+   "id": "hero-sword",
+   "name": "Hero Sword",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 11,
+   "projectiles": 1,
+   "cooldown": "0.75 s",
+   "upgrades": "size +15%, damage +2, projectiles +1, projectile speed +4",
+   "proc": "x0.8",
+   "price": "35 Silver",
+   "how": "[Beat a stage boss with no items, powerups or shrines](step:02-sir-oofie-bare-boss)"
+  },
+  {
+   "id": "katana",
+   "name": "Katana",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 11,
+   "projectiles": 1,
+   "cooldown": "0.4 s",
+   "upgrades": "size +20%, damage +2.2, projectiles +1, crit chance +8%, crit damage +20%",
+   "proc": "x0.95",
+   "price": "26 Silver",
+   "how": "[5% per tumbleweed, Desert stage 1](step:06-desert-tier-1-katana)"
+  },
+  {
+   "id": "lightning-staff",
+   "name": "Lightning Staff",
+   "tags": [
+    "lightning"
+   ],
+   "element": "Lightning",
+   "damage": 7,
+   "projectiles": 1,
+   "cooldown": "1.1 s",
+   "upgrades": "size +20%, damage +2, projectiles +1, bounces +1",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "mine",
+   "name": "Mines",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 10,
+   "projectiles": 1,
+   "cooldown": "1 s",
+   "upgrades": "size +15%, damage +3, projectiles +1, duration +40%",
+   "proc": "x0.8",
+   "price": "18 Silver",
+   "how": "[7,500 Slutty Rocket kills, over all runs](step:23-char-cl4nk-rocket-kills)"
+  },
+  {
+   "id": "poison-flask",
+   "name": "Poison Flask",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 1,
+   "projectiles": 1,
+   "cooldown": "0.8 s",
+   "upgrades": "damage +0.5, projectiles +1, size +15%, duration +100%, projectile speed +2",
+   "proc": "x0.9",
+   "price": "24 Silver",
+   "how": "[Kill 3 Scorpionussy, over all runs](step:06-desert-tier-1-bandit-scorpion)"
+  },
+  {
+   "id": "revolver",
+   "name": "Revolver",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 5,
+   "projectiles": 6,
+   "cooldown": "1.4 s",
+   "upgrades": "damage +2.5, projectiles +1, crit chance +10%, crit damage +20%, bounces +1, projectile speed +20%",
+   "proc": "x0.9",
+   "price": "9 Silver",
+   "how": "[7,500 kills, over all runs](step:10-forest-tier-3-goblins-kills)"
+  },
+  {
+   "id": "scythe",
+   "name": "Scythe",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 11,
+   "projectiles": 1,
+   "cooldown": "0.85 s",
+   "upgrades": "size +12%, damage +1.5, projectiles +1, knockback +15%",
+   "proc": "x0.8",
+   "price": "44 Silver",
+   "how": "[Beat Big Bob on Graveyard](step:15-graveyard-big-bob)",
+   "firstSeen": "15-graveyard"
+  },
+  {
+   "id": "shotgun",
+   "name": "Shotgun",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 9,
+   "projectiles": 1,
+   "cooldown": "1 s",
+   "upgrades": "damage +3, projectiles +1, size +15%, crit chance +10%, crit damage +20%",
+   "price": "18 Silver",
+   "how": "[5% per tumbleweed, Desert stage 2](step:11-desert-tier-2-shotgun)"
+  },
+  {
+   "id": "rockets",
+   "name": "Slutty Rocket",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 11,
+   "projectiles": 1,
+   "cooldown": "0.3 s",
+   "upgrades": "projectile speed +20%, damage +2, projectiles +1, crit chance +8%",
+   "price": "18 Silver",
+   "how": "[15,000 kills as CL4NK, over all runs](step:23-char-cl4nk-kills)"
+  },
+  {
+   "id": "sniper",
+   "name": "Sniper Rifle",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 22,
+   "projectiles": 1,
+   "cooldown": "1 s",
+   "upgrades": "damage +4, projectiles +1, size +13%",
+   "proc": "x1.5",
+   "price": "18 Silver",
+   "how": "[Precision Tome level 10, in one run](step:08-tome-runs-1-knockback-precision)"
+  },
+  {
+   "id": "space-noodle",
+   "name": "Space Noodle",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 10,
+   "cooldown": "1 s",
+   "upgrades": "size +20%, damage +2, duration +20%",
+   "proc": "x0.75",
+   "price": "18 Silver",
+   "how": "[Beat Desert stage 2 as Tony McZoom](step:11-desert-tier-2-stage-boss)"
+  },
+  {
+   "id": "sword",
+   "name": "Sword",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 11,
+   "projectiles": 1,
+   "cooldown": "0.75 s",
+   "upgrades": "size +20%, damage +2, projectiles +1, knockback +25%",
+   "proc": "x0.8",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "tornado",
+   "name": "Tornado",
+   "tags": [
+    "neutral"
+   ],
+   "element": "Neutral",
+   "damage": 8,
+   "projectiles": 1,
+   "cooldown": "0.8 s",
+   "upgrades": "projectile speed +20%, damage +2, projectiles +1, knockback +20%, size +14%",
+   "price": "18 Silver",
+   "how": "[Charge a shrine in a Desert sandstorm](step:06-desert-tier-1-storm-shrines)"
+  },
+  {
+   "id": "bluetooth-dagger",
+   "name": "Wireless Dagger",
+   "tags": [
+    "lightning"
+   ],
+   "element": "Lightning",
+   "damage": 9,
+   "projectiles": 1,
+   "cooldown": "0.5 s",
+   "upgrades": "damage +2, projectiles +1, bounces +1, projectile speed +15%",
+   "proc": "x0.9",
+   "price": "18 Silver",
+   "how": "[Lightning Staff level 15, in one run](step:08-tome-runs-1-lightning-thorns)"
+  }
+ ]
+}

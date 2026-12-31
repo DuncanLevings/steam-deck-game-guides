@@ -1,0 +1,251 @@
+{
+ "id": "characters",
+ "entries": [
+  {
+   "id": "amog",
+   "name": "Amog",
+   "weapon": [
+    "poison-flask"
+   ],
+   "stats": "pickup range +5, duration +20%, size +20%, max HP +30, armor +10%",
+   "passive": "**Plague**: Poison damage +1%; a poisoned enemy that dies spreads poison (level/5 stacks)",
+   "price": "26 Silver",
+   "how": "[50,000 Moldy Cheese procs, over all runs](step:49-char-amog-cheese-procs)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "athena",
+   "name": "Athena",
+   "weapon": [
+    "aegis"
+   ],
+   "stats": "max HP +25, armor +15%, Thorns +5",
+   "passive": "**Lock in**: Thorns +2; up to (1+1%) damage as HP falls; +150% attack speed while Aegis has no charges",
+   "price": "16 Silver",
+   "how": "[Thorns Tome to level 9, in one run](step:08-tome-runs-1-lightning-thorns)",
+   "firstSeen": "02-sir-oofie"
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "weapon": [
+    "dexecutioner"
+   ],
+   "stats": "jump height +1, evasion +10%, pickup range +4, move speed +5%",
+   "passive": "**Flowstate**: Attack speed +1%",
+   "price": "30 Silver",
+   "how": "[Beat Bandit on Desert](step:06-desert-tier-1-bandit-scorpion)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "birdo",
+   "name": "Birdo",
+   "weapon": [
+    "tornado"
+   ],
+   "stats": "jump height +2, pickup range +5, jumps +1, move speed +5%",
+   "passive": "**Float**: Airborne damage +1%; can glide",
+   "price": "23 Silver",
+   "how": "[100 kills with Tornado while a tornado carries you, over all runs](step:14-desert-tier-3-tornado-kills)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "bush",
+   "name": "Bush",
+   "weapon": [
+    "sniper"
+   ],
+   "stats": "evasion +10%, pickup range +6",
+   "passive": "**Bullseye**: Crit damage +1%; marks an enemy every 5 s (0.04 s sooner per level, min 0.75) that explodes when hit",
+   "price": "21 Silver",
+   "how": "[Beat Bush on Forest](step:03-forest-errands-bush-and-cage)",
+   "firstSeen": "02-sir-oofie"
+  },
+  {
+   "id": "calcium",
+   "name": "Calcium",
+   "weapon": [
+    "bone"
+   ],
+   "stats": "move speed +15%, jump height +1.5, pickup range +3",
+   "passive": "**Speed Demon**: Speed builds +0.85% per second while running, up to +150%; ramming damage",
+   "price": "9 Silver",
+   "how": "[Kill 1,000 skeletons, over all runs](step:01-first-runs-play-first-run)"
+  },
+  {
+   "id": "sir-chadwell",
+   "name": "Sir Chadwell",
+   "weapon": [
+    "corrupt-sword"
+   ],
+   "stats": "move speed -3%, max HP +50, armor +20%, Difficulty +10%",
+   "passive": "**Curse**: Difficulty +1%",
+   "price": "33 Silver",
+   "how": "[Beat the Forest stage 3 boss](step:10-forest-tier-3-final-boss)",
+   "firstSeen": "04-easy-challenges"
+  },
+  {
+   "id": "cl4nk",
+   "name": "CL4NK",
+   "weapon": [
+    "revolver"
+   ],
+   "stats": "move speed +7%, shield +50, jump height +2, fall damage reduction +50%, pickup range +3, max HP -60",
+   "passive": "**Crit Happens**: Crit chance +1%",
+   "price": "14 Silver",
+   "how": "[Beat the Forest stage 1 boss](step:01-first-runs-stage-boss)"
+  },
+  {
+   "id": "dicehead",
+   "name": "Dicehead",
+   "weapon": [
+    "dice"
+   ],
+   "stats": "evasion +5%, pickup range +5, crit chance +5%, gold +5%",
+   "passive": "**Gamba**: One random stat, smaller at high levels",
+   "price": "35 Silver",
+   "how": "[Complete 100 quests, over all runs](step:47-char-dicehead-hundred-quests)",
+   "firstSeen": "06-desert-tier-1"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "weapon": [
+    "fire-staff"
+   ],
+   "stats": "jump height +1, evasion +5%, Luck +15%, pickup range +4, move speed +4%",
+   "passive": "**RNG Blessing**: Luck +1.5%",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "sir-oofie",
+   "name": "Sir Oofie",
+   "weapon": [
+    "sword"
+   ],
+   "stats": "move speed -2%, max HP +50, armor +15%",
+   "passive": "**Reinforced**: Armor +1%",
+   "price": "Free",
+   "how": "Yours from the start"
+  },
+  {
+   "id": "megachad",
+   "name": "Megachad",
+   "weapon": [
+    "aura"
+   ],
+   "stats": "move speed -5%, jump height +1, max HP +20",
+   "passive": "**Flex**: Blocks one hit every 12 s (slowly less, min 4), with a stun and damage",
+   "price": "10 Silver",
+   "how": "[Damage Tome to level 7, in one run](step:01-first-runs-damage-tome-seven)"
+  },
+  {
+   "id": "monke",
+   "name": "Monke",
+   "weapon": [
+    "bananarang"
+   ],
+   "stats": "max HP +35, jump height +2, fall damage reduction +25%, damage +15%",
+   "passive": "**Monke Grip**: Max HP +2; can climb walls",
+   "price": "18 Silver",
+   "how": "[Free Monke on Forest](step:03-forest-errands-bush-and-cage)",
+   "firstSeen": "02-sir-oofie"
+  },
+  {
+   "id": "ninja",
+   "name": "Ninja",
+   "weapon": [
+    "katana"
+   ],
+   "stats": "move speed +15%, jump height +2, fall damage reduction +50%, pickup range +3, evasion +5%",
+   "passive": "**Shadowstep**: Evasion +0.5%; an evade executes a non-boss attacker",
+   "price": "32 Silver",
+   "how": "[Beat the Desert stage 1 boss](step:06-desert-tier-1-stage-boss)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "noelle",
+   "name": "Noelle",
+   "weapon": [
+    "frostwalker"
+   ],
+   "stats": "jump height +3, move speed +7.5%, evasion +5%, pickup range +5",
+   "passive": "**Enduring**: Size +0.75% (max +400%); damage +1.5% per frozen enemy (max x3)",
+   "price": "24 Silver",
+   "how": "[Microwave Ice Crystal 3 times in a row, in one stage](step:12-item-quests-ice-crystal)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "ogre",
+   "name": "Ogre",
+   "weapon": [
+    "axe"
+   ],
+   "stats": "move speed -6%, damage +10%, max HP +40, Luck -1%, armor +5%, jump height +0.35",
+   "passive": "**Warrior**: Damage +1.5%",
+   "price": "12 Silver",
+   "how": "[Kill 15,000 goblins, over all runs](step:10-forest-tier-3-goblins-kills)"
+  },
+  {
+   "id": "roberto",
+   "name": "Roberto",
+   "weapon": [
+    "scythe"
+   ],
+   "stats": "jump height +2, evasion +15%, pickup range +4, move speed +4%",
+   "passive": "**Hoarder**: A free chest every 60 s, 2.5 s later each time up to 120 s; hovers",
+   "price": "37 Silver",
+   "how": "[Kill Spooky Steve](step:16-spooky-steve-boss)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "robinette",
+   "name": "Robinette",
+   "weapon": [
+    "bow"
+   ],
+   "stats": "move speed +7.5%, jump height +3, fall damage reduction +25%, pickup range +3, gold +5%",
+   "passive": "**Stonks**: Gold +1%; damage grows with gold held",
+   "price": "18 Silver",
+   "how": "[Beat the Forest stage 2 boss](step:05-forest-tier-2-stage-boss)",
+   "firstSeen": "02-sir-oofie"
+  },
+  {
+   "id": "spaceman",
+   "name": "Spaceman",
+   "weapon": [
+    "black-hole"
+   ],
+   "stats": "pickup range +5, max HP +10, XP +5%",
+   "passive": "**Quantum XP Theory**: XP +1%",
+   "price": "28 Silver",
+   "how": "[Complete 6 challenges, over all runs](step:07-desert-challenges-hyper-chonk)",
+   "firstSeen": "03-forest-errands"
+  },
+  {
+   "id": "tony-mc-zoom",
+   "name": "Tony McZoom",
+   "weapon": [
+    "bluetooth-dagger"
+   ],
+   "stats": "max HP -30, shield +10, move speed +30%, jump height +3, fall damage reduction +100%, pickup range +3",
+   "passive": "**Zap**: Pickup range +2%; a zap about every 167 m moved, 3x base damage, 6 m",
+   "price": "19 Silver",
+   "how": "[Complete 2 challenges, over all runs](step:04-easy-challenges-smol-turbo)",
+   "firstSeen": "02-sir-oofie"
+  },
+  {
+   "id": "vlad",
+   "name": "Vlad",
+   "weapon": [
+    "blood-magic"
+   ],
+   "stats": "jump height +2, move speed +4%, evasion +5%, pickup range +5, lifesteal +5%",
+   "passive": "**Vampire**: Lifesteal +1%",
+   "price": "32 Silver",
+   "how": "[Beat the Desert stage 2 boss](step:11-desert-tier-2-stage-boss)",
+   "firstSeen": "03-forest-errands"
+  }
+ ]
+}

@@ -1,0 +1,1713 @@
+{
+ "id": "crafts",
+ "entries": [
+  {
+   "id": "craft-wood-fence",
+   "name": "Wood Fence",
+   "needs": "2 Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-stone-fence",
+   "name": "Stone Fence",
+   "needs": "2 Stone",
+   "learn": "Farming level 2"
+  },
+  {
+   "id": "craft-iron-fence",
+   "name": "Iron Fence",
+   "needs": "Iron Bar",
+   "learn": "Farming level 4"
+  },
+  {
+   "id": "craft-hardwood-fence",
+   "name": "Hardwood Fence",
+   "needs": "Hardwood",
+   "learn": "Farming level 6"
+  },
+  {
+   "id": "craft-grass-starter",
+   "name": "Grass Starter",
+   "needs": "10 Fiber",
+   "learn": "Pierre 1000g"
+  },
+  {
+   "id": "craft-blue-grass-starter",
+   "name": "Blue Grass Starter",
+   "needs": "25 Fiber, 10 Moss, Mystic Syrup",
+   "learn": "Qi's Walnut Room 40 Qi Gem"
+  },
+  {
+   "id": "craft-gate",
+   "name": "Gate",
+   "needs": "10 Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-chest",
+   "name": "Chest",
+   "needs": "50 Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-big-chest",
+   "name": "Big Chest",
+   "needs": "120 Wood, 2 Copper Bar",
+   "learn": "Robin 5000g"
+  },
+  {
+   "id": "craft-stone-chest",
+   "name": "Stone Chest",
+   "needs": "50 Stone",
+   "learn": "Reward for a special order (Robin)"
+  },
+  {
+   "id": "craft-big-stone-chest",
+   "name": "Big Stone Chest",
+   "needs": "250 Stone",
+   "learn": "Dwarf 5000g. Or: sold once you know Stone Chest"
+  },
+  {
+   "id": "craft-torch",
+   "name": "Torch",
+   "needs": "Wood, 2 Sap",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-scarecrow",
+   "name": "Scarecrow",
+   "needs": "50 Wood, Coal, 20 Fiber",
+   "learn": "Farming level 1"
+  },
+  {
+   "id": "craft-deluxe-scarecrow",
+   "name": "Deluxe Scarecrow",
+   "needs": "50 Wood, Iridium Ore, 40 Fiber",
+   "learn": "Mail after placing/owning all 8 rarecrows (9.5% per night)"
+  },
+  {
+   "id": "craft-bee-house",
+   "name": "Bee House",
+   "needs": "40 Wood, 8 Coal, Iron Bar, Maple Syrup",
+   "learn": "Farming level 3"
+  },
+  {
+   "id": "craft-keg",
+   "name": "Keg",
+   "needs": "20 Wood, Iron Bar, Oak Resin",
+   "learn": "Farming level 8"
+  },
+  {
+   "id": "craft-cask",
+   "name": "Cask",
+   "needs": "20 Wood",
+   "learn": "House upgrade 3 (cellar)"
+  },
+  {
+   "id": "craft-dehydrator",
+   "name": "Dehydrator",
+   "needs": "30 Wood, 2 Clay, Fire Quartz",
+   "learn": "Pierre 5000g"
+  },
+  {
+   "id": "craft-furnace",
+   "name": "Furnace",
+   "needs": "20 Copper Ore, 25 Stone",
+   "learn": "Clint visit, scene (after first copper ore)"
+  },
+  {
+   "id": "craft-heavy-furnace",
+   "name": "Heavy Furnace",
+   "needs": "2 13, 3 Iron Bar, 50 Stone",
+   "learn": "Mining mastery"
+  },
+  {
+   "id": "craft-anvil",
+   "name": "Anvil",
+   "needs": "50 Iron Bar",
+   "learn": "Combat mastery"
+  },
+  {
+   "id": "craft-mini-forge",
+   "name": "Mini-Forge",
+   "needs": "5 Dragon Tooth, 10 Iron Bar, 10 Gold Bar, 5 Iridium Bar",
+   "learn": "Combat mastery"
+  },
+  {
+   "id": "craft-garden-pot",
+   "name": "Garden Pot",
+   "needs": "Clay, 10 Stone, Refined Quartz",
+   "learn": "Scene (Greenhouse restored, sunny)"
+  },
+  {
+   "id": "craft-wood-sign",
+   "name": "Wood Sign",
+   "needs": "25 Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-stone-sign",
+   "name": "Stone Sign",
+   "needs": "25 Stone",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-dark-sign",
+   "name": "Dark Sign",
+   "needs": "5 Bat Wing, 5 Bone Fragment",
+   "learn": "Letter from Krobus at 3 hearts"
+  },
+  {
+   "id": "craft-text-sign",
+   "name": "Text Sign",
+   "needs": "25 Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-cheese-press",
+   "name": "Cheese Press",
+   "needs": "45 Wood, 45 Stone, 10 Hardwood, Copper Bar",
+   "learn": "Farming level 6"
+  },
+  {
+   "id": "craft-mayonnaise-machine",
+   "name": "Mayonnaise Machine",
+   "needs": "15 Wood, 15 Stone, Earth Crystal, Copper Bar",
+   "learn": "Farming level 2"
+  },
+  {
+   "id": "craft-seed-maker",
+   "name": "Seed Maker",
+   "needs": "25 Wood, 10 Coal, Gold Bar",
+   "learn": "Farming level 9"
+  },
+  {
+   "id": "craft-loom",
+   "name": "Loom",
+   "needs": "60 Wood, 30 Fiber, Pine Tar",
+   "learn": "Farming level 7"
+  },
+  {
+   "id": "craft-oil-maker",
+   "name": "Oil Maker",
+   "needs": "50 Slime, 20 Hardwood, Gold Bar",
+   "learn": "Farming level 8"
+  },
+  {
+   "id": "craft-recycling-machine",
+   "name": "Recycling Machine",
+   "needs": "25 Wood, 25 Stone, Iron Bar",
+   "learn": "Fishing level 4"
+  },
+  {
+   "id": "craft-worm-bin",
+   "name": "Worm Bin",
+   "needs": "15 Hardwood, Gold Bar, Iron Bar, 50 Fiber",
+   "learn": "Fishing level 4"
+  },
+  {
+   "id": "craft-deluxe-worm-bin",
+   "name": "Deluxe Worm Bin",
+   "needs": "Sea Cucumber, 30 Moss",
+   "learn": "Fishing level 8"
+  },
+  {
+   "id": "craft-bait-maker",
+   "name": "Bait Maker",
+   "needs": "3 Iron Bar, 3 Coral, Sea Urchin",
+   "learn": "Fishing level 6"
+  },
+  {
+   "id": "craft-fish-smoker",
+   "name": "Fish Smoker",
+   "needs": "10 Hardwood, Sea Jelly, River Jelly, Cave Jelly",
+   "learn": "Willy 10000g"
+  },
+  {
+   "id": "craft-preserves-jar",
+   "name": "Preserves Jar",
+   "needs": "25 Wood, 20 Stone, 4 Coal",
+   "learn": "Farming level 4"
+  },
+  {
+   "id": "craft-charcoal-kiln",
+   "name": "Charcoal Kiln",
+   "needs": "20 Wood, 2 Copper Bar",
+   "learn": "Foraging level 2"
+  },
+  {
+   "id": "craft-tapper",
+   "name": "Tapper",
+   "needs": "40 Wood, 2 Copper Bar",
+   "learn": "Foraging level 4"
+  },
+  {
+   "id": "craft-mushroom-log",
+   "name": "Mushroom Log",
+   "needs": "10 Hardwood, 10 Moss",
+   "learn": "Foraging level 4"
+  },
+  {
+   "id": "craft-lightning-rod",
+   "name": "Lightning Rod",
+   "needs": "Iron Bar, Refined Quartz, 5 Bat Wing",
+   "learn": "Foraging level 6"
+  },
+  {
+   "id": "craft-slime-incubator",
+   "name": "Slime Incubator",
+   "needs": "2 Iridium Bar, 100 Slime",
+   "learn": "Combat level 8"
+  },
+  {
+   "id": "craft-slime-egg-press",
+   "name": "Slime Egg-Press",
+   "needs": "25 Coal, Fire Quartz, Battery Pack",
+   "learn": "Combat level 6"
+  },
+  {
+   "id": "craft-crystalarium",
+   "name": "Crystalarium",
+   "needs": "60 Stone, 3 Gold Bar, Iridium Bar, Battery Pack",
+   "learn": "Mining level 9"
+  },
+  {
+   "id": "craft-mini-jukebox",
+   "name": "Mini-Jukebox",
+   "needs": "2 Iron Bar, Battery Pack",
+   "learn": "Scene (Gus 5 hearts, sunny)"
+  },
+  {
+   "id": "craft-sprinkler",
+   "name": "Sprinkler",
+   "needs": "Copper Bar, Iron Bar",
+   "learn": "Farming level 2"
+  },
+  {
+   "id": "craft-quality-sprinkler",
+   "name": "Quality Sprinkler",
+   "needs": "Iron Bar, Gold Bar, Refined Quartz",
+   "learn": "Farming level 6"
+  },
+  {
+   "id": "craft-iridium-sprinkler",
+   "name": "Iridium Sprinkler",
+   "needs": "Gold Bar, Iridium Bar, Battery Pack",
+   "learn": "Farming level 9"
+  },
+  {
+   "id": "craft-staircase",
+   "name": "Staircase",
+   "needs": "66 Stone",
+   "learn": "Mining level 2"
+  },
+  {
+   "id": "craft-flute-block",
+   "name": "Flute Block",
+   "needs": "10 Wood, 2 Copper Ore, 20 Fiber",
+   "learn": "Scene (Robin 6 hearts)"
+  },
+  {
+   "id": "craft-drum-block",
+   "name": "Drum Block",
+   "needs": "10 Stone, 2 Copper Ore, 20 Fiber",
+   "learn": "Scene (Robin 6 hearts)"
+  },
+  {
+   "id": "craft-basic-fertilizer",
+   "name": "Basic Fertilizer",
+   "needs": "2 Sap",
+   "learn": "Farming level 1"
+  },
+  {
+   "id": "craft-tree-fertilizer",
+   "name": "Tree Fertilizer",
+   "needs": "5 Fiber, 5 Stone",
+   "learn": "Foraging level 7"
+  },
+  {
+   "id": "craft-mystic-tree-seed",
+   "name": "Mystic Tree Seed",
+   "needs": "5 Acorn, 5 Maple Seed, 5 Pine Cone, 5 Mahogany Seed",
+   "learn": "Foraging mastery"
+  },
+  {
+   "id": "craft-quality-fertilizer",
+   "name": "Quality Fertilizer",
+   "needs": "4 Sap, any fish",
+   "learn": "Farming level 9"
+  },
+  {
+   "id": "craft-basic-retaining-soil",
+   "name": "Basic Retaining Soil",
+   "needs": "2 Stone",
+   "learn": "Farming level 4"
+  },
+  {
+   "id": "craft-quality-retaining-soil",
+   "name": "Quality Retaining Soil",
+   "needs": "3 Stone, Clay",
+   "learn": "Farming level 7"
+  },
+  {
+   "id": "craft-speed-gro",
+   "name": "Speed-Gro",
+   "needs": "Pine Tar, 5 Moss",
+   "learn": "Farming level 3"
+  },
+  {
+   "id": "craft-deluxe-speed-gro",
+   "name": "Deluxe Speed-Gro",
+   "needs": "Oak Resin, 5 Bone Fragment",
+   "learn": "Farming level 8"
+  },
+  {
+   "id": "craft-hyper-speed-gro",
+   "name": "Hyper Speed-Gro",
+   "needs": "Radioactive Ore, 3 Bone Fragment, Solar Essence",
+   "learn": "Qi's Walnut Room 30 Qi Gem"
+  },
+  {
+   "id": "craft-deluxe-fertilizer",
+   "name": "Deluxe Fertilizer",
+   "needs": "Iridium Bar, 40 Sap",
+   "learn": "Qi's Walnut Room 20 Qi Gem"
+  },
+  {
+   "id": "craft-deluxe-retaining-soil",
+   "name": "Deluxe Retaining Soil",
+   "needs": "5 Stone, 3 Fiber, Clay",
+   "learn": "Island Trader 50 Cinder Shard"
+  },
+  {
+   "id": "craft-cherry-bomb",
+   "name": "Cherry Bomb",
+   "needs": "3 Copper Ore, Coal",
+   "learn": "Mining level 1"
+  },
+  {
+   "id": "craft-bomb",
+   "name": "Bomb",
+   "needs": "2 Iron Ore, Coal",
+   "learn": "Mining level 6"
+  },
+  {
+   "id": "craft-mega-bomb",
+   "name": "Mega Bomb",
+   "needs": "3 Gold Ore, Solar Essence, Void Essence",
+   "learn": "Mining level 8"
+  },
+  {
+   "id": "craft-explosive-ammo",
+   "name": "Explosive Ammo",
+   "needs": "Iron Bar, 2 Coal",
+   "learn": "Combat level 8"
+  },
+  {
+   "id": "craft-transmute-fe",
+   "name": "Iron Bar",
+   "needs": "5 Copper Bar",
+   "learn": "Mining level 4"
+  },
+  {
+   "id": "craft-transmute-au",
+   "name": "Gold Bar",
+   "needs": "3 Iron Bar",
+   "learn": "Mining level 7"
+  },
+  {
+   "id": "craft-ancient-seeds",
+   "name": "Ancient Seeds",
+   "needs": "Ancient Seed",
+   "learn": "Museum: donate Ancient Seed (114)"
+  },
+  {
+   "id": "craft-wild-seeds-sp",
+   "name": "Spring Seeds",
+   "needs": "Wild Horseradish, Daffodil, Leek, Dandelion",
+   "learn": "Foraging level 1"
+  },
+  {
+   "id": "craft-wild-seeds-su",
+   "name": "Summer Seeds",
+   "needs": "Spice Berry, Grape, Sweet Pea",
+   "learn": "Foraging level 4"
+  },
+  {
+   "id": "craft-wild-seeds-fa",
+   "name": "Fall Seeds",
+   "needs": "Common Mushroom, Wild Plum, Hazelnut, Blackberry",
+   "learn": "Foraging level 6"
+  },
+  {
+   "id": "craft-wild-seeds-wi",
+   "name": "Winter Seeds",
+   "needs": "Winter Root, Crystal Fruit, Snow Yam, Crocus",
+   "learn": "Foraging level 7"
+  },
+  {
+   "id": "craft-fiber-seeds",
+   "name": "Fiber Seeds",
+   "needs": "Mixed Seeds, 5 Sap, Clay",
+   "learn": "Reward for a special order (Linus)"
+  },
+  {
+   "id": "craft-tea-sapling",
+   "name": "Tea Sapling",
+   "needs": "2 any wild seeds, 5 Fiber, 5 Wood",
+   "learn": "Mail after Caroline sunroom scene (2 hearts)"
+  },
+  {
+   "id": "craft-warp-totem-farm",
+   "name": "Warp Totem: Farm",
+   "needs": "Hardwood, Honey, 20 Fiber",
+   "learn": "Foraging level 8"
+  },
+  {
+   "id": "craft-warp-totem-mountains",
+   "name": "Warp Totem: Mountains",
+   "needs": "Hardwood, Iron Bar, 25 Stone",
+   "learn": "Foraging level 7"
+  },
+  {
+   "id": "craft-warp-totem-beach",
+   "name": "Warp Totem: Beach",
+   "needs": "Hardwood, 2 Coral, 10 Fiber",
+   "learn": "Foraging level 6"
+  },
+  {
+   "id": "craft-warp-totem-desert",
+   "name": "Warp Totem: Desert",
+   "needs": "2 Hardwood, Coconut, 4 Iridium Ore",
+   "learn": "Desert Trader 10 Iridium Bar"
+  },
+  {
+   "id": "craft-warp-totem-island",
+   "name": "Warp Totem: Island",
+   "needs": "5 Hardwood, Dragon Tooth, Ginger",
+   "learn": "Volcano Dwarf (floor 5) 10000g"
+  },
+  {
+   "id": "craft-rain-totem",
+   "name": "Rain Totem",
+   "needs": "Hardwood, Truffle Oil, 5 Pine Tar",
+   "learn": "Foraging level 9"
+  },
+  {
+   "id": "craft-treasure-totem",
+   "name": "Treasure Totem",
+   "needs": "5 Hardwood, Mystic Syrup, 10 Moss",
+   "learn": "Foraging mastery"
+  },
+  {
+   "id": "craft-cookout-kit",
+   "name": "Cookout Kit",
+   "needs": "5 Wood, 5 Fiber, Coal",
+   "learn": "Foraging level 3"
+  },
+  {
+   "id": "craft-tent-kit",
+   "name": "Tent Kit",
+   "needs": "10 Hardwood, 25 Fiber, Cloth",
+   "learn": "Foraging level 8"
+  },
+  {
+   "id": "craft-field-snack",
+   "name": "Field Snack",
+   "needs": "Acorn, Maple Seed, Pine Cone",
+   "learn": "Foraging level 1"
+  },
+  {
+   "id": "craft-statue-of-blessings",
+   "name": "Statue Of Blessings",
+   "needs": "999 Stone, 999 Fiber, 999 Sap, 333 Moss",
+   "learn": "Farming mastery"
+  },
+  {
+   "id": "craft-statue-of-the-dwarf-king",
+   "name": "Statue Of The Dwarf King",
+   "needs": "20 Iridium Bar",
+   "learn": "Mining mastery"
+  },
+  {
+   "id": "craft-jack-o-lantern",
+   "name": "Jack-O-Lantern",
+   "needs": "Pumpkin, Torch",
+   "learn": "Spirit's Eve shop 2000g"
+  },
+  {
+   "id": "craft-wood-floor",
+   "name": "Wood Floor",
+   "needs": "Wood",
+   "learn": "Robin 100g"
+  },
+  {
+   "id": "craft-straw-floor",
+   "name": "Straw Floor",
+   "needs": "Wood, Fiber",
+   "learn": "Robin 200g"
+  },
+  {
+   "id": "craft-weathered-floor",
+   "name": "Weathered Floor",
+   "needs": "Wood",
+   "learn": "Dwarf 500g"
+  },
+  {
+   "id": "craft-rustic-plank-floor",
+   "name": "Rustic Plank Floor",
+   "needs": "Wood",
+   "learn": "Robin 200g"
+  },
+  {
+   "id": "craft-crystal-floor",
+   "name": "Crystal Floor",
+   "needs": "Refined Quartz",
+   "learn": "Krobus 500g"
+  },
+  {
+   "id": "craft-stone-floor",
+   "name": "Stone Floor",
+   "needs": "Stone",
+   "learn": "Robin 100g"
+  },
+  {
+   "id": "craft-stone-walkway-floor",
+   "name": "Stone Walkway Floor",
+   "needs": "Stone",
+   "learn": "Robin 200g"
+  },
+  {
+   "id": "craft-brick-floor",
+   "name": "Brick Floor",
+   "needs": "2 Clay, 5 Stone",
+   "learn": "Robin 500g"
+  },
+  {
+   "id": "craft-wood-path",
+   "name": "Wood Path",
+   "needs": "Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-gravel-path",
+   "name": "Gravel Path",
+   "needs": "Stone",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-cobblestone-path",
+   "name": "Cobblestone Path",
+   "needs": "Stone",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-stepping-stone-path",
+   "name": "Stepping Stone Path",
+   "needs": "Stone",
+   "learn": "Robin 100g"
+  },
+  {
+   "id": "craft-crystal-path",
+   "name": "Crystal Path",
+   "needs": "Refined Quartz",
+   "learn": "Robin 200g"
+  },
+  {
+   "id": "craft-bait",
+   "name": "Bait",
+   "needs": "Bug Meat",
+   "learn": "Fishing level 2"
+  },
+  {
+   "id": "craft-deluxe-bait",
+   "name": "Deluxe Bait",
+   "needs": "5 Bait, 2 Moss",
+   "learn": "Fishing level 4"
+  },
+  {
+   "id": "craft-wild-bait",
+   "name": "Wild Bait",
+   "needs": "10 Fiber, 5 Bug Meat, 5 Slime",
+   "learn": "Scene (Linus 4 hearts, night, sunny)"
+  },
+  {
+   "id": "craft-challenge-bait",
+   "name": "Challenge Bait",
+   "needs": "5 Bone Fragment, 2 Moss",
+   "learn": "Fishing mastery"
+  },
+  {
+   "id": "craft-magnet",
+   "name": "Magnet",
+   "needs": "Iron Bar",
+   "learn": "Fishing level 9"
+  },
+  {
+   "id": "craft-spinner",
+   "name": "Spinner",
+   "needs": "2 Iron Bar",
+   "learn": "Fishing level 6"
+  },
+  {
+   "id": "craft-dressed-spinner",
+   "name": "Dressed Spinner",
+   "needs": "2 Iron Bar, Cloth",
+   "learn": "Fishing level 8"
+  },
+  {
+   "id": "craft-trap-bobber",
+   "name": "Trap Bobber",
+   "needs": "Copper Bar, 10 Sap",
+   "learn": "Fishing level 6"
+  },
+  {
+   "id": "craft-sonar-bobber",
+   "name": "Sonar Bobber",
+   "needs": "Iron Bar, 2 Refined Quartz",
+   "learn": "Fishing level 6"
+  },
+  {
+   "id": "craft-cork-bobber",
+   "name": "Cork Bobber",
+   "needs": "10 Wood, 5 Hardwood, 10 Slime",
+   "learn": "Fishing level 7"
+  },
+  {
+   "id": "craft-treasure-hunter",
+   "name": "Treasure Hunter",
+   "needs": "2 Gold Bar",
+   "learn": "Fishing level 7"
+  },
+  {
+   "id": "craft-barbed-hook",
+   "name": "Barbed Hook",
+   "needs": "Copper Bar, Iron Bar, Gold Bar",
+   "learn": "Fishing level 8"
+  },
+  {
+   "id": "craft-oil-of-garlic",
+   "name": "Oil of Garlic",
+   "needs": "10 Garlic, Oil",
+   "learn": "Combat level 6"
+  },
+  {
+   "id": "craft-life-elixir",
+   "name": "Life Elixir",
+   "needs": "Red Mushroom, Purple Mushroom, Morel, Chanterelle",
+   "learn": "Combat level 2"
+  },
+  {
+   "id": "craft-crab-pot",
+   "name": "Crab Pot",
+   "needs": "40 Wood, 3 Iron Bar",
+   "learn": "Fishing level 3"
+  },
+  {
+   "id": "craft-iridium-band",
+   "name": "Iridium Band",
+   "needs": "5 Iridium Bar, 50 Solar Essence, 50 Void Essence",
+   "learn": "Combat level 9"
+  },
+  {
+   "id": "craft-ring-of-yoba",
+   "name": "Ring of Yoba",
+   "needs": "5 Gold Bar, 5 Iron Bar, Diamond",
+   "learn": "Combat level 7"
+  },
+  {
+   "id": "craft-sturdy-ring",
+   "name": "Sturdy Ring",
+   "needs": "2 Copper Bar, 25 Bug Meat, 25 Slime",
+   "learn": "Combat level 1"
+  },
+  {
+   "id": "craft-warrior-ring",
+   "name": "Warrior Ring",
+   "needs": "10 Iron Bar, 25 Coal, 10 Frozen Tear",
+   "learn": "Combat level 4"
+  },
+  {
+   "id": "craft-tub-o-flowers",
+   "name": "Tub o' Flowers",
+   "needs": "15 Wood, Tulip Bulb, Jazz Seeds, Poppy Seeds, Spangle Seeds",
+   "learn": "Flower Dance shop 1000g"
+  },
+  {
+   "id": "craft-wooden-brazier",
+   "name": "Wooden Brazier",
+   "needs": "10 Wood, Coal, 5 Fiber",
+   "learn": "Robin 250g"
+  },
+  {
+   "id": "craft-wicked-statue",
+   "name": "Wicked Statue",
+   "needs": "5 Coal, 25 Stone",
+   "learn": "Krobus 1000g"
+  },
+  {
+   "id": "craft-stone-brazier",
+   "name": "Stone Brazier",
+   "needs": "10 Stone, Coal, 5 Fiber",
+   "learn": "Robin 400g"
+  },
+  {
+   "id": "craft-gold-brazier",
+   "name": "Gold Brazier",
+   "needs": "Gold Bar, Coal, 5 Fiber",
+   "learn": "Robin 1000g"
+  },
+  {
+   "id": "craft-campfire",
+   "name": "Campfire",
+   "needs": "10 Stone, 10 Wood, 10 Fiber",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-stump-brazier",
+   "name": "Stump Brazier",
+   "needs": "5 Hardwood, Coal",
+   "learn": "Robin 800g"
+  },
+  {
+   "id": "craft-carved-brazier",
+   "name": "Carved Brazier",
+   "needs": "10 Hardwood, Coal",
+   "learn": "Robin 2000g"
+  },
+  {
+   "id": "craft-skull-brazier",
+   "name": "Skull Brazier",
+   "needs": "10 Bone Fragment",
+   "learn": "Robin 3000g"
+  },
+  {
+   "id": "craft-barrel-brazier",
+   "name": "Barrel Brazier",
+   "needs": "50 Wood, Solar Essence, Coal",
+   "learn": "Robin 800g"
+  },
+  {
+   "id": "craft-marble-brazier",
+   "name": "Marble Brazier",
+   "needs": "Marble, Aquamarine, 100 Stone",
+   "learn": "Robin 5000g"
+  },
+  {
+   "id": "craft-wood-lamp-post",
+   "name": "Wood Lamp-post",
+   "needs": "50 Wood, Battery Pack",
+   "learn": "Robin 500g"
+  },
+  {
+   "id": "craft-iron-lamp-post",
+   "name": "Iron Lamp-post",
+   "needs": "Iron Bar, Battery Pack",
+   "learn": "Robin 1000g"
+  },
+  {
+   "id": "craft-fairy-dust",
+   "name": "Fairy Dust",
+   "needs": "Diamond, Fairy Rose",
+   "learn": "Birdie quest reward (Island West)"
+  },
+  {
+   "id": "craft-bug-steak",
+   "name": "Bug Steak",
+   "needs": "10 Bug Meat",
+   "learn": "Combat level 1"
+  },
+  {
+   "id": "craft-quality-bobber",
+   "name": "Quality Bobber",
+   "needs": "Copper Bar, 20 Sap, 5 Solar Essence",
+   "learn": "Reward for a special order (Willy,)"
+  },
+  {
+   "id": "craft-monster-musk",
+   "name": "Monster Musk",
+   "needs": "30 Bat Wing, 30 Slime",
+   "learn": "Reward for a special order (Wizard)"
+  },
+  {
+   "id": "craft-mini-obelisk",
+   "name": "Mini-Obelisk",
+   "needs": "30 Hardwood, 20 Solar Essence, 3 Gold Bar",
+   "learn": "Reward for a special order (Wizard)"
+  },
+  {
+   "id": "craft-farm-computer",
+   "name": "Farm Computer",
+   "needs": "Dwarf Gadget, Battery Pack, 10 Refined Quartz",
+   "learn": "Reward for a special order (Demetrius)"
+  },
+  {
+   "id": "craft-ostrich-incubator",
+   "name": "Ostrich Incubator",
+   "needs": "50 Bone Fragment, 50 Hardwood, 20 Cinder Shard",
+   "learn": "Field Office: all 11 pieces and both surveys"
+  },
+  {
+   "id": "craft-geode-crusher",
+   "name": "Geode Crusher",
+   "needs": "2 Gold Bar, 50 Stone, Diamond",
+   "learn": "Reward for a special order (Clint)"
+  },
+  {
+   "id": "craft-solar-panel",
+   "name": "Solar Panel",
+   "needs": "10 Refined Quartz, 5 Iron Bar, 5 Gold Bar",
+   "learn": "Reward for a special order (Caroline)"
+  },
+  {
+   "id": "craft-bone-mill",
+   "name": "Bone Mill",
+   "needs": "10 Bone Fragment, 3 Clay, 20 Stone",
+   "learn": "Reward for a special order (Gunther)"
+  },
+  {
+   "id": "craft-thorns-ring",
+   "name": "Thorns Ring",
+   "needs": "50 Bone Fragment, 50 Stone, Gold Bar",
+   "learn": "Combat level 7"
+  },
+  {
+   "id": "craft-glowstone-ring",
+   "name": "Glowstone Ring",
+   "needs": "3 Solar Essence, 4 Iron Bar",
+   "learn": "Mining level 4"
+  },
+  {
+   "id": "craft-heavy-tapper",
+   "name": "Heavy Tapper",
+   "needs": "30 Hardwood, Radioactive Bar",
+   "learn": "Qi's Walnut Room 20 Qi Gem"
+  },
+  {
+   "id": "craft-hopper",
+   "name": "Hopper",
+   "needs": "10 Hardwood, Iridium Bar, Radioactive Bar",
+   "learn": "Qi's Walnut Room 50 Qi Gem"
+  },
+  {
+   "id": "craft-magic-bait",
+   "name": "Magic Bait",
+   "needs": "Radioactive Ore, 3 Bug Meat",
+   "learn": "Qi's Walnut Room 20 Qi Gem"
+  },
+  {
+   "id": "craft-sve-armor-elixir",
+   "name": "Armor Elixir",
+   "needs": "50 Solar Essence, 5 Void Soul, 30 Bone Fragment, Vinegar",
+   "learn": "Combat level 7"
+  },
+  {
+   "id": "craft-sve-haste-elixir",
+   "name": "Haste Elixir",
+   "needs": "50 Void Essence, 5 Void Soul, 3 Spicy Eel, Sugar",
+   "learn": "Combat level 8"
+  },
+  {
+   "id": "craft-sve-hero-elixir",
+   "name": "Hero Elixir",
+   "needs": "50 Slime, 5 Void Soul, 10 Void Pebble, Oil",
+   "learn": "Combat level 9"
+  },
+  {
+   "id": "craft-sve-seed-cookie",
+   "name": "Seed Cookie",
+   "needs": "Fir Cone, Birch Seed, Acorn, Maple Seed, Pine Cone",
+   "learn": "Foraging level 3"
+  },
+  {
+   "id": "craft-sve-small-hardwood-fence",
+   "name": "Small Hardwood Fence",
+   "needs": "Hardwood",
+   "learn": "Robin, 7000g"
+  },
+  {
+   "id": "craft-sve-hedge-fence",
+   "name": "Hedge Fence",
+   "needs": "3 Fiber, Wood",
+   "learn": "Farming level 6"
+  },
+  {
+   "id": "craft-sve-bombardier-elixir",
+   "name": "Bombardier Elixir",
+   "needs": "30 Solar Essence, 30 Void Essence, 10 Void Soul, 20 Void Pebble, 5 Bomb",
+   "learn": "Combat level 9"
+  },
+  {
+   "id": "craft-sve-butter-churner",
+   "name": "Butter Churner",
+   "needs": "25 Wood, 25 Stone, Frozen Tear, Iron Bar",
+   "learn": "Farming level 3"
+  },
+  {
+   "id": "craft-sve-yarn-spooler",
+   "name": "Yarn Spooler",
+   "needs": "25 Hardwood, Battery Pack, Fir Wax, Pine Tar",
+   "learn": "Farming level 9"
+  },
+  {
+   "id": "craft-sve-sun-totem",
+   "name": "Sun Totem",
+   "needs": "Hardwood, 10 Solar Essence, Birch Water",
+   "learn": "Foraging level 9"
+  },
+  {
+   "id": "craft-sve-wind-totem",
+   "name": "Wind Totem",
+   "needs": "Hardwood, 10 Bat Wing, Fir Wax",
+   "learn": "Foraging level 9"
+  },
+  {
+   "id": "craft-sve-marsh-tonic",
+   "name": "Marsh Tonic",
+   "needs": "30 Slime, 15 Swamp Essence, 10 Swamp Flower, Sugar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-esc-scarp-warp-totem",
+   "name": "Warp Totem: East Scarp",
+   "needs": "Hardwood, Crab, 5 Salmonberry",
+   "learn": "The East Scarp inn, 1,250g"
+  },
+  {
+   "id": "craft-esc-glass-tile",
+   "name": "Glass Tile",
+   "needs": "Deep Sea Glass, Clay",
+   "learn": "The East Scarp inn, 750g"
+  },
+  {
+   "id": "craft-esc-bouquet",
+   "name": "Bouquet",
+   "needs": "Sweet Pea, Tulip, Blue Jazz",
+   "learn": "?"
+  },
+  {
+   "id": "craft-rsv-warp-totem-ridgeside",
+   "name": "Warp Totem Ridgeside",
+   "needs": "2 Hardwood, Mountain Mistbloom, 10 Spiritual Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sbv-mineral-grinder",
+   "name": "Mineral Grinder",
+   "needs": "50 Stone, 3 Iridium Bar, 5 Refined Quartz",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sbv-warp-totem-sunberry",
+   "name": "Warp Totem: Sunberry",
+   "needs": "Hardwood, 5 Fiber, Sunberries",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sbv-alchemy-table",
+   "name": "Alchemy Table",
+   "needs": "60 Wood, 3 Cloth, 5 Refined Quartz",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientamaranth-seed",
+   "name": "Ancient Amaranth Seeds",
+   "needs": "4 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientepiphyticfern-seed",
+   "name": "Ancient Epiphytic Fern Seeds",
+   "needs": "6 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientglowinghuckleberry-seed",
+   "name": "Ancient Glowing Huckleberry Seed",
+   "needs": "10 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-glowingpolyporemushrooms-seed",
+   "name": "Ancient Glowing Polypore Mushroom Seeds",
+   "needs": "6 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientwildfairyrose-seed",
+   "name": "Ancient Wild Fairy Rose Seeds",
+   "needs": "6 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientelderberry-seed",
+   "name": "Ancient Elderberry Seeds",
+   "needs": "6 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientbottlegourd-seed",
+   "name": "Ancient Bottle Gourd Seeds",
+   "needs": "4 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientgiantappleberry-seed",
+   "name": "Ancient Giant Appleberry Seed",
+   "needs": "6 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientazuredetura-seed",
+   "name": "Ancient Azure Detura Flower Seeds",
+   "needs": "4 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ancientsweettealeaves-seed",
+   "name": "Ancient Sweet Tea Bush Seeds",
+   "needs": "10 Druidic Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-cloth-armor",
+   "name": "Cloth Armor",
+   "needs": "10 Cloth",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-copper-armor",
+   "name": "Copper Armor",
+   "needs": "10 Pure Copper Ore, Cloth Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-iron-armor",
+   "name": "Iron Armor",
+   "needs": "10 Pure Iron Ore, Copper Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-gold-armor",
+   "name": "Gold Armor",
+   "needs": "10 Pure Gold Ore, Iron Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-iridium-armor",
+   "name": "Iridium Armor",
+   "needs": "10 Pure Iridium Ore, Gold Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-radioactive-armor",
+   "name": "Radioactive Armor",
+   "needs": "10 Pure Radioactive Ore, Iridium Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-stygium-armor",
+   "name": "Stygium Armor",
+   "needs": "10 Stygium Bar, Iridium Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-elysium-armor",
+   "name": "Elysium Armor",
+   "needs": "Duskspire Heart, Stygium Armor",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-bow",
+   "name": "Bow",
+   "needs": "10 Hardwood",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-arrow",
+   "name": "Arrow",
+   "needs": "Wood, Stone",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-firestorm-arrow",
+   "name": "Firestorm Arrow",
+   "needs": "Arrow, 10 Torch",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-icicle-arrow",
+   "name": "Icicle Arrow",
+   "needs": "Arrow, Frozen Tear",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ricochet-arrow",
+   "name": "Ricochet Arrow",
+   "needs": "Arrow, Clay",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-windwaker-arrow",
+   "name": "Windwaker Arrow",
+   "needs": "Arrow, Duck Feather",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-lightbringer-arrow",
+   "name": "Lightbringer Arrow",
+   "needs": "Arrow, 30 Solar Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-bullet",
+   "name": "Bullet",
+   "needs": "Iron Bar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-firestorm-bullet",
+   "name": "Firestorm Bullet",
+   "needs": "Bullet, 10 Torch",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-icicle-bullet",
+   "name": "Icicle Bullet",
+   "needs": "Bullet, Frozen Tear",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-ricochet-bullet",
+   "name": "Ricochet Bullet",
+   "needs": "Bullet, Clay",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-windwaker-bullet",
+   "name": "Windwaker Bullet",
+   "needs": "Bullet, Duck Feather",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-lightbringer-bullet",
+   "name": "Lightbringer Bullet",
+   "needs": "Bullet, 30 Solar Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-teleport-circle",
+   "name": "Teleport Circle",
+   "needs": "10 Water Essence, 10 Air Essence, 10 Earth Essence, 10 Fire Essence, 25 Void Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-farafieldsnack",
+   "name": "Far Afield Snack",
+   "needs": "Stygium-Tainted Crocus, Stygium-Tainted Corn, Stygium-Tainted Grasses",
+   "learn": "The Lion's Mane café, 1,000g"
+  },
+  {
+   "id": "craft-sns-mushroomtreeseed",
+   "name": "Tainted Mushroom Tree Seed",
+   "needs": "3 Stygium-Tainted Fungus (Type A), 3 Stygium-Tainted Fungus (Type B), 3 Stygium-Tainted Fungus (Type C), 3 Stygium-Tainted Fungus (Type D)",
+   "learn": "The Lion's Mane armory, 1,000g"
+  },
+  {
+   "id": "craft-sns-elysium-blade",
+   "name": "Elysium Blade",
+   "needs": "Stygium Blade, Duskspire Heart",
+   "learn": "The Lion's Mane armory, 15,000g"
+  },
+  {
+   "id": "craft-sns-wooden-shield",
+   "name": "Wooden Shield",
+   "needs": "10 Wood",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-copper-shield",
+   "name": "Copper Shield",
+   "needs": "10 Copper Bar, Wooden Shield",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-iron-shield",
+   "name": "Iron Shield",
+   "needs": "Copper Shield, 10 Iron Bar",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-gold-shield",
+   "name": "Gold Shield",
+   "needs": "Iron Shield, 10 Gold Bar",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-iridium-shield",
+   "name": "Iridium Shield",
+   "needs": "Gold Shield, 10 Iridium Bar",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-radioactive-shield",
+   "name": "Radioactive Shield",
+   "needs": "Iridium Shield, 10 Radioactive Bar",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-stygium-shield",
+   "name": "Stygium Shield",
+   "needs": "Radioactive Shield, 10 Stygium Bar",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-sns-oldfashionedfermenter",
+   "name": "Old-Fashioned Fermenter",
+   "needs": "15 Hardwood, Iron Bar, 30 Wood",
+   "learn": "?"
+  },
+  {
+   "id": "craft-sns-standalone-guidebook",
+   "name": "Player's Pocket Handbook",
+   "needs": "Wood, Fiber, Sap",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "craft-ars-magic-altar",
+   "name": "Magic Altar",
+   "needs": "10 Stone, 5 Solar Essence, Amethyst",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-rune-table",
+   "name": "Rune Table",
+   "needs": "10 Stone, 5 Solar Essence, Amethyst, Blank Rune",
+   "learn": "Wizardry level 3"
+  },
+  {
+   "id": "craft-ars-mana-cake",
+   "name": "Mana Cake",
+   "needs": "Wheat Flour, Sugar, Cerublossom",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-arcane-compound",
+   "name": "Arcane Compound",
+   "needs": "Solar Essence, Void Essence, Stone",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-purified-vinteum-dust",
+   "name": "Purified Vinteum Dust",
+   "needs": "Arcane Ash, Cerublossom, Desert Nova, Vinteum Dust",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-blank-rune",
+   "name": "Blank Rune",
+   "needs": "6 Stone",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-magic-seeds",
+   "name": "Magic Seeds",
+   "needs": "Aum, Cerublossom, Desert Nova, Tarma Root, Wakebloom",
+   "learn": "Wizardry level 1"
+  },
+  {
+   "id": "craft-ars-earth-essence",
+   "name": "Earth Essence",
+   "needs": "4 Arcane Ash, Earth Essence, 2 Clay, 2 Stone",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-water-essence",
+   "name": "Water Essence",
+   "needs": "4 Arcane Ash, Water Essence, 2 Wakebloom, 2 any fish",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-air-essence",
+   "name": "Air Essence",
+   "needs": "4 Arcane Ash, Air Essence, 2 Duck Feather, 2 Tarma Root",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-fire-essence",
+   "name": "Fire Essence",
+   "needs": "4 Arcane Ash, Fire Essence, 2 Coal, 2 Fire Quartz",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-nature-essence",
+   "name": "Nature Essence",
+   "needs": "4 Arcane Ash, Nature Essence, 2 Cactus Fruit, 2 any forage",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-ice-essence",
+   "name": "Ice Essence",
+   "needs": "4 Arcane Ash, Ice Essence, 2 Frozen Tear, 2 Frozen Geode",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-lightning-essence",
+   "name": "Lightning Essence",
+   "needs": "4 Arcane Ash, Lightning Essence, 2 Dwarf Gadget, 2 Topaz",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-life-essence",
+   "name": "Life Essence",
+   "needs": "4 Arcane Ash, Life Essence, 2 Egg (white), 2 Apple",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-arcane-essence",
+   "name": "Arcane Essence",
+   "needs": "8 Arcane Ash, Arcane Essence",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-darkness-essence",
+   "name": "Darkness Essence",
+   "needs": "4 Arcane Ash, Darkness Essence, 2 Void Essence, 2 Bat Wing",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-lightning-essence-from-battery",
+   "name": "Lightning Essence From Battery",
+   "needs": "8 Arcane Ash, Battery Pack, 2 Dwarf Gadget, 2 Topaz",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-water-essence-from-fish",
+   "name": "Water Essence From Fish",
+   "needs": "8 Arcane Ash, any fish",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-earth-tome",
+   "name": "Earth Tome",
+   "needs": "10 Earth Essence, 5 Brown Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-water-tome",
+   "name": "Water Tome",
+   "needs": "10 Water Essence, 5 Blue Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-air-tome",
+   "name": "Air Tome",
+   "needs": "10 Air Essence, 5 White Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-fire-tome",
+   "name": "Fire Tome",
+   "needs": "10 Fire Essence, 5 Orange Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-nature-tome",
+   "name": "Nature Tome",
+   "needs": "10 Nature Essence, 5 Green Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-ice-tome",
+   "name": "Ice Tome",
+   "needs": "10 Ice Essence, 5 Light Blue Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-lightning-tome",
+   "name": "Lightning Tome",
+   "needs": "10 Lightning Essence, 5 Yellow Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-life-tome",
+   "name": "Life Tome",
+   "needs": "10 Life Essence, 5 Red Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-arcane-tome",
+   "name": "Arcane Tome",
+   "needs": "10 Arcane Essence, 5 Cyan Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-ars-darkness-tome",
+   "name": "Darkness Tome",
+   "needs": "10 Darkness Essence, 5 Black Rune",
+   "learn": "?"
+  },
+  {
+   "id": "craft-loc-seasoning-1",
+   "name": "Simple Seasoning",
+   "needs": "Spring Onion, Common Mushroom",
+   "learn": "?"
+  },
+  {
+   "id": "craft-loc-seasoning-2",
+   "name": "Super Seasoning",
+   "needs": "Garlic, Ginger",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-prismatic-shard",
+   "name": "Prismatic Shard",
+   "needs": "Ruby, Topaz, Jade, Emerald, Diamond, Aquamarine, Amethyst",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-snail-tackle",
+   "name": "Snail Tackle",
+   "needs": "Iron Bar, Snail",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-large-maple-syrup",
+   "name": "Maple Syrup",
+   "needs": "Large Maple Syrup",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-large-oak-resin",
+   "name": "Oak Resin",
+   "needs": "Large Oak Resin",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-large-pine-tar",
+   "name": "Pine Tar",
+   "needs": "Large Pine Tar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-quality-sprinkler",
+   "name": "Quality Sprinkler",
+   "needs": "Refined Quartz, Coal, Sprinkler",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-iridium-sprinkler",
+   "name": "Iridium Sprinkler",
+   "needs": "Iridium Bar, Battery Pack, Quality Sprinkler",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-transmute-ir",
+   "name": "Iridium Bar",
+   "needs": "2 Radioactive Bar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-transmute-au-2",
+   "name": "Gold Bar",
+   "needs": "2 Iridium Bar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-trinket-workbench",
+   "name": "Trinket Workbench",
+   "needs": "50 Hardwood, 3 Iron Bar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-fertigator",
+   "name": "Fertigator",
+   "needs": "Pressure Nozzle, Enricher",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-parrot-perch",
+   "name": "Parrot Perch",
+   "needs": "10 Hardwood",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-box-trough",
+   "name": "Box Trough",
+   "needs": "50 Wood",
+   "learn": "?"
+  },
+  {
+   "id": "craft-vpp-glowing-crystal",
+   "name": "Glowing Crystal",
+   "needs": "35 Quartz, 30 Stone, Coal",
+   "learn": "Mining level 11"
+  },
+  {
+   "id": "craft-vpp-programmable-drill",
+   "name": "Programmable Drill",
+   "needs": "Dwarf Gadget, 10 Copper Bar, 5 Iron Bar",
+   "learn": "Mining level 12"
+  },
+  {
+   "id": "craft-vpp-thermal-reactor",
+   "name": "Thermal Reactor",
+   "needs": "45 Fire Quartz, Hematite, 3 Frozen Tear",
+   "learn": "Mining level 13"
+  },
+  {
+   "id": "craft-vpp-node-maker",
+   "name": "Node Maker",
+   "needs": "Rusty Spur, 15 Iron Bar, 15 Gold Bar",
+   "learn": "Mining level 14"
+  },
+  {
+   "id": "craft-vpp-node-lifter",
+   "name": "Node Lifter",
+   "needs": "2 Iron Bar, 2 Gold Bar",
+   "learn": "Mining level 14"
+  },
+  {
+   "id": "craft-vpp-minecart-chest",
+   "name": "Minecart Chest",
+   "needs": "25 Hardwood, 16 Stone, Large Oak Resin",
+   "learn": "Mining level 16"
+  },
+  {
+   "id": "craft-vpp-machinery-collector",
+   "name": "Machinery Collector",
+   "needs": "Dwarf Gadget, 20 Copper Bar",
+   "learn": "Mining level 17"
+  },
+  {
+   "id": "craft-vpp-bird-feeder",
+   "name": "Bird Feeder",
+   "needs": "20 Wood, 2 Iron Bar",
+   "learn": "Foraging level 11"
+  },
+  {
+   "id": "craft-vpp-mossy-fertilizer",
+   "name": "Mossy Fertilizer",
+   "needs": "20 Sap, 20 Fiber",
+   "learn": "Foraging level 12"
+  },
+  {
+   "id": "craft-vpp-sun-totem",
+   "name": "Sun Totem",
+   "needs": "2 Hardwood, 5 Solar Essence",
+   "learn": "Foraging level 13"
+  },
+  {
+   "id": "craft-vpp-snow-totem",
+   "name": "Snow Totem",
+   "needs": "2 Hardwood, 2 Frozen Tear",
+   "learn": "Foraging level 13"
+  },
+  {
+   "id": "craft-vpp-wild-totem",
+   "name": "Wild Totem",
+   "needs": "2 Hardwood, 30 Moss",
+   "learn": "Foraging level 13"
+  },
+  {
+   "id": "craft-vpp-deluxe-spring-seeds",
+   "name": "Deluxe Wild Spring Seeds",
+   "needs": "5 Spring Seeds",
+   "learn": "Foraging level 14"
+  },
+  {
+   "id": "craft-vpp-deluxe-summer-seeds",
+   "name": "Deluxe Wild Summer Seeds",
+   "needs": "5 Summer Seeds",
+   "learn": "Foraging level 14"
+  },
+  {
+   "id": "craft-vpp-deluxe-fall-seeds",
+   "name": "Deluxe Wild Fall Seeds",
+   "needs": "5 Fall Seeds",
+   "learn": "Foraging level 14"
+  },
+  {
+   "id": "craft-vpp-deluxe-winter-seeds",
+   "name": "Deluxe Wild Winter Seeds",
+   "needs": "5 Winter Seeds",
+   "learn": "Foraging level 14"
+  },
+  {
+   "id": "craft-vpp-seed-sifter",
+   "name": "Seed Sifter",
+   "needs": "50 Wood, 3 Iron Bar",
+   "learn": "Foraging level 17"
+  },
+  {
+   "id": "craft-cor-alembic",
+   "name": "Alembic",
+   "needs": "10 Wood, 50 Slime, 5 Copper Bar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-cor-butter-churn",
+   "name": "Butter Churn",
+   "needs": "40 Wood, 2 Iron Bar, Pine Tar",
+   "learn": "Farming level 3"
+  },
+  {
+   "id": "craft-cor-compact-mill",
+   "name": "Compact Mill",
+   "needs": "Refined Quartz, 2 Iron Bar, 10 Stone",
+   "learn": "Foraging level 4"
+  },
+  {
+   "id": "craft-cor-deluxe-smoker",
+   "name": "Deluxe Smoker",
+   "needs": "Fish Smoker, 2 Iron Bar",
+   "learn": "?"
+  },
+  {
+   "id": "craft-cor-dehydrator",
+   "name": "Dehydrator",
+   "needs": "Drying Rack, 2 Clay, Fire Quartz",
+   "learn": "Pierre, 5,000g"
+  },
+  {
+   "id": "craft-cor-drying-rack",
+   "name": "Drying Rack",
+   "needs": "20 Wood, 15 Fiber",
+   "learn": "Farming level 2"
+  },
+  {
+   "id": "craft-cor-extruder",
+   "name": "Extruder",
+   "needs": "5 Hardwood, 2 Iron Bar",
+   "learn": "Farming level 4"
+  },
+  {
+   "id": "craft-cor-wax-barrel",
+   "name": "Wax Barrel",
+   "needs": "5 Hardwood, 20 Fiber, 5 Beeswax",
+   "learn": "?"
+  },
+  {
+   "id": "craft-cor-yogurt-jar",
+   "name": "Yogurt Jar",
+   "needs": "40 Stone, Kyanite",
+   "learn": "?"
+  },
+  {
+   "id": "craft-cor-vinegar-keg",
+   "name": "Vinegar Keg",
+   "needs": "20 Wood, Iron Bar, Oak Resin",
+   "learn": "Farming level 6"
+  },
+  {
+   "id": "craft-cor-juicer",
+   "name": "Juicer",
+   "needs": "Iron Bar, 20 Stone",
+   "learn": "Farming level 7"
+  },
+  {
+   "id": "craft-qtr-harvester",
+   "name": "Harvester attachment"
+  }
+ ]
+}

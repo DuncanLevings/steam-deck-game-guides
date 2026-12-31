@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "disgaea-6-complete",
+  "title": "Disgaea 6 Complete",
+  "series": "disgaea",
+  "platform": "pc",
+  "edition": "Steam, includes all DLC",
+  "status": "in-progress",
+  "cover": "media/cover.jpg",
+  "writtenThrough": "51-second-playthrough",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton), rated Playable by Valve",
+    "compat": "good",
+    "notes": "ProtonDB Gold from 7 reports; use Steam default Proton. About 60 FPS with brief drops; 50 Hz smooths them. Set button prompts to Xbox style. Keep a manual save as well as the autosave. Not tested on the owner's Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Cheat Shop Enemy Strength, raised gradually",
+    "notes": "1 star in Episodes 1 to 5, 2 in Episodes 6 to 10, 3 in Act 2 and the postlude, then whatever earns the most, up to 20."
+  },
+  "theme": {
+    "family": "disgaea"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-episode-1",
+    "02-dlc-1",
+    "03-episode-2",
+    "04-dlc-2",
+    "05-episode-3",
+    "06-episode-4",
+    "07-episode-5",
+    "08-growth-1",
+    "09-episode-6",
+    "10-episode-7",
+    "11-episode-8",
+    "12-episode-9",
+    "13-growth-2",
+    "14-episode-10",
+    "15-act-2-1",
+    "16-act-2-2",
+    "17-act-2-3",
+    "18-act-2-4",
+    "19-growth-3",
+    "20-act-2-5",
+    "21-after-story",
+    "22-class-cleanup",
+    "23-baal-1",
+    "24-postlude-1",
+    "25-postlude-2",
+    "26-carnage-open",
+    "27-carnage-levels-1",
+    "28-juice-255",
+    "29-carnage-levels-2",
+    "30-carnage-stages",
+    "31-carnage-gear",
+    "32-baal-2",
+    "33-rakshasa-open",
+    "34-rakshasa-levels-1",
+    "35-rakshasa-levels-2",
+    "36-martial-finale",
+    "37-class-mastery-1",
+    "38-class-mastery-2",
+    "39-rank-40-1",
+    "40-rank-40-2",
+    "41-innocents",
+    "42-rakshasa-1-4",
+    "43-rakshasa-5",
+    "44-baal-3",
+    "45-d-merits",
+    "46-hospital-quests",
+    "47-records-1",
+    "48-records-2",
+    "49-strongest-1",
+    "50-strongest-2",
+    "51-second-playthrough"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-battle",
+    "03-geo-panels",
+    "04-bonus-gauge",
+    "05-auto-battle",
+    "06-cheat-shop",
+    "07-dark-assembly",
+    "08-hospital-quests",
+    "09-reincarnation",
+    "10-juice-bar",
+    "11-squads",
+    "12-main-team",
+    "13-classes",
+    "14-evilities",
+    "15-item-world",
+    "16-innocents",
+    "17-research",
+    "18-d-merits",
+    "19-dlc-characters",
+    "20-skits-endings",
+    "21-saves-and-retries",
+    "22-levelling",
+    "23-tiers",
+    "24-final-builds",
+    "25-records"
+  ],
+  "databases": [
+    {
+      "id": "characters",
+      "title": "Characters",
+      "file": "data/characters.json",
+      "summaryFields": [
+        "kind",
+        "unique"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "unique"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "unique",
+          "label": "Unique Evility",
+          "kind": "text"
+        },
+        {
+          "key": "evilities",
+          "label": "Own Evilities",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Specials",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Base stats (rank 1)",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapon aptitude",
+          "kind": "text"
+        },
+        {
+          "key": "movement",
+          "label": "Movement",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Elemental resistance",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Joins",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "kind",
+        "unique"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "unique",
+        "ranks"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "unique",
+          "label": "Unique Evility",
+          "kind": "text"
+        },
+        {
+          "key": "evilities",
+          "label": "Class Evilities",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Specials",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Ranks",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Base stats (rank 1)",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapon aptitude",
+          "kind": "text"
+        },
+        {
+          "key": "movement",
+          "label": "Movement",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Elemental resistance",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Unlocked by",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "evilities",
+      "title": "Evilities",
+      "file": "data/evilities.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "learnedBy"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "learnedBy",
+          "label": "Learned from",
+          "kind": "text"
+        },
+        {
+          "key": "points",
+          "label": "Points",
+          "kind": "number"
+        },
+        {
+          "key": "mana",
+          "label": "Cost (Mana)",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "innocents",
+      "title": "Innocents",
+      "file": "data/innocents.json",
+      "summaryFields": [
+        "group",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "group",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "cap",
+          "label": "Cap on one item",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "bills",
+      "title": "Dark Assembly bills",
+      "file": "data/bills.json",
+      "summaryFields": [
+        "cost",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "cost",
+          "label": "Cost (Mana)",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "used",
+          "label": "Used in",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "d-merits",
+      "title": "D-Merits",
+      "file": "data/d-merits.json",
+      "summaryFields": [
+        "group",
+        "reward"
+      ],
+      "searchFields": [
+        "name",
+        "group",
+        "reward"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "reward",
+          "label": "Reward",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "hospital",
+      "title": "Hospital prizes",
+      "file": "data/hospital.json",
+      "summaryFields": [
+        "need"
+      ],
+      "searchFields": [
+        "name",
+        "need"
+      ],
+      "fields": [
+        {
+          "key": "need",
+          "label": "Needs",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "stages",
+      "title": "Stages",
+      "file": "data/stages.json",
+      "summaryFields": [
+        "world",
+        "level"
+      ],
+      "searchFields": [
+        "name",
+        "world",
+        "units"
+      ],
+      "fields": [
+        {
+          "key": "world",
+          "label": "World",
+          "kind": "enum"
+        },
+        {
+          "key": "level",
+          "label": "Enemy level (0 stars)",
+          "kind": "text"
+        },
+        {
+          "key": "units",
+          "label": "Units on the map",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Guide step",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "HL": "The currency.",
+    "Mana": "Points each unit earns and spends on skills, bills and reincarnation.",
+    "D.I.": "Demonic Intelligence, the orders a unit follows on auto-battle.",
+    "Evility": "A passive ability.",
+    "Special": "An active skill that costs SP.",
+    "Karma": "Points from reincarnation, spent on permanent growth."
+  }
+}

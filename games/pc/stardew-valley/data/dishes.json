@@ -1,0 +1,1445 @@
+{
+ "id": "dishes",
+ "entries": [
+  {
+   "id": "cook-fried-egg",
+   "name": "Fried Egg",
+   "needs": "any egg",
+   "learn": "Known from the start"
+  },
+  {
+   "id": "cook-omelet",
+   "name": "Omelet",
+   "needs": "any egg, any milk",
+   "learn": "TV on Spring 28, Year 1. Or: Gus 100g"
+  },
+  {
+   "id": "cook-salad",
+   "name": "Salad",
+   "needs": "Leek, Dandelion, Vinegar",
+   "learn": "Letter from Emily at 3 hearts"
+  },
+  {
+   "id": "cook-cheese-cauli",
+   "name": "Cheese Cauliflower",
+   "needs": "Cauliflower, Cheese",
+   "learn": "Letter from Pam at 3 hearts"
+  },
+  {
+   "id": "cook-baked-fish",
+   "name": "Baked Fish",
+   "needs": "Sunfish, Bream, Wheat Flour",
+   "learn": "TV on Summer 7, Year 1"
+  },
+  {
+   "id": "cook-parsnip-soup",
+   "name": "Parsnip Soup",
+   "needs": "Parsnip, any milk, Vinegar",
+   "learn": "Letter from Caroline at 3 hearts"
+  },
+  {
+   "id": "cook-vegetable-stew",
+   "name": "Vegetable Medley",
+   "needs": "Tomato, Beet",
+   "learn": "Letter from Caroline at 7 hearts"
+  },
+  {
+   "id": "cook-complete-breakfast",
+   "name": "Complete Breakfast",
+   "needs": "Fried Egg, any milk, Hashbrowns, Pancakes",
+   "learn": "TV on Spring 21, Year 2"
+  },
+  {
+   "id": "cook-fried-calamari",
+   "name": "Fried Calamari",
+   "needs": "Squid, Wheat Flour, Oil",
+   "learn": "Letter from Jodi at 3 hearts"
+  },
+  {
+   "id": "cook-strange-bun",
+   "name": "Strange Bun",
+   "needs": "Wheat Flour, Periwinkle, Void Mayonnaise",
+   "learn": "Letter from Shane at 7 hearts"
+  },
+  {
+   "id": "cook-lucky-lunch",
+   "name": "Lucky Lunch",
+   "needs": "Sea Cucumber, Tortilla, Blue Jazz",
+   "learn": "TV on Spring 28, Year 2"
+  },
+  {
+   "id": "cook-fried-mushroom",
+   "name": "Fried Mushroom",
+   "needs": "Common Mushroom, Morel, Oil",
+   "learn": "Letter from Demetrius at 3 hearts"
+  },
+  {
+   "id": "cook-pizza",
+   "name": "Pizza",
+   "needs": "Wheat Flour, Tomato, Cheese",
+   "learn": "TV on Spring 7, Year 2. Or: Gus 150g"
+  },
+  {
+   "id": "cook-bean-hotpot",
+   "name": "Bean Hotpot",
+   "needs": "2 Green Bean",
+   "learn": "Letter from Clint at 7 hearts"
+  },
+  {
+   "id": "cook-glazed-yams",
+   "name": "Glazed Yams",
+   "needs": "Yam, Sugar",
+   "learn": "TV on Fall 21, Year 1"
+  },
+  {
+   "id": "cook-carp-surprise",
+   "name": "Carp Surprise",
+   "needs": "4 Carp",
+   "learn": "TV on Summer 7, Year 2"
+  },
+  {
+   "id": "cook-hashbrowns",
+   "name": "Hashbrowns",
+   "needs": "Potato, Oil",
+   "learn": "TV on Spring 14, Year 2. Or: Gus 50g"
+  },
+  {
+   "id": "cook-pancakes",
+   "name": "Pancakes",
+   "needs": "Wheat Flour, any egg",
+   "learn": "TV on Summer 14, Year 1. Or: Gus 100g"
+  },
+  {
+   "id": "cook-salmon-dinner",
+   "name": "Salmon Dinner",
+   "needs": "Salmon, Amaranth, Kale, Lemon",
+   "learn": "Letter from Gus at 3 hearts"
+  },
+  {
+   "id": "cook-fish-taco",
+   "name": "Fish Taco",
+   "needs": "Tuna, Tortilla, Red Cabbage, Mayonnaise",
+   "learn": "Letter from Linus at 7 hearts"
+  },
+  {
+   "id": "cook-crispy-bass",
+   "name": "Crispy Bass",
+   "needs": "Largemouth Bass, Wheat Flour, Oil",
+   "learn": "Letter from Kent at 3 hearts"
+  },
+  {
+   "id": "cook-pepper-poppers",
+   "name": "Pepper Poppers",
+   "needs": "Hot Pepper, Cheese",
+   "learn": "Letter from Shane at 3 hearts"
+  },
+  {
+   "id": "cook-bread",
+   "name": "Bread",
+   "needs": "Wheat Flour",
+   "learn": "TV on Summer 28, Year 1. Or: Gus 100g"
+  },
+  {
+   "id": "cook-tom-kha-soup",
+   "name": "Tom Kha Soup",
+   "needs": "Coconut Milk, Shrimp, Common Mushroom",
+   "learn": "Letter from Sandy at 7 hearts"
+  },
+  {
+   "id": "cook-trout-soup",
+   "name": "Trout Soup",
+   "needs": "Rainbow Trout, Green Algae",
+   "learn": "TV on Fall 14, Year 1"
+  },
+  {
+   "id": "cook-chocolate-cake",
+   "name": "Chocolate Cake",
+   "needs": "Cocoa Pod, Wheat Flour, Sugar, any egg",
+   "learn": "TV on Winter 14, Year 1"
+  },
+  {
+   "id": "cook-pink-cake",
+   "name": "Pink Cake",
+   "needs": "Melon, Wheat Flour, Sugar, any egg",
+   "learn": "TV on Summer 21, Year 2"
+  },
+  {
+   "id": "cook-rhubarb-pie",
+   "name": "Rhubarb Pie",
+   "needs": "Rhubarb, Wheat Flour, Sugar",
+   "learn": "Letter from Marnie at 7 hearts"
+  },
+  {
+   "id": "cook-cookies",
+   "name": "Cookies",
+   "needs": "Wheat Flour, Sugar, any egg",
+   "learn": "Scene (Evelyn 4 hearts). Or: Gus 300g. Or: sold after scene"
+  },
+  {
+   "id": "cook-spaghetti",
+   "name": "Spaghetti",
+   "needs": "Wheat Noodles, Tomato",
+   "learn": "Letter from Lewis at 3 hearts"
+  },
+  {
+   "id": "cook-fried-eel",
+   "name": "Fried Eel",
+   "needs": "Eel, Oil",
+   "learn": "Letter from George at 3 hearts"
+  },
+  {
+   "id": "cook-spicy-eel",
+   "name": "Spicy Eel",
+   "needs": "Eel, Hot Pepper",
+   "learn": "Letter from George at 7 hearts"
+  },
+  {
+   "id": "cook-sashimi",
+   "name": "Sashimi",
+   "needs": "any fish",
+   "learn": "Letter from Linus at 3 hearts"
+  },
+  {
+   "id": "cook-maki-roll",
+   "name": "Maki Roll",
+   "needs": "any fish, Seaweed, Rice",
+   "learn": "TV on Summer 21, Year 1. Or: Gus 300g"
+  },
+  {
+   "id": "cook-tortilla",
+   "name": "Tortilla",
+   "needs": "Corn Flour",
+   "learn": "TV on Fall 7, Year 1. Or: Gus 100g"
+  },
+  {
+   "id": "cook-red-plate",
+   "name": "Red Plate",
+   "needs": "Red Cabbage, Radish",
+   "learn": "Letter from Emily at 7 hearts"
+  },
+  {
+   "id": "cook-eggplant-parm",
+   "name": "Eggplant Parmesan",
+   "needs": "Eggplant, Tomato",
+   "learn": "Letter from Lewis at 7 hearts"
+  },
+  {
+   "id": "cook-rice-pudding",
+   "name": "Rice Pudding",
+   "needs": "any milk, Sugar, Rice",
+   "learn": "Letter from Evelyn at 7 hearts"
+  },
+  {
+   "id": "cook-ice-cream",
+   "name": "Ice Cream",
+   "needs": "any milk, Sugar",
+   "learn": "Letter from Jodi at 7 hearts"
+  },
+  {
+   "id": "cook-blueberry-tart",
+   "name": "Blueberry Tart",
+   "needs": "Blueberry, Wheat Flour, Sugar, any egg",
+   "learn": "Letter from Pierre at 3 hearts"
+  },
+  {
+   "id": "cook-autumns-bounty",
+   "name": "Autumn's Bounty",
+   "needs": "Yam, Pumpkin",
+   "learn": "Letter from Demetrius at 7 hearts"
+  },
+  {
+   "id": "cook-pumpkin-soup",
+   "name": "Pumpkin Soup",
+   "needs": "Pumpkin, any milk",
+   "learn": "Letter from Robin at 7 hearts"
+  },
+  {
+   "id": "cook-super-meal",
+   "name": "Super Meal",
+   "needs": "Bok Choy, Cranberries, Artichoke",
+   "learn": "Letter from Kent at 7 hearts"
+  },
+  {
+   "id": "cook-cran-sauce",
+   "name": "Cranberry Sauce",
+   "needs": "Cranberries, Sugar",
+   "learn": "Letter from Gus at 7 hearts"
+  },
+  {
+   "id": "cook-stuffing",
+   "name": "Stuffing",
+   "needs": "Bread, Cranberries, Hazelnut, Sage",
+   "learn": "Letter from Pam at 7 hearts"
+  },
+  {
+   "id": "cook-farmers-lunch",
+   "name": "Farmer's Lunch",
+   "needs": "Omelet, Parsnip",
+   "learn": "Farming level 3"
+  },
+  {
+   "id": "cook-survival-burger",
+   "name": "Survival Burger",
+   "needs": "Bread, Cave Carrot, Eggplant",
+   "learn": "Foraging level 8"
+  },
+  {
+   "id": "cook-dish-o-the-sea",
+   "name": "Dish O' The Sea",
+   "needs": "2 Sardine, Hashbrowns",
+   "learn": "Fishing level 3"
+  },
+  {
+   "id": "cook-miners-treat",
+   "name": "Miner's Treat",
+   "needs": "2 Cave Carrot, Sugar, any milk",
+   "learn": "Mining level 3"
+  },
+  {
+   "id": "cook-roots-platter",
+   "name": "Roots Platter",
+   "needs": "Cave Carrot, Winter Root",
+   "learn": "Combat level 3"
+  },
+  {
+   "id": "cook-algae-soup",
+   "name": "Algae Soup",
+   "needs": "4 Green Algae",
+   "learn": "Letter from Clint at 3 hearts"
+  },
+  {
+   "id": "cook-pale-broth",
+   "name": "Pale Broth",
+   "needs": "2 White Algae",
+   "learn": "Letter from Marnie at 3 hearts"
+  },
+  {
+   "id": "cook-plum-pudding",
+   "name": "Plum Pudding",
+   "needs": "2 Wild Plum, Wheat Flour, Sugar",
+   "learn": "TV on Winter 7, Year 1"
+  },
+  {
+   "id": "cook-artichoke-dip",
+   "name": "Artichoke Dip",
+   "needs": "Artichoke, any milk",
+   "learn": "TV on Fall 28, Year 1"
+  },
+  {
+   "id": "cook-stir-fry",
+   "name": "Stir Fry",
+   "needs": "Cave Carrot, Common Mushroom, Kale, Oil",
+   "learn": "TV on Spring 7, Year 1"
+  },
+  {
+   "id": "cook-roasted-hazelnuts",
+   "name": "Roasted Hazelnuts",
+   "needs": "3 Hazelnut",
+   "learn": "TV on Summer 28, Year 2"
+  },
+  {
+   "id": "cook-pumpkin-pie",
+   "name": "Pumpkin Pie",
+   "needs": "Pumpkin, Wheat Flour, any milk, Sugar",
+   "learn": "TV on Winter 21, Year 1"
+  },
+  {
+   "id": "cook-radish-salad",
+   "name": "Radish Salad",
+   "needs": "Oil, Vinegar, Radish",
+   "learn": "TV on Spring 21, Year 1"
+  },
+  {
+   "id": "cook-fruit-salad",
+   "name": "Fruit Salad",
+   "needs": "Blueberry, Melon, Apricot",
+   "learn": "TV on Fall 7, Year 2"
+  },
+  {
+   "id": "cook-blackberry-cobbler",
+   "name": "Blackberry Cobbler",
+   "needs": "2 Blackberry, Sugar, Wheat Flour",
+   "learn": "TV on Fall 14, Year 2"
+  },
+  {
+   "id": "cook-cranberry-candy",
+   "name": "Cranberry Candy",
+   "needs": "Cranberries, Apple, Sugar",
+   "learn": "TV on Winter 28, Year 1"
+  },
+  {
+   "id": "cook-bruschetta",
+   "name": "Bruschetta",
+   "needs": "Bread, Olive Oil, Tomato",
+   "learn": "TV on Winter 21, Year 2"
+  },
+  {
+   "id": "cook-coleslaw",
+   "name": "Coleslaw",
+   "needs": "Red Cabbage, Vinegar, Mayonnaise",
+   "learn": "TV on Spring 14, Year 1"
+  },
+  {
+   "id": "cook-fiddlehead-risotto",
+   "name": "Fiddlehead Risotto",
+   "needs": "Oil, Fiddlehead Fern, Garlic",
+   "learn": "TV on Fall 28, Year 2"
+  },
+  {
+   "id": "cook-poppyseed-muffin",
+   "name": "Poppyseed Muffin",
+   "needs": "Poppy, Wheat Flour, Sugar",
+   "learn": "TV on Winter 7, Year 2"
+  },
+  {
+   "id": "cook-chowder",
+   "name": "Chowder",
+   "needs": "Clam, any milk",
+   "learn": "Letter from Willy at 3 hearts"
+  },
+  {
+   "id": "cook-lobster-bisque",
+   "name": "Lobster Bisque",
+   "needs": "Lobster, any milk",
+   "learn": "Letter from Willy at 9 hearts. Or: TV on Winter 14, Year 2"
+  },
+  {
+   "id": "cook-fish-stew",
+   "name": "Fish Stew",
+   "needs": "Crayfish, Mussel, Periwinkle, Tomato",
+   "learn": "Letter from Willy at 7 hearts"
+  },
+  {
+   "id": "cook-escargot",
+   "name": "Escargot",
+   "needs": "Snail, Garlic, Butter",
+   "learn": "Letter from Willy at 5 hearts"
+  },
+  {
+   "id": "cook-maple-bar",
+   "name": "Maple Bar",
+   "needs": "Maple Syrup, Sugar, Wheat Flour",
+   "learn": "TV on Summer 14, Year 2"
+  },
+  {
+   "id": "cook-crab-cakes",
+   "name": "Crab Cakes",
+   "needs": "Crab, Wheat Flour, any egg, Oil",
+   "learn": "TV on Fall 21, Year 2"
+  },
+  {
+   "id": "cook-triple-shot-espresso",
+   "name": "Triple Shot Espresso",
+   "needs": "3 Coffee",
+   "learn": "Gus 5000g"
+  },
+  {
+   "id": "cook-shrimp-cocktail",
+   "name": "Shrimp Cocktail",
+   "needs": "Shrimp, Tomato, Wild Horseradish",
+   "learn": "TV on Winter 28, Year 2"
+  },
+  {
+   "id": "cook-seafoam-pudding",
+   "name": "Seafoam Pudding",
+   "needs": "Flounder, Midnight Carp, Squid Ink",
+   "learn": "Fishing level 9"
+  },
+  {
+   "id": "cook-ginger-ale",
+   "name": "Ginger Ale",
+   "needs": "3 Ginger, Sugar",
+   "learn": "Volcano Dwarf (floor 5) 1000g"
+  },
+  {
+   "id": "cook-banana-pudding",
+   "name": "Banana Pudding",
+   "needs": "Banana, any milk, Sugar",
+   "learn": "Island Trader 30 Bone Fragment"
+  },
+  {
+   "id": "cook-mango-sticky-rice",
+   "name": "Mango Sticky Rice",
+   "needs": "Mango, Coconut Milk, Rice",
+   "learn": "Letter from Leo at 7 hearts"
+  },
+  {
+   "id": "cook-poi",
+   "name": "Poi",
+   "needs": "4 Taro Root",
+   "learn": "Letter from Leo at 3 hearts"
+  },
+  {
+   "id": "cook-tropical-curry",
+   "name": "Tropical Curry",
+   "needs": "Coconut Milk, Pineapple, Hot Pepper",
+   "learn": "Island resort bar 2000g"
+  },
+  {
+   "id": "cook-squid-ink-ravioli",
+   "name": "Squid Ink Ravioli",
+   "needs": "Squid Ink, Semolina Flour, Tomato",
+   "learn": "Combat level 9"
+  },
+  {
+   "id": "cook-moss-soup",
+   "name": "Moss Soup",
+   "needs": "20 Moss",
+   "learn": "Foraging level 3"
+  },
+  {
+   "id": "cook-sve-baked-berry-oatmeal",
+   "name": "Baked Berry Oatmeal",
+   "needs": "15 Salmonberry, 15 Blackberry, Sugar, Wheat Flour",
+   "learn": "The bear in the far forest, 12,500g"
+  },
+  {
+   "id": "cook-sve-big-bark-burger",
+   "name": "Big Bark Burger",
+   "needs": "Puppyfish, Bread, Oil",
+   "learn": "Gus, 3000g"
+  },
+  {
+   "id": "cook-sve-flower-cookie",
+   "name": "Flower Cookie",
+   "needs": "Ferngill Primrose, Goldenrod, Winter Star Rose, Wheat Flour, Sugar, any egg",
+   "learn": "The bear in the far forest, 8,750g"
+  },
+  {
+   "id": "cook-sve-frog-legs",
+   "name": "Frog Legs",
+   "needs": "Frog, Oil, Wheat Flour",
+   "learn": "The Adventurer's Guild, 2000g"
+  },
+  {
+   "id": "cook-sve-glazed-butterfish",
+   "name": "Glazed Butterfish",
+   "needs": "Butterfish, 2 Wheat Flour, 2 Oil, Sugar",
+   "learn": "Gus, 6000g"
+  },
+  {
+   "id": "cook-sve-mixed-berry-pie",
+   "name": "Mixed Berry Pie",
+   "needs": "Strawberry, Salal Berry, Blackberry, Bearberry, Sugar, Wheat Flour",
+   "learn": "Gus, 5000g"
+  },
+  {
+   "id": "cook-sve-mushroom-berry-rice",
+   "name": "Mushroom Berry Rice",
+   "needs": "3 Poison Mushroom, 10 Red Baneberry, Rice, 2 Sugar",
+   "learn": "The Adventurer's Guild, 1500g"
+  },
+  {
+   "id": "cook-sve-seaweed-salad",
+   "name": "Seaweed Salad",
+   "needs": "2 Dulse Seaweed, 2 Seaweed, Oil",
+   "learn": "Willy, 1250g"
+  },
+  {
+   "id": "cook-sve-void-delight",
+   "name": "Void Delight",
+   "needs": "Void Eel, 50 Void Essence, 20 Solar Essence",
+   "learn": "Krobus, 5000g"
+  },
+  {
+   "id": "cook-sve-void-salmon-sushi",
+   "name": "Void Salmon Sushi",
+   "needs": "Void Salmon, Void Mayonnaise, 3 Seaweed",
+   "learn": "Krobus, 5000g"
+  },
+  {
+   "id": "cook-sve-birch-syrup",
+   "name": "Birch Syrup",
+   "needs": "3 Birch Water, 25 Sap",
+   "learn": "Pierre, 2500g"
+  },
+  {
+   "id": "cook-sve-candy",
+   "name": "Candy",
+   "needs": "Birch Syrup, Birch Water, Sugar",
+   "learn": "Gus, 10000g"
+  },
+  {
+   "id": "cook-sve-chocolate-truffle-bar",
+   "name": "Chocolate Truffle Bar",
+   "needs": "Hazelnut, Truffle, any milk, Sugar",
+   "learn": "Festival_FestivalOfIce_TravelingMerchant, 12,000g"
+  },
+  {
+   "id": "cook-sve-vegan-cone",
+   "name": "Vegan Cone",
+   "needs": "Coconut, Sugar",
+   "learn": "Sandy, 3000g"
+  },
+  {
+   "id": "cook-sve-ice-cream-sundae",
+   "name": "Ice Cream Sundae",
+   "needs": "Hazelnut, any milk, Sugar, Cherry",
+   "learn": "Festival_Luau_Pierre, 2000g"
+  },
+  {
+   "id": "cook-sve-prismatic-pop",
+   "name": "Prismatic Pop",
+   "needs": "Prismatic Shard, any milk, Sugar",
+   "learn": "Festival_StardewValleyFair_StarTokens, 3000g"
+  },
+  {
+   "id": "cook-sve-fish-dumpling",
+   "name": "Fish Dumpling",
+   "needs": "any fish, Wheat Flour, Oil",
+   "learn": "Letter from Letter from Olivia at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-gingerbread-man",
+   "name": "Gingerbread Man",
+   "needs": "Ginger, Wheat Flour, Sugar",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sve-ramen",
+   "name": "Ramen",
+   "needs": "Wheat Flour, Seaweed, any egg, Oil",
+   "learn": "Letter from Letter from Victor at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-baked-potato",
+   "name": "Baked Potato",
+   "needs": "Potato, Butter",
+   "learn": "Letter from Letter from Gunther at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-grilled-cheese-sandwich",
+   "name": "Grilled Cheese Sandwich",
+   "needs": "Cheese Cauliflower, Bread, Butter",
+   "learn": "Letter from Letter from Martin at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-pineapple-custard-crepe",
+   "name": "Pineapple Custard Crepe",
+   "needs": "Pineapple, Sugar, Wheat Flour, Butter",
+   "learn": "Letter from Letter from Lance at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-nectarine-fruit-bread",
+   "name": "Nectarine Fruit Bread",
+   "needs": "Nectarine, Wheat Flour, Sugar",
+   "learn": "Letter from Letter from Claire at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-glazed-pear",
+   "name": "Glazed Pear",
+   "needs": "Pear, Sugar, Wheat Flour, Butter",
+   "learn": "Letter from Letter from Morgan at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-stuffed-persimmon",
+   "name": "Stuffed Persimmon",
+   "needs": "Persimmon, Stuffing, Bread, Butter",
+   "learn": "Letter from Letter from Andy at at 3 hearts"
+  },
+  {
+   "id": "cook-sve-cheese-charcuterie",
+   "name": "Cheese Charcuterie",
+   "needs": "Cheese, Goat Cheese, Wheat Flour, Butter",
+   "learn": "Letter from Letter from Scarlett at at 3 hearts"
+  },
+  {
+   "id": "cook-esc-cheesy-jelly-toast",
+   "name": "Cheesy Jelly Toast",
+   "needs": "Bread, Jelly, Cheese",
+   "learn": "Letter from Letter from i18n:Name.Eloise at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-rosas-baklava",
+   "name": "Rosa's Baklava",
+   "needs": "Honey, Wheat Flour, Hazelnut",
+   "learn": "Letter from Letter from i18n:Name.Rosa at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-rosas-spanakopita",
+   "name": "Rosa's Spanakopita",
+   "needs": "Kale, Goat Cheese, Wheat Flour, 2 Spring Onion",
+   "learn": "?"
+  },
+  {
+   "id": "cook-esc-frost-berry-bliss-balls",
+   "name": "Frosty Bliss Balls",
+   "needs": "Frost Berry, Sunflower Seeds",
+   "learn": "Letter from Letter from i18n:Name.Tori at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-candied-cuccaroot",
+   "name": "Candied Cuccaroot",
+   "needs": "Cuccaroot, Maple Syrup",
+   "learn": "Letter from Letter from i18n:Name.Jacob at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-pucker-green-smoothie",
+   "name": "Puckerwort Smoothie",
+   "needs": "Puckerwort, Coconut, Banana",
+   "learn": "Letter from Letter from i18n:Name.Jessie at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-biteback-curry",
+   "name": "Bitter Melon Curry",
+   "needs": "Biteback Melon, Carrot, Rice",
+   "learn": "Letter from Letter from i18n:Name.Beatrice at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-hot-choco",
+   "name": "Hot Choco",
+   "needs": "Chocofruit, any milk, Sugar",
+   "learn": "Letter from Letter from i18n:Name.Michael at at 5 hearts"
+  },
+  {
+   "id": "cook-esc-zinfazu-icecream",
+   "name": "Zinfazu Ice Cream",
+   "needs": "Zinfazu, 5 Frost Berry",
+   "learn": "Letter from Letter from i18n:Name.Josephine at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-button-fruit-cake",
+   "name": "Buttonberry Cake",
+   "needs": "Buttonberry, Wheat Flour, Sugar, any milk",
+   "learn": "Letter from Letter from i18n:Name.Edith at at 5 hearts"
+  },
+  {
+   "id": "cook-esc-fairy-cap-ambrosia",
+   "name": "Fairy Cap Ambrosia",
+   "needs": "Fairy Cap, any milk, Sugar",
+   "learn": "Letter from Letter from i18n:Name.Jade at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-yoho-hash",
+   "name": "Yoho Hash",
+   "needs": "2 Yoho Fruit, Potato, Oil",
+   "learn": "Letter from Letter from i18n:Name.Corwin at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-choco-bun",
+   "name": "Choco Bun",
+   "needs": "Chocofruit, Wheat Flour, Sugar, any milk",
+   "learn": "Letter from Letter from i18n:Name.Juliet at at 7 hearts"
+  },
+  {
+   "id": "cook-esc-giggle-smoothie",
+   "name": "Giggle Smoothie",
+   "needs": "Giggle Ficus Root, any milk, Seaweed",
+   "learn": "Letter from Letter from i18n:Name.Jasper at at 3 hearts"
+  },
+  {
+   "id": "cook-esc-soothing-cure",
+   "name": "Soothing Cure",
+   "needs": "2 Yoho Fruit, Buttonberry, Sugar",
+   "learn": "?"
+  },
+  {
+   "id": "cook-rsv-apricot-juice",
+   "name": "Apricot Juice",
+   "needs": "Apricot",
+   "learn": "Malaya in Ridgeside, 60g"
+  },
+  {
+   "id": "cook-rsv-arugula-roll",
+   "name": "Arugula Roll",
+   "needs": "3 Mountain Arugula, 2 Hot Pepper",
+   "learn": "Pika's restaurant in Ridgeside, 800g"
+  },
+  {
+   "id": "cook-rsv-autumn-dew-drop-juice",
+   "name": "Autumn Dew Drop Juice",
+   "needs": "Autumn Drop Berry, Wild Plum, Blackberry",
+   "learn": "Pika's restaurant in Ridgeside, 400g"
+  },
+  {
+   "id": "cook-rsv-autumnal-serenity",
+   "name": "Autumnal Serenity",
+   "needs": "Fixer Eel, Northern Limequat, Highland Jostaberry, Lava Lily",
+   "learn": "Pika's restaurant in Ridgeside, 1,000g"
+  },
+  {
+   "id": "cook-rsv-cherry-berry-shakey",
+   "name": "Cherry Berry Shakey",
+   "needs": "Ridge Cherry, Cherry",
+   "learn": "Pika's restaurant in Ridgeside, 400g"
+  },
+  {
+   "id": "cook-rsv-clementine-cake",
+   "name": "Clementine Cake",
+   "needs": "Wheat Flour, Sugar, Orange, 2 Ridgeside Clementine",
+   "learn": "Letter from Letter from Shanice at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-clementine-juice",
+   "name": "Clementine Juice",
+   "needs": "Ridgeside Clementine",
+   "learn": "Malaya in Ridgeside, 60g"
+  },
+  {
+   "id": "cook-rsv-crunchy-bagel",
+   "name": "Crunchy Bagel",
+   "needs": "Wheat Flour, any egg",
+   "learn": "Letter from Letter from Paula at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-fluffy-apple-crumble",
+   "name": "Fluffy Apple Crumble",
+   "needs": "Wheat Flour, 3 Hazelnut, Apple, Ridge Wild Apple",
+   "learn": "Letter from Letter from Blair at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-forage-souffle",
+   "name": "Forage Souffle",
+   "needs": "any egg, Snow Yam, Ridge Cherry, Ridgeside Clementine, Autumn Drop Berry",
+   "learn": "Letter from Letter from Lorenzo at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-forest-halva",
+   "name": "Forest Halva",
+   "needs": "5 Sugar",
+   "learn": "Letter from Letter from Louie at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-fried-fish-a-la-ridge",
+   "name": "Fried Fish a la Ridge",
+   "needs": "Oil, Ridgeside Bass, Ridgeside Clementine, Mountain Arugula, Highland Chard",
+   "learn": "Pika's restaurant in Ridgeside, 860g"
+  },
+  {
+   "id": "cook-rsv-fried-mountain-greens",
+   "name": "Fried Mountain Greens",
+   "needs": "Oil, 2 Highland Chard, Mountain Arugula",
+   "learn": "Pika's restaurant in Ridgeside, 480g"
+  },
+  {
+   "id": "cook-rsv-ginger-arugula-fried-rice",
+   "name": "Ginger Arugula Fried Rice",
+   "needs": "Mountain Arugula, Rice, Ginger",
+   "learn": "Pika's restaurant in Ridgeside, 800g"
+  },
+  {
+   "id": "cook-rsv-ginger-rangpur-meringue",
+   "name": "Ginger Rangpur Meringue",
+   "needs": "Paradise Rangpur, 3 Sugar, Ginger",
+   "learn": "Malaya in Ridgeside, 800g"
+  },
+  {
+   "id": "cook-rsv-highland-blueberry-pie",
+   "name": "Highland Blueberry Pie",
+   "needs": "Wheat Flour, Sugar, Blueberry, Frost Clump Berry",
+   "learn": "Letter from Letter from Malaya at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-highland-ice-cream",
+   "name": "Highland Ice Cream",
+   "needs": "Large Milk, Mountain Chico",
+   "learn": "Pika's restaurant in Ridgeside, 200g"
+  },
+  {
+   "id": "cook-rsv-highland-revani",
+   "name": "Highland Revani",
+   "needs": "Wheat Flour, any egg, Highland Jostaberry",
+   "learn": "Letter from Letter from Sonny at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-holiday-ice",
+   "name": "Holiday Ice",
+   "needs": "Mango, any milk, Paradise Rangpur",
+   "learn": "Letter from Letter from Sean at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-honey-ginger-whitefish",
+   "name": "Honey Ginger Whitefish",
+   "needs": "Mountain Whitefish, Honey, Ginger",
+   "learn": "Pika's restaurant in Ridgeside, 800g"
+  },
+  {
+   "id": "cook-rsv-honey-glazed-salad",
+   "name": "Honey Glazed Salad",
+   "needs": "Honey, Red Cabbage, Highland Chard, Ridge Cherry",
+   "learn": "Pika's restaurant in Ridgeside, 600g"
+  },
+  {
+   "id": "cook-rsv-hundred-flavor-doughnut",
+   "name": "Hundred Flavor Doughnut",
+   "needs": "Strawberry, Wheat Flour, Blueberry, Green Bean, 5 Spiritual Essence, 5 Ancient Fruit",
+   "learn": "Malaya in Ridgeside, 1,000g"
+  },
+  {
+   "id": "cook-rsv-jumpy-coffee-cake",
+   "name": "Jumpy Coffee Cake",
+   "needs": "Wheat Flour, Sugar, Coffee Bean, Mountain Chico",
+   "learn": "Letter from Letter from Kiarra at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-kedi-delight",
+   "name": "Kedi Delight",
+   "needs": "3 Sugar, L. Goat Milk, Honey, Desert Tangelo, Ember Blood Lime",
+   "learn": "Malaya in Ridgeside, 840g"
+  },
+  {
+   "id": "cook-rsv-kek-s-small-dream",
+   "name": "Kek's Small Dream",
+   "needs": "Strawberry, Wheat Flour, Ridge Cherry",
+   "learn": "Malaya in Ridgeside, 420g"
+  },
+  {
+   "id": "cook-rsv-kek-s-style-shortcake",
+   "name": "Kek's Style Shortcake",
+   "needs": "Wheat Flour, Strawberry, any egg, Cherry Pluot",
+   "learn": "Malaya in Ridgeside, 820g"
+  },
+  {
+   "id": "cook-rsv-matcha-latte",
+   "name": "Matcha Latte",
+   "needs": "Coffee, Green Tea",
+   "learn": "?"
+  },
+  {
+   "id": "cook-rsv-mistbloom-syrup",
+   "name": "Mistbloom Syrup",
+   "needs": "5 Mountain Mistbloom",
+   "learn": "Letter from Letter from Lola at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-pillowsoft-cheezy-sandwich",
+   "name": "Pillowsoft Cheezy Sandwich",
+   "needs": "Wheat Flour, Cheese, Goat Cheese, Mountain Arugula",
+   "learn": "Malaya in Ridgeside, 600g"
+  },
+  {
+   "id": "cook-rsv-pink-frosted-sprinkled-doughnut",
+   "name": "Pink Frosted Sprinkled Doughnut",
+   "needs": "Wheat Flour, 5 Sugar, Strawberry, Highland Jostaberry",
+   "learn": "Malaya in Ridgeside, 600g"
+  },
+  {
+   "id": "cook-rsv-pumpkin-darling-slice",
+   "name": "Pumpkin Darling Slice",
+   "needs": "Wheat Flour, Sugar, Pumpkin, Mountain Arugula, Mountain Plumcot",
+   "learn": "Letter from Letter from Kimpoi at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-ridge-apple-cake",
+   "name": "Ridge Apple Cake",
+   "needs": "Wheat Flour, Sugar, Apple, any egg, 3 Ridge Wild Apple",
+   "learn": "Letter from Letter from Carmen at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-ridge-fruity-plate",
+   "name": "Ridge Fruity Plate",
+   "needs": "Autumn Drop Berry, Ridge Wild Apple, Frost Clump Berry, Highland Chard",
+   "learn": "Pika's restaurant in Ridgeside, 740g"
+  },
+  {
+   "id": "cook-rsv-ridge-mosaic-cake",
+   "name": "Ridge Mosaic Cake",
+   "needs": "Sugar, Wheat Flour, any egg",
+   "learn": "Letter from Letter from Naomi at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-ridgeside-shaketini",
+   "name": "Ridgeside Shaketini",
+   "needs": "Ridge Wild Apple, Ridgeside Clementine, Peach",
+   "learn": "Pika's restaurant in Ridgeside, 600g"
+  },
+  {
+   "id": "cook-rsv-snow-bowl-surprise",
+   "name": "Snow Bowl Surprise",
+   "needs": "Ridge Cherry, 2 Frost Clump Berry, Honey",
+   "learn": "Pika's restaurant in Ridgeside, 600g"
+  },
+  {
+   "id": "cook-rsv-snowball-slurpee",
+   "name": "Snowball Slurpee",
+   "needs": "Ridgeside Clementine, Frost Clump Berry, 2 Crystal Fruit",
+   "learn": "Pika's restaurant in Ridgeside, 460g"
+  },
+  {
+   "id": "cook-rsv-springtime-primetime",
+   "name": "Springtime Primetime",
+   "needs": "Crimson Spiked Clam, Cherry Pluot, Mountain Plumcot, Mountain Arugula",
+   "learn": "Pika's restaurant in Ridgeside, 1,000g"
+  },
+  {
+   "id": "cook-rsv-strawberry-lover-pie",
+   "name": "Strawberry Lover Pie",
+   "needs": "Wheat Flour, Sugar, Strawberry, Ridge Wild Apple",
+   "learn": "Letter from Letter from Irene at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-summer-mountain-blessing",
+   "name": "Summer Mountain Blessing",
+   "needs": "Bladetail Sturgeon, Paradise Rangpur, Tropi Ugli Fruit, Mountain Chico",
+   "learn": "Pika's restaurant in Ridgeside, 1,000g"
+  },
+  {
+   "id": "cook-rsv-summit-iced-tea",
+   "name": "Summit Iced Tea",
+   "needs": "3 Sugar, Mountain Plumcot",
+   "learn": "Pika's restaurant in Ridgeside, 40g"
+  },
+  {
+   "id": "cook-rsv-sweet-cranberry-cheesecake",
+   "name": "Sweet Cranberry Cheesecake",
+   "needs": "Wheat Flour, Sugar, Cheese, 2 Cranberries, Northern Limequat",
+   "learn": "Letter from Letter from Faye at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-tropic-mango-cake",
+   "name": "Tropic Mango Cake",
+   "needs": "Wheat Flour, any egg, Mango, Tropi Ugli Fruit",
+   "learn": "Letter from Letter from Maive at at 8 hearts"
+  },
+  {
+   "id": "cook-rsv-wild-apple-juice",
+   "name": "Wild Apple Juice",
+   "needs": "2 Ridge Wild Apple",
+   "learn": "Malaya in Ridgeside, 80g"
+  },
+  {
+   "id": "cook-rsv-winter-night-feast",
+   "name": "Winter Night Feast",
+   "needs": "Cardia Septal Jellyfish, Mountain Whitefish, Sierra Wintergreen, Frost Clump Berry",
+   "learn": "Pika's restaurant in Ridgeside, 1,000g"
+  },
+  {
+   "id": "cook-rsv-zesty-tuna",
+   "name": "Zesty Tuna",
+   "needs": "Tuna, Ridgeside Clementine, Ridge Cherry, Mountain Chico, Autumn Drop Berry",
+   "learn": "Pika's restaurant in Ridgeside, 1,120g"
+  },
+  {
+   "id": "cook-sbv-diala-hot-choco",
+   "name": "Diala's Hot Chocolate",
+   "needs": "any milk, Sugar, Carob",
+   "learn": "Letter from Letter from Diala at at 4 hearts"
+  },
+  {
+   "id": "cook-sbv-ice-cream-bowl",
+   "name": "Ice Cream Bowl",
+   "needs": "any milk, Mango, Strawberry, Blueberry",
+   "learn": "Letter from Letter from Derya at at 5 hearts"
+  },
+  {
+   "id": "cook-sbv-choco-chip-cookies",
+   "name": "Chocolate Chip Cookies",
+   "needs": "any egg, Sugar, Wheat Flour, 3 Carob",
+   "learn": "Letter from Letter from Moon at at 6 hearts"
+  },
+  {
+   "id": "cook-sbv-cloudberry-pie",
+   "name": "Cloudberry Pie",
+   "needs": "any milk, Sugar, Wheat Flour, 3 Cloudberry",
+   "learn": "Letter from Letter from Miyoung at at 6 hearts"
+  },
+  {
+   "id": "cook-sns-salishbourbon",
+   "name": "Salish Sea Bourbon",
+   "needs": "Cherry, Wheat, Orange",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-autumnalstew",
+   "name": "Autumnal Stew",
+   "needs": "Pumpkin, any milk, Eggplant, Chanterelle",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-dandeliongreens",
+   "name": "Sautéed Dandelion Greens Scramble",
+   "needs": "Dandelion, any egg, Cheese",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-portfiredrakesparkler",
+   "name": "Portfire Drake Sparkler",
+   "needs": "Joja Cola, Coconut, Orange",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-mushroomsredsauce",
+   "name": "Fried Polypore Mushrooms & Red Sauce",
+   "needs": "Ancient Polypore Mushroom, Tomato, Eggplant",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-ferngreensandpineapple",
+   "name": "Fern Greens and Pineapple",
+   "needs": "Ancient Epiphytic Fern, Pineapple, Fiddlehead Fern",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-ancienthuckleberryicecream",
+   "name": "Ancient Huckleberry Ice Cream",
+   "needs": "Ancient Glowing Huckleberry, 2 any milk",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-lavaeelandstirfriedancientbottlegourd",
+   "name": "Lava Eel & Bottle Gourd",
+   "needs": "Ancient Bottle Gourd, Lava Eel",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-zuzustylepizza",
+   "name": "Zuzu City Style Pizza",
+   "needs": "Bread, Tomato, Cheese",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-zuzustylebagelwithlox",
+   "name": "Zuzu City Style Bagel with Lox",
+   "needs": "Bread, Salmon, Cheese",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-zuzustylecheesecake",
+   "name": "Zuzu City Style Cheesecake",
+   "needs": "Sugar, any milk, any egg, Strawberry",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-zuzustyleclamchowder",
+   "name": "Zuzu City Style Clam Chowder",
+   "needs": "Clam, Tomato, Potato",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-ancientsweettea",
+   "name": "Ancient Sweet Tea",
+   "needs": "7 Ancient Sweet Tea Leaves",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-scotch-egg",
+   "name": "Scotch Egg",
+   "needs": "Wheat Flour, Bug Meat, any egg",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-steak-on-a-stake",
+   "name": "Steak on a Stake",
+   "needs": "Bug Steak, Driftwood",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-fruit-hand-pie",
+   "name": "Fruit Hand Pie",
+   "needs": "any fruit, Wheat Flour, any egg",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-smoked-turkey-leg",
+   "name": "Jumbo Smoked Turkey Leg",
+   "needs": "Coal, Bug Steak",
+   "learn": "?"
+  },
+  {
+   "id": "cook-sns-hand-pressed-apple-cider",
+   "name": "Hand-Pressed Apple Cider",
+   "needs": "3 Apple",
+   "learn": "?"
+  },
+  {
+   "id": "cook-ars-mana-elixir",
+   "name": "Mana Elixir",
+   "needs": "Purple Mushroom, Cerublossom, Tarma Root, Wakebloom, Purified Vinteum Dust",
+   "learn": "The Adventurer's Guild, 3000g"
+  },
+  {
+   "id": "cook-ars-mana-martini",
+   "name": "Mana Martini",
+   "needs": "Potato, Sugar, Wood, Wine, Mana Elixir",
+   "learn": "Gus, 5000g"
+  },
+  {
+   "id": "cook-ars-mana-juice",
+   "name": "Mana Juice",
+   "needs": "any fruit, Sugar, Mana Elixir",
+   "learn": "Gus, 2000g"
+  },
+  {
+   "id": "cook-loc-admiralpie",
+   "name": "Admiral Pie",
+   "needs": "Wheat Flour, any milk, 2 any fish",
+   "learn": "Cooking level 9"
+  },
+  {
+   "id": "cook-loc-applepie",
+   "name": "Apple Pie",
+   "needs": "Wheat Flour, Sugar, 2 Apple",
+   "learn": "Cooking level 8"
+  },
+  {
+   "id": "cook-loc-arancini",
+   "name": "Arancini",
+   "needs": "Spring Onion, Rice",
+   "learn": "Cooking level 3"
+  },
+  {
+   "id": "cook-loc-bakedpotato",
+   "name": "Baked Potato",
+   "needs": "Potato, Cheese",
+   "learn": "Cooking level 1"
+  },
+  {
+   "id": "cook-loc-breakfast",
+   "name": "Quick Breakfast",
+   "needs": "Omelet, Coffee",
+   "learn": "Cooking level 2"
+  },
+  {
+   "id": "cook-loc-burger",
+   "name": "Beet Burger",
+   "needs": "Bread, Beet, Red Cabbage",
+   "learn": "Cooking level 7"
+  },
+  {
+   "id": "cook-loc-burrito",
+   "name": "Burrito",
+   "needs": "Tortilla, Rice, Hot Pepper",
+   "learn": "Cooking level 1"
+  },
+  {
+   "id": "cook-loc-carrotcake",
+   "name": "Carrot Cake",
+   "needs": "2 Carrot, 2 Wheat Flour, any egg",
+   "learn": "Cooking level 4"
+  },
+  {
+   "id": "cook-loc-cherrypie",
+   "name": "Cherry Pie",
+   "needs": "2 Cherry, 2 Wheat Flour, Sugar",
+   "learn": "Cooking level 7"
+  },
+  {
+   "id": "cook-loc-chocoflan",
+   "name": "Hazelnut Bakewell",
+   "needs": "2 Cooking Chocolate, 2 Hazelnut",
+   "learn": "Cooking level 4"
+  },
+  {
+   "id": "cook-loc-cocococktail",
+   "name": "Coconut Cocktail",
+   "needs": "Coconut, any milk",
+   "learn": "Cooking level 6"
+  },
+  {
+   "id": "cook-loc-craymornay",
+   "name": "Cray Mornay",
+   "needs": "2 Crayfish, Artichoke",
+   "learn": "Cooking level 3"
+  },
+  {
+   "id": "cook-loc-crepes",
+   "name": "Crêpes Suzette",
+   "needs": "Wheat Flour, Orange, Maple Syrup",
+   "learn": "Cooking level 2"
+  },
+  {
+   "id": "cook-loc-curry",
+   "name": "Curry Diablo",
+   "needs": "3 Cactus Fruit, 2 Hot Pepper, Rice",
+   "learn": "Cooking level 8"
+  },
+  {
+   "id": "cook-loc-eggsando",
+   "name": "Egg Sandwich",
+   "needs": "Bread, Omelet, Spring Onion",
+   "learn": "Cooking level 7"
+  },
+  {
+   "id": "cook-loc-fruity",
+   "name": "Sherry Syllabub",
+   "needs": "Wine, Cherry, Strawberry",
+   "learn": "Cooking level 6"
+  },
+  {
+   "id": "cook-loc-hotcocoa",
+   "name": "Hot Cocoa",
+   "needs": "any milk, Cooking Chocolate",
+   "learn": "Cooking level 2"
+  },
+  {
+   "id": "cook-loc-hunters",
+   "name": "Hunter's Plate",
+   "needs": "Potato, Garlic, Wild Horseradish",
+   "learn": "Cooking level 8"
+  },
+  {
+   "id": "cook-loc-kebab",
+   "name": "Kebab",
+   "needs": "Tortilla, Tomato, Red Cabbage",
+   "learn": "Cooking level 6"
+  },
+  {
+   "id": "cook-loc-lasagna",
+   "name": "Lasagna Ricotta",
+   "needs": "Goat Cheese, 2 Fiddlehead Fern, Garlic",
+   "learn": "Cooking level 7"
+  },
+  {
+   "id": "cook-loc-leeks",
+   "name": "Braised Leeks",
+   "needs": "3 Leek, Tomato",
+   "learn": "Cooking level 3"
+  },
+  {
+   "id": "cook-loc-lobster",
+   "name": "Baked Lobster",
+   "needs": "Lobster, Garlic",
+   "learn": "Cooking level 3"
+  },
+  {
+   "id": "cook-loc-nigiri",
+   "name": "Roe Roll",
+   "needs": "Roe, Seaweed, Rice",
+   "learn": "Cooking level 6"
+  },
+  {
+   "id": "cook-loc-oceanplatter",
+   "name": "Ocean Platter",
+   "needs": "Baked Fish, Baked Lobster, Rice, 2 Oyster",
+   "learn": "Cooking level 9"
+  },
+  {
+   "id": "cook-loc-paella",
+   "name": "Paella",
+   "needs": "Rice, Squid, Shrimp, Tomato, Mussel",
+   "learn": "Cooking level 9"
+  },
+  {
+   "id": "cook-loc-parfait",
+   "name": "Plum Parfait",
+   "needs": "any milk, Wild Plum, Blackberry",
+   "learn": "Cooking level 4"
+  },
+  {
+   "id": "cook-loc-pilaf",
+   "name": "Mushroom Pilaf",
+   "needs": "Chanterelle, Rice, Poppy",
+   "learn": "Cooking level 9"
+  },
+  {
+   "id": "cook-loc-profiteroles",
+   "name": "Profiteroles",
+   "needs": "Cooking Chocolate, any milk, Sugar",
+   "learn": "Cooking level 4"
+  },
+  {
+   "id": "cook-loc-quiche",
+   "name": "Quiche Provençale",
+   "needs": "2 any egg, Cheese, Eggplant",
+   "learn": "Cooking level 1"
+  },
+  {
+   "id": "cook-loc-roast",
+   "name": "Hot Pot Roast",
+   "needs": "Cranberry Sauce, Roots Platter, Stuffing, Broccoli",
+   "learn": "Cooking level 8"
+  },
+  {
+   "id": "cook-loc-saladsando",
+   "name": "Salad Sandwich",
+   "needs": "Bread, Salad, Tomato",
+   "learn": "Cooking level 8"
+  },
+  {
+   "id": "cook-loc-seafoodsando",
+   "name": "Seafood Sandwich",
+   "needs": "Bread, Crab, Amaranth",
+   "learn": "Cooking level 9"
+  },
+  {
+   "id": "cook-loc-summersalad",
+   "name": "Summer Salad",
+   "needs": "Pomegranate, Radish, Melon, Vinegar",
+   "learn": "Cooking level 7"
+  },
+  {
+   "id": "cook-loc-unagi",
+   "name": "Eel Sushi",
+   "needs": "Eel, Rice, Seaweed",
+   "learn": "Cooking level 6"
+  },
+  {
+   "id": "cook-loc-waffles",
+   "name": "Berry Waffles",
+   "needs": "3 Wheat Flour, Strawberry, Blueberry",
+   "learn": "Cooking level 2"
+  },
+  {
+   "id": "cook-vpp-grilled-leek",
+   "name": "Grilled Leek",
+   "needs": "Leek",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-seaweed-salad",
+   "name": "Seaweed Salad",
+   "needs": "2 Seaweed",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-trail-mix",
+   "name": "Trail Mix",
+   "needs": "Hazelnut, Spice Berry",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-roasted-fiddleheads",
+   "name": "Roasted Fiddleheads",
+   "needs": "Fiddlehead Fern",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-wild-fruit-salad",
+   "name": "Wild Fruit Salad",
+   "needs": "Blackberry, Salmonberry",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-grilled-fish",
+   "name": "Grilled Fish",
+   "needs": "any fish",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-baked-tubers",
+   "name": "Baked Tubers",
+   "needs": "Snow Yam, Winter Root",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-mushroom-kebab",
+   "name": "Mushroom Kebab",
+   "needs": "2 Common Mushroom",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-fried-bug-steak",
+   "name": "Fried Bug Steak",
+   "needs": "Bug Steak",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-steamed-clams",
+   "name": "Steamed Clams",
+   "needs": "2 Clam",
+   "learn": "?"
+  },
+  {
+   "id": "cook-vpp-miners-meal",
+   "name": "Miner's Meal",
+   "needs": "Cranberry Sauce, Miner's Treat, Vegetable Medley",
+   "learn": "Mining level 19"
+  },
+  {
+   "id": "cook-vpp-foragers-bowl",
+   "name": "Forager's Bowl",
+   "needs": "2 Salmonberry, 2 Grape, 2 Blackberry, 5 Crystal Fruit, Large Maple Syrup",
+   "learn": "Foraging level 19"
+  }
+ ]
+}

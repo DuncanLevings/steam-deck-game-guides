@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "vampire-survivors",
+  "title": "Vampire Survivors",
+  "series": "vampire-survivors",
+  "platform": "pc",
+  "edition": "Steam 1.17 (build 27500607), all 8 DLC released by December 2026",
+  "status": "draft",
+  "writtenThrough": "15-contra-force",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on SteamOS (Windows version through Proton)",
+    "compat": "unknown",
+    "notes": "Rated Verified, but Valve tested an old version in 2023. No frame rate reports for the current version, and not tested on the Deck yet.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Every stage cleared with its hardest modifiers",
+    "notes": "No difficulty menu. Unlock and gold runs use whatever setting is quickest."
+  },
+  "theme": {
+    "family": "vampire-survivors"
+  },
+  "mods": [
+    {
+      "id": "vs-ux",
+      "name": "Vampire Survivors UX",
+      "aliases": [
+        "VampireSurvivorsUx"
+      ],
+      "version": "0.2.0",
+      "url": "https://github.com/jaysonsantos/vampire-survivors-ux",
+      "summary": "Retry, Next stage and Next new buttons after a run, game speed up to 5x, and the stage name on the pause screen.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "No source says they stop unlocking; not tested"
+    },
+    {
+      "id": "evolution-helper",
+      "name": "VS Evolution Helper",
+      "aliases": [
+        "VSEvolutionHelper",
+        "Evolution Helper"
+      ],
+      "version": "1.14.5 (BepInEx version)",
+      "url": "https://www.nexusmods.com/vampiresurvivors/mods/105",
+      "summary": "Tooltips for evolutions, arcanas, unlocks, secrets and enemy stats, usable with a controller.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "No source says they stop unlocking; not tested"
+    },
+    {
+      "id": "coin-bag",
+      "name": "Always Pick Coin Bag",
+      "aliases": [
+        "AlwaysPickCoinBag"
+      ],
+      "version": "1.0.2",
+      "url": "https://www.nexusmods.com/vampiresurvivors/mods/113",
+      "summary": "Takes the coin bag without a level-up screen once everything is maxed.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "No source says they stop unlocking; not tested"
+    },
+    {
+      "id": "more-slots",
+      "name": "More Weapon Slots and Passive Slots",
+      "aliases": [
+        "MoreWeaponAndPassiveSlots",
+        "More Weapon and Passive Slots"
+      ],
+      "version": "1.0.2",
+      "url": "https://www.nexusmods.com/vampiresurvivors/mods/116",
+      "summary": "Two more weapon slots and two more passive slots by default.",
+      "changes": [
+        "rebalance"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "No source says they stop unlocking; not tested"
+    },
+    {
+      "id": "vs3d",
+      "name": "VS3D",
+      "aliases": [],
+      "version": "0.1.2",
+      "url": "https://github.com/DevelopmentStatus/VS3D",
+      "summary": "A 3D camera that can be switched back to the normal view.",
+      "changes": [
+        "visual"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "No source says they stop unlocking; not tested"
+    },
+    {
+      "id": "workshop-characters",
+      "name": "Popular Workshop characters",
+      "aliases": [],
+      "version": "Steam Workshop, December 2026",
+      "url": "https://steamcommunity.com/app/1794680/workshop/",
+      "summary": "The ten most subscribed extra characters on the Steam Workshop.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Not stated by the developer"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-mad-forest",
+    "02-inlaid-library",
+    "03-dairy-plant",
+    "04-gallo-tower",
+    "05-mt-moonspell",
+    "06-moonspell-clan",
+    "07-moonspell-adventure",
+    "08-lake-foscari",
+    "09-abyss-foscari",
+    "10-lunar-weapons",
+    "11-polus-replica",
+    "12-polus-crew",
+    "13-neo-galuga",
+    "14-hectic-highway",
+    "15-contra-force"
+  ],
+  "handbook": [
+    "01-runs-and-stats",
+    "02-weapons-and-evolutions",
+    "03-chests-and-levels",
+    "04-powerups-and-gold",
+    "05-relics-and-pickups",
+    "07-dlc-weapons",
+    "08-adventures",
+    "06-mods"
+  ],
+  "databases": [
+    {
+      "id": "weapons",
+      "title": "Weapons and passives",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "kind",
+        "does"
+      ],
+      "searchFields": [
+        "name",
+        "does",
+        "evolves"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "does",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "maxLevel",
+          "label": "Top level",
+          "kind": "text"
+        },
+        {
+          "key": "gains",
+          "label": "Gains by top level",
+          "kind": "text"
+        },
+        {
+          "key": "evolves",
+          "label": "Evolution",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "How to open it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "Characters",
+      "file": "data/characters.json",
+      "summaryFields": [
+        "weapon",
+        "bonus"
+      ],
+      "searchFields": [
+        "name",
+        "weapon",
+        "bonus"
+      ],
+      "fields": [
+        {
+          "key": "weapon",
+          "label": "Starting weapon",
+          "kind": "text"
+        },
+        {
+          "key": "bonus",
+          "label": "Bonus",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "number"
+        },
+        {
+          "key": "price",
+          "label": "Base price",
+          "kind": "number"
+        },
+        {
+          "key": "unlock",
+          "label": "How to open",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "stages",
+      "title": "Stages",
+      "file": "data/stages.json",
+      "summaryFields": [
+        "layout",
+        "limit"
+      ],
+      "searchFields": [
+        "name",
+        "items",
+        "relics"
+      ],
+      "fields": [
+        {
+          "key": "layout",
+          "label": "Layout",
+          "kind": "text"
+        },
+        {
+          "key": "limit",
+          "label": "Time limit",
+          "kind": "text"
+        },
+        {
+          "key": "gold",
+          "label": "Gold",
+          "kind": "text"
+        },
+        {
+          "key": "items",
+          "label": "Items on the floor",
+          "kind": "text"
+        },
+        {
+          "key": "coffin",
+          "label": "Coffin",
+          "kind": "text"
+        },
+        {
+          "key": "relics",
+          "label": "Relics",
+          "kind": "text"
+        },
+        {
+          "key": "bosses",
+          "label": "Main bosses",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "How to open",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "cover": "media/cover.webp"
+}

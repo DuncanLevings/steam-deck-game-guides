@@ -1,0 +1,621 @@
+{
+ "id": "innocents",
+ "entries": [
+  {
+   "id": "innocent-1",
+   "name": "Dietician",
+   "group": "Stat",
+   "effect": "HP, ×100 its value",
+   "cap": 999999999
+  },
+  {
+   "id": "innocent-2",
+   "name": "Master",
+   "group": "Stat",
+   "effect": "SP, ×100 its value",
+   "cap": 999999999
+  },
+  {
+   "id": "innocent-3",
+   "name": "Gladiator",
+   "group": "Stat",
+   "effect": "ATK",
+   "cap": 99999999
+  },
+  {
+   "id": "innocent-4",
+   "name": "Sentry",
+   "group": "Stat",
+   "effect": "DEF",
+   "cap": 99999999
+  },
+  {
+   "id": "innocent-5",
+   "name": "Tutor",
+   "group": "Stat",
+   "effect": "INT",
+   "cap": 99999999
+  },
+  {
+   "id": "innocent-6",
+   "name": "Physician",
+   "group": "Stat",
+   "effect": "RES",
+   "cap": 99999999
+  },
+  {
+   "id": "innocent-7",
+   "name": "Marksman",
+   "group": "Stat",
+   "effect": "HIT",
+   "cap": 99999999
+  },
+  {
+   "id": "innocent-8",
+   "name": "Coach",
+   "group": "Stat",
+   "effect": "SPD",
+   "cap": 99999999
+  },
+  {
+   "id": "innocent-9",
+   "name": "Alchemist",
+   "group": "Ailment",
+   "effect": "Chance to poison",
+   "cap": 100
+  },
+  {
+   "id": "innocent-10",
+   "name": "Hypnotist",
+   "group": "Ailment",
+   "effect": "Chance to put to sleep",
+   "cap": 100
+  },
+  {
+   "id": "innocent-11",
+   "name": "Witch Doctor",
+   "group": "Ailment",
+   "effect": "Chance to paralyze",
+   "cap": 100
+  },
+  {
+   "id": "innocent-12",
+   "name": "Amnesiac",
+   "group": "Ailment",
+   "effect": "Chance of amnesia",
+   "cap": 100
+  },
+  {
+   "id": "innocent-13",
+   "name": "Drainer",
+   "group": "Ailment",
+   "effect": "Chance to weaken",
+   "cap": 100
+  },
+  {
+   "id": "innocent-15",
+   "name": "Charmer",
+   "group": "Ailment",
+   "effect": "Chance to charm",
+   "cap": 100
+  },
+  {
+   "id": "innocent-16",
+   "name": "Professional",
+   "group": "Critical",
+   "effect": "Critical damage, a tenth of its value",
+   "cap": 1000
+  },
+  {
+   "id": "innocent-17",
+   "name": "Pharmacist",
+   "group": "Resistance",
+   "effect": "Poison resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-18",
+   "name": "Coffee Maker",
+   "group": "Resistance",
+   "effect": "Sleep resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-19",
+   "name": "Medicine Man",
+   "group": "Resistance",
+   "effect": "Paralysis resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-20",
+   "name": "Psychologist",
+   "group": "Resistance",
+   "effect": "Amnesia resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-21",
+   "name": "Toxicologist",
+   "group": "Resistance",
+   "effect": "Weaken resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-23",
+   "name": "Pastor",
+   "group": "Resistance",
+   "effect": "Charm resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-24",
+   "name": "Firefighter",
+   "group": "Resistance",
+   "effect": "Fire resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-25",
+   "name": "Aeronaut",
+   "group": "Resistance",
+   "effect": "Wind resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-26",
+   "name": "Cryophile",
+   "group": "Resistance",
+   "effect": "Water resistance",
+   "cap": 100
+  },
+  {
+   "id": "innocent-27",
+   "name": "Boxer",
+   "group": "Resistance",
+   "effect": "Fist resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-28",
+   "name": "Fencer",
+   "group": "Resistance",
+   "effect": "Sword resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-29",
+   "name": "Color Guard",
+   "group": "Resistance",
+   "effect": "Spear resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-30",
+   "name": "Sharpshooter",
+   "group": "Resistance",
+   "effect": "Bow resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-31",
+   "name": "Deadeye",
+   "group": "Resistance",
+   "effect": "Gun resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-32",
+   "name": "Lumberjack",
+   "group": "Resistance",
+   "effect": "Axe resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-33",
+   "name": "Baton Twirler",
+   "group": "Resistance",
+   "effect": "Staff resistance",
+   "cap": 20
+  },
+  {
+   "id": "innocent-34",
+   "name": "Statistician",
+   "group": "Gain",
+   "effect": "EXP %",
+   "cap": 900
+  },
+  {
+   "id": "innocent-35",
+   "name": "Manager",
+   "group": "Gain",
+   "effect": "Mana %",
+   "cap": 1900
+  },
+  {
+   "id": "innocent-36",
+   "name": "Broker",
+   "group": "Gain",
+   "effect": "HL %",
+   "cap": 300
+  },
+  {
+   "id": "innocent-37",
+   "name": "Mentor",
+   "group": "Gain",
+   "effect": "Skill EXP %",
+   "cap": 1900
+  },
+  {
+   "id": "innocent-38",
+   "name": "Instructor",
+   "group": "Gain",
+   "effect": "Weapon Mastery %",
+   "cap": 1900
+  },
+  {
+   "id": "innocent-39",
+   "name": "Supervisor",
+   "group": "Gain",
+   "effect": "Class Proficiency %",
+   "cap": 1900
+  },
+  {
+   "id": "innocent-40",
+   "name": "Burner",
+   "group": "Unique",
+   "effect": "Gives the wearer [Burner](db:evilities/evility-209)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-41",
+   "name": "Blower",
+   "group": "Unique",
+   "effect": "Gives the wearer [Blower](db:evilities/evility-210)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-42",
+   "name": "Freezer",
+   "group": "Unique",
+   "effect": "Gives the wearer [Freezer](db:evilities/evility-211)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-43",
+   "name": "Ambusher",
+   "group": "Unique",
+   "effect": "Gives the wearer [Ambusher](db:evilities/evility-212)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-44",
+   "name": "Town Crier",
+   "group": "Unique",
+   "effect": "Gives the wearer [Town Crier](db:evilities/evility-213)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-45",
+   "name": "Secret Trainer",
+   "group": "Unique",
+   "effect": "Gives the wearer [Secret Trainer](db:evilities/evility-214)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-46",
+   "name": "Flyer",
+   "group": "Unique",
+   "effect": "Gives the wearer [Flyer](db:evilities/evility-215)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-47",
+   "name": "Fish Strong",
+   "group": "Unique",
+   "effect": "Gives the wearer [Fish Strong](db:evilities/evility-216)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-48",
+   "name": "Combo Maker",
+   "group": "Unique",
+   "effect": "Gives the wearer [Combo Maker](db:evilities/evility-217)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-49",
+   "name": "Berry Picker",
+   "group": "Unique",
+   "effect": "Gives the wearer [Berry Picker](db:evilities/evility-218)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-50",
+   "name": "Kinder Gardner",
+   "group": "Unique",
+   "effect": "Gives the wearer [Kinder Gardener](db:evilities/evility-219)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-51",
+   "name": "Bug King",
+   "group": "Unique",
+   "effect": "Gives the wearer [Bug King](db:evilities/evility-220)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-52",
+   "name": "Mana Robber",
+   "group": "Unique",
+   "effect": "Gives the wearer [Mana Robber](db:evilities/evility-221)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-53",
+   "name": "Juicer",
+   "group": "Unique",
+   "effect": "Gives the wearer [Juicer](db:evilities/evility-222)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-54",
+   "name": "Magic Lobber",
+   "group": "Unique",
+   "effect": "Gives the wearer [Magic Lobber](db:evilities/evility-223)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-55",
+   "name": "Sumo Wrestler",
+   "group": "Unique",
+   "effect": "Gives the wearer [Sumo Wrestler](db:evilities/evility-224)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-56",
+   "name": "Slasher",
+   "group": "Unique",
+   "effect": "Gives the wearer [Slasher](db:evilities/evility-225)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-57",
+   "name": "Sand Thrower",
+   "group": "Unique",
+   "effect": "Gives the wearer [Sand Thrower](db:evilities/evility-226)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-58",
+   "name": "Rainbow Warrior",
+   "group": "Unique",
+   "effect": "Gives the wearer [Rainbow Warrior](db:evilities/evility-227)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-59",
+   "name": "Utilitarian",
+   "group": "Unique",
+   "effect": "Gives the wearer [Utilitarian](db:evilities/evility-228)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-60",
+   "name": "Watermelon Smasher",
+   "group": "Unique",
+   "effect": "Gives the wearer [Watermelon Smasher](db:evilities/evility-229)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-61",
+   "name": "Treasure Hunter",
+   "group": "Unique",
+   "effect": "Gives the wearer [Treasure Hunter](db:evilities/evility-230)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-62",
+   "name": "Tag Champion",
+   "group": "Unique",
+   "effect": "Gives the wearer [Tag Champion](db:evilities/evility-231)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-63",
+   "name": "All Digger",
+   "group": "Unique",
+   "effect": "Gives the wearer [All Digger](db:evilities/evility-232)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-64",
+   "name": "Junkie",
+   "group": "Unique",
+   "effect": "Gives the wearer [Junkie](db:evilities/evility-233)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-65",
+   "name": "Close-Quarter Cannon",
+   "group": "Unique",
+   "effect": "Gives the wearer [Close-Quarter Cannon](db:evilities/evility-234)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-66",
+   "name": "Mogul",
+   "group": "Unique",
+   "effect": "Gives the wearer [Mogul](db:evilities/evility-235)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-67",
+   "name": "Slide Tackler",
+   "group": "Unique",
+   "effect": "Gives the wearer [Slide Tackler](db:evilities/evility-236)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-68",
+   "name": "Sweet Tempter",
+   "group": "Unique",
+   "effect": "Gives the wearer [Sweet Tempter](db:evilities/evility-237)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-69",
+   "name": "Homeopathic Healer",
+   "group": "Unique",
+   "effect": "Gives the wearer [Homeopathic Healer](db:evilities/evility-238)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-70",
+   "name": "Blood Pumper",
+   "group": "Unique",
+   "effect": "Gives the wearer [Blood Pumper](db:evilities/evility-239)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-71",
+   "name": "Sun Bather",
+   "group": "Unique",
+   "effect": "Gives the wearer [Sun Bather](db:evilities/evility-240)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-72",
+   "name": "Joke Slapper",
+   "group": "Unique",
+   "effect": "Gives the wearer [Joke Slapper](db:evilities/evility-241)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-73",
+   "name": "Love Therapist",
+   "group": "Unique",
+   "effect": "Gives the wearer [Love Therapist](db:evilities/evility-242)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-74",
+   "name": "Howler",
+   "group": "Unique",
+   "effect": "Gives the wearer [Howler](db:evilities/evility-243)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-75",
+   "name": "Chalkboard Scraper",
+   "group": "Unique",
+   "effect": "Gives the wearer [Chalkboard Scraper](db:evilities/evility-244)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-76",
+   "name": "Rubber",
+   "group": "Unique",
+   "effect": "Gives the wearer [Rubber](db:evilities/evility-245)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-77",
+   "name": "Habitual Licker",
+   "group": "Unique",
+   "effect": "Gives the wearer [Habitual Licker](db:evilities/evility-246)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-78",
+   "name": "Spear Fisherman",
+   "group": "Unique",
+   "effect": "Gives the wearer [Spear Fisherman](db:evilities/evility-247)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-79",
+   "name": "Gourmet Chef",
+   "group": "Unique",
+   "effect": "Gives the wearer [Gourmet Chef](db:evilities/evility-248)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-80",
+   "name": "Balanced Dieter",
+   "group": "Unique",
+   "effect": "Gives the wearer [Balanced Dieter](db:evilities/evility-249)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-81",
+   "name": "Watersport Athlete",
+   "group": "Unique",
+   "effect": "Gives the wearer [Watersport Athlete](db:evilities/evility-250)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-82",
+   "name": "Punisher",
+   "group": "Unique",
+   "effect": "Gives the wearer [Punisher](db:evilities/evility-251)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-83",
+   "name": "HP Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [HP Crammer](db:evilities/evility-252)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-84",
+   "name": "SP Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [SP Crammer](db:evilities/evility-253)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-85",
+   "name": "ATK Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [ATK Crammer](db:evilities/evility-254)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-86",
+   "name": "DEF Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [DEF Crammer](db:evilities/evility-255)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-87",
+   "name": "INT Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [INT Crammer](db:evilities/evility-256)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-88",
+   "name": "RES Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [RES Crammer](db:evilities/evility-257)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-89",
+   "name": "HIT Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [HIT Crammer](db:evilities/evility-258)",
+   "firstSeen": "31-carnage-gear"
+  },
+  {
+   "id": "innocent-90",
+   "name": "SPD Crammer",
+   "group": "Unique",
+   "effect": "Gives the wearer [SPD Crammer](db:evilities/evility-259)",
+   "firstSeen": "31-carnage-gear"
+  }
+ ]
+}

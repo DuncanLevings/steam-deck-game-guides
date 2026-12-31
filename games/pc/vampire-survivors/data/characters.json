@@ -1,0 +1,509 @@
+{
+ "id": "characters",
+ "entries": [
+  {
+   "id": "antonio",
+   "name": "Antonio Belpaese",
+   "weapon": "[Whip](db:weapons/whip)",
+   "bonus": "+10% damage every 10 levels, up to +50%.",
+   "health": 120,
+   "price": 0,
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "imelda",
+   "name": "Imelda Belpaese",
+   "weapon": "[Magic Wand](db:weapons/magic-missile)",
+   "bonus": "+10% experience every 5 levels, up to +30%.",
+   "health": 100,
+   "price": 10,
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "pasqualina",
+   "name": "Pasqualina Belpaese",
+   "weapon": "[Runetracer](db:weapons/diamond)",
+   "bonus": "+10% projectile speed every 5 levels, up to +30%.",
+   "health": 100,
+   "price": 100,
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "gennaro",
+   "name": "Gennaro Belpaese",
+   "weapon": "[Knife](db:weapons/knife)",
+   "bonus": "+1 projectile on every weapon.",
+   "health": 120,
+   "price": 500,
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "ciro",
+   "name": "Arca Ladonna",
+   "weapon": "[Fire Wand](db:weapons/fireball)",
+   "bonus": "-5% cooldown every 10 levels, up to -15%.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Get Fire Wand to Level 4."
+  },
+  {
+   "id": "porta",
+   "name": "Porta Ladonna",
+   "weapon": "[Lightning Ring](db:weapons/lightning)",
+   "bonus": "+30% area, and a very short cooldown for the first levels.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Get Lightning Ring to Level 4."
+  },
+  {
+   "id": "camillo",
+   "name": "Poe Ratcho",
+   "weapon": "[Garlic](db:weapons/garlic)",
+   "bonus": "+25% pickup range, but 30 less health.",
+   "health": 70,
+   "price": 500,
+   "unlock": "Get Garlic to Level 7."
+  },
+  {
+   "id": "germana",
+   "name": "Clerici",
+   "weapon": "[Santa Water](db:weapons/holywater)",
+   "bonus": "+0.5 health per second and more health. Larger area for the first levels.",
+   "health": 150,
+   "price": 500,
+   "unlock": "Recover a total of 1000 HP."
+  },
+  {
+   "id": "dommario",
+   "name": "Dommario",
+   "weapon": "[King Bible](db:weapons/holybook)",
+   "bonus": "+40% duration and projectile speed, -40% move speed.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Earn 5000 coins in a single run."
+  },
+  {
+   "id": "lama",
+   "name": "Lama Ladonna",
+   "weapon": "[Axe](db:weapons/axe)",
+   "bonus": "+5% damage, move speed and curse every 10 levels, up to +20%.",
+   "health": 110,
+   "price": 500,
+   "unlock": "Survive 20 minutes with at least +10% Curse."
+  },
+  {
+   "id": "croci",
+   "name": "Krochi Freetto",
+   "weapon": "[Cross](db:weapons/cross)",
+   "bonus": "Starts with a revival and gets another at level 33.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat a total of 100000 enemies."
+  },
+  {
+   "id": "cristina",
+   "name": "Christine Davain",
+   "weapon": "[Pentagram](db:weapons/pentagram)",
+   "bonus": "Starts one level higher.",
+   "health": 50,
+   "price": 500,
+   "unlock": "Get Pentagram to Level 7."
+  },
+  {
+   "id": "pugnala",
+   "name": "Pugnala Provola",
+   "weapon": "[Phiera Der Tuphello](db:weapons/guns) and [Eight The Sparrow](db:weapons/guns2)",
+   "bonus": "+1% damage every level, without limit.",
+   "health": 100,
+   "price": 1000,
+   "unlock": "Find and open the coffin in the Mad Forest."
+  },
+  {
+   "id": "giovanna",
+   "name": "Giovanna Grana",
+   "weapon": "[Gatti Amari](db:weapons/gatti)",
+   "bonus": "+1% projectile speed every level, without limit.",
+   "health": 100,
+   "price": 1000,
+   "unlock": "Find and open the coffin in the Inlaid Library."
+  },
+  {
+   "id": "poppea",
+   "name": "Poppea Pecorina",
+   "weapon": "[Song of Mana](db:weapons/song)",
+   "bonus": "+1% duration every level, without limit.",
+   "health": 100,
+   "price": 1000,
+   "unlock": "Find and open the coffin in the Dairy Plant."
+  },
+  {
+   "id": "concetta",
+   "name": "Concetta Caciotta",
+   "weapon": "[Shadow Pinion](db:weapons/trapano)",
+   "bonus": "+1% area every level, without limit. Starts with +10% curse.",
+   "health": 100,
+   "price": 1000,
+   "unlock": "Find and open the coffin in the Gallo Tower."
+  },
+  {
+   "id": "miang",
+   "name": "Miang Moonspell",
+   "firstSeen": "05-mt-moonspell",
+   "weapon": "[Silver Wind](db:weapons/silverwind)",
+   "bonus": "+1 recovery. Healing at full health raises her max health.",
+   "health": 120,
+   "price": 1000,
+   "unlock": "Open Miang Moonspell's coffin."
+  },
+  {
+   "id": "menya",
+   "name": "Menya Moonspell",
+   "firstSeen": "05-mt-moonspell",
+   "weapon": "[Four Seasons](db:weapons/fourseasons)",
+   "bonus": "Clears the screen and is safe for 30 seconds at 500, 1,000, 2,000, 3,000 and 5,000 kills, and later ones.",
+   "health": 80,
+   "price": 5000,
+   "unlock": "Obtain Festive Winds."
+  },
+  {
+   "id": "syuuto",
+   "name": "Syuuto Moonspell",
+   "firstSeen": "05-mt-moonspell",
+   "weapon": "[Summon Night](db:weapons/summonnight)",
+   "bonus": "A hidden sword that hits back. Turns into a stronger form when his weapon evolves.",
+   "health": 150,
+   "price": 5000,
+   "unlock": "Obtain Godai Shuffle."
+  },
+  {
+   "id": "onna",
+   "name": "Babi-Onna",
+   "firstSeen": "05-mt-moonspell",
+   "weapon": "[Mirage Robe](db:weapons/miragerobe)",
+   "bonus": "Weapons fire at a fixed pace while she moves.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain Echo Night (or Night's Reach), the evolved Summon Night."
+  },
+  {
+   "id": "mccoy",
+   "name": "McCoy-Oni",
+   "firstSeen": "05-mt-moonspell",
+   "weapon": "[108 Bocce](db:weapons/bocce)",
+   "bonus": "Larger attacks for a moment, at fixed intervals.",
+   "health": 108,
+   "price": 5000,
+   "unlock": "Obtain J'Odore."
+  },
+  {
+   "id": "tony",
+   "name": "Gav'Et-Oni",
+   "firstSeen": "05-mt-moonspell",
+   "weapon": "[Mille Bolle Blu](db:weapons/bubbles)",
+   "bonus": "+1 projectile every 20 levels, up to +4. Clearing stages adds stars.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat 6000 Kappa."
+  },
+  {
+   "id": "spiritoso",
+   "name": "Spiritoso",
+   "firstSeen": "10-lunar-weapons",
+   "weapon": "[LunarMight](db:weapons/ms-lunar1-might)",
+   "bonus": "Starts with +1 projectile. Healing at full health makes water and lunar weapons appear.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "Obtain Boo Roo Boolle."
+  },
+  {
+   "id": "gekkojin",
+   "name": "Gekkojin",
+   "firstSeen": "10-lunar-weapons",
+   "weapon": "[LunarMight](db:weapons/ms-lunar1-might)",
+   "bonus": "Hits heal instead of hurting. The run ends at the time limit.",
+   "health": 100,
+   "price": 50000,
+   "unlock": "Obtain LunarFlight."
+  },
+  {
+   "id": "spiritosa",
+   "name": "Spiritosa",
+   "firstSeen": "10-lunar-weapons",
+   "weapon": "None",
+   "bonus": "+1 recovery. Healing at full health calls helpers, up to 30.",
+   "health": 100,
+   "price": 500,
+   "unlock": "As Gekkojin, reach level 80."
+  },
+  {
+   "id": "eleanor",
+   "name": "Eleanor Uziron",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "[SpellString](db:weapons/spell-string)",
+   "bonus": "Finds SpellStream at level 10, SpellStrike at 20, the Academy Badge at 30.",
+   "health": 90,
+   "price": 500,
+   "unlock": "Open Eleanor Uziron's coffin."
+  },
+  {
+   "id": "victor",
+   "name": "Maruto Cuts",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "[Eskizzibur](db:weapons/sword)",
+   "bonus": "Extra armor for a while after each hit. Academy Badge at level 30.",
+   "health": 120,
+   "price": 3000,
+   "unlock": "Obtain SpellStrom."
+  },
+  {
+   "id": "keira",
+   "name": "Keitha Muort",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "[Flash Arrow](db:weapons/flasharrow)",
+   "bonus": "+1% luck every level. Academy Badge at level 30.",
+   "health": 100,
+   "price": 3000,
+   "unlock": "Obtain Legionnaire."
+  },
+  {
+   "id": "luminaire",
+   "name": "Luminaire Foscari",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "[Prismatic Missile](db:weapons/prismaticmiss)",
+   "bonus": "Seven revivals. Clears the screen at every level-up.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "As Maruto, break the Seal of the Abyss with Legionnaire."
+  },
+  {
+   "id": "genevieve",
+   "name": "Genevieve Gruyère",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "[Shadow Servant](db:weapons/shadowservant)",
+   "bonus": "Pulls in all gems at every level-up. Survives one deadly hit.",
+   "health": 100,
+   "price": 5000,
+   "unlock": "As Eleanor, break the Seal of the Banished with SpellStrom."
+  },
+  {
+   "id": "ctrpcake",
+   "name": "Sammy",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "Vicious Hunger",
+   "bonus": "Gains experience from coins. The best gold earner later on.",
+   "health": 100,
+   "price": 50000,
+   "unlock": "Defeat 6000 Sammy the Caterpillar."
+  },
+  {
+   "id": "ghoul",
+   "name": "Rottin'Ghoul",
+   "firstSeen": "08-lake-foscari",
+   "weapon": "[Party Popper](db:weapons/party)",
+   "bonus": "+1 projectile every 20 levels, up to +4.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat 6000 Rotting Ghoul."
+  },
+  {
+   "id": "c1-crewmate",
+   "name": "Crewmate Dino",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Report!](db:weapons/c1-report1)",
+   "bonus": "A small bonus each time an item reaches its top level.",
+   "health": 100,
+   "price": 100,
+   "unlock": "Open Crewmate Dino's coffin."
+  },
+  {
+   "id": "c1-impostor",
+   "name": "Impostor Rina",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Sharp Tongue](db:weapons/c1-tongue1)",
+   "bonus": "Clears the screen and is safe for 30 seconds at 500, 1,000, 2,000, 3,000 and 5,000 kills, and later ones.",
+   "health": 120,
+   "price": 500,
+   "unlock": "Obtain the Report! evolution."
+  },
+  {
+   "id": "c1-engineer",
+   "name": "Engineer Gino",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Lucky Swipe](db:weapons/c1-swipecard1)",
+   "bonus": "Picks an extra passive at levels 2, 12 and 22.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain the Sharp Tongue evolution."
+  },
+  {
+   "id": "c1-scientist",
+   "name": "Scientist Mina",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Science Rocks](db:weapons/c1-samples1)",
+   "bonus": "Picks a growing bonus every 10 levels, five times. Loses luck.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain the Lucky Swipe evolution."
+  },
+  {
+   "id": "c1-shapeshifter",
+   "name": "Shapeshifter Nino",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Just Vent](db:weapons/c1-vent1)",
+   "bonus": "Can change shape when hit, which adds health.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain the Science Rocks evolution."
+  },
+  {
+   "id": "c1-ghost",
+   "name": "Ghost Lino",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Lifesign Scan](db:weapons/c1-medical1)",
+   "bonus": "Can't be hurt, but weapons do no damage. The run ends at the time limit.",
+   "health": 256,
+   "price": 500,
+   "unlock": "Obtain the Lifesign Scan evolution."
+  },
+  {
+   "id": "c1-guardian",
+   "name": "Guardian Pina",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Clear Debris](db:weapons/c1-garba1)",
+   "bonus": "Walks through walls. Starts with a revival and may get another after using one.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Play Ghost Lino, defeat 1 enemy."
+  },
+  {
+   "id": "c1-horse",
+   "name": "Horse",
+   "firstSeen": "11-polus-replica",
+   "weapon": "[Hats](db:weapons/c1-hatcollection1)",
+   "bonus": "+1 projectile every 20 levels, up to +4.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Defeat 6,000 suspicious enemies on Polus Replica (the in-game text says Moon Rabbits)."
+  },
+  {
+   "id": "fb-billrizer",
+   "name": "Bill Rizer",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Long Gun](db:weapons/fb-fullauto)",
+   "bonus": "More damage and projectile speed as his kills add up.",
+   "health": 150,
+   "price": 100,
+   "unlock": "Open Bill Rizer's coffin."
+  },
+  {
+   "id": "fb-lance",
+   "name": "Lance Bean",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Short Gun](db:weapons/fb-rapidfire)",
+   "bonus": "Shoots much faster for a while after many kills.",
+   "health": 150,
+   "price": 100,
+   "unlock": "Obtain Prototype A."
+  },
+  {
+   "id": "fb-ariana",
+   "name": "Ariana",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Spread Shot](db:weapons/fb-spread)",
+   "bonus": "Move speed also gives armor.",
+   "health": 100,
+   "price": 100,
+   "unlock": "Obtain Prototype B."
+  },
+  {
+   "id": "fb-lucia",
+   "name": "Lucia Zero",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[C-U-Laser](db:weapons/fb-laser)",
+   "bonus": "Starts with a revival and gets stronger after using one.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain Prototype C."
+  },
+  {
+   "id": "fb-bradfang",
+   "name": "Brad Fang",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Firearm](db:weapons/fb-firearm)",
+   "bonus": "Shoots faster the lower his health is.",
+   "health": 200,
+   "price": 500,
+   "unlock": "Open Brad Fang's coffin."
+  },
+  {
+   "id": "fb-browny",
+   "name": "Browny",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Sonic Bloom](db:weapons/fb-sonic)",
+   "bonus": "A shorter cooldown also makes attacks larger.",
+   "health": 140,
+   "price": 500,
+   "unlock": "Obtain Fire L3G5."
+  },
+  {
+   "id": "fb-sheena",
+   "name": "Sheena Etranzi",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Blade Crossbow](db:weapons/fb-bladecrossbow)",
+   "bonus": "Move speed shortens cooldowns.",
+   "health": 100,
+   "price": 500,
+   "unlock": "Obtain Wave Beam."
+  },
+  {
+   "id": "fb-probo",
+   "name": "Probotector",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Prism Lass](db:weapons/fb-prismcutlass)",
+   "bonus": "Armor also raises damage.",
+   "health": 200,
+   "price": 500,
+   "unlock": "Collect 14 Barrier pickups in total."
+  },
+  {
+   "id": "fb-stanley",
+   "name": "Stanley",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Homing Miss](db:weapons/fb-homing)",
+   "bonus": "Damage also raises armor.",
+   "health": 200,
+   "price": 500,
+   "unlock": "Collect 21 Rapid Fire pickups in total."
+  },
+  {
+   "id": "fb-newt",
+   "name": "Newt Plissken",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Diver Mines](db:weapons/fb-divermines)",
+   "bonus": "Projectile speed also raises damage. Finds explosive barrels.",
+   "health": 140,
+   "price": 500,
+   "unlock": "Collect 28 Grenade pickups in total."
+  },
+  {
+   "id": "fb-colonel",
+   "name": "Colonel Bahamut",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "[Metal Claw](db:weapons/fb-metalclaw)",
+   "bonus": "Greed and curse also raise damage. Very fast.",
+   "health": 200,
+   "price": 5000,
+   "unlock": "Defeat Big Fuzz, in Neo Galuga."
+  },
+  {
+   "id": "fb-simondo",
+   "name": "Simondo Belmont",
+   "firstSeen": "13-neo-galuga",
+   "weapon": "None",
+   "bonus": "No weapon. Makes special items appear every 30 seconds.",
+   "health": 100,
+   "price": 10000,
+   "unlock": "Obtain Atmo-Torpedo."
+  }
+ ]
+}

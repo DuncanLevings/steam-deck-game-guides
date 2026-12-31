@@ -1,0 +1,761 @@
+{
+ "id": "weapons",
+ "entries": [
+  {
+   "id": "whip",
+   "name": "Whip",
+   "kind": "Weapon",
+   "does": "Hits left and right in turn and passes through enemies. Your facing decides the first side.",
+   "maxLevel": "8",
+   "gains": "+1 projectile, +30 damage, +20% area",
+   "evolves": "Bloody Tear, with Hollow Heart",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "magic-missile",
+   "name": "Magic Wand",
+   "kind": "Weapon",
+   "does": "Shoots the nearest enemy, so it needs no aiming.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +20 damage, -0.2 s cooldown, +1 pierce",
+   "evolves": "Holy Wand, with Empty Tome",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "knife",
+   "name": "Knife",
+   "kind": "Weapon",
+   "does": "Shoots fast in the direction you face.",
+   "maxLevel": "8",
+   "gains": "+5 projectiles, +10 damage, +2 pierce",
+   "evolves": "Thousand Edge, with Bracer",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "axe",
+   "name": "Axe",
+   "kind": "Weapon",
+   "does": "Throws an arc upwards that falls back down. Heavy damage.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +60 damage, +4 pierce",
+   "evolves": "Death Spiral, with Candelabrador",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "cross",
+   "name": "Cross",
+   "kind": "Weapon",
+   "does": "Flies at the nearest enemy and comes back.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +30 damage, +20% area, +50% speed",
+   "evolves": "Heaven Sword, with Clover",
+   "unlock": "Find a Rosary."
+  },
+  {
+   "id": "holybook",
+   "name": "King Bible",
+   "kind": "Weapon",
+   "does": "Books circle you and push enemies away.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +20 damage, +50% area, +60% speed, +1 s duration",
+   "evolves": "Unholy Vespers, with Spellbinder",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "fireball",
+   "name": "Fire Wand",
+   "kind": "Weapon",
+   "does": "Fires a heavy volley at a random enemy.",
+   "maxLevel": "8",
+   "gains": "+70 damage, +60% speed",
+   "evolves": "Hellfire, with Spinach",
+   "unlock": "Destroy 20 light sources."
+  },
+  {
+   "id": "garlic",
+   "name": "Garlic",
+   "kind": "Weapon",
+   "does": "Hurts everything close to you and weakens resistance to knockback.",
+   "maxLevel": "8",
+   "gains": "+10 damage, +100% area, -0.3 s cooldown",
+   "evolves": "Soul Eater, with Pummarola",
+   "unlock": "Find 5 Floor Chickens."
+  },
+  {
+   "id": "holywater",
+   "name": "Santa Water",
+   "kind": "Weapon",
+   "does": "Drops burning pools on the ground.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +30 damage, +80% area, +1 s duration",
+   "evolves": "La Borra, with Attractorb",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "diamond",
+   "name": "Runetracer",
+   "kind": "Weapon",
+   "does": "Bounces around the screen through enemies.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +20 damage, +40% speed, +1 s duration",
+   "evolves": "NO FUTURE, with Armor",
+   "unlock": "Survive 5 minutes with Pasqualina."
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning Ring",
+   "kind": "Weapon",
+   "does": "Strikes random enemies anywhere on the screen.",
+   "maxLevel": "8",
+   "gains": "+4 projectiles, +50 damage, +300% area",
+   "evolves": "Thunder Loop, with Duplicator",
+   "unlock": "Defeat a total of 5000 enemies."
+  },
+  {
+   "id": "pentagram",
+   "name": "Pentagram",
+   "kind": "Weapon",
+   "does": "Clears the screen on a long cooldown. Early levels often erase the gems too.",
+   "maxLevel": "8",
+   "gains": "-30 s cooldown",
+   "evolves": "Gorgeous Moon, with Crown",
+   "unlock": "Survive 20 minutes with any character."
+  },
+  {
+   "id": "silf",
+   "name": "Peachone",
+   "kind": "Weapon",
+   "does": "Bombards a zone that circles you.",
+   "maxLevel": "8",
+   "gains": "+7 projectiles, +20 damage, +120% area, -0.5 s cooldown",
+   "evolves": "Vandalier, with Ebony Wings",
+   "unlock": "Survive 10 minutes with any character."
+  },
+  {
+   "id": "silf2",
+   "name": "Ebony Wings",
+   "kind": "Weapon",
+   "does": "Bombards a zone that circles you.",
+   "maxLevel": "8",
+   "gains": "+7 projectiles, +20 damage, +120% area, -0.5 s cooldown",
+   "evolves": "Vandalier, with Peachone",
+   "unlock": "Get Peachone to Level 7."
+  },
+  {
+   "id": "guns",
+   "name": "Phiera Der Tuphello",
+   "kind": "Weapon",
+   "does": "Fires quickly in four fixed directions.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +10 damage, +50% speed, +6 pierce",
+   "evolves": "Phieraggi, with Tiragisú and Eight The Sparrow",
+   "unlock": "Survive 10 minutes with Pugnala."
+  },
+  {
+   "id": "guns2",
+   "name": "Eight The Sparrow",
+   "kind": "Weapon",
+   "does": "Fires quickly in four fixed directions.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +10 damage, +50% speed, +6 pierce",
+   "evolves": "Phieraggi, with Tiragisú and Phiera Der Tuphello",
+   "unlock": "Survive 15 minutes with Pugnala."
+  },
+  {
+   "id": "gatti",
+   "name": "Gatti Amari",
+   "kind": "Weapon",
+   "does": "Cats wander about and attack what they meet. They can also eat pickups.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +60% speed, +3 s duration",
+   "evolves": "Vicious Hunger, with Stone Mask",
+   "unlock": "Survive 15 minutes with Giovanna."
+  },
+  {
+   "id": "song",
+   "name": "Song of Mana",
+   "kind": "Weapon",
+   "does": "Hits a tall column above and below you.",
+   "maxLevel": "8",
+   "gains": "+30 damage, +175% area, +1.5 s duration, +2.25 s cooldown",
+   "evolves": "Mannajja, with Skull O'Maniac",
+   "unlock": "Survive 15 minutes with Poppea."
+  },
+  {
+   "id": "trapano",
+   "name": "Shadow Pinion",
+   "kind": "Weapon",
+   "does": "Leaves spikes behind you while you move and launches them when you stop.",
+   "maxLevel": "8",
+   "gains": "+1 projectile, +15 damage, +0.75 s duration",
+   "evolves": "Valkyrie Turner, with Wings",
+   "unlock": "Survive 15 minutes with Concetta."
+  },
+  {
+   "id": "lancet",
+   "name": "Clock Lancet",
+   "kind": "Weapon",
+   "does": "Freezes enemies in a turning beam. No damage.",
+   "maxLevel": "7",
+   "gains": "+4 s duration, -1 s cooldown",
+   "unlock": "Find an Orologion."
+  },
+  {
+   "id": "laurel",
+   "name": "Laurel",
+   "kind": "Weapon",
+   "does": "A shield that absorbs hits, then recharges.",
+   "maxLevel": "7",
+   "gains": "-2 s cooldown",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "power",
+   "name": "Spinach",
+   "kind": "Passive",
+   "does": "+10% damage per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Fire Wand",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "armor",
+   "name": "Armor",
+   "kind": "Passive",
+   "does": "-1 damage taken per hit per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Runetracer",
+   "unlock": "Available from the start"
+  },
+  {
+   "id": "maxhealth",
+   "name": "Hollow Heart",
+   "kind": "Passive",
+   "does": "+20% max health per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Whip",
+   "unlock": "Survive 1 minute with any character."
+  },
+  {
+   "id": "regen",
+   "name": "Pummarola",
+   "kind": "Passive",
+   "does": "+0.2 health per second per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Garlic",
+   "unlock": "Survive 5 minutes with Gennaro."
+  },
+  {
+   "id": "cooldown",
+   "name": "Empty Tome",
+   "kind": "Passive",
+   "does": "-8% weapon cooldown per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Magic Wand",
+   "unlock": "Hold 6 different weapons at once."
+  },
+  {
+   "id": "area",
+   "name": "Candelabrador",
+   "kind": "Passive",
+   "does": "+10% attack area per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Axe",
+   "unlock": "Get Santa Water to Level 4."
+  },
+  {
+   "id": "speed",
+   "name": "Bracer",
+   "kind": "Passive",
+   "does": "+10% projectile speed per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Knife",
+   "unlock": "Get King Bible to Level 4."
+  },
+  {
+   "id": "duration",
+   "name": "Spellbinder",
+   "kind": "Passive",
+   "does": "+10% effect duration per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by King Bible",
+   "unlock": "Get Runetracer to Level 7."
+  },
+  {
+   "id": "amount",
+   "name": "Duplicator",
+   "kind": "Passive",
+   "does": "+1 projectile on every weapon per level.",
+   "maxLevel": "2",
+   "evolves": "Needed by Lightning Ring",
+   "unlock": "Get Magic Wand to Level 7."
+  },
+  {
+   "id": "movespeed",
+   "name": "Wings",
+   "kind": "Passive",
+   "does": "+10% move speed per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Shadow Pinion",
+   "unlock": "Reach Level 5."
+  },
+  {
+   "id": "magnet",
+   "name": "Attractorb",
+   "kind": "Passive",
+   "does": "Wider pickup range per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Santa Water",
+   "unlock": "Find a Vacuum."
+  },
+  {
+   "id": "luck",
+   "name": "Clover",
+   "kind": "Passive",
+   "does": "+10% luck per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Cross",
+   "unlock": "Find a Little Clover."
+  },
+  {
+   "id": "growth",
+   "name": "Crown",
+   "kind": "Passive",
+   "does": "+8% experience per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Pentagram",
+   "unlock": "Reach Level 10."
+  },
+  {
+   "id": "greed",
+   "name": "Stone Mask",
+   "kind": "Passive",
+   "does": "+10% gold per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Gatti Amari",
+   "unlock": "Find a Stone Mask."
+  },
+  {
+   "id": "curse",
+   "name": "Skull O'Maniac",
+   "kind": "Passive",
+   "does": "+10% enemy speed, health, number and spawn rate per level.",
+   "maxLevel": "5",
+   "evolves": "Needed by Song of Mana",
+   "unlock": "Survive 30 minutes with Lama."
+  },
+  {
+   "id": "revival",
+   "name": "Tiragisú",
+   "kind": "Passive",
+   "does": "One revival with half health per level.",
+   "maxLevel": "2",
+   "evolves": "Needed by Phiera Der Tuphello, Eight The Sparrow",
+   "unlock": "Survive 20 minutes with Krochi."
+  },
+  {
+   "id": "silverwind",
+   "name": "Silver Wind",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Orbs around you. Kills can drop hearts.",
+   "maxLevel": "8",
+   "gains": "+6 projectiles, +20 damage, +20% speed, +0.5 s duration",
+   "evolves": "Festive Winds, with Pummarola",
+   "unlock": "Play Miang Moonspell, survive 15 min."
+  },
+  {
+   "id": "fourseasons",
+   "name": "Four Seasons",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Four explosions around you.",
+   "maxLevel": "8",
+   "gains": "+400% area, +1 s cooldown",
+   "evolves": "Godai Shuffle, with Candelabrador",
+   "unlock": "Play Menya Moonspell, survive 15 min."
+  },
+  {
+   "id": "summonnight",
+   "name": "Summon Night",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Dark zones above you.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +10 damage, +0.5 s duration",
+   "evolves": "Echo Night (or Night's Reach), with Duplicator",
+   "unlock": "Play Syuuto Moonspell, survive 15 min."
+  },
+  {
+   "id": "miragerobe",
+   "name": "Mirage Robe",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Freezing mines that can explode.",
+   "maxLevel": "8",
+   "gains": "+40 damage, +4 s duration",
+   "evolves": "J'Odore, with Attractorb",
+   "unlock": "Play Babi-Onna, survive 15 min."
+  },
+  {
+   "id": "bocce",
+   "name": "108 Bocce",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Eight heavy balls. Stronger the further Luck and Curse are apart.",
+   "maxLevel": "8",
+   "gains": "+28 damage, -0.3 s cooldown",
+   "unlock": "Play McCoy-Oni, survive 15 min."
+  },
+  {
+   "id": "nightsword",
+   "name": "Night Sword",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Combo strikes at the nearest enemy, and hits back when you are hit.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +35 damage, +60% area",
+   "evolves": "Muramasa, with Stone Mask",
+   "unlock": "Have collected Night Sword."
+  },
+  {
+   "id": "bubbles",
+   "name": "Mille Bolle Blu",
+   "firstSeen": "05-mt-moonspell",
+   "kind": "Weapon",
+   "does": "Bubbles that linger and hurt what they touch.",
+   "maxLevel": "8",
+   "gains": "+4 projectiles, +7.5 damage, +30% area, -0.6 s cooldown",
+   "evolves": "Boo Roo Boolle, with Spellbinder",
+   "unlock": "Defeat 6000 Kappa."
+  },
+  {
+   "id": "ms-lunar1-might",
+   "name": "LunarMight",
+   "firstSeen": "10-lunar-weapons",
+   "kind": "Weapon",
+   "does": "A damaging zone that also raises your damage a little.",
+   "maxLevel": "6",
+   "gains": "+10 damage, +0.5 s duration, -1 s cooldown",
+   "evolves": "LunarFlight, with LunarSight and LunarBight",
+   "unlock": "LunarMight to level 6."
+  },
+  {
+   "id": "ms-lunar2-sight",
+   "name": "LunarSight",
+   "firstSeen": "10-lunar-weapons",
+   "kind": "Weapon",
+   "does": "One of three lunar weapons that join into one.",
+   "maxLevel": "6",
+   "gains": "+20 damage, +2 s duration",
+   "evolves": "LunarFlight, with LunarMight and LunarBight",
+   "unlock": "LunarSight to level 6."
+  },
+  {
+   "id": "ms-lunar3-bight",
+   "name": "LunarBight",
+   "firstSeen": "10-lunar-weapons",
+   "kind": "Weapon",
+   "does": "One of three lunar weapons that join into one.",
+   "maxLevel": "6",
+   "gains": "+25 damage, +1 s duration",
+   "evolves": "LunarFlight, with LunarMight and LunarSight",
+   "unlock": "LunarBight to level 6."
+  },
+  {
+   "id": "spell-string",
+   "name": "SpellString",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Strikes nearby enemies. Projectile speed raises its damage.",
+   "maxLevel": "6",
+   "gains": "+5 projectiles, +2 damage",
+   "evolves": "SpellStrom, with SpellStream and SpellStrike",
+   "unlock": "Play Eleanor Uziron, survive 15 min."
+  },
+  {
+   "id": "spell-stream",
+   "name": "SpellStream",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "A growing zone. Area raises its damage.",
+   "maxLevel": "6",
+   "gains": "+15 damage, +100% area, +50% speed, +1 s duration",
+   "evolves": "SpellStrom, with SpellString and SpellStrike",
+   "unlock": "SpellStream to level 6."
+  },
+  {
+   "id": "spell-strike",
+   "name": "SpellStrike",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Strikes the nearest enemy. Might counts extra.",
+   "maxLevel": "6",
+   "gains": "+80 damage, -0.9 s cooldown",
+   "evolves": "SpellStrom, with SpellStream and SpellString",
+   "unlock": "SpellStrike to level 6."
+  },
+  {
+   "id": "sword",
+   "name": "Eskizzibur",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Cuts nearby enemies and hits back when you are hit.",
+   "maxLevel": "8",
+   "gains": "+1 projectile, +30 damage, +20% area",
+   "evolves": "Legionnaire, with Armor",
+   "unlock": "Play Maruto Cuts, survive 15 min."
+  },
+  {
+   "id": "flasharrow",
+   "name": "Flash Arrow",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Arrows with critical hits. Extra projectiles raise damage instead.",
+   "maxLevel": "8",
+   "gains": "+30 damage, +40% area, +50% speed, -2 s cooldown, +21 pierce",
+   "evolves": "Millionaire, with Bracer",
+   "unlock": "Play Keitha Muort, survive 15 min."
+  },
+  {
+   "id": "prismaticmiss",
+   "name": "Prismatic Missile",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Explosions around you.",
+   "maxLevel": "8",
+   "gains": "+5 projectiles, +10 damage, +80% area, +40% speed, -0.5 s cooldown",
+   "evolves": "Luminaire, with Crown",
+   "unlock": "Play Luminaire Foscari, survive 15 min."
+  },
+  {
+   "id": "shadowservant",
+   "name": "Shadow Servant",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Dark zones that can slow enemies.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +40 damage, +50% area",
+   "evolves": "Ophion, with Skull O'Maniac",
+   "unlock": "Play Genevieve Gruyère, survive 15 min."
+  },
+  {
+   "id": "party",
+   "name": "Party Popper",
+   "firstSeen": "08-lake-foscari",
+   "kind": "Weapon",
+   "does": "Throws bouncing projectiles.",
+   "maxLevel": "8",
+   "gains": "+20 damage, +40% speed, +2 s duration",
+   "unlock": "Defeat 6000 Rotting Ghoul."
+  },
+  {
+   "id": "c1-report1",
+   "name": "Report!",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "Damages enemies and pushes them away.",
+   "maxLevel": "8",
+   "gains": "+35 damage, -0.6 s cooldown",
+   "evolves": "Emergency Meeting, with mini Crewmate",
+   "unlock": "Play Crewmate Dino, survive 15 min."
+  },
+  {
+   "id": "c1-tongue1",
+   "name": "Sharp Tongue",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "Licks enemies in front of you. Recovery raises its damage.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +30 damage, +80% area",
+   "evolves": "Impostongue, with mini Impostor",
+   "unlock": "Play Impostor Rina, survive 15 min."
+  },
+  {
+   "id": "c1-swipecard1",
+   "name": "Lucky Swipe",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "Attacks more often with low Luck.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +25 damage, +50% area, +30% speed",
+   "evolves": "Crossed Wires, with mini Engineer",
+   "unlock": "Play Engineer Gino, survive 15 min."
+  },
+  {
+   "id": "c1-samples1",
+   "name": "Science Rocks",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "Zones that explode when you touch them.",
+   "maxLevel": "8",
+   "gains": "+7 projectiles, +5 damage, +90% area",
+   "evolves": "Rocket Science, with mini Scientist",
+   "unlock": "Play Scientist Mina, reach level 50."
+  },
+  {
+   "id": "c1-vent1",
+   "name": "Just Vent",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "A vent that destroys or badly hurts enemies.",
+   "maxLevel": "8",
+   "gains": "+7 projectiles, +100% area, -1 s cooldown",
+   "evolves": "Unjust Ejection, with mini Shapeshifter",
+   "unlock": "Play Shapeshifter Nino, survive 15 min."
+  },
+  {
+   "id": "c1-medical1",
+   "name": "Lifesign Scan",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "Heals you. Does almost no damage.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, -15 s cooldown",
+   "evolves": "Paranormal Scan, with mini Ghost",
+   "unlock": "Lifesign Scan to level 7."
+  },
+  {
+   "id": "c1-garba1",
+   "name": "Clear Debris",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "A damaging zone that pushes enemies down.",
+   "maxLevel": "8",
+   "gains": "+10 projectiles, +6 damage, +60% speed, +1.5 s duration, +8 pierce",
+   "evolves": "Clear Asteroids, with mini Guardian",
+   "unlock": "Play Guardian Pina, reach level 50."
+  },
+  {
+   "id": "c1-hatcollection1",
+   "name": "Hats",
+   "firstSeen": "11-polus-replica",
+   "kind": "Weapon",
+   "does": "Throws bouncing hats with random properties.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +15 damage, +30% area, +50% speed, +1.2 s duration",
+   "unlock": "Defeat 6,000 suspicious enemies on Polus Replica (the in-game text says Moon Rabbits)."
+  },
+  {
+   "id": "fb-fullauto",
+   "name": "Long Gun",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Fully automatic fire.",
+   "maxLevel": "8",
+   "gains": "+5 damage, -0.1 s cooldown, +1 pierce",
+   "evolves": "Prototype A, with Weapon Power-Up",
+   "unlock": "Play Bill Rizer, survive 15 min."
+  },
+  {
+   "id": "fb-rapidfire",
+   "name": "Short Gun",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "A fast stream in the direction you face.",
+   "maxLevel": "8",
+   "gains": "+4 projectiles, +40 damage, +2 pierce",
+   "evolves": "Prototype B, with Bracer and Weapon Power-Up",
+   "unlock": "Play Lance Bean, survive 15 min."
+  },
+  {
+   "id": "fb-spread",
+   "name": "Spread Shot",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Several shots in a wide fan.",
+   "maxLevel": "8",
+   "gains": "+8 projectiles, +25 damage, +150% speed, -0.6 s cooldown",
+   "evolves": "Prototype C, with Weapon Power-Up and Empty Tome",
+   "unlock": "Play Ariana, survive 15 min."
+  },
+  {
+   "id": "fb-laser",
+   "name": "C-U-Laser",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "A laser that goes through enemies.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +20 damage, +40% speed, +0.8 s duration",
+   "evolves": "Pronto Beam, with Weapon Power-Up and Tirajisú",
+   "unlock": "Play Lucia Zero, survive 15 min."
+  },
+  {
+   "id": "fb-firearm",
+   "name": "Firearm",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "A flame weapon, best at close range.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +20 damage, +100% speed",
+   "evolves": "Fire L3G5, with Weapon Power-Up and Candelabrador",
+   "unlock": "Play Brad Fang, survive 15 min."
+  },
+  {
+   "id": "fb-sonic",
+   "name": "Sonic Bloom",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Rings that grow until they hit something.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +10 damage, +150% area, +1.2 s duration, -1 s cooldown, +2 pierce",
+   "evolves": "Wave Beam, with Armor and Weapon Power-Up",
+   "unlock": "Play Browny, survive 15 min."
+  },
+  {
+   "id": "fb-homing",
+   "name": "Homing Miss",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Missiles that find enemies by themselves.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +20 damage, -0.2 s cooldown, +2 pierce",
+   "evolves": "Multistage Missiles, with Weapon Power-Up and Duplicator",
+   "unlock": "Play Stanley, survive 15 min."
+  },
+  {
+   "id": "fb-divermines",
+   "name": "Diver Mines",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Mines that explode.",
+   "maxLevel": "8",
+   "gains": "+3 projectiles, +30 damage, +30% area, +60% speed, +2 s duration, -1 s cooldown",
+   "evolves": "Atmo-Torpedo, with Weapon Power-Up and Attractorb",
+   "unlock": "Play Newt Plissken, survive 15 min."
+  },
+  {
+   "id": "fb-bladecrossbow",
+   "name": "Blade Crossbow",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Flies at the nearest enemy and comes back.",
+   "maxLevel": "8",
+   "gains": "+2 projectiles, +20 damage, +50% speed, +0.25 s duration, -0.2 s cooldown",
+   "evolves": "BFC2000-AD, with Weapon Power-Up and Clover",
+   "unlock": "Play Sheena Etranzi, survive 15 min."
+  },
+  {
+   "id": "fb-prismcutlass",
+   "name": "Prism Lass",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Cuts left and right, and may freeze enemies.",
+   "maxLevel": "8",
+   "gains": "+1 projectile, +20 damage, +20% area, +20% speed, -1 s cooldown",
+   "evolves": "Time Warp, with Weapon Power-Up and Wings",
+   "unlock": "Play Probotector, survive 15 min."
+  },
+  {
+   "id": "fb-metalclaw",
+   "name": "Metal Claw",
+   "firstSeen": "13-neo-galuga",
+   "kind": "Weapon",
+   "does": "Claws nearby enemies and leaves marks that hurt.",
+   "maxLevel": "8",
+   "gains": "+4 projectiles, +15 damage, +150% area, -1 s cooldown",
+   "evolves": "Big Fuzzy Fist, with Weapon Power-Up and Hollow Heart",
+   "unlock": "Play Colonel Bahamut, survive 15 min."
+  }
+ ]
+}

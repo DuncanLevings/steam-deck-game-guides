@@ -1,0 +1,305 @@
+{
+ "id": "bills",
+ "entries": [
+  {
+   "id": "bill-8",
+   "name": "Better Items at the Store!",
+   "cost": 30,
+   "effect": "Better stock in the store. Repeat it whenever it returns",
+   "used": "[Guide step](step:01-episode-1-better-items)"
+  },
+  {
+   "id": "bill-9",
+   "name": "Equip Unique Evility",
+   "firstSeen": "21-after-story",
+   "cost": 100000,
+   "effect": "One more Unique Evility slot. Needs a mastered class",
+   "used": "[Guide step](step:22-class-cleanup-unique-slot)"
+  },
+  {
+   "id": "bill-14",
+   "name": "Gimme Triple EXP!",
+   "cost": 5000,
+   "effect": "Triple EXP on the next map",
+   "used": "[Guide step](step:35-rakshasa-levels-2-party)"
+  },
+  {
+   "id": "bill-15",
+   "name": "Praise My Performance!",
+   "cost": 100,
+   "effect": "Double award EXP on the next map"
+  },
+  {
+   "id": "bill-16",
+   "name": "Throw a Welcome Party!",
+   "cost": 50,
+   "effect": "Triple EXP for units below Lv 10 on the next map",
+   "used": "[Guide step](step:35-rakshasa-levels-2-party)"
+  },
+  {
+   "id": "bill-17",
+   "name": "Hog All EXP!",
+   "cost": 50,
+   "effect": "One unit takes all EXP of the next map",
+   "used": "[Guide step](step:35-rakshasa-levels-2-party)"
+  },
+  {
+   "id": "bill-18",
+   "name": "Charge the Bonus Gauge!",
+   "cost": 10,
+   "effect": "Next map starts with the Bonus Gauge at level 3",
+   "used": "[Guide step](step:01-episode-1-gauge)"
+  },
+  {
+   "id": "bill-19",
+   "name": "Gimme Better Bonuses!",
+   "cost": 100,
+   "effect": "Better bonus items on the next map"
+  },
+  {
+   "id": "bill-20",
+   "name": "Make Everyone Friends For a Day!",
+   "cost": 50,
+   "effect": "100% team attack rate on the next map",
+   "used": "[Guide step](step:44-baal-3-fight)"
+  },
+  {
+   "id": "bill-21",
+   "name": "Explode Like Crazy!",
+   "cost": 10000,
+   "effect": "First ally explosion of the next map covers five times the range"
+  },
+  {
+   "id": "bill-22",
+   "name": "Commence Prinny Day!",
+   "cost": 10,
+   "effect": "Only Prinnies can deploy on the next map, for a prize"
+  },
+  {
+   "id": "bill-24",
+   "name": "Hog All Mana!",
+   "cost": 100,
+   "effect": "One unit takes all allies’ Mana"
+  },
+  {
+   "id": "bill-25",
+   "name": "I Need More War Funds!",
+   "cost": 10,
+   "effect": "Always voted down: force it through for HL"
+  },
+  {
+   "id": "bill-48",
+   "name": "Establish the Boot Camp Squad!",
+   "cost": 50,
+   "effect": "Unlocks the Boot Camp Squad",
+   "used": "[Guide step](step:03-episode-2-squads)"
+  },
+  {
+   "id": "bill-49",
+   "name": "Establish the Channeling Squad!",
+   "cost": 50,
+   "effect": "Unlocks the Channeling Squad",
+   "used": "[Guide step](step:03-episode-2-squads)"
+  },
+  {
+   "id": "bill-50",
+   "name": "I Want a Trophy!",
+   "cost": 100000,
+   "effect": "Gives the Gimme a Trophy! achievement",
+   "used": "[Guide step](step:21-after-story-trophy)"
+  },
+  {
+   "id": "bill-51",
+   "name": "I Wanna Use More Colors!",
+   "firstSeen": "05-episode-3",
+   "cost": 100,
+   "effect": "More character colors"
+  },
+  {
+   "id": "bill-52",
+   "name": "I Wanna Use Demonic Intelligence!",
+   "firstSeen": "05-episode-3",
+   "cost": 100,
+   "effect": "Unlocks Demonic Intelligence editing",
+   "used": "[Guide step](step:05-episode-3-di)"
+  },
+  {
+   "id": "bill-53",
+   "name": "Speed Things up More!",
+   "cost": 100000,
+   "effect": "4× effect and event speed",
+   "used": "[Guide step](step:21-after-story-speed)"
+  },
+  {
+   "id": "bill-54",
+   "name": "Speed Things up Even More!",
+   "cost": 3500000,
+   "effect": "8× speed",
+   "used": "[Guide step](step:21-after-story-speed)"
+  },
+  {
+   "id": "bill-55",
+   "name": "Speed Things up to the Limit!",
+   "cost": 50000000,
+   "effect": "16× speed",
+   "used": "[Guide step](step:27-carnage-levels-1-speed)"
+  },
+  {
+   "id": "bill-56",
+   "name": "Break Past the Speed Limit!",
+   "firstSeen": "26-carnage-open",
+   "cost": 300000000,
+   "effect": "32× speed",
+   "used": "[Guide step](step:34-rakshasa-levels-1-speed)"
+  },
+  {
+   "id": "bill-57",
+   "name": "Break Past the Speed of Light!",
+   "firstSeen": "33-rakshasa-open",
+   "cost": 100000000000,
+   "effect": "Skips all battle effects",
+   "used": "[Guide step](step:49-strongest-1-speed)"
+  },
+  {
+   "id": "bill-58",
+   "name": "Train in the Martial Dimension!",
+   "cost": 1000,
+   "effect": "Opens Martial trial 1",
+   "used": "[Guide step](step:13-growth-2-martial)"
+  },
+  {
+   "id": "bill-59",
+   "name": "Train More in the Martial Dimension!",
+   "firstSeen": "21-after-story",
+   "cost": 5000,
+   "effect": "Opens Martial trial 2",
+   "used": "[Guide step](step:21-after-story-martial)"
+  },
+  {
+   "id": "bill-60",
+   "name": "Train Even More in the Martial Dim.!",
+   "firstSeen": "26-carnage-open",
+   "cost": 10000,
+   "effect": "Opens Martial trial 3",
+   "used": "[Guide step](step:30-carnage-stages-martial)"
+  },
+  {
+   "id": "bill-61",
+   "name": "Train Extra More in the Martial Dim.!",
+   "firstSeen": "26-carnage-open",
+   "cost": 50000,
+   "effect": "Opens Martial trial 4",
+   "used": "[Guide step](step:30-carnage-stages-martial)"
+  },
+  {
+   "id": "bill-62",
+   "name": "Train Beyond More in the Martial Dim.!",
+   "firstSeen": "33-rakshasa-open",
+   "cost": 100000,
+   "effect": "Opens Martial trial 5",
+   "used": "[Guide step](step:36-martial-finale-bills)"
+  },
+  {
+   "id": "bill-63",
+   "name": "Master the Martial Dimension!",
+   "firstSeen": "33-rakshasa-open",
+   "cost": 500000,
+   "effect": "Opens the final Martial trial",
+   "used": "[Guide step](step:36-martial-finale-bills)"
+  },
+  {
+   "id": "bill-64",
+   "name": "Challenge the Carnage Dimension!",
+   "firstSeen": "26-carnage-open",
+   "cost": 250000,
+   "effect": "Opens Carnage",
+   "used": "[Guide step](step:26-carnage-open-bill)"
+  },
+  {
+   "id": "bill-65",
+   "name": "Challenge the Rakshasa Dimension!",
+   "firstSeen": "33-rakshasa-open",
+   "cost": 1000000,
+   "effect": "Opens Rakshasa",
+   "used": "[Guide step](step:33-rakshasa-open-bill)"
+  },
+  {
+   "id": "bill-66",
+   "name": "Accept an Overlord's Challenge!",
+   "firstSeen": "24-postlude-1",
+   "cost": 50000,
+   "effect": "Opens the postlude battles",
+   "used": "[Guide step](step:24-postlude-1-bill)"
+  },
+  {
+   "id": "bill-67",
+   "name": "Enhance D.I.!",
+   "firstSeen": "05-episode-3",
+   "cost": 100,
+   "effect": "More Demonic Intelligence commands",
+   "used": "[Guide step](step:05-episode-3-di)"
+  },
+  {
+   "id": "bill-68",
+   "name": "Enhance D.I. More!",
+   "firstSeen": "05-episode-3",
+   "cost": 200,
+   "effect": "More Demonic Intelligence commands",
+   "used": "[Guide step](step:05-episode-3-di)"
+  },
+  {
+   "id": "bill-69",
+   "name": "Enhance D.I. Even More!",
+   "firstSeen": "05-episode-3",
+   "cost": 300,
+   "effect": "More Demonic Intelligence commands",
+   "used": "[Guide step](step:05-episode-3-di)"
+  },
+  {
+   "id": "bill-70",
+   "name": "Enhance D.I. Extra More!",
+   "firstSeen": "05-episode-3",
+   "cost": 400,
+   "effect": "More Demonic Intelligence commands",
+   "used": "[Guide step](step:05-episode-3-di)"
+  },
+  {
+   "id": "bill-71",
+   "name": "Enhance D.I. to Its Limits!",
+   "firstSeen": "05-episode-3",
+   "cost": 500,
+   "effect": "More Demonic Intelligence commands",
+   "used": "[Guide step](step:05-episode-3-di)"
+  },
+  {
+   "id": "bill-72",
+   "name": "Challenge the Super Overlord!",
+   "firstSeen": "23-baal-1",
+   "cost": 10000,
+   "effect": "Opens the superboss: Normal",
+   "used": "[Guide step](step:23-baal-1-bill)"
+  },
+  {
+   "id": "bill-73",
+   "name": "Challenge the Super Overlord again!",
+   "firstSeen": "32-baal-2",
+   "cost": 1000000,
+   "effect": "Opens the superboss: Carnage",
+   "used": "[Guide step](step:32-baal-2-bill)"
+  },
+  {
+   "id": "bill-74",
+   "name": "Challenge the Ultimate Overlord!",
+   "firstSeen": "44-baal-3",
+   "cost": 100000000,
+   "effect": "Opens the superboss: Rakshasa",
+   "used": "[Guide step](step:44-baal-3-bill)"
+  },
+  {
+   "id": "bill-26",
+   "name": "Meet a senator (22 bills)",
+   "cost": 100,
+   "effect": "One bill per class. Improves relations with that party."
+  }
+ ]
+}

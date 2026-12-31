@@ -1,0 +1,28 @@
+---
+id: 38-class-mastery-2
+title: "Class mastery, supports"
+spoilerTitle: "Class mastery 2"
+summary: "The same for the five supports."
+est: 90m
+recommendedLevel: "99,999,999"
+---
+
+The same again for the supports. Their Unique Evilities matter most.
+
+::area[Juice Bar]{ends="the supports are done"}
+
+:::step{#38-class-mastery-2-money kind=grind priority=required at="14-5 on Rakshasa" est=30m learn=hb:10-juice-bar}
+### Fill your purse again
+1. Cheat Shop into **HL**.
+2. Leave it on auto-repeat with the game on screen, plugged in.
+
+Done when: you can pay for one unit’s 22 classes, or the time is up.
+:::
+
+:::step{#38-class-mastery-2-supports kind=grind priority=required at="At the Juice Bar" est=60m learn=hb:24-final-builds}
+### Master 22 classes on the five supports
+1. Order: **Melodia**, **Clergy**, **Pleinair**, **Thief**, **Armor Knight**.
+2. Equip **Lovely Song** on every support with a free Unique slot.
+
+Done when: all five have 22 Evility points.
+:::

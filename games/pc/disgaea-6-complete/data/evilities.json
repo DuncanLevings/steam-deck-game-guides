@@ -1,0 +1,4450 @@
+{
+ "id": "evilities",
+ "entries": [
+  {
+   "id": "evility-2",
+   "name": "Super Reincarnator",
+   "type": "Unique",
+   "effect": "More damage for every Super Reincarnation",
+   "learnedBy": "[Zed](db:characters/char-10)"
+  },
+  {
+   "id": "evility-3",
+   "name": "Changer of Fate",
+   "type": "Unique",
+   "effect": "Takes less damage for every Super Reincarnation, up to 50%"
+  },
+  {
+   "id": "evility-4",
+   "name": "Power Knuckle",
+   "type": "Common",
+   "effect": "+30% damage with fists",
+   "learnedBy": "[Zed](db:characters/char-10)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-5",
+   "name": "Muscle Increase",
+   "type": "Common",
+   "effect": "+10% ATK",
+   "learnedBy": "[Zed](db:characters/char-10)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-6",
+   "name": "Tenacity",
+   "type": "Common",
+   "effect": "+50% damage on counter-attacks",
+   "learnedBy": "[Zed](db:characters/char-10)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-7",
+   "name": "Zombie Revival",
+   "type": "Common",
+   "effect": "Comes back in the Base Panel after falling",
+   "learnedBy": "[Zed](db:characters/char-10)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-8",
+   "name": "Chain Lightning",
+   "type": "Common",
+   "effect": "10% of attack damage chains to adjacent enemies",
+   "learnedBy": "[Zed](db:characters/char-10)",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-9",
+   "name": "Demonic Alteration",
+   "type": "Unique",
+   "effect": "Neighbours: allies hit harder, enemies take more",
+   "learnedBy": "[Bieko](db:characters/char-20)"
+  },
+  {
+   "id": "evility-10",
+   "name": "Bedside Manner",
+   "type": "Unique",
+   "effect": "Heals and cures neighbouring allies each turn"
+  },
+  {
+   "id": "evility-11",
+   "name": "Psychotherapy",
+   "type": "Common",
+   "effect": "+20% RES for adjacent allies",
+   "learnedBy": "[Bieko](db:characters/char-20)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-12",
+   "name": "Mystic Protection",
+   "type": "Common",
+   "effect": "+10% RES",
+   "learnedBy": "[Bieko](db:characters/char-20)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-13",
+   "name": "Podiatric Upgrade",
+   "type": "Common",
+   "effect": "Neighbouring allies start the turn with more movement",
+   "learnedBy": "[Bieko](db:characters/char-20)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-14",
+   "name": "Star Shield",
+   "type": "Common",
+   "effect": "+50% star resistance, -25% Max SP",
+   "learnedBy": "[Bieko](db:characters/char-20)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-15",
+   "name": "Lil' Sis Safeguard",
+   "type": "Common",
+   "effect": "-25% elemental attack damage taken if this unit is a little sister",
+   "learnedBy": "[Bieko](db:characters/char-20)",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-16",
+   "name": "Millionaire Monarch",
+   "type": "Unique",
+   "effect": "+5% stats per digit of your HL",
+   "learnedBy": "[Misedor](db:characters/char-30)"
+  },
+  {
+   "id": "evility-17",
+   "name": "Hero King",
+   "type": "Unique",
+   "effect": "+5% damage per ally on the map"
+  },
+  {
+   "id": "evility-18",
+   "name": "Financial Aid",
+   "type": "Common",
+   "effect": "At turn end, heal adjacent allies' HP by 10% of HL owned",
+   "learnedBy": "[Misedor](db:characters/char-30)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-19",
+   "name": "Iron Body",
+   "type": "Common",
+   "effect": "+10% DEF",
+   "learnedBy": "[Misedor](db:characters/char-30)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-20",
+   "name": "Golden Touch",
+   "type": "Common",
+   "effect": "+10% HL gain for all allies on the map",
+   "learnedBy": "[Misedor](db:characters/char-30)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-21",
+   "name": "King of Kings",
+   "type": "Common",
+   "effect": "Stats rise with the size of its squad",
+   "learnedBy": "[Misedor](db:characters/char-30)",
+   "points": 6,
+   "mana": 2500
+  },
+  {
+   "id": "evility-22",
+   "name": "Sweeten the Deal",
+   "type": "Common",
+   "effect": "Bribes count for more",
+   "learnedBy": "[Misedor](db:characters/char-30)",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-23",
+   "name": "Heroine's Temper",
+   "type": "Unique",
+   "effect": "Male allies on the map deal more damage",
+   "learnedBy": "[Melodia](db:characters/char-40)"
+  },
+  {
+   "id": "evility-25",
+   "name": "Mermaid Chord",
+   "type": "Common",
+   "effect": "More water damage per neighbouring ally",
+   "learnedBy": "[Melodia](db:characters/char-40)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-26",
+   "name": "Mental Discipline",
+   "type": "Common",
+   "effect": "+10% SP",
+   "learnedBy": "[Melodia](db:characters/char-40)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-27",
+   "name": "Augmented Chord",
+   "type": "Common",
+   "effect": "+1 spell area per adjacent ally",
+   "learnedBy": "[Melodia](db:characters/char-40)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-28",
+   "name": "Magical Chord",
+   "type": "Common",
+   "effect": "-1% SP cost of Specials per adjacent ally",
+   "learnedBy": "[Melodia](db:characters/char-40)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-29",
+   "name": "Extended Chord",
+   "type": "Common",
+   "effect": "+1 range of Specials per adjacent ally",
+   "learnedBy": "[Melodia](db:characters/char-40)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-30",
+   "name": "Heroic Virtue",
+   "type": "Unique",
+   "effect": "+2% damage for every 1% of HP lost",
+   "learnedBy": "[Piyori](db:characters/char-50)"
+  },
+  {
+   "id": "evility-32",
+   "name": "Team Player",
+   "type": "Common",
+   "effect": "Stats rise per ally on the map",
+   "learnedBy": "[Piyori](db:characters/char-50)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-33",
+   "name": "Reflexes",
+   "type": "Common",
+   "effect": "+10% SPD",
+   "learnedBy": "[Piyori](db:characters/char-50)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-34",
+   "name": "Prism Emblem",
+   "type": "Common",
+   "effect": "+30% stats if at least 7 Prism Emblem units are dispatched",
+   "learnedBy": "[Piyori](db:characters/char-50)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-35",
+   "name": "Critical Charge",
+   "type": "Common",
+   "effect": "More critical chance per panel moved that turn",
+   "learnedBy": "[Piyori](db:characters/char-50)",
+   "points": 5,
+   "mana": 2500
+  },
+  {
+   "id": "evility-36",
+   "name": "Justice Prevails!",
+   "type": "Common",
+   "effect": "Critical hits do 100% more bonus damage",
+   "learnedBy": "[Piyori](db:characters/char-50)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-37",
+   "name": "Magical Girl",
+   "type": "Unique",
+   "effect": "+50% attack power on single targets with a staff",
+   "learnedBy": "[Majolene](db:characters/char-60)"
+  },
+  {
+   "id": "evility-39",
+   "name": "Knowledge Seeker",
+   "type": "Common",
+   "effect": "+20% EXP with a staff",
+   "learnedBy": "[Majolene](db:characters/char-60)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-40",
+   "name": "Fountain of Facts",
+   "type": "Common",
+   "effect": "+10% INT",
+   "learnedBy": "[Majolene](db:characters/char-60)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-41",
+   "name": "Enlarge",
+   "type": "Common",
+   "effect": "+2 spell range, +50% SP cost",
+   "learnedBy": "[Majolene](db:characters/char-60)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-42",
+   "name": "Lights of Life",
+   "type": "Common",
+   "effect": "Specials use HP when SP is insufficient",
+   "learnedBy": "[Majolene](db:characters/char-60)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-43",
+   "name": "Sorcery Depletion",
+   "type": "Common",
+   "effect": "+50% attack power when SP is below 50%",
+   "learnedBy": "[Majolene](db:characters/char-60)",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-44",
+   "name": "Overlord Supremacy",
+   "type": "Unique",
+   "effect": "+10% damage per enemy of equal or lower level on the map",
+   "learnedBy": "[Ivar](db:characters/char-70)"
+  },
+  {
+   "id": "evility-45",
+   "name": "Leader's Loftiness",
+   "type": "Unique",
+   "effect": "Takes less damage per squad member"
+  },
+  {
+   "id": "evility-46",
+   "name": "Bieko Adorer",
+   "type": "Common",
+   "effect": "+30% stats if Bieko is adjacent",
+   "learnedBy": "[Ivar](db:characters/char-70)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-47",
+   "name": "Breath of Life",
+   "type": "Common",
+   "effect": "+20% HP",
+   "learnedBy": "[Ivar](db:characters/char-70)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-48",
+   "name": "Death Glare",
+   "type": "Common",
+   "effect": "Paralyzes adjacent enemies at turn end",
+   "learnedBy": "[Ivar](db:characters/char-70)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-49",
+   "name": "Absolute Ruler",
+   "type": "Common",
+   "effect": "+20% stats for all ally monsters on the map",
+   "learnedBy": "[Ivar](db:characters/char-70)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-50",
+   "name": "Behold My Power!",
+   "type": "Common",
+   "effect": "+2% damage per ally within 2 panels",
+   "learnedBy": "[Ivar](db:characters/char-70)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-53",
+   "name": "Overlord's Dignity",
+   "type": "Unique",
+   "effect": "+10% stats per unit defeated",
+   "learnedBy": "[Laharl](db:characters/char-100)"
+  },
+  {
+   "id": "evility-54",
+   "name": "Strong Personality",
+   "type": "Common",
+   "effect": "+20% Unique Skill damage",
+   "learnedBy": "[Laharl](db:characters/char-100)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-55",
+   "name": "Gaze of Supremacy",
+   "type": "Common",
+   "effect": "-50% damage taken from units below 50% HP",
+   "learnedBy": "[Laharl](db:characters/char-100)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-56",
+   "name": "Legendary Strength",
+   "type": "Common",
+   "effect": "Without allies: +50% attack power, -50% defense power",
+   "learnedBy": "[Laharl](db:characters/char-100)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-57",
+   "name": "Hasty Rush",
+   "type": "Common",
+   "effect": "First attack of a stage lands twice",
+   "learnedBy": "[Laharl](db:characters/char-100)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-58",
+   "name": "Furious Rage",
+   "type": "Common",
+   "effect": "+5% ATK per normal attack received, max 100%",
+   "learnedBy": "[Laharl](db:characters/char-100)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-59",
+   "name": "Sadistic",
+   "type": "Unique",
+   "effect": "+50% damage against full-HP targets",
+   "learnedBy": "[Etna](db:characters/char-110)"
+  },
+  {
+   "id": "evility-60",
+   "name": "Bomber Gal",
+   "type": "Common",
+   "effect": "+80% explosion damage, does not stack",
+   "learnedBy": "[Etna](db:characters/char-110)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-61",
+   "name": "Dynamic Vision",
+   "type": "Common",
+   "effect": "+10% HIT",
+   "learnedBy": "[Etna](db:characters/char-110)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-62",
+   "name": "Busty Killer",
+   "type": "Common",
+   "effect": "More damage to certain female units",
+   "learnedBy": "[Etna](db:characters/char-110)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-63",
+   "name": "Taunt",
+   "type": "Common",
+   "effect": "Neighbouring enemies lose defense",
+   "learnedBy": "[Etna](db:characters/char-110)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-64",
+   "name": "Dominant Smile",
+   "type": "Common",
+   "effect": "+30% stats to every ally Prinny on the map",
+   "learnedBy": "[Etna](db:characters/char-110)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-65",
+   "name": "Love Field",
+   "type": "Unique",
+   "effect": "-20% damage taken for all allies on the map",
+   "learnedBy": "[Flonne](db:characters/char-120)"
+  },
+  {
+   "id": "evility-66",
+   "name": "Iron Love Fist",
+   "type": "Common",
+   "effect": "With fists, attack power is calculated from RES",
+   "learnedBy": "[Flonne](db:characters/char-120)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-67",
+   "name": "Love Protection",
+   "type": "Common",
+   "effect": "Nullifies status ailments",
+   "learnedBy": "[Flonne](db:characters/char-120)",
+   "points": 4,
+   "mana": 250
+  },
+  {
+   "id": "evility-68",
+   "name": "Have You Loved?",
+   "type": "Common",
+   "effect": "+9 range on healing spells",
+   "learnedBy": "[Flonne](db:characters/char-120)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-69",
+   "name": "Aura of Love",
+   "type": "Common",
+   "effect": "-50% damage taken from monster units",
+   "learnedBy": "[Flonne](db:characters/char-120)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-70",
+   "name": "Missionary of Love",
+   "type": "Common",
+   "effect": "Stats rise each time it heals someone",
+   "learnedBy": "[Flonne](db:characters/char-120)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-76",
+   "name": "Wild Cry",
+   "type": "Unique",
+   "effect": "Stats rise per neighbouring enemy",
+   "learnedBy": "[Warrior](db:classes/class-1011)"
+  },
+  {
+   "id": "evility-77",
+   "name": "Vanguard",
+   "type": "Common",
+   "effect": "+5% HP, ATK and DEF",
+   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-78",
+   "name": "Power Axe",
+   "type": "Common",
+   "effect": "+10% damage with an axe",
+   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-79",
+   "name": "Fighting Instinct",
+   "type": "Common",
+   "effect": "+2% stats per elapsed turn, max 20%",
+   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-80",
+   "name": "Boiling Blood",
+   "type": "Common",
+   "effect": "+3% stats per enemy on the map",
+   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-81",
+   "name": "Super Guts",
+   "type": "Common",
+   "effect": "-5% damage taken for every 5% of HP lost, max 50%",
+   "learnedBy": "[Warrior](db:classes/class-1011)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-82",
+   "name": "Fury",
+   "type": "Unique",
+   "effect": "+25% attack power per counter-attack in one turn, max 100%",
+   "learnedBy": "[Martial Artist](db:classes/class-1021)"
+  },
+  {
+   "id": "evility-83",
+   "name": "Grappler",
+   "type": "Common",
+   "effect": "-50% damage taken from counter-attacks",
+   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-84",
+   "name": "Retribution",
+   "type": "Common",
+   "effect": "+2 counter-attacks",
+   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-85",
+   "name": "Blasting Fist",
+   "type": "Common",
+   "effect": "Fist attacks lower target DEF by 10% for 3 turns",
+   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-86",
+   "name": "Counter Chance",
+   "type": "Common",
+   "effect": "+50% critical rate on counter-attacks",
+   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-87",
+   "name": "Forced Counter",
+   "type": "Common",
+   "effect": "Attacks force the target to counter-attack, max 20 times",
+   "learnedBy": "[Martial Artist](db:classes/class-1021)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-88",
+   "name": "Medical Aid",
+   "type": "Unique",
+   "effect": "Healing Specials cure all ailments",
+   "learnedBy": "[Clergy](db:classes/class-1031)"
+  },
+  {
+   "id": "evility-89",
+   "name": "Healing Plus",
+   "type": "Common",
+   "effect": "+30% healing from healing Specials",
+   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-90",
+   "name": "Staff Rebellion",
+   "type": "Common",
+   "effect": "With a staff, normal attack damage is based on RES",
+   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-91",
+   "name": "Light Salvation",
+   "type": "Common",
+   "effect": "Using healing Specials recovers 30% of own Max HP",
+   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-92",
+   "name": "Staff of Healing",
+   "type": "Common",
+   "effect": "With a staff, normal attack damage is reversed",
+   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-93",
+   "name": "Light Protection",
+   "type": "Common",
+   "effect": "Healing Specials give the target +30% DEF & RES for 3 turns",
+   "learnedBy": "[Clergy](db:classes/class-1031)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-94",
+   "name": "Magic Moderation",
+   "type": "Unique",
+   "effect": "Specials cost half the SP",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)"
+  },
+  {
+   "id": "evility-95",
+   "name": "Caster",
+   "type": "Common",
+   "effect": "+5% SP, INT and RES",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-96",
+   "name": "Expand",
+   "type": "Common",
+   "effect": "+1% spell area",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-97",
+   "name": "Damage Convert",
+   "type": "Common",
+   "effect": "+10% INT when attacked, max 100%",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-98",
+   "name": "Magic Collection",
+   "type": "Common",
+   "effect": "5% of damage dealt comes back as SP",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-99",
+   "name": "Overflowing Magic",
+   "type": "Common",
+   "effect": "+30% attack power for Specials when SP is 50% or more",
+   "learnedBy": "[PolPol](db:characters/char-840), [Witch](db:classes/class-1041)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-100",
+   "name": "Treasure Hunt",
+   "type": "Unique",
+   "effect": "30% chance of a treasure chest on defeating an enemy",
+   "learnedBy": "[Thief](db:classes/class-1051)"
+  },
+  {
+   "id": "evility-101",
+   "name": "Quickfooted",
+   "type": "Common",
+   "effect": "+1 movement, +10% SPD",
+   "learnedBy": "[Thief](db:classes/class-1051)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-102",
+   "name": "Double Up",
+   "type": "Common",
+   "effect": "Half of normal attacks land twice",
+   "learnedBy": "[Thief](db:classes/class-1051)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-103",
+   "name": "Evade Danger",
+   "type": "Common",
+   "effect": "Explosions do nothing to it",
+   "learnedBy": "[Thief](db:classes/class-1051)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-104",
+   "name": "Lucky Finger",
+   "type": "Common",
+   "effect": "Better chest item rank",
+   "learnedBy": "[Thief](db:classes/class-1051)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-105",
+   "name": "Treasure Appraisal",
+   "type": "Common",
+   "effect": "Better chest item rarity",
+   "learnedBy": "[Thief](db:classes/class-1051)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-106",
+   "name": "Support Attack",
+   "type": "Unique",
+   "effect": "Joins in when an ally attacks a target in range",
+   "learnedBy": "[Archer](db:classes/class-1061)"
+  },
+  {
+   "id": "evility-107",
+   "name": "Crack Shot",
+   "type": "Common",
+   "effect": "+5% ATK, HIT and SPD",
+   "learnedBy": "[Archer](db:classes/class-1061)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-108",
+   "name": "Bow Range",
+   "type": "Common",
+   "effect": "+1 panel attack range with a bow",
+   "learnedBy": "[Archer](db:classes/class-1061)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-109",
+   "name": "Arrow in the Knee",
+   "type": "Common",
+   "effect": "With a bow, attacks lower target SPD by 10%",
+   "learnedBy": "[Archer](db:classes/class-1061)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-110",
+   "name": "Fly Swatter",
+   "type": "Common",
+   "effect": "+100% attack power against flying units",
+   "learnedBy": "[Archer](db:classes/class-1061)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-111",
+   "name": "Support Fire",
+   "type": "Common",
+   "effect": "Stronger support attacks",
+   "learnedBy": "[Archer](db:classes/class-1061)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-112",
+   "name": "Assist",
+   "type": "Unique",
+   "effect": "Allies queued after it never miss",
+   "learnedBy": "[Gunner](db:classes/class-1071)"
+  },
+  {
+   "id": "evility-113",
+   "name": "Hawk Eye",
+   "type": "Common",
+   "effect": "Never misses from more than 3 panels away",
+   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-114",
+   "name": "Sniping",
+   "type": "Common",
+   "effect": "+2 panels attack range with a gun",
+   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-115",
+   "name": "Second Attack",
+   "type": "Common",
+   "effect": "+30% attack power when combo count is above 2",
+   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-116",
+   "name": "Flying Bullets",
+   "type": "Common",
+   "effect": "Gun normal attacks can target any panel in range",
+   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-117",
+   "name": "Marking",
+   "type": "Common",
+   "effect": "Allies queued after it do 25% more damage",
+   "learnedBy": "[Gunner](db:classes/class-1071)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-118",
+   "name": "Mirage",
+   "type": "Unique",
+   "effect": "50% chance to evade attacks from adjacent panels",
+   "learnedBy": "[Ninja](db:classes/class-1081)"
+  },
+  {
+   "id": "evility-119",
+   "name": "Sharp Eye",
+   "type": "Common",
+   "effect": "+5% critical rate",
+   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-120",
+   "name": "Sasuke",
+   "type": "Common",
+   "effect": "+1 movement, +30 jump power",
+   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-121",
+   "name": "Counter Dodge",
+   "type": "Common",
+   "effect": "Evades all counter-attacks",
+   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-122",
+   "name": "Assassination",
+   "type": "Common",
+   "effect": "+30% damage when attacking from behind",
+   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-123",
+   "name": "Secret Recon",
+   "type": "Common",
+   "effect": "+5 movement, but Max HP becomes 1",
+   "learnedBy": "[Ninja](db:classes/class-1081)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-124",
+   "name": "Hero's Shield",
+   "type": "Unique",
+   "effect": "While defending, takes hits meant for neighbours",
+   "learnedBy": "[Armor Knight](db:classes/class-1091)"
+  },
+  {
+   "id": "evility-125",
+   "name": "Synch Guard",
+   "type": "Common",
+   "effect": "While defending, adjacent allies take 10% less damage",
+   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-126",
+   "name": "Advance Guard",
+   "type": "Common",
+   "effect": "While defending, -50% damage taken",
+   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "points": 4,
+   "mana": 250
+  },
+  {
+   "id": "evility-127",
+   "name": "Hold the Line",
+   "type": "Common",
+   "effect": "While defending, enemies can't enter within 2 panels left or right",
+   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-128",
+   "name": "Swift Stance",
+   "type": "Common",
+   "effect": "Always counters while defending",
+   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-129",
+   "name": "Defensive Stance",
+   "type": "Common",
+   "effect": "Defends automatically against front and side hits",
+   "learnedBy": "[Armor Knight](db:classes/class-1091)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-130",
+   "name": "Bushido",
+   "type": "Unique",
+   "effect": "More damage to a single target",
+   "learnedBy": "[Samurai](db:classes/class-1101)"
+  },
+  {
+   "id": "evility-131",
+   "name": "Mind's Eye",
+   "type": "Common",
+   "effect": "Nullifies attack revisions from side or rear attacks",
+   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-132",
+   "name": "Head-to-Head",
+   "type": "Common",
+   "effect": "+30% damage when attacking from the front",
+   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-133",
+   "name": "Euthanasia",
+   "type": "Common",
+   "effect": "Normal attacks finish off weakened targets",
+   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-134",
+   "name": "Duelist",
+   "type": "Common",
+   "effect": "+50% damage if only 1 enemy is on the map",
+   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-135",
+   "name": "To the Death",
+   "type": "Common",
+   "effect": "+30% damage taken, +50% damage dealt",
+   "learnedBy": "[Samurai](db:classes/class-1101)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-136",
+   "name": "Elemental Force",
+   "type": "Unique",
+   "effect": "Adds its own elemental resistance to elemental attacks",
+   "learnedBy": "[Magic Knight](db:classes/class-1111)"
+  },
+  {
+   "id": "evility-137",
+   "name": "Elemental Rise",
+   "type": "Common",
+   "effect": "+10% resistance to all elements except star",
+   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-138",
+   "name": "Mana Blade",
+   "type": "Common",
+   "effect": "Sword attacks add 4% of INT to attack power",
+   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-139",
+   "name": "Oracle Sword",
+   "type": "Common",
+   "effect": "Sword normal attacks recover 20% of damage dealt as SP",
+   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-140",
+   "name": "Spirit Protection",
+   "type": "Common",
+   "effect": "+15% non-star elemental resistances for all allies on the map",
+   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-141",
+   "name": "Spirit Gun",
+   "type": "Common",
+   "effect": "Normal attacks gain the element of its best resistance",
+   "learnedBy": "[Magic Knight](db:classes/class-1111)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-142",
+   "name": "Psychic Force",
+   "type": "Unique",
+   "effect": "Its hits lower the target's stats",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)"
+  },
+  {
+   "id": "evility-143",
+   "name": "Psychokinesis",
+   "type": "Common",
+   "effect": "+1 lift range",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-144",
+   "name": "Shock Wave",
+   "type": "Common",
+   "effect": "Normal attacks knock targets back 1 panel",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-145",
+   "name": "Psychic Shackles",
+   "type": "Common",
+   "effect": "Lowers targets' movement by 2 for 3 turns",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-146",
+   "name": "Brainwash Wave",
+   "type": "Common",
+   "effect": "10% chance to Charm the target after attacking",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-147",
+   "name": "Teleport",
+   "type": "Common",
+   "effect": "Ignores height and obstacles when moving",
+   "learnedBy": "[Torte](db:characters/char-820), [Psychic](db:classes/class-1121)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-148",
+   "name": "Panel Blaster",
+   "type": "Unique",
+   "effect": "More damage per unit caught in the attack",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131)"
+  },
+  {
+   "id": "evility-149",
+   "name": "Zone Control",
+   "type": "Common",
+   "effect": "+10% accuracy per unit targeted by the attack",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "points": 4,
+   "mana": 100
+  },
+  {
+   "id": "evility-150",
+   "name": "Three Laws",
+   "type": "Common",
+   "effect": "Its attacks never hit allies",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-151",
+   "name": "Multi-Lock",
+   "type": "Common",
+   "effect": "+3% critical rate per unit targeted by the attack",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-152",
+   "name": "High Firepower Mode",
+   "type": "Common",
+   "effect": "More attack, but almost no movement",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-153",
+   "name": "Mana Charge",
+   "type": "Common",
+   "effect": "3% SP back per unit hit",
+   "learnedBy": "[Mecha Girl](db:classes/class-1131)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-154",
+   "name": "Explosive Body",
+   "type": "Unique",
+   "effect": "Explodes when thrown",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)"
+  },
+  {
+   "id": "evility-155",
+   "name": "Cross Bomber",
+   "type": "Common",
+   "effect": "Explodes in straight lines of 5 panels",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-156",
+   "name": "Defensive Line",
+   "type": "Common",
+   "effect": "+3% all weapon resistances per adjacent ally, max 20%",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-157",
+   "name": "Through Adversity",
+   "type": "Common",
+   "effect": "+30% stats while inflicted with an ailment",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-158",
+   "name": "Focused Bomb",
+   "type": "Common",
+   "effect": "+100% damage when this unit explodes",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-159",
+   "name": "Recycle Spirit",
+   "type": "Common",
+   "effect": "Dying in an explosion frees a deployment slot",
+   "learnedBy": "[Fubuking](db:characters/char-800), [Prinny](db:classes/class-2011)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-160",
+   "name": "Lovely Song",
+   "type": "Unique",
+   "effect": "+3% stats to all allies on the map",
+   "learnedBy": "[Sea Angel](db:classes/class-2021)"
+  },
+  {
+   "id": "evility-161",
+   "name": "Happy Song",
+   "type": "Common",
+   "effect": "+30% EXP to all allies on the map",
+   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "points": 5,
+   "mana": 100
+  },
+  {
+   "id": "evility-162",
+   "name": "Fortune Song",
+   "type": "Common",
+   "effect": "More Mana to all allies on the map",
+   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "points": 5,
+   "mana": 250
+  },
+  {
+   "id": "evility-163",
+   "name": "Cute Song",
+   "type": "Common",
+   "effect": "+50% recovery from Specials for all allies on the map",
+   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "points": 5,
+   "mana": 1000
+  },
+  {
+   "id": "evility-164",
+   "name": "Charmy Song",
+   "type": "Common",
+   "effect": "+10% team attack rate for all allies on the map",
+   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "points": 5,
+   "mana": 2500
+  },
+  {
+   "id": "evility-165",
+   "name": "Lucky Song",
+   "type": "Common",
+   "effect": "+5% critical chance to all allies on the map",
+   "learnedBy": "[Sea Angel](db:classes/class-2021)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-166",
+   "name": "Spreading Miasma",
+   "type": "Unique",
+   "effect": "+30% chance to inflict ailments & stat drops on enemies on the map",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031)"
+  },
+  {
+   "id": "evility-167",
+   "name": "Poison Powder",
+   "type": "Common",
+   "effect": "50% chance to Poison on normal attacks",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-168",
+   "name": "Sleep Powder",
+   "type": "Common",
+   "effect": "50% chance to inflict Sleep on normal attacks",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-169",
+   "name": "Poison Accelerator",
+   "type": "Common",
+   "effect": "+25% Poison damage to enemies on the map",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-170",
+   "name": "Lengthen Ailment",
+   "type": "Common",
+   "effect": "Status ailments on enemies last 2 turns longer",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-171",
+   "name": "Overdose",
+   "type": "Common",
+   "effect": "+60% damage to units ailing from an ailment skill",
+   "learnedBy": "[Winged Warrior](db:classes/class-2031)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-172",
+   "name": "Predation",
+   "type": "Unique",
+   "effect": "Recovers 10% of attack damage dealt as HP",
+   "learnedBy": "[Undead](db:classes/class-2041)"
+  },
+  {
+   "id": "evility-173",
+   "name": "Plague Spewer",
+   "type": "Common",
+   "effect": "Attacks have +20% chance to inflict ailments and stat drops",
+   "learnedBy": "[Undead](db:classes/class-2041)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-174",
+   "name": "Poison Chance",
+   "type": "Common",
+   "effect": "+100% damage to poisoned units",
+   "learnedBy": "[Undead](db:classes/class-2041)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-175",
+   "name": "Undead",
+   "type": "Common",
+   "effect": "+50% defense, but healing Specials are reversed",
+   "learnedBy": "[Undead](db:classes/class-2041)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-176",
+   "name": "Regeneration",
+   "type": "Common",
+   "effect": "When attacked, recovers HP equal to 30% of damage taken",
+   "learnedBy": "[Undead](db:classes/class-2041)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-177",
+   "name": "Corpse Cannibal",
+   "type": "Common",
+   "effect": "Defeating units recovers HP & SP by units defeated x10%",
+   "learnedBy": "[Undead](db:classes/class-2041)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-178",
+   "name": "Rising Dragon",
+   "type": "Unique",
+   "effect": "+10% attack power per attack received, max 100%",
+   "learnedBy": "[Dragon](db:classes/class-2051)"
+  },
+  {
+   "id": "evility-179",
+   "name": "Dragon's Hoard",
+   "type": "Common",
+   "effect": "+10% stats with an Emblem equipped",
+   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-180",
+   "name": "Dragonscales",
+   "type": "Common",
+   "effect": "+100% defense power while HP is above 90%",
+   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "points": 4,
+   "mana": 250
+  },
+  {
+   "id": "evility-181",
+   "name": "Cull the Weak",
+   "type": "Common",
+   "effect": "More damage to weakened targets",
+   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-182",
+   "name": "Fetters",
+   "type": "Common",
+   "effect": "Seals Specials, +100% stats",
+   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-183",
+   "name": "King's Dignity",
+   "type": "Common",
+   "effect": "More damage to bosses",
+   "learnedBy": "[Dragon](db:classes/class-2051)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-184",
+   "name": "Sexy Aura",
+   "type": "Unique",
+   "effect": "-20% stats for adjacent male enemies",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)"
+  },
+  {
+   "id": "evility-185",
+   "name": "Temptation",
+   "type": "Common",
+   "effect": "50% chance to Charm on normal attacks",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-186",
+   "name": "Punishing Punisher",
+   "type": "Common",
+   "effect": "+100% damage to charmed units",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-187",
+   "name": "Bones Out",
+   "type": "Common",
+   "effect": "Attacks lower target DEF by 30% for 3 turns",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-188",
+   "name": "Shame",
+   "type": "Common",
+   "effect": "+5% stats per male unit on the map",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-189",
+   "name": "Charm Pheromones",
+   "type": "Common",
+   "effect": "Charms adjacent male enemies at turn end",
+   "learnedBy": "[Ruusha](db:characters/char-810), [Succubus](db:classes/class-2061)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-190",
+   "name": "Immortal Body",
+   "type": "Unique",
+   "effect": "-50% damage taken from attacks that don't rely on INT",
+   "learnedBy": "[Horseman](db:classes/class-2071)"
+  },
+  {
+   "id": "evility-191",
+   "name": "Death Fang",
+   "type": "Common",
+   "effect": "More damage to paralyzed targets",
+   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-192",
+   "name": "Blood Insanity",
+   "type": "Common",
+   "effect": "+50% damage against units below 50% HP",
+   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "points": 4,
+   "mana": 250
+  },
+  {
+   "id": "evility-193",
+   "name": "Turbo Boost",
+   "type": "Common",
+   "effect": "+10 movement next turn if the unit did not move",
+   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-194",
+   "name": "Shield Dash",
+   "type": "Common",
+   "effect": "Takes less damage the farther it moved",
+   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-195",
+   "name": "Combat High",
+   "type": "Common",
+   "effect": "+5% attack power per unit defeated by allies, max 100%",
+   "learnedBy": "[Horseman](db:classes/class-2071)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-197",
+   "name": "Evil Eye",
+   "type": "Unique",
+   "effect": "Its attacks ignore part of the target's defense",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)"
+  },
+  {
+   "id": "evility-198",
+   "name": "Longhorn",
+   "type": "Common",
+   "effect": "30% chance of +100% damage on normal attacks",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-199",
+   "name": "Petrifying Gaze",
+   "type": "Common",
+   "effect": "50% chance to Paralyze on normal attacks",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-200",
+   "name": "Inner Beast",
+   "type": "Common",
+   "effect": "+25% ATK and DEF, but INT & RES become 1",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-201",
+   "name": "One Hit Wonder",
+   "type": "Common",
+   "effect": "+10% damage on defeating a full-HP enemy, max 200%",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-202",
+   "name": "Cursed Gaze",
+   "type": "Common",
+   "effect": "-20% target defense power per ailment on the target",
+   "learnedBy": "[Watameh](db:characters/char-830), [Evil Eye](db:classes/class-2091)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-203",
+   "name": "Shellacker",
+   "type": "Unique",
+   "effect": "+10% defense power per attack received, max 200%",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101)"
+  },
+  {
+   "id": "evility-204",
+   "name": "Herculean Pincers",
+   "type": "Common",
+   "effect": "Stats cannot fall below 95%",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-205",
+   "name": "Crabwalk",
+   "type": "Common",
+   "effect": "30% chance to evade attacks from the front",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-206",
+   "name": "Shell Hammer",
+   "type": "Common",
+   "effect": "50% chance to inflict Amnesia on normal attacks",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-207",
+   "name": "Exoskeleton",
+   "type": "Common",
+   "effect": "-50% damage taken from side and rear",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "points": 5,
+   "mana": 2500
+  },
+  {
+   "id": "evility-208",
+   "name": "Majestic Carapace",
+   "type": "Common",
+   "effect": "Can’t be lifted or knocked back; +10% stats, +1 counter-attack",
+   "learnedBy": "[Pincer Shell](db:classes/class-2101)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-209",
+   "name": "Burner",
+   "type": "Innocent",
+   "effect": "Adds fire element to attacks",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-210",
+   "name": "Blower",
+   "type": "Innocent",
+   "effect": "Adds wind element to attacks",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-211",
+   "name": "Freezer",
+   "type": "Innocent",
+   "effect": "Attacks gain water",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-212",
+   "name": "Ambusher",
+   "type": "Innocent",
+   "effect": "Attack targets do not counter-attack",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-213",
+   "name": "Town Crier",
+   "type": "Innocent",
+   "effect": "+5 counter-attacks",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-214",
+   "name": "Secret Trainer",
+   "type": "Innocent",
+   "effect": "Bigger stat gains on level up",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-215",
+   "name": "Flyer",
+   "type": "Innocent",
+   "effect": "Movement type becomes Flying",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-216",
+   "name": "Fish Strong",
+   "type": "Innocent",
+   "effect": "Normal attack damage is reversed",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-217",
+   "name": "Combo Maker",
+   "type": "Innocent",
+   "effect": "Two more normal attacks",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-218",
+   "name": "Berry Picker",
+   "type": "Innocent",
+   "effect": "Team attack rate becomes 100%",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-219",
+   "name": "Kinder Gardener",
+   "type": "Innocent",
+   "effect": "-10% damage taken",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-220",
+   "name": "Bug King",
+   "type": "Innocent",
+   "effect": "+3 throw range",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-221",
+   "name": "Mana Robber",
+   "type": "Innocent",
+   "effect": "+30% Mana gain",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-222",
+   "name": "Juicer",
+   "type": "Innocent",
+   "effect": "Enemies are more likely to target this unit",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-223",
+   "name": "Magic Lobber",
+   "type": "Innocent",
+   "effect": "+5 spell range, -75% spell damage",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-224",
+   "name": "Sumo Wrestler",
+   "type": "Innocent",
+   "effect": "Monster allies hit harder",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-225",
+   "name": "Slasher",
+   "type": "Innocent",
+   "effect": "+50% damage to humanoid units",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-226",
+   "name": "Sand Thrower",
+   "type": "Innocent",
+   "effect": "Attacks lower target HIT by 50% for 3 turns",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-227",
+   "name": "Rainbow Warrior",
+   "type": "Innocent",
+   "effect": "+10% all elemental resistances except star",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-228",
+   "name": "Utilitarian",
+   "type": "Innocent",
+   "effect": "Recovers SP every turn",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-229",
+   "name": "Watermelon Smasher",
+   "type": "Innocent",
+   "effect": "When attacking: +20% damage, -30% accuracy",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-230",
+   "name": "Treasure Hunter",
+   "type": "Innocent",
+   "effect": "Chance of a chest from each kill",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-231",
+   "name": "Tag Champion",
+   "type": "Innocent",
+   "effect": "Attack targets survive fatal damage with 1 HP",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-232",
+   "name": "All Digger",
+   "type": "Innocent",
+   "effect": "+30% damage when attacking from behind",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-233",
+   "name": "Junkie",
+   "type": "Innocent",
+   "effect": "+20% stats per ailment on this unit",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-234",
+   "name": "Close-Quarter Cannon",
+   "type": "Innocent",
+   "effect": "Spell range becomes 1, +99% spell damage",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-235",
+   "name": "Mogul",
+   "type": "Innocent",
+   "effect": "Bonus Gauge fills faster",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-236",
+   "name": "Slide Tackler",
+   "type": "Innocent",
+   "effect": "Attacks lower target movement by 1 for 3 turns",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-237",
+   "name": "Sweet Tempter",
+   "type": "Innocent",
+   "effect": "Recovers 5% HP at turn end",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-238",
+   "name": "Homeopathic Healer",
+   "type": "Innocent",
+   "effect": "Attacks lower target ATK by 20% for 3 turns",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-239",
+   "name": "Blood Pumper",
+   "type": "Innocent",
+   "effect": "+30% stats when HP is below 30%",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-240",
+   "name": "Sun Bather",
+   "type": "Innocent",
+   "effect": "50% chance to inflict Sleep when attacking",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-241",
+   "name": "Joke Slapper",
+   "type": "Innocent",
+   "effect": "50% chance to inflict Amnesia when attacking",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-242",
+   "name": "Love Therapist",
+   "type": "Innocent",
+   "effect": "50% chance to inflict Charm when attacking",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-243",
+   "name": "Howler",
+   "type": "Innocent",
+   "effect": "50% chance to inflict Paralysis when attacking",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-244",
+   "name": "Chalkboard Scraper",
+   "type": "Innocent",
+   "effect": "50% chance to inflict Weaken when attacking",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-245",
+   "name": "Rubber",
+   "type": "Innocent",
+   "effect": "Normal attacks cure the target's ailments",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-246",
+   "name": "Habitual Licker",
+   "type": "Innocent",
+   "effect": "10% of attack damage is also dealt to SP",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-247",
+   "name": "Spear Fisherman",
+   "type": "Innocent",
+   "effect": "Recovers 10% HP on a normal attack",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-248",
+   "name": "Gourmet Chef",
+   "type": "Innocent",
+   "effect": "Recovers 20% HP on defeating an enemy with a normal attack",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-249",
+   "name": "Balanced Dieter",
+   "type": "Innocent",
+   "effect": "All elemental and weapon resistances become NaN",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-250",
+   "name": "Watersport Athlete",
+   "type": "Innocent",
+   "effect": "+20% water element damage",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-251",
+   "name": "Punisher",
+   "type": "Innocent",
+   "effect": "20% chance for normal attacks to deathblow enemies from behind",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-252",
+   "name": "HP Crammer",
+   "type": "Innocent",
+   "effect": "+20% HP growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-253",
+   "name": "SP Crammer",
+   "type": "Innocent",
+   "effect": "+20% SP growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-254",
+   "name": "ATK Crammer",
+   "type": "Innocent",
+   "effect": "+20% ATK growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-255",
+   "name": "DEF Crammer",
+   "type": "Innocent",
+   "effect": "+20% DEF growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-256",
+   "name": "INT Crammer",
+   "type": "Innocent",
+   "effect": "+20% INT growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-257",
+   "name": "RES Crammer",
+   "type": "Innocent",
+   "effect": "+20% RES growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-258",
+   "name": "HIT Crammer",
+   "type": "Innocent",
+   "effect": "+20% HIT growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-259",
+   "name": "SPD Crammer",
+   "type": "Innocent",
+   "effect": "+20% SPD growth rate",
+   "learnedBy": "Unique Innocent"
+  },
+  {
+   "id": "evility-260",
+   "name": "Poison Vaccine",
+   "type": "Common",
+   "effect": "Immune to Poison",
+   "points": 1,
+   "mana": 200
+  },
+  {
+   "id": "evility-261",
+   "name": "Paralysis Vaccine",
+   "type": "Common",
+   "effect": "Immune to Paralysis",
+   "points": 1,
+   "mana": 200
+  },
+  {
+   "id": "evility-262",
+   "name": "Sleep Vaccine",
+   "type": "Common",
+   "effect": "Immune to Sleep",
+   "points": 1,
+   "mana": 200
+  },
+  {
+   "id": "evility-263",
+   "name": "Weaken Vaccine",
+   "type": "Common",
+   "effect": "Immune to Weaken",
+   "points": 1,
+   "mana": 200
+  },
+  {
+   "id": "evility-264",
+   "name": "Forget Vaccine",
+   "type": "Common",
+   "effect": "Immune to Amnesia",
+   "points": 1,
+   "mana": 200
+  },
+  {
+   "id": "evility-265",
+   "name": "Charm Vaccine",
+   "type": "Common",
+   "effect": "Immune to Charm",
+   "points": 1,
+   "mana": 200
+  },
+  {
+   "id": "evility-266",
+   "name": "Vaccine",
+   "type": "Common",
+   "effect": "-50% chance of being afflicted with ailments",
+   "points": 1,
+   "mana": 1000
+  },
+  {
+   "id": "evility-267",
+   "name": "Fire Body",
+   "type": "Common",
+   "effect": "+25% fire resistance",
+   "points": 1,
+   "mana": 2000
+  },
+  {
+   "id": "evility-268",
+   "name": "Windy Body",
+   "type": "Common",
+   "effect": "+25% wind resistance",
+   "points": 1,
+   "mana": 2000
+  },
+  {
+   "id": "evility-269",
+   "name": "Cool Body",
+   "type": "Common",
+   "effect": "+25% water resistance",
+   "points": 1,
+   "mana": 2000
+  },
+  {
+   "id": "evility-270",
+   "name": "Kill with Fire",
+   "type": "Common",
+   "effect": "-15% fire resistance for other units on the map",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-271",
+   "name": "Kill with Wind",
+   "type": "Common",
+   "effect": "-15% wind resistance for other units on the map",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-272",
+   "name": "Kill with Water",
+   "type": "Common",
+   "effect": "Everyone else on the map loses 15% water resistance",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-273",
+   "name": "Fire Management",
+   "type": "Common",
+   "effect": "Nullifies fire damage",
+   "points": 6,
+   "mana": 10000
+  },
+  {
+   "id": "evility-274",
+   "name": "Wind Management",
+   "type": "Common",
+   "effect": "Nullifies wind damage",
+   "points": 6,
+   "mana": 10000
+  },
+  {
+   "id": "evility-275",
+   "name": "Water Management",
+   "type": "Common",
+   "effect": "Nullifies water damage",
+   "points": 6,
+   "mana": 10000
+  },
+  {
+   "id": "evility-276",
+   "name": "Fire Blessing",
+   "type": "Common",
+   "effect": "+10% fire element damage",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-277",
+   "name": "Flame Blessing",
+   "type": "Common",
+   "effect": "+20% fire element damage",
+   "points": 2,
+   "mana": 10000
+  },
+  {
+   "id": "evility-278",
+   "name": "Lava Blessing",
+   "type": "Common",
+   "effect": "+30% fire element damage",
+   "points": 3,
+   "mana": 20000
+  },
+  {
+   "id": "evility-279",
+   "name": "Scorching Blessing",
+   "type": "Common",
+   "effect": "+40% fire element damage",
+   "points": 4,
+   "mana": 50000
+  },
+  {
+   "id": "evility-280",
+   "name": "Cold Blessing",
+   "type": "Common",
+   "effect": "+10% water element damage",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-281",
+   "name": "Snow Blessing",
+   "type": "Common",
+   "effect": "+20% water element damage",
+   "points": 2,
+   "mana": 10000
+  },
+  {
+   "id": "evility-282",
+   "name": "Blizzard Blessing",
+   "type": "Common",
+   "effect": "+30% water element damage",
+   "points": 3,
+   "mana": 20000
+  },
+  {
+   "id": "evility-283",
+   "name": "Icic-Hell Blessing",
+   "type": "Common",
+   "effect": "+40% water element damage",
+   "points": 4,
+   "mana": 50000
+  },
+  {
+   "id": "evility-284",
+   "name": "Wind Blessing",
+   "type": "Common",
+   "effect": "+10% wind element damage",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-285",
+   "name": "Gale Blessing",
+   "type": "Common",
+   "effect": "+20% wind element damage",
+   "points": 2,
+   "mana": 10000
+  },
+  {
+   "id": "evility-286",
+   "name": "Storm Blessing",
+   "type": "Common",
+   "effect": "+30% wind element damage",
+   "points": 3,
+   "mana": 20000
+  },
+  {
+   "id": "evility-287",
+   "name": "Hurricane Blessing",
+   "type": "Common",
+   "effect": "+40% wind element damage",
+   "points": 4,
+   "mana": 50000
+  },
+  {
+   "id": "evility-288",
+   "name": "Star Blessing",
+   "type": "Common",
+   "effect": "+10% star element damage",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-289",
+   "name": "Meteor Blessing",
+   "type": "Common",
+   "effect": "+20% star element damage",
+   "points": 2,
+   "mana": 10000
+  },
+  {
+   "id": "evility-290",
+   "name": "Comet Blessing",
+   "type": "Common",
+   "effect": "+30% star element damage",
+   "points": 3,
+   "mana": 20000
+  },
+  {
+   "id": "evility-291",
+   "name": "Stellar Blessing",
+   "type": "Common",
+   "effect": "+40% star element damage",
+   "points": 4,
+   "mana": 50000
+  },
+  {
+   "id": "evility-292",
+   "name": "Power Shot",
+   "type": "Common",
+   "effect": "+10% attack power on normal attacks",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-293",
+   "name": "Piercing Shot",
+   "type": "Common",
+   "effect": "Normal attacks hit everything on the way to the target",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-294",
+   "name": "Mana Scarcity",
+   "type": "Common",
+   "effect": "Less Mana earned, more attack",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-295",
+   "name": "Opportunist",
+   "type": "Common",
+   "effect": "+20% damage on turns divisible by 2",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-296",
+   "name": "Power Booster",
+   "type": "Common",
+   "effect": "+15% Unique Skill damage",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-297",
+   "name": "Magic Booster",
+   "type": "Common",
+   "effect": "+15% spell damage",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-298",
+   "name": "Ambush",
+   "type": "Common",
+   "effect": "+20% attack power on the turn dispatched",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-299",
+   "name": "No Critical",
+   "type": "Common",
+   "effect": "+10% attack power, but no critical hits",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-300",
+   "name": "Gambler",
+   "type": "Common",
+   "effect": "+100% critical damage, but 50% chance of 0 damage",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-301",
+   "name": "Bad Trip",
+   "type": "Common",
+   "effect": "10% chance to inflict Poison, Sleep and Paralysis on normal attacks",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-302",
+   "name": "Unstable Power",
+   "type": "Common",
+   "effect": "+50% stats, then -20% stats every turn",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-303",
+   "name": "Convert Force",
+   "type": "Common",
+   "effect": "All elemental resistances to -50%, +25% stats",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-304",
+   "name": "Power of Bowls",
+   "type": "Common",
+   "effect": "+5% stats per remaining Evility cost",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-305",
+   "name": "Counter Contemptor",
+   "type": "Common",
+   "effect": "Never counter-attacks, +1% stats",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-306",
+   "name": "Red Power",
+   "type": "Common",
+   "effect": "+20% stats on a red Geo Panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-307",
+   "name": "Blue Power",
+   "type": "Common",
+   "effect": "+20% stats on a blue Geo Panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-308",
+   "name": "Yellow Power",
+   "type": "Common",
+   "effect": "+20% stats on a yellow Geo Panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-309",
+   "name": "Green Power",
+   "type": "Common",
+   "effect": "+20% stats on a green Geo Panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-310",
+   "name": "Purple Power",
+   "type": "Common",
+   "effect": "+20% stats on a purple Geo Panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-311",
+   "name": "Aqua Power",
+   "type": "Common",
+   "effect": "+20% stats on an aqua Geo Panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-312",
+   "name": "Taste of Victory",
+   "type": "Common",
+   "effect": "+1% stats per prior clear of the current stage, max 100%",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-313",
+   "name": "Magic Bias",
+   "type": "Common",
+   "effect": "-50% Max HP, +100% Max SP",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-314",
+   "name": "Revitalizing Power",
+   "type": "Common",
+   "effect": "+25% effect from healing Specials on self",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-315",
+   "name": "Improved Recovery",
+   "type": "Common",
+   "effect": "+50% effect from healing Specials on self",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-316",
+   "name": "Medical Expertise",
+   "type": "Common",
+   "effect": "+100% effect from healing Specials on self",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-317",
+   "name": "Treatment Testing",
+   "type": "Common",
+   "effect": "+200% effect from healing Specials on self",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-318",
+   "name": "Too Flat to Hit",
+   "type": "Common",
+   "effect": "+10% evasion if the unit is a flat-chested female",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-319",
+   "name": "Eagle Eye",
+   "type": "Common",
+   "effect": "+10% accuracy",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-320",
+   "name": "Safety",
+   "type": "Common",
+   "effect": "Attacks received are never critical",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-321",
+   "name": "Enemy Lure",
+   "type": "Common",
+   "effect": "Enemies are more likely to target this unit",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-322",
+   "name": "Assassin's Soul",
+   "type": "Common",
+   "effect": "Ignores the target's evasion Evilities",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-323",
+   "name": "Handicap",
+   "type": "Common",
+   "effect": "Lower-level targets survive with 1 HP",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-324",
+   "name": "Magical Mini Craft",
+   "type": "Common",
+   "effect": "Slightly lower stats, but it flies",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-325",
+   "name": "Normal Soul",
+   "type": "Common",
+   "effect": "All elemental and weapon resistances become NaN",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-326",
+   "name": "Geo Heal",
+   "type": "Common",
+   "effect": "Reverses damage from Geo Effects and Geo Chains",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-327",
+   "name": "Stalker Style",
+   "type": "Common",
+   "effect": "Lucky Board movement becomes 1",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-328",
+   "name": "Auto Recovery",
+   "type": "Common",
+   "effect": "5% HP back every turn",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-329",
+   "name": "Gourmet",
+   "type": "Common",
+   "effect": "+100% effect from recovery items used on this unit",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-330",
+   "name": "Hidden Blessing",
+   "type": "Common",
+   "effect": "Recover 10% HP when attacked from behind",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-331",
+   "name": "Treasure Hunter",
+   "type": "Common",
+   "effect": "Can move again after breaking a treasure chest",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-332",
+   "name": "Bonus Boost",
+   "type": "Common",
+   "effect": "+10% Bonus Gauge gain",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-333",
+   "name": "Image Change",
+   "type": "Common",
+   "effect": "Swaps HP with SP and ATK with INT",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-334",
+   "name": "Seal of Betrayal",
+   "type": "Common",
+   "effect": "Deathblows ally units",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-335",
+   "name": "Counter Knowledge",
+   "type": "Common",
+   "effect": "+1 counterattack",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-336",
+   "name": "Tough Guy",
+   "type": "Common",
+   "effect": "+10% HP growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-337",
+   "name": "Extreme Tough Guy",
+   "type": "Common",
+   "effect": "+20% HP growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-338",
+   "name": "Intense Tough Guy",
+   "type": "Common",
+   "effect": "+40% HP growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-339",
+   "name": "Super Tough Guy",
+   "type": "Common",
+   "effect": "+80% HP growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-340",
+   "name": "Ultimate Tough Guy",
+   "type": "Common",
+   "effect": "+100% HP growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-341",
+   "name": "Hyper Guy",
+   "type": "Common",
+   "effect": "+10% SP growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-342",
+   "name": "Extreme Hyper Guy",
+   "type": "Common",
+   "effect": "+20% SP growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-343",
+   "name": "Intense Hyper Guy",
+   "type": "Common",
+   "effect": "+40% SP growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-344",
+   "name": "Super Hyper Guy",
+   "type": "Common",
+   "effect": "+80% SP growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-345",
+   "name": "Ultimate Hyper Guy",
+   "type": "Common",
+   "effect": "+100% SP growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-346",
+   "name": "Mean Guy",
+   "type": "Common",
+   "effect": "+10% ATK growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-347",
+   "name": "Extreme Mean Guy",
+   "type": "Common",
+   "effect": "+20% ATK growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-348",
+   "name": "Intense Mean Guy",
+   "type": "Common",
+   "effect": "+40% ATK growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-349",
+   "name": "Super Mean Guy",
+   "type": "Common",
+   "effect": "+80% ATK growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-350",
+   "name": "Ultimate Mean Guy",
+   "type": "Common",
+   "effect": "+100% ATK growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-351",
+   "name": "Dense Guy",
+   "type": "Common",
+   "effect": "+10% DEF growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-352",
+   "name": "Extreme Dense Guy",
+   "type": "Common",
+   "effect": "+20% DEF growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-353",
+   "name": "Intense Dense Guy",
+   "type": "Common",
+   "effect": "+40% DEF growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-354",
+   "name": "Super Dense Guy",
+   "type": "Common",
+   "effect": "+80% DEF growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-355",
+   "name": "Ultimate Dense Guy",
+   "type": "Common",
+   "effect": "+100% DEF growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-356",
+   "name": "Smart Guy",
+   "type": "Common",
+   "effect": "+10% INT growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-357",
+   "name": "Extreme Smart Guy",
+   "type": "Common",
+   "effect": "+20% INT growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-358",
+   "name": "Intense Smart Guy",
+   "type": "Common",
+   "effect": "+40% INT growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-359",
+   "name": "Super Smart Guy",
+   "type": "Common",
+   "effect": "+80% INT growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-360",
+   "name": "Ultimate Smart Guy",
+   "type": "Common",
+   "effect": "+100% INT growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-361",
+   "name": "Wise Guy",
+   "type": "Common",
+   "effect": "+10% RES growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-362",
+   "name": "Extreme Wise Guy",
+   "type": "Common",
+   "effect": "+20% RES growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-363",
+   "name": "Intense Wise Guy",
+   "type": "Common",
+   "effect": "+40% RES growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-364",
+   "name": "Super Wise Guy",
+   "type": "Common",
+   "effect": "+80% RES growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-365",
+   "name": "Ultimate Wise Guy",
+   "type": "Common",
+   "effect": "+100% RES growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-366",
+   "name": "Agile Guy",
+   "type": "Common",
+   "effect": "+10% HIT growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-367",
+   "name": "Extreme Agile Guy",
+   "type": "Common",
+   "effect": "+20% HIT growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-368",
+   "name": "Intense Agile Guy",
+   "type": "Common",
+   "effect": "+40% HIT growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-369",
+   "name": "Super Agile Guy",
+   "type": "Common",
+   "effect": "+80% HIT growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-370",
+   "name": "Ultimate Agile Guy",
+   "type": "Common",
+   "effect": "+100% HIT growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-371",
+   "name": "Fast Guy",
+   "type": "Common",
+   "effect": "+10% SPD growth rate",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-372",
+   "name": "Extreme Fast Guy",
+   "type": "Common",
+   "effect": "+20% SPD growth rate",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-373",
+   "name": "Intense Fast Guy",
+   "type": "Common",
+   "effect": "+40% SPD growth rate",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-374",
+   "name": "Super Fast Guy",
+   "type": "Common",
+   "effect": "+80% SPD growth rate",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-375",
+   "name": "Ultimate Fast Guy",
+   "type": "Common",
+   "effect": "+100% SPD growth rate",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-376",
+   "name": "Study Lover",
+   "type": "Common",
+   "effect": "+10% EXP",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-377",
+   "name": "Study Whiz",
+   "type": "Common",
+   "effect": "+20% EXP",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-378",
+   "name": "Study Nerd",
+   "type": "Common",
+   "effect": "+40% EXP",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-379",
+   "name": "Study Maniac",
+   "type": "Common",
+   "effect": "+80% EXP",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-380",
+   "name": "Genius Studier",
+   "type": "Common",
+   "effect": "+100% EXP",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-381",
+   "name": "Overlord Training",
+   "type": "Common",
+   "effect": "-50% stats, +50% EXP",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-382",
+   "name": "Precocious Secret",
+   "type": "Common",
+   "effect": "+20% EXP below Lv 1,000",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-383",
+   "name": "Mana Lover",
+   "type": "Common",
+   "effect": "+50% Mana gain",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-384",
+   "name": "Mana Maniac",
+   "type": "Common",
+   "effect": "+100% Mana gain",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-385",
+   "name": "Mana Collector",
+   "type": "Common",
+   "effect": "+200% Mana gain",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-386",
+   "name": "Pro Mana Collector",
+   "type": "Common",
+   "effect": "+300% Mana gain",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-387",
+   "name": "Mana Master",
+   "type": "Common",
+   "effect": "+500% Mana gain",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-388",
+   "name": "Workshop Intern",
+   "type": "Common",
+   "effect": "+10% Class Proficiency gain",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-389",
+   "name": "Career Trainee",
+   "type": "Common",
+   "effect": "+20% Class Proficiency gain",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-390",
+   "name": "Class Changer",
+   "type": "Common",
+   "effect": "+40% Class Proficiency gain",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-391",
+   "name": "Pro Class Changer",
+   "type": "Common",
+   "effect": "+80% Class Proficiency gain",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-392",
+   "name": "Career Master",
+   "type": "Common",
+   "effect": "+100% Class Proficiency gain",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-393",
+   "name": "Fist Tutor",
+   "type": "Common",
+   "effect": "Fist Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-394",
+   "name": "Fist Coach",
+   "type": "Common",
+   "effect": "Fist Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-395",
+   "name": "Fist Master",
+   "type": "Common",
+   "effect": "Fist Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-396",
+   "name": "Fist Guru",
+   "type": "Common",
+   "effect": "Fist Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-397",
+   "name": "Sword Tutor",
+   "type": "Common",
+   "effect": "Sword Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-398",
+   "name": "Sword Coach",
+   "type": "Common",
+   "effect": "Sword Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-399",
+   "name": "Sword Master",
+   "type": "Common",
+   "effect": "Sword Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-400",
+   "name": "Sword Guru",
+   "type": "Common",
+   "effect": "Sword Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-401",
+   "name": "Spear Tutor",
+   "type": "Common",
+   "effect": "Spear Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-402",
+   "name": "Spear Coach",
+   "type": "Common",
+   "effect": "Spear Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-403",
+   "name": "Spear Master",
+   "type": "Common",
+   "effect": "Spear Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-404",
+   "name": "Spear Guru",
+   "type": "Common",
+   "effect": "Spear Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-405",
+   "name": "Bow Tutor",
+   "type": "Common",
+   "effect": "Bow Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-406",
+   "name": "Bow Coach",
+   "type": "Common",
+   "effect": "Bow Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-407",
+   "name": "Bow Master",
+   "type": "Common",
+   "effect": "Bow Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-408",
+   "name": "Bow Guru",
+   "type": "Common",
+   "effect": "Bow Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-409",
+   "name": "Gun Tutor",
+   "type": "Common",
+   "effect": "Gun Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-410",
+   "name": "Gun Coach",
+   "type": "Common",
+   "effect": "Gun Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-411",
+   "name": "Gun Master",
+   "type": "Common",
+   "effect": "Gun Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-412",
+   "name": "Gun Guru",
+   "type": "Common",
+   "effect": "Gun Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-413",
+   "name": "Staff Tutor",
+   "type": "Common",
+   "effect": "Staff Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-414",
+   "name": "Staff Coach",
+   "type": "Common",
+   "effect": "Staff Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-415",
+   "name": "Staff Master",
+   "type": "Common",
+   "effect": "Staff Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-416",
+   "name": "Staff Guru",
+   "type": "Common",
+   "effect": "Staff Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-417",
+   "name": "Axe Tutor",
+   "type": "Common",
+   "effect": "Axe Weapon Mastery grade becomes C",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-418",
+   "name": "Axe Coach",
+   "type": "Common",
+   "effect": "Axe Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-419",
+   "name": "Axe Master",
+   "type": "Common",
+   "effect": "Axe Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-420",
+   "name": "Axe Guru",
+   "type": "Common",
+   "effect": "Axe Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-421",
+   "name": "Armor Coach",
+   "type": "Common",
+   "effect": "Armor Weapon Mastery grade becomes B",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-422",
+   "name": "Armor Master",
+   "type": "Common",
+   "effect": "Armor Weapon Mastery grade becomes A",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-423",
+   "name": "Armor Guru",
+   "type": "Common",
+   "effect": "Armor Weapon Mastery grade becomes S",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-424",
+   "name": "Archeologist",
+   "type": "Common",
+   "effect": "Rare items are easier to find when researching Item Worlds",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-425",
+   "name": "Invader",
+   "type": "Common",
+   "effect": "+50% stats when researching Item Worlds",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-426",
+   "name": "Number Padding",
+   "type": "Common",
+   "effect": "Defeating a quest target counts 1 extra",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-427",
+   "name": "Gender Bender",
+   "type": "Common",
+   "effect": "Counts as the other gender",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-428",
+   "name": "Super Jump",
+   "type": "Common",
+   "effect": "Higher jump when controlling this unit in the Base",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-429",
+   "name": "Board Killer",
+   "type": "Common",
+   "effect": "+50% attack power against Lucky Boards",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-430",
+   "name": "Gum Eater",
+   "type": "Common",
+   "effect": "+10000% Mint Gum recovery; it won't turn into ABC Gum",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-431",
+   "name": "Damage Reward",
+   "type": "Common",
+   "effect": "Earns HL from damage dealt",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-432",
+   "name": "Life Insurance",
+   "type": "Common",
+   "effect": "Gain HL when defeated",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-433",
+   "name": "Alter Sound System",
+   "type": "Common",
+   "effect": "System sounds use this unit's voice while you control them in the Base",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-434",
+   "name": "Unity",
+   "type": "Common",
+   "effect": "Team attack rate becomes 100%",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-435",
+   "name": "Aggression",
+   "type": "Common",
+   "effect": "+75% attack power on normal attacks",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-436",
+   "name": "Warrior Killer",
+   "type": "Common",
+   "effect": "+50% damage against Warriors",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-437",
+   "name": "Martial Nemesis",
+   "type": "Common",
+   "effect": "+50% damage against Martial Artists",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-438",
+   "name": "Temple Burner",
+   "type": "Common",
+   "effect": "+50% damage against Clergies",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-439",
+   "name": "Witch Hunter",
+   "type": "Common",
+   "effect": "+50% damage against Witches",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-440",
+   "name": "Private Detective",
+   "type": "Common",
+   "effect": "+50% damage against Thieves",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-441",
+   "name": "Arch-Enemy",
+   "type": "Common",
+   "effect": "+50% damage against Archers",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-442",
+   "name": "Deputy Sheriff",
+   "type": "Common",
+   "effect": "+50% damage against Gunners",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-443",
+   "name": "Counterninja",
+   "type": "Common",
+   "effect": "+50% damage against Ninjas",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-444",
+   "name": "Knight Vanquisher",
+   "type": "Common",
+   "effect": "+50% damage against Armor Knights",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-445",
+   "name": "Samurai Subduer",
+   "type": "Common",
+   "effect": "+50% damage against Samurai",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-446",
+   "name": "Magic Sword Sealer",
+   "type": "Common",
+   "effect": "+50% damage against Magic Knights",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-447",
+   "name": "Illusion Breaker",
+   "type": "Common",
+   "effect": "+50% damage against Psychics",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-448",
+   "name": "High-Grade Oxidizer",
+   "type": "Common",
+   "effect": "+50% damage against Mecha Girls",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-449",
+   "name": "Prinny Poacher",
+   "type": "Common",
+   "effect": "+50% damage against Prinnies",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-450",
+   "name": "Sea Angel Collector",
+   "type": "Common",
+   "effect": "+50% damage against Sea Angels",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-451",
+   "name": "Exterminator",
+   "type": "Common",
+   "effect": "+50% damage against Winged Warriors",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-452",
+   "name": "Sacrament",
+   "type": "Common",
+   "effect": "+50% damage against the Undead",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-453",
+   "name": "Dragon Slayer",
+   "type": "Common",
+   "effect": "+50% damage against Dragons",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-454",
+   "name": "Womanizer",
+   "type": "Common",
+   "effect": "+50% damage against Succubi",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-455",
+   "name": "Glue Factory",
+   "type": "Common",
+   "effect": "+50% damage against Horsemen",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-456",
+   "name": "Sukiyaki Caterer",
+   "type": "Common",
+   "effect": "+50% damage against Evil Eyes",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-457",
+   "name": "Crab Hot Pot Caterer",
+   "type": "Common",
+   "effect": "+50% damage against Pincer Shells",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-458",
+   "name": "Board Freak",
+   "type": "Common",
+   "effect": "+100% bonus from defeating Lucky Boards",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-459",
+   "name": "Buxom Bulwark",
+   "type": "Common",
+   "effect": "+30% defense power if the unit is bodaciously busty",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-460",
+   "name": "Knuckle Guard",
+   "type": "Common",
+   "effect": "+20% fist resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-461",
+   "name": "Sword Guard",
+   "type": "Common",
+   "effect": "+20% sword resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-462",
+   "name": "Lance Guard",
+   "type": "Common",
+   "effect": "+20% spear resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-463",
+   "name": "Arrow Guard",
+   "type": "Common",
+   "effect": "+20% bow resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-464",
+   "name": "Rifle Guard",
+   "type": "Common",
+   "effect": "+20% gun resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-465",
+   "name": "Axe Guard",
+   "type": "Common",
+   "effect": "+20% axe resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-466",
+   "name": "Staff Guard",
+   "type": "Common",
+   "effect": "+20% staff resistance",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-467",
+   "name": "Defy the Strong",
+   "type": "Common",
+   "effect": "-10% damage from higher-level enemies",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-468",
+   "name": "Almighty Wallet",
+   "type": "Common",
+   "effect": "+1% stats per digit of HL earned on the current stage",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-469",
+   "name": "Power of (Fake) Love",
+   "type": "Common",
+   "effect": "+1% stats per adjacent unit of the opposite gender",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-470",
+   "name": "Winning is Justice",
+   "type": "Common",
+   "effect": "+1% damage per clear of the current stage, max 50%",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-471",
+   "name": "Pretty Curriculum",
+   "type": "Common",
+   "effect": "Attacks lower the target's ATK by 10% for 3 turns",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-472",
+   "name": "Disposable Income",
+   "type": "Common",
+   "effect": "+20% damage, but lose HL equal to 1% of damage dealt",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-473",
+   "name": "World is Mine",
+   "type": "Common",
+   "effect": "+30% EXP, HL and Mana gain",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-474",
+   "name": "Super Hero Soul",
+   "type": "Common",
+   "effect": "+50% damage when HP is below 10%",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-475",
+   "name": "Indomitable Spirit",
+   "type": "Common",
+   "effect": "50% chance to survive fatal damage with 1 HP",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-476",
+   "name": "God Killer",
+   "type": "Common",
+   "effect": "+50% damage against Gods",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-477",
+   "name": "Relentless Pursuit",
+   "type": "Common",
+   "effect": "+2 movement at turn start if no ally is within 1 panel",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-478",
+   "name": "Face the Formidable",
+   "type": "Common",
+   "effect": "+20% attack against bosses",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-479",
+   "name": "Sibling Love",
+   "type": "Common",
+   "effect": "+25% damage while adjacent to a sibling",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-480",
+   "name": "Infinite Reincarnation",
+   "type": "Common",
+   "effect": "+1% stats per Super Reincarnation, up to 30%",
+   "points": 2,
+   "mana": 5000
+  },
+  {
+   "id": "evility-526",
+   "name": "Infernal Corrosion",
+   "type": "Common",
+   "effect": "Attacking an enemy gives Extract equal to 0.0001% of its stats",
+   "points": 1,
+   "mana": 5000
+  },
+  {
+   "id": "evility-529",
+   "name": "Indomitable Fist",
+   "type": "Unique",
+   "effect": "Unique skill attacks are repeated once",
+   "learnedBy": "[Adell](db:characters/char-500)"
+  },
+  {
+   "id": "evility-530",
+   "name": "Bend Than Break",
+   "type": "Common",
+   "effect": "With fists, 20% chance to take 50% less damage",
+   "learnedBy": "[Adell](db:characters/char-500)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-531",
+   "name": "Hard Boiled Man",
+   "type": "Common",
+   "effect": "+20% fire damage dealt, -20% fire damage taken",
+   "learnedBy": "[Adell](db:characters/char-500)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-532",
+   "name": "Bonds of Love",
+   "type": "Common",
+   "effect": "+30% attack power with Rozalin within 3 panels",
+   "learnedBy": "[Adell](db:characters/char-500)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-533",
+   "name": "Prism Black",
+   "type": "Common",
+   "effect": "+2% damage per dispatched unit with a Prism Emblem",
+   "learnedBy": "[Adell](db:characters/char-500)",
+   "points": 2,
+   "mana": 2500
+  },
+  {
+   "id": "evility-534",
+   "name": "Non-Stop Training",
+   "type": "Common",
+   "effect": "+30% damage with unique skills",
+   "learnedBy": "[Adell](db:characters/char-500)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-535",
+   "name": "Queen Glitter",
+   "type": "Unique",
+   "effect": "+20% attack power for male allies on the map",
+   "learnedBy": "[Rozalin](db:characters/char-510)"
+  },
+  {
+   "id": "evility-536",
+   "name": "Queen Orders",
+   "type": "Common",
+   "effect": "+1 spell range for units in the assigned squad, max 3",
+   "learnedBy": "[Rozalin](db:characters/char-510)",
+   "points": 4,
+   "mana": 100
+  },
+  {
+   "id": "evility-537",
+   "name": "Love",
+   "type": "Common",
+   "effect": "With Adell within 3 panels, both recover 5% HP & SP at turn end",
+   "learnedBy": "[Rozalin](db:characters/char-510)",
+   "points": 2,
+   "mana": 250
+  },
+  {
+   "id": "evility-538",
+   "name": "Frigid Rose",
+   "type": "Common",
+   "effect": "+20% water damage dealt, -20% water damage taken",
+   "learnedBy": "[Rozalin](db:characters/char-510)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-539",
+   "name": "Hidden Cruelty",
+   "type": "Common",
+   "effect": "While under half HP, enemies lose elemental resistance",
+   "learnedBy": "[Rozalin](db:characters/char-510)",
+   "points": 5,
+   "mana": 2500
+  },
+  {
+   "id": "evility-540",
+   "name": "Four-Leaf Emblem",
+   "type": "Common",
+   "effect": "+30% damage with spells",
+   "learnedBy": "[Rozalin](db:characters/char-510)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-541",
+   "name": "Overlord's Dignity",
+   "type": "Unique",
+   "effect": "+20% damage when attacking",
+   "learnedBy": "[Girl Laharl](db:characters/char-520)"
+  },
+  {
+   "id": "evility-542",
+   "name": "Dead Sexy",
+   "type": "Common",
+   "effect": "+30% damage against male units",
+   "learnedBy": "[Girl Laharl](db:characters/char-520)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-543",
+   "name": "Bodyguards",
+   "type": "Common",
+   "effect": "Male squadmates hit harder",
+   "learnedBy": "[Girl Laharl](db:characters/char-520)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-544",
+   "name": "What's Yours is Mine",
+   "type": "Common",
+   "effect": "+400% HL gain",
+   "learnedBy": "[Girl Laharl](db:characters/char-520)",
+   "points": 5,
+   "mana": 1000
+  },
+  {
+   "id": "evility-545",
+   "name": "Kind Older Brother",
+   "type": "Common",
+   "effect": "Becomes an Older Brother; +68% defense power per Little Sister on the map",
+   "learnedBy": "[Girl Laharl](db:characters/char-520)",
+   "points": 1,
+   "mana": 2500
+  },
+  {
+   "id": "evility-546",
+   "name": "Listen To My Song!",
+   "type": "Common",
+   "effect": "Male allies hit harder after each attack, up to 50%",
+   "learnedBy": "[Girl Laharl](db:characters/char-520)",
+   "points": 6,
+   "mana": 5000
+  },
+  {
+   "id": "evility-547",
+   "name": "MC Cheats",
+   "type": "Unique",
+   "effect": "+50% attack power against an Overlord or God",
+   "learnedBy": "[Asagi](db:characters/char-530)"
+  },
+  {
+   "id": "evility-548",
+   "name": "Bullet Set",
+   "type": "Common",
+   "effect": "One extra normal attack with a gun",
+   "learnedBy": "[Asagi](db:characters/char-530)",
+   "points": 5,
+   "mana": 100
+  },
+  {
+   "id": "evility-549",
+   "name": "SR Volunteer",
+   "type": "Common",
+   "effect": "+2% EXP, Mana and HL gain per reincarnation, max 100%",
+   "learnedBy": "[Asagi](db:characters/char-530)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-550",
+   "name": "Close-Up Shot",
+   "type": "Common",
+   "effect": "+50% damage to adjacent units with a gun",
+   "learnedBy": "[Asagi](db:characters/char-530)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-551",
+   "name": "Sky High",
+   "type": "Common",
+   "effect": "Movement type becomes Flying",
+   "learnedBy": "[Asagi](db:characters/char-530)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-552",
+   "name": "Never Give Up",
+   "type": "Common",
+   "effect": "Attacks once more during a Combo, up to 3 times per turn",
+   "learnedBy": "[Asagi](db:characters/char-530)",
+   "points": 12,
+   "mana": 5000
+  },
+  {
+   "id": "evility-553",
+   "name": "Evil Academy Honors",
+   "type": "Unique",
+   "effect": "+5% attack power and +25% EXP per enemy on the map",
+   "learnedBy": "[Mao](db:characters/char-540)"
+  },
+  {
+   "id": "evility-554",
+   "name": "Star Gazer",
+   "type": "Common",
+   "effect": "+20% Star damage dealt, -20% Star damage taken",
+   "learnedBy": "[Mao](db:characters/char-540)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-555",
+   "name": "Weakness Analyzer",
+   "type": "Common",
+   "effect": "+20% critical chance with Glasses",
+   "learnedBy": "[Mao](db:characters/char-540)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-556",
+   "name": "D.I. Overclock",
+   "type": "Common",
+   "effect": "+50% attack while auto-battling",
+   "learnedBy": "[Mao](db:characters/char-540)",
+   "points": 5,
+   "mana": 1000
+  },
+  {
+   "id": "evility-557",
+   "name": "Item Overupgrade",
+   "type": "Common",
+   "effect": "+200% item enhancement rate when this unit beats an Item World boss",
+   "learnedBy": "[Mao](db:characters/char-540)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-558",
+   "name": "Elemental Removal",
+   "type": "Common",
+   "effect": "Removes elemental properties from this unit's attacks",
+   "learnedBy": "[Mao](db:characters/char-540)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-559",
+   "name": "Love Thy Heart",
+   "type": "Unique",
+   "effect": "+50% damage against higher-level enemies",
+   "learnedBy": "[Raspberyl](db:characters/char-550)"
+  },
+  {
+   "id": "evility-560",
+   "name": "Super! Law by Range",
+   "type": "Common",
+   "effect": "+3 magic range, but +100% SP cost",
+   "learnedBy": "[Raspberyl](db:characters/char-550)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-561",
+   "name": "Best Buds Bond",
+   "type": "Common",
+   "effect": "+30% attack power when another Best Buds Bond ally joins a team attack",
+   "learnedBy": "[Raspberyl](db:characters/char-550)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-562",
+   "name": "Innocent Educator",
+   "type": "Common",
+   "effect": "As Innocent Farm Squad leader, +3% Innocent Growth Rate",
+   "learnedBy": "[Raspberyl](db:characters/char-550)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-563",
+   "name": "Finish Line Lover",
+   "type": "Common",
+   "effect": "Reaching the Goal Gate raises Item Level by 1 more",
+   "learnedBy": "[Raspberyl](db:characters/char-550)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-564",
+   "name": "Field Trip Escort",
+   "type": "Common",
+   "effect": "As Item Adventure Squad leader, +20% enemy defeat bonus",
+   "learnedBy": "[Raspberyl](db:characters/char-550)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-565",
+   "name": "Absorption",
+   "type": "Unique",
+   "effect": "Absorbs 20% of a defeated unit's stats until the battle ends",
+   "learnedBy": "[Valvatorez](db:characters/char-560)"
+  },
+  {
+   "id": "evility-566",
+   "name": "Prinny Instructor",
+   "type": "Common",
+   "effect": "+100% EXP, Mana and Class Proficiency for Prinnies in the assigned squad",
+   "learnedBy": "[Valvatorez](db:characters/char-560)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-567",
+   "name": "Sardine Supremacy",
+   "type": "Common",
+   "effect": "Fresh Sardine: recover 100% HP & SP and +50% ATK for 3 turns",
+   "learnedBy": "[Valvatorez](db:characters/char-560)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-568",
+   "name": "Body by Sardines",
+   "type": "Common",
+   "effect": "-20% all stats, +30% attack and defense power",
+   "learnedBy": "[Valvatorez](db:characters/char-560)",
+   "points": 1,
+   "mana": 1000
+  },
+  {
+   "id": "evility-569",
+   "name": "Sardine Extract",
+   "type": "Common",
+   "effect": "As Juice Bar Squad leader, +184% stat gain from Extracts",
+   "learnedBy": "[Valvatorez](db:characters/char-560)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-570",
+   "name": "Sliver of Tyranny",
+   "type": "Common",
+   "effect": "+30% skill power, but +100% SP cost",
+   "learnedBy": "[Valvatorez](db:characters/char-560)",
+   "points": 3,
+   "mana": 5000
+  },
+  {
+   "id": "evility-571",
+   "name": "Idol Assist",
+   "type": "Unique",
+   "effect": "+10% stats to all allies on the map",
+   "learnedBy": "[Pleinair](db:characters/char-570)"
+  },
+  {
+   "id": "evility-572",
+   "name": "Voracious Spirit",
+   "type": "Common",
+   "effect": "+25% Mana and EXP earned by allies on the map",
+   "learnedBy": "[Pleinair](db:characters/char-570)",
+   "points": 5,
+   "mana": 100
+  },
+  {
+   "id": "evility-573",
+   "name": "Acceleration Mascot",
+   "type": "Common",
+   "effect": "+2 movement for allies on the map",
+   "learnedBy": "[Pleinair](db:characters/char-570)",
+   "points": 5,
+   "mana": 250
+  },
+  {
+   "id": "evility-574",
+   "name": "Usagi Guard",
+   "type": "Common",
+   "effect": "Damage taken is cut by 25% of damage allies on the map take, max 50%",
+   "learnedBy": "[Pleinair](db:characters/char-570)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-575",
+   "name": "Total Worship Aura",
+   "type": "Common",
+   "effect": "Allies on the map take -5% less element damage",
+   "learnedBy": "[Pleinair](db:characters/char-570)",
+   "points": 4,
+   "mana": 2500
+  },
+  {
+   "id": "evility-576",
+   "name": "Man-Eating Bunny",
+   "type": "Common",
+   "effect": "Attacking enemies gives a little Karma",
+   "learnedBy": "[Pleinair](db:characters/char-570)",
+   "points": 5,
+   "mana": 5000
+  },
+  {
+   "id": "evility-577",
+   "name": "Dream Girl",
+   "type": "Unique",
+   "effect": "+10% ATK during Specials, -20% damage taken from Specials",
+   "learnedBy": "[Fuka](db:characters/char-580)"
+  },
+  {
+   "id": "evility-578",
+   "name": "Prinny Hat",
+   "type": "Common",
+   "effect": "Treated as a Prinny; doesn't explode when thrown",
+   "learnedBy": "[Fuka](db:characters/char-580)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-579",
+   "name": "Powered By Sweets",
+   "type": "Common",
+   "effect": "+30% stats for 3 turns after using a sweets-type item",
+   "learnedBy": "[Fuka](db:characters/char-580)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-580",
+   "name": "Me, a Big Sis!?",
+   "type": "Common",
+   "effect": "Becomes an Older Sister; -76% damage taken with a Little Sister on the map",
+   "learnedBy": "[Fuka](db:characters/char-580)",
+   "points": 2,
+   "mana": 1000
+  },
+  {
+   "id": "evility-581",
+   "name": "Pretty Phantom Thief",
+   "type": "Common",
+   "effect": "+100% steal chance (doubled)",
+   "learnedBy": "[Fuka](db:characters/char-580)",
+   "points": 2,
+   "mana": 2500
+  },
+  {
+   "id": "evility-582",
+   "name": "First Impression",
+   "type": "Common",
+   "effect": "Nullifies the first hit taken in a stage",
+   "learnedBy": "[Fuka](db:characters/char-580)",
+   "points": 4,
+   "mana": 5000
+  },
+  {
+   "id": "evility-583",
+   "name": "Final Boss Setting",
+   "type": "Unique",
+   "effect": "+2% attack power from allies within 2 panels",
+   "learnedBy": "[Desco](db:characters/char-590)"
+  },
+  {
+   "id": "evility-584",
+   "name": "High-Spec Little Sis",
+   "type": "Common",
+   "effect": "+10% all stats as a Little Sister with an Older Sister or Brother on the map",
+   "learnedBy": "[Desco](db:characters/char-590)",
+   "points": 1,
+   "mana": 100
+  },
+  {
+   "id": "evility-585",
+   "name": "No Escape",
+   "type": "Common",
+   "effect": "Adjacent enemies' movement becomes 1",
+   "learnedBy": "[Desco](db:characters/char-590)",
+   "points": 5,
+   "mana": 250
+  },
+  {
+   "id": "evility-586",
+   "name": "Cute Little Sis",
+   "type": "Common",
+   "effect": "Becomes a Little Sister; -69% damage taken per Older Sister or Brother on map",
+   "learnedBy": "[Desco](db:characters/char-590)",
+   "points": 1,
+   "mana": 1000
+  },
+  {
+   "id": "evility-587",
+   "name": "Fearsome Onesome",
+   "type": "Common",
+   "effect": "Enemies within 5: -4% attack power and weapon res, more when closer, max 20%",
+   "learnedBy": "[Desco](db:characters/char-590)",
+   "points": 8,
+   "mana": 2500
+  },
+  {
+   "id": "evility-588",
+   "name": "Ultimate Final Boss",
+   "type": "Common",
+   "effect": "Must deploy solo; +100% all stats, attack and defense power",
+   "learnedBy": "[Desco](db:characters/char-590)",
+   "points": 14,
+   "mana": 5000
+  },
+  {
+   "id": "evility-589",
+   "name": "War Demon EX",
+   "type": "Unique",
+   "effect": "+2% stats, attack and defense power per attack dealt or taken, max 100%",
+   "learnedBy": "[Killia](db:characters/char-600)"
+  },
+  {
+   "id": "evility-590",
+   "name": "Revengeance",
+   "type": "Common",
+   "effect": "+5% Critical Rate per attack taken, max 50%",
+   "learnedBy": "[Killia](db:characters/char-600)",
+   "points": 3,
+   "mana": 100
+  },
+  {
+   "id": "evility-591",
+   "name": "Close Combatant",
+   "type": "Common",
+   "effect": "-20% damage from adjacent units",
+   "learnedBy": "[Killia](db:characters/char-600)",
+   "points": 3,
+   "mana": 250
+  },
+  {
+   "id": "evility-592",
+   "name": "Flowerful Memories",
+   "type": "Common",
+   "effect": "+20% Wind damage dealt, -20% Wind damage taken",
+   "learnedBy": "[Killia](db:characters/char-600)",
+   "points": 3,
+   "mana": 1000
+  },
+  {
+   "id": "evility-593",
+   "name": "Therapeutic Violence",
+   "type": "Common",
+   "effect": "Each attack recovers 1% HP & SP, plus 4% more on a critical",
+   "learnedBy": "[Killia](db:characters/char-600)",
+   "points": 3,
+   "mana": 2500
+  },
+  {
+   "id": "evility-594",
+   "name": "Powerful Bonds",
+   "type": "Common",
+   "effect": "In team attacks, +25% Critical Damage per ally joining",
+   "learnedBy": "[Killia](db:characters/char-600)",
+   "points": 6,
+   "mana": 5000
+  },
+  {
+   "id": "evility-595",
+   "name": "Anti-Bully Aura",
+   "type": "Unique",
+   "effect": "Self and adjacent allies take 1% less damage per adjacent ally",
+   "learnedBy": "[Usalia](db:characters/char-610)"
+  },
+  {
+   "id": "evility-596",
+   "name": "I Love Curry",
+   "type": "Common",
+   "effect": "+30% ATK for 3 turns after using Curry",
+   "learnedBy": "[Usalia](db:characters/char-610)",
+   "points": 2,
+   "mana": 100
+  },
+  {
+   "id": "evility-597",
+   "name": "Star Body",
+   "type": "Common",
+   "effect": "+25% Star resistance",
+   "learnedBy": "[Usalia](db:characters/char-610)",
+   "points": 1,
+   "mana": 250
+  },
+  {
+   "id": "evility-598",
+   "name": "Death Resistance",
+   "type": "Common",
+   "effect": "No Deathblows happen to any unit on the map",
+   "learnedBy": "[Usalia](db:characters/char-610)",
+   "points": 4,
+   "mana": 1000
+  },
+  {
+   "id": "evility-599",
+   "name": "Bunny Ear Radar",
+   "type": "Common",
+   "effect": "50% evasion against side or rear attacks",
+   "learnedBy": "[Usalia](db:characters/char-610)",
+   "points": 5,
+   "mana": 2500
+  },
+  {
+   "id": "evility-600",
+   "name": "Precious People",
+   "type": "Common",
+   "effect": "+1% attack power per adjacent ally",
+   "learnedBy": "[Usalia](db:characters/char-610)",
+   "points": 6,
+   "mana": 5000
+  }
+ ]
+}
