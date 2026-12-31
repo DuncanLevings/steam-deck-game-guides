@@ -1,0 +1,335 @@
+{
+ "id": "boss-weapons",
+ "entries": [
+  {
+   "id": "boss-hollowslayer-greatsword",
+   "name": "Hollowslayer Greatsword",
+   "firstSeen": "10-shrine-1",
+   "kind": "Greatsword",
+   "from": "Give Ludleth the Greatwood's soul and 1,000 souls",
+   "needs": "Str 14, Dex 18",
+   "weight": 8.5,
+   "notes": "[Where it is on the route](step:10-shrine-1-trades)"
+  },
+  {
+   "id": "boss-crystal-sages-rapier",
+   "name": "Crystal Sage's Rapier",
+   "firstSeen": "13-sage",
+   "kind": "Thrusting sword",
+   "from": "Give Ludleth the Crystal Sage's soul; the trade itself is free",
+   "needs": "Str 13, Dex 18",
+   "weight": 2.5,
+   "notes": "[Where it is on the route](step:13-sage-rapier)"
+  },
+  {
+   "id": "boss-farron-greatsword",
+   "name": "Farron Greatsword",
+   "firstSeen": "21-before-catacombs",
+   "kind": "Ultra greatsword with a dagger in the left hand",
+   "from": "Give Ludleth the Abyss Watchers' soul; the trade itself is free",
+   "needs": "Str 18, Dex 20",
+   "weight": 12.5,
+   "notes": "[Where it is on the route](step:21-before-catacombs-trade)"
+  },
+  {
+   "id": "boss-greatsword-of-judgment",
+   "name": "Greatsword of Judgment",
+   "firstSeen": "29-pontiff",
+   "kind": "Greatsword",
+   "from": "Give Ludleth Pontiff Sulyvahn's soul and 3,000 souls",
+   "needs": "Str 17, Dex 15, Int 12",
+   "weight": 9,
+   "notes": "[Where it is on the route](step:29-pontiff-trade)"
+  },
+  {
+   "id": "boss-yhorms-great-machete",
+   "name": "Yhorm's Great Machete",
+   "firstSeen": "33-yhorm",
+   "kind": "Greataxe",
+   "from": "Give Ludleth Yhorm's soul; the trade itself is free",
+   "needs": "Str 38, Dex 10",
+   "weight": 19,
+   "notes": "[Where it is on the route](step:33-yhorm-trade)"
+  },
+  {
+   "id": "boss-dragonslayer-greataxe",
+   "name": "Dragonslayer Greataxe",
+   "firstSeen": "42-castle-2",
+   "kind": "Greataxe",
+   "from": "Give Ludleth the Dragonslayer Armour's soul; the trade itself is free",
+   "needs": "Str 40",
+   "weight": 20,
+   "notes": "[Where it is on the route](step:42-castle-2-trade)"
+  },
+  {
+   "id": "boss-lorians-greatsword",
+   "name": "Lorian's Greatsword",
+   "firstSeen": "45-princes",
+   "kind": "Ultra greatsword",
+   "from": "Give Ludleth the Twin Princes' soul; the trade itself is free",
+   "needs": "Str 26, Dex 10",
+   "weight": 14,
+   "notes": "[Where it is on the route](step:45-princes-trade)"
+  },
+  {
+   "id": "boss-friedes-great-scythe",
+   "name": "Friede's Great Scythe",
+   "firstSeen": "54-friede",
+   "kind": "Paired scythes",
+   "from": "Give Ludleth Sister Friede's soul and 10,000 souls",
+   "needs": "Str 12, Dex 16, Int 12, Fth 11",
+   "weight": 13,
+   "notes": "[Where it is on the route](step:54-friede-trade)"
+  },
+  {
+   "id": "boss-gaels-greatsword",
+   "name": "Gael's Greatsword",
+   "firstSeen": "62-gael",
+   "kind": "Greatsword",
+   "from": "Give Ludleth Gael's soul and 20,000 souls",
+   "needs": "Str 19, Dex 13",
+   "weight": 9,
+   "notes": "[Where it is on the route](step:62-gael-trade)"
+  },
+  {
+   "id": "boss-demons-greataxe",
+   "name": "Demon's Greataxe",
+   "firstSeen": "67-before-kiln",
+   "kind": "Greataxe",
+   "from": "Give Ludleth the Soul of a Demon, from the fire demon in the Catacombs of Carthus; the trade itself is free",
+   "needs": "Str 28, Int 12, Fth 12",
+   "weight": 14.5,
+   "notes": "[Where it is on the route](step:67-before-kiln-trades)"
+  },
+  {
+   "id": "boss-vordts-great-hammer",
+   "name": "Vordt's Great Hammer",
+   "firstSeen": "72-r2-settlement",
+   "kind": "Great hammer",
+   "from": "Give Ludleth Vordt's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 30",
+   "weight": 17,
+   "notes": "[Where it is on the route](step:72-r2-settlement-trade)"
+  },
+  {
+   "id": "boss-arstors-spear",
+   "name": "Arstor's Spear",
+   "firstSeen": "72-r2-settlement",
+   "kind": "Spear",
+   "from": "Give Ludleth the Greatwood's soul and 1,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 11, Dex 19",
+   "weight": 6.5,
+   "notes": "[Where it is on the route](step:72-r2-settlement-trade)"
+  },
+  {
+   "id": "boss-clerics-candlestick",
+   "name": "Cleric's Candlestick",
+   "firstSeen": "74-r2-cathedral",
+   "kind": "Straight sword",
+   "from": "Give Ludleth the Deacons' soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 8, Dex 12, Fth 12",
+   "weight": 2,
+   "notes": "[Where it is on the route](step:74-r2-cathedral-trade)"
+  },
+  {
+   "id": "boss-wolf-knights-greatsword",
+   "name": "Wolf Knight's Greatsword",
+   "firstSeen": "75-r2-farron",
+   "kind": "Greatsword",
+   "from": "Give Ludleth the Abyss Watchers' soul and 10,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 24, Dex 18",
+   "weight": 11.5,
+   "notes": "[Where it is on the route](step:75-r2-farron-trade)"
+  },
+  {
+   "id": "boss-wolnirs-holy-sword",
+   "name": "Wolnir's Holy Sword",
+   "firstSeen": "77-r2-catacombs",
+   "kind": "Greatsword",
+   "from": "Give Ludleth Wolnir's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 13, Dex 13, Fth 13",
+   "weight": 7.5,
+   "notes": "[Where it is on the route](step:77-r2-catacombs-trade)"
+  },
+  {
+   "id": "boss-old-kings-great-hammer",
+   "name": "Old King's Great Hammer",
+   "firstSeen": "77-r2-catacombs",
+   "kind": "Great hammer",
+   "from": "Give Ludleth the Old Demon King's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 30, Int 10, Fth 10",
+   "weight": 18.5,
+   "notes": "[Where it is on the route](step:77-r2-catacombs-trade)"
+  },
+  {
+   "id": "boss-demons-fist",
+   "name": "Demon's Fist",
+   "firstSeen": "77-r2-catacombs",
+   "kind": "Fist weapon",
+   "from": "Give Ludleth the Soul of a Demon, from the fire demon in the Catacombs of Carthus; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 20, Dex 8, Int 9, Fth 9",
+   "weight": 5.5,
+   "notes": "[Where it is on the route](step:77-r2-catacombs-trade)"
+  },
+  {
+   "id": "boss-profaned-greatsword",
+   "name": "Profaned Greatsword",
+   "firstSeen": "78-r2-irithyll",
+   "kind": "Ultra greatsword",
+   "from": "Give Ludleth Pontiff Sulyvahn's soul and 3,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 22, Dex 10",
+   "weight": 13.5,
+   "notes": "[Where it is on the route](step:78-r2-irithyll-trade)"
+  },
+  {
+   "id": "boss-yhorms-greatshield",
+   "name": "Yhorm's Greatshield",
+   "firstSeen": "79-r2-dungeon",
+   "kind": "Greatshield",
+   "from": "Give Ludleth Yhorm's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 40",
+   "weight": 20.5,
+   "notes": "[Where it is on the route](step:79-r2-dungeon-trade)"
+  },
+  {
+   "id": "boss-darkmoon-longbow",
+   "name": "Darkmoon Longbow",
+   "firstSeen": "80-r2-anor-londo",
+   "kind": "Bow",
+   "from": "Give Ludleth Aldrich's soul and 5,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 7, Dex 16, Int 10",
+   "weight": 4.5,
+   "notes": "[Where it is on the route](step:80-r2-anor-londo-trade)"
+  },
+  {
+   "id": "boss-dancers-enchanted-swords",
+   "name": "Dancer's Enchanted Swords",
+   "firstSeen": "81-r2-castle",
+   "kind": "Paired curved swords",
+   "from": "Give Ludleth the Dancer's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 12, Dex 20, Int 9, Fth 9",
+   "weight": 8.5,
+   "notes": "[Where it is on the route](step:81-r2-castle-trade)"
+  },
+  {
+   "id": "boss-moonlight-greatsword",
+   "name": "Moonlight Greatsword",
+   "firstSeen": "81-r2-castle",
+   "kind": "Greatsword",
+   "from": "Give Ludleth Oceiros's soul and 10,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 16, Dex 11, Int 26",
+   "weight": 10.5,
+   "notes": "[Where it is on the route](step:81-r2-castle-trade)"
+  },
+  {
+   "id": "boss-gundyrs-halberd",
+   "name": "Gundyr's Halberd",
+   "firstSeen": "81-r2-castle",
+   "kind": "Halberd",
+   "from": "Give Ludleth Champion Gundyr's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 30, Dex 15",
+   "weight": 13,
+   "notes": "[Where it is on the route](step:81-r2-castle-trade)"
+  },
+  {
+   "id": "boss-dragonslayer-greatshield",
+   "name": "Dragonslayer Greatshield",
+   "firstSeen": "81-r2-castle",
+   "kind": "Greatshield",
+   "from": "Give Ludleth the Dragonslayer Armour's soul; the trade itself is free. On this route it takes a soul from the second playthrough",
+   "needs": "Str 38",
+   "weight": 26,
+   "notes": "[Where it is on the route](step:81-r2-castle-trade)"
+  },
+  {
+   "id": "boss-lothrics-holy-sword",
+   "name": "Lothric's Holy Sword",
+   "firstSeen": "82-r2-archives",
+   "kind": "Straight sword",
+   "from": "Give Ludleth the Twin Princes' soul and 5,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 10, Dex 18, Fth 14",
+   "weight": 4,
+   "notes": "[Where it is on the route](step:82-r2-archives-trade)"
+  },
+  {
+   "id": "boss-twin-princes-greatsword",
+   "name": "Twin Princes' Greatsword",
+   "firstSeen": "82-r2-archives",
+   "kind": "Greatsword",
+   "from": "Give Ludleth both Lorian's Greatsword and Lothric's Holy Sword and he joins them. On this route the second sword comes from the second playthrough",
+   "needs": "Str 22, Dex 14",
+   "weight": 9.5,
+   "notes": "[Where it is on the route](step:82-r2-archives-trade)"
+  },
+  {
+   "id": "boss-dragonslayer-swordspear",
+   "name": "Dragonslayer Swordspear",
+   "firstSeen": "82-r2-archives",
+   "kind": "Spear",
+   "from": "Give Ludleth the Nameless King's soul and 10,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 16, Dex 22, Fth 18",
+   "weight": 14.5,
+   "notes": "[Where it is on the route](step:82-r2-archives-spear)"
+  },
+  {
+   "id": "boss-rose-of-ariandel",
+   "name": "Rose of Ariandel",
+   "firstSeen": "83-r2-ariandel",
+   "kind": "Whip",
+   "from": "Give Ludleth Sister Friede's soul and 3,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 10, Dex 12, Fth 17",
+   "weight": 3.5,
+   "notes": "[Where it is on the route](step:83-r2-ariandel-trade)"
+  },
+  {
+   "id": "boss-demons-scar",
+   "name": "Demon's Scar",
+   "firstSeen": "84-r2-dreg",
+   "kind": "Curved sword",
+   "from": "Give Ludleth the Demon Prince's soul and 10,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Dex 16, Int 17, Fth 17",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:84-r2-dreg-trade)"
+  },
+  {
+   "id": "boss-frayed-blade",
+   "name": "Frayed Blade",
+   "firstSeen": "85-r2-ringed",
+   "kind": "Katana",
+   "from": "Give Ludleth Midir's soul and 5,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 11, Dex 40",
+   "weight": 8,
+   "notes": "[Where it is on the route](step:85-r2-ringed-trade)"
+  },
+  {
+   "id": "boss-repeating-crossbow",
+   "name": "Repeating Crossbow",
+   "firstSeen": "85-r2-ringed",
+   "kind": "Crossbow",
+   "from": "Give Ludleth Gael's soul and 5,000 souls. On this route it takes a soul from the second playthrough",
+   "needs": "Str 16, Dex 20",
+   "weight": 7.5,
+   "notes": "[Where it is on the route](step:85-r2-ringed-trade)"
+  },
+  {
+   "id": "boss-firelink-greatsword",
+   "name": "Firelink Greatsword",
+   "firstSeen": "92-r3-settlement",
+   "kind": "Greatsword",
+   "from": "Give Ludleth the Soul of the Lords, from the last boss, and 15,000 souls. On this route it takes the soul from the end of the second playthrough",
+   "needs": "Str 20, Dex 10, Int 10, Fth 10",
+   "weight": 9,
+   "notes": "[Where it is on the route](step:92-r3-settlement-lords)"
+  },
+  {
+   "id": "boss-storm-curved-sword",
+   "name": "Storm Curved Sword",
+   "firstSeen": "97-r3-peak",
+   "kind": "Curved sword",
+   "from": "Give Ludleth the Nameless King's soul and 5,000 souls. On this route it takes a soul from the third playthrough",
+   "needs": "Str 14, Dex 20",
+   "weight": 5,
+   "notes": "[Where it is on the route](step:97-r3-peak-trade)"
+  }
+ ]
+}

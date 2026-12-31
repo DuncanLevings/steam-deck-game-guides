@@ -1,5 +1,7 @@
 # Stages: areas, unlocks, bosses, endings, route
 
+> **Correction 2026-12-31:** the Cemetery of Ash and the dark Untended Graves share one map file. In the dark version: Life Ring+3 (behind the throne) and Ring of Steel Protection+1 (behind the tower). In the ordinary one: Speckled Stoneplate Ring+1 (crystal lizard) and Wolf Ring+2 (outside the first arena). data/rings.json is right; places below for these four are not.
+
 Edition: Dark Souls III on PC with Ashes of Ariandel and The Ringed City, unmodded. Written 2026-12-31.
 
 Marks: **DATA** = decoded game files (`source-notes/data/van/`). **W1**, **W2** = the two walkthroughs (section 1). **FX** = darksouls3.wiki.fextralife.com. **INFERRED** = my reasoning. In the area and boss tables, anything without a mark is W1, W2 and/or FX. All web pages were read through a page summariser, not as raw text, so small details (which side, which corner) need a second look when a step is written.

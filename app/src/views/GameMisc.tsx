@@ -49,12 +49,14 @@ const COMPAT_LABEL: Record<string, string> = {
 export function GameSettingsView({ m, prog }: GameViewProps) {
   const firstSetup = route.value.query.get('setup') === '1';
 
+  // Until the player has chosen, the pack's default mods are ticked in advance.
+  const activeMods = prog.modsChosen ? prog.activeMods : m.mods.filter((mod) => mod.defaultOn).map((mod) => mod.id);
   const toggleMod = (id: string) => updateProgress(m.id, (p) => ({
     ...p, modsChosen: true,
-    activeMods: p.activeMods.includes(id) ? p.activeMods.filter((x) => x !== id) : [...p.activeMods, id],
+    activeMods: activeMods.includes(id) ? activeMods.filter((x) => x !== id) : [...activeMods, id],
   }));
-  const conflicts = m.mods.filter((mod) => prog.activeMods.includes(mod.id) && mod.conflictsWith?.some((c) => prog.activeMods.includes(c)));
-  const missingReqs = m.mods.filter((mod) => prog.activeMods.includes(mod.id) && mod.requires?.some((r) => !prog.activeMods.includes(r)));
+  const conflicts = m.mods.filter((mod) => activeMods.includes(mod.id) && mod.conflictsWith?.some((c) => activeMods.includes(c)));
+  const missingReqs = m.mods.filter((mod) => activeMods.includes(mod.id) && mod.requires?.some((r) => !activeMods.includes(r)));
 
   const confirmReset = () => openSheet({
     kind: 'confirm', title: `Reset ${m.title}?`, danger: true, confirmLabel: 'Reset progress',
@@ -73,12 +75,12 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
       {m.mods.length > 0 && (
         <section>
           <h2 class="section-title">Mods</h2>
-          {firstSetup && <div class="callout callout-tip">This game supports mods. Pick the ones you're using (none = vanilla). You can change this any time; progress is kept.</div>}
+          {firstSetup && <div class="callout callout-tip">This game supports mods. Pick the ones you're using (none = vanilla). Some may be ticked already because the guide suggests them. You can change this any time; progress is kept.</div>}
           <ul class="toggle-list">
             {m.mods.map((mod) => (
               <li key={mod.id}>
                 <label class="toggle-row">
-                  <input type="checkbox" checked={prog.activeMods.includes(mod.id)} onChange={() => toggleMod(mod.id)} />
+                  <input type="checkbox" checked={activeMods.includes(mod.id)} onChange={() => toggleMod(mod.id)} />
                   <span>
                     <span class="ll-title">{mod.name}{mod.version && <span class="muted"> v{mod.version}</span>}</span>
                     {mod.summary && <span class="ll-sub">{mod.summary}</span>}
@@ -91,8 +93,8 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
           {conflicts.length > 0 && <div class="callout callout-warn">Conflicting mods active: {conflicts.map((c) => c.name).join(', ')}.</div>}
           {missingReqs.length > 0 && <div class="callout callout-warn">Missing required mods for: {missingReqs.map((c) => c.name).join(', ')}.</div>}
           {firstSetup && (
-            <button class="btn primary block" onClick={() => { updateProgress(m.id, (p) => ({ ...p, modsChosen: true })); navigate(`/g/${m.id}`, { replace: true }); }}>
-              {prog.activeMods.length ? 'Continue with these mods' : 'Continue (vanilla)'}
+            <button class="btn primary block" onClick={() => { updateProgress(m.id, (p) => ({ ...p, modsChosen: true, activeMods })); navigate(`/g/${m.id}`, { replace: true }); }}>
+              {activeMods.length ? 'Continue with these mods' : 'Continue (vanilla)'}
             </button>
           )}
         </section>

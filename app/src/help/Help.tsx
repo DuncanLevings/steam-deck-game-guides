@@ -99,7 +99,7 @@ export function HelpView() {
 
         <section>
           <h2>Mods</h2>
-          <p>For games with mods, pick your active mods in <strong>More → Game settings</strong>. Steps, handbook sections and data change to match. Your progress is kept when you switch. The <Icon name="mod" size={14} /> chip in the top bar shows how many mods are active.</p>
+          <p>For games with mods, pick your active mods in <strong>More → Game settings</strong>. The first time you open a game, the mods its guide suggests are ticked already; untick any you don't use. Steps, handbook sections and data change to match. Your progress is kept when you switch. The <Icon name="mod" size={14} /> chip in the top bar shows how many mods are active.</p>
         </section>
 
         <section>

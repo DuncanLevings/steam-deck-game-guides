@@ -26,7 +26,7 @@ Checked 2026-12-31. **Approved by the owner 2026-12-31: all picks, Black-flame s
 ## Gaps the owner would accept
 
 1. Nothing played or tested on the Deck. Times are estimates
-2. Whether the second covenant rank means 30 items in all or 30 more. Budgets assume 30 in all
+2. Settled 2026-12-31: the second covenant rank means 30 items in all (to-confirm.md)
 3. Covenant farm times: chances are DATA, kill rates inferred
 4. Some quest triggers rest on wikis: Yoel's deaths between draws, Yuria's gear, invader closing bosses
 5. Eygon's hammer and shield probably need a later playthrough

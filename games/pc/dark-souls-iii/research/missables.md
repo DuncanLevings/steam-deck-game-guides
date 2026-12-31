@@ -1,5 +1,7 @@
 # Quests, covenants, endings and missables
 
+> **Corrections 2026-12-31 (event data):** Ledo, the Seeker and the Moaning Knight stop once Halflight is dead and Midir is dead or still on his bridge.  The Titanite Slab credited to the painter comes from the Corvian settler after Friede. The Spears of the Church insignia drops from Midir, not Halflight. Alva's invasion closes with Yhorm. Creighton's graveyard invasion closes with Aldrich, not Pontiff. "My thanks!" comes from being near Tsorig when he invades, no summon needed. The Spotted Whip appears at Cornyx's cage only if Cuculus was summoned for the Old Demon King and survived.
+
 PC, both DLCs, unmodded, played offline with one autosave. Written 2026-12-31. Nothing here has been checked in play.
 
 - **DATA**: the game's own talk scripts, event scripts, item lots and shop rows, read with `source-notes/tools/find.mjs` and `quest-scripts.mjs`. Numbers in brackets are event flags or lot ids. Where an NPC stands is often named by the nearest bonfire (the flags don't name rooms).
@@ -150,7 +152,7 @@ Common rules:
 ### Ringfinger Leonhard and Rosaria
 
 1. High Wall opened, or Vordt dead: talk in Firelink. Five Cracked Red Eye Orbs. [74000850]
-2. **Hold a Pale Tongue** (one lies in the Undead Settlement) and pass the Settlement bonfire or kill Greatwood. Talk: Lift Chamber Key. [74000851]
+2. **Hold a Pale Tongue** (one lies in the Undead Settlement) and light Cliff Underside or kill Greatwood. Talk: Lift Chamber Key. [74000851]
 3. High Wall lift: kill the **Darkwraith** at the bottom. [13000380] Red Eye Orb. Talk. [74000853]
 4. **Offer Rosaria at least one tongue.** He moves to her Bed Chamber. Talk. [73500200]
 5. Reach the **Profaned Capital bonfire or kill Yhorm**. Load the Cathedral: Rosaria is dead, and the **Black Eye Orb** lies there. [lot 60920]
@@ -169,9 +171,9 @@ Common rules:
    Heal, Replenishment, Caressing Tears, Homeward, Med Heal, Tears of Denial, Force, Bountiful Light, Magic Barrier, Blessed Weapon.
 4. Eygon: Abyss Watchers dead, talk in Firelink. Sign at Dragonslayer Armour (WEB). After that boss he's dead and the Handmaid sells Morne's set. [3 and 9308]
 
-- **One dark spell bought from her** starts the other path. All five, then her begging talk [74000351]: she and Eygon move to Iudex Gundyr's arena. He's hostile: Morne's Great Hammer, Moaning Shield. She comes back afterwards.
+- **One dark spell bought from her** starts the other path; then her begging talk [74000351]: she and Eygon move to Iudex Gundyr's arena. He's hostile: Morne's Great Hammer, Moaning Shield. She comes back afterwards.
 - Handing her a dark tome without buying is safe. It lies beside her in the tower afterwards.
-- **Morne's Great Hammer and Moaning Shield** drop only from Eygon himself. On the light path his corpse gives neither (INFERRED), so plan them for a later cycle, or a kill.
+- **Morne's Great Hammer and Moaning Shield** drop only from Eygon himself. On the light path his corpse in Irina's cell holds both once the Dragonslayer Armour is dead (corrected 2026-12-31, factcheck-83-100.md).
 - If Irina dies, Eygon turns hostile.
 
 ### Orbeck of Vinheim
@@ -459,15 +461,14 @@ NPCs: Yuria, Sirris, Leonhard, Orbeck, Eygon, Anri (Elite Knight), Horace (Execu
 | Patches saving Greirat | FX: armour must not have been bought | DATA: only being told counts |
 | Creighton in Sirris's quest | Wikis: required | DATA: skippable, but lost after Hodrick |
 | Telling Anri about Horace | Wikis vary | DATA table above |
-| Sigil draws | WD: hollowing 0, 2, 6, 12, 15. FX: every two deaths | Open. Die and ask again |
+| Sigil draws | WD: hollowing 0, 2, 6, 12, 15. FX: every two deaths | DATA: 0, 2, 6, 12, then when the character counts as hollow (15 by WEB) |
 | Hodrick's sign | WD: three Lords dead | DATA: Greatwood and Aldrich dead |
-| Shackle from Hodrick | FX, SN list it; no lot found | Open |
+| Shackle from Hodrick | FX, SN list it | DATA: event 13105173, on his death, lot 4530 |
 
 ## Unknown
 
 | Item | Tried | Left |
 |---|---|---|
-| Deaths between Yoel's draws | Both wikis | The hollowing value isn't in the talk flags read |
 | Young Dragon Ring's spell count | Orbeck's talk script | The threshold variable |
 | When Yuria's gear appears in Firelink | Event flags | Seen as tied to the Soul of Cinder fight; check in play |
 | Whether Anor Londo's Leonhard fight works long after Aldrich | Events show no block | In play |
@@ -476,3 +477,6 @@ NPCs: Yuria, Sirris, Leonhard, Orbeck, Eygon, Anri (Elite Knight), Horace (Execu
 | Token hours | Data chances plus my lap estimates | In play |
 | Where Chillbite Ring goes if you miss Friede's talk | A fallback lot exists [65500] | Its condition |
 | Pages that failed | FX quest index, Leonhard, Mound-makers, Invaders; WD endings, invaders | 404, not blocked |
+
+## Corrections from the late reread (2026-12-31)
+- Patches' bridge scene in the Cathedral needs, in the same playthrough, the front doors open **and** one Siegward talk in the Undead Settlement (event script). Without it the bridge stays down and the way on is through the flooded hall. Not harmless to skip. Phases 72, 74, 92 and 93 cover it.

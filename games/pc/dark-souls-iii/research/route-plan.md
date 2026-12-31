@@ -1,6 +1,6 @@
 # Route plan: Dark Souls III
 
-Drafted 2026-12-31. **Waiting for the owner's approval.** Phases and their planned steps are in skeleton-coverage.md, generated and checked by source-notes/tools/outline.mjs.
+Drafted 2026-12-31. **Approved by the owner 2026-12-31.** Phases and their planned steps are in skeleton-coverage.md, generated and checked by source-notes/tools/outline.mjs.
 
 ## Shape
 
@@ -40,9 +40,9 @@ Six approved (build-candidates.md). The owner asked on 2026-12-31 for many more;
 
 Everything in gate.md's gap list, plus: Greirat's rescue while the Lake is done; whether Hodrick's shackle counts; which souls the first journey can afford at each shop phase.
 
-## Proposed to the owner 2026-12-31 (waiting)
+## Approved by the owner 2026-12-31
 
 - Builds: S1 to S6 plus S7, S8, S9, S10, S11, S12, S14, S15 (14); S13 and S16 left out; main S1.
-- Mods as toggles, off by default: Any Aspect Ratio, DS3 Pause (both need dinput8.dll: one at a time unless a loader is proven), Improved Post-Processing, Max Drop Rate (shortens the covenant farms; needs `when` variants of the farm phases), darksouls3-mod (already approved).
+- Mods as toggles (Any Aspect Ratio, Improved Post-Processing and Max Drop Rate ticked by default since 2026-12-31, see intake.md): Any Aspect Ratio, DS3 Pause (both need dinput8.dll: one at a time unless a loader is proven), Improved Post-Processing, Max Drop Rate (shortens the covenant farms; needs `when` variants of the farm phases), darksouls3-mod (already approved).
 - Not offered: More Options At Bonfire and Stakes of Marika (make the game easier, against the maximum-difficulty rule), Freeze Fix (patches the copy-protection checks), DS3 Upscaler (new, frame cost unclear), Darkdrift Reborn (2020, clashes with other stat-table mods).
 - Later guides to consider: Eclipse first; also Archthrones demo, Blades of Ashina.

@@ -88,6 +88,7 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
       "summary": "One-line description of what it changes.",
       "changes": ["rebalance", "new-content"],   // rebalance | new-content | removes-content | qol | difficulty | visual
       "conflictsWith": ["classic-enhanced"],
+      "defaultOn": true,                // optional: ticked in advance when the app first asks for the mod set (owner's choice per game)
       "requires": [],
       "deviceCompat": "unknown",        // Steam Deck, same scale as device.compat (odinCompat/thorCompat are deprecated)
       "achievements": "Still unlock"    // effect on achievements, if known

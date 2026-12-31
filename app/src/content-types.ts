@@ -21,6 +21,8 @@ export interface ModDef {
   summary?: string;
   changes?: string[];
   conflictsWith?: string[];
+  /** Ticked in advance when the game first asks which mods are active. */
+  defaultOn?: boolean;
   requires?: string[];
   /** Steam Deck, the target device. */
   deviceCompat?: Compat;

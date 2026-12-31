@@ -1,5 +1,7 @@
 # Endgame: achievements, collections, covenants, cycles and farms
 
+> **Correction 2026-12-31:** the Cemetery of Ash and the dark Untended Graves share one map file. In the dark version: Life Ring+3 (behind the throne) and Ring of Steel Protection+1 (behind the tower). In the ordinary one: Speckled Stoneplate Ring+1 (crystal lizard) and Wolf Ring+2 (outside the first arena). data/rings.json is right; places below for these four are not.
+
 Edition: Dark Souls III on PC with Ashes of Ariandel and The Ringed City, unmodded. Written 2026-12-31.
 
 Marks: **DATA** = decoded game files (`data.md`; look items up with `source-notes/tools/find.mjs`, raw lots and prices with `eg.mjs src "<name>"`). **FX** = darksouls3.wiki.fextralife.com, **MI** = movieinspired achievement guide, **GN** = gosunoob covenant page, **SN** = segmentnext pyromancy page, **ST** = Steam; all WEB and read through a page summariser. **INFERRED** = my reasoning. Prices and drop chances are DATA unless marked.
@@ -274,7 +276,7 @@ He needs the Transposing Kiln from the Curse-rotted Greatwood. One soul per boss
 
 ### Rank amounts: 10 and 30
 
-FX gives 10 items for rank 1 and 30 for rank 2 for every covenant; GN gives the same with each reward. The game tables don't hold the amounts. Whether 30 is a running total: FX doesn't say; GN's table reads as a total (INFERRED, plan for 30 in all).
+FX gives 10 items for rank 1 and 30 for rank 2 for every covenant; GN gives the same with each reward. The game tables don't hold the amounts. 30 is a running total: FX, page Warrior of Sunlight (INFERRED for the other covenants).
 
 | Covenant | Offering, to whom | 10 | 30 | Needed for achievements |
 |---|---|---|---|---|
@@ -433,11 +435,12 @@ Checklists for the app: rings (three groups by cycle), spells (three schools by 
 ## 14. Unknown
 
 - **Whether Fire Whip is really unneeded.** Tried the marker, FX, SN, MI, GamerGuides and two searches. No player test found. Buying it removes the risk.
-- **Rank 2: 30 in all or 30 more.** FX and GN both print 30; neither states it. Tried the lots and the menu tables.
 - **Conditions of event 9570** (2 Tongues or 2 Proofs).
 - **How long coins last**, and whether Rusted and Gold Coins add together.
 - **Kill rates** marked INFERRED weren't timed by anyone I found.
-- **Shackle from the Undead Settlement event**: the lot exists (4530, event 13105173) but nothing in the data names Hodrick. FX does. `missables.md` lists it as open.
 - **Pestilent Mist's unlock flag** at Orbeck (70000200) and the Handmaid's slab flag (9210).
 - **When the Grand Archives Key appears** at the Archives door.
 - **Infusion achievement across cycles**: one ST report, nothing against it.
+
+## Correction (2026-12-31): shackle farming time
+The 3.3 to 4.4 hours for all shackles assumed 3 to 4 kills a minute. The guide now uses about 2.4 minutes a round of six (phases 65 and 88): about 110 minutes for the first nine, about 4 hours for the 20 after that. Both are estimates.

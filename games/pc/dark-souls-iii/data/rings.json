@@ -1,0 +1,1049 @@
+{
+ "id": "rings",
+ "entries": [
+  {
+   "id": "ring-ring-of-sacrifice",
+   "name": "Ring of Sacrifice",
+   "firstSeen": "04-high-wall-2",
+   "effect": "You keep your souls when you die, then the ring breaks",
+   "from": "Corpse on an awning above a courtyard, High Wall of Lothric. More lie by the Consumed King's Garden, Crucifixion Woods and Irithyll, and Yuria sells them for 5,000 souls",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:04-high-wall-2-ring)"
+  },
+  {
+   "id": "ring-blue-tearstone-ring",
+   "name": "Blue Tearstone Ring",
+   "firstSeen": "04-high-wall-2",
+   "effect": "You take 20% less damage while your health is low",
+   "from": "A gift from Greirat: free him from his cell and agree to look for Loretta, nearest bonfire Tower on the Wall",
+   "weight": 1.1,
+   "notes": "[Where it is on the route](step:04-high-wall-2-greirat)"
+  },
+  {
+   "id": "ring-dragonscale-ring",
+   "name": "Dragonscale Ring",
+   "firstSeen": "39-garden",
+   "effect": "You take 30% less damage from backstabs",
+   "from": "Corpse off the lift to the Consumed King's Garden, step off halfway, nearest bonfire Dancer of the Boreal Valley",
+   "weight": 1.1,
+   "notes": "[Where it is on the route](step:39-garden-dragonscale)"
+  },
+  {
+   "id": "ring-pontiffs-left-eye",
+   "name": "Pontiff's Left Eye",
+   "firstSeen": "10-shrine-1",
+   "effect": "You win back a little health as you keep landing attacks",
+   "from": "Give Ludleth Vordt's soul; the trade itself is free",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:10-shrine-1-trades)"
+  },
+  {
+   "id": "ring-hawk-ring",
+   "name": "Hawk Ring",
+   "firstSeen": "21-before-catacombs",
+   "effect": "Arrows fly farther",
+   "from": "Dropped by the giant archer in the Undead Settlement, also left there once you have taken the loot around his three birch trees",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:21-before-catacombs-hawk)"
+  },
+  {
+   "id": "ring-bloodbite-ring",
+   "name": "Bloodbite Ring",
+   "firstSeen": "07-settlement-2",
+   "effect": "Adds 90 bleed resistance",
+   "from": "Dropped by the giant rat in the sewer, Undead Settlement, nearest bonfire Dilapidated Bridge",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:07-settlement-2-sewer)"
+  },
+  {
+   "id": "ring-flame-stoneplate-ring",
+   "name": "Flame Stoneplate Ring",
+   "firstSeen": "07-settlement-2",
+   "effect": "You take 13% less fire damage",
+   "from": "On a hanging corpse, cut it down, Undead Settlement, nearest bonfire Cliff Underside",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:07-settlement-2-cage)"
+  },
+  {
+   "id": "ring-flynns-ring",
+   "name": "Flynn's Ring",
+   "firstSeen": "08-settlement-3",
+   "effect": "You hit harder the less you carry, up to 15%",
+   "from": "Corpse on the highest roof by the fire demon's square, Undead Settlement, nearest bonfire Cliff Underside",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:08-settlement-3-roof)"
+  },
+  {
+   "id": "ring-chloranthy-ring",
+   "name": "Chloranthy Ring",
+   "firstSeen": "08-settlement-3",
+   "effect": "Stamina comes back faster",
+   "from": "Behind breakable crates at the bottom of the tower, Undead Settlement, nearest bonfire Cliff Underside",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:08-settlement-3-chloranthy)"
+  },
+  {
+   "id": "ring-fire-clutch-ring",
+   "name": "Fire Clutch Ring",
+   "firstSeen": "07-settlement-2",
+   "effect": "15% more fire attack, but you take 10% more physical damage",
+   "from": "Corpse on a wooden walkway over the cliff, Undead Settlement, nearest bonfire Cliff Underside",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:07-settlement-2-gallows)"
+  },
+  {
+   "id": "ring-saints-ring",
+   "name": "Saint's Ring",
+   "firstSeen": "08-settlement-3",
+   "effect": "One more spell slot",
+   "from": "Irina in Firelink Shrine, 300 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:08-settlement-3-saints-ring)"
+  },
+  {
+   "id": "ring-mornes-ring",
+   "name": "Morne's Ring",
+   "firstSeen": "11-road",
+   "effect": "About 12% stronger miracles",
+   "from": "Corpse under a bridge, Road of Sacrifices, nearest bonfire Halfway Fortress",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:11-road-tome)"
+  },
+  {
+   "id": "ring-lingering-dragoncrest-ring",
+   "name": "Lingering Dragoncrest Ring",
+   "firstSeen": "18-farron-1",
+   "effect": "Spells with a duration last 30% longer",
+   "from": "Dropped by a great crab in the water, nearest bonfire Crucifixion Woods",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:18-farron-1-crab)"
+  },
+  {
+   "id": "ring-great-swamp-ring",
+   "name": "Great Swamp Ring",
+   "firstSeen": "12-woods",
+   "effect": "About 12% stronger pyromancies",
+   "from": "Dropped by a great crab in the water, nearest bonfire Crucifixion Woods",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:12-woods-crab)"
+  },
+  {
+   "id": "ring-sage-ring",
+   "name": "Sage Ring",
+   "firstSeen": "13-sage",
+   "effect": "You cast faster, as if you had 30 more Dexterity",
+   "from": "Corpse in the ruins by the water, nearest bonfire Crucifixion Woods",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:13-sage-ring)"
+  },
+  {
+   "id": "ring-lloyds-shield-ring",
+   "name": "Lloyd's Shield Ring",
+   "firstSeen": "14-cathedral-1",
+   "effect": "You take 20% less damage while your health is full",
+   "from": "Shrine Handmaid in Firelink Shrine, 2,500 souls, after you give her the Paladin's Ashes",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:14-cathedral-1-shop)"
+  },
+  {
+   "id": "ring-poisonbite-ring",
+   "name": "Poisonbite Ring",
+   "firstSeen": "14-cathedral-1",
+   "effect": "Adds 90 poison resistance",
+   "from": "Corpse on a narrow path past the crystal lizard, Cathedral of the Deep, nearest bonfire Cleansing Chapel",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:14-cathedral-1-poisonbite)"
+  },
+  {
+   "id": "ring-lloyds-sword-ring",
+   "name": "Lloyd's Sword Ring",
+   "firstSeen": "14-cathedral-1",
+   "effect": "10% more attack while your health is full",
+   "from": "Corpse on the walkway around the giants' hall, Cathedral of the Deep, nearest bonfire Cleansing Chapel",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:14-cathedral-1-balcony)"
+  },
+  {
+   "id": "ring-deep-ring",
+   "name": "Deep Ring",
+   "firstSeen": "15-cathedral-2",
+   "effect": "One more spell slot",
+   "from": "Dropped by a deacon in the tower up the lift, Cathedral of the Deep, nearest bonfire Cleansing Chapel",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:15-cathedral-2-deepring)"
+  },
+  {
+   "id": "ring-aldrichs-sapphire",
+   "name": "Aldrich's Sapphire",
+   "firstSeen": "15-cathedral-2",
+   "effect": "Backstabs and ripostes give back focus points",
+   "from": "Dropped by the beast in a lower room, Cathedral of the Deep, nearest bonfire Rosaria's Bed Chamber",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:15-cathedral-2-accursed)"
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring",
+   "name": "Covetous Silver Serpent Ring",
+   "firstSeen": "17-shrine-tower",
+   "effect": "10% more souls from enemies",
+   "from": "Chest behind a false wall in the rafters of Firelink Shrine. The Tower Key, 20,000 souls, opens the way",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:17-shrine-tower-ring)"
+  },
+  {
+   "id": "ring-estus-ring",
+   "name": "Estus Ring",
+   "firstSeen": "17-shrine-tower",
+   "effect": "Estus heals 20% more",
+   "from": "Corpse at the bottom of the tower behind Firelink Shrine. The Tower Key, 20,000 souls, opens it",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:17-shrine-tower-coffins)"
+  },
+  {
+   "id": "ring-horsehoof-ring",
+   "name": "Horsehoof Ring",
+   "firstSeen": "17-shrine-tower",
+   "effect": "Your kicks drain more stamina",
+   "from": "Patches in Firelink Shrine, 500 souls",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:17-shrine-tower-forgive)"
+  },
+  {
+   "id": "ring-life-ring",
+   "name": "Life Ring",
+   "firstSeen": "18-farron-1",
+   "effect": "7% more maximum health",
+   "from": "Shrine Handmaid in Firelink Shrine, 1,500 souls, after you give her the Dreamchaser's Ashes. Also a burial gift",
+   "weight": 0.3,
+   "notes": "[Where it is on the route](step:18-farron-1-shop)"
+  },
+  {
+   "id": "ring-farron-ring",
+   "name": "Farron Ring",
+   "firstSeen": "21-before-catacombs",
+   "effect": "Weapon skills cost 25% fewer focus points",
+   "from": "A gift from Hawkwood in Firelink Shrine, once the Abyss Watchers are beaten",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:21-before-catacombs-hawkwood)"
+  },
+  {
+   "id": "ring-untrue-white-ring",
+   "name": "Untrue White Ring",
+   "firstSeen": "21-before-catacombs",
+   "effect": "You look like a phantom",
+   "from": "Yuria in Firelink Shrine, 5,000 souls",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:21-before-catacombs-yuria)"
+  },
+  {
+   "id": "ring-untrue-dark-ring",
+   "name": "Untrue Dark Ring",
+   "firstSeen": "21-before-catacombs",
+   "effect": "You look human even when hollow",
+   "from": "Yuria in Firelink Shrine, 5,000 souls",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:21-before-catacombs-yuria)"
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye",
+   "name": "Ring of the Evil Eye",
+   "firstSeen": "27-irithyll-1",
+   "effect": "Each kill gives back 30 health",
+   "from": "A gift from Anri, in the Catacombs of Carthus or later at the Church of Yorshka",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:27-irithyll-1-anri)"
+  },
+  {
+   "id": "ring-knight-slayers-ring",
+   "name": "Knight Slayer's Ring",
+   "firstSeen": "22-catacombs",
+   "effect": "Your hits drain more stamina from enemies who block",
+   "from": "Dropped by Knight Slayer Tsorig: he invades in the Catacombs of Carthus while you are embered, or waits in the lava room of the Demon Ruins",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:22-catacombs-invader)"
+  },
+  {
+   "id": "ring-carthus-milkring",
+   "name": "Carthus Milkring",
+   "firstSeen": "22-catacombs",
+   "effect": "3 more Dexterity, and your rolls are hard to see",
+   "from": "Corpse behind large vases, nearest bonfire Catacombs of Carthus",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:22-catacombs-milkring)"
+  },
+  {
+   "id": "ring-carthus-bloodring",
+   "name": "Carthus Bloodring",
+   "firstSeen": "22-catacombs",
+   "effect": "Rolls protect you for longer, but you take 30% more damage",
+   "from": "Corpse at the end of a side hall, nearest bonfire Catacombs of Carthus",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:22-catacombs-bloodring)"
+  },
+  {
+   "id": "ring-silvercat-ring",
+   "name": "Silvercat Ring",
+   "firstSeen": "24-irithyll-gate",
+   "effect": "Falls that you survive don't hurt",
+   "from": "A gift from Sirris in Firelink Shrine, after you help her on the bridge to Irithyll",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:24-irithyll-gate-sirris)"
+  },
+  {
+   "id": "ring-witchs-ring",
+   "name": "Witch's Ring",
+   "firstSeen": "25-lake-1",
+   "effect": "About 20% stronger pyromancies",
+   "from": "On an altar at the end of the hall, Smouldering Lake, nearest bonfire Abandoned Tomb",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:25-lake-1-tomb)"
+  },
+  {
+   "id": "ring-speckled-stoneplate-ring",
+   "name": "Speckled Stoneplate Ring",
+   "firstSeen": "25-lake-1",
+   "effect": "You take 5% less magic, fire, lightning and dark damage",
+   "from": "Corpse behind a wall in Smouldering Lake that only the great ballista can break, nearest bonfire Demon Ruins",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:25-lake-1-speckled)"
+  },
+  {
+   "id": "ring-magic-clutch-ring",
+   "name": "Magic Clutch Ring",
+   "firstSeen": "29-pontiff",
+   "effect": "15% more magic attack, but you take 10% more physical damage",
+   "from": "Corpse behind a false wall, Irithyll, nearest bonfire Church of Yorshka",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:29-pontiff-altar)"
+  },
+  {
+   "id": "ring-leo-ring",
+   "name": "Leo Ring",
+   "firstSeen": "28-irithyll-2",
+   "effect": "Thrusts do more damage to an enemy who is attacking",
+   "from": "Chest upstairs in the silver knights' hall, Irithyll, nearest bonfire Distant Manor",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:28-irithyll-2-hall)"
+  },
+  {
+   "id": "ring-pontiffs-right-eye",
+   "name": "Pontiff's Right Eye",
+   "firstSeen": "24-irithyll-gate",
+   "effect": "Your attack rises as you keep landing hits",
+   "from": "Dropped by the beast on the bridge into Irithyll, nearest bonfire Irithyll of the Boreal Valley",
+   "weight": 1.4,
+   "notes": "[Where it is on the route](step:24-irithyll-gate-beast)"
+  },
+  {
+   "id": "ring-ring-of-the-suns-first-born",
+   "name": "Ring of the Sun's First Born",
+   "firstSeen": "29-pontiff",
+   "effect": "About 20% stronger miracles",
+   "from": "On an altar below the ledge, Irithyll, nearest bonfire Pontiff Sulyvahn",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:29-pontiff-altar)"
+  },
+  {
+   "id": "ring-bellowing-dragoncrest-ring",
+   "name": "Bellowing Dragoncrest Ring",
+   "firstSeen": "30-dungeon-1",
+   "effect": "About 20% stronger sorceries",
+   "from": "Corpse on a ledge behind a locked window, nearest bonfire Irithyll Dungeon",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:30-dungeon-1-bellowing)"
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring",
+   "name": "Covetous Gold Serpent Ring",
+   "firstSeen": "31-dungeon-2",
+   "effect": "50 more item discovery",
+   "from": "In Siegward's cell, opened with the Old Cell Key, Irithyll Dungeon",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:31-dungeon-2-siegward)"
+  },
+  {
+   "id": "ring-dusk-crown-ring",
+   "name": "Dusk Crown Ring",
+   "firstSeen": "31-dungeon-2",
+   "effect": "Spells cost fewer focus points, but you have 15% less maximum health",
+   "from": "Corpse in a cell on the lowest floor, nearest bonfire Irithyll Dungeon",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:31-dungeon-2-dusk)"
+  },
+  {
+   "id": "ring-dark-clutch-ring",
+   "name": "Dark Clutch Ring",
+   "firstSeen": "30-dungeon-1",
+   "effect": "15% more dark attack, but you take 10% more physical damage",
+   "from": "Dropped by a mimic at the end of the sewer hall, nearest bonfire Irithyll Dungeon",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:30-dungeon-1-chests)"
+  },
+  {
+   "id": "ring-cursebite-ring",
+   "name": "Cursebite Ring",
+   "firstSeen": "32-capital",
+   "effect": "Adds 150 curse resistance",
+   "from": "Corpse in a cave by the toxic swamp, nearest bonfire Profaned Capital",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:32-capital-pool)"
+  },
+  {
+   "id": "ring-wood-grain-ring",
+   "name": "Wood Grain Ring",
+   "firstSeen": "34-anor-londo-1",
+   "effect": "Weapons wear out more slowly",
+   "from": "Shrine Handmaid in Firelink Shrine, 3,000 souls, after you give her the Easterner's Ashes",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:34-anor-londo-1-ashes)"
+  },
+  {
+   "id": "ring-ring-of-favor",
+   "name": "Ring of Favor",
+   "firstSeen": "34-anor-londo-1",
+   "effect": "3% more health, 9% more stamina and 5% more carrying weight",
+   "from": "Beat both beasts in the Water Reserve, Irithyll",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:34-anor-londo-1-beasts)"
+  },
+  {
+   "id": "ring-reversal-ring",
+   "name": "Reversal Ring",
+   "firstSeen": "34-anor-londo-1",
+   "effect": "You move like the other sex",
+   "from": "Chest in the hidden tomb below the turning stairs, Irithyll, nearest bonfire Anor Londo",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:34-anor-londo-1-reversal)"
+  },
+  {
+   "id": "ring-aldrichs-ruby",
+   "name": "Aldrich's Ruby",
+   "firstSeen": "34-anor-londo-1",
+   "effect": "Backstabs and ripostes give back health",
+   "from": "Dropped by the beast in the great hall, nearest bonfire Anor Londo",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:34-anor-londo-1-hall)"
+  },
+  {
+   "id": "ring-dark-stoneplate-ring",
+   "name": "Dark Stoneplate Ring",
+   "firstSeen": "34-anor-londo-1",
+   "effect": "You take 13% less dark damage",
+   "from": "Corpse in the dark side area off the giants' courtyard, Irithyll, nearest bonfire Water Reserve",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:34-anor-londo-1-courtyard)"
+  },
+  {
+   "id": "ring-sun-princess-ring",
+   "name": "Sun Princess Ring",
+   "firstSeen": "36-aldrich",
+   "effect": "Health comes back very slowly all the time",
+   "from": "In the chamber up the lift, nearest bonfire Aldrich, Devourer of Gods",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:36-aldrich-ring)"
+  },
+  {
+   "id": "ring-magic-stoneplate-ring",
+   "name": "Magic Stoneplate Ring",
+   "firstSeen": "39-garden",
+   "effect": "You take 13% less magic damage",
+   "from": "Dropped by a knight outside the boss door, Consumed King's Garden, nearest bonfire Oceiros, the Consumed King",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:39-garden-knights)"
+  },
+  {
+   "id": "ring-priestess-ring",
+   "name": "Priestess Ring",
+   "firstSeen": "40-untended",
+   "effect": "5 more Faith",
+   "from": "The other Handmaid in the dark shrine, Untended Graves, 1,000 souls",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:40-untended-shrine)"
+  },
+  {
+   "id": "ring-hornet-ring",
+   "name": "Hornet Ring",
+   "firstSeen": "40-untended",
+   "effect": "Backstabs and ripostes do more damage",
+   "from": "Corpse on the path to the right of the dark shrine, Untended Graves, nearest bonfire Champion Gundyr",
+   "weight": 1.1,
+   "notes": "[Where it is on the route](step:40-untended-outside)"
+  },
+  {
+   "id": "ring-ashen-estus-ring",
+   "name": "Ashen Estus Ring",
+   "firstSeen": "40-untended",
+   "effect": "Ashen Estus gives 20% more focus points",
+   "from": "Corpse to the left of the start, nearest bonfire Untended Graves",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:40-untended-ring)"
+  },
+  {
+   "id": "ring-prisoners-chain",
+   "name": "Prisoner's Chain",
+   "firstSeen": "40-untended",
+   "effect": "5 more Vigor, Endurance and Vitality, but you take 4% more damage",
+   "from": "Give Ludleth Champion Gundyr's soul; the trade itself is free",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:40-untended-trade)"
+  },
+  {
+   "id": "ring-knights-ring",
+   "name": "Knight's Ring",
+   "firstSeen": "41-castle-1",
+   "effect": "5 more Strength",
+   "from": "Corpse down a ladder from the roofs, nearest bonfire Lothric Castle",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:41-castle-1-knights-ring)"
+  },
+  {
+   "id": "ring-red-tearstone-ring",
+   "name": "Red Tearstone Ring",
+   "firstSeen": "42-castle-2",
+   "effect": "20% more attack while your health is low",
+   "from": "Corpse on a ledge outside the lift building, Lothric Castle, nearest bonfire Dragonslayer Armour",
+   "weight": 1.4,
+   "notes": "[Where it is on the route](step:42-castle-2-tearstone)"
+  },
+  {
+   "id": "ring-scholar-ring",
+   "name": "Scholar Ring",
+   "firstSeen": "43-archives-1",
+   "effect": "5 more Intelligence",
+   "from": "Corpse behind a bookcase, moved by the lever at the bridge, nearest bonfire Grand Archives",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:43-archives-1-scholar)"
+  },
+  {
+   "id": "ring-fleshbite-ring",
+   "name": "Fleshbite Ring",
+   "firstSeen": "43-archives-1",
+   "effect": "Adds 40 poison, bleed, curse and frost resistance",
+   "from": "Corpse on an upper floor among the cursed books, nearest bonfire Grand Archives",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:43-archives-1-fleshbite)"
+  },
+  {
+   "id": "ring-hunters-ring",
+   "name": "Hunter's Ring",
+   "firstSeen": "44-archives-2",
+   "effect": "5 more Dexterity",
+   "from": "Corpse at the top of the central tower on the roofs, nearest bonfire Grand Archives",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:44-archives-2-rafters)"
+  },
+  {
+   "id": "ring-calamity-ring",
+   "name": "Calamity Ring",
+   "firstSeen": "46-peak-1",
+   "effect": "You take double damage; it has no benefit",
+   "from": "Use the Path of the Dragon gesture at the altar, Archdragon Peak, nearest bonfire Dragon-Kin Mausoleum",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:46-peak-1-drakeblood)"
+  },
+  {
+   "id": "ring-ring-of-steel-protection",
+   "name": "Ring of Steel Protection",
+   "firstSeen": "46-peak-1",
+   "effect": "You take 10% less physical damage",
+   "from": "Corpse at the end of the outer edge, first area of Archdragon Peak, nearest bonfire Archdragon Peak",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:46-peak-1-hoard)"
+  },
+  {
+   "id": "ring-lightning-clutch-ring",
+   "name": "Lightning Clutch Ring",
+   "firstSeen": "46-peak-1",
+   "effect": "15% more lightning attack, but you take 10% more physical damage",
+   "from": "Corpse in an alcove left of the gate, first area of Archdragon Peak, nearest bonfire Archdragon Peak",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:46-peak-1-clutch)"
+  },
+  {
+   "id": "ring-thunder-stoneplate-ring",
+   "name": "Thunder Stoneplate Ring",
+   "firstSeen": "46-peak-1",
+   "effect": "You take 13% less lightning damage",
+   "from": "Corpse on a platform up a ladder by the scaffolding, Archdragon Peak, on the way from Dragon-Kin Mausoleum",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:46-peak-1-gate)"
+  },
+  {
+   "id": "ring-young-dragon-ring",
+   "name": "Young Dragon Ring",
+   "firstSeen": "50-spells-1",
+   "effect": "About 12% stronger sorceries",
+   "from": "A gift from Orbeck once he has a scroll and has sold you several spells. A Sorcerer starts with one",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:50-spells-1-orbeck)"
+  },
+  {
+   "id": "ring-slumbering-dragoncrest-ring",
+   "name": "Slumbering Dragoncrest Ring",
+   "firstSeen": "50-spells-1",
+   "effect": "Your movements make no noise",
+   "from": "A gift from Orbeck after you buy Aural Decoy, Farron Flashsword, Pestilent Mist and Spook",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:50-spells-1-orbeck)"
+  },
+  {
+   "id": "ring-chillbite-ring",
+   "name": "Chillbite Ring",
+   "firstSeen": "51-ariandel-1",
+   "effect": "Adds 140 frost resistance",
+   "from": "A gift from the woman in Ariandel Chapel after you talk to her twice",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:51-ariandel-1-sister)"
+  },
+  {
+   "id": "ring-ring-of-steel-protection-plus-3",
+   "name": "Ring of Steel Protection+3",
+   "firstSeen": "56-dreg-2",
+   "effect": "You take 17% less physical damage; 10% with the plain ring",
+   "from": "Corpse on a wooden platform near the first angel, nearest bonfire The Dreg Heap",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:56-dreg-2-steel)"
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring-plus-3",
+   "name": "Covetous Silver Serpent Ring+3",
+   "firstSeen": "55-dreg-1",
+   "effect": "35% more souls; 10% with the plain ring",
+   "from": "Corpse below the end of a wooden balcony, nearest bonfire The Dreg Heap",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:55-dreg-1-dregs)"
+  },
+  {
+   "id": "ring-ring-of-favor-plus-3",
+   "name": "Ring of Favor+3",
+   "firstSeen": "56-dreg-2",
+   "effect": "6% more health, 12% more stamina and 8% more carrying weight; 3, 9 and 5% with the plain ring",
+   "from": "Corpse on the giant root by the swamp, The Dreg Heap, nearest bonfire Within the Earthen Peak Ruins",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:56-dreg-2-favor)"
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring-plus-3",
+   "name": "Covetous Gold Serpent Ring+3",
+   "firstSeen": "59-ringed-2",
+   "effect": "115 more item discovery; 50 with the plain ring",
+   "from": "Corpse in a building above the swamp, The Ringed City, nearest bonfire Ringed City Streets",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:59-ringed-2-lapp)"
+  },
+  {
+   "id": "ring-chloranthy-ring-plus-3",
+   "name": "Chloranthy Ring+3",
+   "firstSeen": "60-midir",
+   "effect": "The fastest stamina recovery of the four versions",
+   "from": "Corpse off a lift, step off halfway, The Ringed City, past the Shared Grave bonfire",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:60-midir-chloranthy)"
+  },
+  {
+   "id": "ring-wolf-ring-plus-3",
+   "name": "Wolf Ring+3",
+   "firstSeen": "59-ringed-2",
+   "effect": "More poise than any other version",
+   "from": "Dropped by the invader in the small garden, The Ringed City. He comes even without an ember",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:59-ringed-2-alva)"
+  },
+  {
+   "id": "ring-havels-ring-plus-3",
+   "name": "Havel's Ring+3",
+   "firstSeen": "59-ringed-2",
+   "effect": "19% more carrying weight; 15% with the plain ring",
+   "from": "Corpse on the ledges above the swamp, The Ringed City, nearest bonfire Ringed City Streets",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:59-ringed-2-havel)"
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye-plus-3",
+   "name": "Ring of the Evil Eye+3",
+   "firstSeen": "59-ringed-2",
+   "effect": "Each kill gives back 37 health; 30 with the plain ring",
+   "from": "Dropped by a mimic in the spiral crypt, The Ringed City, nearest bonfire Shared Grave",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:59-ringed-2-mimic)"
+  },
+  {
+   "id": "ring-darkmoon-ring",
+   "name": "Darkmoon Ring",
+   "firstSeen": "64-farm-silver",
+   "effect": "Two more spell slots",
+   "from": "Offer 10 Proofs of a Concord Kept to Yorshka, Irithyll",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:64-farm-silver-offer)"
+  },
+  {
+   "id": "ring-skull-ring",
+   "name": "Skull Ring",
+   "firstSeen": "68-kiln",
+   "effect": "Enemies notice you more easily",
+   "from": "Dropped by Ludleth if you kill him in Firelink Shrine, or left on his throne after you enter the last area",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:68-kiln-skull)"
+  },
+  {
+   "id": "ring-ring-of-steel-protection-plus-1",
+   "name": "Ring of Steel Protection+1",
+   "firstSeen": "81-r2-castle",
+   "effect": "You take 13% less physical damage; 10% with the plain ring",
+   "from": "Corpse behind the tower outside the dark shrine, past Champion Gundyr, Untended Graves. From the second playthrough on",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:81-r2-castle-steel)"
+  },
+  {
+   "id": "ring-fleshbite-ring-plus-1",
+   "name": "Fleshbite Ring+1",
+   "firstSeen": "71-r2-high-wall",
+   "effect": "Adds 60 to the four resistances; 40 with the plain ring",
+   "from": "Corpse on a roof you jump to, High Wall of Lothric, nearest bonfire Tower on the Wall. From the second playthrough on",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:71-r2-high-wall-ring)"
+  },
+  {
+   "id": "ring-life-ring-plus-1",
+   "name": "Life Ring+1",
+   "firstSeen": "72-r2-settlement",
+   "effect": "8% more maximum health; 7% with the plain ring",
+   "from": "Corpse on the balcony off the lift, by the fire demon's square, Undead Settlement. From the second playthrough on",
+   "weight": 0.3,
+   "notes": "[Where it is on the route](step:72-r2-settlement-life)"
+  },
+  {
+   "id": "ring-poisonbite-ring-plus-1",
+   "name": "Poisonbite Ring+1",
+   "firstSeen": "72-r2-settlement",
+   "effect": "Adds 140 poison resistance; 90 with the plain ring",
+   "from": "Corpse behind the well in the graveyard under the giant's arrows, Undead Settlement, nearest bonfire Cliff Underside. From the second playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:72-r2-settlement-poisonbite)"
+  },
+  {
+   "id": "ring-lingering-dragoncrest-ring-plus-1",
+   "name": "Lingering Dragoncrest Ring+1",
+   "firstSeen": "73-r2-road",
+   "effect": "Spells last 35% longer; 30% with the plain ring",
+   "from": "Corpse by a tree in the water, near the great crabs, nearest bonfire Crucifixion Woods. From the second playthrough on",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:73-r2-road-ring)"
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye-plus-1",
+   "name": "Ring of the Evil Eye+1",
+   "firstSeen": "74-r2-cathedral",
+   "effect": "Each kill gives back 33 health; 30 with the plain ring",
+   "from": "Corpse behind the great altar before the boss room, Cathedral of the Deep, nearest bonfire Deacons of the Deep. From the second playthrough on",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:74-r2-cathedral-evileye)"
+  },
+  {
+   "id": "ring-havels-ring",
+   "name": "Havel's Ring",
+   "firstSeen": "75-r2-farron",
+   "effect": "15% more carrying weight",
+   "from": "Give Ludleth the Stray Demon's soul and 5,000 souls. On this route it takes a soul from the second playthrough",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:75-r2-farron-trade)"
+  },
+  {
+   "id": "ring-magic-stoneplate-ring-plus-1",
+   "name": "Magic Stoneplate Ring+1",
+   "firstSeen": "75-r2-farron",
+   "effect": "You take 17% less magic damage; 13% with the plain ring",
+   "from": "Corpse in the deep swamp among the basilisks, nearest bonfire Farron Keep. From the second playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:75-r2-farron-stoneplate)"
+  },
+  {
+   "id": "ring-wolf-ring-plus-1",
+   "name": "Wolf Ring+1",
+   "firstSeen": "75-r2-farron",
+   "effect": "A little more poise than the plain ring",
+   "from": "Corpse outside the bonfire's building, Farron Keep, nearest bonfire Keep Ruins. From the second playthrough on",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:75-r2-farron-wolfring)"
+  },
+  {
+   "id": "ring-obscuring-ring",
+   "name": "Obscuring Ring",
+   "firstSeen": "76-r2-tongues",
+   "effect": "You are hard to see from far away",
+   "from": "Offer 10 Pale Tongues to Rosaria, Cathedral of the Deep",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:76-r2-tongues-offer)"
+  },
+  {
+   "id": "ring-thunder-stoneplate-ring-plus-1",
+   "name": "Thunder Stoneplate Ring+1",
+   "firstSeen": "77-r2-catacombs",
+   "effect": "You take 17% less lightning damage; 13% with the plain ring",
+   "from": "Corpse among the large vases, nearest bonfire Catacombs of Carthus. From the second playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:77-r2-catacombs-thunder)"
+  },
+  {
+   "id": "ring-bloodbite-ring-plus-1",
+   "name": "Bloodbite Ring+1",
+   "firstSeen": "77-r2-catacombs",
+   "effect": "Adds 140 bleed resistance; 90 with the plain ring",
+   "from": "Corpse beside the great ballista above Smouldering Lake. From the second playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:77-r2-catacombs-bloodbite)"
+  },
+  {
+   "id": "ring-chloranthy-ring-plus-1",
+   "name": "Chloranthy Ring+1",
+   "firstSeen": "78-r2-irithyll",
+   "effect": "Slightly faster stamina recovery than the plain ring",
+   "from": "Corpse behind the altar below the ledge, Irithyll, nearest bonfire Pontiff Sulyvahn. From the second playthrough on",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:78-r2-irithyll-chloranthy)"
+  },
+  {
+   "id": "ring-ring-of-favor-plus-1",
+   "name": "Ring of Favor+1",
+   "firstSeen": "78-r2-irithyll",
+   "effect": "4.5% more health, 10% more stamina and 6% more carrying weight; 3, 9 and 5% with the plain ring",
+   "from": "Corpse on the walkway above the boss room, Irithyll, nearest bonfire Pontiff Sulyvahn. From the second playthrough on",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:78-r2-irithyll-favor)"
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring-plus-1",
+   "name": "Covetous Gold Serpent Ring+1",
+   "firstSeen": "78-r2-irithyll",
+   "effect": "75 more item discovery; 50 with the plain ring",
+   "from": "Corpse on a ledge outside the dark room of ghosts, Irithyll, between Church of Yorshka and Central Irithyll. From the second playthrough on",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:78-r2-irithyll-goldserpent)"
+  },
+  {
+   "id": "ring-flame-stoneplate-ring-plus-1",
+   "name": "Flame Stoneplate Ring+1",
+   "firstSeen": "79-r2-dungeon",
+   "effect": "You take 17% less fire damage; 13% with the plain ring",
+   "from": "Corpse on the roof edge above the toxic swamp, nearest bonfire Profaned Capital. From the second playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:79-r2-dungeon-flame)"
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring-plus-1",
+   "name": "Covetous Silver Serpent Ring+1",
+   "firstSeen": "79-r2-dungeon",
+   "effect": "20% more souls; 10% with the plain ring",
+   "from": "Corpse on a platform in the lift shaft, step off early, nearest bonfire Irithyll Dungeon. From the second playthrough on",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:79-r2-dungeon-silver)"
+  },
+  {
+   "id": "ring-wood-grain-ring-plus-1",
+   "name": "Wood Grain Ring+1",
+   "firstSeen": "81-r2-castle",
+   "effect": "Weapons wear out more slowly than with the plain ring",
+   "from": "Corpse behind the lift at the bottom, Consumed King's Garden, nearest bonfire Dancer of the Boreal Valley. From the second playthrough on",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:81-r2-castle-woodgrain)"
+  },
+  {
+   "id": "ring-life-ring-plus-2",
+   "name": "Life Ring+2",
+   "firstSeen": "81-r2-castle",
+   "effect": "9% more maximum health; 7% with the plain ring",
+   "from": "Corpse on a ledge outside the room past the wyvern bridge, Lothric Castle, nearest bonfire Dragon Barracks. From the second playthrough on",
+   "weight": 0.3,
+   "notes": "[Where it is on the route](step:81-r2-castle-life)"
+  },
+  {
+   "id": "ring-dark-stoneplate-ring-plus-1",
+   "name": "Dark Stoneplate Ring+1",
+   "firstSeen": "81-r2-castle",
+   "effect": "You take 17% less dark damage; 13% with the plain ring",
+   "from": "Corpse on a balcony below the broken railing, Lothric Castle, nearest bonfire Dragon Barracks. From the second playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:81-r2-castle-dark)"
+  },
+  {
+   "id": "ring-speckled-stoneplate-ring-plus-1",
+   "name": "Speckled Stoneplate Ring+1",
+   "firstSeen": "70-r2-start",
+   "effect": "You take 7% less magic, fire, lightning and dark damage; 5% with the plain ring",
+   "from": "Corpse near the crystal lizard past the flooded passage, nearest bonfire Cemetery of Ash. From the second playthrough on",
+   "weight": 0.9,
+   "notes": "[Where it is on the route](step:70-r2-start-ring)"
+  },
+  {
+   "id": "ring-havels-ring-plus-1",
+   "name": "Havel's Ring+1",
+   "firstSeen": "82-r2-archives",
+   "effect": "17% more carrying weight; 15% with the plain ring",
+   "from": "Corpse in a corner on the way up to the altar, Archdragon Peak, nearest bonfire Great Belfry. From the second playthrough on",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:82-r2-archives-havel)"
+  },
+  {
+   "id": "ring-sage-ring-plus-1",
+   "name": "Sage Ring+1",
+   "firstSeen": "82-r2-archives",
+   "effect": "You cast as if you had 35 more Dexterity; 30 with the plain ring",
+   "from": "Corpse on the lower rafters, dropped to from the roof, nearest bonfire Grand Archives. From the second playthrough on",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:82-r2-archives-sage)"
+  },
+  {
+   "id": "ring-wolf-ring",
+   "name": "Wolf Ring",
+   "firstSeen": "89-r2-farm-ghrus",
+   "effect": "More poise: heavy swings are harder to interrupt",
+   "from": "Offer 30 Wolf's Blood Swordgrass in all to the Old Wolf of Farron, Farron Keep",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:89-r2-farm-ghrus-offer)"
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye-plus-2",
+   "name": "Ring of the Evil Eye+2",
+   "firstSeen": "91-r3-start",
+   "effect": "Each kill gives back 35 health; 30 with the plain ring",
+   "from": "Corpse behind barrels in the room with the Cell Key, High Wall of Lothric, nearest bonfire Tower on the Wall. From the third playthrough on",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:91-r3-start-evileye)"
+  },
+  {
+   "id": "ring-life-ring-plus-3",
+   "name": "Life Ring+3",
+   "firstSeen": "96-r3-castle",
+   "effect": "10% more maximum health; 7% with the plain ring",
+   "from": "Behind the large throne in the dark shrine, past Champion Gundyr, Untended Graves. From the third playthrough on",
+   "weight": 0.3,
+   "notes": "[Where it is on the route](step:96-r3-castle-life)"
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring-plus-2",
+   "name": "Covetous Silver Serpent Ring+2",
+   "firstSeen": "92-r3-settlement",
+   "effect": "30% more souls; 10% with the plain ring",
+   "from": "Corpse on a lower roof by the fire demon's square, Undead Settlement, nearest bonfire Cliff Underside. From the third playthrough on",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:92-r3-settlement-serpent)"
+  },
+  {
+   "id": "ring-chloranthy-ring-plus-2",
+   "name": "Chloranthy Ring+2",
+   "firstSeen": "92-r3-settlement",
+   "effect": "Faster stamina recovery than +1",
+   "from": "Corpse on a ledge under the first bridge, nearest bonfire Road of Sacrifices. From the third playthrough on",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:92-r3-settlement-chloranthy)"
+  },
+  {
+   "id": "ring-dark-stoneplate-ring-plus-2",
+   "name": "Dark Stoneplate Ring+2",
+   "firstSeen": "93-r3-cathedral",
+   "effect": "You take 20% less dark damage; 13% with the plain ring",
+   "from": "Corpse behind the building past the bridge, Farron Keep, nearest bonfire Keep Ruins. From the third playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:93-r3-cathedral-stoneplate)"
+  },
+  {
+   "id": "ring-ring-of-favor-plus-2",
+   "name": "Ring of Favor+2",
+   "firstSeen": "93-r3-cathedral",
+   "effect": "5% more health, 11% more stamina and 7% more carrying weight; 3, 9 and 5% with the plain ring",
+   "from": "In an alcove high on the roofs, up the tower lift, Cathedral of the Deep, nearest bonfire Cleansing Chapel. From the third playthrough on",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:93-r3-cathedral-favor)"
+  },
+  {
+   "id": "ring-ring-of-steel-protection-plus-2",
+   "name": "Ring of Steel Protection+2",
+   "firstSeen": "94-r3-lake",
+   "effect": "You take 15% less physical damage; 10% with the plain ring",
+   "from": "Corpse on a pillar below the first long bridge, nearest bonfire Catacombs of Carthus. From the third playthrough on",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:94-r3-lake-steel)"
+  },
+  {
+   "id": "ring-flame-stoneplate-ring-plus-2",
+   "name": "Flame Stoneplate Ring+2",
+   "firstSeen": "94-r3-lake",
+   "effect": "You take 20% less fire damage; 13% with the plain ring",
+   "from": "Corpse behind a false wall, past a black knight, Smouldering Lake, nearest bonfire Demon Ruins. From the third playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:94-r3-lake-flame)"
+  },
+  {
+   "id": "ring-havels-ring-plus-2",
+   "name": "Havel's Ring+2",
+   "firstSeen": "95-r3-irithyll",
+   "effect": "18% more carrying weight; 15% with the plain ring",
+   "from": "Corpse on a wooden beam below the bonfire, Irithyll, nearest bonfire Prison Tower. From the third playthrough on",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:95-r3-irithyll-havel)"
+  },
+  {
+   "id": "ring-wood-grain-ring-plus-2",
+   "name": "Wood Grain Ring+2",
+   "firstSeen": "95-r3-irithyll",
+   "effect": "Weapons wear out more slowly than with +1",
+   "from": "Corpse around the corner to the right of the outside stairs, Irithyll, nearest bonfire Distant Manor. From the third playthrough on",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:95-r3-irithyll-wood)"
+  },
+  {
+   "id": "ring-magic-stoneplate-ring-plus-2",
+   "name": "Magic Stoneplate Ring+2",
+   "firstSeen": "95-r3-irithyll",
+   "effect": "You take 20% less magic damage; 13% with the plain ring",
+   "from": "Corpse at the end of the broken stairs below the tower, nearest bonfire Profaned Capital. From the third playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:95-r3-irithyll-magic)"
+  },
+  {
+   "id": "ring-sage-ring-plus-2",
+   "name": "Sage Ring+2",
+   "firstSeen": "96-r3-castle",
+   "effect": "You cast as if you had 40 more Dexterity; 30 with the plain ring",
+   "from": "Corpse on broken stairs off the lift to the Consumed King's Garden, nearest bonfire Dancer of the Boreal Valley. From the third playthrough on",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:96-r3-castle-sage)"
+  },
+  {
+   "id": "ring-thunder-stoneplate-ring-plus-2",
+   "name": "Thunder Stoneplate Ring+2",
+   "firstSeen": "96-r3-castle",
+   "effect": "You take 20% less lightning damage; 13% with the plain ring",
+   "from": "Corpse on a roof below the lift building, Lothric Castle, nearest bonfire Dragonslayer Armour. From the third playthrough on",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:96-r3-castle-thunder)"
+  },
+  {
+   "id": "ring-wolf-ring-plus-2",
+   "name": "Wolf Ring+2",
+   "firstSeen": "91-r3-start",
+   "effect": "More poise than +1",
+   "from": "Corpse just outside the far door of the first boss arena, nearest bonfire Iudex Gundyr. From the third playthrough on",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:91-r3-start-wolf)"
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring-plus-2",
+   "name": "Covetous Gold Serpent Ring+2",
+   "firstSeen": "97-r3-peak",
+   "effect": "100 more item discovery; 50 with the plain ring",
+   "from": "Corpse on a side stairway past the boss, Archdragon Peak, nearest bonfire Nameless King. From the third playthrough on",
+   "weight": 1.2,
+   "notes": "[Where it is on the route](step:97-r3-peak-serpent)"
+  },
+  {
+   "id": "ring-lingering-dragoncrest-ring-plus-2",
+   "name": "Lingering Dragoncrest Ring+2",
+   "firstSeen": "97-r3-peak",
+   "effect": "Spells last 40% longer; 30% with the plain ring",
+   "from": "Corpse in an alcove around the dome on the roofs, nearest bonfire Grand Archives. From the third playthrough on",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:97-r3-peak-dragoncrest)"
+  }
+ ]
+}

@@ -5,13 +5,14 @@
   "series": "dark-souls",
   "platform": "pc",
   "edition": "Dark Souls III (Steam), unmodded, with both DLCs",
-  "status": "draft",
+  "status": "complete",
   "writtenThrough": null,
   "goal": "full-100",
+  "cover": "media/cover.jpg",
   "device": {
     "runsVia": "Steam, Proton",
-    "compat": "unknown",
-    "notes": "Not yet checked on this Deck.",
+    "compat": "great",
+    "notes": "Valve rates it Verified. Not yet checked on this Deck, and the mods are untested there.",
     "verified": false
   },
   "difficulty": {
@@ -21,7 +22,68 @@
   "theme": {
     "family": "dark-souls"
   },
-  "mods": [],
+  "mods": [
+    {
+      "id": "aspect-ratio",
+      "name": "Any Aspect Ratio",
+      "url": "https://www.nexusmods.com/darksouls3/mods/2509",
+      "summary": "Fills the Deck's whole screen and skips the intro. Very new.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "defaultOn": true,
+      "conflictsWith": [
+        "ds3-pause",
+        "intro-skip"
+      ]
+    },
+    {
+      "id": "ds3-pause",
+      "name": "DS3 Pause",
+      "url": "https://www.nexusmods.com/darksouls3/mods/2439",
+      "summary": "Adds a real pause. Uses the same file name as Any Aspect Ratio, so use one of the two.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "conflictsWith": [
+        "aspect-ratio"
+      ]
+    },
+    {
+      "id": "post-processing",
+      "name": "Improved Post-Processing",
+      "url": "https://www.nexusmods.com/darksouls3/mods/2160",
+      "summary": "A clearer picture with less blur and bloom. Needs a mod loader.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "defaultOn": true
+    },
+    {
+      "id": "max-drop-rate",
+      "name": "Max Drop Rate",
+      "url": "https://www.nexusmods.com/darksouls3/mods/2126",
+      "summary": "Raises covenant and rare drop chances, so the farms shrink to a few minutes. Needs a mod loader.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown",
+      "defaultOn": true
+    },
+    {
+      "id": "intro-skip",
+      "name": "darksouls3-mod",
+      "url": "https://github.com/samuel-cavalcanti/darksouls3-mod",
+      "summary": "Only skips the intro. Not needed with Any Aspect Ratio.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
   "phases": [
     "00-setup",
     "01-cemetery",
@@ -143,7 +205,175 @@
     "15-dlc",
     "16-collections"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "spells",
+      "title": "Spells",
+      "file": "data/spells.json",
+      "summaryFields": [
+        "school",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "school",
+        "effect",
+        "from",
+        "needs",
+        "uses"
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to cast it",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Focus points per cast",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Rings",
+      "file": "data/rings.json",
+      "summaryFields": [
+        "effect",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "boss-weapons",
+      "title": "Boss soul weapons",
+      "file": "data/boss-weapons.json",
+      "summaryFields": [
+        "kind",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to use it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "weak",
+        "health"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist",
+        "health",
+        "health2",
+        "souls"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weakest to",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Resists",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first run",
+          "kind": "text"
+        },
+        {
+          "key": "health2",
+          "label": "Health, second run",
+          "kind": "text"
+        },
+        {
+          "key": "souls",
+          "label": "Souls, first run",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {},
   "variant": {
     "of": "dark-souls-iii",
@@ -151,5 +381,23 @@
     "label": "Vanilla",
     "summary": "The original game.",
     "order": 0
+  },
+  "characters": {
+    "builds": [
+      "black-flame-swordsman",
+      "moonlight-sorcerer",
+      "lightning-cleric-knight",
+      "lightning-twin-blades",
+      "heavy-strength",
+      "katana-frost-scythe",
+      "chaos-pyromancer",
+      "storm-priest",
+      "crystal-scholar",
+      "halberdier",
+      "greatshield-guardian",
+      "crimson-dancer",
+      "wolf-blood-warden",
+      "deep-apostle"
+    ]
   }
 }

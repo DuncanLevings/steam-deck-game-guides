@@ -19,3 +19,9 @@ Started 2026-12-30. "Carried over" answers come from the Dark Souls 1 and 2 guid
 - Three full playthroughs
 - Builds: all six from build-candidates.md (S1 to S6), main S1 Black-flame swordsman
 - Extra mods, off by default, one or the other: Any Aspect Ratio, darksouls3-mod (intro skip)
+
+## Outline answers (2026-12-31)
+- Outline approved: 101 phases, three playthroughs
+- Builds: 14 (S1 to S12 and S14, S15 without S13 and S16), main S1 Black-flame swordsman
+- Extra mods, on by default since the owner's message of 2026-12-31 ("lets assume enabled"; DS3 Pause and darksouls3-mod stay off because they clash with or duplicate Any Aspect Ratio): Any Aspect Ratio, DS3 Pause, Improved Post-Processing, Max Drop Rate, darksouls3-mod
+- Later guides: The Convergence, Cinders and **Eclipse** (confirmed 2026-12-31). Archthrones demo, Blades of Ashina, Modern Dark Souls III Experience and Vanilla Plus: the owner asked for more information, undecided

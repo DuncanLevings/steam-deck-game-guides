@@ -198,9 +198,9 @@ Long Sword attack rating (DATA, one hand):
 - Only **Dark Sigils** cause it. Yoel gives one with each free level, up to five; Anri's rite adds three (DATA). Eight open the Usurpation ending.
 - Each death then adds hollowing equal to the number of sigils (FX).
 - No stat penalty. At 15 the character looks hollow and Hollow-infused weapons give +5 Luck each, at most two (FX).
-- Lower the hollowing with a Purging Stone or the Velka statue in the Undead Settlement; both leave the sigils (FX).
+- Lower the hollowing with a Purging Stone or the Velka statue in the Undead Settlement; both leave the sigils (DATA and FX).
 - **The Fire Keeper can heal the sigils** (Fire Keeper Soul and souls). That ends Yuria's line and the Usurpation for the cycle (FX, MI). Never do it on that route.
-- Untrue White Ring hides the look.
+- Untrue Dark Ring hides the hollow look (item text); the Untrue White Ring makes you look like a phantom.
 
 ## 13. Respec
 
@@ -297,7 +297,6 @@ Long Sword attack rating (DATA, one hand):
 
 ## 18. Unknown
 
-- **Xbox buttons**: FX, Gamepressure (pictures only), Prima and StrategyWiki tried; two of them blocked. A look at the in-game menu settles it.
 - **Whether NPC phantoms cost Estus charges.** No page found. Two searches.
 - **Stamina curve**: 160 at 40 has one source (TG); the row in the game's curves wasn't identified.
 - **Poison and Toxic loss per second**: one old test only.

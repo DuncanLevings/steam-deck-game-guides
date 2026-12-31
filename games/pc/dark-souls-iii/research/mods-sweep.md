@@ -168,3 +168,9 @@ No mod found that enlarges text or HUD.
 - Deck behaviour of every mod: no confirming report found anywhere read. Only general me3 Linux support (https://github.com/garyttierney/me3) and one Flatpak desktop guide for Convergence + Seamless Co-op (https://jeefy.dev/post/2025-12-18-ds3-mods-flatpak/), which also reports a "path too long" bug under Proton fixed by a shorter library path.
 - No me3 compatibility list for DS3 found (one web search).
 - Install method or game version where marked "not read" or not stated.
+
+## Overhaul pages read by the lead, 2026-12-31 (Nexus pages, WEB)
+- Blades of Ashina: no enemy or map changes ("a cool gear pack"); Sekiro gear sold by Issei at Firelink; Afflicted class without Estus; covenant drop chance three to four times; infinite respec; can start mid-playthrough. Fits as an optional mod with its own build on the finished guide, not a separate route.
+- Modern DS3 Experience: poise like the first game, everything buffable, hexes on both stats, bonfire menu, covenant items sold by the Handmaid, second boss trades for souls only (no NG+ needed), fewer materials, Jailers no longer drain health, fall damage -80%. Same maps. Mostly easier.
+- Vanilla Plus: 15 weapon classes, new spells, combos to 4 hits, 23 downloads files; details hidden in spoilers, not read.
+- Archthrones demo: five new worlds, 17 bosses, voiced quests, non-linear, guard counters and deflection; page says Steam Deck/Linux works; 426 bug reports.
