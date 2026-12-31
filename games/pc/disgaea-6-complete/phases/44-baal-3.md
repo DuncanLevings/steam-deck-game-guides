@@ -19,12 +19,21 @@ The hardest fight in the game. The setup below has beaten it.
 Done when: the stage is on the Dimension Guide.
 :::
 
-:::step{#44-baal-3-stat-limit kind=prep priority=required at="At the Dark Assembly" learn=hb:09-reincarnation}
-### Lift the stat limit on the Witch
-1. Reincarnate the **Witch** and buy **Stat Limit Break** (500,000,000 Karma). One Genius round from level 99,999,999 pays about 125,000,000, so save up over **four rounds**.
-2. Without it, her INT stops at **999,999,999,999**. Level her back to **99,999,999**. Have INT as high as you can: the tested clear had about **2.46 trillion**.
+:::step{#44-baal-3-stat-limit kind=prep priority=required at=Characters learn=hb:26-setups#stats-to-have-before-each-fight}
+### Check the Witch’s INT
+1. Equip her boss set and look at the status screen. The tested clear had about **2.46 trillion** INT.
+2. Stuck at **999,999,999,999**? She still needs [Stat Limit Break](step:49-strongest-1-scrolls).
+3. Lower than about 2 trillion? Work down [the list](hb:26-setups#below-the-number) first.
 
-Done when: she’s at the top level again.
+Done when: she has about 2.5 trillion INT, or you want to try with less.
+:::
+
+:::step{#44-baal-3-stars kind=prep priority=required at="At the Cheat Shop" learn=hb:01-basics#difficulty}
+### Set Enemy Strength to 0
+1. Set **Enemy Strength** to **0 stars**. At 0 his stats are about **4 to 7 trillion**, at 20 about **24 trillion**.
+2. The reward is the same, so win at 0 first. Until that win, all your gear together counts for only about 1 trillion.
+
+Done when: the Cheat Shop shows 0 stars.
 :::
 
 :::step{#44-baal-3-team kind=prep priority=required at="At the base" learn=hb:24-final-builds#the-four-who-help-her}
@@ -61,5 +70,5 @@ Done when: all five match the list.
 6. Throw the Armor Knight into reach. Use **Passionate Approach** on the Witch, attack with Majolene, then hit the Knight from **behind** with a second Elemental Burst.
 :::
 
-Done when: you have the **Neo Baal Sword**. Gear can now go past the old stat limit.
+Done when: you have the **Neo Baal Sword**. All four pieces of gear now count in full, not just the first trillion. The 20-star rematch is the guide’s [last challenge](step:52-baal-20-stars-fight).
 ::::

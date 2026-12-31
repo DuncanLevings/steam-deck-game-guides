@@ -186,7 +186,7 @@
    "id": "evility-25",
    "name": "Mermaid Chord",
    "type": "Common",
-   "effect": "More water damage per neighbouring ally",
+   "effect": "+25% water damage per adjacent ally",
    "learnedBy": "[Melodia](db:characters/char-40)",
    "points": 3,
    "mana": 100
@@ -213,7 +213,7 @@
    "id": "evility-28",
    "name": "Magical Chord",
    "type": "Common",
-   "effect": "-1% SP cost of Specials per adjacent ally",
+   "effect": "-10% SP cost of Specials per adjacent ally",
    "learnedBy": "[Melodia](db:characters/char-40)",
    "points": 3,
    "mana": 2500
@@ -384,7 +384,7 @@
    "id": "evility-50",
    "name": "Behold My Power!",
    "type": "Common",
-   "effect": "+2% damage per ally within 2 panels",
+   "effect": "+10% damage per ally within 2 panels",
    "learnedBy": "[Ivar](db:characters/char-70)",
    "points": 4,
    "mana": 5000
@@ -549,7 +549,7 @@
    "id": "evility-76",
    "name": "Wild Cry",
    "type": "Unique",
-   "effect": "Stats rise per neighbouring enemy",
+   "effect": "+10% stats per adjacent enemy",
    "learnedBy": "[Warrior](db:classes/class-1011)"
   },
   {
@@ -1085,7 +1085,7 @@
    "id": "evility-138",
    "name": "Mana Blade",
    "type": "Common",
-   "effect": "Sword attacks add 4% of INT to attack power",
+   "effect": "Sword attacks add 50% of INT to attack power",
    "learnedBy": "[Magic Knight](db:classes/class-1111), Quest: [The Way of the Sword](db:quests/quest-1121)",
    "points": 2,
    "mana": 250
@@ -1826,7 +1826,7 @@
    "id": "evility-228",
    "name": "Utilitarian",
    "type": "Innocent",
-   "effect": "Recovers SP every turn",
+   "effect": "Recovers 5% SP every turn",
    "learnedBy": "Unique Innocent"
   },
   {
@@ -3914,6 +3914,7 @@
    "name": "Defy the Strong",
    "type": "Common",
    "effect": "-10% damage from higher-level enemies",
+   "learnedBy": "[Zed](db:characters/char-10), by the end of Episode 1",
    "points": 1,
    "mana": 5000
   },
@@ -3922,6 +3923,7 @@
    "name": "Almighty Wallet",
    "type": "Common",
    "effect": "+1% stats per digit of HL earned on the current stage",
+   "learnedBy": "[Misedor](db:characters/char-30), by the end of Episode 2",
    "points": 1,
    "mana": 5000
   },
@@ -3929,7 +3931,8 @@
    "id": "evility-469",
    "name": "Power of (Fake) Love",
    "type": "Common",
-   "effect": "+1% stats per adjacent unit of the opposite gender",
+   "effect": "+10% stats per adjacent unit of the opposite gender",
+   "learnedBy": "[Melodia](db:characters/char-40), by the end of Episode 3",
    "points": 2,
    "mana": 5000
   },
@@ -3938,6 +3941,7 @@
    "name": "Winning is Justice",
    "type": "Common",
    "effect": "+1% damage per clear of the current stage, max 50%",
+   "learnedBy": "[Piyori](db:characters/char-50), by the end of Episode 4",
    "points": 3,
    "mana": 5000
   },
@@ -3946,6 +3950,7 @@
    "name": "Pretty Curriculum",
    "type": "Common",
    "effect": "Attacks lower the target's ATK by 10% for 3 turns",
+   "learnedBy": "[Majolene](db:characters/char-60), by the end of Episode 5",
    "points": 1,
    "mana": 5000
   },
@@ -3954,6 +3959,7 @@
    "name": "Disposable Income",
    "type": "Common",
    "effect": "+20% damage, but lose HL equal to 1% of damage dealt",
+   "learnedBy": "[Misedor](db:characters/char-30), by the end of Episode 6",
    "points": 2,
    "mana": 5000
   },
@@ -3962,6 +3968,7 @@
    "name": "World is Mine",
    "type": "Common",
    "effect": "+30% EXP, HL and Mana gain",
+   "learnedBy": "[Melodia](db:characters/char-40), by the end of Episode 7",
    "points": 1,
    "mana": 5000
   },
@@ -3970,6 +3977,7 @@
    "name": "Super Hero Soul",
    "type": "Common",
    "effect": "+50% damage when HP is below 10%",
+   "learnedBy": "[Piyori](db:characters/char-50), by the end of Episode 8",
    "points": 2,
    "mana": 5000
   },
@@ -3978,6 +3986,7 @@
    "name": "Indomitable Spirit",
    "type": "Common",
    "effect": "50% chance to survive fatal damage with 1 HP",
+   "learnedBy": "[Majolene](db:characters/char-60), by the end of Episode 9",
    "points": 3,
    "mana": 5000
   },
@@ -3986,6 +3995,7 @@
    "name": "God Killer",
    "type": "Common",
    "effect": "+50% damage against Gods",
+   "learnedBy": "[Zed](db:characters/char-10), by the end of Episode 10",
    "points": 1,
    "mana": 5000
   },
@@ -3994,6 +4004,7 @@
    "name": "Relentless Pursuit",
    "type": "Common",
    "effect": "+2 movement at turn start if no ally is within 1 panel",
+   "learnedBy": "[Ivar](db:characters/char-70), by the end of Act 2, Episode 1",
    "points": 1,
    "mana": 5000
   },
@@ -4002,6 +4013,7 @@
    "name": "Face the Formidable",
    "type": "Common",
    "effect": "+20% attack against bosses",
+   "learnedBy": "[Ivar](db:characters/char-70), by the end of Act 2, Episode 2",
    "points": 1,
    "mana": 5000
   },
@@ -4010,6 +4022,7 @@
    "name": "Sibling Love",
    "type": "Common",
    "effect": "+25% damage while adjacent to a sibling",
+   "learnedBy": "[Bieko](db:characters/char-20), by the end of Act 2, Episode 3",
    "points": 1,
    "mana": 5000
   },
@@ -4018,6 +4031,7 @@
    "name": "Infinite Reincarnation",
    "type": "Common",
    "effect": "+1% stats per Super Reincarnation, up to 30%",
+   "learnedBy": "[Zed](db:characters/char-10), by the end of Act 2, Episode 4",
    "points": 2,
    "mana": 5000
   },
@@ -4501,7 +4515,7 @@
    "id": "evility-583",
    "name": "Final Boss Setting",
    "type": "Unique",
-   "effect": "+2% attack power from allies within 2 panels",
+   "effect": "+10% attack power per ally within 2 panels",
    "learnedBy": "[Desco](db:characters/char-590)"
   },
   {
@@ -4648,7 +4662,7 @@
    "id": "evility-600",
    "name": "Precious People",
    "type": "Common",
-   "effect": "+1% attack power per adjacent ally",
+   "effect": "+20% attack power per adjacent ally",
    "learnedBy": "[Usalia](db:characters/char-610)",
    "points": 6,
    "mana": 5000

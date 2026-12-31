@@ -57,7 +57,7 @@ Done when: two subdued Statisticians are in the farm.
 1. Repeat **13-5** until one attacker kills the boss in a single hit.
 2. Move to **14-5**. Put [Magic Collection](db:evilities/evility-98) on the Witch for SP.
 3. Claim every level D-Merit as you pass it.
-4. When the Witch reaches **6,000**, buy **Elemental Burst**. Do the same for the Mecha Girl’s **Full Strike**.
+4. When the Witch reaches **6,000**, buy **Elemental Burst**. Do the same for the Mecha Girl’s **Full Strike**. Then put spare Mana into the **level** of both at the Skill Shop, as far as their SP cost allows.
 5. Leave it on auto-repeat with the game on screen, plugged in.
 
 Done when: all ten are level 9,999.

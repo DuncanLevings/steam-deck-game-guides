@@ -36,7 +36,7 @@ Done when: only repeating quests are left, or only ones that wait for an Item Wo
 :::step{#46-hospital-quests-counters kind=grind priority=optional at="Quest Shop, on auto over many evenings" est=30m learn=hb:08-hospital-quests#quests grants="The last few entries on the quest list" ifSkipped="Nothing else depends on them; the list keeps a few gaps"}
 ### Optional: Finish the longest quest counters
 1. Each is the last quest of its chain: report the smaller ones (10, 100, 1,000) as you pass them.
-2. **Super Reincarnate 1,000 times**: a few levels at the Juice Bar, reincarnate, repeat. Even players with every other record have skipped it.
+2. **Super Reincarnate 1,000 times**: use a unit **outside your ten**. A few levels at the Juice Bar, reincarnate, repeat. Even players with every other record have skipped it.
 3. **10,000 stages on auto-repeat** and **10,000 auto-battle wins**: leave a short stage running at 32×.
 
 Done when: the three are reported, or you’ve had enough.

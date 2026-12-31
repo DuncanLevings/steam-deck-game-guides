@@ -57,6 +57,15 @@ The prize has the same tier as the item, so dive **Rakshasa** ones.
 
 Trade spare items and Innocents to the Item Worlder for **Item Points**. Buy Innocents first, then attack and range for your final weapons.
 
+## Stats from Item Points
+
+The Item Worlder also sells raw stats for one item. The largest size, **TOO MUCH**, costs 100,000,000 points a time and appears late in the game.
+
+- The gain follows the item's current stat, **Innocents included**. Put eight maxed Innocents of that stat in first, then take them out again.
+- A stat at **0** doesn't grow until an Innocent adds to it.
+- One stat stops at 999,999,999,999 on an item. Weapon Mastery 100 triples what it gives you.
+- Until the final superboss is beaten, all your gear together counts for only about 1 trillion. After that, all four items count in full.
+
 ## Common mistakes
 
 - Using **Divers** to reach floor 100 with an item below level 80. They add no levels, so you meet the plain Item God without the prize.

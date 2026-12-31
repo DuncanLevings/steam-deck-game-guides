@@ -28,6 +28,15 @@ Full lists with URLs are in the capture files. IDs are stable.
 | P02 | "Rakshasa Baal Easy Clear Guide", https://imgur.com/a/NDbYMY6 | raw/imgur-baal-rakshasa.md, raw/baal-rakshasa/ | Ten screenshots and text from the owner; its videos were not seen |
 | F01–F19 | Baal, Dimension stages, Martial trials: YouTube pages. Transcripts read for F01, F02, F10, F12; the rest are titles and descriptions | agent-f-fights.md | No video watched |
 | H01–H22 | Rank 39 and 40 gear, item record, unique Innocents: GameFAQs threads, inviso87's spreadsheet, Japanese blogs, game data | agent-g-gear.md | Mostly the original Switch version |
+| J01 | west-east.blog.jp parts 24 to 28, 2021, https://west-east.blog.jp/archives/28932730.html | endgame.md | Read by an agent |
+| J02 | enamel9x, 20-star win and comments, 2021-04-29, https://enamel9x.doorblog.jp/archives/2151885.html | endgame.md | Read in full; video not watched |
+| J03 | prinny0go, 0-star win and 20-star notes, 2021, https://ameblo.jp/prinny0go/entry-12695163866.html | endgame.md | Eight posts read by an agent |
+| J04 | sekaijyusaya, 0-star and 20-star wins, 2021-11-30, https://sekaijyusaya.hatenablog.com/entry/2021/11/30/190633 | endgame.md | Read by an agent |
+| J05 | prinnybomb, 0-star win at 7.7 trillion ATK, 2025-05-13, https://prinnybomb.hatenablog.com/entry/2025/05/13/221303 | endgame.md | Read by an agent |
+| J06 | utane-channel, Steam version, gear with Item Points, 2022, https://utane-channel.hatenablog.com/entry/2022/07/24/190000 | endgame.md | Read by an agent; found no win |
+| J07 | Search extract on a 20-star win; the page itself was not opened | endgame.md | Lead only |
+| J08 | GameFAQs topic 80206866, 0-star and 20-star wins by palatinae, Evility list by TheBlackX | raw/gamefaqs-80206866.md | Pasted by the owner; read in full |
+| J09 | GameFAQs topic 79431252 by TeemoSlayer: item and stat caps | raw/gamefaqs-79431252.md | Pasted by the owner; read in full |
 
 ## Missing
 

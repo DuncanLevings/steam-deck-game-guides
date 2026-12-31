@@ -24,7 +24,8 @@ Done when: newborns arrive subdued.
 1. Buy missing kinds at the **Item Worlder** with Item Points.
 2. Breed two at a time and combine the young. Empty the farm before it reaches 10.
 3. You need: **Statistician** 900 for ten units, **Professional** 1,000, **Cryophile** 100 for the Witch, and **Witch Doctor**, **Drainer** and **Alchemist** at 100 for the Mecha Girl.
-4. Fill every other slot with the stat your unit uses.
+4. Breed eight **Tutors** up to **99,999,999** each. Eight are enough for the whole game: you move them from item to item when you buy INT.
+5. Fill every other slot with the stat your unit uses.
 
 Done when: the [final builds](hb:24-final-builds) have their Innocents.
 :::

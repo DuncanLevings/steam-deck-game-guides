@@ -42,3 +42,30 @@ All carry [Kill with Water](db:evilities/evility-272) and [Bodyguards](db:evilit
 - **Thief**: Pretty Phantom Thief, Teleport, Lucky Finger, Treasure Appraisal.
 
 Everyone with a free Unique slot takes **Lovely Song**: ten copies add 30% stats.
+
+## Normal-attack team
+
+This is a long project. You need eight **Combo Makers**, farmed like Freezer in the item that keeps them, [Dominant Smile](db:evilities/evility-64) from **Etna** at level 5,000, and Piercing Shot and Power Shot from random Super Reincarnations.
+
+A player wrote down this 20-star win in full. Two attackers do everything with normal attacks and eight supports feed them. The first three forms fell in 18 to 32 combo hits.
+
+**Two attackers**, both Prinnies, with swords, in the **Ability Squad**. The stronger one showed about 9.7 trillion ATK, 9.1 trillion INT and 6.6 trillion HIT on the status screen:
+
+- **Unique**: [Support Attack](db:evilities/evility-106), [Bushido](db:evilities/evility-130).
+- **Common** (22): [Mermaid Chord](db:evilities/evility-25), [Spirit Gun](db:evilities/evility-141), [Piercing Shot](db:evilities/evility-293), [Hawk Eye](db:evilities/evility-113), [Double Up](db:evilities/evility-102), [Mana Blade](db:evilities/evility-138), [Face the Formidable](db:evilities/evility-478), [Body by Sardines](db:evilities/evility-568), [Longhorn](db:evilities/evility-198).
+- **Gear**: the **Neo Baal Sword** and three **Trapezohedrons**, at 999,999,999,999 ATK and INT. Innocents: a **Combo Maker** in each of the four items, **Cryophile** and **Professional**.
+
+**Supports**, seven in the **Prinny Squad**, so they count as Prinnies, and one Prinny in the Ability Squad. Between them their gear held eight **Sumo Wrestlers**:
+
+- **Everyone** (15): [Kill with Water](db:evilities/evility-272), [Lucky Song](db:evilities/evility-165), Mermaid Chord, Face the Formidable, Body by Sardines.
+- **Two War Ladies** add [Marking](db:evilities/evility-117), Mana Blade and [Power Shot](db:evilities/evility-292). Unique: [Psychic Force](db:evilities/evility-142).
+- **Four Thieves** add [Dominant Smile](db:evilities/evility-64), Double Up and Power Shot. Unique: [Lovely Song](db:evilities/evility-160).
+- **Two more Prinnies** copy the War Ladies. Unique: [Spreading Miasma](db:evilities/evility-166).
+
+**How it plays**
+
+1. Forms 1 to 3: stack all eight supports on the weaker attacker and hit with that tower first. The other attacker stands beside it and goes second.
+2. Form 4: four Thieves throw the four elites into a straight line in front of Baal. Put the tower next to the line and the stronger attacker **in** it, so Piercing Shot hits everyone.
+3. Use **End Turn**, not Execute: Support Attack is limited per turn. This is the opposite of the Witch’s plan.
+
+With your ten, **Zed** and **Valvatorez** can take the attacker places with swords, in the Prinny Squad. That swap is untested.

@@ -11,6 +11,17 @@ Two Item World achievements. Both need boss floors, so do them on the same weapo
 
 ::area[Preparation]{ends="you enter the weapon"}
 
+:::step{#31-carnage-gear-teachers kind=prep priority=required at="At the Juice Bar and Skill Shop" learn=hb:24-final-builds}
+### Level the characters who teach the boss Evilities
+1. Give these five stored EXP until level **5,000**: **Fuka**, **Rozalin**, **Piyori**, **Etna** and **Girl Laharl**.
+2. Fuka: [Pretty Phantom Thief](db:evilities/evility-581). Rozalin: [Hidden Cruelty](db:evilities/evility-539).
+3. Piyori: [Critical Charge](db:evilities/evility-35) and [Justice Prevails!](db:evilities/evility-36). Etna: [Taunt](db:evilities/evility-63).
+4. Girl Laharl: [Bodyguards](db:evilities/evility-543) and [Listen To My Song!](db:evilities/evility-546).
+5. Buy each one, then make scrolls as you need them. All of them come up again in the superboss fights.
+
+Done when: the seven are bought.
+:::
+
 :::step{#31-carnage-gear-thief kind=prep priority=required at="At the Skill Shop" learn=hb:15-item-world#stealing}
 ### Prepare the Thief
 1. Buy [Pretty Phantom Thief](db:evilities/evility-581) for **Fuka** and make a scroll for your **Thief**.

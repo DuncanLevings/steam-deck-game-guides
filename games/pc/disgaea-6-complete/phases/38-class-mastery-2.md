@@ -22,7 +22,7 @@ Done when: you can pay for one unit’s 22 classes, or the time is up.
 :::step{#38-class-mastery-2-supports kind=grind priority=required at="At the Juice Bar" est=60m learn=hb:24-final-builds}
 ### Master 22 classes on the five supports
 1. Order: **Melodia**, **Clergy**, **Pleinair**, **Thief**, **Armor Knight**.
-2. Equip **Lovely Song** on every support with a free Unique slot.
+2. Pass **Equip Unique Evility** with each, then equip **Lovely Song** in the free slot.
 
 Done when: all five have 22 Evility points.
 :::
@@ -34,6 +34,7 @@ Done when: all five have 22 Evility points.
 1. Reincarnate each support once, so the mastered classes count from level 1.
 2. Put the Cheat Shop into **EXP** and repeat **14-5** with your attackers in front.
 3. Leave it on auto-repeat with the game on screen, plugged in.
+4. At the top, everyone switches to the [levelling set](hb:26-setups#levelling-set-22-points).
 
 Done when: all ten are level 99,999,999.
 :::

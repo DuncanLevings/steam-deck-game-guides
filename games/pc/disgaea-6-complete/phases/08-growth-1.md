@@ -28,6 +28,15 @@ Done when: the Samurai is unlocked.
 Done when: the Mecha Girl is in the ten.
 :::
 
+:::step{#08-growth-1-setup kind=prep priority=required at="At the Skill Shop" learn=hb:26-setups#early-set-8-points}
+### Equip your early set
+1. Open [Setups by stage](hb:26-setups#early-set-8-points).
+2. Equip what you can already buy and skip the rest.
+3. The guide sends you back there as more opens up.
+
+Done when: your attackers have their early set, or as much of it as you can buy.
+:::
+
 :::step{#08-growth-1-levels kind=grind priority=optional at="2-3 on auto-repeat" est=25m grants="The level cap, and Mana for reincarnation" ifSkipped="Later stages take longer; stay at 1 star through Episode 7" learn=hb:22-levelling affects="09-episode-6-map-6-5,10-episode-7-map-7-4"}
 ### Optional: Reach the level cap on 2-3
 1. Claim the **Lv 99** and **Lv 250** D-Merits: 1,000 and 2,500 Karma for each unit.

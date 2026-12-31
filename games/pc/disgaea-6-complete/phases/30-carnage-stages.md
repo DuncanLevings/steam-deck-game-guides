@@ -7,7 +7,7 @@ est: 75m
 recommendedLevel: "300,000 to 5,000,000"
 ---
 
-Five stages of level 300,000 to 5,000,000. At level 9,999,999, one player cleared all five with a single unit on auto-battle. Play them by hand if you’re lower.
+Five stages of level 300,000 to 5,000,000. At level 9,999,999, one player cleared all five with a single unit on auto-battle, at about **67 billion** in its main stat. Play them by hand if you’re lower.
 
 ::area[Carnage Dimension]{ends="you clear Carnage V"}
 

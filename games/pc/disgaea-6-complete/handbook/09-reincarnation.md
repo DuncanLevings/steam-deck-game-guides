@@ -55,6 +55,7 @@ Damage Dealt Up **EX1 to EX4** give +100% each. They open after single hits of 1
 - Karma follows your level, so several quick rounds pay as much as one long one.
 - Restart a level 1 unit on [2-3](db:stages/stage-203) or give it stored EXP at the Juice Bar.
 - [Infinite Reincarnation](db:evilities/evility-480) gives +1% stats per reincarnation, up to 30%.
+- On the climb that counts, wear the [growth set](hb:26-setups#growth-set-22-points).
 
 ## Stat caps
 
@@ -63,6 +64,7 @@ Damage Dealt Up **EX1 to EX4** give +100% each. They open after single hits of 1
 | ATK, DEF, INT, RES, HIT, SPD | 999,999,999,999 (just under 1 trillion) |
 | The same, after Stat Limit Break | Up to 99,999,999,999,999 (just under 100 trillion) |
 | HP and SP | About 100 quintillion |
-| One stat on one item | 999,999,999,999, or ten times that once the final superboss is beaten |
+| One stat on one item | 999,999,999,999, tripled at Weapon Mastery 100 |
+| That stat from all gear together | About 1 trillion until the final superboss is beaten |
 
-**Stat Limit Break** costs 500,000,000 Karma and opens after Rakshasa V. Its description promises one extra digit, but the game's own limit has room for two. If a stat stops again just under 10 trillion, look for the purchase a second time.
+**Stat Limit Break** costs 500,000,000 Karma and opens after Rakshasa V. Its description promises one extra digit, but players have gone well past 10 trillion with it, up to about **32 trillion** ATK.

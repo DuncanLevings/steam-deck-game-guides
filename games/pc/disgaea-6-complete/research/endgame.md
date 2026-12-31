@@ -49,6 +49,19 @@ Names checked against the game data. One Galaxy Mage does the damage; four other
 - **Bill first:** "Make Everyone Friends For a Day!" (50 Mana), 100% team attacks on the next map.
 - **Play:** throw every enemy except the Armor Knight into one line. Place the team; the two Assist units and Melodia stay out of the tower. Elemental Burst on the line, throw the Armor Knight into reach, Melodia's extra turn, second Elemental Burst.
 
+### 20 stars
+
+- **His stats:** 0 stars about 4 trillion on form 1, up to 7 or 8 on the last [J01, J03, J05]. 20 stars: about 24 trillion from form 1 [J01, J03]; one comment saw 47 trillion [J02].
+- **Wins:** ATK 32 trillion on six attackers, easy by hand, lost on auto [J04]. About 30 trillion in someone else's video [J03]. About 18 trillion on the status screen, 30 in battle [J07, search extract only]. J02 won within a day of the patch and says four items with ATK and INT at the limit are enough.
+- **Losses:** about 4 trillion was hopeless [J03].
+- **Kits:** Support Attack with Combo Maker x3 and Freezer [J02, J04]; an Elemental Burst team on auto [F08]. F08 gives no stats, so the INT target for the Witch is carried over from the ATK figures.
+- **Best documented win [J08]:** two Prinnies; the stronger had 9.686 trillion ATK, 9.1 trillion INT, 6.595 trillion HIT in town, doubled in battle; full lists in handbook 24. Costs match the data (22 points each).
+- **Item cap [J09]:** 1 trillion per item after the 0-star win, 3 trillion with mastery 100; 1 trillion from all items before it. J08's figures agree. The 9,999,999,999,999 limit in gamedefine is therefore not the item's own stat.
+- **Witch target of 12 trillion INT:** scaled from P02 (2.46 trillion against about 5 trillion) to 24 trillion. Our estimate.
+- **Order:** the growth phases 49 and 50 now come before the final fight.
+- **Gear:** TOO MUCH costs 100,000,000 points (itemstrengthen 36-43). With eight maxed Innocents: 171 to 294 purchases per stat, 1.6 to 1.7 billion points an hour at 13 stars on the Final Trial [J06].
+- **Reward for 20 stars:** none mentioned by anyone.
+
 ## Rakshasa V
 
 Ten enemies. Eight take damage only from attacks and can't be thrown; nine are immune to Sleep, Amnesia and Charm [E08]. Use a Mecha Girl's Full Strike carrying Paralysis, Weaken and Poison, and throw attackers back to the base panel after each action [E12, E14].

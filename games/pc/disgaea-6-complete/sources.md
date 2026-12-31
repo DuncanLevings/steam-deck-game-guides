@@ -24,6 +24,8 @@ All read 2026-12-30. NS = Switch version, JP = Japanese.
 - [S16] AT GAMES parts 50 to 53 (JP, descriptions only) — https://www.youtube.com/watch?v=sjBEg7MGH2c — used for: Geo notes on the Dimension stages and Martial trials
 - [S17] XenoID, Backs Gaming Channel and Primalliquid (descriptions and transcripts) — https://www.youtube.com/watch?v=N7ZIDSSCYRc, https://www.youtube.com/watch?v=M8BBVo9dxKg, https://www.youtube.com/watch?v=ghfgXhWNIPI — used for: last form of Baal, Rakshasa V on auto
 - [S18] inviso87's Data Shop+ spreadsheet (NS) — https://docs.google.com/spreadsheets/d/1WWpgn5jFhVivCvEdIMY3qMJGjhj7wV1A2OrexNUHzxA — used for: item record, one-source items, unique Innocents
+- [S21] GameFAQs threads on Baal at 20 stars (NS) — https://gamefaqs.gamespot.com/boards/300979-disgaea-6-defiance-of-destiny/80206866 and /79431252 — used for: the normal-attack team, item stat caps
+- [S20] Japanese blogs on Baal at 20 stars and on gear stats — https://enamel9x.doorblog.jp/archives/2151885.html, https://sekaijyusaya.hatenablog.com/entry/2021/11/30/190633, https://ameblo.jp/prinny0go/entry-12695163866.html, https://utane-channel.hatenablog.com/entry/2022/07/24/190000 — used for: the 20-star rematch, Item Point upgrades
 - [S19] GameFAQs item collection threads (NS) — https://gamefaqs.gamespot.com/boards/300979-disgaea-6-defiance-of-destiny/79653647 and /81155196 — used for: rarities in the item record
 
 The full list of smaller sources is in `research/source-manifest.md` and `research/device-compat.md`.
@@ -36,4 +38,6 @@ The full list of smaller sources is in `research/source-manifest.md` and `resear
 - Super Reincarnation as the source of unsold Evilities: fits the game data and two guides; the data isn't labelled.
 - Item World Scholar: S3 says a research trip counts when it starts. No second source. The step has a fallback.
 - Postlude battle 8: sources disagree on whether Flonne or Etna goes first. The guide goes for whichever can die in one turn.
+- Baal at 20 stars: the Witch's 12 trillion INT is our estimate, scaled from the 0-star win. The best documented win used two sword attackers at 9.7 trillion ATK.
+- The story and levelling sets are our own choices from the game's Evility data, not a tested build.
 - Enemy Strength per star: about 21% in one derivation, 24% in another. The guide says roughly a fifth.

@@ -11,6 +11,14 @@ Optional work on your two new farming stages, before the last episode of Act 1.
 
 ::area[Farming stages]{ends="you go on to Episode 10"}
 
+:::step{#13-growth-2-setup kind=prep priority=required at="At the Skill Shop" learn=hb:26-setups#story-set-up-to-12-points}
+### Update your Evilities
+1. Move each unit from the early set toward its [story set](hb:26-setups#story-set-up-to-12-points), as far as its points go.
+2. New since last time: the **Sea Angel’s** [Happy Song](db:evilities/evility-161) for the supports, and [World is Mine](db:evilities/evility-473) from Melodia.
+
+Done when: every unit has the best it can buy.
+:::
+
 :::step{#13-growth-2-levels kind=grind priority=optional at="9-3 on auto-repeat" est=20m grants="The level cap" ifSkipped="Lower Enemy Strength to 1 star for Episode 10" learn=hb:22-levelling affects=14-episode-10-map-10-5}
 ### Optional: Reach the level cap on 9-3
 1. Use fire: the five enemies are weak to it.

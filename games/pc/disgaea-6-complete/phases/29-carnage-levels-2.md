@@ -20,6 +20,16 @@ The same ladder, ending on the five-boss stage.
 Done when: you clear Carnage 14-5 on auto-battle.
 :::
 
+:::step{#29-carnage-levels-2-growth-set kind=collect priority=required at="At the Quest Shop and Skill Shop" learn=hb:26-setups#growth-set-22-points}
+### Collect the growth Evilities
+1. They raise what every level gives, so get them before the big climbs. The [growth set](hb:26-setups#growth-set-22-points) lists them.
+2. The three big ones for each stat are quest rewards. The quests only ask to see a unit with **500,000**, **2,000,000** and **10,000,000** in that stat, which yours pass on Carnage.
+3. Do **INT**, **ATK** and **HIT** first, then **DEF**, **RES** and **SPD**. Report, accept, report again until each chain ends.
+4. One copy is enough: make scrolls at the Skill Shop.
+
+Done when: you have all five for INT, ATK and HIT.
+:::
+
 :::step{#29-carnage-levels-2-cap kind=grind priority=required at="14-5 on Carnage" est=45m learn=hb:22-levelling#exp-bonuses}
 ### Reach level 9,999,999
 1. Raise Enemy Strength as your damage grows.

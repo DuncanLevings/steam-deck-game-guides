@@ -34,6 +34,8 @@ Mastering classes adds up to 10 more, for **22**. Reincarnating doesn't take poi
 
 Bonuses of the same kind add up. Bonuses of different kinds multiply. So "more attack" plus "more damage" beats two of either. One Japanese test found that total stat bonuses stop at +100%.
 
+What to equip on each unit at each stage is in [Setups by stage](hb:26-setups).
+
 ## Worth having
 
 - **EXP**: [Happy Song](db:evilities/evility-161), [SR Volunteer](db:evilities/evility-549).

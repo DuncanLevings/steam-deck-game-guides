@@ -50,6 +50,15 @@ Done when: Class Master has appeared. If it hasn’t, it can wait until the thre
 Done when: all five have their top rank and are level 9,999.
 :::
 
+:::step{#22-class-cleanup-setup kind=prep priority=required at="At the Juice Bar and Skill Shop" learn=hb:26-setups}
+### Complete the 12-point sets
+1. Raise each unit’s own class, and **Sea Angel**, to **5 stars** at the Juice Bar: the best class Evilities open at ranks 4 and 5.
+2. Finish every unit’s [story set](hb:26-setups#story-set-up-to-12-points) with its **12** points. Make scrolls for what one character teaches.
+3. The Witch swaps **Magic Booster** for [Infinite Reincarnation](db:evilities/evility-480): it doesn’t affect Elemental Burst.
+
+Done when: all ten use their 12 points.
+:::
+
 :::step{#22-class-cleanup-unique-slot kind=unlock priority=required at="At the Dark Assembly" learn=hb:14-evilities}
 ### Pass Equip Unique Evility
 1. A unit needs one class at **6 stars** first. Raise **Sea Angel** on each of your ten as HL allows.

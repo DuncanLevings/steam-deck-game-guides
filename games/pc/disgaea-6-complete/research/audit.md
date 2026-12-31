@@ -9,6 +9,7 @@
 | Two independent fact-checks, phases and handbook | 34 findings; those the data or a source supports were fixed |
 | Third fact-check, rewritten endgame | 18 findings, all acted on |
 | Final review, late phases and route order | 11 findings, all acted on: top class ranks, Karma for Stat Limit Break, relevelling after class mastery, Statistician farm, 16× before 32× |
+| Route walk, Episode 5 to 20-star Baal | 12 findings, all acted on: D-Merits before the final climb, gear and mastery before the 0-star fight, growth Evilities collected on Carnage, early sets, teachers' levels, backup team details |
 | Coverage | 46 achievements and every listed collectible mapped |
 | App at 1280 × 712, largest font | 89 pages, 322 steps: no overflow, no errors; repeated after the fixes |
 
@@ -36,6 +37,8 @@
 - A player report of a Rakshasa Barefoot X: not found; the rule comes from the emblem case and the item ranks.
 - Whether the 50% item collection quest counts rarities.
 - Whether Super Reincarnation offers the element page as creation does; the steps have a fallback.
+- The Witch's INT target for Baal at 20 stars is scaled from the 0-star clear.
+- Story and levelling sets are chosen from the data; no player reported these exact lists.
 - Level of gear on the DLC bosses at 20 stars (one source).
 - No video was watched. Four auto-generated transcripts were read.
 - Nothing has been played on a Steam Deck.

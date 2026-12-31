@@ -14,7 +14,7 @@ The last level cap. Attackers first, then supports.
 :::step{#35-rakshasa-levels-2-cap kind=grind priority=required at="14-5 on Rakshasa" est=60m learn=hb:22-levelling achievement=where-the-levels-end}
 ### Reach level 99,999,999
 1. Raise Enemy Strength until the bosses reach the cap. More stars than that only slow you down: one guide stops at **7**.
-2. Every unit: Statistician 900, [Happy Song](db:evilities/evility-161), and [Study Maniac](db:evilities/evility-379) if a reincarnation or scroll gave you one.
+2. Every unit: Statistician 900, [Happy Song](db:evilities/evility-161), and the [levelling set](hb:26-setups#levelling-set-22-points). Study Evilities help only the unit that lands the kill.
 3. Leave it on auto-repeat with the game on screen, plugged in.
 
 Done when: your ten are level 99,999,999.

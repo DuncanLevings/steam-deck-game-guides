@@ -24,7 +24,8 @@ Done when: you can pay for one unit’s 22 classes, or the time is up.
 1. Order: **Witch**, **Mecha Girl**, **Zed**, **Majolene**, **Valvatorez**.
 2. Raise every class to **6 stars**. Claim the class D-Merits after each unit.
 3. Reincarnate the unit afterwards: the bonus to base stats counts from level 1.
-4. Buy each class’s Evilities at the Skill Shop when you need them.
+4. Pass **Equip Unique Evility** (100,000 Mana) with each of them that hasn’t: the **Witch** needs two Unique slots for the last superboss.
+5. Buy each class’s Evilities at the Skill Shop when you need them.
 
 Done when: all five have 22 Evility points.
 :::
@@ -33,10 +34,11 @@ Done when: all five have 22 Evility points.
 
 :::step{#37-class-mastery-1-levels kind=grind priority=required at="14-5 on Rakshasa" est=20m learn=hb:22-levelling}
 ### Level the attackers back up
-1. Put the Cheat Shop back into **EXP**.
-2. Start on early Rakshasa boss stages, or give each unit stored EXP at the Juice Bar.
-3. Finish on **14-5**.
-4. Leave it on auto-repeat with the game on screen, plugged in.
+1. Before the first level, equip the [growth set](hb:26-setups#growth-set-22-points), with whichever of the five you own. The other units fight.
+2. Put the Cheat Shop back into **EXP**.
+3. Start on early Rakshasa boss stages, or give each unit stored EXP at the Juice Bar.
+4. Finish on **14-5**.
+5. Leave it on auto-repeat with the game on screen, plugged in.
 
 Done when: the five are level 99,999,999.
 :::
