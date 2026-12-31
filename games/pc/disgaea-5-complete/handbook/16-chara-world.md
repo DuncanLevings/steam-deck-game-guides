@@ -35,7 +35,7 @@ Chara World is a board game inside one character. A run makes that character per
 Reach the Goal in time and you enter the bonus room. Pick one reward:
 
 - **Learn Evility**: one of five random Common Evilities. The usual first pick.
-- **Evility Slot +1**: up to 5 extra slots in total.
+- **Evility Slot +1**: up to 5 extra slots per character, on any difficulty. See [Evility slots](hb:07-evilities#slots-and-how-to-get-more).
 - **Move +1** (up to 2), **Counter +1** (up to 2), **Jump +5**, **Throw** +1 range and height, **Critical +5** (up to 30).
 - **Equipment Aptitude**: +2/3/4/5% by difficulty.
 - **Weapon Mastery**: one grade up, to S.

@@ -11,7 +11,7 @@ Finish [Class Master round 1's growth runs](step:051-class-master-1-growth) befo
 
 ::area[At the base]{ends="you start farming"}
 
-::::step{#050-extracts-10m-setup at="On arrival" kind=prep priority=required est=10m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#support-evilities"}
+::::step{#050-extracts-10m-setup at="On arrival" kind=prep priority=required est=10m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#support-evilities,hb:07-evilities#slots-and-how-to-get-more" verify="Whether one Common Evility can span both rows of slots is untested; the setup fits either way. To be confirmed while playing"}
 ### Prepare group extract use and a baseline
 1. At base, record **ATK, DEF, INT, RES, HIT and SPD** for each of the **five Lv9999 attackers** with gear and Evilities that boost displayed stats removed. Use the same squad and reading setup at every check, then restore combat gear before battles. Record any known earlier Extract, Shard and Chara World stat gains alongside the baseline. Mark earlier gains as unknown if you lack a record.
 2. On a unit whose **Maid rank 6** access is complete, visit the **Skill Shop** and learn **Licensed Caregiver** for that unit, using the displayed Mana price. Equip it in the **Evility** menu. If no attacker can equip it yet, finish that mastery/skill purchase before banking large extract batches.
@@ -19,8 +19,10 @@ Finish [Class Master round 1's growth runs](step:051-class-master-1-growth) befo
 4. **Sage setup for Asagi:**
    - **Gear.** Equip your strongest **INT staff** in the main slot and **Megaphone** in the secondary slot for surrenders. Get it from [the capture quests](step:038-extracts-1-rewards). Strengthen **Land Decimator** at the **Skill Shop** while you can still afford repeated casts.
    - **Unique Evilities.** Keep native **Mass Blaster**. Add **[Twin Heads](db:evilities/evility-2200)** (mastered Twin Dragon) first to cast twice without moving, then **[Bullying](db:evilities/evility-2020)** (mastered Imp) for +30% damage to enemies at or below your level. With a fourth slot, add **[Magic Bundle](db:evilities/evility-1030)** (mastered Magician) if you can afford 50% more SP. Buy each for **10,000 Mana** at **Skill Shop → Learn Evility**. If the Sage needs a slot, pass **Equip Unique Evility** at the **Strategy Assembly** for **10,000 Mana**. For one more, have the Sage land the killing blow in [Overture of Downfall](step:045-carnage-dimension-overture).
-   - **First 12 Common slots.** Equip **[Shaking Excitement](db:evilities/evility-1014)** (Warrior rank 5), **[Purgatory](db:evilities/evility-1222)** (Dark Knight rank 3) and **[Desperation](db:evilities/evility-2123)** (Felynn rank 4), 4 slots each. Shaking Excitement gives +3% stats per enemy, so the 100 enemies here reach the **+100%** Evility and squad cap without Heavy Stance. Desperation lowers DEF, so swap it out if counterattacks kill the Sage.
-   - **At 17 slots.** Add **[Mana Scarcity](db:evilities/evility-4052)** (4 slots, scroll from [16-3](step:027-final-episode-map-16-3)) and **[Unstable Power](db:evilities/evility-4080)** (1 slot, random **Learn Evility** offer on Demon Lord Chara World or harder).
+   - **First 14 Common slots.** The menu shows two rows of 10. Fill them with **[Shaking Excitement](db:evilities/evility-1014)** (Warrior rank 5), **[Purgatory](db:evilities/evility-1222)** (Dark Knight rank 3) and **[Desperation](db:evilities/evility-2123)** (Felynn rank 4), 4 slots each: the first two in the top row, Desperation in the second. If one Evility can span both rows, 12 slots are enough. Shaking Excitement gives +3% stats per enemy, so the 100 enemies here reach the **+100%** Evility and squad cap without Heavy Stance. Desperation lowers DEF, so swap it out if counterattacks kill the Sage.
+   - **With 2 spare in the top row.** Add **[Unstable Power](db:evilities/evility-4080)** and **[Convert Force](db:evilities/evility-4081)** (1 slot each, random **Learn Evility** offers on Demon Lord Chara World or harder).
+   - **At 18 slots.** Add **[Mana Scarcity](db:evilities/evility-4052)** (4 slots, scroll from [16-3](step:027-final-episode-map-16-3)) next to Desperation in the second row.
+   - **Short on slots?** Pick **Evility Slot +1** on the Sage's own Chara World runs, up to five times. [Evility slots](hb:07-evilities#slots-and-how-to-get-more) lists every source.
    - **Crits.** Eat a [homemade curry](hb:15-curry#homemade-curry) with **100 Thimbles** as other ingredients for Purgatory, and put up to **100 Professional** on the Sage's gear.
 5. **Two supports for Asagi:** bring a **Professor** for **Magic Boost** and a **Lv30+ Maid** for **Afternoon Tea**. Both stand next to the Sage.
    - Equip **[Softening Aura](db:evilities/evility-2072)** (Slumber Cat rank 3) on both so Land Decimator can't hurt them. If a support lacks it, train Slumber Cat before using that support here.
@@ -30,14 +32,14 @@ Finish [Class Master round 1's growth runs](step:051-class-master-1-growth) befo
 6. Set **Enemy Strength 0 stars**, heal and save in your main slot. Do not assume a 20-star farm is efficient before your capturer can handle it.
 
 :::variant{when="!mod:overlord-v3"}
-**At 20 Common slots**, add **[Ambush](db:evilities/evility-4055)** (2 slots) and **[Convert Force](db:evilities/evility-4081)** (1 slot) to the Sage. Both are random **Learn Evility** offers: Ambush from Demon Chara World up, Convert Force from Demon Lord up.
+**At 20 Common slots**, use Shaking Excitement, Purgatory and **[Ambush](db:evilities/evility-4055)** (2 slots) in the top row. Put Desperation, Mana Scarcity, Unstable Power and Convert Force in the second. Ambush is a random **Learn Evility** offer from Demon Chara World up.
 :::
 
 :::variant{when="mod:overlord-v3"}
-**At 20 Common slots**, add **[Ambush](db:evilities/evility-4055)**, **[Convert Force](db:evilities/evility-4081)** and **[Taste of Victory](db:evilities/evility-4090)** (1 slot each) to the Sage. All are random **Learn Evility** offers: Ambush and Taste of Victory from Demon Chara World up, Convert Force from Demon Lord up.
+**At 20 Common slots**, use Shaking Excitement, Purgatory, **[Ambush](db:evilities/evility-4055)** and Convert Force in the top row. Put Desperation, Mana Scarcity, Unstable Power and **[Taste of Victory](db:evilities/evility-4090)** in the second. Ambush and Taste of Victory take 1 slot each and are random **Learn Evility** offers from Demon Chara World up.
 :::
 
-**Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest.
+**Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest. [Finding one in a long list](hb:07-evilities#finding-one-in-a-long-list) gives the menu order.
 
 - **Unique, Skill Shop → Learn Evility.** Each costs **10,000 Mana**, needs **six filled stars** in the class and goes in a Unique slot:
   - **Twin Heads**: Twin Dragon (Zwei Head → Yelbeghen)

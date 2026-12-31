@@ -19,3 +19,5 @@ Supersedes the Heavy Stance and Magic Bundle picks above. Owner's setup: one Sag
 - Angel Song and Relaxation on supports depend on mastery trained in 054 or later, so 050 treats them as upgrades. Calculated from data and sources; not play-tested.
 
 Names, tier names and Chara World tiers rechecked 2026-12-30 against base and Overlord `Skill.dat` and `char.dat` [D01][D03]: all match. Added to 050 and 056 after the owner could not find some of them.
+
+Slots and sources (2026-12-30): handbook 07 now holds the full reference. Common slots 5 + 7 + 5 + 3 and the four Unique slots agree across D70 p05, RF and the Steam 101 guide [S12]. D70 says any Chara World difficulty counts for the slot reward. Class order and tier names come from base `char.dat` and `Skill.dat` [D03]; the on-screen list order hasn't been seen. Loadouts are laid out for two rows of 10.

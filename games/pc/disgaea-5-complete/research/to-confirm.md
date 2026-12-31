@@ -14,6 +14,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: device-compat.md SD-12; the CD5E thread [S18] has no Linux notes, and no Proton report was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
+### 050-extracts-10m-setup (Common slot rows)
+- **Question**: Can one Common Evility span the two rows of 10 slots?
+- **Seen 2026-12-30**: the owner's unit has a full first row (4 + 4 + 2) and 5 slots in the second.
+- **Tried**: [S22] 4.3 writes its sets as two groups of 10 (Commons 1 and Commons 2), which suggests not. No source in the library states the rule.
+- **Unchecked**: equip a 4-slot Evility with only 2 slots left in the first row. The written setups fit either way.
+
 ### overlord-skill-animations (device test)
 - **Question**: Is Overlord Edition V3 what makes skill animations always skip, and does the quest hint's button still let a skipped skill count as watched?
 - **Seen 2026-12-18**: on the Deck with V3, animations always skip and the effects setting has no effect (owner).

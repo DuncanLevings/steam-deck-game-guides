@@ -10,12 +10,13 @@ Keep your five attackers and five trained supports. Mastering a class unlocks le
 
 ::area[At the base]{ends="you start the test battle"}
 
-:::step{#056-support-build-slots at="First, with Overture repeats as needed" kind=unlock priority=required est=20m learn="hb:12-dark-assembly,hb:07-evilities"}
+:::step{#056-support-build-slots at="First, with Overture repeats as needed" kind=unlock priority=required est=20m learn="hb:12-dark-assembly,hb:07-evilities#slots-and-how-to-get-more"}
 ### Open the team's acquired Unique Evility slots
 1. At the **Strategy Assembly**, select each of the **five attackers** and pass **Equip Unique Evility** for **10,000 Mana** if not already passed on that unit. Repeat for supports needing acquired Unique passives. Record each unit separately; the bill is not a party-wide unlock.
 2. For a support whose active setup needs **Angel Song and Evil Eye as acquired Unique Evilities** besides its native one, also earn its direct killing-blow slot from [Overture of Downfall](step:045-carnage-dimension-overture). Repeat the map with your trained damage carry, weaken the Prinny Overlord, then have the intended support land the final blow. Keep it healed and finish normally; never use an explosion shortcut for this reward.
 3. Do not repeat the kill for a unit already credited; that boss gives each character only one slot. Count a native Angel Song/Evil Eye already active rather than buying a duplicate.
 4. Heal and save between finishers. If a support cannot finish the boss safely, train/improve its gear using the existing loop before returning; do not claim a slot from another unit's kill.
+5. The last Unique slot comes later, from [the final Carnage quest](step:063-evil-god-void-dark). For more **Common** slots, pick **Evility Slot +1** in each unit's own Chara World bonus room, up to five times. [Miss Evil](step:064-aptitude-1-miss-evil) adds up to three more.
 
 Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
 :::
@@ -33,7 +34,7 @@ Done when: all five attackers have the Assembly slot, and each intended support 
    - **Metallia or Pram, spell damage:** add **Magic Bundle**, then **Mass Blaster** for groups or **Bushido** for one target. Bring **Magic Boost** support. Keep Metallia available for capture when she is in Revenge Mode.
 4. Use remaining Common slots for **Softening Aura** if the attacker stands inside allied attacks or **Explorer** for Item World trips. For a damage-only preset, add **[Magical Boost](db:evilities/evility-4054)** from *Demon Lord Chara World* on casters, or **[Desperation](db:evilities/evility-2123)** (Felynn, 4 slots) on a unit that can finish safely before taking hits. Once other bonuses already put your attack stat at its cap, swap out Heavy Stance for damage or utility.
 
-**Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest.
+**Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest. [Finding one in a long list](hb:07-evilities#finding-one-in-a-long-list) gives the menu order.
 
 - **Unique, Skill Shop → Learn Evility.** Each costs **10,000 Mana**, needs **six filled stars** in the class and goes in a Unique slot:
   - **Twin Heads**: Twin Dragon (Zwei Head → Yelbeghen)
@@ -92,7 +93,7 @@ Done when: if Android is on your team, her saved gun preset has Firepower Mode, 
 5. Keep a **Maid Lv30+** with **Afternoon Tea** for another ally action. This is an active class skill, not a Common Evility automatically learned through mastery on every support. Keep **Christo** for adjacency support and healing; his accuracy effect helps ordinary attacks.
 6. If a trained second **Sage Lv50+** already owns **Multi Attack**, it can add another attack to farming rotations. It is an optional role swap, not a prerequisite that forces another class change here.
 
-**Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest.
+**Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest. [Finding one in a long list](hb:07-evilities#finding-one-in-a-long-list) gives the menu order.
 
 - **Unique, Skill Shop → Learn Evility.** Each costs **10,000 Mana**, needs **six filled stars** in the class and goes in a Unique slot:
   - **Angel Song**: Celestial Host (Angel Page → Angel Lord)

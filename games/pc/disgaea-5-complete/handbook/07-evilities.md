@@ -27,6 +27,103 @@ In a unit's **Evility** menu:
 
 Evility **Secret Scrolls** (quest rewards and other sources) teach a specific Evility when used.
 
+## Slots and how to get more
+
+Slots belong to **one character**. Earning one on your Sage gives nothing to anyone else.
+
+### Common slots, up to 20
+
+- **Start:** 5.
+- **Levels:** +1 each at **50, 100, 300, 1,000, 2,000, 5,000 and 9,999**, for 12 in all. You keep them through Reincarnation.
+- **Chara World:** up to **+5**. Reach the Goal and pick **Evility Slot +1** in the [bonus room](hb:16-chara-world#the-bonus-room). Any difficulty counts, so use cheap **Demon** runs.
+- **Miss Evil:** up to **+3**, one for each of the first three wins on that character. She is a rare spawn on **Super Overlord** Chara World. Your first win unlocks the bill **Challenge an Evil Person!** (**10,000 Mana**), which makes her appear on the next Super Overlord run.
+
+The menu shows Common slots as **two rows of 10**. Plan each row so its costs add up to 10 or less, such as 4 + 4 + 2.
+
+### Unique slots, up to 4
+
+- **First:** built in, and it holds the character's own Unique Evility.
+- **Second:** after the main story, pass **Equip Unique Evility** at the **Strategy Assembly** for **10,000 Mana**. Pass it separately for each character.
+- **Third:** land the killing blow on the boss of :spoiler[**Attack of the Carnage Dimension → Overture of Downfall**]. See [the post-game step](step:045-carnage-dimension-overture).
+- **Fourth:** land the killing blow on the boss of :spoiler[**Evil God of Tyranny**], the last Carnage quest. See [its battle step](step:063-evil-god-void-dark).
+
+Each boss gives a character one slot at most. You can repeat the maps with a different finisher.
+
+## Where each kind comes from
+
+:::variant{when="!mod:classic-enhanced"}
+- **Class Common:** **Skill Shop → Learn Evility**. That character must reach the class rank as a main class or subclass. Rank 2 costs 100 Mana, rank 3 costs 250, rank 4 costs 1,000, rank 5 costs 2,500 and rank 6 costs 5,000. A few later classes differ.
+- **Class Unique:** fill all **six stars** in the class on that character, then pay **10,000 Mana** at **Learn Evility**. It needs a Unique slot.
+- **Generic Common:** a small set, such as the ailment vaccines, is in the Skill Shop for everyone.
+- **Chara World Common:** not sold in the Skill Shop. Pick **Learn Evility** in the bonus room, which offers **five random Commons** from that difficulty or lower. Repeat runs until the one you want appears.
+- **Secret Scrolls:** quests and One Time Bonuses give some. You can also make one from an Evility someone already knows with **Transfer Evility** in the bonus room.
+- **Squad Evilities:** members of some squads learn these by battling.
+
+The [Evility database](db:evilities) lists the source, Mana and slots for each one.
+:::
+
+:::variant{when="mod:classic-enhanced"}
+Common Evilities, including class ones, come from **Chara World**. Use **Learn Evility** in the bonus room, which offers five at random. The [Evility database](db:evilities) shows the difficulty each one needs.
+:::
+
+## Finding one in a long list
+
+1. Open the menu on the character who will use it. If it isn't there, check that character's stars in the class first.
+2. Check the class in the [Evility database](db:evilities), then use the class order below. Class Evilities are stored in this order, with humanoids first and monsters after. If your menu groups them another way, match the Mana or slot cost instead.
+3. Look for generic and Chara World Evilities away from the class ones.
+4. Use **Save Evility Settings** once the set is equipped, so you only search once per character.
+
+Your menus may show a class by a tier name. These are the lowest → highest tiers.
+
+### Humanoid classes, in order
+
+- Warrior (Fighter → Battle Master)
+- Valkyrie (Lady Fighter → Iron Maiden)
+- Magician (Novice Skull → Ultimate Skull)
+- Witch (Red Mage → Galaxy Mage)
+- Martial Artist (Fury Fatalist → Boulevard Fighter)
+- Fight Mistress (Wind Spinner → God Buster)
+- Clergy (Heretic → Anti-Messiah)
+- Cleric (Healer → Saint)
+- Thief (Thief → Master Thief)
+- Maid (Maid → Maid-of-All-Work)
+- Archer (Archer → Freischutz)
+- Gunner (Gunner → Desperado)
+- Ninja (Genin → Shadow Master)
+- Lady Samurai (Exorcist → Blade Master)
+- Armor Knight (Coral Knight → Diamond Knight)
+- Magic Knight (Magic Knight → Space Knight)
+- Celestial Host (Angel Page → Angel Lord)
+- Professor (Professor → Mother Brain)
+- Wrestler (Lightweight → Bigbangweight)
+- Pirate (Pirate → Jolly Roger)
+- Sage (Genius → Fortuna)
+- Dark Knight (Devil Fencer → Dark Paladin)
+
+### Monster classes, in order
+
+- Prinny (Pvt. Prinny → Prinny God)
+- Imp (Imp → Azazel)
+- Orc (Petite Orc → Shadow Orc)
+- Rabbit (Pvt. Rabbit → Marshal Rabbit)
+- Fairy (Pixie → Titania)
+- Sludge (Green Slime → Black Pudding)
+- Slumber Cat (Catsaber → Lord Cat God)
+- Winged Warrior (Mothman → Unknown)
+- Undead (Zombie → Zombie King)
+- Shroom (Eryngi → Eryndom)
+- Flora Beast (Alraune → Parthenocissus)
+- Felynn (Nekomata → Bastet)
+- Sea Angel (Clio → Erato)
+- Succubus (Empusa → Lilith)
+- Chimera (Anubis → Ra)
+- Nether Noble (Minotaur → Behemoth)
+- Bear (Grizzly → Orangadang)
+- Dragon King (Ifrit → Agni)
+- Nine-Tails (Mythic Fox → White Fox)
+- Twin Dragon (Zwei Head → Yelbeghen)
+- Horseman (Kill Rider → Odin)
+
 ## Key Evilities
 
 Early on, useful picks from the classes you'll have:
@@ -41,3 +138,4 @@ Early on, useful picks from the classes you'll have:
 
 - Pouring Mana into Strengthen Skill on a unit with little SP, which makes the skill unusable.
 - Keeping unneeded Evilities instead of converting them back into Mana.
+- Earning slots on the wrong character. Bills, bonus rooms and killing blows only count for the one who does them.
