@@ -1,0 +1,989 @@
+{
+ "id": "enemies",
+ "entries": [
+  {
+   "id": "tangle",
+   "name": "Tangle",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "70 / 119 / 168",
+   "damage": "20 / 27 / 34",
+   "how": "Zigzags at you. One or two hits kill it",
+   "drops": "[Root](db:goods/root) 40%, [Vine](db:goods/vine) 40%",
+   "quest": "10 kills, 6,000 gold"
+  },
+  {
+   "id": "golem-baby-slime",
+   "name": "Golem Baby Slime",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "10 / 17 / 24",
+   "damage": "20 / 27 / 34",
+   "how": "Comes in packs; any hit kills it",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%",
+   "egg": "35 kills"
+  },
+  {
+   "id": "golem-slime",
+   "name": "Golem Slime",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "80 / 136 / 192",
+   "damage": "20 / 27 / 34",
+   "how": "Leaps and swallows you. Block the leap, or roll to break out",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%"
+  },
+  {
+   "id": "golem-turret",
+   "name": "Golem Turret",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "70 / 119 / 168",
+   "damage": "20 / 27 / 34",
+   "how": "Lines up with you, then fires. Attack from its side",
+   "drops": "[Iron Bar](db:goods/iron-bar) 40%, [Whetstone](db:goods/whetstone) 40%, [Glass Lenses](db:goods/glass-lenses) 40%, [Water Sphere](db:goods/water-sphere) 40%",
+   "quest": "10 kills, 6,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "broken-golem-turret",
+   "name": "Broken Golem Turret",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "70 / 119 / 168",
+   "damage": "20 / 27 / 34",
+   "how": "Fixed in place. Fires three shots up, down, left or right; stand diagonal to it",
+   "drops": "[Iron Bar](db:goods/iron-bar) 40%, [Teethstone](db:goods/teethstone) 40%, [Glass Lenses](db:goods/glass-lenses) 40%, [Water Sphere](db:goods/water-sphere) 40%"
+  },
+  {
+   "id": "golem-butler",
+   "name": "Golem Butler",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "140 / 238 / 336",
+   "damage": "20 / 27 / 34",
+   "drops": "[Teethstone](db:goods/teethstone) 40%, [Glass Lenses](db:goods/glass-lenses) 40%, [Crystallized Energy](db:goods/crystallized-energy) 40%, [Water Sphere](db:goods/water-sphere) 40%",
+   "quest": "5 kills, 12,000 gold"
+  },
+  {
+   "id": "broken-golem-butler",
+   "name": "Broken Golem Butler",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "100 / 170 / 240",
+   "drops": "[Teethstone](db:goods/teethstone) 40%, [Water Sphere](db:goods/water-sphere) 40%, [Crystallized Energy](db:goods/crystallized-energy) 20%, [Golem Core](db:goods/golem-core) 10%"
+  },
+  {
+   "id": "golem-soldier",
+   "name": "Golem Soldier",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "140 / 238 / 336",
+   "damage": "30 / 41 / 51",
+   "drops": "[Iron Bar](db:goods/iron-bar) 40%, [Golem Core](db:goods/golem-core) 40%, [Crystallized Energy](db:goods/crystallized-energy) 20%, [Hardened Steel](db:goods/hardened-steel) 20%",
+   "quest": "10 kills, 6,000 gold"
+  },
+  {
+   "id": "flying-repair-golem",
+   "name": "Flying Repair Golem",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "70 / 119 / 168",
+   "damage": "20 / 27 / 34",
+   "how": "Flies at you, steals dropped loot and backs off. Kill it to get the loot back",
+   "drops": "[Iron Bar](db:goods/iron-bar) 40%, [Whetstone](db:goods/whetstone) 40%, [Teethstone](db:goods/teethstone) 40%",
+   "quest": "10 kills, 6,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "hermit-slime",
+   "name": "Hermit Slime",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "140 / 238 / 336",
+   "damage": "30 / 41 / 51",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%, [Teethstone](db:goods/teethstone) 40%, [Crystallized Energy](db:goods/crystallized-energy) 40%",
+   "quest": "5 kills, 12,000 gold"
+  },
+  {
+   "id": "golem-kamikaze",
+   "name": "Golem Kamikaze",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "10 / 17 / 24",
+   "damage": "30 / 41 / 51",
+   "how": "Leaps at you from short range, even over pits. Roll as it leaps, or shoot it first",
+   "drops": "[Vine](db:goods/vine) 40%, [Iron Bar](db:goods/iron-bar) 40%, [Crystallized Energy](db:goods/crystallized-energy) 40%",
+   "quest": "5 kills, 18,000 gold"
+  },
+  {
+   "id": "flying-golem-kamikaze",
+   "name": "Flying Golem Kamikaze",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "70 / 119 / 168",
+   "damage": "30 / 41 / 51",
+   "drops": "[Iron Bar](db:goods/iron-bar) 40%, [Teethstone](db:goods/teethstone) 40%, [Water Sphere](db:goods/water-sphere) 40%",
+   "quest": "10 kills, 6,000 gold"
+  },
+  {
+   "id": "golem-head",
+   "name": "Golem Head",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon",
+   "health": "140 / 238 / 336",
+   "damage": "30 / 41 / 51",
+   "how": "Rolls at you and only takes damage while stunned. Let it hit a wall or rock, or block it",
+   "drops": "[Teethstone](db:goods/teethstone) 40%, [Golem Core](db:goods/golem-core) 40%, [Crystal Rock](db:goods/crystal-rock) 40%, [Crystallized Energy](db:goods/crystallized-energy) 20%"
+  },
+  {
+   "id": "golem-warrior",
+   "name": "Golem Warrior",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "golem",
+    "miniboss"
+   ],
+   "where": "Golem Dungeon, floor 1 miniboss",
+   "health": "600",
+   "damage": "40",
+   "how": "Swings a crystal mace up close and sends a shock wave from range. Stay close, roll the swing",
+   "drops": "[Broken Sword](db:goods/broken-sword) 100%, [Golem Core](db:goods/golem-core) 100%, [Crystallized Energy](db:goods/crystallized-energy) 100%, [Hardened Steel](db:goods/hardened-steel) 100%"
+  },
+  {
+   "id": "corrupted-golem-warrior",
+   "name": "Corrupted Golem Warrior",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "golem",
+    "miniboss"
+   ],
+   "where": "Golem Dungeon, floor 2 miniboss",
+   "health": "1,800",
+   "damage": "80",
+   "how": "As the Golem Warrior, but vanishes after several hits and swings as it reappears. Roll when it returns",
+   "drops": "[Iron Bar](db:goods/iron-bar) 100%, [Golem Core](db:goods/golem-core) 100%, [Golem Chisel](db:goods/golem-chisel) 100%, [Rune Tool](db:goods/rune-tool) 100%"
+  },
+  {
+   "id": "forest-baby-slime",
+   "name": "Forest Baby Slime",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "10 / 17 / 24",
+   "damage": "30 / 41 / 51",
+   "how": "Comes in packs; any hit kills it. Leaves poison",
+   "drops": "[Venom Jelly](db:goods/venom-jelly) 40%, [Rich Jelly](db:goods/rich-jelly) 40%",
+   "egg": "35 kills"
+  },
+  {
+   "id": "forest-slime",
+   "name": "Forest Slime",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "120 / 204 / 288",
+   "damage": "70 / 95 / 120",
+   "how": "As the Golem Slime, with poison",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%, [Venom Jelly](db:goods/venom-jelly) 40%"
+  },
+  {
+   "id": "forest-tangle",
+   "name": "Forest Tangle",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "200 / 340 / 480",
+   "damage": "70 / 95 / 120",
+   "drops": "[Life Fluid](db:goods/life-fluid) 40%, [Plant Flesh](db:goods/plant-flesh) 30%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "seeder",
+   "name": "Seeder",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "100 / 170 / 240",
+   "damage": "50 / 68 / 86",
+   "drops": "[Life Fluid](db:goods/life-fluid) 40%, [Magic Wood](db:goods/magic-wood) 40%, [Plant Flesh](db:goods/plant-flesh) 30%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "blade-tree-sprout",
+   "name": "Blade Tree Sprout",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "400 / 680 / 960",
+   "damage": "80 / 108 / 137",
+   "how": "Throws its leaf fast from range. Close in after the throw",
+   "drops": "[Blade Leaves](db:goods/blade-leaves) 40%, [Life Fluid](db:goods/life-fluid) 40%, [Magic Wood](db:goods/magic-wood) 30%",
+   "quest": "10 kills, 24,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "wind-tree",
+   "name": "Wind Tree",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "200 / 340 / 480",
+   "damage": "80 / 108 / 137",
+   "how": "Sends homing gusts that push you. Roll through them",
+   "drops": "[Strong Leaves](db:goods/strong-leaves) 40%, [Life Fluid](db:goods/life-fluid) 40%, [Plant Flesh](db:goods/plant-flesh) 30%",
+   "quest": "10 kills, 24,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "fruit-turret",
+   "name": "Fruit Turret",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "200 / 340 / 480",
+   "damage": "50 / 68 / 86",
+   "drops": "[Light Essence](db:goods/light-essence) 40%, [Petals](db:goods/petals) 40%, [Plant Flesh](db:goods/plant-flesh) 30%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "spore-bush",
+   "name": "Spore Bush",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "200 / 340 / 480",
+   "damage": "50 / 68 / 86",
+   "drops": "[Magic Mushroom](db:goods/magic-mushroom) 40%, [Venomous Spores](db:goods/venomous-spores) 40%, [Life Fluid](db:goods/life-fluid) 40%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "venomous-tangle",
+   "name": "Venomous Tangle",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "400 / 680 / 960",
+   "damage": "30 / 41 / 51",
+   "how": "Poisonous, with long whips. Shoot it or stay out of reach",
+   "drops": "[Pure Acid](db:goods/pure-acid) 40%, [Life Fluid](db:goods/life-fluid) 40%, [Plant Flesh](db:goods/plant-flesh) 30%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "landscaper",
+   "name": "Landscaper",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "200 / 340 / 480",
+   "damage": "50 / 68 / 86",
+   "drops": "[Life Fluid](db:goods/life-fluid) 40%, [Pure Acid](db:goods/pure-acid) 40%, [Magic Wood](db:goods/magic-wood) 30%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "spinning-mushroom",
+   "name": "Spinning Mushroom",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon",
+   "health": "200 / 340 / 480",
+   "damage": "50 / 68 / 86",
+   "drops": "[Magic Mushroom](db:goods/magic-mushroom) 40%, [Venomous Spores](db:goods/venomous-spores) 40%, [Life Fluid](db:goods/life-fluid) 30%",
+   "quest": "10 kills, 24,000 gold"
+  },
+  {
+   "id": "mavu-tree",
+   "name": "Mavu Tree",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest",
+    "miniboss"
+   ],
+   "where": "Forest Dungeon, floor 1 miniboss",
+   "health": "1,700",
+   "damage": "80",
+   "how": "Never moves. Good target for a bow",
+   "drops": "[Magic Wood](db:goods/magic-wood) 100%, [Plant Flesh](db:goods/plant-flesh) 100%, [Life Fluid](db:goods/life-fluid) 100%, [Forest Fruits](db:goods/forest-fruits) 100%"
+  },
+  {
+   "id": "corrupted-mavu-tree",
+   "name": "Corrupted Mavu Tree",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest",
+    "miniboss"
+   ],
+   "where": "Forest Dungeon, floor 2 miniboss",
+   "health": "5,100",
+   "damage": "120",
+   "how": "Never moves. Good target for a bow",
+   "drops": "[Magic Wood](db:goods/magic-wood) 100%, [Old Bulb](db:goods/old-bulb) 100%, [Preserved Root](db:goods/preserved-root) 100%, [Forest Fruits](db:goods/forest-fruits) 100%"
+  },
+  {
+   "id": "desert-baby-slime",
+   "name": "Desert Baby Slime",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "10 / 17 / 24",
+   "damage": "80 / 108 / 137",
+   "how": "Comes in packs; any hit kills it. Leaves fire",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%, [Fire Jelly](db:goods/fire-jelly) 40%",
+   "egg": "35 kills"
+  },
+  {
+   "id": "desert-slime",
+   "name": "Desert Slime",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "400 / 680 / 960",
+   "damage": "80 / 108 / 137",
+   "how": "As the Golem Slime, with fire",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%, [Fire Jelly](db:goods/fire-jelly) 40%"
+  },
+  {
+   "id": "cloth-tangle",
+   "name": "Cloth Tangle",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "600 / 1,020 / 1,440",
+   "damage": "80 / 108 / 137",
+   "how": "Shoots diagonally only. Attack from above, below or the side",
+   "drops": "[Fireproof Cloth](db:goods/fireproof-cloth) 50%, [Diamagnetic Sand](db:goods/diamagnetic-sand) 40%, [Flammable Dust](db:goods/flammable-dust) 40%",
+   "quest": "10 kills, 40,000 gold"
+  },
+  {
+   "id": "fire-puppet",
+   "name": "Fire Puppet",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "600 / 1,020 / 1,440",
+   "damage": "80 / 108 / 137",
+   "drops": "[Fire Gem](db:goods/fire-gem) 40%, [Diamagnetic Sand](db:goods/diamagnetic-sand) 40%, [Flammable Dust](db:goods/flammable-dust) 40%, [Fireproof Cloth](db:goods/fireproof-cloth) 40%",
+   "quest": "10 kills, 40,000 gold"
+  },
+  {
+   "id": "magician-puppet",
+   "name": "Magician Puppet",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "600 / 1,020 / 1,440",
+   "damage": "80 / 108 / 137",
+   "drops": "[Fire Gem](db:goods/fire-gem) 40%, [Diamagnetic Sand](db:goods/diamagnetic-sand) 40%, [Desert Rope](db:goods/desert-rope) 40%, [Flammable Dust](db:goods/flammable-dust) 40%",
+   "quest": "10 kills, 40,000 gold"
+  },
+  {
+   "id": "bard-puppet",
+   "name": "Bard Puppet",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "600 / 1,020 / 1,440",
+   "damage": "80 / 108 / 137",
+   "drops": "[Fire Gem](db:goods/fire-gem) 40%, [Diamagnetic Sand](db:goods/diamagnetic-sand) 40%, [Flammable Dust](db:goods/flammable-dust) 30%",
+   "quest": "10 kills, 40,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "mother-golem",
+   "name": "Mother Golem",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "1,200 / 2,040 / 2,880",
+   "damage": "120 / 162 / 205",
+   "how": "Sends out small elementals",
+   "drops": "[Desert Steel Sheet](db:goods/desert-steel-sheet) 40%, [Magnetic Core](db:goods/magnetic-core) 40%, [Volcanic Stone](db:goods/volcanic-stone) 40%",
+   "quest": "10 kills, 40,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "lava-catapult",
+   "name": "Lava Catapult",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "1,200 / 2,040 / 2,880",
+   "damage": "120 / 162 / 205",
+   "how": "Rolls quickly, then opens to lob lava",
+   "drops": "[Desert Steel Sheet](db:goods/desert-steel-sheet) 40%, [Magnetic Core](db:goods/magnetic-core) 40%, [Magnetite](db:goods/magnetite) 40%",
+   "quest": "10 kills, 40,000 gold"
+  },
+  {
+   "id": "patrol-golem",
+   "name": "Patrol Golem",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "1,200 / 2,040 / 2,880",
+   "damage": "120 / 162 / 205",
+   "drops": "[Desert Steel Sheet](db:goods/desert-steel-sheet) 50%, [Magnetic Core](db:goods/magnetic-core) 50%, [Magnetite](db:goods/magnetite) 30%, [Volcanic Stone](db:goods/volcanic-stone) 30%",
+   "quest": "10 kills, 40,000 gold"
+  },
+  {
+   "id": "katamari-golem",
+   "name": "Katamari Golem",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon",
+   "health": "1,200 / 2,040 / 2,880",
+   "damage": "120 / 162 / 205",
+   "how": "Rolls in a straight line, then stops for under a second. Hit it in the stop",
+   "drops": "[Desert Steel Sheet](db:goods/desert-steel-sheet) 40%, [Magnetic Core](db:goods/magnetic-core) 40%, [Magnetite](db:goods/magnetite) 40%, [Insulating Dust](db:goods/insulating-dust) 40%",
+   "quest": "10 kills, 40,000 gold"
+  },
+  {
+   "id": "hexa",
+   "name": "Hexa",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert",
+    "miniboss"
+   ],
+   "where": "Desert Dungeon, floor 1 miniboss",
+   "health": "5,000",
+   "damage": "120",
+   "how": "Teleports and fires three burning shots at a time. Keep rolling between shots",
+   "drops": "[Chilled Lava](db:goods/chilled-lava) 100%, [Fireproof Cloth](db:goods/fireproof-cloth) 100%, [Desert Steel Sheet](db:goods/desert-steel-sheet) 100%, [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine) 100%"
+  },
+  {
+   "id": "corrupted-hexa",
+   "name": "Corrupted Hexa",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert",
+    "miniboss"
+   ],
+   "where": "Desert Dungeon, floor 2 miniboss",
+   "health": "14,000",
+   "damage": "240",
+   "how": "Three burning shots with teleports, then a beam that turns round the room. Roll through the beam",
+   "drops": "[Chilled Lava](db:goods/chilled-lava) 100%, [Fireproof Cloth](db:goods/fireproof-cloth) 100%, [Desert Steel Ingot](db:goods/desert-steel-ingot) 100%, [Fire Gem](db:goods/fire-gem) 100%"
+  },
+  {
+   "id": "tech-baby-slime",
+   "name": "Tech Baby Slime",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "30 / 51 / 72",
+   "damage": "120 / 162 / 205",
+   "how": "Comes in packs; small. Leaves electricity",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%, [Electric Jelly](db:goods/electric-jelly) 40%",
+   "egg": "35 kills"
+  },
+  {
+   "id": "tech-slime",
+   "name": "Tech Slime",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,000 / 1,700 / 2,400",
+   "damage": "120 / 162 / 205",
+   "how": "As the Golem Slime, with electricity",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 40%, [Electric Jelly](db:goods/electric-jelly) 40%"
+  },
+  {
+   "id": "tech-tangle",
+   "name": "Tech Tangle",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,600 / 2,720 / 3,840",
+   "damage": "120 / 162 / 205",
+   "how": "Slow. Pulses electricity around itself every few seconds; step out, then hit",
+   "drops": "[Wires](db:goods/wires) 50%, [Broken Battery](db:goods/broken-battery) 30%, [Crystal Shards](db:goods/crystal-shards) 30%",
+   "quest": "10 kills, 90,000 gold"
+  },
+  {
+   "id": "tech-turret",
+   "name": "Tech Turret",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,600 / 2,720 / 3,840",
+   "damage": "120 / 162 / 205",
+   "how": "Fires a beam up, down, left or right. Attack from a diagonal",
+   "drops": "[Gold Strands](db:goods/gold-strands) 40%, [Plastic Film](db:goods/plastic-film) 40%, [Mercury](db:goods/mercury) 40%",
+   "quest": "10 kills, 90,000 gold"
+  },
+  {
+   "id": "recharger",
+   "name": "Recharger",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,600 / 2,720 / 3,840",
+   "damage": "120 / 162 / 205",
+   "how": "Revives dead enemies in its room. Kill it first, unless you are farming kills",
+   "drops": "[Broken Battery](db:goods/broken-battery) 40%, [Tesla Coil Engine](db:goods/tesla-coil-engine) 40%, [Welding Rods](db:goods/welding-rods) 40%",
+   "quest": "10 kills, 90,000 gold",
+   "egg": "10 kills"
+  },
+  {
+   "id": "repair-drone",
+   "name": "Repair Drone",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,600 / 2,720 / 3,840",
+   "damage": "120 / 162 / 205",
+   "drops": "[Broken Battery](db:goods/broken-battery) 40%, [Conductor Metal](db:goods/conductor-metal) 40%, [Welding Rods](db:goods/welding-rods) 40%"
+  },
+  {
+   "id": "graaf-generator",
+   "name": "Graaf Generator",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,600 / 2,720 / 3,840",
+   "damage": "120 / 162 / 205",
+   "drops": "[Energy Capacitor](db:goods/energy-capacitor) 40%, [Tesla Coil Engine](db:goods/tesla-coil-engine) 40%, [Wires](db:goods/wires) 40%",
+   "egg": "10 kills"
+  },
+  {
+   "id": "death-generator",
+   "name": "Death Generator",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "3,200 / 5,440 / 7,680",
+   "damage": "180 / 243 / 308",
+   "how": "Slow electric whip up close. Red wave: it cannot be hurt. Blue wave: hit it",
+   "drops": "[Tesla Coil Engine](db:goods/tesla-coil-engine) 40%, [Energy Capacitor](db:goods/energy-capacitor) 40%, [Wires](db:goods/wires) 40%, [Welding Rods](db:goods/welding-rods) 40%",
+   "quest": "10 kills, 90,000 gold"
+  },
+  {
+   "id": "electric-post",
+   "name": "Electric Post",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "1,600 / 2,720 / 3,840",
+   "damage": "120 / 162 / 205",
+   "how": "Never moves",
+   "drops": "[Tesla Coil Engine](db:goods/tesla-coil-engine) 40%, [Conductor Metal](db:goods/conductor-metal) 40%, [Mercury](db:goods/mercury) 40%, [Welding Rods](db:goods/welding-rods) 40%",
+   "quest": "10 kills, 90,000 gold"
+  },
+  {
+   "id": "electromagnetic-ball",
+   "name": "Electromagnetic Ball",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon",
+   "health": "3,200 / 5,440 / 7,680",
+   "damage": "180 / 243 / 308",
+   "how": "Hurts on touch. Dies by itself once the rest of the room is dead",
+   "quest": "10 kills, 90,000 gold"
+  },
+  {
+   "id": "oscillator",
+   "name": "Oscillator",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech",
+    "miniboss"
+   ],
+   "where": "Tech Dungeon, floor 1 miniboss",
+   "health": "13,000",
+   "damage": "180",
+   "drops": "[Wires](db:goods/wires) 100%, [Copper Reel](db:goods/copper-reel) 100%, [Triple Cell Battery](db:goods/triple-cell-battery) 100%, [Wolfram Rock](db:goods/wolfram-rock) 100%"
+  },
+  {
+   "id": "corrupted-oscillator",
+   "name": "Corrupted Oscillator",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech",
+    "miniboss"
+   ],
+   "where": "Tech Dungeon, floor 2 miniboss",
+   "health": "39,000",
+   "damage": "360",
+   "drops": "[AC Adapter](db:goods/ac-adapter) 100%, [Copper Reel](db:goods/copper-reel) 100%, [Power Supply](db:goods/power-supply) 100%, [Wolfram Rock](db:goods/wolfram-rock) 100%"
+  },
+  {
+   "id": "golem-mimic",
+   "name": "Golem Mimic",
+   "tags": [
+    "golem"
+   ],
+   "where": "Golem Dungeon, 7% of wooden, iron and gold chests",
+   "health": "200 / 340 / 480 (iron and gold: 300 / 510 / 720)",
+   "damage": "30 / 41 / 51",
+   "how": "A chest that stays shut after the room is clear, or shows teeth. Hit it first",
+   "egg": "15 mimics of any kind"
+  },
+  {
+   "id": "forest-mimic",
+   "name": "Forest Mimic",
+   "tags": [
+    "forest"
+   ],
+   "where": "Forest Dungeon, 7% of wooden, iron and gold chests",
+   "health": "900 / 1,530 / 2,160",
+   "damage": "70 / 95 / 120",
+   "how": "A chest that stays shut after the room is clear, or shows teeth. Hit it first",
+   "firstSeen": "05-forest-floors",
+   "egg": "15 mimics of any kind"
+  },
+  {
+   "id": "desert-mimic",
+   "name": "Desert Mimic",
+   "tags": [
+    "desert"
+   ],
+   "where": "Desert Dungeon, 7% of wooden, iron and gold chests",
+   "health": "2,700 / 4,590 / 6,480",
+   "damage": "120 / 162 / 205",
+   "how": "A chest that stays shut after the room is clear, or shows teeth. Hit it first",
+   "firstSeen": "08-desert-floors",
+   "egg": "15 mimics of any kind"
+  },
+  {
+   "id": "tech-mimic",
+   "name": "Tech Mimic",
+   "tags": [
+    "tech"
+   ],
+   "where": "Tech Dungeon, 7% of wooden, iron and gold chests",
+   "health": "4,000 / 6,800 / 9,600",
+   "damage": "320 / 432 / 548",
+   "how": "A chest that stays shut after the room is clear, or shows teeth. Hit it first",
+   "firstSeen": "11-tech-floors",
+   "egg": "15 mimics of any kind"
+  },
+  {
+   "id": "golem-king",
+   "name": "Golem King",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "boss",
+    "golem"
+   ],
+   "where": "Golem Dungeon, floor 3",
+   "health": "7,000",
+   "damage": "80",
+   "how": "[Fight plan](step:04-golem-king-boss)"
+  },
+  {
+   "id": "carnivorous-mutae",
+   "name": "Carnivorous Mutae",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "boss",
+    "forest"
+   ],
+   "where": "Forest Dungeon, floor 3",
+   "health": "14,400",
+   "damage": "160",
+   "how": "[Fight plan](step:07-mutae-boss)"
+  },
+  {
+   "id": "naja",
+   "name": "Naja",
+   "firstSeen": "10-naja",
+   "tags": [
+    "boss",
+    "desert"
+   ],
+   "where": "Desert Dungeon, floor 3",
+   "health": "6,400 for each of four segments, then 1,600 for the head",
+   "damage": "220",
+   "how": "[Fight plan](step:10-naja-boss)"
+  },
+  {
+   "id": "energy-flux",
+   "name": "Energy Flux",
+   "firstSeen": "13-energy-flux",
+   "tags": [
+    "boss",
+    "tech"
+   ],
+   "where": "Tech Dungeon, floor 3",
+   "health": "48,000",
+   "damage": "500",
+   "how": "[Fight plan](step:13-energy-flux-boss)"
+  },
+  {
+   "id": "last-dimensional-pirate",
+   "name": "Last Dimensional Pirate",
+   "firstSeen": "21-fifth-door",
+   "tags": [
+    "boss"
+   ],
+   "where": "The fifth door",
+   "health": "40,000, then 48,000",
+   "damage": "500, then 600",
+   "how": "[Fight plan](step:21-fifth-door-boss)"
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 3,100. Floor 5: 8,593. Floor 9: 13,468",
+   "damage": "Floor 1: 200. Floor 5: 690. Floor 9: 1,250",
+   "how": "Roll through it to stun it, then attack",
+   "drops": "[Small Spectral Flame](db:goods/small-spectral-flame) 90%, [Dimensional Fungus](db:goods/dimensional-fungus) 30%"
+  },
+  {
+   "id": "spike-chain",
+   "name": "Spike Chain",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 7,000. Floor 5: 19,404. Floor 9: 30,412",
+   "damage": "Floor 1: 300. Floor 5: 1,035. Floor 9: 1,875",
+   "how": "Swings a ball and chain. Hit quickly, then roll the swing",
+   "drops": "[Heavy Metal Plates](db:goods/heavy-metal-plates) 80%, [Monster Skull](db:goods/monster-skull) 50%, [Dimensional Fungus](db:goods/dimensional-fungus) 30%",
+   "egg": "10 kills"
+  },
+  {
+   "id": "boomerang-skeleton",
+   "name": "Boomerang Skeleton",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 5,100. Floor 5: 14,137. Floor 9: 22,158",
+   "damage": "Floor 1: 300. Floor 5: 1,035. Floor 9: 1,875",
+   "how": "Throws bones from range",
+   "drops": "[Bone Fragment](db:goods/bone-fragment) 50%, [Dimensional Fungus](db:goods/dimensional-fungus) 30%"
+  },
+  {
+   "id": "gas-suit",
+   "name": "Gas Suit",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 5,100. Floor 5: 14,137. Floor 9: 22,158",
+   "damage": "Floor 1: 200. Floor 5: 690. Floor 9: 1,250",
+   "how": "Sprays gas forward that drifts on. Attack from behind or the side",
+   "drops": "[Toxic Liquid](db:goods/toxic-liquid) 50%, [Plastic Cloth](db:goods/plastic-cloth) 50%, [Dimensional Fungus](db:goods/dimensional-fungus) 40%",
+   "egg": "10 kills"
+  },
+  {
+   "id": "golem-lobber",
+   "name": "Golem Lobber",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 5,100. Floor 5: 14,137. Floor 9: 22,158",
+   "damage": "Floor 1: 200. Floor 5: 690. Floor 9: 1,250",
+   "how": "Throws rocks from range",
+   "drops": "[Crystallized Energy](db:goods/crystallized-energy) 50%, [Teethstone](db:goods/teethstone) 50%, [Golem Core](db:goods/golem-core) 20%, [Hardened Steel](db:goods/hardened-steel) 20%"
+  },
+  {
+   "id": "explosive-robot",
+   "name": "Explosive Robot",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 7,000. Floor 5: 19,404. Floor 9: 30,412",
+   "damage": "Floor 1: 300. Floor 5: 1,035. Floor 9: 1,875",
+   "how": "Shoots from range and drops bombs. Close in between shots and step away from the bombs",
+   "drops": "[Heavy Metal Plates](db:goods/heavy-metal-plates) 80%, [Bomb Detonator](db:goods/bomb-detonator) 50%, [Carbon Fiber Plate](db:goods/carbon-fiber-plate) 50%"
+  },
+  {
+   "id": "dimensional-worm",
+   "name": "Dimensional Worm",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon",
+   "health": "Floor 1: 2,100. Floor 5: 5,821. Floor 9: 9,124",
+   "damage": "Floor 1: 200. Floor 5: 690. Floor 9: 1,250",
+   "how": "Appears from the edges and flies through. Wait in the middle, sidestep, hit it as it passes",
+   "drops": "[Dimensional Resistant Metal](db:goods/dimensional-resistant-metal) 50%, [Dimensional Fungus](db:goods/dimensional-fungus) 50%"
+  },
+  {
+   "id": "giant-slime",
+   "name": "Giant Slime",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer",
+    "miniboss"
+   ],
+   "where": "Wanderer Dungeon, floors 2 and 4; also at the end of slime portals",
+   "health": "Floor 2: 27,000. Floor 4: 46,715",
+   "damage": "Floor 2: 540. Floor 4: 1,100",
+   "how": "Splits in two, again and again, down to baby slimes. Roll the jumps; roll out if a small one swallows you",
+   "drops": "[Rich Jelly](db:goods/rich-jelly) 100%, [Venom Jelly](db:goods/venom-jelly) 100%, [Fire Jelly](db:goods/fire-jelly) 100%, [Electric Jelly](db:goods/electric-jelly) 100%"
+  },
+  {
+   "id": "dual-weapon-skeleton",
+   "name": "Dual Weapon Skeleton",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer",
+    "miniboss"
+   ],
+   "where": "Wanderer Dungeon, floors 2 and 4; also at the end of slime portals",
+   "health": "Floor 2: 54,000. Floor 4: 93,430",
+   "damage": "Floor 2: 540. Floor 4: 1,100",
+   "how": "Two hammer blows, then a sword slash. Stand to its side for the hammer, roll the slash. Very slow, so a bow works",
+   "drops": "[Bone Fragment](db:goods/bone-fragment) 100%, [Fossil Bone](db:goods/fossil-bone) 100%, [Monster Skull](db:goods/monster-skull) 100%, [Dimensional Fungus](db:goods/dimensional-fungus) 100%"
+  },
+  {
+   "id": "dimensional-wizard",
+   "name": "Dimensional Wizard",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer",
+    "miniboss"
+   ],
+   "where": "Wanderer Dungeon, floors 4 and 6; also at the end of slime portals",
+   "health": "Floor 4: 93,430. Floor 6: 127,469",
+   "damage": "Floor 4: 688. Floor 6: 1,038",
+   "how": "Vanishes and reappears elsewhere. Drops bombs and rocks on marked spots, and throws bouncing orbs that a shield stops",
+   "drops": "[Plastic Cloth](db:goods/plastic-cloth) 100%, [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore) 100%, [Dimensional Fungus](db:goods/dimensional-fungus) 100%, [Dimensional Garbage](db:goods/dimensional-garbage) 100%"
+  },
+  {
+   "id": "corrupt-dimensional-watcher",
+   "name": "Corrupt Dimensional Watcher",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer",
+    "miniboss"
+   ],
+   "where": "Wanderer Dungeon, floors 6 and 8; also at the end of slime portals",
+   "health": "Floor 6: 127,469. Floor 8: 158,812",
+   "damage": "Floor 6: 1,245. Floor 8: 1,665",
+   "how": "Fires a shotgun in a cone. Charges, crashes into the wall and is stunned; a ring of slime follows the crash",
+   "drops": "[Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore) 100%, [Dimensional Garbage](db:goods/dimensional-garbage) 100%, [Dimensional Fungus](db:goods/dimensional-fungus) 100%"
+  },
+  {
+   "id": "evil-will",
+   "name": "Evil Will",
+   "firstSeen": "25-evil-will",
+   "tags": [
+    "wanderer",
+    "miniboss"
+   ],
+   "where": "Wanderer Dungeon, floor 8",
+   "health": "158,812",
+   "damage": "2,220",
+   "how": "[Fight plan](step:25-evil-will-boss)",
+   "drops": "[Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore) 100%, [Dimensional Garbage](db:goods/dimensional-garbage) 100%, [Dimensional Fungus](db:goods/dimensional-fungus) 100%"
+  },
+  {
+   "id": "the-wanderer",
+   "name": "The Wanderer",
+   "firstSeen": "27-the-wanderer",
+   "tags": [
+    "boss",
+    "wanderer"
+   ],
+   "where": "Wanderer Dungeon, floor 10",
+   "health": "282,581, twice",
+   "damage": "2,780",
+   "how": "[Fight plan](step:27-the-wanderer-boss)"
+  }
+ ]
+}

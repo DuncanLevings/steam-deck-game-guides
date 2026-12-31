@@ -1,0 +1,2117 @@
+{
+  "achievements": [
+    {
+      "id": "ach-defeat-golem-boss",
+      "name": "Overthrow the king!",
+      "desc": "Defeat the Golem King",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "ach-defeat-forest-boss",
+      "name": "Prune the plant!",
+      "desc": "Defeat Carnivurous Mutae",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "ach-defeat-desert-boss",
+      "name": "Behead the snake!",
+      "desc": "Defeat Naja",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "ach-defeat-tech-boss",
+      "name": "Unplug the energy!",
+      "desc": "Defeat Energy Flux",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "ach-perfect-golem-boss",
+      "name": "Perfect Golem King",
+      "desc": "Perfect Golem King",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "ach-perfect-forest-boss",
+      "name": "Perfect Carnivurous Mutae",
+      "desc": "Perfect Carnivurous Mutae",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "ach-perfect-desert-boss",
+      "name": "Perfect Naja",
+      "desc": "Perfect Naja",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "ach-perfect-tech-boss",
+      "name": "Perfect Energy Flux",
+      "desc": "Perfect Energy Flux",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "ach-all-crazy-pete-notes",
+      "name": "Archeologist",
+      "desc": "Read All Crazy Pete Notes",
+      "steps": [
+        "11-tech-floors-floor-3"
+      ]
+    },
+    {
+      "id": "ach-craft-all-weapons",
+      "name": "Weaponmaster",
+      "desc": "Craft all weapons",
+      "steps": [
+        "18-weapons-bows-all-weapons"
+      ]
+    },
+    {
+      "id": "ach-craft-all-short-swords",
+      "name": "Balanced Warrior",
+      "desc": "Craft All Short Swords",
+      "steps": [
+        "14-weapons-swords-short-swords"
+      ]
+    },
+    {
+      "id": "ach-craft-all-big-swords",
+      "name": "Heavy Warrior",
+      "desc": "Craft All Big Swords",
+      "steps": [
+        "14-weapons-swords-big-swords"
+      ]
+    },
+    {
+      "id": "ach-craft-all-gloves",
+      "name": "Berserk Warrior",
+      "desc": "Craft All Gloves",
+      "steps": [
+        "16-weapons-gloves-spears-gloves"
+      ]
+    },
+    {
+      "id": "ach-craft-all-spears",
+      "name": "Piercing Warrior",
+      "desc": "Craft All Spears",
+      "steps": [
+        "16-weapons-gloves-spears-spears"
+      ]
+    },
+    {
+      "id": "ach-craft-all-bows",
+      "name": "Distant Warrior",
+      "desc": "Craft All Bows",
+      "steps": [
+        "18-weapons-bows-bows"
+      ]
+    },
+    {
+      "id": "ach-kill-bosses-broom",
+      "name": "Janitor",
+      "desc": "Kill all bosses with the broom",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "ach-complete-notebook",
+      "name": "Scribe",
+      "desc": "Complete the Notebook",
+      "steps": [
+        "20-tech-runs-scribe"
+      ]
+    },
+    {
+      "id": "ach-kill-a-lot-of-enemies",
+      "name": "Savage!",
+      "desc": "Kill a total of 10000 enemies",
+      "steps": [
+        "27-the-wanderer-kills"
+      ]
+    },
+    {
+      "id": "ach-complete-game-under-deaths",
+      "name": "Careful Merchant",
+      "desc": "Complete the game under 40 deaths",
+      "steps": [
+        "21-fifth-door-boss"
+      ]
+    },
+    {
+      "id": "ach-finish-game",
+      "name": "Hero or Merchant?",
+      "desc": "Discover the mistery of the 5th door",
+      "steps": [
+        "21-fifth-door-boss"
+      ]
+    },
+    {
+      "id": "ach-gold-quantity-i",
+      "name": "Saver",
+      "desc": "Have a quantity of gold bigger than 5000",
+      "steps": [
+        "02-golem-floors-saver"
+      ]
+    },
+    {
+      "id": "ach-gold-quantity-ii",
+      "name": "Saver+",
+      "desc": "Have a quantity of gold bigger than 50000",
+      "steps": [
+        "05-forest-floors-saver-2"
+      ]
+    },
+    {
+      "id": "ach-gold-quantity-iii",
+      "name": "Saver++",
+      "desc": "Have a quantity of gold bigger than 100000",
+      "steps": [
+        "08-desert-floors-saver-3"
+      ]
+    },
+    {
+      "id": "ach-gold-quantity-iv",
+      "name": "Greedy",
+      "desc": "Have a quantity of gold bigger than 1000000",
+      "steps": [
+        "12-tech-gear-greedy"
+      ]
+    },
+    {
+      "id": "ach-shop-second-version",
+      "name": "First Investment",
+      "desc": "Upgrade your shop to the second version",
+      "steps": [
+        "02-golem-floors-shop-2"
+      ]
+    },
+    {
+      "id": "ach-shop-third-version",
+      "name": "Expansion",
+      "desc": "Upgrade your shop to the Third version",
+      "steps": [
+        "05-forest-floors-shop-3"
+      ]
+    },
+    {
+      "id": "ach-shop-fourth-version",
+      "name": "Luxury",
+      "desc": "Upgrade your shop to the fourth version",
+      "steps": [
+        "08-desert-floors-shop-4"
+      ]
+    },
+    {
+      "id": "ach-shop-last-version",
+      "name": "Emporium",
+      "desc": "Upgrade your shop to the last version",
+      "steps": [
+        "10-naja-shop-5"
+      ]
+    },
+    {
+      "id": "ach-all-town-board-improvements",
+      "name": "Rynoka's Major!",
+      "desc": "Buy all improvements in the Town Board",
+      "steps": [
+        "13-energy-flux-town-board"
+      ]
+    },
+    {
+      "id": "ach-all-achievements",
+      "name": "100%",
+      "desc": "Complete all achievements",
+      "steps": [
+        "32-ngp-ending-last"
+      ]
+    },
+    {
+      "id": "ach-death-inventory-full",
+      "name": "There is no avarice without penalty",
+      "desc": "Die with the inventory full of items",
+      "steps": [
+        "03-golem-gear-full-bag"
+      ]
+    },
+    {
+      "id": "ach-emblem-before-boss",
+      "name": "Going for supplies...",
+      "desc": "Use the Catalyst in the room before the boss room",
+      "steps": [
+        "04-golem-king-emblem"
+      ]
+    },
+    {
+      "id": "ach-buy-items-rival",
+      "name": "Wasteful Merchant",
+      "desc": "Buy more than 10 times on Le Retalier",
+      "steps": [
+        "03-golem-gear-retailer"
+      ]
+    },
+    {
+      "id": "ach-golem-third-floor-times",
+      "name": "Golem Apasionate",
+      "desc": "Arrive to the third floor of the Golem Dungeon 10 times",
+      "steps": [
+        "17-golem-forest-runs-2-golem"
+      ]
+    },
+    {
+      "id": "ach-forest-third-floor-times",
+      "name": "Forest Apasionate",
+      "desc": "Arrive to the third floor of the Forest Dungeon 10 times",
+      "steps": [
+        "17-golem-forest-runs-2-forest"
+      ]
+    },
+    {
+      "id": "ach-desert-third-floor-times",
+      "name": "Desert Apasionate",
+      "desc": "Arrive to the third floor of the Desert Dungeon 10 times",
+      "steps": [
+        "19-desert-runs-desert"
+      ]
+    },
+    {
+      "id": "ach-tech-third-floor-times",
+      "name": "Tech Apasionate",
+      "desc": "Arrive to the third floor of the Tech Dungeon 10 times",
+      "steps": [
+        "20-tech-runs-tech"
+      ]
+    },
+    {
+      "id": "ach-earn-money-banker-times",
+      "name": "It takes a thief to catch a thief",
+      "desc": "Earn money from the Banker 5 times.",
+      "steps": [
+        "20-tech-runs-banker"
+      ]
+    },
+    {
+      "id": "ach-all-decorative-items",
+      "name": "Decorative Mind",
+      "desc": "Buy all decorative Items",
+      "steps": [
+        "13-energy-flux-decorative-mind"
+      ]
+    },
+    {
+      "id": "ach-3-waves-secret-room",
+      "name": "Horde Mode",
+      "desc": "Defeat four Waves of enemies in a Wave room",
+      "steps": [
+        "08-desert-floors-horde-mode"
+      ]
+    },
+    {
+      "id": "ach-find-secret-room-times",
+      "name": "No Secrets",
+      "desc": "Find a secret room 10 times.",
+      "steps": [
+        "17-golem-forest-runs-2-secret-rooms"
+      ]
+    },
+    {
+      "id": "ach-witch-slime-hit-times",
+      "name": "Slime Protection Service",
+      "desc": "Hit the slime of the Witch 42 times",
+      "steps": [
+        "01-first-days-witch-slime"
+      ]
+    },
+    {
+      "id": "ach-money-tree-once",
+      "name": "Does it grow on the trees?!?1",
+      "desc": "Get money from a tree once",
+      "steps": [
+        "01-first-days-trees"
+      ]
+    },
+    {
+      "id": "ach-money-tree-times",
+      "name": "Really?!?",
+      "desc": "Earn money from trees 100 times",
+      "steps": [
+        "26-shop-and-kills-trees"
+      ]
+    },
+    {
+      "id": "ach-earn-potions-breakables",
+      "name": "Healthcare System",
+      "desc": "Take potions from breakables 20 times",
+      "steps": [
+        "19-desert-runs-healthcare"
+      ]
+    },
+    {
+      "id": "ach-kill-golem-enemies-times",
+      "name": "Rage against the Golems",
+      "desc": "Kill Golem Enemies 1000 Times",
+      "steps": [
+        "17-golem-forest-runs-2-golem"
+      ]
+    },
+    {
+      "id": "ach-kill-forest-enemies-times",
+      "name": "Rage against the Forest",
+      "desc": "Kill Forest Enemies 1000 Times",
+      "steps": [
+        "17-golem-forest-runs-2-forest"
+      ]
+    },
+    {
+      "id": "ach-kill-desert-enemies-times",
+      "name": "Rage against the Desert",
+      "desc": "Kill Desert Enemies 1000 Times",
+      "steps": [
+        "19-desert-runs-desert"
+      ]
+    },
+    {
+      "id": "ach-kill-tech-enemies-times",
+      "name": "Rage against the Machinery",
+      "desc": "Kill Tech Enemies 1000 Times",
+      "steps": [
+        "20-tech-runs-tech"
+      ]
+    },
+    {
+      "id": "ach-crazy-pete-special-place",
+      "name": "Special Place",
+      "desc": "Arrive at Crazy Pete place",
+      "steps": [
+        "02-golem-floors-campsite"
+      ]
+    },
+    {
+      "id": "ach-kill-bugs-times",
+      "name": "Exterminator",
+      "desc": "Kill 100 bugs",
+      "steps": [
+        "19-desert-runs-bugs"
+      ]
+    },
+    {
+      "id": "ach-visitors-run-times",
+      "name": "Distracted Merchant",
+      "desc": "Make 20 visitors abandon your shop",
+      "steps": [
+        "03-golem-gear-cheap-dear"
+      ]
+    },
+    {
+      "id": "ach-sell-items-overpriced-times",
+      "name": "Evil Merchant",
+      "desc": "Sell 20 items slightly overpriced",
+      "steps": [
+        "03-golem-gear-cheap-dear"
+      ]
+    },
+    {
+      "id": "ach-sell-items-perfect-times",
+      "name": "Good Merchant",
+      "desc": "Sell 20 items for the perfect price",
+      "steps": [
+        "01-first-days-first-sales"
+      ]
+    },
+    {
+      "id": "ach-sell-items-cheap-times",
+      "name": "Naive Merchant",
+      "desc": "Sell 40 items really cheap",
+      "steps": [
+        "03-golem-gear-cheap-dear"
+      ]
+    },
+    {
+      "id": "ach-sell-items-expensive-times",
+      "name": "Scammer",
+      "desc": "Receive 60 really expensive valorations",
+      "steps": [
+        "03-golem-gear-cheap-dear"
+      ]
+    },
+    {
+      "id": "ach-beat-game-under-time",
+      "name": "Gotta go fast!",
+      "desc": "Beat Game Under 10 hours",
+      "steps": [
+        "32-ngp-ending-boss"
+      ]
+    },
+    {
+      "id": "ach-first-ict-weapon",
+      "name": "Inter-Dimensional Blacksmith",
+      "desc": "Craft your first ICT weapon",
+      "steps": [
+        "22-wanderer-floors-1-3-ict-weapon"
+      ]
+    },
+    {
+      "id": "ach-greed-is-over",
+      "name": "Greed is Over",
+      "desc": "Beat the Boss of the New Portal",
+      "steps": [
+        "27-the-wanderer-boss"
+      ]
+    },
+    {
+      "id": "ach-a-bigger-family",
+      "name": "A Bigger Family",
+      "desc": "Get all DLC companions",
+      "steps": [
+        "23-wanderer-floors-4-5-companions"
+      ]
+    },
+    {
+      "id": "ach-second-floor",
+      "name": "Second Floor",
+      "desc": " Build the elevator to the second floor",
+      "steps": [
+        "22-wanderer-floors-1-3-lift"
+      ]
+    },
+    {
+      "id": "ach-fourth-floor",
+      "name": "Fourth Floor",
+      "desc": "Build the elevator to the fourthfloor",
+      "steps": [
+        "23-wanderer-floors-4-5-lift"
+      ]
+    },
+    {
+      "id": "ach-sixth-floor",
+      "name": "Sixth Floor",
+      "desc": "Build the elevator to the sixth floor",
+      "steps": [
+        "24-wanderer-floors-6-7-lift"
+      ]
+    },
+    {
+      "id": "ach-eight-floor",
+      "name": "Eight Floor",
+      "desc": "Build the elevator to the eight floor",
+      "steps": [
+        "25-evil-will-lift"
+      ]
+    },
+    {
+      "id": "ach-improve-yourself",
+      "name": "Improve Yourself",
+      "desc": "Defeat Evil Will",
+      "steps": [
+        "25-evil-will-boss"
+      ]
+    },
+    {
+      "id": "ach-strange-weapon",
+      "name": "Strange Weapon",
+      "desc": "Get your first Trick Weapon",
+      "steps": [
+        "02-golem-floors-slime-portal"
+      ]
+    },
+    {
+      "id": "ach-trick-weapon-collector",
+      "name": "Trick Weapon Collector",
+      "desc": "Get all Trick Weapons from the Dimensional Watcher",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "pet-golem-turret",
+      "name": "Golem Turret",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "06-forest-gear-eggs"
+      ]
+    },
+    {
+      "id": "pet-golem-baby-slime",
+      "name": "Golem Baby Slime",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "15-golem-forest-runs-golem"
+      ]
+    },
+    {
+      "id": "pet-flying-golem",
+      "name": "Flying Golem",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "06-forest-gear-eggs"
+      ]
+    },
+    {
+      "id": "deco-golem-fountain",
+      "name": "Golem Fountain",
+      "desc": "Decoration from the Golem tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-golem-decorations"
+      ]
+    },
+    {
+      "id": "deco-golem-banner",
+      "name": "Golem Banner",
+      "desc": "Decoration from the Golem tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-golem-decorations"
+      ]
+    },
+    {
+      "id": "deco-golem-books",
+      "name": "Golem Books",
+      "desc": "Decoration from the Golem tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-golem-decorations"
+      ]
+    },
+    {
+      "id": "deco-golem-crystals",
+      "name": "Golem Crystals",
+      "desc": "Decoration from the Golem tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-golem-decorations"
+      ]
+    },
+    {
+      "id": "note-ancient-pot",
+      "name": "Ancient Pot",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-old-golem-minion-design",
+      "name": "Old Golem Minion Design",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-broken-sword",
+      "name": "Broken Sword",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-fabric",
+      "name": "Fabric",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-foundry-rests",
+      "name": "Foundry Rests",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-golem-volume",
+      "name": "Golem Volume",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-hardened-steel",
+      "name": "Hardened Steel",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-gold-runes",
+      "name": "Gold Runes",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-rune-tool",
+      "name": "Rune Tool",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-golem-chisel",
+      "name": "Golem Chisel",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-water-lamp",
+      "name": "Water Lamp",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-white-stone",
+      "name": "White Stone",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-crystallized-energy",
+      "name": "Crystallized Energy",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-crystal-rock",
+      "name": "Crystal Rock",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-glass-lenses",
+      "name": "Glass Lenses",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-golem-core",
+      "name": "Golem Core",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-iron-bar",
+      "name": "Iron Bar",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-root",
+      "name": "Root",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-teethstone",
+      "name": "Teethstone",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-vine",
+      "name": "Vine",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-water-sphere",
+      "name": "Water Sphere",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-whetstone",
+      "name": "Whetstone",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-golem-designs-i",
+      "name": "Golem Designs I",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-golem-designs-ii",
+      "name": "Golem Designs II",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-golem-designs-iii",
+      "name": "Golem Designs III",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-golem-king-energy-crystal",
+      "name": "Golem King Energy Crystal",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-golem-history-i",
+      "name": "Golem History I",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-notebook"
+      ]
+    },
+    {
+      "id": "note-golem-history-ii",
+      "name": "Golem History II",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-golem-history-iii",
+      "name": "Golem History III",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-golem-king-jottings",
+      "name": "Golem King Jottings",
+      "desc": "Item on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "note-anti-confusion-amulet",
+      "name": "Anti-Confusion Amulet",
+      "desc": "Amulet on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "17-golem-forest-runs-2-golem"
+      ]
+    },
+    {
+      "id": "note-golem-king-amulet",
+      "name": "Golem King Amulet",
+      "desc": "Amulet on the Golem notebook page",
+      "group": "Notebook: Golem",
+      "steps": [
+        "04-golem-king-boss"
+      ]
+    },
+    {
+      "id": "pet-forest-baby-slime",
+      "name": "Forest Baby Slime",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "15-golem-forest-runs-forest"
+      ]
+    },
+    {
+      "id": "pet-wind-tree",
+      "name": "Wind Tree",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "15-golem-forest-runs-forest"
+      ]
+    },
+    {
+      "id": "pet-blade-tree",
+      "name": "Blade Tree",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "15-golem-forest-runs-forest"
+      ]
+    },
+    {
+      "id": "deco-forest-flowers",
+      "name": "Forest Flowers",
+      "desc": "Decoration from the Forest tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-decorations"
+      ]
+    },
+    {
+      "id": "deco-forest-ivy",
+      "name": "Forest Ivy",
+      "desc": "Decoration from the Forest tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-decorations"
+      ]
+    },
+    {
+      "id": "deco-fruit-bowl",
+      "name": "Fruit Bowl",
+      "desc": "Decoration from the Forest tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "05-forest-floors-decorations"
+      ]
+    },
+    {
+      "id": "deco-carnivorous-mutae-miniature",
+      "name": "Carnivorous Mutae Miniature",
+      "desc": "Decoration from the Forest tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "08-desert-floors-banker"
+      ]
+    },
+    {
+      "id": "note-ancient-wood",
+      "name": "Ancient Wood",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-botany-jottings-i",
+      "name": "Botany Jottings I",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-botany-jottings-ii",
+      "name": "Botany Jottings II",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-botany-jottings-iii",
+      "name": "Botany Jottings III",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-carnivorous-mutae-seeds",
+      "name": "Carnivorous Mutae Seeds",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "note-forest-history-i",
+      "name": "Forest History I",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-forest-history-ii",
+      "name": "Forest History II",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "note-forest-history-iii",
+      "name": "Forest History III",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "note-carnivorous-mutae-jottings",
+      "name": "Carnivorous Mutae Jottings",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "note-fertile-soil",
+      "name": "Fertile Soil",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-nutritive-water",
+      "name": "Nutritive Water",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-fertilizer",
+      "name": "Fertilizer",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-fluid-vessel",
+      "name": "Fluid Vessel",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-forest-fruits",
+      "name": "Forest Fruits",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-modified-seeds",
+      "name": "Modified Seeds",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-old-bulb",
+      "name": "Old Bulb",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-preserved-root",
+      "name": "Preserved Root",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-speed-powder",
+      "name": "Speed Powder",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-straw",
+      "name": "Straw",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-blade-leaves",
+      "name": "Blade Leaves",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-strong-leaves",
+      "name": "Strong Leaves",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-life-fluid",
+      "name": "Life Fluid",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-light-essence",
+      "name": "Light Essence",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-magic-mushroom",
+      "name": "Magic Mushroom",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-magic-wood",
+      "name": "Magic Wood",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-petals",
+      "name": "Petals",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-plant-flesh",
+      "name": "Plant Flesh",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-pure-acid",
+      "name": "Pure Acid",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-venomous-spores",
+      "name": "Venomous Spores",
+      "desc": "Item on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-notebook"
+      ]
+    },
+    {
+      "id": "note-anti-poison-amulet",
+      "name": "Anti-Poison Amulet",
+      "desc": "Amulet on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "17-golem-forest-runs-2-forest"
+      ]
+    },
+    {
+      "id": "note-carnivorous-mutae-amulet",
+      "name": "Carnivorous Mutae Amulet",
+      "desc": "Amulet on the Forest notebook page",
+      "group": "Notebook: Forest",
+      "steps": [
+        "07-mutae-boss"
+      ]
+    },
+    {
+      "id": "pet-desert-baby-slime",
+      "name": "Desert Baby Slime",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "19-desert-runs-desert"
+      ]
+    },
+    {
+      "id": "pet-mother-golem",
+      "name": "Mother Golem",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "19-desert-runs-desert"
+      ]
+    },
+    {
+      "id": "pet-bard-puppet",
+      "name": "Bard Puppet",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "19-desert-runs-desert"
+      ]
+    },
+    {
+      "id": "deco-desert-cloth",
+      "name": "Desert Cloth",
+      "desc": "Decoration from the Desert tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "09-desert-gear-decorations"
+      ]
+    },
+    {
+      "id": "deco-lava-fountain",
+      "name": "Lava Fountain",
+      "desc": "Decoration from the Desert tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "09-desert-gear-decorations"
+      ]
+    },
+    {
+      "id": "deco-lava-clock",
+      "name": "Lava Clock",
+      "desc": "Decoration from the Desert tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "09-desert-gear-decorations"
+      ]
+    },
+    {
+      "id": "deco-naja-miniature",
+      "name": "Naja Miniature",
+      "desc": "Decoration from the Desert tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "10-naja-shop-5"
+      ]
+    },
+    {
+      "id": "note-cloth-dye",
+      "name": "Cloth Dye",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-chilled-lava",
+      "name": "Chilled Lava",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-desert-steel-ingot",
+      "name": "Desert Steel Ingot",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-desert-stone",
+      "name": "Desert Stone",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-fluid-conduct",
+      "name": "Fluid Conduct",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-inflammable-liquid",
+      "name": "Inflammable Liquid",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-magnetic-tool",
+      "name": "Magnetic Tool",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-resistant-glass",
+      "name": "Resistant Glass",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-thermo-magnetic-engine",
+      "name": "Thermo Magnetic Engine",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-soldering-iron",
+      "name": "Soldering Iron",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-desert-rope",
+      "name": "Desert Rope",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-desert-steel-sheet",
+      "name": "Desert Steel Sheet",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-diamagnetic-sand",
+      "name": "Diamagnetic Sand",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-fire-gem",
+      "name": "Fire Gem",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-fireproof-cloth",
+      "name": "Fireproof Cloth",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-flammable-dust",
+      "name": "Flammable Dust",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-insulating-dust",
+      "name": "Insulating Dust",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-magnetic-core",
+      "name": "Magnetic Core",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-magnetite",
+      "name": "Magnetite",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-volcanic-stone",
+      "name": "Volcanic Stone",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-high-levitation-core",
+      "name": "High Levitation Core",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "note-desert-history-i",
+      "name": "Desert History I",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-notebook"
+      ]
+    },
+    {
+      "id": "note-desert-history-ii",
+      "name": "Desert History II",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "note-desert-history-iii",
+      "name": "Desert History III",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "note-naja-jottings",
+      "name": "Naja Jottings",
+      "desc": "Item on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "note-anti-fire-amulet",
+      "name": "Anti-Fire Amulet",
+      "desc": "Amulet on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "19-desert-runs-desert"
+      ]
+    },
+    {
+      "id": "note-naja-amulet",
+      "name": "Naja Amulet",
+      "desc": "Amulet on the Desert notebook page",
+      "group": "Notebook: Desert",
+      "steps": [
+        "10-naja-boss"
+      ]
+    },
+    {
+      "id": "pet-tech-baby-slime",
+      "name": "Tech Baby Slime",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "20-tech-runs-tech"
+      ]
+    },
+    {
+      "id": "pet-graaf-generator",
+      "name": "Graaf Generator",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "20-tech-runs-tech"
+      ]
+    },
+    {
+      "id": "pet-recharger",
+      "name": "Recharger",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "20-tech-runs-tech"
+      ]
+    },
+    {
+      "id": "deco-tech-shelf",
+      "name": "Tech Shelf",
+      "desc": "Decoration from the Tech tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "11-tech-floors-decorations"
+      ]
+    },
+    {
+      "id": "deco-electric-device",
+      "name": "Electric Device",
+      "desc": "Decoration from the Tech tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "11-tech-floors-decorations"
+      ]
+    },
+    {
+      "id": "deco-shock-valve",
+      "name": "Shock Valve",
+      "desc": "Decoration from the Tech tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "11-tech-floors-decorations"
+      ]
+    },
+    {
+      "id": "deco-energy-flux-miniature",
+      "name": "Energy Flux Miniature",
+      "desc": "Decoration from the Tech tab, bought from the Hawker",
+      "group": "Decorations",
+      "steps": [
+        "13-energy-flux-decorative-mind"
+      ]
+    },
+    {
+      "id": "note-gold-strands",
+      "name": "Gold Strands",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-crystal-shards",
+      "name": "Crystal Shards",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-tech-history-i",
+      "name": "Tech History I",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-tech-history-ii",
+      "name": "Tech History II",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "note-tech-history-iii",
+      "name": "Tech History III",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "note-flux-energy-jottings",
+      "name": "Flux Energy Jottings",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "note-mercury",
+      "name": "Mercury",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-wires",
+      "name": "Wires",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-welding-rods",
+      "name": "Welding Rods",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-conductor-metal",
+      "name": "Conductor Metal",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-energy-capacitor",
+      "name": "Energy Capacitor",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-plastic-film",
+      "name": "Plastic Film",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-tesla-coil-engine",
+      "name": "Tesla Coil Engine",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-broken-battery",
+      "name": "Broken Battery",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-treated-wood",
+      "name": "Treated Wood",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-triple-cell-battery",
+      "name": "Triple Cell Battery",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-power-supply",
+      "name": "Power Supply",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-ac-adapter",
+      "name": "AC Adapter",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-argon-bottle",
+      "name": "Argon Bottle",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-copper-reel",
+      "name": "Copper Reel",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-tungsten-reel",
+      "name": "Tungsten Reel",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-wolfram-rock",
+      "name": "Wolfram Rock",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-welding-gun",
+      "name": "Welding Gun",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-vacuum-tube",
+      "name": "Vacuum Tube",
+      "desc": "Item on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-notebook"
+      ]
+    },
+    {
+      "id": "note-anti-electric-amulet",
+      "name": "Anti-Electric Amulet",
+      "desc": "Amulet on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "20-tech-runs-scribe"
+      ]
+    },
+    {
+      "id": "note-energy-flux-amulet",
+      "name": "Energy Flux Amulet",
+      "desc": "Amulet on the Tech notebook page",
+      "group": "Notebook: Tech",
+      "steps": [
+        "13-energy-flux-boss"
+      ]
+    },
+    {
+      "id": "dlcdeco-dimensional-fungus-colony",
+      "name": "Dimensional Fungus Colony",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-golem-statue",
+      "name": "Golem Statue",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-forest-wood-figure",
+      "name": "Forest Wood Figure",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-desert-lava-idol",
+      "name": "Desert Lava Idol",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-tech-recycled-metal-ball",
+      "name": "Tech Recycled Metal Ball",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-monster-skull",
+      "name": "Monster Skull",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-spectral-sconce",
+      "name": "Spectral Sconce",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "dlcdeco-dimensional-whole",
+      "name": "Dimensional Whole",
+      "desc": "Decoration, bought from the Hawker",
+      "group": "Between Dimensions decorations",
+      "steps": [
+        "26-shop-and-kills-decorations"
+      ]
+    },
+    {
+      "id": "trick-bone-sword",
+      "name": "Bone Sword",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-spore-sword",
+      "name": "Spore Sword",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-morningstar",
+      "name": "MorningStar",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-mechanic-big-sword",
+      "name": "Mechanic Big Sword",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-gas-spear",
+      "name": "Gas Spear",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-staff-spear",
+      "name": "Staff Spear",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-thief-gauntlet",
+      "name": "Thief Gauntlet",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-ghost-gloves",
+      "name": "Ghost Gloves",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-explosive-bow",
+      "name": "Explosive Bow",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "trick-composite-bow",
+      "name": "Composite Bow",
+      "desc": "Trick weapon",
+      "group": "Trick weapons",
+      "steps": [
+        "17-golem-forest-runs-2-trick-weapons"
+      ]
+    },
+    {
+      "id": "dlcpet-spike-chain",
+      "name": "Spike Chain",
+      "desc": "Companion, hatched from an egg",
+      "group": "Between Dimensions companions",
+      "steps": [
+        "23-wanderer-floors-4-5-companions"
+      ]
+    },
+    {
+      "id": "dlcpet-gas-suit",
+      "name": "Gas Suit",
+      "desc": "Companion, hatched from an egg",
+      "group": "Between Dimensions companions",
+      "steps": [
+        "23-wanderer-floors-4-5-companions"
+      ]
+    },
+    {
+      "id": "pet-wood-mimic",
+      "name": "Wood Mimic",
+      "desc": "Companion, hatched from an egg",
+      "group": "Companions",
+      "steps": [
+        "15-golem-forest-runs-golem"
+      ]
+    },
+    {
+      "id": "ring-fenix-amulet",
+      "name": "Fenix Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-emergency-attack-amulet",
+      "name": "Emergency Attack Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-emergency-defense-amulet",
+      "name": "Emergency Defense Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-emergency-speed-amulet",
+      "name": "Emergency Speed Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-emergency-health-amulet",
+      "name": "Emergency Health Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-vampire-amulet",
+      "name": "Vampire Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-barrier-amulet",
+      "name": "Barrier Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-black-cat-amulet",
+      "name": "Black Cat Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-luck-amulet",
+      "name": "Luck Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    },
+    {
+      "id": "ring-wanderer-amulet",
+      "name": "Wanderer Amulet",
+      "desc": "Ring, from pink chests in any main dungeon",
+      "group": "General rings",
+      "steps": [
+        "20-tech-runs-rings"
+      ]
+    }
+  ]
+}

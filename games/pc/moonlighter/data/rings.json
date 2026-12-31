@@ -1,0 +1,174 @@
+{
+ "id": "rings",
+ "entries": [
+  {
+   "id": "fenix-amulet",
+   "name": "Fenix Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "Revives you once, then breaks",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "emergency-attack-amulet",
+   "name": "Emergency Attack Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "+50% attack below 20% health",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "emergency-defense-amulet",
+   "name": "Emergency Defense Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "+30 defence below 20% health, up to the 50% cap",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "emergency-speed-amulet",
+   "name": "Emergency Speed Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "+10% speed below 20% health",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "emergency-health-amulet",
+   "name": "Emergency Health Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "Potions heal 50% more below 20% health",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "vampire-amulet",
+   "name": "Vampire Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "Heals 2% of the damage you deal, but attack drops 20%",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "barrier-amulet",
+   "name": "Barrier Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "One shield on every floor, but falls cost 20%",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "black-cat-amulet",
+   "name": "Black Cat Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "Falls do nothing to you, but enemies drop 20% less",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "luck-amulet",
+   "name": "Luck Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "Enemies drop 20% more, but defence drops 10%",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "wanderer-amulet",
+   "name": "Wanderer Amulet",
+   "tags": [
+    "general"
+   ],
+   "effect": "+5% attack, but each attack has a 1% chance to call the Wanderer",
+   "where": "Pink chests in any dungeon"
+  },
+  {
+   "id": "anti-confusion-amulet",
+   "name": "Anti-Confusion Amulet",
+   "tags": [
+    "anti"
+   ],
+   "effect": "No confusion or stun",
+   "where": "Pink chests in the Golem Dungeon"
+  },
+  {
+   "id": "golem-king-amulet",
+   "name": "Golem King Amulet",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "boss"
+   ],
+   "effect": "+20% health, -5% speed",
+   "where": "Golem King’s chest"
+  },
+  {
+   "id": "anti-poison-amulet",
+   "name": "Anti-Poison Amulet",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "anti"
+   ],
+   "effect": "No poison",
+   "where": "Pink chests in the Forest Dungeon"
+  },
+  {
+   "id": "carnivorous-mutae-amulet",
+   "name": "Carnivorous Mutae Amulet",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "boss"
+   ],
+   "effect": "+20% health, -10% defence",
+   "where": "Carnivorous Mutae’s chest"
+  },
+  {
+   "id": "anti-fire-amulet",
+   "name": "Anti-Fire Amulet",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "anti"
+   ],
+   "effect": "No burning",
+   "where": "Pink chests in the Desert Dungeon"
+  },
+  {
+   "id": "naja-amulet",
+   "name": "Naja Amulet",
+   "firstSeen": "10-naja",
+   "tags": [
+    "boss"
+   ],
+   "effect": "+20% health, -10% attack",
+   "where": "Naja’s chest"
+  },
+  {
+   "id": "anti-electric-amulet",
+   "name": "Anti-Electric Amulet",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "anti"
+   ],
+   "effect": "No shock",
+   "where": "Pink chests in the Tech Dungeon"
+  },
+  {
+   "id": "energy-flux-amulet",
+   "name": "Energy Flux Amulet",
+   "firstSeen": "13-energy-flux",
+   "tags": [
+    "boss"
+   ],
+   "effect": "+20% health; special attacks lose their double damage",
+   "where": "Energy Flux’s chest"
+  }
+ ]
+}

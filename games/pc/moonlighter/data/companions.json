@@ -1,0 +1,178 @@
+{
+ "id": "companions",
+ "entries": [
+  {
+   "id": "golem-turret",
+   "name": "Golem Turret",
+   "tags": [
+    "companion"
+   ],
+   "does": "Shoots enemies from a good range",
+   "kills": "10 [Golem Turrets](db:enemies/golem-turret)",
+   "where": "Golem Dungeon",
+   "every": "1.5 s"
+  },
+  {
+   "id": "flying-golem",
+   "name": "Flying Golem",
+   "tags": [
+    "companion"
+   ],
+   "does": "Hits enemies and brings you dropped items",
+   "kills": "10 [Flying Repair Golems](db:enemies/flying-repair-golem)",
+   "where": "Golem Dungeon",
+   "every": "3 s"
+  },
+  {
+   "id": "golem-baby-slime",
+   "name": "Golem Baby Slime",
+   "tags": [
+    "baby-slime"
+   ],
+   "does": "Attacks; your main hits get a 20% chance to stun",
+   "kills": "35 [baby slimes](db:enemies/golem-baby-slime) in one sitting",
+   "where": "Golem Dungeon",
+   "every": "4.5 s"
+  },
+  {
+   "id": "wood-mimic",
+   "name": "Wood Mimic",
+   "tags": [
+    "companion"
+   ],
+   "does": "Bites, picks up items and stores some for you",
+   "kills": "15 mimics of any kind",
+   "where": "Any dungeon",
+   "every": "4.5 s"
+  },
+  {
+   "id": "wind-tree",
+   "name": "Wind Tree",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "companion"
+   ],
+   "does": "Gusts that push enemies away",
+   "kills": "10 [Wind Trees](db:enemies/wind-tree)",
+   "where": "Forest Dungeon",
+   "every": "3 s"
+  },
+  {
+   "id": "blade-tree",
+   "name": "Blade Tree",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "companion"
+   ],
+   "does": "Throws its leaf",
+   "kills": "10 [Blade Tree Sprouts](db:enemies/blade-tree-sprout)",
+   "where": "Forest Dungeon",
+   "every": "6.5 s"
+  },
+  {
+   "id": "forest-baby-slime",
+   "name": "Forest Baby Slime",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "baby-slime"
+   ],
+   "does": "Attacks; your main hits get a 20% chance to poison",
+   "kills": "35 [baby slimes](db:enemies/forest-baby-slime) in one sitting",
+   "where": "Forest Dungeon",
+   "every": "4.5 s"
+  },
+  {
+   "id": "mother-golem",
+   "name": "Mother Golem",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "companion"
+   ],
+   "does": "Sends out small elementals",
+   "kills": "10 [Mother Golems](db:enemies/mother-golem)",
+   "where": "Desert Dungeon",
+   "every": "4.5 s"
+  },
+  {
+   "id": "bard-puppet",
+   "name": "Bard Puppet",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "companion"
+   ],
+   "does": "Heals 2% of your health for each kill in the room. Never attacks",
+   "kills": "10 [Bard Puppets](db:enemies/bard-puppet)",
+   "where": "Desert Dungeon",
+   "every": "2 s"
+  },
+  {
+   "id": "desert-baby-slime",
+   "name": "Desert Baby Slime",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "baby-slime"
+   ],
+   "does": "Attacks; your main hits get a 20% chance to burn",
+   "kills": "35 [baby slimes](db:enemies/desert-baby-slime) in one sitting",
+   "where": "Desert Dungeon",
+   "every": "4.5 s"
+  },
+  {
+   "id": "graaf-generator",
+   "name": "Graaf Generator",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "companion"
+   ],
+   "does": "Charges with a shock",
+   "kills": "10 [Graaf Generators](db:enemies/graaf-generator)",
+   "where": "Tech Dungeon",
+   "every": "3 s"
+  },
+  {
+   "id": "recharger",
+   "name": "Recharger",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "companion"
+   ],
+   "does": "10% chance to turn each dead enemy into an HP Potion",
+   "kills": "10 [Rechargers](db:enemies/recharger)",
+   "where": "Tech Dungeon"
+  },
+  {
+   "id": "tech-baby-slime",
+   "name": "Tech Baby Slime",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "baby-slime"
+   ],
+   "does": "Attacks; your main hits get a 20% chance to shock",
+   "kills": "35 [baby slimes](db:enemies/tech-baby-slime) in one sitting",
+   "where": "Tech Dungeon",
+   "every": "4.5 s"
+  },
+  {
+   "id": "spike-chain",
+   "name": "Spike Chain",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "companion"
+   ],
+   "does": "Fights beside you",
+   "kills": "10 [Spike Chains](db:enemies/spike-chain) in one sitting",
+   "where": "Wanderer Dungeon"
+  },
+  {
+   "id": "gas-suit",
+   "name": "Gas Suit",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "companion"
+   ],
+   "does": "Fights beside you",
+   "kills": "10 [Gas Suits](db:enemies/gas-suit) in one sitting",
+   "where": "Wanderer Dungeon"
+  }
+ ]
+}

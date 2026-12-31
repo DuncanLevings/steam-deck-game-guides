@@ -1,0 +1,278 @@
+{
+ "id": "decorations",
+ "entries": [
+  {
+   "id": "golem-fountain",
+   "name": "Golem Fountain",
+   "tags": [
+    "wall"
+   ],
+   "effect": "Customers queue 10% longer",
+   "gold": "2,000",
+   "place": "Wall"
+  },
+  {
+   "id": "golem-banner",
+   "name": "Golem Banner",
+   "tags": [
+    "wall"
+   ],
+   "effect": "One more customer at a time",
+   "gold": "2,000",
+   "place": "Wall"
+  },
+  {
+   "id": "golem-books",
+   "name": "Golem Books",
+   "tags": [
+    "table"
+   ],
+   "effect": "Shop stays open 10% longer",
+   "gold": "2,000",
+   "place": "Table"
+  },
+  {
+   "id": "golem-crystals",
+   "name": "Golem Crystals",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "table"
+   ],
+   "effect": "Tip +20%",
+   "gold": "2,000",
+   "place": "Table",
+   "needs": "Golem King beaten"
+  },
+  {
+   "id": "forest-flowers",
+   "name": "Forest Flowers",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "wall"
+   ],
+   "effect": "Will walks 20% faster in the shop",
+   "gold": "2,000",
+   "place": "Wall"
+  },
+  {
+   "id": "forest-ivy",
+   "name": "Forest Ivy",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "wall"
+   ],
+   "effect": "One more customer at a time",
+   "gold": "2,000",
+   "place": "Wall"
+  },
+  {
+   "id": "fruit-bowl",
+   "name": "Fruit Bowl",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "table"
+   ],
+   "effect": "Tip +20%",
+   "gold": "2,000",
+   "place": "Table"
+  },
+  {
+   "id": "carnivorous-mutae-miniature",
+   "name": "Carnivorous Mutae Miniature",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "table"
+   ],
+   "effect": "25% fewer thieves",
+   "gold": "2,000",
+   "place": "Table",
+   "needs": "Carnivorous Mutae beaten"
+  },
+  {
+   "id": "desert-cloth",
+   "name": "Desert Cloth",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "wall"
+   ],
+   "effect": "One more day for quests",
+   "gold": "8,000",
+   "place": "Wall"
+  },
+  {
+   "id": "lava-fountain",
+   "name": "Lava Fountain",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "wall"
+   ],
+   "effect": "25% fewer thieves",
+   "gold": "8,000",
+   "place": "Wall"
+  },
+  {
+   "id": "lava-clock",
+   "name": "Lava Clock",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "table"
+   ],
+   "effect": "Shop stays open 10% longer",
+   "gold": "8,000",
+   "place": "Table"
+  },
+  {
+   "id": "naja-miniature",
+   "name": "Naja Miniature",
+   "firstSeen": "10-naja",
+   "tags": [
+    "table"
+   ],
+   "effect": "Keeps rich customers coming after dear sales",
+   "gold": "8,000",
+   "place": "Table",
+   "needs": "Naja beaten"
+  },
+  {
+   "id": "tech-shelf",
+   "name": "Tech Shelf",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "wall"
+   ],
+   "effect": "Customers queue 10% longer",
+   "gold": "16,000",
+   "place": "Wall"
+  },
+  {
+   "id": "electric-device",
+   "name": "Electric Device",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "wall"
+   ],
+   "effect": "Tip +10%",
+   "gold": "16,000",
+   "place": "Wall"
+  },
+  {
+   "id": "shock-valve",
+   "name": "Shock Valve",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "table"
+   ],
+   "effect": "Will walks 10% faster in the shop",
+   "gold": "16,000",
+   "place": "Table"
+  },
+  {
+   "id": "energy-flux-miniature",
+   "name": "Energy Flux Miniature",
+   "firstSeen": "13-energy-flux",
+   "tags": [
+    "table"
+   ],
+   "effect": "Keeps rich customers coming after dear sales",
+   "gold": "16,000",
+   "place": "Table",
+   "needs": "Energy Flux beaten"
+  },
+  {
+   "id": "spectral-sconce",
+   "name": "Spectral Sconce",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wall"
+   ],
+   "effect": "Tip +20%",
+   "gold": "60,000",
+   "place": "Wall",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "dimensional-whole",
+   "name": "Dimensional Whole",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wall"
+   ],
+   "effect": "Customers queue longer",
+   "gold": "60,000",
+   "place": "Wall",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "dimensional-fungus-colony",
+   "name": "Dimensional Fungus Colony",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "table"
+   ],
+   "effect": "Shop stays open longer",
+   "gold": "60,000",
+   "place": "Table",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "monster-skull",
+   "name": "Monster Skull",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "table"
+   ],
+   "effect": "Shop stays open longer",
+   "gold": "60,000",
+   "place": "Table",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "golem-statue",
+   "name": "Golem Statue",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "table"
+   ],
+   "effect": "Hagglers ask for one item fewer",
+   "gold": "60,000",
+   "place": "Table",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "forest-wood-figure",
+   "name": "Forest Wood Figure",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "table"
+   ],
+   "effect": "Keeps rich customers coming after dear sales",
+   "gold": "60,000",
+   "place": "Table",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "desert-lava-idol",
+   "name": "Desert Lava Idol",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "table"
+   ],
+   "effect": "One more day for quests",
+   "gold": "60,000",
+   "place": "Table",
+   "needs": "All 16 base decorations bought first"
+  },
+  {
+   "id": "tech-recycled-metal-ball",
+   "name": "Tech Recycled Metal Ball",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "table"
+   ],
+   "effect": "10% fewer thieves",
+   "gold": "60,000",
+   "place": "Table",
+   "needs": "All 16 base decorations bought first"
+  }
+ ]
+}

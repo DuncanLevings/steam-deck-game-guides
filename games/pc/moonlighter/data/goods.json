@@ -1,0 +1,2187 @@
+{
+ "id": "goods",
+ "entries": [
+  {
+   "id": "ancient-pot",
+   "name": "Ancient Pot",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "old-golem-minion-design",
+   "name": "Old Golem Minion Design",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "broken-sword",
+   "name": "Broken Sword",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "165",
+   "high": "203",
+   "low": "124",
+   "value": 150,
+   "stack": 5,
+   "from": "Chests. [Golem Warrior](db:enemies/golem-warrior)",
+   "used": "5 for [Training Big Sword](db:gear/training-big-sword)"
+  },
+  {
+   "id": "fabric",
+   "name": "Fabric",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "275",
+   "high": "338",
+   "low": "207",
+   "value": 250,
+   "stack": 5,
+   "from": "Chests",
+   "used": "4 for [Fabric Bandana](db:gear/fabric-bandana), 10 for [Fabric Chestplate](db:gear/fabric-chestplate), 6 for [Fabric Boots](db:gear/fabric-boots), 5 for [Composite Armor Boots](db:gear/composite-armor-boots)",
+   "quest": "5 for 5,000 gold"
+  },
+  {
+   "id": "foundry-rests",
+   "name": "Foundry Rests",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "165",
+   "high": "203",
+   "low": "124",
+   "value": 150,
+   "stack": 5,
+   "from": "Chests",
+   "used": "4 for [Training Short Sword](db:gear/training-short-sword), 4 for [Training Gloves](db:gear/training-gloves), 4 for [Training Bow](db:gear/training-bow), 4 for [Training Spear](db:gear/training-spear), 3 for [Fabric Bandana](db:gear/fabric-bandana), 3 for [Iron Helmet](db:gear/iron-helmet), 3 for [Steel Helmet](db:gear/steel-helmet) and 6 more"
+  },
+  {
+   "id": "golem-volume",
+   "name": "Golem Volume",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "hardened-steel",
+   "name": "Hardened Steel",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "330",
+   "high": "405",
+   "low": "248",
+   "value": 300,
+   "stack": 5,
+   "from": "Chests. [Golem Soldier](db:enemies/golem-soldier), [Golem Warrior](db:enemies/golem-warrior)",
+   "used": "5 for [Soldier Short Sword](db:gear/soldier-short-sword), 5 for [Buster Big Sword](db:gear/buster-big-sword), 5 for [Fighter Gloves](db:gear/fighter-gloves), 5 for [Hunter Bow](db:gear/hunter-bow), 5 for [Warrior Spear](db:gear/warrior-spear), 6 for [Steel Helmet](db:gear/steel-helmet), 8 for [Steel Chestplate](db:gear/steel-chestplate) and 2 more"
+  },
+  {
+   "id": "gold-runes",
+   "name": "Gold Runes",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "330",
+   "high": "405",
+   "low": "248",
+   "value": 300,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "rune-tool",
+   "name": "Rune Tool",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "1,650",
+   "high": "2,025",
+   "low": "1,237",
+   "value": 1500,
+   "stack": 5,
+   "from": "Chests. [Corrupted Golem Warrior](db:enemies/corrupted-golem-warrior)",
+   "used": "1 for [Soldier Short Sword](db:gear/soldier-short-sword), 1 for [Buster Big Sword](db:gear/buster-big-sword), 1 for [Fighter Gloves](db:gear/fighter-gloves), 1 for [Hunter Bow](db:gear/hunter-bow), 1 for [Warrior Spear](db:gear/warrior-spear)"
+  },
+  {
+   "id": "golem-chisel",
+   "name": "Golem Chisel",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "550",
+   "high": "675",
+   "low": "413",
+   "value": 500,
+   "stack": 5,
+   "from": "Chests. [Corrupted Golem Warrior](db:enemies/corrupted-golem-warrior)",
+   "used": "4 for [Rusty Short Sword](db:gear/rusty-short-sword), 4 for [Rock Big Sword](db:gear/rock-big-sword), 4 for [Rough Gloves](db:gear/rough-gloves), 4 for [Catapult Bow](db:gear/catapult-bow), 4 for [Golem Drill Spear](db:gear/golem-drill-spear)"
+  },
+  {
+   "id": "water-lamp",
+   "name": "Water Lamp",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "275",
+   "high": "338",
+   "low": "207",
+   "value": 250,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "white-stone",
+   "name": "White Stone",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "275",
+   "high": "338",
+   "low": "207",
+   "value": 250,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "crystallized-energy",
+   "name": "Crystallized Energy",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Golem Butler](db:enemies/golem-butler), [Broken Golem Butler](db:enemies/broken-golem-butler), [Golem Soldier](db:enemies/golem-soldier), [Hermit Slime](db:enemies/hermit-slime), [Golem Kamikaze](db:enemies/golem-kamikaze), [Golem Head](db:enemies/golem-head), [Golem Warrior](db:enemies/golem-warrior)"
+  },
+  {
+   "id": "crystal-rock",
+   "name": "Crystal Rock",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "83",
+   "high": "102",
+   "low": "62",
+   "value": 75,
+   "stack": 10,
+   "from": "[Golem Head](db:enemies/golem-head)"
+  },
+  {
+   "id": "glass-lenses",
+   "name": "Glass Lenses",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Golem Turret](db:enemies/golem-turret), [Broken Golem Turret](db:enemies/broken-golem-turret), [Golem Butler](db:enemies/golem-butler)"
+  },
+  {
+   "id": "golem-core",
+   "name": "Golem Core",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Broken Golem Butler](db:enemies/broken-golem-butler), [Golem Soldier](db:enemies/golem-soldier), [Golem Head](db:enemies/golem-head), [Golem Warrior](db:enemies/golem-warrior), [Corrupted Golem Warrior](db:enemies/corrupted-golem-warrior)"
+  },
+  {
+   "id": "iron-bar",
+   "name": "Iron Bar",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "28",
+   "high": "34",
+   "low": "21",
+   "value": 25,
+   "stack": 10,
+   "from": "[Golem Turret](db:enemies/golem-turret), [Broken Golem Turret](db:enemies/broken-golem-turret), [Golem Soldier](db:enemies/golem-soldier), [Flying Repair Golem](db:enemies/flying-repair-golem), [Golem Kamikaze](db:enemies/golem-kamikaze), [Flying Golem Kamikaze](db:enemies/flying-golem-kamikaze), [Corrupted Golem Warrior](db:enemies/corrupted-golem-warrior)",
+   "used": "6 for [Training Short Sword](db:gear/training-short-sword), 6 for [Training Gloves](db:gear/training-gloves), 6 for [Training Bow](db:gear/training-bow), 8 for [Training Spear](db:gear/training-spear), 6 for [Iron Helmet](db:gear/iron-helmet), 12 for [Steel Helmet](db:gear/steel-helmet), 6 for [Iron Chestplate](db:gear/iron-chestplate) and 3 more"
+  },
+  {
+   "id": "root",
+   "name": "Root",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "6",
+   "high": "7",
+   "low": "5",
+   "value": 5,
+   "stack": 10,
+   "from": "[Tangle](db:enemies/tangle)",
+   "used": "10 for [Training Bow](db:gear/training-bow)"
+  },
+  {
+   "id": "teethstone",
+   "name": "Teethstone",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "6",
+   "high": "7",
+   "low": "5",
+   "value": 5,
+   "stack": 10,
+   "from": "[Broken Golem Turret](db:enemies/broken-golem-turret), [Golem Butler](db:enemies/golem-butler), [Broken Golem Butler](db:enemies/broken-golem-butler), [Flying Repair Golem](db:enemies/flying-repair-golem), [Hermit Slime](db:enemies/hermit-slime), [Flying Golem Kamikaze](db:enemies/flying-golem-kamikaze), [Golem Head](db:enemies/golem-head)",
+   "used": "10 for [Training Short Sword](db:gear/training-short-sword), 10 for [Training Big Sword](db:gear/training-big-sword), 4 for [Training Gloves](db:gear/training-gloves), 4 for [Training Spear](db:gear/training-spear), 4 for [Iron Helmet](db:gear/iron-helmet), 14 for [Iron Chestplate](db:gear/iron-chestplate), 14 for [Iron Boots](db:gear/iron-boots)"
+  },
+  {
+   "id": "vine",
+   "name": "Vine",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "3",
+   "high": "3",
+   "low": "2",
+   "value": 2,
+   "stack": 10,
+   "from": "[Tangle](db:enemies/tangle), [Golem Kamikaze](db:enemies/golem-kamikaze)",
+   "used": "15 for [Training Big Sword](db:gear/training-big-sword)"
+  },
+  {
+   "id": "water-sphere",
+   "name": "Water Sphere",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Golem Turret](db:enemies/golem-turret), [Broken Golem Turret](db:enemies/broken-golem-turret), [Golem Butler](db:enemies/golem-butler), [Broken Golem Butler](db:enemies/broken-golem-butler), [Flying Golem Kamikaze](db:enemies/flying-golem-kamikaze)",
+   "used": "2 for [Fabric Bandana](db:gear/fabric-bandana), 6 for [Fabric Chestplate](db:gear/fabric-chestplate), 4 for [Fabric Boots](db:gear/fabric-boots)"
+  },
+  {
+   "id": "whetstone",
+   "name": "Whetstone",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "17",
+   "high": "21",
+   "low": "13",
+   "value": 15,
+   "stack": 10,
+   "from": "[Golem Turret](db:enemies/golem-turret), [Flying Repair Golem](db:enemies/flying-repair-golem)",
+   "used": "10 for [Rusty Short Sword](db:gear/rusty-short-sword), 10 for [Rock Big Sword](db:gear/rock-big-sword), 10 for [Rough Gloves](db:gear/rough-gloves), 10 for [Catapult Bow](db:gear/catapult-bow), 10 for [Golem Drill Spear](db:gear/golem-drill-spear)"
+  },
+  {
+   "id": "empowering-crystal",
+   "name": "Empowering Crystal",
+   "tags": [
+    "merchant"
+   ],
+   "page": "Every dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 5,
+   "from": "Champions and minibosses",
+   "keep": "Always keep: potions and enchanting need it"
+  },
+  {
+   "id": "rich-jelly",
+   "name": "Rich Jelly",
+   "tags": [
+    "merchant"
+   ],
+   "page": "Every dungeon",
+   "price": "6",
+   "high": "7",
+   "low": "5",
+   "value": 5,
+   "stack": 10,
+   "from": "Slimes, most often in the Golem Dungeon",
+   "keep": "Always keep: potions and enchanting need it"
+  },
+  {
+   "id": "venom-jelly",
+   "name": "Venom Jelly",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "merchant"
+   ],
+   "page": "Every dungeon",
+   "price": "22",
+   "high": "27",
+   "low": "17",
+   "value": 20,
+   "stack": 10,
+   "from": "Slimes in the Forest Dungeon",
+   "keep": "Always keep: potions and enchanting need it"
+  },
+  {
+   "id": "fire-jelly",
+   "name": "Fire Jelly",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "merchant"
+   ],
+   "page": "Every dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "Slimes in the Desert Dungeon",
+   "keep": "Always keep: potions and enchanting need it"
+  },
+  {
+   "id": "electric-jelly",
+   "name": "Electric Jelly",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "merchant"
+   ],
+   "page": "Every dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 10,
+   "from": "Slimes in the Tech Dungeon",
+   "keep": "Always keep: potions and enchanting need it"
+  },
+  {
+   "id": "cloth-dye",
+   "name": "Cloth Dye",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "3,025",
+   "high": "3,712",
+   "low": "2,268",
+   "value": 2750,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "chilled-lava",
+   "name": "Chilled Lava",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 5,
+   "from": "Chests. [Hexa](db:enemies/hexa), [Corrupted Hexa](db:enemies/corrupted-hexa)"
+  },
+  {
+   "id": "desert-steel-ingot",
+   "name": "Desert Steel Ingot",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "8,250",
+   "high": "10,125",
+   "low": "6,187",
+   "value": 7500,
+   "stack": 5,
+   "from": "Chests. [Corrupted Hexa](db:enemies/corrupted-hexa)",
+   "used": "2 for [Commander Short Sword](db:gear/commander-short-sword), 2 for [Vulcan Big Sword](db:gear/vulcan-big-sword), 2 for [Captain Gloves](db:gear/captain-gloves), 2 for [Soldier Bow](db:gear/soldier-bow), 2 for [Monkey Spear](db:gear/monkey-spear), 1 for [Steel Helmet III](db:gear/steel-helmet-iii), 1 for [Steel Chestplate III](db:gear/steel-chestplate-iii) and 1 more"
+  },
+  {
+   "id": "desert-stone",
+   "name": "Desert Stone",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "2,970",
+   "high": "3,645",
+   "low": "2,227",
+   "value": 2700,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "fluid-conduct",
+   "name": "Fluid Conduct",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "4,015",
+   "high": "4,927",
+   "low": "3,011",
+   "value": 3650,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "inflammable-liquid",
+   "name": "Inflammable Liquid",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "4,950",
+   "high": "6,075",
+   "low": "3,712",
+   "value": 4500,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "magnetic-tool",
+   "name": "Magnetic Tool",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "7,150",
+   "high": "8,775",
+   "low": "5,362",
+   "value": 6500,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "resistant-glass",
+   "name": "Resistant Glass",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "4,730",
+   "high": "5,805",
+   "low": "3,547",
+   "value": 4300,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "thermo-magnetic-engine",
+   "name": "Thermo Magnetic Engine",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "10,120",
+   "high": "12,420",
+   "low": "7,590",
+   "value": 9200,
+   "stack": 5,
+   "from": "Chests. [Hexa](db:enemies/hexa)",
+   "used": "3 for [Commander Short Sword](db:gear/commander-short-sword), 3 for [Reborn Short Sword](db:gear/reborn-short-sword), 3 for [Vulcan Big Sword](db:gear/vulcan-big-sword), 3 for [Blaze Big Sword](db:gear/blaze-big-sword), 3 for [Captain Gloves](db:gear/captain-gloves), 3 for [Flame Gloves](db:gear/flame-gloves), 3 for [Soldier Bow](db:gear/soldier-bow) and 3 more"
+  },
+  {
+   "id": "soldering-iron",
+   "name": "Soldering Iron",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "5,885",
+   "high": "7,222",
+   "low": "4,413",
+   "value": 5350,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "desert-rope",
+   "name": "Desert Rope",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "495",
+   "high": "608",
+   "low": "372",
+   "value": 450,
+   "stack": 10,
+   "from": "[Magician Puppet](db:enemies/magician-puppet)",
+   "used": "3 for [Fabric Bandana III](db:gear/fabric-bandana-iii), 3 for [Fabric Chestplate III](db:gear/fabric-chestplate-iii), 3 for [Fabric Boots III](db:gear/fabric-boots-iii)"
+  },
+  {
+   "id": "desert-steel-sheet",
+   "name": "Desert Steel Sheet",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 10,
+   "from": "[Mother Golem](db:enemies/mother-golem), [Lava Catapult](db:enemies/lava-catapult), [Patrol Golem](db:enemies/patrol-golem), [Katamari Golem](db:enemies/katamari-golem), [Hexa](db:enemies/hexa)",
+   "used": "5 for [Valkyrie Spear](db:gear/valkyrie-spear)"
+  },
+  {
+   "id": "diamagnetic-sand",
+   "name": "Diamagnetic Sand",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "550",
+   "high": "675",
+   "low": "413",
+   "value": 500,
+   "stack": 10,
+   "from": "[Cloth Tangle](db:enemies/cloth-tangle), [Fire Puppet](db:enemies/fire-puppet), [Magician Puppet](db:enemies/magician-puppet), [Bard Puppet](db:enemies/bard-puppet)"
+  },
+  {
+   "id": "fire-gem",
+   "name": "Fire Gem",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "1,870",
+   "high": "2,295",
+   "low": "1,402",
+   "value": 1700,
+   "stack": 10,
+   "from": "[Fire Puppet](db:enemies/fire-puppet), [Magician Puppet](db:enemies/magician-puppet), [Bard Puppet](db:enemies/bard-puppet), [Corrupted Hexa](db:enemies/corrupted-hexa)",
+   "used": "4 for [Reborn Short Sword](db:gear/reborn-short-sword), 4 for [Blaze Big Sword](db:gear/blaze-big-sword), 4 for [Flame Gloves](db:gear/flame-gloves), 4 for [Flamethrower Bow](db:gear/flamethrower-bow), 4 for [Hell Spear](db:gear/hell-spear)"
+  },
+  {
+   "id": "fireproof-cloth",
+   "name": "Fireproof Cloth",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "1,265",
+   "high": "1,552",
+   "low": "948",
+   "value": 1150,
+   "stack": 10,
+   "from": "[Cloth Tangle](db:enemies/cloth-tangle), [Fire Puppet](db:enemies/fire-puppet), [Hexa](db:enemies/hexa), [Corrupted Hexa](db:enemies/corrupted-hexa)",
+   "used": "5 for [Fabric Bandana III](db:gear/fabric-bandana-iii), 5 for [Fabric Chestplate III](db:gear/fabric-chestplate-iii), 5 for [Fabric Boots III](db:gear/fabric-boots-iii), 5 for [Composite Armor Helmet](db:gear/composite-armor-helmet)"
+  },
+  {
+   "id": "flammable-dust",
+   "name": "Flammable Dust",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 10,
+   "from": "[Cloth Tangle](db:enemies/cloth-tangle), [Fire Puppet](db:enemies/fire-puppet), [Magician Puppet](db:enemies/magician-puppet), [Bard Puppet](db:enemies/bard-puppet)",
+   "used": "4 for [Steel Helmet III](db:gear/steel-helmet-iii), 4 for [Steel Chestplate III](db:gear/steel-chestplate-iii), 4 for [Steel Boots III](db:gear/steel-boots-iii)"
+  },
+  {
+   "id": "insulating-dust",
+   "name": "Insulating Dust",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "2,255",
+   "high": "2,767",
+   "low": "1,691",
+   "value": 2050,
+   "stack": 10,
+   "from": "[Katamari Golem](db:enemies/katamari-golem)",
+   "used": "2 for [Iron Helmet III](db:gear/iron-helmet-iii), 2 for [Iron Chestplate III](db:gear/iron-chestplate-iii), 2 for [Iron Boots III](db:gear/iron-boots-iii)"
+  },
+  {
+   "id": "magnetic-core",
+   "name": "Magnetic Core",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "330",
+   "high": "405",
+   "low": "248",
+   "value": 300,
+   "stack": 10,
+   "from": "[Mother Golem](db:enemies/mother-golem), [Lava Catapult](db:enemies/lava-catapult), [Patrol Golem](db:enemies/patrol-golem), [Katamari Golem](db:enemies/katamari-golem)"
+  },
+  {
+   "id": "magnetite",
+   "name": "Magnetite",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "880",
+   "high": "1,080",
+   "low": "660",
+   "value": 800,
+   "stack": 10,
+   "from": "[Lava Catapult](db:enemies/lava-catapult), [Patrol Golem](db:enemies/patrol-golem), [Katamari Golem](db:enemies/katamari-golem)",
+   "used": "4 for [Iron Helmet III](db:gear/iron-helmet-iii), 4 for [Iron Chestplate III](db:gear/iron-chestplate-iii), 4 for [Iron Boots III](db:gear/iron-boots-iii)"
+  },
+  {
+   "id": "volcanic-stone",
+   "name": "Volcanic Stone",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Mother Golem](db:enemies/mother-golem), [Patrol Golem](db:enemies/patrol-golem)"
+  },
+  {
+   "id": "ancient-wood",
+   "name": "Ancient Wood",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "1,100",
+   "high": "1,350",
+   "low": "825",
+   "value": 1000,
+   "stack": 5,
+   "from": "Chests",
+   "used": "3 for [Knight Short Sword](db:gear/knight-short-sword), 4 for [Venom Short Sword](db:gear/venom-short-sword), 3 for [Wild Big Sword](db:gear/wild-big-sword), 4 for [Toxic Big Sword](db:gear/toxic-big-sword), 3 for [Forest Spirit Gloves](db:gear/forest-spirit-gloves), 4 for [Venom Twins Gloves](db:gear/venom-twins-gloves), 3 for [Natural Bow](db:gear/natural-bow) and 7 more"
+  },
+  {
+   "id": "botany-jottings-i",
+   "name": "Botany Jottings I",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "2,200",
+   "high": "2,700",
+   "low": "1,650",
+   "value": 2000,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "botany-jottings-ii",
+   "name": "Botany Jottings II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "2,200",
+   "high": "2,700",
+   "low": "1,650",
+   "value": 2000,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "botany-jottings-iii",
+   "name": "Botany Jottings III",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "2,200",
+   "high": "2,700",
+   "low": "1,650",
+   "value": 2000,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "carnivorous-mutae-seeds",
+   "name": "Carnivorous Mutae Seeds",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "5,500",
+   "high": "6,750",
+   "low": "4,125",
+   "value": 5000,
+   "stack": 5,
+   "from": "Dropped by the [boss](db:enemies/carnivorous-mutae)"
+  },
+  {
+   "id": "forest-history-i",
+   "name": "Forest History I",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "5,500",
+   "high": "6,750",
+   "low": "4,125",
+   "value": 5000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/carnivorous-mutae) chest, or a Wanderer nest in a secret room"
+  },
+  {
+   "id": "forest-history-ii",
+   "name": "Forest History II",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "5,500",
+   "high": "6,750",
+   "low": "4,125",
+   "value": 5000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/carnivorous-mutae) chest"
+  },
+  {
+   "id": "forest-history-iii",
+   "name": "Forest History III",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "5,500",
+   "high": "6,750",
+   "low": "4,125",
+   "value": 5000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/carnivorous-mutae) chest"
+  },
+  {
+   "id": "carnivorous-mutae-jottings",
+   "name": "Carnivorous Mutae Jottings",
+   "firstSeen": "07-mutae",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "5,500",
+   "high": "6,750",
+   "low": "4,125",
+   "value": 5000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/carnivorous-mutae) chest"
+  },
+  {
+   "id": "fertile-soil",
+   "name": "Fertile Soil",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "1,100",
+   "high": "1,350",
+   "low": "825",
+   "value": 1000,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "nutritive-water",
+   "name": "Nutritive Water",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "1,925",
+   "high": "2,362",
+   "low": "1,443",
+   "value": 1750,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "fertilizer",
+   "name": "Fertilizer",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "1,100",
+   "high": "1,350",
+   "low": "825",
+   "value": 1000,
+   "stack": 5,
+   "from": "Chests",
+   "quest": "5 for 10,000 gold"
+  },
+  {
+   "id": "fluid-vessel",
+   "name": "Fluid Vessel",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "1,705",
+   "high": "2,092",
+   "low": "1,278",
+   "value": 1550,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "forest-fruits",
+   "name": "Forest Fruits",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "1,980",
+   "high": "2,430",
+   "low": "1,485",
+   "value": 1800,
+   "stack": 5,
+   "from": "Chests. [Mavu Tree](db:enemies/mavu-tree), [Corrupted Mavu Tree](db:enemies/corrupted-mavu-tree)"
+  },
+  {
+   "id": "modified-seeds",
+   "name": "Modified Seeds",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "935",
+   "high": "1,148",
+   "low": "702",
+   "value": 850,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "old-bulb",
+   "name": "Old Bulb",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "2,200",
+   "high": "2,700",
+   "low": "1,650",
+   "value": 2000,
+   "stack": 5,
+   "from": "Chests. [Corrupted Mavu Tree](db:enemies/corrupted-mavu-tree)",
+   "used": "2 for [Knight Short Sword](db:gear/knight-short-sword), 2 for [Wild Big Sword](db:gear/wild-big-sword), 2 for [Forest Spirit Gloves](db:gear/forest-spirit-gloves), 2 for [Natural Bow](db:gear/natural-bow), 2 for [Wood's Spear](db:gear/woods-spear)"
+  },
+  {
+   "id": "preserved-root",
+   "name": "Preserved Root",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "660",
+   "high": "810",
+   "low": "495",
+   "value": 600,
+   "stack": 5,
+   "from": "Chests. [Corrupted Mavu Tree](db:enemies/corrupted-mavu-tree)",
+   "used": "2 for [Iron Helmet II](db:gear/iron-helmet-ii), 2 for [Iron Chestplate II](db:gear/iron-chestplate-ii), 2 for [Iron Boots II](db:gear/iron-boots-ii)"
+  },
+  {
+   "id": "speed-powder",
+   "name": "Speed Powder",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "2,200",
+   "high": "2,700",
+   "low": "1,650",
+   "value": 2000,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "straw",
+   "name": "Straw",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "550",
+   "high": "675",
+   "low": "413",
+   "value": 500,
+   "stack": 10,
+   "from": "Chests",
+   "used": "3 for [Fabric Bandana II](db:gear/fabric-bandana-ii), 3 for [Fabric Chestplate II](db:gear/fabric-chestplate-ii), 3 for [Fabric Boots II](db:gear/fabric-boots-ii)",
+   "quest": "5 for 10,000 gold"
+  },
+  {
+   "id": "blade-leaves",
+   "name": "Blade Leaves",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "330",
+   "high": "405",
+   "low": "248",
+   "value": 300,
+   "stack": 10,
+   "from": "[Blade Tree Sprout](db:enemies/blade-tree-sprout)"
+  },
+  {
+   "id": "strong-leaves",
+   "name": "Strong Leaves",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 10,
+   "from": "[Wind Tree](db:enemies/wind-tree)",
+   "used": "4 for [Iron Helmet II](db:gear/iron-helmet-ii), 4 for [Iron Chestplate II](db:gear/iron-chestplate-ii), 4 for [Iron Boots II](db:gear/iron-boots-ii)"
+  },
+  {
+   "id": "life-fluid",
+   "name": "Life Fluid",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 10,
+   "from": "[Forest Tangle](db:enemies/forest-tangle), [Seeder](db:enemies/seeder), [Blade Tree Sprout](db:enemies/blade-tree-sprout), [Wind Tree](db:enemies/wind-tree), [Spore Bush](db:enemies/spore-bush), [Venomous Tangle](db:enemies/venomous-tangle), [Landscaper](db:enemies/landscaper)"
+  },
+  {
+   "id": "light-essence",
+   "name": "Light Essence",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 10,
+   "from": "[Fruit Turret](db:enemies/fruit-turret)"
+  },
+  {
+   "id": "magic-mushroom",
+   "name": "Magic Mushroom",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "66",
+   "high": "81",
+   "low": "50",
+   "value": 60,
+   "stack": 10,
+   "from": "[Spore Bush](db:enemies/spore-bush), [Spinning Mushroom](db:enemies/spinning-mushroom)"
+  },
+  {
+   "id": "magic-wood",
+   "name": "Magic Wood",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Seeder](db:enemies/seeder), [Blade Tree Sprout](db:enemies/blade-tree-sprout), [Landscaper](db:enemies/landscaper), [Mavu Tree](db:enemies/mavu-tree), [Corrupted Mavu Tree](db:enemies/corrupted-mavu-tree)",
+   "used": "5 for [Fabric Bandana II](db:gear/fabric-bandana-ii), 5 for [Steel Helmet II](db:gear/steel-helmet-ii), 5 for [Fabric Chestplate II](db:gear/fabric-chestplate-ii), 5 for [Steel Chestplate II](db:gear/steel-chestplate-ii), 5 for [Fabric Boots II](db:gear/fabric-boots-ii), 5 for [Steel Boots II](db:gear/steel-boots-ii)"
+  },
+  {
+   "id": "petals",
+   "name": "Petals",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "110",
+   "high": "135",
+   "low": "83",
+   "value": 100,
+   "stack": 10,
+   "from": "[Fruit Turret](db:enemies/fruit-turret)"
+  },
+  {
+   "id": "plant-flesh",
+   "name": "Plant Flesh",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "66",
+   "high": "81",
+   "low": "50",
+   "value": 60,
+   "stack": 10,
+   "from": "[Forest Tangle](db:enemies/forest-tangle), [Seeder](db:enemies/seeder), [Wind Tree](db:enemies/wind-tree), [Fruit Turret](db:enemies/fruit-turret), [Venomous Tangle](db:enemies/venomous-tangle), [Mavu Tree](db:enemies/mavu-tree)"
+  },
+  {
+   "id": "pure-acid",
+   "name": "Pure Acid",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "440",
+   "high": "540",
+   "low": "330",
+   "value": 400,
+   "stack": 10,
+   "from": "[Venomous Tangle](db:enemies/venomous-tangle), [Landscaper](db:enemies/landscaper)",
+   "used": "5 for [Venom Short Sword](db:gear/venom-short-sword), 5 for [Toxic Big Sword](db:gear/toxic-big-sword), 5 for [Venom Twins Gloves](db:gear/venom-twins-gloves), 5 for [Poison Bow](db:gear/poison-bow), 5 for [Venom Sting Spear](db:gear/venom-sting-spear)"
+  },
+  {
+   "id": "venomous-spores",
+   "name": "Venomous Spores",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "forest"
+   ],
+   "page": "Forest Dungeon",
+   "price": "66",
+   "high": "81",
+   "low": "50",
+   "value": 60,
+   "stack": 10,
+   "from": "[Spore Bush](db:enemies/spore-bush), [Spinning Mushroom](db:enemies/spinning-mushroom)"
+  },
+  {
+   "id": "gold-strands",
+   "name": "Gold Strands",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "2,310",
+   "high": "2,835",
+   "low": "1,732",
+   "value": 2100,
+   "stack": 10,
+   "from": "[Tech Turret](db:enemies/tech-turret)",
+   "used": "2 for [Iron Helmet IV](db:gear/iron-helmet-iv), 2 for [Iron Chestplate IV](db:gear/iron-chestplate-iv), 2 for [Iron Boots IV](db:gear/iron-boots-iv), 5 for [Master Fists](db:gear/master-fists)"
+  },
+  {
+   "id": "crystal-shards",
+   "name": "Crystal Shards",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "550",
+   "high": "675",
+   "low": "413",
+   "value": 500,
+   "stack": 10,
+   "from": "[Tech Tangle](db:enemies/tech-tangle)"
+  },
+  {
+   "id": "high-levitation-core",
+   "name": "High Levitation Core",
+   "firstSeen": "10-naja",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "16,500",
+   "high": "20,250",
+   "low": "12,375",
+   "value": 15000,
+   "stack": 5,
+   "from": "Dropped by the [boss](db:enemies/naja)"
+  },
+  {
+   "id": "desert-history-i",
+   "name": "Desert History I",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "16,500",
+   "high": "20,250",
+   "low": "12,375",
+   "value": 15000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/naja) chest, or a Wanderer nest in a secret room"
+  },
+  {
+   "id": "desert-history-ii",
+   "name": "Desert History II",
+   "firstSeen": "10-naja",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "16,500",
+   "high": "20,250",
+   "low": "12,375",
+   "value": 15000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/naja) chest"
+  },
+  {
+   "id": "desert-history-iii",
+   "name": "Desert History III",
+   "firstSeen": "10-naja",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "16,500",
+   "high": "20,250",
+   "low": "12,375",
+   "value": 15000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/naja) chest"
+  },
+  {
+   "id": "naja-jottings",
+   "name": "Naja Jottings",
+   "firstSeen": "10-naja",
+   "tags": [
+    "desert"
+   ],
+   "page": "Desert Dungeon",
+   "price": "16,500",
+   "high": "20,250",
+   "low": "12,375",
+   "value": 15000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/naja) chest"
+  },
+  {
+   "id": "tech-history-i",
+   "name": "Tech History I",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "44,000",
+   "high": "54,000",
+   "low": "33,000",
+   "value": 40000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/energy-flux) chest, or a Wanderer nest in a secret room"
+  },
+  {
+   "id": "tech-history-ii",
+   "name": "Tech History II",
+   "firstSeen": "13-energy-flux",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "44,000",
+   "high": "54,000",
+   "low": "33,000",
+   "value": 40000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/energy-flux) chest"
+  },
+  {
+   "id": "tech-history-iii",
+   "name": "Tech History III",
+   "firstSeen": "13-energy-flux",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "44,000",
+   "high": "54,000",
+   "low": "33,000",
+   "value": 40000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/energy-flux) chest"
+  },
+  {
+   "id": "flux-energy-jottings",
+   "name": "Flux Energy Jottings",
+   "firstSeen": "13-energy-flux",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "44,000",
+   "high": "54,000",
+   "low": "33,000",
+   "value": 40000,
+   "stack": 1,
+   "from": "[Boss](db:enemies/energy-flux) chest"
+  },
+  {
+   "id": "mercury",
+   "name": "Mercury",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "1,705",
+   "high": "2,092",
+   "low": "1,278",
+   "value": 1550,
+   "stack": 10,
+   "from": "[Tech Turret](db:enemies/tech-turret), [Electric Post](db:enemies/electric-post)"
+  },
+  {
+   "id": "wires",
+   "name": "Wires",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "2,805",
+   "high": "3,442",
+   "low": "2,103",
+   "value": 2550,
+   "stack": 10,
+   "from": "[Tech Tangle](db:enemies/tech-tangle), [Graaf Generator](db:enemies/graaf-generator), [Death Generator](db:enemies/death-generator), [Oscillator](db:enemies/oscillator)",
+   "used": "2 for [Fabric Bandana IV](db:gear/fabric-bandana-iv), 2 for [Fabric Chestplate IV](db:gear/fabric-chestplate-iv), 2 for [Fabric Boots IV](db:gear/fabric-boots-iv)"
+  },
+  {
+   "id": "welding-rods",
+   "name": "Welding Rods",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "3,740",
+   "high": "4,590",
+   "low": "2,805",
+   "value": 3400,
+   "stack": 10,
+   "from": "[Recharger](db:enemies/recharger), [Repair Drone](db:enemies/repair-drone), [Death Generator](db:enemies/death-generator), [Electric Post](db:enemies/electric-post)"
+  },
+  {
+   "id": "conductor-metal",
+   "name": "Conductor Metal",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "660",
+   "high": "810",
+   "low": "495",
+   "value": 600,
+   "stack": 10,
+   "from": "[Repair Drone](db:enemies/repair-drone), [Electric Post](db:enemies/electric-post)",
+   "used": "4 for [Vampire Short Sword](db:gear/vampire-short-sword), 4 for [Storm Big Sword](db:gear/storm-big-sword), 4 for [Thunder Gloves](db:gear/thunder-gloves), 4 for [Lightning Bow](db:gear/lightning-bow), 4 for [Lightning Rod Spear](db:gear/lightning-rod-spear)"
+  },
+  {
+   "id": "energy-capacitor",
+   "name": "Energy Capacitor",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "4,950",
+   "high": "6,075",
+   "low": "3,712",
+   "value": 4500,
+   "stack": 10,
+   "from": "[Graaf Generator](db:enemies/graaf-generator), [Death Generator](db:enemies/death-generator)"
+  },
+  {
+   "id": "plastic-film",
+   "name": "Plastic Film",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "2,420",
+   "high": "2,970",
+   "low": "1,815",
+   "value": 2200,
+   "stack": 10,
+   "from": "[Tech Turret](db:enemies/tech-turret)",
+   "used": "5 for [Composite Armor Chestplate](db:gear/composite-armor-chestplate)"
+  },
+  {
+   "id": "tesla-coil-engine",
+   "name": "Tesla Coil Engine",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "5,500",
+   "high": "6,750",
+   "low": "4,125",
+   "value": 5000,
+   "stack": 10,
+   "from": "[Recharger](db:enemies/recharger), [Graaf Generator](db:enemies/graaf-generator), [Death Generator](db:enemies/death-generator), [Electric Post](db:enemies/electric-post)"
+  },
+  {
+   "id": "broken-battery",
+   "name": "Broken Battery",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "3,135",
+   "high": "3,847",
+   "low": "2,351",
+   "value": 2850,
+   "stack": 10,
+   "from": "[Tech Tangle](db:enemies/tech-tangle), [Recharger](db:enemies/recharger), [Repair Drone](db:enemies/repair-drone)"
+  },
+  {
+   "id": "treated-wood",
+   "name": "Treated Wood",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "5,665",
+   "high": "6,952",
+   "low": "4,248",
+   "value": 5150,
+   "stack": 5,
+   "from": "Chests",
+   "used": "2 for [Fabric Bandana IV](db:gear/fabric-bandana-iv), 2 for [Fabric Chestplate IV](db:gear/fabric-chestplate-iv), 2 for [Fabric Boots IV](db:gear/fabric-boots-iv)"
+  },
+  {
+   "id": "triple-cell-battery",
+   "name": "Triple Cell Battery",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "11,000",
+   "high": "13,500",
+   "low": "8,250",
+   "value": 10000,
+   "stack": 5,
+   "from": "Chests. [Oscillator](db:enemies/oscillator)",
+   "used": "2 for [Vampire Short Sword](db:gear/vampire-short-sword), 2 for [Storm Big Sword](db:gear/storm-big-sword), 2 for [Thunder Gloves](db:gear/thunder-gloves), 2 for [Lightning Bow](db:gear/lightning-bow), 2 for [Lightning Rod Spear](db:gear/lightning-rod-spear)"
+  },
+  {
+   "id": "power-supply",
+   "name": "Power Supply",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "16,005",
+   "high": "19,642",
+   "low": "12,003",
+   "value": 14550,
+   "stack": 5,
+   "from": "Chests. [Corrupted Oscillator](db:enemies/corrupted-oscillator)"
+  },
+  {
+   "id": "ac-adapter",
+   "name": "AC Adapter",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "17,105",
+   "high": "20,992",
+   "low": "12,828",
+   "value": 15550,
+   "stack": 5,
+   "from": "Chests. [Corrupted Oscillator](db:enemies/corrupted-oscillator)"
+  },
+  {
+   "id": "argon-bottle",
+   "name": "Argon Bottle",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "13,255",
+   "high": "16,267",
+   "low": "9,941",
+   "value": 12050,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "copper-reel",
+   "name": "Copper Reel",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "8,250",
+   "high": "10,125",
+   "low": "6,187",
+   "value": 7500,
+   "stack": 5,
+   "from": "Chests. [Oscillator](db:enemies/oscillator), [Corrupted Oscillator](db:enemies/corrupted-oscillator)",
+   "used": "2 for [King Short Sword](db:gear/king-short-sword), 2 for [Fusion Big Sword](db:gear/fusion-big-sword), 2 for [Star Platinum Gloves](db:gear/star-platinum-gloves), 2 for [Exeter Bow](db:gear/exeter-bow), 2 for [Fighter Spear](db:gear/fighter-spear), 2 for [Steel Helmet IV](db:gear/steel-helmet-iv), 2 for [Steel Chestplate IV](db:gear/steel-chestplate-iv) and 1 more"
+  },
+  {
+   "id": "tungsten-reel",
+   "name": "Tungsten Reel",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "9,460",
+   "high": "11,610",
+   "low": "7,095",
+   "value": 8600,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "wolfram-rock",
+   "name": "Wolfram Rock",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "6,985",
+   "high": "8,572",
+   "low": "5,238",
+   "value": 6350,
+   "stack": 5,
+   "from": "Chests. [Oscillator](db:enemies/oscillator), [Corrupted Oscillator](db:enemies/corrupted-oscillator)",
+   "used": "2 for [Iron Helmet IV](db:gear/iron-helmet-iv), 2 for [Steel Helmet IV](db:gear/steel-helmet-iv), 2 for [Iron Chestplate IV](db:gear/iron-chestplate-iv), 2 for [Steel Chestplate IV](db:gear/steel-chestplate-iv), 2 for [Iron Boots IV](db:gear/iron-boots-iv), 2 for [Steel Boots IV](db:gear/steel-boots-iv), 5 for [Ether Sable](db:gear/ether-sable)"
+  },
+  {
+   "id": "welding-gun",
+   "name": "Welding Gun",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "12,815",
+   "high": "15,727",
+   "low": "9,611",
+   "value": 11650,
+   "stack": 5,
+   "from": "Chests",
+   "used": "3 for [King Short Sword](db:gear/king-short-sword), 3 for [Fusion Big Sword](db:gear/fusion-big-sword), 3 for [Star Platinum Gloves](db:gear/star-platinum-gloves), 3 for [Exeter Bow](db:gear/exeter-bow), 3 for [Fighter Spear](db:gear/fighter-spear)"
+  },
+  {
+   "id": "vacuum-tube",
+   "name": "Vacuum Tube",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "tech"
+   ],
+   "page": "Tech Dungeon",
+   "price": "7,590",
+   "high": "9,315",
+   "low": "5,692",
+   "value": 6900,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "golem-designs-i",
+   "name": "Golem Designs I",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "1,650",
+   "high": "2,025",
+   "low": "1,237",
+   "value": 1500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest"
+  },
+  {
+   "id": "golem-designs-ii",
+   "name": "Golem Designs II",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "1,650",
+   "high": "2,025",
+   "low": "1,237",
+   "value": 1500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest"
+  },
+  {
+   "id": "golem-designs-iii",
+   "name": "Golem Designs III",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "1,650",
+   "high": "2,025",
+   "low": "1,237",
+   "value": 1500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest"
+  },
+  {
+   "id": "golem-king-energy-crystal",
+   "name": "Golem King Energy Crystal",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 5,
+   "from": "Dropped by the [boss](db:enemies/golem-king)"
+  },
+  {
+   "id": "golem-history-i",
+   "name": "Golem History I",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest, or a Wanderer nest in a secret room"
+  },
+  {
+   "id": "golem-history-ii",
+   "name": "Golem History II",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest"
+  },
+  {
+   "id": "golem-history-iii",
+   "name": "Golem History III",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest"
+  },
+  {
+   "id": "golem-king-jottings",
+   "name": "Golem King Jottings",
+   "firstSeen": "04-golem-king",
+   "tags": [
+    "golem"
+   ],
+   "page": "Golem Dungeon",
+   "price": "2,750",
+   "high": "3,375",
+   "low": "2,062",
+   "value": 2500,
+   "stack": 5,
+   "from": "[Boss](db:enemies/golem-king) chest"
+  },
+  {
+   "id": "monster-skull",
+   "name": "Monster Skull",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "2,557",
+   "high": "3,138",
+   "low": "1,918",
+   "value": 2325,
+   "stack": 10,
+   "from": "[Spike Chain](db:enemies/spike-chain), [Dual Weapon Skeleton](db:enemies/dual-weapon-skeleton)"
+  },
+  {
+   "id": "small-spectral-flame",
+   "name": "Small Spectral Flame",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "4,702",
+   "high": "5,771",
+   "low": "3,526",
+   "value": 4275,
+   "stack": 10,
+   "from": "[Ghost](db:enemies/ghost)",
+   "used": "2 for [Runic Bow](db:gear/runic-bow), 2 for [Runic Bow II](db:gear/runic-bow-ii), 3 for [Runic Bow III](db:gear/runic-bow-iii), 3 for [Runic Bow IV](db:gear/runic-bow-iv)"
+  },
+  {
+   "id": "heavy-metal-plates",
+   "name": "Heavy Metal Plates",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "4,702",
+   "high": "5,771",
+   "low": "3,526",
+   "value": 4275,
+   "stack": 10,
+   "from": "[Spike Chain](db:enemies/spike-chain), [Explosive Robot](db:enemies/explosive-robot)",
+   "used": "2 for [Ragnarok Big Sword](db:gear/ragnarok-big-sword), 2 for [Ragnarok Big Sword II](db:gear/ragnarok-big-sword-ii), 3 for [Ragnarok Big Sword III](db:gear/ragnarok-big-sword-iii), 3 for [Ragnarok Big Sword IV](db:gear/ragnarok-big-sword-iv)"
+  },
+  {
+   "id": "toxic-liquid",
+   "name": "Toxic Liquid",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "2,557",
+   "high": "3,138",
+   "low": "1,918",
+   "value": 2325,
+   "stack": 10,
+   "from": "[Gas Suit](db:enemies/gas-suit)"
+  },
+  {
+   "id": "plastic-cloth",
+   "name": "Plastic Cloth",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "4,702",
+   "high": "5,771",
+   "low": "3,526",
+   "value": 4275,
+   "stack": 10,
+   "from": "[Gas Suit](db:enemies/gas-suit), [Dimensional Wizard](db:enemies/dimensional-wizard)"
+  },
+  {
+   "id": "carbon-fiber-plate",
+   "name": "Carbon Fiber Plate",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "4,702",
+   "high": "5,771",
+   "low": "3,526",
+   "value": 4275,
+   "stack": 10,
+   "from": "[Explosive Robot](db:enemies/explosive-robot)",
+   "used": "2 for [Valkyrie Spear](db:gear/valkyrie-spear), 2 for [Valkyrie Spear II](db:gear/valkyrie-spear-ii), 3 for [Valkyrie Spear III](db:gear/valkyrie-spear-iii), 3 for [Valkyrie Spear IV](db:gear/valkyrie-spear-iv), 3 for [Composite Armor Chestplate](db:gear/composite-armor-chestplate), 3 for [Composite Armor Chestplate II](db:gear/composite-armor-chestplate-ii), 3 for [Composite Armor Chestplate III](db:gear/composite-armor-chestplate-iii) and 1 more"
+  },
+  {
+   "id": "bone-fragment",
+   "name": "Bone Fragment",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "2,557",
+   "high": "3,138",
+   "low": "1,918",
+   "value": 2325,
+   "stack": 10,
+   "from": "[Boomerang Skeleton](db:enemies/boomerang-skeleton), [Dual Weapon Skeleton](db:enemies/dual-weapon-skeleton)"
+  },
+  {
+   "id": "bomb-detonator",
+   "name": "Bomb Detonator",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "8,497",
+   "high": "10,428",
+   "low": "6,373",
+   "value": 7725,
+   "stack": 10,
+   "from": "[Explosive Robot](db:enemies/explosive-robot)"
+  },
+  {
+   "id": "dimensional-resistant-metal",
+   "name": "Dimensional Resistant Metal",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "8,497",
+   "high": "10,428",
+   "low": "6,373",
+   "value": 7725,
+   "stack": 10,
+   "from": "Chests. [Dimensional Worm](db:enemies/dimensional-worm)",
+   "used": "2 for [Ether Sable](db:gear/ether-sable), 2 for [Ether Sable II](db:gear/ether-sable-ii), 3 for [Ether Sable IV](db:gear/ether-sable-iv), 2 for [Master Fists](db:gear/master-fists), 2 for [Master Fists II](db:gear/master-fists-ii), 3 for [Master Fists III](db:gear/master-fists-iii), 3 for [Master Fists IV](db:gear/master-fists-iv) and 4 more"
+  },
+  {
+   "id": "dimensional-fungus",
+   "name": "Dimensional Fungus",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "12,540",
+   "high": "15,390",
+   "low": "9,405",
+   "value": 11400,
+   "stack": 10,
+   "from": "[Ghost](db:enemies/ghost), [Spike Chain](db:enemies/spike-chain), [Boomerang Skeleton](db:enemies/boomerang-skeleton), [Gas Suit](db:enemies/gas-suit), [Dimensional Worm](db:enemies/dimensional-worm), [Dual Weapon Skeleton](db:enemies/dual-weapon-skeleton), [Dimensional Wizard](db:enemies/dimensional-wizard)"
+  },
+  {
+   "id": "dimensional-res-mineral-ore",
+   "name": "Dimensional Res. Mineral Ore",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "12,540",
+   "high": "15,390",
+   "low": "9,405",
+   "value": 11400,
+   "stack": 5,
+   "from": "Chests. [Dimensional Wizard](db:enemies/dimensional-wizard), [Corrupt Dimensional Watcher](db:enemies/corrupt-dimensional-watcher), [Evil Will](db:enemies/evil-will)",
+   "used": "3 for [Ether Sable II](db:gear/ether-sable-ii), 3 for [Valkyrie Spear](db:gear/valkyrie-spear), 3 for [Valkyrie Spear II](db:gear/valkyrie-spear-ii), 3 for [Master Fists II](db:gear/master-fists-ii), 3 for [Runic Bow II](db:gear/runic-bow-ii), 3 for [Composite Armor Chestplate II](db:gear/composite-armor-chestplate-ii), 2 for [Composite Armor Boots](db:gear/composite-armor-boots) and 1 more"
+  },
+  {
+   "id": "coins",
+   "name": "Coins",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "12,540",
+   "high": "15,390",
+   "low": "9,405",
+   "value": 11400,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "golem-statue",
+   "name": "Golem Statue",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "24,007",
+   "high": "29,463",
+   "low": "18,005",
+   "value": 21825,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "forest-wood-figure",
+   "name": "Forest Wood Figure",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "24,007",
+   "high": "29,463",
+   "low": "18,005",
+   "value": 21825,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "desert-lava-idol",
+   "name": "Desert Lava Idol",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "24,007",
+   "high": "29,463",
+   "low": "18,005",
+   "value": 21825,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "tech-recycled-metal-ball",
+   "name": "Tech Recycled Metal Ball",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "24,007",
+   "high": "29,463",
+   "low": "18,005",
+   "value": 21825,
+   "stack": 5,
+   "from": "Chests"
+  },
+  {
+   "id": "dimensional-resistant-glass",
+   "name": "Dimensional Resistant Glass",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "19,882",
+   "high": "24,401",
+   "low": "14,911",
+   "value": 18075,
+   "stack": 5,
+   "from": "Chests",
+   "used": "3 for [Ether Sable III](db:gear/ether-sable-iii), 3 for [Master Fists III](db:gear/master-fists-iii), 3 for [Composite Armor Helmet III](db:gear/composite-armor-helmet-iii)"
+  },
+  {
+   "id": "ancient-sacred-volume",
+   "name": "Ancient Sacred Volume",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "19,882",
+   "high": "24,401",
+   "low": "14,911",
+   "value": 18075,
+   "stack": 5,
+   "from": "Chests",
+   "used": "3 for [Ragnarok Big Sword III](db:gear/ragnarok-big-sword-iii), 3 for [Runic Bow III](db:gear/runic-bow-iii), 3 for [Composite Armor Chestplate III](db:gear/composite-armor-chestplate-iii), 3 for [Composite Armor Boots III](db:gear/composite-armor-boots-iii)"
+  },
+  {
+   "id": "jewels",
+   "name": "Jewels",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "19,882",
+   "high": "24,401",
+   "low": "14,911",
+   "value": 18075,
+   "stack": 5,
+   "from": "Chests",
+   "used": "3 for [Valkyrie Spear III](db:gear/valkyrie-spear-iii)"
+  },
+  {
+   "id": "dimensional-garbage",
+   "name": "Dimensional Garbage",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "12,540",
+   "high": "15,390",
+   "low": "9,405",
+   "value": 11400,
+   "stack": 5,
+   "from": "Chests. [Dimensional Wizard](db:enemies/dimensional-wizard), [Corrupt Dimensional Watcher](db:enemies/corrupt-dimensional-watcher), [Evil Will](db:enemies/evil-will)",
+   "used": "3 for [Ether Sable](db:gear/ether-sable), 3 for [Ragnarok Big Sword II](db:gear/ragnarok-big-sword-ii), 3 for [Master Fists](db:gear/master-fists), 3 for [Composite Armor Helmet](db:gear/composite-armor-helmet), 3 for [Composite Armor Helmet II](db:gear/composite-armor-helmet-ii), 3 for [Composite Armor Chestplate](db:gear/composite-armor-chestplate), 3 for [Composite Armor Boots](db:gear/composite-armor-boots) and 4 more"
+  },
+  {
+   "id": "ghost-in-a-bottle",
+   "name": "Ghost in a bottle",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "2 for [Ragnarok Big Sword IV](db:gear/ragnarok-big-sword-iv), 2 for [Ragnarok Big Sword V](db:gear/ragnarok-big-sword-v), 2 for [Runic Bow IV](db:gear/runic-bow-iv), 2 for [Runic Bow V](db:gear/runic-bow-v)"
+  },
+  {
+   "id": "dimensional-suit-fabric",
+   "name": "Dimensional Suit Fabric",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "2 for [Master Fists V](db:gear/master-fists-v), 2 for [Composite Armor Helmet IV](db:gear/composite-armor-helmet-iv), 2 for [Composite Armor Helmet V](db:gear/composite-armor-helmet-v), 2 for [Composite Armor Chestplate IV](db:gear/composite-armor-chestplate-iv), 2 for [Composite Armor Chestplate V](db:gear/composite-armor-chestplate-v), 2 for [Composite Armor Boots IV](db:gear/composite-armor-boots-iv), 2 for [Composite Armor Boots V](db:gear/composite-armor-boots-v)"
+  },
+  {
+   "id": "tech-explosive",
+   "name": "Tech Explosive",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling"
+  },
+  {
+   "id": "poison-treated-glass",
+   "name": "Poison Treated Glass",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling"
+  },
+  {
+   "id": "fossil-bone",
+   "name": "Fossil Bone",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "wanderer"
+   ],
+   "page": "Wanderer Dungeon",
+   "price": "12,540",
+   "high": "15,390",
+   "low": "9,405",
+   "value": 11400,
+   "stack": 5,
+   "from": "Chests. [Dual Weapon Skeleton](db:enemies/dual-weapon-skeleton)",
+   "used": "3 for [Ragnarok Big Sword](db:gear/ragnarok-big-sword), 3 for [Runic Bow](db:gear/runic-bow)"
+  },
+  {
+   "id": "gold-feather",
+   "name": "Gold Feather",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "2 for [Valkyrie Spear V](db:gear/valkyrie-spear-v), 2 for [Runic Bow V](db:gear/runic-bow-v)"
+  },
+  {
+   "id": "plasma-charge",
+   "name": "Plasma Charge",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "3 for [Ether Sable III](db:gear/ether-sable-iii), 2 for [Ether Sable V](db:gear/ether-sable-v)"
+  },
+  {
+   "id": "light-power-crystal",
+   "name": "Light Power Crystal",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "2 for [Ether Sable IV](db:gear/ether-sable-iv), 2 for [Ether Sable V](db:gear/ether-sable-v), 2 for [Valkyrie Spear IV](db:gear/valkyrie-spear-iv), 2 for [Valkyrie Spear V](db:gear/valkyrie-spear-v), 2 for [Composite Armor Helmet V](db:gear/composite-armor-helmet-v)"
+  },
+  {
+   "id": "shock-absorb-material",
+   "name": "Shock Absorb Material",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "2 for [Master Fists IV](db:gear/master-fists-iv), 2 for [Master Fists V](db:gear/master-fists-v), 2 for [Composite Armor Chestplate V](db:gear/composite-armor-chestplate-v)"
+  },
+  {
+   "id": "obsidian-rock",
+   "name": "Obsidian Rock",
+   "firstSeen": "24-wanderer-floors-6-7",
+   "tags": [
+    "ict"
+   ],
+   "page": "Haggling only",
+   "price": "55,000",
+   "high": "67,500",
+   "low": "41,250",
+   "value": 50000,
+   "stack": 5,
+   "from": "Haggling",
+   "used": "2 for [Ragnarok Big Sword V](db:gear/ragnarok-big-sword-v)"
+  }
+ ]
+}

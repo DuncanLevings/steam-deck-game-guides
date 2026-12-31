@@ -1,0 +1,1814 @@
+{
+ "id": "gear",
+ "entries": [
+  {
+   "id": "training-short-sword",
+   "name": "Training Short Sword",
+   "tags": [
+    "short-sword",
+    "training"
+   ],
+   "type": "Short sword",
+   "path": "Start of both paths",
+   "strength": 20,
+   "gold": "1,000",
+   "materials": "10 [Teethstone](db:goods/teethstone), 4 [Foundry Rests](db:goods/foundry-rests), 6 [Iron Bar](db:goods/iron-bar)",
+   "enchant": "+7 strength per level, 3 levels; 1,000 gold and 3 Empowering Crystals each",
+   "next": "[Soldier Short Sword](db:gear/soldier-short-sword), [Rusty Short Sword](db:gear/rusty-short-sword)"
+  },
+  {
+   "id": "soldier-short-sword",
+   "name": "Soldier Short Sword",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "short-sword",
+    "plain-path"
+   ],
+   "type": "Short sword",
+   "path": "Plain path",
+   "strength": 50,
+   "gold": "4,000",
+   "materials": "1 [Training Short Sword](db:gear/training-short-sword), 1 [Rune Tool](db:goods/rune-tool), 5 [Hardened Steel](db:goods/hardened-steel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Knight Short Sword](db:gear/knight-short-sword)"
+  },
+  {
+   "id": "knight-short-sword",
+   "name": "Knight Short Sword",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "short-sword",
+    "plain-path"
+   ],
+   "type": "Short sword",
+   "path": "Plain path",
+   "strength": 150,
+   "gold": "64,000",
+   "materials": "1 [Soldier Short Sword](db:gear/soldier-short-sword), 3 [Ancient Wood](db:goods/ancient-wood), 2 [Old Bulb](db:goods/old-bulb)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Commander Short Sword](db:gear/commander-short-sword)"
+  },
+  {
+   "id": "commander-short-sword",
+   "name": "Commander Short Sword",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "short-sword",
+    "plain-path"
+   ],
+   "type": "Short sword",
+   "path": "Plain path",
+   "strength": 250,
+   "gold": "256,000",
+   "materials": "1 [Knight Short Sword](db:gear/knight-short-sword), 2 [Desert Steel Ingot](db:goods/desert-steel-ingot), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[King Short Sword](db:gear/king-short-sword)"
+  },
+  {
+   "id": "king-short-sword",
+   "name": "King Short Sword",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "short-sword",
+    "plain-path"
+   ],
+   "type": "Short sword",
+   "path": "Plain path",
+   "strength": 400,
+   "gold": "512,000",
+   "materials": "1 [Commander Short Sword](db:gear/commander-short-sword), 2 [Copper Reel](db:goods/copper-reel), 3 [Welding Gun](db:goods/welding-gun)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "rusty-short-sword",
+   "name": "Rusty Short Sword",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "short-sword",
+    "effect-path"
+   ],
+   "type": "Short sword",
+   "path": "Effect path: stun",
+   "strength": 40,
+   "gold": "4,000",
+   "materials": "1 [Training Short Sword](db:gear/training-short-sword), 10 [Whetstone](db:goods/whetstone), 4 [Golem Chisel](db:goods/golem-chisel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Venom Short Sword](db:gear/venom-short-sword)"
+  },
+  {
+   "id": "venom-short-sword",
+   "name": "Venom Short Sword",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "short-sword",
+    "effect-path"
+   ],
+   "type": "Short sword",
+   "path": "Effect path: poison",
+   "strength": 110,
+   "gold": "64,000",
+   "materials": "1 [Rusty Short Sword](db:gear/rusty-short-sword), 4 [Ancient Wood](db:goods/ancient-wood), 5 [Pure Acid](db:goods/pure-acid)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Reborn Short Sword](db:gear/reborn-short-sword)"
+  },
+  {
+   "id": "reborn-short-sword",
+   "name": "Reborn Short Sword",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "short-sword",
+    "effect-path"
+   ],
+   "type": "Short sword",
+   "path": "Effect path: burn",
+   "strength": 175,
+   "gold": "256,000",
+   "materials": "1 [Venom Short Sword](db:gear/venom-short-sword), 4 [Fire Gem](db:goods/fire-gem), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Vampire Short Sword](db:gear/vampire-short-sword)"
+  },
+  {
+   "id": "vampire-short-sword",
+   "name": "Vampire Short Sword",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "short-sword",
+    "effect-path"
+   ],
+   "type": "Short sword",
+   "path": "Effect path: shock",
+   "strength": 300,
+   "gold": "512,000",
+   "materials": "1 [Reborn Short Sword](db:gear/reborn-short-sword), 2 [Triple Cell Battery](db:goods/triple-cell-battery), 4 [Conductor Metal](db:goods/conductor-metal)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "training-big-sword",
+   "name": "Training Big Sword",
+   "tags": [
+    "big-sword",
+    "training"
+   ],
+   "type": "Big sword",
+   "path": "Start of both paths",
+   "strength": 25,
+   "gold": "1,000",
+   "materials": "10 [Teethstone](db:goods/teethstone), 15 [Vine](db:goods/vine), 5 [Broken Sword](db:goods/broken-sword)",
+   "enchant": "+7 strength per level, 3 levels; 1,000 gold and 3 Empowering Crystals each",
+   "next": "[Buster Big Sword](db:gear/buster-big-sword), [Rock Big Sword](db:gear/rock-big-sword)"
+  },
+  {
+   "id": "buster-big-sword",
+   "name": "Buster Big Sword",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "big-sword",
+    "plain-path"
+   ],
+   "type": "Big sword",
+   "path": "Plain path",
+   "strength": 62,
+   "gold": "4,000",
+   "materials": "1 [Training Big Sword](db:gear/training-big-sword), 1 [Rune Tool](db:goods/rune-tool), 5 [Hardened Steel](db:goods/hardened-steel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Wild Big Sword](db:gear/wild-big-sword)"
+  },
+  {
+   "id": "wild-big-sword",
+   "name": "Wild Big Sword",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "big-sword",
+    "plain-path"
+   ],
+   "type": "Big sword",
+   "path": "Plain path",
+   "strength": 185,
+   "gold": "64,000",
+   "materials": "1 [Buster Big Sword](db:gear/buster-big-sword), 3 [Ancient Wood](db:goods/ancient-wood), 2 [Old Bulb](db:goods/old-bulb)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Vulcan Big Sword](db:gear/vulcan-big-sword)"
+  },
+  {
+   "id": "vulcan-big-sword",
+   "name": "Vulcan Big Sword",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "big-sword",
+    "plain-path"
+   ],
+   "type": "Big sword",
+   "path": "Plain path",
+   "strength": 310,
+   "gold": "256,000",
+   "materials": "1 [Wild Big Sword](db:gear/wild-big-sword), 2 [Desert Steel Ingot](db:goods/desert-steel-ingot), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Fusion Big Sword](db:gear/fusion-big-sword)"
+  },
+  {
+   "id": "fusion-big-sword",
+   "name": "Fusion Big Sword",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "big-sword",
+    "plain-path"
+   ],
+   "type": "Big sword",
+   "path": "Plain path",
+   "strength": 500,
+   "gold": "512,000",
+   "materials": "1 [Vulcan Big Sword](db:gear/vulcan-big-sword), 2 [Copper Reel](db:goods/copper-reel), 3 [Welding Gun](db:goods/welding-gun)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "rock-big-sword",
+   "name": "Rock Big Sword",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "big-sword",
+    "effect-path"
+   ],
+   "type": "Big sword",
+   "path": "Effect path: stun",
+   "strength": 50,
+   "gold": "4,000",
+   "materials": "1 [Training Big Sword](db:gear/training-big-sword), 10 [Whetstone](db:goods/whetstone), 4 [Golem Chisel](db:goods/golem-chisel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Toxic Big Sword](db:gear/toxic-big-sword)"
+  },
+  {
+   "id": "toxic-big-sword",
+   "name": "Toxic Big Sword",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "big-sword",
+    "effect-path"
+   ],
+   "type": "Big sword",
+   "path": "Effect path: poison",
+   "strength": 135,
+   "gold": "64,000",
+   "materials": "1 [Rock Big Sword](db:gear/rock-big-sword), 4 [Ancient Wood](db:goods/ancient-wood), 5 [Pure Acid](db:goods/pure-acid)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Blaze Big Sword](db:gear/blaze-big-sword)"
+  },
+  {
+   "id": "blaze-big-sword",
+   "name": "Blaze Big Sword",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "big-sword",
+    "effect-path"
+   ],
+   "type": "Big sword",
+   "path": "Effect path: burn",
+   "strength": 215,
+   "gold": "256,000",
+   "materials": "1 [Toxic Big Sword](db:gear/toxic-big-sword), 4 [Fire Gem](db:goods/fire-gem), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Storm Big Sword](db:gear/storm-big-sword)"
+  },
+  {
+   "id": "storm-big-sword",
+   "name": "Storm Big Sword",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "big-sword",
+    "effect-path"
+   ],
+   "type": "Big sword",
+   "path": "Effect path: shock",
+   "strength": 375,
+   "gold": "512,000",
+   "materials": "1 [Blaze Big Sword](db:gear/blaze-big-sword), 2 [Triple Cell Battery](db:goods/triple-cell-battery), 4 [Conductor Metal](db:goods/conductor-metal)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "training-gloves",
+   "name": "Training Gloves",
+   "tags": [
+    "gloves",
+    "training"
+   ],
+   "type": "Gloves",
+   "path": "Start of both paths",
+   "strength": 20,
+   "gold": "1,000",
+   "materials": "4 [Teethstone](db:goods/teethstone), 6 [Iron Bar](db:goods/iron-bar), 4 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+7 strength per level, 3 levels; 1,000 gold and 3 Empowering Crystals each",
+   "next": "[Fighter Gloves](db:gear/fighter-gloves), [Rough Gloves](db:gear/rough-gloves)"
+  },
+  {
+   "id": "fighter-gloves",
+   "name": "Fighter Gloves",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "gloves",
+    "plain-path"
+   ],
+   "type": "Gloves",
+   "path": "Plain path",
+   "strength": 50,
+   "gold": "4,000",
+   "materials": "1 [Training Gloves](db:gear/training-gloves), 1 [Rune Tool](db:goods/rune-tool), 5 [Hardened Steel](db:goods/hardened-steel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Forest Spirit Gloves](db:gear/forest-spirit-gloves)"
+  },
+  {
+   "id": "forest-spirit-gloves",
+   "name": "Forest Spirit Gloves",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "gloves",
+    "plain-path"
+   ],
+   "type": "Gloves",
+   "path": "Plain path",
+   "strength": 150,
+   "gold": "64,000",
+   "materials": "1 [Fighter Gloves](db:gear/fighter-gloves), 3 [Ancient Wood](db:goods/ancient-wood), 2 [Old Bulb](db:goods/old-bulb)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Captain Gloves](db:gear/captain-gloves)"
+  },
+  {
+   "id": "captain-gloves",
+   "name": "Captain Gloves",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "gloves",
+    "plain-path"
+   ],
+   "type": "Gloves",
+   "path": "Plain path",
+   "strength": 250,
+   "gold": "256,000",
+   "materials": "1 [Forest Spirit Gloves](db:gear/forest-spirit-gloves), 2 [Desert Steel Ingot](db:goods/desert-steel-ingot), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Star Platinum Gloves](db:gear/star-platinum-gloves)"
+  },
+  {
+   "id": "star-platinum-gloves",
+   "name": "Star Platinum Gloves",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "gloves",
+    "plain-path"
+   ],
+   "type": "Gloves",
+   "path": "Plain path",
+   "strength": 400,
+   "gold": "512,000",
+   "materials": "1 [Captain Gloves](db:gear/captain-gloves), 2 [Copper Reel](db:goods/copper-reel), 3 [Welding Gun](db:goods/welding-gun)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "rough-gloves",
+   "name": "Rough Gloves",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "gloves",
+    "effect-path"
+   ],
+   "type": "Gloves",
+   "path": "Effect path: stun",
+   "strength": 40,
+   "gold": "4,000",
+   "materials": "1 [Training Gloves](db:gear/training-gloves), 10 [Whetstone](db:goods/whetstone), 4 [Golem Chisel](db:goods/golem-chisel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Venom Twins Gloves](db:gear/venom-twins-gloves)"
+  },
+  {
+   "id": "venom-twins-gloves",
+   "name": "Venom Twins Gloves",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "gloves",
+    "effect-path"
+   ],
+   "type": "Gloves",
+   "path": "Effect path: poison",
+   "strength": 110,
+   "gold": "64,000",
+   "materials": "1 [Rough Gloves](db:gear/rough-gloves), 4 [Ancient Wood](db:goods/ancient-wood), 5 [Pure Acid](db:goods/pure-acid)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Flame Gloves](db:gear/flame-gloves)"
+  },
+  {
+   "id": "flame-gloves",
+   "name": "Flame Gloves",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "gloves",
+    "effect-path"
+   ],
+   "type": "Gloves",
+   "path": "Effect path: burn",
+   "strength": 175,
+   "gold": "256,000",
+   "materials": "1 [Venom Twins Gloves](db:gear/venom-twins-gloves), 4 [Fire Gem](db:goods/fire-gem), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Thunder Gloves](db:gear/thunder-gloves)"
+  },
+  {
+   "id": "thunder-gloves",
+   "name": "Thunder Gloves",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "gloves",
+    "effect-path"
+   ],
+   "type": "Gloves",
+   "path": "Effect path: shock",
+   "strength": 300,
+   "gold": "512,000",
+   "materials": "1 [Flame Gloves](db:gear/flame-gloves), 2 [Triple Cell Battery](db:goods/triple-cell-battery), 4 [Conductor Metal](db:goods/conductor-metal)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "training-bow",
+   "name": "Training Bow",
+   "tags": [
+    "bow",
+    "training"
+   ],
+   "type": "Bow",
+   "path": "Start of both paths",
+   "strength": 15,
+   "gold": "1,000",
+   "materials": "4 [Foundry Rests](db:goods/foundry-rests), 6 [Iron Bar](db:goods/iron-bar), 10 [Root](db:goods/root)",
+   "enchant": "+5 strength per level, 3 levels; 1,000 gold and 3 Empowering Crystals each",
+   "next": "[Hunter Bow](db:gear/hunter-bow), [Catapult Bow](db:gear/catapult-bow)"
+  },
+  {
+   "id": "hunter-bow",
+   "name": "Hunter Bow",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "bow",
+    "plain-path"
+   ],
+   "type": "Bow",
+   "path": "Plain path",
+   "strength": 35,
+   "gold": "4,000",
+   "materials": "1 [Training Bow](db:gear/training-bow), 1 [Rune Tool](db:goods/rune-tool), 5 [Hardened Steel](db:goods/hardened-steel)",
+   "enchant": "+18 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Natural Bow](db:gear/natural-bow)"
+  },
+  {
+   "id": "natural-bow",
+   "name": "Natural Bow",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "bow",
+    "plain-path"
+   ],
+   "type": "Bow",
+   "path": "Plain path",
+   "strength": 105,
+   "gold": "64,000",
+   "materials": "1 [Hunter Bow](db:gear/hunter-bow), 3 [Ancient Wood](db:goods/ancient-wood), 2 [Old Bulb](db:goods/old-bulb)",
+   "enchant": "+19 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Soldier Bow](db:gear/soldier-bow)"
+  },
+  {
+   "id": "soldier-bow",
+   "name": "Soldier Bow",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "bow",
+    "plain-path"
+   ],
+   "type": "Bow",
+   "path": "Plain path",
+   "strength": 175,
+   "gold": "256,000",
+   "materials": "1 [Natural Bow](db:gear/natural-bow), 2 [Desert Steel Ingot](db:goods/desert-steel-ingot), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+20 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Exeter Bow](db:gear/exeter-bow)"
+  },
+  {
+   "id": "exeter-bow",
+   "name": "Exeter Bow",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "bow",
+    "plain-path"
+   ],
+   "type": "Bow",
+   "path": "Plain path",
+   "strength": 300,
+   "gold": "512,000",
+   "materials": "1 [Soldier Bow](db:gear/soldier-bow), 2 [Copper Reel](db:goods/copper-reel), 3 [Welding Gun](db:goods/welding-gun)",
+   "enchant": "+24 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "catapult-bow",
+   "name": "Catapult Bow",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "bow",
+    "effect-path"
+   ],
+   "type": "Bow",
+   "path": "Effect path: stun",
+   "strength": 30,
+   "gold": "4,000",
+   "materials": "1 [Training Bow](db:gear/training-bow), 10 [Whetstone](db:goods/whetstone), 4 [Golem Chisel](db:goods/golem-chisel)",
+   "enchant": "+18 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Poison Bow](db:gear/poison-bow)"
+  },
+  {
+   "id": "poison-bow",
+   "name": "Poison Bow",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "bow",
+    "effect-path"
+   ],
+   "type": "Bow",
+   "path": "Effect path: poison",
+   "strength": 77,
+   "gold": "64,000",
+   "materials": "1 [Catapult Bow](db:gear/catapult-bow), 4 [Ancient Wood](db:goods/ancient-wood), 5 [Pure Acid](db:goods/pure-acid)",
+   "enchant": "+19 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Flamethrower Bow](db:gear/flamethrower-bow)"
+  },
+  {
+   "id": "flamethrower-bow",
+   "name": "Flamethrower Bow",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "bow",
+    "effect-path"
+   ],
+   "type": "Bow",
+   "path": "Effect path: burn",
+   "strength": 125,
+   "gold": "256,000",
+   "materials": "1 [Poison Bow](db:gear/poison-bow), 4 [Fire Gem](db:goods/fire-gem), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+20 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Lightning Bow](db:gear/lightning-bow)"
+  },
+  {
+   "id": "lightning-bow",
+   "name": "Lightning Bow",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "bow",
+    "effect-path"
+   ],
+   "type": "Bow",
+   "path": "Effect path: shock",
+   "strength": 200,
+   "gold": "512,000",
+   "materials": "1 [Flamethrower Bow](db:gear/flamethrower-bow), 2 [Triple Cell Battery](db:goods/triple-cell-battery), 4 [Conductor Metal](db:goods/conductor-metal)",
+   "enchant": "+24 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "training-spear",
+   "name": "Training Spear",
+   "tags": [
+    "spear",
+    "training"
+   ],
+   "type": "Spear",
+   "path": "Start of both paths",
+   "strength": 20,
+   "gold": "1,000",
+   "materials": "4 [Foundry Rests](db:goods/foundry-rests), 8 [Iron Bar](db:goods/iron-bar), 4 [Teethstone](db:goods/teethstone)",
+   "enchant": "+7 strength per level, 3 levels; 1,000 gold and 3 Empowering Crystals each",
+   "next": "[Warrior Spear](db:gear/warrior-spear), [Golem Drill Spear](db:gear/golem-drill-spear)"
+  },
+  {
+   "id": "warrior-spear",
+   "name": "Warrior Spear",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "spear",
+    "plain-path"
+   ],
+   "type": "Spear",
+   "path": "Plain path",
+   "strength": 50,
+   "gold": "4,000",
+   "materials": "1 [Training Spear](db:gear/training-spear), 1 [Rune Tool](db:goods/rune-tool), 5 [Hardened Steel](db:goods/hardened-steel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Wood's Spear](db:gear/woods-spear)"
+  },
+  {
+   "id": "woods-spear",
+   "name": "Wood's Spear",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "spear",
+    "plain-path"
+   ],
+   "type": "Spear",
+   "path": "Plain path",
+   "strength": 150,
+   "gold": "64,000",
+   "materials": "1 [Warrior Spear](db:gear/warrior-spear), 3 [Ancient Wood](db:goods/ancient-wood), 2 [Old Bulb](db:goods/old-bulb)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Monkey Spear](db:gear/monkey-spear)"
+  },
+  {
+   "id": "monkey-spear",
+   "name": "Monkey Spear",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "spear",
+    "plain-path"
+   ],
+   "type": "Spear",
+   "path": "Plain path",
+   "strength": 250,
+   "gold": "256,000",
+   "materials": "1 [Wood's Spear](db:gear/woods-spear), 2 [Desert Steel Ingot](db:goods/desert-steel-ingot), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Fighter Spear](db:gear/fighter-spear)"
+  },
+  {
+   "id": "fighter-spear",
+   "name": "Fighter Spear",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "spear",
+    "plain-path"
+   ],
+   "type": "Spear",
+   "path": "Plain path",
+   "strength": 400,
+   "gold": "512,000",
+   "materials": "1 [Monkey Spear](db:gear/monkey-spear), 2 [Copper Reel](db:goods/copper-reel), 3 [Welding Gun](db:goods/welding-gun)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "golem-drill-spear",
+   "name": "Golem Drill Spear",
+   "firstSeen": "02-golem-floors",
+   "tags": [
+    "spear",
+    "effect-path"
+   ],
+   "type": "Spear",
+   "path": "Effect path: stun",
+   "strength": 40,
+   "gold": "4,000",
+   "materials": "1 [Training Spear](db:gear/training-spear), 10 [Whetstone](db:goods/whetstone), 4 [Golem Chisel](db:goods/golem-chisel)",
+   "enchant": "+24 strength per level, 3 levels; 16,000 gold and 3 Empowering Crystals each",
+   "next": "[Venom Sting Spear](db:gear/venom-sting-spear)"
+  },
+  {
+   "id": "venom-sting-spear",
+   "name": "Venom Sting Spear",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "spear",
+    "effect-path"
+   ],
+   "type": "Spear",
+   "path": "Effect path: poison",
+   "strength": 110,
+   "gold": "64,000",
+   "materials": "1 [Golem Drill Spear](db:gear/golem-drill-spear), 4 [Ancient Wood](db:goods/ancient-wood), 5 [Pure Acid](db:goods/pure-acid)",
+   "enchant": "+25 strength per level, 3 levels; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Hell Spear](db:gear/hell-spear)"
+  },
+  {
+   "id": "hell-spear",
+   "name": "Hell Spear",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "spear",
+    "effect-path"
+   ],
+   "type": "Spear",
+   "path": "Effect path: burn",
+   "strength": 175,
+   "gold": "256,000",
+   "materials": "1 [Venom Sting Spear](db:gear/venom-sting-spear), 4 [Fire Gem](db:goods/fire-gem), 3 [Thermo Magnetic Engine](db:goods/thermo-magnetic-engine)",
+   "enchant": "+26 strength per level, 3 levels; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Lightning Rod Spear](db:gear/lightning-rod-spear)"
+  },
+  {
+   "id": "lightning-rod-spear",
+   "name": "Lightning Rod Spear",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "spear",
+    "effect-path"
+   ],
+   "type": "Spear",
+   "path": "Effect path: shock",
+   "strength": 300,
+   "gold": "512,000",
+   "materials": "1 [Hell Spear](db:gear/hell-spear), 2 [Triple Cell Battery](db:goods/triple-cell-battery), 4 [Conductor Metal](db:goods/conductor-metal)",
+   "enchant": "+31 strength per level, 3 levels; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "fabric-bandana",
+   "name": "Fabric Bandana",
+   "tags": [
+    "helmet",
+    "fabric"
+   ],
+   "type": "Helmet",
+   "health": 30,
+   "speed": "+8",
+   "gold": "4,000",
+   "materials": "4 [Fabric](db:goods/fabric), 2 [Water Sphere](db:goods/water-sphere), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+15 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Bandana II](db:gear/fabric-bandana-ii)"
+  },
+  {
+   "id": "fabric-bandana-ii",
+   "name": "Fabric Bandana II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "helmet",
+    "fabric"
+   ],
+   "type": "Helmet",
+   "health": 60,
+   "speed": "+8",
+   "gold": "44,000",
+   "materials": "1 [Fabric Bandana](db:gear/fabric-bandana), 3 [Straw](db:goods/straw), 5 [Magic Wood](db:goods/magic-wood)",
+   "enchant": "+15 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Bandana III](db:gear/fabric-bandana-iii)"
+  },
+  {
+   "id": "fabric-bandana-iii",
+   "name": "Fabric Bandana III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "helmet",
+    "fabric"
+   ],
+   "type": "Helmet",
+   "health": 120,
+   "speed": "+8",
+   "gold": "96,000",
+   "materials": "1 [Fabric Bandana II](db:gear/fabric-bandana-ii), 3 [Desert Rope](db:goods/desert-rope), 5 [Fireproof Cloth](db:goods/fireproof-cloth)",
+   "enchant": "+15 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Bandana IV](db:gear/fabric-bandana-iv)"
+  },
+  {
+   "id": "fabric-bandana-iv",
+   "name": "Fabric Bandana IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "helmet",
+    "fabric"
+   ],
+   "type": "Helmet",
+   "health": 270,
+   "speed": "+8",
+   "gold": "192,000",
+   "materials": "1 [Fabric Bandana III](db:gear/fabric-bandana-iii), 2 [Treated Wood](db:goods/treated-wood), 2 [Wires](db:goods/wires)",
+   "enchant": "+15 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "iron-helmet",
+   "name": "Iron Helmet",
+   "tags": [
+    "helmet",
+    "iron"
+   ],
+   "type": "Helmet",
+   "health": 40,
+   "speed": "0",
+   "gold": "4,000",
+   "materials": "6 [Iron Bar](db:goods/iron-bar), 4 [Teethstone](db:goods/teethstone), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+15 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Helmet II](db:gear/iron-helmet-ii)"
+  },
+  {
+   "id": "iron-helmet-ii",
+   "name": "Iron Helmet II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "helmet",
+    "iron"
+   ],
+   "type": "Helmet",
+   "health": 80,
+   "speed": "0",
+   "gold": "44,000",
+   "materials": "1 [Iron Helmet](db:gear/iron-helmet), 4 [Strong Leaves](db:goods/strong-leaves), 2 [Preserved Root](db:goods/preserved-root)",
+   "enchant": "+15 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Helmet III](db:gear/iron-helmet-iii)"
+  },
+  {
+   "id": "iron-helmet-iii",
+   "name": "Iron Helmet III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "helmet",
+    "iron"
+   ],
+   "type": "Helmet",
+   "health": 160,
+   "speed": "0",
+   "gold": "96,000",
+   "materials": "1 [Iron Helmet II](db:gear/iron-helmet-ii), 4 [Magnetite](db:goods/magnetite), 2 [Insulating Dust](db:goods/insulating-dust)",
+   "enchant": "+15 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Helmet IV](db:gear/iron-helmet-iv)"
+  },
+  {
+   "id": "iron-helmet-iv",
+   "name": "Iron Helmet IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "helmet",
+    "iron"
+   ],
+   "type": "Helmet",
+   "health": 360,
+   "speed": "0",
+   "gold": "192,000",
+   "materials": "1 [Iron Helmet III](db:gear/iron-helmet-iii), 2 [Wolfram Rock](db:goods/wolfram-rock), 2 [Gold Strands](db:goods/gold-strands)",
+   "enchant": "+15 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "steel-helmet",
+   "name": "Steel Helmet",
+   "tags": [
+    "helmet",
+    "steel"
+   ],
+   "type": "Helmet",
+   "health": 50,
+   "speed": "-8",
+   "gold": "4,000",
+   "materials": "6 [Hardened Steel](db:goods/hardened-steel), 12 [Iron Bar](db:goods/iron-bar), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+15 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Helmet II](db:gear/steel-helmet-ii)"
+  },
+  {
+   "id": "steel-helmet-ii",
+   "name": "Steel Helmet II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "helmet",
+    "steel"
+   ],
+   "type": "Helmet",
+   "health": 75,
+   "speed": "-8",
+   "gold": "44,000",
+   "materials": "1 [Steel Helmet](db:gear/steel-helmet), 2 [Ancient Wood](db:goods/ancient-wood), 5 [Magic Wood](db:goods/magic-wood)",
+   "enchant": "+15 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Helmet III](db:gear/steel-helmet-iii)"
+  },
+  {
+   "id": "steel-helmet-iii",
+   "name": "Steel Helmet III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "helmet",
+    "steel"
+   ],
+   "type": "Helmet",
+   "health": 200,
+   "speed": "-8",
+   "gold": "96,000",
+   "materials": "1 [Steel Helmet II](db:gear/steel-helmet-ii), 1 [Desert Steel Ingot](db:goods/desert-steel-ingot), 4 [Flammable Dust](db:goods/flammable-dust)",
+   "enchant": "+15 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Helmet IV](db:gear/steel-helmet-iv)"
+  },
+  {
+   "id": "steel-helmet-iv",
+   "name": "Steel Helmet IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "helmet",
+    "steel"
+   ],
+   "type": "Helmet",
+   "health": 490,
+   "speed": "-8",
+   "gold": "192,000",
+   "materials": "1 [Steel Helmet III](db:gear/steel-helmet-iii), 2 [Wolfram Rock](db:goods/wolfram-rock), 2 [Copper Reel](db:goods/copper-reel)",
+   "enchant": "+15 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "fabric-chestplate",
+   "name": "Fabric Chestplate",
+   "tags": [
+    "chestplate",
+    "fabric"
+   ],
+   "type": "Chestplate",
+   "health": 30,
+   "speed": "+8",
+   "gold": "4,000",
+   "materials": "10 [Fabric](db:goods/fabric), 6 [Water Sphere](db:goods/water-sphere), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+20 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Chestplate II](db:gear/fabric-chestplate-ii)"
+  },
+  {
+   "id": "fabric-chestplate-ii",
+   "name": "Fabric Chestplate II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "chestplate",
+    "fabric"
+   ],
+   "type": "Chestplate",
+   "health": 60,
+   "speed": "+8",
+   "gold": "44,000",
+   "materials": "1 [Fabric Chestplate](db:gear/fabric-chestplate), 3 [Straw](db:goods/straw), 5 [Magic Wood](db:goods/magic-wood)",
+   "enchant": "+20 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Chestplate III](db:gear/fabric-chestplate-iii)"
+  },
+  {
+   "id": "fabric-chestplate-iii",
+   "name": "Fabric Chestplate III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "chestplate",
+    "fabric"
+   ],
+   "type": "Chestplate",
+   "health": 120,
+   "speed": "+8",
+   "gold": "96,000",
+   "materials": "1 [Fabric Chestplate II](db:gear/fabric-chestplate-ii), 3 [Desert Rope](db:goods/desert-rope), 5 [Fireproof Cloth](db:goods/fireproof-cloth)",
+   "enchant": "+20 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Chestplate IV](db:gear/fabric-chestplate-iv)"
+  },
+  {
+   "id": "fabric-chestplate-iv",
+   "name": "Fabric Chestplate IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "chestplate",
+    "fabric"
+   ],
+   "type": "Chestplate",
+   "health": 270,
+   "speed": "+8",
+   "gold": "192,000",
+   "materials": "1 [Fabric Chestplate III](db:gear/fabric-chestplate-iii), 2 [Treated Wood](db:goods/treated-wood), 2 [Wires](db:goods/wires)",
+   "enchant": "+20 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "iron-chestplate",
+   "name": "Iron Chestplate",
+   "tags": [
+    "chestplate",
+    "iron"
+   ],
+   "type": "Chestplate",
+   "health": 40,
+   "speed": "0",
+   "gold": "4,000",
+   "materials": "6 [Iron Bar](db:goods/iron-bar), 14 [Teethstone](db:goods/teethstone), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+20 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Chestplate II](db:gear/iron-chestplate-ii)"
+  },
+  {
+   "id": "iron-chestplate-ii",
+   "name": "Iron Chestplate II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "chestplate",
+    "iron"
+   ],
+   "type": "Chestplate",
+   "health": 80,
+   "speed": "0",
+   "gold": "44,000",
+   "materials": "1 [Iron Chestplate](db:gear/iron-chestplate), 4 [Strong Leaves](db:goods/strong-leaves), 2 [Preserved Root](db:goods/preserved-root)",
+   "enchant": "+20 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Chestplate III](db:gear/iron-chestplate-iii)"
+  },
+  {
+   "id": "iron-chestplate-iii",
+   "name": "Iron Chestplate III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "chestplate",
+    "iron"
+   ],
+   "type": "Chestplate",
+   "health": 160,
+   "speed": "0",
+   "gold": "96,000",
+   "materials": "1 [Iron Chestplate II](db:gear/iron-chestplate-ii), 4 [Magnetite](db:goods/magnetite), 2 [Insulating Dust](db:goods/insulating-dust)",
+   "enchant": "+20 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Chestplate IV](db:gear/iron-chestplate-iv)"
+  },
+  {
+   "id": "iron-chestplate-iv",
+   "name": "Iron Chestplate IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "chestplate",
+    "iron"
+   ],
+   "type": "Chestplate",
+   "health": 360,
+   "speed": "0",
+   "gold": "192,000",
+   "materials": "1 [Iron Chestplate III](db:gear/iron-chestplate-iii), 2 [Wolfram Rock](db:goods/wolfram-rock), 2 [Gold Strands](db:goods/gold-strands)",
+   "enchant": "+20 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "steel-chestplate",
+   "name": "Steel Chestplate",
+   "tags": [
+    "chestplate",
+    "steel"
+   ],
+   "type": "Chestplate",
+   "health": 50,
+   "speed": "-4",
+   "gold": "4,000",
+   "materials": "8 [Hardened Steel](db:goods/hardened-steel), 14 [Iron Bar](db:goods/iron-bar), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+20 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Chestplate II](db:gear/steel-chestplate-ii)"
+  },
+  {
+   "id": "steel-chestplate-ii",
+   "name": "Steel Chestplate II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "chestplate",
+    "steel"
+   ],
+   "type": "Chestplate",
+   "health": 100,
+   "speed": "-8",
+   "gold": "44,000",
+   "materials": "1 [Steel Chestplate](db:gear/steel-chestplate), 2 [Ancient Wood](db:goods/ancient-wood), 5 [Magic Wood](db:goods/magic-wood)",
+   "enchant": "+20 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Chestplate III](db:gear/steel-chestplate-iii)"
+  },
+  {
+   "id": "steel-chestplate-iii",
+   "name": "Steel Chestplate III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "chestplate",
+    "steel"
+   ],
+   "type": "Chestplate",
+   "health": 200,
+   "speed": "-8",
+   "gold": "96,000",
+   "materials": "1 [Steel Chestplate II](db:gear/steel-chestplate-ii), 1 [Desert Steel Ingot](db:goods/desert-steel-ingot), 4 [Flammable Dust](db:goods/flammable-dust)",
+   "enchant": "+20 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Chestplate IV](db:gear/steel-chestplate-iv)"
+  },
+  {
+   "id": "steel-chestplate-iv",
+   "name": "Steel Chestplate IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "chestplate",
+    "steel"
+   ],
+   "type": "Chestplate",
+   "health": 490,
+   "speed": "-8",
+   "gold": "192,000",
+   "materials": "1 [Steel Chestplate III](db:gear/steel-chestplate-iii), 2 [Wolfram Rock](db:goods/wolfram-rock), 2 [Copper Reel](db:goods/copper-reel)",
+   "enchant": "+20 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "fabric-boots",
+   "name": "Fabric Boots",
+   "tags": [
+    "boots",
+    "fabric"
+   ],
+   "type": "Boots",
+   "health": 15,
+   "speed": "+4",
+   "gold": "4,000",
+   "materials": "6 [Fabric](db:goods/fabric), 4 [Water Sphere](db:goods/water-sphere), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+5 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Boots II](db:gear/fabric-boots-ii)"
+  },
+  {
+   "id": "fabric-boots-ii",
+   "name": "Fabric Boots II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "boots",
+    "fabric"
+   ],
+   "type": "Boots",
+   "health": 30,
+   "speed": "+4",
+   "gold": "44,000",
+   "materials": "1 [Fabric Boots](db:gear/fabric-boots), 3 [Straw](db:goods/straw), 5 [Magic Wood](db:goods/magic-wood)",
+   "enchant": "+5 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Boots III](db:gear/fabric-boots-iii)"
+  },
+  {
+   "id": "fabric-boots-iii",
+   "name": "Fabric Boots III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "boots",
+    "fabric"
+   ],
+   "type": "Boots",
+   "health": 60,
+   "speed": "+4",
+   "gold": "96,000",
+   "materials": "1 [Fabric Boots II](db:gear/fabric-boots-ii), 3 [Desert Rope](db:goods/desert-rope), 5 [Fireproof Cloth](db:goods/fireproof-cloth)",
+   "enchant": "+5 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Fabric Boots IV](db:gear/fabric-boots-iv)"
+  },
+  {
+   "id": "fabric-boots-iv",
+   "name": "Fabric Boots IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "boots",
+    "fabric"
+   ],
+   "type": "Boots",
+   "health": 135,
+   "speed": "+4",
+   "gold": "192,000",
+   "materials": "1 [Fabric Boots III](db:gear/fabric-boots-iii), 2 [Treated Wood](db:goods/treated-wood), 2 [Wires](db:goods/wires)",
+   "enchant": "+5 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "iron-boots",
+   "name": "Iron Boots",
+   "tags": [
+    "boots",
+    "iron"
+   ],
+   "type": "Boots",
+   "health": 20,
+   "speed": "0",
+   "gold": "4,000",
+   "materials": "6 [Iron Bar](db:goods/iron-bar), 14 [Teethstone](db:goods/teethstone), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+15 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Boots II](db:gear/iron-boots-ii)"
+  },
+  {
+   "id": "iron-boots-ii",
+   "name": "Iron Boots II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "boots",
+    "iron"
+   ],
+   "type": "Boots",
+   "health": 40,
+   "speed": "0",
+   "gold": "44,000",
+   "materials": "1 [Iron Boots](db:gear/iron-boots), 4 [Strong Leaves](db:goods/strong-leaves), 2 [Preserved Root](db:goods/preserved-root)",
+   "enchant": "+5 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Boots III](db:gear/iron-boots-iii)"
+  },
+  {
+   "id": "iron-boots-iii",
+   "name": "Iron Boots III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "boots",
+    "iron"
+   ],
+   "type": "Boots",
+   "health": 80,
+   "speed": "0",
+   "gold": "96,000",
+   "materials": "1 [Iron Boots II](db:gear/iron-boots-ii), 4 [Magnetite](db:goods/magnetite), 2 [Insulating Dust](db:goods/insulating-dust)",
+   "enchant": "+5 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Iron Boots IV](db:gear/iron-boots-iv)"
+  },
+  {
+   "id": "iron-boots-iv",
+   "name": "Iron Boots IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "boots",
+    "iron"
+   ],
+   "type": "Boots",
+   "health": 180,
+   "speed": "0",
+   "gold": "192,000",
+   "materials": "1 [Iron Boots III](db:gear/iron-boots-iii), 2 [Wolfram Rock](db:goods/wolfram-rock), 2 [Gold Strands](db:goods/gold-strands)",
+   "enchant": "+5 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "steel-boots",
+   "name": "Steel Boots",
+   "tags": [
+    "boots",
+    "steel"
+   ],
+   "type": "Boots",
+   "health": 25,
+   "speed": "-4",
+   "gold": "4,000",
+   "materials": "4 [Hardened Steel](db:goods/hardened-steel), 12 [Iron Bar](db:goods/iron-bar), 3 [Foundry Rests](db:goods/foundry-rests)",
+   "enchant": "+5 defence; 2,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Boots II](db:gear/steel-boots-ii)"
+  },
+  {
+   "id": "steel-boots-ii",
+   "name": "Steel Boots II",
+   "firstSeen": "05-forest-floors",
+   "tags": [
+    "boots",
+    "steel"
+   ],
+   "type": "Boots",
+   "health": 50,
+   "speed": "-4",
+   "gold": "44,000",
+   "materials": "1 [Steel Boots](db:gear/steel-boots), 2 [Ancient Wood](db:goods/ancient-wood), 5 [Magic Wood](db:goods/magic-wood)",
+   "enchant": "+5 defence; 32,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Boots III](db:gear/steel-boots-iii)"
+  },
+  {
+   "id": "steel-boots-iii",
+   "name": "Steel Boots III",
+   "firstSeen": "08-desert-floors",
+   "tags": [
+    "boots",
+    "steel"
+   ],
+   "type": "Boots",
+   "health": 100,
+   "speed": "-4",
+   "gold": "96,000",
+   "materials": "1 [Steel Boots II](db:gear/steel-boots-ii), 1 [Desert Steel Ingot](db:goods/desert-steel-ingot), 4 [Flammable Dust](db:goods/flammable-dust)",
+   "enchant": "+5 defence; 64,000 gold and 3 Empowering Crystals each",
+   "next": "[Steel Boots IV](db:gear/steel-boots-iv)"
+  },
+  {
+   "id": "steel-boots-iv",
+   "name": "Steel Boots IV",
+   "firstSeen": "11-tech-floors",
+   "tags": [
+    "boots",
+    "steel"
+   ],
+   "type": "Boots",
+   "health": 245,
+   "speed": "-4",
+   "gold": "192,000",
+   "materials": "1 [Steel Boots III](db:gear/steel-boots-iii), 2 [Wolfram Rock](db:goods/wolfram-rock), 2 [Copper Reel](db:goods/copper-reel)",
+   "enchant": "+5 defence; 128,000 gold and 3 Empowering Crystals each"
+  },
+  {
+   "id": "broom-spear",
+   "name": "Broom Spear",
+   "tags": [
+    "spear"
+   ],
+   "type": "Spear",
+   "strength": 6,
+   "gold": "You own it from the start; Le Retailer sells it if lost",
+   "notes": "Only for the [broom kills](hb:09-bosses#the-broom-kills)."
+  },
+  {
+   "id": "ether-sable",
+   "name": "Ether Sable",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "short-sword",
+    "inter-dimensional"
+   ],
+   "type": "Short sword, inter-dimensional, tier I",
+   "strength": 620,
+   "gold": "456,000",
+   "materials": "3 [Dimensional Garbage](db:goods/dimensional-garbage), 2 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 5 [Wolfram Rock](db:goods/wolfram-rock)"
+  },
+  {
+   "id": "ether-sable-ii",
+   "name": "Ether Sable II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "short-sword",
+    "inter-dimensional"
+   ],
+   "type": "Short sword, inter-dimensional, tier II",
+   "strength": 960,
+   "gold": "506,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 2 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Ether Sable](db:gear/ether-sable)"
+  },
+  {
+   "id": "ether-sable-iii",
+   "name": "Ether Sable III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "short-sword",
+    "inter-dimensional"
+   ],
+   "type": "Short sword, inter-dimensional, tier III",
+   "strength": 1488,
+   "gold": "556,000",
+   "materials": "3 [Plasma Charge](db:goods/plasma-charge), 3 [Dimensional Resistant Glass](db:goods/dimensional-resistant-glass), 1 [Ether Sable II](db:gear/ether-sable-ii)"
+  },
+  {
+   "id": "ether-sable-iv",
+   "name": "Ether Sable IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "short-sword",
+    "inter-dimensional"
+   ],
+   "type": "Short sword, inter-dimensional, tier IV",
+   "strength": 2300,
+   "gold": "606,000",
+   "materials": "2 [Light Power Crystal](db:goods/light-power-crystal), 3 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Ether Sable III](db:gear/ether-sable-iii)"
+  },
+  {
+   "id": "ether-sable-v",
+   "name": "Ether Sable V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "short-sword",
+    "inter-dimensional"
+   ],
+   "type": "Short sword, inter-dimensional, tier V",
+   "strength": 3500,
+   "gold": "656,000",
+   "materials": "2 [Plasma Charge](db:goods/plasma-charge), 2 [Light Power Crystal](db:goods/light-power-crystal), 1 [Ether Sable IV](db:gear/ether-sable-iv)"
+  },
+  {
+   "id": "ragnarok-big-sword",
+   "name": "Ragnarok Big Sword",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "big-sword",
+    "inter-dimensional"
+   ],
+   "type": "Big sword, inter-dimensional, tier I",
+   "strength": 775,
+   "gold": "456,000",
+   "materials": "3 [Fossil Bone](db:goods/fossil-bone), 2 [Heavy Metal Plates](db:goods/heavy-metal-plates), 5 [Hardened Steel](db:goods/hardened-steel)"
+  },
+  {
+   "id": "ragnarok-big-sword-ii",
+   "name": "Ragnarok Big Sword II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "big-sword",
+    "inter-dimensional"
+   ],
+   "type": "Big sword, inter-dimensional, tier II",
+   "strength": 1200,
+   "gold": "506,000",
+   "materials": "3 [Dimensional Garbage](db:goods/dimensional-garbage), 2 [Heavy Metal Plates](db:goods/heavy-metal-plates), 1 [Ragnarok Big Sword](db:gear/ragnarok-big-sword)"
+  },
+  {
+   "id": "ragnarok-big-sword-iii",
+   "name": "Ragnarok Big Sword III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "big-sword",
+    "inter-dimensional"
+   ],
+   "type": "Big sword, inter-dimensional, tier III",
+   "strength": 1860,
+   "gold": "556,000",
+   "materials": "3 [Ancient Sacred Volume](db:goods/ancient-sacred-volume), 3 [Heavy Metal Plates](db:goods/heavy-metal-plates), 1 [Ragnarok Big Sword II](db:gear/ragnarok-big-sword-ii)"
+  },
+  {
+   "id": "ragnarok-big-sword-iv",
+   "name": "Ragnarok Big Sword IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "big-sword",
+    "inter-dimensional"
+   ],
+   "type": "Big sword, inter-dimensional, tier IV",
+   "strength": 2886,
+   "gold": "606,000",
+   "materials": "2 [Ghost in a bottle](db:goods/ghost-in-a-bottle), 3 [Heavy Metal Plates](db:goods/heavy-metal-plates), 1 [Ragnarok Big Sword III](db:gear/ragnarok-big-sword-iii)"
+  },
+  {
+   "id": "ragnarok-big-sword-v",
+   "name": "Ragnarok Big Sword V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "big-sword",
+    "inter-dimensional"
+   ],
+   "type": "Big sword, inter-dimensional, tier V",
+   "strength": 4473,
+   "gold": "656,000",
+   "materials": "2 [Obsidian Rock](db:goods/obsidian-rock), 2 [Ghost in a bottle](db:goods/ghost-in-a-bottle), 1 [Ragnarok Big Sword IV](db:gear/ragnarok-big-sword-iv)"
+  },
+  {
+   "id": "valkyrie-spear",
+   "name": "Valkyrie Spear",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "spear",
+    "inter-dimensional"
+   ],
+   "type": "Spear, inter-dimensional, tier I",
+   "strength": 620,
+   "gold": "456,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 2 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 5 [Desert Steel Sheet](db:goods/desert-steel-sheet)"
+  },
+  {
+   "id": "valkyrie-spear-ii",
+   "name": "Valkyrie Spear II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "spear",
+    "inter-dimensional"
+   ],
+   "type": "Spear, inter-dimensional, tier II",
+   "strength": 960,
+   "gold": "506,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 2 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 1 [Valkyrie Spear](db:gear/valkyrie-spear)"
+  },
+  {
+   "id": "valkyrie-spear-iii",
+   "name": "Valkyrie Spear III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "spear",
+    "inter-dimensional"
+   ],
+   "type": "Spear, inter-dimensional, tier III",
+   "strength": 1488,
+   "gold": "556,000",
+   "materials": "3 [Jewels](db:goods/jewels), 3 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 1 [Valkyrie Spear II](db:gear/valkyrie-spear-ii)"
+  },
+  {
+   "id": "valkyrie-spear-iv",
+   "name": "Valkyrie Spear IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "spear",
+    "inter-dimensional"
+   ],
+   "type": "Spear, inter-dimensional, tier IV",
+   "strength": 2300,
+   "gold": "606,000",
+   "materials": "2 [Light Power Crystal](db:goods/light-power-crystal), 3 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 1 [Valkyrie Spear III](db:gear/valkyrie-spear-iii)"
+  },
+  {
+   "id": "valkyrie-spear-v",
+   "name": "Valkyrie Spear V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "spear",
+    "inter-dimensional"
+   ],
+   "type": "Spear, inter-dimensional, tier V",
+   "strength": 4473,
+   "gold": "656,000",
+   "materials": "2 [Light Power Crystal](db:goods/light-power-crystal), 2 [Gold Feather](db:goods/gold-feather), 1 [Valkyrie Spear IV](db:gear/valkyrie-spear-iv)"
+  },
+  {
+   "id": "master-fists",
+   "name": "Master Fists",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "gloves",
+    "inter-dimensional"
+   ],
+   "type": "Gloves, inter-dimensional, tier I",
+   "strength": 620,
+   "gold": "456,000",
+   "materials": "3 [Dimensional Garbage](db:goods/dimensional-garbage), 2 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 5 [Gold Strands](db:goods/gold-strands)"
+  },
+  {
+   "id": "master-fists-ii",
+   "name": "Master Fists II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "gloves",
+    "inter-dimensional"
+   ],
+   "type": "Gloves, inter-dimensional, tier II",
+   "strength": 960,
+   "gold": "506,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 2 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Master Fists](db:gear/master-fists)"
+  },
+  {
+   "id": "master-fists-iii",
+   "name": "Master Fists III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "gloves",
+    "inter-dimensional"
+   ],
+   "type": "Gloves, inter-dimensional, tier III",
+   "strength": 1488,
+   "gold": "556,000",
+   "materials": "3 [Dimensional Resistant Glass](db:goods/dimensional-resistant-glass), 3 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Master Fists II](db:gear/master-fists-ii)"
+  },
+  {
+   "id": "master-fists-iv",
+   "name": "Master Fists IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "gloves",
+    "inter-dimensional"
+   ],
+   "type": "Gloves, inter-dimensional, tier IV",
+   "strength": 2300,
+   "gold": "606,000",
+   "materials": "2 [Shock Absorb Material](db:goods/shock-absorb-material), 3 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Master Fists III](db:gear/master-fists-iii)"
+  },
+  {
+   "id": "master-fists-v",
+   "name": "Master Fists V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "gloves",
+    "inter-dimensional"
+   ],
+   "type": "Gloves, inter-dimensional, tier V",
+   "strength": 3500,
+   "gold": "656,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 2 [Shock Absorb Material](db:goods/shock-absorb-material), 1 [Master Fists IV](db:gear/master-fists-iv)"
+  },
+  {
+   "id": "runic-bow",
+   "name": "Runic Bow",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "bow",
+    "inter-dimensional"
+   ],
+   "type": "Bow, inter-dimensional, tier I",
+   "strength": 465,
+   "gold": "456,000",
+   "materials": "3 [Fossil Bone](db:goods/fossil-bone), 2 [Small Spectral Flame](db:goods/small-spectral-flame), 5 [Ancient Wood](db:goods/ancient-wood)"
+  },
+  {
+   "id": "runic-bow-ii",
+   "name": "Runic Bow II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "bow",
+    "inter-dimensional"
+   ],
+   "type": "Bow, inter-dimensional, tier II",
+   "strength": 720,
+   "gold": "506,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 2 [Small Spectral Flame](db:goods/small-spectral-flame), 1 [Runic Bow](db:gear/runic-bow)"
+  },
+  {
+   "id": "runic-bow-iii",
+   "name": "Runic Bow III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "bow",
+    "inter-dimensional"
+   ],
+   "type": "Bow, inter-dimensional, tier III",
+   "strength": 1117,
+   "gold": "556,000",
+   "materials": "3 [Ancient Sacred Volume](db:goods/ancient-sacred-volume), 3 [Small Spectral Flame](db:goods/small-spectral-flame), 1 [Runic Bow II](db:gear/runic-bow-ii)"
+  },
+  {
+   "id": "runic-bow-iv",
+   "name": "Runic Bow IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "bow",
+    "inter-dimensional"
+   ],
+   "type": "Bow, inter-dimensional, tier IV",
+   "strength": 1731,
+   "gold": "606,000",
+   "materials": "2 [Ghost in a bottle](db:goods/ghost-in-a-bottle), 3 [Small Spectral Flame](db:goods/small-spectral-flame), 1 [Runic Bow III](db:gear/runic-bow-iii)"
+  },
+  {
+   "id": "runic-bow-v",
+   "name": "Runic Bow V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "bow",
+    "inter-dimensional"
+   ],
+   "type": "Bow, inter-dimensional, tier V",
+   "strength": 2683,
+   "gold": "656,000",
+   "materials": "2 [Ghost in a bottle](db:goods/ghost-in-a-bottle), 2 [Gold Feather](db:goods/gold-feather), 1 [Runic Bow IV](db:gear/runic-bow-iv)"
+  },
+  {
+   "id": "composite-armor-helmet",
+   "name": "Composite Armor Helmet",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "helmet",
+    "inter-dimensional"
+   ],
+   "type": "Helmet, inter-dimensional, tier I",
+   "health": 560,
+   "speed": "0",
+   "gold": "456,000",
+   "materials": "3 [Dimensional Garbage](db:goods/dimensional-garbage), 3 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 5 [Fireproof Cloth](db:goods/fireproof-cloth)"
+  },
+  {
+   "id": "composite-armor-helmet-ii",
+   "name": "Composite Armor Helmet II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "helmet",
+    "inter-dimensional"
+   ],
+   "type": "Helmet, inter-dimensional, tier II",
+   "health": 870,
+   "speed": "0",
+   "gold": "506,000",
+   "materials": "3 [Dimensional Garbage](db:goods/dimensional-garbage), 3 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Composite Armor Helmet](db:gear/composite-armor-helmet)"
+  },
+  {
+   "id": "composite-armor-helmet-iii",
+   "name": "Composite Armor Helmet III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "helmet",
+    "inter-dimensional"
+   ],
+   "type": "Helmet, inter-dimensional, tier III",
+   "health": 1345,
+   "speed": "0",
+   "gold": "556,000",
+   "materials": "3 [Dimensional Resistant Glass](db:goods/dimensional-resistant-glass), 3 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Composite Armor Helmet II](db:gear/composite-armor-helmet-ii)"
+  },
+  {
+   "id": "composite-armor-helmet-iv",
+   "name": "Composite Armor Helmet IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "helmet",
+    "inter-dimensional"
+   ],
+   "type": "Helmet, inter-dimensional, tier IV",
+   "health": 2085,
+   "speed": "0",
+   "gold": "606,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 5 [Dimensional Resistant Metal](db:goods/dimensional-resistant-metal), 1 [Composite Armor Helmet III](db:gear/composite-armor-helmet-iii)"
+  },
+  {
+   "id": "composite-armor-helmet-v",
+   "name": "Composite Armor Helmet V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "helmet",
+    "inter-dimensional"
+   ],
+   "type": "Helmet, inter-dimensional, tier V",
+   "health": 3085,
+   "speed": "0",
+   "gold": "656,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 2 [Light Power Crystal](db:goods/light-power-crystal), 1 [Composite Armor Helmet IV](db:gear/composite-armor-helmet-iv)"
+  },
+  {
+   "id": "composite-armor-chestplate",
+   "name": "Composite Armor Chestplate",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "chestplate",
+    "inter-dimensional"
+   ],
+   "type": "Chestplate, inter-dimensional, tier I",
+   "health": 560,
+   "speed": "0",
+   "gold": "456,000",
+   "materials": "3 [Dimensional Garbage](db:goods/dimensional-garbage), 3 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 5 [Plastic Film](db:goods/plastic-film)"
+  },
+  {
+   "id": "composite-armor-chestplate-ii",
+   "name": "Composite Armor Chestplate II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "chestplate",
+    "inter-dimensional"
+   ],
+   "type": "Chestplate, inter-dimensional, tier II",
+   "health": 870,
+   "speed": "0",
+   "gold": "506,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 3 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 1 [Composite Armor Chestplate](db:gear/composite-armor-chestplate)"
+  },
+  {
+   "id": "composite-armor-chestplate-iii",
+   "name": "Composite Armor Chestplate III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "chestplate",
+    "inter-dimensional"
+   ],
+   "type": "Chestplate, inter-dimensional, tier III",
+   "health": 1345,
+   "speed": "0",
+   "gold": "556,000",
+   "materials": "3 [Ancient Sacred Volume](db:goods/ancient-sacred-volume), 3 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 1 [Composite Armor Chestplate II](db:gear/composite-armor-chestplate-ii)"
+  },
+  {
+   "id": "composite-armor-chestplate-iv",
+   "name": "Composite Armor Chestplate IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "chestplate",
+    "inter-dimensional"
+   ],
+   "type": "Chestplate, inter-dimensional, tier IV",
+   "health": 2085,
+   "speed": "0",
+   "gold": "606,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 5 [Carbon Fiber Plate](db:goods/carbon-fiber-plate), 1 [Composite Armor Chestplate III](db:gear/composite-armor-chestplate-iii)"
+  },
+  {
+   "id": "composite-armor-chestplate-v",
+   "name": "Composite Armor Chestplate V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "chestplate",
+    "inter-dimensional"
+   ],
+   "type": "Chestplate, inter-dimensional, tier V",
+   "health": 3085,
+   "speed": "0",
+   "gold": "656,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 2 [Shock Absorb Material](db:goods/shock-absorb-material), 1 [Composite Armor Chestplate IV](db:gear/composite-armor-chestplate-iv)"
+  },
+  {
+   "id": "composite-armor-boots",
+   "name": "Composite Armor Boots",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "boots",
+    "inter-dimensional"
+   ],
+   "type": "Boots, inter-dimensional, tier I",
+   "health": 280,
+   "speed": "0",
+   "gold": "432,000",
+   "materials": "2 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 3 [Dimensional Garbage](db:goods/dimensional-garbage), 5 [Fabric](db:goods/fabric)"
+  },
+  {
+   "id": "composite-armor-boots-ii",
+   "name": "Composite Armor Boots II",
+   "firstSeen": "22-wanderer-floors-1-3",
+   "tags": [
+    "boots",
+    "inter-dimensional"
+   ],
+   "type": "Boots, inter-dimensional, tier II",
+   "health": 434,
+   "speed": "0",
+   "gold": "506,000",
+   "materials": "3 [Dimensional Res. Mineral Ore](db:goods/dimensional-res-mineral-ore), 3 [Dimensional Garbage](db:goods/dimensional-garbage), 1 [Composite Armor Boots](db:gear/composite-armor-boots)"
+  },
+  {
+   "id": "composite-armor-boots-iii",
+   "name": "Composite Armor Boots III",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "boots",
+    "inter-dimensional"
+   ],
+   "type": "Boots, inter-dimensional, tier III",
+   "health": 672,
+   "speed": "0",
+   "gold": "556,000",
+   "materials": "3 [Ancient Sacred Volume](db:goods/ancient-sacred-volume), 3 [Dimensional Garbage](db:goods/dimensional-garbage), 1 [Composite Armor Boots II](db:gear/composite-armor-boots-ii)"
+  },
+  {
+   "id": "composite-armor-boots-iv",
+   "name": "Composite Armor Boots IV",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "boots",
+    "inter-dimensional"
+   ],
+   "type": "Boots, inter-dimensional, tier IV",
+   "health": 1041,
+   "speed": "0",
+   "gold": "606,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 5 [Dimensional Garbage](db:goods/dimensional-garbage), 1 [Composite Armor Boots III](db:gear/composite-armor-boots-iii)"
+  },
+  {
+   "id": "composite-armor-boots-v",
+   "name": "Composite Armor Boots V",
+   "firstSeen": "23-wanderer-floors-4-5",
+   "tags": [
+    "boots",
+    "inter-dimensional"
+   ],
+   "type": "Boots, inter-dimensional, tier V",
+   "health": 2041,
+   "speed": "0",
+   "gold": "656,000",
+   "materials": "2 [Dimensional Suit Fabric](db:goods/dimensional-suit-fabric), 2 [Dimensional Garbage](db:goods/dimensional-garbage), 1 [Composite Armor Boots IV](db:gear/composite-armor-boots-iv)"
+  }
+ ]
+}

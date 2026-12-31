@@ -1,0 +1,125 @@
+{
+ "id": "trick-weapons",
+ "entries": [
+  {
+   "id": "bone-sword",
+   "name": "Bone Sword",
+   "tags": [
+    "short-sword"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Short sword",
+   "effect": "Faster and stronger swings",
+   "cost": "2.5%",
+   "chunks": "145"
+  },
+  {
+   "id": "spore-sword",
+   "name": "Spore Sword",
+   "tags": [
+    "short-sword"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Short sword",
+   "effect": "Leaves harmful spores",
+   "cost": "2.5%",
+   "chunks": "45"
+  },
+  {
+   "id": "morningstar",
+   "name": "MorningStar",
+   "tags": [
+    "big-sword"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Big sword",
+   "effect": "Slams the whole room from the second swing on",
+   "cost": "2.5%",
+   "chunks": "45"
+  },
+  {
+   "id": "mechanic-big-sword",
+   "name": "Mechanic Big Sword",
+   "tags": [
+    "big-sword"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Big sword",
+   "effect": "Faster, with electricity that jumps between enemies",
+   "cost": "2.5%",
+   "chunks": "145"
+  },
+  {
+   "id": "gas-spear",
+   "name": "Gas Spear",
+   "tags": [
+    "spear"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Spear",
+   "effect": "Poison gas",
+   "cost": "2.5%",
+   "chunks": "75"
+  },
+  {
+   "id": "staff-spear",
+   "name": "Staff Spear",
+   "tags": [
+    "spear"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Spear",
+   "effect": "Fireballs",
+   "cost": "2.5%",
+   "chunks": "145"
+  },
+  {
+   "id": "thief-gauntlet",
+   "name": "Thief Gauntlet",
+   "tags": [
+    "gloves"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Gloves",
+   "effect": "Knocks extra drops out of living enemies, not bosses",
+   "cost": "1%",
+   "chunks": "75"
+  },
+  {
+   "id": "ghost-gloves",
+   "name": "Ghost Gloves",
+   "tags": [
+    "gloves"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Gloves",
+   "effect": "Ghosts fly out with each punch",
+   "cost": "2.5%",
+   "chunks": "75"
+  },
+  {
+   "id": "explosive-bow",
+   "name": "Explosive Bow",
+   "tags": [
+    "bow"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Bow",
+   "effect": "Arrows explode",
+   "cost": "2.5%",
+   "chunks": "75"
+  },
+  {
+   "id": "composite-bow",
+   "name": "Composite Bow",
+   "tags": [
+    "bow"
+   ],
+   "firstSeen": "02-golem-floors",
+   "type": "Bow",
+   "effect": "Much faster shots",
+   "cost": "1%",
+   "chunks": "75"
+  }
+ ]
+}
