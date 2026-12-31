@@ -6,7 +6,7 @@ import path from 'node:path';
 /** A claim ID (two to four capitals, a dash, one to three digits) or a source ID (S + three digits). */
 const ID = /\b(?:S\d{3}|[A-Z]{2,4}-\d{1,3}[a-z]?)\b/g;
 /** Real names that look like claim IDs. */
-const ALLOWED = /^(?:SHA|MSU|GPL|CRC|MD|VX)-/;
+const ALLOWED = /^(?:(?:SHA|MSU|GPL|CRC|MD|VX)-|XIII-2$)/;
 
 function playerFiles(dir: string): string[] {
   const md = (sub: string): string[] => {

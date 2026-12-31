@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-v-pixel-remaster",
+  "title": "Final Fantasy V Pixel Remaster",
+  "series": "final-fantasy",
+  "platform": "pc",
+  "edition": "Pixel Remaster, Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Playable (2026-12-30): some functions may need a community or custom controller layout, and the on-screen keyboard may need opening by hand.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu known",
+    "notes": "No harder setting is known for this version. Confirm during research and propose what \"max\" means (in-game levers or self-imposed rules). Decide at intake whether the built-in boosts (no random encounters, experience multipliers) are allowed."
+  },
+  "theme": {
+    "family": "final-fantasy"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

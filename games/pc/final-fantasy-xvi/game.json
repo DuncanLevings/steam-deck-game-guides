@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-xvi",
+  "title": "Final Fantasy XVI",
+  "series": "final-fantasy",
+  "platform": "pc",
+  "edition": "Complete Edition content (Echoes of the Fallen and The Rising Tide), Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Verified (2026-12-30). It was rated Unsupported earlier, so check performance.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Final Fantasy mode",
+    "notes": "Unlocks in New Game Plus after the first clear, so the route needs two runs. Confirm the hardest first-run setting during research."
+  },
+  "theme": {
+    "family": "final-fantasy"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

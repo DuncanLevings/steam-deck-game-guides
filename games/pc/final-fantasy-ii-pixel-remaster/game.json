@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-ii-pixel-remaster",
+  "title": "Final Fantasy II Pixel Remaster",
+  "series": "final-fantasy",
+  "platform": "pc",
+  "edition": "Pixel Remaster, Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Verified (2026-12-30).",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu known",
+    "notes": "No harder setting is known for this version. Confirm during research and propose what \"max\" means (in-game levers or self-imposed rules). Decide at intake whether the built-in boosts (no random encounters, experience multipliers) are allowed."
+  },
+  "theme": {
+    "family": "final-fantasy"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

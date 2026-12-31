@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-vii-remake-intergrade",
+  "title": "Final Fantasy VII Remake Intergrade",
+  "series": "final-fantasy",
+  "platform": "pc",
+  "edition": "Steam PC release with Episode INTERmission",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Verified (2026-12-30).",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard",
+    "notes": "Unlocks after the first clear, so the route needs a first run and a Hard run. Confirm the hardest first-run setting during research."
+  },
+  "theme": {
+    "family": "final-fantasy"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

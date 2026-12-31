@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "final-fantasy-xv-windows-edition",
+  "title": "Final Fantasy XV Windows Edition",
+  "series": "final-fantasy",
+  "platform": "pc",
+  "edition": "Windows Edition, Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Verified (2026-12-30).",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "To be confirmed",
+    "notes": "Check the difficulty options and pick the hardest."
+  },
+  "theme": {
+    "family": "final-fantasy"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}
