@@ -7,3 +7,15 @@ Methods: Carnage Asagi/Double Fake Sage+secondaryMegaphone, clear copies then bo
 Mod: Overlord LD75%cap, not guaranteed mapclear; extracted10M target retained pending stat model, do not chase configured larger pool. CD5E excluded and048 supplies its2M method. No Tea/overload requirement on baseline, so source methods executable with repeat casts/Capture3. Direct-boss kill preserves rewards. Clock per actual productive capture/extract batch to pick between methods; do not claim universal fastest when setup differs. Sources report20–60m prepared five-unit batch; not timed for this exact first team/mod.60m budget with verify, no source blocker/relay. Pool accounting via fixed-level naked baseline/ledger; no invented dedicated pool menu. Update source audit and handoff.
 
 Sage loadout made explicit before the first Asagi clear. [S22] relay R02 F7.29–F7.32 supports the stationary Land Decimator rotation with Twin Heads, Magic Boost and optional Afternoon Tea, and F1.4 identifies Megaphone's surrender effect. Base and Overlord `Skill.dat` and `WishDataBase.dat` [D01][D03] corroborate the relative slot costs, class requirements and 10,000 Mana slot bill. The stage starts at 0 stars and remains usable with one cast per action and targeted cleanup if Twin Heads or Tea is unavailable. The 100-Thimble curry is reused from the existing critical-rate setup in phases 065 and 173.
+
+## Sage loadout revision (2026-12-30)
+
+Supersedes the Heavy Stance and Magic Bundle picks above. Owner's setup: one Sage, a Professor (Magic Boost) and a Maid (Afternoon Tea).
+
+- Base and Overlord `Skill.dat` [D01][D03]: Shaking Excitement (1014) 4 slots, +3% stats per enemy on the map; Double Fake holds 100 enemies (RF 1.310), so it alone passes the +100% Evility/squad cap (endgame.md). Shadow's Asagi method also lists it (relay R06 F4.4). Heavy Stance is +30% for the same 4 slots.
+- Bullying (2020) and Magic Bundle (1030) both list +30%; only the latter adds SP cost. [S22] 4.3 uses Bullying and says it works at equal level.
+- [S22] 4.3 also supports Purgatory, Desperation, Mana Scarcity, Unstable Power, Ambush, supports with Angel Song, Softening Aura and Relaxation, and Magic Boost +4 with Medical Insertion for the 100% cap. Boar Charge left out: its HIT penalty needs Christo adjacent.
+- Overlord differences: Unstable Power +20%, Ambush 1 slot/+15%, Desperation DEF -50%, Relaxation 3 slots, Softening Aura 2 slots.
+- Angel Song and Relaxation on supports depend on mastery trained in 054 or later, so 050 treats them as upgrades. Calculated from data and sources; not play-tested.
+
+Names, tier names and Chara World tiers rechecked 2026-12-30 against base and Overlord `Skill.dat` and `char.dat` [D01][D03]: all match. Added to 050 and 056 after the owner could not find some of them.
