@@ -32,7 +32,7 @@ Views: `view1` prophecies, `view2` Mirror and Pact, `view3` contractor, `view4` 
 |---|---|
 | Epilogue: five or six gods | Six of nine, plus ten attempts since the ending. Heat plays no part |
 | Benefits Package perks: does the attempt have to be won | No. Each kill is counted as it happens. The prophecy only appears after a win with some Heat |
-| Rare fish odds | A perfect catch is 1 in 21 the region's rarest fish. A normal catch is 1 in 21 the middle one |
+| Rare fish odds | A perfect catch is 1 in 2 the region's rarest fish, a normal catch 1 in 2 the middle one. The table lists a weight of 0.05, but the script reads it from the wrong table, so both fish weigh the same |
 | Quitting mid-attempt | Saved on entering a chamber and again once its reward is taken. Taking damage voids that save until the next one. Give Up returns to the House as it was before the attempt and keeps nothing |
 | Tenth escape | The last boss doesn't fight until the Queen has returned |
 | 9 Well purchases | One counter for the whole attempt; no region limits in the condition |

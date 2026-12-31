@@ -1,0 +1,973 @@
+{
+ "id": "codex",
+ "entries": [
+  {
+   "id": "asphodel",
+   "name": "Asphodel",
+   "firstSeen": "04-asphodel",
+   "chapter": "The Underworld",
+   "need": "Arrive in Asphodel 71 times.",
+   "where": "The second region"
+  },
+  {
+   "id": "erebus",
+   "name": "Erebus",
+   "firstSeen": "08-raise-the-heat",
+   "chapter": "The Underworld",
+   "need": "Step through an Infernal Gate 71 times.",
+   "where": "Infernal Gates, once you have bought \"Gateways, Erebus\""
+  },
+  {
+   "id": "house-of-hades",
+   "name": "House of Hades",
+   "firstSeen": "01-first-attempts",
+   "chapter": "The Underworld",
+   "need": "Return to the House 71 times.",
+   "where": "Where every attempt ends"
+  },
+  {
+   "id": "elysium",
+   "name": "Elysium",
+   "firstSeen": "05-elysium",
+   "chapter": "The Underworld",
+   "need": "Arrive in Elysium 71 times.",
+   "where": "The third region"
+  },
+  {
+   "id": "chaos-realm",
+   "name": "Chaos (realm)",
+   "firstSeen": "03-megaera",
+   "chapter": "The Underworld",
+   "need": "Step through a Chaos gate 71 times.",
+   "where": "Chaos gates in the regions"
+  },
+  {
+   "id": "styx",
+   "name": "Styx",
+   "firstSeen": "06-styx",
+   "chapter": "The Underworld",
+   "need": "Arrive in the Temple of Styx 71 times.",
+   "where": "The last region"
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "firstSeen": "07-first-escape",
+   "chapter": "The Underworld",
+   "need": "Arrive on the surface 10 times.",
+   "where": "Past the last boss"
+  },
+  {
+   "id": "tartarus",
+   "name": "Tartarus",
+   "firstSeen": "01-first-attempts",
+   "chapter": "The Underworld",
+   "need": "Arrive in Tartarus 71 times.",
+   "where": "The first region"
+  },
+  {
+   "id": "alecto",
+   "name": "Alecto",
+   "firstSeen": "09-fury-sisters",
+   "chapter": "Chthonic Gods",
+   "need": "Defeat her 21 times.",
+   "where": "Tartarus, as the boss"
+  },
+  {
+   "id": "tisiphone",
+   "name": "Tisiphone",
+   "firstSeen": "09-fury-sisters",
+   "chapter": "Chthonic Gods",
+   "need": "Defeat her 21 times.",
+   "where": "Tartarus, as the boss"
+  },
+  {
+   "id": "charon",
+   "name": "Charon",
+   "firstSeen": "03-megaera",
+   "chapter": "Chthonic Gods",
+   "need": "21 talks and gifts in total.",
+   "where": "His shops in every region"
+  },
+  {
+   "id": "megaera",
+   "name": "Megaera",
+   "firstSeen": "03-megaera",
+   "chapter": "Chthonic Gods",
+   "need": "21 talks and gifts in total. The last page opens when you and she grow close.",
+   "where": "The House, and Tartarus as the boss"
+  },
+  {
+   "id": "hades",
+   "name": "Hades",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Chthonic Gods",
+   "need": "21 talks and gifts in total.",
+   "where": "The Great Hall"
+  },
+  {
+   "id": "hypnos",
+   "name": "Hypnos",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Chthonic Gods",
+   "need": "21 talks and gifts in total.",
+   "where": "The Great Hall"
+  },
+  {
+   "id": "nyx",
+   "name": "Nyx",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Chthonic Gods",
+   "need": "21 talks and gifts in total. The last page opens when you finish her story with Chaos.",
+   "where": "The House"
+  },
+  {
+   "id": "thanatos",
+   "name": "Thanatos",
+   "firstSeen": "05-elysium",
+   "chapter": "Chthonic Gods",
+   "need": "21 talks and gifts in total. The last page opens after a late talk about the two of you during an attempt.",
+   "where": "The House, and contests in the regions"
+  },
+  {
+   "id": "zagreus",
+   "name": "Zagreus",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Chthonic Gods",
+   "need": "No count. The pages open as the main story goes on, up to its very end.",
+   "where": "Your own entry"
+  },
+  {
+   "id": "chaos",
+   "name": "Chaos",
+   "firstSeen": "03-megaera",
+   "chapter": "Chthonic Gods",
+   "need": "21 blessings and gifts in total. The last page opens after several talks about Nyx.",
+   "where": "Behind Chaos gates"
+  },
+  {
+   "id": "inferno-bomber",
+   "name": "Inferno-Bomber",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "bloodless",
+   "name": "Bloodless",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 201.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "bone-raker",
+   "name": "Bone-Raker",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "burn-flinger",
+   "name": "Burn-Flinger",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "slam-dancer",
+   "name": "Slam-Dancer",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "wave-maker",
+   "name": "Wave-Maker",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "nemean-chariot",
+   "name": "Nemean Chariot",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "flame-wheel",
+   "name": "Flame Wheel",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "crawler",
+   "name": "Crawler",
+   "firstSeen": "06-styx",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 151.",
+   "where": "Styx"
+  },
+  {
+   "id": "king-vermin",
+   "name": "King Vermin",
+   "firstSeen": "06-styx",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 6.",
+   "where": "Styx"
+  },
+  {
+   "id": "skull-crusher",
+   "name": "Skull-Crusher",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "wringer",
+   "name": "Wringer",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51. The armoured version doesn't count.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "soul-catcher",
+   "name": "Soul Catcher",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "gorgon",
+   "name": "Gorgon",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "wretched-thug",
+   "name": "Wretched Thug",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "brimstone",
+   "name": "Brimstone",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "snakestone",
+   "name": "Snakestone",
+   "firstSeen": "06-styx",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Styx"
+  },
+  {
+   "id": "doomstone",
+   "name": "Doomstone",
+   "firstSeen": "03-megaera",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 16.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "megagorgon",
+   "name": "Megagorgon",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 16.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "bone-hydra",
+   "name": "Bone Hydra",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 16.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "wretched-witch",
+   "name": "Wretched Witch",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "skullomat",
+   "name": "Skullomat",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "wretched-lout",
+   "name": "Wretched Lout",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "dracon",
+   "name": "Dracon",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "gigantic-vermin",
+   "name": "Gigantic Vermin",
+   "firstSeen": "06-styx",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Styx"
+  },
+  {
+   "id": "satyr-cultist",
+   "name": "Satyr Cultist",
+   "firstSeen": "06-styx",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Styx"
+  },
+  {
+   "id": "strongbow",
+   "name": "Strongbow",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "greatshield",
+   "name": "Greatshield",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "longspear",
+   "name": "Longspear",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "brightsword",
+   "name": "Brightsword",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "voidstone",
+   "name": "Voidstone",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "splitter",
+   "name": "Splitter",
+   "firstSeen": "05-elysium",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Elysium"
+  },
+  {
+   "id": "spreader",
+   "name": "Spreader",
+   "firstSeen": "04-asphodel",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "numbskull",
+   "name": "Numbskull",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 110.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "bother",
+   "name": "Bother",
+   "firstSeen": "06-styx",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51. The armoured version doesn't count.",
+   "where": "Styx"
+  },
+  {
+   "id": "wretched-pest",
+   "name": "Wretched Pest",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 51.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "wretched-sneak",
+   "name": "Wretched Sneak",
+   "firstSeen": "07-first-escape",
+   "chapter": "Perilous Foes",
+   "need": "Defeat 16.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "slavug",
+   "name": "Slavug",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 4.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "flameater",
+   "name": "Flameater",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "chrustacean",
+   "name": "Chrustacean",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 3.",
+   "where": "Asphodel"
+  },
+  {
+   "id": "mati",
+   "name": "Mati",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 3.",
+   "where": "Chaos"
+  },
+  {
+   "id": "voidskate",
+   "name": "Voidskate",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Chaos"
+  },
+  {
+   "id": "projelly",
+   "name": "Projelly",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Chaos"
+  },
+  {
+   "id": "chlam",
+   "name": "Chlam",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 4.",
+   "where": "Elysium"
+  },
+  {
+   "id": "seamare",
+   "name": "Seamare",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Elysium"
+  },
+  {
+   "id": "charp",
+   "name": "Charp",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 3.",
+   "where": "Elysium"
+  },
+  {
+   "id": "gupp",
+   "name": "Gupp",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 4.",
+   "where": "Styx"
+  },
+  {
+   "id": "stonewhal",
+   "name": "Stonewhal",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Styx"
+  },
+  {
+   "id": "scuffer",
+   "name": "Scuffer",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 3.",
+   "where": "Styx"
+  },
+  {
+   "id": "trout",
+   "name": "Trout",
+   "firstSeen": "07-first-escape",
+   "chapter": "River Denizens",
+   "need": "Catch 4.",
+   "where": "Surface"
+  },
+  {
+   "id": "sturgeon",
+   "name": "Sturgeon",
+   "firstSeen": "07-first-escape",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Surface"
+  },
+  {
+   "id": "bass",
+   "name": "Bass",
+   "firstSeen": "07-first-escape",
+   "chapter": "River Denizens",
+   "need": "Catch 3.",
+   "where": "Surface"
+  },
+  {
+   "id": "hellfish",
+   "name": "Hellfish",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 4.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "scyllascion",
+   "name": "Scyllascion",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 2.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "knucklehead",
+   "name": "Knucklehead",
+   "firstSeen": "06-styx",
+   "chapter": "River Denizens",
+   "need": "Catch 3.",
+   "where": "Tartarus"
+  },
+  {
+   "id": "bloodstones",
+   "name": "Bloodstones",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Pick up 121.",
+   "where": "Dropped where your Cast ends"
+  },
+  {
+   "id": "infernal-trove",
+   "name": "Infernal Trove",
+   "firstSeen": "03-megaera",
+   "chapter": "Artifacts",
+   "need": "Open 21.",
+   "where": "Chambers, once you have bought \"Plunder, Lesser\""
+  },
+  {
+   "id": "anvil-of-fates",
+   "name": "Anvil of Fates",
+   "firstSeen": "06-styx",
+   "chapter": "Artifacts",
+   "need": "Use 11.",
+   "where": "The Styx shop"
+  },
+  {
+   "id": "loyalty-card",
+   "name": "Loyalty Card",
+   "firstSeen": "20-olympus-2",
+   "chapter": "Artifacts",
+   "need": "Win 11.",
+   "where": "The fight with Charon"
+  },
+  {
+   "id": "gemstones",
+   "name": "Gemstones",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 71.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "nectar",
+   "name": "Nectar",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 71.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "chthonic-keys",
+   "name": "Chthonic Keys",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 21.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "red-onion",
+   "name": "Red Onion",
+   "firstSeen": "03-megaera",
+   "chapter": "Artifacts",
+   "need": "Collect 16.",
+   "where": "Consolation prizes"
+  },
+  {
+   "id": "centaur-heart",
+   "name": "Centaur Heart",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 21.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "darkness",
+   "name": "Darkness",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 121.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "charons-obol",
+   "name": "Charon's Obol",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 71.",
+   "where": "Chamber rewards"
+  },
+  {
+   "id": "pom-of-power",
+   "name": "Pom of Power",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 71.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "firstSeen": "03-megaera",
+   "chapter": "Artifacts",
+   "need": "Collect 11.",
+   "where": "Boss bounties and the Styx shop"
+  },
+  {
+   "id": "ambrosia",
+   "name": "Ambrosia",
+   "firstSeen": "03-megaera",
+   "chapter": "Artifacts",
+   "need": "Collect 11.",
+   "where": "Boss bounties"
+  },
+  {
+   "id": "titan-blood",
+   "name": "Titan Blood",
+   "firstSeen": "03-megaera",
+   "chapter": "Artifacts",
+   "need": "Collect 21.",
+   "where": "Boss bounties and the Styx shop"
+  },
+  {
+   "id": "daedalus-hammer",
+   "name": "Daedalus Hammer",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Artifacts",
+   "need": "Collect 21.",
+   "where": "Chamber rewards and shops"
+  },
+  {
+   "id": "companion-antos",
+   "name": "Companion Antos",
+   "firstSeen": "16-achilles-and-patroclus",
+   "chapter": "Fables",
+   "need": "Summon it 11 times.",
+   "where": "Any attempt with the companion equipped"
+  },
+  {
+   "id": "companion-fidi",
+   "name": "Companion Fidi",
+   "firstSeen": "18-house-bonds",
+   "chapter": "Fables",
+   "need": "Summon it 11 times.",
+   "where": "Any attempt with the companion equipped"
+  },
+  {
+   "id": "companion-battie",
+   "name": "Companion Battie",
+   "firstSeen": "18-house-bonds",
+   "chapter": "Fables",
+   "need": "Summon it 11 times.",
+   "where": "Any attempt with the companion equipped"
+  },
+  {
+   "id": "companion-shady",
+   "name": "Companion Shady",
+   "firstSeen": "14-sisyphus",
+   "chapter": "Fables",
+   "need": "Summon it 11 times.",
+   "where": "Any attempt with the companion equipped"
+  },
+  {
+   "id": "companion-rib",
+   "name": "Companion Rib",
+   "firstSeen": "26-skelly-second",
+   "chapter": "Fables",
+   "need": "Summon it 11 times.",
+   "where": "Any attempt with the companion equipped"
+  },
+  {
+   "id": "companion-mort",
+   "name": "Companion Mort",
+   "firstSeen": "18-house-bonds",
+   "chapter": "Fables",
+   "need": "Summon it 11 times.",
+   "where": "Any attempt with the companion equipped"
+  },
+  {
+   "id": "aphrodite",
+   "name": "Aphrodite",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "ares",
+   "name": "Ares",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "artemis",
+   "name": "Artemis",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "athena",
+   "name": "Athena",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "demeter",
+   "name": "Demeter",
+   "firstSeen": "07-first-escape",
+   "chapter": "Olympian Gods",
+   "need": "51 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "dionysus",
+   "name": "Dionysus",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "hermes",
+   "name": "Hermes",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "poseidon",
+   "name": "Poseidon",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "zeus",
+   "name": "Zeus",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Olympian Gods",
+   "need": "21 boons and gifts in total.",
+   "where": "Boon rewards in the regions"
+  },
+  {
+   "id": "asterius",
+   "name": "Asterius",
+   "firstSeen": "05-elysium",
+   "chapter": "Others of Note",
+   "need": "Defeat him 21 times. Fights with Extreme Measures at rank 3 or higher don't count.",
+   "where": "Elysium, as the boss"
+  },
+  {
+   "id": "achilles",
+   "name": "Achilles",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Others of Note",
+   "need": "20 talks and gifts in total. The last page opens when you finish his story.",
+   "where": "The West Hall of the House"
+  },
+  {
+   "id": "cerberus",
+   "name": "Cerberus",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total.",
+   "where": "The Great Hall"
+  },
+  {
+   "id": "dusa",
+   "name": "Dusa",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens when the lounge is finished.",
+   "where": "The House"
+  },
+  {
+   "id": "eurydice",
+   "name": "Eurydice",
+   "firstSeen": "04-asphodel",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens when you finish her story with Orpheus.",
+   "where": "Her chamber in Asphodel"
+  },
+  {
+   "id": "orpheus",
+   "name": "Orpheus",
+   "firstSeen": "04-asphodel",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens when you finish his story with Eurydice.",
+   "where": "The House, once he is released"
+  },
+  {
+   "id": "patroclus",
+   "name": "Patroclus",
+   "firstSeen": "05-elysium",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens when you finish his story with Achilles.",
+   "where": "His chamber in Elysium"
+  },
+  {
+   "id": "persephone",
+   "name": "Persephone",
+   "firstSeen": "12-the-family-secret",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens after her talks with Nyx and with Hades in the House.",
+   "where": "The House, after the ending"
+  },
+  {
+   "id": "sisyphus",
+   "name": "Sisyphus",
+   "firstSeen": "03-megaera",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens when you finish his story.",
+   "where": "His chamber in Tartarus"
+  },
+  {
+   "id": "skelly",
+   "name": "Skelly",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Others of Note",
+   "need": "21 talks and gifts in total. The last page opens when you finish his favour.",
+   "where": "The courtyard"
+  },
+  {
+   "id": "theseus",
+   "name": "Theseus",
+   "firstSeen": "05-elysium",
+   "chapter": "Others of Note",
+   "need": "Defeat him 21 times. Fights with Extreme Measures at rank 3 or higher don't count.",
+   "where": "Elysium, as the boss"
+  },
+  {
+   "id": "heart-seeking-bow",
+   "name": "Heart-Seeking Bow",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Infernal Arms",
+   "need": "Defeat up to 851 foes with it. Attack kills count double, so it takes fewer.",
+   "where": "The courtyard"
+  },
+  {
+   "id": "twin-fists",
+   "name": "Twin Fists",
+   "firstSeen": "02-nectar-and-arms",
+   "chapter": "Infernal Arms",
+   "need": "Defeat up to 851 foes with it. Attack kills count double, so it takes fewer.",
+   "where": "The courtyard"
+  },
+  {
+   "id": "adamant-rail",
+   "name": "Adamant Rail",
+   "firstSeen": "02-nectar-and-arms",
+   "chapter": "Infernal Arms",
+   "need": "Defeat up to 851 foes with it. Attack kills count double, so it takes fewer.",
+   "where": "The courtyard"
+  },
+  {
+   "id": "shield-of-chaos",
+   "name": "Shield of Chaos",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Infernal Arms",
+   "need": "Defeat up to 851 foes with it. Attack kills count double, so it takes fewer.",
+   "where": "The courtyard"
+  },
+  {
+   "id": "eternal-spear",
+   "name": "Eternal Spear",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Infernal Arms",
+   "need": "Defeat up to 851 foes with it. Attack kills count double, so it takes fewer.",
+   "where": "The courtyard"
+  },
+  {
+   "id": "stygian-blade",
+   "name": "Stygian Blade",
+   "firstSeen": "01-first-attempts",
+   "chapter": "Infernal Arms",
+   "need": "Defeat up to 851 foes with it. Attack kills count double, so it takes fewer.",
+   "where": "The courtyard"
+  }
+ ]
+}

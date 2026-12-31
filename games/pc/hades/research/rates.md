@@ -15,6 +15,6 @@
 
 | Optional grind | Budget | Basis |
 |---|---|---|
-| Aspects and companions to rank 5 | 15 h on top of the core | 306 Titan Blood and 90 Ambrosia, mostly shared with bounties |
+| Aspects and companions to rank 5 | 15 h on top of the core | 306 Titan Blood and 60 Ambrosia, mostly shared with bounties |
 | Every bounty | 60 h | up to 126 clears, less those already done |
 | Contractor and badges | 10 h on top of the bounties | 325,000 Darkness is the long part |

@@ -1,0 +1,477 @@
+{
+ "id": "prophecies",
+ "entries": [
+  {
+   "id": "prophecy-olympian-reunion",
+   "name": "Family Reunion",
+   "firstSeen": "21-epilogue",
+   "todo": "Deliver the Queen's invitation to each of the nine Olympians. Meet each one during an attempt, then return to the House.",
+   "reward": "20 Ambrosia",
+   "appears": "When Persephone explains her plan.",
+   "list": "Zeus, Poseidon, Demeter, Athena, Aphrodite, Ares, Artemis, Dionysus, Hermes"
+  },
+  {
+   "id": "prophecy-epilogue-set-up",
+   "name": "The Queen's Plan",
+   "firstSeen": "21-epilogue",
+   "todo": "Keep escaping and talking to the Queen after the ending. She needs ten more attempts, six of the nine gods at a full bond, and your talks with Hades, Demeter and Zeus.",
+   "reward": "5 Diamonds",
+   "appears": "After a talk with Hades, at least three attempts after the ending."
+  },
+  {
+   "id": "prophecy-first-clear",
+   "name": "Is There No Escape?",
+   "firstSeen": "03-megaera",
+   "todo": "Escape from the Underworld once.",
+   "reward": "1,000 Darkness",
+   "appears": "From the start."
+  },
+  {
+   "id": "prophecy-meet-olympians",
+   "name": "Distant Relatives",
+   "firstSeen": "03-megaera",
+   "todo": "Take a first boon from each of seven Olympians.",
+   "reward": "3 Nectar",
+   "appears": "After your first boon from Zeus.",
+   "list": "Zeus, Poseidon, Athena, Dionysus, Aphrodite, Ares, Artemis"
+  },
+  {
+   "id": "prophecy-meet-chthonic-gods",
+   "name": "Chthonic Colleagues",
+   "firstSeen": "03-megaera",
+   "todo": "Meet the powers of the Underworld. Some come to the House, others wait in the regions.",
+   "reward": "10 Chthonic Keys",
+   "appears": "From the start.",
+   "list": "Hades, Nyx, Hypnos, Megaera, Charon, Chaos, :spoiler[Thanatos], :spoiler[Alecto], :spoiler[Tisiphone]"
+  },
+  {
+   "id": "prophecy-nyx-chaos-reunion",
+   "name": "Night and Darkness",
+   "firstSeen": "17-nyx-and-chaos",
+   "todo": "Buy the Eldest Sigil Restoration job for 3,142 Darkness, then meet Nyx in the realm of Chaos.",
+   "reward": "4 Ambrosia",
+   "appears": "After a talk with Nyx. It needs six gifts each to Nyx and Chaos, 500 Gemstones spent and the office opened."
+  },
+  {
+   "id": "prophecy-achilles-patroclus-reunion",
+   "name": "Divided by Death",
+   "firstSeen": "16-achilles-and-patroclus",
+   "todo": "Buy the Hero's Sacrifice job for 5 Diamonds, then tell both Achilles and Patroclus.",
+   "reward": "4 Ambrosia",
+   "appears": "After six gifts each to Achilles and Patroclus, the office opened, and the story of Sisyphus or of Orpheus finished."
+  },
+  {
+   "id": "prophecy-orpheus-release",
+   "name": "The Reluctant Musician",
+   "firstSeen": "04-asphodel",
+   "todo": "Buy the Court Musician's Sentence job for 1 Diamond, then talk to Orpheus.",
+   "reward": "80 Gemstones",
+   "appears": "After Hades talks about the missing musician. You must have reached Asphodel."
+  },
+  {
+   "id": "prophecy-orpheus-eurydice-reunion",
+   "name": "Musician and Muse",
+   "firstSeen": "15-orpheus-and-eurydice",
+   "todo": "Carry words between Orpheus and Eurydice, buy the Singer's Gamble job for 3 Diamonds, and tell them both.",
+   "reward": "2 Ambrosia",
+   "appears": "After Orpheus sings again and Eurydice has talked about him several times."
+  },
+  {
+   "id": "prophecy-sisyphus-liberation",
+   "name": "End to Torment",
+   "firstSeen": "14-sisyphus",
+   "todo": "Ask Megaera and Nyx for help, find the contract in the office, and buy the Knave-King's Sentence job for 4 Diamonds. Then tell Sisyphus.",
+   "reward": "4 Ambrosia",
+   "appears": "After about 12 meetings with Sisyphus, six gifts to him and a meeting with Bouldy."
+  },
+  {
+   "id": "prophecy-skelly-true-death",
+   "name": "Eternal Rest",
+   "firstSeen": "26-skelly-second",
+   "todo": "Raise the Aspect of Zagreus on the Stygian Blade to rank 5. Then destroy Skelly with it in the courtyard.",
+   "reward": "6 Diamonds",
+   "appears": "After six gifts to Skelly, with at least four weapon aspects unlocked."
+  },
+  {
+   "id": "prophecy-dusa-lounge-renovation",
+   "name": "A Place of Revelry",
+   "firstSeen": "18-house-bonds",
+   "todo": "Buy jobs for the lounge until it holds 13 of its improvements. Two services and a rug are required. Then talk to Dusa.",
+   "reward": "4 Diamonds",
+   "appears": "After four gifts to Dusa and her talk about the lounge.",
+   "list": "Always needed: \"Service, Deep Cleaning\", \"Service, Detailing\" and any lounge rug. The rest are other Lounge jobs from the House Contractor."
+  },
+  {
+   "id": "prophecy-chaos-keepsake-escape",
+   "name": "Amusing Chaos",
+   "firstSeen": "17-nyx-and-chaos",
+   "todo": "Beat the last boss while you wear the Cosmic Egg.",
+   "reward": "3 Diamonds",
+   "appears": "After six gifts to Chaos and two escapes, when Chaos asks for it."
+  },
+  {
+   "id": "prophecy-poseidon-beat-theseus",
+   "name": "Sea-God's Spite",
+   "firstSeen": "08-raise-the-heat",
+   "todo": "Beat Theseus with Extreme Measures at rank 3 or higher, then meet Poseidon on the next attempt.",
+   "reward": "3 Ambrosia",
+   "appears": "After one escape and three gifts to Poseidon, when he complains about Theseus."
+  },
+  {
+   "id": "prophecy-ares-earn-kills",
+   "name": "War-God's Bloodlust",
+   "firstSeen": "08-raise-the-heat",
+   "todo": "Defeat 10,000 foes over the whole save, then meet Ares.",
+   "reward": "2 Titan Blood",
+   "appears": "After 2,000 defeated foes and three gifts to Ares."
+  },
+  {
+   "id": "prophecy-hermes-beat-charon",
+   "name": "A Friendly Wager",
+   "firstSeen": "20-olympus-2",
+   "todo": "Beat Charon in two of his fights in a row. Take the sack from his shop to start one.",
+   "reward": "5 Titan Blood",
+   "appears": "After three gifts to Hermes, once you have found the fight with Charon."
+  },
+  {
+   "id": "prophecy-athena-upgrades",
+   "name": "Goddess of Wisdom",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Athena's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "From the start.",
+   "list": "Divine Strike, Divine Flourish, Divine Dash, Phalanx Shot, Athena's Aid, Sure Footing, Bronze Skin, Holy Shield, Proud Bearing, Blinding Flash, Brilliant Riposte"
+  },
+  {
+   "id": "prophecy-zeus-upgrades",
+   "name": "God of the Heavens",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Zeus's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Zeus.",
+   "list": "Lightning Strike, Thunder Dash, Electric Shot, Thunder Flourish, Zeus' Aid, Heaven's Vengeance, Clouded Judgment, Billowing Strength, Lightning Reflexes, Storm Lightning, Static Discharge, High Voltage, Double Strike"
+  },
+  {
+   "id": "prophecy-poseidon-upgrades",
+   "name": "God of the Sea",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Poseidon's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Poseidon.",
+   "list": "Tempest Strike, Tempest Flourish, Tidal Dash, Flood Shot, Poseidon's Aid, Hydraulic Might, Ocean's Bounty, Boiling Point, Rip Current, Typhoon's Fury, Breaking Wave, Razor Shoals, Wave Pounding"
+  },
+  {
+   "id": "prophecy-aphrodite-upgrades",
+   "name": "Goddess of Love",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Aphrodite's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Aphrodite.",
+   "list": "Heartbreak Strike, Heartbreak Flourish, Passion Dash, Crush Shot, Aphrodite's Aid, Blown Kiss, Wave of Despair, Dying Lament, Different League, Life Affirmation, Empty Inside, Sweet Surrender, Broken Resolve"
+  },
+  {
+   "id": "prophecy-ares-upgrades",
+   "name": "God of War",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Ares's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Ares.",
+   "list": "Curse of Agony, Curse of Pain, Blade Dash, Slicing Shot, Ares' Aid, Curse of Vengeance, Urge to Kill, Battle Rage, Blood Frenzy, Impending Doom, Dire Misfortune, Black Metal, Engulfing Vortex"
+  },
+  {
+   "id": "prophecy-artemis-upgrades",
+   "name": "Goddess of the Hunt",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Artemis's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Artemis.",
+   "list": "Deadly Strike, Hunter Dash, True Shot, Deadly Flourish, Artemis' Aid, Pressure Points, Support Fire, Hunter's Mark, Clean Kill, Hide Breaker, Hunter Instinct, Exit Wounds"
+  },
+  {
+   "id": "prophecy-dionysus-upgrades",
+   "name": "God of Wine",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Dionysus's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Dionysus.",
+   "list": "Drunken Strike, Drunken Flourish, Drunken Dash, Trippy Shot, Dionysus' Aid, After Party, Positive Outlook, Strong Drink, Peer Pressure, Numbing Sensation, Bad Influence, High Tolerance"
+  },
+  {
+   "id": "prophecy-hermes-upgrades",
+   "name": "God of Swiftness",
+   "firstSeen": "03-megaera",
+   "todo": "Take every boon on Hermes's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Hermes.",
+   "list": "Second Wind, Swift Strike, Swift Flourish, Quick Recovery, Greater Haste, Hyper Sprint, Flurry Cast, Greatest Reflex, Greater Evasion, Quick Favor, Side Hustle, Quick Reload, Rush Delivery"
+  },
+  {
+   "id": "prophecy-demeter-upgrades",
+   "name": "Goddess of Seasons",
+   "firstSeen": "07-first-escape",
+   "todo": "Take every boon on Demeter's list at least once. It takes many attempts, a few boons each time.",
+   "reward": "150 Gemstones",
+   "appears": "After your first gift to Demeter.",
+   "list": "Frost Strike, Mistral Dash, Crystal Beam, Frost Flourish, Demeter's Aid, Snow Burst, Glacial Glare, Frozen Touch, Ravenous Will, Arctic Blast, Killing Freeze"
+  },
+  {
+   "id": "prophecy-legendary-upgrades",
+   "name": "Power Without Equal",
+   "firstSeen": "07-first-escape",
+   "todo": "Take each legendary boon once. Each one needs other boons of the same god first.",
+   "reward": "1,000 Gemstones",
+   "appears": "After your first legendary boon, once all nine gods have been met.",
+   "list": "Splitting Bolt, Second Wave, Divine Protection, Vicious Cycle, Unhealthy Fixation, Fully Loaded, Black Out, Greater Recall, Bad News, Winter Harvest"
+  },
+  {
+   "id": "prophecy-synergy-upgrades",
+   "name": "Divine Pairings",
+   "firstSeen": "05-elysium",
+   "todo": "Take each duo boon once. Each one needs boons from both of its gods.",
+   "reward": "15 Ambrosia",
+   "appears": "After your first duo boon.",
+   "list": "Scintillating Feast, Vengeful Mood, Sea Storm, Lightning Phalanx, Merciful End, Calculated Risk, Deadly Reversal, Hunting Blades, Lightning Rod, Heart Rend, Curse of Longing, Sweet Nectar, Low Tolerance, Exclusive Access, Crystal Clarity, Ice Wine, Blizzard Shot, Cold Fusion, Curse of Drowning, Mirage Shot, Parting Shot, Curse of Nausea, Cold Embrace, Freezing Vortex, Stubborn Roots, Smoldering Air, Unshakable Mettle, Splitting Headache"
+  },
+  {
+   "id": "prophecy-chaos-blessings",
+   "name": "Primordial Boons",
+   "firstSeen": "03-megaera",
+   "todo": "Receive each Chaos blessing once.",
+   "reward": "30 Chthonic Keys",
+   "appears": "After three gifts to Chaos.",
+   "list": "Strike, Shot, Grasp, Soul, Favor, Affluence, Eclipse, Flourish, Lunge, Ambush, Assault, Defiance"
+  },
+  {
+   "id": "prophecy-chaos-curses",
+   "name": "Primordial Banes",
+   "firstSeen": "03-megaera",
+   "todo": "Take each Chaos curse once. Every offer pairs one curse with one blessing.",
+   "reward": "30 Chthonic Keys",
+   "appears": "After two gifts to Chaos.",
+   "list": "Pauper's, Slippery, Maimed, Flayed, Addled, Caustic, Enshrouded, Excruciating, Abyssal, Atrophic, Slothful, Halting, Roiling"
+  },
+  {
+   "id": "prophecy-weapon-unlocks",
+   "name": "Infernal Arms",
+   "firstSeen": "03-megaera",
+   "todo": "Unlock all six weapons in the courtyard with Chthonic Keys.",
+   "reward": "60 Gemstones",
+   "appears": "From the start.",
+   "list": "Stygian Blade, Eternal Spear, Shield of Chaos, Heart-Seeking Bow, Twin Fists, Adamant Rail"
+  },
+  {
+   "id": "prophecy-sword-hammer-upgrades",
+   "name": "The Stygian Blade",
+   "firstSeen": "03-megaera",
+   "todo": "Take every Daedalus Hammer upgrade on the list with the Stygian Blade. Each needs to be taken once.",
+   "reward": "200 Gemstones",
+   "appears": "From the start.",
+   "list": "Flurry Slash, Super Nova, World Splitter, Piercing Wave, Double Nova, Breaching Slash, Double Edge, Cruel Thrust, Shadow Slash, Cursed Slash, Hoarding Slash, Dash Nova"
+  },
+  {
+   "id": "prophecy-arthur-aspect-escape",
+   "name": "The Holy Liege",
+   "firstSeen": "24-hidden-aspects-1",
+   "todo": "Escape once with the Stygian Blade in the Aspect of Arthur.",
+   "reward": "2 Ambrosia",
+   "appears": "After Nyx speaks of this aspect. Guan Yu must be revealed and 5 Titan Blood spent on the sword."
+  },
+  {
+   "id": "prophecy-rama-aspect-escape",
+   "name": "The Preserver's Avatar",
+   "firstSeen": "24-hidden-aspects-1",
+   "todo": "Escape once with the Heart-Seeking Bow in the Aspect of Rama.",
+   "reward": "2 Ambrosia",
+   "appears": "After Artemis speaks of this aspect. Guan Yu must be revealed and 5 Titan Blood spent on the bow."
+  },
+  {
+   "id": "prophecy-beowulf-aspect-escape",
+   "name": "The Dragon's Rival",
+   "firstSeen": "25-hidden-aspects-2",
+   "todo": "Escape once with the Shield of Chaos in the Aspect of Beowulf.",
+   "reward": "2 Ambrosia",
+   "appears": "After Chaos speaks of this aspect. Guan Yu must be revealed and 5 Titan Blood spent on the shield."
+  },
+  {
+   "id": "prophecy-gilgamesh-aspect-escape",
+   "name": "The God-Like King",
+   "firstSeen": "25-hidden-aspects-2",
+   "todo": "Escape once with the Twin Fists in the Aspect of Gilgamesh.",
+   "reward": "2 Ambrosia",
+   "appears": "After Asterius speaks of this aspect. Guan Yu must be revealed and 5 Titan Blood spent on the fists."
+  },
+  {
+   "id": "prophecy-lucifer-aspect-escape",
+   "name": "The Dawn Bringer",
+   "firstSeen": "25-hidden-aspects-2",
+   "todo": "Escape once with the Adamant Rail in the Aspect of Lucifer.",
+   "reward": "2 Ambrosia",
+   "appears": "After Zeus speaks of this aspect. Guan Yu must be revealed and 5 Titan Blood spent on the rail."
+  },
+  {
+   "id": "prophecy-bow-hammer-upgrades",
+   "name": "The Heart-Seeking Bow",
+   "firstSeen": "03-megaera",
+   "todo": "Take every Daedalus Hammer upgrade on the list with the Heart-Seeking Bow. Each needs to be taken once.",
+   "reward": "200 Gemstones",
+   "appears": "Once you own the bow.",
+   "list": "Twin Shot, Sniper Shot, Explosive Shot, Flurry Shot, Piercing Volley, Perfect Shot, Relentless Volley, Triple Shot, Charged Volley, Chain Shot, Point-Blank Shot, Concentrated Volley"
+  },
+  {
+   "id": "prophecy-shield-hammer-upgrades",
+   "name": "The Shield of Chaos",
+   "firstSeen": "03-megaera",
+   "todo": "Take every Daedalus Hammer upgrade on the list with the Shield of Chaos. Each needs to be taken once.",
+   "reward": "200 Gemstones",
+   "appears": "Once you own the shield.",
+   "list": "Dashing Wallop, Charged Shot, Dread Flight, Explosive Return, Breaching Rush, Sudden Rush, Pulverizing Blow, Minotaur Rush, Charged Flight, Empowering Flight, Ferocious Guard, Dashing Flight"
+  },
+  {
+   "id": "prophecy-spear-hammer-upgrades",
+   "name": "The Eternal Spear",
+   "firstSeen": "03-megaera",
+   "todo": "Take every Daedalus Hammer upgrade on the list with the Eternal Spear. Each needs to be taken once.",
+   "reward": "200 Gemstones",
+   "appears": "Once you own the spear.",
+   "list": "Extending Jab, Flurry Jab, Exploding Launcher, Chain Skewer, Breaching Skewer, Vicious Skewer, Massive Spin, Quick Spin, Serrated Point, Charged Skewer, Flaring Spin, Triple Jab"
+  },
+  {
+   "id": "prophecy-guan-yu-aspect-escape",
+   "name": "The Fated Saint of War",
+   "firstSeen": "13-administrative-chamber",
+   "todo": "Escape once with the Eternal Spear in the Aspect of Guan Yu.",
+   "reward": "2 Ambrosia",
+   "appears": "After Achilles speaks of this aspect. You need five aspects unlocked and must have met the last boss."
+  },
+  {
+   "id": "prophecy-fist-hammer-upgrades",
+   "name": "The Twin Fists",
+   "firstSeen": "03-megaera",
+   "todo": "Take every Daedalus Hammer upgrade on the list with the Twin Fists. Each needs to be taken once.",
+   "reward": "200 Gemstones",
+   "appears": "Once you own the fists.",
+   "list": "Long Knuckle, Rolling Knuckle, Concentrated Knuckle, Breaching Cross, Explosive Upper, Rush Kick, Flying Cutter, Draining Cutter, Quake Cutter, Kinetic Launcher, Colossus Knuckle, Heavy Knuckle"
+  },
+  {
+   "id": "prophecy-gun-hammer-upgrades",
+   "name": "The Adamant Rail",
+   "firstSeen": "03-megaera",
+   "todo": "Take every Daedalus Hammer upgrade on the list with the Adamant Rail. Each needs to be taken once.",
+   "reward": "200 Gemstones",
+   "appears": "Once you own the rail.",
+   "list": "Targeting System, Flurry Fire, Spread Fire, Rocket Bomb, Triple Bomb, Piercing Fire, Explosive Fire, Delta Chamber, Hazard Bomb, Cluster Bomb, Ricochet Fire, Seeking Fire"
+  },
+  {
+   "id": "prophecy-weapon-clears",
+   "name": "Master of Arms",
+   "firstSeen": "07-first-escape",
+   "todo": "Escape once with each of the six weapons. Any aspect counts.",
+   "reward": "10 Titan Blood",
+   "appears": "After your first escape, once you own all six weapons.",
+   "list": "Stygian Blade, Eternal Spear, Shield of Chaos, Heart-Seeking Bow, Twin Fists, Adamant Rail"
+  },
+  {
+   "id": "prophecy-weapon-aspects",
+   "name": "A Violent Past",
+   "firstSeen": "06-styx",
+   "todo": "Unlock these 12 aspects with Titan Blood and use each one. Rank 1 is enough.",
+   "reward": "6 Diamonds",
+   "appears": "After four aspects are unlocked.",
+   "list": "Aspect of Nemesis, Aspect of Poseidon, Aspect of Hera, Aspect of Chiron, Aspect of Achilles, Aspect of Hades, Aspect of Zeus, Aspect of Chaos, Aspect of Talos, Aspect of Demeter, Aspect of Hestia, Aspect of Eris"
+  },
+  {
+   "id": "prophecy-pact-upgrades",
+   "name": "Harsh Conditions",
+   "firstSeen": "03-megaera",
+   "todo": "Escape with each of these Pact conditions active at least once. Several can count in the same escape.",
+   "reward": "15 Titan Blood",
+   "appears": "Once the Pact of Punishment is open.",
+   "list": "Hard Labor, Lasting Consequences, Convenience Fee, Jury Summons, Extreme Measures, Calisthenics Program, Benefits Package, Middle Management, Underworld Customs, Forced Overtime, Heightened Security, Routine Inspection, Damage Control, Approval Process, Tight Deadline"
+  },
+  {
+   "id": "prophecy-elite-attribute-kills",
+   "name": "Slashed Benefits",
+   "firstSeen": "08-raise-the-heat",
+   "todo": "Defeat an armoured foe with each Benefits Package perk. Kills count at once, even if you lose the attempt later.",
+   "reward": "450 Gemstones",
+   "appears": "After an escape at 1 Heat or more.",
+   "list": "Linker, Shifter, Savior, Cloner, Slugger, Speeder, Bruiser, Seeker, Burner, Popper, Puller"
+  },
+  {
+   "id": "prophecy-mini-boss-kills",
+   "name": "Wanton Ransacking",
+   "firstSeen": "06-styx",
+   "todo": "Defeat each of these wardens and armoured foes once.",
+   "reward": "3 Titan Blood",
+   "appears": "After you first reach the Temple of Styx.",
+   "list": "Dire Inferno-Bomber, Dire Skull-Crusher, Dire Soul Catcher, Dire Snakestone, Doomstone, Megagorgon, Dire Gigantic Vermin, Dire Satyr Cultist, Dire Voidstone, Dire Spreader, Dire Bother, Wretched Sneak"
+  },
+  {
+   "id": "prophecy-cosmetics-small",
+   "name": "A Simple Job",
+   "firstSeen": "03-megaera",
+   "todo": "Buy 29 jobs from the House Contractor. The in-game counter starts at 1 and ends at 30.",
+   "reward": "4 Diamonds",
+   "appears": "After 12 jobs bought."
+  },
+  {
+   "id": "prophecy-codex-small",
+   "name": "Chthonic Knowledge",
+   "firstSeen": "03-megaera",
+   "todo": "Open 70 Codex entries. The first page of an entry is enough.",
+   "reward": "40 Gemstones",
+   "appears": "When Achilles gives you the Codex, after two attempts."
+  },
+  {
+   "id": "prophecy-well-shop-items",
+   "name": "Customer Loyalty",
+   "firstSeen": "03-megaera",
+   "todo": "Buy each item from a Well of Charon once.",
+   "reward": "150 Gemstones",
+   "appears": "After you have bought HydraLite, Cyclops Jerky, Chimaera Jerky, Stygian Shard, Prometheus Stone and Yarn of Ariadne.",
+   "list": "HydraLite, Eye of Lamia, Cyclops Jerky, Prometheus Stone, Braid of Atlas, Ignited Ichor, Yarn of Ariadne, Touch of Styx, Nail of Talos, Eris Bangle, Nemesis Crest, Chimaera Jerky, Stygian Shard, Aether Net, Light of Ixion, Trove Tracker, Skeletal Lure, Flame Wheels Release, Price of Midas, Centaur Soul, Gaea's Treasure, Life Essence, Night Spindle, Kiss of Styx, Tinge of Erebus, Fateful Twist"
+  },
+  {
+   "id": "prophecy-mirror-upgrades",
+   "name": "Dark Reflections",
+   "firstSeen": "11-mirror-swap",
+   "todo": "Escape with each of the 24 Mirror talents active, on both sides of the Mirror. Two escapes are enough: one per side.",
+   "reward": "8 Titan Blood",
+   "appears": "After one escape, with every Mirror row open and the other side unlocked.",
+   "list": "Shadow Presence, Fiery Presence, Chthonic Vitality, Dark Regeneration, Death Defiance, Stubborn Defiance, Greater Reflex, Ruthless Reflex, Boiling Blood, Abyssal Blood, Infernal Soul, Stygian Soul, Deep Pockets, Golden Touch, Thick Skin, High Confidence, Privileged Status, Family Favorite, Olympian Favor, Gods' Legacy, Gods' Pride, Dark Foresight, Fated Authority, Fated Persuasion"
+  },
+  {
+   "id": "prophecy-keepsakes-quest",
+   "name": "Close at Heart",
+   "firstSeen": "05-elysium",
+   "todo": "Collect 23 keepsakes and equip each one at least once.",
+   "reward": "2 Ambrosia",
+   "appears": "After first gifts to Zeus, Athena, Achilles, Cerberus, Nyx, Skelly, Dusa and Hypnos.",
+   "list": "Old Spiked Collar, Myrmidon Bracer, Black Shawl, Chthonic Coin Purse, Harpy Feather Duster, Lucky Tooth, Bone Hourglass, Shattered Shackle, Broken Spearpoint, Distant Memory, Evergreen Acorn, Pierced Butterfly, Skull Earring, Owl Pendant, Eternal Rose, Adamant Arrowhead, Thunder Signet, Conch Shell, Blood-filled Vial, Overflowing Cup, Frostbitten Horn, Lambent Plume, Cosmic Egg"
+  },
+  {
+   "id": "prophecy-poseidon-fish",
+   "name": "Denizens of the Deep",
+   "firstSeen": "06-styx",
+   "todo": "Catch 25 fish in total, with one of the rarest kind among them. Then meet Poseidon.",
+   "reward": "250 Gemstones",
+   "appears": "After three fish and a talk with Poseidon."
+  },
+  {
+   "id": "prophecy-music-lessons",
+   "name": "The Gift of Song",
+   "firstSeen": "05-elysium",
+   "todo": "Buy the \"Lyre, Splendid\" job and practise in your bedchamber. The last talk with Orpheus comes after 210 tries.",
+   "reward": "2 Ambrosia",
+   "appears": "Once Orpheus sings again and talks about teaching you."
+  },
+  {
+   "id": "prophecy-first-skelly-statue",
+   "name": "The Useless Trinket",
+   "firstSeen": "08-raise-the-heat",
+   "todo": "Escape with 8 Heat, then talk to Skelly.",
+   "reward": "5 Diamonds",
+   "appears": "After about five escapes, when Skelly's statues appear in the courtyard."
+  }
+ ]
+}

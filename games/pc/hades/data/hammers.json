@@ -1,0 +1,923 @@
+{
+  "id": "hammers",
+  "entries": [
+    {
+      "id": "flurry-slash",
+      "name": "Flurry Slash",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Hold Attack for a stream of quick cuts, 25 damage each, in place of the three-hit combo.",
+      "blocks": "[World Splitter](db:hammers/world-splitter), [Cruel Thrust](db:hammers/cruel-thrust), :spoiler[Aspect of Arthur]",
+      "advice": "For boons that gain from many hits: Zeus, Dionysus.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Hold Attack for a stream of quick cuts, 25 damage each. Every hit in a row adds 5. A gap of 0.8 s ends the chain.",
+          "advice": "Stay on one target. Good with Cursed Slash."
+        }
+      }
+    },
+    {
+      "id": "super-nova",
+      "name": "Super Nova",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Special: +20% damage and a circle 20% wider.",
+      "advice": "Only if the Special is your main damage.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Special: +50% damage and a circle 50% wider.",
+          "advice": "Good with Double Nova."
+        }
+      }
+    },
+    {
+      "id": "world-splitter",
+      "name": "World Splitter",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Every Attack is one heavy overhead blow for 90.",
+      "blocks": "[Flurry Slash](db:hammers/flurry-slash), [Cruel Thrust](db:hammers/cruel-thrust), :spoiler[Aspect of Arthur]",
+      "advice": "Risky: big hits, but you stand still for each one."
+    },
+    {
+      "id": "piercing-wave",
+      "name": "Piercing Wave",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Attacks also send out a wave that goes through foes for 30.",
+      "advice": "Gives the sword some reach."
+    },
+    {
+      "id": "double-nova",
+      "name": "Double Nova",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Special lands two hits. It stops shoving foes away.",
+      "advice": "Two hits also apply Special boons twice.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Special lands two hits, 0.1 s apart. It stops shoving foes away."
+        }
+      }
+    },
+    {
+      "id": "breaching-slash",
+      "name": "Breaching Slash",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Attack: +300% damage to armour.",
+      "advice": "Second choice after Double Edge. Armoured foes are the slowest part of late rooms."
+    },
+    {
+      "id": "double-edge",
+      "name": "Double Edge",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Dash-strike lands two hits, each +20% damage.",
+      "advice": "The best sword hammer, except on :spoiler[Arthur]."
+    },
+    {
+      "id": "cruel-thrust",
+      "name": "Cruel Thrust",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "The Thrust, third hit of the combo: +200% damage and +40% critical chance.",
+      "blocks": "[Flurry Slash](db:hammers/flurry-slash), [World Splitter](db:hammers/world-splitter), :spoiler[Aspect of Arthur]",
+      "advice": "Only if you finish your combos. It does nothing for dash-strikes."
+    },
+    {
+      "id": "shadow-slash",
+      "name": "Shadow Slash",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Attack: +200% damage from behind.",
+      "advice": "It does nothing for dash-strikes. Strong with the full combo.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Attack and dash-strike: +200% damage from behind.",
+          "advice": "A top pick. Dash through foes and strike their backs."
+        }
+      }
+    },
+    {
+      "id": "cursed-slash",
+      "name": "Cursed Slash",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Each Attack hit heals 2, but your maximum health drops by 60%.",
+      "advice": "Works with Flurry Slash. Otherwise one mistake can kill you.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Each Attack or dash-strike hit heals 2, but your maximum health drops by 60%.",
+          "advice": "Works with Flurry Slash or Double Edge."
+        }
+      }
+    },
+    {
+      "id": "hoarding-slash",
+      "name": "Hoarding Slash",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Attack gains damage equal to 5% of the obols you carry.",
+      "advice": "Weak: 200 obols give only 10 damage.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Attack gains damage equal to 15% of the obols you carry.",
+          "advice": "Good if you save: 300 obols give 45 damage."
+        }
+      }
+    },
+    {
+      "id": "dash-nova",
+      "name": "Dash Nova",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Special carries you forward. You are then Sturdy for 1 s: 30% less damage and no interruptions.",
+      "advice": "More for moving than for damage."
+    },
+    {
+      "id": "twin-shot",
+      "name": "Twin Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attack looses two arrows next to each other. They fly about a third less far.",
+      "blocks": "[Triple Shot](db:hammers/triple-shot), [Sniper Shot](db:hammers/sniper-shot)",
+      "advice": "One of the best. Up close both arrows hit the same foe."
+    },
+    {
+      "id": "sniper-shot",
+      "name": "Sniper Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attack: +200% damage to foes far away.",
+      "blocks": "[Twin Shot](db:hammers/twin-shot), [Point-Blank Shot](db:hammers/point-blank-shot)",
+      "advice": "Rooms are often too small for it."
+    },
+    {
+      "id": "explosive-shot",
+      "name": "Explosive Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attack bursts in an area with +300% damage, but takes twice as long to draw.",
+      "blocks": "[Flurry Shot](db:hammers/flurry-shot), [Chain Shot](db:hammers/chain-shot)",
+      "advice": "Better with Swift Strike."
+    },
+    {
+      "id": "flurry-shot",
+      "name": "Flurry Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Hold Attack for rapid arrows. Power Shots are gone.",
+      "blocks": "[Perfect Shot](db:hammers/perfect-shot), [Explosive Shot](db:hammers/explosive-shot), :spoiler[Aspect of Rama]",
+      "advice": "Easy to play, great with Zeus or Dionysus on Attack."
+    },
+    {
+      "id": "piercing-volley",
+      "name": "Piercing Volley",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Special goes through foes, +400% damage to armour.",
+      "blocks": ":spoiler[Aspect of Rama]",
+      "advice": "Good if the Special is your main damage."
+    },
+    {
+      "id": "perfect-shot",
+      "name": "Perfect Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "A longer moment to time the Power Shot, and +150% damage when you do.",
+      "blocks": "[Flurry Shot](db:hammers/flurry-shot)",
+      "advice": "Great once you hit the timing."
+    },
+    {
+      "id": "relentless-volley",
+      "name": "Relentless Volley",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Special looses 4 more arrows.",
+      "blocks": "[Charged Volley](db:hammers/charged-volley)",
+      "advice": "First choice for the Aspect of Chiron."
+    },
+    {
+      "id": "triple-shot",
+      "name": "Triple Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attack looses three arrows in a fan.",
+      "blocks": "[Twin Shot](db:hammers/twin-shot)",
+      "advice": "Best close up, where all three can hit."
+    },
+    {
+      "id": "charged-volley",
+      "name": "Charged Volley",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Hold Special to charge it, up to +250% damage. It reaches less far uncharged.",
+      "blocks": "[Relentless Volley](db:hammers/relentless-volley), Aspect of Chiron, :spoiler[Aspect of Rama]",
+      "advice": "For heavy Special boons such as Aphrodite."
+    },
+    {
+      "id": "chain-shot",
+      "name": "Chain Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attack jumps on to a total of 3 foes, +15% damage with each jump.",
+      "blocks": "[Explosive Shot](db:hammers/explosive-shot)",
+      "advice": "Weak: your arrows already go through groups."
+    },
+    {
+      "id": "point-blank-shot",
+      "name": "Point-Blank Shot",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attack: +150% damage to foes close to you.",
+      "blocks": "[Sniper Shot](db:hammers/sniper-shot)",
+      "advice": "Good with dash-strikes, Twin Shot or Triple Shot."
+    },
+    {
+      "id": "concentrated-volley",
+      "name": "Concentrated Volley",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Special: each arrow in a row on the same foe adds 3 damage.",
+      "blocks": ":spoiler[Aspect of Rama]",
+      "advice": "Excellent on the Aspect of Chiron with Relentless Volley."
+    },
+    {
+      "id": "dashing-wallop",
+      "name": "Dashing Wallop",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Dash-strike: +50% damage and a wider hit."
+    },
+    {
+      "id": "charged-shot",
+      "name": "Charged Shot",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Bull Rush no longer moves you. It fires a shot that goes through foes for 80. You lose the safety of the rush.",
+      "advice": "Strong and safe at a distance. Full damage at any charge."
+    },
+    {
+      "id": "dread-flight",
+      "name": "Dread Flight",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "The thrown shield bounces to 4 more foes.",
+      "blocks": "Aspect of Zeus",
+      "advice": "Weak against bosses."
+    },
+    {
+      "id": "explosive-return",
+      "name": "Explosive Return",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Catching the shield sets off a blast around you for 50.",
+      "advice": "Best on the Aspects of Chaos and Zeus."
+    },
+    {
+      "id": "breaching-rush",
+      "name": "Breaching Rush",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Bull Rush: +400% damage to armour.",
+      "advice": "Good if you rush a lot."
+    },
+    {
+      "id": "sudden-rush",
+      "name": "Sudden Rush",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Bull Rush charges in half the time.",
+      "advice": "Always useful. The rush is also your shelter."
+    },
+    {
+      "id": "pulverizing-blow",
+      "name": "Pulverizing Blow",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Attack lands two hits. It stops shoving foes away.",
+      "advice": "One of the best: it also doubles added damage from boons."
+    },
+    {
+      "id": "minotaur-rush",
+      "name": "Minotaur Rush",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Let go of the Bull Rush at the flash for +500% damage.",
+      "advice": "Needs timing. Practise on Skelly."
+    },
+    {
+      "id": "charged-flight",
+      "name": "Charged Flight",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Hold Special to charge the throw, up to +200% damage.",
+      "blocks": "Aspect of Chaos, Aspect of Zeus, [Dashing Flight](db:hammers/dashing-flight)"
+    },
+    {
+      "id": "empowering-flight",
+      "name": "Empowering Flight",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "After a throw hits, your next 2 Attacks get +80% damage. Use them within 3 s.",
+      "advice": "Throw, then punch twice, and repeat."
+    },
+    {
+      "id": "ferocious-guard",
+      "name": "Ferocious Guard",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Blocking a hit gives +20% damage and move speed for 10 s.",
+      "advice": "Easy to keep running if you block at all."
+    },
+    {
+      "id": "dashing-flight",
+      "name": "Dashing Flight",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Throw during a Dash: the shield flies faster, +200% damage.",
+      "blocks": "[Charged Flight](db:hammers/charged-flight), Aspect of Zeus",
+      "advice": "Good for a Special build."
+    },
+    {
+      "id": "extending-jab",
+      "name": "Extending Jab",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Attack reaches 40% farther, with +40% damage near the tip.",
+      "advice": "Lets you stay out of reach."
+    },
+    {
+      "id": "flurry-jab",
+      "name": "Flurry Jab",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Hold Attack for rapid jabs. The Spin Attack is gone.",
+      "blocks": "[Massive Spin](db:hammers/massive-spin), [Quick Spin](db:hammers/quick-spin), Aspect of Hades, [Flaring Spin](db:hammers/flaring-spin), :spoiler[Aspect of Guan Yu]",
+      "advice": "One of the best. Hold Attack and tap Dash."
+    },
+    {
+      "id": "exploding-launcher",
+      "name": "Exploding Launcher",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Special no longer throws the spear. It fires a blast for 50 in an area.",
+      "blocks": "[Vicious Skewer](db:hammers/vicious-skewer), [Chain Skewer](db:hammers/chain-skewer), Aspect of Achilles, :spoiler[Aspect of Guan Yu]",
+      "advice": "The best one on the plain spear. Put your boons on the Special."
+    },
+    {
+      "id": "chain-skewer",
+      "name": "Chain Skewer",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "The thrown spear jumps between up to 7 foes, +30% damage with each jump.",
+      "blocks": "[Exploding Launcher](db:hammers/exploding-launcher), Aspect of Achilles, :spoiler[Aspect of Guan Yu]",
+      "advice": "Good in crowds."
+    },
+    {
+      "id": "breaching-skewer",
+      "name": "Breaching Skewer",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Special: +400% damage to armour."
+    },
+    {
+      "id": "vicious-skewer",
+      "name": "Vicious Skewer",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Special: +50% damage. The spear coming back has a 50% critical chance.",
+      "blocks": "[Exploding Launcher](db:hammers/exploding-launcher), :spoiler[Aspect of Guan Yu]",
+      "advice": "Throw past the foe so that the way back hits too."
+    },
+    {
+      "id": "massive-spin",
+      "name": "Massive Spin",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Spin Attack: +125% damage, 30% wider.",
+      "blocks": "[Flurry Jab](db:hammers/flurry-jab)",
+      "advice": "For builds around the spin."
+    },
+    {
+      "id": "quick-spin",
+      "name": "Quick Spin",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Spin Attack charges and ends much faster.",
+      "blocks": "[Flurry Jab](db:hammers/flurry-jab)",
+      "advice": "The best one for the Aspect of Hades."
+    },
+    {
+      "id": "serrated-point",
+      "name": "Serrated Point",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Dash-strike lands 3 hits, but every Dash is 25% shorter.",
+      "advice": "Strong. Mind the shorter Dash when you dodge."
+    },
+    {
+      "id": "charged-skewer",
+      "name": "Charged Skewer",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Hold Special to charge the throw, up to +200% damage. It reaches less far uncharged.",
+      "blocks": "Aspect of Achilles",
+      "advice": ":spoiler[The prize for the Aspect of Guan Yu.]"
+    },
+    {
+      "id": "flaring-spin",
+      "name": "Flaring Spin",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "While you charge the spin you hit everything around you for 40, and you are Sturdy: 30% less damage and no interruptions.",
+      "blocks": "[Flurry Jab](db:hammers/flurry-jab)",
+      "advice": "Charge in the middle of a group."
+    },
+    {
+      "id": "triple-jab",
+      "name": "Triple Jab",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Attack lands three jabs side by side.",
+      "advice": "Close up all three hit. Great with added damage."
+    },
+    {
+      "id": "targeting-system",
+      "name": "Targeting System",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "The foe your Special aims at is 30% slower and takes +30% damage.",
+      "advice": "One of the best on any rail. Also good against bosses."
+    },
+    {
+      "id": "flurry-fire",
+      "name": "Flurry Fire",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Attack fires faster and straighter, with 6 more ammo.",
+      "blocks": "[Delta Chamber](db:hammers/delta-chamber), [Spread Fire](db:hammers/spread-fire), :spoiler[Aspect of Lucifer]",
+      "advice": "For fast-hit boons: Zeus, Dionysus."
+    },
+    {
+      "id": "spread-fire",
+      "name": "Spread Fire",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Attack fires short, wide bursts for 40. You hold 6 fewer shots.",
+      "blocks": "[Delta Chamber](db:hammers/delta-chamber), [Flurry Fire](db:hammers/flurry-fire), [Ricochet Fire](db:hammers/ricochet-fire), [Seeking Fire](db:hammers/seeking-fire), :spoiler[Aspect of Lucifer]",
+      "advice": "Strong at close range. Put a percentage boon on Attack."
+    },
+    {
+      "id": "rocket-bomb",
+      "name": "Rocket Bomb",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Special fires a rocket for 80 straight ahead.",
+      "blocks": "[Hazard Bomb](db:hammers/hazard-bomb), :spoiler[Aspect of Lucifer]",
+      "advice": "Easier to aim. Superb with Cluster Bomb."
+    },
+    {
+      "id": "triple-bomb",
+      "name": "Triple Bomb",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "3 Specials in a row before you have to wait.",
+      "blocks": "[Cluster Bomb](db:hammers/cluster-bomb), [Hazard Bomb](db:hammers/hazard-bomb)",
+      "advice": "One of the best. Doubles as a boss killer.",
+      "variants": {
+        "mod:pony-balance": {
+          "advice": "One of the best. With Rocket Bomb the rockets follow each other every 0.25 s."
+        }
+      }
+    },
+    {
+      "id": "piercing-fire",
+      "name": "Piercing Fire",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Attack goes through foes, +50% damage to armour.",
+      "blocks": "[Explosive Fire](db:hammers/explosive-fire), [Seeking Fire](db:hammers/seeking-fire)"
+    },
+    {
+      "id": "delta-chamber",
+      "name": "Delta Chamber",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Attack fires bursts of three. You never reload.",
+      "blocks": "[Spread Fire](db:hammers/spread-fire), [Flurry Fire](db:hammers/flurry-fire), :spoiler[Aspect of Lucifer]",
+      "advice": "Comfortable and strong. Use single presses."
+    },
+    {
+      "id": "cluster-bomb",
+      "name": "Cluster Bomb",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Special scatters 5 bombs, each with 30% less damage.",
+      "blocks": "[Triple Bomb](db:hammers/triple-bomb), [Hazard Bomb](db:hammers/hazard-bomb), :spoiler[Aspect of Lucifer]",
+      "advice": "One of the best. Up close several bombs hit one foe."
+    },
+    {
+      "id": "hazard-bomb",
+      "name": "Hazard Bomb",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Special: +300% damage in a much larger area. The blast can hurt you.",
+      "blocks": "[Triple Bomb](db:hammers/triple-bomb), [Cluster Bomb](db:hammers/cluster-bomb), [Rocket Bomb](db:hammers/rocket-bomb), :spoiler[Aspect of Lucifer]",
+      "advice": "Huge damage. Dash through your own blast."
+    },
+    {
+      "id": "explosive-fire",
+      "name": "Explosive Fire",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Each shot bursts in a small area and slows foes for a moment.",
+      "blocks": "[Piercing Fire](db:hammers/piercing-fire), [Ricochet Fire](db:hammers/ricochet-fire), :spoiler[Aspect of Lucifer]"
+    },
+    {
+      "id": "ricochet-fire",
+      "name": "Ricochet Fire",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Each shot jumps on to 1 more foe.",
+      "blocks": "[Spread Fire](db:hammers/spread-fire), [Seeking Fire](db:hammers/seeking-fire), [Explosive Fire](db:hammers/explosive-fire), :spoiler[Aspect of Lucifer]",
+      "advice": "Good in rooms, useless against a lone boss."
+    },
+    {
+      "id": "seeking-fire",
+      "name": "Seeking Fire",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Shots steer to the nearest foe, +10% damage and 15% more range.",
+      "blocks": "[Piercing Fire](db:hammers/piercing-fire), [Ricochet Fire](db:hammers/ricochet-fire), [Spread Fire](db:hammers/spread-fire), :spoiler[Aspect of Lucifer]",
+      "advice": "You can look at your dodging instead. Weak on the Aspect of Hestia."
+    },
+    {
+      "id": "long-knuckle",
+      "name": "Long Knuckle",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Attack reaches farther, +10% damage.",
+      "blocks": ":spoiler[Aspect of Gilgamesh]",
+      "advice": "Very good: with Tidal Dash foes no longer slide out of reach."
+    },
+    {
+      "id": "breaching-cross",
+      "name": "Breaching Cross",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Dash-strike goes through foes, +900% damage to armour.",
+      "advice": "First choice. Armour melts."
+    },
+    {
+      "id": "rush-kick",
+      "name": "Rush Kick",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Special carries you into the foe with a kick, two hits of 40.",
+      "blocks": "Aspect of Talos, [Flying Cutter](db:hammers/flying-cutter), [Kinetic Launcher](db:hammers/kinetic-launcher)",
+      "advice": "Closes the gap to ranged foes."
+    },
+    {
+      "id": "explosive-upper",
+      "name": "Explosive Upper",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "The Special out of a Dash bursts in an area, +100% damage.",
+      "blocks": "[Kinetic Launcher](db:hammers/kinetic-launcher)",
+      "advice": "For builds around the Special."
+    },
+    {
+      "id": "flying-cutter",
+      "name": "Flying Cutter",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Hold Special to charge it: more reach, up to +100% damage.",
+      "blocks": "[Rush Kick](db:hammers/rush-kick), Aspect of Talos, [Kinetic Launcher](db:hammers/kinetic-launcher)"
+    },
+    {
+      "id": "draining-cutter",
+      "name": "Draining Cutter",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Kills with your Special heal 2% of your maximum health.",
+      "advice": "Adds up over an attempt. Finish weak foes with it."
+    },
+    {
+      "id": "quake-cutter",
+      "name": "Quake Cutter",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Coming down from your Special shakes the ground around you for 90.",
+      "blocks": "Aspect of Demeter, [Kinetic Launcher](db:hammers/kinetic-launcher)",
+      "advice": "Strong for Special builds."
+    },
+    {
+      "id": "rolling-knuckle",
+      "name": "Rolling Knuckle",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Dash-strike: +60% damage. The same strike also joins the end of your combo.",
+      "blocks": "[Heavy Knuckle](db:hammers/heavy-knuckle), :spoiler[Aspect of Gilgamesh]",
+      "advice": "Good on most fists builds."
+    },
+    {
+      "id": "concentrated-knuckle",
+      "name": "Concentrated Knuckle",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Attack: each hit in a row on the same foe adds 5 damage.",
+      "advice": "Good against bosses you can stay on."
+    },
+    {
+      "id": "kinetic-launcher",
+      "name": "Kinetic Launcher",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Special becomes a shot you charge, 50 damage. Let go at the flash for +50%.",
+      "blocks": "[Rush Kick](db:hammers/rush-kick), [Flying Cutter](db:hammers/flying-cutter), Aspect of Talos, [Explosive Upper](db:hammers/explosive-upper), [Quake Cutter](db:hammers/quake-cutter), :spoiler[Aspect of Gilgamesh]",
+      "advice": "Turns the fists into a ranged weapon. Put a strong boon on the Special."
+    },
+    {
+      "id": "colossus-knuckle",
+      "name": "Colossus Knuckle",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "You are Sturdy during Attack and Special: 30% less damage and no interruptions.",
+      "advice": "A safe choice for beginners."
+    },
+    {
+      "id": "heavy-knuckle",
+      "name": "Heavy Knuckle",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Attack becomes three slow blows for 40 each.",
+      "blocks": "[Rolling Knuckle](db:hammers/rolling-knuckle), :spoiler[Aspect of Gilgamesh]",
+      "advice": "Avoid it, except on the Aspect of Talos."
+    },
+    {
+      "id": "winged-serpent",
+      "name": "Winged Serpent",
+      "firstSeen": "13-administrative-chamber",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "The travelling Spin Attack lasts 80% longer.",
+      "needs": "Aspect of Guan Yu",
+      "advice": "More healing from each spin."
+    },
+    {
+      "id": "greater-consecration",
+      "name": "Greater Consecration",
+      "firstSeen": "24-hidden-aspects-1",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "The circle from your Special is 45% wider and slows foes 10% more.",
+      "needs": "Aspect of Arthur"
+    },
+    {
+      "id": "repulse-shot",
+      "name": "Repulse Shot",
+      "firstSeen": "24-hidden-aspects-1",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attacks also shove away foes around you. It deals no damage.",
+      "needs": "Aspect of Rama",
+      "advice": "Weak."
+    },
+    {
+      "id": "unyielding-defense",
+      "name": "Unyielding Defense",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Casting makes you Sturdy for 3 s: 30% less damage and no interruptions.",
+      "needs": "Aspect of Beowulf"
+    },
+    {
+      "id": "rending-claws",
+      "name": "Rending Claws",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Foes with Maim take 25% more damage and are 30% slower.",
+      "needs": "Aspect of Gilgamesh",
+      "advice": "Good if you keep Maim up all the time."
+    },
+    {
+      "id": "greater-inferno",
+      "name": "Greater Inferno",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Hellfire burns foes near it in a circle 50% wider, for 250% damage.",
+      "needs": "Aspect of Lucifer",
+      "advice": "For builds that leave Hellfires on the floor."
+    },
+    {
+      "id": "concentrated-beam",
+      "name": "Concentrated Beam",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "The beam builds up its damage on a foe twice as fast.",
+      "blocks": "[Eternal Chamber](db:hammers/eternal-chamber)",
+      "needs": "Aspect of Lucifer",
+      "advice": "The best one for a beam build."
+    },
+    {
+      "id": "flash-fire",
+      "name": "Flash Fire",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "The beam starts 50% sooner and reaches 15% farther.",
+      "needs": "Aspect of Lucifer"
+    },
+    {
+      "id": "triple-beam",
+      "name": "Triple Beam",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Attack fires 3 beams in a fan.",
+      "needs": "Aspect of Lucifer",
+      "advice": "Close up, all of them hit a large foe."
+    },
+    {
+      "id": "eternal-chamber",
+      "name": "Eternal Chamber",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "The beam never runs dry, but its damage no longer builds up.",
+      "blocks": "[Concentrated Beam](db:hammers/concentrated-beam)",
+      "needs": "Aspect of Lucifer",
+      "advice": "For boons that gain from many hits."
+    }
+  ]
+}

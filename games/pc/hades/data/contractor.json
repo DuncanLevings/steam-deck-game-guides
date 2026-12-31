@@ -1,0 +1,1535 @@
+{
+ "id": "contractor",
+ "entries": [
+  {
+   "id": "heros-sacrifice",
+   "name": "Hero's Sacrifice",
+   "firstSeen": "16-achilles-and-patroclus",
+   "area": "Work orders",
+   "cost": "5 Diamonds",
+   "opens": "After reading the contract in the office.",
+   "use": "Changes the contract of Achilles."
+  },
+  {
+   "id": "fountain-chamber-asphodel",
+   "name": "Fountain Chamber, Asphodel",
+   "firstSeen": "04-asphodel",
+   "area": "Work orders",
+   "cost": "20 Gemstones",
+   "opens": "After reaching Asphodel and buying \"Fountain Chamber, Tartarus\" and \"Keepsake Collection, Regional\".",
+   "use": "Adds a chamber with a healing fountain to Asphodel."
+  },
+  {
+   "id": "vanquishers-keep",
+   "name": "Vanquisher's Keep",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "4 Diamonds",
+   "opens": "After buying \"Contractor's Desk, Deluxe\".",
+   "use": "Bosses drop extra Gemstones: 10 in Tartarus, 20 in Asphodel, 30 in Elysium and 50 from the last boss."
+  },
+  {
+   "id": "urns-of-wealth-lesser",
+   "name": "Urns of Wealth, Lesser",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "30 Gemstones",
+   "opens": "After buying \"Fountain Chamber, Tartarus\".",
+   "use": "Some urns drop 5 obols."
+  },
+  {
+   "id": "urns-of-wealth-greater",
+   "name": "Urns of Wealth, Greater",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "60 Gemstones",
+   "opens": "After buying \"Urns of Wealth, Lesser\".",
+   "use": "Those urns drop 10 obols."
+  },
+  {
+   "id": "urns-of-wealth-superior",
+   "name": "Urns of Wealth, Superior",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "120 Gemstones",
+   "opens": "After buying \"Urns of Wealth, Greater\".",
+   "use": "Those urns drop 15 obols."
+  },
+  {
+   "id": "plunder-lesser",
+   "name": "Plunder, Lesser",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "10 Gemstones",
+   "opens": "From the start.",
+   "use": "Infernal Troves appear in chambers. Open one, beat the foes and take the prize."
+  },
+  {
+   "id": "plunder-greater",
+   "name": "Plunder, Greater",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "150 Gemstones",
+   "opens": "After buying \"Plunder, Lesser\", \"Keepsake Collection, Regional\", \"Fountain Chamber, Tartarus\", \"Fountain Chamber, Asphodel\" and \"Fountain Chamber, Elysium\".",
+   "use": "Better prizes from Infernal Troves."
+  },
+  {
+   "id": "plunder-superior",
+   "name": "Plunder, Superior",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "500 Gemstones",
+   "opens": "After buying \"Plunder, Greater\", \"Keepsake Collection, Regional\", \"Fountain Chamber, Tartarus\", \"Fountain Chamber, Asphodel\", \"Fountain Chamber, Elysium\" and \"Contractor's Desk, Deluxe\".",
+   "use": "The best prizes from Infernal Troves."
+  },
+  {
+   "id": "codex-index",
+   "name": "Codex Index",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "50 Gemstones",
+   "opens": "After taking your first duo boon, meeting eight Olympians, getting the Codex and buying \"Fated List of Minor Prophecies\".",
+   "use": "Adds boon lists to the Codex."
+  },
+  {
+   "id": "rug-guardpost",
+   "name": "Rug, Guardpost",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "145 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and the third gift to Achilles.",
+   "use": "Decoration"
+  },
+  {
+   "id": "aquarium-cubical",
+   "name": "Aquarium, Cubical",
+   "firstSeen": "06-styx",
+   "area": "Lounge",
+   "cost": "330 Gemstones",
+   "opens": "After 16 jobs bought and 5 fish caught.",
+   "use": "Decoration"
+  },
+  {
+   "id": "bat-cage-all-seeing",
+   "name": "Bat Cage, All-Seeing",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "3 Diamonds",
+   "opens": "After 16 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "plaything-round",
+   "name": "Plaything, Round",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "60 Gemstones",
+   "opens": "After 6 jobs bought and the third gift to Cerberus.",
+   "use": "Decoration"
+  },
+  {
+   "id": "bedding-quilted",
+   "name": "Bedding, Quilted",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "50 Gemstones",
+   "opens": "After the first gift to Cerberus.",
+   "use": "Decoration"
+  },
+  {
+   "id": "bedding-fancy",
+   "name": "Bedding, Fancy",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "55 Gemstones",
+   "opens": "After the first gift to Cerberus.",
+   "use": "Decoration"
+  },
+  {
+   "id": "plaything-plush",
+   "name": "Plaything, Plush",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "65 Gemstones",
+   "opens": "After 6 jobs bought and the third gift to Cerberus.",
+   "use": "Decoration"
+  },
+  {
+   "id": "treasures-boatmans",
+   "name": "Treasures, Boatman's",
+   "firstSeen": "20-olympus-2",
+   "area": "Great Hall",
+   "cost": "1,410 Gemstones",
+   "opens": "After 36 jobs bought and beating Charon.",
+   "use": "Decoration"
+  },
+  {
+   "id": "service-deep-cleaning",
+   "name": "Service, Deep Cleaning",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "15 Gemstones",
+   "opens": "After 5 attempts.",
+   "use": "Cleans the lounge. Many lounge jobs need it."
+  },
+  {
+   "id": "service-detailing",
+   "name": "Service, Detailing",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "25 Gemstones",
+   "opens": "After 5 attempts.",
+   "use": "Repairs the lounge. Many lounge jobs need it."
+  },
+  {
+   "id": "drapery-azure",
+   "name": "Drapery, Azure",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "15 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "drapery-olive",
+   "name": "Drapery, Olive",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "15 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "drapery-bone",
+   "name": "Drapery, Bone",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "15 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "meats-cured",
+   "name": "Meats, Cured",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "65 Gemstones",
+   "opens": "After 6 jobs bought and 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "lighting-wax-pillar",
+   "name": "Lighting, Wax Pillar",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "25 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "columns-divine",
+   "name": "Columns, Divine",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "800 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "columns-ominous",
+   "name": "Columns, Ominous",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "800 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "columns-jeweled",
+   "name": "Columns, Jeweled",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "800 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "kitchenette-expanded",
+   "name": "Kitchenette, Expanded",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "130 Gemstones",
+   "opens": "After 16 jobs bought and 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "cauldron-fiery",
+   "name": "Cauldron, Fiery",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "220 Gemstones",
+   "opens": "After buying \"Fire Pit, Wood-Burning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "fire-pit-wood-burning",
+   "name": "Fire Pit, Wood-Burning",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "180 Gemstones",
+   "opens": "After 6 jobs bought and 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "cutlery-kitchenette",
+   "name": "Cutlery, Kitchenette",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "70 Gemstones",
+   "opens": "After buying \"Kitchenette, Expanded\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "laurels-cobalt",
+   "name": "Laurels, Cobalt",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "30 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "laurels-deathly",
+   "name": "Laurels, Deathly",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "35 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "seating-red-hide",
+   "name": "Seating, Red Hide",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "35 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-welcome",
+   "name": "Rug, Welcome",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "30 Gemstones",
+   "opens": "After 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "delicacy-ambrosial",
+   "name": "Delicacy, Ambrosial",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "75 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "seating-olive",
+   "name": "Seating, Olive",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "70 Gemstones",
+   "opens": "After 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "oven-kitchenette",
+   "name": "Oven, Kitchenette",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "150 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "prism-sphere-revolving",
+   "name": "Prism-Sphere, Revolving",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "5 Diamonds",
+   "opens": "After 46 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "prism-sphere-revolting",
+   "name": "Prism-Sphere, Revolting",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "5 Diamonds",
+   "opens": "After 5 attempts and buying \"Service, Detailing\", \"Service, Deep Cleaning\" and \"Prism-Sphere, Revolving\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "fireplace-burial",
+   "name": "Fireplace, Burial",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "790 Gemstones",
+   "opens": "After 36 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "shelf-vintage",
+   "name": "Shelf, Vintage",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "1,500 Gemstones",
+   "opens": "After 46 jobs bought and 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "painting-skeletal",
+   "name": "Painting, Skeletal",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "460 Gemstones",
+   "opens": "After 16 jobs bought, 5 attempts, the first gift to Skelly and buying \"Fireplace, Burial\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-earthy-lounge",
+   "name": "Rug, Earthy",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "40 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-elysian-lounge",
+   "name": "Rug, Elysian",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "45 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-chthonic-lounge",
+   "name": "Rug, Chthonic",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "50 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-sanguine-lounge",
+   "name": "Rug, Sanguine",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "55 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "shortcut-great-hall",
+   "name": "Shortcut, Great Hall",
+   "firstSeen": "07-first-escape",
+   "area": "Lounge",
+   "cost": "3 Diamonds",
+   "opens": "After 36 jobs bought, 5 attempts and meeting the last boss.",
+   "use": "A direct way between the lounge and the Great Hall."
+  },
+  {
+   "id": "tables-serpentine",
+   "name": "Tables, Serpentine",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "80 Gemstones",
+   "opens": "After 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "jar-treat-filled",
+   "name": "Jar, Treat-Filled",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "55 Gemstones",
+   "opens": "After 6 jobs bought, 5 attempts, the second gift to Cerberus and buying \"Service, Detailing\" and \"Service, Deep Cleaning\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "bonework-ominous",
+   "name": "Bonework, Ominous",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "75 Gemstones",
+   "opens": "After 16 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "insignia-fated-order",
+   "name": "Insignia, Fated Order",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "950 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "chaise-divine",
+   "name": "Chaise, Divine",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "160 Gemstones",
+   "opens": "After 16 jobs bought and the fourth gift to Hypnos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "fireplace-infernal",
+   "name": "Fireplace, Infernal",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "850 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "fireplace-nocturnal",
+   "name": "Fireplace, Nocturnal",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "1,120 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "petals-scattered",
+   "name": "Petals, Scattered",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "70 Gemstones",
+   "opens": "After 16 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "petals-ever-falling",
+   "name": "Petals, Ever-Falling",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "500 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "petals-shade-strewn",
+   "name": "Petals, Shade-Strewn",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "70 Gemstones",
+   "opens": "After 16 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "tombs-royal",
+   "name": "Tombs, Royal",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "530 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "throne-hell-hound",
+   "name": "Throne, Hell-Hound",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "2,000 Gemstones",
+   "opens": "After 46 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "flames-promethean",
+   "name": "Flames, Promethean",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "95 Gemstones",
+   "opens": "After 6 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "towel-rack-stygian",
+   "name": "Towel Rack, Stygian",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "80 Gemstones",
+   "opens": "After 6 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "court-music-stand",
+   "name": "Court Music Stand",
+   "firstSeen": "04-asphodel",
+   "area": "Work orders",
+   "cost": "1 Diamond",
+   "opens": "After meeting Orpheus in the House, one attempt later and buying \"Pool, Scrying\".",
+   "use": "Lets you choose the music in the House and buy more songs."
+  },
+  {
+   "id": "bust-old-man",
+   "name": "Bust, Old Man",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "800 Gemstones",
+   "opens": "After 16 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "seating-luxurious",
+   "name": "Seating, Luxurious",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "25 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "fountain-west-hall",
+   "name": "Fountain, West Hall",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "3,000 Gemstones",
+   "opens": "After buying \"Columns, Divine\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "mirror-guardpost",
+   "name": "Mirror, Guardpost",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "140 Gemstones",
+   "opens": "After 16 jobs bought, the fourth gift to Achilles and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "landscape-asphodel",
+   "name": "Landscape, Asphodel",
+   "firstSeen": "04-asphodel",
+   "area": "West Hall",
+   "cost": "330 Gemstones",
+   "opens": "After 36 jobs bought and reaching Asphodel.",
+   "use": "Decoration"
+  },
+  {
+   "id": "landscape-elysium",
+   "name": "Landscape, Elysium",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "335 Gemstones",
+   "opens": "After 36 jobs bought and reaching Elysium.",
+   "use": "Decoration"
+  },
+  {
+   "id": "painting-fury-sisters",
+   "name": "Painting, Fury Sisters",
+   "firstSeen": "09-fury-sisters",
+   "area": "West Hall",
+   "cost": "4 Diamonds",
+   "opens": "After 36 jobs bought and meeting all three Furies.",
+   "use": "Decoration"
+  },
+  {
+   "id": "painting-god-of-the-dead",
+   "name": "Painting, God of the Dead",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "5 Diamonds",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "portrait-princess",
+   "name": "Portrait, Princess",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "775 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "painting-night",
+   "name": "Painting, Night",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "1,100 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "landscape-tartarus",
+   "name": "Landscape, Tartarus",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "325 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "portrait-exalted-hero",
+   "name": "Portrait, Exalted Hero",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "750 Gemstones",
+   "opens": "After 36 jobs bought and reaching the champions of Elysium.",
+   "use": "Decoration"
+  },
+  {
+   "id": "portrait-cerberus",
+   "name": "Portrait, Cerberus",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "725 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "painting-prince",
+   "name": "Painting, Prince",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "2 Diamonds",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "pedestals-gilded",
+   "name": "Pedestals, Gilded",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "160 Gemstones",
+   "opens": "After 6 jobs bought and 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "sculpture-bloodless",
+   "name": "Sculpture, Bloodless",
+   "firstSeen": "04-asphodel",
+   "area": "West Hall",
+   "cost": "140 Gemstones",
+   "opens": "After 36 jobs bought and reaching the Bone Hydra.",
+   "use": "Decoration"
+  },
+  {
+   "id": "contraption-intricate",
+   "name": "Contraption, Intricate",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "300 Gemstones",
+   "opens": "After 16 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-earthy-west-hall",
+   "name": "Rug, Earthy",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "80 Gemstones",
+   "opens": "After 6 jobs bought and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-elysian-west-hall",
+   "name": "Rug, Elysian",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "90 Gemstones",
+   "opens": "After 6 jobs bought and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-chthonic-west-hall",
+   "name": "Rug, Chthonic",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "95 Gemstones",
+   "opens": "After 6 jobs bought and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-sanguine-west-hall",
+   "name": "Rug, Sanguine",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "85 Gemstones",
+   "opens": "After 6 jobs bought and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "sundial-imported",
+   "name": "Sundial, Imported",
+   "firstSeen": "07-first-escape",
+   "area": "West Hall",
+   "cost": "590 Gemstones",
+   "opens": "After 36 jobs bought and several talks with Hades, or five gifts to him.",
+   "use": "Decoration"
+  },
+  {
+   "id": "sculpture-heroic",
+   "name": "Sculpture, Heroic",
+   "firstSeen": "03-megaera",
+   "area": "West Hall",
+   "cost": "1,500 Gemstones",
+   "opens": "After 46 jobs bought and buying \"Columns, Divine\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "seating-covered",
+   "name": "Seating, Covered",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "60 Gemstones",
+   "opens": "After 5 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "tiling-skull",
+   "name": "Tiling, Skull",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "85 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "flower-vase-lilac",
+   "name": "Flower Vase, Lilac",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "20 Gemstones",
+   "opens": "After the first gift to Nyx.",
+   "use": "Decoration"
+  },
+  {
+   "id": "flower-vase-rose",
+   "name": "Flower Vase, Rose",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "20 Gemstones",
+   "opens": "After the first gift to Nyx.",
+   "use": "Decoration"
+  },
+  {
+   "id": "fountain-east-wing",
+   "name": "Fountain, East Wing",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "1,500 Gemstones",
+   "opens": "After buying \"Fountain, West Hall\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "mosaic-chthonic",
+   "name": "Mosaic, Chthonic",
+   "firstSeen": "05-elysium",
+   "area": "Great Hall",
+   "cost": "250 Gemstones",
+   "opens": "After 16 jobs bought and sixth gifts to Megaera, Thanatos and Hypnos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "mosaic-minoan",
+   "name": "Mosaic, Minoan",
+   "firstSeen": "05-elysium",
+   "area": "Great Hall",
+   "cost": "325 Gemstones",
+   "opens": "After 16 jobs bought and several talks with Theseus.",
+   "use": "Decoration"
+  },
+  {
+   "id": "trim-ash-gray",
+   "name": "Trim, Ash Gray",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "5 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "trim-chthonic-purple",
+   "name": "Trim, Chthonic Purple",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "10 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "trim-blood-red",
+   "name": "Trim, Blood-Red",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "10 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "spice-rack-kitchenette",
+   "name": "Spice Rack, Kitchenette",
+   "firstSeen": "03-megaera",
+   "area": "Lounge",
+   "cost": "60 Gemstones",
+   "opens": "After buying \"Kitchenette, Expanded\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "flames-deathlike",
+   "name": "Flames, Deathlike",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "260 Gemstones",
+   "opens": "After 46 jobs bought and the eighth gift to Thanatos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "chair-deathlike",
+   "name": "Chair, Deathlike",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "210 Gemstones",
+   "opens": "After 46 jobs bought and the fifth gift to Thanatos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "recliner-deathlike",
+   "name": "Recliner, Deathlike",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "220 Gemstones",
+   "opens": "After 46 jobs bought and the ninth gift to Thanatos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-deathlike",
+   "name": "Rug, Deathlike",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "240 Gemstones",
+   "opens": "After 46 jobs bought and the fifth gift to Thanatos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "table-deathlike",
+   "name": "Table, Deathlike",
+   "firstSeen": "05-elysium",
+   "area": "West Hall",
+   "cost": "250 Gemstones",
+   "opens": "After 46 jobs bought and the tenth gift to Thanatos.",
+   "use": "Decoration"
+  },
+  {
+   "id": "theme-woodland",
+   "name": "Theme, Woodland",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "100 Nectar",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-infinite",
+   "name": "Theme, Infinite",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "25,000 Darkness",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-chthonic",
+   "name": "Theme, Chthonic",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "200 Chthonic Keys",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-deathly",
+   "name": "Theme, Deathly",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "5,000 Gemstones",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-infernal",
+   "name": "Theme, Infernal",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "10 Diamonds",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-lovely",
+   "name": "Theme, Lovely",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "15 Ambrosia",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-sonorous",
+   "name": "Theme, Sonorous",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "10 Ambrosia",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "theme-stygian",
+   "name": "Theme, Stygian",
+   "firstSeen": "36-house-and-music",
+   "area": "Work orders",
+   "cost": "10 Titan Blood",
+   "opens": "After buying \"Darker Thirst\", \"Vanquisher's Keep\", \"Gemstones, Brilliant\", \"Darkness, Pitch-Black\", \"Chthonic Keys, Fated\" and \"Nectar, Vintage\", with 15,000 Darkness gained, 5,000 Gemstones and 30 Titan Blood spent over the save.",
+   "use": "Decoration. Changes the look of the menus."
+  },
+  {
+   "id": "decorative-arms-labrys",
+   "name": "Decorative Arms, Labrys",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "140 Gemstones",
+   "opens": "After 6 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "decorative-arms-xiphos",
+   "name": "Decorative Arms, Xiphos",
+   "firstSeen": "03-megaera",
+   "area": "Great Hall",
+   "cost": "130 Gemstones",
+   "opens": "After 6 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "fountain-chamber-elysium",
+   "name": "Fountain Chamber, Elysium",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "40 Gemstones",
+   "opens": "After reaching Elysium and buying \"Fountain Chamber, Tartarus\" and \"Keepsake Collection, Regional\".",
+   "use": "Adds a chamber with a healing fountain to Elysium."
+  },
+  {
+   "id": "rod-of-fishing",
+   "name": "Rod of Fishing",
+   "firstSeen": "06-styx",
+   "area": "Work orders",
+   "cost": "1 Diamond",
+   "opens": "After 4 attempts, reaching the Temple of Styx and buying \"Fountain Chamber, Tartarus\" and \"Fated List of Minor Prophecies\".",
+   "use": "Lets you [fish](hb:18-fishing) at spots in the regions."
+  },
+  {
+   "id": "gemstones-brilliant",
+   "name": "Gemstones, Brilliant",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "3 Diamonds",
+   "opens": "After buying \"Contractor's Desk, Deluxe\".",
+   "use": "Gemstone rewards also give 20 obols."
+  },
+  {
+   "id": "contractors-desk-deluxe",
+   "name": "Contractor's Desk, Deluxe",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "2 Diamonds",
+   "opens": "After buying \"Fountain Chamber, Elysium\", \"Keepsake Collection, Regional\", \"Fated List of Minor Prophecies\", \"Plunder, Lesser\", \"Urns of Wealth, Lesser\" and \"Court Musician's Sentence\".",
+   "use": "Opens a second set of jobs that improve rewards."
+  },
+  {
+   "id": "nectar-vintage",
+   "name": "Nectar, Vintage",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "3 Diamonds",
+   "opens": "After buying \"Contractor's Desk, Deluxe\".",
+   "use": "Nectar rewards also raise a random boon by a level."
+  },
+  {
+   "id": "extremer-measures",
+   "name": "Extremer Measures",
+   "firstSeen": "22-extreme-measures",
+   "area": "Work orders",
+   "cost": "100 Gemstones",
+   "opens": "After the first last-boss fight after the ending.",
+   "use": "Unlocks the fourth rank of Extreme Measures."
+  },
+  {
+   "id": "underworld-fountains-purified",
+   "name": "Underworld Fountains, Purified",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "20 Gemstones",
+   "opens": "After buying \"Fountain Chamber, Tartarus\" and \"Fated List of Minor Prophecies\".",
+   "use": "Fountains heal 10% more."
+  },
+  {
+   "id": "underworld-fountains-holy",
+   "name": "Underworld Fountains, Holy",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "40 Gemstones",
+   "opens": "After buying \"Fountain Chamber, Tartarus\" and \"Underworld Fountains, Purified\".",
+   "use": "Fountains heal another 10% more."
+  },
+  {
+   "id": "bedding-chthonic",
+   "name": "Bedding, Chthonic",
+   "firstSeen": "13-administrative-chamber",
+   "area": "Bedchambers",
+   "cost": "150 Gemstones",
+   "opens": "After 16 jobs bought and the second bedroom memory, at about 26 attempts.",
+   "use": "Decoration"
+  },
+  {
+   "id": "recliner-fancy",
+   "name": "Recliner, Fancy",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "40 Gemstones",
+   "opens": "After 6 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "arms-assorted",
+   "name": "Arms, Assorted",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "200 Gemstones",
+   "opens": "After 6 jobs bought and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "table-entertainment",
+   "name": "Table, Entertainment",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "430 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "lyre-splendid",
+   "name": "Lyre, Splendid",
+   "firstSeen": "05-elysium",
+   "area": "Bedchambers",
+   "cost": "1 Diamond",
+   "opens": "After 16 jobs bought, Orpheus offers to teach you and buying \"Court Musician's Sentence\".",
+   "use": "You can practise the lyre in your bedchamber."
+  },
+  {
+   "id": "wall-scroll-achilles",
+   "name": "Wall-Scroll, Achilles",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "60 Gemstones",
+   "opens": "After meeting Achilles and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "wall-scroll-aphrodite",
+   "name": "Wall-Scroll, Aphrodite",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "90 Gemstones",
+   "opens": "After 6 jobs bought, the second gift to Aphrodite and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "wall-scroll-dionysus",
+   "name": "Wall-Scroll, Dionysus",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "80 Gemstones",
+   "opens": "After the second gift to Dionysus and buying \"Pool, Scrying\".",
+   "use": "Decoration"
+  },
+  {
+   "id": "rug-stately",
+   "name": "Rug, Stately",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "20 Gemstones",
+   "opens": "From the start.",
+   "use": "Decoration"
+  },
+  {
+   "id": "pool-scrying",
+   "name": "Pool, Scrying",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "10 Gemstones",
+   "opens": "From the start.",
+   "use": "Shows your records. Several decorations need it."
+  },
+  {
+   "id": "weights-massive",
+   "name": "Weights, Massive",
+   "firstSeen": "03-megaera",
+   "area": "Bedchambers",
+   "cost": "300 Gemstones",
+   "opens": "After 36 jobs bought.",
+   "use": "Decoration"
+  },
+  {
+   "id": "chthonic-keys-fated",
+   "name": "Chthonic Keys, Fated",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "3 Diamonds",
+   "opens": "After buying \"Contractor's Desk, Deluxe\".",
+   "use": "Key rewards also give one reroll."
+  },
+  {
+   "id": "eldest-sigil-restoration",
+   "name": "Eldest Sigil Restoration",
+   "firstSeen": "17-nyx-and-chaos",
+   "area": "Work orders",
+   "cost": "3,142 Darkness",
+   "opens": "After Nyx asks for help with Chaos, one attempt later.",
+   "use": "Lets Nyx reach Chaos."
+  },
+  {
+   "id": "administrative-privilege",
+   "name": "Administrative Privilege",
+   "firstSeen": "13-administrative-chamber",
+   "area": "Work orders",
+   "cost": "2 Diamonds",
+   "opens": "After the second bedroom memory, at about 26 attempts.",
+   "use": "Opens the Administrative Chamber."
+  },
+  {
+   "id": "singers-gamble",
+   "name": "Singer's Gamble",
+   "firstSeen": "15-orpheus-and-eurydice",
+   "area": "Work orders",
+   "cost": "3 Diamonds",
+   "opens": "After reading the contract in the office.",
+   "use": "Changes the contract of Orpheus."
+  },
+  {
+   "id": "court-musicians-sentence",
+   "name": "Court Musician's Sentence",
+   "firstSeen": "04-asphodel",
+   "area": "Work orders",
+   "cost": "1 Diamond",
+   "opens": "After Hades talks about the missing musician, reaching Asphodel and buying \"Fated List of Minor Prophecies\" and \"Fountain Chamber, Tartarus\".",
+   "use": "Brings Orpheus back to the House."
+  },
+  {
+   "id": "keepsake-collection-regional",
+   "name": "Keepsake Collection, Regional",
+   "firstSeen": "04-asphodel",
+   "area": "Work orders",
+   "cost": "10 Gemstones",
+   "opens": "After clearing Tartarus and buying \"Fountain Chamber, Tartarus\".",
+   "use": "You can change your keepsake between regions."
+  },
+  {
+   "id": "fated-list-of-minor-prophecies",
+   "name": "Fated List of Minor Prophecies",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "20 Gemstones",
+   "opens": "After buying \"Fountain Chamber, Tartarus\".",
+   "use": "Opens the [Fated List](hb:12-house#the-fated-list), which pays you for goals."
+  },
+  {
+   "id": "darkness-pitch-black",
+   "name": "Darkness, Pitch-Black",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "3 Diamonds",
+   "opens": "After buying \"Contractor's Desk, Deluxe\".",
+   "use": "Darkness rewards also give 5 maximum health."
+  },
+  {
+   "id": "gateways-erebus",
+   "name": "Gateways, Erebus",
+   "firstSeen": "07-first-escape",
+   "area": "Work orders",
+   "cost": "5 Diamonds",
+   "opens": "After your first escape and buying \"Contractor's Desk, Deluxe\".",
+   "use": "Opens Infernal Gates to Erebus. They need 5, 10 or 15 Heat, by region."
+  },
+  {
+   "id": "knave-kings-sentence",
+   "name": "Knave-King's Sentence",
+   "firstSeen": "14-sisyphus",
+   "area": "Work orders",
+   "cost": "4 Diamonds",
+   "opens": "After reading the contract in the office.",
+   "use": "Ends the sentence of Sisyphus."
+  },
+  {
+   "id": "fountain-chamber-tartarus",
+   "name": "Fountain Chamber, Tartarus",
+   "firstSeen": "03-megaera",
+   "area": "Work orders",
+   "cost": "Free",
+   "opens": "From the start.",
+   "use": "Adds a chamber with a healing fountain to Tartarus. Buy it first: it is free."
+  },
+  {
+   "id": "darker-thirst",
+   "name": "Darker Thirst",
+   "firstSeen": "05-elysium",
+   "area": "Work orders",
+   "cost": "2 Diamonds",
+   "opens": "After buying \"Contractor's Desk, Deluxe\".",
+   "use": "The weapon marked with bonus Darkness also earns 20% more Gemstones."
+  },
+  {
+   "id": "god-of-the-dead",
+   "name": "God of the Dead",
+   "firstSeen": "07-first-escape",
+   "area": "Court music",
+   "cost": "4 Diamonds",
+   "opens": "After meeting the last boss, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "primordial-chaos",
+   "name": "Primordial Chaos",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After meeting Chaos, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "final-expense-payback-mix",
+   "name": "Final Expense (Payback Mix)",
+   "firstSeen": "20-olympus-2",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After fighting Charon, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "final-expense",
+   "name": "Final Expense",
+   "firstSeen": "07-first-escape",
+   "area": "Court music",
+   "cost": "1 Diamond",
+   "opens": "After meeting the last boss, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "in-the-blood",
+   "name": "In the Blood",
+   "firstSeen": "12-the-family-secret",
+   "area": "Court music",
+   "cost": "5 Diamonds",
+   "opens": "After the ending, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "good-riddance",
+   "name": "Good Riddance",
+   "firstSeen": "15-orpheus-and-eurydice",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After Orpheus sings a third song, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "death-and-i",
+   "name": "Death and I",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "1 Diamond",
+   "opens": "Once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "through-asphodel",
+   "name": "Through Asphodel",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching Asphodel, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "river-of-flame",
+   "name": "River of Flame",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching Asphodel, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "field-of-souls",
+   "name": "Field of Souls",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching Asphodel, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "the-king-and-the-bull",
+   "name": "The King and the Bull",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching Elysium, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "the-exalted",
+   "name": "The Exalted",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching Elysium, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "rage-of-the-myrmidons",
+   "name": "Rage of the Myrmidons",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching Elysium, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "wretched-shades",
+   "name": "Wretched Shades",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "1 Diamond",
+   "opens": "Once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "the-bloodless",
+   "name": "The Bloodless",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "1 Diamond",
+   "opens": "After riding the barge in Asphodel, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "from-olympus",
+   "name": "From Olympus",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After meeting Patroclus, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "the-painful-way",
+   "name": "The Painful Way",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "2 Diamonds",
+   "opens": "Once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "mouth-of-styx",
+   "name": "Mouth of Styx",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "2 Diamonds",
+   "opens": "Once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "out-of-tartarus",
+   "name": "Out of Tartarus",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "2 Diamonds",
+   "opens": "Once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "gates-of-hell",
+   "name": "Gates of Hell",
+   "firstSeen": "06-styx",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After reaching the Temple of Styx, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "scourge-of-the-furies",
+   "name": "Scourge of the Furies",
+   "firstSeen": "04-asphodel",
+   "area": "Court music",
+   "cost": "2 Diamonds",
+   "opens": "Once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "lament-of-orpheus",
+   "name": "Lament of Orpheus",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After Orpheus sings again, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "hymn-to-zagreus",
+   "name": "Hymn to Zagreus",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "4 Diamonds",
+   "opens": "After Orpheus sings a second song, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "on-the-coast",
+   "name": "On the Coast",
+   "firstSeen": "07-first-escape",
+   "area": "Court music",
+   "cost": "4 Diamonds",
+   "opens": "After your first escape, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "last-words",
+   "name": "Last Words",
+   "firstSeen": "05-elysium",
+   "area": "Court music",
+   "cost": "3 Diamonds",
+   "opens": "After meeting Thanatos, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  },
+  {
+   "id": "the-unseen-ones",
+   "name": "The Unseen Ones",
+   "firstSeen": "22-extreme-measures",
+   "area": "Court music",
+   "cost": "5 Diamonds",
+   "opens": "After facing the last boss at the top rank of Extreme Measures, once you own the Court Music Stand.",
+   "use": "Decoration. A song for the House."
+  }
+ ]
+}

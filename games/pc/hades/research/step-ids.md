@@ -1,0 +1,50 @@
+# Step IDs
+
+Fixed before writing so phases can link to each other. Full ID is `<phase-id>-<slug>`.
+
+- **00-setup**: mod-list, backup-save, install, mods-copy(mod-only), mods-import(mod-only), renderer, guide-r4, controls, hell-save, mods-check(mod-only)
+- **01-first-attempts**: first-attempt, meet-house, mirror-ranks, pick-rooms, buy-bow
+- **02-nectar-and-arms**: nectar, starter-keepsake, shield-spear, death-defiance, skelly-kills
+- **03-megaera**: megaera, contractor, sisyphus-charon, prophecies
+- **04-asphodel**: hydra, orpheus, eurydice, fishing-rod, last-weapons
+- **05-elysium**: shades, champions, patroclus, olympians, thanatos
+- **06-styx**: sack, last-boss, aspects, mirror
+- **07-first-escape**: build, clear, family, colleagues
+- **08-raise-the-heat**: bounties, two-clears, trinket, greater-call, bad-call
+- **09-fury-sisters**: alecto, tisiphone, rulers, fourth-weapon
+- **10-master-of-arms**: last-clears, aspects, infernal-gate, well
+- **11-mirror-swap**: talents, both-sides, butterfly-feather, pet-cerberus
+- **12-the-family-secret**: garden, sixteen, ending, house-upgrades, sell-legendary
+- **13-administrative-chamber**: bedroom, office, guan-yu-talk, fifteen-prophecies
+- **14-sisyphus**: free, hearts, companion, chaos-egg
+- **15-orpheus-and-eurydice**: sing, reunite, hearts
+- **16-achilles-and-patroclus**: reunite, hearts
+- **17-nyx-and-chaos**: sigil, reunite, hearts, chaos-gifts
+- **18-house-bonds**: megaera, thanatos, dusa, hypnos-cerberus
+- **19-olympus-1**: three-gods, ares, pact-clear
+- **20-olympus-2**: three-gods, charon, wager
+- **21-epilogue**: plan, invites, feast, last-hearts
+- **22-extreme-measures**: champions, spite, last-boss
+- **23-pact-conditions**: conditions, benefits, wardens
+- **24-hidden-aspects-1**: guan-yu, arthur, rama
+- **25-hidden-aspects-2**: beowulf, gilgamesh, lucifer, rank-five
+- **26-skelly-second**: sixteen-heat, eternal-rest
+- **27-boons-1**: zeus, poseidon, athena, hundred
+- **28-boons-2**: aphrodite, ares, artemis
+- **29-boons-3**: dionysus, hermes, demeter, well
+- **30-legendary-boons**: zeus, poseidon, athena, aphrodite, ares, artemis, dionysus, hermes (both), demeter
+- **31-duo-boons-1**: how, one step per god pair-group, ids `pairs-<god>`: pairs-zeus, pairs-poseidon, pairs-athena (each lists its duos, a duo listed once only)
+- **32-duo-boons-2**: pairs-aphrodite, pairs-ares, pairs-artemis, pairs-last, complete
+- **33-hammers-1**: sword, bow, shield
+- **34-hammers-2**: spear, fists, rail, fifty
+- **35-fishing**: each-region, denizens, all-eighteen
+- **36-house-and-music**: fifty-jobs, trades, music
+- **37-companions**: six
+- **38-keepsakes**: all, max
+- **39-codex**: olympians, foes-places, people, things
+- **40-thirty-two-heat**: prepare, clear
+- **41-max-aspects**: sword, bow, shield, spear, fists, rail, double-mirror (mod-only, electros-tweaks)
+- **42-max-companions**: rank-up
+- **43-bounties**: climb
+- **44-whole-house**: jobs, badges
+- **45-finish**: check

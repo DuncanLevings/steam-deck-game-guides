@@ -1,0 +1,2729 @@
+{
+  "id": "boons",
+  "entries": [
+    {
+      "id": "lightning-strike",
+      "name": "Lightning Strike",
+      "tags": [
+        "zeus",
+        "attack"
+      ],
+      "god": "Zeus",
+      "slot": "Attack",
+      "effect": "Each foe your Attack hits passes a lightning arc on to others close by.",
+      "numbers": "10 / 13 / 15 / 20 lightning damage",
+      "advice": "Best on fast Attacks: fists, rail, quick spear."
+    },
+    {
+      "id": "thunder-flourish",
+      "name": "Thunder Flourish",
+      "tags": [
+        "zeus",
+        "special"
+      ],
+      "god": "Zeus",
+      "slot": "Special",
+      "effect": "A bolt falls on foes near the spot your Special hits.",
+      "numbers": "30 / 38 / 45 / 60 per bolt",
+      "advice": "Best on Specials that hit many times, such as the bow or the Zeus shield."
+    },
+    {
+      "id": "thunder-dash",
+      "name": "Thunder Dash",
+      "tags": [
+        "zeus",
+        "dash"
+      ],
+      "god": "Zeus",
+      "slot": "Dash",
+      "effect": "Dashing calls down a bolt on foes close to you.",
+      "numbers": "10 / 15 / 20 / 25 per bolt",
+      "advice": "Small damage. Take it mainly to open other Zeus boons."
+    },
+    {
+      "id": "electric-shot",
+      "name": "Electric Shot",
+      "tags": [
+        "zeus",
+        "cast"
+      ],
+      "god": "Zeus",
+      "slot": "Cast",
+      "effect": "Your Cast turns into a lightning arc that jumps from foe to foe.",
+      "numbers": "60 / 70 / 81 / 90 damage"
+    },
+    {
+      "id": "thunder-flare",
+      "name": "Thunder Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "zeus",
+        "cast-beowulf"
+      ],
+      "god": "Zeus",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush calls a bolt down on foes around you.",
+      "numbers": "60 / 72 / 84 / 96 per bolt",
+      "needs": "Aspect of Beowulf.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "A Cast loaded into your rush sets off one lightning blast in a wide circle around you.",
+          "numbers": "60 / 72 / 84 / 96 damage"
+        }
+      }
+    },
+    {
+      "id": "zeus-aid",
+      "name": "Zeus' Aid",
+      "tags": [
+        "zeus",
+        "call"
+      ],
+      "god": "Zeus",
+      "slot": "Call",
+      "effect": "Lightning keeps striking foes near you for 1.5 s, or 9 s with a full gauge.",
+      "numbers": "50 / 55 / 60 / 65 per bolt",
+      "advice": "Stay close to the target: it only reaches nearby foes."
+    },
+    {
+      "id": "heavens-vengeance",
+      "name": "Heaven's Vengeance",
+      "tags": [
+        "zeus",
+        "revenge"
+      ],
+      "god": "Zeus",
+      "slot": "Revenge",
+      "effect": "Whoever hurts you takes a bolt in return.",
+      "numbers": "80 / 104–120 / 144–160 / 184–200 damage",
+      "advice": "Only pays off when you get hit. Low priority."
+    },
+    {
+      "id": "clouded-judgment",
+      "name": "Clouded Judgment",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "The God Gauge fills faster, both from hits you deal and hits you take.",
+      "numbers": "+10% / +12% / +14% / +16% gauge gain",
+      "needs": "Any Call boon.",
+      "advice": "Good if your Call is a main tool."
+    },
+    {
+      "id": "billowing-strength",
+      "name": "Billowing Strength",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "Using your Call raises all your damage for 15 s.",
+      "numbers": "+20% / +22% / +24% / +26% damage",
+      "needs": "Any Call boon.",
+      "advice": "Use small Calls often to keep it running."
+    },
+    {
+      "id": "lightning-reflexes",
+      "name": "Lightning Reflexes",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "Dash at the last moment before a hit and a bolt strikes a foe near you.",
+      "numbers": "20 / 30 / 40 / 50 per bolt",
+      "advice": "Needs good timing. Skip it at first."
+    },
+    {
+      "id": "lightning-rod",
+      "name": "Lightning Rod",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "artemis",
+        "duo"
+      ],
+      "god": "Zeus + Artemis",
+      "slot": "Duo",
+      "effect": "Bloodstones lying on the floor strike foes near them every second. They come back to you from a shorter distance.",
+      "numbers": "70 per bolt",
+      "needs": "An Artemis Attack, Special, Cast, Dash or Call boon + a Zeus Attack, Special, Cast, Dash or Call boon + the Infernal Soul talent.",
+      "advice": "Leave the stones lying where foes gather."
+    },
+    {
+      "id": "vengeful-mood",
+      "name": "Vengeful Mood",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "ares",
+        "duo"
+      ],
+      "god": "Zeus + Ares",
+      "slot": "Duo",
+      "effect": "Your Revenge boons go off by themselves about every 3 s in a fight.",
+      "numbers": "Every 3 s",
+      "needs": "A Zeus Attack, Special, Cast, Dash or Call boon + an Ares Attack, Special, Cast, Dash or Call boon + [Curse of Vengeance](db:boons/curse-of-vengeance), [Heaven's Vengeance](db:boons/heavens-vengeance), [Holy Shield](db:boons/holy-shield), [Wave of Despair](db:boons/wave-of-despair) or [Frozen Touch](db:boons/frozen-touch).",
+      "advice": "Better with more than one Revenge boon."
+    },
+    {
+      "id": "sea-storm",
+      "name": "Sea Storm",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "poseidon",
+        "duo"
+      ],
+      "god": "Zeus + Poseidon",
+      "slot": "Duo",
+      "effect": "Every foe you shove back is also hit by a bolt.",
+      "numbers": "40 per bolt",
+      "needs": "A Poseidon Attack, Special, Cast or Call boon + a Zeus Attack, Special, Cast, Dash or Call boon.",
+      "advice": "Strong with a shove on something fast, like the Special of the Chaos shield."
+    },
+    {
+      "id": "cold-fusion",
+      "name": "Cold Fusion",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "zeus",
+        "demeter",
+        "duo"
+      ],
+      "god": "Zeus + Demeter",
+      "slot": "Duo",
+      "effect": "Jolted stays on a foe after it attacks, so it can go off again and again.",
+      "numbers": "Jolted lasts 10 s",
+      "needs": "A Demeter Attack, Special, Dash or Call boon + [Static Discharge](db:boons/static-discharge).",
+      "advice": "Take it only if Static Discharge is a big part of your damage."
+    },
+    {
+      "id": "scintillating-feast",
+      "name": "Scintillating Feast",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "dionysus",
+        "duo"
+      ],
+      "god": "Zeus + Dionysus",
+      "slot": "Duo",
+      "effect": "Your fog clouds call bolts on foes inside, about one every 0.85 s.",
+      "numbers": "60 per bolt",
+      "needs": "A Zeus Attack, Special, Dash or Call boon + [Trippy Shot](db:boons/trippy-shot). :spoiler[The Beowulf version of [Trippy Shot](db:boons/trippy-shot) doesn’t count.]",
+      "advice": "Very good for a build that lives on Trippy Shot."
+    },
+    {
+      "id": "lightning-phalanx",
+      "name": "Lightning Phalanx",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "athena",
+        "duo"
+      ],
+      "god": "Zeus + Athena",
+      "slot": "Duo",
+      "effect": "Phalanx Shot leaps on to more foes after the first.",
+      "numbers": "Up to 3 leaps",
+      "needs": "A Zeus Attack, Special, Dash or Call boon + [Phalanx Shot](db:boons/phalanx-shot). :spoiler[The Beowulf version of [Phalanx Shot](db:boons/phalanx-shot) doesn’t count.]",
+      "advice": "One of the best Cast duos, also against a single boss with helpers."
+    },
+    {
+      "id": "smoldering-air",
+      "name": "Smoldering Air",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "aphrodite",
+        "duo"
+      ],
+      "god": "Zeus + Aphrodite",
+      "slot": "Duo",
+      "effect": "The God Gauge refills by itself, very fast, but never above a quarter.",
+      "numbers": "1% every 0.2 s, up to 25%",
+      "needs": "An Aphrodite Attack, Special, Cast, Dash or Call boon + a Zeus Attack, Special, Cast, Dash or Call boon + any Call boon.",
+      "advice": "Gives a small Call every 5 s or so. Use it as an extra dodge."
+    },
+    {
+      "id": "high-voltage",
+      "name": "High Voltage",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "Bolts hit a wider circle. Lightning arcs gain nothing.",
+      "numbers": "+60% / +72% / +84% / +96% radius",
+      "needs": "A Zeus Special, Dash or Call boon. :spoiler[[Thunder Flare](db:boons/thunder-flare) counts too.]"
+    },
+    {
+      "id": "double-strike",
+      "name": "Double Strike",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "Each bolt may be followed by a second one.",
+      "numbers": "25% / 30% / 35% / 40% chance",
+      "needs": "A Zeus Special, Dash or Call boon. :spoiler[[Thunder Flare](db:boons/thunder-flare) counts too.]",
+      "advice": "Good with a Special or Call that drops many bolts."
+    },
+    {
+      "id": "storm-lightning",
+      "name": "Storm Lightning",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "Lightning arcs jump to more foes before they fade.",
+      "numbers": "+2 / +4 / +6 / +8 jumps",
+      "needs": "A Zeus Attack or Cast boon. :spoiler[The Beowulf version of [Electric Shot](db:boons/electric-shot) doesn’t count.]",
+      "advice": "Good in crowds, little use against a lone boss."
+    },
+    {
+      "id": "splitting-bolt",
+      "name": "Splitting Bolt",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "zeus",
+        "legendary"
+      ],
+      "god": "Zeus",
+      "slot": "Legendary",
+      "effect": "Each hit from a Zeus boon also sends out a spark that flies on.",
+      "numbers": "40 per spark",
+      "needs": "[Storm Lightning](db:boons/storm-lightning), [High Voltage](db:boons/high-voltage) or [Double Strike](db:boons/double-strike).",
+      "advice": "Take it when your lightning hits often."
+    },
+    {
+      "id": "static-discharge",
+      "name": "Static Discharge",
+      "tags": [
+        "zeus",
+        "other"
+      ],
+      "god": "Zeus",
+      "slot": "Other",
+      "effect": "Lightning leaves foes Jolted for 10 s. The next time such a foe attacks, it takes damage and so do foes near it.",
+      "numbers": "60 / 78–90 / 108–120 / 138–150 damage",
+      "needs": "A Zeus Attack, Special, Cast, Dash or Call boon, [Heaven's Vengeance](db:boons/heavens-vengeance) or [Lightning Reflexes](db:boons/lightning-reflexes).",
+      "advice": "The first Zeus boon to add to a lightning build. Jolted also counts as a status effect."
+    },
+    {
+      "id": "tempest-strike",
+      "name": "Tempest Strike",
+      "tags": [
+        "poseidon",
+        "attack"
+      ],
+      "god": "Poseidon",
+      "slot": "Attack",
+      "effect": "Attacks hit harder and shove foes back.",
+      "numbers": "+30% / +39–45% / +54–60% / +69–75% Attack damage",
+      "advice": "Best on slow, heavy Attacks. The shove can push foes out of a fast combo."
+    },
+    {
+      "id": "tempest-flourish",
+      "name": "Tempest Flourish",
+      "tags": [
+        "poseidon",
+        "special"
+      ],
+      "god": "Poseidon",
+      "slot": "Special",
+      "effect": "Specials hit harder and shove foes back.",
+      "numbers": "+70% / +91–105% / +126–140% / +161–175% Special damage",
+      "advice": "Good on heavy Specials and on the shield throw."
+    },
+    {
+      "id": "tidal-dash",
+      "name": "Tidal Dash",
+      "tags": [
+        "poseidon",
+        "dash"
+      ],
+      "god": "Poseidon",
+      "slot": "Dash",
+      "effect": "Dashing hits everything around you and shoves it back.",
+      "numbers": "35 / 42 / 49 / 56 damage",
+      "advice": "The best Dash boon for almost any weapon, more so with Breaking Wave or Razor Shoals."
+    },
+    {
+      "id": "flood-shot",
+      "name": "Flood Shot",
+      "tags": [
+        "poseidon",
+        "cast"
+      ],
+      "god": "Poseidon",
+      "slot": "Cast",
+      "effect": "Your Cast bursts as a wave: area damage and a shove.",
+      "numbers": "60 / 72 / 84 / 96 damage"
+    },
+    {
+      "id": "flood-flare",
+      "name": "Flood Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "poseidon",
+        "cast-beowulf"
+      ],
+      "god": "Poseidon",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush bursts as a wave around you and shoves foes back.",
+      "numbers": "60 / 72 / 84 / 96 damage",
+      "needs": "Aspect of Beowulf."
+    },
+    {
+      "id": "poseidons-aid",
+      "name": "Poseidon's Aid",
+      "tags": [
+        "poseidon",
+        "call"
+      ],
+      "god": "Poseidon",
+      "slot": "Call",
+      "effect": "You charge around as a wave for 1.2 s, or 7.2 s with a full gauge. Nothing can hurt you meanwhile.",
+      "numbers": "250 / 300 / 350 / 400 per impact",
+      "advice": "A safe way out as well as damage. Steer it into walls and groups."
+    },
+    {
+      "id": "oceans-bounty",
+      "name": "Ocean's Bounty",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Gemstones, Darkness and obols given as a chamber reward are worth more.",
+      "numbers": "+50% / +55% / +60% / +65% value",
+      "advice": "For gathering attempts, not for hard fights. Also a step to Huge Catch."
+    },
+    {
+      "id": "boiling-point",
+      "name": "Boiling Point",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Getting hurt fills the God Gauge faster.",
+      "numbers": "+40% / +50% / +60% / +70% gauge gain when hurt",
+      "needs": "Any Call boon.",
+      "advice": "Weak if you dodge well."
+    },
+    {
+      "id": "hydraulic-might",
+      "name": "Hydraulic Might",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Your Attack and Special hit harder during the first 10 s of each fight.",
+      "numbers": "+50% / +63% / +75% / +89% damage",
+      "advice": "Good for quick rooms, little use in boss fights."
+    },
+    {
+      "id": "mirage-shot",
+      "name": "Mirage Shot",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "artemis",
+        "duo"
+      ],
+      "god": "Poseidon + Artemis",
+      "slot": "Duo",
+      "effect": "Every Cast sends a second, weaker shot.",
+      "numbers": "Second shot at 30% damage",
+      "needs": "An Artemis Attack, Special, Cast or Call boon + a Poseidon Attack, Special, Cast, Dash or Call boon. Not with [Curse of Drowning](db:boons/curse-of-drowning).",
+      "advice": "Better with a Cast that has a strong side effect."
+    },
+    {
+      "id": "blizzard-shot",
+      "name": "Blizzard Shot",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "poseidon",
+        "demeter",
+        "duo"
+      ],
+      "god": "Poseidon + Demeter",
+      "slot": "Duo",
+      "effect": "Your Cast becomes a slow ball of ice. It passes through foes and spits shards all round.",
+      "numbers": "20 per shard",
+      "needs": "A Demeter Attack, Special, Dash or Call boon + [Flood Shot](db:boons/flood-shot). Not with [Curse of Drowning](db:boons/curse-of-drowning) or [Ice Wine](db:boons/ice-wine). :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "Fire it so that it crawls across the target.",
+      "variants": {
+        "mod:pony-balance": {
+          "numbers": "40 per shard"
+        }
+      }
+    },
+    {
+      "id": "typhoons-fury",
+      "name": "Typhoon's Fury",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Foes you knock into walls or pillars take far more damage from the crash.",
+      "numbers": "+200% / +250% / +300% / +350% crash damage",
+      "needs": "A Poseidon Attack, Special, Cast, Dash or Call boon.",
+      "advice": "Breaking Wave is normally the better pick."
+    },
+    {
+      "id": "wave-pounding",
+      "name": "Wave Pounding",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Poseidon boons that shove deal more to bosses.",
+      "numbers": "+20% / +30% / +40% / +50% damage to bosses",
+      "needs": "A Poseidon Attack, Special, Cast, Dash or Call boon.",
+      "advice": "Worth it once Attack, Special or Dash is Poseidon."
+    },
+    {
+      "id": "second-wave",
+      "name": "Second Wave",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "legendary"
+      ],
+      "god": "Poseidon",
+      "slot": "Legendary",
+      "effect": "Every shove is followed by another.",
+      "numbers": "+1 shove",
+      "needs": "[Typhoon's Fury](db:boons/typhoons-fury) or [Breaking Wave](db:boons/breaking-wave) + a Poseidon Attack, Special, Cast, Dash or Call boon. :spoiler[The Beowulf version of [Flood Shot](db:boons/flood-shot) doesn’t count.]",
+      "advice": "More crashes for Breaking Wave, more bolts for Sea Storm."
+    },
+    {
+      "id": "huge-catch",
+      "name": "Huge Catch",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "legendary"
+      ],
+      "god": "Poseidon",
+      "slot": "Legendary",
+      "effect": "Fishing spots turn up more often.",
+      "numbers": "+20% chance per chamber",
+      "needs": "Two of [Ocean's Bounty](db:boons/oceans-bounty), [Sunken Treasure](db:boons/sunken-treasure), the Conch Shell keepsake.",
+      "advice": "For filling your fish list only. It adds nothing in fights."
+    },
+    {
+      "id": "sweet-nectar",
+      "name": "Sweet Nectar",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "aphrodite",
+        "duo"
+      ],
+      "god": "Poseidon + Aphrodite",
+      "slot": "Duo",
+      "effect": "A Pom of Power raises its boon by one more level.",
+      "numbers": "+1 level per Pom",
+      "needs": "A Poseidon Attack, Special, Cast, Dash or Call boon + an Aphrodite Attack, Special, Cast, Dash or Call boon.",
+      "advice": "Better the earlier you find it."
+    },
+    {
+      "id": "curse-of-drowning",
+      "name": "Curse of Drowning",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "ares",
+        "duo"
+      ],
+      "god": "Poseidon + Ares",
+      "slot": "Duo",
+      "effect": "Your Cast no longer flies. It pulses out from where you stand and hits all around you.",
+      "numbers": "3 pulses per Cast",
+      "needs": "An Ares Attack, Special, Dash or Call boon + [Flood Shot](db:boons/flood-shot). Not with [Blizzard Shot](db:boons/blizzard-shot), [Mirage Shot](db:boons/mirage-shot) or Aspect of Hera.",
+      "advice": "For fighting up close. You keep the shove on every pulse."
+    },
+    {
+      "id": "rip-current",
+      "name": "Rip Current",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "The wave of your Call lasts longer and drags foes in.",
+      "numbers": "+1 / +1.25 / +1.5 / +1.75 s",
+      "needs": "[Poseidon's Aid](db:boons/poseidons-aid)."
+    },
+    {
+      "id": "exclusive-access",
+      "name": "Exclusive Access",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "dionysus",
+        "duo"
+      ],
+      "god": "Poseidon + Dionysus",
+      "slot": "Duo",
+      "effect": "Every later boon you are offered is at least Epic.",
+      "numbers": "Epic or better",
+      "needs": "A Poseidon Attack, Special, Cast, Dash or Call boon + a Dionysus Attack, Special, Cast, Dash or Call boon.",
+      "advice": "Excellent early in an attempt, pointless near the end."
+    },
+    {
+      "id": "breaking-wave",
+      "name": "Breaking Wave",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "A foe knocked into a wall or pillar sets off a blast that hurts everything near it.",
+      "numbers": "100 / 150 / 200 / 250 per blast",
+      "needs": "A Poseidon Attack, Special, Cast, Dash or Call boon.",
+      "advice": "Take it with Tidal Dash. It clears small rooms, the Styx tunnels most of all."
+    },
+    {
+      "id": "razor-shoals",
+      "name": "Razor Shoals",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Shoves also leave Rupture for 3 s: the foe takes damage every 0.2 s while it moves.",
+      "numbers": "10 / 15 / 20 / 25 per tick",
+      "needs": "A Poseidon Attack, Special, Cast, Dash or Call boon.",
+      "advice": "A good partner for Tidal Dash against foes that move a lot."
+    },
+    {
+      "id": "unshakable-mettle",
+      "name": "Unshakable Mettle",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "poseidon",
+        "athena",
+        "duo"
+      ],
+      "god": "Poseidon + Athena",
+      "slot": "Duo",
+      "effect": "Nothing stuns you, and bosses hurt you less.",
+      "numbers": "−10% damage from bosses",
+      "needs": "An Athena Attack, Special, Cast or Call boon + a Poseidon Attack, Special, Cast or Call boon.",
+      "advice": "Safe pick if nothing else is on offer."
+    },
+    {
+      "id": "divine-strike",
+      "name": "Divine Strike",
+      "tags": [
+        "athena",
+        "attack"
+      ],
+      "god": "Athena",
+      "slot": "Attack",
+      "effect": "Attacks hit harder and throw shots back at foes.",
+      "numbers": "+40% / +52–60% / +72–80% / +92–100% Attack damage",
+      "advice": "Safest Attack boon on wide swings."
+    },
+    {
+      "id": "divine-flourish",
+      "name": "Divine Flourish",
+      "tags": [
+        "athena",
+        "special"
+      ],
+      "god": "Athena",
+      "slot": "Special",
+      "effect": "Specials hit harder and throw shots back at foes.",
+      "numbers": "+60% / +78–90% / +108–120% / +138–150% Special damage",
+      "advice": "Also half of the Merciful End duo."
+    },
+    {
+      "id": "divine-dash",
+      "name": "Divine Dash",
+      "tags": [
+        "athena",
+        "dash"
+      ],
+      "god": "Athena",
+      "slot": "Dash",
+      "effect": "Your Dash hurts foes it passes and turns shots around.",
+      "numbers": "10 / 12 / 14 / 16 damage",
+      "advice": "The best defensive Dash. Very good in the Temple of Styx."
+    },
+    {
+      "id": "phalanx-shot",
+      "name": "Phalanx Shot",
+      "tags": [
+        "athena",
+        "cast"
+      ],
+      "god": "Athena",
+      "slot": "Cast",
+      "effect": "Your Cast bursts in a small area and turns shots around.",
+      "numbers": "85 / 102 / 119 / 136 damage",
+      "advice": "High damage and simple to aim."
+    },
+    {
+      "id": "phalanx-flare",
+      "name": "Phalanx Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "athena",
+        "cast-beowulf"
+      ],
+      "god": "Athena",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush bursts around you and turns shots around.",
+      "numbers": "80 / 90 / 100 / 110 damage",
+      "needs": "Aspect of Beowulf."
+    },
+    {
+      "id": "athenas-aid",
+      "name": "Athena's Aid",
+      "tags": [
+        "athena",
+        "call"
+      ],
+      "god": "Athena",
+      "slot": "Call",
+      "effect": "For a moment nothing hurts you and everything that hits you bounces back. A full gauge lasts 6 times as long.",
+      "numbers": "1.5 / 1.65 / 1.8 / 1.95 s",
+      "advice": "A pure lifesaver. Use it when you are cornered."
+    },
+    {
+      "id": "sure-footing",
+      "name": "Sure Footing",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Traps hurt you less.",
+      "numbers": "−60% / −75% / −90% / −95% trap damage",
+      "advice": "Skip it unless traps are what kills you."
+    },
+    {
+      "id": "bronze-skin",
+      "name": "Bronze Skin",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Foes hurt you less.",
+      "numbers": "−5% / −7% / −10% / −12% damage",
+      "advice": "Always useful, never exciting."
+    },
+    {
+      "id": "holy-shield",
+      "name": "Holy Shield",
+      "tags": [
+        "athena",
+        "revenge"
+      ],
+      "god": "Athena",
+      "slot": "Revenge",
+      "effect": "Getting hurt sets off a burst around you that turns shots around for a moment.",
+      "numbers": "30 / 39–45 / 54–60 / 69–75 damage"
+    },
+    {
+      "id": "proud-bearing",
+      "name": "Proud Bearing",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Each fight starts with some of the God Gauge already filled.",
+      "numbers": "20% / 25% / 30% / 40% of the gauge",
+      "needs": "Any Call boon.",
+      "advice": "From Rare up you begin every fight with a Call ready."
+    },
+    {
+      "id": "deadly-reversal",
+      "name": "Deadly Reversal",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "athena",
+        "artemis",
+        "duo"
+      ],
+      "god": "Athena + Artemis",
+      "slot": "Duo",
+      "effect": "Turning a shot around gives you a better chance of critical hits for 2 s.",
+      "numbers": "+20% critical chance",
+      "needs": "An Artemis Attack, Special, Cast or Call boon + an Athena Attack or Special boon.",
+      "advice": "Best when both Attack and Dash deflect."
+    },
+    {
+      "id": "blinding-flash",
+      "name": "Blinding Flash",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Hits from boons that deflect leave foes Exposed for 5 s. They take more damage from behind.",
+      "numbers": "+50% / +63% / +75% / +88% damage from behind",
+      "needs": "An Athena Attack, Special, Cast or Dash boon.",
+      "advice": "A cheap extra status effect."
+    },
+    {
+      "id": "brilliant-riposte",
+      "name": "Brilliant Riposte",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Shots you turn around hurt foes more.",
+      "numbers": "+80% / +104–120% / +160–200% / +200–216% damage",
+      "needs": "An Athena Attack, Special or Dash boon or [Holy Shield](db:boons/holy-shield).",
+      "advice": "Mainly a step to Divine Protection."
+    },
+    {
+      "id": "parting-shot",
+      "name": "Parting Shot",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "athena",
+        "aphrodite",
+        "duo"
+      ],
+      "god": "Athena + Aphrodite",
+      "slot": "Duo",
+      "effect": "Casts count as hits from behind, with extra damage on top.",
+      "numbers": "+35% damage",
+      "needs": "An Athena Attack, Special, Cast, Dash or Call boon + an Aphrodite Attack, Special, Cast, Dash or Call boon. Not with [Trippy Shot](db:boons/trippy-shot). :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "Stacks with your other bonuses for hitting from behind.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Casts count as hits from behind. All your damage from behind is higher.",
+          "numbers": "+60% damage from behind",
+          "advice": "Good for every build, not only for Casts."
+        }
+      }
+    },
+    {
+      "id": "stubborn-roots",
+      "name": "Stubborn Roots",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "athena",
+        "demeter",
+        "duo"
+      ],
+      "god": "Athena + Demeter",
+      "slot": "Duo",
+      "effect": "With no Death Defiance left, you slowly heal during fights.",
+      "numbers": "1 health every 0.8 s",
+      "needs": "An Athena Attack, Special, Cast, Dash or Call boon + a Demeter Attack, Special, Cast, Dash or Call boon + a Death Defiance (a spent one counts).",
+      "advice": "Superb with Stubborn Defiance or once your lives are gone."
+    },
+    {
+      "id": "divine-protection",
+      "name": "Divine Protection",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "athena",
+        "legendary"
+      ],
+      "god": "Athena",
+      "slot": "Legendary",
+      "effect": "A barrier swallows one hit, then needs time to come back.",
+      "numbers": "Back after 20 s",
+      "needs": "[Brilliant Riposte](db:boons/brilliant-riposte).",
+      "advice": "Take it whenever it shows up."
+    },
+    {
+      "id": "calculated-risk",
+      "name": "Calculated Risk",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "athena",
+        "dionysus",
+        "duo"
+      ],
+      "god": "Athena + Dionysus",
+      "slot": "Duo",
+      "effect": "Shots from foes fly at half speed.",
+      "numbers": "−50% shot speed",
+      "needs": "An Athena Attack, Special, Dash or Call boon + a Dionysus Attack, Special, Dash or Call boon.",
+      "advice": "Makes shots easier to dodge, for you and for Dash timing."
+    },
+    {
+      "id": "merciful-end",
+      "name": "Merciful End",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "athena",
+        "ares",
+        "duo"
+      ],
+      "god": "Athena + Ares",
+      "slot": "Duo",
+      "effect": "Hits from boons that deflect set off Doom at once, with bonus damage.",
+      "numbers": "+40 damage",
+      "needs": "An Ares Attack or Special boon + an Athena Attack or Special boon.",
+      "advice": "One of the strongest duos. Put Ares on Attack and Athena on Special, or the other way round, and alternate."
+    },
+    {
+      "id": "heartbreak-strike",
+      "name": "Heartbreak Strike",
+      "tags": [
+        "aphrodite",
+        "attack"
+      ],
+      "god": "Aphrodite",
+      "slot": "Attack",
+      "effect": "Attacks hit harder and leave foes Weak: they deal 30% less damage for 4 s.",
+      "numbers": "+50% / +65–75% / +90–100% / +115–125% Attack damage",
+      "advice": "The largest plain Attack bonus. Suits slow weapons."
+    },
+    {
+      "id": "heartbreak-flourish",
+      "name": "Heartbreak Flourish",
+      "tags": [
+        "aphrodite",
+        "special"
+      ],
+      "god": "Aphrodite",
+      "slot": "Special",
+      "effect": "Specials hit harder and leave foes Weak: they deal 30% less damage for 4 s.",
+      "numbers": "+80% / +104–120% / +144–160% / +184–200% Special damage",
+      "advice": "The largest plain Special bonus."
+    },
+    {
+      "id": "passion-dash",
+      "name": "Passion Dash",
+      "tags": [
+        "aphrodite",
+        "dash"
+      ],
+      "god": "Aphrodite",
+      "slot": "Dash",
+      "effect": "Where your Dash ends, foes take damage and become Weak.",
+      "numbers": "20 / 24 / 28 / 32 damage",
+      "advice": "Keeps Weak on bosses with no effort."
+    },
+    {
+      "id": "crush-shot",
+      "name": "Crush Shot",
+      "tags": [
+        "aphrodite",
+        "cast"
+      ],
+      "god": "Aphrodite",
+      "slot": "Cast",
+      "effect": "Your Cast becomes a broad blast with short reach. Foes hit become Weak.",
+      "numbers": "90 / 100 / 110 / 120 damage",
+      "advice": "Highest damage of the plain Casts. Use it point blank."
+    },
+    {
+      "id": "passion-flare",
+      "name": "Passion Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "aphrodite",
+        "cast-beowulf"
+      ],
+      "god": "Aphrodite",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush blasts all around you. Foes hit become Weak.",
+      "numbers": "80 / 96 / 112 / 128 damage",
+      "needs": "Aspect of Beowulf.",
+      "advice": "The most dependable Cast for this shield."
+    },
+    {
+      "id": "aphrodites-aid",
+      "name": "Aphrodite's Aid",
+      "tags": [
+        "aphrodite",
+        "call"
+      ],
+      "god": "Aphrodite",
+      "slot": "Call",
+      "effect": "Sends out a shot that tracks a foe and Charms it: it fights for you for a while. With a full gauge it also deals 2500 damage.",
+      "numbers": "5 / 5.5 / 6 / 6.5 s of Charm",
+      "advice": "Save the full gauge for a boss."
+    },
+    {
+      "id": "wave-of-despair",
+      "name": "Wave of Despair",
+      "tags": [
+        "aphrodite",
+        "revenge"
+      ],
+      "god": "Aphrodite",
+      "slot": "Revenge",
+      "effect": "Getting hurt sets off a blast around you that leaves foes Weak.",
+      "numbers": "50 / 63 / 75 / 88 damage"
+    },
+    {
+      "id": "dying-lament",
+      "name": "Dying Lament",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Foes burst as they die. The blast hurts others and leaves them Weak.",
+      "numbers": "40 / 52–60 / 72–80 / 92–100 damage",
+      "advice": "Good in crowded rooms, useless against a lone boss."
+    },
+    {
+      "id": "different-league",
+      "name": "Different League",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Foes close to you deal less damage.",
+      "numbers": "−10% / −13% / −15% / −18% damage",
+      "advice": "Better than Bronze Skin if you fight up close."
+    },
+    {
+      "id": "life-affirmation",
+      "name": "Life Affirmation",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Centaur Hearts and other maximum health rewards give more.",
+      "numbers": "+30% / +36% / +42% / +48% health gained",
+      "advice": "Only early in an attempt."
+    },
+    {
+      "id": "empty-inside",
+      "name": "Empty Inside",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Weak lasts longer.",
+      "numbers": "+5 / +7.5 / +10 / +12.5 s",
+      "needs": "An Aphrodite Attack, Special, Cast or Dash boon.",
+      "advice": "Rarely needed: most builds keep Weak up anyway."
+    },
+    {
+      "id": "broken-resolve",
+      "name": "Broken Resolve",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Weak foes deal even less damage.",
+      "numbers": "−10% / −12% / −15% / −17% damage dealt by them, on top of Weak",
+      "needs": "An Aphrodite Attack, Special, Cast or Dash boon.",
+      "advice": "A strong defence once Weak is always on."
+    },
+    {
+      "id": "blown-kiss",
+      "name": "Blown Kiss",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Your Cast reaches farther and hits foes at full health harder.",
+      "numbers": "+50% / +75% / +100% / +125% to unhurt foes",
+      "needs": "[Crush Shot](db:boons/crush-shot). :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "Only if Crush Shot is your main damage."
+    },
+    {
+      "id": "sweet-surrender",
+      "name": "Sweet Surrender",
+      "tags": [
+        "aphrodite",
+        "other"
+      ],
+      "god": "Aphrodite",
+      "slot": "Other",
+      "effect": "Weak foes also take more damage from you.",
+      "numbers": "+10% / +15% / +20% / +25% damage",
+      "needs": "An Aphrodite Attack, Special, Cast or Dash boon.",
+      "advice": "First choice after your main Aphrodite boon."
+    },
+    {
+      "id": "unhealthy-fixation",
+      "name": "Unhealthy Fixation",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "aphrodite",
+        "legendary"
+      ],
+      "god": "Aphrodite",
+      "slot": "Legendary",
+      "effect": "Each time you apply Weak, there is a chance the foe fights for you for 4 s.",
+      "numbers": "15% chance",
+      "needs": "An Aphrodite Attack, Special, Cast or Dash boon + [Empty Inside](db:boons/empty-inside), [Sweet Surrender](db:boons/sweet-surrender) or [Broken Resolve](db:boons/broken-resolve).",
+      "advice": "Best with fast hits that apply Weak."
+    },
+    {
+      "id": "curse-of-longing",
+      "name": "Curse of Longing",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "aphrodite",
+        "ares",
+        "duo"
+      ],
+      "god": "Aphrodite + Ares",
+      "slot": "Duo",
+      "effect": "Against Weak foes, Doom keeps striking after the first hit, with weaker hits.",
+      "numbers": "Repeat hits at 50% damage",
+      "needs": "An Ares Attack or Special boon + an Aphrodite Attack, Special, Cast or Dash boon.",
+      "advice": "A big gain for an Ares build. Keep Weak on the target."
+    },
+    {
+      "id": "low-tolerance",
+      "name": "Low Tolerance",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "aphrodite",
+        "dionysus",
+        "duo"
+      ],
+      "god": "Aphrodite + Dionysus",
+      "slot": "Duo",
+      "effect": "Hangover piles up higher on Weak foes.",
+      "numbers": "+3 stacks (from 5)",
+      "needs": "A Dionysus Attack, Special, Dash or Call boon + an Aphrodite Attack, Special, Cast or Dash boon.",
+      "advice": "Good with fast weapons that keep the stacks full."
+    },
+    {
+      "id": "heart-rend",
+      "name": "Heart Rend",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "aphrodite",
+        "artemis",
+        "duo"
+      ],
+      "god": "Aphrodite + Artemis",
+      "slot": "Duo",
+      "effect": "Critical hits hurt Weak foes much more.",
+      "numbers": "+150% critical damage",
+      "needs": "An Artemis Attack, Special or Cast boon + an Aphrodite Attack, Special, Cast or Dash boon.",
+      "advice": "The top pick for a build with Artemis on your main hit."
+    },
+    {
+      "id": "cold-embrace",
+      "name": "Cold Embrace",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "aphrodite",
+        "demeter",
+        "duo"
+      ],
+      "god": "Aphrodite + Demeter",
+      "slot": "Duo",
+      "effect": "The crystal points its beam at you and lasts 4 s longer. The beam does not hurt you.",
+      "numbers": "+30% Cast damage",
+      "needs": "[Crystal Beam](db:boons/crystal-beam) + an Aphrodite Attack, Special, Dash or Call boon. :spoiler[The Beowulf version of [Crystal Beam](db:boons/crystal-beam) doesn’t count.] Not with [Crystal Clarity](db:boons/crystal-clarity).",
+      "advice": "Stand so that the target is between you and the crystal.",
+      "variants": {
+        "mod:pony-balance": {
+          "numbers": "+60% Cast damage"
+        }
+      }
+    },
+    {
+      "id": "curse-of-agony",
+      "name": "Curse of Agony",
+      "tags": [
+        "ares",
+        "attack"
+      ],
+      "god": "Ares",
+      "slot": "Attack",
+      "effect": "Attacks leave Doom: one delayed hit about a second later. Hitting again does not add more.",
+      "numbers": "50 / 75 / 100 / 125 Doom damage",
+      "advice": "Good on weapons that hit and move. The Attack itself gets no stronger."
+    },
+    {
+      "id": "curse-of-pain",
+      "name": "Curse of Pain",
+      "tags": [
+        "ares",
+        "special"
+      ],
+      "god": "Ares",
+      "slot": "Special",
+      "effect": "Specials leave Doom: one delayed hit about a second later.",
+      "numbers": "60 / 80 / 100 / 120 Doom damage",
+      "advice": "Good on Specials that reach several foes."
+    },
+    {
+      "id": "blade-dash",
+      "name": "Blade Dash",
+      "tags": [
+        "ares",
+        "dash"
+      ],
+      "god": "Ares",
+      "slot": "Dash",
+      "effect": "A spinning blade stays behind where your Dash began and cuts foes there.",
+      "numbers": "10 / 12 / 14 / 16 per hit",
+      "advice": "Dash off through a group, not towards it."
+    },
+    {
+      "id": "slicing-shot",
+      "name": "Slicing Shot",
+      "tags": [
+        "ares",
+        "cast"
+      ],
+      "god": "Ares",
+      "slot": "Cast",
+      "effect": "Your Cast throws a spinning blade that keeps cutting along its path.",
+      "numbers": "20 / 22 / 24 / 26 per hit",
+      "advice": "Strongest against big, slow targets."
+    },
+    {
+      "id": "slicing-flare",
+      "name": "Slicing Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "ares",
+        "cast-beowulf"
+      ],
+      "god": "Ares",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush sends out a big spinning blade for a short time.",
+      "numbers": "30 / 36 / 42 / 48 per hit",
+      "needs": "Aspect of Beowulf."
+    },
+    {
+      "id": "ares-aid",
+      "name": "Ares' Aid",
+      "tags": [
+        "ares",
+        "call"
+      ],
+      "god": "Ares",
+      "slot": "Call",
+      "effect": "You become a spinning blade for 1.2 s, or 6 s with a full gauge. Nothing can hurt you meanwhile.",
+      "numbers": "30 / 38 / 45 / 53 per hit",
+      "advice": "Stay on top of the target to land every hit."
+    },
+    {
+      "id": "curse-of-vengeance",
+      "name": "Curse of Vengeance",
+      "tags": [
+        "ares",
+        "revenge"
+      ],
+      "god": "Ares",
+      "slot": "Revenge",
+      "effect": "Getting hurt puts Doom on every foe around you.",
+      "numbers": "100 / 120 / 140 / 160 Doom damage",
+      "advice": "The strongest Revenge boon."
+    },
+    {
+      "id": "urge-to-kill",
+      "name": "Urge to Kill",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Your Attack, Special and Cast all hit harder.",
+      "numbers": "+10% / +13% / +16% / +19% damage",
+      "advice": "Fits every build."
+    },
+    {
+      "id": "battle-rage",
+      "name": "Battle Rage",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Each kill makes your next Attack or Special much stronger.",
+      "numbers": "+100% / +150% / +200% / +250% damage",
+      "advice": "For slow, heavy hits such as the bow or the Hestia rail."
+    },
+    {
+      "id": "blood-frenzy",
+      "name": "Blood Frenzy",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Losing a Death Defiance raises your damage until the fight ends.",
+      "numbers": "+15% / +23% / +30% / +38% damage",
+      "needs": "A Death Defiance (a spent one counts)."
+    },
+    {
+      "id": "black-metal",
+      "name": "Black Metal",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Blade Rifts cover a wider circle.",
+      "numbers": "+20% / +22% / +24% / +26% radius",
+      "needs": "An Ares Cast, Dash or Call boon."
+    },
+    {
+      "id": "vicious-cycle",
+      "name": "Vicious Cycle",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "ares",
+        "legendary"
+      ],
+      "god": "Ares",
+      "slot": "Legendary",
+      "effect": "Each hit in a row from a Blade Rift is stronger than the one before.",
+      "numbers": "+2 damage per hit",
+      "needs": "[Black Metal](db:boons/black-metal) or [Engulfing Vortex](db:boons/engulfing-vortex).",
+      "advice": "Excellent with any Rift that stays on its target."
+    },
+    {
+      "id": "engulfing-vortex",
+      "name": "Engulfing Vortex",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Blade Rifts pull foes in and last a little longer.",
+      "numbers": "+0.2 / +0.3 / +0.4 / +0.5 s",
+      "needs": "An Ares Cast, Dash or Call boon."
+    },
+    {
+      "id": "hunting-blades",
+      "name": "Hunting Blades",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "ares",
+        "artemis",
+        "duo"
+      ],
+      "god": "Ares + Artemis",
+      "slot": "Duo",
+      "effect": "The blade from your Cast moves faster and chases foes by itself.",
+      "needs": "[Slicing Shot](db:boons/slicing-shot) + an Artemis Attack, Special, Dash or Call boon. Not with [Freezing Vortex](db:boons/freezing-vortex). :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "One of the best Cast duos. Fire and forget."
+    },
+    {
+      "id": "dire-misfortune",
+      "name": "Dire Misfortune",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Hitting a foe that already has Doom makes the coming hit stronger.",
+      "numbers": "+10 / +12 / +14 / +16 per extra hit",
+      "needs": "An Ares Attack or Special boon.",
+      "advice": "For fast weapons. Not a good match with Merciful End."
+    },
+    {
+      "id": "impending-doom",
+      "name": "Impending Doom",
+      "tags": [
+        "ares",
+        "other"
+      ],
+      "god": "Ares",
+      "slot": "Other",
+      "effect": "Doom hits harder, but 0.5 s later.",
+      "numbers": "+60% / +65% / +70% / +75% Doom damage",
+      "needs": "An Ares Attack or Special boon or [Curse of Vengeance](db:boons/curse-of-vengeance).",
+      "advice": "Skip it if you have Merciful End, which sets Doom off at once."
+    },
+    {
+      "id": "curse-of-nausea",
+      "name": "Curse of Nausea",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "ares",
+        "dionysus",
+        "duo"
+      ],
+      "god": "Ares + Dionysus",
+      "slot": "Duo",
+      "effect": "Hangover hurts foes more often.",
+      "numbers": "Every 0.35 s, from every 0.5 s",
+      "needs": "An Ares Attack or Special boon or [Curse of Vengeance](db:boons/curse-of-vengeance) + a Dionysus Attack, Special, Dash or Call boon."
+    },
+    {
+      "id": "freezing-vortex",
+      "name": "Freezing Vortex",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "ares",
+        "demeter",
+        "duo"
+      ],
+      "god": "Ares + Demeter",
+      "slot": "Duo",
+      "effect": "Your Cast blade crawls and causes Chill, so it cuts the same foe more often.",
+      "numbers": "−15% size",
+      "needs": "[Slicing Shot](db:boons/slicing-shot) + a Demeter Attack, Special, Dash or Call boon. Not with [Hunting Blades](db:boons/hunting-blades).",
+      "advice": "Drop it right on the target. Good with Vicious Cycle.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Your Cast blade crawls, grows and causes Chill, so it cuts the same foe more often.",
+          "numbers": "+15% size"
+        }
+      }
+    },
+    {
+      "id": "deadly-strike",
+      "name": "Deadly Strike",
+      "tags": [
+        "artemis",
+        "attack"
+      ],
+      "god": "Artemis",
+      "slot": "Attack",
+      "effect": "Attacks hit harder and get a 15% chance of a critical hit.",
+      "numbers": "+20% / +26–30% / +36–40% / +46–50% Attack damage",
+      "advice": "Great on slow, strong Attacks."
+    },
+    {
+      "id": "deadly-flourish",
+      "name": "Deadly Flourish",
+      "tags": [
+        "artemis",
+        "special"
+      ],
+      "god": "Artemis",
+      "slot": "Special",
+      "effect": "Specials hit harder and get a 20% chance of a critical hit.",
+      "numbers": "+40% / +52–60% / +72–80% / +92–100% Special damage"
+    },
+    {
+      "id": "hunter-dash",
+      "name": "Hunter Dash",
+      "tags": [
+        "artemis",
+        "dash"
+      ],
+      "god": "Artemis",
+      "slot": "Dash",
+      "effect": "An Attack out of a Dash hits harder.",
+      "numbers": "+50% / +60% / +70% / +80% dash-strike damage",
+      "needs": ":spoiler[Not with Aspect of Lucifer.]",
+      "advice": "For sword, bow and fists, where dash-strikes do most of the work."
+    },
+    {
+      "id": "true-shot",
+      "name": "True Shot",
+      "tags": [
+        "artemis",
+        "cast"
+      ],
+      "god": "Artemis",
+      "slot": "Cast",
+      "effect": "Your Cast steers itself to a foe, with a 10% chance of a critical hit.",
+      "numbers": "70 / 80 / 90 / 100 damage",
+      "advice": "Easy to use: no aiming."
+    },
+    {
+      "id": "hunters-flare",
+      "name": "Hunter's Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "artemis",
+        "cast-beowulf"
+      ],
+      "god": "Artemis",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush blasts around you, with a 10% chance of a critical hit.",
+      "numbers": "55 / 63 / 71 / 79 damage",
+      "needs": "Aspect of Beowulf."
+    },
+    {
+      "id": "artemis-aid",
+      "name": "Artemis' Aid",
+      "tags": [
+        "artemis",
+        "call"
+      ],
+      "god": "Artemis",
+      "slot": "Call",
+      "effect": "Fires an arrow that tracks a foe, with a 35% chance of a critical hit. It takes only 20% of the gauge. A full gauge fires 10.",
+      "numbers": "100 / 110 / 120 / 130 per arrow",
+      "advice": "The cheapest Call."
+    },
+    {
+      "id": "pressure-points",
+      "name": "Pressure Points",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "Everything that deals damage can now score critical hits.",
+      "numbers": "+2% / +3% / +4% / +5% critical chance",
+      "advice": "Best with many small hits. Opens most other Artemis boons."
+    },
+    {
+      "id": "exit-wounds",
+      "name": "Exit Wounds",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "A foe takes damage when a Bloodstone falls out of it.",
+      "numbers": "100 / 120 / 140 / 160 damage",
+      "needs": "[Electric Shot](db:boons/electric-shot), [Flood Shot](db:boons/flood-shot), [Phalanx Shot](db:boons/phalanx-shot), [Crush Shot](db:boons/crush-shot) or [True Shot](db:boons/true-shot). Not with [Blizzard Shot](db:boons/blizzard-shot), [Slicing Shot](db:boons/slicing-shot), [Trippy Shot](db:boons/trippy-shot), [Crystal Beam](db:boons/crystal-beam) or [Curse of Drowning](db:boons/curse-of-drowning). :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "Made for the Poseidon sword, which knocks stones loose at will."
+    },
+    {
+      "id": "clean-kill",
+      "name": "Clean Kill",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "Critical hits do more damage.",
+      "numbers": "+15% / +23% / +30% / +38% critical damage",
+      "needs": "An Artemis Attack, Special, Cast or Call boon or [Pressure Points](db:boons/pressure-points). :spoiler[The Beowulf version of [True Shot](db:boons/true-shot) doesn’t count.]",
+      "advice": "Take it once you land critical hits often."
+    },
+    {
+      "id": "support-fire",
+      "name": "Support Fire",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "Casts and every Attack or Special that lands also loose a small arrow that tracks foes.",
+      "numbers": "10 / 12 / 14 / 16 per arrow",
+      "needs": "An Artemis Attack, Special, Cast, Dash or Call boon or [Pressure Points](db:boons/pressure-points).",
+      "advice": "For fast weapons."
+    },
+    {
+      "id": "hunters-mark",
+      "name": "Hunter's Mark",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "A critical hit marks another foe nearby. Your next hit on it has a much higher chance to be critical.",
+      "numbers": "+30% / +39–45% / +54–60% / +69–75% critical chance on the marked foe",
+      "needs": "An Artemis Attack, Special, Cast or Call boon or [Pressure Points](db:boons/pressure-points). :spoiler[The Beowulf version of [True Shot](db:boons/true-shot) doesn’t count.]",
+      "advice": "The best boon to add to an Artemis build. It needs a second foe nearby, so it does nothing for a lone boss."
+    },
+    {
+      "id": "hide-breaker",
+      "name": "Hide Breaker",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "Critical hits tear through armour.",
+      "numbers": "+100% / +130–150% / +200–250% / +250–270% critical damage to armour",
+      "needs": "An Artemis Attack, Special, Cast or Call boon or [Pressure Points](db:boons/pressure-points). :spoiler[The Beowulf version of [True Shot](db:boons/true-shot) doesn’t count.]",
+      "advice": "Little use against bosses without armour."
+    },
+    {
+      "id": "hunter-instinct",
+      "name": "Hunter Instinct",
+      "tags": [
+        "artemis",
+        "other"
+      ],
+      "god": "Artemis",
+      "slot": "Other",
+      "effect": "Critical hits add extra to the God Gauge.",
+      "numbers": "+0.25% / +0.3% / +0.35% / +0.4% of the gauge per critical hit",
+      "needs": "An Artemis Attack, Special or Cast boon or [Pressure Points](db:boons/pressure-points) + any Call boon. :spoiler[The Beowulf version of [True Shot](db:boons/true-shot) doesn’t count.]"
+    },
+    {
+      "id": "crystal-clarity",
+      "name": "Crystal Clarity",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "artemis",
+        "demeter",
+        "duo"
+      ],
+      "god": "Artemis + Demeter",
+      "slot": "Duo",
+      "effect": "The crystal beam hits harder and follows foes better.",
+      "numbers": "+10% Cast damage",
+      "needs": "An Artemis Attack, Special, Dash or Call boon + [Crystal Beam](db:boons/crystal-beam). :spoiler[The Beowulf version of [Crystal Beam](db:boons/crystal-beam) doesn’t count.] Not with [Cold Embrace](db:boons/cold-embrace).",
+      "advice": "Lets you drop the crystal anywhere and fight on."
+    },
+    {
+      "id": "fully-loaded",
+      "name": "Fully Loaded",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "artemis",
+        "legendary"
+      ],
+      "god": "Artemis",
+      "slot": "Legendary",
+      "effect": "You carry more Bloodstones.",
+      "numbers": "+2 Bloodstones",
+      "needs": "Two of [Exit Wounds](db:boons/exit-wounds), [Pressure Points](db:boons/pressure-points), [Support Fire](db:boons/support-fire).",
+      "advice": "Take it in any Cast build."
+    },
+    {
+      "id": "splitting-headache",
+      "name": "Splitting Headache",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "artemis",
+        "dionysus",
+        "duo"
+      ],
+      "god": "Artemis + Dionysus",
+      "slot": "Duo",
+      "effect": "Each stack of Hangover makes critical hits on that foe more likely.",
+      "numbers": "+1.5% critical chance per stack",
+      "needs": "A Dionysus Attack, Special, Dash or Call boon + an Artemis Attack, Special, Cast or Call boon. :spoiler[The Beowulf version of [True Shot](db:boons/true-shot) doesn’t count.]",
+      "advice": "Adds up with fast weapons."
+    },
+    {
+      "id": "drunken-strike",
+      "name": "Drunken Strike",
+      "tags": [
+        "dionysus",
+        "attack"
+      ],
+      "god": "Dionysus",
+      "slot": "Attack",
+      "effect": "Attacks cause Hangover: damage every 0.5 s for 4 s, up to 5 stacks.",
+      "numbers": "4 / 5 / 6 / 7 per tick and stack",
+      "advice": "Superb on fast Attacks. The damage ticks on while you dodge."
+    },
+    {
+      "id": "drunken-flourish",
+      "name": "Drunken Flourish",
+      "tags": [
+        "dionysus",
+        "special"
+      ],
+      "god": "Dionysus",
+      "slot": "Special",
+      "effect": "Specials cause Hangover: damage every 0.5 s for 4 s, up to 5 stacks.",
+      "numbers": "5 / 6 / 7 / 8 per tick and stack",
+      "advice": "Best on Specials with many hits, such as the bow."
+    },
+    {
+      "id": "drunken-dash",
+      "name": "Drunken Dash",
+      "tags": [
+        "dionysus",
+        "dash"
+      ],
+      "god": "Dionysus",
+      "slot": "Dash",
+      "effect": "Around the spot you Dash from, foes get several stacks of Hangover.",
+      "numbers": "2 / 3 / 4 / 5 per tick and stack",
+      "advice": "A quick way to full stacks. Dash through the group."
+    },
+    {
+      "id": "trippy-shot",
+      "name": "Trippy Shot",
+      "tags": [
+        "dionysus",
+        "cast"
+      ],
+      "god": "Dionysus",
+      "slot": "Cast",
+      "effect": "Your Cast is lobbed, explodes and leaves a Festive Fog cloud that stuns foes on and off for 5 s. :spoiler[With the Aspect of Hera the blast happens where your arrow lands.]",
+      "numbers": "100 / 120 / 140 / 160 damage",
+      "advice": "Good control. The lob is slow, so aim ahead."
+    },
+    {
+      "id": "trippy-flare",
+      "name": "Trippy Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "dionysus",
+        "cast-beowulf"
+      ],
+      "god": "Dionysus",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush blasts around you and leaves Festive Fog.",
+      "numbers": "100 / 120 / 140 / 160 damage",
+      "needs": "Aspect of Beowulf."
+    },
+    {
+      "id": "dionysus-aid",
+      "name": "Dionysus' Aid",
+      "tags": [
+        "dionysus",
+        "call"
+      ],
+      "god": "Dionysus",
+      "slot": "Call",
+      "effect": "Foes all around you keep gaining Hangover for 1.5 s, or 9 s with a full gauge.",
+      "numbers": "15 / 17 / 18 / 20 per tick and stack"
+    },
+    {
+      "id": "after-party",
+      "name": "After Party",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "If you end a fight below a set share of your health, you heal up to it.",
+      "numbers": "Heals up to 30% / 40% / 50% / 60%",
+      "advice": "Turns a bad fight into a fresh start. Good for beginners."
+    },
+    {
+      "id": "positive-outlook",
+      "name": "Positive Outlook",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "At 40% health or less you take less damage.",
+      "numbers": "−10% / −15% / −20% / −25% damage"
+    },
+    {
+      "id": "strong-drink",
+      "name": "Strong Drink",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "Fountains heal you fully, and each one you use raises your damage for the rest of the attempt.",
+      "numbers": "+3% / +4% / +5% / +6% damage per fountain",
+      "needs": "The fountain chamber for Tartarus, ordered from the House Contractor.",
+      "advice": "Take it early, before the first fountains."
+    },
+    {
+      "id": "black-out",
+      "name": "Black Out",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "dionysus",
+        "legendary"
+      ],
+      "god": "Dionysus",
+      "slot": "Legendary",
+      "effect": "Foes with Hangover take more damage while they stand in Festive Fog.",
+      "numbers": "+60% damage",
+      "needs": "[Trippy Shot](db:boons/trippy-shot) + a Dionysus Attack, Special, Dash or Call boon.",
+      "advice": "Strong, but the foe has to stay in the cloud."
+    },
+    {
+      "id": "high-tolerance",
+      "name": "High Tolerance",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "You take less damage while you stand in Festive Fog.",
+      "numbers": "−10–15% / −13–22% / −20–37% / −25–40% damage",
+      "needs": "[Trippy Shot](db:boons/trippy-shot)."
+    },
+    {
+      "id": "bad-influence",
+      "name": "Bad Influence",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "Your damage rises while 3 or more foes have Hangover.",
+      "numbers": "+50% / +65–75% / +90–100% / +115–125% damage",
+      "needs": "A Dionysus Attack, Special, Dash or Call boon.",
+      "advice": "Good for rooms, of no use against a lone boss."
+    },
+    {
+      "id": "numbing-sensation",
+      "name": "Numbing Sensation",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "Hangover also slows foes for 4 s.",
+      "numbers": "−15% / −19–22% / −30–33% / −37% move speed",
+      "needs": "A Dionysus Attack, Special, Dash or Call boon."
+    },
+    {
+      "id": "peer-pressure",
+      "name": "Peer Pressure",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "Foes with Hangover pass it to others near them every 4 s.",
+      "numbers": "4 / 5–6 / 7–8 / 9–10 per tick and stack",
+      "needs": "A Dionysus Attack, Special or Dash boon.",
+      "advice": "Weak on its own. Rooms are already easy with Hangover."
+    },
+    {
+      "id": "ice-wine",
+      "name": "Ice Wine",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "dionysus",
+        "demeter",
+        "duo"
+      ],
+      "god": "Dionysus + Demeter",
+      "slot": "Duo",
+      "effect": "Your Cast explodes as icy fog that also causes Chill.",
+      "numbers": "+30% blast damage",
+      "needs": "A Demeter Attack, Special, Dash or Call boon + [Trippy Shot](db:boons/trippy-shot). Not with [Blizzard Shot](db:boons/blizzard-shot).",
+      "advice": "Full Chill comes fast, which feeds Arctic Blast."
+    },
+    {
+      "id": "quick-favor",
+      "name": "Quick Favor",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "The God Gauge slowly fills by itself in fights.",
+      "numbers": "1% every 2 / 1.5 / 1 / 0.5 s",
+      "needs": "Any Call boon.",
+      "advice": "Epic and better give many extra Calls."
+    },
+    {
+      "id": "side-hustle",
+      "name": "Side Hustle",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "You get some obols in every new chamber.",
+      "numbers": "+10 / +13 / +16 / +19 obols",
+      "advice": "Good early, worthless late."
+    },
+    {
+      "id": "auto-reload",
+      "name": "Auto Reload",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Bloodstones regrow faster.",
+      "numbers": "2.8 / 2.5 / 2.3 / 2 s per stone (3 s without it)",
+      "needs": "The Stygian Soul talent.",
+      "advice": "Take it in any Cast build with Stygian Soul. Times are for the talent at rank 2."
+    },
+    {
+      "id": "second-wind",
+      "name": "Second Wind",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Using your Call gives you dodge chance and move speed for 10 s.",
+      "numbers": "+30% / +33% / +36% / +39% dodge and speed",
+      "needs": "Any Call boon.",
+      "advice": "Good with a cheap Call used often."
+    },
+    {
+      "id": "swift-strike",
+      "name": "Swift Strike",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Your Attack comes out faster.",
+      "numbers": "10% / 20% / 30% / 40% faster",
+      "advice": "Take it on every slow Attack. One of the best Hermes boons."
+    },
+    {
+      "id": "swift-flourish",
+      "name": "Swift Flourish",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Your Special comes out faster.",
+      "numbers": "10% / 20% / 30% / 40% faster",
+      "advice": "Take it if the Special is your main damage."
+    },
+    {
+      "id": "quick-recovery",
+      "name": "Quick Recovery",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Dash right after you get hurt to win back part of the health.",
+      "numbers": "30% / 40% / 50% / 60% of the damage",
+      "advice": "You Dash after a hit anyway, so it saves a lot of health."
+    },
+    {
+      "id": "greater-haste",
+      "name": "Greater Haste",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "You walk and run faster.",
+      "numbers": "+20% / +30% / +40% / +50% move speed",
+      "advice": "Pairs with Rush Delivery."
+    },
+    {
+      "id": "hyper-sprint",
+      "name": "Hyper Sprint",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "After a Dash you run at double speed for a moment, take less damage and cannot be interrupted.",
+      "numbers": "0.5 / 0.6 / 0.7 / 0.9 s"
+    },
+    {
+      "id": "flurry-cast",
+      "name": "Flurry Cast",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Hold Cast to throw all your stones quickly.",
+      "numbers": "20% / 40% / 60% / 80% faster",
+      "needs": "The Infernal Soul talent. Not with Aspect of Hera. :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "For Cast builds with four or more stones."
+    },
+    {
+      "id": "greatest-reflex",
+      "name": "Greatest Reflex",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "More Dashes in a row before you have to wait.",
+      "numbers": "+1 / +2 / +3 / +4 Dashes",
+      "advice": "The best Hermes boon for staying alive."
+    },
+    {
+      "id": "greater-evasion",
+      "name": "Greater Evasion",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Some hits simply miss you.",
+      "numbers": "10% / 15% / 20% / 25% dodge chance",
+      "advice": "Good on every build."
+    },
+    {
+      "id": "quick-reload",
+      "name": "Quick Reload",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Bloodstones fall out of foes sooner.",
+      "numbers": "5 / 3.3 / 2.5 / 2 s until they drop (16 s without it)",
+      "needs": "The Infernal Soul talent. Not with [Slicing Shot](db:boons/slicing-shot), [Trippy Shot](db:boons/trippy-shot), [Crystal Beam](db:boons/crystal-beam) or [Curse of Drowning](db:boons/curse-of-drowning). :spoiler[Not with Aspect of Beowulf.]",
+      "advice": "The first Hermes boon for a Cast build with Infernal Soul."
+    },
+    {
+      "id": "greater-recall",
+      "name": "Greater Recall",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "hermes",
+        "legendary"
+      ],
+      "god": "Hermes",
+      "slot": "Legendary",
+      "effect": "Bloodstones on the floor fly back to you at once.",
+      "numbers": "No delay",
+      "needs": "[Flurry Cast](db:boons/flurry-cast), [Quick Reload](db:boons/quick-reload) or the Lambent Plume keepsake + the Infernal Soul talent.",
+      "advice": "Turns Infernal Soul into a rapid fire Cast."
+    },
+    {
+      "id": "rush-delivery",
+      "name": "Rush Delivery",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "hermes",
+        "other"
+      ],
+      "god": "Hermes",
+      "slot": "Other",
+      "effect": "Extra move speed also counts as extra damage.",
+      "numbers": "50% / 75% / 100% / 125% of your speed bonus",
+      "needs": "[Greater Haste](db:boons/greater-haste), [Hyper Sprint](db:boons/hyper-sprint) or the Lambent Plume keepsake.",
+      "advice": "Stronger the faster you already are."
+    },
+    {
+      "id": "bad-news",
+      "name": "Bad News",
+      "firstSeen": "05-elysium",
+      "tags": [
+        "hermes",
+        "legendary"
+      ],
+      "god": "Hermes",
+      "slot": "Legendary",
+      "effect": "Casts hit harder on foes that have no Bloodstone stuck in them.",
+      "numbers": "+50% Cast damage",
+      "needs": "[Auto Reload](db:boons/auto-reload) or the Lambent Plume keepsake + the Stygian Soul talent. Not with [Greater Recall](db:boons/greater-recall).",
+      "advice": "With Stygian Soul the stones never stick, so nearly every Cast gains."
+    },
+    {
+      "id": "frost-strike",
+      "name": "Frost Strike",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "attack"
+      ],
+      "god": "Demeter",
+      "slot": "Attack",
+      "effect": "Attacks hit harder and add Chill: each stack slows a foe by 4% for 8 s, up to 10.",
+      "numbers": "+40% / +52–60% / +72–80% / +92–100% Attack damage",
+      "advice": "Slower foes are easier to read. A good Attack for learning bosses."
+    },
+    {
+      "id": "frost-flourish",
+      "name": "Frost Flourish",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "special"
+      ],
+      "god": "Demeter",
+      "slot": "Special",
+      "effect": "Specials hit harder and add Chill: each stack slows a foe by 4% for 8 s, up to 10.",
+      "numbers": "+60% / +78–90% / +108–120% / +138–150% Special damage"
+    },
+    {
+      "id": "mistral-dash",
+      "name": "Mistral Dash",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "dash"
+      ],
+      "god": "Demeter",
+      "slot": "Dash",
+      "effect": "Dashing sends a cold gust ahead of you that adds Chill.",
+      "numbers": "15 / 23 / 30 / 38 damage",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Dashing sends a cold gust ahead of you that adds Chill. It hits three times.",
+          "numbers": "15 / 23 / 30 / 38 per hit",
+          "advice": "A strong Dash boon: three quick stacks of Chill."
+        }
+      }
+    },
+    {
+      "id": "crystal-beam",
+      "name": "Crystal Beam",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "cast"
+      ],
+      "god": "Demeter",
+      "slot": "Cast",
+      "effect": "Your Cast places a crystal that fires a beam for 5 s.",
+      "numbers": "8 / 9 / 10 / 12 every 0.2 s",
+      "advice": "Place it, then fight on. Good on foes that stand still."
+    },
+    {
+      "id": "icy-flare",
+      "name": "Icy Flare",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "demeter",
+        "cast-beowulf"
+      ],
+      "god": "Demeter",
+      "slot": "Cast (Beowulf)",
+      "effect": "A Cast loaded into your rush blasts around you and adds Chill.",
+      "numbers": "70 / 80 / 90 / 100 damage",
+      "needs": "Aspect of Beowulf."
+    },
+    {
+      "id": "demeters-aid",
+      "name": "Demeter's Aid",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "call"
+      ],
+      "god": "Demeter",
+      "slot": "Call",
+      "effect": "Leaves a storm that grows for 5 s, or 10 s with a full gauge, and adds Chill.",
+      "numbers": "10 / 11 / 12 / 13 every 0.25 s",
+      "advice": "Place it under a boss that is busy.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Leaves a storm that grows for 5 s, or 10 s with a full gauge, and adds Chill. It grows 50% faster.",
+          "numbers": "15 / 17 / 18 / 20 every 0.25 s"
+        }
+      }
+    },
+    {
+      "id": "snow-burst",
+      "name": "Snow Burst",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "Every Cast also blasts foes close to you and adds Chill.",
+      "numbers": "40 / 50 / 60 / 70 damage",
+      "advice": "For Cast builds with many stones. Stay close."
+    },
+    {
+      "id": "ravenous-will",
+      "name": "Ravenous Will",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "With no Bloodstones left to throw, you deal more damage and take 10% less.",
+      "numbers": "+10% / +20% / +30% / +40% damage",
+      "advice": "Throw your stones first, then fight. Very good on any build that ignores its Cast."
+    },
+    {
+      "id": "frozen-touch",
+      "name": "Frozen Touch",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "revenge"
+      ],
+      "god": "Demeter",
+      "slot": "Revenge",
+      "effect": "The foe that hurts you takes damage and goes straight to full Chill.",
+      "numbers": "10 / 15 / 20 / 25 damage"
+    },
+    {
+      "id": "glacial-glare",
+      "name": "Glacial Glare",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "The crystal fires for longer and its beam adds Chill.",
+      "numbers": "+2 / +2.4 / +2.8 / +3.2 s",
+      "needs": "[Crystal Beam](db:boons/crystal-beam). :spoiler[The Beowulf version of [Crystal Beam](db:boons/crystal-beam) doesn’t count.]",
+      "advice": "Take it as soon as you use Crystal Beam."
+    },
+    {
+      "id": "winter-harvest",
+      "name": "Winter Harvest",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "legendary"
+      ],
+      "god": "Demeter",
+      "slot": "Legendary",
+      "effect": "Foes with Chill die at 10% health. The burst hurts and chills others.",
+      "numbers": "50 burst damage",
+      "needs": "Two of [Arctic Blast](db:boons/arctic-blast), [Ravenous Will](db:boons/ravenous-will), [Killing Freeze](db:boons/killing-freeze).",
+      "advice": "Works on bosses too, but only on their last health bar."
+    },
+    {
+      "id": "arctic-blast",
+      "name": "Arctic Blast",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "The tenth stack of Chill sets off a blast around the foe, then the stacks start over.",
+      "numbers": "80 / 90 / 100 / 110 per blast",
+      "needs": "A Demeter Attack, Special, Dash or Call boon or [Snow Burst](db:boons/snow-burst). :spoiler[[Icy Flare](db:boons/icy-flare) counts too.]",
+      "advice": "Best with fast hits.",
+      "variants": {
+        "mod:pony-balance": {
+          "needs": "A Demeter Attack, Special, Dash or Call boon, [Snow Burst](db:boons/snow-burst) or [Glacial Glare](db:boons/glacial-glare). :spoiler[[Icy Flare](db:boons/icy-flare) counts too.]"
+        }
+      }
+    },
+    {
+      "id": "killing-freeze",
+      "name": "Killing Freeze",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "While every foe has Chill, all are slower still and lose health every 0.5 s.",
+      "numbers": "20 / 25 / 30 / 35 per tick, 10% / 12% / 15% / 17% slower",
+      "needs": "A Demeter Attack, Special, Dash or Call boon or [Snow Burst](db:boons/snow-burst). :spoiler[[Icy Flare](db:boons/icy-flare) counts too.]",
+      "advice": "Very good against a lone boss: one chilled foe is all of them.",
+      "variants": {
+        "mod:pony-balance": {
+          "needs": "A Demeter Attack, Special, Dash or Call boon, [Snow Burst](db:boons/snow-burst) or [Glacial Glare](db:boons/glacial-glare). :spoiler[[Icy Flare](db:boons/icy-flare) counts too.]"
+        }
+      }
+    },
+    {
+      "id": "strike",
+      "name": "Strike",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Your Attack hits harder.",
+      "numbers": "+30–40% / +45–60% / +60–80% Attack damage",
+      "advice": "Take it if the Attack is your main damage."
+    },
+    {
+      "id": "shot",
+      "name": "Shot",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Your Cast hits harder.",
+      "numbers": "+30–40% / +45–60% / +60–80% Cast damage"
+    },
+    {
+      "id": "grasp",
+      "name": "Grasp",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "You carry one more Bloodstone.",
+      "numbers": "+1 Bloodstone",
+      "advice": "Good for every Cast build."
+    },
+    {
+      "id": "soul",
+      "name": "Soul",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Your maximum health rises.",
+      "numbers": "+30–40 / +45–60 / +60–80 health",
+      "advice": "Always safe."
+    },
+    {
+      "id": "favor",
+      "name": "Favor",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Boons are more often Rare or better.",
+      "numbers": "+11–20% / +17–30% / +22–40% chance",
+      "advice": "Better the earlier you find it."
+    },
+    {
+      "id": "affluence",
+      "name": "Affluence",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "You get more from every pile of obols.",
+      "numbers": "+30–50% / +45–75% / +60–100% obols"
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "You get more Darkness and Gemstones.",
+      "numbers": "+50–80% / +75–120% / +100–160% Darkness and Gemstones",
+      "advice": "For gathering attempts."
+    },
+    {
+      "id": "flourish",
+      "name": "Flourish",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Your Special hits harder.",
+      "numbers": "+30–60% / +45–90% / +60–120% Special damage",
+      "advice": "Take it if the Special is your main damage."
+    },
+    {
+      "id": "lunge",
+      "name": "Lunge",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Your dash-strike hits harder.",
+      "numbers": "+40–60% / +60–90% / +80–120% dash-strike damage",
+      "needs": ":spoiler[Not with Aspect of Lucifer.]",
+      "advice": "Great for sword, bow and fists."
+    },
+    {
+      "id": "defiance",
+      "name": "Defiance",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "One more Death Defiance for this attempt. It brings you back at half health.",
+      "numbers": "+1 use",
+      "needs": "Another Chaos blessing.",
+      "advice": "Rare. Always take it."
+    },
+    {
+      "id": "ambush",
+      "name": "Ambush",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Hits from behind do more damage.",
+      "numbers": "+60–80% / +90–120% / +120–160% damage from behind",
+      "needs": "The Shadow Presence talent.",
+      "advice": "Casts and shots count too, if they land in the back."
+    },
+    {
+      "id": "assault",
+      "name": "Assault",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "blessing"
+      ],
+      "god": "Chaos",
+      "slot": "Blessing",
+      "effect": "Foes at full health take more damage.",
+      "numbers": "+30–50% / +45–75% / +60–100% damage",
+      "needs": "The Fiery Presence talent.",
+      "advice": "Helps clear rooms, not bosses."
+    },
+    {
+      "id": "paupers",
+      "name": "Pauper's",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "You earn no obols.",
+      "numbers": "3–4 fights",
+      "advice": "One of the mildest curses."
+    },
+    {
+      "id": "slippery",
+      "name": "Slippery",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Dropped Bloodstones cannot be picked up for 10 to 15 s.",
+      "numbers": "3–4 fights",
+      "needs": "The Infernal Soul talent.",
+      "advice": "Harmless unless you rely on your Cast."
+    },
+    {
+      "id": "maimed",
+      "name": "Maimed",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Every Attack costs you health.",
+      "numbers": "3–5 health per Attack, 3–4 fights",
+      "advice": "Avoid it, unless you can fight with Special and Cast."
+    },
+    {
+      "id": "flayed",
+      "name": "Flayed",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Every Special costs you health.",
+      "numbers": "3–5 health per Special, 3–4 fights",
+      "advice": "Fine if you can leave your Special alone."
+    },
+    {
+      "id": "addled",
+      "name": "Addled",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Every Cast costs you health.",
+      "numbers": "3–5 health per Cast, 3–4 fights",
+      "advice": "Easy: stop using your Cast for a while."
+    },
+    {
+      "id": "caustic",
+      "name": "Caustic",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Foes throw a bomb at you as they die.",
+      "numbers": "3–4 fights",
+      "advice": "Keep moving after each kill. Risky at low health."
+    },
+    {
+      "id": "enshrouded",
+      "name": "Enshrouded",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Doors do not show their reward.",
+      "numbers": "4–5 chambers",
+      "advice": "Take it near the end of a region, where the doors matter less."
+    },
+    {
+      "id": "excruciating",
+      "name": "Excruciating",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Foes hurt you more.",
+      "numbers": "+20–50% damage taken, 3–4 fights",
+      "advice": "Not before a boss."
+    },
+    {
+      "id": "abyssal",
+      "name": "Abyssal",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Traps hurt you far more.",
+      "numbers": "+200–400% trap damage, 3–4 fights",
+      "advice": "Mild in most rooms, dangerous in the Temple of Styx."
+    },
+    {
+      "id": "atrophic",
+      "name": "Atrophic",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Your maximum health is lower.",
+      "numbers": "−25–49 health, 3–4 fights",
+      "advice": "Avoid it when you are already low."
+    },
+    {
+      "id": "slothful",
+      "name": "Slothful",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "You move slower. Your Dash still works.",
+      "numbers": "−40–60% move speed, 3–4 fights",
+      "advice": "Dash instead of walking."
+    },
+    {
+      "id": "roiling",
+      "name": "Roiling",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "More foes appear in normal fights.",
+      "numbers": "+30–80% foes, 3–4 fights",
+      "advice": "Fine with a build that clears groups."
+    },
+    {
+      "id": "halting",
+      "name": "Halting",
+      "firstSeen": "02-nectar-and-arms",
+      "tags": [
+        "chaos",
+        "curse"
+      ],
+      "god": "Chaos",
+      "slot": "Curse",
+      "effect": "Your Dash is shorter.",
+      "numbers": "−20–50% Dash distance, 3–4 fights",
+      "advice": "You still cannot be hurt during it. Dash twice."
+    },
+    {
+      "id": "deathless-stand",
+      "name": "Deathless Stand",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Death Defiance keeps you safe from harm for longer. Also gives back one used Death Defiance.",
+      "numbers": "+2 / +2.5 / +3 / +3.5 s",
+      "needs": "A Death Defiance (a spent one counts).",
+      "advice": "Take it when a Death Defiance is spent."
+    },
+    {
+      "id": "last-stand",
+      "name": "Last Stand",
+      "tags": [
+        "athena",
+        "other"
+      ],
+      "god": "Athena",
+      "slot": "Other",
+      "effect": "Death Defiance brings you back with more health. Also gives back one used Death Defiance.",
+      "numbers": "+10% / +12% / +14% / +16% of maximum health",
+      "needs": "A Death Defiance (a spent one counts).",
+      "advice": "Take it when a Death Defiance is spent."
+    },
+    {
+      "id": "sunken-treasure",
+      "name": "Sunken Treasure",
+      "tags": [
+        "poseidon",
+        "other"
+      ],
+      "god": "Poseidon",
+      "slot": "Other",
+      "effect": "Drops obols, Darkness, Gemstones and a little healing, sometimes Nectar.",
+      "numbers": "90 / 117 / 144 / 171 obols, plus the rest",
+      "advice": "Pick it if you need obols for a shop. Also a step to Huge Catch."
+    },
+    {
+      "id": "nourished-soul",
+      "name": "Nourished Soul",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "Everything that heals you heals more. Also heals you once right away.",
+      "numbers": "+30% / +32% / +35% / +37% healing",
+      "advice": "Good early, better with a healing keepsake or hammer.",
+      "variants": {
+        "mod:pony-balance": {
+          "advice": "Good early. Not offered with Lasting Consequences at rank 4."
+        }
+      }
+    },
+    {
+      "id": "rare-crop",
+      "name": "Rare Crop",
+      "firstSeen": "07-first-escape",
+      "tags": [
+        "demeter",
+        "other"
+      ],
+      "god": "Demeter",
+      "slot": "Other",
+      "effect": "Some of your boons, picked at random, drop to Common. Every 3 fights they rise one rarity.",
+      "numbers": "1 / 2 / 3 boons",
+      "needs": "A boon that can still rise in rarity.",
+      "advice": "Only early, while your boons are still Common."
+    },
+    {
+      "id": "premium-vintage",
+      "name": "Premium Vintage",
+      "tags": [
+        "dionysus",
+        "other"
+      ],
+      "god": "Dionysus",
+      "slot": "Other",
+      "effect": "Every Nectar you pick up also raises your maximum health. You get one Nectar now.",
+      "numbers": "+20 / +25 / +30 / +35 health per Nectar",
+      "advice": "Fine when you collect Nectar anyway."
+    }
+  ]
+}

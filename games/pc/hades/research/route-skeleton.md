@@ -361,7 +361,7 @@ Skelly’s last prize and the hardest clear in the guide.
 
 ## 42-max-companions · Companions to rank 5 (300m)
 
-90 Ambrosia across the six.
+60 Ambrosia across the six.
 
 - Rank up all six · grind, optional: Battie: rank 5, Mort: rank 5, Shady: rank 5, Fidi: rank 5, Antos: rank 5, Rib: rank 5
 

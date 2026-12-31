@@ -42,3 +42,13 @@ Not opened: Reddit (refused), HowLongToBeat (refused). SteamDB answered 403. Non
 | C17, C25 | Pact guides: gamerofpassion.com, neoseeker.com | 2026-12; 2020-10 | partly; full | combat |
 
 C6, C9, C11, C12, C16, C19 to C21 were read in part or only as search extracts and support no conclusion alone (`source-notes/r-combat.md`). No video was watched; transcripts did not load.
+
+### Mods and later combat sources
+
+| ID | Source | Version | Capture | Used by |
+|---|---|---|---|---|
+| M1 | Mod files: PonyQOL, PonyAB, RoomSecretIndicator, Electro's Tweaks, Mod Importer, ModUtil (authors' GitHub) | commits in mods.md | complete, in `mods/source` and `mods/loaders` (git-ignored) | mods.md, handbook 01b and 01c, variants |
+| X | Extra combat pages listed in `source-notes/r-extra.md` | see note | read, not saved | handbook 14 to 17, foes list |
+| X2 | Outsider Gaming, Hades controls guide | undated | search summary only, page not opened | default buttons in 00-setup; the step defers to the game's Controls screen |
+
+Data audit: `source-notes/tools/audit.mjs`, results in audit.md.

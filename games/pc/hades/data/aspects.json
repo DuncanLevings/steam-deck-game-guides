@@ -1,0 +1,447 @@
+{
+  "id": "aspects",
+  "entries": [
+    {
+      "id": "sword-zagreus",
+      "name": "Aspect of Zagreus (Sword)",
+      "firstSeen": "06-styx",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Faster Attack and faster movement.",
+      "ranks": "+3% / +6% / +9% / +12% / +15%",
+      "costs": "1 / 1 / 1 / 1 / 1",
+      "total": 5,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Cast first, then Special, then dash-strikes. Put a shove on your Dash and a percentage boon on the Attack.",
+      "variants": {
+        "mod:electros-tweaks": {
+          "ranks": "+10% / +15% / +17% / +20% / +22%"
+        }
+      }
+    },
+    {
+      "id": "sword-nemesis",
+      "name": "Aspect of Nemesis",
+      "firstSeen": "06-styx",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "For 3 s after your Special, Attacks can score critical hits.",
+      "ranks": "+15% / +19% / +23% / +26% / +30% critical chance",
+      "costs": "1 / 2 / 3 / 4 / 5",
+      "total": 15,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Special, then dash-strikes until the time runs out, and repeat. Artemis or Aphrodite on the Attack.",
+      "variants": {
+        "mod:pony-balance": {
+          "play": "Special, then dash-strikes or the full combo: the Thrust starts twice as fast and no longer shoves foes away. Artemis or Aphrodite on the Attack."
+        }
+      }
+    },
+    {
+      "id": "sword-poseidon",
+      "name": "Aspect of Poseidon",
+      "firstSeen": "06-styx",
+      "tags": [
+        "stygian-blade"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "Your Special knocks Bloodstones out of foes. Casts hit harder.",
+      "ranks": "+10% / +20% / +30% / +40% / +50% Cast damage",
+      "costs": "2 / 2 / 3 / 4 / 5",
+      "total": 16,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Throw every stone, Special to knock them loose, collect them by dashing through. Take the Infernal Soul talent and Exit Wounds.",
+      "variants": {
+        "mod:pony-balance": {
+          "play": "Throw every stone, Special to knock them loose, collect them by dashing through. The Thrust starts twice as fast and no longer shoves foes away. Take the Infernal Soul talent and Exit Wounds."
+        }
+      }
+    },
+    {
+      "id": "sword-arthur",
+      "name": "Aspect of Arthur",
+      "firstSeen": "24-hidden-aspects-1",
+      "tags": [
+        "stygian-blade",
+        "hidden"
+      ],
+      "weapon": "Stygian Blade",
+      "effect": "+50 maximum health. Slow, huge Attacks. The Special leaves a circle that slows foes and makes them deal less damage while you stand in it.",
+      "ranks": "−20% / −25% / −30% / −35% / −40% damage taken in the circle",
+      "costs": "3 / 3 / 3 / 3 / 3",
+      "total": 15,
+      "unlock": "Nyx reveals it. Hear about the hidden spear aspect first, then spend five Titan Blood on this weapon.",
+      "play": "Place the circle, stand in it and finish the full Attack combo. Do not rely on dash-strikes. Swift Strike helps a lot."
+    },
+    {
+      "id": "bow-zagreus",
+      "name": "Aspect of Zagreus (Bow)",
+      "firstSeen": "06-styx",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Attacks can score critical hits.",
+      "ranks": "+3% / +6% / +9% / +12% / +15% critical chance",
+      "costs": "1 / 1 / 1 / 1 / 1",
+      "total": 5,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Dash, let go at the flash, repeat: a dash-strike draws much faster. Artemis on the Attack adds to the critical chance.",
+      "variants": {
+        "mod:electros-tweaks": {
+          "effect": "Attacks can score critical hits. Some hits miss you.",
+          "ranks": "+5% / +7% / +8% / +10% / +12% critical and dodge chance"
+        }
+      }
+    },
+    {
+      "id": "bow-chiron",
+      "name": "Aspect of Chiron",
+      "firstSeen": "06-styx",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Your Special chases the foe you last hit with an Attack. It looses fewer arrows than the 9 of the plain bow at first.",
+      "ranks": "4 / 5 / 6 / 7 / 8 arrows",
+      "costs": "1 / 2 / 3 / 4 / 5",
+      "total": 15,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "One arrow to mark the target, then only Specials while you dodge. Dionysus or Artemis on the Special."
+    },
+    {
+      "id": "bow-hera",
+      "name": "Aspect of Hera",
+      "firstSeen": "06-styx",
+      "tags": [
+        "heart-seeking-bow"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "Your Casts load into the next Attack and go off where the arrow hits. Bloodstones drop from foes sooner.",
+      "ranks": "10 / 8 / 6.67 / 6.15 / 5 s until they drop",
+      "costs": "2 / 2 / 3 / 4 / 5",
+      "total": 16,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Load only as many Casts as the target needs, then shoot from afar. A strong Cast boon matters most."
+    },
+    {
+      "id": "bow-rama",
+      "name": "Aspect of Rama",
+      "firstSeen": "24-hidden-aspects-1",
+      "tags": [
+        "heart-seeking-bow",
+        "hidden"
+      ],
+      "weapon": "Heart-Seeking Bow",
+      "effect": "The Special links the foes it hits for 7 s. Damage from your Attack on one also hurts the others. The Attack is wide and strong, but slower to draw.",
+      "ranks": "30% / 38% / 45% / 53% / 60% of the damage shared",
+      "costs": "3 / 3 / 3 / 3 / 3",
+      "total": 15,
+      "unlock": "Artemis reveals it. Hear about the hidden spear aspect first, then spend five Titan Blood on this weapon.",
+      "play": "Tap the Special to link several foes, then hit the biggest with a dash-strike. Artemis or Aphrodite on the Attack."
+    },
+    {
+      "id": "shield-zagreus",
+      "name": "Aspect of Zagreus (Shield)",
+      "firstSeen": "06-styx",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Attack and dash-strike hit harder.",
+      "ranks": "+3 / +6 / +9 / +12 / +15 damage",
+      "costs": "1 / 1 / 1 / 1 / 1",
+      "total": 5,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Block, Bull Rush through danger, then dash-strike. Hold the shield up whenever you are unsure.",
+      "variants": {
+        "mod:electros-tweaks": {
+          "effect": "Attack and dash-strike hit harder. You take less damage.",
+          "ranks": "+5 / +7 / +8 / +10 / +12 damage and −5% / −7% / −8% / −10% / −12% damage taken"
+        },
+        "mod:pony-balance": {
+          "play": "Block, Bull Rush through danger, then dash-strike. The damage bonus also counts for the shield throw."
+        }
+      }
+    },
+    {
+      "id": "shield-chaos",
+      "name": "Aspect of Chaos",
+      "firstSeen": "06-styx",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "After a Bull Rush, your next Special throws extra shields.",
+      "ranks": "+1 / +2 / +3 / +4 / +5 shields",
+      "costs": "1 / 2 / 3 / 4 / 5",
+      "total": 15,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Rush into the target and throw at point blank, so all shields hit. Dionysus or Zeus on the Special.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "After a Bull Rush, your next Special throws extra shields. They fly out in a star and bounce twice.",
+          "play": "Rush into a group and throw. Dionysus or Zeus on the Special."
+        }
+      }
+    },
+    {
+      "id": "shield-zeus",
+      "name": "Aspect of Zeus",
+      "firstSeen": "06-styx",
+      "tags": [
+        "shield-of-chaos"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "The Special sends out a slow disc that keeps hitting where it hangs. You can still Attack and block meanwhile.",
+      "ranks": "8 / 13 / 19 / 24 / 30 damage per hit",
+      "costs": "2 / 2 / 3 / 4 / 5",
+      "total": 16,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Leave the disc on the target, Attack or block, press Special to call it back. Zeus or Dionysus on the Special. Strong at rank 1."
+    },
+    {
+      "id": "shield-beowulf",
+      "name": "Aspect of Beowulf",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "shield-of-chaos",
+        "hidden"
+      ],
+      "weapon": "Shield of Chaos",
+      "effect": "Casts load into your Bull Rush and all go off when it hits. The rush hits harder in a wider area. You take 10% more damage.",
+      "ranks": "+20% / +40% / +60% / +80% / +100% rush damage and area",
+      "costs": "3 / 3 / 3 / 3 / 3",
+      "total": 15,
+      "unlock": "Chaos reveals it. Hear about the hidden spear aspect first, then spend five Titan Blood on this weapon.",
+      "play": "Load the stones, rush, collect them, repeat. Aphrodite for the Cast, Snow Burst if you find it."
+    },
+    {
+      "id": "spear-zagreus",
+      "name": "Aspect of Zagreus (Spear)",
+      "firstSeen": "06-styx",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "The Special hits harder, flies farther and faster.",
+      "ranks": "+10% / +14% / +18% / +21% / +25% damage, range and speed",
+      "costs": "1 / 1 / 1 / 1 / 1",
+      "total": 5,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Use the long reach: line foes up and dash-strike. A good hammer decides how strong it gets, so look for hammers early.",
+      "variants": {
+        "mod:electros-tweaks": {
+          "effect": "Every spear hit is stronger and can be critical. The throw flies farther.",
+          "ranks": "+5% / +8% / +10% / +13% / +15% damage, throw range and critical chance"
+        }
+      }
+    },
+    {
+      "id": "spear-achilles",
+      "name": "Aspect of Achilles",
+      "firstSeen": "06-styx",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "After a throw, press Special again to rush to your spear. Your next 4 Attacks or Casts are stronger.",
+      "ranks": "+50% / +75% / +100% / +125% / +150% damage",
+      "costs": "1 / 2 / 3 / 4 / 5",
+      "total": 15,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Throw, rush, spend the 4 strong hits, repeat. Nothing hurts you during the rush, so it is an escape too."
+    },
+    {
+      "id": "spear-hades",
+      "name": "Aspect of Hades",
+      "firstSeen": "06-styx",
+      "tags": [
+        "eternal-spear"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "The Spin Attack marks foes for 10 s. Marked foes take more from your Attack and Special.",
+      "ranks": "+30% / +60% / +90% / +120% / +150% damage",
+      "costs": "2 / 2 / 3 / 4 / 5",
+      "total": 16,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "A short spin to mark everything, then Attack. Quick Spin is the hammer to hope for.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "The Spin Attack marks foes for 10 s. Marked foes take more from everything you do.",
+          "play": "A short spin to mark everything, then use all you have: Casts, dashes and Calls count too. Quick Spin is the hammer to hope for."
+        }
+      }
+    },
+    {
+      "id": "spear-guan-yu",
+      "name": "Aspect of Guan Yu",
+      "firstSeen": "13-administrative-chamber",
+      "tags": [
+        "eternal-spear",
+        "hidden"
+      ],
+      "weapon": "Eternal Spear",
+      "effect": "Your maximum health and healing are cut. The Spin Attack flies ahead and heals 1 per hit. The Special goes through foes.",
+      "ranks": "−70% / −65% / −60% / −55% / −50% health and healing",
+      "costs": "3 / 3 / 3 / 3 / 3",
+      "total": 15,
+      "unlock": "Achilles reveals it. Open five aspects and meet the last boss, then talk to him.",
+      "play": "Special for damage, dash-strikes between, spins to heal. Leave it alone until you can rank it up.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Your maximum health and healing are cut. Attack 60 / 80 / 200, dash-strike 50, Special 60. The Spin Attack flies ahead and heals 1 per hit. The Special goes through foes."
+        }
+      }
+    },
+    {
+      "id": "fist-zagreus",
+      "name": "Aspect of Zagreus (Fists)",
+      "firstSeen": "06-styx",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Some hits miss you.",
+      "ranks": "5% / 8% / 10% / 13% / 15% dodge chance",
+      "costs": "1 / 1 / 1 / 1 / 1",
+      "total": 5,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Dash-strike, a few punches, dash again. Let go of Attack when you need the Dash to dodge. Zeus on the Attack.",
+      "variants": {
+        "mod:electros-tweaks": {
+          "effect": "You hit harder, and some hits miss you.",
+          "ranks": "+10% / +13% / +15% / +18% / +20% damage and dodge chance"
+        }
+      }
+    },
+    {
+      "id": "fist-talos",
+      "name": "Aspect of Talos",
+      "firstSeen": "06-styx",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "The Special pulls a foe to you for 20 damage. For 6 s that foe takes more from Attack and Cast.",
+      "ranks": "+10% / +20% / +30% / +40% / +50% damage",
+      "costs": "1 / 2 / 3 / 4 / 5",
+      "total": 15,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Pull, punch, Cast, pull again. The best fists for a Cast boon."
+    },
+    {
+      "id": "fist-demeter",
+      "name": "Aspect of Demeter",
+      "firstSeen": "06-styx",
+      "tags": [
+        "twin-fists"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "After 12 hits, your next Special lands more hits.",
+      "ranks": "+1 / +2 / +3 / +4 / +5 hits",
+      "costs": "2 / 2 / 3 / 4 / 5",
+      "total": 16,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Punch until it is ready and keep it for armour or a boss opening. The best aspect for Merciful End."
+    },
+    {
+      "id": "fist-gilgamesh",
+      "name": "Aspect of Gilgamesh",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "twin-fists",
+        "hidden"
+      ],
+      "weapon": "Twin Fists",
+      "effect": "Two more Dashes, each a quarter shorter. The Special out of a Dash puts Maim on a foe: it takes 50% more damage and bursts after 4 s. You take 25% more damage meanwhile.",
+      "ranks": "100 / 175 / 250 / 325 / 400 Maim damage",
+      "costs": "3 / 3 / 3 / 3 / 3",
+      "total": 15,
+      "unlock": "Asterius reveals it. Hear about the hidden spear aspect first, then spend five Titan Blood on this weapon.",
+      "play": "Dash in, Special, strike hard, dash out. Tap Attack, do not hold it.",
+      "variants": {
+        "mod:pony-balance": {
+          "effect": "Two more Dashes, each a quarter shorter. The Special out of a Dash puts Maim on a foe: it takes 50% more damage and loses health every second for 4 s. You take 25% more damage meanwhile.",
+          "ranks": "25 / 44 / 63 / 81 / 100 Maim damage per second"
+        }
+      }
+    },
+    {
+      "id": "gun-zagreus",
+      "name": "Aspect of Zagreus (Rail)",
+      "firstSeen": "06-styx",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "More shots before you reload.",
+      "ranks": "+4 / +6 / +8 / +10 / +12 ammo",
+      "costs": "1 / 1 / 1 / 1 / 1",
+      "total": 5,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Special at the target, then fire while you dash. Reload with a Dash. Zeus or Dionysus on the Attack.",
+      "variants": {
+        "mod:electros-tweaks": {
+          "effect": "More shots before you reload, and each one is stronger.",
+          "ranks": "+5 / +7 / +8 / +10 / +12 ammo, +5% / +7% / +8% / +10% / +12% damage"
+        }
+      }
+    },
+    {
+      "id": "gun-eris",
+      "name": "Aspect of Eris",
+      "firstSeen": "06-styx",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Stand in the blast of your own Special to deal more damage for 4 s. It does not hurt you.",
+      "ranks": "+15% / +30% / +45% / +60% / +75% damage",
+      "costs": "1 / 2 / 3 / 4 / 5",
+      "total": 15,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "Fire the Special at your target, dash into the blast, shoot, repeat before the bonus ends."
+    },
+    {
+      "id": "gun-hestia",
+      "name": "Aspect of Hestia",
+      "firstSeen": "06-styx",
+      "tags": [
+        "adamant-rail"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "Press Reload yourself, and the next shot is far stronger.",
+      "ranks": "50 / 75 / 100 / 125 / 150 base damage",
+      "costs": "2 / 2 / 3 / 4 / 5",
+      "total": 16,
+      "unlock": "Own all six weapons and one Titan Blood. That opens the aspects of every weapon.",
+      "play": "One shot, reload, one shot. Aphrodite or Artemis on the Attack."
+    },
+    {
+      "id": "gun-lucifer",
+      "name": "Aspect of Lucifer",
+      "firstSeen": "25-hidden-aspects-2",
+      "tags": [
+        "adamant-rail",
+        "hidden"
+      ],
+      "weapon": "Adamant Rail",
+      "effect": "The Attack is a beam that hurts more the longer it stays on a foe, with 20 ammo. The Special leaves up to three Hellfires that burn foes near them for 20. Hit one to blow it up.",
+      "ranks": "50 / 63 / 75 / 88 / 100 blast damage",
+      "costs": "3 / 3 / 3 / 3 / 3",
+      "total": 15,
+      "unlock": "Zeus reveals it. Hear about the hidden spear aspect first, then spend five Titan Blood on this weapon.",
+      "play": "Place Hellfires at the target, then blow them up with the beam. Or stay on one foe with the beam alone.",
+      "variants": {
+        "mod:pony-balance": {
+          "play": "Place Hellfires at the target, then blow them up with the beam. The beam also destroys shots."
+        }
+      }
+    }
+  ]
+}

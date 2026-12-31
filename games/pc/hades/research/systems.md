@@ -7,12 +7,12 @@ All from D1 unless marked. This is the handbook outline.
 | Mirror of Night | after the first death | 12 rows, two sides. Rows open with 5, 10, 20 and 30 Keys. Other side: a talk with Nyx |
 | Weapons | Bow 1 Key, Shield 3, Spear 4; Fists 8 after those; Rail 8 after the Fists | bonus Darkness for the marked weapon |
 | Keepsakes | first Nectar to each character; Hades' at the second gift, after the ending | 25 encounters, then 50 more. Swap between regions once the Keepsake Collection is bought |
-| House Contractor | after Megaera's area is reached and the House talk | about 151 jobs; new ones appear at 7, 8, 14, 24, 44 and 54 bought |
+| House Contractor | after Megaera's area is reached and the House talk | 144 jobs and 26 tracks; eight items owned at the start count, so new ones appear after 6, 16, 36 and 46 purchases |
 | Fated List | contractor | 55 prophecies |
 | Wretched Broker | contractor line | trades listed in endgame.md |
 | Fishing | Fishing Rod, 1 Diamond | 18 fish; one spot at most every ten rooms |
 | Aspects | all six weapons and one Titan Blood | 5 ranks. Hidden: Guan Yu first (five aspects unlocked, last boss met), then one per weapon after five Titan Blood on that weapon, never on back-to-back attempts |
-| Companions | seventh gift to Megaera, Thanatos, Sisyphus, Dusa, Achilles or Patroclus, Skelly | 1 + 2 + 3 + 4 + 5 Ambrosia |
+| Companions | seventh gift to Megaera, Thanatos, Sisyphus, Dusa, Achilles or Patroclus, Skelly | rank 1 free, then 1, 2, 3, 4 Ambrosia (10 each) |
 | Pact of Punishment | at once in Hell Mode | 15 conditions; the fourth Extreme Measures rank needs a job sold after the ending |
 | Infernal Gates | contractor, then 5, 10 or 15 Heat | a reward, better if unhurt |
 | Charon's sack | after one escape, in mid-region shops, 22% | fight him for a 20% shop discount |

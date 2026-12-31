@@ -1,6 +1,6 @@
 # Research gate — Hades
 
-Prepared 2026-12-30. **Approved by the owner 2026-12-30**, with Hell Mode. The mod choice is open (mods.md).
+Prepared 2026-12-30. **Approved by the owner 2026-12-30**, with Hell Mode. Four mods chosen the same day (mods.md).
 
 - [x] Core sources in the manifest with status and gaps
 - [x] Game data read from the owner's build and checked (data.md)

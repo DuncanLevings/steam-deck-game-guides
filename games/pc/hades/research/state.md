@@ -1,8 +1,8 @@
 # Research state
 
-- Scope: ../intake.md (approved 2026-12-30; mod choice pending)
-- Current stage: Stage 3 approved by the owner 2026-12-30 with Hell Mode; mod choice pending (mods.md)
-- Completed: data decoded, research files, coverage list, phase and handbook stubs, cover, theme
-- Generators: source-notes/tools/coverage.mjs, then skeleton.mjs (stubs, route-skeleton.md, game.json lists)
-- Next, after the mod choice: databases (boons, hammers, keepsakes, aspects, prophecies, contractor jobs, enemies, fish and Codex), then handbook, then phases in order, each with its own research pass
-- Open: to-confirm.md, gate.md G-01 to G-04
+- Scope: ../intake.md (approved 2026-12-30 with Hell Mode; four mods chosen, see mods.md)
+- Current stage: complete, 2026-12-31. Handbook 20 topics, phases 00 to 45, ten databases, coverage 179 of 179
+- Checked: validator, audit.md, and every page in the app at 1280 x 712 with the largest font and all four mods on
+- Generators: source-notes/tools/build-db-boons.mjs and build-db-world.mjs (databases), audit.mjs (audit). Never rerun skeleton.mjs: it overwrites written files
+- Open, all needing the owner's Deck: to-confirm.md
+- Not covered: strategy advice is partly judgement (combat.md); the modded game itself was never run

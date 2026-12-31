@@ -1,9 +1,9 @@
 # Intake — Hades
 
-Status: **approved by the owner 2026-12-30, with Hell Mode.** Only the mod choice is open.
+Status: **approved by the owner 2026-12-30, with Hell Mode.** Mods chosen the same day.
 
 - **Edition / version / DLC:** Steam, build 10929685, read from the owner's install. No DLC exists
-- **Mods planned:** choice pending; options in research/mods.md
+- **Mods planned:** four, all optional toggles; see research/mods.md
 - **Already tested on the Steam Deck?:** not known. Rated Verified; settings researched
 - **Difficulty:** Hell Mode, the hardest setting. Fixed when the save is created. Then up to 32 Heat for the last statue
 - **Permadeath policy:** n/a. An attempt ends on death; progress at the House is kept

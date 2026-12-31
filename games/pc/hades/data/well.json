@@ -1,0 +1,419 @@
+{
+ "id": "well",
+ "entries": [
+  {
+   "id": "tinge-of-erebus",
+   "name": "Tinge of Erebus",
+   "firstSeen": "03-megaera",
+   "effect": "20 to 30 Darkness.",
+   "cost": "15 to 23 obols",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "gaeas-treasure",
+   "name": "Gaea's Treasure",
+   "firstSeen": "03-megaera",
+   "effect": "10 to 15 Gemstones.",
+   "cost": "25 to 38 obols",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "night-spindle",
+   "name": "Night Spindle",
+   "firstSeen": "14-sisyphus",
+   "effect": "One more use of your companion this attempt. Only offered with a companion equipped.",
+   "cost": "40 obols",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "fateful-twist",
+   "name": "Fateful Twist",
+   "firstSeen": "03-megaera",
+   "effect": "A random Well item, at once.",
+   "cost": "45 obols",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "life-essence",
+   "name": "Life Essence",
+   "firstSeen": "03-megaera",
+   "effect": "Restores 21% to 39% of your health. The more it heals, the more it costs.",
+   "cost": "21 to 39 obols",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "centaur-soul",
+   "name": "Centaur Soul",
+   "firstSeen": "03-megaera",
+   "effect": "+25 maximum health. It doesn't heal you.",
+   "cost": "100 obols",
+   "lasts": "This attempt",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "price-of-midas",
+   "name": "Price of Midas",
+   "firstSeen": "03-megaera",
+   "effect": "Pays you obols for health, about 1.1 to 1.8 obols per point.",
+   "cost": "10 to 50 health",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "kiss-of-styx",
+   "name": "Kiss of Styx",
+   "firstSeen": "03-megaera",
+   "effect": "Gives back one used Death Defiance. Not offered with Stubborn Defiance or when none is used up.",
+   "cost": "200 obols",
+   "lasts": "At once",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "hydralite",
+   "name": "HydraLite",
+   "firstSeen": "03-megaera",
+   "effect": "Restores 10% health each time you enter a chamber.",
+   "cost": "45 obols",
+   "lasts": "3 chambers",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "eye-of-lamia",
+   "name": "Eye of Lamia",
+   "firstSeen": "03-megaera",
+   "effect": "Each foe you defeat has a 15% chance to drop a little health.",
+   "cost": "25 obols",
+   "lasts": "3 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "touch-of-styx",
+   "name": "Touch of Styx",
+   "firstSeen": "03-megaera",
+   "effect": "Stubborn Defiance restores 10% more health. Only offered with Stubborn Defiance.",
+   "cost": "55 obols",
+   "lasts": "15 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "cyclops-jerky",
+   "name": "Cyclops Jerky",
+   "firstSeen": "03-megaera",
+   "effect": "+30% Attack damage.",
+   "cost": "40 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "chimaera-jerky",
+   "name": "Chimaera Jerky",
+   "firstSeen": "03-megaera",
+   "effect": "+40% Special damage.",
+   "cost": "35 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "braid-of-atlas",
+   "name": "Braid of Atlas",
+   "firstSeen": "03-megaera",
+   "effect": "+50% Cast damage.",
+   "cost": "20 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "prometheus-stone",
+   "name": "Prometheus Stone",
+   "firstSeen": "03-megaera",
+   "effect": "One more Bloodstone for your Cast.",
+   "cost": "50 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "ignited-ichor",
+   "name": "Ignited Ichor",
+   "firstSeen": "03-megaera",
+   "effect": "+20% move speed.",
+   "cost": "10 obols",
+   "lasts": "8 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "yarn-of-ariadne",
+   "name": "Yarn of Ariadne",
+   "firstSeen": "03-megaera",
+   "effect": "The next boon is at least Rare, with 25% more chance of Epic and 10% more of Legendary.",
+   "cost": "70 obols",
+   "lasts": "Next boon",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "nail-of-talos",
+   "name": "Nail of Talos",
+   "firstSeen": "04-asphodel",
+   "effect": "+50% damage to armour. Good from Asphodel on.",
+   "cost": "65 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "eris-bangle",
+   "name": "Eris Bangle",
+   "firstSeen": "03-megaera",
+   "effect": "+50% damage to foes at full health.",
+   "cost": "30 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "nemesis-crest",
+   "name": "Nemesis Crest",
+   "firstSeen": "03-megaera",
+   "effect": "+50% damage to foes hit from behind.",
+   "cost": "60 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "stygian-shard",
+   "name": "Stygian Shard",
+   "firstSeen": "03-megaera",
+   "effect": "Traps deal +500% damage to foes. Strong in rooms full of traps.",
+   "cost": "35 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "aether-net",
+   "name": "Aether Net",
+   "firstSeen": "03-megaera",
+   "effect": "You start each encounter with 15% God Gauge. Only offered if you have a Call.",
+   "cost": "15 obols",
+   "lasts": "6 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "light-of-ixion",
+   "name": "Light of Ixion",
+   "firstSeen": "03-megaera",
+   "effect": "A Chaos gate appears in a chamber ahead, where one can.",
+   "cost": "55 obols",
+   "lasts": "One gate",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "trove-tracker",
+   "name": "Trove Tracker",
+   "firstSeen": "03-megaera",
+   "effect": "An Infernal Trove appears in a chamber ahead, where one can. Only offered after the first Plunder job.",
+   "cost": "50 obols",
+   "lasts": "One trove",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "skeletal-lure",
+   "name": "Skeletal Lure",
+   "firstSeen": "06-styx",
+   "effect": "A fishing spot appears in a chamber ahead, where one can.",
+   "cost": "60 obols",
+   "lasts": "One spot",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "flame-wheels-release",
+   "name": "Flame Wheels Release",
+   "firstSeen": "05-elysium",
+   "effect": "No Flame Wheels appear. Only sold in Elysium.",
+   "cost": "75 obols",
+   "lasts": "10 encounters",
+   "sold": "Well of Charon"
+  },
+  {
+   "id": "hydralite-gold",
+   "name": "HydraLite Gold",
+   "firstSeen": "05-elysium",
+   "effect": "Restores 30% health each time you enter a chamber. One of three gifts.",
+   "cost": "Free",
+   "lasts": "5 chambers",
+   "sold": "Patroclus"
+  },
+  {
+   "id": "cyclops-jerky-select",
+   "name": "Cyclops Jerky Select",
+   "firstSeen": "05-elysium",
+   "effect": "+60% Attack damage. One of three gifts. The third is a free Kiss of Styx.",
+   "cost": "Free",
+   "lasts": "10 encounters",
+   "sold": "Patroclus"
+  },
+  {
+   "id": "boon",
+   "name": "Boon",
+   "firstSeen": "03-megaera",
+   "effect": "A boon from a god you can see before you pay. Also sold in the Styx shop.",
+   "cost": "150 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "mystery-boon",
+   "name": "Mystery Boon",
+   "firstSeen": "03-megaera",
+   "effect": "A boon from a god you only learn after paying.",
+   "cost": "125 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "boon-of-hermes",
+   "name": "Boon of Hermes",
+   "firstSeen": "03-megaera",
+   "effect": "A Hermes boon. Only offered if you have none this attempt. The Styx shop asks 500 for a better one.",
+   "cost": "150 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "daedalus-hammer",
+   "name": "Daedalus Hammer",
+   "firstSeen": "03-megaera",
+   "effect": "A hammer upgrade for your weapon. Only offered if you have none this attempt.",
+   "cost": "200 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "pom-of-power",
+   "name": "Pom of Power",
+   "firstSeen": "03-megaera",
+   "effect": "Raises one of three boons by a level. Also sold in the Styx shop.",
+   "cost": "100 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "random-pom-level",
+   "name": "Random Pom Level",
+   "firstSeen": "04-asphodel",
+   "effect": "Raises a random boon by a level. Not sold in Tartarus.",
+   "cost": "50 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "centaur-heart",
+   "name": "Centaur Heart",
+   "firstSeen": "03-megaera",
+   "effect": "+25 maximum health. Also sold in the Styx shop.",
+   "cost": "125 obols",
+   "lasts": "This attempt",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "firstSeen": "03-megaera",
+   "effect": "Restores 40% of your health.",
+   "cost": "50 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "red-onion",
+   "name": "Red Onion",
+   "firstSeen": "08-raise-the-heat",
+   "effect": "A tiny heal. Appears once you have seen an Infernal Gate.",
+   "cost": "10 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "darkness",
+   "name": "Darkness",
+   "firstSeen": "03-megaera",
+   "effect": "25 Darkness.",
+   "cost": "25 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "gemstones",
+   "name": "Gemstones",
+   "firstSeen": "04-asphodel",
+   "effect": "20 Gemstones. Not sold in Tartarus.",
+   "cost": "75 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "chthonic-key",
+   "name": "Chthonic Key",
+   "firstSeen": "03-megaera",
+   "effect": "One Chthonic Key.",
+   "cost": "50 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "nectar",
+   "name": "Nectar",
+   "firstSeen": "05-elysium",
+   "effect": "One bottle of Nectar. Sold in Elysium and Styx.",
+   "cost": "200 obols",
+   "lasts": "At once",
+   "sold": "Charon's shop"
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "firstSeen": "06-styx",
+   "effect": "One Diamond. The shop offers this or Titan Blood.",
+   "cost": "1,000 obols",
+   "lasts": "At once",
+   "sold": "Styx shop"
+  },
+  {
+   "id": "titan-blood",
+   "name": "Titan Blood",
+   "firstSeen": "06-styx",
+   "effect": "One Titan Blood. The shop offers this or a Diamond.",
+   "cost": "1,200 obols",
+   "lasts": "At once",
+   "sold": "Styx shop"
+  },
+  {
+   "id": "double-pom-of-power",
+   "name": "Double Pom of Power",
+   "firstSeen": "06-styx",
+   "effect": "Raises one of three boons by two levels.",
+   "cost": "300 obols",
+   "lasts": "At once",
+   "sold": "Styx shop"
+  },
+  {
+   "id": "upgraded-boon",
+   "name": "Upgraded Boon",
+   "firstSeen": "06-styx",
+   "effect": "A boon that is at least Rare, with a 25% chance of Epic and 10% of Legendary.",
+   "cost": "450 obols",
+   "lasts": "At once",
+   "sold": "Styx shop"
+  },
+  {
+   "id": "anvil-of-fates",
+   "name": "Anvil of Fates",
+   "firstSeen": "06-styx",
+   "effect": "Removes one of your hammer upgrades and gives two random ones.",
+   "cost": "650 obols",
+   "lasts": "At once",
+   "sold": "Styx shop"
+  }
+ ]
+}
