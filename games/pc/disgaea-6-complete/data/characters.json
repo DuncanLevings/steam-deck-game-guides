@@ -11,7 +11,7 @@
    "stats": "HP 30 · SP 20 · ATK 25 · DEF 18 · INT 12 · RES 18 · HIT 20 · SPD 23",
    "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 10 · Gun 10 · Axe 15 · Staff 10 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 3",
-   "resist": "Fire -50% · Wind 50% · Water 0% · Star 0%",
+   "resist": "Fire -50% · Wind 50% · Ice 0% · Star 0%",
    "obtained": "Starts with you"
   },
   {
@@ -25,7 +25,7 @@
    "stats": "HP 37 · SP 44 · ATK 35 · DEF 35 · INT 40 · RES 46 · HIT 42 · SPD 40",
    "weapons": "Fist 10 · Sword 10 · Spear 10 · Bow 20 · Gun 20 · Axe 15 · Staff 15 · Armor 10",
    "movement": "Move 3 · Jump 20 · Counter 2",
-   "resist": "Fire -50% · Wind 50% · Water 50% · Star 25%",
+   "resist": "Fire -50% · Wind 50% · Ice 50% · Star 25%",
    "obtained": "[Clear 13-4](step:17-act-2-3-map-13-4)"
   },
   {
@@ -39,7 +39,7 @@
    "stats": "HP 25 · SP 20 · ATK 12 · DEF 16 · INT 12 · RES 14 · HIT 12 · SPD 12",
    "weapons": "Fist 10 · Sword 20 · Spear 15 · Bow 10 · Gun 10 · Axe 20 · Staff 15 · Armor 10",
    "movement": "Move 4 · Jump 15 · Counter 2",
-   "resist": "Fire 50% · Wind -25% · Water 0% · Star 0%",
+   "resist": "Fire 50% · Wind -25% · Ice 0% · Star 0%",
    "obtained": "[Clear 2-1](step:03-episode-2-map-2-1)"
   },
   {
@@ -53,7 +53,7 @@
    "stats": "HP 23 · SP 23 · ATK 21 · DEF 18 · INT 21 · RES 19 · HIT 26 · SPD 21",
    "weapons": "Fist 15 · Sword 10 · Spear 20 · Bow 20 · Gun 10 · Axe 10 · Staff 15 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 0% · Wind -25% · Water 50% · Star 0%",
+   "resist": "Fire 0% · Wind -25% · Ice 50% · Star 0%",
    "obtained": "[Clear 3-1](step:05-episode-3-map-3-1)"
   },
   {
@@ -67,7 +67,7 @@
    "stats": "HP 28 · SP 26 · ATK 27 · DEF 23 · INT 15 · RES 19 · HIT 27 · SPD 26",
    "weapons": "Fist 15 · Sword 20 · Spear 10 · Bow 15 · Gun 20 · Axe 10 · Staff 5 · Armor 10",
    "movement": "Move 5 · Jump 25 · Counter 3",
-   "resist": "Fire 50% · Wind 0% · Water -25% · Star 0%",
+   "resist": "Fire 50% · Wind 0% · Ice -25% · Star 0%",
    "obtained": "[Start of Episode 4](step:06-episode-4-hub)"
   },
   {
@@ -81,7 +81,7 @@
    "stats": "HP 24 · SP 30 · ATK 22 · DEF 22 · INT 30 · RES 28 · HIT 25 · SPD 26",
    "weapons": "Fist 10 · Sword 10 · Spear 10 · Bow 15 · Gun 15 · Axe 15 · Staff 25 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 25% · Wind 25% · Water 25% · Star 25%",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 25%",
    "obtained": "[Clear 5-5](step:07-episode-5-map-5-5)"
   },
   {
@@ -95,7 +95,7 @@
    "stats": "HP 42 · SP 38 · ATK 38 · DEF 37 · INT 41 · RES 36 · HIT 31 · SPD 18",
    "weapons": "Fist 10 · Sword 10 · Spear 20 · Bow 5 · Gun 5 · Axe 20 · Staff 20 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 1",
-   "resist": "Fire 0% · Wind 0% · Water 0% · Star 25%",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 25%",
    "obtained": "[During 11-3](step:15-act-2-1-map-11-3)"
   },
   {
@@ -109,7 +109,7 @@
    "stats": "HP 55 · SP 40 · ATK 55 · DEF 40 · INT 30 · RES 35 · HIT 40 · SPD 45",
    "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 15 · Gun 10 · Axe 20 · Staff 15 · Armor 10",
    "movement": "Move 5 · Jump 20 · Counter 2",
-   "resist": "Fire 50% · Wind -25% · Water 0% · Star 0%",
+   "resist": "Fire 50% · Wind -25% · Ice 0% · Star 0%",
    "obtained": "[Clear the last postlude stage](step:25-postlude-2-map-8)"
   },
   {
@@ -123,7 +123,7 @@
    "stats": "HP 45 · SP 45 · ATK 45 · DEF 50 · INT 35 · RES 40 · HIT 45 · SPD 35",
    "weapons": "Fist 10 · Sword 10 · Spear 20 · Bow 10 · Gun 20 · Axe 20 · Staff 15 · Armor 10",
    "movement": "Move 4 · Jump 25 · Counter 2",
-   "resist": "Fire -25% · Wind 0% · Water 50% · Star 0%",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 0%",
    "obtained": "[Clear the last postlude stage](step:25-postlude-2-map-8)"
   },
   {
@@ -137,7 +137,7 @@
    "stats": "HP 40 · SP 50 · ATK 40 · DEF 30 · INT 40 · RES 55 · HIT 45 · SPD 40",
    "weapons": "Fist 15 · Sword 10 · Spear 10 · Bow 20 · Gun 15 · Axe 5 · Staff 25 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 50% · Wind 50% · Water 50% · Star 0%",
+   "resist": "Fire 50% · Wind 50% · Ice 50% · Star 0%",
    "obtained": "[Clear the last postlude stage](step:25-postlude-2-map-8)"
   },
   {
@@ -150,7 +150,7 @@
    "stats": "HP 36 · SP 12 · ATK 26 · DEF 20 · INT 12 · RES 16 · HIT 20 · SPD 26",
    "weapons": "Fist 25 · Sword 20 · Spear 15 · Bow 15 · Gun 5 · Axe 12 · Staff 5 · Armor 10",
    "movement": "Move 5 · Jump 25 · Counter 3",
-   "resist": "Fire 75% · Wind 0% · Water -25% · Star 0%",
+   "resist": "Fire 75% · Wind 0% · Ice -25% · Star 0%",
    "obtained": "[Win their fight](step:02-dlc-1-adell)"
   },
   {
@@ -163,7 +163,7 @@
    "stats": "HP 20 · SP 20 · ATK 18 · DEF 14 · INT 25 · RES 18 · HIT 25 · SPD 24",
    "weapons": "Fist 5 · Sword 10 · Spear 10 · Bow 15 · Gun 20 · Axe 5 · Staff 20 · Armor 10",
    "movement": "Move 3 · Jump 15 · Counter 1",
-   "resist": "Fire 25% · Wind 25% · Water 50% · Star 0%",
+   "resist": "Fire 25% · Wind 25% · Ice 50% · Star 0%",
    "obtained": "[Win their fight](step:02-dlc-1-rozalin)"
   },
   {
@@ -176,7 +176,7 @@
    "stats": "HP 31 · SP 19 · ATK 31 · DEF 19 · INT 9 · RES 14 · HIT 19 · SPD 24",
    "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 15 · Gun 10 · Axe 20 · Staff 15 · Armor 10",
    "movement": "Move 5 · Jump 20 · Counter 2",
-   "resist": "Fire 50% · Wind 0% · Water -25% · Star 0%",
+   "resist": "Fire 50% · Wind 0% · Ice -25% · Star 0%",
    "obtained": "[Win their fight](step:02-dlc-1-girl-laharl)"
   },
   {
@@ -189,7 +189,7 @@
    "stats": "HP 22 · SP 22 · ATK 16 · DEF 16 · INT 16 · RES 16 · HIT 30 · SPD 30",
    "weapons": "Fist 10 · Sword 10 · Spear 15 · Bow 20 · Gun 30 · Axe 10 · Staff 10 · Armor 10",
    "movement": "Move 6 · Jump 30 · Counter 2",
-   "resist": "Fire 0% · Wind 0% · Water 0% · Star 0%",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 0%",
    "obtained": "[Win their fight](step:02-dlc-1-asagi)"
   },
   {
@@ -202,7 +202,7 @@
    "stats": "HP 26 · SP 26 · ATK 25 · DEF 16 · INT 25 · RES 14 · HIT 20 · SPD 16",
    "weapons": "Fist 5 · Sword 20 · Spear 20 · Bow 5 · Gun 5 · Axe 20 · Staff 20 · Armor 10",
    "movement": "Move 5 · Jump 25 · Counter 2",
-   "resist": "Fire -25% · Wind 0% · Water 50% · Star 25%",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 25%",
    "obtained": "[Win their fight](step:02-dlc-1-mao)"
   },
   {
@@ -215,7 +215,7 @@
    "stats": "HP 20 · SP 27 · ATK 16 · DEF 14 · INT 26 · RES 22 · HIT 20 · SPD 18",
    "weapons": "Fist 5 · Sword 15 · Spear 15 · Bow 5 · Gun 5 · Axe 15 · Staff 25 · Armor 10",
    "movement": "Move 5 · Jump 20 · Counter 2",
-   "resist": "Fire 50% · Wind 25% · Water 0% · Star 0%",
+   "resist": "Fire 50% · Wind 25% · Ice 0% · Star 0%",
    "obtained": "[Win their fight](step:02-dlc-1-raspberyl)"
   },
   {
@@ -228,7 +228,7 @@
    "stats": "HP 24 · SP 22 · ATK 24 · DEF 22 · INT 20 · RES 20 · HIT 22 · SPD 21",
    "weapons": "Fist 10 · Sword 20 · Spear 20 · Bow 10 · Gun 10 · Axe 15 · Staff 5 · Armor 10",
    "movement": "Move 5 · Jump 20 · Counter 2",
-   "resist": "Fire -25% · Wind 0% · Water 50% · Star 0%",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 0%",
    "obtained": "[Win their fight](step:04-dlc-2-valvatorez)"
   },
   {
@@ -241,7 +241,7 @@
    "stats": "HP 20 · SP 25 · ATK 13 · DEF 12 · INT 18 · RES 12 · HIT 32 · SPD 37",
    "weapons": "Fist 10 · Sword 5 · Spear 10 · Bow 15 · Gun 25 · Axe 10 · Staff 20 · Armor 10",
    "movement": "Move 6 · Jump 30 · Counter 1",
-   "resist": "Fire 25% · Wind 25% · Water 25% · Star 25%",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 25%",
    "obtained": "[Win their fight](step:04-dlc-2-pleinair)"
   },
   {
@@ -254,7 +254,7 @@
    "stats": "HP 24 · SP 16 · ATK 30 · DEF 20 · INT 8 · RES 18 · HIT 18 · SPD 21",
    "weapons": "Fist 15 · Sword 20 · Spear 10 · Bow 10 · Gun 5 · Axe 25 · Staff 5 · Armor 10",
    "movement": "Move 5 · Jump 30 · Counter 3",
-   "resist": "Fire 50% · Wind 25% · Water -50% · Star 0%",
+   "resist": "Fire 50% · Wind 25% · Ice -50% · Star 0%",
    "obtained": "[Win their fight](step:04-dlc-2-fuka)"
   },
   {
@@ -267,7 +267,7 @@
    "stats": "HP 38 · SP 20 · ATK 26 · DEF 22 · INT 14 · RES 18 · HIT 18 · SPD 14",
    "weapons": "Fist 5 · Sword 20 · Spear 15 · Bow 5 · Gun 5 · Axe 20 · Staff 15 · Armor 10",
    "movement": "Move 3 · Jump 20 · Counter 2",
-   "resist": "Fire 25% · Wind -50% · Water 25% · Star 0%",
+   "resist": "Fire 25% · Wind -50% · Ice 25% · Star 0%",
    "obtained": "[Win their fight](step:04-dlc-2-desco)"
   },
   {
@@ -280,7 +280,7 @@
    "stats": "HP 29 · SP 21 · ATK 26 · DEF 23 · INT 14 · RES 17 · HIT 21 · SPD 24",
    "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 10 · Gun 10 · Axe 15 · Staff 10 · Armor 10",
    "movement": "Move 5 · Jump 20 · Counter 3",
-   "resist": "Fire -25% · Wind 0% · Water 50% · Star 0%",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 0%",
    "obtained": "[Win their fight](step:04-dlc-2-killia)"
   },
   {
@@ -293,7 +293,7 @@
    "stats": "HP 16 · SP 16 · ATK 16 · DEF 28 · INT 16 · RES 28 · HIT 16 · SPD 28",
    "weapons": "Fist 15 · Sword 10 · Spear 15 · Bow 5 · Gun 15 · Axe 15 · Staff 15 · Armor 10",
    "movement": "Move 5 · Jump 25 · Counter 2",
-   "resist": "Fire 0% · Wind 0% · Water 25% · Star 25%",
+   "resist": "Fire 0% · Wind 0% · Ice 25% · Star 25%",
    "obtained": "[Win their fight](step:04-dlc-2-usalia)"
   },
   {
@@ -306,7 +306,7 @@
    "stats": "HP 20 · SP 20 · ATK 16 · DEF 16 · INT 16 · RES 16 · HIT 20 · SPD 20",
    "weapons": "Fist 16 · Sword 16 · Spear 12 · Bow 12 · Gun 16 · Axe 12 · Staff 10 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire -25% · Wind 0% · Water 25% · Star 0%",
+   "resist": "Fire -25% · Wind 0% · Ice 25% · Star 0%",
    "obtained": "[Apply their free set](step:00-setup-dlc)"
   },
   {
@@ -319,7 +319,7 @@
    "stats": "HP 20 · SP 26 · ATK 22 · DEF 18 · INT 22 · RES 22 · HIT 18 · SPD 16",
    "weapons": "Fist 7 · Sword 18 · Spear 12 · Bow 18 · Gun 7 · Axe 7 · Staff 18 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 50% · Wind 0% · Water 25% · Star 0%",
+   "resist": "Fire 50% · Wind 0% · Ice 25% · Star 0%",
    "obtained": "[Apply their free set](step:00-setup-dlc)"
   },
   {
@@ -332,7 +332,7 @@
    "stats": "HP 20 · SP 24 · ATK 18 · DEF 16 · INT 24 · RES 20 · HIT 26 · SPD 24",
    "weapons": "Fist 7 · Sword 16 · Spear 12 · Bow 7 · Gun 23 · Axe 7 · Staff 24 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 0% · Wind 0% · Water 0% · Star 50%",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 50%",
    "obtained": "[Apply their free set](step:00-setup-dlc)"
   },
   {
@@ -345,7 +345,7 @@
    "stats": "HP 28 · SP 18 · ATK 28 · DEF 18 · INT 14 · RES 20 · HIT 20 · SPD 22",
    "weapons": "Fist 19 · Sword 12 · Spear 7 · Bow 7 · Gun 7 · Axe 16 · Staff 7 · Armor 10",
    "movement": "Move 5 · Jump 30 · Counter 3",
-   "resist": "Fire 25% · Wind 25% · Water -50% · Star 0%",
+   "resist": "Fire 25% · Wind 25% · Ice -50% · Star 0%",
    "obtained": "[Apply their free set](step:00-setup-dlc)"
   },
   {
@@ -358,7 +358,7 @@
    "stats": "HP 18 · SP 24 · ATK 12 · DEF 16 · INT 24 · RES 22 · HIT 20 · SPD 18",
    "weapons": "Fist 7 · Sword 7 · Spear 7 · Bow 14 · Gun 19 · Axe 5 · Staff 20 · Armor 10",
    "movement": "Move 3 · Jump 15 · Counter 1",
-   "resist": "Fire 25% · Wind 25% · Water 25% · Star 0%",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
    "obtained": "[Apply their free set](step:00-setup-dlc)"
   }
  ]

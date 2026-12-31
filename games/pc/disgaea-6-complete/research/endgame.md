@@ -69,9 +69,26 @@ Ten enemies. Eight take damage only from attacks and can't be thrown; nine are i
 ## Open
 
 - Sword Rain's placement distance.
-- A Carnage Baal clear at level 9,999,999.
 
 ## Carnage Baal clears
 
 - F01: one unit, level 99,999,999, about 600 billion stats, after opening Rakshasa and buying Lv Limit Break 2.
 - F11: 20 stars, about 1.7 trillion before buffs.
+
+## Second research pass, 2026-12-31 (K = agent H, M = agent I)
+
+| Decision in the route | Evidence |
+|---|---|
+| Exploding party is the standard levelling method | K04, K05, K11, K14–K16; M01, M02, M05, M06, M13 |
+| Carnage 14-5 to about level 30–40 million, then Rakshasa 14-5; 7 stars is enough there | M01, M03 (M28), K16 |
+| Classes, limits and aptitude first, then one growth climb | K16 order; M01, M02 |
+| Stat formula at the cap: (100B + aptitude × 100M) × (1 + growth) | K16, checked against K05 and K11 |
+| Rakshasa V before gear, Mecha Girl with three ailment Innocents | K16, K20, M02 |
+| Carnage Baal after Rakshasa V: 265 / 310 / 363 billion by form | K16; K10 and K11 won at the cap |
+| Earlier Carnage Baal win, before the Rakshasa stages, Mage with Elemental Burst, level not stated | M36 |
+| All D-Merits on one unit before gear, then the Final Trial farm on own allies: about 200 million of each Extract a run | K10, K16; M03, M04 |
+| Gear counts for about 1 trillion in total until Rakshasa Baal falls | K16, J08, J09, M33 |
+| Item World auto run: item to 9,999 and about 3 billion points in 4 hours | M33 (one player) |
+| Low-stat 20-star plan | M18; his set-up also used the movement bug, so ours is untested |
+
+**Excluded although sources recommend them:** repeated Item God steals, the Podiatric Upgrade count, a saved set with one Unique twice, Boost Tickets, turbo buttons.

@@ -1,6 +1,6 @@
 # Sources — Disgaea 6 Complete
 
-All read 2026-12-30. NS = Switch version, JP = Japanese.
+Read 2026-12-30 and 2026-12-31. NS = Switch version, JP = Japanese.
 
 ## Game data
 - [G1] The owner's installed Steam copy, build 9145810 — decoded database tables, maps and scripts (`research/data.md`) — used for: every database, level, cost, cap, D-Merit, bill, prize, Evility and quest condition. It wins over the guides below.
@@ -41,3 +41,11 @@ The full list of smaller sources is in `research/source-manifest.md` and `resear
 - Baal at 20 stars: the Witch's 12 trillion INT is our estimate, scaled from the 0-star win. The best documented win used two sword attackers at 9.7 trillion ATK.
 - The story and levelling sets are our own choices from the game's Evility data, not a tested build.
 - Enemy Strength per star: about 21% in one derivation, 24% in another. The guide says roughly a fifth.
+- [S22] Japanese strategy wiki for Disgaea 6 (up to version 1.31) — https://wikinavi.net/disgaea6 — used for: post-story order, stat formula, Karma costs, Baal's stats at each tier, the Final Trial farms
+- [S23] Dated Japanese play diaries (PS4 and Steam) — https://sekaijyusaya.hatenablog.com, https://utane-channel.hatenablog.com, https://ameblo.jp/junkjunkgame/entry-12870958722.html — used for: real progress times, Extracts per run, Rakshasa V
+- [S24] Mags, 100% guide for Complete (automatic transcript read, video not watched) — https://www.youtube.com/watch?v=iRu0j5C7i0A — used for: exploding party, growth climb, Rakshasa V, choosing a Witch's element
+- [S25] Primalliquid, post-game, Karma, levelling, stat and gear guides (NS, automatic transcripts read, videos not watched) — https://www.youtube.com/watch?v=i3ybzuOJRM0 and https://www.youtube.com/watch?v=Bs9ucaqW88Y — used for: order after the story, party runs, Extract farm, dives
+- [S26] Backs Gaming Channel, HL and Extract farm (NS, automatic transcript read, video not watched) — https://www.youtube.com/watch?v=nS-5sCzTNgw — used for: measured Extracts and HL per run
+- [S27] XenoID, Baal on Rakshasa with low stats (video descriptions) — https://www.youtube.com/watch?v=0TqiV59x9Z0 and https://www.youtube.com/watch?v=p7OzpuyylIg — used for: the low-stat 20-star plan
+- [S28] WinksontheWeekend, Item Points and rank 40 items (automatic transcripts read, videos not watched) — https://www.youtube.com/watch?v=Kzqin-5iZQ0 and https://www.youtube.com/watch?v=wbJN4Czb7Ow — used for: the Item World auto run, unique Innocents
+- [S29] Rebellion, Carnage Dimension and Carnage Baal (NS, automatic transcripts read, videos not watched) — https://www.youtube.com/watch?v=_S40Vgpxxp4 — used for: a Carnage Baal win before the Rakshasa stages

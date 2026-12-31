@@ -67,3 +67,11 @@ Steam app 1749750, build 9145810. SHA-1 (first 16).
 - **D6-22** One Time Bonuses on Carnage I to V and Rakshasa I to V each give one Evility scroll.
 - **D6-23** Baal: forms 1 to 3 end when Baal falls. In the last Rakshasa form the elites must fall too (F02, F08, F10). Grand Sword covers 5 by 4 panels in front of him.
 - **D6-24** Stat caps (`gamedefine`): PARAM_VALUE_MAX 999,999,999,999; PARAM_VALUE_MAX_2 99,999,999,999,999; HP and SP 10^20 - 1, then 10^22 - 1; one item stat 999,999,999,999 (players confirm it still holds after Rakshasa Baal, J08, J09; the 9,999,999,999,999 limit is probably the value after mastery); Extract bonus 500,000,000,000 per stat. Stat Limit Break (`karma` 17) says it adds one digit; F02 shows about 24 trillion, which needs two.
+
+## Stage facts and skill stats (2026-12-31)
+- `tools/facts.cjs` decodes every map file into `facts/<phase>.md` and `facts/index.json`: line-ups on first visit and replay (map column 39), waves (40), weapons (5), levels (17), Geo Symbols (10 effect, 41 colour), chests and One Time Bonus rewards. `gen-db.cjs` reads the index for the stage database.
+- One Time Bonus rewards: stage columns 12 (Evility scroll) and 13 (spell scroll). 21 of them are spells.
+- Skill stat: `act` column 23. Plain spells hold 4 (INT). All weapon and character Specials hold 20480, Full Strike included: they follow the equipped weapon (inference from Specials with a known stat; explains why players report HIT, ATK and INT for Full Strike).
+- Unit limit: gamedefine CHARA_POSSESSION_MAX = 128.
+- `string` 541 to 576: creation and reincarnation share one set of menu texts, with an element page (Fire, Wind, Ice).
+- `itemstrengthen` row 3: "Transfer Unique Innocent" exists as a menu entry. Whether it works is open (to-confirm.md).

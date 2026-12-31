@@ -37,7 +37,11 @@ Full lists with URLs are in the capture files. IDs are stable.
 | J07 | Search extract on a 20-star win; the page itself was not opened | endgame.md | Lead only |
 | J08 | GameFAQs topic 80206866, 0-star and 20-star wins by palatinae, Evility list by TheBlackX | raw/gamefaqs-80206866.md | Pasted by the owner; read in full |
 | J09 | GameFAQs topic 79431252 by TeemoSlayer: item and stat caps | raw/gamefaqs-79431252.md | Pasted by the owner; read in full |
+| K01–K29 | Post-story, Japanese: wikinavi.net wiki, dated diaries (PS4, Steam), YouTube pages | agent-h-postgame-jp.md | Pages read; one automatic transcript read, no video watched |
+| M01–M40 | Post-story, English: 100% and post-game guides, farms, Baal at each tier | agent-i-postgame-en.md | Automatic transcripts or descriptions read, no video watched |
 
 ## Missing
 
 - Blocked: TrueTrophies Bonus Master page, Reddit. Nothing in the route depends on them.
+- Refused automated reading (403), not worked around: wikiwiki.jp/m-boys (Disgaea 6 page), w.atwiki.jp. Their topics are covered by wikinavi.net.
+- Three Reddit threads linked from videos and an imgur album on item levelling were not opened.

@@ -12,7 +12,7 @@
    "stats": "HP 24 · SP 18 · ATK 24 · DEF 24 · INT 12 · RES 12 · HIT 20 · SPD 20",
    "weapons": "Fist 10 · Sword 15 · Spear 10 · Bow 10 · Gun 3 · Axe 15 · Staff 2 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire -50% · Wind 0% · Water 0% · Star 0%",
+   "resist": "Fire -50% · Wind 0% · Ice 0% · Star 0%",
    "obtained": "Available from the start"
   },
   {
@@ -26,7 +26,7 @@
    "stats": "HP 26 · SP 18 · ATK 22 · DEF 16 · INT 12 · RES 16 · HIT 20 · SPD 24",
    "weapons": "Fist 16 · Sword 10 · Spear 14 · Bow 10 · Gun 6 · Axe 6 · Staff 2 · Armor 10",
    "movement": "Move 5 · Jump 25 · Counter 4",
-   "resist": "Fire 0% · Wind 0% · Water 0% · Star 0%",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 0%",
    "obtained": "Available once you can create characters"
   },
   {
@@ -40,7 +40,7 @@
    "stats": "HP 20 · SP 22 · ATK 16 · DEF 20 · INT 16 · RES 26 · HIT 20 · SPD 14",
    "weapons": "Fist 5 · Sword 5 · Spear 14 · Bow 10 · Gun 5 · Axe 10 · Staff 15 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 0% · Wind 25% · Water 25% · Star 0%",
+   "resist": "Fire 0% · Wind 25% · Ice 25% · Star 0%",
    "obtained": "Available from the start"
   },
   {
@@ -54,7 +54,7 @@
    "stats": "HP 18 · SP 24 · ATK 12 · DEF 16 · INT 24 · RES 22 · HIT 20 · SPD 18",
    "weapons": "Fist 5 · Sword 5 · Spear 5 · Bow 10 · Gun 14 · Axe 3 · Staff 16 · Armor 10",
    "movement": "Move 3 · Jump 15 · Counter 1",
-   "resist": "Fire 25% · Wind 25% · Water 25% · Star 0%",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
    "obtained": "Available from the start"
   },
   {
@@ -68,7 +68,7 @@
    "stats": "HP 16 · SP 20 · ATK 16 · DEF 14 · INT 16 · RES 18 · HIT 22 · SPD 26",
    "weapons": "Fist 9 · Sword 9 · Spear 8 · Bow 12 · Gun 12 · Axe 3 · Staff 6 · Armor 10",
    "movement": "Move 6 · Jump 30 · Counter 1",
-   "resist": "Fire 50% · Wind 0% · Water -25% · Star 0%",
+   "resist": "Fire 50% · Wind 0% · Ice -25% · Star 0%",
    "obtained": "[Quest](step:03-episode-2-thief)"
   },
   {
@@ -82,7 +82,7 @@
    "stats": "HP 20 · SP 20 · ATK 22 · DEF 18 · INT 16 · RES 22 · HIT 28 · SPD 20",
    "weapons": "Fist 6 · Sword 8 · Spear 12 · Bow 20 · Gun 12 · Axe 3 · Staff 8 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 25% · Wind 25% · Water 0% · Star 0%",
+   "resist": "Fire 25% · Wind 25% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:03-episode-2-archer-gunner)"
   },
   {
@@ -96,7 +96,7 @@
    "stats": "HP 18 · SP 22 · ATK 18 · DEF 18 · INT 18 · RES 18 · HIT 30 · SPD 24",
    "weapons": "Fist 15 · Sword 4 · Spear 4 · Bow 10 · Gun 20 · Axe 4 · Staff 8 · Armor 10",
    "movement": "Move 4 · Jump 25 · Counter 2",
-   "resist": "Fire 0% · Wind 50% · Water 0% · Star 0%",
+   "resist": "Fire 0% · Wind 50% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:03-episode-2-archer-gunner)"
   },
   {
@@ -110,7 +110,7 @@
    "stats": "HP 18 · SP 22 · ATK 18 · DEF 16 · INT 20 · RES 16 · HIT 22 · SPD 34",
    "weapons": "Fist 20 · Sword 14 · Spear 9 · Bow 9 · Gun 3 · Axe 9 · Staff 14 · Armor 10",
    "movement": "Move 5 · Jump 35 · Counter 3",
-   "resist": "Fire 0% · Wind 25% · Water 0% · Star 0%",
+   "resist": "Fire 0% · Wind 25% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:03-episode-2-class-quests)"
   },
   {
@@ -124,7 +124,7 @@
    "stats": "HP 30 · SP 18 · ATK 22 · DEF 30 · INT 16 · RES 24 · HIT 16 · SPD 12",
    "weapons": "Fist 6 · Sword 14 · Spear 16 · Bow 2 · Gun 2 · Axe 20 · Staff 0 · Armor 10",
    "movement": "Move 3 · Jump 15 · Counter 2",
-   "resist": "Fire -10% · Wind -10% · Water -10% · Star 0%",
+   "resist": "Fire -10% · Wind -10% · Ice -10% · Star 0%",
    "obtained": "[Quest](step:03-episode-2-class-quests)"
   },
   {
@@ -138,7 +138,7 @@
    "stats": "HP 26 · SP 20 · ATK 26 · DEF 22 · INT 14 · RES 16 · HIT 22 · SPD 20",
    "weapons": "Fist 8 · Sword 20 · Spear 14 · Bow 14 · Gun 6 · Axe 10 · Staff 3 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 3",
-   "resist": "Fire 25% · Wind -25% · Water 0% · Star 0%",
+   "resist": "Fire 25% · Wind -25% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:08-growth-1-samurai)"
   },
   {
@@ -152,7 +152,7 @@
    "stats": "HP 24 · SP 26 · ATK 22 · DEF 20 · INT 22 · RES 20 · HIT 16 · SPD 16",
    "weapons": "Fist 2 · Sword 17 · Spear 10 · Bow 10 · Gun 2 · Axe 10 · Staff 16 · Armor 10",
    "movement": "Move 4 · Jump 15 · Counter 2",
-   "resist": "Fire 20% · Wind 20% · Water 20% · Star 5%",
+   "resist": "Fire 20% · Wind 20% · Ice 20% · Star 5%",
    "obtained": "[Quest](step:03-episode-2-class-quests)"
   },
   {
@@ -166,7 +166,7 @@
    "stats": "HP 20 · SP 24 · ATK 18 · DEF 16 · INT 24 · RES 20 · HIT 26 · SPD 24",
    "weapons": "Fist 5 · Sword 12 · Spear 10 · Bow 5 · Gun 19 · Axe 5 · Staff 20 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 0% · Wind 0% · Water 0% · Star 50%",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 50%",
    "obtained": "[Quest](step:03-episode-2-class-quests)"
   },
   {
@@ -180,7 +180,7 @@
    "stats": "HP 24 · SP 24 · ATK 24 · DEF 24 · INT 24 · RES 24 · HIT 24 · SPD 24",
    "weapons": "Fist 12 · Sword 12 · Spear 12 · Bow 12 · Gun 12 · Axe 12 · Staff 12 · Armor 10",
    "movement": "Move 5 · Jump 10 · Counter 1",
-   "resist": "Fire 0% · Wind 0% · Water 0% · Star 0%",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:08-growth-1-mecha-girl)"
   },
   {
@@ -194,7 +194,7 @@
    "stats": "HP 20 · SP 20 · ATK 16 · DEF 16 · INT 16 · RES 16 · HIT 20 · SPD 20",
    "weapons": "Fist 12 · Sword 12 · Spear 10 · Bow 10 · Gun 12 · Axe 10 · Staff 8 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire -25% · Wind 0% · Water 25% · Star 0%",
+   "resist": "Fire -25% · Wind 0% · Ice 25% · Star 0%",
    "obtained": "Joins after 1-3"
   },
   {
@@ -209,7 +209,7 @@
    "stats": "HP 16 · SP 24 · ATK 12 · DEF 20 · INT 16 · RES 24 · HIT 16 · SPD 14",
    "weapons": "Fist 5 · Sword 5 · Spear 5 · Bow 5 · Gun 5 · Axe 1 · Staff 17 · Armor 10",
    "movement": "Move 3 · Jump 20 · Counter 1",
-   "resist": "Fire -75% · Wind 50% · Water 50% · Star 0%",
+   "resist": "Fire -75% · Wind 50% · Ice 50% · Star 0%",
    "obtained": "[Quest](step:09-episode-6-sea-angel)"
   },
   {
@@ -224,7 +224,7 @@
    "stats": "HP 14 · SP 20 · ATK 16 · DEF 12 · INT 16 · RES 16 · HIT 20 · SPD 32",
    "weapons": "Fist 10 · Sword 2 · Spear 4 · Bow 5 · Gun 15 · Axe 5 · Staff 15 · Armor 10",
    "movement": "Move 6 · Jump 35 · Counter 2",
-   "resist": "Fire 25% · Wind -50% · Water 25% · Star 0%",
+   "resist": "Fire 25% · Wind -50% · Ice 25% · Star 0%",
    "obtained": "[Quest](step:07-episode-5-winged)"
   },
   {
@@ -239,7 +239,7 @@
    "stats": "HP 36 · SP 18 · ATK 18 · DEF 20 · INT 12 · RES 16 · HIT 16 · SPD 12",
    "weapons": "Fist 10 · Sword 12 · Spear 12 · Bow 2 · Gun 5 · Axe 5 · Staff 5 · Armor 10",
    "movement": "Move 4 · Jump 15 · Counter 2",
-   "resist": "Fire -50% · Wind 25% · Water 0% · Star 0%",
+   "resist": "Fire -50% · Wind 25% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:06-episode-4-undead)"
   },
   {
@@ -254,7 +254,7 @@
    "stats": "HP 32 · SP 20 · ATK 26 · DEF 24 · INT 24 · RES 20 · HIT 14 · SPD 14",
    "weapons": "Fist 5 · Sword 16 · Spear 5 · Bow 1 · Gun 1 · Axe 14 · Staff 14 · Armor 10",
    "movement": "Move 3 · Jump 20 · Counter 2",
-   "resist": "Fire 25% · Wind 50% · Water -75% · Star 0%",
+   "resist": "Fire 25% · Wind 50% · Ice -75% · Star 0%",
    "obtained": "[Quest](step:12-episode-9-dragon)"
   },
   {
@@ -269,7 +269,7 @@
    "stats": "HP 20 · SP 26 · ATK 22 · DEF 18 · INT 22 · RES 22 · HIT 18 · SPD 16",
    "weapons": "Fist 5 · Sword 14 · Spear 10 · Bow 14 · Gun 5 · Axe 5 · Staff 14 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 2",
-   "resist": "Fire 50% · Wind 0% · Water 25% · Star 0%",
+   "resist": "Fire 50% · Wind 0% · Ice 25% · Star 0%",
    "obtained": "[Quest](step:10-episode-7-succubus)"
   },
   {
@@ -284,7 +284,7 @@
    "stats": "HP 18 · SP 20 · ATK 22 · DEF 34 · INT 16 · RES 14 · HIT 24 · SPD 18",
    "weapons": "Fist 5 · Sword 12 · Spear 20 · Bow 12 · Gun 5 · Axe 5 · Staff 5 · Armor 10",
    "movement": "Move 4 · Jump 20 · Counter 3",
-   "resist": "Fire 25% · Wind -75% · Water 0% · Star 0%",
+   "resist": "Fire 25% · Wind -75% · Ice 0% · Star 0%",
    "obtained": "[Quest](step:15-act-2-1-horseman)"
   },
   {
@@ -299,7 +299,7 @@
    "stats": "HP 28 · SP 18 · ATK 28 · DEF 18 · INT 14 · RES 20 · HIT 20 · SPD 22",
    "weapons": "Fist 15 · Sword 10 · Spear 5 · Bow 5 · Gun 5 · Axe 12 · Staff 5 · Armor 10",
    "movement": "Move 5 · Jump 30 · Counter 3",
-   "resist": "Fire 25% · Wind 25% · Water -50% · Star 0%",
+   "resist": "Fire 25% · Wind 25% · Ice -50% · Star 0%",
    "obtained": "[Quest](step:11-episode-8-evil-eye)"
   },
   {
@@ -314,7 +314,7 @@
    "stats": "HP 34 · SP 16 · ATK 26 · DEF 28 · INT 14 · RES 24 · HIT 18 · SPD 12",
    "weapons": "Fist 5 · Sword 10 · Spear 12 · Bow 5 · Gun 5 · Axe 15 · Staff 5 · Armor 10",
    "movement": "Move 3 · Jump 15 · Counter 3",
-   "resist": "Fire 25% · Wind -50% · Water 75% · Star 0%",
+   "resist": "Fire 25% · Wind -50% · Ice 75% · Star 0%",
    "obtained": "[Quest](step:14-episode-10-pincer)"
   }
  ]
