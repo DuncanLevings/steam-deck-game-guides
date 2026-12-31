@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "soulstone-survivors",
+  "title": "Soulstone Survivors",
+  "series": "soulstone-survivors",
+  "platform": "pc",
+  "edition": "Steam 1.5d2 (1.5.3.2, build 23712095)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam on SteamOS",
+    "compat": "unknown",
+    "notes": "Rated Playable by Valve: small text and non-Deck button icons. Untested on the owner's Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "REPLACE hardest available setting",
+    "notes": ""
+  },
+  "theme": {
+    "family": "default"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

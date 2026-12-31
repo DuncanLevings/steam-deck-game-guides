@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "fallout-4",
+  "title": "Fallout 4",
+  "series": "fallout",
+  "platform": "pc",
+  "edition": "All six add-ons (Game of the Year or Anniversary Edition), Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Verified (2026-12-31).",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Survival",
+    "notes": "Proposed as the maximum. Confirm during research how it restricts saving and fast travel, and how that fits the save rules."
+  },
+  "theme": {
+    "family": "fallout"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

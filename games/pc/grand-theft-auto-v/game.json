@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "grand-theft-auto-v",
+  "title": "Grand Theft Auto V",
+  "series": "grand-theft-auto",
+  "platform": "pc",
+  "edition": "Story mode only; Enhanced or Legacy, Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "unknown",
+    "notes": "Rated Steam Deck Unsupported (2026-12-31) because of its anti-cheat setup. Whether story mode runs is still to be confirmed.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Standard",
+    "notes": "No difficulty setting is known. Confirm during research, including any assists that should be turned off."
+  },
+  "theme": {
+    "family": "grand-theft-auto"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "grand-theft-auto-iii-definitive-edition",
+  "title": "Grand Theft Auto III – The Definitive Edition",
+  "series": "grand-theft-auto",
+  "platform": "pc",
+  "edition": "The Definitive Edition, Steam PC release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "good",
+    "notes": "Rated Steam Deck Playable (2026-12-31): has a launcher step, button icons don't match the Deck, and first setup needs a connection.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Standard",
+    "notes": "No difficulty setting is known. Confirm during research, including any assists that should be turned off."
+  },
+  "theme": {
+    "family": "grand-theft-auto"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}
