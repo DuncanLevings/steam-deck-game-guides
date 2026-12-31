@@ -18,4 +18,4 @@ Status: **passed: approved by the owner on 2026-12-31, with the open gaps below 
 1. Prestige 150: in the main route. Later found to be forced anyway, since full trees need prestige 170.
 2. Mods: none.
 3. Linux build; Proton only if the menus or crashes bother.
-4. Cover image: still to come from the owner.
+4. Cover image: supplied by the owner on 2026-12-31.
