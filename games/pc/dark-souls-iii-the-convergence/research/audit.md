@@ -32,3 +32,11 @@
 - 93 phases, none over 90 minutes.
 - Whole library: one error, in the demo guide (thor-guides-demo, a missing deathRisk), not touched.
 - App at 1280x712, largest font: every step with all 14 builds, 16 topics, 642 database entries and the overview pages. No sideways scrolling, cut text or raw markup. Run on a private copy of this pack, so other sessions' builds couldn't disturb it.
+
+## Added on 2027-01-01: the build `silent-blade`
+- Owner's request: a build that only sneaks and stabs from behind. Evidence: stealth.md. Written by the lead, checked by someone else (phase-notes/build-check-silent-blade.md).
+- The check removed stabs on six enemies whose bodies have no backstab entry, and corrected Yhorm and the Carthus champion.
+- No shared step, database or existing ID changed. Three steps belong to the build.
+- Found, not changed: part 40 says about 16 Bloody Coins lay on the way, but the steps name only five of them. The Frigid Wyvern's entry says physical 20%, which is true of slashes only; thrusts aren't cut.
+- Not known: whether hiding effects add up, and what the Hornet Ring and Shadow Mask add to a stab.
+- Checks run: validator 0 errors and 0 warnings (1,002 steps, 93 phases), lint without new findings. App at 1280x712, largest font: every step with this build and the build page, no sideways scrolling, cut text or raw markup.
