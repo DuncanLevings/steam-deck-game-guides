@@ -7,11 +7,12 @@ import { viewRevision } from './lib/sync';
 import { route, navigate } from './lib/router';
 import {
   settings, storageReady, getProgress, updateProgress, updateSettings, type GameProgress,
-  initStore, loadFailed, saveFailed, saving, retrySave,
+  initStore, setScope, loadFailed, saveFailed, saving, retrySave,
 } from './lib/store';
 import { loadManifest, useAsync, nextStep, hasCharacterChoices } from './lib/content';
 import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
+import { hasStory, trackOf } from './lib/tracks';
 import { routeFor } from './lib/route';
 import { registrationFailed, updateReady, watchInstallation } from './lib/device';
 import { SheetHost } from './components/Sheets';
@@ -22,6 +23,8 @@ import { HelpView } from './help/Help';
 import { Intro } from './help/Intro';
 import { RouteIndex } from './views/RouteIndex';
 import { PhaseView } from './views/PhaseView';
+import { GoalsView, NowView, PowerView } from './views/Goals';
+import { TrackPage } from './views/TrackView';
 import { HandbookIndex, HandbookTopic } from './views/Handbook';
 import { DbIndex, DbList, DbEntryView } from './views/Data';
 import { SearchView } from './views/Search';
@@ -102,6 +105,8 @@ function GameRoute({ id }: { id: string }) {
   // Remember the last meaningful position for resume.
   useEffect(() => {
     if (m && !NO_RESUME.has(r.name) && prog.lastRoute !== r.path) updateProgress(id, (p) => ({ ...p, lastRoute: r.path }));
+    // Games with tracks: Next continues where the player last was, in the story or in a goal.
+    if (m?.tracks && (r.name === 'phase' || r.name === 'track')) setScope(id, r.params.track);
   }, [m, r.path]);
 
   if (res.error) return <ErrorView error={res.error} />;
@@ -121,7 +126,16 @@ function renderGameView(shared: GameManifest, saved: GameProgress): VNode {
       return <Redirect to={s ? stepPath(m, s) : `/g/${m.id}/route`} />;
     }
     case 'route': return <RouteIndex {...props} />;
-    case 'phase': return <PhaseView key={route.value.path} {...props} phaseId={params.phase} stepId={params.step} />;
+    case 'goals': case 'now': case 'power': case 'track': {
+      if (!m.tracks) return <Redirect to={`/g/${m.id}/route`} />;
+      if (name === 'track') return <TrackPage key={route.value.path} {...props} trackId={params.track} stepId={params.step} />;
+      return name === 'goals' ? <GoalsView {...props} /> : name === 'power' ? <PowerView {...props} /> : <NowView {...props} />;
+    }
+    case 'phase': {
+      const moved = movedToTrack(m, params.phase, params.step);
+      if (moved) return <Redirect to={moved} />;
+      return <PhaseView key={route.value.path} {...props} phaseId={params.phase} stepId={params.step} />;
+    }
     case 'hbIndex': return <HandbookIndex {...props} />;
     case 'hbTopic': return <HandbookTopic key={route.value.path} {...props} topic={params.topic} anchor={params.anchor} />;
     case 'dbIndex': return <DbIndex {...props} />;
@@ -136,6 +150,13 @@ function renderGameView(shared: GameManifest, saved: GameProgress): VNode {
     case 'build': return hasCharacterChoices(m) ? <BuildView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
     default: return <Redirect to={`/g/${m.id}/route`} />;
   }
+}
+
+/** Links to a phase page whose step, or every step, belongs to a goal lead to the goal. */
+function movedToTrack(m: GameManifest, phaseId: string, stepId?: string): string | undefined {
+  if (stepId) return trackOf(m, stepId) && stepPath(m, m.steps[stepId]);
+  const phase = m.phases.find((p) => p.id === phaseId);
+  return phase && !hasStory(m, phase) ? `/g/${m.id}/t/${trackOf(m, phase.steps[0])!.id}` : undefined;
 }
 
 /** Opening a game: mod setup first (if needed), then last position, then first incomplete step. */

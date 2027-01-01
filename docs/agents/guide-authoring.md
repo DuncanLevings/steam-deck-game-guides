@@ -172,6 +172,7 @@ Get explicit approval. Adjust and re-present if asked.
 - **Post-game is phases too**, ordered by power curve and ending with the hardest content and the final "strongest state" targets.
 - **Every optional grind is skippable** without breaking the route; later steps carry `::skipnote` advice.
 - **Build-driven games: the shared route is build-neutral.** It covers the world (campaign, quests, areas, bosses, factions, endgame unlocks) in the default order, with no build's skills or gear. Anything only some builds want goes in those build files: detours, extra farming, reorders. Steps that every build needs stay shared, even if a build would do them sooner; the build reorders phases instead.
+- **Many long farms with no fixed order?** Keep what gates progress as the story path and group the rest into goals with a stopping point and a recommended power order (`content-schema.md` → Tracks). Only for games played that way, such as live-service looters. Get the track list approved with the skeleton.
 - **Teach before you test.** A mechanic gets its handbook topic (`firstSeen`) and a `learn=` chip on the first step that needs it.
 
 ## Stage 4 — Write the handbook, then the phases

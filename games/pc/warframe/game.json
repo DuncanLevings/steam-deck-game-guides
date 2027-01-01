@@ -6,7 +6,8 @@
   "platform": "pc",
   "edition": "Steam, Update 45: Tau (December 2026)",
   "status": "in-progress",
-  "writtenThrough": "03-venus",
+  "cover": "media/cover.jpg",
+  "writtenThrough": "83-tribute",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam (Proton)",
@@ -22,11 +23,100 @@
     "family": "warframe"
   },
   "mods": [],
+  "tracks": {
+    "order": [
+      "mods",
+      "steel-path",
+      "arcanes",
+      "focus",
+      "incarnon",
+      "shards",
+      "weekly-trials",
+      "liches",
+      "rivens",
+      "primes",
+      "vallis",
+      "factions",
+      "tau-steel",
+      "railjack",
+      "arsenal",
+      "mastery"
+    ],
+    "power": "power-order",
+    "now": "what-now"
+  },
   "phases": [
     "00-setup",
     "01-awakening",
     "02-teacher",
     "03-venus",
+    "04-fortuna",
+    "05-rhino",
+    "06-mercury",
+    "07-mars",
+    "08-clan",
+    "09-deimos",
+    "10-phobos",
+    "11-ceres",
+    "12-plains",
+    "13-archwing",
+    "14-europa",
+    "15-saturn",
+    "16-uranus",
+    "17-second-dream",
+    "18-duviri",
+    "19-neptune",
+    "20-war-within",
+    "21-quills",
+    "22-build-pick",
+    "23-helminth",
+    "24-eris",
+    "25-railjack",
+    "26-sedna",
+    "27-chains",
+    "28-sacrifice",
+    "29-chimera",
+    "30-side-1",
+    "31-side-2",
+    "32-lich",
+    "33-steel-open",
+    "34-fortuna-2",
+    "35-orbs",
+    "36-new-war-1",
+    "37-new-war-2",
+    "38-new-war-3",
+    "39-veilbreaker",
+    "40-zariman",
+    "41-jade",
+    "42-whispers",
+    "43-lotus-eaters",
+    "44-hex",
+    "45-hollvania",
+    "46-old-peace",
+    "47-prologue-tau",
+    "48-tau-1",
+    "49-tau-2",
+    "50-fornax",
+    "51-perita",
+    "52-galvanized",
+    "53-arcanes",
+    "54-focus",
+    "55-circuit-steel",
+    "56-steel-1",
+    "57-steel-2",
+    "58-steel-3",
+    "59-steel-4",
+    "60-steel-5",
+    "61-steel-6",
+    "62-railjack-2",
+    "63-deep-archimedea",
+    "64-temporal",
+    "65-tau-steel",
+    "66-shards",
+    "67-weapon-classes",
+    "68-feats",
+    "69-long-counts",
+    "70-mastery",
     "71-market",
     "72-clan-items",
     "73-quest-items",
@@ -42,7 +132,30 @@
     "83-tribute"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-missions",
+    "03-mastery-rank",
+    "04-mods",
+    "05-damage",
+    "06-survival",
+    "07-foundry",
+    "08-farming",
+    "09-trading",
+    "10-reputation",
+    "11-daily-weekly",
+    "12-companions",
+    "13-operator",
+    "14-helminth-shards",
+    "15-arcanes-incarnon",
+    "16-liches",
+    "17-vehicles",
+    "18-hard-modes",
+    "19-cannot-undo",
+    "20-farm-loadouts",
+    "21-open-worlds",
+    "22-power-checklist",
+    "23-rivens",
+    "24-power-farms"
   ],
   "databases": [
     {
@@ -85,7 +198,57 @@
           "kind": "text"
         }
       ]
+    },
+    {
+      "id": "mods",
+      "title": "Key mods and arcanes",
+      "file": "data/mods.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect at full rank",
+          "kind": "text"
+        },
+        {
+          "key": "source",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "standIn",
+          "label": "Use until then",
+          "kind": "text"
+        }
+      ],
+      "checklist": true
     }
   ],
-  "glossary": {}
+  "glossary": {},
+  "characters": {
+    "builds": [
+      "octavia",
+      "revenant",
+      "mesa",
+      "saryn",
+      "wisp",
+      "uriel",
+      "wukong",
+      "kullervo",
+      "baruuk"
+    ]
+  }
 }

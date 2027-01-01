@@ -94,11 +94,12 @@ export function StepCard({ m, prog, s, titleHtml, html, noteHtml, expanded, onTo
 
 /** What the character's build wants from this shared step: items it uses, goals due here, and its note. */
 function BuildTie({ m, prog, tie, noteHtml }: { m: GameManifest; prog: GameProgress; tie: TieIn; noteHtml?: string }) {
+  const word = m.tracks ? 'Target' : 'Goal';
   return (
     <div class="build-tie" role="note" aria-label="For your build">
       <p class="eyebrow"><Icon name="user" size={13} /> For your build</p>
       {tie.uses.map((u, i) => <p key={i}>{u.slot && <strong>{u.slot}: </strong>}<Html inline html={u.item} m={m} prog={prog} /></p>)}
-      {tie.goals.map((g) => <p key={g.id}><strong>{prog.goals[g.id]?.status === 'done' ? 'Goal reached' : 'Goal due here'}: </strong><Html inline html={g.target} m={m} prog={prog} /></p>)}
+      {tie.goals.map((g) => <p key={g.id}><strong>{prog.goals[g.id]?.status === 'done' ? `${word} reached` : `${word} due here`}: </strong><Html inline html={g.target} m={m} prog={prog} /></p>)}
       {noteHtml && <Html html={noteHtml} m={m} prog={prog} />}
     </div>
   );

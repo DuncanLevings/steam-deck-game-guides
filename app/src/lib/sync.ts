@@ -217,7 +217,7 @@ async function sync() {
         const move = !equal(current.place, merged.save.place) || activeCharacter(current.game).lastRoute !== resumePath ||
           current.game.activeCharacter !== merged.save.game.activeCharacter;
         applySave(game, merged.save);
-        if (route.peek().params.game === game && move && ['phase', 'hbTopic','dbEntry'].includes(route.peek().name)) {
+        if (route.peek().params.game === game && move && ['phase', 'track', 'hbTopic', 'dbEntry'].includes(route.peek().name)) {
           viewRevision.value++;
           navigate(resumePath || '/g/' + game + '/route', { replace: true });
         }

@@ -60,6 +60,8 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game` | Resume: last position, or the first incomplete step |
 | `#/g/:game/p/:phase` | Phase view (step list) |
 | `#/g/:game/p/:phase/s/:step` | Phase view scrolled to a step |
+| `#/g/:game/goals` · `/now` · `/power` | Games with `tracks`: the goals, "What now?" and the recommended power order |
+| `#/g/:game/t/:track` (`/s/:step`) | A goal's page: start or pause, then its steps |
 | `#/g/:game/hb` | Handbook index |
 | `#/g/:game/hb/:topic` | Handbook topic (with `#anchor` support) |
 | `#/g/:game/db` | Database index |
@@ -129,7 +131,9 @@ interface CharacterProgress {
   picks: Record<string, string>;             // "witch-gods@elite" → "kymon"; per-character choices have no suffix
   steps: Record<string, StepStatus>;         // shared steps, build steps and brackets
   goals: Record<string, StepStatus>;
-  reachedPhases: string[];
+  reachedPhases: string[];                   // games with tracks: story steps only
+  tracks?: Record<string, { status: 'active' | 'paused'; at: string }>;  // games with tracks; newest change wins
+  scope?: string;                            // the track the player was last in, unset = the story; drives Next
   lastRoute: string;
   state: 'active' | 'retired';
   createdAt: string;
@@ -140,6 +144,10 @@ interface CharacterProgress {
 - **Progressive reveal** uses the union of all characters' `reachedPhases`, so a new character never re-hides what was already seen.
 - **Export, import and cloud sync** merge per character with the existing rules (newest status per step wins). Deleting a character leaves a tombstone so another device can't bring it back.
 - **Changing build** keeps every status. Steps of the old build are hidden, not deleted. The build view lists a **catch-up** set: the new build's steps, brackets and goals that sit before the current position and aren't done.
+
+### Tracks (optional fields, no schema bump)
+
+Games with `tracks` (`content-schema.md` → Tracks) keep the same step ticks. `lib/tracks.ts` says which track a step belongs to, `lib/content.ts` holds the opening and Next rules, and `lib/track-plan.ts` builds the goal list, next upgrade and suggestions. **Only story steps move the story on:** ticking a goal step never reveals a phase, topic, entry or search result. Older app versions keep the unknown fields, so a mixed sync loses nothing. `components/StepList.tsx` draws the steps for both the phase page and a goal's page.
 
 ## Behaviour that matters
 

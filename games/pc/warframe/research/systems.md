@@ -150,7 +150,7 @@ U45: changed: status recursion, see below.
 U45: changed only for Tau endless missions (faster enemy level scaling); formulas unchanged in notes.
 
 - **Your armor:** reduction = A / (A + 300).
-- **Enemy armor:** 90% x A / 2,700; scaled armor clamped to 200..2,700. Strips can go below 200. Heat and Corrosive strip current armor; most abilities strip a share of the total.
+- **Enemy armor:** 90% x the square root of (A / 2,700), read from the formula on the live page because the text capture drops roots and fraction bars; scaled armor clamped to 200..2,700. Strips can go below 200. Heat and Corrosive strip current armor; most abilities strip a share of the total.
 - **Shield gate:** breaking shields gives 0.33 s invulnerability, rising to 2.5 s at 1,150 shields replenished since the last gate. Any shield restore ends it early. Catalyzing Shields: fixed 1.33 s, -80% max shields. Enemy gate 0.1 s (5% passes); weak point hits bypass it.
 - **Overshields:** cap 1,200 (frames), 600 (companions); do not regenerate.
 - **Overguard:** Eximus layer; Magnetic helps.

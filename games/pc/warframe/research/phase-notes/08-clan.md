@@ -1,0 +1,11 @@
+# 08-clan
+- Joining, Clan Key cost and 12 h: saved clan page. Recruiting chat and search path: saved chat and clan pages.
+- Trading rules, taxes, places: systems.md and saved trading page. 500 Credits per Platinum; Maroo's +10%.
+- Slots and prices: saved slots page. Starting Platinum not tradable.
+- Keep list: acquisition.md ingredient data. No prices are quoted, by rule.
+- Build times of Tenno Lab Warframes: recipes (Volt 24 h; the others 72 h and 1 Orokin Cell).
+- 106 and 107 are inventory sales for Credits, not trades (achievements.md).
+- Dojo visit also counts for the Europa Junction (quests-1.md).
+- Decision: trading comes before the Dojo because the key takes 12 h.
+- Gap: exact labels in the trade window may differ with a controller.
+- Time 1h50m against 1h15m: finding a clan and a buyer is waiting time.

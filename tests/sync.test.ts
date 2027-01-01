@@ -141,3 +141,20 @@ test('kept keep-list items are per game and merge from both devices', () => {
   const { kept: _, ...older } = base.game;
   assert.deepEqual(migrate(older as typeof base.game).kept, {}, 'records from before the keep list get an empty one');
 });
+
+test('started goals merge from both devices, and saves without them gain no fields', () => {
+  const base = initial('demo');
+  char(base).tracks = { mods: { status: 'active', at: '1' } };
+  const deck = structuredClone(base), pc = structuredClone(base);
+  char(deck).tracks!.mods = { status: 'paused', at: '3' };
+  char(pc).tracks!.mods = { status: 'active', at: '2' };
+  char(pc).tracks!.focus = { status: 'active', at: '2' };
+  char(pc).scope = 'focus';
+  const merged = char(reconcile(base, deck, pc).save);
+  assert.deepEqual(merged.tracks, { mods: { status: 'paused', at: '3' }, focus: { status: 'active', at: '2' } });
+  assert.equal(merged.scope, 'focus');
+  const plain = char(reconcile(initial('x'), initial('x'), initial('x')).save);
+  assert.equal('tracks' in plain || 'scope' in plain, false);
+  // A synced save keeps the field when read back, whatever wrote it.
+  assert.deepEqual(activeCharacter(migrate(structuredClone(pc.game))).tracks, char(pc).tracks);
+});

@@ -1,6 +1,6 @@
 # Intake — Warframe
 
-Status: complete (owner answers 2026-12-31), cover art outstanding. Next: Stage 2 research.
+Status: complete (owner answers 2026-12-31), cover art supplied by the owner 2026-12-31. Next: Stage 2 research.
 
 - **Edition / version / DLC:** PC, Steam (app 230410, build 27245542 installed on the owner's PC, never launched there). Live game: researched against **Update 45: Tau** (9 December 2026) and its hotfixes.
 - **Mods planned:** none; the game has no gameplay mods. Outside tools: **websites only**, such as warframe.market for prices. No AlecaFrame, overlays or anything that reads the game (owner, 2026-12-31).
@@ -19,7 +19,7 @@ Status: complete (owner answers 2026-12-31), cover art outstanding. Next: Stage 
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:** not stated; handbooks assume the player has never played the game
 - **Starting point:** brand new account (owner, 2026-12-31)
-- **Cover art:** pending from the owner
+- **Cover art:** supplied by the owner 2026-12-31 (`media/cover.jpg`)
 - **The Duviri Paradox:** played right after The Second Dream, for its weekly rewards (owner, 2026-12-31)
 - **Conclave (player versus player):** left out of 100% (owner, 2026-12-31). No achievement or Mastery item needs it.
 - **Research gate:** approved with the listed gaps (owner, 2026-12-31)

@@ -2,10 +2,11 @@
 import { useEffect, useState } from 'preact/hooks';
 import type {
   CoverageItem, Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, CompiledBuild, SearchDoc, StepMeta, PhaseMeta, DbEntry,
-  AreaBlock, PhaseBlock,
+  AreaBlock, PhaseBlock, TrackMeta,
 } from '../content-types';
 import { evalWhen } from './when';
 import type { GameProgress } from './store';
+import { hasStory, orderedTrackSteps, trackOf } from './tracks';
 
 const cache = new Map<string, Promise<unknown>>();
 
@@ -72,27 +73,89 @@ export function visibleSteps(m: GameManifest, p: PhaseMeta, mods: string[]): Ste
   return p.steps.map((id) => m.steps[id]).filter((s) => stepVisible(m, s, mods));
 }
 
-/** Highest phase index the player has reached (via explicit reveal or any step status). */
+/** The phase's steps on the story path: all of them, unless the game has tracks (lib/tracks.ts). */
+export function storySteps(m: GameManifest, p: PhaseMeta, mods: string[]): StepMeta[] {
+  return visibleSteps(m, p, mods).filter((s) => !trackOf(m, s.id));
+}
+
+/** Highest phase index the player has reached (via explicit reveal or any step status).
+ *  Only the story path counts: a goal's steps sit in late phases, and ticking one must not open the story up to it. */
 export function maxReachedIndex(m: GameManifest, prog: GameProgress): number {
   let max = 0;
   m.phases.forEach((p, i) => {
-    if (prog.reachedPhases.includes(p.id) || p.steps.some((s) => prog.steps[s])) max = Math.max(max, i);
+    if (hasStory(m, p) && (prog.reachedPhases.includes(p.id) || p.steps.some((s) => prog.steps[s] && !trackOf(m, s)))) max = i;
   });
   return max;
 }
 
-/** A phase is open (full title/content shown) if reached, the next one, or its opensAfter step is settled. */
+/** A phase is open (full title/content shown) if reached, the next one on the story path, or its opensAfter step is
+ *  settled. A phase that holds only goal steps is open once one of them is. */
 export function phaseOpen(m: GameManifest, prog: GameProgress, phaseId: string): boolean {
-  if (phaseIndex(m, phaseId) <= maxReachedIndex(m, prog) + 1) return true;
-  const after = m.phases.find((p) => p.id === phaseId)?.opensAfter;
-  return !!after && isSettled(prog, after);
+  const phase = m.phases.find((p) => p.id === phaseId);
+  if (!phase) return true;
+  if (!hasStory(m, phase)) return phase.steps.some((id) => stepOpen(m, prog, m.steps[id]));
+  const max = maxReachedIndex(m, prog);
+  const next = m.phases.findIndex((p, i) => i > max && hasStory(m, p));
+  if (phaseIndex(m, phaseId) <= Math.max(max, next)) return true;
+  return !!phase.opensAfter && isSettled(prog, phase.opensAfter);
+}
+
+/** A goal opens when its story step is settled, or early if the player started it or ticked one of its steps. */
+export function trackOpen(m: GameManifest, prog: GameProgress, t: TrackMeta): boolean {
+  return isSettled(prog, t.opensAfter) || !!prog.tracks[t.id] || t.steps.some((id) => prog.steps[id]);
+}
+
+/** Whether a step may be shown. A goal's step waits for its goal and for the story steps it requires, then for the
+ *  story to reach its phase (or, in a phase with no story steps, for the phase's opensAfter). */
+export function stepOpen(m: GameManifest, prog: GameProgress, s: StepMeta): boolean {
+  const t = trackOf(m, s.id);
+  if (!t) return phaseOpen(m, prog, s.phase);
+  if (prog.steps[s.id]) return true;
+  const phase = m.phases.find((p) => p.id === s.phase);
+  if (!phase || !trackOpen(m, prog, t)) return false;
+  if (s.requires?.some((id) => !trackOf(m, id) && !isSettled(prog, id))) return false;
+  return hasStory(m, phase) ? phaseIndex(m, phase.id) <= maxReachedIndex(m, prog) : !phase.opensAfter || isSettled(prog, phase.opensAfter);
+}
+
+/** A track's steps for this character, in playing order. Steps the story hasn't reached yet are left out with openOnly. */
+export function trackSteps(m: GameManifest, prog: GameProgress, t: TrackMeta, openOnly = false): StepMeta[] {
+  return orderedTrackSteps(m, t, (id) => trackOf(m, id)?.id).map((id) => m.steps[id])
+    .filter((s) => stepVisible(m, s, prog.terms) && (!openOnly || stepOpen(m, prog, s)));
+}
+
+/** The first open step of a goal the player hasn't handled. */
+export function nextInTrack(m: GameManifest, prog: GameProgress, t: TrackMeta): StepMeta | undefined {
+  return trackSteps(m, prog, t, true).find((s) => !prog.steps[s.id]);
+}
+
+/** Started or paused by the player; a goal with ticks but no record counts as started. */
+export function trackStatus(prog: GameProgress, t: TrackMeta): 'active' | 'paused' | undefined {
+  return prog.tracks[t.id]?.status ?? (t.steps.some((id) => prog.steps[id]) ? 'active' : undefined);
+}
+
+/** A phase's time: its own estimate, or the sum of its story steps when goals hold some of its steps. */
+export function phaseMinutes(m: GameManifest, prog: GameProgress, p: PhaseMeta): number {
+  const split = p.steps.some((id) => trackOf(m, id));
+  return split ? storySteps(m, p, prog.terms).reduce((n, s) => n + parseEst(s.est), 0) : parseEst(p.est);
+}
+
+/** What Next opens: the goal the player was last in, else the story, else any other started goal. */
+export function resumeStep(m: GameManifest, prog: GameProgress): StepMeta | undefined {
+  const active = (m.tracks?.list ?? []).filter((t) => trackStatus(prog, t) === 'active');
+  const last = active.find((t) => t.id === prog.scope);
+  const inLast = last && nextInTrack(m, prog, last);
+  if (inLast) return inLast;
+  const story = nextStep(m, prog);
+  if (story) return story;
+  for (const t of active) { const s = nextInTrack(m, prog, t); if (s) return s; }
+  return undefined;
 }
 
 /** firstSeen gating for handbook topics, db entries and search docs. */
 export function gateOpen(m: GameManifest, prog: GameProgress, firstSeen?: string): boolean {
   if (!firstSeen) return true;
   const i = phaseIndex(m, firstSeen);
-  return i < 0 || i <= maxReachedIndex(m, prog);
+  return i < 0 || i <= maxReachedIndex(m, prog) || (!hasStory(m, m.phases[i]) && phaseOpen(m, prog, firstSeen));
 }
 
 /** Done or skipped. A step saved for later is passed over by the route but isn't settled. */
@@ -101,15 +164,20 @@ export function isSettled(prog: GameProgress, stepId: string): boolean {
   return st === 'done' || st === 'skipped';
 }
 
+/** The first step on the story path the player hasn't handled. */
 export function nextStep(m: GameManifest, prog: GameProgress): StepMeta | undefined {
   for (const p of m.phases) {
-    for (const s of visibleSteps(m, p, prog.terms)) if (!prog.steps[s.id]) return s;
+    for (const s of storySteps(m, p, prog.terms)) if (!prog.steps[s.id]) return s;
   }
   return undefined;
 }
 
+/** A phase's progress on the story path. */
 export function phaseStats(m: GameManifest, prog: GameProgress, p: PhaseMeta) {
-  const steps = visibleSteps(m, p, prog.terms);
+  return stepStats(prog, storySteps(m, p, prog.terms));
+}
+
+export function stepStats(prog: GameProgress, steps: StepMeta[]) {
   let done = 0, skipped = 0, later = 0, openMissables = 0;
   for (const s of steps) {
     const st = prog.steps[s.id]?.status;
@@ -175,7 +243,7 @@ export function groupAreas(m: GameManifest, prog: GameProgress, blocks: PhaseBlo
 export function gameStats(m: GameManifest, prog: GameProgress) {
   let total = 0, done = 0, skipped = 0, later = 0;
   for (const p of m.phases) {
-    const s = phaseStats(m, prog, p);
+    const s = stepStats(prog, visibleSteps(m, p, prog.terms));
     total += s.total; done += s.done; skipped += s.skipped; later += s.later;
   }
   return { total, done, skipped, later, pct: total ? Math.round((done / total) * 100) : 0 };
@@ -270,6 +338,7 @@ export type ProgressFilter = 'attention' | 'missables' | 'later' | 'skipped' | '
 
 /** Task review never exposes locked phases or inactive-mod tasks. */
 export function progressTasks(m: GameManifest, prog: GameProgress): StepMeta[] {
+  if (m.tracks) return m.phases.flatMap((p) => visibleSteps(m, p, prog.terms).filter((s) => stepOpen(m, prog, s)));
   return m.phases.flatMap((p) => phaseOpen(m, prog, p.id) ? visibleSteps(m, p, prog.terms) : []);
 }
 

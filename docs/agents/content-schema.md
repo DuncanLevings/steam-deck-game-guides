@@ -18,6 +18,7 @@ games/<platform>/<slug>/
     01-<name>.md
     ...
   builds/            OPT   build files, one Markdown file per build (games with `characters` only; see "Characters, passes and builds")
+  tracks/            OPT   goals beside the story path, one Markdown file per goal, plus the power order and "What now?" (see "Tracks")
   keep.json          OPT   items worth keeping for future builds (games with `characters` only; see "Keep list")
   data/              OPT   reference databases (JSON), generated from the game's data where it can be read
     <db-id>.json
@@ -616,6 +617,64 @@ The 100% checklist. Every item MUST map to at least one step or be excluded with
 In games with `characters`, each item may set `"scope": "account"` (achievements, account-wide unlocks such as blueprints): it is tracked once per game and done when any character has done **any one** of its linked steps, on whatever route that character took. Removing a character keeps its completions for this. The default, `"character"`, is tracked per character and needs all its visible linked steps done, as in games without characters. The dashboard shows both totals. `scope` in a game without `characters` is an error.
 
 The validator fails if an item has neither `steps` nor `excluded`, or if a step references an unknown coverage ID.
+
+## Tracks (`tracks/<id>.md`)
+
+Opt-in, for games where the player moves between long farms in any order (live-service looters such as Warframe). Without the `tracks` block the route is one ordered list and nothing changes. Code and files say **track**; the player sees **Goals**. In these games a build's own `goals:` show as **Build targets**.
+
+```json
+"tracks": { "order": ["mods", "focus"], "power": "power-order", "now": "what-now" }
+```
+
+`power` and `now` are optional. Every step that no track lists belongs to the **story path**.
+
+```yaml
+# tracks/mods.md; the body is the goal's short intro
+id: mods
+title: "Better mods"
+spoilerTitle: "Better mods"
+opensAfter: 24-eris-arbitration        # MUST be a story step
+opens: "the Arbitrations on Eris"      # shown before the goal opens: "Opens with …". Spoiler-safe
+enoughAt: 52-galvanized-buy-four       # OPT: the step that makes it good enough for now
+enough: "Four Galvanized mods."        # OPT: the stopping point in words
+steps: [24-eris-vaults, "52-galvanized/*"]   # existing step IDs; "phase/*" takes a whole phase
+```
+
+- Steps **stay in their phase files**; a track only points at them. IDs, ticks, build notes and coverage don't change. A step has one track at most.
+- **Order:** phases in the order the track first lists them, steps in route order inside each. A step's `requires` must not point to a later step of the same track.
+- **When a goal step shows:** its goal is open, every **story** step in its `requires` is settled, and the story has reached its phase if that phase also has story steps. In a phase made only of goal steps, set the phase's `opensAfter` or the step's `requires` when it needs later story.
+- Steps a build inserts join the track of the step they're anchored to. Anchor brackets (`after=`) to a step, not to a phase split between goals.
+
+```yaml
+# tracks/power-order.md; the body is the intro
+id: power-order
+stages:
+  - title: "Before Steel Path"
+    lines:
+      - id: galvanized
+        title: "Four Galvanized mods"
+        why: "The main step up before Steel Path."
+        until: "The four for the guns you use"   # shown as "Good enough: …"
+        steps: [52-galvanized-buy-four]          # all done = the line is done
+```
+
+```yaml
+# tracks/what-now.md; the body shows below the suggestions
+id: what-now
+sessions:
+  - title: "20 minutes"
+    lines:
+      - use: power        # the next upgrade; or "story" for the next story step
+      - title: "Steel Path Incursions"
+        text: "They pay every day."
+        opens: 33-steel-open-start      # shown once this step is done
+        until: 66-shards-others         # OPT: hidden once this one is done
+        step: 33-steel-open-incursions  # OPT: link
+```
+
+A build file can adjust the order: `power: { drop: [riven], before: { incarnon: arcane-slots } }` leaves a line out, or moves it before another.
+
+The validator checks that every ID exists, no step is in two tracks, `opensAfter` is on the story path, track order respects `requires`, and every power line can be ticked.
 
 ## Progress data (app-owned, for reference)
 

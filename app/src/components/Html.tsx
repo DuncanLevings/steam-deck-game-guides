@@ -8,6 +8,7 @@ import { evalWhen } from '../lib/when';
 import { modLabel } from './Badges';
 import { revealSpoilers, settings, type GameProgress, type HelpLevel } from '../lib/store';
 import { navigate } from '../lib/router';
+import { stepPath } from '../lib/actions';
 import { openSheet, online, haptic } from '../lib/ui';
 import { Matchup } from './Matchup';
 
@@ -91,7 +92,7 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
         else navigate(`/g/${m.id}/db/${db}`);
       } else if (kind === 'step') {
         const s = m.steps[target];
-        if (s) navigate(`/g/${m.id}/p/${s.phase}/s/${s.id}`);
+        if (s) navigate(stepPath(m, s));
       }
       return;
     }

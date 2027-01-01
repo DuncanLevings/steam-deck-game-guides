@@ -81,7 +81,7 @@ export interface BuildsInput {
   refLabel: (ref: string) => string | undefined;
 }
 
-const KNOWN = new Set(['id', 'title', 'summary', 'masteries', 'sources', 'online', 'order', 'picks', 'skip', 'stages', 'goals', 'gear']);
+const KNOWN = new Set(['id', 'title', 'summary', 'masteries', 'sources', 'online', 'order', 'picks', 'skip', 'stages', 'goals', 'gear', 'power']);
 const GOAL_KINDS = ['rep', 'item', 'currency', 'other'];
 
 /** Sections every block needs, by the bold label that starts a list item (content-schema.md → Build files). */
@@ -164,6 +164,12 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
       else meta.skip.push({ step: x.step, why: String(x.why) });
     }
     if (fm.skip !== undefined && !Array.isArray(fm.skip)) errors.push(`${where}: skip must be a list of { step, why }`);
+
+    if (isObj(fm.power)) {
+      const { drop, before } = fm.power;
+      meta.power = { ...(Array.isArray(drop) ? { drop: drop.map(String) } : {}), ...(isObj(before) ? { before: before as Record<string, string> } : {}) };
+      if (!meta.power.drop && !meta.power.before) errors.push(`${where}: power needs drop (a list of lines) or before ({ line: line it goes before })`);
+    } else if (fm.power !== undefined) errors.push(`${where}: power must be { drop, before }`);
 
     // Body: brackets, loot, play and note blocks, and inserted steps.
     const blocks: PhaseBlock[] = [];

@@ -101,12 +101,16 @@ Done when: you've opened the guide in a paused Solo mission, come back, and kept
 ::::
 
 :::step{#00-setup-habits kind=info priority=recommended est=4m learn="hb:11-daily-weekly"}
-### Learn how daily and weekly tasks work here
+### Learn how the route, goals and daily tasks work
+At the top of **Route** you can switch between three lists. **Story** is the order to play in, and your main thread. **Goals** are longer farms, such as mods or Rivens, which you start and pause as you like. **What now?** suggests something for the time you have.
+
 Warframe has jobs that come back every day or week. This route gives you a step the **first** time you do each one. After that, the handbook page lists what is worth repeating.
 
 1. Open **Daily and weekly tasks** in the handbook and read its short list.
 2. Log in on days you don't play, if you can. Login rewards count days, and missing one only delays them.
 3. Never sleep the Deck in the middle of a mission. Finish it and return to your ship first.
 
-Done when: you know where that list is.
+4. New here? Stay on **Story** until the first goal interests you. **Goals** also shows the best **next upgrade**.
+
+Done when: you know where the three lists and the daily list are.
 :::

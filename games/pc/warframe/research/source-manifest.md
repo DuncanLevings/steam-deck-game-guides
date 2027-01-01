@@ -249,6 +249,7 @@ Used by: acquisition.md, rates.md
 - **I16** Void Relic | https://wiki.warframe.com/w/Void_Relic | captured 2026-12-31 | Farming Locations | wiki/void_relic.md
 - **I17** Affinity | https://wiki.warframe.com/w/Affinity | captured 2026-12-31 | Increasing rates, Farming Tips | wiki/affinity.md
 - **I18** Resources | https://wiki.warframe.com/w/Resources | captured 2026-12-31 | Farming Tips, Recommended Farming Locations | wiki/resources.md
+- **I24** Aya, Varzia | https://wiki.warframe.com/w/Aya , https://wiki.warframe.com/w/Varzia | captured 2027-01-01 | relic price, sources, faction sacrifices | wiki/aya.md, wiki/varzia.md. Aya odds per bounty stage and Void mission: official drop tables (data/2026-12-31/droptables.html)
 - **I19** Trading | https://wiki.warframe.com/w/Trading | captured 2026-12-31 | trade tax, limitations | wiki/trading.md
 - **I20** Web searches on 2026 farm rates and early Platinum | (search result summaries only; no page opened) | 2026-12-31 | nothing used as a figure | -
 - **I21** Platinum | https://wiki.warframe.com/w/Platinum | captured 2026-12-31 | Platinum-exclusive items line | wiki/platinum.md
@@ -423,6 +424,36 @@ All read 2026-12-31. Wiki rows: requirement box, walkthrough and notes searched 
 Rising Tide resource names came from a second read of the wiki page (the text capture drops icon names).
 Blocked: none. 404 only: wiki Starter_Weapon, an old DE guide address.
 
+### M: Melee builds
+
+Used by: builds-melee.md
+
+- **M01** SpawnTrove, Kullervo Prime guide, Carlos Marly | https://spawntrove.com/warframe-kullervo-prime-guide/ | 30 Nov 2026, before Tau released | whole page; full frame list, weapon names only
+- **M02** LFCarry, Kullervo guide, LFCarry PRO team | https://lfcarry.com/guides/warframe-kullervo | 21 Nov 2026, 44.1 | whole page; mods scattered in text; commercial site
+- **M03** Fyba, Baruuk Prime | https://www.fyba.app/warframe/codex/baruuk-prime | build reviewed 27 Nov 2026, no patch | build section; no author, no source for its choices
+- **M04** WarframeGodBuilds, Baruuk Steel Path and Optimised | https://warframegodbuilds.com/frames/baruuk/builds/baruuk-steel ; /baruuk-optimised | 9 Nov 2026, 44.1, medium confidence | both pages; 7 frame mods for 8 slots, 8 for Desert Wind
+- **M05** warframe.today, Baruuk | https://warframe.today/frames/baruuk/ | undated, banner Update 44 | popular mods only, by its own statement
+- **M06** WarframeGodBuilds, Baruuk Starter | .../frames/baruuk/builds/baruuk-starter | 9 Nov 2026, 44.1, high confidence | whole page; 7 mods
+- **M07** Baruuk/Abilities, wiki | https://wiki.warframe.com/w/Baruuk/Abilities | captured 2026-12-31 | all four abilities, passive
+- **M08** Desert Wind and Exalted Weapon, wiki | https://wiki.warframe.com/w/Desert_Wind ; https://wiki.warframe.com/w/Exalted_Weapon | same | stats, stance slot; Update 38.5 and later fixes
+- **M09** Baruuk, wiki | https://wiki.warframe.com/w/Baruuk | same | stats, Acquisition
+- **M10** Fyba, Kullervo | https://www.fyba.app/warframe/codex/kullervo | build reviewed 27 Nov 2026, no patch | build section
+- **M11** Lords of Gaming, Kullervo Prime, Joseph Repko | https://lordsofgaming.net/2026/12/warframe-kullervo-prime-build-and-review/ | 14 Dec 2026 | whole page; loadout only in a picture
+- **M12** warframe.today, Magistar | https://warframe.today/weapons/magistar/ | "reviewed September 2026", banner Update 44, quotes 44.1.3 | build, evolutions, sources
+- **M13** Magistar Incarnon Genesis, wiki | https://wiki.warframe.com/w/Magistar_Incarnon_Genesis | captured 2026-12-31 | acquisition, evolutions
+- **M14** Magistar, wiki | https://wiki.warframe.com/w/Magistar | same | stats, stance slot, comparison with Sancti
+- **M15** Gameplay.tips, Voruna (same page as H31) | https://gameplay.tips/guides/warframe-the-ultimate-voruna-guide.html | 4 Oct 2026 | whole page; loadouts only in pictures
+- **M16** warframe.today, Hate | https://warframe.today/weapons/hate/ | as M12 | build, sources
+- **M17** Fyba, Valkyr Prime | https://www.fyba.app/warframe/codex/valkyr-prime | build reviewed 27 Nov 2026, no patch | build section
+Read and not relied on:
+- VoidRelay, Baruuk and Kullervo | https://voidrelay.fr/en/builds/baruuk ; /kullervo | undated | full lists, but "generated per archetype" and identical for both frames, so not evidence for either.
+- LFCarry Incarnon Genesis guide (same page as G13) | https://lfcarry.com/guides/warframe-incarnon-genesis-guide | 27 Dec 2026, 44.1 | no melee mods or evolution picks.
+- LFCarry tier list (same page as H19), reread for the candidates.
+Also used: data/tables (mods.json, arcanes.json, drops.tsv, acquisition.json, weapons.json, frames.json); wiki/bldv-kullervo.md, bldv-kullervo-abilities.md, vox_solaris_-syndicate-.md, deep_archimedea.md, arbitrations.md, arbiters_of_hexis.md, new_loka.md, steel_meridian.md, roathe.md, the_circuit.md, update_45-_tau.md.
+Web use: 25 searches and page reads, plus 6 wiki pages.
+Not opened by rule: overframe.gg, forums.warframe.com, sportskeeda, destructoid, dotesports. Also skipped: sepulcarium.org, which showed Overframe's title in search results (looks like a copy), and underframe.site (unclear).
+Seen in search, not read: itemlevel.net and gamehelper.io (Kullervo), gamerant.com (Valkyr rework, 2025), lordsofgaming.net (Voruna Prime, Apr 2026), progametalk.com (Baruuk).
+
 ### U: Update 45
 
 Used by: update-45.md
@@ -538,3 +569,62 @@ All read 2026-12-31 through WebFetch page summaries (not full text, not captured
 - speedrun.com/wf/guides/6yzyi (Chains of Harrow): 403.
 - warframe-school.com Chains guide: DNS failure.
 - 404: DE Angels and Constellations guides; ProGameTalk Angels and Chains URLs tried.
+- **R01** Warframe Platinum Farming Guide | https://banrado.de/en/warframe-platinum-farming | Oct 2026 | whole page | selling methods
+- **R02** How to Earn Platinum in Warframe | https://warframe.today/earn-easy-platinum-in-warframe/ | 11 Sep 2026 | whole page | selling methods, arcanes
+- **R03** Platinum method pages 1 to 6 | https://warframe-analytics.com/guides/platinum | 2 May 2026 | selling routes
+- **R04** Best Items to Sell | https://gametrage.com/guides/best-items-to-sell-warframe | 31 Dec 2026 | dated price sample
+- **R05** Wiki: Dragon Key, Orokin Vault | https://wiki.warframe.com/w/Dragon_Key | read 2026-12-31 | wiki/dragon_key.md, orokin_vault.md
+- **R06** Wiki: Councilor Vay Hek (Oro boss) | https://wiki.warframe.com/w/Councilor_Vay_Hek | read 2026-12-31 | wiki/councilor_vay_hek.md
+- **R07** Wiki: Riven Mods, Riven Splicer, Riven Sliver | https://wiki.warframe.com/w/Riven_Mods | read 2027-01-01 | sources, states, values, cycling, locking, splicing | wiki/riven_mods.md, riven_splicer.md, riven_sliver.md
+- **R08** Wiki: The Icebind, Yuvan Peak | https://wiki.warframe.com/w/The_Icebind | read 2027-01-01 | rules, squad size, rewards | wiki/the_icebind.md
+- **R09** Riven guide after Hotfix 44.1.3 | https://banrado.de/en/warframe-riven-mods | 23 Oct 2026 | retirement of disposition, when a Riven is worth it
+- **R10** Riven Splicers guide | https://timesaver.gg/blog/warframe-riven-splicers-guide | 8 Oct 2026 | splicing steps, scams, weak melee pool. Commercial site
+- **R11** Wiki: Set, Amalgam, Nightmare, Archon, Acuity, Faction Damage, Necramech, Parazon mods, Melee (Tennokai), Aura, Exilus Adapter, Omni Forma, Legendary Core, Clan Weekly Initiatives, True Master's Font | https://wiki.warframe.com/w/Faction_Damage_Mods | read 2027-01-01 | sources of each upgrade
+- morrowshore.com and rivenradar.com refused automated reading: not worked around.
+- api.warframe.market: item list returned a bot check; not worked around.
+
+### OW: Open worlds
+
+Used by: open-worlds.md, handbook 21-open-worlds. Written by hand, not by `tools/manifest.mjs`: keep this section if the file is generated again. All captured 2026-12-31 from wiki.warframe.com; saved in `wiki/`.
+
+- **OW01** Cambion Drift | https://wiki.warframe.com/w/Cambion_Drift | cycle, bounties, endless tokens, obelisks, races | wiki/cambion_drift.md
+- **OW02** Thermia Fractures | https://wiki.warframe.com/w/Thermia_Fractures | sealing, points, rewards | wiki/thermia_fractures.md
+- **OW03** Ghoul Purge | https://wiki.warframe.com/w/Ghoul_Purge | bounties, rewards, ranks needed | wiki/ghoul_purge.md
+- **OW04** Operation: Plague Star | https://wiki.warframe.com/w/Operation:_Plague_Star | dates to 2026, tiers, shop | wiki/operation_plague_star.md
+- **OW05** Tusk Thumper | https://wiki.warframe.com/w/Tusk_Thumper | fight, spawning | wiki/tusk_thumper.md
+- **OW06** Vasca Kavat | https://wiki.warframe.com/w/Vasca_Kavat | infection, imprints | wiki/vasca_kavat.md
+- **OW07** Cetus Wisp, Scintillant | https://wiki.warframe.com/w/Cetus_Wisp | places, numbers a visit | wiki/cetus_wisp.md, scintillant.md
+- **OW08** Duviri Enigma, Mood Spirals | https://wiki.warframe.com/w/Duviri_Enigma | puzzles; islands by mood | wiki/duviri_enigma.md, mood_spirals.md
+- **OW09** Deepmines | https://wiki.warframe.com/w/Deepmines | access, zones | wiki/deepmines.md
+- **OW10** Earlier captures: Landscape, Bounty, Fishing, Mining, Conservation, Isolation Vault, K-Drive Race, Duviri, Isleweaver, Nightcap, Predasite, Vulpaphyla, Matchmaking | see the sections above | the matching parts read in full | wiki/open_world.md and others
+- **OW11** Official drop tables | data/tables/drops.tsv | Gara, Garuda, Caliban, Nokko, Oraxia parts, Furax Wraith, Korrudo, Tonkkatt | local data
+
+### L: Farm loadouts
+
+Used by: farm-loadouts.md
+
+- **L01** Nekros: Abilities, Despoil, wiki | https://wiki.warframe.com/w/Nekros/Abilities ; /w/Despoil | Update 45 state | Desecrate, loot groups | wiki/fl-nekros-abilities.md, fl-despoil.md
+- **L02** Khora: Abilities, Pilfering Strangledome, wiki | https://wiki.warframe.com/w/Khora/Abilities ; /w/Pilfering_Strangledome | Update 45 state | Strangledome, Whipclaw, augment | wiki/fl-khora-abilities.md, fl-pilfering_strangledome.md
+- **L03** Hydroid: Abilities, Pilfering Swarm, wiki | https://wiki.warframe.com/w/Hydroid/Abilities ; /w/Pilfering_Swarm | Update 45 state | Tentacle Swarm, augment | wiki/fl-hydroid-abilities.md, fl-pilfering_swarm.md
+- **L04** Ore Gaze (Atlas), wiki | https://wiki.warframe.com/w/Ore_Gaze | Update 45 state | whole page | wiki/fl-ore_gaze.md
+- **L05** Ivara: Abilities, Infiltrate, wiki | https://wiki.warframe.com/w/Ivara/Abilities ; /w/Infiltrate | Update 45 state | Quiver, Prowl, augment shops | wiki/fl-ivara-abilities.md, fl-infiltrate.md
+- **L06** Loyal Retriever, Resourceful Retriever, wiki | https://wiki.warframe.com/w/Loyal_Retriever ; /w/Resourceful_Retriever | Update 45 state | whole pages | wiki/fl-loyal_retriever.md, fl-resourceful_retriever.md
+- **L07** Volt: Abilities, wiki | https://wiki.warframe.com/w/Volt/Abilities | Update 45 state | Speed, Electric Shield | wiki/fl-volt-abilities.md
+- **L08** Titania, Gauss, Limbo, Frost, Trinity: Abilities, wiki | https://wiki.warframe.com/w/Titania/Abilities and the same address for the others | Update 45 state | the abilities named in the topic | wiki/fl-*-abilities.md
+- **L09** Eidolon Lure, wiki | https://wiki.warframe.com/w/Eidolon_Lure | Update 45 state | whole page | wiki/fl-eidolon_lure.md
+- **L10** Void Traces; Oxylus; Vazarin, wiki | https://wiki.warframe.com/w/Void_Traces ; /w/Oxylus ; /w/Vazarin | Update 45 state | caps, Retriever effect | wiki/fl-void_traces.md, fl-oxylus.md, fl-vazarin.md
+- **L11** WarframeGodBuilds, Nekros | https://warframegodbuilds.com/frames/nekros/builds/nekros-despoil ; /nekros-starter | 9 Nov 2026, 44.1 | those pages; 7 mods for 8 slots
+- **L12** WarframeGodBuilds, Khora | https://warframegodbuilds.com/frames/khora/builds/khora-loot ; /khora-starter | same | same
+- **L13** WarframeGodBuilds, Hydroid | https://warframegodbuilds.com/frames/hydroid/builds/hydroid-loot ; /hydroid-starter | same | same
+- **L14** WarframeGodBuilds, Ivara | https://warframegodbuilds.com/frames/ivara/builds/ivara-sleep ; /ivara-loot ; /ivara-starter | same | same
+- **L15** WarframeGodBuilds, Volt | https://warframegodbuilds.com/frames/volt/builds/volt-speed ; /volt-shield ; /volt-starter | same | same
+- **L16** WarframeGodBuilds, Titania and Gauss | https://warframegodbuilds.com/frames/titania/builds/titania-blitz ; /titania-starter ; /frames/gauss/builds/gauss-starter | same | same
+- **L17** WarframeGodBuilds, Frost, Limbo, Chroma | https://warframegodbuilds.com/frames/frost/builds/frost-globe ; /frost-starter ; /frames/limbo/builds/limbo-cataclysm ; /frames/chroma/builds/chroma-vex-weapon | same | same
+- **L18** warframe.today, Warframe pages | https://warframe.today/frames/nekros/ and the same address for khora, hydroid, ivara, volt, titania, gauss, chroma, frost, limbo | undated, banner Update 44 | popular-mod lists; the site says they are not complete builds
+- **L19** warframe.today, Eidolon hunts | https://warframe.today/best-warframe-for-eidolon-hunts/ | 9 Sep 2026 | whole page
+- **L20** LFCarry, Khora and Titania guides | https://lfcarry.com/guides/warframe-khora ; /warframe-titania | 21 Nov 2026, 44.1 | build and farming sections; commercial site
+- **L21** High Ground Gaming, Volt for Eidolons | https://www.highgroundgaming.com/warframe-best-volt-build-eidolon-hunter/ | 24 Sep 2024 | whole page; old
+- **L22** High Ground Gaming, Profit-Taker Mausolon; Credits; Focus; affinity | https://www.highgroundgaming.com/warframe-best-profit-taker-build-mausolon/ ; /warframe-best-credit-farming-methods/ ; /best-warframes-focus-farming/ ; /best-ways-to-gain-affinity-in-warframe/ | Oct 2024; 7 Jan 2025; 8 Oct 2024; May 2024 | relevant sections; old
+- **L23** Four-eyed Foundry, solo Tridolons | https://foureyedfoundry.substack.com/p/warframe-guide-doing-tridolons-solo | 18 Jan 2025 | whole page; swaps the names of the second and third Eidolon
+- **L24** Charithw's guide hub, Eidolons | https://cw-warframe-guides.github.io/guides/eidolons/ | April 2026 | overview only; no loadouts, points to videos
+- **L25** Pro Game Talk, Hydroid | https://progametalk.com/warframe/hydroid-build/ | 7 Feb 2026 | text only; mod lists are images

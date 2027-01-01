@@ -48,10 +48,10 @@ Done when: Venus is open. You also get 15,000 Credits and a **Furis** pistol.
 ### Clear the first Venus missions
 The enemies here are **Corpus**. They have shields, so Magnetic damage helps: keep Stormbringer and Cryo Rounds on your rifle.
 
-1. Start at **E Gate** and follow the path. Clear **Montes**, **Tessera**, **Kiliken**, **Linea** and **Venera**.
+1. Start at **E Gate** and follow the path. Clear **Tessera**, **Kiliken**, **Linea** and **Venera**.
 2. Aim for the **heads** of Corpus crewmen. Breaking 200 helmets is an achievement later.
 3. Shoot every **security camera** you see. You need 150 in the end.
-4. Leave **Fossa** (the boss) and **Malva** and **Romula** (tougher missions) for later.
+4. Leave **Montes**: it is fought in space, and you have no wings yet. Leave **Fossa** (the boss) and **Malva** and **Romula** (tougher missions) for later.
 
-Done when: those six missions are complete.
+Done when: **E Gate** and the other four are complete.
 :::

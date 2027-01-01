@@ -1,0 +1,11 @@
+# 25-railjack notes
+- Rising Tide missions, drones, costs: quests-1.md 11, wiki q-rising-tide.md, railjack.md total cost table. 155,000 credits = 6 x 25,000 + 5,000.
+- Cost conflict (Carbides, Cubic Diodes): stages.md 2; flag on the resources step.
+- Sources of samples: region resource lists in wiki star_chart.md.
+- Berehynia before the Sedna Junction: the quest is itself a Sedna Junction task, so its mission must open. Inference, not stated by a source.
+- Dojo dock instead of relay dock: achievements.md 191 (relay docks unverified).
+- Earth Proxima node names: drops.tsv (Bendar, Iota, Korm's, Ogal, Sover). Objective of each node is not in the notes, so the text points at the map marker.
+- Crewship hijack: achievements.md 194. No saved page describes the controls; "don't destroy the reactor" follows from needing the ship intact.
+- Intrinsics: systems.md 18, wiki railjack_intrinsics.md. Rank 3 = 7 points, rank 5 = 31. One rank 5 is needed for the Lich finale.
+- Saryn specter level 35: quests-1.md Guardians; Update 43 removed shields.
+- est 3h30m against 1h30m in the skeleton.

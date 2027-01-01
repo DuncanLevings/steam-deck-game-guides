@@ -2,7 +2,8 @@
 // the loot watch for where the player is, how to play the build at this stage, and the keep list.
 import type { BuildGoal, BuildMeta, BuildUse, GameManifest, KeepItem, PhaseMeta, StepMeta } from '../content-types';
 import type { GameProgress } from './store';
-import { isSettled, nextStep, phaseIndex, visibleSteps } from './content';
+import { isSettled, phaseIndex, resumeStep, storySteps, visibleSteps } from './content';
+import { hasStory, trackOf } from './tracks';
 import { evalWhen } from './when';
 
 type Bracket = BuildMeta['brackets'][number];
@@ -23,17 +24,20 @@ export function currentStage(build: BuildMeta, prog: GameProgress): string | und
   return currentBracket(build, prog)?.stage ?? [...build.stages].reverse().find((s) => stageStarted(build, prog, s.id))?.id;
 }
 
-/** The route in order, and how far the player has got: the index of the furthest settled step. */
+/** The story path in order, and how far the player has got: the index of the furthest settled step. */
 function position(m: GameManifest, prog: GameProgress) {
-  const order = m.phases.flatMap((p) => visibleSteps(m, p, prog.terms));
+  const order = m.phases.flatMap((p) => storySteps(m, p, prog.terms));
   let at = -1;
   order.forEach((s, i) => { if (isSettled(prog, s.id)) at = i; });
   return { order, at };
 }
 
-/** True once the route has moved past a step or phase: the step is settled, or a later step is. */
+/** True once the route has moved past a step or phase: the step is settled, or a later step is.
+ *  Goals have no fixed order, so their steps and phases count only once they're settled themselves. */
 export function passed(m: GameManifest, prog: GameProgress, id: string): boolean {
   if (m.steps[id] && isSettled(prog, id)) return true;
+  const phase = m.phases.find((p) => p.id === id);
+  if (phase && !hasStory(m, phase)) return visibleSteps(m, phase, prog.terms).every((s) => isSettled(prog, s.id));
   const { order, at } = position(m, prog);
   const target = m.steps[id] ? order.findIndex((s) => s.id === id) : order.map((s) => s.phase).lastIndexOf(id);
   return target >= 0 && target < at;
@@ -63,7 +67,7 @@ export function catchUp(m: GameManifest, prog: GameProgress, build: BuildMeta): 
 
 /** Where the player is: the route index of the phase holding the next step; past the end once every step is handled. */
 export function currentPhaseIndex(m: GameManifest, prog: GameProgress): number {
-  const next = nextStep(m, prog);
+  const next = resumeStep(m, prog);
   return next ? phaseIndex(m, next.phase) : m.phases.length;
 }
 
@@ -93,11 +97,14 @@ export function tieInOf(build: BuildMeta | undefined, stepId: string): TieIn | u
 }
 
 /** The brackets that show as checkpoint rows in a phase, by the visible step they follow.
- *  Those anchored to the phase, or to a step this character doesn't see, come at its end (key ''). */
-export function checkpoints(m: GameManifest, build: BuildMeta | undefined, phase: PhaseMeta, visible: StepMeta[]): Map<string, Bracket[]> {
+ *  Those anchored to the phase, or to a step this character doesn't see, come at its end (key '').
+ *  track: a goal's share of the phase. A phase's own checkpoint belongs to the story, or in a phase without story steps
+ *  to the goal of its last step. */
+export function checkpoints(m: GameManifest, build: BuildMeta | undefined, phase: PhaseMeta, visible: StepMeta[], track?: string): Map<string, Bracket[]> {
+  const home = (after: string) => (m.steps[after] ? trackOf(m, after) : hasStory(m, phase) ? undefined : trackOf(m, phase.steps[phase.steps.length - 1]))?.id;
   const out = new Map<string, Bracket[]>();
   for (const b of build?.brackets ?? []) {
-    if (!b.after || (m.steps[b.after]?.phase ?? b.after) !== phase.id) continue;
+    if (!b.after || (m.steps[b.after]?.phase ?? b.after) !== phase.id || home(b.after) !== track) continue;
     const key = visible.some((s) => s.id === b.after) ? b.after : '';
     out.set(key, [...(out.get(key) ?? []), b]);
   }

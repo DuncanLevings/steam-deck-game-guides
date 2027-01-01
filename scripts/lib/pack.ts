@@ -11,6 +11,7 @@ import {
 } from '../../app/src/content-types.ts';
 import { parseWhen, modsInWhen, passesInWhen, termsInWhen, specializePass, whenToString } from '../../app/src/lib/when.ts';
 import { readCharacters, compileBuilds, readKeep } from './builds.ts';
+import { compileTracks } from './tracks.ts';
 import { modMentionChecker } from './mod-mentions.ts';
 import { parseMarkdown, renderNodes, renderInline, slugify, toString, HELP_TIERS, type RenderContext } from './markdown.ts';
 
@@ -473,6 +474,18 @@ export function compilePack(dir: string): CompiledPack {
     },
   });
 
+  // ---- tracks: goals beside the story path
+  const trackText = (render: (md: string, ctx: RenderContext) => string) => (md: string, where: string, prefix: string) => {
+    const ctx = newCtx(gameId, where, prefix, errors);
+    allRefs.push({ ctx, file: where });
+    modMentions.text(md, [], where);
+    return render(md, ctx);
+  };
+  const tracks = compileTracks({
+    raw: g.tracks, dir, P, errors, phases, steps, builds, read: (f) => splitFrontmatter(fs.readFileSync(f, 'utf8')),
+    renderInline: trackText(renderInline), renderBody: trackText((md, ctx) => renderNodes(parseMarkdown(md).children, ctx)),
+  });
+
   // ---- coverage
   const cov = readJson<{ achievements?: CoverageItem[]; collectibles?: CoverageItem[] }>(path.join(dir, 'coverage.json'), errors) ?? {};
   const coverage = { achievements: cov.achievements ?? [], collectibles: cov.collectibles ?? [] };
@@ -666,7 +679,7 @@ export function compilePack(dir: string): CompiledPack {
     characters: g.characters ? Object.fromEntries(Object.entries({ passes, options, choices, builds }).filter(([, v]) => v.length)) : undefined,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
-    databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, keep: keep?.length ? keep : undefined, phases, handbook, steps, coverage, media,
+    databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, keep: keep?.length ? keep : undefined, tracks, phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };
   // Repeated phases report the same problem once per copy.

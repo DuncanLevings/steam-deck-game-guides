@@ -1,0 +1,1766 @@
+{
+ "id": "mods",
+ "entries": [
+  {
+   "id": "accelerated-isotope",
+   "name": "Accelerated Isotope",
+   "type": "Pistol mod",
+   "effect": "+60% Radiation, +40% Fire Rate",
+   "source": "Trade is easiest. Else Culverin enemies: 2.11% on a 3% mod drop.",
+   "standIn": "Any fire rate mod"
+  },
+  {
+   "id": "adaptation",
+   "name": "Adaptation",
+   "type": "Warframe mod",
+   "effect": "Each hit adds 10% resistance to that damage type for 20 s, stacking to 90%.",
+   "source": "Arbitration vendor, 20 Vitus Essence; also 2 to 2.5% in Arbitrations.",
+   "standIn": "[Vitality](db:mods/vitality)"
+  },
+  {
+   "id": "amalgam-organ-shatter",
+   "name": "Amalgam Organ Shatter",
+   "type": "Melee mod",
+   "effect": "+85% Critical Damage, +60% Heavy Attack Wind Up Speed",
+   "source": "Thermia Fractures event in Orb Vallis (amalgam mods); trading is barred.",
+   "standIn": "[Organ Shatter](db:mods/organ-shatter)"
+  },
+  {
+   "id": "amalgam-serration",
+   "name": "Amalgam Serration",
+   "type": "Rifle mod",
+   "effect": "+155% Damage, +25% Sprint Speed",
+   "source": "25 points in the monthly Thermia Fractures event, Orb Vallis.",
+   "standIn": "[Serration](db:mods/serration)"
+  },
+  {
+   "id": "amars-hatred",
+   "name": "Amar's Hatred",
+   "type": "Warframe mod",
+   "effect": "+25% Armor, +15% Ability Strength",
+   "source": "Level 50-70 Cetus or Orb Vallis bounty, rotation C, up to 13.51%."
+  },
+  {
+   "id": "animal-instinct",
+   "name": "Animal Instinct",
+   "type": "Companion mod",
+   "effect": "+30m Loot Radar, +18m Enemy Radar",
+   "source": "Nightmare missions, third reward group, 15.49%."
+  },
+  {
+   "id": "arcane-aegis",
+   "name": "Arcane Aegis",
+   "type": "Arcane",
+   "effect": "On shield damage: 3% chance for +30% shield recharge for 12 s.",
+   "source": "Eidolon Gantulyst 5.29%, or Vesper Strait (Venus Proxima) rotation C 3.45%."
+  },
+  {
+   "id": "arcane-avenger",
+   "name": "Arcane Avenger",
+   "type": "Arcane",
+   "effect": "When damaged: 21% chance for +45% Critical Chance for 12 s.",
+   "source": "Eidolon Hydrolyst, about 11%."
+  },
+  {
+   "id": "arcane-barricade",
+   "name": "Arcane Barricade",
+   "type": "Arcane",
+   "effect": "While an exalted weapon is out: damage reduction is set to 70% and all other sources are ignored.",
+   "source": ":spoiler[Hokra brothers] in Tau, 20% each."
+  },
+  {
+   "id": "arcane-bellicose",
+   "name": "Arcane Bellicose",
+   "type": "Arcane",
+   "effect": "+6% Ability Strength per 250 max Health, up to 72%.",
+   "source": "Scaldra Screamer or Höllvania caches, 12.5%."
+  },
+  {
+   "id": "arcane-camisado",
+   "name": "Arcane Camisado",
+   "type": "Arcane",
+   "effect": "Summoned minions' attacks add 6% Ability Strength (up to 60%) to your next cast. Summons move 20% faster.",
+   "source": "The Hex rank 3, 7,500 standing; or Höllvania caches, 12.5%."
+  },
+  {
+   "id": "arcane-concentration",
+   "name": "Arcane Concentration",
+   "type": "Arcane",
+   "effect": "On casting: +60% Ability Duration for 3 s.",
+   "source": "Steel Path Descendia, floors 6 and 13 arcane reward, 11.11%."
+  },
+  {
+   "id": "arcane-crepuscular",
+   "name": "Arcane Crepuscular",
+   "type": "Arcane",
+   "effect": "While invisible: +30% Ability Strength and +3x final critical damage.",
+   "source": "Scaldra Screamer or Höllvania caches, 12.5%."
+  },
+  {
+   "id": "arcane-energize",
+   "name": "Arcane Energize",
+   "type": "Arcane",
+   "effect": "On picking up energy: 60% chance to give 150 Energy to you and allies within 15 m. 15 s cooldown.",
+   "source": "Eidolon Hydrolyst 5%, or Erato (Veil Proxima) rotation C 1.41%. 21 copies to rank 5."
+  },
+  {
+   "id": "arcane-fury",
+   "name": "Arcane Fury",
+   "type": "Arcane",
+   "effect": "On critical hit: 60% chance for +180% melee damage for 18 s.",
+   "source": "Eidolon Hydrolyst, 11 to 14%; Railjack rotation C is 2.8 to 3.5%. Or trade."
+  },
+  {
+   "id": "arcane-guardian",
+   "name": "Arcane Guardian",
+   "type": "Arcane",
+   "effect": "When damaged: 15% chance for +900 Armor for 20 s.",
+   "source": "Eidolon Gantulyst, 11.9 to 15.7%; Mammon's Prospect rotation C, 6.90%."
+  },
+  {
+   "id": "arcane-nullifier",
+   "name": "Arcane Nullifier",
+   "type": "Arcane",
+   "effect": "+102% chance to resist Magnetic status.",
+   "source": "Eidolon Teralyst, 12 to 15%."
+  },
+  {
+   "id": "arcane-persistence",
+   "name": "Arcane Persistence",
+   "type": "Arcane",
+   "effect": "Removes shields. Above 700 Armor you cannot take more than 500 damage a second. Magnetic status and nullifiers switch it off.",
+   "source": ":spoiler[Roathe]'s shop, or Steel Path Descendia, 11.11%.",
+   "standIn": "[Molt Augmented](db:mods/molt-augmented)"
+  },
+  {
+   "id": "arcane-precision",
+   "name": "Arcane Precision",
+   "type": "Arcane",
+   "effect": "On weak point hit: +300% secondary damage for 18 s.",
+   "source": "Eidolon Gantulyst, about 6 to 7%."
+  },
+  {
+   "id": "arcane-rage",
+   "name": "Arcane Rage",
+   "type": "Arcane",
+   "effect": "On headshot: 15% chance for +180% primary damage for 24 s.",
+   "source": "Eidolon Hydrolyst, about 13%."
+  },
+  {
+   "id": "arcane-reaper",
+   "name": "Arcane Reaper",
+   "type": "Arcane",
+   "effect": "On melee kill: +24 Health a second and +660 Armor for 10 s.",
+   "source": "Steel Path Circuit (Duviri), tiers 2 and 8, 33.33%."
+  },
+  {
+   "id": "arcane-rise",
+   "name": "Arcane Rise",
+   "type": "Arcane",
+   "effect": "On reload: 60% chance for +150% primary damage for 24 s.",
+   "source": "Circulus survival on Lua, rotation B, 7.94%."
+  },
+  {
+   "id": "arcane-sculptor",
+   "name": "Arcane Sculptor",
+   "type": "Arcane",
+   "effect": "After abilities create an object, casts have 175% efficiency for 12 s.",
+   "source": "Uranus Proxima (The Kuva Wytch or Scoria's Angel), extra reward, 25%.",
+   "standIn": "[Arcane Energize](db:mods/arcane-energize) or [Molt Efficiency](db:mods/molt-efficiency)"
+  },
+  {
+   "id": "arcane-steadfast",
+   "name": "Arcane Steadfast",
+   "type": "Arcane",
+   "effect": "On casting: 20% chance that your next three abilities cost no energy.",
+   "source": "Tyana Pass, Mars, rotation C, 5.28%."
+  },
+  {
+   "id": "arcane-strike",
+   "name": "Arcane Strike",
+   "type": "Arcane",
+   "effect": "On hit: 15% chance for +60% melee attack speed for 18 s.",
+   "source": "Eidolon Gantulyst, 15 to 18%."
+  },
+  {
+   "id": "archon-continuity",
+   "name": "Archon Continuity",
+   "type": "Warframe mod",
+   "effect": "+55% Ability Duration. Abilities that cause Toxin status also cause Corrosive.",
+   "source": "Kahl's Garrison (:spoiler[Chipper]) for Stock, at Rank 3.",
+   "standIn": "[Primed Continuity](db:mods/primed-continuity)"
+  },
+  {
+   "id": "archon-intensify",
+   "name": "Archon Intensify",
+   "type": "Warframe mod",
+   "effect": "+30% Ability Strength. Healing with abilities adds another +30% for 10 s.",
+   "source": "Kahl's Garrison (:spoiler[Chipper]) for Stock, after Veilbreaker.",
+   "standIn": "[Umbral Intensify](db:mods/umbral-intensify)"
+  },
+  {
+   "id": "archon-stretch",
+   "name": "Archon Stretch",
+   "type": "Warframe mod",
+   "effect": "+45% Ability Range. Electricity damage abilities restore 2 Energy a second for 5 s.",
+   "source": "Kahl's Garrison, 40 Stock at Rank 3.",
+   "standIn": "[Stretch](db:mods/stretch)"
+  },
+  {
+   "id": "archon-vitality",
+   "name": "Archon Vitality",
+   "type": "Warframe mod",
+   "effect": "+100% Health. Heat statuses from abilities are applied twice.",
+   "source": "Kahl's Garrison (:spoiler[Chipper]) for Stock, after Veilbreaker.",
+   "standIn": "[Umbral Vitality](db:mods/umbral-vitality)"
+  },
+  {
+   "id": "augur-message",
+   "name": "Augur Message",
+   "type": "Warframe mod",
+   "effect": "+24% Ability Duration",
+   "source": "Level 30-50 Cetus bounty rotation C (up to 29%), or Recon Commander."
+  },
+  {
+   "id": "augur-reach",
+   "name": "Augur Reach",
+   "type": "Warframe mod",
+   "effect": "+30% Ability Range",
+   "source": "Level 30-50 Cetus bounty, rotation A, 9 to 22%."
+  },
+  {
+   "id": "augur-secrets",
+   "name": "Augur Secrets",
+   "type": "Warframe mod",
+   "effect": "+24% Ability Strength",
+   "source": "Level 30-50 Cetus bounty B, 2.20 to 5.41%; Tusk Thumpers, 12.5% of a 15% drop.",
+   "standIn": "[Intensify](db:mods/intensify)"
+  },
+  {
+   "id": "barrel-diffusion",
+   "name": "Barrel Diffusion",
+   "type": "Pistol mod",
+   "effect": "+120% Multishot",
+   "source": "Romula, Venus, rotation C, 1.84%; also Vem Tabook."
+  },
+  {
+   "id": "berserker-fury",
+   "name": "Berserker Fury",
+   "type": "Melee mod",
+   "effect": "On melee kill: +35% attack speed for 10 s, stacking twice.",
+   "source": "Specters and Marie or Lyon enemies: 20% of a 3% mod drop.",
+   "standIn": "[Fury](db:mods/fury)"
+  },
+  {
+   "id": "blaze",
+   "name": "Blaze",
+   "type": "Shotgun mod",
+   "effect": "+60% Damage, +60% Heat",
+   "source": "Nightmare missions, first group, 1.01%.",
+   "standIn": "Any element mod"
+  },
+  {
+   "id": "blind-rage",
+   "name": "Blind Rage",
+   "type": "Warframe mod",
+   "effect": "+99% Ability Strength, -55% Ability Efficiency",
+   "source": "Orokin Vaults on Deimos, 4.17%; needs a Dragon Key.",
+   "standIn": "[Intensify](db:mods/intensify)"
+  },
+  {
+   "id": "blood-rush",
+   "name": "Blood Rush",
+   "type": "Melee mod",
+   "effect": "Adds +40% Critical Chance, scaling with your combo multiplier.",
+   "source": "Pavlov, Lua, Spy rotation A, 12.18%.",
+   "standIn": "[True Steel](db:mods/true-steel)"
+  },
+  {
+   "id": "boreals-hatred",
+   "name": "Boreal's Hatred",
+   "type": "Warframe mod",
+   "effect": "+65% Shield Capacity, +15% Ability Efficiency",
+   "source": "Level 50-70 Cetus or Orb Vallis bounty, rotation A, up to 13.51%.",
+   "standIn": "[Redirection](db:mods/redirection)"
+  },
+  {
+   "id": "buzz-kill",
+   "name": "Buzz Kill",
+   "type": "Melee mod",
+   "effect": "+180% Slash, +45% Status Duration",
+   "source": "Eidolon Hydrolyst, 8.33%."
+  },
+  {
+   "id": "calculated-redirection",
+   "name": "Calculated Redirection",
+   "type": "Companion mod",
+   "effect": "+250% Shield Capacity",
+   "source": "Powerfist enemies, 37.94% of a 3% mod drop; also Chargers."
+  },
+  {
+   "id": "cataclysmic-continuum",
+   "name": "Cataclysmic Continuum",
+   "type": "Warframe mod",
+   "effect": "Cataclysm augment: lasts 1 s longer for each enemy killed.",
+   "source": "Cephalon Suda or Arbiters of Hexis, rank 5, 25,000 standing."
+  },
+  {
+   "id": "catalyzing-shields",
+   "name": "Catalyzing Shields",
+   "type": "Warframe mod",
+   "effect": "Max shields cut to a fifth; a full shield gate lasts 1.33 s.",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "champions-blessing",
+   "name": "Champion's Blessing",
+   "type": "Warframe mod",
+   "effect": "Blessing augment: healing allies grants gun Critical Chance for 30 s per percent healed, up to 350%.",
+   "source": "The Perrin Sequence or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "chilling-globe",
+   "name": "Chilling Globe",
+   "type": "Warframe mod",
+   "effect": "Snow Globe augment: enemies entering have a 50% chance to freeze solid for 10 s.",
+   "source": "Steel Meridian or Cephalon Suda, rank 5, 25,000 standing."
+  },
+  {
+   "id": "chilling-grasp",
+   "name": "Chilling Grasp",
+   "type": "Shotgun mod",
+   "effect": "+90% Cold",
+   "source": "Common crewman enemy drops, e.g. Corpus crewmen, 11% of a 3% roll."
+  },
+  {
+   "id": "condition-overload",
+   "name": "Condition Overload",
+   "type": "Melee mod",
+   "effect": "+80% melee damage for each status type on the target.",
+   "source": "Trade is easiest. Infested on Deimos and Drekar Butchers drop it under 1%.",
+   "standIn": "Any element mod"
+  },
+  {
+   "id": "constitution",
+   "name": "Constitution",
+   "type": "Warframe mod",
+   "effect": "+40% Faster Knockdown Recovery, +28% Ability Duration",
+   "source": "Nightmare missions, third group, 15.49%."
+  },
+  {
+   "id": "contagious-bond",
+   "name": "Contagious Bond",
+   "type": "Companion mod",
+   "effect": "Companion kills on statused enemies spread half of each status within 9 m, up to 100 stacks.",
+   "source": "Son's companion vendor (Entrati), rank 3 (Associate), 20,000 standing."
+  },
+  {
+   "id": "continuity",
+   "name": "Continuity",
+   "type": "Warframe mod",
+   "effect": "+30% Ability Duration",
+   "source": "Lares, Mercury, rotation C, 7.69%."
+  },
+  {
+   "id": "convulsion",
+   "name": "Convulsion",
+   "type": "Pistol mod",
+   "effect": "+90% Electricity",
+   "source": "Zealot enemies, 22.92% of a 20% drop; also Phobos defence-type rotations."
+  },
+  {
+   "id": "cordon",
+   "name": "Cordon",
+   "type": "Companion mod",
+   "effect": "Nautilus pulls enemies within 30 m of the target into clusters. 15 s cooldown.",
+   "source": "Nautilus precept: comes with Nautilus (Neptune Proxima)."
+  },
+  {
+   "id": "corrosive-projection",
+   "name": "Corrosive Projection",
+   "type": "Aura",
+   "effect": "Aura: enemies lose 18% Armor.",
+   "source": "Nightwave Cred Offerings (Nora's shop)."
+  },
+  {
+   "id": "corrupt-charge",
+   "name": "Corrupt Charge",
+   "type": "Melee mod",
+   "effect": "+30 Initial Combo, -50% Combo Duration",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "critical-delay",
+   "name": "Critical Delay",
+   "type": "Rifle mod",
+   "effect": "+200% Critical Chance, -20% Fire Rate (doubled on bows).",
+   "source": "Orokin Vaults on Deimos, 4.17%.",
+   "standIn": "[Point Strike](db:mods/point-strike)"
+  },
+  {
+   "id": "cryo-rounds",
+   "name": "Cryo Rounds",
+   "type": "Rifle mod",
+   "effect": "+90% Cold",
+   "source": "Lieutenant Lech Kril, 22.92%; also Shockwave MOAs. The Teacher quest gives one."
+  },
+  {
+   "id": "cunning-drift",
+   "name": "Cunning Drift",
+   "type": "Warframe mod",
+   "effect": "+12% Slide, -30% Friction, +15% Ability Range",
+   "source": "Lua: finish the Cunning Test."
+  },
+  {
+   "id": "dead-eye",
+   "name": "Dead Eye",
+   "type": "Aura",
+   "effect": "Aura: squad sniper rifle damage +52.5%.",
+   "source": "Nightwave Cred Offerings (Nora's shop)."
+  },
+  {
+   "id": "disabling-conditioning",
+   "name": "Disabling Conditioning",
+   "type": "Companion mod",
+   "effect": "Claw mod: +385% damage and turns all base physical damage into Puncture.",
+   "source": "Fortuna, The Business's Trade Tags menu, for Conservation tags."
+  },
+  {
+   "id": "dispatch-overdrive",
+   "name": "Dispatch Overdrive",
+   "type": "Melee mod",
+   "effect": "On heavy attack hit: +60% movement speed for 15 s.",
+   "source": "Corrupted Butcher, 5.53% of a 3% mod drop."
+  },
+  {
+   "id": "duplex-bond",
+   "name": "Duplex Bond",
+   "type": "Companion mod",
+   "effect": "Every 100 energy you spend clones your companion (up to 3, for 30 s). Clone kills may drop energy orbs.",
+   "source": "Son's offerings in the Necralisk (Deimos), for standing."
+  },
+  {
+   "id": "energy-siphon",
+   "name": "Energy Siphon",
+   "type": "Aura",
+   "effect": "Aura: squad regains 0.6 Energy a second.",
+   "source": "Nightwave Cred Offerings (Nora's shop)."
+  },
+  {
+   "id": "equilibrium",
+   "name": "Equilibrium",
+   "type": "Warframe mod",
+   "effect": "Health pickups also give 110% as Energy, and Energy pickups give 110% as Health.",
+   "source": "The Teacher quest gives one; also Infested enemies, 7.52%."
+  },
+  {
+   "id": "eternal-eradicate",
+   "name": "Eternal Eradicate",
+   "type": "Arcane",
+   "effect": "After an Operator ability: +60% Amp damage for 8 s.",
+   "source": "Void Angels and Thrax in the Zariman, 6.67%."
+  },
+  {
+   "id": "eternal-onslaught",
+   "name": "Eternal Onslaught",
+   "type": "Arcane",
+   "effect": "When Operator energy runs out: +180% Critical Chance for 8 s.",
+   "source": "Void Angels and Thrax in the Zariman, 6.67%."
+  },
+  {
+   "id": "eternal-war",
+   "name": "Eternal War",
+   "type": "Warframe mod",
+   "effect": "Warcry augment: each melee kill adds 2 s to Warcry.",
+   "source": "The Perrin Sequence or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "evasive-recovery",
+   "name": "Evasive Recovery",
+   "type": "Warframe mod",
+   "effect": "After a parkour move: +450 Armor and +30 Health a second for 5 s.",
+   "source": "Kuva Bailiff, 30.56% of a 3% mod drop."
+  },
+  {
+   "id": "fanged-fusillade",
+   "name": "Fanged Fusillade",
+   "type": "Rifle mod",
+   "effect": "+180% Slash, +45% Status Duration",
+   "source": "Eidolon Hydrolyst, 8.33%."
+  },
+  {
+   "id": "fast-deflection",
+   "name": "Fast Deflection",
+   "type": "Warframe mod",
+   "effect": "+90% Shield Recharge, -45% Shield Recharge Delay",
+   "source": "Capture on Elion (Mercury) or Venera (Venus), 10.84%; or Elite Shield Lancer."
+  },
+  {
+   "id": "fetch",
+   "name": "Fetch",
+   "type": "Companion mod",
+   "effect": "Beast precept: collects items and mods within 13.5 m.",
+   "source": "Hyenas, 32.84% of a 10% drop; also Infested flyers on Deimos."
+  },
+  {
+   "id": "fever-strike",
+   "name": "Fever Strike",
+   "type": "Melee mod",
+   "effect": "+90% Toxin",
+   "source": "Wolf of Saturn Six or Zealoid Prelate, 18.33%."
+  },
+  {
+   "id": "firestorm",
+   "name": "Firestorm",
+   "type": "Rifle mod",
+   "effect": "+24% Blast Range",
+   "source": "Naeglar, Eris, sabotage caches rotation C, 4.51%."
+  },
+  {
+   "id": "fleeting-expertise",
+   "name": "Fleeting Expertise",
+   "type": "Warframe mod",
+   "effect": "+60% Ability Efficiency, -60% Ability Duration",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "flow",
+   "name": "Flow",
+   "type": "Warframe mod",
+   "effect": "+100% Energy Max",
+   "source": "Ophelia, Uranus, rotation B, 6.67%."
+  },
+  {
+   "id": "frostbite",
+   "name": "Frostbite",
+   "type": "Pistol mod",
+   "effect": "+60% Cold, +60% Status Chance",
+   "source": "Rosalind, Uranus, Spy rotation C, 8.60%."
+  },
+  {
+   "id": "fury",
+   "name": "Fury",
+   "type": "Melee mod",
+   "effect": "+30% Attack Speed",
+   "source": "Common crewman drops; The Teacher quest gives one."
+  },
+  {
+   "id": "fused-reservoir",
+   "name": "Fused Reservoir",
+   "type": "Warframe mod",
+   "effect": "Reservoirs augment: a fourth mote with all three effects, for 200% more energy.",
+   "source": "Cephalon Suda or New Loka, rank 5, 25,000 standing.",
+   "standIn": "Cast three motes"
+  },
+  {
+   "id": "galvanized-aptitude",
+   "name": "Galvanized Aptitude",
+   "type": "Rifle mod",
+   "effect": "+80% Status Chance. Kills add +40% damage per status type on the target for 20 s, twice.",
+   "source": "Arbiters of Hexis Arbitration room, 20 Vitus Essence; tradeable.",
+   "standIn": "[Rime Rounds](db:mods/rime-rounds)"
+  },
+  {
+   "id": "galvanized-chamber",
+   "name": "Galvanized Chamber",
+   "type": "Rifle mod",
+   "effect": "+80% Multishot. Kills add +30% Multishot for 20 s, up to five times.",
+   "source": "Arbiters of Hexis Arbitration room, 20 Vitus Essence; tradeable.",
+   "standIn": "[Split Chamber](db:mods/split-chamber)"
+  },
+  {
+   "id": "galvanized-crosshairs",
+   "name": "Galvanized Crosshairs",
+   "type": "Pistol mod",
+   "effect": "Aimed weak point hits: +120% Critical Chance for 12 s; weak point kills add 40% more, up to 5x.",
+   "source": "Arbiters of Hexis Arbitration room, 20 Vitus Essence; tradeable."
+  },
+  {
+   "id": "galvanized-diffusion",
+   "name": "Galvanized Diffusion",
+   "type": "Pistol mod",
+   "effect": "+110% Multishot. Kills add +30% Multishot for 20 s, up to four times.",
+   "source": "Arbiters of Hexis Arbitration room, 20 Vitus Essence; tradeable.",
+   "standIn": "[Barrel Diffusion](db:mods/barrel-diffusion)"
+  },
+  {
+   "id": "galvanized-reflex",
+   "name": "Galvanized Reflex",
+   "type": "Melee mod",
+   "effect": "+50% heavy attack efficiency. Melee kills add +20 initial combo for 20 s, up to four times.",
+   "source": "Arbiters of Hexis Arbitration room, 20 Vitus Essence; tradeable."
+  },
+  {
+   "id": "galvanized-shot",
+   "name": "Galvanized Shot",
+   "type": "Pistol mod",
+   "effect": "+80% Status Chance. Kills add +40% damage per status type on the target for 14 s, three times.",
+   "source": "Arbiters of Hexis Arbitration room, 20 Vitus Essence; tradeable.",
+   "standIn": "A 60/60 element mod"
+  },
+  {
+   "id": "gladiator-might",
+   "name": "Gladiator Might",
+   "type": "Melee mod",
+   "effect": "+60% Critical Damage",
+   "source": "Level 20-40 Cetus bounty, rotation B, up to 23.53%."
+  },
+  {
+   "id": "gladiator-resolve",
+   "name": "Gladiator Resolve",
+   "type": "Warframe mod",
+   "effect": "+40% Health",
+   "source": "Level 30-50 Cetus bounty, rotation B, up to 21.62%."
+  },
+  {
+   "id": "growing-power",
+   "name": "Growing Power",
+   "type": "Aura",
+   "effect": "Aura: a weapon status effect gives +25% Ability Strength for 6 s.",
+   "source": "Knave Specter, 6.06%.",
+   "standIn": "[Steel Charge](db:mods/steel-charge) or [Corrosive Projection](db:mods/corrosive-projection)"
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian",
+   "type": "Companion mod",
+   "effect": "Sentinel precept: refills your shields by 100% when they run out.",
+   "source": "Orokin Drone and Spectator, 25.29% of a 3% mod drop."
+  },
+  {
+   "id": "hammer-shot",
+   "name": "Hammer Shot",
+   "type": "Rifle mod",
+   "effect": "+60% Critical Damage, +80% Status Chance",
+   "source": "Nightmare missions, first group, 1.01%."
+  },
+  {
+   "id": "handspring",
+   "name": "Handspring",
+   "type": "Warframe mod",
+   "effect": "+160% Faster Knockdown Recovery",
+   "source": "Defense rotation C on Uranus, Neptune or Pluto, 2.26%."
+  },
+  {
+   "id": "heated-charge",
+   "name": "Heated Charge",
+   "type": "Pistol mod",
+   "effect": "+90% Heat",
+   "source": "Romula, Venus, rotation C, 6.90%."
+  },
+  {
+   "id": "heavy-caliber",
+   "name": "Heavy Caliber",
+   "type": "Rifle mod",
+   "effect": "+165% Damage, -55% Accuracy",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "hells-chamber",
+   "name": "Hell's Chamber",
+   "type": "Shotgun mod",
+   "effect": "+120% Multishot",
+   "source": "Lares, Mercury, rotation B, 7.69%."
+  },
+  {
+   "id": "hellfire",
+   "name": "Hellfire",
+   "type": "Rifle mod",
+   "effect": "+90% Heat",
+   "source": "Romula, Venus, rotation B, 8.43%, or Juno Disc MOA."
+  },
+  {
+   "id": "hemorrhage",
+   "name": "Hemorrhage",
+   "type": "Pistol mod",
+   "effect": "Impact status has a 35% chance to add Slash status (doubled below 2.5 fire rate).",
+   "source": "Caches on Venus Proxima, rotation B, 9.68%."
+  },
+  {
+   "id": "high-voltage",
+   "name": "High Voltage",
+   "type": "Rifle mod",
+   "effect": "+60% Electricity, +60% Status Chance",
+   "source": "Naeglar, Eris, caches rotation C, 4.51%.",
+   "standIn": "[Stormbringer](db:mods/stormbringer)"
+  },
+  {
+   "id": "hornet-strike",
+   "name": "Hornet Strike",
+   "type": "Pistol mod",
+   "effect": "+220% Damage",
+   "source": "Apollodorus, Mercury, rotation B, 7.69%."
+  },
+  {
+   "id": "hunt",
+   "name": "Hunt",
+   "type": "Companion mod",
+   "effect": "Huras Kubrow precept: charges a target and drags it, dealing 120% damage along the way.",
+   "source": "Kubrows and Drahks, 0.22% of a 3% mod drop; trading is easier."
+  },
+  {
+   "id": "hunter-munitions",
+   "name": "Hunter Munitions",
+   "type": "Primary mod",
+   "effect": "+30% chance for a critical hit to cause Slash status.",
+   "source": "Level 15-25 Ghoul bounty, 7 to 10%; Hemocyte.",
+   "standIn": "Any element mod"
+  },
+  {
+   "id": "hysterical-assault",
+   "name": "Hysterical Assault",
+   "type": "Warframe mod",
+   "effect": "Hysteria augment: claw attacks leap to targets up to 50 m away, with faster movement for 5 s.",
+   "source": "The Perrin Sequence or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "ice-spring",
+   "name": "Ice Spring",
+   "type": "Warframe mod",
+   "effect": "+24% parkour speed and aim glide time; bullet jumps gain +275% Cold.",
+   "source": "Desdemona caches, Uranus, rotation C, 4.51%.",
+   "standIn": "Any exilus mod"
+  },
+  {
+   "id": "infected-clip",
+   "name": "Infected Clip",
+   "type": "Rifle mod",
+   "effect": "+90% Toxin",
+   "source": "Naeglar, Eris, caches rotation B, 5.64%."
+  },
+  {
+   "id": "infernum",
+   "name": "Infernum",
+   "type": "Warframe mod",
+   "effect": "Infernalis augment: bigger fireball volleys from runes in flight, 1500 Heat; hits charge Brimstone.",
+   "source": "Steel Meridian, rank 5, or The Perrin Sequence: 25,000 standing."
+  },
+  {
+   "id": "infiltrate",
+   "name": "Infiltrate",
+   "type": "Warframe mod",
+   "effect": "Prowl augment: pass laser barriers and move 25% faster.",
+   "source": "Cephalon Suda or The Perrin Sequence, rank 5, 25,000 standing."
+  },
+  {
+   "id": "intensify",
+   "name": "Intensify",
+   "type": "Warframe mod",
+   "effect": "+30% Ability Strength",
+   "source": "Apollodorus, Mercury, rotation B, 7.69%."
+  },
+  {
+   "id": "jagged-edge",
+   "name": "Jagged Edge",
+   "type": "Melee mod",
+   "effect": "+150% Slash",
+   "source": "Corpus Power Carrier, under 1% of drops; trading is easier."
+  },
+  {
+   "id": "jolt",
+   "name": "Jolt",
+   "type": "Pistol mod",
+   "effect": "+60% Electricity, +60% Status Chance",
+   "source": "Baro Ki'Teer: 300 Ducats and 150,000 credits.",
+   "standIn": "[Convulsion](db:mods/convulsion)"
+  },
+  {
+   "id": "killing-blow",
+   "name": "Killing Blow",
+   "type": "Melee mod",
+   "effect": "+120% heavy attack damage and +60% heavy attack wind-up speed.",
+   "source": "Lieutenant Lech Kril, 22.92%."
+  },
+  {
+   "id": "kinbound-gunslinger",
+   "name": "Kinbound Gunslinger",
+   "type": "Pistol mod",
+   "effect": "+132% Fire Rate and 1.33x damage to Sentients.",
+   "source": "Free inbox gift after Jade Shadows: Constellations."
+  },
+  {
+   "id": "kinbound-hornet-strike",
+   "name": "Kinbound Hornet Strike",
+   "type": "Pistol mod",
+   "effect": "+220% damage and 1.33x damage to Sentients.",
+   "source": "Free inbox gift after Jade Shadows: Constellations.",
+   "standIn": "[Hornet Strike](db:mods/hornet-strike)"
+  },
+  {
+   "id": "lethal-momentum",
+   "name": "Lethal Momentum",
+   "type": "Pistol mod",
+   "effect": "+40% Projectile Speed",
+   "source": "Eidolon Teralyst, 22.22%; Tyl Regor, 7.52%.",
+   "standIn": "Empty exilus"
+  },
+  {
+   "id": "lethal-torrent",
+   "name": "Lethal Torrent",
+   "type": "Pistol mod",
+   "effect": "+60% Fire Rate, +60% Multishot",
+   "source": "Nightmare missions, third group, 15.49%."
+  },
+  {
+   "id": "link-fiber",
+   "name": "Link Fiber",
+   "type": "Companion mod",
+   "effect": "Companion Armor gains 125% of your Warframe's Armor.",
+   "source": "Cervantes, Earth, sabotage caches rotation C, 3.67%."
+  },
+  {
+   "id": "link-vitality",
+   "name": "Link Vitality",
+   "type": "Companion mod",
+   "effect": "Companion Health gains 125% of your Warframe's max Health.",
+   "source": "Cervantes, Earth, sabotage caches rotation C, 3.67%."
+  },
+  {
+   "id": "longbow-sharpshot",
+   "name": "Longbow Sharpshot",
+   "type": "Arcane",
+   "effect": "On weak point hit: your next shot deals +300% damage.",
+   "source": "Steel Path Circuit, 6 to 33% by tier; or :spoiler[Acrithis] for 20 Pathos Clamps."
+  },
+  {
+   "id": "magnetic-capacity",
+   "name": "Magnetic Capacity",
+   "type": "Rifle mod",
+   "effect": "+60% Magnetic, +40% Magazine Capacity",
+   "source": "Techrot Galliflex or Obsolyte in Höllvania, about 6% of a 2% drop.",
+   "standIn": "[Rime Rounds](db:mods/rime-rounds)"
+  },
+  {
+   "id": "magnetic-might",
+   "name": "Magnetic Might",
+   "type": "Pistol mod",
+   "effect": "+60% Magnetic, +40% Critical Damage",
+   "source": "Reward for finishing :spoiler[The Hex] quest.",
+   "standIn": "[Target Cracker](db:mods/target-cracker)"
+  },
+  {
+   "id": "magnum-force",
+   "name": "Magnum Force",
+   "type": "Pistol mod",
+   "effect": "+165% Damage, -55% Accuracy",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "magus-aggress",
+   "name": "Magus Aggress",
+   "type": "Arcane",
+   "effect": "After switching to Warframe melee: next 4 Heavy Blade hits deal +300% critical damage. 20 s cooldown.",
+   "source": "Steel Path Static Undercroft Portal in Duviri, 10.19%."
+  },
+  {
+   "id": "magus-husk",
+   "name": "Magus Husk",
+   "type": "Arcane",
+   "effect": "After leaving the Warframe: +300 Armor.",
+   "source": "The Quills (Cetus) sell it for standing."
+  },
+  {
+   "id": "magus-vigor",
+   "name": "Magus Vigor",
+   "type": "Arcane",
+   "effect": "After leaving the Warframe: +600 Health.",
+   "source": "The Quills (Cetus) sell it for standing."
+  },
+  {
+   "id": "malignant-force",
+   "name": "Malignant Force",
+   "type": "Rifle mod",
+   "effect": "+60% Toxin, +60% Status Chance",
+   "source": "Corrupted Vor, 25%, in level 40+ Void missions.",
+   "standIn": "[Infected Clip](db:mods/infected-clip)"
+  },
+  {
+   "id": "martyr-symbiosis",
+   "name": "Martyr Symbiosis",
+   "type": "Companion mod",
+   "effect": "Vulpaphyla drains corpses within 25 m for health, and downs itself to heal you below 10% Health.",
+   "source": "Son's companion vendor (Entrati), rank 4 (Friend), 10,000 standing."
+  },
+  {
+   "id": "mecha-empowered",
+   "name": "Mecha Empowered",
+   "type": "Aura",
+   "effect": "Aura: squad deals +150% damage to a marked enemy.",
+   "source": "Level 30-50 Orb Vallis bounty, rotation B, up to 33.33%."
+  },
+  {
+   "id": "mecha-recharge",
+   "name": "Mecha Recharge",
+   "type": "Companion mod",
+   "effect": "+90% Shield Recharge",
+   "source": "Level 20-40 Orb Vallis bounty, rotation B, up to 25%."
+  },
+  {
+   "id": "melee-crescendo",
+   "name": "Melee Crescendo",
+   "type": "Arcane",
+   "effect": "Finisher kills add 6 initial combo for the rest of the mission.",
+   "source": "Netracells, 10%; Deep Archimedea, 10 to 25%."
+  },
+  {
+   "id": "melee-duplicate",
+   "name": "Melee Duplicate",
+   "type": "Arcane",
+   "effect": "Base critical hits strike a second time.",
+   "source": "Netracells, 10%; Deep Archimedea, 10 to 25%; or Cavia rank 5."
+  },
+  {
+   "id": "melee-influence",
+   "name": "Melee Influence",
+   "type": "Arcane",
+   "effect": "On melee Electricity status: 20% chance that melee element statuses hit all within 20 m for 18 s.",
+   "source": "Cavia rank 4 (Scholar), 7,500 standing; or :spoiler[Fragmented] bosses.",
+   "standIn": "[Arcane Fury](db:mods/arcane-fury)"
+  },
+  {
+   "id": "melee-vortex",
+   "name": "Melee Vortex",
+   "type": "Arcane",
+   "effect": "Killing a Magnetic-afflicted enemy has a 45% chance to pull in enemies within 18 m.",
+   "source": ":spoiler[Fragmented Suzerain] or Whisper enemies, 12.5%."
+  },
+  {
+   "id": "mesas-waltz",
+   "name": "Mesa's Waltz",
+   "type": "Warframe mod",
+   "effect": "Peacemaker augment: walk at 50% speed while firing.",
+   "source": "Steel Meridian or Red Veil, rank 5, 25,000 standing.",
+   "standIn": "[Power Drift](db:mods/power-drift) and stand still"
+  },
+  {
+   "id": "mesmer-shield",
+   "name": "Mesmer Shield",
+   "type": "Warframe mod",
+   "effect": "Mesmer Skin augment: +50% Strength for that ability, about 3 more charges; allies nearby get up to 5.",
+   "source": "Cephalon Suda or The Perrin Sequence, rank 5, 25,000 standing.",
+   "standIn": "Leave it out"
+  },
+  {
+   "id": "mobilize",
+   "name": "Mobilize",
+   "type": "Warframe mod",
+   "effect": "+20% parkour speed and aim glide and wall latch time.",
+   "source": "Drekar Lancers 7.37% of a 3% drop, or Desdemona caches B 4.51%."
+  },
+  {
+   "id": "molt-augmented",
+   "name": "Molt Augmented",
+   "type": "Arcane",
+   "effect": "Kills add +0.24% Ability Strength, up to 250 stacks.",
+   "source": ":spoiler[Cavalero], Holdfasts rank 5, 10,000 standing; 21 copies to max."
+  },
+  {
+   "id": "molt-efficiency",
+   "name": "Molt Efficiency",
+   "type": "Arcane",
+   "effect": "While shields are up: +6% Ability Duration a second, up to 36%.",
+   "source": "Holdfasts rank 3, 7,500 standing."
+  },
+  {
+   "id": "momentous-bond",
+   "name": "Momentous Bond",
+   "type": "Companion mod",
+   "effect": "Eximus kills give your companion an elemental damage boost for 30 s and cut its recovery time.",
+   "source": "Fortuna companion vendor, rank 3 (Doer), 20,000 standing."
+  },
+  {
+   "id": "narrow-minded",
+   "name": "Narrow Minded",
+   "type": "Warframe mod",
+   "effect": "+99% Ability Duration, -66% Ability Range",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "negate",
+   "name": "Negate",
+   "type": "Companion mod",
+   "effect": "Blocks one status effect on you every 5 s.",
+   "source": "Wyrm sentinel precept: comes with Wyrm."
+  },
+  {
+   "id": "north-wind",
+   "name": "North Wind",
+   "type": "Melee mod",
+   "effect": "+90% Cold",
+   "source": "Kuva Bailiff, 30.56% of a 3% drop; Wolf of Saturn Six, 18.33%."
+  },
+  {
+   "id": "organ-shatter",
+   "name": "Organ Shatter",
+   "type": "Melee mod",
+   "effect": "+90% Critical Damage",
+   "source": "Common enemy drops across the star chart, e.g. Raknoids and Lynx."
+  },
+  {
+   "id": "overextended",
+   "name": "Overextended",
+   "type": "Warframe mod",
+   "effect": "+90% Ability Range, -60% Ability Strength",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "pack-leader",
+   "name": "Pack Leader",
+   "type": "Companion mod",
+   "effect": "Companion melee hits restore 100 Health, banking up to 1,200 Overguard.",
+   "source": "Drahks and Kubrows, 25.29% of a 3% mod drop."
+  },
+  {
+   "id": "panzer-devolution",
+   "name": "Panzer Devolution",
+   "type": "Companion mod",
+   "effect": "When downed it turns into its larva, shoots Viral quills and returns after 30 s.",
+   "source": "Comes with the Panzer Vulpaphyla."
+  },
+  {
+   "id": "partitioned-mallet",
+   "name": "Partitioned Mallet",
+   "type": "Warframe mod",
+   "effect": "Mallet augment: a second Mallet with 20% less range.",
+   "source": "Cephalon Suda or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "pathogen-rounds",
+   "name": "Pathogen Rounds",
+   "type": "Pistol mod",
+   "effect": "+90% Toxin",
+   "source": "Zealot enemies, 22.92% of a 20% drop."
+  },
+  {
+   "id": "piercing-caliber",
+   "name": "Piercing Caliber",
+   "type": "Rifle mod",
+   "effect": "+180% Puncture and one more Puncture status stack.",
+   "source": "Razorback Armada reward, 5.53%."
+  },
+  {
+   "id": "piercing-roar",
+   "name": "Piercing Roar",
+   "type": "Warframe mod",
+   "effect": "Roar augment: +40% range; knocks down enemies within 25 m and adds 5 Puncture stacks.",
+   "source": "Steel Meridian or The Perrin Sequence, rank 5, 25,000 standing."
+  },
+  {
+   "id": "pilfering-swarm",
+   "name": "Pilfering Swarm",
+   "type": "Warframe mod",
+   "effect": "Tentacle Swarm augment: held enemies always have a chance at extra drops.",
+   "source": "Cephalon Suda or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "pistol-amp",
+   "name": "Pistol Amp",
+   "type": "Aura",
+   "effect": "Aura: squad pistol damage +27%.",
+   "source": "Knave Specter, 51.52%."
+  },
+  {
+   "id": "pistol-gambit",
+   "name": "Pistol Gambit",
+   "type": "Pistol mod",
+   "effect": "+120% Critical Chance",
+   "source": "Romula, Venus, rotation B, 8.43%."
+  },
+  {
+   "id": "pistol-pestilence",
+   "name": "Pistol Pestilence",
+   "type": "Pistol mod",
+   "effect": "+60% Toxin, +60% Status Chance",
+   "source": "Corrupted Vor, 25%, in level 40+ Void missions.",
+   "standIn": "[Pathogen Rounds](db:mods/pathogen-rounds)"
+  },
+  {
+   "id": "point-blank",
+   "name": "Point Blank",
+   "type": "Shotgun mod",
+   "effect": "+90% Damage",
+   "source": "Io, Jupiter, rotation B, 6.25%."
+  },
+  {
+   "id": "point-strike",
+   "name": "Point Strike",
+   "type": "Rifle mod",
+   "effect": "+150% Critical Chance",
+   "source": "Romula, Venus, rotation B, 8.43%."
+  },
+  {
+   "id": "power-drift",
+   "name": "Power Drift",
+   "type": "Warframe mod",
+   "effect": "+15% Ability Strength and +30% knockdown resistance.",
+   "source": "Lua: finish the Power Test."
+  },
+  {
+   "id": "precision-intensify",
+   "name": "Precision Intensify",
+   "type": "Warframe mod",
+   "effect": "+90% Ability Strength for your fourth ability only.",
+   "source": ":spoiler[Fragmented Suzerain] and similar bosses, 10 to 20% of a 3% roll.",
+   "standIn": "[Blind Rage](db:mods/blind-rage) or [Intensify](db:mods/intensify)"
+  },
+  {
+   "id": "pressure-point",
+   "name": "Pressure Point",
+   "type": "Melee mod",
+   "effect": "+120% Melee Damage",
+   "source": "Common enemy drops; The Teacher quest gives one."
+  },
+  {
+   "id": "primal-rage",
+   "name": "Primal Rage",
+   "type": "Warframe mod",
+   "effect": "Primal Fury augment: kills add 15% Critical Chance, fading 1% a second.",
+   "source": "Arbiters of Hexis or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "primary-blight",
+   "name": "Primary Blight",
+   "type": "Arcane",
+   "effect": "On Toxin status: +3.6% critical damage and +1.8% Multishot for 12 s, up to 40 stacks.",
+   "source": "Steel Path Circuit, 4 to 9%."
+  },
+  {
+   "id": "primary-crux",
+   "name": "Primary Crux",
+   "type": "Arcane",
+   "effect": "Weak point hits add +30% Status Chance and 6% ammo efficiency for 10 s, up to 10 stacks.",
+   "source": "Scaldra Screamer or Höllvania caches, 12.5%."
+  },
+  {
+   "id": "primary-deadhead",
+   "name": "Primary Deadhead",
+   "type": "Arcane",
+   "effect": "Weak point kills: +120% damage for 24 s, up to 3x; also +30% headshot multiplier, -50% recoil.",
+   "source": "Steel Path Acolytes, 16.67%."
+  },
+  {
+   "id": "primary-merciless",
+   "name": "Primary Merciless",
+   "type": "Arcane",
+   "effect": "Kills add +30% damage for 4 s, up to 12x; also +30% reload speed.",
+   "source": "Steel Path Acolytes, 16.67%."
+  },
+  {
+   "id": "primed-continuity",
+   "name": "Primed Continuity",
+   "type": "Warframe mod",
+   "effect": "+55% Ability Duration",
+   "source": "Baro Ki'Teer: 350 Ducats, 100,000 credits.",
+   "standIn": "[Continuity](db:mods/continuity)"
+  },
+  {
+   "id": "primed-convulsion",
+   "name": "Primed Convulsion",
+   "type": "Pistol mod",
+   "effect": "+165% Electricity",
+   "source": "Baro Ki'Teer: 350 Ducats, 175,000 credits.",
+   "standIn": "[Convulsion](db:mods/convulsion)"
+  },
+  {
+   "id": "primed-cryo-rounds",
+   "name": "Primed Cryo Rounds",
+   "type": "Rifle mod",
+   "effect": "+165% Cold",
+   "source": "Baro Ki'Teer: 350 Ducats, 110,000 credits.",
+   "standIn": "[Cryo Rounds](db:mods/cryo-rounds)"
+  },
+  {
+   "id": "primed-fever-strike",
+   "name": "Primed Fever Strike",
+   "type": "Melee mod",
+   "effect": "+165% Toxin",
+   "source": "Baro Ki'Teer: 350 Ducats, 200,000 credits.",
+   "standIn": "[Fever Strike](db:mods/fever-strike)"
+  },
+  {
+   "id": "primed-firestorm",
+   "name": "Primed Firestorm",
+   "type": "Rifle mod",
+   "effect": "+44% Blast Range",
+   "source": "Baro Ki'Teer: 350 Ducats, 175,000 credits.",
+   "standIn": "[Firestorm](db:mods/firestorm)"
+  },
+  {
+   "id": "primed-flow",
+   "name": "Primed Flow",
+   "type": "Warframe mod",
+   "effect": "+185% Energy Max",
+   "source": "Baro Ki'Teer: 350 Ducats, 110,000 credits.",
+   "standIn": "[Flow](db:mods/flow)"
+  },
+  {
+   "id": "primed-heated-charge",
+   "name": "Primed Heated Charge",
+   "type": "Pistol mod",
+   "effect": "+165% Heat",
+   "source": "Baro Ki'Teer: 350 Ducats, 175,000 credits.",
+   "standIn": "[Heated Charge](db:mods/heated-charge)"
+  },
+  {
+   "id": "primed-pack-leader",
+   "name": "Primed Pack Leader",
+   "type": "Companion mod",
+   "effect": "Companion melee hits restore 183 Health, banking up to 2,200 Overguard.",
+   "source": "Baro Ki'Teer: 300 Ducats, 200,000 credits.",
+   "standIn": "[Pack Leader](db:mods/pack-leader)"
+  },
+  {
+   "id": "primed-pistol-gambit",
+   "name": "Primed Pistol Gambit",
+   "type": "Pistol mod",
+   "effect": "+187% Critical Chance",
+   "source": "Baro Ki'Teer: 400 Ducats, 220,000 credits.",
+   "standIn": "[Pistol Gambit](db:mods/pistol-gambit)"
+  },
+  {
+   "id": "primed-pressure-point",
+   "name": "Primed Pressure Point",
+   "type": "Melee mod",
+   "effect": "+165% Melee Damage",
+   "source": "Baro Ki'Teer: 385 Ducats, 300,000 credits.",
+   "standIn": "[Pressure Point](db:mods/pressure-point)"
+  },
+  {
+   "id": "primed-reach",
+   "name": "Primed Reach",
+   "type": "Melee mod",
+   "effect": "+3 Range",
+   "source": "Baro Ki'Teer: 300 Ducats, 220,000 credits.",
+   "standIn": "[Reach](db:mods/reach)"
+  },
+  {
+   "id": "primed-redirection",
+   "name": "Primed Redirection",
+   "type": "Warframe mod",
+   "effect": "+180% Shield Capacity",
+   "source": "Baro Ki'Teer stock, for Ducats and credits.",
+   "standIn": "[Redirection](db:mods/redirection)"
+  },
+  {
+   "id": "primed-shred",
+   "name": "Primed Shred",
+   "type": "Rifle mod",
+   "effect": "+55% Fire Rate (doubled on bows) and +2.2 punch through.",
+   "source": "Daily Tribute choice from day 200 only.",
+   "standIn": "[Shred](db:mods/shred)"
+  },
+  {
+   "id": "primed-sure-footed",
+   "name": "Primed Sure Footed",
+   "type": "Warframe mod",
+   "effect": "Knockdown resistance 100%.",
+   "source": "Daily Tribute choice from day 400 only.",
+   "standIn": "[Power Drift](db:mods/power-drift)"
+  },
+  {
+   "id": "primed-target-cracker",
+   "name": "Primed Target Cracker",
+   "type": "Pistol mod",
+   "effect": "+110% Critical Damage",
+   "source": "Baro Ki'Teer: 400 Ducats, 150,000 credits.",
+   "standIn": "[Target Cracker](db:mods/target-cracker)"
+  },
+  {
+   "id": "quick-thinking",
+   "name": "Quick Thinking",
+   "type": "Warframe mod",
+   "effect": "Spends energy to stop lethal damage, at 80% efficiency.",
+   "source": "Trade is easiest; Corrupted Ancient drops it about 1% of a 3% roll."
+  },
+  {
+   "id": "reach",
+   "name": "Reach",
+   "type": "Melee mod",
+   "effect": "+1.5 Range",
+   "source": "Common enemy drops, e.g. Raknoids and Jackal."
+  },
+  {
+   "id": "reactive-storm",
+   "name": "Reactive Storm",
+   "type": "Warframe mod",
+   "effect": "Serene Storm augment: Desert Wind gains +250% Status Chance and picks the best damage type.",
+   "source": "Arbiters of Hexis or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "redirection",
+   "name": "Redirection",
+   "type": "Warframe mod",
+   "effect": "+100% Shield Capacity",
+   "source": "Cetus level 5-15 bounty or Scavenger Drones; The Teacher gives one."
+  },
+  {
+   "id": "regenerating-vitality",
+   "name": "Regenerating Vitality",
+   "type": "Warframe mod",
+   "effect": "+75% Health and +25 Health a second.",
+   "source": "Drowner enemies in Tau, 5.23% of a 3% mod drop.",
+   "standIn": "[Vitality](db:mods/vitality)"
+  },
+  {
+   "id": "regenerative-molt",
+   "name": "Regenerative Molt",
+   "type": "Warframe mod",
+   "effect": "Molt augment: heals Saryn 50 a second for 10 s after casting.",
+   "source": "Steel Meridian or Red Veil, rank 5, 25,000 standing."
+  },
+  {
+   "id": "resourceful-retriever",
+   "name": "Resourceful Retriever",
+   "type": "Companion mod",
+   "effect": "Beast precept: 18% chance to double resource pickups.",
+   "source": "Son's Trade Tags menu, Necralisk (Deimos), for Conservation tags."
+  },
+  {
+   "id": "rifle-elementalist",
+   "name": "Rifle Elementalist",
+   "type": "Rifle mod",
+   "effect": "+90% Status Damage, +0.6 Punch Through",
+   "source": "Juno Sapper MOA, 14.29% of a 3% mod drop.",
+   "standIn": "[Serration](db:mods/serration)"
+  },
+  {
+   "id": "rime-rounds",
+   "name": "Rime Rounds",
+   "type": "Rifle mod",
+   "effect": "+60% Cold, +60% Status Chance",
+   "source": "Amalthea, Jupiter, Spy rotation C 7.74%; Pavlov, Lua, C 11.06%.",
+   "standIn": "[Cryo Rounds](db:mods/cryo-rounds)"
+  },
+  {
+   "id": "rolling-guard",
+   "name": "Rolling Guard",
+   "type": "Warframe mod",
+   "effect": "Dodge: 3 s invulnerability and status cleanse. 7 s cooldown.",
+   "source": "Arbitration vendor, 20 Vitus Essence.",
+   "standIn": "[Vitality](db:mods/vitality)"
+  },
+  {
+   "id": "ruinous-extension",
+   "name": "Ruinous Extension",
+   "type": "Pistol mod",
+   "effect": "+8m Beam Range",
+   "source": "Jackal (Venus), 7.37%.",
+   "standIn": "Empty exilus"
+  },
+  {
+   "id": "rupture",
+   "name": "Rupture",
+   "type": "Rifle mod",
+   "effect": "+150% Impact",
+   "source": "Electric Crawler, 75.88% of a 3% mod drop."
+  },
+  {
+   "id": "sacrificial-pressure",
+   "name": "Sacrificial Pressure",
+   "type": "Melee mod",
+   "effect": "+110% melee damage and 1.33x damage to Sentients.",
+   "source": "The Sacrifice quest; extra copy from Simaris, 100,000 standing.",
+   "standIn": "[Pressure Point](db:mods/pressure-point)"
+  },
+  {
+   "id": "sacrificial-steel",
+   "name": "Sacrificial Steel",
+   "type": "Melee mod",
+   "effect": "+220% Critical Chance (doubled on heavy attacks) and 1.33x damage to Sentients.",
+   "source": "The Sacrifice quest; extra copy from Simaris, 100,000 standing.",
+   "standIn": "[True Steel](db:mods/true-steel)"
+  },
+  {
+   "id": "sawtooth-clip",
+   "name": "Sawtooth Clip",
+   "type": "Rifle mod",
+   "effect": "+150% Slash",
+   "source": "Seeker enemies, 75.88% of a 3% mod drop."
+  },
+  {
+   "id": "scattered-justice",
+   "name": "Scattered Justice",
+   "type": "Shotgun mod",
+   "effect": "Hek augment: +200% Multishot and the Justice effect.",
+   "source": "Steel Meridian, rank 4 (Protector), 25,000 standing.",
+   "standIn": "Any element mod"
+  },
+  {
+   "id": "secondary-dauntless",
+   "name": "Secondary Dauntless",
+   "type": "Arcane",
+   "effect": "Each hit spends 18 Overguard and adds base damage worth 200% of it.",
+   "source": ":spoiler[Helamek] (Elder Rustgarden, Tau) sells it for standing."
+  },
+  {
+   "id": "secondary-encumber",
+   "name": "Secondary Encumber",
+   "type": "Arcane",
+   "effect": "Status effects have a 24% chance to add a second random status.",
+   "source": "Tyana Pass, Mars, rotation C, 5.28%."
+  },
+  {
+   "id": "secondary-enervate",
+   "name": "Secondary Enervate",
+   "type": "Arcane",
+   "effect": "Hits add 10% Critical Chance; resets after 6 big critical hits.",
+   "source": "The Hex rank 5, 7,500 standing; or Höllvania caches, 12.5%."
+  },
+  {
+   "id": "secondary-merciless",
+   "name": "Secondary Merciless",
+   "type": "Arcane",
+   "effect": "Kills add +30% damage for 4 s, up to 12x; also +30% reload speed.",
+   "source": "Steel Path Acolytes, 16.67%."
+  },
+  {
+   "id": "seeking-shuriken",
+   "name": "Seeking Shuriken",
+   "type": "Warframe mod",
+   "effect": "Shuriken augment: hit enemies lose 70% Armor for 8 s.",
+   "source": "Arbiters of Hexis or Red Veil, rank 5, 25,000 standing."
+  },
+  {
+   "id": "seismic-wave",
+   "name": "Seismic Wave",
+   "type": "Melee mod",
+   "effect": "+200% Slam Attack Damage",
+   "source": "Kuva Bailiff, 30.56% of a 3% mod drop."
+  },
+  {
+   "id": "sensate-claws",
+   "name": "Sensate Claws",
+   "type": "Companion mod",
+   "effect": "+90% Tau Damage",
+   "source": "Drowner enemies in Tau, about 1.6% of a 3% mod drop."
+  },
+  {
+   "id": "sensate-strike",
+   "name": "Sensate Strike",
+   "type": "Melee mod",
+   "effect": "+90% Tau Damage",
+   "source": "Drowner or Alliance Clotholysts, 5.24% of a 3% mod drop."
+  },
+  {
+   "id": "serration",
+   "name": "Serration",
+   "type": "Rifle mod",
+   "effect": "+165% Damage",
+   "source": "Apollodorus, Mercury, rotation B, 7.69%."
+  },
+  {
+   "id": "shattered-storm",
+   "name": "Shattered Storm",
+   "type": "Warframe mod",
+   "effect": "Shattered Lash augment: breaking the Mass Vitrify ring hits enemies with Splinter Storm.",
+   "source": "Arbiters of Hexis or New Loka, rank 5, 25,000 standing."
+  },
+  {
+   "id": "shattering-impact",
+   "name": "Shattering Impact",
+   "type": "Melee mod",
+   "effect": "Impact damage removes 6 Armor per hit.",
+   "source": "Drekar Butcher, 18.97% of a 3% mod drop."
+  },
+  {
+   "id": "shattering-storm",
+   "name": "Shattering Storm",
+   "type": "Stance",
+   "effect": "Hammer stance: sets the combo moves and adds mod capacity.",
+   "source": "General Sargas Ruk, 11.06%."
+  },
+  {
+   "id": "shell-shock",
+   "name": "Shell Shock",
+   "type": "Shotgun mod",
+   "effect": "+60% Electricity, +60% Status Chance",
+   "source": "Naeglar, Eris, caches rotation C, 4.51%.",
+   "standIn": "Any Electricity shotgun mod"
+  },
+  {
+   "id": "shield-charger",
+   "name": "Shield Charger",
+   "type": "Companion mod",
+   "effect": "Boosts your max shields and shield regeneration by 60% for 10 s.",
+   "source": "Named enemies such as Ved Xol and Jad Teran, 12.5% of a 10% mod drop."
+  },
+  {
+   "id": "shocking-touch",
+   "name": "Shocking Touch",
+   "type": "Melee mod",
+   "effect": "+90% Electricity",
+   "source": "Wolf of Saturn Six or Zealoid Prelate, 18.33%."
+  },
+  {
+   "id": "shred",
+   "name": "Shred",
+   "type": "Rifle mod",
+   "effect": "+30% Fire Rate (doubled on bows) and +1.2 punch through.",
+   "source": "Nightmare missions, second group, 15.49%."
+  },
+  {
+   "id": "sinister-reach",
+   "name": "Sinister Reach",
+   "type": "Primary mod",
+   "effect": "+12m Beam Range",
+   "source": "Juno Jactus Osprey or Venin Mutalist, 11.06% of a 3% mod drop."
+  },
+  {
+   "id": "split-chamber",
+   "name": "Split Chamber",
+   "type": "Rifle mod",
+   "effect": "+90% Multishot",
+   "source": "Ophelia, Uranus, rotation B, 6.67%."
+  },
+  {
+   "id": "stalk",
+   "name": "Stalk",
+   "type": "Companion mod",
+   "effect": "Huras Kubrow precept: cloaks itself and you when prey is within 24 m.",
+   "source": "Kubrows and Drahks, 0.22% of a 3% mod drop; trading is easier."
+  },
+  {
+   "id": "steel-charge",
+   "name": "Steel Charge",
+   "type": "Aura",
+   "effect": "Aura: squad melee damage +60%.",
+   "source": "Nightwave Cred Offerings (Nora's shop)."
+  },
+  {
+   "id": "steel-fiber",
+   "name": "Steel Fiber",
+   "type": "Warframe mod",
+   "effect": "+100% Armor",
+   "source": "Apollodorus, Mercury, rotation B, 7.69%."
+  },
+  {
+   "id": "stormbringer",
+   "name": "Stormbringer",
+   "type": "Rifle mod",
+   "effect": "+90% Electricity",
+   "source": "Lynx, 22.11% of a 3% mod drop; The Teacher gives one."
+  },
+  {
+   "id": "streamline",
+   "name": "Streamline",
+   "type": "Warframe mod",
+   "effect": "+30% Ability Efficiency",
+   "source": "Amalthea, Jupiter, rotation B, 5.56%."
+  },
+  {
+   "id": "stretch",
+   "name": "Stretch",
+   "type": "Warframe mod",
+   "effect": "+45% Ability Range",
+   "source": "Io, Jupiter, rotation C, 4.51%."
+  },
+  {
+   "id": "swift-momentum",
+   "name": "Swift Momentum",
+   "type": "Aura",
+   "effect": "Aura: squad heavy attack wind-up +30% and combo lasts 6 s longer.",
+   "source": "Arbitration vendor, 20 Vitus Essence; or Arbitrations C, 3.5%.",
+   "standIn": "[Steel Charge](db:mods/steel-charge)"
+  },
+  {
+   "id": "swirling-tiger",
+   "name": "Swirling Tiger",
+   "type": "Stance",
+   "effect": "Dual Sword stance: sets the combo moves and adds mod capacity.",
+   "source": "Corpus Techs, 5.5% of a 3% mod drop.",
+   "standIn": "Play without a stance"
+  },
+  {
+   "id": "synth-deconstruct",
+   "name": "Synth Deconstruct",
+   "type": "Companion mod",
+   "effect": "Enemies hurt by your companion have a 25% chance to drop a health orb on death.",
+   "source": "Level 20-40 Orb Vallis bounty, rotation A, 11.76 to 25%."
+  },
+  {
+   "id": "target-cracker",
+   "name": "Target Cracker",
+   "type": "Pistol mod",
+   "effect": "+60% Critical Damage",
+   "source": "Odin, Mercury, rotation B, 5.56%."
+  },
+  {
+   "id": "tenacious-bond",
+   "name": "Tenacious Bond",
+   "type": "Companion mod",
+   "effect": "Headshot kills cut companion recovery 3 s. Above 50% companion crit chance: +1.2x final crit damage.",
+   "source": "Fortuna companion vendor, rank 3 (Doer), 20,000 standing."
+  },
+  {
+   "id": "terminal-velocity",
+   "name": "Terminal Velocity",
+   "type": "Rifle mod",
+   "effect": "+60% Projectile Speed",
+   "source": "Eidolon Teralyst, 22.22%, or Drekar Hellion."
+  },
+  {
+   "id": "thermite-rounds",
+   "name": "Thermite Rounds",
+   "type": "Rifle mod",
+   "effect": "+60% Heat, +60% Status Chance",
+   "source": "Rosalind, Uranus, Spy rotation C, 8.60%.",
+   "standIn": "[Hellfire](db:mods/hellfire)"
+  },
+  {
+   "id": "thrall-pact",
+   "name": "Thrall Pact",
+   "type": "Warframe mod",
+   "effect": "Enthrall augment: +25% primary damage per active thrall.",
+   "source": "Cephalon Suda or The Perrin Sequence, rank 5, 25,000 standing."
+  },
+  {
+   "id": "toxic-barrage",
+   "name": "Toxic Barrage",
+   "type": "Shotgun mod",
+   "effect": "+60% Toxin, +60% Status Chance",
+   "source": "Corrupted Vor, 25%, in level 40+ Void missions."
+  },
+  {
+   "id": "transient-fortitude",
+   "name": "Transient Fortitude",
+   "type": "Warframe mod",
+   "effect": "+55% Ability Strength, -27.5% Ability Duration",
+   "source": "Orokin Vaults on Deimos, 4.17%.",
+   "standIn": "[Intensify](db:mods/intensify)"
+  },
+  {
+   "id": "true-steel",
+   "name": "True Steel",
+   "type": "Melee mod",
+   "effect": "+120% Critical Chance (x2 for Heavy Attacks)",
+   "source": "Common enemy drops, e.g. Hyenas and Scavenger Drones."
+  },
+  {
+   "id": "umbral-fiber",
+   "name": "Umbral Fiber",
+   "type": "Warframe mod",
+   "effect": "+100% Armor, +11% Tau Resistance",
+   "source": "The Sacrifice quest; extra copy from Simaris, 100,000 standing.",
+   "standIn": "[Steel Fiber](db:mods/steel-fiber)"
+  },
+  {
+   "id": "umbral-intensify",
+   "name": "Umbral Intensify",
+   "type": "Warframe mod",
+   "effect": "+44% Ability Strength, +11% Tau Resistance",
+   "source": "The Sacrifice quest; extra copy from Simaris, 100,000 standing.",
+   "standIn": "[Intensify](db:mods/intensify)"
+  },
+  {
+   "id": "umbral-vitality",
+   "name": "Umbral Vitality",
+   "type": "Warframe mod",
+   "effect": "+100% Health, +11% Tau Resistance",
+   "source": "The Sacrifice quest; extra copy from Simaris, 100,000 standing.",
+   "standIn": "[Vitality](db:mods/vitality)"
+  },
+  {
+   "id": "vacuum",
+   "name": "Vacuum",
+   "type": "Companion mod",
+   "effect": "Sentinel collects items and mods within 13.5 m.",
+   "source": "Sentinel precept: comes with Taxon."
+  },
+  {
+   "id": "venom-dose",
+   "name": "Venom Dose",
+   "type": "Warframe mod",
+   "effect": "Spores augment: hold to give allies within 15 m +100% Corrosive damage for 40 s.",
+   "source": "Steel Meridian or Red Veil, rank 5, 25,000 standing."
+  },
+  {
+   "id": "vicious-spread",
+   "name": "Vicious Spread",
+   "type": "Shotgun mod",
+   "effect": "+90% Damage, -60% Accuracy",
+   "source": "Orokin Vaults on Deimos, 4.17%."
+  },
+  {
+   "id": "vile-acceleration",
+   "name": "Vile Acceleration",
+   "type": "Rifle mod",
+   "effect": "+90% Fire Rate (doubled on bows), -15% damage.",
+   "source": "Orokin Vaults on Deimos, 4.17%.",
+   "standIn": "[Shred](db:mods/shred)"
+  },
+  {
+   "id": "viral-quills",
+   "name": "Viral Quills",
+   "type": "Companion mod",
+   "effect": "Fires six Viral quills at enemies within 20 m every 4 s.",
+   "source": "Comes with the Panzer Vulpaphyla."
+  },
+  {
+   "id": "virulent-scourge",
+   "name": "Virulent Scourge",
+   "type": "Melee mod",
+   "effect": "+60% Toxin, +60% Status Chance",
+   "source": "Corrupted Vor, 25%, in level 40+ Void missions."
+  },
+  {
+   "id": "vital-sense",
+   "name": "Vital Sense",
+   "type": "Rifle mod",
+   "effect": "+120% Critical Damage",
+   "source": "Romula, Venus, rotation B, 8.43%."
+  },
+  {
+   "id": "vitality",
+   "name": "Vitality",
+   "type": "Warframe mod",
+   "effect": "+100% Health",
+   "source": "Elion, Mercury, Capture reward, 10.84%."
+  },
+  {
+   "id": "volatile-recompense",
+   "name": "Volatile Recompense",
+   "type": "Warframe mod",
+   "effect": "Recompense augment: daggers circle for 25 s, cutting nearby foes with Blast.",
+   "source": "Steel Meridian or New Loka, rank 5, 25,000 standing.",
+   "standIn": "[Transient Fortitude](db:mods/transient-fortitude)"
+  },
+  {
+   "id": "volcanic-edge",
+   "name": "Volcanic Edge",
+   "type": "Melee mod",
+   "effect": "+60% Heat, +60% Status Chance",
+   "source": "Suisei, Mercury, Spy rotation C, 8.60%."
+  },
+  {
+   "id": "voltaic-strike",
+   "name": "Voltaic Strike",
+   "type": "Melee mod",
+   "effect": "+60% Electricity, +60% Status Chance",
+   "source": "Baro Ki'Teer: 300 Ducats and 150,000 credits.",
+   "standIn": "[Shocking Touch](db:mods/shocking-touch)"
+  },
+  {
+   "id": "weeping-wounds",
+   "name": "Weeping Wounds",
+   "type": "Melee mod",
+   "effect": "Adds +40% Status Chance, scaling with your combo multiplier.",
+   "source": "Level 15-25 Cambion Drift bounty, rotation A, 8 to 14%.",
+   "standIn": "A 60/60 melee mod"
+  },
+  {
+   "id": "worthy-comradery",
+   "name": "Worthy Comradery",
+   "type": "Aura",
+   "effect": "Aura: squad gains +75% weak point Critical Chance.",
+   "source": "Scaldra Jaeger, 15.55% of a 3% mod drop.",
+   "standIn": "[Growing Power](db:mods/growing-power)"
+  },
+  {
+   "id": "wrath-of-ukko",
+   "name": "Wrath of Ukko",
+   "type": "Warframe mod",
+   "effect": "Storm of Ukko augment: Wrathful Advance moves the dagger storm with you and extends it 6 s.",
+   "source": "Steel Meridian or New Loka, rank 5, 25,000 standing."
+  }
+ ]
+}

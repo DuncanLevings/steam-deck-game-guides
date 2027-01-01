@@ -1,6 +1,6 @@
 import {
   activeCharacter, emptyProgress, FIRST_CHARACTER, newCharacter,
-  type CharacterProgress, type GameSave, type ReadingPlace, type StepState,
+  type CharacterProgress, type GameSave, type ReadingPlace, type StepState, type TrackState,
 } from './store';
 
 export type Position = Omit<ReadingPlace, 'y'>;
@@ -54,6 +54,16 @@ function mergeSteps(base: Record<string, StepState>, local: Record<string, StepS
   return steps;
 }
 
+/** Started goals: a side's change wins over an unchanged one, and the newest wins when both changed. */
+function mergeTracks(base: Record<string, TrackState> = {}, local: Record<string, TrackState> = {}, remote: Record<string, TrackState> = {}) {
+  const out = { ...remote };
+  for (const [id, l] of Object.entries(local)) {
+    const r = remote[id];
+    if (!r || equal(r, base[id]) || (!equal(l, base[id]) && l.at > r.at)) out[id] = l;
+  }
+  return out;
+}
+
 /** For small per-character fields: the changed side wins, this device on a tie. */
 const changedSide = <T>(base: T, local: T, remote: T) => (equal(local, base) ? remote : local);
 
@@ -68,6 +78,8 @@ function mergeCharacter(b: CharacterProgress | undefined, l: CharacterProgress, 
     picks: changedSide(base.picks, l.picks, r.picks),
     steps: mergeSteps(base.steps, l.steps, r.steps, choose),
     goals: mergeSteps(base.goals, l.goals, r.goals, choose),
+    ...(l.tracks || r.tracks ? { tracks: mergeTracks(base.tracks, l.tracks, r.tracks) } : {}),
+    ...(l.scope || r.scope ? { scope: changedSide(base.scope, l.scope, r.scope) } : {}),
     reachedPhases: members(base.reachedPhases, l.reachedPhases, r.reachedPhases),
     lastRoute: changedSide(base.lastRoute, l.lastRoute, r.lastRoute),
   };
@@ -76,7 +88,7 @@ function mergeCharacter(b: CharacterProgress | undefined, l: CharacterProgress, 
 /** Same progress apart from where each character was reading. */
 export function sameProgress(a: GameSave, b: GameSave) {
   const strip = (g: GameSave) => ({
-    ...g, characters: Object.fromEntries(Object.entries(g.characters).map(([id, c]) => [id, { ...c, lastRoute: '' }])),
+    ...g, characters: Object.fromEntries(Object.entries(g.characters).map(([id, c]) => [id, { ...c, lastRoute: '', scope: undefined }])),
   });
   return equal(strip(a), strip(b));
 }

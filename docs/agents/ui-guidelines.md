@@ -189,6 +189,15 @@ Rolled out in parts (`app-architecture.md` → Characters and builds rollout); a
   With no build the page shows the character row, one line saying how to pick a build, and the keep list.
 - The in-app help covers characters, builds, the Build tab, how to play, brackets, the loot watch, the keep list, goals, choices, account-wide goals, the Build badge and the route tie-ins (hard rule 9).
 
+## Goals (games with `tracks`)
+
+- **Switch** at the top of Route: Story · Goals · What now? Route reopens the last one. No new nav tab.
+- **Goals:** the Next upgrade card, then one row per goal under Active, Open, Not open yet and Finished. Locked rows show the spoiler-safe name and what opens them.
+- **Goal page:** intro, stopping point, one Start/Pause button, then normal step cards under their phase names. At the stopping point a callout offers the next upgrade or the story.
+- **Power order** is advice: it never locks or hides a step.
+- **Story** leaves out phases made only of goal steps. A phase that opens a goal says so in one line.
+- A build's own goals are called **Build targets** here.
+
 ## Progress dashboard
 
 Keep the phase list on Route. Progress leads with completed vs handled counts, then touch-sized attention filters for missables, later and skipped. A labelled native select switches the task review; collection groups are collapsed by default and offer unfinished/deferred/completed/all filters. Lists reveal ten more rows per Show more tap. Never equate skipping with earning a collection goal. Hide future names and inactive-mod tasks. Review links retain the player's route context; single-task Unskip/Resume uses the existing undo action. In games with characters and account-scope coverage, one muted line under the goal count splits it into account-wide and this-character totals, and account-wide items say so in their status line; an account-wide goal another character earned stays listed even when its steps aren't on this character's route.

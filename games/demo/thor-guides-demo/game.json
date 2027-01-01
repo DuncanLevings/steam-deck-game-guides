@@ -48,7 +48,8 @@
       "achievements": "Still unlock"
     }
   ],
-  "phases": ["00-setup", "01-first-steps", "02-the-tower", "03-trial-caves"],
+  "phases": ["00-setup", "01-first-steps", "02-the-tower", "03-trial-caves", "04-herb-garden"],
+  "tracks": { "order": ["herbs"], "power": "power-order", "now": "what-now" },
   "handbook": ["01-basics", "02-permadeath"],
   "databases": [
     {

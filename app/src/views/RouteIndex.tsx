@@ -4,7 +4,9 @@ import type { PhaseMeta } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
-import { phaseOpen, phaseStats, phaseVisible, gameStats, nextStep, parseEst, fmtMinutes } from '../lib/content';
+import { RouteSwitch } from '../components/RouteSwitch';
+import { phaseMinutes, phaseOpen, phaseStats, phaseVisible, gameStats, nextStep, fmtMinutes, trackOpen } from '../lib/content';
+import { hasStory, tracksOpenedIn } from '../lib/tracks';
 import { markPhaseReached } from '../lib/store';
 import { navigate } from '../lib/router';
 import { openSheet } from '../lib/ui';
@@ -16,11 +18,12 @@ export function RouteIndex({ m, prog }: GameViewProps) {
   useReadingPlace(m.id, true);
   const stats = gameStats(m, prog);
   const next = nextStep(m, prog);
-  const phases = m.phases.filter((p) => phaseVisible(p, prog.terms));
+  const phases = m.phases.filter((p) => phaseVisible(p, prog.terms) && hasStory(m, p));
   const orn = ornament(m.theme);
 
   return (
     <GamePage m={m} prog={prog} title={m.title} fab>
+      <RouteSwitch m={m} view="route" />
       <section class="hero">
         {orn && <span class="ornament" dangerouslySetInnerHTML={{ __html: orn }} />}
         <h2>{m.title}</h2>
@@ -71,6 +74,7 @@ function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {
     );
   }
 
+  const opens = tracksOpenedIn(m, p);
   const settled = st.done + st.skipped + (st.parked ? st.later : 0);
   const pct = st.total ? Math.round((settled / st.total) * 100) : 0;
   const finished = st.complete || st.parked;
@@ -81,8 +85,9 @@ function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {
         <span class="phase-main">
           <span class="phase-title">{p.title}</span>
           {p.summary && <span class="phase-summary">{p.summary}</span>}
+          {opens.length > 0 && <span class="phase-opens"><Icon name="trophy" size={13} /> Opens {opens.length > 1 ? 'goals' : 'a goal'}: {opens.map((t) => (trackOpen(m, prog, t) ? t.title : t.spoilerTitle)).join(', ')}</span>}
           <span class="phase-meta">
-            {p.est && <span>{fmtMinutes(parseEst(p.est))}</span>}
+            {p.est && <span>{fmtMinutes(phaseMinutes(m, prog, p))}</span>}
             {st.openMissables > 0 && <span class="warn-text" aria-label={`${st.openMissables} open missable`}><Icon name="warn" size={13} /> {st.openMissables}</span>}
             {p.deathRisk && <span class={`risk-${p.deathRisk}`} aria-label={`${p.deathRisk} death risk`}><Icon name="skull" size={13} /> {p.deathRisk}</span>}
           </span>

@@ -16,6 +16,14 @@ export function HelpView() {
         </section>
 
         <section>
+          <h2>Story, Goals and What now?</h2>
+          <p>In games with many long farms, the top of <strong>Route</strong> has a switch. <strong>Story</strong> is the ordered walkthrough. <strong>Goals</strong> are farms you can do in any order. <strong>What now?</strong> suggests something for the time you have. Route reopens the one you used last. Games without the switch have one ordered route.</p>
+          <p>Open a goal and tap <strong>Start this goal</strong>, or simply tick one of its steps. Several goals can be active at once, and <strong>Pause this goal</strong> keeps every checkmark. At its stopping point a goal says <strong>Good enough for now</strong>; the rest can wait. Goals with a <Icon name="lock" size={14} /> open as the story goes on. Some steps of an open goal also wait for the story, and the page counts them.</p>
+          <p><strong>Next upgrade</strong> is the first thing in the recommended power order that you can get now. <strong>Show the whole order</strong> lists everything, with the reason for each. It's advice and never locks anything.</p>
+          <p><strong>Next</strong> continues where you last were: in the goal you worked on, or in the story. Finishing goal steps never reveals story you haven't reached. In these games, a build's own goals are called <strong>Build targets</strong>.</p>
+        </section>
+
+        <section>
           <h2>Font size</h2>
           <p>Open <strong>Settings → Display</strong> from the library, or <strong>More → Game settings</strong> while reading a guide. Use <strong>Smaller text</strong> and <strong>Larger text</strong> to choose 14–28px. The sample and guide text resize immediately; navigation bars stay the same size. Your choice applies to all guides and is saved on this device. <strong>Reset to 17px</strong> restores the default.</p>
           <p><strong>Library cards</strong>, just below, sets how big the game cards in the library are, from Small to Extra large. Bigger cards show larger cover art, console pictures and titles, with fewer cards per row.</p>

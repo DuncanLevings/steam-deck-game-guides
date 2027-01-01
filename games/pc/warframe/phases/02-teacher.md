@@ -57,7 +57,7 @@ Claim every message in your inbox first.
 3. **Pistol:** Hornet Strike and Heated Charge.
 4. **Sword:** Pressure Point and Fury.
 5. Spend Endo on **Serration** and **Vitality** first. Stop when a rank no longer fits your capacity.
-6. Put a fourth mod on any one of these as soon as you find one. That is an achievement.
+6. You also got **Equilibrium**. Put it on Excalibur as a fourth mod if it fits. If not, use the next mod you find. That is an achievement.
 
 Done when: one item holds four different mods.
 :::

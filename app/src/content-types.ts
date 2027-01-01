@@ -191,6 +191,8 @@ export interface BuildMeta {
   /** Shared steps that give the build something, derived from the gear plan's via links and the loot blocks'
    *  "Equip if found" links. item is inline HTML. */
   uses: BuildUse[];
+  /** Changes to the pack's power order (games with tracks): lines to drop, and lines to move before another. */
+  power?: { drop?: string[]; before?: Record<string, string> };
 }
 
 export interface BuildUse { step: string; item: string; slot?: string }
@@ -220,6 +222,37 @@ export interface KeepItem {
   source?: string;
   group?: string;
   when?: string;
+}
+
+/** A goal beside the story path (tracks/<id>.md): steps the player can start, pause and resume in any order.
+ *  The steps stay in their phases; a step is in at most one track. */
+export interface TrackMeta {
+  id: string;
+  title: string;
+  spoilerTitle: string;
+  /** Story step that opens it, and a spoiler-safe text for it ("Opens with …"). */
+  opensAfter: string;
+  opens: string;
+  /** The step after which the goal is good enough for now, and what that means (inline HTML). */
+  enoughAt?: string;
+  enough?: string;
+  introHtml: string;
+  steps: string[];
+}
+
+/** One upgrade in the recommended power order. title, why and until are inline HTML. Done when all its steps are settled. */
+export interface PowerLine { id: string; title: string; why: string; until: string; steps: string[] }
+
+/** A "What now?" suggestion: the next upgrade, the next story step, or a written one (inline HTML) shown from the
+ *  step that opens it to the one that ends it. step: where it leads. */
+export type NowLine = { use: 'power' | 'story' } | { title: string; text: string; opens: string; until?: string; step?: string };
+
+export interface TracksConfig {
+  list: TrackMeta[];
+  power: { title: string; lines: PowerLine[] }[];
+  powerIntro?: string;
+  now: { title: string; lines: NowLine[] }[];
+  nowNotes?: string;
 }
 
 /** Per-character play. Account-scope coverage comes with the last rollout part. */
@@ -258,6 +291,8 @@ export interface GameManifest {
   matchups?: MatchupChart[];
   /** Items worth keeping for future builds (keep.json); games with characters only. */
   keep?: KeepItem[];
+  /** Goals beside the story path, the power order and "What now?" (content-schema.md → Tracks). Absent: one ordered route. */
+  tracks?: TracksConfig;
   phases: PhaseMeta[];
   handbook: HandbookMeta[];
   steps: Record<string, StepMeta>;

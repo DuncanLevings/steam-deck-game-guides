@@ -4,13 +4,14 @@ import type { ComponentChildren } from 'preact';
 import type { GameManifest } from '../content-types';
 import { activeCharacter, getSave, type GameProgress } from '../lib/store';
 import { goBack, navigate, route } from '../lib/router';
-import { hasCharacterChoices, nextStep } from '../lib/content';
+import { hasCharacterChoices, resumeStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
 import { useEffect, useMemo } from 'preact/hooks';
 import { toast, dismissToast, celebration, sheet } from '../lib/ui';
 import { padActive } from '../lib/controller';
 import { enabled, status } from '../lib/sync';
 import { Icon } from './Icon';
+import { routeTab } from './RouteSwitch';
 import { buildOf } from '../lib/route';
 import { goalCounts } from '../lib/build-plan';
 
@@ -64,7 +65,7 @@ function GoalsChip({ m, prog }: { m: GameManifest; prog: GameProgress }) {
   if (!build?.goals.length) return null;
   const { open, overdue } = goalCounts(m, prog, build);
   if (!open) return null;
-  const label = `${open} open build goal${open === 1 ? '' : 's'}${overdue ? `, ${overdue} overdue` : ''}`;
+  const label = `${open} open build ${m.tracks ? 'target' : 'goal'}${open === 1 ? '' : 's'}${overdue ? `, ${overdue} overdue` : ''}`;
   return (
     <button class={`mods-chip goals-chip ${overdue ? 'is-warn' : ''}`} aria-label={label} title={label} onClick={() => navigate(`/g/${m.id}/build`)}>
       <Icon name={overdue ? 'warn' : 'trophy'} size={15} /> {open}
@@ -84,7 +85,7 @@ function CharacterChip({ m }: { m: GameManifest }) {
 
 // Build (games with builds, options or choices only): the character's page, with the character list under it.
 const TABS = [
-  { key: 'route', label: 'Route', icon: 'route', match: ['route', 'phase', 'game'] },
+  { key: 'route', label: 'Route', icon: 'route', match: ['route', 'phase', 'game', 'goals', 'now', 'power', 'track'] },
   { key: 'build', label: 'Build', icon: 'user', match: ['build', 'characters'] },
   { key: 'hb', label: 'Handbook', icon: 'book', match: ['hbIndex', 'hbTopic'] },
   { key: 'db', label: 'Data', icon: 'data', match: ['dbIndex', 'dbList', 'dbEntry'] },
@@ -99,7 +100,7 @@ export function BottomNav({ m }: { m: GameManifest }) {
       {TABS.filter((t) => t.key !== 'build' || hasCharacterChoices(m)).map((t) => {
         const active = t.match.includes(current);
         return (
-          <a key={t.key} href={`#/g/${m.id}/${t.key}`} class={active ? 'active' : ''} aria-current={active ? 'page' : undefined}>
+          <a key={t.key} href={`#/g/${m.id}/${t.key === 'route' ? routeTab(m) : t.key}`} class={active ? 'active' : ''} aria-current={active ? 'page' : undefined}>
             <Icon name={t.icon} />
             <span>{t.label}</span>
           </a>
@@ -110,7 +111,7 @@ export function BottomNav({ m }: { m: GameManifest }) {
 }
 
 export function NextFab({ m, prog }: { m: GameManifest; prog: GameProgress }) {
-  const s = nextStep(m, prog);
+  const s = resumeStep(m, prog);
   if (!s) return null;
   return (
     <button class="fab" aria-label={`Next step: ${s.title}`} onClick={() => navigate(stepPath(m, s))}>
@@ -130,7 +131,7 @@ const PAD_HINTS: Record<'sheet' | 'phase' | 'game' | 'top', [string, string][]> 
 export function PadHints() {
   if (!padActive.value) return null;
   const r = route.value;
-  const where = sheet.value ? 'sheet' : r.name === 'phase' ? 'phase' : r.params.game ? 'game' : 'top';
+  const where = sheet.value ? 'sheet' : r.name === 'phase' || r.name === 'track' ? 'phase' : r.params.game ? 'game' : 'top';
   // Outside a game, B goes back only below the library and Start only continues from it.
   const hints = where !== 'top' ? PAD_HINTS[where]
     : PAD_HINTS.top.filter(([b]) => (b === 'B' ? r.name !== 'library' : b === '≡' ? r.name === 'library' : true));

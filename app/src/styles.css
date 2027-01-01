@@ -694,3 +694,25 @@ label.setting-row { flex-wrap: nowrap; cursor: pointer; }
 .gear-tier + .gear-tier { margin-top: 0.35rem; }
 .gear-tier.is-current { border-left-color: var(--accent); }
 .gear-tier p { margin: 0.1rem 0; }
+
+/* Goals beside the story path (games with tracks): the Route tab's switch, goal pages, power order, What now? */
+.route-switch { display: flex; gap: 0.25rem; margin-bottom: 0.75rem; padding: 0.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.route-switch a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 0 0.5rem; border-radius: var(--radius); color: var(--text-muted); font-weight: 600; text-align: center; text-decoration: none; }
+.route-switch a.active { background: var(--surface-alt); color: var(--accent); }
+.now-chips .chip { color: var(--text); }
+.now-chips .chip[aria-pressed='true'] { border-color: var(--accent); background: var(--accent); color: #000; font-weight: 600; }
+.phase-opens { font-size: 0.85rem; color: var(--accent-alt); }
+.goal-opened { margin-top: 0.5rem; }
+.track-phase { margin: 1.25rem 0 0.5rem; font-size: 1.1rem; }
+.upgrade-title { margin: 0; font-weight: 600; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+.power-list, .now-list { margin: 0; padding: 0; list-style: none; }
+.power-line { display: flex; gap: 0.75rem; padding: 0.65rem 0.85rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.power-line > div { flex: 1; min-width: 0; }
+.power-line p { margin: 0 0 0.2rem; }
+.power-line + .power-line, .now-item + .now-item { margin-top: 0.4rem; }
+.power-line.is-next { border-color: var(--accent); }
+.power-line.is-done { opacity: 0.7; }
+.power-mark { flex: none; width: 1.75rem; font-weight: 700; color: var(--text-muted); text-align: center; }
+.now-item { padding: 0.65rem 0.85rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.now-item p { margin: 0 0 0.35rem; }

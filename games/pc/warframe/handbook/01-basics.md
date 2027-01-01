@@ -23,7 +23,7 @@ Warframe is always online, and it pauses in one case only: matchmaking is **Solo
 4. Make them stronger with **mods**.
 5. Use every new item until rank 30 once. That raises your **Mastery Rank**, which opens more of the game.
 
-Quests open planets, and planets give better materials. When you don't know what to do, take the next step in this guide.
+Quests open planets, and planets give better materials. When you don't know what to do, take the next step of the **Story**. Later, when several farms are open at once, **What now?** under Route suggests one.
 
 ## Controls and movement
 

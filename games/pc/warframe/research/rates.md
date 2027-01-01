@@ -29,7 +29,7 @@ Credit Booster doubles these; the guide cannot assume one.
 
 ## Important resources (I18)
 
-Wiki recommendations (opinion). Rare-drop rates per hour are not sourced: budget one rare resource type per 20 to 30 minute survival, more with a Smeeta, a loot frame or a booster.
+Wiki recommendations (opinion). Rare-drop rates per hour are not sourced: budget one rare resource type per 20 to 30 minute survival, more with a Retriever mod, a loot frame or a booster (Smeeta lost its loot bonus in Update 37).
 
 | Resource | Where |
 |---|---|
@@ -65,7 +65,7 @@ Budget: a Void Capture run is 2 to 3 minutes with loading, so about 20 relic rol
 - Early: Adaro (Sedna) or Telesto (Saturn) Exterminate with stealth kills (Ivara, Loki, Ash, or a silenced weapon); Elara (Jupiter) Survival.
 - Steel Path: Elara with a squad (the passive version needs On Call crew allies).
 - Unused weapons take a share: bring only what you are levelling, one weapon at a time when possible.
-- Multipliers stack: Affinity Booster 2x, Smeeta Charm 3x, stealth kills up to 10x, Dark Sector bonus, Lua/Disruption boosts.
+- Multipliers stack: Affinity Booster 2x, Smeeta Charm 3x (a random short buff since Update 37), stealth kills up to 10x, Dark Sector bonus, Lua/Disruption boosts.
 - Budget: one item 0 to 30 in 20 to 40 solo minutes early with stealth play, 10 to 15 minutes once on high-level missions. A 40-rank item needs five Forma and five relevels.
 
 ## Kuva (I13)
@@ -120,3 +120,10 @@ Spend first on Warframe and weapon slots, then on companion slots; slots are the
 - Kuva budget depends on Siphon/Flood availability.
 - Effects of Update 45 on farms were not assessed; Perita and Fornax may be better for some items.
 - Node recommendations come from the wiki's opinion sections and were not checked against enemy level for a new account.
+
+## Platinum plan (added 2026-12-31, handbook 09)
+
+- Methods agree across banrado.de (Oct 2026), warframe.today "Earn Platinum" (11 Sep 2026, Update 43.5), warframe-analytics.com method pages (2 May 2026), gametrage.com (31 Dec 2026): Prime sets, Corrupted mods, augments at rank 5, Baro resale weeks later, Galvanized, arcanes, unrolled Rivens, Ayatans.
+- Dated price sample from gametrage.com only, 31 Dec 2026: Galvanized 20-60, Blind Rage 15-40, Mesa Prime set 40, Wukong Prime set 70. Live prices on warframe.market were not collected: its item list answered with a bot check.
+- No current per-hour figure was found. The day/week routine and goals (100, then 60 Platinum) are ours; slot prices are from the wiki.
+- Dragon Keys and Orokin Vaults: wiki pages Dragon_Key and Orokin_Vault, read 2026-12-31 (source-notes/wiki). "Five vaults" and 1h30m are ours.

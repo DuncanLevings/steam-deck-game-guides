@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { GameManifest, StepMeta } from '../app/src/content-types.ts';
 import type { GameProgress } from '../app/src/lib/store.ts';
-import { coverageStatus, coverageStats, gameStats, progressTasks, filterProgressTasks, phaseOpen } from '../app/src/lib/content.ts';
+import { coverageStatus, coverageStats, gameStats, progressTasks, filterProgressTasks, phaseOpen, gateOpen, maxReachedIndex, nextInTrack, nextStep, resumeStep, trackOpen, trackSteps } from '../app/src/lib/content.ts';
 import { evalWhen, parseWhen, specializePass, whenToString } from '../app/src/lib/when.ts';
 import { buildPhases, orderPhases } from '../app/src/lib/build-route.ts';
 import { accountDone, characterTerms, emptyProgress, newCharacter } from '../app/src/lib/store.ts';
 import { routeFor } from '../app/src/lib/route.ts';
 import { catchUp, currentBracket, goalOverdue, keepItems, lootByPlace, playByStage } from '../app/src/lib/build-plan.ts';
+import { nextUpgrade, trackView } from '../app/src/lib/track-plan.ts';
 import type { BuildMeta } from '../app/src/content-types.ts';
 
 const emptyBuild: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: [], stages: [], brackets: [], goals: [], gear: [], loot: [], play: [] };
@@ -236,4 +237,100 @@ test('the keep list shows items from the player\'s place on, for the active mods
   assert.deepEqual(keepItems(m, prog, true).map((k) => k.id), ['keep-b', 'keep-c'], 'items behind the next step drop out');
   assert.deepEqual(keepItems(m, prog, false).map((k) => k.id), ['keep-a', 'keep-b', 'keep-c'], 'show all keeps them');
   assert.ok(keepItems(m, { ...prog, terms: ['extra'] }, true).some((k) => k.id === 'keep-d'));
+});
+
+// ---- tracks: goals beside the story path
+function trackFixture() {
+  const step = (id: string, phase: string, more: Partial<StepMeta> = {}): StepMeta => ({ id, phase, title: id, kind: 'story', priority: 'required', ...more });
+  const steps = [
+    step('s0', 'p0'), step('s1', 'p1'), step('g1', 'p1'), step('s2', 'p2'), step('s3', 'p3'),
+    step('g2', 'late'), step('g3', 'late'), step('x1', 'later'), step('bs', 'late', { build: 'b', after: 'late' }),
+  ];
+  const { m, prog } = fixture();
+  const phase = (id: string, more = {}) => ({ id, title: id, spoilerTitle: id, steps: steps.filter((s) => s.phase === id).map((s) => s.id), ...more });
+  const track = (id: string, opensAfter: string, ids: string[], more = {}) => ({ id, title: id, spoilerTitle: id, opensAfter, opens: id, introHtml: '', steps: ids, ...more });
+  const game: GameManifest = {
+    ...m, phases: [phase('p0'), phase('p1'), phase('p2'), phase('late'), phase('later', { opensAfter: 's2' }), phase('p3')],
+    steps: Object.fromEntries(steps.map((s) => [s.id, s])),
+    coverage: { achievements: [], collectibles: [] },
+    tracks: {
+      list: [track('mods', 's0', ['g1', 'g2', 'g3'], { enoughAt: 'g2' }), track('end', 's1', ['x1'])],
+      power: [{ title: 'A', lines: [{ id: 'l1', title: '1', why: '', until: '', steps: ['g2'] }, { id: 'l2', title: '2', why: '', until: '', steps: ['s0', 's1'] }] }],
+      now: [],
+    },
+  };
+  return { m: game, prog: { ...prog, tracks: {} } as GameProgress };
+}
+const ids = (list: StepMeta[]) => list.map((s) => s.id);
+
+test('ticking a goal step never opens the story', () => {
+  const { m, prog } = trackFixture();
+  prog.steps = { s0: done, g2: done, g3: done };
+  assert.equal(maxReachedIndex(m, prog), 0);
+  assert.equal(phaseOpen(m, prog, 'p1'), true);
+  assert.equal(phaseOpen(m, prog, 'p2'), false);
+  assert.equal(gateOpen(m, prog, 'p3'), false);
+  assert.equal(gateOpen(m, prog, 'late'), true, 'a phase of goal steps follows its goal');
+  assert.deepEqual(ids(progressTasks(m, prog)), ['s0', 's1', 'g2', 'g3', 'bs']);
+});
+
+test('the next story phase skips phases that hold only goal steps', () => {
+  const { m, prog } = trackFixture();
+  prog.steps = { s0: done, s1: done, s2: done };
+  assert.equal(phaseOpen(m, prog, 'p3'), true);
+  assert.equal(nextStep(m, prog)?.id, 's3');
+});
+
+test('a goal step waits for its goal, then for the story to reach its phase', () => {
+  const { m, prog } = trackFixture();
+  const [mods, end] = m.tracks!.list;
+  assert.equal(trackOpen(m, prog, mods), false);
+  prog.steps = { s0: done };
+  assert.deepEqual(ids(trackSteps(m, prog, mods)), ['g1', 'g2', 'g3', 'bs'], 'a build step joins the goal of its anchor');
+  assert.equal(nextInTrack(m, prog, mods)?.id, 'g2', 'g1 waits for phase p1');
+  prog.steps = { s0: done, s1: done };
+  assert.equal(nextInTrack(m, prog, mods)?.id, 'g1');
+  assert.equal(trackOpen(m, prog, end), true);
+  assert.equal(nextInTrack(m, prog, end), undefined, 'its phase waits for s2');
+});
+
+test('a goal step also waits for the story steps it requires, but not for other goal steps', () => {
+  const { m, prog } = trackFixture();
+  const [mods] = m.tracks!.list;
+  prog.steps = { s0: done };
+  m.steps.g2 = { ...m.steps.g2, requires: ['s2'] };
+  m.steps.g3 = { ...m.steps.g3, requires: ['g2'] };
+  assert.equal(nextInTrack(m, prog, mods)?.id, 'g3');
+  prog.steps = { s0: done, s2: done };
+  assert.ok(ids(trackSteps(m, prog, mods, true)).includes('g2'));
+});
+
+test('Next follows the goal the player was last in, and leaves paused goals alone', () => {
+  const { m, prog } = trackFixture();
+  prog.steps = { s0: done };
+  prog.scope = 'mods';
+  assert.equal(resumeStep(m, prog)?.id, 's1', 'only looked at, not started');
+  prog.tracks = { mods: { status: 'active', at: '1' } };
+  assert.equal(resumeStep(m, prog)?.id, 'g2');
+  prog.tracks = { mods: { status: 'paused', at: '2' } };
+  assert.equal(resumeStep(m, prog)?.id, 's1');
+});
+
+test('the power order offers the first open unfinished upgrade, with the build\'s changes', () => {
+  const { m, prog } = trackFixture();
+  prog.steps = { s0: done };
+  assert.equal(nextUpgrade(m, prog)?.line.id, 'l1');
+  assert.equal(nextUpgrade(m, prog, { ...emptyBuild, power: { before: { l2: 'l1' } } })?.step.id, 's1');
+  assert.equal(nextUpgrade(m, prog, { ...emptyBuild, power: { drop: ['l1'] } })?.line.id, 'l2');
+  assert.deepEqual(m.tracks!.power[0].lines.map((l) => l.id), ['l1', 'l2'], 'the shared order is not changed');
+  prog.steps = { s0: done, g2: { status: 'skipped', at: '' } };
+  assert.equal(nextUpgrade(m, prog)?.line.id, 'l2');
+  assert.equal(trackView(m, prog, m.tracks!.list[0]).enough, true);
+});
+
+test('games without tracks keep one ordered route', () => {
+  const { m, prog } = fixture();
+  prog.steps.future = done;
+  assert.equal(maxReachedIndex(m, prog), 2);
+  assert.equal(resumeStep(m, prog)?.id, nextStep(m, prog)?.id);
 });

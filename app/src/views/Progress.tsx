@@ -4,8 +4,9 @@ import type { CoverageItem, StepMeta } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
-import { hasCharacterChoices, gameStats, coverageStats, phaseOpen, coverageSteps, coverageStatus, progressTasks, filterProgressTasks, type ProgressFilter } from '../lib/content';
+import { hasCharacterChoices, gameStats, coverageStats, stepOpen, coverageSteps, coverageStatus, progressTasks, filterProgressTasks, type ProgressFilter } from '../lib/content';
 import { changeStepStatus, stepPath } from '../lib/actions';
+import { trackOf } from '../lib/tracks';
 
 const PAGE_SIZE = 10;
 
@@ -68,7 +69,7 @@ export function ProgressView({ m, prog }: GameViewProps) {
             <option value="completed">Completed</option>
           </select>
         </label>
-        <p class="muted small" role="status">{filtered.length} tasks · reached phases and the next phase only</p>
+        <p class="muted small" role="status">{filtered.length} tasks · reached phases and the next phase{m.tracks ? ', plus open goals' : ' only'}</p>
         {!filtered.length ? <p class="muted">{filter === 'attention' ? 'No open missables or deferred tasks here. Follow Route to continue.' : 'No tasks in this view.'}</p> : (
           <ul class="link-list">
             {filtered.slice(0, limit).map((s) => <TaskRow key={s.id} s={s} m={m} prog={prog} />)}
@@ -93,7 +94,7 @@ function TaskRow({ s, m, prog }: GameViewProps & { s: StepMeta }) {
     <li class="row-with-action">
       <a href={`#${stepPath(m, s)}`}>
         <span class="ll-title">{s.title}</span>
-        <span class="ll-sub">{m.phases.find((p) => p.id === s.phase)?.title} · {status === 'later' ? 'Saved for later' : status === 'skipped' ? 'Skipped' : status === 'done' ? 'Completed' : 'Unfinished'}</span>
+        <span class="ll-sub">{trackOf(m, s.id)?.title ?? m.phases.find((p) => p.id === s.phase)?.title} · {status === 'later' ? 'Saved for later' : status === 'skipped' ? 'Skipped' : status === 'done' ? 'Completed' : 'Unfinished'}</span>
         {s.missable && status !== 'done' && <span class="ll-sub warn-text">Missable: {s.missable}</span>}
         {status === 'skipped' && s.ifSkipped && <span class="ll-sub">{s.ifSkipped}</span>}
       </a>
@@ -134,7 +135,7 @@ function CoverageGroup({ title, items, m, prog }: GameViewProps & { title: strin
             const status = coverageStatus(m, prog, item);
             const steps = coverageSteps(m, prog, item);
             const target = steps.find((s) => prog.steps[s.id]?.status !== 'done') ?? steps[0];
-            const locked = steps.some((s) => !phaseOpen(m, prog, s.phase));
+            const locked = steps.some((s) => !stepOpen(m, prog, s));
             return <li key={item.id} class={item.excluded ? 'excluded' : status === 'done' ? 'got' : ''}>
               <span class="cov-mark" aria-hidden="true">{item.excluded ? '–' : status === 'done' ? <Icon name="check" size={16} /> : '○'}</span>
               <span class="cov-text">

@@ -63,6 +63,10 @@ const patterns: [string, RegExp][] = [
   ['game', /^\/g\/([^/]+)$/],
   ['route', /^\/g\/([^/]+)\/route$/],
   ['phase', /^\/g\/([^/]+)\/p\/([^/]+)(?:\/s\/([^/]+))?$/],
+  ['goals', /^\/g\/([^/]+)\/goals$/],
+  ['now', /^\/g\/([^/]+)\/now$/],
+  ['power', /^\/g\/([^/]+)\/power$/],
+  ['track', /^\/g\/([^/]+)\/t\/([^/]+)(?:\/s\/([^/]+))?$/],
   ['step', /^\/g\/([^/]+)\/s\/([^/]+)$/],
   ['hbIndex', /^\/g\/([^/]+)\/hb$/],
   ['hbTopic', /^\/g\/([^/]+)\/hb\/([^/]+)(?:\/([^/]+))?$/],
@@ -80,6 +84,7 @@ const patterns: [string, RegExp][] = [
 
 const paramNames: Record<string, string[]> = {
   platform: ['platform'], series: ['platform', 'series'], versions: ['platform', 'group'], game: ['game'], route: ['game'], phase: ['game', 'phase', 'step'], step: ['game', 'step'],
+  goals: ['game'], now: ['game'], power: ['game'], track: ['game', 'track', 'step'],
   hbIndex: ['game'], hbTopic: ['game', 'topic', 'anchor'], dbIndex: ['game'], dbList: ['game', 'db'],
   dbEntry: ['game', 'db', 'entry'], search: ['game'], progress: ['game'], notes: ['game'],
   gameSettings: ['game'], more: ['game'], characters: ['game'], build: ['game'],

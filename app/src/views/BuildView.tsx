@@ -102,7 +102,7 @@ function BuildPlan({ m, prog, build, compiled }: GameViewProps & { build: BuildM
 
       {build.goals.length > 0 && (
         <section>
-          <h2 class="section-title">Goals</h2>
+          <h2 class="section-title">{m.tracks ? 'Build targets' : 'Goals'}</h2>
           {build.goals.map((g) => <GoalRow key={g.id} m={m} prog={prog} g={g} />)}
         </section>
       )}
@@ -212,7 +212,7 @@ function KeepRow({ m, prog, k }: GameViewProps & { k: KeepItem }) {
 }
 
 function GoalRow({ m, prog, g }: { m: GameManifest; prog: GameProgress; g: BuildGoal }) {
-  const by = g.by && (m.steps[g.by]?.title ?? m.phases.find((p) => p.id === g.by)?.title);
+  const by = g.by && (m.steps[g.by]?.title ?? (m.tracks ? phaseName(m, prog, g.by) : m.phases.find((p) => p.id === g.by)?.title));
   const overdue = goalOverdue(m, prog, g);
   return (
     <PlanRow

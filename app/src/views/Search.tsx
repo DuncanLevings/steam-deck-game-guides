@@ -4,7 +4,9 @@ import Fuse from 'fuse.js';
 import type { SearchDoc } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Loading } from '../components/Chrome';
-import { loadSearch, useAsync, gateOpen, modGate } from '../lib/content';
+import { loadSearch, useAsync, gateOpen, modGate, stepOpen } from '../lib/content';
+import { trackOf } from '../lib/tracks';
+import { stepPath } from '../lib/actions';
 import { evalWhen } from '../lib/when';
 import { navigate, route } from '../lib/router';
 
@@ -27,12 +29,12 @@ export function SearchView({ m, prog }: GameViewProps) {
     if (!fuse || q.trim().length < 2) return [];
     return fuse.search(q.trim(), { limit: 60 })
       .map((r) => r.item)
-      .filter((d) => evalWhen(d.when, prog.terms) && gateOpen(m, prog, modGate(d.gate, d.gateWhen, prog.terms)));
+      .filter((d) => evalWhen(d.when, prog.terms) && (d.type === 'step' && trackOf(m, d.id) ? stepOpen(m, prog, m.steps[d.id]) : gateOpen(m, prog, modGate(d.gate, d.gateWhen, prog.terms))));
   }, [fuse, q, prog]);
 
   const open = (d: SearchDoc) => {
     history.replaceState(null, '', `#/g/${m.id}/search?q=${encodeURIComponent(q)}`);
-    if (d.type === 'step') navigate(`/g/${m.id}/p/${m.steps[d.id].phase}/s/${d.id}`);
+    if (d.type === 'step') navigate(stepPath(m, m.steps[d.id]));
     else if (d.type === 'hb') navigate(`/g/${m.id}/hb/${d.id}`);
     else navigate(`/g/${m.id}/db/${d.id}`);
   };

@@ -4,14 +4,15 @@ import { useEffect, useRef } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { openSheet, sheet, closeSheet, type Sheet } from '../lib/ui';
 import { checkpoint, setStepStatus, getProgress, updateProgress } from '../lib/store';
-import { visibleSteps, stepVisible, loadManifest, loadHandbook, loadDb, useAsync } from '../lib/content';
-import { changeStepStatus, copyLink, stepPath } from '../lib/actions';
+import { storySteps, stepVisible, trackSteps, loadManifest, loadHandbook, loadDb, useAsync } from '../lib/content';
+import { changeStepStatus, copyLink, reachedBy, stepPath } from '../lib/actions';
 import { navigate } from '../lib/router';
 import { Html } from './Html';
 import { EntryCard } from './EntryCard';
 import { Icon } from './Icon';
 import { Loading } from './Chrome';
 import { routeFor } from '../lib/route';
+import { trackOf } from '../lib/tracks';
 
 export function SheetHost() {
   const s = sheet.value;
@@ -123,7 +124,9 @@ function StepActionsSheet({ game, step }: { game: string; step: string }) {
   const { m, prog } = routeFor(res.data, getProgress(game));
   const s = m.steps[step];
   const status = prog.steps[step]?.status;
-  const previous = m.phases.flatMap(phase => visibleSteps(m, phase, prog.terms));
+  // Earlier steps of the same goal, or of the story path.
+  const track = trackOf(m, step);
+  const previous = track ? trackSteps(m, prog, track, true) : m.phases.flatMap(phase => storySteps(m, phase, prog.terms));
   const eligible = previous.slice(0, Math.max(0, previous.findIndex(item => item.id === step)))
     .filter(item => item.priority === 'required' && !item.missable && !getProgress(game).steps[item.id]);
   function catchUp() {
@@ -134,7 +137,7 @@ function StepActionsSheet({ game, step }: { game: string; step: string }) {
         checkpoint(game, 'Before catch-up');
         const current = routeFor(m, getProgress(game)).prog;
         for (const item of eligible) {
-          if (!current.steps[item.id] && stepVisible(m, item, current.terms)) setStepStatus(game, item.id, 'done', item.phase);
+          if (!current.steps[item.id] && stepVisible(m, item, current.terms)) setStepStatus(game, item.id, 'done', reachedBy(m, item));
         }
       },
     });

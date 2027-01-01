@@ -18,11 +18,16 @@ export interface Settings {
   showDrafts: boolean;
   cardSize: CardSize;
   seenIntro: boolean;
+  /** Games with tracks: which view the Route tab opens (default: Story). */
+  routeView?: 'goals' | 'now';
   lastGame?: string;
 }
 
 /** done and skipped are settled. later is parked: the route moves past it, but it still counts as unfinished. */
 export interface StepState { status: 'done' | 'skipped' | 'later'; at: string }
+
+/** A goal the player started (content-schema.md → Tracks). Pausing keeps its ticks. */
+export interface TrackState { status: 'active' | 'paused'; at: string }
 
 /** Fields shared by every character of a game. */
 interface SharedProgress {
@@ -50,6 +55,10 @@ export interface CharacterProgress {
   picks: Record<string, string>;
   steps: Record<string, StepState>;
   goals: Record<string, StepState>;
+  /** Games with tracks only: started goals by track id, and the track the player was last in (none = the story).
+   *  Optional, so records of other games and older versions stay as they are. */
+  tracks?: Record<string, TrackState>;
+  scope?: string;
   reachedPhases: string[];
   lastRoute: string;
   state: 'active' | 'retired';
@@ -78,6 +87,8 @@ export interface GameProgress extends SharedProgress {
   picks: Record<string, string>;
   /** The active character's build goals. */
   goals: Record<string, StepState>;
+  tracks: Record<string, TrackState>;
+  scope?: string;
   /** Done steps of every character, plus those kept from removed ones: what account-scope coverage counts. */
   accountSteps: Record<string, StepState>;
   /** Active when-terms: mods, then "build:x", "opt:x", "pick:x[@pass]". route.ts adds the build's default picks. */
@@ -188,7 +199,7 @@ export function viewOf(game: GameSave): GameProgress {
   const reached = new Set(Object.values(characters).flatMap((x) => x.reachedPhases));
   v = {
     ...shared, steps: c.steps, lastRoute: c.lastRoute, reachedPhases: [...reached],
-    build: c.build, options: c.options, picks: c.picks, goals: c.goals, accountSteps: accountDone(game), terms: characterTerms(shared.activeMods, c),
+    build: c.build, options: c.options, picks: c.picks, goals: c.goals, tracks: c.tracks ?? {}, scope: c.scope, accountSteps: accountDone(game), terms: characterTerms(shared.activeMods, c),
   };
   views.set(game, v);
   return v;
@@ -410,7 +421,7 @@ export function setStepStatus(gameId: string, stepId: string, status: StepState[
 }
 
 /** Records the player's pick at a choice step (null clears it) and settles the step with it. */
-export function setPick(gameId: string, key: string, option: string | null, step: { id: string; phase: string }, status: StepState['status'] | null) {
+export function setPick(gameId: string, key: string, option: string | null, step: { id: string; phase?: string }, status: StepState['status'] | null) {
   setStepStatus(gameId, step.id, status, step.phase);
   updateCharacters(gameId, (g) => {
     const c = activeCharacter(g);
@@ -439,6 +450,26 @@ export function setGoal(gameId: string, goalId: string, status: StepState['statu
     if (status) goals[goalId] = { status, at: new Date().toISOString() };
     else delete goals[goalId];
     return { ...g, characters: { ...g.characters, [c.id]: { ...c, goals } } };
+  });
+}
+
+/** Starts or pauses a goal for the active character. Starting it makes it where Next continues. */
+export function setTrack(gameId: string, trackId: string, status: TrackState['status']) {
+  updateActive(gameId, (c) => ({
+    ...c, tracks: { ...c.tracks, [trackId]: { status, at: new Date().toISOString() } },
+    scope: status === 'active' ? trackId : c.scope === trackId ? undefined : c.scope,
+  }));
+}
+
+/** Remembers whether the player was last in the story (undefined) or in a goal. */
+export function setScope(gameId: string, trackId: string | undefined) {
+  if (activeCharacter(getSave(gameId)).scope !== trackId) updateActive(gameId, (c) => ({ ...c, scope: trackId }));
+}
+
+function updateActive(gameId: string, fn: (c: CharacterProgress) => CharacterProgress) {
+  updateCharacters(gameId, (g) => {
+    const c = activeCharacter(g);
+    return { ...g, characters: { ...g.characters, [c.id]: fn(c) } };
   });
 }
 
@@ -487,7 +518,7 @@ export function parseBackup(text: string): Backup {
 }
 
 /** Newest status per step wins. */
-function newest(cur: Record<string, StepState>, incoming: Record<string, StepState>) {
+function newest<T extends { at: string }>(cur: Record<string, T>, incoming: Record<string, T>) {
   const steps = { ...cur };
   for (const [id, st] of Object.entries(incoming)) if (!steps[id] || steps[id].at < st.at) steps[id] = st;
   return steps;
@@ -498,6 +529,7 @@ function mergeCharacter(cur: CharacterProgress, incoming: CharacterProgress): Ch
     ...cur,
     steps: newest(cur.steps, incoming.steps),
     goals: newest(cur.goals, incoming.goals),
+    ...(cur.tracks || incoming.tracks ? { tracks: newest(cur.tracks ?? {}, incoming.tracks ?? {}) } : {}),
     reachedPhases: union(cur.reachedPhases, incoming.reachedPhases),
     lastRoute: cur.lastRoute || incoming.lastRoute,
   };
