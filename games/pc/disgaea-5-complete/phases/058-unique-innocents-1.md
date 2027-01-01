@@ -32,23 +32,23 @@ Done when: the eligible carrier is identified, its starting pool is recorded, an
 ::area[The carrier's Item World]{ends="you bank the round's progress"}
 
 ::::step{#058-unique-innocents-1-farm at="Throughout the session" kind=grind priority=required est=80m learn="hb:10-item-world#item-bosses" verify="The 46-option method and 0-star setting are sourced; how the active mod changes the unlock pool is unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
-### Add Item God unlocks to the chosen carrier
-1. Enter the recorded carrier at the **Item Worlder**. Advance to its next **hundred-floor Item God** encounter. From boss floors, use **Diver-10** repeatedly to advance through the intervening tens; inspect the floor number so you stop on the new Item God rather than skipping past it.
-2. Defeat that **Item God** with your trained damage carry, buffs and healing. Finish the encounter normally and check the new Unique Innocent notification/available list. Keep supports safe; a repeated boss is not harmless.
-3. Continue to the next **new** hundred-floor boss. Do not exit/re-enter the same defeated boss expecting another unlock; this loop progresses through the item rather than rerolling a kill.
+### Use Diver-10 to reach the bosses that grant unlocks
+1. Enter the recorded carrier at the **Item Worlder**. Reach a boss floor, then use **Diver-10** with **Boss Floor Forever** on to jump from one boss floor to the next. Check the boss every time you land.
+2. Follow your setup's kill and skip rules below. **Kill** means defeat the boss before leaving the floor, then check for an unlock. **Skip** means use another **Diver-10** as soon as you land, without fighting. Use your trained attacker, buffs and healing for the bosses you fight.
+3. After a kill, continue to new boss floors. Re-entering a floor with the same defeated boss does not award another unlock.
 4. Use **Gency** to bank progress before ending a session or running low on supplies. Heal and save at base, restock, then re-enter the **same carrier**. Confirm its updated available list/count at Item Assembly; a full ordinary Innocent roster does not mean the unlock was lost.
 5. Continue to the active setup's checkpoint below. If already complete from earlier item work, skip redundant kills and record the actual pool instead.
 
 :::variant{when="vanilla"}
-Stop this round at **23 of the 46 Item God options unlocked on this carrier**. The next round completes46. Count the carrier's selection list, not unique effects owned on other quest weapons.
+**Kill Item Gods** on floors **100, 200, 300** and so on. **Skip Item Generals and Item Kings**. Stop this round at **23 of 46 options unlocked on this carrier**. Round 2 finishes the set. Count the carrier's selection list, not unique effects owned on other quest weapons.
 :::
 
 :::variant{when="mod:overlord-v3"}
-**Item Kings can also award unique Innocents.** Defeat Kings you encounter instead of automatically skipping them; check actual new unlocks. This setup uses one route phase for the full **46-option pool**, but that is not a promise of 90minutes. Continue across saved sessions until all 46 are present, then do the audit below.
+**Kill Item Kings** on floors ending in **30, 60 or 90**, and **kill Item Gods** on floors **100, 200, 300** and so on. **Skip Item Generals**. Kings can also award Unique Innocents, so check for an unlock after each kill. Continue across saved sessions until all **46 options** are present, then do the audit below.
 :::
 
 :::variant{when="mod:classic-enhanced"}
-Use a first checkpoint of **12 applicable options** on the carrier; later rounds aim for 24, 36 and the full expected 45. **Caregiver** is excluded by the mod's author notes/coverage condition. The exact live pool must still be checked; do not equate four scheduled rounds with a proven doubled farm time. Ordinary targeted attacks replace any unavailable vanilla map-clearing skill.
+For this route, **kill Item Gods** on floors **100, 200, 300** and so on, and **skip Item Generals and Item Kings**. Use a first checkpoint of **12 applicable options** on the carrier; later rounds aim for 24, 36 and the full expected 45. **Caregiver** is excluded by the mod's author notes/coverage condition. The exact live pool must still be checked; do not equate four scheduled rounds with a proven doubled farm time. Ordinary targeted attacks replace any unavailable vanilla map-clearing skill.
 :::
 
 Rate: the prepared vanilla report is **roughly 2–3 hours for the remaining pool**, often after earlier boss kills. It does not establish the first carrier's exact starting state.
