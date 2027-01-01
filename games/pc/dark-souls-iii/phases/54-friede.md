@@ -45,7 +45,7 @@ Done when: the passage beside the chapel bonfire is open.
 1. You should be near level **90**, with your weapon at **+10**. Aim for about 1,000 health before the Ember.
 2. Ask Andre to turn nearly all flasks into **Estus**. The fight has three full health bars, one after another.
 3. Wear the **Chillbite Ring**, and what gives you the most stamina and health.
-4. **Bleed** works in every part. **Frost, lightning and dark** hurt the second opponent most. Magic and fire are weak against her.
+4. **Bleed** works in every part. **Frost, lightning and dark** hurt the second opponent most. Magic is weak against her, and fire loses a little.
 5. Carry 10 **Throwing Knives** (20 souls each, **Greirat**) or a bow. A cheap hit can interrupt a heal.
 6. Stay under 70% equipment load. Rolling matters more than armour.
 

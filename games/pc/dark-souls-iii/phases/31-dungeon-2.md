@@ -36,6 +36,7 @@ Done when: you have the **Profaned Coal** and the hall is quiet.
 1. The cell at the far left holds the [Dusk Crown Ring](db:rings/ring-dusk-crown-ring) and the **Xanthous Ashes**.
 2. Hit the chest in the short tunnel on the left. The mimic drops **2 Titanite Scales**.
 3. The invader's clothes from the dungeon road lie in front of a locked cell in the middle on the right. Someone sits in that cell. You come back for her.
+4. Next time you're at Firelink Shrine, give the ashes to the **Shrine Handmaid**. She then sells **Gold Pine Resin** without limit, for 1,000 souls each.
 
 Done when: you have the ring and the ashes.
 :::

@@ -66,7 +66,7 @@ gear:
   - slot: Armour
     tiers:
       - { stage: early, item: "The robes you start in (weight 10)", via: "You wear them", fallback: "Anything that keeps you under 70% load" }
-      - { stage: mid, item: "Court Sorcerer clothes (weight 9). The Crown of Dusk instead of the hood strengthens spells, but magic hurts you more", via: "step:18-farron-1-crab", fallback: "Your first robes" }
+      - { stage: mid, item: "Court Sorcerer clothes (weight 9). The Crown of Dusk instead of the hood strengthens spells, but magic hurts you more", via: "step:32-capital-staff", fallback: "Your first robes" }
   - slot: Rings
     tiers:
       - { stage: early, item: "[Young Dragon Ring](db:rings/ring-young-dragon-ring), [Saint's Ring](db:rings/ring-saints-ring), [Sage Ring](db:rings/ring-sage-ring), [Deep Ring](db:rings/ring-deep-ring)", via: "step:15-cathedral-2-deepring", fallback: "[Blue Tearstone Ring](db:rings/ring-blue-tearstone-ring) or [Life Ring](db:rings/ring-life-ring) in any empty place" }
@@ -122,98 +122,98 @@ gear:
 ::::play{#moonlight-sorcerer-play-again stage=again}
 - **Hotbar:** Moonlight Greatsword, staff, [Great Heavy Soul Arrow](db:spells/spell-great-heavy-soul-arrow), [Old Moonlight](db:spells/spell-old-moonlight), [Homing Soulmass](db:spells/spell-homing-soulmass), [Farron Flashsword](db:spells/spell-farron-flashsword). [Crystal Soul Spear](db:spells/spell-crystal-soul-spear) when you want one big hit.
 - **In a fight:** hold Old Moonlight for a moment before you let go: the charged swing and its wave are far stronger than a quick one.
-- **Bosses:** they shrug off the same things as before. The early ones have about three times the health. So use the burning Broadsword for :spoiler[the Crystal Sage, the Deacons, Aldrich, Oceiros and Lothric], arrows for :spoiler[the Old Demon King], and the big sword for the rest.
+- **Bosses:** they shrug off the same things as before. The early ones have about three times the health. So use the burning Broadsword for :spoiler[the Curse-rotted Greatwood, the Crystal Sage, the Deacons, Aldrich, Oceiros and Lothric], arrows for :spoiler[the Old Demon King], and the big sword for the rest.
 - **Optional bosses:** :spoiler[Friede, the Demon Prince, Midir and Gael] wait in the expansions again. Only weapon trades hang on them.
 - **Third playthrough:** nothing new to learn. Health rises by about a tenth.
 - **Watch out for:** your teachers aren't needed any more. Spells stay with you, but coals don't: finish infusions before each new journey.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-06-21 stage=early levels="6–21"}
+::::bracket{#moonlight-sorcerer-b-06-21 stage=early levels="6–21" after=05-vordt}
 - **Attributes:** Strength **10** for the Broadsword, then Vigor **18**, Attunement **18** for a third slot, Endurance **10**. Leave Intelligence at 16: more does nothing yet.
 - **Spells:** Heavy Soul Arrow and Soul Arrow.
 - **Gear check:** burning Broadsword at +1, Sorcerer's Staff, [Young Dragon Ring](db:rings/ring-young-dragon-ring).
 ::::
 
-::::bracket{#moonlight-sorcerer-b-22-32 stage=early levels="22–32"}
+::::bracket{#moonlight-sorcerer-b-22-32 stage=early levels="22–32" after=13-sage}
 - **Attributes:** Intelligence **18** first, for the great arrow. Then Vigor **20**, Intelligence **23**, Endurance **12**.
 - **Spells:** [Great Heavy Soul Arrow](db:spells/spell-great-heavy-soul-arrow) at 18, [Farron Flashsword](db:spells/spell-farron-flashsword) at 23.
 - **Gear check:** Broadsword at **+3** before the boss of the woods, [Saint's Ring](db:rings/ring-saints-ring) for a fourth slot, [Sage Ring](db:rings/ring-sage-ring).
 ::::
 
-::::bracket{#moonlight-sorcerer-b-33-43 stage=early levels="33–43"}
+::::bracket{#moonlight-sorcerer-b-33-43 stage=early levels="33–43" after=25-lake-1}
 - **Attributes:** Intelligence **32**, Vigor **22**.
 - **Spells:** nothing new to buy. [Deep Ring](db:rings/ring-deep-ring) gives one more slot.
 - **Gear check:** Broadsword at +6 and staff at +3 by the lake. Save **12 Large Titanite Shards** after that.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-44-57 stage=mid levels="44–57"}
+::::bracket{#moonlight-sorcerer-b-44-57 stage=mid levels="44–57" after=33-yhorm}
 - **Attributes:** Vigor **27**, Attunement **24** for the next slot, Intelligence **35**. Early spells and shards cost you about two of these levels. You get them back by the expansions.
 - **Spells:** [Homing Soulmass](db:spells/spell-homing-soulmass) (20), [Pestilent Mist](db:spells/spell-pestilent-mist) (30), [Soul Spear](db:spells/spell-soul-spear) (32).
 - **Gear check:** Court Sorcerer's Staff at **+6**, Broadsword at +7, [Bellowing Dragoncrest Ring](db:rings/ring-bellowing-dragoncrest-ring), [Magic Clutch Ring](db:rings/ring-magic-clutch-ring).
 ::::
 
-::::bracket{#moonlight-sorcerer-b-58-67 stage=late levels="58–67"}
+::::bracket{#moonlight-sorcerer-b-58-67 stage=late levels="58–67" after=39-garden}
 - **Attributes:** Strength **16** for the big sword, then Intelligence **39**.
 - **Spells:** the same.
 - **Gear check:** Broadsword at +7 for :spoiler[Aldrich], +8 for :spoiler[Oceiros]. All **Titanite Scales** saved. At the end, the [Moonlight Greatsword](db:boss-weapons/boss-moonlight-greatsword) at +3.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-68-82 stage=late levels="68–82"}
+::::bracket{#moonlight-sorcerer-b-68-82 stage=late levels="68–82" after=45-princes}
 - **Attributes:** Endurance **18**, as the sword eats stamina. Intelligence **48**.
 - **Spells:** none needed. [Crystal Soul Spear](db:spells/spell-crystal-soul-spear) can wait: a quarter more damage for three times the focus.
 - **Gear check:** Moonlight Greatsword at **+5**, [Prisoner's Chain](db:rings/ring-prisoners-chain), [Scholar Ring](db:rings/ring-scholar-ring) (5 Intelligence) in place of the [Sage Ring](db:rings/ring-sage-ring).
 ::::
 
-::::bracket{#moonlight-sorcerer-b-83-94 stage=late levels="83–94"}
+::::bracket{#moonlight-sorcerer-b-83-94 stage=late levels="83–94" after=57-demon-prince}
 - **Attributes:** Vigor **32**, Endurance **21**, Intelligence **52**. The route now buys every spell, so levels come slowly.
 - **Gear check:** staff and Broadsword at **+10**, or on the way there.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-95-107 stage=late levels="95–107"}
+::::bracket{#moonlight-sorcerer-b-95-107 stage=late levels="95–107" after=68-kiln}
 - **Attributes:** Attunement **30** for a fifth slot, Vigor **35**, Intelligence **55**, Endurance **22**.
 - **Spells:** [Old Moonlight](db:spells/spell-old-moonlight) (25).
 - **Gear check:** three weapons at their limit, [Darkmoon Ring](db:rings/ring-darkmoon-ring) for two slots after the farm in Anor Londo.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-108-122 stage=again levels="108–122"}
+::::bracket{#moonlight-sorcerer-b-108-122 stage=again levels="108–122" after=80-r2-anor-londo}
 - **Attributes:** Intelligence **60**, Endurance **27**, Vigor **40**.
 - **Gear check:** the same set. [Sage Ring+1](db:rings/ring-sage-ring-plus-1) comes late in this journey.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-123-137 stage=again levels="123–137"}
+::::bracket{#moonlight-sorcerer-b-123-137 stage=again levels="123–137" after=90-r2-kiln}
 - **Attributes:** Attunement **40** for a sixth slot, Endurance **32**.
 - **Gear check:** [White Dragon Breath](db:spells/spell-white-dragon-breath) owned, so your sorceries are complete.
 ::::
 
-::::bracket{#moonlight-sorcerer-b-138-152 stage=again levels="138–152"}
+::::bracket{#moonlight-sorcerer-b-138-152 stage=again levels="138–152" after=100-r3-kiln}
 - **Attributes:** Vigor **46**, Endurance **38**, Vitality **10**.
 - **Gear check:** nothing missing. Spend spare souls on Embers.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-1 from=00-setup to=05-vordt}
 - **Look for:** Titanite Shards. They go into the **sword**: at 16 Intelligence, stones in the staff change almost nothing.
-- **Equip if found:** the [Broadsword](step:03-high-wall-1-house), and the [Blue Tearstone Ring](db:rings/ring-blue-tearstone-ring) from the man in the cell.
+- **Equip if found:** the [Broadsword](step:03-high-wall-1-house), and the [Blue Tearstone Ring](step:04-high-wall-2-greirat) from the man in the cell.
 - **Swap when:** you have 10 Strength. The Broadsword replaces the Mail Breaker.
 - **Keep:** the **Fire Gem** from your burial gift. Don't let [Andre](step:02-firelink-smith) put it on the Mail Breaker: it's for the Broadsword. The **Raw Gem** and **Refined Gem** are for the infusion checklist.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-2 from=06-settlement-1 to=10-shrine-1}
 - **Look for:** Titanite Shards for the sword, and souls for the sorcery teacher in the next area.
-- **Equip if found:** [Saint's Ring](db:rings/ring-saints-ring) (300 souls, one more slot).
+- **Equip if found:** [Saint's Ring](step:08-settlement-3-saints-ring) (300 souls, one more slot).
 - **Swap when:** you own the Saint's Ring. It takes any free place.
 - **Keep:** a second **Fire Gem**. If your gift was something else, this one goes on your sword.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-3 from=11-road to=16-deacons}
 - **Look for:** the sorcery teacher, and the shard that takes the sword to +3.
-- **Equip if found:** [Sage Ring](db:rings/ring-sage-ring), then [Deep Ring](db:rings/ring-deep-ring).
+- **Equip if found:** [Sage Ring](step:13-sage-ring), then [Deep Ring](step:15-cathedral-2-deepring).
 - **Swap when:** the Sage Ring drops. It goes on in place of the Blue Tearstone Ring, as shorter casts save more health.
 - **Leave:** the **Heretic's Staff**. By the game's numbers it is no stronger than the one you have.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-4 from=17-shrine-tower to=21-before-catacombs}
 - **Look for:** the **Sage's** and **Golden Scrolls** in the swamp.
-- **Equip if found:** the **Crown of Dusk** below Keep Ruins, and [Life Ring](db:rings/ring-life-ring).
+- **Equip if found:** the [Crown of Dusk](step:18-farron-1-crab) below Keep Ruins, and [Life Ring](step:18-farron-1-shop).
 - **Swap when:** a boss throws magic. Then your old hood is better than the Crown.
 ::::
 
@@ -225,41 +225,41 @@ gear:
 
 ::::loot{#moonlight-sorcerer-loot-6 from=27-irithyll-1 to=33-yhorm}
 - **Look for:** the best stretch of all for you: two rings, a staff and a scroll.
-- **Equip if found:** [Magic Clutch Ring](db:rings/ring-magic-clutch-ring), [Bellowing Dragoncrest Ring](db:rings/ring-bellowing-dragoncrest-ring), **Court Sorcerer's Staff** and its clothes.
+- **Equip if found:** [Magic Clutch Ring](step:29-pontiff-altar), [Bellowing Dragoncrest Ring](step:30-dungeon-1-bellowing), [Court Sorcerer's Staff](step:32-capital-staff) and the clothes beside it.
 - **Swap when:** the Court staff is at +3 or better. Before that your old one keeps up with it.
 - **Leave:** [Dusk Crown Ring](db:rings/ring-dusk-crown-ring). It costs 15% of your health.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-7 from=34-anor-londo-1 to=40-untended}
 - **Look for:** **Titanite Scales**. Every one belongs to the big sword: 7 for +3, 8 more for +4, then a slab for +5.
-- **Equip if found:** Moonlight Greatsword, [Prisoner's Chain](db:rings/ring-prisoners-chain).
+- **Equip if found:** Moonlight Greatsword, [Ashen Estus Ring](step:40-untended-ring) for more from each blue drink, [Prisoner's Chain](step:40-untended-trade).
 - **Swap when:** the big sword is at +3 and you have 16 Strength. The Broadsword moves to the second place and stays there.
 - **Keep:** the **Titanite Slab** from Siegward for this sword.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-8 from=41-castle-1 to=50-spells-1}
 - **Look for:** Titanite Scales in the castle's chests, slabs in the Archives.
-- **Equip if found:** [Scholar Ring](db:rings/ring-scholar-ring), [Ashen Estus Ring](db:rings/ring-ashen-estus-ring).
+- **Equip if found:** [Scholar Ring](step:43-archives-1-scholar).
 - **Swap when:** the sword reaches +5. From then on it is your main weapon wherever magic works.
 - **Leave:** the **Sage's Crystal Staff**. It eats scales and is weaker than yours.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-9 from=51-ariandel-1 to=62-gael}
 - **Look for:** Titanite Chunks and slabs for staff and Broadsword.
-- **Equip if found:** [Old Moonlight](db:spells/spell-old-moonlight) (:spoiler[Midir's] soul). Nothing here beats your sword.
+- **Equip if found:** [Old Moonlight](step:60-midir-trade) (:spoiler[Midir's] soul). Nothing here beats your sword.
 - **Swap when:** you own Old Moonlight. It goes in the fifth slot, from 30 Attunement.
 - **Keep:** [Great Soul Dregs](db:spells/spell-great-soul-dregs) (40 Intelligence), a dark bolt for :spoiler[the Dancer and the Nameless King] in the next journey.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-10 from=63-farm-knights to=69-before-ng}
-- **Look for:** the [Darkmoon Ring](db:rings/ring-darkmoon-ring). It replaces both rings that give one slot.
-- **Equip if found:** nothing else. For the farms wear the discovery set.
+- **Look for:** ten Proofs in Anor Londo, for one ring.
+- **Equip if found:** [Darkmoon Ring](step:64-farm-silver-offer). It replaces both rings that give one slot. For the farms wear the discovery set.
 - **Swap when:** the farms are done. Put your fighting rings back on.
 ::::
 
 ::::loot{#moonlight-sorcerer-loot-11 from=70-r2-start to=82-r2-archives}
 - **Look for:** the second soul of the :spoiler[mad king]. It becomes the spell you left out.
-- **Equip if found:** [Havel's Ring](db:rings/ring-havels-ring) if you want heavier clothes, [Life Ring+1](db:rings/ring-life-ring-plus-1).
+- **Equip if found:** [Havel's Ring](db:rings/ring-havels-ring) if you want heavier clothes, [Life Ring+1](step:72-r2-settlement-life).
 - **Swap when:** a better version of a ring you wear turns up.
 ::::
 
@@ -267,6 +267,406 @@ gear:
 - **Look for:** nothing new for this plan. The rings of these journeys are for the collection.
 - **Equip if found:** nothing beats what you carry.
 - **Swap when:** you farm souls. Wear the best **Covetous Silver Serpent Ring** you own in place of the Clutch ring.
+::::
+
+::::note{#moonlight-sorcerer-note-02-firelink-smith for=02-firelink-smith}
+Save the **Fire Gem**. The next part has a **Broadsword**, and the gem belongs in it, not in the Mail Breaker. Turn about half your flasks into **Ashen Estus**.
+::::
+
+::::note{#moonlight-sorcerer-note-04-high-wall-2-andre for=04-high-wall-2-andre}
+Hold your shards for a moment. They go into the **Broadsword**, right after this step, not into the staff.
+::::
+
+::::note{#moonlight-sorcerer-note-05-vordt-boss for=05-vordt-boss}
+Magic loses a quarter here, your sword more. Use **Heavy Soul Arrow**. The step's resin won't hold on a burning blade.
+
+:::plan
+Shoot after each big swing, and all through his ice breath from behind.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-08-settlement-3-demon for=08-settlement-3-demon}
+Your burning sword does little here. Use **arrows**: he has no defence against magic. Don't shoot while Siegward is in the line.
+::::
+
+::::note{#moonlight-sorcerer-note-09-greatwood-boss for=09-greatwood-boss}
+Put the staff second. The burning **Broadsword** does double damage on the sores.
+
+:::plan
+Cut the low sores and shoot the high ones.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-10-shrine-1-andre for=10-shrine-1-andre}
+Your **Broadsword** already has its fire, and that counts for the list. Keep the spare gems and spend only shards here.
+::::
+
+::::note{#moonlight-sorcerer-note-13-sage-boss for=13-sage-boss}
+Take the burning **Broadsword**, at **+3** if you can. Your spells lose 40% here, the sword nothing.
+::::
+
+::::note{#moonlight-sorcerer-note-16-deacons-boss for=16-deacons-boss}
+Sword again: they take off almost half of your magic. The burning **Broadsword** loses nothing.
+::::
+
+::::note{#moonlight-sorcerer-note-17-shrine-tower-spells for=17-shrine-tower-spells}
+None of these five helps you, and Magic Weapon won't hold on a burning blade. Pay for levels first.
+::::
+
+::::note{#moonlight-sorcerer-note-18-farron-1-shop for=18-farron-1-shop}
+Shards never run out now. Take the **Sorcerer's Staff** to **+3**, but no higher. A better one comes later.
+::::
+
+::::note{#moonlight-sorcerer-note-19-farron-2-demon for=19-farron-2-demon}
+Your spells do what the step wants from a bow. Use **arrows** and leave the burning sword: he barely feels fire.
+::::
+
+::::note{#moonlight-sorcerer-note-20-watchers-orbeck for=20-watchers-orbeck}
+He has both scrolls from you already. Buy the two spells and go on.
+::::
+
+::::note{#moonlight-sorcerer-note-20-watchers-boss for=20-watchers-boss}
+No lightning needed. **Great Heavy Soul Arrow** does nearly full damage.
+
+:::plan
+Shoot the main one while the red-eyed one fights him. Roll first when he slides, then cast.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-21-before-catacombs-spells for=21-before-catacombs-spells}
+**Great Heavy Soul Arrow** is yours already, so the list costs you **18,500**. Do buy Orbeck's **Soul Arrow** and **Heavy Soul Arrow**, though you know both.
+::::
+
+::::note{#moonlight-sorcerer-note-23-wolnir-boss for=23-wolnir-boss}
+Magic loses a quarter here, the sword a little more. Use **arrows**.
+
+:::plan
+Aim at a bracelet, never at his body.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-25-lake-1-demon for=25-lake-1-demon}
+**Arrows** again. Fire does little to him, magic all of it.
+::::
+
+::::note{#moonlight-sorcerer-note-25-lake-1-shards for=25-lake-1-shards}
+The **Broadsword** gets large shards until **+6**. Save the next **12** for a new staff.
+::::
+
+::::note{#moonlight-sorcerer-note-26-lake-2-staff for=26-lake-2-staff}
+Not for you: the **Izalith Staff** needs 10 Faith and you have 7. Take it for the collection.
+::::
+
+::::note{#moonlight-sorcerer-note-26-lake-2-boss for=26-lake-2-boss}
+Put the sword away and set only **arrows**. He takes off almost no magic. Bring extra **Ashen Estus**.
+
+:::plan
+Shoot after each slow swing. If he turns to your helper, shoot at once to get his eyes back.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-29-pontiff-boss for=29-pontiff-boss}
+No thrusts needed: he takes nearly full damage from your **arrows**.
+
+:::plan
+Shoot while your helper holds him. Kill the copy while it forms.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-30-dungeon-1-giant for=30-dungeon-1-giant}
+You need no bow. Use **arrows** from the doorway.
+::::
+
+::::note{#moonlight-sorcerer-note-31-dungeon-2-siegward for=31-dungeon-2-siegward}
+Don't spend this **Titanite Slab**. It is for the big sword you trade for in a few parts.
+::::
+
+::::note{#moonlight-sorcerer-note-33-yhorm-boss for=33-yhorm-boss}
+Put the staff away. The sword by his throne does the work and asks for no stats.
+::::
+
+::::note{#moonlight-sorcerer-note-36-aldrich-boss for=36-aldrich-boss}
+Leave the staff. He takes off 65% of magic and is weak to **fire**: use the burning **Broadsword** at **+7**.
+::::
+
+::::note{#moonlight-sorcerer-note-37-dancer-boss for=37-dancer-boss}
+You have no dark worth using. **Arrows** and the **Broadsword** both lose about a fifth, so use what the opening allows.
+::::
+
+::::note{#moonlight-sorcerer-note-39-garden-boss for=39-garden-boss}
+He takes off 40% of magic but only a fifth of fire. Use the burning **Broadsword**, at **+8** if you can.
+::::
+
+::::note{#moonlight-sorcerer-note-40-untended-boss for=40-untended-boss}
+First fight for the **Moonlight Greatsword**, even at **+3**. Arrows work as well.
+
+:::plan
+One cut after the overhead swing. Shoot when he lands from a leap.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-42-castle-2-boss for=42-castle-2-boss}
+**Moonlight Greatsword** and **arrows**. Magic loses only a quarter, less than a plain blade.
+::::
+
+::::note{#moonlight-sorcerer-note-43-archives-1-sage for=43-archives-1-sage}
+Like the first one of his kind, he shrugs off magic. Use the burning **Broadsword**.
+::::
+
+::::note{#moonlight-sorcerer-note-45-princes-boss for=45-princes-boss}
+Two weapons: magic for the elder brother, the burning **Broadsword** for the younger, who halves magic.
+
+:::plan
+In the second half, get behind them and cut the one on the back.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-47-peak-2-boss for=47-peak-2-boss}
+**Moonlight Greatsword** and **arrows** for both halves. The burning sword loses a third in the first.
+::::
+
+::::note{#moonlight-sorcerer-note-49-infusions-all for=49-infusions-all}
+**Fire** is done: your Broadsword had it. That leaves 14 kinds for the dagger.
+::::
+
+::::note{#moonlight-sorcerer-note-50-spells-1-orbeck for=50-spells-1-orbeck}
+You own four of these from earlier, so his shelf costs you about **65,500**. None of the rest is urgent for fighting: levels are worth as much.
+::::
+
+::::note{#moonlight-sorcerer-note-51-ariandel-1-ready for=51-ariandel-1-ready}
+No bundles needed. The burning **Broadsword** does it for wolves and tree women.
+::::
+
+::::note{#moonlight-sorcerer-note-52-ariandel-2-library for=52-ariandel-2-library}
+Fight him with the **sword**. He may silence you when you raise the staff.
+::::
+
+::::note{#moonlight-sorcerer-note-53-gravetender-boss for=53-gravetender-boss}
+You don't need fire here. The **Moonlight Greatsword** at **+5** does more than the burning Broadsword. Keep some Ashen Estus for arrows.
+::::
+
+::::note{#moonlight-sorcerer-note-54-friede-boss for=54-friede-boss}
+She takes off 39% of magic, so don't cast at her. Cut her with **either sword**.
+
+:::plan
+In part 2, shoot the giant: he takes full magic damage.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-57-demon-prince-boss for=57-demon-prince-boss}
+Leave the burning Broadsword behind. The **Moonlight Greatsword** slashes, which the first two are weak to, and **arrows** work too.
+::::
+
+::::note{#moonlight-sorcerer-note-60-midir-bridge for=60-midir-bridge}
+Take the **Moonlight Greatsword** and save your focus. Magic loses three quarters on this dragon.
+::::
+
+::::note{#moonlight-sorcerer-note-60-midir-boss for=60-midir-boss}
+Your worst fight. Arrows are wasted here. Set **Pestilent Mist** and keep some Ashen Estus for it. Everything else is the **Moonlight Greatsword**.
+
+:::plan
+Mist first, then step out of it and cut his head.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-61-halflight-boss for=61-halflight-boss}
+**Moonlight Greatsword** and **arrows**. He resists nothing much.
+
+:::plan
+Shoot the guardians at once.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-62-gael-boss for=62-gael-boss}
+He resists every element. The **Moonlight Greatsword** at **+5** still does the most.
+::::
+
+::::note{#moonlight-sorcerer-note-68-kiln-boss for=68-kiln-boss}
+**Moonlight Greatsword** and **arrows**. Leave the burning sword: fire loses a third.
+::::
+
+::::note{#moonlight-sorcerer-note-70-r2-start-boss for=70-r2-start-boss}
+**Moonlight Greatsword** and **arrows**. He takes off almost no magic.
+::::
+
+::::note{#moonlight-sorcerer-note-71-r2-high-wall-boss for=71-r2-high-wall-boss}
+Take [Great Soul Dregs](db:spells/spell-great-soul-dregs) into a slot: he is weak to dark. The big sword does the rest.
+::::
+
+::::note{#moonlight-sorcerer-note-72-r2-settlement-boss for=72-r2-settlement-boss}
+The burning **Broadsword**: fire still does double damage here.
+::::
+
+::::note{#moonlight-sorcerer-note-73-r2-road-boss for=73-r2-road-boss}
+The burning **Broadsword**, not magic.
+::::
+
+::::note{#moonlight-sorcerer-note-73-r2-road-trade for=73-r2-road-trade}
+Your list still lacks **White Dragon Breath**, so no achievement yet. It comes at the castle.
+::::
+
+::::note{#moonlight-sorcerer-note-74-r2-cathedral-boss for=74-r2-cathedral-boss}
+The burning **Broadsword**, not magic.
+::::
+
+::::note{#moonlight-sorcerer-note-75-r2-farron-demon for=75-r2-farron-demon}
+**Moonlight Greatsword** or **arrows**. No burning sword.
+::::
+
+::::note{#moonlight-sorcerer-note-75-r2-farron-boss for=75-r2-farron-boss}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-77-r2-catacombs-demon for=77-r2-catacombs-demon}
+**Moonlight Greatsword** or **arrows**. No burning sword.
+::::
+
+::::note{#moonlight-sorcerer-note-77-r2-catacombs-king for=77-r2-catacombs-king}
+**Arrows** in every slot, as last time. The big sword works too.
+::::
+
+::::note{#moonlight-sorcerer-note-77-r2-catacombs-boss for=77-r2-catacombs-boss}
+Magic loses a quarter here. The **Moonlight Greatsword** reaches the bracelets well enough.
+::::
+
+::::note{#moonlight-sorcerer-note-78-r2-irithyll-boss for=78-r2-irithyll-boss}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-80-r2-anor-londo-anri for=80-r2-anor-londo-anri}
+The burning **Broadsword**. This boss takes off most magic.
+::::
+
+::::note{#moonlight-sorcerer-note-80-r2-anor-londo-boss for=80-r2-anor-londo-boss}
+The burning **Broadsword**, not magic.
+::::
+
+::::note{#moonlight-sorcerer-note-81-r2-castle-dancer for=81-r2-castle-dancer}
+Dark is right: **Great Soul Dregs** from afar, the big sword up close.
+::::
+
+::::note{#moonlight-sorcerer-note-81-r2-castle-king for=81-r2-castle-king}
+The burning **Broadsword**, not magic. His soul becomes your missing sorcery.
+::::
+
+::::note{#moonlight-sorcerer-note-81-r2-castle-champion for=81-r2-castle-champion}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-81-r2-castle-armour for=81-r2-castle-armour}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-81-r2-castle-trade for=81-r2-castle-trade}
+Three trades for you, not four. You own the **Moonlight Greatsword**, and this soul went into **White Dragon Breath**.
+::::
+
+::::note{#moonlight-sorcerer-note-82-r2-archives-boss for=82-r2-archives-boss}
+Magic for the elder brother, the burning **Broadsword** for the younger.
+::::
+
+::::note{#moonlight-sorcerer-note-82-r2-archives-storm for=82-r2-archives-storm}
+**Moonlight Greatsword** for the first half. For the second, add **Great Soul Dregs**: dark is what the king takes worst.
+::::
+
+::::note{#moonlight-sorcerer-note-83-r2-ariandel-boss for=83-r2-ariandel-boss}
+Cut her with either sword. Shoot only her father.
+::::
+
+::::note{#moonlight-sorcerer-note-84-r2-dreg-boss for=84-r2-dreg-boss}
+**Moonlight Greatsword** and **arrows**. No burning sword.
+::::
+
+::::note{#moonlight-sorcerer-note-85-r2-ringed-dragon for=85-r2-ringed-dragon}
+**Pestilent Mist**, then the **Moonlight Greatsword**. No arrows.
+
+:::plan
+Aim only at the head.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-85-r2-ringed-spear for=85-r2-ringed-spear}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-85-r2-ringed-knight for=85-r2-ringed-knight}
+**Moonlight Greatsword**. He resists every element.
+::::
+
+::::note{#moonlight-sorcerer-note-90-r2-kiln-boss for=90-r2-kiln-boss}
+**Moonlight Greatsword** and **arrows**. No burning sword.
+::::
+
+::::note{#moonlight-sorcerer-note-91-r3-start-gundyr for=91-r3-start-gundyr}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-91-r3-start-vordt for=91-r3-start-vordt}
+**Great Soul Dregs**, then the big sword.
+::::
+
+::::note{#moonlight-sorcerer-note-92-r3-settlement-tree for=92-r3-settlement-tree}
+The burning **Broadsword**.
+::::
+
+::::note{#moonlight-sorcerer-note-92-r3-settlement-sage for=92-r3-settlement-sage}
+The burning **Broadsword**, not magic.
+::::
+
+::::note{#moonlight-sorcerer-note-93-r3-cathedral-deacons for=93-r3-cathedral-deacons}
+The burning **Broadsword**, not magic.
+::::
+
+::::note{#moonlight-sorcerer-note-93-r3-cathedral-watchers for=93-r3-cathedral-watchers}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-94-r3-lake-wolnir for=94-r3-lake-wolnir}
+**Moonlight Greatsword**. Magic loses only a quarter.
+
+:::plan
+Only the bracelets count.
+:::
+::::
+
+::::note{#moonlight-sorcerer-note-94-r3-lake-king for=94-r3-lake-king}
+**Arrows** or the big sword. No burning sword.
+::::
+
+::::note{#moonlight-sorcerer-note-95-r3-irithyll-pontiff for=95-r3-irithyll-pontiff}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-95-r3-irithyll-aldrich for=95-r3-irithyll-aldrich}
+The burning **Broadsword**, not magic.
+::::
+
+::::note{#moonlight-sorcerer-note-96-r3-castle-dancer for=96-r3-castle-dancer}
+**Great Soul Dregs** and the big sword.
+::::
+
+::::note{#moonlight-sorcerer-note-96-r3-castle-oceiros for=96-r3-castle-oceiros}
+The burning **Broadsword**. Magic loses 40%.
+::::
+
+::::note{#moonlight-sorcerer-note-96-r3-castle-champion for=96-r3-castle-champion}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-96-r3-castle-armour for=96-r3-castle-armour}
+**Moonlight Greatsword** and **arrows**.
+::::
+
+::::note{#moonlight-sorcerer-note-97-r3-peak-princes for=97-r3-peak-princes}
+Magic for the elder brother, the burning **Broadsword** for the younger.
+::::
+
+::::note{#moonlight-sorcerer-note-97-r3-peak-king for=97-r3-peak-king}
+**Moonlight Greatsword** first, **Great Soul Dregs** for the second half.
+::::
+
+::::note{#moonlight-sorcerer-note-100-r3-kiln-boss for=100-r3-kiln-boss}
+**Moonlight Greatsword** and **arrows**. No burning sword.
 ::::
 
 :::step{#moonlight-sorcerer-fire-sword kind=prep priority=required est=5m after=04-high-wall-2-andre before=04-high-wall-2-ring grants="A sword that hits hard without any damage stat"}

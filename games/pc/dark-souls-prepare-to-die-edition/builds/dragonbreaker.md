@@ -47,12 +47,12 @@ gear:
       - { stage: mid, item: "Grass Crest Shield. Leave it off with the greataxe if you're too heavy", via: "step:11-forest-hunt-basin", fallback: "Spider Shield" }
   - slot: Armour
     tiers:
-      - { stage: early, item: "Your Brigand set, then the Elite Knight set: 46 poise for 26.8 weight", via: "step:05-darkroot-garden-clearing", fallback: "Any set that keeps you under half your carry weight" }
-      - { stage: late, item: "Elite Knight set, or the Black Iron set: 79 poise for 40 weight", via: "step:13-anor-londo-1-hall", fallback: "Elite Knight set" }
+      - { stage: early, item: "Elite Knight set: 46 poise for 26.8 weight. Until then, your Brigand set", via: "step:05-darkroot-garden-clearing", fallback: "Any set that keeps you under half your carry weight" }
+      - { stage: late, item: "Black Iron set: 79 poise for 40 weight. Or stay with the Elite Knight set", via: "step:13-anor-londo-1-hall", fallback: "Elite Knight set" }
   - slot: Rings
     tiers:
       - { stage: early, item: "[Havel's Ring](db:rings/ring-100) and [Wolf Ring](db:rings/ring-146)", via: "step:06-lower-burg-havel", fallback: "Wolf Ring, with lighter armour" }
-      - { stage: late, item: "The same two. With the Black Iron set, [Ring of Favor and Protection](db:rings/ring-143) instead of the Wolf Ring", via: "step:16-ornstein-smough-lautrec", fallback: "Havel's Ring and Wolf Ring" }
+      - { stage: late, item: "[Havel's Ring](db:rings/ring-100) and [Wolf Ring](db:rings/ring-146). With the Black Iron set, [Ring of Favor and Protection](db:rings/ring-143) instead of the Wolf Ring", via: "step:16-ornstein-smough-lautrec", fallback: "Havel's Ring and Wolf Ring" }
 ---
 
 ::::play{#dragonbreaker-play}
@@ -83,32 +83,32 @@ gear:
 - **Watch out for:** fast bosses punish the second swing. Hit once, always.
 ::::
 
-::::bracket{#dragonbreaker-b-04-20 stage=early levels="4–20"}
+::::bracket{#dragonbreaker-b-04-20 stage=early levels="4–20" after=04-undead-parish}
 - **Attributes:** Strength **16** first, for the Zweihander in both hands. Dexterity **12**, for the sword and the bow. Then Vitality 18, Endurance 19.
 - **Gear check:** the Zweihander at +3 or better, a 100% shield, and less than half your carry weight.
 ::::
 
-::::bracket{#dragonbreaker-b-21-45 stage=early levels="21–45"}
+::::bracket{#dragonbreaker-b-21-45 stage=early levels="21–45" after=11-forest-hunt}
 - **Attributes:** Strength **34** first. Then Endurance 23 and Vitality 21.
 - **Gear check:** Havel's Ring, Wolf Ring and the Elite Knight set: 86 poise. The Zweihander at +5 or better.
 ::::
 
-::::bracket{#dragonbreaker-b-46-62 stage=mid levels="46–62"}
+::::bracket{#dragonbreaker-b-46-62 stage=mid levels="46–62" after=16-ornstein-smough}
 - **Attributes:** Endurance 31 and Vitality 30, a point in each by turns.
 - **Gear check:** the Dragon Tooth with every Dragon Scale you own in it, and the Zweihander at +10 in the bag.
 ::::
 
-::::bracket{#dragonbreaker-b-63-80 stage=late levels="63–80"}
+::::bracket{#dragonbreaker-b-63-80 stage=late levels="63–80" after=29-spell-shopping}
 - **Attributes:** Faith **25** first: the shared route needs it for one covenant, and it costs you 15 levels. Then Strength 37.
 - **Gear check:** the Dragon Tooth at +4, and still 76 poise under half your weight.
 ::::
 
-::::bracket{#dragonbreaker-b-81-95 stage=late levels="81–95"}
+::::bracket{#dragonbreaker-b-81-95 stage=late levels="81–95" after=41-ng1-swamp}
 - **Attributes:** Strength **40**, to hold the Dragon Tooth in one hand. Then Endurance 36, Vitality 37.
 - **Gear check:** the Zweihander at +15 after the smithing phases. The Black Iron set if you like it, though it slows your stamina a little.
 ::::
 
-::::bracket{#dragonbreaker-b-96-120 stage=late levels="96 and up"}
+::::bracket{#dragonbreaker-b-96-120 stage=late levels="96 and up" after=47-gwyn-2}
 - **Attributes:** Endurance 40, Vitality 42, Strength 43. Then Strength 50, for the greataxe in one hand, and Vitality 48.
 - **Gear check:** the Dragon Tooth at +5.
 ::::
@@ -153,6 +153,194 @@ gear:
 - **Look for:** the last Dragon Scales, if the Tooth isn't at +5. The swamp chest holds one again.
 - **Equip if found:** nothing new. Boss weapons go into your bag for the achievement.
 - **Swap when:** you'd like a change. With scales to spare, raise the greataxe.
+::::
+
+::::note{#dragonbreaker-note-zweihander for=02-firelink-graveyard}
+Not optional for you. The **Zweihander** is your weapon for the first third of the game.
+::::
+
+::::note{#dragonbreaker-note-taurus for=03-undead-burg-taurus}
+With 16 Strength, hold the **Zweihander** in both hands. Until then, use the Battle Axe. The resin works on both.
+::::
+
+::::note{#dragonbreaker-note-drake for=03-undead-burg-drake}
+Get the **Drake Sword** for the collection only. The Zweihander stays in your hands.
+::::
+
+::::note{#dragonbreaker-note-shards for=04-undead-parish-andre}
+Every shard goes into the **Zweihander**.
+::::
+
+::::note{#dragonbreaker-note-wolf-ring for=05-darkroot-garden-wolf}
+Put the ring on and keep it on. It lets you finish a swing when small hits land.
+::::
+
+::::note{#dragonbreaker-note-charcoal for=06-lower-burg-shortcut}
+The merchant in the tunnel sells **Charcoal Pine Resin** for 500. Buy three. It adds about half as much as Gold, so use it where lightning is no good.
+::::
+
+::::note{#dragonbreaker-note-gaping for=07-depths-gaping}
+The **Dragon King Greataxe** from the tail is your next weapon. It stays in the bag until you have 34 Strength.
+::::
+
+::::note{#dragonbreaker-note-large-shards for=07-depths-upgrade}
+The **Large Titanite Shards** go into the Zweihander.
+::::
+
+::::note{#dragonbreaker-note-scale-swamp for=09-blighttown-sweep}
+Keep the **Dragon Scale**. You need ten in all for the weapon you find in Anor Londo.
+::::
+
+::::note{#dragonbreaker-note-vermifuge for=10-quelaag-mist}
+Buy a second **Egg Vermifuge** (1,000) and keep it. Snuggly trades it for a Dragon Scale.
+::::
+
+::::note{#dragonbreaker-note-scale-nest for=10-quelaag-nest}
+Shooting the dead dragon is worth your time. You want its **Dragon Scale**.
+::::
+
+::::note{#dragonbreaker-note-scale-hydra for=11-forest-hunt-hydra}
+Keep the **Dragon Scale** it leaves.
+::::
+
+::::note{#dragonbreaker-note-sif for=11-forest-hunt-sif}
+Zweihander with **Charcoal Pine Resin**. Save the Gold.
+::::
+
+::::note{#dragonbreaker-note-golem for=12-sens-fortress-golem}
+Use the **Dragon King Greataxe**, with **Gold Pine Resin** if you have one left. The next ones for sale are far away.
+::::
+
+::::note{#dragonbreaker-note-scale-painting for=15-painted-world-upper}
+Fight the rotting dragon for its **Dragon Scale**. Save it for the Dragon Tooth.
+::::
+
+::::note{#dragonbreaker-note-priscilla for=15-painted-world-priscilla}
+**Dragon Tooth** with **Charcoal Pine Resin**. Fire is one of her weak sides.
+::::
+
+::::note{#dragonbreaker-note-pair for=16-ornstein-smough-boss}
+Take the **Zweihander +10**: the big one shrugs off hammers. Use **Charcoal Pine Resin**. Lightning does next to nothing to the thin one, and little to the big one once he's alone.
+::::
+
+::::note{#dragonbreaker-note-kings for=18-four-kings-boss}
+**Dragon Tooth** in both hands, **Black Iron set** on. Lightning is their weak side, so use a **Gold Pine Resin** if you have one.
+::::
+
+::::note{#dragonbreaker-note-chunks for=19-catacombs-divine}
+Plain **Titanite Chunks** go into the Zweihander. It becomes your +15 weapon.
+::::
+
+::::note{#dragonbreaker-note-nito for=21-nito-boss}
+Carry the **Divine Club** for the small skeletons. For him, the **Dragon Tooth** with **Charcoal Pine Resin**.
+::::
+
+::::note{#dragonbreaker-note-scale-lake for=22-ash-lake-hydra}
+Worth doing: its **2 Dragon Scales** go into the Dragon Tooth.
+::::
+
+::::note{#dragonbreaker-note-seath for=25-seath-boss}
+Bring the **Zweihander** for the tail, because it's lighter. Then either weapon with a resin: fire and lightning both work.
+::::
+
+::::note{#dragonbreaker-note-gwyndolin for=26-souvenirs-2-gwyndolin}
+Take the **Zweihander** with **Charcoal Pine Resin**. The lighter weapon suits all this running.
+::::
+
+::::note{#dragonbreaker-note-ceaseless for=27-demon-ruins-ceaseless}
+**Dragon Tooth**. No Charcoal Pine Resin: fire does nothing.
+::::
+
+::::note{#dragonbreaker-note-firesage for=27-demon-ruins-firesage}
+Put the Dragon Tooth away: hammers do less here. Use the **Zweihander**, with **Gold Pine Resin** if you have one.
+::::
+
+::::note{#dragonbreaker-note-centipede for=27-demon-ruins-centipede}
+**Dragon Tooth**, with Gold Pine Resin or none. Never Charcoal.
+::::
+
+::::note{#dragonbreaker-note-faith for=29-spell-shopping-sunlight}
+Put your levels into **Faith** before any more Strength. You need all of it here.
+::::
+
+::::note{#dragonbreaker-note-guardian for=30-royal-wood-guardian}
+**Dragon Tooth** with no resin. Elements do little to it.
+::::
+
+::::note{#dragonbreaker-note-gold-resin for=30-royal-wood-elizabeth}
+Buy her **6 Gold Pine Resin** (1,000 each). Don't spend them on the bosses down here, who all resist it. They're for the Asylum demon and the next playthrough.
+::::
+
+::::note{#dragonbreaker-note-artorias for=30-royal-wood-artorias}
+The **Dragon Tooth**, no resin: he takes more from hammers than from blades.
+
+:::plan
+One swing after the last slam, then roll. Take a second only while he gathers light.
+:::
+::::
+
+::::note{#dragonbreaker-note-manus for=32-manus-boss}
+**Dragon Tooth**, no resin. He resists every element.
+::::
+
+::::note{#dragonbreaker-note-kalameet for=33-kalameet-boss}
+**Dragon Tooth**: hammers do more to him than blades.
+::::
+
+::::note{#dragonbreaker-note-stray for=34-kiln-knights-stray}
+The big demon shrugs off hammers. Use the **Zweihander** with **Gold Pine Resin**.
+::::
+
+::::note{#dragonbreaker-note-black-shield for=34-kiln-knights-farm}
+Keep the **Black Knight Shield** when it drops. It blocks 95% of fire, which you want for the last boss.
+::::
+
+::::note{#dragonbreaker-note-gwyn for=38-gwyn-1-boss}
+**Zweihander +15** with **Charcoal Pine Resin**, and the **Black Knight Shield**. It's lighter than the Dragon Tooth, and he gives you little time.
+
+:::plan
+Don't parry. Block a chain, swing once, and step back.
+:::
+::::
+
+::::note{#dragonbreaker-note-ng1-taurus for=39-ng1-bells-taurus}
+**Dragon Tooth**. On the way, the chest in the locked house has **3 Gold Pine Resin** again. Your Master Key opens the door.
+::::
+
+::::note{#dragonbreaker-note-ng1-scale for=41-ng1-swamp-valley}
+Dragon Tooth not at +5 yet? The chest above the tunnel by this bonfire holds a **Dragon Scale** again.
+::::
+
+::::note{#dragonbreaker-note-ng1-quelaag for=41-ng1-swamp-quelaag}
+**Dragon Tooth** with **Gold Pine Resin**.
+::::
+
+::::note{#dragonbreaker-note-ng1-golem for=42-ng1-anor-londo-golem}
+This time you have the **Dragon Tooth**. Hammers are what hurts him most.
+::::
+
+::::note{#dragonbreaker-note-ng1-pair for=42-ng1-anor-londo-pair}
+**Zweihander +15** with **Gold Pine Resin** for the big one. Then the **Dragon Tooth** with **Charcoal** for the giant: lightning does nothing to him.
+::::
+
+::::note{#dragonbreaker-note-ng1-kings for=44-ng1-kings-seath-kings}
+**Dragon Tooth**, **Gold Pine Resin**, Black Iron set.
+::::
+
+::::note{#dragonbreaker-note-ng1-ceaseless for=45-ng1-izalith-ceaseless}
+**Dragon Tooth**. No Charcoal.
+::::
+
+::::note{#dragonbreaker-note-ng1-firesage for=45-ng1-izalith-firesage}
+**Zweihander** again, with **Gold Pine Resin**. Not the Dragon Tooth.
+::::
+
+::::note{#dragonbreaker-note-ng1-gwyn for=47-gwyn-2-boss}
+**Zweihander +15**, **Charcoal Pine Resin**, Black Knight Shield.
+::::
+
+::::note{#dragonbreaker-note-ng2-golem for=49-ng2-golem-boss}
+**Dragon Tooth** once more.
 ::::
 
 :::step{#dragonbreaker-load kind=prep priority=recommended est=8m after=06-lower-burg-havel before=07-depths learn="hb:04-weight-poise" grants="Swings that small hits can't stop, without a slow roll" ifSkipped="Wear lighter armour and don't trade blows"}

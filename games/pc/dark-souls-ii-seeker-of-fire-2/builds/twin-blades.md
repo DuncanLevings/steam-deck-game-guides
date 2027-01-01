@@ -53,7 +53,7 @@ gear:
     tiers:
       - { stage: early, item: "The Foot Soldier armour and shoes you start in (9.4 weight)", via: "You start in it", fallback: "Nothing else fits yet" }
       - { stage: mid, item: "**Faraam** body and boots (19.3 weight), once you have 12 Vitality", via: "step:01-betwixt-cave-2", fallback: "Your starting armour" }
-      - { stage: late, item: "The whole **Faraam** set (30.2 weight)", via: "step:01-betwixt-cave-2", fallback: "Body and boots only" }
+      - { stage: late, item: "The whole **Faraam** set (30.2 weight)", via: "You carry it since Things Betwixt", fallback: "Body and boots only" }
   - slot: Rings
     tiers:
       - { stage: early, item: "[Ring of Binding](db:rings/ring-ring-of-binding) and [Covetous Silver Serpent Ring](db:rings/ring-covetous-silver-serpent-ring)", via: "step:01-betwixt-coffin", fallback: "Any ring you find" }
@@ -99,71 +99,71 @@ gear:
 - **Later playthroughs:** your weapons now have lightning from the start. Take the hammer to :spoiler[Mytha, Ornstein, Freja and the Mirror Knight].
 ::::
 
-::::bracket{#twin-blades-b-05-15 stage=early levels="5–15"}
+::::bracket{#twin-blades-b-05-15 stage=early levels="5–15" after=03-forest-1}
 - **Attributes:** Strength **14** and Dexterity **18**, for two Uchigatanas.
 - **Gear check:** one Uchigatana at +1 or +2, load under 70%.
 ::::
 
-::::bracket{#twin-blades-b-16-28 stage=early levels="16–28"}
+::::bracket{#twin-blades-b-16-28 stage=early levels="16–28" after=04-forest-2}
 - **Attributes:** Vigor **14**, and Intelligence **8**. Every character needs that at the Wharf.
 - **Gear check:** two Uchigatanas in the stance, one of them +3.
 ::::
 
-::::bracket{#twin-blades-b-29-44 stage=early levels="29–44"}
+::::bracket{#twin-blades-b-29-44 stage=early levels="29–44" after=10-wharf}
 - **Attributes:** Vigor 20, Dexterity **24**, Endurance 12, Vitality 7.
 - **Gear check:** one Uchigatana +3. Save every other shard.
 ::::
 
-::::bracket{#twin-blades-b-45-55 stage=mid levels="45–55"}
+::::bracket{#twin-blades-b-45-55 stage=mid levels="45–55" after=20-earthen-peak}
 - **Attributes:** Vigor **25**, Endurance 16, Vitality 9.
 - **Gear check:** two Scimitars +3, then +6. Hammer +3.
 ::::
 
-::::bracket{#twin-blades-b-56-65 stage=mid levels="56–65"}
+::::bracket{#twin-blades-b-56-65 stage=mid levels="56–65" after=24-shaded-ruins}
 - **Attributes:** Vigor **30**, Endurance 20, Vitality 10.
 - **Gear check:** both Scimitars +6.
 ::::
 
-::::bracket{#twin-blades-b-66-87 stage=late levels="66–87"}
+::::bracket{#twin-blades-b-66-87 stage=late levels="66–87" after=35-amana-2}
 - **Attributes:** Vigor **35**, Dexterity 33, Endurance 24, Vitality 14.
 - **Gear check:** lightning on both Scimitars, both +7 or better. Hammer +4.
 ::::
 
-::::bracket{#twin-blades-b-88-106 stage=late levels="88–106"}
+::::bracket{#twin-blades-b-88-106 stage=late levels="88–106" after=42-castle-2}
 - **Attributes:** Dexterity **40**, Vigor 40, Endurance 27, Vitality 18.
 - **Gear check:** both Scimitars +9 or better, Chloranthy Ring and Ring of Blades+1.
 ::::
 
-::::bracket{#twin-blades-b-107-125 stage=late levels="107–125"}
+::::bracket{#twin-blades-b-107-125 stage=late levels="107–125" after=51-shulva-3}
 - **Attributes:** Endurance **32**, Vigor 44, Vitality 24, Strength 18.
 - **Gear check:** both Scimitars +10, hammer +5, Ring of Favor.
 - **Borrowed stats:** if you are level 125 there, change back to Vigor 44, Endurance 32, Vitality 24, Attunement 5, Strength 18, Dexterity 40, Adaptability 4, Intelligence 8, Faith 3.
 ::::
 
-::::bracket{#twin-blades-b-126-142 stage=late levels="126–142"}
+::::bracket{#twin-blades-b-126-142 stage=late levels="126–142" after=59-borrowed-stats-check}
 - **Attributes:** Faith **15** for a little more lightning, Strength 20 for the hammer in one hand, Vigor 47.
 - **Gear check:** the whole Faraam set at about half load.
 - **Borrowed stats:** at level 142, change back to Vigor 47, Endurance 32, Vitality 24, Attunement 5, Strength 20, Dexterity 40, Adaptability 4, Intelligence 8, Faith 15. In between, take the missing points from Faith first, then Vigor. During the trip, use the hammer in both hands: your starting stats are enough for it.
 ::::
 
-::::bracket{#twin-blades-b-143-167 stage=late levels="143–167"}
+::::bracket{#twin-blades-b-143-167 stage=late levels="143–167" after=67-before-ng}
 - **Attributes:** Adaptability **20**, only to drink faster. Endurance 36, Vigor 50, Vitality 26.
 - **Gear check:** all four late rings.
 ::::
 
-::::bracket{#twin-blades-b-168-187 stage=late levels="168–187"}
+::::bracket{#twin-blades-b-168-187 stage=late levels="168–187" after=77-r2-keep}
 - **Attributes:** Faith 25, Endurance 40, Vitality 30, Vigor 52.
 - **Gear check:** nothing new.
 ::::
 
-::::bracket{#twin-blades-b-188-208 stage=late levels="188 and up"}
+::::bracket{#twin-blades-b-188-208 stage=late levels="188 and up" after=84-r2-throne}
 - **Attributes:** Vigor 58, Dexterity 45, Vitality 35, Faith 30.
 - **Gear check:** nothing new. You are finished.
 ::::
 
 ::::loot{#twin-blades-loot-1 from=00-setup to=06-town-1}
 - **Look for:** Titanite Shards. Put **six** into one Uchigatana at most (+3).
-- **Equip if found:** the second **Uchigatana**, the Short Bow, the Ring of Binding and the silver serpent.
+- **Equip if found:** the second [Uchigatana](step:04-forest-2-locked-wing), the Short Bow, the Ring of Binding and the silver serpent.
 - **Swap when:** you have 14 Strength and 18 Dexterity. Then try the pair at once.
 ::::
 
@@ -175,13 +175,13 @@ gear:
 
 ::::loot{#twin-blades-loot-3 from=12-bastille-1 to=18-skeleton-lords}
 - **Look for:** Twinkling Titanite for the hammer, and **12 Large Titanite Shards** for the pair.
-- **Equip if found:** two **Scimitars**, the **Craftsman's Hammer**, [Ring of Blades](db:rings/ring-ring-of-blades), [Havel's Ring](db:rings/ring-havels-ring).
+- **Equip if found:** two **Scimitars**, the [Craftsman's Hammer](step:12-bastille-1-mcduff), [Ring of Blades](step:12-bastille-1-yard), [Havel's Ring](step:12-bastille-1-well).
 - **Swap when:** both Scimitars are +3. Then the Uchigatanas go into the bag.
 ::::
 
 ::::loot{#twin-blades-loot-4 from=19-harvest-valley to=23-shaded-woods}
 - **Look for:** Titanite Chunks. You need **12 Chunks and 2 Slabs** for the pair.
-- **Equip if found:** [Life Ring](db:rings/ring-life-ring).
+- **Equip if found:** [Life Ring](step:23-shaded-woods-life-ring).
 - **Swap when:** nothing. The **Melu Scimitar** is a single copy and needs a partner. Leave it.
 ::::
 
@@ -193,13 +193,13 @@ gear:
 
 ::::loot{#twin-blades-loot-6 from=34-amana-1 to=48-memories}
 - **Look for:** the last Chunks, and five more Twinkling Titanite for the hammer. Brume Tower has plenty.
-- **Equip if found:** [Chloranthy Ring](db:rings/ring-chloranthy-ring) at once, [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1), [Life Ring+1](db:rings/ring-life-ring-plus-1), [Ring of Favor](db:rings/ring-ring-of-favor).
+- **Equip if found:** [Chloranthy Ring](step:34-amana-1-first-hut) at once, [Ring of Blades+1](step:38-alonne-memory), [Life Ring+1](step:42-castle-2-giant), [Ring of Favor](step:48-memories-favor).
 - **Swap when:** the load reads under 70% with more Faraam pieces on. Half load is better still. The [Dexterity Ring](db:rings/ring-dexterity-ring) isn't worth a place.
 ::::
 
 ::::loot{#twin-blades-loot-7 from=49-shulva-1 to=67-before-ng}
 - **Look for:** nothing you must have.
-- **Equip if found:** [Chloranthy Ring+1](db:rings/ring-chloranthy-ring-plus-1). The [Stone Ring](db:rings/ring-stone-ring) helps light blades stagger enemies, if a knight won't flinch.
+- **Equip if found:** [Chloranthy Ring+1](step:55-eleum-2-snowball). The [Stone Ring](db:rings/ring-stone-ring) helps light blades stagger enemies, if a knight won't flinch.
 - **Swap when:** nothing. A pair of **Berserker Blades** would need 27 Strength and 30 Stones. Skip it.
 ::::
 
@@ -207,6 +207,314 @@ gear:
 - **Look for:** boss souls for the route, not gear.
 - **Equip if found:** nothing new.
 - **Swap when:** the boss card says it resists lightning: hammer.
+::::
+
+::::note{#twin-blades-note-start for=01-betwixt-character}
+Choose **Swordsman**, who starts with an Uchigatana, and the gift **Silvercat Ring**. The ring saves you 6,700 souls.
+::::
+
+::::note{#twin-blades-note-first-shards for=06-town-1-smith}
+Put at most **six shards** into **one** Uchigatana, for +3. Leave the other as it is: you replace both in the Lost Bastille.
+::::
+
+::::note{#twin-blades-note-hunter for=07-pursuer-boss}
+He can't bleed, so your blades lose their extra. Short of stamina? Tap **Y** and use the **+3 Uchigatana** in both hands: it is cheaper and nearly as strong.
+::::
+
+::::note{#twin-blades-note-spare-shards for=11-town-2-upgrade}
+Stop at **+3** on one blade and keep every other shard. The next pair takes **twelve**. Keep Large Titanite and Twinkling Titanite too.
+::::
+
+::::note{#twin-blades-note-chest-scimitar for=12-bastille-1-well}
+Only bought one **Scimitar** so far? The chest in this step holds another.
+::::
+
+::::note{#twin-blades-note-hall-demon for=13-bastille-2-demon}
+Take the blades, not the hammer. Slashes do a little more here and blunt hits a lot less.
+::::
+
+::::note{#twin-blades-note-belfry for=14-belfry-luna-gargoyles}
+Take the **Craftsman's Hammer** in both hands, at +3. Per swing it does over half as much again as the pair.
+::::
+
+::::note{#twin-blades-note-prisoner for=15-sinners-rise-boss}
+Your **Scimitars** do normal damage.
+
+:::plan
+One double swing in each pause, never two. It drains more stamina than a single hit, and you need a roll in reserve.
+:::
+::::
+
+::::note{#twin-blades-note-track for=17-purgatory-chariot}
+Use the **Scimitars**. The hammer's blunt hits are slightly weak here.
+::::
+
+::::note{#twin-blades-note-lords for=18-skeleton-lords-boss}
+**Craftsman's Hammer** in both hands for the whole fight.
+::::
+
+::::note{#twin-blades-note-mill-queen for=21-mytha-boss}
+Take the **hammer**. It is ahead of the blades here.
+::::
+
+::::note{#twin-blades-note-cathedral-knight for=22-cathedral-knight}
+Your **Scimitars** are still plain, and that is good: he shrugs off lightning. The hammer works just as well.
+::::
+
+::::note{#twin-blades-note-lizard-stone for=24-shaded-ruins-pots}
+You need this **Boltstone**: each Scimitar takes one. If the lizard gets away, rest and look again.
+::::
+
+::::note{#twin-blades-note-horse for=26-pharros-stallion}
+You have no fire or dark. The lightning **Scimitars** still do well enough.
+
+:::plan
+One double swing after a stamp instead of two or three hits.
+:::
+::::
+
+::::note{#twin-blades-note-slab for=27-tseldora-1-duel}
+Keep the **Titanite Slab**. You need **two**, one for each Scimitar.
+::::
+
+::::note{#twin-blades-note-keepers for=27-tseldora-1-keepers}
+Your lightning **Scimitars** are ideal for the two casters.
+::::
+
+::::note{#twin-blades-note-spider for=29-freja-boss}
+Take the **hammer** in both hands, on the heads only. She halves lightning.
+::::
+
+::::note{#twin-blades-note-robed-one for=30-grave-of-saints-apostle}
+Lightning **Scimitars**: the right damage for the robed figure.
+::::
+
+::::note{#twin-blades-note-gulch for=32-black-gulch-rotten}
+One of your best fights. Slashes and lightning are both weak points, so leave the hammer.
+::::
+
+::::note{#twin-blades-note-singer for=35-amana-2-demon}
+Lightning **Scimitars**. Lightning works well on the open face.
+::::
+
+::::note{#twin-blades-note-blue-demon for=36-iron-passage-demon}
+You have no dark, but lightning is next best: **Scimitars**, not the hammer.
+::::
+
+::::note{#twin-blades-note-hammer-stones for=37-brume-1-dance}
+These three **Twinkling Titanite** are for the **hammer**. It takes five to go from +4 to **+5**.
+::::
+
+::::note{#twin-blades-note-swordsman for=38-alonne-knight}
+Lightning **Scimitars**.
+
+:::plan
+He leaves short gaps. One double swing, never two.
+:::
+::::
+
+::::note{#twin-blades-note-prince for=39-iron-keep-1-prince}
+He resists lightning, so the pair and the **hammer** are close to equal. Take the one you time better.
+::::
+
+::::note{#twin-blades-note-lava-lord for=40-iron-keep-2-king}
+Both work: lightning from the **Scimitars**, or one blunt hit from the **hammer** on the resting hand.
+::::
+
+::::note{#twin-blades-note-riders for=41-castle-1-riders}
+**Scimitars** for the archer, who is weak to lightning. **Hammer** for the one with the halberd.
+::::
+
+::::note{#twin-blades-note-no-chunks for=41-castle-1-trade}
+Don't buy **Titanite Chunks** yet. The pair needs twelve in all, and the route gives you up to fourteen.
+::::
+
+::::note{#twin-blades-note-second-slab for=42-castle-2-moonlight}
+This is the second **Titanite Slab** for your pair.
+::::
+
+::::note{#twin-blades-note-mirror for=42-castle-2-mirror}
+Take the **hammer**. He nearly ignores lightning.
+::::
+
+::::note{#twin-blades-note-crypt-knight for=43-crypt-knight}
+Take the **hammer**. He halves lightning, and blunt hits do a little more.
+::::
+
+::::note{#twin-blades-note-drake for=45-aldias-keep-boss}
+Lightning **Scimitars**.
+
+:::plan
+One double swing at the foot, then out. Half your stamina must be left when it takes off.
+:::
+::::
+
+::::note{#twin-blades-note-three-guards for=50-shulva-2-sentinels}
+Take the **hammer**: it is ahead of the pair here. The Scimitars still work, because lightning is good too.
+::::
+
+::::note{#twin-blades-note-sunken-queen for=51-shulva-3-elana}
+You have no magic. The lightning **Scimitars** do normal damage.
+::::
+
+::::note{#twin-blades-note-sleeping-dragon for=51-shulva-3-sinh}
+Lightning **Scimitars**. A double swing wears down both, so keep the **hammer** as your second weapon and carry **Repair Powder**.
+::::
+
+::::note{#twin-blades-note-ash-knight for=53-fume-2-boss}
+He halves lightning, so the pair and the **hammer** are close to equal. Take the one you time better, one swing at a time.
+::::
+
+::::note{#twin-blades-note-beast for=54-eleum-1-aava}
+Lightning **Scimitars**, not the hammer.
+::::
+
+::::note{#twin-blades-note-burnt-king for=56-eleum-3-king}
+Your **Scimitars** bring the lightning already. You need no resin.
+::::
+
+::::note{#twin-blades-note-snow-pair for=57-frigid-boss}
+Don't look for a fire weapon. The lightning **Scimitars** do normal damage to both.
+::::
+
+::::note{#twin-blades-note-chasm for=58-dark-chasm-boss}
+Lightning **Scimitars**: this is its weak point.
+::::
+
+::::note{#twin-blades-note-borrow for=59-borrowed-stats-first}
+The Scimitars don't pair for now. Use the **hammer** in both hands: your starting Strength and Dexterity are enough for it.
+::::
+
+::::note{#twin-blades-note-change-back for=59-borrowed-stats-second}
+At level 142: Vigor **47**, Endurance **32**, Vitality **24**, Attunement 5, Strength **20**, Dexterity **40**, Adaptability 4, Intelligence 8, Faith **15**. Lower than that? Take the points off Faith first, then Vigor.
+::::
+
+::::note{#twin-blades-note-prisoner-again for=61-old-souls-1-first}
+Lightning **Scimitars**, one double swing for each opening.
+::::
+
+::::note{#twin-blades-note-lava-again for=62-old-souls-2-first}
+Pair or **hammer**, as before. They are nearly equal here.
+::::
+
+::::note{#twin-blades-note-chasm-again for=63-old-souls-3-darklurker}
+Lightning **Scimitars** again.
+::::
+
+::::note{#twin-blades-note-spider-again for=63-old-souls-3-freja}
+**Hammer** again, on the heads.
+::::
+
+::::note{#twin-blades-note-old-king for=64-dragon-and-king-vendrick}
+Lightning **Scimitars**.
+
+:::plan
+A double swing counts as your one hit. Then keep walking.
+:::
+::::
+
+::::note{#twin-blades-note-old-dragon for=64-dragon-and-king-dragon}
+Lightning **Scimitars**. They are ahead of the hammer here.
+::::
+
+::::note{#twin-blades-note-burning-one for=66-throne-smelter}
+Both work. The **Scimitars** are a little ahead, but use one double swing at a time so you can run from the blast.
+::::
+
+::::note{#twin-blades-note-throne-queen for=66-throne-nashandra}
+Lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-last-one for=66-throne-aldia}
+**Scimitars**: slashes and lightning are the two best answers. Keep the hammer away.
+::::
+
+::::note{#twin-blades-note-r2-hunter for=68-r2-start-pursuer}
+Your **Scimitars** have the lightning he is weak to.
+::::
+
+::::note{#twin-blades-note-r2-captain for=69-r2-wharf-sentry}
+Lightning **Scimitars**, no resin needed. The same goes for the second win.
+::::
+
+::::note{#twin-blades-note-r2-hall-demon for=70-r2-bastille-demon}
+**Scimitars**, not the hammer.
+::::
+
+::::note{#twin-blades-note-r2-track for=71-r2-copse-chariot}
+Lightning **Scimitars** for the horse.
+::::
+
+::::note{#twin-blades-note-r2-lords for=71-r2-copse-lords}
+**Hammer** in both hands.
+::::
+
+::::note{#twin-blades-note-r2-mill-queen for=72-r2-peak-mytha}
+**Hammer**. She halves the lightning your blades now have.
+::::
+
+::::note{#twin-blades-note-r2-keepers for=73-r2-tseldora-keepers}
+Lightning **Scimitars** on the casters.
+::::
+
+::::note{#twin-blades-note-r2-spider for=73-r2-tseldora-freja}
+**Hammer**, on the heads.
+::::
+
+::::note{#twin-blades-note-r2-gulch for=74-r2-gutter-rotten}
+Lightning **Scimitars** for both wins.
+::::
+
+::::note{#twin-blades-note-r2-blue-demon for=75-r2-passage-demon}
+Lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-ash-knight for=76-r2-fume-knight}
+Pair or **hammer**, whichever you time better.
+::::
+
+::::note{#twin-blades-note-r2-prince for=77-r2-keep-prince}
+Pair or **hammer**. He resists lightning.
+::::
+
+::::note{#twin-blades-note-r2-riders for=78-r2-castle-riders}
+**Scimitars** for the archer, **hammer** for the other.
+::::
+
+::::note{#twin-blades-note-r2-mirror for=78-r2-castle-mirror}
+**Hammer**. Your lightning is wasted here.
+::::
+
+::::note{#twin-blades-note-r2-crypt-knight for=79-r2-crypt-velstadt}
+**Hammer**.
+::::
+
+::::note{#twin-blades-note-r2-old-king for=79-r2-crypt-vendrick}
+Lightning **Scimitars**, one double swing at a time.
+::::
+
+::::note{#twin-blades-note-r2-drake for=80-r2-aldia-drake}
+Lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-guards for=81-r2-shulva-first}
+**Hammer** first, for both fights with them.
+::::
+
+::::note{#twin-blades-note-r2-beast for=82-r2-eleum-1-aava}
+Lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-burnt-king for=83-r2-eleum-2-king}
+Lightning **Scimitars**, no resin needed.
+::::
+
+::::note{#twin-blades-note-r2-throne-queen for=84-r2-throne-nashandra}
+Lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-last-one for=84-r2-throne-aldia}
+**Scimitars**, never the hammer.
 ::::
 
 :::step{#twin-blades-katanas kind=prep priority=recommended est=5m after=04-forest-2-locked-wing before=05-forest-3 at="Majula" learn="hb:02-combat#two-weapons-at-once" grants="The two-weapon stance from the first area" ifSkipped="You fight with one Uchigatana in both hands, which is nearly as strong"}
@@ -225,7 +533,7 @@ Done when: **LB** swings both, or you've decided to use one for now.
 :::step{#twin-blades-scimitars kind=prep priority=required est=8m after=12-bastille-1-mcduff before=12-bastille-1-yard at="McDuff's Workshop" learn="hb:05-upgrades#materials" grants="Your pair for the rest of the game"}
 ### Buy and raise two Scimitars
 1. Raise **Dexterity to 24**. Your 14 Strength is more than enough.
-2. Buy **two Scimitars** from McDuff, **1,200 souls** each. A metal chest close to the workshop holds one as well. Found it? Buy only one.
+2. Buy **two Scimitars** from McDuff, **1,200 souls** each. Short of souls? Buy only one: [a chest a little further on](step:12-bastille-1-well) holds another.
 3. Bring both to **+3**: 12 Titanite Shards. The route has left you about ten, and McDuff sells ten more. It costs about 1,800 souls of work for each blade.
 4. Put one in each hand and hold **Y**.
 

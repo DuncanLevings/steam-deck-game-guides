@@ -73,17 +73,17 @@ gear:
 - **Bosses:** use Hot Shot, then hold down the Typewriter's trigger. It gets more accurate the longer you fire. Later, [Song of Swords](db:mods/mod-song-of-swords) can replace Hot Shot for more damage.
 ::::
 
-::::bracket{#bullet-hose-b-1 stage=early levels="First 20 trait points"}
+::::bracket{#bullet-hose-b-1 stage=early levels="First 20 trait points" after=04-earth-boss}
 - **Traits:** [Vigor](db:traits/trait-vigor) to 10, then [Endurance](db:traits/trait-endurance) to 5, then the rest of Vigor.
 - **Gear check:** the Submachine Gun, Mender's Aura and Hot Shot.
 ::::
 
-::::bracket{#bullet-hose-b-2 stage=early levels="20 to 50 trait points"}
+::::bracket{#bullet-hose-b-2 stage=early levels="20 to 50 trait points" after=12-ward-17}
 - **Traits:** [Quick Hands](db:traits/trait-quick-hands) from Earth's world boss to 20. Then [Spirit](db:traits/trait-spirit), to use mods more often.
 - **Gear check:** the Bandit set, or Scrapper armour upgraded as far as your iron allows.
 ::::
 
-::::bracket{#bullet-hose-b-3 stage=full levels="50 trait points and up"}
+::::bracket{#bullet-hose-b-3 stage=full levels="50 trait points and up" after=44-full-upgrades}
 - **Traits:** [Handling](db:traits/trait-handling) and [Trigger Happy](db:traits/trait-trigger-happy) as soon as you unlock them. Then [Executioner](db:traits/trait-executioner) and [Kingslayer](db:traits/trait-kingslayer).
 - **Gear check:** Typewriter and Submachine Gun as high as your materials allow. A gun at +20 is what unlocks Trigger Happy.
 :::variant{when="mod:trait-cap-60"}
@@ -105,8 +105,268 @@ gear:
 
 ::::loot{#bullet-hose-loot-3 from=14-rural to=50-strongest}
 - **Look for:** missing pieces while you roll Earth.
-- **Equip if found:** [Heart of Darkness](db:trinkets/trk-heart-of-darkness) from the Fetid Pools, and [Song of Swords](db:mods/mod-song-of-swords) once you have the Warden's material.
+- **Equip if found:** [Heart of Darkness](step:32-corsus-dungeons-fetid-pools) from the Fetid Pools, and [Song of Swords](step:35-yaesha-dungeons-warden) once you have the Warden's material.
 - **Swap when:** a boss punishes standing in the open. Change to another loadout for that fight.
+::::
+
+::::note{#bullet-hose-note-earth-1-go-back-locked-room for=02-earth-1-go-back-locked-room}
+From here your iron goes into the **Submachine Gun**, not the Coach Gun. You keep this gun for good. Move [Mender's Aura](db:mods/mod-menders-aura) onto it.
+::::
+
+::::note{#bullet-hose-note-earth-2-upgrade-gear-before-world for=03-earth-2-upgrade-gear-before-world}
+The gun to take to **+5** is the **Submachine Gun**. With your next 750 scrap, buy [Hot Shot](db:mods/mod-hot-shot) from McCabe for your long gun.
+::::
+
+::::note{#bullet-hose-note-earth-boss-beat-ent-singe for=04-earth-boss-beat-ent-singe}
+**The Choking Hollow:** use [Hot Shot](db:mods/mod-hot-shot) if you own it. This boss burns well. **The Ash Yard:** leave it off. That one resists fire.
+
+The Submachine Gun gets weaker past 13 m. If you can't stay that close, buy the [Hunting Rifle](db:weapons/wpn-hunting-rifle) from Rigs for 600 scrap.
+::::
+
+::::note{#bullet-hose-note-earth-boss-craft-first-boss-weapon for=04-earth-boss-craft-first-boss-weapon}
+None of these is for you. A boss gun has its own fixed mod, so it can't hold [Hot Shot](db:mods/mod-hot-shot) or [Mender's Aura](db:mods/mod-menders-aura). Make it when you have Lumenite to spare, and don't spend any raising it.
+::::
+
+::::note{#bullet-hose-note-rhom-1-clear-first-dungeon for=05-rhom-1-clear-first-dungeon}
+**The Iron Rift:** fast guns are the wrong tool. Bring the Coach Gun or the [Hunting Rifle](db:weapons/wpn-hunting-rifle), with [Hot Shot](db:mods/mod-hot-shot) so the boss burns between shots.
+
+**Shackled Canyon:** leave Hot Shot off. The boss resists fire.
+::::
+
+::::note{#bullet-hose-note-undying-king-restock-before-swamp for=07-undying-king-restock-before-swamp}
+Your main gun is the **Chicago Typewriter** if you have it, otherwise the **Submachine Gun**. Raise that one first, then the other. Neither needs any Lumenite.
+::::
+
+::::note{#bullet-hose-note-corsus-1-beat-unclean for=08-corsus-1-beat-unclean}
+The crossbow isn't for you: its mod is fixed. Make it for the list, then leave it in your bag and spend no Lumenite raising it.
+::::
+
+::::note{#bullet-hose-note-corsus-2-beat-ixillis-killing-before for=09-corsus-2-beat-ixillis-killing-before}
+Use [Hot Shot](db:mods/mod-hot-shot). Both of them take extra damage from fire. Keep the **Submachine Gun** loaded for the wisps.
+::::
+
+::::note{#bullet-hose-note-corsus-2-kill-undying-king for=09-corsus-2-kill-undying-king}
+He takes extra damage from fire.
+
+:::plan
+Save Hot Shot and a full magazine for when he gets up again.
+:::
+::::
+
+::::note{#bullet-hose-note-ward-17-beat-dreamer-nightmare for=12-ward-17-beat-dreamer-nightmare}
+**Submachine Gun** for the crowds, your long gun for him.
+
+:::plan
+In the second phase, keep Hot Shot for the moment the chest opens.
+:::
+::::
+
+::::note{#bullet-hose-note-restock-buy-mccabe-mods for=13-restock-buy-mccabe-mods}
+If you bought Hot Shot on Earth, only Hunter's Mark is left to pay for. It's for the list. Your two mods stay where they are.
+::::
+
+::::note{#bullet-hose-note-restock-set-gear-next-campaign for=13-restock-set-gear-next-campaign}
+Raise the **Chicago Typewriter** and the **Submachine Gun** first, then the Bandit set, or Scrapper if that's what you wear.
+::::
+
+::::note{#bullet-hose-note-rural-survive-barn-siege-rolled for=14-rural-survive-barn-siege-rolled}
+Take the **Chicago Typewriter** if you own it: 80 rounds in a magazine, and the Bandit set hands some back.
+::::
+
+::::note{#bullet-hose-note-ward-prime-1-open-storage-room for=15-ward-prime-1-open-storage-room}
+The Machine Pistol is already +10. If your Submachine Gun is far below that, use this one with [Mender's Aura](db:mods/mod-menders-aura) until yours catches up.
+::::
+
+::::note{#bullet-hose-note-reisum-1-beat-brudvaak-vargr-brudvaak for=16-reisum-1-beat-brudvaak-vargr-brudvaak}
+The rider resists fire, so [Hot Shot](db:mods/mod-hot-shot) does little for this kill. Save it for the wolf once he's dead.
+::::
+
+::::note{#bullet-hose-note-reisum-2-hold-guardian-sanctum for=17-reisum-2-hold-guardian-sanctum}
+Use the **Submachine Gun**, not the Typewriter. The Typewriter needs a moment to steady, and one bullet is enough for each wisp.
+::::
+
+::::note{#bullet-hose-note-harsgaard-beat-harsgaard for=18-harsgaard-beat-harsgaard}
+He takes extra damage from fire. Use [Hot Shot](db:mods/mod-hot-shot) every time it's ready.
+::::
+
+::::note{#bullet-hose-note-second-corsus-beat-ixillis-both-once for=22-second-corsus-beat-ixillis-both-once}
+The **Chicago Typewriter** is your burst: 80 rounds without a reload.
+
+:::plan
+Bring both down with the Submachine Gun. Reload the Typewriter, switch on Hot Shot, and only then finish them.
+:::
+::::
+
+::::note{#bullet-hose-note-earth-bosses-ent-legs-whole for=24-earth-bosses-ent-legs-whole}
+It takes extra damage from fire, so use [Hot Shot](db:mods/mod-hot-shot) if you own it. Fire short bursts: a spray that drops below the waist can break a leg.
+::::
+
+::::note{#bullet-hose-note-earth-bosses-ent-legs-destroyed for=24-earth-bosses-ent-legs-destroyed}
+Use [Hot Shot](db:mods/mod-hot-shot), then hold the **Chicago Typewriter** on one leg. It steadies the longer you fire.
+::::
+
+::::note{#bullet-hose-note-earth-bosses-singe-tail-whole for=24-earth-bosses-singe-tail-whole}
+Leave [Hot Shot](db:mods/mod-hot-shot) off: he resists fire. Once you've made [Song of Swords](db:mods/mod-song-of-swords), use that instead. Keep your bursts short, so no stray bullets hit the tail.
+::::
+
+::::note{#bullet-hose-note-earth-bosses-singe-tail-cut for=24-earth-bosses-singe-tail-cut}
+No [Hot Shot](db:mods/mod-hot-shot) here either. Hold the **Chicago Typewriter** on the tail: it steadies the longer you fire.
+::::
+
+::::note{#bullet-hose-note-earth-dungeons-shroud for=25-earth-dungeons-shroud}
+He takes extra damage from fire. Bring [Hot Shot](db:mods/mod-hot-shot) if you own it.
+
+:::plan
+Switch it on as he shrieks. You get about three seconds of clear shots at his head.
+:::
+::::
+
+::::note{#bullet-hose-note-earth-dungeons-gorefist for=25-earth-dungeons-gorefist}
+He takes extra damage from fire. Bring [Hot Shot](db:mods/mod-hot-shot) if you own it, and use the **Submachine Gun** on the Rot Warts.
+::::
+
+::::note{#bullet-hose-note-earth-dungeons-mangler for=25-earth-dungeons-mangler}
+He takes extra damage from fire: bring [Hot Shot](db:mods/mod-hot-shot).
+
+:::plan
+Switch it on when he hits a wall. Seven seconds is most of a Typewriter magazine.
+:::
+::::
+
+::::note{#bullet-hose-note-earth-dungeons-brabus for=25-earth-dungeons-brabus}
+Your Bandit set comes from him, but only if you [trade him the watch](step:27-earth-sites-trade-watch-brabus) first. No set yet? Don't fight him in this roll.
+
+When you do fight, leave [Hot Shot](db:mods/mod-hot-shot) off. He resists fire.
+::::
+
+::::note{#bullet-hose-note-earth-dungeons-splitter-riphide for=25-earth-dungeons-splitter-riphide}
+He takes extra damage from fire: bring [Hot Shot](db:mods/mod-hot-shot). Your guns hit one copy at a time, but they share one health bar, so keep firing at the nearest.
+::::
+
+::::note{#bullet-hose-note-earth-small-tale-lizzes for=26-earth-small-tale-lizzes}
+Fire short bursts here. A spray that catches a Liz hurts her.
+
+Afterwards, move [Hot Shot](db:mods/mod-hot-shot) to the **Chicago Typewriter**. It takes plain iron and goes to +20.
+::::
+
+::::note{#bullet-hose-note-rhom-bosses-claviger-absorbing-nobody for=28-rhom-bosses-claviger-absorbing-nobody}
+Keep the **Submachine Gun** for the warriors and the **Chicago Typewriter** for him. Reload the Submachine Gun every time the platform is clear.
+::::
+
+::::note{#bullet-hose-note-rhom-dungeons-raze for=29-rhom-dungeons-raze}
+Leave [Hot Shot](db:mods/mod-hot-shot) off. He resists fire. Once you've made [Song of Swords](db:mods/mod-song-of-swords), use that.
+::::
+
+::::note{#bullet-hose-note-rhom-dungeons-scourge for=29-rhom-dungeons-scourge}
+Leave the fast guns behind: every hit can send out bees. Bring the Coach Gun or the [Hunting Rifle](db:weapons/wpn-hunting-rifle) with [Hot Shot](db:mods/mod-hot-shot). He takes extra damage from fire and keeps burning between your shots.
+::::
+
+::::note{#bullet-hose-note-rhom-dungeons-lost-gantry for=29-rhom-dungeons-lost-gantry}
+This is what the **Chicago Typewriter** is for: 80 rounds before you reload. Use [Hot Shot](db:mods/mod-hot-shot) when they fill the corridor.
+::::
+
+::::note{#bullet-hose-note-corsus-bosses-unclean-pot for=31-corsus-bosses-unclean-pot}
+No helpers means no ammo to pick up. Wear the [Stockpile Circlet](db:trinkets/trk-stockpile-circlet) if you own it, and fire only when you can see his back.
+::::
+
+::::note{#bullet-hose-note-corsus-bosses-iskal-queen for=31-corsus-bosses-iskal-queen}
+Use [Hot Shot](db:mods/mod-hot-shot) on her: fire works. Keep the **Submachine Gun** for the glowing bugs.
+::::
+
+::::note{#bullet-hose-note-corsus-bosses-iskal-queen-stalactite for=31-corsus-bosses-iskal-queen-stalactite}
+Take the [Hunting Rifle](db:weapons/wpn-hunting-rifle) in place of the Typewriter. It's your precise gun for the ceiling. The **Submachine Gun** does for her head.
+::::
+
+::::note{#bullet-hose-note-corsus-dungeons-canker for=32-corsus-dungeons-canker}
+Fill [Hot Shot](db:mods/mod-hot-shot) before you go in. That and a full Typewriter magazine are your quick start.
+::::
+
+::::note{#bullet-hose-note-corsus-dungeons-dream-eater for=32-corsus-dungeons-dream-eater}
+Bring [Hot Shot](db:mods/mod-hot-shot). It takes extra damage from fire, and burning is your damage over time here.
+
+:::plan
+Switch it on just before two thirds and one third health. The real one is the one still burning.
+:::
+::::
+
+::::note{#bullet-hose-note-corsus-dungeons-barbed-terror for=32-corsus-dungeons-barbed-terror}
+It takes extra damage from fire: bring [Hot Shot](db:mods/mod-hot-shot). Nothing here drops ammo, so wear the [Stockpile Circlet](db:trinkets/trk-stockpile-circlet) if you own it.
+::::
+
+::::note{#bullet-hose-note-yaesha-bosses-ravager-fought for=34-yaesha-bosses-ravager-fought}
+Bring [Hot Shot](db:mods/mod-hot-shot) for the burning.
+
+:::plan
+Switch it on just before the wolf leaps out. It burns while you reload.
+:::
+::::
+
+::::note{#bullet-hose-note-yaesha-bosses-ravager-sung-sleep for=34-yaesha-bosses-ravager-sung-sleep}
+Take the [Hunting Rifle](db:weapons/wpn-hunting-rifle) for the bells. Your automatic guns scatter, and one miss spoils the song.
+::::
+
+::::note{#bullet-hose-note-yaesha-bosses-totem-father-totem-red for=34-yaesha-bosses-totem-father-totem-red}
+Take the [Hunting Rifle](db:weapons/wpn-hunting-rifle) in place of the Typewriter. Your own guns get weaker past 13 to 15 m, and he keeps his distance.
+::::
+
+::::note{#bullet-hose-note-yaesha-dungeons-warden for=35-yaesha-dungeons-warden}
+Make the mod from this one. [Song of Swords](db:mods/mod-song-of-swords) raises all your damage, so it's better than Hot Shot against bosses that resist fire.
+::::
+
+::::note{#bullet-hose-note-yaesha-dungeons-onslaught for=35-yaesha-dungeons-onslaught}
+He fights at your range and takes extra damage from fire. Use [Hot Shot](db:mods/mod-hot-shot).
+
+:::plan
+Switch it on for the last quarter.
+:::
+::::
+
+::::note{#bullet-hose-note-yaesha-dungeons-scald-sear for=35-yaesha-dungeons-scald-sear}
+Take [Hot Shot](db:mods/mod-hot-shot) off: both resist fire strongly. Use [Song of Swords](db:mods/mod-song-of-swords) if you've made it.
+::::
+
+::::note{#bullet-hose-note-yaesha-sites-open-guardian-shrine for=36-yaesha-sites-open-guardian-shrine}
+This boss takes a lot of extra damage from fire, more than almost any other. Have [Hot Shot](db:mods/mod-hot-shot) ready for both halves of the fight.
+::::
+
+::::note{#bullet-hose-note-reisum-dungeons-brudvaak-vargr-vargr-first for=37-reisum-dungeons-brudvaak-vargr-vargr-first}
+Use [Hot Shot](db:mods/mod-hot-shot) on the wolf only. The rider resists fire.
+::::
+
+::::note{#bullet-hose-note-reisum-dungeons-tian for=37-reisum-dungeons-tian}
+He takes extra damage from fire. Use [Hot Shot](db:mods/mod-hot-shot).
+::::
+
+::::note{#bullet-hose-note-reisum-dungeons-obryk for=37-reisum-dungeons-obryk}
+Use [Hot Shot](db:mods/mod-hot-shot), and spend the first magazine on the helmet.
+::::
+
+::::note{#bullet-hose-note-reisum-dungeons-ikro for=37-reisum-dungeons-ikro}
+Use the **Submachine Gun** on his helpers and keep [Hot Shot](db:mods/mod-hot-shot) for him.
+::::
+
+::::note{#bullet-hose-note-reisum-dungeons-erfor for=37-reisum-dungeons-erfor}
+Use [Hot Shot](db:mods/mod-hot-shot) on his legs, and the **Submachine Gun** on the moles.
+::::
+
+::::note{#bullet-hose-note-combat-traits-own-ten-firearms-use for=43-combat-traits-own-ten-firearms-use}
+[Handling](db:traits/trait-handling) is one of your traits. Put points in it as soon as you own the tenth gun.
+::::
+
+::::note{#bullet-hose-note-combat-traits-beat-boss-without-being for=43-combat-traits-beat-boss-without-being}
+Pick the Ent, not Singe. It takes extra damage from fire, so [Hot Shot](db:mods/mod-hot-shot) helps, and the Bandit set is light.
+::::
+
+::::note{#bullet-hose-note-full-upgrades-gun-20 for=44-full-upgrades-gun-20}
+Make it the **Chicago Typewriter** or the **Submachine Gun**, not a gun you never fire. Then raise [Trigger Happy](db:traits/trait-trigger-happy) before any other trait.
+::::
+
+::::note{#bullet-hose-note-hunt-earth-earth-rings-amulets for=45-hunt-earth-earth-rings-amulets}
+Three of these are yours: [Gunslinger's Charm](db:trinkets/trk-gunslingers-charm), [Gunslinger's Ring](db:trinkets/trk-gunslingers-ring) and [Stockpile Circlet](db:trinkets/trk-stockpile-circlet). Stop once you own them.
+::::
+
+::::note{#bullet-hose-note-hunt-yaesha-yaesha-rings-amulets for=48-hunt-yaesha-yaesha-rings-amulets}
+Look for the [Stone of Balance](db:trinkets/trk-stone-of-balance): 12% more damage, in place of the Stockpile Circlet.
 ::::
 
 :::step{#bullet-hose-earth-rolls kind=grind priority=recommended at="World Stone, Ward 13" est=2h after=04-earth-boss before=05-rhom-1 grants="The Bandit set and the Chicago Typewriter, before Rhom" ifSkipped="Carry on with your starting guns and Scrapper armour. The shared route finds both later" learn="hb:14-adventure#what-one-roll-holds"}

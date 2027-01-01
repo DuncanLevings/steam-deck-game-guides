@@ -131,7 +131,7 @@ Done when: you stand in the stone circle.
 :::step{#24-shaded-woods-vengarl kind=story priority=required est=8m at="Stone circle in the fog" learn="hb:08-people#other-quests" collects="spell-magic-barrier" missable="Never hit the head. Its quest and achievement would be lost for this playthrough."}
 ### Finish the first talks with the head
 1. Look among the bones in the circle. The **Head of Vengarl** talks. Speak to him until his shop opens, about five talks.
-2. Buy [Magic Barrier](db:spells/spell-magic-barrier) for 2,700 souls.
+2. Buy [Magic Barrier](db:spells/spell-magic-barrier) for 2,700 souls. He also sells **Gold Pine Resin**, if your weapon can take it.
 3. Keep talking until he repeats himself.
 
 He has more to say once you know what became of his body. You come back then.

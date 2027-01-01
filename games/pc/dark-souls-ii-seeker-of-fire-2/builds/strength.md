@@ -52,8 +52,8 @@ gear:
       - { stage: late, item: "**Greatsword +7**, later +10 (28 Strength, 10 Dexterity)", via: "step:51-shulva-3-bridge", fallback: "One from [Vengarl's head](step:25-rosabeth-vengarl), 5,000 souls, or the Battle Axe" }
   - slot: Ranged
     tiers:
-      - { stage: early, item: "Firebombs you find", via: "step:03-forest-1-river", fallback: "Nothing. Pull enemies by walking close" }
-      - { stage: mid, item: "**Light Crossbow** (13 Strength, 4 Dexterity)", via: "McDuff sells one for 1,500 souls", fallback: "Firebombs" }
+      - { stage: early, item: "Firebombs", via: "step:03-forest-1-river", fallback: "Nothing. Pull enemies by walking close" }
+      - { stage: mid, item: "**Light Crossbow** (13 Strength, 4 Dexterity)", via: "[McDuff](step:12-bastille-1-mcduff) sells one for 1,500 souls", fallback: "Firebombs" }
   - slot: Shield
     tiers:
       - { stage: early, item: "**Silver Eagle Kite Shield** (10 Strength, 5 Dexterity, 3 weight)", via: "Maughlin in [Majula](step:02-majula-loot) sells it for 1,500", fallback: "The small shield by the river in the Forest" }
@@ -104,68 +104,68 @@ gear:
 - **Heavy armour:** :spoiler[the Fume Knight and the Burnt Ivory King] resist most elements. Your plain damage is just what you want there.
 - **Two weapons:** with 42 Strength and 15 Dexterity, **hold Y** to swing the crusher and the Greatsword together. Use it after a long miss only: it drains your stamina.
 - **Watch out for:** fast bosses such as :spoiler[Sir Alonne]. Count the whole string first, and answer once.
-- **Later playthroughs:** the Greatsword for :spoiler[the Covetous Demon] and :spoiler[Aldia], the crusher for the rest.
+- **Later playthroughs:** the finished Greatsword for :spoiler[the Covetous Demon, the Executioner's Chariot, the Rotten, Aava and Aldia], who all resist blunt hits. The crusher for the rest.
 ::::
 
-::::bracket{#strength-b-06-20 stage=early levels="6–20"}
+::::bracket{#strength-b-06-20 stage=early levels="6–20" after=03-forest-1}
 - **Attributes:** Vigor **14**, Dexterity **10**, Intelligence **8**.
 - **Why:** 10 Dexterity for the hammer later. Every character needs 8 Intelligence at the Wharf.
 - **Gear check:** Battle Axe +2, Faraam without the helm, load under 70%.
 ::::
 
-::::bracket{#strength-b-21-34 stage=early levels="21–34"}
+::::bracket{#strength-b-21-34 stage=early levels="21–34" after=07-pursuer}
 - **Attributes:** Vigor **18**, Strength 18, Endurance 12, Vitality 11.
 - **Gear check:** Battle Axe +3 and the kite shield.
 ::::
 
-::::bracket{#strength-b-35-44 stage=early levels="35–44"}
+::::bracket{#strength-b-35-44 stage=early levels="35–44" after=10-wharf}
 - **Attributes:** Vigor **22**, Strength **20**, Endurance 14, Vitality 13.
 - **Gear check:** Battle Axe +3 and six spare Titanite Shards for the club.
 ::::
 
-::::bracket{#strength-b-45-54 stage=mid levels="45–54"}
+::::bracket{#strength-b-45-54 stage=mid levels="45–54" after=20-earthen-peak}
 - **Attributes:** Vigor **28**, Vitality **17**.
 - **Gear check:** Large Club +3, Craftsman's Hammer +2 or +3, Havel's Ring. Wear only the armour that keeps you under 70%.
 ::::
 
-::::bracket{#strength-b-55-65 stage=mid levels="55–65"}
+::::bracket{#strength-b-55-65 stage=mid levels="55–65" after=24-shaded-ruins}
 - **Attributes:** Strength 25, Vigor 30, Endurance 17, Vitality 18.
 - **Gear check:** Large Club **+6**.
 ::::
 
-::::bracket{#strength-b-66-79 stage=mid levels="66–79"}
+::::bracket{#strength-b-66-79 stage=mid levels="66–79" after=30-grave-of-saints}
 - **Attributes:** Strength **28**, Vigor 33, Vitality 23, Endurance 20.
 - **Gear check:** Large Club +6, Life Ring. Keep your Titanite Chunks and the Slab for the next weapon.
 ::::
 
-::::bracket{#strength-b-80-103 stage=late levels="80–103"}
+::::bracket{#strength-b-80-103 stage=late levels="80–103" after=40-iron-keep-2}
 - **Attributes:** Strength **40**, Vigor 38, Vitality 27, Endurance 23.
 - **Gear check:** Bone Crusher +8 at once, **+10** by Brume Tower. Chloranthy Ring on.
 ::::
 
-::::bracket{#strength-b-104-119 stage=late levels="104–119"}
+::::bracket{#strength-b-104-119 stage=late levels="104–119" after=48-memories}
 - **Attributes:** Strength **42** and Dexterity **15** for two weapons together. Vigor 40, Vitality 31, Endurance 26.
 - **Gear check:** Bone Crusher +10, the whole Faraam set, Havel's Ring+1.
 - **Borrowed stats:** if you are level 119 there, change back to Vigor 40, Endurance 26, Vitality 31, Attunement 6, Strength 42, Dexterity 15, Adaptability 2, Intelligence 8, Faith 3.
 ::::
 
-::::bracket{#strength-b-120-142 stage=late levels="120–142"}
+::::bracket{#strength-b-120-142 stage=late levels="120–142" after=59-borrowed-stats-check}
 - **Attributes:** Vigor **48**, Strength 48, Vitality 36, Endurance 30.
 - **Gear check:** Greatsword +10 and Ring of Favor. With both weapons on, wear only the body armour and boots.
 - **Borrowed stats:** at level 142, change back to Vigor 48, Endurance 30, Vitality 36, Attunement 6, Strength 48, Dexterity 15, Adaptability 2, Intelligence 8, Faith 3. In between, take the missing points from Vigor first and never go below 42 Strength. During the trip, the Bone Crusher still works in both hands at your starting 15 Strength.
 ::::
 
-::::bracket{#strength-b-143-167 stage=late levels="143–167"}
+::::bracket{#strength-b-143-167 stage=late levels="143–167" after=67-before-ng}
 - **Attributes:** Adaptability **20**, only to drink faster. Strength 50, Vigor 50, Endurance 33.
 - **Gear check:** all four late rings.
 ::::
 
-::::bracket{#strength-b-168-187 stage=late levels="168–187"}
+::::bracket{#strength-b-168-187 stage=late levels="168–187" after=77-r2-keep}
 - **Attributes:** Strength 55, Vigor 54, Vitality 42, Endurance 38.
 - **Gear check:** nothing new. Both weapons at +10.
 ::::
 
-::::bracket{#strength-b-188-208 stage=late levels="188 and up"}
+::::bracket{#strength-b-188-208 stage=late levels="188 and up" after=84-r2-throne}
 - **Attributes:** Strength 60, Vigor 60, Vitality 46, Endurance 40, Adaptability 24.
 - **Gear check:** nothing new. You are finished.
 ::::
@@ -184,38 +184,306 @@ gear:
 
 ::::loot{#strength-loot-3 from=12-bastille-1 to=18-skeleton-lords}
 - **Look for:** Twinkling Titanite for the hammer (1, 2, 3) and Large Titanite Shards for the club.
-- **Equip if found:** **Craftsman's Hammer**, **Large Club**, [Havel's Ring](db:rings/ring-havels-ring), [Ring of Blades](db:rings/ring-ring-of-blades).
+- **Equip if found:** [Craftsman's Hammer](step:12-bastille-1-mcduff), [Large Club](step:12-bastille-1-well), [Havel's Ring](step:12-bastille-1-well), [Ring of Blades](step:12-bastille-1-yard).
 - **Swap when:** the Large Club is +3. The axe then goes into the bag, not to a shop.
 ::::
 
 ::::loot{#strength-loot-4 from=19-harvest-valley to=30-grave-of-saints}
 - **Look for:** Large Titanite Shards: six for the club, six to keep. **Save every Chunk and the Slab.**
-- **Equip if found:** [Life Ring](db:rings/ring-life-ring). The [Stone Ring](db:rings/ring-stone-ring) isn't needed: big clubs stagger well by themselves.
+- **Equip if found:** [Life Ring](step:23-shaded-woods-life-ring). The [Stone Ring](db:rings/ring-stone-ring) isn't needed: big clubs stagger well by themselves.
 - **Swap when:** nothing. Keep the **Boltstone** too. On paper, lightning adds almost nothing to your weapons against most bosses.
 ::::
 
 ::::loot{#strength-loot-5 from=31-gutter to=38-alonne}
 - **Look for:** Titanite Chunks. The crusher takes six in all.
-- **Equip if found:** **Bone Crusher**, [Chloranthy Ring](db:rings/ring-chloranthy-ring), [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1).
+- **Equip if found:** [Bone Crusher](step:31-gutter-crusher), [Chloranthy Ring](step:34-amana-1-first-hut), [Ring of Blades+1](step:38-alonne-memory).
 - **Swap when:** the crusher is **+6**. Before that, the Large Club +6 is better or equal. The **Smelter Hammer+5** in Brume Tower needs 35 Strength in both hands and weighs **35**. Finished, it hits 15 to 20% harder than the crusher. Take it only if you like it and can carry it.
 ::::
 
 ::::loot{#strength-loot-6 from=39-iron-keep-1 to=51-shulva-3}
 - **Look for:** five Chunks and one Slab for the Greatsword.
-- **Equip if found:** [Havel's Ring+1](db:rings/ring-havels-ring-plus-1), [Life Ring+1](db:rings/ring-life-ring-plus-1), [Ring of Favor](db:rings/ring-ring-of-favor), then the **Greatsword+7**.
+- **Equip if found:** [Havel's Ring+1](step:41-castle-1-right-doors), [Life Ring+1](step:42-castle-2-giant), [Ring of Favor](step:48-memories-favor), then the [Greatsword +7](step:51-shulva-3-bridge).
 - **Swap when:** each ring replaces its older version at once.
 ::::
 
 ::::loot{#strength-loot-7 from=52-fume-1 to=67-before-ng}
 - **Look for:** nothing you must have.
-- **Equip if found:** [Chloranthy Ring+1](db:rings/ring-chloranthy-ring-plus-1). **Havel's** armour weighs 50 and doesn't fit.
+- **Equip if found:** [Chloranthy Ring+1](step:55-eleum-2-snowball). **Havel's** armour weighs 50 and doesn't fit.
 - **Swap when:** nothing. The boss weapons you trade for are for the checklist. None needs your stones.
 ::::
 
 ::::loot{#strength-loot-8 from=68-r2-start to=85-champion-seal}
 - **Look for:** boss souls for the route, not gear.
 - **Equip if found:** nothing new. The **Ruin Knight Mace** needs 15 stones of its own and doesn't beat your crusher.
-- **Swap when:** :spoiler[the Covetous Demon or Aldia] is next: Greatsword.
+- **Swap when:** the boss card lists heavy strike weapons under what it resists: Greatsword.
+::::
+
+::::note{#strength-note-start for=01-betwixt-character}
+Choose **Warrior** and the gift **Silvercat Ring**. The ring saves you 6,700 souls.
+::::
+
+::::note{#strength-note-first-shards for=06-town-1-smith}
+Your first **six Titanite Shards** go into the **Battle Axe**, for +3. Stop there.
+::::
+
+::::note{#strength-note-hunter for=07-pursuer-boss}
+The **Battle Axe +3** is enough. Don't buy and upgrade a mace just for him.
+::::
+
+::::note{#strength-note-spare-shards for=11-town-2-upgrade}
+The axe stays at **+3**. Keep six more shards for a big club in the Lost Bastille, and every **Twinkling Titanite** and **Large Titanite Shard** too.
+::::
+
+::::note{#strength-note-hall-demon for=13-bastille-2-demon}
+Take the **Battle Axe +3**. It does more here than your new club, which this boss shrugs off.
+::::
+
+::::note{#strength-note-belfry for=14-belfry-luna-gargoyles}
+Take a blunt weapon in both hands. The **Craftsman's Hammer** suits several enemies better, and the **Large Club** hits harder.
+::::
+
+::::note{#strength-note-prisoner for=15-sinners-rise-boss}
+**Large Club** in both hands. You have no magic, and you don't need it.
+
+:::plan
+Swing once after a whole string, then keep your stamina for the roll.
+:::
+::::
+
+::::note{#strength-note-track for=17-purgatory-chariot}
+Stay with the **Large Club**. The boss resists blunt hits slightly, but the club still does more than your axe.
+::::
+
+::::note{#strength-note-lords for=18-skeleton-lords-boss}
+Take the **Craftsman's Hammer** in both hands. Its lighter swing is better against a crowd. The club is for the lords themselves, if you have room.
+::::
+
+::::note{#strength-note-mill-queen for=21-mytha-boss}
+**Large Club +6** in both hands. Blunt hits do a little more to her.
+::::
+
+::::note{#strength-note-cathedral-knight for=22-cathedral-knight}
+You have no magic or fire. The **Large Club** does normal damage, and that is enough.
+::::
+
+::::note{#strength-note-no-boltstone for=22-cathedral-targray}
+Don't buy his **Boltstone**. Lightning adds almost nothing to your weapons.
+::::
+
+::::note{#strength-note-lizard-stone for=24-shaded-ruins-pots}
+Keep the **Boltstone** and don't use it. Your weapons stay plain.
+::::
+
+::::note{#strength-note-scorpion for=24-shaded-ruins-najka}
+Stay with the **Large Club**. You need no thrusting weapon.
+
+:::plan
+One strong hit while the tail is stuck, instead of two or three.
+:::
+::::
+
+::::note{#strength-note-no-greatsword for=25-rosabeth-vengarl}
+Don't buy his **Greatsword** for 5,000 souls. A better one lies free on the route later.
+::::
+
+::::note{#strength-note-horse for=26-pharros-stallion}
+You have no fire or dark. The **Large Club** does normal damage here.
+::::
+
+::::note{#strength-note-slab for=27-tseldora-1-duel}
+Save the **Titanite Slab** for the weapon you find in the Gutter. The Large Club stays at +6.
+::::
+
+::::note{#strength-note-chunks for=27-tseldora-1-shard}
+Save this **Titanite Chunk**, and all the others, for the next big weapon.
+::::
+
+::::note{#strength-note-spider for=29-freja-boss}
+**Large Club** in both hands: blunt hits are right here.
+
+:::plan
+You can't hold a torch and swing with both hands. Drive the small spiders off first, then put the torch away.
+:::
+::::
+
+::::note{#strength-note-robed-one for=30-grave-of-saints-apostle}
+Forget lightning. The wide swing of the **Large Club** catches several rats at once.
+::::
+
+::::note{#strength-note-gulch for=32-black-gulch-rotten}
+He resists blunt hits a little. The **Bone Crusher** at +6 or more still beats your axe by far.
+::::
+
+::::note{#strength-note-swordsman for=38-alonne-knight}
+**Bone Crusher**, plain. You need no element.
+
+:::plan
+He is fast. Count the whole string first, and answer with one swing.
+:::
+::::
+
+::::note{#strength-note-lava-lord for=40-iron-keep-2-king}
+**Bone Crusher**: blunt hits do about a fifth more here.
+
+:::plan
+One swing at the resting hand is worth two from anyone else. Don't wait for a second.
+:::
+::::
+
+::::note{#strength-note-riders for=41-castle-1-riders}
+**Bone Crusher** on both of them. You have no strong ranged attack, so don't try to shoot the archer.
+
+:::plan
+Wear down the one with the halberd until the archer jumps to the floor.
+:::
+::::
+
+::::note{#strength-note-no-chunks for=41-castle-1-trade}
+Don't buy **Titanite Chunks**. The next weapon needs five, and the route gives you more than that.
+::::
+
+::::note{#strength-note-second-slab for=42-castle-2-moonlight}
+Keep this **Titanite Slab** for the Greatsword you find in the Sunken City.
+::::
+
+::::note{#strength-note-mirror for=42-castle-2-mirror}
+**Bone Crusher**. Blunt hits do about a fifth more, and the planted shield gives you time for the strong attack (**RT**).
+::::
+
+::::note{#strength-note-crypt-knight for=43-crypt-knight}
+**Bone Crusher**: blunt is one of the two best answers here.
+::::
+
+::::note{#strength-note-three-guards for=50-shulva-2-sentinels}
+Your best fight of all. The **Bone Crusher** does about a third more to these three.
+::::
+
+::::note{#strength-note-sleeping-dragon for=51-shulva-3-sinh}
+The **Bone Crusher** lasts longer than most weapons, so the acid hide is less of a problem. The **Greatsword** is your second weapon.
+::::
+
+::::note{#strength-note-ash-knight for=53-fume-2-boss}
+Plain damage is just what this fight wants. **Bone Crusher**, or the **Greatsword** if it is +10. No resin.
+::::
+
+::::note{#strength-note-beast for=54-eleum-1-aava}
+Blunt hits are slightly weak here. Take the **Greatsword** if you finished it. At +7 it is about level with the crusher.
+::::
+
+::::note{#strength-note-burnt-king for=56-eleum-3-king}
+Skip the lightning. Plain hits from the **Bone Crusher** or the finished **Greatsword** do the job.
+::::
+
+::::note{#strength-note-snow-pair for=57-frigid-boss}
+Don't look for a fire weapon. Your plain weapon does full damage to both.
+::::
+
+::::note{#strength-note-chasm for=58-dark-chasm-boss}
+You need no lightning weapon. Bring the finished **Greatsword** or the **Bone Crusher**.
+::::
+
+::::note{#strength-note-borrow for=59-borrowed-stats-first}
+Keep the **Bone Crusher** with you. It still works in both hands at your starting 15 Strength.
+::::
+
+::::note{#strength-note-change-back for=59-borrowed-stats-second}
+At level 142: Vigor **48**, Endurance **30**, Vitality **36**, Attunement 6, Strength **48**, Dexterity **15**, Adaptability 2, Intelligence 8, Faith 3. Lower than that? Take the points off Vigor, and never go below 42 Strength.
+::::
+
+::::note{#strength-note-lava-again for=62-old-souls-2-first}
+**Bone Crusher** again, one swing for each slam.
+::::
+
+::::note{#strength-note-spider-again for=63-old-souls-3-freja}
+**Bone Crusher** on the heads. Blunt is still right.
+::::
+
+::::note{#strength-note-old-king for=64-dragon-and-king-vendrick}
+One hit and move on: that is how you fight anyway. The **Greatsword +10** does a little more here than the crusher.
+::::
+
+::::note{#strength-note-old-dragon for=64-dragon-and-king-dragon}
+The **Greatsword +10** is your strongest hit here, a little ahead of the crusher.
+::::
+
+::::note{#strength-note-throne-ready for=66-throne-ready}
+Carry both weapons. The **Bone Crusher** is for the first two fights and the **Greatsword** for the last, which follows without a break.
+::::
+
+::::note{#strength-note-burning-one for=66-throne-smelter}
+**Bone Crusher**. Blunt hits do a little more.
+::::
+
+::::note{#strength-note-throne-queen for=66-throne-nashandra}
+**Bone Crusher**, with the **Greatsword** ready for what comes next.
+::::
+
+::::note{#strength-note-last-one for=66-throne-aldia}
+Change to the **Greatsword** now. Blunt hits lose almost a third here, and blades do a little more.
+::::
+
+::::note{#strength-note-r2-hunter for=68-r2-start-pursuer}
+**Bone Crusher**. This time you have the blunt weapon he is weak to.
+::::
+
+::::note{#strength-note-r2-hall-demon for=70-r2-bastille-demon}
+**Greatsword**, not the crusher.
+::::
+
+::::note{#strength-note-r2-track for=71-r2-copse-chariot}
+**Greatsword** for the horse. It resists blunt hits slightly.
+::::
+
+::::note{#strength-note-r2-lords for=71-r2-copse-lords}
+**Bone Crusher**: blunt hits are the right ones here.
+::::
+
+::::note{#strength-note-r2-mill-queen for=72-r2-peak-mytha}
+**Bone Crusher** for both wins.
+::::
+
+::::note{#strength-note-r2-spider for=73-r2-tseldora-freja}
+**Bone Crusher** on the heads.
+::::
+
+::::note{#strength-note-r2-gulch for=74-r2-gutter-rotten}
+Take the **Greatsword** this time. Blades do more to him and blunt hits less.
+::::
+
+::::note{#strength-note-r2-ash-knight for=76-r2-fume-knight}
+Plain damage again: **Greatsword +10** or **Bone Crusher**, whichever you time better.
+::::
+
+::::note{#strength-note-r2-lava for=77-r2-keep-king}
+**Bone Crusher**.
+::::
+
+::::note{#strength-note-r2-riders for=78-r2-castle-riders}
+**Bone Crusher** on both.
+::::
+
+::::note{#strength-note-r2-mirror for=78-r2-castle-mirror}
+**Bone Crusher**, hard from behind while the shield is planted.
+::::
+
+::::note{#strength-note-r2-crypt-knight for=79-r2-crypt-velstadt}
+**Bone Crusher**.
+::::
+
+::::note{#strength-note-r2-guards for=81-r2-shulva-first}
+**Bone Crusher**, for both fights with them.
+::::
+
+::::note{#strength-note-r2-beast for=82-r2-eleum-1-aava}
+**Greatsword**. Blunt hits are slightly weak.
+::::
+
+::::note{#strength-note-r2-throne for=84-r2-throne-check}
+Carry both: the **Bone Crusher** for the first two fights, the **Greatsword** for the last.
+::::
+
+::::note{#strength-note-r2-last-one for=84-r2-throne-aldia}
+**Greatsword**, not the crusher.
 ::::
 
 :::step{#strength-bastille kind=prep priority=required est=8m after=12-bastille-1-shard before=13-bastille-2 at="McDuff's Workshop" learn="hb:05-upgrades#materials"}

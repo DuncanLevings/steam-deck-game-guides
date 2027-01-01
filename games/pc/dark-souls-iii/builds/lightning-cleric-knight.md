@@ -47,12 +47,12 @@ gear:
   - slot: Miracle tool
     tiers:
       - { stage: early, item: "**Cleric's Sacred Chime** (14 Faith)", via: "You start with it", fallback: "Talisman from the Shrine Handmaid, 500 souls" }
-      - { stage: mid, item: "The same chime at +3", via: "step:18-farron-1-shop", fallback: "The same at +0. Heals still work" }
-      - { stage: late, item: "The same chime at +6, later +10. By our numbers no other tool beats it by more than a few per cent here", via: "step:47-peak-2-shop", fallback: "The same at +3" }
+      - { stage: mid, item: "**Cleric's Sacred Chime** at +3", via: "step:18-farron-1-shop", fallback: "The same at +0. Heals still work" }
+      - { stage: late, item: "**Cleric's Sacred Chime** at +6, later +10", via: "step:47-peak-2-shop", fallback: "The same at +3. By our numbers no other tool beats it by more than a few per cent here" }
   - slot: Shield
     tiers:
       - { stage: early, item: "**Silver Eagle Kite Shield** (11 Strength). It stops all weapon damage", via: "step:03-high-wall-1-house", fallback: "The wooden shield you start with" }
-      - { stage: late, item: "Silver Eagle Kite Shield, or none: hold the mace in both hands when you know a boss", via: "step:03-high-wall-1-house", fallback: "The same shield" }
+      - { stage: late, item: "Silver Eagle Kite Shield, or none: hold the mace in both hands when you know a boss", via: "You own it", fallback: "The same shield" }
   - slot: Armour
     tiers:
       - { stage: early, item: "Your robes, then the **Brigand Set** (14.9)", via: "step:11-road-brigand", fallback: "Your robes" }
@@ -109,60 +109,60 @@ gear:
 - **Watch out for:** Lightning Blade, Darkmoon Blade and Blessed Weapon don't work on either mace. Own them for the collection and leave them there.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-07-21 stage=early levels="7–21"}
+::::bracket{#lightning-cleric-knight-b-07-21 stage=early levels="7–21" after=05-vordt}
 - **Attributes:** Vigor **18**, Endurance **12**, Intelligence **10**. The sorcerer in Part 12 joins nobody with less.
 - **Spells:** Heal.
 - **Gear check:** Fire Mace at +1, Silver Eagle Kite Shield, your robes.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-22-38 stage=early levels="22–38"}
+::::bracket{#lightning-cleric-knight-b-22-38 stage=early levels="22–38" after=19-farron-2}
 - **Attributes:** Vigor **25**, Endurance **16**, Vitality **9**. Then Faith **20**, before the end of Farron Keep.
 - **Spells:** Med Heal once you have paid for it in Part 17.
 - **Gear check:** Fire Mace at +4, Raw Mace at +3, [Life Ring](db:rings/ring-life-ring). Sellsword Set with one mace on you, Brigand Set with both.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-39-49 stage=mid levels="39–49"}
+::::bracket{#lightning-cleric-knight-b-39-49 stage=mid levels="39–49" after=29-pontiff}
 - **Attributes:** Faith **30**, Endurance **17**.
 - **Spells:** Lightning Spear and Med Heal. [Great Heal](db:spells/spell-great-heal) works from 25 Faith, but costs 65 focus.
 - **Gear check:** both maces at +6, chime at +3, [Ring of the Sun's First Born](db:rings/ring-ring-of-the-suns-first-born), and the **Lightning Gem** from the same altar.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-50-60 stage=mid levels="50–60"}
+::::bracket{#lightning-cleric-knight-b-50-60 stage=mid levels="50–60" after=34-anor-londo-1}
 - **Attributes:** Faith **35**, Vigor **29**, Endurance **18**, Vitality **10**.
 - **Spells:** Lightning Stake at 35 Faith.
 - **Gear check:** Fire Mace at +7, Raw Mace at +6 and ready to change, [Ring of Favor](db:rings/ring-ring-of-favor).
 ::::
 
-::::bracket{#lightning-cleric-knight-b-61-72 stage=late levels="61–72"}
+::::bracket{#lightning-cleric-knight-b-61-72 stage=late levels="61–72" after=41-castle-1}
 - **Attributes:** Vigor **34**, Faith **40**, Endurance **20**.
 - **Gear check:** Lightning Mace first at the smith now: +8, then +10 with Siegward's slab in the castle. Prisoner's Chain.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-73-87 stage=late levels="73–87"}
+::::bracket{#lightning-cleric-knight-b-73-87 stage=late levels="73–87" after=47-peak-2}
 - **Attributes:** Vigor **40**, Attunement **18** for a third slot, Endurance **22**, Vitality **13**.
 - **Spells:** spear, stake and Med Heal together, without a slot ring.
 - **Gear check:** both maces at +10, Nameless Knight Set, [Lightning Clutch Ring](db:rings/ring-lightning-clutch-ring).
 ::::
 
-::::bracket{#lightning-cleric-knight-b-88-107 stage=late levels="88–107"}
+::::bracket{#lightning-cleric-knight-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Faith **45**, then Endurance **28**, Vitality **15**, Vigor **42**, and Faith **50**.
 - **Spells:** the teachers take most of your souls around level 88, so levels come slowly for a while.
 - **Gear check:** chime at +6. Its twelve large shards cost 48,000 souls if you buy them all, about a level. +10 can wait: twelve chunks cost 156,000. 15 flasks, three of them blue.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-108-118 stage=late levels="108–118"}
+::::bracket{#lightning-cleric-knight-b-108-118 stage=late levels="108–118" after=77-r2-catacombs}
 - **Attributes:** Faith **60**, then Vigor **43**.
 - **Spells:** [Sunlight Spear](db:spells/spell-sunlight-spear) from Ludleth early in the second playthrough. It costs 48 focus.
 - **Gear check:** chime at +10. By our numbers your miracles still gain clearly up to 60 Faith.
 ::::
 
-::::bracket{#lightning-cleric-knight-b-119-137 stage=late levels="119–137"}
+::::bracket{#lightning-cleric-knight-b-119-137 stage=late levels="119–137" after=90-r2-kiln}
 - **Attributes:** Attunement **24** for a fourth slot, Vigor **50**, Endurance **32**, Vitality **17**.
 - **Spells:** Lightning Arrow, Lightning Stake, Sunlight Spear and Med Heal.
 - **Gear check:** [Life Ring+2](db:rings/ring-life-ring-plus-2) and [Ring of Favor+3](db:rings/ring-ring-of-favor-plus-3).
 ::::
 
-::::bracket{#lightning-cleric-knight-b-138-152 stage=late levels="138–152"}
+::::bracket{#lightning-cleric-knight-b-138-152 stage=late levels="138–152" after=100-r3-kiln}
 - **Attributes:** Endurance **40**, then Vitality **24**. After that, nothing is missing.
 - **Gear check:** heavier armour, as long as you stay under 70%.
 ::::
@@ -183,7 +183,7 @@ gear:
 
 ::::loot{#lightning-cleric-knight-loot-3 from=11-road to=16-deacons}
 - **Look for:** armour you can carry.
-- **Equip if found:** the [Brigand Set](step:11-road-brigand), then the [Sellsword Set](step:12-woods-coal) at 9 Vitality with only one mace on you. [Lloyd's Shield Ring](db:rings/ring-lloyds-shield-ring) while your health is full, [Deep Ring](db:rings/ring-deep-ring).
+- **Equip if found:** the [Brigand Set](step:11-road-brigand), then the [Sellsword Set](step:12-woods-coal) at 9 Vitality with only one mace on you. [Lloyd's Shield Ring](step:14-cathedral-1-shop) while your health is full, [Deep Ring](step:15-cathedral-2-deepring).
 - **Swap when:** the new set keeps you under 70%. With both maces on you, that means Brigand until the Prisoner's Chain in Part 40.
 - **Keep:** Morne's Ring for the spears later.
 ::::
@@ -204,7 +204,7 @@ gear:
 
 ::::loot{#lightning-cleric-knight-loot-6 from=30-dungeon-1 to=36-aldrich}
 - **Look for:** the **Giant's Coal** in [Anor Londo](step:34-anor-londo-1-coal).
-- **Equip if found:** [Ring of Favor](db:rings/ring-ring-of-favor).
+- **Equip if found:** [Ring of Favor](step:34-anor-londo-1-beasts).
 - **Swap when:** Andre has the coal. The raw mace becomes your lightning mace and moves to the first place.
 - **Keep:** Siegward's **Titanite Slab** for that mace.
 ::::
@@ -249,6 +249,380 @@ gear:
 - **Equip if found:** [Life Ring+3](step:96-r3-castle-life).
 - **Swap when:** you find the better version of a ring you wear. Great Lightning Spear costs 32 focus for little more than the arrow, so it needn't be set.
 - **Keep:** both maces to the end.
+::::
+
+::::note{#lightning-cleric-knight-note-class for=01-cemetery-character}
+Take the **Cleric** and the **Fire Gem**.
+::::
+
+::::note{#lightning-cleric-knight-note-gundyr for=01-cemetery-boss}
+Only the **Mace** hurts him: Force pushes, but does no damage. Heal belongs after a fight, so drink instead.
+::::
+
+::::note{#lightning-cleric-knight-note-raw-gem for=03-high-wall-1-roofs}
+Keep the **Raw Gem**. It goes on your second Mace in Part 10.
+::::
+
+::::note{#lightning-cleric-knight-note-vordt for=05-vordt-boss}
+**Fire Mace** and the kite shield. Resin doesn't stick to this mace, so keep both **Gold Pine Resins** for later.
+::::
+
+::::note{#lightning-cleric-knight-note-settlement-demon for=08-settlement-3-demon}
+Your Fire Mace does next to nothing here. Let Siegward do the damage and look after your own health.
+::::
+
+::::note{#lightning-cleric-knight-note-greatwood for=09-greatwood-boss}
+The **Fire Mace** is the right weapon: fire does about double. You need no resin.
+::::
+
+::::note{#lightning-cleric-knight-note-replenishment for=10-shrine-1-miracles}
+Set [Replenishment](db:spells/spell-replenishment) in place of Force. You cast it before a fight, Heal after it.
+::::
+
+::::note{#lightning-cleric-knight-note-mornes-ring for=11-road-tome}
+Keep [Morne's Ring](db:rings/ring-mornes-ring) in your bag. It only pays off once you throw spears, in Part 19.
+::::
+
+::::note{#lightning-cleric-knight-note-sage for=13-sage-boss}
+**Fire Mace**. The blunt hit and the fire both land in full, and no miracle of yours can hurt it yet.
+::::
+
+::::note{#lightning-cleric-knight-note-deacons for=16-deacons-boss}
+**Fire Mace**. It takes blunt hits and fire well, but its swing is short.
+Keep your focus. There is no quiet moment for a Heal.
+
+:::plan
+Go from one red glow to the next. Don't try to clear the crowd with a mace.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-med-heal for=17-shrine-tower-spells}
+Buy [Med Heal](db:spells/spell-med-heal) first, 3,500 souls. It's the only one here you will cast.
+The others can wait, but do buy Force one day.
+::::
+
+::::note{#lightning-cleric-knight-note-resins for=18-farron-1-shop}
+The Handmaid now has three **Gold Pine Resin**, 1,000 souls each. They are for the Raw Mace against two bosses ahead.
+::::
+
+::::note{#lightning-cleric-knight-note-stray-demon for=19-farron-2-demon}
+Take the **Raw Mace** without resin. Blunt hits work best, fire and lightning do little.
+::::
+
+::::note{#lightning-cleric-knight-note-watchers for=20-watchers-boss}
+**Raw Mace** with **Gold Pine Resin**. Lightning is what hurts them most, so open with a [Lightning Spear](db:spells/spell-lightning-spear) too.
+
+:::plan
+Throw the first spear before the others stand up. After that, throw only when they fight each other.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-wolnir for=23-wolnir-boss}
+**Fire Mace**. Blunt hits work best on him, and lightning loses four tenths. Save your focus.
+::::
+
+::::note{#lightning-cleric-knight-note-bridge-beast for=24-irithyll-gate-beast}
+**Fire Mace**. Fire is one of the two things that work well on it.
+::::
+
+::::note{#lightning-cleric-knight-note-hall-demon for=25-lake-1-demon}
+Take the **Raw Mace**. The Fire Mace is as weak here as on the first demon of this kind.
+::::
+
+::::note{#lightning-cleric-knight-note-large-shards for=25-lake-1-shards}
+**Large Titanite Shards:** the Fire Mace first, then the Raw Mace. Both should reach +6 by the end of Irithyll.
+::::
+
+::::note{#lightning-cleric-knight-note-stake for=25-lake-1-worm}
+Keep the [Lightning Stake](db:spells/spell-lightning-stake). You can cast it from 35 Faith, about Part 34.
+::::
+
+::::note{#lightning-cleric-knight-note-demon-king for=26-lake-2-boss}
+**Raw Mace** with **Gold Pine Resin**, and your spears. The Fire Mace loses most of its damage on him.
+::::
+
+::::note{#lightning-cleric-knight-note-lightning-gem for=29-pontiff-altar}
+Keep the **Lightning Gem**. It turns your Raw Mace into the main weapon in Part 35.
+::::
+
+::::note{#lightning-cleric-knight-note-pontiff for=29-pontiff-boss}
+**Fire Mace**. Spears land nearly in full too.
+
+:::plan
+Throw a spear while your helper has his attention, never up close.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-giant for=30-dungeon-1-giant}
+You need no bow: [Lightning Spear](db:spells/spell-lightning-spear) does the job.
+Put both **Titanite Chunks** into the Fire Mace.
+
+:::plan
+Throw from the doorway, then step back inside.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-slab for=31-dungeon-2-siegward}
+Save the **Titanite Slab** for the Lightning Mace, which you make in Part 35.
+::::
+
+::::note{#lightning-cleric-knight-note-yhorm for=33-yhorm-boss}
+Leave both maces. Fire does nothing to him at all.
+::::
+
+::::note{#lightning-cleric-knight-note-beasts for=34-anor-londo-1-beasts}
+**Fire Mace**, as on the bridge. Wear the [Ring of Favor](db:rings/ring-ring-of-favor) as soon as you have it.
+::::
+
+::::note{#lightning-cleric-knight-note-aldrich for=36-aldrich-boss}
+**Lightning Mace** in hand, spears for the gaps. He is weak to fire, so the Fire Mace does about as much. Use whichever is higher.
+::::
+
+::::note{#lightning-cleric-knight-note-dancer for=37-dancer-boss}
+**Lightning Mace**. She takes about a fifth less from all you have, so expect a longer fight.
+::::
+
+::::note{#lightning-cleric-knight-note-garden for=39-garden-boss}
+Your best match so far: **Lightning Mace**, [Lightning Spear](db:spells/spell-lightning-spear) and [Lightning Stake](db:spells/spell-lightning-stake). Lightning does four tenths more to him.
+
+:::plan
+Throw when he charges off. Use the stake while he turns round.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-champion for=40-untended-boss}
+**Lightning Mace**. He is weak to lightning.
+
+:::plan
+The kick breaks your guard, so roll here and leave the shield down.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-chunks for=41-castle-1-feeder}
+**Titanite Chunks:** the Lightning Mace first, to +10 with Siegward's slab. All the rest go into the Fire Mace, which you need for the next boss.
+::::
+
+::::note{#lightning-cleric-knight-note-armour for=42-castle-2-boss}
+**Fire Mace**, and no spears. Lightning loses seven tenths here, and the Fire Mace does half as much again as the lightning one.
+::::
+
+::::note{#lightning-cleric-knight-note-second-slab for=43-archives-1-lever2}
+This **Titanite Slab** is for the Fire Mace.
+::::
+
+::::note{#lightning-cleric-knight-note-winged for=44-archives-2-winged}
+**Lightning Mace** and spears for these three.
+::::
+
+::::note{#lightning-cleric-knight-note-princes for=45-princes-boss}
+**Lightning Mace** for both. The elder is weak to lightning, and any blunt hit hurts the younger.
+::::
+
+::::note{#lightning-cleric-knight-note-snake-men for=46-peak-1-climb}
+Lightning hurts the snake men, so carry the **Lightning Mace** on the way up.
+::::
+
+::::note{#lightning-cleric-knight-note-nameless for=47-peak-2-boss}
+Two weapons for one fight. **Lightning Mace** and spears for the first half, **Fire Mace** and no spears for the second.
+Take the [Lightning Clutch Ring](db:rings/ring-lightning-clutch-ring) off for the second half. It gives you nothing there and makes you softer.
+
+:::plan
+Throw at the dragon's head as it comes down. Swap maces as soon as he stands on his own feet.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-infusions for=49-infusions-all}
+**Fire**, **Raw** and **Lightning** are done already with your two maces. Put the other twelve on the dagger and never on a mace.
+::::
+
+::::note{#lightning-cleric-knight-note-no-bundles for=51-ariandel-1-ready}
+Skip the pine bundles. Neither mace takes them, and the **Fire Mace** does the same job on wolves and tree women.
+::::
+
+::::note{#lightning-cleric-knight-note-crow-knights for=52-ariandel-2-village}
+You need no bundles here either. The crow knights are weak to lightning, so take the **Lightning Mace**.
+::::
+
+::::note{#lightning-cleric-knight-note-library for=52-ariandel-2-library}
+Fight with a mace and leave the chime alone while he is near. He can silence your miracles when you raise it.
+::::
+
+::::note{#lightning-cleric-knight-note-gravetender for=53-gravetender-boss}
+Both maces do the same here. Take the one you like, but keep a Med Heal for the pause before the wolf.
+::::
+
+::::note{#lightning-cleric-knight-note-friede for=54-friede-boss}
+**Lightning Mace**. It works in all three parts, and best on the giant in the second.
+::::
+
+::::note{#lightning-cleric-knight-note-demon-prince for=57-demon-prince-boss}
+**Lightning Mace** from start to end. The first two take about a fifth less from it, the last one takes it in full. Fire is wasted on all three.
+::::
+
+::::note{#lightning-cleric-knight-note-midir-bridge for=60-midir-bridge}
+**Lightning Mace**. He resists everything you have, lightning the least.
+::::
+
+::::note{#lightning-cleric-knight-note-arrow for=60-midir-arrow}
+Set [Lightning Arrow](db:spells/spell-lightning-arrow) in place of Lightning Spear. By our numbers it hits a tenth harder and costs 19 focus, not 23.
+::::
+
+::::note{#lightning-cleric-knight-note-midir for=60-midir-boss}
+**Lightning Mace**, and expect a long fight: he shrugs off six tenths of lightning, more of fire.
+
+:::plan
+Hit only the head. Keep [Lightning Arrow](db:spells/spell-lightning-arrow) for the moments he flies off.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-halflight for=61-halflight-boss}
+**Lightning Mace** and Lightning Arrow. Lightning works on both opponents.
+::::
+
+::::note{#lightning-cleric-knight-note-gael for=62-gael-boss}
+**Lightning Mace**. He resists all elements about equally, and blunt hits a little less.
+Leave the [Lightning Clutch Ring](db:rings/ring-lightning-clutch-ring) off until you know him.
+::::
+
+::::note{#lightning-cleric-knight-note-cinder for=68-kiln-boss}
+**Lightning Mace**. Fire is what he resists most.
+Cast [Sacred Oath](db:spells/spell-sacred-oath) at the entrance, if you have two free slots.
+::::
+
+::::note{#lightning-cleric-knight-note-keep-maces for=69-before-ng-check}
+Go on with one lightning and one fire Mace. The coals are gone after this, so never replace an infusion in the next journeys.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-start for=70-r2-start-boss}
+**Lightning Mace** and arrows this time. Lightning is his weak point, and now you have it.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-gate for=71-r2-high-wall-boss}
+**Lightning Mace**. It now does more here than the fire one.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-village for=72-r2-settlement-boss}
+**Fire Mace**, the one early fight that needs it.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-hall for=73-r2-road-boss}
+**Lightning Mace** and arrows.
+
+:::plan
+Shoot the purple light across the room when the copies come.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-r2-crowd for=74-r2-cathedral-boss}
+**Lightning Mace**. Lightning lands in full here.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-tower for=75-r2-farron-demon}
+Fire and lightning both do little, and you have no raw mace any more. Only the blunt half of either mace counts. Save your focus.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-keep for=75-r2-farron-boss}
+**Lightning Mace** and arrows. They are weak to lightning.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-fire-demon for=77-r2-catacombs-demon}
+**Lightning Mace**. Fire does next to nothing to this kind.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-old-king for=77-r2-catacombs-king}
+**Lightning Mace** and your miracles.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-goblet for=77-r2-catacombs-boss}
+Either mace: here they are level. Save your focus, as lightning miracles lose four tenths.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-bridge for=78-r2-irithyll-bridge}
+**Fire Mace** for the beast.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-city for=78-r2-irithyll-boss}
+**Lightning Mace** now, no longer the fire one. Use [Sunlight Spear](db:spells/spell-sunlight-spear) while he kneels.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-lord for=80-r2-anor-londo-boss}
+**Lightning Mace**. Though he is weak to fire, yours does a little more by now.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-dancer for=81-r2-castle-dancer}
+**Lightning Mace**. It loses about a fifth, the fire one more.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-garden for=81-r2-castle-king}
+**Lightning Mace** and every lightning miracle you have.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-champion for=81-r2-castle-champion}
+**Lightning Mace**. He is weak to it.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-armour for=81-r2-castle-armour}
+**Fire Mace**, and no lightning miracles.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-princes for=82-r2-archives-boss}
+**Lightning Mace** for both brothers.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-storm for=82-r2-archives-storm}
+As last time: **Lightning Mace** and arrows for the mount, then **Fire Mace** and no miracles for the king.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-sister for=83-r2-ariandel-boss}
+**Lightning Mace** in all three parts.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-demons for=84-r2-dreg-boss}
+**Lightning Mace**. Leave the fire one in your bag.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-dragon for=85-r2-ringed-dragon}
+**Lightning Mace**, on the head only.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-spear for=85-r2-ringed-spear}
+**Lightning Mace** and arrows.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-knight for=85-r2-ringed-knight}
+**Lightning Mace**, as last time.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-medals for=86-r2-farm-knights-offer}
+[Great Lightning Spear](db:spells/spell-great-lightning-spear) is for the collection. It costs 32 focus for little more than the arrow, so you needn't set it.
+::::
+
+::::note{#lightning-cleric-knight-note-r2-cinder for=90-r2-kiln-boss}
+**Lightning Mace** and [Sunlight Spear](db:spells/spell-sunlight-spear).
+
+:::plan
+Throw the big spear when a combo has just ended, never on the way in.
+:::
+::::
+
+::::note{#lightning-cleric-knight-note-r3-tree for=92-r3-settlement-tree}
+**Fire Mace** again.
+::::
+
+::::note{#lightning-cleric-knight-note-r3-goblet for=94-r3-lake-wolnir}
+Either mace on the bracelets. Save your focus.
+::::
+
+::::note{#lightning-cleric-knight-note-r3-armour for=96-r3-castle-armour}
+**Fire Mace**, no lightning miracles.
+::::
+
+::::note{#lightning-cleric-knight-note-r3-storm for=97-r3-peak-king}
+**Lightning Mace** for the dragon, **Fire Mace** for the king.
+::::
+
+::::note{#lightning-cleric-knight-note-r3-cinder for=100-r3-kiln-boss}
+**Lightning Mace** and Sunlight Spear, one last time.
 ::::
 
 :::step{#lightning-cleric-knight-second-mace kind=prep priority=recommended est=4m at="Greirat and Andre" after=10-shrine-1-andre before=10-shrine-1-greirat grants="A weapon that takes resins, and later your lightning mace" ifSkipped="You fight with the Fire Mace alone and need this mace before Part 35"}

@@ -227,7 +227,7 @@ Done when: you have the **Engraved Gauntlets**.
 ### Cross the hall to the new bonfire
 1. Go through the archway past the den. Leave the crystal spikes alone for now.
 2. Cross the walkway and open the door of the big building, but don't walk in.
-3. Clear the hall. Behind a bench on the right are a **Soul of a Hero** and Gold Pine Resin.
+3. Clear the hall. Behind a bench on the right are a **Soul of a Hero** and **4 Gold Pine Resins**.
 4. Remember the locked door on the **right**. You come back with its key.
 5. At the end are two levers and a ladder. Climb it, then climb down the ladder on the other side.
 6. Light **Lower Brightstone Cove**. Warp to Majula, give the **Estus Flask Shard** to the Emerald Herald and level up.

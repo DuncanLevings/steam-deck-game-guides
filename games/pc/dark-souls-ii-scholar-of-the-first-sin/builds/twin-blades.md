@@ -97,98 +97,98 @@ gear:
 - **Watch out for:** later playthroughs. :spoiler[Mytha and Freja] then want the Maces. :spoiler[The Covetous Demon] resists lightning and blunt hits, so stay with the Scimitars.
 ::::
 
-::::bracket{#twin-blades-b-12-24 stage=early levels="12–24"}
+::::bracket{#twin-blades-b-12-24 stage=early levels="12–24" after=05-heide}
 - **Attributes:** Strength **11** first, for two Shortswords. Then Vigor 10, Adaptability 10.
 - **Gear check:** two Shortswords in the stance, Scimitar +2 or +3.
 ::::
 
-::::bracket{#twin-blades-b-25-38 stage=early levels="25–38"}
+::::bracket{#twin-blades-b-25-38 stage=early levels="25–38" after=10-bastille-1}
 - **Attributes:** Vigor **15**, Intelligence 8 (every character needs it at the Wharf), then Dexterity **24**.
 - **Gear check:** Scimitar +3 and the Chloranthy Ring.
 ::::
 
-::::bracket{#twin-blades-b-39-50 stage=mid levels="39–50"}
+::::bracket{#twin-blades-b-39-50 stage=mid levels="39–50" after=13-sinners-rise}
 - **Attributes:** Adaptability **14** (Agility 92), Vigor 18, Endurance 10, Vitality 7.
 - **Gear check:** two Scimitars, both +3 or better, and a Mace.
 ::::
 
-::::bracket{#twin-blades-b-51-70 stage=mid levels="51–70"}
+::::bracket{#twin-blades-b-51-70 stage=mid levels="51–70" after=21-town-2}
 - **Attributes:** Adaptability **20** (Agility 96), Vigor 25, Endurance 16, Vitality 8.
 - **Gear check:** both Scimitars +6.
 ::::
 
-::::bracket{#twin-blades-b-71-84 stage=mid levels="71–84"}
+::::bracket{#twin-blades-b-71-84 stage=mid levels="71–84" after=28-grave-of-saints}
 - **Attributes:** Strength **18** for two Maces. Endurance 20, Vitality 11.
 - **Gear check:** both Scimitars +8 or better, one with lightning. Two Maces +3.
 ::::
 
-::::bracket{#twin-blades-b-85-110 stage=late levels="85–110"}
+::::bracket{#twin-blades-b-85-110 stage=late levels="85–110" after=39-throne-guards}
 - **Attributes:** Vigor **35**, Adaptability 24 (Agility 99), Endurance 24, Vitality 16, Dexterity 27.
 - **Gear check:** lightning on both Scimitars, one of them +10. Two Maces +6.
 - **Borrowed stats:** at level 110, change back to exactly this: Vigor 35, Endurance 24, Vitality 16, Attunement 6, Strength 18, Dexterity 27, Adaptability 24, Intelligence 8, Faith 5.
 ::::
 
-::::bracket{#twin-blades-b-111-135 stage=late levels="111–135"}
+::::bracket{#twin-blades-b-111-135 stage=late levels="111–135" after=50-eleum-souls}
 - **Attributes:** Vigor 40, Endurance **28**, Vitality 22, Strength 22, Dexterity 33.
 - **Gear check:** both Scimitars +10, Third Dragon Ring.
 - **Borrowed stats:** at level 135, change back to Vigor 40, Endurance 28, Vitality 22, Attunement 6, Strength 22, Dexterity 33, Adaptability 24, Intelligence 8, Faith 5. In between, never go below 18 Strength and 24 Dexterity.
 ::::
 
-::::bracket{#twin-blades-b-136-150 stage=late levels="136–150"}
+::::bracket{#twin-blades-b-136-150 stage=late levels="136–150" after=57-smithing}
 - **Attributes:** Vigor 48, Dexterity **40**.
 - **Gear check:** the Drangleic pieces and all weapons, under 70% load.
 ::::
 
-::::bracket{#twin-blades-b-151-170 stage=late levels="151 and up"}
+::::bracket{#twin-blades-b-151-170 stage=late levels="151 and up" after=81-r3-medals-2}
 - **Attributes:** Adaptability **32** (Agility 105), Faith 15 for a little more lightning, Vigor 50.
 - **Gear check:** the +2 rings from the second playthrough: Chloranthy, Royal Soldier's and Blades.
 ::::
 
 ::::loot{#twin-blades-loot-1 from=00-setup to=05-heide}
 - **Look for:** Titanite Shards. **Only the Scimitar** gets them. The Shortswords stay as they are.
-- **Equip if found:** the second **Shortsword**, [Chloranthy Ring](db:rings/ring-chloranthy-ring), [Life Ring](db:rings/ring-life-ring), Short Bow.
+- **Equip if found:** the second [Shortsword](step:03-forest-1-river), [Chloranthy Ring](step:03-forest-1-ballista), [Life Ring](step:03-forest-1-ballista), [Ring of Binding](step:05-heide-binding), Short Bow.
 - **Swap when:** you have 11 Strength. Then try the pair at once.
 ::::
 
 ::::loot{#twin-blades-loot-2 from=06-wharf to=09-pursuer}
 - **Look for:** Titanite Shards. Keep every one for the second Scimitar.
-- **Equip if found:** [Royal Soldier's Ring](db:rings/ring-royal-soldiers-ring), [Ring of Blades](db:rings/ring-ring-of-blades). Keep the **Drangleic** gear for later.
+- **Equip if found:** [Royal Soldier's Ring](step:06-wharf-branch), [Ring of Blades](step:09-pursuer-boss). Keep the **Drangleic** gear for later.
 - **Swap when:** nothing yet. Leave the Bandit Axe and the Greatsword.
 ::::
 
 ::::loot{#twin-blades-loot-3 from=10-bastille-1 to=16-skeleton-lords}
 - **Look for:** the second **Scimitar**, then Large Titanite Shards: **12** for the pair.
-- **Equip if found:** the Scimitar under the lift, the **Mace** in the Copse caves.
+- **Equip if found:** the [Scimitar](step:10-bastille-1-ship) under the lift, the [Mace](step:14-copse-1-caves) in the Copse caves.
 - **Swap when:** you have 24 Dexterity and both Scimitars. Drop the Shortswords then.
 ::::
 
 ::::loot{#twin-blades-loot-4 from=17-harvest-valley to=22-shaded-woods}
 - **Look for:** Titanite Chunks and Slabs. You need **12 chunks and 2 slabs** for the pair.
-- **Equip if found:** [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1), [Life Ring+1](db:rings/ring-life-ring-plus-1).
+- **Equip if found:** [Ring of Blades+1](step:19-iron-keep-1-pursuer), [Life Ring+1](step:19-iron-keep-1-life-ring).
 - **Swap when:** nothing. The Melu Scimitar is a single copy and needs a partner. Leave it.
 ::::
 
 ::::loot{#twin-blades-loot-5 from=23-shaded-ruins to=31-exiles}
 - **Look for:** **Boltstones**. One comes from a crystal lizard, the second from a shop.
-- **Equip if found:** [Chloranthy Ring+1](db:rings/ring-chloranthy-ring-plus-1), [Second Dragon Ring](db:rings/ring-second-dragon-ring).
+- **Equip if found:** [Chloranthy Ring+1](step:23-shaded-ruins-rings), [Second Dragon Ring](step:27-tseldora-2-tark).
 - **Swap when:** a boss resists lightning. That is what the Maces are for.
 ::::
 
 ::::loot{#twin-blades-loot-6 from=32-castle-1 to=41-dark-chasm}
 - **Look for:** the last chunk for the second Scimitar. Chloanne sells them after :spoiler[Velstadt].
-- **Equip if found:** [Royal Soldier's Ring+1](db:rings/ring-royal-soldiers-ring-plus-1), [Third Dragon Ring](db:rings/ring-third-dragon-ring).
+- **Equip if found:** [Royal Soldier's Ring+1](step:32-castle-1-statue-hall), [Third Dragon Ring](step:38-dragon-shrine-ring).
 - **Swap when:** your Vitality reaches 16. The Drangleic pieces then fit under 70%.
 ::::
 
 ::::loot{#twin-blades-loot-7 from=42-borrowed-stats to=59-before-ng}
 - **Look for:** nothing you must have. The DLC hands out more slabs and chunks for the Maces.
-- **Equip if found:** [Stone Ring](db:rings/ring-stone-ring). It helps light blades stagger enemies. It replaces the Royal Soldier's Ring if your load allows it.
+- **Equip if found:** [Stone Ring](step:59-before-ng-stone). It helps light blades stagger enemies. It replaces the Royal Soldier's Ring if your load allows it.
 - **Swap when:** a DLC knight won't flinch. Use the Maces or the Stone Ring.
 ::::
 
 ::::loot{#twin-blades-loot-8 from=60-r2-start to=72-r2-throne}
 - **Look for:** the +2 rings the route collects.
-- **Equip if found:** [Chloranthy Ring+2](db:rings/ring-chloranthy-ring-plus-2), [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2), [Royal Soldier's Ring+2](db:rings/ring-royal-soldiers-ring-plus-2).
+- **Equip if found:** [Chloranthy Ring+2](step:63-r2-copse-chariot), [Ring of Blades+2](step:68-r2-castle-pursuers), [Royal Soldier's Ring+2](step:69-r2-crypt-velstadt).
 - **Swap when:** each ring replaces its older version. The first one does the most for you.
 ::::
 
@@ -196,6 +196,350 @@ gear:
 - **Look for:** Sunlight Medals and Awestones for the route, not gear.
 - **Equip if found:** nothing new. Your weapons and rings are finished.
 - **Swap when:** a farm asks for item discovery gear. Put your own set back on for the bosses.
+::::
+
+::::note{#twin-blades-note-betwixt-character for=01-betwixt-character}
+Choose **Swordsman**, with the **Healing Wares**.
+::::
+
+::::note{#twin-blades-note-forest-1-river for=03-forest-1-river}
+Don't miss the **Shortsword** on the wall. It pairs with the one you started with.
+::::
+
+::::note{#twin-blades-note-forest-2-smith for=04-forest-2-smith}
+All shards go into the **Scimitar**, none into the Shortswords. Buy a **Mace** for 1,200 when you can: some bosses here fear blunt hits.
+::::
+
+::::note{#twin-blades-note-heide-boss for=05-heide-boss}
+Bought the **Mace**? Hold it in both hands. He takes more from blunt hits than from your blades.
+::::
+
+::::note{#twin-blades-note-town-1-upgrade for=08-town-1-upgrade}
+Take the **Scimitar** to +3, then stop. Keep every other shard for a second one.
+::::
+
+::::note{#twin-blades-note-pursuer-boss for=09-pursuer-boss}
+Use the **Mace** in both hands.
+
+:::plan
+Without a shield, roll past his shield side. Hit once after the last swing, or use the ballista.
+:::
+::::
+
+::::note{#twin-blades-note-pursuer-armour for=09-pursuer-armour}
+Take the set, but keep your light clothes on. It fits at 16 Vitality.
+::::
+
+::::note{#twin-blades-note-bastille-1-mcduff for=10-bastille-1-mcduff}
+Large Titanite Shards go into both **Scimitars**, one level each in turn. Leave the hammer: a Mace does its work.
+::::
+
+::::note{#twin-blades-note-bastille-1-ship for=10-bastille-1-ship}
+Don't skip this. The **Scimitar** in the cave completes your pair for the rest of the game.
+::::
+
+::::note{#twin-blades-note-bastille-2-sentinels for=11-bastille-2-sentinels}
+The **Mace** in both hands, with the **Gold Pine Resin**. It hits both their weaknesses.
+::::
+
+::::note{#twin-blades-note-belfry-luna-gargoyles for=12-belfry-luna-gargoyles}
+The **Mace** in both hands. Blades do less here.
+::::
+
+::::note{#twin-blades-note-copse-1-caves for=14-copse-1-caves}
+Take the **Mace**. Later you use two of them together.
+::::
+
+::::note{#twin-blades-note-purgatory-chariot for=15-purgatory-chariot}
+The **Scimitars**. Blunt hits do less here.
+
+:::plan
+One double swing after each breath or charge.
+:::
+::::
+
+::::note{#twin-blades-note-skeleton-lords-boss for=16-skeleton-lords-boss}
+The **Mace** in both hands. Blunt hits do half as much again.
+::::
+
+::::note{#twin-blades-note-harvest-valley-giants for=17-harvest-valley-giants}
+One **Titanite Chunk** for each **Scimitar**: both to +7, if they are at +6.
+::::
+
+::::note{#twin-blades-note-earthen-peak-covetous for=18-earthen-peak-covetous}
+The **Scimitars**. It is weak to blades, and blunt hits do little.
+::::
+
+::::note{#twin-blades-note-earthen-peak-mytha for=18-earthen-peak-mytha}
+The **Mace** does a little more than your blades here. The Scimitars also work.
+::::
+
+::::note{#twin-blades-note-iron-keep-1-smelter for=19-iron-keep-1-smelter}
+Blades do a little less than usual here, the **Mace** a little more. Take it if the pair drains you.
+::::
+
+::::note{#twin-blades-note-iron-keep-2-king for=20-iron-keep-2-king}
+The **Mace** does more than your blades here.
+
+:::plan
+Hit the resting hand twice, then move.
+:::
+::::
+
+::::note{#twin-blades-note-town-2-gilligan for=21-town-2-gilligan}
+Leave the **Melu Scimitar** in the bag. There is only one, and it needs a partner.
+::::
+
+::::note{#twin-blades-note-shaded-ruins-pots for=23-shaded-ruins-pots}
+The **Boltstone** is yours: lightning for the first **Scimitar** at the end of this part.
+::::
+
+::::note{#twin-blades-note-rosabeth-vengarl for=24-rosabeth-vengarl}
+Missed the Scimitar under the lift? He sells one for 7,500.
+::::
+
+::::note{#twin-blades-note-tseldora-1-congregation for=26-tseldora-1-congregation}
+Your **Scimitars**. The lightning one is right for the casters.
+::::
+
+::::note{#twin-blades-note-tseldora-2-crystals for=27-tseldora-2-crystals}
+Share the three chunks between the **Scimitars**. Keep the **Slab** for the first one that reaches +9.
+::::
+
+::::note{#twin-blades-note-tseldora-2-freja for=27-tseldora-2-freja}
+The two **Maces**. Lightning is weak here.
+
+:::plan
+One double swing on the head after each bite.
+:::
+::::
+
+::::note{#twin-blades-note-black-gulch-rotten for=30-black-gulch-rotten}
+The **Scimitars**. Slashes and lightning both do more, blunt hits less.
+::::
+
+::::note{#twin-blades-note-castle-1-riders for=32-castle-1-riders}
+The lightning **Scimitars**. It is a real weakness here.
+
+:::plan
+Hurt the walking one until the archer jumps down.
+:::
+::::
+
+::::note{#twin-blades-note-castle-2-prep for=33-castle-2-prep}
+Bring the two **Maces**, not the lightning blades.
+::::
+
+::::note{#twin-blades-note-castle-2-mirror for=33-castle-2-mirror}
+The two **Maces**. Lightning does almost nothing.
+
+:::plan
+The planted shield is your longest opening. Swing until your stamina is nearly gone.
+:::
+::::
+
+::::note{#twin-blades-note-crypt-velstadt for=35-crypt-velstadt}
+The lightning **Scimitars**.
+
+:::plan
+Spend your whole green bar while he kneels.
+:::
+::::
+
+::::note{#twin-blades-note-crypt-return for=35-crypt-return}
+Buy the last chunk from Chloanne for 6,000. It finishes the second **Scimitar**, with a Slab.
+::::
+
+::::note{#twin-blades-note-throne-guards-boss for=39-throne-guards-boss}
+The lightning **Scimitars** for both.
+::::
+
+::::note{#twin-blades-note-dark-chasm-boss for=41-dark-chasm-boss}
+The lightning **Scimitars**. It is the only weak point.
+::::
+
+::::note{#twin-blades-note-borrowed-stats-second for=42-borrowed-stats-second}
+At level 110, change back to Vigor **35**, Endurance **24**, Vitality **16**, Attunement 6, Strength **18**, Dexterity **27**, Adaptability **24**, Intelligence 8, Faith 5. Never go below 18 Strength and 24 Dexterity, or your pairs fall apart.
+::::
+
+::::note{#twin-blades-note-shulva-2-sinh for=44-shulva-2-sinh}
+The lightning **Scimitars**, with the **Maces** as your second set when they wear down.
+::::
+
+::::note{#twin-blades-note-shulva-3-boss for=45-shulva-3-boss}
+The **Maces** for the armoured one, who shrugs off lightning. The Scimitars for the other two.
+::::
+
+::::note{#twin-blades-note-brume-2-fume for=47-brume-2-fume}
+Your pair is fine, but your gaps are short.
+
+:::plan
+One double swing, never two.
+:::
+::::
+
+::::note{#twin-blades-note-brume-3-demon for=48-brume-3-demon}
+The lightning **Scimitars**. It is a real weakness here.
+::::
+
+::::note{#twin-blades-note-brume-3-alonne for=48-brume-3-alonne}
+Your pair is fine.
+
+:::plan
+One double swing after the slide, never two.
+:::
+::::
+
+::::note{#twin-blades-note-eleum-3-king for=51-eleum-3-king}
+The lightning **Scimitars**. You don't need a resin.
+::::
+
+::::note{#twin-blades-note-smithing-stones for=57-smithing-stones}
+Pick a **Scimitar** that isn't at +10 yet. If both are, take a Mace.
+::::
+
+::::note{#twin-blades-note-throne-nashandra for=58-throne-nashandra}
+The lightning **Scimitars**. They are right for both fights here.
+::::
+
+::::note{#twin-blades-note-throne-aldia for=58-throne-aldia}
+The lightning **Scimitars**: slashes and lightning are both weaknesses.
+
+:::plan
+One double swing as soon as the coat of fire goes out.
+:::
+::::
+
+::::note{#twin-blades-note-before-ng-fume for=59-before-ng-fume}
+The same answer as last time: the pair, one double swing for each opening.
+::::
+
+::::note{#twin-blades-note-r2-start-pursuer for=60-r2-start-pursuer}
+The lightning **Scimitars** now, not the Mace.
+::::
+
+::::note{#twin-blades-note-r2-start-dragonrider for=60-r2-start-dragonrider}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-wharf-gargoyles for=61-r2-wharf-gargoyles}
+The two **Maces**.
+::::
+
+::::note{#twin-blades-note-r2-copse-chariot for=63-r2-copse-chariot}
+The lightning **Scimitars**, not the Maces. The ring it drops goes on at once.
+::::
+
+::::note{#twin-blades-note-r2-copse-lords for=63-r2-copse-lords}
+The two **Maces**.
+::::
+
+::::note{#twin-blades-note-r2-peak-covetous for=64-r2-peak-covetous}
+The **Scimitars**. He resists their lightning, but blades still beat the Maces.
+::::
+
+::::note{#twin-blades-note-r2-peak-mytha for=64-r2-peak-mytha}
+The two **Maces**. She resists the lightning your blades have now.
+::::
+
+::::note{#twin-blades-note-r2-keep-smelter for=65-r2-keep-smelter}
+The two **Maces**.
+::::
+
+::::note{#twin-blades-note-r2-keep-king for=65-r2-keep-king}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-woods-congregation for=66-r2-woods-congregation}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-woods-freja for=66-r2-woods-freja}
+The two **Maces** on the heads.
+::::
+
+::::note{#twin-blades-note-r2-gutter-rotten for=67-r2-gutter-rotten}
+The lightning **Scimitars**, not the Maces.
+::::
+
+::::note{#twin-blades-note-r2-castle-pursuers for=68-r2-castle-pursuers}
+The lightning **Scimitars**.
+
+:::plan
+One double swing at the nearer one, then move. A second swing leaves no stamina for the other.
+:::
+::::
+
+::::note{#twin-blades-note-r2-castle-riders for=68-r2-castle-riders}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-castle-mirror for=68-r2-castle-mirror}
+The two **Maces**. Lightning is wasted.
+::::
+
+::::note{#twin-blades-note-r2-crypt-velstadt for=69-r2-crypt-velstadt}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-tower-depths-fume for=71-r2-tower-depths-fume}
+One double swing for each opening.
+::::
+
+::::note{#twin-blades-note-r2-throne-guards for=72-r2-throne-guards}
+The lightning **Scimitars** for both.
+::::
+
+::::note{#twin-blades-note-r2-throne-nashandra for=72-r2-throne-nashandra}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r2-throne-aldia for=72-r2-throne-aldia}
+The lightning **Scimitars**, never the Maces.
+::::
+
+::::note{#twin-blades-note-r3-coast-dragonrider for=73-r3-coast-dragonrider}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r3-keep-1-lords for=75-r3-keep-1-lords}
+The two **Maces**.
+::::
+
+::::note{#twin-blades-note-r3-keep-1-covetous for=75-r3-keep-1-covetous}
+The **Scimitars**, not the Maces.
+::::
+
+::::note{#twin-blades-note-r3-keep-1-mytha for=75-r3-keep-1-mytha}
+The two **Maces**.
+::::
+
+::::note{#twin-blades-note-r3-keep-2-king for=76-r3-keep-2-king}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r3-woods-chapel for=77-r3-woods-chapel}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r3-woods-freja for=77-r3-woods-freja}
+The two **Maces** on the heads.
+::::
+
+::::note{#twin-blades-note-r3-gutter-rotten for=78-r3-gutter-rotten}
+The lightning **Scimitars**, not the Maces.
+::::
+
+::::note{#twin-blades-note-r3-king-road-riders for=82-r3-king-road-riders}
+The lightning **Scimitars**.
+::::
+
+::::note{#twin-blades-note-r3-king-road-mirror for=82-r3-king-road-mirror}
+The two **Maces**.
+::::
+
+::::note{#twin-blades-note-r3-king-velstadt for=82-r3-king-velstadt}
+The lightning **Scimitars**.
 ::::
 
 :::step{#twin-blades-shortswords kind=prep priority=recommended est=4m after=03-forest-1-river before=04-forest-2 at="Cardinal Tower bonfire" learn="hb:02-combat#two-weapons-at-once" grants="The two-weapon stance from the first area" ifSkipped="You fight with one Scimitar until the Lost Bastille"}

@@ -60,7 +60,7 @@ Done when: it's dead.
 ### Meet the talking mushroom
 1. Rest at the bonfire in the circle. A Humanity lies behind the big stone on the right.
 2. Talk to **Elizabeth**, a mushroom as tall as you, and say **yes**.
-3. She sells Dusk's spells at the same prices, and Repair Powder.
+3. She sells Dusk's spells at the same prices, Repair Powder and 6 **Gold Pine Resins** at 1,000 each.
 
 Done when: you've spoken to Elizabeth.
 :::

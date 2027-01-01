@@ -42,7 +42,7 @@ goals:
 gear:
   - slot: Main weapon
     tiers:
-      - { stage: early, item: "**Battle Axe** with the Fire Gem, +1. Then the **Large Club** in both hands", via: "step:08-settlement-3-roof", fallback: "The axe alone" }
+      - { stage: early, item: "**Large Club** in both hands. Until you find it, the **Battle Axe** with the Fire Gem, +1", via: "step:08-settlement-3-roof", fallback: "The axe alone" }
       - { stage: mid, item: "**Great Club**, Heavy, +3 to +10", via: "step:heavy-strength-great-club", fallback: "The Large Club, Heavy, with the same upgrades" }
       - { stage: late, item: "**Great Club**, Heavy, +10", via: "step:47-peak-2-shop", fallback: "The same club at +9" }
   - slot: Second weapon
@@ -108,52 +108,52 @@ gear:
 - **Watch out for:** more load than you think. The second weapon in a slot counts even when you never use it.
 ::::
 
-::::bracket{#heavy-strength-b-7-20 stage=early levels="7–20"}
+::::bracket{#heavy-strength-b-7-20 stage=early levels="7–20" after=04-high-wall-2}
 - **Attributes:** Vigor **22**, Endurance **15**, Strength **18**. Take Vigor first, then Strength.
 - **Gear check:** Battle Axe with fire at **+1**. All other shards in your bag. Everything you wear and hold under **35** weight.
 ::::
 
-::::bracket{#heavy-strength-b-21-32 stage=early levels="21–32"}
+::::bracket{#heavy-strength-b-21-32 stage=early levels="21–32" after=13-sage}
 - **Attributes:** Strength **24**, Vigor **24**, Endurance **17**, Vitality **13**.
 - **Gear check:** Large Club in both hands from Part 8, with the demon's Fire Gem. Then the **Great Club** at +3. With it and your rings, armour may weigh **22**.
 ::::
 
-::::bracket{#heavy-strength-b-33-43 stage=mid levels="33–43"}
+::::bracket{#heavy-strength-b-33-43 stage=mid levels="33–43" after=25-lake-1}
 - **Attributes:** Vigor **27**, Strength **28**, Endurance **19**, Vitality **14**, Dexterity **10** for the Greatsword.
 - **Gear check:** Great Club **+4** before the first Lord and **+6** at the lake. Armour up to **23** with the club, only **15** with the Greatsword.
 ::::
 
-::::bracket{#heavy-strength-b-44-57 stage=mid levels="44–57"}
+::::bracket{#heavy-strength-b-44-57 stage=mid levels="44–57" after=33-yhorm}
 - **Attributes:** Strength **34**, Vigor **29**, Endurance **21**, Vitality **18**.
 - **Gear check:** Great Club **+7**, Greatsword **+6**. Armour up to **25** with the club. With the Greatsword a little over **17**, so only the helmet stays off.
 ::::
 
-::::bracket{#heavy-strength-b-58-72 stage=mid levels="58–72"}
+::::bracket{#heavy-strength-b-58-72 stage=mid levels="58–72" after=41-castle-1}
 - **Attributes:** Strength **40**, Vigor **32**, Endurance **24**, Vitality **21**.
 - **Gear check:** [Ring of Favor](db:rings/ring-ring-of-favor) and [Prisoner's Chain](db:rings/ring-prisoners-chain) on. Great Club **+8**, then +10 in the castle. Armour up to **24** even with a weapon of 20.
 ::::
 
-::::bracket{#heavy-strength-b-73-87 stage=late levels="73–87"}
+::::bracket{#heavy-strength-b-73-87 stage=late levels="73–87" after=47-peak-2}
 - **Attributes:** Vigor **36**, Endurance **28**, Strength **43**, Vitality **25**. Your damage is nearly done, so health comes first.
 - **Gear check:** Great Club **+10** and greataxe **+5**, one in your hands and one in the bag. Armour up to **27**.
 ::::
 
-::::bracket{#heavy-strength-b-88-107 stage=late levels="88–107"}
+::::bracket{#heavy-strength-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Vigor **40**, Strength **50**, Endurance **33**, Vitality **29**.
 - **Gear check:** [Ring of Favor+3](db:rings/ring-ring-of-favor-plus-3), then [Havel's Ring+3](db:rings/ring-havels-ring-plus-3). With 29 Vitality and all four rings, both weapons fit with **30** weight of armour.
 ::::
 
-::::bracket{#heavy-strength-b-108-122 stage=late levels="108–122"}
+::::bracket{#heavy-strength-b-108-122 stage=late levels="108–122" after=80-r2-anor-londo}
 - **Attributes:** Vigor **43**, Endurance **37**, Strength **55**, Vitality **32**.
 - **Gear check:** the full Dragonslayer armour fits beside both weapons now. Armour up to **32**.
 ::::
 
-::::bracket{#heavy-strength-b-123-137 stage=late levels="123–137"}
+::::bracket{#heavy-strength-b-123-137 stage=late levels="123–137" after=90-r2-kiln}
 - **Attributes:** Vigor **46**, Endurance **40**, Strength **60**, Vitality **36**.
 - **Gear check:** the same four rings. Armour up to **36**.
 ::::
 
-::::bracket{#heavy-strength-b-138-152 stage=late levels="138–152"}
+::::bracket{#heavy-strength-b-138-152 stage=late levels="138–152" after=100-r3-kiln}
 - **Attributes:** Vigor **50**, Strength **66**, Vitality **41**. In both hands, 66 counts as 99, so more Strength does nothing.
 - **Gear check:** the same weapons. Armour up to **40**, which fits nearly any set.
 ::::
@@ -167,14 +167,14 @@ gear:
 
 ::::loot{#heavy-strength-loot-2 from=08-settlement-3 to=13-sage}
 - **Look for:** the demon's **Fire Gem**. Your burial gift was the first, so this one is spare.
-- **Equip if found:** the **Large Club** from [the same courtyard](step:08-settlement-3-roof), then the [Chloranthy Ring](db:rings/ring-chloranthy-ring).
+- **Equip if found:** the [Large Club](step:08-settlement-3-roof) from the same courtyard, then the [Chloranthy Ring](step:08-settlement-3-chloranthy).
 - **Swap when:** you own the [Great Club](step:12-woods-guards) and Andre has the coal.
 - **Keep:** the tree's sword is for the collection only.
 ::::
 
 ::::loot{#heavy-strength-loot-3 from=14-cathedral-1 to=21-before-catacombs}
 - **Look for:** Large Titanite Shards for the Great Club, then the **Greatsword** [in the swamp](step:18-farron-1-flame1).
-- **Equip if found:** [Lloyd's Sword Ring](db:rings/ring-lloyds-sword-ring) and [Life Ring](db:rings/ring-life-ring).
+- **Equip if found:** [Lloyd's Sword Ring](step:14-cathedral-1-balcony) and [Life Ring](step:18-farron-1-shop).
 - **Swap when:** your load allows it: the Greatsword wants lighter armour. Put your second Heavy Gem on it, from Hawkwood or the lizard [near the dead dragon](step:19-farron-2-dragon).
 - **Keep:** Twinkling Titanite and scales. Your clubs don't take them, but the greataxe needs 15 scales.
 ::::
@@ -210,6 +210,300 @@ gear:
 - **Look for:** nothing new for this build.
 - **Equip if found:** [Life Ring+3](step:96-r3-castle-life), when your load leaves Havel's place free.
 - **Swap when:** nothing. The rings of this playthrough are for the collection.
+::::
+
+::::note{#heavy-strength-note-first-shards for=04-high-wall-2-andre}
+The **Battle Axe** gets **2** shards for **+1**, and nothing more. Every other shard waits for the Great Club.
+::::
+
+::::note{#heavy-strength-note-gate for=05-vordt-boss}
+Leave the axe. Take the plain **Club** in both hands and put **Gold Pine Resin** on it. Your burning axe can't take the resin.
+::::
+
+::::note{#heavy-strength-note-heavy-gem for=07-settlement-2-tunnel}
+The lizard's **Heavy Gem** is for your Great Club. Don't use it for anything else.
+::::
+
+::::note{#heavy-strength-note-demon for=08-settlement-3-demon}
+Your burning axe does little here. Take the plain **Club** in both hands and let your partner do most of the work.
+::::
+
+::::note{#heavy-strength-note-roof for=08-settlement-3-roof}
+Put the axe and the shield in your bag when you equip the Large Club. All three together are over **70%** load.
+
+Save the **4 Human Pine Resin** for a later boss that is weak to dark.
+::::
+
+::::note{#heavy-strength-note-tree for=09-greatwood-boss}
+Take the burning **Battle Axe** out again, without resin. Its fire is exactly right here.
+::::
+
+::::note{#heavy-strength-note-fire-gem for=10-shrine-1-andre}
+Put the demon's **Fire Gem** on the **Large Club**. Give it no shards: they are for the Great Club, which comes in Part 12.
+::::
+
+::::note{#heavy-strength-note-hold-shards for=11-road-spend}
+Skip the **+3** here. Your shards wait for the Great Club, one part from now. Spend the souls on **Strength**.
+::::
+
+::::note{#heavy-strength-note-great-club for=12-woods-guards}
+The **Great Club** they drop is your weapon for the rest of the game.
+::::
+
+::::note{#heavy-strength-note-crowd for=16-deacons-boss}
+The Great Club is right for a crowd: any plain blow does extra here.
+
+:::plan
+One sweep, then move. Never stand for a second swing with people behind you.
+:::
+::::
+
+::::note{#heavy-strength-note-stray for=19-farron-2-demon}
+Your **Great Club** is the best kind of weapon for this one. Swing it without resin: fire and lightning do little.
+::::
+
+::::note{#heavy-strength-note-second-gem for=19-farron-2-dragon}
+This **Heavy Gem** goes on the **Greatsword** from the swamp. If Hawkwood already gave you one, this one is spare.
+::::
+
+::::note{#heavy-strength-note-watchers for=20-watchers-boss}
+Great Club with **Gold Pine Resin**. The Handmaid has three, or use the Bundles from the white tree.
+
+:::plan
+One blow after his long slide, then out.
+:::
+::::
+
+::::note{#heavy-strength-note-wolnir for=23-wolnir-boss}
+Crushing blows work best here, so take the **Great Club**, not the Greatsword. No resin needed.
+::::
+
+::::note{#heavy-strength-note-beast for=24-irithyll-gate-beast}
+Put **Charcoal Pine Resin** on the Great Club.
+::::
+
+::::note{#heavy-strength-note-demon-king for=26-lake-2-boss}
+Great Club or Greatsword, with **Gold Pine Resin** if you have one. No Charcoal: he hardly feels fire.
+::::
+
+::::note{#heavy-strength-note-pontiff for=29-pontiff-boss}
+No resin is needed here. One of your hardest fights, because he leaves short gaps.
+
+:::plan
+One blow after the overhead slam or from behind, never two. Let the helper hold him.
+:::
+::::
+
+::::note{#heavy-strength-note-chunks for=30-dungeon-1-giant}
+Both **Titanite Chunks** from this room go into the Great Club. They make **+7**.
+::::
+
+::::note{#heavy-strength-note-gold for=31-dungeon-2-dusk}
+Give the **Xanthous Ashes** to the Shrine Handmaid on your next visit. She then sells **Gold Pine Resin** without limit, for 1,000 souls.
+::::
+
+::::note{#heavy-strength-note-slab for=31-dungeon-2-siegward}
+This **Titanite Slab** is for the **Great Club**, once it is at +9.
+::::
+
+::::note{#heavy-strength-note-machete for=33-yhorm-trade}
+Give the machete no **Titanite Scales**. Your next big weapon needs **15**.
+::::
+
+::::note{#heavy-strength-note-aldrich for=36-aldrich-boss}
+Great Club with **Charcoal Pine Resin**.
+::::
+
+::::note{#heavy-strength-note-dancer for=37-dancer-boss}
+Put **Human Pine Resin** on the Great Club. This is what you saved it for.
+
+:::plan
+One blow from behind, then walk on round her. A second swing gets you hit.
+:::
+::::
+
+::::note{#heavy-strength-note-dark-resin for=39-garden-pool}
+Save the **Human Pine Resin** you find here. A later boss is weak to dark in its second half.
+::::
+
+::::note{#heavy-strength-note-garden for=39-garden-boss}
+**Gold Pine Resin** on the Great Club or the Greatsword. It does more here than anywhere else so far.
+::::
+
+::::note{#heavy-strength-note-champion for=40-untended-boss}
+**Gold Pine Resin** on your weapon.
+
+:::plan
+He hardly pauses. One blow after the long overhead swing, then roll again.
+:::
+::::
+
+::::note{#heavy-strength-note-armour for=42-castle-2-boss}
+Take the **Great Club**, not the Greatsword: crushing blows get through best. Use **Charcoal Pine Resin**, never Gold.
+::::
+
+::::note{#heavy-strength-note-princes for=45-princes-boss}
+Take the **greataxe**. Its lightning suits the elder, and its plain weight suits the younger. It takes no resin.
+::::
+
+::::note{#heavy-strength-note-storm for=47-peak-2-boss}
+**Greataxe** for the first half. For the second, change to the **Great Club** in the menu and use **Human Pine Resin**. Lightning is wasted there.
+::::
+
+::::note{#heavy-strength-note-hammer for=48-dragon-duel-knight}
+Morne's hammer is for the collection. It asks for **30 Faith** and is no stronger than your club.
+::::
+
+::::note{#heavy-strength-note-cold for=51-ariandel-1-ready}
+The Bundles work on the Great Club, not on the greataxe.
+::::
+
+::::note{#heavy-strength-note-gravetender for=53-gravetender-boss}
+Great Club with **Charcoal Pine Resin**. Renew it before the second enemy arrives.
+::::
+
+::::note{#heavy-strength-note-friede for=54-friede-boss}
+Bring the **greataxe**.
+
+:::plan
+Press hard in the second part, when the giant stands still. In the third, one swing after a long combo, then distance.
+:::
+::::
+
+::::note{#heavy-strength-note-demons for=57-demon-prince-boss}
+Either big weapon works. Leave Charcoal at home.
+
+:::plan
+Stay with one demon and give it one blow each time it pauses.
+:::
+::::
+
+::::note{#heavy-strength-note-midir for=60-midir-boss}
+His body halves your damage, whichever weapon you bring. Take the one you like better and be patient.
+
+:::plan
+Swing only at the head, once after each pair of swipes.
+:::
+::::
+
+::::note{#heavy-strength-note-halflight for=61-halflight-boss}
+Bring the **greataxe**: lightning is his weak point.
+
+:::plan
+Keep it in both hands. He parries slow one-handed swings.
+:::
+::::
+
+::::note{#heavy-strength-note-gael for=62-gael-boss}
+He takes off about a third of everything you do. Neither weapon changes that, so plan for a long fight.
+::::
+
+::::note{#heavy-strength-note-resins for=69-before-ng-check}
+Stock up on resins for the club: about ten **Charcoal Pine Resin**, some **Gold Pine Resin** and a few **Human Pine Resin** (**Patches**, 1,500 souls). The Handmaid loses her stock when the next journey starts.
+::::
+
+::::note{#heavy-strength-note-r2-start for=70-r2-start-boss}
+**Greataxe**. Its lightning hits his weak point.
+::::
+
+::::note{#heavy-strength-note-r2-gate for=71-r2-high-wall-boss}
+Great Club with **Human Pine Resin**. He is weak to dark, and crushing blows get through better than blades.
+::::
+
+::::note{#heavy-strength-note-r2-tree for=72-r2-settlement-boss}
+Great Club with **Charcoal Pine Resin**. The greataxe takes no fire.
+::::
+
+::::note{#heavy-strength-note-r2-watchers for=75-r2-farron-boss}
+**Greataxe**, for its lightning.
+::::
+
+::::note{#heavy-strength-note-r2-goblet for=77-r2-catacombs-boss}
+**Great Club**, not the greataxe. He resists lightning and takes most from crushing blows.
+::::
+
+::::note{#heavy-strength-note-r2-lord for=80-r2-anor-londo-boss}
+Great Club with **Charcoal Pine Resin**.
+::::
+
+::::note{#heavy-strength-note-r2-dancer for=81-r2-castle-dancer}
+Great Club with **Human Pine Resin**, if you have one left.
+::::
+
+::::note{#heavy-strength-note-r2-king for=81-r2-castle-king}
+**Greataxe**. Lightning hurts him most.
+::::
+
+::::note{#heavy-strength-note-r2-champion for=81-r2-castle-champion}
+**Greataxe**, for its lightning.
+::::
+
+::::note{#heavy-strength-note-r2-armour for=81-r2-castle-armour}
+**Great Club** with **Charcoal Pine Resin**. Leave the greataxe.
+::::
+
+::::note{#heavy-strength-note-r2-princes for=82-r2-archives-boss}
+**Greataxe** again, for both brothers.
+::::
+
+::::note{#heavy-strength-note-r2-storm for=82-r2-archives-storm}
+Greataxe for the mount, Great Club with **Human Pine Resin** for the rider. Both fit in your slots now.
+::::
+
+::::note{#heavy-strength-note-r2-sister for=83-r2-ariandel-boss}
+**Greataxe**, above all for the giant in part two.
+::::
+
+::::note{#heavy-strength-note-r2-spear for=85-r2-ringed-spear}
+**Greataxe**, in both hands. Lightning is his weak point.
+::::
+
+::::note{#heavy-strength-note-r2-kiln for=90-r2-kiln-boss}
+**Greataxe**. Its lightning gets through a little better than plain blows.
+::::
+
+::::note{#heavy-strength-note-r3-start for=91-r3-start-gundyr}
+**Greataxe**, for its lightning.
+::::
+
+::::note{#heavy-strength-note-r3-gate for=91-r3-start-vordt}
+**Great Club**, with **Human Pine Resin** if you have any left.
+::::
+
+::::note{#heavy-strength-note-r3-tree for=92-r3-settlement-tree}
+Great Club with **Charcoal Pine Resin**.
+::::
+
+::::note{#heavy-strength-note-r3-watchers for=93-r3-cathedral-watchers}
+**Greataxe**, for its lightning.
+::::
+
+::::note{#heavy-strength-note-r3-goblet for=94-r3-lake-wolnir}
+**Great Club**. Crushing blows break the bracelets fastest.
+::::
+
+::::note{#heavy-strength-note-r3-lord for=95-r3-irithyll-aldrich}
+Great Club with **Charcoal Pine Resin**.
+::::
+
+::::note{#heavy-strength-note-r3-king for=96-r3-castle-oceiros}
+**Greataxe**. Lightning hurts him most.
+::::
+
+::::note{#heavy-strength-note-r3-champion for=96-r3-castle-champion}
+**Greataxe**, for its lightning.
+::::
+
+::::note{#heavy-strength-note-r3-armour for=96-r3-castle-armour}
+**Great Club** with **Charcoal Pine Resin**. The greataxe wastes its lightning.
+::::
+
+::::note{#heavy-strength-note-r3-princes for=97-r3-peak-princes}
+**Greataxe** for both brothers.
+::::
+
+::::note{#heavy-strength-note-r3-storm for=97-r3-peak-king}
+Greataxe first, then the Great Club against the rider.
 ::::
 
 :::step{#heavy-strength-great-club kind=prep priority=required est=5m after=13-sage-errands before=14-cathedral-1 at="Andre, Firelink Shrine" learn="hb:06-infusions#which-infusion-suits-which-stats,hb:03-stats#equipment-load" grants="Your weapon for the rest of the game"}

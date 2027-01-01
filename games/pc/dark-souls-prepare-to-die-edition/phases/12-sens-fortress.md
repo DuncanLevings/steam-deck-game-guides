@@ -27,7 +27,7 @@ Done when: you've crossed both bridges.
 ### Free Big Hat Logan
 1. A snake soldier leans on the wall in the next room. Get his attention and let his swing **break the wall**.
 2. Behind it are cages. Open Logan's with the **Master Key**. Without it, come back with the Cage Key from later in this phase.
-3. Talk to him until he repeats himself.
+3. Talk to him until he repeats himself. He moves to Firelink Shrine and sells sorceries there from **15 Intelligence**. No sorcerer? Skip that shop, he sells them again later.
 4. The other cage has a Soul of a Hero.
 
 Done when: Logan is free.

@@ -28,7 +28,7 @@ Lautrec must be out of his cell by now.
 1. Run between its legs and hit one ankle from behind.
 2. When it stumbles, keep hitting the same leg. It can fall, and even fall off the edge.
 3. Stay near the middle, never with your back to the drop.
-4. Blunt weapons work best. It resists lightning, fire and magic.
+4. Blunt weapons work best, then lightning, fire and magic. Swords and spears do the least.
 :::
 
 Done when: it is dead and you have the **Core**.

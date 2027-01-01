@@ -62,7 +62,7 @@ gear:
     tiers:
       - { stage: early, item: "The **northern** armour you start in, 22 weight. Without its helmet while you carry axe and shield too", via: "You wear it", fallback: "Anything under 70% load" }
       - { stage: mid, item: "Northern armour, or the **Knight** armour (25.8) from Greirat from level 44", via: "You start with the northern set", fallback: "**Nameless Knight Set**, 21.5 weight" }
-      - { stage: late, item: "Knight armour. The **Dragonslayer** armour (31.6) from about level 125", via: "step:47-peak-2-hoard", fallback: "Northern armour" }
+      - { stage: late, item: "**Dragonslayer** armour, 31.6 weight, from about level 125. Until then the Knight armour", via: "step:47-peak-2-hoard", fallback: "Northern armour" }
   - slot: Rings
     tiers:
       - { stage: early, item: "[Chloranthy Ring](db:rings/ring-chloranthy-ring) and the [Blue Tearstone Ring](db:rings/ring-blue-tearstone-ring)", via: "step:08-settlement-3-chloranthy", fallback: "Any ring you find" }
@@ -116,64 +116,64 @@ gear:
 - **Watch out for:** the spin. You can't stop it once it starts, so never use it beside a drop or in front of a boss that is ready to strike.
 ::::
 
-::::bracket{#halberdier-b-7-15 stage=early levels="7–15"}
+::::bracket{#halberdier-b-7-15 stage=early levels="7–15" after=02-firelink}
 - **Attributes:** Dexterity **12** first, then Vigor **19**.
 - **Gear check:** Halberd with fire at **+1**. Everything you wear and hold under **35** weight.
 ::::
 
-::::bracket{#halberdier-b-16-24 stage=early levels="16–24"}
+::::bracket{#halberdier-b-16-24 stage=early levels="16–24" after=06-settlement-1}
 - **Attributes:** Vigor **22**, Strength **18**, Dexterity **14**, Endurance **14**.
 - **Gear check:** the first Halberd still at **+1**. All other shards wait for the red one, which needs **14** in both stats.
 ::::
 
-::::bracket{#halberdier-b-25-32 stage=early levels="25–32"}
+::::bracket{#halberdier-b-25-32 stage=early levels="25–32" after=13-sage}
 - **Attributes:** Strength **22**, Vigor **24**, Endurance **16**.
 - **Gear check:** Red Hilted Halberd, Heavy, **+3** before the Cathedral. Armour up to **25**.
 ::::
 
-::::bracket{#halberdier-b-33-43 stage=mid levels="33–43"}
+::::bracket{#halberdier-b-33-43 stage=mid levels="33–43" after=25-lake-1}
 - **Attributes:** Vigor **27**, Strength **26**, Endurance **18**, Vitality **13**.
 - **Gear check:** red halberd **+4** before the first Lord, **+6** at the lake. Armour up to **26**.
 ::::
 
-::::bracket{#halberdier-b-44-57 stage=mid levels="44–57"}
+::::bracket{#halberdier-b-44-57 stage=mid levels="44–57" after=33-yhorm}
 - **Attributes:** Strength **30**, Vigor **29**, Endurance **20**, Vitality **17**, Dexterity **16**.
 - **Gear check:** red halberd **+7**. Armour up to **29**.
 ::::
 
-::::bracket{#halberdier-b-58-70 stage=mid levels="58–70"}
+::::bracket{#halberdier-b-58-70 stage=mid levels="58–70" after=40-untended}
 - **Attributes:** Strength **34**, Vigor **32**, Endurance **22**, Vitality **19**, Dexterity **18** for the glaive.
 - **Gear check:** red halberd **+8**, [Ring of Favor](db:rings/ring-ring-of-favor) on. Then the castle brings **+10**.
 ::::
 
-::::bracket{#halberdier-b-71-87 stage=late levels="71–87"}
+::::bracket{#halberdier-b-71-87 stage=late levels="71–87" after=47-peak-2}
 - **Attributes:** Strength **40**, Vigor **35**, Endurance **25**, Dexterity **22**, Vitality **20**.
 - **Gear check:** red halberd **+10**, glaive **+5**, [Prisoner's Chain](db:rings/ring-prisoners-chain) on. With both weapons in your slots, armour up to **26**.
 ::::
 
-::::bracket{#halberdier-b-88-107 stage=late levels="88–107"}
+::::bracket{#halberdier-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Vigor **40**, Endurance **30**, Dexterity **30**, Vitality **22**.
 - **Gear check:** the +3 rings of the last expansion. Armour up to **29**. At Dexterity 30, change the red halberd to **Refined**.
 ::::
 
-::::bracket{#halberdier-b-108-122 stage=late levels="108–122"}
+::::bracket{#halberdier-b-108-122 stage=late levels="108–122" after=80-r2-anor-londo}
 - **Attributes:** Dexterity **40**, Endurance **34**, Vitality **23**.
 - **Gear check:** both halberds finished. Armour up to **30**.
 ::::
 
-::::bracket{#halberdier-b-123-137 stage=late levels="123–137"}
+::::bracket{#halberdier-b-123-137 stage=late levels="123–137" after=90-r2-kiln}
 - **Attributes:** Vigor **45**, Endurance **38**, Vitality **29**.
 - **Gear check:** the Dragonslayer armour fits now. Armour up to **34**.
 ::::
 
-::::bracket{#halberdier-b-138-152 stage=late levels="138–152"}
+::::bracket{#halberdier-b-138-152 stage=late levels="138–152" after=100-r3-kiln}
 - **Attributes:** Vigor **50**, Endurance **40**, Vitality **37**.
 - **Gear check:** armour up to **40**, which fits nearly any set.
 ::::
 
 ::::loot{#halberdier-loot-1 from=00-setup to=07-settlement-2}
 - **Look for:** **Titanite Shards**. The first Halberd gets two, and no more.
-- **Equip if found:** the [Blue Tearstone Ring](db:rings/ring-blue-tearstone-ring).
+- **Equip if found:** the [Blue Tearstone Ring](step:04-high-wall-2-greirat).
 - **Swap when:** not yet. The **Lucerne** strikes about as hard as your Halberd and has a spinning skill, but it would cost you the shards.
 - **Keep:** the **Red Hilted Halberd** and, just past it, the lizard's **Heavy Gem**, both from [the tunnel under the settlement](step:07-settlement-2-tunnel).
 ::::
@@ -224,6 +224,274 @@ gear:
 - **Look for:** nothing new for this build.
 - **Equip if found:** [Life Ring+3](step:96-r3-castle-life), when weapon hits aren't what kills you.
 - **Swap when:** nothing. Your halberds are finished.
+::::
+
+::::note{#halberdier-note-first-halberd for=04-high-wall-2-andre}
+The first Halberd stops at **+1**. Keep every other shard for the red one.
+::::
+
+::::note{#halberdier-note-gate for=05-vordt-boss}
+Your burning Halberd does little here. Take the plain **Battle Axe** in both hands and put **Gold Pine Resin** on it.
+::::
+
+::::note{#halberdier-note-red-halberd for=07-settlement-2-tunnel}
+The **Red Hilted Halberd** is your weapon for the rest of the game, and the lizard's **Heavy Gem** is for it. Keep both.
+::::
+
+::::note{#halberdier-note-demon for=08-settlement-3-demon}
+Your burning Halberd does little here. Take the plain **Battle Axe** and let your partner do the work.
+::::
+
+::::note{#halberdier-note-resin for=08-settlement-3-roof}
+Save the **4 Human Pine Resin** for a later boss that is weak to dark.
+::::
+
+::::note{#halberdier-note-tree for=09-greatwood-boss}
+The burning Halberd is ideal here. No resin.
+::::
+
+::::note{#halberdier-note-crowd for=16-deacons-boss}
+Wide sweeps are what this fight wants, and any plain hit does extra. Both hands on the pole.
+::::
+
+::::note{#halberdier-note-stray for=19-farron-2-demon}
+Swing the red halberd plain. **Gold Pine Resin** and **Charcoal Pine Resin** are wasted here.
+::::
+
+::::note{#halberdier-note-watchers for=20-watchers-boss}
+Red halberd with **Gold Pine Resin**. The Handmaid has three, or use the Bundles from the white tree.
+::::
+
+::::note{#halberdier-note-wolnir for=23-wolnir-boss}
+Blades lose a third here, and he resists every resin too. Expect to need more swings.
+::::
+
+::::note{#halberdier-note-beast for=24-irithyll-gate-beast}
+Put **Charcoal Pine Resin** on the red halberd.
+::::
+
+::::note{#halberdier-note-demon-king for=26-lake-2-boss}
+Red halberd with **Gold Pine Resin** if you have one. No Charcoal: he hardly feels fire.
+::::
+
+::::note{#halberdier-note-pontiff for=29-pontiff-boss}
+No resin is needed here.
+
+:::plan
+One sweep after his overhead blow, never two.
+:::
+::::
+
+::::note{#halberdier-note-chunks for=30-dungeon-1-giant}
+Both **Titanite Chunks** from this room go into the red halberd. They make **+7**.
+::::
+
+::::note{#halberdier-note-gold for=31-dungeon-2-dusk}
+Give the **Xanthous Ashes** to the Shrine Handmaid on your next visit. She then sells **Gold Pine Resin** without limit, for 1,000 souls.
+::::
+
+::::note{#halberdier-note-slab for=31-dungeon-2-siegward}
+This **Titanite Slab** is for the **red halberd**, once it is at +9.
+::::
+
+::::note{#halberdier-note-aldrich for=36-aldrich-boss}
+Red halberd with **Charcoal Pine Resin**.
+::::
+
+::::note{#halberdier-note-dancer for=37-dancer-boss}
+Put **Human Pine Resin** on the red halberd. This is what you saved it for.
+
+:::plan
+Your reach helps: cut her from behind and leave before the spin.
+:::
+::::
+
+::::note{#halberdier-note-dark-resin for=39-garden-pool}
+Save the **Human Pine Resin** you find here. A later boss is weak to dark in its second half.
+::::
+
+::::note{#halberdier-note-garden for=39-garden-boss}
+Red halberd with **Gold Pine Resin**. It does more here than anywhere else so far.
+::::
+
+::::note{#halberdier-note-champion for=40-untended-boss}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-armour for=42-castle-2-boss}
+Red halberd with **Charcoal Pine Resin**, or no resin. Gold is wasted here.
+::::
+
+::::note{#halberdier-note-refined-gem for=43-archives-1-fleshbite}
+Keep the lizard's **Refined Gem** besides the one for your collection. It goes on the red halberd at **30 Dexterity**.
+::::
+
+::::note{#halberdier-note-princes for=45-princes-boss}
+Red halberd with **Gold Pine Resin** for the elder. Against the younger a plain blade is enough.
+::::
+
+::::note{#halberdier-note-storm for=47-peak-2-boss}
+Red halberd: **Gold Pine Resin** for the first half, **Human Pine Resin** for the second. The glaive takes neither.
+::::
+
+::::note{#halberdier-note-cold for=51-ariandel-1-ready}
+The Bundles work on the red halberd, not on the glaive.
+::::
+
+::::note{#halberdier-note-gravetender for=53-gravetender-boss}
+Red halberd with **Charcoal Pine Resin**. Renew it before the second enemy arrives.
+::::
+
+::::note{#halberdier-note-friede for=54-friede-boss}
+Red halberd with **Gold Pine Resin**. It counts most in the second part.
+
+:::plan
+Use your reach. Cut her as she lands, not as she jumps.
+:::
+::::
+
+::::note{#halberdier-note-demons for=57-demon-prince-boss}
+Either halberd works. Leave Charcoal at home.
+
+:::plan
+Stay at the side of the nearer demon.
+:::
+::::
+
+::::note{#halberdier-note-midir for=60-midir-boss}
+His body halves your damage. If you use a resin, take Gold, the one he resists least.
+
+:::plan
+Cut only at the head, once or twice after each pair of swipes.
+:::
+::::
+
+::::note{#halberdier-note-halflight for=61-halflight-boss}
+Red halberd with **Gold Pine Resin**.
+
+:::plan
+Keep both hands on the pole. He parries slow one-handed swings.
+:::
+::::
+
+::::note{#halberdier-note-gael for=62-gael-boss}
+He takes off about a third of your damage, and every resin does even less. Bring patience.
+
+:::plan
+One cut per pause.
+:::
+::::
+
+::::note{#halberdier-note-kiln for=68-kiln-boss}
+Red halberd with **Gold Pine Resin**. Leave Charcoal at home.
+::::
+
+::::note{#halberdier-note-resins for=69-before-ng-check}
+Stock up on resins for the red halberd: about ten **Charcoal Pine Resin**, some **Gold Pine Resin** and a few **Human Pine Resin** (**Patches**, 1,500 souls). The Handmaid loses her stock when the next journey starts.
+::::
+
+::::note{#halberdier-note-r2-start for=70-r2-start-boss}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r2-gate for=71-r2-high-wall-boss}
+Red halberd with **Human Pine Resin**. It makes up for what your blade loses here.
+::::
+
+::::note{#halberdier-note-r2-tree for=72-r2-settlement-boss}
+Red halberd with **Charcoal Pine Resin**. It doesn't burn by itself any more.
+::::
+
+::::note{#halberdier-note-r2-crowd for=74-r2-cathedral-boss}
+The **glaive** is good here. Its spin goes through the crowd.
+::::
+
+::::note{#halberdier-note-r2-watchers for=75-r2-farron-boss}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r2-old-king for=77-r2-catacombs-king}
+Either halberd. No Charcoal.
+::::
+
+::::note{#halberdier-note-r2-goblet for=77-r2-catacombs-boss}
+Blades still lose a third here. No resin helps much.
+::::
+
+::::note{#halberdier-note-r2-lord for=80-r2-anor-londo-boss}
+Red halberd with **Charcoal Pine Resin**.
+::::
+
+::::note{#halberdier-note-r2-dancer for=81-r2-castle-dancer}
+Red halberd with **Human Pine Resin**, if you have one left.
+::::
+
+::::note{#halberdier-note-r2-king for=81-r2-castle-king}
+Red halberd with **Gold Pine Resin**. Lightning hurts him most.
+::::
+
+::::note{#halberdier-note-r2-champion for=81-r2-castle-champion}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r2-armour for=81-r2-castle-armour}
+Red halberd with **Charcoal Pine Resin**. No Gold.
+::::
+
+::::note{#halberdier-note-r2-princes for=82-r2-archives-boss}
+Red halberd with **Gold Pine Resin** for the elder. The younger is soft to a plain blade.
+::::
+
+::::note{#halberdier-note-r2-storm for=82-r2-archives-storm}
+Red halberd: **Gold Pine Resin** for the mount, **Human Pine Resin** for the rider.
+::::
+
+::::note{#halberdier-note-r2-sister for=83-r2-ariandel-boss}
+Red halberd with **Gold Pine Resin**. It counts most against the giant in part two.
+::::
+
+::::note{#halberdier-note-r2-spear for=85-r2-ringed-spear}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r2-kiln for=90-r2-kiln-boss}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-start for=91-r3-start-gundyr}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-tree for=92-r3-settlement-tree}
+Red halberd with **Charcoal Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-crowd for=93-r3-cathedral-deacons}
+Take the **glaive** and spin through the crowd.
+::::
+
+::::note{#halberdier-note-r3-watchers for=93-r3-cathedral-watchers}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-lord for=95-r3-irithyll-aldrich}
+Red halberd with **Charcoal Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-king for=96-r3-castle-oceiros}
+Red halberd with **Gold Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-armour for=96-r3-castle-armour}
+Red halberd with **Charcoal Pine Resin**.
+::::
+
+::::note{#halberdier-note-r3-princes for=97-r3-peak-princes}
+Red halberd with **Gold Pine Resin** for the elder.
+::::
+
+::::note{#halberdier-note-r3-storm for=97-r3-peak-king}
+Gold Pine Resin first, then **Human Pine** or none for the rider.
 ::::
 
 :::step{#halberdier-first-halberd kind=prep priority=required est=5m after=02-firelink-people before=02-firelink-level at="Shrine Handmaid, Fire Keeper and Andre" learn="hb:02-combat#weapon-skills-and-focus,hb:06-infusions#which-infusion-suits-which-stats" grants="Your own weapon style from the second area on"}

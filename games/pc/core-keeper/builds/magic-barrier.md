@@ -36,23 +36,23 @@ goals:
 gear:
   - slot: Weapon
     tiers:
-      - { stage: early, item: "[Simple Staff](db:gear/simple-staff), then [Arcane Staff](db:gear/arcane-staff) or [Fireball Staff](db:gear/fireball-staff)", via: "Your background; :spoiler[Ghorm] and :spoiler[Malugaz]", fallback: "Keep the [Simple Staff](db:gear/simple-staff) and upgrade it" }
-      - { stage: mid, item: "[Sun Caller](db:gear/sun-caller) or [Scholar's Staff](db:gear/scholars-staff)", via: ":spoiler[Azeos]; Caveling Scholars in the Metropolis", fallback: "[Fireball Staff](db:gear/fireball-staff)" }
+      - { stage: early, item: "[Simple Staff](db:gear/simple-staff), then [Arcane Staff](db:gear/arcane-staff) or [Fireball Staff](db:gear/fireball-staff)", via: "Your background; [:spoiler[Ghorm]](step:04-ghorm-ghorm) and [:spoiler[Malugaz]](step:07-malugaz-malugaz)", fallback: "Keep the [Simple Staff](db:gear/simple-staff) and upgrade it" }
+      - { stage: mid, item: "[Sun Caller](db:gear/sun-caller) or [Scholar's Staff](db:gear/scholars-staff)", via: "[:spoiler[Azeos]](step:13-azeos-azeos); Caveling Scholars in [the Metropolis](step:21-metropolis-city-one)", fallback: "[Fireball Staff](db:gear/fireball-staff)" }
       - { stage: titan, item: "[Titan Breath](db:gear/titan-breath), level 20, with a [Chaos Staff](db:gear/chaos-staff) for slow targets", via: "[Assemble it](step:34-pyrdra-titan-breath); [the Rift Statue](step:38-passage-pandoric)", fallback: "[Sun Caller](db:gear/sun-caller)" }
   - slot: Helm
     tiers:
-      - { stage: early, item: "[Apprentice Hat](db:gear/apprentice-hat), then [Soaring Headgear](db:gear/soaring-headgear)", via: ":spoiler[Glurch]; :spoiler[Malugaz]", fallback: "A copper helm" }
-      - { stage: mid, item: "[Sorcerer Hood](db:gear/sorcerer-hood)", via: "[The Sorcerer hunt](step:magic-barrier-sorcerer-farm)", fallback: "[Soaring Headgear](db:gear/soaring-headgear)" }
+      - { stage: early, item: "[Apprentice Hat](db:gear/apprentice-hat), then [Soaring Headgear](db:gear/soaring-headgear)", via: "[:spoiler[Glurch]](step:02-glurch-glurch); [:spoiler[Malugaz]](step:07-malugaz-malugaz)", fallback: "A copper helm" }
+      - { stage: mid, item: "[Sorcerer Hood](db:gear/sorcerer-hood)", via: "[The Sorcerer hunt](step:magic-barrier-sorcerer-farm); [Caveling Scholars](step:21-metropolis-city-one)", fallback: "[Soaring Headgear](db:gear/soaring-headgear)" }
       - { stage: titan, item: "[Sorcerer Hood](db:gear/sorcerer-hood), level 20", via: "[The upgrades](step:magic-barrier-final-upgrades)", fallback: "[Arcane Monk Blindfold](db:gear/arcane-monk-blindfold) if mana runs out" }
   - slot: Chest
     tiers:
-      - { stage: early, item: "[Apprentice Robe](db:gear/apprentice-robe), then [Soaring Poncho](db:gear/soaring-poncho)", via: ":spoiler[Glurch]; :spoiler[Malugaz]", fallback: "A copper breastplate" }
-      - { stage: mid, item: "[Sorcerer Robe](db:gear/sorcerer-robe)", via: "[The Sorcerer hunt](step:magic-barrier-sorcerer-farm)", fallback: "[Soaring Poncho](db:gear/soaring-poncho)" }
+      - { stage: early, item: "[Apprentice Robe](db:gear/apprentice-robe), then [Soaring Poncho](db:gear/soaring-poncho)", via: "[:spoiler[Glurch]](step:02-glurch-glurch); [:spoiler[Malugaz]](step:07-malugaz-malugaz)", fallback: "A copper breastplate" }
+      - { stage: mid, item: "[Sorcerer Robe](db:gear/sorcerer-robe)", via: "[The Sorcerer hunt](step:magic-barrier-sorcerer-farm); [Caveling Scholars](step:21-metropolis-city-one)", fallback: "[Soaring Poncho](db:gear/soaring-poncho)" }
       - { stage: titan, item: "[Sorcerer Robe](db:gear/sorcerer-robe), level 20", via: "[The upgrades](step:magic-barrier-final-upgrades)", fallback: "[Arcane Monk Cloak](db:gear/arcane-monk-cloak) if mana runs out" }
   - slot: Legs
     tiers:
-      - { stage: early, item: "[Apprentice Pants](db:gear/apprentice-pants), then [Soaring Pants](db:gear/soaring-pants)", via: ":spoiler[Glurch]; :spoiler[Malugaz]", fallback: "Copper legs" }
-      - { stage: mid, item: "[Sorcerer Pants](db:gear/sorcerer-pants)", via: "[The Sorcerer hunt](step:magic-barrier-sorcerer-farm)", fallback: "[Soaring Pants](db:gear/soaring-pants)" }
+      - { stage: early, item: "[Apprentice Pants](db:gear/apprentice-pants), then [Soaring Pants](db:gear/soaring-pants)", via: "[:spoiler[Glurch]](step:02-glurch-glurch); [:spoiler[Malugaz]](step:07-malugaz-malugaz)", fallback: "Copper legs" }
+      - { stage: mid, item: "[Sorcerer Pants](db:gear/sorcerer-pants)", via: "[The Sorcerer hunt](step:magic-barrier-sorcerer-farm); [Caveling Scholars](step:21-metropolis-city-one)", fallback: "[Soaring Pants](db:gear/soaring-pants)" }
       - { stage: titan, item: "[Sorcerer Pants](db:gear/sorcerer-pants), level 20", via: "[The upgrades](step:magic-barrier-final-upgrades)", fallback: "[Arcane Monk Leggings](db:gear/arcane-monk-leggings) if mana runs out" }
   - slot: Necklace
     tiers:
@@ -61,18 +61,18 @@ gear:
       - { stage: titan, item: "[Warped Necklace](db:gear/warped-necklace)", via: "Alien crates in the Frontier", fallback: "[Enigmatic Necklace](db:gear/enigmatic-necklace)" }
   - slot: Rings
     tiers:
-      - { stage: early, item: "[Glow Tulip Ring](db:gear/glow-tulip-ring) and [Crescent Ring](db:gear/crescent-ring), then [Boundary Ring](db:gear/boundary-ring)", via: "Jewelry Workbench; :spoiler[Glurch]; locked iron chests", fallback: "One [Glow Tulip Ring](db:gear/glow-tulip-ring)" }
+      - { stage: early, item: "[Glow Tulip Ring](db:gear/glow-tulip-ring) and [Crescent Ring](db:gear/crescent-ring), then [Boundary Ring](db:gear/boundary-ring)", via: "Jewelry Workbench; [:spoiler[Glurch]](step:02-glurch-glurch); locked iron chests", fallback: "One [Glow Tulip Ring](db:gear/glow-tulip-ring)" }
       - { stage: mid, item: "[Boundary Ring](db:gear/boundary-ring) and [Sacred Ring](db:gear/sacred-ring)", via: "Desert dungeon chests", fallback: "[Boundary Ring](db:gear/boundary-ring) and [Glow Tulip Ring](db:gear/glow-tulip-ring)" }
       - { stage: titan, item: "[Warped Ring](db:gear/warped-ring) and [Sacred Ring](db:gear/sacred-ring)", via: "Alien crates in the Frontier", fallback: "[Boundary Ring](db:gear/boundary-ring) and [Sacred Ring](db:gear/sacred-ring)" }
   - slot: Off-hand
     tiers:
-      - { stage: early, item: "[Wooden Shield](db:gear/wooden-shield), then [Rift Lens](db:gear/rift-lens)", via: "Crafted; :spoiler[the Hive Mother], :spoiler[Malugaz]", fallback: "[Iron Shield](db:gear/iron-shield)" }
-      - { stage: mid, item: "[Blue Leather Tome](db:gear/blue-leather-tome), with a [Moonstone](db:gear/moonstone) for hard fights", via: "Craft it at :spoiler[Malugaz]'s statue; :spoiler[Omoroth]", fallback: "[Rift Lens](db:gear/rift-lens)" }
+      - { stage: early, item: "[Wooden Shield](db:gear/wooden-shield), then [Rift Lens](db:gear/rift-lens)", via: "Crafted; [:spoiler[the Hive Mother]](step:10-hive-mother-hive-mother), :spoiler[Malugaz]", fallback: "[Iron Shield](db:gear/iron-shield)" }
+      - { stage: mid, item: "[Blue Leather Tome](db:gear/blue-leather-tome), with a [Moonstone](db:gear/moonstone) for hard fights", via: "Craft it at :spoiler[Malugaz]'s statue; [:spoiler[Omoroth]](step:22-omoroth-omoroth)", fallback: "[Rift Lens](db:gear/rift-lens)" }
       - { stage: titan, item: "[Blue Leather Tome](db:gear/blue-leather-tome) for damage, [Moonstone](db:gear/moonstone) for safety", via: "[The upgrades](step:magic-barrier-final-upgrades)", fallback: "Either one" }
   - slot: Pet
     tiers:
       - { stage: early, item: "The orange slime from your first egg", via: "[Your first pet](step:03-clay-caves-first-pet)", fallback: "None" }
-      - { stage: mid, item: "[Arcane Symbiote](db:pets/arcane-symbiote)", via: "Arcane Eggs from Floracadas and locked scarlet chests", fallback: "Your current pet" }
+      - { stage: mid, item: "[Arcane Symbiote](db:pets/arcane-symbiote)", via: "Arcane Eggs from [Floracadas](step:50-eggs-one-arcane-egg) and locked scarlet chests", fallback: "Your current pet" }
       - { stage: titan, item: "[Arcane Symbiote](db:pets/arcane-symbiote), level 10", via: "It levels as you fight", fallback: "Your current pet" }
 ---
 
@@ -106,27 +106,27 @@ gear:
 - **Bosses:** start at full barrier and full mana, with the [Moonstone](db:gear/moonstone) on until you know the attacks. A broken barrier means back off, even if the beam loses its power.
 ::::
 
-::::bracket{#magic-barrier-s-25 stage=early levels="Magic 5–25"}
+::::bracket{#magic-barrier-s-25 stage=early levels="Magic 5–25" after=06-labyrinths}
 - **Magic talents:** **True sight** to 5: 5% critical chance.
 - **Vitality talents:** **Maxed out!** as points come in.
 - **Gear check:** Apprentice set, [Glow Tulip Ring](db:gear/glow-tulip-ring).
 ::::
 
-::::bracket{#magic-barrier-s-50 stage=early levels="Magic 30–50"}
+::::bracket{#magic-barrier-s-50 stage=early levels="Magic 30–50" after=12-wilderness}
 - **Magic talents:** **Mana channeling** to 5: half the cost back on a critical hit.
 - **Vitality talents:** **Strong and healthy**.
 - **Gear check:** Soaring set, [Boundary Ring](db:gear/boundary-ring), [Fireball Staff](db:gear/fireball-staff).
 - **Other trees:** spend their points as they come: [the picks for every character](hb:06-skills-and-talents#talent-points-and-resets).
 ::::
 
-::::bracket{#magic-barrier-s-75 stage=mid levels="Magic 55–75"}
+::::bracket{#magic-barrier-s-75 stage=mid levels="Magic 55–75" after=29-base-two}
 - **Magic talents:** **Mental defense** to 5: extra maximum mana becomes barrier.
 - **Vitality talents:** **Lingering potions** to 5.
 - **Upgrades:** staff first, then the robe.
 - **Gear check:** Sorcerer set, [Blue Leather Tome](db:gear/blue-leather-tome), [Sacred Ring](db:gear/sacred-ring).
 ::::
 
-::::bracket{#magic-barrier-s-100 stage=mid levels="Magic 80–100"}
+::::bracket{#magic-barrier-s-100 stage=mid levels="Magic 80–100" after=66-magic-two}
 - **Magic talents:** **The best offense** to 5. At level 100: **Arcane transfusion** to 5 for long bosses, or **Arcane frenzy** to 5 for short fights.
 - **If mana still runs out:** move points into **Mana recharge**. A reset costs 200 coins.
 - **Vitality talents:** **Protection of the Ancients** to 5.
@@ -134,7 +134,7 @@ gear:
 - **Gear check:** Sorcerer set, [Sacred Ring](db:gear/sacred-ring), a barrier or mana necklace, [Moonstone](db:gear/moonstone) for new bosses.
 ::::
 
-::::bracket{#magic-barrier-f stage=titan levels="Everything at 100"}
+::::bracket{#magic-barrier-f stage=titan levels="Everything at 100" after=75-final-state}
 - **Upgrades to level 20, in this order:** [Titan Breath](db:gear/titan-breath), robe, pants, helm, necklace, rings, off-hand.
 - **Pet:** Arcane Symbiote at level 10.
 - **Gear check:** [Titan Breath](db:gear/titan-breath), [Chaos Staff](db:gear/chaos-staff), Sorcerer Robe and Pants, your best barrier helm, a mana necklace and ring, [Sacred Ring](db:gear/sacred-ring).
@@ -146,7 +146,7 @@ gear:
 
 ::::loot{#magic-barrier-loot-1 from=00-setup to=03-clay-caves}
 - **Look for:** magic barrier, maximum mana, magic damage.
-- **Equip if found:** [Apprentice Hat](db:gear/apprentice-hat), [Apprentice Robe](db:gear/apprentice-robe), [Apprentice Pants](db:gear/apprentice-pants) and [Crescent Ring](db:gear/crescent-ring) from :spoiler[Glurch], locked copper chests and red slimes.
+- **Equip if found:** [Apprentice Hat](step:02-glurch-glurch), [Apprentice Robe](step:02-glurch-glurch), [Apprentice Pants](step:02-glurch-glurch) and [Crescent Ring](step:02-glurch-glurch) from :spoiler[Glurch], locked copper chests and red slimes.
 - **Swap when:** you own two Apprentice pieces. Until then wear copper.
 
 :::variant{when="mod:cakes-prehistoric"}
@@ -156,7 +156,7 @@ gear:
 
 ::::loot{#magic-barrier-loot-2 from=04-ghorm to=07-malugaz}
 - **Look for:** magic barrier first, then maximum mana.
-- **Equip if found:** [Arcane Staff](db:gear/arcane-staff) from :spoiler[Ghorm], [Fireball Staff](db:gear/fireball-staff) and the Soaring pieces from Caveling Shamans, locked iron chests and :spoiler[Malugaz].
+- **Equip if found:** [Arcane Staff](step:04-ghorm-ghorm) from :spoiler[Ghorm]; [Fireball Staff](step:07-malugaz-malugaz), [Soaring Headgear](step:07-malugaz-malugaz), [Soaring Poncho](step:07-malugaz-malugaz) and [Soaring Pants](step:07-malugaz-malugaz) from Caveling Shamans, locked iron chests and :spoiler[Malugaz].
 - **Plant:** [Glow Tulip](db:food/glow-tulip). It's your mana food until the Frontier.
 - **Craft:** [Glow Tulip Ring](db:gear/glow-tulip-ring) at the Jewelry Workbench.
 - **Swap when:** a Soaring piece drops: it replaces the Apprentice piece in that slot.
@@ -164,14 +164,14 @@ gear:
 
 ::::loot{#magic-barrier-loot-3 from=08-base-one to=11-great-wall}
 - **Look for:** barrier on rings, and an off-hand that helps you dodge.
-- **Equip if found:** [Rift Lens](db:gear/rift-lens) from :spoiler[the Hive Mother], [Boundary Ring](db:gear/boundary-ring) from Caveling Shamans.
+- **Equip if found:** [Rift Lens](step:10-hive-mother-hive-mother) from :spoiler[the Hive Mother], [Boundary Ring](db:gear/boundary-ring) from Caveling Shamans.
 - **Drink:** [Arcane Potion](db:items/arcane-potion) before bosses.
 - **Swap when:** the [Rift Lens](db:gear/rift-lens) drops: it replaces the shield.
 ::::
 
 ::::loot{#magic-barrier-loot-4 from=12-wilderness to=19-cooking}
 - **Look for:** a stronger staff, maximum mana, mana regeneration.
-- **Equip if found:** [Sun Caller](db:gear/sun-caller) from :spoiler[Azeos].
+- **Equip if found:** [Sun Caller](step:13-azeos-azeos) from :spoiler[Azeos].
 - **Craft:** [Blue Leather Tome](db:gear/blue-leather-tome) at :spoiler[Malugaz]'s statue (8 Ancient Gemstones, 8 Fiber).
 - **Collect:** Arcane Eggs from Floracadas, for the [Arcane Symbiote](db:pets/arcane-symbiote).
 - **Swap when:** the [Sun Caller](db:gear/sun-caller) drops, or the tome is crafted: use both at once.
@@ -187,7 +187,7 @@ gear:
 
 ::::loot{#magic-barrier-loot-5 from=20-sunken-sea to=29-base-two}
 - **Look for:** maximum mana. With **Mental defense** it counts as barrier too.
-- **Equip if found:** the Sorcerer pieces and [Scholar's Staff](db:gear/scholars-staff) from Caveling Scholars and :spoiler[Morpha]; [Moonstone](db:gear/moonstone) from :spoiler[Omoroth]; [Sacred Ring](db:gear/sacred-ring) and [Enigmatic Necklace](db:gear/enigmatic-necklace) from desert dungeon chests.
+- **Equip if found:** [Sorcerer Hood](step:21-metropolis-city-one), [Sorcerer Robe](step:21-metropolis-city-one) and [Sorcerer Pants](step:21-metropolis-city-one) from Caveling Scholars and :spoiler[Morpha]; [Scholar's Staff](step:21-metropolis-city-one) from the Scholars only; [Moonstone](step:22-omoroth-omoroth) from :spoiler[Omoroth]; [Sacred Ring](db:gear/sacred-ring) and [Enigmatic Necklace](db:gear/enigmatic-necklace) from desert dungeon chests.
 - **Craft:** [Octarine Backpack](db:gear/octarine-backpack) and [Pearl Lantern](db:gear/pearl-lantern).
 - **Swap when:** you have the robe and pants and 5 points in **Mental defense**.
 
@@ -198,7 +198,7 @@ gear:
 
 ::::loot{#magic-barrier-loot-6 from=30-frontier to=37-minions}
 - **Look for:** maximum mana on the necklace and ring.
-- **Equip if found:** [Warped Necklace](db:gear/warped-necklace) and [Warped Ring](db:gear/warped-ring) from alien crates, [Scholar Backpack](db:gear/scholar-backpack) from the hydras.
+- **Equip if found:** [Warped Necklace](db:gear/warped-necklace) and [Warped Ring](db:gear/warped-ring) from alien crates, [Scholar Backpack](step:32-druidra-druidra) from the hydras, and [Titan Breath](step:34-pyrdra-titan-breath) once you hold its three parts.
 - **Collect:** Coiled Branch, Magma Rod and Frozen Orb, one from each hydra. They become [Titan Breath](db:gear/titan-breath).
 - **Dish:** [Sunrice](db:food/sunrice), planted from locked solarite chests.
 - **Swap when:** [Titan Breath](db:gear/titan-breath) is assembled: it replaces every other staff.
@@ -211,7 +211,7 @@ gear:
 
 ::::loot{#magic-barrier-loot-7 from=38-passage to=42-veil-crux}
 - **Look for:** mana regeneration, if long fights leave you empty. Otherwise your set stays.
-- **Equip if found:** [Arcane Monk Blindfold](db:gear/arcane-monk-blindfold), [Arcane Monk Cloak](db:gear/arcane-monk-cloak) and leggings from Passage chests, only if mana is your problem.
+- **Equip if found:** [Chaos Staff](step:38-passage-pandoric), which you craft. [Arcane Monk Blindfold](db:gear/arcane-monk-blindfold), [Arcane Monk Cloak](db:gear/arcane-monk-cloak) and leggings from Passage chests, only if mana is your problem.
 - **Craft:** the [Chaos Staff](db:gear/chaos-staff) at a Rift Statue, for bosses the beam can't follow.
 - **Swap when:** your mana runs out in most boss fights: try one Arcane Monk piece at a time, because the Sorcerer set gives more barrier.
 
@@ -228,6 +228,256 @@ gear:
 - **Look for:** missing pieces of the final set. Nothing here replaces it, so spend on upgrades.
 - **Equip if found:** the [Warped Necklace](db:gear/warped-necklace) and [Warped Ring](db:gear/warped-ring) from alien crates in the Frontier, if you still lack them.
 - **Swap when:** you know a boss: change the [Moonstone](db:gear/moonstone) for the [Blue Leather Tome](db:gear/blue-leather-tome).
+::::
+
+::::note{#magic-barrier-note-glurch for=02-glurch-glurch}
+Your staff empties your mana quickly. Keep a [Copper Sword](db:gear/copper-sword) on the hotbar beside it.
+
+:::plan
+Cast from range right after he lands. When the mana is gone, use the sword until it comes back.
+:::
+::::
+
+::::note{#magic-barrier-note-ghorm for=04-ghorm-ghorm}
+He heals when your hits stop, so an empty mana bar costs you the fight. Bring your sword and full mana.
+
+:::plan
+Let the traps do the first part. Save your mana for when he leaves the track, and cast at him between rams.
+:::
+::::
+
+::::note{#magic-barrier-note-iron for=05-forgotten-ruins-iron-gear}
+Craft the [Iron Shield](db:gear/iron-shield) first. Keep 10 Iron Bars for the [Glow Tulip Ring](db:gear/glow-tulip-ring) (Jewelry Workbench, with 10 Glow Tulips).
+
+The iron armour only fills slots where you have no Apprentice piece.
+::::
+
+::::note{#magic-barrier-note-malugaz for=07-malugaz-malugaz}
+The [Fireball Staff](db:gear/fireball-staff) can't set him alight, but its direct hit still counts. Without it, use your next best staff. Start with a full barrier.
+
+:::plan
+When the barrier breaks, stay behind your wall blocks and only dodge. It refills after 6 seconds without a hit.
+:::
+::::
+
+::::note{#magic-barrier-note-gold-necklace for=07-malugaz-scanners}
+While you're home, craft the [Gold Crystal Necklace](db:gear/gold-crystal-necklace) at the Jewelry Workbench (10 Gold Bars, 1 Ancient Gemstone).
+::::
+
+::::note{#magic-barrier-note-tulips for=08-base-one-farm}
+Plant more [Glow Tulips](db:food/glow-tulip) than the step says. They're your mana food until the Shimmering Frontier, and each [Arcane Potion](db:items/arcane-potion) takes three.
+::::
+
+::::note{#magic-barrier-note-hive-mother for=10-hive-mother-hive-mother}
+A slow staff is fine here: she never moves. Drink an [Arcane Potion](db:items/arcane-potion) first.
+
+:::plan
+Clear eggs with a weapon that costs no mana, and keep the mana for her.
+:::
+::::
+
+::::note{#magic-barrier-note-scarlet for=12-wilderness-scarlet-tools}
+Pass on the scarlet armour. Your Soaring set stays on until the Sunken Sea, and the 47 bars are better spent on upgrades.
+::::
+
+::::note{#magic-barrier-note-upgrade for=12-wilderness-upgrade-station}
+Upgrade your [Fireball Staff](db:gear/fireball-staff), or the staff you use. Leave the Soaring pieces: you replace them in the Sunken Sea.
+
+Then craft the [Blue Leather Tome](db:gear/blue-leather-tome) at :spoiler[Malugaz]'s statue (8 Ancient Gemstones, 8 Fiber).
+::::
+
+::::note{#magic-barrier-note-azeos for=13-azeos-azeos}
+Your staff can't break the crystals. Keep the Scarlet Pickaxe or Bombs next to it on the hotbar. Drink an [Arcane Potion](db:items/arcane-potion).
+
+:::plan
+Cast in the pause after a pattern. Once the barrier breaks, only dodge and clear crystals until it's back.
+:::
+::::
+
+::::note{#magic-barrier-note-ivy for=14-ivy-ivy}
+Use the [Sun Caller](db:gear/sun-caller) if it dropped, or your Fireball Staff.
+
+:::plan
+Cast right after each landing. While the marks are on the ground, stop and let your mana refill.
+:::
+::::
+
+::::note{#magic-barrier-note-rune-song for=14-ivy-rune-song}
+Carry it instead of the Copper Sword. It costs no mana, so it's your weapon for an empty pool.
+::::
+
+::::note{#magic-barrier-note-alviols for=15-alviols-boss}
+Range doesn't help: he charges anyone more than about 5 tiles away. Wear your [Iron Shield](db:gear/iron-shield) instead of the tome.
+
+:::plan
+Cast from his side in the half-second pause after each attack. Use Rune Song when the mana is gone.
+:::
+::::
+
+::::note{#magic-barrier-note-king-slime for=16-king-slime-king-slime}
+Bring the [Rift Lens](db:gear/rift-lens) if you have it. Its blink gets you out when the royal slimes box you in.
+::::
+
+::::note{#magic-barrier-note-frozen-prince for=17-frozen-prince-boss}
+Test the [Wand of Frosting](db:gear/wand-of-frosting) from his chest against your staff: it's fast, and its critical hits return mana.
+
+:::plan
+Go into the split with full mana and barrier, then spend it all on one half.
+:::
+::::
+
+::::note{#magic-barrier-note-octarine for=20-sunken-sea-octarine-tools}
+Your Soaring set stays on instead of the octarine armour. Put the bars into the [Octarine Backpack](db:gear/octarine-backpack) (20, for more barrier) and the [Pearl Lantern](db:gear/pearl-lantern) (8, for mana).
+::::
+
+::::note{#magic-barrier-note-omoroth for=22-omoroth-omoroth}
+Rune Song is your weapon for the tentacles: it costs no mana.
+
+:::plan
+Spend your mana while his eyes are open. When they close, switch to the sword until the tentacles are dead.
+:::
+::::
+
+::::note{#magic-barrier-note-morpha for=23-morpha-and-blue-hole-morpha}
+Wear the [Moonstone](db:gear/moonstone) if you have one, not the tome: a jump deals about 570.
+
+:::plan
+Cast after each landing. When the barrier breaks, circle on the clean side until it returns.
+:::
+::::
+
+::::note{#magic-barrier-note-galaxite for=24-desert-galaxite-tools}
+Make the pickaxe and rod, and pass on the armour: your Sorcerer set is better for you. Spend galaxite on upgrades instead, staff first, then the robe.
+::::
+
+::::note{#magic-barrier-note-ra-akar for=25-ra-akar-ra-akar}
+Wear the [Moonstone](db:gear/moonstone) if you have one. He can drop it too.
+
+:::plan
+Let your mana refill while he's under the sand, and spend it when he comes up.
+:::
+::::
+
+::::note{#magic-barrier-note-igneous for=26-molten-quarry-igneous}
+Keep Rune Song on the hotbar. Running out of mana when the ring appears lets the boss heal.
+
+:::plan
+Stop casting after the third volley, so you have full mana for the balls.
+:::
+::::
+
+::::note{#magic-barrier-note-mamaroc for=27-mamaroc-boss}
+Wear the [Moonstone](db:gear/moonstone) if you have it, not the tome.
+
+:::plan
+When the barrier breaks, keep circling and dodging. Don't leave: he heals half his health after 5 seconds.
+:::
+::::
+
+::::note{#magic-barrier-note-solarite for=30-frontier-solarite-tools}
+Pass on the solarite armour and weapons. Your Sorcerer set stays, and you need the bars for upgrades.
+::::
+
+::::note{#magic-barrier-note-worm for=31-atlantean-worm-worm}
+Your staff works from the boat. Wear the [Moonstone](db:gear/moonstone) if you have it: you can't block or dash while sailing, so the barrier is your only cover.
+::::
+
+::::note{#magic-barrier-note-druidra for=32-druidra-druidra}
+Bring [Sun Caller](db:gear/sun-caller) or [Scholar's Staff](db:gear/scholars-staff) and a mana potion for each window.
+
+:::plan
+Refill your mana while the boss moves, and drink just before the armour bar is empty. The 9 seconds are for casting only.
+:::
+::::
+
+::::note{#magic-barrier-note-crydra for=33-crydra-crydra}
+Keep Rune Song on the hotbar next to your staff.
+
+:::plan
+The ice crystal takes five hits, whatever the weapon. Use the sword, not your slow staff.
+:::
+::::
+
+::::note{#magic-barrier-note-pyrdra for=34-pyrdra-pyrdra}
+Same kit as the last two: your best staff, Rune Song for the crystal, a mana potion for each window.
+::::
+
+::::note{#magic-barrier-note-titan-breath for=34-pyrdra-titan-breath}
+This is your final weapon, so extra rounds are worth it. Don't spend any more upgrades on your old staff.
+::::
+
+::::note{#magic-barrier-note-commander-gear for=36-core-commander-commander-gear}
+[Titan Breath](db:gear/titan-breath) is already level 18. Spend everything on the robe, then the pants, then the helm.
+
+The Sorcerer pieces start at level 13, so each also needs 48 Galaxite Bars before the solarite.
+::::
+
+::::note{#magic-barrier-note-commander for=36-core-commander-commander}
+The riskiest fight for a barrier build on Hard. Wear the [Moonstone](db:gear/moonstone), not the tome.
+
+:::plan
+[Titan Breath](db:gear/titan-breath) grows stronger while it keeps hitting. Move the beam straight from one sphere to the next, and onto the body as soon as it falls. When the barrier breaks, let the beam go and get away.
+:::
+::::
+
+::::note{#magic-barrier-note-chaos for=38-passage-pandoric}
+Craft the [Chaos Staff](db:gear/chaos-staff) here as well (20 Pandorium Bars, 15 Cytoplasm). It's for bosses your beam can't follow. The scepter only goes in the chest.
+::::
+
+::::note{#magic-barrier-note-urschleim for=39-urschleim-urschleim}
+Your barrier doesn't save you from his touch. Wear the speed gear and bring the [Chaos Staff](db:gear/chaos-staff).
+
+:::plan
+Shoot the bulbs with the staff as you run. Save [Titan Breath](db:gear/titan-breath) for the head, when he stands still.
+:::
+::::
+
+::::note{#magic-barrier-note-nimruza for=41-nimruza-nimruza}
+Wear the [Moonstone](db:gear/moonstone) until you know the claws. Bring both [Titan Breath](db:gear/titan-breath) and the [Chaos Staff](db:gear/chaos-staff).
+
+:::plan
+Hold the beam on her heart between claws. While she can't be hurt, stop and refill your mana.
+:::
+::::
+
+::::note{#magic-barrier-note-sahabar for=44-sahabar-sahabar}
+[Titan Breath](db:gear/titan-breath) suits this fight. Wear the [Moonstone](db:gear/moonstone) at first.
+
+:::plan
+Sweep the beam from leg to leg without a break, so all four weaken together and the beam stays strong.
+:::
+::::
+
+::::note{#magic-barrier-note-oblidra for=46-oblidra-oblidra}
+[Titan Breath](db:gear/titan-breath) for the boss, Rune Song for the ice crystal. Put the gems from the chest into the robe and pants.
+
+:::plan
+Hold the beam from an angle with no ghost in between. Fill your mana while the boss moves, not while the mouth is open.
+:::
+::::
+
+::::note{#magic-barrier-note-colonel-prep for=48-colonel-sonora-colonel-prep}
+Upgrade in this order: [Titan Breath](db:gear/titan-breath), robe, pants, helm, necklace, rings, off-hand.
+::::
+
+::::note{#magic-barrier-note-colonel for=48-colonel-sonora-colonel}
+Bring the [Chaos Staff](db:gear/chaos-staff) as well as the beam, and wear the [Moonstone](db:gear/moonstone).
+
+:::plan
+Damage during her dashes is undone and breaks your beam's build-up. Use the [Chaos Staff](db:gear/chaos-staff) while she hops around, the beam when she stops to aim.
+:::
+::::
+
+::::note{#magic-barrier-note-haunted for=54-seasons-two-haunted}
+[Titan Breath](db:gear/titan-breath) is at its best here: she never moves, so the beam reaches full strength.
+::::
+
+::::note{#magic-barrier-note-easter for=54-seasons-two-easter}
+[Titan Breath](db:gear/titan-breath) has mining damage of its own, so it breaks the crystals. You don't need the pickaxe or bombs.
+::::
+
+::::note{#magic-barrier-note-long-run for=67-long-run-one-session}
+Use the [Chaos Staff](db:gear/chaos-staff) on the bulbs and wear the speed gear. Your barrier doesn't help against his touch.
 ::::
 
 :::step{#magic-barrier-background kind=prep priority=required est=1m before=00-setup-character learn="hb:12-magic-and-minions"}

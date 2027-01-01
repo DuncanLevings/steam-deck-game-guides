@@ -100,7 +100,7 @@ Done when: you stand at the fog gate.
 ### Beat :spoiler[Loyce Knight Lud and Zallen]
 Fight card: [the pair](db:bosses/boss-fight-loyce-knight-lud-and-zallen). The beast has 5,330 health, the knight 4,568.
 
-1. **Fire** is the best damage on both. **Lightning** works on the knight only.
+1. **Fire** is the best damage on the beast. The knight takes **fire** and **lightning** equally well, and lightning does normal damage to the beast.
 2. If you're human, look by the **Outskirt Ruins** bonfire for the signs of **Head of Vengarl**, **Manhunter O'Harrah** and **Patches**. Take two.
 3. Put buffs on just before the fog.
 

@@ -56,7 +56,7 @@ gear:
   - slot: Armour
     tiers:
       - { stage: early, item: "The **Falconer** clothes you start in", via: "You wear them", fallback: "Anything light" }
-      - { stage: mid, item: "Falconer clothes, then from 20 Vitality the **Drangleic** mail, gauntlets and leggings", via: "step:09-pursuer-armour", fallback: "The heaviest pieces that keep you under 70% load" }
+      - { stage: mid, item: "The **Drangleic** mail, gauntlets and leggings, once you have 20 Vitality. Falconer clothes until then", via: "step:09-pursuer-armour", fallback: "The heaviest pieces that keep you under 70% load" }
       - { stage: late, item: "The Drangleic pieces, or a lighter swordsman's armour for the look", via: "step:black-blade-samurai-armour", fallback: "What you wore before" }
   - slot: Rings
     tiers:
@@ -96,7 +96,7 @@ gear:
 - **Quick work:** :spoiler[the Pursuer, the three Ruin Sentinels, the Belfry Gargoyles, the Skeleton Lords]. Blunt weapons are the usual advice there, and your blade still does about as much as a Mace with the same upgrades.
 - **Even better:** :spoiler[the Covetous Demon and the Rotten] take a tenth more from blades.
 - **Long fights:** :spoiler[Old Dragonslayer, the Old Iron King, the Mirror Knight and Velstadt] need 10 to 13 good pairs of cuts on paper. Don't rush them. :spoiler[The Smelter Demon, Velstadt and Freja] have thick armour: wear the Ring of Blades, and against :spoiler[Freja] hit only the heads.
-- **Resin:** a [Gold Pine Resin](step:10-bastille-1-barrel) lies in the Bastille. It adds lightning for one fight. Save it for :spoiler[the Old Iron King]. You can buy more [in the fog](step:24-shaded-woods-vengarl) after that, for :spoiler[the twin Dragonriders]. Don't waste it on :spoiler[the Mirror Knight or Velstadt].
+- **Resin:** a [Gold Pine Resin](step:10-bastille-1-barrel) lies in the Bastille. It adds lightning for one fight. Save it for :spoiler[the Old Iron King]. Four more lie [in Tseldora](step:28-tseldora-1-hall), for :spoiler[the twin Dragonriders, the blue Smelter Demon and Nashandra]. Don't waste it on :spoiler[the Mirror Knight or Velstadt].
 - **Watch out for:** swinging a third time. The third cut is the one that gets you killed.
 ::::
 
@@ -106,69 +106,69 @@ gear:
 - **Bosses:** :spoiler[the Fume Knight, Sir Alonne, the Burnt Ivory King and Sinh] take 13 or 14 pairs of cuts on paper. Only :spoiler[the Ancient Dragon] is longer, about 22. They leave short gaps: often **one** cut is right. Plain damage is the right kind for all of them.
 - **Two at once:** against :spoiler[the throne guards and the two tigers], put both in front of you. The spin of the second **RT** can reach them together.
 - **:spoiler[Aldia] is a good match:** blades do a tenth more there, while clubs do badly. Swing only while the fire is out.
-- **Bleeding:** the black blade doesn't cause it. The Uchigatana does. It pays on :spoiler[Vendrick and Aava], who bleed more easily than the other late bosses, and on few others.
+- **Bleeding:** the black blade doesn't cause it. The Uchigatana does. It works best on :spoiler[Vendrick and Aava], but even there its cuts do little more than a third of the black blade's damage.
 - **For fun, a pair:** with 30 Strength you can hold the black blade and an ordinary Murakumo together. See [the step](step:black-blade-samurai-pair). It is showy, heavy and tiring. You never need it.
 - **Later playthrough:** bosses need one to four pairs of cuts more than the first time. Play the same way. More health, the +2 rings and better armour matter more now than another point of damage.
 - **Watch out for:** boredom with dodging. Long fights are lost in the last tenth, when you get greedy.
 ::::
 
-::::bracket{#black-blade-samurai-b-12-17 stage=early levels="12–17"}
+::::bracket{#black-blade-samurai-b-12-17 stage=early levels="12–17" after=04-mansion-cale}
 - **Attributes:** Strength **10** and Dexterity **20**. Nothing else yet: that's exactly five levels.
 - **Gear check:** Uchigatana in both hands, [Ring of Binding](db:rings/ring-ring-of-binding) on. All Titanite Shards still in your bag.
 ::::
 
-::::bracket{#black-blade-samurai-b-18-26 stage=mid levels="18–26"}
+::::bracket{#black-blade-samurai-b-18-26 stage=mid levels="18–26" after=06-heide}
 - **Attributes:** Vigor **12**, and Intelligence **8**, which every character needs at the Wharf. You start with very little health, so take Vigor first.
 - **Gear check:** Kuro Murakumo +3 in both hands, [First Dragon Ring](db:rings/ring-first-dragon-ring), Falconer clothes, load under 70%.
 ::::
 
-::::bracket{#black-blade-samurai-b-27-40 stage=mid levels="27–40"}
+::::bracket{#black-blade-samurai-b-27-40 stage=mid levels="27–40" after=09-pursuer}
 - **Attributes:** Vigor **18**, Vitality **8**, Endurance **10**, Dexterity **22**.
 - **Gear check:** Kuro Murakumo +4, [Life Ring](db:rings/ring-life-ring), [Ring of Blades](db:rings/ring-ring-of-blades). With 8 Vitality and the [Royal Soldier's Ring](db:rings/ring-royal-soldiers-ring) you can carry the Uchigatana too. Leave the bow in your bag if it gets tight.
 ::::
 
-::::bracket{#black-blade-samurai-b-41-55 stage=mid levels="41–55"}
+::::bracket{#black-blade-samurai-b-41-55 stage=mid levels="41–55" after=13-sinners-rise}
 - **Attributes:** Vigor **20**, Vitality **12**, Endurance **13**, Dexterity **28**.
 - **Gear check:** Kuro Murakumo **+6** before the three guards in the Bastille. With 12 Vitality, stay under 39 weight.
 ::::
 
-::::bracket{#black-blade-samurai-b-56-70 stage=mid levels="56–70"}
+::::bracket{#black-blade-samurai-b-56-70 stage=mid levels="56–70" after=19-earthen-peak-1}
 - **Attributes:** Dexterity **34**, Vigor **25**, Endurance **15**, Vitality **14**.
 - **Gear check:** the three **Titanite Chunks** up to Harvest Valley are for the black blade. Nothing else gets one.
 ::::
 
-::::bracket{#black-blade-samurai-b-71-87 stage=mid levels="71–87"}
+::::bracket{#black-blade-samurai-b-71-87 stage=mid levels="71–87" after=29-tseldora-2}
 - **Attributes:** Dexterity **40**, Vigor **30**, Endurance **17**, Vitality **16**, Adaptability **8**.
 - **Gear check:** Kuro Murakumo **+8**, then **+10** after the Shaded Ruins. [Life Ring+1](db:rings/ring-life-ring-plus-1), [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1), [Chloranthy Ring](db:rings/ring-chloranthy-ring), First Dragon Ring.
 ::::
 
-::::bracket{#black-blade-samurai-b-88-107 stage=mid levels="88–107"}
+::::bracket{#black-blade-samurai-b-88-107 stage=mid levels="88–107" after=39-crypt-2}
 - **Attributes:** Vigor **38**, Endurance **20**, Vitality **20**, Adaptability **13**. Your damage is done, so all of this keeps you alive.
 - **Gear check:** the Drangleic mail, gauntlets and leggings fit now, under 48 weight in all. If you're over 70%, put the Uchigatana in your bag. [Second Dragon Ring](db:rings/ring-second-dragon-ring) in place of the First.
 ::::
 
-::::bracket{#black-blade-samurai-b-108-121 stage=late levels="108–121"}
+::::bracket{#black-blade-samurai-b-108-121 stage=late levels="108–121" after=49-shulva-sanctum}
 - **Attributes:** Vigor **40**, Vitality **24**, Adaptability **21** for quicker drinking.
 - **Borrowed stats:** you need level **65** for it. While your points are away, still keep **10 Strength and 20 Dexterity**, so the sword works: from level 70 that fits. At level 121, change back to exactly this: Vigor **40**, Endurance **20**, Vitality **24**, Attunement 6, Strength **10**, Dexterity **40**, Adaptability **21**, Intelligence 8, Faith 5. For each level you're below that, take one point off Adaptability.
 - **Gear check:** Kuro Murakumo +10, [Third Dragon Ring](db:rings/ring-third-dragon-ring).
 ::::
 
-::::bracket{#black-blade-samurai-b-122-145 stage=late levels="122–145"}
+::::bracket{#black-blade-samurai-b-122-145 stage=late levels="122–145" after=59-eleum-souls}
 - **Attributes:** Vigor **50**, Strength **20**, so one hand is enough. Adaptability **24**, Endurance **21**.
 - **Gear check:** [Chloranthy Ring+2](db:rings/ring-chloranthy-ring-plus-2) from the first DLC, [Life Ring+3](db:rings/ring-life-ring-plus-3) from the second.
 ::::
 
-::::bracket{#black-blade-samurai-b-146-157 stage=late levels="146–157"}
+::::bracket{#black-blade-samurai-b-146-157 stage=late levels="146–157" after=66-throne}
 - **Attributes:** Strength **30** if you want the pair of blades, and Endurance **23**. **No interest in the pair?** Leave Strength at 20 and take Vitality **30** and Endurance **27** instead. If you change your mind later, ten levels bring it back.
 - **Gear check:** the same sword and rings. Best armour under 70% load.
 ::::
 
-::::bracket{#black-blade-samurai-b-158-172 stage=late levels="158–172"}
+::::bracket{#black-blade-samurai-b-158-172 stage=late levels="158–172" after=74-r2-woods}
 - **Attributes:** Vitality **33**, Endurance **25**, Adaptability **28**. Took the other road? Put these fifteen points into Vitality 36, Endurance 32 and Adaptability 28.
 - **Gear check:** load under 60 weight with 33 Vitality, both big blades included.
 ::::
 
-::::bracket{#black-blade-samurai-b-173-205 stage=late levels="173–205"}
+::::bracket{#black-blade-samurai-b-173-205 stage=late levels="173–205" after=83-r2-throne}
 - **Attributes:** Vigor **55**, Endurance **32**, Dexterity **50**, Vitality **40**, Adaptability **32**. These are small gains, so take them in any order. Without the pair you have ten points over: put them where you like.
 - **Gear check:** [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2) when the castle gives it to you.
 ::::
@@ -181,7 +181,7 @@ gear:
 
 ::::loot{#black-blade-samurai-loot-2 from=04-mansion to=09-pursuer}
 - **Look for:** the first two **Large Titanite Shards**, both in the Forest, for +4.
-- **Equip if found:** **Kuro Murakumo**, [First Dragon Ring](db:rings/ring-first-dragon-ring), [Life Ring](db:rings/ring-life-ring), [Royal Soldier's Ring](db:rings/ring-royal-soldiers-ring). Then [Ring of Blades](db:rings/ring-ring-of-blades) in place of the Ring of Binding.
+- **Equip if found:** **Kuro Murakumo**, [First Dragon Ring](step:05-forest-2-dragon-ring), [Life Ring](step:06-heide-life-ring), [Royal Soldier's Ring](step:07-wharf-branch). Then [Ring of Blades](step:09-pursuer-boss) in place of the Ring of Binding.
 - **Swap when:** you have 20 Dexterity. The black blade takes over for good, and the Uchigatana goes into your bag until level 40.
 - **Keep:** all seven weapons from the chest, and the **Drangleic** armour for later. Things in your bag weigh nothing.
 ::::
@@ -195,7 +195,7 @@ gear:
 
 ::::loot{#black-blade-samurai-loot-4 from=15-copse-1 to=20-earthen-peak-2}
 - **Look for:** three **Titanite Chunks**: one from the lizard before the lever in the Copse, two in the first poison pools of Harvest Valley.
-- **Equip if found:** [Stone Ring](db:rings/ring-stone-ring), if big enemies keep swinging through your cuts. It takes the Royal Soldier's place.
+- **Equip if found:** [Stone Ring](step:16-purgatory-ring), if big enemies keep swinging through your cuts. It takes the Royal Soldier's place.
 - **Swap when:** nothing. The **Washing Pole** below Pate's room is a longer katana, but clearly weaker than your sword. Keep the **Poison Stone** from the mines.
 ::::
 
@@ -203,18 +203,18 @@ gear:
 - **Look for:** three more chunks: two in Iron Keep, one from the small lizard in the Shaded Ruins. That is exactly enough for +9.
 - **Equip if found:** [Life Ring+1](step:21-iron-keep-1-life-ring), [Ring of Blades+1](step:21-iron-keep-1-pursuer), [Chloranthy Ring](step:25-shaded-ruins-rings).
 - **Swap when:** you own the Chloranthy Ring. It replaces the Royal Soldier's Ring. More stamina means more swings.
-- **Head of Vengarl** sells **Gold Pine Resin** for 1,500. To be safe, buy two or three before you finish his story.
+- **Gold Pine Resin:** the Head of Vengarl sells it for 1,500, but Tseldora has four for free. Buy it only if you want more.
 ::::
 
 ::::loot{#black-blade-samurai-loot-6 from=26-rosabeth to=34-exiles}
 - **Look for:** nothing you must have. The sword is finished, so spend souls on levels and the checklist.
-- **Equip if found:** [Second Dragon Ring](db:rings/ring-second-dragon-ring), from Saulden once the town is full.
+- **Equip if found:** [Second Dragon Ring](step:34-exiles-ring), from Saulden once the town is full.
 - **Swap when:** your Vitality reaches 20. Then put on the Drangleic mail, gauntlets and leggings, and check the 70%.
 ::::
 
 ::::loot{#black-blade-samurai-loot-7 from=35-castle-1 to=47-borrowed-stats}
 - **Look for:** spare chunks and Slabs. Keep one Slab if you like the idea of a second great blade.
-- **Equip if found:** [Life Ring+2](db:rings/ring-life-ring-plus-2), [Royal Soldier's Ring+1](db:rings/ring-royal-soldiers-ring-plus-1) if your load is tight, [Third Dragon Ring](step:45-memories-helm).
+- **Equip if found:** [Life Ring+2](step:37-amana-ogre-ring), [Royal Soldier's Ring+1](step:35-castle-1-statue-hall) if your load is tight, [Third Dragon Ring](step:45-memories-helm).
 - **Swap when:** you get the Third Dragon Ring. It replaces the Second.
 ::::
 
@@ -230,6 +230,268 @@ gear:
 - **Look for:** the +2 rings the route collects anyway.
 - **Equip if found:** [Ring of Blades+2](step:77-r2-castle-pursuers). A second Kuro Murakumo lies in the mansion again, if you open it.
 - **Swap when:** the castle's ring is yours. The Chloranthy Ring+1 from this playthrough is weaker than the one you wear.
+::::
+
+::::note{#black-blade-samurai-note-class for=01-betwixt-character}
+Choose the class **Swordsman** and the gift **Estus Flask Shard**.
+::::
+
+::::note{#black-blade-samurai-note-last-giant for=05-forest-2-boss}
+Your first boss with the **Kuro Murakumo**. At +3 it needs about seven pairs of cuts on paper.
+
+:::plan
+Both hands, **RB, RB** at an ankle, then out before the foot comes down.
+:::
+::::
+
+::::note{#black-blade-samurai-note-dragonrider for=06-heide-boss}
+You don't need a blunt weapon. The black blade at +3 does at least as much as a Mace at +3.
+::::
+
+::::note{#black-blade-samurai-note-shards for=08-town-1-upgrade}
+Every **Large Titanite Shard** goes into the **Kuro Murakumo**. It takes six up to **+6**.
+::::
+
+::::note{#black-blade-samurai-note-pursuer for=09-pursuer-boss}
+Stay with the black blade. Blunt weapons get a bonus here, but yours still hits as hard as a Mace with the same upgrades.
+::::
+
+::::note{#black-blade-samurai-note-first-resin for=10-bastille-1-barrel}
+Keep the **Gold Pine Resin**. One boss in the burning castle is worth it, and a note there tells you when.
+::::
+
+::::note{#black-blade-samurai-note-plus-6 for=10-bastille-1-mcduff}
+Bring the **Kuro Murakumo** to **+6** now. It's worth about a quarter more damage than +3. Leave the **Craftsman's Hammer** as it is.
+::::
+
+::::note{#black-blade-samurai-note-sentinels for=11-bastille-2-sentinels}
+The black blade at **+6** is enough. You don't need the hammer: three or four pairs of cuts each, on paper.
+::::
+
+::::note{#black-blade-samurai-note-gargoyles for=12-belfry-luna-gargoyles}
+Blades do a little less here, but yours still fells one in two or three pairs of cuts. No need to switch.
+::::
+
+::::note{#black-blade-samurai-note-dragonslayer for=14-cathedral-dragonslayer}
+A long one: about ten pairs of cuts at +6. Leave the resin in your bag.
+::::
+
+::::note{#black-blade-samurai-note-chunk-1 for=15-copse-1-shard}
+The lizard's **Titanite Chunk** is for the black blade's +7. Nothing else gets one.
+::::
+
+::::note{#black-blade-samurai-note-lords for=17-skeleton-lords-boss}
+No Mace needed. Two pairs of cuts kill each lord.
+
+:::plan
+Against the crowds, unlock the camera and use **RT, RT**. The second swing spins round you.
+:::
+::::
+
+::::note{#black-blade-samurai-note-chunks-2 for=18-harvest-valley-giants}
+Both **Titanite Chunks** are for the black blade: with the one from the Copse they make **+8**. Let **McDuff** do it after the windmill.
+::::
+
+::::note{#black-blade-samurai-note-poison-stone for=18-harvest-valley-overseer}
+Keep the **Poison Stone** for a spare weapon at McDuff's later. **Never** put it on the black blade.
+::::
+
+::::note{#black-blade-samurai-note-covetous for=19-earthen-peak-1-covetous}
+A good match: blades do a tenth more here. Keep the black blade out.
+::::
+
+::::note{#black-blade-samurai-note-mytha for=20-earthen-peak-2-mytha}
+She takes 7% less from blades. The **Kuro Murakumo** is still your best weapon, so don't switch.
+::::
+
+::::note{#black-blade-samurai-note-smelter for=21-iron-keep-1-smelter}
+Thick armour. Wear the [Ring of Blades](db:rings/ring-ring-of-blades) and use the black blade at **+8**. It beats any blunt spare you have.
+::::
+
+::::note{#black-blade-samurai-note-chunks-3 for=21-iron-keep-1-gold-ring}
+Take both **Titanite Chunks**. With one more from the next region they make the black blade **+9**.
+::::
+
+::::note{#black-blade-samurai-note-iron-king for=22-iron-keep-2-king}
+Put the **Gold Pine Resin** from the Bastille on the black blade just before the fog.
+::::
+
+::::note{#black-blade-samurai-note-vengarl for=24-shaded-woods-vengarl}
+He sells **Gold Pine Resin** for 1,500. You can save the money: you find four for free a few parts from now.
+::::
+
+::::note{#black-blade-samurai-note-boltstone for=25-shaded-ruins-house}
+The **Titanite Chunk** is the last one for **+9**. The **Boltstone** goes on the Uchigatana. Keep the black blade plain.
+::::
+
+::::note{#black-blade-samurai-note-rat-authority for=27-pharros-boss}
+:::plan
+For the four small rats, unlock the camera and use **RT, RT**. The spin hits them together. For the giant, go back to **RB, RB**.
+:::
+::::
+
+::::note{#black-blade-samurai-note-congregation for=28-tseldora-1-congregation}
+Save your resin. The magus falls to one or two pairs of cuts anyway.
+
+:::plan
+Let the crowd close in, then **RT, RT** for the spin.
+:::
+::::
+
+::::note{#black-blade-samurai-note-four-resins for=28-tseldora-1-hall}
+Behind the bench are **four Gold Pine Resins**. Keep them for three later bosses. Notes there tell you which.
+::::
+
+::::note{#black-blade-samurai-note-freja for=29-tseldora-2-freja}
+Thick hide. Wear the [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1). The black blade at +10 needs no blunt spare. No resin: lightning is weak here.
+::::
+
+::::note{#black-blade-samurai-note-vanguard for=30-grave-of-saints-vanguard}
+:::plan
+Unlock the camera and use **RT, RT** on the crowd. The leader needs only two pairs of cuts.
+:::
+::::
+
+::::note{#black-blade-samurai-note-rotten for=33-black-gulch-rotten}
+Blades do a tenth more here. The black blade is one of the best weapons for this fight.
+::::
+
+::::note{#black-blade-samurai-note-riders for=35-castle-1-riders}
+Lightning is good here. Use one **Gold Pine Resin** on the black blade.
+
+:::plan
+Your bow is too weak for the archer. Wear the walker down to half instead, and the archer jumps down to you.
+:::
+::::
+
+::::note{#black-blade-samurai-note-slab for=35-castle-1-golem}
+The **Titanite Slab** is for the black blade if it's still **+9**. Already +10? Keep it for a second great blade.
+::::
+
+::::note{#black-blade-samurai-note-mirror for=36-castle-2-mirror}
+**No resin.** Lightning does next to nothing. The plain black blade needs about 12 pairs of cuts.
+::::
+
+::::note{#black-blade-samurai-note-velstadt for=39-crypt-2-velstadt}
+**No resin.** He resists lightning. Wear the [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1) and plan for about 13 pairs of cuts.
+::::
+
+::::note{#black-blade-samurai-note-throne-guards for=44-throne-guards-boss}
+Plain cuts work on both. Leave the resin in your bag.
+
+:::plan
+Get both in front of you. The spin of the second **RT** can hit them together. Unlock the camera first.
+:::
+::::
+
+::::note{#black-blade-samurai-note-giant-lord for=45-memories-boss}
+The plain black blade is just right. No resin here: he resists lightning.
+::::
+
+::::note{#black-blade-samurai-note-borrow for=47-borrowed-stats-first}
+Keep **10 Strength** and **20 Dexterity**, so the black blade still works. From level **70** that fits beside the borrowed points.
+::::
+
+::::note{#black-blade-samurai-note-change-back for=47-borrowed-stats-second}
+At level **121**: Vigor **40**, Endurance **20**, Vitality **24**, Attunement 6, Strength **10**, Dexterity **40**, Adaptability **21**, Intelligence 8, Faith 5. For each level below that, take one point off Adaptability.
+::::
+
+::::note{#black-blade-samurai-note-sinh for=50-shulva-2-sinh}
+Bring the **Uchigatana** as your second weapon, but repair the black blade first: it does most of the work.
+::::
+
+::::note{#black-blade-samurai-note-explorers for=51-shulva-3-boss}
+No resin: the heavy one shrugs off every element. The plain black blade is right for all three.
+::::
+
+::::note{#black-blade-samurai-note-fume for=54-brume-2-fume}
+Plain black blade, no resin. About 13 pairs of cuts on paper, but he rarely leaves time for a pair.
+
+:::plan
+Take **one** cut after the greatsword. Use both only after the overhead blow or the charge.
+:::
+::::
+
+::::note{#black-blade-samurai-note-blue-demon for=55-iron-passage-demon}
+Lightning hurts it most. Use a **Gold Pine Resin** on the black blade.
+::::
+
+::::note{#black-blade-samurai-note-alonne for=56-old-memory-alonne}
+:::plan
+After a slide he stands still long enough for **RB, RB**. After a chain of three, one cut only.
+:::
+::::
+
+::::note{#black-blade-samurai-note-aava for=57-eleum-1-aava}
+Stay with the black blade. The Uchigatana makes this beast bleed, but its cuts do little more than a third as much.
+::::
+
+::::note{#black-blade-samurai-note-ivory-king for=60-eleum-3-king}
+Plain cuts are right for him. No resin.
+
+:::plan
+In the first half, **RT, RT** clears knights who stand close together.
+:::
+::::
+
+::::note{#black-blade-samurai-note-two-beasts for=61-frigid-boss}
+The black blade, about 12 pairs of cuts for each.
+
+:::plan
+With both in front of you, the spin of the second **RT** can reach them together. Unlock the camera first.
+:::
+::::
+
+::::note{#black-blade-samurai-note-ancient-dragon for=63-dragon-and-king-dragon}
+Your longest fight: about 22 pairs of cuts. Repair the black blade at the last bonfire.
+::::
+
+::::note{#black-blade-samurai-note-vendrick for=63-dragon-and-king-vendrick}
+Stay with the black blade. The Uchigatana makes him bleed, but its cuts do little more than a third as much.
+::::
+
+::::note{#black-blade-samurai-note-nashandra for=66-throne-nashandra}
+Lightning is good here. Put your last **Gold Pine Resin** on the black blade before the fog.
+::::
+
+::::note{#black-blade-samurai-note-aldia for=66-throne-aldia}
+Blades do a tenth more here, so you hold the right weapon. No resin needed.
+::::
+
+::::note{#black-blade-samurai-note-fume-again for=67-before-ng-fume}
+Same as before: plain black blade, no resin. He takes about 16 pairs of cuts now.
+::::
+
+::::note{#black-blade-samurai-note-r2-pursuer for=68-r2-start-pursuer}
+Still the black blade. At +10 it needs about seven pairs of cuts.
+::::
+
+::::note{#black-blade-samurai-note-r2-iron-king for=73-r2-keep-king}
+Any **Gold Pine Resin** left? This is the place for it.
+::::
+
+::::note{#black-blade-samurai-note-r2-freja for=74-r2-woods-freja}
+Plain black blade with your best Ring of Blades. No resin.
+::::
+
+::::note{#black-blade-samurai-note-r2-mirror for=77-r2-castle-mirror}
+**No resin.** The plain black blade needs about 14 pairs of cuts.
+::::
+
+::::note{#black-blade-samurai-note-r2-velstadt for=78-r2-crypt-velstadt}
+**No resin.** Plain cuts, about 14 pairs.
+::::
+
+::::note{#black-blade-samurai-note-r2-second-blade for=81-r2-tower-key}
+The metal chest in the cellar holds a second **Kuro Murakumo**. Two of them pair like the blade from Ornifex: 30 Strength, 30 Dexterity.
+::::
+
+::::note{#black-blade-samurai-note-r2-fume for=82-r2-tower-depths-fume}
+Plain black blade, no resin. At this health he takes about 17 pairs of cuts.
+::::
+
+::::note{#black-blade-samurai-note-r2-aldia for=83-r2-throne-aldia}
+The black blade again. Blades do a tenth more here.
 ::::
 
 :::step{#black-blade-samurai-blade kind=prep priority=required est=8m after=04-mansion-cale before=04-mansion-upgrade at="Emerald Herald in Majula, then the pigs or the river" learn="hb:02-combat#stamina,hb:03-stats#equipment-load" grants="Your sword for the rest of the game"}

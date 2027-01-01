@@ -27,7 +27,7 @@ Done when: you have **Darkdrift**.
 **Kept:** level, souls, gear, rings, spells, gestures, flasks, titanite, gems, consumables, covenant ranks and everything you hold for them.
 
 1. Spend your titanite on the weapons you'll really use. The first bosses have about three times the health now.
-2. Buy Embers and throwing items from the Handmaid, and about 20 **Rusted Coins** from Patches. He may not reach the shrine in the next journey.
+2. Buy Embers, throwing items and any weapon resins you use from the Handmaid. She loses the stock that came from ashes. Get about 20 **Rusted Coins** from Patches too. He may not reach the shrine in the next journey.
 3. Check that you hold **3 Pale Tongues**. You'll need ten and haven't offered one yet. Any that you spent on new stats, you farm later.
 4. Check that you hold the **Soul of the Lords**. Don't crush it.
 5. Look at the six open spells once more. If anything else is open, get it now.

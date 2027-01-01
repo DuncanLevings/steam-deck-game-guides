@@ -23,7 +23,7 @@ Done when: you stand at the fog gate.
 
 ::::step{#18-earthen-peak-covetous kind=boss priority=required est=12m at="Fog gate above the poison hall" collects="fight-covetous-demon"}
 ### Beat the boss of the lower floors
-1. Use a thrusting weapon if you have one. Slashing, magic and fire also work. Blunt weapons, lightning and dark are poor here.
+1. Use a thrusting weapon if you have one. Slashing, magic and fire also work. Blunt weapons and lightning are poor here.
 2. See the [boss card](db:bosses/fight-covetous-demon) for its numbers.
 
 :::threats

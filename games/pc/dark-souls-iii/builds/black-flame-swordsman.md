@@ -72,12 +72,12 @@ gear:
   - slot: "Left hand"
     tiers:
       - { stage: early, item: "**Pyromancy Flame**, +3 in the swamp, +6 in Irithyll", via: "You start with it", fallback: "None needed" }
-      - { stage: flame, item: "Pyromancy Flame, +10 in the Archives", via: "step:43-archives-1-wax", fallback: "The same at +8" }
+      - { stage: flame, item: "Pyromancy Flame, +10 in the Archives", via: "step:43-archives-1-lever2", fallback: "The same at +8" }
       - { stage: late, item: "Pyromancy Flame +10, and the **Izalith Staff** in the second place if you like sorceries", via: "step:26-lake-2-staff", fallback: "The flame alone" }
   - slot: "Armour"
     tiers:
       - { stage: early, item: "The clothes you start in, or any light pieces that keep you under 70% load", via: "You wear them", fallback: "Cornyx sells the same garb for 800 souls" }
-      - { stage: blade, item: "The heaviest pieces that still keep you under 70% with both swords", via: "step:40-untended-trade", fallback: "What you wear now" }
+      - { stage: blade, item: "The heaviest pieces that still keep you under 70% with both swords", via: "What you own by then. The [Prisoner's Chain](db:rings/ring-prisoners-chain) lets you carry more", fallback: "What you wear now" }
   - slot: "Rings"
     tiers:
       - { stage: early, item: "[Great Swamp Ring](db:rings/ring-great-swamp-ring) (you start with it), [Fire Clutch Ring](db:rings/ring-fire-clutch-ring), [Chloranthy Ring](db:rings/ring-chloranthy-ring), [Deep Ring](db:rings/ring-deep-ring)", via: "step:07-settlement-2-gallows", fallback: "[Life Ring](db:rings/ring-life-ring) for any missing one" }
@@ -145,64 +145,64 @@ gear:
 - **Watch out for:** coals don't come with you. Both infusions must be done before you begin the next journey.
 ::::
 
-::::bracket{#black-flame-swordsman-b-8-20 stage=early levels="8–20"}
+::::bracket{#black-flame-swordsman-b-8-20 stage=early levels="8–20" after=04-high-wall-2}
 - **Attributes:** Dexterity **10** first, for the Broadsword. Then Vigor **16**, Attunement **14**, Endurance **14**.
 - **Spells:** Fireball. The second slot at 14 Attunement waits for Cornyx.
 - **Gear check:** Broadsword with the Fire Gem at **+1**, Great Swamp Ring.
 - **At 20:** 16 Vigor, 14 Attunement, 14 Endurance, 8 Vitality, 12 Strength, 10 Dexterity, 14 Intelligence, 14 Faith, 7 Luck.
 ::::
 
-::::bracket{#black-flame-swordsman-b-21-32 stage=early levels="21–32"}
+::::bracket{#black-flame-swordsman-b-21-32 stage=early levels="21–32" after=13-sage}
 - **Attributes:** Vigor **20**, Endurance **16**, then Intelligence **17** and Faith **17**.
 - **Spells:** Great Combustion and Fireball.
 - **Gear check:** Fire Broadsword at **+3**, [Chloranthy Ring](db:rings/ring-chloranthy-ring), [Fire Clutch Ring](db:rings/ring-fire-clutch-ring).
 ::::
 
-::::bracket{#black-flame-swordsman-b-33-43 stage=early levels="33–43"}
+::::bracket{#black-flame-swordsman-b-33-43 stage=early levels="33–43" after=24-irithyll-gate}
 - **Attributes:** Attunement **18** for the third slot, Vigor **21**, Intelligence **20**, Faith **20**.
 - **Spells:** Great Combustion, Fire Orb (from Cornyx after the first Lord), Fireball. The [Deep Ring](db:rings/ring-deep-ring) gives a fourth slot, and Black Serpent takes it after the Catacombs.
 - **Gear check:** Fire Broadsword at **+5**, Pyromancy Flame at **+3**.
 ::::
 
-::::bracket{#black-flame-swordsman-b-44-54 stage=early levels="44–54"}
+::::bracket{#black-flame-swordsman-b-44-54 stage=early levels="44–54" after=31-dungeon-2}
 - **Attributes:** Intelligence **25**, Faith **25**, Vigor **22**.
 - **Spells:** as before. [Sacred Flame](db:spells/spell-sacred-flame) is fun on a single big enemy, but it needs you closer than Great Combustion does.
 - **Gear check:** Fire Broadsword at **+7**, Pyromancy Flame at **+6**, [Witch's Ring](db:rings/ring-witchs-ring). Set 10,000 souls aside for Karla.
 ::::
 
-::::bracket{#black-flame-swordsman-b-55-70 stage=flame levels="55–70"}
+::::bracket{#black-flame-swordsman-b-55-70 stage=flame levels="55–70" after=40-untended}
 - **Attributes:** Vigor **26**, Endurance **18**, then Intelligence **30** and Faith **30**. At 30 and 30 the chaos sword already has most of its bonus.
 - **Spells:** Black Flame, Great Combustion, Fire Orb, Black Serpent.
 - **Gear check:** Chaos Broadsword at **+7** or **+8**, Dark Clutch Ring in your bag, [Prisoner's Chain](db:rings/ring-prisoners-chain) at the end.
 ::::
 
-::::bracket{#black-flame-swordsman-b-71-87 stage=flame levels="71–87"}
+::::bracket{#black-flame-swordsman-b-71-87 stage=flame levels="71–87" after=47-peak-2}
 - **Attributes:** Vigor **30**, Strength **14** and Dexterity **12** for the black blade, then Intelligence **35** and Faith **34**.
 - **Spells:** Black Flame, Great Combustion, Fire Orb and one guest. [Black Fire Orb](db:spells/spell-black-fire-orb) joins when you [empty Karla's shelf](step:50-spells-1-karla).
 - **Gear check:** Chaos Broadsword and Pyromancy Flame both at **+10**. Keep **15 Twinkling Titanite** and one more Titanite Slab.
 - **At 87:** 30 Vigor, 18 Attunement, 18 Endurance, 8 Vitality, 14 Strength, 12 Dexterity, 35 Intelligence, 34 Faith, 7 Luck.
 ::::
 
-::::bracket{#black-flame-swordsman-b-88-106 stage=blade levels="88–106"}
+::::bracket{#black-flame-swordsman-b-88-106 stage=blade levels="88–106" after=64-farm-silver}
 - **Attributes:** Intelligence **40**, Faith **40**, Attunement **24**, Endurance **20**.
 - **Spells:** Black Flame, Great Combustion, Black Fire Orb, Pestilent Mist.
 - **Gear check:** Onyx Blade at **+5**, both swords carried under 70% load, [Ring of Favor+3](db:rings/ring-ring-of-favor-plus-3), [Chloranthy Ring+3](db:rings/ring-chloranthy-ring-plus-3).
 ::::
 
-::::bracket{#black-flame-swordsman-b-107-122 stage=late levels="107–122"}
+::::bracket{#black-flame-swordsman-b-107-122 stage=late levels="107–122" after=80-r2-anor-londo}
 - **Attributes:** Vigor **40**, then Endurance **26**.
 - **Spells:** no change.
 - **Gear check:** both infusions done before the second journey begins. [Darkmoon Ring](db:rings/ring-darkmoon-ring) if you want more slots than stamina.
 - **At 122:** 40 Vigor, 24 Attunement, 26 Endurance, 8 Vitality, 14 Strength, 12 Dexterity, 40 Intelligence, 40 Faith, 7 Luck.
 ::::
 
-::::bracket{#black-flame-swordsman-b-123-138 stage=late levels="123–138"}
+::::bracket{#black-flame-swordsman-b-123-138 stage=late levels="123–138" after=91-r3-start}
 - **Attributes:** Attunement **30** for the fifth slot, Endurance **30**, Vitality **14** for heavier armour.
 - **Spells:** add Seething Chaos, or Chaos Bed Vestiges with the Deep Ring.
 - **Gear check:** [Life Ring+2](db:rings/ring-life-ring-plus-2) in place of any ring you don't feel. A heavier chest piece, still under 70%.
 ::::
 
-::::bracket{#black-flame-swordsman-b-139-152 stage=late levels="139–152"}
+::::bracket{#black-flame-swordsman-b-139-152 stage=late levels="139–152" after=100-r3-kiln}
 - **Attributes:** Vigor **44**, then Intelligence **45** and Faith **45**.
 - **Spells:** no change.
 - **Gear check:** [Life Ring+3](db:rings/ring-life-ring-plus-3) and [Ring of Favor+2](db:rings/ring-ring-of-favor-plus-2) come late. Your Ring of Favor+3 is better than the second.
@@ -210,15 +210,15 @@ gear:
 ::::
 
 ::::loot{#black-flame-swordsman-loot-1 from=00-setup to=05-vordt}
-- **Look for:** the [Broadsword](step:03-high-wall-1-house) and two Titanite Shards.
-- **Equip if found:** the Broadsword, once you have 10 Dexterity.
+- **Look for:** the Broadsword and two Titanite Shards.
+- **Equip if found:** the [Broadsword](step:03-high-wall-1-house), once you have 10 Dexterity.
 - **Swap when:** the Fire Gem sits in the Broadsword. The Hand Axe goes away for good.
 - **Keep:** the Fire Gem. Don't let [Andre](step:02-firelink-smith) put it in the axe.
 ::::
 
 ::::loot{#black-flame-swordsman-loot-2 from=06-settlement-1 to=10-shrine-1}
-- **Look for:** 6,500 souls for [Cornyx](step:07-settlement-2-pyromancies). If you're short, buy **Great Combustion** first.
-- **Equip if found:** [Fire Clutch Ring](db:rings/ring-fire-clutch-ring), [Chloranthy Ring](db:rings/ring-chloranthy-ring).
+- **Look for:** 5,500 souls for [Cornyx](step:07-settlement-2-pyromancies). If you're short, buy **Great Combustion** first.
+- **Equip if found:** [Fire Clutch Ring](step:07-settlement-2-gallows), [Chloranthy Ring](step:08-settlement-3-chloranthy).
 - **Swap when:** you own Great Combustion. It takes the second slot and stays there all game.
 - **Keep:** the demon's **Fire Gem**. Your sword has its fire already.
 - **Leave:** Hollowslayer Greatsword. Trade for it as the route says, but it has nothing for this plan.
@@ -226,7 +226,7 @@ gear:
 
 ::::loot{#black-flame-swordsman-loot-3 from=11-road to=16-deacons}
 - **Look for:** Titanite Shards. The sword gets them first, the Pyromancy Flame second.
-- **Equip if found:** [Deep Ring](db:rings/ring-deep-ring). The [Sage Ring](db:rings/ring-sage-ring) makes you cast faster and is worth a try.
+- **Equip if found:** [Deep Ring](step:15-cathedral-2-deepring). The [Sage Ring](db:rings/ring-sage-ring) makes you cast faster and is worth a try.
 - **Swap when:** you own the Deep Ring. It fills your fourth ring place, and a third spell goes with it.
 - **Extra copy:** the far crab's [Great Swamp Ring](step:12-woods-crab) is the one you wear already. Take it anyway: two don't add up, but the step counts it.
 - **Keep:** every **Twinkling Titanite** from now on. The black blade eats 15.
@@ -242,9 +242,9 @@ gear:
 
 ::::loot{#black-flame-swordsman-loot-5 from=24-irithyll-gate to=33-yhorm}
 - **Look for:** both **Chaos Gems** at the lake, [one by the crabs](step:25-lake-1-shards) and [one on a lizard](step:26-lake-2-izalith). You need one for the sword and one for the collection.
-- **Equip if found:** [Witch's Ring](db:rings/ring-witchs-ring), at once. [Dark Clutch Ring](db:rings/ring-dark-clutch-ring) stays in your bag.
+- **Equip if found:** [Witch's Ring](step:25-lake-1-tomb), at once. [Dark Clutch Ring](db:rings/ring-dark-clutch-ring) stays in your bag. The [Izalith Staff](step:26-lake-2-staff) is for the second place, if you like sorceries.
 - **Swap when:** you own the Witch's Ring. It replaces the Fire Clutch Ring: more spell power, no price.
-- **Keep:** the **Izalith Staff**, and a Large Titanite Shard or two for the flame.
+- **Keep:** a Large Titanite Shard or two for the flame.
 - **Leave:** a Dark infusion on the Broadsword. Fire serves you better in the fights ahead.
 ::::
 
@@ -264,8 +264,8 @@ gear:
 ::::
 
 ::::loot{#black-flame-swordsman-loot-8 from=51-ariandel-1 to=57-demon-prince}
-- **Look for:** the [Onyx Blade](step:52-ariandel-2-library).
-- **Equip if found:** Onyx Blade, [Ring of Favor+3](step:56-dreg-2-favor), [Floating Chaos](db:spells/spell-floating-chaos).
+- **Look for:** the Onyx Blade.
+- **Equip if found:** [Onyx Blade](step:52-ariandel-2-library), [Ring of Favor+3](step:56-dreg-2-favor), [Floating Chaos](step:52-ariandel-2-roots).
 - **Swap when:** the blade is at **+5**. Then it goes in the first place and the Chaos Broadsword in the second.
 - **Leave:** the Pyromancer's Parting Flame, unless you like its look. It needs 15 Strength and all the titanite again. [Flame Fan](db:spells/spell-flame-fan) is for fun, not for bosses.
 ::::
@@ -279,7 +279,7 @@ gear:
 
 ::::loot{#black-flame-swordsman-loot-10 from=70-r2-start to=82-r2-archives}
 - **Look for:** rings only.
-- **Equip if found:** [Life Ring+1](db:rings/ring-life-ring-plus-1), then [Life Ring+2](db:rings/ring-life-ring-plus-2). [Sage Ring+1](db:rings/ring-sage-ring-plus-1) if you like fast casting.
+- **Equip if found:** [Life Ring+1](step:72-r2-settlement-life), then [Life Ring+2](step:81-r2-castle-life). [Sage Ring+1](step:82-r2-archives-sage) if you like fast casting.
 - **Swap when:** you die with focus left over. Take off a spell ring and wear the Life Ring.
 - **Leave:** all boss weapons. They belong to the collection. The Moonlight Greatsword wants Intelligence alone.
 ::::
@@ -292,8 +292,448 @@ gear:
 
 ::::loot{#black-flame-swordsman-loot-12 from=91-r3-start to=100-r3-kiln}
 - **Look for:** the last rings of the collection.
-- **Equip if found:** [Sage Ring+2](db:rings/ring-sage-ring-plus-2), [Life Ring+3](db:rings/ring-life-ring-plus-3).
+- **Equip if found:** [Sage Ring+2](step:96-r3-castle-sage), [Life Ring+3](step:96-r3-castle-life).
 - **Swap when:** you own Life Ring+3. It replaces the +2 and nothing else.
+::::
+
+::::note{#black-flame-swordsman-note-02-firelink-smith for=02-firelink-smith}
+Save the **Fire Gem**. The next part has a **Broadsword**, and the gem belongs in it, not in the axe.
+::::
+
+::::note{#black-flame-swordsman-note-04-high-wall-2-andre for=04-high-wall-2-andre}
+All shards go into the **Broadsword**. Ask for one or two flasks of **Ashen Estus**: your spells need them.
+::::
+
+::::note{#black-flame-swordsman-note-05-vordt-boss for=05-vordt-boss}
+Leave most of the work to the sword. He takes off about a fifth of your fire. The step's resin won't hold on a burning blade.
+
+:::plan
+Hold the sword in both hands and stay at his back legs. Cast only while he breathes ice.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-07-settlement-2-gallows for=07-settlement-2-gallows}
+The step warns against wearing this by habit, but nearly all your damage is fire, so wear it. Take it off if two hits kill you.
+::::
+
+::::note{#black-flame-swordsman-note-07-settlement-2-pyromancies for=07-settlement-2-pyromancies}
+Buy [Great Combustion](db:spells/spell-great-combustion) **first**, not last. You start with Fireball, so the rest is only for the list.
+::::
+
+::::note{#black-flame-swordsman-note-08-settlement-3-demon for=08-settlement-3-demon}
+No spells here: he takes off almost three quarters of your fire. The plain half of the **Broadsword** still hurts him. His **Fire Gem** goes to the infusion list.
+::::
+
+::::note{#black-flame-swordsman-note-09-greatwood-boss for=09-greatwood-boss}
+Your best fight so far. The burning Broadsword and both spells do double damage here. Bring more **Ashen Estus** than usual.
+
+:::plan
+Fireball for the high sores, Great Combustion for the big one.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-10-shrine-1-andre for=10-shrine-1-andre}
+Your **Broadsword** already has its fire, and that counts for the list. Keep the spare gems and spend only shards here.
+::::
+
+::::note{#black-flame-swordsman-note-12-woods-crab for=12-woods-crab}
+You wear this ring already, and two don't add up. Take it for the list. The **Great Swamp Pyromancy Tome** at the tree matters more: it brings you Fire Orb.
+::::
+
+::::note{#black-flame-swordsman-note-13-sage-boss for=13-sage-boss}
+Sword and flames both work at full strength.
+
+:::plan
+Cut as you arrive, then Great Combustion before it vanishes.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-16-deacons-boss for=16-deacons-boss}
+Burning sword and **Great Combustion**: nothing here resists fire.
+
+:::plan
+One cast hits everyone in front of your hand. Use it to open the way to the red glow.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-17-shrine-tower-spells for=17-shrine-tower-spells}
+None of these spells helps you, and Magic Weapon won't hold on a burning blade. Pay for levels and titanite first.
+::::
+
+::::note{#black-flame-swordsman-note-19-farron-2-demon for=19-farron-2-demon}
+He barely feels fire, and you have no dark spell yet. Use the **Broadsword** for its plain half and turn most flasks into Estus. It can wait until you own **Black Serpent**, after the Catacombs.
+::::
+
+::::note{#black-flame-swordsman-note-20-watchers-boss for=20-watchers-boss}
+You have no lightning and no frost, and need neither. Fire does almost full damage. Leave dark at home.
+
+:::plan
+Throw flames at the main one while the red-eyed one keeps him busy.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-21-before-catacombs-spells for=21-before-catacombs-spells}
+Buy [Fire Orb](db:spells/spell-fire-orb) before anything else on this list. It takes Fireball's slot.
+::::
+
+::::note{#black-flame-swordsman-note-23-wolnir-boss for=23-wolnir-boss}
+No dark here, and flames lose over a quarter. This is a fight for the **Broadsword**.
+
+:::plan
+Both hands on the sword, bracelets only.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-25-lake-1-demon for=25-lake-1-demon}
+Another demon made of fire. Use **Black Serpent** and the sword, no flames.
+::::
+
+::::note{#black-flame-swordsman-note-25-lake-1-shards for=25-lake-1-shards}
+Go for the **Chaos Gem** in the far corner if you can. This lake has two: one for your Broadsword later, one for the infusion list.
+::::
+
+::::note{#black-flame-swordsman-note-26-lake-2-staff for=26-lake-2-staff}
+The **Izalith Staff** is for sorceries, much later. The flame stays in your left hand.
+::::
+
+::::note{#black-flame-swordsman-note-26-lake-2-boss for=26-lake-2-boss}
+Set **Black Serpent** and bring extra **Ashen Estus** for it. Your flames do almost nothing here, and only the plain half of the sword counts.
+
+:::plan
+Cast from middle distance and let your helper do the rest.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-29-pontiff-boss for=29-pontiff-boss}
+You have no thrusting weapon, but fire does nearly full damage. **Great Combustion** up close, **Fire Orb** from afar.
+
+:::plan
+Burn the copy with Great Combustion while it forms.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-30-dungeon-1-chests for=30-dungeon-1-chests}
+Keep the **Dark Clutch Ring** in your bag. You wear it for bosses that dark hurts.
+::::
+
+::::note{#black-flame-swordsman-note-31-dungeon-2-siegward for=31-dungeon-2-siegward}
+You need three **Titanite Slabs**: for the Broadsword, the flame and a black blade later. This is the first.
+::::
+
+::::note{#black-flame-swordsman-note-31-dungeon-2-tomes for=31-dungeon-2-tomes}
+Andre can make dark weapons now. Leave the **Broadsword** burning: a better coal for it comes in Anor Londo.
+::::
+
+::::note{#black-flame-swordsman-note-33-yhorm-boss for=33-yhorm-boss}
+He is immune to fire. Put your flask into Estus and use the sword by his throne.
+::::
+
+::::note{#black-flame-swordsman-note-34-anor-londo-1-coal for=34-anor-londo-1-coal}
+This is the coal for your **Broadsword**. Give it to Andre together with a **Chaos Gem** before you enter the big hall's fog.
+::::
+
+::::note{#black-flame-swordsman-note-36-aldrich-boss for=36-aldrich-boss}
+Fire is right: the **Chaos Broadsword** and **Great Combustion**. Put Black Flame away, he takes off three quarters of dark.
+::::
+
+::::note{#black-flame-swordsman-note-37-dancer-boss for=37-dancer-boss}
+Set **Black Flame** first and wear the **Dark Clutch Ring**.
+
+:::plan
+Cast after each spin, when she has stopped.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-39-garden-boss for=39-garden-boss}
+Fire and dark each lose about a fifth, so take the cheaper one: **Great Combustion**.
+::::
+
+::::note{#black-flame-swordsman-note-40-untended-boss for=40-untended-boss}
+Everything you have works. Fire and dark both do nearly full damage.
+
+:::plan
+After the long overhead swing: one cut, then Black Flame.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-41-castle-1-under for=41-castle-1-under}
+Keep every **Twinkling Titanite** from here on. The black blade you find later eats 15.
+::::
+
+::::note{#black-flame-swordsman-note-42-castle-2-boss for=42-castle-2-boss}
+Fire only: he takes off two thirds of dark. Put Black Flame away and cast **Great Combustion**.
+::::
+
+::::note{#black-flame-swordsman-note-45-princes-boss for=45-princes-boss}
+Fire only. Both brothers take off about 70% of dark and almost no fire.
+
+:::plan
+In the second half, burn the younger one from behind.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-47-peak-2-boss for=47-peak-2-boss}
+Black Flame in the first slot, **Dark Clutch Ring** on. Your burning sword loses a third in the first half and a quarter in the second.
+
+:::plan
+Black Flame at the mount's head, then the same at the king after his leap.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-49-infusions-all for=49-infusions-all}
+**Fire** and **Chaos** are done: your Broadsword had both. That leaves 13 kinds for the dagger.
+::::
+
+::::note{#black-flame-swordsman-note-50-spells-1-orbeck for=50-spells-1-orbeck}
+**Pestilent Mist** is the one you'll use yourself. Cast it with the Izalith Staff.
+::::
+
+::::note{#black-flame-swordsman-note-50-spells-1-karla for=50-spells-1-karla}
+Buy [Black Fire Orb](db:spells/spell-black-fire-orb) first. Black Flame is yours already, so her shelf costs you **101,000**.
+::::
+
+::::note{#black-flame-swordsman-note-51-ariandel-1-ready for=51-ariandel-1-ready}
+No bundles needed. Your sword and flames burn the wolves and tree women here.
+::::
+
+::::note{#black-flame-swordsman-note-52-ariandel-2-library for=52-ariandel-2-library}
+The **Onyx Blade** he drops is your second sword. Fight him with the Broadsword: he may silence you when you raise the flame.
+::::
+
+::::note{#black-flame-swordsman-note-53-gravetender-boss for=53-gravetender-boss}
+Leave the new blade out. The **Chaos Broadsword** and **Great Combustion** are right, and no resin is needed. Keep part of the flask as Ashen Estus.
+::::
+
+::::note{#black-flame-swordsman-note-54-friede-boss for=54-friede-boss}
+**Onyx Blade** and **Black Flame** for her: she takes off a little fire and almost no dark. Keep about a third of the flask as **Ashen Estus**.
+
+:::plan
+In part 2, both flames hurt the giant from behind, dark a little more.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-57-demon-prince-boss for=57-demon-prince-boss}
+Only dark works: **Onyx Blade**, **Black Flame**, **Black Fire Orb**. Take the fire spells out. Don't use the blade's skill, as its flame counts as fire.
+::::
+
+::::note{#black-flame-swordsman-note-60-midir-bridge for=60-midir-bridge}
+Take the **Chaos Broadsword** in both hands. Dark does almost nothing to this dragon.
+::::
+
+::::note{#black-flame-swordsman-note-60-midir-boss for=60-midir-boss}
+Your worst fight. **Chaos Broadsword** in both hands, no dark at all. Set **Pestilent Mist**, take the **Izalith Staff** in your left hand and keep some Ashen Estus for it.
+
+:::plan
+Cast the mist under his body while he breathes fire, and stay out of it yourself. Cut only at his head.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-61-halflight-boss for=61-halflight-boss}
+**Onyx Blade**, **Black Flame** and **Black Fire Orb**.
+
+:::plan
+Black Fire Orb for each guardian, Black Flame while he recovers.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-62-gael-boss for=62-gael-boss}
+Take the **Chaos Broadsword**, not the black blade: dark is what he resists most. Set **Poison Mist** or **Toxic Mist**.
+
+:::plan
+Open with the mist and roll while the poison works. Burn him while his sword is stuck.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-68-kiln-boss for=68-kiln-boss}
+**Onyx Blade** and **Black Flame**. Fire loses a third here, so leave the blade's skill alone.
+::::
+
+::::note{#black-flame-swordsman-note-69-before-ng-check for=69-before-ng-check}
+Check that the **Broadsword** is chaos now. The coal for it stays behind.
+::::
+
+::::note{#black-flame-swordsman-note-70-r2-start-boss for=70-r2-start-boss}
+**Chaos Broadsword** and fire. Leave the black blade: he takes off over a third of dark.
+::::
+
+::::note{#black-flame-swordsman-note-71-r2-high-wall-boss for=71-r2-high-wall-boss}
+**Onyx Blade** and **Black Flame** this time, with the **Dark Clutch Ring**. Last time you had no dark.
+::::
+
+::::note{#black-flame-swordsman-note-72-r2-settlement-boss for=72-r2-settlement-boss}
+**Chaos Broadsword** and every fire spell. It still takes double damage from fire.
+::::
+
+::::note{#black-flame-swordsman-note-73-r2-road-boss for=73-r2-road-boss}
+**Chaos Broadsword** and Great Combustion. Fire loses nothing here.
+::::
+
+::::note{#black-flame-swordsman-note-74-r2-cathedral-boss for=74-r2-cathedral-boss}
+**Chaos Broadsword** and Great Combustion. Dark loses almost half.
+::::
+
+::::note{#black-flame-swordsman-note-75-r2-farron-demon for=75-r2-farron-demon}
+Now you have the answer: **Onyx Blade** and **Black Flame**. No fire.
+::::
+
+::::note{#black-flame-swordsman-note-75-r2-farron-boss for=75-r2-farron-boss}
+**Chaos Broadsword** and fire. Dark loses a third.
+::::
+
+::::note{#black-flame-swordsman-note-77-r2-catacombs-demon for=77-r2-catacombs-demon}
+**Onyx Blade** and **Black Flame**. Fire does little.
+::::
+
+::::note{#black-flame-swordsman-note-77-r2-catacombs-king for=77-r2-catacombs-king}
+**Onyx Blade** and **Black Flame**, no fire. He has no defence against dark.
+::::
+
+::::note{#black-flame-swordsman-note-77-r2-catacombs-boss for=77-r2-catacombs-boss}
+**Chaos Broadsword**. He takes off 70% of dark.
+::::
+
+::::note{#black-flame-swordsman-note-78-r2-irithyll-boss for=78-r2-irithyll-boss}
+**Chaos Broadsword** and Great Combustion, as last time.
+::::
+
+::::note{#black-flame-swordsman-note-79-r2-dungeon-boss for=79-r2-dungeon-boss}
+No fire here, he is immune. The storm sword does it.
+::::
+
+::::note{#black-flame-swordsman-note-80-r2-anor-londo-anri for=80-r2-anor-londo-anri}
+**Chaos Broadsword** and fire. This boss hardly feels dark.
+::::
+
+::::note{#black-flame-swordsman-note-80-r2-anor-londo-boss for=80-r2-anor-londo-boss}
+**Chaos Broadsword** and Great Combustion. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-81-r2-castle-dancer for=81-r2-castle-dancer}
+**Onyx Blade**, **Black Flame** and the **Dark Clutch Ring**.
+::::
+
+::::note{#black-flame-swordsman-note-81-r2-castle-king for=81-r2-castle-king}
+Either sword, either flame. Each loses about a fifth.
+::::
+
+::::note{#black-flame-swordsman-note-81-r2-castle-champion for=81-r2-castle-champion}
+**Onyx Blade** and **Black Flame**.
+::::
+
+::::note{#black-flame-swordsman-note-81-r2-castle-armour for=81-r2-castle-armour}
+Back to the **Chaos Broadsword** and fire. Dark loses two thirds.
+::::
+
+::::note{#black-flame-swordsman-note-82-r2-archives-boss for=82-r2-archives-boss}
+**Chaos Broadsword** and fire for both brothers. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-82-r2-archives-storm for=82-r2-archives-storm}
+**Onyx Blade** and **Black Flame** for both halves. Wear the **Dark Clutch Ring**.
+::::
+
+::::note{#black-flame-swordsman-note-83-r2-ariandel-boss for=83-r2-ariandel-boss}
+**Onyx Blade** and **Black Flame**, as last time.
+::::
+
+::::note{#black-flame-swordsman-note-84-r2-dreg-boss for=84-r2-dreg-boss}
+Dark only: **Onyx Blade**, Black Flame, Black Fire Orb. Leave the blade's skill alone.
+::::
+
+::::note{#black-flame-swordsman-note-84-r2-dreg-trade for=84-r2-dreg-trade}
+A burning blade that also casts, but it needs **16 Dexterity** and you have 12. Take it for the collection only.
+::::
+
+::::note{#black-flame-swordsman-note-85-r2-ringed-dragon for=85-r2-ringed-dragon}
+**Chaos Broadsword** in both hands and **Pestilent Mist** from the Izalith Staff. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-85-r2-ringed-spear for=85-r2-ringed-spear}
+**Onyx Blade** and **Black Flame**.
+
+:::plan
+Black Fire Orb for each guardian.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-85-r2-ringed-knight for=85-r2-ringed-knight}
+**Chaos Broadsword**. Open with **Poison Mist** or **Toxic Mist**.
+::::
+
+::::note{#black-flame-swordsman-note-90-r2-kiln-boss for=90-r2-kiln-boss}
+**Onyx Blade** and **Black Flame**. Leave fire out.
+::::
+
+::::note{#black-flame-swordsman-note-91-r3-start-gundyr for=91-r3-start-gundyr}
+**Chaos Broadsword** and fire. Your flames do the Firebombs' work.
+::::
+
+::::note{#black-flame-swordsman-note-91-r3-start-vordt for=91-r3-start-vordt}
+**Onyx Blade** and **Black Flame**.
+::::
+
+::::note{#black-flame-swordsman-note-92-r3-settlement-tree for=92-r3-settlement-tree}
+**Chaos Broadsword** and every fire spell.
+::::
+
+::::note{#black-flame-swordsman-note-92-r3-settlement-sage for=92-r3-settlement-sage}
+**Chaos Broadsword** and Great Combustion.
+::::
+
+::::note{#black-flame-swordsman-note-93-r3-cathedral-deacons for=93-r3-cathedral-deacons}
+**Chaos Broadsword** and Great Combustion. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-93-r3-cathedral-watchers for=93-r3-cathedral-watchers}
+**Chaos Broadsword** and fire. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-94-r3-lake-wolnir for=94-r3-lake-wolnir}
+**Chaos Broadsword**, no dark.
+
+:::plan
+Only the bracelets count.
+:::
+::::
+
+::::note{#black-flame-swordsman-note-94-r3-lake-king for=94-r3-lake-king}
+**Onyx Blade** and **Black Flame**. No fire.
+::::
+
+::::note{#black-flame-swordsman-note-95-r3-irithyll-pontiff for=95-r3-irithyll-pontiff}
+**Chaos Broadsword** and Great Combustion.
+::::
+
+::::note{#black-flame-swordsman-note-95-r3-irithyll-aldrich for=95-r3-irithyll-aldrich}
+**Chaos Broadsword** and Great Combustion. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-96-r3-castle-dancer for=96-r3-castle-dancer}
+**Onyx Blade**, **Black Flame** and the **Dark Clutch Ring**.
+::::
+
+::::note{#black-flame-swordsman-note-96-r3-castle-oceiros for=96-r3-castle-oceiros}
+You have no lightning. Either sword and either flame will do.
+::::
+
+::::note{#black-flame-swordsman-note-96-r3-castle-champion for=96-r3-castle-champion}
+**Onyx Blade** and **Black Flame**.
+::::
+
+::::note{#black-flame-swordsman-note-96-r3-castle-armour for=96-r3-castle-armour}
+**Chaos Broadsword** and fire. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-97-r3-peak-princes for=97-r3-peak-princes}
+**Chaos Broadsword** and fire for both. No dark.
+::::
+
+::::note{#black-flame-swordsman-note-97-r3-peak-king for=97-r3-peak-king}
+**Onyx Blade** and **Black Flame** from start to end, with the **Dark Clutch Ring**.
+::::
+
+::::note{#black-flame-swordsman-note-100-r3-kiln-boss for=100-r3-kiln-boss}
+**Onyx Blade** and **Black Flame**. Leave fire out.
 ::::
 
 :::step{#black-flame-swordsman-fire-sword kind=prep priority=recommended est=6m after=03-high-wall-1-house before=04-high-wall-2 grants="A sword that hits half as hard again" ifSkipped="You fight the first boss with the axe and Fireball. Do it on your next visit to Andre"}

@@ -44,7 +44,7 @@ gear:
     tiers:
       - { stage: early, item: "The **Hand Axe** you start with, then a **Mace** with the burial gift's Fire Gem", via: "step:deep-apostle-mace", fallback: "Chose another gift? The Settlement's demon leaves a Fire Gem in [Part 8](step:08-settlement-3-demon)" }
       - { stage: mid, item: "**Dark Mace** +6 and the Fire Mace +7", via: "step:deep-apostle-karla", fallback: "The same mace with its Deep infusion" }
-      - { stage: late, item: "Dark Mace +10 and Fire Mace +10", via: "step:41-castle-1-feeder", fallback: "Fire Mace at +7" }
+      - { stage: late, item: "**Dark Mace** +10 first, then the **Fire Mace** +10", via: "step:41-castle-1-feeder", fallback: "Fire Mace at +7" }
   - slot: Staff
     tiers:
       - { stage: early, item: "**Heretic's Staff** (16 Intelligence, 8 Strength), at +0", via: "step:12-woods-staff", fallback: "Sorcerer's Staff from the Handmaid, 500 souls" }
@@ -57,13 +57,13 @@ gear:
   - slot: Pyromancy Flame
     tiers:
       - { stage: early, item: "The flame you start with, +0 and then +3", via: "You start with it", fallback: "The same at +0" }
-      - { stage: mid, item: "The same at +3, for [Black Flame](db:spells/spell-black-flame) and fire", via: "step:18-farron-1-shop", fallback: "The same at +0" }
+      - { stage: mid, item: "**Pyromancy Flame** at +3, for fire and later [Black Flame](db:spells/spell-black-flame)", via: "step:18-farron-1-shop", fallback: "The same at +0" }
       - { stage: late, item: "The same at +3. Beyond that it gains little", via: "You own it", fallback: "The same" }
   - slot: Armour
     tiers:
       - { stage: early, item: "The clothes you start in, then the **Brigand Set** (14.9)", via: "step:11-road-brigand", fallback: "Your first clothes" }
       - { stage: mid, item: "**Sellsword Set** (18.7) with one mace on you, Brigand Set with both", via: "step:12-woods-coal", fallback: "Brigand Set" }
-      - { stage: late, item: "The same two, or the even lighter **Maiden** or **Archdeacon** robes for the look", via: "step:16-deacons-robes", fallback: "Anything under your limit" }
+      - { stage: late, item: "The same two, or the even lighter **Maiden** or **Archdeacon** robes for the look", via: "You own them", fallback: "Anything under your limit" }
   - slot: Rings
     tiers:
       - { stage: early, item: "[Great Swamp Ring](db:rings/ring-great-swamp-ring) (you start with it), [Saint's Ring](db:rings/ring-saints-ring), [Chloranthy Ring](db:rings/ring-chloranthy-ring), [Sage Ring](db:rings/ring-sage-ring), then [Deep Ring](db:rings/ring-deep-ring)", via: "step:08-settlement-3-saints-ring", fallback: "Any ring you find" }
@@ -111,60 +111,60 @@ gear:
 - **Dark, weak or normal:** :spoiler[the Nameless King and his dragon, Sister Friede and the Demon Prince]. A sixth less on :spoiler[the first two demons of the Dreg Heap and the Soul of Cinder].
 - **Fire Mace and fire spells:** :spoiler[the Dragonslayer Armour, Lorian and Lothric]. They shrug off about seven tenths of dark. Great Combustion and Chaos Bed Vestiges in the slots. :spoiler[The Gravetender's great wolf] is weak to fire too.
 - **Bosses that resist nearly everything:** :spoiler[Midir and Gael]. This is the worst plan of all for the first: nine tenths of dark are lost. Turn the Dark Mace to **lightning** for these two, as the [step](step:deep-apostle-lightning) says, hit the head, and take most flasks as Estus. Expect many tries.
-- **Unknown:** we have no dark numbers for :spoiler[Halflight]. Start with dark and switch to fire if it does little.
+- **Unknown:** we have no dark numbers for :spoiler[Halflight]. In the first playthrough your mace is still lightning there, and lightning works. Later, start with dark and switch to fire if it does little.
 - :spoiler[The Ancient Wyvern] dies to the falling attack in its step, not to damage.
 - **Later playthroughs:** now you have every spell from the first minute. :spoiler[Vordt] is weak to dark. :spoiler[The Greatwood] burns, and :spoiler[the Crystal Sage and Yhorm] take dark in full. Fire for :spoiler[Iudex Gundyr, the Deacons and the Watchers], Fire Mace for :spoiler[Wolnir], dark for :spoiler[the Old Demon King]. The rest stays as above. The coals are gone, so the Dark Mace must be dark again before you leave. Skip :spoiler[Midir] there, the shared route calls him optional.
 - **Watch out for:** [Dark Blade](db:spells/spell-dark-blade) and [Deep Protection](db:spells/spell-deep-protection). The first doesn't work on your maces, the second does little. Buy them for the collection.
 ::::
 
-::::bracket{#deep-apostle-b-08-21 stage=early levels="8–21"}
+::::bracket{#deep-apostle-b-08-21 stage=early levels="8–21" after=05-vordt}
 - **Attributes:** Vigor **20**, Attunement **14** for a second slot, Intelligence and Faith **15** each.
 - **Spells:** Fireball, then Great Combustion beside it in Part 7.
 - **Gear check:** Fire Mace at +1.
 ::::
 
-::::bracket{#deep-apostle-b-22-43 stage=early levels="22–43"}
+::::bracket{#deep-apostle-b-22-43 stage=early levels="22–43" after=26-lake-2}
 - **Attributes:** by level 27 Vigor **22**, Endurance **12**, Intelligence and Faith **16**. By 38 Vigor **25**, Endurance **14**, Intelligence **18**, Faith **20**. By 43 Intelligence **20**, Faith **23**.
 - **Spells:** Deep Soul at level 34. [Black Serpent](db:spells/spell-black-serpent) from Part 23, a dark wave along the floor.
 - **Gear check:** Fire Mace at +5, a Deep Mace at +3, flame at +3, Izalith Staff.
 ::::
 
-::::bracket{#deep-apostle-b-44-60 stage=mid levels="44–60"}
+::::bracket{#deep-apostle-b-44-60 stage=mid levels="44–60" after=34-anor-londo-1}
 - **Attributes:** Faith **25** at level 47 for Dorhys' Gnawing. Then Intelligence and Faith **30** each.
 - **Spells:** Black Flame, 10,000 souls. [Dark Edge](db:spells/spell-dark-edge) (8,000) at 30 Intelligence, if you like a heavy close swing. Bought this early, the two together keep you about one level lower until Part 50, where the plan pays for them anyway.
 - **Gear check:** Dark Mace at +6 and Fire Mace at +6 or +7, Izalith Staff at +3, [Dark Clutch Ring](db:rings/ring-dark-clutch-ring).
 ::::
 
-::::bracket{#deep-apostle-b-61-72 stage=mid levels="61–72"}
+::::bracket{#deep-apostle-b-61-72 stage=mid levels="61–72" after=41-castle-1}
 - **Attributes:** Vigor **30**, Attunement **18** for a third slot, Endurance **17**.
 - **Spells:** Lifehunt Scythe.
 - **Gear check:** Dark Mace at +10 with Siegward's slab, Fire Mace at +8, and all Twinkling Titanite saved for the chime.
 ::::
 
-::::bracket{#deep-apostle-b-73-87 stage=late levels="73–87"}
+::::bracket{#deep-apostle-b-73-87 stage=late levels="73–87" after=47-peak-2}
 - **Attributes:** Vigor **35**, Intelligence and Faith **35** each.
 - **Spells:** the same, now through Caitha's Chime.
 - **Gear check:** Caitha's Chime at +4 or +5, both maces at +10, [Scholar Ring](db:rings/ring-scholar-ring) in the bag.
 ::::
 
-::::bracket{#deep-apostle-b-88-107 stage=late levels="88–107"}
+::::bracket{#deep-apostle-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Attunement **24** for a fourth slot. Then Intelligence and Faith **40** each, Vigor **39**.
 - **Spells:** Great Soul Dregs. With the Scholar Ring you can cast it as soon as you find it. Great Deep Soul from the dregs at the end.
-- **Gear check:** a Lightning Gem and a Dark Gem set aside for Part 60. 15 flasks, six of them blue.
+- **Gear check:** a Lightning Gem and a Dark Gem set aside until Part 60, and the mace **dark** again after Part 62. 15 flasks, six of them blue.
 ::::
 
-::::bracket{#deep-apostle-b-108-118 stage=late levels="108–118"}
+::::bracket{#deep-apostle-b-108-118 stage=late levels="108–118" after=77-r2-catacombs}
 - **Attributes:** Attunement **30** for a fifth slot, Vigor **42**, Endurance **19**.
 - **Spells:** Lifehunt Scythe and Chaos Bed Vestiges can stay set now.
 - **Gear check:** the Dark Mace is dark again, not lightning.
 ::::
 
-::::bracket{#deep-apostle-b-119-137 stage=late levels="119–137"}
+::::bracket{#deep-apostle-b-119-137 stage=late levels="119–137" after=90-r2-kiln}
 - **Attributes:** Vigor **50**, Endurance **30**.
 - **Gear check:** [Life Ring+2](db:rings/ring-life-ring-plus-2), [Sage Ring+1](db:rings/ring-sage-ring-plus-1).
 ::::
 
-::::bracket{#deep-apostle-b-138-152 stage=late levels="138–152"}
+::::bracket{#deep-apostle-b-138-152 stage=late levels="138–152" after=100-r3-kiln}
 - **Attributes:** Intelligence and Faith **45** each, Endurance **35**. After that, nothing is missing.
 - **Gear check:** the same gear with the best version of each ring.
 ::::
@@ -185,7 +185,7 @@ gear:
 
 ::::loot{#deep-apostle-loot-3 from=11-road to=16-deacons}
 - **Look for:** the two dark books. The first is in the [Cathedral's mimic](step:15-cathedral-2-mimic).
-- **Equip if found:** [Heretic's Staff](step:12-woods-staff), [Sellsword Set](step:12-woods-coal) while you carry one mace, [Sage Ring](step:13-sage-ring), [Deep Ring](step:15-cathedral-2-deepring), and [Deep Soul](step:16-deacons-trade).
+- **Equip if found:** the [Brigand Set](step:11-road-brigand), [Heretic's Staff](step:12-woods-staff), [Sellsword Set](step:12-woods-coal) while you carry one mace, [Sage Ring](step:13-sage-ring), [Deep Ring](step:15-cathedral-2-deepring), and [Deep Soul](step:16-deacons-trade).
 - **Swap when:** you have Deep Soul. It takes Fireball's place on the road.
 - **Extra copy:** the crab's [Great Swamp Ring](step:12-woods-crab) is the one you wear already. Take it anyway, the step counts it.
 - **Keep:** the **Deep Braille Divine Tome**, for :spoiler[Karla] only, and the [Deep Gem](step:14-cathedral-1-lift).
@@ -200,14 +200,14 @@ gear:
 
 ::::loot{#deep-apostle-loot-5 from=22-catacombs to=29-pontiff}
 - **Look for:** Twinkling Titanite from every lizard. Seven take the staff to +3.
-- **Equip if found:** [Izalith Staff](step:26-lake-2-staff), [Dorhys' Gnawing](step:27-irithyll-1-railing).
+- **Equip if found:** [Izalith Staff](step:26-lake-2-staff), [Dorhys' Gnawing](step:27-irithyll-1-railing), [Ring of the Sun's First Born](step:29-pontiff-altar) for miracles.
 - **Swap when:** you hold the staff. By our numbers it adds about a third over the Heretic's.
 - **Keep:** the [Dark Gem](step:22-catacombs-ashes) and [Chaos Bed Vestiges](step:26-lake-2-trade).
 ::::
 
 ::::loot{#deep-apostle-loot-6 from=30-dungeon-1 to=36-aldrich}
 - **Look for:** the **Profaned Coal** and the teacher of dark spells, both in the [dungeon](step:31-dungeon-2-karla).
-- **Equip if found:** [Dark Clutch Ring](step:30-dungeon-1-chests), 15% more dark.
+- **Equip if found:** [Dark Clutch Ring](step:30-dungeon-1-chests), 15% more dark. [Bellowing Dragoncrest Ring](step:30-dungeon-1-bellowing) for sorceries.
 - **Swap when:** Andre has the coal. Deep becomes [dark](step:deep-apostle-karla).
 - **Keep:** the second Deep Gem from the Water Reserve as a spare.
 ::::
@@ -252,6 +252,475 @@ gear:
 - **Equip if found:** [Life Ring+3](step:96-r3-castle-life), [Sage Ring+2](step:96-r3-castle-sage).
 - **Swap when:** you find them.
 - **Keep:** the Fire Mace to the end.
+::::
+
+::::note{#deep-apostle-note-class for=01-cemetery-character}
+Take the **Pyromancer** and the **Fire Gem**.
+::::
+
+::::note{#deep-apostle-note-gundyr for=01-cemetery-boss}
+[Fireball](db:spells/spell-fireball) lands in full. Use your focus here, all of it, and the Hand Axe only when it is gone.
+
+:::plan
+Save two or three Fireballs for the black mass. Throw them from a distance.
+:::
+::::
+
+::::note{#deep-apostle-note-fire-gem for=02-firelink-smith}
+Don't put the **Fire Gem** on your Hand Axe. It is for the Mace you buy in Part 4.
+::::
+
+::::note{#deep-apostle-note-vordt for=05-vordt-boss}
+**Fire Mace** and [Fireball](db:spells/spell-fireball). The mace's blunt hit and the fire both do better than a blade would.
+
+:::plan
+Throw while he breathes ice, from behind him.
+:::
+::::
+
+::::note{#deep-apostle-note-combustion for=07-settlement-2-pyromancies}
+Buy [Great Combustion](db:spells/spell-great-combustion) first, 3,000 souls. It becomes your hardest hit for many parts.
+::::
+
+::::note{#deep-apostle-note-settlement-demon for=08-settlement-3-demon}
+Everything you have is fire, and fire does next to nothing here. Let Siegward do the damage and look after your own health.
+::::
+
+::::note{#deep-apostle-note-greatwood for=09-greatwood-boss}
+Your best fight for a long time: fire does about double. Great Combustion up close, [Fireball](db:spells/spell-fireball) at the high sores.
+::::
+
+::::note{#deep-apostle-note-sage for=13-sage-boss}
+Fire lands in full. [Great Combustion](db:spells/spell-great-combustion) or the **Fire Mace** once you reach it.
+
+:::plan
+A Fireball at the purple light saves you a run when the copies come.
+:::
+::::
+
+::::note{#deep-apostle-note-deep-gem for=14-cathedral-1-lift}
+Keep the **Deep Gem**. It goes on your second Mace in Part 18.
+::::
+
+::::note{#deep-apostle-note-deacons for=16-deacons-boss}
+Fire only: Great Combustion and the **Fire Mace**.
+
+:::plan
+Save the focus for the carriers of the red glow and for the leader.
+:::
+::::
+
+::::note{#deep-apostle-note-deep-soul for=16-deacons-trade}
+[Deep Soul](db:spells/spell-deep-soul) is your first dark spell. Set it in Fireball's place and hold the **Heretic's Staff**.
+::::
+
+::::note{#deep-apostle-note-stray-demon for=19-farron-2-demon}
+**Deep Mace** and [Deep Soul](db:spells/spell-deep-soul). Fire does little, dark is one of the two things that work.
+
+:::plan
+Send orbs from the stairs and step down out of sight when it spits.
+:::
+::::
+
+::::note{#deep-apostle-note-watchers for=20-watchers-boss}
+Back to fire: **Fire Mace** and Great Combustion. Dark loses a third here.
+
+:::plan
+Burst when his long slide has ended, then roll away. Their backs are open while they fight each other.
+:::
+::::
+
+::::note{#deep-apostle-note-dark-gem for=22-catacombs-ashes}
+Keep this **Dark Gem** for your second Mace in Part 31.
+::::
+
+::::note{#deep-apostle-note-wolnir for=23-wolnir-boss}
+**Fire Mace** by hand. Dark loses seven tenths, fire three. Blunt hits do best on him.
+::::
+
+::::note{#deep-apostle-note-bridge-beast for=24-irithyll-gate-beast}
+Fire works well: Great Combustion and the **Fire Mace**.
+::::
+
+::::note{#deep-apostle-note-hall-demon for=25-lake-1-demon}
+No fire here. **Deep Mace** and [Deep Soul](db:spells/spell-deep-soul).
+
+:::plan
+Send orbs from the doorway and step out of sight.
+:::
+::::
+
+::::note{#deep-apostle-note-large-shards for=25-lake-1-shards}
+**Large Titanite Shards:** the Fire Mace first, to +6. The next twelve are for the Deep Mace.
+::::
+
+::::note{#deep-apostle-note-demon-king for=26-lake-2-boss}
+Fire is wasted, dark lands in full. [Deep Soul](db:spells/spell-deep-soul) with the **Izalith Staff**, Deep Mace in hand.
+
+:::plan
+Send orbs while he spits lava. They follow him, so you can keep walking.
+:::
+::::
+
+::::note{#deep-apostle-note-vestiges for=26-lake-2-trade}
+[Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges) is for the Lord in Part 36, who is weak to fire. It fills two slots and needs 20 Intelligence.
+::::
+
+::::note{#deep-apostle-note-pontiff for=29-pontiff-boss}
+Fire and dark both land nearly in full. [Deep Soul](db:spells/spell-deep-soul) from far, Great Combustion or the **Fire Mace** up close.
+
+:::plan
+Send orbs while your helper has him. Burst the copy while it forms.
+:::
+::::
+
+::::note{#deep-apostle-note-giant for=30-dungeon-1-giant}
+You need no bow: [Deep Soul](db:spells/spell-deep-soul) does the job.
+Put a **Titanite Chunk** or two into the Fire Mace.
+
+:::plan
+Send orbs from the doorway, then step back inside.
+:::
+::::
+
+::::note{#deep-apostle-note-slab for=31-dungeon-2-siegward}
+Save the **Titanite Slab** for the Dark Mace, which you make next.
+::::
+
+::::note{#deep-apostle-note-yhorm for=33-yhorm-boss}
+Don't cast here. Fire does nothing to him at all, and the sword by his throne does the work.
+::::
+
+::::note{#deep-apostle-note-beasts for=34-anor-londo-1-beasts}
+Fire again, as on the bridge. The **Deep Gem** down here is a spare.
+::::
+
+::::note{#deep-apostle-note-aldrich for=36-aldrich-boss}
+Put all dark away: he shrugs off three quarters of it. Set [Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges) and Great Combustion, and take the **Fire Mace**.
+
+:::plan
+Throw Vestiges when he rises far away. Up close, burst the upper body.
+:::
+::::
+
+::::note{#deep-apostle-note-dancer for=37-dancer-boss}
+Your turn: she is weak to dark. [Black Flame](db:spells/spell-black-flame), [Deep Soul](db:spells/spell-deep-soul) and the **Dark Mace**, with the [Dark Clutch Ring](db:rings/ring-dark-clutch-ring) if you dare.
+
+:::plan
+Orbs while she is far away. Black Flame when a combo has just missed you.
+:::
+::::
+
+::::note{#deep-apostle-note-second-dark-gem for=39-garden-pool}
+Don't spend this **Dark Gem**. You need it in Part 62 to turn your mace dark again.
+::::
+
+::::note{#deep-apostle-note-garden for=39-garden-boss}
+Dark and fire both lose a fifth. Stay with dark: the **Dark Mace** hits harder than the fire one.
+
+:::plan
+Send orbs when he charges off. Black Flame while he turns round.
+:::
+::::
+
+::::note{#deep-apostle-note-champion for=40-untended-boss}
+Dark lands nearly in full: **Dark Mace** and [Black Flame](db:spells/spell-black-flame).
+
+:::plan
+Send orbs only while a helper has him. Alone, burst as he lands from his leap.
+:::
+::::
+
+::::note{#deep-apostle-note-twinkling for=41-castle-1-under}
+Save every **Twinkling Titanite** in this castle. The next part has the miracle tool they are for.
+::::
+
+::::note{#deep-apostle-note-armour for=42-castle-2-boss}
+Fire, not dark: dark loses two thirds. Great Combustion, [Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges) and the **Fire Mace**.
+
+:::plan
+Throw Vestiges when your helper has its attention. Up close, burst after the lightning slam.
+:::
+::::
+
+::::note{#deep-apostle-note-second-slab for=43-archives-1-lever2}
+This **Titanite Slab** is for the Fire Mace, which you need for the last Lord.
+::::
+
+::::note{#deep-apostle-note-third-slab for=44-archives-2-winged}
+This **Titanite Slab** is for Caitha's Chime.
+::::
+
+::::note{#deep-apostle-note-princes for=45-princes-boss}
+Fire for both: they shrug off seven tenths of dark. Great Combustion, [Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges) and the **Fire Mace**, Dark Clutch Ring off.
+
+:::plan
+Burst from behind in the second half. It has to reach the younger one.
+:::
+::::
+
+::::note{#deep-apostle-note-lightning-gem for=46-peak-1-climb}
+Keep the **Lightning Gem**. Your Dark Mace turns to lightning for two late bosses.
+::::
+
+::::note{#deep-apostle-note-nameless for=47-peak-2-boss}
+Dark for both halves. It lands in full at first and a little better in the second. Leave fire at home.
+
+:::plan
+Send orbs while he is out of reach. On foot, one Black Flame after his long jump attack.
+:::
+::::
+
+::::note{#deep-apostle-note-infusions for=49-infusions-all}
+**Fire**, **Deep** and **Dark** are done already with your maces. Put the other twelve on the dagger. Keep one spare **Lightning** and one spare **Dark Gem**.
+::::
+
+::::note{#deep-apostle-note-karla for=50-spells-1-karla}
+Black Flame is yours already. Buy [Dark Edge](db:spells/spell-dark-edge) next if you like a heavy close swing. The rest is for the collection.
+::::
+
+::::note{#deep-apostle-note-no-bundles for=51-ariandel-1-ready}
+Skip the pine bundles. Your **Fire Mace** can't take them and does the same job, and so does Great Combustion.
+::::
+
+::::note{#deep-apostle-note-library for=52-ariandel-2-library}
+Fight this one with a mace. He can silence your spells when you raise the flame or the chime.
+::::
+
+::::note{#deep-apostle-note-gravetender for=53-gravetender-boss}
+Dark lands nearly in full. For :spoiler[the great wolf], change to fire: Great Combustion and the **Fire Mace**.
+
+:::plan
+Send orbs round the pillar. Burst its side after the last dash.
+:::
+::::
+
+::::note{#deep-apostle-note-friede for=54-friede-boss}
+Dark in all three parts, best on the giant in the second. Fire is the weaker choice.
+
+:::plan
+In the second part stand behind him with [Black Flame](db:spells/spell-black-flame). The insects make him bleed quickly.
+:::
+::::
+
+::::note{#deep-apostle-note-soul-dregs for=55-dreg-1-dregs}
+[Great Soul Dregs](db:spells/spell-great-soul-dregs) needs 40 Intelligence. The [Scholar Ring](db:rings/ring-scholar-ring) gives you the last five points.
+::::
+
+::::note{#deep-apostle-note-demon-prince for=57-demon-prince-boss}
+Dark only, no fire at all. The first two take about a sixth less, the last one takes it in full.
+
+:::plan
+Great Soul Dregs when one is tired. Send orbs while they are far apart.
+:::
+::::
+
+::::note{#deep-apostle-note-midir-bridge for=60-midir-bridge}
+He shrugs off nine tenths of dark. Take the **Fire Mace**. Your other mace turns to lightning before the real fight.
+::::
+
+::::note{#deep-apostle-note-midir for=60-midir-boss}
+This plan's worst fight. **Lightning Mace** in hand, no spells, all but three flasks as Estus. Expect many tries.
+
+:::plan
+Hit only the head.
+:::
+::::
+
+::::note{#deep-apostle-note-halflight for=61-halflight-boss}
+Your mace is still **lightning**, and that is the right one here. Nobody has numbers for dark on this boss, so try an orb and see.
+::::
+
+::::note{#deep-apostle-note-gael for=62-gael-boss}
+**Lightning Mace** again. Dark is what he resists most. Afterwards the mace turns dark again.
+::::
+
+::::note{#deep-apostle-note-deep-soul-2 for=66-farm-ghrus-dregs-offer}
+Set [Great Deep Soul](db:spells/spell-great-deep-soul) in place of Deep Soul. It is about a third stronger, for 9 focus and not 6.
+::::
+
+::::note{#deep-apostle-note-cinder for=68-kiln-boss}
+Dark, not fire. **Dark Mace**, [Black Flame](db:spells/spell-black-flame) and Great Soul Dregs.
+
+:::plan
+Send the slow bolt while he turns to your ally.
+:::
+::::
+
+::::note{#deep-apostle-note-dark-mace for=69-before-ng-check}
+Check that one Mace is **dark** and the other **fire**. The coals are gone after this.
+::::
+
+::::note{#deep-apostle-note-r2-start for=70-r2-start-boss}
+Fire, not dark: **Fire Mace** and Great Combustion. He shrugs off four tenths of dark.
+::::
+
+::::note{#deep-apostle-note-r2-gate for=71-r2-high-wall-boss}
+He is weak to dark, and now you have it. **Dark Mace**, [Black Flame](db:spells/spell-black-flame), orbs.
+
+:::plan
+Send Great Soul Dregs at the end of his third charge.
+:::
+::::
+
+::::note{#deep-apostle-note-r2-village for=72-r2-settlement-boss}
+Fire. Great Combustion, [Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges) and the **Fire Mace**.
+::::
+
+::::note{#deep-apostle-note-r2-hall for=73-r2-road-boss}
+Dark lands in full: **Dark Mace** and [Black Flame](db:spells/spell-black-flame).
+::::
+
+::::note{#deep-apostle-note-r2-crowd for=74-r2-cathedral-boss}
+Fire, not dark. Great Combustion and the **Fire Mace**.
+::::
+
+::::note{#deep-apostle-note-r2-tower for=75-r2-farron-demon}
+**Dark Mace** and dark spells. Fire does little.
+::::
+
+::::note{#deep-apostle-note-r2-keep for=75-r2-farron-boss}
+**Fire Mace** and Great Combustion. Dark loses a third.
+::::
+
+::::note{#deep-apostle-note-r2-fire-demon for=77-r2-catacombs-demon}
+**Dark Mace** and orbs. Fire does next to nothing.
+::::
+
+::::note{#deep-apostle-note-r2-old-king for=77-r2-catacombs-king}
+Dark only. Send Great Soul Dregs after his big burst.
+::::
+
+::::note{#deep-apostle-note-r2-goblet for=77-r2-catacombs-boss}
+**Fire Mace** by hand. Dark loses seven tenths.
+::::
+
+::::note{#deep-apostle-note-r2-bridge for=78-r2-irithyll-bridge}
+**Fire Mace** and fire spells.
+::::
+
+::::note{#deep-apostle-note-r2-city for=78-r2-irithyll-boss}
+Dark now, with the **Dark Mace** and the chime. It lands nearly in full.
+
+:::plan
+Great Soul Dregs while he kneels.
+:::
+::::
+
+::::note{#deep-apostle-note-r2-lord for=80-r2-anor-londo-boss}
+Fire only: [Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges), Great Combustion, **Fire Mace**.
+::::
+
+::::note{#deep-apostle-note-r2-dancer for=81-r2-castle-dancer}
+She is weak to dark. Bring all of it.
+::::
+
+::::note{#deep-apostle-note-r2-garden for=81-r2-castle-king}
+Dark. It loses a fifth, and fire does no better.
+::::
+
+::::note{#deep-apostle-note-r2-champion for=81-r2-castle-champion}
+**Dark Mace** and [Black Flame](db:spells/spell-black-flame).
+::::
+
+::::note{#deep-apostle-note-r2-armour for=81-r2-castle-armour}
+Fire, not dark: **Fire Mace**, Great Combustion, [Chaos Bed Vestiges](db:spells/spell-chaos-bed-vestiges).
+::::
+
+::::note{#deep-apostle-note-r2-princes for=82-r2-archives-boss}
+Fire for both brothers. Dark does little.
+::::
+
+::::note{#deep-apostle-note-r2-storm for=82-r2-archives-storm}
+Dark for the mount and for the king.
+::::
+
+::::note{#deep-apostle-note-r2-sister for=83-r2-ariandel-boss}
+Dark in all three parts. [Dorhys' Gnawing](db:spells/spell-dorhys-gnawing) makes them bleed.
+::::
+
+::::note{#deep-apostle-note-r2-demons for=84-r2-dreg-boss}
+Dark only.
+::::
+
+::::note{#deep-apostle-note-r2-dragon for=85-r2-ringed-dragon}
+Skip this one. No coal is left to turn a mace to lightning, and dark does almost nothing. Set on it? **Fire Mace**, on the head only.
+::::
+
+::::note{#deep-apostle-note-r2-knight for=85-r2-ringed-knight}
+**Fire Mace** and fire spells. Dark is what he resists most.
+::::
+
+::::note{#deep-apostle-note-r2-cinder for=90-r2-kiln-boss}
+Dark, not fire.
+::::
+
+::::note{#deep-apostle-note-r3-start for=91-r3-start-gundyr}
+**Fire Mace** and fire spells. Great Combustion suits the black mass too.
+::::
+
+::::note{#deep-apostle-note-r3-gate for=91-r3-start-vordt}
+**Dark Mace** and dark spells. He is weak to them.
+::::
+
+::::note{#deep-apostle-note-r3-tree for=92-r3-settlement-tree}
+**Fire Mace** and fire spells.
+::::
+
+::::note{#deep-apostle-note-r3-hall for=92-r3-settlement-sage}
+**Dark Mace** and dark spells.
+::::
+
+::::note{#deep-apostle-note-r3-crowd for=93-r3-cathedral-deacons}
+**Fire Mace** and fire spells.
+::::
+
+::::note{#deep-apostle-note-r3-keep for=93-r3-cathedral-watchers}
+**Fire Mace** and fire spells.
+::::
+
+::::note{#deep-apostle-note-r3-goblet for=94-r3-lake-wolnir}
+**Fire Mace** by hand.
+::::
+
+::::note{#deep-apostle-note-r3-old-king for=94-r3-lake-king}
+**Dark Mace** and dark spells. No fire.
+::::
+
+::::note{#deep-apostle-note-r3-city for=95-r3-irithyll-pontiff}
+**Dark Mace** and dark spells.
+::::
+
+::::note{#deep-apostle-note-r3-lord for=95-r3-irithyll-aldrich}
+**Fire Mace** and fire spells. He is weak to them.
+::::
+
+::::note{#deep-apostle-note-r3-dancer for=96-r3-castle-dancer}
+**Dark Mace** and dark spells. She is weak to them.
+::::
+
+::::note{#deep-apostle-note-r3-garden for=96-r3-castle-oceiros}
+**Dark Mace** and dark spells.
+::::
+
+::::note{#deep-apostle-note-r3-champion for=96-r3-castle-champion}
+**Dark Mace** and dark spells.
+::::
+
+::::note{#deep-apostle-note-r3-armour for=96-r3-castle-armour}
+**Fire Mace** and fire spells.
+::::
+
+::::note{#deep-apostle-note-r3-princes for=97-r3-peak-princes}
+**Fire Mace** and fire spells. Both brothers shrug off dark.
+::::
+
+::::note{#deep-apostle-note-r3-storm for=97-r3-peak-king}
+**Dark Mace** and dark spells. For both halves.
+::::
+
+::::note{#deep-apostle-note-r3-cinder for=100-r3-kiln-boss}
+**Dark Mace** and dark spells. He resists fire most.
 ::::
 
 :::step{#deep-apostle-mace kind=prep priority=required est=4m at="Greirat and Andre" after=04-high-wall-2-andre before=04-high-wall-2-ring grants="Your weapon for the whole game"}

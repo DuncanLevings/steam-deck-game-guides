@@ -43,7 +43,7 @@ gear:
       - { stage: late, item: "Quelaag's Furysword +5, or the Stormfire Saber (7 Strength, 29 Dexterity)", via: "step:heir-of-izalith-saber", fallback: "The Furysword as it is" }
   - slot: Weapon against fire-proof enemies
     tiers:
-      - { stage: early, item: "Hellkite Sword", via: "step:03-outskirts-hellkite", fallback: "Hand Axe with Gold Pine Resin" }
+      - { stage: early, item: "Hellkite Sword", via: "The same sword as above", fallback: "Your Hand Axe" }
       - { stage: mid, item: "Claymore with Gold Pine Resin, held in both hands", via: "Beside the ladder you kick down in [this step](step:03-outskirts-shortcut)", fallback: "Hellkite Sword" }
       - { stage: late, item: "Any plain weapon at +10 or better", via: "step:37-smithing-1-standard", fallback: "Claymore" }
   - slot: Left hand
@@ -89,58 +89,58 @@ gear:
 - **Watch out for:** Chaos Storm keeps you standing still. Use it only when the enemy is slow or busy.
 ::::
 
-::::bracket{#heir-of-izalith-b-01-20 stage=early levels="1–20"}
+::::bracket{#heir-of-izalith-b-01-20 stage=early levels="1–20" after=07-undercrypt}
 - **Attributes:** Dexterity 10 for the Hellkite Sword. Vitality 20, Endurance 19. Your 12 Strength is enough in both hands.
 - **Gear check:** the Hellkite Sword, and a shield that blocks about 95% physical, such as the Dragon Crest Shield.
 ::::
 
-::::bracket{#heir-of-izalith-b-21-45 stage=early levels="21–45"}
+::::bracket{#heir-of-izalith-b-21-45 stage=early levels="21–45" after=17-cascades}
 - **Attributes:** Dexterity 13 for the Furysword, Attunement 14 for a third slot, Vitality 28, Endurance 27. Then Faith 12.
 - **Gear check:** Black Flame, the Allfather's Ring, and every pyromancy Laurentius sells.
 ::::
 
-::::bracket{#heir-of-izalith-b-46-70 stage=mid levels="46–70"}
+::::bracket{#heir-of-izalith-b-46-70 stage=mid levels="46–70" after=30-oolacile-township}
 - **Attributes:** Faith **25**, Vitality 34, Endurance 33.
 - **Gear check:** flame at **+10**, and Quelana's spells bought.
 ::::
 
-::::bracket{#heir-of-izalith-b-71-95 stage=late levels="71–95"}
+::::bracket{#heir-of-izalith-b-71-95 stage=late levels="71–95" after=39-black-knights}
 - **Attributes:** Attunement 16, Vitality 42, Endurance 40. The rest into Dexterity.
 - **Gear check:** the Furysword at +3 or better.
 ::::
 
-::::bracket{#heir-of-izalith-b-96-120 stage=late levels="96 and up"}
+::::bracket{#heir-of-izalith-b-96-120 stage=late levels="96 and up" after=54-r2-kiln}
 - **Attributes:** Dexterity 30, Vitality 50, Endurance 48.
 - **Gear check:** flame +15.
 ::::
 
 ::::loot{#heir-of-izalith-loot-1 from=00-setup to=06-bone-chimney}
 - **Look for:** firebombs. They do for you what the flame can't yet.
-- **Equip if found:** [Hellkite Sword](db:rare-weapons/rare-211000), and the Claymore beside the ladder in the Outskirts.
+- **Equip if found:** [Hellkite Sword](db:rare-weapons/rare-211000), and the [Claymore](step:03-outskirts-shortcut) beside the ladder in the Outskirts.
 - **Swap when:** the Claymore is at +5. It takes resins.
 ::::
 
 ::::loot{#heir-of-izalith-loot-2 from=07-undercrypt to=14-first-bell}
 - **Look for:** slots and spells.
-- **Equip if found:** Dragon Crest Shield, [Allfather's Ring](db:rings/ring-114) (both Undercrypt), Elite Knight set and [Black Flame](db:spells/spell-4530) (Cloister).
+- **Equip if found:** [Dragon Crest Shield](step:07-undercrypt-bonfire), [Allfather's Ring](db:rings/ring-114) (both Undercrypt), Elite Knight set and [Black Flame](step:11-cloister-1-tunnels) (Cloister).
 - **Swap when:** you own Black Flame. It beats Fireball up close.
 ::::
 
 ::::loot{#heir-of-izalith-loot-3 from=15-slagmire to=19-cloister-2}
 - **Look for:** souls. Everything goes into the flame first.
-- **Equip if found:** each new pyromancy, strongest first. Gold-Hemmed Black set (Cascades).
+- **Equip if found:** each new pyromancy, strongest first. [Gold-Hemmed Black set](step:17-cascades-ceaseless) (Cascades).
 - **Swap when:** the flame reaches +10. From then on, open every fight with fire.
 ::::
 
 ::::loot{#heir-of-izalith-loot-4 from=20-anor-londo-1 to=29-four-kings}
 - **Look for:** Ensouled Titanite. The Furysword needs 8 for +5.
-- **Equip if found:** [Quelaag's Furysword](db:rare-weapons/rare-406000), [Ring of the Embraced](db:rings/ring-143) (Lautrec), [Chaos Storm](db:spells/spell-4510) (a dark boss in Part 28).
+- **Equip if found:** [Quelaag's Furysword](db:rare-weapons/rare-406000), [Ring of the Embraced](db:rings/ring-143) (Lautrec), [Chaos Storm](step:28-dark-bosses-2-quelaag) (a dark boss in Part 28).
 - **Swap when:** the enemy isn't made of fire. Then the Furysword beats everything else you own.
 ::::
 
 ::::loot{#heir-of-izalith-loot-5 from=30-oolacile-township to=41-wolf-knight}
 - **Look for:** the last pyromancies.
-- **Equip if found:** [Fire Surge](db:spells/spell-4050) (Township) and [Fire Tempest](db:spells/spell-4040) (Quelana).
+- **Equip if found:** [Fire Surge](step:30-oolacile-township-surge) (Township) and [Fire Tempest](step:35-bed-of-chaos-quelana) (Quelana).
 - **Swap when:** a boss leaves no time to cast. Then set several quick spells instead of one big one.
 ::::
 
@@ -148,6 +148,274 @@ gear:
 - **Look for:** nothing new. Your fire keeps up with later playthroughs.
 - **Equip if found:** nothing. Boss weapons go into your bag.
 - **Swap when:** you'd like a change.
+::::
+
+::::note{#heir-of-izalith-note-firebombs for=03-outskirts-merchant}
+Buy firebombs, 50 souls each. Until someone can raise your flame, they fill in for it.
+::::
+
+::::note{#heir-of-izalith-note-hellkite for=03-outskirts-hellkite}
+Raise Dexterity to **10** first. You start with 9.
+::::
+
+::::note{#heir-of-izalith-note-semblance for=04-parish-semblance}
+Put the flame away. The **Morning Star** in both hands does more than your fire here.
+::::
+
+::::note{#heir-of-izalith-note-butterfly for=08-grove-butterfly}
+Fire is best on the one that flies and poor on the one that walks. Bring firebombs too.
+
+:::plan
+Use the Hellkite Sword on the golem. Save every Fireball for when the butterfly lands.
+:::
+::::
+
+::::note{#heir-of-izalith-note-cats for=09-gravestalkers-boss}
+They hate fire more than anything. Go in with every **Fireball** back and firebombs in your quick items.
+::::
+
+::::note{#heir-of-izalith-note-resin for=10-sluiceworks-domhnall}
+Buy all three. With **Gold Pine Resin**, your Claymore handles the enemies that fire can't hurt.
+::::
+
+::::note{#heir-of-izalith-note-thrall for=10-sluiceworks-thrall}
+Your fire works in the first half only. For the second, use the **Claymore** with **Gold Pine Resin**.
+::::
+
+::::note{#heir-of-izalith-note-black-flame for=11-cloister-1-tunnels}
+Set **Black Flame** as soon as you have it. Close to half its damage is physical, so it still hurts what fire can't.
+::::
+
+::::note{#heir-of-izalith-note-firesage for=11-cloister-1-firesage}
+Fire works here, whatever the look of it. No resin needed.
+::::
+
+::::note{#heir-of-izalith-note-manus for=12-oolacile-manus-boss}
+Leave the flame out. Hold the **Hellkite Sword** in both hands.
+::::
+
+::::note{#heir-of-izalith-note-sif for=13-darkroot-sif-boss}
+Fire suits the wolf and nothing after it. Spend every cast on her, then switch to the **Hellkite Sword**.
+::::
+
+::::note{#heir-of-izalith-note-guardian for=13-darkroot-sif-guardian}
+Hellkite Sword, and Black Flame up close. Plain fire is poor.
+::::
+
+::::note{#heir-of-izalith-note-gargoyles for=14-first-bell-gargoyles}
+Your fire does the job. No resin needed.
+::::
+
+::::note{#heir-of-izalith-note-quelaag for=15-slagmire-quelaag}
+She's immune to fire. Use the **Claymore** with **Gold Pine Resin**. Her soul becomes your main sword, so never use it up.
+::::
+
+::::note{#heir-of-izalith-note-pyromancies for=15-slagmire-pyromancies}
+All four are for you. Buy **Fire Orb** first, for 8,000. You already carry a flame.
+::::
+
+::::note{#heir-of-izalith-note-ceaseless for=17-cascades-ceaseless}
+He's immune to fire. Use the Claymore, plain and in both hands.
+::::
+
+::::note{#heir-of-izalith-note-centipede for=17-cascades-centipede}
+Fire does nothing here either. **Claymore** with **Gold Pine Resin**.
+::::
+
+::::note{#heir-of-izalith-note-flame for=17-cascades-flame}
+Do this before you level up or raise a weapon. No stat helps your fire, only this does.
+::::
+
+::::note{#heir-of-izalith-note-quelana for=17-cascades-quelana}
+Buy **Great Fireball** first. Firestorm can wait until your souls are back.
+::::
+
+::::note{#heir-of-izalith-note-bane for=19-cloister-2-bane}
+Fire hardly marks it. **Claymore** with **Gold Pine Resin**.
+::::
+
+::::note{#heir-of-izalith-note-golem for=21-ornstein-smough-golem}
+Your fire beats any sword here.
+
+:::plan
+Great Combustion at the back of one leg, again and again.
+:::
+::::
+
+::::note{#heir-of-izalith-note-smough for=21-ornstein-smough-boss}
+Fire works on both, so you never have to change.
+
+:::plan
+Save half your casts for the second half.
+:::
+::::
+
+::::note{#heir-of-izalith-note-seath for=23-crystal-cave-seath}
+Put the flame away. Fire hurts him so much that you could kill him by accident. Cut the tail with the **Hellkite Sword**.
+::::
+
+::::note{#heir-of-izalith-note-gwyndolin for=26-siege-gwyndolin}
+Fire is his weak spot. Furysword and **Great Combustion**, no resin.
+
+:::plan
+Burst him the moment you reach him.
+:::
+::::
+
+::::note{#heir-of-izalith-note-jareel for=26-siege-jareel}
+Fire is right here too. Use the Furysword.
+
+:::plan
+Great Combustion only after his last swing. It leaves you open.
+:::
+::::
+
+::::note{#heir-of-izalith-note-specter for=27-dark-bosses-1-specter}
+Your fire works. The 5 **Ensouled Titanite** go into the Furysword.
+
+:::plan
+Keep your casts for the ghost.
+:::
+::::
+
+::::note{#heir-of-izalith-note-pair for=27-dark-bosses-1-pair}
+Fire suits both of them. No resin needed.
+
+:::plan
+Count your bursts, so that both drop evenly.
+:::
+::::
+
+::::note{#heir-of-izalith-note-mournwing for=28-dark-bosses-2-mournwing}
+Fire is best by far.
+
+:::plan
+Fire Orb while it hovers, Great Combustion when it lands.
+:::
+::::
+
+::::note{#heir-of-izalith-note-heart for=28-dark-bosses-2-quelaag}
+Leave the flame and the Furysword out. **Claymore** with **Gold Pine Resin**. The spell you win is one of yours.
+::::
+
+::::note{#heir-of-izalith-note-dark-pair for=28-dark-bosses-2-pair}
+Fire works on both, so you need no second kind of damage.
+::::
+
+::::note{#heir-of-izalith-note-kings for=29-four-kings-boss}
+Fire works on all four. Furysword and Great Combustion.
+::::
+
+::::note{#heir-of-izalith-note-kalameet for=31-kalameet-boss}
+It resists fire, and the Furysword with it. Use the **Hellkite Sword** in both hands.
+::::
+
+::::note{#heir-of-izalith-note-vagrant for=33-vagrant-boss}
+Fire is the best you can bring.
+
+:::plan
+Keep Great Combustion selected and burst the boss in each opening.
+:::
+::::
+
+::::note{#heir-of-izalith-note-nito for=34-nito-boss}
+Fire is what he fears most. Furysword and Great Combustion.
+::::
+
+::::note{#heir-of-izalith-note-faith for=36-sunlight-faith}
+Stop at exactly **25**.
+::::
+
+::::note{#heir-of-izalith-note-standard for=37-smithing-1-standard}
+Use your **Claymore**, not a Club. At +15 it's your answer to everything fire can't burn.
+::::
+
+::::note{#heir-of-izalith-note-bases for=38-smithing-2-bases}
+If you forged Quelaag's Furysword early, you don't need the **Scimitar**.
+::::
+
+::::note{#heir-of-izalith-note-cinder for=40-kiln-cinder}
+He burns, and your fire still hurts him. Furysword and Great Combustion.
+::::
+
+::::note{#heir-of-izalith-note-sunlight for=40-kiln-sunlight}
+Fire is your best damage again.
+
+:::plan
+Burst his back while a knight holds him.
+:::
+::::
+
+::::note{#heir-of-izalith-note-wolf for=41-wolf-knight-boss}
+Fire is poor here. Use the plain **Claymore +15**.
+::::
+
+::::note{#heir-of-izalith-note-r2-thrall for=43-r2-lordran-thrall}
+Fire for the first half, **Claymore** with **Gold Pine Resin** for the second.
+::::
+
+::::note{#heir-of-izalith-note-r2-priscilla for=44-r2-memory-priscilla}
+Fire works well on her.
+::::
+
+::::note{#heir-of-izalith-note-r2-bane for=44-r2-memory-bane}
+No fire. **Claymore** with **Gold Pine Resin**.
+::::
+
+::::note{#heir-of-izalith-note-r2-quelaag for=45-r2-blighttown-quelaag}
+Leave the flame and the Furysword out again. **Claymore** with **Gold Pine Resin**.
+::::
+
+::::note{#heir-of-izalith-note-r2-golem for=46-r2-anor-londo-golem}
+Fire still beats a sword against it.
+::::
+
+::::note{#heir-of-izalith-note-r2-pair for=46-r2-anor-londo-pair}
+Fire works on both of them.
+::::
+
+::::note{#heir-of-izalith-note-r2-seath for=47-r2-seath-seath}
+This time burn him with everything. He has little against fire.
+::::
+
+::::note{#heir-of-izalith-note-r2-jareel for=48-r2-siege-jareel}
+Furysword and Great Combustion again.
+::::
+
+::::note{#heir-of-izalith-note-r2-guardian for=49-r2-oolacile-1-guardian}
+Plain **Claymore +15**. Fire is only second best.
+::::
+
+::::note{#heir-of-izalith-note-r2-artorias for=49-r2-oolacile-1-artorias}
+No fire. Plain **Claymore +15**.
+::::
+
+::::note{#heir-of-izalith-note-r2-manus for=50-r2-oolacile-2-manus}
+No fire. Plain **Claymore +15**.
+::::
+
+::::note{#heir-of-izalith-note-r2-kalameet for=50-r2-oolacile-2-kalameet}
+No fire. Plain **Claymore +15**.
+::::
+
+::::note{#heir-of-izalith-note-r2-nito for=52-r2-lords-nito}
+Fire again. Aim it at Nito, not at the one beside him.
+::::
+
+::::note{#heir-of-izalith-note-r2-gwyn for=54-r2-kiln-gwyn}
+Furysword and Great Combustion.
+::::
+
+::::note{#heir-of-izalith-note-r3-sif for=56-r3-sif-sif}
+Burn the wolf. Then change to the plain **Claymore +15**.
+::::
+
+::::note{#heir-of-izalith-note-r3-seath for=59-r3-souls-seath}
+Don't cast at him. Your fire could kill him, and this run needs him to flee.
+::::
+
+::::note{#heir-of-izalith-note-r4-sif for=62-r4-sif-sif}
+Fire for the wolf, plain **Claymore +15** for the rest.
 ::::
 
 :::step{#heir-of-izalith-furysword kind=collect priority=recommended est=8m after=20-anor-londo-1-smith before=21-ornstein-smough grants="A quick sword that is nearly all fire" ifSkipped="You forge it for the collection in Part 38"}

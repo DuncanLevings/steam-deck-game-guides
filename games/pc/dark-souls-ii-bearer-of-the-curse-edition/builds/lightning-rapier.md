@@ -50,7 +50,7 @@ gear:
     tiers:
       - { stage: early, item: "**Craftsman's Hammer** in both hands (that takes 10 Strength and 10 Dexterity). Never infuse it", via: "step:10-bastille-1-mcduff", fallback: "Mace from Lenigrast, 1,200 (6 Strength in both hands)" }
       - { stage: mid, item: "**Craftsman's Hammer +3**, then +4", via: "step:lightning-rapier-hammer", fallback: "The hammer at any level" }
-      - { stage: late, item: "**Craftsman's Hammer +5**", via: "Twinkling Titanite from the [shrine](step:37-amana-casters) and the [Crypt](step:38-crypt-1-statues)", fallback: "The hammer at +4" }
+      - { stage: late, item: "**Craftsman's Hammer +5**", via: "Twinkling Titanite from the shrine behind the castle and from the Crypt", fallback: "The hammer at +4" }
   - slot: Shield
     tiers:
       - { stage: early, item: "The Silver Eagle Kite Shield you start with (3 weight), for the walks between bosses", via: "You start with it", fallback: "Maughlin sells one for 1,500" }
@@ -105,129 +105,129 @@ gear:
 - **Bosses for lightning and Sunlight Blade:** :spoiler[the Throne Watcher, Nashandra, the blue Smelter Demon] are its best targets. It's also the better choice on :spoiler[Aldia, Sinh, Elana, Vendrick, the Ancient Dragon, the Guardian Dragon, Sir Alonne, Aava and the two beasts of the Frigid Outskirts].
 - **Bosses for the hammer:** :spoiler[the Throne Defender, the Giant Lord, and Varg, the armoured one of the three explorers]. For :spoiler[the two throne guards], kill the Watcher with the sword first, then change.
 - **Nearly equal:** :spoiler[the Fume Knight, the Burnt Ivory King and Darklurker] resist lightning a little. Take the weapon you time better. Without Sunlight Blade, that is the hammer.
-- **Second playthrough:** hammer for :spoiler[Mytha, Freja, the Mirror Knight, Velstadt and the Throne Defender]. Sword for the rest, even for :spoiler[the Covetous Demon], who resists lightning but blunt hits still more.
+- **Second playthrough:** hammer for :spoiler[the Belfry Gargoyles, the Skeleton Lords, Mytha, Freja, the Mirror Knight, Velstadt, the Giant Lord and the Throne Defender]. :spoiler[The Smelter Demon] is nearly equal. Sword for the rest, even for :spoiler[the Covetous Demon], who resists lightning but blunt hits still more.
 - **Watch out for:** later playthroughs last longer. The bosses gain health, while your weapon can't grow any more.
 ::::
 
-::::bracket{#lightning-rapier-b-13-17 stage=early levels="13–17"}
+::::bracket{#lightning-rapier-b-13-17 stage=early levels="13–17" after=04-mansion}
 - **Attributes:** Dexterity **12**, and nothing else.
 - **Gear check:** the Dark Sting at +2, held in both hands.
 ::::
 
-::::bracket{#lightning-rapier-b-18-26 stage=early levels="18–26"}
+::::bracket{#lightning-rapier-b-18-26 stage=early levels="18–26" after=06-heide}
 - **Attributes:** Intelligence **8** before the Wharf. Everybody needs it there for one talk. Then Vigor 16.
 - **Gear check:** Dark Sting +3 or better, First Dragon Ring and Life Ring on.
 ::::
 
-::::bracket{#lightning-rapier-b-27-40 stage=early levels="27–40"}
+::::bracket{#lightning-rapier-b-27-40 stage=early levels="27–40" after=10-bastille-1}
 - **Attributes:** Vigor **22**, Endurance 14.
 - **Gear check:** Dark Sting +4, then **+6** at McDuff. Craftsman's Hammer +1.
 ::::
 
-::::bracket{#lightning-rapier-b-41-55 stage=early levels="41–55"}
+::::bracket{#lightning-rapier-b-41-55 stage=early levels="41–55" after=14-cathedral}
 - **Attributes:** Vigor **28**, Endurance 19, Vitality 11.
 - **Gear check:** Dark Sting +6, hammer +1, Ring of Blades on.
 ::::
 
-::::bracket{#lightning-rapier-b-56-70 stage=early levels="56–70"}
+::::bracket{#lightning-rapier-b-56-70 stage=early levels="56–70" after=19-earthen-peak-1}
 - **Attributes:** Attunement **10** for your first slot, Faith **12**, Vigor 31.
 - **Spells:** [Heal](db:spells/spell-heal), from Heide.
 - **Gear check:** Dark Sting +8 after the valley, hammer **+2** before the top of the windmill.
 ::::
 
-::::bracket{#lightning-rapier-b-71-87 stage=mid levels="71–87"}
+::::bracket{#lightning-rapier-b-71-87 stage=mid levels="71–87" after=29-tseldora-2}
 - **Attributes:** Faith **28**, Endurance 20.
 - **Spells:** Heal, then [Med Heal](db:spells/spell-med-heal) at 18 Faith.
 - **Gear check:** a **lightning** Dark Sting +9, hammer +3, the Drangleic pieces.
 ::::
 
-::::bracket{#lightning-rapier-b-88-107 stage=mid levels="88–107"}
+::::bracket{#lightning-rapier-b-88-107 stage=mid levels="88–107" after=39-crypt-2}
 - **Attributes:** Faith **36**, Attunement 13 for a second slot, Vigor 40. If spices bring Sunlight Blade within reach, stop Faith earlier and put the rest into Vigor.
 - **Spells:** [Great Heal](db:spells/spell-great-heal) at 28 Faith, then [Sunlight Blade](db:spells/spell-sunlight-blade) after the Shrine of Amana.
 - **Gear check:** Dark Sting **+10**, and the hammer +4 before :spoiler[the Mirror Knight].
 ::::
 
-::::bracket{#lightning-rapier-b-108-121 stage=late levels="108–121"}
+::::bracket{#lightning-rapier-b-108-121 stage=late levels="108–121" after=49-shulva-sanctum}
 - **Attributes:** Vigor **50**, then Adaptability 13.
 - **Spells:** Sunlight Blade and Great Heal.
 - **Gear check:** the Third Dragon Ring, hammer +5.
 - **Stat reset:** the [borrowed stats](step:lightning-rapier-reset) have their own numbers.
 ::::
 
-::::bracket{#lightning-rapier-b-122-145 stage=late levels="122–145"}
+::::bracket{#lightning-rapier-b-122-145 stage=late levels="122–145" after=59-eleum-souls}
 - **Attributes:** Attunement **20** for four slots, Faith 40, Adaptability 24 for full drinking speed, Endurance 22.
 - **Spells:** Sunlight Blade, Great Heal, Med Heal. Or Sacred Oath alone.
 - **Gear check:** [Flynn's Ring](db:rings/ring-flynns-ring) on. It likes a **low** load limit, so your small Vitality helps.
 ::::
 
-::::bracket{#lightning-rapier-b-146-157 stage=late levels="146–157"}
+::::bracket{#lightning-rapier-b-146-157 stage=late levels="146–157" after=66-throne}
 - **Attributes:** Attunement **30** for six slots, Endurance 24.
 - **Spells:** Sacred Oath, Sunlight Blade and Great Heal at the same time.
 - **Gear check:** Chloranthy Ring+2, both weapons finished.
 ::::
 
-::::bracket{#lightning-rapier-b-158-172 stage=late levels="158–172"}
+::::bracket{#lightning-rapier-b-158-172 stage=late levels="158–172" after=74-r2-woods}
 - **Attributes:** Faith 50, Vitality 16. Faith adds only a little damage now. If you die often, more Endurance is just as good.
 - **Gear check:** nothing new. The set is finished.
 ::::
 
-::::bracket{#lightning-rapier-b-173-205 stage=late levels="173–205"}
+::::bracket{#lightning-rapier-b-173-205 stage=late levels="173–205" after=83-r2-throne}
 - **Attributes:** Strength **20**, so you can hold the hammer in one hand with a shield. Dexterity 20, Endurance 30, Vitality 20, Adaptability 30.
 - **Gear check:** [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2) from the second playthrough.
 ::::
 
 ::::loot{#lightning-rapier-loot-1 from=00-setup to=05-forest-2}
 - **Look for:** Titanite Shards. You find four before the smith, enough for **+2**.
-- **Equip if found:** **Dark Sting**, [First Dragon Ring](db:rings/ring-first-dragon-ring), [Ring of Binding](db:rings/ring-ring-of-binding).
+- **Equip if found:** **Dark Sting**, [First Dragon Ring](step:05-forest-2-dragon-ring), [Ring of Binding](step:01-betwixt-ring).
 - **Swap when:** you have 12 Dexterity and the mansion's chest is open. The Broadsword stays in the bag.
 - **Keep:** the **Cleric's Sacred Chime** from the well, and every **Skeptic's Spice**. The spices are for one spell only.
 ::::
 
 ::::loot{#lightning-rapier-loot-2 from=06-heide to=09-pursuer}
 - **Look for:** Titanite Shards and Large Titanite Shards, all for the sword.
-- **Equip if found:** [Life Ring](db:rings/ring-life-ring), [Ring of Blades](db:rings/ring-ring-of-blades).
+- **Equip if found:** [Life Ring](step:06-heide-life-ring), [Ring of Blades](step:09-pursuer-boss).
 - **Swap when:** nothing new. No weapon from the Wharf suits you.
 - **Keep:** the **Drangleic** pieces for later, and the miracle Heal.
 ::::
 
 ::::loot{#lightning-rapier-loot-3 from=10-bastille-1 to=14-cathedral}
 - **Look for:** Large Titanite Shards: six make the sword +6. **Twinkling Titanite** for the hammer. Each fighter in this prison who looks like the boss from the Forest roof drops one.
-- **Equip if found:** **Craftsman's Hammer** (McDuff's chest). [Old Leo Ring](db:rings/ring-old-leo-ring) in place of the Ring of Binding: it makes stabs stronger when you catch an enemy in the middle of its attack.
+- **Equip if found:** **Craftsman's Hammer** (McDuff's chest). [Old Leo Ring](step:14-cathedral-dragonslayer) in place of the Ring of Binding: it makes stabs stronger when you catch an enemy in the middle of its attack.
 - **Swap when:** an enemy is made of stone or wears heavy plate. That is hammer work.
 - **Keep:** the Gold Pine Resin.
 ::::
 
 ::::loot{#lightning-rapier-loot-4 from=15-copse-1 to=24-shaded-woods}
 - **Look for:** **Titanite Chunks**: one in the Copse, two in the valley, two in Iron Keep. With them the sword is +8 and close to +9. Five more Twinkling Titanite make the hammer +3.
-- **Equip if found:** [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1), [Life Ring+1](db:rings/ring-life-ring-plus-1).
+- **Equip if found:** [Ring of Blades+1](step:21-iron-keep-1-pursuer), [Life Ring+1](step:21-iron-keep-1-life-ring).
 - **Swap when:** the enemy is a skeleton. Thrusts pass between the bones.
 - **Keep:** about five Gold Pine Resins from the head in the fog.
 ::::
 
 ::::loot{#lightning-rapier-loot-5 from=25-shaded-ruins to=31-rat-tails}
 - **Look for:** the **Boltstone** and a Titanite Chunk from the small crystal lizard by the house in the ruins. That Chunk is the sixth and makes the sword **+9**.
-- **Equip if found:** [Chloranthy Ring](db:rings/ring-chloranthy-ring), and from 11 Vitality on the Drangleic pieces.
+- **Equip if found:** [Chloranthy Ring](step:25-shaded-ruins-rings), and from 11 Vitality on the Drangleic pieces.
 - **Swap when:** a boss resists lightning. [The boss list](db:bosses) tells you.
 - **Keep:** [Great Heal](db:spells/spell-great-heal) from the Grave of Saints, for 28 Faith.
 ::::
 
 ::::loot{#lightning-rapier-loot-6 from=32-gutter to=39-crypt-2}
 - **Look for:** the first **Titanite Slab**, in the [castle](step:35-castle-1-golem), for the sword's last level, and Twinkling Titanite: four for the hammer's +4, then five for +5.
-- **Equip if found:** [Second Dragon Ring](db:rings/ring-second-dragon-ring).
+- **Equip if found:** [Second Dragon Ring](step:34-exiles-ring).
 - **Swap when:** you have it. The First Dragon Ring comes off.
 - **Keep:** :spoiler[Velstadt's] soul until the route trades it for Sacred Oath.
 ::::
 
 ::::loot{#lightning-rapier-loot-7 from=40-captive to=47-borrowed-stats}
 - **Look for:** the last Twinkling Titanite for the hammer, if it isn't +5 yet.
-- **Equip if found:** [Third Dragon Ring](db:rings/ring-third-dragon-ring), Idol's Chime.
+- **Equip if found:** [Third Dragon Ring](step:45-memories-helm), Idol's Chime.
 - **Swap when:** you have 25 Faith again after the stat reset. Then the Idol's Chime replaces the old one.
 - **Keep:** the second Boltstone from the Dragon Aerie, for the smith's achievement.
 ::::
 
 ::::loot{#lightning-rapier-loot-8 from=48-shulva-1 to=67-before-ng}
 - **Look for:** rings, not weapons.
-- **Equip if found:** Flynn's Ring and [Chloranthy Ring+2](db:rings/ring-chloranthy-ring-plus-2). The [Lightning Clutch Ring](db:rings/ring-lightning-clutch-ring) adds lightning damage but makes physical hits hurt more. Only for fights you know well.
+- **Equip if found:** [Flynn's Ring](step:49-shulva-sanctum-flynn) and [Chloranthy Ring+2](step:48-shulva-1-ghosts). The [Lightning Clutch Ring](step:49-shulva-sanctum-door) adds lightning damage but makes physical hits hurt more. Only for fights you know well.
 - **Swap when:** :spoiler[the Fume Knight] outlasts you. The hammer at **+5** is a fair second try.
 - **Leave:** the Ice Rapier. By our estimate it is no better than your finished sword, so don't farm it.
 - **Keep:** the finished lightning sword. It carries over, stone and all.
@@ -235,9 +235,401 @@ gear:
 
 ::::loot{#lightning-rapier-loot-9 from=68-r2-start to=87-r3-king}
 - **Look for:** the +2 rings the route collects from bosses.
-- **Equip if found:** [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2).
+- **Equip if found:** [Ring of Blades+2](step:77-r2-castle-pursuers).
 - **Swap when:** you farm. Item discovery rings go on for that, and off before a boss.
 - **Good to know:** McDuff can't infuse in a new playthrough until you bring him the Dull Ember again. You don't need him to.
+::::
+
+::::note{#lightning-rapier-note-start for=01-betwixt-character}
+Choose **Knight**, and the **Estus Flask Shard** as your gift.
+::::
+
+::::note{#lightning-rapier-note-first-shards for=04-mansion-upgrade}
+Every shard goes into the **Dark Sting**: your first three make it **+2**.
+::::
+
+::::note{#lightning-rapier-note-second-shards for=08-town-1-upgrade}
+Only the **Dark Sting** gets stones. Two Large Titanite Shards from the Forest cover **+4**. Keep the other for +5.
+::::
+
+::::note{#lightning-rapier-note-hunter for=09-pursuer-boss}
+Thrusts do a little less on him, and your hammer comes only after this fight. Hold the **Dark Sting** in both hands.
+
+:::plan
+The ballistas are worth more to you than to a heavy hitter. Go for that shot.
+:::
+::::
+
+::::note{#lightning-rapier-note-drangleic for=09-pursuer-armour}
+Keep the pieces in your bag. You wear them from **11 Vitality** on, if you stay under 70% load.
+::::
+
+::::note{#lightning-rapier-note-resin for=10-bastille-1-barrel}
+Don't use the **Gold Pine Resin** yet. It is for :spoiler[the Executioner's Chariot], who is weak to lightning.
+::::
+
+::::note{#lightning-rapier-note-smith for=10-bastille-1-mcduff}
+All Large Titanite Shards go into the **Dark Sting**: **+6**. The free Twinkling Titanite makes the hammer **+1**. Never infuse the hammer.
+::::
+
+::::note{#lightning-rapier-note-sentinels for=11-bastille-2-sentinels}
+Use the **Craftsman's Hammer** in both hands. It hits about half as hard again as your sword here.
+::::
+
+::::note{#lightning-rapier-note-gargoyles for=12-belfry-luna-gargoyles}
+**Craftsman's Hammer** in both hands again. It does half as much again as your sword.
+::::
+
+::::note{#lightning-rapier-note-sinner for=13-sinners-rise-boss}
+Sword and hammer do about the same here, so take the quicker **Dark Sting**. Save the resin.
+::::
+
+::::note{#lightning-rapier-note-spice for=13-sinners-rise-vessel}
+Keep every **Skeptic's Spice** you find. They are all for [Sunlight Blade](db:spells/spell-sunlight-blade), much later.
+::::
+
+::::note{#lightning-rapier-note-dragonslayer for=14-cathedral-dragonslayer}
+**Dark Sting**. The hammer gains nothing here. Afterwards, wear the [Old Leo Ring](db:rings/ring-old-leo-ring) instead of the Ring of Binding.
+::::
+
+::::note{#lightning-rapier-note-caves for=15-copse-1-caves}
+Bring the **Craftsman's Hammer**. Thrusts slip between the bones.
+::::
+
+::::note{#lightning-rapier-note-chariot for=16-purgatory-chariot}
+**Hammer** for the skeletons, **Dark Sting** for the boss. This is the fight you saved the **Gold Pine Resin** for.
+
+:::plan
+Put the resin on once the chariot has crashed and the horse is alone.
+:::
+::::
+
+::::note{#lightning-rapier-note-lords for=17-skeleton-lords-boss}
+**Craftsman's Hammer** in both hands from start to finish. This is the worst fight for your sword.
+::::
+
+::::note{#lightning-rapier-note-chunks for=18-harvest-valley-rest}
+Three **Titanite Chunks**, one from the Copse and two from the valley, make the **Dark Sting +8**. Two more **Twinkling Titanite** make the hammer **+2**.
+::::
+
+::::note{#lightning-rapier-note-covetous for=19-earthen-peak-1-covetous}
+**Dark Sting**: thrusts do a third more here. No resin, because lightning is halved.
+::::
+
+::::note{#lightning-rapier-note-mytha for=20-earthen-peak-2-mytha}
+**Dark Sting**, a little ahead of the hammer. No resin: she halves lightning.
+::::
+
+::::note{#lightning-rapier-note-smelter for=21-iron-keep-1-smelter}
+**Craftsman's Hammer**. It hits about a fifth harder than the sword.
+::::
+
+::::note{#lightning-rapier-note-iron-pursuer for=21-iron-keep-1-pursuer}
+You have the hammer this time. Use it: it does nearly a third more than your sword on him.
+::::
+
+::::note{#lightning-rapier-note-iron-king for=22-iron-keep-2-king}
+**Craftsman's Hammer**. It is about a fifth ahead of the plain sword.
+::::
+
+::::note{#lightning-rapier-note-hold-chunks for=23-town-2-upgrade}
+Don't buy a Chunk. Two wait in your bag, and the third one for **+9** lies in the Shaded Ruins.
+::::
+
+::::note{#lightning-rapier-note-twinkling for=24-shaded-woods-falconers}
+Don't skip this. The hammer needs both pieces for **+3**.
+::::
+
+::::note{#lightning-rapier-note-resin-shop for=24-shaded-woods-vengarl}
+Buy about **five Gold Pine Resins** from him, 1,500 each. Do it before you finish his story.
+::::
+
+::::note{#lightning-rapier-note-boltstone for=25-shaded-ruins-house}
+The **Boltstone** turns your sword to lightning, and the **Chunk** is the last one for **+9**. Don't let the lizard get away.
+::::
+
+::::note{#lightning-rapier-note-najka for=25-shaded-ruins-najka}
+One of your best fights: thrusts do a third more. **Dark Sting** with a **Gold Pine Resin**.
+::::
+
+::::note{#lightning-rapier-note-rats for=27-pharros-boss}
+The **lightning Dark Sting** is right for the giant. It has no wide swing for the small rats.
+
+:::plan
+Put your back to a wall for the first seconds, so the small ones come from the front only.
+:::
+::::
+
+::::note{#lightning-rapier-note-congregation for=28-tseldora-1-congregation}
+Your lightning is the weakness of this fight. The sword is poor against a crowd, so spend it on the casters.
+::::
+
+::::note{#lightning-rapier-note-crystals for=29-tseldora-2-crystals}
+You want the **Twinkling Titanite**, for the hammer. Your sword needs no more Chunks.
+::::
+
+::::note{#lightning-rapier-note-freja for=29-tseldora-2-freja}
+**Craftsman's Hammer +3** in both hands. The sword is at its worst: both thrusts and lightning are resisted.
+::::
+
+::::note{#lightning-rapier-note-great-heal for=30-grave-of-saints-dust}
+[Great Heal](db:spells/spell-great-heal) is for you, at **28 Faith**.
+::::
+
+::::note{#lightning-rapier-note-rotten for=33-black-gulch-rotten}
+Your best target of all. Thrusts do a third more, and lightning works too.
+::::
+
+::::note{#lightning-rapier-note-riders for=35-castle-1-riders}
+**Lightning Dark Sting**, with a **Gold Pine Resin** on top. You have no ranged attack, so use the way without one.
+::::
+
+::::note{#lightning-rapier-note-slab for=35-castle-1-golem}
+This **Titanite Slab** is for the **Dark Sting**: +10.
+::::
+
+::::note{#lightning-rapier-note-mirror for=36-castle-2-mirror}
+**Craftsman's Hammer** in both hands, with no resin and no lightning. It does over half as much again as your sword.
+::::
+
+::::note{#lightning-rapier-note-amana-stones for=37-amana-casters}
+The **Twinkling Titanite** here goes into the hammer. **+5** takes five pieces.
+::::
+
+::::note{#lightning-rapier-note-song for=37-amana-song}
+**Lightning Dark Sting**. It does a little more than the hammer.
+::::
+
+::::note{#lightning-rapier-note-crypt-stones for=38-crypt-1-statues}
+These three **Twinkling Titanite** bring the hammer to **+5**, or close to it.
+::::
+
+::::note{#lightning-rapier-note-velstadt for=39-crypt-2-velstadt}
+**Craftsman's Hammer** again. Leave [Sunlight Blade](db:spells/spell-sunlight-blade) and the resins alone.
+::::
+
+::::note{#lightning-rapier-note-oath for=39-crypt-2-oath}
+[Sacred Oath](db:spells/spell-sacred-oath) is for you, but it fills **four** slots. Set it from 20 Attunement on.
+::::
+
+::::note{#lightning-rapier-note-guardian for=42-aldias-keep-2-boss}
+Your **lightning sword** still does more than the plain hammer. Cast [Sunlight Blade](db:spells/spell-sunlight-blade) outside the fog.
+::::
+
+::::note{#lightning-rapier-note-guards for=44-throne-guards-boss}
+**Lightning sword** and [Sunlight Blade](db:spells/spell-sunlight-blade) for the quick one: that is her weakness. On the heavy one, the hammer is only a little better.
+::::
+
+::::note{#lightning-rapier-note-giant-lord for=45-memories-boss}
+**Craftsman's Hammer**. He halves your lightning.
+::::
+
+::::note{#lightning-rapier-note-darklurker for=46-dark-chasm-boss}
+Sword and hammer are nearly equal here. With [Sunlight Blade](db:spells/spell-sunlight-blade) on it, take the sword.
+::::
+
+::::note{#lightning-rapier-note-elana for=50-shulva-2-elana}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade). Rest at Sanctum Nadir afterwards, so you have the cast again.
+::::
+
+::::note{#lightning-rapier-note-sinh for=50-shulva-2-sinh}
+**Lightning sword** first, with [Sunlight Blade](db:spells/spell-sunlight-blade). It wears out fast on his hide, so the **hammer** is your second weapon.
+::::
+
+::::note{#lightning-rapier-note-explorers for=51-shulva-3-boss}
+**Lightning sword** for the archer and the lighter one. **Hammer** for the armoured one.
+::::
+
+::::note{#lightning-rapier-note-fume for=54-brume-2-fume}
+The **lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade). If he outlasts you, try the **hammer +5**: plain, it does nearly the same.
+::::
+
+::::note{#lightning-rapier-note-blue-demon for=55-iron-passage-demon}
+Weak to lightning. **Lightning sword** and [Sunlight Blade](db:spells/spell-sunlight-blade), not the hammer.
+::::
+
+::::note{#lightning-rapier-note-alonne for=56-old-memory-alonne}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-aava for=57-eleum-1-aava}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade). Thrusts do a little more here.
+::::
+
+::::note{#lightning-rapier-note-ivory for=60-eleum-3-king}
+Sword and hammer are about equal: he halves lightning. Take the one you time better.
+::::
+
+::::note{#lightning-rapier-note-frigid for=61-frigid-boss}
+**Lightning sword**: thrusts and lightning both work. Cast [Sunlight Blade](db:spells/spell-sunlight-blade) as you enter.
+::::
+
+::::note{#lightning-rapier-note-ancient for=63-dragon-and-king-dragon}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade). The glow won't last the fight, so carry **Gold Pine Resin** too.
+::::
+
+::::note{#lightning-rapier-note-vendrick for=63-dragon-and-king-vendrick}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade).
+
+:::plan
+One stab per opening, not your usual two or three.
+:::
+::::
+
+::::note{#lightning-rapier-note-mcduff for=65-smithing-mcduff}
+Infuse a **spare** weapon for his count. The hammer stays plain.
+::::
+
+::::note{#lightning-rapier-note-nashandra for=66-throne-nashandra}
+She is weak to lightning: use your one cast of [Sunlight Blade](db:spells/spell-sunlight-blade) here. No rest comes before the next fight, so keep a **Gold Pine Resin**.
+::::
+
+::::note{#lightning-rapier-note-aldia for=66-throne-aldia}
+Stay with the **lightning sword** and put a **Gold Pine Resin** on it. The hammer is poor here.
+::::
+
+::::note{#lightning-rapier-note-fume-again for=67-before-ng-fume}
+As before: **lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade), or the hammer +5.
+::::
+
+::::note{#lightning-rapier-note-r2-begin for=68-r2-start-begin}
+Both weapons are finished, lightning included. You need no stones in this run, and no Dull Ember.
+::::
+
+::::note{#lightning-rapier-note-r2-pursuer for=68-r2-start-pursuer}
+Your sword is lightning now, and that is his weakness. Cast [Sunlight Blade](db:spells/spell-sunlight-blade) first.
+::::
+
+::::note{#lightning-rapier-note-r2-rider for=68-r2-start-dragonrider}
+**Lightning sword** this time. It is as good as the hammer here, and quicker.
+::::
+
+::::note{#lightning-rapier-note-r2-gargoyles for=69-r2-wharf-gargoyles}
+Still a fight for the **hammer**, even with your finished sword.
+::::
+
+::::note{#lightning-rapier-note-r2-sinner for=70-r2-sinner-boss}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-r2-chariot for=71-r2-copse-chariot}
+**Hammer** for the skeletons, **lightning sword** for the horse. No resin needed this time.
+::::
+
+::::note{#lightning-rapier-note-r2-lords for=71-r2-copse-lords}
+**Hammer** again.
+::::
+
+::::note{#lightning-rapier-note-r2-covetous for=72-r2-peak-covetous}
+Stay with the **sword**. He halves the lightning, but thrusts more than make up for it.
+::::
+
+::::note{#lightning-rapier-note-r2-mytha for=72-r2-peak-mytha}
+Take the **hammer** this time. She halves your sword's lightning.
+::::
+
+::::note{#lightning-rapier-note-r2-smelter for=73-r2-keep-smelter}
+The **hammer** is still a little ahead.
+::::
+
+::::note{#lightning-rapier-note-r2-king for=73-r2-keep-king}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade) this time: lightning is his weakness.
+::::
+
+::::note{#lightning-rapier-note-r2-najka for=74-r2-woods-najka}
+**Lightning sword**. Thrusts do a third more.
+::::
+
+::::note{#lightning-rapier-note-r2-congregation for=74-r2-woods-congregation}
+**Lightning sword**, for the casters first.
+::::
+
+::::note{#lightning-rapier-note-r2-freja for=74-r2-woods-freja}
+**Hammer**. Your sword is at its worst here.
+::::
+
+::::note{#lightning-rapier-note-r2-rotten for=76-r2-gutter-rotten}
+**Lightning sword**. Thrusts do a third more.
+::::
+
+::::note{#lightning-rapier-note-r2-throne-pursuer for=77-r2-castle-pursuers}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade). Wear the [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2) from then on.
+::::
+
+::::note{#lightning-rapier-note-r2-riders for=77-r2-castle-riders}
+**Lightning sword**: both are weak to it.
+::::
+
+::::note{#lightning-rapier-note-r2-mirror for=77-r2-castle-mirror}
+Put the **hammer** in your hand before the fog. No lightning at all.
+::::
+
+::::note{#lightning-rapier-note-r2-song for=78-r2-crypt-demon}
+**Lightning sword**.
+::::
+
+::::note{#lightning-rapier-note-r2-velstadt for=78-r2-crypt-velstadt}
+**Hammer**, without [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-r2-vendrick for=78-r2-crypt-vendrick}
+Back to the **lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-r2-guardian for=79-r2-aldia-dragon}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-r2-giant-lord for=80-r2-giant-lord-boss}
+**Hammer**. He halves lightning.
+::::
+
+::::note{#lightning-rapier-note-r2-fume for=82-r2-tower-depths-fume}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade), or the hammer +5.
+::::
+
+::::note{#lightning-rapier-note-r2-alonne for=82-r2-tower-depths-alonne}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade). It does more than the plain hammer.
+::::
+
+::::note{#lightning-rapier-note-r2-guards for=83-r2-throne-guards}
+**Lightning sword** for the Watcher, **hammer** for the Defender if you have time to change.
+::::
+
+::::note{#lightning-rapier-note-r2-nashandra for=83-r2-throne-nashandra}
+**Lightning sword**, and your one [Sunlight Blade](db:spells/spell-sunlight-blade) here. Keep a **Gold Pine Resin** for the fight after.
+::::
+
+::::note{#lightning-rapier-note-r2-aldia for=83-r2-throne-aldia}
+**Lightning sword** with a **Gold Pine Resin**. Not the hammer.
+::::
+
+::::note{#lightning-rapier-note-r3-riders for=85-r3-road-riders}
+**Lightning sword**: both are weak to it.
+::::
+
+::::note{#lightning-rapier-note-r3-mirror for=86-r3-king-road-mirror}
+**Hammer**, as always here.
+::::
+
+::::note{#lightning-rapier-note-r3-song for=86-r3-king-road-demon}
+**Lightning sword**.
+::::
+
+::::note{#lightning-rapier-note-r3-velstadt for=87-r3-king-velstadt}
+**Hammer**, without [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-r3-vendrick for=87-r3-king-vendrick}
+**Lightning sword** with [Sunlight Blade](db:spells/spell-sunlight-blade).
+::::
+
+::::note{#lightning-rapier-note-r3-najka for=87-r3-king-najka}
+**Lightning sword**. Thrusts do a third more.
+::::
+
+::::note{#lightning-rapier-note-r3-town for=87-r3-king-town}
+**Lightning sword**, for the casters first.
 ::::
 
 :::step{#lightning-rapier-buy kind=prep priority=optional est=2m after=04-mansion-smith before=04-mansion-library at="Lenigrast's shop, Majula" grants="A thin sword for the walk through the mansion, and a spare for the whole game" ifSkipped="Your Broadsword does the job. The better thin sword lies in the mansion's cellar"}

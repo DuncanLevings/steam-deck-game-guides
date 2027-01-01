@@ -38,8 +38,8 @@ gear:
   - slot: Miracle tool
     tiers:
       - { stage: early, item: "**Cleric's Sacred Chime**. It waits, at +0", via: "You start with it", fallback: "Talisman from the Shrine Handmaid, 500 souls" }
-      - { stage: mid, item: "The same chime, +3 in Farron Keep and +6 by Irithyll", via: "step:18-farron-1-shop", fallback: "The same at +3" }
-      - { stage: late, item: "The same chime at +10. Another tool adds a few per cent at most", via: "step:47-peak-2-shop", fallback: "The same at +6" }
+      - { stage: mid, item: "**Cleric's Sacred Chime**, +3 in Farron Keep and +6 by Irithyll", via: "step:18-farron-1-shop", fallback: "The same at +3" }
+      - { stage: late, item: "**Cleric's Sacred Chime** at +10", via: "step:47-peak-2-shop", fallback: "The same at +6. Another tool adds a few per cent at most" }
   - slot: Weapon
     tiers:
       - { stage: early, item: "**Mace** with the burial gift's Fire Gem, +4", via: "step:02-firelink-smith", fallback: "Chose another gift? The Settlement's demon leaves a Fire Gem in [Part 8](step:08-settlement-3-demon)" }
@@ -47,12 +47,12 @@ gear:
       - { stage: late, item: "Fire Mace, +10. It answers the bosses that shrug off lightning", via: "step:41-castle-1-feeder", fallback: "The same at +7" }
   - slot: Second tool
     tiers:
-      - { stage: early, item: "**Pyromancy Flame** with Great Combustion", via: "step:07-settlement-2-cornyx", fallback: "The mace alone" }
+      - { stage: early, item: "**Pyromancy Flame** with Great Combustion", via: "step:07-settlement-2-pyromancies", fallback: "The mace alone" }
       - { stage: mid, item: "The flame stays at +0 and goes into the box after Farron Keep", via: "You own it", fallback: "Nothing" }
   - slot: Shield
     tiers:
       - { stage: early, item: "**Silver Eagle Kite Shield** (11 Strength). It stops all weapon damage", via: "step:03-high-wall-1-house", fallback: "The wooden shield you start with" }
-      - { stage: late, item: "The same shield, for the road only", via: "step:03-high-wall-1-house", fallback: "None" }
+      - { stage: late, item: "The same shield, for the road only", via: "You own it", fallback: "None" }
   - slot: Armour
     tiers:
       - { stage: early, item: "Your robes, then the **Brigand Set** (14.9)", via: "step:11-road-brigand", fallback: "Your robes" }
@@ -114,55 +114,55 @@ gear:
 - **Watch out for:** Lightning Blade, Darkmoon Blade and Blessed Weapon don't work on a fire weapon. Own them and leave them.
 ::::
 
-::::bracket{#storm-priest-b-07-21 stage=early levels="7–21"}
+::::bracket{#storm-priest-b-07-21 stage=early levels="7–21" after=05-vordt}
 - **Attributes:** Intelligence **10** for Great Combustion and for the sorcerer in Part 12. Vigor **17**, Endurance **11**, Faith **18**.
 - **Spells:** Heal.
 - **Gear check:** Fire Mace at +1, Silver Eagle Kite Shield.
 ::::
 
-::::bracket{#storm-priest-b-22-38 stage=early levels="22–38"}
+::::bracket{#storm-priest-b-22-38 stage=early levels="22–38" after=19-farron-2}
 - **Attributes:** Vigor **21** and Faith **20** by level 27. Then only Faith, to **30**, and Vigor **22**.
 - **Spells:** Great Combustion and Heal. Lightning Spear at the very end.
 - **Gear check:** Fire Mace at +4, chime at +3, [Sage Ring](db:rings/ring-sage-ring), [Morne's Ring](db:rings/ring-mornes-ring), Sellsword Set.
 ::::
 
-::::bracket{#storm-priest-b-39-49 stage=mid levels="39–49"}
+::::bracket{#storm-priest-b-39-49 stage=mid levels="39–49" after=29-pontiff}
 - **Attributes:** Faith **35** at level 43, just in time for the stake. Then Attunement **20**.
 - **Spells:** Lightning Spear, Lightning Stake and a heal. The [Deep Ring](db:rings/ring-deep-ring) gives one more slot.
 - **Gear check:** chime and mace both at +6.
 ::::
 
-::::bracket{#storm-priest-b-50-60 stage=mid levels="50–60"}
+::::bracket{#storm-priest-b-50-60 stage=mid levels="50–60" after=34-anor-londo-1}
 - **Attributes:** Attunement **26**, Vigor **27**.
 - **Spells:** four slots without a ring. The Deep Ring makes room for a damage ring.
 - **Gear check:** [Ring of the Sun's First Born](db:rings/ring-ring-of-the-suns-first-born) and Morne's Ring together, mace at +7.
 ::::
 
-::::bracket{#storm-priest-b-61-72 stage=mid levels="61–72"}
+::::bracket{#storm-priest-b-61-72 stage=mid levels="61–72" after=41-castle-1}
 - **Attributes:** Faith **45**, Vigor **29**.
 - **Spells:** Med Heal, if you want one bigger heal between fights. [Soothing Sunlight](db:spells/spell-soothing-sunlight) costs 80 focus and isn't worth it alone.
 - **Gear check:** mace at +10 with Siegward's slab before the :spoiler[Dragonslayer Armour].
 ::::
 
-::::bracket{#storm-priest-b-73-87 stage=late levels="73–87"}
+::::bracket{#storm-priest-b-73-87 stage=late levels="73–87" after=47-peak-2}
 - **Attributes:** Attunement **30** for a fifth slot, Faith **55**, Vigor **30**.
 - **Spells:** Wrath of the Gods for the two bosses that shrug off lightning, else Lightning Storm. Both fill two slots.
 - **Gear check:** chime at +10, [Lightning Clutch Ring](db:rings/ring-lightning-clutch-ring).
 ::::
 
-::::bracket{#storm-priest-b-88-107 stage=late levels="88–107"}
+::::bracket{#storm-priest-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Faith **60** and Vigor **35** by level 97. Then Vigor **40**, Attunement **35**.
 - **Spells:** Lightning Arrow.
 - **Gear check:** [Ashen Estus Ring](db:rings/ring-ashen-estus-ring) in long fights. 15 flasks, six or seven of them blue.
 ::::
 
-::::bracket{#storm-priest-b-108-128 stage=late levels="108–128"}
+::::bracket{#storm-priest-b-108-128 stage=late levels="108–128" after=81-r2-castle}
 - **Attributes:** Attunement **40** for a sixth slot, Vigor **48**, Endurance **19**.
 - **Spells:** Sunlight Spear, 48 focus. It hits more than half as hard again as the arrow, but costs over twice as much. Save it for safe moments.
 - **Gear check:** [Sage Ring+1](db:rings/ring-sage-ring-plus-1) later in this playthrough.
 ::::
 
-::::bracket{#storm-priest-b-129-152 stage=late levels="129–152"}
+::::bracket{#storm-priest-b-129-152 stage=late levels="129–152" after=100-r3-kiln}
 - **Attributes:** Vigor **50**, Endurance **30**, Vitality **8**, and Attunement **50** for a seventh slot.
 - **Spells:** Great Lightning Spear sits between arrow and Sunlight Spear: a little stronger than the arrow, for 32 focus. Take it if a slot is free.
 - **Gear check:** [Sage Ring+2](db:rings/ring-sage-ring-plus-2), [Life Ring+3](db:rings/ring-life-ring-plus-3).
@@ -177,7 +177,7 @@ gear:
 
 ::::loot{#storm-priest-loot-2 from=06-settlement-1 to=10-shrine-1}
 - **Look for:** Heal from :spoiler[Irina], though you know it already, and 3,000 souls for [Great Combustion](step:07-settlement-2-pyromancies).
-- **Equip if found:** the **Pyromancy Flame** from [Cornyx](step:07-settlement-2-cornyx), [Chloranthy Ring](step:08-settlement-3-chloranthy).
+- **Equip if found:** the [Pyromancy Flame](step:07-settlement-2-pyromancies) from Cornyx, [Chloranthy Ring](step:08-settlement-3-chloranthy).
 - **Swap when:** you hold the flame. Great Combustion takes the slot of Force.
 - **Keep:** [Saint's Ring](db:rings/ring-saints-ring) for later slots.
 ::::
@@ -191,7 +191,7 @@ gear:
 
 ::::loot{#storm-priest-loot-4 from=17-shrine-tower to=21-before-catacombs}
 - **Look for:** shards without limit from Part 18 on, 800 souls each. Twelve take the chime to +3.
-- **Equip if found:** [Lightning Spear](step:19-farron-2-dragon). Then Morne's Ring. The [Nameless Knight Set](step:18-farron-1-flame3) is too heavy together with the shield, so keep it for later.
+- **Equip if found:** [Lightning Spear](step:19-farron-2-dragon). Then [Morne's Ring](step:11-road-tome). The [Nameless Knight Set](step:18-farron-1-flame3) is too heavy together with the shield, so keep it for later.
 - **Swap when:** the spear is yours. Lloyd's Shield Ring makes room for Morne's Ring.
 - **Keep:** the Pyromancy Flame until this stretch ends, then box it.
 ::::
@@ -250,6 +250,427 @@ gear:
 - **Equip if found:** [Sage Ring+2](step:96-r3-castle-sage), [Life Ring+3](step:96-r3-castle-life).
 - **Swap when:** you find the better version of a ring you wear.
 - **Keep:** the Fire Mace to the end.
+::::
+
+::::note{#storm-priest-note-class for=01-cemetery-character}
+Take the **Cleric** and the **Fire Gem**.
+::::
+
+::::note{#storm-priest-note-gundyr for=01-cemetery-boss}
+Lightning is his weak point, but you have none yet. Only the **Mace** hurts him: Force does no damage.
+::::
+
+::::note{#storm-priest-note-vordt for=05-vordt-boss}
+**Fire Mace** and the kite shield. Resin doesn't stick to this mace.
+::::
+
+::::note{#storm-priest-note-combustion for=07-settlement-2-pyromancies}
+Buy [Great Combustion](db:spells/spell-great-combustion) first, 3,000 souls. The other three can wait: they are weak in your hands.
+::::
+
+::::note{#storm-priest-note-settlement-demon for=08-settlement-3-demon}
+Your mace and your spell are both fire, and fire does next to nothing here. Let Siegward do the damage and look after your own health.
+::::
+
+::::note{#storm-priest-note-greatwood for=09-greatwood-boss}
+Fire does about double: [Great Combustion](db:spells/spell-great-combustion) up close, **Fire Mace** when your focus is gone.
+::::
+
+::::note{#storm-priest-note-mornes-ring for=11-road-tome}
+Keep [Morne's Ring](db:rings/ring-mornes-ring) in your bag until your first lightning miracle in Part 19. Heals don't need it.
+::::
+
+::::note{#storm-priest-note-sage for=13-sage-boss}
+[Great Combustion](db:spells/spell-great-combustion) or the **Fire Mace**. Both land in full.
+
+:::plan
+Burst as soon as you reach it. It vanishes after a few hits, so make the first one count.
+:::
+::::
+
+::::note{#storm-priest-note-deacons for=16-deacons-boss}
+**Fire Mace** and Great Combustion, a big burst right in front of your hand.
+
+:::plan
+Save the focus for the carriers of the red glow and for the leader.
+:::
+::::
+
+::::note{#storm-priest-note-force for=17-shrine-tower-spells}
+None of these helps you fight now. Levels in Faith come first, but do buy Force one day.
+::::
+
+::::note{#storm-priest-note-stray-demon for=19-farron-2-demon}
+Put the flame away: fire does little here. Use the **Fire Mace** for its blunt hit, and be patient.
+
+:::plan
+Two hits on one leg, then step away.
+:::
+::::
+
+::::note{#storm-priest-note-watchers for=20-watchers-boss}
+The first fight your lightning is made for. [Lightning Spear](db:spells/spell-lightning-spear), Morne's Ring and the Sage Ring, half your flasks blue.
+
+:::plan
+Throw from the far side while they fight each other, and after a long slide. Use the mace when one is on top of you.
+:::
+::::
+
+::::note{#storm-priest-note-wolnir for=23-wolnir-boss}
+**Fire Mace**. Lightning loses four tenths on him, so throw nothing.
+::::
+
+::::note{#storm-priest-note-bridge-beast for=24-irithyll-gate-beast}
+**Fire Mace**. Fire is one of the two things that work well on it.
+::::
+
+::::note{#storm-priest-note-hall-demon for=25-lake-1-demon}
+Fire does next to nothing to this kind of demon. Throw [Lightning Spear](db:spells/spell-lightning-spear) and leave the mace.
+
+:::plan
+Throw from the doorway and step out of sight when it answers.
+:::
+::::
+
+::::note{#storm-priest-note-large-shards for=25-lake-1-shards}
+**Large Titanite Shards:** the chime first, the mace second. Both should be +6 by the end of Irithyll.
+::::
+
+::::note{#storm-priest-note-demon-king for=26-lake-2-boss}
+Leave the Fire Mace. [Lightning Spear](db:spells/spell-lightning-spear) and [Lightning Stake](db:spells/spell-lightning-stake) land in full.
+
+:::plan
+Cast from middle distance while he spits lava. Step in with the stake only after a slow swing.
+:::
+::::
+
+::::note{#storm-priest-note-pontiff for=29-pontiff-boss}
+Spears and stakes land nearly in full. Call the helper: he gives you the time to cast.
+
+:::plan
+Throw while he fights your helper. Put a stake into the copy while it forms.
+:::
+::::
+
+::::note{#storm-priest-note-giant for=30-dungeon-1-giant}
+You need no bow: [Lightning Spear](db:spells/spell-lightning-spear) does the job.
+Put both **Titanite Chunks** into the Fire Mace. The chime gains little past +6.
+
+:::plan
+Throw from the doorway, then step back inside.
+:::
+::::
+
+::::note{#storm-priest-note-slab for=31-dungeon-2-siegward}
+Save the **Titanite Slab** for the Fire Mace. It has to be +10 for the boss on the castle bridge.
+::::
+
+::::note{#storm-priest-note-wrath for=32-capital-wrath}
+[Wrath of the Gods](db:spells/spell-wrath-of-the-gods) fills two slots. Its damage is physical, so it is your answer to bosses that shrug off lightning.
+::::
+
+::::note{#storm-priest-note-yhorm for=33-yhorm-boss}
+Don't cast here. The sword by his throne does the work, and fire doesn't hurt him at all.
+::::
+
+::::note{#storm-priest-note-beasts for=34-anor-londo-1-beasts}
+**Fire Mace**, as on the bridge.
+::::
+
+::::note{#storm-priest-note-aldrich for=36-aldrich-boss}
+Lightning lands in full. He is weak to fire, so finish with the **Fire Mace** when your focus runs low.
+
+:::plan
+Close beats far here: use the stake on the upper body as soon as he rises.
+:::
+::::
+
+::::note{#storm-priest-note-dancer for=37-dancer-boss}
+Spears and stakes. She takes a little less from lightning, and as much less from fire.
+
+:::plan
+Cast when a combo has ended and she stands with her back to you.
+:::
+::::
+
+::::note{#storm-priest-note-garden for=39-garden-boss}
+The best target in the game for you: lightning does four tenths more. Bring at least half your flasks blue.
+
+:::plan
+Spear when he charges off, stake while he turns round.
+:::
+::::
+
+::::note{#storm-priest-note-champion for=40-untended-boss}
+He is weak to lightning, but he leaves little time to cast. A helper is worth more to you than to others.
+
+:::plan
+Run out, wait for his leap, then cast as he lands.
+:::
+::::
+
+::::note{#storm-priest-note-armour for=42-castle-2-boss}
+One of your two hardest fights: lightning loses seven tenths. **Fire Mace** and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods), no spears.
+Call a helper.
+
+:::plan
+One or two hits by hand after each miss. Use Wrath only when your helper has its attention.
+:::
+::::
+
+::::note{#storm-priest-note-second-slab for=43-archives-1-lever2}
+This **Titanite Slab** is for the chime.
+::::
+
+::::note{#storm-priest-note-winged for=44-archives-2-winged}
+Lightning is worth trying on these three. Throw spears first, then use the stake.
+::::
+
+::::note{#storm-priest-note-princes for=45-princes-boss}
+Spears and stakes for both. The elder is weak to lightning, the younger takes it in full.
+
+:::plan
+Cast when he has vanished and his swing has missed. From behind, the stake reaches the younger.
+:::
+::::
+
+::::note{#storm-priest-note-snake-men for=46-peak-1-climb}
+Lightning hurts the snake men, so spears work well on the way up.
+::::
+
+::::note{#storm-priest-note-nameless for=47-peak-2-boss}
+Your other hardest fight. Lightning for the first half, then **Fire Mace** and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods): in the second half eight tenths of lightning are lost.
+Set Wrath before you go in, and leave the [Lightning Clutch Ring](db:rings/ring-lightning-clutch-ring) off.
+
+:::plan
+Throw at the dragon's head as it comes down. On foot, hit once or twice by hand, and use Wrath after his long jump attack.
+:::
+::::
+
+::::note{#storm-priest-note-storm for=47-peak-2-hoard}
+[Lightning Storm](db:spells/spell-lightning-storm) is for you: two slots, 45 Faith. It holds you in place, so use it only on a big enemy that lies open.
+::::
+
+::::note{#storm-priest-note-infusions for=49-infusions-all}
+**Fire** is done already with your mace. Put the other fourteen on the dagger, never on the mace.
+::::
+
+::::note{#storm-priest-note-no-bundles for=51-ariandel-1-ready}
+Skip the pine bundles. The **Fire Mace** can't take them and does the same job.
+::::
+
+::::note{#storm-priest-note-crow-knights for=52-ariandel-2-village}
+You need no bundles: the crow knights are weak to lightning, so throw.
+::::
+
+::::note{#storm-priest-note-library for=52-ariandel-2-library}
+Fight this one with the **Fire Mace**. He can silence your miracles when you raise the chime.
+::::
+
+::::note{#storm-priest-note-gravetender for=53-gravetender-boss}
+Lightning works normally on both. The wolf is weak to fire, so the **Fire Mace** is worth using on it.
+
+:::plan
+Throw from behind the pillar after its last dash. Never start Lightning Storm while it dashes.
+:::
+::::
+
+::::note{#storm-priest-note-friede for=54-friede-boss}
+Lightning works in all three parts, best on the giant in the second. Keep more blue flasks than the step says, about a third.
+
+:::plan
+Use [Lightning Storm](db:spells/spell-lightning-storm) only behind the giant. It holds you in place, so leave it alone in the first and third part.
+:::
+::::
+
+::::note{#storm-priest-note-demon-prince for=57-demon-prince-boss}
+Leave the Fire Mace. The first two take about a fifth less from lightning, the last one takes it in full.
+
+:::plan
+Throw at the tired one. Keep half your focus for the second part.
+:::
+::::
+
+::::note{#storm-priest-note-midir-bridge for=60-midir-bridge}
+[Wrath of the Gods](db:spells/spell-wrath-of-the-gods) and Lightning Arrow. He resists fire even more than lightning, so leave the mace.
+
+:::plan
+Run under him to the back legs and use Wrath there.
+:::
+::::
+
+::::note{#storm-priest-note-arrow for=60-midir-arrow}
+Set [Lightning Arrow](db:spells/spell-lightning-arrow) in place of Lightning Spear, for good. By our numbers it hits a tenth harder and costs 19 focus, not 23.
+::::
+
+::::note{#storm-priest-note-midir for=60-midir-boss}
+He shrugs off six tenths of lightning and three quarters of fire. By our numbers one [Wrath of the Gods](db:spells/spell-wrath-of-the-gods) does more than a stake.
+Split your flasks evenly and expect many tries.
+
+:::plan
+Throw only at the head. Use Wrath when he breathes straight ahead and you stand beside him.
+:::
+::::
+
+::::note{#storm-priest-note-halflight for=61-halflight-boss}
+Lightning works on both opponents: [Lightning Arrow](db:spells/spell-lightning-arrow) from far, stake up close.
+
+:::plan
+Shoot the guardian as it forms. It has little health.
+:::
+::::
+
+::::note{#storm-priest-note-gael for=62-gael-boss}
+He resists all your elements. By our numbers one [Wrath of the Gods](db:spells/spell-wrath-of-the-gods) does more than a stake.
+Keep half your flasks blue, whatever the step says.
+
+:::plan
+Throw after his leaps. Use Wrath only when he is stuck or staggered.
+:::
+::::
+
+::::note{#storm-priest-note-cinder for=68-kiln-boss}
+Lightning lands nearly in full. Leave the Fire Mace: fire is what he resists most.
+
+:::plan
+Cast while he turns to your ally. When he holds the staff, step in and use the stake.
+:::
+::::
+
+::::note{#storm-priest-note-keep-mace for=69-before-ng-check}
+Go on with a **fire** Mace. The coals are gone after this, so never replace its infusion.
+::::
+
+::::note{#storm-priest-note-r2-start for=70-r2-start-boss}
+This time you have what he is weak to. Open with [Lightning Arrow](db:spells/spell-lightning-arrow), then the stake.
+::::
+
+::::note{#storm-priest-note-r2-gate for=71-r2-high-wall-boss}
+Mace and lightning in turns. He resists both a little.
+
+:::plan
+Cast at the end of his third charge.
+:::
+::::
+
+::::note{#storm-priest-note-r2-village for=72-r2-settlement-boss}
+**Fire Mace** only. Fire does about double, lightning just a fifth more.
+::::
+
+::::note{#storm-priest-note-r2-hall for=73-r2-road-boss}
+Throw. [Sunlight Spear](db:spells/spell-sunlight-spear) the moment it appears, arrows for the real one among the copies.
+::::
+
+::::note{#storm-priest-note-r2-crowd for=74-r2-cathedral-boss}
+Lightning lands in full. Keep your focus for the red glow and the leader.
+::::
+
+::::note{#storm-priest-note-r2-tower for=75-r2-farron-demon}
+Fire and lightning do little. Use the mace's blunt hit and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods), which is physical.
+::::
+
+::::note{#storm-priest-note-r2-keep for=75-r2-farron-boss}
+They are weak to lightning. [Sunlight Spear](db:spells/spell-sunlight-spear) first, then arrows.
+::::
+
+::::note{#storm-priest-note-r2-fire-demon for=77-r2-catacombs-demon}
+Lightning, not the mace. Fire does next to nothing to this kind.
+::::
+
+::::note{#storm-priest-note-r2-old-king for=77-r2-catacombs-king}
+Lightning only. He barely feels the Fire Mace.
+::::
+
+::::note{#storm-priest-note-r2-goblet for=77-r2-catacombs-boss}
+**Fire Mace** by hand. Lightning loses four tenths here.
+::::
+
+::::note{#storm-priest-note-r2-bridge for=78-r2-irithyll-bridge}
+**Fire Mace** for the beast.
+::::
+
+::::note{#storm-priest-note-r2-city for=78-r2-irithyll-boss}
+Lightning lands nearly in full. [Sunlight Spear](db:spells/spell-sunlight-spear) while he kneels.
+::::
+
+::::note{#storm-priest-note-r2-lord for=80-r2-anor-londo-boss}
+Stakes on the upper body. He is weak to fire, so the mace is a good second choice.
+::::
+
+::::note{#storm-priest-note-r2-dancer for=81-r2-castle-dancer}
+Spears and stakes. She takes a little less from lightning.
+::::
+
+::::note{#storm-priest-note-r2-garden for=81-r2-castle-king}
+Nothing takes more from lightning than he does. [Sunlight Spear](db:spells/spell-sunlight-spear) after each charge.
+::::
+
+::::note{#storm-priest-note-r2-champion for=81-r2-castle-champion}
+He is weak to lightning.
+
+:::plan
+Cast only as he lands from his leap.
+:::
+::::
+
+::::note{#storm-priest-note-r2-armour for=81-r2-castle-armour}
+**Fire Mace** and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods). No spears.
+::::
+
+::::note{#storm-priest-note-r2-princes for=82-r2-archives-boss}
+Lightning for both brothers.
+::::
+
+::::note{#storm-priest-note-r2-storm for=82-r2-archives-storm}
+Lightning for the mount. For the king, **Fire Mace** and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods), clutch ring off.
+::::
+
+::::note{#storm-priest-note-r2-sister for=83-r2-ariandel-boss}
+Lightning in all three parts, with [Sunlight Spear](db:spells/spell-sunlight-spear) on the father.
+::::
+
+::::note{#storm-priest-note-r2-demons for=84-r2-dreg-boss}
+Lightning only. Fire does almost nothing.
+::::
+
+::::note{#storm-priest-note-r2-dragon for=85-r2-ringed-dragon}
+As last time: lightning only at the head, [Wrath of the Gods](db:spells/spell-wrath-of-the-gods) up close.
+::::
+
+::::note{#storm-priest-note-r2-spear for=85-r2-ringed-spear}
+Arrows and stake. Shoot both guardians first.
+::::
+
+::::note{#storm-priest-note-r2-knight for=85-r2-ringed-knight}
+[Wrath of the Gods](db:spells/spell-wrath-of-the-gods) when he is stuck, arrows after his leaps.
+::::
+
+::::note{#storm-priest-note-r2-medals for=86-r2-farm-knights-offer}
+[Great Lightning Spear](db:spells/spell-great-lightning-spear) sits between the arrow and Sunlight Spear, for 32 focus. Set it only if a slot is free.
+::::
+
+::::note{#storm-priest-note-r2-cinder for=90-r2-kiln-boss}
+[Sunlight Spear](db:spells/spell-sunlight-spear) after each combo, the stake when he holds the staff. Leave the mace.
+::::
+
+::::note{#storm-priest-note-r3-tree for=92-r3-settlement-tree}
+**Fire Mace** only.
+::::
+
+::::note{#storm-priest-note-r3-goblet for=94-r3-lake-wolnir}
+**Fire Mace** by hand. Save your focus.
+::::
+
+::::note{#storm-priest-note-r3-armour for=96-r3-castle-armour}
+**Fire Mace** and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods). No spears.
+::::
+
+::::note{#storm-priest-note-r3-storm for=97-r3-peak-king}
+Lightning for the dragon, then **Fire Mace** and [Wrath of the Gods](db:spells/spell-wrath-of-the-gods) for the king.
+::::
+
+::::note{#storm-priest-note-r3-cinder for=100-r3-kiln-boss}
+Everything you have, except the mace.
 ::::
 
 :::step{#storm-priest-flame kind=prep priority=recommended est=3m at="Any bonfire" after=07-settlement-2-pyromancies before=07-settlement-2-tunnel grants="An attack spell for the parts before your first lightning" ifSkipped="You fight with the mace alone until Part 19"}

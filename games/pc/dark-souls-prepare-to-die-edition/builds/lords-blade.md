@@ -78,32 +78,32 @@ gear:
 - **Watch out for:** the two great bosses of the DLC never bleed. Priscilla's Dagger is for big beasts and demons: when their bar fills, it takes the largest share of health of all your weapons.
 ::::
 
-::::bracket{#lords-blade-b-05-20 stage=early levels="5–20"}
+::::bracket{#lords-blade-b-05-20 stage=early levels="5–20" after=04-undead-parish}
 - **Attributes:** Strength **11**, for the Drake Sword in both hands. Then Vitality 16 and Endurance 15. Your Dexterity of 15 is enough for now.
 - **Gear check:** the knife at +3 or better, the Drake Sword, a parrying shield and a 100% shield.
 ::::
 
-::::bracket{#lords-blade-b-21-45 stage=early levels="21–45"}
+::::bracket{#lords-blade-b-21-45 stage=early levels="21–45" after=11-forest-hunt}
 - **Attributes:** Vitality 22, Endurance 22, Strength **14** for the Uchigatana, Dexterity 24.
 - **Gear check:** the knife at +5, the Uchigatana bought, and the Hornet Ring on.
 ::::
 
-::::bracket{#lords-blade-b-46-62 stage=mid levels="46–62"}
+::::bracket{#lords-blade-b-46-62 stage=mid levels="46–62" after=16-ornstein-smough}
 - **Attributes:** Dexterity 30, Vitality 28, Endurance 27.
 - **Gear check:** knife and Uchigatana both at +10, and a fast roll with the knife in hand.
 ::::
 
-::::bracket{#lords-blade-b-63-80 stage=mid levels="63–80"}
+::::bracket{#lords-blade-b-63-80 stage=mid levels="63–80" after=29-spell-shopping}
 - **Attributes:** Faith **25** first: the shared route needs it for one covenant, and it costs you 14 levels. Then Dexterity 34.
 - **Gear check:** Ring of Favor and Protection on. Every plain Titanite Slab still in your bag.
 ::::
 
-::::bracket{#lords-blade-b-81-95 stage=late levels="81–95"}
+::::bracket{#lords-blade-b-81-95 stage=late levels="81–95" after=41-ng1-swamp}
 - **Attributes:** Dexterity 40, Vitality 34, Endurance 30.
 - **Gear check:** both Tracers, with the dark one at +3 or better, and the Uchigatana at +15 after the smithing phases.
 ::::
 
-::::bracket{#lords-blade-b-96-120 stage=late levels="96 and up"}
+::::bracket{#lords-blade-b-96-120 stage=late levels="96 and up" after=47-gwyn-2}
 - **Attributes:** Vitality 40, Endurance 36. Then Dexterity 45, Endurance 40 and Vitality 44.
 - **Gear check:** the Dark Silver Tracer at +5, the Uchigatana at +15, and still a fast roll.
 ::::
@@ -148,6 +148,186 @@ gear:
 - **Look for:** Twinkling Titanite, until both Tracers are at +5.
 - **Equip if found:** nothing new. Boss weapons go into your bag for the achievement.
 - **Swap when:** a spare weapon at +10 is waiting for the forge. Never hand over the Uchigatana you fight with.
+::::
+
+::::note{#lords-blade-note-taurus for=03-undead-burg-taurus}
+Put the resin on the **Bandit's Knife**. You don't have the Drake Sword yet.
+::::
+
+::::note{#lords-blade-note-shards for=04-undead-parish-andre}
+Every shard goes into the **Bandit's Knife**.
+::::
+
+::::note{#lords-blade-note-gargoyles for=04-undead-parish-gargoyles}
+**Drake Sword** in both hands. It takes no resin, so keep yours.
+::::
+
+::::note{#lords-blade-note-capra for=06-lower-burg-capra}
+Enter with the **Heater Shield**, not the Target Shield. Then the **Drake Sword** in both hands.
+::::
+
+::::note{#lords-blade-note-charcoal for=06-lower-burg-shortcut}
+The merchant in the tunnel sells **Charcoal Pine Resin** for 500. Buy three. It adds about half as much as Gold, so use it where lightning is no good.
+::::
+
+::::note{#lords-blade-note-gaping for=07-depths-gaping}
+**Bandit's Knife** with **Gold Pine Resin**: this one bleeds easily. The Drake Sword reaches further, so use it on the tail if you can't get close.
+::::
+
+::::note{#lords-blade-note-large-shards for=07-depths-upgrade}
+Stop the knife at **+5**. Save the Large Titanite Shards for the Uchigatana.
+::::
+
+::::note{#lords-blade-note-iaito for=09-blighttown-iaito}
+With 20 Dexterity, the **Iaito** is worth the jump. It does the same job as the Uchigatana you buy later for 5,000 souls.
+::::
+
+::::note{#lords-blade-note-quelaag for=10-quelaag-boss}
+**Bandit's Knife** with **Gold Pine Resin**. She bleeds easily. No Charcoal here.
+::::
+
+::::note{#lords-blade-note-sif for=11-forest-hunt-sif}
+**Bandit's Knife** with **Charcoal Pine Resin**, or the Drake Sword without one. Put the **Hornet Ring** on as soon as you have it.
+::::
+
+::::note{#lords-blade-note-golem for=12-sens-fortress-golem}
+He doesn't bleed. **Uchigatana** with **Gold Pine Resin** if you have one left. Wolf Ring instead of the Hornet Ring.
+::::
+
+::::note{#lords-blade-note-smith for=14-anor-londo-2-smith}
+Bring the **Uchigatana** to +10 here. The knife comes next.
+::::
+
+::::note{#lords-blade-note-silver-knights for=14-anor-londo-2-knights}
+Wear the **Hornet Ring** beside the serpent ring. These knights are your best targets for stabs from behind.
+::::
+
+::::note{#lords-blade-note-priscilla for=15-painted-world-priscilla}
+**Uchigatana** with **Charcoal Pine Resin**. She bleeds easily. The dagger from her tail is a strong weapon for you.
+::::
+
+::::note{#lords-blade-note-pair for=16-ornstein-smough-boss}
+**Uchigatana** with **Charcoal Pine Resin**, not Gold. The big one bleeds easily: once he's alone, bring **Priscilla's Dagger**. Wolf Ring instead of the Hornet Ring.
+::::
+
+::::note{#lords-blade-note-favor for=16-ornstein-smough-lautrec}
+Wear the **Ring of Favor and Protection** from now on and never take it off. Change only the other ring: Hornet for knights, Wolf for bosses.
+::::
+
+::::note{#lords-blade-note-kings for=18-four-kings-boss}
+They don't bleed. **Uchigatana** in both hands, with **Gold Pine Resin** if you have one. Your Ring of Favor and Protection stays on; the Covenant ring takes the other place.
+::::
+
+::::note{#lords-blade-note-chunks for=19-catacombs-divine}
+Plain **Titanite Chunks** go into the Uchigatana, not the knife.
+::::
+
+::::note{#lords-blade-note-leeroy for=20-tomb-of-giants-leeroy}
+**Hornet Ring** and the Bandit's Knife. He's your size, so you can stab him from behind.
+::::
+
+::::note{#lords-blade-note-nito for=21-nito-boss}
+He doesn't bleed. **Uchigatana** with **Charcoal Pine Resin**, and the divine weapon for the skeletons.
+::::
+
+::::note{#lords-blade-note-twinkling for=22-ash-lake-fog}
+Leave one **Bloodred**, one **Purple** and one **Blooming Purple Moss Clump** too. That makes **4 Twinkling Titanite** for the blades you get later.
+::::
+
+::::note{#lords-blade-note-seath for=25-seath-boss}
+He doesn't bleed. **Uchigatana** for the tail and the body, with either resin.
+::::
+
+::::note{#lords-blade-note-gwyndolin for=26-souvenirs-2-gwyndolin}
+**Uchigatana** with **Charcoal Pine Resin**. He resists lightning.
+::::
+
+::::note{#lords-blade-note-ceaseless for=27-demon-ruins-ceaseless}
+**Uchigatana**, no Charcoal: fire does nothing. He doesn't bleed either.
+::::
+
+::::note{#lords-blade-note-firesage for=27-demon-ruins-firesage}
+**Priscilla's Dagger**. This demon starts to bleed after a few hits.
+::::
+
+::::note{#lords-blade-note-centipede for=27-demon-ruins-centipede}
+**Uchigatana**, with Gold Pine Resin or none. Never Charcoal.
+::::
+
+::::note{#lords-blade-note-spare-katana for=29-spell-shopping-shiva}
+This **Uchigatana** is a spare for the forge. Don't mix it up with your own.
+::::
+
+::::note{#lords-blade-note-faith for=29-spell-shopping-sunlight}
+Put your levels into **Faith** before any more Dexterity. You need all of it here.
+::::
+
+::::note{#lords-blade-note-guardian for=30-royal-wood-guardian}
+**Priscilla's Dagger**: it bleeds easily and resists every element.
+::::
+
+::::note{#lords-blade-note-gold-resin for=30-royal-wood-elizabeth}
+Buy her **6 Gold Pine Resin** (1,000 each). Don't spend them on the bosses down here, who all resist it. They're for the next playthrough.
+::::
+
+::::note{#lords-blade-note-artorias for=30-royal-wood-artorias}
+He never bleeds, and resins do little. **Uchigatana** in both hands. **Keep his soul:** it buys your two best blades right after this.
+::::
+
+::::note{#lords-blade-note-manus for=32-manus-boss}
+He never bleeds and resists every element. Use the plain **Uchigatana**.
+::::
+
+::::note{#lords-blade-note-kalameet for=33-kalameet-boss}
+**Uchigatana**. He can bleed, but it takes very long, so don't count on it.
+::::
+
+::::note{#lords-blade-note-stray for=34-kiln-knights-stray}
+**Priscilla's Dagger**. The big demon bleeds after a few hits.
+::::
+
+::::note{#lords-blade-note-black-knights for=34-kiln-knights-farm}
+Your best farm: parry or stab from behind with the **Dark Silver Tracer**. Wear the **Hornet Ring** if the serpent ring isn't enough to keep you alive.
+::::
+
+::::note{#lords-blade-note-gwyn for=38-gwyn-1-boss}
+Your one boss for the small blade. **Dark Silver Tracer**, **Target Shield**, **Hornet Ring**.
+
+:::plan
+Wait for the leap: it's the slowest move. Parry, stab once, step back.
+:::
+::::
+
+::::note{#lords-blade-note-ng1-taurus for=39-ng1-bells-taurus}
+**Uchigatana +15**. On the way, the chest in the locked house has **3 Gold Pine Resin** again. Your Master Key opens the door.
+::::
+
+::::note{#lords-blade-note-ng1-quelaag for=41-ng1-swamp-quelaag}
+**Uchigatana** with **Gold Pine Resin**, or **Priscilla's Dagger** for the bleed.
+::::
+
+::::note{#lords-blade-note-ng1-golem for=42-ng1-anor-londo-golem}
+No bleed. **Uchigatana** with **Gold Pine Resin**.
+::::
+
+::::note{#lords-blade-note-ng1-pair for=42-ng1-anor-londo-pair}
+**Priscilla's Dagger**, or the Uchigatana with Gold Pine Resin, for the big one. Then **Charcoal** for the giant: lightning does nothing to him.
+::::
+
+::::note{#lords-blade-note-ng1-kings for=44-ng1-kings-seath-kings}
+No bleed. **Uchigatana** with **Gold Pine Resin** just before you jump.
+::::
+
+::::note{#lords-blade-note-ng1-firesage for=45-ng1-izalith-firesage}
+**Priscilla's Dagger** again.
+::::
+
+::::note{#lords-blade-note-ng1-forge for=46-boss-weapons-2-forge}
+Hand over the **spare** Uchigatana at +10, not your own.
+::::
+
+::::note{#lords-blade-note-ng1-gwyn for=47-gwyn-2-boss}
+**Dark Silver Tracer**, **Target Shield** and **Hornet Ring** again.
 ::::
 
 :::step{#lords-blade-parry kind=prep priority=recommended est=10m after=03-undead-burg-bonfire before=03-undead-burg-houses grants="Parries you can count on, for the rest of the game" ifSkipped="Live off backstabs, and practise later"}

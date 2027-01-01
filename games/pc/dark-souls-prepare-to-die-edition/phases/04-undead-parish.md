@@ -116,7 +116,7 @@ You need to be human for help. Take the lift back up; the hollows in the upper r
 
 1. Climb the first ladder. A gold sign for Lautrec lies behind you. On top of the next ladder is Solaire's.
 2. Call **Solaire**. If he survives, he leaves you a Sunlight Medal. Call Lautrec as well if you had trouble so far.
-3. Put **Gold Pine Resin** or **Charcoal Pine Resin** in an item slot. This boss is weak to fire and lightning.
+3. Put a **Gold Pine Resin** in an item slot if you have one. This boss is weak to fire and lightning.
 
 :::threats
 - Wide halberd swings and a tail sweep behind it.
@@ -126,7 +126,7 @@ You need to be human for help. Take the lift back up; the hollows in the upper r
 :::
 
 :::plan
-1. Use the resin, let Solaire take its attention, and hit it from the side or back.
+1. Use the resin if you have it, let Solaire take its attention, and hit it from the side or back.
 2. Cutting its tail gives an axe. It isn't on this route's list, so don't take risks for it.
 3. When the second one lands, keep on the first until it dies. The second starts hurt and mostly breathes fire.
 4. For fire, run to the side and forward, never straight back.

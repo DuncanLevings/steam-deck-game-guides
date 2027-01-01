@@ -29,7 +29,7 @@ gear:
     tiers:
       - { stage: early, item: "Astora's Straight Sword (10 Strength, 10 Dexterity, 14 Faith)", via: "step:knight-of-astora-valley", fallback: "Your starting Hand Axe, then the [Drake Sword](step:03-undead-burg-drake)" }
       - { stage: mid, item: "Lightning Claymore", via: "[The Claymore](step:knight-of-astora-claymore), turned by the Giant Blacksmith", fallback: "Any +10 weapon you like, made Lightning" }
-      - { stage: late, item: "Divine Claymore or the Lightning Claymore +5, whichever does more", via: "step:35-smithing-1-lightning", fallback: "Your best +15 weapon" }
+      - { stage: late, item: "Lightning Claymore +5. Or a second Claymore made Divine, if that shows a higher number", via: "step:35-smithing-1-lightning", fallback: "Your best +15 weapon" }
   - slot: Left hand
     tiers:
       - { stage: early, item: "Heater Shield, then the [Grass Crest Shield](step:11-forest-hunt-basin) on your back", via: "step:03-undead-burg-merchant", fallback: "Any shield that blocks 100% physical" }
@@ -56,7 +56,7 @@ gear:
 ::::play{#knight-of-astora-play-early stage=early}
 - **Hotbar:** Fireball on the flame. Combustion joins it after the Depths.
 - **In a fight:** throw one or two fireballs as the enemy walks up, then block and use the sword.
-- **Bosses:** fire first, sword when the casts are gone. For the one immune to fire, use the sword and resin.
+- **Bosses:** fire first, sword when the casts are gone. For the one immune to fire, use the Claymore and resin.
 ::::
 
 ::::play{#knight-of-astora-play-mid stage=mid}
@@ -68,30 +68,30 @@ gear:
 ::::play{#knight-of-astora-play-late stage=late}
 - **Hotbar:** [Great Fireball](db:spells/spell-4020), [Great Combustion](db:spells/spell-4110), Lightning Spear and [Wrath of the Gods](db:spells/spell-5310), which needs 28 Faith.
 - **In a fight:** Wrath of the Gods when you're surrounded. Great Combustion after a swing.
-- **Bosses:** Great Combustion up close and Lightning Spear from afar. Against bosses that resist both, use the plain +15 weapon.
+- **Bosses:** Great Combustion up close and Lightning Spear from afar. Against bosses that resist both, use a plain +15 weapon once you have one.
 ::::
 
-::::bracket{#knight-of-astora-b-01-25 stage=early levels="1–25"}
+::::bracket{#knight-of-astora-b-01-25 stage=early levels="1–25" after=05-darkroot-garden}
 - **Attributes:** Faith 14 and Dexterity 10 first, for the sword. Dexterity 12 before the dragon's tail, for the bow. Then Vitality 16, Endurance 16, Strength 16. Leave Attunement at 12: that's 2 slots.
 - **Gear check:** Astora's Straight Sword, a 100% shield, and a roll that isn't slow.
 ::::
 
-::::bracket{#knight-of-astora-b-26-50 stage=early levels="26–50"}
+::::bracket{#knight-of-astora-b-26-50 stage=early levels="26–50" after=12-sens-fortress}
 - **Attributes:** Faith **25** before Sen's Fortress. Then Vitality 20, Endurance 25.
 - **Gear check:** a Claymore at +5 or better, Pyromancy Flame +5, two rings on.
 ::::
 
-::::bracket{#knight-of-astora-b-51-70 stage=mid levels="51–70"}
+::::bracket{#knight-of-astora-b-51-70 stage=mid levels="51–70" after=23-souvenirs-1}
 - **Attributes:** Vitality 30, Attunement 14 for a third slot, Endurance 28.
 - **Gear check:** the Claymore at +10 and turned to Lightning.
 ::::
 
-::::bracket{#knight-of-astora-b-71-90 stage=late levels="71–90"}
+::::bracket{#knight-of-astora-b-71-90 stage=late levels="71–90" after=33-kalameet}
 - **Attributes:** Faith 30, Vitality 35, Attunement 16, Endurance 35.
 - **Gear check:** flame +10, and about half your health left after any single hit.
 ::::
 
-::::bracket{#knight-of-astora-b-91-120 stage=late levels="91 and up"}
+::::bracket{#knight-of-astora-b-91-120 stage=late levels="91 and up" after=47-gwyn-2}
 - **Attributes:** Vitality 40, Endurance 40, Faith 40. Then Strength for heavier swords.
 - **Gear check:** one weapon at the end of its path, flame +15 if you like fire.
 ::::
@@ -130,6 +130,174 @@ gear:
 - **Look for:** nothing new. Boss weapons go into your bag for the achievement.
 - **Equip if found:** [Sunlight Spear](db:spells/spell-5520), if you reach 50 Faith.
 - **Swap when:** you'd like a change. Your gear is strong enough for both later playthroughs.
+::::
+
+::::note{#knight-of-astora-note-taurus for=03-undead-burg-taurus}
+Throw your **Fireballs** first. Astora's Straight Sword takes no resin, so keep the **Gold Pine Resin** for the Claymore.
+::::
+
+::::note{#knight-of-astora-note-shards for=04-undead-parish-andre}
+Your shards go into the **Claymore**. Astora's Straight Sword can't use them.
+::::
+
+::::note{#knight-of-astora-note-gargoyles for=04-undead-parish-gargoyles}
+Fire is their weak side: spend all your **Fireballs**, then use the sword.
+::::
+
+::::note{#knight-of-astora-note-butterfly for=05-darkroot-garden-butterfly}
+It resists the magic in Astora's Straight Sword. Use **Fireball**, then the Claymore.
+::::
+
+::::note{#knight-of-astora-note-capra for=06-lower-burg-capra}
+Take the **Claymore** for this one, so that the resin works.
+::::
+
+::::note{#knight-of-astora-note-resin for=07-depths-domhnall}
+Keep at least **one** for the next boss after this one. Fire can't hurt it.
+::::
+
+::::note{#knight-of-astora-note-large-shards for=07-depths-upgrade}
+Large shards go into the **Claymore**. Set **Combustion** next to Fireball.
+::::
+
+::::note{#knight-of-astora-note-quelaag for=10-quelaag-boss}
+No fire. Use the **Claymore** with **Gold Pine Resin**.
+::::
+
+::::note{#knight-of-astora-note-chaos-fireball for=10-quelaag-covenant}
+[Great Chaos Fireball](db:spells/spell-4500) fills both of your slots for now. Set it for bosses that fire hurts.
+::::
+
+::::note{#knight-of-astora-note-sif for=11-forest-hunt-sif}
+Set **Great Chaos Fireball**. Fire is the weak side here.
+::::
+
+::::note{#knight-of-astora-note-golem for=12-sens-fortress-golem}
+**Lightning Spear** hits his weak side. Set it instead of fire.
+::::
+
+::::note{#knight-of-astora-note-smith for=14-anor-londo-2-smith}
+Your main weapon is the **Claymore**. It must be +10 before he can turn it to Lightning.
+::::
+
+::::note{#knight-of-astora-note-priscilla for=15-painted-world-priscilla}
+Fire and lightning both hurt her. Use the **Lightning Claymore** for the tail too.
+::::
+
+::::note{#knight-of-astora-note-pair for=16-ornstein-smough-boss}
+Set **fire**. Lightning does next to nothing to the thin one, and little to the big one once he's alone. Against the thin one, Astora's Straight Sword is worth a try: magic is his weak side.
+::::
+
+::::note{#knight-of-astora-note-kings for=18-four-kings-boss}
+**Lightning Claymore** in both hands. Your Ring of Favor and Protection stays on; the Covenant ring takes the other place.
+::::
+
+::::note{#knight-of-astora-note-chunks for=19-catacombs-divine}
+Plain **Titanite Chunks** go into the Lightning Claymore. The Giant Blacksmith puts them in, not Andre.
+::::
+
+::::note{#knight-of-astora-note-nito for=21-nito-boss}
+Fire is his weak side. Hold the divine weapon for the skeletons and use **Combustion** on him.
+::::
+
+::::note{#knight-of-astora-note-seath for=25-seath-boss}
+Fire and lightning both work. The **Lightning Claymore** reaches the tail.
+::::
+
+::::note{#knight-of-astora-note-darkmoon-blade for=26-souvenirs-2-blade}
+[Darkmoon Blade](db:spells/spell-5910) needs 30 Faith and a **plain** weapon. It won't go on the Lightning Claymore.
+::::
+
+::::note{#knight-of-astora-note-gwyndolin for=26-souvenirs-2-gwyndolin}
+He resists lightning and magic. Use **Combustion** and Great Chaos Fireball.
+::::
+
+::::note{#knight-of-astora-note-quelana for=27-demon-ruins-quelana}
+Buy **Great Combustion** (5,000) and **Great Fireball** (20,000) first.
+::::
+
+::::note{#knight-of-astora-note-ceaseless for=27-demon-ruins-ceaseless}
+No fire. **Lightning Spear** and the Lightning Claymore.
+::::
+
+::::note{#knight-of-astora-note-firesage for=27-demon-ruins-firesage}
+**Lightning Claymore**, and Lightning Spear when it steps away.
+::::
+
+::::note{#knight-of-astora-note-centipede for=27-demon-ruins-centipede}
+Immune to fire. Set **Lightning Spear** and leave the fire at the bonfire.
+::::
+
+::::note{#knight-of-astora-note-sunlight for=29-spell-shopping-sunlight}
+You joined before Sen's Fortress. Tick this off.
+::::
+
+::::note{#knight-of-astora-note-guardian for=30-royal-wood-guardian}
+No lightning here. **Great Combustion** does the most.
+::::
+
+::::note{#knight-of-astora-note-artorias for=30-royal-wood-artorias}
+He resists fire and lightning alike. Hold the **Lightning Claymore** in both hands for its plain damage.
+::::
+
+::::note{#knight-of-astora-note-manus for=32-manus-boss}
+Fire hurts him most, though not much: **Great Combustion** after a slam. Then the Claymore.
+::::
+
+::::note{#knight-of-astora-note-kalameet for=33-kalameet-boss}
+**Lightning Claymore**. Fire does even less than lightning.
+::::
+
+::::note{#knight-of-astora-note-stray for=34-kiln-knights-stray}
+**Lightning Claymore** and Lightning Spear.
+::::
+
+::::note{#knight-of-astora-note-black-shield for=34-kiln-knights-farm}
+Wear the **Black Knight Shield** when it drops. It blocks 95% of fire, and you have the 16 Strength for it.
+::::
+
+::::note{#knight-of-astora-note-strongest for=35-smithing-1-strongest}
+Your Claymore counts for Lightning. Use another weapon you'd like to fight with instead of a Club: at +15 it can carry **Darkmoon Blade** or **Sunlight Blade**.
+::::
+
+::::note{#knight-of-astora-note-lightning for=35-smithing-1-lightning}
+Your **Claymore** is already Lightning. It only needs the rest of the chunks and the slab.
+::::
+
+::::note{#knight-of-astora-note-gwyn for=38-gwyn-1-boss}
+Leave the Lightning Claymore. Use **Great Combustion** and your plain **+15** weapon, and hold the **Black Knight Shield**.
+::::
+
+::::note{#knight-of-astora-note-ng1-gargoyles for=39-ng1-bells-gargoyles}
+**Great Fireball** and Great Combustion. Fire is their weak side.
+::::
+
+::::note{#knight-of-astora-note-ng1-quelaag for=41-ng1-swamp-quelaag}
+No fire. **Lightning Claymore** and Lightning Spear.
+::::
+
+::::note{#knight-of-astora-note-ng1-pair for=42-ng1-anor-londo-pair}
+**Lightning Claymore** on the big one. Then change to fire, or put **Darkmoon Blade** on your plain weapon: the giant resists lightning and is weak to magic.
+::::
+
+::::note{#knight-of-astora-note-ng1-gwyndolin for=42-ng1-anor-londo-gwyndolin}
+**Great Combustion**. No lightning.
+::::
+
+::::note{#knight-of-astora-note-ng1-kings for=44-ng1-kings-seath-kings}
+**Lightning Claymore** in both hands. It takes no resin or blade miracle.
+::::
+
+::::note{#knight-of-astora-note-ng1-ceaseless for=45-ng1-izalith-ceaseless}
+Lightning only. No fire.
+::::
+
+::::note{#knight-of-astora-note-ng1-firesage for=45-ng1-izalith-firesage}
+**Lightning Claymore** and Lightning Spear.
+::::
+
+::::note{#knight-of-astora-note-ng1-gwyn for=47-gwyn-2-boss}
+Great Combustion, your plain **+15** weapon and the **Black Knight Shield**. No lightning.
 ::::
 
 :::step{#knight-of-astora-valley kind=collect priority=recommended est=20m after=02-firelink-estus before=03-undead-burg grants="Astora's Straight Sword and the Dragon Crest Shield, hours early" ifSkipped="You fight with your axe until the Drake Sword, and fetch the sword in the shared route"}

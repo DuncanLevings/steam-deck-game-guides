@@ -51,7 +51,7 @@ gear:
     tiers:
       - { stage: early, item: "**Faraam** set (30 weight)", via: "step:03-forest-1-ballista", fallback: "The Brigand clothes you start in" }
       - { stage: mid, item: "**Drangleic** mail, gauntlets and leggings (28.3) with the fists. Lighter pieces when you wield the axe", via: "step:09-pursuer-armour", fallback: "Faraam set" }
-      - { stage: late, item: "The Drangleic pieces, with the axe on your back as well", via: "step:09-pursuer-armour", fallback: "The heaviest pieces that keep you under 70% load" }
+      - { stage: late, item: "The Drangleic pieces, with the axe on your back as well", via: "You have them since the Forest", fallback: "The heaviest pieces that keep you under 70% load" }
   - slot: Rings
     tiers:
       - { stage: early, item: "[First Dragon Ring](db:rings/ring-first-dragon-ring), [Life Ring](db:rings/ring-life-ring), [Ring of Giants](db:rings/ring-ring-of-giants), [Ring of Blades](db:rings/ring-ring-of-blades)", via: "step:05-forest-2-dragon-ring", fallback: "[Ring of Binding](db:rings/ring-ring-of-binding)" }
@@ -102,63 +102,63 @@ gear:
 - **Watch out for:** pride. If a boss has beaten you three times with fists, take the axe.
 ::::
 
-::::bracket{#fist-fighter-b-12-17 stage=early levels="12–17"}
+::::bracket{#fist-fighter-b-12-17 stage=early levels="12–17" after=04-mansion}
 - **Attributes:** Vigor **11**, Endurance **7**. Your weapons ask for nothing you don't have.
 - **Gear check:** both gloves on, Faraam set, load under 33.
 ::::
 
-::::bracket{#fist-fighter-b-18-26 stage=early levels="18–26"}
+::::bracket{#fist-fighter-b-18-26 stage=early levels="18–26" after=06-heide}
 - **Attributes:** Strength **16**, enough for the axe in both hands. Intelligence **8**, which every character needs at the Wharf. Vigor **15**, Endurance **8**.
 - **Gear check:** Crimson Caestus +3, [First Dragon Ring](db:rings/ring-first-dragon-ring), [Life Ring](db:rings/ring-life-ring).
 ::::
 
-::::bracket{#fist-fighter-b-27-40 stage=early levels="27–40"}
+::::bracket{#fist-fighter-b-27-40 stage=early levels="27–40" after=09-pursuer}
 - **Attributes:** Vigor **20**, Strength **20**, Endurance **11**, Vitality **8**.
 - **Gear check:** Crimson Caestus +4, [Ring of Blades](db:rings/ring-ring-of-blades). With 8 Vitality, stay under 35 weight: that fits the Drangleic mail, gauntlets and leggings with the gloves.
 ::::
 
-::::bracket{#fist-fighter-b-41-55 stage=mid levels="41–55"}
+::::bracket{#fist-fighter-b-41-55 stage=mid levels="41–55" after=13-sinners-rise}
 - **Attributes:** Strength **28**, Endurance **14**, Vitality **12**.
 - **Gear check:** Crimson Caestus **+6**, Golden Greataxe **+3**. Under 39 weight.
 ::::
 
-::::bracket{#fist-fighter-b-56-70 stage=mid levels="56–70"}
+::::bracket{#fist-fighter-b-56-70 stage=mid levels="56–70" after=19-earthen-peak-1}
 - **Attributes:** Strength **34**, Vigor **25**, Endurance **16**, Vitality **14**.
 - **Gear check:** every Large Titanite Shard now goes into the axe. Two gloves, the axe and light armour, under 41 weight.
 ::::
 
-::::bracket{#fist-fighter-b-71-87 stage=mid levels="71–87"}
+::::bracket{#fist-fighter-b-71-87 stage=mid levels="71–87" after=29-tseldora-2}
 - **Attributes:** Strength **40**, Vigor **30**, Endurance **18**, Vitality **18**.
 - **Gear check:** Golden Greataxe **+8**, then **+10** after the Shaded Ruins. [Life Ring+1](db:rings/ring-life-ring-plus-1), [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1), [Chloranthy Ring](db:rings/ring-chloranthy-ring).
 ::::
 
-::::bracket{#fist-fighter-b-88-107 stage=late levels="88–107"}
+::::bracket{#fist-fighter-b-88-107 stage=late levels="88–107" after=39-crypt-2}
 - **Attributes:** Vigor **40**, Endurance **20**, Vitality **22**, Dexterity **15**.
 - **Gear check:** the Drangleic mail, gauntlets and leggings fit with the axe now, under 50 weight. Crimson Caestus +9 from the chunks in Tseldora.
 ::::
 
-::::bracket{#fist-fighter-b-108-121 stage=late levels="108–121"}
+::::bracket{#fist-fighter-b-108-121 stage=late levels="108–121" after=49-shulva-sanctum}
 - **Attributes:** Vitality **26**, Adaptability **15**.
 - **Borrowed stats:** you need level **67** for it. While your points are away, the Crimson Caestus still works, because you keep your 15 Strength and 11 Dexterity. At level 121, change back to exactly this: Vigor **40**, Endurance **20**, Vitality **26**, Attunement 5, Strength **40**, Dexterity **15**, Adaptability **15**, Intelligence 8, Faith 5. For each level you're below that, take one point off Adaptability first, then off Vitality.
 - **Gear check:** [Third Dragon Ring](db:rings/ring-third-dragon-ring), both weapons at +10.
 ::::
 
-::::bracket{#fist-fighter-b-122-145 stage=late levels="122–145"}
+::::bracket{#fist-fighter-b-122-145 stage=late levels="122–145" after=59-eleum-souls}
 - **Attributes:** Vigor **50**, Strength **50**, Adaptability **19**.
 - **Gear check:** [Chloranthy Ring+2](db:rings/ring-chloranthy-ring-plus-2) from the first DLC, [Life Ring+3](db:rings/ring-life-ring-plus-3) from the second.
 ::::
 
-::::bracket{#fist-fighter-b-146-157 stage=late levels="146–157"}
+::::bracket{#fist-fighter-b-146-157 stage=late levels="146–157" after=66-throne}
 - **Attributes:** Dexterity **20**, Vitality **29**, Adaptability **23** for quicker drinking.
 - **Gear check:** the same weapons and rings. The full Drangleic set fits under 57 weight.
 ::::
 
-::::bracket{#fist-fighter-b-158-172 stage=late levels="158–172"}
+::::bracket{#fist-fighter-b-158-172 stage=late levels="158–172" after=74-r2-woods}
 - **Attributes:** Endurance **28**, Vitality **36**.
 - **Gear check:** the heaviest armour that keeps you under 62 weight.
 ::::
 
-::::bracket{#fist-fighter-b-173-205 stage=late levels="173–205"}
+::::bracket{#fist-fighter-b-173-205 stage=late levels="173–205" after=83-r2-throne}
 - **Attributes:** Dexterity **30**, Endurance **35**, Adaptability **32**, Vitality **40**, Vigor **53**. All small gains, in any order.
 - **Gear check:** [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2) when the castle gives it to you.
 ::::
@@ -171,7 +171,7 @@ gear:
 
 ::::loot{#fist-fighter-loot-2 from=04-mansion to=09-pursuer}
 - **Look for:** two Large Titanite Shards in the Forest, for the gloves.
-- **Equip if found:** **Crimson Caestus**, [First Dragon Ring](db:rings/ring-first-dragon-ring), [Life Ring](db:rings/ring-life-ring), [Ring of Giants](db:rings/ring-ring-of-giants), [Ring of Blades](db:rings/ring-ring-of-blades).
+- **Equip if found:** [Crimson Caestus](step:04-mansion-cellar), [First Dragon Ring](step:05-forest-2-dragon-ring), [Life Ring](step:06-heide-life-ring), [Ring of Giants](step:07-wharf-gavlan), [Ring of Blades](step:09-pursuer-boss).
 - **Swap when:** you have the Drangleic pieces. They're a little lighter than the Faraam set, so try which shows the higher defence.
 - **Keep:** all seven weapons from the chest, above all the **Golden Greataxe**.
 ::::
@@ -185,7 +185,7 @@ gear:
 
 ::::loot{#fist-fighter-loot-4 from=15-copse-1 to=20-earthen-peak-2}
 - **Look for:** six Large Titanite Shards and three Titanite Chunks, all for the axe. The Copse, Harvest Valley and the windmill's entrance have them.
-- **Equip if found:** [Stone Ring](db:rings/ring-stone-ring). Light punches then stagger more easily. It takes the place of the Ring of Giants.
+- **Equip if found:** [Stone Ring](step:16-purgatory-ring). Light punches then stagger more easily. It takes the place of the Ring of Giants.
 - **Swap when:** nothing. The free Mace in the Copse does the same job as your fists.
 ::::
 
@@ -197,19 +197,19 @@ gear:
 
 ::::loot{#fist-fighter-loot-6 from=26-rosabeth to=34-exiles}
 - **Look for:** Titanite Chunks. One in the Doors of Pharros and five in Tseldora bring the Crimson Caestus to **+9**.
-- **Equip if found:** [Second Dragon Ring](db:rings/ring-second-dragon-ring), from Saulden once the town is full.
+- **Equip if found:** [Second Dragon Ring](step:34-exiles-ring), from Saulden once the town is full.
 - **Swap when:** your Vitality reaches 22. Then the Drangleic pieces and the axe fit together.
 ::::
 
 ::::loot{#fist-fighter-loot-7 from=35-castle-1 to=47-borrowed-stats}
 - **Look for:** the **Titanite Slab** in the [castle](step:35-castle-1-golem). It finishes the Crimson Caestus.
-- **Equip if found:** [Life Ring+2](db:rings/ring-life-ring-plus-2), [Third Dragon Ring](step:45-memories-helm).
+- **Equip if found:** [Life Ring+2](step:37-amana-ogre-ring), [Third Dragon Ring](step:45-memories-helm).
 - **Swap when:** you get the Third Dragon Ring. It replaces the Second.
 ::::
 
 ::::loot{#fist-fighter-loot-8 from=48-shulva-1 to=67-before-ng}
 - **Look for:** nothing you must have.
-- **Equip if found:** [Chloranthy Ring+2](step:48-shulva-1-ghosts), [Life Ring+3](step:53-brume-idols-life). The **Caestus+5** in a chest in the Tower in Ash replaces your left glove.
+- **Equip if found:** [Chloranthy Ring+2](step:48-shulva-1-ghosts), [Life Ring+3](step:53-brume-idols-life). [Caestus+5](step:52-brume-1-upper) in the Tower in Ash, which replaces your left glove.
 - **Swap when:** you own that Caestus. The **Bone Fist** in Eleum Loyce has the same style of moves, but needs 30 Dexterity and is weaker than your Crimson Caestus. Keep it for the look.
 ::::
 
@@ -217,6 +217,308 @@ gear:
 - **Look for:** the +2 rings the route collects anyway.
 - **Equip if found:** [Ring of Blades+2](step:77-r2-castle-pursuers). A second **Crimson Caestus** lies in the mansion again. Two of them make the real pair.
 - **Swap when:** you have the second one. Raise it with your spare stones and put it in your left hand.
+::::
+
+::::note{#fist-fighter-note-class for=01-betwixt-character}
+Choose the class **Warrior** and the gift **Estus Flask Shard**.
+::::
+
+::::note{#fist-fighter-note-chest for=04-mansion-cellar}
+Two of the seven are yours: the **Crimson Caestus** now, and the **Golden Greataxe** from the Lost Bastille on.
+::::
+
+::::note{#fist-fighter-note-last-giant for=05-forest-2-boss}
+Your fists work, but it's slow: about 13 rounds on paper. Too long? Take the helm off and use the **Battle Axe**.
+::::
+
+::::note{#fist-fighter-note-dragonrider for=06-heide-boss}
+Blunt hits do a fifth more, so your fists are the right weapon.
+::::
+
+::::note{#fist-fighter-note-sentry for=07-wharf-boss}
+Fists or **Battle Axe**, both need about 13 or 14 rounds. For the axe, take armour off until you're under 70%.
+::::
+
+::::note{#fist-fighter-note-shards for=08-town-1-upgrade}
+The **Large Titanite Shards** go into the **Crimson Caestus**. The first six bring it to +6. Nothing for the left glove above +3.
+::::
+
+::::note{#fist-fighter-note-pursuer for=09-pursuer-boss}
+Fists. He takes a fifth more from blunt hits.
+::::
+
+::::note{#fist-fighter-note-plus-6 for=10-bastille-1-mcduff}
+Bring the **Crimson Caestus** to **+6**. Keep the five ordinary **Titanite Shards** for the **Golden Greataxe**: it needs six soon.
+::::
+
+::::note{#fist-fighter-note-sentinels for=11-bastille-2-sentinels}
+Fists at +6. All three take a third more from them, so you don't need the hammer.
+::::
+
+::::note{#fist-fighter-note-gargoyles for=12-belfry-luna-gargoyles}
+Fists again: a third more damage, about three rounds each.
+::::
+
+::::note{#fist-fighter-note-sinner for=13-sinners-rise-boss}
+Use the **Golden Greataxe** in both hands. At +3 it needs about a third fewer rounds than your fists.
+
+:::plan
+**One** swing after her whole chain, then roll. The axe starts slowly, so never swing during it.
+:::
+::::
+
+::::note{#fist-fighter-note-dragonslayer for=14-cathedral-dragonslayer}
+The **Golden Greataxe**. Your fists would need half as many rounds again.
+::::
+
+::::note{#fist-fighter-note-mace for=15-copse-1-caves}
+Your fists are blunt, so they're good here. You don't need the **Mace**.
+::::
+
+::::note{#fist-fighter-note-chunk-1 for=15-copse-1-shard}
+The **Titanite Chunk** and the **Large Titanite Shard** are for the **Golden Greataxe**.
+::::
+
+::::note{#fist-fighter-note-chariot for=16-purgatory-chariot}
+The **Golden Greataxe**. Blunt hits do less here.
+::::
+
+::::note{#fist-fighter-note-lords for=17-skeleton-lords-boss}
+Fists for the lords, two or three rounds each. Change to the axe for the crowd each one leaves.
+::::
+
+::::note{#fist-fighter-note-chunks-2 for=18-harvest-valley-giants}
+Both **Titanite Chunks** are for the axe: with the one from the Copse they make +7 and +8.
+::::
+
+::::note{#fist-fighter-note-poison-stone for=18-harvest-valley-overseer}
+All **Large Titanite Shards** go into the axe now. Keep the **Poison Stone** for a weapon you never use.
+::::
+
+::::note{#fist-fighter-note-covetous for=19-earthen-peak-1-covetous}
+**Never with fists.** They do almost a third less here. The axe does a tenth more.
+::::
+
+::::note{#fist-fighter-note-mytha for=20-earthen-peak-2-mytha}
+The **Golden Greataxe**. She takes more from fists than most, but the axe at +3 still beats them.
+::::
+
+::::note{#fist-fighter-note-smelter for=21-iron-keep-1-smelter}
+The axe at **+8**. Its armour is too thick for your fists.
+::::
+
+::::note{#fist-fighter-note-arena for=21-iron-keep-1-pursuer}
+Fists get their bonus here too, but the axe at +8 now does nearly twice as much.
+::::
+
+::::note{#fist-fighter-note-chunks-3 for=21-iron-keep-1-gold-ring}
+Both **Titanite Chunks** are for the axe. With one more from the next region they make **+9**.
+::::
+
+::::note{#fist-fighter-note-iron-king for=22-iron-keep-2-king}
+The axe. Fists at +6 would need twice as many rounds.
+
+:::plan
+When a fist lies on the floor, one swing at the hand is enough. Then move.
+:::
+::::
+
+::::note{#fist-fighter-note-boltstone for=25-shaded-ruins-house}
+The **Titanite Chunk** is the last one for the axe's **+9**. Keep the **Boltstone** for a weapon you never use. The axe and the gloves stay plain.
+::::
+
+::::note{#fist-fighter-note-najka for=25-shaded-ruins-najka}
+The axe at **+8**. No bonus for your fists here.
+::::
+
+::::note{#fist-fighter-note-gloves-chunk for=27-pharros-ordeal}
+From here on, every **Titanite Chunk** goes into the **Crimson Caestus**. The axe needs no more.
+::::
+
+::::note{#fist-fighter-note-rat-authority for=27-pharros-boss}
+:::plan
+Fists for the four small rats: you hit sooner. Then the axe for the giant.
+:::
+::::
+
+::::note{#fist-fighter-note-congregation for=28-tseldora-1-congregation}
+The axe. Your fists hit one enemy at a time, and this is a crowd.
+::::
+
+::::note{#fist-fighter-note-gloves-plus-9 for=29-tseldora-2-crystals}
+These three **Titanite Chunks** bring the **Crimson Caestus** close to **+9**. It takes six in all from +6.
+::::
+
+::::note{#fist-fighter-note-freja for=29-tseldora-2-freja}
+Blunt hits get a bonus on her heads, but the axe at +10 still does far more than your fists. Use the axe.
+::::
+
+::::note{#fist-fighter-note-vanguard for=30-grave-of-saints-vanguard}
+The axe, for its wide swing. Your fists hit one rat at a time.
+::::
+
+::::note{#fist-fighter-note-rotten for=33-black-gulch-rotten}
+**Never with fists.** Blunt hits do little. The axe does a tenth more.
+::::
+
+::::note{#fist-fighter-note-riders for=35-castle-1-riders}
+A place for your fists if you like: they do a fifth more here. The axe is still quicker.
+
+:::plan
+You have nothing to shoot the archer with. Wear the walker down to half, and the archer jumps down to you.
+:::
+::::
+
+::::note{#fist-fighter-note-slab for=35-castle-1-golem}
+The **Titanite Slab** finishes the **Crimson Caestus**: +10. The axe still at +9? Then the axe gets it.
+::::
+
+::::note{#fist-fighter-note-mirror for=36-castle-2-mirror}
+The best place for a proud fist fight: they do a fifth more. The axe is still quicker, about 11 rounds against 17.
+::::
+
+::::note{#fist-fighter-note-demon for=37-amana-song}
+The axe. Your fists would need almost twice as many rounds.
+::::
+
+::::note{#fist-fighter-note-velstadt for=39-crypt-2-velstadt}
+The axe, though he takes more from blunt hits. His armour is too thick for your gloves: 12 rounds against 20.
+::::
+
+::::note{#fist-fighter-note-dragon for=42-aldias-keep-2-boss}
+The axe, about 11 rounds. Fists would take twice as long.
+::::
+
+::::note{#fist-fighter-note-throne-guards for=44-throne-guards-boss}
+The axe. You need both to be low at the same time, and your fists are too slow for that.
+::::
+
+::::note{#fist-fighter-note-giant-lord for=45-memories-boss}
+The axe. A plain cut is right for him, and a quick win keeps your partner alive.
+::::
+
+::::note{#fist-fighter-note-darklurker for=46-dark-chasm-boss}
+The axe, plain as it is. It halves the number of rounds.
+::::
+
+::::note{#fist-fighter-note-borrow for=47-borrowed-stats-first}
+Your 15 Strength and 11 Dexterity stay, so the **Crimson Caestus** still works. One more point, **16 Strength**, and you can hold the axe in both hands too.
+::::
+
+::::note{#fist-fighter-note-change-back for=47-borrowed-stats-second}
+At level **121**: Vigor **40**, Endurance **20**, Vitality **26**, Attunement 5, Strength **40**, Dexterity **15**, Adaptability **15**, Intelligence 8, Faith 5. For each level below that, take one point off Adaptability first, then off Vitality.
+::::
+
+::::note{#fist-fighter-note-elana for=50-shulva-2-elana}
+The axe. It also clears her skeletons better than your fists.
+::::
+
+::::note{#fist-fighter-note-sinh for=50-shulva-2-sinh}
+You have the two weapons it takes. Start with the axe and change to the **Crimson Caestus** when the axe is nearly worn out.
+::::
+
+::::note{#fist-fighter-note-explorers for=51-shulva-3-boss}
+The axe. The heavy one takes less than half as much from your fists.
+::::
+
+::::note{#fist-fighter-note-fume for=54-brume-2-fume}
+The axe: 12 rounds on paper, against 25 with fists.
+
+:::plan
+One swing at a time. Start it after the greatsword has passed, not before.
+:::
+::::
+
+::::note{#fist-fighter-note-blue-demon for=55-iron-passage-demon}
+The axe. This one's armour is even thicker than the first one's, so fists need twice as many rounds.
+::::
+
+::::note{#fist-fighter-note-alonne for=56-old-memory-alonne}
+The axe.
+
+:::plan
+Start your swing just after you roll through his slide. One swing, then out.
+:::
+::::
+
+::::note{#fist-fighter-note-aava for=57-eleum-1-aava}
+The axe: four pairs of swings on paper. Blunt hits do a little less here.
+::::
+
+::::note{#fist-fighter-note-ivory-king for=60-eleum-3-king}
+The axe, in both halves: its swing covers the knights, and plain damage is right for the king.
+::::
+
+::::note{#fist-fighter-note-two-beasts for=61-frigid-boss}
+The axe. Fists do 7% less, and two enemies at once are their weak spot.
+::::
+
+::::note{#fist-fighter-note-ancient-dragon for=63-dragon-and-king-dragon}
+The axe, about 20 pairs of swings. With fists it would be 40.
+::::
+
+::::note{#fist-fighter-note-vendrick for=63-dragon-and-king-vendrick}
+The axe, one swing at a time. It starts slowly, so begin right after his chop.
+::::
+
+::::note{#fist-fighter-note-nashandra for=66-throne-nashandra}
+She is weak to blunt hits, but the axe is still quicker: 10 rounds against 18. You also need it for what follows.
+::::
+
+::::note{#fist-fighter-note-aldia for=66-throne-aldia}
+**Never with fists.** It's their worst fight of all: about 29 rounds, against 10 with the axe.
+::::
+
+::::note{#fist-fighter-note-fume-again for=67-before-ng-fume}
+The axe again. He has more health, so allow about 14 rounds.
+::::
+
+::::note{#fist-fighter-note-r2-pursuer for=68-r2-start-pursuer}
+Your fists at +10 are good enough again. He takes a fifth more from them.
+::::
+
+::::note{#fist-fighter-note-r2-gargoyles for=69-r2-wharf-gargoyles}
+A good fist fight: a third more damage.
+::::
+
+::::note{#fist-fighter-note-r2-chariot for=71-r2-copse-chariot}
+The axe. Blunt hits do less here.
+::::
+
+::::note{#fist-fighter-note-r2-lords for=71-r2-copse-lords}
+Fists for the lords, the axe for the crowds.
+::::
+
+::::note{#fist-fighter-note-r2-covetous for=72-r2-peak-covetous}
+The axe. **Never with fists.**
+::::
+
+::::note{#fist-fighter-note-r2-freja for=74-r2-woods-freja}
+The axe, at the heads.
+::::
+
+::::note{#fist-fighter-note-r2-rotten for=76-r2-gutter-rotten}
+The axe. **Never with fists.**
+::::
+
+::::note{#fist-fighter-note-r2-riders for=77-r2-castle-riders}
+Fists do a fifth more here, if you'd like a proud fight. The axe is quicker.
+::::
+
+::::note{#fist-fighter-note-r2-velstadt for=78-r2-crypt-velstadt}
+The axe. His armour is too thick for your gloves.
+::::
+
+::::note{#fist-fighter-note-r2-second-glove for=81-r2-tower-key}
+Open the metal chest in the cellar too. It holds a second **Crimson Caestus** for your left hand.
+::::
+
+::::note{#fist-fighter-note-r2-aldia for=83-r2-throne-aldia}
+The axe. **Never with fists.**
+::::
+
+::::note{#fist-fighter-note-r3-velstadt for=87-r3-king-velstadt}
+The axe, as before.
 ::::
 
 :::step{#fist-fighter-second-fist kind=prep priority=recommended est=2m after=03-forest-1-melentia before=03-forest-1-shard at="Melentia, Cardinal Tower bonfire" grants="The left glove of your pair" ifSkipped="You use the Crimson Caestus alone. She sells the glove later too"}

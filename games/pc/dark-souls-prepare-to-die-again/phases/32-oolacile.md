@@ -124,7 +124,7 @@ Done when: the pool is quiet.
 1. Go on to the stone circle and light the **bonfire**.
 2. A **Humanity** lies among the graves here.
 3. Talk to **Elizabeth**, a mushroom as tall as you, and say **Yes**. Never attack her.
-4. She sells the same sorceries as Dusk, and Repair Powder for 300. Missed one? Buy it here.
+4. She sells the same sorceries as Dusk, and Repair Powder for 300. Missed one? Buy it here. She also has 6 **Gold Pine Resins** at 1,000 each.
 
 Done when: you have spoken to **Elizabeth**.
 :::

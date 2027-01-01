@@ -15,7 +15,7 @@ Two upgrade paths are left, Runic and Blessed, and seven boss weapons. The shopp
 Any fitting weapon you no longer want can replace a bought one. Weapons that are already +10 save you the most.
 
 1. Buy from **Andre**: a **Halberd**, a **Pike**, a **Caestus**, a **Kite Shield** and three **Longswords**. Together about 7,000 souls.
-2. You also need a **katana**. Use any you own. If you have none, an **Iaito** lies across the lava in Fiery Cascades, a long way from the rotting dragon.
+2. You also need a **katana**. Use one you no longer want, because the forge keeps it. If you have none to spare, an **Iaito** lies across the lava in Fiery Cascades, a long way from the rotting dragon.
 3. Buy a **Sorcerer's Catalyst** from **Rickert** in New Londo for 500. It needs no upgrade.
 
 Done when: you have a katana, a halberd, a pike, a caestus, a shield, 3 swords and a catalyst.

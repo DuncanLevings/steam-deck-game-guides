@@ -30,7 +30,7 @@ gear:
   - slot: Spell tools
     tiers:
       - { stage: early, item: "Pyromancy Flame, raised as fast as you can pay", via: "You start with it as a Pyromancer", fallback: "There is no other tool for fire" }
-      - { stage: mid, item: "Pyromancy Flame +10, and a Talisman for lightning", via: "step:02-firelink-loot", fallback: "The flame alone" }
+      - { stage: mid, item: "Talisman, for lightning later. Your Pyromancy Flame, at +10 by then, stays the main tool", via: "step:02-firelink-loot", fallback: "The flame alone" }
       - { stage: late, item: "Pyromancy Flame +15, another 96,000 souls", via: "A pyromancy teacher, such as Laurentius", fallback: "Flame +10" }
   - slot: Fire weapon
     tiers:
@@ -52,7 +52,7 @@ gear:
       - { stage: late, item: "Gold-Hemmed set: light, and the best fire defence here", via: "step:27-demon-ruins-ceaseless", fallback: "Keep your armour" }
   - slot: Rings
     tiers:
-      - { stage: early, item: "[Wolf Ring](db:rings/ring-146) and [Havel's Ring](db:rings/ring-100)", via: "step:05-darkroot-garden-wolf", fallback: "[Blue Tearstone Ring](db:rings/ring-147)" }
+      - { stage: early, item: "[Wolf Ring](db:rings/ring-146), then [Havel's Ring](db:rings/ring-100) as well", via: "step:05-darkroot-garden-wolf", fallback: "[Blue Tearstone Ring](db:rings/ring-147)" }
       - { stage: mid, item: "[Ring of Favor and Protection](db:rings/ring-143), never taken off, and the Wolf Ring", via: "step:16-ornstein-smough-lautrec", fallback: "Keep your two rings" }
       - { stage: late, item: "[Darkmoon Seance Ring](db:rings/ring-149) in the second place, for a slot more", via: "step:19-catacombs-ring", fallback: "Wolf Ring" }
 ---
@@ -84,27 +84,27 @@ gear:
 - **Watch out for:** the DLC's great bosses resist every element. Black Flame does best there, because part of it is plain physical damage. Until you own it, swing the Lightning Estoc in both hands.
 ::::
 
-::::bracket{#heir-of-izalith-b-01-20 stage=early levels="1–20"}
+::::bracket{#heir-of-izalith-b-01-20 stage=early levels="1–20" after=04-undead-parish}
 - **Attributes:** Dexterity **13**, for the bow, the Estoc and later the Furysword. Then Attunement 14 for a third slot, Vitality 16, Endurance 18. Your Strength of 12 is enough for good.
 - **Gear check:** the Estoc at +3 or better, a 100% shield, and Fireball on the flame.
 ::::
 
-::::bracket{#heir-of-izalith-b-21-45 stage=early levels="21–45"}
+::::bracket{#heir-of-izalith-b-21-45 stage=early levels="21–45" after=11-forest-hunt}
 - **Attributes:** Attunement 16 before the second bell, for 4 slots. Then Vitality 28, Endurance 26, Attunement 19.
 - **Gear check:** Pyromancy Flame at +5 or better, Estoc at +5 or better, and Great Chaos Fireball set.
 ::::
 
-::::bracket{#heir-of-izalith-b-46-70 stage=mid levels="46–70"}
+::::bracket{#heir-of-izalith-b-46-70 stage=mid levels="46–70" after=23-souvenirs-1}
 - **Attributes:** Faith **25** first. It costs 17 levels, the shared route needs it anyway, and it gives you lightning. Then Vitality 33, Endurance 29.
 - **Gear check:** flame +10, Furysword made, and a Lightning Estoc beside it.
 ::::
 
-::::bracket{#heir-of-izalith-b-71-90 stage=late levels="71–90"}
+::::bracket{#heir-of-izalith-b-71-90 stage=late levels="71–90" after=33-kalameet}
 - **Attributes:** Vitality 40, Attunement 23 for a sixth slot, Endurance 34, Dexterity 17.
 - **Gear check:** all of Quelana's spells, the Furysword at +3 or better, and Black Flame by the end of the DLC.
 ::::
 
-::::bracket{#heir-of-izalith-b-91-120 stage=late levels="91 and up"}
+::::bracket{#heir-of-izalith-b-91-120 stage=late levels="91 and up" after=47-gwyn-2}
 - **Attributes:** Endurance 40, Dexterity 28. Then more Dexterity. It makes you cast faster, up to 45, and helps the sword a little. You only get to 45 past level 120.
 - **Gear check:** flame +15, Furysword +5, Lightning Estoc +5.
 ::::
@@ -149,6 +149,190 @@ gear:
 - **Look for:** nothing new. Enemies resist the same things as before and only have more health.
 - **Equip if found:** nothing. Boss weapons go into your bag for the achievement.
 - **Swap when:** you'd like a change. Keep the red slab of the second playthrough for the Fire weapon.
+::::
+
+::::note{#heir-of-izalith-note-taurus for=03-undead-burg-taurus}
+Throw every **Fireball** first. The resin goes on the Estoc, or your Hand Axe, for the rest.
+::::
+
+::::note{#heir-of-izalith-note-shards for=04-undead-parish-andre}
+Your shards go into the **Estoc**. Aim for +3.
+::::
+
+::::note{#heir-of-izalith-note-gargoyles for=04-undead-parish-gargoyles}
+Fire is their weak side: spend all your **Fireballs** and keep the Gold Pine Resin.
+::::
+
+::::note{#heir-of-izalith-note-butterfly for=05-darkroot-garden-butterfly}
+Fire is its weak side. You don't need help or firebombs, only **Fireball**.
+
+:::plan
+Fireballs hit it in the air as well. Keep a few for when it lands.
+:::
+::::
+
+::::note{#heir-of-izalith-note-resin for=07-depths-domhnall}
+Keep at least **two** of these for the next boss after this one. Fire can't hurt it at all.
+::::
+
+::::note{#heir-of-izalith-note-demon-titanite for=08-asylum-return-snuggly}
+Leave a **Prism Stone** and a **Dung Pie** too. Each gives a **Demon Titanite** for your later sword. The female merchant sells both.
+::::
+
+::::note{#heir-of-izalith-note-quelaag for=10-quelaag-boss}
+Leave the flame alone. Use the **Estoc** with **Gold Pine Resin**, and a second one when the first runs out.
+::::
+
+::::note{#heir-of-izalith-note-chaos-fireball for=10-quelaag-covenant}
+Set [Great Chaos Fireball](db:spells/spell-4500) at the bonfire here. It takes **2** slots, so have 16 Attunement.
+::::
+
+::::note{#heir-of-izalith-note-sif for=11-forest-hunt-sif}
+Your best fight of this stretch: fire is the weak side. **Great Chaos Fireball**, then Combustion.
+::::
+
+::::note{#heir-of-izalith-note-golem for=12-sens-fortress-golem}
+Fire isn't the best choice here. Use the **Estoc** with **Gold Pine Resin** if you have one left.
+::::
+
+::::note{#heir-of-izalith-note-save-demon-titanite for=13-anor-londo-1-rafters}
+Keep every **Demon Titanite** in this city. It goes into the Furysword you make soon.
+::::
+
+::::note{#heir-of-izalith-note-smith for=14-anor-londo-2-smith}
+Your main weapon is the **Estoc**. It must be +10 before he can turn it to Lightning.
+::::
+
+::::note{#heir-of-izalith-note-priscilla for=15-painted-world-priscilla}
+Fire and lightning both hurt her. Cut the tail with the **Furysword**.
+::::
+
+::::note{#heir-of-izalith-note-pair for=16-ornstein-smough-boss}
+Leave the Lightning Estoc in the bag. Use the **Furysword** and all your fire: lightning does next to nothing to the thin one, and little to the big one once he's alone.
+::::
+
+::::note{#heir-of-izalith-note-flame for=16-ornstein-smough-shopping}
+Don't stop at +5. **+10** is your goal before Ash Lake, and it comes before levels.
+::::
+
+::::note{#heir-of-izalith-note-kings for=18-four-kings-boss}
+Use the **Lightning Estoc** in both hands, and Combustion when he's close. Your Ring of Favor and Protection stays on; the Covenant ring takes the other place.
+::::
+
+::::note{#heir-of-izalith-note-chunks for=19-catacombs-divine}
+Keep plain **Titanite Chunks** for the Lightning Estoc. The Giant Blacksmith puts them in, not Andre.
+::::
+
+::::note{#heir-of-izalith-note-nito for=21-nito-boss}
+Fire is his weak side. Hold the divine weapon for the skeletons and burn him.
+::::
+
+::::note{#heir-of-izalith-note-seath for=25-seath-boss}
+Fire and lightning both work. Cut the tail first, then use **Great Chaos Fireball** and Combustion.
+::::
+
+::::note{#heir-of-izalith-note-gwyndolin for=26-souvenirs-2-gwyndolin}
+Fire only. He resists lightning, so carry the **Furysword**.
+::::
+
+::::note{#heir-of-izalith-note-quelana for=27-demon-ruins-quelana}
+Buy **Great Combustion** (5,000) and **Great Fireball** (20,000) first. Each takes over the slot of the small one.
+::::
+
+::::note{#heir-of-izalith-note-ceaseless for=27-demon-ruins-ceaseless}
+Your fire does nothing. Use **Lightning Spear** and the **Lightning Estoc**.
+::::
+
+::::note{#heir-of-izalith-note-firesage for=27-demon-ruins-firesage}
+Lightning is best: **Lightning Estoc** and Lightning Spear. Fire still works when your spears run out.
+::::
+
+::::note{#heir-of-izalith-note-centipede for=27-demon-ruins-centipede}
+Immune to fire. **Lightning Spear**, then the Lightning Estoc.
+::::
+
+::::note{#heir-of-izalith-note-humanity for=27-demon-ruins-solaire}
+Offer the **30 Humanity** first. Only then fill your own number for the Furysword.
+::::
+
+::::note{#heir-of-izalith-note-sunlight for=29-spell-shopping-sunlight}
+You joined before the fire ruins. Tick this off.
+::::
+
+::::note{#heir-of-izalith-note-guardian for=30-royal-wood-guardian}
+No lightning here. Fire does the most: Great Combustion and the **Furysword**.
+::::
+
+::::note{#heir-of-izalith-note-artorias for=30-royal-wood-artorias}
+He resists fire and lightning alike. Swing the **Lightning Estoc** in both hands and use Great Combustion when he stands still.
+::::
+
+::::note{#heir-of-izalith-note-black-flame for=32-manus-flame}
+Set [Black Flame](db:spells/spell-4530) before the boss below. Part of it is plain damage, so it gets past his defences.
+::::
+
+::::note{#heir-of-izalith-note-manus for=32-manus-boss}
+**Black Flame** is your best spell here. After that, fire.
+::::
+
+::::note{#heir-of-izalith-note-kalameet for=33-kalameet-boss}
+**Black Flame**. He resists fire and lightning, so leave the Furysword.
+::::
+
+::::note{#heir-of-izalith-note-stray for=34-kiln-knights-stray}
+**Lightning Estoc** and Lightning Spear.
+::::
+
+::::note{#heir-of-izalith-note-strongest for=35-smithing-1-strongest}
+Use a **Club**. Your Estoc counts for the Lightning weapon.
+::::
+
+::::note{#heir-of-izalith-note-lightning for=35-smithing-1-lightning}
+Your **Estoc** is already Lightning. It only needs the rest of the chunks and the slab.
+::::
+
+::::note{#heir-of-izalith-note-six-weapons for=37-boss-weapons-1-buy}
+Leave out the **Scimitar**. Your Furysword is already made, so you need six weapons.
+::::
+
+::::note{#heir-of-izalith-note-forge for=37-boss-weapons-1-forge}
+Skip the second line: you've already made the Furysword.
+::::
+
+::::note{#heir-of-izalith-note-gwyn for=38-gwyn-1-boss}
+Fire hurts him, lightning hardly. Set **Great Combustion** and **Black Flame**, hold the Furysword, and block with the **Dragon Crest Shield**.
+::::
+
+::::note{#heir-of-izalith-note-ng1-gargoyles for=39-ng1-bells-gargoyles}
+All fire: **Great Chaos Fireball** on the first, before the second lands.
+::::
+
+::::note{#heir-of-izalith-note-ng1-butterfly for=40-ng1-forest-butterfly}
+**Great Fireball** reaches it in the air.
+::::
+
+::::note{#heir-of-izalith-note-ng1-quelaag for=41-ng1-swamp-quelaag}
+No resin needed this time: **Lightning Spear** and the **Lightning Estoc**.
+::::
+
+::::note{#heir-of-izalith-note-ng1-pair for=42-ng1-anor-londo-pair}
+**Lightning Estoc** and Lightning Spear on the big one. Then change to fire: the giant resists lightning.
+::::
+
+::::note{#heir-of-izalith-note-ng1-kings for=44-ng1-kings-seath-kings}
+**Lightning Estoc** in both hands. It takes no resin.
+::::
+
+::::note{#heir-of-izalith-note-ng1-ceaseless for=45-ng1-izalith-ceaseless}
+Lightning only. No fire.
+::::
+
+::::note{#heir-of-izalith-note-ng1-firesage for=45-ng1-izalith-firesage}
+**Lightning Estoc** and Lightning Spear.
+::::
+
+::::note{#heir-of-izalith-note-ng1-gwyn for=47-gwyn-2-boss}
+Great Combustion, **Black Flame** and the Furysword. Leave lightning at the bonfire.
 ::::
 
 :::step{#heir-of-izalith-flame-5 kind=prep priority=recommended est=8m after=07-depths-upgrade before=08-asylum-return grants="Much stronger fire before Blighttown" ifSkipped="Your casts run dry sooner, and you fight more by hand"}

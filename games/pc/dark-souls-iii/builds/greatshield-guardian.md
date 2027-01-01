@@ -49,7 +49,7 @@ gear:
     tiers:
       - { stage: early, item: "Your **Long Sword**, plain, in the bag", via: "You start with it", fallback: "None" }
       - { stage: mid, item: "**Great Club**, Heavy, in the bag. For bosses you can't block", via: "step:12-woods-guards", fallback: "The Mace in both hands" }
-      - { stage: late, item: "**Great Club**, Heavy, +10", via: "step:12-woods-guards", fallback: "The Mace in both hands" }
+      - { stage: late, item: "**Great Club**, Heavy, +10", via: "step:47-peak-2-shop", fallback: "The Mace in both hands" }
   - slot: Shield
     tiers:
       - { stage: early, item: "**Knight Shield**, then the **Stone Parma** (17 Strength)", via: "step:18-farron-1-estus", fallback: "The Knight Shield. It stops all weapon damage too" }
@@ -125,59 +125,59 @@ gear:
 - **Watch out for:** blocking with your back to a wall. If the guard breaks there, you have no way out.
 ::::
 
-::::bracket{#greatshield-guardian-b-9-20 stage=early levels="9–20"}
+::::bracket{#greatshield-guardian-b-9-20 stage=early levels="9–20" after=04-high-wall-2}
 - **Attributes:** Vigor **17**, Strength **17**, Endurance **13**.
 - **Gear check:** Mace with fire at **+1**, Knight Shield, the whole Knight armour. Everything together under **38** weight.
 ::::
 
-::::bracket{#greatshield-guardian-b-21-32 stage=early levels="21–32"}
+::::bracket{#greatshield-guardian-b-21-32 stage=early levels="21–32" after=13-sage}
 - **Attributes:** Strength **24**, Vigor **19**, Endurance **16**.
 - **Gear check:** Mace **+3**, still on fire. [Chloranthy Ring](db:rings/ring-chloranthy-ring) on. Armour up to **26**, so the Knight set just fits.
 ::::
 
-::::bracket{#greatshield-guardian-b-33-43 stage=early levels="33–43"}
+::::bracket{#greatshield-guardian-b-33-43 stage=early levels="33–43" after=24-irithyll-gate}
 - **Attributes:** Strength **32**, Vigor **20**, Vitality **17**. Strength first: the lake's shield waits for it.
 - **Gear check:** Stone Parma from the swamp, Mace **Heavy** before the catacombs. With the parma armour up to **23**, so leave off the gloves. With the greatshield only **17**.
 ::::
 
-::::bracket{#greatshield-guardian-b-44-57 stage=mid levels="44–57"}
+::::bracket{#greatshield-guardian-b-44-57 stage=mid levels="44–57" after=33-yhorm}
 - **Attributes:** Vigor **24**, Endurance **20**, Strength **34**, Vitality **21**.
 - **Gear check:** Black Iron Greatshield **+3**, Mace **+7**. Armour up to **20**.
 ::::
 
-::::bracket{#greatshield-guardian-b-58-65 stage=mid levels="58–65"}
+::::bracket{#greatshield-guardian-b-58-65 stage=mid levels="58–65" after=39-garden}
 - **Attributes:** Strength **40**, Vigor **25**, Endurance **21**.
 - **Gear check:** Greatshield of Glory and [Ring of Favor](db:rings/ring-ring-of-favor). Armour only up to **16** for now. If that worries you, keep the Black Iron Greatshield and wear **20**.
 ::::
 
-::::bracket{#greatshield-guardian-b-66-87 stage=mid levels="66–87"}
+::::bracket{#greatshield-guardian-b-66-87 stage=mid levels="66–87" after=47-peak-2}
 - **Attributes:** Vitality **31**, Vigor **30**, Endurance **28**. Vitality first.
 - **Gear check:** [Prisoner's Chain](db:rings/ring-prisoners-chain) on, Mace **+10**. Havel's Greatshield at the end, with armour up to **19**.
 ::::
 
-::::bracket{#greatshield-guardian-b-88-107 stage=late levels="88–107"}
+::::bracket{#greatshield-guardian-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Vitality **39** first, then Vigor **36** and Endurance **34**.
 - **Gear check:** Havel's Greatshield **+5**. Until you own [Havel's Ring+3](db:rings/ring-havels-ring-plus-3), armour up to **25**. With it, **38**: the whole Dragonslayer set.
 ::::
 
-::::bracket{#greatshield-guardian-b-108-122 stage=late levels="108–122"}
+::::bracket{#greatshield-guardian-b-108-122 stage=late levels="108–122" after=80-r2-anor-londo}
 - **Attributes:** Vigor **40**, Endurance **38**, Vitality **44**, Strength **42**.
 - **Gear check:** any set up to **42** weight. The four rings of the last expansion.
 ::::
 
-::::bracket{#greatshield-guardian-b-123-137 stage=late levels="123–137"}
+::::bracket{#greatshield-guardian-b-123-137 stage=late levels="123–137" after=90-r2-kiln}
 - **Attributes:** Vigor **44**, Endurance **40**, Strength **50**, Vitality **45**. The Strength is for the Moaning Shield. If you don't want it, put those points into Vitality.
 - **Gear check:** armour up to **43** with Havel's Greatshield, or **49** with the Moaning Shield.
 ::::
 
-::::bracket{#greatshield-guardian-b-138-152 stage=late levels="138–152"}
+::::bracket{#greatshield-guardian-b-138-152 stage=late levels="138–152" after=100-r3-kiln}
 - **Attributes:** Vigor **50**, Strength **52**, Vitality **52**.
 - **Gear check:** armour up to **49** with Havel's Greatshield, or **56** with the Moaning Shield. Havel's whole set weighs 56.9, so one piece stays off.
 ::::
 
 ::::loot{#greatshield-guardian-loot-1 from=00-setup to=07-settlement-2}
 - **Look for:** **Titanite Shards**, all for the Mace.
-- **Equip if found:** the [Blue Tearstone Ring](db:rings/ring-blue-tearstone-ring). It helps when a block goes wrong.
+- **Equip if found:** the [Blue Tearstone Ring](step:04-high-wall-2-greirat). It helps when a block goes wrong.
 - **Swap when:** you [own the Mace](step:greatshield-guardian-mace). The Long Sword goes into the bag.
 - **Keep:** the **Heavy Gem** from the lizard [outside the tunnel](step:07-settlement-2-tunnel).
 ::::
@@ -191,15 +191,15 @@ gear:
 
 ::::loot{#greatshield-guardian-loot-3 from=18-farron-1 to=24-irithyll-gate}
 - **Look for:** a second **Heavy Gem**, from Hawkwood or the lizard [near the dead dragon](step:19-farron-2-dragon). It is for the Great Club.
-- **Equip if found:** [Stone Parma](step:18-farron-1-estus) in place of the Knight Shield, and the [Life Ring](db:rings/ring-life-ring).
+- **Equip if found:** [Stone Parma](step:18-farron-1-estus) in place of the Knight Shield, and the [Life Ring](step:18-farron-1-shop).
 - **Swap when:** you have 17 Strength for the parma. You do.
 - **Keep:** Twinkling Titanite. All of it is for a shield on a mountain, much later.
 ::::
 
 ::::loot{#greatshield-guardian-loot-4 from=25-lake-1 to=33-yhorm}
 - **Look for:** Large Titanite Shards and chunks for the Mace.
-- **Equip if found:** **Black Iron Greatshield** from [the swordsman by the lava](step:26-lake-2-swordsman).
-- **Swap when:** you have 32 Strength. The Greatshield of Glory from [the capital](step:32-capital-chests) waits for 40.
+- **Equip if found:** [Black Iron Greatshield](step:26-lake-2-swordsman) from the swordsman by the lava, and at 40 Strength the [Greatshield of Glory](step:32-capital-chests).
+- **Swap when:** you have 32 Strength. The Greatshield of Glory waits in your bag until 40.
 - **Knight Slayer's Ring:** it only helps against enemies who block. Leave it off.
 ::::
 
@@ -228,6 +228,362 @@ gear:
 - **Look for:** nothing new for this build.
 - **Equip if found:** the +2 stoneplate rings, for single bosses.
 - **Swap when:** nothing. Your shield and rings are the best you can have.
+::::
+
+::::note{#greatshield-guardian-note-smith for=02-firelink-smith}
+Keep the **Fire Gem** in your bag. It goes on a **Mace** you can buy after the High Wall.
+::::
+
+::::note{#greatshield-guardian-note-gate for=05-vordt-boss}
+Your **Mace** is the right weapon, but it burns and takes no resin. Keep the Gold Pine Resin.
+
+:::plan
+Block his weapon one or two blows at a time, never the ice breath. Frost fills your bar through the shield.
+:::
+::::
+
+::::note{#greatshield-guardian-note-heavy-gem for=07-settlement-2-tunnel}
+The lizard's **Heavy Gem** is for your Mace, a few parts from now. Don't use it for anything else.
+::::
+
+::::note{#greatshield-guardian-note-demon for=08-settlement-3-demon}
+Only half of your burning Mace counts here. Hold the shield and let your partner do the work.
+::::
+
+::::note{#greatshield-guardian-note-resin for=08-settlement-3-roof}
+Save the **4 Human Pine Resin**. Your Mace can take it later, and one boss is weak to dark.
+::::
+
+::::note{#greatshield-guardian-note-tree for=09-greatwood-boss}
+The burning Mace is ready as it is. No resin.
+
+:::plan
+Don't block the falling body or the white arm. Get out of the way.
+:::
+::::
+
+::::note{#greatshield-guardian-note-shards for=10-shrine-1-andre}
+All shards go into the **Mace**. It keeps its fire for now.
+::::
+
+::::note{#greatshield-guardian-note-great-club for=12-woods-guards}
+Keep the **Great Club**. It is your weapon for bosses that a shield can't stop. No titanite for it yet.
+::::
+
+::::note{#greatshield-guardian-note-sage for=13-sage-boss}
+About half of its magic goes through the Knight Shield. Don't hide behind it.
+
+:::plan
+Lower the shield, run in and hit.
+:::
+::::
+
+::::note{#greatshield-guardian-note-crowd for=16-deacons-boss}
+No shield stops the **curse** in the second half.
+
+:::plan
+Block the crowd in front of you, but leave the fog at once.
+:::
+::::
+
+::::note{#greatshield-guardian-note-stray for=19-farron-2-demon}
+Fire does little here. Put the Mace and shield away and take the **Great Club** in both hands.
+::::
+
+::::note{#greatshield-guardian-note-second-gem for=19-farron-2-dragon}
+This **Heavy Gem** goes on the **Great Club**. If Hawkwood already gave you one, this one is spare.
+::::
+
+::::note{#greatshield-guardian-note-watchers for=20-watchers-boss}
+Your shield holds against his weapons. In the second half part of the fire comes through it.
+
+:::plan
+Block one or two blows, hit once, step back and breathe.
+:::
+::::
+
+::::note{#greatshield-guardian-note-wolnir for=23-wolnir-boss}
+The **Heavy Mace** is right here: crushing blows work best. Your shield does nothing against the black fog.
+::::
+
+::::note{#greatshield-guardian-note-beast for=24-irithyll-gate-beast}
+Put **Charcoal Pine Resin** on the Mace.
+
+:::plan
+Roll the long charge. It ends in a grab, and no shield stops that.
+:::
+::::
+
+::::note{#greatshield-guardian-note-demon-king for=26-lake-2-boss}
+The **Black Iron Greatshield** stops 83% of his fire. Mace with **Gold Pine Resin** if you have one, never Charcoal.
+
+:::plan
+You can stand and block the hammer here.
+:::
+::::
+
+::::note{#greatshield-guardian-note-pontiff for=29-pontiff-boss}
+Both his swords are elements, so each blocked blow still costs you health.
+
+:::plan
+Block one blow, then roll. A whole string empties your bar.
+:::
+::::
+
+::::note{#greatshield-guardian-note-chunks for=30-dungeon-1-giant}
+Both **Titanite Chunks** from this room go into the Mace. They make **+7**.
+::::
+
+::::note{#greatshield-guardian-note-gold for=31-dungeon-2-dusk}
+Give the **Xanthous Ashes** to the Shrine Handmaid on your next visit. She then sells **Gold Pine Resin** without limit, for 1,000 souls.
+::::
+
+::::note{#greatshield-guardian-note-slab for=31-dungeon-2-siegward}
+This **Titanite Slab** is for the **Mace**, once it is at +9.
+::::
+
+::::note{#greatshield-guardian-note-yhorm for=33-yhorm-boss}
+The sword you need here takes both hands, so your shield is no use. Lighten your load for good rolls.
+::::
+
+::::note{#greatshield-guardian-note-aldrich for=36-aldrich-boss}
+Mace with **Charcoal Pine Resin**. Your shield lets about a third of his magic through.
+
+:::plan
+Run from the rain of arrows. Don't try to stand it out.
+:::
+::::
+
+::::note{#greatshield-guardian-note-dancer for=37-dancer-boss}
+Put **Human Pine Resin** on the Mace. This is what you saved it for.
+
+:::plan
+One blocked swing is fine. Never block the spin, and roll away from the empty hand.
+:::
+::::
+
+::::note{#greatshield-guardian-note-dark-resin for=39-garden-pool}
+Save the **Human Pine Resin** you find here. A later boss is weak to dark in its second half.
+::::
+
+::::note{#greatshield-guardian-note-garden for=39-garden-boss}
+Mace with **Gold Pine Resin**. No shield stops the curse in his mist.
+::::
+
+::::note{#greatshield-guardian-note-champion for=40-untended-boss}
+Mace with **Gold Pine Resin**.
+
+:::plan
+His kick opens any guard. Block a single swing, then roll.
+:::
+::::
+
+::::note{#greatshield-guardian-note-armour for=42-castle-2-boss}
+Mace with **Charcoal Pine Resin**. Lightning gets about half through your shield.
+
+:::plan
+Block the axe swings in the **middle** of the bridge. The shield bash pushes you back.
+:::
+::::
+
+::::note{#greatshield-guardian-note-princes for=45-princes-boss}
+Take the **Black Iron Greatshield** for this one. It stops 83% of fire, the Greatshield of Glory only 65%. Mace with **Gold Pine Resin** for the elder.
+::::
+
+::::note{#greatshield-guardian-note-storm for=47-peak-2-boss}
+Havel's Greatshield and the Mace: **Gold Pine Resin** for the first half, **Human Pine Resin** for the second. **Never use Stone Flesh here**. It makes lightning hurt 60% more.
+
+:::plan
+Move out of the dragon's fire, and roll the spear thrust that lifts you.
+:::
+::::
+
+::::note{#greatshield-guardian-note-moaning for=48-dragon-duel-knight}
+Keep the **Moaning Shield**. It is a lighter wall for you at **50 Strength**, in the next journey.
+::::
+
+::::note{#greatshield-guardian-note-cold for=51-ariandel-1-ready}
+The Bundles work on your Heavy Mace.
+::::
+
+::::note{#greatshield-guardian-note-library for=52-ariandel-2-library}
+Havel's Greatshield stops his steel and about 83% of the black flame.
+
+:::plan
+Block the sword, roll the dark hand. It is a grab.
+:::
+::::
+
+::::note{#greatshield-guardian-note-roots for=52-ariandel-2-roots}
+Havel's Greatshield stops about 82% of her fire, so you can walk up to her behind it.
+::::
+
+::::note{#greatshield-guardian-note-gravetender for=53-gravetender-boss}
+Mace with **Charcoal Pine Resin**.
+
+:::plan
+Wall up against the man, but lower the shield for his roar. Roll the second enemy's dashes.
+:::
+::::
+
+::::note{#greatshield-guardian-note-friede for=54-friede-boss}
+Mace with **Gold Pine Resin**. Have the **Great Club** ready in your bag for the second part.
+
+:::plan
+Roll every grab and step off the ice. In the second part, take the club in both hands and hit the giant without a pause.
+:::
+::::
+
+::::note{#greatshield-guardian-note-demons for=57-demon-prince-boss}
+Havel's Greatshield stops 82% of the fire. Leave Charcoal at home.
+
+:::plan
+Walk out of the poison clouds and run from the laser. The shield is no answer to either.
+:::
+::::
+
+::::note{#greatshield-guardian-note-ledo for=59-ringed-2-ledo}
+Your wall doesn't help here: one blocked blow takes nearly all your stamina. Roll instead.
+::::
+
+::::note{#greatshield-guardian-note-path for=59-ringed-2-moaning}
+Don't block the knight at the end either. Put weight away before you go, so you can run and roll.
+::::
+
+::::note{#greatshield-guardian-note-midir for=60-midir-boss}
+Leave the shield behind. Take the **Great Club** in both hands and enjoy the lighter load.
+
+:::plan
+Hit only the head. His bite, beams and ground fire all go past a shield.
+:::
+::::
+
+::::note{#greatshield-guardian-note-halflight for=61-halflight-boss}
+Mace with **Gold Pine Resin**.
+
+:::plan
+Block single swings only. Quick Mace hits are safer than slow ones, because he parries.
+:::
+::::
+
+::::note{#greatshield-guardian-note-gael for=62-gael-boss}
+Leave the shield behind and take the **Great Club** in both hands. With the Mace this fight drags on.
+::::
+
+::::note{#greatshield-guardian-note-kiln for=68-kiln-boss}
+Havel's Greatshield and the Mace. No Charcoal: fire works worst here.
+
+:::plan
+Block single swings. The five-hit chain breaks your guard before its blast, so roll away from it.
+:::
+::::
+
+::::note{#greatshield-guardian-note-resins for=69-before-ng-check}
+Stock up on resins for the Mace: about ten **Charcoal Pine Resin**, some **Gold Pine Resin** and a few **Human Pine Resin** (**Patches**, 1,500 souls). The Handmaid loses her stock when the next journey starts.
+::::
+
+::::note{#greatshield-guardian-note-r2-start for=70-r2-start-boss}
+Mace with **Gold Pine Resin**. He hits almost twice as hard as before, so block fewer blows in a row until you know the cost.
+::::
+
+::::note{#greatshield-guardian-note-r2-gate for=71-r2-high-wall-boss}
+Mace with **Human Pine Resin**. Frost still comes through your shield.
+::::
+
+::::note{#greatshield-guardian-note-r2-tree for=72-r2-settlement-boss}
+The Mace doesn't burn any more. Put **Charcoal Pine Resin** on it.
+::::
+
+::::note{#greatshield-guardian-note-r2-caster for=73-r2-road-boss}
+Havel's Greatshield stops 83% of its magic, so this time you can walk in behind it.
+::::
+
+::::note{#greatshield-guardian-note-r2-crowd for=74-r2-cathedral-boss}
+The curse still goes past every shield. Leave the fog when the bar passes half.
+::::
+
+::::note{#greatshield-guardian-note-r2-watchers for=75-r2-farron-boss}
+Mace with **Gold Pine Resin**. Havel's Greatshield stops most of the fire in the second part.
+::::
+
+::::note{#greatshield-guardian-note-r2-old-king for=77-r2-catacombs-king}
+Havel's Greatshield again. No Charcoal on the Mace.
+::::
+
+::::note{#greatshield-guardian-note-r2-city for=78-r2-irithyll-boss}
+Havel's Greatshield stops about 83% of both his swords. Far better than last time, but his strings still empty your bar.
+::::
+
+::::note{#greatshield-guardian-note-r2-lord for=80-r2-anor-londo-boss}
+Mace with **Charcoal Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r2-dancer for=81-r2-castle-dancer}
+Mace with **Human Pine Resin**, if you have one left.
+::::
+
+::::note{#greatshield-guardian-note-r2-king for=81-r2-castle-king}
+Mace with **Gold Pine Resin**. The mist still curses you behind the shield.
+::::
+
+::::note{#greatshield-guardian-note-r2-champion for=81-r2-castle-champion}
+Mace with **Gold Pine Resin**. Watch for the kick that opens your guard.
+::::
+
+::::note{#greatshield-guardian-note-r2-armour for=81-r2-castle-armour}
+Mace with **Charcoal Pine Resin**. Havel's Greatshield stops 82% of the lightning.
+::::
+
+::::note{#greatshield-guardian-note-r2-princes for=82-r2-archives-boss}
+Havel's Greatshield stops 83% of fire and magic alike. Mace with **Gold Pine Resin** for the elder.
+::::
+
+::::note{#greatshield-guardian-note-r2-storm for=82-r2-archives-storm}
+Take the [Dragonslayer Greatshield](db:boss-weapons/boss-dragonslayer-greatshield). It stops **95%** of lightning. **Gold Pine Resin** for the mount, **Human Pine Resin** for the rider.
+::::
+
+::::note{#greatshield-guardian-note-r2-sister for=83-r2-ariandel-boss}
+Mace with **Gold Pine Resin**, and the **Great Club** in both hands for the giant in part two.
+::::
+
+::::note{#greatshield-guardian-note-r2-dragon for=85-r2-ringed-dragon}
+**Great Club** in both hands, no shield, as last time.
+::::
+
+::::note{#greatshield-guardian-note-r2-knight for=85-r2-ringed-knight}
+**Great Club** in both hands, no shield, as last time.
+::::
+
+::::note{#greatshield-guardian-note-r3-start for=91-r3-start-gundyr}
+Mace with **Gold Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r3-tree for=92-r3-settlement-tree}
+Mace with **Charcoal Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r3-watchers for=93-r3-cathedral-watchers}
+Mace with **Gold Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r3-goblet for=94-r3-lake-wolnir}
+The plain Mace is right here. Your shield still does nothing against the fog.
+::::
+
+::::note{#greatshield-guardian-note-r3-lord for=95-r3-irithyll-aldrich}
+Mace with **Charcoal Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r3-king for=96-r3-castle-oceiros}
+Mace with **Gold Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r3-armour for=96-r3-castle-armour}
+The [Dragonslayer Greatshield](db:boss-weapons/boss-dragonslayer-greatshield) stops 95% of the lightning. Mace with **Charcoal Pine Resin**.
+::::
+
+::::note{#greatshield-guardian-note-r3-storm for=97-r3-peak-king}
+The [Dragonslayer Greatshield](db:boss-weapons/boss-dragonslayer-greatshield) again, not Havel's.
 ::::
 
 :::step{#greatshield-guardian-mace kind=prep priority=required est=4m after=04-high-wall-2-andre before=04-high-wall-2-ring at="Greirat and Andre, Firelink Shrine" learn="hb:06-infusions#which-infusion-suits-which-stats,hb:02-combat#blocking-and-rolling" grants="A burning mace that carries you to the catacombs"}

@@ -105,101 +105,101 @@ gear:
 - **Watch out for:** keep about 5,000 loose souls for the soul spells, and spend the rest before a boss.
 ::::
 
-::::bracket{#dark-swordsman-b-01-30 stage=early levels="1–30"}
+::::bracket{#dark-swordsman-b-01-30 stage=early levels="1–30" after=09-pursuer}
 - **Attributes:** Strength **10** for the Longsword, Adaptability **10**, Vigor **13**. Then Intelligence **8** for Carhillion, and Faith stays at 8. That opens Felkin's shop later.
 - **Spells:** none yet.
 - **Gear check:** Longsword at +3, [Life Ring](db:rings/ring-life-ring), [Chloranthy Ring](db:rings/ring-chloranthy-ring), arrows for the Short Bow.
 ::::
 
-::::bracket{#dark-swordsman-b-31-52 stage=early levels="31–52"}
+::::bracket{#dark-swordsman-b-31-52 stage=early levels="31–52" after=14-copse-1}
 - **Attributes:** Attunement **10** for your first slot, Intelligence **12**, Faith **10**. Then Adaptability **13** for 92 Agility, Vigor **15**, Endurance **10**.
 - **Spells:** [Dark Orb](db:spells/spell-dark-orb), 20 casts.
 - **Gear check:** Longsword at +6, Sorcerer's Staff, [Southern Ritual Band](db:rings/ring-southern-ritual-band).
 ::::
 
-::::bracket{#dark-swordsman-b-53-70 stage=mid levels="53–70"}
+::::bracket{#dark-swordsman-b-53-70 stage=mid levels="53–70" after=21-town-2}
 - **Attributes:** Intelligence **16** and Faith **14** first. Then Vigor **20**, Attunement **13**, Adaptability **15**.
 - **Spells:** [Dark Weapon](db:spells/spell-dark-weapon), Dark Orb.
 - **Gear check:** staff at +3, [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1).
 ::::
 
-::::bracket{#dark-swordsman-b-71-90 stage=mid levels="71–90"}
+::::bracket{#dark-swordsman-b-71-90 stage=mid levels="71–90" after=30-black-gulch}
 - **Attributes:** Vigor **25**, Adaptability **17** for 96 Agility, Endurance **15**, Strength **16**, Dexterity **16**.
 - **Gear check:** a dark Longsword and a lightning Mace, both at +6.
 ::::
 
-::::bracket{#dark-swordsman-b-91-110 stage=late levels="91–110"}
+::::bracket{#dark-swordsman-b-91-110 stage=late levels="91–110" after=39-throne-guards}
 - **Attributes:** Intelligence and Faith to **20** for Felkin's gift, then both to **22**. Attunement **16**, Vigor **28**.
 - **Gear check:** Sunset Staff, Caitha's Chime, [Southern Ritual Band+1](db:rings/ring-southern-ritual-band-plus-1).
 ::::
 
-::::bracket{#dark-swordsman-b-111-130 stage=late levels="111–130"}
+::::bracket{#dark-swordsman-b-111-130 stage=late levels="111–130" after=47-brume-2}
 - **Attributes:** Intelligence **30** and Faith **30**, side by side. Endurance **19**.
 - **The stat reset:** at level 120, change back to exactly this: Vigor **28**, Endurance **17**, Vitality 11, Attunement **16**, Strength **16**, Dexterity **16**, Adaptability **17**, Intelligence **26**, Faith **26**. Every extra level goes into Intelligence and Faith; if you are short, take it from there too.
 - **Gear check:** Sunset Staff at +3 or better, [Great Resonant Soul](db:spells/spell-great-resonant-soul), [Third Dragon Ring](db:rings/ring-third-dragon-ring).
 ::::
 
-::::bracket{#dark-swordsman-b-131-150 stage=late levels="131–150"}
+::::bracket{#dark-swordsman-b-131-150 stage=late levels="131–150" after=57-smithing}
 - **Attributes:** Vigor **40**, Attunement **20** for a fourth slot, Vitality **14**, Endurance **20**.
 - **Gear check:** one weapon at +10, the other at +9. Sunset Staff at +5.
 ::::
 
-::::bracket{#dark-swordsman-b-151-170 stage=late levels="151–170"}
+::::bracket{#dark-swordsman-b-151-170 stage=late levels="151–170" after=81-r3-medals-2}
 - **Attributes:** Vigor **50**, Adaptability **19** for 99 Agility, Vitality **18**, Strength **20**.
 - **Gear check:** [Southern Ritual Band+2](db:rings/ring-southern-ritual-band-plus-2), [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2).
 ::::
 
 ::::loot{#dark-swordsman-loot-1 from=00-setup to=05-heide}
 - **Look for:** Titanite Shards for the sword, and arrows for the bow.
-- **Equip if found:** the Cleric's Sacred Chime waits in your bag. The [burning Longsword](step:03-forest-1-sword) is good until your own is at +3.
+- **Equip if found:** the burning [Longsword](step:03-forest-1-sword), good until your own is at +3. [Life Ring](step:03-forest-1-ballista), [Chloranthy Ring](step:03-forest-1-ballista). The Cleric's Sacred Chime waits in your bag.
 - **Swap when:** you have 10 Strength. The Longsword replaces the Hand Axe.
 ::::
 
 ::::loot{#dark-swordsman-loot-2 from=06-wharf to=09-pursuer}
 - **Look for:** **3 Dark Pine Resin** in the shallow water of the Wharf.
-- **Equip if found:** [Ring of Blades](db:rings/ring-ring-of-blades) and the Drangleic armour, as far as your load stays under 70%.
+- **Equip if found:** [Ring of Blades](step:09-pursuer-boss) and the [Drangleic armour](step:09-pursuer-armour), as far as your load stays under 70%.
 - **Swap when:** a heavier piece would take you over 70%. Then leave it.
 ::::
 
 ::::loot{#dark-swordsman-loot-3 from=10-bastille-1 to=13-sinners-rise}
 - **Look for:** the Gold Pine Resin near McDuff, Large Titanite Shards, and every Twinkling Titanite for the Sunset Staff.
-- **Equip if found:** [Southern Ritual Band](db:rings/ring-southern-ritual-band).
+- **Equip if found:** [Southern Ritual Band](step:12-belfry-luna-band).
 - **Swap when:** you have Dark Orb. The staff takes the shield's place in the left hand against anything slow.
 ::::
 
 ::::loot{#dark-swordsman-loot-4 from=14-copse-1 to=21-town-2}
 - **Look for:** the souls and levels for Dark Weapon.
-- **Equip if found:** [Ring of Blades+1](db:rings/ring-ring-of-blades-plus-1), [Life Ring+1](db:rings/ring-life-ring-plus-1).
+- **Equip if found:** the [Mace](step:14-copse-1-caves) in the Copse caves (for later), [Ring of Blades+1](step:19-iron-keep-1-pursuer), [Life Ring+1](step:19-iron-keep-1-life-ring).
 - **Swap when:** Dark Weapon is set. Keep the resins for fights that last longer than its casts.
 ::::
 
 ::::loot{#dark-swordsman-loot-5 from=22-shaded-woods to=27-tseldora-2}
 - **Look for:** the **Boltstone** from the crystal lizard under the Shaded Ruins, for the Mace.
-- **Equip if found:** [Chloranthy Ring+1](db:rings/ring-chloranthy-ring-plus-1), [Southern Ritual Band+1](db:rings/ring-southern-ritual-band-plus-1).
+- **Equip if found:** [Chloranthy Ring+1](step:23-shaded-ruins-rings), [Southern Ritual Band+1](step:26-tseldora-1-ritual).
 - **Swap when:** the boss card says **Dark** under what it resists. Take the Mace.
 ::::
 
 ::::loot{#dark-swordsman-loot-6 from=28-grave-of-saints to=35-crypt}
 - **Look for:** the **Darknight Stone** from the crystal lizard on the wooden bridge in the Grave of Saints.
-- **Equip if found:** Caitha's Chime, [Whisper of Despair](db:spells/spell-whisper-of-despair) (24 Intelligence, 18 Faith), which makes an enemy take more damage.
+- **Equip if found:** [Caitha's Chime](step:32-castle-1-golem), [Whisper of Despair](db:spells/spell-whisper-of-despair) (24 Intelligence, 18 Faith), which makes an enemy take more damage.
 - **Swap when:** you have 22 Faith for the chime. The [Abyss Seal](db:rings/ring-abyss-seal) makes hexes stronger, but each cast costs health. Leave it off.
 ::::
 
 ::::loot{#dark-swordsman-loot-7 from=36-captive to=48-brume-3}
 - **Look for:** Twinkling Titanite for the Sunset Staff.
-- **Equip if found:** Sunset Staff, [Third Dragon Ring](db:rings/ring-third-dragon-ring), Great Resonant Soul, and [Recollection](db:spells/spell-recollection) (35 Intelligence, more than this plan has) only for the checklist.
+- **Equip if found:** Sunset Staff, [Third Dragon Ring](step:38-dragon-shrine-ring), [Great Resonant Soul](step:41-dark-chasm-rank), and [Recollection](db:spells/spell-recollection) (35 Intelligence, more than this plan has) only for the checklist.
 - **Swap when:** the staff changes. The Sunset Staff is stronger from about +2 or +3, by our estimate. Upgrade it before you rely on it.
 ::::
 
 ::::loot{#dark-swordsman-loot-8 from=49-eleum-1 to=59-before-ng}
 - **Look for:** nothing new for your hands. Bring both weapons as high as the stones allow.
-- **Equip if found:** [Dark Clutch Ring](db:rings/ring-dark-clutch-ring). You take more physical damage with it.
+- **Equip if found:** [Dark Clutch Ring](step:50-eleum-2-darkclutch). You take more physical damage with it.
 - **Swap when:** the last bosses come. :spoiler[Vendrick, Nashandra and Aldia] resist dark: Mace out, Clutch ring off.
 ::::
 
 ::::loot{#dark-swordsman-loot-9 from=60-r2-start to=72-r2-throne}
 - **Look for:** the +2 rings.
-- **Equip if found:** [Southern Ritual Band+2](db:rings/ring-southern-ritual-band-plus-2) (:spoiler[Najka]), [Ring of Blades+2](db:rings/ring-ring-of-blades-plus-2) (:spoiler[two Pursuers]), [Chloranthy Ring+2](db:rings/ring-chloranthy-ring-plus-2) (:spoiler[the Chariot]).
+- **Equip if found:** [Southern Ritual Band+2](step:66-r2-woods-najka) (:spoiler[Najka]), [Ring of Blades+2](step:68-r2-castle-pursuers) (:spoiler[two Pursuers]), [Chloranthy Ring+2](step:63-r2-copse-chariot) (:spoiler[the Chariot]).
 - **Swap when:** a +2 ring drops. It replaces the older version.
 ::::
 
@@ -207,6 +207,430 @@ gear:
 - **Look for:** nothing new. Spend souls on levels.
 - **Equip if found:** nothing beats what you carry.
 - **Swap when:** you farm. Wear the [Covetous Gold Serpent Ring+2](db:rings/ring-covetous-gold-serpent-ring-plus-2) instead of the Dark Clutch Ring.
+::::
+
+::::note{#dark-swordsman-note-betwixt-character for=01-betwixt-character}
+Choose **Bandit**, with the **Healing Wares**.
+::::
+
+::::note{#dark-swordsman-note-forest-1-sword for=03-forest-1-sword}
+Worth the trip: this burning **Longsword** carries you until your own is at +3.
+::::
+
+::::note{#dark-swordsman-note-forest-1-pate for=03-forest-1-pate}
+Take the free **Sorcerer's Staff** behind the false wall. You need one for your first dark spell.
+::::
+
+::::note{#dark-swordsman-note-forest-2-smith for=04-forest-2-smith}
+Buy a **Longsword** for 1,300 and put every Titanite Shard into it. You need 10 Strength.
+::::
+
+::::note{#dark-swordsman-note-heide-boss for=05-heide-boss}
+Use the burning **Longsword** if you have it. He is weak to fire.
+::::
+
+::::note{#dark-swordsman-note-wharf-docks for=06-wharf-docks}
+Don't miss the **Dark Pine Resin** in the shallow water. It is for the boss on the ship.
+::::
+
+::::note{#dark-swordsman-note-wharf-boss for=06-wharf-boss}
+The burning **Longsword** is best, if you have it. Otherwise coat your own with **Dark Pine Resin**.
+::::
+
+::::note{#dark-swordsman-note-cathedral-dragonslayer for=07-cathedral-dragonslayer}
+He resists dark. Use the bare **Longsword**, no Dark Pine Resin.
+::::
+
+::::note{#dark-swordsman-note-town-1-upgrade for=08-town-1-upgrade}
+All stones go into your plain **Longsword**, not the burning one.
+::::
+
+::::note{#dark-swordsman-note-pursuer-boss for=09-pursuer-boss}
+He resists dark. Use the bare **Longsword**, no Dark Pine Resin.
+::::
+
+::::note{#dark-swordsman-note-bastille-1-barrel for=10-bastille-1-barrel}
+Keep the **Gold Pine Resin** for the boss of the next part.
+::::
+
+::::note{#dark-swordsman-note-bastille-1-mcduff for=10-bastille-1-mcduff}
+Large Titanite Shards go into the **Longsword**, up to +6. Keep every **Twinkling Titanite** from here on for a better staff.
+::::
+
+::::note{#dark-swordsman-note-bastille-2-sentinels for=11-bastille-2-sentinels}
+The **Longsword** with your **Gold Pine Resin**. They are weak to lightning.
+::::
+
+::::note{#dark-swordsman-note-belfry-luna-gargoyles for=12-belfry-luna-gargoyles}
+Blades do a little less here. Throw [Dark Orb](db:spells/spell-dark-orb) if it is set: dark does normal damage.
+::::
+
+::::note{#dark-swordsman-note-belfry-luna-band for=12-belfry-luna-band}
+Wear it at once. It gives you a second spell slot.
+::::
+
+::::note{#dark-swordsman-note-sinners-rise-boss for=13-sinners-rise-boss}
+Dark does normal damage. Bring [Dark Orb](db:spells/spell-dark-orb), and leave the burning Longsword.
+
+:::plan
+Throw while Lucatiel has the boss's attention.
+:::
+::::
+
+::::note{#dark-swordsman-note-copse-1-caves for=14-copse-1-caves}
+Take the **Mace**. Later you put lightning on it, for bosses that resist dark.
+::::
+
+::::note{#dark-swordsman-note-purgatory-chariot for=15-purgatory-chariot}
+Dark does badly here. Use the bare **Longsword**, without spells or Dark Pine Resin.
+::::
+
+::::note{#dark-swordsman-note-skeleton-lords-boss for=16-skeleton-lords-boss}
+[Dark Orb](db:spells/spell-dark-orb) does normal damage to all three.
+
+:::plan
+Throw it as each lord walks up, then use the sword on the crowd.
+:::
+::::
+
+::::note{#dark-swordsman-note-earthen-peak-covetous for=18-earthen-peak-covetous}
+Blades do a little more here, and dark isn't resisted. Coat the sword with [Dark Weapon](db:spells/spell-dark-weapon) if it is set.
+::::
+
+::::note{#dark-swordsman-note-earthen-peak-mytha for=18-earthen-peak-mytha}
+[Dark Weapon](db:spells/spell-dark-weapon) on the sword. Dark isn't resisted, unlike magic.
+::::
+
+::::note{#dark-swordsman-note-iron-keep-1-smelter for=19-iron-keep-1-smelter}
+[Dark Weapon](db:spells/spell-dark-weapon) just before the fog. Leave the burning Longsword.
+::::
+
+::::note{#dark-swordsman-note-iron-keep-2-king for=20-iron-keep-2-king}
+[Dark Weapon](db:spells/spell-dark-weapon) just before the fog.
+
+:::plan
+Throw Dark Orb while he pulls himself back up.
+:::
+::::
+
+::::note{#dark-swordsman-note-shaded-ruins-pots for=23-shaded-ruins-pots}
+The **Boltstone** is for your **Mace**, a few steps from now.
+::::
+
+::::note{#dark-swordsman-note-shaded-ruins-najka for=23-shaded-ruins-najka}
+Dark isn't resisted, unlike magic: [Dark Weapon](db:spells/spell-dark-weapon) and the sword.
+::::
+
+::::note{#dark-swordsman-note-tseldora-1-congregation for=26-tseldora-1-congregation}
+The lightning **Mace** for the casters. They resist dark. The sword will do for the crowd.
+::::
+
+::::note{#dark-swordsman-note-tseldora-2-freja for=27-tseldora-2-freja}
+The **Mace**. Dark and lightning are both weak here, but blunt hits do more.
+::::
+
+::::note{#dark-swordsman-note-grave-of-saints-coffins for=28-grave-of-saints-coffins}
+Kill the **Crystal Lizard** fast. Its **Darknight Stone** puts dark on your sword.
+::::
+
+::::note{#dark-swordsman-note-black-gulch-rotten for=30-black-gulch-rotten}
+The lightning **Mace**. Dark does little here.
+::::
+
+::::note{#dark-swordsman-note-castle-1-riders for=32-castle-1-riders}
+The lightning **Mace**: they are weak to both its damage types.
+
+:::plan
+Throw Dark Orb at the archer from out of the other one's reach.
+:::
+::::
+
+::::note{#dark-swordsman-note-castle-2-grandahl for=33-castle-2-grandahl}
+Leave the [Abyss Seal](db:rings/ring-abyss-seal) off. Every hex would cost you health.
+::::
+
+::::note{#dark-swordsman-note-castle-2-prep for=33-castle-2-prep}
+Bring the dark **Longsword**, not the lightning Mace.
+::::
+
+::::note{#dark-swordsman-note-castle-2-mirror for=33-castle-2-mirror}
+The dark **Longsword** with [Dark Weapon](db:spells/spell-dark-weapon). Lightning does almost nothing.
+
+:::plan
+Throw no bolts at the shield. It sends spells back.
+:::
+::::
+
+::::note{#dark-swordsman-note-amana-song for=34-amana-song}
+Weak to dark: [Dark Orb](db:spells/spell-dark-orb) and [Dark Weapon](db:spells/spell-dark-weapon).
+
+:::plan
+Throw at the open face.
+:::
+::::
+
+::::note{#dark-swordsman-note-crypt-velstadt for=35-crypt-velstadt}
+The lightning **Mace**. Dark does little to him.
+::::
+
+::::note{#dark-swordsman-note-aldias-keep-boss for=37-aldias-keep-boss}
+Weak to dark: [Dark Weapon](db:spells/spell-dark-weapon) on the sword, and [Dark Orb](db:spells/spell-dark-orb) while it flies.
+::::
+
+::::note{#dark-swordsman-note-throne-guards-boss for=39-throne-guards-boss}
+The lightning **Mace** for both. Dark still does normal damage, so throw bolts at range.
+::::
+
+::::note{#dark-swordsman-note-memories-boss for=40-memories-boss}
+Weak to dark. Cast [Dark Weapon](db:spells/spell-dark-weapon) when you reach its legs, not at the entrance.
+::::
+
+::::note{#dark-swordsman-note-dark-chasm-boss for=41-dark-chasm-boss}
+The lightning **Mace**. Leave dark at home: it does almost nothing.
+::::
+
+::::note{#dark-swordsman-note-dark-chasm-rank for=41-dark-chasm-rank}
+[Great Resonant Soul](db:spells/spell-great-resonant-soul) is your heaviest dark spell, from **26** Faith.
+::::
+
+::::note{#dark-swordsman-note-borrowed-stats-second for=42-borrowed-stats-second}
+At level 120, change back to Vigor **28**, Endurance **17**, Vitality 11, Attunement **16**, Strength **16**, Dexterity **16**, Adaptability **17**, Intelligence **26**, Faith **26**. Short of levels? Take them from Intelligence and Faith.
+::::
+
+::::note{#dark-swordsman-note-shulva-2-elana for=44-shulva-2-elana}
+She resists dark. Use the lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-shulva-2-sinh for=44-shulva-2-sinh}
+The lightning **Mace** first. Your dark sword is the second weapon when it wears down.
+::::
+
+::::note{#dark-swordsman-note-shulva-3-boss for=45-shulva-3-boss}
+Dark works on two of them. The armoured one resists every element, so leave him for last.
+
+:::plan
+Throw Dark Orb at the archer first.
+:::
+::::
+
+::::note{#dark-swordsman-note-brume-2-fume for=47-brume-2-fume}
+He takes a little less from dark and lightning alike. Use whichever weapon is at the higher level.
+::::
+
+::::note{#dark-swordsman-note-brume-3-demon for=48-brume-3-demon}
+Weak to dark and lightning: the dark sword is as good as the Mace.
+::::
+
+::::note{#dark-swordsman-note-brume-3-alonne for=48-brume-3-alonne}
+Dark does normal damage: [Dark Weapon](db:spells/spell-dark-weapon) on the sword, just before the fog.
+::::
+
+::::note{#dark-swordsman-note-eleum-2-darkclutch for=50-eleum-2-darkclutch}
+Wear it for bosses that don't resist dark. You take more physical damage with it.
+::::
+
+::::note{#dark-swordsman-note-eleum-3-king for=51-eleum-3-king}
+The lightning **Mace**. He resists dark, but your bolts are fine for his knights.
+::::
+
+::::note{#dark-swordsman-note-dragon-and-king-dragon for=55-dragon-and-king-dragon}
+Dark does normal damage. Set [Great Resonant Soul](db:spells/spell-great-resonant-soul) and carry souls for it.
+
+:::plan
+Throw from a little to one side of his head, after each breath.
+:::
+::::
+
+::::note{#dark-swordsman-note-dragon-and-king-vendrick for=55-dragon-and-king-vendrick}
+He resists dark. The lightning **Mace**, and the Dark Clutch Ring off.
+::::
+
+::::note{#dark-swordsman-note-smithing-stones for=57-smithing-stones}
+Pick the dark **Longsword** for +10. The Mace comes next, to +9.
+::::
+
+::::note{#dark-swordsman-note-throne-ready for=58-throne-ready}
+Two bosses that resist dark. Put lightning on: the **Mace** for the first, [Lightning Spear](db:spells/spell-lightning-spear) from the chime for the second (22 Faith). Take the Dark Clutch Ring off.
+::::
+
+::::note{#dark-swordsman-note-throne-nashandra for=58-throne-nashandra}
+The lightning **Mace**: she is weak to both its damage types.
+::::
+
+::::note{#dark-swordsman-note-throne-aldia for=58-throne-aldia}
+Not the Mace: blunt hits do little. Throw [Lightning Spear](db:spells/spell-lightning-spear) from the chime.
+
+:::plan
+Throw when the coat of fire goes out.
+:::
+::::
+
+::::note{#dark-swordsman-note-before-ng-fume for=59-before-ng-fume}
+The same answer as last time: your higher weapon, one hit for each opening.
+::::
+
+::::note{#dark-swordsman-note-r2-start-giant for=60-r2-start-giant}
+The dark **Longsword**. He is weak to dark, and this time you have some.
+::::
+
+::::note{#dark-swordsman-note-r2-start-pursuer for=60-r2-start-pursuer}
+The lightning **Mace**. He resists dark.
+::::
+
+::::note{#dark-swordsman-note-r2-start-dragonrider for=60-r2-start-dragonrider}
+The lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r2-wharf-gargoyles for=61-r2-wharf-gargoyles}
+The **Mace**. Blades do less.
+::::
+
+::::note{#dark-swordsman-note-r2-copse-chariot for=63-r2-copse-chariot}
+The lightning **Mace**. It gets more from the lightning than it loses on blunt hits. No dark.
+::::
+
+::::note{#dark-swordsman-note-r2-copse-lords for=63-r2-copse-lords}
+The **Mace**. Bones hate it.
+::::
+
+::::note{#dark-swordsman-note-r2-peak-covetous for=64-r2-peak-covetous}
+The dark **Longsword**. He resists both parts of the Mace.
+::::
+
+::::note{#dark-swordsman-note-r2-peak-mytha for=64-r2-peak-mytha}
+The dark **Longsword**. She resists lightning.
+::::
+
+::::note{#dark-swordsman-note-r2-keep-king for=65-r2-keep-king}
+The lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r2-woods-najka for=66-r2-woods-najka}
+The dark **Longsword**. Her ring gives you three spell slots.
+::::
+
+::::note{#dark-swordsman-note-r2-woods-congregation for=66-r2-woods-congregation}
+The lightning **Mace** for the casters.
+::::
+
+::::note{#dark-swordsman-note-r2-woods-freja for=66-r2-woods-freja}
+The **Mace** on the heads.
+::::
+
+::::note{#dark-swordsman-note-r2-gutter-rotten for=67-r2-gutter-rotten}
+The lightning **Mace**. Dark does little.
+::::
+
+::::note{#dark-swordsman-note-r2-castle-pursuers for=68-r2-castle-pursuers}
+The lightning **Mace**. Both resist dark.
+::::
+
+::::note{#dark-swordsman-note-r2-castle-riders for=68-r2-castle-riders}
+The lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r2-castle-mirror for=68-r2-castle-mirror}
+The dark **Longsword**. Lightning is wasted.
+::::
+
+::::note{#dark-swordsman-note-r2-crypt-demon for=69-r2-crypt-demon}
+Weak to dark.
+
+:::plan
+Throw Great Resonant Soul at the open face.
+:::
+::::
+
+::::note{#dark-swordsman-note-r2-crypt-velstadt for=69-r2-crypt-velstadt}
+The lightning **Mace**. He resists dark.
+::::
+
+::::note{#dark-swordsman-note-r2-crypt-vendrick for=69-r2-crypt-vendrick}
+The lightning **Mace**. He resists dark.
+::::
+
+::::note{#dark-swordsman-note-r2-aldia-dragon for=70-r2-aldia-dragon}
+Weak to dark. The dark **Longsword** and your hexes.
+::::
+
+::::note{#dark-swordsman-note-r2-giant-lord-boss for=71-r2-giant-lord-boss}
+Weak to dark.
+
+:::plan
+Cast Dark Weapon when you reach his legs.
+:::
+::::
+
+::::note{#dark-swordsman-note-r2-tower-depths-fume for=71-r2-tower-depths-fume}
+Your higher weapon, one hit for each opening.
+::::
+
+::::note{#dark-swordsman-note-r2-throne-guards for=72-r2-throne-guards}
+The lightning **Mace** for both.
+::::
+
+::::note{#dark-swordsman-note-r2-throne-nashandra for=72-r2-throne-nashandra}
+The lightning **Mace**. She resists dark.
+::::
+
+::::note{#dark-swordsman-note-r2-throne-aldia for=72-r2-throne-aldia}
+[Lightning Spear](db:spells/spell-lightning-spear), not the Mace and no dark.
+::::
+
+::::note{#dark-swordsman-note-r3-coast-dragonrider for=73-r3-coast-dragonrider}
+The lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r3-keep-1-lords for=75-r3-keep-1-lords}
+The **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r3-keep-1-covetous for=75-r3-keep-1-covetous}
+The dark **Longsword**, not the Mace.
+::::
+
+::::note{#dark-swordsman-note-r3-keep-1-mytha for=75-r3-keep-1-mytha}
+The dark **Longsword**, not the Mace.
+::::
+
+::::note{#dark-swordsman-note-r3-keep-2-king for=76-r3-keep-2-king}
+The lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r3-woods-chapel for=77-r3-woods-chapel}
+The lightning **Mace** for the casters.
+::::
+
+::::note{#dark-swordsman-note-r3-woods-freja for=77-r3-woods-freja}
+The **Mace** on the heads.
+::::
+
+::::note{#dark-swordsman-note-r3-gutter-rotten for=78-r3-gutter-rotten}
+The lightning **Mace**. Dark does little.
+::::
+
+::::note{#dark-swordsman-note-r3-king-road-riders for=82-r3-king-road-riders}
+The lightning **Mace**.
+::::
+
+::::note{#dark-swordsman-note-r3-king-road-mirror for=82-r3-king-road-mirror}
+The dark **Longsword**.
+::::
+
+::::note{#dark-swordsman-note-r3-king-road-amana for=82-r3-king-road-amana}
+The boss is weak to dark. Save your hexes for it.
+::::
+
+::::note{#dark-swordsman-note-r3-king-velstadt for=82-r3-king-velstadt}
+The lightning **Mace**. He resists dark.
+::::
+
+::::note{#dark-swordsman-note-r3-king-vendrick for=82-r3-king-vendrick}
+The lightning **Mace**. He resists dark.
+::::
+
+::::note{#dark-swordsman-note-dragon-scales-guardian for=85-dragon-scales-guardian}
+Weak to dark. The dark **Longsword** and your hexes.
 ::::
 
 :::step{#dark-swordsman-straid kind=prep priority=recommended est=4m after=11-bastille-2-shop before=12-belfry-luna grants="Your first dark attack, long before the hex sellers open up" ifSkipped="You fight with bow and sword until you can use Felkin's shop in Huntsman's Copse"}
@@ -240,7 +664,7 @@ Done when: you own **Dark Weapon**.
 ### Make a lightning Mace
 Don't skip this one. Most of the last bosses resist dark.
 
-1. Buy a **Mace** from Lenigrast in Majula for **1,200 souls**.
+1. Take the **Mace** from the necromancers' caves in the Copse. Left it there? Lenigrast in Majula sells one for **1,200 souls**.
 2. Upgrade it to **+3** with six Titanite Shards. Chloanne sells them without limit now.
 3. Warp to **McDuff's Workshop**. Large Titanite Shards cost 2,500 each. Six of them take it to **+6**; do that before the Gutter.
 4. Give McDuff the **Boltstone** from the crystal lizard under the Shaded Ruins and **2,000 souls**. No stone? **Targray** in the Blue Cathedral sells them for **7,000** once you join him. All he asks is the **Token of Fidelity** from [Huntsman's Copse](step:14-copse-1-token). Joining now costs you nothing: your ranks elsewhere are kept.

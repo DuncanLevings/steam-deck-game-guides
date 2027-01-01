@@ -60,7 +60,7 @@ gear:
   - slot: Armour
     tiers:
       - { stage: early, item: "The **Sellsword** clothes you start in, 18.7 weight", via: "You wear them", fallback: "Anything under 70% load" }
-      - { stage: mid, item: "**Undead Legion** armour, 18.6 weight, from the Handmaid after the Lord's fight", via: "step:20-watchers-boss", fallback: "The Sellsword clothes" }
+      - { stage: mid, item: "**Undead Legion** armour, 18.6 weight, from the Handmaid after the Lord's fight", via: "step:21-before-catacombs-trade", fallback: "The Sellsword clothes" }
       - { stage: late, item: "**Wolf Knight** armour, 21.4 weight, from the Handmaid in the dark shrine", via: "step:40-untended-shrine", fallback: "Undead Legion armour" }
   - slot: Rings
     tiers:
@@ -117,52 +117,52 @@ gear:
 - **Watch out for:** the leap. It carries you far, so never use it near an edge.
 ::::
 
-::::bracket{#wolf-blood-warden-b-8-20 stage=early levels="8–20"}
+::::bracket{#wolf-blood-warden-b-8-20 stage=early levels="8–20" after=04-high-wall-2}
 - **Attributes:** Vigor **17**, Dexterity **20**, Endurance **13**.
 - **Gear check:** burning twinblades at **+1**, soon **+2**. The Sellsword clothes fit easily.
 ::::
 
-::::bracket{#wolf-blood-warden-b-21-32 stage=early levels="21–32"}
+::::bracket{#wolf-blood-warden-b-21-32 stage=early levels="21–32" after=13-sage}
 - **Attributes:** Dexterity **26**, Vigor **20**, Endurance **15**, Strength **11**.
 - **Gear check:** twinblades **+3**. [Chloranthy Ring](db:rings/ring-chloranthy-ring) on. Put every **Titanite Scale** aside.
 ::::
 
-::::bracket{#wolf-blood-warden-b-33-43 stage=mid levels="33–43"}
+::::bracket{#wolf-blood-warden-b-33-43 stage=mid levels="33–43" after=24-irithyll-gate}
 - **Attributes:** Strength **18** by level 40, then Vigor **23** and Endurance **16**.
 - **Gear check:** the [Farron Greatsword](db:boss-weapons/boss-farron-greatsword) at **+2**. Armour up to **19** with the sword alone.
 ::::
 
-::::bracket{#wolf-blood-warden-b-44-57 stage=mid levels="44–57"}
+::::bracket{#wolf-blood-warden-b-44-57 stage=mid levels="44–57" after=33-yhorm}
 - **Attributes:** Dexterity **34**, Vigor **26**, Endurance **18**, Vitality **11**.
 - **Gear check:** the sword at **+3**. Armour up to **20**, with the twinblades in the bag.
 ::::
 
-::::bracket{#wolf-blood-warden-b-58-72 stage=mid levels="58–72"}
+::::bracket{#wolf-blood-warden-b-58-72 stage=mid levels="58–72" after=41-castle-1}
 - **Attributes:** Dexterity **40**, Vigor **29**, Endurance **22**, Vitality **13**.
 - **Gear check:** the sword at **+4**, [Ring of Favor](db:rings/ring-ring-of-favor), [Prisoner's Chain](db:rings/ring-prisoners-chain) and [Hornet Ring](db:rings/ring-hornet-ring). Armour up to **26** with the sword alone.
 ::::
 
-::::bracket{#wolf-blood-warden-b-73-87 stage=late levels="73–87"}
+::::bracket{#wolf-blood-warden-b-73-87 stage=late levels="73–87" after=47-peak-2}
 - **Attributes:** Vigor **33**, Endurance **26**, Strength **22**, Vitality **16**.
 - **Gear check:** the sword at **+5**. Armour up to **28**, or **22** with the twinblades in a slot too.
 ::::
 
-::::bracket{#wolf-blood-warden-b-88-107 stage=late levels="88–107"}
+::::bracket{#wolf-blood-warden-b-88-107 stage=late levels="88–107" after=68-kiln}
 - **Attributes:** Vigor **38**, Endurance **32**, Strength **30**, Vitality **17**.
 - **Gear check:** [Ring of Favor+3](db:rings/ring-ring-of-favor-plus-3) and [Chloranthy Ring+3](db:rings/ring-chloranthy-ring-plus-3). Armour up to **30**, or **24** with the twinblades.
 ::::
 
-::::bracket{#wolf-blood-warden-b-108-122 stage=late levels="108–122"}
+::::bracket{#wolf-blood-warden-b-108-122 stage=late levels="108–122" after=80-r2-anor-londo}
 - **Attributes:** Strength **38**, Vigor **41**, Endurance **35**, Vitality **18**.
 - **Gear check:** the second wolf sword arrives here. With both big swords in your slots, armour up to **19**, so better keep one in the bag.
 ::::
 
-::::bracket{#wolf-blood-warden-b-123-137 stage=late levels="123–137"}
+::::bracket{#wolf-blood-warden-b-123-137 stage=late levels="123–137" after=90-r2-kiln}
 - **Attributes:** Vigor **45**, Endurance **40**, Strength **40**, Vitality **22**.
 - **Gear check:** with both big swords, armour up to **22**. The Wolf Knight armour fits.
 ::::
 
-::::bracket{#wolf-blood-warden-b-138-152 stage=late levels="138–152"}
+::::bracket{#wolf-blood-warden-b-138-152 stage=late levels="138–152" after=100-r3-kiln}
 - **Attributes:** Vigor **50**, Dexterity **44**, Vitality **28**.
 - **Gear check:** with both big swords, armour up to **27**.
 ::::
@@ -213,6 +213,248 @@ gear:
 - **Look for:** nothing new for this build.
 - **Equip if found:** [Life Ring+3](step:96-r3-castle-life), for bosses you can't parry.
 - **Swap when:** nothing. Both swords are finished.
+::::
+
+::::note{#wolf-blood-warden-note-both-blades for=01-cemetery-boss}
+**Tap Y** to draw both twinblades before you go in. **LB** cuts with both.
+::::
+
+::::note{#wolf-blood-warden-note-gate for=05-vordt-boss}
+Your blades burn, so they take no resin. Keep the Gold Pine Resin for later.
+::::
+
+::::note{#wolf-blood-warden-note-sharp-gem for=06-settlement-1-bridge}
+Keep the lizard's **Sharp Gem**. It goes on the twinblades once you own your big sword.
+::::
+
+::::note{#wolf-blood-warden-note-demon for=08-settlement-3-demon}
+Your burning blades do little here. Take the plain **Club** in both hands and let your partner do the work.
+::::
+
+::::note{#wolf-blood-warden-note-tree for=09-greatwood-boss}
+The burning twinblades are ideal here. No resin.
+::::
+
+::::note{#wolf-blood-warden-note-shards for=10-shrine-1-andre}
+All shards go into the **twinblades**. Your later sword takes scales instead, so nothing is wasted.
+::::
+
+::::note{#wolf-blood-warden-note-stray for=19-farron-2-demon}
+Only half of your burning blades counts here. Take the plain **Club** in both hands, or a bow from the stairs.
+::::
+
+::::note{#wolf-blood-warden-note-watchers for=20-watchers-boss}
+Win this and you can trade for your real weapon. **Don't crush the soul you get.**
+
+:::plan
+Watch the low sweep and the dagger. That is how you'll fight from now on.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-wolnir for=23-wolnir-boss}
+Blades lose a third here. Take the big sword and expect to need more swings.
+::::
+
+::::note{#wolf-blood-warden-note-beast for=24-irithyll-gate-beast}
+You can't parry this one. If you want fire, put **Charcoal Pine Resin** on the **Sharp twinblades**.
+::::
+
+::::note{#wolf-blood-warden-note-demon-king for=26-lake-2-boss}
+Nothing to parry here. Use the big sword and trust the roll.
+::::
+
+::::note{#wolf-blood-warden-note-rival for=27-irithyll-1-rival}
+Good practice for the dagger: his single swings can be parried.
+::::
+
+::::note{#wolf-blood-warden-note-pontiff for=29-pontiff-boss}
+You need no shield for the parry. Your dagger does it.
+
+:::plan
+Parry his first lunge with **LT** as the sword comes down, then press **RB**.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-chunks for=30-dungeon-1-giant}
+The **Titanite Chunks** go into the twinblades. Your sword doesn't use them.
+::::
+
+::::note{#wolf-blood-warden-note-gold for=31-dungeon-2-dusk}
+Give the **Xanthous Ashes** to the Shrine Handmaid on your next visit. She then sells **Gold Pine Resin** for the twinblades without limit, for 1,000 souls.
+
+The mimic's **2 Titanite Scales** are for your sword.
+::::
+
+::::note{#wolf-blood-warden-note-slab for=31-dungeon-2-siegward}
+This **Titanite Slab** is for the [Farron Greatsword](db:boss-weapons/boss-farron-greatsword), once it is at +4.
+::::
+
+::::note{#wolf-blood-warden-note-machete for=33-yhorm-trade}
+Give the machete no **Titanite Scales**. All of them are for your own sword.
+::::
+
+::::note{#wolf-blood-warden-note-aldrich for=36-aldrich-boss}
+Your sword does normal damage here. For fire, put **Charcoal Pine Resin** on the Sharp twinblades.
+::::
+
+::::note{#wolf-blood-warden-note-dancer for=37-dancer-boss}
+Use the big sword, or the Sharp twinblades with **Human Pine Resin**. She is weak to dark.
+
+:::plan
+Stay behind her, and never strike twice in her spin.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-garden for=39-garden-boss}
+Take the **Sharp twinblades** with **Gold Pine Resin**. Lightning hurts him most, and your sword takes no resin.
+::::
+
+::::note{#wolf-blood-warden-note-champion for=40-untended-boss}
+This is your best fight. Sword and dagger, no twinblades.
+
+:::plan
+Parry the halberd with **LT** as it comes down, then press **RB**. A few clean parries win his first half.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-armour for=42-castle-2-boss}
+He takes off about a third, and the twinblades would do worse. Stay with the big sword.
+::::
+
+::::note{#wolf-blood-warden-note-princes for=45-princes-boss}
+Use the big sword. The younger brother is soft to any plain blade.
+::::
+
+::::note{#wolf-blood-warden-note-storm for=47-peak-2-boss}
+Twinblades with **Gold Pine Resin** for the first half, then change to the big sword.
+
+:::plan
+Don't count on the parry here. Roll late and hit once.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-hawkwood for=48-dragon-duel-fight}
+He fights in your own style. Wear the [Life Ring](db:rings/ring-life-ring) if his strings kill you before you learn them.
+::::
+
+::::note{#wolf-blood-warden-note-cold for=51-ariandel-1-ready}
+The Bundles work on the Sharp twinblades, not on your sword.
+::::
+
+::::note{#wolf-blood-warden-note-gravetender for=53-gravetender-boss}
+Big sword for the man, **Sharp twinblades** with **Charcoal Pine Resin** for the second enemy.
+::::
+
+::::note{#wolf-blood-warden-note-friede for=54-friede-boss}
+Big sword for her. For the giant in the second part, the twinblades with **Gold Pine Resin** do well too.
+
+:::plan
+When she turns invisible, run to where she lands and sweep there at once.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-demons for=57-demon-prince-boss}
+Nothing to parry. Change the [Hornet Ring](db:rings/ring-hornet-ring) for the [Life Ring](db:rings/ring-life-ring). Leave Charcoal at home.
+::::
+
+::::note{#wolf-blood-warden-note-midir for=60-midir-boss}
+You can't parry him, and his body halves your damage. Big sword, and the Life Ring in place of the Hornet Ring.
+
+:::plan
+Sweep only at the head.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-halflight for=61-halflight-boss}
+This time **he** can parry **you**.
+
+:::plan
+Hit only after his strings.
+:::
+::::
+
+::::note{#wolf-blood-warden-note-gael for=62-gael-boss}
+He takes off about a third. The twinblades would do worse, so stay with the big sword and the roll.
+::::
+
+::::note{#wolf-blood-warden-note-swordgrass for=66-farm-ghrus-grass-offer}
+The **Old Wolf Curved Sword** needs 19 Strength and 25 Dexterity, so you can use it at once.
+::::
+
+::::note{#wolf-blood-warden-note-resins for=69-before-ng-check}
+Buy some **Gold Pine Resin** and **Charcoal Pine Resin** for the twinblades. The Handmaid loses her stock when the next journey starts. Keep **15 Titanite Scales** and a **Titanite Slab** for a second sword.
+::::
+
+::::note{#wolf-blood-warden-note-r2-darkwraith for=71-r2-high-wall-darkwraith}
+A good target for the dagger. Put the [Hornet Ring](db:rings/ring-hornet-ring) on: the stab after a parry gets much stronger.
+::::
+
+::::note{#wolf-blood-warden-note-r2-tree for=72-r2-settlement-boss}
+Take the **Sharp twinblades** with **Charcoal Pine Resin**. They don't burn by themselves any more.
+::::
+
+::::note{#wolf-blood-warden-note-r2-watchers for=75-r2-farron-boss}
+You now hold their own weapon. Your dagger can parry them. **Keep the soul** for the second sword.
+::::
+
+::::note{#wolf-blood-warden-note-r2-horace for=77-r2-catacombs-horace}
+He is slow and can be parried. Use the dagger.
+::::
+
+::::note{#wolf-blood-warden-note-r2-goblet for=77-r2-catacombs-boss}
+Blades still lose a third here. Expect to need more swings.
+::::
+
+::::note{#wolf-blood-warden-note-r2-city for=78-r2-irithyll-boss}
+Dagger ready for the first lunge, as last time.
+::::
+
+::::note{#wolf-blood-warden-note-r2-king for=81-r2-castle-king}
+**Sharp twinblades** with **Gold Pine Resin**.
+::::
+
+::::note{#wolf-blood-warden-note-r2-champion for=81-r2-castle-champion}
+Your best fight again. Use the [Farron Greatsword](db:boss-weapons/boss-farron-greatsword): the second sword can't parry.
+::::
+
+::::note{#wolf-blood-warden-note-r2-armour for=81-r2-castle-armour}
+Big sword again. He takes off about a third, and the twinblades would do worse.
+::::
+
+::::note{#wolf-blood-warden-note-r2-storm for=82-r2-archives-storm}
+Twinblades with **Gold Pine Resin** for the mount, big sword for the rider.
+::::
+
+::::note{#wolf-blood-warden-note-r2-sister for=83-r2-ariandel-boss}
+Big sword for her. Twinblades with **Gold Pine Resin** for the giant in part two, if you like.
+::::
+
+::::note{#wolf-blood-warden-note-r2-dragon for=85-r2-ringed-dragon}
+Nothing to parry. Life Ring in place of the Hornet Ring.
+::::
+
+::::note{#wolf-blood-warden-note-r3-tree for=92-r3-settlement-tree}
+**Sharp twinblades** with **Charcoal Pine Resin**.
+::::
+
+::::note{#wolf-blood-warden-note-r3-watchers for=93-r3-cathedral-watchers}
+Your dagger can parry them.
+::::
+
+::::note{#wolf-blood-warden-note-r3-city for=95-r3-irithyll-pontiff}
+Parry the first strike with the dagger, then stab.
+::::
+
+::::note{#wolf-blood-warden-note-r3-king for=96-r3-castle-oceiros}
+**Sharp twinblades** with **Gold Pine Resin**.
+::::
+
+::::note{#wolf-blood-warden-note-r3-champion for=96-r3-castle-champion}
+Take the [Farron Greatsword](db:boss-weapons/boss-farron-greatsword) for its dagger. The parry is the quickest way.
+::::
+
+::::note{#wolf-blood-warden-note-r3-storm for=97-r3-peak-king}
+Twinblades with **Gold Pine Resin** first, then a big sword for the rider.
 ::::
 
 :::step{#wolf-blood-warden-sword kind=prep priority=required est=7m after=21-before-catacombs-trade before=21-before-catacombs-spells at="Andre, Firelink Shrine" learn="hb:02-combat#parries-and-backstabs,hb:09-boss-souls#first-playthrough" grants="The sword and dagger this build is about"}

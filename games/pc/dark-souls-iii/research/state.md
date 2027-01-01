@@ -7,3 +7,4 @@
 
 ## Next
 - App change made here: `defaultOn` for mods (content-types.ts, GameMisc.tsx, Help.tsx, content-schema.md). Commit with this guide; content-types.ts also holds another session's edits, so stage only that hunk
+- Build tie-ins (rule of 2026-12-31): every build has checkpoints (`after=`, placed from phase-notes/level-pace.md). Notes (`::::note`) are written for all 14 builds. Not decoded: resistances of the Stray Demon and Halflight, so notes there follow the shared step
