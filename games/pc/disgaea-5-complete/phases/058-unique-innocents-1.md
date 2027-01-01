@@ -2,11 +2,11 @@
 id: 058-unique-innocents-1
 title: "Unique Innocents, round 1"
 spoilerTitle: "Unique Innocents, round 1"
-summary: "Choose a permanent carrier and start its Item God unique-Innocent collection."
+summary: "Defeat Item Gods to unlock selectable passive effects on one piece of gear."
 est: 90m
 ---
 
-Keep **one eligible carrier item** throughout these rounds. Unlocks belong to that item, cannot be moved to another item, and are not all active at once. This is collection progress, not an instruction to equip every newly found effect.
+Pick **one piece of gear to keep** (your carrier) and defeat Item Gods in its Item World to unlock **Unique Innocents**, passive effects for that item. Each unlock stays with that exact item and adds a choice at **Item Assembly**, where you can activate one effect at a time, such as **Flyer** to move over obstacles. Collecting the full set is part of the guide's 100% goal.
 
 ::area[At the base]{ends="you enter the carrier"}
 
