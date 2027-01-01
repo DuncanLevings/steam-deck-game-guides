@@ -4,9 +4,13 @@ Updated 2026-12-08. Bootstrapped from existing research notes and sources.md bec
 
 ## Status
 
-Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 25 verify flags stay open for play-time confirmation (to-confirm.md; 2026-12-17 count after the data retrofit).
+Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 26 verify flags stay open for play-time confirmation (to-confirm.md; 2026-12-17 count after the data retrofit).
 
-## Latest batch: first Lv9999 training progression (2026-12-28)
+## Latest batch: full Evility sets (2027-01-01)
+
+Phase 056 now has complete Unique and 17-slot Common sets for all five attackers, Android and the five supports, plus final 20-slot sets for the attackers and Android, per setup. Steps 063, 064, 068, 078, 082 and 174 point to them; handbook 07 and 24 updated (bonus kinds and caps). Majin has his own step (056-support-build-majin); the owner uses him in place of Metallia/Pram. One new verify: five Unique slots on two-native characters. Details in phase-notes/056-support-build.md.
+
+## Earlier batch: first Lv9999 training progression (2026-12-28)
 
 Owner play test corrected the Carnage training jump: normal Final Trial at 20 stars was faster than Carnage First Trial at 1 star around Lv6000, and Carnage Final Trial's first-clear enemies were not feasible. Phase 046 now starts with normal Final Trial and switches only for faster reliable EXP/min; phase 047 and handbook 23 follow the same progression. Details and limits in phase-notes/046-first-9999.md.
 

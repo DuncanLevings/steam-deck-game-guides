@@ -20,6 +20,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: [S22] 4.3 writes its sets as two groups of 10 (Commons 1 and Commons 2), which suggests not. No source in the library states the rule.
 - **Unchecked**: equip a 4-slot Evility with only 2 slots left in the first row. The written setups fit either way.
 
+### 056-support-build-attackers (five Unique slots?)
+- **Question**: Do characters with two built-in Uniques (Killia, Usalia, Christo) reach five Unique slots, or four?
+- **Tried**: [S22] 4.4 lists five Uniques for all three, both built-ins included. D70 p05 [S19] and the Steam 101 guide [S12] say everyone starts with one slot and gains three. Base `char.dat` [D03] gives all three two Uniques but holds no slot count.
+- **Unchecked**: the Evility menu on Killia before and after the bill. The picks are in priority order, so the set works with four.
+
 ### overlord-skill-animations (device test)
 - **Question**: Is Overlord Edition V3 what makes skill animations always skip, and does the quest hint's button still let a skipped skill count as watched?
 - **Seen 2026-12-18**: on the Deck with V3, animations always skip and the effects setting has no effect (owner).

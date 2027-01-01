@@ -16,7 +16,7 @@ Round 2 of the aptitude queue from [round 1](step:064-aptitude-1-runs): attacker
 **Prep:** the queue's current attacker on Super Overlord, healed, with its best gear and 10,000 Mana per bill.
 
 :::threats
-- Miss Evil fights on the board reel like any Chara World enemy. Her **first three defeats on each character** each give that character **+1 common Evility slot**.
+- Miss Evil fights on the board reel like any Chara World enemy. Her **first three defeats on each character** each give that character **+1 common Evility slot**. Fill the new slots from the [final sets](step:056-support-build-attackers).
 :::
 
 :::plan

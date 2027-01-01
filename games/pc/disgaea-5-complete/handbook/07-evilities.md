@@ -42,7 +42,7 @@ The menu shows Common slots as **two rows of 10**. Plan each row so its costs ad
 
 ### Unique slots, up to 4
 
-- **First:** built in, and it holds the character's own Unique Evility.
+- **First:** built in, and it holds the character's own Unique Evility. Some story characters, such as Killia, Christo and :spoiler[Usalia], have two of their own. One published build gives them five Uniques in all, so check how many slots theirs shows.
 - **Second:** after the main story, pass **Equip Unique Evility** at the **Strategy Assembly** for **10,000 Mana**. Pass it separately for each character.
 - **Third:** land the killing blow on the boss of :spoiler[**Attack of the Carnage Dimension → Overture of Downfall**]. See [the post-game step](step:045-carnage-dimension-overture).
 - **Fourth:** land the killing blow on the boss of :spoiler[**Evil God of Tyranny**], the last Carnage quest. See [its battle step](step:063-evil-god-void-dark).

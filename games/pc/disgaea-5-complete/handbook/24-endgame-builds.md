@@ -31,7 +31,12 @@ Useful on every support: **Softening Aura** (Slumber Cat rank 3) and, for Item W
 ## Damage builds
 
 - **Land Decimator** (Sage skill, Lv 150): hits **every enemy on the map**, each with about a 50% chance. It clears Item World floors and prisoner maps in one cast. Stand the supports around the Base Panel, and **don't move the Sage before casting**: an unmoved unit can act twice with Afternoon Tea. Level the skill as high as the Skill Shop allows without it getting too expensive.
-- **Stat stackers** for attackers: **Violence**, **Heavy Stance** (Dark Knight), **Greedy Disposition** (Nether Noble; needs 10+ digits of HL held), **Twin Heads** (Twin Dragon), **Purgatory**, **Desperation** (Felynn), **Assault Attack** (Valkyrie). Their total, with squads, stops at +100%.
+- **Full Evility sets** for all five attackers are in [the build step](step:056-support-build-attackers). They mix four kinds of bonus, because the kinds multiply each other while bonuses of one kind only add up:
+  - **Stats**, up to **+100%** with squads: **Heavy Stance**, **Unstable Power**, **Convert Force**, **Violence**, **Greedy Disposition** (+3% per digit of HL held)
+  - **Attack power**, up to **+200%**: **Desperation**, **Mana Scarcity**, **To the Death**, **Ambush**, **Elemental Force**, and **Angel Song** from supports
+  - **Damage**: **Assault Attack**, **Bushido**, **Bullying**, **Mass Blaster**, **Acceleration Shot**, **Head-to-Head**, **King's Dignity**, **Concentration**
+  - **Critical damage**: **Purgatory**
+- **Twin Heads** (Twin Dragon) attacks twice if the unit hasn't moved.
 - **Double Bladed** and **Double Bladed Plus** (Ability Squad) count a sub-weapon's stats too.
 - **Single-target bosses**: a mage with **Comet Disaster** (Izuna's Overload, learnable by bill), or Killia set up for counters.
 - The **Foot Soldier**, **Flatty** and **Elite Four** squads add stats or growth; Elite Four is for levelling after mastery.

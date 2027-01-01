@@ -17,7 +17,7 @@ For each attacker, open its status screen and check:
 2. **10M** level-up stats and **10M** extract stats.
 3. **300%** aptitude in its weapon.
 4. A maxed weapon and three **Carnage Trapezohedrons** at their maximum: item level **9999**, Kill Bonus and Training Bonus full (every stat bill greyed out).
-5. **20** Common Evility slots filled, every extra Unique Evility slot unlocked and filled.
+5. **20** Common Evility slots filled, every extra Unique Evility slot unlocked and filled, matching the unit's [final sets](step:056-support-build-attackers).
 6. **Statistician 900**, plus Manager and Mentor/Instructor stacks, on its gear.
 
 :::variant{when="vanilla"}

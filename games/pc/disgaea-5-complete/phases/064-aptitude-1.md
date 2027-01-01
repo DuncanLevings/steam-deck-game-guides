@@ -38,7 +38,7 @@ Done when: Super Overlord shows as a difficulty at the Chara Worlder.
 3. Once you've beaten her once, the **Challenge an Evil Person!** bill appears in the **Strategy Assembly**: **10,000 Mana**, and the senators lean in favor. Each pass makes her spawn on that character's next Super Overlord run. Pass it before each run until attacker 1 has its three wins.
 :::
 
-Done when: attacker 1 has beaten Miss Evil three times, so its three Miss Evil slots are open, and the Challenge an Evil Person! bill is available.
+Done when: attacker 1 has beaten Miss Evil three times, so its three Miss Evil slots are open and filled from the [final sets](step:056-support-build-attackers), and the Challenge an Evil Person! bill is available.
 ::::
 
 ::::step{#064-aptitude-1-runs at="Throughout the session" kind=grind priority=required est=60m achievement=i-love-board-game-night learn="hb:16-chara-world"}

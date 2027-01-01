@@ -17,3 +17,22 @@ EliteFour must already beL9 from051; do not regrind. AlchemyL8/90000EXP optional
 ## Sage and two-support preset (2026-12-30)
 
 Sage preset changed to match 050; evidence is in phase-notes/050-extracts-10m.md. Flora Beast rank 4 (Relaxation) isn't in 054's support list, so the step links the mastery method. Shaking Excitement equals Heavy Stance at 10 enemies (3% each against 30%).
+
+
+## Full 17- and 20-slot sets (2027-01-01)
+
+Supersedes the attacker and support presets above. Owner asked for complete sets instead of a list of picks.
+
+- 17 Commons = 5 + 7 levels + 5 Chara World, as rows of 10 and 7; 20 after Miss Evil. Every row was summed by script against data/evilities.json for base, Overlord and CD5E.
+- Stacking: stat, attack, damage and critical bonuses multiply each other [S83]. Stat Evilities cap at +100% and attack-power ones at +200% [S20 p03]. This is why To the Death sets on Killia take damage picks instead of more attack power.
+- Bases: [S22] 4.3 no-DLC Sage (Purgatory, Mana Scarcity, Ambush / Desperation, Boar Charge, Unstable Power, Bounty Hunter), 4.4 Usalia, 4.5 casters (Elemental Force, Magic Bundle), 4.3 supports (Softening Aura, Relaxation, Explorer / Tension Booster, Charismatic Novice or Licensed Caregiver). Acceleration Shot and Mass Blaster as the usual top Uniques [S83].
+- Own adaptations, calculated and not play-tested: Killia's row 2, caster Commons, Christo's Heavy Stance, Chimera's row 2, all Overlord and CD5E sets. Sources for those mods give no full sets.
+- Casters leave out Convert Force: it lowers resistances by 50%, which Elemental Force uses. Resistances from char.dat: Metallia 75% all, Pram 99% ice.
+- Charismatic Novice (6053): base Skill.dat 3 slots, Overlord 2, 500 Mana, owner class 620 (Emizel). Not in the generated database.
+- Uniques: two-native characters have five in [S22]; see to-confirm.
+
+## Majin (2027-01-01)
+
+Owner uses Majin in place of Metallia/Pram, so he has his own step. Overlord `Skill.dat` [D01], owner class 20500: Divine General (20500, permanent Revenge, no Overloads), God-Smashing Blow (20501, 2 slots, +50% power in Revenge), Scar-Writ Saga (20502, 1 slot, -25% damage taken), Crowned with Fury (20503, 2 slots, +30% stats), 1,000 Mana each. The three Commons are not in the generated database. Phase 028 had described them as part of his built-in Unique; corrected.
+
+Stat bonuses total +75% on turn 1, leaving room for squads under the +100% cap. To the Death is left out: it would remove his DEF for the whole battle, and God-Smashing Blow plus Angel Song supports already bring attack power near the +200% cap. Calculated, not play-tested.

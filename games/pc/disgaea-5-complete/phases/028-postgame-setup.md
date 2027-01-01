@@ -26,7 +26,7 @@ Done when: your five attackers and five supports are all on your roster and in t
 ### Overlord roster choices
 The mod's imported units can take attacker slots. **Majin** and **Android** can replace **Metallia** and **Pram**; they start from their join level, so the swap costs the training those two already have. Keep the **Sage** (Land Decimator), **Killia** and normal **Usalia**.
 
-- **Majin**: always in Revenge Mode (+30% stats, +50% power, 25% less damage taken), but can't Overload.
+- **Majin**: always in Revenge Mode, but can't Overload. His own Common Evilities add +30% stats, +50% attack power and 25% less damage taken; buy them at the Skill Shop. His [full set](step:056-support-build-majin) comes later.
 - **Android**: use **Firepower Mode** or **Nanite Shell**. **One-Woman Army** only works when she fights alone.
 - Other options: **Rutile** (an attacker who heals), **Battle Suit** (+40% stats, drains SP), **Stella** (her −25% aura also hits your own units).
 - **Geese**'s new **Soul Drain** (enemies −12%) can replace the Chimera as debuffer.
