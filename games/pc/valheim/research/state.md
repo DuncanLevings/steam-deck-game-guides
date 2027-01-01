@@ -12,6 +12,6 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Sources or private captures unavailable:
 - Next bounded investigation: results of the owner's Deck checks. achievement-methods.md is generated: edit source-notes/tools/ach-prose.md and run ach-assemble.cjs
 - Search/time budget and stopping condition:
-- Gate / owner checkpoint status: gate.md approved 2026-12-31; skeleton.md approved 2026-12-31; intake answered; loadout chosen (B plus EpicLoot); EpicLoot profile and other mod settings approved 2026-12-31; cover art outstanding
+- Gate / owner checkpoint status: gate.md approved 2026-12-31; skeleton.md approved 2026-12-31; intake answered; loadout chosen (B plus EpicLoot); EpicLoot profile and other mod settings approved 2026-12-31; cover art added 2027-01-01
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

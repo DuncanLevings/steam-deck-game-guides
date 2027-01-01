@@ -1,6 +1,6 @@
 # Intake: Valheim
 
-Status: answered 2026-12-31, except the mod choice (after the survey) and cover art. Lines marked *proposed* were not asked and stand unless the owner objects.
+Status: answered 2026-12-31, except the mod choice (after the survey). Lines marked *proposed* were not asked and stand unless the owner objects.
 
 - **Edition / version / DLC:** Steam, 1.0.32 (build 27032906, from the owner's install; version read from the game code). The only DLC the store lists is app 1620250 (contents not checked).
 - **Mods planned:** yes, all kinds including content mods (owner, 2026-12-31). **Loadout (owner, 2026-12-31): B plus EpicLoot**, 16 mods and 5 libraries, listed in game.json. The owner knows EpicLoot undercuts Very Hard at default settings; the tuned settings profile in research/loadout.md was approved by the owner on 2026-12-31, with the changes to the other three mods. Survey: research/mods.md
@@ -17,5 +17,5 @@ Status: answered 2026-12-31, except the mod choice (after the survey) and cover 
 - **Exploit policy:** standard
 - **Prior experience:** context only; local saves exist from an earlier version
 - **Starting point:** new character and new world (owner, 2026-12-31). Earlier kills don't count: secondary source, to confirm in Stage 2
-- **Cover art:** pending
+- **Cover art:** supplied by the owner 2027-01-01
 - **Extra spoiler notes:** not stated
