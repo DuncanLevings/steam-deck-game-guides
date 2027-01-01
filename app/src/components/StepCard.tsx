@@ -6,6 +6,7 @@ import { received, type GameProgress } from '../lib/store';
 import { activeVerify, skipImpacts, unmetRequires } from '../lib/content';
 import { changeStepStatus, pickOption, stepPath } from '../lib/actions';
 import { buildOf, pickKey } from '../lib/route';
+import { tieInOf, type TieIn } from '../lib/build-plan';
 import { useGestures, SWIPE_THRESHOLD } from '../lib/gestures';
 import { openSheet } from '../lib/ui';
 import { Html } from './Html';
@@ -18,6 +19,8 @@ interface Props {
   s: StepMeta;
   titleHtml: string;
   html: string;
+  /** The build's note on this step, once its file is loaded. */
+  noteHtml?: string;
   expanded: boolean;
   onToggle: () => void;
   /** Called when the step becomes done/skipped/later (by any route: button, swipe, sheet), not on mount. */
@@ -36,9 +39,10 @@ function atText(at: string | undefined, endsArea?: string): string | undefined {
   return rest ? rest[0].toUpperCase() + rest.slice(1) : undefined;
 }
 
-export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFinished, highlight, current, endsArea }: Props) {
+export function StepCard({ m, prog, s, titleHtml, html, noteHtml, expanded, onToggle, onFinished, highlight, current, endsArea }: Props) {
   const status = prog.steps[s.id]?.status;
   const at = atText(s.at, endsArea);
+  const tie = tieInOf(buildOf(m, prog.build), s.id);
 
   const prevStatus = useRef(status);
   useEffect(() => {
@@ -77,18 +81,30 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
           <h3 class="step-title"><Html inline html={titleHtml} m={m} prog={prog} /></h3>
           {endsArea && <p class="step-ends"><Icon name="pin" size={13} /> Last step in {endsArea}</p>}
           {at && <p class="step-at"><Icon name="clock" size={13} /> {at}</p>}
-          <Badges m={m} s={s} status={status} terms={prog.terms} />
+          <Badges m={m} s={s} status={status} terms={prog.terms} tied={!!tie} />
         </div>
         <button class="icon-btn step-more" aria-label="Step actions" onClick={openActions}>
           <Icon name="more" />
         </button>
       </header>
-      {expanded && <StepBody m={m} prog={prog} s={s} html={html} status={status} />}
+      {expanded && <StepBody m={m} prog={prog} s={s} html={html} status={status} tie={tie} noteHtml={noteHtml} />}
     </article>
   );
 }
 
-function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GameProgress; s: StepMeta; html: string; status?: string }) {
+/** What the character's build wants from this shared step: items it uses, goals due here, and its note. */
+function BuildTie({ m, prog, tie, noteHtml }: { m: GameManifest; prog: GameProgress; tie: TieIn; noteHtml?: string }) {
+  return (
+    <div class="build-tie" role="note" aria-label="For your build">
+      <p class="eyebrow"><Icon name="user" size={13} /> For your build</p>
+      {tie.uses.map((u, i) => <p key={i}>{u.slot && <strong>{u.slot}: </strong>}<Html inline html={u.item} m={m} prog={prog} /></p>)}
+      {tie.goals.map((g) => <p key={g.id}><strong>{prog.goals[g.id]?.status === 'done' ? 'Goal reached' : 'Goal due here'}: </strong><Html inline html={g.target} m={m} prog={prog} /></p>)}
+      {noteHtml && <Html html={noteHtml} m={m} prog={prog} />}
+    </div>
+  );
+}
+
+function StepBody({ m, prog, s, html, status, tie, noteHtml }: { m: GameManifest; prog: GameProgress; s: StepMeta; html: string; status?: string; tie?: TieIn; noteHtml?: string }) {
   const impacts = skipImpacts(m, prog, s.id);
   const missingReqs = unmetRequires(m, prog, s);
   const verify = activeVerify(s, prog.terms);
@@ -118,6 +134,7 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
         </details>
       )}
       {s.learn?.length ? <LearnChips m={m} learn={s.learn} /> : null}
+      {tie && <BuildTie m={m} prog={prog} tie={tie} noteHtml={noteHtml} />}
       <Html html={html} m={m} prog={prog} />
       {s.choice && <ChoiceButtons m={m} prog={prog} s={s} />}
       {(s.grants || showIfSkipped) && (

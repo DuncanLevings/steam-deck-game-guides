@@ -4,6 +4,7 @@ import { useState } from 'preact/hooks';
 import type { BuildGoal, BuildMeta, CompiledBuild, GameManifest, KeepItem } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { PlanRow } from '../components/PlanRow';
+import { BracketRow } from '../components/BracketRow';
 import { Html } from '../components/Html';
 import { Icon } from '../components/Icon';
 import { Loading } from '../components/Chrome';
@@ -250,16 +251,5 @@ function Stages({ m, prog, build, current, html }: GameViewProps & { build: Buil
         );
       })}
     </section>
-  );
-}
-
-function BracketRow({ m, prog, b, html, sub }: { m: GameManifest; prog: GameProgress; b: BuildMeta['brackets'][number]; html?: string; sub?: string }) {
-  return (
-    <PlanRow
-      done={prog.steps[b.id]?.status === 'done'} label={`Levels ${b.levels}`} title={`Levels ${b.levels}`} sub={sub}
-      onToggle={() => togglePlanItem(m.id, 'bracket', b.id)}
-    >
-      {html === undefined ? <Loading /> : <Html html={html} m={m} prog={prog} />}
-    </PlanRow>
   );
 }

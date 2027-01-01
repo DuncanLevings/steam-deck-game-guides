@@ -19,8 +19,8 @@ function IconBadge({ cls, icon, label }: { cls: string; icon: string; label: str
   return <span class={`badge ${cls}`} role="img" aria-label={label} title={label}><Icon name={icon} size={14} /></span>;
 }
 
-/** `terms`: the active when-terms (mods and the character's), route.ts → whenTerms. */
-export function Badges({ m, s, status, terms }: { m: GameManifest; s: StepMeta; status?: string; terms: readonly string[] }) {
+/** `terms`: the active when-terms (mods and the character's), route.ts → whenTerms. `tied`: the character's build has something to say here. */
+export function Badges({ m, s, status, terms, tied }: { m: GameManifest; s: StepMeta; status?: string; terms: readonly string[]; tied?: boolean }) {
   const mod = modLabel(m, s.when, terms);
   const build = s.build && m.characters?.builds?.find((b) => b.id === s.build);
   return (
@@ -34,6 +34,7 @@ export function Badges({ m, s, status, terms }: { m: GameManifest; s: StepMeta; 
       {s.risk && <IconBadge cls="b-risk" icon="skull" label="Death risk" />}
       {activeVerify(s, terms) && <IconBadge cls="b-verify" icon="help" label="Unverified" />}
       {build && <span class="badge b-build" title={`Added by the ${build.title} build`}><Icon name="user" size={13} /> Build</span>}
+      {tied && <IconBadge cls="b-build" icon="user" label="Matters for your build" />}
       {mod && <span class="badge b-mod"><Icon name="mod" size={13} /> {mod}</span>}
     </span>
   );

@@ -131,6 +131,8 @@ Format and rules: `content-schema.md` → Characters, passes and builds. A build
   - **Gear check** (required): what the character should be wearing by the end of the bracket, by slot or by stat.
   Use the game's exact names and link them to the databases. A respec is called out as its own item.
 - **Brackets match the level bands the build guide uses**, about 5–15 levels each; the player ticks one off when they reach its top level.
+- **Notes on shared steps** say only what is different for this build, never what the step already says. Lead with the action: "Use **Charcoal Pine Resin**. He resists magic." If the build changes nothing, write no note. Don't name a boss the step still hides.
+- **Checkpoints** reuse the bracket's text, so it must make sense read on the route: targets to have reached, not a history.
 - **Goal targets** read as a finished state: "Black Legion: Respected", "500 Aether Crystals", "[Bloodmane set](db:sets/bloodmane), upgraded". `unlocks` says what reaching it gives the build. Set `by` to the step or phase the build needs it before; leave it out when there is no deadline.
 - **Gear tiers**: per slot, one tier per stage, each with where it comes from (`via`) and a `fallback` the player can get without luck. Never leave a slot whose only source is a rare drop without a fallback.
 - **Detours** are ordinary steps and follow the step anatomy. A random-drop farm names the place and enemy, gives a time budget (`est`), and its `Done when` accepts the fallback: "Done when: the Scarab Shell drops, or after about 30 minutes, equip the fallback shield instead."

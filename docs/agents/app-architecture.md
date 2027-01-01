@@ -35,7 +35,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
   - required attributes are present
   - all link targets exist (`db:` / `step:` / `hb:` / `affects` / `requires` / `skipnote of=` / `learn`)
   - `when` expressions parse and reference declared mods
-  - games with `characters`: build IDs and `<build-id>-` prefixes, `after`/`before` anchors and goal `by` points exist, build `order` is legal under `opensAfter`, `picks` and `pick:` name real choices and options, `pass:` and `opt:` name real passes and options, `db:` links in builds resolve, and `ids.lock.json` covers pass-suffixed IDs, build steps, brackets and goals
+  - games with `characters`: build IDs and `<build-id>-` prefixes, `after`/`before` anchors and goal `by` points exist, build `order` is legal under `opensAfter`, `picks` and `pick:` name real choices and options, `pass:` and `opt:` name real passes and options, `db:` links in builds resolve, and `ids.lock.json` covers pass-suffixed IDs, build steps, brackets, notes and goals; checkpoints (`after=` on brackets) follow the route
   - coverage is complete for vanilla and each declared mod
   - the `phases`/`handbook` lists match the files
   - media budgets hold
@@ -164,6 +164,7 @@ Each part is usable on its own and leaves packs without `characters` unchanged. 
 5. **Account coverage** (built 2026-12-18): coverage `scope`; an account-scope item is done once any character's done steps (or `account.steps`) include one of its steps. Removing a character folds its done steps into `account.steps`, so earned achievements stay earned. The progress dashboard shows account-wide and this-character totals.
 6. **Build tab, loot watch and keep list** (built 2026-12-21): a **Build** nav tab for games with `characters` holds the character page (the route no longer shows the current bracket); `::::loot` blocks in build files (`BuildMeta.loot`, HTML in `builds/<id>.json`); `keep.json` compiled into the manifest's `keep`; kept ticks in the game record's `kept` (added with a default by `migrate`, so no schema bump), merged by sync, import and export like account steps. `lib/build-plan.ts` places the player at the phase of the next step: the loot block covering it is current, and the keep list shows items at or after it.
 7. **How to play** (built 2026-12-21): `::::play` blocks in build files (`BuildMeta.play`, HTML in `builds/<id>.json`), one for every stage and at most one per stage. `playByStage` in `lib/build-plan.ts` opens the current stage's block (the current bracket's stage), lists the every-stage block above it (open only when no stage block is current) and marks the rest Earlier or Later.
+8. **Route tie-ins** (built 2026-12-31): `after=` on brackets and `::::note` blocks in build files (`BuildMeta.notes`, HTML in `builds/<id>.json`), and `BuildMeta.uses`, derived by the compiler from gear `via` and "Equip if found" links. `tieInOf` and `checkpoints` in `lib/build-plan.ts` place them; `StepCard` and `PhaseView` show them. No new progress: checkpoints use the bracket's tick.
 
 ## Desktop preview mode
 

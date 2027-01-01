@@ -681,6 +681,12 @@ label.setting-row { flex-wrap: nowrap; cursor: pointer; }
 .stage { margin-top: 0.5rem; }
 .stage > summary { display: flex; flex-direction: column; justify-content: center; min-height: var(--tap); cursor: pointer; list-style: none; }
 .stage > summary::-webkit-details-marker { display: none; }
+/* Build tie-ins on the route: the box inside a shared step, and checkpoint rows between steps. */
+.build-tie { margin: 0.75rem 0; padding: 0.45rem 0.75rem; border: 1px dashed var(--accent); border-radius: 6px; font-size: 0.92rem; }
+.build-tie p, .build-tie ul { margin: 0.2rem 0; }
+.build-tie .eyebrow .icon { vertical-align: -2px; }
+.checkpoint { margin: 0.5rem 0; }
+.checkpoint > .plan-row { border-style: dashed; border-color: var(--accent); }
 .gear-card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 0.5rem 0.85rem; }
 .gear-card + .gear-card { margin-top: 0.5rem; }
 .gear-card h3 { margin: 0.2rem 0; font-size: 1rem; }

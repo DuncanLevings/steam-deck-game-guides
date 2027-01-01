@@ -171,8 +171,12 @@ Rolled out in parts (`app-architecture.md` → Characters and builds rollout); a
 - **Goals** (built): a chip in the top bar after the character chip with the number of open goals and a trophy icon; when one is overdue it turns the warning colour and shows the warning icon. It opens the Build tab. Hidden when no goal is open.
 - **Build and options** (built): in the character list's Playing as section, a radio list (No build, then each build with its summary) and option checkboxes. Changing the build has an undo toast and keeps every checkmark. Each character row shows its build.
 - **Build badge** (built) on steps a build inserted, so build detours are distinguishable from the shared route. Suggested skips from the build show a "Build: skip" note with its reason and the usual Skip button.
+- **Build tie-ins on the route** (built 2026-12-31; only with a build chosen):
+  - **"For your build" box** in an open shared step, above its text: the items the build uses from there (with their slot), goals due at the step, and the build's note. Dashed accent outline. A collapsed step with one shows an icon-only user badge.
+  - **Checkpoint row**: "Build check: Levels 10–21", collapsed, dashed accent outline, one row high. It shares its tick with the Build tab. After the step or phase it's anchored to; after an area's last step it sits below the band, so it stays visible when the area folds.
+  - **Goals due in this phase**: one line above the steps with the open goals and a link to the Build tab. Gone once they're ticked.
 - **Choice steps** (built) show one full-width button per option in the body; the build's pick is marked and comes first. Picking needs no confirmation; the undo toast reverts it.
-- **Build tab** (built 2026-12-21; `#/g/:game/build`): everything about the character lives here, never on the route page (owner rule, `guide-authoring.md` → Loot and build games). A **Build** tab (user icon) sits second in the game nav, after Route, in games with `characters` only, so those games have six tabs. Six fit at the floor preset: the left rail has 632 px for tabs of 48–72 px, the portrait bottom bar shares its width in equal columns, and nav labels are fixed-size, so the largest font doesn't change them. Top to bottom:
+- **Build tab** (built 2026-12-21; `#/g/:game/build`): the full plan for the character lives here; the route carries only the tie-ins above (owner rule, `guide-authoring.md` → Loot and build games). A **Build** tab (user icon) sits second in the game nav, after Route, in games with `characters` only, so those games have six tabs. Six fit at the floor preset: the left rail has 632 px for tabs of 48–72 px, the portrait bottom bar shares its width in equal columns, and nav labels are fixed-size, so the largest font doesn't change them. Top to bottom:
   1. **Character row**: the active character, build (or "No build: tap to pick one") and the pass of the next step; opens the character list.
   2. **How to play**: the build's play block for every stage as a one-row item, then the current stage's block (the current bracket's stage) open, then the other stages' blocks as one-row "Earlier"/"Later" items; all open in place. The every-stage block opens by itself only when no stage block is current, so the bracket stays near the top at the floor preset. Not checkable. It sits above the bracket because it's what the player reads mid-fight; the build's summary and masteries line sit just above it.
   3. **Current bracket**: one collapsed checkable row, opening in place. Its check circle ticks the bracket.
@@ -183,7 +187,7 @@ Rolled out in parts (`app-architecture.md` → Characters and builds rollout); a
   8. **Sources** of the build.
   
   With no build the page shows the character row, one line saying how to pick a build, and the keep list.
-- The in-app help covers characters, builds, the Build tab, how to play, brackets, the loot watch, the keep list, goals, choices, account-wide goals and the Build badge (hard rule 9).
+- The in-app help covers characters, builds, the Build tab, how to play, brackets, the loot watch, the keep list, goals, choices, account-wide goals, the Build badge and the route tie-ins (hard rule 9).
 
 ## Progress dashboard
 

@@ -1,7 +1,7 @@
 // game.json → characters, and build files (builds/<id>.md): parsing and validation (content-schema.md → Characters, passes and builds).
 import fs from 'node:fs';
 import path from 'node:path';
-import type { BuildGoal, BuildMeta, ChoiceDef, CompiledBuild, KeepItem, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
+import type { BuildGoal, BuildMeta, BuildUse, ChoiceDef, CompiledBuild, KeepItem, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
 import { buildPhases } from '../../app/src/lib/build-route.ts';
 import { parseMarkdown } from './markdown.ts';
 import { toString } from 'mdast-util-to-string';
@@ -75,7 +75,8 @@ export interface BuildsInput {
   compileStep: (node: any, id: string, phaseId: string, sw: string) => PhaseBlock;
   /** Markdown → inline HTML / block HTML, with links checked like any other content. */
   render: (md: string, where: string, prefix: string) => string;
-  renderBody: (nodes: any[], where: string, prefix: string) => string;
+  /** ladder: allows :::threats and :::plan, so a note on a tough fight can hide how to fight it. */
+  renderBody: (nodes: any[], where: string, prefix: string, ladder?: boolean) => string;
   /** Display name of a bare "db:", "step:" or "hb:" reference. */
   refLabel: (ref: string) => string | undefined;
 }
@@ -99,6 +100,28 @@ function sectionLabels(node: any): string[] {
 
 function missingSections(labels: string[], kind: keyof typeof SECTIONS): string[] {
   return Object.entries(SECTIONS[kind]).filter(([, re]) => !labels.some((l) => re.test(l))).map(([name]) => name);
+}
+
+const isShared = (steps: Record<string, StepMeta>, id: string | undefined) => !!id && !!steps[id] && !steps[id].build;
+
+/** Item names a loot block's "Equip if found" links to route steps. Links that name a place or a quest are left out:
+ *  they start in lower case, follow a preposition ("from the [house](step:…)") or stand in brackets after the item. */
+function equipLinks(node: any): { step: string; label: string }[] {
+  const out: { step: string; label: string }[] = [];
+  for (const l of (node.children ?? []).filter((c: any) => c.type === 'list')) for (const item of l.children) {
+    const inline: any[] = item.children?.[0]?.children ?? [];
+    if (inline[0]?.type !== 'strong' || !SECTIONS.loot['Equip if found'].test(toString(inline[0]))) continue;
+    inline.forEach((n, i) => {
+      if (n.type !== 'link' || !n.url.startsWith('step:')) return;
+      const label = toString(n);
+      const lead = inline[i - 1]?.type === 'text' ? inline[i - 1].value : '';
+      const before = inline.slice(0, i).map((x) => toString(x)).join('');
+      if (before.lastIndexOf('(') > before.lastIndexOf(')')) return;
+      if (/^[a-z]/.test(label) || /\b(from|in|at|of|by|after|during)( the)? $/i.test(lead)) return;
+      out.push({ step: n.url.slice(5), label });
+    });
+  }
+  return out;
 }
 
 /** Compiles every build listed in game.json. Build steps go into `steps`; their HTML into the returned blocks. */
@@ -133,7 +156,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
       masteries: Array.isArray(fm.masteries) ? fm.masteries.map(String) : undefined,
       sources, online: fm.online ? String(fm.online) : undefined,
       order, picks: readPicks(fm.picks, where, errors, chars), skip: [], steps: [],
-      stages: [], brackets: [], goals: [], gear: [], loot: [], play: [],
+      stages: [], brackets: [], goals: [], gear: [], loot: [], play: [], notes: [], uses: [],
     };
     for (const x of Array.isArray(fm.skip) ? fm.skip as any[] : []) {
       if (!x?.step || !steps[x.step] || steps[x.step].build) errors.push(`${where}: skip names unknown shared step "${x?.step}"`);
@@ -142,11 +165,13 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     }
     if (fm.skip !== undefined && !Array.isArray(fm.skip)) errors.push(`${where}: skip must be a list of { step, why }`);
 
-    // Body: brackets, loot and play blocks, and inserted steps.
+    // Body: brackets, loot, play and note blocks, and inserted steps.
     const blocks: PhaseBlock[] = [];
     const brackets: CompiledBuild['brackets'] = [];
     const loot: CompiledBuild['loot'] = [];
     const play: CompiledBuild['play'] = [];
+    const notes: CompiledBuild['notes'] = [];
+    const equips: { step: string; label: string }[] = [];
     const ids = new Set<string>();
     const playLabels = new Map<string | undefined, string[]>();
     const needs = (node: any, kind: 'bracket' | 'loot', blockId: string) => {
@@ -167,7 +192,8 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         if (!meta.stages.some((x) => x.id === a.stage)) errors.push(`${where} bracket "${a.id}": stage "${a.stage}" is not in stages`);
         if (!a.levels) errors.push(`${where} bracket "${a.id}": needs levels= (e.g. levels="30–40")`);
         needs(node, 'bracket', a.id);
-        meta.brackets.push({ id: a.id, stage: a.stage, levels: a.levels ?? '' });
+        if (a.after && !isShared(steps, a.after) && !phaseIds.has(a.after)) errors.push(`${where} bracket "${a.id}": after= "${a.after}" is not a shared step or phase (repeated phases take a pass suffix)`);
+        meta.brackets.push({ id: a.id, stage: a.stage, levels: a.levels ?? '', ...(a.after ? { after: a.after } : {}) });
         brackets.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} bracket "${a.id}"`, a.id) });
         continue;
       }
@@ -176,6 +202,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         if (!ownId(a.id, 'loot')) continue;
         for (const k of ['from', 'to']) if (!phaseIds.has(a[k])) errors.push(`${where} loot "${a.id}": ${k}= "${a[k] ?? ''}" is not a phase (repeated phases take a pass suffix)`);
         needs(node, 'loot', a.id);
+        equips.push(...equipLinks(node));
         meta.loot.push({ id: a.id, from: a.from ?? '', to: a.to ?? '' });
         loot.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} loot "${a.id}"`, a.id) });
         continue;
@@ -189,7 +216,17 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
         play.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} play "${a.id}"`, a.id) });
         continue;
       }
-      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket, ::::loot, ::::play and :::step blocks`); continue; }
+      if (node.type === 'containerDirective' && node.name === 'note') {
+        const a: Record<string, string> = node.attributes ?? {};
+        if (!ownId(a.id, 'note')) continue;
+        const nw = `${where} note "${a.id}"`;
+        if (!isShared(steps, a.for)) errors.push(`${nw}: for= "${a.for ?? ''}" is not a shared step (repeated phases take a pass suffix)`);
+        else if (meta.notes.some((n) => n.step === a.for)) errors.push(`${nw}: step "${a.for}" already has a note from this build`);
+        meta.notes.push({ id: a.id, step: a.for ?? '' });
+        notes.push({ id: a.id, html: input.renderBody(node.children ?? [], nw, a.id, true) });
+        continue;
+      }
+      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket, ::::loot, ::::play, ::::note and :::step blocks`); continue; }
       const a: Record<string, string> = node.attributes ?? {};
       const sid = a.id;
       const sw = `${where} step "${sid ?? '?'}"`;
@@ -215,9 +252,11 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     }
     readGoals(input, fm, meta, where, ownId, phaseIds);
     readGear(input, fm, meta, where);
+    meta.uses = readUses(input, fm, meta, equips, where);
     checkRoute(meta, phases, steps, where, errors);
+    checkTieIns(meta, phases, steps, where, errors, warnings);
     metas.push(meta);
-    compiled.push({ id, blocks, brackets, loot, play });
+    compiled.push({ id, blocks, brackets, loot, play, notes });
   }
   return { metas, compiled };
 }
@@ -283,6 +322,63 @@ function checkPlay(build: BuildMeta, where: string, errors: string[], stageAt: (
       errors.push(`${where} play "${p.id}": ${p.stage === prev.stage ? `stage "${p.stage}" already has a play block` : 'play blocks must follow the order of stages'}`);
     }
   });
+}
+
+/** Longest run of phases a build may leave without a word before the validator warns. */
+const MAX_QUIET_PHASES = 5;
+
+/** The build must show up along the route (guide-authoring.md → Build tie-ins): every bracket has a checkpoint, in route
+ *  order, and no long stretch passes without a note, checkpoint, item, goal or inserted step. */
+function checkTieIns(build: BuildMeta, phases: PhaseMeta[], steps: Record<string, StepMeta>, where: string, errors: string[], warnings: string[]) {
+  const routed = buildPhases(phases, steps, build);
+  const flat = routed.flatMap((p) => [...p.steps, p.id]); // a phase anchor means its end
+  let last = -1;
+  for (const b of build.brackets) {
+    if (!b.after) continue;
+    const at = flat.indexOf(b.after);
+    if (at < 0) continue;
+    if (at < last) errors.push(`${where} bracket "${b.id}": after= "${b.after}" comes before the previous bracket's checkpoint on this build's route`);
+    last = Math.max(last, at);
+  }
+  const unplaced = build.brackets.filter((b) => !b.after).length;
+  if (unplaced) warnings.push(`${where}: ${unplaced} of ${build.brackets.length} brackets have no after=, so they don't show as checkpoints on the route`);
+  const phaseOf = (id: string) => steps[id]?.phase ?? id;
+  const busy = new Set([
+    ...build.brackets.flatMap((b) => b.after ?? []), ...build.notes.map((n) => n.step), ...build.uses.map((u) => u.step),
+    ...build.goals.flatMap((x) => x.by ?? []), ...build.steps, ...build.skip.map((x) => x.step),
+  ].map(phaseOf));
+  const quiet: string[] = [];
+  let run: PhaseMeta[] = [];
+  const close = () => { if (run.length > MAX_QUIET_PHASES) quiet.push(`${run[0].id} to ${run[run.length - 1].id}`); run = []; };
+  for (const p of routed) if (busy.has(p.id)) close(); else run.push(p);
+  close();
+  if (quiet.length) warnings.push(`${where}: the route says nothing about this build for more than ${MAX_QUIET_PHASES} phases in a row: ${quiet.join('; ')}`);
+}
+
+/** Shared steps that give the build something: the gear plan's via links, then the loot blocks' item links.
+ *  A loot link naming one piece of a gear tier narrows that tier to the piece. */
+function readUses(input: BuildsInput, fm: Record<string, unknown>, meta: BuildMeta, equips: { step: string; label: string }[], where: string): BuildUse[] {
+  const { steps } = input;
+  const out: BuildUse[] = [];
+  // Two tiers of one slot from the same step ("Staff", then "Staff, +3 or more") read as one line: the fuller one.
+  const add = (u: BuildUse) => {
+    const same = out.find((x) => x.step === u.step && x.slot === u.slot && (x.item.startsWith(u.item) || u.item.startsWith(x.item)));
+    if (!same) out.push(u);
+    else if (u.item.length > same.item.length) same.item = u.item;
+  };
+  const left = new Set(equips.filter((e) => isShared(steps, e.step)));
+  (Array.isArray(fm.gear) ? fm.gear as any[] : []).forEach((g, gi) => (Array.isArray(g?.tiers) ? g.tiers as any[] : []).forEach((t, ti) => {
+    const tier = meta.gear[gi]?.tiers[ti];
+    if (!tier) return;
+    for (const [, step] of String(t?.via ?? '').matchAll(/\bstep:([a-z0-9@-]+)/g)) {
+      if (!isShared(steps, step)) continue;
+      const named = [...left].filter((e) => e.step === step && tier.item.includes(e.label));
+      for (const e of named) { left.delete(e); add({ step, item: input.render(e.label, where, `${meta.id}-use`), slot: String(g.slot) }); }
+      if (!named.length) add({ step, item: tier.item, slot: String(g.slot) });
+    }
+  }));
+  for (const e of left) add({ step: e.step, item: input.render(e.label, where, `${meta.id}-use`) });
+  return out;
 }
 
 type OwnId = (x: unknown, what: string) => boolean;

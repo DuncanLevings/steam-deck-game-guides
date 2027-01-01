@@ -50,18 +50,18 @@ gear:
 - **Bosses:** cast Ward first, then open with Dawn Strike.
 ::::
 
-::::bracket{#slime-slayer-l-01-06 stage=levelling levels="1–6"}
+::::bracket{#slime-slayer-l-01-06 stage=levelling levels="1–6" after=01-first-steps}
 - **Skills:** put every point into Light Bolt.
 - **Attributes:** Spirit only.
 - **Gear check:** a staff or wand in the main hand.
 ::::
 
-::::bracket{#slime-slayer-l-07-12 stage=levelling levels="7–12"}
+::::bracket{#slime-slayer-l-07-12 stage=levelling levels="7–12" after=03-trial-caves@normal}
 - **Skills:** Light Bolt to 5, then Ward.
 - **Gear check:** the light charm equipped.
 ::::
 
-::::bracket{#slime-slayer-f-12 stage=final levels="12+"}
+::::bracket{#slime-slayer-f-12 stage=final levels="12+" after=03-trial-caves@hard}
 - **Skills:** respec into Dawn Strike once the Dawn Blade is equipped.
 - **Gear check:** the Dawn Blade and light-resistance armour.
 ::::
@@ -76,6 +76,10 @@ gear:
 - **Look for:** the :spoiler[Dawn Blade] on the tower floors; light-resistance armour for the warden.
 - **Equip if found:** nothing else here beats the blade.
 - **Swap when:** the blade drops; switch the build to its final stage.
+::::
+
+::::note{#slime-slayer-note-sword for=02-the-tower-sword}
+This is the build's final weapon. Equip it at once and switch to Dawn Strike.
 ::::
 
 :::step{#slime-slayer-gel kind=grind priority=recommended est=15m after=01-first-steps-slime-grind grants="Slime Gel for the light charm"}

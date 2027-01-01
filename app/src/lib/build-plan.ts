@@ -1,6 +1,6 @@
 // A build's plan against the character's progress: current stage and bracket, goals that are due, catch-up,
 // the loot watch for where the player is, how to play the build at this stage, and the keep list.
-import type { BuildGoal, BuildMeta, GameManifest, KeepItem, StepMeta } from '../content-types';
+import type { BuildGoal, BuildMeta, BuildUse, GameManifest, KeepItem, PhaseMeta, StepMeta } from '../content-types';
 import type { GameProgress } from './store';
 import { isSettled, nextStep, phaseIndex, visibleSteps } from './content';
 import { evalWhen } from './when';
@@ -39,6 +39,12 @@ export function passed(m: GameManifest, prog: GameProgress, id: string): boolean
   return target >= 0 && target < at;
 }
 
+/** A bracket's range as a title: "Levels 30–40", "Level 100", or the build's own words ("50 trait points and up"). */
+export function bracketTitle(levels: string): string {
+  if (/^\d+$/.test(levels)) return `Level ${levels}`;
+  return /^\d+([–-]\d+|\+| and up)$/.test(levels) ? `Levels ${levels}` : levels;
+}
+
 export function goalOverdue(m: GameManifest, prog: GameProgress, g: BuildGoal): boolean {
   return !prog.goals[g.id] && !!g.by && passed(m, prog, g.by);
 }
@@ -71,6 +77,29 @@ export function lootByPlace(m: GameManifest, prog: GameProgress, build: BuildMet
     if (phaseIndex(m, l.to) < at) out.earlier.push(l);
     else if (phaseIndex(m, l.from) > at) out.later.push(l);
     else out.current = l;
+  }
+  return out;
+}
+
+/** What the build has to say about a shared step: items it uses from there, goals due there, and its note's id. */
+export interface TieIn { uses: BuildUse[]; goals: BuildGoal[]; note?: string }
+
+export function tieInOf(build: BuildMeta | undefined, stepId: string): TieIn | undefined {
+  if (!build) return undefined;
+  const uses = build.uses.filter((u) => u.step === stepId);
+  const goals = build.goals.filter((g) => g.by === stepId);
+  const note = build.notes.find((n) => n.step === stepId)?.id;
+  return uses.length || goals.length || note ? { uses, goals, note } : undefined;
+}
+
+/** The brackets that show as checkpoint rows in a phase, by the visible step they follow.
+ *  Those anchored to the phase, or to a step this character doesn't see, come at its end (key ''). */
+export function checkpoints(m: GameManifest, build: BuildMeta | undefined, phase: PhaseMeta, visible: StepMeta[]): Map<string, Bracket[]> {
+  const out = new Map<string, Bracket[]>();
+  for (const b of build?.brackets ?? []) {
+    if (!b.after || (m.steps[b.after]?.phase ?? b.after) !== phase.id) continue;
+    const key = visible.some((s) => s.id === b.after) ? b.after : '';
+    out.set(key, [...(out.get(key) ?? []), b]);
   }
   return out;
 }

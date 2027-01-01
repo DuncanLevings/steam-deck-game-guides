@@ -1,4 +1,5 @@
 // npm run validate — checks every content pack and theme family. Exit code 1 on any error.
+// npm run validate -- <slug> […] checks only those packs, for quick checks while writing.
 import path from 'node:path';
 import { compilePack, findPacks, validateThemes, ROOT } from './lib/pack.ts';
 import { checkResearchIds } from './lib/research-ids.ts';
@@ -13,7 +14,10 @@ errorCount += themes.errors.length;
 const ids = new Map<string, string>();
 // Versions of one game (variant.of) must agree on group title and platform, with distinct labels.
 const groups = new Map<string, { ofTitle: string; platform: string; labels: Set<string> }>();
-for (const dir of findPacks()) {
+const only = process.argv.slice(2);
+const packs = findPacks().filter((d) => !only.length || only.includes(path.basename(d)));
+for (const slug of only) if (!packs.some((d) => path.basename(d) === slug)) { console.error(`✖ no pack named "${slug}"`); errorCount++; }
+for (const dir of packs) {
   const pack = compilePack(dir);
   pack.errors.push(...checkResearchIds(dir));
   const name = path.relative(ROOT, dir).replaceAll('\\', '/');

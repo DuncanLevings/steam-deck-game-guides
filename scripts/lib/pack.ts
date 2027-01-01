@@ -457,8 +457,8 @@ export function compilePack(dir: string): CompiledPack {
       allRefs.push({ ctx, file: where });
       return renderInline(md, ctx);
     },
-    renderBody: (nodes, where, prefix) => {
-      const ctx = newCtx(gameId, where, prefix, errors);
+    renderBody: (nodes, where, prefix, ladder) => {
+      const ctx = newCtx(gameId, where, prefix, errors, ladder);
       allRefs.push({ ctx, file: where });
       return renderNodes(nodes, ctx);
     },
@@ -612,8 +612,8 @@ export function compilePack(dir: string): CompiledPack {
   // ---- ID lock (permanence)
   // Every copy of a written phase file is published.
   const writtenIdx = g.writtenThrough ? phaseIds.indexOf(g.writtenThrough) : -1;
-  // Build brackets, goals, loot and play blocks, and keep entries, are permanent too: progress or the ids.lock is keyed on them.
-  const planIds = [...builds.flatMap((b) => [...b.brackets, ...b.goals, ...b.loot, ...b.play].map((x) => x.id)), ...(keep ?? []).map((x) => x.id)];
+  // Build brackets, goals, loot, play and note blocks, and keep entries, are permanent too: progress or the ids.lock is keyed on them.
+  const planIds = [...builds.flatMap((b) => [...b.brackets, ...b.goals, ...b.loot, ...b.play, ...b.notes].map((x) => x.id)), ...(keep ?? []).map((x) => x.id)];
   const publishedStepIds = [...phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps), ...builds.flatMap((b) => b.steps), ...planIds];
   const lockFile = path.join(dir, 'ids.lock.json');
   if (fs.existsSync(lockFile)) {

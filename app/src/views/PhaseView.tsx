@@ -1,23 +1,30 @@
 // A phase: sticky header with progress, intro, then step cards grouped into area bands.
 // Opens on the target step or the first incomplete one.
+import { Fragment } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { StepCard } from '../components/StepCard';
+import { BracketRow } from '../components/BracketRow';
 import { AreaBand, AreaStrip } from '../components/AreaBand';
 import { Html } from '../components/Html';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
-import { useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, nextStep, type AreaGroup } from '../lib/content';
+import { useAsync, loadBuild, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, nextStep, type AreaGroup } from '../lib/content';
 import type { PhaseBlock, StepMeta } from '../content-types';
 import { markPhaseReached, revealSpoilers } from '../lib/store';
 import { navigate } from '../lib/router';
 import { savedPlace, useReadingPlace } from '../lib/reading';
-import { loadRoutedPhase } from '../lib/route';
+import { buildOf, loadRoutedPhase } from '../lib/route';
+import { bracketTitle, checkpoints, tieInOf } from '../lib/build-plan';
 
 export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseId: string; stepId?: string }) {
   const phase = m.phases.find((p) => p.id === phaseId);
   // Keyed on the step list too: a build change inserts or removes steps here.
   const res = useAsync(() => loadRoutedPhase(m, phaseId), [m.id, phaseId, phase?.steps.join()]);
+  const build = buildOf(m, prog.build);
+  // The build's notes and checkpoint text; the page shows without waiting for them.
+  const plan = useAsync(() => (build ? loadBuild(m.id, build.id) : Promise.resolve(undefined)), [m.id, build?.id]).data;
+  const noteHtml = (id: string) => plan?.notes.find((n) => n.id === tieInOf(build, id)?.note)?.html;
   const [expanded, setExpanded] = useState(() => new Set(savedPlace(m.id)?.expanded));
   // Areas the player opened or closed by hand; cleared when the route moves into another area.
   const [areaOverride, setAreaOverride] = useState(() => new Map(savedPlace(m.id)?.areas));
@@ -42,7 +49,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   const revealStep = (id: string) => {
     const b = res.data?.blocks.find((x) => x.type === 'step' && x.id === id);
     if (b?.type !== 'step') return;
-    const keys = [...(b.titleHtml + b.html).matchAll(/data-sp="([^"]+)"/g)].map((x) => x[1]);
+    const keys = [...(b.titleHtml + b.html + (noteHtml(id) ?? '')).matchAll(/data-sp="([^"]+)"/g)].map((x) => x[1]);
     if (keys.length) revealSpoilers(m.id, keys);
   };
 
@@ -56,6 +63,11 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     const atStart = focusId === visible[0]?.id && !visible.some((s) => prog.steps[s.id]);
     if (stepId && !atStart) requestAnimationFrame(() => document.getElementById(`step-${focusId}`)?.scrollIntoView({ block: 'start' }));
   }, [res.data, phaseId, stepId]);
+
+  // The build's note arrives on its own: reveal its spoilers too when it belongs to the open current step.
+  useEffect(() => {
+    if (plan && focusId && focusId === currentId) revealStep(focusId);
+  }, [plan, res.data]);
 
   if (!phase || !phaseVisible(phase, prog.terms)) {
     return <GamePage m={m} prog={prog} title="Not found" back={`/g/${m.id}/route`}><p>This phase isn't part of your current mod setup.</p></GamePage>;
@@ -108,17 +120,27 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     setExpanded((prev) => new Set(prev).add(s.id));
     requestAnimationFrame(() => document.getElementById(`step-${s.id}`)?.scrollIntoView({ block: 'start' }));
   };
+  const checks = checkpoints(m, build, phase, visible);
+  const checkRows = (after: string) => checks.get(after)?.map((b) => (
+    <div key={b.id} class="checkpoint">
+      <BracketRow m={m} prog={prog} b={b} html={plan?.brackets.find((x) => x.id === b.id)?.html}
+        title={`Build check: ${bracketTitle(b.levels)}`} sub={build!.stages.find((s) => s.id === b.stage)?.title} />
+    </div>
+  ));
+  const goalsDue = build?.goals.filter((g) => g.by === phase.id && !prog.goals[g.id]) ?? [];
   const renderBlock = (b: PhaseBlock, i: number, endsArea?: { id: string; title: string }) => {
     if (b.type === 'html') return <Html key={i} html={b.html} m={m} prog={prog} />;
     if (b.type === 'area' || !visibleIds.has(b.id)) return null;
-    return (
+    const card = (
       <StepCard
-        key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html}
+        key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html} noteHtml={noteHtml(b.id)}
         expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} onFinished={() => advanceFrom(b.id)}
         highlight={b.id === stepId} current={b.id === currentId}
         endsArea={endsArea?.id === b.id ? endsArea.title : undefined}
       />
     );
+    // After an area's last step the checkpoint goes below the band, which folds once that step is done.
+    return checks.has(b.id) && endsArea?.id !== b.id ? <Fragment key={b.id}>{card}{checkRows(b.id)}</Fragment> : card;
   };
   const idx = m.phases.indexOf(phase);
   const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.terms));
@@ -148,17 +170,24 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
       {!res.data ? <Loading /> : (
         <>
           <AreaStrip groups={groups} />
+          {goalsDue.length > 0 && (
+            <p class="goals-due small"><strong>Build goals due in this phase:</strong> {goalsDue.map((g, i) => <Fragment key={g.id}>{i > 0 && '; '}<Html inline html={g.target} m={m} prog={prog} /></Fragment>)}. <a href={`#/g/${m.id}/build`}>Open build</a></p>
+          )}
           {/* The summary is the route list's one-liner; on the phase page the intro says the same, so show it only when there's no intro. */}
           {phase.summary && !res.data.introHtml && <p class="phase-intro-summary">{phase.summary}</p>}
           {res.data.introHtml && <Html html={res.data.introHtml} m={m} prog={prog} />}
           {groups.map((g, gi) => (g.area
             ? (
-              <AreaBand key={g.area.id} g={g} open={areaOpen(g)} currentId={currentId} onToggle={() => toggleArea(g)} onJump={jumpTo}>
+              <Fragment key={g.area.id}>
+              <AreaBand g={g} open={areaOpen(g)} currentId={currentId} onToggle={() => toggleArea(g)} onJump={jumpTo}>
                 {g.blocks.map((b, i) => renderBlock(b, i, g.steps.length ? { id: g.steps[g.steps.length - 1].id, title: g.area!.title } : undefined))}
               </AreaBand>
+              {checkRows(g.steps[g.steps.length - 1].id)}
+              </Fragment>
             )
             : <div key={`loose-${gi}`}>{g.blocks.map((b, i) => renderBlock(b, i))}</div>
           ))}
+          {checkRows('')}
           {showContinue && nextPhase && (
             <button class="btn primary block next-phase" onClick={() => { markPhaseReached(m.id, nextPhase.id); navigate(`/g/${m.id}/p/${nextPhase.id}`); }}>
               {st.complete ? 'Phase complete. ' : ''}Continue to {phaseOpen(m, prog, nextPhase.id) ? nextPhase.title : nextPhase.spoilerTitle} <Icon name="next" size={18} />

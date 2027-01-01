@@ -175,8 +175,9 @@ export interface BuildMeta {
   steps: string[];
   /** Parts of the build with their own plan, in order. from: free text ("level 90") or "goal:<goal-id>". */
   stages: { id: string; title: string; from: string }[];
-  /** Level bands, in order; ticked like steps (their ids live in the character's steps). HTML in builds/<id>.json. */
-  brackets: { id: string; stage: string; levels: string }[];
+  /** Level bands, in order; ticked like steps (their ids live in the character's steps). HTML in builds/<id>.json.
+   *  after: the step or phase the checkpoint row follows on the route. */
+  brackets: { id: string; stage: string; levels: string; after?: string }[];
   goals: BuildGoal[];
   gear: { slot: string; tiers: { stage: string; item: string; via?: string; fallback?: string }[] }[];
   /** Loot watch: what to look for and equip over a stretch of the route, phase `from` to phase `to` (inclusive),
@@ -185,7 +186,14 @@ export interface BuildMeta {
   /** How to play the build: one block for every stage (no stage) first, then at most one per stage, in stage order.
    *  HTML in builds/<id>.json. */
   play: { id: string; stage?: string }[];
+  /** What the build says about a shared step, shown inside it. At most one per step. HTML in builds/<id>.json. */
+  notes: { id: string; step: string }[];
+  /** Shared steps that give the build something, derived from the gear plan's via links and the loot blocks'
+   *  "Equip if found" links. item is inline HTML. */
+  uses: BuildUse[];
 }
+
+export interface BuildUse { step: string; item: string; slot?: string }
 
 /** Something that builds up beside the route. target, unlocks and gear text are inline HTML. */
 export interface BuildGoal {
@@ -199,7 +207,7 @@ export interface BuildGoal {
   steps?: string[];
 }
 
-export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[]; loot: { id: string; html: string }[]; play: { id: string; html: string }[] }
+export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[]; loot: { id: string; html: string }[]; play: { id: string; html: string }[]; notes: { id: string; html: string }[] }
 
 /** keep.json: an item worth stashing for future builds. item, why and source are inline HTML. */
 export interface KeepItem {
