@@ -207,6 +207,7 @@ Go back to every item under Open in `research/to-confirm.md` and try to settle i
 3. A blocked source counts as tried only once its relay request has been answered or the owner has declined it (never work around the block).
 4. **Settled** → update the step, remove `verify`, and move the item to Resolved with its source. The usual evidence rules apply: never settle an item on a guess or a weak source just to clear the list.
 5. **Still open** → record each avenue tried and what it showed, give the reason any other route can't apply, and set **Untried** to "none". Update the step's `verify` text to match.
+6. **Steam Deck unknowns never block completion** (owner rule, all games): frame rate, battery, controls, launcher, suspend or switcher freeze, and anything else only the owner's device can answer. Keep them in `to-confirm.md` and in the setup step's `verify`, and set `status: "complete"` anyway.
 
 ### Checklist
 
@@ -224,7 +225,7 @@ Go back to every item under Open in `research/to-confirm.md` and try to settle i
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
 - [ ] Where game data was decoded: databases are generated from it, and the data audit was re-run after the last edit with its counts in `research/audit.md`
 - [ ] Version packs and overhaul mods: the version differences topic covers every *changed*, *new* and *removed* row of `delta.md` (or `mods.md`), with spoilers hidden
-- [ ] The final pass on to-confirm items is done: every item still open lists the avenues tried, and has no untried avenue left
+- [ ] The final pass on to-confirm items is done: every item still open lists the avenues tried, and has no untried avenue left (Steam Deck unknowns don't count)
 - [ ] Every `verify` flag records the investigation and its limits, is listed in `research/to-confirm.md`, and follows the research gate rules; none is about time or readiness alone
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
